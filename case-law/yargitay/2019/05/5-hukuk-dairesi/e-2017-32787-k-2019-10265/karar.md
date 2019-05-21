@@ -1,0 +1,17 @@
+5. Hukuk Dairesi 2017/32787 E. , 2019/10265 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi .... Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun .... maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi .... Hukuk Dairesinin davacı idarenin isteminin esastan reddine davalı vekilinin isteminin kabulü ile HMK’nun 353/...-b-... maddesi uyarınca hükmün düzeltilerek yeniden esas hakkında verilen yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş; davalı vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen .../05/2019 günü temyiz eden davacı idare vekili ile davalı vekilleri Av.... ve Av....nin yüzlerine karşı duruşmaya başlanarak, sözlü açıklamaları da dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun .... maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı taraf vekilleri tarafından yapılan istinaf başvurusunun davalı yönünden kabulü ile HMK'nun 353/...-b-... maddesi uyarınca düzelterek yeniden esas hakkında karar verilmesine, davacı idare bakımından ise HMK'nun 353/...-b-... maddesi uyarınca esastan reddine ilişkin olarak ... Bölge Adliye Mahkemesi .... Hukuk Dairesince verilen hüküm, taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki ... ili, ... ilçesi, ... mahallesi 286 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun .../...-g maddesi uyarınca emsalin üstün ve eksik yönleri belirlenip kıyaslaması yapılarak değer biçilmesine ve tespit
+edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine ilişkin ilk derece mahkemesince verilen karara karşı yapılan istinaf başvurusunun bedel yönünden reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Bu nedenle davalı vekilinin tüm, davacı idare vekilinin sair temyiz itirazları yerinde değildir. Ancak;
+Mahkemece davacı idare lehine hükmedilen maktu vekalet ücretinin kaldırılarak HMK’nın 353/...-b-... maddesi gereğince vekalet ücreti yönünden yeniden hüküm kurulması,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+... Bölge Adliye Mahkemesinin ....Hukuk Dairesinin 2017/933 E-1107 K sayılı ilamının hüküm fıkrasına ayrı bir bent olarak (1980,00 TL vekalet ücretinin davalıdan alınarak davacı idareye verilmesine) ibaresinin yazılmasına,
+Hükmün böylece HMK 370/.... maddesi gereğince DÜZELTİLEREK ONANMASINA, davacı idareden peşin alınan temyiz harcının istenildiğinde iadesine, davalıdan peşin alınan temyiz ve taraflardan peşin alınan temyize başvurma harçlarının Hazineye irad kaydedilmesine, temyiz eden davacı idare yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan ....037,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, .../05/2019 gününde oybirliğiyle karar verildi.
