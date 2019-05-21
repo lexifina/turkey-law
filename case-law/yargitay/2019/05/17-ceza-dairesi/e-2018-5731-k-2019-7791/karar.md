@@ -1,0 +1,16 @@
+17. Ceza Dairesi 2018/5731 E. , 2019/7791 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet, beraat
+
+Yerel mahkemece sanıklar hakkında verilen hükümler temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+A-Sanıklar hakkında mala zarar verme suçundan kurulan hükümlerin temyiz incelemesi neticesinde;
+Dosya ve duruşma tutanakları içeriğine, kararın dayandığı gerekçeye ve takdire göre, katılan ... vekilinin temyiz talebi yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun ve de takdire dayalı bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+B-Sanıklar hakkında hırsızlık suçundan kurulan hükümlerin temyiz incelemesi neticesinde;
+Çalınan malzemelerin katılan kurumun cevabi yazısına göre; güvenlik ve terör nedeniyle 24 saat üzerinden daimi personel bulundurulmayan ancak sistem ve malzemelerin kontrolü ve faal halde tutulabilmeleri için zırhlı araçlarla birlik içi devriye/kontrol yapılan zırhlı araç temin edilemediğinde sivil görünümlü askeri araçlarla birlik sınırları dışından gezilerek kontrol edilen, kilitli olan kapı girişlerinde fiziki engeller tesis edilen, çevresi beton direk/dikenli tel ile çevrili olan, askeri bölge girilemez uyarıları bulunan alandan çalındığı anlaşılmakla, tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1- T.C. Anayasa Mahkemesinin, TCK'nun 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nun 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+2-Kendisini vekil ile temsil ettiren katılan kurum lehine vekalet ücretine hükmedilmemesi,
+Bozmayı gerektirmiş, sanıklar ..., ..., ... ve katılan ... vekilinin temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından TCK'nın 53. maddesinin uygulanmasına ilişkin bölümlerin çıkarılarak yerine "T.C. Anayasa Mahkemesinin, TCK'nun 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının uygulanmasına" cümlesinin eklenmesi ve hüküm fıkrasına “ Kendisini vekil ile temsil ettiren katılan kurum lehine karar tarihinde yürürlükte olan AAÜT’ye göre vekalet ücretine hükmedilmesine, sanıklardan eşit şekilde tahsili ile katılana verilmesine” cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 21.05.2019 tarihinde oy birliği ile karar verildi.
