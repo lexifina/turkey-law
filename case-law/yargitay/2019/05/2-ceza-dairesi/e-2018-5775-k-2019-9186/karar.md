@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2018/5775 E. , 2019/9186 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dairemizin 23/03/2016 tarih ve 2014/24659 E. - 2016/5340 K. sayılı bozma ilamından önce verilen ve yalnızca sanık müdafii tarafından temyiz edilen 18/02/2010 tarihli kararda sanık hakkında sistemi engelleme, bozma , verileri yok etme veya değiştirme suçundan 5237 sayılı TCK'nın 244/4, 62/1. maddeleri uyarınca hükmedilen ve 1412 sayılı CMUK'nın 326/son maddesi uyarınca sanık lehine kazanılmış hak teşkil eden 1 yıl 8 ay hapis cezası ile birlikte hapis cezasının yanında hükmolunan 500 TL adli para cezasının da olduğu ve bozma sonrası kurulacak hükümde sonuç ceza olarak 1 yıl 8 ay hapis cezası ile birlikte hükmolunan 500 TL adli para cezasına da hükmedilmesi gerektiği gözetilmeden sanık hakkında yalnızca 1 yıl 8 ay hapis cezasına hükmolunması suretiyle eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamış, yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+CMUK'nın 326/son maddesi uyarınca kazanılmış hak nedeniyle cezanın 1 yıl 8 ay hapis cezası üzerinden infaz olunacağının belirtilmesi ile yetinilmesi gerekirken, sonuç cezanın 1 yıl 8 ay hapis cezası olarak tayin edilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan; hüküm fıkrasından "Sanığın mahkememiz 2008/730-2010/74 Esas karar sayılı ilamı kendisinin sadece temyiz ettiği anlaşılmakla kazanılmış hak kapsamında görüldüğünden daha önceki verilen ceza miktarı dikkate alınarak 1 yıl 8 ay hapis cezası ile cezalandırılmasına" ilişkin bölümün çıkarılarak tayin olunan 2 yıl 6 ay hapis cezasının 1 yıl 8 ay hapis cezası üzerinden infazına'' karar verilmek suretiyle diğer yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 21/05/2019 tarihinde oybirliğiyle karar verildi.
