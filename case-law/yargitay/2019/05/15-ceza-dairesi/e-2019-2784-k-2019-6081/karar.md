@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2019/2784 E. , 2019/6081 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık suçundan sanık hakkında verilen beraat hükmü katılan vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanık ...'in aslında torunu olan ... isimli şahsı 27/02/2002 tarihinde kendi nüfusuna kaydetmesi sonucu 04.01.2002 de ölen eşi ... üzerinden bildirimde bulunarak 2002 ve 2012 yılları arasında yetim maaşı almak suretiyle nitelikli dolandırıcılık suçunu işlediği iddia olunan olayda; sanığın eşi olan ...'in ölümünden sonra ölüm aylığı bağlanması için başvuruda bulunduğu, bu başvuru sırasında veraset ilamı sunduğu, veraset ilamında adına haksız olarak maaş bağlandığı iddia olunan ...'in isminin yer almadığı, ilgili mevzuat çerçevesinde ...'in sanığın eşi olan sigortalı ...'in ölümünden sonra dünyaya gelmiş olması, ayrıca ...'in ...'in babası olduğuna dair veya onun tarafından tanındığına dair herhangi bir mahkeme kararı olmasına ve veraset ilamında da isminin bulunmamasına ve bu husus katılan kurum tarafından vefat eden sigortalı ...'in dosyası incelendiğinde rahatlıkla anlaşılabilecek iken bu yönde herhangi bir denetleme veya araştırma yapılmaksızın basit bir araştırma ile ortaya çıkacak bu durum gözardı edilerek doğrudan ...’e yetim aylığı bağlanmasında dolandırıcılık suçunun hile unsurunun oluşmadığı, keza sanığın dolandırıcılık kastı taşıdığı yönünde delil de bulunmadığı gerekçelerine dayanan mahkemenin kabulünde isabetsizlik bulunmamıştır.
+Bozmaya uyularak yapılan yargılama sonunda, yüklenen suçun yasal unsurları oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin temyiz itirazlarının reddiyle, sanığın beraatine ilişkin hükmün ONANMASINA, 21/05/2019 tarihinde oybirliğiyle karar verildi.
