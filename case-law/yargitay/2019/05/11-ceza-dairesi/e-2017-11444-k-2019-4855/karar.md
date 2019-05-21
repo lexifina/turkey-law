@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2017/11444 E. , 2019/4855 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak,
+1- Suç tarihinde Bilgin İletişim isimli iş yerinde çalışan sanığın, müşteki adına sahte abonelik sözleşmesi ile GSM hattı çıkarttığının iddia ve kabul olunduğu olayda, hükümden önce 19.02.2014 tarih ve 28918 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 6518 sayılı Kanunun 104 ve 105. maddeleri ile değişik 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan 56. maddesinin 4. fıkrasındaki "Kişinin bilgisi ve rızası dışında işletmeci veya adına iş yapan temsilcisi tarafından abonelik tesisi, işlemi veya elektronik kimlik bilgisini haiz cihazların kayıt işlemi yapılamaz ve yaptırılamaz, bu amaçla gerçeğe aykırı evrak düzenlenemez, evrakta değişiklik yapılamaz ve bunlar kullanılamaz" hükmü karşısında; daha önce ön ödeme önerisinde bulunulduğu da dikkate alınarak, özel hüküm niteliğinde bulunan 5809 sayılı Elektronik Haberleşme Kanunu'nun 56. maddesindeki düzenlemeye göre uygulama yapılması gerekirken yazılı şekilde özel belgede sahtecilik suçundan hüküm kurulması,
+2- Kabule göre de; adli sicil kaydına göre, suç tarihi itibarıyla engel sabıkası bulunmayan ve hakkında takdiri indirim uygulanarak cezası ertelenen sanık hakkında, 5271 sayılı CMK’nin 231/6. madde ve fıkrasında gösterilen objektif ve subjektif koşullar değerlendirilmeksizin, yasal ve yeterli olmayan gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 21.05.2019 tarihinde oy birliği ile karar verildi.
