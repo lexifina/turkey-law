@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/141 E. , 2019/4599 K.
+
+"İçtihat Metni"... adına Av. ... ile ... Başkanlığı adına Av. ... arasındaki dava hakkında ... 12. İş Mahkemesinden verilen 21.09.2016 günlü ve 2015/497 E. - 2016/362 K. sayılı kararın davalı avukatı tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 10. Hukuk Dairesinin 22.11.2016 gün ve 2016/57 E. - 2016/59 K. sayılı hükmü ile istinaf isteminin esastan reddine dair verilmiş olan kararın temyizen incelenmesi davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Dava konusu 2005/28729 nolu ödeme emrine konu borcun, yapılandırmaya konu edilip edilmediği ile halen bu borçtan dolayı herhangi bir yapılandırmanın ayakta olup olmadığı, varsa yapılmış olan tahsilatların söz konusu ödeme emrine etkisi de (söz konusu ödeme emrinin tahsilatlar sonrası kalan borç üzerinden düzenlenip düzenlenmediği ya da ödeme emrine konu borcun yapılan tahsilatlar dikkate alınmaksızın düzenlenip düzenlenmediği) sorularak ikmal edilecek evrakın gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 21.05.2019 gününde oybirliğiyle karar verildi.
