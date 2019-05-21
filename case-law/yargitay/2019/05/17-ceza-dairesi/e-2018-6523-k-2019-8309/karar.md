@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2018/6523 E. , 2019/8309 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1)Hırsızlık eyleminin müştekinin mağaza önünde bulunan tezgaha baktığı esnada bebek arabasında bulunan çantadan gerçekleşmesi karşısında; sanığa atılı eylemin TCK’nun 141/1. maddesinde düzenlenen suçu oluşturduğu halde, ne şekilde TCK’nun 142/1-b kapsamında kaldığı tartışılıp açıklığa kavuşturulmadan TCK’nun 142/1-b maddesi gereğince cezalandırılması,
+2)Eylemin TCK’nun 141/1. maddesi kapsamında kaldığının kabul edilmesi halinde, hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nun 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nun 141. maddesinde tanımı yapılan hırsızlık suçunun uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nun 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek 6763 sayılı Kanun'un 35. maddesi ile değişik CMK'nun 254. maddesi uyarınca aynı kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+3)Sanığın ve müştekinin kabulüne göre cüzdandan çalınan 280,00 TL paranın 270,00 TL’sinin ve cüzdanın iade edildiği anlaşılmakla, TCK’nun 168/4. maddesi hükmü gereğince müştekiye kısmi iadeye rızası olup olmadığı sorulmadan sanık hakkında TCK’nun 168/1. maddesinde düzenlenen etkin pişmanlık hükümlerinin uygulanması,
+Bozmayı gerektirmiş, sanık ...’ın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, aleyhe temyiz bulunmadığından yeniden hüküm kurulurken hırsızlık suçundan sanığın 5320 sayılı Yasa'nın 8/1. maddesi aracılığı ile 1412 sayılı CMUK'nun 326/son maddesi uyarınca kazanılmış hakkının korunmasına, 21/05/2019 tarihinde oy birliğiyle karar verildi.
