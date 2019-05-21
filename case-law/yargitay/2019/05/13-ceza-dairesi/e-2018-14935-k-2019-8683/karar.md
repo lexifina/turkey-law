@@ -1,0 +1,11 @@
+13. Ceza Dairesi 2018/14935 E. , 2019/8683 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Gerekçeli karar başlığında suç tarihinin 27/11/2013 yerine 2013 yılı olarak yazılması, mahallinde düzeltilebilir yazım hatası olarak değerlendirilmiştir.
+Tüm dosya kapsamın ve tanık beyanlarından, katılanın sanıkların sahibi olduğu işyerinde kiracı oldukları ve katılanın eşi Muammer Baran’ın uzun süredir kiralarını ödemeyip 45.000 TL civarında kira alacağı olduğunu ve defalarca istemesine rağmen vermediğini bu sebeple iş yerinde bulunan makineleri olay tarihinde tutanakta ismi geçen tanıklar ile birlikte boşaltıp yan taraftaki boş arsaya koyduklarının anlaşılması karşısında, sanıkların eylemlerinin TCK'nın 144/1-b maddesinin uyduğu gözetilmeksizin yazılı şekilde hırsızlık suçundan beraatlerine karar verilmesi,
+3-Sanıkların eyleminin 144/1-b maddesine uyduğunun anlaşılması nedeniyle, hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 3. fıkrasında yer alan ''etkin pişmanlık hükümlerine yer verilen suçlar ile'' ibaresinin madde metninden çıkarılması sebebiyle soruşturma ve kovuşturulması şikayete bağlı olan 5237 sayılı TCK'nın 144. maddesinde düzenlenen hırsızlık suçunun uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek 6763 sayılı Kanunun 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı Kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanıkların hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz istemi bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 21/05/2019 tarihinde oybirliği ile karar verildi.
