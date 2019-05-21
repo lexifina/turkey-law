@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/4534 E. , 2019/2437 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... İnş. Tic. Ltd. Şti. arasındaki davadan dolayı ... 3. Asliye Hukuk Hakimliğince verilen 11.07.2017 gün ve 2015/1263-2017/367 sayılı hükmü onayan Dairemizin 23.05.2018 gün ve 2018/1397-2127 sayılı ilamı aleyhinde davalı tarafından duruşmalı olarak karar düzeltilmesi isteğinde bulunulmuş ise de, karar düzeltme aşamasında duruşma istenemeyeceğinden duruşma isteminin reddine karar verilmiş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında ve özellikle karar düzeltme incelemesinin duruşmalı yapılacağına dair HUMK'da bir hüküm bulunmamasına göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen davalıya yükletilmesine, 21.05.2019 gününde oybirliğiyle karar verildi.
