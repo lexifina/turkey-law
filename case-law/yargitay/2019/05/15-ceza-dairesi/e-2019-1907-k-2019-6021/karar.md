@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2019/1907 E. , 2019/6021 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 168/1, 62, 52/2, 53. maddeleri gereğince mahkumiyet
+
+Sanık hakkında dolandırıcılık suçundan Karadeniz Ereğli 2. Asliye Ceza Mahkemesi’nin 28/07/2009 tarih ve 2009/366 E, 2009/576 K sayılı ilamı ile verilen hükmün açıklanmasının geri bırakılması kararının kesinleşmesinden sonra beş yıllık denetim süresi içerisinde yeni bir suç işlenmesi nedeniyle 2016/9 sayılı esas üzerinden yeniden duruşma açılması üzerine, atılı suçtan sanığın mahkûmiyetine dair hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanığın denetim süresi içinde işlediği Karadeniz Ereğli 1. Asliye Ceza Mahkemesinin 19/03/2012 tarih 2010/96 esas 2012/241 karar sayılı ilamı ile mahkumiyetine ilişkin kararında belirtilen TCK'nın 157/1 maddesinde düzenlenen dolandırıcılık suçunun 02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı kanun ile değişik 5271 sayılı CMK'nın 253. maddesine göre uzlaşma kapsamında kalması ve sanık ile katılan arasında 6763 sayılı yasa ile değişik 5271 sayılı CMK'nın 253. ve 254. maddeleri gereğince uzlaştırma işleminin yapılması için dosyanın yeniden değerlendirilmesi lüzumu karşısında, ihbara konu suça ilişkin infaz aşamasında uzlaştırma işleminin yapılıp yapılmadığı, olumlu sonuçlanmış olması durumunda, sanığın denetim süresinde işlediği başkaca kasıtlı suçlardan mahkum olup olmadığı tespit edilip sonucuna göre hükmün açıklanıp açıklanmayacağının tartışılması zorunluluğu,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 21/05/2019 tarihinde oybirliğiyle karar verildi.
