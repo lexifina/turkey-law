@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2018/14516 E. , 2019/31802 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Katılan ... İdaresi vekilinin sanık hakkında kurulan beraate ilişkin temyiz itirazları üzerine yapılan incelemede;
+Suç tarihinde yürürlükte bulunan 5237 sayılı TCK'nun 66. maddesinin 1. fıkrasının (e) bendine göre suç için asli dava zamanaşımı süresinin 8 yıl olduğu, zamanaşımını kesen en son işlem olan sanığın savunmasının alındığı 22.04.2010 tarihinden itibaren 8 yıllık asli dava zamanaşımının temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca hükmün BOZULMASINA, anılan maddeler uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle 5271 sayılı CMK'nun 223/8. maddesine göre DÜŞÜRÜLMESİNE, Yalçınlar Pazarlama şirketi ile ... Otomotiv şirketi tarafından kesilen fatura içeriğindeki suça konu eşyaların sanığa iadesine,
+II) Katılan ... İdaresi vekilinin suça konu ... ve ... firmaları tarafından kesilen fatura içeriğindeki suça konu eşyalara ilişkin temyiz itirazları üzerine yapılan incelemede;
+Sanığın ibraz ettiği, düzenleyicisi ... şirketi olan faturaya konu eşyanın bilirkişi raporuna göre ... firmasından satın alındığının, düzenleyicisi ... şirketi olan faturalara konu eşyaların ise şirket yetkilisi ...'in beyanına göre ithal ederek satın aldığının belirtilmesi karşısında anılan faturalara konu eşyalar yönüyle ithale kadar inilmek suretiyle zincirleme menşei araştırmasının tamamlanmadığı anlaşılmakla,
+...in beyanına başvurularak ... Hırdavat'a satışı yapılan eşyaların kimden ne şekilde temin edildiğinin sorulması suretiyle ithale kadar inilerek zincirleme menşei araştırmasının tamamlanması, ... firmasına ait faturaya konu eşyalara ilişkin ilgili Gümrük İdaresi'nden gümrük giriş beyannameleri tüm ekleriyle birlikte getirtilmesi, ithale kadar inilmek suretiyle zincirleme menşei araştırmasının tamamlanması
+ve dava konusu tüm belgeler konusunda uzman bilirkişiye tevdi edilerek ele geçen eşyalar ile faturalara konu eşyaların cins, miktar, menşei ve sair özellikleri itibarıyla ayniyet tespiti yaptırılması ile tüm deliller birlikte değerlendirilerek sonucuna göre karar verilmesi gerekirken eksik inceleme ile faturalara konu eşyaların iadesine karar verilmesi,
+Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 21.05.2019 tarihinde oy birliğiyle karar verildi.
