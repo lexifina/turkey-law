@@ -1,0 +1,13 @@
+16. Ceza Dairesi 2019/2094 E. , 2019/3682 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olmak
+Hüküm : TCK’nın 314/2, 3713 sayılı Kanunun 5/1, TCK’nın 62, 53/1-2-3, 58/9, 63. maddeleri gereğince mahkumiyete dair istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Duruşma istemi içermeyen temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, sanık müdafiinin sair temyiz taleplerinin reddine, ancak;
+1) Oluşa ve tüm dosya kapsamına göre sanık hakkında temel ceza tayin edilirken; Anayasanın 138/1. maddesi hükmü, TCK'nın 61. maddesinde düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerle TCK’nın 3/1. maddesinde düzenlenen orantılılık ilkesi çerçevesinde, suçun işleniş biçimi, işlenmesinde kullanılan araçlar, işlendiği zaman ve yer, suç konusunun önem ve değeri, meydana gelen tehlike ile üniversite öğrencisi olan sanığın kasta dayalı kusurunun ağırlığı, güttüğü amaç ve saik de göz önünde bulundurularak; hukuka, vicdana, dosya kapsamına uygun alt sınırdan makul düzeyde uzaklaşarak bir cezaya hükmedilmesi gerekirken teşdidin derecesinde yanılgıya düşülerek fazla ceza tayin edilmesi,
+2)Silahlı terör örgütüne üye olma suçu temadi eden suçlardan olup sanığın yakalanması ile temadi kesileceğinden, gerekçeli karar başlığında suç tarihinin "06.12.2017" yerine “15.07.2016” olarak gösterilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Düzce 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Ankara Bölge Adliye Mahkemesi 21. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.05.2019 tarihinde oybirliğiyle karar verildi.
