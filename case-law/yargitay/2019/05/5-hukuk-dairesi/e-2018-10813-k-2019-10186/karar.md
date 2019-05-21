@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2018/10813 E. , 2019/10186 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun .... maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescil davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi davalı vekilince verilen dilekçe ile istenilmiş olmakla, duruşma için belirlenen .../05/2019 günü taraf vekillerinin yüzlerine karşı duruşmaya başlanarak, sözlü açıklamaları da dinlendikten ve dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun .... maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, davalı vekilince temyiz edilmiştir.
+Mahkemece bozma ilamına uyularak yapılan inceleme sonucunda davanın kabulüne karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+6459 sayılı Yasanın .... maddesi ile 2942 sayılı Kamulaştırma Kanununun .... maddesine eklenen hüküm uyarınca dava dört ay içinde sonuçlandırılmadığından, ... Mahkemesi'nin ........2013 tarih ve 2013/817 başvuru numaralı .... bölüm kararı da göz önüne alınarak tespit edilen kamulaştırma bedeline acele el koyma nedeniyle bloke ettirilen bedel mahsup edildikten sonra; bu bedele dört ayın bitimi tarihi olan 29.05.2011 tarihinden ilk karar tarihine,bozma sonrası fark bedele 29.05.2011 tarihinden son karar tarihine kadar faiz yürütülmesi gerekirken tespit edilen bedele faiz işletilmesine yer olmadığına karar verilmesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının ... numaralı bendinde yer alan (tespit edilen bedele faiz işletilmesine yer olmadığına) ibaresinin hükümden çıkartılmasına, yerine (2942 sayılı Kamulaştırma Kanununun .... maddesine 6459 sayılı Yasanın .... maddesi ile eklenen hüküm uyarınca, dava dört aylık süre içerisinde sonuçlandırılamadığından, bozmadan önce tespit edilen kamulaştırma bedelinden acele el koyma bedelinin mahsubundan sonra kalan ....675,71 TL’ye 29.05.2011 tarihinden ilk karar tarihi olan ....01.2012 tarihine, bozma sonrası fark ....141,29 TL’ye 29.05.2011 tarihinden son karar tarihi 26.....2013 tarihine kadar faiz işletilmesine,) ibaresinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, temyiz eden davalı yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan ....037,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, .../05/2019 gününde oybirliğiyle karar verildi.
