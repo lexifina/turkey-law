@@ -1,0 +1,35 @@
+22. Hukuk Dairesi 2017/22767 E. , 2019/11226 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davacı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin servis şoförü (su dağıtım elemanı) olarak çalıştığını, iş sözleşmesini haklı nedenle feshettiğini ileri sürerek, kıdem tazminatı ile bir kısım işçilik ücreti alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı vekili, davacı iddia ve taleplerinin yerinde bulunmadığını beyanla, davanın reddini savunmuştur.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı, davacı vekili temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davacının aşağıdaki bent kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Taraflar arasında, davacı işçinin fazla mesai yapıp yapmadığı konusunda uyuşmazlık bulunmaktadır.
+Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp ispatlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.
+Fazla çalışmanın ispatı konusunda iş yeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, iş yeri iç yazışmaları, delil niteliğindedir. Ancak, fazla çalışmanın bu tür yazılı belgelerle ispatlanamaması durumunda tarafların dinletmiş oldukları şahit beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada gözönüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
+İmzalı ücret bordrolarında fazla çalışma ücreti ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha fazla çalışma yaptığının ileri sürülmesi mümkün değildir. Ancak, işçinin fazla çalışma alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille söz konusu olabilir. Buna karşın, bordroların imzalı ve ihtirazi kayıtsız olması durumunda dahi, işçinin geçerli bir yazılı belge ile bordroda yazılı olandan daha fazla çalışmayı yazılı delille ispatlaması gerekir. Bordrolarda tahakkuk bulunmasına rağmen bordroların imzasız olması halinde ise, varsa ilgili dönem banka ve tüm ödeme kayıtları celp edilmeli ve ödendiği tespit edilen miktarlar yapılan hesaplamadan mahsup edilmelidir.
+Fazla çalışmanın yazılı delil ya da tanıkla ispatı imkan dahilindedir. İşyerinde çalışma düzenini bilmeyen ve bilmesi mümkün olmayan tanıkların anlatımlarına değer verilemez.
+Fazla çalışmanın belirlenmesinde 4857 sayılı İş Kanunu'nun 68. maddesi uyarınca ara dinlenme sürelerinin dikkate alınması gerekir.
+Fazla çalışma saat ücreti, normal çalışma saat ücretinin yüzde elli fazlasıyla ödenir (İş K. m.41/2). İşçiye fazla çalışma yaptığı saatler için normal çalışma ücreti ödenmişse, bu halde sadece kalan yüzde elli zamlı kısmı ödenir.
+Kanunda öngörülen yüzde elli fazlasıyla ödeme kuralı, nispi emredici bir nitelik taşır. Tarafların bunun altında bir oran belirlemeleri mümkün değilse de, sözleşmelerle daha yüksek bir oran tespiti olanaklıdır.
+Belirtmek gerekir ki, fazla çalışma ile prim uygulaması arasında çalışma süreleri ile doğru orantılı olması sebebiyle bir bağ olsa da, esasen fazla çalışma ile prim ödemesi birbirinden bağımsızdır. Haftalık 45 saati aşmayan dönem içindeki çalışmalar için de prim elde edilebilmesi mümkün olup, sözü edilen primlerin fazla çalışma ücretinden mahsubu doğru olmaz. Kaldı ki prim, ücretin eki hatta bazen kendisi olabildiği halde, fazla çalışma ücreti genel anlamda ücretten farklıdır. Bu iki ödemenin farklı nitelikte olduğu göz önüne alınmadan, işçiye ödenen prim miktarının fazla çalışma ücreti ile karşılaştırılması suretiyle sonuca gidilmesi yerinde değildir. Diğer taraftan işçiye yapılan prim ödemesinin niteliği, fazla çalışma ücretinin hesabında önem taşımaktadır.
+İşçiye, garanti ücrete ilaveten, bahşiş, parça başına, satışa, sefer başına ya da kilometreye bağlı olarak prim ödemesi usulünün öngörüldüğü çalışma biçimlerinde, fazla çalışma ücretinin hesaplamasında, temel ücretin, garanti ücret kısmı ile prim kısmı birbirinden ayrılarak; prim üzerinden hesaplanacak fazla çalışma ücretinde sadece zam nispeti üzerinden (0,5 çarpanıyla); garanti ücret üzerinden hesaplanacak fazla çalışma ücreti kısmında ise (1,5 çarpanıyla) hesaplama yapılarak sonuca gidilmelidir.
+Fazla çalışmaların uzun bir süre için hesaplanması ve miktarın yüksek çıkması halinde Yargıtayca son yıllarda hakkaniyet indirimi yapılması gerektiği istikrarlı uygulama halini almıştır. Ancak fazla çalışmanın taktiri delil niteliğindeki tanık anlatımları yerine yazılı belgelere ve işveren kayıtlarına dayanması durumunda böyle bir indirime gidilmemektedir.
+Somut olayda, dosya kapsamından, davacının sabit ücret + satışa bağlı prim usulü ile çalıştığı anlaşılmaktadır. Hükme esas alınan bilirkişi raporunda davacının kışın haftanın 6 günü 10.00-19:00 saatleri arasında çalıştığı 1 saatlik ara ile günlük çalışmasının 8 saat olup haftalık 45 saati aşan 3 saat fazla çalışma yaptığı, yaz döneminde ise 08.00-20:00 saatleri arasında 1,5 saat ara ile günlük 10,5 saat çalıştığı haftalık 45 saati aşan çalışmasının 18 saat olduğu ve davacının sattığı su miktarına göre şişe başı prim alması nedeniyle fazla çalışma normal ücretinin primlerle ödendiği sadece saat ücretinin %50 fazlasının ödenmediği gerekçesiyle hesaplama yapılarak hüküm kurulmuştur.
+Dosyadaki tanık beyanları incelenip birlikte değerlendirildiğinde davalı tanıkları dahil davacının kışın hafta içi 08:00-20:00 saatleri arasında ve cumartesi, pazar 10:00-18:00 saatleri arası çalıştığını, yazın ise 08:00-20:30 saatleri arası hafta içi ve hafta sonu ise 10:00-18:00 saatleri arası çalışıldığını beyan ettiklerinden bu saatler esas alınarak yeniden yapılacak hesaplama ile hüküm kurulması gerekir.
+Ayrıca Mahkemece yapılacak iş; davacının sabit maaş + satışa bağlı prim yolu ile çalışması sebebiyle, temel ücretin, garanti ücret kısmı ile prim kısmı birbirinden ayrılarak; prim üzerinden hesaplanacak fazla çalışma ücretinde sadece zam nispeti üzerinden (0,5 çarpanıyla); garanti ücret üzerinden hesaplanacak fazla çalışma ücreti kısmında ise (1,5 çarpanıyla) hesaplama yapılması için yeni bir bilirkişiden rapor almaktır.
+Anılan yönler gözetilmeden, yazılı şekilde karar verilmesi hatalı olup, bozmayı gerektirmiştir.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 21.05.2019 tarihinde oybirliği ile karar verildi.
