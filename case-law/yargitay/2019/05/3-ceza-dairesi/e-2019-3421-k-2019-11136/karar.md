@@ -1,0 +1,17 @@
+3. Ceza Dairesi 2019/3421 E. , 2019/11136 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık hakkında mağdur ...'ya karşı işlediği kasten yaralama suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+a) Duruşmalardan vareste tutulmasını istemeyen ve Çanakkale Açık Ceza İnfaz Kurumu'nda başka bir suçtan hükümlü olarak bulunan sanığın, duruşmaya getirtilmeden ya da SEGBİS sistemi kullanılmadan yokluğunda karar verilmesi suretiyle, 5271 sayılı CMK'nin 194. ve 196/1. maddelerine aykırı davranılarak sanığın savunma hakkının kısıtlanması,
+b) Sanığın 6 yaşında olan beden veya ruh bakımından kendisini savunamayacak durumda bulunan oğluna karşı işlediği kasten yaralama suçunda, 5237 sayılı TCK'nin 86/3-a ve 86/3-b maddeleri kapsamında birden fazla nitelikli halin aynı olayda gerçekleşmesi nedeniyle TCK 61. maddesindeki ölçütler ve TCK 3. maddesindeki orantılılık ilkesi dikkate alınarak TCK'nin 86/2. maddesine göre temel hapis cezasının, alt sınırdan uzaklaşılarak belirlenmesi gerektiğinin gözetilmemesi
+c) Kasti suçtan verilen hapis cezasına mahkumiyetin kanuni sonucu olarak, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebeplerden 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, CMUK'un 326/son maddesi gereğince kazanılmış hakkın dikkate alınmasına,
+2) Sanık hakkında mağdur ...'ya karşı işlediği kasten yaralamaya teşebbüs suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+a) Duruşmalardan vareste tutulmasını istemeyen ve Çanakkale Açık Ceza İnfaz Kurumu'nda başka bir suçtan hükümlü olarak bulunan sanığın, duruşmaya getirtilmeden ya da SEGBİS sistemi kullanılmadan yokluğunda karar verilmesi suretiyle, 5271 sayılı CMK'nin 194. ve 196/1. maddelerine aykırı davranılarak sanığın savunma hakkının kısıtlanması,
+b) Sanığın kardeşini bıçakla yaralamaya teşebbüs ettiği olayda, 5237 sayılı TCK'nin 86/3-a ve 86/3-e maddeleri kapsamında birden fazla nitelikli halin aynı olayda gerçekleşmesi nedeniyle TCK'nin 86/2. maddesine göre temel hapis cezasının, alt sınırdan uzaklaşılarak belirlenmesi gerektiğinin gözetilmemesi
+c) Kasti suçtan verilen hapis cezasına mahkumiyetin kanuni sonucu olarak, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca istem gibi BOZULMASINA, CMUK'un 326/son maddesi gereğince kazanılmış hakkın dikkate alınmasına, 21.05.2019 gününde oy birliğiyle karar verildi.
