@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2018/439 E. , 2019/6001 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma (değişen suç vasfıyla muhafaza görevini kötüye kullanma)
+HÜKÜM : Kamu davasının önödeme nedeniyle düşürülmesine
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanık hakkında açılan kamu davasının, eylemin muhafaza görevini kötüye kullanma suçunu oluşturması ve önödeme yapılması nedeniyle sanık hakkında açılan kamu davasının önödeme nedeniyle düşürülmesine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın olay tarihinde Başkale Malmüdürlüğünde yoklama memuru olarak görevli olduğu, Başkale İlçe Emniyet Müdürlüğü ekiplerince yakalanan kaçakçılık suçuna konu çeşitli eşyaların 28/09/2007 tarihinde mal müdürlüğü deposuna konulması için sanığa tutanakla teslim edildiği, 11/11/2007 tarihinde yapılan sayımda ise sanığa teslim edilen elektronik eşyaların bir kısmının olmadığının tespit edilmesi üzerine sanığın hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia olunduğu olayda; sanığa atılı eylemin TCK'nın 289/3 maddesinde düzenlenen ve önödemeye tabi olan muhafaza görevini kötüye kullanma suçunu oluşturduğu, sanığın önödeme teklifini kabul ederek ödeme yaptığının anlaşılması karşısında; sanık hakkında açılan kamu davasının önödeme nedeniyle düşürülmesine ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, atılı suçtan önödeme yapılması nedeniyle TCK'nın 75. maddesi gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, tüm deliller ile sanığın atılı suçu işlediği sabitken kamu davasının düşürülmesine karar verilmesinin kanuna aykırı olduğuna ilişkin temyiz itirazlarının reddiyle hükmün ONANMASINA, 21/05/2019 tarihinde oybirliğiyle karar verildi.
