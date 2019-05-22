@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2019/2809 E. , 2019/4617 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... Başkanlığı adına Av. ... 2-... Halı Tekstil San. ve Tic. Ltd. Şti. adına Av. ... aralarındaki dava hakkında ... 1. İş Mahkemesi'nden verilen 21/04/2016 günlü ve 2013/190 E. - 2016/140 K. sayılı hükmün, davalılar avukatları tarafından temyiz edilmesi üzerine dosya incelendi,gereği konuşulup düşünüldü.
+
+Davaya ilişkin bir önceki geri çevirme kararımız gereği dosyaya gönderilen hastane kayıtlarından ... Üniversitesi ... Araştırma ve Uygulama Hastanesince düzenlenen 17.09.2010 tarihli Genel Adli Muayene Raporunda gönderen makam karşılığında “... Polis Merkezi”yazılı olup buna göre, Mahkemece davacının 17.09.2010 tarihinde “...” adresinde meydana geldiğini iddia ettiği iş kazası ile ilgili adı geçen polis merkezi yada başkaca bir emniyet birimine intikal eden bir olayın olup olmadığının sorularak varsa olayla ilgili kayıtların celbedilerek dosyaya eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 22/05/2019 gününde oybirliğiyle karar verildi.
