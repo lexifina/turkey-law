@@ -1,0 +1,10 @@
+1. Hukuk Dairesi 2019/1016 E. , 2019/3202 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasındaki davadan dolayı ... 2.Asliye Hukuk Mahkemesinden verilen 21.10.2014 gün ve 729-627 sayılı kararın Yargıtayca incelenmesi davacılar vekili tarafından istenilmiş olmakla, dosya tetkik olunarak gereği düşünüldü.
+-KARAR-
+Dava tapu iptali ve tescil isteğine ilişkin olup mahkemece iddianın kanıtlanamadığı gerekçesiyle davanın reddine ilişkin olarak verilen karar tereke temsilcisi ...’nin temyizi üzerine Dairece 12.09.2018 tarihli 2018/2316 Esas, 2018/12178 Karar sayılı ilamla onanmış, Dairenin kararına karşı davacılar vekili karar düzeltme yoluna başvurmuş, Dairenin 17.01.2019 tarihli 2018/4882 Esas, 2019/250 Karar sayılı ilamıyla, anılan karara karşı tereke temsilcisinin karar düzeltme isteğinde bulunmadığı, davacılar vekilinin de tereke temsilcisi sıfatı ile aldığı bir vekaletname olmadığından karar düzeltme talebinde bulunamayacağı gerekçesiyle davacılar vekilinin karar düzeltme istemine ilişkin 18.10.2018 günlü dilekçenin reddine karar verilmiş, davacılar vekili 12.02.2019 havale tarihli dilekçe ile karar düzeltme istemine dair dilekçenin reddinde Dairece maddi hataya düşüldüğünü ileri sürerek karar düzeltme incelemesi yapılıp yerel mahkeme kararının bozulmasını talep etmesi üzerine dosya tekrar Yargıtaya gönderilmiş olmakla;
+Hemen belirtilmelidir ki, terekeye temsilci atanmakla, mirasçıların davadaki sıfatlarının sona ereceği, davayı takip etme yetkisinin tereke temsilcisine ait olacağı açıktır. Diğer bir ifadeyle, mirasçıların davayı takip etmeleri neticeye etkili değildir. Eldeki davada tereke temsilcisinin başvurusu üzerine hüküm temyizen incelenmiş olup tereke temsilcisinin karar düzeltme isteminde bulunmadığı gözetilerek davacılar vekilinin karar düzeltme istemine ilişkin 18.10.2018 günlü dilekçenin reddine karar verilmiştir. Bu durumda maddi hatadan söz edilemez.
+O halde davacılar vekilinin yeniden inceleme talepli 12.02.2019 havale tarihli dilekçesinin REDDİNE, peşin alınan harcın istek halinde yatırana iadesine, 22.05.2019 tarihinde oybirliğiyle karar verildi.
