@@ -1,0 +1,8 @@
+17. Hukuk Dairesi 2016/12961 E. , 2019/6603 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+-K A R A R-
+
+Mahkeme kararı davalı ... vekiline 24.03.2016 tarihinde tefhim edilmiş, davalı ... vekili 24.03.2016 tarihli temyiz dilekçesi ile kararı temyiz ettiğini bildirmiş ise de temyiz başvuru harcını ve temyiz harcını (nisbi) yatırmadığı anlaşılmaktadır. Ayrıca 24.03.2016 tarihli süre tutum dilekçesinin temyiz esas defterine kaydedilip kaydedilmediği dosya içeriğinden anlaşılmamaktadır. Davalı ... vekilinin 24.03.2016 tarihli süre tutum dilekçesinin süresinde temyiz defterine kaydının yapılıp yapılmadığı araştırılarak, yasal temyiz süresi içinde temyiz esas defterine kaydı yapılmış ise temyiz eden davalı tarafın temyiz yoluna başvurma harcı ile temyiz ilam harcının 1/4'ünü peşin olarak yatırması gerektiğinden 25.01.1985 gün ve 5/1 sayılı İ.B.K. gözönünde tutularak, davalı ... vekiline harcı ikmal etmesi için 6100 Sayılı HMK'nun geçici 3/2 maddesi delaletiyle, 1086 Sayılı HUMK'nun 434. maddesi gereğince süre verilmesi, süresi içerisinde harç yatırılmadığı takdirde aynı madde gereğince işlem yapılması, süresi içerisinde harç yatırıldığı takdirde dosyanın temyiz incelemesi yapılmak üzere gönderilmesi, süresi içinde temyiz esas defterine kaydı yapılamamış ise yasal süresinde temyiz esas defterine kaydedilmeyen ve harcı yatırılmayan temyiz dilekçesinin reddi ile kararın temyiz edilmemiş sayılmasına karar verilmesi, bilahare davacı vekilinin ve davalı ...Ş. vekilinin temyiz itirazlarının incelenmesi için her halükarda temyiz
+incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 22/05/2019 tarihinde oybirliğiyle karar verildi.
