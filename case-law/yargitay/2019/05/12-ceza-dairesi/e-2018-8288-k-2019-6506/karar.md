@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2018/8288 E. , 2019/6506 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Hakaret, tehdit, özel hayatın gizliliğini ihlal
+Hüküm : 1-Hakaret suçundan TCK’nın 125/2, 43/2, 62, 52/2-4. maddeleri gereğince mahkumiyet,
+2-Tehdit suçundan TCK’nın 106/1-1.cümle, 43/2, 62, 52/1-a- 2-4. maddeleri gereğince mahkumiyet,
+3-Özel hayatın gizliliğini ihlal suçundan TCK'nın 134/2, 62/1, 53/1. maddeleri gereğince mahkumiyet
+
+Hakaret, tehdit ve özel hayatın gizliliğini ihlal suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1-Hakaret suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın verilen cezanın haksız olduğuna, lehe hükümlerin uygulanmadığına ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA,
+2-Tehdit ve özel hayatın gizliliğini ihlal suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelenmesine gelince:
+TCK'nın 139/1. maddesine göre, aynı Kanunun 134/2. madde ve fıkrasında düzenlenen özel hayatın gizliliğini ihlal suçunun soruşturulmasının ve kovuşturulmasının şikayete tabi ve CMK'nın 253/1. maddesi gereğince uzlaşmaya tabi olduğu, soruşturma aşamasında usulüne uygun uzlaştırma işlemi yapılmadan kamu davasının açıldığı, mahkemenin de belirtilen eksikliği gidermediği gibi Yargıtay Ceza Genel Kurulunun 25.10.2018 tarihli 2018/4-394 esas, 2018/478 karar sayılı kararında da açıklandığı üzere; hükümden sonra 02.12.2016 tarihli ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 34. maddesi ile değişik CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve TCK'nın 106/1-1. madde ve fıkrasında tanımı yapılan tehdit suçunun uzlaşma kapsamına alındığının anlaşılması karşısında; TCK'nın 7/2. madde ve fıkrası uyarınca; “Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.” hükmü de gözetilerek, 6763 sayılı Kanun'un 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı Kanun'un 253. maddesinde belirtilen esas ve usule göre uzlaştırma işlemleri yerine getirilip, sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, sair yönleri incelenmeksizin hükümlerin bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 22.05.2019 tarihinde oybirliğiyle karar verildi.
