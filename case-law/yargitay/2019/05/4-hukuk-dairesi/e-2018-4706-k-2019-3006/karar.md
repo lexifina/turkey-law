@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2018/4706 E. , 2019/3006 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Asıl ve birleşen davada; davacı ... vekili Avukat ... Bal tarafından, asıl davada davalılar ... ve diğerleri, birleşen davada ... mirasçıları ... ve diğerleri aleyhine 18/11/2009 ve 13/05/2010 günlerinde verilen dilekçeler ile rücuen tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl davada davalılar ..., ..., ... yönünden, birleşen davada davalı ... mirasçıları dahili davalılar ... ve... . yönünden davanın kısmen kabulüne, asıl dava davalıları ... ve ... yönünden davanın reddine dair verilen 22/05/2014 günlü kararın Yargıtay’ca incelenmesi davacı vekili ve birleşen dava dahili davalıları vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davalılara yükletilmesine, peşin alınan harcın bundan mahsubuna 22/05/2019 gününde oy birliğiyle karar verildi.
