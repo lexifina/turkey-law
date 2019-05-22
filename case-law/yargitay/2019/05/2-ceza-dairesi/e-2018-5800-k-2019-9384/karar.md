@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2018/5800 E. , 2019/9384 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+5320 sayılı Ceza Muhakemesi Kanunu’nun Yürürlük ve Uygulama Şekli Hakkında Kanun’un, 6723 sayılı Kanun’un 33 maddesi ile değişik 8/1 maddesine göre Bölge Adliye Mahkemesinin, 26.09.2004 tarihli ve 5235 sayılı Kanun’un geçici 2 maddesi uyarınca Resmi Gazete’de ilan edilecek göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1412 sayılı CMUK’nın 322 maddesinin dördüncü, beşinci ve altıncı fıkraları hariç olmak üzere, 305 ila 326 maddelerinin uygulanacağı, bu kararlara ilişkin dosyaların Bölge Adliye Mahkemesine gönderilmeyeceği nazara alınarak ve 5271 sayılı CMK’nın 264. maddesine göre de, kanun yolunun ve merciinin belirlenmesinde yanılma, başvuranın hakkını ortadan kaldırmayacağından, sanık ...'in istinaf başvurusuna ilişkin dilekçesi temyiz talebi niteliğinde kabul edilerek ve hükmolunan cezanın türü ve süresine göre 5271 sayılı CMK’nın 299/1. maddesi uyarınca sanık ...'in duruşmalı inceleme yapılmasına ilişkin talebinin reddine karar verilerek yapılan incelemede;
+I-Sanık ... müdafiinin temyiz istemi hakkında yapılan incelemede;
+Sanık ...'in bozmadan sonra istinabe mahkemesinde 05/05/2014 tarihli duruşmada alınan ifadesinde, avukatının olmadığını ve müdafii istemediğini beyan ettiği gibi, 5271 sayılı CMK'nın 150. maddesinin 2. ve 3. fıkraları gereğince de sanığa zorunlu müdafi atanmasını gerektirecek bir durum da bulunmadığı halde, sanık ... için bozmadan önce esas mahkemenin talebi üzerine atanan ve dosya arasında sanık tarafından verilen vekaletnamesine de rastlanmayan müdafii Av....'ın yüzüne karşı tefhim edilen karar, müdafii tarafından temyiz edilmiş ise de, yukarıda belirtilen gerekçe ile daha önce görevlendirilen ve temyize hakkı bulunmayan sanık ... müdafii Av. ...'ın temyiz isteminin 1412 sayılı Kanun’un 317. maddesi gereğince isteme aykırı olarak REDDİNE,
+II- Sanıklar ... ve ... hakkında kurulan hükümlere ilişkin sanık ...'in ve sanık ... müdafiinin temyiz istemleri hakkında yapılan incelemede;
+5237 sayılı TCK’nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozma üzerine yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA, 22/05/2019 gününde oy birliğiyle karar verildi.
