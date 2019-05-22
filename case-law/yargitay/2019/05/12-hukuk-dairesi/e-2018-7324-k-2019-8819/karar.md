@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2018/7324 E. , 2019/8819 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Davacı ...’nün 4721 sayılı Türk Medeni Kanunu'nun 407/....maddesi uyarınca kısıtlandığı ve kendisine İnci Kürkçü’nün vasi olarak atandığı anlaşılmaktadır.
+Bilindiği üzere, 4721 sayılı Türk Medenî Kanununun 448. maddesinde, vasinin, vesayet altındaki kişiyi bütün hukukî işlemlerinde temsil edeceği; 462. maddesinin .... bendinde de, vasinin, vesayet makamından izin almak koşuluyla kısıtlı adına dava açabileceği hususları düzenlenmiştir. Dava ehliyeti, taraf sıfatı ve kanunî temsil 6100 sayılı HMK'nın 114. maddesi uyarınca dava şartı olup aynı Kanunun 115/.... maddesi uyarınca da dava şartı eksikliğinin giderilmesi mümkündür.
+Kısıtlama kararı ile birlikte vekilin vekalet görevinin sona erdiği, eldeki dava yönünden vasiye, husumete izin kararı verilmediği, mahkeme kararının ve temyiz dilekçenin de davacı vasisine tebliğ edildiğine dair tebligat evrakının dosyada bulunmadığı anlaşılmaktadır.
+Davanın davacının vasisine ihbar edilmesi, vasinin vesayet makamından eldeki dava yönünden husumet izni kararı almasına imkan verilmesi, husumete izin kararının alınmasından sonra vasi tarafından kısıtlının vekiline vekaletname verilip verilmediğinin vekilden veya vasiden sorulması, vekaletname verilmiş ise anılan vekaletnamenin onaylı örneğinin dosyaya konulması, vasiye mahkeme kararı tebliğ edilerek tüm bu eksikliklerin giderilmesinden sonra gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, .../05/2019 gününde oy birliğiyle karar verildi.
