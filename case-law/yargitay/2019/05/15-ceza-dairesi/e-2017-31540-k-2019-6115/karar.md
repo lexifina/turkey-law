@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/31540 E. , 2019/6115 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından sanıkların beraatine ilişkin hükümler katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık ...'in şirket yöneticisi, sanık ... ve ...'in sigortalısı olduğu .... Tem. Mad. San. Ve Tic. Ltd Şti'nde 2013 yılında kurum tarafından yapılan denetim ile şirketin 2010 yılı Ocak ayından sonra işçilerin tümünün işten çıkarıldığı, işyeri faaliyetine sonlandırdığı halde sanıklardan ...'in 16.10.2010 - 08.03.2010, ...'in de 16.01.2010 - 20.12.2010 tarihleri arasında iş yerinde çalışıyormuş gibi gösterdiği, işe giriş ve çıkış bildirgelerinin SGK'na bildirildiği, bazı sanıklar tarafından sağlık harcalamaları nedeniyle kurumu zarara uğrattıklarının iddia edildiği somut olayda; sanıkların suç kastı ile hareket etmediklerine dair savunmalarının aksinin ispatlanamadığı, bildirimin muhatap olan SGK İl Müdürlüğü'nce kolaylıkla ve rahatlıkla tahkik edilerek doğru olup olmadığını araştırılabileceği, bu şekilde bildirimin doğru olmadığının rahatlıkla tespit edilebileceği, bu bildirimin dolandırıcılığın yasal koşulu olan hile unsurunu içermediği, SGK'nun kendisine bildirilen işyeri ve işçileri denetleme yetkisinin bulunduğu gerekçelerine dayanan mahkemenin beraat yönünde kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre katılan vekilinin hatalı hüküm kurulduğuna ilişkin temyiz itirazlarının reddiyle beraat hükümlerinin ONANMASINA,22/05/2019 tarihinde oybirliğiyle karar verildi.
