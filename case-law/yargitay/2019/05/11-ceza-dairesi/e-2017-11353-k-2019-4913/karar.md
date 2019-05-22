@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2017/11353 E. , 2019/4913 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+... sayılı CMK'nin 231. maddesinin 8. fıkrasının son cümlesi hükmü uyarınca, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 19.12.2011 tarihinden, deneme süresi içinde işlenen ikinci suçun işlendiği 01.07.2012 tarihine kadar dava zamanaşımının durduğu kabul edilerek yapılan incelemede;
+1- Sanık hakkında... plaka sayılı çekici ve ... plaka sayılı römorka ait motorlu araç ... belgelerinin arka yüzündeki araç muayene işlemlerini sahte olarak düzenlemek sureti ile resmi belgede sahtecilik suçunu işlediği iddiası ile açılan kamu davasında; ayrıntıları Ceza Genel Kurulunun 14.10.2003 gün ve 232-250 sayılı, 09.10.2012 tarihli 2011/8-335 Esas ve 2012/1804 sayılı kararlarında da açıklandığı üzere, sahtecilik suçunun oluşabilmesi için belgenin nesnel olarak aldatıcılık niteliğinin bulunması ve keyfiyetin belgeden objektif olarak anlaşılması gerektiği; dosyada aslı bulunan suça konu sahte muayene işlemlerini içeren... plaka sayılı çekici ile ... plaka sayılı römarka ait motorlu araç ... belgeleri üzerinde heyetimizce yapılan incelemede; suça konu edilen aracın muayenesi bölümünde muayenenin yapıldığı tarihin bulunmadığı, yapılan sahteciliğin ilk bakışta kolaylıkla fark edildiği anlaşılmakla, suça konu sahtecilik fiillerinin mevcut haliyle aldatma niteliğinin bulunmadığı gözetilerek, yasal unsurları itibarıyla oluşmayan resmi belgede sahtecilik suçundan sanığın beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+2- Kabule göre de;
+a- Suça konu belgelerin aslının akıbeti hakkında karar verilmemesi,
+b- Gerekçeli karar başlığına suç tarihinin suç konusu belgelerin ele geçirildiği ve kullanıldığı “10.05.2009“ yerine “28.12.2006, 18.12.2007, 26.12.2008“ olarak yazılması,
+c- ... sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 Tarih, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı ... sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken ... sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 22.05.2019 tarihinde oy birliğiyle karar verildi.
