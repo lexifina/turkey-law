@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2019/2091 E. , 2019/11203 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+O yer Cumhuriyet savcısının temyiz isteminin sanık lehine olduğu anlaşılmakla yapılan incelemede;
+Sanığın eylemi nedeniyle müştekinin sol el 3. parmağında kırık ve aynı eklemde çıkık meydana gelecek şekilde yaralandığı olayda, müştekinin suçtan kaynaklanan maddi zararının sanık tarafından karşılanmak istendiğine ya da karşılandığına dair dosyaya yansıyan bir bilgi ya da belge bulunmadığı anlaşılmakla, sanık hakkında 5271 sayılı CMK'nin 231. maddesi gereğince hükmün açıklanmasının geri bırakılmasına karar verilmemesinde bir isabetsizlik görülmediğinden, tebliğnamedeki bozma görüşüne iştirak edilmemiştir.
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1) Sanığın eylemi nedeniyle müştekinin basit tıbbi müdahale ile giderilemeyecek şekilde yaralandığı olayda, sanık hakkında hüküm kurulurken, uygulama maddesinin 5237 sayılı TCK'nin 86/1. maddesi yerine TCK'nin 86/2. maddesi olarak hatalı gösterilmesi,
+2) Adli tıp kriterleri açısından kemik kırıklarının hayat fonksiyonlarına etkisinin hafif (1) ila ağır (6) derece şeklinde sınıflandırılması ve 5237 sayılı TCK'nin 87/3. maddesinde kemik kırığının hayat fonksiyonlarına etkisine göre cezanın en fazla (1/2) oranında artırılmasının öngörülmüş olması karşısında, müştekinin adli raporunda vücudundaki kemik kırığı ve çıkığının hayat fonksiyonlarına etkisinin hafif (1.) derece olduğunun belirtilmesine rağmen, TCK'nin 3. maddesine göre orantılılık ilkesine aykırı olarak sanığın cezasında (1/4)oranında artırım yapılması suretiyle fazla ceza tayini,
+3) Sanık ve müştekinin olayın çıkış sebebini ve gelişimini farklı şekilde anlattıkları, ilk haksız hareketin kimden kaynaklandığının şüpheye yer bırakmayacak şekilde belirlenemediği anlaşılmakla, şüpheli kalan bu halin sanık lehine değerlendirilerek, Yargıtay Ceza Genel Kurulunun 22.10.2002 tarih ve 2002/4-238 Esas - 367 sayılı Kararı uyarınca ve bu kararla uyumlu Ceza Dairelerinin yerleşmiş ve süreklilik gösteren kararlarında kabul edildiği üzere, 5237 sayılı TCK'nin 29. maddesi gereğince asgari seviyede haksız tahrik hükümlerinin uygulanmasını gerektirdiği gözetilmeden (1/2) oranında indirim yapılması suretiyle eksik ceza tayini,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ceza miktarı açısından CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınmasına, 22.05.2019 gününde oy birliğiyle karar verildi.
