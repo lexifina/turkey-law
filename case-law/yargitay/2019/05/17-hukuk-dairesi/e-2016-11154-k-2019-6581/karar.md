@@ -1,0 +1,18 @@
+17. Hukuk Dairesi 2016/11154 E. , 2019/6581 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda, kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davacı vekili ve davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Davacı vekili, müvekkili ...'in 15.02.2013 tarihinde yolcu olarak bindiği ... plaka sayılı aracın kaza yapması sonucu ağır yaralandığım, meydana gelen kazada davalıya zorunlu malî mesuliyet poliçesi ile sigortalı araç sürücüsünün asli ve tam kusurlu olduğunu, davalının yapılan başvuru üzerine poliçe teminatı kapsamında maluliyet tazminatı ödediğini ancak,uğranılan zararı telafi etmediğini beyanla, fazlaya dair haklar saklı tutularak şimdilik 5.000,00 TL'nın kaza tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsilini talep etmiştir.
+Davalı vekili ... plaka sayılı aracın şirketleri nezdinde zorunlu mali mesuliyet sigorta poliçesi ile sigortalı olduğunu, maluliyet halinde poliçe teminatının şahıs başına 250.000,00 TL'sı ile sınırlı olduğunu, sigortalı araç sürücüsünün kusuru oranında gerçek zarardan sorumlulukları bulunduğunu, davacının araçta hatır için taşınıp taşınmadığının tespiti gerektiğini, hatır için taşınması halinde hatır taşıması indirimi uygulanması gerektiğini beyanla davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre, davanın kabulü ile 21.964,63 TL'nin dava tarihinden itibaren yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş; karar, davacı vekili ve davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazası sonucu oluşan cismani zarar nedeniyle tazminat istemine ilişkindir.
+6098 sayılı Borçlar Yasasının, "Tazminatın belirlenmesi" üst başlıklı 51/1 maddesi ile (818 sayılı BK'nun 43.md.); Hâkimin, tazminatın kapsamını ve ödenme biçimini, durumun gereğini ve özellikle kusurun ağırlığını göz önüne alarak belirleyeceği hükme bağlanmıştır.
+Hatır taşıması bir kimseyi ücretsiz olarak ve bir karşılık almadan ve bir yararı bulunmadan taşıma halidir. Yani hatır için taşımada taşımanın karşılıksız olması veya alınan karşılığın önemsiz olması gerekir. Taşıma, işletenin veya sürücünün değil taşınanın yararına olmalıdır. Buna göre, hatır taşıması indirimi için kural olarak hatır taşıması şartlarının varlığı yeterlidir.
+Dairemiz uygulamalarına göre; desteğin hatır için taşınması durumunda % 20 oranında indirim yapılması gerektiği kabul edilmektedir.
+Somut olayda davacının arkadaşı olan sürücü ile birlikte ... mevkiinden Kayseri istikametine yolculuğu esnasında kazanın gerçekleştiği, taşımanın hatır taşıması olduğu anlaşılmakla Mahkemece, davacının yolcu olduğu gözetilerek, ıslah ile talep edilen miktar üzerinden % 20 oranında hatır taşıması indirimi yapılarak tazminatın belirlenmesi gerekirken, yazılı şekilde hüküm verilmiş olması doğru görülmemiştir.
+SONUÇ: Yukarıda(1) nolu bentte açıklanan nedenlerle davacı vekilinin tüm temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, aşağıda dökümü yazılı 15,20 TL kalan onama harcının temyiz eden davacıdan alınmasına, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 22/05/2019 gününde oybirliğiyle karar verildi.
