@@ -1,0 +1,8 @@
+17. Ceza Dairesi 2019/6055 E. , 2019/7876 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanıklar hakkında konut dokunulmazlığının ihlali ve mala zarar verme suçlarından verilen hükümler temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+Dairemizin 05/12/2018 tarih, 2016/13622 Esas ve 2018/15637 Karar sayılı ilamı ile, sanık ...’ın yüzüne karşı verilen kararın temyiz yolu başvuru süresi belirtilirken yanıltıcı ifade kullanıldığı ve sonrasında sanığa cezaevinde yapılan tebliğin ise 5271 sayılı CMK'nın 35/3. maddesine göre kararın okunup anlatılması gerekmesine rağmen gerekçeli kararın tebliğine ilişkin işlemlerin 5271 sayılı CMK'nın 35. maddesine uygun yapılmadığı, sanığın usule uygun tebligattan sonra temyiz etmesi halinde, temyiz dilekçesi eklenerek dosyanın ek tebliğname de düzenlenerek yeniden gönderilmesi için Yargıtay Cumhuriyet Başsavcılığı'na iadesine ilişkin karar verildiği, iade kararından sonra mahkemesince cezaevinde bulunan sanığa gerekçeli kararın tebliği için bulunduğu ceza infaz kurumuna müzekkere yazıldığı, sanık ...’a yapılan tebliğ ile sanığın temyiz talebinde bulunduğu, sanığın temyiz talebi üzerine Yargıtay Cumhuriyet Başsavcılığın’ca sanık ... hakkında ek tebliğname düzenlenmeksizin dosyanın Dairemize gönderildiği anlaşılmakla, sanık ... yönünden ek tebliğname düzenlendikten sonra incelenmek üzere dosyanın mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 22/05/2019 tarihinde oy birliğiyle karar verildi.
