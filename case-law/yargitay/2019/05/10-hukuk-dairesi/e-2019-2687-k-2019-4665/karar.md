@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2019/2687 E. , 2019/4665 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, bozma üzerine ilamında belirttiği gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Mahkemece, dava süresi içerisinde yenilenmediğinden HMK 'nın 150. maddesi gereğince davanın açılmamış sayılmasına dair hüküm kurarken vekalet ücretine dair bentte talep olmadığından vekalet ücreti konusunda karar verilmesine yer olmadığına dair karar verilmiştir.
+21.12.2011 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren Avukatlık Asgari Ücret Tarifesi’nin 7. maddesinin birinci fıkrasında, davanın açılmamış sayılmasına, delillerin toplanmasına ilişkin ara kararı gereğinin yerine getirilmesinden önce karar verilmesi durumunda Tarife’de yazılı ücretin yarısının, ara kararı gereğinin yerine getirilmesinden sonraki aşamada hükmedilmesi durumunda ise tamamının avukatlık ücreti olarak belirleneceği öngörülmüştür. Yine Hukuk Muhakemeleri Kanunu’nun 332/1. maddesinde yargılama giderlerine, mahkemece talep aranmaksızın resen hükmedileceği öngörülmüştür. İnceleme konusu davada mahkemece, vekil ile temsil olunan davalı Kurum yararına avukatlık ücretine hükmedilmesi gerekirken, yanılgılı değerlendirme sonucu davacı lehine vekalet ücretine hükmedilmiş olması usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesinin yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ : Hüküm fıkrasınına 4. bendin eklenerek “4-Avukatlık asgari ücret tarifesinin 7. maddesi gereğince belirlenen 2.725,00 TL vekalet ücretinin davacıdan alınarak kendini vekille temsil ettiren davalıya ödenmesine” cümlesinin yazılmasına, ve bu şekliyle hükmün DÜZELTİLEREK ONANMASINA, 22.05.2019 gününde oybirliğiyle karar verildi.
