@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2018/123 E. , 2019/6272 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık, resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve resmi belgenin düzenlenmesinde yalan beyan suçlarından katılan sanık ve sanıkların beraatine ilişkin hükümler, katılan vekili ve katılan sanık müdafi tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık muhasebeci ...'nin özürlü kadrosundan birinin çalıştırılması halinde gelir vergisi indiriminden faydalanabileceğini iş yeri sahibi katılan sanık ...'ya söylemesi üzerine sanık ...'in iş yerinde fiilen çalışmadığı halde, katılan sanık ...'nın bilgisi ve rızası dahilinde şirketinin muhasebe işlerini yapan sanık ... tarafından 31/08/2012 tarihinde SGK sistemi üzerinden sigortalı işe giriş bildirgesi düzenlendiği, 2012 yılı Aralık ayına kadar sigortalı olarak gösterildiği, bu şekilde nitelikli dolandırıcılık ve resmi belgenin düzenlenmesinde yalan beyan suçlarının işlendiği iddia edilen somut olayda;
+Suça konu iş yerinin gerçek bir iş yeri olması, işe giriş bildiriminde bulunulan kişinin isim ve adres bilgilerinin Sosyal Güvenlik Kurumu'na bildirilmiş olması, ilgili kurumun mevzuatı gereği söz konusu işyeri üzerinde denetim yetkisinin bulunması, sanıkların kurumun denetim imkanını ortadan kaldıracak mahiyette hileli bir hareketinin bulunmaması karşısında, sanıkların üzerine atılı nitelikli dolandırıcılık ve resmi belgenin düzenlenmesinde yalan beyan suçlarının oluşmadığı anlaşıldığından mahkemenin beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin sanıkların cezalandırılması gerektiği, katılan sanık müdafinin diğer sanıkların cezalandırılması gerektiğine ilişkin ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 23/05/2019 tarihinde oybirliğiyle karar verildi.
