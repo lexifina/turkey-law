@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2018/13712 E. , 2019/10491 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun .... maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalılardan ... vd. tarafından verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dairemizin ........2018 tarihli geri çevirme kararı üzerine gönderilen bilgi ve belgelerin incelenmesinde;
+Mahkemece gerekçeli kararın tebliğine ilişkin olarak davalılar ..., ..., ..., ..., ..., ..., ... ve ... çıkartılan tebligatların tümünün 07.05.2015 tarihinde aynı adreste bulunan ... imzasına tebliğ edildiği, ...'ın bahse konu tebligatlardaki imzanın kendisine ait olmadığını ileri sürerek ilgili posta memuru hakkında ... ... Başsavcılığına suç duyurusunda bulunduğu, soruşturma sonucunda posta memuru hakkında resmi belgede sahtecilik suçundan açılan ceza davasının halen ... .... Ceza Mahkemesi'nin 2017/57 E. sayılı dosyası ile derdest olduğu, adı geçen mahkemenin ........2018 tarihli celsesinde suça konu tebligat parçalarının asıllarının temyiz incelenmesi için Yargıtayda bulunan dosya içinde olduğu değerlendirildiğinden dosya aslı Yargıtaydan döndükten sonra bilirkişi incelemesi yaptırılması hususunda karar verilmek üzere duruşmanın talik edildiği anlaşımıştır.
+Bu itibarla, mahkemece posta memuru hakkında açılan ceza davasının sonuçlanması beklenerek ilgili Ceza Mahkemesince verilecek kararın kesinleşme şerhi ve tasdikli bir örneği ile birlikte dosyanın temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için mahkemesine GERİ ÇEVRİLMESİNE, .../05/2019 gününde oybirliğiyle karar verildi.
