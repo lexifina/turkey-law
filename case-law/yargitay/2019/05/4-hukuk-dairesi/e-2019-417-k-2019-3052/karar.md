@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2019/417 E. , 2019/3052 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 05/03/2015 gününde verilen dilekçe ile haksız fiil nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 24/10/2018 günlü kararın Yargıtayca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının yerinde bulunmayan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazına gelince;
+Dava, haksız fiil nedeniyle maddi ve manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+7139 sayılı Kanunun 6. maddesi ile 6200 sayılı Kanunun 49. maddesi uyarınca davalı ... harçtan muaf olduğundan davalının harçla sorumlu tutulması doğru değildir. Ne var ki; bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden mahkeme kararının HUMK'un 438/7 maddesi uyarınca düzeltilerek onanması uygun görülmüştür.
+SONUÇ : Temyiz edilen kararın, yukarıda (2) numaralı bentte açıklanan nedenlerle, hüküm fıkrasının 2. ve 3. bentlerinin tümden silinerek yerlerine; “2-Davalı harçtan muaf olduğundan harç alınmasına yer olmadığına, davacı tarafından yatırılan 341,55 TL harcın karar kesinleştiğinde ve istek halinde davacıya iadesine”, “3-Davacı tarafından yapılan posta giderlerinden ibaret toplam 5.912,65 TL yargılama giderinin red ve kabul oranına göre 4.406,95 TL'sinin davalıdan tahsili ile davacıya verilmesine, kalan 1.505,70 TL'nin davacı üzerinde bırakılmasına” cümlelerinin yazılmasına, davalının diğer temyiz itirazlarının (1) numaralı bentte gösterilen nedenlerle reddi ile kararın düzeltilmiş bu biçimi ile ONANMASINA 23/05/2019 gününde oy birliğiyle karar verildi.
