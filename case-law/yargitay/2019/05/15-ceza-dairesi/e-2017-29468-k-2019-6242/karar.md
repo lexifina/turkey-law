@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/29468 E. , 2019/6242 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılığa teşebbüs
+HÜKÜM : CMK’nın 223/2-a maddesi uyarınca beraat
+
+Nitelikli dolandırıcılığa teşebbüs suçundan sanığın beraatine ilişkin hüküm, katılan kurum vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık ... hakkında risk inceleme işleminde kayıt altına alınan ... kulak küpe nolu hayvanın fiziki özelliklerinin hasar ihbarı yapılan hayvanın fiziki özelliklerinden farklı olduğu, sanığın sigortalanmamış bir hayvanı ölünce, katılan şirketten hasar tazminatı alabilmek için ölen hayvanın kulak numarası ile sigortalanmış sağlıklı hayvanın kulak numarasını değiştirdiği ve bu şekilde sanığın üzerine atılı sigorta bedelini almak maksadıyla dolandırıcılığa teşebbüs suçunu işlediği iddia olunan somut olayda; katılan kurum vekilinin beyanları, sanık savunması ve tüm dosya kapsamından, sanık ...'e ait ... kulak küpe numaralı hayvanın sigorta ettirilirken çekilen risk fotoğrafları ile ölen ve kulağında ... kulak küpesi bulunan hasarlı hayvanın fizik özelliklerinin basit bir inceleme ile açıkca belirlenebileceği, görüntülerdeki hayvanların birbirine benzediği gibi dolandırıcılık suçunun hile unsurunun somut olayda bulunmadığı, katılan kurum ile sanık arasındaki ihtilafın hukuki mahiyette olduğu ve dolandırıcılık suçunun yasal unsurlarının oluşmadığı gerekçesine dayanan mahkemenin kabulünde herhangi bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan kurum vekilinin sanığın suçunun sübut bulduğuna ilişkin ve yerinde görülmeyen sair temyiz itirazlarının reddiyle hükmün ONANMASINA, 23.05.2019 tarihinde oy birliğiyle karar verildi.
