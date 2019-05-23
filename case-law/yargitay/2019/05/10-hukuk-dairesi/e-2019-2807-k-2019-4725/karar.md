@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2019/2807 E. , 2019/4725 K.
+
+"İçtihat Metni"... adına Av.... ile 1- ... adına Av. ... 2- ... İnş. San. ve Tic. A.Ş. adına Av. ... arasındaki dava hakkında Seydişehir Asliye Hukuk (İş) Mahkemesinden verilen 12.05.2016 günlü 2014/118 E. - 2016/349 K. sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosyanın tetkikinde; davanın iş kazasının tespiti istemine ilişkin olduğu, davacının 4/a ve 4/b tescil kaydının bulunduğu anlaşılmakla, davacıya ait Bağ-Kur şahsi sicil dosyasının Sosyal Güvenlik Kurumundan celbi ile işbu dosyaya eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalı Kurum vekilinin temyiz itirazlarının bu noksanlık giderilip dosyanın gönderilmesinden sonra incelenmesine, 23.05.2019 gününde oybirliğiyle karar verildi.
