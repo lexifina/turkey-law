@@ -1,0 +1,9 @@
+14. Hukuk Dairesi 2018/4427 E. , 2019/4740 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki ortaklığın giderilmesi davasından dolayı mahal mahkemesinden verilen hüküm davalı ... tarafından temyiz edilmekle dosya incelendi, gereği düşünüldü:
+-K A R A R-
+7201 sayılı Tebligat Kanununun 25. maddesinde yabancı memlekette tebligat usulü düzenlenmiştir. Anılan madde hükmüne göre “Yabancı memlekette tebliğ o memleketin salahiyetli makamı vasıtasıyla yapılır. Bunun için anlaşma veya o memleket kanunları müsait ise, o yerdeki Türkiye siyasi memuru veya konsolosu tebligat yapılmasını salahiyetli makamdan ister. Kendisine tebliğ yapılacak kimse Türk vatandaşı olduğu takdirde tebliğ o yerdeki Türkiye siyasi memuru veya konsolosu vasıtasıyla da yapılabilir. Yabancı memleketlerde bulunan kimselere tebliğ olunacak evrak, tebligatı çıkaran merciin bağlı bulunduğu vekâlet vasıtasıyla Dışişleri Bakanlığına, oradan da memuriyet havzası nazarı itibare alınarak ilgili Türkiye Elçiliğine veya Konsolosluğuna gönderilir. Şu kadar ki, Dışişleri Bakanlığının aracılığına lüzum görülmeyen hallerde tebligat evrakı, ilgili Bakanlıkça doğrudan doğruya o yerdeki Türkiye Büyükelçiliğine veya Başkonsolosluğuna gönderilebilir.”
+Mahkemece, gerekçeli kararın, davalılar İsmihan Yıldırım, ... ve ...'a tebliği için yurtdışı adresleri itibariyle tebligatlar çıkarıldığı, ancak tebliğin yapıldığına ilişkin dosya arasında herhangi bir bilgi ve belge bulunmadığı anlaşıldığından, adı geçen davalılara çıkarılan bu tebligatların akıbetinin araştırılarak tebliğ yapılmışsa buna ilişkin belgelerin ilgili merciden temin edilerek dosyaya eklenmesi; tebliğ yapılamamışsa, yurtdışı adreslerine 7201 sayılı Tebligat Kanununun 25/A maddesi uyarınca usulüne uygun şekilde gerekçeli kararın tebliği sağlanarak temyiz süresinin dolması da beklendikten sonra Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE, 23.05.2019 tarihinde oybirliğiyle karar verildi.
