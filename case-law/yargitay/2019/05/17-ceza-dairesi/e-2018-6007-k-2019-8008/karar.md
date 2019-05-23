@@ -1,0 +1,17 @@
+17. Ceza Dairesi 2018/6007 E. , 2019/8008 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, banka ve kredi kartlarının kötüye kullanılması
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık ... hakkında hırsızlık, konut dokunulmazlığının ihlali ve banka veya kredi kartlarının kötüye kullanılması suçlarından verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+I-Sanık hakkında konut dokunulmazlığının ihlali ve banka veya kredi kartlarının kötüye kullanılması suçundan verilen hükümlerin temyiz incelemesinde;
+5271 sayılı CMK'nun 231. maddesi uyarınca verilen "Hükmün açıklanmasının geri bırakılmasına" ilişkin kararlara karşı, itiraz yolu açık olup, temyiz olanağı bulunmadığından, sanığın bu konudaki temyiz isteğinin 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 317. maddesi gereğince tebliğnameye uygun olarak REDDİNE, aynı maddenin 2. fıkrasına göre itirazı incelemeye yetkili ve görevli mahkemeye iletilmek üzere, dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına İADESİNE,
+II-Sanık hakkında hırsızlık suçundan kurulan hükmün temyiz incelemesine gelince;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz sebepleri de yerinde görülmemiştir.
+Ancak;
+1-Gerekçeli kararda yargılama giderlerine ilişkin kısmın kısa karardan farklı olarak dosya içeriğiyle uyumsuz sanıklara ve yargılama giderlerine ilişkin olması sebebiyle dosya ile hüküm arasında çelişki oluşturulması,
+2-Sanığın cezai ehliyet araştırması için yapılan adli rapor giderlerinin yargılama gideri olarak yükletilmesine karar verilmesi suretiyle Avrupa İnsan Hakları Sözleşmesi'nin 6/3-c maddesindeki düzenlemeye aykırı davranılması,
+3-Hükümden sonra T.C. Anayasa Mahkemesinin, TCK'nun 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nun 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+
+Bozmayı gerektirmiş, sanık ...'ın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle isteme aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından yargılama giderlerine ilişkin kısmın çıkarılması ile T.C. Anayasa Mahkemesinin, TCK'nun 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; TCK'nun 53. maddesinin uygulanmasına ilişkin olan kısmın hükümden çıkarılması ile yerine "TCK'nun 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" ve ‘Budava için yapılan 2 davetiye bedeli 16,00 TL yargılama giderinin 6183 sayılı Kanun'un 106/1. maddesinde belirlenen miktar dahilinde olması nedeniyle Devlet Hazinesi'ne yüklenmesine” cümlesi eklenmek suretiyle, diğer usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 23.05.2019 tarihinde oybirliğiyle karar verildi.
