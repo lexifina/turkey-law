@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 2. Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 2. Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "esas_no": "2019/81",
+  "karar_no": "2019/41",
+  "decision_date": "2019-05-23",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=508274800",
+  "source_id": "508274800",
+  "source_sha256": "cb6f3f6058bb595aec654130daf34d4503391697de3ec804398b124a4c8f4911",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:508274800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
