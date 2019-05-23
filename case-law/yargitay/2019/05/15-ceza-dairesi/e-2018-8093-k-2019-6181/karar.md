@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2018/8093 E. , 2019/6181 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK’nın 155/2, 62, 52, 51. maddeleri uyarınca mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Suç tarihinin gerekçeli karar başlığında, "25/06/2008" olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Sanığın, katılan şirketle finansal kiralama sözleşmesi imzalayarak 1 adet balya makinası kiraladığı, kira borcunun ödenmemesi sebebiyle kiralanan malın iadesi istendiğinde suça konu malı iade etmeyip uhdesinde tutarak haksız yarar sağladığı, bu suretle hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda;
+Mülga 3226 sayılı Finansal Kiralama Kanunu'ndaki sözleşmeden doğan davaların ticari dava niteliğinde bulunduğu yönündeki 31. madde hükmüne benzer bir düzenlemenin inceleme tarihinde yürürlükte bulunan 6361 sayılı Finansal Kiralama, Faktoring ve Finansman Şirketleri Kanunu’nda yer almaması ve finansal kiralama sözleşmesinin tarafı konumunda bulunan sanığın suça konu malı ticari bir işletmenin faaliyetleri çerçevesinde kiralamamış olduğunun anlaşılması karşısında; eylemin şikayete tabi olan ve 5237 sayılı TCK’nın 155/1. maddesinde düzenlenen güveni kötüye kullanma suçunu oluşturduğu, suç tarihinin ihtarnamenin sanığa tebliğ edildiği 22/04/2008 tarihinden itibaren kendisine verilen 63 günlük sürenin sona erdiği 25/06/2008 tarihi olup, katılan şirket vekilinin sanık hakkında suç tarihinden itibaren 6 aylık yasal şikayet süresi geçtikten sonra 03/02/2010 tarihinde şikayetçi olduğu dikkate alındığında, 5237 sayılı TCK’nın 73/1-2 ve 5271 sayılı CMK’nın 223/8 maddeleri gereğince sanık hakkında güveni kötüye kullanma suçundan süresinde şikayette bulunulmaması nedeni ile düşme kararı verilmesi gerekirken, suç vasfında hataya düşülerek yazılı şekilde hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine hükmedilmesi,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca sair yönleri incelenmeyen hükmün BOZULMASINA, 23/05/2019 tarihinde oybirliğiyle karar verildi.
