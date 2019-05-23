@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2017/4613 E. , 2019/6625 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Her iki sanık hakkında; 5237 sayılı TCK'nın 66/1-e maddesi uyarınca düşme
+
+2863 sayılı Kanuna aykırılık suçundan sanıklar hakkında açılan davanın zamanaşımı nedeniyle düşmesine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan vekilince ibraz olunan 22/02/2017 havale tarihli temyiz dilekçesinin “sanıklar” kısmına sadece ... ile ...'in isimlerinin yazılmış, sanık ...'in isminin yazılmamış olması karşısında, katılan vekilinin temyiz isteminin, sanıklar ... ve ... hakkındaki hükme yönelik olduğu değerlendirilerek yapılan incelemede;
+“Mağdur” kavramı gibi kanunda açıkça tanımlanmamış olan “suçtan zarar görme” kavramının, gerek Ceza Genel Kurulu gerekse Özel Dairelerin yerleşmiş kararlarında, “suçtan doğrudan doğruya zarar görmüş bulunma hali” olarak anlaşılıp uygulandığı, buna bağlı olarak da dolaylı veya muhtemel zararların, davaya katılma hakkı vermeyeceğinin kabul edildiği, bu hususun, Ceza Genel Kurulunun 11/04/2000 gün ve 65-69, 22/10/2002 gün ve 234-366, 04/07/2006 gün ve 127-180, 03/05/2011 gün ve 155-80, 21/02/2012 gün ve 279-55, 15/04/2014 gün ve 599-190, 28/03/2017 gün ve 214-206 sayılı kararlarında, “dolaylı veya muhtemel zarar, davaya katılma hakkı vermez” şeklinde açıkça ifade edildiği ve Ceza Genel Kurulunun 25/03/2003 gün ve 41-54 sayılı kararında da “tazminat ödenmesi, itibar zedelenmesi ve güven kaybı” gibi dolaylı zararlara dayanarak kamu davasına katılmanın olanaklı olmadığının kabul edildiği anlaşılmakla;
+Mahkemece hakkında katılma kararı verilen İstanbul Büyükşehir Belediye Başkanlığının, 2863 sayılı Kanuna aykırılık suçundan zarar görmediğinden, anılan suçtan açılan davaya katılma ve tesis edilen hükmü temyiz etme hak ve yetkisinin bulunmaması karşısında, katılan vekilinin temyiz isteminin, 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 317. maddesi uyarınca isteme aykırı olarak REDDİNE, 23/05/2019 tarihinde oybirliğiyle karar verildi.
