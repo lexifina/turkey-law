@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/15082 E. , 2019/4677 K.
+
+"İçtihat Metni" ... adına Av. ... ile 1-... Başkanlığı adına Av. ... 2-... Temsilcisi ...aralarındaki dava hakkında ... 1. İş Mahkemesinden verilen 13/07/2016 günlü ve 2014/147 E. - 2016/524 K. sayılı hükmün, davalılardan Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Eldeki dosyada, gerekçeli kararın davalı ...’na adına ...’a çıkarıldığı ve taşınmış olması sebebiyle iade geldiği ve daha sonra adı geçen şahsın Mernis adresine yapılan tebliğde ise artık davalı apartmanda oturmadığı anlaşılmakla, gıyabi hükmün davalı ... yetkilisine usulüne uygun bir şekilde tebliği ile temyiz süresi geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesindeki düzenleme gereği, gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 23/05/2019 gününde oybirliğiyle karar verildi.
