@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/4606 E. , 2019/2472 K.
+
+"İçtihat Metni"Davacılar 1-... Yapı San. A.Ş. 2-... İnş. San. Tur. Mad. ve Tic. A.Ş. ile davalı ..., birleşen 2014/185 Esas sayılı davada davacı ... San. A.Ş. ile davalı ... arasındaki davadan dolayı ... 24. Asliye Hukuk Mahkemesince verilen 25.05.2017 gün ve 2016/73-2017/192 sayılı hükmü düzelterek onayan Dairemizin 05.07.2018 gün ve 2017/1862-2018/2928 sayılı ilamı aleyhinde asıl ve birleşen dosya davalısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE 492 sayılı Harçlar Kanunu'nun 13/j maddesi gereğince asıl ve birleşen dosya davalısından harç alınmasına yer olmadığına, HUMK’nın 442. maddesi hükmünce 315,00 TL para cezasının karar düzeltme isteyen asıl ve birleşen dosya davalısına yükletilmesine, 23.05.2019 gününde oybirliğiyle karar verildi.
