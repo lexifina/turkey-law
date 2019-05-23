@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/29426 E. , 2019/6247 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık suçundan sanığın beraatine ilişkin hüküm, katılan Sosyal Güvenlik Kurumu vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+10/10/1981 doğumlu sanık ... ile 15/03/1989 doğumlu mağdur ...'ın kardeş oldukları, sanığın hastalıkları nedeniyle tedavi görmesi gerektiği ancak suç tarihi itibariyle sosyal güvencesinin bulunmadığı, bu nedenle kardeşi olan mağdur ...'a ait nüfus cüzdanının fotokopisini alarak Şifa Üniversitesi Bornova Sağlık Uygulama ve Araştırma Merkezine müracaat ederek tedavisini yaptırdığı, çıkış işlemleri sırasında sanığın ibraz ettiği kimlik fotokopisindeki fotoğrafın sanığa benzememesi ayrıca nüfus cüzdanı fotokopisinde yazılı doğum tarihi ile sanığın görünümünün yaş itibariyle uyumsuz olması nedeniyle durumundan şüphelenildiği, sanıktan sorulduğunda kardeşine ait nüfus cüzdanı fotokopisini kullanmak suretiyle yatış yaptığını görevlilere anlattığı ve bu şekilde sanığın üzerine atılı kamu kurum ve kuruluşlarının zararına olarak, nitelikli dolandırıcılık suçunu işlediği iddia olunan somut olayda; katılanlar beyanı, sanık savunması ve tüm dosya kapsamından, sanığın üzerine atılı nitelikli dolandırıcılık suçunun yasal unsurları itibariyle oluşmadığı gerekçesine dayanan mahkemenin kabulünde herhangi bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan Sosyal Güvenlik Kurumu vekilinin suçun sübuta erdiğine ilişkin ve yerinde görülmeyen sair temyiz itirazlarının reddiyle hükmün ONANMASINA, 23.05.2019 tarihinde oybirliğiyle karar verildi.
