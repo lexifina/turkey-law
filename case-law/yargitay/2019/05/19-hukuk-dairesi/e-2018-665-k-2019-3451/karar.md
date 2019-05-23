@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2018/665 E. , 2019/3451 K.
+
+"İçtihat Metni"
+
+Davacı ....Hırd. Taah. Tic. vek. Av. Demet Sevimli ile davalı Yıl-Sel İnşaat Makina Çelik Konst. ..Ltd. Şti. vek. Av. ... arasında görülen dava hakkında ... Asliye Ticaret Mahkemesi’nden verilen 19.11.2015 gün ve 2014/532 E.-2015/928 K. sayılı hükmün düzeltilerek onanmasına ilişkin Dairemizin 11.10.2017 gün ve 2017/1818 E.-2017/6815 K. sayılı ilamına karşı taraf vekillerince süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- KARAR -
+(1)Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan taraf vekillerinin karar düzeltme istemlerinin reddine karar vermek gerekmiştir.
+(2)Dairemizin 11.10.2017 gün, 2017/1818 E.-2017/6815 K. sayılı yerel mahkeme hükmünün düzeltilerek onanmasına ilişkin ilamı incelendiğinde, ilk derece mahkemesi hükmünün davalı vekilinin temyizi ile düzeltilerek onanmasına karar verildiği halde, ilamda maddi hata yapılarak Yargıtay duruşması nedeniyle hükmolunan vekalet ücretinin davalıdan alınarak davacıya verilmesine şeklinde karar verildiği anlaşılmış olmakla, düzeltilerek onama ilamının sonuç bölümünün altıncı satırında yer alan “davalıdan alınarak davacıya verilmesine” ibaresinin ilamdan çıkartılarak yerine “davacıdan alınarak davalıya verilmesine” sözcük dizisinin eklenmesine ve ilamın bu şekilde düzeltilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıdaki (1) nolu bend uyarınca taraf vekillerinin karar düzeltme istemlerinin REDDİNE, (2) nolu bendde açıklanan nedenlerle 11.10.2017 gün, 2017/1818 E.-2017/6815 K. sayılı düzeltilerek onama ilamının sonuç bölümünün altıncı satırında yer alan “davalıdan alınarak davacıya verilmesine” ibaresinin ilamdan çıkartılarak yerine “davacıdan alınarak davalıya verilmesine” sözcük dizisinin eklenmesine ve ilamın bu şekilde DÜZELTİLMESİNE, 27,10'ar TL harç ve takdiren 384.00'er TL para cezasının karar düzeltme isteyen taraflardan alınarak Hazineye gelir kaydedilmesine, 23/05/2019 gününde oybirliğiyle karar verildi.
