@@ -1,0 +1,30 @@
+Ceza Daireleri Başkanlar Kurulu 2019/95 E. , 2019/132 K.
+
+"İçtihat Metni"Görevsizlik Kararı Veren
+Yargıtay Daireleri : 1 ve 8. Ceza Daireleri
+Mahkemesi :Ağır Ceza
+Sayısı : 198-98
+
+Sanık ... hakkında kasten yaralama ve 6136 sayılı Kanun'a aykırılık suçlarından açılan kamu davasında yapılan yargılama sonucunda Eyüp 1. Asliye Ceza Mahkemesince 17.03.2011 tarih ve 555-275 sayı ile sanığın eyleminin kasten öldürme suçuna teşebbüsü oluşturabileceği gerekçesiyle görevsizlik kararı verilmiş, dosyanın gönderildiği Bakırköy 7. Ağır Ceza Mahkemesince 15.09.2011 tarih ve 344-253 sayı ile yetkisizlik kararı verilmiş, İstanbul 5. Ağır Ceza Mahkemesince de 22.11.2011 tarih ve 354-344 sayı ile karşı yetkisizlik kararı verilmesi üzerine oluşan olumsuz yetki uyuşmazlığı Yargıtay 5. Ceza Dairesince 15.03.2012 tarih ve 1622-2145 sayı ile Bakırköy 7. Ağır Ceza Mahkemesinin yetkisizlik kararının kaldırılmasıyla son bulmuş olup yapılan yargılama sonucunda sanığın kasten yaralama ve 6136 sayılı Kanun'a aykırılık suçlarından mahkûmiyetine karar verilmiştir.
+Hükümlerin sanık müdafisi tarafından temyiz edilmesi üzerine dosyayı inceleyen Yargıtay 3. Ceza Dairesince 28.10.2015 tarih ve 26855-30079 sayı ile;
+"Dava konusu eylem için mahkeme kararındaki yasal nitelendirmeye ve uygulanan yasa maddelerine göre; mahkemece kurulan hükme yönelik temyiz itirazlarının incelenmesi 28.06.2014 tarihinde Resmi Gazetede yayınlanarak yürürlüğe giren 6545 sayılı Yasa'nın 31. maddesi ile değişik Yargıtay Kanunu'nun 14. maddesi uyarınca Yüksek Yargıtay 8. Ceza Dairesine ait bulunduğu," gerekçesiyle görevsizlik kararı verilmiştir.
+Dosyanın gönderildiği Yargıtay 8. Ceza Dairesince 20.03.2017 tarih ve 15514-2856 sayı ile 6136 sayılı Kanun'a aykırılık suçundan verilen mahkûmiyet hükmünün onanmasına, kasten yaralama suçundan verilen mahkûmiyet hükmünün ise bozulmasına karar verilmiştir.
+Bozmaya uyan Bakırköy 7. Ağır Ceza Mahkemesince 26.04.2018 tarih ve 198-98 sayı ile, sanığın kasten öldürmeye teşebbüsten mahkûmiyetine karar verilmiştir.
+Bu hükmün de sanık müdafisi tarafından temyiz edilmesi üzerine dosyanın gönderildiği Yargıtay 1. Ceza Dairesince 21.01.2019 tarih ve 4349-54 sayı ile;
+"Yargıtay Büyük Genel Kurulunun iş bölümünü düzenleyen 09.02.2018 tarihli ve 1 sayılı kararı uyarınca sanık ... hakkında bozma üzerine kurulan mahkûmiyet hükmüyle ilgili olarak temyiz inceleme görevi dosyayı daha önce inceleyerek hükmün bozulmasına karar veren Yargıtay Yüksek 8. Ceza Dairesine ait olduğu",
+Dosyanın gönderildiği Yargıtay 8. Ceza Dairesince de 25.02.2019 tarih ve 2182-2576 sayı ile;
+"2797 sayılı Yargıtay Kanunu'nun 6545 sayılı Kanun'la değişik 14. ve eklenen geçici 13. maddeleri uyarınca; bir dairenin bozma ya da her ne suretle olursa olsun daire dışına gönderdiği ve kendi görev alanına girmeyen bir suça yeniden bakma zorunluluğu bu suçun dairenin temyiz inceleme görevine giren bir suç ile birlikte gelmesi durumunda söz konusu olacağı, yerel mahkemece kurulan ilk hükmün Dairemizce bozulmasına karar verilmiş ise de, bozma sonrası temyize konu olan kasten öldürmeye teşebbüs suçundan kurulan mahkûmiyet hükmüne, tebliğname tarihi, temyizin kapsamına ve Yargıtay Birinci Başkanlık Kurulu'nun 21.02.2018 günlü Resmî Gazete'de yayımlanan 09.02.2018 günlü ve 2018/1 sayılı kararının Ceza Daireleri İş bölümüne ilişkin ortak hükümlerin 6. fıkrası uyarınca, temyiz inceleme görevi Yargıtay Yüksek 1. Ceza Dairesine ait olduğu"
+Gerekçesiyle karşılıklı görevsizlik kararları verilmiştir.
+Ceza Daireleri Başkanlar Kurulu yerine sehven Özel Daireye gönderilen dosya, Yargıtay 1. Ceza Dairesince 01.04.2019 tarih ve 835-1930 sayı ile; oluşan olumsuz görev uyuşmazlığının çözümlenmesi için Yargıtay Birinci Başkanlığına gönderilmekle, Ceza Daireleri Başkanlar Kurulunca değerlendirilmiş ve açıklanan gerekçe ile karara bağlanmıştır.
+CEZA DAİRELERİ BAŞKANLAR KURULU KARARI
+Yargıtay 1 ve 8. Ceza Daireleri arasında oluşan ve çözümlenmesi gereken uyuşmazlık; temyiz incelemesinin hangi Özel Dairece yapılması gerektiğinin belirlenmesine ilişkindir.
+2797 sayılı Yargıtay Kanunu'nun Ceza Dairelerinin görevlerini düzenleyen 14. maddesinin üçüncü fıkrasının 28.06.2014 tarihli ve 29044 sayılı Resmî Gazete'de yayınlanarak yürürlüğe giren 6545 sayılı Kanun'un 31. maddesiyle değişik (a) bendinde; "Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır." hükmüne yer verilmiştir.
+2797 sayılı Yargıtay Kanunu'nun 6110 sayılı Kanun'la değişik 14. maddesi uyarınca hazırlanıp 01.03.2018 tarihinde yürürlüğe giren ve tebliğname tarihi itibarıyla uygulanması gereken 09.02.2018 tarihli ve 2018/1 sayılı iş bölümünün; "Yargıtay Ceza Daireleri İş Bölümü Ortak Hükümler" kısmının 5. maddesinde ise;
+"Daha önce başka dairelerde görülmekte olup da dairesi değiştirilen dava dosyaları tekrar Yargıtay’a gelmesi halinde mevcut hâlleriyle ilgili daireye/dairelere gönderilir ve bu dairece sonuçlandırılır." hükmü getirilmiştir.
+28.11.2018 olan tebliğname tarihi itibarıyla uygulanması gereken 09.02.2018 tarihli ve 2018/1 sayılı iş bölümünün 5. maddesinde belirtilen "ilgili daire" kavramından bu iş bölümüne göre görevli olan dairenin anlaşılması gerekmektedir.
+İncelemeye konu dosyada, Yerel Mahkemece kurulan ilk hükmün, Yargıtay 8. Ceza Dairesince bozulmasına karar verilmiş ise de bozma sonrası yapılan yargılama sonucunda sanık hakkında kasten öldürme suçuna teşebbüsten mahkûmiyet hükmü kurulmuş olup bu hükme yönelik temyiz incelemesinin anılan suça ilişkin temyiz davalarına bakmakla yetkili ve görevli olan Yargıtay 1. Ceza Dairesince yapılması gerekmektedir.
+Bu itibarla, Yargıtay 8. Ceza Dairesinin görevsizlik kararı isabetli bulunduğundan, Yargıtay 1. Ceza Dairesinin görevsizlik kararının kaldırılmasına ve dosyanın anılan daireye gönderilmesine karar verilmelidir.
+SONUÇ:
+Açıklanan nedenlerle;
+1- Yargıtay 1. Ceza Dairesinin 21.01.2019 tarihli ve 4349-54 sayılı görevsizlik kararının KALDIRILMASINA,
+2- Dosyanın Yargıtay 1. Ceza Dairesine GÖNDERİLMESİNE, 23.05.2019 tarihinde oy birliğiyle karar verildi.
