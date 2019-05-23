@@ -1,0 +1,30 @@
+Ceza Daireleri Başkanlar Kurulu 2019/27 E. , 2019/64 K.
+
+"İçtihat Metni"Görevsizlik Kararı Veren
+Yargıtay Daireleri : 4 ve 3. Ceza
+Mahkemesi :Asliye Ceza
+Sayısı : 546-77
+
+Sanık ... hakkında kasten yaralama suçundan açılan kamu davasında yapılan yargılama sonucunda Boyabat (Kapatılan) Sulh Ceza Mahkemesince 17.11.2011 tarih ve 60-308 sayı ile; sanığın aynı suçtan mahkûmiyetine karar verilmiştir.
+Hükmün sanık tarafından temyiz edilmesi üzerine dosyayı inceleyen Yargıtay 4. Ceza Dairesince 03.06.2014 tarih ve 14129-19749 sayı ile bozulmasına karar verilmiştir.
+Bozmaya uyularak yapılan yargılama sonucunda Boyabat Asliye Ceza Mahkemesince 18.06.2015 tarih ve 326-323 sayı ile; sanığın kasten yaralama suçundan mahkûmiyetine karar verilmiştir.
+Bu hükmün de sanık tarafından temyiz edilmesi üzerine dosyayı inceleyen Yargıtay 4. Ceza Dairesince 05.06.2017 tarih ve 9708-16748 sayı ile bozulmasına karar verilmiştir.
+Bozmaya uyularak yapılan yargılama sonucunda Boyabat Asliye Ceza Mahkemesince 18.01.2018 tarih ve 546-77 sayı ile; sanığın kasten yaralama suçundan mahkûmiyetine karar verilmiştir.
+Bu hükmün de sanık tarafından temyiz edilmesi üzerine Yargıtay 4. Ceza Dairesince 09.07.2018 tarih ve 4264-13666 sayı ile;
+"Hükümde kabul edilen eyleme, Yargıtay Kanununun 14. maddesi ile Yargıtay Büyük Genel Kurulunun 21/02/2018 tarihli ve 30339 sayılı Resmî Gazetede yayımlanarak, yayımı izleyen ay başından itibaren yürürlüğe giren 09/02/2018 tarih ve 2018/1 sayılı iş bölümü kararının Yargıtay Ceza Daireleri İş Bölümü ortak hükümler kısmında yer alan "Ceza Daireleri, yürürlük tarihinden önce kendisine gelen ve daha önceden gelip de bozma ya da her ne suretle olursa olsun daire dışına gönderilen işleri sonuçlandırır. İşin birden fazla dairece temyiz incelemesinin yapıldığı hallerde ise temyiz incelemesi, işi daire dışına en son gönderen dairece yapılır. Daha önce başka dairelerde görülmekte olup da dairesi değiştirilen dava dosyaları tekrar Yargıtay’a gelmesi halinde mevcut hâlleriyle ilgili daireye/dairelere gönderilir ve bu dairece sonuçlandırılır" şeklindeki düzenlemeye, Yargıtay Ceza Daireleri Başkanlar Kurulunun 2017/388 ve 2018/25 sayılı kararlarında belirtildiği üzere; bir dairenin bozma ya da her ne suretle olursa olsun daire dışına gönderdiği ve kendi görev alanına girmeyen bir suça yeniden bakma zorunluluğu, bu suçun dairenin temyizen inceleme görevine giren suç ile birlikte geri gelmesi durumunda söz konusu olmasına göre, işin incelenmesi Yargıtay 3. Ceza Dairesinin görevine girdiği",
+Dosyanın gönderildiği Yargıtay 3. Ceza Dairesince de 28.01.2019 tarih ve 5293-1279 sayı ile;
+"Yüksek Yargıtay 4. Ceza Dairesinin 09.07.2018 tarihli ve 2018/4264 Esas - 2018/13666 Karar sayılı kararı ile Dairemizin görevli olduğundan bahisle görevsizlik kararı verilmiş ise de; Yargıtay 4. Ceza Dairesinin 03.06.2014 tarih, 2014/14129 Esas ve 2014/19749 sayılı kararı ile ve yine Yargıtay 4. Ceza Dairesinin 05.06.2017 tarih 2016/9708 Esas ve 2017/ 16748 sayılı kararı ile iki kez bozma kararı verdiği temyizin kapsamına ve tebliğname tarihine göre, mahkemece kurulan hükme yönelik temyiz itirazlarının incelenmesi görevi, 28/06/2014 tarihinde Resmi Gazete’de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 31. maddesi ile değişik 2797 sayılı Yargıtay Kanunu'nun 14. maddesi ve Yargıtay Büyük Genel Kurulunun 21.02.2018 tarihli Resmi Gazete’de yayımlanarak 01.03.2018 tarihinde yürürlüğe giren 09.02.2018 tarihli ve 2018/1 sayılı kararı uyarınca daha önce bozma kararları veren Yüksek Yargıtay 4. Ceza Dairesine ait bulunduğu"
+Gerekçesiyle karşılıklı görevsizlik kararları verilmiştir.
+Oluşan olumsuz görev uyuşmazlığının çözülmesi için Yargıtay Birinci Başkanlığına gönderilen dosya, Ceza Daireleri Başkanlar Kurulunca değerlendirilmiş ve açıklanan gerekçe ile karara bağlanmıştır.
+CEZA DAİRELERİ BAŞKANLAR KURULU KARARI
+Yargıtay 4 ve 3. Ceza Daireleri arasında oluşan ve çözülmesi gereken uyuşmazlık, temyiz incelemesinin hangi Özel Dairece yapılması gerektiğinin belirlenmesine ilişkindir.
+
+2797 sayılı Yargıtay Kanunu'nun Ceza Dairelerinin görevlerini düzenleyen 14. maddesinin üçüncü fıkrasının 28.06.2014 tarihli ve 29044 sayılı Resmi Gazete'de yayınlanarak yürürlüğe giren 6545 sayılı Kanun'un 31. maddesi ile değişik (a) bendinde; "Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır" hükmüne yer verilmiştir.
+2797 sayılı Yargıtay Kanunu'nun 6110 sayılı Kanun'la değişik 14. maddesi uyarınca hazırlanıp 01.03.2018 tarihinde yürürlüğe giren ve tebliğname tarihi itibarıyla uygulanması gereken 09.02.2018 tarihli ve 2018/1 sayılı iş bölümünün; "Yargıtay Ceza Daireleri İş Bölümü Ortak Hükümler" kısmının beşinci maddesinde;
+"Daha önce başka dairelerde görülmekte olup da dairesi değiştirilen dava dosyaları tekrar Yargıtay’a gelmesi halinde mevcut hâlleriyle ilgili daireye/dairelere gönderilir ve bu dairece sonuçlandırılır." hükmü getirilmiştir.
+İncelemeye konu dosyada, Yerel Mahkemece kurulan hükmün, Yargıtay 4. Ceza Dairesince bozulmasına karar verilmiş ise de 11.06.2018 olan tebliğname tarihi itibarıyla uygulanması gereken 09.02.2018 tarihli ve 2018/1 sayılı iş bölümünün 5. maddesinde belirtilen "ilgili daire" kavramından bu iş bölümüne göre görevli olan dairenin anlaşılması gerektiği, bozmadan sonra da Yerel Mahkemece sanık hakkında kurulan mahkûmiyet hükmünün kasten yaralama suçuna yönelik olduğu anlaşıldığından, bu hükmü temyizen inceleme görevi anılan suça ilişkin temyiz davalarına bakmakla yetkili ve görevli olan Yargıtay 3. Ceza Dairesine aittir.
+Bu itibarla, Yargıtay 4. Ceza Dairesinin görevsizlik kararı isabetli bulunduğundan, Yargıtay 3. Ceza Dairesinin görevsizlik kararının kaldırılmasına ve dosyanın anılan daireye gönderilmesine karar verilmelidir.
+SONUÇ:
+Açıklanan nedenlerle;
+1- Yargıtay 3. Ceza Dairesinin 28.01.2019 tarihli ve 5293-1279 sayılı görevsizlik kararının KALDIRILMASINA,
+2- Dosyanın Yargıtay 3. Ceza Dairesine GÖNDERİLMESİNE, 23.05.2019 tarihinde oy birliğiyle karar verildi.
