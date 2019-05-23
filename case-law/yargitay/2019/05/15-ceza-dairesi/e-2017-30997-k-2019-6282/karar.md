@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/30997 E. , 2019/6282 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : Beraat (ayrı ayrı)
+
+Nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından sanığın beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığa ve sanığın kardeşi olan şikayetçi ...’e, ölen anneleri nedeniyle ölüm aylığı bağlandığı, şikayetçi ...’ün evlenmesi üzerine, sanığın, şikayetçinin bilgisi dışında katılan kuruma şikayetçi adına sahte imza ile düzenlediği dilekçeler gönderdiği, farklı tarihlerde gönderdiği bu dilekçelerde evlendiğinden dolayı annesinden aldığı yetim aylığının tarafına düşen miktarının bundan sonra kardeşi ...'e ödenmesi ve evlilik parası istemediğine yönelik beyanda bulunmak suretiyle katılan ... aldatıp 3.600 TL haksız yarar sağladığı, bu suretle nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarını işlediğinin iddia edildiği olayda; sanık savunmaları, katılan beyanları, bilirkişi raporu, katılan kurumdan gelen cevabi yazılar ile SGK kayıtları ve tüm dosya kapsamına göre; sanığın, üzerine atılı nitelikli dolandırıcılık suçunun yasal unsurlarının oluşmadığı ve resmi belgede sahtecilik suçunu işlediğine dair mahkumiyetine yeterli, her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı gerekçelerine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, sanığa yüklenen nitelikli dolandırıcılık suçunun yasal unsurlarının oluşmadığı ve resmi belgede sahtecilik suçunun ise sanık tarafından işlendiğinin sabit olmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin sanığın atılı suçları işlediğinin sabit olduğuna ve eksik incelemeye ilişkin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 23/05/2019 tarihinde oybirliğiyle karar verildi.
