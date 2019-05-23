@@ -1,0 +1,36 @@
+T.C. BAKIRKÖY 1. FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+ESAS NO : 2017/218
+KARAR NO : 2019/191
+
+DAVA : Tecavüzün Tespiti, Önlenmesi, Maddi-Manevi Tazminat
+DAVA TARİHİ : 15/04/2017
+KARAR TARİHİ : 23/05/2019
+KARAR YAZIM TARİHİ : 19/06/2019
+Davacı vekili tarafından, davalı aleyhinde açılan davanın, Mahkememizde yapılan açık yargılaması sonunda :
+GEREĞİ DÜŞÜNÜLDÜ :
+DAVA ; Davacı vekili dava dilekçesi ile, müvekkilinin dünyaca meşhur "......" markası ve ilgili şekil, logo, yazı, sözcük vs.'nin Enstitüsü bünyesinde tescilli hak sahibi olduğunu, "......" markasının tüm ürünlerinde taunmış hale getirdiğini, markasının kimliği, ayırt edici unsuru, logosu olan "......" kelimesi, yan şerit (form strip) şekli, sıçrayan kedi logosunun TPE nezdinde tescillendiğini, yan şerit şekil markalarının ......... ve başkaca numaralar ile tescilli olduğunu, ayrıca "......" markasının tanınmış lisesinde yer aldığını, yan şerit logosunun ise TPE tarafindan tanınmış marka olarak kabul edildiğini, ancak hal böyle iken, davalı tarafından ticareti yapılan ayakkabıların müvekkili adına tescilli markalara tecavüz teşkil ettiğini ve davalının bu yolla haksız kar elde ettiğini, davaya konu davalı yana ait ayakkabılarla, müvekkiline ait orijinal ayakkabılar karşılaştırıldığında, iltibasın var olduğu hususunun ortada olduğunu, davalı yana ait ürünlerde müvekkili adına tescilli yan şerit (form strip) şeklinin aynen kullanıldığını, bu durumun ayrıca tüketiciler nezdinde algı yanılmasına sebebiyet verdiğini iddia ederek, davalı eyleminin marka tecavüzü olarak tespitini, önlenmesini, (piyasadan toplatılması, internet sitesinden kaldırılması gümrük alanlarından toplatılması vs.), fazlaya ilişkin haklarını saklı tutarak şimdilik 1.000,00 TL maddi ve 5.000,00 TL manevi tazminatın, dava tarihinden itibaren faizi ile birlikte davalıdan tahsilini talep ve dava etmiş, davacı vekili bilahare 10/07/2018 tarihli dilekçesi ile maddi tazminat talebini, 24.375 Euro+11.907,00 TL olarak ıslah etmiştir.
+CEVAP ; Davalı vekili cevap dilekçesi ile, davacının dava dilekçesinde yer verdiği 4 adet "....." markalı ayakkabı modelinde, davacının ...... sayılı 5 adet markaları ile ayırt edilemeyecek derecede benzerinin bilinçli ve kasıtlı olarak müvekkil tarafından kullanıldığını iddia etmekte olduğunu, ancak söz konusu "....." markalı ayakkabılarda, müvekkili şirket tarafından şirketin en büyük hissedarı ve yönetim kurulu başkanı olan ..... adına .... sayı ile tescil edilmiş olan 25. Nolu emtialarda tescilli markayı kullanmakta olduklarını ve müvekkili kullanımının tescilli markalarına dayalı olduğunu, bu nedenle tecavüz iddialarının yerinde olmadığını savunarak, davanın reddine karar verilmesini istemiştir.
+DELİLLERİN DEĞERLENDİRMESİ VE GEREKÇE :
+Dava, davalının davacının marka hakkına tecavüzünün tespiti, önlenmesi ve maddi-manevi tazminat taleplidir.
+Marka tescil kayıtları celbedildikten ve ve taraf vekillerince de deliller sunulduktan sonra, dosyada iddia ve savunmaların değerlendirilmesi açısından bilirkişi incelemeleri yaptırılmıştır. Tüm dosya kapsamı, deliller ve birbirlerini doğrulayan bilirkişi raporlarına göre, davalı şirketin yetkilisi adına olduğu bildirilen ..... tescil numaralı şekil markasının koruma kapsamını aşar şekilde davacı adına tescilli ..... tescil numaralı şekil markası ile nihai tüketici nezdinde iltibasa sebebiyet verecek şekilde tescilli olduğu ayakkabı emtiasında kullanıp piyasaya sürdüğü, bu şekildeki eylemin davacı markasından doğan haklarına tecavüz teşkil ettiği anlaşılmakla, davacının davasınnı kısmen kabulü ile, davalının davacı adına tescilli .... tescil nolu şekil markasından doğan haklarına tecavüzün tespitine, bu markaya tecavüz oluşturan davalı ürününün piyasadan ve gümrüklerden toplatılmasına, internet sitelerinden kaldırılmasına karar vermek gerekmiştir. Davacının tercihine göre maddi tazminatı hesaplayan bilirkişi ...... tarafından düzenlenen ve dosya kapsamı ile uyumlu olan rapora göre, davacının isteyebileceği maddi tazminat tutarının (lisans bedeli) 11.907,00 TL olduğu anlaşılmakla, davacının maddi tazminata yönelik talebinin bu tutar yönünden kabulü gerekmiştir. Davacı ayrıca asgari lisans bedeli üzerinden de talepte bulumuş ise de, markanın sadece bir üründe kullanılması, emsal lisans sözleşmelerinde ise ...... markalı tüm ürün çeşitleri ve markaları bakımından düzenlenmiş olması karşısında, bu yöndeki talebi yerinde görülmeyerek reddedilmiştir. Ayrıca davalının eylemi, davacının markadan doğan manevi haklarını da ihlal ettiğinden, ihlalin niteliği, tarafların ekonomik durumu, kullanılan ürün sayısı ve süresi ile manevi tazminatın amacı gözetilerek, talep edilen 5.000,00 TL manevi tazminat uygun görüldüğünden, manevi tazminata ilişkin talebin de kabulü gerekmiştir. Bu itibarla aşağıdaki hüküm kurulmuştur.
+H Ü K Ü M : Gerekçesi yukarıda açıklandığı üzere ;
+1-Davacının davasının KISMEN KABULÜNE, davalının davacı adına tescilli .... tescil nolu şekil markasından doğan haklarına tecavüzün tespitine, bu markaya tecavüz oluşturan davalı ürününün piyasadan ve gümrüklerden toplatılmasına, internet sitelerinden kaldırılmasına,
+Toplam 5.000,00 TL manevi tazminat ve 11.907,00 TL maddi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine,
+Karar kesinleştiğinde masrafı davalıdan alınarak hüküm özetinin ülke çapında yayınlanan 1 gazete ile ilanına, fazlaya dayalı talebin reddine,
+2-Karar tarihinde yürürlükte bulunan harçlar tarifesi gereğince hesaplanan, 102,47 TL peşin ve 2.488,63 TL ıslah harcı toplamı 2.591,10 TL harçtan, 1.154,92 TL ilam harcının mahsubu ile, 1.436,18 TL fazla harcın, karar kesinleştiğinde ve talebi halinde davacıya iadesine,
+3-Karar tarihininde yürürlükte bulunan avukatlık asgari ücret tarifesi gereğince hesaplanan 3.931,00 TL vekalet ücretinin, davalıdan alınarak davacıya verilmesine,
+4-Karar tarihininde yürürlükte bulunan avukatlık asgari ücret tarifesi gereğince manevi tazminat yönünden hesaplanan 3.931,00 TL vekalet ücretinin, davalıdan alınarak davacıya verilmesine,
+5-Karar tarihininde yürürlükte bulunan avukatlık asgari ücret tarifesi gereğince reddedilen maddi tazminat yönünden hesaplanan 9.651,05 TL vekalet ücretinin, davacıdan alınarak davalıya verilmesine,
+6-Davacı tarafından yapılan ve iade edilen harç mahsup edildikten sonra kalan 1.154,92 TL harç giderinin, davalıdan alınarak davacıya verilmesine,
+7-Davacı tarafından yapılan 412,00 TL tebligat-tezkere 3.000,00 TL bilirkişi ücreti olmak üzere toplam 3.412,00 TL.'nin, davanın kabul-red oranına 2.422,52 TL.'sinin, davalıdan alınarak davacıya verilmesine, bakiyesinin üzerinde bırakılmasına,
+8-Davalı tarafından yapılan 338,00 TL tebligat ve 2.800,00 TL bilirkişi ücreti olmak üzere 3.138,00 TL yargılama giderinin, davanın kabul-red oranına göre 910,02 TL.'sinin, davacıdan alınarak davalıya verilmesine, bakiyesinin üzerinde bırakılmasına,
+9-Talep halinde kararın taraf vekillerine tebliğine,
+7-Karar kesinleştiğinde kullanılmayan gider avansının ilgilisine iadesine,
+Taraf vekillerinin yüzlerine karşı verilen karar, kararın tebliğinden itibaren 2 hafta süre içerisinde İstanbul Bölge Adliye Mahkemesinde istinaf kanun yolu açık olmak üzere, açıkça okunup anlatıldı.23/05/2019
+
+Katip ...
+e-imzalıdır
+
+Hakim ...
+e-imzalıdır
