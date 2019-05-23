@@ -1,0 +1,13 @@
+9. Hukuk Dairesi 2019/4096 E. , 2019/11970 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davacı vekili tarafından istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+YARGITAY KARARI
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Fazla mesai ücreti, hafta tatili ücreti, ulusal bayram genel tatil ücreti alacaklarına uygulanan faiz başlangıç tarihi bakımından;
+Dairemizin 2017/27137 Esas sayılı bozma ilamına göre tümüne ihtarname ile oluşan temerrüt tarihinden itibaren faiz yürütülmesi gerekirken sadece dava dilekçesi ile talep edilen miktarlara ihtarname ile oluşan temerrüt tarihinden itibaren faiz yürütülmesi, ıslah ile artırılan kısımlara ise ıslah tarihinden 1 gün sonrasından itibaren faiz yürütülmesi hatalı olup, bozma sebebi ise de, bu yanlışlıkların düzeltilmesi yeniden yargılamayı gerektirmediğinden hükmün HMK.nun geçici 3/2. maddesi yollaması ile HUMK.nun 438/7. maddesi uyarınca düzeltilerek onanmasına karar verilmiştir. Sonuç:
+Hüküm fıkrasının 3,4 ve 5 numaralı bentlerinin tamamen çıkartılarak, yerlerine;
+“3-Tespit edilen 6.841,49 TL fazla çalışma ücreti alacağından takdiren %30 oranında indirim yapıldıktan sonra mevcut olduğu anlaşılan 4.789,04 TL fazla çalışma ücretinin, davalının ihtarname ile temerrüde düşürüldüğü tarih olan 08/11/2013 tarihinden itibaren işleyecek en yüksek banka mevduat faizi ile birlikte,
+4-Tespit edilen 728,56 TL ulusal bayram ve genel tatil ücreti alacağından takdiren %30 oranında indirim yapıldıktan sonra mevcut olduğu anlaşılan 509,99 TL ulusal bayram ve genel tatil ücretinin, davalının ihtarname ile temerrüde düşürüldüğü tarih olan 08/11/2013 tarihinden itibaren işleyecek en yüksek banka mevduat faizi ile birlikte,
+5-Tespit edilen 8.788,43 TL hafta tatili ücreti alacağından takdiren %30 oranında indirim yapıldıktan sonra mevcut olduğu anlaşılan 6.151,90 TL hafta tatili ücretinin, davalının ihtarname ile temerrüde düşürüldüğü tarih olan 08/11/2013 tarihinden itibaren işleyecek en yüksek banka mevduat faizi ile birlikte, DAVALIDAN ALINARAK DAVACIYA VERİLMESİNE,” bentlerinin yazılmasına, hükmün bu şekilde DÜZELTİLEREK ONANMASINA, Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 28.09.2018 tarih ve 2018/2 E. - 2018/8 K. sayılı İBK. uyarınca onama harcı alınmasına yer olmadığına, 23/05/2019 tarihinde oybirliği ile karar verildi.
