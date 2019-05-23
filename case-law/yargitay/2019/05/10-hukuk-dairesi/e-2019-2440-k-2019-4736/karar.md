@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2019/2440 E. , 2019/4736 K.
+
+"İçtihat Metni" Bölge Adliye Mahkemesi : Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+
+Dava, Alman rant sigorta rejimine giriş tarihi olan 18.11.1982 tarihinin Türkiye’de sigorta başlangıç tarihi olduğunun ve 01.04.2016 tarihinde yaşlılık aylığına hak kazandığının tespiti ile ödenmeyen aylıkların yasal faizi ile ödenmesine karar verilmesi istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalı Kurum vekili tarafından istinaf yoluna başvurulması üzerine, İzmir Bölge Adliye Mahkemesi 10. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+İzmir Bölge Adliye Mahkemesi 10. Hukuk Dairesince verilen kararın, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı Kurum vekilinin sair temyiz itirazlarının reddi gerekir.
+2-Mahkemece, süresinde ödenmeyen yaşlılık aylıkları nedeniyle, davalı Kurum'un faiz alacağı ile sorumlu tutulmasında bir isabetsizlik yok ise de, faizin başlangıç tarihi belirlenmesinde, Kurum'a tanınan 5510 sayılı Yasa'nın 42. maddesinde yazılı üç aylık işlem süresinin varlığı karşısında; Kurum'un, yaşlılık aylığı tahsis tarihini takip eden 3 aylık sürenin sonundan itibaren faiz alacağı ile sorumlu tutulması gerekirken, yazılı şekilde, yasal faize hükmolunması, usûl ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun ilgili maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ : İlk derece Mahkemesinin Hükmünün 4. fıkrasının silinerek yerine “...bağlanacak aylıkların, 01.07.2016 tarihi başlangıç kabul edilerek, her bir aylık için aylığa hak kazanılan tarihten itibaren yasal faizi ile davalıdan alınarak davacıya ödenmesine” sözcüklerinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, dosyanın kararı veren İlk derece Mahkemesine kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, 23.05.2019 gününde oybirliğiyle karar verildi.
