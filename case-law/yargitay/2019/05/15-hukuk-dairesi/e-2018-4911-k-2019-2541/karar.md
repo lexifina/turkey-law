@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/4911 E. , 2019/2541 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... arasındaki davadan dolayı ... 3. Asliye Hukuk Hakimliğince verilen 14.06.2016 gün ve 2015/264-2016/190 sayılı hükmü bozan Dairemizin 27.06.2018 gün ve 2017/48-2018/2738 sayılı ilamı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında ve özellikle davalı iş sahibi tarafından davacı da dahil firmalara gönderilen davet mektuplarında ek-1 olarak 2 adet teknik şartname gösterilmiş olup, yüklenicinin davet mektubu ve eki teknik şartnameleri inceleyip kabul ederek teklif verdiğinin ve şartnamelerin sözleşme eki olduğunun anlaşılmasına göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezası ile 92,50 TL red harcının karar düzeltme isteyen davacıya yükletilmesine, 27.05.2019 gününde oybirliğiyle karar verildi.
