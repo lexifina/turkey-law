@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2019/6205 E. , 2019/8198 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet, Beraat
+
+Manisa 6. Asliye Ceza Mahkemesinin 2015/391 Esas ve 2018/41 Karar sayılı ilamı ile hırsızlık suçundan verilen beraat hükmüne karşı, katılan vekilinin CMK'nun 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; İzmir Bölge Adliye Mahkemesi 8. Ceza Dairesince duruşma açılarak yapılan inceleme sonucu verilen 24/10/2018 tarih, 2018/383 Esas ve 2018/1725 Karar sayılı "Mahkumiyet" kararına karşı, sanık tarafından usulüne uygun olarak açılan temyiz davası incelenip görüşüldü;
+5271 sayılı CMK'nun 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanun'un 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanığın temyiz isteminin sanığın suçu işlemediğine, elde edilen delillerin yeterli olmadığına yönelik olduğu belirlenerek maddi vakıa denetimi gerektiren nedenler dışındaki sebeplere yönelik yapılan incelemede;
+Dosya içeriğine göre, sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, hakkında verilen mahkumiyete dair karar hukuka uygun bulunduğundan, sanık ...’in yerinde görülmeyen temyiz nedenlerinin reddiyle, CMK'nun 302/1. maddesi uyarınca, usul ve yasaya uygun olan Bölge Adliye Mahkemesi kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİNE, 27/05/2019 tarihinde oy birliğiyle karar verildi.
