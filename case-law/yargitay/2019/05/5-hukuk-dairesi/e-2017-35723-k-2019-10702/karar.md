@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2017/35723 E. , 2019/10702 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 5.Hukuk Dairesinin istinaf isteminin esastan reddi ile ilk derece mahkemesinin tescil, harç ve faize ilişkin bendinin düzeltilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi, davalı idare vekiline verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine, gerekçeli kararın hüküm fıkrasının tescil, harç ve faize ilişkin bendinin HMK'nun 353/1-b-2 maddesi uyarınca düzeltilmesine ilişkin hüküm davalı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki ... ili, ... ilçesi, ... Mahallesi, 26371 ada 6 parsel sayılı taşınmazın dava tarihindeki değerinin biçilmesinde ve alınan rapor uyarınca bedelinin tahsiline karar verilmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun bedel yönünden 6100 sayılı HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1-Davacılar ... hissesinde bulunan haciz ile ... hissesinde bulunan ipotek şerhinin hüküm altına alınan bedele yansıtılması gerektiğinin düşünülmemesi doğru olmadığı gibi,
+2-6100 sayılı HMK'nun 353/1-b-2 nolu bendinde "Yargılamada eksiklik bulunmamakla beraber, kanunun olaya uygulanmasında hata edilip de yeniden yargılama yapılmasına ihtiyaç duyulmadığı takdirde veya kararın gerekçesinde hata edilmiş ise düzelterek yeniden esas hakkında duruşma yapılmadan karar verileceği” düzenlenmiştir.
+Bu itibarla; Bölge Adliye Mahkemesince ilk derece mahkemesinden verilen kararın dava konusu taşınmazın Hazine adına tescil edilmesi gerekirken davalı idare adına tescil edilmesi, davalı idare harçtan muaf olduğu halde yargılama giderleri içinde aleyhe harca hükmedilmesi, hüküm altına alınan bedelin tamamına dava tarihinden itibaren faiz işletilmesi gerektiği yönlerinden yapılan düzeltmelerin yeniden esas hakkında hüküm kurulmak suretiyle yapılması gerektiği gözetilmeden, yazılı şekilde ilgili bentlerde düzeltme yapılması ile yetinilmesi,
+Doğru görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenle HMK'nun 371. maddesi uyarınca BOZULMASINA, 27/05/2019 gününde oybirliğiyle karar verildi.
