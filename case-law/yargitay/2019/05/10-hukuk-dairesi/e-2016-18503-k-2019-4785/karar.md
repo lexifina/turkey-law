@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2016/18503 E. , 2019/4785 K.
+
+"İçtihat Metni" ... adına Av. ... ile ... Temizlik Nakliye Turizm Güvenlik Sistemleri San. ve Tic. Ltd. Şti. adına Av. ... arasındaki dava hakkında Ankara 3. İş Mahkemesinden verilen 18.04.2016 günlü ve 2015/168 E- 2016/183 K. sayılı hükmün, temyizen incelenmesi davalı vekili tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+İnceleme konusu davada; 06.04.2005 tarihinde meydana gelen iş kazası sonucu yaralanan sigortalıya ödenen ilk peşin değerli gelirin bir kısmının Ankara 6. İş Mahkemesinin 2008/447 Esas, 2009/798 Karar sayılı, 16.12.2009 tarihli kararı ile hüküm altına alındığı, kararın Dairemizin 2010/3917 Esas, 2011/13238 Karar sayılı, 06.10.2011 tarihli ilamı ile onanarak kesinleştiği, bakiye alacak için iş bu davanın açıldığı anlaşılmıştır.
+Dosya içerisinde yapılan incelemede Ankara 6. İş Mahkemesinin 2008/447 Esas, 2009/798 Karar sayılı ilk rücu dosyası dosya arasında bulunamamıştır.
+Bu nedenle, Ankara 6. İş Mahkemesinin 2008/447 Esas sayılı dava dosyası Mahkemesi'nden celp edilerek, iş bu dosyaya eklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 27.05.2019 gününde oybirliğiyle karar verildi.
