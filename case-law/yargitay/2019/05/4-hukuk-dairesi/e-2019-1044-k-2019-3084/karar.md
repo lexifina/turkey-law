@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2019/1044 E. , 2019/3084 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 09/01/2015 gününde verilen dilekçe ile haksız eylem nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; maddi tazminat isteminin reddine, manevi tazminat isteminin kısmen kabulüne dair verilen 15/01/2019 günlü kararın Yargıtayca incelenmesi taraf vekillerince süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Davalının temyiz itirazları yönünden;
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve bozmanın kapsamı dışında kalarak kesinleşmiş olan yönlere ilişkin temyiz itirazlarının incelenmesi olanağı bulunmamasına göre davalının yerinde görülmeyen temyiz itirazları reddedilmelidir.
+2-Davacının temyiz itirazlarına gelince;
+Dava, haksız eylem nedeniyle maddi ve manevi tazminat istemine ilişkindir. Mahkemece, maddi tazminat isteminin reddine, manevi tazminat isteminin kısmen kabulüne karar verilmiş; hüküm taraf vekillerince temyiz edilmiştir.
+Mahkemenin maddi tazminat isteminin kabulüne, manevi tazminat isteminin ise kısmen kabulüne dair verilen ilk kararı davalı tarafından temyiz edilmiş ve Dairemizin 14/05/2018 gün, 2016/7448 esas, 2018/4115 karar sayılı ilamı ile davalının diğer temyiz itirazlarının reddine karar verildikten sonra, maddi tazminat istemi yönünden karar bozulmuş, böylelikle mahkemece verilen manevi tazminata ilişkin ilk karar kesinleşmiştir.
+Mahkemece bozmaya uyularak verilen 15/01/2019 tarihli ikinci kararda, yeniden manevi tazminat isteminin kısmen kabulüne karar verilmiştir. Mahkemece bozma üzerine yapılan yargılama sonucunda manevi tazminat yönünden daha önce verilen karar kesinleşmiş olduğundan, bu istem hakkında karar verilmesine yer olmadığına şeklinde hüküm kurulması gerekirken, bozma öncesi verilen hükmün yeniden kurulması ve vekalet ücretine hükmedilmesi usul ve yasaya uygun düşmediğinden, kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda (2) numaralı bentte gösterilen nedenle davacı yararına BOZULMASINA, davalının temyiz itirazlarının yukarıda (1) nolu bentte açıklanan nedenlerle REDDİNE ve davacıdan peşin alınan harcın istek halinde geri verilmesine 27/05/2019 gününde oy birliğiyle karar verildi.
