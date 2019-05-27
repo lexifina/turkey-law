@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2019/2306 E. , 2019/6368 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK madde157/1, 62, 52 ve 53. maddesi gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Olay tarihinde sanığın kimlikleri tespit edilemeyen ve haklarında ayrı soruşturma açılan şahıslarla birlikte katılanı telefon ile aradıkları, kimliğinin terör örgütün eline geçtiğini ve bunlarında kuyumcuda katılanın adına altın bozdurduklarının tespit edildiğini söylediğini katılanı Savcı dedikleri şahsa bağladıkları, evde bulunan altın ve paralar üzerinde parmak izi alıp operasyon yapacaklarını belirterek akabinde sanığın katılanın evine giderek evde bulunan yaklaşık 150.000 TL değerindeki altınları ve 2.500 TL nakit parayı katılandan teslim aldığı, sanığın altın ve paralar üzerinde aşağıda bulunan ekip otosunda parmak izi incelemesi yapacaklarını daha sonra da geri getireceklerini söyleyerek altın ve paraları aldıktan sonra bir daha gelmediğini böylece sanığın dolandırıcılık suçunu işlediğinin iddia edildiği olayda; eylemin 5237 sayılı 158/1-L maddesinde öngörülen nitelikli dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delillerin takdirinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu nedenle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış haklarının saklı tutulmasına, 27/05/2019 tarihinde oybirliği ile karar verildi.
