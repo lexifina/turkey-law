@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2017/1037 E. , 2019/3900 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO TESPİTİNE İTİRAZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında Birecik/... Köyü çalışma alanında bulunan 88 parsel sayılı 238.900,00 metrekare yüzölçümündeki taşınmaz, tapu kaydı, vergi kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... ve müşterekleri adına tespit edilmiştir. İtirazı Kadastro Komisyonunca reddedilen Hazine, dava konusu taşınmazın tapu kaydı miktar fazlasının kendi adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, dava konusu 88 parsel sayılı taşınmazın tespit tutanağındaki hisseleri oranında davalılar adına tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, davalı tarafın dayandığı, dava konusu taşınmaza uygulanan tapu kaydının gayri sabit hudutlu olup miktarıyla geçerli olduğuna ve miktar fazlası yönünden de kadastro tespit tarihine kadar davalılar lehine 3402 sayılı Kadastro Kanunu'nun 14. maddesinde öngörülen zilyetlikle iktisap şartlarının oluştuğu anlaşıldığına göre, davacı Hazine vekilinin yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 27.05.2019 gününde oybirliğiyle karar verildi.
