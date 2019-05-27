@@ -1,0 +1,14 @@
+1. Ceza Dairesi 2019/1435 E. , 2019/3009 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme
+HÜKÜM : TCK'nin 81/1, 35/1-2, 29/1, 62/1, 53/1-a,b,d,e-3, 54/1-4, 63. maddeleri uyarınca 5 yıl 7 ay 15 gün hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Kızıltepe 3. Asliye Ceza Mahkemesinin 03.01.2014 tarih, 2013/407 esas ve 2014/6 sayılı kararında 6136 sayılı Yasaya muhalefet suçu yönünden görevsizlik kararı olmadığı anlaşılsa da mahkeme tarafından bu konuda her zaman karar verilmesi mümkün olduğundan; tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Oluşa ve dosya içeriğine göre; sanık ...’in mağdur ...’e borcu olduğu ve bu borç karşılığında senet verdiği, borcun ödenmemesi üzerine mağdurun senedi icraya koyduğu ve sanığa ait aracın bağlanmasını sağladığı, olay günü sanığın mağdurun iş yerine geldiği, mağduru aracının yanına çağırdığı, borç nedeniyle tartışmalarının ardından mağdura ateş ettiği, mağdurun göğsünden ve kolundan yaralandığı, göğsündeki yaralanma nedeniyle pnömohemotoraks oluştuğu ve hayati tehlike geçirdiği olayda;
+Teşebbüs hükümlerini düzenleyen ve 9-15 yıl aralığında hapis cezası öngören TCK’nin 35. maddesinin uygulanması sırasında alt ve üst sınırlar arasında makul oranda bir ceza tayini yerine, yazılı şekilde 9 yıl hapis cezasına hükmolunması ile mağdurdan kaynaklanan bir haksız hareket olmadığı halde TCK’nin 29. maddesindeki haksız tahrik indiriminin uygulanması suretiyle eksik ceza tayini;
+Aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanık ...'in mağdur ...'e yönelik kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin edilmiş, eleştiri nedenleri saklı kalmak üzere haksız tahrike ve takdire ilişkin cezayı azaltıcı sebeplerin niteliği ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri ve düzeltme nedenleri dışında bir isabetsizlik görülmediğinden, sanık müdafiinin, eksik incelemeye, suç nitelemesine, haksız tahrik uygulamasına, Cumhuriyet savcısının, suç nitelemesine, 6136 sayılı Yasaya muhalefet suçundan da hüküm kurulması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile TCK'nin 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu madde ile yaptığı uygulama kanuna aykırı ise de, bu husus yeniden yargılama yapılmasını gerektirmediğinden, CMUK'un 322. maddesinin tanıdığı yetkiye dayanılarak hüküm fıkrasının mahsus bölümünde yer alan TCK'nin 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesi'nin iptal kararındaki hususlar gözetilerek TCK'nin 53/1-2-3. maddesinin tatbikine" şeklinde değiştirilmesine, karar verilmek suretiyle DÜZELTİLEN hükmün, tebliğnamedeki düşünceye aykırı olarak, ONANMASINA, 27/05/2019 gününde oy birliği ile karar verildi.
