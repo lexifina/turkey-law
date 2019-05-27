@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/3771 E. , 2019/5017 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+I-Sanık hakkında “2007 takvim yılında sahte fatura kullanma“ suçundan verilen beraat kararına yönelik katılan vekilinin temyiz itirazlarının incelenmesinde:
+Elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II-Sanık hakkında “2006 takvim yılında sahte fatura kullanma“ suçundan verilen beraat kararına yönelik katılan vekilinin temyiz itirazlarının incelenmesinde:
+Suça konu faturaların KDV indiriminde kullanılmış olmaları ve son faturanın 29.12.2006 tarihli olması nedeniyle, suç tarihinin “21.01.2007“ olacağı cihetle, gerekçeli karar başlığında “2006 şeklinde yanlış yazılan suç tarihinin mahallinde düzeltilmesi mümkün görülmüştür.
+Sanığa yüklenen “2006 takvim yılında sahte fatura kullanma“ suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibarıyla tabi olduğu, suç tarihinde yürürlükte bulunan ... sayılı TCK'nin 66/1-e. ve 67/4. maddelerinde öngörülen zamanaşımının suç tarihi olan 21.01.2007 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün ... sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken ... sayılı CMUK'nin 321. maddesi uyarıca BOZULMASINA; ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle ... sayılı CMK’nin 223/8. maddesi gereğince DÜŞÜRÜLMESİNE, 27.05.2019 tarihinde oy birliği ile karar verildi
