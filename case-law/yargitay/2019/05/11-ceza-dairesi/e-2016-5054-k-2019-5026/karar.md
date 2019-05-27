@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2016/5054 E. , 2019/5026 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Defter ve belgeleri ibraz etmeme suçunda suç tarihinin, sanığa ibraz için verilen 15 günlük sürenin bitimini izleyen tarih olduğu cihetle; 26.04.2012 tarihinde tebligat yapıldığı gözetildiğinde karar başlığında 2012 olarak yazılan suç tarihinin 12.05.2012 olarak mahallinde düzeltilmesi ile ... sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 Tarih 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüş, tekerrüre esas sabıkası bulunan sanık hakkında tekerrür hükümlerinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamada, toplanan deliller karar yerinde incelenip, sanığa yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiriler dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 27.05.2019 tarihinde oy birliği ile karar verildi.
