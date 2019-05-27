@@ -1,0 +1,15 @@
+8. Ceza Dairesi 2018/11828 E. , 2019/7532 K.
+
+"İçtihat Metni" Hükümlü veya tutuklunun kaçması suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanunu'nun 292/1, 62, 50/1-a ve 52/2. maddeleri gereğince 3.000,00 Türk lirası adli para cezası ile cezalandırılmasına, anılan Kanun'un 58. maddesi uyarınca cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezasının infazından sonra denetimli serbestlik tedbiri uygulanmasına dair Iğdır 2. Asliye Ceza Mahkemesinin 03.04.2017 tarihli ve 2017/56 esas, 2017/173 sayılı kararını kapsayan dosyası ile ilgili olarak;
+Dosya kapsamına göre,
+1- Suç tarihinden önce hapis cezasına ilişkin mahkumiyet kaydı bulunan sanık hakkında tayin olunan kısa süreli hapis cezasının, 5237 sayılı Türk Ceza Kanunu'nun 50/3. maddesine aykırı olarak adli para cezasına çevrilemeyeceği gözetilmeden, yazılı şekilde karar verilmesinde,
+2- Kabul ve uygulamaya göre de, Yargıtay 2. Ceza Dairesinin 22.03.2007 tarihli ve 2006/10559 esas, 2007/4396 sayılı ilâmında da belirtildiği gibi, 5237 sayılı Türk Ceza Kanunu’nun 58, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun’un 106 ve 108. maddeleri birlikte değerlendirildiğinde, sadece özgürlüğü bağlayıcı cezaların mükerrirlere özgü infaz rejimine göre çektirilmesinin mümkün olduğu, adlî para cezalarının mükerrirlere özgü infaz rejimine göre çektirilmesine imkân sağlayan bir düzenlemeye yer verilmemesi karşısında, yazılı şekilde karar verilmesinde, isabet görülmediğinden bahisle 5271 sayılı CMK.nın 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 15.11.2018 gün ve 2018/4905 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığı'nın 22.11.2018 gün ve KYB/2018-93459 sayılı ihbarnamesi ile Dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+1- (1) no’lu istemin incelenmesinde;
+Hükümlüye verilen kısa süreli hapis cezasının TCK.nın 50/1-a madde ve fıkrası uyarınca adli para cezasına çevrilmiş olması karşısında mahkemenin takdir ve uygulamasında bir isabetsizlik görülmediğinden Adalet Bakanlığı'nın kanun yararına bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığı'nca düzenlenen kanun yararına bozma isteminin REDDİNE,
+2- (2) no’lu isteme gelince;
+Hükümlü hakkında verilen sonuç cezanın adli para cezası olması karşısında tekerrür hükmünün uygulanamayacağı gözetilmeden, hükümlü hakkında TCK.nın 58. maddesi uyarınca mükerrirlere özgü infaz rejiminin ve denetimli serbestlik tedbirinin uygulanmasına karar verilmesi,
+Yasaya aykırı ve Adalet Bakanlığı'nın kanun yararına bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığınca düzenlenen ihbarname içeriği bu nedenle yerinde görüldüğünden, Iğdır 2. Asliye Ceza Mahkemesi'nin 03.04.2017 tarih ve 2017/56-173 esas-karar sayılı kararının CMK.nın 309. maddesi uyarınca BOZULMASINA, hükümdeki diğer hususların aynen korunmasına, ancak; tekerrür hükümlerinin uygulanmasına ilişkin bölümün hükümden çıkartılmasına, dosyanın Adalet Bakanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.05.2019 gününde oybirliğiyle karar verildi.
