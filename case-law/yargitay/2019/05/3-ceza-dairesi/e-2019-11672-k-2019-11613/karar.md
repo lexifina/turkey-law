@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2019/11672 E. , 2019/11613 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık ... hakkında mağdur ...'ye ve katılan ...'e karşı kasten yaralama suçundan kurulan mahkumiyet hükümlerine yönelik sanık müdafinin temyiz itirazlarının incelenmesinde;
+Sanığın adli sicil kaydında tekerrüre esas sabıkası bulunduğu halde hakkında 5237 sayılı TCK'nin 58. maddesindeki tekerrür hükümlerinin uygulanmaması aleyhe temyiz olmadığından ve yine Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas -2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA,
+2) Sanık ... hakkında mağdur ...'a karşı kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Sanığın adli sicil kaydında tekerrüre esas sabıkası bulunduğu halde hakkında 5237 sayılı TCK'nin 58. maddesindeki tekerrür hükümlerinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+a) Mağdur hakkında düzenlenen ...Devlet Hastanesince düzenlenen 22.05.2014 tarihli raporunda " ...sağda kaş çizgisi bitiminde alnın letaralinde cilt bütünlüğü bozulmuş 1cm çapında lezyon... '' olduğu belirtildiği, düzenlenen raporda yüz bölgesinde tarif edilen yara ile ilgili olarak yüzde sabit iz konusunda bir değerlendirme yapılmadığı anlaşılmakla; mahkemece, mağdurun tüm tedavi belgeleri ve raporları varsa grafileri ile birlikte en yakın Adli Tıp Kurumu Şube Müdürlüğüne gönderilerek tarif edilen yaranın yüzünde sabit iz niteliğinde bulunup bulunmadığına ilişkin denetime elverişli rapor alınarak neticesine göre sanığın hukuki durumunun tayini gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+b) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı BOZULMASINA, CMUK’un 326/son maddesi gereğince ceza süresi yönünden sanığın kazanılmış hakkının saklı tutulmasına 27.05.2019 gününde oy birliğiyle karar verildi.
