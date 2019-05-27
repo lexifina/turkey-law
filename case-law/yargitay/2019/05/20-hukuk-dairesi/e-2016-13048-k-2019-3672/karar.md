@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2016/13048 E. , 2019/3672 K.
+
+"İçtihat Metni"........
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı Hazine, bir kısım davalılar...... mirasçıları ... ve ark. vekili, davacı-davalı ... mirasçıları ... ve ark. vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+
+Temyiz incelemesi yapılabilmesi için;
+Çekişmeli taşınmazın bulunduğu alanı kapsayan 1939, 1964, 1972, 1975, 1987 ve 1992 tarihli hava fotoğrafları ile varsa bu hava fotoğrafları dışındaki tarihlere ait diğer tüm hava fotoğrafları bulunduğu yerlerden getirtildikten sonra; dava dosyasının hükme esas alınan raporları düzenleyen fen ve orman bilirkişilerine tevdi ile hava fotoğrafları ölçekleri kadastro paftası ölçeğine, yine kadastro paftası ölçeği de hava fotoğrafları ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, bu haritalar komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazlar çevre parsellerle birlikte hava fotoğrafları üzerinde gösterilmeli, hava fotoğraflarının stereoskop aleti vasıtasıyla üç boyutlu incelemesi yapılarak, temyize konu taşınmaz bölümleri ayrı ayrı göstedrilmek suretiyle taşınmazın niteliği ve kullanım durumu ile tasarruf sınırlarının belirgin olarak görünüp görünmediği belirlenmeli, taşınmazın üzerindeki bitki örtüsünün cinsi, yaşı, dağılımı, kapalılık oranının soyut ifadelerle değil somut ve duraksamaya yer vermeyecek şekilde bilimsel verilere dayalı olarak açıklandığı müşterek imzalı, açıklamalı ve krokili ek rapor alınarak bu dosya arasına konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun 302/4. maddesi ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddesi uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 27/05/2019 günü oybirliğiyle karar verildi.
