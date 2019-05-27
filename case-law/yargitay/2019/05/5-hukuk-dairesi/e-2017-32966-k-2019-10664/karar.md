@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2017/32966 E. , 2019/10664 K.
+
+"İçtihat Metni"MAHKEMESİ : Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davacı idare ve davalılardan ... vekilleri ile davalıların istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 5. Hukuk Dairesinin istinaf isteminin esastan reddine dair karar ile birlikte ... Asliye Hukuk Mahkemesinin 2016/516 -2016/850 sayılı kararının Yargıtay'ca incelenmesi, davacı idare vekili ve davalılardan ... vd. tarafından verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare vekili ve davalı ... vekili ile davalılar ..., ... ve ... tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, davacı idare vekili ile davalılarca temyiz edilmiştir.
+Davalı ...'nın istinaf talebinde bulunmadığı ve ... Bölge Adliye Mahkemesi 5. Hukuk Dairesinin esastan ret kararında aleyhine bir unsur oluşmadığından temyiz hakkı bulunmadığı gibi temyiz harcının yatırılması için tebliğ edilen muhtıra gereği de yerine getirilmediğinden, davalı ...'nın temyizi isteminin reddine karar verildikten sonra,
+Davacı idare vekili ile davalılar ..., ..., ... ve ... temyiz istemine gelince;
+Aşağıda açıklanan gerekçelerle ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince verilen istinaf başvurusunun esastan ret kararı kaldırıldıktan sonra ... Asliye Hukuk Mahkemesinin 2016/516 E.-2016/850 K. sayılı kararının incelenmesinde,
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; kapama fındık bahçesi niteliğindeki ... ili, ... ilçesi, ... mahallesi 122 ada 43 parsel sayılı taşınmazın zemininin 2942 sayılı Kamulaştırma Kanununun 11/1-f maddesi uyarınca olduğu gibi kullanılması halinde getireceği net geliri üzerinden bilimsel yolla değerinin tespit edilmesine, üzerinde bulunan yapılara ise aynı kanunun 11/1-h maddesi uyarınca resmi birim fiyatları esas alınıp yıpranma payı düşülerek değer biçilmesine ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Tespit edilen kamulaştırma bedeline dava tarihinden 4 ay sonrasından karar tarihine kadar faiz yürütülmesi gerektiğinin düşünülmemesi,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+İlk derece mahkemesi olan ... Asliye Hukuk Mahkemesinin 2016/516 E.-2016/850 K. sayılı ilamının hüküm fıkrasına ayrı bir bent olarak (Tespit edilen kamulaştırma bedeline dava tarihinden dört ay sonrası olan 27.11.2016 tarihinden karar tarihi olan 29.12.2016 tarihine kadar yasal faiz işletilmesine) ibaresinin eklenmesine,
+Hükmün böylece HMK'nun 370/2.maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1.maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 5. Hukuk Dairesine GÖNDERİLMESİNE, davacı idareden peşin alınan harçların istenildiğinde iadesine, davalılardan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 27/05/2019 gününde oybirliğiyle karar verildi.
