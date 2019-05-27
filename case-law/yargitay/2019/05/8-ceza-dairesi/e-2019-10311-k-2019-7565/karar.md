@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2019/10311 E. , 2019/7565 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Sanığın yokluğunda verilen hükme ilişkin olarak bir kamu kurumu olan adli merciye sorgusu sırasında bildirdiği en son adresine çıkartılan tebligatın bu adreste oturan ...'nun sanığın cezaevinde olduğunu ifade ettiğinden bahisle iade edilmesi üzerine yapılan UYAP sorgulamasında sanığın tebligat tarihi itibarıyla cezaevinde bulunmadığının tutanak altına alınması nedeniyle, sanığın mahkemeye bildirdiği adresini değiştirip değiştirmediğine, değiştirmiş ise yeni adresinin tespitine yönelik mahkemesince araştırma yapılarak yeni adresinin tespit edilememesi halinde gerekçeli kararın eski adrese tebligat tarihinde yürürlükte olan Tebligat Kanunu'nun 35. maddesi uyarınca tebliğ edilmesi gerektiğinin gözetilmemesi nedeniyle yapılan tebliğ işlemi geçersizdir. Kaldı ki 24.02.2010 tarihli tebligata ilişkin olarak tebliğ mazbatasında tebliğin konusunu oluşturan gerekçeli kararın zarf içerisinde olduğuna dair bir kayıt bulunmadığının anlaşılması ve bu durumun başka türlü ispatlanamaması karşısında gerekçeli kararın usulüne uygun tebliğ edildiğinden de bahsedilemeyeceği kabul edilmelidir.
+Ancak Yerel Mahkemece 09.05.2012 tarihinde ceza infaz kurumunda başka suçtan hükümlü olarak bulunan sanığa gerekçeli kararın tebliğ edilmesinin istenmesi, UYAP kayıtları ile dosya kapsamından ise bu tebligatın yapılıp yapılmadığının anlaşılamaması karşısında bu hususun ceza infaz kurumundan sorulması ve asıl dosyasından da araştırılması, tebliğ edilmiş ise tebliğ evrakı eklenerek, tebliğ edilmemiş ise sanığa kararın tebliğ edildikten ve karar kesinleştikten sonra gönderilmesi ve dosyanın mahalline İADESİ için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.05.2019 gününde oybirliğiyle karar verildi.
