@@ -1,0 +1,8 @@
+17. Ceza Dairesi 2018/3601 E. , 2019/8192 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜM : Düzeltilerek istinaf başvurusunun esastan reddi
+
+Kayseri 11. Asliye Ceza Mahkemesinin 14/11/2017 tarih, 2017/666 Esas ve 2017/890 Karar sayılı ilamı ile hırsızlık suçundan verilen mahkumiyet kararına karşı, sanık müdafiinin CMK'nun 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Ankara Bölge Adliye Mahkemesi 15. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 11/05/2018 tarih, 2018/48 Esas ve 2018/811 Karar sayılı "Düzeltilerek istinaf başvurusunun esastan reddi" kararına karşı, sanık ... müdafii tarafından usulüne uygun olarak açılan temyiz davası incelenip görüşüldü;
+Temyiz dışı sanıklar ... ve ... hakkında ilk derece mahkemesi tarafından yapılan yargılama sonucunda hırsızlık suçundan tayin edilen 6 yıl 3 ay hapis cezalarına ilişkin mahkumiyet hükümlerine yönelik sanıklar ve müdafiilerinin istinaf talebi üzerine, istinaf başvurusunun düzeltilerek esastan reddine dair Ankara Bölge Adliye Mahkemesi 15. Ceza Dairesince verilen hükümlerin sanıklar müdafiilerine tebliğ edildiğine dair belgeye rastlanılmadığı anlaşıldığından, Ankara Bölge Adliye Mahkemesi 15. Ceza Dairesinin 11/05/2018 tarihli kararı hakkında ilgili kanun yollarına başvurma hakkı bulunan sanıklar ... ve ... müdafiilerine ayrı ayrı tebliğiyle, verildiği takdirde temyiz ve cevap dilekçelerinin eklenip, anılan hükümlerle ilgili kanun yollarına başvurulması halinde bu hususta ek tebliğname düzenlenmesinden sonra Dairemize iade edilmek üzere esası incelenmeyen dosyanın Ankara Bölge Adliye Mahkemesi 15. Ceza Dairesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 27/05/2019 tarihinde oy birliğiyle karar verildi.
