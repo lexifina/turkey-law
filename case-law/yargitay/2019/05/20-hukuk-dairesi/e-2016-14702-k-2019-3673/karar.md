@@ -1,0 +1,18 @@
+20. Hukuk Dairesi 2016/14702 E. , 2019/3673 K.
+
+"İçtihat Metni"..........
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı ... ve arkadaşları vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Temyiz incelemesi yapılabilmesi için;
+1)....... sayılı dosyasında davacıların dayandığı tapu kaydı uygulaması için yapılan keşfe ait keşif zaptı ile keşif sonucu düzenlenen tüm bilirkişi raporlarının onaylı örneklerinin temin edilmesi,
+2) Çekişmeli taşınmazın bulunduğu yörede yapıldığı anlaşılan orman tahdidine ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilan tutanakları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı orman tahdit harita örneğinin dosyada yer alması,
+3- Çekişmeli taşınmazın bulunduğu alanı kapsayan 1939, 1964, 1972, 1975, 1987 ve 1992 tarihli hava fotoğrafları ile varsa bu hava fotoğrafları dışındaki tarihlere ait diğer tüm hava fotoğrafları bulunduğu yerlerden getirtildikten sonra; dava dosyasının hükme esas alınan raporları düzenleyen fen ve orman bilirkişilerine tevdi ile hava fotoğrafları ölçekleri kadastro paftası ölçeğine, yine kadastro paftası ölçeği de hava fotoğrafları ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, bu haritalar komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazlar çevre parsellerle birlikte hava fotoğrafları üzerinde gösterilmeli, hava fotoğraflarının stereoskop aleti vasıtasıyla üç boyutlu incelemesi yapılarak, temyize konu taşınmazın niteliği ve kullanım durumu ile tasarruf sınırlarının belirgin olarak görünüp görünmediği belirlenmeli, taşınmazın üzerindeki bitki örtüsünün cinsi, yaşı, dağılımı, kapalılık oranının soyut ifadelerle değil somut ve duraksamaya yer vermeyecek şekilde bilimsel verilere dayalı olarak açıklandığı müşterek imzalı, açıklamalı ve krokili ek rapor alınması,
+4- Dava dosyasının raporları hükme dayanak yapılan orman ve fen bilirkişilerine tevdi ile; büro orman sınır noktaları tutanak ve haritalarda yazılı mevki, yer, kişi isimleri ile açı ve mesafelere göre, orman kadastrosu tutanak ve haritalarının düzenlenmesinde kullanılan hava fotoğrafları ve memleket haritalarından yararlanılarak, değişik açı ve uzaklıklardaki en az 6-7 adet orman sınır noktası bulunup röperlenmeli, orman kadastrosu ile ilgili sınır noktaları aynı ölçeğe çevrilerek, çekişmeli taşınmazın orman kadastro haritasına göre konumu genel kadastro paftası üzerinde ve aynı ya da yakın orman sınır hatlarında, dava konusu edilen parseller varsa, bunların tümü birleşik harita üzerinde gösterilmeli, tutanaklardaki anlatımlar değerlendirilmeli,
+
+.........
+tutanaklarla tahdit haritası arasında çelişki bulunup bulunmadığı belirlenmeli, çelişki bulunmakta ise çekişmeli parsel yönünden tahdit tutanakları ile haritalar arasındaki çelişki tahdit tutanaklarına değer verilmek suretiyle giderilecek şekilde müşterek imzalı, tereddüte mahal bırakmayacak, açıklamalı, krokili ek rapor alınması, alınacak bütün cevabi yazıların dosya arasına konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 27/05/2019 günü oybirliğiyle karar verildi.
