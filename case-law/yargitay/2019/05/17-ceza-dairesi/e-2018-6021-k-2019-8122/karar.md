@@ -1,0 +1,19 @@
+17. Ceza Dairesi 2018/6021 E. , 2019/8122 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanıklar ... ve ... hakkında hırsızlık ve iş yeri dokunulmazlığının ihlali suçlarından ve sanık ... hakkında suç eşyasının satın alınması veya kabul edilmesi suçlarından verilen hükümler temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+I) Sanıklar ... ve ... hakkında hırsızlık suçundan kurulan hükmün temyiz incelemesinde;
+Anayasa Mahkemesinin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre, sanıklar ... ve ...’in temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usûl ve kanuna uygun bulunan hükümlerin, tebliğnameye uygun olarak ONANMASINA,
+II)Sanıklar ... ve ... hakkında iş yeri dokunulmazlığının ihlali, sanık ... hakkında suç eşyasının satın alınması veya kabul edilmesi suçlarından kurulan hükümlerin temyiz incelemesinde;
+Diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1) Sanıklar ... ve ... hakkında iş yeri dokunulmazlığının ihlali suçundan kurulan hükümlerde; dosya içeriğine ve müşteki ...’ın 14.01.2015 tarihinde emniyetteki anlatımına göre, suça konu yeri depo olarak kullandığını, iş yerinin hemen bitişiğinde olduğunu depo ile iş yeri arasında bağlantı olmadığını, girişlerinin ayrı olduğunu beyan etmesi nedeniyle salt eşyaların muhafazası için kullanılan, herhangi bir ticari faaliyetin yürütülmediği ve/veya bir iş yerinin eklentisi niteliğinde olmayan yere girilmesinin iş yeri dokunulmazlığı suçunu oluşturmayacağı düşünülmeden, sanıklar hakkında iş yeri dokunulmazlığının ihlali suçundan beraat yerine mahkumiyet hükmü kurulması,
+
+2) Sanık ... hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan kurulan hükümde; Antalya Cumhuriyet Başsavcılığı tarafından sanık ...’nın TCK'nun 142/2-h, 43/1, 116/1, 119/1-c, 43. maddeleri uyarınca cezalandırılması talebi ile 27.01.2015 tarihli iddianamenin düzenlendiği, sanık hakkında TCK'nın 165. maddesinde düzenlenen suç eşyasının satın alınması veya kabul edilmesi suçundan cezalandırılması için kamu davası açılmadığı, iddianame içeriğinde bu suçun anlatılmadığı, ayrıntıları Ceza Genel Kurulu'nun 06/05/2014 tarih ve 2012/6-1486 Esas ve 2014/238 sayılı kararında belirtildiği üzere 5271 sayılı Ceza Muhakemesi Kanunu’nun 225/1. maddesinde yer alan, "Hüküm, ancak iddianamede unsurları gösterilen suça ilişkin fiil ve faili hakkında verilir." şeklindeki düzenlemeye göre, hakkında açılmış dava bulunmayan ve iddianamede anlatılış tarzına göre unsurları gösterilmeyen 5237 sayılı Kanun'un 165/1 maddesinde suç eşyasının satın alınması veya kabul edilmesi suçundan birleştirme talepli kamu davası açılması sağlanıp bu dosya ile hüküm kurulması gerektiğinin gözetilmemesi,
+Kabule ve uygulamaya göre de;
+3) T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar ..., ... ve ...’in temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, sanık ... yönünden diğer yönleri incelenmeyen hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 27.05.2019 tarihinde oy birliğiyle karar verildi.
