@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2015/18022 E. , 2019/32032 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık ...'ün aşamalardaki ifadesinde, dosyada tanık olarak dinlenen ...'dan içmek için sigara istediğini, diğer sanık ... 'ün sigara siparişi vermediğini beyan etmeleri ve suça konu sigaraların sanıklara teslim edilmeden dosyada tanık olarak dinlenen ...'da yakalanmış olması karşısında, dosya kapsamına göre sanıkların ticari maksatla sigara bulundurduklarına ilişkin savunmalarının aksine cezalandırılmalarına yeterli, her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilemediği gözetilerek beraatleri yerine yazılı şekilde mahkumiyetlerine kararı verilmesi,
+Kabule göre de;
+1. Hükmün açıklanmasının geri bırakılmasına engel adli sicil kayıtları olmayan sanıkların savunmalarında, hükmün açıklanmasının geri bırakılmasına karar verilmesini talep ettikleri ve dosya içerisinde KEMT varakası ya da kamu zararını belirten bir belge de bulunmadığı nazara alınarak, kamu zararı tespit edilip sanıklara bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanunu'nun 231/9. madde ve fıkrası da gözetilerek bir karar verilmesi gerekirken" şartları bulunmadığından takdiren CMK'nun 231. maddesinin uygulanmasına yer olmadığına" demek suretiyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2. 5237 sayılı TCK'nun 61. maddesi uyarınca alt ve üst sınırlar arasında temel ceza belirlenirken suçun işleniş biçimi, suçun işlenmesinde kullanılan araçlar, suçun işlendiği zaman ve yer, suçun konusunun önem ve değeri, meydana gelen zarar veya tehlikenin ağırlığı ve failin kast veya taksire dayalı kusurunun ağırlığı, unsurları dikkate alınması gerekmekte olup, dosya kapsamına göre sanığın benzer olaylarla karşılaştırıldığında vehamet arz etmeyen fiilinin, eylem ile ceza arasındaki dengeyi bozacak şekilde teşdidi gerektirmediği halde, hakkaniyet ölçüleri ile bağdaşmayacak biçimde hapis ve adli para cezasının alt sınırından uzaklaşılarak sanıklar hakkında fazla ceza tayini,
+Yasaya aykırı, sanıkların temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 27/05/2019 tarihinde oy birliğiyle karar verildi.
