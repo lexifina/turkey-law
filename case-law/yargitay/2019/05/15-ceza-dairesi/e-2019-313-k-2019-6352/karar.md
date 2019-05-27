@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2019/313 E. , 2019/6352 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Bedelsiz senedi kullanma
+HÜKÜM : Düşme
+
+Bedelsiz senedi kullanma suçundan sanık hakkında açılan kamu davasının düşmesine ilişkin hüküm, katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Suç tarihinin, bedelsiz kalan senedin icraya verildiği “11/06/2009” olmasına rağmen, gerekçeli kararda suç tarihinin "2007" olarak yazılması mahallinde düzeltilebilir maddi hata olarak kabul edilmiştir.
+Katılanlardan ...'ın 02/11/2007 tarihinde Ziraat Bankası'ndan kredi çektiği, kredi teminatı olarak da sanık ...'ın evini ipotek olarak göstermesi karşılığında, sanığa teminat olarak, borçlusunun ..., kefilinin ... olduğu boş senedin imzalı olarak katılanlar tarafından sanığa verildiği, bir müddet sonra sanığın da boş senedi 39.000 TL olarak doldurup Yozgat İcra Müdürlüğü'nün 2009/4739 takip sayılı dosyasında katılanlar hakkında bu senede dayanarak 11/06/2009 tarihinde icra takibine başlandığı olayda; 5237 sayılı TCK'nın 156/1 maddesinde düzenlenen bedelsiz senedi kullanma suçunun şikayete tabi suçlardan olduğu ve katılanlarca ilk şikayetin senedin kullanılmasından sonra ve 6 aylık süre de geçirildikten sonra 07/09/2011 tarihinde gerçekleştirildiği, bu tarihli beyanlarda senedin yaklaşık dört yıl önce düzenlendiğinin belirtildiği, söz konusu icra dosyasının dosya da yer alan ödeme emri ile tespit olduğu üzere Yozgat 1. İcra Müdürlüğü'nün 2009/4739 sayılı takip dosyası ile gerçekleştirildiği ve takibin de 11/06/2009 tarihinde başlatılmış olduğunun anlaşıldığı, o halde senedin bu tarihte icraya konulmuş olduğu, katılanların icrai işlemlerinden haberlerinin bulunduğu, bu şekilde 6 aylık sürenin geçmiş olduğu anlaşıldığından, süresinde yapılmış bir şikâyetin bulunmaması nedeniyle verilen düşme hükmünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılanlar vekilinin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 27/05/2019 tarihinde oy birliğiyle karar verildi.
