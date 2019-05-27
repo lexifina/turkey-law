@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2017/35204 E. , 2019/10679 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 6. Hukuk Dairesinin, istinaf isteminin esastan reddi ile ilk derece mahkemesinin hükmünün tescile ilişkin bendinin düzeltilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtayca incelenmesi davalı idare vekilince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idare vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 6.Hukuk Dairesince HMK’nun 353/1-b-1 maddesi uyarınca esastan reddine, gerekçeli kararın hüküm fıkrasının tescile ilişkin bendinde davacının hisse miktarındaki maddi hatanın 6100 sayılı HMK'nun 353/1-b-2 maddesi uyarınca düzeltilmesine karar verilmiş olup, hüküm davalı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; dava konusu ... ili ... ilçesi ... mahallesi ... parsel sayılı taşınmaza değer biçilmesine ve bedelinin davalı idareden tahsiline ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1 maddesi uyarınca esastan reddi ile tescil hükmünde belirtilen davacının hisse miktarındaki maddi hatanın 6100 sayılı HMK'nun 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK 370. maddesi gereğince ONANMASINA, davalı idare harçtan muaf olduğundan harç alınmamasına, 27/05/2019 gününde oybirliğiyle karar verildi.
