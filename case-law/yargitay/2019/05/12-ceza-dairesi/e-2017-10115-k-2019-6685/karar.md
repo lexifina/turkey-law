@@ -1,0 +1,16 @@
+12. Ceza Dairesi 2017/10115 E. , 2019/6685 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suçlar : Trafik güvenliğini tehlikeye sokma, Taksirle yaralama
+Hüküm : 1-Trafik güvenliğini tehlikeye sokma suçu yönünden;
+CMK’nın 223/2-a maddesi gereğince beraat
+2-Taksirle yaralama suçu yönünden;
+TCK’nın 89/1, 22/3, 62, 52/2-4, 53/6. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın beraatine, taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, kazayı yapmadığına, eksik inceleme ile karar verildiğine, verilen kararın usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddine, ancak;
+1-Hükmün esasını oluşturan kısa kararda; TCK'nın 179/2-3 maddeleri gereğince suçun unsurunun oluşmadığı kanaatiyle CMK'nın 223/2-a maddesi gereği sanık hakkında beraate karar verilmesine karşın, gerekçeli kararda TCK'nın 179/2-3 maddeleri gereğince hüküm kurulmasına yer olmadığına hükmedilmek suretiyle, ıslak imzalı kısa karar ile gerekçeli karar arasında çelişkiye neden olunması,
+2-Sübutu kabul edilen taksirle yaralama suçunun 28.06.2014 tarihinden önce işlenmiş olması karşısında, 28.06.2014 tarihinden önce işlenen suçlar açısından, 28.06.2014 tarihli ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 72. maddesi ile değişik CMK'nın 231/8. maddesinin 2. cümlesinin uygulanamayacağı ve daha önceden verilen hükmün açıklanmasının geri bırakılmasına ilişkin kararın yargılama konusu suçla ilgili hükmün açıklanmasının geri bırakılmasına engel teşkil etmeyeceği gözetilmeden, sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işleyip işlemeyeceği hususunda ulaşılacak kanaate göre hükmün açıklanmasının geri bırakılmasının gerekip gerekmediğine karar verilmesi gerekirken, “Sanığın adli sicil kaydındaki HAGB ilamı nedeniyle koşulları oluşmadığından sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına,” biçimindeki yasal olmayan gerekçeyle sanık hakkındaki hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Kabul ve uygulamaya göre ise;
+5237 sayılı TCK'nın 53/6. maddesinde, belli bir meslek veya sanatın ya da trafik düzeninin gerektirdiği dikkat ve özen yükümlülüğüne aykırılık dolayısıyla işlenen taksirli suçtan mahkumiyet hâlinde, üç aydan az ve üç yıldan fazla olmamak üzere, bu meslek veya sanatın icrasının yasaklanmasına ya da sürücü belgesinin geri alınmasına karar verilebileceği düzenlendiği; sanık hakkında bu madde hükümlerinin uygulanmasına karar verilirken, yargılamaya konu kazayı idaresindeki otomobil ile yaptığı gözetilmeden, ilgili madde hükmünün amacına aykırı şekilde sanığa ait "B, A2" sınıfı sürücü belgesinin geri alınmasına karar verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 27.05.2019 tarihinde oybirliğiyle karar verildi.
