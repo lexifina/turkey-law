@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/3652 E. , 2019/2528 K.
+
+"İçtihat Metni"Davacı ... Yapı Tarım Makinaları Temizlik ve Güvenlik Hizm. San. Tic. A.Ş. ile davalı ... Derneği arasındaki davadan dolayı ... 6. Asliye Hukuk Mahkemesince verilen 03.12.2015 gün ve 2014/69-2015/440 sayılı hükmü onayan Dairemizin 03.04.2018 gün ve 2016/4393-2018/1326 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezasının karar düzeltme isteyen davalıya yükletilmesine, 11.07.1972 gün ve 1636 sayılı Kanunun 1. maddesi uyarınca temyiz eden ...Derneği’nden harç alınmasına yer olmadığına, 27.05.2019 gününde oybirliğiyle karar verildi.
