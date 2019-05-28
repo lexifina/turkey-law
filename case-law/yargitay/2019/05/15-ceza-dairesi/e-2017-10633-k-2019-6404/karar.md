@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/10633 E. , 2019/6404 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Güveni kötüye kullanma suçundan sanıkların beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılanın kendisine ait olan 1100 dönüm tarladaki ekinlerin hasadını yaptırdıktan sonra tarladaki samanların balya haline getirilmesi için sanıklarla anlaştığı, sanıkların balyalama işini yaptıktan sonra katılanın bilgi ve rızası olmaksızın saman balyalarını alıp götürmek suretiyle güveni kötüye kullanma suçunu işlediklerinin iddia olunduğu olayda;
+Katılanın yargılama aşamasında alınan beyanında balyalama işi için sanık ... ile anlaştığını, 20-25 işçi gelerek işe başladıklarını belirtmesi, sanıklar ... ve ...'in ise alınan savunmalarında olay tarihinde kendilerinin katılanın tarlasında çalışmadıklarını, başka şehirlerde çalıştıklarını belirtmeleri karşısında; gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından; sanıkların teşhise elverişli fotoğraflarının temin edilerek katılana ve tanıklar ... ve ...'a gösterilmek suretiyle hangi sanıkların balyalama işini yaptıklarının kesin olarak tespit edilmesi, sanık ...'in savunmasında balyaları katılandan 16.000 TL'ye alarak ödemeyi elden yaptığını, ödeme yaptığına dair ... ve ...'ın şahit olduğunu belirtmesi karşısında; bu kişilerin dinlenerek olayla ilgili bilgilerinin alınması, katılanın dinlenerek bu savunma doğrultusunda beyanının alınması, tarlalardan yaklaşık kaç adet balya çıktığının sorulması, olay tarihinde piyasada saman balyalama fiyatının tespiti ile sanık ... tarafından ödendiğini belirttiği miktarın uyumlu olup olmadığının karşılaştırılması ve toplanan tüm delillerin sonucuna göre sanıkların hukuki durumlarının tayin ve takdiri gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 28/05/2019 tarihinde oybirliğiyle karar verildi.
