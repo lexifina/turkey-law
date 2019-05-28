@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2017/26995 E. , 2019/10801 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi .... Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun .... maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi .... Hukuk Dairesinin istinaf isteminin esastan reddi ile ilk derece mahkemesinin tescile ilişkin bendinin düzeltilmesine dair yukarıdaki gün ve sayıları yazılı kararın Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun .... maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin verilen karara karşı taraf vekilleri tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi .... Hukuk Dairesince HMK'nun 353/...-b-... maddesi uyarınca esastan ret edilerek, taşınmazın kamulaştırmadan arta kalan ve bedeline hükmedilen 329,59 m2'lik bölümünün davacı adına tesciline karar verilmemiş olması nedeniyle hükmün düzeltilmesine ilişkin karar davacı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki ... İlçesi, ... Mahallesi 212 ada ... parsel sayılı taşınmazın zeminine 2942 sayılı Kamulaştırma Kanununun .../...-g maddesi uyarınca emsalin üstün ve eksik yönleri belirlenip kıyaslaması yapılarak değer biçilmesine ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nun 353/...-b-... maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+6100 sayılı HMK'nun 353/...-b-... numaralı bendinde "Yargılamada eksiklik bulunmamakla beraber, kanunun olaya uygulanmasında hata edilip de yeniden yargılama yapılmasına ihtiyaç duyulmadığı takdirde veya kararın gerekçesinde hata edilmiş ise düzelterek yeniden esas hakkında duruşma yapılmadan karar verileceği" düzenlenmiştir.
+Bu itibarla; Bölge Adliye Mahkemesince ilk derece mahkemesinden verilen kararda taşınmazın kamulaştırmadan arta kalan ve bedeline hükmedilen 329,59 m2'lik bölümünün davacı adına tesciline karar verilmemiş olması nedeniyle yapılan düzeltmenin yeniden esas hakkında hüküm kurulmak suretiyle yapılması gerektiği gözetilmeden, yazılı şekilde sadece ilk derece mahkemesinin kararına eklenmesi ile yetinilmesi,
+Doğru görülmemiştir.
+Davacı idare vekilinin temyiz itirazları yerinde olduğundan ... Bölge Adliye Mahkemesi .... Hukuk Dairesinin hükmünün açıklanan nedenlerle HMK’nın 371.maddesi gereğince BOZULMASINA, 28/05/2019 gününde oybirliğiyle karar verildi.
