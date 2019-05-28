@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2017/11459 E. , 2019/5061 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Sanık hakkında, katılan şirkete ait olan çek bilgilerini, başka bir orijinal çek yaprağı üzerindeki çek ve keşideci bilgilerini sildirerek bu çeke tahrifen eklediği, bu şekilde oluşturduğu sahte çeki de ticari alışverişi sırasında kullandığı ve üzerine atılı resmi belgeyi bozma, yok etme veya gizleme suçunu işlediği iddiasıyla açılan kamu davasında; sanığın savunmalarında söz konusu çeki aralarındaki ticari ilişki nedeniyle kendisine ... isimli şahsın verdiğini beyan ettiği, ancak ...’in kimlik bilgilerini bilmediği gibi çek üzerinde ...’e ait bir cironun da bulunmadığı, ayrıca bu ticari ilişkiye dair herhangi bir fatura ya da belgeyi de dosyaya sunamadığının anlaşılması karşısında; tüm dosya kapsamına göre sanığa yüklenen resmi belede sahtecilik suçunun sübuta erdiği ve TCK'nin 204/1. maddesine göre cezalandırılmasına karar verilmesi gerektiği gözetilmeden, hatalı değerlendirme sonucu resmi belgeyi bozma, yok etme ve gizleme suçundan beraat kararı verilmesi,
+Yasaya aykırı, katılan şirket vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı ... sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken ... sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 28.05.2019 tarihinde oy birliği ile karar verildi.
