@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2019/8721 E. , 2019/9782 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık, iş yeri dokunulmazlığını bozma
+HÜKÜM : İstinaf talebinin esastan reddi, beraat
+
+Dosya incelenerek gereği düşünüldü;
+Sanık ... müdafiinin temyiz istemi üzerine, Adana Bölge Adliye Mahkemesi 8. Ceza Dairesinin 12/02/2019 tarih, 2018/810 sayılı ek kararı ile iş yeri dokunulmazlığını bozma suçuna yönelik kararın kesin nitelikte olması nedeniyle temyiz isteminin reddine karar verildiği, ek kararın sanık müdafiine tebliğ edildiği ve sanık müdafiinin ek kararı temyiz etmediği belirlenerek yapılan incelemede:
+I-Sanık ... hakkında hırsızlık ve iş yeri dokunulmazlığını bozma suçlarından verilen beraat kararlarına yönelik katılan vekilinin temyiz itirazlarının incelenmesinde;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanunun 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, katılan vekilinin isteminin, sanığın suçu işlediği, ceza alması gerektiği, görüntülerdeki kişinin sanık olduğuna yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Tüm dosya içeriğine göre; istinaf kararı hukuka uygun bulunduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Adana Bölge Adliye Mahkemesi 8. Ceza Dairesi’nin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA,
+II-Sanık ... hakkında hırsızlık suçundan kurulan hükme yönelik sanık müdafiinin temyiz itirazlarının incelenmesinde;
+Tayin olunan cezanın miktar ve türü itibarıyla duruşma isteminin 1412 sayılı CMUK’nın 318. maddesi uyarınca reddiyle yapılan incelemede;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanunun 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanık müdafiinin temyiz isteminin, şüpheden sanık yararlanır ilkesinin gözetilmediği, gerekçe olmadığı, delil olmadığı, sanığın beraat etmesi gerektiğine yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Tüm dosya içeriğine göre; suçun sanık tarafından işlendiğinin sabit olduğu anlaşılmakla; istinaf kararı hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Adana Bölge Adliye Mahkemesi 8. Ceza Dairesi’nin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, 28/05/2019 gününde oybirliğiyle karar verildi.
