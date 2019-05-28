@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2018/4235 E. , 2019/4849 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... arasındaki dava hakkkında ... 20. İş Mahkemesince verilen 09.03.2017 gün ve 2015/1007 E. - 2017/163 Karar sayılı Hükmün davacı avukatı tarafından istinaf edilmesi üzerine ... Bölge Adliye Mahkemesi 10. Hukuk Dairesince verilen 15.11.2017 günlü ve 2017/1717 E. - 2017/1753 K. sayılı istinaf isteminin esastan reddine dair verilen kararın temyizen incelenmesi davacı avukatı tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+
+Önceki geri çevirme kararımızda, davacının açtığı diğer bir davaya ilişkin olarak dilekçesinde geçen ... 4. Asliye Ticaret Mahkemesine ait olduğu belirtilen 2006/373 E. Sayılı dosyasının onaylı ve okunaklı bir örneğinin, işi bitmiş ise aslının gönderilmesi istenilmiş ise de; mahkemece sadece gerekçeli kararın gönderildiğinin anlaşılması karşısında dava dosyası aslının veya onaylı bir örneğinin işbu dava dosyası arasına eklendikten sonra gönderilmek üzere, dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 28.05.2019 gününde oybirliğiyle karar verildi.
