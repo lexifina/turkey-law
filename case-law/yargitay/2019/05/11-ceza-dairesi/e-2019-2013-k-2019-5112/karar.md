@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2019/2013 E. , 2019/5112 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık ... ve sanık ... müdafiinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+1- Hükümden önce 19.02.2014 tarih ve ... sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren ... sayılı Kanunun 104 ve 105. maddeleri ile değişik ... sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan 56. maddesinin 4. fıkrasındaki “Kişinin bilgisi ve rızası dışında, işletmeci veya adına iş yapan temsilcisi tarafından abonelik tesisi işlemi veya elektronik kimlik bilgisini haiz cihazların kayıt işlemi yapılamaz ve yaptırılamaz, bu amaçla gerçeği aykırı evrak düzenlenemez, evrakta değişiklik yapılamaz ve bunlar kullanılamaz” ve 5. fıkrasındaki "Gerçeğe aykırı evrak düzenlemek veya değiştirmek suretiyle kişinin bilgi ve rızası dışında tesis edilmiş olan abonelikler kullanılamaz" hükmü karşısında, özel hüküm niteliğinde bulunan ve lehe olan ... sayılı Elektronik Haberleşme Kanunu'nun 56. maddesindeki düzenleme uyarınca sanıklara katılanlar adına düzenlenen abonelik sözleşmesi sayısınca ön ödeme önerisinde bulunulması suretiyle sonucuna göre sanıkların hukuki durumunun tayin ve takdiri gerekirken, sanıkların her bir katılana karşı eylemlerinin ayrı suç oluşturacağı da gözetilmeden eylemlerin tek suç kabul edilip TCK’nin 43. maddesinden artırım yapılması suretiyle yazılı şekilde hüküm kurulması,
+2- Gerekçeli karar başlığında katılan olan ...’nun isminin yazılmamış olması,
+3- Kabule göre de; ... sayılı TCK’nin 53. maddesinin Anayasa Mahkemesi'nin 08.10.2015 tarihli, 2014/140 esas ve 2015/85 karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... ve sanık ... müdafinin temyiz talepleri bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebepten dolayı, ... sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken ... sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 28/05/2019 tarihinde oy birliği ile karar verildi.
