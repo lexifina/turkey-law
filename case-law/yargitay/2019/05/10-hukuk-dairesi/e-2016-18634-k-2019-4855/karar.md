@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/18634 E. , 2019/4855 K.
+
+"İçtihat Metni" ... Adına Av.... ile 1- Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... 2- ... adına Av. ... arasındaki dava hakkında Nusaybin Asliye Hukuk (İş) Mahkemesi verilen 12/01/2016 tarih 2013/293-2016/33 sayılı hükmün dahili davalı ... avukatı ve Sosyal Güvenlik Kurumu Başkanlığı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Mahkemece Mardin Valiliğinden Girmeli Belediyesi’nin hangi Belediyeye devredildiğine ilişkin kayıt ve belgeler ile buna ilişkin devir protokolünün celbinin sağlanması, gelen cevabın eklenerek Dairemize geri gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 28.05.2019 gününde oybirliğiyle karar verildi.
