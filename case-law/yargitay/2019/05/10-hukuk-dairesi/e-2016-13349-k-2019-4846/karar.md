@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/13349 E. , 2019/4846 K.
+
+"İçtihat Metni"... adına Av. ... ile ... Başkanlığı adına Av. ... arasındaki dava hakkında ... 33. İş Mahkemesinden verilen 28.04.2016 günlü ve 2016/698 E -2016/199 K sayılı hükmün, temyizen incelenmesi davalı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya arasından, aylık bağlanan davacı hakkında tahsis dosyası içerisindeki tüm verilerin, özellikle davacıya bağlanan taban aylık bakımından, davacı hakkında taban aylık miktarını, aylıkta esas alınan derece, kademe, gösterge ve aylık bağlama oranlarını içeren aylık karar sayfalarının tamamının onaylı ve okunaklı birer suretinin davalı Kurumdan temini ile açıklamalı tahsis kararının onaylı ve okunaklı bir suretinin kurumdan celbi sağlandıktan sonra, gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderildikten sonra incelenmesine, 28.05.2019 gününde oy birliği ile karar verildi.
