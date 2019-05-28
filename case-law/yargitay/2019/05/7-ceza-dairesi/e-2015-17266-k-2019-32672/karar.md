@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2015/17266 E. , 2019/32672 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Sanık ... hakkında beraat, sanık ... hakkında hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Gümrük İdaresi vekilinin temyizine göre yapılan incelemede;
+Sanıktan ele geçen eşyanın niteliği ve eylem tarihine göre eylemin 4733 sayılı Yasanın 8/4. maddesinde düzenlenen suçu oluşturduğu, bu suçtan zarar görenin Tütün ve Alkol Piyasası Düzenleme Kurumu olup suçtan doğrudan zarar görmeyen Gümrük İdaresi'nin kamu davasına katılmasına karar verilmiş olması hükmü temyize hak vermeyeceğinden Gümrük İdaresi vekilinin temyiz isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi uyarınca istem gibi REDDİNE,
+II) Sanığın temyizine göre yapılan incelemede;
+Sanık hakkında 4733 sayılı Yasaya muhalefet iddiası ile açılan kamu davasının yapılan yargılaması neticesinde, 10/05/2012 tarihinde Hükmün Açıklanmasının Geri Bırakılmasına karar verildiği, karar Tütün ve Alkol Piyasası Düzenleme Kurumu'na tebliğ edilmeden, Gümrük İdaresi vekilinin yapmış olduğu itiraz üzerine, Erzurum 1. Ağır Ceza Mahkemesi'nin 07/08/2012 tarihli kararı ile itirazın kabulüne ve hükmün açıklanmasının geri bırakılmasına dair kararın kaldırılmasına karar verildiği, bunun üzerine yeni esasa kaydedilen dosyada sanık hakkında verilen önceki hükmün açıklanmasına karar verilerek temyize konu hükmün kurulduğu anlaşılmakla,
+Suç tarihi ve ele geçen eşyanın niteliği nazara alındığında, sanığın eyleminin 4733 sayılı Yasaya muhalefet suçunu oluşturduğu, bu suçtan doğrudan zarar görenin ise Tütün ve Alkol Piyasası Düzenleme Kurumu olduğu, bu nedenle hükmün açıklanmasının geri bırakılmasına ilişkin 07/08/2012 tarihli hükme yönelik Tütün ve Alkol Piyasası Düzenleme Kurumu’nun itiraz hakkı olup Gümrük İdaresi'nin davaya katılma hakkının bulunmadığı ve mahkemece katılma kararı verilmiş olmasının da yasa yollarını kullanma hakkını vermeyeceği gözetilerek, Hükmün Açıklanmasının Geri Bırakılmasına ilişkin karara yönelik itiraz hakkı bulunmayan Gümrük İdaresi vekilinin itirazı yönünden merciince verilen itirazın kabulü kararı üzerine, mahkemesince dosya yeniden esasa kaydedilip yargılama yapılarak yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 28/05/2019 tarihinde oy birliğiyle karar verildi.
