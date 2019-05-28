@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2019/1597 E. , 2019/11662 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet, beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık ... hakkında katılan ...'a karşı kasten yaralamaya azmettirme ve yönlendirme suçundan verilen beraat kararına yönelik temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdiri ile gösterilen gerekçeye göre katılanın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2) Sanık ... hakkında katılan ...'a karşı kasten yaralama suçundan verilen mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+a) Katılan hakkında düzenlenen...Adli Tıp Şube Müdürlüğünün 29.06.2015 tarihli raporunda "sağ torakal bölgede 3x1cm ve sol umblikus üst bölgede 3x1cm kesinin mevcut" olduğunun belirtildiği, ancak her bir yaralanmanın ayrı ayrı ve birlikte yaşamını tehlikeye sokan bir duruma neden olup olmadığı hususunda belirlemede bulunulmadığı anlaşılmakla, katılana ait tüm doktor raporları, tedavi evrakları ve varsa grafilerinin Adli Tıp Kurumu ilgili İhtisas Dairesine gönderilip, katılandaki her bir yaralanmanın yaşamsal tehlikeye neden olup olmadığı konusunda duraksamaya yer vermeyecek şekilde kati rapor aldırıldıktan sonra, birden fazla darbenin hayati tehlikeye neden olması halinde, sanığın hedef aldığı vücut bölgesi, yara yeri ve niteliği, kullanılan aletin elverişliliği birlikte dikkate alınarak sanığın kastının da değerlendirilmesi için görev hususu da düşünülerek sanığın hukuki durumunun değerlendirilmesi gerekirken eksik kovuşturma ile yazılı şekilde hüküm kurulması,
+b) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan ve sanık müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerle 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA,
+3) Sanık ... hakkında katılan ...'a karşı kasten yaralamaya azmettirme ve yönlendirme suçundan verilen beraat kararına yönelik temyiz itirazlarının incelenmesinde;
+UYAP sisteminden 27.05.2019 tarihinde alınan güncel nüfus kayıt örneğine göre, sanığın mahkemenin hüküm tarihinden sonra, temyiz inceleme tarihinden önce 30.03.2016 tarihinde öldüğü anlaşılmakla, sanık hakkında açılan kamu davası ile ilgili olarak 5237 sayılı TCK'nin 64/1. maddesinin değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılanın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerle 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme uygun olarak BOZULMASINA, 28.05.2019 gününde oy birliğiyle karar verildi.
