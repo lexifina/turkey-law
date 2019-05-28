@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2019/3536 E. , 2019/11721 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1) Katılan hakkında düzenlenen... Eğitim ve Araştırma Hastanesinin 24/02/2014 tarihli geçici raporunda, basit tıbbi müdahale ile giderilebilir nitelikte yaralandığı belirtildiği halde, aynı Hastanenin adli tıp uzmanı tarafından düzenlenen aynı tarihli raporunda, tanı olarak "alın sol bölgesinde yaygın kontüzyon ve 2x3 cm.'lik parçalı kesi" olduğu ve basit tıbbi müdahale ile giderilemez nitelikte olduğunun bildirildiği, bu haliyle raporlar arasında çelişki bulunması ve yine Antalya Adli Tıp Şube Müdürlüğünün 23/10/2015 tarihli raporunda ise yaralamanın basit tıbbi müdahale ile giderilip giderilemeyeceği hususunda değerlendirme yapılmadan, yüzde sabit iz niteliğinde olmadığını belirtmekle yetinilmesi karşında, 24/02/2014 tarihli raporda basit tıbbi müdahale ile giderilemeyecek nitelikteki yaralanmanın ne olduğu hususunun denetime olanak verecek şekilde raporda açıkça belirtilmediği anlaşılmakla; sanığın eylemi ile katılanda yaralanma meydana gelip gelmediği ve meydana gelmiş ise, bu yaralanmanın niteliği hususunun şüpheye yer bırakmayacak şekilde tespiti amacıyla, katılana ait tüm tedavi evrakları, film ve grafiler ile katılana ait tüm geçici ve kati raporlar temin edilip, en yakın adli tıp şube müdürlüğüne gönderilerek, katılanın yaralanmasının niteliği hususunda ayrıntılı rapor aldırılarak, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması,
+Kabule göre de;
+2) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının ve sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca istem gibi BOZULMASINA, 28.05.2019 gününde oy birliğiyle karar verildi.
