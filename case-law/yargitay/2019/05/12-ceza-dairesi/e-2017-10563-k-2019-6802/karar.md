@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2017/10563 E. , 2019/6802 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Öldürme
+Hüküm : CMK'nın 231/11. maddesi gereği açıklanması ile TCK'nın 85/1, 62. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Sanığın, 31.01.2010 tarihinde işlediği sabit görülen taksirle öldürme suçundan dolayı TCK'nın 85/1, 62. maddeleri gereğince 1 yıl 8 ay hapis cezası ile cezalandırılmasına ve CMK'nın 231/5. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına dair Bandırma 2. Asliye Ceza Mahkemesinin 09.06.2011 tarihli, 2010/163 esas, 2011/452 sayılı kararının itiraz edilmeden 20.06.2011 tarihinde kesinleşmesinin ve kesinleşme tarihinden itibaren 5 yıllık denetim süresinin başlamasının ardından, Bandırma 1. Asliye Ceza Mahkemesinin 03.03.2015 tarihli, 2014/578 esas, 2015/167 sayılı kararı ile 25.02.2014 tarihinde işlediği sabit görülen hakaret suçundan dolayı TCK'nın 125/1, 29, 62/1, 52/2-4. maddeleri gereğince 1.000 TL adli para cezası ile cezalandırılmasına ilişkin mahkumiyet hükmü 03.03.2015 tarihinde kesinleşen sanık hakkında, denetim süresi içerisinde kasıtlı bir suç işlemesi nedeniyle ihbarda bulunulmasına müteakip, duruşma açılarak, 21.05.2015 tarihli hükmün CMK'nın 231/11. maddesi gereğince açıklanmasına ilişin Bandırma 2. Asliye Ceza Mahkemesinin yukarıda numarası yazılı kararını kapsayan dosya incelendi.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin sanık lehine hükümler uygulanmadığına ve sair nedenlere ilişkin temyiz itirazlarının reddiyle, usul ve yasaya uygun bulunan hükmün isteme uygun olarak ONANMASINA; 28/05/2019 tarihinde oybirliğiyle karar verildi.
