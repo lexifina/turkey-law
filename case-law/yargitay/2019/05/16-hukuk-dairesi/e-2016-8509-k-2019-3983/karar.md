@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2016/8509 E. , 2019/3983 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Davacı, 1982 tarihinde yapılan ve 1983 tarihinde kesinleşen kadastro sonucu Hazine adına tespit ve tescil edildikten sonra 03.05.2001 tarihinde davalıya kayden satılan 2248 parsel sayılı taşınmazın 1/2 hissesini 07.03.2002 tarihinde satın aldığı iddiasıyla açıkça kadastro sonrası nedene dayalı olarak açılan tapu iptali ve tescil olmadığı takdirde tazminat istemine ilişkin olup 2797 sayılı Yargıtay Kanunu'nun Geçici 14. maddesi ve Yargıtay Büyük Genel Kurulu'nun 2019/1 sayılı iş bölümü kararı uyarınca temyiz inceleme görevi Yargıtay 8. Hukuk Dairesine ait olmakla beraber daha önce Yargıtay Hukuk İş Bölümü İnceleme Kurulu'nun 26.04.2016 tarih ve 2016/25013 Esas ve 2016/22599 Karar sayılı kararı ile dosyanın temyiz incelemesi yapmakla görevli Yargıtay 8. Hukuk Dairesi Başkanlığı'na gönderilmesi gerekirken "maddi hata" sonucu Dairemize gönderildiği ve esas defterine kaydedildiği anlaşılmakla, dosyanın Yargıtay 8. Hukuk Dairesi Başkanlığı'na gönderilmek üzere Yargıtay Hukuk İş Bölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 28.05.2019 gününde oybirliğiyle karar verildi.
