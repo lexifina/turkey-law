@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/4695 E. , 2019/2564 K.
+
+"İçtihat Metni"Davacı ... ile davalı ...Bank A.Ş. ... Şubesi arasındaki davadan dolayı ... 18. Asliye Hukuk Hakimliğince verilen 03.12.2015 gün ve 2015/163-554 sayılı hükmü onayan Dairemizin 06.06.2018 gün ve 2017/572-2018/2396 sayılı ilamı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında ve özellikle davacı tarafça teminat mektubu aslının muhatap bankaya ibraz edilip talep edilmesi halinde bedelini tahsil etmesinin mümkün bulunmasına göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezasının davacıdan alınmasına, 492 sayılı Harçlar Kanunu'nun 13/j maddesi gereğince davacıdan harç alınmasına yer olmadığına, 28.05.2019 gününde oybirliğiyle karar verildi.
