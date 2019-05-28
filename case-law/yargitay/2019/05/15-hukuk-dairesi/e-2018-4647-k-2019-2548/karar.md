@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/4647 E. , 2019/2548 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... vs. arasındaki davadan dolayı ... Bölge Adliye Mahkemesi 1. Hukuk Dairesince verilen 31.05.2018 gün ve 2018/451-2018/434 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Taraflar arasındaki uyuşmazlık, davalılar arasında imzalanan kat karşılığı inşaat yapım sözleşmesi uyarınca davalı yüklenici şirkette bırakılıp alacağın temliki hükümlerine göre davacıya satılan 778 ada B blok 3 parsel 8 nolu bağımsız bölümün tapu kaydının iptâli ve tescili olmadığı takdirde bedelinin tahsilinden kaynaklanmış olup, temliken tescil istenildiğinden kararın temyizen incelenmesi görevi Yargıtay Yüksek 14. Hukuk Dairesi'ne ait olup, 6723 sayılı Danıştay Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 21/2. maddesi ile değişik 2797 sayılı Kanun'un 60/3. maddesi gereğince dosyanın anılan Yüksek Daireye gönderilmesi gerekmiştir.SONUÇ: Yukarıda açıklanan nedenlerle dosyanın görevli Yargıtay Yüksek 14. Hukuk Dairesi Başkanlığı'na GÖNDERİLMESİNE, 28.05.2019 gününde oybirliğiyle karar verildi.
