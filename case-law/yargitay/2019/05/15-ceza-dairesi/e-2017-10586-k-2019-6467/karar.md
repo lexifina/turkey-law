@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/10586 E. , 2019/6467 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan, sanığın beraatına ilişkin hüküm, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü,
+Katılan şirkette tır şoförü olarak çalışan sanığın, görev yaptığı sırada 2012 yılı Haziran ayında 429 litre, Temmuz ayında 277 litre ve 22/02/2013 ile 25/02/2013 tarihleri arasında da 91 litre fazla yakıt kullandığının katılan şirket görevlilerince tespit edildiği, bunun üzerine katılan şirket tarafından istenen savunmasında sanığın acil ihtiyacı nedeniyle mazot kullandığını beyan ettiği, bu surette sanığın, hizmet ilişkisinin gereği olarak kendisine teslim edilen mal üzerinde zilyetliğin devri dışında tasarrufta bulunarak hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia olunan somut olayda,
+Sanığın tüm aşamalarda “suçlamaları kabul etmediğine, aracından mazot hırsızlığı yapıldığına ilişkin” savunması, bu savunmayı doğrular içerikte hırsızlık olayına ilişkin Darıca Polis Merkezi Amirliği’nde sanığın müşteki sıfatıyla alınan 22/09/2012 tarihli beyanı ve aynı tarihli olay yeri inceleme raporu, ayrıca sanığın suça konu mazotları ne zaman ve ne şekilde uhdesinde tuttuğuna dair her hangi bir somut tespit yapılayarak, aylık tüketim ortalaması baz alınarak aşan miktarın uhdesinde tutulduğuna ilişkin yapılan soyut tespit karşısında, sanığın cezalandırılabilmesi için her türlü şüpheden uzak, kesin ve inandırıcı deliller elde edilemediğinden verilen beraat hükmünde her hangi bir isabetsizlik görülmemiş olup, yukarıda açıklanan nedenlerle tebliğnamede bozma isteyen düşünceye iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin suçun sübut bulduğuna yönelik temyiz itirazının reddiyle hükmün ONANMASINA, 28/05/2019 tarihinde oybirliğiyle karar verildi.
