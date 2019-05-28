@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2019/3715 E. , 2019/6381 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma (değişen suç vasfı nedeni ile hırsızlık)
+HÜKÜM : TCK 141/1, 62, 53, 58 maddeleri gereği mahkumiyet
+
+Hırsızlık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yargıtay Başkanlar Kurulunun 30/01/2019 tarih ve 1 sayılı kararı sayılı kararının Yargıtay Ceza Daireleri işbölümünü düzenleyen II nolu bölümün, ortak hükümler başlığının 5. maddesi 2. cümlesi; "Daha önce başka dairelerde görülmekte olup da dairesi değiştirilen dava dosyaları mevcut halleriyle ilgili daireye/dairelere gönderilir. Bu iş bölümünün yürürlüğe girmesinden önce Yargıtay incelemesinden geçmiş ya da geri çevirme kararına konu olan dosyaların, tekrar Yargıtay'a gelmesi halinde ya da olağanüstü yasa yollarından kaynaklanan taleplerde inceleme bu iş bölümüne göre görevli daire/daireler tarafından yapılır" ve 6. maddesinde; Ceza Dairelerinin görevlerinin belirlenmesinde, mahkûmiyet kararlarında mahkeme hükmündeki, mahkûmiyet dışındaki kararların temyiz incelemesinde ise iddianame, varsa görevsizlik kararı ya da diğer dava açan belgedeki nitelenen suç esas alınır hükümlerine yer verilmiştir.
+İncelenen dosya içeriğine ve temyizin kapsamına göre;
+15/08/2012 tarihli iddianamede sanık hakkında güveni kötüye kullanma suçundan cezalandırılması talebi ile kamu davası açıldığı ve Denizli 9.Asliye Ceza mahkemesi tarafından 21/02/2013 tarih, 2012/668 (E) ve 2013/133 (K) sayılı ilamı ile güveni kötüye kullanma suçundan mahkumiyet hükmü verildiği, yapılan temyiz incelemesi üzerine Yargıtay 15.CD 03.12.2014 tarih ve 2014/19784E., 2014/20241K.sayılı ilamı ile eylemin hırsızlık suçunu oluşturduğu gerekçesi ile bozma kararı verilerek mahallerine gönderildiği, bozma üzerine yapılan yargılama neticesinde sanık hakkında hırsızlık suçundan mahkumiyet hükmü kurulduğu ve bu mahkumiyet hükmünün temyiz edildiği anlaşılmakla,
+Mahkumiyet kararlarındaki nitelendirme ve temyizin kapsamına ve tebliğname tarihine göre; temyiz kapsamı ve Yargıtay Kanunu'nun Değişik 14. maddesi gereğince temyiz incelemesi Yüksek (17.) Ceza Dairesi'nin görevi dahilinde olduğundan dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili daireye GÖNDERİLMESİNE, 28/05/2019 tarihinde oybirliği ile karar verildi.
