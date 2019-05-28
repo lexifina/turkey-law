@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/10557 E. , 2019/6471 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Sanıklar hakkında TCK’nın 155/2, 43/1, 62, 52 ve 53. maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan, sanıkların mahkumiyetine ilişkin hükümler, sanık ... müdafisi ve sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Katılanın yetkili olduğu şirkette, sigara satış ve tahsilat elemanı olarak çalışan sanık ...’in, ... Market sahibi diğer sanık ... ile birlikte hareket ederek, Gaziosmanpaşa ve Arnavutköy’de bulunan marketlere satılan sigara bedellerini tahsil etmelerine rağmen, katılan şirkete vermeyerek, tahsil edilmemiş gibi fatura düzenleyerek, kağıt üzerinde marketleri borçlu gösterdikleri, yine bu bölgedeki marketlere dağıtılmak üzere çıkan sigaraları teslim etmeyerek sanık ...’ın marketinde satışa sundukları, sanıkların bu şekilde sigara bedeli olan toplam 253.950 TL’yi uhdelerinde tuttukları, bu surette sanıkların hizmet ilişkisinin gereği olarak kendisine teslim edilmiş olan eşya ve para üzerinde zilyetliğin devri amacı dışında tasarrufta bulundukları, sanık ...’in tevil yollu ikrar içeren, diğer sanık ...’ın ise her hangi bir delile dayanmayan soyut inkar içeren savunmaları, katılan ve tanık beyanları, bilirkişi raporu, sanıklar imzasını içerir tutanaklar, fatura ve tüm dosya kapsamından anlaşıldığından, sanıklar hakkında hizmet nedeniyle güveni kötüye kullanma suçundan verilen mahkumiyet hükümlerinde herhangi bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık ... müdafisi ile sanık ...’ın suçun sübut bulmadığına ve lehe hükümlerin uygulanmadığına yönelik temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 28/05/2019 tarihinde oybirliğiyle karar verildi.
