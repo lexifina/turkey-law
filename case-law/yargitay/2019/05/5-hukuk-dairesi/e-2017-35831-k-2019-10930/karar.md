@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2017/35831 E. , 2019/10930 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 5.Hukuk Dairesinin istinaf isteminin esastan reddi ile ilk derece mahkemesinin ödemeye ilişkin bendinin düzeltilmesine dair yukarıda gün ve sayıları yazılı kararın Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R –
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 5 Hukuk Dairesince HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine, gerekçeli kararın hüküm fıkrasının ödemeye ilişkin bendinin HMK'nun 353/1-b-2 maddesi uyarınca düzeltilmesine ilişkin hüküm taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki ... ili,... ilçesi, ... köyü 2302 parsel sayılı taşınmazın ifrazıyla oluşan 1336 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesine ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun bedel yönünden reddine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+6100 sayılı HMK'nun 353/1-b-2 nolu bendinde "Yargılamada eksiklik bulunmamakla beraber, kanunun olaya uygulanmasında hata edilip de yeniden yargılama yapılmasına ihtiyaç duyulmadığı takdirde veya kararın gerekçesinde hata edilmiş ise düzelterek yeniden esas hakkında duruşma yapılmadan karar verileceği düzenlenmiştir.
+Bu itibarla; Bölge Adliye Mahkemesince ilk derece mahkemesinden verilen kararın ödemeye ilişkin bölümünde kanunun olaya uygulanmasında hata edildiği gerekçesiyle yapılan düzeltmenin yeniden esas hakkında hüküm kurulmak suretiyle yapılması gerektiği gözetilmeden, yazılı şekilde sadece ödemeye ilişkin olarak yapılan düzeltmenin ilk derece mahkemesi kararına şerh verilmesi ile yetinilmesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenle HMK'nun 371. maddesi uyarınca BOZULMASINA, davalılardan peşin alınan temyiz harcının istenildiğinde iadesine, temyize başvurma harcının Hazineye irad kaydedilmesine, 28/05/2019 gününde oybirliğiyle karar verildi.
