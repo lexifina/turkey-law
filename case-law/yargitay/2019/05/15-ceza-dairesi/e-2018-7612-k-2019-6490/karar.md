@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2018/7612 E. , 2019/6490 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Bedelsiz senedi kullanma
+HÜKÜM : Beraat
+
+Bedelsiz senedi kullanma suçundan, sanıkların beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılan kooperatifin, sanıkların şoför ve saha sorumlusu olarak çalıştıkları petrol şirketinden aldıkları petrol karşılığında çek verdikleri ve çekin bedelini ödedikleri halde bu çekin sanıklar tarafından piyasada kullanıldığı ve atılı suçun işlendiği iddia edilen olayda ,
+Her ne kadar çekin üzerinde 12/11/2008 keşide tarihi yazılı olsa ve 13/11/2008 tarihinde bu çekin bedelinin alınmış olduğuna dair yazılı belge mevcut olsa da; sanıkların aşamalarda; şirket yetkilisi olmadıklarını ve yetkililerin verdiği talimat ile zaman zaman tahsilat yaptıklarını, kaldı ki olaydaki çekin ödenmesinden daha evvel piyasada kullanıldığını ve bu hususun şirket kayıtlarından çıkarılabileceğini, çekte veya makbuzda imzalarının olmadığını savunmaları, katılanların ise çeki daha önce ödedikleri halde makbuzun daha geç kesildiğini ve çekin bedelini bankadan çektikleri para ile ödediklerini belirtmeleri karşısında ; bedelin ne zaman ödendiği ve çekin ikinci ciranta olan ... şirketine ne zaman ciro edilerek verildiği hususlarının şirketlerin ve kooperatifin kayıtlarından araştırılması ve ayrıca şirket yetkililerinin de olaya dair beyanlarının alınması, sanıkların tahsilat yetkilerinin belirlenmesi, gerekirse çek ve makbuzdaki imza ve yazıların aidiyetlerinin araştırılması ve tüm bu eksiklikler giderildikten sonra sanıkların hukuki durumlarının takdir ve tayini gerekirken yazılı şekilde eksik inceleme ile beraat hükmü verilmesi
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 5320 sayılı Kanun’un 8/1. maddesine istinaden uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 28/05/2019 tarihinde oybirliğiyle karar verildi.
