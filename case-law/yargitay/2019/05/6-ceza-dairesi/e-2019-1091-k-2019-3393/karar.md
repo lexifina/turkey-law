@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2019/1091 E. , 2019/3393 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma, kasten yaralama, hakaret
+HÜKÜM : İstinaf başvurusunun esastan reddi, beraat, ceza verilmesine yer olmadığına
+
+Gümüşhane Ağır Ceza Mahkemesinin 2018/153 Esas, 2018/203 Karar sayılı ilamı ile nitelikli yağma ve hakaret suçlarından verilen mahkumiyet; yağma suçundan verilen beraat ve kasten yaralama suçundan verilen ceza verilmesine yer olmadığına dair karara karşı, katılan sanıklar ..., ..., ..., ... savunmanı ile o yer Cumhuriyet Savcısının CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurmaları üzerine; Erzurum Bölge Adliye Mahkemesi 4. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 27.11.2018 gün, 2018/3840 Esas, 2018/2238 Karar sayılı "Esastan red" kararına karşı, katılan sanıklar ..., ..., ... ve ... savunmanı ile istinaf Cumhuriyet Savcısı tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçelerinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+
+Hükmolunan cezanın miktarına göre, sanıklar ... ve ... savunmanının duruşmalı inceleme isteminin 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK’un 318. maddesi uyarınca; hakaret suçundan kurulan hükme yönelik temyiz itirazlarının, hükmün niteliği, tayin olunan cezanın miktarı itibariyle kesin ve temyiz edilemez olduğundan, 5271 sayılı CMK’nin 286/2-a-b ve 298/1. maddeleri uyarınca REDDİNE,
+
+Sanıklar ... ve ... hakkında yağma suçundan kurulan mahkumiyet, sanıklar ... ve ... hakkında yağma suçundan kurulan beraat; sanık ... hakkında kasten yaralama suçundan kurulan ceza verilmesine yer olmadığına dair; hükümlerin incelenmesinde;
+
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre, sanıklar hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf başvurusunun esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, katılan sanıklar ..., ... ..., ... savunmanı ile istinaf Cumhuriyet Savcısının temyiz itirazlarının CMK'nın 302/1. maddesi gereğince reddiyle, Erzurum Bölge Adliye Mahkemesi 4. Ceza Dairesi'nin 27.11.2018 gün, 2018/3840 Esas, 2018/2238 Karar sayılı "İstinaf Başvurusunun Esastan Reddi” hükmünün tebliğnameye kısmen uygun olarak ONANMASINA, CMK'nin 7165 sayılı Kanun ile değişik 304. maddesi gereğince, dosyanın Gümüşhane Ağır Ceza Mahkemesine; kararın bir örneğinin Erzurum Bölge Adliye Mahkemesi 4. Ceza Dairesi’ne gönderilmesine, 28.05.2019 tarihinde oy birliğiyle karar verildi.
