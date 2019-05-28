@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2017/32621 E. , 2019/6414 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Bedelsiz senedi kullanma
+HÜKÜM : CMK 223/8, TCK 73/1 maddeleri gereği düşürülme
+
+Bedelsiz senedi kullanma suçundan sanık hakkında verilen düşme kararı, müştekiler vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Müştekilerin sanıktan şikayetçi olduklarına ve davaya katılmak istediklerine ilişkin beyanda bulundukları ve katılan sıfatını alabilecek şekilde suçtan zarar görmüş olan müştekiler vekilinin CMK'nın 260. maddesi uyarınca kurulan hükmü temyiz ve kamu davasına katılma hakkı bulunduğunun anlaşılması karşısında,30/05/2014 tarihli katılma taleplerinin reddine dair ara kararın kaldırılmasına ve CMK'nın 237/2 maddesi uyarınca davaya katılmalarına karar verilerek yapılan incelemede,
+Sanığın üzerine atılı şikayete tabi bedelsiz senedi kullanma suçu için ...nun 73/1. maddesinde öngörüldüğü üzere altı aylık şikayet süresinin - zamanaşımı süresini geçmemek koşuluyla-şikayet hakkı olan kişinin fiili ve failin kim olduğunu bildiği veya öğrendiği günden başlayacağı yönündeki düzenleme dikkate alındığında; katılan ...’ın bedelsiz kaldığı iddia olunan senedin tahsiline yönelik başlatılan icra takibinin ödeme emrinin tebliğ tarihi olan 22/06/2012 ve katılan ...’a icra takibinin ödeme emrinin tebliğ tarihi olan 23/06/2012 tarihinde bu durumu öğrendiği, bu tarihten itibaren katılanın 6 aylık yasal şikayet süresi geçmesinden sonra 20/12/2013 tarihinde şikayette bulundukları gerekçelerine dayanan mahkemenin kabulünde isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanlar vekilinin sair temyiz itirazlarının reddine; ancak,
+CMK.nun 223/8 ve ...nun 73/1. maddeleri uyarınca şikayet yokluğu sebebi ile davanın ‘’düşmesine’’ hükmedilmesi gerekirken ‘’düşürülmesi’’ denilmek sureti ile hüküm kurulması,
+Bozmayı gerektirmiş, katılanlar vekilinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun'un 8. maddesi uyarınca uygulanması gereken CMUK'nın 321.maddesi gereğince BOZULMASINA; fakat, bu aykırılığın yeniden yargılama yapılmaksızın aynı Kanun'un 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasının “düşürülmesine’’ ibaresinin çıkarılıp ‘’düşmesine’’ ibaresinin eklenmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 28/05/2019 tarihinde oybirliğiyle karar verildi.
