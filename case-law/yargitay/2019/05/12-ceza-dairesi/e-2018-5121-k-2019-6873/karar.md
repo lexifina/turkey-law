@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/5121 E. , 2019/6873 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/1, 63, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanlar vekilinin,sanığın kasten ve canavarca hisle öldürme suçunu işlediğine, bu mümkün olmadığı takdirde bilinçli taksirden hüküm kurulması görektiğine yönelik, sanık müdafinin ise sanığın mağdura çarpmasının imkanı bulunmadığına, sanığın yüklenen suçu işlemediğine ilişkin savunmasının aksine her türlü şüpheden uzak somut delil bulunmadığına, şüpheden sanık yararlanır ilkesi gereğince sanığın beraatine karar verilmesi gerektiğine, delillerin hukuka aykırı nitelik taşıdığına yönelik sair temyiz itirazlarının reddine ancak ;
+Yargıtay Ceza Genel Kurulunun 07.07.2009 tarih ve 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (g) bendinde yer alan "failin güttüğü amaç ve saiki" gerekçesine dayanılamayacağının gözetilmemesi;
+Kanuna aykırı olup, sanık müdafiinin ve katılanlar vekilinini temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının birinci bendinde yer alan “sanığın güttüğü amaç ve saik” ibaresinin çıkarılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 29.05.2019 tarihinde oybirliğiyle karar verildi.
