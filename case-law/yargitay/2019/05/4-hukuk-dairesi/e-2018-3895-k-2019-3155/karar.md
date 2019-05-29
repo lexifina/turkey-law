@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2018/3895 E. , 2019/3155 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Asliye Ticaret Mahkemesi sıfatıyla)
+
+Davacı .... Bankası AŞ vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 05/04/2013 gününde verilen dilekçe ile haksız eylem nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davalılar ... ve ... Kardeşler Tarım Aletleri Otomotiv Taşeronluk Sınır Çit ve Nakliye San. Tic. Ltd. Şti. yönünden davanın kabulüne, diğer davalılar yönünden ise reddine dair verilen 01/11/2017 günlü kararın Yargıtayca incelenmesi davacı vekili ve davalı ... vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Gerekçeli karar başlığına dava tarihi olarak 05/04/2013 yazılması gerekirken 12/06/2017 yazılmış olmasının ve gerekçeli karar tarihinin 14/07/2015 yazılmış olmasının maddi hatadan kaynaklandığı ve mahallinde düzeltilebileceği anlaşılmakla, bu husus bozma nedeni yapılmamıştır.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre tarafların yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davalıya yükletilmesine 29/05/2019 gününde oy birliğiyle karar verildi.
