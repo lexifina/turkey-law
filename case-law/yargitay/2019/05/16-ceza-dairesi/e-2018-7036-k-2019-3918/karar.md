@@ -1,0 +1,12 @@
+16. Ceza Dairesi 2018/7036 E. , 2019/3918 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suçlar : Cebir ve şiddet kullanarak, ... Anayasasının öngördüğü düzeni ortadan kaldırmaya veya bu düzen yerine başka bir düzen getirmeye veya bu düzenin fiilen uygulanmasını önlemeye teşebbüs etme, Silahlı terör örgütüne üye olma
+Hüküm : Sanıklar hakkında Gümüşhane Ağır Ceza Mahkemesinin 20.10.2017 tarih ve 2016/76-2017/202 sayılı hükmünün kaldırılarak sanıklar ... ve ... hakkında TCK'nın 314/2, 3713 sayılı Kanunun 5, TCK’nın 62, 53, 58/9 ve 63. maddeleri uyarınca mahkumiyet ile sanık ... hakkında silahlı terör örgütüne üye olma ve anayasal düzeni ortadan kaldırmaya teşebbüs suçlarından 5271 sayılı CMK'nın 223/2-e maddesi gereğince beraati
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Sanık ..., ...'in duruşmalı inceleme talebinin yasal şartları oluşmadığından CMK'nın 299. maddesi gereğince REDDİNE,
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Silahlı terör örgütüne üye olma suçu temadi eden suçlardan olup yakalanma ile temadi kesileceğinden gerekçeli karar başlığında suç tarihinin sanıkların yakalanma tarihi olan "18.07.2016" yerine "15.07.2016" olarak yazılması mahallinde düzeltilmesi olanaklı görülmüştür.
+Yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanıklar ..., ...'ın suçlarının sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasıfları tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, sanık ... Gülcemal’in suçunun sabit olmadığı kabul edilmiş, incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, katılan vekili, sanık ... ve müdafii, sanık ... ve Bölge Adliye Mahkemesi Cumhuriyet savcısının yerinde görülmeyen temyiz itirazlarının reddiyle beraat ve mahkumiyete ilişkin hükümlerin ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Gümüşhane Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Erzurum Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 29.05.2019 tarihinde oybirliğiyle karar verildi.
