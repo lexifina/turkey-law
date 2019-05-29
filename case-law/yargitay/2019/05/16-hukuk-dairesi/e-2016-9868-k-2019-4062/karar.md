@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/9868 E. , 2019/4062 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu Sarıveliler İlçesi, ... Mahallesi çalışma alanında bulunan 298 ada 3 parsel sayılı 337,42 metrekare yüzölçümündeki taşınmaz zilyetlik şartları oluşmadığı gerekçesiyle Hazine adına tespit ve tescil edilmiş, beyanlar hanesine taşınmazın ... evlatları ... ve müştereklerinin kullanımında olduğu şerhedilmiştir. Davacı ..., çekişmeli taşınmazın istimlak bedeli olarak Belediyece kendisine verildiği iddiasına dayanarak tapu iptali ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda Davanın Kabulüne ile; Karaman İli Sarıveliler İlçesi ... Mahallesi ... Mevki, 298 ada 3 sayılı parselde davalı Hazine adına arsa vasfı ile tapuda kayıtlı ve 26.10.2015 tarihli fen bilirkişi raporunda ve krokisinde gösterilen 337,42 metrekare yüzölçümlü parselin tapu kaydının iptali ile davacı ... oğlu 1929 doğumlu ... adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 29.05.2019 gününde oybirliği ile karar verildi.
