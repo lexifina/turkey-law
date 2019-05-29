@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2017/32836 E. , 2019/10989 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi .... Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun .... maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi .... Hukuk Dairesinin istinaf isteminin esastan reddine dair hükmü davacı vekilinin temyizi üzerine temyiz isteminin reddine dair verilen ek kararın Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+-K A R A R-
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun .... maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi .... Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm davacı idare vekilince temyiz edilmiş, temyiz istemi üzerine ... Bölge Adliye Mahkemesi .... Hukuk Dairesinin 04.05.2017 günlü 2017/911 Esas 2017/766 Karar sayılı kararının davacı idare yönünden kesin olduğundan bahisle aynı Dairenin 05.07.2017 tarihli ek kararı ile HMK'nın 362/...-a maddesi gereğince davacı idare vekilinin temyiz talebinin reddine karar verilmiş, bu ek karar, davacı idare vekilince süresi içerisinde temyiz edilmiştir.
+Karar tarihinde yürürlükte bulunan 6100 sayılı Hukuk Muhakemeleri Kanununun 362/...-a maddesi gereğince, miktarı veya her paydaş için değeri 41.530,00-TL'yi geçmeyen davalara ilişkin olarak Bölge Adliye Mahkemesi kararları kesin olup bu kararlar aleyhine temyiz yoluna başvurulamaz.
+Bu nedenle davacı idare vekilinin temyiz dilekçesinin REDDİNE 29/05/2019 gününde oybirliğiyle karar verildi.
