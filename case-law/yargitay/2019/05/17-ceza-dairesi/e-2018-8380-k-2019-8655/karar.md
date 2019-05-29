@@ -1,0 +1,17 @@
+17. Ceza Dairesi 2018/8380 E. , 2019/8655 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanık ... hakkında hırsızlık ve konut dokunulmazlığının ihlali suçlarından verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+O yer Cumhuriyet Savcısı'nın temyiz talebinin sanık lehine olduğu anlaşılmakla yapılan incelemede;
+I-Sanık hakkında konut dokunulmazlığının ihlali suçundan kurulan hükmün temyiz incelemesinde;
+Anayasa Mahkemesinin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nun 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, o yer Cumhuriyet Savcısı'nın temyiz nedeni yerinde görülmemiş olduğundan reddiyle, diğer yönleri usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+II-Sanık hakkında hırsızlık suçundan kurulan hükmün temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde, usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-Dairemizce de benimsenen ve Yargıtay Ceza Genel Kurulu'nun 26.11.2013 tarih, 2012/13-1313 Esas ve 2013/521 Karar sayılı içtihatında da belirtildiği üzere; 5237 sayılı TCK'nun nitelikli hırsızlık başlıklı 142. maddesinin ikinci fıkrasının (d) bendinin ''Suçun; haksız yere elde bulundurulan veya taklit anahtarla ya da diğer bir aletle kilit açmak suretiyle işlenmesi şeklindeki açık düzenlemesinden de anlaşılacağı üzere, eylemin haksız yere elde bulundurulan anahtarla veya taklit anahtarla ya da diğer bir aletle kilit açmak suretiyle gerçekleştirilmesi durumunda, anılan Kanun'un 142. maddesinin ikinci fıkrasının d bendinde düzenlenen nitelikli hırsızlık suçunun oluşacağının belirtildiği, sanığın, katılan ...’ın ikametine girerek çeşitli eşyaları ve aracının anahtarını da çaldığı, bu anahtarla katılanın aracının kapısını açarak içinden fotoğraf makinesi de çaldığının anlaşılması karşısında; eyleminin bir bütün olarak 5237 sayılı Yasa'nın 142/2-d maddesindeki suçu oluşturduğu gözetilmeden, aynı Yasa’nın 142/1-b maddesinden hüküm kurulması,
+2-T.C. Anayasa Mahkemesinin, TCK'nun 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nun 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, o yer Cumhuriyet Savcısı’nın temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, aleyhe temyiz bulunmadığından yeniden hüküm kurulurken 5320 sayılı Yasa’nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 326/son maddesi uyarınca sanığın kazanılmış hakkının gözetilmesine, 29.05.2019 gününde oy birliğiyle karar verildi.
