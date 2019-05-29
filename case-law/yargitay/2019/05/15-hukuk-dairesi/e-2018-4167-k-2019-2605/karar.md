@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/4167 E. , 2019/2605 K.
+
+"İçtihat Metni"Davacı ... Mühendislik İnş. San. ve Tic. Ltd. Şti. ile davalı ...Ş., birleşen 2006/147 Esas sayılı davada davacı ... Mühendislik İnş. San. ve Tic. Ltd. Şti. ile davalı ...Ş. arasındaki davadan dolayı ... 10. Asliye Ticaret Mahkemesince verilen 10.01.2017 gün ve 2016/365-2017/22 sayılı hükmü onayan Dairemizin 17.05.2018 gün ve 2018/278-2018/2031 sayılı ilamı aleyhinde asıl ve birleşen dosya davacısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen asıl ve birleşen dosya davacısına yükletilmesine, 29.05.2019 gününde oybirliğiyle karar verildi.
