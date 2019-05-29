@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/26073 E. , 2019/6506 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Sanığın nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından beraatına ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+... emeklilerinden olan sanık ...'nın, tamamen sahte olarak yada gerçek belgelerde tahrifat yaparak muhtelif tarihli hasta sevk formu ve taşra hastaları çıkış formu düzenleyerek, Ankara Dış Kapı Yıldırım Beyazıt Eğitim ve Araştırma Hastanesinde yapılan tedavi sürelerini gerçeğe aykırı olarak fazla göstermek suretiyle katılan ... zarar uğrattığı ve resmi belgede sahtecilik suçlarını işlediği iddia edilen olayda; 26/01/2015 tarihli bilirkişi heyeti raporunda belirtildiği üzere, sanık ...'nın hastalığı gereği 2008-2009 yıllarında Dışkapı Eğitim ve Araştırma Hastanesi Dermotoloji, Üroloji, Plastik Cerrahi ve Acil Servislerinde tedavi gördüğü, bu tedaviler için düzenlenen belgelerde dava tarihi itabariyle yanılgıya düşülecek veya tahrifatlar neticesi Sosyal Güvenlik Kurumunun zararının oluşmasını gerektirecek müspet düzeltmelere rastlanılmadığı, dolaysıyla oluşan bir kurum zararının bulunmadığı ve evrakların gerçek durumu yansıtmış olmaları nedeniyle sahteliğinden söz edilemeyeceği anlaşılmakla; yüklenen suçların yasal unsurlarının oluşmadığı gerekçesiyle verilen beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suçların unsurlarının oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, sanığın atılı suçlardan cezalandırılması gerektiğine ilişkin temyiz itirazlarının reddiyle, beraata ilişkin hükümlerin ONANMASINA, 29/05/2019 tarihinde oybirliğiyle karar verildi.
