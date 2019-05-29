@@ -1,0 +1,22 @@
+14. Hukuk Dairesi 2016/6322 E. , 2019/4936 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 30.12.2014 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 11.01.2016 günlü hükmün Yargıtayca incelenmesi davalılar ... ve ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, ortaklığın giderilmesi isteğine ilişkindir.
+Davacı vekili, 456 ada 7, 457 ada 10 ve 11, 458 ada 2 ve 3 ile 465 ada 7 ve 8 parsel sayılı taşınmazlardaki ortaklığın öncelikle aynen taksim, mümkün olmadığı taktirde satış suretiyle giderilmesini talep ve dava etmiştir.
+Davalılardan ... ve ... davanın reddini savunmuş, diğer davalı davaya cevap vermemiştir.
+Mahkemece, davanın kabulü ile, dava konusu taşınmazlardaki ortaklığın satış suretiyle giderilmesine karar verilmiştir.
+Hükmü, davalılar ... ve ... temyiz etmiştir.
+1) Yapılan yargılamaya, toplanan delillere ve tüm dosya içeriğine göre davalılar ... ve ...'nun aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2)Paydaşlığın (ortaklığın) giderilmesi davaları, paylı mülkiyet veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan, iki taraflı, tarafları için benzer sonuçlar doğuran davalardır.
+Mahkemece, paydaşlığın satış suretiyle giderilmesine karar verilmesi halinde satışın nasıl yapılacağının ve satış bedelinin ne şekilde dağıtılacağının ve harcın taraflardan hangi oranlarda tahsil edileceğinin hüküm sonucunda gösterilmesi gerekir.
+Paydaşlığın (ortaklığın) satış yoluyla giderilmesi halinde dava konusu taşınmaz üzerinde bina, ağaç v.s. gibi bütünleyici parçalar (muhdesat) varsa bunların arzla birlikte satılması gerekir. Ancak muhdesatın bir kısım paydaşlara (ortaklara) ait olduğu konusunda tapuda şerh varsa veya bu hususta bütün paydaşlar ittifak ediyorlarsa ve muhdesat arzın değerinde bir artış meydana getiriyorsa bu artışın belirlenmesi için dava tarihi itibariyle arzın ve muhdesatın değerleri ayrı ayrı tespit edilir. Belirlenen bu değerler toplanarak taşınmazın tüm değeri bulunur. Bulunan bu değerin ne kadarının arza ne kadarının muhdesata isabet ettiği yüzdelik (%...) oran kurulmak suretiyle belirlenir. Satış sonunda elde edilecek bedelin bölüştürülmesi de bu oranlar esas alınarak yapılır. Muhdesata isabet eden kısım muhdesat sahibi paydaşa, geri kalan bedel ise payları oranında paydaşlara (ortaklara) dağıtılır.
+Bütünleyici parçanın (muhdesat) arzın paydaşlarına (ortaklarına) değil de üçüncü şahsa ait olduğunun anlaşılması halinde bu kimseyi muhdesat sahibi olarak davaya dahil etmek ve ona satış bedelinden pay vermek mümkün değildir.
+Somut olaya gelince; dava konusu 456 ada 7 parsel sayılı taşınmazın tapu kaydında, taşınmaz üzerindeki evin ...'na, 457 ada 10 parsel sayılı taşınmazın tapu kaydında ise taşınmaz üzerindeki evin ...'na ait olduğu şeklinde muhdesat şerhinin olduğu anlaşılmış, mahkemece yapılan keşif sonucu alınan bilirkişi raporu ile bu muhdesat şerhlerine göre oranlama yaptırılmıştır.
+Bu durumda mahkemece, satış bedelinin paylaşımında muhdesat oranlarının yazılması gerekirken, binaya düşen bedelin muhdesat sahibine verilmesi şeklinde hüküm kurulması doğru görülmemiş ise de bu hususlar yeniden yargılamayı gerektirmediğinden bu yönde düzelterek onama kararı vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalılar ... ve ...'nun diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davalılar ... ve ...'nun temyiz itirazlarının kabulü ile, hüküm sonucunun 2. bendi çıkarılarak, yerine "Trabzon ili Of ilçesi Yukarıkışlacık mah. 456 ada 7 parsel sayılı taşınmazın satış bedelinin % 38 'inin ...'na aidiyetine, kalan bedelin tapu kaydındaki payları oranında paydaşlara dağıtılmasına" sözcükleri eklenerek ve hüküm sonucunun 3. bendi çıkarılarak, yerine "Trabzon ili Of ilçesi Yukarıkışlacık mah. 457 ada 10 parsel sayılı taşınmazın satış bedelinin % 25 'inin Reşat Koçbıyıkoğlu'na aidiyetine, kalan
+
+bedelin tapu kaydındaki payları oranında paydaşlara dağıtılmasına" sözcükleri eklenerek, hükmün HUMK'nun 438/7. maddesi gereğince DEĞİŞTİRİLMİŞ ve DÜZELTİLMİŞ bu şekliyle ONANMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 29.05.2019 tarihinde oybirliği ile karar verildi
