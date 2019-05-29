@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 5. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 5. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/923",
+  "karar_no": "2019/592",
+  "decision_date": "2019-05-29",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=506499200",
+  "source_id": "506499200",
+  "source_sha256": "5b2c89ee785acca4c691893830b08299c38f379abce6c34a8422f6b84cc45cec",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:506499200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
