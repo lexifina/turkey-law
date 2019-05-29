@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2016/17574 E. , 2019/7036 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde dahili davalı ... Başkanlığı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+... tarihi itibariyle temyiz kesinlik sınırı 2.190,00 TL olup, dahili davalı ... aleyhine hükmedilen tazminat miktarı 480,00 TL olduğundan ... tarihi itibariyle kesin niteliktedir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir ... verilebileceği gibi, 1.6.1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca ...'ca da temyiz isteminin reddine ... verilebilir.
+SONUÇ: Yukarıda açıklanan nedenlerle dahili davalı ... Başkanlığı vekilinin temyiz istemlerinin mahkeme hükmünün kesin olması nedeniyle REDDİNE, 29/05/2019 gününde oybirliğiyle ... verildi.
