@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2018/6201 E. , 2019/8477 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık ve mala zarar verme suçlarından verilen hükümler temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz sebepleri de yerinde görülmemiştir.
+Ancak,
+1) T.C. Anayasa Mahkemesinin, TCK'nun 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nun 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+2) Sanığa yargılama gideri olarak yükletilen zorunlu müdafiilik ücretinin, 5271 sayılı CMK'nun 101/3. maddesi uyarınca soruşturma aşamasında yapılan sorgu esnasında mahkemece sanığa savunmak üzere bir avukatın görevlendirilmesinden kaynaklandığı ve yasal zorunluluğa dayanması nedeniyle, zorunlu müdafi için ödenen avukatlık ücretinin sanığa yargılama gideri olarak yükletilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ... ve katılanlar ... ve ...’un temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, T.C. Anayasa Mahkemesinin, TCK'nun 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nun 53. maddesinin uygulanmasına ilişkin olan kısım ile yargılama
+giderlerine ilişkin bölümün'' hükümden çıkartılarak, yerlerine "TCK'nun 53. maddesinin Anayasa Mahkemesinin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" ve yine yargılama giderlere ilişkin kısım çıkartılarak "Sanığa soruşturma aşamasında tayin edilen zorunlu müdafii ücretinin zorunlu kamu masrafı olması nedeniyle Devlet Hazinesi üzerinde bırakılmasına; geriye kalan 54,80 TL yargılama giderinin sanıktan tahsili ile Hazine’ye irat kaydına" cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 29/05/2019 tarihinde oy birliğiyle karar verildi.
