@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2015/17747 E. , 2019/32139 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1. 5237 sayılı TCK'nun 61. maddesi uyarınca alt ve üst sınırlar arasında temel ceza belirlenirken suçun işleniş biçimi, suçun işlenmesinde kullanılan araçlar, suçun işlendiği zaman ve yer, suçun konusunun önem ve değeri, meydana gelen zarar veya tehlikenin ağırlığı ve failin kast veya taksire dayalı kusurunun ağırlığı unsurlarının dikkate alınması gerekmekte olup dosya kapsamına göre sanığın benzer olaylarla karşılaştırıldığında fiili, eylem ile ceza arasındaki dengeyi bozacak şekilde alt sınırdan uzaklaşarak teşdit uygulanmasını gerektirmediği halde, "suçun işleniş biçimine göre'' şeklindeki gerekçe ile hakkaniyet ölçüleri ile bağdaşmayacak biçimde sanık hakkında asgari hadden ayrılarak fazla ceza tayini,
+2. CMK'nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesine objektif koşullar bakımından engel hali bulunmayan sanık ...’ın 04.04.2013 tarihinde talimat ile alınan savunmasında hakkında hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmasını kabul ettiğini beyan ettiği, talimat ekinde KEMT varakasının bulunmaması karşısında zarardan haberdar edilmediği cihetle, sanığa Gümrük İdaresi’nce hesaplanan "eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplam tutarı" olan miktarın kamu zararı olduğunun bildirilmesi ve makul süre verilmek suretiyle ödeme için imkan tanınması ile sonucuna göre gerektiğinde Ceza Muhakemesi Kanunu’nun 231/9. madde ve fıkrası da gözetilerek bir karar verilmesi gerekirken "kamu zararını gidermediğinden" şeklindeki yasal olmayan gerekçeyle sanık hakkında hükmün açıklanmasının geriye bırakılmasına yer olmadığına karar verilmesi,
+Kabule göre de;
+1. Kısa süreli olmayan hapis cezası ertelenen sanık hakkında mahkumiyetin yasal sonucu olarak 5237 sayılı TCK'nun 53. maddesinin uygulanmaması,
+2. Dava konusu kaçak eşyaların 5607 sayılı Yasanın 13/1. maddesi yollamasıyla TCK'nun 54/4. maddesi gereğince müsaderesine karar verilmesi gerekirken yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanık ...’ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten 5320 sayılı Yasanın 8/l. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 29.05.2019 tarihinde oy birliğiyle karar verildi
