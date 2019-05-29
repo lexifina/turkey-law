@@ -1,0 +1,14 @@
+17. Ceza Dairesi 2018/8282 E. , 2019/8530 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suçun tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-Olay tarihinde müştekiye ait telefonun çalınmasından yaklaşık bir ay sonra sanığın telefon hattında kullanıldığının anlaşıldığı ve bu kullanım dışında sanığın üzerine atılı hırsızlık suçunu işlediğine dair aksine bir delil olmadığının anlaşılması karşısında; eyleminin TCK’nun 165. maddesinde düzenlenen suç eşyasının satın alınması veya kabul edilmesi suçunu oluşturup oluşturmayacağı karar yerinde tartışılmadan, yetersiz gerekçe ile hırsızlık suçundan mahkumiyetine karar verilmesi,
+2-Eylemin mahkemece de TCK’nın 165. maddesinde düzenlenen suç eşyasının satın alınması veya kabul edilmesi suçunu oluşturacağının kabulü halinde, Serik Cumhuriyet Başsavcılığı tarafından sanık ... hakkında TCK'nun 142/1-b ve 53. maddeleri uyarınca hırsızlık suçundan cezalandırılması talebi ile 23/07/2013 tarihli iddianamenin düzenlendiği, sanık hakkında TCK'nun 165. maddesinde düzenlenen suç eşyasının satın alınması veya kabul edilmesi suçundan cezalandırılması için kamu davası açılmadığı, iddianame içeriğinde bu suçun anlatılmadığı, ayrıntıları Ceza Genel Kurulu'nun 06/05/2014 tarih, 2012/6-1486 Esas ve 2014/238 Karar sayılı kararında belirtildiği üzere 5271 sayılı Ceza Muhakemesi Kanunu’nun 225/1. maddesinde yer alan, "Hüküm, ancak iddianamede unsurları gösterilen suça ilişkin fiil ve faili hakkında verilir." şeklindeki düzenlemeye göre, hakkında açılmış dava bulunmayan ve iddianamede anlatılış tarzına göre unsurları gösterilmeyen 5237 sayılı Kanun'un 165/1. maddesinde suç eşyasının satın alınması veya kabul edilmesi suçundan sanık ... hakkında ayrı ayrı birleştirme talepli kamu davası açılması sağlanıp bu dosya ile birleştirildikten sonra hüküm kurulmasında zorunluluk bulunması,
+3-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+
+Bozmayı gerektirmiş, sanık ... ‘nun temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 29.05.2019 tarihinde oy birliğiyle karar verildi.
