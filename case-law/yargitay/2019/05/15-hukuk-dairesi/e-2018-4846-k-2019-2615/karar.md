@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2018/4846 E. , 2019/2615 K.
+
+"İçtihat Metni"Mahkemesi:Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle sözleşme konusu projelerin tamamının iş sahibince yükleniciye teslim edilmemiş olması sebebiyle işin 09.06.2014 tarihinde bitirilmemesinde yüklenicinin sorumlu tutulması mümkün değil ise de davalı iş sahibi tarafından eksik olan projelerde hazırlanarak davacı yükleniciden 24.07.2014 tarihli yazı ile 08.08.2014 tarihine kadar işe başlanması gerektiğinin bildirilmesine rağmen davacı yüklenicinin düzenlenen tutanağa göre ise devam etmemesi sebebiyle yüklenicinin de temerrüde düştüğü ve fesihte ortak kusurlu olduğunun anlaşılmasına, tarafların ortak kusuru ile sözleşmenin feshedilmesi halinde teminat mektubunun iadesinin gerekmesine rağmen paraya çevrildiğinin anlaşılmasına göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye 22.902,60 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 29.05.2019 gününde oybirliğiyle karar verildi.
