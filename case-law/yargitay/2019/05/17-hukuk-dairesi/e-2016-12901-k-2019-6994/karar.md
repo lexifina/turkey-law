@@ -1,0 +1,8 @@
+17. Hukuk Dairesi 2016/12901 E. , 2019/6994 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+-K A R A R-
+
+1-Dosya içerisinde sulh ve mutabakata ilişkin belgelerin ibraz edilmediği görülmekle, taraflar arasında yapılan sulh ve mutabakata ilişkin belgeler (ibraname ve feragat sözleşmesi vs) temin edilerek dosya içerisine konulması,
+2-Nisbi harca tabi davalarda, hükmü temyiz eden davalının temyiz başvuru harcı ile temyiz ilam harcının 1/4'ünü peşin olarak yatırması gerekmektedir. (10.05.1965 gün ve 1/1 Sayılı İçtihadı Birleştirme Kararı) Temyiz eden davalı ...Ş. gerekçeli kararın tebliğinden sonra verdiği temyiz dilekçesine cevap ve temyiz itirazlarının sunulması konulu temyiz dilekçesinin temyiz defterine kaydedilip kaydedilmediği dosya içerisinden anlaşılamamaktadır. Bu durumda temyiz eden davalı ...Ş. Vekilinin temyiz dilekçesinin temyiz defterine kaydının yapılıp yapılmadığı araştırılıp, süresinde kaydedilmiş ise davalıya eksik harcı ikmal etmesi için, 25.01.1985 gün ve 5/1 sayılı İ.B.K. gözönünde tutularak, 6100 Sayılı HMK'nun geçici 3/2 maddesi delaletiyle, 1086 Sayılı HUMK'nun 434. maddesi gereğince davalı ...Ş. vekiline süre verilmesi, süresi içerisinde harç yatırıldığı takdirde dosyanın temyiz incelemesi yapılmak üzere gönderilmesi, süresi içerisinde harç yatırılmadığı takdirde kararın davalı ...Ş. yönünden temyiz edilmemiş sayılmasına karar verilmesi, bilahare davacı vekilinin ve davalı ... vekilinin temyiz itirazlarının incelenmesi için her halükarda temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 29/05/2019 tarihinde oybirliğiyle karar verildi.
