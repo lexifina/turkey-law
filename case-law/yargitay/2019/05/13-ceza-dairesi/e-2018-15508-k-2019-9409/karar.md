@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2018/15508 E. , 2019/9409 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+17.05.2011 tarihinde sanık hakkında hapis cezasına hükmedildikten sonra hükmün açıklanmasının geri bırakılmasına karar verildiğine göre, 5 yıllık denetim süresi içinde sanığın yeniden suç işlemesi karşısında açıklanması geri bırakılan hükmün aynen açıklanmasına karar verilmesi gerektiği halde, mahkemece ancak CMK'nın 231/11. maddesi uyarınca kendisine yüklenen yükümlülükleri yerine getiremeyen sanık hakkında koşullarının varlığı halinde cezanın ertelenmesine veya seçenek yaptırımlara çevrilmesine karar verilerek yeni bir mahkumiyet hükmü kurulabilecekken, sanığın tekrar suç işlemesi durumunda açıklanması geri bırakılan hükmün aynen açıklanması dışında, bir imkan mahkemeye tanınmadığı gözetilmeden, sanık hakkında TCK’nın 62. maddesi uygulanmak suretiyle 5271 sayılı CMK’nın 231/11. maddesine aykırı davranılması hususu karşı temyiz bulunmadığından bozma nedeni yapılmamış, sanık hakkında kurulan hükümde 5237 sayılı TCK'nın 53. maddesinde düzenlenen hak yoksunlıkları uygulanmamış ise de anılan maddenin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ... müdafiinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükmün istem gibi ONANMASINA, 29.05.2019 tarihinde oybirliği ile karar verildi.
