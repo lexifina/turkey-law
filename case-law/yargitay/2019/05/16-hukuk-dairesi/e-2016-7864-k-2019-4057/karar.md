@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/7864 E. , 2019/4057 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu İkizce İlçesi ... Köyü çalışma alanında bulunan 168 ada 30 ve 185 ada 2 parsel sayılı sırasıyla 15.212,01 ve 787,45 metrekare yüzölçümündeki taşınmazlar, kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit ve tescil edilmiştir. Davacı ... miras yoluyla gelen hakka dayanarak tapu iptali ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, 168 ada 30 parsel ve 185 ada 2 parsel sayılı taşınmazların tapu kayıtlarının iptali ile; dava konusu taşınmazların tamamı dosya içerisinde bulunan Terme Sulh Hukuk Mahkemesi'nin 12.02.2002 tarih, 2002/75 Esas ve 2002/58 Karar sayılı tarafların miras bırakanı ... oğlu ... adına düzenlenmiş veraset ilamına göre 40 hisse olarak kabul edilerek; 3/40 hissenin davacı ... adına, 37/40 hissenin davalı ... adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 29.05.2019 gününde oybirliği ile karar verildi.
