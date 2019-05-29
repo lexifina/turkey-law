@@ -1,0 +1,6 @@
+19. Hukuk Dairesi 2018/984 E. , 2019/3598 K.
+
+"İçtihat Metni"
+Davacı ...İnş. San. ve Tic. Ltd. Şti. vek. Av. ... ile davalılar 1- ... ... A.Ş. vek. Av. ..., 2- ... A.Ş. vek. Av. ..., 3- ... İnş. Nak. Paz. İth. İhr. Tic. A.Ş. vekili Av. ... arasındaki dava hakkında ... 12. Asliye Ticaret Mahkemesinden verilen 13.05.2015 tarihli ve 2012/285 E. 2015/402 K. sayılı hükmün onanmasına ilişkin Dairemizin 06.06.2017 tarihli ve 2016/7783 E. 2017/4599 K. sayılı ilamına karşı davalı ... ... A.Ş. vekili tarafından karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği görüşülüp düşünüldü.
+- KARAR -
+Davalı ...Ş. vekiline Yargıtay ilamı tebliğe çıkmış ancak adresten taşınması nedeniyle tebliğ edilememiştir. Bu kez davalı asile TK.nın 35. maddesine göre tebligat yapılmıştır. Dosya incelendiğinde gerekçeli kararın davalı vekilinin farklı adresine tebliğ edildiği, bu adresin temyiz dilekçesinde belirtilen adres ile aynı olduğu görülmüştür. Tebligat Kanunu 11. maddesine göre vekille takip edilen işlerde tebligat vekile yapılır. Bu nedenlerle Yargıtay ilamının davalı ...Ş. vekiline tebliğ edilip karar düzeltme süresi beklendikten sonra Dairemize iadesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 29/05/2019 gününde oybirliğiyle karar verildi.
