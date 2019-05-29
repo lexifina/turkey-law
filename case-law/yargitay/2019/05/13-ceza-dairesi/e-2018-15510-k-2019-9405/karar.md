@@ -1,0 +1,14 @@
+13. Ceza Dairesi 2018/15510 E. , 2019/9405 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, işyeri dokunulmazlığını ihlal, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+TEMYİZ EDENLER : Sanıklar
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Hırsızlık suçundan uygulama maddesinin 142/2-h yerine sehven 142/1-h şeklinde gösterilmesi hususu mahallinde düzeltilebilir yazım hatası olarak görülmüş, 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Dairemizce de benimsenen ve Y.C.G.K.'nın 26.03.2013 günlü, 2012/6-1232 esas ve 2013/106 karar sayılı içtihadında belirtildiği üzere, çalınan malın 3. kişiye satılması halinde; 5237 sayılı TCK’nın 168. maddesinin uygulanabilmesi için hırsızlık suçunun failinin, sattığı yeri veya kişiyi söyleyerek çalınan malın, hırsızlık suçunun mağduruna iadesini sağlamasının tek başına yeterli olmadığı, failin bizzat pişmanlık göstererek, satın alan iyiniyetli ise; sattığı yeri veya kişiyi söyleyerek çalınan malın hırsızlık suçunun mağduruna iadesini sağlamasının yanında aynen geri verme veya tazmin suretiyle satın alanın zararını da gidermesi, kötü niyetliyse; satın alandan elde ettiği para veya sağladığı menfaati, kazanç müsaderesine konu edilmek üzere soruşturma makamlarına teslim etmesi gerekir. Esasen iyiniyetli olan satın alanda bulunan ve hırsızlık suçuna konu olan eşyaya elkonulamaz. Hırsızlık suçuna konu eşyaya elkonulmasına rağmen, failin satın alandan aldığı para veya sağladığı menfaatin satına alana iade edilmemesi halinde, satın alana Devlet eliyle haksızlık yapılmış olur.
+Somut olayda, suça konu televizyonu satın alan iyiniyetli ...’un zararı giderilmeden sanıklar hakkında TCK’nın 168/1. maddesi uygulanmak suretiyle eksik ceza tayini karşı temyiz bulunmadığından; mala zarar verme suçu açısından oluşan zarar soruşturma aşamasında giderilmemiş olup yargılama aşamasında mağdur, zarar talebinin olmadığını, sanıklar ise zararı gidermek istediklerini ifade etmiş olmaları karşısında sanıklar hakkında TCK’nın 168/2. maddesinin tatbik edilmesi gerektiği gözetilmeden aynı maddenin 1. fıkrası uyarınca indirim yapılmak suretiyle eksik ceza tayini hususları karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+
+./.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanıklar ... ve ...’in temyiz itirazları yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 29.05.2019 tarihinde oybirliği ile karar verildi.
