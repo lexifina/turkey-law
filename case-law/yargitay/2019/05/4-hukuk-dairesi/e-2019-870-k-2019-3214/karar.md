@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2019/870 E. , 2019/3214 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 15/05/2012 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 13/03/2018 günlü kararın Yargıtayca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava maddi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı vekilince temyiz edilmiştir.
+Davacı vekili, davacı tarafından dava dışı ... İzolasyon Taah. İnş. Müh. Nak. Tur. Tic. Ltd. Şti. aleyhine Ankara 3. İcra Müdürlüğünün 2009/1260 ve 2009/1344 sayılı dosyaları ile icra takibi başlatıldığını ve alınan ihtiyati haciz kararına istinaden borçlu adına kayıtlı araçlara haciz konulması amacıyla Ankara Trafik Tescil Şube Müdürlüğüne haciz müzekkeresi gönderildiğini, Ankara Trafik Tescil Şube Müdürlüğü’ne haciz müzekkeresinin 09/02/2009 tarihinde tebliğ edilmesine rağmen... plakalı aracın dava dışı üçüncü kişiye satıldığını, davalının kusurlu davranışı nedeniyle davacının zarar uğradığını belirterek oluşan zararın tazminini talep etmiştir.
+Davalı vekili, davanın reddine karar verilmesi gerektiğini savunmuştur.
+Mahkemece davanın kısmen kabulüne karar verilmiştir.
+Dosya kapsamından; dava konusu... plakalı aracın halen dava dışı borçlu ... İzolasyon Taah. İnş. Müh. Nak. Tur. Tic. Ltd. Şti. adına kayıtlı olduğu ve davacının alacağı dışında başkaca takip dosyaları nedeni ile araç üzerinde hacizler bulunduğu anlaşılmaktadır. Şu durumda dava konusu aracın trafik kaydı araştırılarak yeniden bilirkişi marifetiyle inceleme yapılması ve davacıya düşen pay olup olmadığının tespiti gerekir. Açıklanan nedenlerle, eksik incelemeye dayalı karar verilmiş olması doğru görülmemiş ve kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenle BOZULMASINA, bozma nedenine göre davacıların diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına 30/05/2019 gününde oy birliğiyle karar verildi.
