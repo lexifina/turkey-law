@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/8343 E. , 2019/4119 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sonucunda Pozantı İlçesi ... Köyü çalışma alanında bulunan 257 ada 60 parsel sayılı 342,76 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve ... ile ...'ın fiili kullanımında bulunduğu şerhi yazılarak arsa vasfıyla Hazine adına tescil edilmiş, daha sonra düzenlenen güncelleme tutanağı ile taşınmazın ... zilyetliğinde olduğu tapu kaydının beyanlar hanesine işlenmiştir. Aynı köy 257 ada 58 parsel sayılı 138,95 metrekare yüzölçümündeki taşınmaz ise zilyedi bilinemediğinden Hazine adına arsa vasfıyla tespit ve tescil edilmiştir. Davacı ... , taşınmazların kendi fiili kullanımında bulunduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 30.05.2019 gününde oybirliği ile karar verildi.
