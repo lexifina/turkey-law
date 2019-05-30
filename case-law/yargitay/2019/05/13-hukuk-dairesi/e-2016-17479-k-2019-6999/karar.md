@@ -1,0 +1,9 @@
+13. Hukuk Dairesi 2016/17479 E. , 2019/6999 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla)
+
+Taraflar arasındaki bedel iadesi davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı-... avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı ...’in aşağıdaki bent kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Dosya kapsamına göre, davacı dava dilekçesinde davalılardan satın aldığı ancak ülkeye kaçak yollarla getirilmesi nedeniyle el konulan araç bedelinin davalılardan tahsilini talep ettiği halde, mahkemece davacının talebi aşılarak araç bedelinin davalılardan müştereken ve müteselsilen tahsil edilmesine hükmedilmesi usul ve yasaya aykırı olup, bozma nedenidir. Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması HUMK'un 438/7 maddesi hükmü gereğidir.
+SONUÇ: Yukarıda birinci bentte belirtilen nedenlerle davalı ...’in diğer temyiz itirazlarının reddine, ikinci bentte belirtilen nedenle temyiz olunan hükmün karar bölümünün (1) nolu bendinde yer alan "…davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine” kısmının hükümden çıkarılmasına; yerine “davalılardan tahsili ile davacıya verilmesine” sözlerinin yazılmasına, hükmün düzeltilmiş bu şekli ile ONANMASINA, peşin alınan 1.986,00 TL harcın istek halinde davalı-...'e iadesine, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 30/05/2019 gününde oybirliğiyle karar verildi.
