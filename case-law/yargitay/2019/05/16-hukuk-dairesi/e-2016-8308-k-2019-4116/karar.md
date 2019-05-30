@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/8308 E. , 2019/4116 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu Fethiye İlçesi ... Mahallesi çalışma alanında bulunan 238 ada 1 parsel sayılı 572,56 metrekare yüzölçümündeki taşınmaz ..., 238 ada 2 parsel sayılı 1.093,31 metrekare yüzölçümündeki taşınmaz ise ... adına irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle tespit ve tescil edilmiştir. Davacı ..., miras yoluyla gelen hakka dayanarak tapu iptali ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 238 ada 1 ve 2 parsel sayılı taşınmazların tapu kaydının iptali ile fen bilirkişi raporunda (B) harfi ile gösterilen 179,25 metrekare, (C) harfi ile gösterilen 83,61 metrekare yüzölçümündeki bölümlerin davacı ... adına tapuya tesciline, kalan bölümlerin davalılar üzerinde bırakılmasına karar verilmiş; hüküm, davalılar ... ve ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenlerden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 30.05.2019 gününde oybirliği ile karar verildi.
