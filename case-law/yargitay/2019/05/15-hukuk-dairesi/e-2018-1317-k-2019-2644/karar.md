@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/1317 E. , 2019/2644 K.
+
+"İçtihat Metni"Davacı-k.davalı ... ile davalı-k.davacılar 1-... 2-... 3-... 4-... 5-... 6-... ve İhbar olunanlar 1-... 2-... arasındaki davadan dolayı ... 13. Asliye Hukuk Hakimliğince verilen 23.03.2017 gün ve 2015/450-2017/117 sayılı hükmün Yargıtayca incelenmesi davalı-k.davacılar vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Mahkemece bozmaya uyularak verilen karar, davalı-karşı davacılar vekili Avukat ... tarafından temyiz edilmiş ise de; davalılar vekili Avukat ... 15.05.2019 havale tarihli dilekçesiyle temyiz talebinden feragat ettiğini bildirmiş olup, adı geçen avukatın dosyada bulunan ... 1. Noterliği'nin 30.10.2008 günlü, 18759 yevmiye nolu vekâletnamesi ile aynı noterliğin 31.10.2008 günlü, 18873 yevmiye nolu vekâletnamesinde temyizden vazgeçmeye yetkili olduğu anlaşıldığından; davalı-karşı davacılar vekili Avukat ...'ın temyiz isteminin feragat nedeniyle REDDİNE, ödediği temyiz peşin ve Yargıtay başvurma harçlarının istek halinde temyiz eden davalı-k.davacılara geri verilmesine, 30.05.2019 gününde oybirliğiyle karar verildi.
