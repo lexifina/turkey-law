@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/8307 E. , 2019/4115 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "mahallinde yeniden yapılacak keşifte yerel bilirkişi ve taraf tanıklarından, taşınmazın öncesinin kime ait olduğu, ne zamandan beri kim tarafından ne şekilde kullanıldığı, kimden kime nasıl intikal ettiği sorulup açıklattırılarak sonucuna göre hüküm kurulması" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, çekişmeli 110 ada 9 parsel sayılı taşınmazın fen bilirkişi raporunda (A) harfi ile gösterilen 1.764,52 metrekare yüzölçümündeki bölümün davacı ... adına kayıtlı 110 ada 41 sayılı parsele, (C) harfi ile gösterilen 622,75 metrekare yüzölçümündeki bölümün ise davacı ... adına kayıtlı 110 ada 10 sayılı parsele eklenmesi suretiyle tapuya tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 30.05.2019 gününde oybirliği ile karar verildi.
