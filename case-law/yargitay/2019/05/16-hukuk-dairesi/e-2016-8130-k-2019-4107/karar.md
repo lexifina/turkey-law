@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/8130 E. , 2019/4107 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sonucunda Yenişehir İlçesi ... Köyü çalışma alanında bulunan temyize konu 129 ada 25 parsel sayılı 2520 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve ...’ın fiili kullanımında bulunduğu şerhi yazılarak bağ vasfıyla Hazine adına tespit ve tescil edilmiş, 2009/15 sayılı genelge uyarınca yapılan güncelleme çalışmaları sonucunda taşınmazın beyanlar hanesine davalı ...’ın kullanımında olduğu şerhi yazılmak suretiyle Hazine adına tapuya tescil edilmiştir. Davacı ..., taşınmazın kendi fiili kullanımında bulunduğu iddiasına dayanarak dava açmıştır. Mahkemece Dairemizin usule ilişkin bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, temyize konu çekişmeli 129 ada 25 parsel sayılı taşınmazın tapu kaydının beyanlar hanesindeki zilyetlik şerhinin iptaline karar verilmiş; hüküm, davalı ... İdaresi vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 30.05.2019 gününde oybirliği ile karar verildi.
