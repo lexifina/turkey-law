@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2019/1258 E. , 2019/2623 K.
+
+"İçtihat Metni"Mahkemesi:Asliye Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün duruşmalı olarak temyizen tetkiki davalı-birleşen dosya davacısı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı-birleşen dosya davalısı vekili Avukat ... ile davalı-birleşen dosya davacısı vekili Avukat ...geldi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra eksiklik nedeniyle mahalline iade edilen dosya ikmâl edilerek gelmiş olmakla dosyadaki kağıtlar okundu işin gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara ve mahkemece uyulan bozma kararı gereğince inceleme yapılarak hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve bozmanın şümulü dışında kalarak kesinleşen cihetlere ait temyiz itirazlarının incelenmesinin artık mümkün olmamasına göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 2.037,00 TL duruşma vekâlet ücretinin davalı-birleşen dosya davacısı ...'nden alınarak Yargıtay'daki duruşmada vekille temsil olunan davacı-birleşen dosya davalısı ... İnş. Enerji Tic. A.Ş.'ye verilmesine, 2547 sayılı Yasanın 56/b maddesi gereğince davalı-birleşen dosya davacısı harçtan muaf olduğundan harç alınmasına yer olmadığına, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 30.05.2019 gününde oybirliğiyle karar verildi.
