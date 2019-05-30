@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2016/14751 E. , 2019/6984 K.
+
+"İçtihat Metni" MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki karar iptali ve muarazanın giderilmesi davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı eczacı, davalı kurum tarafından, hasta ve yakınına ilaçların teslim edilmemesi ile yönlendirme neticesinde karşılanan reçete olduğu gerekçesiyle, 2012 protokolünün 5.3.5 ve 5.3.14 maddeleri uyarınca cezai şart ve fesih işleminin uygulandığını, yapılan işlemin hukuka aykırı olduğunu ileri sürerek, ceza-i işlemin hukuka aykırı olduğunun tespiti ile iptaline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, taraflarca tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının tüm, davacının aşağıdaki bent kapsamı dışında kalan sair temyiz itirazlarının reddine,
+2-Davaya konu, 2012 yılı protokolünün 5.3.14 maddesinin, 2016 protokolünün, protokolün yürürlüğe girdiği 01.01.2016 tarihinden itibaren yürürlükten kaldırıldığı sabit olmakla beraber, 6.12 maddesinde “Bu Protokolün yürürlük tarihinden önce herhangi bir nedenle Kurumca veya Kuruma devredilen kurumlarca sözleşmesi feshedilen ve/veya cezai şart uygulanan eczacının bu işleme karşı dava açmış olması ve açılan davanın Protokolün yürürlüğe girdiği tarihte kesinleşmemiş olması halinde yazılı talebi ile; Kurumca tespit edilen ve sözleşmesinin feshedilmesi ve/veya cezai şart uygulanmasına ilişkin fiil/fiiller için bu Protokolün (5) ve (6) numaralı maddelerinde yer alan hükümler uygulanır. Ancak Kurumca tahsil edilmiş olan cezai şart ve yersiz ödeme tutarları geri ödenmez, mahsup edilmez.
+Bu protokolden önceki protokollerde sözleşmenin feshi ve cezai şart gerektiren maddelerden bu protokolde kaldırılmış olanlar nedeniyle sözleşme feshi ve/veya cezai şart uygulanmış olan işlemler, konusu kalmadığından durdurulur ve işlem yapılmaz. Bu Protokolün yürürlük tarihinden önce (5.3) numaralı maddede sayılan fiillerden dolayı sözleşmesi feshedilen ve/veya cezai şart uygulanan eczanelerin yazılı talebi üzerine, bu Protokoldeki cezai şart ve fesih hükümleri uygulanır." hükmünün düzenlendiği yazılıdır. Hal böyle olunca, mahkemece, 2016 yılı protokolünün anılan hükmünün değerlendirilmek suretiyle sonucuna uygun karar verilmesi gerekli olup, bu husus gözardı edilerek yazılı olduğu şekilde karar verilmesi bozmayı gerektirmiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının tüm davacının sair temyiz itirazlarının reddine, 2.bentte açıklanan nedenlerle temyiz edilen hükmün davacı yararına BOZULMASINA, peşin alınan 27,70 TL harcın istek halinde davacıya iadesine, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 30/05/2019 gününde oybirliğiyle karar verildi.
