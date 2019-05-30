@@ -1,0 +1,15 @@
+20. Ceza Dairesi 2017/1298 E. , 2019/3414 K.
+
+"İçtihat Metni"İNCELENEN KARARLA
+İLGİLİ BİLGİLER
+Mahkeme : DİYARBAKIR 6. Ağır Ceza Mahkemesi
+
+Dosya İncelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+1)Sanık ... hakkında kurulan mahkûmiyet hükmünün incelenmesinde;
+TCK'nın 53. maddesinin uygulanması ile ilgili olarak Anayasa Mahkemesi'nin 08.10.2015 tarih ve E.2014/140; K.2015/85 sayılı kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+2)Sanık ... hakkında kurulan mahkûmiyet hükmünün incelenmesinde:
+a)Dosya kapsamına ve UYAP üzerinden yapılan incelemeye göre, olay tarihinde yapılan rutin yol kontrolü sırasında, Diyarbakır - Yalova seferini yapan yolcu otobüsünün bagajında yapılan aramada sanıklara ait valizlerin içerisinde 3.832,5 gram toz esrarın ele geçirildiği; diğer sanık ... ile birlikte yakalanan sanığın, kolluk görevlilerine “[TCKN] T.C. kimlik numaralı, ... oğlu, 11/02/1992 Diyarbakır doğumlu” ...’ya ait nüfus cüzdanını ibraz ettiği ve bu kimlik bilgilerine göre hakkında açılan kamu davası sonucu “uyuşturucu madde ticareti yapma” suçundan mahkûmiyetine karar verildiği, söz konusu hükmün sanık müdafii tarafından temyiz edilmesinin ardından, Diyarbakır Cumhuriyet Başsavcılığı’na başvuruda bulunan ...’nın, “01/03/2014 tarihli eylemi kendisinin gerçekleştirmediğine, kardeşi ...’nın kendisine ait kimliği kullanarak atılı suçu işlediğine” dair iddiası üzerine, yapılan soruşturma sonucu, ... hakkında Diyarbakır Cumhuriyet Başsavcılığı’nın 02/05/2019 tarihli, 2016/42454 soruşturma ve 2019/9694 esas sayılı iddianamesi ile TCK’nın 268/1. maddesi yollaması ile TCK’nın 267/1. maddesi; TCK’nın 188/3 ve 53. maddeleri uyarınca cezalandırılması istemi ile Diyarbakır 1. Ağır Ceza Mahkemesi’nde 2019/243 esas sayı ile açılan kamu davasının halihazırda derdest ise dava ile aralarında hukuki ve fiili irtibatı bulunan Diyarbakır 1. Ağır Ceza Mahkemesi’nin 2019/243 esas sayılı dosyanın birleştirilmesi, kesinleşmiş ise dava dosyasının aslı ya da denetime imkan verecek şekilde dosya içine konularak sonucuna göre, tüm deliller birlikte değerlendirilerek sanığın hukukî durumunun tayin ve takdiri gerekirken eksik araştırmaya dayalı olarak hüküm kurulması,
+b)Kabule göre de; Anayasa Mahkemesi'nin 08.10.2015 tarih ve E.2014/140; K.2015/85 sayılı kararının Resmi Gazetenin 24.11.2015 tarih ve ...... sayılı sayısında yayımlanarak yürürlüğe girmiş olması nedeniyle TCK'nın 53. maddesiyle ilgili olarak yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün BOZULMASINA, 30/05/2019 tarihinde oybirliği ile karar verildi.
