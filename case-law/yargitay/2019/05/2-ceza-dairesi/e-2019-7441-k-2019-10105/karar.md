@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2019/7441 E. , 2019/10105 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın hırsızlık suçundan eylemine uyan 5237 sayılı TCK’nın 142/1-b maddesinde öngörülen cezanın üst sınırına göre TCK'nın 66/1-e, 66/2 maddeleri uyarınca hesaplanan 8 yıllık zamanaşımının, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 04.09.2015 tarihi itibariyle durduğu ve sanığın denetim süresi içerisinde işlediği kasıtlı suçtan dolayı verilen hükmün kesinleşmiş olması karşısında, denetim süresi içerisindeki suçun işlendiği 21.04.2016 günü yeniden işlemeye başladığı nazara alındığında, dava zamanaşımının sanık hakkında ilk mahkumiyet hükmünün verildiği 22.11.2007 tarihi ile ikinci mahkumiyet hükmünün verildiği 21.02.2018 tarihi arasında geçmiş bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının, 5271 sayılı CMK'nın 223/8. maddesi gereğince zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 30/05/2019 gününde oybirliği ile karar verildi.
