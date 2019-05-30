@@ -1,0 +1,18 @@
+13. Ceza Dairesi 2018/6450 E. , 2019/9446 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığını ihlal, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+TEMYİZ EDENLER : Sanık ... ve müdafii, ..., katılan vekili
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık ... Kerece'nin tekerrüre esas alınan... 6. Asliye Ceza Mahkemesi'nin 2005/520 E-2007/831 Karar sayılı ilamındaki mahkumiyetinin, 765 sayılı TCK'nın 491/ilk (5237 sayılı TCK'nın 141/1) maddesinde düzenlenen hırsızlık suçuna ilişkin olması ve hükümden sonra 02.12.2016 tarihinde 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bentler arasında yer alan ve 765 sayılı TCK'nın 491/ilk (5237 sayılı TCK'nın 141/1) maddesinde tanımı yapılan hırsızlık suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur'' hükmü de gözetilerek 6763 sayılı Kanunun 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı Kanunun 253. maddesinde belirtilen esas ve usule göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilip hakkında bahsedilen ilamın esas alınarak TCK'nın 58. maddesinin uygulanıp uygulanmayacağı hususu infaz aşamasında gözetilmesi olanaklı kabul edilerek bozma sebebi yapılmamıştır.
+I-Sanıklar hakkında mala zarar verme suçundan kurulan mahkumiyet hükümlerinin incelenmesinde;
+14/04/2011 tarihinde yayınlanarak yürürlüğe giren 6217 sayılı Kanun'un 26. maddesi ile 5320 sayılı Kanuna eklenen geçici 2. madde uyarınca doğrudan verilen 3.000 TL'ye kadar olan adli para cezalarından ibaret mahkumiyet hükümleri kesin olup, sanıklar hakkında mala zarar verme suçundan dolayı tayin edilen 2400 TL adli para cezasına ilişkin hükmün, cezanın türü ve miktarı itibariyle temyizi mümkün bulunmadığından, 5320 sayılı Yasanın 8/1. maddesi aracılığı ile 1412 sayılı CMUK'un 317. maddesi gereğince katılan vekilinin temyiz itirazının tebliğnameye uygun olarak REDDİNE,
+
+II-Sanıklar ..., ..., ... ve ... hakkında hırsızlık ve sanıklar ..., ... ve ... konut dokunulmazlığını ihlal suçlarından kurulan hükümlerin incelenmesinde,
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-Dairemizin 11.12.2013 tarih, 2013/255 E- 2013/39117 K sayılı ilamıyla da belirtildiği halde, sanıklar hakkında hırsızlık suçundan kurulan hükümde, TCK'nın 61. maddesi uyarınca suç konusunun önem ve değeri, meydana gelen zarar veya tehlikenin ağırlığı gözetilerek alt sınırdan uzaklaşılarak hüküm kurulması gerektiğinin gözetilmemesi,
+2-Sanıklar hakkında konut dokunulmazlığını ihlal suçundan kurulan hükümlerin incelenmesinde sanıklar ..., ... ve ... hakkında tekerrür hükümlerinin uygulanması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ... ve müdafii ile sanık ... ve katılan vekilinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 30.05.2019 tarihinde oybirliği ile karar verildi.
