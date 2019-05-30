@@ -1,0 +1,17 @@
+3. Ceza Dairesi 2019/5428 E. , 2019/12060 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Kamuya yararlı işte çalışma seçenek tedbiri
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Tekerrüre esas sabıkası olan sanık hakkında TCK'nin 58/3. maddesi gereğince TCK'nin 86/2. maddesinde belirtilen seçimlik cezalardan hapis cezası seçildikten sonra sabıkası nedeniyle mükerrirlere özgü infaz rejimi uygulanması gerekirken, seçilen hapis cezasının TCK'nin 50/1-f maddesindeki tedbire çevrilerek sonuç ceza tedbir olduğundan tekerrür hükümlerinin uygulanamaz hale getirilmesi,
+2) Sanık hakkında hüküm kurulurken, kısa kararda yer verilmediği halde gerekçeli kararda tekerrüre esas sabıkası nedeniyle mükerrirlere özgü infaz rejiminin uygulanması yoluna gidildiğinden bahisle kısa karar ile gerekçeli karar arasında çelişkiye neden olunması,
+Bozmayı gerektirmiş, sanığın ve o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 30.05.2019 gününde oy çokluğuyla karar verildi.
+
+MUHALEFET ŞERHİ
+
+Tekerrüre esas mahkumiyeti bulunan sanık hakkında silahla kasten yaralama suçundan TCK’nin 86/2, 86/3-e, 29, 62, 50/1-f maddeleri gereğince verilen 3 ay 22 gün hapis cezasının 56 gün süreyle kamuya yararlı işte çalıştırma seçenek yaptırımına çevrilmesine ilişkin verilen kararda, 5237 sayılı Türk Ceza Kanunu'nun sistematiğinde kısa süreli hapis cezasının “seçenek yaptırımlardan birine çevrilmesi hükmü kuran mahkemenin takdirindedir. Mahkeme bu takdir yetkisini, suçlunun kişiliğine, sosyal ve ekonomik durumuna yargılama sürecinde duyduğu pişmanlığa ve suçun işlenmesindeki özelliklere göre kullanacaktır.
+Konu ile ilgili olarak madde metninde kısa süreli hapis cezasının seçenek yaptırımlardan birine çevrilebilmesi için kişinin daha önce suç işlememiş olması bir şart olarak aranmamaktadır. Başka bir anlatımla kişinin daha önce suç işlemiş olması, bilahare işlediği suçtan dolayı mahkum olduğu kısa süreli hapis cezasının seçenek yaptırımlardan birine çevrilmesine mutlak bir engel teşkil etmemektedir. Hakim, kişinin daha önce işlemiş olduğu suçu, bu suçun cinsini, bu suçtan dolayı hükmolunacak cezayı, bu cezanın seçenek yaptırımlardan birine çevrilmiş olup olmadığını, ertelenmiş olup olmadığını, suçlunun kişiliği ile ilgili olarak değerlendirecektir.
+Kanun koyucu Türk Ceza Kanunu'nun 58/1. maddesinde tekerrürü kural olarak benimsedikten sonra tekerrür şartlarını açıklarken aynı maddenin 3. fıkrasında seçimlik ceza olarak öngörülen suçlar yönünden bir sınırlama getirmiş, yine aynı Kanun’un 50/2. maddesinde de seçimlik cezalardan hapis cezayı tercih edildikten sonra, açıkça artık bu cezanın adli para cezasına çevrilemeyeceği hükmünü getirmiş diğer seçenek yaptırımlarla ilgili bir yasaklamayı bilinçli olarak öngörmemiştir. Aksi kabul kanunda olmayan bir hususun ihdası anlamına gelecektir. (Türk Ceza Hukuku Genel Hükümler Prof. Dr. ..., Prof Dr....., sayfa 532)
+Kanun koyucu tarafından 5237 sayılı Türk Ceza Kanun’unda tekerrür şartlarının varlığı halinde kısa süreli hapis cezalarının tedbire çevrilmesi yasaklanmadığından kanun koyucunun öngörmediği bir şekilde TCK’nin 58. maddesindeki metnin sanığın aleyhine yorumlanarak kanunda olmayan bir husus ihdas edildiğinden; çoğunluğun (1) no.lu bozma hususundaki görüşüne katılmıyorum.
