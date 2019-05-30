@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/27282 E. , 2019/6696 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nin 155/2, 62, 52/2, 53 ve CMK'nin 223/5. maddeleri gereğince açıklanması geri bırakılan mahkumiyet hükmünün açıklanması
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, katılan ... adına kayıtlı ... plakalı aracı temyiz dışı sanık ... ile birlikte satın almak istediği, otomobili ertesi günü getirmek koşuluyla denemek amacıyla katılanın eşi ...’den teslim aldıkları ancak Ilgın ilçesine götürerek ... isimli şahsa haricen sattıklarının iddia edildiği somut olayda,
+Sanık hakkında yapılan yargılama sonucunda atılı suçtan hükmün açıklanmasının geri bırakılması kararı verildiği, kararın kesinleşmesinden sonra sanığın denetim süresi içinde kasten yeni bir suç işlemesi nedeniyle hükmün açıklanmasının geri bırakılması kararı kaldırılarak, hükmün açıklanmasına karar verildiği, sanığın denetim süresi içinde işlediği Ilgın Asliye Ceza Mahkemesinin 24/01/2014 tarih 2012/361 esas 2013/420 karar sayılı ilamı ile mahkumiyetine ilişkin kararında belirtilen TCK'nın 125/1. maddesinde düzenlenen hakaret suçu ve TCK'nın 151/1. maddesinde düzenlenen mala zarar verme suçu 02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı kanun ile değişik 5271 sayılı CMK'nın 253. maddesine göre uzlaşma kapsamında kalması ve sanık ile katılan arasında 6763 sayılı yasa ile değişik 5271 sayılı CMK'nın 253. ve 254. maddeleri gereğince uzlaştırma işleminin yapılması için dosyanın yeniden değerlendirilmesi lüzumu karşısında, ihbara konu suça ilişkin belirtilen işlemlerin akıbetinin mahkemesinden sorulup sonucuna göre hükmün açıklanıp açıklanamayacağının tartışılması zorunluluğu,
+Bozmayı gerektirmiş, sanığın temyiz istemi bu bakımdan yerinde görülmüş olduğundan hükmün açıklanan nedenle 1412 sayılı CMUK’un 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 30/05/2019 tarihinde oybirliğiyle karar verildi.
