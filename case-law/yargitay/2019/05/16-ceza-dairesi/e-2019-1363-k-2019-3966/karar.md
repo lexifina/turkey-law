@@ -1,0 +1,19 @@
+16. Ceza Dairesi 2019/1363 E. , 2019/3966 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : Sanıklar hakkında ayrı ayrı; silahlı terör örgütüne üye olma suçundan; TCK'nın 314/2, 62/1, 53/1-2-3, 58/9,
+63/1. maddeleri ve 3713 sayılı Kanunun 5/1. maddeleri uyarınca mahkumiyet kararlarına yapılan istinaf
+başvurularının düzeltilerek esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler, sanıkların savunması ve gerekçe içeriğine göre yapılan inceleme sonunda;
+1-Sanıklar ... ve ... hakkında kurulan hükümlerin incelenmesinde;
+Tüm dosya kapsamı gözetilerek diğer delillerin atılı suçun sübutu için yeterli olduğu görülmekle, sanıkların bylock kullanıcısı olduğunu bildiren ayrıntılı bylock tespit ve değerlendirme tutanaklarının gelmesi beklenilmeden karar verilmesi sonuca etkili görülmemiştir.
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanıklar müdafilerinin temyiz dilekçelerinde ileri sürdükleri nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükümlerin ONANMASINA,
+2-Sanık ... hakkında kurulan hükmün incelenmesinde;
+Yargıtay Ceza Genel Kurulu tarafından onanarak kesinleşen Dairemizin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 esas, 2017/3 karar sayılı kararında ByLock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle; örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının, her türlü şüpheden uzak, kesin kanaate ulaştıracak teknik verilerle tespit edilmesi halinde sanığın örgütle bağlantısını gösteren bir delil olarak kabul edilmesi mümkündür.
+ByLock kullanıcısı olduğunu kabul etmeyen sanığın ByLock uygulamasını kullandığının kuşkuya yer vermeyecek şekilde teknik verilerle tespiti halinde delilin suç vasfının tayini açısından belirleyici nitelikte olması karşısında; istinaf aşamasından sonra dosya içerisine konulduğu anlaşılan ve sanığın ByLock kullanıcısı olduğunu bildiren ayrıntılı ByLock tespit ve değerlendirme tutanağı ile ...ve... isimli şahısların teşhis ve ifade tutanaklarının CMK'nın 217. maddesi uyarınca duruşmada sanık ve müdafiine okunarak diyeceklerinin sorulması ve gerektiğinde duruşmaya celp edilip tanık olarak dinlendikten sonra tüm deliller bir bütün olarak değerlendirilerek sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ve yetersiz belge ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, bu sebepten dolayı hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Rize Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Samsun Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.05.2019 tarihinde oybirliğiyle karar verildi.
