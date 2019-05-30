@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/6907 E. , 2019/6935 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 50/1-a, 52/2-4, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+İncelenen dosyada; 05.08.2017 tarihli ve 30145 mükerrer sayılı Resmi Gazete'de yayımlanan 7035 sayılı Bölge Adliye ve Bölge İdare Mahkemelerinin İşleyişinde Ortaya Çıkan Sorunların Giderilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 21. maddesi ile değişik 5271 sayılı CMK'nın 291. maddesinin 1. fıkrasındaki 15 günlük sürenin istinaf mahkemelerine ilişkin temyiz süresini düzenlediği, daha önce Yargıtay incelemesinden geçen dosyalara ilişkin temyiz süresinin 5320 sayılı Kanunun 8. maddesi uyarınca uygulanmakta olan 1412 sayılı CMUK'un 310. maddesine göre 1 hafta olduğu gözetilmeksizin, hüküm fıkrasında temyiz süresinin 15 gün olarak belirlenmesi suretiyle sanığın yanıltıldığı anlaşıldığından, sanığın yokluğunda 22.06.2018 tarihinde verilen ve 09.07.2018 tarihinde tebliğ olunan hükme ilişkin sanık müdafiinin 27.08.2018 tarihli temyiz talebinin süresinde olduğu kabul edilerek yapılan incelemede:
+Yargıtay Ceza Genel Kurulunun 23/01/2018 tarih, 2017/463 Esas, 2018/20 Karar sayılı ve 23/01/2018 tarih, 2015/962 Esas, 2018/16 Karar sayılı ilamlarında vurgulandığı üzere, sanık hakkında hükmolunan adli para cezasının ödenmemesi halinin infaz aşamasında değerlendirilmesi gerektiği dikkate alındığında, 5237 sayılı TCK'nın 52/4. maddesi yerine 5275 sayılı Kanunun 106/3. maddesinin uygulanması bozma nedeni yapılmamıştır.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin kusura, hükmün açıklanmasının geri bırakılması kararı verilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 30/05/2019 tarihinde oy birliğiyle karar verildi.
