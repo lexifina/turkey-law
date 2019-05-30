@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2016/6045 E. , 2019/5191 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+08.02.2008 tarih ve ... sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren ... sayılı Kanun'un 276. maddesi ile değişik ... sayılı Vergi Usul Yasasının 359/a-2. maddesindeki 1 yıl olan hapis cezasının alt sınırının, 03.07.2009 tarih ve ... sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren ... sayılı Kanun'un 23. maddesiyle “18 ay” olarak değiştirildiği; belirlenen suç tarihine göre öngörülen hapis cezasının alt sınırının 18 ay olduğu gözetilmeden, 1 yıl olarak belirlenmesi suretiyle eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yargılama sürecindeki işlemlerin hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen görüşler ile delillerin gerekçeli kararda gösterilip tartışılarak değerlendirildiği, vicdanî kanının deliller ve dosyadaki bilgilerle uyumlu olarak kesin verilere dayandırıldığı, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, fiile uyan suç tipi ile yaptırımların doğru biçimde belirlenip uygulandığı, kurulan hükümde eleştiri dışında bir aykırılık bulunmadığı anlaşılmış; sanığın temyiz nedenleri yerinde görülmemiş olduğundan, hükmün ONANMASINA, 30.05.2019 tarihinde oy birliğiyle karar verildi.
