@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+8. HUKUK DAİRESİ
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F MAHKEMESİ K A R A R I
+DOSYA NO: 2019/1761
+KARAR NO : 2019/1081
+İNCELENEN KARARIN
+MAHKEMESİ: İstanbul Anadolu 2. Asliye Ticaret Mahkemesi
+TARİHİ : 17/05/2016
+NUMARASI : 2016/1398 D.İş-2016/1398 K.
+DAVANIN KONUSU: Hakem Kararının Tebliğe Çıkarılması / Saklanması
+İSTİNAF KARAR TARİHİ: 30/05/2019
+Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına karşı, istinaf yasa yoluna başvurulması üzerine yapılan ön inceleme sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ:Dosya kapsamından, davalı ... A.Ş.vekilince İstanbul Anadolu 2.Asliye Ticaret Mahkemesinin 2016/1398 D.İş sayılı saklama kararına konu dosyasına hitaben verilen 04/01/2017 günlü dilekçede, Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince verilen 04/12/2016 gün 2016/İHK.3265 sayılı kararına yönelik olarak temyiz yasa yoluna başvurulduğunun açıklandığı, oysa dilekçenin verildiği 17/05/2016 gün 2016/1398 D.İş-2016/1398 sayılı kararın Sigorta Tahkim Komisyonu Uyuşmazlık Hakemince verilen 23/03/2016 gün 2015/E.26348-2016/K.973 sayılı kararın saklanması ile ilgili olduğu; Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince verilen 04/12/2016 gün 2016/İ.25996-2016/İHK.3265 sayılı karara ilişkin olarak verilmiş herhangi bir saklama kararı olmadığı halde, davalı sigorta şirketi vekilinin yaptığı hata sonucunda, istinafa ilişkin tüm işlemlerin; yanılgılı bir biçimde, başka bir tahkim kararına ait olan İstanbul Anadolu 2.Asliye Ticaret Mahkemesinin 2016/1398 D.İş sayılı dosyası kapsamında yapılarak devam ettirildiği ve bu şekilde dosyanın Dairemize intikal ettiği anlaşılmıştır. Bu durumda, Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 04/12/2016 gün 2016/İ.25996 -2016/İHK.3265 sayılı kararına konu olan ve sigorta tahkim komisyonuna ait 28/12/2016 gün THK.SB.2016.202062 sayılı yazısı ekinde bulunan dosya ile ilgili olarak hangi mahkemece saklama kararı verildiğinin araştırılması, verilmiş bir karar olduğu belirlenir ise, bu kararın dosyası ile birleştirilmesi ve bu saklama kararının itiraz hakem heyeti kararı ile birlikte istinaf yasa yoluna başvurmayan taraflara tebliğ edilip edilmediğinin belirlenmesi, tebliğ edilmediği sonucuna varılır ise; saklama kararının ve davalıya ait istinaf dilekçesinin, itiraz hakem heyeti kararıyla birlikte istinaf yasa yoluna başvurmayan davacı vekiline usulüne uygun şekilde tebliğinin sağlanması; Herhangi bir saklama kararı olmadığı sonucunda varılırsa, istinaf yasa yoluna başvuru konusu olan Sigorta Tahkim Komisyonunun 04/12/2016 gün ve 2016/İ.25996-2016/İHK.3265 sayılı karara ilişkin olarak usulüne uygun şekilde saklama kararı oluşturulması; oluşturulacak bu saklama kararının ve davalıya ait istinaf dilekçesinin, itiraz hakem heyeti kararıyla birlikte istinaf yasa yoluna başvurmayan davacı vekiline usulüne uygun şekilde tebliğinin sağlanması, istinaf süresinin beklenilmesi; ayrıca mümkün olduğu takdirde, hatalı temyiz (istinaf) işlemlerinin İstanbul Anadolu 2.Asliye Ticaret Mahkemesine ait 2016/1398 D.İş sayılı dosyadan Uyap ortamından silinerek, olması gereken saklama kararına ilişkin dosyaya aktarılmasının sağlanılması ve ondan sonra dosyanın istinaf incelemesi yapılmak üzere Dairemize gönderilmesi için İstanbul Anadolu 2.Asliye Ticaret Mahkemesine geri çevrilmesi gerekmiştir.
+HÜKÜM: Gerekçe uyarınca; Dosyanın, yukarıda gösterilen biçimde işlem yapılmak üzere mahkemesine GERİ ÇEVRİLMESİNE,HMK.m.352 hükmü uyarınca, dosya üzerinde yapılan inceleme sonucunda ve KESİN olmak üzere, oy birliğiyle karar verildi.30/05/2019.
