@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2019/1276 E. , 2019/3210 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı ... aleyhine 29/08/2014 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; maddi tazminat davasının kabulüne, manevi tazminat davasının kısmen kabulüne dair verilen 27/12/2018 günlü kararın Yargıtayca incelenmesi davalı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylem nedeniyle uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir. Mahkemece; davanın kısmen kabulüne karar verilmiş: hüküm, davalı tarafından temyiz edilmiştir.
+Davacı vekili, tarafların kardeş olduklarını, davalının miras paylaşımı nedeni ile davacıyı silahla yaraladığını ve bu nedenle ceza yargılamasında mahkumiyetine karar verildiğini, davacının kalıcı maluliyetinin bulunduğunu belirterek oluşan maddi ve manevi tazminat ödetilmesini istemiştir.
+Davalı, davanın reddini istemiştir.
+Mahkemece davanın zamanaşımından reddine dair verilen ilk kararı, Dairemizin 26/05/2015 gün, 2015/5758 esas, 2015/6754 karar sayılı ilamıyla bozulmuştur. Mahkemece bozmaya uyularak yapılan yargılama sonunda davacının ıslah talebi de gözetilerek davanın kısmen kabulüne karar verilmiştir.
+Islah, iddia ve savunmanın genişletilmesi ve değiştirilmesi yasağının istisnası olup 1086 sayılı HUMK'un 83 ve devamı maddelerinde, 6100 sayılı HMK'nın 176 ve devamı maddelerinde düzenleme altına alınmıştır. Her iki Kanunda da ıslahın tahkikatın bitimine kadar yapılması gerektiği öngörülmüş, 04/02/1948 tarih ve 1944/10-1948/3 sayılı İçtihadı Birleştirme Kararı ile de bozmadan sonra ıslah yapılamayacağı kabul edilmiştir. Şu durumda eldeki davada; bozma kararından sonra yapılan ıslah ile arttırılan istemin kabulü yasal düzenlemeye ve İçtihadı Birleştirme kararına aykırıdır. Karar, açıklanan nedenle yerinde görülmemiş ve bozmayı gerektirmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda gösterilen nedenlerle BOZULMASINA, bozma nedenine göre davalının diğer temyiz itirazlarının bu aşamada incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 30/05/2019 gününde oy birliğiyle karar verildi.
