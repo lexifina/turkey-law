@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2018/1810 E. , 2019/6683 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : TCK'nın 73/4 ve CMK'nın 223/8 maddesi uyarınca kamu davasının düşürülmesine
+
+Güveni kötüye kullanma suçundan sanık hakkında kamu davasının düşmesine ilişkin karar, O yer Cumhuriyet Savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Müştekinin yaşı on beş yaşından küçük olup, alınan doktor raporuna göre işlediği suçların hukuki anlam ve önemini algılama ve davranışlarını yönlendirme yeteneği yeterince gelişmediğine dair rapor bulunan oğlu ...'nın, evde anne ve babasından habersiz 1 adet 22 ayar bilezik ile yüzüğü alarak aynı mahalleden tanıdığı sanığa “bunu satıp bisiklet alacağını, anne ve babasının haberi olduğunu, yaşı küçük olduğu için kuyumcuların bozmayacağını” söyleyip verdiği, bunun üzerine sanığın müştekiye ait altınları kuyumcuya götürüp sattığı, müştekinin tüm ısrarlarına rağmen parasını vermediği, bu surette sanığın güveni kötüye kullanma suçunu işlediği iddia olunan somut olayda, sanığın üzerine atılı güveni kötüye kullanma suçunun şikayete tabi olduğu, müşteki Jamıleh Mojadddıdı'nın 25/12/2014 tarihinde alınan beyanında, sanık hakkındaki şikayetinden vazgeçtiği dikkate alınarak mahkemece sanık hakkında açılan kamu davasının şikayetten vazgeçme nedeniyle düşmesine karar verilmesinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, O yer Cumhuriyet Savcısının sair temyiz itirazlarının reddine; ancak,
+Sanık hakkındaki kamu davasının CMK'nın 223/8. maddesi uyarınca şikayetten vazgeçme nedeniyle "düşmesine" hükmedilmesi gerekirken, "düşürülmesi" denilmek sureti ile hüküm kurulması,
+Bozmayı gerektirmiş, O yer Cumhuriyet Savcısının temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun'un 8. maddesi uyarınca uygulanması gereken CMUK'nın 321.maddesi gereğince BOZULMASINA; fakat, bu aykırılığın yeniden yargılama yapılmaksızın aynı Kanun'un 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından “düşürülmesine’’ ibaresinin çıkarılıp ‘’düşmesine’’ ibaresinin eklenmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 30.05.2019 tarihinde oybirliğiyle karar verildi.
