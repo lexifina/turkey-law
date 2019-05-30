@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2019/804 E. , 2019/11229 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki el atmanın önlenmesi, eski hale iade ve ecrimisil, birleştirilen dava ise kamulaştırmasız el atılarak üzerine pilon dikilip enerji nakil hattı geçirilen taşınmazın, pilon yeri bedeli ile irtifak hakkı karşılığının tahsili davasından dolayı yapılan yargılama sonunda: Davanın ... ile ... yönünden husumetten reddine, el atmanın önlenmesi talebi konusuz kaldığından karar verilmesine yer olmadığına, ... yönünden kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı ile davalı ... Genel Müdürlüğü vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, el atmanın önlenmesi, eski hale iade ve ecrimisil, birleştirilen dava ise kamulaştırmasız el atılarak üzerine pilon dikilip enerji nakil hattı geçirilen taşınmazın, pilon yeri bedeli ile irtifak hakkı karşılığının tahsili istemine ilişkindir.
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılmış, davalılardan ... ve ... yönünden açılan davanın pasif husumet yokluğu nedeni ile reddine, el atmanın önlenmesi talebi konusuz kaldığından karar verilmesine yer olmadığına, ... Genel Müdürlüğü hakkında açılan davanın ise kısmen kabulüne karar verilmiş; hüküm, davacı ile davalı ... Genel Müdürlüğü vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre, el atmanın önlenmesi talebi konusuz kaldığından karar verilmesine yer olmadığına karar verilmesinde davaya konu teşkil eden arazi niteliğindeki ... ili, ... ilçesi, ... köyü, 174 ada 36 parsel sayılı taşınmaza gelir metoduna göre değer biçilmesinde ve pilon yeri bedeli ile irtifak hakkı karşılığının tahsili ile ecrimisile hükmedilmesinde bir isabetsizlik görülmemiştir.
+Davacı ile ... Genel Müdürlüğü vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, temyiz edenlerden peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 30/05/2019 gününde oybirliğiyle karar verildi.
