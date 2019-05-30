@@ -1,0 +1,13 @@
+16. Ceza Dairesi 2018/791 E. , 2019/4001 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : 3713 sayılı Kanunun 7/1 maddesi yollamasıyla TCK’nın 314/2, 3713 sayılı Kanunun 5/1, TCK’nın 62/1, 53, 55, 58/9, 63 maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1-Gerekçeli karar başlığında suç tarihinin “29.03.2014” olmasına rağmen “30.03.2013 - 29.03.2014 tarihleri arası” olarak yazılması,
+2-Silahlı terör örgütü üyesi olduğu kabul edilen sanık hakkında ceza hükmü tesis edilirken delalet maddesi olarak 3713 sayılı Kanunun 7/1. maddesinin gösterilmeyeceğinin gözetilmemesi,
+3-Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile TCK'nın 53/1. maddesindeki bazı düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulmasında zorunluluk bulunması,
+4-Adli emanette kayıtlı olan imajların alındığı hard diskinin, dosyada delil olarak saklanması gerektiği gözetilmeksizin yazılı şekilde sahibine iadesine karar verilmesi,
+Bozmayı gerektirmiş olup hükmün bu nedenlerle BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususların CMUK'nın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan gerekçeli karar başlığında suç tarihi kısmında bulunan “30.03.2013 - 29.03.2014 tarihleri arası” ibaresinin çıkartılarak yerine “29.03.2014” ibaresinin eklenmesi, hükmün 1. fıkrasından “3713 sayılı yasanın 7/1 maddesi yollamasıyla” ibaresinin çıkarılması, hükümden TCK'nın 53. maddesinin uygulanmasına ilişkin kısımlarının bütünüyle çıkarılarak yerine "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53. maddesinin sanık hakkında uygulanmasına" ibaresinin eklenmesi ve hükmün 7. fıkrasından “(1) adet Segate marka SN:Z3TP3BG4 numaralı 500 GB imajların alındığı Harddiskin” ibaresinin çıkarılarak, 8. fıkrasına “dosyada delil olarak saklanmasına” ibaresinden önce gelmek üzere eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 30.05.2019 tarihinde oybirliğiyle karar verildi.
