@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2019/1734 E. , 2019/32273 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1. 4926 sayılı Kaçakçılıkla Mücadele Kanununun 4/a-2. maddesinde atılı eylemin müeyyidesi adli para cezasını, 5607 sayılı Kaçakçılıkla Mücadele Kanununun 3/1. maddesinde ise hürriyeti bağlayıcı cezanın yanında adli para cezasını da içermekte olduğu; kısa süreli hürriyeti bağlayıcı cezanın 5237 sayılı TCK'nun 50. maddesi gereğince adli para cezasına veya diğer seçenek yaptırımlara çevrilmesi halinde verilen sonuç ceza itibariyle 5607 sayılı Yasanın sanık lehine olabileceği gözetilerek olaya suç tarihinde yürürlükte bulunan 4926 sayılı Kaçakçılıkla Mücadele Kanunu ile suç tarihinden sonra 31.03.2007 tarihinde yürürlüğe giren 5607 sayılı Kaçakçılıkla Mücadele Kanununun ilgili bütün hükümleri uygulanarak elde edilecek sonuçların birbiriyle karşılaştırılması ve karar yerinde tartışılması suretiyle lehe olan yasanın belirlenmesi ve sonucuna göre hüküm kurulması gerekirken denetime olanak verecek şekilde bu husus tartışılmadan hüküm tesisi,
+2. Sanığın haklarında verilen hagb hükmü kesinleşen diğer sanıklarla birlikte işlediği fiilden dolayı eylemin toplu kaçakçılık olarak değerlendirilip buna göre sanığa, suça konu eşyanın bağımsız bilirkişi tarafından tespit edilen CİF değeri üzerinden Gümrük İdaresi'nce belirlenecek gümrüklenmiş değerin 4,5 katı olan meblağ için müteselsilen sorumlu olmak üzere ön ödeme önerisinde bulunulması gerekirken önödeme önerisinde müteselsilen ödenebileceği belirtilmeden ve gümrüklenmiş değerin 4,5 katı yerine gümrük vergilerinin 4,5 katı üzerinden mahkumiyetine hükmolunması,
+3. Dava konusu kaçak sigaraların 5607 sayılı Yasanın 13/1. maddesi yollamasıyla TCK'nun 54/4. maddesi gereğince müsaderesine karar verilmesi gerekirken yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, sanığın cezada kazanılmış hakkının saklı tutulmasına, 30/05/2019 gününde oybirliğiyle karar verildi.
