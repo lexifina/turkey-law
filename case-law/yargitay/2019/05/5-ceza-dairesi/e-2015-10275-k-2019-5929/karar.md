@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2015/10275 E. , 2019/5929 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Tebliğname başlığında adlarına yer verilen sanıklardan ... hakkında ihaleye fesat karıştırma ve resmi belgede sahtecilik suçlarından, ... hakkında ise ihaleye fesat karıştırma suçundan verilen beraat hükümlerine yönelik temyiz talebi bulunmadığı, sanık ... müdafin temyiz talebinin resmi belgede sahtecilik suçundan verilen mahkumiyet hükmüne yönelik olduğu gözetilerek buna hasren yapılan incelemede;
+İddianame içeriğine, sevke, temyizin kapsamına ve 2797 sayılı Yargıtay Kanununa 6572 sayılı Kanunun 27. maddesi ile eklenen 14. madde uyarınca oluşturulan Yargıtay Birinci Başkanlık Kurulu tarafından hazırlanan ve Resmi Gazete'de yayımlanarak yürürlüğe girip 02/02/2015 tarihi itibarıyla uygulanmaya başlanan 19/01/2015 tarihli ve 2015/8 sayılı iş bölümü Kararına ve bu kararda Yargıtay Ceza Daireleri iş bölümünü düzenleyen ortak hükümlerde yer alan “Daireler arasında iş bölümünün belirlenmesinde, 28/06/2014 tarihinden önce düzenlenen tebliğnameler bakımından iddianame veya iddianame yerine geçen belgedeki nitelendirmeye göre görevli daire belirlenir. Bu tarihten sonra düzenlenen tebliğnameler bakımından ise mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda da iddianame veya iddianame yerine geçen belgedeki nitelendirme esas alınır.'' şeklindeki düzenlemeye ve tebliğnamenin düzenlendiği tarihte yürürlükte bulunan Yargıtay Kanununun 14. maddesine göre; temyiz incelemesi yapma görevinin Yüksek 11. Ceza Dairesine ait bulunduğu anlaşıldığından Dairemizin GÖREVSİZLİĞİNE, esası incelenmeyen dosyanın ilgili Daireye GÖNDERİLMESİNE 30/05/2019 tarihinde oy birliğiyle karar verildi.
