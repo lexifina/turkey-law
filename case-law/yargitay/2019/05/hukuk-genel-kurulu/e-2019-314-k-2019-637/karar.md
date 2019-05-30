@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2019/314 E. , 2019/637 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki “geçici su aboneliği tesisi” davasından dolayı bozma kararı üzerine direnme yoluyla Ankara 4. Tüketici Mahkemesince verilen 21.01.2015 tarihli ve 2014/1823 E., 2015/47 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 06.12.2018 tarihli ve 2017/3-1029 E., 2018/1863 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davalı vekilince verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulunun bozma kararında yer alan açıklamalara göre 6100 sayılı Hukuk Muhakemeleri Kanunu’nun Geçici 3. Maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 370TL para cezasının karar düzeltme isteyenlerden alınarak Hazineye gelir kaydedilmesine; gerekli karar düzeltme harcı peşin alındığından başka harç alınmasına yer olmadığına, 30.05.2019 tarihinde oy birliği ile kesin olarak karar verildi.
