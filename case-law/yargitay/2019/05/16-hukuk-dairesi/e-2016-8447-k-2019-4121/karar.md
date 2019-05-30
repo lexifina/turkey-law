@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/8447 E. , 2019/4121 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi süresinde duruşmalı olarak istenmiştir. Yargıtay duruşması için gerekli tebligat giderlerinin ödenmemesi nedeniyle duruşma isteminin reddine, incelemenin evrak üzerinde yapılmasına karar verildi. İnceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu Baykan İlçesi ... Köyü çalışma alanında bulunan 184 ada 4 parsel sayılı 11.344,81 metrekare yüzölçümündeki taşınmaz ..., 184 ada 21 parsel sayılı 35.545,68 metrekare yüzölçümündeki taşınmaz ..., 184 ada 26 parsel sayılı 9.968,40 metrekare yüzölçümündeki taşınmaz ise ... adına kazandırıcı zamanaşımı zilyetliği nedeniyle tespit ve tescil edilmiştir. Davacı ..., çekişmeli taşınmazların müşterek muristen intikal ettiği ve mirasçılar arasında terekenin taksim edilmediği iddiasına dayanarak tapu iptali ve tescil istemiyle dava açmıştır. Mahkemece 8. Hukuk Dairesi’nin usule ilişkin bozma ilamına uyularak yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 30.05.2019 gününde oybirliği ile karar verildi.
