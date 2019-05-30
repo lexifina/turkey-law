@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/29683 E. , 2019/6663 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm, O yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, katılan ... adına kayıtlı olup katılan ...’dan 5 günlüğüne kiraladığı otomobili, kira süresi sona erdiği halde, iade etmeyip kazalı bir şekilde gecikmeli olarak çekici ile katılanlara gönderdiği, bu suretle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda;
+Tanık ...’ın, suça konu aracın sanık tarafından kendisine mobilya makinası karşılığında satıldığına ve söz konusu aracın devri üzerine yapılmadığı için bu aracı sanığa iade ettiğine yönelik beyanda bulunması karşısında; söz konusu aracın kira süresi sona erdikten sonra Ankara ilinde kazaya karıştığı ve hasarlı vaziyette katılan ...’a kolluk aracılığıyla teslim edilmiş olduğu da dikkate alınarak, sanık savunmaları, katılan ve tanık beyanları, otomobil kira sözleşmesi, 28/05/2009 tarihli tutanak, aracın hasarlı haline ilişkin fotoğraflar ve tüm dosya kapsamından; sanığın, 5 gün süreyle kullanmak üzere katılan ...’tan kiraladığı suça konu otomobili, kira süresi sona erdiği halde, iade etmeyip uhdesinde tutarak yarar sağlaması şeklinde sübut bulan eyleminin, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaştırma kapsamında kalan ve TCK'nın 155/1 maddesinde düzenlenen güveni kötüye kullanma suçunu oluşturduğu gözetilmeden, atılı suçtan mahkumiyeti yerine, delillerin takdirinde hataya düşülerek yazılı şekilde beraatine hükmedilmesi,
+Kanuna aykırı olup, O yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 30/05/2019 tarihinde oybirliğiyle karar verildi.
