@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/8152 E. , 2019/4110 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+2015 yılında 3402 sayılı Yasa'ya 5831 sayılı Yasa'nın 8. maddesi ile eklenen Ek-4. madde kapsamında yapılan kullanıcı güncelleme çalışması sonucunda Arnavutköy İlçesi ... Köyü çalışma alanında bulunan 2191 parsel sayılı 1.485,00 metrekare yüzölçümündeki taşınmaz güncelleme tutanağının beyanlar hanesine; "değişiklik yok, üzerindeki iki katlı ev ...’e aittir" şerhi yazılarak bahçeli ahşap ev vasfıyla Hazine adına tespit ve tescil edilmiştir. Davacılar ... ve arkadaşları, taşınmazın müşterek muristen intikal ettiği ve tüm mirasçıların hak sahibi olduğu iddiasına dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazların tapu kaydının beyanlar hanesine, taşınmaz üzerindeki iki katlı evin ... mirasçılarına ait olduğu şerhinin yazılmasına karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 30.05.2019 gününde oybirliği ile karar verildi.
