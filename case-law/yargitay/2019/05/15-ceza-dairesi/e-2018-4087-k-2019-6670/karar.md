@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2018/4087 E. , 2019/6670 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Beraat (ayrı ayrı)
+
+Nitelikli dolandırıcılık suçundan sanıkların beraatlerine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıkların, bir şekilde temin ettikleri ele geçirilemeyen yeşil kartları kullanarak tedavi olup doktor tarafından yazılan ilaçları aldıkları, böylece sanık ...’ın 37,03 TL ve sanık ...’ın oğlu olan Yiğit için ise 36,15 TL eczane gideri oluşmasına sebep olarak katılan kurumu zarara uğrattıkları, bu suretle sanıkların nitelikli dolandırıcılık suçunu işlediklerinin iddia edildiği olayda; sanık savunmaları, katılan beyanları, katılan kurumdan ve Aydın Sosyal Güvenlik İl Müdürülüğü’nden gelen cevabi yazılar ile tüm dosya kapsamına göre; sanıkların suç tarihinde hiçbir sosyal güvencelerinin olmadığının tespit edilmesi karşısında, Avrupa İnsan Hakları Sözleşmesi, Sağlık Bakanlığı’nın 11.05.2000 tarihli Resmi Gazete’de yayımlanan Acil Sağlık Hizmetleri Yönetmeliği, 2008/13 sayılı Başbakanlık Genelgesi, 3816 Sayılı Ödeme Gücü Olmayan Vatandaşların Tedavi Giderlerinin Yeşil Kart Verilerek Devlet Tarafından Karşılanması Hakkında Kanun’un 2. maddesi, 2022, 5510 ve 3816 sayılı Kanun’un 11/2. maddesi birlikte değerlendirildiğinde, sanıklara atılı suçun yasal unsurlarının oluşmadığı anlaşılmakla, mahkeme tarafından verilen beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin atılı suçun sanıklar tarafından işlendiğine ve eksik incelemeye ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 30/05/2019 tarihinde oybirliğiyle karar verildi.
