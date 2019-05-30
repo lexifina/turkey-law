@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 6. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 6. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/1220",
+  "karar_no": "2019/483",
+  "decision_date": "2019-05-30",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=518025500",
+  "source_id": "518025500",
+  "source_sha256": "e9b323c7e98aa44d995b8e0a20359caa20747c35cacb42d58d994b95a08d9424",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:518025500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
