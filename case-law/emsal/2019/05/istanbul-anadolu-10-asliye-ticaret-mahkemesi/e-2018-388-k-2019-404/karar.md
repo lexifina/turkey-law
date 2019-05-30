@@ -1,0 +1,22 @@
+T.C. İstanbul Anadolu 10. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2018/388 Esas
+KARAR NO : 2019/404
+DAVA : İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ: 24/12/2018
+KARAR TARİHİ: 30/05/2019
+Mahkememizde görülmekte olan İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan) davasının dosya üzerinde yapılan inceleme sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA :
+Davacı dava dilekçesinde özetle;Müvekkili ile davalı firma arasında 01/01/2017 tarihinde akdetmiş olduğu sözleşme gereği Serbest Muhasebeci Mali Müşavir olarak davalı firmaya ait ticari defter ve kayıtlarının muhasebesel işlemlerinin takibini yapmak suretiyle hizmet sunduğunu, hizmet karşılığında müvekkilinin 12.887,50 TL lik hizmet bedelinin ödenmediğini,bu nedenle İstanbul Anadolu 9. İcra Müdürlüğünün --------- E. Sayılı dosyasından takip başlatıldığını, takibe 01/11/2018 tarihinde itiraz edildiğini ve takibin durdurulduğunu, haksız ve mesnetsiz olarak yapılan itirazın iptaline,alacağın %20 sinden aşağı olmamak kaydıyla icra ve inkar tazminatına hükmedilmesine ve takibin devamına karar verilmesini dava ve talep etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava, taraflar arasındaki serbest muhasebecilik ve mali müşavirlik ilişkisine dayalı cari hesap alacağına istanaden başlatılan icra takibine yapılan itirazın İİK 67. maddesi kapsamında iptali davasıdır.
+Somut olayda davacı, serbest muhasebeci mali müşavir olup, davalıya vermiş olduğu muhasebecilik hizmeti sebebiyle ödenmeyen hizmet bedelinin tahsili için başlatılan icra takibine itirazın iptalini talep etmiştir.Taraflar arasındaki temel uyuşmazlık muhasebecilik hizmetinden kaynaklanmakta olup davacı mali müşavir serbest meslek erbabıdır.Davacı mali müşavir tacir sıfatını haiz değildir.
+Her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ticari dava sayılır(TTK m.4). Aksine hüküm bulunmadıkça, dava olunan şeyin değerine veya tutarına bakılmaksızın asliye ticaret mahkemesi tüm ticari davalara bakmakla görevlidir.(TTK m.5).
+01.07.2012 tarihinde yürürlüğe giren 6102 sayılı TTK'nın 5/1. maddesi uyarınca, ticari davalara bakmak görevi, asliye ticaret mahkemesine aittir. Ticari davalar, mutlak ve nispi ticari davalar olarak ikiye ayrılmaktadır. Nispi ticari davalar, TTK'nın 4/1. maddesinin ilk cümlesinde tarif edilmiş olup, her iki tarafın da "Ticari işletmesiyle ilgili hususlardan kaynaklanan" hukuk davalarıdır. Mutlak ticari davalar ise tarafların tacir olup olmadıklarına ve uyuşmazlığın tarafların ticari işletmeleri ile ilgili bulunup bulunmadığına bakılmaksızın yasa gereği ticari dava sayılan uyuşmazlıklardır. TTK'nın 4/1-a ve devamı bentlerinde yazılan uyuşmazlıklar ile diğer kanunlarda ticari dava olduğu belirtilen uyuşmazlıklar, mutlak ticari davalardır.
+Mahkememizde açılan itirazın iptali davasında davacı tarafın tacir olmadığı görülmüştür. Taraflar arasındaki uyuşmazlık ve tarafların tacir olup olmadığı hususları incelendiğinde uyuşmazlığın Asliye Hukuk Mahkemelerinin görev alanında kaldığı anlaşılmakla;mahkemenin görevli olmasının(HMK m.114/1-c) dava şartlarından olduğu, mahkemece, dava şartlarının mevcut olup olmadığının, davanın her aşamasında kendiliğinden(HMK m. 115/1) nazara alınacağı, tespit edilen dava şartı noksanlığının giderilmesinin mümkün olmadığı sonuç ve vicdani kanaatine(Ay. m.138) varılarak yargılama harç ve giderleri görevli mahkemede değerlendirilmek üzere Mahkememizin görevsizliğine karar vermek gerekmiş ve aşağıdaki şekilde hüküm tesis edilmiştir.
+H Ü K Ü M : Yukarıda Açıklanan Nedenlerle;
+1-Mahkememizin GÖREVSİZLİĞİNE;
+2-Davanın görev nedeniyle dava şartı yokluğundan HMK 114/1-c, 115/2 ye göre usulden REDDİNE,
+3-HMK 20 md.ye göre kararın kesinleştiği tarihten itibaren iki haflatık süre içinde başvuru halinde dava dosyasının görevli ve yetkili İSTANBUL ANADOLU ASLİYE HUKUK MAHKEMESİNE gönderilmesine,
+4-HMK.'nun 331/2 maddesi uyarınca yargılama giderlerinin görevli mahkemece DEĞERLENDİRİLMESİNE,
+Dair karar, 6100 Sayılı Hukuk Muhakemeleri Kanununun İstinafa ilişkin hükümleri doğrultusunda ,kararın tebliğ tarihinden itibaren iki(2) haftalık süre içerisinde (HMK'nın 345. Maddesi), mahkememize veya başka bir yer mahkemesine dilekçe ile başvurmak (HMK'nın 343. Maddesi) ve istinaf harcı ile gerekli giderlerin tamamen ödemek (HMK 'nın 344.maddesi) suretiyle, İstanbul Bölge Adliye Mahkemesi nezdinde İstinaf yolu açık olmak üzere, davacı ve davalı vekilinin yüzüne karşı açıkça okunup usulen anlatıldı.30/05/2019
