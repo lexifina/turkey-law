@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2019/3746 E. , 2019/7018 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın reddine dair hükme yönelik istinaf başvurusunun esastan reddine,
+
+Davacının tazminat talebinin reddine ilişkin hüküm, Antalya Bölge Adliye Mahkemesi 11. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 13/12/2018 tarih, 2018/2986 - 2018/2966 sayılı "istinaf başvurusunun esastan reddine" ilişkin kararı davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+'Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekilinin, davacı lehine tazminat isteme koşullarının gerçekleştiğine, davacının tutuklanmasına neden olan suçun şikayete bağlı olmadığına, eksik inceleme ve araştırma ile karar verildiğine ilişkin temyiz itirazlarının reddiyle, usul ve yasaya uygun Antalya Bölge Adliye Mahkemesi 11. Ceza Dairesinin 13/12/2018 tarih, 2018/2986 esas, 2018/2966 karar sayılı istinaf başvurusunun esastan reddine ilişkin karara karşı yapılan temyiz isteminin isteme uygun olarak CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE ;5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 8. maddesi ile değişik 304/1. maddesi uyarınca, dosyanın gereği için Antalya 7. Ağır Ceza Mahkemesi'ne; kararın bir örneğinin de Antalya Bölge Adliye Mahkemesi 11. Ceza Dairesi'ne iletilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na GÖNDERİLMESİNE, 10/06/2019 tarihinde oybirliğiyle karar verildi.
