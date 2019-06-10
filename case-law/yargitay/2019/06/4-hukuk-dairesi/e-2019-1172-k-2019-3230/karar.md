@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2019/1172 E. , 2019/3230 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... ve diğerleri vekili Avukat ... tarafından, davalılar ... ve ... Turizm Seyehat Tic. Ltd. Şti. aleyhine 24/01/2006 gününde verilen dilekçe ile haksız eylem nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; maddi ve manevi tazminat istemlerinin kısmen kabulüne dair verilen kararın davacı ... davalı ... Müdürlüğünün temyizi üzerine Dairemizce düzeltilerek onanmasına karar verildiği, bu karara karşı davalı ... Müdürlüğünün karar düzeltme isteğinin reddine karar verildiği, bundan sonra davalı ... Müdürlüğünün tavzih isteminde bulunduğu, Dairemizce hükmün tavzihine ilişkin mahkemece verilen 05/04/2017 tarihli ek kararın bozulması üzerine tavzih talebinin reddine dair verilen 09/10/2018 tarihli kararın Yargıtayca incelenmesi davalı ... Bakanlığı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara ve mahkemece uyulan bozma gereğince karar verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının davalı ... Müdürlüğüne yükletilmesine, peşin alınan harcın bundan mahsubuna 10/06/2019 gününde oy birliğiyle karar verildi.
