@@ -1,0 +1,7 @@
+17. Ceza Dairesi 2018/6987 E. , 2019/8601 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, iş yeri dokunulmazlığının ihlali, mala zarar verme
+
+Yerel mahkemece sanık hakkında hırsızlık, iş yeri dokunulmazlığının ihlali ve mala zarar verme suçlarından verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+İddianameye konu eylemin iştirak halinde sanıkları ... ve ... haklarında Bursa 8. Asliye Ceza Mahkemesinin 27.09.2012 tarih, 2012/135 Esas ve 2012/920 Karar sayılı ilamı ile verilen mahkumiyet kararlarının temyizi üzerine, Yargıtay 13. Ceza Dairesinin 13.01.2014 tarih, 2013/6281 Esas ve 2014/44 Karar sayılı ilamı ile karar verildiği, temyize gelen sanık ... hakkındaki davanın sanıklar Yasin Çaparoğlu ve Ferhat Utkutağ haklarında açılan, anılan dava dosyası ile arasında hukuki ve fiili bağlantı bulunduğunun anlaşılması karşısında, Bursa 9. Asliye Ceza Mahkemesinin 26.03.2015 tarih, 2015/32 Esas ve 2015/338 Karar sayılı ilamının da temyiz incelemesinin, Bursa 8. Asliye Ceza Mahkemesinin 27.09.2012 tarih, 2012/135 Esas ve 2012/920 Karar sayılı ilamını inceleyerek görüş açıklayan Yargıtay 13. Ceza Dairesince yapılması gerekmesine göre, işin incelemesi Yüksek 13. Ceza Dairesinin görevine girdiğinden Dairemizin GÖREVSİZLİĞİNE, dosyanın adı geçen Daireye GÖNDERİLMESİNE, 10.06.2019 gününde oy birliğiyle karar verildi.
