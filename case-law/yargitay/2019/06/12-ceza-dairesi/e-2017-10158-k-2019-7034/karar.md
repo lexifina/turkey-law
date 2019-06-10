@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2017/10158 E. , 2019/7034 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK’nın 89/1, 2-b, 62, 52. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiin, sanığın kusurunun olmadığına, beraat etmesi gerektiğine, verilen kararın usul ve yasaya aykırı olduğuna yönelik temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında TCK'nın 89/1. maddesindeki seçimlik cezalardan adli para cezasının seçilmesi karşısında, hükmedilen temel cezanın 180 gün adli para cezası olarak belirlenmesi yerine, 6 ay tam gün karşılığı adli para cezası olarak belirlenerek TCK'nın 52/1. maddesine aykırı davranılması,
+2- Sanık hakkında hükmedilen adli para cezasına çevrilmesi ve adli para cezasının 20 eşit taksitte ödenmesine karar verilirken uygulama maddesi olan 5237 sayılı TCK'nın 52/2-4 maddesinin gösterilmemesi suretiyle CMK’nın 232/6. maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, sanığa verilen temel cezanın belirlenmesinde gösterilen diğer gerekçeler yasal ve yeterli olmakla, hüküm fıkrasının 1. bendindeki “6 ay karşılığı” ibaresinin hükümden çıkarılarak, “180 gün”, 2. bendindeki “9 ay karşılığı” ibaresinin çıkarılarak “270 gün” ibaresinin ve 3. bendindeki “7 ay 15 gün” ibaresinin çıkarılarak “225 gün” ibaresinin eklenmesi ile 4. bendinden “52.” ibaresinin çıkarılarak “52/2” ibaresinin ve “sanığın 4500 TL adli para cezası ile cezalandırılmasına” ibaresinden sonra gelmek üzere “TCK’nın 52/4 maddesi gereğince” ibaresinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 10.06.2019 tarihinde oybirliğiyle karar verildi
