@@ -1,0 +1,18 @@
+17. Hukuk Dairesi 2016/18120 E. , 2019/7214 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+(Ticaret Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki tazminat davası üzerine yapılan yargılama sonunda davanın kısmen kabulüne ilişkin verilen hüküm davacılar vekili tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacılar vekili, tek taraflı trafik kazasında müşterek çocuklarını kaybeden davacılar için fazlaya ilişkin talep ve hakları saklı kalmak kaydıyla destekten yoksun kalma tazminatını arttırmak üzere davacı anne ... için 1.000,00 TL ve davacı baba ... için 1.000,00 TL olmak üzere toplamda 2.000,00 TL ile cenaze ve defin giderleri olarak 1.000,00 TL olmak üzere toplam 3.000,00 TL'nin kaza tarihinden işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece; iddia, savunma, toplanan delillere ve hükme esas alınan bilirkişi raporuna göre davanın kısmen kabulüne karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+6100 Sayılı HMK'nun 297/1-2 maddeleri uyarınca, mahkeme kararında; hüküm sonucunun, taraflara yükletilen hak ve sorumlulukların şüphe ve tereddüt uyandırmayacak şekilde ayrı ayrı ve açıkça gösterilmesi gerekmektedir. Yine, HMK. 297/c maddesi gereğince hükmün gerekçesinde tarafların iddia ve savunmalarının özeti, anlaştıkları ve anlaşamadıkları hususlar, çekişmeli konular hakkında toplanan deliller, delillerin tartışılması ve değerlendirilmesi, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebeplerin gösterilmesi gerekmektedir.
+Bütün mahkemelerin her türlü kararlarının gerekçeli olarak yazılması gerektiği T.C. Anayasasının 141/3. maddesinde de açıkça belirtilmiştir.
+Bu hükümler yargıda açıklık ve netlik prensibinin gereği ve kamu düzeni ile ilgili olup, yasanın aradığı anlamda oluşturulacak kısa ve gerekçeli kararların hüküm fıkralarının açık, anlaşılır, çelişkisiz, uygulanabilir olmasının gerekliliği kadar, kararın gerekçesinin de, sonucu ile tam bir uyum içinde, ifadeleri özenle seçilmiş ve kuşkuya yer vermeyecek açıklıkta olması zorunludur. Zira, tarafların o dava yönünden, hukuk düzenince hangi nedenle haklı veya haksız görüldüklerini anlayıp değerlendirebilmeleri, davaya konu maddi olguların mahkemece nasıl nitelendirildiğini bilmeleri gerekir.
+Yargıtay'ın hukuka uygunluk denetimini yapabilmesi için de ortada usulüne uygun şekilde oluşturulmuş bir hükmün bulunması gerektiği açıktır. Gerekçesiz bir kararın Yargıtay tarafından denetlenmesi mümkün değildir. Ayrıca kararda maddi olguların mahkemece nasıl nitelendirildiği, kurulan hükmün hangi nedenlere ve hukuksal düzenlemelere dayandırıldığı ortaya konulmalı, maddi olgular ile hüküm arasındaki mantıksal bağlantı açıklanmalıdır.
+Somut olayda, davacıların 1.000,00 TL cenaze ve defin gideri talebinde bulundukları, mahkemece ilgili belediyeden cenaze ve defin gideri ücretinin sorulduğu, ilgili birim tarafından cevap verildiği anlaşılmakla; davacıların cenaze ve defin giderine yönelik talebinin hangi gerekçelerle reddedildiği tartışılmamış, gerekçe kısmında davanın kabulüne karar verilmişken hüküm kısmında davanın kısmen kabulüne karar verilmesi çelişki sebebi olup karar denetime elverişli değildir. Bu husus yukarıda açıklanan ilkelere aykırılık oluşturduğundan, hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacılara geri verilmesine, 10/06/2019 gününde oybirliğiyle karar verildi.
