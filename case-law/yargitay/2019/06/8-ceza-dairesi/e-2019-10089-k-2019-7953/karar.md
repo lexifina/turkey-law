@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2019/10089 E. , 2019/7953 K.
+
+"İçtihat Metni"
+
+Banka veya kredi kartlarının kötüye kullanılması suçundan sanık ... hakkında 10.07.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 5237 sayılı TCK.nın 245/1. madde ve fıkrası uyarınca mahkumiyetine dair; DİNAR Asliye Ceza Mahkemesinin 22.11.2018 gün ve 2018/511 esas, 2018/662 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Mağdurun kredi kartının değişik zamanlarda birden fazla kullanıldığının anlaşılması karşısında, TCK.nın 245/1. madde ve fıkrası gereği tayin olunan cezadan TCK.nın 43. maddesi uyarınca artırım yapılmaması ve sanık hakkında TCK.nın 245/1.ve 168/1. maddeleri uyarınca hapis cezası yanında tayin olunan 1 gün adli para cezasından TCK.nın 62. maddesi gereği 1/6 oranında indirim yapılırken 1 gün karşılığı 20 TL adli para cezasına hükmedilmesi gerektiğinin gözetilmemesi suretiyle eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafinin, mahkumiyete yeterli delil bulunmadığına, lehe hükümler uygulanmadığına yönelik yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 10.06.2019 gününde oybirliğiyle karar verildi.
