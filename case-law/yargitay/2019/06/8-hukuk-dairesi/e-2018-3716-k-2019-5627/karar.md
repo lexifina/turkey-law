@@ -1,0 +1,17 @@
+8. Hukuk Dairesi 2018/3716 E. , 2019/5627 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Ecrimisil
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kısmen kabulüne kısmen reddine karar verilmiş olup hükmün davacı vekili ve davalı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+K A R A R
+Davacı vekili; 729 ada 71 parsel sayılı taşınmazı, müvekkilinin taşınmazın önceki maliki ...den aldığını, 21.10.2008 tarihli ihtarname çekerek davalıdan 30 gün içinde taşınmazı boşaltmasını istediklerini ancak davalının taşınmazı boşaltmadığını, bunun üzerine davalıya müdahalenin men'i davası açtıklarını, davanın kabulüne karar verildiğini ve kararın Yargıtay incelemesinden geçerek kesinleştiğini, davalı tarafından açılan ve bu dosya ile birleştirilen tapu iptali tescil davasının reddine karar verildiğini ve kararın kesinleştiğini belirterek, tapuda edinme tarihi olan 07.10.2008 tarihi ile dava tarihi arası dönem için şimdilik 10.000,00 TL ecrimisile hükmedilmesini talep etmiş ve yargılama sırasında taleplerini 74.440,50 TL'ye yükseltmiştir.
+Davalı vekili, müvekkilinin zarar verme kastı ile hareket etmediğini, taşınmazın mülkiyetinin ihtilaflı olduğunu, davacının gerçekte taşınmazı satın almadığını, talep edilen ecrimisilin fahiş olduğunu belirterek, davanın reddini savunmuştur.
+Mahkemece, davanın kısmen kabulü ile 74.035,60 TL ecrimisil bedelinin ilk 10.000,00 TL'sinin dava tarihinden, kalan 64.035,60 TL'sinin ise ıslah tarihi olan 09.09.2014 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiş olup; hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmiştir.
+Dava, ecrimisil istemine ilişkindir.
+1. Davalı vekilinin temyiz itirazlarının incelenmesinde;
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, mevcut deliller Mahkemece takdir edilerek karar verildiğine ve takdirde bir isabetsizlik bulunmadığına göre yerinde olmayan temyiz itirazlarının reddine karar vermek gerekmiştir.
+2. Davacı vekilinin temyiz itirazına gelince;
+Somut olayda Mahkemece 74.035,60 TL ecrimisilin kabulüne hükmedilmiş olup, reddedilen kısım olan 404,90 TL'nin, 6100 sayılı HMK’nin Geçici 3. maddesi yollaması ile HMK’nin 361-362. maddeleri (1086 sayılı HUMK’un 21.07.2004 tarihinde yürürlüğe giren 5219 sayılı Kanun ile değişik 427. maddesi) uyarınca karar tarihi olan 2015 yılında temyiz kesinlik sınırı olan 2.080,00 TL'nin altında kaldığı tespit edilmekle, davacının temyiz isteminin miktardan reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan sebeplerle davalı vekilinin temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan hükmün ONANMASINA, (2) numaralı bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazının, 6100 sayılı HMK’nin Geçici 3. maddesi yollaması ile HMK’nin 361-362. maddeleri (1086 sayılı HUMK’un 21.07.2004 tarihinde yürürlüğe giren 5219 sayılı Yasa ile değişik 427. maddesinin 2. fıkrası) uyarınca 2015 yılı itibariyle miktar ve değeri 2.080,00 TL'yi geçmeyen kararlar kesin olduğundan, temyiz dilekçesinin miktar yönünden REDDİNE, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine,
+1.292,20 TL peşin harcın onama harcına mahsubu ile kalan 3.765,18 TL'nin temyiz eden davalıdan alınmasına, peşin harcın istek halinde temyiz eden davacıya iadesine, 10/06/2019 tarihinde oy birliğiyle karar verildi.
