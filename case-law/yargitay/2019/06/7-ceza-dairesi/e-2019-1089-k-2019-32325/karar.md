@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2019/1089 E. , 2019/32325 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1.Dava konusu sigaraların kaçak olarak yurda sokulduğu anlaşıldığından, suç tarihinde yürürlükte bulunan 6545 sayılı Yasanın 89. maddesiyle değişik 5607 sayılı Yasanın 3/18-son madde fıkrasında belirtilen "... Ancak, tütün mamullerinin etil alkol, metanol ve alkollü içkilerin kaçak olarak yurda sokulduğunun anlaşılması halinde, onuncu fıkra hükmüne istinaden cezaya hükmolunur." amir hükmü dikkate alınarak sanıklar hakkında 5607 sayılı Yasanın 3/18-son cümle delaletiyle anılan Yasanın 3/5. ve 3/10. madde ve fıkraları gereğince uygulama yapılması gerektiği gözetilmeden yazılı şekilde hüküm tesisi,
+2.Sanık ...'in mahal mahkemesi tarafından alınan savunmasında hükmün açıklanmasının geri bırakılması talebinde bulunduğu, ancak anılan sanığa Gümrük İdaresi tarafından bildirilen gümrüklenmiş değer ve yazışma masrafları toplamı olan 4.939,64 TL.nin kamu zararı olarak bildirilmesi suretiyle sanığın yanıltıldığı gözetilerek, CMK'nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesine engel hali bulunmayan sanığa dava konusu kaçak sigaraların Gümrük İdaresi'nce hesaplanacak "eşyaların ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplam tutarı" olan 3.727, 14 TL.nin kamu zararı olduğunun bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanunu'nun 231/9. madde ve fıkrası da gözetilerek bir karar verilmesi gerekirken, sanık ...'in kurum zararını gidermediğinden bahisle yazılı şekilde hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Kabule göre ise;
+Dava konusu kaçak sigaraların 5607 sayılı Yasanın 13/1. maddesi yollamasıyla 5237 sayılı TCK'nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerekirken yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, sonuç cezada sanıkların kazanılmış hakkının saklı tutulmasına, 10.06.2019 tarihinde oy birliğiyle karar verildi.
