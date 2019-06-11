@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2016/10613 E. , 2019/4218 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO TESPİTİNE İTİRAZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... İlçesi Elmacık Köyü çalışma alanında bulunan 122 ada 27 parsel sayılı 22,01 metrekare yüzölçümündeki taşınmaz, Sulh Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle tespit edilmiştir. Davacılar ... ve ... tarafından, davalılar ... ve arkadaşları aleyhine Sulh Hukuk Mahkemesinde açılan el atmanın önlenmesi davası, davaya konu olan parsel hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Mahkemece, usule ilişkin bozma ilamına uyularak yapılan yargılama sonunda davacıların davasının aktif husumet yokluğundan reddine, çekişmeli 122 ada 27 parsel sayılı taşınmazın köy boşluğu olarak dahili davalı ... adına tapuya tesciline, arzın altındaki madenlerin devlete ait olduğu hususunun tapu kayıtlarına şerh edilmesine karar verilmiş; hüküm, davacılar ...ve ... vekili, davalılar ... ve arkadaşları vekili tarafından esasa, dahili davalı ... vekili tarafından yalnızca vekalet ücretine yönelik olarak temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma ilamında açıklandığı gibi işlem yapılıp sonucuna göre karar verilmiş olmasına, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı bakiye temyiz karar
+harçlarının temyiz edenlerden ayrı ayrı alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 11.06.2019 gününde oybirliği ile karar verildi.
