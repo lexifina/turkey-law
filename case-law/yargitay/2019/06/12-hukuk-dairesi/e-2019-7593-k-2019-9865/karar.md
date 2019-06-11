@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2019/7593 E. , 2019/9865 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Dairemize gönderilen Ankara 3. İcra Hukuk Mahkemesi'nin 2016/236 E. sayılı dosyası incelendiğinde; dosyanın 11.03.2016 tarihinde karara bağlandığı, davacının temyizi üzerine Dairemizin 05.11.2018 tarih ve 2018/4822 E.-10772 K. sayılı ilâmı ile hükmün onanmasına karar verildiği, ilamın davacı tarafından tashihen tetkikinin istenmesi üzerine Dairemizin 28.02.2019 tarih ve 2019/888 E.-3281 K. sayılı ilâmı ile karar düzeltme isteminin kabulü ile mahkemece borçlunun takip tarihinden sonra işleyecek faiz türü ve oranına itirazı konusunda inceleme yapılarak oluşacak sonuca göre bir karar verilmesi gerekirken, bu konuda olumlu ya da olumsuzbir hüküm tesis edilmemesinin isabetsiz olduğundan bahisle kararın bozulmasına karar verildiği, mahkemece bozma ilamına uyularak verilmiş bir karar ve taraflarca yapılmış bir talep olmamasına rağmen mahkemece sehven dosyanın Dairemize yeniden gönderildiği anlaşılmaktadır.
+Sehven Dairemize gönderilen dosyanın 14.04.2019 tarihli gönderme işleminin dikkate alınmamasına, Dairemizin esasının bu şekilde kapatılmasına, dosyanın MAHKEMESİNE İADESİNE, 11/06/2019 gününde oybirliğiyle karar verildi.
