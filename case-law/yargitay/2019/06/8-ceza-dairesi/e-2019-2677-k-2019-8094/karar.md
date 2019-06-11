@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2019/2677 E. , 2019/8094 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ... Şevk hakkında 24.06.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nın 109/2, 109/3-a maddeleri ve fıkraları uyarınca mahkumiyetine dair; DİNAR Ağır Ceza Mahkemesinin 02.07.2014 gün ve 2014/11 esas, 2014/81 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+CMK.nın 231/11. maddesine göre hükmün açıklanmasına yönelik kararda; Türkiye Cumhuriyeti Anayasasının 141/3, CMK.nın 34. ve 230. maddeleri ve Ceza Genel Kurulu'nun 18.11.2014 gün ve 2013/8-830 esas, 2014/502 sayılı kararı uyarınca hükmün gerekçesinde, iddia ve savunmada ileri sürülen görüşlerin yazılması, kanıtların tartışılarak değerlendirilmesi, hükme esas alınan ve reddedilen kanıtlar ile mahkemece ulaşılan kanaatin, sanığın suç oluşturduğu veya oluşturmadığı sabit görülen fiilin belirtilmesi ve bu fiilin nitelendirmesinin yapılması suretiyle infazı kabil bir hüküm kurulması ya da bu unsurları içeren gerekçesi ile birlikte hükmün açıklanması gerekirken, açıklanması geri bırakılan karara atıf yapılmak suretiyle gerekçesiz olarak hüküm kurulması,
+Yasaya aykırı, sanık müdafinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nın 321. maddesi gereğince BOZULMASINA, 11.06.2019 gününde oy birliğiyle karar verildi.
