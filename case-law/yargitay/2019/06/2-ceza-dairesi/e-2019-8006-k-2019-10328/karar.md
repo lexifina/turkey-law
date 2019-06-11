@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2019/8006 E. , 2019/10328 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanıklar müdafiileri ve sanık ...’un temyiz istemlerinin hırsızlık suçundan kurulan mahkumiyet hükümlerine yönelik olduğu belirlenerek yapılan incelemede;
+Sanık hakkında, Şanlıurfa 7. Asliye Ceza Mahkemesinin 15.02.2018 tarihli hükmü ile hırsızlık suçundan sanıklar ..., ... hakkında 5237 sayılı TCK’nın 142/2-h, 143/1 maddeleri uyarınca 7 yıl 6 ay hapis cezasına ve sanık ... hakkında aynı Kanun’un TCK’nın 142/2-h, 143/1, 62. maddeleri uyarınca 6 yıl 3 ay hapis cezasına hükmedildiği, bu hükümlere ilişkin istinaf talepleri üzerine Gaziantep Bölge Adliye Mahkemesi 7. Ceza Dairesince yapılan yargılama sonunda 5271 sayılı CMK’nın 280/2. maddesi uyarınca ilk derece mahkemesinin hükmü kaldırılarak sanıklar hakkında, hırsızlık suçundan TCK’nın 142/1-b, 143/1. ve 62. maddeleri uyarınca 2 yıl 1 ay hapis cezasına hükmedildiği ve bu hükümlerin temyizinin kabil olduğu belirlenerek yapılan incelemede;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanıklar müdafiilerinin ve sanık ...’un temyiz istemlerinin, eksik inceleme sonucu karar verildiğine, suç kastının olmadığına, delil bulunmadığına ve şüpheden sanık yararlanır ilkesi gereğince sanıkların beraat etmeleri gerektiğine yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Sanıklar hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, sanıklar müdafiilerinin ve sanık ...’un yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan , Gaziantep Bölge Adliye Mahkemesi 7. Ceza Dairesi’nin kararına yönelik temyiz isteminin esastan reddi ile hükümlerin ONANMASINA, 11.06.2019 gününde oybirliğiyle karar verildi.
