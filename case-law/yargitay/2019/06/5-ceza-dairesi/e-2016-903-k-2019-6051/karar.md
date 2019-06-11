@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2016/903 E. , 2019/6051 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : İhmali davranışla görevi kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+İzmir'de kurulu bulunan .... . mütevelli vekili olarak görev yapan sanığın, mütevelli vekilliği görevinin sona ermesinden sonra kendisine yapılan tebligata rağmen vakfa ait evrakları teslim etmemesi şeklindeki eyleminin, suç tarihi itibarıyla yürürlükte bulunan 2762 sayılı Vakıflar Kanununun 35/2. maddesindeki "Ceza Kanununun tatbikında vazifelerinden doğan suçlardan dolayı mütevelli memur sayılır." düzenleme uyarınca ihmali davranışla görevi kötüye kullanma suçunu oluşturduğu kabul edilmiş ise de; 2762 sayılı Vakıflar Kanununun 27/02/2008 tarihinde yürürlüğe giren 5737 sayılı Vakıflar Kanunu ile ilga edilmesi üzerine, davaya konu eyleme ilişkin yaptırımın aynı Kanunun 11. maddesine göre idari para cezasına dönüştürüldüğü ve Kabahatler Kanununun 2. maddesindeki düzenleme gereğince de karşılığında idari yaptırım uygulanması öngörülen haksızlığın kabahat olduğu, sanık hakkında uygulanabilecek idari para cezasının miktarına göre eylem tarihi ile hüküm tarihi arasında 5326 sayılı Yasanın 20/2-c maddesinde öngörülen 3 yıllık soruşturma zamanaşımı süresinin gerçekleştiği ve sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi de gözetilerek 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, gerçekleşen zamanaşımı nedeniyle 5326 sayılı Kanunun 20. maddesi gereğince sanık hakkında İDARİ PARA CEZASI VERİLMESİNE YER OLMADIĞINA 11/06/2019 tarihinde oy birliğiyle karar verildi.
