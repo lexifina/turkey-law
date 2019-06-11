@@ -1,0 +1,18 @@
+13. Ceza Dairesi 2018/16218 E. , 2019/9690 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme, konut dokunulmazlığının ihlali
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın tekerrüre esas alınan Yerköy Asliye Ceza Mahkemesinin 2009/233 esas ve 2010/169 Karar sayılı ilamındaki mahkumiyetinin, 5237 sayılı TCK'nın 141. maddesinde düzenlenen hırsızlık suçuna ilişkin olması ve hükümden sonra 02.12.2016 tarihinde 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bentler arasında yer alan ve 5237 sayılı TCK'nın 141. maddesinde tanımı yapılan hırsızlık suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca; “suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur” hükmü de gözetilerek 6763 sayılı Kanunun 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı Kanunun 253. maddesinde belirtilen esas ve usule göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilerek, hakkında yukarıda anılan ilamın esas alınarak TCK'nın 58. maddesinin uygulanıp uygulanmayacağının infaz aşamasında gözetilmesi olanaklı kabul edilmiş, bu nedenle belirtilen bu husus bozma nedeni yapılmamıştır.
+I)Sanık hakkında mala zarar verme suçundan verilen hükmün incelenmesinde;
+Doğrudan hükmolunan adli para cezasının miktar ve türüne göre; 14/04/2011 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 31/03/2011 tarih ve 6217 sayılı Yasa'nın 26. maddesi ile 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'a eklenen geçici 2. maddesi gereğince doğrudan hükmolunan 3.000 TL dahil adli para cezasına mahkumiyet hükümlerinin temyizi mümkün olmadığından, sanık müdafiinin temyiz isteminin CMUK'nun 317. maddesi gereğince REDDİNE,
+II)Sanık hakkında konut dokunulmazlığını ihlal suçundan verilen hükmün incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre sanık müdafiinin temyiz istemleri yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+III)Sanık hakkında hırsızlık suçundan verilen hükmün incelenmesinde;
+5237 sayılı TCK’nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi’nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+TCK'nın 142/2-h maddesinin 6545 sayılı Yasa ile düzenlendiği, anılan yasanın 28/06/2014 tarihinde yürürlüğe girmiş olduğu ve suç tarihi itibariyle yürürlükte bulunmaması nedeniyle sanık hakkında TCK'nın 142/1-b maddesiyle uygulama yapılması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın ve o yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 11/06/2019 tarihinde oy birliği ile karar verildi.
