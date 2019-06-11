@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2019/2304 E. , 2019/32531 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihinin 06.02.2004 olduğu, sanığın eyleminin 4926 sayılı Kanunun 4/a-2. maddesindeki cezasının türü ve üst sınırına göre, lehe olan 765 sayılı TCK'nun 102/4, 104/2. maddelerine göre asli zamanaşımının 5 yıl, kesintili zamanaşımının 7 yıl 6 ay olduğu, 5271 sayılı CMK'nun 231/8-c maddesi uyarınca hükmün açıklanmasının geri bırakılması kararının kesinleştiği 07.08.2009 tarihinden itibaren denetim süresi içinde işlenen 26.03.2010 tarihli suça kadar zamanaşımı süresinin durduğu, 26.03.2010 tarihli suçun işlenmesiyle zamanaşımı süresinin işlemeye devam ettiği gözetildiğinde denetim süresinin başladığı tarihle 2. suçun işlendiği tarih arasında geçen süre de dikkate alınarak suç tarihi olan 06.02.2004 tarihi itibarı ile hükmün açıklandığı 29.03.2018 tarihine kadar, 765 sayılı TCK'nun 102/4, 104/2. maddelerinde öngörülen 7 yıl 6 aylık kesintili zamanaşımı süresinin tamamlanmış olduğu gözetilmeden düşme kararı yerine yargılamaya devamla yazılı şekilde hüküm tesisi,
+Yasaya aykırı, katılan ... İdaresi vekili ile sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden sanık hakkındaki kamu davasının zamanaşımı nedeniyle 5271 sayılı CMK'nun 223/8. maddesine göre DÜŞÜRÜLMESİNE, davaya konu kaçak sigaraların 5607 sayılı Yasanın 13/1. maddesi yollaması ile 5237 sayılı TCK'nun 54/4. madde ve fıkrası uyarınca MÜSADERESİNE, 11.06.2019 tarihinde oy birliğiyle karar verildi.
