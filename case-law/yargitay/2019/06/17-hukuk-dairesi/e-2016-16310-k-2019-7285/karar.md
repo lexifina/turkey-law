@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2016/16310 E. , 2019/7285 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davası üzerine yapılan yargılama sonunda davanın açılmamış sayılmasına ilişkin verilen hüküm davacı vekili tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalıya trafik sigortalı aracın davacı yayaya çarpması neticesinde yaralanarak malul kaldığını beyanla fazlaya ilişkin hakları saklı kalmak kaydıyla 2.000,00 TL sürekli işgöremezlik tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı ...Ş. vekili davanın reddini savunmuştur.
+Mahkemece; davanın HMK 150/5. maddesi gereğince açılmamış sayılmasına karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Somut olayda; mahkemece işlemden kaldırılan dosyanın süresi içerisinde yenilenmediği gerekçesiyle 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 150. maddesi gereğince davanın açılmamış sayılmasına karar verilmiştir. Kararda davalı taraf lehine maktu vekalet ücreti takdir edilmiştir.
+Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 7. maddesinde; görevsizlik veya yetkisizlik nedeniyle dava dilekçesinin reddine, davanın nakline veya davanın açılmamış sayılmasına ön inceleme tutanağı imzalanıncaya kadar karar verilmesi durumunda Tarifede yazılı ücretin yarısına, ön inceleme tutanağı imzalandıktan sonra karar verilmesi durumunda tamamına hükmolunacağı, şu kadar ki, davanın görüldüğü mahkemeye göre hükmolunacak avukatlık ücretinin, ikinci kısmın ikinci bölümünde yazılı miktarları geçemeyeceği düzenlenmiştir. Yine aynı tarifenin 12. maddesinde; tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücretinin, davanın görüldüğü mahkeme için Tarifenin İkinci Kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla (yedinci maddenin ikinci fıkrası, dokuzuncu maddenin birinci fıkrasının son cümlesi ile onuncu maddenin son fıkrası hükümleri saklı kalmak kaydıyla,) Tarifenin üçüncü kısmına göre belirleneceği belirtilmiştir.
+Mahkemece, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 7. ve 12. maddeleri uyarınca davanın açılmamış sayılması nedeniyle kendisini vekille temsil ettiren davalı lehine yarı oranında vekalet ücretine hükmedilmesi gerekirken bu hususun gözden kaçırılması doğru olmayıp bozma nedeni ise de; bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden 6100 sayılı HMK'nun geçici 3/2. maddesi delaletiyle 1086 sayılı HUMK'nun 438/7. maddesi uyarınca hükmün düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün (4) numaralı bendinde yer alan “ 1.800,00 TL maktu vekalet ücretinin” ibaresinin çıkarılarak yerine “ 900,00 TL vekalet ücretinin” eklenmesine ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 11/06/2019 gününde oybirliğiyle karar verildi.
