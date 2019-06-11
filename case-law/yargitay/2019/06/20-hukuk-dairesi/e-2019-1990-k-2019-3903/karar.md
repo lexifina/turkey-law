@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2019/1990 E. , 2019/3903 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+
+Taraflar arasındaki davanın yapılan yargılaması sonunda kurulan hükmün Yargıtayca duruşmalı olarak incelenmesi davacı vekili Av. ... tarafından istenilmekle, tayin olunan 11/06/2019 günü için yapılan tebligat üzerine, temyiz eden davacı ... vekili Av. ... ve diğer taraftan davalı ... vekili Av. ... geldiler, başka gelen olmadı, açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten sonra, gelenlerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi. İş karara bırakıldı. Daha sonra dosya içindeki tüm belgeler incelenip, gereği düşünüldü;
+
+K A R A R
+
+Temyiz incelemesi yapılabilmesi için;
+...-Çekişmeli taşınmazın bulunduğu alanı kapsayan en eski tarihli memleket haritası ve hava fotoğrafları ile 1990-1995 yıllarına ait hava fotoğrafları bulunduğu yerlerden getirtildikten sonra; dava dosyasının hükme esas alınan raporları düzenleyen fen ve ... bilirkişilerine tevdi ile memleket haritası ve hava fotoğrafları ölçekleri kadastro paftası ölçeğine, yine kadastro paftası ölçeği de memleket haritası ve hava fotoğrafları ölçeğine bilgisayar ortamında (... veya benzeri programlar kullanılarak) çevrildikten sonra, bu haritalar komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazların çevre parsellerle birlikte memleket haritası ve hava fotoğrafları üzerinde gösterilmeli, hava fotoğraflarının stereoskop aleti vasıtasıyla üç boyutlu incelemesi yapılarak, temyize konu taşınmazın niteliği ve kullanım durumu ile tasarruf sınırlarının belirgin olarak görünüp görünmediği belirlenmeli, taşınmazın üzerindeki bitki örtüsünün cinsi, yaşı, dağılımı, kapalılık oranının açıklandığı müşterek imzalı, açıklamalı ve krokili ek rapor alınması,
+2-Klizimetre (eğim ölçer) cihazı ile taşınmazın bölümlerinin gerçek eğiminin (en düşük, en yüksek ve ortama eğiminin) memleket haritasındaki münhanilerden de yararlanılarak belirlenmesi amacıyla ayrıntılı anlatımı içeren ek rapor alınması,
+3-Çekişmeli taşınmazın bulunduğu yörede 3116 sayılı Kanuna göre 1948 yılında yapıldığı anlaşılan ... tahdidine ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilan tutanakları ile taşınmazın bulunduğu yeri ... tahdit sınır noktalarıyla birlikte gösterir onaylı ... tahdit harita örneğinin ve alınacak bütün cevabi yazıların dosya arasına konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun 302/.... maddesi ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddesi uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 11/06/2019 günü oybirliğiyle karar verildi.
