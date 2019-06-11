@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/10305 E. , 2019/4209 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... İlçesi Kuşçu Dolay Köyü çalışma alanında bulunan 115 ada 546 parsel sayılı 4.115.945,13 metrekare yüzölçümündeki taşınmaz, devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu belirtilerek ham toprak vasfıyla Hazine adına tespit ve tescil edilmiştir. Davacı ..., satın alma ve kazandırıcı zamanaşımı zilyetliğine, ... kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazın farklı bölümleri hakkında tapu iptali ve tescil istemiyle ayrı ayrı dava açmışlardır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davacı ...'un davasının reddine, davacı ...'un davasının kabulüne ve çekişmeli 115 ada 546 parsel sayılı taşınmazın 28.09.2015 tarihli harita mühendisi teknik bilirkişi raporunda (A) ile gösterilen 4.642,66 metrekarelik kısmının iptali ile en son parsel numarası verilerek davacı ... adına tapuya tesciline karar verilmiş; hüküm, davacı ... vekili ve davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 11.06.2019 gününde oybirliği ile karar verildi.
