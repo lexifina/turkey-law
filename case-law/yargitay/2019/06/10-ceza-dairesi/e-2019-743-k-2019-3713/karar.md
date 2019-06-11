@@ -1,0 +1,11 @@
+10. Ceza Dairesi 2019/743 E. , 2019/3713 K.
+
+"İçtihat Metni"Mahkeme : BÖLGE ADLİYE MAHKEMESİ
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet hükümlerine yönelik istinaf başvurusunun düzeltilerek esastan reddi
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Tebliğnamede sanık olarak gösterilen ... hakkındaki karara yönelik herhangi bir temyiz isteği bulunmadığından, bu sanık ile ilgili hüküm inceleme dışında tutulmuştur.
+Uyuşturucu madde satmak amacıyla kararlaştırılan satış yerine otomobil ile, motorsiklet ile, bisiklet ile ya da yaya olarak gitmek arasında bir fark bulunmadığı, aracın menkul mal niteliğinde olduğu, yasa koyucunun araç içinden yapılan uyuşturucu madde satışlarında daha az ceza vermeyi amaçlamadığı, aracını TCK'nın 188/4-b maddesinde belirtilen yerlerden birinin önüne çekip burada uyuşturucu madde satışı yapan bir satıcı ile araç dışındaki bir satıcı arasında fark olamayacağı, Kanunun kötü niyeti himaye etmeyeceği, araç içinde de olsa aracın bulunduğu yerin umumi veya umuma açık yerlerden olması şartıyla TCK'nın 188/4-b maddesinde belirtilen yerlerden birine iki yüz metreden yakın mesafe içinde olması halinde söz konusu madde uyarınca cezanın yarı oranında artırılması gerektiği halde, ilk derece mahkemesinin hükmünden TCK'nın 188//4-b maddesi uyarınca yapılan uygulamanın çıkartılması, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipinin doğru biçimde belirlendiği ve eleştiri dışında düzeltilerek istinaf isteminin esastan reddine dair karar hukuka uygun bulunduğundan, sanıkların müdafilerinin ve sanık ...'in temyiz itirazlarının yerinde görülmemesi nedeniyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan bölge adliye mahkemesi kararına yönelik TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKÜMLERİN ONANMASINA, dosyanın Niğde 1. Ağır Ceza Mahkemesine, kararın bir örneğinin ise Adana Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına verilmesine, 11/06/2019 tarihinde oybirliğiyle karar verildi.
