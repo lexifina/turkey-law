@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2019/1354 E. , 2019/3261 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... Mad. İnş. İth. İhr. Tur. San. Tic. Ltd. Şti. aleyhine 30/01/2015 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 25/10/2017 günlü karara karşı davacı vekili ve davalı vekilinin istinaf başvurusu üzerine yapılan incelemede; davalı vekilinin istinaf başvurusunun HMK 353/1-b-2 maddesi gereğince kabulü ile Nazımiye Asliye Hukuk Mahkemesinin 2015/33 esas, 2017/81 sayılı kararının kaldırılmasına, kaldırılan kararın yerine yeniden hüküm tesisi ile davanın zamanaşımı nedeniyle reddine, davacı vekilinin istinaf başvurusunun incelenmesine yer olmadığına dair verilen 13/02/2019 günlü kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş olmasına, dava şartları, delillerin toplanması ve hukukun uygulanması bakımından da hükmün bozulmasını gerektirir bir neden bulunmamasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK’nun 370/1. maddesi gereğince ONANMASINA, HMK 302/5 ve 373. maddeleri uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesi hukuk dairesine gönderilmesine 11/06/2019 gününde kesin olarak oy birliğiyle karar verildi.
