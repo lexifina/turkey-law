@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2019/2700 E. , 2019/3894 K.
+
+"İçtihat Metni"....
+
+Taraflar arasındaki davanın yapılan yargılaması sonunda yerel mahkemece kurulan hükmün istinaf edilmesi üzerine..... Mahkemesi 16. Hukuk Dairesince verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 12.03.2019 gün ve 2017/8238 E. - 2019/1664 K. sayılı ilâmıyla onanmasına, karar verilmiş, süresi içinde davalı- birleşen dosya davacıları ... ve ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içindeki tüm belgeler incelenip gereği düşünüldü:
+
+K A R A R
+6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesinin 2. fıkrasında; bölge adliye mahkemelerinin göreve başlama tarihinden önce aleyhine temyiz başvurusunda bulunulmuş olan kararlar hakkında, kesinleşinceye kadar 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 26/09/2004 tarih ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ila 454. madde hükümlerinin uygulanmasına devam olunacağı düzenlemesine yer verilmiş olup, bölge adliye mahkemelerinin göreve başladığı 20/07/2016 tarihinden sonra verilen kararlar hakkında Hukuk Muhakemeleri Kanununda karar düzeltme yoluna başvurulabileceğine dair bir düzenleme bulunmamaktadır.
+Somut olayda;.......27.12.2016 tarih ve 2013/517- 2016/211 E.- K sayılı kararına karşı davacılar vekili tarafından istinaf talebinde bulunulduğu, ... Dairesinin 17.04.2017 tarih ve 2017/28-78 E. - K. sayılı kararı ile; esasa yönelik istinaf başvurusunun reddine karar verildiği, bu karara karşı birleşen dosya davacıları vekili tarafından temyiz yoluna başvurulması üzerine, Dairemizin 12.03.2019 tarih ve 2017/8238 E. - 2019/1664 K. sayılı ilâmı ile bölge adliye mahkemesi kararının onanmasına karar verildiği anlaşılmaktadır.
+Birleşen dosya davacıları vekili tarafından onama kararının tebliği üzerine karar düzeltme talebinde bulunulmuş ise de, yukarıda da açıklandığı üzere, bölge adliye mahkemesi kararlarının temyizi üzerine Yargıtayca verilen kararlar aleyhine karar düzeltme yoluna gidilmesi mümkün olmadığından, bu yöndeki dilekçenin reddine karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerden dolayı karar düzeltmeye ilişkin dilekçenin REDDİNE, karar düzeltme harcının istek halinde iadesine 11/06/2019 günü oy birliği ile karar verildi.
