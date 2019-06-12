@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2019/2689 E. , 2019/3965 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 12/02/2019 gün ve 2016/11777 E.- 2019/954 K. sayılı ilamıyla onanmasına karar verilmiş, süresi içinde davalı ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içindeki tüm belgeler incelenip, gereği düşünüldü:
+
+K A R A R
+
+1-Davalı vekilinin karar düzeltme dilekçesinde işin esasına ilişkin olarak değinilen hususlar temyiz aşamasında da ileri sürülmüştür. Dairemiz kararı, karar düzeltme dilekçesinde değinilen hususlara cevap teşkil edecek nitelikte olduğu gibi, usûl ve kanuna da uygun bulunduğundan işin esasına ilişkin karar düzeltme istemlerinin reddi gerekmiştir.
+2-Davalı vekilinin harç ve vekalet ücretine yönelik karar düzeltme itirazlarına gelince; dava, Hazine tarafından çekişmeli taşınmazın Devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu savı ile açılan tapu iptali ve tescil istemine ilişkindir. Kural olarak; 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanunun 16. maddesi ile 3402 sayılı Kanuna eklenen 36/A. maddesinde "...Kadastro işlemi ile oluşan tespit ve kayıtların iptali için Devlet veya diğer kamu kurum ve kuruluşları tarafından kayıt lehtarına karşı kadastro mahkemeleri ile genel mahkemelerde açılan davalarda davalı aleyhine vekâlet ücreti dahil, yargılama giderine hükmolunmaz....” ve aynı Kanunun 17. maddesi ile 3402 sayılı Kanuna eklenen Geçici 11. maddesine göre; "...bu Kanunun 36/A maddesi hükmü, henüz infaz edilmemiş yargı kararlarındaki vekâlet ücreti dâhil yargılama giderleri için de uygulanır...” hükmü gereğince davalı aleyhine harca hükmedilmesi doğru değil ise de; bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, 12/02/2019 gün ve 2016/11777 E. - 2019/954 K. sayılı Daire onama kararının aynen muhafazası ile 07.05.2012 gün 2010/635-2012/377 E.-K sayılı yerel mahkeme kararının düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: 1) Yukarıda birinci bentde açıklanan nedenlerle ve 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi atfıyla HUMK'nın 440. maddesinde yazılı hallerden hiçbirine uymayan davalı vekilinin işin esasına ilişkin karar düzeltme isteminin REDDİNE,
+2)İkinci bentde açıklanan nedenlerle davalı vekilinin harç alınmasına yönelik olarak karar düzeltme isteğinin KABULÜNE,
+Yerel mahkeme kararının hüküm kısmının ''2'' numaralı bendinin hükümden çıkarılmak suretiyle düzeltilmesine ve hükmün 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 438/7. maddesine göre düzeltilmiş bu şekliyle ONANMASINA, karar düzeltme harcının istek halinde iadesine 12/06/2019 günü oy birliğiyle karar verildi.
