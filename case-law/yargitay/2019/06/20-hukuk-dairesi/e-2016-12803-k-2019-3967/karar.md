@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2016/12803 E. , 2019/3967 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... ve davalılardan Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+... ili, ... ilçesi, ... köyü, 108 ada 1 parsel sayılı 6681705,83 m² yüzölçümlü taşınmaz, orman vasfıyla Hazine adına tapuda kayıtlıdır.
+Davacı 29.11.2013 havale tarihli dava dilekçesinde sınırlarını belirttiği 8500 - 9000 m² yüzölçümündeki taşınmazın kadastro çalışmaları sırasında 108 ada 1 sayılı orman parseli içinde kaldığını belirterek, sözkonusu taşınmazın orman vasfıyla Hazine adına yapılan kadastro tespitinin iptali ile taşınmazın kendi adına tapuya kayıt ve tescilini talep ve dava etmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı ... ve davalılardan Hazine vekili tarafından temyiz edilmiştir.
+Dava, tapu iptali ve tescil talebine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 sayılı Kanunun 5304 sayılı Kanun ile değişik 4. maddesi hükmüne göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmamaktadır. Ancak; Avukatlık Asgari Ücret Tarifesinin 3. maddesinin 2. fıkrası gereğince davada, ret sebebi ortak olan davalılar vekillerine tek vekalet ücreti verilmesi gerekirken, davalı Hazine vekili lehine vekalet ücreti takdir edilmemesi doğru değil ise de bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple; hüküm fıkrasının 4. bendinin hükümden çıkarılmasına, yerine “Davalı Hazine ve Orman Yönetiminin davada kendilerini vekil ile temsil ettirdiklerinden karar tarihinde yürürlükte bulunan Avukalık Asgari Ücret Tarifesine göre hesap ve takdir edilen 1800,00 TL vekalet ücretinin davacıdan alınarak Hazine ve Orman Yönetimine eşit olarak verilmesine” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 438/7. maddesine göre düzeltilmiş bu şekliyle ONANMASINA, temyiz harcının istek halinde iadesine 12/06/2019 günü oy birliği ile karar verildi.
