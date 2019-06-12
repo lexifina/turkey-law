@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "Vergi Dava Daireleri Kurulu",
+  "chamber_as_listed": "Vergi Dava Daireleri Kurulu",
+  "esas_no": "2019/161",
+  "karar_no": "2019/353",
+  "decision_date": "2019-06-12",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=560441400",
+  "source_id": "560441400",
+  "source_sha256": "dca3bb159b85d7692a58e5a22382409dc6b39a0128d3b74009faa456235d6c46",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:560441400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
