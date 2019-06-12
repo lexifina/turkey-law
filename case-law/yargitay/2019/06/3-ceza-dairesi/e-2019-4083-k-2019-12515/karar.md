@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2019/4083 E. , 2019/12515 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık hakkında müştekiye yönelik hakaret suçundan verilen karara yönelik temyiz itirazlarının incelenmesinde;
+Sanık hakkında hükmolunan adli para cezasının tür ve miktarı, 14.04.2011 tarihinde yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Kanunun 26. maddesiyle 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkındaki Kanuna eklenen geçici 2. maddesi uyarınca kesin nitelikte bulunduğundan, sanığın temyiz isteminin 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi uyarınca REDDİNE,
+2) Sanık hakkında müştekiye yönelik kasten yaralama suçundan verilen karara yönelik temyiz itirazlarının incelenmesinde ise;
+a- Müştekinin kendisine olan borcunu ödememesinden kaynaklanan tartışma ortamında eylemini gerçekleştiren sanık hakkında, müştekiden kaynaklanan ve haksız eylem teşkil edecek bir durum tespit edilemeyen olayda, sanığın müştekiden olan alacağını tahsil edememesinin yarattığı tahrik altında eylemini gerçekleştirdiği şeklindeki usul ve yasaya aykırı hatalı gerekçe ile TCK'nin 29. maddesi gereğince (1/4) oranında indirim yapılarak, sanık hakkında eksik ceza tayini,
+b- Müştekideki kemik kırığının hayat fonksiyonlarını hafif (2) derecede etkileyecek nitelikte olduğunun kabul edilmesine göre, 5237 sayılı TCK'nin 87/3. maddesinde kemik kırığının hayat fonksiyonlarındaki etkisine göre cezanın yarısına kadar artırılabileceğinin öngörülmesi, adli tıp kriterlerinde de kemik kırıklarının hayat fonksiyonlarını etkileme derecelerinin hafif (1. derece), orta (2. ve 3. derece) ve ağır (4., 5. ve 6. derece) olarak sınıflandırılması karşısında, 5237 sayılı TCK'nin 87/3. maddesi uyarınca kırığın hayat fonksiyonlarına etkisi dikkate alınarak makul oranda bir artırım yapılması gerekirken, 5237 sayılı TCK'nin 3. maddesindeki orantılılık ilkesini ihlal edecek şekilde üst seviyede (1/3) oranında artırım yapılmak suretiyle sanık hakkında fazla ceza tayini,
+c- Sonuç adli para cezasının ödenmemesi halinde hapis cezasına çevrileceğine hükmedilmesi, 18/6/2014 tarihinde yürürlüğe giren 6545 sayılı Kanun'un 81.maddesi ile değişik 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 106/3. maddesindeki yeni uygulamaya aykırı olması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, CMUK'un 326/son maddesi gereğince sanığın sonuç ceza miktarı açısından kazanılmış hakkının dikkate alınmasına 12.06.2019 gününde oy birliğiyle karar verildi.
