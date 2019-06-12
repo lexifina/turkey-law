@@ -1,0 +1,17 @@
+16. Ceza Dairesi 2019/1583 E. , 2019/4120 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Düzce 2. Ağır Ceza Mahkemesinin 20.10.2017 tarih ve 2017/200 - 2017/268 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : Düzce 2. Ağır Ceza Mahkemesinin 20.10.2017 tarih ve 2017/200 Esas, 2017/268 Karar sayılı hükmünün kaldırılarak sanığın TCK'nın 314/2, 3713 sayılı Kanunun 3, 5/1, TCK'nın 62, 53, 58/9, 63. maddeleri gereği mahkumiyeti
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Hükmolunan cezanın süresine göre şartları bulunmadığından sanığın duruşmalı inceleme isteminin CMK’nın 299/1. maddesi uyarınca REDDİNE,
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Yargıtay Ceza Genel Kurulunun 26.09.2017 tarih, 2017/16-956 Esas ve 2017/370 sayılı kararı ile onanarak kesinleşen, Dairemizin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 esas, 2017/3 sayılı kararında; "Bylock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının her türlü şüpheden uzak kesin kanaate ulaştıracak teknik verilerle tespiti halinde kişinin örgütle bağlantısını gösteren delil olacağı"nın kabul edildiği gözetilmekle,
+Bylock kullanıcısı olduğunu kabul etmeyen sanığın, bylock uygulamasını kullandığının kuşkuya yer vermeyecek şekilde teknik verilerle tespiti halinde, bylock kullanıcısı olduğuna dair delilin atılı suçun vasfının tayini açısından belirleyici nitelikte olması karşısında, ilgili birimlerden ayrıntılı Bylock Tespit ve Değerlendirme Raporunun getirtilmesi, Tespit ve Değerlendirme Raporunun temin edilememesi halinde sanığın teknik olarak bu programı kullandığının tespiti açısından HİS (CGNAT) ve HTS kayıtları üzerinde uzman bilirkişiye inceleme yaptırılarak,
+2-Sanığın üniversite döneminde birlikte kaldığı ev arkadaşlarının kimliklerinin tespit edilerek haklarında soruşturma olup olmadığı ve UYAP'ta bulunan Örgütlü Suçlar Bilgi havuzunun da kontrol edilerek sanık hakkında beyan olup olmadığı araştırıldıktan sonra;
+Sonucuna göre sanığın hukuki durumunun tayin edilmesi gerekirken eksik araştırma ile yazılı şekilde karar verilmesi,
+Kanuna aykırı, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı BOZULMASINA, tutuklu kalınan süre, bozma nedenine ve mevcut delil durumuna göre; sanık hakkında 5271 sayılı CMK’nın 109/3-a maddesi gereğince “Yurtdışına çıkamamak” ve aynı kanunun 109/3-b maddesi gereğince “Duruşmalara düzenli olarak katılmak” adli kontrol tedbiri uygulanmak suretiyle TAHLİYESİNE, başka suçtan tutuklu ya da hükümlü değil ise DERHAL SALIVERİLMESİNİN sağlanması için ilgili yer Cumhuriyet Başsavcılığına müzekkere yazılmasına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Düzce 2 Ağır Ceza Mahkemesine, kararın bir örneğinin Ankara Bölge Adliye Mahkemesi 20. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.06.2019 tarihinde oybirliğiyle karar verildi.
