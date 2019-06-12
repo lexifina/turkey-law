@@ -1,0 +1,14 @@
+19. Ceza Dairesi 2019/27410 E. , 2019/9432 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 ve 5607 sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Gümrük kaçakçılığı suçlarında korunan hukuki yarar; Devletin egemenlik hakkının bir kısmı olarak ortaya çıkan kendi milli sınırları dahilindeki her türlü eşya giriş ve çıkışını kontrol etme ve düzenleme yetkisidir. Anılan fiiller ile devletin söz edilen egemenlik hakkının ihlali ile birlikte devletin vergilendirme hakkı ve mali yararlarını da ihlal ettiği kuşkusuzdur. Verginin ise devletin kamu hizmetlerini finanse etmek için toplumu oluşturan kişilerden zorunlu olarak alınan ekonomik değerler olduğu nazara alındığında gümrük kaçakçılığı suçlarının vergi kaybına sebep olması sonucu, kamu hizmetlerinin finansmanında güçlükler doğuracağı muhakkaktır. Bu itibarla, gümrük kaçakçılığı suçlarının mağdurunun da devletin yürüttüğü kamu hizmetlerinden yararlanan bireylerden oluşan toplum olduğu cihetle;
+Sanık hakkında 27.03.2013 tarihinde işlediği aynı suç nedeniyle 30.04.2013 tarihli iddianame düzenlenmesine ve yine sanık hakkında 13.04.2013 tarihinde işlediği aynı suç nedeniyle 13.06.2013 tarihli iddianame düzenlenmesine istinaden açılıp birleştirilen kamu davaları arasında hukuki kesinti olmadığı ve sanığın bir suç işleme kararının icrası kapsamında, değişik zamanlarda aynı mağdura karşı aynı suçu birden fazla işlediği nazara alınarak sanık hakkında TCK'nin 43/1. maddesinin uygulanması gerektiğinin gözetilmemesi,
+2- Sigaraların gümrük kaçağı olduğuna ve KEMT varakasındaki değere ilişkin sanığın itirazı bulunmadığı hâlde işbu dosya ile birleşen dosyada keşif yapılarak sanığın sebep olmadığı yargılama giderine hükmolunması,
+3-Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nin 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye uygun olarak, HÜKÜMLERİN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 12/06/2019 tarihinde oy birliğiyle karar verildi.
