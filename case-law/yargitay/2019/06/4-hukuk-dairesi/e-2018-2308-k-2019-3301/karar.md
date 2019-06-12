@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2018/2308 E. , 2019/3301 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kurum zararına dayalı alacak davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 14/12/2017 gün ve 2016/1331-2017/8317 sayılı ilamıyla bozulmasına karar verilmiştir. Süresi içinde taraf vekillerince kararın düzeltilmesi istenilmiş olmakla HUMK’un 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dairemizin 14/12/2017 tarih 2016/1331 esas 2017/8317 karar sayılı bozma ilamında sehven, davanın manevi tazminat istemine ilişkin olduğu belirtilmişse de bu hususun maddi hatadan kaynaklandığı anlaşılmakla, işaret edilmekle yetinilmiştir.
+Temyiz ilamında bildirilen gerektirici nedenler karşısında Hukuk Usulü Muhakemeleri Kanunu’nun değişik 440. maddesinde sayılan nedenlerden hiç birine uygun olmayan tarafların karar düzeltme isteklerinin REDDİNE ve aynı Kanun'un 442/3. 4421 sayılı Kanun'un 2. ve 4/b-1 maddeleri gereğince takdiren 370,00'er TL para cezalarının karar düzeltme isteyenlerden alınarak hazineye gelir kaydedilmesine ve aşağıda yazılı ret karar harcının 92,50 TL'sinin davacıya, 92,50 TL'sinin davalılar ... ve ...'a ve 92,50 TL'sinin de davalı ...'a yükletilmesine, peşin alınan harçların bundan mahsubuna 12/06/2019 gününde oy birliğiyle karar verildi.
