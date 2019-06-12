@@ -1,0 +1,7 @@
+8. Hukuk Dairesi 2016/11614 E. , 2019/5799 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İstihkak
+
+K A R A R
+Davacı alacaklı vekili, mahkemenin davanın reddine ilişkin kararını katılma yoluyla temyiz etmiştir. Ancak temyiz karar harcı ile temyiz başvuru harcının yatırıldığına ilişkin herhangi bir tahsilat ya da para makbuzu dosya arasında bulunmamaktadır. Bu nedenle, hükmü katılma yoluyla temyiz eden davacı vekili temyiz karar harcı ile temyiz başvuru harcını yatırmışsa; buna ait tahsilat, saymanlık ya da para makbuzunun bulunarak dosya arasına konulması, temyiz karar harcı yatırılmamışsa; HUMK'un 434/3. maddesi gereğince temyiz karar harcını yatırması için muhtıra çıkarılması, verilecek yedi günlük kesin süre içerisinde temyiz karar harcının yatırılması, aksi halde temyizden vazgeçmiş sayılacağı hususunun muhtırada belirtilmesi; verilen kesin süre içinde istenen temyiz harcı tamamlanmadığı taktirde, Mahkemece başvurunun yapılmamış sayılmasına karar verileceği konusunda aynı biçimde muhtırada uyarı yapılması, tebliğ tarihinden itibaren yedi günlük kesin sürenin dolmasının beklenmesi; verilen kesin süre içinde harcın yatırılması halinde, dosyanın temyiz incelemesi için gönderilmesi; harcın yatırılmaması, halinde Mahkemece, kararın temyiz edilmemiş sayılmasına karar verilerek yedi günlük temyiz süresinin beklenilmesi ve bu kararın temyiz edilmesi halinde temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahalline GERİ ÇEVRİLMESİNE, 12.6.2019 tarihinde oy birliğiyle karar verildi.
