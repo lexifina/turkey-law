@@ -1,0 +1,9 @@
+1. Hukuk Dairesi 2016/10808 E. , 2019/3751 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ:TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada:
+Davacı, 105 ada 5 parsel sayılı arsa niteliğindeki taşınmazın 2510 sayılı İskan Kanunu hükümlerine göre bina yapılması amacıyla davalıya temlik edildiğini, tescil tarihinden bu yana taşınmazın boş bırakıldığını, 2510 sayılı yasa gereği 10 yıllık takyidat süresi sonunda üzerinde tasarruf yapılmayan ya da amacı dışında kullanılan taşınmazlar için geri alım hakkı doğacağını ileri sürerek davalı adına olan tapu kaydının iptali ile Hazine adına tesciline karar verilmesini istemiştir.Davalı, dava konusu taşınmaz üzerine inşaata başladığını belirterek davanın reddini savunmuştur.Mahkemece, mülkiyetin anayasal bir hak olduğu ve özel bir düzenleme bulunmadıkça vatandaşın elinden alınamayacağı gerekçesiyle davanın reddine karar verilmiştir.Karar, davacı vekili tarafından süresinde temyiz edilmiş; Tetkik Hakimi ...’in raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+KARAR-
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye, delillerin takdirinde bir isabetsizlik bulunmamasına ve özellikle, 12.07.2013 tarihinde kabul edilen 6495 sayılı kanun ile 5543 sayılı İskan kanununa eklenen Geçici 7. maddenin 3. fıkrasında "Mülga 2510 sayılı Kanunu göre hak sahibi olanların hak sahiplikleri herhangi bir koşul aranmaksızın bu Kanuna göre devam eder" hükmü uyarınca, davanın reddine ilişkin verilen karar bu gerekçe ile ve sonucu itibariyle doğru olduğuna göre; davacı vekilinin yerinde bulunmayan temyiz itirazının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13. maddesinin j. Bendi gereğince davacıdan harç alınmasına yer olmadığına, 12.06.2019 tarihinde oybirliğiyle karar verildi.
