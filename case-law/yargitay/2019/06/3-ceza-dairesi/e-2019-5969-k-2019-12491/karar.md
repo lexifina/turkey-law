@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2019/5969 E. , 2019/12491 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Anayasa Mahkemesinin 24.11.2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarihli ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında tekerrüre esas alınan Kilis 1. Asliye Ceza Mahkemesinin 13.07.2009 tarihli ve 2007/393 Esas - 2009/667 Karar sayılı ilamının sanığın çocukken işlediği bir suça ilişkin olmasına göre, 5237 sayılı TCK'nin 58/5. maddesi uyarınca fiili işlediği sırada 18 yaşını doldurmamış kişilerin işlediği suçların tekerrüre esas alınamayacağı, ancak sanığın adli sicil kaydında Kilis Sulh Ceza Mahkemesinin 18.01.2013 tarihli ve 2011/590 Esas - 2013/28 Karar sayılı ilamı ile TCK'nin 123/1. maddesi gereğince 3 ay hapis cezasına ilişkin mahkumiyeti bulunduğu görülmekle, söz konusu ilamın tekerrüre esas alınması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 6723 sayılı Kanun’un 33. maddesi ile değişik 5320 sayılı Kanun’un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, hüküm fıkrasından tekerrür hükümlerinin uygulanmasına ilişkin kısmın çıkarılarak yerine "Sanığın adli sicil kaydında bulunan ve tekerrüre esas mahkumiyetlerinden Kilis Sulh Ceza Mahkemesinin 18.01.2013 tarihli ve 2011/590 Esas - 2013/28 Karar sayılı 3 ay hapis cezasına ilişkin mahkumiyetinin tekerrüre esas alınmasına, sanık hakkında hükmolunan cezanın 5237 sayılı TCK'nin 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine, mükerrir olan sanık hakkında cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına" şeklinde cümlenin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 12.06.2019 gününde oy birliğiyle karar verildi.
