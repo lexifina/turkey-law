@@ -1,0 +1,10 @@
+14. Hukuk Dairesi 2019/1221 E. , 2019/5128 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, ilgili aleyhine 23.10.2003 gününde verilen dilekçe ile mirasçılık belgesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne karar verilmiştir. Davacı vekilinin 26.10.2017 tavzih talebi üzerine mahkemece dosya üzerinden 15.11.2017 tarihinde hükmün tavzihine karar verilmiştir. 15.11.2017 tarihli tavzih kararının istinaf yoluyla incelenmesi ilgili Maliye Hazine vekili tarafından talep edilmiştir. İzmir Bölge Adliye Mahkemesi 6. Hukuk Dairesince istinaf talebinin kabulüne, tavzih kararının kaldırılmasına dair verilen kararın davacı vekli tarafından temyiz edilmesi üzerine dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Temyiz incelemesi için Dairemize gönderilen İzmir 6. Sulh Hukuk Mahkemesinin 2003/1420 Esas, 2005/56 Karar sayılı dosyasının kayda alınarak 2019/1221 Esas numarası aldığı, ancak dosya üzerinden yapılan incelemede mahkemenin tavzih kararına karşı istinaf kanun yoluna başvurulduğu, İzmir Bölge Adliye Mahkemesi 6. Hukuk Dairesinin 14.12.2018 tarih, 2018/2681 Esas ve 2018/2185 Karar sayılı kararı ile istinaf talebinin kabulüne, tavzih kararının kaldırılmasına karar verildiği anlaşılmıştır.
+6100 sayılı HMK’nin 365. maddesinde “(1) Temyiz dilekçesi, kararı veren bölge adliye mahkemesi hukuk dairesine veya Yargıtayın bozması üzerine hüküm veren ilk derece mahkemesine yahut temyiz edenin bulunduğu yer bölge adliye mahkemesi hukuk dairesine veya ilk derece mahkemesine verilebilir.
+(2) Temyiz dilekçesi, kararı veren mahkemeden başka bir mahkemeye verilmişse temyiz defterine kaydolunur ve durum derhâl kararı temyiz edilen mahkemeye bildirilir.” Hükmüne yer verilmiştir.
+Temyize konu dava dosyasının öncelikle Bölge Adliye Mahkemesine gönderilmesi ve Bölge Adliye Mahkemesince temyiz incelemesi için Dairemize gönderilmesi gerekirken sehven ilk derece mahkemesince Dairemize gönderildiği anlaşıldığından usuli işlemin tamamlanması için dosyanın TETKİKSİZ İADESİNE, 12.06.2019 tarihinde oybirliği ile karar verildi.
