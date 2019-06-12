@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2017/10839 E. , 2019/7199 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 22/3, 62/1, 50/1-a, 52/2, 4, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+TCK'nın 50/4. madde ve fıkrasındaki “taksirli suçlardan dolayı hükmolunan hapis cezası uzun süreli de olsa; bu ceza, diğer koşulların varlığı hâlinde, birinci fıkranın (a) bendine göre adlî para cezasına çevrilebilir. Ancak, bu hüküm, bilinçli taksir hâlinde uygulanmaz.” hükmüne rağmen bilinçli taksirle gerçekleşen olayda sanığa verilen hapis cezasının adli para cezasına çevrilmesi aleyhe temyiz olduğundan bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın ceza miktarına ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 12.06.2019 tarihinde oybirliğiyle karar verildi.
