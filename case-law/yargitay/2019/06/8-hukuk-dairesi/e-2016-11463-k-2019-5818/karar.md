@@ -1,0 +1,20 @@
+8. Hukuk Dairesi 2016/11463 E. , 2019/5818 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İstihkak
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup hükmün davacı alacaklı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+K A R A R
+
+Davacı alacaklı vekili, borçlu şirket aleyhine başlatılan takip uyarınca davalı üçüncü kişi Bankaya haciz ihbarnamesi gönderildiğini, ancak davalı üçüncü kişi Bankanın haciz ihbarnamesine verdiği cevapta borçluyla imzalanan sözleşmeler nedeniyle rehin hakkı olduğunu belirterek, rehin hakkından sonra gelmek kaydıyla haciz uyguladığını bildirdiğini, davalı üçüncü kişi Bankanın bu iddiasının istihkak iddiası mahiyetinde olup haksız ve yasal dayanaktan yoksun olduğunu öne sürerek davanın kabulü ile istihkak iddiasının reddine karar verilmesini talep ve dava etmiştir.
+Davalı Banka vekili, davanın reddine karar verilmesini istemiştir.
+Mahkemece, hükme esas alınan bilirkişi raporu uyarınca Bankanın borçlusuna karşı ileri sürebileceği rehin hakkını, borçlunun alacaklısına karşı da istihkak iddiası olarak ileri sürebileceği gerekçesi ile davanın reddine karar verilmiş; hüküm, davacı alacaklı vekili tarafından temyiz edilmiştir.
+1. Maddi olayları ileri sürmek taraflara, hukuki nitelendirme yapmak ve uygulanacak kanun maddelerini belirlemek hakime aittir (6100 ... HMK 33. m).
+Borçlunun üçüncü kişi Bankadaki mevduat alacağı, 2004 ... İcra ve İflas Kanunu'nun 106/2. maddesi gereğince menkul hükmündedir. Bankadaki mevduat, menkul haczi gibi icra müdürlüğünce bankaya yazılacak yazı ile haczedilebileceği gibi, İİK'nun 89. maddesindeki uygun olarak düzenlenen haciz ihbarnamesi ile de haczedilebilir. Bu takdirde İİK'nin 89. ve bunu izleyen maddelerde yazılı hukuki sonuçlar doğar.
+İİK'nin 89. maddesi uyarınca gönderilen haciz ihbarnamesine karşı üçüncü kişi Bankanın, borçluya ait mevduat hesabı üzerinde rehin hakkının olduğunu ileri sürmesi, haciz ihbarnamesine itiraz niteliğinde olup, alacaklı İİK'nın 89/4. maddesi uyarınca üçüncü kişinin cevabının aksini icra mahkemesinde ispat ederek üçüncü kişinin İİK'nın 338/1. maddesi hükmüne göre cezalandırılmasını ve ayrıca tazminata mahkum edilmesini isteyebilir (HGK'nin 28.3.2012 tarihli ve 2011/12-849-242 ... kararı).
+Üçüncü kişinin haciz müzekkeresine karşı mevduat hesabı üzerinde rehin hakkı bulunduğunu ileri sürmesi ise, İİK'nın 96/1 uyarınca istihkak iddiası niteliğinde olup, icra müdürünün istihkak prosedürünü düzenleyen İİK’nın 96-97 maddelerinde yazılı kurallara göre işlem yapması gerekir.
+Somut olayda, borçlunun hesaplarında bulunan paraların haczi için davalı üçüncü kişi Bankaya 89/1 haciz ihbarnamesi gönderildiği, Banka tarafından verilen cevapta, şube nezdinde bulunan borçluya ait hesap üzerine kendilerinin rehin, hapis ve takas mahsup haklarından sonra gelmek kaydı ile haciz şerhinin işlendiği bildirilmiş, bunun üzerine alacaklı tarafından temyize konu dava açılmıştır.
+İcra Müdürlüğünce, bankaya gönderilen 89/1 haciz ihbarnamesi üzerine Bankanın hesap üzerinde rehin hakkını ileri sürmesi, haciz ihbarnamesine itiraz mahiyetinde olup, bu itirazın İİK. 89. maddede düzenlendiği şekilde çözümlenmesi gerekir. Bu nedenle yazılı gerekçe ile hüküm tesisi isabetsizdir.
+2. Bozma neden ve şekline göre davacı alacaklı vekilinin sair temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davacı alacaklı vekilinin temyiz itirazlarının kabulü ile hükmün İİK'nın 366 ve 6100 ... HMK'nın Geçici 3. maddesinin yollamasıyla 1086 ... HUMK'un 428. maddesi uyarınca BOZULMASINA, (2) nolu bentte açıklanan nedenlerle sair temyiz itirazlarının incelenmesine YER OLMADIĞINA, taraflarca İİK'nin 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, peşin harcın istek halinde temyiz edene iadesine, 12.06.2019 tarihinde oy birliğiyle karar verildi.
