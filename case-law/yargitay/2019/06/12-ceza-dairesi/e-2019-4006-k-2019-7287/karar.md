@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2019/4006 E. , 2019/7287 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Taksirle Öldürme
+Hüküm : TCK'nın 85/1, 22/3, 53/6, 63. maddeleri gereğince mahkumiyet hükmüne yönelik istinaf başvurusunun esastan reddi
+
+Ankara Bölge Adliye Mahkemesi 12. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda, Eskişehir 8. Asliye Ceza Mahkemesinin 19.12.2017 tarih ve 2017/569 esas 2017/1177 karar sayılı kararı ile sanık hakkında taksirle öldürme suçundan tayin edilen hükme yönelik istinaf başvurusunun esastan reddine ilişkin verilen hüküm sanık müdafi ile katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, kusura, ceza miktarına, bilinçli taksir koşullarının bulunmadığına ve lehe hükümlerin uygulanmadığına, katılanlar vekilinin, kusura, suç vasfına ve ceza miktarına ilişkin temyiz itirazlarının reddiyle, usul ve kanuna uygun bulunan Ankara Bölge Adliye Mahkemesi 12. Ceza Dairesi'nin 14.11.2018 tarih, 2018/665 Esas, 2018/2292 Karar sayılı istinaf başvurusunun esastan reddine ilişkin karara karşı yapılan temyiz isteminin isteme uygun olarak 5271 sayılı CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE; 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 8. maddesi ile değişik 304/1. maddesi uyarınca, dosyanın gereği için Eskişehir 8. Asliye Ceza Mahkemesine; kararın bir örneğinin de Ankara Bölge Adliye Mahkemesi 12. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE; 13.06.2019 tarihinde oybirliğiyle karar verildi.
