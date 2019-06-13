@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2019/4114 E. , 2019/12719 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Oluşa ve tüm dosya kapsamına, mağdur sanık ...'in 17.12.2014 tarihinde kollukta, kıskançlık meselesinden tartıştığı ...'nın bıçakla sağ eline vurarak yaraladığını, ardından sabunlukla burnuna vurduğunu, engel olmak için ...'yı iteklediğini ifade etmesine, mağdur sanık ...'nın da, sözlü tartışma meydana geldiğini kabul etmesine ve bu beyanları destekleyen Akhisar Devlet Hastanesinin mağdur sanık ... hakkında düzenlediği 17.12.2014 tarihli raporunda, ''sağ elde 0,5 cm kesi, sağ elde ödem ve burun içinde hematom mevcut basit tıbbi müdahale ile giderilmez'', ... için düzenlenen 26.12.2014 tarihli raporda, ''sol göz altında ve sağ göz lateralde ekimoz, her iki göz çevresinde şişlik, burun kökünde ödem ve morarma, sağ kulak zarında ferforasyon mevcut basit tıbbi müdahale ile giderilmez'' şeklindeki tespitlere ve suçta kullanılan bıçağın adli emanete alınmış olmasına göre; kıskançlık meselesinden çıkan tartışmanın karşılıklı kavga şeklinde devam ettiği olayda, 5237 sayılı TCK'nin 29. maddesinde düzenlenen haksız tahrik hükümlerinin de tartışılarak mağdur sanıkların üzerine atılı suçlardan mahkumiyetlerine karar verilmesi gerekirken, suçtan kurtarmaya yönelik huzurda alınan beyanlarına itibar edilerek yasal ve yerinde olmayan gerekçeyle yazılı şekilde beraatlerine karar verilmesi,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 13.06.2019 gününde oy birliğiyle karar verildi.
