@@ -1,0 +1,14 @@
+4. Ceza Dairesi 2017/10229 E. , 2019/10747 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret
+HÜKÜMLER : Beraat, mahkumiyet
+
+Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede:
+1) Sanık ... hakkında tehdit suçundan verilen beraat hükmüne ilişkin temyiz isteminin incelemesinde;
+Eyleme ve yükletilen suça yönelik katılan ...’un temyiz iddiaları yerinde görülmediğinden tebliğnameye uygun olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKMÜN ONANMASINA,
+2) Sanık ... hakkında hakaret suçundan verilen mahkumiyet hükmüne ilişkin temyize gelince;
+Sanığın tehdit suçundan beraat etmesi karşısında, TCK’nın 125/1. maddesinde düzenlenen hakaret suçunun CMK’nın 253/3. maddesi uyarınca uzlaşmaya tabi hale geldiği anlaşılmakla aynı Kanunun 253 ve 254. maddeleri uyarınca uzlaşma hükümlerinin uygulanması ve sonucuna göre sanığın hukuksal durumunun belirlenmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı ve katılan sanık ...’un temyiz nedenleri yerinde görüldüğünden, HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 13.06.2019 tarihinde oybirliğiyle karar verildi.
