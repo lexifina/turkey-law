@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2019/9095 E. , 2019/8295 K.
+
+"İçtihat Metni"
+
+6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 29.12.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca mahkumiyetine dair; GAZİOSMANPAŞA 2. Asliye Ceza Mahkemesinin 25.10.2018 gün ve 2018/516 esas, 2018/756 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Sanığa yüklenen 6136 sayılı Kanuna muhalefet suçları için yasa maddesinde öngörülen cezasının türü ve üst sınırı itibariyle 5237 sayılı TCK.nın 66/1-e maddesinde belirlenen 8 yıllık asli dava zamanaşımı süresinin, son kesen usulü işlem olan 05.02.2007 tarihli mahkumiyet kararından hükmün açıklanmasının geri bırakılması nedeniyle duran zamanaşımı süresi de gözetildiğinde 25.10.2018 günlü hüküm tarihine kadar gerçekleştiği gözetilmeden, kamı davasının düşürülmesi yerine, yargılamaya devamla yazılı şekilde mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yarinde görüldüğünden sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 5327 sayılı TCK.nın 66/1-e ve CMK.nın 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE, emanetin 2006/1430 sırasında kayırlı tabanca ve şarjörün TCK.nın 54/4. maddesi uyarınca müsaderesine, 13.06.2019 gününde oybirliğiyle karar verildi.
