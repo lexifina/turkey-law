@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2019/333 E. , 2019/651 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki "tapu iptali ve tescil" davasından dolayı, bozma kararı üzerine direnme yoluyla Rize 3. Asliye Hukuk Mahkemesince verilen 23.10.2014 tarihli ve 2014/229 E., 2014/716 K. sayılı kararın değişik gerekçe ve nedenlerle bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 23.10.2018 tarihli ve 2017/8-2143 E., 2018/1551 K. sayılı kararın, karar düzeltme yoluyla incelenmesi bir kısım davalılar (Ahmet, Şevki, Hamza) vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu bozma kararında yer alan açıklamalara göre 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 370,00TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, karar düzeltme harcı peşin alındığından harç alınmasına yer olmadığına, 13.06.2019 tarihinde oy birliği ile kesin olarak karar verildi.
