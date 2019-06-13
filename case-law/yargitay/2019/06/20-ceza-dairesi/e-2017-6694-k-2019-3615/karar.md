@@ -1,0 +1,20 @@
+20. Ceza Dairesi 2017/6694 E. , 2019/3615 K.
+
+"İçtihat Metni"
+İNCELENEN KARARLA
+İLGİLİ BİLGİLER
+Mahkeme : ELAZIĞ 1. Ağır Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanık ... müdafiinin temyiz incelemesinin duruşmalı olarak yapılması isteğine ilişkin olarak, hükmolunan hapis cezasının süresine göre 5320 sayılı Kanun'un 8/1, 1412 sayılı CMUK'nın 318 ve CMK'nın 299. maddeleri uyarınca duruşmalı inceleme isteğinin reddine karar verilerek duruşmasız inceleme yapılmıştır.
+Sanıklar ..., ..., ..., ... ve ..., ..., ... hakkında verilen mahkûmiyet kararlarının incelenmesinde;
+Adli sicil kaydında tekerrüre esas sabıkası bulunan sanık ... hakkında TCK'nın 58. maddesinin uygulanmaması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+1-Gerekçeli karar başlığında sanık ... için; 22/11/2013, 02/12/2013, 18/12/2013, 09/02/2014, sanık ... için; 09/02/2014, sanık ... için; 18/02/2014, sanık ... için; 15/01/2014, sanık ... için; 27/11/2013, sanık ... için; 02/12/2013, sanık ... için; 22/11/2013 olan suç tarihlerinin sanık ayrımı yapılmadan "09/02/2014 - 18/12/2013 - 18/11/2013 - 10/01/2014- 27/11/2013 - 08/02/2014" şeklinde yazılması,
+2-Sanıklar hakkındaki hükümlere esas alınan ve gerekçeli kararda olay 1, 2, 3, 5, 8, 13, 14 olarak adlandırılan 22/11/2013 tarihli (olay 1), 27/11/2013 tarihli (olay 2), 02/12/2013 tarihli (olay 3), 18/12/2013 tarihli (olay 5), 15/01/2014 tarihli (olay 8), 09/02/2014 tarihli (olay 13) ve 18/02/2014 tarihli (olay 14) olaylara ilişkin arama kararları, olay tutanakları ve ekspertiz raporları ile diğer dava dosyalarından dosyaya eklenen ifade tutanaklarının aslı veya onaylı suretlerinin denetime elverişli şekilde dosyaya konulması gerektiğinin gözetilmemesi,
+3-Dosya içerisinde yer alan belgelerden sanık ...'un 10.01.2014 tarihinde işlediği uyuşturucu madde ticareti yapma suçundan dolayı Elazığ 2. Ağır Ceza Mahkemesi'nin 2014/180 esas sayılı dava dosyasında yargılanarak 2014/155 sayılı karar ile mahkumiyetine karar verilip, kararın 20/05/2014 tarihinde kesinleştiği bu dava dosyasındaki suç tarihinin 10/01/2014, iddianame tarihinin ise 10/04/2014 olduğu tespit edildiğinden; Elazığ 2. Ağır Ceza Mahkemesi'nin 2014/180 esas sayılı dosyasının aslı ya da tamamının onaylı örneğinin dosya içine konulup tüm deliller tartışılarak sanığın eylemlerinin tek ya da iki ayrı suç veya zincirleme suçu oluşturup oluşturmadığı değerlendirilerek sonucuna göre sanığın hukuki durumunun tayin ve takdirinde zorunluluk bulunması,
+4-Dosya içindeki belgelerden sanık ... hakkında 27/11/2013 tarihinde işlediği uyuşturucu madde ticareti yapma suçundan dolayı 14/01/2014 tarihli iddianameyle dava açıldığı, Elazığ 2. Ağır Ceza Mahkemesi'nin 2014/39 esas sayılı dosyasında 2014/21 sayılı karar ile sanığın mahkumiyetine karar verildiği bu dava dosyasındaki suç tarihinin 27/11/2013, iddianame tarihinin ise 14/01/2014 olduğu tespit edildiğinden; Elazığ 2. Ağır Ceza Mahkemesi'nin 2014/39 esas sayılı dosyası derdest ise bu dava dosyası ile davaların birleştirilmesi, anılan dosya kesinleşmiş ise kesinleşmiş dava dosyası aslı veya tamamının onaylı örneğinin dosya içine konulup tüm deliller tartışılarak sanığın eylemlerinin tek ya da iki ayrı suç veya zincirleme suçu oluşturup oluşturmadığı değerlendirilerek sonucuna göre sanığın hukuki durumunun tayin ve takdirinde zorunluluk bulunması,
+5-22/11/2013 tarihli (olay 1) olayda yer alan ve Elazığ 2. Ağır Ceza Mahkemesinin 2014/10 esas sayılı dosyasında hakkında suç delillerini gizleme suçundan hüküm kurulan Aysel Kavran duruşmaya celbedilmeden, yargılandığı davada sorgu aşamasındaki fotokopisi bulunan ifade tutanağı hükme esas alınmak suretiyle CMK'nın 217/1. maddesine aykırı olarak hüküm kurulması,
+Kanuna aykırı, sanık ... ve müdafii, sanık ... ve müdafii, sanık ... ve müdafii, sanık ... ve müdafii, sanık ... müdafii, sanık ... müdafii ve sanık ... müdafiilerinin temyiz itirazlarının kabulüyle, hükümlerin BOZULMASINA, dosya kapsamı ve tutuklulukta geçen süre gözetilerek sanık ... hakkındaki tahliye talebinin reddine, 13.06.2019 tarihinde oybirliğiyle karar verildi.
