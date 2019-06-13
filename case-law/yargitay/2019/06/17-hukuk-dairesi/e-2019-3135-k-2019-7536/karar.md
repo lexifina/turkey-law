@@ -1,0 +1,8 @@
+17. Hukuk Dairesi 2019/3135 E. , 2019/7536 K.
+
+"İçtihat Metni" Davacılar ..., ..., ..., ..., ... mirasçıları, dahili davacılar ..., ..., ..., ..., ... ile davalılar ...., ..., ..., ..., ..., ... aralarındaki dava hakkında Bakırköy 7. Asliye Hukuk Mahkemesi’nden verilen 16/04/2015 gün ve 2011/397-2015/141 sayılı kararın Dairemiz’in 14.03.2019 gün ve 2016/7304-2019/3021 sayılı kararı ile temyiz dilekçesinin reddine-bozulmasına karar verilmiş olup, süresi içinde davalı ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+6100 sayılı HMK'nun geçici 3/2. maddesi delaletiyle 1086 sayılı HUMK'nun 440/III-1 maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2019 tarihinden itibaren 19.680,00 TL olarak belirlenmiştir.
+Davacı ... için 10.000,00 TL maddi, 10.000,00 TL manevi tazminat, davacılar ... ve ... için ayrı ayrı 3.000,00’er TL manevi tazminat talep edilmiş, mahkemece davanın kısmen kabulü ile davacı ... için 898,15 TL maddi, 2.500,00 TL manevi, davacılar ... ve ... için ayrı ayrı 400,00’er TL manevi tazminata hükmedilmiş, davacılar ve davalı ... tarafından hükmün temyiz edilmesi üzerine Dairemizce temyiz dilekçesinin reddine-manevi tazminat hükümlerinin bozulmasına karar verilmiştir. Dairemizin temyiz dilekçesinin reddi-bozma ilam tarihi dikkate alındığında, davalı ... vekilinin karar düzeltme dilekçesinin her bir davacı için maddi ve manevi tazminat bakımından ayrı ayrı miktar itibariyle REDDİNE, peşin alınan harcın istek halinde karar düzeltme isteyen davalı ...'e geri verilmesine 13/06/2019 gününde oybirliğiyle karar verildi.
