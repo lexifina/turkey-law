@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2019/336 E. , 2019/10663 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanık hakkında hırsızlık suçundan kurulan önceki hükmün, sanık tarafından temyizi üzerine Dairemizin 04/06/2018 tarih ve 2016/947 E. 2018/7212 K. sayılı ilamında, sanığın adli sicil kaydında tekerrüre esas alınan Bakırköy 16. Asliye Ceza Mahkemesinin 15/11/2007 gün ve 973 – 422 sayılı kararına ilişkin cezaların 23/06/2010 tarihinde infaz edildiğinin ve infaz tarihlerinden itibaren üç yıl geçtiğinin anlaşılması nedeniyle TCK'nın 58/2-b. maddesi uyarınca tekerrüre esas alınamayacağı ancak, sanığın adli sicil kaydına göre; Bakırköy 3. Ağır Ceza Mahkemesinin 03/03/2008 gün ve 497 – 49 sayılı kararının tekerrüre esas alınması gerekirken, Bakırköy 16. Asliye Ceza Mahkemesinin 15/11/2007 gün ve 973–422 sayılı kararının mükerrirliğe esas alınması, bozma nedeni yapılmış ise de, sanık hakkında yeniden hüküm kurulurken CMUK'un 326/son. maddesindeki kazanılmış hak korunmadan tekerrür hükümlerinin uygulanması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 1412 sayılı CMUK’nun 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, TCK.nun 58. maddesinin uygulanmasına ilişkin bölümün hüküm fırkasından çıkartılarak, Bakırköy 3. Ağır Ceza Mahkemesinin 03/03/2008 gün ve 497 – 49 sayılı kararına konu hırsızlık suçundan 4 yıl hapis cezasına ilişkin hükümlülüğün mükerrirliğe esas alınmasına, ancak aleyhe temyiz bulunmaması nedeniyle 1412 sayılı CMUK'nın 326/son maddesi uyarınca 5275 sayılı Kanun'un 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın, Bakırköy 16. Asliye Ceza Mahkemesinin 15/11/2007 gün ve 973 – 422 sayılı kararına konu 2 yıl 1 ay hapis cezası esas alınarak belirlenmesine karar verilmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 13.06.2019 gününde oy birliğiyle karar verildi.
