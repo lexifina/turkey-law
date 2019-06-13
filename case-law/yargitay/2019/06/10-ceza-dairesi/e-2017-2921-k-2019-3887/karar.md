@@ -1,0 +1,12 @@
+10. Ceza Dairesi 2017/2921 E. , 2019/3887 K.
+
+"İçtihat Metni"Mahkeme : Asliye Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Tedavi ve denetimli serbestlik tedbirine uyulmaması üzerine mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Adli sicil kayıtları ve UYAP üzerinden yapılan araştırmada, sanık hakkında, bu suç tarihinden önce, aynı suçtan dolayı açılmış başka bir dava nedeniyle verilip kesinleşmiş herhangi bir tedavi ve/veya denetimli serbestlik tedbirinin bulunmadığı anlaşıldığından, hükümden önce 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 68. maddesi ile değiştirilen TCK'nın 191. maddesinin 5. fıkrasının sanık lehine uygulanma şartlarının bulunmaması nedeniyle, bu suçtan dolayı ilk olarak doğrudan tedavi ve denetimli serbestlik tedbiri uygulandıktan sonra, yükümlülüklerini ihlal eden sanık hakkında yargılamaya devam olunarak hüküm kurulmuş olması, 6545 sayılı Kanunun 85. maddesi ile 5320 sayılı Kanuna eklenen geçici 7. maddenin 3. fıkrasına uygun olduğundan, bu husus dikkate alınarak yapılan incelemede;
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanığın yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+TCK’nın 58 ve 5275 sayılı Kanunun 108/2. maddelerine göre; tekerrüre esas alınan ilamın hükümde açıkça gösterilmesi gerekmekte olup, tekerrüre esas alınan ilamın hüküm fıkrasında gösterilmeden sanık hakkında tekerrür hükümlerinin uygulanması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA, ancak bu eksikliğin yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesi gereğince giderilmesi mümkün bulunduğundan; sanığın adli sicil kaydında görülen en ağır cezayı içeren ilamın tekerrüre esas alınmasına ve hüküm fıkrasının tekerrüre ilişkin bölümdeki cümlenin başına "sanığın adli sicil kaydında bulunan Ankara 11. Ağır Ceza Mahkemesi’nin 2006/277 esas, 2007/266 karar sayılı ilamı nedeni ile" ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 13/06/2019 tarihinde oybirliğiyle karar verildi.
