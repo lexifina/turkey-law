@@ -1,0 +1,14 @@
+22. Hukuk Dairesi 2016/14996 E. , 2019/12820 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi 22. maddeye göre ihtiyari dava arkadaşlığının bir türü olan seri davalar ister ayrı dava konusu yapılsın ister bir davada birleştirilsin toplamda kırk dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam avukatlık ücretine, toplamda yüz dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %70’i oranında avukatlık ücretine, toplamda ikiyüzelli dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %60’ı oranında avukatlık ücretine, toplamda ikiyüzelliden fazla açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %40’ı oranında avukatlık ücretine hükmedilir. Duruşmalı işlerde bu şekilde avukatlık ücretine hükmedilmesi için dosyaya ilişkin tüm duruşmaların aynı gün aynı mahkemede yapılması gerekir.
+Somut olayda Mahkeme gerekçesine göre davaların seri dava olduğu ve dosya sayısının kırkın üzerinde olduğu, duruşmalarının aynı gün yapıldığı anlaşılmaktadır. Yukarıda yer verilen hüküm doğrultusunda vekalet ücretinin tam ücretin %70 'i oranında hesaplanması gerekirken tam ücretinin %80' i oranında vekalet ücretine hükmedilmesi hatalıdır.
+Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438/7. maddesi uyarınca aşağıda belirtilen şekilde düzeltilerek onanması uygun bulunmuştur.
+SONUÇ: Temyiz konusu kararın hüküm fıkrasında yer alan “Davacı kendisini vekil ile temsil ettirdiğinden karar tarihinde geçerli Avukatlık Asgari Ücret Tarifesinin 13/1-2 ve 22. maddeleri uyarınca takdir olunan 1.440,00 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,” rakam ve sözcüklerinin silinerek yerine “Davacı kendisini vekil ile temsil ettirdiğinden karar tarihinde geçerli Avukatlık Asgari Ücret Tarifesinin 13/1-2 ve 22. maddeleri uyarınca takdir olunan 1.260,00 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,” rakam ve sözcüklerinin yazılarak hükmün bu şekliyle DÜZELTİLEREK ONANMASINA,13.06.2019 gününde oybirliği ile karar verildi.
