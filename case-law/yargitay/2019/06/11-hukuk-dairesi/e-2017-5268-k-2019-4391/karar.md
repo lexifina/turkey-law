@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2017/5268 E. , 2019/4391 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Ankara 3. Fikri ve Sınaî Haklar Hukuk Mahkemesi'nce verilen 07/07/2015 gün ve 2014/289 - 2015/218 sayılı kararı onayan Daire'nin 20/09/2017 gün ve 2016/1625-2017/4581 sayılı kararı aleyhinde davacı tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili müvekkilinin 2006/11600, 2007/24123, 2008/13202, 2008/35710, 2008/30570, 2008/58902, 2009/26692, 2010/56051, 2010/56048, 2010/56032, 2010/56043 sayılı, "benimo!!!", "benim", "benim'o", "eti benim'o lokmalık şekil", "eti benim'o çikolatalı şekil", "gün benim günüm", "eti benimo", "eti benim'o şekil", "eti benim'o şekil", "benim'o", "eti benim şekil" markalarının sahibi olduğunu, davalının, bu markalar ile karıştırma ihtimali bulunacak derecede benzer nitelikteki "L'era Fresca Yenimo" ibaresini tescil ettirmek üzere davalı kuruma başvuruda bulunduğunu, başvurunun Resmi Marka Bülteni'nde ilanı üzerine müvekkili tarafından Markalar Dairesi Başkanlığı'na itirazda bulunulduğunu, itirazın yerinde görülmeyerek reddedildiğini, bu kararın yeniden incelenmesi talebinin de YİDK tarafından reddedildiğini, oysa müvekkili markalarının tanınmış olduğunu ve başvurunun bu markalarla karıştırılma ihtimali bulunacak düzeyde benzer olduğunu, davaya konu kararın hukuka aykırı olduğunu ileri sürerek 2014-M-7527 sayılı YİDK kararının iptaline, tescili halinde markanın hükümsüzlüğüne ve sicilden terkinine karar verilmesini talep ve dava etmiştir.
+Davalılar vekilleri, davanın reddini istemiştir.
+Mahkemece, davanın reddine dair verilen kararın davacı vekilince temyizi üzerine karar Dairemizce onanmıştır.
+Davacı vekili bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 27,10 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 389,49 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, 13/06/2019 tarihinde oybirliğiyle karar verildi.
