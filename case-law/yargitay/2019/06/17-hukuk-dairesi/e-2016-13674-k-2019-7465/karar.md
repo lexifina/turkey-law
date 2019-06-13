@@ -1,0 +1,20 @@
+17. Hukuk Dairesi 2016/13674 E. , 2019/7465 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulü dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, müvekkiline sigortalı işyerinin elektrik sayacının davalının çalışanı tarafından değiştirildikten sonra sayaçtan kaynaklanan yangın nedeni ile iş yerinde hasar meydana geldiğini, sigortalıya 14.851,96 TL ödendiğini, ödenenin rücuan tahsili amacı ile başlatılan takibe davalının itiraz ettiğini açıklayıp itirazın iptali ile takibin devamına karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, toplanan delillere göre davanın kabulü ile itirazın iptaline, takibin 14.851,96 TL üzerinden devamına karar verilmiş, karar davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, iş yeri sigorta sözleşmesine dayalı rücuan tazminat istemine ilişkindir.
+Davacı vekili, davalının kusuru neticesinde işyerinde hasar meydana geldiğini açıklayıp sigortalıya ödenen tazminatın rücuan tahsilini talep etmiş, mahkemece elektrik mühendisi bilirkişiden alınan raporunda yapılan ödemenin uygun olduğu belirtilmiş, mahkemece rapor hükme esas alınarak
+yazılı olduğu üzere karar verilmiştir. Anılan rapor tazminat miktarı yönünden denetime elverişli olmadığı gibi konusunda uzman olmayan bilirkişilerce düzenlendiğinden hükme esas alınması isabetli olmamıştır.
+Rücu davaları; gerçek zararının giderilmesi amacına yönelik olup, zenginleşmeye bir vesile teşkil etmemelidir. Dolayısıyla zarar sorumlusundan halefiyet ilkelerine dayalı olarak talepte bulunan davacı da, ödediği meblağın tamamını değil, ancak zarar görenin uğradığı gerçek zararı, zarar sorumlusu bulunanlardan isteyebilir.
+Somut olayda; sigortalıya ait iş yerinin market olarak kullanıldığı anlaşılmaktadır. Davacı vekili meydana gelen yangın hasarı neticesinde iş yerinde market ürünlerinin, markete ait cihazların, demirbaşın ve binanın zarara uğradığını ileri sürerek sigortalıya ödeme yapıldığını iddia etmiş, mahkemece usulüne uygun, denetime elverişli bir tazminat raporu alınmadığı gibi, hükme esas alınan bilirkişi raporunda yeni bir hesaplama yapılmaksızın davacının hasar dosyasında esas aldığı tazminat esas alınarak hesaplama yoluna gidilmiştir. Zarar kalemlerinin niteliği dikkate alındığında elektrik mühendisi bilirkişilerin zarar gördüğü iddia edilen dekor, demirbaş, emtia ürünleri hakkında zarar tespiti yapmak konusunda uzmanlıkları bulunmadığından anılan raporun hükme esas alınması hatalıdır. Diğer yandan rapor cihaz zararı konusunda da denetime elverişli değildir. Meydana gelen yangın hasarı nedeni ile davacının iddia ettiği nitelik ve oranda cihazlarda zarar meydana gelip gelmediği açıklanmaksızın eksper raporunda belirlenen zararın uygun olduğu belirtilmiştir.
+Davalı, davacının ödediği miktardan değil, zarar nedeni ile ortaya çıkan gerçek zarardan kusurları oranında sorumludurlar.
+Bu durumda mahkemece yapılacak iş, zarar görenin uğradığı gerçek zarar miktarının belirlenmesi yönünden zarar gördüğü iddia edilen cihaz, emtia, bina ve demirbaşlara ilişkin, konusunda uzman bilirkişilerden meydana gelen yangın hasarı nedeni ile zarar kalemlerinin belirlenmesi, zararın niteliğine göre ilgili uzman bilirkişiden bu konuda ayrıntılı ve denetime elverişli rapor alınarak davalının sorumluluğuna karar vermekten ibarettir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 13/06/2019 gününde oybirliğiyle karar verildi.
