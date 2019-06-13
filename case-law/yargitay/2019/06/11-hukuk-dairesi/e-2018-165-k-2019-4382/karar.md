@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2018/165 E. , 2019/4382 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Yozgat 2. Asliye Hukuk Mahkemesi'nce (Ticaret Mahkemesi Sıfatıyla) verilen 27/01/2016 gün ve 2016/23-2016/139 sayılı kararı onayan Daire'nin 28/09/2017 gün ve 2016/5233 - 2017/4831 sayılı kararı aleyhinde davalı Yimpaş Yozgat İht. Mad. Paz. ve Tic. A.Ş. ve ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, davacının müteveffa eşi İbrahim İnce’den yüksek faiz getireceği ve istendiği an geri ödeneceği garantisi ile toplam 43.000 DM tahsil edildiğini, daha sonra bu paranın geri ödenmesinin mümkün olmadığının bildirildiğini, davalıların Bankacılık Kanunu'na aykırı şekilde mevduat topladığını, SPK'ya aykırı olarak aracılık faaliyetinde bulunup hisse senetlerini halka arz ettiklerini, bu konuda davalı ... ve dava dışı diğer yöneticiler hakkında verilen ceza kararının kesinleştiğini, şirket defterlerinin de usulüne uygun tutulmadığını ileri sürerek, 43.000 DM karşılığı 40.888,72 TL'nin avans faiziyle birlikte davalılardan tahsilini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini istemiştir.
+Mahkemece, uyulan bozma ilamı ve tüm dosya kapsamına göre; davanın kısmen kabulüne, davacıyla davalı şirket arasında geçerli bir ortaklık ilişkisi bulunmadığının tespitine, bu nedenle 39.694,91 TL'nin dava tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, fazlaya ilişkin istemin reddine dair verilen kararın taraf vekillerince temyizi üzerine karar Dairemizce onanmıştır.
+Davalı Yimpaş Yozgat İht.Mad.Paz. AŞ ve ... vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı Yimpaş Yozgat İht. Mad. Paz. ve Tic. A.Ş ve ... vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı Yimpaş Yozgat İht. Mad. Paz. ve Tic. A.Ş ve ... vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 27,10 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 389,49 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, 13/06/2019 tarihinde oybirliğiyle karar verildi.
