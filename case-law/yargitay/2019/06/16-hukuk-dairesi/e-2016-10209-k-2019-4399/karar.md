@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/10209 E. , 2019/4399 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucunda, ... İlçesi Mekir Köyü çalışma alanında bulunan eski 2235 (yeni 187 ada 49) parsel sayılı 997,69 metrekare yüzölçümündeki taşınmaz, tapu kaydına dayanılarak ... adına tespit ve tescil edilmiş, daha sonra yapılan intikal ve satış işlemleriyle davalılar ... ve ... adına paylı olarak kayden devredilmiş; eski 2193 (yeni 206 ada 21) parsel sayılı 839,80 metrekare yüzölçümündeki taşınmaz ise kazandırıcı zamanaşımı zilyetliği, miras yoluyla gelen hak ve taksime dayanılarak Ahmet Aydın adına tespit ve tescil edilmiş, daha sonra yapılan intikal ve satış işlemleriyle davalı ... adına kayden devredilmiştir. Davacı ..., kazandırıcı zamanaşımı zilyetliği ve miras yoluyla gelen hakka dayanarak çekişmeli taşınmazların 1/2 payı hakkında tapu iptali ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda, eski 2235 (yeni 187 ada 49) parsel sayılı taşınmaz hakkındaki davanın kesin hüküm nedeniyle, eski 2193 (yeni 206 ada 21) parsel sayılı taşınmaz hakkındaki davanın ise hak düşürücü süre nedeniyle reddine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere göre, yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına,yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 14.06.2019 gününde oybirliği ile karar verildi.
