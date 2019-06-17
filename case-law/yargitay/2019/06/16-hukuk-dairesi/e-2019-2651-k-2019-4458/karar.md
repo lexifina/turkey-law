@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2019/2651 E. , 2019/4458 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... İlçesi Güresen Köyü çalışma alanında bulunan 156 ada 17 parsel, 190 ada 43 ve 102 parsel sayılı sırasıyla 3.173.04, 1.754,67 ve 5.249,41 metrekare yüzölçümündeki taşınmazlar, kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit ve tescil edilmiştir. Davacılar, miras yoluyla gelen hakka dayanarak tapu kayıtlarının iptali ile miras hisseleri oranında tescil istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazların her biri 6 hisse kabul edilerek tapu kayıtlarının davacıların payları oranında iptali ile 1’er payın davacılar adına tesciline karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere göre, davalı ...’un sair temyiz itirazları yerinde değildir. Ancak, dava mirasçılar arasında miras payına yönelik görülmekte olup, davacılardan ..., davalı ...’un 28.09.2015 tarihli dilekçesine ekli olarak sunduğu dilekçesinde "babalarına Salih'in baktığını, dava açmakla haksızlık ettiğini, kendisine düşen tüm mallar için abisi ...’a vekaletname verdiğini, davacı olmadığını" belirtmiş; 29.05.2019 tarihli tutanak ile bu beyanın kendisine ait olduğu tasdik edilmiş olduğuna göre; davacı ...'in bu beyanının miras payının davalı ... üzerinde bırakılmasına ilişkin feragat beyanı olarak değerlendirilip değerlendirmeyeceğinin tartışılmasının mahkemece yapılması yönünden hükmün bozulması gerektiğinden davalı ...’un temyiz itirazlarının kabulüyle hükmün açıklanan nedenlerle BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz edene iadesine, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere,
+17.06.2019 gününde oybirliğiyle karar verildi.
