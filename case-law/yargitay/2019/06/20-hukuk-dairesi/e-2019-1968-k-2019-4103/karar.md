@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2019/1968 E. , 2019/4103 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Hakem heyeti kararına itiraza ilişkin olarak açılan davada İstanbul Anadolu 7. Tüketici ve Ankara Batı 1. Tüketici Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile dosyada son karar bölge adliye mahkemelerinin faaliyete geçmesinden sonra verilmiş ise de iki farklı bölge adliye mahkemesinin yargı çevresinde kalan mahkemelerce karşılıklı olarak yetkisizlik kararı verilmiş olması ve 5235 sayılı Kanunun 36/3. maddesi gereğince bölge adliye mahkemeleri hukuk dairelerinin görevinin yargı çevresi içerisinde bulunan adlî yargı ilk derece hukuk mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+
+Dava, ... Kaymakamlığı ilçe Tüketici Hakem Heyetinin kararına itirazına ilişkindir.
+İstanbul Anadolu 7. Tüketici Mahkemesi davacı tarafından Etimesgut Kaymakamlığı Tüketici Sorunları Hakem Heyeti kararının kanuna uygun olmaması sebebiyle itiraz edildiğinden 6502 sayılı Kanunun 70. ve 73. maddesi gereğince itiraz edilen kararı veren hakem heyetinin yargı çevresindeki tüketici mahkemesinin itirazı incelemeye görevli ve yetkili olduğu, Etimesgut Kaymakamlığı Tüketici Hakem Heyetinin verdiği kararlara yapılan itirazlara bakmakla yetkili olmadığından, itirazı incelemeye Ankara Batı Tüketici Mahkemesinin yetkili olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+Ankara Batı 1. Tüketici Mahkemesi ise davacı tarafça açılan davanın ... Kaymakamlığı İlçe Tüketici Hakem Heyetinin 0583200180003913 sayılı ve 26/03/2018 tarihli kararın iptaline ilişkin olduğu, 6502 sayılı Kanunun 70/3 maddesinde; "taraflar tüketici mahkemesinin kararlarına karşı tebliğ tarihinden itibaren 15 gün içinde tüketici hakem heyetinin bulunduğu yerdeki tüketici mahkemesine itiraz edebilir " düzenlemesi dolayısıyla ... Kaymakamlığı THHB'nın kararlarına karşı itiraz merciinin İstanbul Anadolu Tüketici Mahkemeleri olduğu gerekçesiyle karşı yetkisizlik kararı vermiş ve karar kesinleşmiştir.
+6502 sayılı Tüketicinin Korunması Hakkında Kanunun 70. maddesinin üçüncü fıkrasında "Taraflar, tüketici hakem heyeti kararlarına karşı tebliğ tarihinden itibaren on beş gün içinde tüketici hakem heyetinin bulunduğu yerdeki tüketici mahkemesine itiraz edebilir." şeklinde tüketici hakem heyeti kararlarına karşı itiraz yolunda özel bir düzenleme öngörülmüştür.
+Somut olayda, davanın 16/04/2018 tarihinde açıldığı, davacının ... Kaymakamlığı İlçe Tüketici Hakem Heyetinin kararına itiraz ettiği anlaşılmıştır. Bu durumda uyuşmazlığın, İstanbul Anadolu 7. Tüketici Mahkemesince çözümlenmesi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri ve 5235 sayılı Kanunun 36/3. maddesi gereğince İstanbul Anadolu 7. Tüketici Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 17/06/2019 gününde oy birliğiyle karar verildi.
