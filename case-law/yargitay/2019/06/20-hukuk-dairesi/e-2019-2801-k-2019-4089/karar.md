@@ -1,0 +1,17 @@
+20. Hukuk Dairesi 2019/2801 E. , 2019/4089 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki dava hakkında Gaziosmanpaşa 1. Asliye Hukuk ve Gaziosmanpaşa 1. Sulh Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+
+Dava, üzerinde kat irtifakı kurulmuş olan anataşınmazda üçüncü katta bulunan, davacılar ve davalının bağımsız bölümlerinin çatı piyesli daireler olmasına rağmen, davalının piyeslere müdahale ederek tek daire haline getirmesi suretiyle yaptığı projeye aykırılığın giderilmesi istemine ilişkindir.
+Gaziosmanpaşa 1. Asliye Hukuk Mahkemesince, Gaziosmanpaşa 1. Asliye Hukuk Mahkemesinin 2011/506-2013/482 E.K. sayılı 06/12/2013 tarihli kararına karşı Yargıtay 18.Hukuk Dairesi'nin 2014/13594 E. - 2015/1908 K. sayılı 12.02.2015 tarihli bozma ilamına uyulmuş, davacı ile davalının, aynı parsel üzerinde, kat irtifakı kurulmuş olan aynı binada kat maliki oldukları, taraflar arasındaki uyuşmazlığın Kat Mülkiyeti Kanunundan kaynaklandığı, Kat Mülkiyeti Kanununun Ek-1. maddesi hükmüne göre, bu Kanundan doğan her türlü anlaşmazlığın -değerine bakılmaksızın- sulh hukuk mahkemesinde çözümlenmesinin gerektiği gerekçesiyle görevsizlik kararı verilmiş, karar kesinleşmiştir.
+Gaziosmanpaşa 1. Sulh Hukuk Mahkemesi ise, 634 sayılı Kat Mülkiyeti Kanununun 33. ve Ek-1. maddeleri gereğince kat malikleri arasındaki ortak yerlere el atmanın önlenmesi davaları mahkememiz görev alanına girip, bağımsız bölüm ve eklentilerine el atmanın önlenmesi davaları mülkiyet hakkına dayalı olduğu gerekçesiyle görevsizlik kararı verilmiş, karar kesinleşmiştir.
+6100 sayılı HMK'nın 22/2. maddesinde “İki mahkemenin aynı dava hakkında göreve veya yetkiye ilişkin olarak verdikleri kararlar kanun yoluna başvurulmaksızın kesinleştiği takdirde, görevli veya yetkili mahkeme, ilgisine göre bölge adliye mahkemesince veya Yargıtayca belirlenir.”
+6100 sayılı HMK'nın 23/2. maddesinde, “Yargıtayca verilen merci tayini kararları ile temyiz incelemesi sonucu kesinleşen göreve ve yetkiye ilişkin kararlar davaya ondan sonra bakacak mahkemeyi bağlar” hükümlerine yer verilmiştir.
+Somut olayda Gaziosmanpaşa 1. Asliye Hukuk Mahkemesince verilen davanın kabulü kararı Yargıtay 18. Hukuk Dairesince "Dosyada toplanan bilgi ve belgelerden, dava tarihi itibariyle davacı ile davalının, aynı parsel üzerinde, kat irtifakı kurulmuş olan aynı binada kat maliki oldukları, böylece taraflar arasındaki uyuşmazlığın Kat Mülkiyeti Kanunundan kaynaklandığı anlaşılmaktadır.
+Kat Mülkiyeti Kanununun Ek-1. maddesi hükmüne göre bu yasadan doğan her türlü anlaşmazlığın -değerine bakılmaksızın- sulh hukuk mahkemesinde çözümlenmesi gerekir. Kanunun bu buyurucu hükmü gözönünde bulundurularak davaya sulh hukuk mahkemesinde bakılmak üzere görevsizlik kararı verilmesi gerekirken asliye hukuk mahkemesince işin esası hakkında hüküm kurulması doğru görülmemiştir." denilerek bozulmuştur. Bu durumda davaya bakma görevinin Gaziosmanpaşa 1. Sulh Hukuk Mahkemesine ait olduğu özel dairenin kabulündedir. Özel Dairenin bozma kararının mahkemeleri bağlayıcılığı özelliği vardır.
+O halde uyuşmazlığın Gaziosmanpaşa 1. Sulh Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 21 ve 22. maddeleri gereğince Gaziosmanpaşa 1. Sulh Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 17/06/2019 gününde oy birliğiyle karar verildi.
