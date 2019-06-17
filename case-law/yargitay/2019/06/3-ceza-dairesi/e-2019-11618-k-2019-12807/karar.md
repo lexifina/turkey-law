@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2019/11618 E. , 2019/12807 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+HÜKÜM : a) Sanığın basit yaralama suçundan mahkumiyetine dair; Bilecik 2. Asliye Ceza Mahkemesinin 05.11.2018 gün, 2018/314 Esas ve 2018/512 Karar sayılı kararı
+b) İstinaf başvurusunun esastan reddine dair; Bursa Bölge Adliye Mahkemesi 1. Ceza Dairesinin 13/12/2018 gün ve 2018/2972 Esas, 2018/2738 Karar sayılı kararı
+c) Temyiz isteminin reddine dair; Bursa Bölge Adliye Mahkemesi 1. Ceza Dairesinin 05.04.2019 günlü ek kararı
+
+Bursa Bölge Adliye Mahkemesi 1. Ceza Dairesi'nin 05.04.2019 günlü, 2018/2972 Esas ve 2018/2738 Karar sayılı ek kararının sanık müdafii tarafından CMK'nin 296/2. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+“İlk derece mahkemelerinin görevine giren ve kanunda üst sınırı iki yıla kadar (iki yıl dâhil) hapis cezasını gerektiren suçlar ve bunlara bağlı adli para cezalarına ilişkin her türlü bölge adliye mahkemesi kararlarının temyizi mümkün olmadığına” ilişkin 5271 sayılı CMK’nin 286/2-d maddesindeki düzenlenmenin Anayasa Mahkemesinin 27.12.2018 gün ve 2018/71 Esas, 2018/118 Karar sayılı iptal kararı ile iptal edildiği anlaşılmış ise de; iptal kararının mahkemenin asıl karar tarihi olan 13.12.2018 tarihinden sonra, 15.02.2019 tarihinde, yürürlüğe girmiş olması ve Anayasa Mahkemesi iptal kararının geriye yürümesinin mümkün olmadığı belirlenerek yapılan incelemede;
+Sanık hakkında basit yaralama suçundan, verilen kararın türü gözetildiğinde, karar tarihinde yürürlükte bulunan 5271 sayılı CMK'nin 286/2-d maddesi uyarınca, ilk derece mahkemelerinin görevine giren ve kanunda üst sınırı iki yıla kadar (iki yıl dâhil) hapis cezasını gerektiren suçlar ve bunlara bağlı adli para cezalarına ilişkin her türlü bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, Bursa Bölge Adliye Mahkemesi 1. Ceza Dairesi'nin 05.04.2019 tarihli temyiz isteminin reddine dair ek kararının hukuka uygun olduğu anlaşıldığından; sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince, isteme uygun olarak ek karara yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “dosyanın Bilecik 2. Asliye Ceza Mahkemesine, kararın bir örneğinin ise Bursa Bölge Adliye Mahkemesi 1. Ceza Dairesi'ne gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.06.2019 gününde oybirliğiyle karar verildi.
