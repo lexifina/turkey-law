@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2019/1402 E. , 2019/3370 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat... tarafından, davalılar ...Gazetecilik ve Yayıncılık AŞ ve diğerleri aleyhine 18/07/2014 gününde verilen dilekçe ile basın yoluyla kişilik haklarının ihlali nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 26/12/2018 günlü kararın Yargıtayca incelenmesi davalılar vekili ile katılma yoluyla davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 44,40 TL'sinin davacıya, 513,00 TL'sinin de davalılara yükletilmesine, peşin alınan harçların bundan mahsubuna 17/06/2019 gününde oy çokluğuyla karar verildi.
+
+KARŞI OY YAZISI
+
+Belli bir hayran kitlesine sahip davacı ile kız arkadaşı arasında yaşananları muhabirin haber yapmaya değer görmesi anlaşılabilir bir durumdur. Görüntülerin kayıt altına alınması kişilik hakları yönünden hassasiyet taşısa da bunların davacının dışarıya kapalı alanına girmeksizin kamunun kullanımına açık bir alanda ve herkes tarafından görülebilen bir yerden çekilmiş olması ve görüntüsü çekilenlerin sanatçı kişiliği dikkate alındığında basın özgürlüğünün sınırları içinde kaldığı değerlendirilmelidir.
+Mahkemenin kabulüne göre davacının partneri ile yakınlaşmasını kameranın çekim yaptığı noktada bulunan insanlar tarafından özel bir çaba sarf edilmesine ihtiyaç duyulmadan görülebildiği anlaşılmaktadır. Davacının Bodrum'da kiraladığı özel bir yatla kız arkadaşı ile birlikte denize açılarak bulunduğu noktada, partneri ile yakınlaşmayı tercih ettiği gözetildiğinde mahremiyetinin korunması konusunda yeteri kadar hasas davranmadığı ve üzerine düşen sorumluluğu yerine getirmediği anlaşılmaktadır. Bu nedenle davanın reddine karar verilmesi gerekirken kısmen kabulüne karar verilmesi usul ve yasaya aykırı olduğu düşüncesiyle çoğunluk görüşüne katılmıyorum.17/06/2019
