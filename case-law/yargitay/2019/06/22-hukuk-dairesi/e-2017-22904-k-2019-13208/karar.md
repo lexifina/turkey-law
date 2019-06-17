@@ -1,0 +1,24 @@
+22. Hukuk Dairesi 2017/22904 E. , 2019/13208 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalılardan Sağlık Bakanlığı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin temizlik görevlisi olarak hastanede hizmet alımı yapılan şirketler nezdinde çalıştığını, iş sözleşmesinin emekliliğe hak kazanması sebebi ile sona erdiğini ileri sürerek kıdem tazminatının tahsilini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı ... vekili; davacının hizmet alımı yapılan şirketler nezdinde çalıştığını, davanın husumet yönünden reddi gerektiğini savunmuştur
+Davalı Şirket vekili, esas işverenin davalı kurum olduğunu, ilgili kurum ve kuruluşlar tarafından kıdem tazminatının ödenmesi gerektiğini savunarak davanın reddini istemiştir
+Mahkeme Kararının Özeti:
+Mahkemece yapılan yargılama, toplanan deliller ve bilirkişi raporu doğrultusunda davanın kabulüne karar verilmiştir.
+Temyiz:
+Karar, davalı ... vekili tarafından temyiz edilmiştir.
+Gerekçe:
+Taraflar arasında işçilik alacaklarından asıl ve alt işverenin sorumluluğunun tespitine yönelik uyuşmazlık söz konusudur.
+Dosya içeriğine göre; davalılar arasında asıl işveren-alt işveren ilişkisi bulunduğu konusunda ihtilaf yoktur. 10.06.2003 tarihinde yürürlüğe giren 4857 sayılı İş Kanunu'nun 2/6. maddesi göre “Bir işverenden, işyerinde yürüttüğü mal veya hizmet üretimine ilişkin yardımcı işlerinde veya asıl işin bir bölümünde işletmenin ve işin gereği ile teknolojik nedenlerle uzmanlık gerektiren işlerde iş alan ve bu iş için görevlendirdiği işçilerini sadece bu işyerinde aldığı işte çalıştıran diğer işveren ile iş aldığı işveren arasında kurulan ilişkiye asıl işveren-alt işveren ilişkisi denir. Bu ilişkide asıl işveren, alt işverenin işçilerine karşı o işyeri ile ilgili olarak bu Kanundan, iş sözleşmesinden veya alt işverenin taraf olduğu toplu iş sözleşmesinden doğan yükümlülüklerinden alt işveren ile birlikte sorumludur.”
+Alt işveren işçisi, alt işveren tarafından alt işverenin aldığı işten dolayı bu süre zarfında sadece bu işte çalışmış ve alt ve asıl işveren arasındaki ilişki sona erdiğinde veya asıl işveren alt işveren ilişkisi devam ederken iş ilişkisi sonlanmış ise, işçinin feshe bağlı alacakları dahil tüm işçilik alacaklarından asıl işveren, alt işverenle birlikte sorumludur. İşçi asıl işveren ilişkisi başlamadan önce de alt işveren işçisi olarak, alt işverenin kendi işinde veya alt işverenin üstlendiği farklı bir asıl işverende çalışmış ve işçinin iş sözleşmesi sonra kurulan asıl alt işveren ilişkisi sırasında veya bitiminde sonlanmış ise, alt işveren tüm süre üzerinden işçilik alacaklardan sorumlu iken, asıl işveren sadece kendi dönemindeki süre ve ücret üzerinden alt işverenle birlikte sorumludur. Asıl işveren ilişkisi sona ermesine rağmen, işçi alt işverenin kendi veya alt işverenin yeni yüklendiği farklı bir asıl işverene ait işte çalışıyor ise, fesih olgusuna bağlı haklar hariç, asıl işverenin kendi dönemindeki ücret ve süre üzerinden ücret ve diğer işçilik alacaklarından alt işverenle birlikte sorumluluğu devam eder. İşçinin iş sözleşmesinin daha sonra sonlandırılması halinde ise asıl işveren-alt işveren ilişkisinin sona erdiği tarihteki süre ve ücret üzerinden, sadece kıdem tazminatı ve gerçekleşen işçilik alacaklarından alt işverenle birlikte sorumlu olacaktır.
+Somut olayda; davalı Bakanlığa ait hastanede hizmet alımı yapılan davalı şirket nezdinde temizlik görevlisi olarak çalışan davacının emekliliğe hak kazanması sebebi ile iş sözleşmesinin sonlandığı ve kıdem tazminatına hak kazandığı anlaşılmaktadır. Davalı Bakanlık ile davalı alt işveren şirket arasında 4857 sayılı Yasanın 2/6 maddesi gereğince asıl işveren alt işveren ilişkisinin bulunduğu 6552 sayılı yasanın 8. maddesi gereğince kıdem tazminatından asıl işveren sıfatıyla davalı Bakanlığın alt işveren sıfatı ile davalı şirketin birlikte sorumlu olduğu dosya kapsamı ile sabittir. Mahkemece davalı Bakanlığın sorumlu olduğuna ilişkin kabulü isabetli ise de; davalı şirkete karşı açılan davanın reddine ilişkin kararı hatalı olmuştur. Davalı alt işveren şirketin, dava konusu alacaklardan davalı asıl işveren ile birlikte müştereken ve müteselsilen sorumlu olduğu gözetilmeden yazılı şekilde hüküm kurulması hatalı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepden dolayı BOZULMASINA, 17.06.2019 tarihinde oybirliğiyle karar verildi.
