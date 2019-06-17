@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2018/2475 E. , 2019/6736 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : 1-Sanık ... hakkında; TCK'nın 158/1-g,52/2-4,53, 58. maddeleri maddeleri gereğince mahkumiyet
+2-Sanık ... hakkında;TCK'nın 158/1-g, 52/2-4,53, 5271 sayılı CMUK’nın 326/son. maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanıkların mahkumiyetlerine ilişkin hükümler; sanık ... ve sanık ... müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'nün sahibi olduğu gayrimenkul satış işleriyle iştigal eden ... Grup Mühendislik Mimarlık İnşaat Arazi isimli firma adına esasen satışına aracılık yapma yetkisi olmadığı tanık...'e ait arsanın satışını gerçekleştireceğinden bahisle gazeteye satış ilanı verdiği ve firmasında satış elemanı olarak çalışan diğer sanık ... ile fikir ve eylem birliği içerisinde ilana konu arsayı satın almak için işyerine gelen katılanla yüz yüze görüşme yapıp, araziyi yerinde katılana gösterdikleri ve arazinin satışına ilişkin protokol yaparak satış masrafları için 6.500 TL kapora aldıktan sonra sanıkların ortadan kayboldukları bu şekilde nitelikli dolandırıcılık suçunu işledikleri iddia olunan olayda;
+Katılanın gazete ilanında belirtilen numarayı aradıktan sonra sanıklarla yüz yüze görüşüp ve beraberce araziyi görmeye gitmiş olmaları karşısında menfaat temininin bu yüz yüze görüşme ile gerçekleşmesi nedeniyle basın ve yayın araçlarının sağladığı kolaylığın ortadan kalktığı, bu kapsamda eylemin basit dolandırıcılık suçunu oluşturduğu anlaşılmakla, sanıkların 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaştırma kapsamına alınan TCK 157. madde gereği cezalandırılması gerekirken vasıfta hataya düşülmek sureti ile nitelikli dolandırıcılık suçundan hükümler kurulması;
+Kanuna aykırı olup, sanık ... ve sanık ...’nin müdafii temyiz itirazları bu nedenle yerinde görüldüğünden, hükümlerin 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 17/06/2019 tarihinde oybirliğiyle karar verildi.
