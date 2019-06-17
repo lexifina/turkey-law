@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2019/9314 E. , 2019/10772 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma, mala zarar verme
+HÜKÜM : İstinaf istemlerinin düzeltilerek esastan reddine
+
+Dosya incelenerek gereği düşünüldü;
+1- Sanık hakkında konut dokunulmazlığını bozma ve mala zarar verme suçlarından kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde;
+Konut dokunulmazlığını bozma suçundan hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından ve mala zarar verme suçundan kurulan beraat hükmünü de temyiz etmekte hukuki yararı bulunmadığından, sanık müdafiinin temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca istem gibi REDDİNE,
+2- Sanık hakkında hırsızlık suçundan kurulan hükme yönelik temyiz itirazlarına gelince;
+İlk derece mahkemesince sanık hakkında hırsızlık suçundan 7 yıl 6 a hapis cezasına hükmedildiği, sanık müdafiinin istinaf talebi üzerine İzmir Bölge Adliye Mahkemesi 8. Ceza Dairesince davanın yeniden görülmesine karar verilerek, duruşma açılıp ilk derece mahkemesi kararı kaldırılarak sanık hakkında sonuç ceza olarak 5 yıl hapis cezasına hükmedildiği anlaşılmakla, hükmün temyizi kabil olduğu belirlenerek yapılan temyiz incelemesinde;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin, sanık hakkında etkin pişmanlık hükümlerinin uygulanmamasına, alt sınırın üzerinde ceza tayin edilmesine ve uzlaştırma hükümlerinin tartışılmamasına yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Sanık hakkında katılana yönelik eylemi sebebiyle hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla istinaf başvurusunun düzeltilerek esastan reddine dair karar hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan İzmir Bölge Adliye Mahkemesi 8. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, 17.06.2019 gününde oy birliğiyle karar verildi.
