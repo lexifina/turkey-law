@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2016/9642 E. , 2019/4438 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : UYGULAMA KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Uygulama kadastrosu sırasında ... İli ... İlçesi Özbek Köyü çalışma alanında ve tapuda davacı ... adına kayıtlı bulunan eski 1618 parsel sayılı 1.550,10 metrekare yüzölçümündeki taşınmaz, 305 ada 25 parsel sayılı ve 1.526,23 metrekare olarak tespit edilmiştir. Davacı ..., uygulama kadastrosu sırasında kendisine ait taşınmazın yüzölçümünün eksikliğinin taşınmaza komşu eski 1623 parsel sayılı ve 2.466,10 metrekare yüzölçümlü ve yeni 305 ada 24 parsel sayılı 2.458,00 metrekare yüzölçümlü taşınmazdan kaynaklandığı iddiası ile Kadastro Müdürlüğüne husumet yönelterek dava açmış, yargılama sırasında 305 ada 24 parsel sayılı taşınmaz maliki ... davaya dahil edilmiştir. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişmeli 305 ada 25 (eski 1618) parsel sayılı taşınmazın uygulama kadastro tespitinin iptali ile, teknik bilirkişilerin 29.01.2016 tarihli raporları eki krokideki sınırları esas alınmak suretiyle 1.553,71 metrekare yüzölçümlü ev, dam ve bahçesi vasfı ile tapuya kayıt ve tesciline; 305 ada 24 (eski 1623) parsel sayılı taşınmazın uygulama kadastro tespitinin iptali ile teknik bilirkişilerin 29.01.2016 tarihli raporları eki krokideki sınırları esas alınmak suretiyle 2.431,42 metrekare yüzölçümlü ve tarla vasfı ile tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 17.06.2019 gününde oybirliği ile karar verildi.
