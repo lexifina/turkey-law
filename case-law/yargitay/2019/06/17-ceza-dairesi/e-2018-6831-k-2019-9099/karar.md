@@ -1,0 +1,8 @@
+17. Ceza Dairesi 2018/6831 E. , 2019/9099 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık ve mala zarar verme suçlarından verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+UYAP'tan ve fiziki dosyadan yapılan incelemede, şikayetçi ...'ın duruşmaya usulüne uygun olarak davet edilmediği gibi gerekçeli kararın da tebliğ edilmediği ve şikayetçiye davaya katılma olanağı tanınmadığı anlaşılmakla, Yargıtay Ceza Genel Kurulunun 11/03/2008 tarih, 2009/5-81 Esas ve 2009/196 Karar sayılı kararında yer alan "... Yerel mahkeme kararındaki yasa yolu bildiriminde, yasa yolunun türü, süresi ve merciinin yazılmasına karşın başvuru şekli gösterilmemiştir. Anılan hükümler, yerel mahkemenin bu eksikliği gidermek için yasa yoluna başvuru şekline ilişkin eksikliği gidermeye yeterli açıklamalı tebligat ile hükümlüyü bilgilendirmesini zorunlu kılmaktadır. Böyle bir bilgilendirme yapılmadan, yapılan bildirimin ve tebliğin geçerliliğinden ve buna bağlı olarak verilen kararın kesinleştiğinden söz edilemez." şeklinde açıklamaları göz önünde bulundurularak şikayetçinin de davaya katılma talebinde bulunarak kararın tebliğ tarihinden itibaren 7 gün içinde Yargıtay'a temyiz yoluna başvurabileceği hususu tebligat mazbatasına açıklama olarak yazılarak gerekçeli kararın usulüne uygun olarak şikayetçiye tebliği ile şikayetçinin hükümleri temyiz etmesi halinde ek tebliğname düzenlenerek incelenmek üzere Dairemize gönderilmesi için diğer yönleri incelenmeyen dosyanın Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 17/06/2019 tarihinde oy birliğiyle karar verildi.
