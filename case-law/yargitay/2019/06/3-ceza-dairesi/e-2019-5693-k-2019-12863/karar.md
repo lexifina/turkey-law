@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2019/5693 E. , 2019/12863 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1) Sanık hakkında tekerrüre esas alınan İzmir 4. Sulh Ceza Mahkemesinin 25.09.2013 tarih ve 2013/476 Esas, 2013/1102 Karar sayılı ilamı ile TCK'nin 106/1-1. maddesi gereğince verilen 6 ay 7 gün hapis cezasına ilişkin mahkumiyet ilamı hakkında, aynı mahkemece 21/01/2019 tarih ve 2013/476 Esas, 2013/1102 Karar sayılı ek kararı ile uzlaşma nedeniyle kamu davasının düşürülmesine karar verildiği anlaşılmakla bu ilamın tekerrüre esas alınamayacağının; ancak 02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle değişik 5271 sayılı CMK'nin 253. maddesi gereğince uzlaşma hükümleri yeniden düzenlenerek, sanığın sabıka kaydında bulunan ve tekerrüre esas olabilecek TCK'nin 106/1-1. cümle kapsamında düzenlenen tehdit suçunun uzlaşma kapsamına alındığı anlaşılmakla; TCK'nin 2. ve 7. maddeleri de gözetilerek, sanık hakkında tekerrüre esas alınabilecek İzmir 6. Sulh Ceza Mahkemesinin 02.05.2013 tarih ve 2012/1212 Esas, 2013/436 Karar sayılı , İzmir 17.Sulh Ceza Mahkemesinin 26.09.2013 tarih ve 2013/386 Esas, 2013/803 Karar sayılı ve İzmir 20. Asliye Ceza Mahkemesinin 05.03.2013 tarih ve 2012/1530 Esas, 2013/178 Karar sayılı hükümlere ilişkin uzlaştırma işlemi yapılıp yapılmadığı mahkemesinden sorularak, sonucuna göre sanık hakkında TCK'nin 58. maddesinde düzenlenen tekerrür hükümlerinin uygulanıp uygulanmayacağının belirlenmesinde zorunluluk bulunması,
+2)Anayasa Mahkemesinin 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08/10/2015 tarihli ve E.2014/140 - K.2015/85 sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle, hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 17.06.2019 gününde oy birliğiyle karar verildi.
