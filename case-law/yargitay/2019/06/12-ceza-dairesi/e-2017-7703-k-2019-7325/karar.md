@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2017/7703 E. , 2019/7325 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK'nın 89/1, 89/2-b, 62/1, 52/2-4, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin haksız ve hukuka aykırı şekilde karar verildiğine ilişkin temyiz itirazlarının reddine, ancak;
+Sanık hakkında TCK'nın 89/1. maddesi uyarınca belirlenen 150 gün karşılığı adli para cezasında aynı kanunun 89/2-b maddesi uyarınca 1/2 artırım yapıldıktan sonra belirlen 225 gün karşılığı adli para cezasından 1/6 oranında takdiri indirim uygulandıktan sonra sanığın 187 gün karşılığı adli para cezası ile cezalandırılmasına karar verilmesi gerekirken, hesap hatası neticesinde 188 gün karşılığı adli para cezası ile cezalandırılmasına karar verilmesi,
+Hükmün gerekçe kısmında sanığa verilen adli para cezasının günü karşılığı kadar sürücü belgesinin geri alındığı belirtilmesine karşılık sanığın sürücü belgesinin 6 ay 7 gün yerine hesap hatası sonucu 6 ay 8 gün süreyle geri alınmasına karar verilmesi,
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu nedenle yerinde görülerek hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının "üçüncü" paragrafında bulunan “188" ibaresinin hükümden çıkarılarak yerine “187” ibaresinin eklenmesi, "beşinci" paragrafında yer alan "3760 TL" ibaresinin hükümden çıkarılarak yerine "3.740 TL" ibaresinin eklenmesi; hüküm fıkrasının “yedinci” paragrafındaki “6 ay 8 gün”ibaresinin hükümden çıkarılarak yerine “6 ay 7 gün”ibaresinin eklenmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA; 17/06/2019 tarihinde oybirliğiyle karar verildi.
