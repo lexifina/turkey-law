@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2019/2573 E. , 2019/6777 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın katılana ait altın atölyesinde 07/03/2008 tarihinde ustabaşı olarak çalışmaya başladığı ve 10 ay kadar çalıştığı, hurda altın işleme sırasında 800 gr. civarında hurda altını fire olarak gösterip aldığı, sanığın atölyede çalıştığı dönem içerisinde değişik zamanlarda kendisine teslim edilen altınları işlediği, fireyi fazla gösterip aradaki farkı kendisinin aldığı, bu şekilde sanığın hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia edilen olayda, sanığın söz konusu açığın fireden kaynaklandığı ve üzerine atılı suçu işlemediğine dair savunmaları, 24/02/2010 tarihli bilrikişi raporunda oluşan firenin ne miktarda olduğu ve neden kaynaklandığının açıkça belirtilememiş olması, 24/02/2010 tarihli raporu düzenleyen bilirkişi tarafından, raporun herhangi bir yazılı belgeye dayanılarak düzenlenmediğinin beyan edilmesi, 2008 tarihinden önceye ait ticari defter ve kayıtların imha yoluyla yok edildiğini bildidirir 26.06.2018 tarihli emniyet görevlilerince tutılan tutanak, altın işlenmesi ile ilgili belge ve kayıtlara ulaşılamamsı, katılan beyanları, tanıkların anlatımları ve dosya kapsamına göre; yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılama sonunda, yüklenen suçun unsurlarının oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin herhangi bir nedene dayanamayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 17/06/2019 tarihinde oybirliğiyle karar verildi.
