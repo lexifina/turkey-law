@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/5096 E. , 2019/5253 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet (defter ve belgeleri gizlemek)
+HÜKÜM : Beraat
+
+1- Mükellef olan sanık hakkında, 2006 takvim yılına ait defter ve belgeleri yapılan tebligata rağmen süresinde ibraz etmediği iddiasıyla açılan kamu davasında; defter ve belgeleri gizleme suçunun, varlığı noter tasdik kayıtları veya sair suretlerle sabit ve saklama mecburiyeti bulunan defter ve belgelerin vergi incelemesine yetkili kimselere ibraz edilmemesi ile oluştuğu, defter ve belgeleri saklama sorumluluğunun mükellef olan sanığa ait olduğu, 213 sayılı Kanun'un 253. maddesi uyarınca defter ve belgelerin ait olduğu yılı takip eden takvim yılından başlamak üzere beş yıl saklama ve istenildiğinde ibraz etme zorunluluğunun bulunduğu; somut olayda, mükellefiyetin 03.11.2010 tarihinde faaliyetinin durdurulması nedeniyle, 26.07.2011 tarihli VDENY-2011-XI-100/11 sayılı isteme yazısının, 27.07.2011 tarihinde ikametgah adresinde sanığın eşi ...’a tebliğ edilmesine karşın mazeret bildirilmeksizin 15 günlük yasal sürede istenilen defter ve belgelerin ibraz edilmediğinin belirtilmesi karşısında; sanığın unsurları itibarıyla oluşup sübuta eren atılı suçtan mahkûmiyeti yerine, sanığın suç kastının bulunmaması nedeniyle hatalı gerekçe ile beraatine hükmolunması,
+2- Defter ve belgeleri gizleme suçunda, suç tarihinin ibraz için verilen 15 günlük yasal sürenin bitimini izleyen tarih olduğu dikkate alındığında, "11.08.2011" olan suç tarihinin gerekçeli karar başlığına "2011" şeklinde eksik yazılması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 17.06.2019 tarihinde oy birliği ile karar verildi.
