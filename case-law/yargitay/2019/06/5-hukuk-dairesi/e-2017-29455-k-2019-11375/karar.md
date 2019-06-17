@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2017/29455 E. , 2019/11375 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi .... Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun .... maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi ....Hukuk Dairesince istinaf isteminin kabulü ile HMK'nun 353/...-b-... maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun .... maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi .... Hukuk Dairesince kabulü ile HMK'nın 353/...-b-... maddesi uyarınca düzelterek yeniden esas hakkında karar verilmesine ilişkin hüküm, davacı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arazi niteliğindeki ... mahallesi ... parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun .../...-f maddesi uyarınca gelir metodu esas alınarak bilimsel yolla değer biçilmesinde ve ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun kabulü ile 6100 sayılı HMK'nun 353/...-b-... maddesi uyarınca düzelterek yeniden esas hakkında karar verilmesinde yöntem itibariyle bir isabetsizlik görülmemiştir. Ancak;
+Dava konusu taşınmazın bulunduğu yer, konumu ve bilirkişi raporunda belirtilen objektif değer artışına etki eden hususlar dikkate alındığında, %200 oranında objektif değer artışı uygulanması gerekirken, %350 oranında objektif artış olduğunu kabul eden bilirkişi raporu esas alınarak fazla bedele hükmedilmesi,
+Doğru görülmemiştir.
+Davacı idare vekilinin temyiz itirazları yerinde olduğundan ... Bölge Adliye Mahkemesi .... Hukuk Dairesinin hükmünün açıklanan nedenlerle HMK'nın 371. maddesi gereğince BOZULMASINA, .../06/2019 gününde oybirliğiyle karar verildi.
