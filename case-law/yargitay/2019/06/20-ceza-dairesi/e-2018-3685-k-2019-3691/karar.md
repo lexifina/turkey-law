@@ -1,0 +1,17 @@
+20. Ceza Dairesi 2018/3685 E. , 2019/3691 K.
+
+"İçtihat Metni"
+İNCELENEN KARARLA
+İLGİLİ BİLGİLER
+Mahkeme : MANİSA 1. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+... tebliğnamede sanık olarak gösterilmiş ise de bu sanık hakkında kurulan hükme yönelik temyiz talebi bulunmadığından inceleme dışında tutulmuştur.
+05/07/2012 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6352 sayılı Kanun'un 100. maddesiyle CMK'nın 324/4. maddesine eklenen “Devlete ait yargılama giderlerinin 21/7/1953 tarihli ve 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutarlardan az olması halinde, bu giderin Devlet Hazinesine yüklenmesine karar verilir.” şeklindeki cümle ile yargılama giderlerinin tahsili bakımından 6183 sayılı Kanun'un 106. maddesine atıfta bulunulduğu, anılan maddede “Yapılacak takip sonunda tahsili imkansız veya tahsili için yapılacak giderlerin alacaktan fazla bulunduğu anlaşılan ve 213 sayılı Kanun kapsamına giren amme alacaklarında 10 Türk Lirasına (10 Türk Lirası dahil), diğer amme alacaklarında 20 Türk Lirasına (20 Türk Lirası dahil) kadar amme alacakları, amme idarelerinde terkin yetkisini haiz olanlar tarafından tahsil zamanaşımı süresi beklenilmeksizin terkin olunabilir. Bakanlar Kurulu, bu tutarları topluca veya ayrı ayrı on katına kadar artırmaya yetkilidir” düzenlemesine yer verildiği, incelemeye konu dosyada, hüküm tarihi itibariyle yargılama giderleri 19,55 TL olarak hesaplamış ise de, hükmün kesinleşmesine kadar yapılan harcamaların tamamının yargılama giderleri kapsamında olması, dosyanın Yargıtay'a gönderilmesi için yapılan giderin henüz hesaplanmamış olması ve bu giderin hesaplanmasından sonra ortaya çıkan bakiyenin, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutardan az olması halinde hazine üzerinde bırakılabileceği hususunun infaz aşamasında değerlendirilmesinin mümkün olması nedeniyle, tebliğnamede bu yönde bozma isteyen görüşe iştirak edilmemiştir.
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile aşağıda belirtilenler dışında yaptırımların doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Gizli soruşturmacı sivil giyimli kolluk görevlilerinin; sanıktan 31.12.2013 ve 04.01.2014 tarihlerinde uyuşturucu madde satın aldıklarının anlaşılması karşısında;
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu'nun 28.04.2015 tarih, 2014/462 esas, 2015/135 karar ve 2014/848 esas, 2015/136 karar sayılı kararlarında da bahsedildiği üzere; gizli soruşturmacı tarafından sanıktan birden fazla kez uyuşturucu madde satın alınmasının, ayrıca suç oluşturmayacağı ve gerçek anlamda bir "alım -satım" söz konusu olmaması nedeniyle sanık hakkında TCK'nın 43. maddesinde düzenlenen zincirleme suç hükümlerinin uygulanma olanağının bulunmaması karşısında; sanık tarafından atılı suçun zincirleme olarak işlendiği kabul edilerek sanığın cezesının TCK'nın 43. maddesi ile artırılması suretiyle fazla ceza tayin edilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde olduğundan, hükmün BOZULMASINA, 18.06.2019 tarihinde oybirliğiyle karar verildi.
