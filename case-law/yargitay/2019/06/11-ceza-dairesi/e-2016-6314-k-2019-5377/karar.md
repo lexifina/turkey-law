@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2016/6314 E. , 2019/5377 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+1-5271 sayılı CMK'nin 5728 sayılı Kanun’la değişik 231/5. maddesi uyarınca, mahkemece hükmolunan iki yıl veya daha az süreli hapis veya adli para cezasına ilişkin hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için, sanığın daha önce kasıtlı bir suçtan mahkum olmamış bulunması, mahkemece sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak, yeniden suç işlemeyeceği hususunda kanaate varılması ve suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi gerekmektedir. Zarar değil tehlike suçu olması nedeniyle defter ve belgeleri ibraz etmeme suçu neticesinde oluşan herhangi bir somut maddi zarar bulunmadığı gibi sanık hakkında daha önce hükmün açıklanmasının geri bırakılmasına karar verilmiş olmasının, yeniden hükmün açıklanmasının geri bırakılmasına karar verilmesine engel teşkil edeceğine dair hükmün 18.06.2014 tarihinde 6545 sayılı Yasayla yürürlüğe girdiği ve suç tarihinde yürürlükte bulunmadığı gözetilmeden, hakkında erteleme kararı verilen sanık hakkında yasal olmayan gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2-Kabule göre de;
+a)Uzun süreli hapis cezası ertelenen sanık hakkında, 5237 sayılı TCK'nin 53. maddesinin 3. fıkrası uyarınca, aynı maddenin 1. fıkrasının c bendinde yer alan hak yoksunluğunun kendi altsoyu dışında kalan kişiler yönünden hapis cezasının infazı tamamlanıncaya kadar uygulanması gerektiğinin gözetilmemesinin, Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+b)Hükmolunan 15 ay hapis cezası ertelenen sanık hakkında 5237 sayılı TCK'nin 51/7. maddesi uyarınca ihtarat yapılması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanun’un 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 18.06.2019 tarihinde oy birliğiyle karar verildi.
