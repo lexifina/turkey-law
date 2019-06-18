@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/2529 E. , 2019/7368 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : CMK'nın 231/11 maddesi gereği açıklanması ile TCK'nın 179/3-2, 62/1, 50/1-a, 50/3, 52/2-4. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, TCK'nın 179/3-2, 62/1. maddeleri gereğince 25 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tabi tutulmasına dair İzmir 21.Sulh Ceza Mahkemesinin 28.03.2014 tarihli ve 2014/8 esas, 2014/324 karar sayılı kararının 14.04.2014 tarihinde kesinleşmesine müteakip sanığın denetim süresi içinde 12.07.2015 tarihinde TCK'nın 86/2. maddesinde tanımlanan basit yaralama suçunu işlediği ve Menderes 3.Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 05.02.2016 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair İzmir (kapatılan) 42. Asliye Ceza Mahkemesinin 01.06.2016 tarihli ve 2016/204 Esas, 2016/495 Karar sayılı kararını kapsayan dosya incelendi.
+Sanığa gelmediği takdirde hakkındaki hükmün açıklanacağına yönelik davetiye tebliği sağlanmadan veya savunması alınmadan, CMK'nın 195. maddesine göre yapılan tebliğe rağmen gelmeyen sanığın yokluğunda hakkında verilen hükmün açıklanmasına karar verilerek savunma hakkının kısıtlanmak suretiyle CMK'nın 193. maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazı bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5230 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince sair yönler incelemeksizin, isteme uygun olarak BOZULMASINA, 18.06.2019 tarihinde oybirliğiyle karar verildi.
