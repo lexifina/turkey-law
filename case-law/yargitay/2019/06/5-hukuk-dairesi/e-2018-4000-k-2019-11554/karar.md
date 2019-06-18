@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2018/4000 E. , 2019/11554 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi davacı idare ve bir kısım davalılar vekillerince verilen dilekçelerle istenilmiş; bir kısım davalılar vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 18/06/2019 günü temyiz eden davacı idare ve bir kısım davalılar vekillerinin yüzlerine karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden diğer davalının yokluğunda duruşmaya başlanarak sözlü açıklamalar da dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Mahkemece uyulan bozma kararı uyarınca inceleme ve işlem yapılarak hüküm kurulmuş; karar davacı idare ile davalılardan ... vd. vekillerince temyiz edilmiştir.
+Bilirkişi incelemeleri yaptırılmıştır. Arsa niteliğindeki taşınmaza emsal karşılaştırması yapılarak değer biçilmesi yöntem itibariyle doğrudur.
+Bu nedenle davacı idare vekilinin temyiz itirazları yerinde değildir.
+Davalılardan ... vd. vekilinin temyizine gelince,
+1)Dava konusu taşınmaza yakın bölgede bulunan ... Mahallesi, ... ada ... parsel sayılı taşınmaza Mayıs 2012 değerlendirme tarihi itibariyle 76,88 TL/m² değer biçildiği ve bu değerin Dairemizin 2016/21651 - 2017/6885 sayılı kararı ile onanarak kesinleştiği göz önünde bulundurulduğundan dava konusu taşınmaza aynı değerlendirme tarihi itibariyle 77,00-TL/m² değer biçen 28.07.2017 tarihli bilirkişi kurulu ek raporuna göre bedel tespit edilmesi gerektiği gözetilmeden daha düşük değer biçen rapora göre az bedel tespiti doğru olmadığı gibi,
+2)7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince, bozma sonrası bankaya hak sahibi adına yatırılacak bedelde artış olması halinde bu kısım için; 7139 sayılı Kanun ile yapılan değişiklik hükümlerine göre işlem yapılması gerektiğinden,
+Hükmün yukarıda açıklanan gerekçelerle davacı idare ile davalılardan ... vd. vekillerinin temyiz isteminin kabulü ile BOZULMASINA, davalılardan ... vd.den peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, temyiz eden bir kısım davalılar yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 2.037,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 18/06/2019 gününde oybirliğiyle karar verildi.
