@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/8759 E. , 2019/4596 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ..., ... İli Göle İlçesi Çayırbaşı Köyü çalışma alanında bulunan ve kadastro sırasında tespit harici bırakılan taşınmazın bir bölümü hakkında, kendisine ait 112 ada 6 parsel içerisinde olduğu iddiasıyla, Hazine ve Çayırbaşı Köyü Tüzel Kişiliği aleyhine, taşınmazın adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, fen bilirkişisinin 29.05.2015 havale tarihli krokili raporunda (A) harfi ile gösterilen pembe ve (C) harfi ile gösterilen yeşil alanda kalan toplam 274,17 metrekarelik kısmın 112 ada 6 parsel sayılı taşınmaza ilave edilmek suretiyle davacı adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dava, 4721 sayılı TMK'nın 713/1, 3402 sayılı Kadastro Kanunu'nun 14 ve 17. maddelerine dayalı olarak açılan tapusuz taşınmazın tescili isteğine ilişkindir. Kadastroca tescil harici bırakılan yerler için açılan tescil davalarında, TMK’nın 713/4 ve 5. fıkraları gereğince keşif sonucu elde edilen bilirkişinin rapor ve krokisine göre gerekli ilanların yöntemine uygun bir biçimde yapılması, yasal 3 aylık sürenin dolmasının beklenilmesi ve ilanın yapıldığı gazete ile ilan tutanaklarının dosya arasına konulması gerekir. Mahkemece yasal ilanlar yapılmadan yazılı olduğu şekilde davanın esası hakkında karar verilmesi isabetsiz olup, temyiz itirazları açıklanan nedenle yerinde bulunduğundan kabulüyle hükmün BOZULMASINA, bozma nedenine göre sair hususların şimdilik incelenmesine yer olmadığına, 18.06.2019 gününde oybirliğiyle karar verildi.
