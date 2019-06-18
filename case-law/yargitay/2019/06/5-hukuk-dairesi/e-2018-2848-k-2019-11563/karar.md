@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2018/2848 E. , 2019/11563 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 2942 sayılı Kamulaştırma Kanununun 12/6. maddesinden kaynaklanan mücavir alanda kalan taşınmazın bedelinin tahsili ve idare adına tescili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş; davacı vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 18/06/2019 günü temyiz eden davalı idare vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davacı vekilinin yokluğunda duruşmaya başlanarak davalı idare vekilinin sözlü açıklamaları dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 2942 sayılı Kamulaştırma Kanununun 12/6. maddesinden kaynaklanan mücavir alanda kalan taşınmazın bedelinin tahsili ve idare adına tescili istemine ilişkindir.
+Mahkemece uyulan bozma kararı üzerine davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+2942 sayılı Kamulaştırma Kanununun 12. maddesinin 6. fıkrası 27/03/2018 tarih ve 30373/2 mükerrer sayılı Resmi Gazete'de yayımlanan 7103 sayılı Kanun uyarınca değiştirilmiştir.
+7103 sayılı Kanunun 27.maddesinde;
+“Baraj inşası için yapılan kamulaştırmalar sonunda kamulaştırma sahasına mücavir taşınmaz mallar, kamulaştırma işleminin tamamlandığına ilişkin ilanın indirildiği tarihten itibaren bir yıl içinde sahiplerinin yazılı başvurusu üzerine çevrenin sosyal, ekonomik veya yerleşme düzeninin bozulup bozulmadığı, ekonomik veya sosyal yönden yararlanılmasının mümkün olup olmadığı yönlerinden ilgili valilikte kurulan komisyon tarafından incelenir. Komisyonca yapılan inceleme sonucunda çevrenin sosyal, ekonomik veya yerleşme düzeninin bozulduğuna ve taşınmaz maldan yararlanılmasının mümkün olmadığına karar verilmesi halinde taşınmaz mal kamulaştırmaya tabi tutulur. Taşınmaz mal sahibinin bu kapsamda açacağı davalarda ilgili valilik komisyonuna başvurulması dava şartıdır.” hükmü getirilmiş,
+2942 sayılı Kamulaştırma Kanununa geçici 13.madde olarak aşağıdaki hüküm eklenmiştir.
+“Bu Kanunun 12. maddesinin altıncı fıkrası hükümleri, görülmekte olan davalarda da uygulanır ve dava, dava şartı yokluğu nedeniyle usulden reddedilerek, dava açanların dosyalarının mahkeme tarafından ilgili valilik komisyonuna gönderilmesine karar verilir. Reddedilen davalarda yargılama gideri kamu üzerine bırakılır ve davalı idare lehine vekâlet ücretine hükmedilmez.”
+Bu durumda davanın dava şartı yokluğu nedeniyle usulden reddedilmesi, yargılama giderinin davalı idare üzerinde bırakılması ve davalı idare lehine vekalet ücretine hükmedilmemesi,
+Gerektiğinden;
+Hükmün taraf vekillerinin temyiz itirazlarının kabulü ile bozmanın niteliğe göre sair yönler incelenmeksizin yukarıda açıklanan nedenle BOZULMASINA, davacıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, temyiz eden davalı idare yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 2.037,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 18/06/2019 gününde oybirliğiyle karar verildi.
