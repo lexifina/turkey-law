@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2019/2797 E. , 2019/5090 K.
+
+"İçtihat Metni"KARAR
+
+... adına Av. ... ile 1-TEDAŞ Gediz Elektrik Dağıtım A.Ş. adına Av. ... 2-... adına Av. ... 3-Erşa Elektrik İnşaat Taahhüt ve Tic. Ltd. Şti. adına Av. ... 4-KM Elektrik Müşavirlik Muh. Taah. Tic. ve San. Ltd. Şti. Av. ... 5-... adına Av. ... 6-... aralarındaki dava hakkında Aliağa İş Mahkemesince verilen 24.02.2016 günlü ve 2013/40 E. - 2016/28 K. sayılı hükmün, temyizen incelenmesi davacı ve ... haricindeki davalılar vekilleri tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü:
+"Davacı tarafından davalılar aleyhine karşı açılan davada dava dışı Doğal Enerji ile davalı ... Muh. Taah. Tic. ve San. Ltd. Şti. arasında imzalanan 23.09.2011 tarihli Taşeronluk sözleşmesinin bulunmadığı, hak sahipleri tarafından işverenlere ... İş mahkemesinde açmış oldukları ... Esas ve iş kazasına ilişkin ... Asliye Ceza Mahkemesinin 2013/739 Esas sayılı kamu davasının dosya arasında bulunmadığı anlaşıldığı, hak sahiplerine ve kamu dava dosyasının aslı ya da onaylı örneğinin mahkemelerinden celbi ile dosya arasına eklenmesine, mevcut eksikliklerin ikmali ile eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 18/06/2019 gününde oybirliğiyle karar verildi."
