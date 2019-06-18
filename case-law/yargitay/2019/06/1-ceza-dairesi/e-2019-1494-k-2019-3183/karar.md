@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2019/1494 E. , 2019/3183 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+KATILANLAR : ..., ...
+SUÇ : Kasten öldürme
+HÜKÜM :Mahkumiyet hükmüne yönelik istinaf isteminin reddi
+
+TÜRK MİLLETİ ADINA
+
+Oluşa ve dosya kapsamına göre; temyiz dışı sanık...'in yeğeni sanık ...'ın olaydan önce mağdur ... ve kardeşi ... ile tartıştıkları, kavga ettikleri ve ...'ın aracına zarar verildiği, bu durumu öğrenen ... n mağdur ...'ın evinin önüne gelip bağırması, dışarıya çıkan mağdurlar ... ve .... e küfür etmesi üzerine çıkan kavga sırasında mağdur ...'in bıçak ile...'i basit nitelikte yaraladığı,...'in tabanca ile ateş ederek mağdurlar ... ve ... l'ı yaralayıp öldürmeye teşebbüs ettiği olayda; etki ve tepki dengesi ile daha vahim olaylar dikkate alındığında; 1/4 ile 3/4 oranları arasında cezadan indirim öngören TCK'nin 29. maddesinin uygulanması sırasında, sanık ... hakkında cezadan asgari orana yakın bir indirim yapılması yerine, yazılı biçimde 3/4 oranında indirim yapılarak sanık hakkında eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanık ...’ın temyiz dışı sanık...’in mağdurlar ... ve ... ’ı kasten öldürmeye teşebbüs suçlarına yardım etme suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç nitelikleri tayin, takdiri indirim sebeplerine ilişkin cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme ve eleştiri nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin; vasfa, sanığın olayda bir yardımının olmadığına vesaireye yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile TCK'nin 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu
+madde ile yaptığı uygulamalar kanuna aykırı ise de; bu husus yeniden yargılama yapılmasını gerektirmediğinden, 1412 sayılı CMUK'un 322. maddesinin tanıdığı yetkiye dayanılarak hüküm fıkralarının mahsus bölümlerinde yer alan TCK'nin 53. maddesinin uygulanmasına ilişkin bölümlerin "Anayasa Mahkemesinin iptal kararındaki hususlan gözetilerek TCK'nin 53/1-2-3. maddesinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle düzeltilen hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 18.06.2019 gününde oy birliğiyle karar verildi.
