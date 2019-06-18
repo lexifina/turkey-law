@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2019/1276 E. , 2019/5144 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Prim teşvikinden yararlanma davasının yapılan yargılaması sonunda; ilâmda yazılı nedenlerle gerçekleşen bozmaya uyularak konusuz kalan dava hakkında karar verilmesine yer olmadığına ilişkin hükmün süresi içinde duruşmalı olarak temyizen incelenmesi davacılar avukatınca istenilmesi üzerine, dosya incelenerek, işin duruşmaya tâbi olduğu anlaşılmış ve duruşma için 18.06.2019 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü duruşmalı temyiz eden davacılar adına Av. ... ile karşı taraf adına Av. ... geldiler. Duruşmaya başlanarak, hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı günde Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, davalı avukatı yararına takdir edilen 2.037,00 TL duruşma avukatlık parasının davacılara yükletilmesine, aşağıda yazılı temyiz harcının davacılardan alınmasına, 18.06.2019 gününde oybirliğiyle karar verildi.
