@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2019/1164 E. , 2019/3605 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun düzeltilmek suretiyle esastan reddine
+
+Mersin 1. Ağır Ceza Mahkemesinin 06/12/2018 gün, 2018/531 Esas, 2018/636 Karar sayılı ilamı ile nitelikli yağma suçundan verilen mahkumiyet hükmüne karşı, sanık ... savunmanının, CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Adana Bölge Adliye Mahkemesi 6. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 22.02.2109 gün, 2019/492 Esas, 2019/420 Karar sayılı "İstinaf talebinin düzeltilmek suretiyle esastan reddi'' kararına karşı, sanık ... savunmanı tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde ileri sürülen hukuka aykırılıklar CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin düzeltilmek suretiyle esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... savunmanının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, Adana Bölge Adliye Mahkemesi 6. Ceza Dairesinin 22.02.2019 gün, 2019/492 Esas, 2019/420 Karar sayılı düzeltilerek esastan red hükmünün tebliğnameye uygun olarak ONANMASINA, CMK'nin 7165 sayılı Kanun ile değişik 304.maddesi gereğince, dosyanın Mersin 1. Ağır Ceza Mahkemesine; kararın bir örneğinin Adana Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmesine, 18/06/2019 tarihinde oy birliğiyle karar verildi.
