@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2019/583 E. , 2019/7421 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 4.007,30 TL maddi ve 10.300 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan yargılamaya, incelenen dosya kapsamına göre davalı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-Tazminat talebinin dayanağı olan ceza dava dosyasında davacı hakkında düzenlenen gözaltı, tutuklama ve tahliyeye ilişkin tüm müzekkere ve belgelerin Yargıtay denetimine olanak verecek şekilde onaylı birer sureti temin edilip dosya içine alınarak, tutuklama müzekkeresinin infaz edilip edilmediği, infaz edilmiş olması halinde, infaz tarihlerinin ceza infaz kurumundan sorulması suretiyle infaz edilen tutukluluk süresinin tereddüde mahal vermeyecek şekilde tespit edilmesi gerektiğinin gözetilmemesi,
+2- CMK'nın 144/1-a maddesinin yürürlükten kaldırılması nedeniyle mahsup tazminata engel oluşturmayacak ise de, haklarında mahsup işlemi yapılmayan kişilerle tutukluluğu başka mahkumiyetinden mahsup edilenler arasındaki dengenin, hak ve nesafetin sağlanması gerektiği göz önünde bulundurularak, mahsup edilen sürenin hükmolunacak tazminat miktarının tayininde dikkate alınması gerektiği nazara alındığında, davacının gözaltında ve tutuklu kaldığı sürelerin diğer bir hükümlülüğünden mahsup edilip edilmediğinin araştırılması gerektiği gözetilmeden, yazılı şekilde karar verilmesi,
+3- Dairemizce yapılan temyiz incelemeleri sırasında aynı konu ve nedene dayalı olarak birden fazla davanın açıldığının tespit edildiğinin anlaşılması karşısında; hazine zararına yol açan mükerrer davalara ilişkin ödemelerin önlenmesinin temini ve kamu kaynaklarının etkili, verimli ve hukuka uygun kullanılması bakımından, aynı konu ve nedene dayalı olarak açılmış başka bir dava olup olmadığının ilgili birimlerden sorulup, Ulusal Yargı Ağı Bilişim Sistemi (UYAP) üzerinden de araştırılarak tespit edilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu nedenlerle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca, hükmün isteme uygun olarak BOZULMASINA; 18/06/2019 tarihinde oybirliğiyle karar verildi.
