@@ -1,0 +1,16 @@
+12. Ceza Dairesi 2018/7886 E. , 2019/7378 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : 1. Sanık ... hakkında TCK'nın 179/3-2, 53/1, 2, 3, 58/6. maddeleri uyarınca mahkumiyet
+2. Sanık ... hakkında TCK'nın 179/3-2, 62/1, 53/1, 2, 3. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanıkların mahkumiyetlerine ilişkin hükümler, sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre; sanığın sair temyiz itirazlarının reddine, ancak;
+1.Sanık ... hakkında verilen mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde:
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın verilen kararın kanun ve hukuka aykırı olduğuna, kendisinin mağdur olduğu halde ceza aldığına ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA,
+2.Sanık ... hakkında verilen mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde:
+Sanık hakkında tekerrüre esas alınan Antalya 11. Sulh Ceza Mahkemesinin 2012/607 Esas, 2014/163 Karar sayılı ilamındaki mahkumiyetin, 5237 sayılı TCK'nın 106/1. maddesinde düzenlenen tehdit suçuna ilişkin olması ve hükümden sonra, 02/12/2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair 6763 sayılı Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bentler arasında yer alan ve 5237 sayılı TCK'nın 106/1.maddesinde tanımı yapılan tehdit suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca, "Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur" hükmü de gözetilerek 6763 sayılı Kanunun 35. maddesi ile değişik 5271 sayılı CMK'nın 254. maddesi uyarınca, aynı Kanunun 253. maddesinde belirtilen esas ve usule göre uzlaştırma işlemleri ilgili mahkemece yerine getirildikten sonra sonucuna göre sanık hakkında bahsedilen ilam esas alınarak TCK'nın 58. maddesinin uygulanıp uygulanmayacağı hususunun değerlendirilmesinde zorunluluk bulunması,
+T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK.nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Kanuna aykırı olup, sanık ...'in temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA; 18.06.2019 tarihinde oybirliğiyle karar verildi.
