@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2019/5475 E. , 2019/10557 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının temyizine ilişkin dilekçenin reddine mutazammın 11/12/2018 tarihli ve 2018/12898 Esas-2018/13178 Karar sayılı Daire ilamının müddeti içinde tashihen tetkikinin davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklının, vekalet ücreti ve yargılama giderine yönelik temyiz istemi, Dairemizce tefhim tarihi nazara alınarak süresinde olmadığı gerekçesiyle reddedilmiştir.
+HGK'nun 24.06.2006 tarih ve 2006/21-198 E.-2006/249 K. sayılı ilamında; "Mahkeme kararına karşı yapılan davacı temyizi, kısa kararın tefhiminden itibaren süresi içinde yapılmamış ise de, kısa kararın, HUMK'nun 388. maddesinde belirtilen hususların hepsini kapsamadığı görülmektedir. Bu nedenle mahkemece tesis edilen temyiz dilekçesinin reddine dair kararın kaldırılması gerekmiştir" şeklinde karar verildiği görülmektedir.
+Somut olayda, alacaklı vekili, aleyhine yargılama gideri ve vekalet ücretine hükmedildiğini gerekçeli kararın tebliği ile öğrendiğinden, 18.04.2018 tarihinde tebliğ edilen gerekçeli karar tebliğine göre 26.04.2018 tarihinde vekalet ücreti ve yargılama gideri ile sınırlı olarak yapılan temyiz talebinin süresinde olduğu anlaşılmakla, alacaklının karar düzeltme isteminin kabulü ile Dairemizin 11/12/2018 tarihli ve 2018/12898 Esas-2018/13178 Karar sayılı temyiz dilekçesinin süre aşımı bakımından reddine ilişkin kararının oybirliği ile kaldırılmasına karar verildikten sonra, alacaklının temyiz isteminin incelemesine geçildi:
+Temyiz, yargılama gideri ve maktu vekalet ücretine ilişkindir.
+İİK.nin 4949 Sayılı Kanunla değiştirilen 363/1. maddesinin son cümlesindeki kesinlik sınırının aynı Kanunun ek 1. maddesinin 1. fıkrası uyarınca 01.01.2018 tarihinden itibaren artırılan miktarı dikkate alındığında uyuşmazlık konusu değerin 7.490,00 TL'yi geçmediği anlaşıldığından mahkeme kararının temyiz kabiliyeti yoktur.
+Temyiz isteminin REDDİNE, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 18/06/2019 gününde oy birliğiyle karar verildi.
