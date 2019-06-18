@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2019/1731 E. , 2019/5150 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+
+Davacı- birleştirilen davada davalı vekili tarafından, davalılar- birleştirilen davada davacılar aleyhine 19.03.2015 ve 13.12.2017 tarihlerinde verilen dilekçelerle asıl davada müdahalenin men'i, kal ve ecrimisil, birleştirilen davada taşkın bina yapımı nedeniyle temliken tescil talep edilmesi üzerine yapılan duruşma sonunda asıl davada müdahalenin men'i ve kal isteminin kabulüne, ecrimisil talebinin kısmen kabulüne, birleştirilen davanın reddine dair verilen 08.01.2019 tarihli hükmün İstanbul Bölge Adliye Mahkemesi 1. Hukuk Dairesi'nce istinaf yoluyla incelenmesi bir kısım davalı- birleştirilen davada davacılar ... vd. vekili tarafından talep edilmiştir. Bölge adliye mahkemesince istinaf talebinin esastan reddine dair verilen kararın Yargıtayca, duruşmalı olarak incelenmesi bir kısım davalı- birleştirilen davada davacılar ... vd. vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içeriğindeki tüm kağıtlar incelenerek gereği düşünüldü.
+KARAR
+Dosyanın incelenmesinde, davalı- birleştirilen davada davacı ...'e ait gerekçeli karar tebligatına dosya içerisinde rastlanılmadığından adı geçene tebliğ yapılmış ise tebliğ evrakının,tebliğ edilmemiş ise gerekçeli kararın tebliği ile temyiz süresi beklenildikten sonra Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE, 18.06.2019 tarihinde oy birliğiyle karar verildi.
