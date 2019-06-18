@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2015/19319 E. , 2019/33023 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Beraat, tasfiye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5271 sayılı CMK’nun 116. ve 119. maddelerinde arama kararının hangi hallerde ve ne şekilde alınacağı kanun koyucu tarafından açıkça düzenlenmiş olup, sanığa ait işyerinde sigara satışı yapıldığı bilgileri üzerine, gecikmesinde sakınca olduğu gerekçesiyle Cumhuriyet Savcısı tarafından verilen arama kararı neticesinde suça konu kaçak sigaralar ele geçirilmiştir. Mesai saatleri içerisinde gecikmesinde sakınca bulunan halin nedeni belirtilmeksizin Cumhuriyet Savcısı tarafından verilmiş arama kararının usulüne uygun olmaması karşısında, hukuka aykırı arama sonucu ele geçen eşyanın yasak delil niteliğinde olduğu, eşyanın kaçak olmasının durumu değiştirmeyeceği, Anayasa’nın 38/2, 5271 sayılı CMK’nun 206/2-a, 217/2, 230/1. madde ve fıkralarına göre, hukuka aykırı surette elde edilen delillere dayanılarak sanığın beraatine karar verilmesi gerekirken, dosya kapsamına uygun olmayan gerekçeyle verilen beraat kararı, sonucu itibariyle doğru kabul edilerek;
+Dava konusu kaçak eşyanın 5607 sayılı Yasanın 13/1. maddesi yollamasıyla 5237 sayılı TCK'nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerekirken yazılı şekilde hüküm tesisi ve kaçak eşyanın müsaderesi ile yetinilmesi gerekirken uygulama yeri olmayan 4733 sayılı Yasaya atıfta bulunularak imha suretiyle tasfiyesine karar verilmesi,
+Yasaya aykırı, o yer Cumhuriyet Savcısının temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi uyarınca;
+Hükümden müsadereye ilişkin bendin çıkartılarak yerine, "Dava konusu kaçak sigaraların 5607 sayılı Yasanın 13/1. maddesi yollamasıyla 5237 sayılı TCK'nun 54/4. maddesi uyarınca müsaderesine," ibaresinin eklenmesi ve sair kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 18.06.2019 tarihinde oy birliğiyle karar verildi.
