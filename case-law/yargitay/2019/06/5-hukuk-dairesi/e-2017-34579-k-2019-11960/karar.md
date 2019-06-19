@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2017/34579 E. , 2019/11960 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davalı vekilinin istinaf başvurusu üzerine .... Bölge Adliye Mahkemesinin 4. Hukuk Dairesinin istinaf isteminin esastan reddine dair karar ile birlikte ... Asliye Hukuk Mahkemesinin 2015/12 E.- 2017/1 K. sayılı kararının Yargıtay'ca incelenmesi, davalı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 4. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, davalı tarafından temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle ... Bölge Adliye Mahkemesi 4.Hukuk Dairesinin istinaf başvurusunun esastan ret kararı kaldırıldıktan sonra ... Asliye Hukuk Mahkemesinin kararının incelenmesinde,
+Bilirkişi incelemeleri yaptırılmıştır. Alınan raporlar ve yapılan inceleme hüküm kurmaya yeterli değildir. Şöyle ki;
+1)Yargılama aşamasında alınan bilirkişi raporlarından, dava konusu taşınmazın üzerinde verim çağına gelmiş değişik cins ve yaşta ağaç bulunduğu, taşınmazın yüzölçümü ile verim çağına gelmiş bulunan ağaçların sayısı dikkate alındığında taşınmazın kapama karışık meyve bahçesi niteliğinde olduğu dikkate alınarak değerlendirme yapılması gerekirken yazılı şekilde hüküm kurulması doğru olmadığı gibi;
+2)7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince, bozma sonrası bankaya hak sahibi adına yatırılacak bedelde artış olması halinde bu kısım için; 7139 sayılı Kanun ile yapılan değişiklik hükümlerine göre işlem yapılması gerektiğinden,
+Davalının temyiz itirazları yerinde olduğundan ... Asliye Hukuk Mahkemesinin 2015/12 E. -2017/1 K. sayılı hükmünün HMK’nın 371. maddesi uyarınca BOZULMASINA, HMK’nın 373/1. maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 4. Hukuk Dairesine GÖNDERİLMESİNE, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 19/06/2019 gününde oybirliğiyle karar verildi.
