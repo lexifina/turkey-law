@@ -1,0 +1,8 @@
+19. Hukuk Dairesi 2019/1823 E. , 2019/3918 K.
+
+"İçtihat Metni"Davacı Turkuvaz Ev Dışı Tük. Gıda Paz. Dağ. İth. İhr. San. Ltd. Şti. vek. Av. ... ile davalı İstanbul Müzayede Org. Sos. Hizm. Gıda Ltd. Şti. vek. Av. ... aralarındaki itirazın iptali davası hakkında ... Asliye Hukuk Mahkemesi (Ticaret Mahkemesi Sıfatıyla)’nden davanın kabulüne yönelik verilen 06/03/2018 gün ve ... E.- 2018/78 K. sayılı hükmün davalı vekilince istinaf edilmesi üzerine ... Adliye Mahkemesi 14. Hukuk Dairesince verilen 07.02.2019 gün ve ... E.- 2019/183 K. sayılı hükmün davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği görüşülüp düşünüldü.
+
+- KARAR -
+
+İstanbul Bölge Adliye Mahkemesi 14. Hukuk Dairesince verilen 07.02.2019 gün ve 2018/699 E.- 2019/183 K. sayılı hükmün davalı vekili tarafından temyiz edilmesi üzerine İstanbul Bölge Adliye Mahkemesi 14. Hukuk Dairesi’nce temyiz harçlarının yatırılmamış olması nedeniyle 15/05/2019 tarihli ek karar ile davalı vekilinin temyiz isteminin yapılmamış sayılmasına karar verilmiştir. Davalı vekilinin muhabere yoluyla gelen temyiz dilekçesi altına Mahkeme Yazı İşleri Müdürü tarafından “Süresi içinde yatmış, muhabere ile geç gelmiş olup dosyasına, dosyanın temyiz incelemesi için Yargıtay’a gönderilmesine” şeklinde şerh düşülerek dosyanın gönderildiği görülmüş, ek kararın tebliğe çıkarılmadığı anlaşılmıştır.
+15/05/2019 tarihli ek kararın tebliğe çıkarılarak temyiz edildiği takdirde temyiz incelemesi için Dairemize gönderilmek üzere dosyanın İstanbul Bölge Adliye Mahkemesi 14. Hukuk Dairesi’ne GERİ ÇEVRİLMESİNE, 19/06/2019 gününde oybirliğiyle karar verildi.
