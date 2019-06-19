@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2017/11925 E. , 2019/7505 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 50/4, 52/2-4, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1) Yakalama emri üzerine çıkarıldığı Bakırköy 11. Asliye Ceza Mahkemesince sorgusu tespit edildiği sırada, duruşmadan bağışık tutulmaya yönelik bir talebi de bulunmayan sanığa, ifadesini esas mahkemesi huzurunda vermek isteyip istemediği sorulmadan, sanığın, 5271 sayılı CMK'nın 196/2. maddesine aykırı şekilde yapılan sorgusuna dayalı olarak yokluğunda mahkumiyet kararı verilmek suretiyle savunma hakkının kısıtlanması,
+Kabul ve uygulamaya göre;
+Sanık hakkında TCK 53/6. maddesi uyarıca 3 yıl süre ile sürücü belgesinin geri alınmasına karar verilmiş ise de, dosya içeriğinde ve UYAP üzerinden yapılan araştırmada suç tarihi itibariyle sanığın sürücü belgesinin olup olmadığına ilişkin bilgiye ulaşılamadığı, sanığın sürücü belgesi varsa aslı ya da onaylı sureti dosya içerisine alınıp buna göre karar verilmesi gerektiği, sanığın suç tarihi itibariyle sürücü belgesi olması halinde ise, 5237 sayılı TCK'nın 53/6. maddesinde, belli bir meslek veya sanatın ya da trafik düzeninin gerektirdiği dikkat ve özen yükümlülüğüne aykırılık dolayısıyla işlenen taksirli suçtan mahkûmiyet hâlinde, üç aydan az ve üç yıldan fazla olmamak üzere, bu meslek veya sanatın icrasının yasaklanmasına ya da sürücü belgesinin geri alınmasına karar verilebileceği düzenlenmiş olup, aynı Kanunun 3/1. maddesi uyarınca tayin olunacak güvenlik tedbirinin süresinin, fiilin ağırlığı ile orantılı, adalet ve hakkaniyet kurallarına uygun olacak şekilde belirlenmesi gerektiği gözetilmeden, sürücü belgesinin asgari hadden çok fazla uzaklaşmak suretiyle 3 yıl süre ile geri alınmasına karar verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 19.06.2019 tarihinde oybirliğiyle karar verildi.
