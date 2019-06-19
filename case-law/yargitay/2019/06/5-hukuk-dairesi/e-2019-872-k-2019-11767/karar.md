@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2019/872 E. , 2019/11767 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davacı idare vekilince temyiz edilmiştir.
+Arazi niteliğindeki ... İlçesi ... Mahallesi ...parsel sayılı taşınmaza net geliri esas alınarak değer biçilmesinde, taşınmazın niteliği, tamamının yüzölçümü, geometrik durumu ve enerji nakil hattı güzergahı dikkate alınarak değer düşüklüğü oranı belirtilmek suretiyle irtifak hakkı karşılığının tespit edilmesinde yöntem itibariyle bir isabetsizlik görülmemiştir. Ancak
+1-Dava konusu taşınmazın bulunduğu bölgede 3402 sayılı Kadastro Kanununun 22/a maddesi uyarınca yapılan yenileme çalışmalarının sonuçlanıp sonuçlanmadığı araştırılıp; sonuçlanmış ise, yenileme çalışmaları sonucu oluşan yeni tapu kaydı ile kadastro krokisi ilgili Tapu Müdürlüğü ve Kadastro Müdürlüklerinden getirtilip, yeni duruma göre kamulaştırma konusu irtifak alanının ölçekli kroki üzerinde ayrı ayrı gösterilmesi için fen bilirkişisinden ek rapor alınarak sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+2-Dava konusu taşınmazların tapu kaydındaki TEK lehine 2136 m2'lik eski irtifak hakkları nedeniyle meydana gelecek değer düşüklüğü oranına göre belirlenecek miktarın, kamulaştırma bedelinden indirilmesi gerektiğinin düşünülmemesi,
+Doğru görülmemiştir.
+Davacı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 19/06/2019 gününde oybirliğiyle karar verildi.
