@@ -1,0 +1,15 @@
+9. Hukuk Dairesi 2019/4926 E. , 2019/13692 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :İŞ MAHKEMESİ
+
+Davacı, kıdem tazminatı, yıllık izin ücreti, fazla çalışma ücreti, genel tatil ücreti ve ödenmeyen ücret alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Yerel mahkeme kararı davalılar vekilinin temyizi üzerine, Dairemizin 13.12.2018 gün, 2015/22673 Esas ve 2018/23192 Karar sayılı kararı ile hükmün bozulmasına karar verilmiştir.
+Mahkemece, bozma ilamının ikinci ve üçüncü bendlerindeki bozma nedeni yönünden bozmaya uyulmuş, ancak dört numaralı bentte hükmedilen alacakların miktarlarının net mi yoksa brüt mü olduğunun kararda gösterilememesinin infazda tereddüte yol açacağı yönündeki bozma nedeni yönünden mahkemece 16 seneden beri işçi alacakları ile ilgili davaların tümünde hükmedilen alacakların net mi yoksa brüt mü olduğu belirtilmeden binlerce karar verildiği, şimdiye kadar hiçbir kararla ilgili ne taraflardan ne avukatlardan ne de verilen kararın infazı için icraya konulmasından sonra icra müdürlüklerinden bu kararınızdaki alacaklar net mi yoksa brüt mü tereddüde düştük kararınızı açıklar mısınız talebinin gelmediğini, hükme dayanak yapılan bilirkişi raporunda alacakların net olarak hesaplandığının ortada olduğu, iş mahkemelerinden verilen kararlarda hükmedilen alacağın diğer hukuk mahkemelerinde olduğu gibi net mi yoksa brüt mü olduğunun belirtilmesine gerek olmadığı alacağın net olduğunun anlaşılması gerektiği, brüt miktarlar üzerinden hüküm kurulmasının aynı zamanda işçi ve işveren aleyhine sonuçlar doğuracağı, fazladan vekâlet ücreti ve harç ödenmesine neden olacağı gibi ilamın icrasını güçleştireceği, işveren yönünden mükerrer ödemelere neden olacağından bozmanın buna dair kısmına uyulmayıp önceki kararda ısrar edildiği gerekçesi ile bozmaya karşı kısmi direnme kararı verilmiştir.
+Direnme kararı davalılar vekilince temyiz edilmiş olup, Dairemizin 6763 sayılı Kanunun 45. maddesi ile eklenen 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici dördüncü maddesi uyarınca öncelikle inceleme yetkisi olduğu anlaşılmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+YARGITAY KARARI
+
+Dairemizin “Hüküm altına alınan alacakların net mi yoksa brüt mü olduğunun hükümde belirtilmemesinin HMK’nun 297/2.maddesine aykırı olduğunun ve infazda tereddüte yol açacağının düşünülmemesi de hatalıdır.” gerekçesi ile verilen bozma kararının yasal dayanağının 6100 sayılı HMK.nun ''… taraflara yüklenen borç ve tanınan haklar açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmelidir.” şeklindeki emredici 297/2. maddesi olup, kısmî direnme gerekçesinin hukukî olmadığı, Dairemizin HMK. nun 297/2. maddesine dayanan bozma kararının yerinde olduğu anlaşıldığından, temyiz incelemesinin yapılmak üzere dosyanın 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 4. maddesinin birinci ve dördüncü fıkraları uyarınca yetkili ve görevli Yargıtay Hukuk Genel Kurulu’na GÖNDERİLMESİNE, 19.06.2019 tarihinde oy birliği ile karar verildi.
