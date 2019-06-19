@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2017/265 E. , 2019/3438 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ...Emlak Tarım Tekstil Sanayi ve Tic. Ltd. Şti. vekili Avukat ... tarafından, davalı ... Vergi Dairesi Müdürlüğü aleyhine 07/04/2014 gününde verilen dilekçe ile menfi tespit istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 14/01/2016 günlü kararın Yargıtayca incelenmesi davalı temsilcisi tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazına gelince;
+Dava, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun’un 79. maddesi uyarınca açılan menfi tespit istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+492 sayılı Harçlar Kanunu’nun 13/j maddesi uyarınca; Genel Bütçeye dâhil idarelerin bu Kanun'un 1 ve 3 sayılı tarifelerine giren bütün işlemleri harçtan müstesnadır. Açıklanan nedenle davalı ... Vergi Dairesi Müdürlüğünün davada harçtan sorumlu tutulması doğru değildir. Ne var ki; bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden mahkeme kararının HUMK'un 438/7 maddesi uyarınca düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz edilen kararın yukarıda (2) numaralı bentte gösterilen nedenle, hüküm fıkrasının yargılama giderlerine ilişkin 3. bendinin silinerek yerine "Davalı harçtan muaf olduğundan harç alınmasına yer olmadığına, davacı tarafından yatırılan 394,25 TL harcın karar kesinleştiğinde ve istek halinde davacıya iadesine" ifadelerinin yazılmasına, davalı ... Vergi Dairesi Müdürlüğünün diğer temyiz itirazlarının (1) sayılı bentte gösterilen nedenlerle reddi ile kararın düzeltilmiş bu biçimi ile ONANMASINA 19/06/2019 gününde oy birliğiyle karar verildi.
