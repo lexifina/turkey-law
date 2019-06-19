@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2017/4396 E. , 2019/4593 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada İstanbul 16. Asliye Ticaret Mahkemesi'nce verilen 04/06/2015 gün ve 2014/327 - 2015/408 sayılı kararı onayan Daire'nin 20/06/2017 gün ve 2015/12463 - 2017/3915 sayılı kararı aleyhinde davacı ... Grid Enerji Endüstri A.Ş. vekili ve davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilince üretilen trafonun test için İtalya'ya götürülmesi ve yeniden Gebze'ye getirilmesi işinin davalı şirketçe üstlenildiğini trafonun İtalya'ya hasarlı teslimi nedeniyle onarım için geri getirildiğini ve yeniden İtalya'ya taşındığını, müvekkilince tüm bu işlemler için (592.697) DM ve (80.000) USD harcama yapıldığını ileri sürerek davalıdan tahsilini talep etmiş, yargılama sırasında davacının zararının (413.508) DM'lik bölümünü tazmin ettiğini bildiren Yapı Kredi Halk Sigorta A.Ş. davacıdan aldığı temliknameye dayanarak ödediği meblağ bakımından davaya katılmıştır.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece asıl davacı ... Grid Enerji Endüstri A.Ş.'nin davasının kısmen kabulüne, temlik alan davacı Allianz Sigorta A.Ş. (birleşme öncesi Yapı Kredi Sigorta A.Ş.) davasının kabulüne dair verilen kararın taraf vekillerince temyizi üzerine karar Dairemizce onanmıştır.
+Davacı ... Grid Enerji Endüstri A.Ş. vekili ve davalı vekili bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı ... Grid Enerji Endüstri A.Ş. vekili ve davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı ... Grid Enerji Endüstri A.Ş. vekili ve davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 27,10 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 389,49 TL para cezasının karar düzeltilmesini isteyen davacı ... Grid Enerji Endüstri A.Ş. vekili ve davalıdan ayrı ayrı alınarak Hazine'ye gelir kaydedilmesine, 19/06/2019 tarihinde oybirliğiyle karar verildi.
