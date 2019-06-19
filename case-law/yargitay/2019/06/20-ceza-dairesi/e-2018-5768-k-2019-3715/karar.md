@@ -1,0 +1,22 @@
+20. Ceza Dairesi 2018/5768 E. , 2019/3715 K.
+
+"İçtihat Metni"
+Yüksek Adalet Bakanlığı'nın, kullanmak için uyuşturucu madde bulundurma suçundan sanık ... hakkında Erzurum 4. Asliye Ceza Mahkemesince 10/10/2017 tarihinde verilen 2007/1 esas ve 2009/849 sayılı kamu davasının düşmesine ilişkin ek kararın kanun yararına bozulması istemi üzerine, Yargıtay Cumhuriyet Başsavcılığı’nca 09/11/2018 tarihli ihbar yazısı ekinde dosyanın Dairemize gönderildiği anlaşıldı.
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+A-)Konuyla İlgili Bilgiler:
+İncelenen dosyadan;
+1)Sanık hakkında açılan kamu davasında yapılan yargılama sonucunda Erzurum 2.Sulh Ceza Mahkemesince 26/01/2009 tarihinde 2007/462 esas ve 2009/4 sayılı kararı ile sanığın TCK’nın 191/1 ve 62. maddeleri uyarınca 10 ay hapis cezası ile cezalandırılmasına ayrıca aynı Kanun’un 191/2 maddesi uyarınca tedavi ve denetimli serbestlik tedbirine tabi tutulmasına karar verildiği, hükmün temyiz edilmeksizin 18/05/2009 tarihinde kesinleştiği,
+2) Hatay Denetimli Serbestlik Müdürlüğünce, tedbirin infaz edildiğinin bildirilmesi üzerine, kanun yararına bozma istemine konu Erzurum 4. Asliye Ceza Mahkemesinin 10/10/2017 tarihli, 2007/1 esas ve 2009/849 sayılı ek kararı ile kamu davasının düşürülmesine karar verildiği, kararın 30/11/2017 tarihinde temyiz edilmeden kesinleştiği,
+Anlaşılmıştır.
+B-)Kanun Yararına Bozma İstemi:
+Kanun yararına bozma talebi ve ihbar yazısında,
+“Kullanmak için uyuşturucu ve uyarıcı madde satın almak ve kullanmak suçundan sanık ...'in, 5237 sayılı Türk Ceza Kanunu’nun 191/1 ve 62. maddeleri uyarınca 10 ay hapis cezası ile cezalandırılmasına, sanık hakkında tedavi ve denetimli serbestlik tedbiri uygulanmasına, sanığın tedavi ve denetimli serbestlik tedbirinin gereklerine uymaması halinde cezasının infazına dair Erzurum (kapatılan) 2. Sulh Ceza Mahkemesinin 22/01/2009 tarihli ve 2007/462 esas, 2009/4 sayılı kararının infazını müteakip, hükümlünün tedavi ve denetimli serbestlik tedbirine uyduğunun anlaşılması sebebiyle açılan kamu davasının düşürülmesine ilişkin Erzurum 4. Asliye Ceza Mahkemesinin 10/10/2017 tarihli ve 2007/1 esas, 2009/849 sayılı ek kararını kapsayan dosya incelendi.
+1- Sanık hakkında verilen 10/10/2017 tarihli düşme kararından önce, 28/06/2014 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun ile 5237 sayılı Kanun'un 191. maddesinde değişiklik yapıldığı cihetle, sanığın hukukî durumunun yeniden belirlenmesi gerektiği gözetilmeksizin yazılı şekilde karar verilmesinde;
+2- 5237 sayılı Kanun’un 191/7. maddesi uyarınca, sanığın tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranması hâlinde mahkûm olduğu cezanın infaz edilmiş sayılacağı ve Cumhuriyet savcılığınca sadece yerine getirme fişi tanzim edilmesi gerektiği gözetilmeden, sanığın tedavi ve denetimli serbestlik tedbirine uyduğundan bahisle kamu davasının düşürülmesine karar verilmesinde isabet görülmemiştir.” Denilerek 5271 Sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca Erzurum 4. Asliye Ceza Mahkemesinin 10/10/2017 tarihli ve 2007/1 esas, 2009/849 sayılı ek kararının bozulması istenilmiştir.
+C-)Konunun Değerlendirilmesi ve Karar :
+Yapılan incelemede;
+1- Sanık hakkında verilen 10/10/2017 tarihli düşme kararından önce, 28/06/2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun ile 5237 sayılı Kanun'un 191. maddesinde yapılan değişiklikler karşısında sanığın hukuki durumunun yeniden belirlenmesi gerektiği gözetilmeden yazılı şekilde karar verilmesi,
+2- 5237 sayılı Kanun’un 191/1. maddesi gereğince hapis cezasıyla birlikte aynı Kanun’un 191/2. maddesi gereğince tedavi ve denetimli serbestlik tedbirine hükmedilen sanık hakkında Kanun’un 191/7. maddesi uyarınca, sanığın tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranması halinde mahkum olduğu cezanın infaz edilmiş sayılacağı ve Cumhuriyet savcılığınca sadece yerine getirme fişi düzenlenmesi gerektiği gözetilmeden, sanığın denetimli serbestlik tedbirine uyduğu gerekçesiyle kamu davasının düşürülmesine karar verilmesi,
+Kanuna aykırı olup, kanun yararına bozma istemi yerinde görüldüğünden; Erzurum 4. Asliye Ceza Mahkemesinin 10/10/2017 tarihli ve 2007/1 esas, 2009/849 sayılı ek kararının 5271 sayılı CMK'nın 309. maddesinin 3. fıkrası gereğince kanun yararına BOZULMASINA, aynı Kanun'un 309. maddesinin 4. fıkrasının (c) bendi uyarınca gerekli işlemin yapılması için, dosyanın Adalet Bakanlığı'na iletilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na gönderilmesine,
+19/06/2019 tarihinde oy birliğiyle karar verildi.
