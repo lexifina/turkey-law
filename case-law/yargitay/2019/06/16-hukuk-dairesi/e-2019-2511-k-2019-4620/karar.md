@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2019/2511 E. , 2019/4620 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : ZİLLİYETLİĞİN TESBİTİ VE KORUNMASI İSTEMLİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1192 yılında yapılan kadastro sonucu ... İlçesi Yeşilköy Köyü çalışma alanında bulunan 103 ada 3 parsel sayılı 2.700,00 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit edilmiş, Hazinenin dava konusu taşınmazın orman sınırları dışına çıkarılan arazi niteliğinde olduğu iddiasıyla açtığı davanın kabulü neticesinde Hazine adına tescil edilmiş, taşınmazın ... kullanımında olduğu tapu kaydının beyanlar hanesine şerh edilmiştir. Davacı ..., çekişmeli taşınmazın ifrazı ile oluşan 1.266,00 metrekare yüzölçümlü ve yol niteliğinde olup Hazine adına tescil edilen ve ...'ın kullanımında olduğu beyanlar hanesine şerhedilen 103 ada 5 ve 1.434,00 metrekare yüzölçümlü ev ve tarla niteliğinde olup Hazine adına tescil edilen ve ...'ın kullanımında olduğu beyanlar hanesine şerh edilen 103 ada 6 parsel sayılı taşınmazların kendi fiili kullanımında olduğu iddiasıyla dava açmış, çekişmeli taşınmazlarda lehine kullanıcı şerhi verilmesi isteminde bulunmuştur. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 19.06.2019 gününde oybirliği ile karar verildi.
