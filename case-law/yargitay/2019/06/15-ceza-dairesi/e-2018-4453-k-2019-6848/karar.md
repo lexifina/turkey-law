@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2018/4453 E. , 2019/6848 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan, kamu kurum ve kuruluşlarının zararına dolandırıcılık
+HÜKÜM : Beraat
+
+Resmi belgenin düzenlenmesinde yalan beyan ve kamu kurum ve kuruluşlarının zararına dolandırıcılık suçlarından sanıkların beraatlerine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Sanık ...'in annesi olan sanık ...'nin kimlik bilgilerini kullanarak ... Eğitim ve Araştırma Hastanesi Endokrin Polikliniğinde muayene olmak amacıyla 31/5/2012 tarihinde tanık ...'in polikliniğinde kayıt yaptırdığı,sanık ...'in muayene olmak istediğini beyan etmesi üzerine uzman doktor ... tarafından muayenesinin yapılamayacağının belirtilerek hastane polisine ihbarda bulunulduğu,bu suretle fikir ve eylem birliği içerisinde hareket eden sanıkların üzerilerine atılı suçları işlediklerinin iddia edildiği olayda; sanık savunmaları, tanık ifadeleri ve dosya kapsamından; sanık ...'ın diğer sanık ...'nin kızı olduğu, sanık ...'nin muayene olmak amacıyla kendi adına bilgi işlem servisinde kayıt yaptırdığı, daha sonra sanık ...'nin annesi olan diğer sanık ... adına muayene olup olamayacağını doktora sordukları, bu olayın üzerine sanıklar hakkında tutanak düzenlendiği, somut olayda hile unsurunun gerçekleşmediği,mevcut durumun anlaşılması karşısında muayene işleminin yapılmadığı, kamu kurumunun herhangi bir zararının bulunmadığı, ayrıca sanıkların kamu kurumunu zarara uğratmak, dolandırmak kastıyla hareket etmediği, bu nedenle atılı suçların unsurları itibariyle oluşmadığı gerekçesiyle verilen beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılama sonunda, yüklenen suç yönünden gerekçesi gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin temyiz itirazlarının reddiyle, beraate ilişkin hükümlerin ONANMASINA, 19/06/2019 tarihinde oybirliğiyle karar verildi.
