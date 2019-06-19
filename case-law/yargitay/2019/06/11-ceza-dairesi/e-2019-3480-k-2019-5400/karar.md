@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2019/3480 E. , 2019/5400 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında gerçek ismi ... olduğu halde suça konu kambiyo senedini ... adıyla imzalamak suretiyle resmi belgede sahtecilik suçunu işlediği iddiasıyla açılan kamu davasında; sanığın köyde ... olarak tanındığını, senedi alacaklının düzenlediğini, kendisini bu isimle tanıdığı için borçlu kısmına adını “...” olarak yazdığını, borca herhangi bir itirazının bulunmadığını, suç kastı olmadığını savunması, senet alacaklısı ...'un tanık sıfatıyla tespit edilen beyanında sanığı -5- yıldır ... adıyla tanındığını beyan etmesi, sanığın kardeşi olan ...'in benzer nitelikte beyanda bulunması, yapılan kolluk araştırmasında da sanığın ... ismiyle tanındığının saptanması karşısında; sanığın suç kastı ile hareket edip etmediği hususunda gerçeğin kuşkuya yer bırakmayacak şekilde belirlenmesi bakımından; icra dosyası getirtilip incelenerek, sanığın senet borcunu ödeyip ödemediği hukuken tahsilini engelleyip engellemediği; ayrıca ... ismiyle başkaca hukuki işlemler yapıp yapmadığı, senedin kim tarafından düzenlendiği, borçlu isminin kim tarafından yazıldığı araştırılarak sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma sonucu yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 19/06/2019 tarihinde oy birliği ile karar verildi.
