@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2019/4216 E. , 2019/13313 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyetler
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen diğer temyiz itirazlarının reddine ancak,
+1) Sanıkların mükerrir olduğu gerekçesi ile TCK'nin 58/3. maddesi gereğince TCK'nin 86/2. maddesindeki seçimlik cezalardan hapis cezasının tercih edildiği ve adli sicil kaydında tekerrüre esas olabilecek başka sabıkalarının bulunmadığı da gözetildiğinde, sanıklar hakkında tekerrüre esas alınan Aksaray 2. Asliye Ceza Mahkemesinin 14.01.2013 tarih ve 2012/578 Esas - 2013/4 Karar sayılı ilamıyla sanıkların 5237 sayılı TCK'nin 151/1 maddesi gereğince mala zarar verme suçundan cezalandırılmalarına karar verildiği ancak; 02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle değişik 5271 sayılı CMK'nin 253. maddesi gereğince uzlaşma hükümleri yeniden düzenlenerek, sanıklar hakkında tekerrüre esas alınan suçun da uzlaşma kapsamına alındığı anlaşılmakla; TCK'nin 2. ve 7. maddeleri de gözetilerek, sanıklar hakkında tekerrüre esas alınan hükme ilişkin uzlaştırma işlemi yapılıp yapılmadığı mahkemesinden sorularak, sonucuna göre sanıklar hakkında TCK'nin 58. maddesinde düzenlenen tekerrür hükümlerinin uygulanıp uygulanmayacağının belirlenmesinde zorunluluk bulunması,
+2)Sanık ...’nin, oğlu olan Mustafa’yı, demir sopa ile yaraladığı olayda, birden fazla nitelikli halin (TCK 86/3-a ve 86/3-e) birleşmesi halinde, TCK'nin 3. maddesindeki orantılılık ilkesi ve TCK'nin 61. maddesindeki ölçütler dikkate alınarak temel cezanın belirlenmesinde alt sınırdan uzaklaşma nedeni yapılması gerektiğinin gözetilmemesi,
+3)Sanıklar hakkında kurulan hükümler bakımından Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı resmi gazetede yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 esas- 2015/85 karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, CMUK'un 326/son maddesi uyarınca sanık ...’nin ceza miktarı bakımından kazanılmış hakkının saklı tutulmasına, 19/06/2019 gününde oy birliğiyle karar verildi.
