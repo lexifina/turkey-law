@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2018/4323 E. , 2019/6908 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık
+HÜKÜM : Beraat
+
+Kamu kurum ve kuruluşlarının zararına dolandırıcılık suçundan sanıkların beraatlerine ilişkin hükümler katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanıkların temin ettikleri ve ele geçirilemediğinden dolayı sahteliği hususunda iğfal kabiliyeti tespit edilemeyen, bu nedenle ek kovuşturmaya yer olmadığına dair karara konu olan yeşil kartları tedavileri sırasında ve daha sonra doktor tarafından yazılan ilaçların alınmasında kullandıkları, bu sebeple sanık ... adına 113.84 TL, sanık ... adına 289.77 TL, sanık ... adına 29.41 TL ve sanık ... adına eczane, sağlık ocağı ve hastane gideri olarak toplam 860.58 TL harcamanın yapıldığı, bu suretle sanıkların üzerilerine atılı kamu kurum ve kuruşlarının zararına dolandırıcılık suçlarını işlediklerinin iddia edildiği somut olayda; sanıklar savunması, SGK yazıları ile dosya kapsamından, suçta kullanıldığı ve sahte olduğu iddia edilen yeşil kart sağlık karnelerinin ele geçmediği, karneyle sağlık yardımından faydalanan kişilerin muhtaçlığı tespit edilerek sonradan ... Kaymakamlığı İlçe İdare Kurulununun 26/08/2009 ve ... Valiliği İl İdare Kurulunun 10/11/2010 tarihli 893 sayılı kararı ile ile sanıklara yeşil kart verilmesi işleminin yapıldığı gerekçesiyle sanıkların üzerine atılı eylemlerin suç olarak tanımlanmadığına yönelik mahkemece verilen beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılama sonunda, isnat edilen eylemlerin suç olarak tanımlanmamış olduğu gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin beraat hükmünün kanuna aykırı olduğuna ve eylemin suç teşkil ettiğine, eksik incelemeye, delillerin takdirine ilişkin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 19/06/2019 gününde oybirliğiyle karar verildi.
