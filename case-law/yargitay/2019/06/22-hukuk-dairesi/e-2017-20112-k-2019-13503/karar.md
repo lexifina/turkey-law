@@ -1,0 +1,10 @@
+22. Hukuk Dairesi 2017/20112 E. , 2019/13503 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Y A R G I T A Y K A R A R I
+
+Dairemizin 21.02.2019 tarihli yazısında aynen “Dosya içeriğine ve UYAP kayıtlarına göre; her iki davalı tarafından temyiz dilekçesi sunulduğu ancak temyiz harçlarının ödenmediği, davacı tarafça temyize ilişkin harçların 03.02.2016 tarihli sayman mutemedi alındısı ile ödendiği ancak temyiz dilekçesi sunulmadığı anlaşılmaktadır. Bu durumda, hüküm davacı tarafça temyiz edilmiş ise buna ilişkin dilekçenin dosyaya eklenmesi ve temyiz harçlarının her iki davalı tarafından ayrı ayrı ödenmesi konusunda davalılara 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 434. maddesi uyarınca muhtıra çıkartılması, şayet 03.02.2016 tarihinde yatırılan temyiz harçları davalılardan birisi tarafından ödenmiş ise ödeme yapan davalı netleştirilerek makbuzlardaki gerekli düzeltmelerin yapılmasından sonra temyiz harçlarını yatırmayan davalı taraftan alınması gereken temyiz harçlarına ilişkin olarak kanunda belirtilen işlemlerin gerçekleştirilmesi” denilmektedir.
+Söz konusu yazımıza Mahkemenizce verilen cevaplardan ve UYAP sisteminde yer alan evraklardan, konuya ilişkin muhtıraların taraf vekillerine elektronik tebligat ile tebliğe çıkarıldığı ancak davacı vekili ile davalılar vekilinin herhangi bir cevap vermediği ve davalılarca temyiz harçlarının yatırılmadığı anlaşılmaktadır.
+Dosyada mevcut temyiz harçlarının yatırılması sırasında davacı taraf temyizinin olup olmadığına, temyiz dilekçesi ibraz edilip edilmediğine ilişkin mahkemeniz kayıtları da incelenmek suretiyle, elektronik tebligat uygulamasının yeni olması dikkate alındığında hak kayıplarına yol açılmamasına yönelik olarak, Dairemizin 21.02.2019 tarihli yazısında belirtilen hususlar yönünden yapılması gereken işlemler için taraf vekillerine FİZİKEN muhtıra ve tebligat çıkarılarak yapılan işlemlere ve sonuçlarına ilişkin evraklar eklendikten sonra tekrar Dairemize gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 19.06.2019 tarihinde oybirliği ile karar verildi.
