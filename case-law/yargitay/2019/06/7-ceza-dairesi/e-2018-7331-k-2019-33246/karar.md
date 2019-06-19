@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2018/7331 E. , 2019/33246 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanıkların yargılandığı Başkale 2. Asliye Ceza Mahkemesinin 29.03.2012 tarihli ve E.2009/166 - K. 2012/170 sayılı kararının sanıklardan ... tarafından temyiz edilmesi üzerine eylem yönünden sanık hakkında 5607 sayılı Kanunun 3/1-2 cümlesinin uygulanması gerektiği halde 5015 sayılı Kanun Ek 5/1 maddesinden hüküm kurulması sebebiyle Bozulmasına karar verildiği, her ne kadar Dairemiz bozma ilamında dosyayı temyiz etmeyen sanık ...'a sirayeti hususunda karar verilmemiş ise de; mahallinde bu hususun gözetilmesi gerekmesi karşısında, dosyanın yeni esasa kaydedilerek iş bu kararın verilmesi hukuki değerden yoksun sayılamayacağından Tebliğnamedeki görüşe iştirak edilememiştir.
+18.05.2007 olan suç tarihine göre temyiz inceleme gününde 5237 sayılı TCK'nun 66/1-e ve 67/4. maddelerine göre öngörülen olağanüstü zamanaşımı süresinin tamamlanmış olduğu anlaşılmış ve katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 5237 sayılı TCK'nun 66/1-e, 67/4 ve 5721 sayılı CMUK'nun 223/8. maddeleri uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, suça konu kaçak mazotun 5607 sayılı Yasanın 13/1. maddesi delaletiyle TCK'nun 54/4. maddesi gereğince MÜSADERESİNE, nakilde kullanılan atların 18.05.2007 tarihinde satışının yapıldığı anlaşıldığından, satış bedelinin sanığa İADESİNE, 19.06.2019 tarihinde oy birliğiyle karar verildi.
