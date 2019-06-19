@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/27394 E. , 2019/6845 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm, katılan tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Katılanın ...'da bulunan evini sanığa sattığı, katılanın satışa dahil olmayan evde bulunan 2 adet berjer koltuk, küf yeşili renkli büfe, yemek masası ve 6 adet beyaz sandalye, oval camlı masa ve 6 adet kahverengi koltuk sandalyesini sanığın geçici kullanmak üzere istemesi üzerine sanığa bıraktığı, suç tarihinde katılanın geçici süreliğine kullanması için sanığa bıraktığı suça konu eşyaları almaya geldiğinde sanığın eşyaları iade etmeyerek üzerine atılı suçu işlediği iddia edilen olayda; sanık savunması, katılan beyanı, tanık ifadeleri ve dosya kapsamından; sanığın aşamalardaki savunmasında katılana ait evi eşyaları ile birlikte aldığını beyan ettiği, taraflar arasında katılana ait evin sanığa satıldığı konusunda uyuşmazlık olmadığı gibi katılanın beyanında da bazı eşyaları sanığa bıraktığını kabul ettiği ancak davaya konu eşyaları ise geri almak üzere sanıkta bıraktığını beyan etmesi de dikkate alınarak katılanın hangi eşyaları verdiği hangisinin geri almak üzere bıraktığının tanık anlatımları ile de sabit olmaması karşısında; katılanın suça konu eşyaları geri almak üzere sanığa bıraktığına ilişkin iddialarının her türlü şüpheden uzak kesin ve inandırıcı deliller ile ispatlanamadığı anlaşılmakla; sanığın atılı suçdan beraatine ilişkin mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Yapılan yargılama sonunda, yüklenen suç yönünden gerekçesi gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılanın temyiz itirazlarının reddiyle, beraate ilişkin hükmün ONANMASINA, 19/06/2019 tarihinde oybirliğiyle karar verildi.
