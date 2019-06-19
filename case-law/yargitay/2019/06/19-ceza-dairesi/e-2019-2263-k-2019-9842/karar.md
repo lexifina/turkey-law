@@ -1,0 +1,19 @@
+19. Ceza Dairesi 2019/2263 E. , 2019/9842 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre;
+5237 sayılı TCK'nin 3/1. maddesindeki “Suç işleyen kişi hakkında işlenen fiilin ağırlığıyla orantılı ceza ve güvenlik tedbirine hükmolunur.” düzenlemesi ile aynı Kanun'un 61. maddesi uyarınca alt ve üst sınırlar arasında temel ceza belirlenirken suçun işleniş biçimi, suçun işlenmesinde kullanılan araçlar, suçun işlendiği zaman ve yer, suçun konusunun önem ve değeri, meydana gelen zarar veya tehlikenin ağırlığı ve failin kast veya taksire dayalı kusurunun ağırlığı unsurlarının dikkate alınması gerekmekte olup, dosya kapsamına göre sanıkların benzer olaylarla karşılaştırıldığında fiili, eylem ile ceza arasındaki dengeyi bozacak şekilde alt sınırdan uzaklaşarak teşdit uygulanmasını gerektirmediği halde, hakkaniyet ölçüleri ile bağdaşmayacak biçimde sanıklar hakkında fazla ceza tayini,
+Kabule göre ise,
+1-Temel cezada TCK'nin 61. maddesi uyarınca teşdit uygulanarak alt sınırdan uzaklaşılması suretiyle hüküm kurulduğu, buna göre hükümden sonra 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanun ile 5607 sayılı Kanun'un 3/18. maddesinde değişiklik yapıldığı, sanıkların kaçakçılık fiiline iştirak etmeksizin kaçak olarak ülkeye sokulan suça konu eşyayı ticari maksatla bulundurmak eyleminden dolayı 5607 sayılı Kanun'un 3/10. maddesindeki "Kaçakçılık suçunun konusunu oluşturan eşyanın akaryakıt ile tütün, tütün mamulleri, etil alkol metanol ve alkollü içkiler olması halinde, yukarıdaki fıkralara göre verilecek cezalar yarısından iki katına kadar artırılır, ancak bu fıkranın uygulanması suretiyle verilecek ceza üç yıldan az olamaz." şeklindeki düzenlemeye nazaran 6545 sayılı Kanun ile değişik 5607 sayılı Kanun'un 3/18. maddelerinin ilgili tüm hükümlerinin olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle lehe yasanın belirlenmesinin gerekmesi,
+2-24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı ile 5237 sayılı TCK’nin 53. maddesinin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+3-Suça konu gümrük kaçağı sigaraların 5607 sayılı Kanun'un 13/1. maddesi delaletiyle TCK'nin 54/4. maddesi gereğince müsaderesi gerekirken yazılı şekilde hüküm tesisi,
+4-Şartları oluşmadığı halde suçta kullanılan aracın kasko değerinin sanıklardan tahsiline karar verilmesi,
+5-Atılı suçun niteliğine göre suçtan zarar görmeyen Tütün ve Alkol Piyasası Düzenleme Kurumu'nun davaya katılmasına karar verilerek lehine dilekçe yazım ücretine hükmedilmesi,
+6- Suçtan zarar gören ve katılmasına karar verilen Gümrük İdaresi lehine vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+7- Suça konu sigaraların bandrolsüz olduğuna ilişkin tereddüt olmadığının anlaşılması karşısında; suçun sübutu ve nitelendirilmesi açısından etkisi olmadığı halde soruşturma evresinde bilirkişi tayin edilerek, sanıkların sebep olmadığı bilirkişi ücretinin sanıklara yükletilmesi,
+Bozmayı gerektirmiş ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye aykırı olarak, HÜKÜMLERİN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 19/06/2019 tarihinde oy birliğiyle karar verildi.
