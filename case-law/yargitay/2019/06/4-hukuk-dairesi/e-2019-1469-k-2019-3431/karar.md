@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2019/1469 E. , 2019/3431 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... Müdürlüğüne izafeten Orman İşletme Şefliği temsilcisi ... tarafından, davalılar ... ve diğerleri aleyhine 03/08/2011 gününde verilen dilekçe ile haksız eylem sebebiyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 31/10/2014 günlü kararın Yargıtayca incelenmesi davacı vekili ve davalı ... vekili ile davalı ... ... tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının tüm, davalılar ... ve davalı ... ...’un aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalılar ... ve davalı ...’un diğer temyiz itirazlarına gelince;
+Dava, 6831 sayılı Orman Kanunu'na muhalefetten kaynaklanan maddi tazminat istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş; hüküm, davacı ile davalılardan ... ve davalı ... tarafından temyiz edilmiştir.
+Davacı vekili, davalıların murisi ...ın kendi arazisinde yaktığı ateşin ormanlık alana sıçraması üzerine 1 hektarlık alanda orman yangını meydana geldiğini, davalılar murisinin eylemi nedeniyle çıkan orman yangını sonucunda davacı idarenin zarara uğradığını belirterek oluşan maddi zararın davalılardan tahsilini talep etmiştir.
+Davalılar, davanın reddini savunmuştur.
+Mahkemece, keşif neticesinde alınan bilirkişi raporu ve suç zabıt varakası dikkate alınarak davanın kısmen kabulüne karar verilmiştir.
+Dosyanın incelenmesinde; orman muhafaza memurları tarafından düzenlenen yangın sicil fişinde, yangın hasarat raporunda ve bilirkişi raporunda yangının örtü yangını şeklinde devam ettiği anlaşılmaktadır. Somut olayda, yangının örtü yangını mahiyetinde olduğu anlaşıldığına göre, davalıların 6831 sayılı Kanun'un 114. maddesi uyarınca ağaçlandırma giderinden sorumluluğuna karar verilemez. Şu durumda, mahkemece ağaçlandırma gideri konusundaki talebin reddi gerekir. Bu yön gözetilmeden yazılı şekilde ağaçlardırma giderini de kapsar şekilde hüküm tesis edilmesi doğru olmamış kararın bu sebeple bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda (2) sayılı bentte açıklanan nedenlerle BOZULMASINA, davacının tüm, davalılar ... ve davalı ...’un diğer temyiz itirazlarının ilk bentte gösterilen nedenlerle reddine ve temyiz eden davalılardan peşin alınan harcın istek halinde geri verilmesine 19/06/2019 gününde oy birliğiyle karar verildi.
