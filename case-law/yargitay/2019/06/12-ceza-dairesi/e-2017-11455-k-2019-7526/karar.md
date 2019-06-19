@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2017/11455 E. , 2019/7526 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/2, 62, 50/4, 50/1-a, 52/2-4, 53/6, 63/1. maddeleri gereğince mahkumiyetine
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin kararın haksız ve hukuka aykırı olduğuna, eksik inceleme yapıldığına, ölenin kendi kusurunun da değerlendirilmesi gerektiğine, katılanlar vekilinin, bilinçli taksir koşullarının oluştuğuna, ceza miktarına, sanığın lehine takdiri indirim uygulanmaması gerektiğine, cezanın paraya çevrilmesine ilişkin temyiz itirazlarının reddine, ancak;
+1-Yargıtay Ceza Genel Kurulunun 07.07.2009 tarih ve 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (b) bendinde yer alan ''suçun işlenmesinde kullanılan araçlar'' gerekçesine dayanılamayacağının gözetilmemesi,
+2-Sanık hakkında hükmolunan uzun süreli hapis cezasının adli para cezasına çevrilmesine karar verilirken adli para cezasının belirlenmesine esas tam gün sayısının gösterilmemesi suretiyle TCK'nın 52/3. maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, sanık müdafii ve katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususlarda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükmün (1) nolu fıkrasında yer alan “suçun işlenmesinde kullanılan araçlar” ibaresinin çıkarılması, hükmün (4) nolu fıkrasında yer alan “adli para cezasına çevrilmesine” ibaresinden sonra gelmek üzere “TCK'nın 52/3. maddesi gereğince adli para cezasının belirlenmesine esas tam gün sayısının 1215 tam gün olarak belirlenmesine,” ibaresinin yazılması suretiyle, sair yönleri usul ve kanuna uygun olan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 19.06.2019 tarihinde oybirliğiyle karar verildi.
