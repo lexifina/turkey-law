@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2017/33954 E. , 2019/11978 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davalı TEDAŞ Genel Müdürlüğü vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 5. Hukuk Dairesinin istinaf isteminin esastan reddine dair karar ile birlikte ... 3. Asliye Hukuk Mahkemesinin 2014/513 E.-2017/40 K. sayılı kararın Yargıtay'ca incelenmesi, davalılardan TEDAŞ Genel Müdürlüğü vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince kamulaştırmasız el atma nedeniyle tazminat davasının kabulüne ilişkin olarak verilen karara karşı, davalılardan TEDAŞ Genel Müdürlüğü vekilince yapılan istinaf başvurusunun HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesine ilişkin olarak ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince verilen hüküm, davalılardan TEDAŞ Genel Müdürlüğü vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki ... ili, ... İlçesi, ... köyü ... ada ... parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesinde ve tespit edilen bedelin davalı idareden tahsiline ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK’nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalılardan TEDAŞ Genel Müdürlüğü vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK 370. maddesi gereğince ONANMASINA, aşağıda yazılı kalan harcın alınmasına, temyize başvurma harcının Hazineye irad kaydedilmesine, 19/06/2019 gününde oybirliğiyle karar verildi.
