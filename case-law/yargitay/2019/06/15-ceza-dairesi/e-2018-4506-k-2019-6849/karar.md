@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2018/4506 E. , 2019/6849 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Sanığın, bir şekilde temin ettiği ele geçirilemeyen usulsüz ve gerçeğe aykırı olarak tanzim edilen yeşil kartı tedavide ve sonrasında doktor tarafından yazılan ilaçların alınmasında kullanması sonucu 129,80 TL eczane ve 1.033,90 TL hastahane giderinin oluştuğu, bu şekilde sanığın üzerine atılı nitelikli dolandırıcılık suçunu işlediğinin iddia edildiği olayda, sanık savunması ve dosya kapsamından; suçta kullanıldığı ve sahte olduğu iddia edilen yeşil kart sağlık karnesinin ele geçmediği, bu nedenle kim tarafından ne şekilde düzenlendiği, kayıtlara işlenmemekle birlikte kurumda yasal dayanaklarının olup olmadığının tespit edilemediği, herhangi bir sosyal güvence ve sağlık karnesi olmadığına ilişkin savunmanın SGK İl Müdürlüğünün 29/01/2013 tarihli cevabi yazısıyla doğrulanması karşısında, hiçbir sosyal güvencesinin olmaması ve ödeme gücünün bulunmaması nedeniyle Tedavi Giderlerinin Yeşil Kart Verilerek Devlet Tarafından Karşılanması Hakkında Kanun kapsamında bulunduğu, sanığın dosyaya yansıyan ekonomik ve sosyal durumundan ve İncirliova Kaymakamlığının 02/12/2009 tarihli 340 sayılı kararı ile yeşil kart almaya hak kazandığı, sanığın üzerine atılı nitelikli dolandırıcılık suçunun yasal unsurlarının oluşmadığı gerekçesiyle verilen beraat hükmünde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılama sonunda, yüklenen suç yönünden gerekçesi gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin temyiz itirazlarının reddiyle, beraate ilişkin hükmün ONANMASINA, 19/06/2019 tarihinde oy birliğiyle karar verildi.
