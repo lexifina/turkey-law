@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/27958 E. , 2019/6894 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Kamu kurum ve kuruluşlarının zararına dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın beraatlerine ilişkin hükümler katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın suç tarihinde resmi nikahlı eşi olan katılan ...'a ait kimlik bilgilerini kullanarak, birlikte yaşadığı yabancı uyruklu bayanı ...Devlet hastanesine yatırdığı, 13/08/2013-24/08/2013 tarihleri arasında toplam 7 defa muayene olduğu, doğum yaptığı ve doğan çocuğun aynı kimlik üzerinden yatarak tedavi gördüğü, muayene, doğum ve çocuk tedavi giderlerinden dolayı... Devlet Hastanesinin toplam 4.518,34 TL'yi katılan kuruma fatura ettiği, bu suretle sanığın resmi belgede sahtecilik ve kamu kurum ve kuruluşlarının zararına dolandırıcılık suçlarını işlediği iddia edilen olayda; sanık savunması, katılan ... beyanı, hastane belgeleri, kadın doğum uzmanı görüşü ile dosya kapsamından kadın doğum uzmanı tarafından tanzim edilen bilirkişi raporuna göre sanığın birlikte yaşadığı ... ile ...Devlet Hastanesine müracatının acil nitelikte bir olay olduğu gerekçesiyle, sanığın üzerine atılı dolandırıcılık suçu bakımından kastının bulunmadığı, resmi belgede sahtecilik suçununu unsurlarının da oluşmadığına yönelik mahkemece verilen beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, isnat edilen dolandırıcılık suçunda kastın olmadığı, resmi belgede sahtecilik suçunun da unsurlarının oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin beraat hükmünün kanuna aykırı olduğuna ve eylemlerin suç teşkil ettiğine ilişkin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 19/06/2019 gününde oy birliğiyle karar verildi.
