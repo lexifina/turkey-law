@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2017/477 E. , 2019/3425 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Davacı ... ve diğerleri vekili Avukat ... tarafından, davalılar ... ve.... Hiz. Taş. İnş. Rek. Tur. San. ve Tic. Ltd. Şti. aleyhine 10/01/2013 gününde verilen dilekçe ile haksız eylem sebebiyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davacı ... bakımından davanın açılmamış sayılmasına davalılar ..., ... ve ... bakımından davanın reddine dair verilen 20/06/2016 günlü kararın Yargıtayca incelenmesi davacılar ..., ... ve ... vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyanın incelenmesinde; davacılardan ...’ın yargılama sırasında hüküm verilmeden 10/06/2013 tarihinde vefat ettiği ve adı geçen davacının kendisini yargılama safhasında vekille temsil ettirdiği anlaşılmaktadır. Davacı ...’ın vefatı ile TBK 513/1 maddesi gereğince vekalet ilişkisinin son bulmuş olduğu dikkate alınarak gerekçeli kararın davacı ...’ın mirasçılarına Tebligat Kanunu hükümlerine göre usulüne uygun olarak tebliğ edilmesi ve temyiz süresi beklendikten sonra gönderilmesi için dosyanın mahal mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda açıklandığı şekilde işlem yapılıp, eksiklikler tamamlanarak temyiz süreleri beklendikten sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için, dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE 19/06/2019 gününde oy birliğiyle karar verildi.
