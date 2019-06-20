@@ -1,0 +1,14 @@
+16. Ceza Dairesi 2018/4273 E. , 2019/4337 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : Sanık ...'in; TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 53, 54, 58/9, 63 maddeleri uyarınca, diğer sanıklar ... ve ....'ün; TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 53, 54, 58/9, 62, 63 maddeleri uyarınca mahkumiyet kararına ilişkin istinaf başvurularının esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Sanıklar müdafilerinin duruşmalı inceleme talebinin yasal şartları oluşmadığından CMK'nın 299. maddesi gereğince REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1)Oluş ve mahkeme kabulüne göre; .... ve.... isimli derneklerin PKK/KCK silahlı terör örgütü ile iltisaklı olup alt yapılanmalarından biri olduğunun belirtilmesine rağmen, dosya içerisinde her iki derneğin silahlı terör örgütü ile bağlantısını gösterir Emniyet Genel Müdürlüğünden alınmış bir araştırma raporu ve belge bulunmaması karşısında, adı geçen derneklerin silahlı terör örgütüyle bağlantılarının olup olmadığının hiçbir kuşkuya yer bırakmayacak şekilde belirlenmesi için Emniyet Genel Müdürlüğünden yeni tarihli bilgi alınması, varsa derneklerin tüzük ve programının onaylı örnekleri getirtilerek dosya içine konulması, sonucuna göre sanıkların hukuki durumunun takdir ve tayini gerekirken yazılı şekilde hüküm kurulması,
+2)Sanık ... ile ilgili olarak yapılan UYAP sorgulamasında, sanık hakkında Ağrı 2. Ağır Ceza Mahkemesinin 2019/323 Esas sayılı dosyasıyla silahlı terör örgütünün propagandası yapmak suçundan derdest davanın bulunduğunun anlaşılması karşısında, aynı eylemin yargılama konusu bu dosyaya esas teşkil eden iddianamede, örgüt üyeliği suçunun unsurunu oluşturan örgütsel faaliyet olarak değerlendirildiği nazara alındığında öncelikle ilgili dosyanın aslı ve onaylı suretleri getirtilerek incelenmesi; gerekirse her iki dosyanın birleştirilmesi, delillerin birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayinin gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, CMK'nın 302/2. maddesi uyarınca BOZULMASINA, sanık ... yönünden verilen cezanın miktarı ile tutuklulukta geçirilen süre dikkate alınarak sanığın tutukluluk halinin devamına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Ağrı 1. Ağır Ceza Mahkemesine, kararın bir örneğinin Erzurum Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.06.2019 tarihinde oybirliğiyle karar verildi.
