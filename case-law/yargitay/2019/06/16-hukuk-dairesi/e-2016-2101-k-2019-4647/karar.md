@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2016/2101 E. , 2019/4647 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO TESPİTİNE İTİRAZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Çekişmeli 208, 209, 210, 211, 212, 213, 214, 215, 217, 218, 219, 222, 226, 227, 229, 234, 244, 246, 248 ve 249 parsel sayılı taşınmazları ve bu taşınmazları dıştan çevreleyen komşu parselleri (ada ve parsel numaralarını da gösterir şekilde) bir arada gösterir geniş çaplı kadastro paftası ile bu paftaya göre belirlenecek tüm yönlerden komşu taşınmazların kadastro tutanaklarının onaylı sureti ile varsa dayanaklarını oluşturan kayıtlar ve kadastro tespiti kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, hükmen tescil edilmiş iseler kesinleşme şerhini içerir mahkeme ilamı ve Yargıtay denetiminden geçmiş iseler Yargıtay ilamlarının onaylı örneklerinin,
+2- Çekişmeli 208, 209, 210, 211, 212, 213, 214, 215, 217, 218, 219, 222, 226, 227, 229, 234, 244, 246, 248 ve 249 parsel sayılı taşınmazların tespitlerine esas tapu kayıtlarının tesisinden itibaren tüm tedavüllerini gösterir şekilde ayrıntılı kayıtlar (eksiksiz ve tedavülleri birbiriyle bağlantılı olacak ve bilgisayar ya da daktilo ile yazılı şekilde) ile varsa haritalarının Mahalli Tapu Müdürlüğünden (eski yazı tapu kayıtlarının Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından) ayrı ayrı sorulup getirtilmesi, dayanak kayıtların revizyon görüp görmediği araştırılarak alınacak cevabi yazıların,
+3- Davacılar ... oğlu ...oğlu ..., ... oğlu ..., ... oğlu ... ve ... oğlu ... adına aynı çalışma alanı içerisinde kadastro sırasında belgesiz zilyetlik nedeniyle tespit edilen taşınmaz bulunup bulunmadığının Hukuk Mahkemeleri Yazı İşleri Müdürlüğü ile Kadastro ve Tapu Müdürlüklerinden sorularak varsa bu taşınmazlara ait kadastro tutanak örneklerinin (kesinleşip kesinleşmediklerini gösterir şekilde) getirtilerek dosya içine konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 20.06.2019 gününde oybirliğiyle karar verildi.
