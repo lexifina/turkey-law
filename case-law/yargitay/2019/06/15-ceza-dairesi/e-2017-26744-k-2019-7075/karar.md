@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/26744 E. , 2019/7075 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : Sanık ...’ın; resmi belgenin düzenlenmesinde yalan beyan ve nitelikli dolandırıcılık suçlarından beraatine Sanıklar ..., ..., ...’in; nitelikli dolandırıcılık suçundan beraatlerine
+Sanıklar ... ve ...’in; nitelikli dolandırıcılığa teşebbüs suçundan beraatlerine
+
+Nitelikli dolandırıcılık suçundan sanıklar ..., ..., ...’in, nitelikli dolandırıcılığa teşebbüs suçundan sanıklar ... ve ...’in ve resmi belgenin düzenlenmesinde yalan beyan ile nitelikli dolandırıcılık suçlarından ise sanık ...’ın beraatine ilişkin hükümler, katılan kurum vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Suç tarihi olan 05.05.2007 – 27.03.2012 tarihleri arasında, sanıklar ..., ..., ..., ... ve ...'in; Sosyal Güvenlik Kurumu... İl Müdürlüğünün...sicil numarasına kayıtlı ve soruşturma tarihinden önce vefat etmiş olan ...'e ait kantin işletmesinde fiilen çalışmadıkları halde; iş yeri çalışanı sanık ... tarafından Sosyal Güvenlik Kurumuna “sigortalı işe giriş bildirgeleri" düzenlenerek sahte sigortalı bildirimlerinin elektronik ortamda yapıldığı, sanıklardan ..., ... ve ... için sağlık harcaması yapılması nedeniyle kurum zararının oluştuğu, ancak oluşan zararın sanıklar tarafından iddianame tanzim tarihinden önce ödendiği ve bu surette sanıkların üzerine atılı kamu kurum ve kuruluşlarının zararına nitelikli dolandırıcılık ve resmi belgenin düzenlenmesinde yalan beyan suçlarını işledikleri iddia olunan somut olayda; katılan kurum vekilinin beyanları, sanıkların savunmaları ve tüm dosya kapsamından; sanıkların üzerlerine atılı suçların yasal usurlarının oluşmadığı gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan kurum vekilinin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 20.06.2019 tarihinde oybirliğiyle karar verildi.
