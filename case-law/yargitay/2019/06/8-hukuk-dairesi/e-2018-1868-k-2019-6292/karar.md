@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2018/1868 E. , 2019/6292 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Elatmanın Önlenmesi Ve Ecrimisil
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonucunda Mahkemece, müdahalenin önlemesine yönelik talebin kabulü ile davalı...'in dava konusu 3. kat 8 nolu daireden tahliyesi ve dairenin boş olarak tereke hakimliğine teslimine; ecrimisil talebiyle ilgili asıl ve birleştirilen 2013/97 Esas sayılı davalardaki talep ve davalı tarafın takas - mahsup talebi birlikte değerlendirilerek kabulü ile 17.360 TL ecrimisilin ilk dava tarihi olan 26/10/2010 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile Tereke Mahkemesinin 2010/93 Esas sayılı muris Muazzez Kayguluoğlu’nun tereke hesabına ödenmesine karar verilmiş olup, hükmün tereke temsilcisi ve davalı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+K A R A R
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, mevcut deliller mahkemece takdir edilerek karar verildiğine ve takdirde bir isabetsizlik bulunmadığına göre yerinde olmayan temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 25,20 TL peşin harcın onama harcına mahsubu ile kalan 19,20 TL'nin temyiz eden tereke temsilcisinden alınmasına ve 2.174,85 TL peşin harcın da onama harcına mahsubu ile kalan 6.525,11 TL'nin temyiz eden davalıdan alınmasına, 20/06/2019 tarihinde oy birliğiyle karar verildi.
