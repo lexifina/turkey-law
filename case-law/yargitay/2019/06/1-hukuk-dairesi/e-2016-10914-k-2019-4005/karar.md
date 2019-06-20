@@ -1,0 +1,8 @@
+1. Hukuk Dairesi 2016/10914 E. , 2019/4005 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ: TAPU İPTALİ VE TESCİL-TENKİS
+
+Taraflar arasında görülen davada;Davacılar, mirasbırakan babaları ...’ın 104 parsel sayılı taşınmazdaki 1 numaralı bağımsız bölümde bulunan payının tamamını satış göstermek suretiyle oğlu olan davalı ...’a devrettiğini, temlikin mirastan mal kaçırma amaçlı ve muvazaalı olduğunu, mirasbırakanın mal satmaya ihtiyacı olmadığı gibi davalının da alım gücünün bulunmadığını ileri sürerek, tapu kaydının iptali ile miras payları oranında adlarına tescile, olmazsa tenkise karar verilmesini istemişlerdir.Davalı, mirasbırakan babasının emekli olabilmesi için paraya ihtiyacı olduğunu, ödemenin tarafından yapıldığını, buna karşılık murisin taşınmazdaki payını devrettiğini, dava konusu bağımsız bölümün ortaklığın giderilmesi davası neticesinde satışa çıkarıldığını ve bedeli karşılığında satın aldığını, bu işlemler sırasında davacıların herhangi bir itirazlarının bulunmadığını belirterek davanın reddini savunmuştur.Mahkemece, temlikin mal kaçırma ve mirasçıların saklı paylarını etkisizleştirme amacıyla yapılmadığı gerekçesiyle davanın reddine karar verilmiştir.Karar, davacılar vekili tarafından süresinde temyiz edilmiş olmakla, Tetkik Hakimi ...’un raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp, düşünüldü.
+-KARAR-
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre; davacıların yerinde bulunmayan temyiz itirazının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı 15.20.TL bakiye onama harcının temyiz eden davacılardan alınmasına, 20.06.2019 tarihinde oybirliğiyle karar verildi.
