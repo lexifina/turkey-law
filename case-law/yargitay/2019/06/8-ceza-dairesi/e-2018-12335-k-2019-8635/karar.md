@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2018/12335 E. , 2019/8635 K.
+
+"İçtihat Metni"İhbarname No : KYB - 2018/99135
+
+Hükümlü veya tutuklunun kaçması suçundan sanık ...'in, 5237 sayılı Türk Ceza Kanunu’nun 292/1 ve 62. maddeleri uyarınca 5 ay hapis cezası ile cezalandırılmasına, aynı Kanun'un 58. maddesi gereğince cezasının infazının mükerrirlere özgü infaz rejimine göre yapılmasına dair SİLİVRİ 2. Asliye Ceza Mahkemesinin 11.01.2018 tarihli ve 2017/587 esas, 2018/11 sayılı kararını kapsayan dosyası ile ilgili olarak;
+Dosya kapsamına göre; kısa kararda sanık ... hakkında hüküm kurulmasına karşın gerekçeli kararda, dosya ile ilgisi bulunmayan "Erhan Karaçobanoğlu" hakkında hüküm kurulmasında isabet görülmediğinden bahisle 5271 sayılı CMK.nın 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 03.12.2018 gün ve 14774 sayılı kanun yararına bozma istemine atfen Yargıtay Cumuhriyet Başsavcılığının 12.12.2018 gün ve KYB/2018-99135 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+Silivri 2. Asliye Ceza Mahkemesi tarafından, sanık ... hakkında hükümlü veya tutuklunun kaçması suçundan yapılan yargılama sonucunda, kısa kararda sanık ... hakkında hüküm kurulmasına rağmen gerekçeli kararda, dosya ile ilgisi bulunmayan “Erhan Karaçobanoğlu” hakkında hüküm kurulduğu gibi sanık hakkında tekerrür hükümleri uygulanırken kısa kararda Büyükçekmece 7. Asliye Ceza Mahkemesinin 2014/706 E, 2016/801 K. sayılı ilamı tekerrüre esas alınırken gerekçeli kararda sanığın adli sicil kaydında yer almayan ve UYAP sisteminden yapılan kontrolde Erhan Karaçobanoğlu hakkında olduğu anlaşılan Bakırköy 43. Asliye Ceza Mahkemesinin 2014/1030 esas 2015/105 karar sayılı ilamının tekerrüre esas alındığı ve yine adı geçen şahıs hakkında daha önceden verilen hükmün açıklanmasının geri bırakılmasına ilişkin kararlarla ilgili mahkemelerine ihbarda bulunulmasına karar verildiği anlaşılmakla; belirtilen hususlara yönelik kanun yararına bozma isteminde bulunulup bulunulmayacağının takdiri için dosyanın Adalet Bakanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, sonucuna göre diğer kanun yararına bozma isteminin incelenmesine, 20.06.2019 gününde oybirliğiyle karar verildi.
