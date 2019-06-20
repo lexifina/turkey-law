@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2018/5186 E. , 2019/2889 K.
+
+"İçtihat Metni"
+Davacı ... Müh. İnş. San. ve Tic. Ltd. Şti. ile davalı ... Seracılık Gıda ve Tar. Ür. San. Tic. Paz. A.Ş., birleşen 2012/271 Esas sayılı davada davacı-karşı davalı ...Müh. İnş. San. ve Tic. Ltd. Şti. ile davalı-karşı davacı ... Seracılık Gıda ve Tar. Ür. San. Tic. Paz. A.Ş., birleşen 2012/702 Esas sayılı davada davacı ....Seracılık Gıda ve Tar. Ür. San. Tic. Paz. A.Ş. ile davalı...Müh. İnş. San. ve Tic. Ltd. Şti. arasındaki davadan dolayı ... 8. Asliye Ticaret Mahkemesince verilen 30.03.2016 gün ve 2012/270-2016/211 sayılı hükmü onayan Dairemizin 05.04.2018 gün ve 2016/5781-2018/1367 sayılı ilamı aleyhinde davalı-birleşen dosya davacısı... Seracılık Gıda ve Tar. Ür. San. Tic. Paz. A.Ş. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış, eksiklik nedeniyle mahalline iade edilen dosya ikmâl edilerek gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen davalı-birleşen dosya davacısı ...Seracılık Gıda ve Tar. Ür. San. Tic. Paz. A.Ş.'ye yükletilmesine, 20.06.2019 gününde oybirliğiyle karar verildi.
