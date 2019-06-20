@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2019/1159 E. , 2019/3648 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : Alanya 2. Ağır Ceza Mahkemesinin 01/10/2018 tarihli ve 2017/256 Esas, 2018/297 Karar sayılı kararının KALDIRILMASI ile; TCK'nin 148/3. maddesi yollamasıyla 149/1-h, 62/1, 53/1-2-3, 58/6-7, 63/1. maddeleri uyarınca 8 yıl 4 ay hapis cezası, hak yoksunluğu, tekerrür hükmü
+
+Alanya 2. Ağır Ceza Mahkemesinin 2017/256 Esas, 2018/297 Karar sayılı ilamı ile yağma suçundan verilen mahkumiyet hükmüne karşı, sanık ... ve savunmanının CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurmaları üzerine; Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesince duruşma açılarak yapılan yargılama sonucu verilen 06.02.2019 gün, 2018/2641 Esas, 2019/428 sayılı kararına karşı, sanık ve savunmanı tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü:
+
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf başvurusu üzerine yapılan yargılama sonunda verilen kararda hukuka aykırılık bulunmadığından, sanık ... ve savunmanının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesince duruşma açılarak yapılan yargılama sonucu verilen 06.02.2019 gün, 2018/2641 Esas, 2019/428 sayılı kararının tebliğnameye uygun olarak ONANMASINA, CMK'nin 7165 Sayılı Kanun ile değişik 304. maddesi gereğince, dosyanın Alanya 2. Ağır Ceza Mahkemesine; kararın bir örneğinin Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmesine, 20.06.2019 tarihinde oy birliğiyle karar verildi.
