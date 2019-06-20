@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2019/1552 E. , 2019/7073 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK’nın 157/1, 52, 53, 58. maddeleri uyarınca mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve O yer Cumhuriyet Savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Suç tarihinde sanığın, yaşlı olması sebebiyle maaş çekimi konusunda kendisinden yardım isteyen mağdurun maaş kartını bankamatiğe taktığı ve şifresini girmesini istediği, şifre işleminden sonra karttan 530 TL çekmek için gerekli işlemleri yaptığı ve hiçbir şey söylemeden kartı mağdura verdiği sırada bankamatiğin sol tarafından hakkındaki soruşturma dosyası ayrılan kimliği meçhul şüphelinin bankamatiğe girdiği ve sağ tarafa doğru sanık ile mağduru iteklediği, bu sırada mağdurun bankamatikten kısmen uzaklaştırılması sebebiyle kimliği meçhul şüphelinin parayı aldığı sırada, sanığın da bankamatik kartını hiçbir şey demeden mağdura verdiği ve oradan ayrıldığı, mağdurun banka görevlisinin hesabından 530 TL’in bir az önce çekildiğini bildirmesi ile şikayetçi olduğu ve sanığı kesin ve net olarak teşhis ettiğini beyan ettiği, bu suretle sanığın dolandırıcılık suçunu işlediğinin iddia edildiği olayda; sübutu halinde eylemin yağma suçunu oluşturup oluşturmadığına ilişkin kanıtları takdir ve tartışma görevinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın ve O yer Cumhuriyet Savcısı’nın temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin hükmün BOZULMASINA, 20/06/2019 tarihinde oybirliğiyle karar verildi.
