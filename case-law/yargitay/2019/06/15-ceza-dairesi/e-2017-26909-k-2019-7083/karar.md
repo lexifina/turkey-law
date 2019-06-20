@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/26909 E. , 2019/7083 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : CMK’nın 223/2-e maddesi uyarınca sanıkların her iki suçtan ayrı ayrı beraatlerine
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıkların beraatine ilişkin hükümler, katılan kurum vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanıklar ... ve ...’ın kendileri ve bakmakla yükümlü oldukları çocukları adına usulsüz bir şekilde yeşil kart sağlık karnesi ve vize işlemlerini yaptırıp kullandıkları, sanık ... ve ailesine ait sahte oluşturulmuş yeşil kartların kullanımından oluşan zarar miktarının 6.446,69 TL, sanık ... ve ailesine ait sahte oluşturulmuş yeşil kartların kullanımından oluşan zarar miktarının ise 4.904,54 TL olduğu ve bu surette sanıkların üzerlerine atılı kamu kurum ve kuruluşlarının zararına nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işledikleri iddia olunan somut olayda; katılan kurum vekilinin beyanları, sanıklar savunması ve tüm dosya kapsamından, sanıkların savunmalarının aksine, üzerlerine atılı suçları işlediklerine dair mahkumiyetlerine yeter her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilemediği ve yüklenen suçun sanıklar tarafından işlendiğinin sabit olmadığı gerekçesine dayanan mahkemenin kabulünde herhangi bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan kurum vekilinin sanıkların üzerine atılı eylemlerin sübut bulduğuna, eksik incelemeyle hüküm kurulduğuna ilişkin ve yerinde görülmeyen sair temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 20.06.2019 tarihinde oy birliğiyle karar verildi.
