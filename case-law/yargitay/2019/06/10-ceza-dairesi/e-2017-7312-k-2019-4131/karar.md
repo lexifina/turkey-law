@@ -1,0 +1,12 @@
+10. Ceza Dairesi 2017/7312 E. , 2019/4131 K.
+
+"İçtihat Metni"Mahkeme : Asliye Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Tedavi ve denetimli serbestlik tedbirine uyulmaması üzerine mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- TCK'nın 191. maddesinin 5. fıkrasında, tedavi ve denetimli serbestlik tedbirinin gereklerine uymayan sanık hakkında davaya devam edilerek hüküm verileceği öngörüldüğünden; duruşma için sanığa gönderilen davetiyenin “tedavi ve denetimli serbestlik tedbirine uymadığının iddia edilmesi nedeniyle, duruşmaya gelip bu konuda beyanda bulunması veya diyeceklerini duruşma gününe kadar yazılı olarak bildirmesi gerektiği, mazeretsiz olarak duruşmaya gelmediği ve diyeceklerini yazılı olarak bildirmediği takdirde tedavi ve denetimli serbestlik tedbirine uymadığı kabul edilerek hakkında cezaya hükmolunabileceği” uyarısı ile birlikte duruşma tarihi ve saati yazılarak sanığa tebliğ edilmesi gerektiği gözetilmeden, belirtilen nitelikte uyarıyı içeren davetiye tebligatı yapılmadan ya da sanık dinlenmeden mahkûmiyet hükmü kurulması,
+2- Kabule göre, sanığın tekerrüre esas kabul edilen adli sicil kaydına göre Tarsus 4. Asliye Ceza Mahkemesinin 2009/224 esas, 2011/525 karar sayılı mala zarar verme suçu hakkında hükümden sonra 02.12.2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri düzenlenmiş ve sanığa isnat edilen TCK’nın 151/1. maddesi kapsamındaki mala zarar verme suçunun uzlaştırma kapsamında bulunduğu ve uyarlama yargılaması yapılmadan bu aşamada tekerrüre esas alınamayacağının gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA, 20/06/2019 tarihinde oybirliğiyle karar verildi.
