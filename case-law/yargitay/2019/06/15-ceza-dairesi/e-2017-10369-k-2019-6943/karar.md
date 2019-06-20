@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2017/10369 E. , 2019/6943 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma (değişen suç vasfına göre hizmet nedeniyle güveni kötüye kullanma)
+HÜKÜM : TCK’nın 155/2, 168/1, 52/2-4 ve 50/1-a maddeleri uyarınca mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, şikayetçiden kiraladığı aracı kira süresi sona erdiği halde, iade etmeyip uhdesinde tuttuğu, bu suretle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda;
+Suça konu aracın, TCK'nın 155/2 maddesinde tanımlanan mahiyette bir hizmet veya meslek dolayısıyla sanığa tevdii ve teslim edilmemiş olması sebebiyle, sanığın şikayetçiden toplam iki gün süre ile kullanmak üzere teslim aldığı suça konu aracı kira süresi sona ermesine rağmen iade etmemesi şeklinde sübut bulan eyleminin, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaştırma kapsamında kalan ve TCK'nın 155/1 maddesinde düzenlenen güveni kötüye kullanma suçunu oluşturduğu, bu suçun soruşturulması ve kovuşturulmasının şikayete tabi olduğu, şikayetçinin 17/09/2015 tarihli celsede alınan beyanında sanık hakkındaki şikayetinden vazgeçtiği dikkate alındığında, sanığın şikayetten vazgeçmeyi kabul etmesi halinde CMK 223/8. maddesi gereği düşme kararı verilmesi gerektiği gözetilerek, 5237 sayılı TCK’nın 73/6. maddesi gereğince şikayetten vazgeçmeyi kabul edip etmediği hususunda sanığın beyanı saptanarak, sonucuna göre hukuki durumunun değerlendirilmesi gerekirken, suç vasfında hataya düşülmek suretiyle hizmet nedeniyle güveni kötüye kullanma suçundan mahkumiyetine hükmedilmesi,
+Kabule göre de;
+1-Sanık hakkında hüküm kurulurken TCK’nın 168/1 maddesi uyarınca etkin pişmanlık hükümlerinin uygulandığı sırada temel hapis cezasından 2/3 oranında indirim yapıldığı halde, 5 gün olarak belirlenen temel gün para cezasından da aynı oranda indirim yapılması gerektiğinin gözetilmemesi,
+2- Adli sicil kaydına göre tekerrüre esas sabıkası bulunan sanık hakkında 5237 sayılı TCK'nın 58. maddesi uyarınca mükerrirlere özgü infaz rejiminin uygulanmaması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca hükmün BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca ceza miktarı bakımından sanığın kazanılmış haklarının saklı tutulmasına, 20/06/2019 tarihinde oybirliğiyle karar verildi.
