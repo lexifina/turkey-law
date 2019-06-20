@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2019/306 E. , 2019/746 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki "lisans sözleşmesinin feshi ile cezai şart alacağının tahsili " davasından dolayı, bozma kararı üzerine direnme yoluyla Antalya 2. Asliye Ticaret Mahkemesince verilen 10.10.2014 tarihli ve 2014/310 E, 2014/422 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 20.12.2018 tarihli ve 2017/11-113 E., 2018/1994 K. sayılı kararın karar düzeltme yoluyla incelenmesi davacı vekili tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulunun bozma kararında yer alan açıklamalara göre 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanun’un 442/3. ve 4421 sayılı Kanun’un 4/b-1 maddeleri gereğince takdiren 370,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, karar düzeltme harcı peşin alındığından harç alınmasına yer olmadığına, 20.06.2019 tarihinde oy birliği ile kesin olarak karar verildi.
