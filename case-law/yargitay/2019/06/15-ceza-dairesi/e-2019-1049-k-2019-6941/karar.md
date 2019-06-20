@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2019/1049 E. , 2019/6941 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/1, 62, 50/1-a, 52/2-4 maddeleri uyarınca mahkumiyet
+
+Güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılanın, adına kayıtlı olan ... plakalı aracının hurdaya ayrılması için gereken işlemleri yapmak üzere 08/09/2011 tarihinde sanığa,...Noterliği'nden vekaletname verdiği ve aracını teslim ettiği; ancak sanığın söz konusu aracı hurdaya çıkarmadığı gibi, bu durumdan katılanı haberdar da etmediği, bu durumun yaklaşık 3 yıldır devam ettiği, söz konusu aracın vergi borcunun çıkması nedeniyle katılanın durumdan haberdar olduğu, bu surette sanığın güveni kötüye kullanma suçunu işlediği iddia ve kabul olunan somut olayda,
+Sanığa yüklenen ve TCK’nun 155/1. madde de düzenlenen “güveni kötüye kullanma” suçunun takibinin şikayete bağlı bulunduğu, TCK 73. maddesinde de şikayet süresinin “fiil ve failin öğrenildiği günden itibaren 6 ay” olduğu ve şikayetin süresi içerisinde yapılıp yapılmadığının yargılama şartı olarak kabul edildiği, bu açıklamalar ışığında somut olay değerlendirildiğinde, katılanın sanığa 08/09/2011 tarihinde dava konusu aracın hurda işlemlerini yapması için noterde vekaletname verdiği, vekaletname verildiği tarih itibariyle de araca ait vergi borcunun mevcut olduğu taraflar arasındaki ihtilaf durumunun yaklaşık 3 yıldır devam ettiği, katılanın altı aylık şikayet süresi geçtikten sonra araca ait vergi borcu olduğunu öğrenmesi üzerine sanık hakkında şikayetçi olduğuna dair müracaatı ve beyanı dikkate alınarak şikayetin süresinde yapılmadığı gerekçesiyle kamu davasının düşmesine karar verilmesi gerektiği gözetilmeden, yargılamaya devam etmek suretiyle yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’ un 321. maddesi uyarınca hükmün BOZULMASINA, 20/06/2019 tarihinde oybirliğiyle karar verildi.
