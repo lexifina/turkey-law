@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/10078 E. , 2019/4698 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucunda, ... İlçesi Gümüldür Köyü çalışma alanında bulunan 2398 ada 2 parsel sayılı 151,00 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa’nın 2/B maddesi uyarınca orman sınırları dışına çıkartıldığı ve üzerindeki su basmanının dava dışı ...’e ait olduğu şerhi verilmek suretiyle Hazine adına tespit ve tescil edilmiş, daha sonra gerçekleşen güncelleme işlemiyle de beyanlar hanesindeki şerhin iptal edilerek yerine “parsel üzerindeki su basmanı ... kızı ...’a aittir” şerhinin yazılmasına karar verilmiştir. Davacı ... Belediye Başkanlığı vekili, güncelleme çalışmaları yapılırken kendilerine haber verilmediği ve çekişmeli taşınmazın imar planında belediye hizmet alanı olarak ayrıldığı gerekçesiyle, Belediye lehine kullanıcı şerhi verilmesi istemiyle dava açmıştır. Müdahil ..., davalı ...’un taşınmaz üzerindeki tüm haklarını kendisine devrettiğini ileri sürerek davalı taraf yanında davaya katılmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına,yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 24.06.2019 gününde oybirliği ile karar verildi.
