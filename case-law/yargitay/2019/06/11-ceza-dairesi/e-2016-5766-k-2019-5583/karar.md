@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2016/5766 E. , 2019/5583 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri ibraz etmeme ve sahte fatura düzenleme
+HÜKÜM : Mahkumiyet
+
+1- Sanık hakkında defter ve belge ibraz etmeme suçundan verilen mahkumiyet hükmünün incelenmesinde;
+Suç tarihinin 26.10.2011 olarak mahkemesince düzeltilmesi ve 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamada Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 esas ve 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılama sürecindeki işlemlerin hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen görüşler ile delillerin gerekçeli kararda gösterilip tartışılarak değerlendirildiği, vicdanî kanının deliller ve dosyadaki bilgilerle uyumlu olarak kesin verilere dayandırıldığı, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, fiile uyan suç tipi ile yaptırımların doğru biçimde belirlenip uygulandığı, kurulan hükümde bir aykırılık bulunmadığı anlaşılmış; sanık müdafiinin temyiz nedenleri yerinde görülmemiş olduğundan, hükmün ONANMASINA,
+2- Sanık hakkında sahte fatura düzenleme suçundan kurulan mahkumiyet hükmünün incelenmesinde;
+Aynı takvim yılı içinde birden fazla sahte fatura düzenleme eyleminin zincirleme suç oluşturduğu ve sanık hakkında TCK'nin 43. maddesi hükümlerinin uygulanması gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni sayılmamış; suç tarihinin 28.02.2011 olarak mahkemesince düzeltilmesi ve 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen diğer temyiz nedenlerinin reddine; ancak:
+Sanık hakkında, sahte fatura düzenleme suçundan hüküm kurulurken, uygulanan kanun maddesinin 213 sayılı VUK'nin 359/b maddesi yerine aynı Kanun'un 359/b-1 maddesi olarak yanlış gösterilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, sanık hakkında kurulan hüküm fıkrasından 359/b-1 ibaresinin çıkartılarak yerine "359/b" ibaresinin eklenmesi suretiyle eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 24.06.2019 tarihinde oy birliği ile karar verildi.
