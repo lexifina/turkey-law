@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2019/3924 E. , 2019/5516 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Beraat
+
+Sanığın Gaziantep 2. Asliye Ceza Mahkemesinin 18.04.2017 tarihli, 2016/123 esas ve 2017/272 karar sayılı ilamı ile mühür bozma suçundan TCK'nin 203/1, 62, 52/2, 52/4. maddeleri uyarınca 3000 TL adli para cezası ile cezalandırılmasına müteakip Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 02.11.2017 tarih ve 2017/9535 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığınca düzenlenen 10.11.2017 tarih ve KYB-2017/62475 sayılı ihbarnamesi üzerine 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca kanun yararına bozma isteminde bulunulduğu, Yargıtay 11. Ceza Dairesinin 04.12.2017 tarih ve 2017/16099-8501 sayılı kararıyla "...ihbarnamedeki kanun yararına bozma istemi yerinde görüldüğünden, Gaziantep 2. Asliye Ceza Mahkemesinin 18.04.2017 tarihli, 2016/123 esas ve 2017/272 karar sayılı hükmünün CMK'nın 309. maddesi uyarınca BOZULMASINA, bozma nedenine göre aynı maddenin 4. fıkrasının (d) bendi uyarınca karar verilmesi mümkün görüldüğünden, yüklenen suç unsurları itibariyle oluşmadığından sanığın beraatine, cezanın çektirilmemesine…..." karar verildiği ve Yargıtay Cumhuriyet Başsavcılığınca itiraz edilmeksizin kesinleştiği halde, mahkeme tarafından yeniden duruşma açılıp 24.05.2018 tarih ve 2018/84-344 sayı ile verilen hükmün “yok hükmünde” olduğu ve temyizen incelenecek hüküm bulunmadığı cihetle, dosyanın incelenmeksizin mahalline İADESİNE, 24.06.2019 tarihinde oy birliği ile karar verildi.
