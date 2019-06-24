@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/2472 E. , 2019/7652 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : İstinaf başvurusunun esastan reddi
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, İstanbul Bölge Adliye Mahkemesi 19. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 21/02/2017 tarih, 2017/558 - 2017/585 sayılı "istinaf başvurusunun esastan reddine" ilişkin kararı davacı vekili ve davalı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin tüm, davalı vekilinin sair itirazlarının reddine, ancak;
+Maddi tazminatın, davacının haksız tutuklu döneme ilişkin net asgari ücret üzerinden hesaplanan ‘’16.887,56’’ TL yerine, hatalı bilirkişi raporuna dayanılarak ‘’17.123,42’’ TL olarak tayin edilmesi suretiyle, davacı lehine fazla maddi tazminata hükmolunması,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5271 sayılı CMK'nın 303/1. maddesi gereğince BOZULMASINA; ancak yeniden yargılama yapmayı gerektirmeyen bu hususun aynı madde uyarınca düzeltilmesi mümkün bulunduğundan, davacı lehine hükmolunan maddi tazminat miktarının 16.887,56 TL ye indirilmesi suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK, İstanbul Bölge Adliye Mahkemesi 19. Ceza Dairesi'nin 21/02/2017 tarihli ve 2017/558 Esas, 2017/585 Karar sayılı kararına karşı yapılan temyiz isteminin isteme uygun olarak 5271 sayılı CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE; 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 8. maddesi ile değişik 304/1. maddesi uyarınca, dosyanın gereği için İnegöl Ağır Ceza Mahkemesi'ne; kararın bir örneğinin de İstanbul Bölge Adliye Mahkemesi 19. Ceza Dairesi'ne iletilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na GÖNDERİLMESİNE; 24/06/2019 tarihinde oybirliğiyle karar verildi.
