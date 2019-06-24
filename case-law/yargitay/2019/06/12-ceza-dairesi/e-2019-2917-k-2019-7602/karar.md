@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2019/2917 E. , 2019/7602 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : CMK'nın 231/11. maddesi uyarınca açıklanan TCK'nın 89/1, 89/2-b, 62, 53/1. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taksirle yaralama suçundan sanık hakkında yapılan yargılama sonucunda, 5237 sayılı Türk Ceza Kanununun 89/1, 89/2-b, 62. maddeleri gereğince 3 ay 22 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Erzurum 3. Sulh Ceza Mahkemesinin 28/12/2011 tarihli ve 2011/101 esas 2011/1159 karar sayılı kararının 29/02/2012 tarihinde kesinleşmesini müteakip sanığın denetim süresi içerisinde 25/03/2014 tarihinde “hakaret” suçunu işlediği ve Erzurum 7. Asliye Ceza Mahkemesinin bu suçtan sanığın kesin olarak mahkumiyetine karar verdiği,ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Erzurum 7. Asliye Ceza Mahkemesinin 14.05.2015 tarihli, 2014/999 esas, 2015/376 sayılı kararını kapsayan dosya incelendi;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine, ancak;
+TCK'nın 53/1-3. maddesindeki hak yoksunluklarının taksirli suçlarda uygulama olanağı bulunmadığı gözetilmeden anılan madde ile hak yoksunluğuna hükmedilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının TCK'nın 53/1-2. maddesinin uygulanmasına ilişkin 6. bendinin karardan çıkartılması diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 24.06.2019 tarihinde oybirliğiyle karar verildi.
