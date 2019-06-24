@@ -1,0 +1,12 @@
+9. Hukuk Dairesi 2017/24688 E. , 2019/14065 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK (İŞ) MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+YARGITAY KARARI
+
+Gerekçeli karar başlığında dava tarihinin 05.04.2010 yerine 16.12.2013 olarak yazılması mahallinde düzeltilebilir maddi hata kabul edilmiştir.
+Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere, kararın bozmaya uygun olmasına ve özellikle, davacı vekilinin kısmi dava açtığının, taleplerini ıslah dilekçesi ile artırdığının, ancak ıslah ettiği miktarlara faiz yürütülmesini talep etmediğinin, Mahkemece dava dilekçesinde faiz talep edilmekle birlikte ıslah ile istenilen miktarlara faiz talep edilmediği halde ıslah ile artırılan kısımlara da faiz yürütüldüğünün, Mahkemenin bu uygulaması Dairemizin " ıslah edilen miktarlar açısından faiz talep edilmemesi halinde ıslah ile artırılan miktarlara faiz yürütülemeyeceği " şeklindeki kökleşmiş içtihadına aykırı ise de, karardan sonra bu konu ile ilgili olarak yapılan içtihadı birleştirme talebi üzerine Yargıtay İçtihatları Birleştirme Büyük Genel Kurulunca 24.05.2019 günü yapılan toplantıda:
+“Bir miktar para alacağının faizi ile birlikte tahsiline karar verilmesinin talep edildiği kısmî davada, dava konusu miktarın kısmî ıslahla faiz talebi belirtilmeksizin arttırılması halinde, arttırılan miktar bakımından dava dilekçesindeki faiz talebine bağlı olarak faize hükmedileceği" yönünde karar verildiğinin, Yargıtay Kanunu' nun 45/5. maddesi “ İçtihadı birleştirme kararlarının benzer hukuki konularda Yargıtay Genel Kurullarını, Dairelerine ve Adliye Mahkemelerini bağlayacağı “ hükmünü içerdiğinin, Yargıtay Kanunu' nun 45/5. maddesi karşısında, "...ıslahta faiz istenilmese dahi dava dilekçesindeki faiz talebine bağlı olarak faize hükmedilmesinin..." zorunlu hale geldiğinin, bu nedenle Mahkemece ıslah ile artırılan miktarlara faiz yürütülmesinde usule aykırılık olmadığının anlaşılmasına göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul, yasa ve YİBK. na uygun olan kararın bu gerekçe ile ONANMASINA, aşağıda yazılı temyiz giderinin ilgilisine yükletilmesine, 24.06.2019 tarihinde oybirliği ile karar verildi.
