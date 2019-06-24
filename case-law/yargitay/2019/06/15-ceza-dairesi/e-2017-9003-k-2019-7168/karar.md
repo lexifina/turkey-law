@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/9003 E. , 2019/7168 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma, banka veya kredi kartının kötüye kullanılması
+HÜKÜM : TCK’nın 155/2, 43/1, 62, 52, 53. maddeleri gereğince mahkumiyet
+TCK’nın 245/1, 43/1, 62, 52, 53. maddeleri gereğince mahkumiyet (5 kez)
+
+Hizmet nedeniyle güveni kötüye kullanma ve banka veya kredi kartının kötüye kullanılması suçlarından sanığın mahkumiyetine ilişkin hükümler sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Hükmolunan ceza miktarlarına nazaran sanık müdafiinin duruşmalı inceleme taleplerinin 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 318. maddesi uyarınca reddine karar verilerek yapılan incelemede;
+Katılan ...'un, ... finans şirketinin sahibi ve... Sigorta şirketinin yetkili acentası olduğu, sanığa zorunlu mali sigortacılık yapma konusunda tali bayilik verdiği, bir süre çalıştıkları ancak sonra sanığın aralarındaki anlaşmaya aykırı olarak müşterilerden nakit para aldığı veya müşterilerden aldığı kredi kartlarından fazla çekim yaptığı, mağdur ...'nin kredi kartının 34 kez çekim yapılmak suretiyle 5.783,83 TL, mağdur ...'in kredi kartından 21 kez çekim yapılmak suretiyle 1.103,89 TL, mağdur ...'ın kredi kartından 30 kez çekim yapmak suretiyle 4.173,94 TL, mağdur ...'un kredi kartından 12 kez çekim yapmak suretiyle 2.914,24 TL yine mağdur ...'ın kredi kartından 323,63 TL fazla çekim yapıldığı, bu haliyle sanığın birçok kez tekrarlamak suretiyle katılana yönelik olarak zincirleme şekilde hizmet nedeniyle güveni kötüye kullanmak suçundan ve mağdurlara yönelik olarak zincirleme şekilde kredi kartının kötüye kullanılması suçunu işlediği iddia olunan olayda; sanığın savunması, katılan, müşteki ve tanıkların beyanları, bilirkişi raporları ile tüm dosya kapsamında sanığın üzerine atılı suçları işlediğine ilişkin mahkemece verilen mahkumiyet hükümleri ve uygulamalarında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın atılı suçları işlemediğine, lehe hükümlerin uygulanmadığına yönelik sanık müdafinin temyiz itirazlarının reddi ile hükümlerin ONANMASINA, 24/06/2019 tarihinde oybirliğiyle karar verildi.
