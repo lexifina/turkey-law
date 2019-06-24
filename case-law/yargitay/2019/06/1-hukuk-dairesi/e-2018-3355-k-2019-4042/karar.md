@@ -1,0 +1,9 @@
+1. Hukuk Dairesi 2018/3355 E. , 2019/4042 K.
+
+"İçtihat Metni"MAHKEMESİ:BÖLGE ADLİYE MAHKEMESİ 2. HUKUK DAİRESİ
+DAVA TÜRÜ: TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada;Davacılar, mirasbırakanları ...’nun maliki olduğu 6 parsel sayılı taşınmazdaki 17 numaralı bağımsız bölümü ... 4. Noterliği’nin 19.12.1997 tarihli ölünceye kadar bakma akdi ile davalıya devrettiğini, davalının da anılan taşınmazı adına tescil ettirdiğini, davalı ...’nün 17 yıl boyunca sözleşme yükümlülüklerini yerine getirmediğini, ihlal ettiğini, mirasbırakanlarına bakmadığını ileri sürerek, akdin feshi ile çekişmeli bağımsız bölümün tapu kaydının iptali ile miras payları oranında adlarına tescilini istemişler, ıslahla mirasbırakanları ile davalı arasında akdedilen ölünceye kadar bakma sözleşmesinin mirasbırakanın sağlığında fesh olunduğunun tespiti ile payları oranında iptal tescil isteğinde bulunmuşlardır. Davalı, iddialarının doğru olmadığını,akdin yükümlülüklerini yerine getirdiğini ve ölünceye kadar mirasbırakan ile ilgilendiğini belirterek davanın reddini savunmuştur. Mahkemece, bakım borçlusunun edimini yerine getirmediği iddiasıyla sözleşmenin feshini isteme hakkının bakım alacaklısına ait olduğu gerekçesiyle davanın reddine ilişkin olarak verilen karara karşı davacılar vekilinin istinaf başvurusu ... Bölge Adliye Mahkemesi 2.Hukuk Dairesi tarafından esastan reddedilmiştir.
+Karar, davacılar vekili tarafından süresinde temyiz edilmiş olmakla, Tetkik Hakimi ...’un raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp, düşünüldü.
+-KARAR-
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre; davacıların yerinde bulunmayan temyiz itirazının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı 8.50.TL. bakiye onama harcının temyiz eden davacılardan alınmasına, 24/06/2019 tarihinde oybirliğiyle karar verildi.
