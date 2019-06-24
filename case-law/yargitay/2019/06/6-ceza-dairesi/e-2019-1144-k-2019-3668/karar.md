@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2019/1144 E. , 2019/3668 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf isteminin esastan reddi
+
+İstanbul Anadolu 9. Ağır Ceza Mahkemesinin 03.10.2017 gün ve 2017/216 Esas, 2017/317 Karar sayılı ilamı ile, sanık ... hakkında, nitelikli yağma suçundan verilen mahkumiyet hükmüne karşı, sanık savunmanının CMK'nin 272 ve müteakip maddeleri uyarınca istinaf kanun yoluna başvurması üzerine; İstanbul Bölge Adliye Mahkemesi 14. Ceza Dairesince dosya üzerinden yapılan inceleme sonucunda; 10.01.2019 günlü ve 2019/114 Esas, 2019/28 sayılı karar ile; “istinaf başvurusunun esastan reddi”ne karar verildiği; anılan karara karşı, sanık ... ve savunmanı tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen kararda, hukuka aykırılık bulunmadığından, sanık ve savunmanının temyiz itirazlarının CMK'nın 302/1. maddesi gereğince reddiyle, İstanbul Bölge Adliye Mahkemesi 14. Ceza Dairesinin 10.01.2019 gün ve 2019/114 Esas, 2019/28 Karar sayılı esastan red hükmünün tebliğnameye uygun olarak ONANMASINA, CMK'nin 7165 sayılı Kanun ile değişik 304. maddesi gereğince, dosyanın İstanbul Anadolu 9. Ağır Ceza Mahkemesine; kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 14. Ceza Dairesine gönderilmesine, 24/06/2019 tarihinde oy birliğiyle karar verildi.
