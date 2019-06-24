@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/10794 E. , 2019/7132 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm; katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılan şirkete alım, satım, tahsilat ve depo sorumlusu olarak çalışan sanığın, şirket adına katılan ...’ya satacağı hurda demir karşılığında avans olarak toplamda 12.000 TL almasına rağmen ...’e hurda malları vermediği gibi aldığı para konusunda şirketi de bilgilendirmeyerek uhdesine geçirmek suretiyle atılı suçu işlediği iddia olunan olayda;
+Katılan ...’in alınan beyanında katılan şirketten uzun yıllardır hurda malzeme aldığını önce avans olarak para verdiğini karşılığında avans fişi aldığını daha sonra da malları aldığını yine sanığa farklı tarihlerde toplamda 12.000 TL verdiğini ancak sanığın sistemde arıza olduğunu belirterek avans fişi vermediği ayrıca kendisine de hurda malzemeleri de vermediğini belirtmiş olması, yine sanık hakkında yapılan incelemede Bursa 11. Asliye Ceza Mahkemesi’nin 26/12/2013 tarih 2013/375 Esas, 2013/798 Karar sayılı ilamında ...’in yetkilisi olduğu firmadan çalıştığı şirket adına tahsil ettiği paraları uhdesine geçirerek ortadan kaybolması nedeniyle hizmet nedeniyle güveni kötüye kullanma suçundan mahkumiyet hükmü kurulmuş olması karşısında sanığın söz dosya ile mevcut dosyamız arasında fiili ve hukuki bağlantı bulunması ve mükerrir ceza verilmesini önlemek amacıyla birleştirilerek kül halinde sanığın eylemlerinin TCK’nın 43/1. maddesi gereğince zincirleme şekilde hizmet nedeniyle güveni kötüye kullanma suçundan mahkumiyet hükmü kurulması gerekirken yazılı şekilde beraat hükmü kurulması,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, hükmün BOZULMASINA, 24/06/2019 tarihinde oybirliğiyle karar verildi.
