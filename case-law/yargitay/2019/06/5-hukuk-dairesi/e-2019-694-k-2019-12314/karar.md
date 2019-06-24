@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2019/694 E. , 2019/12314 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün ONANMASI hakkında Daireden çıkan kararı kapsayan 22/10/2018 gün ve 2017/17124 Esas - 2018/18275 Karar sayılı ilama karşı davalı vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+- K A R A R -
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkin davanın kabulüne dair hüküm taraf vekillerinin temyizi üzerine Dairemizce Onanmış, bu karara karşı davalı vekilince karar düzeltme isteminde bulunulmuştur.
+Davalı vekilinin temyiz harcı yatırarak temyiz isteminde bulunduğu ancak Dairemiz ilamın da maddi hata sonucu sadece davacı idare vekilinin temyiz ettiği ve kamulaştırılan kısmın talep gibi davacı idare adına tesciline karar verildiği halde terkinine karar verildiği yazılı olduğundan, davalı vekilinin karar düzeltme isteminin bu yönden kabulü ile Dairemizin 22.10.2018 gün ve 2017/17124 esas-2018/18275 karar sayılı ilamının kaldırılmasına karar verildikten sonra yapılan incelemede;
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Arazi niteliğindeki ... Köyü ... parsel sayılı taşınmaza gelir metodu esas alınarak değer biçilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine, dava konusu taşınmazın davalı adına olan tapu kaydının iptali ile davacı idare adına tesciline karar verilmesinde bir isabetsizlik görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün ONANMASINA, davalıdan peşin alınan temyiz ve karar düzeltme harçlarının istenildiğinde iadesine ve peşin alınan temyize başvurma harcının Hazineye irad kaydedilmesine, 24/06/2019 gününde oybirliğiyle karar verildi.
