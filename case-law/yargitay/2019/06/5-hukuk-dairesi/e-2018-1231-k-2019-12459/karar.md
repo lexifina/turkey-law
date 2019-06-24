@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2018/1231 E. , 2019/12459 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan yapı bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 5. Hukuk Dairesince istinaf isteminin kısmen kabulü ile HMK'nun 353/1-b-3 maddesi uyarınca esas hakkında yeniden karar verilmesine dair verilen yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan yapı bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince kamulaştırmasız el atma nedeniyle tazminat davasının kabulüne ilişkin olarak verilen karara karşı, davalı idare vekilince yapılan istinaf buşvurusunun kabulü ile HMK'nun 353/1-b-3 maddesi uyarınca esas hakkında karar verilmesine ilişkin olarak ... Bölge Adliye Mahkemesinin 5. Hukuk Dairesince verilen hüküm, taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; davacılara ait yapıya davalı idarece el atıldığının kabulü ile Bayındırlık Birim Fiyatları esas alınıp yapranma payı düşülmek suretiyle yapı ve ecrimisil bedeline hükmedilmesine ilişkin ilk derece mahkemesinden verilen karara karşı davalı idarece yapılan istinaf başvurusunun ecrimisile yönelik olarak kısmen kabul edilerek 6100 sayılı HMK’nun 353/1-b-3 maddesi uyarınca yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK 370. maddesi gereğince ONANMASINA, davalı idareden aşağıda yazılı kalan harcın alınmasına, davacıdan peşin alınan temyiz ve tarafların temyize başvurma harçlarının Hazineye irad kaydedilmesine, 24/06/2019 gününde oybirliğiyle karar verildi.
