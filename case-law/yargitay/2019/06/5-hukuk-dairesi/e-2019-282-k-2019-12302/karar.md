@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2019/282 E. , 2019/12302 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 25/10/2018 gün ve 2018/6107 Esas - 2018/19003 Karar sayılı ilama karşı davacı idare vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+- K A R A R -
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemli davada, mahkemece uyulan bozma kararı üzerine davanın kabulüne dair verilen hüküm taraf vekillerinin temyizi üzerine Dairemizce Onanmış, bu karara karşı davacı idare vekilince karar düzeltme isteminde bulunulmuştur.
+Bozma öncesinde tespit edilen bedel ile acele kamulaştırma bedeli farkına ilk karar tarihine kadar, bozma sonrası tespit edilen fark bedele ikinci karar tarihine kadar yasal faiz işletilmesi gerekirken, bozma sonrası tespit edilen bedel ile acele kamulaştırma fark bedeline faiz işletilmesine karar verildiği bu defa yapılan incelemede anlaşılmakla, davacı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 25/10/2018 gün 2018/6107-2018/19003 E/K sayılı Onama kararının kaldırılmasına karar verildikten sonra yapılan incelemede;
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+Mahkemece uyulan bozma ilamı uyarınca inceleme ve işlem yapılarak davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Davalı vekilinin tüm, davacı idare vekilinin ise aşağıdaki bent dışında kalan sair temyiz itirazları bozma ile kesinleşen yönlere ilişkin olduğundan yerinde değildir. Ancak;
+Bozma öncesinde tespit edilen bedel ile acele kamulaştırma farkına ilk karar tarihine kadar, bozma sonrası tespit edilen fark bedele ikinci karar tarihine kadar yasal faiz işletilmesi gerekirken, bozma sonrası tespit edilen bedel ile acele kamulaştırma fark bedeline faiz işletilmesine karar verilmesi,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının; 1 nolu bendinin 2. paragrafındaki (tespitine) kelimesinden sonra gelen kısmın hükümden çıkartılmasına, yerine (bozma öncesinde tespit edilen bedel ile acele kamulaştırma bedeli farkı 6.056,25 TL'ye 27.06.2015'den ilk karar tarihi olan 06.07.2015 tarihine kadar, bozma sonrası tespit edilen fark bedel 46.842,95 TL'ye 27.06.2015'den ikinci karar tarihi olan 23.02.2018 tarihine kadar yasal faiz işletilmesine,) ibaresinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davalıdan peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 24/06/2019 gününde oybirliğiyle karar verildi.
