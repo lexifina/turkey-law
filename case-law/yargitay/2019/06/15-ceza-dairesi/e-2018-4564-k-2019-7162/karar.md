@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2018/4564 E. , 2019/7162 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : TCK.nın 155/1, 62, 52, 50/1-a maddeleri gereğince mahkumiyet
+
+Güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dairemizin bozma ilamı doğrultusunda dosyanın uzlaştırma bürosuna gönderildiği, ancak; uzlaştırmanın sağlanamadığı belirlenerek yapılan incelemede;
+Sanığın birkaç günlük işinin olduğunu söyleyerek katılanın aracını aldığı, ancak belirttiği süre geçmesine rağmen aracı iade etmeyerek, güveni kötüye kullanma suçunu işlediği iddia edilen olayda; sanık savunmaları, katılan beyanları, tanık anlatımları, uzlaştırmanın sağlanamadığına dair rapor ve dosya kapsamı birlikte değerlendirildiğinde; Ceza Muhakemesinde Uzlaştırma Yönetmeliği’nin 7/12. maddesinde yer alan, "Resmî mercilere beyan edilmiş olup da soruşturma veya kovuşturma dosyasında yer alan adreste bulunmama veya yurt dışında olma ya da başka bir nedenle mağdura, suçtan zarar görene, şüpheliye, sanığa veya kanunî temsilcisine ulaşılamaması hâlinde soruşturma veya kovuşturma konusu suçla ilgili uzlaştırma yoluna gidilmez."; hükmü gereğince sanığa sorgusunda bildirdiği ve aynı zamanda MERNİS’te kayıtlı adresine uzlaştırma teklif formunun tebliğe çıkarıldığı, ancak tebliğ edilemediğinden uzlaştırmanın sağlanamadığının anlaşılması karşısında; uzlaştırma işlemlerinin usulüne uygun gerçekleştirilmediği yönündeki tebliğnamedeki düşünceye iştirak edilmeksizin, güveni kötüye kullanma suçunu işlediğinin sabit olduğu gerekçesine dayanan mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın eksik inceleme ve hükmün kanuna aykırı olduğu gerekçesine ilişkin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 24/06/2019 tarihinde oybirliğiyle karar verildi.
