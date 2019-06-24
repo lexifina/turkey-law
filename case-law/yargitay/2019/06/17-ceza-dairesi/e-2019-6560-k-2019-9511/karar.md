@@ -1,0 +1,8 @@
+17. Ceza Dairesi 2019/6560 E. , 2019/9511 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Besni Asliye Ceza Mahkemesinin 2017/437 Esas ve 2017/458 Karar sayılı ilamı ile hırsızlık ve konut dokulmazlığının ihlali suçlarından verilen mahkumiyet hükümlerine karşı, sanık ve sanık müdafiinin CMK'nın 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Gaziantep Bölge Adliye Mahkemesi 6. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 30.01.2018 gün, 2018/147 Esas, 2018/189 Karar sayılı "Esastan Red" kararına karşı, sanık müdafiinin temyizi üzerine Yargıtay 17. Ceza Dairesinin 02/07/2018 tarih, 2018/2737 Esas ve 2018/9693 Karar sayılı ilamı ile bozulması üzerine, Gaziantep Bölge Adliye Mahkemesi 6. Ceza Dairesince duruşma açılarak yapılan yargılama sonucu verilen 16.01.2019 gün, 2018/3044 Esas, 2019/94 Karar sayılı "Mahkumiyet" kararına karşı, sanık ve müdafii tarafından usulüne uygun olarak açılan temyiz davası incelenip görüşüldü;
+Sanık ... müdafiinin 30/01/2019 tarihinde süre tutum içeren temyiz dilekçesi verdiği, CMK'nun 293/2 hükmü çerçevesinde sanık müdafiine gerekçeli kararın tebliğ edildiğine dair belgeye rastlanılmadığı, savunma hakkına atfedilen önem ve savunma hakkının kısıtlanmaması bakımından gerekçeli kararın sanık ... müdafiine usulüne uygun olarak tebliği ile müdafii sunarsa temyiz dilekçesi de eklenerek gerektiğinde ek tebliğname de düzenlenerek, incelenmek üzere dairemize gönderilmesi için dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE, 24.06.2019 tarihinde oy birliğiyle karar verildi.
