@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/5129 E. , 2019/5581 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Beraat
+
+Sanık hakkında sahibi olduğu ... Reklamcılık ve ... Gıda isimli şirketleri adına 2008 ve 2009 takvim yıllarında sahte fatura düzenlendiği iddiasıyla açılan kamu davasında; sanığın şirketlerin ticari faaliyetlerinin gerçek olduğunu ve faturaların sahte olmadığını savunması, ibraz edilen defter ve belgelerden ... Gıda isimli şirketin herhangi bir mal ve hizmet alımında ve satışında bulunmadığı, faturaların kanuni defter kayıtlarında ve verilen beyannamelerde yer almadığı, düzenlediği faturaların şirketin faaliyeti konusu ile uyuşmadığı, ... Reklamcılık isimli şirketin fatura tarihinde faaliyetinin olmadığı, işçi çalıştırmadığı, kira ödemesi yapmadığı tespit edilmiş, mükellef şirket tarafından 30.11.2006 tarihinde gayrifaal olduğunu bildiren dilekçe verilmesine rağmen bu tarihten sonra da fatura düzenlemeye devam ettiğinin tespit edilerek, şirketlerin düzenlediği faturaların mal ve hizmet teslimi olmaksızın düzenlenen sahte faturalar olduğu sonucuna varılmış olması karşısında; “ilgili faturaların alanlarca düzeltme beyannamesi verilerek kayıtlardan çıkarılması karşısında faturaların vergilendirme işleminde kullanımından bahsedilememekte, suçun yasal unsurları itibari ile oluşmadığının anlaşıldığı” şeklindeki isabetsiz gerekçe ile beraatine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 24.06.2019 tarihinde oy birliğiyle karar verildi.
