@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2019/3723 E. , 2019/12454 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik Kamulaştırma Kanununun 10.maddesi uyarınca kamulaştırma bedelinin mahkemece tespiti ve taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik Kamulaştırma Kanununun 10.maddesi uyarınca kamulaştırma bedelinin mahkemece tespiti ve taşınmazın davacı idare adına tescili istemine ilişkindir,
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Arazi niteliğindeki ... Köyü ... ada ... parsel sayılı taşınmaza, gelir metodu esas alınarak değerinin tespit edilmesinde tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalıya ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+2942 sayılı Kamulaştırma Kanununun 10. maddesine 6459 sayılı Yasanın 6. maddesi ile eklenen hüküm uyarınca, dava dört ay içerisinde sonuçlandırılamadığından, Anayasa Mahkemesi’nin 19.12.2013 tarih ve 2013/817 başvuru numaralı 1. Bölüm kararı da göz önüne alınarak, kamulaştırma bedeline 16/04/2015 tarihinden, karar tarihine kadar geçen süre için yasal faiz yürütülmesi gerektiği halde bu usule uyulmadan faize hükmedilmesi,
+Doğru değil ise de, bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının 3 nolu bendinde yer alan (kamulaştırma bedelinin bankaya bloke edildiği tarihten ödeneceği tarihe kadar yasal faiz uygulanmasına) cümlesinin çıkarılmasına, yerine ( tespit edilen kamulaştırma bedeline 16/04/2015 tarihinden, karar tarihi olan 30/12/2015 tarihine kadar geçen süre için yasal faiz yürütülmesine) ibaresinin eklenmesine,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davacı idareden peşin alınan harçların istenildiğinde iadesine, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 24/06/2019 gününde oybirliğiyle karar verildi.
