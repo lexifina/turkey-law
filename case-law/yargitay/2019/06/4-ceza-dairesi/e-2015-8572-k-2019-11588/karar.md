@@ -1,0 +1,9 @@
+4. Ceza Dairesi 2015/8572 E. , 2019/11588 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, mala zarar verme, kasten yaralama, 6136 sayılı Yasaya muhalefet
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvuruların süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Anayasanın 40/2, CMK’nın 232/6 ve 34/2 ile 1412 sayılı CMUK’nın 310. maddeleri gereğince, kararda başvurulacak kanun yolu, süresi, mercii ve şeklinin kuşkuya yer vermeyecek şekilde açıkça gösterilmesi gerektiği halde, katılan sıfatını alabilecek suretle suçtan zarar gören müştekiler ... ve ...'in yokluklarında verilen hükümlerde, adı geçen müştekilerin Silivri L Tipi Kapalı Ceza İnfaz Kurumu'nda bulunmaları sebebiyle, müştekilere, cezaevi kanalıyla da temyiz dilekçesi verilebileceğinin kanun yolu açıklamasında bildirilmemesi suretiyle yanılgı oluşturulduğu, bu haliyle tebliğin yukarıda anılan Kanun maddelerinde öngörülen yöntemlere uygun olarak yapılmadığı ayrıca ceza infaz kurumunda bulunan müşteki ...'e yapılan tebligat sırasında, 5271 sayılı CMK'nın 35/3. maddesine göre, kararın kendisine okunup anlatılması gerektiği halde, gerekçeli kararın tebliğine ilişkin işlemlerin, anılan Kanun maddesine uygun yapılmadığı,
+Anlaşıldığından, sanık ... müdafiinin temyiz davası isteği hakkında şimdilik bir KARAR VERMEYE YER OLMADIĞINA ve dosyanın, halen ceza infaz kurumlarında bulunan müştekiler ... ve ...'e CMK'nın 35/3. maddesine göre, tebliğe konu kararın kendilerine okunup anlatılmak suretiyle tebliğ işlemi gerçekleştirilerek, tebliğ edildiğine dair evrak, verilmesi halinde temyiz dilekçeleri de eklenmek ve EK TEBLİĞNAME DÜZENLENDİKTEN SONRA Dairemize yollanılmak üzere, incelenmeksizin karar mahkemesine GERİ GÖNDERİLMESİNE, 24/06/2019 tarihinde oybirliğiyle karar verildi.
