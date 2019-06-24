@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/37317 E. , 2019/7093 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 62, 53, 52 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Temyiz dışı olan sanıklardan ...'ın, daha önceden tanıdığı ve evlenmek için kadın aradığını bildiği katılan ...'nın yanına giderek kendisine evlenmek için bir kadın bulduğunu beyan ettiği, katılanın da bu kadınla tanışma isteğini söylemesi üzerine temyiz dışı sanık ...'ın diğer sanık ... ile birlikte katılanın evine gittikleri ve burada evlenme konusunda konuşmaya başladıkları, sanık ...'nin katılanla evlenmek için para istediği, ...'nın da bu amaçla 1.000.00 TL parayı sanık ...'ye verdiği, parayı alan ...'nin bir miktarını diğer temyiz dışı sanık...'a verdikten sonra katılan ile sanık ... arasında imam nikahının kıyıldığı, daha sonra sanık ...'nin rahatsızlandığını bahane ederek damadını çağırıp...'ya gittiği ve bir daha da geri dönmediği böylece sanığın dolandırıcılık suçunu işlediğinin iddia edildiği olayda; Dairemizin 11/01/2017 tarih ve 2016/2443 E-2017/149 K sayılı bozma ilamı doğrultusunda uzlaştırma işlemleri yapılmak üzere uzlaşma bürosuna gönderilmesi neticesinde, uzlaştırmanın gerçekleşmediğine dair 08/03/2017 tarihli rapor, sanık savunması, katılan beyanı ve dosya kapsamından sanığın atılı suçu işlediğinin sabit olduğu gerekçesine dayanan mahkemenin mahkumiyet yönünde kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın temyiz itirazlarının reddiyle, hükmün ONANMASINA, 24/06/2019 tarihinde oybirliğiyle karar verildi.
