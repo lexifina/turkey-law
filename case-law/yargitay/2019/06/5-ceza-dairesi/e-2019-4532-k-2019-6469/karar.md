@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2019/4532 E. , 2019/6469 K.
+
+"İçtihat Metni"
+
+5607 sayılı Yasaya muhalefet suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Yozgat 1. Asliye Ceza Mahkemesiyle Erbaa 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıklar ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Yozgat 1. Asliye Ceza Mahkemesinin 2015/519 Esas sayılı davası ile Erbaa 1. Asliye Ceza Mahkemesinin 2016/572 Esas sayılı davasının BİRLEŞTİRİLMESİNE, Yozgat 1. Asliye Ceza Mahkemesinin 06/09/2018 tarih ve 2015/519 E. 2018/653 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Yozgat 1. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 24/06/2019 tarihinde oy birliğiyle karar verildi.
