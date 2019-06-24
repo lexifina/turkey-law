@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2018/4742 E. , 2019/3520 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı Sağlık Bakanlığı aleyhine 17/12/2015 gününde adli yardım talepli olarak verilen dilekçe ile staj eğitimi nedeniyle alacak istenmesi üzerine mahkemece adli yardım talebi kabul edilerek yapılan yargılama sonunda; davanın kabulüne dair verilen 25/04/2018 günlü kararın Yargıtayca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, staj eğitimi nedeniyle alacak istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Mahkemenin 08/01/2016 gün, 2015/981 esas, 2016/47 karar sayılı ilk kararı, Dairemizin 09/11/2016 gün, 2016/9807 esas, 2016/10991 karar sayılı ilamıyla bozulmuştur. Bozmaya uyulduktan sonra yapılan yargılama sırasında 15/03/2018 tarihli ıslah dilekçesiyle davacı tarafından dava değeri arttırılmıştır.
+Mahkemece, dava ve ıslah dilekçeleri gözetilerek davanın kabulüne karar verilmiştir.
+Islah, iddia ve savunmanın genişletilmesi ve değiştirilmesi yasağının istisnası olup 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 83 ve devamı maddelerinde, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 176 ve devamı maddelerinde düzenleme altına alınmıştır. Her iki Kanunda da ıslahın tahkikatın bitimine kadar yapılması gerektiği öngörülmüş, 04/02/1948 tarih ve 1944/10-1948/3 sayılı İçtihadı Birleştirme Kararı ile de bozmadan sonra ıslah yapılamayacağı kabul edilmiştir. Şu durumda eldeki davada; bozma kararından sonra yapılan ıslah ile arttırılan istemin kabulü yasal düzenlemeye ve İçtihadı Birleştirme kararına aykırıdır. Karar, açıklanan nedenle yerinde görülmemiş ve bozmayı gerektirmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda gösterilen nedenlerle BOZULMASINA, bozma nedenine göre davalının diğer temyiz itirazlarının bu aşamada incelenmesine yer olmadığına 24/06/2019 gününde oy birliğiyle karar verildi.
