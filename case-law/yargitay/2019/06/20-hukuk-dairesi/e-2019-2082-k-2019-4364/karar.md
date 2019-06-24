@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2019/2082 E. , 2019/4364 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davada ... 2. Asliye Hukuk ile ... 9. Asliye Hukuk ve ... 3. Asliye Hukuk Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile dosyada son karar Bölge Adliye Mahkemelerinin faaliyete geçmesinden sonra verilmiş ise de iki farklı Bölge Adliye Mahkemesinin yargı çevresinde kalan mahkemelerce karşılıklı olarak yetkisizlik kararı verilmiş olması ve 5235 sayılı Kanunun 36/3. maddesi gereğince Bölge Adliye Mahkemeleri hukuk dairelerinin görevinin yargı çevresi içerisinde bulunan adlî yargı ilk derece hukuk mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, taşınmaz alım satım kaynaklı alacak istemine ilişkindir.
+... 2. Asliye Hukuk Mahkemesince, "...yerleşim yeri adresinin "davalının dava tarihi itibari ile yerleşim yerinin ..." olduğu..." gerekçesiyle yetkisizlik kararı vermiştir.
+... 9. Asliye Hukuk Mahkemesince ise, "...davalının yerleşim yeri olan ...." olduğu..." gerekçesiyle yetkisizlik kararı verilmiştir.
+... 3. Asliye Hukuk Mahkemesince ise; sözleşmeden doğan uyuşmazlıklarda sözleşmenin yerine getirileceği yer mahkemesi de yetkilidir. Davacı vekili sözleşmenin yerine getirileceği yer olan ... Asliye Hukuk Mahkemesinde davasını açmıştır. Eldeki dava sözleşmeden doğan dava olup ... 2. Asliye Hukuk Mahkemesi yetkili olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+HMK’nın 22/2. maddesinde “İki mahkemenin aynı dava hakkında göreve veya yetkiye ilişkin olarak verdikleri kararlar kanun yoluna başvurulmaksızın kesinleştiği takdirde, görevli veya yetkili mahkeme, ilgisine göre bölge adliye mahkemesince veya Yargıtayca belirlenir.” hükmüne yer verilmiştir.
+Somut olayda, mahkemeler arasında karşılıklı olarak verilmiş bir yetkisizlik kararı bulunmamakta olup, mahkemece ... 2. Asliye Hukuk Mahkemesinin yetkili olduğundan bahisle ortaya çıkan yetki uyuşmazlığının çözümü için dosyanın Dairemize geldiği anlaşılmıştır. Oysa, olumsuz yetki uyuşmazlığından bahsedilebilmesi için ... 3. Asliye Hukuk Mahkemesinin kararında yetkili olduğu belirtilen ... 2. Asliye Hukuk Mahkemesinin de karşı yetkisizlik kararı vermesi ve bu kararın kesinleşmesi gerektiği nazara alındığında merci tayini için aranan "iki mahkeme arasında olumsuz yetki uyuşmazlığı bulunması" koşulunun henüz gerçekleşmediği kuşkusuzdur. Bu nedenle merci tayini koşulları oluşmadığından dosyanın mahalline iadesine karar vermek gerekmiştir.
+SONUÇ: Bu aşamada yargı yeri belirleme koşulları bulunmayan dosyanın MAHALLİNE İADESİNE 24/06/2019 gününde oy birliğiyle karar verildi.
