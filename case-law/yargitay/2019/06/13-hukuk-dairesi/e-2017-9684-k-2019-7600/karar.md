@@ -1,0 +1,5 @@
+13. Hukuk Dairesi 2017/9684 E. , 2019/7600 K.
+
+"İçtihat Metni"...Tic.Ltd.Şti. vekili avukat ...ile ... Gayrimenkul Yatırım Geliştirme A.Ş. vekili avukat Murat Kütüklü aralarındaki dava hakkında İstanbul Anadolu 7. Asliye Ticaret Mahkemesinden verilen 19/03/2015 tarih ve 2014/354-2015/232 sayılı hükmün davacı avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde taraflardan gelen olmadığından incelenmenin evrak üzerinde yapılmasına karar verildikten sonra dosya incelendi, gereği konuşulup düşünüldü.
+KARAR
+Dosyanın incelenmesinde; gerekçeli kararın davacı tarafa tebliğine dair tebligat parçasının dosya arasında bulunmadığı anlaşılmıştır. Bu durumda mahkemece davacı tarafa yapılan gerekçeli kararın tebliğine dair tebligat parçasının PTT'den sorularak istenmesine, bulunamaması durumunda ise kimin tebliğ aldığının sorulmasına ve tebliğ alan kişinin davacı avukatın çalışanı olup olmadığı araştırılarak ve araştırma sonucunun dosyaya eklenerek temyiz incelemesi yapmak üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 24/06/2019 gününde oybirliğiyle karar verildi.
