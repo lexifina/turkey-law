@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2016/5497 E. , 2019/4791 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen 25.06.2019 gün ve saatte temyiz eden ... vekili Avukat ... ile aleyhine temyiz istenilen Hazine vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Mahkemece yapılan araştırma ve incelemenin hüküm için yetersiz olduğu açıklanarak; dava tarihinden 20 yıl öncesine ait iki ayrı zamanda çekilmiş hava fotoğrafları Harita Genel Komutanlığı’ndan ve çekişmeli taşınmazın sınırındaki yola ilişkin olarak kamulaştırma işlemi yapılıp yapılmadığı araştırılarak yapılmış ise buna ilişkin belgeler ...’nden getirildikten sonra mahallinde uzman bilirkişilerin katılımı ile keşif yapılması, hava fotoğrafları üzerinden taşınmazın geçmişteki niteliğine ilişkin olarak rapor alınması, zilyetlikle kazanıma ilişkin tüm koşullarının yeterince araştırılması ve ondan sonra tüm deliller birlikte değerlendirilerek sonucuna göre bir karar verilmesi" gereklerine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 2.037,00 TL vekalet ücretinin davacıdan alınarak, duruşmada kendisini vekil ile temsil ettiren davalı tarafa verilmesine,
+aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 25.06.2019 gününde oybirliği ile karar verildi.
