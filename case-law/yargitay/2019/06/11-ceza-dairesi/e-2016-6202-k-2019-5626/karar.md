@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/6202 E. , 2019/5626 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Beraat
+
+Defter ve belgeleri gizleme suçunun varlığı noter tasdik kayıtları veya sair suretlerle sabit ve saklama mecburiyeti bulunan defter ve belgelerin vergi incelemesine yetkili kimselere ibraz edilmemesi ile oluştuğu, 2011 takvim yılına ait defter ve belgelerin istenilmesine ilişkin 13.08.2012 tarihli yazının 28/08/2012 tarihinde işyerinde sanığa tebliğ edilmesine rağmen ... Özel Sağ. Ltd. Şti tarafından düzenlenen 30/08/2011 tarihli 9720 TL tutarında 2 adet ait faturanın ibraz edilmediği somut olayda; sanığın, söz konusu faturaları bulamadığını ancak vergilerini ödediğini savunması, faturaların yasal deftere kaydedildiği, sanığın da bunu kabul ettiği, ibraz edilmeyen faturaların varlığının sabit olduğunun anlaşılması karşısında; defter ve belgelerin ibrazından kaçınılması durumunda süreklilik gösteren dairemiz kararları ve CGK'nun 23.11.1999 gün ve 1999/11-273/288 sayılı içtihatında açıklandığı üzere mükellefe usulüne uygun tebligat yapılmasının aranmayacağı cihetle Vergi Usul Kanununun 253. maddesine göre ilgili bulundukları yılı takip eden yıldan başlayarak beş yıl süre ile muhafaza edilmesi mecburiyeti bulunan defter ve belgelerin ibraz edilmediğinin anlaşılmasına göre sanığın sübut bulan defter ve belge gizleme suçundan mahkumiyeti yerine yazılı şekilde beraatine hükmedilmesi,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 25.06.2019 tarihinde oybirliğiyle karar verildi.
