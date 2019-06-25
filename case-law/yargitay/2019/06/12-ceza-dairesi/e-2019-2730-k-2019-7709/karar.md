@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/2730 E. , 2019/7709 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : CMK'nın 231/11. maddesi gereği açıklanması ile TCK'nın 179/3-2, 62/1, 50/3, 50/1-a, 52/2. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, TCK'nın 179/2, 62/1. maddeleri gereğince 25 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tabi tutulmasına dair Tire Sulh Ceza Mahkemesinin 16.01.2014 tarihli ve 2013/583 esas, 2014/3 karar sayılı kararının 12.02.2014 tarihinde kesinleşmesine müteakip sanığın denetim süresi içinde 25.05.2014 tarihinde TCK'nın 179/3-2. maddesinde tanımlanan trafik güvenliğini tehlikeye sokma suçunu işlediği ve Tire 1. Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 22.03.2016 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Tire 1. Asliye Ceza Mahkemesinin 31.05.2016 tarihli ve 2016/425 Esas, 2016/563 Karar sayılı kararını kapsayan dosya incelendi.
+Yapılan yargılamaya, toplanıp yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın lehe hükümler uygulanmadığına ve sair nedenlere ilişkin temyiz itirazının reddi ile hükmün isteme uygun olarak ONANMASINA, 25/06/2019 tarihinde oybirliğiyle karar verildi.
