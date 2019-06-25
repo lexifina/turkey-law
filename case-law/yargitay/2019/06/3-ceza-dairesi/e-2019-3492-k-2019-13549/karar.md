@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2019/3492 E. , 2019/13549 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yerinde görülmeyen diğer itirazların reddine, ancak;
+Sanık hakkında tekerrür hükümleri uygulanırken, 5275 sayılı Kanun'un 108/2 ve 5237 sayılı TCK'nin 58/7. maddeleri dikkate alınarak, tekerrüre esas mahkûmiyetlerden en ağır cezayı içeren Kdz. Ereğli Kapatılan 1. Asliye Ceza Mahkemesinin 20.02.2007 tarihinde kesinleşen, 25.12.2006 tarihli ve 2006/154 Esas-2006/696 Karar sayılı ilamı ile 5237 sayılı TCK'nin 87/3 maddesi gereğince hükmolunan 10 ay hapis cezasına ilişkin mahkûmiyet hükmünün tekerrüre esas alınması gerektiği gözetilmeden, Kdz. Ereğli Kapatılan 2. Sulh Mahkemesinin 20.05.2014 tarihinde kesinleşen, 28.04.2010 tarih ve 2010/42 Esas-2010/287 Karar sayılı ilamı ile TCK'nin 125/1. maddesi gereğince hükmolunan 3 ay 15 gün hapis cezasının tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 Sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 Sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince hüküm fıkralarının tekerrür hükümlerinin uygulanmasına ilişkin kısımlarının karar metninden çıkarılarak yerine "Kdz. Ereğli Kapatılan 1. Asliye Ceza Mahkemesinin 20.02.2007 tarihinde kesinleşen, 25.12.2006 tarih ve 2006/154 Esas - 2006/696 Karar sayılı ilamı ile 5237 sayılı TCK'nin 87/3 maddesi gereğince hükmolunan 10 ay hapis cezası" nedeniyle ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, tekerrüre esas alınan ceza miktarı yönünden infazda CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınmasına, 25.06.2019 gününde oy birliğiyle karar verildi.
