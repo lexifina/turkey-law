@@ -1,0 +1,41 @@
+18. Ceza Dairesi 2019/5161 E. , 2019/11090 K.
+
+"İçtihat Metni"
+KARAR
+Göçmen kaçakçılığı yapma suçundan şüpheliler ..., ...... haklarında yapılan soruşturma evresi sonunda Yatağan Cumhuriyet Başsavcılığınca düzenlenen 18/10/2018 tarihli ve 2016/1171 soruşturma, 2018/612 esas, 2018/608 sayılı iddianamenin iadesine dair Yatağan Asliye Ceza Mahkemesinin 07/11/2018 tarihli ve 2018/600 iddianame değerlendirme sayılı kararına yönelik itirazın reddine ilişkin mercii Muğla 1. Ağır Ceza Mahkemesinin 30/11/2018 tarihli ve 2018/2108 değişik iş sayılı kararının, Adalet Bakanlığı tarafından kanun yararına bozulmasının istenilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığının, 15/04/2019 gün ve 38845 sayılı istem yazısıyla Dairemize gönderilen dava dosyası incelendi.
+İstem yazısında; “Benzer bir olaya ilişkin Yargıtay 4. Ceza Dairesinin 15/12/2017 tarihli ve 2017/19261 esas, 2017/28180 sayılı ilamında "...5271 sayılı CMK'nın 38/A maddesi ve Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin UYAP’ın kullanılmasına ilişkin 5, 108, 119 ve 140. maddeleri değerlendirilerek yapılan incelemede, CMK'nın 174/1. maddesinde öngörülen onbeş günlük yasal süreden sonra iddianamenin .. tarihinde iade edildiği anlaşılmıştır. Bu itibarla, CMK'nın 174. maddesinin üçüncü fıkrası uyarınca iddianamenin ve soruşturma evrakının verildiği tarihten itibaren onbeş günlük süre sonunda iade edilmeyen iddianamenin kabul edilmiş sayılacağı gözetilmeden..." şeklinde yer alan açıklamalar ile;
+5271 sayılı CMK'nın elektronik işlemler başlıklı 38/A maddesinde yer alan,
+"(1) Her türlü ceza muhakemesi işlemlerinde Ulusal Yargı Ağı Bilişim Sistemi (UYAP) kullanılır. Bu işlemlere ilişkin her türlü veri, bilgi, belge ve karar, UYAP vasıtasıyla işlenir, kaydedilir ve saklanır.
+(2) Kanunlarda gösterilen istisnalar hariç olmak üzere, dosyalar güvenli elektronik imza kullanılarak UYAP’tan incelenebilir ve her türlü ceza muhakemesi işlemi yapılabilir.
+(3) Bu Kanun kapsamında fiziki olarak hazırlanması öngörülen her türlü belge ve karar elektronik ortamda düzenlenebilir, işlenebilir, saklanabilir ve güvenli elektronik imza ile imzalanabilir.
+(4) Güvenli elektronik imza ile imzalanan belge ve kararlar diğer kişi veya kurumlara elektronik ortamda gönderilir. Güvenli elektronik imza ile imzalanarak gönderilen belge veya kararlar, gerekmedikçe fiziki olarak ayrıca düzenlenmez ve ilgili kurum ve kişilere gönderilmez. (5) Elektronik imzalı belgenin elle atılan imzalı belgeyle çelişmesi halinde UYAP’ta kayıtlı olan güvenli elektronik imzalı belge geçerli kabul edilir. (...)
+(9) Elektronik ortamda yapılan işlemlerde süre gün sonunda biter. (...)
+(11) Ceza muhakemesi işlemlerinin UYAP’ta yapılmasına dair usul ve esaslar, Adalet Bakanlığı tarafından çıkarılacak yönetmelikle düzenlenir" şeklindeki ve,
+5271 sayılı Kanunu’nun 174. maddesinde yer alan,
+"(1) Mahkeme tarafından, iddianamenin ve soruşturma evrakının verildiği tarihten itibaren onbeş gün içinde soruşturma evresine ilişkin bütün belgeler incelendikten sonra, eksik veya hatalı noktalar belirtilmek suretiyle;
+a) 170 inci maddeye aykırı olarak düzenlenen,
+b) Suçun sübûtuna etki edeceği mutlak sayılan mevcut bir delil toplanmadan düzenlenen,
+c) Önödemeye veya uzlaşmaya tâbi olduğu soruşturma dosyasından açıkça anlaşılan işlerde önödeme veya uzlaşma usulü uygulanmaksızın düzenlenen, İddianamenin Cumhuriyet Başsavcılığına iadesine karar verilir.
+(2) Suçun hukukî nitelendirilmesi sebebiyle iddianame iade edilemez.
+(3) En geç birinci fıkrada belirtilen süre sonunda iade edilmeyen iddianame kabul edilmiş sayılır.
+(4) Cumhuriyet savcısı, iddianamenin iadesi üzerine, kararda gösterilen eksiklikleri tamamladıktan ve hatalı noktaları düzelttikten sonra, kovuşturmaya yer olmadığı kararı verilmesini gerektiren bir durumun bulunmaması halinde, yeniden iddianame düzenleyerek dosyayı mahkemeye gönderir. İlk kararda belirtilmeyen sebeplere dayanılarak yeniden iddianamenin iadesi yoluna gidilemez.
+(5) İade kararına karşı Cumhuriyet savcısı itiraz edebilir." şeklindeki düzenlemeler karşısında, somut olayda, Yatağan Cumhuriyet Başsavcılığınca düzenlenen söz konusu iddianamenin 19/10/2018 tarihinde UYAP sisteminden başsavcı görüldüsü yapılarak aynı gün mahkemesine tevdii edilmesi sonrası, mahkemece 15 günlük yasal süre geçtikten sonra 07/11/2018 tarihinde iddianamenin iadesi kararının imza ve onay yapılmak suretiyle İskenderun Cumhuriyet Başsavcılığına gönderildiği gözetilmeden, itirazın kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmemiştir.” denilmektedir.
+Hukuksal Değerlendirme:
+Ceza Muhakemesi Kanunu’nun “İddianamenin iadesi” başlıklı 174. maddesinde;
+"(1) Mahkeme tarafından, iddianamenin ve soruşturma evrakının verildiği tarihten itibaren onbeş gün içinde soruşturma evresine ilişkin bütün belgeler incelendikten sonra, eksik veya hatalı noktalar belirtilmek suretiyle;
+a) 170 inci maddeye aykırı olarak düzenlenen,
+b) Suçun sübûtuna etki edeceği mutlak sayılan mevcut bir delil toplanmadan düzenlenen,
+c) Önödemeye veya uzlaşmaya tâbi olduğu soruşturma dosyasından açıkça anlaşılan işlerde önödeme veya uzlaşma usulü uygulanmaksızın düzenlenen,
+İddianamenin Cumhuriyet Başsavcılığına iadesine karar verilir.
+(2) Suçun hukukî nitelendirilmesi sebebiyle iddianame iade edilemez.
+(3) En geç birinci fıkrada belirtilen süre sonunda iade edilmeyen iddianame kabul edilmiş sayılır.
+(4) Cumhuriyet savcısı, iddianamenin iadesi üzerine, kararda gösterilen eksiklikleri tamamladıktan ve hatalı noktaları düzelttikten sonra, kovuşturmaya yer olmadığı kararı verilmesini gerektiren bir durumun bulunmaması halinde, yeniden iddianame düzenleyerek dosyayı mahkemeye gönderir. İlk kararda belirtilmeyen sebeplere dayanılarak yeniden iddianamenin iadesi yoluna gidilemez." hükmüne yer verilmiştir.
+Olağan kanun yollarından olan itiraz, 5271 sayılı CMK’nın 267 ila 271. maddeleri, arasında düzenlenmiş olup "İtiraz olunabilecek kararlar" başlıklı 267. maddesinde; "Hâkim kararları ile kanunun gösterdiği hâllerde, mahkeme kararlarına karşı itiraz yoluna gidilebilir" hükmü bulunmaktadır.
+CMK'nın 268. maddesinde ise; " 1) Hâkim veya mahkeme kararına karşı itiraz, kanunun ayrıca hüküm koymadığı hâllerde 35 inci Maddeye göre ilgililerin kararı öğrendiği günden itibaren yedi gün içinde kararı veren mercie verilecek bir dilekçe veya tutanağa geçirilmek koşulu ile zabıt kâtibine beyanda bulunmak suretiyle yapılır. Tutanakla tespit edilen beyanı ve imzayı mahkeme başkanı veya hâkim onaylar. 263 üncü Madde hükmü saklıdır.
+(2) Kararına itiraz edilen hâkim veya mahkeme, itirazı yerinde görürse kararını düzeltir; yerinde görmezse en çok üç gün içinde, itirazı incelemeye yetkili olan mercie gönderir.” hükümleri yer almaktadır.
+İnceleme konusu somut olayda; Yatağan Cumhuriyet Başsavcılığı tarafından 2017/1161 soruşturma numaralı dosya kapsamında 18/10/2018 tarihinde iddianame düzenlendiği, 19/10/2018 tarihinde iddianamenin Cumhuriyet Başsavcısı tarafından görüldü işlemlerinin yerine getirildiği ve aynı gün Yatağan Asliye Ceza Mahkemesi'ne dosyanın teslim edildiği, Yerel Mahkemece 07/11/2018 tarihinde iddianamenin iadesine karar verildiği, 08/11/2018 tarihinde iddianamenin iadesi kararına karşı Cumhuriyet Savcısı tarafından yapılan itirazın, Muğla 1. Ağır Ceza Mahkemesinin 30/11/2018 tarihli ve 2018/2108 değişik iş sayılı kararı ile itirazın reddine karar verildiği, dosya kapsamı incelendiğinde iddianamenin onaylandığı ve Mahkemeye teslim edildiği 19/10/2018 tarihinden iade kararının verildiği 07/11/2018 tarihine kadar 15 günlük iade süresinin geçmiş olduğu, itiraz merciince 15 günlük süre geçtiği için itirazın kabulüne karar verilmesi gerekirken, yasal süresinden sonra yapılan iade işlemleri yerinde görülerek, itirazın reddine karar verilmesi hukuka aykırı bulunmuştur.
+Sonuç ve Karar:
+Yukarıda açıklanan nedenlerle;
+Yargıtay Cumhuriyet Başsavcılığı'nın, kanun yararına bozma isteği doğrultusunda düzenlediği tebliğnamedeki düşünce yerinde görüldüğünden,
+1-) Muğla 1. Ağır Ceza Mahkemesinin 30/11/2018 tarihli ve 2018/2108 değişik iş sayılı kararının, 5271 sayılı CMK'nın 309. maddesi uyarınca BOZULMASINA,
+2-) Aynı yasa maddesinin 4-a fıkrası gereğince, sonraki işlemlerin mahallinde tamamlanmasına, 25/06/2019 tarihinde oy birliğiyle karar verildi.
