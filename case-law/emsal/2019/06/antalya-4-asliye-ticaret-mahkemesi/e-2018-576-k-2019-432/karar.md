@@ -1,0 +1,25 @@
+T.C.
+ANTALYA
+4. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2018/576 Esas
+KARAR NO : 2019/432
+
+DAVA : Alacak (Bankacılık İşlemlerinden Kaynaklanan)
+DAVA TARİHİ : 20/07/2017
+KARAR TARİHİ : 25/06/2019
+
+Davacı tarafından açılan ve H.M.K.'nun 150/1 maddesine göre işlemden kaldırılan dava dosyasının incelenmesi sonunda:
+GEREĞİ DÜŞÜNÜLDÜ: Davacı tarafından davalı aleyhine açılan alacak davasının yapılan yargılaması sırasında, davacının ... tarihli duruşma gün ve saatinden haberdar olmasına rağmen duruşmaya mazeretsiz olarak katılmadığı ve dosyanın H.M.K. 150/1 maddesi gereğince yenileninceye kadar işlemden kaldırılmasına karar verildiği, dosyanın işlemden kaldırıldığı ... tarihinden itibaren 3 aylık yenileme süresi içerisinde yenilenmediği anlaşıldığından davanın açılmamış sayılmasına karar vermek gerekmiş ve aşağıdaki hüküm kurulmuştur:
+HÜKÜM:Yukarıda açıklanan nedenlerle;
+1-Davanın H.M.K. 150/5.maddesi uyarınca AÇILMAMIŞ SAYILMASINA,
+2-Harçlar Yasası uyarınca alınması gereken ... TL peşin harcın ve ... TL başvurma harcının davacıdan alınarak hazineye irad kaydına,
+3-Avukatlık Asgari Ücret Tarifesi Gereğince ... TL.vekalet ücretinin davacıdan alınarak davalıya verilmesine,
+4-Yapılan yargılama giderlerinin davacı üzerinde bırakılmasına, artan ve kullanılmayan gider avansının karar kesinleştiğinde davacıya iadesine,
+Dair, tarafların yokluğunda dosya üzerinde yapılan inceleme sonunda miktar itibari ile kesin olmak üzere karar verildi. . 25/06/2019
+
+Katip ...
+*E-İmzalı
+
+Hakim ...
+*E-İmzalı
