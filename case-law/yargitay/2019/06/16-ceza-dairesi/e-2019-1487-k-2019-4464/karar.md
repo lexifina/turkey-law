@@ -1,0 +1,16 @@
+16. Ceza Dairesi 2019/1487 E. , 2019/4464 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Kocaeli 2. Ağır Ceza Mahkemesinin 27.03.2018 tarih ve 2017/465 - 2018/159 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2 maddesi, 3713 sayılı Kanunun 5. maddesi, TCK'nın 62, 53, 58/9, 63 maddeleri uyarınca hükmedilen hapis cezasına ilişkin İstinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Hükmedilen cezanın süresine göre koşulları bulunmadığından sanığın duruşmalı inceleme isteminin CMK’nın 299. maddesi gereğince reddine,
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık ve müdafiinin temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddine, ancak;
+1- Sanığa üyelik suçundan verilen cezanın 3713 sayılı Kanun gereğince artırılması sırasında artırım oranının doğru uygulanmasına karşın uygulanan Kanun maddesinin aynı kanunun 5/1. maddesi yerine fıkra belirtilmeksizin 5. madde olarak gösterilmesi,
+2- Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararı ile TCK'nın 53/1-b. maddesindeki düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş olup, hükmün bu nedenle BOZULMASINA, bu husus yeniden yargılama yapılmaksızın CMK'nın 303/1-c maddesine göre düzeltilmesi mümkün bulunduğundan, hükmün ikinci fıkrasındaki “3713 sayılı yasanın 5. maddesi” ibaresinin çıkartılarak yerine “3713 sayılı Kanunun 5/1. maddesi” ibaresinin eklenmesi ve hükümdeki TCK'nın 53. maddesinin uygulanmasına ilişkin kısımların bütünüyle çıkarılarak yerine "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53. maddesinin sanık hakkında uygulanmasına" ibaresi eklenmek suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Kocaeli 2. Ağır Ceza Mahkemesine, kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.06.2019 tarihinde oybirliğiyle karar verildi.
