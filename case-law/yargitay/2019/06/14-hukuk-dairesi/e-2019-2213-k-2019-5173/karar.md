@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2019/2213 E. , 2019/5173 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı tarafından davalı aleyhine 06.11.2003 gününde verilen dilekçe ile mirasçılık belgesinin iptali istenmesi üzerine yapılan duruşma sonunda; davanın açılmamış sayılmasına dair verilen 30.10.2012 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Hükmü temyiz eden davalı Hazine vekili 30.12.2015 havale tarihli dilekçesi ile temyizden feragat ettiklerini bildirmiş ise de; dilekçe ekinde yetkili makamın temyizden feragate ilişkin olur yazısının bulunmadığı anlaşılmış Dairemizin 21.02.2019 tarih, 2016/6657 E., 2019/1540 K. sayılı Kararı ile feragat dilekçesi hakkında inceleme yapılabilmesi için davalı vekilinden "feragat" yetkisi olan vekaletname veya "feragat" onayını gösterir belge temin edildikten sonra Dairemize gönderilmesi için dosyanın mahalline iadesine karar verilmiş ise de; feragat onayını gösterir belgenin Beykoz Sulh Hukuk Mahkemesinin 2003/1119 Esas sayılı dosyasına ve Nikoli kızı Leonara'nın mirasçılık belgesi istemli davaya ilişkin olduğu anlaşılmakla titiz bir inceleme yaparak eldeki dosyaya ilişkin davalı vekilinden "feragat" yetkisi olan vekaletname veya "feragat" onayını gösterir belge temin edildikten sonra Dairemize gönderilmesi için MAHALLİNE İADESİNE, 25.06.2019 tarihinde oybirliği ile karar verildi.
