@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2019/256 E. , 2019/3569 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı ... Tur. İnş. İhr. İth. ve Tic. AŞ aleyhine 18/04/2014 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 10/10/2018 günlü kararın Yargıtayda duruşmalı olarak incelenmesi davacı tarafından süresi içinde istenilmekle, daha önceden belirlenen 25/06/2019 duruşma günü için yapılan tebligat üzerine duruşmalı temyiz eden davacı adına gelen olmadı, karşı taraftan davalı şirket vekili Avukat... geldi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava tarihi 18/04/2014 olmasına rağmen, karar başlığında 20/03/2018 olarak yazılması mahallinde düzeltilebilir maddi hata olarak değerlendirilmekle bozma sebebi yapılmamıştır.
+Dosyadaki yazılara ve mahkemece uyulan bozma gereğince karar verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve davalı yararına takdir olunan 2.037,00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının davacıya yükletilmesine 25/06/2019 gününde oy birliğiyle karar verildi.
