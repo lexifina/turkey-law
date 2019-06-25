@@ -1,0 +1,11 @@
+19. Ceza Dairesi 2019/16556 E. , 2019/9973 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Kolluk kuvvetlerinin dur ihtarına uymayarak kaçan ve terk edilmiş halde ele geçirilen ... plakalı araçta suça konu sigaraların ve sanık adına düzenlenmiş 12.01.2014 tarihli ceza fişinin ele geçirildiği olayda, sanığın aşamalarda değişmeyen savunmasında Doğubeyazıt İlçesinde hiç bulunmadığını, bahse konu aracı hiç kullanmadığını ve idari para cezası tutanağından haberinin olmadığını savunması, ceza fişinin olay tarihinden iki gün öncesine ait olması, dosyada mevcut araç kiralama sözleşmesine göre aracın malen sorumludan “...” tarafından kiralanmış olması, yine dosya içerisinde söz konusu aracın ... tarafından ...’e kiralandığına ilişkin kira sözleşmesinin bulunması, ...’un 29.12.2014 havale tarihli dilekçe ile 12.01.2014 tarihinde aracı kendisinin kullandığını ve trafik uygulamasında ruhsatın içinde Lokman’ın ehliyeti olduğu için Lokman’ın ehliyetini verdiğini, ...’un amcasının oğlu olduğunu ve sigaralar ile hiç bir alakasının bulunmadığını, kendisinin de aracı ...’e kiraya verdiğini beyan etmesi ve bu hususa ilişkin sözleşmeyi ibraz etmiş olması gözetilerek, ... ve ... hakkında suç duyurusunda bulunularak, kamu davası açılması halinde ise sanık hakkındaki dava ile birleştirilerek tüm delillerin birlikte tayin ve taktiri gerekirken eksik araştırma sonucu yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık ile malen sorumlu ...’un temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye uygun olarak, HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca, BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 25.06.2019 tarihinde oy birliğiyle karar verildi.
