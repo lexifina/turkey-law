@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2016/19171 E. , 2019/7856 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davacılar vekilince istenmiş olmakla duruşma için tayin edilen 19.06.2019 Çarşamba günü davacılar vekili Av. ... geldi. Davalılar tarafından gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davacılar vekili dinlendikten sonra vaktin darlığından dolayı işin incelenerek karara bağlanması başka güne bırakılmış olup dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacılar vekili, 14/02/2013 tarihinde davacı ...'ın eşi ve diğer davacıların annesi olan ...'ın yolcu olarak bulunduğu araç ile davalıların sürücüsü ve trafik sigortacısı olduğu kamyonun çarpışması sonucu meydana gelen kazada ...'ın hayatını kaybettiğini, kazanın oluşumunda davalı sürücünün asli kusurlu bulunduğunu, müteveffanın kusursuz olduğunu, davacıların murisin desteğinden yoksun kaldıklarını beyanla şimdilik 1.000,00 TL maddi tazminatın olay tarihinden itibaren faiziyle davalılardan müştereken ve müteselsilen tahsiline, her bir davacı için 50.000,00 TL manevi tazminatın davalı ...'dan olay tarihinden itibaren yasal faiziyle birlikte tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı ... vekili, kusura itiraz ederek davanın reddini savunmuştur.
+Davalı ...Ş. vekili, davanın reddini savunmuştur.
+Mahkemece; iddia, savunma ve toplanan delillere göre; maddi tazminat yönünden dava konusuz kaldığından karar verilmesine yer olmadığına, manevi tazminat yönünden davanın kısmen kabulüne, ... için 15.000,00 TL, ... için 10.000,00 TL ve ... için 10.000,00 TL manevi tazminatın kaza tarihi olan 14/02/2013 tarihinden itibaren taleple bağlı kalınarak yasal faizi ile birlikte davalı ...'dan tahsili ile davacılara ödenmesine, fazlaya ilişkin talebin reddine karar verilmiş; hüküm davacılar vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan ölüm nedeni ile yakınlarının maddi ve manevi tazminat istemine ilişkindir.
+Manevi tazminat zenginleşme aracı olmamakla beraber, bu yöndeki talep hakkındaki hüküm kurulurken olay sebebiyle duyulan acı ve elemin kısmen de olsa giderilmesi amaçlanmalı ve bu sebeple tarafların sosyal ve ekonomik durumları ile birlikte olayın meydana geliş şekli ve tarafların kusur durumu da gözönünde tutularak, 6098 sayılı B.K.’nın 56.maddesindeki (818 sayılı BK'nın 47. maddesi) özel haller dikkate alınarak, hak ve nasafet kuralları çerçevesinde bir sonuca varılmalıdır. Zira, M.K'nın 4. maddesinde, kanunun takdir hakkı verdiği hallerde hakimin hak ve nasafete göre hükmedeceği öngörülmüştür.
+Belirtilen hususlar dikkate alındığında, davacılar için takdir olunan manevi tazminatın az olduğu görülmüş ve hakkaniyete uygun şekilde manevi tazminata hükmedilmek üzere kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, 2.037,00 TL vekalet ücretinin davalılardan alınarak duruşmada vekille temsil olunan davacılara verilmesine, peşin alınan harcın istek halinde temyiz eden davacılara geri verilmesine 25/06/2019 tarihinde oybirliğiyle karar verildi.
