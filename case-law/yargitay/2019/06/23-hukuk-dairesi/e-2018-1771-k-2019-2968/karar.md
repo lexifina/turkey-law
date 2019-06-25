@@ -1,0 +1,9 @@
+23. Hukuk Dairesi 2018/1771 E. , 2019/2968 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+-KARAR-
+Şikayetçi vekilince açılan sıra cetvelindeki sıraya itiraz davası sonucunda mahkemece, şikayetin kabulüne karar verilmiş olup, verilen kararın şikayetçi vekili ve şikayet olunan ... vekilince temyiz edilmesi üzerine Dairemizce yerel mahkeme kararının bozulmasına karar verilmiştir.
+Bu kez Dairemiz kararına karşı şikayet olunan ... ..., ... ve ... vekillerince karar düzeltme talebinde bulunulmuştur.
+Her ne kadar Dairemizin 22.03.2018 tarihli ve 2015/9149 E. 2018/2321 K. sayılı ilamı ile yerel mahkeme kararının bozulmasına yazılı gerekçeler ile karar verilmiş ise de; şikayetçi vekili tarafından 18.01.2017 tarihinde dava konusu sıra cetveline konu icra dairelerine “taşınmazlar üzerine konulan hacizlerin tamamının kaldırılmasını “ talep ettiği ve vazgeçme harçlarını da yatırdığına ilişkin belgelerin fotokopilerinin şikayet olunan ... Bankası A.Ş. vekili tarafından karar düzeltme talebi dilekçesi ile sunulduğu anlaşıldığından, şikayetçi vekili tarafından verilmiş olan bu dilekçelerin şikayetin seyrini değiştireceği alacağını tahsil eden şikayetçinin şikayette hukuki yararı kalmayacağı dikkate alınarak bir karar verilmesi gerekmekte olduğundan anılan hususun değerlendirilmesi için şikayet olunan ... Bankası vekili karar düzeltme talebinin kabulü ile Dairemizin anılan bozma kararının kaldırılarak, kararın bu gerekçeyle bozulmasına,
+SONUÇ: Yukarıda açıklanan nedenlerle şikayet olunan ... Bankası A.Ş. vekilinin karar düzeltme talebinin kabulü ile şimdilik diğer karar düzeltme taleplerinin incelenmesine yer olmadığına, Dairemizin 22.03.2018 tarihli ve 2015/9149 E. 2018/2321 K.sayılı bozma ilamının kaldırılarak araştırma yapılmak üzere mahkeme kararının BOZULMASINA, peşin alınan karar düzeltme harcının istek halinde şikayet olunan T. ... Bankasına iadesine 25.06.2019 tarihinde oy birliğiyle karar verildi.
