@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2019/293 E. , 2019/768 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki “itirazın kaldırılması” isteminden dolayı, bozma kararı üzerine direnme yoluyla İstanbul 9. İcra (Hukuk) Mahkemesince verilen 24.12.2015 tarihli ve 2015/816 E., 2015/1072 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 27.11.2018 tarihli ve 2017/12-740 E., 2018/1776 K. sayılı kararın, karar düzeltme yoluyla incelenmesi alacaklı vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu bozma kararında yer alan açıklamalara göre 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 370,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, karar düzeltme harcı peşin alındığından harç alınmasına yer olmadığına, 25.06.2019 tarihinde oy birliği ile kesin olarak karar verildi.
