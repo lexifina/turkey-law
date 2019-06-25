@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2018/6217 E. , 2019/12638 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş; davalı vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 25/06/2019 günü temyiz eden davalı vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davacı idare vekilinin yokluğunda duruşmaya başlanarak davalı vekilinin sözlü açıklamaları dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş, karar taraf vekillerince temyiz edilmiştir.
+Dosyadaki bilgi ve belgelere mahkemenin gerekçesine göre bozma ilamına uyularak yapılan inceleme sonucunda davanın kabulüne karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1-Davacı idareye iadesine karar verilen bedelin davalılarca bankadan çekildiği tarihte varsa işlemiş neması ile birlikte davalıdan alınarak davacı idareye iadesine, çekilmemiş ise davacı idareye iadesine karar verilmesi gerekirken yazılı şekilde çekildiği tarihten itibaren yasal faizi ile davacıya iadesine karar verilmesi doğru olmadığı gibi,
+2-Avrupa İnsan Hakları Mahkemesinin 12055/17 numaralı başvuru sonucu verilen 23.10.2018 tarihli (.../Türkiye) ve Anayasa Mahkemesinin 2016/9364 numaralı başvuru sonucu verilen 09.05.2019 tarihli kararları dikkate alındığında davacı idare lehine vekalet ücretine hükmedilmemesi gerektiğinden,
+a) Gerekçeli kararın hüküm fıkrasının 1/b bendinde yeralan (davalı tarafından bankadan çekilmiş ise çekildiği tarihten itibaren yasal faizi ile davacıya iadesine) ibaresinin çıkartılmasına, yerine (davalılarca bankadan çekilmiş ise çekildiği tarihte varsa işlemiş neması ile birlikte davalıdan alınarak davacı idareye verilmesine, çekilmemiş ise davacı idareye iadesine) cümlesinin yazılmasına,
+b) Gerekçeli kararın hüküm fıkrasının davacı idare yararına vekalet ücretine ilişkin 4. bendinin tamamen hükümden çıkartılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, temyiz eden davalı yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 2.037,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 25/06/2019 gününde oybirliğiyle karar verildi.
