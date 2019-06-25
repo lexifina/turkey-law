@@ -1,0 +1,13 @@
+13. Ceza Dairesi 2019/2451 E. , 2019/11110 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Hırsızlık, işyeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık hakkında işyeri dokunulmazlığını bozma ve mala zarar verme suçlarından kurulan hükümlere yönelik temyiz isteminin incelenmesinde;
+Hükmolunan cezanın miktarı ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizleri mümkün olmadığından, sanık müdafiinin temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİNE,
+II-Sanık hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar'' şeklinde düzenlendiği de gözetilerek sanığın temyiz isteminin suçun sübutuna ilişkin itirazları dışında kalan ve etkin pişmanlık hükümlerinin uygulanması gerektiğine yönelik olduğu belirlenerek anılan sebebe hasren yapılan incelemede;
+5271 sayılı CMK'nın 288. maddesinde belirtildiği üzere, temyiz ancak hükmün hukuka aykırı olması nedenine dayanır. İstinaf kararı sonrasında temyiz incelemesi yapacak olan Yargıtay sadece hukuka aykırılıkları incelemekle yetkilidir. Yargıtay temyiz incelemesi yaparken temyiz edilen dosyadaki maddi olguları inceleyemez, maddi vakıaların denetimini yapamaz ve kararı veren mahkemenin takdirinin yerinde olup olmadığını inceleyemez.
+Oluş ve dosya içeriğine göre, sanığın katılanın işyerinden 300 TL bozuk para çalarak zararını gidermediğinin anlaşılması karşısında, kurulan hükümde herhangi bir isabetsizlik bulunmadığı gözetilerek hırsızlık suçundan verilen mahkumiyet kararına ilişkin hükmün hukuka uygun bulunduğundan, sanık ...'in yerinde görülmeyen temyiz isteminin reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca usul ve yasaya uygun bulunan bölge adliye mahkemesi kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKÜMLERİN ONANMASINA, 25.06.2019 gününde oy birliğiyle karar verildi.
