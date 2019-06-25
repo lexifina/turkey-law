@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2015/19125 E. , 2019/33329 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1. Sanığın eyleminin, suç tarihi ve ele geçirilen eşyanın niteliği itibarıyla suç tarihinde yürürlükte olan 5607 sayılı Kanun'un 3/1. maddesi kapsamında kaldığı gözetilmeden, TCK'nun "zaman bakımından uygulama" başlıklı 7. maddesi nazara alınarak, olay tarihinde yürürlükte olmayan ve lehe hüküm içermeyen 6455 sayılı Kanun ile değişik 5607 sayılı Kanun'un 3/1. maddesi uyarınca hüküm kurulması,
+2. CMK'nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesine objektif koşullar bakımından engel hali bulunmayan ve talimat mahkemesince alınan savunmasında hükmün açıklanmasının geri bırakılmasını isteyen sanığa zararı gidermek isteyip istemediğinin sorulmadığı, talimat evrakında KEMT varakasının olmadığı da nazara alınarak kamu zararından haberdar olmadığı anlaşılmakla; dava konusu eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplam tutar olan miktarın kamu zararı olduğunun bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanununun 231/9. fıkrası da gözetilerek bir karar verilmesi gerekirken, zararı gidermediği gerekçesi ile sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+3. TCK'nun 61. maddesi uyarınca suçun işleniş biçimi, suçun işlenmesinde kullanılan araçlar, suçun işlendiği zaman ve yer, suçun konusunun önem ve değeri, meydana gelen zarar veya tehlikenin ağırlığı ile failin kast veya taksire dayalı kusurunun ağırlığı unsurları dikkate alınarak temel cezanın belirlenmesi gerektiği gözetilmeden, uygulama yeri bulunmayan sanığın sosyal ve ekonomik durumu gerekçe gösterilerek gün adli para cezasının tayininde alt sınırdan uzaklaşılarak teşdiden hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarlarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 25.06.2019 tarihinde oy birliğiyle karar verildi.
