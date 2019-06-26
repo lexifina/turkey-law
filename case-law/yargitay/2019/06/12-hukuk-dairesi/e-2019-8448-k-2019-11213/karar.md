@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2019/8448 E. , 2019/11213 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacı ... tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1-HMK 361/1 ve İİK 363/1maddesi uyarınca ilk derece mahkemesi kararına karşı istinaf yasa yoluna başvurulması halinde Bölge Adliye Mahkemesi tarafından verilen karara karşı temyiz yasa yoluna başvurulabilecektir. ... 3. İcra Hukuk Mahkemesi’nin 05.06.2018 tarih, 2018/263 Esas ve 2018/432 Karar sayılı ilamına dair yasal sürede istinaf talebinde bulunmayan davacı/borçlu ...’nin temyiz isteminin REDDİNE,
+2-... Bölge Adliye Mahkemesi 6. Hukuk Dairesi’nin 20.02.2019 tarih, 2018/2535 Esas-2019/359 Karar sayılı ilamına dair yine davacı ...’nin temyiz talebinde hukuki yararının bulunmadığı ve temyiz talebinin kötü niyetle yapıldığı anlaşıldığından HMK'nun 368. maddesi yollaması ile aynı kanunun 329. maddesi uyarınca temyiz eden davacı ...'nin takdiren 3.000,00 TL disiplin para cezası ile (CEZALANDIRILMASINA), para cezasının mahal mahkemesince yerine getirilmesine, 26/06/2019 gününde oy birliğiyle karar verildi.
