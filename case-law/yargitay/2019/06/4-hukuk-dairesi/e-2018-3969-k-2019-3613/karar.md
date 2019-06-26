@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2018/3969 E. , 2019/3613 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 6831 sayılı Orman Kanunu'na aykırılık nedeniyle maddi tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 16/04/2018 gün ve 2016/9384-2018/3039 sayılı ilamıyla onanmasına karar verilmiştir. Süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyanın incelenmesinde, davacının, 6831 sayılı Orman Kanunu’nun 113. maddesine dayalı olarak 34.486 TL, 114. maddesine dayalı olarak ise 9.090 TL maddi tazminat isteminde bulunduğu; mahkemece, 113. madde kapsamında emval zarar talebinin kabulüne, 114. madde kapsamında ağaçlandırma tazminat isteminin kısmen kabulüne karar verildiği davalının temyiz talebi üzerine hükmün Dairemizce onandığı, ancak kararın davacı tarafından temyiz edilmediği anlaşılmıştır. Şu durumda; davacı taraf yerel mahkemenin, ağaçlandırma tazminatının kısmen reddine ilişkin bu kararını temyiz etmediğinden, bu hüküm davacı yönünden kesinleşmiş olup, buna göre davacının kendisi yönünden kesinleşmiş olan hükme yönelik karar düzeltme dilekçesinin reddine 26/06/2019 gününde oy birliğiyle karar verildi.
