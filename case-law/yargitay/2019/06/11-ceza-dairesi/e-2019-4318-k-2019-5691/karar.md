@@ -1,0 +1,5 @@
+11. Ceza Dairesi 2019/4318 E. , 2019/5691 K.
+
+"İçtihat Metni"
+Noter onaylı temlikname niteliğindeki resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sonucunda; İstanbul Anadolu 4. Ağır Ceza Mahkemesince verilen 22.06.2018 tarihli 2017/79 esas ve 2018/269 karar sayılı hükmün sanık müdafileri tarafından temyizi üzerine Dairemizin 17.04.2019 tarihli 2019/146 esas ve 2019/4026 karar sayılı “onama” kararına karşı Yargıtay Cumhuriyet Başsavcılığının 28.05.2019 tarihli dilekçesi ile itiraz yasa yoluna başvurulması üzerine Dairemize gönderilen dava dosyası ve ekleri yeniden incelenerek gereği görüşüldü:
+Dairemizin “onama” kararında bir isabetsizlik bulunmadığından ve bu nedenle Yargıtay Cumhuriyet Başsavcılığı'nın itirazı yerinde görülmediğinden KARARIN DÜZELTİLMESİNE YER OLMADIĞINA, 6352 sayılı Kanun'la değişik 5271 sayılı CMK'nin 308/3. maddesi uyarınca itiraz konusunda karar verilmek üzere dosyanın YARGITAY CEZA GENEL KURULUNA gönderilmesine, 26.06.2019 tarihinde oybirliği ile karar verildi.
