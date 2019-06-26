@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2015/20080 E. , 2019/33409 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı ve 5607 sayılı Kanunlarına muhalefet
+HÜKÜM : Beraat, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Gümrük İdaresi vekilinin 06/03/2014 havale tarihli temyizden vazgeçme dilekçesi ile temyiz isteğinden vazgeçtiği gözetilerek, suçtan zarar gören Tütün ve Alkol Piyasası Düzenleme Kurumu vekilinin katılma talebi hakkında olumlu veya olumsuz bir karar verilmemiş ise de, 5271 sayılı CMK'nın 260. maddesi gereğince katılan sıfatını alabilecek surette suçtan zarar görmüş bulunan için yasa yollarının açık olduğu ve sanık hakkında kurulan hükmü temyize hakkı bulunduğu belirlenerek yapılan incelemede;
+Sanık ...'nin mahkemede hakim huzurundaki savunmasında kimliğini kaybettiğini, kimlik bilgilerinin kullanılmış olduğunu, dava konusu olayla ilgisinin bulunmadığı yönündeki savunması, tutanak tanıklarının suça konu kaçak sigaralarla yakalayıp hakkında işlem yaptıkları şahsın kendilerine fotoğrafı gösterilen sanık olup olmadığını hatırlayamadıklarını beyan etmeleri karşısında; soruşturma dosyasında sanığın imzasının bulunduğu 26/02/2013 tarihli arama yakalama muhafaza altına alma yakınlarına haber verme tutanağı, aynı tarihli şüpheli ve sanık hakları formu, sevk, serbest bırakma tutanağı ve şüpheli ifade tutanağında "..." ismi altındaki imzanın sanığın imzası olup olmadığı konusunda belgelerin düzenlendiği tarihlere yakın tarihli sanığın mukayeseye esas samimi imza örneklerinin ilgili kurumlardan celbi ile dosyadaki belgeler üzerinde yer alan imzaların sanığa aidiyeti hususunda bilirkişi incelemesi yaptırılarak belgeler üzerindeki imzaların kuşkuya yer bırakmayacak şekilde sanığın eli ürünü olup olmadığının tespitinden sonra sanığın hukuki durumunun tayin ve takdiri gerekirken eksik incelemeye dayalı olarak hüküm tesisi,
+Kabule göre;
+Suçta ele geçen eşyanın müsaderesine karar verilirken, hüküm fıkrasında 4733 sayılı Yasanın 8/4. maddesinin de gösterilmesi,
+Yasaya aykırı, suçtan zarar gören Tütün ve Alkol Piyasası Düzenleme Kurumu vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 26.06.2019 tarihinde oy birliğiyle karar verildi.
