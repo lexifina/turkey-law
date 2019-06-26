@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "20. Hukuk Dairesi",
+  "chamber_as_listed": "20. Hukuk Dairesi",
+  "esas_no": "2016/13487",
+  "karar_no": "2019/4478",
+  "decision_date": "2019-06-26",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=521540100",
+  "source_id": "521540100",
+  "source_sha256": "a00048a54ab3ad07fc943f84bb98b07875e0a79d655b166466acb4bde161cb98",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:521540100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
