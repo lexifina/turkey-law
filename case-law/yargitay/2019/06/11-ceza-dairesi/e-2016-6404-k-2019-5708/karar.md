@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/6404 E. , 2019/5708 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belge gizleme
+HÜKÜM : Red
+
+Kamu davası hakkında mükerrerlik nedeniyle ret kararı verilebilmesinin 5271 sayılı CMK'nin 223/7. maddesi uyarınca mümkün olduğu ve anılan yasa maddesine göre sadece "aynı fiil nedeniyle aynı sanık için önceden verilmiş bir hüküm veya açılmış bir dava varsa davanın reddine" karar verilebileceği; somut olayda mahkemenin mükerrer dava nedeniyle ret kararına dayanak olan İstanbul 33. Asliye Ceza Mahkemesinin 27.06.2013 tarihli, 2013/193 esas ve 2013/472 karar sayılı dosyasında sanık hakkında ... İnşaat Hırdavat Malzemeleri Reklamcılık Organizasyon Bilgisayar Bilişim Temizlik Hizmetleri İthalat İhracat Sanayi ve Ticaret Limited Şirketi yetkilisi sıfatıyla “2009 ve 2010 takvim yıllarına ait defter ve belgeleri gizleme” suçundan kamu davası açıldığı, temyiz incelemesine konu dosyada ise İstanbul Cumhuriyet Başsavcılığının 11.06.2013 tarihli, 2013/83049 soruşturma ve 2013/34638 esas sayılı iddianamesi ile sanık hakkında şahsi mükellefiyetine ilişkin “2009 takvim yılına ait defter ve belgeleri gizleme” suçundan kamu davası açıldığının tespit edilmiş olması nedeniyle dava dosyaları arasında mükerrerlik bulunmadığı anlaşılmakla, yargılamaya devamla davanın esası hakkında bir karar verilmesi gerekirken, açılan kamu davasının mükerrer olduğu gerekçesiyle 5271 sayılı CMK’nin 223/7. maddesi uyarınca reddine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu sebeple yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 26.06.2019 tarihinde oy birliğiyle karar verildi.
