@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2018/7623 E. , 2019/9755 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme, konut dokunulmazlığının ihlali, suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanıklar hakkında hırsızlık, mala zarar verme, iş yeri dokunulmazlığının ihlali ve suç eşyasının satın alınması veya kabul edilmesi suçlarından verilen hükümler temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suçların tarihlerine göre dosya görüşüldü:
+Suça konu hırsızlığın okuldan gerçekleşmesi sebebiyle sanığın eyleminin 5237 sayılı TCK'nun 142/1-a maddesindeki suça uyduğu gözetilmeden, aynı Yasa'nın 142/1-b maddesinden hüküm kurulması sonuç değişmediğinden, suç eşyasının satın alınması veya kabul edilmesi suçunun düzenlendiği 5237 sayılı TCK'nun 165/1. maddesinde, adli para cezası yanında hapis cezası da öngörüldüğü halde, sanık ... hakkında yalnızca hapis cezasına hükmolunması suretiyle eksik ceza tayin edilmesi, aleyhe temyiz olmadığından ve Anayasa Mahkemesinin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nun 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanıklar ... ve ... müdafilerinin temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiriler dışında diğer yönleri usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 26/06/2019 tarihinde oy birliğiyle karar verildi.
