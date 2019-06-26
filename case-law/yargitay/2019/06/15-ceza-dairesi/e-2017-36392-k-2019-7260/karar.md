@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/36392 E. , 2019/7260 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : 1-Sanık ... hakkında nitelikli dolandırıcılık suçundan beraat
+2-Sanıklar ... ve Hasan Aaçıkgöz hakkında 5237 sayılı TCK. 64/1. 5271 sayılı CMK. 5271 223/8. maddeleri uyarınca düşme,
+
+Sanık ... hakkında nitelikli dolandırıcılık suçundan verilen beraat hükmü ve sanıklar Sanıklar ... ve ... hakkında verilen düşme hükümleri katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık ...'nın ortağı olduğu iş yerinin Vergi Dairesi Müdürlüğünün yazısı gereğince 09/01/2007 tarihinde ... de faaliyete başladığı 31/01/2008 tarihinde ise, vergi mükellefiyetinin resen terk edildiğinin bildirildiği, şirketin muhasebecisinin müteveffa sanık ... olduğu haklarında verilen beraat hükümleri kesinleşen temyiz dışı sanıkların ise söz konusu şirkette çalışan olarak gözüktükleri ve sigortalı olarak kuruma bildirimde bulunulduğu ancak SGK Kontronörlerinin 82 Sayılı raporuna göre söz konusu iş yerinin 01/03/2008 tarihinde faaliyetine son verdiği ve o tarihten sonra yapılan bildirimlerin gerçeği yansıtmadığının iddia edildiği olayda; iş yerinde sigortalı olarak görünen kişilerin gerçekte çalışıp çalışmadıklarının katılan kurum yetkililerince yapılacak basit bir denetimle ortaya çıkmasının mümkün olduğu, bu hâliyle dolandırıcılık suçunun unsuru olan nitelikli yalanın, kamu davasına konu olayda bulunmadığı, bundan dolayı dolandırıcılık suçunun unsurları açısından oluşmayacağı gerekçesine dayanan mahkemenin sanık ... hakkında verdiği beraat hükmünde ve sanıklar ... ve ... hakkında ölümleri nedeniyle kamu davasının düşürülmesine yönelik hükümlerinde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA 26/06/2019 tarihinde oybirliği ile karar verildi.
