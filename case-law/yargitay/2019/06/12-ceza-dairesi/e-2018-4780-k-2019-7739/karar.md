@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2018/4780 E. , 2019/7739 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Özel hayatın gizliliğini ihlal
+Hüküm : TCK'nın 134/1, 62/1, 51/1-3. maddeleri gereğince mahkumiyet
+
+Özel hayatın gizliliğini ihlal suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın eksik incelemeye dayalı olarak karar verildiğine, savunma hakkının kısıtlandığına, suç işleme kastının bulunmadığına ilişkin sair temyiz itirazlarının reddine, ancak;
+1- Suçun işlendiği zaman diliminin gerekçeli karar başlığına yazılmaması suretiyle CMK'nın 232/2-c madde, fıkra ve bendine uyulmaması,
+2- 5560 sayılı Kanunun 24. maddesi ile değişik CMK'nın 253/1-a madde, fıkra ve bendi gereğince uzlaşma kapsamında olan özel hayatın gizliliğini ihlal suçundan dolayı soruşturma evresinde CMK'nın 253. maddesi uyarınca sanıkla şikayetçi arasında uzlaştırma işlemleri gerçekleştirilmeden dava açıldığı, kovuşturma evresinde de aynı Kanunun 254. maddesi uyarınca bu eksikliğin giderilmediği anlaşılmakla, mahkemece CMK'nın uzlaşma başlıklı 253 ve 254. madde hükümleri uygulanmak suretiyle sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, uzlaştırma işlemleri tamamlanmadan yargılamaya devamla yazılı şekilde hüküm kurulması,
+3- Kabul ve uygulamaya göre de:
+Dosya kapsamına göre, sanık ...’un, bir alışveriş merkezinin kadınlar tuvaletine girip, bulunduğu kabinin üst kısmından sarkarak, ihtiyacını gidermek için yan kabinde bulunan mağdur ...’yı gözetlediği esnada, başını yukarı doğru kaldıran mağdur tarafından fark edilmesinin ardından, tuvaletten çıkıp, kaçmak isterken, peşinden gelen mağdurun uyarısı üzerine görevlilerce yakalandığı iddia ve kabulüne konu olayda;
+Temel ceza belirlenirken, TCK'nın 61/1. madde ve fıkrasında yer alan ölçütler nazara alınarak, dosyaya yansıyan bilgi ve kanıtlar birlikte ve isabetle değerlendirilip, denetime olanak verecek ve somut gerekçeler de gösterilmek suretiyle, aynı Kanunun 3/1. madde ve fıkrası uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerektiği gözetilmeden, alt sınır aşılıp hak ve nasafete uygun bir ceza hükmedilmesi yerine, asgari hadden ceza tayini,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanun’un 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, aynı Kanun'un 326/son maddesi uyarınca ceza miktarı yönünden sanığın kazanılmış hakkının infazda gözetilerek saklı tutulmasına, 26.06.2019 tarihinde oybirliğiyle karar verildi.
