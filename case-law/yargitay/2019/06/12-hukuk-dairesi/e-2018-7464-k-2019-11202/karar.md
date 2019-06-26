@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2018/7464 E. , 2019/11202 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesi kararının müddeti içinde temyizen tetkiki borçlu ve alacaklı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+26.9.2004 tarih ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanuna paralel olarak, 2004 sayılı İcra ve İflas Kanunu'nun temyiz ve karar düzeltmeye ilişkin hükümlerinde değişiklik yaparak istinaf ve temyiz ile ilgili hükümleri yeniden düzenleyen 18.3.2005 tarih ve 5311 sayılı Kanun ile İcra İflas Kanunu'na eklenen geçici 7. maddeye göre, 5311 sayılı Kanun hükümleri Bölge Adliye Mahkemelerinin göreve başladığı 20.07.2016 tarihinden sonra verilen kararlar hakkında uygulanır.
+02/03/2005 tarih ve 5311 sayılı Kanun'un 24. maddesi ile değişik 2004 sayılı İİK'nun 363/1. maddesi ile aynı kanunun bazı maddelerinde (m. 134/4, m. 97/5, m. 36/5 gibi) istinaf edilemeyecek olan icra mahkemesi kararları sayılmıştır.
+Şikayetçinin icra mahkemesine başvurusu; takip dosyasına sunulan teminat mektubunun paraya çevrilmesine ilişkin talebinin icra dairesince reddi işleminin iptali istemine ilişkin olup, bu konuda verilen kararın temyiz kabiliyeti bulunmamaktadır.
+Yargıtay’ca incelenmesi istenen Bölge Adliye Mahkemesi kararı, İİK'nun 36/5. maddesinde belirtildiği üzere kesin nitelikte olduğundan, 5311 sayılı Kanunla değişik İİK'nun 364. maddesi ve 6100 sayılı HMK'nın 366.maddesinin göndermesi ile uygulanması gereken aynı Kanunun 352.maddesi uyarınca temyiz başvuru talebinin (REDDİNE), 26/06/2019 gününde oy birliğiyle karar verildi.
