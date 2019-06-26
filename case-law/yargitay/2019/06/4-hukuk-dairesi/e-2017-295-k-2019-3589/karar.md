@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2017/295 E. , 2019/3589 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı ... aleyhine 14/01/2014 gününde verilen dilekçe ile haksız eylem nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 10/11/2015 günlü karar ile davacının temyiz talebinin süreden reddine dair verilen 20/04/2016 ek kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+İlam, temyiz eden davacı vekiline 15/01/2016 gününde tebliğ edilmiş, temyiz dilekçesi ise 08/04/2016 tarihinde verilmiştir. HUMK’nun 432/1. maddesi uyarınca temyiz süresi onbeş gündür. Kararın tebliğ tarihi ile temyiz edildiği gün gözetildiğinde onbeş günlük yasal süresinin geçtiği anlaşılmaktadır. Mahkemece bu yön belirlenmek suretiyle verilen temyiz isteminin reddine ilişkin kararda bir isabetsizlik bulunmamaktadır. Bu nedenle yerinde olmayan temyiz itirazlarının reddi ile temyiz isteminin reddine ilişkin hükmün ONANMASINA ve aşağıda yazılı onama harcının davacıya yükletilmesine 26/06/2019 gününde oy birliğiyle karar verildi.
