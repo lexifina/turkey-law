@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2018/7356 E. , 2019/9804 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi (Değişen suç vasfı sebebiyle hırsızlık ve konut dokunulmazlığının ihlali)
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+1- Suça konu telefonun, müştekinin evinden 17.09.2013 günü diğer eşyalarla birlikte çalınmasından sonra aynı gün sanık tarafından nüfus cüzdanı fotokopisi ve üzerindeki kendi el ürünü olan yazılarla beraber satıldığının anlaşılması karşısında; eylemin hırsızlık ve konut dokunulmazlığının ihlali suçlarını oluşturduğu gözetilmeden, yerinde ve yasal olmayan gerekçeyle yazılı şekilde hüküm kurulması,
+2- Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/ 85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla değerlendirilmesinde zorunluluk bulunması,
+Kabule göre de;
+İzmir Cumhuriyet Başsavcılığı tarafından sanık hakkında TCK'nun 142/1-b ve 116/1 maddeleri uyarınca cezalandırılması talebi ile iddianamenin düzenlendiği, sanık hakkında TCK'nın 165. maddesinde düzenlenen suç eşyasının satın alınması veya kabul edilmesi suçundan cezalandırılması için kamu davası açılmadığı, iddianame içeriğinde bu suçun anlatılmadığı, ayrıntıları Ceza Genel Kurulu'nun 06/05/2014 tarih ve 2012/6-1486 Esas, 2014/238 sayılı kararında belirtildiği üzere 5271 sayılı Ceza Muhakemesi Kanunu’nun 225/1. maddesinde yer alan, "Hüküm, ancak iddianamede unsurları gösterilen suça ilişkin fiil ve faili hakkında verilir." şeklindeki düzenlemeye göre, hakkında açılmış dava bulunmayan ve iddianamede anlatılış tarzına göre unsurları gösterilmeyen 5237 sayılı Kanun'un 165/1. maddesinde suç eşyasının satın alınması veya kabul edilmesi suçundan birleştirme talepli kamu davası açılması sağlanıp bu dosya ile birleştirildikten sonra hüküm kurulması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...’ın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, aleyhe temyiz bulunmadığından 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nın 326/son maddesi uyarınca sanığın kazanılmış hakkının gözetilmesine, 26.06.2019 gününde oybirliğiyle karar verildi.
