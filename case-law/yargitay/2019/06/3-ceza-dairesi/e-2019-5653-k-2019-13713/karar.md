@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2019/5653 E. , 2019/13713 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Müştekideki kemik kırığının hayat fonksiyonlarını hafif (1) derecede etkileyecek nitelikte olduğunun kabul edilmesine göre, 5237 sayılı TCK'nin 87/3. maddesinde kemik kırığının hayat fonksiyonlarındaki etkisine göre cezanın yarısına kadar artırılabileceğinin öngörülmesi, adli tıp kriterlerinde de kemik kırıklarının hayat fonksiyonlarını etkileme derecelerinin hafif (1. derece), orta (2. ve 3. derece) ve ağır (4. 5. ve 6. derece) olarak sınıflandırılması karşısında, 5237 sayılı TCK'nin 87/3. maddesi uyarınca kırığın hayat fonksiyonlarına etkisi dikkate alınarak makul oranda bir artırım yapılması gerekirken, 5237 sayılı TCK'nin 3. maddesindeki orantılılık ilkesini ihlal edecek şekilde üst seviyede (1/2) oranında artırım yapılmak suretiyle sanık hakkında fazla ceza tayini,
+2) Mahkemece haksız tahrik hükümlerinin uygulanmasında, olayda müştekiden kaynaklanan haksızlığın tahrik içeriği dikkate alındığında, sanık lehine, 5237 sayılı TCK'nin 3. maddesi uyarınca orantılılık ilkesi dikkate alınarak sanığın cezasından asgari (¼) oranda indirim yapılması yerine yazılı şekilde (1/2) oranında indirim yapılmak suretiyle eksik ceza tayini,
+3) 20.01.2016 tarihli savunmasında lehe hükümlerin uygulanmasına dair talebini belirten sanık hakkında TCK'nin 62. maddesinde öngörülen "failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri" gibi hususlar değerlendirilerek TCK’nin 62. maddesinin uygulanıp uygulanmayacağının değerlendirilmesinde zorunluluk bulunması,
+4) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle, hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle, 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, CMUK'un 326/son maddesi gereğince sanığın sonuç ceza miktarı açısından kazanılmış hakkının dikkate alınmasına, 26.06.2019 gününde oy birliğiyle karar verildi.
