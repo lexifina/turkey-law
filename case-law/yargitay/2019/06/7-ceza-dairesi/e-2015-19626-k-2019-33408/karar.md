@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2015/19626 E. , 2019/33408 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+... Yapı Elemanları San. ve Tic. Ltd. Şti firması adına tescil edilen 10.05.2011 tarihli ve EX004640 sayılı Gümrük Çıkış Beyannamesi ile Türkmenistan'da mukim ... firmasına ihracaatı gerçekleştirilmek istenilen 78 kap 110 adet kuvet oturmalı oval ticari tanımlı beyan edilen eşya için ihracaat gerçekleşmediği halde gerçekleşmiş gibi göstermek suretiyle 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun 3/14. ve 3/18. maddesine aykırı davrandığı gözetilerek sanıklar hakkında açılan kamu davasının yapılan yargılamasında; sanıkların aşamalarda Türkmenistan'da mukim müşterinin Çerkezköy de bulunan ... firmasından da seramik ve vitrifiye ürünü aldıklarını, müşteri tarafından yüklemenin Çerkezköy de ... firmasından yapılmasının talep edildiğini, bu sebeple kendi eşyalarının bulunduğu kamyonun gecikmesinden dolayı diğer firmaya ait eşyaların önce yüklenmesi sebebiyle beyannameye konu eşyaların bir kısmının sehven yüklenemediğini beyan etmeleri karşısında, savunmalarının doğruluğunun araştırılması bakımından, ... firması yetkililerinin beyanlarının alınması ile bu firmanın aynı ülkeye aynı tarihte ihracaatının bulunup bulunmadığının ilgili Gümrük İdaresi'nden sorulması, varsa buna ait belgelerinin celp edilerek delillerin birlikte değerlendirilmesi suretiyle sanıkların olaydaki fonksiyonlarına göre hukuki durumlarının tayin ve takdir edilmesi gerektiği gözetilmeden eksik inceleme ve araştırma sonucu yazılı şekilde hüküm tesisi,
+Kabule göre de;
+Beraat eden ve kendisini müdafii ile temsil ettiren sanık ... lehine vekalet ücretine hükmedileceği gözetilmeden yazılı şekilde hüküm tesisi,
+Yasaya aykırı, katılan Gümrük İdaresi vekilinin ve sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca hükmün BOZULMASINA, 26.06.2019 tarihinde oy birliğiyle karar verildi.
