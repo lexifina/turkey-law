@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2018/2249 E. , 2019/12776 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili için açılan ilk davada saklı tutulan bölümün tahsili davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 4.Hukuk Dairesince istinaf isteminin kararı kaldırılmak suretiyle yeniden hüküm kurulmasına dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili için açılan ilk davada saklı tutulan bölümün tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idare vekili tarafından yapılan istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 4. Hukuk Dairesince HMK'nun 353/1-b-3 maddesi uyarınca ilk derece mahkemesinin kararı kaldırılmak suretiyle yeniden hüküm kurulmuş bu karar taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; davalı idare vekilince yapılan istinaf başvurusunun kabulü ile ... 1.Asliye Hukuk Mahkemesi nin 2016/146 Esas 2017/147 Karar sayılı kararı ortadan kaldırılarak taraflar arasında görülüp kesinleşen önceki davada tespit edilen bedel esas alınmak suretiyle davanın kısmen kabulü ile 6100 sayılı HMK'nun 353/1-b-3 maddesi uyarınca yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK 370. maddesi gereğince ONANMASINA, davalı idareden peşin alınan harçların istenildiğinde iadesine, davacıdan peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 26/06/2019 gününde oybirliğiyle karar verildi.
