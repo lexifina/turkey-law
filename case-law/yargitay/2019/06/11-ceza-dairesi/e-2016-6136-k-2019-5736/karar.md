@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/6136 E. , 2019/5736 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı Yasaya muhalefet
+HÜKÜM : Mahkumiyet
+
+1-Sanığın 2010 takvim yılında sahte fatura düzenlediği iddiasıyla açılan kamu davasında, sanığın suçlamayı kabul etmemesi, suça konu faturaların bilgisi dışında... isimli şahıs tarafından tanzim edildiğini, kendisinin işyerinde hiç bulunmadığını, sadece kuruluş aşamasında evraklar imzaladığını, bu kişinin kendisini kandırdığını ifade etmesi karşısında; gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından; suça konu faturaları kullanan kişi hakkında karşıt inceleme yapılıp yapılmadığının ilgili vergi dairesinden sorulması, yapılmış ise vergi raporlarının dosya arasına alınması, bu kişi hakkında sahte fatura kullanmaktan dava açılmış olup olmadığının araştırılması, açıldığının tespiti halinde dava dosyaları getirtilip incelenerek bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi, suça konu faturaları kullanan kişi dinlenerek sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldığı, sanığı ve savunmada adı geçen... isimli şahsı tanıyıp tanımadığının sorulması ve gerektiğinde faturalar üzerinde yer alan imzaların sanığa aidiyeti hususunda bilirkişi incelemesi yaptırılmasından sonra, toplanan tüm delillere göre sanığın hukuki durumunun değerlendirilmesi gerektiği gözetilmeden eksik araştırma ile yazılı şekilde hüküm kurulması,
+2- Kabule göre de; 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 27.06.2019 tarihinde oybirliği ile karar verildi.
