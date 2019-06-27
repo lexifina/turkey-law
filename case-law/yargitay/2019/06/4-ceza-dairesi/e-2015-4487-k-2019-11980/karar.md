@@ -1,0 +1,23 @@
+4. Ceza Dairesi 2015/4487 E. , 2019/11980 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret, yaralama, kişilerin huzur ve sükununu bozma
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+A-Sanık ... hakkında tehdit, hakaret ve yaralama suçlarından kurulan hükümler yönünden,
+1-TCK'da hapis cezası ile adli para cezasının seçenekli yaptırım olarak öngörüldüğü hallerde TCK'nın 61. maddesinde öngörülen ölçütlere göre somut olay irdelenip, anılan Kanunun 3. maddesindeki fiilin ağılığıyla orantılı ceza ve güvenlik tedbirine hükmolunur ilkesi de gözetilerek, seçenekli yaptırımlardan hangisinin seçildiğinin gösterilmesi, sonra da alt ve üst sınırlar arasında temel cezanın belirlenmesi gerekir.
+Adli sicil kaydında sabıkası bulunmayan sanık ... hakkında, katılan ...'na karşı yaralama ve hakaret suçlarından hüküm kurulurken, yeterli gerekçe gösterilmeden seçenek yaptırımlardan hapis cezasının tercih edilmesi,
+2-Sanık hakkında hakaret suçundan hüküm kurulurken, olayın meydana geldiği iddia edilen sokak üzerinde evin önünün aleni yerlerden olup olmadığı saptanıp sonucuna göre TCK'nın 125/4. maddesinin uygulanıp uygulanmayacağının tartışılmaması,,
+3-5237 sayılı TCK'nın 51/3. maddesinde, cezası ertelenen sanık hakkında, 1 yıldan az ve 3 yıldan fazla olmamak üzere bir denetim süresinin belirlenebileceğinin belirtilmesine karşın, sanık hakkında yaralama ve hakaret suçlarından dolayı denetim süresinin 3 ay 10 gün ve 2 ay 15 gün olarak belirlenmesi,
+4-Sanığın, tehdit suçunu katılanlar ... ve ...'na karşı tek fiille gerçekleştirdiği anlaşılmakla, sanık hakkında TCK'nın 43/2. maddesi gereği artırım yapılması gerektiğinin gözetilmemesi,
+5-Tehdit ve yaralama suçları nedeniyle dosyaya yansıyan ve talep edilen somut (maddi) bir zararın bulunmaması, manevi zararın ise hükmün açıklanmasının geri bırakılmasının uygulanmasına engel oluşturmaması, sanığın duruşmadaki hali olumlu görülerek takdiri indirim uygulanması, yeniden suç işlemeyeceği kanaatine varılarak hükmolunan hapis cezasının ertelenmesi karşısında, engel adli sicil kaydı bulunmayan sanık hakkında, kanuni olmayan gerekçeyle, ertelemeden daha lehe olan hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+B-Sanık ... hakkında kişilerin huzur ve sükununu bozma suçundan kurulan mahkumiyet hükmü yönünden;
+1-Bir kimseye telefon edilmesi, gürültü yapılması ya da aynı maksatla hukuka aykırı başka bir davranışta bulunulması eylemlerinin ısrarla yapılması halinde, TCK’nın 123. maddesindeki kişilerin huzur ve sükununu bozma suçunun oluşacağı gözetilmeden, sanığın, katılan ...'nun birlikte yaşadıkları evi terkederek anne-babasının evine gitmesinden sonra annesi ve kızkardeşini de yanına alarak katılan ile konuşup onu geri dönmesi için ikna etmek amacıyla olay mahalline gitmesi şeklinde gerçekleşen eylemlerinde, kişilerin huzur ve sükununu bozma suçunun özel kast unsurunun ne şekilde oluştuğu açıklanmadan yetersiz gerekçeyle mahkumiyet kararı verilmesi,
+2-Kişilerin huzur ve sükununu bozma suçu nedeniyle dosyaya yansıyan ve talep edilen somut (maddi) bir zararın bulunmaması, manevi zararın ise hükmün açıklanmasının geri bırakılmasının uygulanmasına engel oluşturmaması, sanığın duruşmadaki hali olumlu görülerek takdiri indirim uygulanması, yeniden suç işlemeyeceği kanaatine varılarak hükmolunan hapis cezasının ertelenmesi karşısında, engel adli sicil kaydı bulunmayan sanık hakkında, kanuni olmayan gerekçeyle, ertelemeden daha lehe olan hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+3-Kabule göre de;
+a-TCK'nın 51/3.maddesi uyarınca; cezası ertelenen hükümlü hakkında, bir yıldan az, üç yıldan fazla olmamak üzere, bir denetim süresi belirleneceği, bu sürenin alt sınırı, mahkûm olunan ceza süresinden az olamayacağı halde, huzur ve sükunu bozma suçundan verilen ve ertelenen hapis cezasında denetim süresinin 1 yıl yerine mahkumiyet süresi kadar tayin edilmesi suretiyle noksan denetim süreleri belirlenmesi,
+Kanuna aykırı ve o yer Cumhuriyet savcısı ve sanık ... müdafiinin temyiz nedenleri yerinde görüldüğünden, her iki sanık yönünden HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 27/06/2019 tarihinde oybirliğiyle karar verildi.
