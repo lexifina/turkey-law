@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2019/3282 E. , 2019/5583 K.
+
+"İçtihat Metni"KARAR
+
+... adına Av. ... ile 1-... adına Av. ... 2-Aslantürk Makine ve Enerji Kaz. İm. İnş. Malz. Ltd. Şti. aralarındaki dava hakkında Gebze 1 İş Mahkemesi'nden verilen 25/02/2016 günlü ve ... E. - 2016/288 K. sayılı hükmün, davalı Kurum avukatı arafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı Aslantürk Makine ve Enerji Kaz. İm. İnş. Malz. Ltd. Şti. ile dava dışı Aslantürk Teknik Tesisat Ltd. Şti.'nin kayıtları, adresleri ve yetkililerinin ticaret sicilden sorularak dosyaya eklenmesine yine her iki şirketin kapsam durumları kurumdan sorularak dayanak belgeler celp edilip, eklendikten sonra dosyanın incelenmek üzere gönderilmesi için mahalline geri çevrilmesine dair verilen 28/03/2019 tarihli geri çevirme kararımız üzerine; diğer hususlar yerine getirilmekle beraber, mahkemece Aslantürk Teknik Tesisat Taahhüt ve Tic. Ltd. Şti.'nin kapsam durumunun dosya arasına alınmadığı anlaşıldığından gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin; şirket kapsamının ve ilgili dayanak belgelerin celp edilip eklendikten sonra dosyanın incelenmek üzere mahalline GERİ ÇEVRİLMESİNE, 27/06/2019 gününde oybirliğiyle karar verildi.
