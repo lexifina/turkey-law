@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2018/2202 E. , 2019/7335 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Değişen suç vasfıyla güveni kötüye kullanma
+HÜKÜM : Sanığın TCK’nın 155/1, 62, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyetine
+
+Güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Sanığın üzerine atılı güveni kötüye kullanma suçunun uzlaştırma kapsamında olması nedeniyle dosyanın uzlaştırma bürosuna gönderildiği ancak taraflar arasında uzlaşma sağlanamadığı belirlenerek yapılan incelemede,
+Katılan ...’ın diğer katılan Av. ...'a ait büroda çalışmakta olduğu ve araba satın alma düşüncesiyle, alacağı krediye esas belge olmak üzere, katılan ...’tan maaş durumunu belirtir 15/07/2008 ve 31/12/2008 tanzim tarihli belgeleri imzalatarak aldığı, suça konu belgelerin sanıkta bulunduğu ve 14/12/2012 tarihli teslim tutanağı ile sanıktan alınarak zaptedildiği, bu belgelerin çalındığının iddia edilmesine karşın, sanığın bu belgeleri katılan ...'in kendisinde kalmasını istediğini savunduğu ve bu şekilde üzerine atılı güveni kötüye kullanma suçunu işlediği iddia olunan somut olayda; sanık savunması, katılanların beyanı, tanık beyanı ve tüm dosya kapsamından, sanığın kendisinde bırakılması amacına aykırı olarak dava konusu belgeleri 4 yıldan fazla muhafaza ettikten sonra, muhafaza edip düzenleyen veya kendisine belge düzenlenen katılanlara iade etmeyip kişisel amaçları doğrultusunda kullanmasında güveni kötüye kullanma suçunun tüm unsurlarının oluştuğu ve sanığın suçunun sabit olduğu gerekçesine dayanan mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin müvekkilinin suçsuz olduğuna ilişkin ve yerinde görülmeyen sair temyiz itirazlarının reddiyle hükmün ONANMASINA, 27.06.2019 tarihinde oybirliğiyle karar verildi.
