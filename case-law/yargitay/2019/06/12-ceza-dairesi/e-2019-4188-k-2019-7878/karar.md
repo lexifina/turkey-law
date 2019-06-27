@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/4188 E. , 2019/7878 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dairemizin 23/12/2015 tarihli, 2014/22644 Esas ve 2015/19488 Karar sayılı bozma ilamında, “İstanbul III Numaralı Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu görevlilerince, 08/08/1986 tarih, 2493 sayılı kararıyla onaylanan projesine aykırı olarak, çatı katına izinsiz parapet yapıldığının, ayrıca binanın pencere - doluluk oranlarında farklılık bulunduğunun, zemin kata çıkma altı konsollar eklendiğinin, pencere üstü süslemelerinin yapılmadığının, kuzeydoğu cephesindeki dış kapısının yerinin projeye uygun olmadığının tespit edildiği, bu tespitler üzerine ilgili Koruma Bölge Kurulunun 08/09/2009 tarih, 3894 sayılı kararıyla aykırılıkların giderilmesi ve izinsiz yapılan parapetin 6 ay içerisinde yıkılmasına karar verildiği, yine aynı Koruma Bölge Kurulu görevlilerince yapılan denetimde izinsiz yapılan parapetin kaldırılmış olduğunun, ancak onaylı projeye aykırı olarak binaya çatı katı yapıldığının tespit edildiği” şeklinde izinsiz yapılan uygulamaların belirtildiği, mahkemece bozma ilamına uyularak dava konusu taşınmazda yeniden keşif icra edilip bilirkişi raporu alındığı, ancak dosyaya sunulan raporda, incelemenin sadece çatıya ilişkin yapıldığı, diğer müdahalelere ilişkin tespit yapılmadığı anlaşılmakla,
+Bilirkişilerden, dava konusu diğer müdahalelere ilişkin ek rapor alınıp, 23/12/2015 tarihli bozma ilamındaki hususlar dikkate alınarak, sanığın hukuki durumunun takdir ve tayin edilmesi gerektiği gözetilmeksizin, eksik inceleme sonucu düzenlenen bilirkişi raporuna dayanılarak yazılı şekilde beraat kararı verilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince, hükmün isteme uygun olarak BOZULMASINA, 27/06/2019 tarihinde oybirliğiyle karar verildi.
