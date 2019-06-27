@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "12. Ceza Dairesi",
+  "chamber_as_listed": "12. Ceza Dairesi",
+  "esas_no": "2016/11144",
+  "karar_no": "2019/7869",
+  "decision_date": "2019-06-27",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=531503900",
+  "source_id": "531503900",
+  "source_sha256": "171dc435c7c6b5a96db2d98b03cdd9a5f19e5d931ea69ecb4e69cf0641131c51",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:531503900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
