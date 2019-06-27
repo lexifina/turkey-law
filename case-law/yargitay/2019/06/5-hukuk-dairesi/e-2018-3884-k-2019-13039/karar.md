@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2018/3884 E. , 2019/13039 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+
+Taraflar arasındaki tapu iptal ve tescil, bu mümkün olmadığı takdirde el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 1.Hukuk Dairesince istinaf isteminin kabulü ile HMK'nun 353/1-b-3 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, tapu iptal ve tescil, bu mümkün olmadığı takdirde el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idare vekili tarafından yapılan istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 1. Hukuk Dairesince HMK'nun 353/1-b-3 maddesi uyarınca ilk derece mahkemesinin kararı kaldırılmak suretiyle yeniden hüküm kurulmuş; bu karar, davalı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki ... İlçesi, ... Mahallesi, ... ada ... parsel sayılı taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde ve ilk derece mahkemesinden verilen karara karşı davalı idare tarafından yapılan istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılarak 6100 sayılı HMK'nun 353/1-b-3 maddesi uyarınca yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün HMK 370. maddesi gereğince ONANMASINA, aşağıda yazılı kalan harcın alınmasına ve peşin alınan temyize başvurma harcının Hazineye irad kaydedilmesine, 27/06/2019 gününde oybirliğiyle karar verildi.
