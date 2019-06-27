@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2017/4580 E. , 2019/4955 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+Taraflar arasında görülen davada Ankara 3. Asliye Ticaret Mahkemesi'nce verilen 26/06/2015 gün ve 2011/551 - 2015/567 sayılı kararı bozan Daire'nin 24/05/2017 gün ve 2015/15771 - 2017/3040 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, Özelleştirme Yüksek Kurulu'nun 01.12.2005 tarih ve 140 sayılı kararına istinaden müvekkilinin davalı şirketteki % 46,12 oranındaki hissesi, müvekkili ile dava dışı Ataer Holding A.Ş. arasında imzalanan sözleşme ile anılan şirkete devredildiğini, ihale şartnamesinin 25.14 ve 27.02.2006 tarihli hisse satış sözleşmesinin 6. maddeleri uyarınca davalı şirketin 2005 yılı kâr payının müvekkiline ait olacağını, davalı şirketin 2005 yılı 3, 6 ve 9. ayları mali tablolarının SPK'nun Seri=XI No=25 sayılı tebliğine göre hazırlanıp 01 Ocak - 30 Eylül 2005 dönem kârı (347.294.543) TL olarak açıklanmışken, 12 aylık mali tablolarının Uluslararası Finansal Raporlama Standardı'na göre (UFRS) hazırlanıp 01 Ocak-31 Aralık 2005 dönemi net kârının (193.392.407) TL olarak açıklandığını, 2005 yılı bilanço ve kâr-zarar hesaplarının müvekkilinin muhalefetine rağmen 30.03.2006 tarihli genel kurul toplantısında kabul edildiğini, hesaplama sisteminin yıl içinde müvekkiline daha az kâr payı ödenmesi amacıyla değiştirildiğini ileri sürerek, 30.03.2006 tarihli genel kurul kararının iptalini, (35.673.249) TL kâr payı fark tutarının temerrüt faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, davanın reddine dair verilen kararın taraf vekillerince temyizi üzerine karar Dairemizce bozulmuştur.
+Davalı vekili bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 27,10 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 389,49 TL para cezasının karar düzeltilmesini isteyen davalıdan alınarak Hazine'ye gelir kaydedilmesine, 27/06/2019 tarihinde oybirliğiyle karar verildi.
