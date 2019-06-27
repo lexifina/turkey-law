@@ -1,0 +1,6 @@
+13. Hukuk Dairesi 2019/1549 E. , 2019/7947 K.
+
+"İçtihat Metni"... vekili avukat ... ile 1-..., 2...Tanıtım Ajans Organizasyon Bilişim Basın Yayın İletişim Danışmanlık Hizmetleri Ltd. Şti. vekilleri avukat ... aralarındaki dava hakkında ... Bölge Adliye Mahkemesi 4. Hukuk Dairesinden verilen 20/12/2018 tarih ve 2018/2597-2018/2405 sayılı hükmün davalılar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+K A R A R
+Davacının açtığı dava sonucunda davanın kısmen kabulüne dair verilen ilk derece mahkemesi kararına karşı davacı vekili ve davalılar vekilinin istinaf başvurusunda bulunması üzerine ... Bölge Adliye Mahkemesi 4. Hukuk Dairesince, davalıların istinaf başvurusunun esastan reddine, davacının istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılarak davanın kabulüne karar verilmiş olup, verilen bu karar davalılar vekili tarafından temyiz edilmiş ise de, davalılar vekili 30.05.2019 havale tarihli dilekçe ile temyiz talebinden feragat ettiğini bildirmiş olması nedeniyle temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle davalıların temyiz dilekçesinin REDDİNE, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, peşin alınan 923,00 TL harcın istek halinde davalılara iadesine, 27/06/2019 gününde oybirliğiyle karar verildi.
