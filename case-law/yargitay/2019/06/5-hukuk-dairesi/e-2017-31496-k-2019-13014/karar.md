@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2017/31496 E. , 2019/13014 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 5. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte ... 4. Asliye Hukuk Mahkemesinin 2015/239 E. -2017/3 K. sayılı kararının Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idare vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, davalı idare vekilince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle ... Bölge Adliye Mahkemesi 5. Hukuk Dairesinin istinaf başvurusunun esastan ret kararı kaldırıldıktan sonra ... 4.Asliye Hukuk Mahkemesinin 2015/239E.-2017/3K. sayılı kararının incelenmesinde,
+Dosyada bulunan bilgi ve belgelere göre, taraflar arasında karar tarihinden sonra 23.05.2017 günlü sulh protokolünün yapıldığı anlaşılmıştır.
+Sulh, HMK'nın 313.vd. maddelerinde düzenlenmiştir. Sulh görülmekte olan bir davada tarafların arasındaki uyuşmazlığı kısmen veya tamamen sona erdirmek amacıyla mahkeme huzurunda yapmış oldukları bir sözleşme olup, hüküm kesinleşinceye kadar her zaman yapılabilir. Karar kesinleşinceye kadar yapılan her türlü sulh anlaşması mahkeme huzurunda yapılmış sulh olarak kabul edilir. Sulh, ilgili bulunduğu davayı sona erdirir ve kesin hüküm gibi hukuki sonuç doğurur.
+Bu itibarla, taraflar arasında yapılan Sulh sözleşmesinin usulüne uygun olup olmadığı araştırılıp, usulüne uygun ise HMK'nun 315 maddesi uyarınca işlem yapılıp, sonucuna göre karar verilmek üzere ... 4. Asliye Hukuk Mahkemesinin 2015/239E. -2017/3K. sayılı hükmünün HMK’nın 371. maddesi uyarınca BOZULMASINA, HMK’nın 373/1. maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 5. Hukuk Dairesine GÖNDERİLMESİNE, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 27/06/2019 gününde oybirliğiyle karar verildi.
