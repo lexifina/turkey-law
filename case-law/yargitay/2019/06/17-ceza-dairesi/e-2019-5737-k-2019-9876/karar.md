@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2019/5737 E. , 2019/9876 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kaybolmuş veya hata sonucu ele geçmiş eşya üzerinde tasarruf
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık ... hakkında kaybolmuş veya hata sonucu ele geçmiş eşya üzerinde tasarruf suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Yokluğunda verilen hükmün sanığın adres kayıt sistemindeki adresine çıkartılıp bu tebligatın 7201 sayılı Tebligat Kanunu'nun 21. maddesine göre yapıldığının anlaşılması karşısında; anılan Yasa’nın ilgili 21/1. maddesine göre; kendisine tebligat yapılacak kimseler gösterilen adreste bulunmaz veya tebellüğden imtina ederse, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza mukabilinde teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber, adreste bulunmama halinde tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine, varsa yönetici veya kapıcıya da bildirilir. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır.
+Somut olayda tebligat evrakında, Kanun'un 21. maddesine göre muhatabın adreste bulunmama nedenininin tespit edilmediği, beyanda bulunan komşusunun imzasının yer almadığı ya da imzadan çekinme nedenlerinin belirtilmediği görülmekle, Tebligat Kanunu'nun 21. maddesine uygun bir tebligat bulunmadığından; temyiz isteminin süresinde olduğunun anlaşılmasına göre, tebliğnamedeki temyiz isteminin süre yönünden reddine dair düşünceye iştirak edilmemiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...’in temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün tebliğnameye aykırı olarak ONANMASINA, 27.06.2019 tarihinde oy birliğiyle karar verildi.
