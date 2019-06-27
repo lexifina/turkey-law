@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/6217 E. , 2019/5751 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri ibraz etmeme
+HÜKÜM : Mahkumiyet
+
+213 sayılı VUK’nin 367. maddesi uyarınca kovuşturma şartı olan Vergi Dairesi Başkanlığı mütalaası ve dayanağı olan vergi suçu raporu ile eklerinin "2009 takvim yılına ait defter ve belgeleri ibraz etmemek" suçuna ilişkin olduğu, Bakırköy Cumhuriyet Başsavcılığı’nın 04.07.2013 tarih ve 2013/28868 Esas sayılı iddianamesi ile mütalaaya aykırı olarak "2008 takvim yılına ait defter ve belgeleri ibraz etmemek" suçundan kamu davası açıldığı, ancak bu suçla ilgili verilen mütalaa bulunmadığı dikkate alınarak; iddianameye konu olan "2008 takvim yılına ait defter ve belgeleri ibraz etmemek" suçu yönünden öncelikle durma kararı verilip, 213 sayılı VUK'nin 367. maddesi gereğince dava şartı olan mütalaanın verilip verilmeyeceğinin Vergi Dairesi Başkanlığından sorulması, verilmeyeceğinin anlaşılması durumunda davanın düşmesine karar verilmesi, mütalaaya konu olan "2009 takvim yılına ait defter ve belgeleri ibraz etmemek" suçundan ise Cumhuriyet Başsavcılığı'na suç duyurusunda bulunularak mütalaaya uygun dava açılması halinde birleştirilip sonucuna göre karar verilmesi gerektiği gözetilmeden, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün bu sebeplerden dolayı, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 27.06.2019 tarihinde oy birliği ile karar verildi.
