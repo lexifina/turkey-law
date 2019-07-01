@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/5034 E. , 2019/5667 K.
+
+"İçtihat Metni"
+... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ... arasındaki dava hakkında ... İş Mahkemesinden verilen 27/04/2017 günlü ve 2016/321 E. - 2017/146 K. sayılı karara karşı davalı Kurum avukatı tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 10. Hukuk Dairesinin 14/07/2017 gün ve 2017/1773 E. - 2017/1593 K. sayılı hükmü ile istinaf isteminin esastan reddine ilişkin kararın temyizen incelenmesi davalı Kurum avukatı tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+Dosyadaki kayıt ve belgelerden; davacının Halil İbrahim oğlu, 1957 doğumlu, Döğer Yenimahalle nüfusuna kayıtlı, ... olduğu anlaşılmakla, ... tevkifat listesinde yer alan bilgilerde ise, 1957 doğumlu, Döğer nüfusuna kayıtlı, “...” olduğu görülmekle, Türkiye çapında, nüfus araştırması ve taraması yapılmak suretiyle, “...” adında bir kimse olup olmadığı hususu nüfus müdürlüğünden sorulmalı, gelen yazı cevapları eklenerek gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 01/07/2019 gününde oybirliğiyle karar verildi.
