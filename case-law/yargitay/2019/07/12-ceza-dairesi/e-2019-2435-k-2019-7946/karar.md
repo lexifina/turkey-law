@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/2435 E. , 2019/7946 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2, 62/1, 51/1-3-6-7-8. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafi tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay gecesi sanığın idaresindeki araç ile seyir halindeyken kontrollü kavşağa geldiğinde kendisine sarı fasılalı ışık yanmaktayken geçiş yaptığı esnada, hızlı bir şekilde gelen başka bir aracın kendi aracına çarptığını ve kendisinin yaralandığını beyan ettiği olayda; sanığın yapılan alkol muayenesinde 0,62 promil alkollü olduğunun anlaşıldığı ancak sanığın aracına çarpan araç sürücüsünün tespit edilemediği, sanığın şikayetinin bulunmadığı ve 2918 sayılı yasanın 48. maddesinde yer alan “Hususi otomobil sürücüleri bakımından 0.50 promilin, diğer araç sürücüleri bakımından 0.20 promilin üzerinde alkollü olan sürücülerin trafik kazasına sebebiyet vermesi hâlinde, ayrıca Türk Ceza Kanununun ilgili hükümleri uygulanır.” şeklindeki düzenleme karşısında sanığın kazaya sebebiyet verdiğine ilişkin dosya kapsamı itibariyle bir tespitin bulunmadığı da dikkate alındığında yasal unsurları oluşmayan atılı trafik güvenliğini tehlikeye sokma suçundan sanığın beraatine karar verilmesi gerekirken, delillerin yanlış değerlendirilmesi sonucu oluşa ve dosya kapsamına uygun düşmeyen gerekçelere dayanılarak yazılı şekilde mahkumiyet hükmü kurulması;
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince, isteme uygun olarak BOZULMASINA, 01/07/2019 tarihinde oybirliğiyle karar verildi.
