@@ -1,0 +1,9 @@
+4. Ceza Dairesi 2015/9341 E. , 2019/12209 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇLAR : Tehdit, kasten yaralama
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+7201 sayılı Tebligat Kanunu'nun 10/2. madde ve fıkrasının, “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” hükmü ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntem benimsenmiş olması karşısında, önce bilinen en son adres esas alınarak, Tebligat Kanunu'nun 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanunun 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek tebliğ işlemlerinin tamamlanması gerektiği gözetilmeksizin, sanıklar ... ve Nazmiye Altürk'ün yokluklarında verilen hükmün, duruşmada beyanları alınırken bildirdiği adres yerine, doğrudan Mernis adresine Tebligat Kanununun 21/2. maddesi gereğince tebliğ edilmesinin usule aykırı olmasından dolayı yapılan yapılan tebligatların usülsüz olması karşısında, temyiz iradesinin belirlenmesi bakımından gerekçeli kararların sanıklar ... ve Nazmiye Altürk'e usulünce tebliğ olunması gerektiği,
+Anlaşıldığından, sanık ... Balta'nın temyiz davası isteği hakkında şimdilik bir KARAR VERMEYE YER OLMADIĞINA ve dosyanın, tebliğ işlemleri gerçekleştirildikten sonra tebliğ edildiğine dair evrak, verilmesi halinde temyiz dilekçesi de eklenerek ve EK TEBLİĞNAME DÜZENLENDİKTEN sonra Dairemize yollanılmak üzere, incelenmeksizin karar mahkemesine GERİ GÖNDERİLMESİNE, 01/07/2019 tarihinde oybirliğiyle karar verildi.
