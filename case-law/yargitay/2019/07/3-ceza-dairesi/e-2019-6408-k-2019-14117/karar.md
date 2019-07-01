@@ -1,0 +1,17 @@
+3. Ceza Dairesi 2019/6408 E. , 2019/14117 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanık hakkında yaralama suçundan kurulan mahkumiyet hükmüne yönelik yapılan temyiz incelemesinde;
+a) Sanığın, tekerrüre esas alınan Edremit 3. Asliye Ceza Mahkemesinin 29.12.2009 tarih, 2008/115 Esas, 2008/480 Karar sayılı ilamı verilen TCK'nin 106/1-1. cümlesinde düzenlenen tehdit suçundan verilen 5 ay 25 gün hapis cezasına ilişkin ilamın 02/12/2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nin 253. maddesine göre uzlaştırma kapsamına alındığının anlaşılması karşısında, anılan hükme ilişkin, uyarlama yargılaması yapılıp yapılmadığı araştırılarak, sonucuna göre sanık hakkında TCK'nin 58. maddesi uyarınca tekerrür hükümlerinin uygulanıp uygulanmayacağının yeniden değerlendirilmesi zorunluluğu,
+b) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden hukuki durumun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 6723 sayılı Kanun’un 33. maddesi ile değişik 5320 sayılı Kanun’un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA,
+2) Sanık hakkında 6136 sayılı Kanun'a aykırılık suçundan kurulan mahkumiyet hükmüne yönelik yapılan temyiz incelemesinde;
+a) 6136 sayılı Kanun'un 4. maddesi kapsamında yasak niteliği haiz olmayan suça konu tüfeğin olay sırasında sanık tarafından olayın gerçekleştiği iş yerinden alınarak kullanıldığı, olayda 6136 sayılı Kanun'un 15/4. maddesinde yer alan "sırf saldırıda kullanmak amacıyla taşıma" unsurunun oluşmadığı anlaşılmakla 6136 sayılı Kanun'un 15/4. maddesi uyarınca cezalandırılamayacağı gözetilmeden yazılı şekilde mahkumiyetine karar verilmesi,
+Kabule göre de;
+b) Sanığın, tekerrüre esas alınan Edremit 3. Asliye Ceza Mahkemesinin 29.12.2009 tarih, 2008/115 Esas, 2008/480 Karar sayılı ilamı verilen TCK'nin 106/1-1. cümlesinde düzenlenen tehdit suçundan verilen 5 ay 25 gün hapis cezasına ilişkin ilamın 02/12/2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nin 253. maddesine göre uzlaştırma kapsamına alındığının anlaşılması karşısında, anılan hükme ilişkin, uyarlama yargılaması yapılıp yapılmadığı araştırılarak, sonucuna göre sanık hakkında TCK'nin 58. maddesi uyarınca tekerrür hükümlerinin uygulanıp uygulanmayacağının yeniden değerlendirilmesi zorunluluğu,
+c) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden hukuki durumun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerle, 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 01.07.2019 gününde oy birliğiyle karar verildi.
