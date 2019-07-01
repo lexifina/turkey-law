@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2018/6457 E. , 2019/13258 K.
+
+"İçtihat Metni"MAHKEMESİ : Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili için açılan ilk davada saklı tutulan bölümün tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 4. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte...Asliye Hukuk Mahkemesinin 2017/98 E.-2017/176 K. sayılı kararın Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili için açılan ilk davada saklı tutulan bölümün tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idare vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 4. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, davalı idare vekilince temyiz edilmiştir
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre, ilk davada saklı tutulan bölümün tahsili talebinin kabulüne ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun kabul edilerek HMK'nun 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir. Ancak,
+28.04.2018 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 7139 sayılı Kanun ile ... 492 sayılı Harçlar Kanununa göre alınan harçlardan muaf hale geldiğinden
+... Bölge Adliye Mahkemesi 4. Hukuk Dairesinin 2017-1625 Esas ve 2018-451 Karar sayılı ilamının hüküm fıkrasının 4. bendinin a ve b bentlerinin hükümden çıkartılmasına, yerine (Davalı kurum harçtan muaf olduğundan harç alınmasına yer olmadığına, davacı tarafça peşin yatırılan harçların karar kesinleştiğinde ve talep halinde iadesine,) cümlesinin yazılmasına, Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, peşin alınan harçların istenildiğinde iadesine, 01/07/2019 gününde oybirliğiyle karar verildi.
