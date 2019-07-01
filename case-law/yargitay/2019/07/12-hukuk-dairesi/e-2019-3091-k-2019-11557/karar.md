@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2019/3091 E. , 2019/11557 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : Ticareti Usulüne Aykırı Terk Etmek
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+İlk derece mahkemesinin dosyası içerisinde şikayetin dayanağı olan ödeme emrinin tebliğ edilip edilmediğine dair tebligat parçasının bulunmadığı, temyiz incelemesinin yapılabilmesi için tebligat parçasının gerektiği anlaşıldığından,
+Dosyanın yukarıda belirtilen eksikliğin giderilmesinden sonra Dairemize gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01/07/2019 tarihinde oy birliğiyle karar verildi.
