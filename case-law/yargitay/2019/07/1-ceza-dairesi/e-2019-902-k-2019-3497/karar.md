@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2019/902 E. , 2019/3497 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Ölüme sebebiyet verecek şekilde kasten yaralama
+HÜKÜM : Mahkumiyet.
+
+TÜRK MİLLETİ ADINA
+Oluşa ve tüm dosya kapsamına göre, maktule ve sanığın yaşlı olup huzurevinde kaldıkları, olay günü yaşanan tartışma sırasında maktulün sanığa hakaret edip terlikle vurmasından sonra sanığın da elindeki terlikle maktule vurmasını müteakip dengesini kaybeden maktulün mutfak masasına çarpıp yere düşerek, künt göğüs travmasına bağlı kot kırıklarıyla birlikte akciğer laserasyonundan gelişen iç kanama ve komplikasyonlar sonucu öldüğü olayda, eylemi saldırıda kullanmaya elverişli silah niteliğindeki terlikle maktule vurarak işleyen sanığın 5237 sayılı TCK'nin 87/4-2. cümlesi yerine aynı Yasanın 87/4-1. cümlesi uyarınca mahkumiyetine karar verilmesi yanında, sanık hakkında 5237 sayılı TCK'nin 87/4-l. cümle ve 29. maddeleri uyarınca belirlenen 4 yıl 9 ay 18 gün hapis cezasından aynı Yasanın 62. maddesi uyarınca 1/6 oranında indirim yapılması sonucu cezanın 4 yıl hapis yerine 3 yıl 12 ay hapis olarak eksik belirlenmesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanık ...’ın maktul ...’u kasten yaralama sonucu ölümüne neden olma suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrike ve takdire ilişkin cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümde eleştiri nedenleri dışında bir isabetsizlik görülmemiş olduğundan,sanık müdafiinin suçun sübutuna yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle hükmün tebliğnamedeki düşünce gibi ONANMASINA, 01.07.2019 gününde oy birliği ile karar verildi.
