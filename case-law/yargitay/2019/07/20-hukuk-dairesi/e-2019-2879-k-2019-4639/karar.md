@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2019/2879 E. , 2019/4639 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Rücuen tazminat istemine ilişkin olarak açılan davada ... 4. Asliye Hukuk ile ... 17. Asliye Hukuk Mahkemelerince ayrı ayrı görevsizlik- yetkisizlik kararı verilmesi nedeni ile dosyada son karar bölge adliye mahkemelerinin faaliyete geçmesinden sonra verilmiş ise de iki farklı bölge adliye mahkemesinin yargı çevresinde kalan mahkemelerce karşılıklı olarak yetkisizlik kararı verilmiş olması ve 5235 sayılı Kanunun 36/3. maddesi gereğince bölge adliye mahkemeleri hukuk dairelerinin görevinin yargı çevresi içerisinde bulunan adlî yargı ilk derece hukuk mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, dava dışı işçiye ödenen işçilik alacaklarının rücuan tahsili istemine ilişkindir.
+... 4. Asliye Hukuk Mahkemesince, davalı şirket hakkında ... 5. Asliye Ticaret Mahkemesinin 20.11.2014 tarih ve 2014/154 Esas sayılı dosyası üzerinden iflas kararı verildiğinden ve dava, iflas kararından sonra açıldığından davanın kayıt kabul davası niteliğinde olduğu da dikkate alınarak, müflis şirketin iflas işlemleri ...’da yürütülmekte olduğundan ve iflas kararını veren mahkemenin ...'da bulunmasından dolayı eldeki davanın ... Mahkemelerinde görülmesi gerektiği gerekçesiyle görevsizlik ve yetkisizlik kararı verilmiştir.
+... 17. Asliye Hukuk Mahkemesi ise, kayıt kabul davası olarak görülmesi mümkün olmayan iş bu davada kesin yetki kuralının ve davalının yetki itirazının bulunmaması nedeniyle davanın ilk açıldığı ... 4. Asliye Hukuk Mahkemesi uyuşmazlığı çözmeye yetkili olduğu gerekçesiyle görevsizlik kararı vermiştir.
+İİK’nın 235. maddesinde, "sıra cetveline itiraz edenler, cetvelin ilanından itibaren onbeş gün içinde iflasa karar verilen yerdeki ticaret mahkemesine dava açmaya mecburdurlar" hususu düzenlenmiştir.
+Somut olayda, ... 5. Asliye Ticaret Mahkemesinin 20/11/2014 tarih ve 2014/154 Esas sayılı dosyası üzerinden müflis davalı şirket hakkında iflas kararı verildiği anlaşıldığından uyuşmazlığın ... Nöbetçi Asliye Ticaret Mahkemesinde görülerek sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda belirtilen nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri ve 5235 sayılı Kanunun 36/3. maddesi gereğince ... Nöbetçi Asliye Ticaret Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 01/07/2019 gününde oy birliğiyle karar verildi.
