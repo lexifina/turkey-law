@@ -1,0 +1,10 @@
+23. Hukuk Dairesi 2019/412 E. , 2019/3090 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+K A R A R
+Davacı vekilince açılan genel kurul kararının iptali davasının sonucunda mahkemece davanın kabulüne karar verilmiş olup verilen kararın davalı vekilince temyiz edilmesi üzerine Dairemizce yerel mahkeme kararının onanmasına karar verilmiştir.
+Bu kez Dairemiz kararına karşı davalı vekilince karar düzeltme talebinde bulunulmuştur.
+Dava, genel kurul kararlarının iptali istemine ilişkindir. Genel kurulda alınan kararların iptali için yasa, ana sözleşme, afaki ve iyi niyet kurallarına aykırılık halleri bulunması ve toplantıya katılan ortakların alınan karara muhalif kalarak muhalefetlerini toplantı tutanağına yazdırmaları gerekir.
+Gündemde olmayan bir hususun 1/10 ortağın talebi ile gündeme eklenmesi mümkündür. Gündeme eklenecek bu hususlar içinde yönetim ve denetim kurulu seçimi de vardır.
+Somut olayda; davacıların yetkisiz organca kooperatif genel kurula çağrıldığını iddia etmiş ve genel kurul kararlarının iptalini istemişlerdir. Genel kurul tutanağı incelendiğinde davacıların oylamadan sonra muhalefetlerini tutanağa yazdırmadıkları oylamadan önce peşin olarak muhalefet şerhi koydukları anlaşılmaktadır. Muhalefetlerin oylamadan sonra yapılma zorunluluğu bulunduğundan peşin olarak yapılan muhalefetin dava açmak için yeterli olmadığı Dairemizin yerleşik içtihatlarındandır. Genel kurulda alınan kararların yoklukla malul olmasını gerektirir husus da bulunmadığından davacıların dava açma hakkı bulunmadığından davanın kabulü doğru görülmemiş kararın bu gerekçe ile bozulması gerekirken bu hususların gözden kaçırılarak onandığı anlaşıldığından onama kararının kaldırılarak kararın bu gerekçe ile bozulmasına karar verilmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle davalı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 25.10.2018 tarihli, 2016/2442 Esas, 2018/4952 Karar sayılı onama ilamının kaldırılmasına, mahkeme kararının BOZULMASINA, peşin alınan temyiz harcı ile karar düzeltme harcınnın istek halinde davalıya iadesine 01.07.2019 tarihinde oy birliğiyle karar verildi.
