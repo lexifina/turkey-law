@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2017/4843 E. , 2019/5009 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada İstanbul Anadolu 3. Asliye Ticaret Mahkemesince verilen 04/06/2015 gün ve 2014/160 - 2015/436 sayılı kararı bozan Daire'nin 21/03/2017 gün ve 2016/1936 - 2017/1678 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, Borusan Mannesman Boru San. ve Tic. A.Ş'nin sigortalısı bulunduğu, müvekkili şirket nezdinde 28/02/2012/2013 vadeli Makine Kırılması Sigorta Poliçesinin, Ergo Sigorta A.Ş'nin jeran olarak yer aldığı 3 ayrı sigorta şirketi tarafından müştereken teminat altına alınmış olup, müvekkilinin hissesinin % 30,5 olarak kabul edildiğini, sigortalıya ait Kone marka, 30 ton kapasiteli, 2012 yılı imali 2 adet kafes yapıda, tek kirişli açık saha portal vincin çalıştığı beton zeminde döşeli bulunan bir tarafta 300 mt, diğer tarafta 300 mt olan 2 adet rayın alt plakalarında eğilme, çatlama, ray altındaki plakalarda eğilme, beton zeminde çökme şeklinde hasar meydana geldiğini, vincin montajının davalı tarafından yapılıp, 2012 yılı Temmuz ayında sigortalıya teslim edildiğini, sonrasında ise söz konusu portal vincin ray altı plakalarında oynamalar tespit edildiğini, işbu hasar sebebiyle sigortalıya hasar bedelini ödeyen müvekkilinin sigortalısının haklarına halef olduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 51.850,00 USD’nin fiili ödeme günündeki kur üzerinden TL karşılığının 09/12/2013 ödeme tarihinden itibaren Merkez Bankası'nın dövize uyguladığı en yüksek oranlı faiziyle davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre davanın reddine dair verilen karar davacı vekilinin temyizi üzerine Dairemizce bozulmuştur.
+Bu kez davalı vekili karar düzeltme talebinde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 27,10 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 389,49 TL para cezasının karar düzeltilmesini isteyen davalıdan alınarak Hazine'ye gelir kaydedilmesine, 01/07/2019 tarihinde oybirliğiyle karar verildi.
