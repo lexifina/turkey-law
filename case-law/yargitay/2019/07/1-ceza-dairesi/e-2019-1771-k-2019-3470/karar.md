@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2019/1771 E. , 2019/3470 K.
+
+"İçtihat Metni"(KANUN YARARINA BOZMA İSTEMİ)
+
+İntihara yönlendirme suçundan şüpheli ... haklarında yapılan soruşturma evresi sonucunda, İstanbul Cumhuriyet Başsavcılığınca verilen 09/10/2018 tarihli ve 2018/107735 soruşturma, 2018/73079 sayılı kovuşturmaya yer olmadığına dair karara karşı yapılan itirazın reddine ilişkin İstanbul 5. Sulh Ceza Hâkimliğinin 10/01/2019 tarihli ve 2018/5815 değişik iş sayılı kararı ile ilgili olarak;
+Dosya kapsamına göre, şüpheli ... ile müteveffa ... arasında duygusal bir yakınlık olduğuna, intihar olayının gerçekleştiği 20/06/2018 tarihinde de şüpheli ile müteveffanın bir restoranda bir araya geldiğine, aralarında çıkan tartışma esnasında müteveffanın "ben intihar edeceğim, gidip kendimi köprüden atacağım ve bunu yapacağım göreceksin" şeklindeki sözlerine karşılık şüphelinin "yapamazsın, sıkıyorsa atla, sen kendini ne sanıyorsun" diyerek cevap verdiği ve olay yerinden ayrıldığına yönelik tanık ifadelerinin yargılamayı yapacak mahkemece değerlendirilmesi gerektiği cihetle, kamu davası açılması için yeterli şüphe oluşturacak delil bulunduğu gözetilerek itirazın kabulü yerine, yazılı şekilde reddine karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan Kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü'nün 03/04/2019 gün ve 94660652-105-34-3337-2019-Kyb sayılı yazılı istemlerine müsteniden Yargıtay Cumhuriyet Başsavcılığının tebliğnamesi ile Dairemize ihbar ve dava evrakı gönderilmekle, incelenerek gereği düşünüldü;
+
+TÜRK MİLLETİ ADINA
+
+Kanun yararına bozma talebine dayanılarak Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, İstanbul 5. Sulh Ceza Hâkimliğinin 10/01/2019 tarihli ve 2018/5815 değişik iş sayılı Kararının 5271 sayılı CMK'nin 309. maddesi uyarınca KANUN YARARINA BOZULMASINA, diğer işlemlerin yapılabilmesi için dosyanın Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01/07/2019 gününde oy birliğiyle karar verildi.
