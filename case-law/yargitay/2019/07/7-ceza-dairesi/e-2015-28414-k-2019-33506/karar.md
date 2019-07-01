@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2015/28414 E. , 2019/33506 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Yasaya muhalefet
+HÜKÜM : Kaçakçılık suçundan tüm sanıklar hakkında kamu davasının zamanaşımı nedeniyle düşürülmesine, teşekkül halinde kaçakçılık suçundan sanıklar ..., ..., ... ve ... hakkında hükümlülük, sanıklar ... ve ... hakkında beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanıklar hakkında teşekkül halinde kaçakçılık suçundan kamu davası açılmış olması karşısında, eylem tek olduğu halde iki ayrı suçtan dava açılmış gibi eylem bölünerek hem zamanaşımı nedeniyle ortadan kaldırma, hem de beraat ve mahkumiyet kararı verilmesi sonuca etkili görülmediğinden bozma nedeni yapılmamıştır.
+Sanıklar hakkında teşekkül halinde kaçakçılık suçundan dava açılmış ise de, oluş ve dosya içeriğine göre, sübutu halinde sanıkların eyleminin suç tarihinde yürürlükte bulunan ve lehe olan 4926 sayılı Yasanın 3/c maddesi yollamasıyla 4/c ve 5/son maddeleri kapsamında toplu kaçakçılık suçunu oluşturacağı, buna göre 29.07.2004 suç tarihi itibarıyla hüküm tarihinde, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen zamanaşımı tamamlanmış bulunduğu cihetle sanıklar ... ile ... müdafiilerinin, sanık ... ve katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, anılan madde uyarınca sanıklar hakkındaki kamu davasının zamanaşımı nedeniyle 5237 sayılı 5271 sayılı CMK’nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 01.07.2019 tarihinde oy birliği ile karar verildi.
