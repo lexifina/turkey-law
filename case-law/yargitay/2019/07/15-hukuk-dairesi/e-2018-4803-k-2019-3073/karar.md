@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/4803 E. , 2019/3073 K.
+
+"İçtihat Metni"Davacı ... Yapı İnş. San. ve Tic. Ltd. Şti. ile davalı ... İnş. İç ve Dış Tic. Ltd. Şti., birleşen 2011/187 Esas sayılı davada davacı ... İnş. İç ve Dış Tic. Ltd. Şti. ile davalı ... Yapı İnş. San. ve Tic. Ltd. Şti. arasındaki davadan dolayı ... 6. Asliye Ticaret Mahkemesince verilen 12.09.2017 gün ve 2016/161-2017/676 sayılı hükmü onayan Dairemizin 20.06.2018 gün ve 2018/104-2574 sayılı ilamı aleyhinde davacı-birleşen dosya davalısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen davacı-birleşen dosya davalısına yükletilmesine, 01.07.2019 gününde oybirliğiyle karar verildi.
