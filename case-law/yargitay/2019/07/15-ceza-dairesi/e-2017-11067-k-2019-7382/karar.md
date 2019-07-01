@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/11067 E. , 2019/7382 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK.nın 155/2, 43/1 62, 52/2, 53, 58 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın... Tüketim Malları Otomotiv Gıda İnş. Paz. Aş.'nin satış elemanı olarak çalıştığı dönemde şirket adına yaptığı satışlardan değişik tarihlerde tahsil ettiği 135.131 TL'yi şirkete vermeyerek, hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia edilen olayda; sanığın ikrara dayanan savunmaları, katılan beyanları, tanık anlatımları, 19/08/2011 tarihli tutanak ve dosya kapsamına göre; sanığın şirket adına tahsil ettiği paraları uhdesinde tutmak şeklinde gerçekleşen eylemi sonucu zincirleme şekilde hizmet nedeniyle güveni kötüye kullanmak suçunun subuta erdiği gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanığın adli sicil kaydında yer alan Ankara 5. Sulh Ceza Mahkemesi’nin 25.12.2008 gün ve 2008/637Esas, 2008/1720 Karar sayılı ilamının kesin hüküm niteliğinde olduğu ve 1412 sayılı CMUK'nın 305/2. maddesi gereğince tekerrüre esas alınamayacağı gözetilmeden, sanığın mükerrir sayılarak cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından TCK'nın 58. maddesinin uygulamasına ilişkin bölümün çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 01/07/2019 tarihinde oybirliğiyle karar verildi.
