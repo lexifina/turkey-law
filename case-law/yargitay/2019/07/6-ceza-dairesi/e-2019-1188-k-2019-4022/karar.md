@@ -1,0 +1,14 @@
+6. Ceza Dairesi 2019/1188 E. , 2019/4022 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli yağmaya kalkışma, nitelikli yağma, kişiyi hürriyetinden yoksun kılma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+Bakırköy 11. Ağır Ceza Mahkemesinin 26/10/2018 tarih, 2014/205 Esas, 2015/129 sayılı kararı ile nitelikli yağma, yağmaya kalkışma ve özgürlüğü kısıtlama suçlarından verilen mahkumiyet hükmüne karşı, sanık ... savunmanının, CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; İstanbul Bölge Adliye Mahkemesi 7. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 21/02/2019 tarih, 2019/575 Esas – 2019/430 Karar sayılı "İstinaf talebinin reddi'' kararına karşı, sanık ... savunmanı tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde ileri sürülen hususlar ile re'sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+
+I-) Sanık ... hakkında mağdur ...’a yönelik yağmaya kalkışma ile mağdurlar ... ve ...’e yönelik kişiyi hürriyetinden yoksun kılma, suçlarından mahkumiyetine dair kurulan yerel mahkeme hükmüne dair istinaf isteminin “Esastan reddi” kararına yönelik temyiz istemi ile sanık ... hakkında kurulan mahkumiyet hükmüne yönelik duruşmalı inceleme isteminin incelenmesinde;
+
+Hükmolunan cezaların tür ve sürelerine göre, yağma, yağmaya kalkışma ve kişiyi hürriyetinden yoksun kılma suçlarından “İstinaf isteminin esastan reddine” dair kurulan istinaf hükmünün kesin olduğu anlaşıldığından, 5271 sayılı CMK'nin 286/1-a-b ve 298/1. maddeleri uyarınca sanık ... savunmanının temyiz talebi ile 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK.un 318. maddesi gereğince duruşmalı inceleme isteminin ayrı ayrı REDDİNE,
+II-) Sanık ... hakkında mağdur ...’e yönelik nitelikli yağma suçundan mahkumiyetine dair kurulan yerel mahkeme hükmüne ilişkin “İstinaf isteminin esastan reddi”, kararına yönelik temyiz isteminin incelenmesinde ise;
+
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında kurulan hükmün usul ve kanuna uygun olduğu gerekçesiyle, istinaf talebinin reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... savunmanının, temyiz itirazlarının CMK'nin 302/1 maddesi gereğince reddiyle, İstanbul Bölge Adliye Mahkemesi 7. Ceza Dairesinin 21/02/2019 tarih, 2019/575 Esas, 2019/430 Karar sayılı “İstinaf isteminin esastan reddi” kararının tebliğnameye uygun olarak ONANMASINA, CMK‘nin 7165 sayılı Kanun ile değişik 304.maddesi gereğince, dosyanın Bakırköy 11.Ağır Ceza Mahkemesine; kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 7.Ceza Dairesine gönderilmesine, 01.07.2019 tarihinde oy birliğiyle karar verildi.
