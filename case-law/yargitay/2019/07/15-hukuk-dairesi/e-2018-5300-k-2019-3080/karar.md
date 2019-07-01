@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/5300 E. , 2019/3080 K.
+
+"İçtihat Metni"Davacı ... Elektronik San. ve Tic. A.Ş. (Eski Ünvanı:Enerji Elektronik San. A.Ş.) ile davalı ... Tic. A.Ş., birleşen 2011/860 Esas sayılı davada davacı ... Tic. A.Ş. ile davalı Seıkon Elektronik San. ve Tic. A.Ş. (Eski Ünvanı:Enerji Elektronik San. A.Ş.) arasındaki davadan dolayı ... 4. Asliye Ticaret Mahkemesince verilen 28.09.2017 gün ve 2017/235-940 sayılı hükmü onayan Dairemizin 11.07.2018 gün ve 2018/190-3020 sayılı ilamı aleyhinde davalı-birleşen dosya davacısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen davalı-birleşen dosya davacısına yükletilmesine, 01.07.2019 gününde oybirliğiyle karar verildi.
