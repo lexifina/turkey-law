@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2018/376 E. , 2019/13251 K.
+
+"İçtihat Metni"MAHKEMESİ : Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini, birleşen dava müdahalenin men'i ve kal istemi davalarından dolayı yapılan yargılama sonunda: Asıl davanın kabulüne birleşen dava hakkında yer olmadığına ilişkin verilen ilk derece mahkemesinin kararına karşı davacı (davalı) idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 6. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte ... Asliye Hukuk Mahkemesinin 2015/2441 E.-2017/433K. sayılı kararının Yargıtay'ca incelenmesi, davacı (davalı) idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini, birleşen dava müdahalenin men'i ve kal istemine ilişkindir.
+İlk derece mahkemesince asıl davanın kabulüne, birleşen dava hakkında karar verilmesine yer olmadığına ilişkin olarak verilen karara karşı, davacı- birleşen dosya davalısı vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 6. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, davacı- birleşen dosya davalısı temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arazi niteliğindeki ... Köyü 268 ve 2049 parsel sayılı taşınmazlara 2942 sayılı Kamulaştırma Kanununun 11/1-f maddesi uyarınca gelir metodu esas alınarak değer biçilmesine ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine, dava konusu taşınmazın davalı adına olan tapu kaydının iptali ile yol olarak terkinine karar verilmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı (davalı) idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK 370. maddesi gereğince ONANMASINA, peşin alınan harçların istenildiğinde iadesine, 01/07/2019 gününde oybirliğiyle karar verildi.
