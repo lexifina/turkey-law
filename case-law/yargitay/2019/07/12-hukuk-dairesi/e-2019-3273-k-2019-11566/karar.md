@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2019/3273 E. , 2019/11566 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : Ticareti Usulüne Aykırı Terk Etmek
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede,
+Sanığın üzerine atılı 2004 satılı İİK’nın 337/a. maddesine aykırılık suçunun soruşturma ve kovuşturmasının şikayet şartına bağlı olduğu,İİK’nın Onaltıncı Bab’ında düzenlenen bir kısım Suçlar bakımından şikayet hakkının doğması için bu suçların niteliği gereği icra takibinin kesinleşmesi gerektiği, icra takibi kesinleşmeden yapılacak olan şikayetin henüz doğmamış bir hakkın kullanımı niteliğinde olacağı ve usulüne uygun bir şikayet konumuna getirmeyeceği,
+Somut uyuşmazlıkta, şikayete dayanak olan icra takip dosyasında borçlu şirket vekilinin 30/12/2009 tarihli takibe itirazı üzerine açılan ... 11.Asliye Ticaret Mahkemesi’nin 2013/36 Esas ve 2013/116 Karar sayılı, 03/12/2013 tarihli kararı ile icra takibinin devamına dair karar verildiği, ancak Uyap üzerinden yapılan sorgulamada söz konusu bu kararın henüz kesinleşmemiş olduğunun anlaşıldığı, bu haliyle takibin kesinleşmediği hususu dikkate alındığında, şikayet başvurusunun da henüz takip kesinleşmeden yapıldığı ve buna göre kovuşturma şartının gerçekleşmeyeceğinin anlaşılması karşısında, sanık hakkında açılan davanın CMK’nın 223/8. maddesi gereğince “düşmesine” karar verilmesi gerekirken yazılı şekilde beraatine dair hüküm kurulması,
+Kanuna aykırı ve şikayetçi vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanun'un 8/1. madde ve fıkrası aracılığıyla uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Kanun'un 322. maddesinin verdiği yetkiye dayanarak karar verilmesi mümkün bulunduğundan, 5271 sayılı CMK’nın 223/8 maddesi uyarınca sanık hakkında açılan KAMU DAVASININ DÜŞMESİNE, 01/07/2019 tarihind oy birliğiyle karar verildi.
