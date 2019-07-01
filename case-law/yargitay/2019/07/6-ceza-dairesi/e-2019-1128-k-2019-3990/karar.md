@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2019/1128 E. , 2019/3990 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf isteminin esastan reddi
+
+Gaziantep 4. Ağır Ceza Mahkemesi'nin 18/09/2018 gün, 2018/244 Esas, 2018/371 Karar sayılı ilamı ile nitelikli yağma suçundan verilen mahkumiyet hükmüne karşı, sanık ... ve savunmanının, CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Gaziantep Bölge Adliye Mahkemesi 8. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 25.12.2018 gün, 2018/4099 Esas, 2018/2508 Karar sayılı "İstinaf talebinin esastan reddi'' kararına karşı, sanık ... ve savunmanı tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde ileri sürülen hukuka aykırılıklar CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... ve savunmanının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, Gaziantep Bölge Adliye Mahkemesi 8. Ceza Dairesinin 25.12.2018 gün, 2018/4099 Esas, 2018/2508 Karar sayılı esastan red hükmünün tebliğnameye uygun olarak ONANMASINA, CMK'nin 7165 sayılı Kanun ile değişik 304.maddesi gereğince, dosyanın Gaziantep 4. Ağır Ceza Mahkemesine; kararın bir örneğinin Gaziantep Bölge Adliye Mahkemesi 8.Ceza Dairesine gönderilmesine, 01/07/2019 tarihinde oy birliğiyle karar verildi.
