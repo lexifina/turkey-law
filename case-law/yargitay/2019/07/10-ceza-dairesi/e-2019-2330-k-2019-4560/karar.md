@@ -1,0 +1,4 @@
+10. Ceza Dairesi 2019/2330 E. , 2019/4560 K.
+
+"İçtihat Metni"Adalet Bakanlığının, 21/05/2019 tarihli yazısı ile İzmir 22. Asliye Ceza Mahkemesinin 08/09/2015 tarihli ve 2015/568 esas, 2015/670 sayılı kararının kanun yararına bozulmasına yönelik talebi üzerine, Yargıtay Cumhuriyet Başsavcılığınca 28/05/2019 tarihli yazı ekinde dosyanın Dairemize gönderildiği anlaşılmış ise de,
+Dosya kapsamına göre, kanun yararına bozulması istenilen İzmir 22. Asliye Ceza Mahkemesinin 08/09/2015 tarihli ve 2015/568 esas, 2015/670 sayılı kararında sanığın adının “...” olduğu halde Adalet Bakanlığının ihbar yazısında ve Yargıtay Cumhuriyet Başsavcılığının talepnamesinde sanık adının “Recep Atasoy” olarak yazıldığı anlaşıldığından, yazım hatasının düzeltilerek sanık “...” hakkında kanun yararına bozma talebinde bulunulmasının takdiri için dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 01.07.2019 tarihinde oybirliğiyle karar verildi.
