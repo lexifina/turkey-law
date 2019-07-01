@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/9367 E. , 2019/4933 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu Niğde İli Merkez İlçesi ... Köyü çalışma alanında bulunan 153 ada 54 parsel sayılı 7.630,25 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle tarla vasfıyla ... adına tespit ve tescil edilmiştir. Davacılar ... ve arkadaşları, çekişmeli taşınmazın müşterek muris ...’dan intikal ettiği ve mirasçılar arasında yapılan taksim sonucu murisleri ...’e isabet ettiği iddiasına dayanarak, tapu kaydının iptali ile murisleri ...’e ait veraset ilamındaki hisseleri oranında adlarına tescili istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 153 ada 54 parsel sayılı taşınmazın ... adına olan tapu kaydının iptali ile davacılar adına murisleri ...’e ait veraset ilamındaki hisseleri oranında tapuya tesciline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 01.07.2019 gününde oybirliği ile karar verildi.
