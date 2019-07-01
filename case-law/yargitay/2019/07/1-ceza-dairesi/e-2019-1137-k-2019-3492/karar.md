@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2019/1137 E. , 2019/3492 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürme
+HÜKÜM : Mahkumiyet hükmüne yönelik istinaf isteminin reddi.
+
+TÜRK MİLLETİ ADINA
+
+Sanık ... hakkında maktul ...’i kasten öldürme suçundan kurulan mahkumiyet hükmü nedeniyle Gaziantep 6. Ağır Ceza Mahkemesi tarafından verilen 07/11/2017 tarih ve 2016/479 Esas, 2017/378 Karar sayılı hükmün sanık müdafiisi, katılan ... vekili tarafından istinaf edildiği, istinaf başvurusu üzerine Gaziantep Bölge Adliye Mahkemesi 1. Ceza Dairesinin 29/06/2018 gün ve 2018/137 E. 2018/1321 K. sayılı Kararıyla duruşma açmak suretiyle Gaziantep 6. Ağır Ceza Mahkemesinin sanık hakkında kasten öldürme suçundan verilen kararın kaldırılarak, sanık hakkında yeni bir karara hükmettiği, bu karara karşı sanık müdafiisi Av. ...’ın süresinde süre tutum dilekçesi verdiği ancak gerekçeli kararın kendisine tebliğinden itibaren 7 günlük yasal süre geçtikten sonra kararı temyiz ettiği, süre tutum dilekçesinde temyiz nedenlerini de belirtmediği anlaşıldığından, sanık müdafiisinin temyiz isteminin 5271 sayılı CMK.nin 298. maddesi uyarınca reddine karar verilerek, hüküm katılan ... vekilinin temyiz talepleri ile sınırlı olarak incelenmiştir.
+Sanık ... hakkında maktul ...’i kasten öldürme suçundan kurulan mahkumiyet hükmünün katılan vekili tarafından temyiz edilmesi üzerine yapılan incelemede; Gaziantep Bölge Adliye Mahkemesi 1. Ceza Dairesinin 29/06/2018 gün ve 2018/137 E. 2018/1321 K. sayılı Kararında bir isabetsizlik görülmemiş olduğundan, katılan ... vekilinin delillerin hatalı değerlendirildiğine, sanık hakkında haksız tahrik ve başkaca indirim nedenlerinin uygulanmaması gerektiğine, verilen cezanın az olduğuna yönelen ve yerinde görülmeyen temyiz itirazlarının ESASTAN REDDİNE, aynı Kanunun 304/1. maddesi uyarınca dosyanın Gaziantep 6. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise Gaziantep Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01/07/2019 gününde oy birliği ile karar verildi.
