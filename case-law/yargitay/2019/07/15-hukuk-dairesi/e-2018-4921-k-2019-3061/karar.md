@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/4921 E. , 2019/3061 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-... Mirasçıları a-... b-... c-... 2-... 3-... 4-... arasındaki davadan dolayı ... 4. Asliye Hukuk Hakimliğince verilen 16.06.2017 gün ve 2015/340-2017/247 sayılı hükmü bozan Dairemizin 04.06.2018 gün ve 2018/1722-2342 sayılı ilamı aleyhinde davalılar ... ile ... Mirasçıları vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında davalılar ... ile ... Mirasçılarının HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen davalı ...'a, 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen davalılar ... Mirasçılarına yükletilmesine, 01.07.2019 gününde oybirliğiyle karar verildi.
