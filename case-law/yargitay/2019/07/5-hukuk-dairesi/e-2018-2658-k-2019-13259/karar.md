@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2018/2658 E. , 2019/13259 K.
+
+"İçtihat Metni"MAHKEMESİ : Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili için açılan ilk davada saklı tutulan bölümün tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 4. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte... Asliye Hukuk Mahkemesinin 2016/54 E.-2017/131 K. sayılı kararın Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili için açılan ilk davada saklı tutulan bölümün tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idare vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 4. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, davalı idare vekilince temyiz edilmiştir
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre, ilk davada saklı tutulan bölümün tahsili talebinin kabulüne ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun davacı kurum harçtan muaf olduğu halde aleyhine harca hükmedilmesinin doğru olmadığı gerekçesiyle kabul edilerek HMK'nun 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir. Ancak,
+Davada vekille temsil olunan davacılar lehine asıl ve ek davada hükmedilen miktar üzerinden karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesinin 12/2 maddesi gereğince hesaplanacak nispi vekalet ücretinin, asıl davada takdir edilen vekalet ücretinden mahsup edilerek bakiyeye karar verilmesi gerekirken fazla vekalet ücreti takdir edilmesi,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+... Bölge Adliye Mahkemesi 4. Hukuk Dairesinin 2017-1093 Esas ve 2017-1262 Karar sayılı ilamının hüküm fıkrasının 5 numaralı bendinde geçen (10.588,40) rakamlarının hükümden çıkartılmasına, yerine (9.728,40) rakamlarının yazılmasına Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, 01/07/2019 gününde oybirliğiyle karar verildi.
