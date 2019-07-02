@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2019/1878 E. , 2019/3569 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : İlk derece mahkemesince verilen mahkumiyet hükmü kaldırılarak kurulan mahkumiyet.
+
+TÜRK MİLLETİ ADINA
+Oluşa ve dosya kapsamına göre, mağdurda meydana gelen yaralanmaya ilişkin Adli Tıp Kurumu 2. İhtisas Kurulunun 17.09.2018 tarihli raporunda; yaşamını tehlikeye sokan, BTM ile giderilemez, yüzde sabit iz niteliğinde ve organlarından birinin işlevinin sürekli zayıflaması niteliğinde olduğu, vücudundaki kemik kırığının hayat fonksiyonlarına etkisinin ağır(5) derecede olduğu hususlarının belirtilmesi karşısında, 9 yıldan 15 yıla kadar ceza öngören 5237 sayılı TCK'nin 35/2. maddesinde düzenlenen teşebbüs nedeniyle cezanın üst sınıra yakın oranda belirlenmesi yerine, yazılı şekilde 13 yıl olarak belirlenmesi suretiyle eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Sanık ... hakkında mağdur katılan ...’a yönelik nitelikli kasten yaralama suçundan kurulan mahkumiyet hükmüne karşı istinaf kanun yoluna başvurulması üzerine Samsun Bölge Adliye Mahkemesi 1. Ceza Dairesinin duruşma açmak suretiyle ilk derece mahkemesince kurulan hükmü kaldırarak, sanık hakkında mağdur katılana yönelik kasten öldürmeye teşebbüs suçundan kurmuş olduğu 07.02.2019 gün ve 2019/3413 esas 2019/389 karar sayılı kararına ilişkin; sanık müdafii tarafından yasal süre içerisinde yapılan temyiz başvurusu üzerine yapılan incelemede,
+Samsun Bölge Adliye Mahkemesi 1. Ceza Dairesinin 07.02.2019 gün ve 2019/3413 esas 2019/389 karar sayılı kararında isabetsizlik görülmemiş olduğundan, sanık müdafiinin; olayda meşru müdafaa hükümlerinin uygulanması gerektiğine ve sair sebeplere yönelen temyiz itirazları yerinde görülmediğinden, temyiz başvurusunun 5271 sayılı CMK’nin 302/1. maddesi uyarınca ESASTAN REDDİNE, aynı Kanunun 304/1. maddesi uyarınca dosyanın Sungurlu Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise Samsun Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.07.2019 gününde oy birliği ile karar verildi.
