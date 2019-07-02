@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2016/14260 E. , 2019/4732 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalı Hazine tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için,
+1) Tazminat istemine dayanak yapılan ... köyü 1717 ada 18 ve 19, 1729 ada 1 ve 1771 ada 1 parsel sayılı taşınmazların değerlendirme tarihi olan 08/09/2012 itibariyle; hükme esas alınan bilirkişi raporunda somut emsal kabul edilen ... 88 ada 10 parsel sayılı taşınmazların ise bilirkişilerce değerlendirmeye esas alınan satış tarihi olan 14/12/2006 itibariyle imar planı içine alınıp alınmadıkları, imar parseli olup olmadıkları, (imar parseli içinde iseler türü ve ölçeği), belediye hizmetlerinden yararlanıp yararlanmadıkları, yararlanmakta ise hangi hizmetlerden yararlandıkları, etraflarının meskun alan olup olmadığı, fiili imar uygulaması sonucu oluşan imar parselleri mi, yoksa imar planına dahil olmakla birlikte olduğu gibi bırakılan kadastro parselleri mi olduklarının, DOP düşülüp düşülmediğinin ve meskun sahada olup olmadıklarının ilgili belediye imar müdürlüğü ile tapu müdürlüğünden ayrı ayrı sorulması,
+2) Değerlendirme tarihi olan 08/09/2012 tarihinde, dava konusu taşınmaz ile hükme esas alınan bilirkişi raporunda emsal kabul edilen ... 88 ada 10 parsel sayılı taşınmazların, Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından re'sen belirlenen emlak vergisine esas olan m² değerlerinin, ilgili Belediye Başkanlığı Emlak Vergi Dairesinden araştırılması,
+3) Bilirkişi kurullarınca incelenen ve değer biçmeye esas alınan ... 88 ada 10 parsel sayılı taşınmazın, bilirkişi raporlarında belirtilen 14/12/2006 tarihindeki satışına ilişkin alıcı, satıcı, satış tarihi, satış bedeli ve yüzölçümünü gösterir şekilde tapu kaydının, resmi satış akit tablosunun tapu müdürlüğünden getirtilmesi,
+4) Şehir haritası üzerinde dava konusu taşınmaz ile emsal kabul edilen taşınmazların birbirlerine olan mesafeleri ve bu taşınmazların ilin merkezi yerlerine (Adliye, Valilik Binası, Belediye Binası, ticari nitelikte olan yerler gibi) olan uzaklıkları fen bilirkişisine işaretlettirildikten sonra, alınacak cevabî yazıların bu dosya arasına konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksikliklerin giderilmesi için, dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 02/07/2019 gününde oy birliği ile karar verildi.
