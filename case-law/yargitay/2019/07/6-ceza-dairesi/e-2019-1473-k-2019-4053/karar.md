@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2019/1473 E. , 2019/4053 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma, iftira, kişiyi hürriyetinden yoksun kılma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+Antalya 1. Ağır Ceza Mahkemesinin 03/12/2018 tarih, 2018/311 Esas, 2018/635 Karar sayılı ilamı ile nitelikli yağma, kişiyi hürriyetinden yoksun kılma ve iftira suçlarından verilen mahkumiyet hükümlerine karşı, sanıklar ... ve ... ile savunmanlarının, CMK 272 ve müteakip maddeleri uyarınca istinaf kanun yoluna başvurması üzerine; Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 05/03/2019 gün, 2019/492 Esas, 2019/832 Karar sayılı "İstinaf başvurusunun esastan reddine" dair kararına karşı, sanıklar ... ve ... ile savunmanlarınca usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçelerinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanıklar ... ve ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanıklar ... ve ... ile savunmanlarının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesinin 05/03/2019 gün, 2019/492 Esas, 2019/832 Karar sayılı “İstinaf başvurusunun esastan reddi” hükmünün tebliğnameye uygun olarak ONANMASINA, CMK’nin 7165 sayılı Kanun ile değişik 304. maddesi gereğince dosyanın Antalya 1. Ağır Ceza Mahkemesine; kararın bir örneğinin Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmesine, 02/07/2019 tarihinde oybirliğiyle karar verildi.
