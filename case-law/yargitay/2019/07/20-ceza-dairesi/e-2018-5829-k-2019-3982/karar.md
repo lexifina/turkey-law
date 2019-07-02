@@ -1,0 +1,4 @@
+20. Ceza Dairesi 2018/5829 E. , 2019/3982 K.
+
+"İçtihat Metni"Adalet Bakanlığı'nın, 23/11/2018 tarihli yazısı ile İstanbul 11. Sulh Ceza Mahkemesi'nin 11/07/2013 tarihli ve 2013/311 esas 2013/1186 sayılı kararının kanun yararına bozulmasına yönelik talebi üzerine, Yargıtay Cumhuriyet Başsavcılığı’nca 23/11/2018 tarihli yazı ekinde dosyanın Dairemize gönderildiği anlaşılmış ise de,
+Dosya kapsamına göre İstanbul 11. Sulh Ceza Mahkemesi'nin 11/07/2013 tarihli ve 2013/311 esas 2013/1186 sayılı kararında sanığın adının “...” olduğu halde Adalet Bakanlığı'nın ihbar yazısında ve Yargıtay Cumhuriyet Başsavcılığı’nın talepnamesinde sanık adının “Celal Çalışkan” olarak yazıldığı anlaşıldığından, yazım hatasının düzeltilerek sanık “Celal Çokçalışkan” hakkında kanun yararına bozma talebinde bulunulmasının takdiri için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na GÖNDERİLMESİNE, 02.07.2019 tarihinde oybirliğiyle karar verildi.
