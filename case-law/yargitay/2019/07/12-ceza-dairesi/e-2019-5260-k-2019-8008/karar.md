@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/5260 E. , 2019/8008 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Karar tarihi : 23/10/2015
+Suç : Taksirle yaralama
+Hüküm : CMK'nın 223/2-c. maddesi uyarınca beraat
+
+Taksirle yaralama suçundan sanığın beraatine ilişkin hüküm, katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın sevk ve idaresindeki araçla iki yönlü yolda kavşağa geldiğinde sağdaki yoldan gelerek rampa başında duran Fatih'in idaresindeki kamyonetle çarpışarak, çarpmanın etkisiyle yolun sağındaki kaldırıma çıkıp, kaldırım üzerinde yürüyen katılanlara çarpması neticesinde katılanların yaralanmasına neden olduğu olayda, olaydan sonra bilgisine başvurulan Deniz Yavuz'un 22/02/2009 tarihli kolluk ifadesinde, sanığın hızlı bir şekilde gelerek sağdaki yoldan çıkıp rampa başında duran Fatih'in aracının ön kısmına çarptığı ve çarpmanın etkisiyle savrulup zik zak çizerek kaldırıma çıktığını beyan ettiği, kaza tespit tutanağı ile YTÜ emekli öğretim üyesi makine yüksek mühendisinin hazırladığı 11/11/2014 tarihli raporda, sanığın kavşağa gelirken hızını azaltmaması nedeniyle kusurlu olduğu kanaatinin bildirildiği dikkate alındığına, sanığın "sürücülerin kavşaklara yaklaşırken, dönemeçlere girerken, tepe üstlerine yaklaşırken, dönemeçli yollarda ilerlerken, yaya geçitlerine, hemzemin geçitlere, tünellere, dar köprü ve menfezlere yaklaşırken, yapım ve onarım alanlarına girerken, hızlarını azaltmak" zorunda olduğuna ilişkin 2918 Sayılı Karayolları Trafik Kanunun 52/1-a.maddesini ihlal ederek hızını azaltmadan kavşağa giriş yaparak, sağdan çıkarak rampa başında duran Fatih'in idaresindeki kamyonetin ön kısmına çarpıp, çarpmanın etkisiyle sağdaki kaldırıma çıkarak katılanlara çarpması nedeniyle tali kusurlu olduğunun kabulü ile mahkumiyeti yerine yazılı şekilde beraatine karar verilmesi,
+Kanuna aykırı olup, katılanlar vekilinin itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca, hükmün isteme aykırı olarak BOZULMASINA, 02/07/2019 tarihinde oybirliğiyle karar verildi.
