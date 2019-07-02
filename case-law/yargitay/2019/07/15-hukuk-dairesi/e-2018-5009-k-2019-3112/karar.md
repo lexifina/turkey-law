@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/5009 E. , 2019/3112 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-... İnş. Tic. San. A.Ş. 2-...-... Müh. ve Müş. A.Ş. arasındaki davadan dolayı ... 3. Asliye Hukuk Mahkemesince verilen 14.04.2015 gün ve 2006/295-2015/172 sayılı hükmü bozan Dairemizin 12.07.2018 gün ve 2018/552-2018/3066 sayılı ilamı aleyhinde davacı ile davalı ... İnş. Tic. San. A.Ş. vekilerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında davacı ile davalı ... İnş. Tic. San. A.Ş.'nin HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen davacıya, 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen davalı ... İnş. Tic. San. A.Ş.'ye yükletilmesine, 02.07.2019 gününde oybirliğiyle karar verildi.
