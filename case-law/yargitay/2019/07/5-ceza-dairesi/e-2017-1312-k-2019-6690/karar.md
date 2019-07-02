@@ -1,0 +1,14 @@
+5. Ceza Dairesi 2017/1312 E. , 2019/6690 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tefecilik
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+O yer Cumhuriyet savcısının temyizinin sanıklar lehine olduğu gözetilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Bir suç işleme kararının icrası kapsamında değişik zamanlarda birden fazla kişiye kazanç elde etmek amacıyla ödünç para verdikleri kabul edilmesine rağmen sanıklar hakkında TCK'nın 43/1. maddesinin uygulanmaması,
+CMK'nın 231/5. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması kararının verilebilmesi için, aynı maddenin 6. fıkrasında zararın tamamen giderilmesi koşulu öngörülmüş ise de bu fıkraya 25/07/2010 tarihinde yürürlüğe giren 6008 sayılı Yasanın 7. maddesi ile eklenen cümle de nazara alınıp, cezası TCK'nın 51. maddesine göre ertelenen sanıklara, hükmün açıklanmasının geri bırakılmasını kabul edip etmediklerinin sorulması, uğranılan zarar miktarının saptanması ile tazmin imkanı tanınmasından sonra hükmün açıklanmasının geri bırakılmasına engel adli sicil kaydı bulunmayan sanıkların kişilik özellikleri ve duruşmadaki tutum ve davranışları irdelenerek yeniden suç işleyip işlemeyecekleri hususunda ulaşılacak kanaate göre, hükmün açıklanmasının geri bırakılmasının gerekip gerekmediğine karar verilmesi gerektiği gözetilmeden "takdiren” şeklindeki yasal ve yeterli olmayan gerekçe ile sanıklar hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına dair kararlar verilmesi,
+Anayasa Mahkemesinin 08/10/2015 tarihli ve E. 2014/140, K. 2015/85 sayılı Kararının 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe girmiş olması nedeniyle TCK'nın 53. maddesiyle ilgili olarak yeniden değerlendirme yapılması lüzumu,Dairemizce de benimsenen Ceza Genel Kurulunun 16/12/2008 gün ve 2008/146-235 sayılı Kararı karşısında, tefecilik suçunda ancak el konulmuş olması halinde, bu suçun konusunu oluşturan değer niteliğindeki ana paranın TCK'nın 55/1. maddesi uyarınca müsadere edilebileceği, TCK'nın 55/2. maddesine göre de suçun konusunu oluşturan değerin sanık tarafından tahsil edilmiş olması halinde müsadere edileceği ancak dosya kapsamında bu konuda bir tespitin olmadığı gözetilmeden, koşulları oluşmadığı halde yazılı şekilde müsadere kararı verilmesi,
+Kanuna aykırı, sanık ... müdafin ve O yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK'nın 321 ve 326/son maddeleri uyarınca BOZULMASINA 02/07/2019 tarihinde oy birliğiyle karar verildi.
