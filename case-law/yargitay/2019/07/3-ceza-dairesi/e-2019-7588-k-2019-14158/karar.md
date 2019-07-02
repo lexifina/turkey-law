@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2019/7588 E. , 2019/14158 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyete dair
+
+Mahalli mahkemece bozma üzerine verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Gerekçeli karar başlığında katılan ...’in adı ve soyadının gösterilmemesi, mahallinde düzeltilebilir maddi hata kabul edildiğinden, bozma nedeni yapılmamıştır.
+Karşılıklı kavgada ilk haksız hareketin kimden geldiğinin tespit edilememesi nedeni ile sanık hakkında 5237 sayılı TCK'nin 29. maddesi uyarınca tahrik hükümleri uygulanırken, TCK'nin 3. maddesinde belirtilen orantılılık ilkesi de nazara alınarak asgari oran olan (1/4) oranında indirim yapılması gerekirken, (1/3) oranında indirim yapılması suretiyle sanık hakkında eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Mahkemenin 03.02.2015 tarih ve 2014/90 Esas - 2015/152 Karar sayılı ilamı gereğince verilen “3 ay 22 gün hapis cezası”na ilişkin mahkumiyet hükmünün sanık müdafii tarafından temyiz edildiği, anılan hüküm Dairemizin 27.03.2018 tarih ve 2017/6823 Esas - 2018/6428 Karar sayılı ilamıyla bozulduğu halde, bozma sonrası yapılan yargılama sonucunda sanık hakkında “10 ay hapis cezasına” karar verilmesi suretiyle 1412 sayılı CMUK'un 326/son maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanık müdafii ile o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeple, 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 322. maddesi gereğince hükmün TCK'nin 62. maddesinin uygulanmasına ilişkin paragrafının sonuna ayrı bir paragraf olarak “İlk hüküm yalnızca sanık müdafii tarafından temyiz edilmiş olup, aleyhe temyiz bulunmadığından ve bu durum sanık lehine 1412 sayılı CMUK'un 326/son maddesi gereği kazanılmış hak teşkil ettiğinden, sanığın sonuç olarak 3 ay 22 gün hapis cezası ile cezalandırılmasına” ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 02.07.2019 gününde oy birliğiyle karar verildi.
