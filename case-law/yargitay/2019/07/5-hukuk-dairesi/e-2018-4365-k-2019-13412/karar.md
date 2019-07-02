@@ -1,0 +1,17 @@
+5. Hukuk Dairesi 2018/4365 E. , 2019/13412 K.
+
+"İçtihat Metni"MAHKEMESİ : Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine... Bölge Adliye Mahkemesinin 5. Hukuk Dairesinin istinaf isteminin esastan reddi ile ilk derece mahkemesinin kararının faize ilişkin bendinin düzeltilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı,taraf vekilleri tarafından yapılan istinaf başvurusunun... Bölge Adliye Mahkemesi 5.Hukuk Dairesince davacı idare vekilinin tüm, davalı vekilinin sair istinaf başvurularının HMK’nun 353/1-b-1 maddesi uyarınca esastan reddi ile faiz hükmü yönünden 6100 sayılı HMK'nun 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında karar verilmiş olup, hüküm davacı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; tarım arazisi niteliğindeki...İlçesi ... mahallesi 122 ada 33 parsel sayılı taşınmazın zeminine 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsalin üstün ve eksik yönleri belirlenip kıyaslaması yapılarak; üzerindeki yapıya aynı kanunun 11/1-h maddesi uyarınca resmi birim fiyatları esas alınıp yıpranma payı düşülerek, ağaçlara ise yaş, cins ve verim durumu dikkate alınmak suretiyle değer biçilmesine ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun davacı idare vekilinin tüm, davalı vekilinin sair istinaf başvurularının HMK’nun 353/1-b-1 maddesi uyarınca esastan reddi ile hükmün faiz hükmü yönünden HMK'nun 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.Ancak;
+Dava konusu taşınmaz üzerindeki yapıların, Çevre ve Şehircilik Bakanlığınca yayınlanan ve değerlendirme tarihi olan 2016 yılına ait Yapı Yaklaşık Birim Maliyetleri Hakkındaki Tebliğe göre değer biçilmesi gerekirken, hatalı değerlendirme ile 2017 yılı verileri oluşmadığı gerekçesi ile 2016 yılı verilerine endeks uygulamak suretiyle fazla bedel tespiti,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesinin 2017/2187-2018/107 K. sayılı ilamının hüküm fıkrasının;
+a-) B)1 ve 2 numaralı bendinde yer alan (343.518,89-TL) rakamının çıkarılarak, yerine (324.311,83-TL) rakamının yazılmasına,
+b-) B)1 numaralı bendin sonuna (fazla yatırılan 19.207,06- TL bedelin davacı idareye iadesine ) cümlesinin eklenmesine,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, davacı idareden peşin alınan temyiz ve temyize başvurma harçlarının istenildiğinde iadesine, 02/07/2019 gününde oybirliğiyle karar verildi.
