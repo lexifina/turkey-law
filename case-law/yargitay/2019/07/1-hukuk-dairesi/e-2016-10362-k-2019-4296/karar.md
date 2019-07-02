@@ -1,0 +1,21 @@
+1. Hukuk Dairesi 2016/10362 E. , 2019/4296 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTAL-TESCİL
+
+Taraflar arasında görülen tapu iptali ve tescil davası sonunda, yerel mahkemece davanın kısmen kabulüne ilişkin olarak verilen karar taraf vekillerince yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi ...'nun raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+
+-KARAR-
+Dava, hile hukuksal nedenine dayalı tapu iptal ve tescil istemine ilişkindir.
+Davacı, eski 236 parsel sayılı taşınmazın bir kısmının üzerine davalı tarafından ev yaptırıldığını, kalan kısımda da kendisine ait kayısı bahçesi olduğunu, davalı tarafın parselin fiili kullanıma göre ifraz edilebileceğini söylemesi üzerine evin bulunduğu kısmı bedelsiz devrettiğini ancak herhangi bir ifraz işleminin yapılmadığını öğrendiğini, davalı tarafından kandırıldığını, taşınmazın tamamının davalı adına devredildiğini ileri sürerek 128 ada 8 parsel sayılı taşınmazın tapu kaydının iptali ile adına tesciline mümkün olmadığı taktirde dava konusu taşınmazdaki davalının kullanımında olan evin dışında kalan alanın adına tesciline karar verilmesini istemiştir.
+Davalı, taşınmazı 1986 yılında satın aldığını, bedelinin de eşinin çalıştığı iş yerinin sahipleri tarafından ödendiğini, davacı ile akraba olduklarını, satış bedeli ödenmesine rağmen uzun bir süre davacının taşınmazı devretmediğini belirterek davanın reddini savunmuştur.
+Mahkemece, davanın kısmen kabulü ile davacının terditli istemine göre tapu iptal ve tescile hükmedilmiştir.
+Dosya içeriği ve toplanan delillerden; eski 236 parsel sayılı taşınmazın 29.04.2014 tarihinde satış suretiyle davacı tarafından davalıya devredildiği, 15.07.2014 tarihli Kadastro Kanunun 22/A maddesi uyarunca yapılan yenileme kadastrosu ile taşınmazın 128 ada 8 parsel numarasını aldığı, mahkemece 04.05.2015 tarihli fen raporunda kayısı bahçesi olarak kullanıldığı belirtilen ve D harfi ile gösterilen 254,86 m2'lik kısmın davalı adına olan tapu kaydının iptali ile yeni parsel numarası verilmek suretiyle davalı adına tescil edildiği anlaşılmaktadır.
+Hemen belirtmek gerekir ki, mahkemece anılan bilirkişi raporunda A, B ve C harfi ile gösterilen kısımlar yönünden davanın reddine karar verilmesinde bir isabetsizlik yoktur. Davacının temyiz itirazları yerinde olmadığından reddine.
+Davalının temyiz itirazlarına gelince;
+Bilindiği üzere; hile (aldatma), genel olarak bir kimseyi irade beyanında bulunmaya, özellikle sözleşme yapmaya sevk etmek için onda kasten hatalı bir kanı uyandırmak veya esasen var olan hatalı bir kanıyı koruma yahut devamını sağlamak şeklinde tanımlanır. Hata da yanılma, hilede ise yanıltma söz konusudur. 6098 s. Türk Borçlar Kanununun (TBK) 36/1. (818 s. Borçlar Kanunun (BK) 28/1.) maddesinde açıklandığı üzere taraflardan biri diğer tarafın kasıtlı aldatmasıyla sözleşme yapmaya yöneltilmişse yanılma (hata) esaslı olmasa bile aldatılan taraf için sözleşme bağlayıcı sayılamaz. Değinilen koşulların varlığı halinde aldatılan taraf hakkını kullanmak suretiyle hukuki ilişkiyi geçmişe etkili (makable şamil) olarak ortadan kaldırabilir ve verdiği şeyi geri isteyebilir.
+Öte yandan, hile her türlü delille ispat edilebileceği gibi iptal hakkının kullanılması hiç bir şekle bağlı değildir. Aldatmanın öğrenildiği tarihten itibaren bir yıllık hak düşürücü süre içerisinde karşı tarafa yöneltilecek bir irade açıklaması, defi yahut dava yoluyla da kullanılabilir.
+Yukarıda açıklanan ilke ve olgular doğrultusunda somut olaya bakıldığında, dinlenen tanık beyanlarından temlikin iradi olduğu, hile iddiasının mevcut deliller ile kanıtlanamadığı sonucuna varılmaktadır.
+Hal böyle olunca, davanın reddine karar verilmesi gerekirken yanılgılı değerlendirme ile yazılı şekilde hüküm kurulması doğru değildir.
+Kabule göre de, 04.05.2015 tarihli fen bilirkişi raporunda gösterildiği şekilde taşınmazın ifrazının mümkün olup olmadığı araştırılmadan infazda tereddüt oluşturacak şekilde hüküm kurulması da isabetsizdir.
+Davalının yerinde görülen temyiz itirazının kabulüyle, hükmün (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 02/07/2019 tarihinde oybirliğiyle karar verildi.
