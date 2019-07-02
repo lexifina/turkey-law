@@ -1,0 +1,8 @@
+17. Ceza Dairesi 2019/8204 E. , 2019/9993 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık ve iş yeri dokunulmazlığının ihlali suçlarından verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+Dairemizin 12/02/2019 tarihli ilamında, temyiz dışı sanık ...'nin yokluğunda verilen 20/01/2015 tarihli kararların tebliğ tarihi olan 26/01/2015 tarihinde Ankara Kadın Kapalı Ceza İnfaz Kurumunda hükümlü olarak bulunan adı geçen sanığa 5271 sayılı CMK'nin 35/3. maddesine uygun şekilde anlatıldığına dair tebligat evrakında kayıt bulunmadığı, söz konusu tebligatın usulsüz olduğundan bahisle sanığa usulüne uygun olarak tebligat yapılması için dosyanın Yargıtay Cumhuriyet Başsavcılığına iadesine karar verildiği fakat tebliğ tarihi olan 19/03/2019 tarihinde Keskin T Tipi Kapalı Ceza İnfaz Kurumunda hükümlü olarak bulunan adı geçen sanığa 20/01/2015 tarihli kararların, yine 5271 sayılı CMK'nin 35/3. maddesine uygun şekilde anlatıldığına dair tebligat evrakında kayıt bulunmadığı, söz konusu tebligatın da usulsüz olduğunun anlaşılması karşısında; sanık ...'ye hükümleri temyiz etme yetkisi olduğu, nereye, nasıl ve ne şekilde başvurabileceği ve temyiz süresi de gösterilmek suretiyle açıklamalı davetiyeyle usulüne uygun tebliği ile bunu gösterir belgeler ve sunması halinde temyiz dilekçesi ve bu konuda düzenlenecek olan ek tebliğname de eklendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 02/07/2019 günü oy birliğiyle karar verildi.
