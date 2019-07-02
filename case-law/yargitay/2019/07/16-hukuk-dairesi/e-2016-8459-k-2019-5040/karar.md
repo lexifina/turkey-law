@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/8459 E. , 2019/5040 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu Sivas/Merkez İlçesi ... Köyü çalışma alanında bulunan temyize konu 156 ada 18 ve 240 ada 6 parsel sayılı 14.666,09 ve 11.944,52 metrekare yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliği nedeniyle Hacı ... adına tespit ve tescil edilmiştir. Davacı ..., çekişmeli taşınmazların müşterek muristen intikal ettiği ve mirasçılar arasında terekenin taksim edilmediği iddiasına dayanarak tapu iptali ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli 156 ada 18 parsel sayılı taşınmaz ile 240 ada 6 parsel sayılı taşınmazın fen bilirkişi raporunda (B) harfi ile gösterilen 5.005,25 metrekarelik bölümünün 96/768 pay oranında tapu kaydının iptali ile davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenlerden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 02.07.2019 gününde oybirliği ile karar verildi.
