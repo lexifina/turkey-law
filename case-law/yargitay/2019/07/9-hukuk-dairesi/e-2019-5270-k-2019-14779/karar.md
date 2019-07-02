@@ -1,0 +1,7 @@
+9. Hukuk Dairesi 2019/5270 E. , 2019/14779 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+YARGITAY KARARI
+Dairemizce yapılan temyiz incelemesi sonucu verilen kararda maddi hata yapıldığı ileri sürülerek Dairemizce verilen kararın ortadan kaldırılması ve maddi hatanın giderilmesi talep olunmuştur. Maddi hata talebini içeren dilekçe davalılara tebliğ edilmemiştir.
+6100 sayılı Hukuk Muhakemeleri Kanunu’nun 27. maddesine göre davanın tarafları, müdahiller ve yargılamanın diğer ilgilileri, kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahiptirler. Sözü edilen hak yargılamayla ilgili bilgi sahibi olmayı da kapsadığından, maddi hata talebini içeren dilekçenin, davalı taraflara tebliği sağlanmalıdır. Maddi hata dilekçesinin davalılara tebliği yönünde usulü işlemlerin tamamlanarak Dairemize gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 02/07/2019 tarihinde oy birliğiyle karar verildi.
