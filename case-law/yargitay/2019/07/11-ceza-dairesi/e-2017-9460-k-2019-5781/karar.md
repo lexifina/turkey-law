@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/9460 E. , 2019/5781 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Mahkumiyet
+
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu‘nun 08.11.2018 tarihli 2018/427 Esas ve 2018/517 Karar sayılı ilamı ile sahte fatura düzenleme ve kullanma suçlarında suça konu faturaların, 213 sayılı VUK‘nin 230. maddesine göre yalnızca unsurlarının tespiti amacıyla incelenmesinde zorunluluk bulunmadığının anlaşılması ve sanığın kullandığı sahte faturaları düzenleyen .. Ltd. Şti’nin yetkilisi hakkında, UYAP üzerinden yapılan sorgulamada, 2007, 2008 ve 2009 takvim yıllarında sahte fatura düzenlemek suçundan mahkumiyet kararı verildiği ve kararın Dairemizin 19.03.2019 tarih ve 2017/8108 Esas, 2019/2854 Karar sayılı ilamı ile onandığının tespit edilmesi nedeniyle tebliğnamedeki bozma düşüncesine iştirak edilmemiş, aynı takvim yılı içinde birden fazla sahte fatura kullanma eyleminin zincirleme suç oluşturduğu ve sanık hakkında TCK'nin 43. maddesi hükümlerinin uygulanması gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni sayılmamış; 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Toplanan deliller karar yerinde incelenip, sanığa yüklenen suçun sübutu kabul, oluşa ve soruşturma sonucuna uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, incelenen dosyaya göre hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 02/07/2019 tarihinde oy birliği ile karar verildi.
