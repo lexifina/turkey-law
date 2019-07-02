@@ -1,0 +1,19 @@
+5. Hukuk Dairesi 2018/192 E. , 2019/13306 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ...Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalı vekilinin istinaf başvurusu üzerine ...Bölge Adliye Mahkemesi 4.Hukuk Dairesince ilk derece mahkemesinin kararı düzeltilmek suretiyle yeniden hüküm kurulmasına dair verilen yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalı vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R –
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin verilen karara karşı davalı vekili tarafından yapılan istinaf başvurusunun ...Bölge Adliye Mahkemesi 4. Hukuk Dairesince kabulü ile düzelterek yeniden esas hakkında karar verilmesine ilişkin hüküm davalı vekilince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle ...Bölge Adliye Mahkemesi 4. Hukuk Dairesinin istinaf başvurusunun düzelterek yeniden esas hakkında karar verilmesine ilişkin kararı kaldırıldıktan sonra ... 2. Asliye Hukuk Mahkemesinin 2016/31E., 2017/230K. sayılı kararının incelenmesinde,
+Bilirkişi incelemesi yaptırılmıştır. Alınan rapor geçersizdir. Şöyle ki;
+1-Arsa niteliğindeki taşınmaza, emsal karşılaştırılması yapılarak değer biçilirken, dava konusu taşınmaz ile emsalin zaruret olmadıkça, yakın bölgelerde ve benzer yüzölçümlü olması ve değerlendirme tarihine yakın satışların emsal alınması gerekir.
+
+Dava konusu ... ili,... ilçesi, ... mahallesi, 847 parsel sayılı taşınmaza değer biçilirken, farklı mahallede ve uzak mesafede bulunan taşınmazın, emsal alınması suretiyle hesaplama yapan bilirkişi kurulu raporu inandırıcı görülmemiştir.
+Bu durumda; taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde re'sen emsal celbi yoluna gidilmesi, taşınmazın değerlendirme tarihi itibariyle, emsal alınacak taşınmazın ise satış tarihi itibariyle imar ya da kadastro parselleri olup olmadığı ilgili Belediye Başkanlığı ve Tapu Müdürlüğünden sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu, emsallere ve değerini etkileyen merkezi yerlere olan uzaklığını da gösterir krokisi ve dava konusu taşınmaz ile emsal taşınmazların resen belirlenen vergi değerleri ve emsal taşınmazların satış akit tablosu getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu değerinin belirlenmesi bakımından, yeniden oluşturulacak bilirkişi kurulu marifetiyle mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi, doğru olmadığı gibi,
+2-7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince, bozma sonrası bankaya hak sahibi adına yatırılacak bedelde artış olması halinde bu kısım için; 7139 sayılı Kanun ile yapılan değişiklik hükümlerine göre işlem yapılması gerektiğinden,
+Hükmün yukarıda açıklanan gerekçelerle davalı vekilinin temyiz isteminin kabulü ile ... 2. Asliye Hukuk Mahkemesinin 2016/31 Esas - 2017/230 Karar sayılı hükmünün HMK'nun 371.maddesi uyarınca BOZULMASINA, HMK’nın 373/1. maddesi uyarınca kararın bir örneğinin ...Bölge Adliye Mahkemesi 4.Hukuk Dairesine GÖNDERİLMESİNE, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 02/07/2019 gününde oybirliğiyle karar verildi.
