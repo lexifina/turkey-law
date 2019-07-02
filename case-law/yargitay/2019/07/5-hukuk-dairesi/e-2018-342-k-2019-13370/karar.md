@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2018/342 E. , 2019/13370 K.
+
+"İçtihat Metni"MAHKEMESİ : Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince istinaf isteminin kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca düzeltilerek esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun kabulü ile ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince HMK'nun 353/1-b-2 maddesi uyarınca ilk derece mahkemesinin kararı kaldırılmak suretiyle yeniden hüküm kurulmuş bu karar taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; taraf vekillerince yapılan istinaf başvurusunun kabulü ile ...3. Asliye Hukuk Mahkemesinin 2015/104 Esas- 2017/108 Karar sayılı kararı ortadan kaldırılarak, arazi niteliğindeki ... İli, ...İlçesi, ... köyü 681 parsel sayılı taşınmazın zeminine 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca olduğu gibi kullanılması halinde getireceği net geliri üzerinden sulu arazide %4 kapitalizasyon faizi ve %60 objektif değer artış oranı uygulamak suretiyle bilimsel yolla değer tespit edilmesinde ve 6100 sayılı HMK'nun 353/1-b-2 maddesi uyarınca yeniden esas hakkında hüküm kurulmasında bir isabetsizlik görülmemiştir. Ancak;
+Avrupa İnsan Haklari Mahkemesinin 12055/17 numaralı başvuru sonucu verilen 23.10.2018 tarihli kararı ve Anayasa Mahkemesinin 2016/9364 başvuru numaralı, 01.06.2019 gün 30791 sayılı Resmi Gazete'de yayımlanan kararı da göz önüne alınarak davacı idare lehine vekalet ücretine hükmedilmemesi gerektiğinin düşünülmemesi,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+... Bölge Adliye Mahkemesi 5. Hukuk Dairesinin 2016/322E.-2017/107K. sayılı ilamın 6 nolu bendinin hükümden çıkartılmasına,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 02/07/2019 gününde oybirliğiyle karar verildi.
