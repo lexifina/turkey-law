@@ -1,0 +1,14 @@
+10. Ceza Dairesi 2017/7754 E. , 2019/4676 K.
+
+"İçtihat Metni"Mahkeme : Çocuk Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm-Karar : Tedavi ve denetimli serbestlik tedbirine uyulmaması üzerine mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Sanık hakkında verilen tedavi ve denetimli serbestlik tedbirinin infazına başlamak amacıyla, Denetimli Serbestlik Şube Müdürlüğü tarafından, usulüne uygun şekilde tebliğ edilen uyarılı davetiyeye rağmen; sanık, başvuruda bulunmadığı ve infaza hiç başlamadığı için, tebliğnamede bahsedilen ve tedavi ve denetimli serbestlik tedbirine ilişkin karar tarihinden sonra 28/06/2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasa ile değişik TCK'nın 191/4 (a) maddesindeki "ısrar" koşulunun olayda uygulama yeri bulunmadığı, sonradan yürürlüğe giren bu kuralın infaza başlandıktan sonraki dönemle ilgili olduğu ve 28/06/2014 tarihinden sonra başlanacak infaz işlemlerinde uygulanabileceği, ayrıca infaz usulündeki değişikliklerin geriye doğru yürütülemeyeceği,
+6545 sayılı Kanunla TCK'nın 191. maddesinde yapılan değişikliklerin yürürlüğe girdiği, 28.06.2014 tarihinden sonra yapılan infaz işlemlerinde, ilk uyarılı başvuru davetiyesinin tebliği üzerine, müracaatta bulunmayanlar için ikinci kez uyarılı başvuru davetiyesi gönderilebileceği,
+28.06.2014 tarihinden önce ise, ne ilgili yönetmeliklerde, ne de TCK'nın 191. maddesinde ilk uyarılı başvuru davetiyesini aldıktan sonra 10 gün içerisinde kuruma başvurmayanların ikinci kez davetiye gönderilerek uyarılacaklarına dair bir hüküm bulunmadığı,
+Tedavi ve denetimli serbestlik tedbirinin infaz işlemleri, infazın yapıldığı tarihteki kurallara göre yapılacağından, sanığın 10 gün içerisinde infaz için başvuruda bulunmaması nedeniyle yapılan kaydının kapatılması işleminin, 19/10/2012 tarihli çağrı yazısına ilişkin tebligatın yapıldığı 01.11.2012 tarihinde uygulanan ve 03/07/2005 tarihli - 5402 sayılı Denetimli Serbestlik ve Yardım Merkezleri ile Koruma Kurulları Kanununun 27. maddesi uyarınca hazırlanıp 18.04.2007 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren, Denetimli Serbestlik ve Yardım Merkezleri ile Koruma Kurulları Yönetmeliğinin 83/1-2 ve 121. maddelerine uygun olduğu,
+Dikkate alınarak tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Bozmaya uyulduğu, yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 02/07/2019 tarihinde oybirliğiyle karar verildi.
