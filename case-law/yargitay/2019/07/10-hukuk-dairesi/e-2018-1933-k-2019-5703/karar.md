@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2018/1933 E. , 2019/5703 K.
+
+"İçtihat Metni"
+...Taş. İnş. San. ve Tic. A.Ş. adına Av. ... ile SGK Başkanlığı adına Av. ... arasındaki dava hakkında ... 8. İş Mahkemesinden verilen 23.11.2017 günlü ve 2015/767 E. - 2017/462 K. sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemeleri'nin Kuruluş, Görev ve Yetkileri Hakkında Kanun’un 25. ve Geçici 2. maddeleri uyarınca kurulan bölge adliye mahkemeleri, 07.11.2015 tarih ve 29525 sayılı Resmi Gazete’de yayımlanan karar uyarınca tüm yurtta 20.07.2016 tarihinde göreve başladığından ve bu tarihten itibaren verilen kararlar istinaf kanun yoluna tabi olup yerel mahkeme karar tarihinin 23.11.2017 olması nedeniyle inceleme ilgili bölge adliye mahkemesince yapılacağından dosyanın ilgili bölge adliye mahkemesine gönderilmek üzere yerel mahkemeye GERİ ÇEVRİLMESİNE, dosya esasının bu şekilde kapatılmasına, 02.07.2019 tarihinde oybirliğiyle karar verildi.
