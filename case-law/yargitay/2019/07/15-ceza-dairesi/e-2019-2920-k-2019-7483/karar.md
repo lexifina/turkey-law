@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2019/2920 E. , 2019/7483 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157, 51 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Müştekinin kardeşi tanık ...aracılığıyla tanıştığı sanık ...'in müştekiye bankada... isimli bir arkadaşının olduğunu, kendisine kredi verilmesini sağlayabileceğini belirterek soyadı belirlenemeyen ve hakkındaki evrak tefrik edilen ... isimli şahısla tanıştığı, müştekiden kimlik bilgilerini ve gerekli belgeleri aldıkları ve masraf için para istedikleri, müştekinin de sanık ...'in eşi temyiz dışı sanık...in hesabına 523,00 TL parayı gönderdiği, kredinin çıkmadığı, bu suretle üzerine atılı dolandırıcılık suçunu işlediği iddia edilen olayda; sanık savunması, müşteki ve tanıklar beyanları, uzlaşma sağlanamadığına dair rapor ile dosya kapsamından sanığın üzerine atılı suçu işlediğine yönelik mahkeme kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK'nın 51/7 maddesine göre; sanığın denetim süresi içinde kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere, hâkimin uyarısına rağmen, uymamakta ısrar etmesi hâlinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin hüküm altına alınmasına rağmen, infazı kısıtlar biçimde, sanığın denetim süresi içerisinde kasıtlı bir suç işlemesi halinde ertelenen cezasının tamamen infaz kurumanda çektirilmesine karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanun'un 8.maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, fakat, bu aykırılığın yeniden yargılama yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün TCK'nın 51/7. maddesi ile ilgili bölümünde, tamamen ibaresinden önce gelmek üzere “kısmen veya” ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 02/07/2019 tarihinde oybirliğiyle karar verildi.
