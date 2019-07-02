@@ -1,0 +1,14 @@
+8. Ceza Dairesi 2018/12125 E. , 2019/9339 K.
+
+"İçtihat Metni"
+
+İhbarname No : KYB - 2018/95648
+
+Hayvanın tehlike yaratabilecek şekilde serbest bırakılması suçundan sanık ...'nın, 5237 sayılı Türk Ceza Kanunu’nun 177/1, 62 ve 52. maddeleri gereğince 3.000,00 Türk Lirası adlî para cezası ile cezalandırılmasına dair ... 2. Asliye Ceza Mahkemesinin 25.04.2017 tarihli ve 2016/503 esas, 2017/222 sayılı kararını kapsayan dosyası ile ilgili olarak;
+Dosya kapsamına göre, 5237 sayılı Türk Ceza Kanunu'nun önödemeyi düzenleyen 75. maddesinin, 02.12.2016 tarihli ve 29906 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 12. maddesi ile değiştirilerek uzlaşma kapsamındaki suçlar hariç olmak üzere, yalnız adlî para cezasını gerektiren veya kanun maddesinde öngörülen hapis cezasının yukarı sınırı altı ayı aşmayan suçların önödeme kapsamına alınması karşısında, 5237 sayılı Kanun'un 177/1. maddesinde tanımlanan suçun bu kapsamda kaldığı ve karar tarihi itibariyle 6763 sayılı Kanun ile değişik 5237 sayılı Kanun'un 75. maddesinin yürürlükte olduğu gözetilmeden, mahkemece sanığa usulüne uygun şekilde ön ödeme ihtarı yapılıp sonucuna göre sanığın hukukî durumunun takdir ve değerlendirilmesi gerekirken, yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nın 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 21.11.2018 gün ve 2018-10160 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 29.11.2018 gün ve KYB/2018-95648 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+Oluşa ve dosya kapsamına göre sanığa ait ...lerin, mağduru ısırdığı olayda zarar suçu olan taksirle yaralama suçundan şikayet yokluğu nedeniyle sanığın mahkumiyeti yoluna gidilememesi halinde, bir tehlike suçu olarak TCK.nın 177/1. maddesinde düzenlenen ve şikayete tabi bulunmayan "......ın tehlike yaratabilecek şekilde serbest bırakılması veya kontrol altına alınmasında ihmal gösterilmesi" suçundan hüküm kurulması gerektiği ve hüküm tarihinden önce 02.12.2016 tarihinde yürürlüğe giren 6763 sayılı Kanunun 12. madde ile değişik 5237 sayılı TCK.nın 75. maddesi uyarınca TCK.nın 177. maddesinde düzenlenen suçun ön ödeme kapsamına alındığı nazara alınarak, sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Yasaya aykırı ve Adalet Bakanlığı'nın kanun yararına bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığının ihbarname içeriği bu itibarla yerinde görüldüğünden, ... 2. Asliye Ceza Mahkemesinin 25.04.2017 gün, 2016/503 esas, 2017/222 sayılı kararının CMK.nın 309. maddesi gereğince BOZULMASINA, müteakip işlemlerin mahkemesince yapılmasına, dosyanın Adalet Bakanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.07.2019 gününde oybirliğiyle karar verildi.
