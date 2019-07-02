@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2018/1612 E. , 2019/13434 K.
+
+"İçtihat Metni"MAHKEMESİ : Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 14. Hukuk Dairesince istinaf isteminin esastan reddi ile ilk derece mahkemesinin kararının tesciline ilişkin bendinin düzeltilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin verilen karara karşı, davalı idare vekili tarafında yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 14. Hukuk Dairesince HMK’nın 353/1-b-1 maddesi uyarınca esastan reddine, gerekçeli kararın hüküm fıkrasının tescile ilişkin bendinin HMK'nun 353/1-b-2 maddesi uyarınca düzeltilmesine ilişkin hüküm davalı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arazi niteliğindeki ... Mahallesi ( ... ) 161 ada 1 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-f maddesi uyarınca gelir metodu esas alınarak değer biçilmesine ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1 maddesi uyarınca esastan reddi ile tescile ilişkin bendinin HMK'nun 353/1-b-2 maddesi uyarınca düzeltilmesine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK 370. maddesi gereğince ONANMASINA, idare harçtan muaf olduğundan harç alınmamasına, 02/07/2019 gününde oybirliğiyle karar verildi.
