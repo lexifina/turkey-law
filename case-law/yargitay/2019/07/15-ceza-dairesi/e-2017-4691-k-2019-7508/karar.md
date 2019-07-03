@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/4691 E. , 2019/7508 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanık hakkında verilen beraat hükmü katılan vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Katılan firma ile sanık arasında Bafra ... Noterliğince düzenlenen 24/11/2006 tarih ve... yevmiye numaralı ... Kiralama Sözleşmesi yapıldığı, söz konusu sözleşme ile sanığa 1 Adet ... Marka lazerlitasviye aleti ve 1 Adet...Marka 5190 balya makinesi teslim edildiği, ancak sonrasında sanığın kira borcunu ödemediği gibi malları da teslim etmediği, bu şekilde üzerine atılı suçu işlediğinin iddia edildiği olayda, sanığın aşamalarda değişmeyen savunmalarında, finansal kiralamaya konu malların katılan firma tarafından “... Oto ...” isimli yerden alındığı, ancak sanığın aşamalarda değişmeyen savunmasında bu malların kendisine hiç teslim edilmediğini belirtmesi ve söz konu ... Oto...yetkilileri hakkında da benzer başkaca olaylar nedeniyle açılmış bulunan davaların bulunduğunun tespiti karşısında gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından, anılan firma veya yetkilileri ile ilgili benzer eylemler nedeniyle açılan davalar bulunup bulunmadığının araştırılması, eğer varsa dosyaların getirtilip incelenmesi durumuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken yazılı şekilde beraat hükmü verilmesi, suçun sübutu halinde 5237 sayılı TCK'nın 155/1 maddesinde düzenlenen "güveni kötüye kullanma" suçunu oluşturacağının kabulü gerekmekle,
+Bozmayı gerektirmiş olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 03/07/2019 tarihinde oybirliğiyle karar verildi.
