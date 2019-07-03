@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/3608 E. , 2019/3144 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-... Elek. İnş. Dek. Restorasyon Ltd. Şti. 2-... İnş. Dek. Restorasyon Tic. Ltd. Şti. 3-... Mim. Müh. Müş. Hizmetleri Ltd. Şti. 4-... 5-... arasındaki davadan dolayı ... 2. Asliye Hukuk Hakimliğince verilen 17.03.2014 gün ve 2009/431-2014/75 sayılı hükmü onayan Dairemizin 25.01.2018 gün ve 2017/2528-2018/231 sayılı ilamı aleyhinde davalılar ... İnş. Dek. Restorasyon Tic. Ltd. Şti. ve ... Elektrik İnş. Dek. Restorasyon Ltd. Şti. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen davalılar ... İnş. Dek. Restorasyon Tic. Ltd. Şti. ve ... Elektrik İnş. Dek. Restorasyon Ltd. Şti.'ye yükletilmesine, 03.07.2019 gününde oybirliğiyle karar verildi.
