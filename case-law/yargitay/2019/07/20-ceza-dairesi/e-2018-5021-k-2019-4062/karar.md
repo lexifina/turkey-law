@@ -1,0 +1,14 @@
+20. Ceza Dairesi 2018/5021 E. , 2019/4062 K.
+
+"İçtihat Metni"Mahkeme : İSTANBUL Bölge Adliye Mahkemesi 4. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Sanıkların mahkûmiyetlerine dair Bakırköy 3. Ağır Ceza Mahkemesi’nin 20.02.2018 tarih 2017/215 esas ve 2018/44 karar sayılı ilamına yönelik istinaf istemlerinin düzeltilerek esastan reddi
+
+Bölge Adliye Mahkemesi'nce verilen hükümler sanıklar ile sanık ... müdafii ile ... müdafii tarafından temyiz edilmekle, temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+1-Sanık ... hakkında kurulan hükmün incelenmesinde ;
+Sanık ... müdafii süresinde duruşma talebinde bulunmuş ise de; dosya kapsamı dikkate alınarak 5271 sayılı CMK'nın 299. maddesinin 1. fıkrası uyarınca sanık hakkındaki temyiz incelemesi takdiren duruşmasız olarak yapılmıştır.
+5271 sayılı CMK’nın 294/1. maddesinde yer alan “Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır ve temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir” şeklindeki düzenleme karşısında, sanık müdafiinin temyiz dilekçesinde hükmün hukuki yönüne ilişkin herhangi bir temyiz nedeni göstermediği, CMK’nın 295/1.maddesinde belirtilen süre içerisinde temyiz nedenlerini içeren ek dilekçe de sunmadığı anlaşıldığından, 5271 sayılı CMK’nın 298/1. maddesi uyarınca TEMYİZ İSTEMİNİN REDDİNE,
+2-Sanıklar ... ve ... hakkındaki hükümlerin incelenmesinde;
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler dikkate alınarak CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri ile sanık ... ve müdafiinin; “sanığın mahkumiyetine yeterli düzeyde delil bulunmadığı kabule göre ise eylemin kullanmak için uyuşturucu madde bulundurma suçunu oluşturacağına” Sanık ...’un temyiz dilekçesinde, “suçlamaları kabul etmediğine, uyuşturucu madde ticareti yapmadığına, kabule göre ise hakkında 43.maddenin uygulanmaması gerektiğine” dair temyiz istemlerinin, CMK 294/2. maddesi kapsamında olduğu ve hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere yönelik olarak yapılan incelemede;
+Sanıklar hakkında uyuşturucu madde ticareti yapma suçundan kurulan İstanbul Bölge Adliye Mahkemesi 4. Ceza Dairesi'nin kararı hukuka uygun bulunduğundan, sanık ... ve sanıklar müdafilerinin yerinde görülmeyen temyiz istemlerinin CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre dikkate alınarak sanık ... hakkındaki salıverme talebinin reddine, 28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Bakırköy 3. Ağır Ceza Mahkemesi'ne; kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 4. Ceza Dairesi'ne gönderilmesine, 03.07.2019 tarihinde oybirliğiyle karar verildi.
