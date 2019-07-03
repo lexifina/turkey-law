@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2018/3913 E. , 2019/13566 K.
+
+"İçtihat Metni"MAHKEMESİ : Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusu üzerine ...Bölge Adliye Mahkemesinin 5. Hukuk Dairesince ilk derece mahkemesinin kararı kaldırılmak suretiyle yeniden hüküm kurulmasına dair verilen yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacı idare vekili ile davalı ... vd. tarafından verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare vekili tarafından yapılan istinaf başvurusunun kabulü ile ...Bölge Adliye Mahkemesi 5. Hukuk Dairesince HMK'nun 353/1-b-3 maddesi uyarınca ilk derece mahkemesinin kararı kaldırılmak suretiyle yeniden hüküm kurulmuş bu karar davacı idare vekili ile davalı ... vd. tarafından temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; davacı idare vekili ile bir kısım davalılar tarafından yapılan istinaf başvurusunun kabulü ile ...1. Asliye Hukuk Mahkemesinin 2016/707 Esas- 2016/863 Karar sayılı kararı ortadan kaldırılarak, arazi niteliğindeki ...ili ... ilçesi ... köyü 88 parsel sayılı taşınmazın zeminine 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca gelir metodu esas alınarak biçilen değere dava dört ayda sonuçlandırıldığından faiz işletilmemesi ve dava konusu taşınmazın baraj göl alanı olarak terkin edilmesinde yöntem itibariyle bir isabetsizlik görülmediğinden 6100 sayılı HMK'nun 353/1-b-3 maddesi uyarınca yeniden esas hakkında hüküm kurulmasında bir isabetsizlik görülmemiştir.
+Bu nedenle ve davalı istinaf başvurusunda bulunmamış ve istinaf mahkemesince aleyhine hüküm kurulmadığından, davalının temyiz talebinin reddine karar verildikten sonra,
+Davacı idare vekilinin temyiz itirazları yönünden yapılan incelemede;
+Davalı kendini vekille temsil ettirmediği halde, lehine vekalet ücretine hükmedilmesi,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+...Bölge Adliye Mahkemesi 5. Hukuk Dairesinin 2017/825E.-2018/19K. sayılı ilamın 7 nolu bendinin hükümden çıkartılmasına,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, davacı idareden peşin alınan harçların istenildiğinde iadesine, davalı ... vd.'den peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 03/07/2019 gününde oybirliğiyle karar verildi.
