@@ -1,0 +1,21 @@
+16. Ceza Dairesi 2018/5277 E. , 2019/4680 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : 1-) TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62, 53, 58/9, 63. maddeleri uyarınca mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi (sanık ... hakkında)
+2-) TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62, 53, 58/9 maddesi yollamasıyla 58/6, 63. maddeleri
+uyarınca mahkumiyet kararına ilişkin istinaf başvurusu üzerine hükmün kaldırılarak; TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62, 53, 58/9, 63.maddeleri uyarınca mahkumiyete dair karar (sanık ... hakkında)
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Sanık ... müdafii ve sanık ...'un duruşmalı inceleme taleplerinin yasal şartları oluşmadığından CMK'nın 299. maddesi gereğince ayrı ayrı REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+I-) Sanık ... ve müdafiinin temyiz itirazlarının incelenmesinde;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilme suretiyle uygulandığı anlaşılmakla; sanık ve müdafiinin temyiz dilekçelerinde ileri sürdükleri nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddine, ancak;
+1-) Örgüt mensubu olduğu kabul edilen sanık hakkında verilen cezanın, mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilirken uygulama maddesi olarak karar yerinde sadece TCK’nın 58/9 maddesinin gösterilmesi gerekirken, anılan madenin atıf maddesi olarak kabulü ile uygulama yeri bulunmayan TCK’nın 58/6 maddesi gereğince tekerrür uygulanmasına karar verilmesi,
+2-) Silahlı terör örgütüne üye olma suçu temadi eden suçlardan olup yakalanma ile temadi kesileceğinden gerekçeli karar başlığında suç tarihinin yakalanma tarihi olan "05.09.2016" yerine "26.09.2016" olarak yazılması,
+Kanuna aykırı, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerle BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususların 5271 sayılı CMK'nın 303/1-c maddesi uyarınca düzeltilmesi mümkün bulunduğundan; gerekçeli karar başlığında suç tarihi bölümünden "26.09.2016" ibaresinin çıkartılarak “05.09.2016” ibaresinin yazılması, hükmün A) bendi altıncı fıkrasından "yollaması ile aynı yasanın 58/6. maddesi" bölümünün çıkartılmak suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA,
+II-) Sanık ... müdafiinin temyiz itirazlarının incelemesinde;
+UYAP kayıtlarının incelenmesinden sanık hakkında Ankara 25. Ağır Ceza Mahkemesinin 2017/963 Esas sayılı dosyası ile silahlı terör örgütü kurma ve yönetme suçundan yargılaması devam eden dava olduğu anlaşılmakla, mükerrer yargılamanın ve cezalandırılmanın önlenmesi bakımından anılan dosya derdest ise iş bu dava dosyası ile birleştirilerek, kesinleşmiş ise, aslı yahut onaylı bir sureti dosya içerisine alınıp incelenerek tüm deliller birlikte değerlerdirmek suretiyle sanığın hukuki durumunun buna göre tayin ve takdirinin gözetilmesi lüzumu,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan bu sebepten dolayı hükmün BOZULMASINA, mevcut delil durumu, verilen ceza miktarı ve tutuklulukta geçirilen süre dikkate alındığında tahliye talebinin reddine, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Kırşehir Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Ankara Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03.07.2019 tarihinde oybirliğiyle karar verildi.
