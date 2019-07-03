@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2018/5617 E. , 2019/7513 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : 1- Sanık ... hakkında TCK'nın 141/1, 53/1-2-3 ve 58/6-7. maddeleri gereğince mahkumiyet
+2- Sanık ... hakkında TCK'nın 141/1, 62 ve 51/1-3. maddeleri gereğince mahkumiyet
+
+Sanıkların hırsızlık suçundan mahkumiyetlerine ilişkin hükümler, sanıklar müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanıklara atılı hırsızlık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK’nın 253. ve 254. madde fıkraları gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaşma bürosuna tevdii edildiği ancak; uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Sanıkların, suç tarihinde tanık ...'nin balkonda bulunduğu sırada eşi trafik kazası yapmış bir bayanı tanıyıp tanımadığını sordukları, tanığın tanımadığını söyleyip eşi olan katılana sorduğu, katılanın da bu kişinin ... isimli bayan olabileceğini söylemesi üzerine sanıkların kişiye yardım etmek üzere aradıklarını belirttikleri, katılanı de alarak araç ile ismi geçen kişinin oturduğu evi göstermek üzere yola çıktıkları, bu esnada sanık ...'ın cebinden para çıkararak "Veren el alan eli görmeyecek bu parayı ben sana vereceğim sen ver" şeklinde teklifte bulunduktan sonra, karşılığında katılandan teminat olarak kolundaki bilezikleri vermesini istediği, bunun üzerine katılanın kolundan üç adet bileziği verdiği ve yardım yapılacak ... isimli şahsa ulaşamaması üzerine tedirginlik duyarak bilezikleri geri istediği, sanık ...'ın kızarak bilezikleri geri verdiği ve sanıkların birlikte olay yerinden ayrıldıkları, daha sonra katılanın bileziklerden bir tanesinin sanıklarda kaldığını fark ettiği anlaşılmakla; eylemin TCK’nın 141/1. maddesinde düzenlenen hırsızlık suçunu oluşturduğunu takdir eden mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanıklar müdafiinin, mahkumiyete yeterli kesin delil bulunmadığına ve lehe hükümlerin uygulanmadığına ilişkin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 03/07/2019 tarihinde oy birliğiyle karar verildi.
