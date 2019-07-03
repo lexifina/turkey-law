@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2019/1149 E. , 2019/4067 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma, hakaret
+HÜKÜM : İstinaf başvurusunun esastan reddine, temyiz başvurusunun reddine
+
+Ankara 7. Ağır Ceza Mahkemesinin 2018/142 Esas, 2018/314 Karar sayılı ilâmı ile yağma ve hakaret suçlarından verilen mahkûmiyet hükmüne karşı, sanık ... savunmanının CMK'nin 272 ve müteakip maddeleri uyarınca istinaf kanun yoluna başvurması üzerine; Ankara Bölge Adliye Mahkemesi 13. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 15.10.2018 gün, 2018/3229 Esas, 2018/1743 Karar sayılı "esastan red" kararı ile 31/01/2019 gün, 2018/3229 Esas, 2018/1743 Karar sayılı “hakaret suçundan kurulan hükme ilişkin esastan red kararının kesin olması nedeniyle temyiz başvurusunun reddine” dair ek karara karşı, sanık ... savunmanı tarafından açılan temyiz davası üzerine, temyiz dilekçelerinde ileri sürülen hukuka aykırılıklar CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hâkimler Kurulunun takdirine göre, sanık ... hakkında kurulan hükmün usûl ve mevzuata uygun olduğu gerekçesiyle, istinaf başvurusunun esastan reddine dair verilen karar ile hakaret suçundan kurulan hükmün kesin olması nedeniyle temyiz isteminin reddine dair verilen ek kararda hukuka aykırılık bulunmadığından, sanık ... savunmanının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, Ankara Bölge Adliye Mahkemesi 13. Ceza Dairesinin 15.10.2018 gün, 2018/3229 Esas, 2018/1743 Karar sayılı "İstinaf Başvurusunun Esastan Reddi” hükmü ile “31.01.2019 tarihli ek kararının” tebliğnameye uygun olarak ONANMASINA, CMK'nin 7165 sayılı Kanun ile değişik 304. maddesi gereğince, dosyanın Ankara 7. Ağır Ceza Mahkemesine; kararın bir örneğinin Ankara Bölge Adliye Mahkemesi 13. Ceza Dairesine gönderilmesine, 03.07.2019 tarihinde oy birliğiyle karar verildi.
