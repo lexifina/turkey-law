@@ -1,0 +1,8 @@
+15. Hukuk Dairesi 2018/3767 E. , 2019/3150 K.
+
+"İçtihat Metni"Davacılar 1-... (Muris) 2-... 3-... 4-... ile davalılar 1-... 2-... 3-... 4-... 5-... 6-... 7-... 8-... 9-... 10-... 11-... 12-... 13-... 14-... 15-... 16-... 17-... 18-... 19-... 20-... (vefat) mirasçıları; ... ve ... 21-... (vefat) 22-... 23-... 24-... Beton San. A.Ş. 25-... 26-... 27-... 28-... 29-... 30-... 31-... 32-... 33-... 34-... Dayanıklı Tüketim Mal. Paz. A.Ş. 35-... 36-... (vefat) mirasçıları; I-... II-... III-... IV-... 37-... ve birleşen 2004/402 Esas sayılı davada davacılar 1-... Hastane Otel Eğitim İşletmeciliği A.Ş. 2-... ile davalılar 1-... 2-... 3-... 4-... arasındaki davadan dolayı ... 4. Asliye Hukuk Hakimliğince verilen 28.04.2011 gün ve 2002/1346-2011/314 sayılı hükmü bozan Dairemizin 15.06.2017 gün ve 2017/449-2579 sayılı ilamı aleyhinde bir kısım asıl dosya davalıları ile birleşen dosya davacısı ... vekillerince karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dairemiz bozma ilamının davalılar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ...'ya tebliğine dair tebligat parçaları dosyada bulunmadığından;
+Kalemce araştırılarak adı geçenlere Dairemiz bozma ilamının tebliğ edildiğine dair belgeler bulunarak dava dosyasına konulduktan,
+Bulunamaması halinde kayıtlara göre tebliğ tarihi araştırılarak saptandıktan ve,
+Tebligat yapılmamış olması halinde tebligat yapılamayan adı geçen davalılara Dairemiz bozma ilamının tebliğ edilip karar düzeltme süresinin geçmesi beklendikten ve karar düzeltme talebinde bulunulması halinde gerekli işlemler tamamlandıktan sonra dosyanın Dairemize gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 03.07.2019 gününde oybirliğiyle karar verildi.
