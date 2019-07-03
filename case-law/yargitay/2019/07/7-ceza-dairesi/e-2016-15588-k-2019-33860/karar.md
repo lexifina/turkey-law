@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2016/15588 E. , 2019/33860 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Transit rejimi kurallarına aykırılık
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihinin 21.03.2006 olduğu, sanığın eyleminin 4926 sayılı Kanunun 3/a-4 maddesi kapsamında kaldığı, 5271 sayılı CMK'nun 231/8-c maddesi uyarınca hükmün açıklanmasının geri bırakılması kararının kesinleştiği 25.11.2011 tarihinden itibaren denetim süresi içinde işlenen 03.09.2012 tarihli suça kadar zamanaşımı süresinin durduğu, 03.09.2012 tarihli suçun işlenmesiyle zamanaşımı süresinin işlemeye devam ettiği gözetildiğinde denetim süresinin başladığı tarihle 2. suçun işlendiği tarih arasında geçen süre de dikkate alınarak 12.03.2006 olan suç tarihine göre temyiz inceleme gününde 5237 sayılı TCK'nun 66/1-e ve 67/4. maddelerine göre öngörülen 12 yıllık olağanüstü zamanaşımı süresinin tamamlanmış olduğu anlaşılmış ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden sanık hakkındaki kamu davasının zamanaşımı nedeniyle 5271 sayılı CMK'nun 223/8. maddesine göre DÜŞÜRÜLMESİNE, davaya konu kaçak sigaraların 5607 sayılı Yasanın 13/1. maddesi yollaması ile 5237 sayılı TCK'nun 54/4. maddesi uyarınca MÜSADERESİNE, 03.07.2019 tarihinde oy birliğiyle karar verildi.
