@@ -1,0 +1,16 @@
+16. Ceza Dairesi 2018/4983 E. , 2019/4707 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 5, TCK'nın 62,53, 58/9, 63. maddeleri uyarınca mahkumiyet kararına ilişkin istinaf başvurularının esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1- Sanık ... yönünden;
+Yargıtay Ceza Genel Kurulu’nun 26.09.2017 tarih, 2017/16.MD-956 E. 2017/370 sayılı kararı ile onanarak kesinleşen Dairemizin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 Esas 2017/3 sayılı kararında; “ByLock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının her türlü şüpheden uzak, kesin kanaate ulaştıracak teknik verilerle tespiti halinde kişinin örgütle bağlantısını gösteren bir delil” olacağının kabul edildiği gözetilerek;
+ByLock kullanıcısı olduğunu kabul etmeyen sanığın, ByLock uygulamasını kullandığının kuşkuya yer vermeyecek şekilde teknik verilerle tespiti halinde, bu delilin suçun vasfının tayini açısından belirleyici nitelikte olması karşısında; temyiz aşamasında dosya içerisine geldiği anlaşılan ve sanığın ByLock kullanıcısı olduğunu bildiren ayrıntılı ByLock tespit ve değerlendirme tutanağının duruşmada sanık ve müdafiine okunup diyecekleri sorulduktan sonra yargılamaya devamla bir hüküm kurulması gerektiğinin gözetilmemesi,
+2- Sanık ... yönünden,
+Sanık ... adına kayıtlı olup sanığın ByLock kullandığına dair ikrarına konu ... numaralı hatta ilişkin olan ve temyiz aşamasında dosya arasına girdiği anlaşılan ByLock tespit ve değerlendirme tutanağında yazılı kullanıcı adı, şifre ve yazışma içeriklerine göre ByLock programını sanığın eşi ...'ın kullandığının anlaşılması karşısında, sanığın eşi ...hakkında dava bulunup bulunmadığı araştırılıp derdest ise birleştirilmesi, kesinleşmiş ise Yargıtay denetimine elverişli şekilde dosyanın aslı veya onaylı suretinin getirtilip incelenmesi, sanık veya eşi adına kayıtlı diğer hatlarda ByLock kaydı bulunup bulunmadığı ilgili birimlerden sorularak varsa tespit ve değerlendirme tutanaklarının temin edilmesinden sonra tüm deliller birlikte değerlendirilmek suretiyle suç vasfının ve sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Kırşehir Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Ankara Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03.07.2019 tarihinde oybirliğiyle karar verildi.
