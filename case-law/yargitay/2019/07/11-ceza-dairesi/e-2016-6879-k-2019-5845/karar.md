@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/6879 E. , 2019/5845 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri gizlemek
+HÜKÜM : Beraat
+
+Sanık hakkında, yapılan tebligata rağmen, 2008-2009-2010 takvim yıllarına ait defter ve belgeleri 15 günlük süresi içerisinde ibraz etmemesi nedeniyle “defter, kayıt ve belgeleri gizlemek” suçundan açılan kamu davasında, sanığın 06.10.2012 tarihinde aracında meydana gelen hırsızlık olayında defter ve belgelerinin çalındığını beyan ettiği ve bu nedenle defter ve belgelerini ibraz edemediği, defter ve belgelerinin zayi olduğuna dair Mahkeme kararının incelenmesinde, tanık beyanları ile sanığın aracından defter ve belgelerin (gelir ve giderlerini işlediği defterler, gelir ve giderlerine ait fatura, senet, bordro, makbuz vs. belgelerin) bir çanta içerisindeyken çalındığının belirtilmesi karşısında, hırsızlık olayına ilişkin dava dosyasının getirtilerek incelenmesi, tanık ... ve ...’ın hırsızlık dosyasında tanık olarak dinlenilip dinlenilmediğinin araştırılması, dinlenilmemişlerse bu kişilerin tanık sıfatıyla dinlenmesi ve çalındığı iddia edilen üç takvim yılına ait tüm defter ve belgelerin bir adet çanta içerisine yerleştirilebilmesinin mümkün olup olmayacağının belirlemesi ve toplanan tüm deliller ışığında sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ile beraat hükmü kurulması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 03.07.2019 tarihinde oy birliği ile karar verildi.
