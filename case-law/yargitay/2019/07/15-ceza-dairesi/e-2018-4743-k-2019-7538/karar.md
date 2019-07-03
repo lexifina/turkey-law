@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2018/4743 E. , 2019/7538 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, kamu görevlisinin resmi belgede sahteciliği
+HÜKÜM : TCK'nın 204/2, 62/1, 53/1 maddeleri gereğince mahkumiyet
+TCK'nın 158/1-d-j, 43/1, 168/1, 62/1, 52/2, 53 maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık ve kamu görevlisinin resmi belgede sahteciliği suçlarından sanıkların mahkumiyetine ilişkin hükümler, sanık ... müdafii, sanık ... ve sanık ... tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Yargıtay Büyük Genel Kurulu'nun 09/02/2018 tarih ve 2018/1 sayılı kararının Yargıtay Ceza Daireleri işbölümünü düzenleyen II nolu bölümün, ortak hükümler başlığının 4. bendinde, "Ceza Daireleri, yürürlük tarihinden önce kendisine gelen ve daha önceden gelip de bozma ya da her ne suretle olursa olsun daire dışına gönderilen işleri sonuçlandırır. İşin birden fazla dairece temyiz incelemesinin yapıldığı hallerde ise temyiz incelemesi, işi daire dışına en son gönderen dairece yapılır.” hükmüne yer verilmiştir.
+Kırıkkale Ağır Ceza Mahkemesinin 31/01/2014 tarihli 2010/14 E ve 2010/202 K sayılı dosyasında yapılan temyiz incelemesi üzerine; Yargıtay 21. Ceza Dairesi'nin, 20/12/2016 tarih ve 2015/9010 E-2016/7805 K sayılı kararı ile bozularak mahalline gönderildiği, bu kez bozma üzerine yapılan yargılama sonucunda verilen mahkumiyet hükümlerinin temyiz edildiği ve tebliğname tarihinin de 08/07/2018 olduğu, Ceza Daireleri Başkanlar Kurulu'nun 15/07/2010 gün ve 27/28 sayılı ve benzeri kararları ile Yargıtay Kanunu'nun 14. maddesi uyarınca temyiz incelemesi yapma görevinin dosyayı daha önce inceleyerek kararı veren Yüksek 21. Ceza Dairesine ait olduğu, ancak Yargıtay Birinci Başkanlık Kurulu'nun 22/12/2016 gün ve 398 sayılı kararı ile 21. Ceza Dairesi'nin 13/04/2017 kapatılmasına ve bakmakta olduğu tüm işlerin 11. Ceza Dairesi'ne devrine karar verildiği anlaşılmakla;
+Yargıtay Kanunu'nun Değişik 14. maddesi ve Yargıtay Büyük Genel Kurulu'nun 09/02/2018 tarih ve 2018/1 sayılı iş bölümünü kararı gereğince temyiz incelemesinin Yüksek (11.) Ceza Dairesi'nin görevi dahilinde olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye GÖNDERİLMESİNE, 03/07/2019 tarihinde oybirliğiyle karar verildi.
