@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2015/20008 E. , 2019/33674 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kaçakçılık
+HÜKÜM : Hükümlülük, erteleme, müsadere, iade
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1. İddianame ile ele geçirilen sigara ve oyuncaklar hakkında dava açıldığı gözetilerek sanıklar hakkında suç tarihi itibarıyla oyuncaklar yönünden 5607 sayılı Yasanın 3/5. maddesi, sigaralar yönünden ise 4733 sayılı Yasanın 8/4. maddesi uyarınca ayrı ayrı hüküm kurulması gerekirken yazılı şekilde sadece 5607 sayılı Yasa uyarınca karar verilmesi,
+2. Sanık ...'in aşamalarda alınan tüm savunmalarında diğer sanıkları tanımadığını, suça konu kaçak sigaralar ile bir ilgisinin bulunmadığını beyan etmesi karşısında, sanık ...'in mahkemeye bildirdiği telefon numarasının HTS kayıtlarının getirtilerek, diğer sanıkların bildirdiği telefon numaraları ile suç tarihi ve öncesi görüşmesinin bulunup bulunmadığının belirlenmesi ve sonucuna göre sanığın hukuki durumunun tespiti gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi,
+3. Dava konusu oyuncaklara ilişkin dosya içerisinde bilirkişi raporu olmadığı anlaşılmakla; dava konusu oyuncakların konusunda uzman bilirkişiye tevdii edilerek yerli veya yabancı üretim olup olmadığının araştırılması, yabancı üretim ise yasal yollardan ülkeye giriş yapıp yapmadığının tespit edilmesi ve sonucuna göre sanıkların hukuki durumunun değerlendirilmesi gerekirken, bu yönde bir inceleme ve araştırma yapılmadan eksik inceleme ile yazılı şekilde hüküm tesisi,
+4.Dosya kapsamına göre sanıklardan ... ve ...'ın satıcı, diğer sanık ...'in ise alıcı konumunda kabul edildiği halde sanıklar hakkında yetersiz gerekçe ile toplu kaçakçılık kapsamında kaldığı kabul edilerek tayin edilen cezanın 5607 sayılı Yasanın 4/2. maddesi gereğince artırılması,
+5.5237 sayılı TCK'nun 51/7. maddesi gereğince, sanıkların denetim süresi içinde kasıtlı bir suç işlemesi halinde, ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirileceğinin ihtarına karar verilmesi gerekirken, infazı kısıtlayacak şekilde sanığın denetim süresinde kasıtlı bir suç işlemesi halinde ertelenen cezanın tamamen infaz kurumunda çektirilmesine karar verilmesi,
+Yasaya aykırı olup, sanıkların temyiz itirazları bu itibarla yerinde görüldüğünden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca hükmün BOZULMASINA, CMUK'nun 326/son maddesi uyarınca sanıkların cezada kazanılmış haklarının gözetilmesine 03/07/2019 tarihinde oy birliğiyle karar verildi.
