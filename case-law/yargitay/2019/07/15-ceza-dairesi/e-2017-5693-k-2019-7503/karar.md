@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/5693 E. , 2019/7503 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : 5237 sayılı TCK’nın 155/2, 62, 52, 51 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanık hakkında verilen mahkumiyet hükmü katılan vekili ve sanık müdafii tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanığın katılan ... Satış Kooperatifi Birliğine bağlı Konak ve Karşıyaka satış mağazalarının şefi olarak suç tarihlerinde görev yaptığı, sanığın her iki mağazaya ait kasadaki paraların muhafazası, murakabesi ve mesuliyeti ile görevlendirildiği, katılan kooperatif birliği müfettişi soruşturma raporu ve sanık ikrarına göre sanığın, her iki mağazanın kasasından aralıklarla toplamda 42.544,52 TL'yi uhdesine geçirdiği, bu şekilde üzerine atılı suçu işlediğinin iddia edildiği olayda, 1581 sayılı Tarım Kredi Kooperatifleri Kanununun 20, Anasözleşmenin 44 ve 1163 sayılı Kooperatifler Kanununun 62. maddeleri birlikte değerlendirildiğinde yönetim kurulu üyeleri ve kooperatif memurlarının suç teşkil eden fiil ve hareketlerinden, özellikle kooperatifin para ve malları, bilanço, tutanak, rapor ve başka evrak, defter ve belgeleri üzerinde işledikleri suçlardan dolayı kamu görevlisi gibi cezalandırılacakları gözetilerek sanığın eyleminin zimmet suçunu oluşturup oluşturmayacağına ilişkin delilleri takdir ve tartışmanın üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken duruşmaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş olup, katılan vekili ve sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu nedenle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 03/07/2019 tarihinde oybirliğiyle karar verildi.
