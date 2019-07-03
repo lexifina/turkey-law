@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2018/19268 E. , 2019/33777 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere, aracın müsadere talebinin reddine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I)Katılan ... İdaresi vekili ve sanık ... müdafiinin temyiz itirazları üzerine yapılan incelemede,
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan ... İdaresi vekili ve sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+II)Katılan ... İdaresi vekili ve sanıklar ... ve ... müdafiilerinin temyiz itirazları üzerine yapılan incelemede,
+1.5237 sayılı TCK'nun 51.maddesinin 1.fıkrasının (a) bendinde; sanıklar ... ve ...’in daha önce üç aydan fazla hapis cezası ile cezalandırılmamış olması koşulu ve (b) bendinde; suçu işledikten sonra yargılama sürecinde gösterdiği pişmanlık dolayısıyla tekrar suç işleyemeyeceği konusunda mahkemede bir kanaatin oluşması hükmü getirilmiş olmakla, ertelemeye engel adli sicil kaydı olmayan sanıklar hakkında, bir daha suç işlemeyeceklerine dair olumsuz kanaatin nasıl oluştuğu açıklanmadan "Suçun işlenmesi nedeniyle katılan kurumun uğramış olduğu zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmemiş olması nedeniyle" şeklindeki yasal ve yeterli olmayan gerekçe ile yazılı şekilde TCK.nun 51. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+2.CMK'nun 231. maddesinde düzenlenen hükmün açıklanmasının geriye bırakılması müessesesine engel hali bulunmayan sanık ...’in talimat ile alınan savunmasında hükmün açıklanmasının geriye bırakılması talebinde bulunduğu, ancak ödenmesi gereken zarar miktarını gösterir kaçak eşyaya mahsus tespit varakasının bulunmadığı nazara alınarak, sanığa dava konusu 143 litre akaryakıt cinsi eşyanın Gümrük İdaresi'nce hesaplattırılacak "eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplam tutarı'' olan miktarın kamu zararı olduğunun bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanunu'nun 231/9. maddesi de gözetilerek
+bir karar verilmesi gerekirken, kamu zararının giderilmediği gerekçesi ile sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+3.Dava konusu kaçak eşyanın 5607 sayılı Yasanın 13/1. maddesi yollamasıyla 5237 sayılı TCK'nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerekirken yazılı şekilde 5237 sayılı TCK'nun 54. maddesi uyarınca müsaderesine karar verilmesi,
+Yasaya aykırı, katılan ... İdaresi vekili ve sanıklar ... ve ... müdafiilerinin temyiz itirazları bu itibarlarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 03/07/2019 tarihinde oy birliğiyle karar verildi.
