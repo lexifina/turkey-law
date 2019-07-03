@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2019/158 E. , 2019/4100 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli yağma
+HÜKÜM : 10/12/2012 tarihli açıklanması geri bırakılan hükmün açıklanması; Yağma suçundan mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Sanık ...’ın mağdurlar ... ve ...’e yönelik nitelikli yağma suçundan kurulan mahkumiyet hükmü incelenmesinde:
+
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre, sanık ... savunmanının temyiz itirazları yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün isteme uygun olarak ONANMASINA, 03.07.2019 günü oy birliğiyle karar verildi.
