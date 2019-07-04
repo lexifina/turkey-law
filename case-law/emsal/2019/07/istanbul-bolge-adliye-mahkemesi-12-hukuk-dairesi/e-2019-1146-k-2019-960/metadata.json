@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 12. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 12. Hukuk Dairesi",
+  "esas_no": "2019/1146",
+  "karar_no": "2019/960",
+  "decision_date": "2019-07-04",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=512148100",
+  "source_id": "512148100",
+  "source_sha256": "fd35c8c5def6a7eb7b6168b8466a98aa7c1967548ee84f136659b373a71ff3e0",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:512148100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
