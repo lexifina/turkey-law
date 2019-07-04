@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2019/3000 E. , 2019/5881 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ...adına Av. ... arasındaki dava hakkında ... 19. İş Mahkemesinden verilen 14.11.2017 günlü ve 2016/486-2017/524 sayılı karara karşı davacı avukatı tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 33. Hukuk Dairesinin 08.04.2019 gün ve 2016/486-2017/524 sayılı hükmü ile istinaf isteminin esastan reddine ilişkin kararın temyizen incelenmesi davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Yeniden geri çevirmeye neden olunmayacak şekilde, davalı kurumdan davacıya ait bağkur giriş bildirgesinin hangi tarihte intikal ettiğinin, 1479 sayılı Yasanın geçici 18. maddesi ve 5510 sayılı Yasanın geçici 8. maddesi kapsamında kuruma başvurusu ve prim ödemesi olup olmadığının sorularak cevabı yazının dosyaya konulduktan sonra, gönderilmek üzere, dosyanın ilk derece mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 04.07.2019 gününde oybirliğiyle karar verildi.
