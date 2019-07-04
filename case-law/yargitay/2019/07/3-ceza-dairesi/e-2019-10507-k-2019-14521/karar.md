@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2019/10507 E. , 2019/14521 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece bozma üzerine verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında, 08.11.2007 tarih ve 2007/87 Esas - 2007/165 sayılı karar ile TCK'nin 86/2, 86/3-a, 62 maddeleri uyarınca verilen 5 ay hapis cezasının TCK'nin 51. maddesi gereğince ertelendiği ve 1 yıl denetim süresi belirlendiği, hükmün sanık tarafından temyizi üzerine CMK'nin 231. maddesi yönünden değerlendirilmesi gerekçesi ile bozulduğu, bozma sonrası yapılan yargılama sonucunda sanık hakkında hükmün açıklanmasının geri bırakılmasına dair karar verildiği, sanığın denetim süresi içinde kasıtlı bir suç işlemesi nedeniyle mahkemece açıklanması geri bırakılan hükmün aynen açıklanmasına karar verilmiş ise de; Ceza Genel Kurulunun 09/02/2016 tarih, 2014/71 Esas - 2016/42 Karar sayılı kararı gereğince sanığın 1412 sayılı CMUK'un 326/son maddesi gereğince kazanılmış hakkı nedeniyle hapis cezasının 5237 sayılı TCK'nin 51. maddesi gereğince ertelenmesine karar verilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme uygun olarak BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, sonuç cezadan sonra gelmek üzere hüküm fıkrasına ''5237 sayılı TCK'nin 51. maddesi gereğince cezanın ertelenmesine, TCK'nin 51/3 maddesi uyarınca 1 yıl denetim süresi belirlenmesine, TCK'nin 51/6 maddesi gereğince denetim süresinin herhangi bir yükümlülük belirlenmeden ve uzman kişi görevlendirmeden geçirilmesine, TCK'nin 51/7 maddesi uyarınca denetim süresi
+içinde kasıtlı bir suç işlemesi halinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine, TCK'nin 51/8 maddesi uyarınca da denetim süresi iyi halli olarak geçirildiği takdirde cezanın infaz edilmiş sayılmasına'' ibarelerinin eklenmesi ve TCK'nin 53. maddesinin uygulandığı kısmın hükümden çıkartılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 04.07.2019 gününde oy birliğiyle karar verildi.
