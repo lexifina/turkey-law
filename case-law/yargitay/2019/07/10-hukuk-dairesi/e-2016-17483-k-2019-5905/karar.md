@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/17483 E. , 2019/5905 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1- ... Turz. San. ve Tic. A.Ş. adına Av. ... 2- .... adına Av. ... 3- ... İşletmeleri adına Av. ... aralarındaki dava hakkında ... 16. İş Mahkemesi'nden verilen 16.12.2015 günlü ve 2014/434-2015/1615 sayılı hükmün, davacı Kurum ile davalılardan .... ve ... İşletmeleri vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü;
+Eldeki rücuan tazminat talepli davayla ilgili, davalılardan 1996 – 2008 yılları arasında davaya konu sigortalının çalıştığı kömür ocağı sahasının sahibinin, işleteninin, kiracısının kim olduğunu gösteren tüm kayıt, sözleşme ve protokollerin, davacı kurumdan ise sigortalının hizmet döküm cetveli ve bu cetveldeki tüm çalışma süresi zarfında hangi işverenlerde çalıştığını gösteren kayıtların ayrı ayrı celbiyle, anılan belgelerin mevcut dava dosyası içerisine eklendikten sonra gönderilmek üzere, dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 04.07.2019 gününde oybirliğiyle karar verildi.
