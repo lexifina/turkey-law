@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2019/2918 E. , 2019/5878 K.
+
+"İçtihat Metni"
+... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... arasındaki dava hakkında ... İş Mahkemesinden verilen 29/05/2017 günlü ve 2017/84 E. - 2017/272 K. sayılı karara karşı davalı Kurum avukatı tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 33. Hukuk Dairesinin 07/03/2019 gün ve 2017/2103 E. - 2019/446 K. sayılı hükmü ile istinaf isteminin esastan reddine ilişkin kararın temyizen incelenmesi davalı Kurum avukatı tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+Yeniden geri çevirmeye neden olunmayacak şekilde, davalı Kurumdan ödeme emirlerinin davacıya tebliğ tarihlerinin sorularak, ödeme emirlerinin tebliğ edildiğine ilişkin tebligat alındısı (tebligat parçası) örneğinin getirtilip, dosyaya konulduktan sonra, gönderilmek üzere, dosyanın ilk derece mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 04/07/2019 gününde oybirliğiyle karar verildi.
