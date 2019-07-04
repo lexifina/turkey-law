@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/4837 E. , 2019/6774 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul 22. Ağır Ceza Mahkemesiyle Diyarbakır 11. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 22. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 11. Ağır Ceza Mahkemesinin 15/03/2019 gün ve 2019/419 E. 2019/269 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 04/07/2019 tarihinde oy birliğiyle karar verildi.
