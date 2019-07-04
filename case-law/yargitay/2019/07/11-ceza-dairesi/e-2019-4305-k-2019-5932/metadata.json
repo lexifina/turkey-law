@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "11. Ceza Dairesi",
+  "chamber_as_listed": "11. Ceza Dairesi",
+  "esas_no": "2019/4305",
+  "karar_no": "2019/5932",
+  "decision_date": "2019-07-04",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=536420100",
+  "source_id": "536420100",
+  "source_sha256": "1a0097f226cf02943b01c319ed75ccf8919aaab7a26057e4b2b4cfa851b06f35",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:536420100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
