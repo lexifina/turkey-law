@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/1779 E. , 2019/3166 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-... Eml. Züccaciye İnş. San. ve Tic. Ltd. Şti. 2-... arasındaki davadan dolayı ... Asliye Ticaret Mahkemesince verilen 03.12.2015 gün ve 2014/405-2015/700 sayılı hükmü onayan Dairemizin 22.01.2018 gün ve 2016/5070-2018/145 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış, eksiklik nedeniyle mahalline iade edilen dosya ikmâl edilerek gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen davacıya, 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen davalılara yükletilmesine, 04.07.2019 gününde oybirliğiyle karar verildi.
