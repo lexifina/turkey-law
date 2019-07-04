@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/3611 E. , 2019/8144 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Öldürme
+Hüküm : CMK'nın 231/11. maddeleri uyarınca açıklanan TCK'nın 85/1, 62/1, 53/6, 63. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taksirle öldürme suçundan sanık hakkında yapılan yargılama sonucunda, TCK'nın 85/1, 62. maddeleri gereğince 1 yıl 8 ay hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tabi tutulmasına dair Kastamonu 1. Asliye Ceza Mahkemesinin 04/02/2010 tarihli ve 2009/333-2010/17 sayılı kararının 08/04/2010 tarihinde kesinleşmesine müteakip sanığın denetim süresi içinde 16/01/2015 tarihinde “Tehdit ve hakaret” suçunu işlediği, Devrekani Asliye Ceza Mahkemesinin 02/02/2017 tarih ve 2016/125 Esas ve 2017/21 Karar sayılı kararı ile bu suçtan sanığın mahkumiyetine karar verildiği, hükmün 30/03/2017 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Kastamonu 1. Asliye Ceza Mahkemesinin 21/11/2017 tarihli ve 2017/128-2017/609 sayılı kararını kapsayan dosya incelendi.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin suçun işlendiği tarih itibariyle erteleme hükümlerinin uygulanması gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 04.07.2019 tarihinde oybirliğiyle karar verildi.
