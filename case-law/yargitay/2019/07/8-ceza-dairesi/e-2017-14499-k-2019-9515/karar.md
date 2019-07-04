@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2017/14499 E. , 2019/9515 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Muhafaza görevini kötüye kullanma, mühür bozma
+HÜKÜM : Mahkumiyet, beraat
+
+Gereği görüşülüp düşünüldü:
+Katılan vekili tarafından sunulan temyiz dilekçesi başlığında suç adı olarak mühür bozma ve muhafaza görevini kötüye kullanma yazılmış ise de dilekçe içeriğine göre temyiz isteminin muhafaza görevini kötüye kullanma suçundan kurulan beraat hükmüne yönelik olduğu anlaşılmakla, bu suçla sınırlı olarak yapılan temyiz incelemesinde;
+05.04.2013 tarihinde, sanık ...'ın Erve Ticaret isimli iş yerinde Gıda Tarım ve Hayvancılık Bakanlığı Zonguldak İl Müdürlüğü görevlilerince yapılan denetimde resmi belgesi olmadan sanayide kullanılmak üzere üretilen tuzları insan tüketimine sunulmak amacıyla sofra tuzu şeklinde Billur markalı poşetlere koyarak paketleme işi yaptığının tespiti üzerine, deponun ve tuz paketleme makinesinin mühürlendiği, 05.04.2013 tarihli yediemin tutanağında işletme sahibi olan sanığın yediemin olarak tayin edildiği, jandarma tarafından ise köy muhtarının yediemin olarak tayin edildiğinin yazılı olduğu, 13.02.2014 tarihinde yapılan ikinci denetimde ise sanığın mühürlenen depoya girerek kendisine teslim edilen tuzları paketlemeye devam ettiğinin tespit edilerek bu durumun tutanağa bağlandığı ve sanığın 02.10.2014 tarihli celsede alınan savunmasında deposunun mühürlendiğini ve kendisine tuzların yediemin olarak teslim edildiğinin doğru olduğunu, yan tarafta bulunan 2. deposundan mühürlenen depoya geçis yaparak buradan bir miktar tuz aldığını belirterek suçlamayı kabul etmiş olması karşısında ,sanığın muhafaza görevini kötüye kullanmak suçundan eylemine uyan TCK'nın 289/1-2. cümle uyarınca cezalandırılmasına karar verilmesi gerekirken yasal ve yerinde olmayan gerekçe ile beraatine hükmolunması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 04.07.2019 gününde oybirliğiyle karar verildi.
