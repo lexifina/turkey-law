@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2017/11468 E. , 2019/8121 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme,Trafik güvenliğini tehlike sokma
+Hüküm : 1-TCK'nın 85/2, 22/3, 62, 53/6.
+2-TCK'nın 179/2, 62, 53/1. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme ve trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetlerine ilişkin hükümler, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1-Taksirle öldürme suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin bir nedene dayanmayan, katılanlar vekilinin ise olası kast şatlarının oluşmasına rağmen uygulanmadığına, sanığa az ceza verildiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA,
+2-Trafik güvenliğini tehlikeye sokma suçundan kurulan mahkumiyet hükmüne yönelik temyiz istemlerinin incelenmesine gelince;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin ve katılanlar vekilinin sair temyiz itirazlarının reddine, ancak;
+Sanığın idaresindeki otomobil ile gece vakti, yerleşim yeri dışında iki yönlü yolda seyrederken karşı şeride geçtiği sırada bu yönden gelen ... idaresindeki otomobil ile çarpışması sonucu Necmeddin'in öldüğü, sanığın aracındaki iki yolcunun nitelikli şekilde yaralandığı kazadan 1 saat sonraki ölçüme göre 134 promil alkollü olduğu ve güvenli sürüş yeteneğine sahip olmadığı anlaşılan sanık hakkında, atılı trafik güvenliğini tehlikeye sokma ve taksirle öldürme suçlarının oluştuğunun kabulünde bir isabetsizlik bulunmadığı, ancak bir fiil ile birden fazla farklı suçun oluşmasına neden olan sanığın eyleminin zarar suçu niteliğinde olduğu da değerlendirilerek taksirle öldürme suçundan cezalandırılması ile yetinilmesi gerektiği gözetilmeden, ayrıca trafik güvenliğini tehlikeye sokma suçundan da mahkumiyetine karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak; yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden sanık hakkında trafik güvenliğini tehlikeye sokma suçuna ilişkin hükümdeki B/1-2-3 no'lu bendlerin hükümden çıkarılarak yerine, "sanık hakkında trafik güvenliğini tehlikeye sokma suçundan hüküm verilmesine yer olmadığına" karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 04.07.2019 tarihinde oybirliğiyle karar verildi.
