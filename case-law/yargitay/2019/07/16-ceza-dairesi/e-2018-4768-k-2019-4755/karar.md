@@ -1,0 +1,14 @@
+16. Ceza Dairesi 2018/4768 E. , 2019/4755 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : Sanıklar hakkında TCK'nın 314/2, 3713 sayılı Kanunun 5/1 maddesi, TCK’nın 53, 58/9, maddeleri uyarınca mahkumiyet kararına yönelik istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Hükmolunan cezanın süresine göre şartları bulunmadığından sanıklar müdafiinin ve sanık ...'ın duruşmalı inceleme isteminin CMK’nın 299/1. maddesi uyarınca REDDİNE,
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede sanıklar ve müdafiinin yerinde görülmeyen sair temyiz sebeplerinin reddine. Ancak;
+1) Sanıklar hakkında Anayasanın 138/1. maddesi hükmü, TCK'nın 61. maddesinde düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerle 3/1. maddesinde düzenlenen orantılılık ilkesi çerçevesinde; suçun işleniş biçimi, işlenmesinde kullanılan araçlar, işlendiği zaman ve yer, konusunun önem ve değeri, meydana getirdiği tehlike ile sanığın kasta dayalı kusurunun ağırlığı, güttüğü amaç ve saik de göz önünde bulundurularak; hukuka, vicdana, dosya kapsamına uygun bir cezaya hükmedilmesi gerektiği gözetilmeden suçun unsurları ayrıca teşdit sebebi kabul edilmek suretiyle TCK'nın 61/3 maddesine muhalefet edilerek yetersiz gerekçe ile yazılı şekilde fazla ceza tayin edilmesi,
+2) Sanıklar hakkında takdiri indirim nedeni olarak; faillerin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın faillerin geleceği üzerindeki olası etkileri gibi hususların göz önünde bulundurulması gerektiği gözetilmeden geçmişte haklarında herhangi bir suç kaydı ve sabıkaları bulunmayan, dosyaya yansıyan olumsuz bir davranışları tespit edilemeyen sanıklar hakkında suçlamayı kabul etmemelerinin yasal hakları olduğu da gözetilmeden yazılı şekilde yeterli olmayan gerekçe ile TCK’nın 62. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+Kanuna aykırı, sanıklar ve müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün BOZULMASINA, suçun vasıf ve mahiyeti, mevcut delil durumu, bozma nedeni, verilen ceza miktarı ve tutuklulukta geçirilen süre dikkate alındığında sanık ...'ın tahliye talebinin reddine, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın İzmir 13. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.07.2019 tarihinde oybirliğiyle karar verildi.
