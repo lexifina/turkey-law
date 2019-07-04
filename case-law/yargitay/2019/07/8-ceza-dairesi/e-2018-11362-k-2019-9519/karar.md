@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2018/11362 E. , 2019/9519 K.
+
+"İçtihat Metni"
+6136 sayılı Ateşli Silâhlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun'a muhalefet suçundan sanık ...'in, anılan Kanun'un 13/4, 5237 sayılı Türk Ceza Kanunu’nun 62 ve 52. maddeleri uyarınca 25 gün hapis ve 80,00 Türk lirası adlî para cezası ile cezalandırılmasına dair Diyarbakır 5. Ağır Ceza Mahkemesinin 20.02.2018 tarihli ve 2017/589 esas, 2018/168 sayılı kararını kapsayan dosyası ile ilgili olarak;
+Dosya kapsamında bulunan adlî sicil kaydına göre, suç tarihinden önce hapis cezasına ilişkin hükümlülüğü bulunmayan sanık hakkında hükmolunan cezanın, 5237 sayılı Türk Ceza Kanunu’nun 50/3. maddesindeki “Daha önce hapis cezasına mahkûm edilmemiş olmak koşuluyla, mahkûm olunan otuz gün ve daha az süreli hapis cezası ile fiili işlediği tarihte onsekiz yaşını doldurmamış veya altmışbeş yaşını bitirmiş bulunanların mahkûm edildiği bir yıl veya daha az süreli hapis cezası, birinci fıkrada yazılı seçenek yaptırımlardan birine çevrilir.” hükmü uyarınca aynı maddenin 1. fıkrasında yazılı seçenek yaptırımlardan birine çevrilmesi gerektiğinin gözetilmemesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nın 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek ... Bakanlığı Ceza İşleri Genel Müdürlüğünün 19.10.2018 gün ve 2018/6505 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 30.10.2018 gün ve KYB/2018-86642 sayılı ihbarnamesi ile Dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+7201 sayılı Tebligat Kanunu'nun 11. maddesi uyarınca vekille takip edilen işlerde, tebligatın vekile yapılması zorunlu olup, yokluğunda verilen hükmün sanık müdafine tebliğinin gerektiği, ancak mahkemece tebliğ edilmediği, bu nedenle hüküm usulüne uygun olarak kesinleşmediğinden kanun yararına bozmaya konu edilemeyeceği anlaşılmakla;
+... Bakanlığı'nın kanun yararına bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığı'nca düzenlenen ihbarname içeriği açıklanan nedenlerle yerinde görülmediğinden kanun yararına bozma isteminin REDDİNE, dosyanın ... Bakanlığı'na gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 04.07.2019 gününde oybirliğiyle karar verildi.
