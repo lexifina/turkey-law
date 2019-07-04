@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/32614 E. , 2019/7640 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Güveni kötüye kullanma suçundan sanığın beraatine ilişkin Ankara 27. Asliye Ceza Mahkemesi’nin 26/02/2008 tarih, 2006/552 Esas, 2008/237 Karar sayılı kararı aleyhine vaki temyiz istemi üzerine bozma talebine dayanılarak dava dosyasının Yargıtay Cumhuriyet Başsavcılığı’nın 05/05/2010 tarih ve 11-2008/156845 sayılı tebliğnamesiyle dairemize geldiği, Dairemizin 07/03/2013 tarih, 2011/18801 Esas, 2013/4215 Karar sayılı kararıyla sanığın güveni kötüye kullanma suçundan mahkumiyetine karar verilmesi gerektiği gerekçesiyle bozulmasına karar verildiği,
+Bozmadan sonra, Ankara 1. Asliye Ceza Mahkemesi'nce yapılan yargılama sonucu; adı geçen Mahkemenin 11/03/2014 tarih, 2013/681 Esas, 2014/269 Karar sayılı kararı ile direnme kararı verildiği anlaşılmış olmakla,
+02.12.2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 36. maddesi ile değişik 5271 sayılı CMK'nın 307. maddesinin. 3. fıkrası gereğince dairemize gelen dosya incelenerek gereği düşünüldü;
+Ankara 1. Asliye Ceza Mahkemesi'nin direnme kararı yerinde olduğundan KABULÜNE,
+Güveni kötüye kullanma suçundan, sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:Sanığa yüklenen, eyleme uyan ve 5237 sayılı TCK’nın 155/1. maddesinde düzenlenen “güveni kötüye kullanma ” suçunun, yasada öngörülen cezasının miktarı ve üst sınırı itibariyle tabi olduğu, TCK’nın 66/1-e maddesinde öngörülen 8 yıllık olağan dava zamanaşımının, TCK’nın 67/1-d maddesine göre zamanaşımını kesen son işlem olan 28/11/2006 tarihli sanık savunmasından, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, ancak, bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322. maddesinin verdiği yetkiye dayanılarak 5271 sayılı CMK'nın 223/8. maddesi gereğince sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 04/07/2019 tarihinde oybirliğiyle karar verildi.
