@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2017/10197 E. , 2019/5959 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi Belgede Sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak:
+1)9,00 TL'den ibaret yargılama giderinin inceleme tarihi itibariyle 6183 sayılı Amme Alacaklılarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutardan (20,00 TL'den) daha az olmasına rağmen sanıktan tahsiline karar verilmesi,
+2)5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususların aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan hüküm fıkrasından yargılama giderinin sanıktan tahsiline ilişkin kısım çıkartılarak yerine "9,00 TL'den ibaret yargılama giderinin inceleme tarihi itibariyle 6183 sayılı Amme Alacaklılarının Usulü Hakkında Kanun'un 106. maddesindeki tutardan (20,00 TL'den) daha az olması nedeniyle 5271 sayılı CMK'nin 324/4. maddesi gereğince Devlet Hazinesi üzerinde bırakılmasına" cümlesinin yazılması, hüküm fıkrasından 5237 sayılı TCK'nin 53. maddesinin uygulanması ile ilgili bölümlerin çıkarılması ve yerine ''Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararından sonra oluşan duruma göre, sanık hakkında, 5237 sayılı TCK'nin 53. maddesinin 1. ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına'' ibaresinin yazılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 04.07.2019 tarihinde oy birliği ile karar verildi.
