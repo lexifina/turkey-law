@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5170 E. , 2019/6873 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Bakırköy 8. Ağır Ceza Mahkemesiyle Bayburt Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bayburt Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 8. Ağır Ceza Mahkemesinin 04/03/2019 gün ve 2019/59 E. 2019/66 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 08/07/2019 tarihinde oy birliğiyle karar verildi.
