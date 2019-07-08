@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5365 E. , 2019/6844 K.
+
+"İçtihat Metni"Resmi belgeyi bozma, yok etme veya gizleme suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; İstanbul 28. Asliye Ceza Mahkemesiyle Kütahya 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kütahya 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 28. Asliye Ceza Mahkemesinin 15/03/2019 gün ve 2019/144 E. 2019/219 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 08/07/2019 tarihinde oy birliğiyle karar verildi.
