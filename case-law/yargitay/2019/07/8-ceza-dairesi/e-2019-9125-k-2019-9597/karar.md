@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2019/9125 E. , 2019/9597 K.
+
+"İçtihat Metni"
+
+Bilişim suçundan sanık ... hakkında 14.01.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 5237 sayılı TCK.nın 244/4. madde ve fıkrası uyarınca mahkumiyetine dair; İSTANBUL ANADOLU 1. Ağır Ceza Mahkemesinin 25.09.2018 gün ve 2018/205 esas, 2018/349 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii, katılan ... vekili tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Kartal 1. Ağır Ceza Mahkemesi'nin 14.01.2010 gün, 2007/204 esas, 2010/15 sayılı kararı ile sanık hakkında bilişim sistemine hukuka aykırı müdahale suretiyle haksız çıkar sağlama suçundan hükmün açıklanmasının geri bırakılmasına karar verilip bu kararın kesinleşmesinin ardından, sanığın denetim süresi içerisinde kasıtlı suç işlediğinden bahisle yapılan yargılamada, 25.09.2018 tarihinde hüküm açıklanmış ise de, temyiz incelemesine esas olmak üzere gönderilen dosya içerisinde, soruşturma ve kovuşturma evresine ait evrakları içeren dava dosyası aslının bulunmadığı anlaşılmakla, dosya aslının veya tüm dosyanın onaylı suretinin evraka eklenerek geri gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 08.07.2019 gününde oybirliğiyle karar verildi.
