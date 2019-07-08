@@ -1,0 +1,16 @@
+12. Ceza Dairesi 2016/11713 E. , 2019/8240 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Yasaya muhalefet
+Hüküm : Her iki sanık hakkında; 2863 sayılı Kanunun 74/1, TCK’nın 62/1, 51/1-3-7, 54/1. maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların mahkumiyetine ilişkin hükümler, sanık ... müdafii ve sanık ... müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1-Sanık ...’ın mahkumiyetine ilişkin hükme yönelik temyiz talebinin incelenmesinde,
+Sanık hakkında kasten işlemiş olduğu suçtan dolayı hapis cezasına mahkumiyetin kanuni sonucu olarak TCK'nın 53/1. maddesinde öngörülen hak yoksunluklarına hükmedilmemesi; Yargıtay Ceza Genel Kurulunun 19.03.2013 tarihli, 2012/2-1500-2013/95 sayılı kararında da vurgulandığı üzere, güvenlik tedbiri niteliğindeki bu hususun, kazanılmış hakka konu olmaması nedeniyle infaz aşamasında gözetilebileceği değerlendirildiğinden, bozma sebebi sayılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ... müdafiinin, suçun unsurlarının oluşmadığına, kararın usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddine, ancak;
+Hakkında tayin edilen hapis cezası ertelenen sanığın, TCK’nın 51/8. maddesi uyarınca denetim süresi iyi halli olarak geçirildiği takdirde, cezanın infaz edilmiş sayılacağı hususunun kararda gösterilmemesi,
+Kanuna aykırı olup, sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının (B-6) nolu bendinin devamına “ ve TCK’nın 51/8. maddesi uyarınca denetim süresi iyi halli olarak geçirildiği takdirde, cezanın infaz edilmiş sayılacağının sanığa ihtarına” cümlesinin eklenmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA;
+
+2-Sanık ...’ün mahkumiyetine ilişkin hükme yönelik temyiz talebinin incelenmesinde ise;
+Dosya kapsamında; sanığın, daha önce aynı yerde aynı şekilde suçlandığını beyan ettiği, aynı şekilde 23/12/2013 tarihli olay yeri tespit ve görgü tutanağı içeriğinde de, kazı alanından, daha önce kazı yapılan yer olarak bahsedildiği, UYAP sisteminden yapılan sorgulamada, sanık hakkında 06.12.2013 tarihli kazı eylemi nedeniyle Elazığ 1. Asliye Ceza Mahkemesinin 2014/284 Esas, 2015/463 Karar numaralı dosyasında yargılama yapıldığı anlaşılmakla; sanığın eylemlerinin TCK’nın 43. maddesi kapsamında değerlendirilip değerlendirilemeyeceği veya davanın reddine karar verilmesi gerekip gerekmediği hususlarının irdelenmesi gerektiği gözetilmeyerek, eksik araştırma ile yazılı şekilde hüküm tesisi,
+Kanuna aykırı olup, sanık ... müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince hükmün isteme uygun olarak BOZULMASINA, 08/07/2019 tarihinde oybirliğiyle karar verildi.
