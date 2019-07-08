@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2019/4116 E. , 2019/8229 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK 85/1, 22/3, 62, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+05/08/2017 tarihinde yürürlüğe giren 7035 sayılı Kanunun 21. maddesiyle yapılan değişiklik uyarınca 5271 sayılı CMK’nın 291/1. maddesinde yedi gün olarak belirtilen temyiz süresinin on beş gün olarak değiştirildiği, ancak Bölge Adliye Mahkemelerinin faaliyete geçtiği 20/07/2016 tarihinden önce verilen ve Yargıtaydan geçen dosyalar hakkında 5320 sayılı Kanunun 8. maddesi uyarınca hüküm kesinleşinceye kadar 1412 sayılı CMUK'nın 305-326. maddeleri uygulanmakta olup temyiz süresinin bir hafta olduğu, ancak sanık müdafiin, yokluğunda verilen verilen 19.12.2018 tarihli kararda temyiz süresinin tebliğden tarihinden itibaren 15 gün olduğu belirtilerek yanıltmaya neden olunduğunun anlaşılması karşısında 17.01.2019 tarihinde tebliğ edilen kararı 28.01.2019 havale tarihli temyiz dilekçesi ile temyiz eden sanık müdafiin temyiz isteminin süresinde olduğu kabul edilerek yapılan incelemede;
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre; sanık müdafiinin sanığın kusurunun olmadığına, katılanlar vekilinin ise olayda sanık hakkında, az ceza tayin edildiğine ilişkin temyiz itirazlarının reddine, ancak;
+1-TCK'nın 50/4. maddesinde, taksirli suçlardan dolayı hükmolunan hapis cezasının uzun süreli de olsa, diğer koşulların varlığı halinde adli para cezasına çevrilebileceği, ancak, bu hükmün, bilinçli taksir halinde uygulanmayacağı belirtilmiş olmasına karşın, meydana gelen olayda bilinçli taksirin koşullarının oluştuğu mahkemece de kabul edilen sanık hakkında tayin edilen uzun süreli hapis cezasının paraya çevrilmesi,
+2-Sanık hakkında hükmedilen uzun süreli hapis cezasının adli para cezasına çevrilmesine karar verilirken uygulanan Kanun maddesinin TCK’nın 50/4 delaletiyle 50/1-a gösterilmemesi suretiyle CMK'nın 232/6. maddesine ve adli para cezasının belirlenmesine esas alınan tam gün sayısının gösterilmemesi suretiyle TCK'nın 52/3. maddesine aykırı hareket edilmesi,
+
+Kanuna aykırı olup, sanık müdafiin ve katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 08.07.2019 tarihinde oybirliğiyle karar verildi.
