@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/12061 E. , 2019/8233 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 67/2, 75, TCK’nın 62/1, 52/2, 51/1-3-7-8, 53/1. maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin, sanığın cezalandırılmasına karar verilmesinin usul ve yasaya aykırı olduğuna, sanık hakkında adli para cezası ve hükmün açıklanmasının geri bırakılması hükümlerinin uygulanması gerektiğine ilişkin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+27/11/2014 tarihli bilirkişi heyeti raporunun 15-16-17. sıralarında yer alan sahte eserlerin de yanıltıcı özellikleri nedeniyle 2863 sayılı Kanunun 75. maddesi uyarınca müzeye teslimine karar verilmesi gerektiği gözetilmeksizin sanıklara iadesine dair hüküm tesisi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün 4 numaralı bendi hükümden çıkarılarak yerine, “ 27/11/2014 tarihli bilirkişi heyeti raporunun 15-16-17. sıralarında yer alan sahte eserlerin de yanıltıcı özellikleri nedeniyle 2863 sayılı Kanunun 75. maddesi uyarınca müzeye teslimine ” cümlesinin eklenmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA; 08/07/2019 tarihinde oybirliğiyle karar verildi.
