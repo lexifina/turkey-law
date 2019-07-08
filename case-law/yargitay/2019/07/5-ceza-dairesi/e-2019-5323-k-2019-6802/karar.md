@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5323 E. , 2019/6802 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Eskişehir 3. Asliye Ceza Mahkemesiyle Sarıkamış Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sarıkamış Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Eskişehir 3. Asliye Ceza Mahkemesinin 26/03/2019 gün ve 2019/317 E. 2019/408 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 08/07/2019 tarihinde oy birliğiyle karar verildi.
