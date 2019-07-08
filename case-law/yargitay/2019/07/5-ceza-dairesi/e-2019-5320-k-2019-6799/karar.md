@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5320 E. , 2019/6799 K.
+
+"İçtihat Metni"Kişisel verileri hukuka aykırı olarak ele geçirmek veya yaymak suçundan sanık ... hakkında yapılan yargılama sırasında; Balıkesir 3. Asliye Ceza Mahkemesiyle Germencik Asliye Ceza Mahkemesi ve Burdur 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Germencik Asliye Ceza Mahkemesi ile Burdur 2. Asliye Ceza Mahkemesi kararlarındaki gerekçeye göre, yerinde görülmeyen Balıkesir 3. Asliye Ceza Mahkemesinin 09/05/2019 gün ve 2019/340 E. 2019/322 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 08/07/2019 tarihinde oy birliğiyle karar verildi.
