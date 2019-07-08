@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5324 E. , 2019/6803 K.
+
+"İçtihat Metni"Kaçakçılık ve resmi belgede sahtecilik suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Cizre 1. Ağır Ceza Mahkemesiyle Silivri Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Silivri Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Cizre 1. Ağır Ceza Mahkemesinin 15/03/2019 gün ve 2019/61 E. 2019/75 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 08/07/2019 tarihinde oy birliğiyle karar verildi.
