@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2018/5676 E. , 2019/3208 K.
+
+"İçtihat Metni"Davacı ... Konut Yapı Kooperatifi asli müdahil ... İnş. San. ve Tic. Ltd. Şti. ile davalılar ... vs. arasındaki davadan dolayı ... 9. Asliye Hukuk Mahkemesince verilen 12.07.2018 gün ve 2013/386-2018/446 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dava, eser sözleşmesinin bir türü olan gayrimenkul satış vaadi ve kat karşılığı inşaat sözleşmesinden kaynaklanan tapu kaydının iptâli ve tescili istemine ilişkindir. Mahkemece bozmaya uyularak yapılan yargılama sonucunda davacı yönünden davanın reddine, asli müdahil yönünden tapu iptâli ve tescil isteminin kabulüne dair verilen karar, davacı vekilince temyiz edilmiştir.
+Dairemizin 13.06.2019 tarih 2018/5676 Esas ve dosyanın eksiklik talebi konulu yazısı ile heyetçe incelenmesine gerek görüldüğünden ... 4. Asliye Ticaret Mahkemesi'nin 2011/527 Esas sayılı dosyasının ivedi olarak temini ile Dairemize gönderilmesi istenmiş ise de halihazırda dosyanın gönderilmediği anlaşıldığından; istenilen dosya temin edildikten sonra birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 08.07.2019 gününde oybirliğiyle karar verildi.
