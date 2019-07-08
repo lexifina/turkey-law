@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5194 E. , 2019/6897 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; İstanbul 31. Ağır Ceza Mahkemesiyle Tarsus 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 31. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tarsus 1. Ağır Ceza Mahkemesinin 14/05/2019 gün ve 2019/176 E. 2019/198 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 08/07/2019 tarihinde oy birliğiyle karar verildi.
