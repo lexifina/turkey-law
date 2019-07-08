@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5193 E. , 2019/6896 K.
+
+"İçtihat Metni"Çekle ilgili karşılıksızdır işlemi yapılmasına sebebiyet verme suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; İstanbul 13. İcra Ceza Mahkemesiyle Bursa 5. İcra Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 13. İcra Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 5. İcra Ceza Mahkemesinin 28/04/2017 gün ve 2017/844 E. 2017/490 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 08/07/2019 tarihinde oy birliğiyle karar verildi.
