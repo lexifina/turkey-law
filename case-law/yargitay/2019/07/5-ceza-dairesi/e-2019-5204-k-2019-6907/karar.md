@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5204 E. , 2019/6907 K.
+
+"İçtihat Metni"İdari para cezasına itiraz üzerine yapılan yargılama sırasında; Hatay 1. Sulh Ceza Hakimliğiyle İstanbul Anadolu 3. Sulh Ceza Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Hatay 1. Sulh Ceza Hakimliğinin yetkisizlik kararı üzerine dosyayı ele alan İstanbul Anadolu 3. Sulh Ceza Hakimliğince verilen yetkisizlik kararı üzerine dosyanın Gaziantep Sulh Ceza Hakimliğine gönderilmesi yerine Dairemize gönderildiği, Gaziantep Sulh Ceza Hakimliğince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 08/07/2019 tarihinde oy birliğiyle karar verildi.
