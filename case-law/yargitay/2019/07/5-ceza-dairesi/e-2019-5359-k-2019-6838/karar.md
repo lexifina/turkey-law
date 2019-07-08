@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5359 E. , 2019/6838 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 11. Ağır Ceza Mahkemesiyle Kastamonu Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 11. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kastamonu Ağır Ceza Mahkemesinin 13/03/2019 gün ve 2019/78 E. 2019/179 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 08/07/2019 tarihinde oy birliğiyle karar verildi.
