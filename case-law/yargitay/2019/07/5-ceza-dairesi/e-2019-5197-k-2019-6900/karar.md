@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5197 E. , 2019/6900 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Sakarya 3. Ağır Ceza Mahkemesiyle Bakırköy 18. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bakırköy 18. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sakarya 3. Ağır Ceza Mahkemesinin 01/03/2019 gün ve 2019/104 E. 2019/97 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 08/07/2019 tarihinde oy birliğiyle karar verildi.
