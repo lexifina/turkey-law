@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/5573 E. , 2019/3201 K.
+
+"İçtihat Metni"Davacı-karşı davalı ... Teknolojik Tesisat Sistemleri San. ve Tic. A.Ş. ile davalı-karşı davacı ... İnş. San. ve Tic. A.Ş. arasındaki davadan dolayı ... 7. Asliye Ticaret Mahkemesince verilen 17.12.2015 gün ve 2014/847-2015/821 sayılı hükmü bozan Dairemizin 27.09.2018 gün ve 2018/2635-3458 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen davacı-karşı davalıya, 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen davalı-karşı davacıya yükletilmesine, 08.07.2019 gününde oybirliğiyle karar verildi.
