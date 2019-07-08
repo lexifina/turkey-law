@@ -1,0 +1,16 @@
+19. Ceza Dairesi 2019/27871 E. , 2019/10601 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece bozma üzerine verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede; başkaca nedenler yerinde görülmemiştir.
+Ancak;
+Bozma öncesi 31.10.2013 tarihli hükümle hakkında verilen beraat kararı temyiz edilmeksizin kesinleşen dosyada diğer sanık ...'in alınan savunmasına göre suçta kullanılan aracı kiralayan ... ve ...isimli şahıslar hakkında mahkemesince suç duyurusunda bulunulmasına karar verildiğinin anlaşılması karşısında, söz konusu şahıslar hakkında dava açılması halinde dosya ile temyiz incelemesine konu iş bu dava dosyası arasında hukuki ve fiili irtibat bulunması sebebiyle davaların birleştirilerek delillerin birlikte değerlendirilmesi, dava açılmaması halinde evrakın celp edilerek denetime imkan verecek şekilde dosya içerisine alınmasından sonra sanık ...'ın hukuki durumunun tayin ve takdiri gerekirken eksik araştırma ile yazılı şekilde hüküm tesisi,
+Kabule göre de;
+Gümrük kaçakçılığı suçlarında korunan hukuki yarar; Devletin egemenlik hakkının bir kısmı olarak ortaya çıkan kendi milli sınırları dahilindeki her türlü eşya giriş ve çıkışını kontrol etme ve düzenleme yetkisidir. Anılan fiiller ile devletin söz edilen egemenlik hakkının ihlali ile birlikte devletin vergilendirme hakkı ve mali yararlarını da ihlal ettiği kuşkusuzdur. Verginin ise devletin kamu hizmetlerini finanse etmek için toplumu oluşturan kişilerden zorunlu olarak alınan ekonomik değerler olduğu nazara alındığında gümrük kaçakçılığı suçlarının vergi kaybına sebep olması sonucu, kamu hizmetlerinin finansmanında güçlükler doğuracağı muhakkaktır. Bu itibarla, gümrük kaçakçılığı suçlarının mağdurunun da devletin yürüttüğü kamu hizmetlerinden yararlanan bireylerden oluşan toplum olduğu cihetle;
+UYAP ortamında yapılan araştırmada sanık hakkında 01/02/2012 tarihinde işlediği aynı suç nedeniyle açılan kamu davası üzerine Batman 1. Asliye Ceza Mahkemesince verilen 2012/316 Esas ve 2013/1349 Karar sayılı hükmün Yargıtay 7. Ceza Dairesince incelenerek 03.07.2018 tarihinde bozulmasına karar verilmesi karşısında;
+Anılan dosyanın akibeti araştırılarak mümkün ise iş bu dosya ile birleştirilmesi, suç ve iddianame tarihleri dikkate alınıp hukuki kesintinin iddianamenin düzenlenmesiyle gerçekleşeceği gözetilmek suretiyle sanığın bir suç işleme kararının icrası kapsamında değişik zamanlarda aynı mağdura karşı aynı suçu birden fazla işleyip işlemediğinin ve hakkında TCK'nin 43/1. maddesinin uygulanması gerekip gerekmediğinin tartışılması zorunluluğu,
+Bozmayı gerektirmiş ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKMÜN, tebliğnameye aykırı olarak, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 08/07/2019 tarihinde oy birliğiyle karar verildi.
