@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5172 E. , 2019/6875 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... hakkında yapılan yargılama sırasında; Denizli 4. Ağır Ceza Mahkemesiyle İstanbul 16. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Denizli 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 16. Ağır Ceza Mahkemesinin 15/03/2019 gün ve 2019/118 E. 2019/143 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 08/07/2019 tarihinde oy birliğiyle karar verildi.
