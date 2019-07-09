@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5485 E. , 2019/7070 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; İstanbul Anadolu 3. Ağır Ceza Mahkemesiyle Ankara 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve CMK'nın 18/2. maddesi hükmüne ve İstanbul Anadolu 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 9. Ağır Ceza Mahkemesinin 12/11/2018 gün ve 2018/302 E. 2018/391 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 09/07/2017 tarihinde oy birliğiyle karar verildi.
