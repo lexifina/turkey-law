@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5467 E. , 2019/6951 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanık ... hakkında yapılan yargılama sırasında; Adana 10. Asliye Ceza Mahkemesiyle İstanbul Anadolu 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve CMK'nın 18/2. maddesi hükmüne göre, yerinde görülmeyen Adana 10. Asliye Ceza Mahkemesinin 08/11/2018 gün ve 2017/646 E. 2018/1041 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 09/07/2019 tarihinde oy birliğiyle karar verildi.
