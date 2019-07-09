@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/11159 E. , 2019/7704 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : CMK'nun 223/2-e maddesi uyarınca beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm, katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, 11/09/2011-30/04/2012 tarihleri arasında “...Evleri Sitesi” yönetim kurulu başkanı, katılanların ise yönetim kurulu üyesi olarak görev yaptıkları, binanın mantolama işlemi için site sakinlerinden aidat toplandığı, alınan genel kurulu kararı doğrultusunda 26/10/2011 tarihinde dava dışı ... şirketi yetkilisi... ile 261.282.TL bedel karşılığında “dış cephe ısı izolasyonu ve boya uygulaması sözleşmesi” yapıldığı, yüklenici firmanın sözleşmenin gereğini yerine getirmeyerek eksik ve kusurlu mantolama işi yaptığı, bu durumun Çanakkale 1. Asliye Hukuk Mahkemesi'nin 2012/74 D.İş sayılı dosyasıyla tespit edildiği, bunun üzerine katılanlar tarafından Çanakkale....Noterliği'nin 15/12/2011 tarihli ihtarnamesi ile sanığın yüklenici firmaya ödeme yapılmaması konusunda uyarılmasına rağmen sanığın tek başına sözleşme bedelinin tamamını yüklenici firmaya ödemek suretiyle site yönetimine zarar verdiği, bu surette sanığın hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia olunan somut olayda,
+Sanığın aşamalarda değişmeyen istikrarlı savunmaları, katılanların herhangi bir delile dayanmayan soyut beyanları, alınan bilirkişi raporu ve tüm dosya kapsamı karşısında, sanığın cezalandırılabilmesi için her türlü şüpheden uzak, kesin ve inandırıcı deliller elde edilemediğinden verilen beraat hükmünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanlar vekilinin eksik incelemeye yönelik temyiz itirazının reddiyle hükmün ONANMASINA, 09/07/2019 tarihinde oybirliğiyle karar verildi.
