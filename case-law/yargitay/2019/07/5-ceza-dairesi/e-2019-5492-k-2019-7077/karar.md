@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5492 E. , 2019/7077 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; Malatya Ağır Ceza Mahkemesiyle Tekirdağ Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Adana 2. Ağır Ceza Mahkemesinin yetkisizlik kararı üzerine dosyayı ele alan Malatya 2. Ağır Ceza Mahkesince verilen yetkisizlik kararı üzerine dosyanın Tekirdağ Ağır Ceza Mahkemesine gönderilmesi yerine Dairemize gönderildiği, Tekirdağ Ağır Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 09/07/2019 tarihinde oy birliğiyle karar verildi.
