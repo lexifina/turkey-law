@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5287 E. , 2019/7017 K.
+
+"İçtihat Metni"6831 sayılı Kanuna aykırılık suçundan sanık ... hakkında yapılan yargılama sırasında; Uşak 1. Ağır Ceza Mahkemesiyle Simav Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Simav Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Uşak 1. Ağır Ceza Mahkemesinin 14/02/2019 gün ve 2018/317 E. 2019/46 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 09/07/2019 tarihinde oy birliğiyle karar verildi.
