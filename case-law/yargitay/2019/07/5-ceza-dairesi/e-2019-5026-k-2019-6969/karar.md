@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5026 E. , 2019/6969 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Muğla 3. Asliye Ceza Mahkemesiyle Bakırköy 36. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Muğla 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 36. Asliye Ceza Mahkemesinin 03/04/2019 gün ve 2019/222 E. 2019/322 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 09/07/2019 tarihinde oy birliğiyle karar verildi.
