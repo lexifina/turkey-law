@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/4991 E. , 2019/3263 K.
+
+"İçtihat Metni"Davacı-karşı davalı ... ile davalı-karşı davacılar 1-... 2-... Mirasçıları a)... b)... c)... d)... e)... arasındaki davadan dolayı ... 5. Asliye Hukuk Mahkemesince verilen 25.05.2016 gün ve 2014/37-2016/203 sayılı hükmü onayan Dairemizin 19.06.2018 gün ve 2018/935-2018/2553 sayılı ilamı aleyhinde davalı-karşı davacılar ..., ..., ..., ..., ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezasının karar düzeltme isteyen davalı-karşı davacılar ..., ..., ..., ..., ...'e yükletilmesine, fazla alınan karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davalı-karşı davacılar ..., ..., ..., ..., ...'e geri verilmesine, 09.07.2019 gününde oybirliğiyle karar verildi.
