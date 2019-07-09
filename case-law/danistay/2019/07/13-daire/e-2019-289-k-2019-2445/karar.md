@@ -1,0 +1,55 @@
+Danıştay 13. Daire Başkanlığı 2019/289 E. , 2019/2445 K.
+
+"İçtihat Metni"
+T.C.
+D A N I Ş T A Y
+ONÜÇÜNCÜ DAİRE
+Esas No:2019/289
+Karar No:2019/2445
+
+TEMYİZ EDEN (DAVACI) : ... Belediye Başkanlığı
+VEKİLİ : Av. ...
+KARŞI TARAF (DAVALI) : Orman Genel Müdürlüğü
+VEKİLİ : Av. ...
+İSTEMİN KONUSU : .... İdare Mahkemesi'nin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: ... ili, ... ilçesi, .../... Mahallesi'nde bulunan ... Çamlığı (... Parkı) A Tipi Mesire Yerine ilişkin 30/07/2010 tarihli sözleşme ile bu sözleşmeye ek 2011 tarihli sözleşmelerin fesh edildiğini bildiren ... Noterliği'nin 27/04/2016 tarih ve ... sayılı ihbarnamesinin dayanağı olan 27/04/2016 tarih ve ... sayılı işlemin iptali istenilmiştir.
+
+İlk Derece Mahkemesi kararının özeti: .... İdare Mahkemesi'nce; davacı ile davalı idare arasında ... Çamlığı A Tipi Mesire Yerine ilişkin 2010 ve 2011 yılına ait kira sözleşmelerinin düzenlendiği, davalı idarenin 27/04/2016 tarih ve 98 sayılı işlemi ile söz konusu alandan karavan ve konteynerlerin kaldırılması gerektiği, ancak, gerekli işlemlerin yapılmadığından bahisle sözleşmenin 52.1 maddesi uyarınca sözleşmenin feshine karar verildiği, anılan işlemin ... Noterliği'nin 27/04/2016 tarih ve ... sayılı ihbarnamesi ile bildirilmesi üzerine fesih işleminin iptali istemiyle bakılan davanın açıldığı, davacı ile davalı idare arasında 30/07/2010 tarihinde düzenlenen sözleşmenin kamu gücünden kaynaklanan ayrıcalıklar ihtiva etmeyen bir sözleşme niteliğinde olduğu, dava konusu işlemin sözleşmenin feshine ilişkin olduğu, söz konusu sözleşmenin tarafların serbest iradelerine dayanan özel hukuk sözleşmesi niteliğinde olması ve dava konusu işlemin de anılan sözleşmenin feshine ilişkin işlem olması nedeniyle uyuşmazlığın çözümünde adlî yargının görevli olduğu gerekçesiyle davanın görev yönünden reddine karar verilmiştir.
+TEMYİZ EDENİN İDDİALARI : Davacı tarafından, ... Çamlığı A Tipi Mesire Yeri işletmeciliğine ilişkin sözleşmenin tarafların serbest iradelerine dayanan özel hukuk sözleşmesi niteliğinde olmadığı, sürekli bir kamu hizmetinin görülmesi amacına yönelik olduğu ve özel hukuk hükümlerini aşan, kamu hukukuna özgü ve kamu hukukundan doğan şart ve hükümlerin sözleşmede yer aldığı, bu nedenle idarî yargının görevli olduğu ileri sürülmektedir.
+KARŞI TARAFIN SAVUNMASI : Davalı idare tarafından, davacı ile aralarında imzalanan sözleşmenin özel hukuk sözleşmesi olduğu, kamu gücünden kaynaklanan ayrıcalıklar ihtiva etmeyen bir sözleşme niteliğinde olduğu, sözleşmeden kaynaklanan uyuşmazlıkların adlî yargı yerlerinde çözüme kavuşturulması gerektiği belirtilerek istemin reddi gerektiği savunulmuştur.
+DANIŞTAY TETKİK HÂKİMİ ...'İN DÜŞÜNCESİ : Temyiz isteminin kabulü gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onüçüncü Dairesi'nce, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE:
+
+MADDİ OLAY :
+Davacı ile davalı idare arasında ... Çamlığı (Tabiat Parkı) A Tipi Mesire Yerine ilişkin kira sözleşmesinin düzenlendiği, davalı idarenin 27/04/2016 tarih ve 98 sayılı işlemi ile, söz konusu alandan karavan ve konteynerlerin kaldırılması gerektiğinin bildirilmesine rağmen gerekli işlemlerin yapılmadığı, bu durumun sözleşmeye aykırılık oluşturduğundan bahisle sözleşmenin feshine karar verildiği, anılan işlemin ... Noterliği'nin 27/04/2016 tarih ve ... sayılı ihbarnamesi ile bildirilmesi üzerine fesih işleminin iptali istemiyle bakılan davanın açıldığı anlaşılmaktadır.
+İLGİLİ MEVZUAT:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 2. maddesinin birinci fıkrasının (a) bendinde, idari işlemler hakkında yetki, şekil, sebep, konu ve maksat yönlerinden biri ile hukuka aykırı olduklarından dolayı iptalleri için menfaatleri ihlâl edilenler tarafından açılan iptal davaları ile, (c) bendinde, tahkim yolu öngörülen imtiyaz şartlaşma ve sözleşmelerinden doğan uyuşmazlıklar hariç, kamu hizmetlerinden birinin yürütülmesi için yapılan her türlü idari sözleşmelerden dolayı taraflar arasında çıkan uyuşmazlıklara ilişkin davalar idarî dava türleri arasında sayılmıştır.
+2577 sayılı Kanun'un 14. maddesinin üçüncü fıkrasının (a) bendinde, dava dilekçelerinin görev ve yetki yönünden ilk incelemeye tabi tutulacağı; 15. maddesinin birinci fıkrasının (a) bendinde ise, adli ve askeri yargının görevli olduğu konularda açılan davaların reddine karar verileceği kurala bağlanmıştır.
+2873 sayılı Milli Parklar Kanunu'nun "Amaç" başlıklı 1. maddesinde, "Bu Kanunun amacı, yurdumuzdaki milli ve milletlerarası düzeyde değerlere sahip milli park, tabiat parkı, tabiat anıtı ve tabiatı koruma alanlarının seçilip belirlenmesine, özellik ve karakterleri bozulmadan korunmasına, geliştirilmesine ve yönetilmesine ilişkin esasları düzenlemektir."; "Gerçek ve özel hukuk tüzelkişilerine verilecek izinler" başlıklı 8. maddesinde ise, "Turizm bölge, alan ve merkezleri dışında kalan milli parklar ve tabiat parklarında kamu yararı olmak şartıyla ve plan dahilinde, turistik amaçlı bina ve tesisler yapmak üzere gerçek ve özel hukuk tüzelkişileri lehine Maliye Bakanlığının görüşü alınarak Orman ve Su İşleri Bakanlığınca izin verilebilir..." kuralları yer almaktadır.
+Anılan Kanun'un 2. maddesinde ise tabiat parkı, bitki örtüsü ve yaban hayatı özelliğine sahip, manzara bütünlüğü içinde halkın dinlenme ve eğlenmesine uygun tabiat parçaları olarak tanımlanmaktadır.
+HUKUKİ DEĞERLENDİRME:
+İdari yargı mercilerinde yargısal denetimi yapılarak çözümlenecek uyuşmazlıklarda, öncelikle dava konusu işlemin idari bir işlem olup olmadığı hususunun, başka bir anlatımla idare hukuku kurallarına göre tesis edilen bir işlem olup olmadığının ortaya konması gerekmektedir. İdari makamlar tarafından tesis edilmiş olsa bile, özel hukuk hükümlerine tâbi olan işlem ve sözleşmelerden kaynaklanan uyuşmazlıkların çözümünde adlî yargı mercileri görevlidir.
+İdari işlemler, idari makamların, kamu gücü kullanarak, idare işlevine ilişkin olarak tesis ettikleri, muhatapları yönünden çeşitli hak ve/veya yükümlülükler doğuran, muhataplarının hukuki durumlarında değişiklik yapan tek yanlı irade açıklamalarıdır. Buna göre, idari işlemlerin "idari makamlarca tesis edilmiş olma", "tek yanlı olma" ve "icrailik niteliğini taşıma" unsurlarını bünyesinde barındırması gerekmektedir.
+Öte yandan, bir sözleşmenin idari sözleşme sayılabilmesi için sürekli bir kamu hizmetinin görülmesi amacını taşıması, taraflardan birinin idare olması ve özel hukuk hükümlerini aşan, kamu hukukuna özgü ve kamu hukukundan doğan şart ve hükümleri içermesi zorunludur. Taraflardan biri idare olmakla birlikte, tarafların özgür iradeleriyle imzalanan ve idari sözleşme niteliği taşımayan bir sözleşmenin uygulanmasından kaynaklanan uyuşmazlıklar, özel hukuk hükümlerine göre adli yargı yerlerince çözümlenecektir.
+Yapılan açıklamalar ve aktarılan mevzuat hükümleri uyarınca, sözleşmenin uygulanmasından kaynaklansa bile idari sözleşmelerden kaynaklanan uyuşmazlıkların çözüm yerinin idari yargı yerleri olduğu açıktır. Bu sebeple, davaya konu edilen işlemin "idari makamlarca tesis edilmiş olma", "tek yanlı olma" ve "icrailik niteliğini taşıma" unsurlarını haiz olup olmadığı araştırılmadan önce, bahsi geçen sözleşmenin idari sözleşme niteliğinde olup olmadığının değerlendirilmesi önem taşımaktadır. Nitekim, 2577 sayılı Kanun'da kamu hizmetlerinden birinin yürütülmesi için yapılan her türlü idari sözleşmelerden dolayı taraflar arasında çıkan uyuşmazlıklara ilişkin davalar idari dava türleri arasında sayıldığından, idari sözleşmelerden kaynaklı uyuşmazlıkların adli yargı yerlerince çözümlenmesi mümkün olamayacaktır. Bu doğrultuda, taraflarından birinin idare olduğu ... Çamlığı (... Parkı) Mesire Yeri işletmeciliğine ilişkin sözleşmenin, sürekli bir kamu hizmetinin görülmesi amacına yönelik olması ve özel hukuk hükümlerini aşan, kamu hukukuna özgü ve kamu hukukundan doğan şart ve hükümlerin sözleşmede yer alıyor olması şartlarını taşıyıp taşımadığını incelemek gerekmektedir.
+2873 sayılı Milli Parklar Kanunu ile, tabiat parklarının özellik ve karakterlerinin bozulmadan korunması, geliştirilmesi ve yönetilmesi amaçlanmış ve tabiat parklarında turistik amaçlı bina ve tesislerin yapılması hususunda, ancak kamu yararı bulunması şartıyla gerçek ve özel hukuk tüzel kişileri lehine izin verilebileceği kural altına alınmıştır. Bu bakımdan, tabiat parklarının, özellik ve karakterlerinin bozulmadan korunması, buralardaki dinlenme ve turizm alanlarının kamu yararına hizmet edecek şekilde işletilmesi kamu hizmeti niteliğindedir.
+Dava konusu işleme dayanak gösterilen sözleşme incelendiğinde, ... Çamlığı (... Parkı) A Tipi Mesire Yerinin içerisinde bulunan tesislerin işletmeciliğinin, tabiat parkında bulunan tesisin kamu yararına yönelik olmasının yanında arazinin saha temizliğini de içeriyor olduğu göz önüne alındığında burada yürütülen hizmetin kamu hizmeti olduğu sonucunda varılmaktadır.
+Öte yandan, sözleşmenin genelinin değerlendirilmesinden, sözleşmenin tarafı özel şahsa, görevli personeline göreviyle uyumlu kıyafet giydirmek, kamu ahlakını zedeleyecek davranışlarda bulunmamak, ziyaretçilerin huzurunu bozan personeli idarenin ikazıyla işten çıkarmak, personelin görevini ciddiyetle ve titizlikle yapmalarını sağlamak adına gerekli tedbirleri almak, idareden izin alınmak kaydıyla eğlence programı düzenleyebilmek gibi şartların bulunduğu maddelere uyma zorunluluğu getirilmesinin yanında; anılan sözleşmede Borçlar Kanunu ve Mülga Gayrimenkul Kiraları Hakkındaki Kanun hükümlerinin uygulanmayacağının belirtilmesi suretiyle sözleşmede, özel hukuk hükümlerini aşan, kamu hukukuna özgü ve kamu hukukundan doğan şart ve hükümlere yer verildiği görülmektedir.
+Tüm bu hususların değerlendirilmesinden, dava konusu işlemle feshedilen sözleşmenin bir tür idari sözleşme olduğu sonucuna varılmıştır.
+Bu itibarla, kamu hizmetinin yürütülmesi için yapılan ... Çamlığı (... Parkı) Mesire Alanı'ndaki tesislerin işletmeciliği ve saha temizliğine ilişkin idari sözleşmeden kaynaklanan ve idari yargının görevinde bulunan söz konusu uyuşmazlığın, adli yargı yerinde çözümlenmesi gerektiği yolundaki temyize konu kararda usul hükümlerine uygunluk bulunmamaktadır.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Davacının temyiz isteminin kabulüne;
+2. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesi uyarınca davanın görev yönünden reddine ilişikin .... İdare Mahkemesi'nin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA,
+3 Yeniden bir karar verilmek üzere dosyanın anılan Mahkeme'ye gönderilmesine,
+4. 2577 sayılı Kanun'un 20/A maddesinin ikinci fıkrasının (i) bendi uyarınca kesin olarak (karar düzeltme yolu kapalı olmak üzere), 09/07/2019 tarihinde oyçokluğuyla karar verildi.
+
+(X) KARŞI OY :
+Temyize konu İdare Mahkemesi kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından, temyiz isteminin reddi ile Mahkeme kararının onanması gerektiği oyuyla karara katılmıyorum.
