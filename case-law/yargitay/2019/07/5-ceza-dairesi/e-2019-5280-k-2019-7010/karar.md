@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5280 E. , 2019/7010 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Ankara 45. Asliye Ceza Mahkemesiyle Marmara Ereğlisi Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 45. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Marmara Ereğlisi Asliye Ceza Mahkemesinin 15/01/2019 gün ve 2018/389 E. 2019/10 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 09/07/2019 tarihinde oy birliğiyle karar verildi.
