@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/4538 E. , 2019/7692 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık (değişen suç vasfına göre hizmet nedeniyle güveni kötüye kullanma)
+HÜKÜM : TCK'nun 155/2, 62, 52/2-4 ve 53 maddeleri uyarınca mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafileri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, suç tarihi itibari ile katılan kurumun taşıma ihalesini alan yüklenici firma olan ... Petrolün alt taşeron firması olan “... Nakliyat” isimli firmada ... plaka sayılı tankerin şoförü olarak görev yaptığı, suç tarihinde şoförlüğünü yaptığı tanker ile Eskişehir ilinde bulunan Milli Savunma Bakanlığına ait dolum tesislerinden Ankara Merkez Komutanlığına yakıt sevkıyatını gerçekleştirildiği, sanığın Eskişehir'de bulunan dolum tesisinde idaresindeki tankere yakıtı yüklediği, yakıt deposunun mühürlenmemesinden istifade ederek yolda 400 litre akaryakıtı kendi aracının deposuna doldurduğu, bu durumun farkedilmesini engellemek içinde 400 litre suyu tekrar tankere doldurduğu, kalan akaryakıtı sanığın Merkez Komutanlığı kışlasına boşalttığı, aracın boşaltım işleminden sonra tartıya gitmesi sırasında doldurmuş olduğu suyu boşaltırken görevlilerce fark edilip yakalandığı, bu surette hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia ve kabul olunan somut olayda,
+Sanığın ikrar içeren savunmaları, katılan vekili beyanları ve tanık anlatımları ve tüm dosya kapsamından anlaşıldığından, sanık hakkında hizmet nedeniyle güveni kötüye kullanma suçundan verilen mahkumiyet hükmünde herhangi bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafilerinin lehe hükümlerin uygulanmadığına ve fazla ceza tayinine yönelik temyiz itirazlarının reddiyle, hükmün ONANMASINA, 09/07/2019 tarihinde oybirliğiyle karar verildi.
