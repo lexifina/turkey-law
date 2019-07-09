@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5271 E. , 2019/7001 K.
+
+"İçtihat Metni" Terör örgütü propagandası yapmak suçundan sanık ... hakkında yapılan yargılama sırasında; Muğla 2. Ağır Ceza Mahkemesiyle İstanbul 30. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Muğla 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 30. Ağır Ceza Mahkemesinin 05/04/2019 gün ve 2018/332 E. 2019/114 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 09/07/2019 tarihinde oy birliğiyle karar verildi.
