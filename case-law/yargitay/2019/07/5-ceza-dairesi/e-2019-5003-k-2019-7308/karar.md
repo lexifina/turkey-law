@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5003 E. , 2019/7308 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanıklar ... ve İsa Bozkurt hakkında yapılan yargılama sırasında; Şanlıurfa 1. Asliye Ceza Mahkemesiyle Ünye 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ünye 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şanlıurfa 1. Asliye Ceza Mahkemesinin 08/01/2019 gün ve 2018/549 E. 2019/37 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 10/07/2019 tarihinde oy birliğiyle karar verildi.
