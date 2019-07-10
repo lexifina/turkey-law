@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5076 E. , 2019/7241 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu ve uyarıcı madde kabul etmek veya bulundurmak suçundan sanık ... hakkında yapılan yargılama sırasında; Şanlıurfa 3. Asliye Ceza Mahkemesiyle Erdemli 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Erdemli 1. Asliye Ceza Mahkemesinin 25/01/2019 gün ve 2019/36 E. 2019/53 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 10/07/2019 tarihinde oy birliğiyle karar verildi.
