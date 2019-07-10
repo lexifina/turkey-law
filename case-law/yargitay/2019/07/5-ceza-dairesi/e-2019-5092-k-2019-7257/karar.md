@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5092 E. , 2019/7257 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Alanya 2. Ağır Ceza Mahkemesiyle Sakarya 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sakarya 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Alanya 2. Ağır Ceza Mahkemesinin 13/05/2019 gün ve 2019/181 E. 2019/170 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 10/07/2019 tarihinde oy birliğiyle karar verildi.
