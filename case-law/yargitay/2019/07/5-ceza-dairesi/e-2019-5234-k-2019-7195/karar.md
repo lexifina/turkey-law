@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5234 E. , 2019/7195 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ... ve ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 49. Asliye Ceza Mahkemesiyle Ankara 16. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 49. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 16. Asliye Ceza Mahkemesinin 10/05/2019 gün ve 2019/506 E. 2019/404 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 10/07/2019 tarihinde oy birliğiyle karar verildi.
