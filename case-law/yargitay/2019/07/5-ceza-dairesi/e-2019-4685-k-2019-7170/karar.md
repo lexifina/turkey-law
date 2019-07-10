@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/4685 E. , 2019/7170 K.
+
+"İçtihat Metni"Suçtan kaynaklanan malvarlığı değerlerini aklama suçundan sanık ... hakkında yapılan yargılama sırasında; Uşak 2. Ağır Ceza Mahkemesiyle Adıyaman 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve CMK'nın 18/2. maddesi hükmüne göre, yerinde görülmeyen Uşak 2. Ağır Ceza Mahkemesinin 29/01/2019 gün ve 2019/15 E. 2019/21 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 10/07/2019 tarihinde oy birliğiyle karar verildi.
