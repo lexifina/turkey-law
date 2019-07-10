@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2019/2656 E. , 2019/8389 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Karar Tarihi : 17.06.2016
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 62/1, 50/1-d. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine, ancak;
+TCK'nın “Kısa süreli hapis cezasına seçenek yaptırımlar” başlıklı 50/1-d maddesinde, “Kısa süreli hapis cezası, suçlunun kişiliğine, sosyal ve ekonomik durumuna, yargılama süresinde duyduğu pişmanlığa ve suçun işlemesindeki özelliklere göre; mahkûm olunan cezanın yarısından bir katına kadar süreyle, belirli yerlere gitmekten veya belirli etkinlikleri yapmaktan yasaklanmaya, çevrilebilir.” hükmüne yer verilmiş olup, anılan maddedeki, “belirli yerlere gitmekten veya belirli etkinlikleri yapmaktan yasaklama” seçenek tedbirinin içeriğinin, Denetimli Serbestlik Hizmetleri Yönetmeliğinin 60/2. maddesinde “Gidilmesi yasaklanan belli yerler; sanığın suç işlemesinde, suça yönelmesinde, zararlı alışkanlıklar edinmesinde, bağımlılık yapan maddeler kullanmasında çevresel, psikolojik, sosyal, ekonomik etkisi bulunan veya sanığın yeniden suç işlemesini tetikleyecek yerleri ifade eder” şeklinde açıklandığı nazara alınarak, sanığa tayin edilen kısa süreli hürriyeti bağlayıcı ceza seçenek tedbire çevrilirken, kanun koyucunun amacına uygun, akla ve mantığa aykırı olmayan, tarafları tatmin edici, infazı olanaklı ve denetime elverişli bir seçenek tedbire hükmedilmesi gerektiği gözetilmeden, “1 ay 20 gün süre ile Torbalı’da faaliyet gösteren bar, birahane ve alkollü içki satışı yapılan lokantalara girmekten yasaklanmasına’’ biçiminde içeriği anılan Kanun ve Yönetmelik kapsamına aykırı seçenek tedbire hükmolunması;
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 10.07.2019 tarihinde oybirliğiyle karar verildi.
