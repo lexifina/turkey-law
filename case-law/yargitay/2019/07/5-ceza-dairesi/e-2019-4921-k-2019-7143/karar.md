@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/4921 E. , 2019/7143 K.
+
+"İçtihat Metni"Tehdit suçundan sanık ... hakkında yapılan yargılama sırasında; Kocaeli 6. Asliye Ceza Mahkemesiyle Gemlik 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kocaeli 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gemlik 2. Asliye Ceza Mahkemesinin 05/06/2018 gün ve 2017/312 E. 2018/626 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 10/07/2019 tarihinde oy birliğiyle karar verildi.
