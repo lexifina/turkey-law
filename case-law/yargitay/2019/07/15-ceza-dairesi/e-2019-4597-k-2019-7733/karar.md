@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2019/4597 E. , 2019/7733 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, kamu görevlisinin resmi belgede sahteciliği
+HÜKÜM : Beraat (ayrı ayrı)
+
+Nitelikli dolandırıcılık ve kamu görevlisinin resmi belgede sahteciliği suçlarından sanıkların beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Yargıtay Büyük Genel Kurulu'nun 09/02/2018 tarih ve 2018/1 sayılı kararının Yargıtay Ceza Daireleri işbölümünü düzenleyen II nolu bölümün, ortak hükümler başlığının 4. bendinde, "Ceza Daireleri, yürürlük tarihinden önce kendisine gelen ve daha önceden gelip de bozma ya da her ne suretle olursa olsun daire dışına gönderilen işleri sonuçlandırır. İşin birden fazla dairece temyiz incelemesinin yapıldığı hallerde ise temyiz incelemesi, işi daire dışına en son gönderen dairece yapılır.” hükmüne yer verilmiştir.
+Isparta Ağır Ceza Mahkemesinin 31/03/2011 tarihli 2010/175 E ve 2011/110 K sayılı dosyasında yapılan temyiz incelemesi üzerine; Yargıtay 21. Ceza Dairesi'nin, 18/05/2016 tarih ve 2016/1056 E-2016/4536 K sayılı kararı ile bozularak mahalline gönderildiği, bu kez bozma üzerine yapılan yargılama sonucunda verilen beraat hükümlerinin temyiz edildiği ve asıl tebliğname tarihinin de 16/07/2018 olduğu, Ceza Daireleri Başkanlar Kurulu'nun 15/07/2010 gün ve 27/28 sayılı ve benzeri kararları ile Yargıtay Kanunu'nun 14. maddesi uyarınca temyiz incelemesi yapma görevinin dosyayı daha önce inceleyerek kararı veren Yüksek 21. Ceza Dairesine ait olduğu, ancak Yargıtay Birinci Başkanlık Kurulu'nun 22/12/2016 gün ve 398 sayılı kararı ile 21. Ceza Dairesi'nin 13/04/2017 kapatılmasına ve bakmakta olduğu tüm işlerin 11. Ceza Dairesi'ne devrine karar verildiği anlaşılmakla;
+Yargıtay Kanunu'nun Değişik 14. maddesi ve Yargıtay Büyük Genel Kurulu'nun 09/02/2018 tarih ve 2018/1 sayılı iş bölümünü kararı gereğince temyiz incelemesinin Yüksek (11.) Ceza Dairesi'nin görevi dahilinde olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye GÖNDERİLMESİNE, 10/07/2019 tarihinde oybirliğiyle karar verildi.
