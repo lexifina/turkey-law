@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5252 E. , 2019/7213 K.
+
+"İçtihat Metni"Terör örgütü propagandası yapmak ve Türkiye Cumhuriyeti Hükümetini, yargı organlarını askeri veya emniyet teşkilatını alenen aşağılama suçlarından sanık ... hakkında yapılan yargılama sırasında; İstanbul 33. Ağır Ceza Mahkemesiyle Sakarya 5. Ağır Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 33. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sakarya 5. Ağır Ceza Mahkemesinin 17/04/2019 gün ve 2019/90 E. 2019/81 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/07/2019 tarihinde oybirliğiyle karar verildi.
