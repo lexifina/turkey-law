@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/4913 E. , 2019/7135 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Bursa 7. Ağır Ceza Mahkemesiyle Bakırköy 16. Ağır Ceza Mahkemesi ve Bakırköy 44. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bakırköy 16. Ağır Ceza Mahkemesi ve Bakırköy 44. Asliye Ceza Mahkemesi kararlarındaki gerekçeye göre, yerinde görülmeyen Bursa 7. Ağır Ceza Mahkemesinin 26/04/2019 gün ve 2019/139 E. 2019/153 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 10/07/2019 tarihinde oy birliğiyle karar verildi.
