@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5248 E. , 2019/7209 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama ve nitelikli hırsızlık suçlarından sanık ... hakkında yapılan yargılama sırasında; Isparta 3. Asliye Ceza Mahkemesiyle Bakırköy 39. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Isparta 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 39. Asliye Ceza Mahkemesinin 17/04/2019 gün ve 2019/281 E. 2019/246 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 10/07/2019 tarihinde oybirliğiyle karar verildi.
