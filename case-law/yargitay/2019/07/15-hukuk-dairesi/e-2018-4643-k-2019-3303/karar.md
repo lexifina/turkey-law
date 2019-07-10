@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/4643 E. , 2019/3303 K.
+
+"İçtihat Metni"Davacı-karşı davalı ... İnş. Tur. ve Tic. Ltd. Şti. ile davalı ... Konut Yapı Kooperatifi arasındaki davadan dolayı ... 2. Asliye Ticaret Mahkemesince verilen 05.05.2017 gün ve 2013/275-2017/316 sayılı hükmü onayan Dairemizin 12.07.2018 gün ve 2018/2100-3058 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen davacı-karşı davalıya, 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen davalı-karşı davacıya yükletilmesine, 10.07.2019 gününde oybirliğiyle karar verildi.
