@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5210 E. , 2019/7171 K.
+
+"İçtihat Metni"Nitelikli hırsızlık ve kişisel verileri hukuka aykırı olarak ele geçirmek ve yaymak suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Bolu 2. Asliye Ceza Mahkemesiyle Uşak 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve CMK'nın 18/2. maddesi hükmüne ve Uşak 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bolu 2. Asliye Ceza Mahkemesinin 13/12/2018 gün ve 2018/532 E. 2018/801 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 10/07/2019 tarihinde oy birliğiyle karar verildi.
