@@ -1,0 +1,16 @@
+19. Ceza Dairesi 2019/29729 E. , 2019/10806 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5846 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Sanık hakkında, 01.01.2007 suç tarihli eylemiyle ilgili olarak mahkemece verilen hükmün açıklanmasının geri bırakılmasına dair kararın 10.09.2009 tarihinde kesinleştiği, sanığın denetim süresi içinde 12.02.2013 tarihinde işlediği başka kasıtlı suçtan kurulan hükmün kesinleşmesi ve ihbar üzerine, hükmün açıklandığı, CMK'nin 231/8-c maddesi uyarınca hükmün açıklanmasının geri bırakılması kararının kesinleştiği 10.09.2009 tarihi ile sanığın denetim süresi içinde yeni suç işlediği 12.02.2013 tarihleri arasında zamanaşımının durduğu, durma süresi ile birlikte inceleme tarihi itibariyle zamanaşımı süresinin dolmamış olduğu anlaşılmakla, tebliğnamedeki görüşe iştirak edilmemiştir.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede; başkaca nedenler yerinde görülmemiştir.
+Ancak;
+Hükmün açıklanmasına neden olan suçun, TCK'nin 106/1. maddesi uyarınca hükmolunan tehdit suçu olması, 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle değişik 5271 sayılı CMK'nin 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş olup, sanığa isnat edilen tehdit suçunun da uzlaşma kapsamına alınmış olması nedeniyle TCK'nin 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması karşısında, ilgili suç yönünden uyarlama yargılaması yapılıp yapılmadığı araştırılarak, anılan hükümler yönünden uzlaştırma işleminin olumlu sonuçlanmış olması durumunda, sanığın denetim süresinde işlediği başkaca kasıtlı suçlardan mahkum olup olmadığı tespit edilip sonucuna göre, açıklanması geri bırakılan hükmün açıklanıp açıklanmayacağının değerlendirilmesi zorunluluğu,
+Kabule göre de;
+1-Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nin 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+2-Hükmün açıklanmasının geri bırakılması kararlarının infazı kabil kesinleşmiş mahkumiyet kararı niteliğinde olmadığı gözetildiğinde, müsadere hususunda bir karar verilmemesi,
+Bozmayı gerektirmiş ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca, tebliğnameye aykırı olarak, BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 10.07.2019 tarihinde oy birliğiyle karar verildi.
