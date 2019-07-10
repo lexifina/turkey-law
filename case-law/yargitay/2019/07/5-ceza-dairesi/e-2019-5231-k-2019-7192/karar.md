@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5231 E. , 2019/7192 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sırasında; Gebze 4. Asliye Ceza Mahkemesiyle Gaziosmanpaşa 20. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gaziosmanpaşa 20.Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze 4. Asliye Ceza Mahkemesinin 26/07/2018 gün ve 2018/397 E. 2018/250 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 10/07/2019 tarihinde oy birliğiyle karar verildi.
