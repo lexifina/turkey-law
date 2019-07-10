@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5094 E. , 2019/7259 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Bursa 13. Ağır Ceza Mahkemesiyle Elmalı Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 13. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Elmalı Ağır Ceza Mahkemesinin 11/02/2019 gün ve 2018/224 E. 2019/41 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 10/07/2019 tarihinde oy birliğiyle karar verildi.
