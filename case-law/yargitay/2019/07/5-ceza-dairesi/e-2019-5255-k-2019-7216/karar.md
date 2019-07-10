@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5255 E. , 2019/7216 K.
+
+"İçtihat Metni"Tehdit suçundan sanık ... hakkında yapılan yargılama sırasında; Pazar 1. Asliye Ceza Mahkemesiyle Malatya 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Pazar 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Malatya 2. Asliye Ceza Mahkemesinin 20/03/2019 gün ve 2019/145 E. 2019/231 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 10/07/2019 tarihinde oy birliğiyle karar verildi.
