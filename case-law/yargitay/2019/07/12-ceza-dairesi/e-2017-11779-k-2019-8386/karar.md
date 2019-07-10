@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2017/11779 E. , 2019/8386 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 89/2-b, 62/1, 53/1-a-c-d-e. maddeleri gereğince
+mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+UYAP kayıtlarına göre 06.05.2015 olan hüküm tarihinde Hatay E Tipi Kapalı Ceza İnfaz Kurumunda başka suçtan hükümlü olduğu anlaşılan sanığın, SEGBİS sistemi ile 16.03.2015 tarihinde savunmasının alınması sırasında duruşmadan vareste tutulmak isteyip istemediği sorulmadan ve hükmün tefhim olunduğu oturumda hazır edilmeden veya SEGBİS sistemi kullanılmadan, yokluğunda yargılama yapılarak hükümlülüğüne karar verilmesi suretiyle CMK’nın 196. maddesine aykırı davranılarak savunma hakkının kısıtlanması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, sair yönleri incelenmeksizin hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 10.07.2019 tarihinde oybirliğiyle karar verildi.
