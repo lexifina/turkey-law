@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/5475 E. , 2019/3301 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... İnş. Tic. ve San. Ltd. Şti., birleşen 2011/528 Esas sayılı davada davacı ... ile davalı ... İnş. Tic. ve San. Ltd. Şti. arasındaki davadan dolayı ... 8. Asliye Ticaret Mahkemesince verilen 02.06.2017 gün ve 2017/259-411 sayılı hükmü onayan Dairemizin 20.09.2018 gün ve 2017/2434-2018/3311 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen asıl ve birleşen dosya davacısına, 384,00 TL para cezası ile 92,50 TL red harcının karar düzeltme isteyen asıl ve birleşen dosya davalısına yükletilmesine, 10.07.2019 gününde oybirliğiyle karar verildi.
