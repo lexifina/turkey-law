@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5237 E. , 2019/7198 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; Giresun 2. Ağır Ceza Mahkemesiyle Mardin 3. Ağır Ceza Mahkemesi ve Hatay 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Giresun 2. Ağır Ceza Mahkemesi ile Mardin 3. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre, yerinde görülmeyen Hatay 3. Ağır Ceza Mahkemesinin 31/05/2019 gün ve 2019/167 E. 2019/197 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 10/07/2019 tarihinde oy birliğiyle karar verildi.
