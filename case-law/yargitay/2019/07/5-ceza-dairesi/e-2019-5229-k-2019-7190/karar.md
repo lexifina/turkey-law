@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5229 E. , 2019/7190 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Gerede Asliye Ceza Mahkemesiyle Erzurum 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Erzurum 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gerede Asliye Ceza Mahkemesinin 07/03/2019 gün ve 2019/49 E. 2019/209 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 10/07/2019 tarihinde oybirliğiyle karar verildi.
