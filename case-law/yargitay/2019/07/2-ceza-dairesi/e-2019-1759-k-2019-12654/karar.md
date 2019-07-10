@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2019/1759 E. , 2019/12654 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme, konut dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+I- Mala zarar verme suçundan kurulan hükmün incelenmesinde;
+14.04.2011 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Kanun'un 26. maddesi ile 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'a eklenen geçici 2. maddesi gereğince doğrudan hükmolunan 3000 TL dahil adli para cezasına mahkumiyet hükmünün temyizi mümkün olmadığından sanık müdafiinin temyiz isteminin CMUK'nın 317. maddesi gereğince REDDİNE,
+II- Hırsızlık ve konut dokunulmazlığını bozma suçlarından kurulan hükümlerin incelenmesinde;
+Dosya kapsamına göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1- 5271 sayılı CMK'nın 231. maddesinin 11. fıkrasında, “denetim süresi içinde kasten yeni bir suç işlenmesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranılması halinde, mahkemenin hükmü açıklayacağı, ancak mahkemenin, kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumunu değerlendirerek; cezanın yarısına kadar belirleyeceği bir kısmının infaz edilmemesine ya da koşullarının varlığı halinde hükümdeki hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine karar vererek yeni bir mahkûmiyet hükmü kurabileceği” hükmünün yer aldığı; buna göre; somut olayda sanığın denetim süresi içinde kasten yeni bir suç işlemesi nedeniyle hükmün açıklandığı ve bu durumda hükmün değiştirilmeden aynen açıklanması gerektiği gözetilmeden, açıklanması geri bırakılan hükümdeki hırsızlık ve konut dokunulmazlığını bozma suçlarından verilen hapis cezalarının hüküm açıklanırken ertelenemeyeceği gözetilmeden TCK'nın 51. maddesi gereği ertelenmesine karar verilmesi,
+2- İddianamede, sanık hakkında hırsızlık suçundan dolayı 5237 sayılı TCK'nın 35/2 maddesinin uygulanması talep edildiği halde ek savunma hakkı tanınmadan belirtilen maddenin uygulanmaması suretiyle 5271 sayılı CMK’nın 226. maddesine aykırı olarak savunma hakkının kısıtlanması,
+3- 5237 sayılı TCK’nın 116/4. maddesinde düzenlenen cebir ve tehdit suretiyle konut dokunulmazlığının ihlali suçunun oluşabilmesi için, sanık tarafından kişilere karşı yöneltilen şiddet eylemi ile konut dokunulmazlığının bozulması arasında nedensellik bağının bulunması, şiddetin konut dokunulmazlığını bozmak amacına yönelmiş olması ve bu amacın gerçekleşmesi için araç olarak kullanılması gerekir. Yargılamaya konu somut olayda, sanığın, ne şekilde konut dokunulmazlığını bozmak amacıyla kişilere karşı cebir veya tehdit kullandığı veya suç zamanının neden gece saatlerinde işlendiği açıklanmadan, TCK’nın 116/4. maddesinin uygulanması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebepten dolayı BOZULMASINA, 5320 sayılı Yasa'nın 8/1 maddesi yollamasıyla CMUK'nın 326/son maddesi uyarınca verilen cezaların ertelenmesi yönünden kazanılmış hakkının gözetilmesine 10/07/2019 gününde oybirliğiyle karar verildi.
