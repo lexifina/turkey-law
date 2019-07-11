@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/4868 E. , 2019/7364 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Tekirdağ 1. Ağır Ceza Mahkemesiyle İzmir 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tekirdağ 1. Ağır Ceza Mahkemesinin 15/04/2019 gün ve 2019/182 E. 2019/146 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 11/07/2019 tarihinde oy birliğiyle karar verildi.
