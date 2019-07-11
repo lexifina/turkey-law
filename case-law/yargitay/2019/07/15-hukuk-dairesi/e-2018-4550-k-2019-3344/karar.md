@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/4550 E. , 2019/3344 K.
+
+"İçtihat Metni"Davacı ... İnş. Taah. Tic. Ltd. Şti. ile davalı ... arasındaki davadan dolayı ... 3. Asliye Hukuk Hakimliğince (Tic. Mah. Sıf.) verilen 21.01.2016 gün ve 2014/150-2016/56 sayılı hükmü onayan Dairemizin 28.05.2018 gün ve 2017/2783-2018/2166 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen davacıya yükletilmesine, HUMK’nın 442. maddesi hükmünce 315,00 TL para cezasının davalıya yükletilmesine, 492 sayılı Harçlar Kanunu'nun 13/j maddesi gereğince davalıdan harç alınmasına yer olmadığına, 11.07.2019 gününde oybirliğiyle karar verildi.
