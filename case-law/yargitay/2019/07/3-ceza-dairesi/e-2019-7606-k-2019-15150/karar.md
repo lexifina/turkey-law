@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2019/7606 E. , 2019/15150 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet, beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanığın temyiz isteminin, mağdurlar ... ve ...’a karşı “Kasten Yaralama” suçlarından kurulan mahkumiyet hükümlerine ilişkin olduğunun tespiti ile yapılan incelemede;
+1)Sanık hakkında mağdur ...’e karşı “Kasten Yaralama” suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 108. maddesi uyarınca mükerrirler hakkında denetim süresini belirleme ve gerektiğinde uzatma görevi hükmü veren mahkemeye değil, hükümlünün infaz aşamasındaki davranışlarını da değerlendirerek koşullu salıverme ile ilgili kararı verecek olan mahkemeye ait olacağı gözetilmeden, hükümlülük kararında mükerrir olan sanık hakkında 5237 sayılı TCK'nin 58/6, 7. madde ve fıkrası uyarınca "mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirlerinin uygulanmasına" karar verilmesi ile yetinilmesi gerekirken, denetimli serbestlik tedbirinin süresi de belirlenerek infaz yetkisinin kısıtlanması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK’un 322. maddesi gereğince, hüküm fıkrasında TCK'nin 58. maddesinin uygulanmasına ilişkin paragrafta yer alan “2 yıllık” ibaresinin hükümden çıkarılması suretiyle hükmün isteme aykırı DÜZELTİLEREK ONANMASINA,
+2)Sanık hakkında katılan ...’e karşı “Kasten Yaralama” suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+a) Sanığa 5271 sayılı CMK’nin 226. maddesi hükmü gereğince ek savunma hakkı tanınmadan, iddianamede gösterilmeyen TCK’nin 86/3-e maddesinin uygulanması suretiyle savunma hakkının kısıtlanması,
+b)5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 108. maddesi uyarınca mükerrirler hakkında denetim süresini belirleme ve gerektiğinde uzatma görevi hükmü veren mahkemeye değil, hükümlünün infaz aşamasındaki davranışlarını da değerlendirerek koşullu salıverme ile ilgili kararı verecek olan mahkemeye ait olacağı gözetilmeden, hükümlülük kararında mükerrir olan sanık hakkında 5237 sayılı TCK'nin 58/6, 7. madde ve fıkrası uyarınca "mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirlerinin uygulanmasına" karar verilmesi ile yetinilmesi gerekirken, denetimli serbestlik tedbirinin süresi de belirlenerek infaz yetkisinin kısıtlanması,
+c) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı BOZULMASINA, 11.07.2019 gününde oy birliğiyle karar verildi.
