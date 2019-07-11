@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2019/7416 E. , 2019/12762 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Hırsızlık suçundan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nın 53.maddesinde öngörülen hak yoksunluklarına hükmedilmemiş ise de; sanık hakkında hırsızlık suçundan 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+1-Sanığın şikayetçi ...’e karşı işlemiş olduğu hırsızlık suçundan kurulan hükme yönelik yapılan temyiz itirazlarının incelenmesinde;
+Sanığın apartman sakinleri tarafından satın alınarak apartman önüne konulmuş olan çöp konteynırını çalmaya teşebbüs etmesi şeklindeki eyleminin; 5237 sayılı TCK’nın 142/1-e maddesinde düzenlenen suçu oluşturduğu gözetilmeden, suç vasfında yanılgı sonucunda aynı Kanun’un 141/1.maddesi uyarınca ceza tayini, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA,
+2- Sanığın şikayetçi ...’a karşı işlemiş olduğu hırsızlık suçundan kurulan hükme yönelik yapılan temyiz itirazlarına gelince,
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+a) Sanığın apartman sakinleri tarafından satın alınarak apartman önüne konulmuş olan çöp konteynırını çalmaya teşebbüs etmesi şeklindeki eyleminin; 5237 sayılı TCK’nın 142/1-e maddesinde düzenlenen suçu oluşturduğu gözetilmeden, suç vasfında yanılgı sonucunda aynı Kanun’un 141/1.maddesi uyarınca ceza tayini,
+b) Sanık hakkında 28.04.2010 tarih ve 2009/1329 E. 2010/426 K. sayılı ilam ile hırsızlık suçundan 5237 sayılı TCK’nın 141/1, 143, 35 ve 62. maddeleri uyarınca 6 ay 20 gün hapis cezası ile cezalandırılmasına karar verilerek, CMK’nın 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılmasına karar verildiği, 5 yıl denetim süresi öngörüldüğü, daha sonra sanığın deneme süresi içerisinde yeniden suç işlemesi nedeniyle, açıklanması geri bırakılan hükmün aynen açıklanmasına karar verilmesi gerektiği, mahkemece ancak CMK'nın 231/11. maddesi uyarınca kendisine yüklenen yükümlülükleri yerine getiremeyen sanık hakkında koşullarının varlığı halinde cezanın ertelenmesine veya seçenek yaptırımlara çevrilmesine karar verilerek yeni bir mahkûmiyet hükmü kurabilecekken, sanığın tekrar suç işlemesi durumunda açıklanması geri bırakılan hükmün aynen açıklanması dışında bir imkân mahkemeye tanınmadığı gözetilmeden, bu kez hırsızlık suçundan hüküm kurulurken sanık hakkında TCK'nın 141/1,143, 35. maddelerinin uygulandığı ancak TCK'nın 62. maddesi uygulanmayarak 8 ay hapis cezasına hükmolunması suretiyle fazla ceza tayini,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün açıklanan sebepten dolayı isteme aykırı olarak BOZULMASINA, bozma sonrası kurulacak hükümde 1412 sayılı CMUK'nın 326/son maddesinin gözetilmesine, 11/07/2019 gününde oybirliğiyle karar verildi.
