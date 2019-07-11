@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2018/1926 E. , 2019/7820 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 52/2-4, 53. maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanıkların mahkumiyetine ilişkin hükümler, sanıklar müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılanın kendilerine emaneten teslim ettiği büyükbaş hayvanları, sanıkların katılanın haberi olmadan başka birine sattıkları ve bu surette hizmet nedeniyle güveni kötüye kullanma suçunu işledikleri iddia olunan somut olayda;
+Adli sicil kaydına göre tekerrüre esas sabıkası bulunan sanık ... hakkında 5237 sayılı TCK'nın 58. maddesi uyarınca mükerrirlere özgü infaz rejiminin uygulanmaması, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanıklar müdafiinin sair temyiz itirazlarının reddine; ancak,
+Katılanın Afyonkarahisar hayvan pazarında satmak üzere Diyarbakır'dan getirdiği hayvanları, daha önceki alım satım nedeniyle tanışıklığı bulunan sanıklara emaneten bırakması sonrasında, sanıkların katılanın haberi olmadan başka bir kişiye hayvanları satması şeklinde gerçekleşen eylemlerinde, taraflar arasında kanunda tanımlanan mahiyette bir ticari ilişki yada hizmet ilişkisinin bulunmaması sebebiyle, sanıkların eyleminin, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaştırma kapsamında kalan ve TCK'nın 155/1. maddesinde düzenlenen güveni kötüye kullanma suçunu oluşturduğu gözetilmeden, suç vasfında yanılgıya düşülerek yazılı şekilde hüküm tesisi, Bozmayı gerektirmiş, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 11.07.2019 tarihinde oy birliğiyle karar verildi.
