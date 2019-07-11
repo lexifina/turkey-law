@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5530 E. , 2019/7448 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; İnebolu Ağır Ceza Mahkemesiyle Kastamonu Ağır Ceza Mahkemesi ve Trabzon 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve İnebolu Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Trabzon 1. Ağır Ceza Mahkemesinin 26/10/2018 gün ve 2018/337 E. 2018/273 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 11/07/2019 tarihinde oy birliğiyle karar verildi.
