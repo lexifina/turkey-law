@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/4119 E. , 2019/7799 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu Kurum ve Kuruluşlarının Zararına Dolandırıcılık
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık suçundan sanık hakkında verilen beraat hükmü katılan vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+... Optik 3 isimli iş yerinin sahibi ve yetkilisi olan sanık... iş yerinde İzmir Sosyal Güvenlik Kurumu Müdürlüğü İzmir Kordon Sosyal Güvenlik Kurumunca yapılan 2011 yılı ocak ve şubat aylarında yapılan denetimler sırasında reçete muhteviyatı malzemelerinin verilmeden verilmiş gibi gösterilerek bunların kuruma fatura edildiği, sigortalı ve hak sahiplerine verilen çerçeve markasının reçete ekindeki garanti belgesinde yer alan markalardan farklı olduğu, hastaya ifokalprokrasif alarak cam ve çerçeve verilmesine rağmen uzak ve yakın olarak ayrı ayrı fatura edilerek kamu kurum ve kuruluşlarını zarara uğratmak suçundan soruşturma başlatıldığı ve bilirkişi tarafından düzenlenen rapora göre reçete muhteviyatı malzemelerinin hak sahiplerine verilmeden verilmiş gibi gösterilerek bunların SGK ya fatura edildiği, sigorta ve hak sahiplerine verilen çerçeve markasının reçete ekindeki garanti belgesinde yer alan markalardan farklı olduğu, hastaya bifokalpreograsif olarak cam çerçeve verilmesine rağmen SGK ya uzak ve yakan olarak ayrı ayrı fatura edildiğinin tespit edildiği, ... Optik 3 temsilcisinin bazı sigortalı hak sahiplerine cam ve çerçevelerinin vermediği haldi vermiş gibi göstererek kurumu 240,52 TL zarara uğratarak atılı suçu işlediğinin iddia edildiği olayda, dosya kapsamına göre sanık hakkında verilen beraat hükmünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin temyiz itirazlarının reddi ile hükmün ONANMASINA, 11/07/2019 tarihinde oybirliğiyle karar verildi.
