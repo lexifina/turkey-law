@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/8515 E. , 2019/7757 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK' nun 155/2, 62, 53, 51. maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+... Ticaret Meslek Lisesinde ücretli Beden Eğitimi öğretmeni olarak çalışan sanığın 500 adet eşofman bedeli olan öğrencilerden topladığı 19.775,00 Türk Lirası'nın fatura bedeli olan 15,925,00 Türk Lirasını ödediği, kalan 3.850,00 TL parayı uhdesinde tuttuğu, bu suretle sanığın üzerine atılı hizmet nedeniyle güveni kötüye kullanma suçunu işlediği şeklinde sübut bulan eyleminin, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 251. ve 254. madde fıkraları gereğince uzlaştırma kapsamında kalan ve TCK'nın 155/1 maddesinde düzenlenen güveni kötüye kullanma suçunu oluşturduğu, bu suçun soruşturulması ve kovuşturulmasının şikayete tabi olduğu, şikayetçinin 05/12/2013 tarihli celsede alınan beyanında sanık hakkındaki şikayetinden vazgeçtiği dikkate alındığında, sanığın şikayetten vazgeçmeyi kabul etmesi halinde CMK 223/8. maddesi gereği düşme kararı verilmesi gerektiği gözetilerek, 5237 sayılı TCK'nın 73/6. maddesi gereğince şikayetten vazgeçmeyi kabul edip etmediği hususunda sanığın beyanı saptanarak, sonucuna göre hukuki durumunun değerlendirilmesi gerekirken, suç vasfında hataya düşülmek suretiyle hizmet nedeniyle güveni kötüye kullanma suçundan mahkumiyetine hükmedilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 11/07/2019 tarihinde oybirliğiyle karar verildi.
