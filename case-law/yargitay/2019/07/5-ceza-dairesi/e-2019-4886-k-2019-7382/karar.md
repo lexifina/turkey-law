@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/4886 E. , 2019/7382 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Ankara 44. Asliye Ceza Mahkemesiyle İmamoğlu Asliye Ceza Mahkemesi ve Adana 14. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İmamoğlu Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 44. Asliye Ceza Mahkemesinin 19/04/2019 gün ve 2019/91 E. 2019/327 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 11/07/2019 tarihinde oy birliğiyle karar verildi.
