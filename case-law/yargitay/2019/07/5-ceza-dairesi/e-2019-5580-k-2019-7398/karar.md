@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5580 E. , 2019/7398 K.
+
+"İçtihat Metni" Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Ağrı 3. Asliye Ceza Mahkemesiyle Sakarya 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ağrı 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sakarya 3. Asliye Ceza Mahkemesinin 16/10/2018 gün ve 2018/767 E. 2018/701 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 11/07/2019 tarihinde oy birliğiyle karar verildi.
