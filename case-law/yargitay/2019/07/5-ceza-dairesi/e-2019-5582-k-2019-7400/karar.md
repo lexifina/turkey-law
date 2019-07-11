@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5582 E. , 2019/7400 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Edirne 1. Ağır Ceza Mahkemesiyle Amasya 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Edirne 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Amasya 2. Ağır Ceza Mahkemesinin 18/04/2019 gün ve 2019/204 E. 2019/41 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 11/07/2019 tarihinde oy birliğiyle karar verildi.
