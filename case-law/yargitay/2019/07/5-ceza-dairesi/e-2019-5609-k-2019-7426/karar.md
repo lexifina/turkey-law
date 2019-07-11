@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5609 E. , 2019/7426 K.
+
+"İçtihat Metni"2004 sayılı Kanuna muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Sivas İcra Ceza Mahkemesiyle Çorum İcra Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sivas İcra Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çorum İcra Ceza Mahkemesinin 18/01/2018 gün ve 2017/1088 E. 2018/73 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 11/07/2019 tarihinde oy birliğiyle karar verildi.
