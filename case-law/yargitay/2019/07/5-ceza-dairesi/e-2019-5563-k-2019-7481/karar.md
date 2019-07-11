@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5563 E. , 2019/7481 K.
+
+"İçtihat Metni"5809 sayılı Kanuna muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Denizli 11. Asliye Ceza Mahkemesiyle Muğla 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Denizli 11. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Muğla 4. Asliye Ceza Mahkemesinin 28/01/2019 tarih ve 2018/585 Esas 2019/49 Karar sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 11/07/2019 tarihinde oy birliğiyle karar verildi.
