@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/3291 E. , 2019/3349 K.
+
+"İçtihat Metni"Davacı ... Yapı Ür. Merkezi San. ve Tic. A.Ş. ile davalılar 1-... Gayrimenkul Yatırım A.Ş. 2-... ... İnş. San. ve Tic. A.Ş., birleşen 2012/283 Esas sayılı davada davacı ... Yapı Ür. Merkezi San. ve Tic. A.Ş. ile davalılar 1-... Gayrimenkul Yatırım A.Ş. 2-... ... İnş. San. ve Tic. A.Ş. arasındaki davadan dolayı ... 18. Asliye Ticaret Mahkemesince verilen 28.01.2016 gün ve 2014/343-2016/51 sayılı hükmü bozan Dairemizin 01.02.2018 gün ve 2017/2176-2018/333 sayılı ilamı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen davacıya yükletilmesine, 12.07.2019 gününde oybirliğiyle karar verildi.
