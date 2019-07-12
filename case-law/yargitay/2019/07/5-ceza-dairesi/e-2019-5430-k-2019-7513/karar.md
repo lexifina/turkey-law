@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5430 E. , 2019/7513 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Adana 16. Asliye Ceza Mahkemesiyle Elazığ 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Elazığ 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 16. Asliye Ceza Mahkemesinin 29/03/2019 gün ve 2018/756 E. 2019/203 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 12/07/2019 tarihinde oy birliğiyle karar verildi.
