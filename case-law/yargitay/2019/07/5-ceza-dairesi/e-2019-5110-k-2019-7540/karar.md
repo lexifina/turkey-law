@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5110 E. , 2019/7540 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sırasında; Şanlıurfa 8. Asliye Ceza Mahkemesiyle Küçükçekmece 20. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Küçükçekmece 20. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şanlıurfa 8. Asliye Ceza Mahkemesinin 04/04/2019 gün ve 2019/43 E. 2019/196 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 16/07/2019 tarihinde oy birliğiyle karar verildi.
