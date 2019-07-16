@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5158 E. , 2019/7588 K.
+
+"İçtihat Metni" Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Kütahya 1. Ağır Ceza Mahkemesiyle Diyarbakır 12. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 12. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kütahya 1. Ağır Ceza Mahkemesinin 27/05/2019 gün ve 2019/214 E. 2019/187 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 16/07/2019 tarihinde oy birliğiyle karar verildi.
