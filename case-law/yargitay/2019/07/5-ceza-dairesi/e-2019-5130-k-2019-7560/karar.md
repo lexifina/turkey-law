@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/5130 E. , 2019/7560 K.
+
+"İçtihat Metni"Banka ve kredi kartlarının kötüye kullanılması suçundan sanık ... hakkında yapılan yargılama sırasında; Büyükçekmece 6. Asliye Ceza Mahkemesiyle Gölhisar Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gölhisar Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Büyükçekmece 6. Asliye Ceza Mahkemesinin 01/04/2019 gün ve 2019/297 E. 2019/450 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 16/07/2019 tarihinde oy birliğiyle karar verildi.
