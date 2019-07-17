@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2019/2404 E. , 2019/3364 K.
+
+"İçtihat Metni"Davacılar 1-... 2-... 3-... ile davalı ..., fer'i müdahiller 1-... 2-... 3-... 4-... 5-... 6-... 7-... arasındaki davadan dolayı ... 12. Asliye Hukuk Hakimliğince verilen 26.02.2019 gün ve 2018/7-2019/38 sayılı hükmün Yargıtayca incelenmesi fer'i müdahiller vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dava, düzenleme şeklinde taşınmaz mal satış vaadi ve arsa payı karşılığı inşaat sözleşmesinden kaynaklanan sözleşmenin iptâli istemine ilişkindir. Mahkemece bozmaya uyularak yapılan yargılama sonucunda 09.10.2007 tarihli arsa payı karşılığı inşaat sözleşmesinin feshine dair verilen karar, fer'i müdahiller vekili tarafından temyiz edilmiştir.
+Temyiz edenler davaya davalı yanında fer'i müdahil olarak katılmış olup, aleyhlerine tesis edilen bir hüküm bulunmadığı, fer'i müdahil olarak yanına katıldıkları davalı tarafça hükmün temyiz edilmemiş olması sebebiyle fer'i müdahillerin tek başına kararı temyiz etmeleri mümkün olmadığından, fer'i müdahillerin temyiz dilekçelerinin REDDİNE, ödediği temyiz peşin ve Yargıtay başvurma harçlarının istek halinde temyiz eden fer'i müdahillere geri verilmesine, 17.07.2019 gününde oybirliğiyle karar verildi.
