@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/2493 E. , 2019/3370 K.
+
+"İçtihat Metni"Davacı ... İnşaat Tic. Ltd. Şti. & ... İnş. Taah. İnş. Malz. Hayv. San. Tic. Ltd. Şti. İş Ortaklığı ile davalı ... arasındaki davadan dolayı ... 2. Asliye Hukuk Mahkemesince verilen 12.03.2019 gün ve 2016/396-2019/104 sayılı hükmün Yargıtayca incelenmesi taraf vekillerince istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosya kapsamına göre dava, 07.01.2013 tarihinde açılmış olup, incelenen dava dosyası klasörü 25.03.2014 tarihinde davacı vekilinin bilirkişi raporuna itiraz dilekçesi ve eklerinden başlayıp daha sonraki yargılama aşamasına ilişkin belgelerin bulunduğu, davanın açılmasından itibaren, sözkonusu dilekçenin verildiği tarihe kadar dava dilekçesi, cevap dilekçesi, sunulan deliller ve yargılama safahatını gösterir belgelerin bulunmadığı anlaşıldığından eksik belgelerin bulunduğu dosya ya da klasörün kalemce araştırılıp dava dosyasına eklendikten sonra Dairemize gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 17.07.2019 gününde oybirliğiyle karar verildi.
