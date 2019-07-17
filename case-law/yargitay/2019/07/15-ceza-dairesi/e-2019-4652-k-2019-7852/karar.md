@@ -1,0 +1,6 @@
+15. Ceza Dairesi 2019/4652 E. , 2019/7852 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıklar ..., ..., ... ve ... hakkında mahkumiyetlerine dair verilen Bergama Ağır Ceza Mahkemesi’nin 23/12/2013 tarih ve 2011/122 E. - 2013/219 K. sayılı hükümlerine karşı vaki temyiz istemi üzerine, dosya Yargıtay Cumhuriyet Başsavcılığı’nın 15.04.2016 tarih ve 2014/87559 sayılı "onama" talepli tebliğnamesiyle Dairemize gönderilmiş, ve Dairemizin 21/02/2019 tarih ve 2017/26442 E.- 2019/1157 K. sayılı ilamı ile kararın onanmasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99. maddesiyle değişik 5271 sayılı CMK'nın 308. maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine Dosya incelenerek gereği düşünüldü.
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görülmediğinden REDDİNE,
+Dairemizin 21/02/2019 tarih ve 2017/26442 E.- 2019/1157 K. sayılı kararının KALDIRILMASINA YER OLMADIĞINA, itirazın incelenmesi için dosyanın Yargıtay Ceza Genel Kurulu Başkanlığı'na sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.07.2019 tarihinde oy birliğiyle karar verildi.
