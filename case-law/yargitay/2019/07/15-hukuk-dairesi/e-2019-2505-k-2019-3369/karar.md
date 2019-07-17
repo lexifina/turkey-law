@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2019/2505 E. , 2019/3369 K.
+
+"İçtihat Metni"Davacılar ... vs. ile davalı ... İnş. Nak. Gıda Tur. San. ve Tic. Ltd. Şti. arasındaki davadan dolayı ... 2. Asliye Hukuk Hakimliğince (Tic. Mah. Sıf.) verilen 16.05.2019 gün ve 2019/168-2019/317 sayılı hükmün Yargıtayca incelenmesi davacılar vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dairemizin 05.03.2019 tarih, 2018/2228 Esas ve 2019/950 Karar sayılı ilamına yerel mahkemece direnilmesi üzerine, direnme kararı davacı vekili tarafından yasal süresi içerisinde temyiz edilmiştir. 24.11.2016 tarih ve 6763 sayılı Yasa ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen geçici 4. maddenin 2. fıkrası hükmü gereğince dosya Dairemize gönderilmiş olup, Dairemizce yapılan incelemede yukarıda tarih ve numarası yazılı bozma kararının doğru olduğu ve direnme kararının yerinde olmadığı düşünüldüğünden temyiz incelemesi yapılmak üzere dosyanın Yargıtay Yüksek Hukuk Genel Kurulu'na gönderilmesine, aynı maddenin 4. fıkrası gereğince karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın Yargıtay Hukuk Genel Kurulu'na GÖNDERİLMESİNE, 17.07.2019 gününde oybirliğiyle karar verildi.
