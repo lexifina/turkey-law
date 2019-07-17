@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2018/5821 E. , 2019/5062 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA BÖLGE ADLİYE MAHKEMESİ 20. HUKUK DAİRESİ
+
+TÜRK MİLLETİ ADINA
+
+Dava, davalı kurumun YİDK kararının iptali istemine ilişkindir. Davanın açıldığı Ankara 1. Fikri ve Sınai Haklar Hukuk Mahkemesi'nce davanın kabulüne karar verilmiş, bu karara karşı davalılar vekilleri tarafından ayrı ayrı istinaf başvurusunda bulunulması üzerine dosyanın gönderildiği Ankara Bölge Adliye Mahkemesi 20. Hukuk Dairesince, yukarda tarih ve numarası yazılı kararla istinaf başvurularının esastan reddine karar verilmiş, bu kararın da davalılar vekillerince ayrı ayrı temyizi üzerine dosya Dairemize gönderilmiş olup bu aşamada davacı vekilinin 12.7.2019 havale tarihli dilekçe ile davadan feragat ettiğini bildirdiği anlaşılmakla dosya re’sen ele alındı, gereği görüşülüp düşünüldü.
+Dava, taraflarca üzerinde serbestçe tasarruf edilebilir niteliktedir. Davacı yanın vekili marifetiyle davadan feragatine ilişkin beyanı davaya son veren taraf işlemi niteliğinde olup HMK'nın 74. ve 307 vd. maddeleri gözetildiğinde kesin sonuç doğurucudur. Şu halde, gerek yukarda açıklanan nedenler ve gerekse de HMK'nın 311., 371. ve 373/1. maddesi uyarınca Bölge Adliye Mahkemesi'nce verilen kararın bozularak ortadan kaldırılmasına, dava dosyasının davadan feragate ilişkin bir hüküm kurulmak üzere İlk Derece Mahkemesi'ne gönderilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, Ankara Bölge Adliye Mahkemesi 20. Hukuk Dairesince verilen 27.09.2018 tarih ve 2018/262-951 sayılı kararın bozularak ortadan kaldırılmasına, işbu karardan bir suretin anılan Bölge Adliye Mahkemesine, dava dosyasının ise davadan feragate ilişkin bir hüküm kurulmak üzere Ankara 1. Fikri ve Sınai Haklar Hukuk Mahkemesi'ne gönderilmesine, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 17/07/2019 tarihinde oybirliğiyle karar verildi.
