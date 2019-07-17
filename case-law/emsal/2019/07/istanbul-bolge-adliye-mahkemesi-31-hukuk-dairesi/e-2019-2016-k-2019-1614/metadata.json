@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 31. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 31. Hukuk Dairesi",
+  "esas_no": "2019/2016",
+  "karar_no": "2019/1614",
+  "decision_date": "2019-07-17",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=515122600",
+  "source_id": "515122600",
+  "source_sha256": "a87cfbc7fd49e39f6459afa8ac6c0c37716b4cb4e7b948166c507f8b655dee43",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:515122600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
