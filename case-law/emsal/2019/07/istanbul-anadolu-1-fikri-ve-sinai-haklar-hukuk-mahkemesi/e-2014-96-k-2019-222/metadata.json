@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 1. Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 1. Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "esas_no": "2014/96",
+  "karar_no": "2019/222",
+  "decision_date": "2019-07-18",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=516572900",
+  "source_id": "516572900",
+  "source_sha256": "5e37343ae7978357e62feca282a1dc457f8b66fe3a135235c8f6d47a3fecf009",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:516572900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
