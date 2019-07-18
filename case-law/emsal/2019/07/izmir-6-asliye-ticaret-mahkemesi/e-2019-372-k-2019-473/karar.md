@@ -1,0 +1,33 @@
+T.C.
+İZMİR
+6. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2019/372
+KARAR NO : 2019/473
+DAVA : Şirketin İhyası
+DAVA TARİHİ : 25/02/2019
+KARAR TARİHİ : 18/07/2019
+Mahkememizde görülmekte olan Şirketin İhyası davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili mahkememize vermiş olduğu dava dilekçesi ile; ... Tekstil Ambalaj Gıda İnşaat Temizlik Sanayi Ticaret Ltd. Şti'nin İzmir Ticaret Sicil Müdürlüğünün ... sicil numarasına kayıtlı olup 12/08/2014 tarihinde sicilden resen terk edilmiş olduğunu, müvekkilinin bahsi geçen şirket aleyhine İzmir ... İş Mahkemesinin ... Esas sayılı dosyası ile hizmet tespiti davası açmış olduğunu, bu davada Ticaret Sicil Müdürlüğünün müzekkere cevaplarından şirketin sicilden terkin edildiğinin öğrenildiğini beyanla ... Tekstil Ambalaj Gıda İnşaat Temizlik Sanayi Ticaret Ltd. Şti'nin ihyasına karar verilmesini talep etmiştir.
+İzmir Ticaret Sicil Müdürlüğü cevap dilekçesinde özetle; ... Tekstil Ambalaj Gıda İnşaat Temizlik Sanayi Ticaret Ltd. Şti'nin 05/03/2008 tarihinde kurulduğunu, şirketin münfesih sayılarak 04/04/2014 tarihinde tescilli adresine ihtarda bulunulduğunu, yasal süresi içerisinde ihtarlarına yanıt verilmediğinden 12/08/2014 tarihinde bahsi geçen şirketin sicil kaydının silindiğini, yapılan kayıt silme işleminin tamamen kanunun hükmünün uygulanması niteliğinde olduğunu beyan etmiştir.
+İzmir Ticaret Sicil Müdürlüğü'nün 12/03/2019 tarihli yazı cevabı ekinde ilgili şirkete ait sicil dosyası örneği gönderilmiş ve ... Tekstil Ambalaj Gıda İnşaat Temizlik Sanayi Ticaret Ltd. Şti'nin 6102 Sayılı Kanunun geçici 7.maddesi uyarınca 12/08/2014 tarihinde sicil dosyasının re'sen silindiği bildirilmiştir.
+İzmir ... İş Mahkemesi'nin ... Esas Sayılı dosyası celp edilmiş incelenmesinde; davacı yanın ... (...), davalıların ... (...), ... Tekstil Ürün Gıda Tur San Tic Limited Şirketi, ..., ... Tekstil Gıda Tur San Ve Tic Ltd Şti, ... Ambalaj Tekstil Tur Tic ve San Limited Şirketi, ... Tekstil Ambalaj Gıda İnş Tem San Tic Limited Şirketi ve ... olduğu, davanın konusunun davacının 30.11.2015 tarihinden 07.04.2015 tarihine kadar geçen süre içinde davalıların işçisi olarak çalışmalarına ilişkin hizmet tespiti istemli olduğu, mahkemece 26.11.2018 tarihli duruşmada ticaret sicili kayıtlarından terkin olduğu anlaşılan ... Tekstil, ... Tekstil, ... Ambalaj isimli iş yerlerinin ihyası ve tasfiye memurunun atanması için davacı tarafa yetki ve süre verilmesine karar verildiği, davanın derdest olduğu anlaşılmıştır.
+Toplanan tüm delillerin değerlendirilmesi sonucu davacı tarafından davalı ... Müdürlüğü aleyhine, ... Tekstil Ambalaj Gıda İnşaat Temizlik Sanayi Ticaret Ltd. Şti'nin ihyasına yönelik olarak dava açıldığı, adı geçen şirket hakkında davacı tarafından ilgili şirket davalı olarak gösterilmek suretiyle İzmir ... İş Mahkemesinin ... Esas sayılı dosyası ile sigortalılığın tespiti talepli dava açıldığı, ilgili dosyada taraf teşkilinin sağlanması açısından davacının iş bu davayı açmakta hukuki yararının olduğu davalı ... Tekstil Ambalaj Gıda İnşaat Temizlik Sanayi Ticaret Ltd. Şti'nin 12/08/2014 tarihinde ticaret sicilden sicil kaydının resen silindiği ve ilgili İş Mahkemesi dosyasında taraf teşkilinin sağlanması bakımından şirketin ihyası gerektiği anlaşılmakla davanın kabulüne karar verilmiştir.
+KARAR :
+Gerekçesi yukarıda açıklandığı üzere;
+1- Davanın KABULÜ ile; İzmir Ticaret Sicil Müdürlüğünün Merkez-... sicil numarasında kayıtlı iken 12/08/2014 tarihinde resen silinen ... Tekstil Ambalaj Gıda İnşaat Temizlik Sanayi Ticaret Limited Şirketi'nin İzmir ... İş Mahkemesinin ... Esas sayılı dosyasıyla sınırlı olmak kaydıyla İHYASINA,
+2-Tasfiye memuru olarak ...'ın atanmasına,
+Tasfiye memuru için ücret takdirine yer olmadığına,
+Keyfiyetin Ticaret Siciline tesciline ve ilanına,
+3-Peşin alınan harç yeterli olduğundan yeniden alınmasına yer olmadığına,
+4-Davanın niteliği gereği davacı taraf lehine vekalet ücreti takdirine yer olmadığına,
+5-Davanın niteliği gereği davacı tarafça yapılan masrafların davacı üzerinde bırakılmasına,
+Dair; davacı vekilinin yüzüne karşı, davalı tarafın yokluğunda istinaf yolu açık olmak üzere oy birliğiyle karar verildi.18/07/2019
+Başkan ...
+e-imzalı
+Üye ...
+e-imzalı
+Üye ...
+e-imzalı
+Katip ...
+e-imzalı
