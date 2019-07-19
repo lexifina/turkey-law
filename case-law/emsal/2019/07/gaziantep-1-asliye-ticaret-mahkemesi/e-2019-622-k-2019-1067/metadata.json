@@ -1,0 +1,14 @@
+{
+  "court": "Gaziantep 1. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Gaziantep 1. Asliye Ticaret Mahkemesi",
+  "esas_no": "2019/622",
+  "karar_no": "2019/1067",
+  "decision_date": "2019-07-19",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=718467000",
+  "source_id": "718467000",
+  "source_sha256": "e63226d28618d6648a6d1f9d6cf71ac64ad4b21c3e32f47c060d053e56518613",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:718467000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
