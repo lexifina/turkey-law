@@ -1,0 +1,10 @@
+22. Hukuk Dairesi 2019/6194 E. , 2019/15449 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : İTİRAZIN İPTALİ
+
+Y A R G I T A Y K A R A R I
+Mahkemece verilen kararın, davalı tarafça kararı duruşma talepli olarak temyiz ederek temyizi esnasında adli yardım talebinde bulunulmuş, Mahkemece ilk aşamada eksik harcın tamamlanması için davalı vekiline muhtıra çıkarılmış, davalı vekilinin İtirazı üzerine adli yardım talebi hakkında Dairemizce karar verilmek üzere dosya temyiz incelemesine gönderilmiştir.
+1- Kanun yollarına başvuru sırasında adli yardım talebinin Yargıtaya yapılacağı Hukuk Muhakemeleri Kanunu'nun 336/3. Maddesinde hükme bağlanmış ise de, 334. maddenin ikinci fıkrasında; “kamuya yararlı demek ve vakıflar, iddia ve savunmalarında haklı göründükleri ve mali açıdan zor duruma düşmeden gerekli giderleri kısmen veya tamamen ödeyemeyecek durumda oldukları takdirde adli yardımdan yararlanabilirler.” şeklinde düzenleme yapılmış, Kanunun 336. maddesinin 2. fıkrasında da; "talepte bulunan kişi, iddiasının özeti ile birlikte, iddiasını dayandıracağı delilleri ve yargılama giderlerini karşılayabilecek durumda olmadığını gösteren mali durumuna ilişkin belgeleri mahkemeye sunmak zorundadır" hükmüne yer verilmiştir.
+Bu açıklamalara göre davalı şirketin Kanunda belirlenen adli yardımdan yararlanacak kişiler arasında sayılmadığı, ayrıca dosya kapsamına göre, davalı şirketin ödemesi gereken temyiz giderlerini kısmen veya tamamen ödeme gücünden yoksun olduğu yönünde kanaat oluşmadığından davalının yapmış olduğu adli yardım talebinin reddine karar vermek gerekmiştir.
+Davalının adli yardım talebinin reddine karar verildiğinden, temyiz yoluna başvurma ve nisbi temyiz harcının kanunda öngörülen bir haftalık kesin süre içinde davacı tarafından tamamlanması, aksi halde temyiz başvurusundan vazgeçilmiş sayılacağı konusunda 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 366. maddesi uyarınca temyiz kanun yolu bakımından kıyasen uygulanacak 344. Maddesi gereğince davalı tarafa muhtıra çıkartılarak kanuni süre beklendikten sonra tekrar Dairemize gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 05.09.2019 gününde oybirliğiyle karar verildi.
