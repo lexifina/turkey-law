@@ -1,0 +1,7 @@
+9. Hukuk Dairesi 2019/6404 E. , 2019/15224 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 28. HUKUK DAİRESİ
+
+YARGITAY KARARI
+
+25.10.2017 tarihinde yürürlüğe giren 7036 sayılı İş Mahkemeleri Kanunu’nun geçici 1. maddesinin 4. fıkrasında “İlk derece mahkemeleri tarafından bu Kanunun yürürlüğe girdiği tarihten önce verilen kararlar, karar tarihindeki kanun yoluna ilişkin hükümlere tabidir.” düzenlemesi bulunduğu, ilk derece mahkemesi karar tarihinin 24.04.2017 olduğu, buna göre karar tarihinde yürürlükte olan 5521 sayılı İş Mahkemeleri Kanunu’nun 8. maddesinin 3. fıkrası uyarınca temyiz süresinin gerekçeli kararın taraflara tebliğinden itibaren 8 gün olduğu, Bölge Adliye Mahkemesi gerekçeli kararının davacı vekiline ve davalı vekiline 15.06.2019 tarihinde tebliğ edildiği, ancak 8 günlük temyiz süresi geçtikten sonra 28.06.2019 tarihinde kararın taraflar vekillerince temyiz edildiği, buna göre temyizin süresinde yapılmadığı, Bölge Adliye Mahkemesi kararında gerekçeli kararın tebliğinden itibaren iki hafta içinde kararın temyiz edilebileceği açıklanmışsa da 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 90. maddesinin 1. fıkrası uyarınca kanunda belirtilen istisnai durumlar dışında kanundaki süreleri hakimin artırıp eksiltemeyeceği anlaşıldığından davacı ve davalı vekilinin temyiz isteminlerinin süreden dolayı REDDİNE, dava dosyasının İlk Derece Mahkemesi'ne, kararın bir örneğinin Bölge Adliye Mahkemesi'ne gönderilmesine, 05/09/2019 tarihinde oy birliğiyle karar verildi.
