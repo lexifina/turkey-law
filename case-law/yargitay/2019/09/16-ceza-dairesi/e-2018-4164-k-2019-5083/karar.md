@@ -1,0 +1,19 @@
+16. Ceza Dairesi 2018/4164 E. , 2019/5083 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi :...Ağır Ceza Mahkemesinin ..... sayılı kararı
+Suç : Silahlı terör örgütüne üye olmak
+Hüküm : 1- Sanıklar ... ve ... hakkında TCK'nın 314/2, 62, 53/1, 58/9, 63, 3713 sayılı Kanunun 5. maddeleri uyarınca ayrı ayrı 7 yıl 6 ay hapis cezasına ilişkin istinaf başvurusunun esastan reddi,
+2- Sanıklar ... ve ... hakkında ...Ağır Ceza Mahkemesinin 01.06.2017 tarih ve 2017/47 E. 2017/197 K. sayılı kararı kaldırılarak, TCK'nın 314/2, 62, 53/1, 58/9, 63, 3713 sayılı Kanunun 5. maddeleri uyarınca mahkumiyet
+Temyiz edenler : Sanıklar müdafileri
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre yapılan temyiz incelemesi sonunda dosya incelenerek gereği düşünüldü;
+Sanık ... ve ... müdafiinin duruşmalı inceleme talebinin yasal şartları oluşmadığından CMK'nın 299. maddesi gereğince REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine yapılan incelemede;
+I-Sanıklar ... ve ... hakkında kurulan hükmün incelenmesinde;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükmün ONANMASINA ,
+II-Sanıklar ... ve ... hakkında kurulan hükme gelince;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddine ancak;
+Örgüt mensubu olduğu kabul edilen sanık hakkında verilen hapis cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilirken uygulama maddesi olarak doğrudan ve yalnızca TCK'nın 58/9 maddesinin gösterilmesi gerekirken yazılı olduğu şekilde 58/6 maddesinin de yazılması,
+Bozmayı gerektirmiş, sanık müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun CMK’nın 303/1-c. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm bendindeki “TCK’nın 58/9. maddesi yollaması ile aynı yasanın 58/6. maddesi” ibaresinin çıkarılarak yerine “TCK’nın 58/9. maddesi” ibaresinin eklenmesi, suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304 maddesi uyarınca dosyanın...Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için ...Bölge Adliye Mahkemesi 4.Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.09.2019 tarihinde oybirliğiyle karar verildi
