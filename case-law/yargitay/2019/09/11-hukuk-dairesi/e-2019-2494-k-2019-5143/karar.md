@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2019/2494 E. , 2019/5143 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasındaki davadan dolayı İstanbul Anadolu 19. Sulh Hukuk Mahkemesi’nce verilen 04/06/2013 gün ve 2013/31-2013/346 sayılı hükmün Yargıtayca incelenmesinin davalı Yanık Nak. Tic. Ltd. Şti. vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dava dosyasının incelenmesinde Dairemizin 13.11.2018 tarihli kararıyla davalı Kılıçlar İnşaat Taahhüt San. ve Tic. Ltd. Şti'nin sicil kaydının kapalı olduğu görülmekle, bu kaydın ne manaya geldiğinin, davalı şirketin ticaret sicilinden kaydının terkin edilip edilmediğinin araştırılarak, terkin edilmiş ise davacı vekiline davalı şirketin yeniden ticaret siciline tescili için ihya davası açmak üzere süre verilmesi, tescilin sağlanması halinde gerekçeli kararın ve temyiz dilekçesinin anılan davalıya tebliğ edilmesi, yasal temyiz süresinin beklenilmesi ve her halükârda davalı Yanık Nakliyat Otomotiv Gıda Pazarlama Tic. San. Ltd. Şti. vekilinin temyiz itirazlarının incelenmesi için Dairemize gönderilmek üzere dosyanın mahalline geri çevrilmesine karar verilmesine rağmen mahkemece davacı vekiline şirketin ihyası için dava açmak üzere kesin süre verildiği ihtarını içeren tebligat çıkarılıp süre geçtikten sonra Dairemizin geri çevirme ilamının yasal gereği yerine getirilmeksizin dosyanın tekrar Dairemize gönderildiği görülmüş ise de davalı şirketin ihyası sağlanıp gerekçeli kararın davalı şirkete usulüne uygun tebliğ edilmeden davalı Yanık Nak. Ltd. Şti. vekilinin temyiz istemlerinin Dairemizce incelenmesi mümkün bulunmamaktadır.
+Bu durumda mahkemece, geri çevirme kararının gereğinin yerine getirilmesi, bu bağlamda gerekirse mümeyyiz davalıya da ihya davası açmak üzere süre verilmesi suretiyle anılan eksikliğin giderilmesi, belirtilen eksiklikler ikmal edilmeksizin dava dosyasının Dairemize gönderilmemesi için dosyanın yeniden geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle eksik hususun tamamlanması için dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 09.09.2019 tarihinde oybirliğiyle karar verildi.
