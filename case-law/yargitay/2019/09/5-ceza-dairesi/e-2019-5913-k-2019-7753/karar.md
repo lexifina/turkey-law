@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2019/5913 E. , 2019/7753 K.
+
+"İçtihat Metni"
+Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; Mersin 8. Ağır Ceza Mahkemesiyle Kocaeli 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında olayları ve suç tarihleri yönünden hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, Mersin 8. Ağır Ceza Mahkemesinin 2019/89 Esas sayılı davası ile Kocaeli 5. Ağır Ceza Mahkemesinin 2018/350 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Mersin 8. Ağır Ceza Mahkemesinin 05/04/2019 gün ve 2019/89 Esas, 2019/126 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 09/09/2019 tarihinde oy birliğiyle karar verildi.
