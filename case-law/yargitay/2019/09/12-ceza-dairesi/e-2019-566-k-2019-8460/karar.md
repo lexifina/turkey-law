@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2019/566 E. , 2019/8460 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 3.600 TL maddi ve 500 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+İdil Asliye Ceza Mahkemesinin 17/09/2008 tarih, 2007/90 Esas, 2008/111 sayılı kararı ile üzerine atılı 2820 sayılı Kanuna muhalefet suçundan davacının 3.600 TL adli para cezası ile cezalandırılmasına karar verildiği, kararın kesinleşmesi üzerine adli para cezası davacı tarafından ödendikten sonra Anayasa Mahkemesine yapılan başvuru sonucu Anayasa Mahkemesinin 20/11/2014 tarihli kararı ile davacı ...'ın Anayasanın 26. maddesinde güvence altına alınan ifade özgürlüğünün ihlal edildiğine, ihlali ve sonuçlarını ortadan kaldırmak için yeniden yargılama yapmak üzere kararın bir suretinin ilgili mahkemeye gönderilmesine karar verildiği, bunun üzerine yeniden yargılama yapılarak İdil Asliye Ceza Mahkemesinin 14.04.2015 tarih, 2015/138 Esas, 2015/209 sayılı kararı ile mahkumiyet kararı iptal edilerek davacının beraatine karar verildiği ve 5271 sayılı CMK'nın 323/3. maddesinde yargılamanın yenilenmesi sonucunda beraat veya ceza verilmesine yer olmadığı kararının verilmesi halinde, önceki mahkûmiyet kararının tamamen veya kısmen infaz edilmesi dolayısıyla kişinin uğradığı maddî ve manevî zararlarının yine aynı Kanunun 141 ilâ 144 üncü maddeleri hükümlerine göre tazmin edileceğinin belirtildiği dikkate alınarak, tebliğnamedeki bu hususa ilişkin görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1- Mükerrer tazmine neden olmamak açısından davacı tarafından ödenen adli para cezası miktarının bir şekilde davacıya iade edilip edilmediğinin araştırılması gerektiği gözetilmeden, eksik inceleme ve araştırma ile yazılı şekilde karar verilmesi,
+2- Tazminat talebinin dayanağı olan ceza dosyasında davacının gözaltında veya tutuklu kalmadığı, yalnızca yargılamanın yenilenmesi ile iptal edilen mahkumiyet kararında hükmolunan adli para cezasını ödediği dikkate alınarak, davacı lehine manevi tazminata hükmedilemeyeceğinin gözetilmemesi,
+
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu nedenlerle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca, hükmün BOZULMASINA; 09/09/2019 tarihinde oybirliğiyle karar verildi.
