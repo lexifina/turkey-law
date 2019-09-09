@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/562 E. , 2019/8447 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 8.629,26 TL maddi ve 11.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Temyiz incelemesi sırasında Uyap sistemi üzerinden yapılan incelemede, davacının tutuklu kaldığı sürenin Ankara 8. Ağır Ceza Mahkemesinin 2014/201 Esas – 2015/214 Karar sayılı ceza dosyasında verilen mahkumiyetinden aynı mahkemenin 12/06/2017 tarihli ek kararı ile mahsubuna karar verildiğinin anlaşılması karşısında, bu husus araştırılarak, davacının tutuklu kaldığı sürenin fiilen mahsup edilip edilmediği, mahsup edilmiş olması halinde ne kadarının mahsup edildiği hususu kuşkuya yer vermeyecek şekilde açıklığa kavuşturulup CMK'nın 144/1-a maddesinin yürürlükten kaldırılması nedeniyle mahsup durumu tazminata engel oluşturmayacak ise de, haklarında mahsup işlemi yapılmayan kişilerle tutukluluğu başka mahkumiyetinden mahsup edilenler arasındaki dengenin, hak ve nesafetin sağlanması gerektiği göz önünde bulundurularak, tutuklu kalınan sürenin tamamının mahsup edildiğinin tespit edilmesi halinde davacı lehine makul bir miktar maddi ve manevi tazminata hükmolunması, bir kısmının mahsup edildiğinin tespiti halinde ise mahsup edilmeyen kısmına ilişkin olarak maddi ve manevi zarar dikkate alınıp, mahsup edilen kısım için ise makul bir miktar maddi ve manevi tazminata hükmedilmesinin lüzumu,
+Bozmayı gerektirmiş olup, sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; 09/09/2019 tarihinde oybirliğiyle karar verildi.
