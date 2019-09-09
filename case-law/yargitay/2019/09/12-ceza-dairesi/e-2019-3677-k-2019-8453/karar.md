@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2019/3677 E. , 2019/8453 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 377 TL maddi ve 800 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+6100 sayılı HMK’nın geçici 3. maddesi uyarınca halen uygulanmakta olan ve 21.07.2004 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 5219 sayılı Kanunun 2. maddesi ile değişik HUMK’un 427. ve ek 4. maddelerindeki temyiz sınırı ve davacı lehine hükmolunan tazminat miktarına göre, hüküm davalı yönünden kesin nitelikte ise de, hükmün davacı tarafça süresinde temyiz edildiği, dava dilekçesinde talep edilen tazminat miktarının reddedilen bölümünün temyiz sınırının üzerinde olduğu ve davacı tarafça bu bölümün temyiz edilmesinin davalıya davacı tarafın temyiz dilekçesine Hukuk Usulü Muhakemeleri Kanunu hükümlerine göre katılma yoluyla hükmü temyiz etme hakkı vereceği, davalı vekilinin yokluğunda verilen hüküm ile birlikte davacı vekilinin temyiz dilekçesinin kendisine tebliği üzerine hükmü süresinde temyiz ettiği, bu kapsamda hükmün davalı yönünden de temyizi kabil hale geldiği belirlenerek yapılan incelemede;
+Davanın niteliğine göre, davacı vekilinin duruşmalı inceleme isteminin, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 318. maddesi gereğince reddine karar verilmekle;
+Gerekçeli karar başlığında ''11/07/2014'' olan dava tarihinin ''04/05/2018'', ''20/06/2018'' olan karar tarihinin ise ''28/06/2018'' olarak yazılması, mahallinde düzeltilebilir yazım yanlışlıkları kabul edilmiştir.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin tazminat talebinin reddine karar verilmesi gerektiğine, tazminat miktarına, maddi zararın belgelendirilemediğine, vekalet ücretine, yargılama giderlerine ve sair nedenlere, davacı vekilinin tazminat miktarına, faize, vekalet ücretine ve sair nedenlere ilişkin temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 09/09/2019 tarihinde oybirliğiyle karar verildi.
