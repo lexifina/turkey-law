@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2019/10447 E. , 2019/10010 K.
+
+"İçtihat Metni"Banka veya kredi kartlarının kötüye kullanılması suçundan sanık ... hakkında 09.04.2013 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı Yasanın 245/1. madde ve fıkrası uyarınca mahkumiyetine dair; HATAY 3. Asliye Ceza Mahkemesinin 31.01.2019 gün ve 2018/567 esas, 2019/70 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozma sonrası verilen hükmün 24.04.2006 tarihli hükme nazaran sanığın lehine olduğu anlaşılmakla tebliğnamedeki düzeltilerek onama düşüncesine iştirak edilmemiştir.
+Bozmaya uyularak;yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, kararın usul ve yasaya aykırı olduğuna yönelik temyiz itirazı yerinde görülmediğinden reddiyle hükmün ONANMASINA, 09.09.2019 gününde oybirliğiyle karar verildi.
