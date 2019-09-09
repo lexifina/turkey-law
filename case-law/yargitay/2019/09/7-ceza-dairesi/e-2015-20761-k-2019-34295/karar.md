@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2015/20761 E. , 2019/34295 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında 5607 sayılı muhalefet iddiası ile açılan kamu davasının yapılan yargılaması neticesinde, 29.11.2011 tarihli karar ile hükmün açıklanmasının geri bırakılmasına karar verildiği, bu karara karşı ... İdaresi adına... vekilinin yapmış olduğu itiraz üzerine bu kez Kütahya 1. Ağır Ceza Mahkemesi'nin 21.12.2011 tarih ve 2011/1709 sayılı kararı ile kamu zararını ödeme koşulunun gerçekleşmediğinden bahisle hükmün açıklanmasının geri bırakılması kararının kaldırıldığı ve mahkemesince duruşma açılarak yeniden yapılan yargılama sonucunda da temyize konu 06.03.2012 tarihli hükmün kurulduğu anlaşılmakla,
+Suç tarihi ve ele geçen eşyanın niteliği nazara alındığında, sanığın eyleminin 4733 sayılı Yasaya muhalefet suçunu oluşturup bu suçtan doğrudan doğruya zarar görenin ise Tarım ve Orman Bakanlığı (Tütün ve Alkol Piyasası Düzenleme Kurumu) olduğu, ... İdaresinin davaya katılma hakkının olmadığı ve mahkemece katılmasına karar verilmesinin de yasa yollarını kullanma hakkını vermeyeceği, bu anlamda hükmün açıklanmasının geri bırakılmasına ilişkin 29.11.2011 tarihli hükme yönelik ... İdaresinin değil, Tarım ve Orman Bakanlığı'nın itiraz hakkının bulunduğu, itiraz hakkı olmayan ... İdaresi'nin itirazı üzerine itiraz merciinin hükmün açıklanmasının geri bırakılması kararının kaldırılmasına karar vermesinin mümkün olmadığı gözetilmeden, bu şekilde itiraz üzerine verilen kararlara dayanılarak mahkemesince dosya yeniden esasa kaydedilip yargılama yapılarak yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 09.09.2019 tarihinde oy birliği ile karar verildi.
