@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2019/5709 E. , 2019/7725 K.
+
+"İçtihat Metni"
+Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 12. Ağır Ceza Mahkemesiyle İstanbul Anadolu 25. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Tavşanlı 2. Asliye Ceza Mahkemesi tarafından dosyanın görevsizlik kararı ile gönderildiği Tavşanlı Ağır Ceza mahkemesinin karşı görevsizlik kararı verip olumsuz görev uyuşmazlığı çıkarmadığı, yetkisizlik kararı ile dosyanın gönderildiği İstanbul Anadolu 12. Ağır Ceza mahkemesinin ise görevsizlik kararı ile dosyayı İstanbul Anadolu 25. Asliye Ceza mahkemesine gönderdiği ancak bu mahkemece görevsizlik veya yetkisizlik kararı verilmediği, bu suretle yetki veya görev ihtilafı oluşmadan dosyanın Dairemize gönderildiği anlaşıldığından, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 09/09/2019 tarihinde oy birliğiyle karar verildi.
