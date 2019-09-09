@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/17501 E. , 2019/7919 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet Nedeniyle Güveni Kötüye Kullanma
+HÜKÜM : CMK 223/2-e maddesi uyarınca ayrı ayrı beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanıkların beraatine ilişkin hükümler katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay tarihinde özel güvenlik görevlisi olarak çalışan sanıkların ASKİ'ye ait 4 ayrı para tahsil noktasından mühürlü poşet içindeki paraları toplayarak çalıştıkları güvenlik şirketinin merkezine getirdikleri, olaydan bir müddet sonra ASKİ'nin Vakıfbank hesaplarına aktarılan paranın eksik olduğu, Vakıfbank'ın sanıkların güvenlik şirketine eksik yatırıldığını bildirmesi üzerine yapılan araştırmada sanıkların tahsil noktalarından biri olan .... ASKİ şubesinden aldıkları ve içerisinde 19.611,48 TL para bulunan poşeti merkeze teslim etmeyerek atılı suçu işlediği iddia edilen somut olayda,
+Olay tarihinde sanıkların ASKİ'nin 4 ayrı tahsilat noktasını dolaşarak tahsilat poşetlerini makbuz karşılığı mühürlü olarak teslim aldıkları, teslim aldıkları torba veya poşetleri herhangi bir teslim tesellüm belgesi düzenlenmeksizin güvenlik şirketinin merkezinde çalışan görevlilerce teslim alındığı, sanıkların poşeti teslim ettikleri yönündeki savunmalarının aksine sanıkların teslim ettikleri poşetlerin içinde dava konusu 19.611,48 TL olan poşetin olup olmadığın kesin olarak tespit edilemediği kamera kayıtları, sanık savunması, katılan beyanı ve tüm dosya kapsamından anlaşılmakla sanıkların mahkumiyetine yeter derecede her türlü kuşkudan uzak kesin ve somut delil elde edilemediği gerekçelerine dayanan mahkemenin beraat yönünde kabulünde bir isabetsizlik görülmemiştir.
+Sanıklar hakkında yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 09/09/2019 tarihinde oybirliğiyle karar verildi.
