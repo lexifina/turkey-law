@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/1499 E. , 2019/8425 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2, 62, 50/1-a, 52/2-4. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yargıtay Ceza Genel Kurulunun 26.11.2013 tarihli, 2013/50 esas, 2013/525 sayılı kararına ve süreklilik kazanmış uygulamalarına göre, şeklen direnme kararı verilmiş olsa dahi; bozma kararı doğrultusunda işlem yapmak, bozma kararında tartışılması gerektiği belirtilen hususları tartışmak, bozma sonrasında yapılan araştırmaya, incelemeye, toplanan yeni delillere dayanmak, ilk kararda yer almayan ve daire denetiminden geçmemiş bulunan yeni ve değişik gerekçelerle hüküm kurmak suretiyle verilen karar; özde direnme niteliğinde olmayıp, bozmaya eylemli uyma sonucu verilen yeni bir hükümdür. Bu nitelikteki bir hükmün temyiz edilmesi halinde ise incelemenin Yargıtay'ın ilgili dairesi tarafından yapılması gerekir.
+Dairemizin bozma ilamından sonra yerel mahkemece yapılan yargılama sonucunda; 3. celsede direnme kararı verilmiş ise de; sanık hakkında CMK'nın 231/5. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına karar verilmemesindeki gerekçeler değiştirilmemiş ise de aynı maddeye ilişkin uygulamanın bozma ilamı doğrultusunda mahkemece yeniden tartışılarak düzenlenmiş olması nedeniyle, yerel mahkemenin son uygulaması direnme kararı olmayıp, yeni hükümler niteliğinde olduğundan, direnme kararının eylemli uyma olarak kabulü ile hükümleri temyizen inceleme görevinin Dairemize ait olduğu belirlenerek yapılan incelemede:
+Bozma ilamından sonra yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusuru bulunmadığı ve sair nedenlere ilişkin temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 09/09/2019 tarihinde oy birliğiyle karar verildi.
