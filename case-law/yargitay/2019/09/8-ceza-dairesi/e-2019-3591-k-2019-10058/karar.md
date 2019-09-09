@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2019/3591 E. , 2019/10058 K.
+
+"İçtihat Metni" Kişiyi hürriyetinden yoksun kılma suçundan sanık ... hakkında 14.05.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nın 109/2,3. maddeleri ve fıkraları uyarınca mahkumiyetine dair; ANKARA 12. Asliye Ceza Mahkemesinin 27.11.2013 gün ve 2013/634 esas, 2013/632 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi Cumhuriyet Savcısı ve sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+CMUK.nın 231/11. maddesi uyarınca duruşma açılıp sanığın haberdar edilmesi ve ayrıca gelmediği taktirde duruşmaya devamla hüküm kurulacağı hususunda bildirim yapılması gerekirken; sanığın bilinen en son adresine yapılan duruşma tebligatının adreste tanınmadığı nedeniyle iade edilmesi üzerine duruşma günü usulüne uygun şekilde bildirilmeden yokluğunda yargılama yapılmak suretiyle yazılı şekilde hüküm tesisi suretiyle savunma hakkının kısıtlanması,
+Yasaya aykırı, Cumhuriyet Savcısı ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 09.09.2019 gününde oybirliğiyle karar verildi.
