@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2019/2153 E. , 2019/6115 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Beraat
+
+Sanığın ... Orman Ürn. Kimya Metal İnş. San. Tic. Ltd. Şti. Yetkilisi olarak 2008-2009 takvim yıllarında sahte fatura düzenlediği iddiasıyla açılan kamu davasında; sanığın savunmasında,... ve ... isimli kişilere vekaletname verdiğini ve hastalığı sebebiyle şirketin işleriyle ilgilenmediğini, şirket adına herhangi bir belge düzenlemediğini savunması karşısında gerçeğin kuşkuya yer bırakmayacak şekilde ortaya çıkarılması için; sanığın savunmasında adı geçen ... ve ...’in CMK'nın 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi, şirketin fiilen kim tarafından idare edildiğinin sorulması, faturaları kullanan ve malı gerçekten aldıklarını beyan eden mükelleflerin de tanık sıfatıyla dinlenerek faturaları ve faturalara konu akaryakıtı kimden teslim aldıklarını, sanığı tanıyıp tanımadıklarının ve faturaların verilmesi konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması, ayrıca kanaat oluşturacak sayıda temin edilecek suça konu faturalar üzerindeki imza ve yazıların sanığa ait olup olmadığı konusunda bilirkişi incelemesi yaptırılması, sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken eksik araştırma ve inceleme ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmünn bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 10.09.2019 tarihinde oy birliğiyle karar verildi.
