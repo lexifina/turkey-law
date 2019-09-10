@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/12079 E. , 2019/7985 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat (her iki sanık)
+
+Hizmet nedeni ile güveni kötüye kullanma suçundan sanıklar hakkında verilen beraat hükümleri katılan vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+... hurda isimli firma sahibi sanıkların ... Metal isimli soba imalat ve satış işi ile uğraşan katılanla soba yapımı işinde kullanılan pik demirin işlenmesi işi konusunda sözlü olarak anlaşıp çalışmaya başladıkları, katılan tarafından sanıklara 225 ton pik dökümü işleyip 151 tonunu firmaya teslim ettiği, işlenmeyen 70 ton pik demiri ise iade etmeyerek hurdacılara satıp mal edindikleri iddia olunan olayda; katılan tarafından tam olarak ne kadar pik demirin sanıklara teslim edildiği, sanıklar tarafından ne kadar demirin işlenerek katılana iade edildiğine ilişkin gerekli belgelerin temin edilmediği, sanığın pik demiri fire vermiştir yönündeki beyanının araştırılmaması karşısında gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından; katılan tarafından tam olarak ne kadar pik demirin sanıklara teslim edildiği, sanıklar tarafından ne kadar demirin işlenerek katılana iade edildiğine ilişkin gerekli belgelerin temin edilip bilirkişiye tevdi edilerek, ne kadar fire vereceğinin tespit edilip bu fire miktarı da gözetilerek sanığa teslim edilen pik demirin tamamen işlenip katılana iade edilip edilmediğine ilişkin rapor düzenlettirildikten sonra sanıkların hukuki durumunun takdir ve tayini gerekirken eksik inceleme ile hüküm kurulması,
+Kanuna aykırı olup, katılan vekilinin sübuta dair temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 10/09/2019 tarihinde oybirliğiyle karar verildi.
