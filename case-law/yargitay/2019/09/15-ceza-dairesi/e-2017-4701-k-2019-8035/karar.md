@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/4701 E. , 2019/8035 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat (ayrı ayrı)
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, katılan ...'in imzasını taklit etmek suretiyle, Garanti Bankası A.Ş ... Şubesine ait; ... numaralı, 30/05/2010 keşide tarihli 12500 TL bedelli; ... numaralı, 30/06/2010 keşide tarihli 12500 TL bedelli; ... numaralı, 25/04/2010 keşide tarihli, 16000 TL bedelli, ... numaralı, 25/05/2010 keşide tarihli, 16000 TL bedelli ve ... numaralı, 25/06/2010 keşide tarihli 16000 TL bedelli beş adet çeki şikayetçi ... adına sahte olarak düzenlediği ve ... A.Ş'den almış olduğu iplikler karşılığında çekleri verdiği, çeklerin bankaya ibrazı ile karşılıklarının bulunmadığı ve bu suretle sanığın nitelikli dolandırıcılık suçunu işlediği iddia olunan olayda: sanığın savunması, katılan ve tanık beyanı, ekspertiz raporuna ve dosya kapsamına göre; suça konu çeklerin arka yüzlerinde 1. cirantaya ait imza dışında çeklerdeki diğer yazı ve imzaların sanığa ait olmadığının tespiti ve çeklerin sahte olarak sanık tarafından düzenlendiğine veya sahte olduğunun bilerek kullanıldığına ilişkin olarak cezalandırılmasını gerektirir yeterlilikte her tür kuşkudan uzak kesin ve inandırıcı delil elde edilemediği gerekçelerine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin suçun sübutuna ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 10/09/2019 tarihinde oybirliğiyle karar verildi.
