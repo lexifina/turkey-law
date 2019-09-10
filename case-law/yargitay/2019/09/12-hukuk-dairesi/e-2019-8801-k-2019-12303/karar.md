@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2019/8801 E. , 2019/12303 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davalı ... tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Yargıtay ilamında belirtilen bozma sebepleri çerçevesinde işlem yapılarak karar verilmiş, bozma ile kesinleşen hususların yeniden temyiz sebebi yapılmasına usul hükümleri elvermemiş bulunmasına ve temyiz edilen kararda yazılı gerekçelere göre yerinde olmayan temyiz itirazlarının reddiyle bozma gereğine ve usule uygun mahkeme kararının İİK'nin 366. ve HUMK'nin 438. maddeleri uyarınca ONANMASINA, davalı vekili Av....’in temyiz talebinde hukuki yararının bulunmadığı ve temyiz talebinin kötü niyetle yapıldığı anlaşıldığından HMK'nun 368. maddesi yollaması ile aynı kanunun 329. maddesi uyarınca temyiz eden davalı vekili Av....’in takdiren 3.000,00 TL disiplin para cezası ile (CEZALANDIRILMASINA) para cezasının mahal mahkemesince yerine getirilmesine, 10/09/2019 gününde oy birliğiyle karar verildi.
