@@ -1,0 +1,8 @@
+19. Hukuk Dairesi 2018/900 E. , 2019/4266 K.
+
+"İçtihat Metni"Davacı ...Piliç Gıda Taşımacılık ve Turizm San. Ltd. Şti. vek. Av. ... ile temlik alan davalı ... Yönetim A.Ş vek. Av. ... aralarındaki menfi tespit davası hakkında ... Asliye 2. Ticaret Mahkemesi’nden verilen 2017/904 esas ve 2017/1373 karar sayılı 07.12.2017 tarihli hükmün temlik alan davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Dairemizin 24.06.2019 tarihli daire eksikliğin giderilmesi talebini içeren yazıda, dava konusu alacağın davalı ...Yön. AŞ'ye (eski ünvan Standard Varlık Yön. AŞ) temlik edildiğini gösteren dosya içindeki belgelerde davaya konu ... İcra Dairesi'nin 2012/11290 sayılı takip dosyası veya .... Asliye Ticaret Mahkemesi 2012/599 sayılı dosya numaralarının bulunmadığı belirtilerek bu dosya numaralarından birini gösteren temlik belgesinin eklenmesi istenmiş, 02.07.2019 elektronik imza tarihli cevabi yazıda, temlik belgesinin ibraz edildiği belirtilmiş ise de; ekli belgedeki listede, dava konusu alacağın ... AŞ’den ... Yön. AŞ’ye temlik edildiğini gösteren belgenin bulunmadığı anlaşılmıştır.
+Dava konusu alacağın davalı ... Yön. AŞ'ye (eski ünvan ...Yön. AŞ) temlik edildiğine ilişkin belgelere dosya içerisinde rastlanılmadığından, heyetçe incelenmesine gerek görülen davaya konu ...İcra Dairesi'nin 2012/11290 sayılı takip dosyasındaki alacağın temlik edildiğini gösteren listenin onaylı ve okunaklı örneğinin birlikte gönderilmesi, ilgili belgenin bulunmaması halinde bu durumun tespit edilerek dosyanın iade edilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 10/09/2019 gününde oybirliğiyle karar verildi.
