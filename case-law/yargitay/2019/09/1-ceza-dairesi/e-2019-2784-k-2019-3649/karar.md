@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2019/2784 E. , 2019/3649 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Kasten öldürme, kasten öldürmeye yardım
+HÜKÜM : ... 2. Ağır Ceza Mahkemesinin 03/04/2018 tarih ve 2016/330 esas, 2018/114 karar sayılı ilamı ile sanık ... hakkında kasten öldürme suçundan TCK'nin 81/1, 53, 63. maddeleri uyarınca müebbet hapis cezası, sanık ... hakkında kasten öldürmeye yardım suçundan TCK'nin 81/1, 39/2-a maddesi delaletiyle 39/1, 62/1, 53, 63, 54. maddeleri uyarınca 8 yıl 4 ay hapis cezası, sanıklar müdafileri, katılanlar ..., Coşkun ... vekili ve kasten öldürme suçu yönünden re'sen istinafı üzerine istinaf başvurusunun esastan reddine dair.
+
+TÜRK MİLLETİ ADINA
+
+696 sayılı Kanun Hükmünde Kararnamenin 100. maddesi ile değişik 5271 sayılı CMK’nin 299. maddesi uyarınca sanıklar... müdafilerinin duruşmalı inceleme taleplerinin takdiren REDDİNE karar verilmiştir.
+Sanık ... hakkında maktul ...’ye karşı kasten öldürme, sanık ... hakkında maktul ...’ye karşı kasten öldürmeye yardım etme suçlarından kurulan mahkumiyet hükümlerinin sanıklar müdafileri tarafından temyiz edilmesi üzerine yapılan incelemede; ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin vermiş olduğu 27.09.2018 tarih ve 2018/2684 esas, 2018/2304 K. sayılı kararında isabetsizlik görülmemiş olduğundan, sanıklar müdafilerinin sanık ... açısından eksik incelemeye, haksız tahrik ve takdiri indirim nedenlerinin uygulanması gerektiğine, sanık ... hakkında sübuta, eksik incelemeye, sanıkların beraat etmeleri gerektiğine yönelen ve yerinde görülmeyen sair temyiz itirazlarının 5271 sayılı CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE, aynı Kanunun 304/1. maddesi uyarınca dosyanın ... 2. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise ... Bölge Adliye Mahkemesi 1.Ceza Dairesine gönderilmek dosyanın ... 2. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise ... Bölge Adliye Mahkemesi 1.Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, sanıklar hakkında tayin olunan ceza miktarı ile tutuklu kaldığı süre dikkate alınarak sanıklar müdafilerinin tahliye taleplerinin REDDİNE, 10/09/2019 gününde oy birliği ile karar verildi.
