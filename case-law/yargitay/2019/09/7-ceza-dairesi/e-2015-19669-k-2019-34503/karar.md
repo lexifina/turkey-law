@@ -1,0 +1,19 @@
+7. Ceza Dairesi 2015/19669 E. , 2019/34503 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Sanık ... hakkında beraat; sanık ... hakkında hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Katılan ... İdaresi adına ... vekilinin temyiz isteminin incelenmesinde;
+Suç tarihi ve ele geçen eşyanın niteliğine göre, suçtan doğrudan zarar görmeyen ... İdaresi'nin davaya katılma ve hükmü temyize yetkisi bulunmadığı gibi katılmasına karar verilmesi de hükmü temyiz yetkisi vermeyeceğinden, ... İdaresi adına ... vekilinin vaki temyiz talebinin 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi gereğince REDDİNE,
+II) O yer Cumhuriyet Savcısının temyiz isteminin incelenmesinde;
+12/01/2012 tarihinde karar verilen hükmü 1412 sayılı CMUK'nun 310/3'te belirtilen 1 aylık yasal süresinden sonra 22/02/2012 tarihinde temyiz etmiş bulunan o yer Cumhuriyet Savcısının temyiz talebinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 317. maddesi uyarınca REDDİNE,
+III) Sanık ...'ın temyiz isteminin incelenmesinde;
+Suç tarihi ve suça konu eşyanın niteliğine göre, sanığın 5752 sayılı Yasa ile değişik 4733 sayılı Yasanın 8/4. fıkrası uyarınca cezalandırılması gerektiği anlaşılarak yapılan incelemede;
+Dairemizce de kabul gören Yargıtay Ceza Genel Kurulu'nun 08.04.2014 tarihli ve 2013/7-591 Esas, 2014/171 Karar sayılı kararında ayrıntıları belirtildiği gibi; suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işleniş yer ve zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özellikler birlikte değerlendirilip, sanığın eylemlerini bir suç işleme kararının icrası kapsamında gerçekleştirip gerçekleştirmediği ve hakkında TCK'nun 43. maddesinin uygulanıp uygulanmayacağı hususlarının tartışılarak belirlenmesi bakımından;
+Temyiz incelenmesine konu bu dosyaya ilişkin suç tarihinin 06/01/2011, iddianame düzenleme tarihinin ise 29/06/2011 olduğu,
+UYAP'tan yapılan kontrolde daha önce Dairemizin 07.05.2015 tarihli ve 2014/23480 Esas, 2015/14841 Karar sayılı ilamı ile bozulmasına karar verilen ve halen derdest olan Ankara 42. Asliye Ceza Mahkemesi'nin 2018/119 Esas sayılı dosyasında suç tarihinin 01.04.2011, iddianame düzenleme tarihinin ise 30.06.2011 olduğu,
+UYAP'tan yapılan kontrolde daha önce Dairemizin 20.11.2017 tarihli ve 2017/10298 Esas, 2017/9478 Karar sayılı ilamı ile onanmasına karar verilerek kesinleşen Ankara 1. Asliye Ceza Mahkemesi'nin 2011/396 Esas, 2014/1609 Karar sayılı dosyasında suç tarihinin 15.12.2010, iddianame düzenleme tarihinin ise 06.04.2011 olduğu,
+Bu dosyalardaki eylemlerin benzer suç vasfına yönelik olduğu gözetilerek suç tarihine ve işlenen suçun niteliğine göre adı geçen sanığın eylemlerinin TCK'nun 43. maddesi kapsamında zincirleme biçimde kaçakçılık suçunu oluşturup oluşturmadığının takdir ve değerlendirilmesi bakımından dosyaların incelenmesi, derdest dosyaların gerektiğinde birleştirilmesi, kesinleşen dosyanın aslı ya da onaylı örneğinin dosya arasına alınması, eylemlerin TCK'nun 43. maddesi kapsamında kaldığı kabul edilmesi halinde kesinleşen karar yönünden mahsubun düşünülmesi ve sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanık ...'ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 10/09/2019 tarihinde oy birliğiyle karar verildi.
