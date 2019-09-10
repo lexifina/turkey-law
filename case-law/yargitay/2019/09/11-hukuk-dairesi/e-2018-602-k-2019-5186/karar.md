@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2018/602 E. , 2019/5186 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Bakırköy (Kapatılan) 2. Fikri ve Sınaî Haklar Hukuk Mahkemesi'nce verilen 13/01/2016 gün ve 2014/193 - 2016/3 sayılı kararı onayan Daire'nin 22/11/2017 gün ve 2016/3414 - 2017/6430 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, davacı şirket adına tescilli 2013/103036 sayılı Thermoset, 2009/37279 sayılı Külsan Thermoset, 2009/37280 sayılı Thermoset markalarına yönelik davalı tarafın kullanımının marka hakkına tecavüz olduğunun tespitine, men'ine, ürünlere ve üretim araçlarına el konulmasına, üretim ve satımının engellenmesine, kararın kesinleştikten sonra ilanına ve haksız rekabet olduğuna karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece iddia, savunma ve tüm dosya kapsamına göre, "Thermoset"’ kelimesinin mutfak malzemesi üretiminde ilgili ürünlerin cinsini belirtmek için kullanılması 556 sayılı KHK 12. maddesi kapsamında bir kullanım olarak değerlendirileceği, davalının Thermoset ibaresini Nazen markasının yanında kullandığı bu kullanımlarda kırılmaz mutfak malzemesini nitelendirmek için thermoset ibaresine yer verildiği internet sitesinde ve tanıtım evrakında da kelime anlamına ilişkin açıklamalarda bulunarak kullanımın ürünlerin cinsini belirtmek amacıyla olduğu, bu kullanımın dürüst kullanım olduğu, bu nedenle davacının asıl markası olan "NAZEN" ibaresinin yanında thermoset ibaresinin kullanılması markasal kullanım olmadığı ve dürüstlük kapsamında kaldığı gerekçesiyle, davanın reddine dair verilen kararın davacı vekili tarafından temyizi üzerine karar Dairemizce onanmıştır.
+Davacı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 17,10 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 389,49 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine'ye gelir kaydedilmesine, 10/09/2019 tarihinde oybirliğiyle karar verildi.
