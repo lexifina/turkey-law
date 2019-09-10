@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2019/10515 E. , 2019/10233 K.
+
+"İçtihat Metni" Kişiyi hürriyetinden yoksun kılma suçundan sanık ... hakkında 28.09.2015 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nın 109/1, 109/3-f maddeleri ve fıkraları uyarınca mahkumiyetine dair; ADANA 5. Asliye Ceza Mahkemesinin 06.07.2017 gün ve 2017/188 esas, 2017/377 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık ve müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Kişiyi hürriyetinden yoksun kılma suçundan verilen mahkumiyet kararının katılan vekili tarafından temyiz edildiği, ancak tebliğnamenin bu hususa ilişkin görüş içermediği anlaşılmakla; belirtilen konuda ek tebliğname düzenlendikten sonra incelenmek üzere gönderilmesi kaydıyla dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.09.2019 gününde oybirliğiyle karar verildi.
