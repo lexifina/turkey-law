@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2019/5790 E. , 2019/7831 K.
+
+"İçtihat Metni"
+Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Ankara 33. Ağır Ceza Mahkemesiyle Osmaniye 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Ankara 33. Ağır Ceza Mahkemesinin 03/05/2019 tarih ve 2019/547 Esas, 2019/134 Karar sayılı yetkisizlik kararı vererek dava dosyasını Osmaniye 1. Ağır Ceza Mahkemesine gönderdiği, Osmaniye 1. Ağır Ceza Mahkemesinin 28/06/2019 tarih ve 2019/433 Esas, 2019/392 Karar sayılı yetkisizlik kararı ile Düzce Ağır Ceza Mahkemesinin yetkili olduğu belirtildiği, dosyanın Düzce yerine Dairemize gönderildiği, Düzce Ağır Ceza Mahkemesince usulüne uygun verilen bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 10/09/2019 tarihinde oy birliğiyle karar verildi.
