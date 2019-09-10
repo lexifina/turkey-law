@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/13219 E. , 2019/8074 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62, 53, 52 maddeleri uyarınca mahkumiyet
+
+Hizmet nedeni ile güveni kötüye kullanma suçundan sanık hakkında verilen mahkumiyet hükmü sanık müdafii tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanığın katılan şirket ile yapmış olduğu finansal kiralama sözleşmesi gereğince kendisine teslim edilen 1 adet Finger Joint Ekleme makinesinin kira bedellerini ödemediği, yasal süresi içinde katılan şirkete iade etmeyerek hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia edilen olayda; atılı suçun oluşması için malların teslimine dair ihtarın sanığa ulaşması gerektiği, Beşiktaş ... Noterliğinin 26.05.2010 tarih 16903 yevmiye numaralı ihtarnamenin sanığa tebliğ edildiğine ilişkin tebliğ belgesinin dosya kapsamında bulunmadığı anlaşılmakla, bahse konu ihtarnamenin sanığa tebliğ edilip edilmediğinin tespit edilmesi, sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kabule göre;
+Suç tarihinde yürürlükte bulunan mülga 3226 sayılı Finansal Kiralama Kanunundaki sözleşmeden doğan davaların ticari dava niteliğinde bulunduğu yönündeki 31. madde hükmüne benzer bir düzenlemenin inceleme tarihinde yürürlükte bulunan 6361 sayılı Finansal Kiralama, Faktoring ve Finansman Şirketleri Kanunu’nda yer almaması ve finansal kiralama sözleşmesinin tarafı konumunda bulunan sanığın kira konusu aracı ticari bir işletmenin faaliyetleri çerçevesinde kiralamamış olduğunun anlaşılması karşısında; 02.12.2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı Kanun'un 253. maddesinin 3. fıkrasında yer alan düzenleme de nazara alınarak eylemin, 5237 sayılı TCK'nın 155/1. maddesinde düzenlenen ve uzlaşma kapsamında kalan güveni kötüye kullanma suçunu oluşturduğu halde yazılı şekilde TCK'nın 155/2. maddesi gereğince mahkûmiyet hükmü kurulması,
+Bozmayı gerektirmiş olup, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün BOZULMASINA, 10/09/2019 tarihinde oybirliğiyle karar verildi.
