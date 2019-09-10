@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/12403 E. , 2019/8075 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Bedelsiz senedi kullanma
+HÜKÜM : Beraat (ayrı ayrı)
+
+Bedelsiz senedi kullanma suçundan sanıkların beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıkların, kendilerine ait fındık bahçesinin satışı hususunda 201.000 TL bedelle katılanla anlaştıkları, katılanın 20.000 TL peşin, 100.000 TL ve 81.000 TL bedelli 2 adet senedi sanıklara verdiği, sanık ...'ın taşınmazın satışından vazgeçtiğini, verilen 20.000 TL peşinatı iade ettiğini ve senetleri yırtıp attıklarını beyan ettiği, sanıkların 14/01/2013 tarihinde Bulancak İcra Müdürlüğü'nün 2013/34 sayılı dosyası ile ilgili senetlere dayalı icra takibi başlatıldığını, senetlerin üzerinde "malen" kaydının bulunduğunu ve bu kaydın ilgili taşınmazın satışı konusunda yapılan anlaşmaya delaleten konulduğunu, sanıkların bedelsiz kalan senetleri icraya koymak suretiyle üzerine atılı suçu işledikleri iddia edilen olayda; katılan vekilinin temyiz dilekçesinde tanıklardan ... ile katılan arasındaki husumet nedeniyle suç duyurusunda bulunulduğu, Bulancak Cumhuriyet Başsavcılığının 2013/2220 hazırlık numarası ile devam ettiğini ileri sürmesi karşısında dosyanın getirtilerek incelenmesi, ayrıca katılan tarafından sanık ... aleyhine Bulancak Asliye Hukuk Mahkemesi 2013/15 E. sayı ile açılan menfi tespit davası dosyasının celp edilerek incelenmesi, onaylı bir örneğin dosya arasına alınması tüm deliller toplandıktan sonra birlikte değerlendirilerek sanıkların hukuki durumlarının tayin ve tespiti gerekirken eksik inceleme ve araştırma sonucu yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 10/09/2019 tarihinde oy birliğiyle karar verildi.
