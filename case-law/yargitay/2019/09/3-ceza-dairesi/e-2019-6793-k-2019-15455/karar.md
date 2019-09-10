@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2019/6793 E. , 2019/15455 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Yargıtay incelemesine tabi olacak ve kesinleşmesi halinde infaza verilecek olan hükmün, açıklanmasına karar verilen yeni hüküm olduğu, bu nedenle kararın dayandığı tüm kanıtların, bu kanıtlara göre ulaşılan sonuçların, iddia, savunma, tanık anlatımları ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eyleminin ve yüklenen suçun unsurlarının nelerden ibaret olduğunun, hangi gerekçeyle hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması ve bu şekilde cezanın şahsileştirilmesi gerekirken, açıklanan ilkelere uyulmadan ve yeterli gerekçe gösterilmeden, yazılı şekilde hüküm kurulmak suretiyle Anayasa'nın 141. ve 5271 sayılı CMK'nin 34 ve 223, 230. maddelerine aykırı davranılması,
+2) Haksız tahrik oluşturan eylemin haksızlık içeriğine göre TCK'nin 3. maddesi uyarınca orantılılık ilkesi gözetilerek sanığın cezasından TCK'nin 29. maddesi gereğince (1/4) oranında indirime gidilmesi gerekirken (1/2) oranında indirim yapılarak eksik ceza tayin edilmesi,
+3) Adli tıp kriterleri açısından kemik kırıklarının hayat fonksiyonlarına etkisinin hafif (1) ila ağır (6) derece şeklinde sınıflandırılması ve 5237 sayılı TCK'nin 87/3. maddesinde kemik kırığının hayat fonksiyonlarına etkisine göre cezanın en fazla (1/2) oranında artırılmasının öngörülmüş olması karşısında, katılan hakkında düzenlenen adli raporda vücudundaki kemik kırığının hayat fonksiyonlarına etkisinin hafif (1.) derece olduğunun belirtilmesine rağmen, TCK'nin 3. maddesine göre orantılılık ilkesine aykırı olarak sanığın cezasında (1/3) oranında artırım yapılması suretiyle fazla ceza tayini,
+4) Kabule göre, sanık hakkında 5237 sayılı TCK'nin 86/1, 87/3, 29. maddeleri gereği hükmolunan “8 ay” hapis cezasından 62. maddesi gereğince (1/6) oranında indirim yapılırken hesap hatası yapılarak “6 ay 20 gün hapis cezası” yerine “6 ay” hapis cezası ile cezalandırılmasına karar verilmesi suretiyle sanık hakkında eksik ceza tayini,
+5) Gerekçeli karar başlığında hakkındaki hüküm açıklanan sanık ...'ya ait açık kimlik bilgileri yerine, infazda karışıklığa neden olacak şekilde, aynı kararla hakkında hükmün açıklanmasının geri bırakılması kararı verilen ...'e ait kimlik bilgilerinin yazılması,
+6) Katılan ...'in açık kimlik bilgilerine gerekçeli karar başlığında yer verilmeyerek 5271 sayılı CMK'nin 232/2-b maddesine aykırı davranılması,
+7) Kısa süreli hapis cezası ertelenen sanık hakkında 5237 sayılı TCK'nin 53/4. maddesi uyarınca TCK'nin 53/1. maddesinde öngörülen hak yoksunluklarına hükmolunamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, üst Cumhuriyet savcısının temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 10.09.2019 tarihinde oy birliğiyle karar verildi.
