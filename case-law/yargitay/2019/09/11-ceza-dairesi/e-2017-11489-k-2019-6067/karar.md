@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2017/11489 E. , 2019/6067 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Beraat
+
+1-Sanığın katılan adına sahte GSM abonelik sözleşmesi düzenlediği iddiasıyla açılan kamu davasında; sözleşmenin sanığa ait iş yerinde düzenlendiği, bilirkişi raporuna göre sözleşmedeki abone adına atılı imzaların katılana ait olmadığının tespit edildiği ve elde edilen menfaatin sanığa ait olduğu, bu nedenle yüklenen suçun sübut bulduğu gözetilerek; hükümden önce 19.02.2014 tarih ve 28918 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 6518 sayılı Kanun’un 104 ve 105. maddeleri ile değişik 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan 56. maddesinin 4. fıkrasındaki "Kişinin bilgisi ve rızası dışında işletmeci veya adına iş yapan temsilci tarafından abonelik tesisi, işlemi veya elektronik kimlik bilgisini haiz cihazların kayıt işlemi yapılamaz ve yaptırılamaz ve bunlar kullanılamaz." ve 5. fıkrasındaki "Gerçeğe aykırı evrak düzenlemek veya değiştirmek suretiyle kişinin bilgi ve rızası dışında tesis edilmiş olan abonelikler kullanılamaz." hükmü karşısında; özel hüküm niteliğinde bulunan 5809 sayılı Elektronik Haberleşme Kanunu'nun 56. maddesindeki düzenleme de gözetilip sanığa ön ödeme önerisinde bulunularak sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken yetersiz gerekçe ile sanığın beraatine karar verilmesi,
+2-Kabule göre; kamu davasına katılmasına karar verilen ...’nin sıfatının, gerekçeli karar başlığında “müşteki” olarak yanlış gösterilmesi,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 10.09.2019 tarihinde oy birliğiyle karar verildi.
