@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2019/6002 E. , 2019/7863 K.
+
+"İçtihat Metni"
+4733 sayılı Kanuna muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Gaziosmanpaşa 1. Asliye Ceza Mahkemesiyle Avanos Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Gaziosmanpaşa 1. Asliye Ceza Mahkemesinin 2019/529 Esas sayılı davası ile Avanos Asliye Ceza Mahkemesinin 2017/571 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın Avanos Asliye Ceza Mahkemesinin dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 10/09/2019 tarihinde oy birliğiyle karar verildi.
