@@ -1,0 +1,16 @@
+8. Hukuk Dairesi 2018/13759 E. , 2019/7242 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+ASIL DAVADA DAVACI : ...
+ASIL DAVADA DAVALILAR : ...
+BİRLEŞEN DAVADA DAVACI:
+BİRLEŞEN DAVADA DAVALI: ...
+BİR DAVADA DAVACILAR: ...
+BİR DAVADA DAVALILAR: ...
+DAVA TÜRÜ : Muhdesatın Tespiti, Alacak, Ecrimisil, Elatmanın Önlenmesi Ve Yıkım
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonucunda Mahkemece verilen davanın asıl dava yönünden kısmen kabulüne, kısmen reddine birleşen 2011/104 Esas sayılı dosya yönünden kısmen kabulüne, kısmen reddine ve birleşen 2011/307 Esas sayılı dava yönünden de davanın reddine dair kararın bir kısım davalılar -karşı davacılar vekili tarafından temyiz edilmesi üzerine Dairenin 24.04.2018 tarihli ve 2015/20358 Esas, 2018/11525 Karar sayılı ilamı ile onanmasına karar verilmişti. Asıl dava bir kısım davalılar birleşen İstanbul 20. Asliye Hukuk Mahkemesinin 2011/307 Esas sayılı dosya davacılar vekili, asıl ve birleşen Sarıyer 1. Asliye Hukuk Mahkemesinin 2011/104 Esas sayılı dosya davacılar vekili tarafından süresinde kararın düzeltilmesi istenmiş olmakla dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Dosya muhtevasına, dava evrakı ile tutanaklar münderecatına ve Yargıtay ilâmında açıklanan gerektirici sebeplere göre yerinde olmayan ve HUMK'un 440. maddesinde yazılı hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, anılan Kanunun 442. maddesi uyarınca (6100 Sayılı HMK'nin Geçici 3. maddesi gereğince 1086 Sayılı HUMK'un 427 ila 454. maddeleri yürürlükte bulunduğundan) takdiren 370,00 TL para cezasının karar düzeltme isteyenden alınmasına, 74,80 TL peşin harcın red harcına mahsubu ile kalan 17,70 TL'nin karar düzeltme isteyenden alınmasına, 10.09.2019 tarihinde oy birliğiyle karar verildi.
