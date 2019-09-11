@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2018/546 E. , 2019/5258 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Ankara 2. Fikri ve Sınaî Haklar Hukuk Mahkemesi'nce verilen 23/12/2015 gün ve 2015/143 - 2015/423 sayılı kararı süreden reddeden-onayan Daire'nin 27/09/2017 gün ve 2016/2277 - 2017/4811 sayılı kararı aleyhinde davalı TPMK vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin “AYGAZ” ibareli 4, 6 ve 39. sınıf ürün ve hizmetleri de içeren tanınmış markaların sahibi olduğunu, davalının müvekkili markalarıyla iltibas yaratacak, onların tanınmışlığından haksız yarar sağlayacak ve ayırt edici karakterini zedeleyecek nitelikteki 2013/28979 başvuru numaralı, "asturkay gaz şekil" ibareli, 4, 6 ve 39. sınıftaki ürün ve hizmetleri içeren kötüniyetli marka tescil başvurusunda bulunduğunu, başvuruya itiraz ettiklerini, YİDK tarafından itirazının reddedildiğini, ürün ve hizmet sınıflarının aynı olduğunu, markaların benzer olduğunu ileri sürerek hukuka aykırı kurum kararının iptaline ve davalı adına tescil olunan markanın hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
+Davalılar davanın reddini savunmuştur.
+Mahkemece iddia, savunma ve tüm dosya kapsamına göre davanın kabulüne dair verilen karar davalılar vekillerinin temyizi üzerine davalı TPMK vekilinin temyiz isteminin süre yönünden reddine, diğer davalı vekilinin temyiz isteminin esastan reddi ile kararın onanmasına Dairece karar verilmiştir.
+Davalı TPMK vekili bu kez karar düzeltme talebinde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere, davalı TPMK vekili tarafından ileri sürülen 13.01.2016 tarihli temyiz dilekçesine dosya içinde ve elektronik ortamda rastlanmamasına, temyiz dilekçesinin yasal süre sonrasında 25.01.2016 tarihinde verilmiş olmasına göre, davalı TPMK vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı TPMK vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 27,10 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 389,49 TL para cezasının karar düzeltilmesini isteyen davalı TPMK'dan alınarak Hazine'ye gelir kaydedilmesine, 11/09/2019 tarihinde oybirliğiyle karar verildi.
