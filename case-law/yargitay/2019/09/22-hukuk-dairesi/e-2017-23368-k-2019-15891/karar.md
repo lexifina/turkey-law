@@ -1,0 +1,14 @@
+22. Hukuk Dairesi 2017/23368 E. , 2019/15891 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi taraf vekillerince istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davalı- Karşı Davacı temyizi yönünden;
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere göre, yerinde bulunmayan ve sebepleri bildirilmiş olmayan bozma isteğinin reddiyle usul ve kanuna uygun olan hükmün ONANMASINA,
+Davacı- Karşı Davalı temyizi yönünden;
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davacı-karşı davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+İşe iade davası ile tespit edilen en çok dört aya kadar boşta geçen süreye ait ücret ve diğer haklar için 4857 sayılı Kanun'un 34'üncü maddesinde sözü edilen özel faiz türü uygulanmalıdır. 4857 sayılı İş Kanunu'nun 34. maddesinin ilk fıkrasının son cümlesinde “Gününde ödenmeyen ücretler için mevduata uygulanan en yüksek faiz oranı uygulanır.” hükmü düzenlenmiş olup buna göre boşta geçen süre ücreti alacağına mevduata uygulanan en yüksek faiz oranı uygulanmalı, ancak işe başlatmama tazminatı niteliği itibarıyla tazminat olduğundan uygulanması gereken faiz, yasal faiz olmalıdır.
+Somut uyuşmazlıkta davacı, dava dilekçesinde işe başlatmama tazminatı ve boşta geçen süre ücreti bakımından dava tarihinden itibaren yasal faiz uygulanmasını talep etmiş, Mahkemece ise alacaklara faiz işletilmeden hüküm kurulduğu görülmüştür. Buna göre, boşta geçen süre ücreti bakımından taleple bağlı kalınması suretiyle, yasal faiz oranını geçmemek üzere mevduata uygulanan en yüksek faiz oranı uygulanmalı, işe başlatmama tazminatı niteliği itibarıyla tazminat olduğundan yasal faiz işletilmelidir. Mahkemece bu husus gözetilmeden karar verilmiş olması hatalı olup bozma nedenidir. Ancak bu yanlışlığın düzeltilmesi yeniden yargılamayı gerektirmediğinden, hüküm düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenle temyize konu kararın 1 numaralı hüküm fıkrası tamamen çıkartılarak yerine "1-Asıl dava davacısı ...'ün davasının KISMEN KABULÜ ile; 16.133,37 TL/NET işe başlatmama tazminatının yasal faizi ile birlikte ve 10.567,00 TL/NET boşta geçen süre tazminatının yasal faiz oranını geçmemek üzere mevduata uygulanan en yüksek faizi ile birlikte davalı ... ... Sağlık Kompleksi Ltd.Şti ... Hastanesi'nden alınarak davacıya verilmesine, " rakam ve sözcüklerinin yazılmasına, hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istek halinde davacı-karşı davalıya iadesine, aşağıda yazılı temyiz giderinin temyiz edenlerden davalı-karşı davacıya yükletilmesine, 11.09.2019 gününde oybirliğiyle karar verildi.
