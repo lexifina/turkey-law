@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2019/9053 E. , 2019/12473 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İİK' nun 134/8. maddesinde; "İhalenin feshini şikayet yolu ile talep eden ilgili, vaki yolsuzluk neticesinde kendi menfaatlerinin muhtel olduğunu ispata mecburdur" düzenlemesi yer almaktadır.
+Somut olayda, ihalenin feshi isteminde bulunulan taşınmazın muhammen bedelinin 130.000 TL, satış bedelinin ise 160.000 TL olduğu ve dolayısıyla satış bedelinin, taşınmazın muhammen bedelinin üzerinde olduğu anlaşılmaktadır.
+Yerleşik Yargıtay uygulamasına göre, satış bedelinin, muhammen bedelin üzerinde olması halinde, ihalede zarar unsurunun gerçekleşmediğinin kabulü gerekir. Bu durumda, şikayetçilerin ihalenin feshini istemekte hukuki yararları bulunmayıp istemin reddi gerekir.
+Ancak İİK'nun 134. maddesinin ikinci fıkrasının son cümlesinde işin esasına girilmeden ihalenin feshi talebinin reddi halinde şikayetçi aleyhine para cezasına hükmedilemeyeceği öngörülmektedir.
+O halde ihalenin feshi isteminin zarar unsuru yokluğu nedeniyle işin esasına girilmeden reddi gerektiğinden, mahkemece para cezasına hükmedilmesi isabetsiz olup, mahkeme kararının belirtilen nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Borçluların temyiz itirazlarının kısmen kabulü ile ... 6. İcra Hukuk Mahkemesi'nin 16.04.2019 tarih ve 2019/182 E., 2019/289 K. sayılı kararının hüküm bölümünün 2 nolu bendinde yer alan; "ihale bedelinin %10'u oranındaki 16.000 TL para cezasının davacı taraftan alınarak hazineye gelir kaydına'' ilişkin kısmın karar metninden tamamen çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK'nin 366. ve HUMK’nin 438. maddeleri uyarınca ONANMASINA, mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 11/09/2019 gününde oy birliğiyle karar verildi.
