@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/9791 E. , 2019/10285 K.
+
+"İçtihat Metni" Başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçundan sanık ... hakkında 04.04.2008 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nın 268/1. madde ve fıkrası uyarınca mahkumiyetine dair; KARŞIYAKA 5. Asliye Ceza Mahkemesinin 24.04.2014 gün ve 2014/186 esas, 2014/164 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin hükmün açıklanmasının şartlarının oluşmadığına, verilen idari para cezasının sanık tarafından ödendiğine ve sanığın hasta olduğuna yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 11.09.2019 gününde oybirliğiyle karar verildi.
