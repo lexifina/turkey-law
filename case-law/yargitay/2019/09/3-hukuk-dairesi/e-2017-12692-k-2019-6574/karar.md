@@ -1,0 +1,16 @@
+3. Hukuk Dairesi 2017/12692 E. , 2019/6574 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki kira bedelinin tespiti davasının mahkemece yapılan yargılaması sonucunda, davanın kısmen kabulüne yönelik olarak verilen hükmün, süresi içinde davalı tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı, önceki malik ile davalı arasında 01/06/2013 başlangıç tarihli kira sözleşmesi bulunduğunu, kira bedelinin emsallere göre düşük kaldığını belirterek 01/06/2015 tarihinden itibaren aylık kira bedelinin 3.797TL olarak tespitine karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulü ile davaya konu taşınmazın aylık kira bedelinin 01/06/2015 tarihinden itibaren net 3.469,05TL olarak tespitine karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+1- Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere özellikle delillerin takdirinde isabetsizlik bulunmamasına göre davalının sair temyiz itirazlarının reddi gerekir.
+2- Davalının, vekalet ücreti ve yargılama giderlerine yönelik temyiz itirazlarının incelenmesinde;
+Davalı tarafından ödenen kira bedelinin, Mahkemece hükmedilen kira bedeli ile aynı veya daha fazla olması halinde, davalının, dava açılmasına sebebiyet vermediğinden yargılama giderleri ve vekalet ücreti yönünden sorumlu olmadığının kabulü gerekir. Somut olayda, davalının, kira bedelinin tespiti istenilen dönemde hüküm altına alınan kira bedelini ödediği anlaşılmaktadır. Bu durumda, dava açılmasına sebebiyet vermediğinden yargılama giderleri ve vekalet ücreti yönünden davalı aleyhine hüküm kurulamaz. Bu husus gözetilmeden, davalı aleyhine vekalet ücreti ve yargılama giderine hükmedilmesi usul ve yasaya aykırıdır.
+Ne var ki, bu yanlışlığın giderilmesi, yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması HUMK 438/7 . maddesi hükmü gereğidir.
+SONUÇ: Yukarıda birinci bentte belirtilen nedenle davalının sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenle temyiz olunan hükmün 4. fıkrasında yer alan " Davacı taraf davasını vekille takip ettiğinden karar tarihinde yürürlükte bulunan A.A.Ü.T.ne göre artırılan bir yıllık kira bedeli üzerinden hesap ve taktir edilen 900,00 TL. ücreti vekaletin davalıdan alınıp davacıya verilmesine" ibaresi çıkarılarak, yerine "davalı davanın açılmasına sebebiyet vermediğinden davacı lehine vekalet ücreti takdirine yer olmadığına" ifadesinin yazılmasına; hükmün 6. fıkrasında yer alan " Davacı tarafından 44,60 TL harç, 60,00 TL tebligat gideri, 9,00 TL müzekkere gideri ve 400,00 TL bilirkişi ücreti olmak üzere yapılan yargılama masrafları toplamı 513,60 TL dan davanın kabul ve red oranı göz önüne alınarak toplam 189,30 TL'nın davalıdan alınarak davacıya verilmesine," ibaresi çıkarılarak, yerine "yargılama giderlerinin davacı üzerinde bırakılmasına" ifadesinin yazılması suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA, ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun Geçici Madde 3 atfıyla 1086 sayılı HUMK'nun 440. maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 11/09/2019 gününde oy birliğiyle karar verildi.
