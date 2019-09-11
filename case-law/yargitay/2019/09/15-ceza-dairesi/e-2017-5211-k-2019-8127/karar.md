@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2017/5211 E. , 2019/8127 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : TCK158/1-f, 62, 52, 53 maddelerinden mahkumiyet
+TCK 204/1, 62, 51 maddelerinden mahkumiyet
+
+Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık ile resmi belgede sahtecilik suçlarından sanığın mahkumiyetine ilişkin hükümler müşteki ... vekili ve sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılandan aldığı fayans karşılığı sanığın, 26/02/2010 tarihli, 16.650 TL miktarlı verdiği çeki banka şubesine ibraz ettiği, çekin sahte olduğunun iddia edildiği olayda;
+1-Müşteki İş Bankası vekilinin temyiz isteminin incelenmesinde;
+Müşteki vekilinin yokluğunda verilen gerekçeli kararı CMK 310/1. maddesinde öngörülen bir haftalık süre geçtikten sonra hükmü temyiz ettiğinden ve tamamen sahte olarak tanzim edilmiş çek kullanılmak suretiyle nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediği iddia olunan sanığa yüklenen suçtan doğrudan doğruya zarar görmediğinden, ...’nın kamu davasına katılma hakkı bulunmadığından ve usulsüz verilmesinden dolayı hukuken geçersiz olan katılma kararının hükmü temyiz etme yetkisi vermeyeceğinden aynı Kanun’un 317. maddesi uyarınca temyiz isteminin REDDİNE;
+2-Sanık müdafiinin temyiz isteminin incelemesinde;
+Tüm dosya kapsamından sanığın üzerine atılı suçu işlediğine yönelik mahkeme kabulünde bir isabetsizlik görülmemiş, 5237 sayılı TCK'nın 158. maddesinin 1. fıkrasının (e), (f), (i) ve (k), (l) bentlerinde sayılan hallerde adli para cezasının tayininde tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde asgari ve bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı kanunun 52. maddesi uyarınca, 20-100 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezasının belirlenmesi gerektiği ve buna göre, haksız menfaat miktarının 16.650 TL, haksız menfaatin iki katının 33.300 TL olduğu dikkate alınarak temel cezanın bu miktardan az olmayacak şekilde belirlenip sanığın 1665 gün adli para cezasıyla cezalandırılmasına ve buna göre artırım-indirim yapılması gerektiği halde kurulan hükümde temel cezanın eksik olarak belirlenmesi suretiyle eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin verilen kararın usul ve yasaya aykırı olduğuna yönelik temyiz itirazının reddiyle hükmün ONANMASINA, 11/09/2019 tarihinde oybirliğiyle karar verildi.
