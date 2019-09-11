@@ -1,0 +1,12 @@
+9. Hukuk Dairesi 2017/11502 E. , 2019/15617 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+YARGITAY KARARI
+
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Mahkemece ihbar tazminatına yasal faiz yerine en yüksek banka mevduat faizi yürütülmesi hatalı olup, bozma nedeni ise de, anılan yanlışlığın düzeltilmesi yeniden yargılamayı gerektirmediğinden hükmün 6100 sayılı HMK’nın geçici 3/2. maddesi yollaması ile HUMK’un 438/7. maddesi uyarınca aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+F) SONUÇ:
+Hüküm fıkrasının 3'üncü paragrafında yer alan “… en yüksek banka mevduat faiz oranıyla..." sözcüklerinin çıkarılarak, yerine “… yasal faizi ile …” sözcüklerinin yazılmasına ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA, Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 28/09/2018 tarih ve 2018/2 E. 2018/8 K. Sayılı İBK. uyarınca onama harcı alınmasına yer olmadığına, nispi temyiz harcının isteği halinde ilgiliye iadesine, 11/09/2019 gününde oybirliğiyle karar verildi.
