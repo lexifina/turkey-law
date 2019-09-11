@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/11786 E. , 2019/8088 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Sanık hakkında hizmet nedeniyle güveni kötüye kullanma suçundan verilen beraat hükmü katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın katılan ...'ın işyeri sahibi olduğu ... Kurye isimli işyerinde çalışmakta olduğu, görev gereği olarak kendisine dağıtılması amacıyla teslim edilen 60 adet gazeteyi önce çöpe attığı, daha sonra da yakmak suretiyle imha ettiğinin iddia edildiği olayda; sanığın gazeteleri işten çıkarılan kişilerin baskı ve tehditleri karşısında yakmak zorunda kaldığını savunması, tanık ...'ün kendilerinin işten çıkarıldığını, yaklaşık altı kişilik bir grup ile sanığın gazete dağıttığı bölgede beklemeye başladıklarını, sanıkla karşılaştıklarında kendileri ile birlikte hareket etmesini istediklerini, ayrıca sanığı araca bindirerek başka semte götürdüklerini, sanığın elindeki gazeteleri yaktığını belirten anlatımları karşısında; sanığın dağıtılmak üzere kendisine teslim edilen gazeteleri kendi iradesiyle yaktığı ve yok ettiğine ilişkin yeterli kanıt olmadığı, aksine sanığın serbest kaldığı anda durumu hemen çalıştığı şirket yetkilisine bildirdiği, kısa bir süre sonra yakılan gazetelerin bedellerini de ödediği, somut olayda atılı suçun yasal unsurlarının oluşmadığı gerekçesine dayanan mahkemenin beraat yönünde kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre katılan vekilinin atılı suçun sübut bulduğuna ilişkin temyiz itirazlarının reddiyle hükmün ONANMASINA, 11/09/2019 tarihinde oybirliği ile karar verildi.
