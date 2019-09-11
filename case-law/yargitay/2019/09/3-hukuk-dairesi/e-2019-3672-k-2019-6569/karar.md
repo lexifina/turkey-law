@@ -1,0 +1,16 @@
+3. Hukuk Dairesi 2019/3672 E. , 2019/6569 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki itirazın iptali ve kiralananın tahliyesi davasının mahkemece yapılan yargılaması sonucunda, davanın usulden reddine yönelik olarak verilen hükmün, süresi içinde davacı tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı, eski malik Kiriş Otelcilik Turizm A.Ş. tarafından kiraya verilen ... ilçesinde kain ... ada 19 parsel nolu taşınmazda bulunan dava konusu bağımsız bölümün davalı tarafından kiracı sıfatıyla kullanılmakta olduğunu, kira sözleşmesinin Tapu Sicil Müdürlüğüne şerh verildiğini, daha sonra dava konusu taşınmazın da bulunduğu ... ada 19 ve 20 parsel nolu taşınmazların tüm bağımsız bölümlerinin davacı şirket tarafından satın alındığını, bu nedenle dava konusu bağımsız bölümü de kapsar şekilde söz konusu parsel üzerinde davacının tek başına mülkiyet hakkını elinde bulundurduğunu, davaya konu meskenin bulunduğu sitenin doğal olarak yöneticisi olduğunu, buna göre ödenmeyen emlak vergisi ve yönetim giderlerinin tahsili için davalı hakkında takip başlattıklarını ancak itiraz üzerine takibin durduğunu, davalı kiracının itirazının haksız ve kötü niyetli olduğunu beyan ederek itirazın iptaline ve kiralananın tahliyesine karar verilmesini talep etmiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, davalı tarafından yetki itirazında bulunulmadığı halde, kiralananın ... Mevkinde bulunduğu, Kat Mülkiyeti Kanununun 33. maddesi uyarınca taşınmazın bulunduğu yer mahkemesinin kesin yetkili olduğu gerekçesiyle yetkisizlik kararı verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Somut olayda uyuşmazlık; mahkemenin kendiliğinden yetkisizlik kararı verip vermeyeceği noktasında toplanmaktadır.
+Yetki itirazında bulunmak için HMK'nun 19/2. maddesi gereğince "Yetkinin kesin olmadığı davalarda, yetki itirazının, cevap dilekçesinde ileri sürülmesi gerekir. Yetki itirazında bulunan taraf, yetkili mahkemeyi, birden fazla yetkili mahkeme varsa seçtiği mahkemeyi bildirir. Aksi takdirde yetki itirazı dikkate alınmaz."
+HMK.nun 19/4.maddesinde; "Yetkinin kesin olmadığı davalarda, davalı, süresi içinde ve usulüne uygun olarak yetki itirazında bulunmazsa, davanın açıldığı mahkeme yetkili hale gelir" hükmü getirilmiştir.
+O halde, somut olayda, uyuşmazlık kira sözleşmesi hükümlerine dayalı olarak yönetim gideri ve emlak vergisi alacaklarının tahsili ve T.B.K' nun 315. maddesine dayalı temerrüt nedeniyle tahliye istemine ilişkin olup kamu düzenine ilişkin kesin bir yetki kuralı olmadığına göre, mahkemece kendiliğinden yetkisizlik kararı verilemeyeceği ortadadır. Mahkemece; bu maddi ve hukuki olgular dikkate alınmaksızın doğrudan yetkisizlik kararı verilmesi usule ve yasaya aykırı olup, bozma nedenidir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün davacı yararına BOZULMASINA, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 11/09/2019 tarihinde oybirliğiyle karar verildi.
