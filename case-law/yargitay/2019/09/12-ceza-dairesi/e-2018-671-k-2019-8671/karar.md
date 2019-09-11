@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2018/671 E. , 2019/8671 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 22/3, 62, 53/6, 63. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ... müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Dosya içeriğine göre, sanığın sevk ve idaresindeki 07 plaka sayılı aracı ile Uncalı Caddesi üzerinde dönel kavşaktan sola dönüş yapıp, aynı istikamette seyrettiği sırada, Üniversite Caddesi istikametinden gelmekte olan Batuhan Yavuz idaresindeki 41 plaka sayılı motosiklet ile çarpışması neticesinde, ...’un basit tıbbi müdahale ile giderilemez şekilde yaralandığı, ...’in ise hayatını kaybettiği olayda, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle aynı Kanunun 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, asli kusurlu olarak meydana getirdiği kaza sonucu bir kişinin yaralanmasına, bir kişinin de ölmesine neden olan sanık hakkında, adalet ve hakkaniyet kuralları uyarınca cezada orantılılık ilkesi gözetilerek alt sınırdan uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde hüküm kurularak sanık hakkında eksik cezaya hükmolunması; aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin bilinçli taksir koşullarının oluşmadığına ve sair nedenlere ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 11.09.2019 tarihinde oybirliğiyle karar verildi.
