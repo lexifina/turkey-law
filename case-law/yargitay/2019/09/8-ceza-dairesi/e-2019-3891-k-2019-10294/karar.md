@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2019/3891 E. , 2019/10294 K.
+
+"İçtihat Metni" Kişiyi hürriyetinden yoksun kılma suçundan sanık ... hakkında 15.02.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nın 109/1, 109/3-f maddeleri ve fıkraları uyarınca mahkumiyetine dair; KOCAELİ 1. Ağır Ceza Mahkemesinin 15.02.2011 gün ve 2009/194 esas, 2011/53 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafinin, bir sebebe dayanmayan temyiz itirazı yerinde görülmediğinden reddiyle hükmün ONANMASINA, 11.09.2019 gününde oybirliğiyle karar verildi.
