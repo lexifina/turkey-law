@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2019/3841 E. , 2019/6151 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanıklar müdafiinin yerinde görülmeyen diğer temyiz nedenlerinin reddine, ancak;
+1- 5237 sayılı TCK'nin 43/1. maddesinin uygulanabilmesi için "bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi" gerektiği, 21.11.2007 suç tarihinde sanıkların iş yerinde bu davaya konu ... plaka sayılı çalıntı aracın üzerinde... sayılı plakalar takılı vaziyette sahte motorlu araç trafik ve tescil belgeleri ile Konya 2. Asliye Ceza Mahkemesinin 22.10.2015 tarih 2014/861 Esas sayılı dava dosyasına konu ... plaka sayılı çalıntı aracında ... sayılı sahte plakalar takılmış olarak sahte motorlu araç trafik ve tescil belgeleri ile birlikte ele geçirildiği, Konya 2. Asliye Ceza Mahkemesinin 22.10.2015 tarih 2014/861 Esas 2015/598 Karar sayılı sanıkların ... plaka sayılı çalıntı araca ilişkin belgelerde sahtecilik eylemi nedeniyle verilen mahkumiyet hükmünün kesinleşmesi ve her iki dava dosyasına konu aynı gün ele geçirilen sahte belgelerin farklı tarihlerde düzenlendiğine dair delil bulunmayıp, suçun aynı anda işlendiğinin kabul edilmesi gerekliliği karşısında; zincirleme suç hükümlerinin uygulanamayacağı, ancak belge sayısı ve çeşitliliğinin TCK'nin 61. maddesine göre temel cezanın belirlenmesinde dikkate alınması gerektiği gözetilmeden, yazılı şekilde suçun zincirleme şekilde işlendiğinin kabulü ile temel cezanın TCK'nin 43. maddesi uyarınca artırılması,
+2- Kabule göre de;
+Sanıklar hakkında hükmolunan 2 yıl 1 ay hapis cezasından Konya 2. Asliye Ceza Mahkemesinin 2014/861 esas 2015/598 karar sayılı ilamı ile verilen ve kesinleşen 1 yıl 25 gün hapis cezasının mahsubuna karar verilirken, CMK’nin 232/6 maddesine aykırı olarak tayin edilen sonuç cezanın gösterilmemesi,
+Yasaya aykırı, sanıklar müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden hükümlerin bu sebeplerden dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 11/09/2019 tarihinde oy birliği ile karar verildi.
