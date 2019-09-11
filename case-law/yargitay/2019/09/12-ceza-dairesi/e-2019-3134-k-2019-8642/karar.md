@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/3134 E. , 2019/8642 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK 'nın 179/3-2, 62, 52/2, 50/1-a, 52/1, 52/4. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin kasıt unsurunun oluşmadığına, mahkemenin takdirde yanıldığına, alt sınırdan uzaklaşılmasının isabetsiz olduğuna ilişkin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmolunan 10 ay hapis cezasının bir gün karşılığı 20,00 TL hesabı ile adli para cezasına çevrilmesi sırasında 300 tam gün yerine maddi hata sonucu 225 tam gün yazılması,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, hükmün 3. fıkrasının hükümden çıkarılarak yerine “Sanık hakkında hükmolunun 10 ay hapis cezasının sanığın sosyal ve ekonomik durumu, suçun işlenmesindeki özelliklere göre TCK’nın 50/1-a. maddesi gereğince adli para cezasına çevrilmesine; TCK'nın 52/3. maddesi gereğince adli para cezasının belirlenmesine esas tam gün sayısının 300 tam gün olarak belirlenmesine, TCK'nın 52/2. maddesi gereğince sanığın ekonomik hali göz önünde bulundurularak bir gün karşılığı adli para cezasının takdiren 20 TL hesabıyla 6000 TL adli para cezası ile cezalandırılmasına” ibaresinin eklenmek suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 11.09.2019 tarihinde oybirliğiyle karar verildi.
