@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2019/2779 E. , 2019/12423 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Suç tarihi itibarıyla suçun gece vakti işlenmesi nedeniyle sanık hakkında TCK'nın 143. maddesi uyarınca en fazla 1/3’üne kadar artırım yapılabileceği gözetilmeksizin belirlenen temel ceza üzerinden 1/2 oranında artırım yapılarak fazla ceza tayini kazanılmış hak nedeniyle sonuç ceza değişmediğinden bozma nedeni yapılmamış, 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 8/1. maddesinde yer alan; "Bölge adliye mahkemelerinin, 26.9.2004 tarihli ve 5235 sayılı Adlî Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2 nci maddesi uyarınca Resmî Gazetede ilân edilecek göreve başlama tarihinden önce aleyhine temyiz yoluna başvurulmuş olan kararlar hakkında, kesinleşinceye kadar Ceza Muhakemeleri Usulü Kanununun 322 nci maddesinin dördüncü, beşinci ve altıncı fıkraları hariç olmak üzere, 305 ilâ 326 ncı maddeleri uygulanır" hükmü gereğince, hükmün sanık tarafından temyiz edilmesi üzerine verilen hükmün evvelki hükümle tayin edilmiş olan cezadan daha ağır olamayacağına ilişkin 1172 sayılı CMUK'un 326/son maddesi gereğince uygulama yapılması gereği gözetilmeden 5271 sayılı CMK'nın 283. maddesi ile uygulama yapılması mahallinde düzeltilebilecek yazım hatası kabul edilmiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre sanık ...’in temyiz itirazları yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 12.09.2019 tarihinde oybirliğiyle karar verildi.
