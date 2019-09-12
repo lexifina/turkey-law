@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2019/1912 E. , 2019/4288 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+Bakırköy 18. Ağır Ceza Mahkemesinin 25/02/2019 tarih ve 2018/105 Esas , 2019/113 Karar sayılı ilamı ile yağma suçundan verilen mahkumiyet hükmüne karşı, sanık ... savunmanının CMK 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; İstanbul Bölge Adliye Mahkemesi 9. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 10/04/2019 tarih ve 2019/1291 Esas, 2019/816 Karar sayılı ilamı ile "Sanık hakkında hükmedilen cezanın ikinci kez mükerrir olduğu belirtilmeksizin, mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi ve Hükmün esasını oluşturan kısa kararda ve gerekçeli kararda yargılama giderinin gösterilmemesi suretiyle 5271 sayılı CMK'nin 324/2. maddesine muhalefet edilmesi” eleştirisi ile “İstinaf başvurusunun esastan reddine" karar verildiği, sanık ... savunmanınca usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nın 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... savunmanının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, İstanbul Bölge Adliye Mahkemesi 9. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 10/04/2019 tarih ve 2019/1291 Esas, 2019/816 Karar sayılı esastan red hükmünün tebliğnameye uygun olarak ONANMASINA, dosyanın ilk derece mahkemesine gönderilmesine, 12/09/2019 tarihinde oy birliğiyle karar verildi.
