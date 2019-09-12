@@ -1,0 +1,9 @@
+4. Ceza Dairesi 2015/26542 E. , 2019/13477 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Hakaret
+HÜKÜM : Ceza verilmesine yer olmadığı
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Sanık hakkında Korkuteli Cumhuriyet Başsavcılığı'nın 28.08.2013 havale tarih ve 2013/174 nolu iddianamesiyle, hakaret ve tehdit suçlarından TCK' nın 125/1 ve 106/1-1, 43. maddeleri uyarınca cezalandırılması istemli kamu davasının açıldığı, Korkuteli Sulh Ceza Mahkemesi' nin 2013/219 Esas, 2014/173 sayılı, 29.04.2014 tarihli kararı ile sanık hakkında hakaret suçundan ceza verilmesine yer olmadığına, tehdit suçundan ise hükmün açıklanmasının geri bırakılmasına karar verildiği, üst Cumhuriyet savcısının tehdit suçundan verilen hükmün açıklanmasının geri bırakılmasına kararına itiraz ettiği, üst dereceli Korkuteli Asliye Ceza Mahkemesi'nin itirazı 2014/225 D.İş sayılı kararı ile kabul etmesi üzerine Yerel Mahkemenin tehdit suçu açısından dosyayı Korkuteli Asliye Ceza Mahkemesine, bu mahkemenin de tehdit suçunun alacağı tahsil amacıyla işlenmiş olması gerekçesi ile Antalya 1. Ağır Ceza Mahkemesi'ne gönderdiği ve tehdit suçunun yargılamasının bu mahkeme tarafından yapıldığı, Korkuteli Sulh Ceza Mahkemesi'nin ayrıca tehdit suçuna ilişkin temyiz edilecek hüküm kurmadığı, bu halde katılan ...'in temyizinin hakaret suçundan verilen ceza verilmesine yer olmadığına ilişkin karara ilişkin olduğunun anlaşıldığı,
+Yukarıda izah edilen nedenlerle, temyizin kapsamı ve Yargıtay Büyük Genel Kurulu'nun ceza daireleri arasındaki iş bölümüne dair kararına göre, sanık hakkında, TCK'nın 125/1. maddesinde düzenlenen hakaret suçundan hüküm bulunduğu ve bu nedenle işin incelenmesinin Yüksek 18. Ceza Dairesi'nin görevine girdiği anlaşıldığından, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daire'ye gönderilmesine, 12.09.2019 tarihinde oybirliğiyle karar verildi.
