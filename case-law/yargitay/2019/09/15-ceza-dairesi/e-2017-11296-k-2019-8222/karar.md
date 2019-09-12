@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/11296 E. , 2019/8222 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK’nın 155/2, 62, 52, 51. maddeleri uyarınca mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan, sanık hakkında verilen mahkumiyet hükmü, sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Müştekinin suç tarihinde oturduğu .... Apartmanında kapıcı olan sanığa, bankaya yatırılmak üzere apartman aidatı olarak toplam 300 TL parayı elden verdiği, ancak sanığın müştekiden aldığı parayı apartman yönetimi hesabına yatırmadığı ve bu surette üzerine atılı hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia olunan somut olayda; dosya kapsamı itibariyle sanığın apartman aidatı yatırma görev ve yetkisinin bulunmaması, bu haliyle sanığın eyleminin TCK'nın 155/1. maddesinde düzenlenen güveni kötüye kullanma suçunu oluşturması, bu fıkrada düzenlenen suçun takibinin ise şikayete bağlı olması, suç tarihinin 2011 yılı Ocak ayı ile Nisan ayının sonu olması, müştekinin sanık hakkında suç tarihinden itibaren 6 aylık yasal şikayet süresi geçtikten sonra 30/04/2012 tarihinde şikayetçi olması karşısında, 5237 sayılı TCK’nın 73/1-2 ve 5271 sayılı CMK’nın 223/8 maddeleri gereğince sanık hakkında güveni kötüye kullanma suçundan süresinde şikayette bulunulmaması nedeni ile düşme kararı verilmesi gerekirken, suç vasfında hataya düşülerek yazılı şekilde hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine hükmedilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca sair yönleri incelenmeyen hükmün BOZULMASINA, 12.09.2019 tarihinde oy birliği ile karar verildi.
