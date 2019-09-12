@@ -1,0 +1,30 @@
+9. Hukuk Dairesi 2017/11892 E. , 2019/15793 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davacı vekili tarafından istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+YARGITAY KARARI
+
+A) Davacı isteminin özeti:
+Davacı vekili, müvekkilinin davalı işyerinde 01/03/2012-22/08/2013 tarihleri arasında en son günlük 60,00 TL yevmiye ile ekmekçi olarak haftanın 7 günü 20.00-14.00 saatleri arasında, dini bayramların 1.günü hariç tüm ulusal bayram genel tatil günlerinde çalıştığını, bir kısım işçilik hak ve alacakları ödenmediği için iş aktini haklı nedenle feshettiğini ileri sürerek kıdem tazminatı, yıllık izin ücreti, fazla mesai ücreti, hafta tatili ücreti, ulusal bayram genel tatil ücreti, asgari geçim indirimi alacaklarını istemiştir.
+B)Davalı cevabının özeti:
+Davalı, davaya cevap dilekçesi vermemiştir.
+C)Yerel Mahkeme kararının özeti:
+Mahkemece, toplanan delillere ve bilirkişi raporuna göre, dosya kapsamına uygun bulunan bilirkişi raporuna itibar edildiği, ücretlerin zamanında ve fazla mesai ücreti ile ulusal bayram genel tatil ücretinin hiç ödenmemesinin davacı lehine haklı fesih sebebi oluşturduğu, davacının belirtilen haklı fesih sebebine dayanarak iş akdini feshettiği, kıdem tazminatına ve bilirkişi raporunda belirtilen diğer işçilik alacaklarına hak kazandığı sonucuna varılarak davanın kısmen (hakkaniyet indirimi sebebiyle) kabulüne karar vermek gerektiği gerekçesi ile davanın kabulüne karar verilmiştir.
+D)Temyiz:
+Karar süresi içinde davacı vekili tarafından temyiz edilmiştir.
+E)Gerekçe:
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davacının aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Davacı işçinin fazla çalışma yapıp yapmadığı konusunda taraflar arasında uyuşmazlık bulunmaktadır.
+Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. Ücret bordrolarına ilişkin kurallar burada da geçerlidir. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp kanıtlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.
+Fazla çalışmanın ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları delil niteliğindedir. Ancak, fazla çalışmanın yazılı belgelerle kanıtlanamaması durumunda tarafların, tanık beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada göz önüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
+İmzalı ücret bordrolarında fazla çalışma ücreti ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha fazla çalışma yaptığının ileri sürülmesi mümkün değildir. Ancak, işçinin fazla çalışma alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille yapılabilir. Bordroların imzalı ve ihtirazi kayıtsız olması durumunda, işçinin bordroda belirtilenden daha fazla çalışmayı yazılı belge ile kanıtlaması gerekir.
+İşçinin imzasını içermeyen bordrolarda fazla çalışma tahakkuku yer aldığında ve tahakkukta yer alan miktarların karşılığı banka hesabına ödendiğinde, tahakkuku aşan fazla çalışmalar her türlü delille ispatlanabilir. Tahakkuku aşan fazla çalışma hesaplandığında, bordrolarda yer alan fazla çalışma ödeme tutarları mahsup edilmelidir.
+Somut uyuşmazlıkta, davacı vekilinin gerek bilirkişi raporuna itiraz dilekçesinden gerek temyiz dilekçesinden hafta tatillerindeki çalışmada yer alan fazla mesai süresinin de hesaba dahil edilmesini talep ettiği anlaşılmaktadır. Hafta tatili alacağı saat olarak değil, gün bazında hesaplanmıştır. Fazla mesai ücreti de haftada 6 gün üzerinden hesaplandığından, hafta tatillerinde ara dinlenme düşüldükten sonra bulunan fiili çalışmanın günlük 7,5 saati aşan kısmının fazla mesai süresine eklenmesi gerektiğinin düşünülmemesi hatalıdır.
+3-İşçiye, işyerinde çalıştığı sırada ara dinlenmesi verilip verilmediği ve süresi konularında taraflar arasında uyuşmazlık bulunmaktadır.
+İşçinin günlük iş süresi içinde kesintisiz olarak hiç ara vermeden çalışması beklenemez. Gün içinde işçinin yemek, çay, sigara gibi ihtiyaçlar sebebiyle ya da dinlenmek için belli bir zamana ihtiyacı vardır.
+Ara dinlenme 4857 sayılı İş Kanununun 68 inci maddesinde düzenlenmiştir. Anılan hükümde ara dinlenme süresi, günlük çalışma süresine göre kademeli bir şekilde belirlenmiştir. Buna göre dört saat veya daha kısa süreli günlük çalışmalarda ara dinlenmesi en az onbeş dakika, dört saatten fazla ve yedibuçuk saatten az çalışmalar için en az yarım saat ve günlük yedibuçuk saati aşan çalışmalar bakımından ise en az bir saat ara dinlenmesi verilmelidir. Uygulamada yedibuçuk saatlik çalışma süresinin çok fazla aşıldığı günlük çalışma sürelerine de rastlanılmaktadır. İş Kanununun 63 üncü maddesi hükmüne göre, günlük çalışma süresi onbir saati aşamayacağından, 68 inci maddenin belirlediği yedibuçuk saati aşan çalışmalar yönünden en az bir saatlik ara dinlenmesi süresinin, günlük en çok onbir saate kadar olan çalışmalarla ilgili olduğu kabul edilmelidir. Başka bir anlatımla günde onbir saate kadar olan (on bir saat dahil) çalışmalar için ara dinlenmesi en az bir saat, onbir saatten fazla çalışmalarda ise en az birbuçuk saat olarak verilmelidir.
+Somut uyuşmazlıkta, fazla mesai süresinin hesaplanmasında 15 saatlik günlük çalışmalardan 3 saat ara dinlenmesi düşülmesi yerinde ise de kabul edilen günlük 11 saat çalışmalardan 1,5 saat ara dinlenmesi düşülmesi hatalıdır. Günlük 11 saat çalışmalardan 1 saat ara dinlenmesi düşülerek sonuca gidilmelidir.
+F)SONUÇ:
+Temyiz olunan kararın yukarda yazılı sebeplerden dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgisine iadesine, 12/09/2019 gününde oybirliğiyle karar verildi.
