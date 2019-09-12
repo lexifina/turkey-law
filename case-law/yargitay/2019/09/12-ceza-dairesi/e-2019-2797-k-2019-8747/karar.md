@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2019/2797 E. , 2019/8747 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2, 53/1-3. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilebilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-Kasıtlı suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1. maddesinde yer alan ölçütlerden olan failin kastı, suçun işleniş biçimi ile meydana gelen tehlikenin ağırlığı nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken; idaresindeki araç ile gece vakti seyir halinde iken, trafik ekiplerinin yaptığı kontrol ile 2.29 promil alkollü olduğu tespit edilen sanık hakkında, kastının yoğunluğu ve meydana gelen tehlikenin ağırlığı gözetilerek, temel cezanın alt sınırdan uzaklaşılarak belirlenmesi isabetli olmakla birlikte, hak ve nesafete uygun bir cezaya hükmolunması gerekirken, benzer olaylar ile karşılaştırıldığında eylem ile ceza arasındaki dengeyi bozacak, adalet ve hakkaniyete uygun düşmeyecek biçimde yetersiz gerekçe ile alt sınırdan fazla uzaklaşılarak, teşdidin derecesinde yanılgıya düşülmek suretiyle sanık hakkında fazla ceza tayini,
+2-Dosya kapsamına göre; suç tarihinde sabıkası bulunmayan, 30/06/2016 tarihli duruşmada lehe hükümlerin uygulanması talebi bulunan ve dosyaya yansıyan olumsuz bir davranışı bulunmayan sanık hakkında, TCK'nın 50, 51. ve CMK'nın 231. maddelerinin uygulanıp uygulanmayacağının hükmün gerekçesinde ve hüküm fıkrasında tartışılmaması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenlerle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince hükmün isteme uygun olarak BOZULMASINA, 12.09.2019 tarihinde oybirliğiyle karar verildi.
