@@ -1,0 +1,13 @@
+19. Ceza Dairesi 2019/28235 E. , 2019/11215 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+I-Gümrük idaresinin temyzine göre yapılan incelemede;
+Suç tarihi ve ele geçen eşyanın niteliğine göre suçtan doğrudan zarar görmeyen Gümrük İdaresi'nin nakil aracının müsaderesi yönüyle dahi davaya katılma ve hükmü temyize yetkisi bulunmadığından Gümrük İdaresi vekilinin vaki temiyiz talebinin 5320 sayılı Kanun'un 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nin 317. maddesi gereğince REDDİNE,
+II- O Yer Cumhuriyet savcısının temyizine göre yapılan incelemede;
+1-Sanığın adli sicil kaydında bulunan hükmün açıklanmasının geri bırakılması kararının kasıtlı suçtan mahkumiyet sayılamayacağı dikkate alındığında CMK'nin 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesine suç tarihi itibarı ile objektif koşullar bakımından engel hali bulunmayan sanığın cezasının "tekrar suç işlemeyeceği yönünde olumlu kanaat oluştuğu "gerekçesi ile ertelendiği de gözetilerek ve dosya içerisinde KEMT varakasının olmadığı nazara alınarak; bozma öncesinde mahal mahkemesinde alınan savunmasında Hükmün Açıklanmasının Geri Bırakılması kurumunun uygulanmasını talep eden sanığın, kamu zararından haberdar olmadığı anlaşılmakla; sanığa dava konusu eşyanın gümrük idaresince hesaplanan "eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplam tutarı'' olan miktarın kamu zararı olduğunun bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanun'un 231/9. fıkrası da gözetilerek bir karar verilmesi gerekirken, “Sanık hakkında daha önceden Hükmün Açıklanmasının Geri Bırakılması kararı verildiği ve sanığın denetim süresi içerisinde kasten suç işlediği anlaşıldığından sanık hakkında 5271 sayılı Kanun'un 231/8. maddesi gereğince” şeklindeki suç tarihi itibariyle yasal olmayan gerekçeyle Hükmün Açıklanmasının Geri Bırakılmasına yer olmadığına karar verilmesi,
+2-Zoralım kararı verilmesi sırasında uygulanan yasa ve maddesinin gösterilmeyerek 5271 sayılı Ceza Muhakemesi Kanunu'nun 232/6'ncı maddesine aykırı davranılması,
+Kanuna aykırı, O Yer Cumhuriyet savcısının temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye uygun olarak, HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca, BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 12.09.2019 tarihinde oy birliğiyle karar verildi.
