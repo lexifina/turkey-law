@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "19. Ceza Dairesi",
+  "chamber_as_listed": "19. Ceza Dairesi",
+  "esas_no": "2019/29289",
+  "karar_no": "2019/11180",
+  "decision_date": "2019-09-12",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=551351400",
+  "source_id": "551351400",
+  "source_sha256": "f5a14ee357fe034606f7a5c1e5bdb4e718230bdefb335a953d8e581091cc49d6",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:551351400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
