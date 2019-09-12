@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2019/5671 E. , 2019/8016 K.
+
+"İçtihat Metni"
+Kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek veya bulundurmak ya da kullanmak suçundan sanık ... hakkında yapılan yargılama sırasında; Elazığ 4. Asliye Ceza Mahkemesiyle Korkuteli Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine göre; her iki dosyada mevcut delillerin onaylı örneklerinin getirtilmesi olanağı da nazara alındığında; Elazığ 4. Asliye Ceza Mahkemesinin 2019/230 Esas sayılı davası ile Korkuteli Asliye Ceza Mahkemesinin 2018/337 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Elazığ 4. Asliye Ceza Mahkemesinin 18/04/2019 tarihli 2019/230 Esas, 2019/267 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahallerine gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 12/09/2019 tarihinde oy birliğiyle karar verildi.
