@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2019/4772 E. , 2019/15772 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+HÜKÜM : Beraat, mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanığın tüm aşamalarda istikrarlı şekilde, katılanı darp ettiğini ikrar etmekle birlikte, katılanda herhangi bir şekilde para istemediğini beyan ettiği, sanık savunmasının tanık beyanları ile de sabit olduğu, olayın gerçekleştiği parkta bulunan diğer kişilerin ihbarı üzerine olay yerine polislerin geldiği ancak katılanın yağma iddiası ile herhangi bir ihbarda bulunmadığı gibi polislere “bir şey yok” diyerek işlem yapmamalarını sağlamış olması, polislerin gitmesinden sonra da sanık ile birlikte parkta oturup sohbet etmeye devam etmiş bulunması, katılanın olaydan sonra hastaneye gittiğinde de yaralanmanın kaza sonucu meydana geldiğini belirtmiş bulunması karşısında; tanık anlatımları ile doğrulanan sanık savunması uyarınca, eylemin nitelikli yağma suçunu oluşturduğuna dair her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığından, sanığın eyleminin basit yaralama suçu olarak vasıflandırılmasında bir isabetsizlik görülmediğinden, tebliğnamenin (1) numaralı bozma görüşüne;
+Sanık hakkında tanzim olunan iddianame ile sanık hakkında nitelikli yağma (149/1-a, h) ve kasten yaralama (86/2) maddeleri uyarınca ayrı ayrı davaların açılması karşısında mahkemece, hakkında ayrı ayrı davaların açıldığı her iki eylem yönünden ayrı ayrı hükümler kurulmasında bir isabetsizlik bulunmadığı anlaşıldığından, tebliğnamenin (2) numaralı bozma görüşüne iştirak edilmemiştir.
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de bu husus infaz aşamasında dikkate alınabileceğinden, bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık müdafiinin yerinde görülmeyen temyiz sebeplerinin reddiyle hükümlerin isteme aykırı olarak ONANMASINA, 12.09.2019 gününde oy birliğiyle karar verildi.
