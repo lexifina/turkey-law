@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2019/5870 E. , 2019/7969 K.
+
+"İçtihat Metni"
+Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Gelibolu 1. Asliye Ceza Mahkemesiyle Şanlıurfa 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında olay ve suç tarihi ile fiili irtibat bulunmadığı anlaşılmakla; davaların birlikte yürütülmesinde yarar görülmediğinden Gelibolu 1. Asliye Ceza Mahkemesinin 2017/842 E. sayılı davası ile Şanlıurfa 3. Asliye Ceza Mahkemesinin 2018/542 E. sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Şanlıurfa 3. Asliye Ceza Mahkemesinin 2018/542 E. 2019/416 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 12/09/2019 tarihinde oy birliğiyle karar verildi.
