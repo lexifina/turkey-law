@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/6811 E. , 2019/8741 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Karar Tarihi : 12/07/2018
+
+Taksirle yaralama suçundan sanık ...'in, 5237 sayılı Türk Ceza Kanununun 89/1, 62 ve 52/2. maddeleri gereğince 3.000,00 Türk lirası adli para cezası ile cezalandırılmalarına dair Ordu 1. Asliye Ceza Mahkemesinin 12/07/2018 tarihli ve 2018/321 esas, 2018/536 sayılı kararını kapsayan dosya incelendi.
+Dosya kapsamına göre, suç ve cezaların şahsiliği prensibi çerçevesince hukuki ve cezai sorumluluğun ayrı olduğu, katılana yönelik yaralamaya yol açan saç boyama işlemini diğer sanık ...'nin gerçekleştirdiği, sanık ...'in ise iş yeri sahibi ve malı tedarik eden kişi olarak sorumluluğunun hukuki boyutta olduğu nazara alındığında, mahkemesince sanık ...'e yüklenen suç açısından taksir seviyesinde sorumluluğunun bulunmaması nedeniyle beraatine karar verilmesi gerektiği gözetilmeksizin, yazılı şekilde mahkumiyetine karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca Ordu 1. Asliye Ceza Mahkemesinin 12/07/2018 tarihli ve 2018/321 esas, 2018/536 sayılı kararının bozulması lüzumu, Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 21/05/2019 gün ve 94660652-105-52-3388-2019-Kyb sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 28/05/2019 ve 2019/57039 sayılı ihbarnamesi ile daireye ihbar ve dava evrakı tevdi kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine dayanılarak düzenlenen ihbarnamedeki bozma isteği incelenen dosya kapsamına nazaran yerinde görülmediğinden, Ordu 1. Asliye Ceza Mahkemesinin 12/07/2018 tarihli ve 2018/321 esas, 2018/536 sayılı kararına yönelik kanun yararına bozma talebinin CMK'nın 309. maddesi uyarınca REDDİNE, müteakip işlemlerin mahallinde yapılmasına, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.09.2019 tarihinde oybirliğiyle karar verildi.
