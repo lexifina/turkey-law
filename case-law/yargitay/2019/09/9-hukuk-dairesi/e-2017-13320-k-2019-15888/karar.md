@@ -1,0 +1,33 @@
+9. Hukuk Dairesi 2017/13320 E. , 2019/15888 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi taraflar vekillerince istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+YARGITAY KARARI
+
+A) Davacı İsteminin Özeti:
+Davacı vekili; müvekkilinin 27/12/2009 tarihinde davalı şirkette çalışmaya başladığını, çalışmasına devam etmekte iken 18/08/2014 tarihinde işverence iş akdine haksız ve önelsiz olarak son verildiğini, müvekkilinin çalışma saatlerinin haftanın her günü hafta tatili yapmaksızın gündüz vardiyasında 07.00-19.00, akşam vardiyasında 19.00-07.00 saatleri arasında çalıştığını, tüm çalışması boyunca vardiya değişimlerine denk gelen Pazar günleri 24 saat çalıştığını, ulusal bayram ve genel tatil günlerinde çalıştığını, yıllık izinlerinin kullandırılmadığını, en son aldığı ücretin aylık net 1.320,00 TL olduğunu, yemek sosyal hakkından faydalandığını, resmi kayıtlarda ücretinin asgari ücret üzerinden gösterildiğini, kıdem ve ihbar tazminatlarının da asgari ücret üzerinden hesaplanarak eksik ödendiğini ileri sürerek kıdem ve ihbar tazminatı fark alacakları ile fazla mesai, hafta tatili, yıllık izin ve ulusal bayram genel tatil ücreti alacaklarının davalıdan tahsiline karar verilmesi talep edilmiştir.
+B) Davalı Cevabının Özeti:
+Davalı adına usulüne uygun olarak dava dilekçesi ve duruşma günü tebliğ edilmiş, davalı tarafça cevap dilekçesi sunulmadığı görülmüştür.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece yapılan yargılama sonunda, toplanan kanıtlar ve bilirkişi raporuna dayanılarak davanın kısmen kabulüne karar verilmiştir.
+D) Temyiz:
+Kararı, taraf vekilleri temyiz etmiştir.
+E) Gerekçe:
+Dosya içeriğine göre, yetkili mahkemenin hangi iş mahkemesi olduğu uyuşmazlık konusudur.
+5521 sayılı İş Mahkemeleri Kanununun 5 inci maddesi uyarınca, iş mahkemelerinde açılacak her dava, açıldığı tarihte dava olunanın Türk Medeni Kanunu gereğince ikametgâhı sayılan yer mahkemesinde bakılabileceği gibi, işçinin işini yaptığı işyeri için yetkili mahkemede de bakılabilir. Bunlara aykırı sözleşme geçerli değildir.
+İş mahkemesinin görevi kapsamında bulunan bir dava, dava tarihinde davalının ikametgâhının bulunduğu veya işçinin işini yaptığı yerdeki iş mahkemesi veya iş davalarına bakmakla görevli asliye hukuk mahkemesinde açılmalıdır.
+Türk Medeni Kanununun 19 uncu maddesi uyarınca, gerçek kişi yönünden yerleşim yeri, sürekli kalma niyetiyle oturulan yerdir. Gerçek kişi işverenin başka bir yerde yerleşmek niyetiyle oturduğu kanıtlanmadığı takdirde, kural olarak nüfusta kayıtlı olduğu yerin ikametgâh olarak kabulü gerekir. Aynı Yasanın 49 uncu maddesi gereğince, tüzel kişinin yerleşim yeri, kuruluş belgesinde başka bir hüküm bulunmadıkça, işlerinin yönetildiği yerdir (Yargıtay 9. H.D. 23.06.2008 gün ve 2008/17468 Esas, 2008/17262 Karar sayılı ilamı).
+Yetkili mahkemenin belirlenmesinde önemli olan işin yapıldığı işyeri tanımına, 5521 sayılı Yasada yer verilmemiştir. İşyeri, 4857 sayılı İş Kanununun 2 inci maddesinde düzenlenmiştir. Buna göre, işveren tarafından mal veya hizmet üretmek amacıyla maddi olan ve olmayan unsurlar ile işçinin birlikte örgütlendiği birime işyeri denir. İşverenin işyerinde ürettiği mal veya hizmet ile nitelik yönünden bağlılığı bulunan ve aynı yönetim altında örgütlenen yerler (işyerine bağlı yerler) ile dinlenme, çocuk emzirme, yemek, uyku, yıkanma, muayene ve bakım, beden ve mesleki eğitim ve avlu gibi diğer eklentiler ve araçlar da işyerinden sayılır. İşyeri, işyerine bağlı yerler, eklentiler ve araçlar ile oluşturulan iş organizasyonu kapsamında bir bütündür. Bir yer, ancak işin niteliği ve yürütümü bakımından işyerine bağlı bulunmaktaysa, o işyerinden sayılacaktır.
+İş veya toplu iş sözleşmesinin tarafları, davalının yerleşim yeri ve işin yapıldığı yer dışındaki bir mahkemenin yetkili olduğuna dair düzenleme yapmaları, 5521 sayılı Kanunun 5 inci maddesinin emredici nitelikteki son cümlesi gereğince geçersizdir.
+Deniz İş Kanununun 46 ncı maddesi uyarınca, adı geçen Yasa kapsamına giren gemiadamlariyle bunların işveren veya işveren vekilleri arasında bu Kanundan veya iş sözleşmesinden doğan davalar hakkında da, 5521 sayılı kanun hükümleri uygulanır. İş sözleşmesinde ayrıca bir hüküm yoksa dava, geminin bağlama limanında iş davalarını bakmaya yetkili mahkemede görülür”.
+İş mahkemesinin yetkisi kamu düzeni ile ilgili olduğundan, davalı tarafça süresinde yetki itirazı yapılmamış olsa bile, mahkeme tarafından bu husus kendiliğinden göz önünde bulundurmalıdır. Bir başka anlatımla hâkim, davanın her aşamasında yetki itirazını dikkate alabileceği gibi, kendisi de resen yetkisizlik kararı verebilir (Dairemizin 26.05.2008 gün ve 2008/20378 Esas, 2008/12778 Karar sayılı ilamı).
+5521 sayılı Yasanın yetkiyle ilgili bu düzenlemesi yanında, diğer bir kısım yasalarda da uyuşmazlığın çözümü için hangi iş mahkemelerinin yetkili olduğu konusunda düzenlemeler bulunmaktadır.
+4857 sayılı Kanunun 79 uncu maddesinde, komisyon kararı ile iş güvenliği yönünden işin durdurulması veya işyerinin kapatılması kararına karşı, işverenin yerel iş mahkemesine,
+2821 sayılı Sendikalar Kanununun 28 inci maddesinde, uluslararası nitelikteki bir kuruluşa üyeliğin iptali davasında, sendika veya konfederasyon merkezinin bulunduğu iş mahkemesine,
+2822 sayılı Toplu İş Sözleşmesi Grev ve Lokavt Kanununun 12 nci maddesi uyarınca, iş kolu istatistiklerine karşı Ankara iş mahkemesine,
+Aynı Yasanın 15 inci maddesine göre, sendika yetki çoğunluğu tespitine dair kararlara, 16 ncı madde uyarınca Toplu İş Sözleşmelerinin hükümsüzlüğü, 46 ncı maddeye göre, uygulanmakta olan bir grev ve lokavtın kanun dışı olup olmadığının tespiti, 47 nci madde uyarınca, gereği grev ve lokavtın durdurulması, 51/4 maddesi gereğince, grevin sona erdirilmesi, 60 ıncı madde uyarınca Toplu İş Sözleşmesinin yorumu istemlerinin, işyerinin bağlı olduğu T.C. Çalışma ve Sosyal Güvenlik Bakanlığı Bölge Müdürlüğünün bulunduğu yerdeki iş davalarına bakmakla görevli mahkemeye, başvurulabileceği düzenlenmiştir.
+Somut uyuşmazlıkta davacının çalıştığı davalıya ait işyerinin Orhangazi ilçesinde olup, davanın 5521 sayılı Kanunun 5. maddesi gereği Bursa İş Mahkemeleri’nde görülmesi mümkün olmadığından mahkemece yetkisizlik kararı verilmesi gerekirken işin esasına girilerek hüküm kurulması isabetsizdir.
+F) SONUÇ:
+Temyiz olunan kararın, yukarıda yazılı nedenden dolayı BOZULMASINA, bozma sebebine göre tarafların sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan temyiz harcının istek halinde ilgililere iadesine, 16.09.2019 tarihinde oybirliğiyle karar verildi.
