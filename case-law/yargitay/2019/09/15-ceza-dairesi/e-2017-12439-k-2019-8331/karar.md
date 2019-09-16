@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2017/12439 E. , 2019/8331 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK’nın 155/2, 62/1, 52/2, 51. maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm O yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın işlettiği fatura ödeme merkezine, katılanın faturalarını yatırdığı, ancak sanığın almış olduğu bedelleri ilgili kurumlara göndermediği ve bu nedenle katılan hakkında icra takibi yapıldığı, böylece sanığın hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia edilen olayda;
+Sanığın .... fatura ödeme merkezini işlettiğini iddia ettiği fatura ödeme merkezinin .... Edaş Genel Müdürlüğü ile bir ilgisinin bulunup bulunmadığının, ... fatura ödeme merkezinin, faturaları tahsil olunan kurum ile fatura tahsili konusunda bir anlaşmasının olup olmadığının araştırılarak, gerçek ve hukuksal temellerle açılan bir işyeri olması halinde katılandan alınan paranın ilgili kuruma gönderilmemesi eyleminin hizmet nedeniyle güveni kötüye kullanma suçu kapsamında kalacağı, ancak fatura ödeme merkezinin gerçek olmaması halinde ise eylemin dolandırıcılık suçu kapsamında kalacağı anlaşılmakla, gerçeğin kuşkuya yer vermeyecek şekilde ortaya çıkarılması açısından, ilgili kurum ile sanığın işyeri arasında fatura tahsilatı konusunda suç tarihinde geçerli bir sözleşme bulunup bulunmadığı, işyerinin bu kapsamda kuruma ödeme yapıp yapmadığı hususları da araştırılarak, sanığın işlettiği merkezin faal ve çalışan bir işyeri olup olmadığı, hukuka uygun yollarla açılıp açılmadığı hususunun belirlenmesi, sonucuna göre sanığın hukuki durumunun tayin ve takdir edilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm verilmesi,
+Kabule göre de;
+Sanığın fatura ödemesi aldığı süre içerisinde eyleminin aynı suç işleme kararı kapsamında farklı zamanlarda gerçekleşmesi nedeniyle TCK’nın 43/1. maddesi gereğince zincirleme suç hükümlerinin uygulanmaması aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Hapis cezasının alt sınırdan tayin edilmesine rağmen, adli para cezasının belirlenmesi sırasında, yeterli ve yasal gerekçe gösterilmeksizin aynı gerekçeye dayanılarak tam gün sayısının asgari hadden uzaklaşılması suretiyle sanığa fazla ceza tayini,
+Kanuna aykırı olup, O yer Cumhuriyet savcısının temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, hükmün BOZULMASINA, 16/09/2019 tarihinde oy birliğiyle karar verildi.
