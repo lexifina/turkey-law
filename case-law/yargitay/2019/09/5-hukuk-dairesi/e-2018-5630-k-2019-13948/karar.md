@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2018/5630 E. , 2019/13948 K.
+
+"İçtihat Metni"MAHKEMESİ: ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusu üzerine ...Bölge Adliye Mahkemesi 6. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte ... 1.Asliye Hukuk Mahkemesinin 2017/153 E. - 2017/481 K. sayılı kararının Yargıtay'ca incelenmesi davalı ... vd. vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+-K A R A R-
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak terkini istemine ilişkindir.İlk derece mahkemesince davanın kabulüne ilişkin verilen karara karşı davacı idare vekilince yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 6. Hukuk Dairesince HMK’nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmiş olup, hüküm davalı ... tarafından temyiz edilmiştir.
+İlk kararı istinaf etmeyen tarafın aleyhine durum oluşmadıkça temyiz etme hakkı bulunmamaktadır. Bu nedenle davalı ...’in temyiz talebinin REDDİNE, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 16/09/2019 gününde oybirliğiyle karar verildi.
