@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2019/5895 E. , 2019/8222 K.
+
+"İçtihat Metni"
+5607 sayılı Yasaya muhalefet ve resmi belgede sahtecilik suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; İzmir 1. Ağır Ceza Mahkemesiyle Mersin 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, İzmir 1. Ağır Ceza Mahkemesinin 2019/42 Esas sayılı davası ile Mersin 1. Ağır Ceza Mahkemesinin 2014/12 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın Mersin 1. Ağır Ceza Mahkemesinin dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 16/09/2019 tarihinde oy birliğiyle karar verildi.
