@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2019/4025 E. , 2019/8802 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 13.012,41 TL maddi ve 15.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Davacının talebi gereğince hükmolunan tazminat miktarlarına tutuklama tarihinden itibaren faize hükmedilmesi gerekirken, dava tarihinden itibaren faize hükmolunması, temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1- 5320 sayılı Kanunun 6/1. maddesine göre, tazminat talebinin 5271 sayılı CMK'nın 141. - 144. maddeleri hükümlerine göre incelenip karara bağlanması gerektiği gözetilmeden, 466 sayılı Kanun hükümlerine tabi olduğu yönünde değerlendirme yapılması,
+2- Tazminat talebinin dayanağı olan ceza dava dosyasında davacı hakkında düzenlenen tutuklama ve tahliyeye ilişkin tüm müzekkere ve belgelerin Yargıtay denetimine olanak verecek şekilde onaylı birer sureti temin edilip dosya içine alınarak, tutuklama müzekkeresinin infaz edilip edilmediği, infaz edilmiş olması halinde, infaz tarihlerinin ceza infaz kurumundan sorulması suretiyle infaz edilen tutukluluk süresinin tereddüde mahal vermeyecek şekilde tespit edilmesi gerektiğinin gözetilmemesi,
+3- CMK'nın 144/1-a maddesinin yürürlükten kaldırılması nedeniyle mahsup tazminata engel oluşturmayacak ise de, haklarında mahsup işlemi yapılmayan kişilerle tutukluluğu başka mahkumiyetinden mahsup edilenler arasındaki dengenin, hak ve nesafetin sağlanması gerektiği göz önünde bulundurularak, mahsup edilen sürenin hükmolunacak tazminat miktarının tayininde dikkate alınması gerektiği nazara alındığında ve naip hakim raporunda, davacının tutukluluk süresinin mahsup edilip edilmediğine ilişkin olarak herhangi bir tespit yapılmadığı, tazminat talebinin dayanağı olan ceza yargılamasını yürüten Elazığ 2. Ağır Ceza Mahkemesinin bu konuda cevabi bir müzekkeresine de dosya içerisinde rastlanılamadığı dikkate alınarak, davacının tutuklu kaldığı sürenin diğer bir hükümlülüğünden mahsup edilip edilmediği hususunun açıklığa kavuşturulması gerektiği gözetilmeden, yazılı şekilde karar verilmesi,
+4- Gerekçeli karar başlığında, ''Koruma tedbirleri nedeniyle tazminat'' olan dava türünün ''466 Sayılı Yasaya göre tazminat'' olarak yazılması ile ''Davacı: K.H.'' ibaresine yer verilmesi,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu nedenlerle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca, hükmün isteme aykırı olarak BOZULMASINA; 16/09/2019 tarihinde oybirliğiyle karar verildi.
