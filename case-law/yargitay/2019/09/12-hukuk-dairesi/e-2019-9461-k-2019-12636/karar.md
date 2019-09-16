@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2019/9461 E. , 2019/12636 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının temyizine ilişkin dilekçenin reddini mutazammın 06.06.2018 tarih, 2018/2866 E. - 2018/5972 K. sayılı Daire ilamının tashihen tetkikinin davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden Daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İcra mahkemesince verilen 12.03.2015 tarihli karar, davalı tarafından temyiz konusu yapılmış, Dairemizin 06.06.2018 tarihli temyiz dilekçesinin reddi kararı davalı tarafa 23.07.2018 tarihinde tebliğ olunmuş, tebliğ tarihinden itibaren 10 günlük yasal karar düzeltme süresi geçtikten sonra davalı tarafça 06.09.2018 tarihinde karar düzeltme talebinde bulunulmuştur. İcra mahkemesi 06.09.2018 tarihli ek kararı ile karar düzeltme talebinin (süre aşımı nedeniyle) reddine karar vermiş, bu kararın tebliği üzerine de davalı tarafça temyiz talebinde bulunulmuştur.
+Mahkemelere HUMK'nun 432. maddesi hükmü uyarınca sadece temyiz istemi yönünden tanınmış olan hak, karar düzeltme talebi bakımından tanınmamıştır. Karar düzeltme talebinin yerinde olup olmadığını denetlemek görevi Yargıtay'ın ilgili Dairesine ait olup açıklanan nedenlerle alacaklının karar düzeltme talebinin reddine karar verilmesi isabetsizdir. Bu itibarla ... 2.İcra Hukuk Mahkemesi'nin 06.09.2018 tarih 2014/722 E. - 2015/362 K. sayılı ret kararının kaldırılmasına oybirliği ile karar verildikten sonra karar düzeltme talebinin incelenmesine geçildi;
+Yargıtay ilamı, kararın düzeltilmesini isteyene 23.07.2018 tarihinde tebliğ edildiği halde karar düzeltme dilekçesi belirli süre geçirildikten sonra, 06.09.2018 tarihinde verilip kaydettirilmiştir.
+Karar düzeltme dilekçesinin süre aşımı bakımından (REDDİNE), 16.09.2019 gününde oybirliğiyle karar verildi.
