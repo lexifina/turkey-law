@@ -1,0 +1,17 @@
+17. Hukuk Dairesi 2016/18956 E. , 2019/8072 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalılar ..., ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacılar vekili, davalı ...'ın işleteni, ...'ın sürücüsü, ....'nin trafik sigortacısı olduğu ... plakalı aracın müvekkili ...'a çarpması sonucunda müvekkilinin sakatlandığını belirterek, davacı küçük ... için 1.000,00 TL maddi, tüm davacılar için toplamda 40.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekilleri, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; maddi tazminat açısından 145.676,56 TL maddi tazminatın davalılar ... ve ... açısından kaza tarihinden, davalı .... açısından dava tarihinden itibaren müşterek ve müteselsilen tahsil edilerek davacı ...'a ödenmesine, manevi tazminat açısından talebin kabulü ile ... için 10.000,00 TL, ..., ..., ...,..., ..., ... için ayrı ayrı 5.000,00 TL manevi tazminatın kaza tarihinden itibaren müştereken ve müteselsilen davalılar ... ve ...'dan alınarak ayrı ayrı davacılara verilmesine karar verilmiş; hüküm, davalılar ..., ... vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde bir usulsüzlük bulunmamasına göre,
+davalılar ... ve ... vekilinin aşağıdaki bendin kapsamı dışında kalan ve yerinde görülmeyen sair temyiz itirazının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan cismani zarar nedeni ile maddi tazminat istemine ilişkindir.
+Sorumluluğu doğuran olayın, zarar görenin vücut bütünlüğünü ihlal etmesi hali 6098 sayılı TBK m. 54'te özel olarak hükme bağlanmıştır. Bu hüküm gereğince, vücut bütünlüğünün ihlali halinde mağdurun malvarlığında meydana gelmesi muhtemel olan azalmanın ve dolayısıyla maddi zararın türleri; tedavi giderleri, kazanç kaybı, çalışma gücünün azalmasından ya da yitirilmesinden doğan kayıplar ve ekonomik geleceğin sarsılmasından doğan kayıplar şeklinde düzenlenmiştir.
+Somut olayda kaza tarihinde 10 yaşında olan davacı ... için sürekli işgöremezlik tazminatı yanında, geçici işgöremezlik tazminatı da talep edilmiştir. Hükme esas alınan Adli Tıp Kurumundan aldırılan rapora göre davacının %59 oranında sürekli maluliyetinin bulunduğu, geçici işgöremezlik süresinin 4 ay olduğu tespit edilmiştir. Hesap bilirkişisi tarafından davacı bakımından 4 ay için 878,00 TL geçici işgöremezlik tazminatı hesabı da yapılmış, mahkemece bilirkişi raporu esas alınarak davacı bakımından daimi işgöremezlik yanında, geçici iş göremezlik tazminatına da hükmedilmiştir. Davacı kaza tarihinde 10 yaşında olup geliri ispat olmadığı, dolayısıyla tedavi müddeti boyunca mahrum kaldığı herhangi bir kazancı olmadığından, mahkemece geçici işgöremezlik zararı bulunmadığının gözetilmemesi doğru olmayıp bozmayı gerektirmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalılar ... ve ... vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davalılar ... ve ... vekilinin, temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalılar ... ve ...'a geri verilmesine 16.09.2019 gününde oybirliğiyle karar verildi.
