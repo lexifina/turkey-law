@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2019/3271 E. , 2019/34567 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dairemizin 16.04.2018 tarih, 2018/4164 Karar sayılı ilamıyla, sanığa suça konu aracı kimden, ne zaman ve ne şekilde alındığının sorulması, araca ilişkin trafik tescil kayıtlarının getirtilerek incelenmesi ve ...'ne müzekkere yazılarak aracın kim tarafından, ne zaman, ne şekilde yurda girdiğinin araştırılmasından sonra sonucuna göre sanığın hukuki durumunun tayin ve takdir edilmesi gerektiği gerekçesiyle kararın bozulmasına hükmedildiği ve mahkeme tarafından da ilama uyma kararı alındığı halde; sanığın 15.10.2018 tarihinde alınan ifadesinde, aracı aldığı şahsı hatırlamadığını, trafik tescil kayıtlarından aracı kimden satın aldığının tespit edilebileceğini belirttiği halde, mahkemece suç tarihi itibarıyla buna ilişkin araştırma yapılmadığı gibi suça konu aracın trafik tescil kayıtlarının şasi numarasına ve suç tarihine değinmeden sadece plaka üzerinden araştırılması sonucu Trafik Tescil Şubesinin 18.09.2018 tarihli cevabi yazısında, suça konu olmayan 3... plakalı 1998 model Renault ... olduğu ve ... isimli bir şahıs adına kayıtlı bulunduğu belirtildiği ve ...'nün 641.03.02 sayılı cevabi yazısında, araç ithalat yetkileri bulunmadığı belirtildiği halde ithalat bilgileri araştırılmamak suretiyle 16.04.2018 tarihli bozma ilamının gereği yerine getirilmeden eksik araştırma sonucu yazılı şekilde mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 16.09.2019 tarihinde oy birliğiyle karar verildi.
