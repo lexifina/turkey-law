@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2018/3874 E. , 2019/5438 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada İstanbul 11. Asliye Ticaret Mahkemesince bozmaya uyularak verilen 24/05/2018 tarih ve 2018/121-2018/539 sayılı kararın Yargıtayca incelenmesinin davalı vekili tarafından istenildiği ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin Yücelir Otomotiv Ltd. Şti.’nin ortağı olduğunu, ticari ilişkisinin devam ettiği dava dışı bir bankaya yaptığı ticari kredi başvurusu sırasında banka görevlilerinin kendisine verdiği bilgi uyarınca adının Merkez Bankası Riskli Müşteriler Listesi’nde olduğunu öğrendiğini, bunun ardından davalı bankaya ihtarname göndererek hiçbir borcunun bulunmadığını beyan edip listeden adının kaldırılmasını talep ettiğini, ancak ihtarnamenin davalı bankaya tebliğinden itibaren geçen uzun zamana rağmen talebinin yerine getirilmediğini, müvekkilinin hiçbir dönemde eksi bakiyeye geçmediğini, bu durumun davacının kişilik haklarına bir saldırı olduğunu ileri sürerek, müvekkilinin davalıya borcunun bulunmadığının tespiti ile Merkez Bankası Riskli Müşteriler Listesi’nden adının çıkartılmasını, yine 5.000,00 TL manevi tazminatın dava tarihinden itibaren yasal faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Dairemizin bozma ilamına uyan mahkemece, kesinleşen talepler yönünden yeni bir hüküm kurulmayarak, davacının borcu olmadığı halde davalı bankaca borçlu gösterilmesi yüzünden tüm bankalar tarafından görülebilen bir sistemde riskli müşteriler listesinde yer aldığı, kredi başvurusunun bu nedenle reddinin davacının itibarının sarsılmasına ve kişilik haklarının zedelenmesine neden olduğu, bu yüzden uğramış olduğu manevi zararın davalıdan tahsilinin gerektiği gerekçesiyle takdiren 3.000.- TL'lik manevi tazminatın davalıdan tahsiline karar verilmiştir.
+Kararı,davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 153,69 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, 16/09/2019 tarihinde oybirliğiyle karar verildi.
