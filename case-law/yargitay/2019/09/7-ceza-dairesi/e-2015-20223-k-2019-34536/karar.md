@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2015/20223 E. , 2019/34536 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı Yasaya muhalefet
+HÜKÜM : Beraat, iade, aracın müsaderesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Katılan ... vekilinin sanıklar ..., ... ve ... hakkındaki beraat hükmüne yönelik temyiz istemlerinin incelenmesinde;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan... vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+II) Katılan ... vekilinin sanıklar ... ve ... hakkındaki beraat hükmüne yönelik temyiz istemlerinin incelenmesinde ise;
+Suç tarihinde ... plakalı kamyonla ...Kimya unvanlı firmaya ham madde getirilip karışım yapılarak kaçak akaryakıt satışı yapılacağına dair ihbarı üzerine sanık ...'a ait işyerinde yapılan aramada, .... plakalı kamyonette 6 adet 1000 litrelik dolu fiber tankların bulunduğu, yine işyerinde yaklaşık 200 adet boş ve 45 adet dolu teneke ile 3 adet dolu vaziyette fiber tankın olduğunun, kamyonetteki tanklardan hortumla söz konusu kimyasal ürünün çekildiğinin tespit edildiği ve toplamda 17.000 lt akaryakıt olarak kullanılan petrol ürününün ele geçirildiği cihetle, Tübitak MAM'dan alınan 10.06.2010 tarihli analiz raporuna göre; B-0097504 no'lu numunenin bitkisel yağ, toluen ve white spirit; B-0097501 no'lu numunenin mineral yağ, bitkisel yağ, toluen ve white spirit; B-0097502 no'lu numunenin toluen ve white spirit, son olarak B-0097503 no'lu numunenin ise toluen ve white spirit karışımından oluştuğunun bildirilmesi ve Tübitak MAM'ın 06/04/2011 tarihli yazısına göre, söz konusu numunelerin 5015 sayılı Yasanın 2/21-c maddesi kapsamında ve teknik düzenlemelere aykırı olduğunun değerlendirilmesi karşısında, işyeri yetkilisi sanık ... ve suça konu kaçak eşyanın nakliyesini yapan sanık ...'un 5015 sayılı Kanun ek madde 5/1. uyarınca mahkumiyetleri yerine yasal ve yerinde olmayan gerekçeyle beraatlerine karar verilmesi,
+Yasaya aykırı, katılan ... vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 16.09.2019 tarihinde oy birliğiyle karar verildi.
