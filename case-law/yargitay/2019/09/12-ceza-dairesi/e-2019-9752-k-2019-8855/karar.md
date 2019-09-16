@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/9752 E. , 2019/8855 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 22/3, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin Ankara Bölge Adliye Mahkemesi 12. Ceza Dairesinin 20/03/2019 tarih 2018/1137 Esas, 2019/904 sayılı kararı sanık müdafii ve katılanlar vekilleri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın cezaevi idaresi aracılığıyla gönderdiği 12/03/2019 tarihli dilekçesiyle hükmün onanmasını istediği, bu talebinin müdafii aracılığıyla yapılan temyiz talebinden vazgeçme niteliğinde olmadığı, sanığın açıkça temyiz hakkından feragat etmediği anlaşılmakla ve ayrıca sanık müdafiinin duruşmalı inceleme isteminin tayin olunan cezanın on yıl hapis cezasından aşağı olması sebebiyle, 5271 sayılı CMK'nın 299. maddesi gereğince reddine karar verilerek yapılan incelemede;
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin kusur durumuna ve ceza miktarına, katılanlar vekillerinin kusur durumuna, ceza miktarına ve sair nedenlere ilişkin temyiz itirazlarının reddiyle, usul ve yasaya uygun Ankara Bölge Adliye Mahkemesi 12. Ceza Dairesinin 20/03/2019 tarih, 2019/1137 esas, 2019/904 karar sayılı kararına karşı yapılan temyiz isteminin isteme uygun olarak CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE; 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 8. maddesi ile değişik 304/1. maddesi uyarınca, dosyanın gereği için Ankara Batı 3. Ağır Ceza Mahkemesine, kararın bir örneğinin de Ankara Bölge Adliye Mahkemesi 12. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 16/09/2019 tarihinde oy birliğiyle karar verildi.
