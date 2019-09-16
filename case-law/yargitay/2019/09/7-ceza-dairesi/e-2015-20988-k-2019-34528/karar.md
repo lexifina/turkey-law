@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2015/20988 E. , 2019/34528 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında 5607 sayılı Yasaya muhalefet iddiası ile açılan kamu davasının yapılan yargılaması neticesinde, 28.03.2012 tarihinde hükmün açıklanmasının geri bırakılmasına karar verildiği ve sanığın denetim süresinde yeniden suç işlemesi üzerine de temyize konu 27.01.2014 tarihli hükmün kurulduğu anlaşılmış ise de,
+Suç tarihi ve ele geçen eşyanın niteliği nazara alındığında, sanığın eyleminin 4733 sayılı Yasaya muhalefet suçunu oluşturup, bu suçtan doğrudan zarar görenin ise suç tarihi itibarıyla Tütün ve Alkol Piyasası Düzenleme Kurumu olduğu, Gümrük İdaresi'nin davaya katılma hakkının olmadığı ve mahkemece katılmasına karar verilmesinin de yasa yollarını kullanma hakkını vermeyeceği, bu anlamda hükmün açıklanmasının geri bırakılmasına ilişkin 28.03.2012 tarihli, 2012/82 Esas ve 2012/406 Karar sayılı hükme yönelik anılan kurumun itiraz hakkının bulunduğu gözetilerek, yargılamaya katılma hakkı bulunan kurum olan Tütün ve Alkol Piyasası Düzenleme Kurumu duruşmadan haberdar edilmeden yargılamanın sonlandırılması ve adı geçen kuruma hükmün açıklanmasının geri bırakılmasına ilişkin mahkemenin 28.03.2012 tarihli kararının tebliğ edilmemesi nedeniyle henüz kesinleşmediği ve deneme süresi başlamadığı cihetle, CMK'nun 231/11. maddesindeki şartların oluşmadığı gözetilmeden açıklanması geri bırakılan hükmün açıklanmasına karar verilmek suretiyle yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 321.maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 16.09.2019 tarihinde oy birliğiyle karar verildi.
