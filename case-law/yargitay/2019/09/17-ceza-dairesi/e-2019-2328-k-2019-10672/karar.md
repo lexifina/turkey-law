@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2019/2328 E. , 2019/10672 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+1- Sanık hakkında açıklanması geri bırakılan hükmün açıklanmasına esas alınan mahkumiyetin 5237 sayılı TCK’ nun 141/1 maddesinde tanımı yapılan hırsızlık suçu olması ve hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 141/1. maddesinde tanımı yapılan hırsızlık suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; Antalya 18. Asliye Ceza Mahkemesi’nin 2014/21 Esas ve 2014/494 Karar sayılı ilamı yönünden uyarlama yargılaması yapılıp yapılmadığı araştırılarak, uzlaştırma işleminin olumlu sonuçlanmış olması durumunda, sanığın denetim süresinde işlediği başkaca kasıtlı suçlardan mahkum olup olmadığı da tespit edildikten sonra hırsızlık suçundan hükmün açıklanıp açıklanmayacağının değerlendirilmesinde zorunluluk bulunması,
+2- Sanık hakkında hükmün açıklanmasının geri bırakılması kararının deneme süresi içerisinde kasten yeni bir suç işlediğinden bahisle yapılan ihbar üzerine sanığın adresine gönderilen duruşma davetiyesinin bila tebliğ iade edilmesi ile daha önce olayla ilgili savunması alındığından bahisle yeniden dinlenmesine gerek görülmeyerek yokluğunda hükmün açıklanmasına karar verildiği anlaşıldığından, sanığın savunma hakkının kısıtlanması suretiyle 5271 sayılı CMK' nun 196. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanık ...’in temyiz nedeni bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 16.09.2019 tarihinde oy birliğiyle karar verildi.
