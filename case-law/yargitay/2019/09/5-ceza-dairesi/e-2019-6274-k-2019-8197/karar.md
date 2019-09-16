@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2019/6274 E. , 2019/8197 K.
+
+"İçtihat Metni"
+Türk Milletini, Türkiye Cumhuriyeti Devletini, Devletin kurum ve organlarını aşağılama, suçu ve suçluyu övme suçlarından sanık ... hakkında yapılan yargılama sırasında; Ankara 16. Ağır Ceza Mahkemesiyle Diyarbakır 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Ankara 16. Ağır Ceza Mahkemesinin 2017/159 Esas sayılı davası ile Diyarbakır 9. Asliye Ceza Mahkemesinin 2019/161 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın Ankara 16. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 16/09/2019 tarihinde oy birliğiyle karar verildi.
