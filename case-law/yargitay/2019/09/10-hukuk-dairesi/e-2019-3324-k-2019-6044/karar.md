@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2019/3324 E. , 2019/6044 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, davanın kısmen kabulüne, davalı ... yönünden davanın reddine karar verilmiştir.
+Hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, 03.03.2012 tarihinde meydana gelen iş kazası sonucu vefat eden sigortalının hak sahiplerine bağlanan peşin değerli gelir nedeniyle oluşan Kurum zararının davalılardan rücuan tahsili istemine ilişkin olup, davanın yasal dayanağı 5510 sayılı Yasa'nın 21. maddesidir.
+Mahkemece, davalı işveren ... Tem. Dağ. Paz. İç ve Dış Tic. Ltd. Şti.'nin %80 sigortalının %20 kusurlu oldukları kabul edilerek, işveren hakkında 5510 sayılı yasanın 21. maddesi gereğince kurum zararının kusur karşılığının davalıdan tahsili ile davacı kuruma verilmesine karar verilmiştir.
+Rücu davaları, kusur sorumluluğuna dayanmakta olup, iş kazasında kusuru olanlar davacı Kurumun rücu alacağından kusurları karşılığında sorumludur. Kusurun belirlenmesinde ise; zararlandırıcı sigorta olayının ne şekilde oluştuğunun, dosya içeriğindeki tüm deliller taktir olunarak belirlenmesi ve kabul edilen maddi olgular doğrultusunda, konusunda uzman sayılacak kişilerden oluşturulacak bilirkişi heyetinden, aynı olay nedeni ile daha önce açılmış ve kesinleşmiş tazminat ve ceza davaları varsa, bu davalardaki kusur raporları ile çelişki oluşturmayacak şekilde kusur oran ve aidiyeti konusunda rapor alınması gereklidir. Kusur durumu saptanırken, iş güvenliği mevzuatına göre hangi önlemlerin alınması gerektiğinin, bu önlemlerin işverence alınıp alınmadığını ve alınmış önlemlere sigortalı işçinin uyup uymadığının, olay tarihinde yürürlükte bulunan 5510 sayılı Kanunun 21. maddesi, 4857 sayılı Kanunun 77. maddesi, İşçi sağlığı ve İş Güvenliği Tüzüğü hükümleri çerçevesinde değerlendirilerek belirlenmesi gerekir.
+Eldeki davada, alınan kusur raporunda, işveren şirketin %80, kazalı sigortalı %20 oranında kusurlu oldukları, işveren şirkete atfedilen kusurun %20 lik kısmının işyeri sahibi ...’a ait olduğu belirtilmiş olmasına karşın ... yönünden davanın reddine karar verilmiştir.
+Öte yandan, davalı ... hakkında Ankara 18. Asliye Ceza Mahkemesinin 2012/843 Esas sayılı dosyasından yapılan yargılamada alınan bilirkişi raporunda ... 1. derecede asli kusurlu bulunmuş, mahkemece sanığın, taksirle bir kişinin ölümüne neden olmak suçundan dolayı cezalandırılmasına, hükmün ise açıklanmasının geri bırakılmasına karar verilmiştir.
+Ceza davasında tespit edilen kusurun varlığına ilişkin maddi olgu hukuk hakimini bağlayacağından, mahkemece, kesinleşen ceza mahkemesi kararı ile mahkum olanlara da bir miktar kusur verilmesi gerektiği gözetilmeden davalı ... yönünden davanın reddedilmiş olması hatalıdır
+Mahkemece, açıklanan maddi ve hukuki ilkeler gözetilmeksizin, eksik araştırma ve incelemeye dayalı olarak yazılı şekilde hüküm kurulması, usûl ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacı Kurum avukatının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 16.09.2019 gününde oybirliğiyle karar verildi.
