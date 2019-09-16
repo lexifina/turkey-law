@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/6164 E. , 2019/8783 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : İstinaf başvurusunun ESASTAN REDDİNE
+
+Davacının tazminat isteminin kısmen kabulüne ilişkin hüküm, İstanbul Bölge Adliye Mahkemesi 19. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 01/03/2017 tarih, 2017/408 - 2017/679 sayılı "istinaf başvurusunun esastan reddine" ilişkin kararı davalı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin sair sair temyiz itirazlarının reddine; ancak;
+Maddi tazminatın, davacının tutuklu kaldığı döneme ilişkin net asgari ücret üzerinden hesaplanan ‘’36.619,68’’ TL yerine, bu sürece ilişkin muhtemel kıdem tazminatını da dikkate alan hatalı bilirkişi raporuna dayanılarak ‘’41.544,03’’ TL olarak tayin edilmesi suretiyle, davacı lehine fazla maddi tazminata hükmolunması,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5271 sayılı CMK'nın 303/1. maddesi gereğince BOZULMASINA; ancak yeniden yargılama yapmayı gerektirmeyen bu hususun aynı madde uyarınca düzeltilmesi mümkün bulunduğundan, davacı lehine hükmedilen maddi tazminatın 36.619,68 TL olarak değiştirilmesi suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK, İstanbul Bölge Adliye Mahkemesi 19. Ceza Dairesinin 01/03/2017 tarihli ve 2017/408 Esas, 2017/679 Karar sayılı kararına karşı yapılan temyiz isteminin isteme uygun olarak 5271 sayılı CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE; 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 8. maddesi ile değişik 304/1. maddesi uyarınca, dosyanın gereği için İstanbul Anadolu 2. Ağır Ceza Mahkemesine; kararın bir örneğinin de İstanbul Bölge Adliye Mahkemesi 19. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE; 16/09/2019 tarihinde oybirliğiyle karar verildi.
