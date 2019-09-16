@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2016/17861 E. , 2019/8041 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davalı ... vekilince istenmiş olmakla duruşma için tayin edilen 25.06.2019 Salı günü davalı ... geldi. Davacı ve diğer davalı tarafından gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davalı ... dinlendikten sonra vaktin darlığından dolayı işin incelenerek karara bağlanması başka güne bırakılmış olup dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili; davalı ... aleyhine Ankara 29. İcra Müdürlüğünün 2014/6474 sayılı takip dosyası ile kambiyo senetlerine özgü icra takibi yapıldığını, davacının talebi ile davalı borçlunun taşınmazına 15/04/2014 tarihinde ihtiyati haciz konulduğunu, ancak taşınmazın tapu kaydının incelenmesinde ihtiyati haciz şerhinin işlenmesinden dört gün önce 11/04/2014 tarihinde Ankara 10. İcra Müdürlüğünün 2014/7248 sayılı dosyasında icrai haciz şerhi işlendiğinin farkedildiğini, davalılarca girişilen bu işlemin TBK madde 19 uyarınca muvazaalı işlem ve İİK madde 278 hükmüne göre karşılıksız bono düzenlemek suretiyle bağış olarak kabul edilmesi gerektiğini belirterek, davalılar arasındaki icra takibinin muvazaasının tespiti ile icra takibinin iptaline ve taşınmazın üzerine Ankara 10.İcra Müdürlüğü dosyasından işlenen haciz şerhinin davacının alacağı ile sınırlı olarak tasarrufun iptaline karar verilmesini talep ve dava etmiştir.
+Davalı ... vekili; davalının müteahhitlik işi ile uğraştığını, diğer davalı ile taşeron usulü çeşitli inşaat işleri yaptıklarını, davalılar arasında ticari ilişki bulunduğunu, diğer davalıdan olan alacağın delillendirmesi adına davaya ve takibe konu 250.000,00 TL bedelli senedin alındığını beyanla davanın reddini savunmuştur.
+Davalı ...; davaya cevap vermemiştir.
+Mahkemece, iddia, savunma, toplanan delillere göre; davanın kabulü ile Ankara 10. İcra Müdürlüğünün 2014/7248 sayılı takip dosyasındaki davalılar arasındaki icra takibinin muvazaalı olduğunun tespiti ile icra takibinin iptaline,karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve duruşmada vekille temsil olunmayan davacı yararına vekalet ücreti takdirine yer olmadığına, aşağıda dökümü yazılı 624,25 TL kalan onama harcının temyiz eden davalı ...'dan alınmasına 16/09/2019 tarihinde oybirliğiyle karar verildi.
