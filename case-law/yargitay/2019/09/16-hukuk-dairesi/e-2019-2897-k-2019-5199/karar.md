@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2019/2897 E. , 2019/5199 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Davacı ... tarafından Kadastro Kanunu'nun 14 ve 17. maddeleri dayanak yapılarak TMK'nın 713 maddesi gereğince açılan hükmen tescil davasında dava konusu edilen taşınmazlara ilişkin imar uygulaması sonucunda tam ve paylı olarak Hazine adına tapu kaydı oluşmuştur. İmar Uygulaması 11.09.2008 tarihinde yapılmış dava ise 15.03.2013 tarihinde açılmıştır. Davaya konu taşınmazların, imar uygulaması sonucunda oluştuğu ve dava tapusuz taşınmaza ilişkin sehven tescil davası olarak açılmış ise de açılan dava tapu iptal ve tescil davası olup yargılama buna göre yapılmıştır. Taraflar arasındaki uyuşmazlığın imar mevzuatından kaynaklandığı anlaşılmakla, 2797 sayılı Yargıtay Kanunu'nun Geçici 14. maddesi ve Yargıtay Büyük Genel Kurulunun 2017/1 sayılı iş bölümü kararı uyarınca temyiz inceleme görevi Yargıtay 14. Hukuk Dairesine ait bulunmaktadır. Bu nedenle dosyanın anılan Daire Başkanlığı'na GÖNDERİLMESİNE, 16.09.2019 gününde oybirliğiyle karar verildi.
