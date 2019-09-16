@@ -1,0 +1,18 @@
+17. Hukuk Dairesi 2016/19837 E. , 2019/8021 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen tazminat davasının yapılan yargılaması sonucunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı vekili, 02.02.2014 tarihinde, davalının birleşik kasko sigortacısı olduğu, müvekkiline ait dava dışı ... sevk ve idaresindeki kamyonun karıştığı ölümlü ve maddi hasarlı trafik kazası sonrası kamyon sürücüsünün çevredekilerin tepkisi nedeniyle ve korkuyla olay yerinden uzaklaştığını, ertesi gün karakola gidip teslim olduğunu, kaza nedeniyle kamyonda oluşan hasar bedelinin ödenmesi için davalıya başvurulmasına karşın davalının 01.04.2013 tarihinde yürürlüğe giren Kasko Sigortası Genel Şartlarının A-5.10. maddesi kapsamında ödeme yapmadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydı 10.600,00 TL'nin temerrüt tarihinden işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, yapılan yargılama, toplanan delillere göre; davanın kısmen kabulü ile 10.593,93 TL'nin 23.08.2014 tarihinden işleyecek avans faizi ile birlikte davalıdan tahsiline, dair karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dava, kasko sigorta sözleşmesine dayalı maddi tazminat istemine ilişkindir.
+Davacı taraf, 02.02.2014 tarihinde gerçekleşen kazada aracının hasarlandığını, sürücünün can güvenliği nedeniyle olay yerinden ayrılmak durumunda kaldığını belirterek davalı ... şirketinden kasko sigorta sözleşmesi nedeniyle fazlaya ilişkin hakları saklı kalmak kaydıyla 10.600,00 TL tazminatın tahsiline karar verilmesini talep etmiştir.
+Davalı ... rizikonun teminat dışı olduğunu savunmuştur.
+01.04.2013 tarihinde yürürlüğe giren Kasko Genel Şartlar A.5.10. maddesi “Zorunlu haller (tedavi ve yardım amaçlı sağlık kuruluşuna gitme, can güvenliği nedeni ile uzaklaşma vb) hariç olmak üzere bu maddenin 5.4 ve 5.5 nolu bentlerindeki ihlaller nedeni ile sürücünün kimliğinin tespit edilmesini engellemek için kaza yerinden ayrılması” teminat dışı hal olarak düzenlenmiştir.
+Somut olayda; kamyon sürücüsü ..., kazadan bir gün sonra karakola teslim olması üzerine alınan ifadesinde "olay yerindekilerden korktuğunu, şoka girdiğini ve kaza yerinden uzaklaştığını" belirtmiştir. Dosyada mevcut soruşturma belgelerinde kazanın sabah saat 04.30 civarında, emniyet şeridine park eden iki araçtan arkadakine kamyonun çarpması suretiyle gerçekleştiği, öndeki araçta bir kişinin olduğu, kaza sonrası çevredekilerin araçta şıkışanlara yardım etmeye çalıştıkları, sürücüye yönelik bir saldırının gerçekleşmediği anlaşılmaktadır. Bu nedenle, kamyon sürücüsünün can güvenliğini tehdit eder bir durumun oluşmadığı dosya kapsamında sabittir. Bu haliyle hasarın teminat içinde olduğunu ispat yükümlülüğü sigortalıdadır.
+Bu durumda, mahkemece olayın oluş şekline ve 01.04.2013 tarihinde yürürlüğe giren Kara Araçları Kasko Sigorta Genel Şartları A.5.10 maddesine göre sigortalının meydana gelen kazanın teminat içinde gerçekleştiğini ispat edememiş olmasına göre davanın reddine karar verilmesi gerekirken hatalı gerekçe ile davanın kabulüne dair karar verilmesi doğru görülmemiş, kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 16/09/2019 gününde oybirliğiyle karar verildi.
