@@ -1,0 +1,18 @@
+14. Hukuk Dairesi 2016/13771 E. , 2019/5269 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 14.12.2015 gününde verilen dilekçe ile gayrimenkul satış vaadi sözleşmesine dayalı tapu iptali ve tescil talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 06.06.2016 günlü hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+K A R A R
+
+Dava, gayrimenkul satış vaadi sözleşmesine dayalı tapu iptali ve tescil isteğine ilişkindir.
+Davacılar vekili, davacıların murisi ...'nın dava dışı ... ile yaptığı Kırşehir 1. Noterliğinin 27.07.1990 tarihli ve 12307 yevmiye numaralı gayrimenkul satış vaadi sözleşmesi ile ... Sanayi Sitesi 16. Blok 3 numaralı dükkan niteliğindeki taşınmazı satın aldığını, bedelini ödediğini, davalı ... Sanayi Sitesi Yapı Kooperatifinin yönetim kurulunu toplayamadığı için dava konusu taşınmazın devrini gerçekleştiremediğini iddia ederek davalı kooperatif adına olan tapu kaydının iptali ile davacılar adına tesciline karar verilmesini talep etmiştir.
+Davalı kooperatif temsilcisi, dava konusu taşınmazın kooperatif üyesi ...'e ait olduğunu, davacıların murisi olduğu belirtilen ... isminde bir üyelerinin bulunmadığını, davalı kooperatifin Kırşehir 1. Noterliğinin 27.07.1990 tarihli ve 12307 yevmiye numaralı gayrimenkul satış vaadi sözleşmesinin tarafı olmadığından husumet yöneltilemeyeceğini ileri sürerek haksız ve mesnetsiz açılan davanın reddine karar verilmesini savunmuştur.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, davalı ... Sanayi Sitesi Yapı Kooperatifi Başkanlığını temsilen ... temyiz etmiştir.
+Kaynağını Türk Borçlar Kanununun 29. maddesinden alan taşınmaz satış vaadi sözleşmeleri, Türk Borçlar Kanununun 237. maddesi ile Türk Medeni Kanununun 706. ve Noterlik Kanununun 89. maddesi hükümleri uyarınca noter önünde re’sen düzenlenmesi gereken, bir başka anlatımla geçerliliği resmi şekil şartına bağlı kılınan, tam iki tarafa borç yükleyen ve kişisel hak sağlayan sözleşme türüdür. Vaat alacaklısı, taşınmaz satış vaadi sözleşmesi ile mülkiyet devir borcu yüklenen satıcıdan edim yerine getirilmediğinde Türk Medeni Kanununun 716. maddesi uyarınca açacağı tapu iptali ve tescil davasında borcun hükmen yerine getirilmesini isteyebilir.
+Somut uyuşmazlıkta, dava konusu Kırşehir 1. Noterliğinin 27.07.1990 tarihli ve ... yevmiye numaralı gayrimenkul satış vaadi sözleşmesi davacıların murisi ile dava dışı ... arasında yapılmıştır. Davalı kooperatif tarafından dava konusu taşınmazın tahsis edildiği taşınmaz satış vaadinde bulunan ...'in zorunlu dava arkadaşı olduğu gözetilerek husumet yöneltilmeden karar verilmesi doğru görülmemiştir.
+Hal böyle olunca, mahkemece davacı tarafa adı geçen kişiye karşı da dava açması için uygun bir süre verilmeli, açılırsa o dava görülmekte olan bu dava dosyası ile birleştirilmeli, satış vaadi borçlusunun da savunma ve delilleri toplanarak sonucuna göre bir karar verilmelidir.
+Mahkemece, taraf teşkili tam olarak sağlanmadan davanın esasının karara bağlanması doğru görülmemiş, bu sebeple hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı kooperatifin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma sebebine göre sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin yatırılan harcın istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 16.09.2019 tarihinde oybirliği ile karar verildi.
