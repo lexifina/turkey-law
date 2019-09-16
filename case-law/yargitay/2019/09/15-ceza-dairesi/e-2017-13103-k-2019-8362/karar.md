@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/13103 E. , 2019/8362 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : CMK 223/2-e uyarınca beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Sanığın, katılana ait avukatlık bürosunda 07.04.2008-12.08.2011 tarihleri arasında yönetici asistanı olarak çalıştığı, bu süre zarfında büronun banka işlemleri, cari hesap işlemleri, kredi kartı, alışveriş, havale, para çekimi, personel avans işleri, büro içi para akışı işlerini de yürüttüğü, 12.08.2011 tarihinde mazeretsiz olarak işe gelmemesi üzerine katılanın sanığın yaptığı işlemleri kontrol ettiğinde, sanığın, cari hesap defterini götürdüğü, vergi ödemek üzere çektiği bir miktar parayla vergi ödemediği, ... isimli müvekkilden alınan 300 TL avansı katılana vermeyerek götürdüğü ve ayrıca bir kısım vekaletnameleri de götürdüğünü tespit ettiğini ve bu şekilde sanığın hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda; sanık savunmaları, katılan ve tanık beyanları ile tüm dosya kapsamına göre; sanığın, aksi kanıtlanamayan ve tanık beyanları ile desteklenen savunması karşısında, üzerine atılı suçu işlediğine dair mahkumiyetine yeterli, her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, sanığın mahkumiyetine yeterli, her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, sanık savunmaları ve tanık ifadelerinin çelişkili olduğuna ve mahkemece eksik araştırma ile karar verildiğine yönelik temyiz itirazlarının reddiyle hükmün ONANMASINA, 16/09/2019 tarihinde oybirliğiyle karar verildi.
