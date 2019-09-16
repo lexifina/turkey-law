@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/2837 E. , 2019/8863 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2, 62/1, 53/1-2-3, 58/6-7. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Hükmolunan cezanın, 5237 sayılı TCK'nın 58. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine ve mükerrir hakkında cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına karar verildiği halde, sanığa ait adli sicil kaydındaki hangi ilamın tekerrüre esas alındığının hükümde gösterilmemesi;
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının (1.) maddesinin "altıncı" paragrafı hükümden çıkarılarak yerine “Sanığın adli sicil kaydında bulunan, Ünye (kapatılan) 1. Sulh Ceza Mahkemesine ait 17.01.2014 tarih, 2013/567 Esas, 2014/36 Karar sayılı, TCK’nın 86/2. maddesi gereği verilen ve 28.02.2014 tarihinde kesinleşen 5 ay hapis cezası mahkumiyetine ilişkin ilam tekerrüre esas olup, sanık hakkında hükmolunan hapis cezasının, 5237 sayılı TCK'nın 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine, mükerrir hakkında cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına” ibaresinin eklenmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA; 16/09/2019 tarihinde oy birliğiyle karar verildi.
