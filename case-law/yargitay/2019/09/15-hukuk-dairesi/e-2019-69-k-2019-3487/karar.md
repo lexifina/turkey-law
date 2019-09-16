@@ -1,0 +1,8 @@
+15. Hukuk Dairesi 2019/69 E. , 2019/3487 K.
+
+"İçtihat Metni"Davacılar ... ve ... Varisleri 1-... 2-... 3-... 4-... ile davalılar 1-... 2-... 3-... 4-... 5-... 6-... 7-... 8-... 9-... 10-... 11-... 12-... arasındaki davadan dolayı...14. Asliye Hukuk Hakimliğince verilen 15.07.2014 gün ve 2013/380-2014/336 sayılı hükmü onayan 23. Hukuk Dairesinin 28.12.2016 gün ve 2016/2949-5485 sayılı ilamı aleyhinde davalılar ... ve ... vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Karar düzeltme talebinin kural olarak temyiz incelemesini yapan Yargıtay Hukuk Dairesince incelenmesi gerekmekte ise de; Yargıtay Büyük Genel Kurulu'nun 09.02.2018 gün 2018/1 sayılı işbölümü kararı ile arsa payı karşılığı inşaat yapım sözleşmesinden kaynaklanan ve 01.07.2016 tarihinden sonra temyiz ya da karar düzeltme talepli olarak Yargıtay'a gelen dosyalardaki temyiz ya da karar düzeltme taleplerini incelemek görevi Yargıtay 15. Hukuk Dairesi'ne verildiğinden karar düzeltme talebi Dairemizce incelenmiştir.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre davalılar ... ve ...'nun HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 275,00 TL para cezası ile bakiye 27,10 TL red harcının karar düzeltme isteyen davalı ...'a, 275,00 TL para cezası ile bakiye 27,10 TL red harcının karar düzeltme isteyen davalı ...'na yükletilmesine, 16.09.2019 gününde oybirliğiyle karar verildi.
