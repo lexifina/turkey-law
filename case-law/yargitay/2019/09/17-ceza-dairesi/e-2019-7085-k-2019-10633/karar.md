@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2019/7085 E. , 2019/10633 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜMLER : İstinaf isteminin esastan reddi
+
+Antalya 17. Asliye Ceza Mahkemesinin 2017/431 Esas ve 2018/454 Karar sayılı ilamı ile hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından verilen mahkumiyet hükümlerine karşı, sanığın CMK'nın 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Antalya Bölge Adliye Mahkemesi 8. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 21.12.2018 gün, 2018/2504 Esas ve 2018/2580 Karar sayılı "Esastan Red" kararına karşı, sanık tarafından usulüne uygun olarak açılan temyiz davası incelenip görüşüldü:
+I-Sanık hakkında konut dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan hükümlerin temyiz incelenmesinde;
+Hükmolunan cezaların miktarları ve türleri gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizleri mümkün olmadığından, sanık ...’in temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİNE,
+II-Sanık hakkında hırsızlık suçundan kurulan hükmün temyiz incelenmesine gelince;
+5271 sayılı CMK'nın 288. maddesi ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesi ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesi ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlenmiştir.
+Sanığın temyiz isteminin, suçu işlemediğine, suç tarihinde İstanbul’da olduğuna yönelik olduğu belirlenmekle, sanığın temyiz isteminin maddi vakıa denetimi gerektiren bir sebebe dayandığının ve CMK’nın 289. maddesinde düzenlenen hukuka aykırılık nedenlerinin de bulunmadığının anlaşılması karşısında; sanık ...’in temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİNE, 16.09.2019 tarihinde oy birliğiyle karar verildi.
