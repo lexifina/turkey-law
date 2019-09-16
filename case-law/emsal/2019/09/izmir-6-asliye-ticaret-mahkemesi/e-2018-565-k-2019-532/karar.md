@@ -1,0 +1,37 @@
+T.C.
+İZMİR
+6. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2018/565 Esas
+KARAR NO : 2019/532
+DAVA : Tazminat
+DAVA TARİHİ : 28/12/2018
+KARAR TARİHİ : 16/09/2019
+Mahkememizde görülmekte olan Tazminat (Trafik Sigorta Sözleşmesi Kaynaklı Rücuen) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; 22.10.2017 tarihinde davalının ZMMS yapmış olduğu ... plakalı araç, ... sevk ve idaresindeki ... plakalı ile davacıya ait ... plakalı aracın karıştığı maddi hasarlı trafik kazası meydana geldiğini, kazanın oluşumunda ... plakalı araç sürücüsünün asli kusurlu olduğunu, davalı şirketin ... plakalı aracın ZMMS tanzim etmesi nedeniyle dava konusu araçta meydana gelen hasardan police limiti ile sorumlu olduğunu, araçtaki hasarın ONARIMI İÇİN YEDEK PARÇA VE İŞÇİLİK ÜCRETİ olarak 8.362-TL harcama yapılmasına rağmen davalı sigorta şirketi tarafından sadece 3.389,38-TL ödeme yapıldığını, hasar bedelinin tespiti için eksper raporu alındığını, bakiye hasar bedeli, değer kaybı ve eksper ücretinin tazmini için KTK 97. md gereğince davalıya başvurulmasına rağmen herhangi bir ödeme yapılmadığını, yerleşik Yargıtay uygulamalarında da kabul edildiği üzere sigorta şirketinin kaza nedeniyle meydana gelen gerçek zarardan sorumlu olduğunu belirttiği ve fazlaya ilişkin hakları saklı kalmak suretiyle 50-TL bakiye hasar onarım bedeli ve 50-TL değer kaybının sigorta şirketine başvuru tarihi olan 12.12.2018 haksız fiilin gerçekleştiği tarihinden itibaren işleyecek ticari faizi ile birlikte tahsilini, yargılama giderleri, eksper ücreti ve avukatlık ücretinin karşı tarafa yükletilmesine karar verilmesini dava ve talep etmiştir.
+Davalı vekili cevap dilekçesinde özetle; davacı tarafından açılan davanın haksız olduğunu, sigorta şirketinin sigortalısının kusuru oranında zarardan sorrumlu olduğunu, gerçek zararın araştırılması gerektiğini, davalının belirsiz alacak davası açmakta hukuki yararı bulunmadığını, davalı tarafından 18.01.2018 tarihinde 3.389,38-TL hasar, 26.01.2018 tarihinde 2.783-TL rücu ve 13.12.2018 tarihinde 1.470-TL ödeme yapıldığını, ödeme yapıldığını davalı şirketin sigortalı araç sürücüsünün kusuru oranında, poliçe teminatı dahilinde ve poliçe teminat limitiyle sınırlı olarak sorumlu olduğunu, yapılan incelemede araçlardaki hasarların uyumlu olmadığının tespit edildiğini, kusur ve hasar bakımından bilirkişi raporu alınması gerektiğini, araçta meydana gelen hasarın teminat kapsamı dışında olduğunu, davacının ancak dava tarihinden itibaren faiz talep edebileceğini belirttiği ve davanın reddi gerektiğini savunmuştur.
+Davacı vekili tarafından kaza tespit tutanağı, Sigorta şirketine başvuru belgeleri, ekspertiz raporu ve araca ilişkin fotoğrafların ibraz edilmiştir.
+Sigorta Bilgi ve Gözetim Merkezi tarafından davacıya ait araç sigorta bilgilerinin gönderilmiştir.
+Davalı sigorta şirketi tarafından sigorta poliçesi ve hasar dosyasının ibraz edilmiştir.
+Olaya karışan araçların trafik kayıtlarının celbedilmiştir.
+Dosya Kazaya karışan araç sürücülerinin olayda kusurlarının bulunup bulunmadığı bulunuyor ise oranının ne olduğu, Davacıya ait araçta kaza nedeniyle meydana gelen hasarların neler olduğu ve miktarı ,Araçta değer kaybı olup olmadığının, varsa miktarının, Hasardan davalı şirketin sorumluluğunun bulunup bulunmadığı, Davacının hangi tarihten itibaren ne tür faiz talebinde bulunabileceğinin tespiti noktalarında inceleme yapılmak üzere bilirkişiye tevdi edilmiş , bilirkişi mahkememize ibraz ettiği ayrıntılı ve gerekli raporunda ... Plakalı araç sürücüsünün kazanın oluşumunda %100 oranında tam ve asli kusurlu olduğunu, davacı tarafa ait ... plaka sayılı araç sürücüsünün kusursuz olduğunu, kaza nedeniyle davacıya ait araçta sonuç olarak 8.362,42 TL hasar meydana geldiğini, davalı sigorta şirketince 3.389,38 TL ödeme yapıldığı, bakiye 4.973,04 TL olduğunu, ... plakalı araçta bu kaza nedeniyle 2000 TL değer kaybı meydana geldiğini belirtmiştir.
+Davacı vekili tarafından bilirkişi incelemesinden sonra harçlandırılmış ıslah dilekçesi ibraz edilmiş ve davalıya tebliği sağlanmıştır.
+Dava, trafik kazasından kaynaklı davacı aracında oluşan hasar ve değer bedeline ilişkin maddi tazminat davasıdır.
+Tüm dosya kapsamı birlikte değerlendirildiğinde; taraflar arasındaki uyuşmazlığın kazaya karışan araç sürücülerinin olayda kusurlarının bulunup bulunmadığı bulunuyor ise oranının ne olduğu, davacıya ait araçta kaza nedeniyle meydana gelen hasarların neler olduğu, hasardan davalı şirketin sorumluluğunun bulunup bulunmadığı, davacının hangi tarihten itibaren ne tür faiz talebinde bulunabileceğinin tespiti noktalarında toplandığı anlaşılmakla; mahkememizce yapılan yargılamada toplanan deliller ve bilirkişinin mahkememize ibraz ettiği raporunda davalı tarafa ait ... Plakalı araç sürücüsünün kazanın oluşumunda %100 oranında tam ve asli kusurlu olduğunu, davacı tarafa ait ... plaka sayılı araç sürücüsünün kusursuz olduğunu, kaza nedeniyle davacıya ait araçta sonuç olarak 8.362,42 TL hasar meydana geldiğini, davalı sigorta şirketince 3.389,38 TL ödeme yapıldığı, bakiye 4.973,04 TL olduğunu, ... plakalı araçta bu kaza nedeniyle 2000 TL değer kaybı meydana geldiğine ilişkin ayrıntılı gerekçeli raporu kapsamı birlikte değerlendirilerek ıslah dilekçesindeki talep ile bağlı kalınarak davanın kabulüne karar verilmiştir.
+HÜKÜM :
+Yukarıda yazılı bulunan gerekçeye göre;
+1-Davacı tarafından değer kaybı bakımından açılan tazminat davasının kısmen KABULÜNE,
+Araç değer kaybı 50,00 TL nin temerrüt tarihi olan 25/12/2018 tarihinden itibaren işleyecek ticari faizi ile birlikte ,
+Araç değer kaybı 480,00 TL nin ıslah tarihi tarihi olan 09/07/2019 tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsili ile davacıya ödenmesine,
+2-Davacı tarafından hasar bakımından açılan tazminat davasının kabulüne,
+Hasar bedeli 50,00 TL nin temerrüt tarihi olan 25/12/2018 tarihinden itibaren işleyecek ticari faizi ile birlikte ,
+Hasar bedeli 4.923,00 TL nin ıslah tarihi tarihi olan 09/07/2019 tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsili ile davacıya ödenmesine,
+Harçlar Yasası gereğince karar tarihi itibariyle alınması gereken 375,90 TL nispi ilam harcından, peşin alınan 35,90 TL nispi harç ve değer arttırım nedeniyle alınan 99,00 TL tamamlama harcı indirildikten sonra kalan 241,00 TL harcın davalıdan alınarak, Hazineye gelir kaydına,
+Davacının kendisini duruşmalarda vekil ile temsil ettirdiği anlaşıldığından, karar tarihinde yürürlükte bulunan AAÜT'ye göre davanın kabul oranına göre takdir ve tayin edilen 2.725,00 TL vekalet ücretinin davalıdan alınarak, davacıya verilmesine,
+Davacı tarafından iş bu davada sarf edilen 500,50 TL yargılama gideri, 236,00 TL ekspertiz ücreti ile 176,00 TL harç gideri olmak üzere toplam 912,50 TL yargılama giderinin davanın kabul oranına göre %94,18 i olan 859,39 TL sinin davalıdan alınarak, davacıya verilmesine, bakiye giderin davacı üzerinde bırakılmasına,
+Davacının yatırdığı gider avansından kullanılmayan kısmının, karar kesinleştiğinde resen iadesine,
+İlişkin, davacı vekilinin yüzüne karşı davalı vekilinin yokluğunda kararın tebliğinden itibaren 2 hafta içerisinde, mahkememize veya bulunduğu yerde varsa Asliye Ticaret Mahkemesi'ne, yoksa Asliye Hukuk Mahkemesine verilecek istinaf dilekçesi ile, İzmir Bölge Adliye Mahkemesi nezdinde, istinaf kanun yolu açık olmak üzere verilen karar, açıkça okunup, usulen anlatıldı. 16/09/2019
+Katip...
+e-imzalı
+Hakim...
+e-imzalı
