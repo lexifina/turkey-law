@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2019/8188 E. , 2019/10564 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık ... hakkında hırsızlık, iş yeri dokunulmazlığının ihlali ve mala zarar verme suçlarından verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+I)Sanık ... hakkında hırsızlık ve mala zarar verme suçlarından kurulan hükümlerin temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre, sanık ...’nin temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usûl ve kanuna uygun bulunan hükümlerin, tebliğnameye uygun olarak ONANMASINA,
+II)Sanık ... hakkında iş yeri dokunulmazlığının ihlali suçundan kurulan hükmün temyiz incelemesinde;
+25.08.2009 ve 21.06.2011 tarihli hükümlerde sanık hakkında 1 yıl hapis cezası verildiği, 21.06.2011 tarihli hüküm sanığın temyizi üzerine Yargıtay 17. Ceza Dairesinin 06.10.2016 tarihli kararıyla "Bozma" kararı verildiği, 1412 sayılı CMUK'nun 326/son maddesi gereğince ''Hüküm yalnız sanık tarafından veya onun lehine Cumhuriyet Savcısı veya 291. maddede gösterilen kimseler tarafından temyiz edilmişse yeniden verilen hüküm, evvelki hükümle tayin edilmiş olan cezadan daha ağır olamaz.'' şeklindeki düzenleme uyarınca kazanılmış hakkın sonuç ceza miktarı yönünden oluşacağı ancak somut olayda olduğu gibi bozmadan önce verilen ve sadece sanık tarafından temyiz edilen kararda sanık hakkında iş yeri dokunulmazlığının ihlali suçundan verilen 1 yıl hapis cezasının kazanılmış hak oluşturduğu gözetilmeden, 2 yıl hapis cezasına hükmedilmesi,
+Bozmayı gerektirmiş, sanık ...’nin temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasına "CMUK'nun 326/son maddesi uyarınca kazanılmış hak nedeniyle, sanık hakkında hükmolunan 2 yıl hapis cezasının 1 yıl hapis cezası üzerinden infazına” cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,16.09.2019 tarihinde oy birliğiyle karar verildi.
