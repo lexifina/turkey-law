@@ -1,0 +1,12 @@
+14. Hukuk Dairesi 2018/5339 E. , 2019/5244 K.
+
+"İçtihat Metni" 14. Hukuk Dairesi
+MAHKEMESİ : Gaziantep Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+MAHKEMESİ : Adana 5. Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 25.06.2008 tarihinde verilen dilekçeyle tapu iptali ve tescil (kadastrol parselin ihyası) olmazsa tazminat talep edilmesi üzerine yapılan duruşma sonunda davanın reddine dair verilen 27.12.2016 tarihli hükmün istinaf yoluyla incelenmesi davacı vekili tarafından talep edilmiştir. Gaziantep Bölge Adliye Mahkemesi 14. Dairesi'nce istinaf talebinin esastan reddine dair verilen kararın davacı vekili tarafından temyiz edilmesi üzerine yapılan temyiz incelemesi sonunda Dairemizin 08.05.2018 tarih 2017/4698 Esas, 2018/3573 Karar sayılı ilamı ile Gaziantep Bölge Adliye Mahkemesi 14. Hukuk Dairesinin kararının bozulmasına karar verilmiştir. Dairemizin bu ilamına karşı davalı ... vekili tarafından karar düzeltme isteminde bulunulması üzerine dosya ve içeriği incelenerek gereği görüşülüp düşünüldü.
+K A R A R
+
+6110 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi uyarınca; bölge adliye mahkemelerinin Resmî Gazete’de ilan edilecek göreve başlama tarihine kadar, 1086 sayılı Kanunun temyize ilişkin yürürlükteki hükümlerinin uygulanmasına devam olunacağı; bölge adliye mahkemelerinin göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanunun 26/9/2004 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ilâ 454. madde hükümlerinin uygulanmasına devam olunacağı belirtilmiştir.
+Bölge adliye mahkemelerinin 20/07/2016 tarihinde tüm yurtta göreve başlayacağı 29525 sayılı Resmi Gazete'de ilan edildiğinden, bu tarihten sonra verilen kararlar hakkında 6100 sayılı Kanunun kanun yollarına ilişkin hükümleri uygulanacaktır. 6100 sayılı Kanunun 341 ila 381. maddelerinde istinaf, temyiz ve yargılamanın iadesi kanun yollarına yer verilmiş, 1086 sayılı HUMK döneminde tanınmış olan karar düzeltme yoluna yer verilmemiştir. Bölge Adliye Mahkemesi kararlarının temyizi üzerine Dairemizce verilen kararlar aleyhine karar düzeltme yoluna gidilmesi mümkün olmadığından bu yöndeki dilekçenin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı ... vekili tarafından verilen karar düzeltme istemini içeren dilekçenin REDDİNE, peşin yatırılan harcın istek halinde yatırana iadesine, 16.09.2019 tarihinde oybirliği ile karar verildi.
