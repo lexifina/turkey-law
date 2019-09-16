@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2019/6173 E. , 2019/8188 K.
+
+"İçtihat Metni"
+Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Şereflikoçhisar Asliye Ceza Mahkemesiyle Gaziantep 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Yargıtay C.Başsavcılığının 07/05/2019 tarihli 2019/46360 sayılı tebliğnamesi ile uyuşmazlığın çözümü için dosyanın gönderilmesi üzerine Dairemizin 28/05/2019 gün ve 2019/4200 Esas 2019/5861 sayılı Kararı ile yetki uyuşmazlığının daha önce çözüldüğü ve mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdi edildiği, ancak dosyanın mahalline gönderilmek yerine 18/07/2019 tarihli tebliğname ile yeniden görüş bildirilerek Dairemize gönderildiği anlaşıldığından, Dairemizce yeniden karar verilmesine yer olmadığına, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 16/09/2019 tarihinde oy birliğiyle karar verildi.
