@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/25515 E. , 2019/10548 K.
+
+"İçtihat Metni" Parada sahtecilik suçundan sanık ... hakkında 27.06.2013 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nın 197/1. madde ve fıkrası uyarınca mahkumiyetine dair; İZMİR 9. Ağır Ceza Mahkemesinin 30.03.2015 gün ve 2015/63 esas, 2015/73 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafinin, suçun sabit olmadığına ve lehe hükümlerin uygulanmasına yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 16.09.2019 gününde oybirliğiyle karar verildi.
