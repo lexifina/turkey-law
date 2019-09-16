@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2019/6188 E. , 2019/8190 K.
+
+"İçtihat Metni"
+Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sırasında; Hilvan Asliye Ceza Mahkemesiyle Şanlıurfa 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Hilvan Asliye Ceza Mahkemesinin yetkisizlik kararında itiraz yasa yolu yerine temyiz yasa yolunun gösterildiği, sanık tarafından da anılan kararın temyiz edildiği, bu temyiz başvurusunun itiraz yasa yolu olarak değerlendirilmesi gerektiği, bu itirazın merci Ağır Ceza Mahkemesince usulünce incelenerek kararın kesinleşmesi sağlanmadan dosyanın Dairemize gönderildiği, bu haliyle henüz yetki ihtilafı oluşmadığı anlaşıldığından, gereği için incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 16/09/2019 tarihinde oy birliğiyle karar verildi.
