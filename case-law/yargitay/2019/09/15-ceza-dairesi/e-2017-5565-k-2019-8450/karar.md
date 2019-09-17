@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/5565 E. , 2019/8450 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Sanık hakkında; TCK'nın 158/1-f-son, 62/1, 52/2, 53/1 maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan, sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın www.sahibinden.com adlı internet sitesinde satılık otomobil ilanı verdiği ve ilanında gösterdiği irtibat numarasının katılan tarafından arandığı, sanığın katılan ile yaptığı telefon görüşmesinde; ilanda belirttiği otomobili satma konusunda sözde pazarlık yaparak anlaştıktan sonra katılandan 24.12.2009 tarihinde 200 TL, 28.12.2009 tarihinde de 500 TL kapora istediği, sanık tarafından verilen posta çeki hesap numarasına yatırmasına rağmen, sanığa bir daha ulaşamadığı, sanığın aracı katılana teslim etmediği gibi aldığı parayı da iade etmediği, bu şekilde sanığın üzerine atılı nitelikli dolandırıcılık suçunu işlediğinin iddia edildiği olayda; sanığın savunması, katılan ve tanık beyanları, banka dekontu ve tüm dosya kapsamından anlaşıldığından, sanık hakkında nitelikli dolandırıcılık suçundan verilen mahkumiyet hükmünde her hangi bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın sair temyiz itirazlarının reddine; ancak;
+Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanığa fazla ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasa'nın 8. maddesi uyarınca uygulanması gereken CMUK'nın 321.maddesi gereğince BOZULMASINA; fakat, bu aykırılığın yeniden yargılama yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından, adli para cezasının uygulanmasına ilişkin olarak sırasıyla ''60 gün'', ''50 gün'' ve ''1.250 TL'' adli para cezası terimlerinin tamamen çıkartılarak yerine, sırasıyla ''40 gün'', ''33 gün'', ''825 TL'' adli para cezası ibarelerinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 17.09.2019 tarihinde oybirliğiyle karar verildi.
