@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2018/4157 E. , 2019/14088 K.
+
+"İçtihat Metni"MAHKEMESİ: ... Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki taşınmaza el atmanın önlenmesi ve eski hale getirilmesi davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davalı idareler vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 14. Hukuk Dairesince istinaf isteminin kabulü ile HMK'nun 353/1-b-3 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi, davacı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R -
+Dava konusu taşınmaza el atmanın önlenmesi ve eski hale getirilmesi istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idareler vekilleri tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 14. Hukuk Dairesince HMK’nun 353/1-b-1 maddesi uyarınca esastan kabulü ile yerel mahkeme kararının kaldırılarak 6100 sayılı HMK'nun 353/1-b-2 maddesi uyarınca yeniden esas hakkında karar verilmiş olup, hüküm davacı vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre, dava konusu ... ili ... ... mahallesi 128 ada 69 parsel taşınmaza enerji nakil hattı geçirilmek suretiyle el atıldığından el atmanın önlenmesi ve eski hale getirilmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun kabulü ile 6100 sayılı HMK'nun 353/1-b-2 maddesi uyarınca esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir. Davacı vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine,17/09/2019 gününde oybirliğiyle karar verildi.
