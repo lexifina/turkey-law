@@ -1,0 +1,8 @@
+13. Ceza Dairesi 2019/3030 E. , 2019/12686 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanıklar ..., ...’in 10.02.2011 tarihinde gerçekleştirdikleri eylem sebebiyle İstanbul Anadolu 2. Asliye Ceza Mahkemesi’nin 2011/459 E 2013/135 Karar sayılı ilamı ile yargılandığı, dosyanın Yargıtay'a gönderildiği ve UYAP üzerinden yapılan incelemede ... ve ... hakkında Yüksek Yargıtay 2. Ceza Dairesi tarafından 11.11.2014 tarih 2014/20581 Esas 2014/26335 Karar sayılı ilamıyla sanıkların 10.02.2011 tarihinde işledikleri Bakırköy 6. Asliye Ceza Mahkemesi’nin 2011/195E-2015/295 Karar sayılı dosyasından bahsedilerek aynı gün katılan kuruma ait Bahçelievler semtinden 400 kg bakır kabloyu çaldıkları, Bahçelievler'de meydana gelen olayla ilgili soruşturmanın Kocasinan Polis Merkezi'nin 481 nolu suç kaydında devam ettiği anlaşılarak sanıklar hakkında zincirleme suç hükümlerinin değerlendirilmesi mümkün ise birleştirilmesi, yargılamaları sona ermiş ise, dosyası getirtilip incelenerek, sonucuna göre sanıkların hukuki durumlarının değerlendirilmesi gerekirken, eksik araştırma ve inceleme sonucu yazılı şekilde hüküm kurulmasından bahisle bozulmuş olduğu görülmekle; İstanbul Anadolu 2. Asliye Ceza Mahkemesi’nin 2011/459 E 2013/135 Karar sayılı dosyasında sanıklar ..., ... hakkındaki temyiz istemini değerlendiren Yüksek Yargıtay 2. Ceza Dairesi tarafından incelenmesi uygun görüldüğünden Dairemizin GÖREVSİZLİĞİNE, dosyanın incelenmek üzere adı geçen Daireye gönderilmesine, 17/09/2019 tarihinde oy birliği ile karar verildi.
