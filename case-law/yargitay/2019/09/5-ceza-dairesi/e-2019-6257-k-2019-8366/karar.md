@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2019/6257 E. , 2019/8366 K.
+
+"İçtihat Metni"
+Vergi Usul Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılanma sırasında; Kahramankazan Asliye Ceza Mahkemesi ile İzmir 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında suç tarihleri ile olayların farklı olması nedeniyle dosyaların birleştirilmesinde fiili ve hukuki yarar görülmediğinden, Kahramankazan Asliye Ceza Mahkemesinin 2014/44 Esas sayılı davası ile İzmir 6. Asliye Ceza Mahkemesinin 2016/32 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, İzmir 6. Asliye Ceza Mahkemesinin 26/03/2019 gün ve 2016/32 E. 2019/318 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 17/09/2019 tarihinde oy birliğiyle karar verildi.
