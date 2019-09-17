@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2019/1585 E. , 2019/3795 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Çocuğu veya beden veya ruh bakımından kendini savunamayacak kişiyi öldürme
+HÜKÜM : ... 4. Ağır Ceza Mahkemesinin 12.07.2017 tarih ve 2017/154 esas, 2017/210 sayılı kararıyla; TCK.nin 82/1-e, 53. maddeleri uyarınca ağırlaştırılmış müebbet hapis cezasına ilişkin mahkumiyet hükmüne yönelik istinaf talebinin esastan reddine.
+
+TÜRK MİLLETİ ADINA
+
+Sanık müdafiinin 5271 sayılı CMK’nin 299. maddesi uyarınca uygun görülmeyen duruşmalı inceleme talebinin REDDİNE karar verilmiştir.
+Sanık ... hakkında; maktul ...’ya yönelik nitelikli kasten öldürme suçundan kurulan mahkumiyet hükmüne karşı istinaf kanun yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 28.12.2017 gün, 2017/1078 esas ve 2017/1107 sayılı kararına ilişkin; sanık müdafii ve katılan Aile, Çalışma ve Sosyal Hizmetler Bakanlığı vekili tarafından yasal süre içerisinde yapılan temyiz başvuruları üzerine yapılan incelemede,
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 28.12.2017 gün, 2017/1078 esas ve 2017/1107 sayılı kararında isabetsizlik görülmemiş olduğundan, sanık müdafiinin; ceza belirlenirken haksız tahrik indirimi ve takdiri indirim uygulanması gerektiğine ve sair sebeplere yönelen, katılan Bakanlık vekilinin ise; suç vasfına, ceza miktarına ve sair sebeplere yönelen temyiz itirazlarının reddiyle, kendisini vekil ile temsil ettiren Aile, Çalışma ve Sosyal Hizmetler Bakanlığı lehine vekalet ücretine hükmedilmemesi usul ve yasaya aykırı görüldüğünden, "Avukatlık Asgari Ücret Tarifesi gereğince 3.960,00.- TL maktu vekalet ücretinin sanıktan alınarak kendisini vekil ile temsil ettiren Aile, Çalışma ve Sosyal Hizmetler Bakanlığına ödenmesine" ibaresinin hüküm fıkrasının ilgili bölümüne CMK’nin 303/1-h maddesi uyarınca eklenmesi suretiyle düzeltilen hükme yönelik temyiz başvurularının tebliğnamedeki düşünce gibi, 5271 sayılı CMK’nin 302/1. maddesi uyarınca ESASTAN REDDİNE, aynı Kanunun 304/1. maddesi uyarınca dosyanın ... 4. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE ve hükmolunan ceza miktarına ve tutuklulukta geçen süreye göre sanığın tahliye talebinin REDDİNE, 17.09.2019 gününde oy birliği ile karar verildi.
