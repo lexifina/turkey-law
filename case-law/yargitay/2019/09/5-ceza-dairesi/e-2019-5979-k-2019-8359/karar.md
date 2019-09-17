@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2019/5979 E. , 2019/8359 K.
+
+"İçtihat Metni"
+5607 sayılı Yasaya muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Bismil 1. Asliye Ceza Mahkemesiyle Aksaray 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ... suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Bismil 1. Asliye Ceza Mahkemesinin 2019/145 Esas sayılı davası ile Aksaray 1. Asliye Ceza Mahkemesinin 2018/1775 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın Aksaray 1. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 17/09/2019 tarihinde oy birliğiyle karar verildi.
