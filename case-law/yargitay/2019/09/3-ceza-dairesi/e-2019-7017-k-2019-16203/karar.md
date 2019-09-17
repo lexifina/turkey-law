@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2019/7017 E. , 2019/16203 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyete dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Gerekçeli karar başlığında mağdurun adı ve soyadının yazılmaması suretiyle 5271 sayılı CMK'nin 232/2-b maddesine aykırı davranılması,
+2) Adli rapor içeriğine göre suç tarihinin 29.10.2009 olmasına rağmen, gerekçeli karar başlığında 24.11.2009 olarak gösterilmesi,
+3) Mahkemece sanığa, "Denetim süresinde yeni bir suç işlediğinin iddia edilmesi sebebiyle, duruşmaya gelip bu konuda beyanda bulunması veya diyeceklerini duruşma gününe kadar yazılı olarak bildirmesi gerektiği, mazeretsiz olarak duruşmaya gelmediği ve diyeceklerini yazılı olarak bildirmediği takdirde yokluğunda cezaya hükmolunabileceği" uyarısını içeren davetiye tebliği yerine, zorla getirileceği uyarısını muhtevi davetiyenin tebliğ edilmesi neticesinde, sanığın yokluğunda karar verilmesi suretiyle savunma hakkının kısıtlanması,
+4) Kasten yaralama suçundan hakkında hükmün açıklanmasının geri bırakılmasına karar verilen sanığın, denetim süresi içinde kasıtlı suç işlemesi nedeniyle 5271 sayılı CMK'nin 231/11. maddesi uyarınca hakkındaki hükmün açıklanması sırasında sanık hakkında infaz edilecek hüküm, kurulan yeni hüküm olacağından kararın dayandığı tüm delillerin, bu delillere göre ulaşılan sonuçların, iddia, savunma, tanık anlatımları ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eyleminin ve yüklenen suçun unsurlarının nelerden ibaret olduğunun, hangi gerekçeyle hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması ve bu şekilde cezanın şahsileştirilmesi gerektiği nazara alınmadan, yazılı şekilde gerekçesiz hüküm kurulmak suretiyle Anayasa'nın 141, CMK'nin 34, 223 ve 230. maddelerine aykırı davranılması,
+Kabule göre;
+5) Adli tıp kriterleri açısından kemik kırıklarının hayat fonksiyonlarına etkisinin hafif (1) ile ağır (6) derece şeklinde sınıflandırılması ve 5237 sayılı TCK'nin 87/3. maddesinde kemik kırığının hayat fonksiyonlarına etkisine göre cezanın en fazla (1/2) oranında artırılması öngörülmüş olması karşısında, mağdurun vücudundaki kemik kırığının hayat fonksiyonlarına etkisinin orta (2.) derece olduğunun belirtilmesine rağmen, TCK'nin 3. maddesine göre orantılılık ilkesine aykırı olarak (1/3) oranında artırım yapılması suretiyle sanığa fazla ceza verilmesi,
+6) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle, hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerle, 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, 17.09.2019 gününde oy birliğiyle karar verildi.
