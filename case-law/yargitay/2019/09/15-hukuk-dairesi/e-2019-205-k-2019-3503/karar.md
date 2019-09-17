@@ -1,0 +1,8 @@
+15. Hukuk Dairesi 2019/205 E. , 2019/3503 K.
+
+"İçtihat Metni"Davacı ... Gayrimenkul Dan. İnş. Dek. Tur. ve Org. Hiz. ... ile davalı ... arasındaki davadan dolayı...1. Asliye Hukuk Hakimliğince verilen 13.04.2017 gün ve 2016/208-2017/167 sayılı hükmü onayan Dairemizin 01.11.2018 gün ve 2018/3421-4228 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ise de davalı vekilinin 12.09.2019 tarihli dilekçesi ile karar düzeltme hakkından feragat ettiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Mahkemece davanın kabulüne dair verilen kararın Dairemiz'in 01.11.2018 günlü, 2018/3421 Esas 2018/4228 Karar sayılı ilamı ile onanması üzerine davalı vekillerince karar düzeltme isteminde bulunulmuş ise de; mahkemece Dairemize gönderilen 12.09.2019 havale tarihli dilekçede kimlik tespiti yapılan davalı vekili Avukat ... 'ın karar düzeltme isteminden feragat ettiği, dosyada bulunan ... 15. Noterliği'nin 18.03.2016 gün, 03321 yevmiye nolu vekâletnamede davalı vekili Avukat ... 'ın kanun yollarından feragat etme yetkisinin bulunduğu, 01.07.2018 tarihli yetki belgesinde Avukat ... 'ın karar düzeltme talebinden feragat eden Avukat ... 'a vekâletnamedeki tüm yetkilerini kapsayan yetki verdiği, neticede Avukat ... 'ın karar düzeltme isteminden feragat etme yetkisinin bulunduğu anlaşıldığından, davalının karar düzeltme isteminin feragat nedeniyle reddine karar verilmiştir.
+SONUÇ: Yukarıda açıklandığı üzere davalı ...'ın karar düzeltme isteminin feragat nedeniyle REDDİNE, ödediği karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davalıya geri verilmesine, 17.09.2019 gününde oybirliğiyle karar verildi.
