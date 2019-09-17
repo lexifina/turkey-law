@@ -1,0 +1,18 @@
+17. Hukuk Dairesi 2016/19221 E. , 2019/8101 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davası üzerine yapılan yargılama sonunda davanın kısmen kabulüne ilişkin verilen hüküm davacı vekili tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalıların sürücüsü, işleteni ve trafik sigortacısı olduğu aracın 03.01.2010 tarihinde davacı yayaya çarparak yaralanmasına neden olduğunu, davacının uzun bir süre çalışamadığını, tedavi süresi boyunca devamlı olarak İstanbul'dan ... Şifa Hastanesine gelip gittiğini, davacı gayrimenkul sektöründe çalıştığı için gerek komisyon gerekse ücretinden mahrum kaldığını, bu ve daha sonraki aşamalarda kalem kalem belirtecekleri nedenlerden dolayı davacının maddi anlamda zarara uğradığını, kalça kemiğinin kırılması ve takılan platinler nedeniyle uzun süre evde yatalak olarak yatmak zorunda kaldığını, bu süre zarfında acı ve ıstırap çektiğini beyanla şimdilik 1.000,00 TL maddi tazminatın davalılardan müştereken ve müteselsilen tahsiline, 20.000,00 TL manevi tazminatın davalı ...'den tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı ... vekili, davanın reddini savunmuştur.
+Davalı ...Ş. vekili, davanın reddini savunmuştur.
+Mahkemece; iddia, savunma, toplanan deliller ve benimsenen bilirkişi raporuna göre; davanın maddi tazminat talebi yönünden kısmen kabulü ile 42.753,84 TL maddi tazminat bedelinin davalı ...'den kaza tarihinden itibaren yasal faizi ile birlikte, davalı ... şirketinden dava tarihinden itibaren işleyen yasal faizi ile birlikte müştereken ve müteselsilen tahsili ile davacıya verilmesine, davanın manevi tazminat talebi yönünden kısmen kabulü ile, takdiren 4.000,00 TL tazminat bedelinin davalı ... den kaza tarihinden itibaren yasal faizi ile birlikte tahsili ile davacıya verilmesine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına ve 6111 sayılı kanun ile platin bedelinden SGK sorumluluğunda olmasına göre, davacı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi ve manevi tazminat istemine ilişkindir.
+Manevi tazminat zenginleşme aracı olmamakla beraber, bu yöndeki talep hakkındaki hüküm kurulurken olay sebebiyle duyulan acı ve elemin kısmen de olsa giderilmesi amaçlanmalı ve bu sebeple tarafların sosyal ve ekonomik durumları ile birlikte olayın meydana geliş şekli ve tarafların kusur durumu da gözönünde tutularak, 6098 sayılı B.K.’nın 56.maddesindeki (818 sayılı BK'nın 47. maddesi) özel haller dikkate alınarak, hak ve nasafet kuralları çerçevesinde bir sonuca varılmalıdır. Zira, M.K'nın 4. maddesinde, kanunun takdir hakkı verdiği hallerde hakimin hak ve nasafete göre hükmedeceği öngörülmüştür.
+Belirtilen hususlar dikkate alındığında, davacı için takdir olunan manevi tazminatın bir miktar az olduğu görülmüş ve hakkaniyete uygun şekilde manevi tazminata hükmedilmek üzere kararın bozulması gerekmiştir.
+3-Davacı taraf; bakıcı gideri ve yol gideri talep etmiş olmakla, mahkemece bu hususta olumlu olumsuz karar verilmemiş olması doğru görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının REDDİNE, (2) ve (3) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 17.09.2019 tarihinde oybirliğiyle karar verildi.
