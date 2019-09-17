@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/10583 E. , 2019/5277 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Davacının dayandığı 30.11.1973 tarih 6 sıra numaralı tapu kaydının tesisinden itibaren tüm tedavüllerinin Tapu Müdürlüğü ve Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığı'ndan sorularak getirtilmesi, tapu kayıtları revizyon görmüş ise revizyon gördüğü taşınmazların da tutanak örnekleri ile tapu kayıtlarının getirtilerek dosya içerisine konulması,
+2- Fen bilirkişi raporunda 251 ada 1 parsel sayılı taşınmazın da davacının dayandığı tapu kaydının kapsamında kaldığı belirtildiği ve kadastro tutanağında 19.01.1960 tarih ve 6 sıra numaralı tapu kaydının uygulandığı anlaşıldığından, anılan tapu kaydının tesisinden itibaren tüm tedavüllerinin, Tapu Müdürlüğü ve Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığı'ndan sorularak getirtilmesi, tapu kayıtları revizyon görmüş ise revizyon gördüğü taşınmazların da tutanak örnekleri ile tapu kayıtlarının getirtilerek dosya içerisine konulması,
+3- Dava konusu taşınmaza komşu 107 ada 1, 190 ada 54, 204 ada 18, 206 ada 21, 251 ada 2 ve 4 parsel sayılı taşınmazların kadastro tutanaklarının onaylı suretleri ile varsa kadastro tespitlerinin dayanağını oluşturan kayıtların ve kadastro tespitleri kesinleşmişse kadastro sonucunda oluşmuş tapu kayıtlarının getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 17.09.2019 gününde oybirliğiyle karar verildi.
