@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2015/21617 E. , 2019/34781 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere, aracın müsaderesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık, dava konusu çayları... Ltd. Şirketine ait olduğunu ve şirkete ait faturaların mevcut olduğunu, kendisinin de çayları pazarladığını, suçlamayı kabul etmediğini beyan ederek, soruşturma aşamasında gümrük beyannamesi ile ithalatçı firma tarafından ...Ltd. Şirketi adına düzenlenmiş 25.10.2010 tarih... numaralı fatura fotokopisini ibraz etmesi karşısında; gerçeğin kuşkuya yer bırakmayacak şekilde belirlenmesi açısından, 25.10.2010 tarih 031975 numaralı faturayı düzenleyen ... Ticaret İth. İhr. Ve San. Ltd. Şti. adlı firma yetkilisinin dinlenmesi, dava konusu çayları ...Ltd. Şirketine satıp satmadığının, çayları nereden aldığının ve buna dayanak belgelerin sorulması, 25.10.2010 tarih ... numaralı faturanın ve sunulacak diğer faturaların ilgili firma defterlerinde kayıtlı olup olmadığının, olayda yakalanan çaylarla uygunluk arz edip etmediğinin tespiti ile ithale kadar inilmek suretiyle zincirleme menşei araştırmasının tamamlanması, ilgili Gümrük İdaresinden gümrük giriş beyannameleri tüm ekleriyle birlikte getirtilip, dava konusu tüm belgeler konusunda uzman bilirkişiye tevdi edilerek cins, miktar, menşei ve sair özellikleri itibariyle ayniyet tespiti yaptırılması ve sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanık ... katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 17.09.2019 tarihinde oy birliğiyle karar verildi.
