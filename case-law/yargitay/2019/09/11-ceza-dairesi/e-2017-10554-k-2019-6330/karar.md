@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/10554 E. , 2019/6330 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Mahkumiyet
+
+2007 takvim yılında düzenlenen birden fazla sahte faturayı KDV indiriminde kullanan sanık yönünden, 5237 sayılı TCK‘nin 43. maddesi uyarınca zincirleme suç hükümlerini uygulayan Mahkemenin takdir ve kabulünde bir isabetsizlik görülmemiş olduğundan tebliğnamedeki bu hususlara ilişen bozma düşüncelerine iştirak edilmemiş; KDV indiriminde kullanılan son faturanın 03.10.2007 tarihli olması nedeniyle suç tarihinin 25.11.2007 olduğu dikkate alınarak, gerekçeli karar başlığına "01.06.2012" şeklinde yanlış yazılan suç tarihinin mahallinde düzeltilmesi ve uzun süreli hapis cezası ertelenen sanık hakkında, 5237 sayılı TCK'nin 53. maddesinin 3. fıkrası uyarınca, aynı maddenin 1. fıkrasının c bendinde yer alan hak yoksunluğunun kendi altsoyu dışında kalan kişiler yönünden hapis cezasının infazı tamamlanıncaya kadar uygulanması gerektiğinin Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+Toplanan deliller gerekçeli kararda incelenip, sanığa yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, temel cezayı teşdit gerekçesi ile cezayı artırıcı ve azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafii ve katılan vekilinin yerinde görülmeyen temyiz nedenlerinin reddiyle hükmün ONANMASINA, 17.09.2019 tarihinde oy birliği ile karar verildi.
