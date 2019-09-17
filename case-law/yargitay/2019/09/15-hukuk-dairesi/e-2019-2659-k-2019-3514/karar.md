@@ -1,0 +1,10 @@
+15. Hukuk Dairesi 2019/2659 E. , 2019/3514 K.
+
+"İçtihat Metni"Davacı-k.davalı ... ile davalı-k.davacı ...İnş. Nak. Gıda San. ve Tic. Ltd. Şti. arasındaki davadan dolayı ... 4. Asliye Hukuk Hakimliğince verilen 05.04.2018 gün ve 2017/28-2018/119 sayılı hükmü bozan Dairemizin 14.01.2019 gün ve 2018/3884-2019/117 sayılı ilamı aleyhinde davacı-k.davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Davacı asıl ... tarafından verilen 22.04.2019 tarihli dilekçe ile Dairemizin 14.01.2019 gün 2018/3884 Esas, 2019/117 Karar sayılı bozma ilamına karşı karar düzeltme talebinde bulunulmuştur.
+Dairemizin bozma ilamı davacı vekili Avukat ...'a 12.03.2019 tarihinde tebliğ edilmiş olup, 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde öngörülen 15 günlük süresi içinde ve 28.03.2019 tarihine kadar karar düzeltme talebinde bulunulmamıştır. Davacının avukatı da 13.04.2019 tarihli dilekçesi ile karar düzeltme süresi geçtikten sonra vekillikten çekilmiştir. Karar düzeltme süresi içerisinde dava dosyasına intikal etmiş vekâletten azil bulunmamaktadır.
+Bu halde; Yargıtay ilamının karar düzeltme isteyen taraf vekiline tebliğinden itibaren uygulanması gereken 1086 sayılı HUMK'nın 440. maddesi uyarınca 15 günlük yasal süre içerisinde yapılmadığından davacı asılın karar düzeltme dilekçesi süresinden sonra ise de; ilk derece mahkemesinin karar düzeltme dilekçesinin süresinde verilip verilmediği ve karar düzeltme yolunun açık olup olmadığını denetleyip, karar verme yetkisi bulunmadığından mahkemenin 24.04.2019 tarihli ara karar başlıklı ek kararının kaldırılarak süresinden sonra yaptığı 22.04.2019 tarihli karar düzeltme dilekçesinin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle mahkemenin 24.04.2019 tarihli ara karar başlıklı ek kararının kaldırılmasına, davacı asıl ...'ın 22.04.2019 tarihli karar düzeltme dilekçesinin süre yönünden REDDİNE, ödediği karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davacı-k.davalıya geri verilmesine, 17.09.2019 gününde oybirliğiyle karar verildi.
