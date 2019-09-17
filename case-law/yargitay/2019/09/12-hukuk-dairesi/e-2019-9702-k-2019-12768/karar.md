@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2019/9702 E. , 2019/12768 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi
+
+Taraflar arasındaki dava sonucu Bölge Adliye Mahkemesince verilen hükmün Dairemizce bozulması üzerine, verilen direnme kararına ilişkin dava dosyası 02.12.2016 tarihinde yürürlüğe giren 6763 sayılı Yasa'nın 45. maddesi ile 6100 sayılı HMK'na eklenen geçici 4/1. maddesi uyarınca Dairemize gönderilmiş olmakla, dosyadaki belgeler okundu, gereği görüşülüp, düşünüldü:
+02.12.2016 tarihinde yayımlanarak yürürlüğe giren 6763 sayılı Kanunun 43. maddesi ile değişik 6100 sayılı Hukuk Muhakemeleri Kanununun 373. maddesinin 5.fıkrası “İlk derece mahkemesi veya bölge adliye mahkemesi kararında direnirse, bu kararın temyiz edilmesi durumunda inceleme, kararına direnilen dairece yapılır. Direnme kararı öncelikle incelenir. Daire, direnme kararını yerinde görürse kararını düzeltir; görmezse dosyayı Yargıtay Hukuk Genel Kuruluna gönderir” hükmünü içermektedir.
+Dairemizce verilen 19/11/2018 gün ve 2017/8971 E. 2018/11649 K. sayılı bozma kararı usul ve yasaya uygun bulunmuş olup Bölge Adliye Mahkemesince verilen direnme kararının yerinde olmadığı anlaşıldığından, temyiz incelemesi yapılmak üzere dosyanın 6763 sayılı Kanunun 43.maddesi ile değişik 6100 sayılı HMK'nun 373. maddesinin 5.fıkrası uyarınca yetkili ve görevli Yargıtay Hukuk Genel Kurulu'na gönderilmesine, 17/09/2019 gününde oybirliğiyle karar verildi.
