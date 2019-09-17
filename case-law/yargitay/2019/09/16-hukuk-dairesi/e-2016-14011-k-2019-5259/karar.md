@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/14011 E. , 2019/5259 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen 17.09.2019 gün ve saatte temyiz eden Hazine vekili Avukat ... ile aleyhine temyiz istenilen ... vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Dosya kapsamından, davacının çekişmeli taşınmazın zilyetliğini önceki zilyedinden devraldığı ve güncelleme tarihi itibariyle fiili kullanıcısının kendisi olduğunun kanıtlandığı anlaşıldığından davanın kabulüne karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, çekişmeli 4079 parsel sayılı taşınmazın tapu kaydının beyanlar hanesine taşınmazın davacı ...’in fiili kullanımında bulunduğu şerhinin yazılarak Hazine adına tesciline karar verilmiş; hüküm, davalılar vekili ile davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 2.037.00 TL vekalet ücretinin davalılardan alınarak duruşmada kendisini vekil ile temsil ettiren davacı tarafa verilmesine,
+Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davalılardan alınmasına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 17.09.2019 gününde oybirliği ile karar verildi.
