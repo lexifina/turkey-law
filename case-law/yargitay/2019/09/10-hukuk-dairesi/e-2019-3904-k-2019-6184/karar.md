@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2019/3904 E. , 2019/6184 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, ödeme emri iptali stemine ilişkindir.
+Mahkemece, hükümde belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davalı limited şirketin, borçlarına ilişkin ödeme emirlerinin iptali için açılan işbu davada, mahkemece davanın kabulü ile dava konusu ödeme emirlerinin iptaline karar verildiği anlaşılmıştır.
+6100 sayılı HMK m. 119/1-e gereğince davacının, iddiasının dayanağı olan bütün vakıaların sıra numarası altında açık özetlerini bildirmek, m. 194 gereğince de taraflar, dayandıkları vakıaları, ispata elverişli şekilde somutlaştırma yükümlülüğü vardır. Tarafların, dayandıkları delilleri ve hangi delilin hangi vakıanın ispatı için gösterildiğini açıkça belirtmeleri zorunludur.
+Bir davada haklı çıkabilmek için soyut veya genel hatlarıyla bir iddiayı ortaya koymak yeterli değildir. Aynı zamanda bu iddiaların, ispata elverişli hale getirilerek zaman, mekân ve içerik olarak somutlaştırılması gerekir. En azından iddianın araştırılabilmesine yönelik somut bilgi ve açıklamaların sunulması gerekir. İddia somutlaştırıldıktan sonra hâkim ve karşı taraf, bunun üzerinden savunma ve yargılama yapabilecektir. Soyut iddialar ve vakıalar üzerinden değerlendirme yapılması mümkün değildir.
+Somutlaştırma yükü, genel anlamda tarafların açıklama ödevinin bir parçası ve layihalar teatisi aşamasındaki tezahür şeklidir. Somutlaştırma yükü, basit yargılama ve kendiliğinden araştırma ilkesinin uygulandığı davalarda da geçerlidir.
+HMK m. 31 gereğince, Hâkim, uyuşmazlığın aydınlatılmasının zorunlu kıldığı durumlarda, maddi veya hukuki açıdan belirsiz yahut çelişkili gördüğü hususlar hakkında, taraflara açıklama yaptırabilir; soru sorabilir; delil gösterilmesini isteyebilir. Davaya konu talebin somutlaştırılmaması halinde önce hâkim, m. 31 ve 119/1-e gereğince davayı aydınlatma ödevi ve ön incelemedeki görevi gereği, somut olmayan hususların belirlenmesini davacıdan istemeli, gerekirse tarafa açıklattırma yaptırmalı, bu eksiklik giderildikten sonra yargılamaya devam etmelidir.
+Belirtilen açıklamalar nazarında dava dosyası incelendiğinde, davacının hangi ödeme emirlerinin iptalini talep ettiği dosya kapsamına göre net değildir. Ayrıca mahkemece dava konusu ödeme emirlerinin iptaline şeklinde karar verilmiş ise de, ödeme emirleri numarası belirtilmediğinden hangi ödeme emirlerinin iptal edildiği dosya kapsamından anlaşılamamaktadır. O halde mahkemece, öncelikle davacının talebi net olarak açıklattırılmalı (ödeme emirlerinin tarih ve numarası),davacı tarafça yapılacak açıklamaya istinaden belirtilen ödeme emirlerine ilişkin evraklar getirtilip ,irdelenmeli ve sonucuna göre hüküm kurulması gerekmektedir.
+Mahkemece, bu maddi ve hukuki olgular gözetilmeksizin, yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle sair hususlar incelenmeksizin BOZULMASINA,17.09.2019 gününde oybirliğiyle karar verildi.
