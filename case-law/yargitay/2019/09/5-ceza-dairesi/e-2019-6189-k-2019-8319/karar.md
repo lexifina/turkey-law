@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2019/6189 E. , 2019/8319 K.
+
+"İçtihat Metni"
+4733 sayılı Yasaya muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Çatak Asliye Ceza Mahkemesiyle Beytüşşebap Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Çatak Asliye Ceza Mahkemesinin 2019/7 Esas sayılı davası ile Beytüşşebap Asliye Ceza Mahkemesinin 2019/20 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın Beytüşşebap Asliye Ceza Mahkemesinin 2019/20 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 17/09/2019 tarihinde oy birliğiyle karar verildi.
