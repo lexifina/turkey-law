@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/3213 E. , 2019/9039 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesi uyarınca açıklanan TCK'nın 179/2, 53. maddeleri gereğince mahkûmiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, 5237 sayılı Türk Ceza Kanunu'nun 179/2, 53. maddeleri gereğince 2 ay hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Karşıyaka 4. Sulh Ceza Mahkemesinin 10/11/2010 tarihli ve 2010/1464 esas, 2010/1194 karar sayılı kararını müteakip sanığın denetim süresi içerisinde 16/08/2015 tarihinde trafik güvenliğini tehlikeye sokma suçunu işlediği ve Çeşme 2. Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği ve hükmün 29/12/2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. maddesi gereğince açıklanmasına dair Karşıyaka 8. Asliye Ceza Mahkemesinin 26/04/2016 tarihli ve 2016/248 esas, 2016/583 karar sayılı ilamını kapsayan dosya incelendi;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin, atılı suçun unsurlarının oluşmadığına, eksik inceleme ile hüküm kurulduğuna ve lehe hükümlerin uygulanmadığına ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 18/09/2019 tarihinde oybirliğiyle karar verildi.
