@@ -1,0 +1,9 @@
+16. Ceza Dairesi 2019/4738 E. , 2019/5453 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Afyonkarahisar 2. Ağır Ceza Mahkemesinin 21.09.2017 tarih ve 2017/305 - 2017/302 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : 3713 sayılı Kanunun 3/1 maddesi yollamasıyla TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62/1, 53, 58/9 maddesi yollaması ile 58/6, 63. maddeleri gereği mahkumiyete dair istinaf başvurusunun esastan reddi
+
+Dosya incelenerek gereği düşünüldü:
+Afyonkarahisar 2. Ağır Ceza Mahkemesinin 21.09.2017 gün ve 2017/305 Esas ve 2017/302 Karar sayılı kararına yönelik istinaf isteminin esastan reddine dair Antalya Bölge Adliye Mahkemesi 2. Ceza Dairesinin 23.11.2017 gün ve 2017/3001 Esas, 2017/2640 Karar sayılı kararının sanık ... müdafiince temyizi üzerine bu kararın Dairemizin 16.01.2019 gün ve 2018/1060 Esas, 2019/122 Karar sayılı kararı ile bozulmasına karar verildiği, bunun üzerine Antalya Bölge Adliye Mahkemesi 2. Ceza Dairesince 12.03.2019 tarihinde Dairemizin (2) numaralı bozma nedeninde dosya kapsamına ve hakkaniyete uygun bir indirim yapılması gerekirken yetersiz gerekçe ile asgari düzeyde indirim yapılmak suretiyle yazılı şekilde hüküm kurulduğunun belirtilmesi, devamında (3) numaralı bozma nedenine (2) numarasının verilmesi karşısında, (2) numaralı bozma nedeninin maddi/kopyalama hatasından kaynaklanıp kaynaklanmadığı hususunda tereddüt hasıl olduğundan bu hususta Dairemizden görüş istemiştir. Yapılan incelemede, karara sehven TCK 221/4-2.maddesi gereğince yapılan indirimin asgari düzeyde yapılması şeklindeki bozma gerekçesinin yazıldığı ve hükmün 3.maddesinin numarasının sehven 2 olarak gösterildiği anlaşıldığından 25.03.2019 tarihinde Tavzih Kararı verilerek dosya içerisine alınmakla, bu hususta yeniden bir karar verilmesine yer olmadığından dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.09.2019 tarihinde oybirliğiyle karar verildi.
