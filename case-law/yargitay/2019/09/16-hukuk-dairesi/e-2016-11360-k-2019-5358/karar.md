@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/11360 E. , 2019/5358 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Uygulama kadastrosu sırasında ... İlçesi ... Köyü çalışma alanında bulunan ve tapuda davacılar ... ve ... adlarına kayıtlı bulunan eski 130 ada 4 parsel sayılı 2.500,00 metrekare yüzölçümündeki taşınmaz, aynı ada ve parsel numarasıyla ve 2.348,14 metrekare yüzölçümlü olarak tespit edilmiştir. İtirazları komisyonca reddedilen davacılar ... ve ... , uygulama kadastrosu sırasında kendilerine ait taşınmazın yüzölçümünün eksildiği iddiasına dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazın komisyon tutanağındaki tespit gibi tapuya tesciline karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 18.09.2019 gününde oybirliği ile karar verildi.
