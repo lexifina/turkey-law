@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/13337 E. , 2019/8530 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK 155/2, 62, 52, 51 maddeleri uyarınca mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanık ...’ün mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ... 'ün aralarında ticari ilişki bulunan ...'a vermiş olduğu müşteri senedini, senet borçlusunun açık kimlik bilgilerini içeren kaşenin silik olması nedeniyle, senet borçlusuna yeniden kaşeletip iade etmek üzere alıp iade etmemek suretiyle üzerine atılı hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia olunan olayda;
+Sanığın katılan ...’dan zeytin aldığı, karşılığında müşteri senetlerini verdiği, katılanın, sanığın kendisine verdiği senetlerden borçlusu .... olan 28/02/2008 vade tarihli 5.000 TL bedelli bonunun borçlu isminin ve kaşesinin silik olduğunu tam okunmadığını fark etmesi üzerine, bu eksikliğin giderilmesi için oğlu ile bonoyu sanığa gönderdiği, sanığın da bonodaki silik kısımlardaki eksikliğin giderilmesini sağladıktan sonra geri getireceğini ya da bu senet yerine çek getirebileceğini belirterek bonuyu geri aldığı, sanığın söz konusu bonoyu geri aldıktan sonra ortadan kaybolduğu ve sonradan bu bono ile ilgili olarak Bursa 4. İcra Müdürlüğü’nün 2008/3038 esas sayılı dosyası ile asıl senet borçlusu aleyhine icra takibi yaptığının anlaşıldığı; bu nedenle sanığın TCK’nın 155/1 maddesinde düzenlenen 02/12/2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253 ve 254. maddelerine göre uzlaşmaya tabi güveni kötüye kullanma suçundan cezalandırılması gerekirken yazılı şekilde suç vasfında hataya düşülmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca hükmün BOZULMASINA, 18/09/2019 tarihinde oybirliğiyle karar verildi.
