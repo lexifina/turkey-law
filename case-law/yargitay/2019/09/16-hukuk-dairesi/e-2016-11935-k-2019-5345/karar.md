@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/11935 E. , 2019/5345 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Uygulama kadastrosu sırasında ... Mahallesi çalışma alanında ve tapuda ... adına kayıtlı bulunan eski 327 parsel sayılı 22880 metrekare yüzölçümündeki taşınmaz, 134 ada 62 parsel numarasıyla ve 19.877,85 metrekare yüzölçümlü olarak tespit edilmiştir. Davacı ..., uygulama kadastrosu sırasında kendisine ait taşınmazın yüzölçümünün eksildiğini ve bu eksikliğin komşu taşınmazlar ile tescil harici bölümden kaynaklandığını ileri sürerek dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve eski 327 parsel, yeni 134 ada 62 parsel sayılı taşınmazın Kadastro Kanunu'nun 22/a madde hükmüne göre yapılan çalışmada belirlenen sınırlarına ve krokisine göre tescil işlemlerinin yapılması için kararın kesinleşmesini takiben dosyanın Tapu Müdürlüğüne gönderilmesine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 18.09.2019 gününde oybirliği ile karar verildi.
