@@ -1,0 +1,17 @@
+7. Ceza Dairesi 2019/3661 E. , 2019/34819 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Sanık ... hakkında hükümlülük, müsadere, sanık Veysi Baran hakkında Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Katılan ... İdaresi vekilinin sanık ... hakkında kurulan beraat hükmüne yönelik temyiz incelemesinde;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan ... İdaresi vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II) Sanık ... müdafiinin temyiz talebinin incelenmesinde;
+Dairemizce de kabul gören Yargıtay Ceza Genel Kurulu'nun 08.04.2014 tarihli ve 2013/7-591 Esas, 2014/171 Karar sayılı kararında ayrıntıları belirtildiği gibi; suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işleniş yer ve zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özellikler birlikte değerlendirilip, sanığın eylemlerini bir suç işleme kararının icrası kapsamında gerçekleştirip gerçekleştirmediği ve hakkında TCK'nun 43. maddesinin uygulanıp uygulanmayacağı hususlarının tartışılarak belirlenmesi bakımından;
+Temyiz incelenmesine konu bu dosyaya ilişkin suç tarihinin 26.06.2008, iddianame düzenleme tarihinin ise 22.10.2008 olduğu,
+UYAP kayıtlarında yapılan incelemeye göre;
+Sanık hakkında Gürpınar Asliye Ceza Mahkemesi'nin 2008/790 Esas ve 2009/210 Karar sayılı dosyasına ilişkin suç tarihinin 20.05.2008, iddianame düzenleme tarihinin 30.10.2008 olduğu ve sanık hakkında 5607 sayılı Yasanın 3/5. maddesine muhalefet suçundan mahkumiyet kararı verildiği ve 20/02/2012 tarihinde kesinleştiği,
+Sanık hakkında Gevaş Asliye Ceza Mahkemesi'nin 2008/186 Esas ve 2009/280 Karar sayılı dosyasına ilişkin suç tarihinin 21.05.2008, iddianame düzenleme tarihinin 30.06.2008 olduğu ve sanık hakkında 5607 sayılı Yasanın 3/5. maddesine muhalefet suçundan mahkumiyet kararı verildiği ve 13.03.2013 tarihinde kesinleştiği,Sanık hakkında Yüksekova 1. Asliye Ceza Mahkemesi'nin 2009/546 Esas ve 2010/256 Karar sayılı dosyasına ilişkin suç tarihinin 18.02.2008, iddianame düzenleme tarihinin 27.07.2009 olduğu ve sanık hakkında 5607 sayılı Yasanın 3/5. maddesine muhalefet suçundan mahkumiyet kararı verildiği ve 30.11.2017 tarihinde kesinleştiği,
+Sanığın üzerine atılı eylemlerin benzer mahiyette olduğu dikkate alınarak, suç tarihine ve işlenen suçun niteliğine göre sanığın eylemlerinin TCK'nun 43. maddesi kapsamında zincirleme biçimde kaçakçılık suçunu oluşturup oluşturmadığının takdir ve değerlendirilmesi bakımından sanık hakkında kesinleşen dosyaların getirtilip incelenerek ilgili belgelerin örneklerinin dosya arasına konulması ve eylemlerinin TCK'nun 43. maddesi kapsamında değerlendirilmesi halinde kesinleşen üç dosyada kanun yararına bozmaya gidildikten sonra bu dosyalarında birleştirilmesine karar verilmesinin düşünülmesi gerekirken yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 18.09.2019 tarihinde oy birliğiyle karar verildi.
