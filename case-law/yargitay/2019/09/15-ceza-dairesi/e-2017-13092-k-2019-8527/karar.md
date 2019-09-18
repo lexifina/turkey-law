@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/13092 E. , 2019/8527 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK 155/2, 62, 52, 53 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanık ...’in mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanığın, katılan ...'ten kiraladığı ekmek fırını ile birlikte katılan ...'e ait aracı da kullanmak üzere fırınla birlikte teslim aldığı halde sonrasında çalındığını ileri sürerek aracı iade etmediği, bu suretle hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda;
+Katılan ...'nın dükkanını 2010 tarihinde ... isimli şahsa kiraladığı, söz konusu dükkanın fırın olarak işletildiği, devam eden süreçte, ...’un fırını işletememesi üzerine sanık ...'e devrettiği, bu devrin katılanlar tarafından onaylanarak ... ile sanık ... arasında 03/12/2010 başlangıç tarihli bir yıl süreli kira kontratı tanzim edildiği, katılanın kiraladığı dükkan ile birlikte kullanması için eşi katılan ... adına kayıtlı .... plakalı 1991 model Dodge marka kamyonu fırın işlerinde kullanılmak üzere sanığa verdiği, sanığın devam eden süreçte dükkanı kapatmasına rağmen kamyonu katılanlara teslim etmediği, söz konusu kamyonu 1500 TL bedel karşılığında hurdacıya sattığı, katılan ...'nın hurdacıda bulunan kamyonu bulması üzerine olayın açığa çıktığı, taraflar arasında kira sözleşmesi bulunmakla hizmet ilişkisinin bulunmadığı hususları birlikte değerlendirilerek, eylemin 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253 ve 254. maddeleri gereğince uzlaşma kapsamında kalan ve TCK'nın 155/1 maddesinde düzenlenen güveni kötüye kullanma suçunu oluşturacağı gözetilmeden, suç vasfının tayininde yanılgıya düşülmek suretiyle hizmet nedeniyle güveni kötüye kullanma suçundan yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun'un 8. maddesi uyarınca uygulanması gereken CMUK'nın 321. maddesi gereğince BOZULMASINA, 18/09/2019 tarihinde oybirliğiyle karar verildi.
