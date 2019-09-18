@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2016/7031 E. , 2019/3681 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne yönelik verilen hükmün süresi içinde davacı ve davalı tasfiye memuru vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, müvekkili ... ve kardeşleri ile davalı ... arasında arsa payı karşılığı inşaat sözleşmesi imzalandığını, sözleşmede müvekkiline satış bedeli olarak inşaatın 4. kattaki normal bir dairenin verileceğinin belirtildiğini, yine yükümlülüğünü tam olarak yerine getirmeyen tarafın karşı tarafa cezai şart olarak 10.000,00 TL ödeyeceğinin belirtildiğini, davalının müvekkili ile ilgili olarak sözleşme konusu edimlerini tam olarak yerine getirmediğini ileri sürerek sözleşmenin tam olarak ifası için gerekli 20.000,00 TL ve cezai şart bedeli 10.000,00 TL olmak üzere toplam 30.000,00 TL'nin kira yönünden hesaplanacak müspet zararın yasal faizleri ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı ... davanın reddini istemiş, dava sırasında müteveffa olmuş, mirasçıları mirası reddettiğinden davaya tasfiye memuru tarafından devam edilmiştir.
+Mahkemece iddia, savunma ve tüm dosya kapsamına göre; taraflar arasındaki sözleşmenin incelenmesinde inşaatın 01.05.2005 tarihinden itibaren 18 ayda bitirilip teslim edileceğinin taahhüt edildiği, sözleşme şartlarına uymayan tarafın 10.000,00 TL ceza ödeyeceğinin belirlendiği, davacının tapuda devir yükümlülüğünü yerine getirdiği halde, davalı müteahhidin alınan bilirkişi raporundan da anlaşıldığı üzere eksik yaptığı işler bedelinin 16.400,00 TL olduğu, sözleşmeye göre inşaatın 01.11.2006 tarihinde bitirilmesinin taahhüt edilmesine rağmen 2008 yılında yaptırılan tespitte dahi halen %50'sinin bitirilmiş olduğu gerekçesiyle, teslim edilmesi gereken tarihten itibaren dava tarihine kadar olan dönem için davacının kira geliri kaybı, sözleşme şartlarına uymayan davalıdan sözleşme gereğince cezai şart bedelinin, ve ifa için gerekli bedelin tahsiline karar verilmiş fazlaya ilişkin talepler reddedilmiştir.
+Kararı davacı vekili ve davalı tasfiye memuru vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına ve ileri sürülen temyiz sebeplerine göre davacı vekili ve davalı tasfiye memuru vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekili ve davalı tasfiye memuru vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere 18.09.2019 tarihinde oy birliğiyle karar verildi.
