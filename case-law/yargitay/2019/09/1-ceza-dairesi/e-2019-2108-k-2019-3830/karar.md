@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2019/2108 E. , 2019/3830 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürme, bu suça yardım, 6136 sayılı Yasaya muhalefet
+HÜKÜM : Sanık ... hakkında: TCK.nin 81/1, 62, 53, 58. maddeleri uyarınca 25 yıl hapis cezasına,
+
+Sanık ... hakkında 6136 sayılı Kanuna aykırılık suçundan kurulan hükme yönelik istinaf başvurusunun esastan reddine ilişkin karar 5271 sayılı CMK'nin 286/2. maddesine göre temyiz edilemeyeceğinden, sanık müdafiinin bu karara yönelik temyiz isteminin CMK'nin 298. maddesi uyarınca,
+Sanıklar... müdafilerinin uygun görülmeyen duruşmalı inceleme taleplerinin karar tarihinde yürürlükte olan 5271 sayılı CMK'nin 299. maddesinde 696 sayılı KHK'nin 100. maddesi ile yapılan değişiklik uyarınca REDDİNE karar verilmiştir.
+Sanık ... hakkında maktul ...'ı kasten öldürme, sanık ... hakkında maktulü kasten öldürmeye yardım suçlarından mahkumiyetlerine dair hükümlere karşı yapılan istinaf başvuruları üzerine hükümlerin düzeltilerek istinaf başvurularının esastan reddi kararına yönelik sanık ... müdafii, sanık ... müdafii ve katılanlar vekilinin temyiz istemlerine yönelik yapılan incelemede;
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 18/09/2018 tarihli, 2018/1301 esas, 2018/1061 sayılı kararında isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin sanığın olaya katılmasının, yardım etmesinin söz konusu olmadığına, sübuta, sanık ... müdafiinin eksik araştırmaya, delil takdirinde hata yapıldığına, meşru müdafaa ya da tahrik hükümlerinin uygulanması gerektiğine, katılanlar vekillerinin suçun tasarlanarak işlendiğine, sanık ...'in olaya doğrudan iştirak ettiğine yönelen ve yerinde görülmeyen temyiz itirazlarının CMK'nin 302/1. maddesi uyarınca tebliğnamedeki düşünceye uygun olarak ESASTAN REDDİNE, aynı Kanunun 304/1. maddesi uyarınca dosyanın ... 9. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.09.2019 gününde oy birliğiyle karar verildi.
