@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2017/84 E. , 2019/4947 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Dava konusu ...... köyü 103 ada 18 parsel sayılı taşınmaz belgesizden 1262,53 m² yüzölçümü ile bahçe vasfıyla davalı adına tespit edilmiştir.
+Davacı Hazine davalı taşınmazın öncesinin orman olduğu, Devletin hüküm ve tasarrufu altındaki yerlerin özel mülkiyete konu olamayacağını ileri sürerek tespitin iptali ile Hazine adına tescilini talep etmiştir.
+Mahkemece; davanın reddine,...... köyünde kaim, 103 ada 18 sayılı parselin tespit gibi tapuya kayıt ve tesciline karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz istemine ilişkindir.
+Taşınmazın bulunduğu yörede ilk tesis kadastrosu 766 sayılı Kanun hükümlerine göre yapılmıştır. 2015 yılında, 3402 sayılı Kadastro Kanununun 22/2-a maddesi ile yenileme çalışması ve 3402 sayılı Kadastro Kanununun Ek 5. maddesi gereği orman kadastro çalışmaları yapılmış, orman kadastrosu çalışmaları 03.10.2015 tarihinde kesinleşmiştir. Dava konusu taşınmaz 3402 sayılı Kadastro Kanununun Geçici 8. maddesi gereği yapılan kadastro çalışmalarında davalılar adına tespit edilmiş, askı ilan süresinde dava açıldığından kesinleşmemiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen davalı yararına 3402 sayılı Kanunun 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince Hazineden harç alınmasına yer olmadığına 18/09/2019 günü oy birliği ile karar verildi.
