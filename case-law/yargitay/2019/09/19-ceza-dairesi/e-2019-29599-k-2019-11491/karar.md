@@ -1,0 +1,15 @@
+19. Ceza Dairesi 2019/29599 E. , 2019/11491 K.
+
+"İçtihat Metni"MAHKEMESİ :Fikri ve Sınaî Haklar Ceza Mahkemesi
+SUÇ : 5846 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+Yargıtay Ceza Genel Kurulunun Dairemizin de benimsediği 08/04/2014 tarih 2013/7-591 Esas 2014/171 karar sayılı kararında açıklandığı üzere, bandrol yükümlülüğüne aykırılık suçlarında suçun mağdurunun doğrudan eser sahipleri olmayıp toplumu oluşturan bireyler olduğu, 5237 sayılı TCK’nin hazırlanmasında esas alınan suç teorisine göre bu durumda yani suçun mağdurunun toplumu oluşturan bireyler olması halinde tüzel kişiler suçtan zarar gören olmalarına rağmen suçun mağduru sayılmayacağından meslek birliklerinin şikayetçi olması halinde de durumun değişmeyeceği cihetle; UYAP ortamında yapılan araştırmada benzer eylem nedeniyle sanık hakkında; İstanbul Anadolu Fikri ve Sınai Haklar Ceza Mahkemesinin 01.10.2013 tarih ve 2012/60 Esas, 2013/726 sayılı kararı ile verilip Dairemizin 2016/21514 karar sayılı ilamı ile onanarak kesinleşen dava dosyasının da mevcut bulunduğunun anlaşılması karşısında;
+Anılan dosya incelenerek, suç ve iddianame tarihleri dikkate alınıp hukuki kesintinin iddianamenin düzenlenmesiyle gerçekleşeceği gözetilmek suretiyle, sanığın bir suç işleme kararının icrası kapsamında, değişik zamanlarda aynı mağdura karşı aynı suçu birden fazla işleyip işlemediğinin ve hakkında TCK'nin 43/1. maddesinin uygulanması gerekip gerekmediğinin tartışılması zorunluluğu,
+Kabule göre de;
+TCK'nin 58/3. maddesindeki "tekerrür halinde, sonraki suça ilişkin kanun maddesinde seçimlik olarak hapis cezası ile adli para cezası öngörülmüşse, hapis cezasına hükmolunur" amir hükmü karşısında, tekerrüre esas sabıkası bulunan sanık hakkında, seçimlik ceza olarak hapis cezasının tercih edilmesi gerektiği gözetilmeden yazılı şekilde hüküm tesisi,
+Bozmayı gerektirmiş ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye aykırı olarak, HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca, BOZULMASINA, yeniden yapılacak yargılamada CMUK’nin 326/son maddesinin gözetilmesine, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 18.09.2019 tarihinde oy birliğiyle karar verildi.
