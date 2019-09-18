@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/3086 E. , 2019/9065 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK 231/11 maddesi gereğince hükmün açıklanması ile TCK'nın 179/3-2, 62, 53/1-2-3. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, TCK'nın 179/3-2, 62. maddeleri gereğince 5 ay hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tabi tutulmasına dair Ankara 18. Sulh Ceza Mahkemesinin 19.02.2014 tarihli ve 2013/1301 esas, 2014/109 karar sayılı kararının 27.02.2014 tarihinde kesinleşmesine müteakip sanığın denetim süresi içinde 16.11.2014 tarihinde TCK'nın 179/3-2. maddesinde tanımlanan trafik güvenliğini tehlikeye sokma suçunu işlediği ve Ankara 43. Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 14.01.2016 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Ankara 41. Asliye Ceza Mahkemesinin 19.04.2016 tarihli ve 2016/66 Esas, 2016/256 Karar sayılı kararını kapsayan dosya incelendi
+T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 18.09.2019 tarihinde oybirliğiyle karar verildi.
