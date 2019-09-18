@@ -1,0 +1,4 @@
+20. Ceza Dairesi 2019/654 E. , 2019/4628 K.
+
+"İçtihat Metni"
+Mahkeme kararındaki nitelendirmeye, 2797 sayılı Yargıtay Kanunu'nun 14. maddesi uyarınca, Yargıtay Başkanlar Kurulu tarafından hazırlanıp 31.01.2019 tarih ve 30672 sayılı Resmi Gazete’de yayımlanarak 01.02.2018 tarihinde yürürlüğe giren Yargıtay Büyük Genel Kurulu’nun 30.01.2019 tarih ve 2019/1 sayılı iş bölümü kararına göre, Dairemizin 2019/654 esasına kayıtlı olan Elazığ 2. Asliye Ceza Mahkemesi'nin 30/10/2018 tarihli, 2018/547 esas ve 2018/1416 kararını kapsayan dosyanın Yüksek 10. Ceza Dairesince incelenmekte olan 2019/2215 esas sayılı dosya ile doğrudan bağlantılı ve birlikte incelenmesine ihtiyaç olduğu; Yargıtay 10. Ceza Dairesi Başkanlığı'nın 17/09/2019 tarih ve 39449937-2019/1193 sayılı yazısı ile anlaşıldığından Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili daireye gönderilmesine, 18/09/2019 tarihinde oybirliğiyle karar verildi.
