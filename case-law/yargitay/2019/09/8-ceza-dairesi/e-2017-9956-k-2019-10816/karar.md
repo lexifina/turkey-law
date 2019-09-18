@@ -1,0 +1,14 @@
+8. Ceza Dairesi 2017/9956 E. , 2019/10816 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkasına ait kimlik veya kimlik bilgilerinin kullanılması, özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+I- Sanık hakkında özel belgede sahtecilik suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde,
+Gerekçeli kararın bu suça ilişkin hüküm fıkrasında suç adının “özel belgede sahtecilik” yerine “başkasına ait kimlik veya kimlik bilgilerini kullanma” olarak yazılması mahallinde düzeltilebilir maddi hata olarak değerlendirilmiştir.
+Her ne kadar hükümde sanık hakkında hangi ilamın tekerrüre esas alındığı gösterilmemiş ise de; Yargıtay Ceza Genel Kurulu'nun 22.01.2013 tarih ve 2012/1431 esas, 2013/18 sayılı kararında da belirtildiği üzere, mahkemenin hükümlü hakkında tekerrür hükümlerinin uygulanması gerektiği yönündeki iradesini açıkça ortaya koymasının yeterli olduğu, tekerrüre esas alınabilecek bir hükümlülüğün bulunması halinde bu mahkumiyet, birden fazla hükümlülüğün bulunması halinde ise bunlardan en ağır olanı infaz aşamasında kendiliğinden dikkate alınması ve uygulanması mümkün görüldüğünden bu husus bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, hakkında TCK.nın 62. maddesinin uygulanmadığına ve üst sınırdan ceza tayin edildiğine ilişkin temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA,
+II- Sanık hakkında başkasına ait kimlik veya kimlik bilgilerini kullanma suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde,
+İftira suçunun özel bir halini düzenleyen TCK.nın 268. maddesinde tanımlanan "başkasına ait kimlik veya kimlik bilgilerinin kullanılması" suçunun oluşabilmesi için, kişinin işlediği suç nedeniyle kendisi hakkında soruşturma ve kovuşturma yapılmasını engellemek amacıyla, başkasına ait kimliği veya kimlik bilgilerini kullanması gerektiği somut olayda; bir başka araca çarpmak suretiyle maddi hasarlı trafik kazası yapan sanığın, kazaya karışan diğer araç sürücüsü olan ... ile birlikte düzenlendikleri maddi hasarlı trafik kazası tutanağına kardeşi olan mağdur ...'nun kimlik bilgilerini yazması karşısında ceza soruşturmasına konu olacak bir suç bulunmadığından, yasal unsurları oluşmayan atılı suçtan sanığın beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 18.09.2019 gününde oybirliğiyle karar verildi.
