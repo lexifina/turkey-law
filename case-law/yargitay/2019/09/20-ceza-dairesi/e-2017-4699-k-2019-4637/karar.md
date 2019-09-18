@@ -1,0 +1,15 @@
+20. Ceza Dairesi 2017/4699 E. , 2019/4637 K.
+
+"İçtihat Metni"Mahkeme : KAHRAMANMARAŞ 2. Ağır Ceza Mahkemesi
+Asıl Karar Tarihi - Numarası : 06.05.2013 – 2013/14 esas ve 2013/88 karar
+Ek Karar Tarihi - Numarası : 06.11.2013 - 2013/253 esas ve 2013/262 karar
+Suç : Değişen suç vasfına göre Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Sanıklar hakkında kullanmak için uyuşturucu veya uyarıcı madde bulundurma suçundan dolayı başka dava olup olmadığı, varsa sanıkların bu suçu diğer davaya konu olan suç nedeniyle verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işleyip işlemedikleri belirlendikten sonra;
+a) Sanıklar hakkında aynı suçtan açılmış başka dava yoksa veya sanıklar bu suçu daha önce işlediği suçtan dolayı verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemiş değilse, bu suç nedeniyle tedavi ve/veya denetimli serbestlik tedbiri uygulanmamış olan sanıklar hakkında, hükümden sonra 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesi ve aynı Kanun'un 85. maddesi ile 5320 sayılı Kanun'a eklenen geçici 7. maddenin 2. fıkrası uyarınca, 191. madde hükümleri çerçevesinde "hükmün açıklanmasının geri bırakılmasına",
+b) Sanıklar bu suçu, daha önce işlediği suçtan dolayı yapılan kovuşturma aşamasında hükmolunan tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemişler ise, 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesinin 5. fıkrasında öngörülen “Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlâl nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz” hükmü uyarınca, ikinci suçtan açılan bu davanın kovuşturma şartının ortadan kalkması nedeniyle, CMK'nın 223. maddesinin 8. fıkrası uyarınca “davanın düşmesine” karar verilmesinde zorunluluk bulunması,
+c) 28.06.2014 tarihinde yürürlüğe giren 6545 sayılı Kanunla TCK'nın 191. maddesinde yapılan değişiklik nedeniyle TCK'nın 191. maddesinin 4. fıkrasının (a) bendinde yer alan, "kişinin, erteleme süresi zarfında; kendisine yüklenen yükümlülüklere veya uygulanan tedavinin gereklerine uygun davranmamakta ısrar etmesi hâlinde, hakkında kamu davası açılır" hükmü gereğince sanıklara Denetimli Serbestlik Şube Müdürlüğünün uyarı davetnamesi ile 10 gün içerisinde adı geçen müdürlüğe gelmeleri konusunda ihtarda bulunulduğu; ancak sanıkların yasal sürede herhangi bir başvuru yapmamaları üzerine, sanıklara tekrar yeni bir süre verilerek başvuru yapmaları konusunda ihtaratta bulunulmadığının anlaşılması karşısında; sanıkların ilk ihtarata uymamalarının, kendilerine yüklenen yükümlülüklere uygun davranmamakta ısrar etmeleri olarak kabul edilemeyeceği gözetilmeden mahkûmiyetlerine karar verilmesi,
+Bozmayı gerektirmiş, sanıklarınn temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükümlerin BOZULMASINA, 18.09.2018 tarihinde oybirliğiyle karar verildi.
