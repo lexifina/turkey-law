@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/13328 E. , 2019/8529 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62/1, 52 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılana ait şirkette çalışan sanığın 14/11/2008 tarihinde işyerinde tahsil etmiş olduğu 690 TL parayı mal edinmek suretiyle hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda;
+Sanığın 2008 yılında işten çıkarılması sonrasında iş müfettişlerine şikayeti ve iş mahkemesinde dava açması sebebiyle katılanın yaklaşık 4 yıl sonra sanık hakkında şikayetçi olduğu ve sanık zimmetine para geçirmediğini beyan etmekle, katılan şirket çalışanlarının beyanları dışında sanığın tahsil etmiş olduğu 690 TL'yi mal edindiği kuşkuya yer vermeyecek şekilde ispatlanmadığı gibi sanık hakkında iş akdinin sona erdirilmesine dayanak olarak gösterilen tutanakta tarih olmaması, sanığın 14/11/2008 tarihinde mal edindiği iddia olunan tutarın, şirket muhasebecisinin beyanına göre suç tarihinden çok sonra 15/07/2013 tarihinde yevmiye defterine işlendiği beyanı, ceza yargılamasında sanığın üzerine atılı suçtan cezalandırılabilmesi için, suçu işlediğinin hiçbir şüpheye yer vermeyecek şekilde kesin, somut ve inandırıcı deliller ile ispatlanması gerekliliği karşısında sanığın sübut bulmayan suçtan dolayı beraatine karar verilmesi gerekirken yazılı şekilde mahkumiyetine hükmedilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin sanığın işçi olarak hakkını aradığı için hakkında şikayete gidildiği ve sanığın işten çıkarıldığı tarih 2008 olmasına rağmen 2013 yılı yevmiye defteri kaydının şikayete dayanak yapıldığına ilişkin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle 5320 sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 18/09/2019 tarihinde oybirliğiyle karar verildi.
