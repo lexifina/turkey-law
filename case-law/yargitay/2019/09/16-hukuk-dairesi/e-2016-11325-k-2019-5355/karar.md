@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/11325 E. , 2019/5355 K.
+
+"İçtihat Metni"MAHKEMESİ : HATAY KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Uygulama kadastrosu sırasında ... İlçesi ... Köyü çalışma alanında bulunan ve tapuda Suriye uyruklu ... ve müşterekleri adına kayıtlı bulunan eski 131 parsel sayılı 72.800,00 metrekare yüzölçümündeki taşınmaz, 116 ada 3 parsel numarasıyla ve 69.044,60 metrekare yüzölçümlü olarak tespit edilmiştir. Davacı Hazine, uygulama kadastrosu sırasında çekişmeli taşınmazın yüzölçümünün eksildiği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 116 ada 3 parsel taşınmazın uygulama tespitinin iptali ile, 30.03.2016 havale tarihli fen bilirkişi raporunda (A) harfi ile gösterilen 4.521,54 metrekare yüzölçümündeki tescil harici taşınmaz bölümünün çekişmeli taşınmaza eklenmek suretiyle taşınmazın 73.566,14 metrekare yüzölçümlü olarak tapuya kayıt ve tesciline karar verilmiş; hüküm, davalılar Hazine ve Kadastro Müdürlüğü vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine ve Kadastro Müdürlüğü harçtan muaf olduğundan harç alınmasına yer olmadığına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 18.09.2019 gününde oybirliği ile karar verildi.
