@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2016/18749 E. , 2019/8238 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacılar vekili, davalı ... şirketine sigortalı bulunan, davacı ... sevk ve idaresindeki aracın karıştığı tek taraflı kaza sonucu davacıların müşterek çocukları ...'nın vefat ettiğini belirterek fazlaya dair hakları saklı kalmak kaydıyla davacı baba için 1.000,00 TL davacı anne için 11.000,00 TL tazminatın davalılardan tahsilini talep etmiştir.
+Davalı vekili; davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, toplanan delillere ve benimsene bilirkişi raporuna göre; Davacı ...'nin davasının yerinde görülmediğinden reddine, davacı ...'nin davasının kabulü ile; buna göre 19.386,44 TL tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacı ...'ye verilmesine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde,dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacılar vekilinin aşağıdaki bent kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
+Karar tarihi itibariyle yürürlükte bulunan AAÜT'nin 13/1. maddesinde "Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, davanın görüldüğü mahkeme için Tarifenin İkinci Kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla (yedinci maddenin ikinci fıkrası, dokuzuncu maddenin birinci fıkrasının son cümlesi ile onuncu maddenin son fıkrası hükümleri saklı kalmak kaydıyla,) Tarifenin üçüncü kısmına göre belirlenir" düzenlemesine; 13/2 maddesinde ise "Ancak hükmedilen ücret kabul veya reddedilen miktarı geçemez" düzenlemesine yer verilmiştir.
+Somut olayda, davacı ... 1.000,00 TL maddi tazminat talebinde bulunmuştur. Mahkemece, ... yönünden davanın reddine karar verilmiş, davalı kendisini vekille temsil ettirdiğinden reddedilen maddi tazminat yönünden 1.000,00 TL vekalet ücretine hükmedilmesi gerekirken 1.500,00 TL fazla vekalet ücretine hükmolunması doğru olmayıp bozma sebebi ise de; bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden, hükmün 6100 sayılı HMK'nın geçici 3/II. maddesi delaletiyle 1086 sayılı HUMK’nun 438/7. maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davacılar vekilinin sair temyiz itirazlarının REDDİNE; (2) nolu bentte açıklanan nedenlerle, davacılar vekilinin temyiz itirazlarının kabulü ile hüküm fıkrasının 6. bendinde yer alan "1.500,00 TL" ibaresinin hükümden çıkarılarak yerine "1.000,00 TL" ibaresinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA ve peşin alınan harcın istek halinde temyiz eden davacılara geri verilmesine, 18/09/2019 gününde oybirliğiyle karar verildi.
