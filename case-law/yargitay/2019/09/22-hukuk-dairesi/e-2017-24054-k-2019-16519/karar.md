@@ -1,0 +1,21 @@
+22. Hukuk Dairesi 2017/24054 E. , 2019/16519 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 1. İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davacı vekili ile davalılardan ... Şeker Sanayi ve Tic. A.Ş. vekili tarafından istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı vekili, davacının güvenlik görevlisi olarak çalıştığını, iş sözleşmesinin haksız feshedildiğini beyan ederek kıdem tazminatı ve bir kısım işçilik alacaklarının davalıdan tahsilini talep etmiştir.
+Davalılar vekilleri, davanın reddini talep etmişlerdir.
+Mahkemece, yapılan yargılamaya, toplanan delillere ve bilirkişi raporuna göre, davanın kısmen kabulüne karar verilmiştir.
+Kararı taraf vekilleri temyiz etmiştir.
+1- Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davacı ve davalıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+Davacı Temyizi Yönünden;
+2- Taraflar arasındaki uyuşmazlık işçiye ödenen aylık ücretin miktarı ve davacının gerçek ücretinin belirlenmesi konusunda yapılan emsal ücret araştırmasının yeterli olup olmadığı noktasındadır.
+4857 sayılı İş Kanununda 32. maddenin ilk fıkrasında, genel anlamda ücret, bir kimseye bir iş karşılığında işveren veya üçüncü kişiler tarafından sağlanan ve para ile ödenen tutar olarak tanımlanmıştır.
+Çalışma yaşamında daha az vergi ya da sigorta pirimi ödenmesi amacıyla zaman zaman, iş sözleşmesi veya ücret bordrolarında gösterilen ücretlerin gerçeği yansıtmadığı görülmektedir. Bu durumda gerçek ücretin tespiti önem kazanır. İşçinin kıdemi, meslek unvanı, fiilen yaptığı iş, işyerinin özellikleri ve emsal işçilere ödenen ücretler gibi hususlar dikkate alındığında imzalı bordrolarda yer alan ücretin gerçeği yansıtmadığı şüphesi ortaya çıktığında, bu konuda tanık beyanları gözetilmeli ve işçinin meslekte geçirdiği süre, işyerinde çalıştığı tarihler, meslek unvanı ve fiilen yaptığı iş bildirilerek, ilgili işçi ve işveren kuruluşları ile Türkiye İstatistik Kurumu Başkanlığı internet sitesinde bulunan “Kazanç bilgisi sorgulama” ekranından emsal ücretin ne olabileceği araştırılmalı ve tüm deliller birlikte değerlendirilerek bir sonuca gidilmelidir.
+Somut olayda, davacı tarafından net 1.248,00 TL ücret aldığı iddia edilmiş, işveren ise davacının asgari geçim indirimi dahil 1.237,00 TL ücret aldığını savunmuştur. Yapılan yargılamada, davacının güvenlik görevlisi olarak çalıştığı, davacının asgari ücret aldığı değerlendirilerek davanın kabulüne karar verilmiştir. Mahkemece yapılan emsal ücret araştırmasının ise yetersiz olduğu anlaşılmaktadır. Davacının meslekte geçirdiği süre, işyerinde çalıştığı tarihler, meslek unvanı ve fiilen yaptığı iş bildirilerek ilgili işçi ve işveren kuruluşlarından emsal ücretin ne olabileceği sorulmalı, Türkiye İstatistik Kurumu Başkanlığı internet sitesinde bulunan “Kazanç bilgisi sorgulama” ekranından emsal ücretin ne olabileceği yeniden araştırılmalı ve dosya kapsamındaki tüm deliller bir arada değerlendirilerek aylık ücret miktarı noktasındaki uyuşmazlık çözümlenmelidir. Eksik inceleme ile yazılı şekilde karar verilmesi hatalı olup bozmayı gerektirmiştir.
+Davalı Temyizi Yönünden;
+3-Taraflar arasında işçinin yıllık izin ücretine hak kazanıp kazanamadığı hususu uyuşmazlık konusudur.
+Davacı yıllık izinlerini kullanmadığını beyan ederek yıllık izin talebinde bulunmuştur. Mahkemece davacının tüm hizmet süresi boyunca yıllık izin kullanmadığı değerlendirilerek yıllık izin ücret alacağı hüküm altına alınmıştır. Ancak davacı, 10 gün yıllık izin kullandığına, yıllık izin dönüşü iş sözleşmesinin feshedildiğine dair beyanda bulunmuştur. Ayrıca davalı tarafça davacının yıllık izin belgelerinin de dosyaya sunulduğu görülmüştür. Mahkemece davacının yıllık izin kullandığına dair beyanı ve sunulan belgeler değerlendirilmeden hüküm kurulması hatalı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı nedenlerle BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgililere iadesine, 18.09.2019 tarihinde oybirliğiyle karar verildi.
