@@ -1,0 +1,17 @@
+14. Hukuk Dairesi 2016/6920 E. , 2019/5537 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 27/07/2015 gününde verilen dilekçe ile önalım hakkından kaynaklanan tapu iptali ve tescil talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 17/03/2016 günlü hükmün Yargıtayca incelenmesi davalı tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne, davalı vekilinin duruşma isteminin süreden reddine karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+K A R A R
+
+Dava, önalım hakkına dayalı tapu iptali ve tescil istemine ilişkindir.
+Davacı vekili, müvekkilinin paydaşı olduğu 306 parsel sayılı taşınmazın dava dışı önceki paydaşı ...'in 3/16 payını 27.01.2015 tarihinde 4.100,00 TL bedelle davalıya sattığını, satışla ilgili müvekkiline noter bildirimi yapılmadığını ileri sürerek bedeli karşılığında dava konusu taşınmazda davalı adına kayıtlı payın iptali ile müvekkili adına tescilini talep etmiştir.
+Davalı, davacının teyzesi olduğunu, payı satın aldığı ...'in ise anneannesi olup tüm paydaşlar arasında akrabalık bağı bulunduğunu, dava konusu taşınmazda fiili taksim yapıldığını ve her paydaşın kendi yerini kullandığını belirterek davanın reddini savunmuştur.
+Mahkemece, davanın kabulü ile dava konusu 306 parsel sayılı taşınmazda davalı adına kayıtlı 3/16 payın iptali ile davacı adına tesciline karar verilmiştir.
+Hükmü, davalı temyiz etmiştir.
+Önalım hakkı paylı mülkiyet hükümlerine tabi taşınmazlarda bir paydaşın taşınmaz üzerindeki payını kısmen veya tamamen üçüncü bir kişiye satması halinde diğer paydaşlara bu satılan payı öncelikle satın alma yetkisi veren bir haktır. Bu hak paylı mülkiyet ilişkisi kurulduğu anda doğar ve satışın yapılmasıyla kullanılabilir hale gelir.
+Önalım davasına konu payın ilişkin bulunduğu taşınmaz paydaşlarca özel olarak kendi aralarında taksim edilip her bir paydaş belirli bir kısmı kullanırken bunlardan biri kendisinin kullandığı yeri ve bu yere tekabül eden payı bir üçüncü şahsa satarsa, satıcı zamanında bu yerde hak iddia etmeyen davacının tapuda yapılan satış nedeniyle önalım hakkını kullanması TMK’nın 2. maddesinde yer alan dürüst davranma kuralı ile bağdaşmaz. Kötüniyet iddiası 14.2.1951 tarihli ve 17/1 sayılı Yargıtay İçtihadı Birleştirme Kararı uyarınca davanın her aşamasında ileri sürülebileceği gibi mahkemece de kendiliğinden nazara alınması gerekir. Bu gibi halde savunmanın genişletilmesi söz konusu değildir. Eylemli paylaşmanın varlığı halinde davanın reddi gerekir.
+Somut olaya gelince; davalı tarafından fiili taksim savunmasında bulunulduğuna göre mahkemece, dava konusu taşınmaz üzerinde fiili taksim yapılıp yapılmadığının ve özellikle davacı ile davalının (ve buna bağlı olarak payı satın aldığı önceki paydaşın) kullandığı bölümler bulunup bulunmadığının, mahallinde keşif yapılarak taraf tanıkları da taşınmaz başında dinlenmek suretiyle araştırılması gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmemiş, bu nedenle kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, peşin yatırılan harcın istek halinde yatırana iadesine, 19/09/2019 gününde oy birliğiyle karar verildi.
