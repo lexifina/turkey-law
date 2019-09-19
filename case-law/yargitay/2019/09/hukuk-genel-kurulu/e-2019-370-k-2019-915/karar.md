@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2019/370 E. , 2019/915 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki “menfi tespit” davasından dolayı bozma kararı üzerine direnme yoluyla İstanbul Anadolu 9. Asliye Hukuk Mahkemesince verilen 25.11.2014 tarihli ve 2014/368 E.,2014/480K. sayılı kararın ilave gerekçelerle bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulunca verilen 18.12.2018 tarihli ve 2017/3-1526 E., 2018/1948K. sayılı kararın, karar düzeltme yoluyla incelenmesi davalı vekilince verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulunun bozma kararında yer alan açıklamalara göre 6100 sayılı Hukuk Muhakemeleri Kanunu’nun Geçici 3. maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 370TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine; karar düzeltme harcı peşin alındığından başka harç alınmasına yer olmadığına, 19.09.2019 tarihinde oy birliği ile kesin olarak karar verildi.
