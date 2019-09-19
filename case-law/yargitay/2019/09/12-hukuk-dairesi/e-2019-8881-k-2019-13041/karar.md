@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2019/8881 E. , 2019/13041 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Şikayetçi 3. kişi tarafından, 6183 sayılı Yasa’ya göre yapılan ihalenin feshi istemi ile icra mahkemesine başvurulduğu, yapılan yargılama sonunda mahkemece şikayetin reddine ve % 10 para cezasına hükmedildiği anlaşılmaktadır.
+Mahkemece, ihalenin feshi isteminin, 6183 sayılı Yasa hükümleri kapsamında incelenerek reddedilmesi yerinde ise de, bu yasada düzenlenmeyen ve İİK'nun 134/2. maddesine yapılmış bir atıf da olmadığından bu davada uygulama yeri bulunmayan İİK'nun 134/2.maddesine dayanılarak, şikayetçinin ihale bedelinin % 10'u oranında para cezası ile cezalandırılmasına karar verilmesi isabetsiz olup, mahkeme kararının bu nedenle bozulması gerekir ise de; anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kısmen kabulü ile ... İcra Hukuk Mahkemesi'nin 29.3.2018 tarih ve 2017/38 E. - 2018/43 K. sayılı kararının hüküm bölümünün para cezası ile ilgili “1” nolu bendinin “2.” paragrafının karar metninden tamamen çıkartılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 19/09/2019 gününde oy birliğiyle karar verildi.
