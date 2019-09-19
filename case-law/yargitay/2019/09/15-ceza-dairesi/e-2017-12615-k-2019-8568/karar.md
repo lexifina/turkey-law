@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/12615 E. , 2019/8568 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma, Bilişim sistemindeki verileri bozma veya yok etme
+HÜKÜM : Sanık hakkında her iki suçtan ayrı ayrı beraat
+
+Hizmet nedeniyle güveni kötüye kullanma ve bilişim sistemindeki verileri bozma veya yok etme suçundan, sanığın beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü,
+Sanığın, katılanın yanında sigortalı avukat olarak görev yaptığı, suç tarihinde aldığı işleri gereği gibi yürütememesi, yeterince fayda sağlayamaması ve işine gereken özeni göstermemesi nedeniyle işten ayrılmasının uygun görüldüğü, işten ayrıldığı tarihte kızgınlıkla katılana ait iş yerindeki bilgisayarda bulunan verileri bozduğu, bu surette sanığın hizmet nedeniyle güveni kötüye kullanma ve bilişim sistemindeki verileri yok etme suçunu işlediği iddia olunan somut olayda,
+Sanığın aşamalarda değişmeyen istikrarlı savunmaları, katılanın herhangi bir somut delile dayanmayan beyanları, tanık anlatımları ve tüm dosya kapsamından anlaşılacağı üzere, katılanın sanık hakkındaki şikayetinin 04/11/2009 tarihi olduğu, sanığın katılan aleyhine iş mahkemesinde şikayet tarihinden önce 25/03/2009 tarihinde işçilik hakları ile ilgili dava açıldığı da dikkate alındığında, katılanın şikayet dilekçesinde belirttiği hususlarının tanık anlatımları ile de doğrulanmadığı hususları birlikte değerlendirildiğinde, sanığın savunmasının aksini ispata yarar, her türlü şüpheden uzak somut ve inandırıcı bir delil bulunmadığı anlaşıldığından, atılı suçun sanık tarafından işlendiğinin sabit olmadığı gerekçesine dayanan mahkemenin beraat hükmünde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suç yönünden gerekçesi gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin suçun sübutuna ve eksik incelemeye yönelik temyiz itirazlarının reddiyle, beraate ilişkin hükmün ONANMASINA, 19/09/2019 tarihinde oybirliğiyle karar verildi.
