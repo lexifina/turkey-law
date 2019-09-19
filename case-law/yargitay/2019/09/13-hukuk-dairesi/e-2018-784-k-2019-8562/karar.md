@@ -1,0 +1,6 @@
+13. Hukuk Dairesi 2018/784 E. , 2019/8562 K.
+
+"İçtihat Metni"... vekili avukat ... ile ... vekili avukat ... aralarındaki dava hakkında ... 21. Asliye Hukuk Mahkemesinden verilen 07/12/2017 tarih ve 2017/382-2017/482 sayılı hükmün davalı avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı vekili avukat ... ile davacı vekili avukat ...'ın gelmiş olmalarıyla duruşmaya başlanılmış ve hazır bulunan avukatların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşuldu.
+K A R A R
+Nisbi harca tabi davalarda, hükmü temyiz eden davalının ilam harcının 1/4'nü peşin olarak yatırması gerekir. Dosya incelendiğinde davalının peşin temyiz harcını eksik yatırdığı anlaşılmaktadır. Bu durumda adı geçen davalıya eksik harcı ikmal etmesi için mehil verilmesi, harç süresi içinde ikmal edildiği takdirde dosyanın temyiz incelemesi yapılmak üzere geri gönderilmesi, süresi içinde harç yatırılmadığı takdirde kararın temyiz edilmemiş sayılmasına karar verilmesi için dosyanın mahalline geri çevrilmesine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle gereği gibi işlem yapılması için dosyanın mahalline GERİ ÇEVRİLMESİNE, 19/09/2019 gününde oybirliğiyle karar verildi.
