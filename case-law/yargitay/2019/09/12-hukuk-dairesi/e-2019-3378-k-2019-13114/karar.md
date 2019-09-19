@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2019/3378 E. , 2019/13114 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede,
+İİK'nın 351. maddesindeki, şikayetçinin dilekçe veya beyanında göstermiş olduğu delillerle bağlı olduğuna ilişkin düzenleme dikkate alındığında, şikayetçi vekilince verilen şikayet dilekçesinde, sanığın kendi vaziyetini bildiği halde çok sayıda borçlanmada bulunduğu iddiasıyla şikayette bulunulduğu, fakat açık ve net olarak sanığın hangi eylemleri ile aczine sebebiyet verdiği hususunda somut bir iddiada bulunulmadığı ve hakimin re'sen araştırma zorunluluğu da bulunmadığından, şikayet dilekçesinde gösterilen İİK'nın 332. maddesindeki suçun unsurlarının dosya kapsamına göre oluşmadığı anlaşıldığından sanığın beraatine karar verilmesi gerekirken, yazılı şekilde davanın düşürülmesine karar verilmesi;
+Kanuna aykırı ve davanın düşürülmesi kararına yönelik şikayetçi vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKMÜN BOZULMASINA, bozma sebebi 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 322. maddesi uyarınca yeniden yargılama yapılmasına gerek olmaksızın düzeltilebilir nitelikte bulunduğundan, hüküm fıkrasından “Sanık hakkında açılan davanın süresi içerisinde şikayet yapılmadığı dolayı İİK’nun 347 maddesi gereğince DÜŞÜRÜLMESİNE,” ibaresi çıkartılarak, hüküm fıkrasına “suçun unsurları oluşmadığından sanığın beraatine” ibaresi eklenmek suretiyle başkaca yönleri kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 19/09/2019 tarihinde oybirliğiyle karar verildi.
