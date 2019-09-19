@@ -1,0 +1,11 @@
+14. Hukuk Dairesi 2016/6961 E. , 2019/5500 K.
+
+"İçtihat Metni" 14. Hukuk Dairesi
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 12.10.2011 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 14.12.2015 günlü hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+K A R A R
+
+1-Temyiz dilekçesi verilirken, gerekli harç ve giderlerin tamamı ödenir. Bunların eksik ödenmiş olduğu sonradan anlaşılırsa kararı veren hakim veya mahkeme başkanı tarafından verilecek yedi günlük kesin süre içinde tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı hususu temyiz edene yazılı olarak bildirilir. Verilen süre içinde harç ve giderler tamamlanmadığı takdirde, mahkemece; kararın temyiz edilmemiş sayılmasına karar verilir. Bu kararın da temyiz edilmesi halinde, HUMK'nın 432. maddesinin son fıkrası hükmü kıyasen uygulanır (HUMK 434/2-432/son). Kararı temyiz eden davalı ... tarafından temyiz harcının ödendiğine ilişkin makbuzun dava dosyası içerisinde yer almadığı, UYAP üzerinden yapılan incelemede de tahsilat makbuzu adı altında portala kaydedilmediği anlaşıldığından; harcın davalı tarafından ödenmiş olması halinde makbuzun dosya arasına alınmasına, ödenmemiş olması halinde anılan madde uyarınca işlem yapılmasına,
+2- Gerekçeli kararın davalılar ... ile ... yönünden farklı adreslere tebliğe çıkarılmasına karşın, aynı adreste ikamet ettiğini beyan eden ve fakat adres kayıt sisteminde farklı adreste kayıtlı bulunan ...’e tebliğ edildiği, buna göre tek bir kişinin her iki adreste de aynı anda bulunmasının hayatın olağan akışına aykırı olduğu, bağlı olarak yapılan tebligatların usulüne uygun olmadığı anlaşılmıştır. Bu sebeple davalılar ... ile ...’e gerekçeli kararın 7201 sayılı Tebligat Kanunu ve Tebligat Kanunu’nun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebligat yapıldıktan ve yasal temyiz süresi beklenildikten sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE, 19.09.2019 tarihinde oy birliği ile karar verildi.
