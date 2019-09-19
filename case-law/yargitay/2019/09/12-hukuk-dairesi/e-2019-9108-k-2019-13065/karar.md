@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2019/9108 E. , 2019/13065 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davacılar tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Borçlular vekiline, gerekçeli kararın 08/05/2019 tarihinde e-tebligat ile tebliğ edildiği, borçlular vekilinin 20/05/2019 tarihinde yasal süre içerisinde temyiz başvurusunda bulunduğu anlaşıldığından, ... 1. İcra Hukuk Mahkemesinin 22/05/2019 tarih ve 2019/197 E.-2019/327 K. sayılı "temyiz talebinin süreden reddine" ilişkin ek kararın kaldırılmasına oybirliği ile karar verildikten sonra asıl kararın incelenmesine geçildi;
+Yargıtay ilamında belirtilen bozma sebepleri çerçevesinde işlem yapılarak karar verilmiş, bozma ile kesinleşen hususların yeniden temyiz sebebi yapılmasına usul hükümleri elvermemiş bulunmasına ve temyiz edilen kararda yazılı gerekçelere göre yerinde olmayan temyiz itirazlarının reddiyle bozma gereğine ve usule uygun mahkeme kararının İİK'nin 366. ve HUMK'nin 438. maddeleri uyarınca ONANMASINA, alınması gereken 44,40 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 19/09/2019 gününde oy birliğiyle karar verildi.
