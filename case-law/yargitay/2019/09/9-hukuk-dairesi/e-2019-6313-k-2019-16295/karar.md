@@ -1,0 +1,21 @@
+9. Hukuk Dairesi 2019/6313 E. , 2019/16295 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+YARGITAY KARARI
+
+Dairemizin 2019/6314, 6312, 6313, 6311 Esas (sırasıyla Amasya İş Mahkemesi’nin 2018/127, 126, 125, 116 Esas) sayılı dosyalarının birlikte incelenmesinde;
+Avukat ...’ın “müvekkil firmaya (... Gıda Ltd. Şti.) ... Cumhuriyet Başsavcılığı'nın talebi ile ... 2. Sulh Ceza Hakimliği kararı doğrultusunda TMSF'nin belirlediği yönetim kayyumu ataması gerçekleşmiş olup vekillik görevimiz de kendiliğinden son bulmuştur.” açıklaması ile dilekçe gönderdiği anlaşılmaktadır.
+Ayrıca, davalı...’nin ünvanının değişmiş olabileceği de anlaşılmaktadır.
+Bu itibarla;
+A-) İlgili Ticaret Sicili Müdürlüğü’ne / Müdürlüklerine Mahkeme tarafından müzekkereler yazılarak;
+1-Dava dosyalarında davalı olarak yer alan ... Şirketlerinin ünvanları birbirlerinden bir veya birkaç kelime ile farklı olarak yer almaktadır.
+Eldeki gerekçeli karar başlığında davalı olarak “...” yer almıştır. İmza sirkülerinde ve bir kısım SGK belgesinde ise ünvanı “... Gıda Tarım Hayvancılık Ambalaj Tekstil İnşaat Turizm Nakliye Toplu Temizlik Otomotiv Pazarlama Sanayi ve Ticaret Limited Şirketi” olarak geçmektedir. ... Şirketi temsilcisinin dilekçesinde ise ünvanı “... Gıda Tarım Hay. Teks. İnş. Tur. Nak. Top. Tem. Oto Paz. San. ve Tic. Ltd. Şti.” olarak yer almıştır.
+Mahkeme’nin yazacağı müzekkerelerde yukarıda belirtilen her üç şirket ünvanını da yazmak sureti ile yukarıda ünvanı belirtilen üç şirketin / şirketlerin ilk tesis tarihinden itibaren bu güne kadar kuruluş, ünvan değişikliği, devir, birleşme gibi yollarla aldığı tüm ticari ünvanların sorularak tespit edilip dosyaya alınması,
+2-Bu ünvanı belirtilen üç şirkete / şirketlere, gerekçeli kararın ... Şirketi temsilcisi sıfatı ile ...’ye tebliğ tarihi olan 09/07/2019 tarihinde, bu ünvanı belirtilen üç şirketin / şirketlerin kayyum tarafından idare edilip edilmediğinin, bu ünvanı belirtilen üç şirketi / şirketleri münferit ya da müşterek imzaları ile davalarda temsil ve ilzama yetkili kişinin / kişilerin açık kimlik ve adreslerinin bildirilmesinin istenmesi,
+3-Bu ünvanı belirtilen üç şirketin / şirketlerin halihazırda kayyum tarafından idare edilip edilmediğinin, bu ünvanı belirtilen üç şirketi / şirketleri halihazırda münferit ya da müşterek imzaları ile davalarda temsil ve ilzama yatkili kişinin / kişilerin açık kimlik ve adreslerinin bildirilmesinin istenmesi,
+B-)Tasarruf Mevduatı Sigorta Fonuna Mahkeme tarafından müzekkere yazılıp müzekkerede Ticaret Sicili Müdürlüğünden yukardaki “A” şıkkına cevaben bildirilen ünvanı belirtilen üç şirketin / şirketlerin zaman içinde sahip olduğu ticari ünvanlar da belirtilerek;
+1-Bu ünvanı belirtilen üç şirketin / şirketlerin gerekçeli kararın tebliği tarihi olan 09/07/2019 tarihinde kayyum tarafından idare edilip edilmediğinin, anılan tarihte bu ünvanı belirtilen üç şirketin / şirketlerin münferit ya da müşterek imzaları ile davalarda temsil ve ilzama yetkili kişinin / kişilerin açık kimlik ve adreslerinin bildirilmesinin istenmesi,
+2-Bu ünvanı belirtilen üç şirketin / şirketlerin halihazırda kayyum tarafından idare edilip edilmediğinin ve öyle ise halihazırda bu şirketi / şirketleri münferit ya da müşterek imzaları ile davalarda temsil ve ilzama yetkili kişinin / kişilerin açık kimlik ve adreslerinin bildirilmesinin istenmesi,
+C-)Yukarıdaki “A” ve “B” şıklarında yazılı araştırmalar sonucunda gerekçeli kararın bu ünvanı belirtilen şirkete / şirketlere tebliğ tarihi olan 09/07/2019 tarihinde yetkili temsilcisine/ birden fazla kişinin müştereken temsil etmesi gerekiyor ise bu kişilerin tamamına tebligatın yapılmadığının anlaşılması halinde gene yukarıdaki “A” ve “B” şeklarındaki araştırmalar sonucu tespit edilecek olan halihazırdaki yetkili temsilcisine / birden fazla kişinin müştereken temsil etmesi gerekiyor ise bu kişilerin tamamına gerekçeli kararın tebliği ile tebellüğ belgesinin / belgelerinin gönderilmesi,
+D-)Yukarıdaki “C” şıkkında belirtildiği şekilde yeniden gerekçeli karar tebliği yapılması halinde temyiz süresi sonuna kadar beklenilerek verilmesi halinde temyiz dilekçesi ile temyiz harç ve masraflarının alındığına ilişkin belgelerin eklenerek gönderilmesi için dosyanın İlk Derece Mahkemesi’ne GERİ ÇEVRİLMESİNE 19/09/2019 gününde oybirliği ile karar verildi.
