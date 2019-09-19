@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/3253 E. , 2019/9089 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK 231/11. maddesi uyarınca açıklanması ile TCK'nın 179/3-2, 62, 53/1. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, 5237 sayılı Türk Ceza Kanununun 179/3-2. maddeleri gereğince 1 ay 20 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Bergama 2. Sulh Ceza Mahkemesinin 24/09/2013 tarihli ve 2013/161 esas 2013/216 karar sayılı kararının 25/10/2013 tarihinde kesinleşmesini müteakip sanığın denetim süresi içerisinde 10/09/2015 tarihinde “trafik güvenliğini tehlikeye sokma” suçunu işlediği ve Bergama 2. Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği ve hükmün 15/03/2016 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Bergama 3. Asliye Ceza Mahkemesinin 03.05.2016 tarihli, 2016/174 esas, 2016/300 sayılı kararını kapsayan dosya incelendi;
+T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın hükmün açıklanması şartlarının oluşmadığı, lehe hükümlerin uygulanmadığına ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 19.09.2019 tarihinde oybirliğiyle karar verildi.
