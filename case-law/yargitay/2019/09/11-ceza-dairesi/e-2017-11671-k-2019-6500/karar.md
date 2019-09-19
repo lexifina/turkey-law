@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2017/11671 E. , 2019/6500 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi Belgede Sahtecilik, Başkasına ait kimlik veya kimlik bilgilerini kullanma
+HÜKÜM : Mahkumiyet
+
+1-Sanık hakkında resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmüne yönelik sanığın temyiz nedenlerinin incelenmesinde;
+5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 esas ve 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılama sürecindeki işlemlerin hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen görüşler ile delillerin gerekçeli kararda gösterilip tartışılarak değerlendirildiği, vicdanî kanının deliller ve dosyadaki bilgilerle uyumlu olarak kesin verilere dayandırıldığı, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, fiile uyan suç tipi ile yaptırımların doğru biçimde belirlenip uygulandığı, kurulan hükümde bir aykırılık bulunmadığı anlaşılmış; sanığın temyiz nedenleri yerinde görülmemiş olduğundan, hükmün ONANMASINA,
+2-Sanık hakkında başkasına ait kimlik bilgilerinin kullanılması suçundan kurulan mahkumiyet hükmüne yönelik sanığın temyiz nedenlerinin incelenmesinde;
+Sanığın adli sicil kaydında tekerrüre esas ilamı bulunmadığı anlaşılmakla tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+TCK'nin 268. maddesinde tanımlanan başkasına ait kimlik bilgilerinin kullanılması suçunun oluşması için; failin işlediği suç nedeniyle kendisi hakkında soruşturma ve kovuşturma yapılmasını engellemek amacıyla, başkasına ait kimlik bilgilerini kullanması, TCK'nin 267/1. maddesinde tanımlanan “iftira” suçunun oluşması için ise, yetkili makamlara ihbar veya şikayette bulunmak suretiyle işlemediğini bildiği halde hakkında soruşturma ve kovuşturma başlatılmasını ya da idari yaptırım uygulanmasını sağlamak için bir kimseye hukuka aykırı bir fiil isnat etmesi gerekir.
+Somut olayda; yürütülen başka soruşturma nedeniyle hakkında yakalama emri bulunan sanığın, evinde arama yapmaya gidildiği ve kolluk görevlilerince kimliği sorulduğunda, ...’e ait nüfus cüzdanını ibraz ettiği, yapılan mülakat ve kontrolde ... isimli şahıs olmadığı dosya kapsamında araması olan ... olduğu tespit edildiği olayda, işlediği suç nedeniyle kendisi hakkında soruşturma ve kovuşturma yapılmasını engelleyip başkasının kimliğini ya da kimlik bilgilerini kullanarak kendisini suçsuz, diğer kişiyi ise işlemediği bir suçun faili olarak göstermediği, 5237 sayılı TCK'nin 268. maddesindeki suçun unsurları oluşmadığı gözetilmeden beraati yerine mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 19/09/2019 tarihinde oy birliği ile karar verildi.
