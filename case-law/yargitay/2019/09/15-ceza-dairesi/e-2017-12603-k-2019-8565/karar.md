@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/12603 E. , 2019/8565 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : CMK'nun 223/2-e maddesi uyarınca ayrı ayrı beraat
+
+Dolandırıcılık suçundan, sanıkların beraatlerine ilişkin hükümler, O yer Cumhuriyet savcısı tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü,
+Sanıkların, eylem ve fikir birliği içinde hareket ederek, olay tarihinde birbirlerini tanımıyormuş gibi hareket etmek suretiyle, mağduru “bul karoyu al parayı” diye tabir edilen oyunu oynamaya sevk ettikleri, sanıkların daha önceden tezgahladıkları bu oyun vasıtası ile hileli davranışlar sergileyip, katılanı aldatıp, 150 TL parasını almak suretiyle kendilerine yarar sağladıkları, yapılan ihbar ve takipte yakalandıkları ve mağdurun parasını etkin pişmanlık göstererek iade ettikleri, bu surette sanıkların dolandırıcılık suçunu işledikleri iddia olunan somut olayda,
+Sanıkların olay sonrası kaçarken görevliler tarafından yakalandıkları ve suçta kullanılan üç adet yarım kesik iskambil kağıtlarını da görevlilere teslim ettiklerinin belirtilmesi, soruşturma safhasında bilgi sahibi olarak beyanları alınan tanıkların müştekinin beyanlarını destekler mahiyetteki anlatımları dikkate alındığında, sanıkların hileli hareketlerle ve el çabukluğu ile mağduru kandırarak parasını aldıkları, bu nedenle sanıkların eylemlerine uyan TCK'nın 157. maddesinde düzenlenen ve hükümden sonra 02/12/2016 tarih 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaştırma kapsamında kalan dolandırıcılık suçunu işlediklerinin sabit olduğu gözetilmeden mahkumiyetleri yerine beraatlerine hükmedilmesi,
+Kanuna aykırı olup, O yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu nedenle 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 19/09/2019 tarihinde oybirliğiyle karar verildi.
