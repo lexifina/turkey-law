@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2016/14813 E. , 2019/5040 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacılardan ... vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1) Dava konusu taşınmaza komşu taşınmazlara ilşkin olarak; mahkemenizde ve diğer ..... Mahkelemelerinde açılmış ve halen derdest olan dava dosyalarının onaylı örneklerinin, hükmen kesinleşenler varsa mahkeme ilâmlarının kesinleşme şerhli onaylı örneklerinin dosya arasına konulması,
+2) Çekişmeli taşınmazın bulunduğu yöreye ait ve bilirkişilerce kullanıldığı ifade edilen 1954 tarihli hava fotoğrafı bulundukları yerlerden getirtildikten sonra dava dosyasının hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek bilirkişilere bilimsel yöntemlerle, bu cümleden, hava ve uydu fotoğrafları ile kadastro paftası ölçeği harita çizim programları aracılığıyla eşitlenerek, davaya konu dosya arasında bulunan 06/11/2015 havale tarihli Fen Bilirkişilerinin düzenlediği raporda (A) harfi ile gösterilen 10.339,32 m²'lik alanın konumunun çevre parsellerle birlikte hava ve uydu fotoğrafları üzerinde gösterilmesi ayrıca hava ve uydu fotoğrafları ile kadastro paftası çakıştırılıp stereoskop aletiyle inceleme yaptırılarak, çekişmeli taşınmazın üzerinde neler gözüktüğünü (varsa bitki örtüsünün ne olduğu, yine varsa ağaçların cinsi, sayısı, yaşı, kapalılık oranı, bu kısmın orman olup olmadığı vb) belirtecek ve taşınmazın tasarruf edilen (kullanılıp, kullanılmayan) alanlardan olup olmadığını açıklayacak şekilde müşterek imzalı ek rapor alınarak dosya arasına konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun 302/4. maddesi ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddesi uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın yerel mahkemeye gönderilmesine 19/09/2019 günü oy birliğiyle karar verildi.
