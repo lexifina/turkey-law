@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2019/6332 E. , 2019/8469 K.
+
+"İçtihat Metni"
+Uyuşturucu madde kullanmak suçundan sanık ... hakkında yapılan yargılama sırasında; Antalya 9. Asliye Ceza Mahkemesiyle İstanbul 48. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Antalya 9. Asliye Ceza Mahkemesinin 2019/264 Esas sayılı davası ile İstanbul 48. Asliye Ceza Mahkemesinin 2019/138 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın İstanbul 48. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 19/09/2019 tarihinde oy birliğiyle karar verildi.
