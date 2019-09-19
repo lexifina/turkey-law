@@ -1,0 +1,17 @@
+14. Hukuk Dairesi 2016/6983 E. , 2019/5509 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 01.10.2014 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 14.01.2016 günlü hükmün Yargıtayca incelenmesi davalılar ... ve ... ortak vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+K A R A R
+
+Dava, ortaklığın giderilmesi isteğine ilişkindir.
+Davacı vekili, ... ili, ... ilçesi, ... Mahallesinde yer alan toplam 26 adet taşınmazın kullanımı konusunda müvekkili ile davalıların anlaşamadığını beyanla, taşınmazlar üzerindeki ortaklığın satış suretiyle giderilmesini talep etmiştir.
+Davalılardan ..., yargılamanın 24.11.2014 tarihli celsesinde davaya bir diyeceğinin olmadığı yönünde beyanda bulunmuş; davalı ... ve ... ortak vekili yargılamanın 17.12.2015 tarihli celsesinde bilirkişi raporunu inceleyip beyanda bulunmak için süre talep etmiştir.
+Mahkemece, dava konusu iki adet taşınmaza yönelik talepten feragat edilmesi nedeniyle davanın reddine, diğer taşınmazlar yönünden ortaklığının satış suretiyle giderilmesine karar verilmiştir.
+Hükmü, davalı ... ve ... vekili temyiz etmiştir.
+Paydaşlığın (ortaklığın) satış yoluyla giderilmesi halinde dava konusu taşınmaz üzerinde bina, ağaç v.s. gibi bütünleyici parçalar (muhdesat) varsa bunların arzla birlikte satılması gerekir. Ancak muhdesatın bir kısım paydaşlara (ortaklara) ait olduğu konusunda tapuda şerh varsa veya bu hususta bütün paydaşlar ittifak ediyorlarsa ve muhdesat arzın değerinde bir artış meydana getiriyorsa bu artışın belirlenmesi için dava tarihi itibariyle arzın ve muhdesatın değerleri ayrı ayrı tespit edilir. Belirlenen bu değerler toplanarak taşınmazın tüm değeri bulunur. Bulunan bu değerin ne kadarının arza ne kadarının muhdesata isabet ettiği yüzdelik (%...) oran kurulmak suretiyle belirlenir. Satış sonunda elde edilecek bedelin bölüştürülmesi de bu oranlar esas alınarak yapılır. Muhdesata isabet eden kısım muhdesat sahibi paydaşa, geri kalan bedel ise payları oranında paydaşlara (ortaklara) dağıtılır.
+Bütünleyici parçanın (muhdesat) arzın paydaşlarına (ortaklarına) değil de üçüncü şahsa ait olduğunun anlaşılması halinde bu kimseyi muhdesat sahibi olarak davaya dahil etmek ve ona satış bedelinden pay vermek mümkün değildir.
+Somut olayda; 19.08.2015 tarihli keşif sonrası tanzim edilen bilirkişi raporlarında davaya konu taşınmazların 13 adetinde meyve ağaçları bulunduğu, 126 ada 3 parsel sayılı taşınmaz üzerinde ise davalılardan ... tarafından yaptırılan ve inşası devam eden bina bulunduğu tespitleri yapılmıştır. Bu halde mahkemece, önce taraflara taşınmaz üzerindeki ağaçlar ile yapıların kime ait olduğu sorulmalı, bu hususta bütün paydaşlar ittifak etmiyorlar ise yukarıda değinilen ilkeler de gözetilmek suretiyle muhdesatın aidiyeti konusunda görevli mahkemede dava açmak üzere davalılara HMK'nın 165. maddesi uyarınca uygun bir süre verilmeli, mahkemece verilen süre içerisinde dava açıldığı takdirde sonucu beklenmeli, açılmadığı takdirde o konuda uyuşmazlık yokmuş gibi davaya devam edilmelidir. Açıklanan bu nedenle kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; bir kısım davalılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan temyiz harcının istek halinde yatıranlara iadesine, 19.09.2019 tarihinde oy birliği ile karar verildi.
