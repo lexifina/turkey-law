@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2018/2697 E. , 2019/8561 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : Her üç sanık hakkında; TCK 158/1-f, 62, 52, 52/4, 53/1-3 maddeleri gereğince mahkumiyet
+TCK 207/1, 62, 53/1-3 maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından sanıkların mahkumiyetine ilişkin hükümler, sanık ..., sanık ... ve müdafi, sanık ... müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Suç tarihinin, çekin bankaya ibraz tarihi olan 25/01/2008 tarihi olmasına rağmen, hükümde "16/01/2008" olarak yazılması, mahallinde düzeltilebilir maddi hata olarak kabul edilmiştir.
+Suça konu çekin, sanık ...'in yetkili müdürü olduğu ve şirketin işlerini fiilen yürüttüğü, ..... San. Tic. Ltd. Şti'ne Fortisbank.... Şubesi'nce teslim edilen çek karnesindeki çekler arasında bulunduğu, çek karnesini veren bankaya 14/01/2008 tarihinde .... Şirketi adına, sanık ...'in vekili tarafından verilen dilekçe ile, çekin kaybedildiği ileri sürülerek TTK'nın 711. maddesi yoluyla, ödeme yasağı konulmasının sağlandığı, aynı şirkette temyiz dışı sanıklar ..., ... ve sanık ...'nin de çalıştıkları, çekin katılan ... 'a ait, .... Plastik adlı şirkete sanık ... tarafından sera örtüsü karşılığında teslim edilerek, teslim alınan ürünlerin de ... ve ... tarafından kamyona yüklenerek götürüldüğü, sanık ...'nun ise bu aşamada aracılık yaptığı, çekin daha sonra, katılan ... tarafından katılan ...'e araç satın alımında kullanılmak amacıyla, teminat olarak ciro ettirildiği, yine ...'in yanında bulunan arkadaşı .... ile ....'ın çalışanı olan ....nün de çeki ciroladığı, Fortisbank .... Şubesi'ne 25/01/2008 tarihinde ibraz edildiğinde, daha önceden verilen ödemeden men talimatı dolayısıyla, bankaca işlem yapılmaksızın çekin iade edildiği, bu şekilde atılı suçların işlendiği iddia olunan somut olayda;
+Sanık savunmaları, katılan beyanları ile tüm dosya kapsamına göre mahkemenin mahkumiyet hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre;sanıklar ve sanıklar müdafiilerinin sübuta, suçun unsurlarının oluşmadığına, eksik araştırma ve incelemeye ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 19/09/2019 tarihinde oybirliğiyle karar verildi.
