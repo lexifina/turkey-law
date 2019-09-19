@@ -1,0 +1,16 @@
+4. Ceza Dairesi 2015/12831 E. , 2019/14070 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, Hakaret
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, sanık ...'ın temyiz dilekçesinin incelenmesinde; sanık sıfatıyla kendisi hakkında kurulan mahkumiyet hükümlerini temyiz ettiği belirlenerek dosya görüşüldü:
+1-Hakaret eyleminden kurulan kararda öngörülen cezanın nitelik ve niceliğine göre, verildiği tarih itibariyle hükmün temyiz edilemez olduğu anlaşıldığından, 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK’nın 317. maddeleri uyarınca sanık ...'ın tebliğnameye uygun olarak, TEMYİZ İSTEĞİNİN REDDİNE,
+2- Tehdit eyleminden kurulan mahkumiyet hükmüne yönelik temyize gelince,
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+a-Katılan ... 16/10/2012 tarihli soruşturma beyanında, sanığın iki kez aradığını, ilk aramasında "ya senden bir tane gidecek ya benden" diyerek tehdit ettiğini, ikinci aramasında ise tanık olan yengesi ...'ın yanında bulunduğunu, bu konuşmayı kayıt altına aldığını beyan etmesi, tanık ...'ın ise aşamalarda sanığın "sizden birini öldüreceğim" diyerek tehdit ettiğini duyduğunu beyan etmesi ve bilirkişi tarafından tespit edilen konuşma metninde ise sanığın tehdit içeren her hangi bir sözünün bulunmaması karşısında, tanık ...'ın ilk konuşmaya tanık olup olmadığı konusunda beyanlar arasındaki çelişkinin giderilmeye çalışılması, giderilmediği takdirde yöntemince irdelenerek hangi anlatıma hengi nedenle üstünlük tanındığının açıklanması ve tüm kanıtların birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, eksik inceleme ve yetersiz gerekçe ile yazılı şekilde hüküm kurulması
+b-Kabule göre de;
+aa-Dosyada bulunan bilirkişi tarafından tespit edilen konuşma metninde katılanın da hakaret içeren sözlerinin bulunması karşısında, olayın çıkış sebebi ve gelişimi üzerinde durularak sonucuna göre sanık hakkında TCK'nın 29. maddesinde düzenlenen haksız tahrik hükmünün uygulanıp uygulanmayacağının tartışılmaması,
+bb-Eksiklikler tamamlandıktan sonra suçun subut bulmadığının saptanması durumunda beraat, suçun oluştuğunun kabulü halinde ise;02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen TCK'nın 106/1. maddesi kapsamındaki tehdit suçunun uzlaştırma kapsamında bulunduğu anlaşılmış olmakla, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin HÜKMÜN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 19/09/2019 tarihinde oybirliğiyle karar verildi.
