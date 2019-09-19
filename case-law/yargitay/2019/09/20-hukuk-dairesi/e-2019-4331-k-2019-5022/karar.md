@@ -1,0 +1,4 @@
+20. Hukuk Dairesi 2019/4331 E. , 2019/5022 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen yukarıda gün ve sayısı yazılı hükmün Dairemizin 04/12/2018 gün ve 2018/1935 E. - 2018/7881 K. sayılı ilâmıyla ret-bozulmasına karar verilmiş, süresi içinde davacı ile davalılar Orman Yönetimi vekili ve Hazine vekili tarafından kararın düzeltilmesi istenilmiş, Dairemizin 25.06.2019 tarih ve 2019/2596 E. - 2019/4448 K. sayılı ilamı ile de karar düzeltme taleplerinin reddine karar verilmiş, dosyanın mahkemesine gönderilmesinin ardından mahkemece kesinleştirme işlemi yapılması gerekirken herhangi bir açıklama yapılmaksızın dosya Dairemize tekrar gönderilmiştir. Açıklandığı üzere dosyanın Dairemize sehven geldiği anlaşıldığından dosyanın incelenmeksizin MAHKEMESİNE İADESİNE 19/09/2019 günü oy birliğiyle karar verilmiştir.
