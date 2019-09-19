@@ -1,0 +1,8 @@
+22. Hukuk Dairesi 2016/13568 E. , 2019/16865 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, süresi içinde duruşmalı olarak temyizen incelenmesi davalı vekilince istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 11/06/2019 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı adına vekili Avukat ... geldi. Karşı taraf adına kimse gelmedi. Duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek Tetkik Hakimi ... tarafından düzenlenen rapor sunuldu, dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Dairemizce incelenmesine gerek duyulduğundan, 12/06/2019 tarihinde eksik evrakların temini için UYAP ortamında talep yazısı gönderilmiş olup Mahkemece eksik evrakların temini için davalı vekiline ihtarat gönderildiği,davalı vekili ilgili belgelerin taraflarınca yargılama sırasında sunulduğunu ve bu aşamaya kadar müvekkilline ve taraflarına teslim edilen evrak olmadığını belirtmiş, Mahkemece ilgili evrakların ... Asliye Hukuk Mahkemesinde olması ihtimaline binaen müzekkere yazılarak sorulduğu, ilgili Mahkemece adı geçen defterlerin mahkemelerinde bulunmadığının bildirildiği anlaşılmaktadır. Bahsi geçen yakıt alım defterlerinin ve gemi harekat kayıt jurnallerinin temyize konu olması da dikkate alınarak akibetinin titizlikle araştırılarak dosyaya eklendikten sonra dosyanın ekleriyle birlikte Dairemize eksiksiz gönderilmesi için Mahkemesine GERİ ÇEVRİLMESİNE, 19.09.2019 gününde oybirliği ile karar verildi.
