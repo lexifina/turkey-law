@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2017/10420 E. , 2019/10956 K.
+
+"İçtihat Metni" İftira suçundan sanık ... hakkında 07.06.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nın 267/1. madde ve fıkrası uyarınca mahkumiyetine dair; GÖRELE Asliye Ceza Mahkemesinin 25.02.2014 gün ve 2014/13 esas, 2014/62 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+İftira suçunun oluşabilmesi için; yetkili makamlara ihbar veya şikayette bulunarak işlemediğini bildiği halde, hakkında soruşturma ve kovuşturma başlatılmasını ya da idari bir yaptırım uygulanmasını sağlamak için bir kimseye hukuka aykırı bir fiil isnat edilmesinin gerektiği; somut olayda, sanığın iddialarının maddi vakalara dayandığı, olay tarihinde sanığın şikayeti üzerine doktora sevk edilerek adli rapor alındığı anlaşılmakla, sanığın şikayet ve beyanlarının Anayasanın 74. maddesinde yer alan Anayasal şikayet ve dilekçe verme hakkı kapsamında kalıp iftira suçunun unsurlarının oluşmadığı gözetilmeden sanığın beraati yerine yazılı şekilde mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nın 321. maddesi uyarınca BOZULMASINA, 19.09.2019 gününde oybirliğiyle karar verildi.
