@@ -1,0 +1,20 @@
+14. Hukuk Dairesi 2016/7102 E. , 2019/5566 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalı aleyhine 24.12.2014 gününde verilen dilekçe ile önalım hakkından kaynaklanan tapu iptali ve tescil talebi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 25.12.2015 günlü hükmün Yargıtayca incelenmesi davacılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+K A R A R
+
+Dava, önalım hakkına dayalı tapu iptali ve tescil istemine ilişkindir.
+Davacı vekili, davacıların tamamı ile dava dışı ...'nın 54, 62, 67, 75, 84 ve 85 parsel sayılı taşınmazlarda,davacılardan ... ile ... 472 parsel sayılı taşınmazda hissedar iken davalının bu taşınmazlardaki bir kısım hisseleri farklı zamanlarda satın aldığını belirterek, 54, 62, 67, 75, 84 ve 85 parsel sayılı taşınmazlarda davalı adına kayıtlı olan hissenin iptali ile davacılar adına ve 472 parsel sayılı taşınmazda davalı adına kayıtlı olan hissenin iptali ile davacılardan ... adına tapuya kayıt ve tesciline karar verilmesini talep etmiştir.
+Davalı vekili, dava konusu taşınmazlarda fiili taksim bulunduğunu, davanın reddi gerektiğini savunmuştur.
+Mahkemece, davanın reddine karar verilmiştir.
+Hükmü, davacılar vekili temyiz etmiştir.
+Önalım hakkı paylı mülkiyet hükümlerine tabi taşınmazlarda payın üçüncü kişiye satılması halinde, diğer paydaşlara o payı öncelikle satın alma yetkisi veren bir haktır. Bu hak paylı mülkiyet ilişkisi kurulduğu anda doğar ve payın üçüncü kişiye satılması ile kullanılabilir hale gelir.
+Önalım davasına konu payın ilişkin bulunduğu taşınmaz paydaşlarca özel olarak kendi aralarında taksim edilip her bir paydaş belirli bir kısmı kullanırken bunlardan biri kendisinin kullandığı yeri ve bu yere tekabül eden payı bir üçüncü şahsa satarsa, satıcı zamanında bu yerde hak iddia etmeyen davacının tapuda yapılan satış nedeniyle önalım hakkını kullanması TMK’nin 2. maddesinde yer alan dürüst davranma kuralı ile bağdaşmaz.
+Kötüniyet iddiası 14.02.1951 tarihli ve 17/1 sayılı Yargıtay İçtihadı Birleştirme Kararı uyarınca davanın her aşamasında ileri sürülebileceği gibi mahkemece de kendiliğinden nazara alınması gerekir. Bu gibi halde savunmanın genişletilmesi söz konusu değildir. Eylemli paylaşmanın varlığı halinde davanın reddi gerekir.
+Önalım davalarında fiili taksime değer verilmesi için taksimin yazılı olarak yapılması ya da taşınmazın çok sayıda paydaşının bulunması halinde tüm paydaşları tarafından fiilen kullanılan bölümlerin olması gerekmez. Davacının kullandığı ve davalıya pay satan kişilerin kullandığı ayrı ayrı bölümler var ise satıcı zamanında kullanıma karşı çıkmayan, o yerde hak iddia etmeyen davacının tapuda pay satışı nedeni ile önalım hakkını kullanması Türk Medeni Kanununun 2. maddesinde yer alan dürüstlük kuralı ile bağdaşmayacağı kabul edilmektedir.
+Somut olayda; mahkemece her ne kadar mahallinde keşif yapılarak fiili taksim olgusunun mevcut olup olmadığı yönünde araştırma yapılmış ise de dava konusu edilen taşınmazlarda davacıların ve davalıya pay satan kişinin fiilen kullandığı yer olup olmadığı açıkça belirtilmeksizin, hüküm kurmaya elverişli olmayan bilirkişi raporu esas alınarak, fiili taksimin varlığı kabul edilmiştir.
+Bu durumda mahkemece; davalının fiili taksim savunmasında bulunduğu göz önüne alınarak taraf delilleri toplanıp usulüne uygun keşif yapılmalı, özellikle zeminde davacının ve davalıya pay satan paydaşın kullandığı yer olup olmadığı belirlenmeli, taraf tanıkları keşif mahallinde dinlenmeli, bilirkişilerden tanıkların ve tarafların gösterdiği yerleri belirtir şekilde denetime elverişli krokiye bağlanmış rapor alınmalı, tüm deliller birlikte değerlendirilmeli ve sonucuna göre bir karar verilmelidir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 19.09.2019 tarihinde oy birliği ile karar verildi.
