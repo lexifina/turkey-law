@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2019/2549 E. , 2019/13837 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını ihlal, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1- Sanık hakkında mala zarar verme suçundan kurulan hükmün temyiz incelemesinde;
+Mahkemece sanık hakkında CMK’nın 231. maddesinin uygulanmasına yer olmadığına karar verilirken gösterilen gerekçe yasal ve yeterli değilse de, CMK'nın 231/6-c maddesinde belirtilen, “Suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın, aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi” nesnel (objektif) koşulunun bulunmaması nedeniyle sanık hakkında mala zarar verme suçu bakımından hükmün açıklanmasının geri bırakılmasına karar verilemeyeceği anlaşıldığından tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün isteme aykırı olarak ONANMASINA,
+2- Sanık hakkında hırsızlık ve konut dokunulmazlığının ihlali suçlarından kurulan hükümlerin temyiz incelemesinde;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydında hükmün açıklanmasının geri bırakılmasına dair karar varsa da, atılı suçun 6545 sayılı Kanun'un 72. maddesi ile değişik 5271 sayılı CMK'nın 231/8. maddesinin yürürlüğe girmesinden önce işlendiği, dolayısıyla hükmün açıklanmasının geri bırakılmasına karar verilmesi için aranan 5271 sayılı CMK'nın 231/8. maddesinde belirtilen “denetim süresi içinde, kişi hakkında kasıtlı bir suç nedeniyle bir daha hükmün açıklanmasının geri bırakılmasına karar verilemez” nesnel koşulunun bulunmadığı, bu nedenle sanık hakkında 5271 sayılı CMK’nın 231. maddesinin 6. fıkrasının (b) bendinde belirtilen şekilde “kişilik özellikleri ile duruşmadaki tutum ve davranışları gözönünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması” koşulunun oluşup oluşmadığı değerlendirilerek sonucuna göre sanığın hukuki durumunun belirlenmesi ve Yargıtay denetimine elverişli olacak şekilde takdirin gerekçelerinin kararda gösterilmesi gerekirken, “Sanık hakkında Karaburun Sulh Ceza Mahkemesinin 2011/94 esas 2012/2 karar sayılı kararı ile hükmün açıklanmasının geri bırakılması kararı verildiği, sanığın deneme süresi içerisinde yeni suç işlediğinden CMK 231/8 maddesi gereğince sanık hakkında hükmün açıklanmasının geri bırakılması kararı verilmesine yer olmadığına” biçimindeki yasal olmayan ve yetersiz gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebepten dolayı istem gibi BOZULMASINA, 19.09.2019 gününde oybirliğiyle karar verildi.
