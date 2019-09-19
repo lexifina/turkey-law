@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/11670 E. , 2019/8578 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK’nun 155/2, 43, 62, 52/2-4, 51 ve 53.maddeleri uyarınca mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm O yer Cumhuriyet savcısı, katılan vekili ve sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, katılan kurumda kargo dağıtıcısı olarak görev yaptığı sırada alıcılarına teslim edilmek üzere kendisine tevdii edilen 17 adet ödeme şartlı kargoya ilişkin toplam 2.815,47 TL tutarındaki ödeme bedellerini alıcılardan tahsil ettiği halde, katılan kuruma teslim etmeyip uhdesinde tuttuğu, bu suretle hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda; sanık savunması, katılan ve tanık beyanları, idari soruşturma raporu, kamera görüntüleri, kargo gönderi reklamasyon çıktıları ve cihet belgesi, alıcıların suça konu kargoları teslim aldıklarına dair yazılı beyanları, PTT ödeme dekontları, sanığa ilişkin iş sözleşmesi, alt işveren sözleşmesi ile tüm dosya kapsamına göre; atılı suçun sanık tarafından işlendiği sabit olmakla bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, O yer Cumhuriyet savcısının, katılan vekilinin ve sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanığın, aynı tarihte alıcılardan tahsil etmiş olduğu 2.815,47 TL tutarındaki kargo bedellerini katılan kuruma teslim etmeyip uhdesinde tutması şeklindeki eyleminin, katılan kuruma karşı tek suç oluşturduğu gözetilmeden, aynı fiili birden fazla gerçekleştirdiği kabul edilerek sanık hakkında zincirleme suç hükümlerinin uygulanması suretiyle fazla ceza tayini,
+Kanuna aykırı olup, O yer Cumhuriyet savcısının, katılan vekilinin ve sanığın temyiz itirazları bu nedenle yerinde görüldüğünden 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün BOZULMASINA, 19/09/2019 tarihinde oybirliğiyle karar verildi.
