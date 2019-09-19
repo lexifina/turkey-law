@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2019/11637 E. , 2019/13783 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanık hakkında 21/09/2012 tarih ve 2011/103 Esas, 2012/722 Karar sayılı mahkumiyet kararı ile hırsızlık suçundan hükmün açıklanmasının geri bırakılmasına karar verildiği, kararın kesinleştiği 30/10/2012 tarihinden itibaren 5 yıllık denetim süresi içerisinde 18/12/2012 tarihinde işlediği kasıtlı suç nedeniyle ihbarda bulunulan Antalya 15. Asliye Ceza Mahkemesi'nin 06/02/2013 tarih, 2012/1194 Esas ve 2013/90 Karar sayılı mahkumiyetine konu suçun 5237 sayılı TCK'nın 141/1. maddesinde tanımlanan hırsızlık suçuna ait olduğu ve CMK'nın 253. maddesinde 6763 sayılı Kanunla yapılan değişiklik ile uzlaşma kapsamına alındığının anlaşıldığı, ancak sanığın UYAP'tan alınan adli sicil kaydına göre, 5 yıllık denetim süresi içinde Antalya 11. Asliye Ceza Mahkemesi'nin 09/01/2013 gün, 2012/1260 E., 2013/4 K. sayılı ilamına göre 17/12/2012 tarihinde adet veya tahsis veya kullanımları gereği açıkta bırakılmış eşya hakkında hırsızlık suçunu işlediği ve hükmün açıklanmasını gerektiren kesinleşen mahkumiyetinin bulunduğu ve açıklanması geri bırakılan kararın açıklanma koşullarının oluştuğu belirlenerek yapılan incelemede;
+Hapis cezasının yasal sonucu olarak 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Müştekinin 29/06/2011 tarihli sanık savunmasını doğrular nitelikteki beyanından, söz konusu kamyonetin kilitli olmayan kapısını açarak içinden suça konu eşyaları aldığının anlaşılması karşısında; eylemin 5237 sayılı TCK'nın 141/1. maddesinde düzenlenen hırsızlık suçunu oluşturduğu gözetilmeden, suç vasfının değerlendirilmesinde yanılgıya düşülerek aynı Kanun'un 142/1-b maddesinin uygulanması suretiyle fazla ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle istem gibi BOZULMASINA, 19/09/2019 gününde oy birliğiyle karar verildi.
