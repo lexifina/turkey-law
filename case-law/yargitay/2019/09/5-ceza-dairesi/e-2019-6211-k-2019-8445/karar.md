@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2019/6211 E. , 2019/8445 K.
+
+"İçtihat Metni"
+Vergi Usul Kanununa muhalefet suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Kızıltepe 1. Asliye Ceza Mahkemesiyle Ankara 11. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında olayları ve suç tarihleri ile fiili irtibat bulunmadığı anlaşılmakla; davaların birlikte yürütülmesinde yarar görülmediğinden Kızıltepe 1. Asliye Ceza Mahkemesinin 2019/248 E. sayılı davası ile Ankara 11. Asliye Ceza Mahkemesinin 2016/77 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Kızıltepe 1. Ağır Ceza Mahkemesinin 2019/248 E. 2019/389 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 19/09/2019 tarihinde oy birliğiyle karar verildi.
