@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/5264 E. , 2019/8684 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : CMK'nın 223/2-c maddesi gereği beraat
+
+Sanığın bilişim sistemleri banka veya kredi kurumlarının aracı olarak kullanılması suretiyle dolandırıcılık ve resmi belgede sahtecilik suçlarından beraatine ilişkin hüküm O yer Cumhuriyet Savcısı ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+.... Tic Ltd Şti.nin ortağı ve yetkilisi olan sanığın, şirketin diğer ortağı olan katılan ...' ı alacaklı, şirketi borçlu gösterir şekilde emanetin 2012/776 sırasında kayıtlı bulunan çeki tanzim ettiği, daha sonra katılanın kimlik bilgilerini ve adres bilgilerini yazıp imzalamak suretiyle katılanı birinci ciranta konumuna getirdikten sonra sözkonusu çeki borcuna karşılık olarak müşteki ...' ye verdiği, bu suretle sanığın sahtecilik ve dolandırıcılık suçlarını işlediği iddia edilen olayda, sanık savunması, katılan beyanları dosyada mevcut bilirkişi raporları ile tüm bilgi ve belgelerden, taraflar arasındaki ihtilafın hukuki mahiyette olduğu, sanığın suç kastıyla hareket etmediği ve üzerine atılı suçların yasal unsurlarının oluşmadığı gerekçelerine dayanan mahkemenin verdiği beraat hükümlerinde bir isabetsizlik görülmemiş sonuca etkili görülmediğinden tebliğnamadeki eksik inceleme nedeniyle bozma isteyen düşünceye iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin ve O yer Cumhuriyet Savcısının temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 23/09/2019 tarihinde oybirliğiyle karar verildi.
