@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2019/7291 E. , 2019/10984 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü;
+Sanığın atılı suçu 5237 sayılı Türk Ceza Kanunu'nun 6/1-e maddesi uyarınca gece vakti sayılan zaman dilimi olan saat 23.10 sıralarında işlediğinin sabit olmasına rağmen 5237 sayılı TCK'nun 143. maddesinin uygulanmaması sonucu sanık hakkında yazılı şekilde eksik ceza tayini, aleyhe temyiz olmadığından, 5271 sayılı Ceza Muhakemesi Kanunu'nun 232. maddesinin 2. fıkrasının (c) bendi uyarınca gerekçeli karar başlığında suçun işlendiği zaman diliminin yazılması gerekirken yazılmaması, mahallinde giderilebilir eksiklik olduğundan, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-5271 sayılı CMK'nun 324. maddesinin 2. ve 3. fıkralarında yargılama giderlerinin neleri kapsayacağının, kimin tarafından belirleneceğinin, kime ve nasıl yükletileceğinin düzenlendiği, buna göre iştirak halinde her bir sanığın sebebiyet verdiği yargılama giderlerinin ayrı ayrı, ortak yargılama giderlerinden ise paylarına düşen oranın belirlenerek karar verilmesi gerekirken yargılama giderlerinin infazda tereddüte yol açacak şekilde sanıktan alınmasına hükmedilmesi suretiyle 5271 sayılı CMK'nun 326/2. maddesine aykırı davranılması,
+2-Her iki sanık hakkında mahkumiyet hükmü kurulmasına rağmen katılan kurum lehine hükmedilen vekalet ücretinin sanıktan tahsiline karar verilmesi,
+Bozmayı gerektirmiş, sanık ...'nın temyiz talebi bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8/1. maddesi aracılığıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından yargılama giderine ve vekalet ücretine ilişkin kısımların çıkarılarak yerlerine "Neden oldukları yargılama giderlerinin sanıklardan ayrı ayrı, kendisini bir vekille temsil ettiren katılan lehine hükmedilen vekalet ücreti de dahil olmak üzere ortak olarak yapılan yargılama giderlerinin de paylarına düşen miktarda eşit olarak TAHSİLİNE" cümlesinin eklenmesi suretiyle, eleştiri dışında, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 23/09/2019 tarihinde oy birliğiyle karar verildi.
