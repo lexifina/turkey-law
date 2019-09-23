@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2016/1161 E. , 2019/8602 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Mağdur ...'ın feshedilen sözleşmeden dolayı sözleşmenin karşı tarafı olan kişilerden herhangi bir hak ve alacağı bulunup bulunmadığının araştırılması suretiyle mağduriyetine sebebiyet verilip verilmediğinin, zarara uğrayıp uğramadığının tespit edilmesinden sonra sanığın hukuki durumunun takdir ve tayini gerekirken, eksik inceleme ve yetersiz gerekçe ile yazılı şekilde hüküm kurulması,
+Kabule göre de;
+CMK'nın 231/5. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması kararının verilebilmesi için, aynı maddenin 6. fıkrasında zararın ödenmesi koşulu öngörülmüş ise de bu koşulun aranabilmesi için suçun niteliğine veya işleniş biçimine ve doğurduğu sonuçlarına göre ortada maddi bir zararın bulunmasının zorunlu olduğu, Ceza Genel Kurulunun Dairemizce de benimsenen 03/02/2009 tarihli ve 2008/11-250 Esas, 2009/13 sayılı Kararında da açıklandığı üzere, CMK’nın 231/6-c maddesindeki objektif ve subjektif koşullar değerlendirilerek "giderilmesi gereken zarar" kavramının, somut, belirlenebilir maddi zarar olduğu dikkate alınarak, öncelikle olay nedeniyle kamunun veya kişilerin uğradıkları maddi bir zararın bulunup bulunmadığının saptanması, var ise sanığa bildirilip tazmin edip etmeyeceğinin sorulmasından sonra, daha önce işlediği kasıtlı bir suç bulunmayan, hakkında takdiri indirim uygulanan sanığın kişilik özellikleri ve duruşmadaki tutum ve davranışları irdelenerek yeniden suç işleyip işlemeyeceği hususunda ulaşılacak kanaate göre hükmün açıklanmasının geri bırakılmasının gerekip gerekmediğine karar verilmesi gerektiği gözetilmeden ''müştekinin zararının olduğu'' şeklindeki yasal ve yeterli olmayan gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yüklenen suçu TCK'nın 53/1-a maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği kabul edilen ve adli para cezası ile cezalandırılmasına karar verilen sanık hakkında, aynı Kanunun 53/5. maddesi gereğince, ayrıca, hükümde belirtilen gün sayısının yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanık müdafin temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321 ve 326/son maddeleri uyarınca hükmün BOZULMASINA 23/09/2019 tarihinde oy birliğiyle karar verildi.
