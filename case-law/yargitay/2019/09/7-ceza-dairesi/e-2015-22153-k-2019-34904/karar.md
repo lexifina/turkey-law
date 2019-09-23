@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2015/22153 E. , 2019/34904 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dosya kapsamından; ... ilçesi ...mahallesi ... caddesi no:46'da tekneden karaya yüklü miktarda akaryakıt çıkarıldığı ihbarı üzerine, olay yerine giden polis ekiplerinin sanık ...'yı park halindeki otomobilin ön yolcu koltuğunda oturduğunu, ...'in sahil şeridinde sağa- sola yürüdüğünü, ...'nin ise ...'i'n bulunduğu yere yakın iskeleye bağlı beyaz motorlu sandal içinde gördükleri; sandalda bulunan 31 adet mavi plastik bidon içinde 620 kg marker seviyesi geçersiz akaryakıt ele geçirdikleri, ...'nin ele geçen akaryakıtı açıkta bulunan gemilerden satmak amacıyla aldığını, ...'i daha önceden tanıdığını ve aldığı akaryakıtı ...'e sattığını beyan ettiği, ...'in ele geçen akaryakıtı kendi aracında kullanmak üzere satın aldığını savunduğu, Sanık ...'nın ise ...'in yanında çalıştığı için olay yerinde olduğunu, ... ile ... arasındaki akaryakıt alışverişinden haberinin olmadığını ifade ettiği, bu beyanın diğer sanıklar tarafından da doğrulandığı anlaşılmakla, sanık ...'nın diğer sanıklar ... ve ...'in fiillerine iştirak ettiğine dair her türlü şüpheden uzak, kesin, yeterli ve inandırıcı delil elde edilemediğinden beraatine karar verilmesi gerekirken yazılı şekilde mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanık ...'nın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 23.09.2019 tarihinde oy birliğiyle karar verildi.
