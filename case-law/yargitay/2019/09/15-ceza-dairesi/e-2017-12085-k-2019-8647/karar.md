@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/12085 E. , 2019/8647 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+01.09.2009-17.03.2012 tarihleri arasında şikayetçiye ait .... Petrol isimli akaryakıt istasyonunda muhasebe bölümünde çalışan sanık ...'ın .... Ticaret Limited Şirketinde akaryakıt bedeli olarak 13.05.2011 tarihinde tahsil ettiği 3.500 TL'yi, 10.05.2011 tarihinde tahsil ettiği 5.000 TL'yi, 08.05.2011 tarihinde tahsil ettiği 5.757,00 TL'yi, 11.05.2011 tarihinde tahsil ettiği 4.000,00 TL'yi, 04.05.2011 tarihinde tahsil ettiği 4.000,00 TL'yi ve 07.05.2011 tarihinde tahsil ettiği 6.000,00 TL'yi işveren hesabına aktarmadığı, böylece sanığın hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda;
+Dosya kapsamından katılan vekilinin temyiz dilekçesinde "bilirkişi tarafından 01/01/2010-17/03/2012 tarihleri arasındaki cari hesap dökümleri incelenmiş, 30/12/2010 tarihinde 3 nolu tahsilat fişi ile .... Ticaret Ltd. Şti. tarafından ... Petrol şirketine 12.454,00 TL para verilmiş olduğu sene sonunda alacak bakiyesinin 11.622,00 TL görülmesine karşın, işletmenin 2011 yılı cari hesap ekstresi açılışının 20.420,00 TL borç kaydı ile yapıldığı hususları tespit edilmiştir." şeklindeki itirazına rağmen, konusunda uzman üç kişiden oluşan bilirkişi heyetinden yeniden rapor alınıp olayın açıklığa kavuşturulması gerekirken uyuşmayı çözmeye yeterli, denetime ve hüküm kurmaya elverişli olmayan rapora dayanılarak eksik ve yetersiz gerekçeyle hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 23/09/2019 tarihinde oybirliğiyle karar verildi.
