@@ -1,0 +1,14 @@
+10. Ceza Dairesi 2018/4768 E. , 2019/5749 K.
+
+"İçtihat Metni"
+Mahkeme ... 22. Asliye Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Hükmün açıklanması suretiyle mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Mahkemece 5271 sayılı Ceza Muhakemesi Kanununun 231. maddesine göre hükmün açıklanmasının geri bırakılması kararı verildiği, hükmün ancak; ihbara konu suçun "kullanmak için uyuşturucu madde bulundurma" suçu olması halinde açıklanabilmesi durumunun, 6545 sayılı Kanunun 68. maddesi ile değişik 5237 sayılı Türk Ceza Kanununun 191. maddesi ve aynı Kanunun 85. maddesi ile eklenen 5320 sayılı Kanunun geçici 7. maddesinin 2. fıkrası uyarınca, 191. madde hükümleri çerçevesinde verilen “hükmün açıklanmasının geri bırakılmasına” dair kararlara ilişkin olması ve bu kuralın genel hükümlere göre 5271 sayılı CMK'nın 231. maddesi uyarınca verilen kararları kapsamaması yanında sanık hakkında verilen hükmün açıklanmasının geri bırakılmasına dair kararın açıklanmasına neden olan ...2. Sulh Ceza Mahkemesinin 2011/244 esas 2012/787 sayılı kararında suç tarihinin 14/03/2011 olduğu, sanığın iki kez TCK’nın 86/2, 86/3-a, 29, 62, 53 ve 58. maddeleri gereğince mahkûmiyetine karar verildiği, kararın temyiz edilmeden 12/06/2012 tarihinde kesinleştiği anlaşılmakla, hükmün bozulmasına ilişkin tebliğname görüşüne iştirak edilmemiştir.
+Adli sicil kayıtları ve UYAP üzerinden yapılan araştırmada, sanık hakkında, bu suç tarihinden önce, aynı suçtan dolayı açılmış başka bir dava nedeniyle verilip kesinleşmiş herhangi bir tedavi ve/veya denetimli serbestlik tedbirinin bulunmadığı anlaşıldığından, hükümden önce 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 68. maddesi ile değiştirilen TCK'nın 191. maddesinin 5. fıkrasının sanık lehine uygulanma şartlarının bulunmaması nedeniyle, bu suçtan dolayı ilk olarak doğrudan tedavi ve denetimli serbestlik tedbiri uygulanan ve bu tedbirin infazı sırasında uyuşturucu madde kullanarak, yükümlülüklerini ihlal eden sanık hakkında yargılamaya devam olunarak hüküm kurulmuş olması, 6545 sayılı Kanunun 85. maddesi ile 5320 sayılı Kanuna eklenen geçici 7. maddenin 3. fıkrasına uygun olduğundan, bu husus dikkate alınarak yapılan incelemede;
+Bozmaya uyulduğu, hükmün açıklanması şartlarının oluştuğu, yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 23/09/2019 tarihinde oybirliğiyle karar verildi.
+
+BA
