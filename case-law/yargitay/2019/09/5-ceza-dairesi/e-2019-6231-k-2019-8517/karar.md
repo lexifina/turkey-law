@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2019/6231 E. , 2019/8517 K.
+
+"İçtihat Metni"
+Terör örgütü propagandası yapmak ve 2911 sayılı Yasaya muhalefet suçlarından sanık ... hakkında yapılan yargılama sırasında; Şanlıurfa 6. Ağır Ceza Mahkemesiyle Van 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Şanlıurfa 6. Ağır Ceza Mahkemesinin 2019/333 Esas sayılı davası ile Van 2. Ağır Ceza Mahkemesinin 2016/381 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın Şanlıurfa 6. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 23/09/2019 tarihinde oy birliğiyle karar verildi.
