@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/6157 E. , 2019/8679 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Tacir veya şirket yöneticileri ile kooperatif yöneticilerinin dolandırıcılığı
+HÜKÜM : CMK 223/2-e maddesi gereği beraat
+
+Tacir veya şirket yöneticileri ile kooperatif yöneticilerinin dolandırıcılığı suçundan sanığın beraatine ilişkin hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan ...'in Aydın ili .... ilçesi .... köyü kürtler ovası mevkii 119 ada 2 parselde kayıtlı tarla vasfındaki taşınmaz üzerinde hicaz narı üretimi yapmak üzere 2008 yılı içinde .... Fidancılık ticari ünvanı altında faaliyet gösteren sanık ... ile görüştüğü, pazar değeri yüksek olan hicaz narı almak istediğini beyan ettiği, sanığın da üzerinde hicaz narı olduğunu gösteren sertifika bulunan 1157 adet nar fidanını katılana sattığı, katılanın dikiminden itibaren yaklaşık 3 yılda meyve verecek hale gelen fidanları bahsi geçen arazisine yöntemince diktiği, fidanların üç yıl boşunca işleme, sulama, gübreleme, ilaçlama ve budama gibi bakımlarını yaptığı, hasat dönemi olarak belirlenen 2011 yılında meyve vermeye başlayan narların yetiştirip gelir elde etmeyi umduğu pazar değeri olan hicaz narı değil vasıfsız ve ekonomik kıymeti olmayan narlar olduğunu gördüğü, bu suretle sanığın dolandırıcılık suçunu işlediğinin iddia edildiği olayda sanık savunması, katılan beyanı, bilirkişi raporları ve tüm dosya kapsamının incelenmesinden sanığın üzerine atılı suçun sübut bulduğu anlaşıldığından; mahkumiyeti yerine delillerin takdirinde hataya düşülerek yazılı şekilde beraatine hükmedilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 23/09/2019 tarihinde oy birliği ile karar verildi.
