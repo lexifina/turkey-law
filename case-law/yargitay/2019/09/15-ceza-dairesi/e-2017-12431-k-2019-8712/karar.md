@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/12431 E. , 2019/8712 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanık hakkında verilen beraat hükmü, katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın oto galericilik yaptığı, katılanın kardeşi adına kayıtlı olan arabayı satmak amacıyla bıraktığı, sanığın, katılanı arayarak aracı bir şahsa 10.500 TL'ye peşin olarak sattığını, 3 gün sonra noterde aracın devir işlemlerini yaparak satış bedelinin bakiyesini ödeyeceklerini söyleyip, 1.500 TL verdiği, ancak aradan uzun süre geçmesine rağmen katılanı aramayan ve bakiye 9.000 TL parayı ödemeyen sanığın, bahse konu aracı katılanın bilgisi dışında 2.000 TL peşin, 2.400 TL'si satış esnasında noterde verilmek üzere, kalan bakiye için ise 31/03/2009 vade tarihli 5.250 TL bedelli bonoyu verdiği ve adi satış sözleşmesiyle satarak aracı teslim ettiği, daha sonra aracı satın alan ...'nin, katılandan bahse konu aracın noterden kendisine devrini istediği, ancak katılanın, sanıktan aracın bedelini alamadığı için bu teklifi kabul etmediği, böylece sanığın üzerine atılı hizmet sebebiyle güveni kötüye kullanmak suçunu işlediğinin iddia edildiği olayda, sanığın savunması, katılan ve tanık beyanları ve tüm dosya kapsamına göre, sanığın üzerine atılı suçun unsurları oluşmadığı, alacak borç ilişkisi nedeniyle hukuki mahiyet arz ettiği ve sanığa isnat olunan suçun yasal unsurları oluşmadığı gerekçelerine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılanın suçun sübutuna ve eksik incelemeye ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 23/09/2019 tarihinde oybirliğiyle karar verildi.
