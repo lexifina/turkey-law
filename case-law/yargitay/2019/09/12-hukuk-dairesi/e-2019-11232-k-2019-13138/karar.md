@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2019/11232 E. , 2019/13138 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesi kararının dosyası dairemize gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Davacılar vekilinin, ... Bölge Adliye Mahkemesi.... Hukuk Dairesinin temyiz başvurusunun yapılmamış sayılmasına dair 18/07/2019 tarihli ek karara yönelik 29/07/2019 tarihli temyiz başvurusuna eklediği ... Üniversitesi'nden aldığı raporla; temyiz harç ve giderlerinin ödeme süresini geçirmesi nedeniyle eski hale getirme talebinde bulunmuş ise de; raporda yer alan hususlar özellikle hastane çıkış tarihi dikkate alındığında temyiz harç ve giderlerini ödemesini engeller nitelikte olmadığı, eski hale iade talebinin koşulları oluşmadığı görülmekle 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 98/2. ve 100. maddesi uyarınca eski hale getirme talebinin reddine karar verildi.
+İşin esasının incelenmesine geçildi:
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi ek kararının 5311 Sayılı Kanun ile değişik İİK'nin 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nin 370. maddeleri uyarınca ONANMASINA, alınması gereken 44,40 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, 23/09/2019 gününde oy birliğiyle karar verildi.
