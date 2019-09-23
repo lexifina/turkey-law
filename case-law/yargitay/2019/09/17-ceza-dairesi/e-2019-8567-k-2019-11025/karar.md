@@ -1,0 +1,14 @@
+17. Ceza Dairesi 2019/8567 E. , 2019/11025 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlali, mala zarar verme, görevi yaptırmamak için direnme, kamu malına zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanıklar hakkında hırsızlık, iş yeri dokunulmazlığının ihlali, mala zarar verme, görevi yaptırmamak için direnme, kamu malına zarar verme suçlarından verilen hükümler temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+I-Sanıklar ..., ... hakkında hırsızlık, iş yeri dokunulmazlığının ihlali ve görevi yaptırmamak için direnme suçlarından kurulan hükümlerin temyiz incelemesinde;
+Sanıkların eylemine uyan gece vakti hırsızlık suçunun gerektirdiği cezanın türü ve üst sınırına göre, aynı Yasa'nın 66/1e ve 67/4. maddelerinde öngörülen 22 yıl 6 aylık kesintili, 15 yıl kesintisiz dava zamanaşımı sürelerinin geçmediğinin anlaşılması karşısında tebliğnamede düşme isteyen görüşe katılınmamıştır.
+Anayasa Mahkemesinin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nun 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanıklar ... ve ...’ın temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükümlerin tebliğnameye kısmen uygun olarak ONANMASINA,
+II-Sanıklar ..., ... hakkında mala zarar verme suçundan, sanık ... hakkında kamu malına zarar verme suçundan kurulan hükümlerin temyiz incelemesinde;
+Sanıklar ... ve ...’ın eylemlerine uyan 5237 sayılı TCK.'nun 151/1. maddesinde tanımlanan mala zarar verme suçu ile sanık ...’ın eylemine uyan 5237 sayılı TCK'nun 152/1-a maddesinde tanımlanan kamu malına zarar verme suçunun gerektirdiği cezanın türü ve üst sınırına göre, aynı Yasa'nın 66/1e ve 67/4. maddelerinde öngörülen 12 yıllık kesintili dava zamanaşımı süresinin, suç tarihi olan 09.03.2006 gününden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanıklar ... ve ...’ın temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle isteme uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, sanıklar hakkında mala zarar verme suçundan dolayı açılan kamu davalarının 5271 sayılı CMK'nın 223/8. maddesi uyarınca zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 23.09.2019 tarihinde oy birliğiyle karar verildi.
