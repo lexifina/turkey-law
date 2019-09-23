@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2019/2778 E. , 2019/11051 K.
+
+"İçtihat Metni"
+Mala zarar verme suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanunu'nun 151/1 ve 168/2. maddeleri gereğince 2 ay hapis cezası ile cezalandırılsına dair ... 3. Asliye Ceza Mahkemesinin 14.09.2017 tarihli ve 2017/185 esas, 2017/784 sayılı kararını kapsayan dosya ile ilgili olarak;
+Dosya kapsamına göre, sanığın suç tarihinde katılana ait ...plaka sayılı aracının sol arka camını kırdığı, aracı çalıştırarak bulunduğu yerden aldığı, bir süre arabayla dolaştıktan sonra araca zarar vererek terk ettiği olayda, sanık hakkında hırsızlık suçu yanında ayrıca mala zarar verme suçundan da mahkumiyetine de karar verilmiş ise de, hırsızlık kastının suça konu aracın mülkiyetine yönelik olduğu, söz konusu araca zarar verilmesine yönelik eylemin ayrıca cezalandırılamayacağı gözetilmeden, mala zarar verme suçundan açılan kamu davasından beraatine karar verilmesi gerekirken, yazılı şekilde mahkumiyetine karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 30.01.2019 gün ve 2019/63 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 07.02.2019 gün ve KYB/2019-12066 sayılı ihbarnamesi ile Dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+Hırsızlık suçunun konusunu oluşturan aracın çalınması sırasında ve sonrasında araca verilen zarardan dolayı ayrıca mala zarar verme suçundan ceza verilemeyeceği gözetilmeden yazılı şekilde TCK.nın 151/1. maddesi uyarınca hükümlünün mahkumiyetine karar verilmesi,
+Yasaya aykırı ve Adalet Bakanlığı'nın kanun yararına bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığınca düzenlenen ihbarname içeriği bu nedenle yerinde görüldüğünden, ... 3. Asliye Ceza Mahkemesi’nin 14.09.2017 tarih ve 2017/185 esas, 2017/784 karar sayılı kararının 5271 sayılı CMK.nın 309/4-d maddesi uyarınca BOZULMASINA, hükümlüye yüklenen fiilin kanunda suç olarak tanımlanmaması nedeniyle mala zarar verme suçundan CMK.nın 223/2-a maddesi uyarınca beraatine ve hükmedilen cezanın infaz edilmemesine, dosyanın Adalet Bakanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.09.2019 gününde oybirliğiyle karar verildi.
