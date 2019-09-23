@@ -1,0 +1,16 @@
+11. Ceza Dairesi 2016/6981 E. , 2019/6523 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Mahkumiyet
+
+A) Sanık hakkında “2008 takvim yılında sahte fatura düzenleme” suçundan kurulan mahkûmiyet hükmüne yönelik temyiz talebinin incelenmesi:
+5271 sayılı CMK'nin 217. maddesi uyarınca duruşmadan edindiği kanaate göre delilleri değerlendirip suçun sübutu yönünden vicdani kanıya ulaşan Mahkemenin takdir ve kabulünde bir isabetsizlik görülmemiş olduğundan tebliğnamedeki bozma düşüncesine iştirak edilmemiş; 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılama sürecindeki işlemlerin hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen görüşler ile delillerin gerekçeli kararda gösterilip tartışılarak değerlendirildiği, vicdanî kanının deliller ve dosyadaki bilgilerle uyumlu olarak kesin verilere dayandırıldığı, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, fiile uyan suç tipi ile yaptırımların doğru biçimde belirlenip uygulandığı, kurulan hükümde bir aykırılık bulunmadığı anlaşılmış; sanığın temyiz nedenleri yerinde görülmemiş olduğundan, hükmün ONANMASINA,
+B) Sanık hakkında “defter ve belge gizleme” suçundan kurulan mahkûmiyet hükmüne yönelik temyiz talebinin incelenmesi:
+1- Defter ve belgeleri ibraz etmeme suçunun, varlığı noter tasdik kayıtları veya sair suretlerle sabit ve 5 yıllık saklama zorunluluğu bulunan defter ve belgelerin vergi incelemesi için istenmesi ve yetkili kimselere ibraz edilmemesi ile oluşacağı; dosya içerisinde suça konu 03.06.2013 tarihli ... sayılı isteme yazısının mevcut olmadığı anlaşılmakla; bahse konu isteme yazısının aslı ya da onaylı örneğinin getirtilerek dosya arasına konulması, hangi yıla ilişkin defter ve belgelerin hangi amaçla istendiğinin tespit edilmesi, sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile mahkûmiyet hükmü kurulması,
+2- Kabule göre de;
+a) 5271 sayılı CMK'nin 231/8. maddesine, 28.06.2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 72. maddesi ile eklenen "Denetim süresi içinde, kişi hakkında kasıtlı bir suç nedeniyle bir daha hükmün açıklanması geri bırakılmasına karar verilemez." şeklindeki hükmün ancak yürürlük tarihinden sonra işlenen suçlar bakımından uygulanabileceği gözetilmeden, adli sicil kaydına göre engel mahkumiyeti bulunmayıp, hakkında takdiri indirim maddesi uygulanarak cezası ertelenen sanık hakkında “daha önceden hükmün açıklanmasının geri bırakılması kararı verildiğinden” bahisle CMK'nin 231. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+b) Defter ve belgeleri gizleme suçu yönünden temel cezanın suç tarihi itibarıyla 5904 sayılı Kanun’un 23. maddesi ile değişik 213 sayılı VUK’nin 359/a-2. maddesi uyarınca “18 ay” olduğu gözetilmeden, sanık hakkındaki temel cezanın “1 yıl” olarak belirlenmesi suretiyle eksik ceza tayini,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, ceza miktarı bakımından kazanılmış hakkın saklı tutulmasına,
+23.09.2019 tarihinde oy birliğiyle karar verildi.
