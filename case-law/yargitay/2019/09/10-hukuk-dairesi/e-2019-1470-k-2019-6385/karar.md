@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2019/1470 E. , 2019/6385 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1- ... Sigorta A.Ş. adına Av. ... 2- ... adına Av. ... aralarındaki dava hakkında ... 36. İş Mahkemesi'nden verilen 08.11.2018 günlü ve 2017/41-2018/445 sayılı hükmün, davacı Kurum ile davalılardan ... avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü;
+Kurumca 21.02.2018 tarihli yazıda rücuya konu gelirlerin kesildiği belirtilmiş olup, haksahibi kız çocukları ... ve ...'nin evlenip evlenmedikleri ya da ne suretle gelirden çıktıkları Kurumdan sorulup evlenmişlerse evlendikleri tarihin belirlenmesine ilişkin nüfus kayıtları celp edilmeli, evlenme gerçekleşmişse gelirin bağlanma tarihi ile evlenme tarihi arasında ödenen fiili ödemeler Kurumdan sorulmalı yazı cevabı celbi ile iş bu dosyaya eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 23.09.2019 gününde oybirliğiyle karar verildi.
