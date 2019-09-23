@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2019/1231 E. , 2019/11052 K.
+
+"İçtihat Metni" Mala zarar verme suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanunu'nun 151/1, 62/1 ve 52/2. maddeleri gereğince 2.000,00 Türk lirası adli para cezası ile cezalandırılmasına dair İstanbul Anadolu 56. Asliye Ceza Mahkemesinin 28.02.2018 tarihli ve 2016/325 esas, 2018/196 sayılı kararını kapsayan dosyası ile ilgili olarak;
+Dosya kapsamına göre, somut olayda hırsızlık suçunun konusunu oluşturan klimanın sabitlendiği yerden çalınması amacıyla sökülürken kabloların koparılması ya da civataların sökülmesi şeklinde gerçekleşen eylemde çalınan mala yönelik mala zarar verme suçunun unsurları itibarıyla oluşmadığı gözetilmeksizin, yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nın 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 11.01.2019 gün ve 2018/16752 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 21.01.2019 gün ve KYB/2019-5041 sayılı ihbarnamesi ile Dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+Hükümlünün hırsızlık suçunun konusunu oluşturan klimayı sabitlendiği yerden çalmak amacıyla sökerken kablolarını koparması ya da civatalarını sökmesi şeklinde gerçekleşen eyleminin bir bütün halinde hırsızlık suçunu oluşturacağı hükümlüye ayrıca mala zarar verme suçundan ceza verilemeyeceği gözetilmeden TCK.nın 151/1. maddesi uyarınca mahkumiyet kararı verilmesi,
+Yasaya aykırı ve Adalet Bakanlığı'nın kanun yararına bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığınca düzenlenen ihbarname içeriği bu nedenle yerinde görüldüğünden, İstanbul Anadolu 56. Asliye Ceza Mahkemesi’nin 28.02.2018 tarih ve 2016/325 esas, 2018/196 sayılı kararının 5271 sayılı CMK.nın 309/4-d maddesi uyarınca BOZULMASINA, sanığa yüklenen fiilin kanunda suç olarak tanımlanmaması nedeniyle sanığın mala zarar verme suçundan CMK.nın 223/2-a maddesi uyarınca beraatine, hükmedilen cezanın infaz edilmemesine, dosyanın Adalet Bakanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.09.2019 gününde oybirliğiyle karar verildi.
