@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2018/3777 E. , 2019/5503 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında .../... Mahallesi çalışma alanında bulunan 918 parsel sayılı 2.178,94 metrekare yüzölçümündeki taşınmaz, 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı, taşınmazın ... ve ... mirasçılarının kullanımında olduğu belirtilmek suretiyle Hazine adına tespit ve tescil edilmiş, bilahare taşınmazın 1/6 payı satış nedeniyle ... adına tapuya tescil edilmiştir. Davacılar ... ve müşterekleri, satın alma nedenine dayanarak, taşınmazın 5/6 payı üzerinde lehlerine zilyetlik şerhi verilmesi istemiyle dava açmışlardır. Mahkemece, Dairemizin usule ilişkin bozma ilamına uyularak yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 23.09.2019 gününde oybirliği ile karar verildi.
