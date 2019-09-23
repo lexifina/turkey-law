@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2019/893 E. , 2019/14454 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir. Davalılar vekilinin tüm, davacı idare vekilinin ise aşağıdaki bentler dışında kalan sair temyiz itirazları bozma ile kesinleşen yönlere ilişkin olduğundan yerinde değildir. Şöyle ki;Faiz başlangıç tarihi 01.10 2012 olduğu halde 01.09.2012 olarak belirtilmesi,Doğru değil ise de bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden;Gerekçeli kararın hüküm fıkrasının 1 nolu bendindeki (01/09/2012) tarihinin hüküm fıkrasından çıkartılmasına, yerine (01.10.2012) tarihinin yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, davacıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, davalıdan peşin alınan temyize ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 23/09/2019 gününde oybirliğiyle karar verildi.
