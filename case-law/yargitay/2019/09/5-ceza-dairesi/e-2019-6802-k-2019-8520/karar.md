@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2019/6802 E. , 2019/8520 K.
+
+"İçtihat Metni"
+İdari para cezasına itiraz üzerine yapılan yargılama sırasında; Adana 1. Vergi Mahkemesiyle Adana 2. Sulh Ceza Hakimliği arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+2247 sayılı Uyuşmazlık Mahkemesinin Kuruluş ve İşleyişi Hakkında Kanunun 14/1. maddesi gereğince iki farklı yargı mercii arasında oluşan olumsuz görev uyuşmazlığının çözüm yerinin Uyuşmazlık Mahkemesi olduğu, Adana 1. Vergi Mahkemesinin 20/05/2019 gün ve 2019/351 E. 2019/630 K. sayılı görevsizlik kararı üzerine dosyanın gönderildiği Adana 2. Sulh Ceza Hakimliğince 25/06/2019 tarih ve 2019/3338 Değişik İş sayılı ilamı ile karşı görevsizlik ve yargı yolunun belirlenmesi için dosyanın Uyuşmazlık Mahkemesine gönderilmesine ilişkin karar verilmesine rağmen Dairemize gönderildiği anlaşıldığından, incelenmeyen dosyanın Uyuşmazlık Mahkemesine gönderilmesinin temini bakımından Yargıtay C.Başsavcılığına TEVDİNE 23/09/2019 tarihinde oy birliğiyle karar verildi.
