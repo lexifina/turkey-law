@@ -1,0 +1,11 @@
+3. Hukuk Dairesi 2017/17152 E. , 2019/6983 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA BÖLGE ADLİYE MAHKEMESİ 15. HUKUK DAİRESİ
+
+Taraflar arasında ilk derece mahkemesinde görülen tahliye ve alacak davasının kısmen kabulüne dair verilen hüküm hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelenmesi sonucunda; davalı tarafın istinaf başvurusunun reddine yönelik olarak verilen hükmün, süresi içinde davalı tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+1-) HMK'nın 362/1-b maddesinde, kira ilişkisinden doğan ve miktar veya değeri itibarıyla temyiz edilebilen alacak davaları hariç olmak üzere 4 üncü maddede gösterilen davalar ile (23/6/1965 tarihli ve 634 sayılı Kat Mülkiyeti Kanunundan doğup taşınmazın aynına ilişkin olan davalar hariç) özel kanunlarda sulh hukuk mahkemesinin görevine girdiği belirtilen davalarla ilgili kararlar hakkında temyiz yoluna başvurulamayacağı düzenlemiş olup tahliye davası yönünden verilen hüküm kesin niteliktedir. HMK'nın 366. Maddesi atfıyla istinaf yoluyla ilgili aynı Kanun'un 352.maddesi temyizde de kıyas yoluyla uygulanacağından tahliye davası bakımından temyiz yoluna başvuru yolunun kapalı olması dolayısıyla kesin olan karar hakkında Yargıtay tarafından temyiz isteminin reddine karar verilir.
+2-) Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere, özellikle temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre davalının alacağa yönelik temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının tahliye davasına yönelik temyiz isteminin REDDİNE ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, ikinci bentte açıklanan nedenlerle davalının alacağa yönelik yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan Bölge Adliye Mahkemesi kararının 6100 sayılı HMK’nun 370/1. maddesi uyarınca ONANMASINA, 4.305,25 TL bakiye temyiz harcının temyiz edene yükletilmesine, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 23.09.2019 gününde oy birliğiyle karar verildi
