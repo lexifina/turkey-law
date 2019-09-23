@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/12091 E. , 2019/8657 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Dolandırıcılık suçundan sanığın beraatine ilişkin hüküm katılan vekili tarafından ve vekalet ücreti ile sınırlı olarak sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, kendisini .... isminde tanıtıp, katılana gümrükçü olduğunu, ucuz fiyatlı cep telefonu getirebileceğini söylediği, katılandan kendisine ait Garanti Bankasındaki hesabına 2.666 TL havale çıkarttırdığı, ancak telefonları teslim etmediği gibi parayı da iade etmediği, bu suretle sanığın dolandırıcılık suçunu işlediğinin iddia edildiği olayda; sanık savunması, katılan beyanı ile tüm dosya kapsamına göre, sanığın eyleminin hukuki ihtilaf mahiyetinde olduğu ve dolandırıcılık suçunun yasal unsurlarının oluşmadığı gerekçesiyle verilen beraat hükümlerinde bir isabetsizlik görülmemiştir."
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, katılan vekilinin temyiz itirazları yerinde görülmediğinden REDDİ, ancak;
+1136 sayılı Kanun'un 168. ve hüküm tarihinde yürürlükte bulunan "avukatlık asgari ücret tarifesinin" 13. maddesinin 5. fıkrası uyarınca, beraat eden ve kendisini vekille temsil ettiren sanık lehine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, katılan vekilinin ve sanık müdafisinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321.maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına "sanık ...’nın kendisini vekil ile temsil ettirdiği anlaşıldığından, hüküm tarihinde yürürlükte bulunan "avukatlık asgari ücret tarifesi" hükümlerine göre belirlenen 3.000 TL vekalet ücretinin hazineden alınarak sanık ...’e verilmesine" fıkrasının eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 23/09/2019 tarihinde oybirliğiyle karar verildi.
