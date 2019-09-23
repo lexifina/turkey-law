@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2019/6244 E. , 2019/8611 K.
+
+"İçtihat Metni"
+Silahlı terör örgütüne üye olma suçundan sanık ... ve ... hakkında yapılan yargılama sırasında; Aksaray 2. Ağır Ceza Mahkemesiyle Ankara 20. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Aksaray 2. Ağır Ceza Mahkemesinin 2019/74 Esas sayılı davası ile Ankara 20. Ağır Ceza Mahkemesinin 2019/19 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın Ankara 20. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 23/09/2019 tarihinde oy birliğiyle karar verildi.
