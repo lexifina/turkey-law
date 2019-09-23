@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2019/1993 E. , 2019/4089 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 15/05/2012 gününde verilen dilekçe ile kişilik haklarına saldırı nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 20/02/2013 günlü kararın Yargıtayca incelenmesi davalı vekili tarafından istenilmesi üzerine Dairemizin 27/03/2014 gün, 2013/8029 esas 2014/5204 karar sayılı ilamıyla istemin tümden reddedilmesi gerektiği gerekçesiyle hüküm davalı yararına bozulmuştur. Bozma üzerine mahkemece, 16/12/2014 günlü karar ile önceki kararda direnilmiş, direnme kararının davalı vekili tarafından temyizi üzerine; Hukuk Genel Kurulu tarafından 26/03/2019 gün 2017/4-1434 esas, 2019/348 karar sayılı ilamı ile varlığından söz edilebilecek direnme kararının bulunmadığı ve yeni hüküm olduğu belirtilerek davalı vekilinin temyiz itirazlarının incelenmesi için dosyanın Dairemize gönderilmesine karar vermiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA 23/09/2019 gününde oybirliğiyle karar verildi.
