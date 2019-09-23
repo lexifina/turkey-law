@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2019/6812 E. , 2019/8530 K.
+
+"İçtihat Metni"
+5607 sayılı Yasaya muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Hakkari Asliye Ceza Mahkemesiyle Uludere Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Hakkari Asliye Ceza Mahkemesinin 2017/642 Esas sayılı davası ile Uludere Asliye Ceza Mahkemesinin 2017/59 Esas sayılı davasının BİRLEŞTİRİLMESİNE, Hakkari Asliye Ceza Mahkemesinin 30/11/2017 tarih ve 2017/642 E. 2017/453 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Hakkari Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 23/09/2019 tarihinde oy birliğiyle karar verildi.
