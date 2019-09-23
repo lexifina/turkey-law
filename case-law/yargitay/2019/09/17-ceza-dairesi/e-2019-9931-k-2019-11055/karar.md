@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2019/9931 E. , 2019/11055 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme, banka veya kredi kartlarının kötüye kullanılması
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık, mala zarar verme ve banka veya kredi kartlarının kötüye kullanılması suçlarından verilen hükümler temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+Yargıtay Ceza Genel Kurulunun 03/04/2018 tarih, 2014/851 Esas ve 2018/144 Karar sayılı kararında, aynı yargı çevresindeki Ceza İnfaz Kurumunda başka bir suçtan hükümlü olarak bulunan ve Yargıtay Ceza Genel Kurulunun 15/11/2018 tarih, 2018/339 Esas ve 2018/536 Karar sayılı kararında farklı yargı çevresindeki Ceza İnfaz Kurumunda başka bir suçtan hükümlü olarak bulunan, asıl mahkemesince yapılan sorgusu sırasında duruşmalardan bağışık tutulma isteğinde bulunmayan sanığın hükmün açıklandığı son duruşmada hazır bulundurulmayıp yokluğunda yargılama yapılarak karar verilmesinin savunma hakkının kısıtlanması niteliğinde olduğunun belirtildiği, UYAP'ta yer alan bilgilere göre hükmün açıklandığı duruşmanın yapıldığı 26/05/2015 tarihinde başka bir suçtan dolayı Alanya Tipi Kapalı Ceza İnfaz Kurumu’nda hükümlü bulunan ve duruşmalardan bağışık tutulma talebi bulunmayan sanık .... ve...E Tipi Kapalı Ceza İnfaz Kurumu’nda hükümlü bulunan ve duruşmalardan bağışık tutulma talebi bulunmayan sanık ...’ın duruşmaya getirilmesi ya da SEGBİS aracılığıyla bağlanılması suretiyle duruşmaya katılımlarının sağlanması gerekirken yokluklarında mahkumiyetlerine karar verilerek 5271 sayılı CMK'nun 196. maddesine aykırı olarak savunma hakkının kısıtlanması,
+Bozmayı gerektirmiş, sanıklar ... ve ...’nın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 23.09.2019 tarihinde oy birliğiyle karar verildi.
