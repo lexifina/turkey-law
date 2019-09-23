@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2018/3773 E. , 2019/5502 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Dava, 3402 sayılı Kanun'un 30/2. maddesi uyarınca re'sen araştırma yapılmasını zorunlu kılan, genel mahkemeden aktarılan dava niteliğinde olup, taşınmazların sınırında 119 ada 1 ve 322 ada 1 parsel sayılı orman vasıflı taşınmazların bulunması ve Hazine’nin de davada taraf olması nedeniyle, orman yönünden değerlendirme yapılması zorunlu olup, davanın belirtilen niteliğine göre, Yargıtay Birinci Başkanlık Kurulu'nun 30.01.2019 tarih, 2019/1 sayılı kararı ile kabul edilen Hukuk Dairelerine ilişkin iş bölümü uyarınca temyiz incelemesi Yargıtay 20. Hukuk Dairesi'ne ait olduğuna göre, Yargıtay Hukuk İş Bölümü İnceleme Kurulu'nun 01.12.2015 tarih ve 2015/22328 Esas, 2015/22326 Karar sayılı kararı ile dosyanın temyiz incelemesi yapmakla görevli Yargıtay 20. Hukuk Dairesi Başkanlığı'na gönderilmesi gerekirken, maddi hata sonucu Dairemize gönderildiği anlaşılmakla dosyanın Yargıtay Hukuk İş Bölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 23.09.2019 gününde oybirliğiyle karar verildi.
