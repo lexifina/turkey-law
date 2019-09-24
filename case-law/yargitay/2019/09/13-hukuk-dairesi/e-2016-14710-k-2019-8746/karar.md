@@ -1,0 +1,12 @@
+13. Hukuk Dairesi 2016/14710 E. , 2019/8746 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Ticaret Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki cezai şartın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+K A R A R
+Davacı, davalı kurum tarafından 04/03/2013 tarihinde, sözleşmeye aykırı davrandığı gerekçesiyle 12.000,00 TL para cezası verildiğini, söz konusu cezai işlemin sözleşmeye ve hukuka aykırı olduğunu ileri sürerek, para cezasının iptaline karar verilmesini istemiş, yargılama sırasında para cezasının hakedişlerinden kesilmesi nedeniyle kesintinin iadesine karar verilmesini talep etmiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafça temyiz edilmiştir.
+1-Davacı ile davalı arasında hizmet sözleşmesi düzenlendiği ihtilafsız olup davacı, sözleşme gereği verilen para cezasının sözleşmeye ve yasaya aykırı olması nedeniyle, eldeki davayı açmıştır. Davanın taraflarından olan davacı tacir ise de, davalı tacir olmadığı gibi, dava konusu ihtilaf da TTK'da yer alan mutlak ticari davalardan değildir. Bu itibarla davanın görülmesi gereken mahkeme Asliye Hukuk Mahkemesidir. 6102 sayılı TTK'nın 6335 sayılı kanunla değişik 5. maddesi uyarınca asliye hukuk mahkemeleri ile ticaret mahkemeleri arasındaki ilişki iş bölümü ilişkisi olmaktan çıkarılıp görev ilişkisine dönüştürülmüştür. Dava, 6335 sayılı Yasa ile değişik 6102 sayılı TTK'nın 5. maddesi hükmünün yürürlüğe girdiği 01/07/2012 tarihinden sonra 22/10/2013 tarihinde açılmıştır. Görev, 6100 sy. HMK'nın 1. maddesi hükmü gereği kamu düzenine ilişkin olduğundan mahkemece yargılamanın her safhasında kendiliğinden gözetilmelidir. Bu durumda mahkemece, davanın Asliye Hukuk mahkemesinin görevine girdiği gözetilerek, davaya Asliye Hukuk Mahkemesi sıfatıyla bakılması gerekirken, Ticaret Mahkemesi sıfatıyla karar verilmiş olması usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre, davacının temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda açıklanan 1. bent gereğince temyiz olunan kararın BOZULMASINA, 2. bent gereğince davacının temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 24/09/2019 gününde oybirliğiyle karar verildi.
