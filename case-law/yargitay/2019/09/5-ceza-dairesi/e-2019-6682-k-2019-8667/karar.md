@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2019/6682 E. , 2019/8667 K.
+
+"İçtihat Metni"
+5607 sayılı Yasaya muhalefet suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında, Düzce 1. Asliye Ceza Mahkemesiyle Diyarbakır 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanık ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Düzce 1. Asliye Ceza Mahkemesinin 2017/459 Esas sayılı davası ile Diyarbakır 1. Asliye Ceza Mahkemesinin 2019/132 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın Düzce 1. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 24/09/2019 tarihinde oybirliğiyle karar verildi.
