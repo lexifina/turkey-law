@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/15357 E. , 2019/5700 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen 24.09.2019 gün ve saatte temyiz eden ... vekili Avukat ... geldi. Aleyhine temyiz istenilen taraftan gelen olmadı. Gelenin yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "davacıların çekişmeli taşınmaz bölümünün taksimen murisleri ... payına isabet ettiğini ispat edemedikleri, ayrıca davacı tarafın taşınmaz bölümü üzerinde iktisabı sağlayan süreye ulaşan zilyetliğinin de bulunmadığı belirtilerek, mahkemece davanın kısmen kabulü ile taşınmaz üzerindeki su deposunun davacıya ait olduğunun tapu kütüğünün beyanlar hanesinde gösterilmesine karar verilmesi" gereğine değinilmiştir. Mahkemece bozmaya uyularak yapılan yargılama sonunda, davanın kısmen kabulüne, davacıların tapu iptaline yönelik taleplerinin reddine, taşınmaz üzerinde bulunan su deposunun davacı ...'ye ait olduğunun tapu kaydının beyanlar hanesinde gösterilmesine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 24.09.2019 gününde oybirliği ile karar verildi.
