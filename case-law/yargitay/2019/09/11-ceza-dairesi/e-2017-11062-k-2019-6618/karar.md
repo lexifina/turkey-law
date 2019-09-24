@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/11062 E. , 2019/6618 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkalarına ait kimlik veya kimlik bilgilerini kullanma, resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında kurulan hükümde, 5237 sayılı TCK’nın 191/1. maddesi uyarınca hükmolunan kullanmak için uyuşturucu madde bulundurma suçundan verilen ceza tekerrüre esas alınmış ise de, 28.06.2014 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 85. maddesi ile 5320 sayılı Yasaya eklenen geçici 7/2. maddesinde "Bu Kanunun yürürlüğe girdiği tarih itibarıyla Türk Ceza Kanununun 191. maddesinde tanımlanan suç nedeniyle yürütülen kovuşturmalarda, hakkında daha önce denetimli serbestlik veya tedavi tedbiri uygulanmayan kişilerle ilgili olarak 191. madde hükümleri çerçevesinde hükmün açıklanmasının geri bırakılması kararı verilir." şeklindeki düzenleme karşısında, uyarlama yargılaması yapılıp yapılmadığı araştırıldıktan sonra tekerrür hükümlerinin uygulanıp uygulanmayacağı hususu ile 5237 sayılı TCK'nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılama sonucunda toplanan deliller gerekçeli kararda incelenip, sanığa yüklenen suçun sübutu kabul, oluşa ve soruşturma sonucuna uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ile derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre hükümlerde bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz taleplerinin reddiyle hükümlerin ONANMASINA, 24.09.2019 tarihinde oy birliğiyle karar verildi.
