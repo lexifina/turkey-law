@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/15288 E. , 2019/5699 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen 24.09.2019 gün ve saatte temyiz eden ... vd. vekili Avukat ... ile aleyhine temyiz istenilen Hazine vekili Avukat ... ile Orman İdaresi vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... İlçesi, ... Köyü çalışma alanında bulunan 120 ada 1 parsel sayılı 6.238,85 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı şerhi yazılarak ağaçlık vasfıyla Hazine adına tespit edilmiş, daha sonra taşınmazın vasfı orman olarak değiştirilmiştir. Davacılar ... ve müşterekleri, miras yoluyla gelen hakka dayalı olarak taşınmazın kendi fiili kullanımlarında bulunduğu iddiasıyla dava açmışlardır. Mahkemece yapılan yargılama sonunda, davanın reddine, Orman İdaresine karşı açılan davanın husumet nedeniyle reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA,Yargıtay duruşması için belirlenen 2.037,00 TL vekalet ücretinin davacılardan alınarak, duruşmada kendisini vekil ile temsil ettiren aleyhine temyiz olunan tarafa verilmesine,
+aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 24.09.2019 gününde oybirliği ile karar verildi.
