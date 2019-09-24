@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/31220 E. , 2019/8738 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, belgede sahtecilik
+HÜKÜM : Beraat (her iki suç bakımından, tüm sanıklar hakkında)
+
+Nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından sanıklar hakkında verilen beraat hükümleri katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'in muhasebeci olduğu, temyiz kapsamındaki diğer sanıkları 04.12.2007 ila 29.04.2008 arasında aslen çalışmamalarına rağmen kendine ait iş yerinde çalışıyormuş gibi gösterilip sahte işe giriş bildirgeleri düzenlemek suretiyle sigortalı olmalarını sağladığı, sanıkların bu şekilde özel belgede sahtecilik ve nitelikli dolandırıcılık suçlarını işledikleri iddia olunan olayda; sanıkların aksi sabit olmayan savunmaları doğrultusunda suç tarihi itibariyle ...' e ait iş yerinde kısa zamanlı da olsa çalıştıkları, işe giriş bildirgelerinin usulüne uygun olduğu, sigorta primlerinin yatırıldığı, sanıklardan ...'in 15.01.2008 tarihinde 14,37 TL miktarlı tedavi giderinin SGK kurumuna ödenmiş olması keza ...'in o tarih itibariyle halihazırda eşi sebebi ile SGK'da sigortalı gözükmesi, diğer sanıkların ise tedavi gideri bulunmadığı neticede SGK kurumunun bir zararının olmadığı, sanıkların üzerlerinin yüklenen suçun bu nedenle yasal unsurlarının oluşmadığı ayrıca sanıkların suç işlemek kastıyla hareket ettiklerine dair somut bir delilin elde edilemediği gerekçelerine dayanan mahkemenin kabullerinde isabetsizlik bulunmamıştır.
+Yapılan yargılama sonunda, yüklenen suçun yasal unsurları oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin temyiz itirazlarının reddiyle, sanıkların beraatlerine ilişkin hükümlerin ONANMASINA, 24/09/2019 tarihinde oybirliğiyle karar verildi.
