@@ -1,0 +1,16 @@
+11. Ceza Dairesi 2016/4807 E. , 2019/6590 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Sanık ... hakkında: Beraat
+Sanık ... hakkında: Mahkumiyet
+
+A) Sanık ... hakkında 2006, 2007, 2008 ve 2009 yıllarında sahte fatura düzenleme suçundan verilen beraat hükümlerine yönelik katılan vekilinin temyiz talebinin incelenmesinde:
+Sanığın UYAP aracılığı ile MERNİS üzerinden temin edilen nüfus kaydında, hükümden sonra 04.11.2015 tarihinde öldüğü belirtildiğinden, bu durumun kesin olarak tespiti halinde 5237 sayılı TCK'nin 64. maddesi uyarınca kamu davasının düşürülmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA,
+B) Sanık ... hakkında 2006 yılında sahte fatura düzenleme suçundan verilen mahkumiyet hükmüne yönelik sanığın temyiz talebinin incelenmesinde:
+2006 takvim yılında sahte fatura düzenleme suçu yönünden en son 2006 yılının 12. ayında matrahlı beyanname verilmesi nedeniyle suç tarihinin en aleyhe kabulle 30.11.2006 olduğu belirlenerek yapılan incelemede,
+Sanığa yüklenen "2006 yılında sahte fatura düzenleme" suçunun cezasının miktarı ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca hükümlerin BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, kamu davasının gerçekleşen zamanaşımı nedeniyle, 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE,
+C) Sanık ... hakkında 2007, 2008 ve 2009 yıllarında sahte fatura düzenleme suçundan verilen mahkumiyet hükümlerine yönelik sanığın temyiz talebinin incelenmesinde ise;
+Sanığa ek savunma verilirken uygulama maddesinin 213 sayılı VUK'nin 359/b-1 yerine TCK'nin 359/b-1 olarak gösterilmiş olması ve 2007 takvim yılında verilen hükümde sonuç cezada "gün" ibaresinin yazılmamış olması mahallinde düzeltilebilir, maddi hata olarak değerlendirilmiş; 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılama sürecindeki işlemlerin hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen görüşler ile delillerin gerekçeli kararda gösterilip tartışılarak değerlendirildiği, vicdanî kanının deliller ve dosyadaki bilgilerle uyumlu olarak kesin verilere dayandırıldığı, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, fiile uyan suç tipi ile yaptırımların doğru biçimde belirlenip uygulandığı, kurulan hükümlerde bir aykırılık bulunmadığı anlaşılmış; sanığın temyiz nedenleri bu nedenlerle yerinde görülmemiş olduğundan, hükümlerin ONANMASINA, 24/09/2019 tarihinde oy birliği ile karar verildi.
