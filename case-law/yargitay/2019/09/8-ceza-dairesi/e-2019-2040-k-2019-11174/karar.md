@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2019/2040 E. , 2019/11174 K.
+
+"İçtihat Metni" Patlayıcı madde bulundurma suçundan sanık ...’in mahkûmiyetine dair İstanbul 9. Ağır Ceza Mahkemesinin (CMK 250. maddesi ile görevli) 12.05.2011 tarihli ve 2007/365 esas, 2011/96 sayılı kararını kapsayan evrak ile ilgili olarak;
+Dosya kapsamına göre, Terör örgütünün faaliyeti çerçevesinde patlayıcı madde bulundurma suçunu işlediği kabul edilen sanığın cezasında TCK’nın 174/2. maddesi yollamasıyla 3713 sayılı Kanunun 5/2. maddesi uyarınca bir kez artırım yapılması ancak yapılacak arttırımın üçte ikiden az olamayacağı gözetilmeden, sanık hakkında TCK’nın 174/2 ve 3713 sayılı Kanunun 5. maddeleri uyarınca iki kez yarı oranında artırım yapılmak suretiyle fazla ceza tayininde isabet görülmediğinden bahisle 5271 sayılı CMK.nın 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 25.01.2019 gün ve 2013-8628 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 30.01.2019 gün ve KYB/2019-10357 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+Kanun yararına bozma isteminin kapsamına, 2797 sayılı Yargıtay Kanunu'nun 6545 sayılı Kanun'la değişik 14. ve eklenen geçici 13. maddeleri uyarınca; mahkumiyet kararlarındaki nitelendirmeye, tebliğname tarihi ve temyizin kapsamına göre, 3713 sayılı Terörle Mücadele Kanununun uygulanması gereken suçlarla ilgili hükümleri incelemeye yetkili Daireye ait bulunması ve Yargıtay Birinci Başkanlık Kurulu'nun 21.02.2018 günlü Resmi Gazete'de yayımlanan 09.02.2018 gün ve 2018/1 sayılı kararının Ceza Daireleri İşbölümüne ilişkin ortak hükümlerin 6, 8. fıkraları uyarınca, temyiz inceleme görevi Yargıtay Yüksek (16.) Ceza Dairesine ait olmakla Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesine, 24.09.2019 gününde oybirliğiyle karar verildi.
