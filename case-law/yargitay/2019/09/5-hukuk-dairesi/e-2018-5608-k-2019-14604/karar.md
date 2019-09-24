@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2018/5608 E. , 2019/14604 K.
+
+"İçtihat Metni"MAHKEMESİ: ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmazlar bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 6. Hukuk Dairesince istinaf isteminin kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R -
+Dava, kamulaştırmasız el atılan taşınmazlar bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idare vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 6. Hukuk Dairesince HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine, gerekçeli kararın hüküm fıkrasının bedele, harç ve vekalet ücretine ilişkin bentlerinin HMK'nun 353/1-b-2 maddesi uyarınca düzeltilmesine ilişkin hüküm davalı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arazi niteliğindeki ... köyü 149 ada 2 parsel sayılı taşınmaza gelir metoduna göre değer biçilmesinde bir isabetsizlik görülmemiştir.Ancak;
+1)6100 sayılı HMK'nun 353/1-b-2 nolu bendinde Yargılamada eksiklik bulunmamakla beraber, kanunun olaya uygulanmasında hata edilip de yeniden yargılama yapılmasına ihtiyaç duyulmadığı takdirde veya kararın gerekçesinde hata edilmiş ise düzelterek yeniden esas hakkında duruşma yapılmadan karar verileceği düzenlenmiştir.
+Bu itibarla; Bölge Adliye Mahkemesince ilk derece mahkemesinden verilen kararın bedele, vekalet ücreti ve yargılama giderine ilişkin bölümlerinde kanunun olaya uygulanmasında hata edildiği gerekçesiyle yapılan düzeltmelerin yeniden esas hakkında hüküm kurulmak suretiyle yapılması gerektiği gözetilmeden, yazılı şekilde sadece bedele, vekalet ücreti ve yargılama giderine ilişkin olarak yapılan düzeltmenin ilk derece mahkemesi kararına şerh verilmesi ile yetinilmesi doğru olmadığı gibi,
+2)28.04.2018 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7139 sayılı Yasanın 6.maddesi gereğince, davalı idare yargı harçlarından muaf hale geldiğinden,
+Davalı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle HMK'nun 371. maddesi uyarınca BOZULMASINA, 24/09/2019 gününde oybirliğiyle karar verildi.
