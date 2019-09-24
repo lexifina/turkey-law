@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2019/6681 E. , 2019/8666 K.
+
+"İçtihat Metni"
+5607 sayılı Yasaya muhalefet suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında, İstanbul 1. Asliye Ceza Mahkemesiyle Horasan Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine ve UYAP sisteminden yapılan sorgulamaya göre İstanbul 1. Asliye Ceza Mahkemesince birleştirme uyuşmazlığının çözümünden önce kamu davasının karara bağlandığı anlaşılmakla, bu aşamada davaların birlikte yürütülmesinde yarar görülmediğinden, İstanbul 1. Asliye Ceza Mahkemesinin 2017/47 Esas sayılı davası ile Horasan Asliye Ceza Mahkemesinin 2018/137 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Horasan Asliye Ceza Mahkemesinin 28/03/2019 gün ve 2018/137 E. 2019/64 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 24/09/2019 tarihinde oybirliğiyle karar verildi.
