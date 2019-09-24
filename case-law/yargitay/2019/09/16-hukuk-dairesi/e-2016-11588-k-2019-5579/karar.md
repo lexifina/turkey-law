@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/11588 E. , 2019/5579 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... İlçesi ... Köyü/Mahallesi çalışma alanında bulunan 163 ada 4 parsel sayılı 706,01 metrekare yüzölçümündeki taşınmaz, irsen intikal, hibe ve kazandırıcı zamanaşımı zilyetliği nedeniyle kargir ev ve çay bahçesi vasfıyla 1/2'şer hisse olarak ... ve ... adına tespit ve tescil edilmiştir. Davacı ... ve arkadaşları vekili, irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davalı ... aleyhine açılan davanın husumet yokluğu nedeniyle reddine diğer davalılar hakkındaki davanın kabulüne, 163 ada 4 parsel sayılı taşınmazın tapu kaydının iptali ile taşınmaz 20 pay kabul edilerek, 3 payın davacı ..., 3 payın davacı ..., 3 payın davacı ... adlarına tapuya kayıt ve tesciline, geriye kalan payların davalılar üzerinde bırakılmasına karar verilmiş; hüküm, davalı ... ve ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenlerden alınmasına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 24.09.2019 gününde oybirliği ile karar verildi.
