@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2019/2897 E. , 2019/6464 K.
+
+"İçtihat Metni"
+Bölge Adliye Mahkemesi : ... Bölge Adliye Mahkemesi 33. Hukuk Dairesi
+
+Davalı vakfıça iadesi istenen ikramiye ödemesine dair işlemin iptali ile ödenen tutarın istirdadı davasının yapılan yargılaması sonunda; ilk derece mahkemesince ilamda yazılı nedenlerle davanın reddine dair verilen karara karşı taraf vekilleri tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 33. Hukuk Dairesince davacının başvurusunun kabulüne, davalının başvurusunun esasdan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 33. Hukuk Dairesince verilen kararın, davalı avukatınca duruşmalı olarak temyiz edilmesi üzerine dosya incelenerek, işin duruşmaya tâbi olduğu anlaşılmış ve duruşma için 24.09.2019 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü duruşmalı olarak temyiz eden davalı adına Av. ... ile davacı adına Av. ... geldiler. Duruşmaya başlanarak, hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı günde Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, dosyanın kararı veren İlk Derece Mahkemesine gönderilmesine, davacı avukatı yararına takdir edilen 2.037,00 TL duruşma avukatlık parasının davalıya yükletilmesine, aşağıda yazılı temyiz harcının davalıdan tahsiline, 24.09.2019 gününde oybirliğiyle karar verildi.
