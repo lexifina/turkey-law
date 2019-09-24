@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2019/14401 E. , 2019/11243 K.
+
+"İçtihat Metni" Kişiyi hürriyetinden yoksun kılma suçundan sanık ... hakkında 20.11.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 765 sayılı TCK.nın 429/1, 433/1. maddeleri ve fıkraları uyarınca mahkumiyetine dair; ÇARŞAMBA Ağır Ceza Mahkemesinin 27.10.2015 gün ve 2015/185 esas, 2015/238 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanığın, sübuta, kendisine iftira edildiğine, beraatine karar verilmesi gerektiğine yönelik temyiz itirazlarının reddiyle hükmün ONANMASINA, 24.09.2019 gününde oybirliğiyle karar verildi.
