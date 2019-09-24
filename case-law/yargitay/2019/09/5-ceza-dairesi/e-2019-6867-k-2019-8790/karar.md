@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2019/6867 E. , 2019/8790 K.
+
+"İçtihat Metni"
+Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Edremit 4. Asliye Ceza Mahkemesiyle Gaziosmanpaşa 19. Asliye Ceza Mahkemesi ve Kuşadası 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Edremit 4. Asliye Ceza Mahkemesiyle Kuşadası 1. Asliye Ceza Mahkemesi kararlarındaki gerekçeye göre, yerinde görülmeyen Gaziosmanpaşa 19. Asliye Ceza Mahkemesinin 22/10/2018 gün ve 2018/472 E. 2018/481 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 24/09/2019 tarihinde oy birliğiyle karar verildi.
