@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2019/3676 E. , 2019/13947 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın olay günü ...Devlet Hastanesinin acil müdahale odasında bulunan mağdura ait el çantasını çalması şeklindeki eyleminin 28.06.2014 tarihinde yürürlüğe giren 6545 sayılı Kanun'un 62. maddesi ile eklenen 5237 sayılı TCK'nın 142/2-h maddesinde tanımlanan hırsızlık suçunu oluşturduğu gözetilmeksizin suç vasfında yanılgıya düşülerek aynı Kanun'un 142/1-a maddesi uyarınca hüküm kurulmak suretiyle eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamış, sanığın adli sicil kaydında yer alan Elazığ 2. Asliye Ceza Mahkemesinin 29/05/2012 tarihli ve 2010/210 Esas - 2012/442 Karar sayılı ilamına konu TCK’nın 151/1 maddesinde belirtilen mala zarar verme suçundan aldığı mahkumiyet hükmü tekerrüre esas alınarak, sanık hakkında TCK'nın 58. maddesi uygulanmış ise de; 02/12/2016 tarihinde yürürlüğe giren 6763 sayılı Yasa'nın 34.maddesi ile değişik 5271 sayılı CMK'nın 253.maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, sanığın eylemine uyan TCK'nın 151/1. maddesinde düzenlenen mala zarar verme suçunun uzlaşma kapsamına alındığının ve başka da tekerrüre esas alınabilecek sabıkası olmadığının anlaşılması karşısında, tekerrüre esas alınan bu ilam sebebi ile uyarlama yargılaması yapılarak sonucuna göre sanık hakkında tekerrür hükümlerinin ve 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 tarihli ve 2014/140 E. 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA, 24.09.2019 gününde oybirliğiyle karar verildi.
