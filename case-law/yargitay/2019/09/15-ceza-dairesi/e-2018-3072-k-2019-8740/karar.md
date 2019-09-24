@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2018/3072 E. , 2019/8740 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecili suçlarından sanık hakkında verilen beraat hükmü katılan vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Temyiz kapsamı dışındaki sanık ...’nin babası katılan ... için sanık ...’dan .... marka .... plakalı aracı satın aldığı ve araç satımı için katılana davaya konu, ödeme günü 15.11.2012 olan 18700TL lik bonoyu doldurup imzalayarak verdiği, sanık ...’ın bononun ilk veriliş halinde katılanın ismi geçmemesine rağmen sonradan onun ismini ve TC numarasını kefil olarak ekleyip icra dairesinde sanık ... ve katılan aleyhine takip başlattığı, bu suretle resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarını işlediği iddia olunan olayda; yapılan kriminal inceleme neticesinde senet üzerindeki sanık ... ve sanık ...’in yazı ve imzalarının gerçek olduğu, her ne kadar sanık ... kendisi tarafından başka ticari ilişkiler için boş olarak verilen bir bonoyu sanık ...’ın doldurup kullanmış olabileceğini, bu araç alımı için kendisi tarafından verilen bononun bu olmadığını beyan etmişse de, davaya konu bono üzerinde yapılan inceleme sonunda sanık ... tarafından doldurulduğunun tespit edilmesi, aksi ispat olunamayan sanık ... beyanı ve aracın resmi devrini gerçekleştiren tanıkların beyanlarından sanığın üzerine atılı suçların yasal unsurlarının bulunmadığı gerekçesine dayanan mahkemenin kabullerinde isabetsizlik bulunmamıştır.
+Yapılan yargılama sonunda, yüklenen suçların yasal unsurları oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin temyiz itirazlarının reddiyle, sanığın beraatlerine ilişkin hükmün ONANMASINA, 24/09/2019 tarihinde oybirliğiyle karar verildi.
