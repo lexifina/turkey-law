@@ -1,0 +1,16 @@
+18. Ceza Dairesi 2018/835 E. , 2019/12949 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hakaret
+HÜKÜM : Mahkumiyet
+
+KARAR
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede,
+1- Sanığın 5 yıllık denetim süresi içerisinde işlediği ve hükmün açıklanmasına neden olan hükümler incelendiğinde, suç tarihinde uzlaşma kapsamında olmayan tehdit suçu ile uzlaşma kapsamında olan hakaret suçunun birlikte işlendiği, hükümden sonra 02/12/2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren ve 5271 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair 6763 sayılı Kanunun 34. maddesi ile değişik CMK’nın 253/1. madde hükmü uyarınca, sanığa atılı TCK’nın 106/1. maddesinde düzenlenen tehdit suçunun uzlaştırma kapsamına alınmış olması ve bu nedenle hakaret suçundan da uzlaştırma işlemi yapılması gerekliliğinin ortaya çıkması karşısında; anılan suçlara ilişkin mahkumiyet hükümleri açısından uyarlama yapılıp yapılmadığı araştırılarak, anılan hükümler yönünden uzlaştırma işleminin olumlu sonuçlanmış olması durumunda, sanığın denetim süresinde işlediği başkaca kasıtlı suçlardan mahkum olup olmadığı tespit edilip, sonucuna göre, açıklanması geri bırakılan hükmün açıklanıp açıklanmayacağının değerlendirilmesi gerektiğinin gözetilmemesi,
+2- CMK'nın 231/11. maddesi uyarınca, sanık tarafından denetim süresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülükleri yerine getirmemesi halinde, duruşma açılmasını müteakip, sanığın duruşmaya gelmediği takdirde yokluğunda duruşmaya devam edilerek hükmün açıklanacağına ilişkin ihtarı içeren meşruhatlı davetiye ile duruşmadan haberdar edilip savunmasının alınması gerekir. 7201 sayılı Tebligat Kanunu'nun 10. maddesinin 1. fıkrasına göre tebligat, muhatabın bilinen en son adresinde yapılır. 6099 sayılı Kanun'un 3. maddesi ile eklenen aynı maddenin 2. fıkrasına göre ise bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat bu adrese yapılır.
+Somut olayda, sanığın bildirdiği en son adresine duruşmaya gelmediği takdirde yokluğunda duruşmaya devam edilerek hükmün açıklanacağına ilişkin ihtarı da içeren duruşma davetiyesinin tebliğ edilmesi yerine, başka adreslerine tebligatlar çıkarılarak savunma hakkını kısıtlayacak şekilde savunması alınmadan hüküm kurulması,
+3- Hükme esas alınan soruşturma evraklarının aslı veya onaylı örneğinin denetime imkan verecek şekilde dosya içerisine konulması gerektiği gözetilmeden, fotokopisi ile yetinilerek hüküm kurulması,
+Kanuna aykırı ve sanık ...'ın temyiz nedenleri yerinde görüldüğünden, başkaca yönleri incelenmeksizin HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 24/09/2019 tarihinde oy birliğiyle karar verildi.
