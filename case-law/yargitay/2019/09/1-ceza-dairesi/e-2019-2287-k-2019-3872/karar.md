@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2019/2287 E. , 2019/3872 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : TCK'nin 81/1, 35, 29, 62/1, 53/1, 63. maddeleri uyarınca 6 yıl 3 ay ... cezası.
+
+TÜRK MİLLETİ ADINA
+
+Sanık ... hakkında görevi yaptırmamak için direnme suçundan verilen hükmün açıklanmasının geri bırakılması kararı, 5271 sayılı CMK’nin 231/12. maddesi uyarınca itiraza tabi olduğundan inceleme dışı bırakılmıştır.
+Oluşa ve dosya kapsamına göre sanığın, mağduru sol koltuk altında 10 cm kesi ve ... yırtığına sebep olacak yaşamsal tehlike oluşturarak basit tıbbi müdahale ile giderilemez şekilde yaraladığı olayda; 9 ile 15 yıl aralığında ... cezası öngören TCK’nin 35. maddesinin uygulanması sırasında mağdurda meydana gelen zarar ve tehlikenin ağırlığı birlikte değerlendirilerek makul bir oranda ceza tayini yerine yazılı şekilde 10 yıl ... cezasına hükmedilmesi suretiyle eksik ceza tayini, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanık ... hakkında mağdur ...’yi kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, haksız tahrik ve takdiri indirim nedenlerinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri ve düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin sübuta, suç vasfına, ve haksız tahrike yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle; 24.11.2015 günlü Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nin 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu madde ile yaptığı uygulama kanuna aykırı ise de bu husus yeniden yargılama yapılmasını gerektirmediğinden, CMUK'un 322. maddesindeki yetkiye dayanılarak; hüküm fıkrasında yer alan 5237 sayılı TCK'nin 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nin 53/1-2-3. maddelerinin tatbikine" şeklinde, DÜZELTİLEN hükmün tebliğnamedeki düşünceye uygun olarak ONANMASINA, 24/09/2019 gününde oy birliği ile karar verildi.
