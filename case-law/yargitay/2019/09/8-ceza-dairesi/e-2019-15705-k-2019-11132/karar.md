@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2019/15705 E. , 2019/11132 K.
+
+"İçtihat Metni" Kasten yaralama suçundan sanık ... hakkında 04.06.2013 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nın 86/2. madde ve fıkrası uyarınca mahkumiyetine dair; GAZİANTEP 14. Asliye Ceza Mahkemesinin 19.11.2015 gün ve 2015/386 esas, 2015/454 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+2797 sayılı Yargıtay Kanunu'nun 6545 sayılı Kanun'la değişik 14. ve eklenen geçici 13. maddeleri uyarınca; mahkumiyet kararındaki nitelendirmeye, tebliğname tarihi ve temyizin kapsamına göre, Yargıtay Birinci Başkanlık Kurulu'nun 31.01.2019 günlü Resmi Gazete'de yayımlanan 30.01.2019 gün ve 2019/1 sayılı kararının Ceza Daireleri İşbölümüne ilişkin ortak hükümlerin, 6. fıkrası uyarınca, temyiz inceleme görevi Yargıtay Yüksek (3.) Ceza Dairesine ait olmakla Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesine, 24.09.2019 gününde oybirliğiyle karar verildi.
