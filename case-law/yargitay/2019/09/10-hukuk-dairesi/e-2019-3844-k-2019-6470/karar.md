@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2019/3844 E. , 2019/6470 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Ödeme emrinin iptali ve Kuruma karşı borçlu olmadığının tespiti davasının yapılan yargılaması sonunda; ilâmda yazılı nedenlerle davanın reddine ilişkin hükmün süresi içinde temyizen incelenmesi davacı asil ... avukatınca duruşmalı olarak istenilmesi üzerine, dosya incelenerek, işin duruşmaya tâbi olduğu anlaşılmış ve duruşma için 24.09.2019 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmiştir. Duruşma günü duruşmalı temyiz eden ... ve adına Av. ... ... ile davalı Kurum vekili olduğu anlaşılan Av. ... geldiler. Duruşmaya başlanarak, hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı günde Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Dosyadaki yazılara, kararın dayandığı delillerle kanunî gerektirici sebeplere ve özellikle davacının müşterek imzayla temsil-ilzam yetkisi bulunduğu anlaşılmakla yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, davalı Kurum avukatı yararına takdir edilen 2.037,00 TL duruşma avukatlık parasının davacıya yükletilmesine, 24.09.2019 gününde oybirliğiyle karar verildi.
