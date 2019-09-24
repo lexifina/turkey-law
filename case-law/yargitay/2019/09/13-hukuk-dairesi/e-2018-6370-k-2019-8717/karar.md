@@ -1,0 +1,11 @@
+13. Hukuk Dairesi 2018/6370 E. , 2019/8717 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 9. Hukuk Dairesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı ilk derece mahkemesi sıfatıyla ... ... 3. Tüketici Mahkemesince verilen 2015/623 esas 2017/583 karar sayılı davanın kabulüne yönelik olarak verilen hükme karşı yapılan istinaf başvurusunun esastan reddine dair ... Bölge Adliye Mahkemesi 9. Hukuk Dairesi'nin 2017/1142-2018/1004 karar sayılı kararının süresi içinde davalılar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+K A R A R
+Davacı, 29.04.2014 tarihinde diğer davalının ithalatçısı olduğu dava konusu otomobili davalılardan Şahsuvaroğlu Otomotiv Tic.'den satın aldığını, satın aldıktan bir süre sonra yakıt deposundan ses geldiğini ve serviste şamandıra değişimi yapıldığını, daha sonra aynı problemin tekrarı dolayısıyla yine serviste yakıt deposuna izolasyon yapılmasına rağmen arızanın devam ettiğini, bu haliyle aracın ayıplı olduğunu ileri sürerek; dava konusu otomobilin ayıpsız misli ile değişimine karar verilmesini talep etmiştir.
+Davalılar ilk derece yargılama makamına sunmuş oldukları yanıt dilekçeleri ile dava konusu aracın ayıplı olmadığını savunarak davanın reddine karar verilmesini istemişlerdir.- İlk derece yargılama makamınca, davanın kabulüne karar verilmiş; davalıların istinaf talepleri, ... Bölge Adliye Mahkemesi 9. Hukuk Dairesince incelenerek, davalının istinaf başvurularının esastan reddine karar verilmiştir. Bu karar, süresi içinde her iki davalı tarafından temyiz edilmiş olmakla, dosya incelendi, gereği konuşulup düşünüldü.
+SONUÇ: Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle hüküm fıkrasına yer verilen “...aynı model ve nitelikte ayıpsız 0 km yenisiyle değişimi..” ifadesinin kanunda öngörüldüğü gibi davaya konu aracın ayıpsız misli ile değişimine hükmedildiğinin anlaşılmasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, dosyanın ilk derece mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, aşağıda dökümü yazılı 2.610,35 TL. kalan harcın davalı ... Oto. Tic. A.Ş'den, 2.610,35 TL kalan harcın davalı .... San. A.Ş'den alınmasına, 24/09/2019 gününde oybirliğiyle karar verildi.
+
+-
