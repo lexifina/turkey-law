@@ -1,0 +1,7 @@
+20. Hukuk Dairesi 2017/97 E. , 2019/5187 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Dava konusu ...... parsel sayılı taşınmaz, belgesizden 41,17 m² yüzölçümünde arsa vasfıyla davalılar adına tespit edilmiştir.
+Davacı dava konusu taşınmazın evveliyatı itibariyle orman olduğu, Devletin hüküm ve tasarrufu altında bulunup, zilyetlikle mülk edinme koşullarının gerçekleşmediğini ileri sürerek tespitin iptali ile taşınmazın Hâzine adına tapuya kayıt ve tesciline karar verilmesini talep etmiştir.Mahkemece yapılan yargılama sonucu davanın reddine, ..... 102 ada 3 parsel sayılı taşınmazın tespit gibi tapuya kayıt ve tesciline karar verilmiş, hüküm davacı Hazine vekili tarafından temyiz edilmiştir.Dava, kadastro tespitine itiraz talebine ilişkindir.Dava konusu taşınmazın orman kadastrosu 3402 sayılı Kanunun Ek 5. maddesine ve 3402 sayılı Kanunun 22/2-a maddesine göre yenileme çalışması yapılarak 3402 sayılı Kanunun geçici Ek 8. maddesi gereği yapılan kadastro çalışmasına itiraz edilmiştir. İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince Hazineden harç alınmasına yer olmadığına 25/09/2019 gününde oy birliği ile karar verildi.
