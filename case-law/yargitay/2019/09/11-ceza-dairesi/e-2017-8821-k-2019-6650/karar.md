@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2017/8821 E. , 2019/6650 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Mahkumiyet
+
+Sanığın adli sicil kaydında bulunan kasıtlı suçtan hükmün açıklanmasının geri bırakılmasına ilişkin karar yargılamaya konu suç tarihi itibarıyla hükmün açıklanmasının geri bırakılması kurumunun uygulanmasına yasal engel oluşturmasa da, bahse konu karar dikkate alındığında, suç işleme eğilimi ile bu bağlamda kişilik özelliklerinin değerlendirmeye tabi tutulduğu ve tekrar suç işlemeyeceği konusunda kanaat oluşmaması nedeniyle 5237 sayılı TCK'nin 51. maddesinin uygulanmadığı anlaşılmakla, mahkemede oluşan bu kanaatin sanık hakkında 5271 sayılı CMK'nin 231. maddesinin uygulanmama sebebi de olacağından tebliğnamenin bozma düşüncesine iştirak edilmemiştir.
+5237 sayılı TCK’nin 53. maddesinin uygulanmasında, aynı maddenin 1. fıkrasının (c) bendinde yer alan alt soy dışındaki diğer haklardan, cezanın infazı tamamlanıncaya kadar yoksun bırakılması gerektiğinin gözetilmemesi isabetsizliği, Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 esas ve 2015/85 karar sayılı iptal hükmü ile birlikte infaz aşamasında yeniden değerlendirilmesi mümkün görülmüştür.
+Yargılama sürecindeki işlemlerin hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen görüşler ile delillerin gerekçeli kararda gösterilip tartışılarak değerlendirildiği, vicdanî kanının deliller ve dosyadaki bilgilerle uyumlu olarak kesin verilere dayandırıldığı, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, fiile uyan suç tipi ile yaptırımların doğru biçimde belirlenip uygulandığı, kurulan hükümde bir aykırılık bulunmadığı anlaşılmış; sanık müdafilerinin temyiz nedenleri yerinde görülmemiş olduğundan, hükmün ONANMASINA, 25.09.2019 tarihinde oy birliğiyle karar verildi.
