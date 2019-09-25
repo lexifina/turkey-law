@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2015/22105 E. , 2019/35136 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere, tasfiye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1.28.06.2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 72. maddesi ile 5271 sayılı CMK'nun 231/8. maddesinde yapılan değişiklikten önce işlenen suçlarla ilgili olarak, CMK'nun 231. maddesi uyarınca verilmiş hükmün açıklanmasının geri bırakılmasına ilişkin kararların sanık hakkında yeniden hükmün açıklanmasının geri bırakılması kararı verilmesine engel teşkil etmeyeceği gözetilerek, hükmün açıklanmasının geri bırakılması müessesesine objektif koşullar bakımından engel hali bulunmadığı anlaşılan sanığın hükmün açıklanmasının geri bırakılmasını talep ettiği ve karar yerinde 5271 sayılı CMK'nun 231/6-(b) bendinde düzenlenen sübjektif şarta ilişkin bir değerlendirme de yapılmadığı nazara alınarak; dava konusu kaçak eşya için kaçak eşyaya mahsus tespit varakası düzenlettirilmesinin ardından tespit edilecek gümrük vergi miktarının sanığa kamu zararı olarak bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanunu'nun 231/9. madde ve fıkrası da gözetilerek bir karar verilmesi gerekirken, ''Sanığa verilen hapis cezası ertelendiğinden ve sanık daha önce CMK'nun 231. maddesi hükümlerinden faydalandığından, deneme süresi içinde işlediği suçtan dolayı verilen hükmün CMK'nun 231. Maddesi uyarınca açıklanmasının geri bırakılmasına karar verilmesine yer olmadığına'' şeklindeki yasal olmayan gerekçe ile sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2.Gün adli para cezasının paraya çevrilmesi sırasında uygulama maddesinin 5237 sayılı TCK'nun 52/2. maddesi yerine TCK'nun 52. maddesinin yazılması suretiyle CMK'nun 232/6. maddesine aykırı davranılması,
+3.Dava konusu eşyanın müsaderesi ile yetinilmesi gerekirken söz konusu eşyanın tasfiyesine de hükmedilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenlerle yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 25/09/2019 tarihinde oy birliğiyle karar verildi.
