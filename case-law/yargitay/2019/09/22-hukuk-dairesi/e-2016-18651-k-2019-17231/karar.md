@@ -1,0 +1,23 @@
+22. Hukuk Dairesi 2016/18651 E. , 2019/17231 K.
+
+"İçtihat Metni"MAHKEMESİ : ... İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalılardan Elektrik Üretim A.Ş. Genel Müdürlüğü vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin ... Hidroelektrik Santrali İşletme Müdürlüğünde Elektrik Üretim AŞ.'nin değişen taşeonları nezdinde, 15.07.1992-10.12.2013 tarihleri arasında temizlik işçisi olarak çalıştığını, son alt işveren ... Organizasyon Güvenlik Temizlik Tekstil İmalat Tic. San. Ltd. Şti. nezdindeki çalışması devam ederken iş sözleşmesinin işveren tarafından haksız ve yasaya aykırı olarak feshedildiğini ileri sürerek, kıdem ve ihbar tazminatı ile bir kısım işçilik alacaklarının hüküm altına alınmasını talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı Elektrik Üretim A.Ş. Genel Müdürlüğü vekili, husumet ve zamanaşımı itirazında bulunarak davanın reddini talep etmiştir.
+Davalı ... Organizasyon Güvenlik Temizlik Tekstil İmalat Tic. San. Ltd. Şti. ise, cevap dilekçesi ibraz etmemiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanılan deliller ve bilirkişi raporuna dayanılarak davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Karar süresi içerisinde davalılardan Elektrik Üretim A.Ş. Genel Müdürlüğü vekili tarafından temyiz edilmiştir.
+Gerekçe:
+1-Dosyadaki yazılara, belgelere ve tüm dosya kapsamına göre; davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Taraflar arasında, davacının yıllık izin ücreti alacağının miktarı noktasında uyuşmazlık vardır.
+6100 sayılı HMK'nun 31. maddesinde hâkim, uyuşmazlığın aydınlatılmasının zorunlu kıldığı durumlarda, maddi veya hukuki açıdan belirsiz yahut çelişkili gördüğü hususlar hakkında, taraflara açıklama yaptırabilir, soru sorabilir, delil gösterilmesini isteyebilir şeklinde düzenleme yapılarak hakime yargılama sonunda doğruya ulaşma görevini yüklemiştir. Anayasamızın 141. maddesine göre, yargı basit, çabuk ve ucuz gerçekleşmelidir. Devlet yargının basit, ucuz ve çabuk gerçekleşmesi için gerekli düzenlemeleri yapmak durumundadır. Zira hakkın tanınması ve korunmasındaki gecikmeler, hukuk devleti ilkesi ile uyumlu değildir, adil yargılanma hakkını ihlâl eder. Bu sebeple yargılama sonucunda ulaşılacak hüküm, doğru, gecikmemiş ve kendisinden beklenen etkiyi gösteren bir niteliğe sahip olmalıdır. Bundan dolayı belirsiz vakıaların açıklattırılmasına, eksikliklerin hâkim tarafından işaret edilerek taraflarca giderilerek yargılamanın uzatılmasının önüne geçilmesine ilişkin hâkimin davayı aydınlatma yükümlülüğü bulunmaktadır. Usul hukuku için haksızlığın önlenmesinin anlamı, doğru hüküm kurulmasıdır. Bu hususta yapılacak bir inceleme içinse, tarafların iddialarını eksiksiz ve zaman, yer gibi somut unsurlarıyla tam bir açıklık içinde yargılamaya getirmeleri gerekmektedir. Doğru hüküm kuramama, bazen ise zayıf olan tarafın bir usuli hakkı bilmiyor olması dolayısıyla söz konusu olmaktadır. Böyle bir durumda, hakkın özünün, usule kurban edilmesi mümkün olmadığından, tarafın bir vakıayı bütün ayrıntılarıyla getirmemiş olması dolayısıyla yargılamanın doğru ve adil bir hüküm kurmaya elverişli olacak şekilde aydınlatılmamış olması durumunda hâkim devreye girecek ve söz konusu usûlî olanağı tarafa hatırlatacaktır.
+Somut olayda, davacı, iş sözleşmesinin kurulduğu tarihten sonlandığı tarihe kadar 2013 yılında kullandığı 26 günlük yıllık izin dışında hiç yıllın izin kullanmadığını iddia etmiştir. Mahkemece, davacının toplam hizmet süresine göre 20 yıllık dönemde hak kazandığı 380 günlük yıllık izin hakkından, davacının beyanına ve dosyada yer alan belgelere göre kullanıldığı sabit olan 41 günlük izin mahsup edilmek suretiyle bakiye 339 gün yıllık izin hakkının bulunduğu kabul edilerek yıllık ücretli izin alacağı hüküm altına alınmıştır.
+Mahkemece, davacının davayı somutlaştırma yükü (HMK m.194), hakimin de davayı aydınlatma yükümlülüğü (HMK m. 31) bulunduğu göz önüne alınarak, davacının 20 yıllık çalışma süresi boyunca yalnızca 41 gün izin kullandığının kabulü hayatın olağan akışına ters olduğundan, davacının beyanı alındıktan sonra tüm deliller birlikte değerlendirilip, sonucuna göre karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde karar verilmesi hatalı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda yazılı sebeple BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 25.09.2019 tarihinde oybirliğiyle karar verildi.
