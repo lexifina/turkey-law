@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2018/4947 E. , 2019/6647 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ..., 2-..., 3-... adına Av. ... arasındaki dava hakkında Nusaybin Asliye Hukuk (İş) Mahkemesi verilen 24.11.2017 tarih 2014/617 E. - 2017/569 K. sayılı hükmün davalılardan Sosyal Güvenlik Kurumu Başkanlığı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Mahkemece Mardin Valiliğinden Girmeli Belediyesi’nin hangi Belediyeye devredildiğine ilişkin kayıt ve belgeler ile buna ilişkin devir protokolünün celbinin sağlanması, gelen cevabın eklenerek Dairemize geri gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 25/09/2019 gününde oybirliğiyle karar verildi.
