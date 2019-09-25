@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/11168 E. , 2019/5706 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... İlçesi ... Köyü çalışma alanında bulunan 179 ada 1 parsel sayılı 455,83 metrekare yüzölçümündeki taşınmaz, taksim, ifraz hibe ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit ve tescil edilmiştir. Davacı ..., miras yoluyla gelen hakka dayanarak tapu iptali ve tescil istemiyle dava açmıştır. Yargılama sırasında ölü tapu maliki ... mirasçıları davaya dahil edilmiştir. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli 179 ada 1 parsel sayılı taşınmazın 435,69 metrekare yüzölçümündeki kısmının tapu kaydının iptali ile davacı ... adına tapuya tesciline karar verilmiş; hüküm, bir kısım dahili davalılar ... ve arkadaşları vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenlerden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 25.09.2019 gününde oybirliği ile karar verildi.
