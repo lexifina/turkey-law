@@ -1,0 +1,17 @@
+14. Hukuk Dairesi 2016/13949 E. , 2019/5741 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 23/10/2014 gününde verilen dilekçe ile tapu iptali ve tescil talebi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 18/06/2015 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+_ K A R A R _
+
+Davacı, davalı mal sahibi ile 29/05/2009 yılında Didim 1. Noterliği'nde düzenleme şeklinde gayrimenkul satış vaadi ve daire karşılığı inşaat sözleşmesi yaptıklarını, sözleşme hükümleri uyarınca üzerine düşen edimlerini yerine getirmiş olmasına rağmen sözleşmenin 3. maddesi gereği kendisine düşen ikinci bodrum kattaki 1 No'lu (birinci bodrum katta eklentisi olan) bir adet bağımsız bölümün tapusunun iptali ile adına tescilini istemiştir.
+Davalı, derdestlik itirazında bulunarak davanın reddini savunmuştur.
+Mahkemece, davacının aynı taşınmaz için alacak davası açtığı ve feragat ile sonuçlanıp kesinleştiği, aynı taşınmaz için bu kez tapu iptali tescil istemi ile dava açması dürüstlük kuralına aykırı olduğundan davanın reddine karar verilmiştir.
+Hükmü davacı vekili temyiz etmiştir.
+Dava, kat karşılığı inşaat sözleşmesine dayalı tapu iptali tescil istemine ilişkindir.
+Davacı yüklenici ile davalı arsa maliki arasında Didim 1. Noterliğinin 29.05.2009 tarih 5265 yevmiye No'lu gayrimenkul satış vaadi ve kat karşılığı inşaat sözleşmesi düzenlenmiştir. Davacı bu sözleşme gereği üzerine düşen edimlerini yerine getirdiğini, arsa malikine düşen daireleri teslim ettiğini belirterek sözleşme gereği kendisine düşen daireyi arsa malikinin vermediğini iddia ederek tescil isteminde bulunmuştur. Davacı yüklenici tarafından 2. Asliye Hukuk Mahkemesinde 2013/387 Esas açılan ve feragat sonucu ret edilen dava dosyasındaki dilekçe ve evrak içeriği incelendiğinde, davacı yüklenici kendisine yapılan eksik ödemeler karşılığı 70,000TL’nin faizi ile arsa malikinden tahsilini istemiştir. Eldeki davada ise sözleşme uyarınca kendisine bırakılan ikinci bodrum kattaki 1 No'lu dairenin tapusunun iptali ile tescili isteminde bulunulduğundan istemin incelenmesi gerekir.
+Kat karşılığı inşaat sözleşmesi tam iki tarafa borç yükleyen sözleşme türüdür. Bu sözleşme türünde, yüklenici inşaatı tam ve eksiksiz olarak bitirip teslim etme borcunu, arsa sahibi de taşınmazı yükleniciye devretme borcunu üstlenmiştir. Yüklenici bağımsız bölümün adına tescilini isteyebilmesi için edimini tam olarak yerine getirmeli taşınmazda eksik ve kusur bulunmamalıdır
+O halde, mahkemece yapılacak iş; inşaata ait proje, ruhsat ve tarafların gösterecekleri deliller toplanarak uzman bilirkişi eşliğinde taşınmaz başında keşif yapılmalı, yüklenicinin sözleşme gereği arsa sahibine karşı edimlerini yerine getirip getirmediği araştırılmalı, dava konusu bağımsız bölüm zeminde belirlenmeli ve belirlenen bu bağımsız bölümün sözleşme uyarınca davacı yükleniciye düşüp düşmediği kesin olarak tespit edilmeli ve sonucuna göre bir karar verilmesi gerekirken eksik inceleme ve araştırma sonucu hüküm kurulması doğru görülmediğinden hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda yazılı nedenlerle davacı vekilinin temyiz itirazlarının kabulü hükmün BOZULMASINA, istek halinde peşin yatırılan harcın iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 25.09.2019 tarihinde oy birliği ile karar verilmiştir.
