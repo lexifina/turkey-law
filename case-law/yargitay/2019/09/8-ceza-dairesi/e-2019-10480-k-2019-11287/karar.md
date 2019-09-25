@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2019/10480 E. , 2019/11287 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Bilişim suçu, hakaret, tehdit, kişilerin huzur ve sükununu bozma
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Katılan ...'in, öğrenim gördüğü katılan üniversitenin öğrenci bilgi sistemine girmek üzere kullandığı şifreyi ele geçirip adres kısmına hakaret ve tehdit içeren sözler yazıldığı, ayrıca hem kendi hem de arkadaşlarının Facebook adreslerine bu tür mesajlar gönderildiği, İnstagram hesabının şifresini de değiştirmeye çalışıldığına dair mesaj aldığını, bunların sanık tarafından birden fazla şekilde gerçekleştirildiğinden bahisle şikayetçi olduğu, soruşturma aşamasında sadece üniversiteden giriş yapan IP noları gönderildiği, bir kısım IP'lerin bağlı olduğu hatların sahipleri belirlendiği ancak bu kişilerle sanığın bağlantısının tespiti açısından dinlenmedikleri, diğer IP'lerin de kime ait olduklarının tespitine gidilmediği, katılan tarafından dosyaya sunulan mesajların bir kısmının gönderildiği arkadaşlarının da dinlenmediği gibi bu kişilere ait bilgisayarların ve iletişimde kullanılan IP'lerin tespit edilmediği, Microsoft şirketinden şikayetçinin mail adresine suç tarihlerinde girişler olup olmadığı ve ... isimli Facebook adresinin kime ait olduğu saptanarak ve katılan ... tarafından dosyaya sunulan gerek kendisine gerekse arkadaşları adına olan Facebook sayfasındaki yazışmalar da sanığa gösterilip okunduktan sonra toplanan kanıtların karar yerinde tartışılıp değerlendirilmesi, sonucuna göre hukuki durumunun tayin ve takdiri gerekirken eksik inceleme sonucu yazılı şekilde hükümler kurulması,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 25.09.2019 gününde oybirliğiyle karar verildi.
