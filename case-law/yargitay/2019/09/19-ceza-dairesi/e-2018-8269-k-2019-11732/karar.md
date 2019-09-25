@@ -1,0 +1,20 @@
+19. Ceza Dairesi 2018/8269 E. , 2019/11732 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇLAR : Tehdit, Kamu Görevlisine Görevinden Dolayı Hakaret, Kasten Yaralamaya Teşebbüs
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+1) Kasten Yaralamaya Teşebbüs ve Tehdit suçlarından dolayı kurulan mahkumiyet hükümlerine yönelik temyiz isteminin incelenmesinde;
+Anayasa Mahkemesinin, TCK'nin 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 Esas, 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilmiştir.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre sanığın tehdit eylemini aynı zamanda TCK'nin 86/3-a maddesi kapsamındaki yaralama eylemiyle birlikte gerçekleştirdiği anlaşıldığından, tehdit suçunda uzlaştırma hükümlerinin uygulanamayacağı belirlenerek yapılan incelemede;
+Yükletilen suçların sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemlerin doğru olarak nitelendirildiği ve Kanun’da öngörülen suç tipine uyduğu, anlaşılmış ve ileri sürülen başkaca temyiz nedenleri yerinde görülmediği gibi hükümleri etkileyecek oranda hukuka aykırılığa da rastlanmamıştır.
+Ancak,
+1)Sanığın adli sicil kaydında yer alan ilamlardan en ağırı olan ilamın tekerrüre esas alınması gerektiği gözetilmeden birden fazla ilamın tekerrüre esas alınması, ayrıca tekerrüre esas alınan Erdemli Asliye Ceza Mahkemesinin 06.06.2008 tarih ve 2007/349 Esas, 2008/322 Karar sayılı ilamının, suç tarihinden sonra 05.06.2013 tarihinde Yargıtay 11. Ceza Dairesinin kararıyla onanmak suretiyle kesinleşmesi nedeniyle tekerrüre esas alınamayacağının gözetilmemesi,
+Kanuna aykırı ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden hükmün CMUK’nin 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun’un 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan; hükmün A maddesinin 5. bendi ile C maddesinin 7. bendinde yer alan “...yine aynı Mahkemenin 06.06.2008 tarih 2007/349 Esas, 2008/322 Karar sayılı kararı ile başkasına ait kimlik ve bilgilerini kullanmak suçundan 6 ay hapis cezasına ve sahte resmi belgeyi bilerek kullanmak suçundan iki yıl 6 ay hapis cezasına mahkum edildiği, hapis cezalarının 30.04.2009 tarihinde infaz edildiği, sanığın infaz tarihinden itibaren yasal 3 yıllık süre geçmeden davaya konu işbu suçu 29.10.2010 tarihine işlediği” cümlelerinin hükümden çıkarılmasına karar verilmek suretiyle, diğer yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA,
+2)Kamu Görevlisine Görevinden Dolayı Hakaret suçundan dolayı kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanık hakkında katılana yönelik olarak “ne yaparsanız yapın baba” şeklinde sözler söylemek suretiyle atılı suçtan mahkumiyetine karar verilmiş ise de; bahse konu sözlerin muhatabın onur, şeref ve saygınlığını rencide edici boyutta olmayıp, hakaret suçunu oluşturmayacağı gözetilmeden, sanığın beraati yerine mahkumiyetine karar verilmesi,
+Kanuna aykırı ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye uygun olarak, HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca, BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 25/09/2019 tarihinde oy birliğiyle karar verildi.
