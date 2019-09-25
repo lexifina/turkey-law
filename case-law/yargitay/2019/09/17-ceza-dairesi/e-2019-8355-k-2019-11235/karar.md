@@ -1,0 +1,15 @@
+17. Ceza Dairesi 2019/8355 E. , 2019/11235 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanıklar hakkında hırsızlık suçundan verilen hükümler temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+1) Sanık ... hakkında hırsızlık suçundan kurulan hükmün temyiz incelemesinde:
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye, ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+Sanıklar hakkında yapılan bozmanın lehe olması nedeniyle bozma sonrası yapılan yargılama giderlerinin sanıklara yüklenemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...’ün temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye kısmen uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hükümler fıkrasından yargılama giderine ilişkin kısım çıkarılarak yerine, "Sanıklar hakkında bozma sonrası yapılan yargılama gideri düştükten sonra bozma öncesi yapılan toplam 133,92 TL yargılama giderinden sanıkların sebebiyet verdikleri oranda ayrı ayrı sorumlu tutulmalarına'' cümlesi yazılmak suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+2) Sanık ... hakkında hırsızlık suçundan kurulan hükmün temyiz incelemesinde:
+Yargıtay Ceza Genel Kurulu'nun 03/04/2018 tarih, 2014/851 Esas ve 2018/144 Karar sayılı kararı uyarınca aynı yargı çevresindeki ceza infaz kurumunda başka bir suçtan hükümlü olarak bulunan ve Yargıtay Ceza Genel Kurulu’nun 15/11/2018 tarih, 2018/339 Esas ve 2018/536 Karar sayılı kararı uyarınca farklı yargı çevresindeki ceza infaz kurumunda başka bir suçtan hükümlü olarak bulunan, asıl mahkemesince yapılan sorgusu sırasında duruşmadan bağışık tutulma isteğinde bulunmayan sanığın Cumhuriyet Savcısının esas hakkındaki görüşünü bildirdiği ve hükmün açıklandığı son oturumda hazır bulundurulmayıp yokluğunda yargılama yapılarak mahkumiyetine karar verilmesi savunma hakkının sınırlandırılması niteliğinde olduğu şeklindeki kararları uyarınca başka suçtan Bartın Açık Ceza İnfaz Kurumu’nda hükümlü iken izinli olduğundan duruşmada hazır edilemediği bildirilen sanığın, bozma ilamı sonrasında duruşma gününden usulünce haberdar edilmediği, duruşmalardan vareste tutulmaya dair bir talebi de bulunmadığından, yokluğunda mahkumiyet hükmü kurularak sanığın savunma hakkının kısıtlanması suretiyle 5271 sayılı CMK'nın 196. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanık ...’ın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 25/09/2019 tarihinde oy birliğiyle karar verildi.
