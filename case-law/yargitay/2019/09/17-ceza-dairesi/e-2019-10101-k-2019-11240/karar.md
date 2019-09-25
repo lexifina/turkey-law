@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2019/10101 E. , 2019/11240 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanıklar hakkında hırsızlık suçundan verilen hükümler temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+5237 sayılı TCK'nun 43/1. maddesinde bir suç işleme kararının icrası kapsamında değişik zamanlarda aynı suçun birden fazla işlenmesi zincirleme suç olarak kabul edilmiştir. Bu maddenin uygulanabilmesi için; a) Aynı suçun değişik zamanlarda birden fazla işlenmesi, b) İşlenen suçların mağdurunun aynı kişi olması, c) Bu suçların aynı suç işleme kararı altında işlenmesi gerekmektedir. Aynı TCK'nun 43/2. maddesinde de aynı suçun birden fazla kişiye karşı tek bir fiille işlenmesi durumunda aynı hükmün uygulanacağı belirtilmiştir. Somut olayda Devlet Su İşleri Genel Müdürlüğü 4. Bölge Müdürlüğünün 19.01.2018 tarihli yazısı uyarınca Seydişehir-Gevrekli Sulama Kooperatifine ait enerji tesisi ve trafoların mülkiyetinin elindeki devir tutanağı uyarınca 13/12/1991 tarihinde ...'a devredildiğinin; ... Kooperatifine ait tesis ve trafoların mülkiyetinin kurumlarına ait olduğunu belirtilmiş olması sebebiyle; müşteki kurumlara yönelik iki ayrı suç oluştuğu gözetilmeden, tek suç işlendiğinden bahisle TCK’nun 43. maddesi uygulanarak, sanıklar hakkında eksik ceza tayini, aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ... müdafii ile sanık ...’ın temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 25.09.2019 tarihinde oy birliğiyle karar verildi.
