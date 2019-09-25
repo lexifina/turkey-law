@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/11603 E. , 2019/6647 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin tarihli 2014/140 esas ve 2015/85 karar sayılı iptal hükmü ile birlikte infaz aşamasında yeniden değerlendirilmesi mümkün görülmüştür.
+Yargılama sürecindeki işlemlerin hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen görüşler ile delillerin gerekçeli kararda gösterilip tartışılarak değerlendirildiği, vicdanî kanının deliller ve dosyadaki bilgilerle uyumlu olarak kesin verilere dayandırıldığı, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, fiile uyan suç tipi ile yaptırımların doğru biçimde belirlenip uygulandığı, kurulan hükümde bir aykırılık bulunmadığı anlaşılmış; sanığın temyiz nedenleri yerinde görülmemiş olduğundan, hükmün ONANMASINA, 25.09.2019 tarihinde oy birliğiyle karar verildi.
