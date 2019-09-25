@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2019/157 E. , 2019/11740 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç Eşyasının Satın Alınması veya Kabul Edilmesi (Değişim suç vasfı sebebiyle hırsızlık)
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Yargıtay Ceza Genel Kurulu'nun 03/06/2014 gün 2014/308 Karar sayılı kararında da ilkesel olarak ifade edildiği gibi sanığın suça konu bilgisayarın çalınmasından 4 gün sonra satmak isterken polisler tarafından şüphelenilip durdurulması üzerine "Sanat Sokağında" bulunan ... isminde, soy ismini ve açık adresini bilmediği şahıstan satın aldığını savunması, bu kişinin açık adresini, kim olduğunu, gösterememesi, kolluk tarafından mahalde yapılan araştırmada ... isimli şahsın tanınmadığının tespit edilmesi, sabıkalı geçmişi dikkate alındığında hırsızlık suçlamasıyla muhatap olan sanığın sadece hayali bir isim zikretmekle suçtan kurtulamayacağını bilebilecek yaşam ve adli tecrübeye sahip olması ve gerçekte var olan kişiden satın alması durumunda suçlamadan kurtulmaya yönelik olarak satın aldığını söylediği kişinin bulunması için daha etkin bir çaba göstermesi gerektiği hususları birlikte değerlendirildiğinde, sanığın eyleminin suç eşyasının satın alınması veya kabul edilmesi suçunu değil TCK'nın 142/1-b maddesi kapsamındaki hırsızlık suçunun oluşturduğunun kabulunde zorunluluk bulunduğu gözetilmeden, suç eşyasının satın alınması veya kabul edilmesi suçundan hüküm kurulması,
+Kabule göre;
+2-T.C. Anayasa Mahkemesinin, TCK'nun 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nun 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...’un temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, aleyhe temyiz bulunmadığından yeniden hüküm kurulurken 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 326/son maddesi uyarınca kazanılmış hakkının gözetilmesine, 25.09.2019 tarihinde oy birliğiyle karar verildi.
