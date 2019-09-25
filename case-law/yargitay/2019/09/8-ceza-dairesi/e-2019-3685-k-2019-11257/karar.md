@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2019/3685 E. , 2019/11257 K.
+
+"İçtihat Metni" Kişiyi hürriyetinden yoksun kılma suçundan sanık ... hakkında 26.02.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nın 109/2. madde ve fıkrası uyarınca mahkumiyetine dair; BOYABAT Asliye Ceza Mahkemesinin 11.02.2016 gün ve 2015/344 esas, 2016/137 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, suçu işlemediğine, mahkumiyete yeter delil bulunmadığına yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 25.09.2019 gününde oybirliğiyle karar verildi.
