@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2019/1051 E. , 2019/11282 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Bilişim suçu
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak yapılan yargılama sonucu; sanığın maaşının yattığını ifade ettiği hesabına bağlı suça konu banka kartı ile ilgili olarak 22.05.2013 tarihinde çağrı merkezinin arandığına ilişkin ses kaydının dinlenmesi sonucu şifre oluşturma işlemleri yapıldığının anlaşıldığı belirtilen Yapı ve Kredi Bankası'nın 21.12.2016 tarihli yazısı karşısında; suça konu kartla suç tarihinden sonra işlem yapılmadığı anlaşılmakla sanıktan maaşını suç tarihinden sonra ne şekilde aldığının sorulması, çağrı merkezini arayan telefon numarasının tespiti ile kime ait olduğunun araştırılması, banka tarafından varlığı belirtilen ses kayıdının getirtilmesi, sanığa dinletilmesi, kabul etmediği takdirde bilirkişiye incelettirilmesi, hesap hareketlerinden kontör ve telefon sattığı anlaşılan iş yerlerinden alışveriş ettiği anlaşılmakla, bu alışverişlere ilişkin belgelerin getirtilmesi, kontör yüklemesi yapılan telefon numara ve aboneleri tespiti, cep telefonu alındıysa belgelerinin, İMEİ numaralarının ve hangi hatlarca kullanıldığının saptanması, sonucuna göre katılanın interaktif banka hesabına internet yoluyla girilerek varolan dövizin bozma işlemi sonucu elde edilen paranın havale yoluyla gönderildiği aynı bankada hesabı bulunan sanık tarafından çekilmesi şeklindeki eylemin sübutu halinde, TCK.nın 142/2-e madde ve fıkrası suçunu oluşturacağı da dikkate alınarak tüm deliller birlikte değerlendirilip sanığın hukuki durumunun tayin ve takdiri gerekirken eksik incelemeye dayanarak yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321 ve 326. maddeleri gereğince BOZULMASINA, 25.09.2019 gününde oybirliğiyle karar verildi.
