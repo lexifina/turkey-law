@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2019/8235 E. , 2019/11248 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Dosya kapsamına göre, yargılama konusu suçun 6763 sayılı Kanun ile uzlaşma kapsamına alınması sebebiyle mahkemece dosyanın uzlaşma işlemlerinin yapılması için uzlaştırma bürosuna gönderildiği, uzlaştırmacı tarafından müştekiye iadeli tahahhütlü mektup yoluyla uzlaşma teklif formu çıkarıldığı, ancak iadeli tahahhütlü mektubun iade edilmesi üzerine, uzlaştırmacı tarafından uzlaştırma yapılamadığına dair rapor düzenlenerek dosyanın mahkemeye iade edildiği ve mahkemece uzlaşma sağlanamadığından bahisle sanığın cezalandırılmasına karar verilmiş ise de, 05/08/2017 tarihli ve 30145 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Ceza Muhakemesinde Uzlaştırma Yönetmeliği'nin "Uzlaşma teklifi" başlıklı 29. maddesindeki "Uzlaştırmacının uzlaşma teklifinde bulunacağı şüpheli, sanık, katılan, mağdur veya suçtan zarar gören ya da kanunî temsilcilerine iletişim araçlarıyla ulaşılamaması hâlinde açıklamalı uzlaşma teklifi büro aracılığıyla yapılır. Bu işlem uzlaştırmacının, büroya başvurarak teklif formunu vermesi üzerine gerçekleştirilir." şeklindeki 6. fıkra hükmü gereğince, uzlaştırma teklifinin 7201 sayılı Tebligat Kanunu hükümlerine uygun olarak uzlaştırma bürosunca yapılması gerektiği gözetilmeksizin, müştekiye ulaşılamadığından ve bu suretle uzlaşma sağlanamadığından bahisle sanığın mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanık ...’ün temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 25.09.2019 tarihinde oy birliğiyle karar verildi.
