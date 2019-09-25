@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2016/9080 E. , 2019/6692 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Mahkumiyet
+
+... Taah.Gıda Teks.San. ve Tic.Ltd.Şti. yetkilisi olan sanığın 2008, 2009 ve 2010 takvim yıllarında sahte fatura düzenlediği iddia ve kabul edilen kamu davasında sanığın suçlamaları kabul etmediği, faturaların gerçek alışverişlere dayandığını beyan ettiği anlaşılmakla gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından, suça konu faturaları kullanan şirketler/kişiler hakkında karşıt inceleme yapılıp yapılmadığı ilgili vergi dairelerinden sorulması, yapılmış ise bu vergi raporlarının dosya arasına alınması, bu şirket yetkilileri hakkında sahte fatura kullanmaktan dava açılmış olup olmadığının araştırılması, açıldığının tespiti halinde dava dosyaları getirtilip incelenerek bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri, bedellerinin ödendiğine ilişkin ticari teamüle uygun kanıtlama yeteneği olan geçerli ödeme belgeleri ve satıcının kasasına ya da banka hesabına girip girmediğinin tespiti ile yeterli üretimi, mal girişi ya da stoğu olup olmadığı da araştırılıp, karşılaştırmalı bilirkişi incelemesi yaptırılmasından sonra toplanan tüm deliller birlikte değerlendirilerek sanığın hukuki durumunun belirlenmesi gerekirken eksik inceleme ve araştırma ile yazılı şekilde kararlar verilmesi,
+Kabule göre de;
+a)Aynı takvim yılı içerisinde farklı tarihlerde düzenlenen sahte fatura eylemlerinin bir bütün halinde zincirleme sahte fatura düzenleme suçunu oluşturacağı gözetilmeden eksik ceza tayini,
+b)5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Yasaya aykırı, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 25.09.2019 tarihinde oybirliği ile karar verildi.
