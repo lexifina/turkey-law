@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2019/3693 E. , 2019/35290 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Beraat, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5271 sayılı CMK'nun 116/119. maddelerinde arama kararının hangi hallerde ve ne şekilde alınacağı kanun koyucu tarafından açıkça düzenlenmiş olup, sanıkların evinde kaçak sigara bulundurduğu ihbarı üzerine, gecikmesinde sakınca bulunup bulunmadığı açıklanmadan Cumhuriyet Savcısı tarafından verilen arama kararı neticesinde suça konu kaçak sigaralar ele geçirilmiştir. Mesai saatleri içerisinde gecikmesinde sakınca bulunan hallerin bulunup bulunmadığı ve nedeni de belirtilmeksizin savcı tarafından verilmiş arama kararının usulüne uygun olmaması karşısında, hukuka aykırı arama sonucu ele geçen eşyanın yasak delil niteliğinde olduğu, eşyanın kaçak olmasının durumu değiştirmeyeceği, Anayasa'nın 38/2, 5271 sayılı CMK'nun 206/2-a, 217/2, 230/1. madde ve fıkralarına göre, hukuka aykırı surette elde edilen delillere dayanılarak mahkumiyet hükmü kurulamayacağı görülmekle, mahkemenin de sigaranın miktar itibarıyla ticari mahiyette olmadığına dair gerekçesi de doğru olduğundan bu husus bozma nedeni yapılmamıştır.
+Dava konusu kaçak sigaraların 5607 sayılı Yasanın 13/1. maddesi yollamasıyla 5237 sayılı TCK'nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerekirken yazılı şekilde TCK'nun 54. maddesi uyarınca müsaderesine karar verilmesi,
+Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu nedenlerle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi uyarınca,
+Hükmün müsadereye ilişkin bendinin çıkartılarak yerine gelmek üzere "ele geçirilen ve kaçak olduğu anlaşılan sigaraların 5607 sayılı Yasanın 13/1. maddesi yollamasıyla TCK'nun 54/4. maddesi uyarınca müsaderesine" ibaresinin eklenmesine ve sair kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 25/09/2019 tarihinde oy birliğiyle karar verildi.
