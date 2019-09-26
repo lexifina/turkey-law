@@ -1,0 +1,19 @@
+11. Ceza Dairesi 2016/11183 E. , 2019/6742 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter, kayıt ve belgeleri gizleme, sahte fatura düzenleme
+HÜKÜM : Mahkumiyet, Hükmün Açıklanmasının Geri Bırakılması
+
+A) Sanık hakkında “defter, kayıt ve belgeleri gizleme” suçundan verilen hükmün açıklanmasının geri bırakılması kararına yönelik sanık müdafiinin temyiz talebinin incelenmesi:
+Hükmün açıklanmasının geri bırakılmasına ilişkin kararların 5560 sayılı Kanun ile değişik 5271 sayılı CMK'nin 231/12. maddesi uyarınca temyizi mümkün olmayıp, itiraza tabi olduğu anlaşılmakla, sanık müdafinin temyiz talebinin, CMK'nin 264/2. maddesi uyarınca itiraz dilekçesi olarak kabul edilerek gereğinin mahallinde yerine getirilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına İADESİNE,
+B) Sanık hakkında “2010 ve 2011 takvim yıllarında sahte fatura düzenleme” suçlarından kurulan mahkûmiyet hükümlerine yönelik sanık müdafiinin temyiz talebinin incelenmesi:
+1-Sanığın “2010 ve 2011 takvim yıllarında sahte fatura düzenleme” suçlarını işlediğinin iddia ve kabul edildiği olayda; sanığın, mahalleden arkadaşı ... ile ...’un kendi adına şirket kurduklarını, karşılığında 1000 TL verdiklerini, sahte fatura düzenlemediğini savunması karşında; maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından;
+a) Sanığın 2010 ve 2011 takvim yıllarında düzenlendiği iddia olunan faturalardan, her takvim yılına ait kanaat oluşturacak sayıdaki asıllarının getirtilip sanığa gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması, kendisine ait olmadığını, ... ve ...’a ait olduğunu söylemesi halinde; bu kişilerin CMK'nin 48. maddesi uyarınca çekinme hakkı hatırlatılarak tanık sıfatıyla dinlenmeleri ve faturalar gösterilerek faturalardaki yazı ve imzaların kendilerine ait olup olmadığının sorulması,
+b) ... ve... da faturalardaki yazı ve imzaların kendisine ait olmadığını söylediği takdirde; yazı ve imza örnekleri temin edilerek, faturalardaki yazı ve imzaların sanığa veya bu kişilere ait olup olmadığı konusunda uzman bir kurum veya kuruluştan rapor alınması,
+c) Faturalardaki yazı ve imzaların, bu kişilere ait olduğunun belirlenmesi halinde, bu kişiler hakkında suç duyurusunda bulunulması ve dava açıldığı taktirde bu dava ile birleştirilmesi,
+d) Faturalardaki yazı ve imzaların sanığa ve bu kişilere ait olmadığının anlaşılması halinde ise;
+aa) Faturaları kullandığı belirlenen mükellefler hakkında karşıt inceleme raporu düzenlenip düzenlenmediğinin ilgili vergi dairesinden sorularak, düzenlenmiş ise onaylı örneklerinin getirtilmesi,
+bb) Aynı mükellefler hakkında dava açılıp açılmadığının araştırılması; dava açılmış ise, dosyalarının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin çıkartılarak dosya içine konulması,
+cc) Faturaları kullanan şirket yetkilileri veya kişilerin, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının, sanığı tanıyıp tanımadıklarının ve faturaların alınması konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması, sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ile yazılı şekilde hükümler kurulması,
+2- Kabule göre de; hükümden sonra 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08/10/2015 tarihli 2014/140 esas ve 2015/85 karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz sebepleri bu nedenlerle yerinde görülmüş olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, 26.09.2019 tarihinde oy birliğiyle karar verildi.
