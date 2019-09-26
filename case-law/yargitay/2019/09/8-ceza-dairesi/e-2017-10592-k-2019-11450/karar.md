@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2017/10592 E. , 2019/11450 K.
+
+"İçtihat Metni" Başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçundan sanık ... hakkında 23.02.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nın 268/1 maddesi delaletiyle 267/1. madde ve fıkrası uyarınca mahkumiyetine dair; ADANA 8. Asliye Ceza Mahkemesinin 25.03.2014 gün ve 2014/160 esas, 2014/279 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Dosya ve UYAP sistemi üzerinden yapılan incelemede, sanığın, aynı mağdura yönelik eylemine ilişkin olarak Adana 7. Asliye Ceza Mahkemesi'nin 26.08.2010 tarih, 2010/353 esas, 2010/486 sayılı ilamıyla mahkumiyetine karar verildiği, dosyanın temyiz edilmesi üzerine Yargıtay 6. Ceza Dairesi'nin 10.09.2013 gün ve 2011/10758 esas, 2013/17037 sayılı kararıyla hükmün onanarak kesinleştiğinin anlaşılması karşısında; suça konu eylemle ilgili olarak mükerrer dava açıldığından, CMK.nın 223/7. maddesi gereğince kamu davasının reddi yerine mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 26.09.2019 gününde oybirliğiyle karar verildi.
