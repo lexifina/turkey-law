@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2019/3665 E. , 2019/13575 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihlerine göre dosya incelendi, gereği görüşülüp düşünüldü:
+5271 sayılı CMK'nın 18/3. maddesine göre yetkisizlik kararları itiraza tabi olduğu ve temyiz dilekçesinin bu doğrultuda değerlendirilmesinin gerekli bulunduğu anlaşıldığından, dosyanın incelenmeksizin itiraz merciince değerlendirilmek üzere mahalline iadesi için, Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26/09/2019 tarihinde oybirliğiyle karar verildi.
