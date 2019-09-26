@@ -1,0 +1,8 @@
+22. Hukuk Dairesi 2019/7217 E. , 2019/17378 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Y A R G I T A Y K A R A R I
+Mahkeme karar tarihinde yürürlükte olan 7036 Sayılı İş Mahkemeleri Kanunu'nun 7/3. maddesine göre, bölge adliye mahkemesinin temyiz edilebilen kararlarına karşı, tebliğ tarihinden başlayarak iki hafta içinde temyiz yoluna başvurulabilir. Bu süre içinde temyiz dilekçesinin hakime havale edildikten sonra temyiz defterine kaydının yaptırılması ve harcının yatırılması gerekir. Temyiz süresi içinde temyiz dilekçesi temyiz defterine kaydedilmiş, ancak harç yatırılmamış ise, harç ve temyiz giderlerinin yatırılması için ilgili tarafa 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 432. madde yollaması ile aynı Kanun'un 434. maddesi gereğince işlem yapılması ve yedi günlük kesin süre verilmesi gerekir. Sekiz günlük süre içinde temyiz edilmeyen, temyiz defterine kaydı yapılmayan veya verilen kesin süre içinde temyiz harç ve gideri yatırılmayan kararlar kesinleşmiş olur.
+Somut olayda, Mahkemece verilen ret kararı üzerine davacı vekilince temyiz gideri yatırılmaksızın kararın temyiz edildiği, 28.02.2019 tarihli muhtıra ile temyiz giderinin ikmali için davacıya süre verildiği ancak temyiz giderinin tamamlanmaması üzerine ek kararla temyiz başvurusunun yapılmamış sayılmasına karar verildiği anlaşılmış olup Mahkemece verilen kesin süre içinde temyiz gideri yatırılmayan temyiz başvurusunun yapılmamış sayılmasına karar verilmesinde bir isabetsizlik yoktur. Belirtilen gerekçelerle, temyiz başvurusunun yapılmamış sayılmasına dair 01.04.2019 TARHLİ EK KARARIN ONANMASINA, 26.09.2019 oybirliği ile karar verildi.
