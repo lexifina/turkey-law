@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2017/12282 E. , 2019/6729 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel Belgede Sahtecilik
+HÜKÜM : Beraat
+
+Sanığa yüklenen suçtan, katılan sıfatını alabilecek surette zarar görmüş olan ve katılma talebi hakkında herhangi bir karar verilmeyen şikayetçi ...'in, 5271 sayılı CMK’nin 260/1. madde ve fıkrası uyarınca kanun yollarına başvurma hakkı bulunduğu kabul edilip, aynı Kanun’un 237/2. maddesi uyarınca davaya katılan olarak kabulüne karar verilerek inceleme yapılmıştır.
+Hükümden önce 19.02.2014 tarih 28918 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 6518 sayılı Kanunun 104 ve 105. maddeleri ile değişik 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan 56. maddesinin 4. fıkrasındaki "Kişinin bilgisi ve rızası dışında işletmeci veya adına iş yapan temsilcisi tarafından abonelik tesisi, işlemi veya elektronik kimlik bilgisini haiz cihazların kayıt işlemi yapılamaz ve yaptırılamaz, bu amaçla gerçeğe aykırı evrak düzenlenemez, evrakta değişiklik yapılamaz ve bunlar kullanılamaz" ve 5. fıkrasındaki "Gerçeğe aykırı evrak düzenlemek ve değiştirmek suretiyle kişinin bilgi ve rızası dışında tesis edilmiş olan abonelikler kullanılamaz" hükmü gereğince, özel hüküm niteliğinde bulunan 5809 sayılı Elektronik Haberleşme Kanunu'nun 56. maddesindeki düzenleme de gözetilip sanığa ön ödeme önerisinde bulunularak sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken yazılı şekilde beraatine karar verilmesi,
+Yasaya aykırı, katılanın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 26.09.2019 tarihinde oy birliği ile karar verildi.
