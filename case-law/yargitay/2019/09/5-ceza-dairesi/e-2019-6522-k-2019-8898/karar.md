@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2019/6522 E. , 2019/8898 K.
+
+"İçtihat Metni"
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... hakkında yapılan yargılama sırasında; Mersin 7. Ağır Ceza Mahkemesiyle Ankara 19. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve daha önce Mersin 7. Ağır Ceza Mahkemesiyle Ankara 29. Ağır Ceza Mahkemesi arasında doğan yetki uyuşmazlığının çözümüne ilişkin Dairemizin 18/02/2019 tarihli, 2019/369-2154 Esas ve Karar sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı uyarınca kesin ve uyulmasının zorunlu bulunmasına göre yetki hususu tekrar değerlendirme konusu yapılamayacağından yerinde görülmeyen Mersin 7. Ağır Ceza Mahkemesinin 11/04/2019 gün ve 2019/104 E. 2019/199 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/09/2019 tarihinde oy birliğiyle karar verildi.
