@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/9769 E. , 2019/11441 K.
+
+"İçtihat Metni" İftira suçundan sanık ... hakkında 05.04.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nın 267/1. madde ve fıkrası uyarınca mahkumiyetine dair; ANTALYA 12. Asliye Ceza Mahkemesinin 13.05.2014 gün ve 2014/94 esas, 2014/308 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafinin, kararın usul ve yasaya aykırı olduğuna yönelik temyiz itirazının reddiyle hükmün ONANMASINA, 26.09.2019 gününde oybirliğiyle karar verildi.
