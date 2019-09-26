@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2019/4036 E. , 2019/6671 K.
+
+"İçtihat Metni"... adına Av. ... ile... Plastik San. ve Tic. Ltd. Şti. adına Av. ...aralarındaki dava hakkında İzmir 3. İş Mahkemesi'nden verilen 11/07/2016 günlü ve 2009/19 E. - 2016/345 K. sayılı hükmün, taraflar avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Önceki geri çevirme kararımızda,"Sigortalıya %19,8 oranındaki iş göremezlik oranına göre bağlanması gereken İlk Sermaye Değerli Gelirin Kurum'dan sorularak ilgili kayıtlar istenmeli ve dosyaya eklendikten sonra dosyanın incelenmek üzere gönderilmesi için mahalline geri çevrilmesine" kararı verilmiş, ancak geri çevirme kararımızın gereğinin yerine getirilmemiş olduğu anlaşılmıştır.
+Mahkemece, gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, 11/04/2019 tarihli geri çevirme kararımızın gereği yerine getirilip, ilgili belgeler dosyaya eklendikten sonra dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 26.09.2019 gününde oybirliğiyle karar verildi.
