@@ -1,0 +1,19 @@
+21. Hukuk Dairesi 2019/412 E. , 2019/5534 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : ... İş Mahkemesi
+
+Davacı murisinin, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+İlk Derece Mahkemesince davanın kısmen kabulüne karar verilmesi üzerine davalılardan Makimsan ... Taahhüt İnş.San.Tic.A.Ş.ile ... Grup Elek. Ürt. Müh. İnş. San. Tic. Ltd. Şti vekillerince istinaf kanun yoluna başvurulmuştur.
+Bölge Adliye Mahkemesince davalılardan ... Asfalt Taahhüt İnş.San.Tic. A.Ş.ile ... Grup Elek. Ürt. Müh. İnş. San. Tic. Ltd. Şti. vekillerinin istinaf başvurusunun esastan reddine karar verilmiştir.
+Bölge Adliye Mahkemesi kararının, davalılardan ... Asfalt Taahhüt İnş.San. Tic.A.Ş.ile ... Grup Elek. Ürt. Müh. İnş. San. Tic. Ltd. Şti. vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+K A R A R
+1- Manevi tazminata yönelik temyiz itirazlarının incelenmesinde;
+Miktar veya değeri temyiz kesinlik sınırını geçmeyen davalara ilişkin nihai kararlar 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 362/1-(a) maddesi uyarınca temyiz edilemez. Kesinlik sınırı kamu düzeni ile ilgilidir.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 362/2. maddesinde; ''Birinci fıkranın (a) bendindeki kararlarda alacağın bir kısmının dava edilmiş olması durumunda, kırk bin Türk Liralık kesinlik sınırı alacağın tamamına göre belirlenir. Alacağın tamamının dava edilmiş olması hâlinde, kararda asıl talebinin kabul edilmeyen bölümü kırk bin Türk Lirasını geçmeyen tarafın temyiz hakkı yoktur. Ancak, karşı taraf temyiz yoluna başvurduğu takdirde, diğer taraf da düzenleyeceği cevap dilekçesiyle kararı temyiz edebilir.'' denilmektedir.
+Bölge Adliye Mahkemesince verilen kararlar için kesinlik sınırı, karar tarihi 20/07/2016-01/12/2016 tarihleri arasındaki ilamlar için 25000 TL, 02/12/2016-31/12/2016 tarihleri arasında 40000 TL, 01/01/2017-31/12/2017 tarihleri arasında 41530 TL ve 01/01/2018 tarihinden sonra verilen kararlar için 47530 TL' dir.
+Dava ve arttırım dilekçesi değerlendirildiğinde; Mahkemece 93275,18 TL maddi tazminat ile 30000 TL manevi tazminatın kaza tarihi olan 03/10/2013 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine, fazlaya dair talebin ise reddine hükmedildiği; davalılar vekillerinin istinaf başvuruları üzerine ... Bölge Adliye Mahkemesi 6.Hukuk Dairesince davalılar vekillerinin istinaf başvurularının esastan reddine karar verildiği; bu kararın davalılar ... Asfalt Taah. İnş. San. Ve Tic. A.Ş. ile ... Grup Elektrik Ürt. Müh. İnş. San. Tic. Ltd. Şti. vekillerince temyize getirildiği dikkate alındığında, hükmedilen manevi tazminat miktarının karar tarihi itibariyle 47530 TL’lik temyiz sınırının altında kaldığı açıktır.
+O halde Bölge Adliye Mahkemesi kararının temyiz kabiliyeti olmayıp, davalılar vekillerinin temyiz itirazlarının 6100 sayılı HMK'nın 362/1-a ve 2, 366 ve 352. maddeleri uyarınca REDDİNE,
+2- Maddi tazminata yönelik temyiz itirazlarının incelenmesinde;
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesi üzerine Bölge Adliye Mahkemesi kararında bir isabetsizlik bulunmadığından, davalılardan ... Asfalt Taahhüt İnş.San.Tic.A.Ş.ile ... Grup Elek. Ürt. Müh. İnş. San. Tic. Ltd. Şti.vekillerinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davalılardan ... Asfalt Taahhüt İnş.San.Tic.A.Ş.ile ... Grup Elek. Ürt. Müh. İnş. San. Tic. Ltd. Şti'ne yükletilmesine, dosyanın ilk derece Mahkemesine gönderilmesine, 26/09/2019 gününde oybirliğiyle karar verildi.
