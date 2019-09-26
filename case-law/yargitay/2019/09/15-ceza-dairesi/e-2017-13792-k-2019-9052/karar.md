@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/13792 E. , 2019/9052 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Dolandırıcılık suçundan,sanığın beraatine ilişkin hüküm, katılan tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü,
+Katılanın aracını satmak için oto pazarına götürdüğü, sanığın aracı beğenerek 35.000 TL bedel üzerinden anlaştıkları, katılanın aracın satışı konusunda sanığa noterden vekaletname çıkarttığı, katılanın satış bedelini almak için gittiğinde katılana satış parasının amcasında olduğu, paranında kasada olduğu, anahtarında evde olduğunu, amcasının akşam üzeri geleceğini söyleyerek vekaletin aslını aldığı, kısa bir süre sonra da fotokopisini alarak katılana geri iade ettiği, katılanın ehliyet yükseltme sınavı olduğundan Çorlu'ya dönmesi gerektiğini söylemesi üzerine sanığın katılanı arkadaşı .... ile Çorlu'ya gönderdiği, aracı ise kayınvalidesi ile kayınpederinin kaza yapıp vefat ettiklerini, bu yüzden aracı acil alması gerektiğini söyleyerek, katılanın babası tanık ....'e 19.09.2010 düzenleme tarih 35.000 TL bedelli senet vererek aracı alıp olay yerinden kaçtığı, daha sonra aracı da Samsun ilinde .... isimli bir şahsa sattığı, sanığın aracı iade etmediği gibi senet bedelini de ödemediği, bu surette dolandırıcılık suçunu işlediği iddia olunan somut olayda,
+Sanığın suçtan kurtulmaya yönelik, herhangi bir delile dayanmayan soyut savunmaları, katılanın tüm aşamalardaki istikrarlı beyanları, bu beyanları doğrular içerikte tanık anlatımları karşısında, sanığın en başından itibaren dolandırıcılık kastı ile hareket ederek, hileli eylemlerle, katılanı kandırmak suretiyle haksız menfaat elde ettiği tüm dosya kapsamından anlaşılması karşısında, sanık hakkında 6763 sayılı Kanun ile uzlaşma kapsamına alınan dolandırıcılık suçundan mahkumiyeti yerine, yasal ve yeterli olmayan gerekçe ile beraat hükmü verilmesi,
+Bozmayı gerektirmiş, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 26.09.2019 tarihinde oybirliğiyle karar verildi.
