@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2019/564 E. , 2019/958 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki “maddi ve manevi tazminat” davasından dolayı, bozma kararı üzerine direnme yoluyla Ankara 9. Asliye Hukuk Mahkemesince verilen 15.07.2015 tarihli ve 2015/247 E., 2015/334 K. sayılı kararın değişik gerekçelerle bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 21.03.2019 tarihli ve 2017/13-778 E., 2019/329 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davalılardan ... vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulunun bozma kararında yer alan açıklamalara göre 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanununa eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 440. maddesinde sayılan sebeplerden hiçbirine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 370,00TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, karar düzeltme harcı peşin alındığından başka harç alınmasına yer olmadığına, 26.09.2019 tarihinde oy birliği ile kesin olarak karar verildi.
