@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2019/4839 E. , 2019/14848 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmazlar bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R –
+Dava ve birleştirilen dava kamulaştırmasız el atılan taşınmazlar bedelinin tahsili istemine ilişkindir.Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davalı idare vekili tarafından temyiz edilmiştir.Dosyada bulunan kanıt ve belgelere göre; dava konusu ... ili ... ilçesi ... mahallesi 2324 parsel sayılı taşınmazın imar uygulamasına tabi tutularak, davacıya yeni oluşan 7901 ada 42 parsel sayılı taşınmazdan pay tahsis edildiği ve davacı adına yeni tapu kaydının oluştuğu anlaşılmıştır.Bu durumda mahkemece dava konusu taşınmazdaki davacıya ait hissenin imar uygulaması ile hangi parsellere şuyulandırıldığı belirlenip, yeni oluşan imar parsellerinin tapu kayıtları, ölçekli krokileri ve imar durumları da getirtildikten sonra yeniden keşif yapılarak, imar uygulaması sonucu oluşan parsellere fiilen el atılıp atılmadığı veya yeni parsellerin fiilen el atılmamakla birlikte kamu hizmetine tahsis edilip edilmediği hususları belirlenerek sonucuna göre karar verilmesi gerektiğinden,
+Davalı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 26/09/2019 gününde oybirliğiyle karar verildi.
