@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2019/3847 E. , 2019/8850 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet, icrai davranışla görevi kötüye kullanma, 1163 sayılı Yasaya muhalefet
+HÜKÜM : Sanıklardan ..., ..., ... ve ... haklarında zimmet ve icrai davranışla görevi kötüye kullanma suçlarından beraat, ..., ... ve ... haklarında 1163 sayılı Yasaya muhalefet suçundan hükmün açıklanmasının geri bırakılması
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Sanıklar ..., ... ve ... haklarında 1163 sayılı Yasaya muhalefet suçundan verilen hükmün açıklanmasının geri bırakılmasına dair kararların, CMK'nın 231/12. maddesi karşısında, itiraza tabi olup temyizi mümkün bulunmadığından, aynı Kanunun 264. maddesi de gözetilerek katılan ... Kooperatifi ile suçtan zarar gören ... vekillerinin temyiz istemlerinin itiraz mahiyetinde kabulü ile mercince değerlendirilip gerekli kararın verilmesi mümkün görüldüğünden, incelemenin O yer Cumhuriyet savcısı, katılan ... suçtan zarar gören vekillerinin beraat hükümlerine yönelik temyiz itirazlarıyla sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Sanıklar hakkında zimmet ve icrai davranışla görevi kötüye kullanma suçlarından kamu davası açıldığı, kovuşturma aşamasında kamu davasından haberdar edilmeyen ve bu suçların zarar göreni olan Tarım ve Orman Bakanlığının hükümleri temyiz hakkı bulunduğu, adı geçen Bakanlığın bu sıfatının gereği olarak CMK'nın 233 ve 234. maddeleri gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için duruşmadan haberdar edilmesi gerektiği halde, usulen dava ve duruşmalar bildirilmeden, davaya katılma ve Ceza Muhakemesi Kanununun mağdur ... katılanlar için öngördüğü haklardan yararlanma olanağı sağlanmadan yargılamaya devam edilerek yazılı şekilde hükümler kurulması,
+Kanuna aykırı, O yer Cumhuriyet savcısı, katılan kooperatif ve suçtan zarar gören Bakanlık vekillerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA 26/09/2019 tarihinde oy birliğiyle karar verildi.
