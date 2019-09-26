@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2019/3957 E. , 2019/14895 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş, karar taraf vekillerince temyiz edilmiştir.Davacı idare vekilinin tüm davalılar vekilinin sair temyiz itirazları bozma ile kesinleşen yönlere ilişkin olduğundan yerinde değildir. Ancak;Dava konusu taşınmazın kamulaştırmasız el atılan kısmından arta kalan 3051,53 m² bölümü için her ne kadar Dairemizin 2. bozma ilamında maddi hata yapılarak %3 değer kaybı hesaplanmadığı belirtilmiş ise de ilk bozma öncesi raporda %3 değer kaybı hesaplandığı ve bu husus Dairemiz ilk bozma ilamında bozmaya konu edilmediği halde bozma kararının davalılar yönünden usuli müktesep hak niteliğinde olduğu gözetilmeden, bozma sonrası arta kalan bu kısımda değer kaybı bedeline hükmedilmesi gerekirken eksik bedele hükmedilmesi,Doğru değil ise de, bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,Gerekçeli kararın hüküm fıkrasının;
+a-1. bendinden (271.016,40) rakamlarının çıkarılmasına, yerine (282.001,90) rakamlarının yazılmasına,
+b-4. bendinden (12.400,67) rakamlarının çıkarılmasına, yerine (23..388,17) rakamlarının yazılmasına,
+c-5. bendinden (63.680,04) rakamlarının çıkarılmasına, yerine (52.594,54) rakamlarının yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 26/09/2019 gününde oybirliğiyle karar verildi.
