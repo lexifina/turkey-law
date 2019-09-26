@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/5892 E. , 2019/8913 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıkların beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'ın, eve gitmek için bekleyen sanıklar ... ve ...'ın yanlarına gelerek bedava toplu taşıma kartı amak isteyip istemediklerini sorduğu, sanıkların bu teklifi kabul ederek sanık ...'ye fotoğrafları ile kimlik fotokopilerini verdikleri, sanık ...'nin de ... isimli şahıs hakkında Okmeydanı Eğitim ve Araştırma Hastanesi’nden alınmış olan 2521 Sayılı Sağlık Kurulu Raporunun bir fotokopisini ele geçirip, fotokopi-montaj yöntemiyle sanıklar ... ile ...'in kimlik bilgilerini ve fotoğraflarını bu rapor fotokopisi üzerine monte ederek İETT Genel Müdürlüğü Kart Hizmet Bürosun’a ibraz ettiği, ancak her iki raporun rapor numaralarının aynı olması üzerine katılan kurum tarafından yapılan araştırma sonucu belgelerin sahte olduğunun anlaşıldığı iddia edilen somut olayda, dosya kapsamında toplanan delillere göre bahse konu belgelerin fotokopi niteliğinde olduğu için iğfal kabliyetlerinin olmadığına, belgelerdeki sahteciliğin katılan kurumun denetim imkanını ortadan kaldıracak boyutta olmadığına, ayrıca sanıklar ... ve ...'ın suç işleme kastıyla hareket ettiklerinin sabit olmadığına ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, atılı suçların yasal unsurlarının oluşmadığı, sanıklar ... ve ...'ın suç işleme kastıyla hareket ettiklerinin sabit olmadığı mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin atılı suçların unsurlarının oluştuğuna ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükümlerin ONANMASINA, 26/09/2019 tarihinde oybirliğiyle karar verildi.
