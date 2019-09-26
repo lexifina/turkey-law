@@ -1,0 +1,28 @@
+9. Hukuk Dairesi 2016/15200 E. , 2019/16780 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+YARGITAY KARARI
+
+A) Davacı - Birleşen Dosya Davacısının İsteminin Özeti:
+Davacı vekili; davacının, davalı şirketin yurtdışında bulunan şantiyelerinde 03.04.2007-11.01.2013 tarihlerinde kamp amiri olarak çalıştığını, işine davalı işverence haksız ve bildirimsiz olarak son verildiğini, işçilik alacaklarının ödenmediğini ileri sürerek asıl davada kıdem ve ihbar tazminatı alacaklarının, birleşen davada ise ücret, fazla mesai, hafta tatili, ulusal bayram genel tatil ve yıllık izin ücreti alacaklarının davalıdan tahsilini talep etmiştir.
+B) Davalı - Birleşen Dosya Davalısının Cevabının Özeti:
+Davalı vekili; müvekkili şirketin inşaat firması olması sebebiyle yurt dışındaki işleri proje bazında yaptığını, davacının belirli süreli iş akdi gereğince projedeki görevinin sona ermesi nedeniyle iş akdinin sonlandırıldığını, davacının proje haricinde başka işte çalışması ile davalı tarafından alınan yeni proje için yapılan iş teklifini kabul edip etmemekte serbest olduğunu, bu itibarla her bir proje kapsamındaki çalışmaların birbirinden bağımsız olarak değerlendirilmesi gerektiğini, dava konusu alacak taleplerinin zamanaşımına uğradığını savunarak asıl ve birleşen davanın reddine karar verilmesini talep etmiştir.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece asıl davanın kabulüne ile birleşen davanın kısmen kabulüne karar verilerek kıdem ve ihbar tazminatı, fazla mesai, hafta tatili ve ulusal bayram genel tatil alacaklarının davalıdan tahsiline hükmedilmiştir.
+D) Temyiz:
+Kararı davalı - birleşen dosya davalısı temyiz etmiştir.
+E) Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Taraflar arasındaki temel uyuşmazlık, işverence ödenen ücret içinde fazla çalışma ve tatil ücreti alacaklarının yer alıp almadığı noktasında toplanmaktadır.
+Dosya içinde yer alan ücret bordroları ve mesai şeritleri imzasız olup, aylık normal çalışma,
+fazla çalışma ve tatil çalışmalarını da içerir şekilde düzenlenmiştir. Bazı aylarda normal mesai süresi azaltılarak ve karşılığında fazla çalışma ile tatil mesaisi süreleri arttırılarak bordro düzenlendiği, böyle olunca davacı işçiye esasen aylık olarak yabancı paralar üzerinden temel ücret ödendiği ancak imzasız bordrolarla fazla çalışma ile tatil ücretleri de gösterilmek suretiyle tahakkuka gidildiği anlaşılmaktadır. Başka bir anlatımla, bordrolarda yer alan toplam ödeme tutarları sadece temel ücreti ilgilendirmektedir. Bordrolarda yer alan toplam ödeme tutarları sadece temel ücreti ilgilendirdiğinden işverenin kayıtlarında (bordro ve bordrolara uygun olarak tanzim edilen mesai şeritleri) yer alan fazla mesai ve tatil çalışma süreleri davacı işçinin fazla mesai yaptığını ve tatil günlerinde çalıştığını göstermez. Kaldı ki bu bordroların ve mesai şeritlerinin gerçekte alınan ücreti gizlemek için sonradan gerçeğe aykırı olarak tanzim edildiği davacı tarafın da kabulündedir. Bu halde söz konusu alacakların varlığını ispat yükü davacıdadır. Davacı çalışma olgusu yönünden işyeri kayıtlarına ve tanık beyanlarına dayanmıştır.
+Somut uyuşmazlıkta, işçinin çalışma olgusunun tespitinde işyerinde veya komşu işyerinde çalışanların tanıklığı önemli olduğu gibi tanık olarak dinlenecek kişinin tanıklığına güveni etkileyebilecek bir durumun olup olmadığı da araştırılmalıdır.
+Diğer taraftan 6100 HMK.’un tanıkla ilgili hükümleri incelendiğinde, 240/1 maddesinde “Davada taraf olmayan kişiler tanık olarak gösterilebilir”, 250. maddesinde “Tanığın davada yararı bulunmak gibi tanıklığının doğruluğu konusunda kuşkuyu gerektiren sebepler varsa, bunu iki taraftan biri iddia ve ispat edebilir” ve 254. maddesinde ise “Dinleme sırasında öncelikle tanıktan adı, soyadı, doğum tarihi, mesleği, adresi, taraflarla akrabalığının veya başka bir yakınlığının bulunup bulunmadığı, tanıklığına duyulacak güveni etkileyebilecek bir durumu olup olmadığı sorulur” kurallarına yer verilmiştir.
+Dairemizin istikrarlı uygulaması gereği, davalı aleyhine dava açanlar tanık olarak dinlenmiş ise bu işçilerin tanıklıklarına ihtiyatlı yaklaşılmalı ve salt bu tanıkların beyanı ile sonuca gidilmemelidir. İşveren ile husumet içinde olan tanıkların beyanları diğer yan delillerle birlikte değerlendirilmelidir.
+Mahkemece hükme esas alınan bilirkişi raporunda, davacı tanık beyanlarına göre davacının fazla çalışma yaptığı ve tatil günlerinde çalıştığı kabul edilip alacak hesaplanmıştır. Oysa davacı ... olarak dinlenen işçiler aynı şekilde davalı aleyhine dava açan kişilerdir.
+Tanıkların konumu, tanıklıklarına duyulacak güveni etkileyecek durumdadır. Bu nedenle tanıklıklarına itibar edilemez. Yukarıda anlatıldığı gibi bordrolarda yer alan toplam ödeme tutarları sadece temel ücreti ilgilendirdiğinden işverenin kayıtlarında (bordro ve bordrolara uygun olarak tanzim edilen mesai şeritleri) yer alan fazla mesai ve tatil çalışma süreleri de davacı işçinin fazla mesai yaptığını ve tatil günlerinde çalıştığını göstermez. Davacı fazla çalışma yaptığını ve tatil günlerinde çalıştığını somut delillerle kanıtlayamadığından bu taleplerin reddi gerekirken kabulü hatalıdır.
+F) Sonuç:
+Temyiz olunan kararın yukarıda yazılı sebepten dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgilisine iadesine, 26/09/2019 gününde oybirliğiyle karar verildi.
