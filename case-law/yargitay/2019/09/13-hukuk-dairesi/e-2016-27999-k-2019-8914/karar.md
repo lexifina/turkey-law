@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2016/27999 E. , 2019/8914 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Ticaret Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+K A R A R
+Davacı, davalı ile imzalanan hizmet alım sözleşmesi gereğince hizmet verdiğini, 5510 Sayılı Kanunun 81/(I) bendine göre, sigorta primlerinin işveren hissesine düşen %5 puanlık kısmının hazinece karşılanacağına ilişkin düzenlemeye rağmen hak edişlerinden haksız kesinti yapıldığını ileri sürerek 29.666,29 TL'nin faizi ile birlikte davalıdan tahsilini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, Ticaret Mahkemesi Sıfatıyla yapılan yargılama sonucu davanın kısmen kabulüne karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+Davacı ile davalı arasında hizmet sözleşmesi düzenlendiği ihtilafsız olup, davacı, hakedişlerinden haksız kesilen tutarın iadesi adamıyla eldeki davayı açmıştır. Davanın taraflarından olan davacı tacir ise de, davalı tacir olmadığı gibi, dava konusu ihtilaf da 6102 sayılı Türk Ticaret Kanunu’nda yer alan mutlak ticari davalardan değildir. Bu itibarla davanın görülmesi gereken mahkeme Asliye Hukuk Mahkemesi’dir.
+6102 sayılı Türk Ticaret Kanunu’nun 6335 sayılı Kanunla değişik 5. maddesi uyarınca Asliye Hukuk Mahkemeleri ile Ticaret Mahkemeleri arasındaki ilişki iş bölümü ilişkisi olmaktan çıkarılıp görev ilişkisine dönüştürülmüştür. Dava, 6335 sayılı Kanun ile değişik 6102 sayılı Türk Ticaret Kanunu'nun 5. maddesi hükmünün yürürlüğe girdiği 01.07.2012 tarihinden sonra 11.06.2014 tarihinde açılmıştır. Görev, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 1. maddesi hükmü gereği kamu düzenine ilişkin olduğundan mahkemece yargılamanın her safhasında kendiliğinden gözetilmelidir. Bu durumda mahkemece, davanın Asliye Hukuk Mahkemesi’nin görevine girdiği gözetilerek davaya Asliye Hukuk Mahkemesi sıfatıyla bakılması gerekirken Ticaret Mahkemesi sıfatıyla yargılama yapılarak işin esası hakkında karar verilmiş olması usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre, tarafların temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenle temyiz olunan hükmün BOZULMASINA, (2) nolu bentte açıklanan nedenle tarafların temyiz itirazlarının incelenmesine şimdilik yer olmadığına, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 27/09/2019 gününde oybirliğiyle karar verildi.
