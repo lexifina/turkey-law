@@ -1,0 +1,27 @@
+T.C. İstanbul Anadolu 7. ASLİYE TİCARET MAHKEMESİ
+ESAS NO: 2018/915 Esas
+KARAR NO: 2019/1105
+DAVA : İtirazın İptali (Bankacılık İşlemlerinden Kaynaklanan)
+DAVA TARİHİ : 01/08/2018
+KARAR TARİHİ : 27/09/2019
+Mahkememizde görülmekte olan İtirazın İptali davasının yapılan açık yargılaması sonunda,
+İDDİA: Davacı vekili, müvekkili banka tarafnıdan davalı şirkete kredi verildiğini, diğer davalınında bu kredi sözleşmesine hem şirketi temsilen şirket temsilcisi olarak hem de şahsi kefaletine ilişkin şahsen imzaladığını; kredi ödemelerinin sözleşmeye aykırı olarak gerçekleşmeyince, müvekkili banka tarafından hesabın kat edildiğini, kat ihtarının davalılara tebliğ edildiğini, yine de ödeme gerçekleşmeyince davalı aleyhine İstanbul Anadolu 22. İcra Müdürlüğünün --------sayılı dosyası ile icra takibi başlattıklarını; davalıların haksız bir itirazla takibi durdurduğunu bildirerek; itirazın iptaline, takibin devamına ve davalılardan %20 icra inkar tazminatı tahsiline karar verilmesini talep ve dava etmiştir.
+SAVUNMA: Davalılar vekili, davanın haksız ve kötü niyetli olduğunu, başlatılan icra takibine konu ---------tarihli kredi sözleşmesindeki borcun müvekkillerine ait olmadığını, kaldı ki, alacağında likit olmadığını belirterek, davanın reddine karar verilmesini savunmuştur.
+İNCELEME VE GEREKÇE: Dava, İİK'nun 67. Maddesi gereğince açılan itirazın iptali davasıdır. Davacı taraf, -------- tarihli kredi sözleşmesine dayalı olarak davalılar aleyhine 7.293,79 TL asıl alacak, 35,16 TL işlemiş faiz ve bunun 3,65 TL BSMV'si olmak üzere toplam 7.332,60 TL üzerinden ve sadece asıl alacağa takip tarihinden itibaren %21,45 oranında sözleşme ile kararlaştırılan faiz uygulanmak suretiyle tahsilat için icra takibinde bulunmuş; davalılar bu takibe süresi içinde herhangi bir borçları olmadığına dair itiraz etmek suretiyle takibi durdurmuşlar; iş bu davada bir yıllık hak düşürücü süre içinde açılmıştır.
+Davalılar vekili her ne kadar takip konusu sözleşmedeki borcun müvekkillerine ait olmadığını cevap dilekçesinde bildirmişse de; ilk celse açık açık sorulmuş, davalılar vekili kredi sözleşmesindeki müvekkillerine ait imzalara herhangi bir itirazlarının bulunmadığını, kredi sözleşmesini müvekkilinin şirket temsilcisi ve şahsi kefil olarak imzaladığını kabul etmiş sadece kredi sözleşmesinden dolayı muaccel olmuş alacakları bulunmadığını savunduklarını bildirmiştir.
+Ortaya çıkan bu durum nedeniyle akdi ilişki ihtilafsız olup, ihtilafsız olan kredi sözleşmesi hükümleri gereğince davacı bankanın kayıtlarının ihtilaf halinde geçerli olacağı kararlaştırıldığından, bu bir delil sözleşmesidir. Tarafları bağlayıcıdır. Bu sebeple banka kayıtları üzerinde bankacı bilirkişiye inceleme yaptırılmış olup, uzman bankacı bilirkişi yaptığı inceleme ile kredi sözleşmesi gereğince davacı bankanın alacaklı olduğunu, davalıların kredi geri ödemelerin gerçekleştirmediklerini, bu nedenle ödenmeyen krediden dolayı davacı bankanın ------------TL ödenmemiş asıl alacağının, ------- TL işlemiş faizin, 10,04 TL'de BSMV alacağı olmak üzere toplam takip anında 7.386,14 TL alacaklı olduğunu hesaplamış ancak mahkememiz taleple bağlı olduğundan; icra takibindeki 35,16 TL işlemiş faiz ve 3,65 TL BSMV ile bağlı kalınarak ve bunlara 7.175,18 TL asıl alacak eklenmek suretiyle hüküm oluşturulmuş;
+Kredi sözleşmesinden kaynaklanan alacaklar likit olduğu için asıl alacak üzerinden itirazında haksız çıkan davalılardan inkar tazminatı alınmasına karar verilmiş;
+Davalı şirket bizzat krediyi kullanan müşteri olarak davalı ... ise, müşterek - müteselsil kefil olarak sözleşmeyi imzalamasından ötürü bu borçtan müteselsilen sorumlu tutulup,
+Bu gerekçelerle aşağıdaki hüküm tesis olunmuştur.
+HÜKÜM : Gerekçesi Yukarıda Açıklandığı Üzere;
+DAVANIN KISMEN KABULÜNE,
+Davalının İstanbul Anadolu 22. İcra Müdürlüğünün ------ sayılı dosyasına yaptığı itirazın kısmen iptali ile,
+Takibin 7.175,18 TL asıl alacak,
+118,61 TL 27/05/2018 ile 12/07/2018 arasında işleyen temerrüt faizi ve 1,75 TL BSMV olmak üzere toplam 7.295,54 TL üzerinden ve sadece asıl alacak olan 7.175,18 TL'ye takip talebindeki istenen faiz oranında faiz işletmek suretiyle devam edilmesine,
+Fazlaya dair itirazın iptali talebinin reddine,
+7.175,18 TL üzerinden %20 inkar tazminatının davalıdan alınıp davacıya verilmesine,
+Alınması gereken 498,38 TL harçtan baştan alınan 88,55 TL'nin mahsubu ile eksik 409,83 TL eksik harcın davalılardan müteselsilen alınarak hazineye irat kaydına,
+Tamamı davacı tarafça karşılanan 124,45 TL başvuru harcı ve peşin ilam harcı ile 9 davetiye gideri 136,00 TL'nin ve bilirikşi inceleme ücreti olan 1.000,00 TL'nin kabul ve ret oranları gereğince, 1.130,25 TL'sinin toplamı 1.254,70 TL yargılama giderinin davalılardan müteselsilen alınmasına, davacıya verilmesine, karar kesinleştiğinden bakiye gider avansının davacıya iadesine,
+Karar tarihindeki AAÜT gereğince davacı lehine hesaplanan nispi vekalet ücreti maktunun altında kaldığından 2.725,00 TL maktu vekalet ücretinin davalılardan müteselsilen alınarak davacıya verilmesine,
+Reddedilen kısım üzerinden ise, davalılar lehine vekalet ücreti takdirine ancak vekalet ücreti asıl alacağı geçemeyeceğinden reddedilen miktar olan 37,06 TL'nin davacıdan alınarak davalılara vekalet ücreti olarak verilmesine,
+Dair karar, taraf vekillerinin yüzlerine karşı, reddedilen miktar sebebiyle davacı yönünden kesin, davalı yönünden ise, karar gerekçesinin tebliğinden itibaren 2 hafta içinde İstanbul Bölge Adliye Mahkemesinde İstinaf yolu açık olarak verildi, açıkça okundu usulen tefhim olundu.27/09/2019
