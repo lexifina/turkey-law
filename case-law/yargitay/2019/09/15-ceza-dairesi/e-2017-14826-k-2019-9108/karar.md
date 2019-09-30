@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/14826 E. , 2019/9108 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62, 51/1-3 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafi tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, katılan şirkette fason olarak yaptırılan işleri ilgili iş yerlerine götürüp teslim etmekle görevli olduğu, fatura ve irsaliye olmaksızın şirkete ait iki koli tekstil malzemesini şirket aracına yükleyerek iş yeri dışına çıkardığı ve herhangi bir iş yerine teslimat yapmadığı, bu suretle sanığın hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda; sanığın savunmasında, iş yerinde çalışan ...’in atölyeden talimat geldiğini söyleyerek kolileri hazırlayıp teslim ettiğini, kendisinin de bu kolileri ... Tekstil isimli iş yerine götürdüğünü beyan ederek suçlamayı kabul etmediği ancak imalat sorumlusu tanık ....’un ifadesinde sipariş götürülmesi talimatı vermediğini beyan etmesi, ... Tekstil yetkilisi tanık ... ’nın, kendilerine sipariş teslimi yapılmadığına dair beyanı ve sanığın kolileri yüklediği aracın GPRS sistemi kayıtlarına göre, sanığın evine gidip ertesi gün iş yerine döndüğüne ve herhangi bir atölyeye gitmediğine dair tutanak bulunması karşısında, sanığın mahkumiyetine yönelik mahkemenin kabulünde isabetsizlik görülmemiş olup, ...’in katılan şirkette aksesuarcı olarak çalışması ve şirket dışına mal çıkarılması konusunda yetkisi bulunmaması nedeniyle tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafinin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 30/09/2019 tarihinde oybirliğiyle karar verildi.
