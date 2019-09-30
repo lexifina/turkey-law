@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2019/7806 E. , 2019/17200 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Aftan faydalanma talebinin reddine dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Hükümlü hakkında İskenderun 6. Asliye Ceza Mahkemesinin 28.05.2015 tarih, 2014/264 Esas, 2015/453 Karar sayılı ilamı ile 5237 sayılı TCK'nin 86/2, 86/3-a, 52/2-4. maddeleri uyarınca 3.600 TL adli para cezası ile cezalandırılmasına karar verildiği, kararın temyiz edilmeden 19.06.2015 tarihinde kesinleştiği, hükümlünün 08.09.2015 tarihli dilekçesi ile adli para cezalarına getirilen aftan faydalanmayı talep ettiği, herhangi bir temyiz isteminde bulunmadığı, Mahkemenin 01.10.2015 tarih, 2014/264 Esas, 2015/453 Karar sayılı ek kararı ile hükümlünün 29.09.2015 havale tarihli talebinin reddine dair karar verildiği, ek kararın 07.10.2015 tarihinde hükümlüye Osmaniye 2 Nolu T Tipi Kapalı Ceza İnfaz Kurumu Müdürlüğü aracılığıyla tebliğ edildiği, hükümlünün 07.10.2015 tarihli dilekçesi ile adli para cezalarına getirilen aftan faydalanma talebini yinelediği, içerik olarak ek karara itiraz ettiği anlaşılmakla; 01.10.2015 tarihli ek kararın infaza ilişkin olması nedeniyle temyiz kabiliyeti bulunmayıp 5275 sayılı CGİK'nin 98 ve 101/3. maddeleri gereğince itiraza tabi olduğundan, 5271 sayılı CMK'nin 264. maddesine göre de, kanun yolunun ve merciin belirlenmesinde yanılma başvuranın hakkını ortadan kaldırmayacağından, hükümlünün 07.10.2015 tarihli dilekçesi itiraz niteliğinde kabul edilerek, itiraz mercii tarafından karar verilmek üzere dosyanın incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.09.2019 gününde oy birliğiyle karar verildi.
