@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2018/1456 E. , 2019/9614 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/2, 62/1, 53/6. maddeleri uyarınca mahkumiyetine
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Gerekçeli kararın, katılanlar ..., ... ve ...’in 11/06/2015 tarihinde Gediz Asliye Ceza Mahkemesinde beyanlarının alındığı duruşmada bildirdikleri adresleri yerine, ... ile ...’in direkt mernis adreslerine 7201 sayılı Tebligat Kanununun 21/2. maddesi gereğince doğrudan usulsüz tebliğ edildiği; ...’ın aynı tarihli duruşmada bildirdiği adrese Tebligat Kanununun 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı kanunun 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek gerekçeli kararın tebliğe çıkartılması gerekirken, duruşmada bildirilen adresten farklı bir adrese aynı kanunun 21/2. maddesi uyarınca tebliği usulsüz olduğundan, gerekçeli karar 7201 sayılı Tebligat Kanunu hükümlerine göre katılanlara usulüne uygun olarak tebliğ edilerek, verilmesi halinde temyiz dilekçeleri eklenip, ayrıca Avukat ...’in 27/01/2016 havale tarihli dilekçesine ekli vekaletname ile katılan ...’in vekilliğini üstlenmiş olduğu görülmekle, gerekçeli kararın katılan ... vekili Avukat ...’e usulüne uygun olarak tebliğ edilerek, verilmesi halinde temyiz dilekçesi eklenip, katılan vekilinin temyiz istemi ile ilgili düzenlenecek ek tebliğname düzenlenmesinden sonra dosyanın iadesinin temini amacıyla mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.09.2019 tarihinde oybirliğiyle karar verildi.
