@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/7011 E. , 2019/8949 K.
+
+"İçtihat Metni"Terör örgütü propagandası yapmak suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul 30. Ağır Ceza Mahkemesiyle Ankara 14. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 14. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 30. Ağır Ceza Mahkemesinin 02/07/2019 gün ve 2019/269 E. 2019/211 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 30/09/2019 tarihinde oy birliğiyle karar verildi.
