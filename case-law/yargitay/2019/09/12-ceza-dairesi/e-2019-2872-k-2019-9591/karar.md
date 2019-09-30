@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/2872 E. , 2019/9591 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK’nın 179/3-2, 62, 53/1, 58/6. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+Sanığın tekerrüre esas alınan adli sicil kaydındaki Milas 4. Asliye Ceza Mahkemesinin 2015/410 Esas-2016/96 Karar sayılı ve 05.04.2016 kesinleşme tarihli 5237 sayılı TCK'nın 86/2, 3-a, 62, 58. maddeleri gereğince 5 ay hapis cezasına ilişkin ilamı, suç tarihinden sonra kesinleştiğinden, sanık hakkında anılan ilamın tekerrüre esas alınamayacağı ancak, adli sicil kaydında yer alan Milas 2. Asliye Ceza Mahkemesinin 2011/656 Esas-2012/367 Karar sayılı ve 25.12.2013 kesinleşme, 29.08.2014 infaz tarihli 5237 sayılı TCK’nın 271/1, 62, 58. maddesi gereğince 5 ay hapis cezasına ilişkin ilamının tekerrüre esas olduğunun gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükümden TCK'nın 58. maddenin uygulanmasına ilişkin paragrafın çıkartılarak yerine “Sanık hakkında Milas 2. Asliye Ceza Mahkemesinin 2011/656 Esas-2012/367 Karar sayılı ve 25.12.2013 kesinleşme, 29.08.2014 infaz tarihli 5237 sayılı TCK’nın 271/1, 62, 58 maddesi gereğince 5 ay hapis cezasına ilişkin ilamının tekerrüre esas alınmasına, ikinci kez mükerrir olan sanığın infazının mükerrirlere özgü infaz rejimine göre yapılmasına” ibaresinin eklenmesi; suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün, DÜZELTİLEREK ONANMASINA; 30/09/2019 tarihinde oybirliğiyle karar verildi.
