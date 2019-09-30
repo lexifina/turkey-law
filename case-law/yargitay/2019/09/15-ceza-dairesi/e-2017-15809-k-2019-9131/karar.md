@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/15809 E. , 2019/9131 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, başkalarına ait kimlik veya kimlik bilgilerini kullanma
+HÜKÜM : 1-TCK 157/1, 62, 52, 53. maddeleri gereği mahkumiyet
+2-TCK 268, 267/1, 53. maddeleri gereği mahkumiyet
+
+Dolandırıcılık ve başkalarına ait kimlik veya kimlik bilgilerini kullanma suçundan sanığın mahkumiyetine ilişkin hükümler sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın Eskişehir şehirlerarası otobüs terminali içerisinde bulunan büfede milli piyango bileti satan müşteki ....'ın yanına giderek, yarım biletine 500 TL ikramiye çıktığını söyleyerek ikramiyesini istediği ve bileti verdiği, müşteki bileti kontrol ettiğinde bilet numaralarına 250 TL ikramiye çıktığını görerek bileti alıp sanığa 250 TL ödediği, müştekinin sanıktan nüfus cüzdanının fotokopisini istemesi üzerine sanığın ... adına düzenlenmiş ancak kendi resmi bulunan nüfus cüzdanını fotokopi için sanığa verdiği, sanık gittikten sonra müşteki piyango biletini kontrol ettiğinde bilet üzerindeki numaraların üzerine başka numaralar yapıştırılarak değiştirilmiş olduğunu tespit ettiği, sanığın bu suretle atılı suçları işlediği iddia olunan olayda; sanığın eyleminde Milli Piyango İdaresi Genel Müdürlüğü'nün maddi varlıklarından olan milli piyango biletini kullanmış olması karşısında; eyleminin TCK'nun 158/1-d maddesinde düzenlenen kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle nitelikli dolandırıcılık suçunu oluşturup oluşturmayacağı konusunda delillerin takdir ve değerlendirilmesinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu nedenle 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, aynı Kanun'un 326/son maddesi uyarınca ceza miktarı yönünden sanığın kazanılmış hakkının saklı tutulmasına 30/09/2019 tarihinde oybirliğiyle karar verildi.
