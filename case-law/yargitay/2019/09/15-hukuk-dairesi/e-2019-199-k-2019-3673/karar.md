@@ -1,0 +1,14 @@
+15. Hukuk Dairesi 2019/199 E. , 2019/3673 K.
+
+"İçtihat Metni"Mahkemesi : Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+İlk Derece Mahkemesi : Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı olan Bölge Adliye Mahkemesi Hukuk Dairesi’nce verilen kararın temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesinden kaynaklanan alacağın tahsili istemine ilişkin olup, mahkemece davanın kabulüne dair verilen karara karşı davalı vekili istinaf isteminde bulunmuş, ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi'nin 25.10.2018 gün, 2018/1049 Esas 2018/1546 sayılı Kararı ile başvurunun esastan reddine dair verilen hüküm, davalı vekili tarafından yasal süresi içerisinde temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle HMK 355. maddedeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp bir isabetsizlik bulunmaksızın karar verilmiş olmasına, dava şartları, delillerin toplanması ve hukukun uygulanması bakımından da hükmün bozulmasını gerektirir bir neden bulunmamasına göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-27.04.2018 tarihinde yayınlanarak yürürlüğe giren 7139 sayılı Kanun'un 33. maddesinin 2. fıkrasında Orman Genel Müdürlüğü 492 sayılı Harçlar Kanunu'na göre alınan harçlardan muaf tutulduğundan ve bu muafiyet yargı harçlarını da kapsadığından Kanunun yürürlüğe girmesinden sonra istinaf incelemesini sonuçlandıran Bölge Adliye Mahkemesi tarafından davalının harçtan muaf olması nedeniyle harç alınmasına yer olmadığına karar verilmesi gerekirken, harçtan sorumlu tutulması doğru olmamıştır. Kararın bu nedenle bozulması gerekir ise de; yapılan yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden 6100 sayılı HMK'nın 370/2. maddesi uyarınca kararın düzeltilerek onanması gerekmiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, 2. bent uyarınca davalı vekilinin temyiz itirazının kabulüyle ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi’nin 25.10.2018 tarih, 2018/1049 Esas ve 2018/1546 Karar sayılı kararının 2. bendinin hüküm kısmından çıkartılması ile yerine "davalının harçtan muaf olması nedeniyle harç alınmasına yer olmadığına" cümlesinin yazılmasına, kararın değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA, 6100 sayılı HMK 373. madde hükümleri gözetilerek dosyanın ilk derece mahkemesine, karardan bir örneğin ise Bölge Adliye Mahkemesi Hukuk Dairesi’ne gönderilmesine, 30.09.2019 gününde kesin olmak üzere oybirliğiyle karar verildi.
