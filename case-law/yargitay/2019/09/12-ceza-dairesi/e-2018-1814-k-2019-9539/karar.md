@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/1814 E. , 2019/9539 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Öldürme
+Hüküm : TCK'nın 85/1, 62/1. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+1) Dosya içeriğine göre yerleşim yeri içinde, iki şeritli, bölünmüş, asfalt kaplama yolda sanığın idaresindeki motosiklet ile sanık ...’ın yaya geçidinde karşıdan karşıya geçmekte olan yayaya çarpması şeklinde meydana gelen ve bir kişinin ölmesi ile sonuçlanan olayda, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle aynı Kanunun 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, tamamen kusurlu olarak meydana getirdiği kaza sonucu bir kişinin ölmesine neden olan sanık hakkında, adalet ve hakkaniyet kuralları uyarınca cezada orantılılık ilkesi gözetilerek alt sınırdan daha fazla uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde hüküm kurularak sanık hakkında eksik cezaya hükmolunması, aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+2) Sanığın tutuklulukta geçirdiği sürenin, TCK'nın 63. maddesi uyarınca hükmedilen cezasından mahsup edilmesine karar verilmemiş ise de, bu hususun infaz aşamasında değerlendirilebileceği dikkate alınarak bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın hakkında etkin pişmanlık hükümlerinin uygulanmasına ve sair nedenlere ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA; 30/09/2019 tarihinde oybirliğiyle karar verildi.
