@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/12291 E. , 2019/5801 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... İli ... İlçesi ... Köyü çalışma alanında bulunan 120, 122, 156, 159, 161, 177, 179, 180, 262 ve 267 parsel sayılı ve sırasıyla 1400, 2800, 11.300, 3800, 9100, 11.300, 3050, 18.200, 18.500 ve 6700 metrekare yüzölçümündeki taşınmazlar, davalı Hazine adına tespit edilmiştir. Davacılar ... ve arkadaşları, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda, dava dilekçesinin görev yönünden reddi ile mahkemenin görevsizliğine ve dosyanın Eruh Asliye Hukuk Mahkemesi'ne gönderilmesine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 30.09.2019 gününde oybirliği ile karar verildi.
