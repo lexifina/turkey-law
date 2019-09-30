@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2017/12275 E. , 2019/6761 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : Beraat
+
+2797 sayılı Yargıtay Kanunu’nun 6545 sayılı Kanun ile değişik 14. maddesindeki “Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır. Çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir” şeklindeki düzenleme ve tebliğname tarihinde uygulanacak olan 26.02.2016 tarihli 29636 sayılı Resmi Gazete’de yayımlanarak 01.03.2016 tarihinde yürürlüğe giren Yargıtay Büyük Genel Kurulu'nun işbölümüne ilişkin 12.02.2016 tarihli 2016/1 sayılı kararının Yargıtay Ceza Daireleri İş Bölümü ortak hükümlerin 7. maddesinde bu hususun teyit edilmesi karşısında; iddianame yerine geçen belge niteliğindeki Osmaniye 3. Asliye Ceza Mahkemesi‘nin 07.10.2013 tarihli 2013/728 Esas ve 2013/625 Karar sayılı görevsizlik kararı ile sanıklar hakkında 5237 sayılı TCK’nin 204/1 ve 158/1-f maddeleri uyarınca yargılama yapılması gerektiğinin belirtilmesine, beraat ile sonuçlanan kamu davasının katılan vekilince her iki suç yönünden temyiz edilmesine, hükümlerin konusuna, temyizin kapsamına, iş bölümüne ve tebliğname tarihindeki nitelikli dolandırıcılık suçunun ceza miktarına göre temyiz inceleme görevi Yüksek 15. Ceza Dairesine ait olduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmesine, 30.09.2019 tarihinde oybirliğiyle karar verildi.
