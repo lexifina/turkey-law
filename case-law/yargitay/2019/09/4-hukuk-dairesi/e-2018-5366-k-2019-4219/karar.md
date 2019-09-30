@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2018/5366 E. , 2019/4219 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 25. Hukuk Dairesi
+
+Davacılar ..., ..., ..., ..., ..., ... ve ... vekili Avukat ... tarafından, davalılar ...ve ... Gazetecilik Matbacılık AŞ aleyhine 30/12/2015 gününde verilen dilekçe ile basın yolu ile kişilik haklarına saldırıdan kaynaklanan manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonucunda; tüm davacılar yönünden davanın kısmen kabulüne dair verilen 27/02/2017 günlü karara karşı davalılar vekilinin istinaf başvurusu üzerine yapılan incelemede; davalıların istinaf başvurusunun kabulüne, ilk derece mahkemesi kararının kaldırılmasına, davanın davacılardan ..., ..., ..., ..., ... ve ... yönünden kısmen kabulüne, davacılardan ... yönünden davanın reddine dair verilen 07/06/2017 günlü Bölge Adliye Mahkemesi kararının Yargıtayca incelenmesi sonucunda davanın tüm davacılar yönünden reddedilmek üzere bozularak Bölge Adliye Mahkemesine gönderilmesi üzerine, ... Bölge Adliye Mahkemesi 25. Hukuk Dairesi tarafından verilen 07/11/2018 günlü direnme kararının Yargıtayca incelenmesi davalılar vekili tarafından süresi içinde istenilmekle, 6100 sayılı HMK’nun 373/5. maddesi gereği temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ve dosyadaki kağıtlar ile direnme kararı okundu.
+
+GEREĞİ DÜŞÜNÜLDÜ
+
+Dairemizin 30/05/2018 gün, 2017/3916 esas ve 2018/4597 karar sayılı bozma ilamında düzeltilecek bir husus bulunmadığı ve Bölge Adliye Mahkemesi direnme kararının yerinde olmadığı anlaşıldığından, 6763 sayılı Kanun'un 43. maddesi ile değişik 6100 sayılı HMK'nun 373. maddesinin 5. fıkrası gereğince dosyanın temyiz incelemesi yapılmak üzere Yargıtay Hukuk Genel Kuruluna gönderilmesine 30/09/2019 gününde oy birliğiyle karar verildi.
