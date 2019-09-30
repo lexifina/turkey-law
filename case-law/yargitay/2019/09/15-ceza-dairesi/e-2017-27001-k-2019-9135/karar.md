@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/27001 E. , 2019/9135 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK 155/2, 62, 51, 52. maddeleri gereği mahkumiyet
+
+Sanık hakkında hizmet nedeniyle güveni kötüye kullanma suçundan Burhaniye Asliye Ceza Mahkemesi'nin 11/06/2013 tarih ve 2012/334 E, 2013/343 K. sayılı kararı ile 15.000 TL'nin aylık taksitler halinde 30 eşit taksitle tahsili kaydıyla hükmün açıklanmasının geri bırakılmasına karar verildiği, kararının kesinleşmesinden sonra infaz için kararın Cumhuriyet Başsavcılığı'na gönderildiği, gönderilen ihtarnameye rağmen sanığın yükümlülüğü yerine getirmemesi üzerine yapılan ihbarla geri bırakılan hüküm açıklanarak atılı suçtan sanığın mahkûmiyetine dair hüküm, katılanlar vekili ile mağdur .... vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; iddianamede her ne kadar sanığın hizmet nedeniyle güveni kötüye kullanma suçundan cezalandırılması talebi ile kamu davası açılmış ve bu suçtan mahkumiyet hükmü verilmiş olsa da, sanığın mağdur ...'nun vasisi olup, mağdura miras olarak kalan .... ilçesi .... Beldesi, 923 parselde bulunan taşınmazın satışı neticesinde mağdurun hissesine düşen 100.000 TL'nin sanığın hesabına yatırıldığı, sonrasında sanığın bu para ile .... ilçesi .... Beldesi, .... mevkii, 4442 parselde bulunan parseli satın alarak kızı .... adına tescil ettirdiği iddiası karşısında; vasiliğin TCK'nın 6/1-c maddesi kapsamında kamu görevi olması nedeniyle iddia konusu eylemin TCK'nın 247. maddesinde yer alan zimmet suçunu oluşturduğu anlaşıldığından,
+İddianamedeki anlatım ve nitelendirme, temyiz kapsamı ve Yargıtay Kanunu'nun Değişik 14. maddesi gereğince temyiz incelemesi Yüksek 5. Ceza Dairesi'nin görevi dahilinde olduğundan dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili daireye gönderilmesine, 30/09/2019 tarihinde oybirliğiyle karar verildi.
