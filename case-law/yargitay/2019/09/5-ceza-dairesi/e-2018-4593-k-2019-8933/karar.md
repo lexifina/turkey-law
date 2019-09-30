@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2018/4593 E. , 2019/8933 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Katılan Hazine vekilinin temyiz talebinin vekalet ücretine yönelik olduğu gözetilerek yapılan incelemede;
+Sanık müdafin 03/02/2015 tarihinde tefhim olunan hükmü, CMUK'nın 310. maddesinde öngörülen bir haftalık yasal süresi içerisinde 10/02/2015 günlü dilekçe ile temyiz etmiş olduğu anlaşılmakla, tebliğnamedeki temyiz isteminin reddi yönündeki görüşe iştirak edilmemiş, sanığın üzerine atılı suçu 5237 sayılı Yasanın 53/1-a maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği kabul edilmesine rağmen hakkında aynı Yasanın 53/5. maddesinin uygulanmaması aleyhe temyiz bulunmadığından bozma nedeni yapılmamış, gerekçeli karar başlığında hatalı olan suç tarihinin dosya kapsamına göre 09/11/2007 olarak mahallinde düzeltilmesi mümkün yazım hatası değerlendirilmiş, sanık hakkında hükmolunan kısa süreli hapis cezasının adli para cezasına çevrilmiş olup, seçenek tedbire çevrilmemiş olması karşısında, sanık hakkında TCK'nın 50/6. maddesinin uygulanma koşullarının oluşmadığının infaz aşamasında gözetilmesi mümkün görülmüş, yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Sanık hakkında mahkumiyet hükmü kurulmuş olması karşısında, kamu davasında kendisini vekille temsil ettiren katılan Hazine lehine Avukatlık Asgari Ücret Tarifesi gereğince vekalet ücretine hükmedilmemesi,
+Kanuna aykırı, katılan vekilinin ve sanık müdafin temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca hükmün BOZULMASINA, ancak bu cihetin yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesinin verdiği yetki uyarınca düzeltilmesi mümkün bulunduğundan hüküm fıkrasına "Katılan Hazine kendisini vekil ile temsil ettirdiğinden hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre takdir edilen 1.500,00 TL maktu vekalet ücretinin sanıktan alınarak katılan Hazineye verilmesine," ibaresi ilave edilmek suretiyle eleştirilen hususlar dışında sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA 30/09/2019 tarihinde oy birliğiyle karar verildi.
