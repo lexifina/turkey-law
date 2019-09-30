@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2019/14927 E. , 2019/11519 K.
+
+"İçtihat Metni" Banka veya kredi kartlarının kötüye kullanılması suçundan sanık ... hakkında 14.10.2008 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nın 245/1. madde ve fıkrası uyarınca mahkumiyetine dair; ERDEMLİ 1. Asliye Ceza Mahkemesinin 08.07.2015 gün ve 2015/361 esas, 2015/428 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+TCK.nın 245/1. maddesinde temel cezanın, hapis cezasının yanında adli para cezasını da içerdiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, lehe hükümlerin uygulanmadığına ilişkin ve yerinde görülmeyen temyiz itirazının reddiyle hükmün ONANMASINA, 30.09.2019 gününde oybirliğiyle karar verildi.
