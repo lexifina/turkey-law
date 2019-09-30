@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2019/10138 E. , 2019/11459 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+5271 sayılı Ceza Muhakemesi Kanunu'nun 232. maddesinin 2. fıkrasının (c) bendi uyarınca gerekçeli karar başlığında suçun işlendiği zaman diliminin yazılması gerekirken yazılmaması, mahallinde giderilebilir eksiklik olduğundan, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-Sanık hakkında CMUK'nun 326/son maddesi uyarınca kazanılmış hakka konu olan cezanın 10 ay hapis karşılığı 6.000,00 TL ve 80,00 TL adli para cezası cezası olduğu, infazın bu miktar üzerinden yapılmasına karar verilmesi gerekirken sanığın 6.000,00 TL ve 80,00 TL adli para cezası cezası ile cezalandırılmasına karar verilmesi,
+2-Önceki hüküm sanık tarafından temyiz edilmiş olduğundan lehe bozma sonrası yapılan yargılama giderlerinin sanığa yükletilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...'ın temyiz talebi bu bakımdan yerinde görüldüğünden, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı kanun'un 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkrasından "Ancak CMUK'nin 326/son ve CMK'nin 307/4 maddeleri gereğince daha önceki mahkumiyet hükmünü yalnızca sanık tarafından temyiz edilmesi nedeniyle sanığın 10 AY HAPİS VE 4 GÜN ADLİ PARA CEZASI İLE CEZALANDIRILMASINA, Sanığa verilen 4 günlük adli para cezasının sanığın sosyal ve ekonomik durumu göz önüne alınarak TCK nın 52/2.maddesi gereğince günlüğü takdiren 20,00 TL den adli para cezasına çevrilerek sanığın 80.00 TL ADLİ PARA CEZASI İLE CEZALANDIRILMASINA" cümlelerinin çıkarılarak yerlerine "CMUK'nun 326/son maddesi uyarınca kazanılmış hak nedeniyle sanık hakkında hükmolunan 1 YIL 3 AY HAPİS CEZASININ 6.000,00 TL ve 80,00 TL ADLİ PARA CEZASI ÜZERİNDEN İNFAZINA" cümlesinin eklenmesi ve hüküm fıkrasından bozma sonrası yargılama giderlerinin sanıktan tahsiline ilişkin kısmın çıkarılması suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 30/09/2019 tarihinde oy birliğiyle karar verildi.
