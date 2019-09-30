@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2017/12331 E. , 2019/6787 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1-Suç tarihinde şüphe üzerine durdurulan sanığın, kolluk görevlilerine üzerinde kendisine ait fotoğraf bulunan katılan adına düzenlenmiş sahte nüfus cüzdanını ibraz etmek suretiyle resmi belgede sahtecilik suçunu işlediğinin iddia ve kabul olunduğu olayda; ayrıntıları Yargıtay Ceza Genel Kurulu‘nun 14.10.2003 tarihli ve 232-250 sayılı, 09.10.2012 tarihli 2011/8-335 Esas ve 2012/1804 Karar sayılı kararlarında da açıklandığı üzere, sahtecilik suçunun oluşabilmesi için belgenin nesnel olarak aldatıcılık yeteneğinin bulunması ve aldatma keyfiyetinin belgeden objektif olarak anlaşılması gerektiği, muhatabın hatasından, dikkatsizlik veya özensizliğinden kaynaklanan fiili iğfalin, aldatma yeteneğinin varlığını göstermeyeceği cihetle; dosyada aslı bulunan suça konu sürücü belgesi üzerinde Heyetimizce yapılan gözlemde, belge üzerindeki fotoğrafın yeri ile uyum sağlamadığının, fotoğraf üzerinde soğuk mühür izinin olmadığının ve fotoğrafın belgeye sonradan yapıştırıldığının anlaşılması karşısında, suça konu belgenin mevcut haliyle aldatma niteliğinin bulunmadığı, bu nedenle suçun yasal unsurlarının oluşmadığı ve sanığın beraatine karar verilmesi gerektiği gözetilmeden yazılı şekilde mahkûmiyet hükmü kurulması,
+2-Kabule göre de;
+a)5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın, Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+b)Adli Emanetin 2013/13018 sırasında kayıtlı suça konu sürücü belgesinin akıbeti hakkında herhangi bir karar verilmesi,
+c)Yargılama gideri olarak hesaplanan 16 TL'nin, 5271 sayılı CMK'nin 324/4. maddesine 02.07.2012 tarihli ve 6352 sayılı Kanun'un 100. maddesiyle eklenen “Devlete ait yargılama giderlerinin 21.7.1953 tarihli ve 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutarlardan az olması halinde, bu giderin Devlet Hazinesine yüklenmesine karar verilir.” hükmü gereğince, terkin edilecek miktar olan 20,00 TL'nin altında kalması nedeniyle, hazine yerine sanığa yükletilmesine karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca istem gibi BOZULMASINA, 30.09.2019 tarihinde oy birliğiyle karar verildi.
