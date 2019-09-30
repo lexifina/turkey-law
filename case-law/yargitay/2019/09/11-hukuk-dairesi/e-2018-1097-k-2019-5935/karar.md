@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2018/1097 E. , 2019/5935 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada İstanbul 1. Asliye Ticaret Mahkemesi'nce verilen 10/12/2015 gün ve 2014/1002 - 2015/714 sayılı kararı onayan Daire'nin 11/12/2017 gün ve 2016/12844 - 2017/7063 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, tarafların dava dışı Secan Dekorasyon Tic. Ltd. Şti.’nin %50 pay sahibi ve münferiden şirketi müdür sıfatıyla temsil ve ilzama yetkili olduklarını, bu yetkilerinin 07.12.2001 tarihinde sona erdiğini, yetkisi olmadığı halde davalının şirketin merkezini taşıdığını, şirketin mallarını sonradan kurduğu ve ortağı bulunduğu şirkete cüz'i bir kârla aktardığını, diğer mallarını da başka şirketlere piyasa değerlerinin çok altında sattığını, satım bedelleri ile KDV'lerini zimmetine geçirdiğini, şirketin fesih ve tasfiyesine karar verilmesi istemli dava açıldığını, demirbaşlarının da davalı tarafından elden çıkarıldığını, içinin boşaltıldığını ileri sürerek ve ıslahla birlikte 335.376 TL'nin 28.03.2003 tarihinden itibaren ticari avans faiziyle birlikte davalıdan tahsili ile şirkete verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılamaya göre, 104.950 TL davalı yedinde bulunan para ve 230.246 TL stok zararı olmak üzere toplam 335.376 TL'nin 28.03.2003 tarihinden itibaren işleyecek değişen oranlardaki avans faiziyle birlikte davalıdan alınarak Tasfiye Halinde Secam Dekorasyon Ltd. Şti.'ye ödenmesine dair verilen kararın taraf vekillerince temyiz edilmesi üzerine karar Dairemizce onanmıştır.
+Davalı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 17,70 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 389,49 TL para cezasının karar düzeltilmesini isteyen davalıdan alınarak Hazine'ye gelir kaydedilmesine, 30/09/2019 tarihinde oybirliğiyle karar verildi.Başkan
