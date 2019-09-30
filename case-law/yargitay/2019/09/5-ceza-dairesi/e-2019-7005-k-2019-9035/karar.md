@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2019/7005 E. , 2019/9035 K.
+
+"İçtihat Metni"
+Cumhurbaşkanına hakaret, görevi yaptırmamak için direnme, kamu görevlisine karşı görevinden dolayı hakaret suçlarından sanık ... hakkında yapılan yargılaması sırasında; Silvan Asliye Ceza Mahkemesiyle Mersin 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Silvan Asliye Ceza Mahkemesinin 2018/25 Esas sayılı davası ile Mersin 4. Asliye Ceza Mahkemesinin 2017/300 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın Silvan Asliye Ceza Mahkemesinin 2018/25 E. sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 30/09/2019 tarihinde oy birliğiyle karar verildi.
