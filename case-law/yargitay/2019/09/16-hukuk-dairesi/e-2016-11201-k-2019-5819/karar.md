@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/11201 E. , 2019/5819 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "yapılan araştırma ve incelemenin yetersiz olduğu belirtilerek, taşınmazın başında yeniden keşif yapılarak, yerel bilirkişi ve taraf tanıklarına taşınmazın ilk olarak kim tarafından kullanıldığı, kimden kime nasıl intikal ettiği, kimin kullanımında olduğunun somut şekilde açıklattırılması, beyanları arasında çelişki bulunduğu takdirde HMK'nın 261. maddesi uyarınca yüzleştirilmek suretiyle aykırılıkların giderilmesi, bundan sonra iddia ve savunma çerçevesinde toplanan tüm deliller birlikte değerlendirilerek sonucuna göre karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda, davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 30.09.2019 gününde oybirliği ile karar verildi.
