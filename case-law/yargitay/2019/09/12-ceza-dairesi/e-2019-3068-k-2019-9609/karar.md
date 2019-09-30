@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/3068 E. , 2019/9609 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesi maddesi uyarınca hükmün açıklanmasıyla TCK'nın 179/3-2, 62/1, 50/1-a-3, 52/2. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, Türk Ceza Kanununun 179/2-3, 62/1, 50/1-a-3, 52/2. maddeleri gereğince 1.000 TL adli para cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair İncirliova (Kapatılan) Sulh Ceza Mahkemesinin 18/10/2010 tarihli ve 2009/444 esas, 2010/113 sayılı kararının 21/12/2010 tarihinde kesinleşmesini müteakip sanığın denetim süresi içerisinde 14/12/2014 tarihinde kasten yaralama suçunu işlediği ve Germencik Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 19/12/2014 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Aydın 5. Asliye Ceza Mahkemenin 08/03/2016 tarihli ve 2015/272 esas, 2016/208 sayılı kararını kapsayan dosya incelendi.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin herhangi bir sebebe dayanmayan temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 30.09.2019 tarihinde oybirliğiyle karar verildi.
