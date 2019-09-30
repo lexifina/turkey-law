@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2019/7028 E. , 2019/9038 K.
+
+"İçtihat Metni"
+Resmi belgenin düzenlenmesinde yalan beyan suçundan sanık ... hakkında yapılan yargılama sırasında; Erzurum 6. Asliye Ceza Mahkemesiyle Çanakkale 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Erzurum 6. Asliye Ceza Mahkemesinin 2019/598 Esas sayılı davası ile Çanakkale 2. Asliye Ceza Mahkemesinin 2019/304 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın Çanakkale 2. Asliye Ceza Mahkemesinin 2019/304 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 30/09/2019 tarihinde oy birliğiyle karar verildi.
