@@ -1,0 +1,8 @@
+19. Hukuk Dairesi 2019/2467 E. , 2019/4546 K.
+
+"İçtihat Metni"
+Davacı ... Filtre San. ve Tic. Turz. Ltd. Şti. ile davalılar 1-... 2- ... vek. Av. ... 3- ... Makine ve Filitre İmalat San. arasındaki itirazın iptali davası hakkında... Asliye Ticaret Mahkemesi'nden verilen 2017/65 esas ve 2017/259 karar sayılı ve 30.05.2017 tarihli hükmün davalılar vekilince temyizi üzerine dosya incelendi, gereği görüşüldü.
+
+- K A R A R -
+
+Yerel mahkemece verilen gerekçeli kararın vekille temsil edilen davacı şirketin vekili yerine şirketin ... ilindeki adresine Tebligat Kanunu’nun 35. maddeye göre tebliği üzerine dosya Dairemizin 18/10/2018 tarihli ilamıyla, gerekçeli karar ile temyiz dilekçesinin davacı vekiline tebliği için geri çevrilmiştir. Davacı vekilinin vefat ettiğinin anlaşılması üzerine mahkemece, davacı asilin ... Ticaret Sicil Müdürlüğü’nden bildirilen ... ilindeki adresine gerekçeli karar tekrar Tebligat Kanunu’nun 35. maddesi uyarınca tebliğ edilmiştir. Dosyada, dava dilekçesi ekinde yer alan ... Ticaret Sicil Müdürlüğü’ne ait 30/01/2012 tarihli Ticaret Sicil Memurluğu yazısında, davacı şirketin adresinin, Tebligat Kanununun 35. maddesi uyarınca bahsekonu tebligatların yapıldığı “... nolu Belediye İşhanı Kat:2 No:128 İskenderun/... adresinden “... -... adresine taşındığı belirtilmiş olup, mahkemece davacı şirketin ... Ticaret Sicil Müdürlüğü’nden son ikamet adresinin araştırılarak Tebligat Kanunu hükümleri uyarınca gerekçeli karar ve davalılar vekili temyiz dilekçesinin usulüne uygun tebliği ile temyiz süresi beklenildikten sonra dosyanın Dairemize gönderilmesi için mahal mahkemesine GERİ ÇEVRİLMESİNE, 30/09/2019 gününde oybirliğiyle karar verildi.
