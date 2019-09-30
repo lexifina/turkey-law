@@ -1,0 +1,19 @@
+19. Ceza Dairesi 2019/30866 E. , 2019/11846 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararların niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+I)Sanık ... hakkında kurulan mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde;
+Yükletilen suçun sanık tarafından işlendiğinin kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve Kanun’da öngörülen suç tipine uyduğu,
+Anlaşılmış ve ileri sürülen başkaca temyiz nedenleri yerinde görülmediği gibi hükmü etkileyecek oranda hukuka aykırılığa da rastlanmamıştır.
+Ancak,
+Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nin 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden hükmün BOZULMASINA, bu aykırılık yeniden yargılama yapılmasına gerek olmaksızın düzeltilebilir nitelikte olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 322. maddesi uyarınca hükümden TCK’nin 53. maddesinin uygulanmasına ilişkin fıkranın çıkartılıp, yerine ''24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı iptal kararı da gözetilerek, kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak, TCK’nin 53. maddesinin uygulanmasına," fıkrasının yazılması suretiyle başkaca yönleri kanuna uygun bulunan hükmün, tebliğnameye uygun olarak DÜZELTİLEREK ONANMASINA,
+II)Sanık ... hakkında kurulan mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde;
+Sanığın sevk ve idaresinde bulunan araçtan indirilirken yakalanan gümrük kaçağı sigaralara ilişkin olayda sanık ...'in alınan savunmasında taksici olarak çalıştığını, diğer sanık ...'i müşteri olarak taksiye aldığını, sanığın beraberinde getirdiği bagajında kaçak sigara olduğunu bilmediğini, sanığı hiç tanımadığını beyan etmesi ve diğer sanık ...'ın sanığın bu ifadesini doğrular nitelikte sanık ...'e poşetlerde çay olduğunu söylemesi ve birbirlerini tanımadıklarını ifade etmesi ile sigaraların kendisine ait olduğunu ikrar etmesi ayrıca dosya kapsamında yer alan 04.09.2012 olay tutanağınında da "... plaka sayılı araç içerisinde siyah renkli poşetlerin indirildiğinin görülmesi üzerine...şahıslara poşetlerin içinde ne olduğu sorulduğunda ... isimli şahıs biz görevlilere hitaben bu poşetlerin kendisine ait olduğu ve içinde gümrük kaçağı sigaralar olduğunu beyan etmesi üzerine..." şeklinde düzenlendiğinin anlaşılması karşısında, suç işleme kastıyla hareket ettiği her türlü kuşkudan uzak şekilde tespit edilemeyen sanığın beraati yerine mahkumiyetine karar verilmesi,
+Kanuna aykırı ve sanık müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKMÜN, tebliğnameye uygun olarak 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 30/09/2019 tarihinde oy birliğiyle karar verildi.
