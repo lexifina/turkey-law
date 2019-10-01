@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2018/2443 E. , 2019/15171 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 4. Hukuk Dairesince istinaf isteminin kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 4. Hukuk Dairesince, karar başlığındaki taraf isimlerinin HMK'nun 353/1-b-2 maddesi uyarınca düzeltilmesine ilişkin hüküm davacı idare vekili tarafından temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; tarım arazisi niteliğindeki ... ilçesi ... köyü 137 ada 88 parsel sayılı taşınmazın zemininin 2942 sayılı Kamulaştırma Kanununun 11/1-f maddesi uyarınca olduğu gibi kullanılması halinde getireceği net geliri üzerinden bilimsel yolla değerinin tespit edilmesine, üzerinde bulunan yapılara ise aynı Kanunun 11/1-h maddesi uyarınca resmi birim fiyatları esas alınıp yıpranma payı düşülerek değer biçilmesine ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-2 maddesi uyarınca taraf isimlerinin düzeltilmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Davacı idarenin dava dilekçesinde taşınmazın davalı adına olan tapu kaydının iptali ile idare adına tesciline karar verilmesini talep ettiği gözetildiğinde taşınmazın tapu kaydının davacı idare lehine terkin edilmesi,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+... Bölge Adliye Mahkemesi 4. Hukuk Dairesinin gerekçeli kararının 3 nolu bendinin hükümden çıkartılmasına, yerine (Dava konusu ... İli, ... İlçesi, ... Köyü, 137 ada 88 parsel sayılı taşınmazın tapu kaydının iptali ile Davacı ... adına TAPUYA KAYIT VE TESCİLİNE,) ibaresinin yazılmasına,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, peşin alınan harçların istenildiğinde iadesine, 01/10/2019 gününde oybirliğiyle karar verildi.
