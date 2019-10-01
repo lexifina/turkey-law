@@ -1,0 +1,17 @@
+17. Hukuk Dairesi 2016/20383 E. , 2019/8763 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki trafik kazası nedeniyle maddi ve manevi tazminat davası üzerine yapılan yargılama sonunda, kararda yazılı nedenlerle davanın kısmen kabulüne ilişkin verilen hüküm, davalılar Süleyman ve İbrahim vekili tarafından yasal süresi içerisinden temyiz edilmekle dosya incelendi, gereği düşünüldü;
+-K A R A R-
+Davacı vekili dava dilekçesinde, davalı sürücü ... kusuru ile meydana gelen kazada otobüste yolcu olan müvekkilinin yaralandığını belirterek, 7.500,00 TL maddi 7.500,00 TL manevi tazminatın davalılardan tahsilini talep etmiş, maddi tazminat talebini dava devam ederken ıslahla 10.748,80 TL'ye arttırmıştır.
+Davalı vekilleri davanın reddini savunmuşlardır.
+Mahkemece 10.748,80 TL maddi, 3.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmiş; hüküm, davalılar İbrahim ve Süleyman vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde bir usulsüzlük bulunmamasına göre, davalılar vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkindir.
+Davacı, davaya konu kazadaki yaralanması nedeniyle uğradığı işgöremezlik zararının tazminini talep etmiş; davacının işgöremezlik süresi ile oranının belirlenmesi bakımından Adli Tıp 3. İhtisas Kurulu'ndan alınan raporla, davacının sürekli maluliyetinin bulunmadığı ve kazadan
+sonraki 9 aylık iyileşme süresi için de % 100 oranında işgöremez olduğu yönünde görüş bildirilmiş; hükme esas alınan hesap bilirkişi raporunda ise, 6 aylık geçici işgöremezlik süresi için 10.748,80 TL tazminat hesaplanmıştır.
+Davalılar ... ve ..., davacının geçici iş göremezliğinden SGK'nın sorumlu olduğunu belirtmiş, mahkemece davacının geçici iş göremezlik döneminde çalışıp çalışmadığı ve SGK'dan maaş alıp almadığı araştırılmamıştır. Bu itibarla, geçici işgöremezlik tazminatı yönünden yapılan araştırma yetersizdir.
+Açıklanan vakıalar karşısında mahkemece; uzman bilirkişi heyeti raporuyla 9 aylık geçici işgöremezlik süresi tespit edilen davacının, kazadan sonraki 9 aylık süreçte davacının kazadan sonra fiilen çalışıp çalışmadığı ve çalışmaya başladığı tarihin ne olduğu, davacıya kazadan sonraki 9 aylık süreçte maaş ödemesi yapılıp yapılmadığı, kazadan önce aldığı ancak kaza nedeniyle alamadığı maaşı dışında ek ödemeler bulunup bulunmadığı ile miktarının sorulması; anılan hususların tespitinden sonra, gerekirse rapor düzenleyen bilirkişiden ek hesap raporu alınıp oluşacak sonuca göre karar verilmesi gerekirken, eksik incelemeyle, yazılı biçimde hüküm tesisi doğru görülmemiştir.
+3-Bozma ilamının kapsam ve şekline göre; davalılar vekilinin, sair temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ; Yukarıda 1 nolu bentte açıklanan nedenlerle davalılar İbrahim ve Süleyman vekilinin sair temyiz itirazlarının reddi, 2 nolu bentte açıklanan nedenlerle davalı ... ve İbrahim vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, 3 nolu bentte açıklanan nedenlerle davalı ... ve ... vekilinin sair temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde temyiz eden davalılar ... ve ...'na geri verilmesine 01.10.2019 gününde oybirliğiyle karar verildi.
