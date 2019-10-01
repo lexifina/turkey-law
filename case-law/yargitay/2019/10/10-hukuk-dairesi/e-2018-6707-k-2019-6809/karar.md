@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2018/6707 E. , 2019/6809 K.
+
+"İçtihat Metni" ... adına Av. ... ile SGK Başkanlığı adına Av. ... arasındaki dava hakkında Denizli 4. Mahkemesinden verilen 28.11.2017 günlü ve 2016/377-2017/285 sayılı kararın davalı Kurum avukatı tarafından istinaf yoluna başvurulması üzerine Antalya Bölge Adliye Mahkemesi 9. Hukuk Dairesinin 04.10.2018 gün ve 2018/686-2018/1989 sayılı hükmü ile istinaf isteminin esastan reddine dair verilmiş olan kararın temyizen incelenmesi davalı Kurum avukatı tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+
+Dosya arasından kurumca yaşlılık aylığı tahsisi yapıldığı anlaşılan davacı hakkında tahsis dosyası içerisindeki tüm verilerin, özellikle davacının 21.09.2016 tarihli tahsis talebinin onaylı ve okunaklı örneğinin Kurumdan celbi ile dosya arasına alındıktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderildikten sonra incelenmesine, 01.10.2019 gününde oy birliği ile karar verildi.
