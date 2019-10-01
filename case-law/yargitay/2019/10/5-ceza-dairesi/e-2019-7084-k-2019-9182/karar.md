@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2019/7084 E. , 2019/9182 K.
+
+"İçtihat Metni"
+
+Türkiye Cumhuriyeti Hükümetini ortadan kaldırmaya veya görevini yapmasını engellemeye teşebbüs etme ve silahlı terör örgütüne üye olma suçlarından sanık ... hakkında yapılan yargılama sırasında; Mersin 2. Ağır Ceza Mahkemesiyle İstanbul 13. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında suç tarihleri ile olayların farklı olması nedeniyle dosyaların birleştirilmesinde fiili ve hukuki yarar görülmediğinden, Mersin 2. Ağır Ceza Mahkemesinin 2019/214 Esas sayılı davası ile İstanbul 13. Ağır Ceza Mahkemesinin 2016/218 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, İstanbul 13. Ağır Ceza Mahkemesinin 17/07/2019 gün ve 2019/357 E. 2019/245 K. sayılı BİRLEŞTİRME KARARLARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/10/2019 tarihinde oy birliğiyle karar verildi.
