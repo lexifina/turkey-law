@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2018/7584 E. , 2019/9198 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : TCK 155/2 ,62, 52, 50 maddeleri gereğince mahkumiyet
+
+Hizmet nedeni ile güveni kötüye kullanma suçundan sanık hakkında verilen mahkumiyet hükmü sanık müdafi tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, katılan ...'e ait olup kiralama şirketi sahipleri diğer katılanlar .... ve ....'a kiralama işinde çalıştırması için kiralanan .... plakalı otoyu 20/07/2010 tarihinde aralarında yaptıkları araç kiralama sözleşmesi ile 3 günlüğüne kiraladığı, aracı teslim alarak ayrıldığı, bir daha sanığa ulaşılamadığı, aracın asıl sahibi olan katılan ...'in kira bedelleri kendisine ödenmeyince diğer katılanlara kendi beyanına göre Şubat 2011'de başvurduğu ve aracını en son kiralayan sanığın geri getirmediğini öğrendiği, araç iade edilmeyince 19/01/2012 tarihinde şikayette bulunduğu olayda; suça konu aracın sanığa ifa ettiği meslek veya hizmet dolayısıyla tevdi edilmediği, bu sebeple eylemin takibi şikayete tabi olan TCK'nın 155/1 maddesinde düzenlenen güveni kötüye kullanma suçunu oluşturduğu, katılan ...'in suçu Şubat 2011'de öğrenmesine rağmen 19/01/2012 havale tarihli dilekçe ile TCK'nın 73/1. maddesinde belirtilen altı aylık süre geçmekle şikayette bulunduğu anlaşılmakla, altı aylık yasal süre içerisinde şikayette bulunulmadığı gözetilmeden düşme kararı yerine yazılı şekilde eylemin vasfında da hata yapılarak hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğu kabulü ile TCK 155/2. maddesi gereği hüküm kurulması,
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 01/10/2019 tarihinde oybirliğiyle karar verildi.
