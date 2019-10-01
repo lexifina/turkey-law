@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/28909 E. , 2019/9252 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : TCK'nun 155/1, 62, 50/1-a, 52/2 ve 52/4 maddeleri mahkumiyet
+
+Güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelerek gereği düşünüldü;
+Sanığın belirli bir şekilde kullanmak için mağdur ...’den ödünç aldığı ... plaka sayılı 2011 model ... marka aracı mağdura iade etmeyerek güveni kötüye kullanma suçunu işlediğinin iddia edildiği somut olayda; sanık savunmasında mağdurun işyerinde çalıştığını belirtmesi, mağdur ...’nin kolluktaki ifadesinde yine sanığın işyeri çalışanı olduğunu belirtmesine rağmen sonraki ifadelerinde sanığın işyeri çalışanı olmadığını söylemesi karşısında, gerçeğin kuşkuya yer bırakmayacak şekilde ortaya çıkarılması bakımından, sanığın mağdurun işletmiş olduğu... Sistemleri adlı işyerinde çalışıp çalışmadığının araştırılması, söz konusu aracı teslim aldığı tarihte halen çalışıp çalışmadığı tespit edilmesi, aracı teslim aldığında işyeri çalışanı ise sanığın eyleminin hizmet nedeniyle güveni kötüye kullanma suçunu oluşturacağı gözetilmeksizin yazılı şekilde hüküm kurulması,
+Kabule göre de;
+Güveni kötüye kullanma suçu nedeniyle açılan kamu davası üzerine verilen hükümden sonra, 02/12/2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. maddelerinde düzenleme yapıldığı gözetilerek, yeni düzenlemeye göre dosyanın öncelikle bu madde hükmü doğrultusunda uzlaştırma işlemleri yapılmak üzere uzlaşma bürosuna gönderilerek, alınacak uzlaştırma raporu sonucuna göre karar verilmesi gerektiği gözetilmeden, yazılı şekilde sanık hakkında mahkumiyet hükmü verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, aynı kanunun 326/son maddesi gereğince ceza miktarı bakımından kazanılmış hakkın gözetilmesine, 01/10/2019 tarihinde oybirliğiyle karar verildi.
