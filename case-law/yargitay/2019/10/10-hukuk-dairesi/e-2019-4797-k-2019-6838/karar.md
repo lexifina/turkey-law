@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2019/4797 E. , 2019/6838 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... adına Av. ... 2-... İnş. ve San. A.Ş. adına Av. ... aralarındaki dava hakkında İstanbul 21. İş Mahkemesi'nden verilen 21.11.2017 günlü ve 2015/68-2017/245 sayılı hükmün, davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü;
+Davacı tarafından davalı işverene karşı İstanbul 3. İş Mahkemesinin 2013/174 Esasına kayden açılan işçilik alacağı davası olduğu, davanın sonuçlanıp sonuçlanmadığının araştırılarak varsa aslı ya da onaylı örneğinin mahkemesinden celbine, mevcut eksikliklerin ikmali ile eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 01.10.2019 gününde oybirliğiyle karar verildi.
