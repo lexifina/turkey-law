@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2019/290 E. , 2019/6835 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : Beraat
+
+Hakkında 2009 ve 2010 takvim yıllarında sahte fatura kullandığı iddiasıyla kamu davası açılan sanığın savunmasında; suçlamayı kabul etmeyerek faturaların sahte olmadığını, gerçek ticari ilişki karşılığında alındığını beyan etmesi karşısında, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından, sanığın kullandığı ve sahte olduğu iddia olunan faturaları düzenleyen şirket yetkilileri hakkında açılan dava dosyaları getirtilip incelenerek özetinin duruşma tutanağına geçirilmesi, bu davayı ilgilendiren ve sahtecilikle ilgili olan delillerin onaylı örneklerinin dava dosyasına konulması, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri, bedellerinin ödendiğine ilişkin ticari teamüle uygun kanıtlama yeteneği olan geçerli ödeme belgeleri ve satıcının kasasına ya da banka hesabına girip girmediğinin tespiti ile faturaları düzenleyen mükelleflerin yeterli üretimi, mal girişi ya da stoku olup olmadığı da araştırılıp, defter ve belgeler üzerinde karşılaştırmalı bilirkişi incelemesi yaptırılması ve toplanan tüm deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden, eksik araştırma ve inceleme ile beraat kararları verilmesi,
+Yasaya aykırı, katılan vekilinin temyizi bu nedenlerle yerinde görülmüş olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, 01.10.2019 tarihinde oy birliği ile karar verildi.
