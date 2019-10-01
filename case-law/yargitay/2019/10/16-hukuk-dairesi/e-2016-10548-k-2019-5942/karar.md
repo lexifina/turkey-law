@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/10548 E. , 2019/5942 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan 2631, 2632, 2698, 2771 ve 2772 parsel sayılı sırasıyla 26920, 2393, 790, 23860 ve 1900 metrekare yüzölçümündeki taşınmazlar, tapu kaydı, vergi kaydı, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... ve arkadaşları adına payları oranında tespit ve 27.04.1981 tarihinde tescil edilmiştir. Davacı ..., tapu kayıt maliki ...'in tapudaki hissesinin miras payından fazla olduğu iddiasına dayanarak 13.12.2013 tarihinde dava açmıştır. Mahkemece yapılan yargılama sonunda davanın hak düşürücü sürenin geçmiş olması nedeniyle reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve dava, tespit öncesi nedene dayalı olarak açılmış bulunduğuna göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 01.10.2019 gününde oybirliği ile karar verildi.
