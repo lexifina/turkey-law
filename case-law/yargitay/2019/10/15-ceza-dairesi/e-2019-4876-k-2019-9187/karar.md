@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2019/4876 E. , 2019/9187 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hizmet nedeni ile güveni kötüye kullanma
+HÜKÜM : Temyiz isteminin Reddi
+
+Sanık hakkında İzmir Bölge Adliye Mahkemesi 13.Ceza Dairesi’nce 18.03.2019 tarihinde verilen temyiz isteminin reddine dair ek karar 03.04.2019 tarihinde sanık tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanığın lehine olan delillerin toplanmadığına yönelik talebine dair yapılan incelemede;
+Sanık hakkında kurulan mahkumiyet hükmü yönünden hükmolunan cezanın türü ve miktarı gözönüne alındığında, 5271 sayılı CMK’nın 286/2-a,b maddeleri uyarınca, ilk derece mahkemesinden verilen beş yıl ve daha az hapis cezaları ile miktarı ne olursa olsun para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları ile ilk derece mahkemelerinden verilen beş yıl ve daha az hapis cezalarını arttırmayan bölge adliye mahkemesi kararlarının temyizi mümkün olmadığı anlaşılmakla, İzmir Bölge Adliye Mahkemesi 13. Ceza Dairesi’nin kabul ve uygulamasında isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin yerinde görülmeyen temyiz itirazlarının reddiyle 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Bölge Adliye Mahkemesi hükmüne yönelik temyiz isteminin ESASTAN REDDİNE, 01.10.2019 tarihinde oybirliğiyle karar verildi.
