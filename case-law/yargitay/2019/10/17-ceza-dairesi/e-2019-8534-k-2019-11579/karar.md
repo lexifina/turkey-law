@@ -1,0 +1,14 @@
+17. Ceza Dairesi 2019/8534 E. , 2019/11579 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçundan verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+Sanık temyiz dilekçesi ile birlikte yargılamanın yenilenmesi talebinde bulunmuş ise de; kesinleşmiş bir hükümle sonuçlanmış bir davada, CMK madde 311'de düzenlenen hükümlü lehine yargılamanın yenilenmesi yoluna gidilebileceği, temyize konu dosyanın kesinleşmediği anlaşılmakla, yapılan incelemede;
+A-Sanık hakkında mala zarar verme suçundan kurulan hükmün temyiz incelemesi neticesinde;
+14/04/2011 tarihinde yayınlanarak yürürlüğe giren 6217 sayılı Kanun'un 26. maddesi ile 5320 sayılı Kanuna eklenen ek 2. madde uyarınca doğrudan verilen 3.000,00 TL'ye kadar olan adli para cezalarından ibaret mahkumiyet hükümleri kesin olup, mala zarar verme suçundan dolayı tayin edilen 2.000,00 TL adli para cezasına ilişkin hükmün, cezanın türü ve miktarı itibarıyla temyizi mümkün bulunmadığından, 5320 sayılı Yasa'nın 8/1. maddesi aracılığı ile 1412 sayılı CMUK'nun 317. maddesi gereğince sanık ...’ın temyiz talebinin tebliğnameye uygun olarak REDDİNE,
+B-Sanık hakkında hırsızlık ve konut dokunulmazlığının ihlali suçlarından kurulan hükümlerin temyiz incelemesi neticesinde;
+1-Anayasanın 141. CMK'nın 34, 230, 289. maddeleri uyarınca mahkeme kararlarının Yargıtay denetimine olanak verecek şekilde açık ve gerekçeli olması ve gerekçe bölümünde mevcut delillerin tartışılması, değerlendirilmesi ve reddedilen veya delillendirme yönünden üstün tutulan, kabul edilen deliller ve nedenleri, delillerle sonuç arasında bağ kurulması, tüm bunların ışığında ulaşılan kanaat; sanığın suç oluşturduğu kabul edilen eylemi, bunun yasal unsurları ve nitelendirmesi, uygulanacak kanun maddesi ve CMK'nın 230. maddesinde belirtilen diğer unsurların bulunması gerektiği gözetilmeden, sanığın mahkumiyetine neden olan delillerin nelerden ibaret olduğu açıklanmadan ve bu delillerle sanık arasında bağlantı kurulmadan yetersiz gerekçe ile sanığın mahkumiyetine karar verilmesi,
+2-Kabul ve uygulamaya göre de; müştekilerin beyanına göre evin içinde sehpa üzerinde bulunan anahtar alınarak aracın çalındığı anlaşıldığından eylemin TCK’nın 142/2-d maddesinde düzenlenen suçu oluşturduğu gözetilmeden, aynı Yasa'nın 142/1-b maddesinden hüküm kurulması,
+Bozmayı gerektirmiş, sanık ...’ın temyiz nedeni bu itibarla yerinde görülmüş olduğundan hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, aleyhe temyiz bulunmadığından, yeniden hüküm kurulurken, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 326/son maddesi uyarınca sanığın kazanılmış hakkının saklı tutulmasına, 01.10.2019 tarihinde oy birliğiyle karar verildi.
