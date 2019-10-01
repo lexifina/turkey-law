@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/7065 E. , 2019/6816 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+HÜKÜM : Mahkumiyet
+
+1-Sanık hakkında 2008 ve 2009 takvim yıllarında sahte fatura kullanma suçunu işlediği iddiasıyla açılan kamu davasında; maddi gerçeğin kuşkuya yer vermeyecek şekilde tespit edilmesi bakımından; suç konusu faturaları düzenleyen şirketler ve mükellefler hakkında hazırlanmış vergi inceleme raporlarının ilgili vergi dairelerinden getirtilmesi; söz konusu şirketlerin yetkilileri ve mükellefler hakkında sahte fatura düzenleme suçundan dava açılmış olup olmadığının belirlenmesi, açılmış ise, dava dosyalarının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin dosya içine alınması; faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri, bedellerinin ödendiğine ilişkin ticari teamüle uygun kanıtlama yeteneği olan geçerli ödeme belgeleri ve satıcının kasasına ya da banka hesabına girip girmediğinin tespiti ile faturaları düzenleyen mükelleflerin yeterli üretimi, mal girişi ya da stoğu olup olmadığı da araştırılıp, karşılaştırmalı bilirkişi incelemesi yaptırılmasından sonra toplanan tüm deliller değerlendirilip, sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden eksik araştırma ile hüküm kurulması,
+2-Kabule göre de; 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 01.10.2019 tarihinde oy birliği ile karar verildi.
