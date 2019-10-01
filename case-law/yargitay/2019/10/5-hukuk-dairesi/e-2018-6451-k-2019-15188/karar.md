@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2018/6451 E. , 2019/15188 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın ... Organize Sanayi Bölgesi adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davalı vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 14. Hukuk Dairesince istinaf isteminin kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi, davalı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın ... Organize Sanayi Bölgesi adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı vekilince yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 14. Hukuk Dairesince harç yönünden kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca yeniden esas hakkında karar verilmesine ilişkin hüküm, davalı vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki ... ilçesi, ... mahallesi , 22405 ada 4 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun esastan retedilerek, hükmün; harca ilişkin olarak HMK'nun 353/1-b-2 maddesi uyarınca düzeltilmek suretiyle yeniden esas hakkında karar verilmesinde yöntem itibariyle bir isabetsizlik görülmemiştir. Ancak;
+1-Dava konusu taşınmazın, dosyada yeralan tapu defteri örneği ve ... Kaymakamlığı Tapu Müdürlüğünün tarihsiz 3767581 sayılı yazısına göre 23.741,59 m2 olduğu halde, takbis sistemine yanlış aktarılması neticesi alanının 23.471,59 m2 olarak kabulü ile sonuç itibariyle az bedele hükmedilmesi,
+Doğru olmadığı gibi;
+2- 7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince, bozma sonrası bankaya hak sahibi adına yatırılacak bedelde artış olması halinde bu kısım için; 7139 sayılı Kanun ile yapılan değişiklik hükümlerine göre işlem yapılması gerektiğinden.
+Hükmün yukarıda açıklanan gerekçelerle davalı vekilinin temyiz isteminin kabulü olduğundan ... Bölge Adliye Mahkemesi 14. Hukuk Dairesinin hükmünün açıklanan nedenlerle HMK’nın 371.maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 01/10/2019 gününde oybirliğiyle karar verildi.
