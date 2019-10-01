@@ -1,0 +1,16 @@
+3. Hukuk Dairesi 2018/2759 E. , 2019/7288 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki itirazın iptali davasının mahkemece yapılan yargılaması sonucunda, davanın kabulüne yönelik olarak verilen hükmün, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı; Boyabat İcra Müdürlüğünün 2014/1933 sayılı dosyası ile aleyhine başlatılan icra takibine davalının yasal süresi içerisinde haksız ve yersiz şekilde itiraz etmek suretiyle takibi durdurduğunu iddia ederek itirazın iptali ile takibin devamına, % 20'den aşağı olmamak üzere icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
+Davalı; görev ve yetki itirazında bulunmuş, esas yönünden ise takibin geçersiz bir alacaktan kaynaklandığı gerekçesiyle davanın reddini savunmuştur.
+Mahkemece; davanın kabulü ile, davalının Boyabat İcra Müdürlüğünün 2014/1933 sayılı dosyasına vaki itirazının iptali ile takibin devamına, 7.980,00 TL olan asıl alacağın %20'sine tekabül eden 1.596,00 TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm süresi içinde davalı tarafından temyiz edilmiştir.
+Dava; kira ilişkisinden kaynaklı itirazın iptali istemine ilişkindir.
+1-) 01.10.2011 tarihinde yürürlüğe giren 6100 Sayılı HMK'nun 4/1-a maddesine göre; kiralanan taşınmazların, 09.06.1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalarda "Sulh Hukuk Mahkemesi" görevlidir.
+Görevle ilgili düzenlemeler kamu düzenine ilişkin olup, taraflar ileri sürmese dahi yargılamanın her aşamasında re'sen gözetilir. Taraflar da yargılama bitinceye kadar görev itirazında bulunabilirler. Görev itirazı yapılmamış olsa bile re'sen mahkeme, ilk önce görevli olup olmadığını inceleyip karara bağlamalıdır.
+Somut olayda; uyuşmazlık kira ilişkisinden kaynaklanmakta olup, dava 05/11/2015 tarihinde açılmıştır. Dava tarihinde yürürlükte bulunan 6100 sayılı HMK'nın 4/1-a maddesi uyarınca, dava değerine bakılmaksızın davaya bakma görevi Sulh Hukuk Mahkemesi'ne aittir.
+Hal böyle olunca, mahkemece; uyuşmazlığın çözümünde Sulh Hukuk Mahkemesinin görevli olduğu gözetilerek, görevsizlik nedeniyle HMK'nın 114/1-c ve 115/2. maddeleri uyarınca davanın usulden reddine karar verilmesi gerekirken, bu husus göz ardı edilerek davanın esası hakkında hüküm kurulması usul ve yasaya aykırı olup, bozmayı gerektirmiştir.
+2- Bozma nedenine göre davalının sair temyiz itirazlarının incelenmesine bu aşamada gerek görülmemiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün HUMK'nun 428. maddesi gereğince BOZULMASINA, ikinci bentte açıklanan nedenle davalının sair temyiz itirazlarının incelenmesine bu aşamada yer olmadığına, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 01/10/2019 tarihinde oy birliğiyle karar verildi.
