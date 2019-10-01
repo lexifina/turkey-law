@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2019/9687 E. , 2019/11598 K.
+
+"İçtihat Metni" Parada sahtecilik suçundan sanık ... hakkında 22.04.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nın 197/1. madde ve fıkrası uyarınca mahkumiyetine dair; SAKARYA 2. Ağır Ceza Mahkemesinin 19.12.2017 gün ve 2017/47 esas, 2017/351 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafinin, eksik inceleme yapıldığına ve yeterli kesin delil bulunmadığına yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 01.10.2019 gününde oybirliğiyle karar verildi.
