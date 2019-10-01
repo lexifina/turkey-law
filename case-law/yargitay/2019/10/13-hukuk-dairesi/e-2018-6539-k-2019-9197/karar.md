@@ -1,0 +1,5 @@
+13. Hukuk Dairesi 2018/6539 E. , 2019/9197 K.
+
+"İçtihat Metni" ... vekili avukat ... ile 1-...A.Ş. vekili avukat ..., 2-... Otomotiv Yatırım ve Pazarlama A.Ş. vekili avukat ... aralarındaki dava hakkında ... 15. Tüketici Mahkemesinden verilen 21/06/2016 tarih ve 2015/1182-2016/1025 sayılı hükmün Dairemizin 20/09/2018 tarih ve 2016/27468-2018/8216 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde davalılar avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+KARAR
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve aynı kanunun 442.maddesi hükmünce 380,00 (üçyüzseksen) TL para cezası ile aşağıda dökümü yazılı 17,70 TL. kalan harcın davalı-Mercedes-benz Türk A.Ş.'ne, 17,70 TL kalan harcın ... Otomotiv Yatırım ve Pazarlama A.Ş.'ne yükletilmesine, 01/10/2019 gününde oybirliğiyle karar verildi.
