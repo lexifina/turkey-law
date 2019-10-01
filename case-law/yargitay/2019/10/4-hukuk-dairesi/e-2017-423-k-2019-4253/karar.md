@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2017/423 E. , 2019/4253 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 27/07/2015 gününde verilen dilekçe ile kişilik haklarının ihlali nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 21/06/2016 günlü kararın Yargıtayca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosya içeriğinden; vekaletnamesinde davadan feragat yetkisi bulunan davacı ... vekili Avukat ... ’in 20/09/2016 havale tarihli dilekçe ile davadan feragat ettiği anlaşılmıştır.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 307. ve devamı maddeleri uyarınca davadan feragat, hüküm kesinleşinceye kadar her zaman yapılabilecek olup; kesin hükmün sonuçlarını doğurmaktadır. Feragat, niteliği gereği karşı tarafın kabulüne bağlı olmayan tek taraflı irade beyanı ile davayı sonuçlandıran bir usul işlemidir. Temyiz aşamasında hüküm henüz kesinleşmemiş olduğundan, davadan feragat edilmesi de mümkündür. Bu aşamada feragat hakkında karar verme yetkisi yerel mahkemeye ait olduğuna göre, davacının davadan feragat beyanı hakkında bir karar verilmek üzere hükmün bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA, bozma nedenine göre davalı vekilinin temyiz itirazlarının bu aşamada incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 01/10/2019 gününde oy birliğiyle karar verildi.
