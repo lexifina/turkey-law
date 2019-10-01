@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/2258 E. , 2019/6848 K.
+
+"İçtihat Metni"... Başkanlığı adına Av. ... ile 1-... adına Av. ... 2- ... 3-... 4-... 5-... 6-... 7-... 8-... 9-... 10-... 11-... 12-... 13-... 14-... 15-... 16-... 17-... 18-... 19-... 20-... 21- ... 22-... 23-... 24-... 25-... 26-... aralarındaki dava hakkında Uşak 2. İş İş Mahkemesinden verilen 02/10/2014 günlü ve 2013/226 E. - 2014/379 K. sayılı hükmün, davalılardan ... ve ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+1-İnceleme konusu dava ile ilgili ceza dosyasının Uşak 1. Ağır Ceza Mahkemesi’nin 2009/435 Esas, 2014/740 Karar sayılı dosyası olduğu anlaşılmakla, söz konusu dosyanın mahkemesinden celbi ile iş bu dosyaya eklenmesinden,
+2-Temyiz yoluna başvuran Davalılardan ...'ün 08.03.2017 günlü adli yardım talebinin, kabul edildiğine dair temyiz formu ibaresi dikkate alınarak varsa adli yardıma ilişkin kabul kararının eklenmesinden sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 01/10/2019 gününde oybirliğiyle karar verildi.
