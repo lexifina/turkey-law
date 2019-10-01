@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2019/9257 E. , 2019/17320 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık ... hakkında müşteki Vasfiye'ye karşı kasten yaralama suçundan verilen mahkumiyet hükmüne yönelik sanığın temyiz talebinin incelenmesinde;
+Sanık hakkında 5237 sayılı TCK'nin 86/2, 53 maddeleri gereğince kamu davası açıldığı, söz konusu kasten yaralama suçunun 02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun ile 5271 sayılı CMK'nin 253. ve 254. maddelerinde yapılan değişiklikten önce de uzlaşma kapsamında bulunduğu, katılan ve sanığın 15.11.2014 tarihinde alınan beyanlarında, usulüne uygun şekilde yapılan uzlaşma teklifini kabul etmedikleri, düzenlemenin yürürlüğe girdiği tarihten önce usulüne uygun olarak yapılan uzlaşma tekliflerinin geçerli olduğu ve bu nedenle uzlaşma teklifi yapılmış ve kabul edilmemiş olan dosyalarda yeniden uzlaşma teklifi yapılmasına gerek bulunmadığı anlaşılmakla, tebliğnamedeki bozma görüşüne iştirak edilmemiştir.
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de; bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın yerinde görülmeyen temyiz sebeplerinin reddiyle hükmün isteme aykırı olarak ONANMASINA,
+2) Sanık ... hakkında müşteki Yusuf'a karşı kasten yaralama suçundan verilen mahkumiyet hükmüne yönelik sanığın temyiz talebinin incelenmesinde;
+a) Katılanın aşamalardaki anlatımları, bu anlatımları ile uyumlu doktor raporu ve mahkemenin kabulüne göre; sanık ... ile temyiz kapsamında olmayan sanık ...'ın birlikte hareket etmek sureti ile iştirak halinde katılanı silahtan sayılan levye ile kasten yaraladıklarının anlaşılması karşısında, sanık ...'in cezasında 5237 sayılı TCK'nin 86/3-e maddesine göre arttırım yapılmayarak eksik ceza tayin edilmesi,
+b) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerle 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme uygun olarak BOZULMASINA, ceza miktarı açısından CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınmasına, 01.10.2019 gününde oy birliğiyle karar verildi.
