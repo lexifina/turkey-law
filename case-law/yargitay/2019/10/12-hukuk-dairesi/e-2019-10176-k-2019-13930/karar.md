@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2019/10176 E. , 2019/13930 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi .... Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesi kararının dosyası Dairemize gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Borçlu şirketin icra mahkemesine başvurusunda, iflas erteleme davasında verilen tedbir kararı gereği takibin iptalini talep ettiği... 3. İcra Hukuk Mahkemesi’nin ...01.2017 tarih ve 2017/1E. - 2017/8 K. sayılı kararı ile şikayetin kabulüne, takibin borçlu şirket yönünden iptaline hükmedildiği, kararın alacaklı... T..A.Ş. tarafından istinaf edilmesi üzerine ... Bölge Adliye Mahkemesi .... Hukuk Dairesi’nin 01.06.2017 tarih ve 2017/854 E. - 2017/1105 K. sayılı kararı ile alacaklının istinaf başvurusunun esastan reddine hükmedildiği, karara karşı takip konusu alacağı temlik alan sıfatıyla... Varlık Yönetim A.Ş. tarafından temyiz yoluna başvurulduğu anlaşılmaktadır.
+Dairemizin ...06.2019 tarih ve 2018/1666 E. - 2019/10011 K. sayılı geri çevirme ilamı ile; mahkeme kararını temyiz eden temlik alacaklısı... Varlık Yönetim A.Ş.'den temlik sözleşmesinin okunaklı ve onaylı örneğinin temin edilerek gönderilmesi istenmiş, gönderilen ... 29. Noterliğinin 09/07/2019 tarih, 15706 yevmiye numaralı temlik sözleşmesi ve ekinde bulunan listede, şikayete konu...5. İcra Müdürlüğünün 2016/6119 Esas sayılı takip dosyasına rastlanılmamıştır.
+Hal böyle olunca,... Varlık Yönetim A.Ş.’nin takipte alacaklı sıfatı bulunmadığından mahkeme kararını temyiz hakkı bulunmadığı anlaşılmakla temyiz dilekçesinin sıfat yokluğu nedeni ile REDDİNE, 01/10/2019 gününde oybirliğiyle karar verildi.
