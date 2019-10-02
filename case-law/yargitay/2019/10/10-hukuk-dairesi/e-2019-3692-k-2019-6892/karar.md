@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2019/3692 E. , 2019/6892 K.
+
+"İçtihat Metni" ... adına Av. ... ile ... İmalat Montaj ve Tesisat A.Ş. adına Av. ... arasındaki dava hakkında İstanbul 22.İş Mahkemesi’nden verilen 26.03.2019 günlü ve 2018/488 E. 2019/96 K. sayılı hükmün, temyizen incelenmesi davalı vekili tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+İnceleme konusu davada; kurum sigortalısının vefatı hasebiyle, İstanbul İş Mahkemesi’nde açılan davanın kesinleştiği belirtilerek, kurumun kusur farkı alacağı olan 29.891,61 TL ve Selda için ödenene 6.693,84 TL'nin kusura isabet eden kısmı 5.020,38 TL'nin gelir onay ve fiili ödeme tarihlerinden itibaren işleyecek yasal faizi ile tahsili talep edilmiş olup; dosya kapsamında talepte belirtilen 6.693,84 TL'nin dayanağının mevcut olmadığı anlaşılmaktadır.
+Bu nedenle, talep edilen 6.693,84 TL'nin dayanağı belgeler ...’ndan sorularak istenmeli, celp edilecek belgelerle birlikte, iş bu dosyaya eklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 02.10.2019 gününde oybirliğiyle karar verildi.
