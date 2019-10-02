@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2017/12257 E. , 2019/6886 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Düşme
+Sanık hakkında ön ödeme nedeniyle verilen düşme hükmüne yönelik katılanın temyiz talebinin incelenmesi:
+Yargıtay Ceza Genel Kurulunun 31.12.2012 tarihli, 2011/3-222 esas ve 2012/5 karar sayılı kararı ile benzer nitelikteki kararlarında belirtildiği üzere; ön ödeme sonucu verilen düşme kararları da 5271 sayılı CMK'nin 223. maddesinde sayılan hükümlerden olup, düşme hükümlerinde temyiz edilebilirlik sınırı 5320 sayılı Kanun'un 8. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 305. maddesinin 2. fıkrasının 1. bendine göre ön ödemeye esas alınan miktarın temyiz edilebilirlik sınırı olarak kabul edilmesi; 14.04.2011 tarih ve 27905 sayılı Resmi Gazete'de yayımlanan 6217 sayılı Kanun'un 26. maddesi ile değişik 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'un geçici 2. maddesi uyarınca temyiz kesinlik sınırının 14.04.2011 tarihinden itibaren 3.000 TL'ye çıkartılmış olması nedeniyle, sanık hakkında 5809 sayılı Kanun'a muhalefet suçundan ön ödemeye esas alınan 1.237,50 TL'nin miktarı itibarıyla belirtilen kesinlik sınırının altında kaldığı anlaşıldığından, katılanın temyiz isteminin 5320 sayılı Kanun'un 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nin 317. maddesi gereğince REDDİNE, 02.10.2019 tarihinde oy birliğiyle karar verildi.
