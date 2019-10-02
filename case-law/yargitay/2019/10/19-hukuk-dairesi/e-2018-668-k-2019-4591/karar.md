@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2018/668 E. , 2019/4591 K.
+
+"İçtihat Metni"Davacı ... Tur Oto. Turizm Gıda Paz. Tic. Ltd. Şti. vek. Av.... ile davalı ... Oto Pazarlama ve Tic. A.Ş. vek. Av. ... Turgay Ertunç arasındaki tazminat davası hakkında Ankara 12. Asliye Ticaret Mahkemesi'nden verilen 2012/111 esas ve 2015/1013 karar sayılı ve 15.12.2015 tarihli hükmün bozulmasına ilişkin Dairemizin 2016/12128 esas ve 2017/6771 karar sayılı ve 10.10.2017 tarihli ilamına karşı davalı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- KARAR -
+Yargıtay ilamında belirtilen gerektirici sebeplere ve özellikle temyiz talebinde belirtilmeyen hususların karar düzeltme dilekçesinde belirtilmiş olmasına göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davalı vekilinin karar düzeltme isteminin REDDİNE, 17,70 TL harç ve takdiren 384.00 TL para cezasının karar düzeltme isteyen davalıdan alınarak Hazineye gelir kaydedilmesine, 02/10/2019 gününde oybirliğiyle karar verildi.
