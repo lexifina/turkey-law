@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2018/1339 E. , 2019/6074 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Çorlu 3. Asliye Hukuk Mahkemesi'nce verilen 27/01/2016 gün ve 2015/576 - 2016/21 sayılı kararı onayan Daire'nin 20/11/2017 gün ve 2016/4227 - 2017/6356 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin 19/01/1981 tarihinde ticaret siciline tescil edildiğini, ''Fırat'' ibaresinin 14/01/1982, ''Fırat Plastik'' ibaresinin ise 16/11/1998 tarihinden beri TPMK nezdinde müvekkili şirket adına marka olarak tescilli olduğunu, davalının müvekkili şirketin tanınmışlığından yararlanmak düşüncesi ile ''Fırat'' ibaresini şirket unvanı olarak tescil ettirdiğini, ''Fırat Plastik'' markasını da haksız olarak görsel, yazılı emtialar ve internet sitelerinde kullandığını ileri sürerek, davalının eyleminin haksız rekabet teşkil ettiğinin tespiti ile davalının ticaret unvanından ''FIRAT'' ibaresinin terkinine, FIRAT unvanının davalının ticaret unvanında kullanmasının önlenmesine, bu unvanın yer aldığı tanıtım malzemeleri ve ticari belgelerin kullanılmasının men'ine, silinebilenlerin silinmesine, silinemeyenlerin ise kullanılmasının önlenilmesine, müvekkili şirket adına marka olarak tescilli ''FIRAT PLASTİK'' markasının davalıya tanıtım malzemeleri, ticari belgelerde, görsel ve yazılı belgeler ve internet ortamında kullanılmasının men'ine, silinebilenlerin silinmesine, silinemeyenlerin ise kullanılmasının önlenilmesine, hükmün ilanına karar verilmesini talep etmiştir.
+Davalı davanın reddini savunmuştur.
+Mahkemece uyulan bozma ilamı sonrasında yapılan yargılamada iddia, savunma ve tüm dosya kapsamına göre davanın reddine dair karar davacı vekilinin temyizi üzerine Dairemizce onanmıştır.
+Davacı vekili bu kez karar düzeltme talebinde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 27,10 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 389,49 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine'ye gelir kaydedilmesine, 02/10/2019 tarihinde oybirliğiyle karar verildi.
