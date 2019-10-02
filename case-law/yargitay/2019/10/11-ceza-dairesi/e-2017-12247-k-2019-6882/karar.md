@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2017/12247 E. , 2019/6882 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+2797 sayılı Yargıtay Kanunu'nun 6545 sayılı Kanun ile değişik 14. maddesindeki “Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır. ” şeklindeki düzenleme, tebliğname tarihinde uygulanacak olan 26.02.2016 tarih ve 29636 sayılı Resmi Gazete’de yayımlanarak 01.03.2016 tarihinde yürürlüğe giren Yargıtay Büyük Genel Kurulu'nun işbölümüne ilişkin 12.02.2016 tarih ve 2016/1 sayılı kararının Yargıtay Ceza Daireleri İş Bölümü ortak hükümlerin 7. maddesinde bu hususun teyit edilmesi karşısında; sanıklar hakkında 5237 sayılı TCK’nin 204/1 ve 157. maddelerinden cezalandırılması istemi ile açılan davada mahkemenin 2013/173 esas numarası üzerinden yalnızca resmi belgede sahtecilik suçundan hüküm kurduğu, dolandırıcılık suçu yönünden hüküm kurmadığı; dolandırıcılık suçu bakımından açılan dosyanın tefrik edilerek 2014/5 esasına kaydının yapılarak incelemeye konu beraat hükmünün verildiği ve katılan vekili ile sanık müdafiinin dolandırıcılık suçu yönünden verilen bu hükmü temyiz ettikleri anlaşılmakla; iddianamedeki tavsife, hükmün konusuna, temyizin kapsamına, işbölümüne göre temyiz inceleme görevi Yüksek 15. Ceza Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmesine, 02.10.2019 tarihinde oy birliğiyle karar verildi.
