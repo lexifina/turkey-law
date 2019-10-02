@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2019/2474 E. , 2019/6011 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... İli Merkez ... Köyü'nde Kadastro Müdürlüğünce yapılan toplulaştırma işlemi sırasında, yüzölçümü hatası tespit edildiği gerekçesiyle 3402 sayılı Kadastro Kanunu'nun 41. maddesi uyarınca re'sen yapılan düzeltme işlemi neticesinde, ... Köyü çalışma alanında bulunan ve tapuda davalıların murisi ... ve ... adına 20.000 metrekare yüzölçümü ile kayıtlı olan 272 parsel sayılı taşınmazın yüzölçümünün 48.395,92 metrekare olarak düzeltilmesine karar verilmiştir. Davacı Hazine, düzeltmeye konu taşınmazın miktar fazlalığının Hazine adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda hak düşürücü sürenin geçtiği gerekçesiyle davanın reddine karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere göre, yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 02.10.2019 gününde oybirliği ile karar verildi.
