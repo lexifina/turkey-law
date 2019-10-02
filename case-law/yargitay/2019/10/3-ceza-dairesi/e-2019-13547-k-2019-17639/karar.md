@@ -1,0 +1,21 @@
+3. Ceza Dairesi 2019/13547 E. , 2019/17639 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık ... hakkında katılan ...'a yönelik kasten yaralama suçundan verilen mahkumiyet kararına yönelik temyiz sebeplerinin incelenmesinde;
+Hükmolunan adli para cezasının tür ve miktarı, 14.04.2011 tarihinde yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Kanun'un 26. maddesiyle 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkındaki Kanun'a eklenen geçici 2. maddesi uyarınca kesin nitelikte bulunduğundan, sanı ... müdafi ile katılan ... vekilinin temyiz isteminin 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi uyarınca REDDİNE,
+2) Sanıklar ... ve ... hakkında katılan ...'a yönelik tehdit suçundan verilen beraat kararlarına yönelik temyiz sebeplerinin incelenmesinde;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine ve gösterilen gerekçeye göre katılan vekilinin yerinde görülmeyen temyiz nedenlerinin reddiyle hükümlerin ONANMASINA,
+3) Sanık ... hakkında katılan ... ve ...'e yönelik kasten yaralama suçlarından verilen mahkumiyet kararlarına yönelik temyiz sebeplerinin incelenmesinde;
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas- 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de infaz aşamasında dikkate alınabileceğinden bu husus bozma nedeni olarak görülmemiştir.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık müdafi ile katılanlar vekilinin yerinde görülmeyen temyiz nedenlerinin reddiyle hükümlerin ONANMASINA,
+4) Sanık ... hakkında katılan ...'ye yönelik kasten yaralama suçundan verilen mahkumiyet kararına yönelik temyiz sebeplerinin incelenmesinde;
+a- Katılan hakkında düzenlene adli rapora göre; sanığın eylemi nedeniyle katılanın hem yaşamını tehlikeye sokan bir duruma hem de organlardan birinin işlevinin sürekli yitirilmesine neden olacak şekilde yaralandığı olayda, birden fazla nitelikli halin ( TCK'nin 87/1-d ve 87/2-b maddeleri) ihlali ile atılı suçu işleyen sanık hakkında, meydana gelen zararın ağırlığı dikkate alınarak, 5237 sayılı TCK'nin 86/1. maddesi gereğince temel cezaya hükmedilirken, TCK'nin 3. maddesindeki orantılılık ilkesi de gözetilerek hakkaniyete uygun ve sonuca etkili şekilde alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi,
+b- Katılandaki yaralanmanın hem yaşamını tehlikeye sokan bir duruma hem de organlardan birinin işlevinin sürekli yitirilmesine neden olduğu olayda, TCK'nin 87/1. Ve 2. fıkralarına giren bu durumda artık TCK'nin 87/2-b-son maddeleri uyarınca 2 kat arttım yapılması gerekirken, 1. fıkra kapsamında 1 kat arttırım yapılarak eksik ceza tayini,
+c- İddianamede talep edilmediği halde, sanığa 5271 sayılı CMK'nin 226. maddesi uyarınca ek savunma hakkı verilmeden, 5237 sayılı TCK'nin 87/1-son maddesinin sanık aleyhine uygulanmasına karar verilmesi suretiyle savunma hakkının kısıtlanması,
+d- Sanık hakkında tekerrüre esas alınan Antalya 18. Asliye Ceza Mahkemesinin 2009/12 Esas ve 2010/17 Karar sayılı ilamının hükmün açıklanmasının geri bırakılması kararı olduğu, bu kararın ise tekerrüre esas alınamayacağının gözetilmemesi,
+e) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafi ve katılan vekilinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 02.10.2019 gününde oy birliğiyle karar verildi.
