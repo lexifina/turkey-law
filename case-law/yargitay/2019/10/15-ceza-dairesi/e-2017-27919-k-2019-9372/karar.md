@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/27919 E. , 2019/9372 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Şirket veya kooperatif hakkında yanlış bilgi vermek
+HÜKÜM : Beraat (tüm sanıklar için ayrı ayrı)
+
+Sanıkların şirket veya kooperatif hakkında yanlış bilgi vermek suçundan beraatlerine ilişkin hüküm, katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Suç tarihi 27/06/2010 olmasına rağmen, hükümde 05/11/2006 olarak yazılması mahallinde düzeltilebilir maddi hata olarak kabul edilerek yapılan incelemede;
+Sanıkların kooperatifin yönetim kurulu üyeliği yaptıkları dönemler içerisinde yapılan genel kurul toplantılarında katılanlar tarafından kooperatif aleyhine açılan dava, borç miktarı gibi bilgileri genel kurul toplantı tutanaklarıyla üyelere bildirmedikleri ve bu suretle üzerlerine atılı suçları işlediklerinin iddia edildiği olayda; sanıkların savunmaları, katılanların beyanları ile dosya kapsamı ile dava konusu olayda meydana gelen ve katılanların maddi zararının bir alacak borç ilişkisinden kaynaklandığı, bütün sürecin adli merciler nezdinde gerçekleştiği, aleni olan bir durumda bilgi saklamanın söz konusu olmadığı, genel kurul toplantı tutanaklarına yansıtılmadığı iddia edilen bilginin, kanun maddesinin tanımında yer alan “... gerçeğe aykırı ...” niteliğini taşımadığı, kanun maddesi ile korunan hususun, kooperatif üyelerinin ve üye olma durumunda olan kişilerin yanlış ve gerçeğe aykırı bilgiler ile yanıltılmalarının önüne geçilmesi hali olduğu, bu nedenle atılı suç tipi unsurları gerçekleşmediği gerekçesi ile mahkemece verilen beraat hükümleri ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanlar vekilinin beraat hükmünün kanuna aykırı olduğuna, eylemin suç teşkil ettiğine ve hükmün gerekçesinin açıklanmadığına ilişkin temyiz itirazlarının reddiyle hükmün ONANMASINA, 02/10/2019 tarihinde oybirliğiyle karar verildi.
