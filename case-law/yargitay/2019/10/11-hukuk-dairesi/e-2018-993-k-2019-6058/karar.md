@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2018/993 E. , 2019/6058 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Bakırköy 2. Asliye Ticaret Mahkemesi'nce verilen 16/09/2015 gün ve 2014/718 - 2015/687 sayılı kararı onayan Daire'nin 18/12/2017 gün ve 2016/8899 - 2017/7338 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkili ile davalı gerçek şahısların davalı şirketin hem ortağı hemde yöneticileri olduğunu, müvekkilinin yokluğunda kendilerini müdür atadıklarını, buna ilişkin ortaklar kurulu kararının iptal edildiğini,müvekkilini müdürlükten uzaklaştırmak için ortaklar kurulu kararını aldıklarını, müvekkilinin iradesini sakatlayarak sermaye artışı yaptıklarını, kar dağıtımı yapılmadığını, şirketin mali ve hukuki durumu hakkında ise bilgi verilmediğini, şirket kaynaklarını kendilerine ve akrabalarına aktardıklarını iddia ederek davalı şirketin feshi ve tasfiyesine, tasfiye payının tahsiline, kabul edilmemesi halinde ise müvekkilinin ortaklıkdan ayrılmasına izin verilmesine, davacı hissesinin diğer hissedar davalılar tarafından reel değeri karşılığında satın alınmasına, hisse bedelinin esas sermayeyi aşan şirket mal varlığından ödenmesine, bu şekilde hisse bedelinin faizi ile tahsiline karar verilmesini talep etmiştir.
+Davalılar vekili, feshi ve tasfiye talebinin reddine, ortaklıktan davacının çıkartılması talebinin ise kabulüne karar verilmesini istemiştir.
+Mahkemece fesih talebinin reddine, davacının şirket ortaklığından çıkartılmasına, davacı hisselerinin rayiç bedeli olan 71,712,52 TL'nin davalı taraftan tahsiline dair verilen kararın davacı vekilince temyizi üzerine karar Dairemizce onanmıştır.
+Bu kez davacı vekili karar düzeltme talebinde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 17,70 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 389,49 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, 02/10/2019 tarihinde oybirliğiyle karar verildi.
