@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2018/7282 E. , 2019/6906 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+No : 2015/284-2018/847
+
+Dava, Kurum işleminin iptali, maluliyet tespiti ve tahsis istemine ilişkindir.
+Mahkemece, uyulan bozma ilamı sonrası davanın reddine karar verilmiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Mahkemece, uyulan bozma ilamı sonrası Adli Tıp 3. İhtisas Kurulu’ndan alınan raporun S.S.Yüksek Sağlık Kurulu raporuyla uyumlu olması dikkate alınarak, tüm dosya kapsamında maluliyet başlangıç tarihi belirlenmekle birlikte davanın reddine karar verildiği anlaşılmış ise de, söz konusu hüküm eksik araştırma ve incelemeye dayalıdır.
+506, 1479, 5510 sayılı Kanun hükümleri gereğince gelir/aylık bağlanmasına ilişkin davalarda, Kuruma başvuruda bulunulduğu tarih itibarıyla tümüyle oluşmayan tahsis koşullarının yargılama aşamasında gerçekleşmesi durumunda, özellikle, Anayasa’nın 141. maddesindeki, davaların en az giderle ve mümkün olan süratle sonuçlandırılmasının, yargının görevi olduğunu belirten hüküm, 6100 sayılı Kanunun “Usul ekonomisi ilkesi” başlıklı 30. maddesinde yer alan, hakimin, yargılamanın kabul edilebilir süre içinde ve düzenli bir biçimde yürütülmesini ve gereksiz gider yapılmamasını sağlamakla yükümlü olduğu yönündeki düzenleme, sosyal koruma, dayanışma, sosyal denkleştirme ve zorunluluk ilkelerine dayanan sosyal sigortalar, bireyin onuru ile kişiliğinin geliştirilmesi için kaçınılmaz ekonomik, sosyal ve kültürel hakların doyurulması temeline dayanan sosyal güvenlik hukukunun ilkeleri dikkate alındığında, bütün şartların yerine getirildiği tarihi izleyen ay başından itibaren gelire/aylığa hak kazanıldığının tespitine ilişkin hüküm kurulmalı, kuşkusuz, yargılama aşamasında gelir/aylık bağlama koşulları gerçekleşen sigortalı yönünden tahsis talep günü itibarıyla şartlar oluşmamakla, Kurumun dava açılmasına sebep olan herhangi bir haksız işleminin de bulunmadığı gözetilerek, yargılama giderleri buna göre değerlendirilmelidir.
+Belirtilen açıklamalar ışığında somut olaya dönüldüğünde, maluliyet başlangıç tarihi 26.02.2014 olan davacının maluliyet aylığı bağlanmasına ilişkin talebi yönünden 5510 sayılı Yasa’nın 25 ve devamı maddeleri kapsamında irdeleme ve araştırma yapılıp sonucuna göre hüküm kurulması gerekmektedir.
+Mahkemece, açıklanan maddi ve hukuki ilkeler gözetilmeksizin, eksik araştırma ve incelemeye dayalı olarak yazılı şekilde hüküm kurulması, usûl ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 02.10.2019 gününde oybirliğiyle karar verildi.
