@@ -1,0 +1,5 @@
+12. Hukuk Dairesi 2019/10358 E. , 2019/13982 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın dosyası Dairemize gönderilmiş olup, dava dosyası için düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+6100 Sayılı HMK'nun 366. maddesi göndermesiyle uygulanması gereken aynı Yasanın 344. maddesi uyarınca Bölge Adliye Mahkemesi kararını katılma yoluyla temyiz eden davalı ... vekiline gerekli harç ve tebliğ giderlerini yatırması için 1 haftalık kesin süre verilmesi, bu hususun temyiz edene meşruhatlı davetiye ile yazılı olarak bildirilmesi, verilen kesin süre içinde harç ve giderlerin tamamlanmaması halinde, Bölge Adliye Mahkemesi kararının davalı tarafından temyiz başvrusunun yapılmamış sayılmasına karar verilmesi için, gerekli işlemlerin yapılması konusunda dosyanın mahalline GERİ ÇEVRİLMESİNE, 02/10/2019 tarihinde oybirliği ile karar verildi.
