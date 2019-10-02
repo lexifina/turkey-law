@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2019/2944 E. , 2019/6891 K.
+
+"İçtihat Metni" ... adına Av. ... ile 1-... İnş.ve Tic.A.Ş. adına ... 2-... adına Av. ... arasındaki dava hakkında Antalya 2. İş Mahkemesi’nden verilen 21.06.2016 günlü ve 2015/319 E. - 2016/293 K. sayılı hükmün, temyizen incelenmesi davalılar vekili tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+İnceleme konusu davada; 29.12.2001 tarihinde meydana gelen iş kazası sonucu malul kalan sigortalıya ödenen ilk peşin değerli gelirin, iş göremezlik ödeneği ve tedavi masrafının bir kısmının Serik 1.Asliye Hukuk Mahkemesi 2007/291 E. 2008/97 K. sayılı karar ile hüküm altına alındığı, kararın kesinleşip kesinleşmediği dosya kapsamında anlaşılamamıştır.
+Bu nedenle, Serik 1.Asliye Hukuk Mahkemesi'nin 2007/291 Esas sayılı 2008/97 K. dava dosyası Mahkemesi'nden celp edilerek, şayet kesinleşmemiş ise kesinleştirilip iş bu dosyaya eklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 02.10.2019 gününde oybirliğiyle karar verildi.
