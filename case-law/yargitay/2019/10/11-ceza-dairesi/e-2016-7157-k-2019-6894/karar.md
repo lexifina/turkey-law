@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/7157 E. , 2019/6894 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belge gizleme
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında 2009 yılına ait defter ve belgeleri gizleme suçunu işlediği iddiası ile açılan kamu davasında; sanığın savunmasında “....Vergi müfettişi şirketin 2009 yılına ilişkin defter ve belgelerini teslim etmem için bana tebligat yaptı, ben bu tebligattan önce muhasebecimi değiştirdiğim için 2009 yılı defterlerinden bir tanesini kaybetmiştim, bulamadım, bu nedenle Vergi Müfettişine teslim edemedim, benim suç işleme kastım yoktur, teslim edemediğim defter yerine de bilgisayara kayıtlı hususları çıktı alıp, Vergi Müfettişine teslim etmiştim, teslim ettiğim bilgisayar çıktılarından da şirketin gelir-gider kayıtlarının bir birini tuttuğu görülüyordu...” şeklinde beyanda bulunması karşısında; gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından sanığın kendisinden istenen 2009 takvim yılına ait kaybolan tasdiksiz yevmiye defterinin bilgisayar çıktılarını inceleme için vergi müfettişine ibraz edip etmediği, defterdeki kayıtların diğer tasdikli defter kayıtları ve sanığın bildirimleri ile uyumlu olup olmadığının vergi denetmeninden sorularak sanığın suç kastı ile hareket edip etmediğinin tartışılması gerekirken eksik inceleme ile mahkumiyetine hükmolunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri yerinde görülmüş olduğundan, hükmün bu sebepten dolayı, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 02.10.2019 tarihinde oy birliğiyle karar verildi.
