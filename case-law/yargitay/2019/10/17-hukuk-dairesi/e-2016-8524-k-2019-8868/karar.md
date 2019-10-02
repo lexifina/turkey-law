@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2016/8524 E. , 2019/8868 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkında Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından verilen 16.02.2016 tarih, 2016/İHK-306 sayılı kararın davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Başvuran vekili, 06.01.2012 tarihinde davacı idaresindeki araç ile davalının trafik sigortacısı olduğu aracın çarpışması neticesinde meydana gelen kazada davacının yaralandığını, ceza yargılaması ile davalıya sigortalı araç sürücüsünün asli kusurlu olduğunun tespit edildiğini, davacının kaza sonucunda en az %8 çalışma gücü kaybına uğradığını, bu sebeple davacının geçici ve sürekli işgöremezlik zararına uğradığını beyanla, şimdilik 40.050,00 TL maddi tazminatın (geçici ve sürekli işgöremezlik) davalının temerrüt tarihinden itibaren avans faiziyle tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, kusur ve maluliyet raporu alınması gerektiğini beyanla davanın reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, iddia, savunma ve toplanan delillere göre; başvuranın talebinin kabulü ile 166.275,00 TL'nin 30.03.2015 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmiş, anılan karara karşı davacı vekili ve davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyetince; davalı vekilinin Uyuşmazlık hakem heyeti kararına yaptığı itirazın reddine, başvuran vekilinin Uyuşmazlık hakem heyeti kararına yaptığı itirazın kabulü ile yasal faizi ibaresinin karardan çıkarılarak avans faizi ibaresinin eklenmesi sureti ile kararın düzeltilmesine karar verilmiş, karar davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 8.435,24 TL kalan onama harcının temyiz eden davalıdan alınmasına, 02/10/2019 gününde oybirliğiyle karar verildi.
