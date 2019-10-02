@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/36195 E. , 2019/9333 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Basın ve yayın araçlarının sağladığı kolaylıktan faydalanmak suretiyle dolandırıcılık
+HÜKÜM : TCK'nın 158/1-g, 62, 53 maddeleri gereğince mahkumiyet
+
+Basın ve yayın araçlarının sağladığı kolaylıktan faydalanmak suretiyle dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılanın sahibinden.com isimli site üzerinden ikinci el fotoğraf makinası almak için sanıkla anlaştığı, sanığın TC kimlik ve hesap numarasını vererek katılandan fiyatın bir kısmı olan 300.00 TL yi yatırmasını istediği, katılanın da sanık adına kayıtlı hesaba parayı yatırdığı, sanığın bu parayı aynı gün eşi olan temyiz dışı sanık ...'ya ait hesaba aktardığı, bu suretle sanığın üzerine atılı dolandırıcılık suçunu işlediği iddia edilen olayda; sanığın savunması, katılan beyanı, banka yazıları, dekontlar ile dosya kapsamından, bilişim sistemlerinin aynı anda birçok kişiye ulaşmasındaki çabukluk ve sağladığı kolaylığa dayanarak "....com" adlı internet sitesinde emsallerine göre fiyatını da ucuz göstererek fotoğraf makinesi için ilan veren sanığın, bilişim sistemini araç olarak kullanmak suretiyle suçu işlediği anlaşılmakla, eylemin TCK'nun 158. maddesinin 1. fıkrasının (f) bendinde düzenlenmiş olan nitelikli dolandırıcılık suçunu oluşturacağı gözetilmeden sanık hakkında TCK'nın 158/1-g maddesi gereği hüküm kurulması suretiyle eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın verilen kararın usul ve yasaya aykırı olduğuna yönelik temyiz itirazının reddiyle hükmün ONANMASINA, 02/10/2019 tarihinde oybirliğiyle karar verildi.
