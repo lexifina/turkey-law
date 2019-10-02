@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2019/9452 E. , 2019/17551 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Katılandaki kemik kırığının hayat fonksiyonlarını orta (2.) derecede etkileyecek nitelikte olduğunun kabul edilmesine göre, 5237 sayılı TCK'nin 87/3. maddesinde kemik kırığının hayat fonksiyonlarındaki etkisine göre cezanın yarısına kadar artırılabileceğinin öngörülmesi, Adli Tıp kriterlerinde de kemik kırıklarının hayat fonksiyonlarını etkileme derecelerinin hafif (1. derece), orta (2. ve 3. derece) ve ağır (4., 5. ve 6. derece) olarak sınıflandırılması karşısında, 5237 sayılı TCK'nin 87/3. maddesi uyarınca kırığın hayat fonksiyonlarına etkisi dikkate alınarak yapılan (¼) arttırıma dair mahkemenin takdir ve değerlendirmesinde bir isabetsizlik görülmemiş tebliğnamedeki bozma görüşüne iştirak olunmamıştır.
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+Katılan ... hakkında Yatağan Devlet Hastanesi tarafından düzenlenen 03.08.2008 tarihli ilk raporda “burun üzerinde hematom ve deviasyon bulunduğunun” belirtildiği, Muğla Devlet Hastanesi KBB Uzmanı tarafından düzenlenen 06.08.2008 tarihli ikinci raporda burunda orta (2.) derece kırık olduğunun bildirildiği, sabit iz hususunun sorulmadığı, bu konuda raporda da bir detay yer almadığının anlaşılması karşısında, düzenlenen raporların Adli Tıp kriterlerine uygun olmayıp, hüküm kurmak için yetersiz olduğu gözetilmeden, katılana ait geçici ve kesin raporları ile yaralanmasına ilişkin tüm tıbbi evrakları en yakın Adli Tıp Kurumuna gönderilmek suretiyle özellikle yaralanmasının yüzünde sabit ize neden olup olmadığı ve basit tıbbi müdahale ile giderilip giderilemeyeceği hususlarını da içeren, 5237 sayılı TCK'nin 86. ve 87. maddelerinde belirlenen ölçütlere göre rapor alınması gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz istemi bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı BOZULMASINA, CMUK’un 326/son maddesi gereğince kazanılmış haklarının dikkate alınmasına, 02.10.2019 gününde oy birliğiyle karar verildi.
