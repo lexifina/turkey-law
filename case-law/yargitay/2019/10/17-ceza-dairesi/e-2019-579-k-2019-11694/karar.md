@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2019/579 E. , 2019/11694 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-29.09.2012 tarihli görgü ve tespit tutanağında, araçta kontak üzerinde hafif zorlama izlerinin olduğunun tespit edildiği anlaşılmakla; sanığın eyleminin aynı Yasa'nın 142/1-b maddesinde öngörülen suçu oluşturacağı gözetilmeden, aynı Yasa'nın 142/1-e maddesinden hüküm kurulması,
+2-Sanık hakkında mahkemece hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilirken, 5271 sayılı CMK'nun 231. maddesinde sayılan nesnel ve özel koşulların değerlendirilip buna ilişkin gerekçelerin gösterilmesi gerektiği, sanığın adli sicil kaydında daha önce kasıtlı suçtan mahkumiyetinin bulunmadığı, adli sicil kaydındaki ilamın hükmün açıklanmasının geri bırakılmasına ilişkin olduğu ve atılı suçun 6545 sayılı Kanun'un 72. maddesi ile değişik 5271 sayılı CMK'nun 231/8. maddesinin yürürlüğe girmesinden önce işlendiği, dolayısıyla hükmün açıklanmasının geri bırakılmasına karar verebilmek için aranan 5271 sayılı CMK'nun 231/6-a maddesinde gösterilen ''Kasıtlı suçtan mahkum olmama'' nesnel koşulunun bulunduğu, hırsızlık suçu nedeni ile meydana gelen zararın giderildiği, nesnel koşullardan olan mağdurun maddi zararının kalmadığı da gözetilerek, sanık hakkında 5271 sayılı CMK'nun 231. maddesinin 6. fıkrasının (b) bendinde belirtilen, ''Sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması'' öznel koşulunun da hükmolunan cezanın ertelenmesi gerekçesinde gerçekleştiğinin açıklanmış olması karşısında; sanık hakkında "Daha önceden hükmün açıklanmasının geri bırakılması kararı bulunduğundan hakkında CMK’nun 231. maddesinin uygulanmasına yer olmadığına'' biçimindeki yasal ve yeterli olmayan gerekçe ile hırsızlık suçundan kurulan hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+3-Suç tarihinin gerekçeli karar başlığında 14/09/2012 yerine, 19/02/2012 olarak yazılması suretiyle 5271 sayılı CMK'nun 232/2-c maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanık ...’ın temyiz sebepleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 02.10.2019 tarihinde oy birliğiyle karar verildi.
