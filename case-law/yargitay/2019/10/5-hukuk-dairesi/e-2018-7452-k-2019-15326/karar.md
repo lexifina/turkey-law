@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2018/7452 E. , 2019/15326 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 5.Hukuk Dairesince istinaf isteminin kabulü ile HMK'nun 353/1-b-3 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacılar vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin verilen karara karşı, davalı idare vekili tarafından yapılan istinaf başvurusunun kabulü ile ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince davanın 30 günlük hak düşürücü süre içerisinde açılmadığından bahisle ... 1. Asliye Hukuk Mahkemesinin 02.03.2017 tarih ve 2015/472 E.-2017/78 K. sayılı kararının kaldırılarak HMK'nun 353/1-b-3 maddesi uyarınca davanın usulden reddine karar verilmiş olup; hüküm, davacılar vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; ilk derece mahkemesince davanın kabulüne dair verilen karara karşı davalı idare vekilince yapılan istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince dosya üzerinde yapılan inceleme sonucunda; kamulaştırma işleminin usulüne uygun tebliğ edildiğinden davanın 30 günlük hak düşürücü süre içerisinde açılmadığından bahisle davalı idare vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesinin kararının kaldırılarak HMK'nun 353/1-b-3 maddesi uyarınca davanın reddine dair yeniden esas hakkında hüküm kurulmasında bir isabetsizlik görülmemiştir.
+Davacılar vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 02/10/2019 gününde karar düzeltme yolu kapalı olmak üzere kesin olarak oybirliğiyle karar verildi.
