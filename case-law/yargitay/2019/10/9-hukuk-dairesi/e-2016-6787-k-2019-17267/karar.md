@@ -1,0 +1,8 @@
+9. Hukuk Dairesi 2016/6787 E. , 2019/17267 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+YARGITAY KARARI
+1-)Davacının 30/06/2011-30/09/2011 tarihleri arasında hizmet döküm cetvelinde çalıştığı görünen alt işverenin ünvanının, işyeri adresinin, yetkililerinin, işyeri bilgilerinin, ...Hastanesi’nin / T.C. Sağlık Bakanlığı’nın alt işvereni olup olmadığının, varsa Sağlık Bakanlığı ile veya Hastane Başhekimliği ile olan ve belirtilen tarih aralığını kapsayan hizmet alım sözleşmesinin, belirtilen tarih aralığında ...Hastanesi’nin / Sağlık Bakanlığı’nın alt işverenini gösteren temizlik hizmetlerine esas hizmet alım sözleşmesinin SGK’ndan, taraflardan ve vekillerinden sorularak celbedilip dosya ile birlikte gönderilmesi,
+2-)UYAP sisteminde evrak listesi kısmında “taşra temyiz evrakı 21/01/2016 dosyasında gelen evrak” şeklinde kayıtlı olup, “Taranmamış evrak bilgileri” başlığı altında “brim evrak no: 968, evrakın onaylandığı tarih: 21/01/2016, havale tarihi: 21/01/2016 15:01:28, yeri: dosyasında, gönderen yer kişi: Av. ..., evrakın oluşturulma tarihi: 21/01/2016 15:02:50, gizlilik derecesi: null, türü: bilinmiyor, tipi: ..., kaydeden: AB181001” şeklinde açıklamalar içeren bir belge bulunmaktadır. Bu belgenin içeriği Uyap sisteminde mevcut değildir, fiziken de bu evraka dosyada rastlanmamıştır.
+Özellikle davalı ... Şirketi vekilinden ve davacı vekili ile davalı Bakanlık vekilinden bu evrak sorularak bu evrak hakkında yazılı olarak beyanlarının alınması ya da beyanları hakkında Mahkeme tarafından bir tutanak tutulaması ve bu evrak ile varsa her türlü eklerinin dosya kapsamına alınarak dosya ile birlikte gönderilmesi için dosyanın ilk derece Mahkemesi’ne GERİ ÇEVRİLMESİNE 03/10/2019 gününde oybirliği ile karar verildi.
