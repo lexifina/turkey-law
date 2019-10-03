@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2017/21263 E. , 2019/11798 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık ve kasten yaralama suçlarından sanık ... hakkında 01.06.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1, 5237 sayılı TCK.nın 86/1-2. maddeleri ve fıkraları uyarınca mahkumiyetine dair; İSTANBUL ANADOLU 16. Asliye Ceza Mahkemesinin 13.01.2015 gün ve 2014/343 esas, 2015/11 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Sanık ... hakkında iddianamede açıkça anlatılan olayın başlangıcında meydana geldiği iddia olunan, Okan'a karşı basit yaralama suçundan açılan davada zamanaşımı süresi içinde bir hüküm kurulması mümkün görülmüştür.
+6136 sayılı Kanuna muhalefet suçundan kurulan hükümde, temel gün adli para cezasının 30 günden az tayin edilemeyeceği gözetilmeden yazılı şekilde hüküm kurulması karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazının reddiyle hükümlerin ONANMASINA, 03.10.2019 gününde oybirliğiyle karar verildi.
