@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2018/6685 E. , 2019/6996 K.
+
+"İçtihat Metni"... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... aralarındaki dava hakkında Zonguldak 3. İş Mahkemesi'nden verilen 11.01.2018 günlü ve 2014/1071-2018/2 sayılı hükmün temyizen incelenmesi, taraf avukatları tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü;
+Dosyanın tetkikinde davanın Ödeme Emrinin İptali istemine ilişkin olduğu, ancak dosyada dava konusu ödeme emrinin tebliğ edildiği tarihin net olarak okunduğu bir belgenin bulunmadığı, kararda ve bilirkişi raporlarında ise değişik tarihlerin tebliğ tarihi kabul edildiği görülmekle, ödeme emrinin davacıya tebliğ edildiği tarihi gösterir belgelerin celbi ile dosyaya eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının yukarıda belirtilen noksanlıklar giderilip dosya geldikten sonra incelenmesine, 03.10.2019 gününde oybirliğiyle karar verildi.
