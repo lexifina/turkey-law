@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/8938 E. , 2019/6944 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri ibraz etmemek
+HÜKÜM : Beraat
+
+Kocasinan Vergi Dairesi Müdürlüğünün 140 031 5258 vergi kimlik numaralı müekellefi olan ... Ltd. Şti.'nin yetkilisi olan sanığın, şirketin 2008 takvim yılına ait yasal defter ve belgelerini usulüne uygun tebligata rağmen incelemeye ibraz etmediği iddiasıyla açılan kamu davasında; defter ve belgeleri saklama ve istendiğinde ibraz etme yükümlülüğünün sanığa ait olduğu, varlığı sabit olan 2008 takvim yılına ait belgelerin usulüne uygun tebligata rağmen mücbir sebep olmaksızın süresinde incelemeye ibraz edilmediği ve savunmanın kastı ortadan kaldıran bir nedene dayanmadığı, bu nedenle yüklenen suçun unsurları itibarıyla oluştuğu; ancak daha önce dava konusu edilen defter ve belgelerin incelenmek üzere yeniden istenmesinin yeni bir suç oluşturmayacağı dikkate alınarak, mükerrer yargılanmanın önlenmesi bakımından sanığın adli sicil kaydında yer alan Bakırköy 4. Asliye Ceza Mahkemesinin 24.01.2012 tarih ve 2010/244-2012/53 sayılı ilamına ilişkin dava dosyasının getirtilip incelenerek bu davayı ilgilendiren delillerin onaylı örneklerinin çıkartılıp dosya içerisine konulması, sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken eksik araştırma ve yetersiz gerekçe ile beraat hükmü kurulması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 03.10.2019 tarihinde oy birliğiyle karar verildi.
