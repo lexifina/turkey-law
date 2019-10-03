@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2018/5561 E. , 2019/9456 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 73/4, CMK’nın 223/8, 253, 254. maddeleri gereğince ayrı ayrı düşürülmesine
+
+Dolandırıcılık suçundan sanıklar hakkında verilen “uzlaşma nedeniyle davanın düşmesine” ilişkin hükümler, katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yargıtay 15. Ceza Dairesi'nin bozma ilamına uyularak mahkemece sanıklara yüklenen dolandırıcılık suçları nedeniyle, hükümden sonra 02/12/2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaştırma işlemlerine başlandığı, 19/01/2018 tarihli uzlaştırma raporuna göre; sanık ...’in ödemeyi üstlenerek 40.000 TL edimi 22/01/2018 tarihinden başlamak üzere her ayın 20’sinde 4.000 TL olarak ödemeyi kabul etmesi üzerine uzlaşmanın sağlanacağına dair anlaşıldığı, CMK 254/1. maddesinde "...Edimin yerine getirilmesinin ileri tarihe bırakılması, takside bağlanması veya süreklilik arzetmesi halinde; sanık hakkında, 231. maddedeki şartlar aranmaksızın, hükmün açıklanmasının geri bırakılmasına karar verilir." şeklinde emredici hüküm bulunduğu, mahkemece edimin ödenmesi gereken tarihe kadar kamu davasının açılmasının ertelenmesi kararı vermesi ve edimin ödendiğininin tespit edilmesi halinde CMK’nın 254/1. maddesi gereğince düşme kararı verilmesi gerektiği halde, edimin yerine getirilip getirilmediği araştırılmaksızın katılana yönelik eylemlerden ötürü sanıklar hakkındaki kamu davalarının uzlaşma nedeniyle düşürülmesine karar verilmesi,
+Kabule göre de;
+Sanıklar hakkındaki kamu davalarının CMK'nın 223/8. maddesi uyarınca uzlaşma nedeniyle "düşmesine" hükmedilmesi gerekirken, "düşürülmesi" denilmek sureti ile hüküm kurulması,Kanuna aykırı olup, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 03.10.2019 tarihinde oybirliğiyle karar verildi.
