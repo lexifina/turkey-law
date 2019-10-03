@@ -1,0 +1,32 @@
+22. Hukuk Dairesi 2017/24212 E. , 2019/18249 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalılar vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı, kıdem tazminatı ile yıllık izin ve ücret alacaklarının tahsilini talep etmiştir.
+Davalıların Cevabının Özeti:
+Davalılar, davanın reddini talep etmiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, yapılan yargılama sonucunda yazılı gerekçeyle davanın kısmen kabulüne, kısmen reddine karar verilmiştir.
+Temyiz:
+Karar, davalılar vekili tarafından temyiz edilmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalıların aşağıdaki bentlerin kapsamı dışındaki temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Kural olarak, yargılama aşamasında dayanılıp sunulmayan deliller, temyiz veya karar düzeltme aşamasında sunulamazlar; sunulmuş olsalar bile, bu aşamalardaki incelemeler sırasında dikkate alınamazlar. Bu kuralın tek istisnası, dayanılıp sunulan delillin, o davaya konu borcu söndüren bir nitelik taşıması; örneğin, davaya konu borcun ödenmiş olduğunu gösteren makbuz, ibraname gibi bir belge olmasıdır.
+6100 Sayılı Hukuk Muhakemeleri Kanunu’nun 114/h maddesinde, “davacının, dava açmakta hukuki yararının bulunması” dava şartları arasında sayılmıştır. Ödenmiş alacak hakkında davacının dava açmakta hukuki yararı yoktur. Bu halde, 6100 sayılı Kanun’un 115. maddesi gereğince, dava şartının varlığı ya da yokluğunun incelenmesi, doğrudan mahkemeye verilmiş ödevlerden olması karşısında, önceden ileri sürülmemiş olsa bile temyiz aşamasında dava şartının var olup olmadığını kendiliğinden gözetilmesinde bir usuli engel bulunmamaktadır.
+Davanın hukuksal niteliği ve somut olayın özelliği gereği davalı, temyiz aşamasında dava konusu borcu söndüren nitelikte bir belge vermişse, bu belge üzerinde gerekli inceleme yapılmak suretiyle bir karar verilmesi gerekir. Diğer bir anlatımla, yargılama aşaması henüz tamamlanmamış ise böyle durumda, borcu itfa eden belge değerlendirmeye alınmalıdır. Gerçekten de, yargılamada davayı inkâr eden davalının savunması, borcun bulunmadığı savunmasını da kapsar. O nedenle, davalının borcun ne sebeple bulunmadığını açıklama ve iddianın aksine delillerini ikame etme hakkının ortadan kalktığından söz edilemez. Belirtilen nedenlerle, temyiz aşamasında sunulan ve borcu söndüren bir belgenin varlığı karşısında savunmanın genişletilmesi yasağından söz edilemeyeceğinin kabulü de zorunludur. (Yargıtay Hukuk Genel Kurulu 24.02.2016 Tarih, 2014/22-735 Esas,2016/166 Karar)
+Somut olayda, davalı işveren tarafından temyiz aşamasında dosyaya, 23.08.2005 tarihli işten ayrılış dilekçesi, kıdem tazminatı miktarı belirtilen ve imza bulunan ibraname, yine miktar belirtilen ve imza bulunan kıdem tazminatı bordrosu ve bir kısım aylara ilişkin bir kısım miktarları içeren ve karşılarında “aldım” ibareli imzalar bulunan bir belge sunulmuştur.
+Saptanan bu durum karşısında ve yukarıda açıklanan maddi ve hukuki olgular göz önünde tutulduğunda, davalının temyiz aşamasında dosyaya sunduğu belgelerin taraflardan da sorularak dosya kapsamıyla birlikte değerlendirilmesi amacı ile kararın bozulması gerekmiştir.
+3-Davacının yıllık izin ücreti alacağı olup olmadığı konusunda da taraflar arasında uyuşmazlık bulunmaktadır.
+4857 sayılı İş Kanununun 59. maddesinde, iş sözleşmesinin, herhangi bir nedenle sona ermesi halinde, işçiye kullandırılmayan yıllık izin sürelerine ait ücretlerin son ücret üzerinden ödeneceği hükme bağlanmıştır. Yıllık izin hakkının ücrete dönüşmesi için iş sözleşmesinin feshi şarttır. Bu noktada ilişkinin sona erme şeklinin ve haklı olup olmadığının önemi bulunmamaktadır.
+Yıllık izinlerin kullandırıldığı noktasında ispat yükü işverene aittir. İşveren yıllık izinlerin kullandırıldığını imzalı izin defteri veya eşdeğer bir belge ile kanıtlamalıdır. Bu konuda ispat yükü üzerinde olan işveren, işçiye yemin teklif edebilir.
+Sözleşmenin feshi halinde kullanılmayan yıllık izin sürelerine ait ücret işçinin kendisine veya hak sahiplerine ödenir. Böylece, iş sözleşmesinin feshinde kullanılmayan yıllık ücretli izin hakkı izin alacağına dönüşür. Bu nedenle zamanaşımı da, iş sözleşmesinin feshinden itibaren işlemeye başlar.
+Yıllık izin hakkı anayasal temeli olan bir dinlenme hakkı olup, işçinin iş sözleşmesinin devamı sırasında ücrete dönüşmez ve bu haktan vazgeçilemez. İşçinin iş sözleşmesinin devamı süresinde kullanmadığı yıllık izinlere ait ücreti istemesi mümkün değildir. Bu nedenle, işçinin iş sözleşmesinin devamı sırasında izin hakkının bulunduğunun tespitini istemesinde hukuki menfaati vardır.
+Somut uyuşmazlıkta, davacı taraf 2005 yılı dahil emekli olana kadar yıllık izin kullandırılmadığını, 180 günlük izin alacağı bulunduğunu iddia etmektedir. Davalı işverence dosyaya yıllık ücretli izin defteri başlıklı belge sunulmuş olup bu belgede 2006-2013 arası yıllarının belirtildiği, imzaların bulunduğu ancak hangi tarihlerde kaç gün izin kullanıldığının açıkça belirtilmediği görülmektedir. Mahkemece kararda, dosya kapsamında davalı işverence davacı tarafça imzalı ve Yıllık Ücretli İzin Defteri başlıklı belgenin sunulduğu ancak davacının kullandığı iddia olunan izinlere ilişkin herhangi bir gün sayısının belirtilmediği ifade edilerek davacının tamamlanmış hizmet süresi ve taleple bağlılık kuralı uyarınca 2005-2014 arası dönemde 9 yıl x 20 iş günü = 180 gün izne hak kazandığı ve 180 gün karşılığı yıllık ücretli izin alacaklısı olduğu kanaatine varılmıştır.
+Davacının uzun yıllar (9 yıl boyunca) yıllık ücretli izin kullanmadan çalışması hayatın olağan akışına aykırı olduğundan, 6100 sayılı Hukuk Muhakemeleri Kanununun 31. maddesi uyarınca hakimin davayı aydınlatma ödevi çerçevesinde; mahkemece, davacı asil çağrılarak yıllık ücretli izin defteri de gösterilmek suretiyle davacı asilin yıllık izinlerle ilgili beyanının alınmasından sonra sonucuna ve tüm dosya kapsamına göre değerlendirme yapılarak bir karar verilmelidir.
+SONUÇ: Temyiz olunan kararın, yukarıda yazılı sebeplerle BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgililere iadesine, 03.10.2019 gününde oybirliğiyle karar verildi.
