@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/21256 E. , 2019/11804 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık, kasten yaralama suçlarından sanık ... hakkında 07.10.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1, 5237 sayılı TCK.nın 86/1, 86/3-e maddeleri ve fıkraları uyarınca mahkumiyetine dair; SAKARYA 4. Asliye Ceza Mahkemesinin 24.03.2015 gün ve 2014/675 esas, 2015/256 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazının reddiyle hükümlerin ONANMASINA, 03.10.2019 gününde oybirliğiyle karar verildi.
