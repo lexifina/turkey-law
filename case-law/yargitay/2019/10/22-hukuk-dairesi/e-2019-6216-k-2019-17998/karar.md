@@ -1,0 +1,16 @@
+22. Hukuk Dairesi 2019/6216 E. , 2019/17998 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davacı ... davalılardan ... vekilleri tarafından istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının tüm davacının aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi'nin 13. maddesi gereğince “(1) Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, davanın görüldüğü mahkeme için Tarifenin ikinci kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla (7 nci maddenin ikinci fıkrası, 9 uncu maddenin birinci fıkrasının son cümlesi ile 10 uncu maddenin üçüncü fıkrası ile 12 nci maddenin birinci fıkrası, 16 ncı maddenin ikinci fıkrası hükümleri saklı kalmak kaydıyla)
+Tarifenin üçüncü kısmına göre belirlenir. (2) Ancak, hükmedilen ücret kabul veya reddedilen miktarı geçemez.”
+Öte yandan, Dairemiz uygulamasında, fazla çalışma, hafta tatili ve genel tatil ücreti alacaklarından yapılan uygun bir indirim ile ilgili olarak Avukatlık Asgari Ücret Tarifesinde bir kurala yer verilmediğinden ve ayrıca işçinin davasını açtığı veya ıslah yoluyla dava konusunu arttırdığı aşamada mahkemece ne miktarda indirim yapılacağı bilinemediğinden, fazla çalışma, hafta tatili ve genel tatil ücreti alacaklarından yapılan indirimlerden dolayı reddine karar verilen miktar bakımından kendisini vekille temsil ettirmiş olan davalı yararına vekalet ücretine hükmedilemeyeceği kabul edilmiştir.
+Somut olayda; davacı işçi yönünden uygun indirim uygulanması nedeniyle reddedilenler dışında reddedilen toplam alacak miktarı 765,22 TL olup karar tarihinde yürürlükte bulunan avukatlık asgari ücret tarifesine göre davalı lehine 765,22 TL vekalet ücreti takdir edilmesi gerekirken 2.725,00TL vekalet ücreti takdir edilmesi hatalıdır.
+Ayrıca uyulmasına karar verilen Dairemizin 08/02/2018 tarihli bozma ilamı kapsamına göre karar gerekçesinde fazla mesai ile ulusal bayram ve genel tatil alacakları yönünden bozmaya uyulmakla usuli kazanılmış hak doğduğu kabulü de isabetli olmamıştır.Belirtilen hususlar bozma sebebi ise de yeniden yargılamayı gerektirmediğinden hükmün 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438/7. maddesi uyarınca aşağıda belirtilen şekilde düzeltilerek onanması uygun bulunmuştur.
+SONUÇ: Temyiz konusu kararın hüküm fıkrasının “9” numaralı bendin çıkarılarak yerine “9- A.A.Ü.T. gereğince takdir edilip hesaplanan 765,22 TL avukatlık ücretinin davacıdan alınarak, davalı ...'na verilmesine, ” rakam ve sözcüklerinin yazılmasına, hükmün bu şekilde DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istek halinde davacıya iadesine 03/10/2019 tarihinde oybirliği ile karar verildi.
