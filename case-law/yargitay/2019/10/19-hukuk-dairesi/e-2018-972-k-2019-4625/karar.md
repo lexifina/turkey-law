@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2018/972 E. , 2019/4625 K.
+
+"İçtihat Metni"Asıl ve birleşen dosya davacısı ... vek. Av. ... ile asıl ve birleşen dosya davalıları 1- ... Madencilik Nakliye.Ltd. Şti. vek. Av. ... 2- ... arasında görülen dava hakkında Aksaray 2. Asliye Hukuk (Tic.Mah.Sıf.) Mahkemesi'nden verilen 2011/547 esas ve 2015/287 karar sayılı ve 16/06/2015 tarihli hükmün onanmasına ilişkin Dairemizin 2016/7586 esas ve 2017/7985 karar sayılı ve 14/12/2017 tarihli kararına karşı asıl ve birleşen dosya davacısı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği görüşülüp düşünüldü.
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanunu'nun 440.maddesinde sayılan hallerden hiçbirisine uymayan asıl ve birleşen dosya davacı vekilinin karar düzeltme isteminin REDDİNE, 17.70 -TL harç ve takdiren 384,00-TL. para cezasının karar düzeltme isteyen asıl ve birleşen dosya davacısından alınarak Hazineye gelir kaydedilmesine, 03/10/2019 gününde oybirliğiyle karar verildi.
