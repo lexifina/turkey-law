@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2019/1168 E. , 2019/11799 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık ... hakkında hırsızlık ve konut dokunulmazlığının ihlali suçlarından verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+12.09.2014 olan suç tarihinin gerekçeli karar başlığında 13.09.2014 olarak belirtilmesi mahallinde düzeltilebilir maddi hata olarak değerlendirilmiştir.
+Katılan ...’in hazırlık aşamasındaki beyanında, sanık evden kaçtıktan sonra ikametin giriş kapısından da sesler geldiğini duyması üzerine bu tarafa baktığında başka bir şahsın da kaçmakta olduğunu gördüğünü belirtmesi karşısında bu husus netleştirilerek sanık hakkında TCK’nun 119/1-c maddesinin uygulanıp uygulanmayacağının tartışılmaması ve 5275 sayılı Yasa'nın 108/3. maddesi hükmü uyarınca ikinci kez tekerrür hükümlerinin uygulanması durumunda hükümlünün koşullu salıverilmeden yararlanamayacağı, tekerrüre esas alınan hükümde ise sanık hakkında TCK'nın 58. maddesinin uygulandığının anlaşılması karşısında, sanığın ikinci kez mürerrir olduğunun tespiti ile bu şekilde cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi yerine yazılı şekilde hüküm kurulması, aleyhe temyiz olmadığından, Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararları kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...’ın temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiriler dışında usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 03.10.2019 tarihinde oy birliğiyle karar verildi.
