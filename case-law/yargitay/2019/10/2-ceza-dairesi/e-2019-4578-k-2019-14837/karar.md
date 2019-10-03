@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2019/4578 E. , 2019/14837 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Müştekinin Atatürk Havalimanı'nın tuvaletinde bulunduğu safhada içinde laptop, cep telefonu, şarj aleti bulunan çantasının çalınması şeklinde gerçekleşen olayda; TCK'nun 142. maddesinin 1. fıkrasının (c) bendinde düzenlenen "Halkın yararlanmasına sunulmuş ulaşım aracı içinde veya bunların belli varış veya kalkış yerlerinde bulunan eşya hakkında" ve 2. fıkrasının (h) bendinde düzenlenen "Herkesin girebileceği bir yerde bırakılmakla birlikte kilitlenmek suretiyle ya da bina veya eklentileri içinde muhafaza altına alınmış olan eşya hakkında" olmak üzere hırsızlık suçunun iki farklı nitelikli halinin ihlal edildiği, böylelikle sanığın, suçun daha ağır cezayı içeren nitelikli hali olan TCK'nun 142. maddesinin 2. fıkrasının (h) bendi uyarınca cezalandırılması gerektiği halde suç vasfında yanılgıya düşülerek, sanık hakkında aynı Kanun'un 142/1-c maddesiyle hüküm kurularak eksik cezaya hükmolunması ve kamera kayıtları ve dosya kapsamına göre; suçun gece vakti saat 03.33 sıralarında işlendiğinin anlaşılması karşısında sanık hakkında 5237 sayılı TCK'nın 143. maddesinin uygulanmaması suretiyle eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamış; 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA, 03.10.2019 tarihinde oybirliğiyle karar verildi.
