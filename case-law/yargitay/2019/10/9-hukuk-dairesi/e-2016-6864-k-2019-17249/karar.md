@@ -1,0 +1,9 @@
+9. Hukuk Dairesi 2016/6864 E. , 2019/17249 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+YARGITAY KARARI
+Tebligat Kanunu'nun 6099 sayılı Kanunla değişik 35 inci maddesine göre, kendisine veya adresine Kanunun gösterdiği usullere göre tebliğ yapılmış olan kimse, adresini değiştirirse, yenisini derhal tebliği yaptırmış olan kaza merciine bildirmeye mecburdur. Bu taktirde bundan sonraki tebliğler bildirilen yeni adrese yapılır. Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshasının eski adrese ait binanın kapısına asılması yeterli olacaktır. Bu durumda evrakın asılma tarihi tebliğ tarihi sayılır. Daha önce tebligat yapılmamış olsa dahi, tüzel kişiler bakımından resmî kayıtlardaki adresleri esas alınarak bu madde hükümleri uygulanır.
+Yerel mahkemece aleyhlerine hüküm kurulan ... Enerji Tesis Temizlik ...İnşaat Orman Ürünleri Denizcilik Gıda Otomotiv Turizm Petrol Tekstil Emlak Taahhüt Tic. San. A.Ş. ile ... Enerji Tesis Petrol Turizm İnşaat Malzemeleri Madencilik Tekstil Gıda Oto Alım Satımı Yedek Parça Tem. Lok. İşlt. ve Day. Tük. Mam. San. ve Tic. Ltd. Şti.'ye yapılan tebligatlar yönünden yapılan incelemede; gerekçeli karar adı geçen şirketlere 7201 sayılı Tebligat Kanunu'nun 35. maddesine göre tebliğ edilmiş ise de, adı geçen şirketler yönünden de ticaret sicil kaydındaki adresin araştırılmadığı görülmüştür.
+Mahkemece adı geçen davalı şirketlerin ticaret sicil kayıtlarında görünen son adresleri tespit edilerek bu adreslere usulüne uygun şekilde tebligat yapılmalı, ilgili usuli işlemler tamamlanmalıdır.
+Bu nedenlerle, dosyanın yukarıdaki belirtilen eksiklikler giderildikten sonra incelenmek üzere Dairemize gönderilmesi için yerel mahkemesine GERİ ÇEVRİLMESİNE, 03/10/2019 gününde oybirliğiyle karar verildi.
