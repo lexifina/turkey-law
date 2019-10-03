@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/6556 E. , 2019/9385 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık suçundan sanığın beraatine ilişkin hükümler, O yer Cumhuriyet savcıları tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında suç tarihi olarak, 15/12/2012 ve 08/01/2013 tarihleri yerine, yalnızca 08/01/2013 tarihi yazılmış ise de, bu hususun mahallinde düzeltilmesi mümkün görülmüştür.
+Sanığın, sahibinden.com isimli internet sitesine satılık dizüstü bilgisayar ilanı koyması üzerine, farklı tarihlerde söz konusu ilanı gören şikayetçiler tarafından telefonla arandığında, ilan verdiği bilgisayarın satışı konusunda şikayetçi ... ile 800 TL’ye, diğer şikayetçi... ile 900 TL’ye anlaştığı, akabinde söz konusu paralar kendisine ait banka hesabına yatırıldığı halde, sanığın suça konu bilgisayarları şikayetçilere göndermeyip haksız yarar sağladığı, bu suretle sanığın, iki kez nitelikli dolandırıcılık suçunu işlediğinin iddia edildiği olayda;
+Sanığın ikrar içeren savunması, şikayetçi beyanları, banka dekontları, internet satış ilanı suretleri, ilgili banka cevabi yazıları, güvenlik kamerası görüntüleri ve sanığın ikametinde yapılan aramada çok sayıda gsm hattının ele geçirilmiş olması birlikte değerlendirildiğinde, suça konu dizüstü bilgisayarların şikayetçilere gönderilmediği de dikkate alınarak, sanığın şikayetçilere karşı en başından itibaren dolandırıcılık kastıyla hareket ettiği anlaşılmakla, sanığın, internet üzerinden satılık ilanı oluşturarak dizüstü bilgisayarı satacağı konusunda şikayetçileri aldatıp haksız yarar sağlaması şeklinde sübut bulan eylemlerinin, şikayetçilere karşı, ayrı ayrı, TCK'nın 158/1-f maddesinde düzenlenen nitelikli dolandırıcılık suçunu oluşturduğu gözetilmeden, delillerin takdirinde hataya düşülerek, sanığın atılı suçtan iki kez mahkumiyeti yerine, yazılı şekilde beraatine hükmedilmesi,
+Kanuna aykırı olup, O yer Cumhuriyet savcılarının temyiz itirazları bu nedenle yerinde görüldüğünden 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükümlerin BOZULMASINA, 03/10/2019 tarihinde oybirliğiyle karar verildi.
