@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2018/4692 E. , 2019/15443 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki 3194 sayılı Yasanın 18.maddesi uygulaması sonucu fazla kesilen Düzenleme Ortaklık Payı nedeniyle taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 5. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte ... 1. Asliye Hukuk Mahkemesinin 2016/234 E. - 2017/460 K. sayılı kararının Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, 3194 sayılı Yasanın 18.maddesi uygulaması sonucu fazla kesilen Düzenleme Ortaklık Payı nedeniyle taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekillerince yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince HMK’nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; 3194 sayılı İmar Kanununun 18/6 maddesine göre "Herhangi bir parselden bir defadan fazla düzenleme ortaklık payı alınamaz" hükmü karşısında ikinci defa düzenleme ortaklık payı alınmasının kamulaştırmasız el atma niteliğinde olduğu kabul edilerek, arsa niteliğindeki ... ili, ... ilçesi, ... mahallesi, 25412 ada 1 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesine ve alınan rapor uyarınca ikinci defa düzenleme ortaklık payı olarak kesilen kısmın bedelinin tahsiline karar verilmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK 370. maddesi gereğince ONANMASINA, aşağıda yazılı olan harcın davalı idareden alınmasına, davacıdan peşin alınan temyiz ve tarafların temyize başvurma harçlarının Hazineye irad kaydedilmesine, 03/10/2019 gününde oybirliğiyle karar verildi.
