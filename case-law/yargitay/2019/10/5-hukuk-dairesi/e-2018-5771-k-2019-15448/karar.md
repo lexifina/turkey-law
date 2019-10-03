@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2018/5771 E. , 2019/15448 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 6. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte ... 2.Asliye Hukuk Mahkemesinin 2017/48 E. - 2018/32 K. sayılı kararın Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekillerince yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 6. Hukuk Dairesince gerekçeli kararın hüküm fıkrasının; 460 ada 476 parsel yönünden tapu kaydında bulunan önceki irtifakın infazda tereddüte yol açabileceği gerekçesiyle terkin edilmek suretiyle düzeltilerek HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmiş olup; hüküm, taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; Mahallinde yapılan keşif sonucu ... ili, Merkez ilçesi, ... Mahallesi 460 ada 475 ve 476 parsel sayılı taşınmazların dava tarihindeki değerinin biçilmesinde ve alınan rapor uyarınca bedelinin tahsiline karar verilmesinde bir isabetsizlik görülmemiştir.Ancak;
+1-Dava konusu taşınmazlardan 476 parselin tapu kaydına göre üzerinde ... Genel Müdürlüğü lehine daimi irtifak hakkı bulunduğu anlaşıldığından, irtifak hakkına ilişkin tüm bilgi ve belgeler ilgili idare ve tapu müdürlüğünden getirtilip irtifak hakkı nedeniyle meydana gelecek değer düşüklüğü oranına göre belirlenecek miktarın, kamulaştırma bedelinden indirilmesi gerektiğinin düşünülmemesi,
+2-6100 sayılı HMK'nun 353/1-b-2 nolu bendinde "Yargılamada eksiklik bulunmamakla beraber, kanunun olaya uygulanmasında hata edilip de yeniden yargılama yapılmasına ihtiyaç duyulmadığı takdirde veya kararın gerekçesinde hata edilmiş ise düzelterek yeniden esas hakkında duruşma yapılmadan karar verileceği düzenlenmiştir.
+Bu itibarla; Bölge Adliye Mahkemesince ilk derece mahkemesinden verilen karara dava konusu 460 ada 476 parsel yönünden tapu kaydında bulunan önceki irtifakın infazda tereddüte yol açabileceğinden bahisle terkin edilmek suretiyle yapılan düzeltmenin yeniden esas hakkında hüküm kurulmak suretiyle yapılması gerektiği gözetilmeden, yazılı şekilde ilk derece mahkemesi kararına şerh verilmesi ile yetinilmesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan ... Bölge Adliye Mahkemesi 6. Hukuk Dairesinin hükmünün açıklanan nedenlerle HMK'nun 371. maddesi gereğince BOZULMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 03/10/2019 gününde oybirliğiyle karar verildi.
