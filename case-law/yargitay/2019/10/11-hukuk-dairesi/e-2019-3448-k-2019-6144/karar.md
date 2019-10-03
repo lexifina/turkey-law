@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2019/3448 E. , 2019/6144 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL(KAPATILAN) 3.FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada İstanbul(Kapatılan) 3.Fikrî ve Sınaî Haklar Hukuk Mahkemesi'nce verilen 12/02/2015 gün ve 2011/138 - 2015/31 sayılı kararı bozan Daire'nin 26/09/2017 gün ve 2016/2842 - 2017/4725 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, davalının "0019172 - 05/08/2000 İngiltere ve 0108800 - 07/04/2001 İngiltere" şeklindeki rüçhan numara ve tarihlerine dayanarak, Avrupa Patent Ofisi nezdinde EP1305329 sayılı patent başvurusu ile bölgesel giriş yaptığını ve söz konusu başvuruya patent verildiğini, davalı yanın daha sonra aynı patentin Avrupa Patent Sözleşmesi çerçevesinde, Türkiye'de TR 2007/08553 sayılı başvuru ile validasyon ve tescil işlemlerini gerçekleştirdiğini, ancak temelde flutikazon furuat'ı koruma altına alan davalı patentinin, buluş basamağı ve yenilik kriterlerini taşımadığını ileri sürerek, davalı adına TR 2007/08553 sayı ile tescilli patentin tüm istemlerinin, yenilik ve buluş basamağına sahip olma şeklindeki patent verilebilirlik şartlarına uymaması sebebiyle hükümsüzlüğünü talep ve dava etmiştir.
+Davalı vekili, dava konusu TR 2007/08533 sayılı patentin patent verilebilirlik koşullarını taşıdığının tespit edildiğini ve Türkiye'de geçerli ve tescilli olduğunu, söz konusu patentin ülkemizin de taraf olduğu Avrupa Patent Konvansiyonu hükümleri uyarınca yapılmış bir patent başvurusunun Türkiye validasyonu olduğunu, dolayısıyla bu Avrupa Patenti bakımından doğrudan etkili olacağını savunarak, davanın reddini istemiştir.
+Mahkemece davanın reddine dair verilen karar davacı vekilinin temyizi üzerine bozulmuştur.
+Bu kez davalı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 27,10 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 389,49 TL para cezasının karar düzeltilmesini isteyen davalıdan alınarak Hazine'ye gelir kaydedilmesine, 03/10/2019 tarihinde oybirliğiyle karar verildi.
