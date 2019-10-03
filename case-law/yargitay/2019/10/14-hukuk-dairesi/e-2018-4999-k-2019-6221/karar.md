@@ -1,0 +1,22 @@
+14. Hukuk Dairesi 2018/4999 E. , 2019/6221 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 19/07/2012 gününde verilen dilekçe ile geçit hakkı kurulması talebi üzerine yapılan duruşma sonunda; davalılar ... ve ... yönünden davanın kabulüne, davalılar ... ve ... yönünden davanın reddine dair verilen 19/03/2015 günlü hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Dava, Türk Medeni Kanununun 747. maddesi gereğince geçit hakkı kurulması isteğine ilişkindir.
+Davacı vekili, maliki olduğu 31 parsel sayılı taşınmaz lehine davalıya ait 43 parsel sayılı taşınmazdan geçit hakkı kurulmasını talep ve dava etmiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, davalılar ... ve ... aleyhine açılan davanın kabulüne, 31 parsel sayılı taşınmaz lehine, 32 ve 34 parsel sayılı taşınmazlar aleyhine geçit hakkı kurulmasına karar verilmiştir.
+Hükmü, davalı ... vekili temyiz etmiştir.
+Bu tür davalar ülkemizde arazi düzenlenmesinin sağlıklı bir yapıya kavuşmamış olması ve her taşınmazın yol ihtiyacına cevap verilmemesi nedeniyle zorunlu olarak açılmaktadır. Geçit hakkı verilmesiyle genel yola bağlantısı olmayan veya yolu bulunsa bile bu yol ile ihtiyacı karşılanamayan taşınmazın genel yolla kesintisiz bağlantısı sağlanır. Uygulama ve doktrinde genellikle bunlardan ilkine “mutlak geçit ihtiyacı” veya “geçit yoksunluğu”, ikincisine de “nispi geçit ihtiyacı” ya da “geçit yetersizliği” denilmektedir.
+Geçit hakkı verilmesine ilişkin davalarda, bu hak taşınmaz leh ve aleyhine kurulacağından leh ve aleyhine geçit istenen taşınmaz maliklerinin tamamının davada yer alması zorunludur. Ancak, yararına geçit istenen taşınmaz paylı mülkiyete konu ise dava paydaşlardan biri veya birkaçı tarafından açılabilir.
+Yararına geçit kurulacak taşınmazın tapuda kayıtlı niteliği ve kullanım amacı nazara alınarak özellikle tarım alanlarında, nihayet bir tarım aracının geçeceği genişlikte (emsaline göre 2,5-3 m.) geçit hakkı tesisine karar vermek gerekir. Bu genişliği aşan bir yol verilmesinin zorunlu olduğu hallerde, gerekçesi kararda dayanakları ile birlikte gösterilmelidir.
+Saptanan geçit nedeniyle yükümlü taşınmaz malikine ödenmesi gereken bedel taşınmazın niteliği gözetilerek uzman bilirkişiler aracılığı ile objektif kıstaslar esas alınarak belirlenmelidir. Bu bedel de hükümden önce depo ettirilmelidir. Hemen belirtmek gerekir ki, bedelin belirlenmesinden sonra hüküm tarihine kadar taşınmazın değerinde önemli derecede değişim yaratabilecek uzunca bir süre geçmiş veya bedel tespitinden sonra yörede taşınmazın değerini artıracak değişiklikler meydana gelmiş olabilir. Bu gibi durumlarda mülkiyet hakkı kısıtlanan taşınmaz malikinin mağduriyetine neden olmamak ve diğer tarafın hakkın kötüye kullanılması sonucunu doğuracak olası davranışlarını önlemek için hüküm tarihine yakın yeni bir değer tespiti yapılmalıdır.
+Kurulan geçit hakkının Türk Medeni Kanununun 748/3 ve 1012. maddesi ile yeni Tapu Sicil Tüzüğünün “İrtifak hakları ve taşınmaz yükünün tescili” başlıklı 30. maddesi gereğince kütük sayfasında ayrılan özel sütununa tesciline karar verilmelidir.
+Geçit hakkı kurulmasına ilişkin davalarda davanın niteliği gereği yargılama giderleri davacı üzerinde bırakılmalıdır.
+Somut olaya gelince; 31 parsel sayılı taşınmaz lehine, 32 ve 34 parsel sayılı taşınmazlardan geçit hakkı kurulmuştur. Gerekçeli kararın ekindeki 27.06.2013 havale tarihli bilirkişi raporunda geçit hakkı kurulan güzergahta yol genişliğinin 3-4 m. arasında değiştiği anlaşılmış olup, davacı taşınmazının tarla vasfında olması ve bir tarım aracının geçebilmesi için 2,5-3 metre genişliğinde geçit tesisinin yeterli olacağı dikkate alınmadan ve gerekçesi açıklanmadan yazılı şekilde karar verilmesi doğru görülmemiştir.
+Öte yandan; davalı ... vekilinin itirazları çerçevesinde geçit hakkı tesis edilen güzergahta var ise ağaçların da değerinin hesaplanarak geçit bedeline ilave edilmesi gerekmektedir.
+Açıklanan nedenlerle, eksik inceleme ve araştırma ile yazılı şekilde karar verilmesi doğru görülmemiş, hükmün bu nedenle bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 03/10/2019 tarihinde oy birliği ile karar verildi.
