@@ -1,0 +1,19 @@
+14. Hukuk Dairesi 2016/8014 E. , 2019/6215 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 15.01.2014 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 03.11.2015 günlü hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, İİK'nın 121. maddesi uyarınca yetki belgesine dayalı olarak açılan ortaklığın giderilmesi isteğine ilişkindir.
+Davacı vekili, davalılardan ...'nun, icra takip dosyasına konu borcu nedeni ile, icra hukuk mahkemesinden ortaklığın giderilmesi davası açabilmek için yetki belgesi alındığını beyan ederek, davalı borçluya babasından intikal eden 3678 parsel sayılı taşınmaz üzerindeki 7 numaralı bağımsız bölümde ortaklığın satış yoluyla giderilmesini talep etmiştir.
+Bir kısım davalılar davanın reddini savunmuştur.
+Mahkemece, davanın kabulü ile dava konusu taşınmaz üzerindeki ortaklığın satış yoluyla giderilmesine karar verilmiştir.
+Hükmü davalı ... temyiz etmiştir.
+1- Yapılan yargılamaya, toplanan delillere ve tüm dosya içeriğine göre davalı ...'nun aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2--Paydaşlığın (ortaklığın) giderilmesi davaları, paylı mülkiyet veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan, iki taraflı, tarafları için benzer sonuçlar doğuran davalardır.
+Satışına karar verilen taşınmaz;
+a)Paylı mülkiyet hükümlerine konu ise satış bedelinin paydaşların tapudaki payları oranında,
+b)Elbirliği mülkiyeti hükümlerine tabi olması halinde satış bedelinin mirasçılık belgesindeki paylar oranında,
+c)Hem paylı, hem de elbirliği mülkiyeti halinin bir arada bulunması halinde ise satış bedelinin tapudaki ve mirasçılık belgesindeki paylar nazara alınarak dağıtılmasına karar verilmesi gerekir.
+Somut olaya gelince; dava konusu taşınmazın muris adına kayıtlı olduğu ve dosya içerisinde mirasçılık belgesi bulunmasına rağmen satış bedelinin tapu kaydı ve mirasçılık belgesine göre paylaştırılmasına karar verilmesi, satış bedeli üzerinden alınacak olan binde 11.38 harcın paydaşlardan satış bedelinin dağıtılmasındaki oranlarda tahsiline karar verilmesi ve vekalet ücretinin hangi taraf lehine hükmedildiğinin açıkça yazılması gerekirken, yazılı şekilde hüküm kurulması doğru görülmemiş ise de; bu hususlar kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden HUMK'nm 438/7. maddesi gereğince hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ...'nun sair temyiz itirazlarının reddine; (2) numaralı bent uyarınca davalının temyiz itirazlarının kabulü ile; hüküm fıkrasının ikinci bendinde "satıştan elde edilecek bedelden borçlu ... hissesine düşen miktardan borca yeter miktarın... İcra Müdürlüğü'nün 2010/11520 Esas sayılı dosyasına gönderilmesine" ibaresi hükümden çıkarılarak yerine, "satış bedelinin tapu kaydı ve mirasçılık belgesindeki payları oranında paydaşlara dağıtılmasına" ibaresinin eklenmesine, hüküm fıkrasının üçüncü bendinde "alınmasına" ibaresinden sonra gelmek üzere "harcın satış bedelinin dağıtılmasındaki oranlarda tahsiline" ibaresinin eklenmesine ve hüküm fıkrasının beşinci bendinde "Taraf vekilleri için" ibaresi hükümden çıkarılarak, yerine "davacı ve davalı ... kendisini vekil ile temsil ettirdiğinden, adı geçen taraflar lehine" ibaresinin eklenmesine, hükmün HUMK'nun 438/7. maddesi gereğince DEĞİŞTİRİLMİŞ ve DÜZELTİLMİŞ bu şekliyle ONANMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 03.10.2019 tarihinde oybirliği ile karar verildi.
