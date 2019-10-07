@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2017/1158 E. , 2019/8973 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki, trafik kazası sonucu oluşan cismani zarar nedeniyle maddi ve manevi tazminat davası üzerine yapılan yargılama sonunda, kararda yazılı nedenlerle, davanın kısmen kabulüne ilişkin verilen hüküm, dahili davacılar vekili tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalıların işleteni ve trafik sigortacısı olduğu aracın, davacıya çarpmasıyla oluşan kazada davacının ağır biçimde yaralanıp işgöremez hale geldiğini belirterek fazlaya ilişkin hakları saklı kalmak ve davalı ... şirketi sadece maddi tazminattan sorumlu olmak kaydıyla 10.000,00 TL maddi ve 20.000,00 TL manevi tazminatın kaza tarihinden işleyecek yasal faiziyle birlikte davalılardan müteselsilen tahsilini talep etmiş; yargılamanın devamı sırasında davacının ölümü üzerine, mirasçıları adına davaya devam etmiş; 11.07.2014 tarihli ıslah dilekçesiyle, maddi tazminat taleplerini 17.846,98 TL'ye yükseltmiştir.
+Davalılar vekilleri, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, yapılan yargılama ve toplanan delillere göre; davanın kısmen kabulü ile 15.902,80 TL maddi tazminatın davalı ... şirketi yönünden dava ve diğer davalı yönünden kaza tarihinden işleyecek yasal faiziyle
+birlikte müteselsilen tahsiline; 8.000,00 TL manevi tazminatın kaza tarihinden işleyecek yasal faiziyle birlikte davalı ...'den tahsiline, fazla isteğin reddine karar verilmiş; hüküm, dahili davacılar vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına; davacının maddi tazminat alacağının hesabında esas alınacak gelirin, dosya kapsamına uygun biçimde belirlendiği uzman bilirkişi raporunun hükme esas alınmasında bir isabetsizlik bulunmamasına; manevi tazminatın TBK'nun 56. maddesindeki (818 sayılı BK'nun 47. md.) özel haller dikkate alınarak hak ve nasafet kuralları çerçevesinde belirlenmiş olmasına göre; dahili davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile hükmün ONANMASINA; aşağıda dökümü yazılı 13,00 TL kalan onama harcının temyiz eden dahili davacılardan alınmasına 07/10/2019 gününde oybirliğiyle karar verildi.
