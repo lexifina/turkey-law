@@ -1,0 +1,16 @@
+3. Hukuk Dairesi 2019/105 E. , 2019/7494 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen alacak davasının mahkemece yapılan yargılaması sonucunda, davanın kabulüne yönelik olarak verilen hükmün, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı; Trabzon 2. Asliye Hukuk Mahkemesi'nde açmış olduğu dava ile kira ilişkisinden kaynaklı alacak isteminde bulunmuştur.
+Mahkemece; davanın kabulüne karar verilmiş, hüküm, davalı tarafından temyiz edilmesi üzerine ; Dairemizin 01.03.2017 tarih ve 2017/3181 E. - 2017/2224 K. Sayılı ilamı ile, " ...Dava 6100 sayılı HMK'nın yürürlüğe girmesinden sonra 23/07/2014 tarihinde açıldığına ve uyuşmazlık da kira ilişkisinden kaynaklandığına göre görevli Mahkeme Sulh Hukuk Mahkemesidir. Mahkemece görevsizlik kararı verilmesi gerekirken işin esası hakkında yazılı şekilde hüküm tesisi doğru görülmemiştir..." gerekçesiyle bozulmuştur.
+Mahkemece bozmaya uyularak yapılan yargılama neticesinde, görevsizlik kararı verilmiş; görevsizlik kararının kesinleşmesi üzerine, davanın yargılaması Trabzon 2. Sulh Hukuk Mahkemesi tarafından yürütülmüş ve 24/01/2018 tarihli 2017/1423 E. - 2018/106 K. sayılı ilamı ile ; davanın kabulüne karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+6100 sayılı HMK'nun 373/4 maddesi; "Yargıtayın bozma kararı üzerine ilk derece mahkemesince bozmaya uygun olarak karar verildiği takdirde, bu karara karşı temyiz yoluna başvurulabilir." hükmünü,
+Geçici 3/2 maddesi; "Bölge adliye mahkemelerinin göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanunun 26/9/2004 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ilâ 454 üncü madde hükümlerinin uygulanmasına devam olunur. Bu kararlara ilişkin dosyalar bölge adliye mahkemelerine gönderilemez." hükmünü içermektedir.
+Yukarıda açıklanan yasa maddelerinin düzenleniş amacı, Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce verilen kararlara karşı Yargıtay yoluna başvurulmasını ve karar kesinleşinceye kadar kanun yolu denetiminin Yargıtay tarafından yapılmasını sağlamaktır.
+Diğer bir anlatımla, Yargıtay’ın verdiği bozma kararları üzerine verilen kararların tekrar Yargıtay denetiminden geçmesi, başka bir deyişle Yargıtay kararının istinaf yolu ile denetlenmesinin önüne geçilmesi amaçlanmıştır.
+Somut uyuşmazlıkta; Trabzon 2. Asliye Hukuk Mahkemesinin kararı hakkında bozma kararı verilmiştir. Bu aşamadan sonra, görevli Trabzon 2. Sulh Hukuk Mahkemesi tarafından esasa ilişkin yargılama yapılıp, karar verilmiştir.
+Aleyhine kanun yoluna gidilen karar, Trabzon 2. Sulh Hukuk Mahkemesinin kararı olup, bu karar ile ilgili olarak Yargıtay’ın bir denetimi söz konusu değildir.
+Bu itibarla, 24/01/2018 tarihinde verilen ve daha önce Yargıtay denetiminden geçmeyen kararın kanun yolu denetimi “ İstinaf “ olup, görevli merciinin Samsun Bölge Adliye Mahkemesi olduğu anlaşıldığından, dosyanın Samsun Bölge Adliye Mahkemesine gönderilmek üzere ilk derece mahkemesine İADESİNE, 07.10.2019 tarihinde oy birliğiyle karar verildi.
