@@ -1,0 +1,13 @@
+16. Hukuk Dairesi 2018/5472 E. , 2019/6050 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+1- Dosya arasında, gerekçeli karar ve temyiz dilekçesinin, davalılardan ... TC. kimlik numaralı ... vekili Av. ...’a, davacılardan ... mirasçılarından ... TC. kimlik numaralı ... ’a ve müdahil ... mirasçılarından ... TC. kimlik numaralı ...'e tebliğ edildiğine dair bir bilgi ve belge bulunmamaktadır. Karar ve temyiz dilekçesi adı geçenlere ve tebliğ edilmişse buna ilişkin tebliğ belgesinin dosyaya eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması; tebliğ edilmemişse 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde her birine ayrı ayrı tebliğ edilerek temyiz sürelerinin beklenmesi,
+2- Dosya arasında bulunan 18.04.2012 tarihli teknik bilirkişi raporunda aktarılan davanın konusu olduğu belirtilen 259 (ifrazla 1085 ve 1086), ...,...,... parsel sayılı taşınmazların halen davalı olduğu anlaşılmakla bu taşınmazlarla ilgili dava dosyası/dosyaları belirlenerek, getirtilip dosyaya konulması,
+3- Aynı bilirkişi raporunda, aktarılan davanın konusu olduğu belirtilen 263 parsel sayılı taşınmazın (ifrazen ...,... ve 1216 parseller) kadastro tespitinin kesinleşmiş olduğu anlaşılmakla, kadastro tespiti hükmen kesinleşmiş ise ilgili dava dosyası ile taşınmazın tedavüllü tapu kaydının (geldi ve gittileri denetlenebilir biçimde kütük sayfalarının),
+4- Aynı bilirkişi raporunda aktarılan davanın konusu olduğu belirtilen ...,...,...,... ve 695 parsel sayılı taşınmazların kadastro tespitlerinin 12.11.2018 gününde kesinleştiği anlaşılmakla, taşınmazların kadastro tespitleri hükmen kesinleşmiş ise ilgili dava dosyaları ile taşınmazların tedavüllü tapu kayıtlarının (geldi ve gittileri denetlenebilir biçimde kütük sayfalarının),
+5- Yine, aynı bilirkişi raporunda aktarılan davanın konusu olduğu belirtilen ...,...,...,... ve 1003 parsel sayılı taşınmazlara ait kadastro tutanak örnekleri ile varsa dayanağı kayıtların, taşınmazların kadastro tespitleri hükmen kesinleşmiş ise ilgili dava dosyaları ile taşınmazların tedavüllü tapu kayıtlarının (geldi ve gittileri denetlenebilir biçimde kütük sayfalarının),
+6- Eldeki dava dosyasından 14.11.2014 günlü celsede tefrik edilen, Afşin Kadastro Mahkemesi'nin 1979/84 Esas sayılı dava dosyasının getirtilerek dosya arasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 07.10.2019 gününde oybirliğiyle karar verildi.
