@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2019/7877 E. , 2019/17887 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Hükmün açıklanmasının geri bırakılmasına dair karar ve mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanık ... hakkında verilen karar ilişkin yapılan temyiz incelemesinde;
+Yargıtay Ceza Genel Kurulunun 03.02.2009 gün 2009/13 Esas -12 Karar sayılı kararı uyarınca, sanık hakkında verilen 5271 sayılı CMK'nin 231. maddesi gereğince hükmün açıklanmasının geri bırakılması kararının, 5271 sayılı CMK'nin 231/12. maddesi uyarınca itirazı kabil olup, temyizi mümkün bulunmadığından, itiraz mercii tarafından tetkik edilmek üzere, dosyanın temyizen incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+2) Sanıklar ...,..., ..., ... hakkında verilen mahkumiyet hükümlerine ilişkin yapılan temyiz incelemesinde;
+a) Katılan hakkında Çanakkale Adli Tıp Şube Müdürlüğü tarafından düzenlenen 24.03.2015 tarihli raporda, "olay tarihli nazal grafilerin radyoloji uzmanına okutularak kırığın tipi (lineer, parçalı) konusunda düzenlenecek raporun teminen gönderilmesi gerektiği" bildirildiği halde, Çanakkale Devlet Hastanesi tarafından düzenlenen ve kemik kırığının hayati fonksiyonlara etkisine dair derecesinin belirtilmediği yetersiz nitelikte raporun hükme esas alındığı anlaşılmakla, katılanın tedavi evrakları, geçici ve kesin raporlarıyla birlikte en yakın Adli Tıp Kurumuna sevk edilerek, 5237 sayılı TCK'nin 86. ve 87. maddelerinde belirlenen ölçütlere göre rapor alınması gerektiği gözetilmeden, yetersiz rapora dayanılarak eksik inceleme ile yazılı şekilde hüküm kurulması,
+b) Yargıtay Ceza Genel Kurulunun 25/04/2017 tarihli ve E.2015/1167 - K.2017/247 sayılı kararında da belirtildiği üzere, sanıklar ...,... ve ... hakkında, 5271 sayılı CMK’nin 226. maddesi hükmü gereğince ek savunma hakkı tanınmadan, iddianamede gösterilmeyen TCK’nin 86/1. maddesinin uygulanması yine sanık ... hakkında TCK’nin 86/1, 86/3-e maddelerinin uygulanması suretiyle sanıkların savunma hakkının kısıtlanması,
+c) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanıkların hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafiinin ve sanıklar ..., ... ve ...'nin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, CMUK’un 326/son maddesine göre sanıkların kazanılmış hakkının saklı tutulmasına, 07.10.2019 gününde oy birliğiyle karar verildi.
