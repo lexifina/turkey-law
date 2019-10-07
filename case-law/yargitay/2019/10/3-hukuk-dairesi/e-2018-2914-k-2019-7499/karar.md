@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2018/2914 E. , 2019/7499 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA BÖLGE ADLİYE MAHKEMESİ 24. HUKUK DAİRESİ
+
+Taraflar arasında ilk derece mahkemesinde görülen Tüketici Sorunları Hakem Heyeti Kararına İtiraz davasında davanın kısmen kabulüne dair verilen hüküm hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelenmesi sonucunda; 6502 sayılı Kanunun 70/5 maddesi ve 6100 sayılı HMK’nın 341/2 maddesi uyarınca davacının istinaf başvurusunun reddine karar verilmiş, bu kararın davacı tarafından temyiz edilmesi neticesinde ise bölge adliye mahkemesince verilen 15/01/2018 tarihli ek kararla davacının temyiz talebinin 362/1-a maddesi gereğince miktar itibariyle reddine karar verilmiş; bu defa ek kararın da davacı tarafından temyiz, davalı vekili tarafından katılma yoluyla temyiz edilmesi üzerine, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+6763 sayılı yasa ile 6100 sayılı HMK'ya eklenen geçici 1. madde uyarınca, aynı Kanun'un 362. maddesinde öngörülen kesinlik sınırı 01.01.2017 tarihinden itibaren 41.530,00 TL ye çıkarılmıştır. İstinaf incelemesi sonucunda verilen hüküm, karar tarihi itibariyle kesin niteliktedir.
+Bölge Adliye Mahkemesince bu yön saptanmak suretiyle verilen temyiz isteminin reddine ilişkin ek kararda bir isabetsizlik bulunmamaktadır. Bu nedenle yerinde olmayan temyiz istemlerinin reddi ile yasaya uygun bulunan 15.01.2018 tarihli EK KARARIN ONANMASINA, 8,50'şer TL temyiz harcının temyiz edenlere yükletilmesine, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 07.10.2019 tarihinde oy birliğiyle karar verildi.
