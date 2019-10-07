@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2016/10360 E. , 2019/7037 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+1- Sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., hakkında kurulan beraat hükümlerine yönelik katılan vekilinin temyiz taleplerinin incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “kamu görevlisinin resmi belgede sahteciliği” suçunun Kanunda gerektirdiği cezasının türü ve üst sınırına göre tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK'nin 102/3 ve 104/2. maddelerinde öngörülen dava zamanaşımının, en son suçun işlendiği 31.10.2003 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak sanıklar hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK'nin 102/3, 104/2 ve 5271 sayılı CMK'nin 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE,
+2-Sanıklar ... ve ... hakkında kurulan beraat hükümlerine yönelik katılan vekilinin temyiz taleplerinin incelenmesinde;
+Sanık ...’ın UYAP aracılığı ile MERNİS üzerinden temin edilen nüfus kaydında, hükümden sonra 12.10.2018 tarihinde, sanık ...’in UYAP aracılığı ile MERNİS üzerinden temin edilen nüfus kaydında, hükümden sonra 09.08.2016 tarihinde öldüğü belirtildiğinden, bu durumun kesin olarak tespiti halinde 5237 sayılı TCK'niın 64. maddesi uyarınca kamu davasının düşürülmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA,07.10.2019 tarihinde oy birliği ile karar verildi.
