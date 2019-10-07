@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2018/3241 E. , 2019/6045 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+1- Dava konusu taşınmazlardan 176 ada ... parsel sayılı taşınmaza revizyon gören K. Sani 1929 tarih, 77; 09.10.1951 tarih 36; 29.09.1959 tarih 90; 15.03.1963 tarih, 83; 21.12.1965 tarih, 174 ve 11.07.1967 tarih 57 sıra numaralı tapu kayıtlarının tesisinden itibaren tüm tedavüllerinin (köy, mahalle, mevki, cins, sınırlar, yüzölçümü, malik, hisse, geldi, gitti ve revizyona ilişkin tüm bilgileri içerir ve okunaklı şekilde), varsa tesis ve ifraz haritalarının Mahalli Tapu Müdürlüğünden (eski yazı tapu kayıtları varsa Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından) ayrı ayrı sorulup getirtilmesi; yine söz konusu tapu kayıtlarının revizyon gördüğü 176 ada 28 ila 48; 50 ve 51 parsel sayılı taşınmazlar ile varsa söz konusu tapu kayıtlarının revizyon görmüş olduğu diğer taşınmazlara ait kadastro tutanak örnekleri ile bu taşınmazlar hakkında kadastro sonucu oluşan tapu kayıtlarının,
+2- Yine, ... ada 28 ila 48; 50 ve 51 parsel sayılı taşınmazları dıştan çevreleyen tüm taşınmazların ada ve parsel numaraları belirlenerek; bu taşınmazlara ait kadastro tespit tutanaklarının onaylı suretleri ile kadastro tespiti sırasında uygulanan kayıtların, taşınmazların kadastro tespitleri kesinleşmişse kadastro sonucunda oluşan tapu kayıtlarının getirtilerek dosya içerisine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 07.10.2019 gününde oybirliğiyle karar verildi.
