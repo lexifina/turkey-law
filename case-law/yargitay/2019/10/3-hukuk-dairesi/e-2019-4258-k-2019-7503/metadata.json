@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "3. Hukuk Dairesi",
+  "chamber_as_listed": "3. Hukuk Dairesi",
+  "esas_no": "2019/4258",
+  "karar_no": "2019/7503",
+  "decision_date": "2019-10-07",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=554563000",
+  "source_id": "554563000",
+  "source_sha256": "b7e32d21c431500a6ec4cc8c3604fc32e72894bafbde35c89608d0ed62f4d6f5",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:554563000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
