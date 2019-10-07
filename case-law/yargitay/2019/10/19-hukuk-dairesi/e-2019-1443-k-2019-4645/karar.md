@@ -1,0 +1,6 @@
+19. Hukuk Dairesi 2019/1443 E. , 2019/4645 K.
+
+"İçtihat Metni"Davacı ... Petrolcülük San. ve Tic. A.Ş. vek. Av. ... ile davalı ... vek. Av. ... aralarındaki itirazın iptali davası hakkında Mersin 5. Asliye Hukuk Mahkemesi'nden verilen 2014/420 esas ve 2016/137 karar sayılı ve 16.06.2016 tarihli kararın davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği görüşülüp düşünüldü.
+- K A R A R -
+Heyetçe incelenmesine gerek görülen Mersin 1. İcra Müdürlüğü'nün 2014/1954 esas sayılı icra takip dosyası aslının dosya arasına alınarak birlikte gönderilmesi için dosya Dairemizin 2016/19224 esas ve 2018/4090 karar sayılı ve 21.01.2019 tarihli kararı ile geri çevrilmesine rağmen dosyanın geri çevirme gereğinin yerine getirilmeden gönderildiği görülmüştür.
+Geri çevirme gereklerinin titizlikle yerine getirilmemesinin ilgililerin sorumluluğunu doğuracağı kuşkusuzdur. Gecikmeye mahal vermeden Mersin 1. İcra Müdürlüğü'nün 2014/1954 esas sayılı icra takip dosyasının aslı veya onaylı örneğinin (yeniden geri çevirmeye mahal verilmemesi, bu doğrultuda; içeriğinde takip talebi, ödeme emri, tarih şerhli ödeme emri tebligat parçası, takibe itiraz dilekçesinin bulunduğunun özellikle kontrol edilerek) eklenerek birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 07/10/2019 gününde oybirliğiyle karar verildi.
