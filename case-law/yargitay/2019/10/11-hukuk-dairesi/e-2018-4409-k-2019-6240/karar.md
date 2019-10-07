@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2018/4409 E. , 2019/6240 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL BÖLGE ADLİYE MAHKEMESİ 14. HUKUK DAİRESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada İstanbul 18. Asliye Ticaret Mahkemesince verilen 03/05/2017 tarih ve 2011/92 E- 2017/391 K. sayılı kararın taraf vekilleri tarafından istinaf edilmesi üzerine, istinaf isteminin esastan reddine dair İstanbul Bölge Adliye Mahkemesi 14. Hukuk Dairesi'nce verilen 05/07/2018 tarih ve 2018/181 E- 2018/714 K. sayılı kararın Yargıtay'ca incelenmesi taraf vekilleri tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili şirketin ürünü olan D-Smart'ın Doğan Medya Grubu'nun hizmete sunduğu, dijital platform özellikleri ile normal uydu alıcısı özelliklerini bir araya getiren, aylık abone sistemi olmayan, ileri teknoloji ürünü yeni bir dijital platform olduğunu, davalı T Medya Yatırım San. Tic. A.Ş (Akşam Gazetesi) ile Digital Platform Hizmetleri A.Ş (Digitürk) aynı grup içinde yer alıp sahip ve yöneticilerinin büyük oranda aynı olduğunu ve müvekkili ile rekabet halinde olduklarını, Digitürk'ün yayın organı gibi faaliyet gösteren Akşam Gazetesi'nin sürekli olarak müvekkili aleyhinde asılsız haberler yaptığını, müvekkilini devamlı olarak kötülediğini, kendi digital yayın platformu olan Digitürk lehine haksız rekabete neden olduğunu belirterek davalının bu yayınlarının haksız rekabet oluşturduğunun tespitine karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, davalı tarafından yayınlanan Akşam gazetesinin 03/09/2007, 28/08/2007, 10/09/2007, 07/08/2007 tarihli sayılarında davacı hakkında yapılan bir kısım haberlerin TTK.m.45 ve 57 kapsamında haksız rekabet niteliğinde olduğu gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+Kararı taraf vekilleri istinaf etmişlerdir.
+İstanbul Bölge Adliye Mahkemesince, taraf vekillerinin istinaf başvurularının esastan reddine karar verilmiştir.
+Kararı taraf vekilleri temyiz etmişlerdir.
+Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kuralları gözetildiğinde İlk Derece Mahkemesince verilen kararda bir isabetsizlik olmadığının anlaşılmasına göre yapılan istinaf başvurusunun HMK'nın 353/b-1 maddesi uyarınca Bölge Adliye Mahkemesince esastan reddine ilişkin kararın usul ve yasaya uygun olduğu kanısına varıldığından Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarda açıklanan nedenlerle, taraf vekilleri temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının Bölge Adliye Mahkemesine gönderilmesine, aşağıda yazılı bakiye 8,50 TL temyiz ilam harcının temyiz eden taraflardan ayrı ayrı alınmasına, 07/10/2019 tarihinde kesin olarak oybirliğiyle karar verildi.
