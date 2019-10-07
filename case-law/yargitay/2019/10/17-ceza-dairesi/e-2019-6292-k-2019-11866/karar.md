@@ -1,0 +1,8 @@
+17. Ceza Dairesi 2019/6292 E. , 2019/11866 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜMLER : Mahkumiyet, temyiz isteminin reddi
+
+Kırşehir 2. Asliye Ceza Mahkemesinin 2017/651 Esas ve 2018/443 Karar sayılı ilamı ile hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından verilen mahkumiyet hükmüne karşı, sanık ve müdafiinin CMK'nın 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Ankara Bölge Adliye Mahkemesi 13. Ceza Dairesince duruşma açılarak yapılan yargılama sonucu verilen 11.09.2018 gün, 2018/2177 Esas ve 2018/1501 Karar sayılı "Mahkumiyet" ve 07.01.2019 gün, 2018/2177 Esas ve 2018/1501 Karar sayılı "Temyiz İsteminin Reddi" kararlarına karşı, sanık tarafından usulüne uygun olarak açılan temyiz davası incelenip görüşüldü:
+Sanığın, usulüne uygun olarak tefhim edilen kararı 5271 saylı CMK'nın 291. maddesinde öngörülen 15 günlük yasal süre geçtikten sonra temyiz ettiği, Ankara Bölge Adliye Mahkemesi 13. Ceza Dairesinin 07.01.2019 tarih, 2018/2177 Esas ve 2018/1501 Karar sayılı ek kararı ile CMK’nın 296/1. maddesi ile verilen yetkiye dayanılarak temyizin reddine karar verildiği, sanığın CMK'nın 296/2. maddesindeki düzenleme ile temyizi kabil hale getirilen bu karara karşı temyiz talebinde bulunduğu, Bölge Adliye Mahkemesince verilen temyiz isteminin reddine ilişkin 07.01.2019 tarihli, 2018/2177 Esas ve 2018/15016 Karar sayılı ek kararda bir isabetsizlik görülmediği anlaşılmakla CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Bölge Adliye Mahkemesi kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİNE, 07.10.2019 tarihinde oy birliğiyle karar verildi.
