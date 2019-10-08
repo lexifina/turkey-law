@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/24460 E. , 2019/9605 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : CMK'nın 223/2-e maddesi gereğince beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, katılanlara ait şirkette bekçi olarak çalıştığı, şirkete ait yıkılması kararlaştırılan binada görevlendirildiği, bina deposunda bulunan asansör malzemelerinin bulunduğu, malzemelerin bırakılan yerde olmadığı, sanığın bu malzemeleri alarak uhdesinde tuttuğu iddia edilen somut olayda; sanığın aşamalarda değişmeyen inkara yönelik savunması, söz konusu malzemelerin sanığa teslim edildiğine dair delil bulunmaması, sanığın sorumluluğunun binanın tamamına ilişkin olması, binanın yıkımı sırasında binaya başka kişi ve grupların da gelip eşya almaları, yıkım firması ile katılan arasında sözleşmeye dayalı olarak binanın yıkılması ve sözleşmeye aykırı alınabilecek malzemelerin her iki firma arasındaki hukuki ihtilaf mahiyetinde olması, iki firma arasındaki anlaşmazlığın sanığın sorumluluğunu gerektirmediği hususları değerlendirilmek suretiyle, sanığın atılı suçtan mahkumiyetine yeterli kesin, inandırıcı ve her türlü kuşkudan arındırılmış delil elde edilemediği, yüklenen suçun sanık tarafından işlendiği sabit olmadığı gerekçelerine dayanan mahkemenin beraat hükmünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin eksik araştırma ile hüküm kurulduğu ve atılı eylemin sabit olduğuna yönelik temyiz itirazlarının reddiyle, hükmün ONANMASINA, 08/10/2019 tarihinde oybirliğiyle karar verildi.
