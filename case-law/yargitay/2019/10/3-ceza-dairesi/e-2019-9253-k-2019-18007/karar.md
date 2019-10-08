@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2019/9253 E. , 2019/18007 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyetlere dair
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık hakkında görevli memura direnme ve hakaret suçlarından verilen mahkumiyet hükümlerine yönelik temyiz talebinin incelenmesinde;
+Sanık hakkında görevli memura hakaret suçundan verilen mahkumiyet hükmünde; Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık müdafiinin temyiz sebeplerinin reddiyle hükümlerin istem gibi ONANMASINA,
+2) Sanık hakkında kasten yaralama suçundan verilen mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde;
+Adli tıp kriterleri açısından kemik kırıklarının hayat fonksiyonlarına etkisinin hafif (1) ile ağır (6) derece şeklinde sınıflandırılması ve 5237 sayılı TCK'nin 87/3. maddesinde kemik kırığının hayat fonksiyonlarına etkisine göre cezanın en fazla (1/2) oranında artırılması öngörülmüş olup, mağdur ... hakkında Marmaris Devlet Hastanesi’nce tanzim edilen 22.08.2015 tarihli adli genel adli muayene raporunda; “tibia fibula parçalı fraktür” oluşur nitelikte yaralandığı tespitinin yapıldığı, aynı hastanenin ortopedi ve travmatoloji uzmanında tanzim edilen 09.10.2015 tarihli genel adli muayene raporunda ise; mağdurda oluşan kırığın hayat fonksiyonlarına etkisinin ağır olduğu belirtilmesine rağmen, kırığın derecesinin belirlenmediği anlaşıldığından, mağdurun tüm doktor raporları ve tedavi evraklarının varsa grafilerinin temin edilerek en yakın ilgili Adli Tıp Kurumuna gönderilip, mağdurda meydana gelen kemik kırığının hayat fonksiyonlara etki derecesi ve 5237 sayılı TCK’nin 86 ve 87. maddelerindeki ölçütlere göre yaralanmasının niteliği konusunda duraksamaya yer vermeyecek şekilde kati raporu alındıktan sonra, sanığın hukuki durumun tespit ve tayini gerektiği gözetilmeksizin eksik inceleme ile yazılı şekilde hüküm tesisi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerle, 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı BOZULMASINA, 08.10.2019 gününde oy birliğiyle karar verildi.
