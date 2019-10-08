@@ -1,0 +1,8 @@
+17. Ceza Dairesi 2019/35 E. , 2019/11974 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından verilen hükümler bakımından eski hale getirme ve temyiz talebine ilişkin ek karar temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Yargıtay Cumhuriyet Başsavcılığınca 09/11/2018 tarihinde, sanığın temyiz talebi ile ilgili olarak denetim yapabilmek için soruşturma ve kovuşturma evrakının tümünün gönderilmesinin mahkemesinden istendiği, Mustafakemalpaşa 2. Asliye Ceza Mahkemesince dosyanın diğer sanık ... yönünden Yargıtay incelemesinde olması dolayısıyla evrakların tümünün gönderilmesinin mümkün olmadığı belirtilmiş, UYAP incelemesinde dosyanın 17/04/2019 tarihinde temyiz incelemesinin tamamlanarak mahkemesine gönderildiği anlaşılmış, sanığın eski hale getirme talebine ilişkin olarak yakını olduğu belirtilen şahsa yapılan tebligattan haberi olmadığını, bahse konu şahsı tanımadığını söylediği, bu sebeple şahsın belirlenerek ve gerekli görülmesi halinde kollukça araştırma yapılarak tebliği alan şahsın tespit edilmesi, gerekçeli karar tarihinden sonra yapılan tebligatların usulüne uygun olup olmadığı ve hangi hükümler çerçevesinde tebliğ işlemlerinin gerçekleştirildiğinin denetlenebilmesi bakımından dönen tebligat parçalarının dosya içerisinde bulunması gerektiğinden temyiz incelemesi tamamlanan dosyanın bütün soruşturma ve kovuşturma evraklarıyla bir bütün halinde gönderilmesinin sağlanması amacıyla Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE, 08/10/2019 tarihinde oy birliğiyle karar verildi.
