@@ -1,0 +1,8 @@
+19. Ceza Dairesi 2019/31265 E. , 2019/12350 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 1072 Sayılı Kanuna Muhalefet, Kumar Oynanması İçin Yer ve İmkan Sağlama
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvuruların süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Dairemizin 27/05/2019 tarihli kararı ile 25/11/2015 tarihinde sanık ...’un yokluğunda hüküm verildiği ve fakat adı geçen sanığa usulüne uygun yapılan tebligat yapıldığına dair tebligat parçasının dosyada bulunmadığı gerekçesiyle bu eksikliğin giderilmesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine karar verildiği, yerel Mahkemece dairemizin anılan kararında belirtilen eksikliğin giderilmediği, ancak dosyaya konulan 05/07/2019 tarihli tutanak ile sanığa yönelik dosyada mevcut tebligat parçasının bulunduğuna işaret edildiği anlaşılmakla, dosyada mevcut tebligat tutanağına kendisine haber verilen komşusunun adının yazılmayarak yalnızca “yan komşu” ibaresine yer verildiği, 7201 sayılı Tebligat Kanunu’nun 20. ve 21. maddeleri ile Tebligat Yönetmeliği’nin 29. maddesine aykırılık nedeniyle, muhatabın tebliği yapılan işlemden bilgilendirildiğinin belgelendirilememesi niteliğinde olduğundan, bu tebligatın geçersiz olduğu cihetle, adı geçene usulüne uygun karar tebliği yapılarak, sanığın gerekçeli temyiz dilekçesi vermesi halinde, ek tebliğname de düzenlendikten sonra iadesi için, dosyanın mahalline gönderilmek üzere, Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08/10/2019 tarihinde oy birliğiyle karar verildi.
