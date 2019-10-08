@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2019/2425 E. , 2019/4182 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Olası kastla öldürme
+HÜKÜM : TCK'nin 81/1, 53/1-a-c-d-e, 53/2, 53/3, 54/1, 63. maddeleri uyarınca 20 yıl hapis cezasına ilişkin hükmün istinaf isteminin "TCK'nin 21/2. maddesi gereğince" ibaresinin yazılması; müsadereye ilişkin (6) numaralı hüküm fıkrasının ilk paragrafının tamamen çıkarılması ve yerine"Adli emanetin 2015/5026 numarasında kayıtlı, tanık seyit kirse ait ve ruhsatsız olduğu anlaşılan..., ibareli bir adet av tüfeğinin 2521 sayılı Yasa uyarınca işlem yapılmak üzere idareye teslimine,aynı emanette kayıtlı ve bulundurulması ile taşınması bizatihi suç teşkil etmeyen 2 adet 12 mm çapında av fişeğinin tanık Seyit kirse iadesine, suçtan husule gelen bir adet 12 mm çapındaki kartuşunda TCK'nin 54/1. maddesi gereğince müsaderesine" cümlesinin yazılması suretiyle düzeltilerek esastan reddine.
+
+TÜRK MİLLETİ ADINA
+
+Sanık ... hakkında maktul ...’ye karşı olası kastla öldürme, suçundan kurulan mahkumiyet hükmünün sanık müdafii ve katılan ... vekili tarafından temyiz edilmesi üzerine yapılan incelemede; Ankara Bölge Adliye Mahkemesi 12. Ceza Dairesinin vermiş olduğu 29/05/2018 tarih ve 2017/3753 esas, 2018/1169 K. sayılı kararında isabetsizlik görülmemiş olduğundan, sanık müdafiinin vasfa, takdiri indirim nedenlerinin uygulanması gerektiğine, katılan ... vekilinin vasfa yönelen ve yerinde görülmeyen sair temyiz itirazlarının 5271 sayılı CMK'nin 302/1. maddesi uyarınca ESASTAN REDDİNE, aynı Kanunun 304/1. maddesi uyarınca dosyanın Eskişehir 2. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 12. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, sanık hakkında tayin olunan ceza miktarı ile tutuklu kaldığı süre dikkate alınarak sanık müdafinin tahliye talebinin reddine, 08/10/2019 gününde oy birliği ile karar verildi.
