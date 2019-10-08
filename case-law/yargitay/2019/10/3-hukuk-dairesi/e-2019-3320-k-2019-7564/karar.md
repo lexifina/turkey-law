@@ -1,0 +1,14 @@
+3. Hukuk Dairesi 2019/3320 E. , 2019/7564 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki yargılanmanın yenilenmesi davasının mahkemece yapılan yargılaması sonucunda, davanın reddine yönelik olarak verilen ek kararın hükmün, süresi talepte bulunan davalı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Talepte bulanan davalı, ... Sulh Hukuk Mahkemisinin 2014/1144 Esas, 2016/602 Karar sayılı ilamı ile aleyhine verilen kararın kesinleştiğini, davacı kiraya verenler arasında zorunlu dava arkadaşlığı bulunduğu halde taraf teşkilinin sağlanmadığını ve Kanun hükümlerinin yanlış uygulandığını belirterek yargılamanın iadesini talep etmiştir.
+Mahkemece; yargılamanın iadesi istenilen davanın esas ve karar numarası üzerinden verilen ek kararla yargılamanın iadesi talebinin reddine karar verilmiş, karar davalı vekili tarafından temyiz edilmiştir.
+6100 sayılı HMK'nın 374 vd. maddelerinde düzenlenen yargılamanın iadesi talebi, ayrı bir dava olarak açılır ve incelenir. Başka bir deyişle; dava, yargılamanın iadesi istenilen davanın devamı niteliğinde değildir.
+Diğer taraftan, 492 sayılı Harçlar Kanunu'nun 10 uncu maddesi; "İadei muhakemenin kabulü üzerine cereyan edecek davalar, yeni davalar gibi harca tabidir. İadei muhakeme talebinde bulunan neticede haklı çıkarsa evvelce alınan harç mahsup edilir." hükmünü içermektedir. Açıklanan bu madde hükmüne göre, yargılamanın iadesi davalarından başvurma harcı ile (davanın konusunun belli bir değeri içerip içermemesine göre) peşin karar ve ilam harcı alınmalıdır.
+Yukarıda açıklanan yasal düzenlemeler ve ilkeler çerçevesinde somut olay incelendiğinde; yargılamanın iadesini isteyen tarafından herhangi bir harç yatırılmadığı, ayrıca davanın ayrı bir dava olarak yeni esasa kaydedilmediği, mahkemece bu hususlar gözardı edilerek yargılamaya devam edildiği açıktır.
+Hâl böyle olunca, mahkemece; öncelikle talepte bulunandan, harcın alınması, sonrasında ise davanın yeni bir esasa kaydedilmesi ve işin esasının incelenmesi gerekirken, yanılgılı değerlendirme ile yasal gereklilikler yerine getirilmeden yazılı şekilde karar verilmesi bozmayı gerektirmiştir.
+2- Bozma nedenine göre; talepte bulunan davalının temyiz itirazlarının bu aşamada incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün HUMK'nın 428 inci maddesi gereğince BOZULMASINA, ikinci bentte açıklanan nedenlerle temyiz itirazlarının bu aşamada incelenmesine yer olmadığına ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 08/10/2019 tarihinde oy birliği ile karar verildi.
