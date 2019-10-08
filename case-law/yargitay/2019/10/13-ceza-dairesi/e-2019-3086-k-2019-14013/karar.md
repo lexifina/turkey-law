@@ -1,0 +1,8 @@
+13. Ceza Dairesi 2019/3086 E. , 2019/14013 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığını ihlal, mala zarar verme, başkalarına ait kimlik veya kimlik bilgilerini kullanmak, resmi belgede sahtecilik, kişiyi hürriyetinden yoksun kılma
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık ...’ın temyiz başvurusundan sonra olmak üzere sanık ...’ın Cumhuriyet Savcılığına 19.01.2016 tarihinde dilekçe vererek hükmü temyiz ettiğini beyan etmesi üzerine Mahkemesince, Cumhuriyet Savcılığına yazılan 20.01.2016 tarihli yazıda sanığa hükmün 20.11.2015 tarihinde tebliğ edildiği ve her hangi bir temyiz dilekçesi sunmadığının belirtildiği ve sanığın 25.01.2016 tarihinde eski hale getirme talepli temyiz dilekçesi sunduğu ve mahkemesince 26.01.2016 tarihli ek kararla infazı durdurularak temyiz başvurusunun Yargıtaya gönderilmesine karar verildiği ancak dosyada Yargıtay’a gönderildiğine dair temyiz formu vb.belgeye dosyada rastlanmadığı anlaşılmakla; sanık ...’ın dosyanın temyiz incelemesi için Yargıtay’a gönderilmesinden sonra olmak üzere mahkemesine 25.01.2016 tarihli eski hale getirme talepli temyiz dilekçesi verdiği ve dilekçesinin de Yargıtay Cumhuriyet Başsavcılığınca düzenlenen 04.01.2016 tarihli tebliğnameden sonra dosyasına geldiğinin anlaşılması karşısında, sanık ...’ın 10.09.2015 tarihli 2014/ 1456 E, 2015/1012 K sayılı hükme yönelik temyiz dilekçesine ilişkin olarak ek tebliğname düzenlendikten sonra, incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı’na TEVDİİNE, 08.10.2019 tarihinde oybirliğiyle karar verildi.
