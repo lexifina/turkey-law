@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2016/11833 E. , 2019/7060 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında, TCK'nin 43/1 maddesi uyarınca artırım yapıldığı sırada cezanın 3 yıl 9 ay yerine, 3 yıl 6 ay; TCK 62 maddesi uyarınca da indirim yapıldığında sonuç cezanın 3 yıl 1 ay 15 gün yerine, 2 yıl 11 ay olarak belirlenmesi suretiyle eksik ceza tayini isabetsizliği aleyhe temyiz bulunmadığından bozma sebebi yapılmamış; 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen diğer temyiz nedenlerinin reddine, ancak;
+Sahte fatura düzenlemek ve kullanmak suçlarının birbirinden ayrı ve bağımsız suçlar olduğu, bu suçların birbirine dönüşmeyeceği göz önünde bulundurulduğunda; sanık hakkında vergi inceleme raporları ve dava şartı olan mütalaya uygun olarak 2009 ve 2010 takvim yıllarında sahte fatura düzenlemek suçundan kamu davası açıldığı, hükmün gerekçesinde de sanığın sahte fatura düzenlediği kabul edilmesine rağmen, hüküm fıkrasında suç adının “sahte fatura kullanmak” olarak yazılması,
+Yasaya aykırı, sanık müdafiinin temyiz talebi bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun’un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 1. ve 2. sırasında yer alan paragraflardan “sahte belge kullanma” ibareleri çıkarılarak yerine ''sahte fatura düzenleme'' ibarelerinin yazılması suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 08.10.2019 tarihinde oy birliğiyle karar verildi.
