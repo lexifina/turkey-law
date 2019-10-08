@@ -1,0 +1,10 @@
+10. Ceza Dairesi 2019/1797 E. , 2019/6178 K.
+
+"İçtihat Metni"Mahkeme : İZMİR 41. Asliye Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Aynen infaz mahiyetinde mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Hükümlü hakkında İzmir (Kapatılan) 20. Sulh Ceza Mahkemesinin 14/07/2011 tarih ve 2011/1211 esas 2011/266 sayılı kararıyla kullanmak için uyuşturucu madde bulundurma suçundan tedavi ve denetimli serbestlik tedbiri uygulanmasına karar verildiği, sanığın tedbirin gereklerine uymaması üzerine kaydın kapatılarak aynı Mahkemenin 12/12/2013 tarih ve 2013/388 esas, 2013/906 karar sayılı hükmü ile TCK'nın 191. maddesinin 1. fıkrası uyarınca 1 yıl hapis cezası ile cezalandırılmasına ve TCK'nın 50/1-d maddesi uyarınca “mahkum olunan ceza süresi kadar (1 yıl) süre ile uyuşturucu madde içmekten, uyuşturucu madde içilen kapalı ortamlarda bulunmak ve açık içki satışı yapılan yerlere gitmekten yasaklanma seçenek yaptırımına çevrilmesine” karar verildiği, hükmün kesinleştirilerek infaz için Denetimli Serbestlik Müdürlüğüne gönderildiği, ancak hükümlünün yükümlülüklerini ihlal ettiğinin bildirilmesi üzerine, hükmün infazı aşamasında, tedbirin gereklerine uygun davranılmaması nedeniyle TCK'nın 50. maddesinin 6. fıkrası uyarınca İzmir 41. Asliye Ceza Mahkemesi tarafından duruşma açılarak 12/01/2015 tarihinde sanığın TCK'nın 191/1 ve 62. maddeleri uyarınca 10 ay hapis cezası ile cezalandırılmasına karar verildiği anlaşılmıştır.
+5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 98 ve 101. maddeleri uyarınca infaza yönelik olarak verilen İzmir (Kapatılan) 41. Asliye Ceza Mahkemesinin 12/01/2015 tarih 2014/1444 esas, 2015/10 sayılı kararının, aynı Kanunun 101/3. maddesi uyarınca temyiz değil, itiraza tabi olması nedeniyle, 5271 sayılı CMK'nın 264/2. maddesi uyarınca itirazla ilgili gerekli kararın yetkili ve görevli itiraz merciince verilmesi için, dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 08.10.2019 tarihinde oybirliğiyle karar verildi.
