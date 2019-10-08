@@ -1,0 +1,10 @@
+3. Hukuk Dairesi 2018/4594 E. , 2019/7610 K.
+
+"İçtihat Metni"MAHKEMESİ : GAZİANTEP BÖLGE ADLİYE MAHKEMESİ 13. HUKUK DAİRESİ
+
+Taraflar arasında ilk derece mahkemesinde görülen abonelik tesisi davasının reddine dair verilen hüküm hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelenmesi sonucunda; davacı istinaf başvurusunun esastan reddine yönelik olarak verilen hükmün, süresi içinde davacı tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Temyiz incelemesi aşamasında, 7143 sayılı Vergi ve Diğer Bazı Alacakların Yeniden Yapılandırılması ile Bazı Kanunlarda Değişiklik Yapılmasına İlişkin Kanun ile 3194 sayılı İmar Kanunu'na ilave edilen geçici 16. madde, 18.05.2018 tarih ve 30425 sayılı Resmi Gazete'de yayımlanarak yürürlüğe girmiş olup; belirtilen yasa kapsamında, ruhsatsız veya ruhsat ve eklerine aykırı yapıların kayıt altına alınması ve imar barışının sağlanması amacıyla, 31/12/2017 tarihinden önce yapılmış yapılar için yasada belirtilen şartların sağlanması koşuluyla, başvuru sahiplerine Yapı Kayıt Belgesi verilebileceği ve bu belgeyi alan yapılara da, talep halinde ilgili mevzuatta tanımlanan ait olduğu abone grubu dikkate alınarak geçici olarak su, elektrik ve doğalgaz bağlanabileceği düzenlenmiştir.
+01.07.2019 tarih ve 30818 sayılı Resmi Gazete’de yayımlanan 1267 Sayılı Cumhurbaşkanlığı Kararı ile ilgili yasa gereği yapı kayıt belge başvuru süresi 31.12.2019 tarihine kadar uzatılmıştır.
+Dosya kapsamından; davacının temyiz incelemesi aşamasında ilgili yasa gereği almış olduğu yapı kayıt belgesini dosyaya sunduğu ancak bu belge uyarınca abonelik tesisi işlemi yapılıp yapılmadığına ilişkin dosyada herhangi bir bilgi ve belge bulunmadığı anlaşılmaktadır.
+Buna göre; yapı kayıt belgesine istinaden davacı adına abonelik (doğalgaz aboneliği) başvurusu bulunup bulunmadığı ve abonelik tesis edilip edilmediği hususunun tespitinden sonra iadesi için dosyanın Gaziantep Bölge Adliye Mahkemesi 13. Hukuk Dairesi’ne GERİ ÇEVRİLMESİNE, 08.10.2019 gününde oy birliğiyle karar verildi.
