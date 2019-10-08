@@ -1,0 +1,19 @@
+5. Hukuk Dairesi 2019/1574 E. , 2019/15798 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 14/11/2018 gün ve 2017/28498 Esas - 2018/20497 Karar sayılı ilama karşı davacı idare vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+
+- K A R A R -
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkin davada mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak davanın reddine dair verilen hüküm davacı idare vekilinin temyizi üzerine Dairemizce onanmış, bu karara karşı davacı idare vekilince karar düzeltme isteminde bulunulmuştur.
+Haklarında açılan davanın reddine karar verilen davalılar adına kayıtlı olan tapu kaydının iptali ile davacı idare adına tescilinin kesin olarak hüküm altına alınması sebebiyle taşınmaz idare adına tescil edilmiş ise, idare adına oluşan tapu kaydının iptali ile yeniden davalı adına tesciline, ilk kararla tespit edilen ve davacı idarece bankaya bloke edilen kamulaştırma bedeli davalıya ödenmiş ise davalıdan faizsiz olarak tahsili ile davacı idareye verilmesine, ödenmemiş ise idareye iadesine karar verilmesi gerektiğinin gözetilmediği bu kez yapılan incelemede anlaşıldığından
+Davacı idare vekilinin karar düzeltme isteminin kabulü ile; Dairemizin 14.11.2018 günlü 2017/28498E.-2018/20497K. sayılı onama ilamının kaldırılmasına karar verildikten sonra yapılan değerlendirmede;
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, kamulaştırma bedelinin davacı idare tarafından 15 günlük kesin süre içinde depo edilmemesi nedeniyle davanın reddine karar verilmiş; hüküm, davacı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre, davanın reddine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1)Acele el koyma kararı ile tespit edilen ve davacı idarece bankaya bloke edilen kamulaştırma bedeli bu davalılara ödenmiş ise adı geçen davalılardan faizsiz olarak tahsili ile davacı idareye verilmesine, ödenmemiş ise idareye iadesine karar verilmesi gerektiğinin düşünülmemesi,
+2) Mahkemece verilen ilk karar ile dava konusu taşınmazın davalı adına kayıtlı olan tapu kaydının iptali ile davacı idare adına tescilinin kesin olarak hüküm altına alınması sebebiyle taşınmaz idare adına tescil edilmiş ise, idare adına oluşan tapu kaydının iptali ile yeniden davalı adına tesciline karar verilmesi gerektiğinin gözetilmemesi,
+Doğru değilse de; bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+a) Gerekçeli kararın hüküm fıkrasının; 1 numaralı bendinde geçen (reddine) kelimesinden sonra gelmek üzere, (idarece bankaya bloke edilen kamulaştırma bedeli davalıya ödenmiş ise davalıdan tahsili ile davacı idareye verilmesine, ödenmemiş ise idareye iadesine) ibaresinin
+b)Aynı bendin sonuna gelmek üzere (mahkemece verilen ilk karar ile dava konusu taşınmazın tapu kaydının iptali ile davacı idare adına tescili yapılmış ise idare adına oluşan tapu kaydının iptali ile yeniden davalı adına tesciline) cümlesinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davacıdan peşin alınan temyiz harcı ile karar düzeltme harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 08/10/2019 gününde oybirliğiyle karar verildi.
