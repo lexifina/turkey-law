@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2017/3200 E. , 2019/4183 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme, 6136 sayılı Kanuna aykırılık.
+HÜKÜM : 1- 6136 sayılı Kanunun 13/1, TCK.nin 62/1, 52/2-3, 61/8. maddeleri uyarınca 2 sene 1 ay hapis ve 2.250.- TL. adli para cezası,
+2- TCK.nin 81/1, 62/1. maddeleri uyarınca 25 yıl hapis cezası (2 kez).
+
+TÜRK MİLLETİ ADINA
+
+Katılanların, 6136 sayılı Yasaya aykırılık suçundan kurulan hükmü temyize yetkisi bulunmadığından, katılanlar vekillerinin bu suçtan kurulan mahkumiyet hükmüne yönelik temyiz isteminin, CMUK.un 317. maddesi uyarınca REDDİNE karar verilmiştir.
+Toplanan deliller karar yerinde incelenip, sanık ...’in, maktuller ......’e karşı kasten öldürme ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin ve takdire ilişkin cezayı azaltıcı sebebin niteliği ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme nedeni dışında bir isabetsizlik görülmediğinden, sanık müdafiinin; temyiz dilekçesi ve duruşmalı incelemedeki TCKnin 25 ve 27/2. maddelerinin uygulanması gerektiğine, haksız tahrikin varlığına, 6136 sayılı Yasaya aykırılıktan ceza verilirken teşdit yapılmaması gerektiğine vesaireye, katılanlar vekilinin; tasarlamanın varlığına, takdiri indirim nedenlerinin uygulanmaması gerektiğine vesaireye yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, 24.11.2015 günlü Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nin 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu madde ile yaptığı uygulamalar kanuna aykırı ise de bu husus yeniden yargılama yapılmasını gerektirmediğinden, CMUK'un 322. maddesindeki yetkiye dayanılarak; hüküm fıkrasında yer alan 5237 sayılı TCK'nin 53. maddesinin uygulanmasına ilişkin bölümlerin "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nin 53/1-2-3. maddelerinin tatbikine" şeklinde DÜZELTİLEN, kasten öldürme suçları açısından re’sen de temyize tabi hükümlerin, tebliğnamedeki düşünceye uygun olarak ONANMASINA, 08/10/2019 gününde oy birliği ile karar verildi.
+08/10/2019 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ......'in huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ......'ün yokluğunda 10/10/2019 gününde usulen ve açık olarak anlatıldı.
