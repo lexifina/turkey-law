@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2019/928 E. , 2019/3828 K.
+
+"İçtihat Metni"Davacı ... Orman Ürn. San. ve Tic. A.Ş. ile davalı ...Elektrik Tedarik San. ve Tic. Ltd. Şti. arasındaki davadan dolayı ... 8. Asliye Ticaret Mahkemesince verilen 20.02.2018 gün ve 2017/1211-2018/147 sayılı bozmaya uyularak verilen hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Dava, eser sözleşmesinden kaynaklanan cezai şartın tahsili istemine ilişkin olup mahkemece bozmaya uyularak davanın reddine dair verilen hüküm, davacı vekili tarafından süresi içerisinde temyiz olunmuştur.
+Davacı ... vekili Avukat ... adına düzenlenen ...4. Noterliği'nin 29.12.2017 gün ve 38997 yevmiye nolu vekâletnamenin süreli olduğu ve sürenin 31.12.2019 tarihi mesai bitimi ile sona erdiği belirtildiğinden, temyiz tarihi olan 19.02.2019 itibari ile de sürenin sona erdiği anlaşılmakla varsa yeniden düzenlenen vekâletname örneğinin ibraz ettirilmesi, aksi takdirde mahkeme kararının davacı asıla tebliği ile temyiz süresi de beklenilerek temyiz isteminde bulunulduğunda, gerekli işlemler ikmâl edildikten sonra gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 08.10.2019 gününde oybirliğiyle karar verildi.
