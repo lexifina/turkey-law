@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2019/1209 E. , 2019/7167 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+No : 2016/52-2018/314
+
+Dava, sigorta başlangıç tarihinin 01.02.1993 olduğu ve 01.02.1993 tarihinde 1 gün süre ile çalıştığının tespiti istemine ilişkindir.
+Mahkemece, bozmaya uyularak ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+506 sayılı Kanunun 60/G maddesi; “Bu maddenin uygulanmasında; 18 yaşından önce Malullük, Yaşlılık ve Ölüm Sigortalarına tabi olanların sigortalılık süresi, 18 yaşını doldurdukları tarihte başlamış kabul edilir. Ancak, bu tarihten önceki süreler için ödenen Malullük, Yaşlılık ve Ölüm Sigortaları primleri, prim ödeme gün sayılarının hesabına dahil edilir” düzenlemesi karşısında; aynı Yasanın Geçici 54. maddesi uyarınca 01.04.1981 tarihinden önce malullük, yaşlılık ve ölüm sigortalarına tescili bulunmayan davacı sigortalının; 18 yaşını ikmal ettiği tarihten önceye ilişkin tespite konu sigortalılığının bu çevrede değerlendirilmesi gerekmektedir. Bu nedenle, 10.05.1976 doğumlu olan davacı yönünden sigortalılık başlangıç tarihinin, anılan maddeler uyarınca 18 yaşını doldurduğu 10.05.1994 olarak kabulü gerektiği hususunun hükümde gözetilmemesi, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu konuların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle hükmün birinci bendinin tamamen silinerek, "506 sayılı Kanunun 60/G maddesi hükmü uyarınca davacının sigortalılık başlangıç tarihinin 18 yaşını ikmal ettiği 10.05.1994 olduğunun ve 01.02.1993 tarihindeki bir günlük çalışmaya yönelik ödenecek sigorta priminin, prim ödeme gün sayısının hesabına dahil edilmesi gerektiğinin tespitine" cümlesinin yazılmak suretiyle ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, 08/10/2019 gününde oybirliği ile karar verildi.
