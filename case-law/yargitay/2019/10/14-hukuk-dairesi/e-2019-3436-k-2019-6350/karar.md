@@ -1,0 +1,6 @@
+14. Hukuk Dairesi 2019/3436 E. , 2019/6350 K.
+
+"İçtihat Metni"
+Taraf arasındaki önalım hakkına dayalı tapu iptali ve tescil davası sonucunda mahkemece davanın kabulüne dair verilen hükmün ... Bölge Adliye Mahkemesi 7. Hukuk Dairesince istinaf incelemesi sonucunda davalı vekilinin istinaf talebinin kabulüne, yerel mahkeme kararının kaldırılmasına; davacının aktif dava ehliyetinin bulunmaması nedeniyle davanın reddine dair verilen kararın Dairemizce bozulması üzerine ... Bölge Adliye Mahkemesi 7. Hukuk Dairesince verilen 10.04.2019 günlü Direnme Karanının Yargıtayca incelenmesi davacı vekili tarafından istenilmekle, dosya 6100 sayılı Hukuk Muhakemesi Kanunun 373. Maddesinin 5. Fıkrası Uyarınca Dairemize gönderilmiştir. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün evrak incelenerek gereği düşünüldü.
+K A R A R
+Dairemizin 18.12.2018 gün ve 2018/3138 Esas, 2018/9162 Karar sayılı bozma kararının Kanuna, usule ve dosya kapsamına uygun olduğu, mahkemece verilen Direnme Kararının yerinde olmadığı anlaşıldığından, dosyanın dosyanın 6100 sayılı Hukuk Muhakemesi Kanunun 373.maddesinin 5.fıkrası uyarınca inceleme yapılmak üzere Yargıtay Hukuk Genel Kuruluna gönderilmesine, 08/10/2019 tarihinde oy birliğiyle karar verildi.
