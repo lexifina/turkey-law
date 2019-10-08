@@ -1,0 +1,8 @@
+21. Hukuk Dairesi 2019/4226 E. , 2019/5889 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+Asıl ve Birleşen Mahkemenin .../... E.sayılı davası bakımından;
+
+Asıl ve birleşen dava bakımından; Davacılar murisinin, iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine, ibranamenin geçersiz olduğunun tespiti davasının yapılan yargılaması sonunda; bozmaya uyarak ilamda yazılı nedenlerle, asıl davanın kısmen kabulüyle 168.157,55TL maddi ve manevi tazminatın yasal faiziyle birlikte davalılardan müştereken ve müteselsilen alınarak davacılara verilmesine, birleşen davanın kabulüne ilişkin hükmün süresi içinde temyizen incelenmesi davalılar vekillerince istenilmesi ve davalılardan ... Kargo Taşımacılık A.Ş.vekilince de duruşma talep edilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 08/10/2019 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalılardan ... Kargo Taşımacılık A.Ş. vekili Avukat ... ile davacılar vekili Avukat ... geldiler.Diğer davalı adına kimse gelmedi. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü ve aşağıdaki karar verildi.
+K A R A R
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına temyiz kapsam ve nedenlerine göre, davalılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, davacılar yararına takdir edilen 2.037,00TL duruşma Avukatlık parasının karşı tarafa yükletilmesine, aşağıda yazılı temyiz harcının temyiz eden davalılara yükletilmesine, 08/10/2019 gününde oybirliğiyle karar verildi.
