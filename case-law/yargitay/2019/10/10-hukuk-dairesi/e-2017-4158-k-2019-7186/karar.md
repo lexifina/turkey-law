@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2017/4158 E. , 2019/7186 K.
+
+"İçtihat Metni" ... adına Av. ... ile ... San. ve Tic. A.Ş. adına Av. ... ve feri müdahil ... adına Av. ...
+arasındaki dava hakkında İzmir 14. İş Mahkemesinden verilen 07/03/2017 günlü ve 2016/122 E. - 2017/52 K. sayılı kararın davalı ... feri müdahil Kurum avukatları tarafından istinaf yoluna başvurulması üzerine İzmir Bölge Adliye Mahkemesi 10. Hukuk Dairesinin 09/06/2017 gün ve 2017/1170 E. - 2017/741 K. sayılı hükmü ile istinaf isteminin esastan reddine dair verilmiş olan kararın temyizen incelenmesi davalı ... feri müdahil Kurum avukatı tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+
+1-Dosya içindeki kayıt ve belgelerden; davacının 1986/1, 2, ve 3. dönemlerde davalı işyerinde çalıştığı ve davalı kurum tarafından hizmetlerin iptal edildiği görüldüğü, Fer'i Müdahil ... İzmir Sosyal Güvenlik Kurumu İl Müdürlüğü'nden davalı döneme ilişkin hizmetlerin İptal gerekçesi ve ve dayanağı kayıtların istenilmediği ve dosya arasında bulunmadığı anlaşıldığı,
+2-Davacı sigortalının 1986/1, 2, ve 3. dönemlerde işyerinde çalıştığı ve Kurum tarafından hizmetlerin iptal edildiği, iptale ilişkin gerekçesi ve dayanağı kayıtların istenerek dosya içerisine konulması, ilgili bilgi ve belgelerin celp edilmek suretiyle dosya arasına alınmasından sonra iade edilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 08.10.2019 gününde oybirliğiyle karar verildi.
