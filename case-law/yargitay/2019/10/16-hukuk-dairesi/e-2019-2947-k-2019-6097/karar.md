@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2019/2947 E. , 2019/6097 K.
+
+"İçtihat Metni"MAHKEMESİ : ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın onanmasına ilişkin yukarda belirtilen ilamın karar düzeltme yolu ile incelenmesi ... mirasçıları tarafından süresinde istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+
+ahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiş, Dairemizin 08.02.2019 tarih 2016/1487-2019/801 Esas ve Karar sayılı ilamıyla hükmün onanmasına karar verilmiş, bu kez onama ilamına karşı davacılar vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Davanın kadastro tespitinden önceki sebeplere dayalı olarak açıldığı ve çekişmeli taşınmazın tespitinin 1972 tarihinde hükmen kesinleştiği, kadastro tespitinin kesinleştiği 1972 yılından eldeki davanın açıldığı 16.02.2015 tarihine kadar 3402 sayılı Yasa'nın 12/3. maddesinde düzenlenen 10 yıllık hak düşürücü sürenin geçtiği anlaşılmıştır. Hal böyle olunca davanın hak düşürücü sürenin geçmiş olması nedeniyle usulden reddine karar verilmesi gerekirken, esastan reddine karar verilmesi isabetsiz olduğundan, sonucu itibariyle doğru olan hükmün, gerekçesinin bu şekilde düzeltilmesi suretiyle onanmasına karar verilmesi gerekirken, hükmün doğrudan onanmış olduğu anlaşıldığından, karar düzeltme istemlerinin kabulü ile Dairemizin 08.02.2019 tarih 2016/1487-2019/801 Esas ve Karar sayılı onama kararının kaldırılmasına; gerekçenin bu şekilde DÜZELTİLEREK sonucu itibariyle doğru olan hükmün ONANMASINA, 08.10.2019 gününde oybirliğiyle karar verildi.
