@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2018/893 E. , 2019/8691 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+DAVA TÜRÜ : Katılma Payı Alacağı
+İLK DERECE
+MAHKEMESİ : Kayseri 4. Aile Mahkemesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Kayseri 4. Aile Mahkemesi hükmüne karşı davacı vekili ve davalı vekili tarafından istinaf yoluna başvurulması sonunda Ankara Bölge Adliye Mahkemesi 12. Hukuk Dairesince davacı tarafın istinaf isteminin reddine, davalı tarafın istinaf isteminin kabulüne yerel mahkeme kararının kaldırılmasına ve davanın kısmen kabulüne ve kısmen reddine karar verilmiş, bu kez de hükmün duruşmalı yapılması suretiyle Yargıtay'ca incelenmesi davalı vekili tarafından, duruşmasız olarak davacı vekili tarafından istenilmiştir. Dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 08.10.2019 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü temyiz eden davalı bizzat ve vekili Avukat ... ve karşı taraftan temyiz eden davacı vekili Avukat ..... geldiler. Duruşmaya başlanarak temyiz isteğinin süresi içinde olduğu anlaşıldıktan ve hazır bulunanların sözlü açıklaması dinlendikten sonra duruşmaya son verilerek, dosya incelendi gereği düşünüldü:
+
+K A R A R
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, mevcut deliller takdir edilerek karar verildiğine ve takdirde bir isabetsizlik bulunmadığına göre yerinde olmayan temyiz itirazlarının reddiyle Usul ve Kanuna uygun bulunan hükmün 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, Yargıtay duruşmasının yapıldığı tarihte yürürlükte bulunan avukatlık asgari ücret tarifesi hükümleri uyarınca 2.037,00 TL avukatlık ücretinin davalıdan alınarak Yargıtay duruşmasında avukat marifetiyle temsil olunan davacıya verilmesine, Yine Yargıtay duruşmasının yapıldığı tarihte yürürlükte bulunan avukatlık asgari ücret tarifesi hükümleri uyarınca 2.037,00 TL avukatlık ücretinin davacıdan alınarak Yargıtay duruşmasında avukat marifetiyle temsil olunan davalıya verilmesine, 31,40 TL peşin harcın onama harcına mahsubu ile kalan 13,00 TL'nin davacıdan alınmasına ve 683,10 TL onama harcının da peşin harçtan mahsubu ile artan 31,40 TL'nin istek halinde temyiz eden davalıya iadesine, 08/10/2019 tarihinde oybirliğiyle kararar verildi.
