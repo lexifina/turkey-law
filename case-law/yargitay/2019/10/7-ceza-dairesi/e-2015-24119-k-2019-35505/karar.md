@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2015/24119 E. , 2019/35505 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında 5607 sayılı Yasaya muhalefet iddiası ile açılan kamu davasının yapılan yargılaması neticesinde, 21.12.2010 tarihli karar ile hükmün açıklanmasının geri bırakılmasına karar verildiği, bu kararın hem ...(TAPDK) hem de Gümrük İdaresi'ne tebliğ edildiği, ancak sadece Gümrük İdaresi'nin itiraz ettiği, itiraz üzerine İstanbul 1. Ağır Ceza Mahkemesi'nin 03.03.2011 tarih ve 2011/344 değişik iş sayılı kararı ile kamu zararını ödeme koşulunun gerçekleşmediğinden bahisle hükmün açıklanmasının geri bırakılması kararının kaldırıldığı ve mahkemesince duruşma açılarak yeniden yapılan yargılama sonucunda da temyize konu 09.02.2012 tarihli hükmün kurulduğu anlaşılmakla,
+Suç tarihi ve ele geçen eşyanın niteliği nazara alındığında, sanığın eyleminin 4733 sayılı Yasaya muhalefet suçunu oluşturup bu suçtan doğrudan doğruya zarar görenin ise ... (Tütün ve Alkol Piyasası Düzenleme Kurumu) olduğu, Gümrük İdaresinin davaya katılma hakkının olmadığı ve mahkemece katılmasına karar verilmesinin de yasa yollarını kullanma hakkını vermeyeceği, bu anlamda hükmün açıklanmasının geri bırakılmasına ilişkin 21.12.2010 tarihli hükme yönelik Gümrük İdaresi'nin değil, ...'nın itiraz hakkının bulunduğu, itiraz hakkı olmayan Gümrük İdaresi'nin itirazı üzerine itiraz merciinin hükmün açıklanmasının geri bırakılması kararının kaldırılmasına karar vermesinin mümkün olmadığı gözetilmeden, bu şekilde itiraz üzerine verilen kararlara dayanılarak mahkemesince dosya yeniden esasa kaydedilip yargılama yapılarak yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 08.10.2019 tarihinde oy birliğiyle karar verildi.
