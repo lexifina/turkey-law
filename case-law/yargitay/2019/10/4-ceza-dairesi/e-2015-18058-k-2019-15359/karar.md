@@ -1,0 +1,11 @@
+4. Ceza Dairesi 2015/18058 E. , 2019/15359 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Silahla tehdit, 6136 sayılı Yasaya nuhalefet
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, sanık ... hakkında silahla tehdit ve 6136 sayılı Yasaya muhalefet suçlarından verilen mahkumiyet hükümlerine hasren dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir. Ancak;
+Tekerrüre esas alınan ilama konu kasıtlı suçların, TCK'nın 151/1 ve 86/2. maddeleri uyarınca hükmolunan mala zarar verme ve kasten basit yaralama suçları olması, 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkrayla uzlaştırma hükümlerinin yeniden düzenlenmesi, üçüncü fıkrada yer alan "etkin pişmanlık hükümlerine yer verilen suçlar ile" ibaresinin madde metninden çıkarılması nedeniyle tekerrüre esas alınan mala zarar verme suçunun uzlaştırma kapsamına alınması, kasten basit yaralama suçu yönünden ise uzlaşma önerisinin yapıldığı tarihte 5271 sayılı CMK'nın 253/3. maddesinde engel bulunduğu gözetilerek, yeni düzenleme karşısında bu suç yönünden de uzlaşma önerisinde bulunulması gerektiği anlaşılmış olmakla, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması karşısında anılan hükümler yönünden uzlaştırma işleminin olumlu sonuçlanmış olması durumunda, sanığın denetim süresinde işlediği başkaca kasıtlı suçlardan mahkum olup olmadığı tespit edilip sonucuna göre, tekerrür değerlendirilmesi zorunluluğu,
+Kanuna aykırı ve sanık ... müdafiinin temyiz nedenleri yerinde görüldüğünden HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 08.10.2019 tarihinde oybirliğiyle karar verildi.
