@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/7690 E. , 2019/7072 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : Beraat
+
+Sanıklara yüklenen suçtan zarar görüp kamu davasına katılma hakkı bulunan ve gerekçeli karar başlığına da katılan olarak yazılan şikayetçi kurum adına vekilinin 09/07/2012 havale tarihli dilekçe ile katılma talebinde bulunmasına rağmen, bu taleple ilgili olumlu ya da olumsuz bir karar verilmemiş ise de; katılan sıfatını alabilecek olan şikayetçinin, 5271 sayılı CMK'nin 260/1. maddesi gereğince Kanun yoluna başvurma hakkı bulunduğu kabul edilip aynı Kanun'un 237/2. maddesi uyarınca şikayetçi kurumun katılan olarak davaya kabulüne karar verilerek yapılan incelemede;
+Sanıklara yüklenen “2006 takvim yılında sahte fatura kullanmak” suçunun yasada gerektirdiği cezasının üst sınırına göre tabi olduğu 5237 sayılı Kanun'un 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suça konu faturaların KDV beyannamesinde kullanılması nedeniyle suç tarihi olan 21.01.2007 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz talepleri bu nedenle yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu konuda aynı Kanun'un 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkında açılan kamu davalarının gerçekleşen zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 08.10.2019 tarihinde oy birliği ile karar verildi.
