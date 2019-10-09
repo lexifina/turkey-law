@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2019/9992 E. , 2019/12049 K.
+
+"İçtihat Metni" Başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçundan sanık ... hakkında 17.05.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nın 268/1. maddesi delaleti ile 267/1. madde ve fıkrası uyarınca mahkumiyetine dair; İSTANBUL 11. Asliye Ceza Mahkemesinin 23.06.2015 gün ve 2015/114 esas, 2015/343 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Gerekçeli karar başlığında suç adının "Başkasına ait kimlik veya kimlik bilgilerini kullanma" yerine "iftira" olarak yazılması mahallinde düzeltilebilir maddi hata olarak kabul edilmiştir.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, denetimli serbestlik kararı verilmesine yönelik yerinde görülmeyen temyiz itirazının reddiyle hükmün ONANMASINA, 09.10.2019 gününde oybirliğiyle karar verildi.
