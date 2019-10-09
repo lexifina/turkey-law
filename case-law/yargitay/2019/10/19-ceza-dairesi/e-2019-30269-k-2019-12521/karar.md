@@ -1,0 +1,15 @@
+19. Ceza Dairesi 2019/30269 E. , 2019/12521 K.
+
+"İçtihat Metni"MAHKEMESİ : Donanma Komutanlığı Askeri Mahkemesi (Kapatılan)
+SUÇ : 1632 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece bozma üzerine verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+CMK'nin 231/11. maddesine göre, denetim süresi içinde kasten yeni bir suç işleyen sanık hakkında, açıklanması geri bırakılan hükmün aynen açıklanması ile yetinilmesi gerekirken, hükmedilen hapis cezasının 5237 sayılı TCK'nin 50. maddesine göre adli para cezasına çevrilmesine karar verilmesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yükletilen suçun sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve Kanun’da öngörülen suç tipine uyduğu, anlaşılmış ve ileri sürülen başkaca temyiz nedenleri yerinde görülmediği gibi hükmü etkileyecek oranda hukuka aykırılığa da rastlanmamıştır.
+Ancak,
+Gün adli para cezasının paraya çevrilmesi sırasında uygulama maddesinin 5237 sayılı TCK'nin 52/2. maddesi yerine TCK'nin 50. maddesinin gösterilmesi suretiyle CMK’nin 232/6. maddesine muhalefet edilmesi ve TCK'nin 52/4. maddesi gereğince ödenmeyen adli para cezasının infaz aşamasında hapis cezasına çevrilebileceğinin ihtarı ile yetinilmesi gerekirken adli para cezasının ödenmemesi halinde hapis cezasına çevrilmesine karar verilmesi suretiyle infazda yetkinin kısıtlanması,
+Kanuna aykırı ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye kısmen uygun olarak, hükmün BOZULMASINA, bu aykırılık yeniden yargılama yapılmasına gerek olmaksızın düzeltilebilir nitelikte olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 322. maddesi uyarınca, hükmün 2. maddesinin 4. bendinde yer verilen “TCK'nin 50 nci” ibaresinin çıkartılarak yerine “TCK'nin 52/2” ibaresinin yazılması, ayrıca aynı maddenin 5. bendinde yer verilen “...taksitlerden birinin zamanında ödenememesi halinde geri kalan kısmın tamamının bir kerede tahsil edilmesine ve ödenmeyen adli para cezasının hapse çevrilmesine, bu hususun da kendisine ihtaratına” cümlesinin çıkartılıp yerine "Taksitlerden birisinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edilebileceğinin ve ödenmeyen adli para cezasının infaz aşamasında Cumhuriyet Başsavcılığınca hapis cezasına çevrilebileceğinin ihtarına" cümlesi yazılması suretiyle, başkaca yönleri kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 09/10/2019 tarihinde oy birliğiyle karar verildi.
