@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2018/338 E. , 2019/4684 K.
+
+"İçtihat Metni"Davacı-karşı davalı... Hiz. San. ve Tic. Ltd. Şti. vek. Av. ... ile davalı-karşı davacı .... Şti. vek. Av. ... arasında görülen dava hakkında İzmir 1. Asliye Ticaret Mahkemesi ’nden verilen 2014/411 esas ve 2015/884 karar sayılı ve 13/10/2015 tarihli hükmün onanmasına ilişkin Dairemizin 2016/13874 esas ve 2017/6790 karar sayılı ve 10/10/2017 tarihli ilamına karşı davalı-karşı davacı vekilince süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği görüşülüp düşünüldü.
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan hallerden hiçbirisine uymayan davalı-karşı davacı vekilinin karar düzeltme isteminin REDDİNE, 27,10 -TL harç ve takdiren 384,00-TL. para cezasının karar düzeltme isteyen davalı-karşı davacıdan alınarak Hazineye gelir kaydedilmesine, 09/10/2019 gününde oybirliğiyle karar verildi.
