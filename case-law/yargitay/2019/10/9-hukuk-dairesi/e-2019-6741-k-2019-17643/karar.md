@@ -1,0 +1,11 @@
+9. Hukuk Dairesi 2019/6741 E. , 2019/17643 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalılardan ... Denizcilik Nak. San. ve Tic. Ltd. Şti. vekili tarafından istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+YARGITAY KARARI
+1- Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere göre, davalı ... Denizcilik Nak. San. ve Tic. Ltd. Şirketi’nin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2- Yabancı para borcuna hangi faizin uygulanacağı 3095 sayılı yasanın 4/a - (Ek madde: 14/11/1990 - 3678/30 md.) maddesinde düzenlenmiş olup, burada “ Sözleşmede daha yüksek akdi veya gecikme faizi kararlaştırılmadığı hallerde, yabancı para borcunun faizinde Devlet Bankalarının o yabancı para ile açılmış bir yıl vadeli mevduat hesabına ödediği en yüksek faiz oranı uygulanır.” kuralına yer verilmiştir.
+Uyuşmazlık konusu alacağının yabancı parayla tahsili talep edildiğinden bu alacağa 3095 sayılı Yasa’nın 4/a maddesi uyarınca, "Devlet bankalarınca USD üzerinden açılmış bir yıllık vadeli mevduata uygulanan en yüksek faize" hükmedilmesi gerekirken “USD cinsinden yasal faizi ile birlikte,” şeklinde hüküm kurulması hatalı olup, bozma sebebi ise de bu hususun düzeltilmesi yeniden yargılamayı gerektirmediğinden hükmün HMK.nın geçici 3/2. maddesi yollaması ile HUMK. nun 438/7. maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ:
+Hüküm fıkrasının 1/a numaralı bendindeki, “USD cinsinden yasal faizi ile birlikte” sözcüklerinin çıkarılarak, yerine “Devlet bankalarınca USD üzerinden açılmış bir yıllık vadeli mevduata uygulanan en yüksek faiz oranıyla birlikte” sözcüklerinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 28/09/2018 tarih ve 2018/2 E. - 2018/8 K. sayılı İBK. uyarınca onama harcı alınmasına yer olmadığına davalıdan alınan nispi temyiz harcının istekleri halinde ilgiliye iadesine, 09.10.2019 tarihinde oybirliği ile karar verildi.
