@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/6265 E. , 2019/7288 K.
+
+"İçtihat Metni"... adına Av. ... ile ... ve Yatak San. Tic. A.Ş. adına Av. ... arasındaki dava hakkında Kayseri 1. İş Mahkemesinden verilen 14/03/2017 günlü ve 2015/498 E. - 2017/142 K. sayılı karara karşı taraf avukatları tarafından istinaf yoluna başvurulması üzerine Ankara Bölge Adliye Mahkemesi 11. Hukuk Dairesinin 03/10/2017 gün ve 2017/1451 E. - 2017/1505 K. sayılı hükmü ile istinaf isteminin esastan reddine ilişkin kararın temyizen incelenmesi taraf avukatları tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+
+Davalı şirketin, 2016 yılında ülke genelinde ilan edilen olağanüstü hal kararı doğrultusunda, terörle mücadele çerçevesinde alınması zaruri olan tedbirler kapsamında yürürlüğe konulan kanun hükmünde kararnameler gereğince kapatılan şirkeler arasında olup olmadığı TMSF ve ilgili Ticaret Sicil Müdürlüğünden sorulup, dayanak belge ve kayıtların getirtilip dosyaya eklendikten sonra dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 09/10/2019 günü oybirliği ile karar verildi.
