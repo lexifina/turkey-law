@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/25728 E. , 2019/9663 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın yöneticiliğini yaptığı ... Turizm Otobüs işletmesine katılan ...'ın adına kayıtlı aracını, oto kiralama sözleşmesiyle kiraya verdiği, kira sözleşmesi bitiminde aracın teslim edilmediği, bu suretle sanığın üzerine atılı hizmet nedeni ile güveni kötüye kullanma suçunu işlediği iddia edilen olayda;
+Sanığın yöneticiliğini yaptığı...Turizm Otobüs işletmesi adına oto kiralama sözleşmesiyle katılan ... adına kayıtlı aracın kiralanması için sözleşme düzenlediği, sanığın kira süresi bitmesine rağmen aracı iade etmediği, kira süresince taahhüt edilen parayı da vermemeleri üzerine katılanların şikayetçi oldukları, aracın daha sonra hasarlı ve motoru yanık bir şekilde otoparkta bulunduğu, dosya içerisinde sanık ve hakkında ayırma kararı verilip İstanbul 53. Asliye Ceza Mahkemesinin 09/02/2016 tarih, 2012/764-2016/50 sayılı kararıyla TCK'nun 155/2. maddesine göre cezalandırılan ...'ın benzer eylemlerinin olduğu, Vergi Dairesi yazısına göre sanığın çalıştığı işletme ismiyle bir mükellefin olmadığı ve sanığın başından itibaren dolandırıcılık kastıyla hareket ettiği anlaşıldığından, sanığın TCK'nun 157.maddesinde düzenlenen, hükümden sonra ve 02.12.2016 tarih ve 29906 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. maddeleri gereğince uzlaştırmaya tabi dolandırıcılık suçundan cezalandırılması gerekirken yazılı şekilde beraatine karar verilmesi,
+Bozmayı gerektirmiş, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 09/10/2019 tarihinde oybirliğiyle karar verildi.
