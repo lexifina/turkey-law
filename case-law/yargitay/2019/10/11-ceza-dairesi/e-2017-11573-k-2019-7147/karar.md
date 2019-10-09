@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2017/11573 E. , 2019/7147 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Yargıtay İçtihadı Birleştirme Genel Kurulu'nun 14.12.1992 tarih ve 1/5 ve Ceza Genel Kurulu'nun 24.03.1998 tarih ve 51/106 sayılı kararlarında açıklandığı üzere, kambiyo senetlerinde yapılan sahteciliğin resmi belgede yapılmış sayılabilmesi için, ilgili kambiyo senedinin Türk Ticaret Kanunu’nda öngörülen bütün unsurlarını taşıması gerekir. Aksi takdirde yasal unsurları taşımayan bir kambiyo senedinde sahtecilik yapılması halinde fiil, özel belgede sahtecilik suçunu oluşturacaktır. 6102 sayılı TTK’nın 780 maddesi gereğince çeklerde bulunması zorunlu olan düzenleme (keşide) yerinin hiçbir duraksamaya yer vermeyecek ve başka yerleşim yerlerini çağrıştırmayacak biçimde açık, net ve herkes tarafından anlaşılabilir şekilde gösterilmesi gerekir. Dosya içerisinde örneği bulunan suça konu çekte keşide yeri olarak hiçbir kuşku ve duraksamaya yer vermeyecek biçimde anlaşılabilir bir idari birim yerinin belirtilmediği ve düzenleyenin ismi altında da bir adres gösterilmediği anlaşılmakla, kambiyo senetlerinin zorunlu unsurları taşımaması halinde eylemin 5237 sayılı TCK'nin 207. maddesine uyan özel belgede sahtecilik suçunu oluşturacağı gözetilmeden yazılı şekilde resmi belgede sahtecilik suçundan mahkumiyet kararı verilmesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 09.10.2019 tarihinde oy birliğiyle karar verildi.
