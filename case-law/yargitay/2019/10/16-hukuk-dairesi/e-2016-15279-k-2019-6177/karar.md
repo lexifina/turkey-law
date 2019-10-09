@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/15279 E. , 2019/6177 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+1- Çekişmeli 103 ada 5 parsel, ... ada 2 parsel, 105 ada 22 parsel, 104 ada 21 parsel, 101 ada 1 parsel, 124 ada 1 parsel, 111 ada 11 parsel, 111 ada 14 parsel, 113 ada 3 parsel ve 121 ada 5 parsel sayılı taşınmazlara ait kadastro tutanaklarının onaylı suretleri ile varsa kadastro tespitinin dayanağı olan kayıt ve belgelerin tesisinden itibaren tüm tedavülleriyle birlikte getirtilerek dosya arasına alınması,
+2- Dava konusu taşınmazlara komşu, 101 ada 2 parsel, 101 ada 3 parsel, 101 ada 11 parsel, 101 ada 12 parsel, 102 ada 1 parsel, 103 ada 4 parsel, 103 ada 6 parsel, 104 ada 13 parsel, 104 ada 17 parsel, 104 ada 18 parsel, ... ada 20 parsel, 104 ada 22 parsel, 104 ada 23 parsel, 104 ada 24 parsel, 104 ada 25 parsel, 104 ada 26 parsel, 104 ada 27 parsel, 104 ada 28 parsel, 104 ada 29 parsel, 104 ada 30 parsel, 105 ada 26 parsel, 105 ada 27 parsel, 105 ada 29 parsel, 105 ada 30 parsel, 111 ada 10 parsel, 111 ada 12 parsel, 111 ada 13 parsel, 111 ada 22 parsel, 113 ada 1 parsel, 113 ada 2 parsel, 113 ada 4 parsel ve 121 ada 6 parsel sayılı taşınmazlara ait kadastro tutanaklarının onaylı suretleri ile varsa kadastro tespitinin dayanağı olan kayıt ve belgelerin tesisinden itibaren tüm tedavülleriyle birlikte getirtilerek dosya arasına alınması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 09.10.2019 gününde oybirliğiyle karar verildi.
