@@ -1,0 +1,13 @@
+5. Ceza Dairesi 2015/6205 E. , 2019/9459 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet
+HÜKÜM : Zimmete teşebbüs suçundan mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Meydana gelen zararın ağırlığı göz önüne alınarak TCK'nın 35/2. maddesi uyarınca asgari hadde yakın bir oranda indirim yapılması yerine 3/4 oranında indirim yapılarak eksik ceza tayini ve yüklenen suçu TCK'nın 53/1-a maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işleyen ve adli para cezası ile cezalandırılmasına karar verilen sanık hakkında aynı Kanunun 53/5. maddesi gereğince hükümde belirtilen gün sayısının yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni sayılmamıştır.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanık hakkında tayin edilen kısa süreli hapis cezasının adli para cezasına çevrilmesi sırasında, adli para cezasına esas alınan tam gün sayısı ile uygulama maddesi olan TCK'nın 50/1-a maddesinin hüküm fıkrasında gösterilmemesi suretiyle CMK'nın 232/6. maddesine muhalefet edilmesi,
+Hükümden sonra 28/06/2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 81. maddesi ile değişik 5275 sayılı Yasanın 106/3. maddesi hükmüne aykırı olarak infaz yetkisini kısıtlayacak şekilde ödenmeyen adli para cezasının hapse çevrilmesine karar verilmesi,
+Kanuna aykırı, sanık müdafin temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca hükmün BOZULMASINA, ancak bu cihetler yeniden yargılamayı gerektirmediğinden CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkrasının 6. bendinin “5237 sayılı TCK’nın 50/1-a madde ve fıkrası gereğince, kısa süreli hapis cezasının sanığın kişiliğine ve suçun işlenmesindeki özelliklere göre takdiren 187 gün adli para cezasına çevrilmesine ve aynı Yasanın 52/2. maddesi gereğince de sanığın sosyal ve ekonomik koşulları ile gelir seviyesi nazara alınarak 1 gün karşılığı takdiren 20 TL'den hesap edilerek kısa süreli hapis cezası yerine sanığın neticeten 3.740 TL adli para cezası ile cezalandırılmasına,” şeklinde değiştirilmesi, hüküm fıkrasının 7. bendinin son cümlesi olan “ödenmeyen adli para cezasının hapse çevrilmesine” biçimindeki kısmın da hüküm fıkrasından çıkarılması suretiyle eleştirilen hususlar dışında sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA 09/10/2019 tarihinde oy birliğiyle karar verildi.
