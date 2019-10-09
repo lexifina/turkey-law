@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2018/447 E. , 2019/4691 K.
+
+"İçtihat Metni"Davacı ... Mühendislik Elektrik Taahhüt İnşaat San. Tic. Ltd. Şti. vek. Av. ... ile davalılar 1- ...... ... Petr. Nak. Tur Gıda Hayvancılık San.Tic. Ltd. Şti. vek. Av. ... 2- ... Dış Ticaret Ltd. Şti. vek. Av. ... arasında görülen dava hakkında Denizli Asliye Ticaret Mahkemesi'nden verilen 2014/350 esas ve 2016/559 karar sayılı ve 08/06/2016 tarihli hükmün düzeltilerek onanmasına ilişkin Dairemizin 2017/291 esas ve 2017/6536 karar sayılı ve 03/10/2017 tarihli ilamına karşı davacı vekili ve davalılardan ... Dış Ticaret Ltd. Şti. vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği görüşülüp düşünüldü.
+- KARAR -
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan hallerden hiçbirisine uymayan davacı vekilinin ve davalı .... Şti. vekilinin karar düzeltme istemlerinin REDDİNE, 17,70'er TL harç ve takdiren 384,00'er TL para cezasının karar düzeltme isteyen davacı ve davalılardan ... Dış Tic. Ltd. Şti.'den alınarak Hazineye gelir kaydedilmesine, 09/10/2019 gününde oybirliğiyle karar verildi.
