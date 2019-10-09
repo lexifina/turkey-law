@@ -1,0 +1,14 @@
+{
+  "court": "Trabzon Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Trabzon Asliye Ticaret Mahkemesi",
+  "esas_no": "2017/617",
+  "karar_no": "2019/375",
+  "decision_date": "2019-10-09",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=674389000",
+  "source_id": "674389000",
+  "source_sha256": "0af0a28cc53dfcc8e1928f614c1ed9ed4abd2a6e09f2e2a84d128076864fedfa",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:674389000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
