@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2016/11014 E. , 2019/6291 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Dava, kısmen orman alanı içinde bulunan taşınmazın tescili istemine ilişkin olup, öncesinde Gündoğmuş Kadastro Mahkemesi tarafından verilen görevsizlik kararının temyiz incelemesi Yargıtay 20. Hukuk Dairesi tarafından yapıldığından temyiz inceleme görevinin Yargıtay Birinci Başkanlık Kurulu’nun 30.01.2019 tarih, 2019/1 sayılı ve önceki tarihli kararları ile kabul edilen Hukuk Dairelerine ilişkin iş bölümü uyarınca Yargıtay 20. Hukuk Dairesi'nin görev alanına girmiş olması nedeniyle Yargıtay Hukuk İş Bölümü İnceleme Kurulu'nun 28.06.2016 tarih ve 2016/31548 Esas, 2016/33675 Karar sayılı kararı ile dosyanın temyiz incelemesi yapmakla görevli Yargıtay 20. Hukuk Dairesi Başkanlığı’na gönderilmesi gerekirken maddi hata sonucu Dairemize gönderildiği ve esas defterine kaydedildiği anlaşılmakla, dosyanın temyiz incelemesi yapmakla görevli Yargıtay 20. Hukuk Dairesi Başkanlığı'na gönderilmek üzere Yargıtay Hukuk İş Bölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 10.10.2019 gününde oybirliğiyle karar verildi.
