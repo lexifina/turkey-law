@@ -1,0 +1,16 @@
+4. Hukuk Dairesi 2019/1552 E. , 2019/4540 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... Müdürlüğüne izafeten .... Orman İşletme Müdürlüğü vekili Avukat ...tarafından, davalı ... aleyhine 16/05/2014 gününde verilen dilekçe ile haksız fiilden kaynaklanan maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 06/11/2018 günlü kararın Yargıtayca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazlarına gelince;
+Dava orman yangını nedeniyle maddi tazminat istemine ilişkindir. Mahkemece, davanın kabulüne dair verilen karar, davalı vekili tarafından temyiz edilmiştir.
+Davacı vekili; ... ilçesi; ... Köyü, ... ... mevkii 89 numaralı bölmede 15/07/2013 günü meydana gelen orman yangını ile ilgili olarak Devlet Hava Meydanları İşletmesi yetkilisi ... hakkında taksirle yangına neden olmak suçundan suç tutanağı tanzim edildiğini, yapılan soruşturma sonunda takipsizlik kararı verildiğini ancak yangının Devlet Hava Meydanları İşletmesine ait elektrik hattından çıktığının sabit olduğunu belirterek meydana gelen yangın nedeniyle kurumun uğradığı maddi zararın tazminini istemiştir.
+Davalı vekili, husumet itirazında bulunarak kendilerine kusur izafe edilemeyeceğinden bahisle davanın reddi gerektiğini savunmuştur.
+Mahkemece; bilirkişi raporu hükme esasa alınarak davanın istem gibi kabulüne karar verilmiştir.
+Haksız fiilden kaynaklanan tazminat davalarında kural olarak gerçek zarar ilkesi geçerlidir. Zarar gören ancak haksız fiil sebebiyle uğradığı gerçek zararını haksız fiil sorumlularından isteyebilir.
+Davacının davalılardan istediği tazminat miktarı, yangına müdahale eden uçak, arazöz ve söndürme faaliyetlerine katılan işçi giderlerini de kapsamaktadır. İdarenin sadece dava konusu yangın nedeniyle uçak kullanım bedeli ödeyip ödemediği ise; dosya kapsamından anlaşılmamaktadır.
+Şu durumda mahkemece; davacı idare tarafından uçak kiralanmasına ilişkin bir sözleşme yapılıp yapılmadığı, böyle bir sözleşme varsa; uçak kullanım ücretinin ne şekilde belirlendiği, uçak hiç kullanılmasa bile kira ücretinin ödenip ödenmeyeceği, bu sözleşmenin kapsadığı süre boyunca kaç yangın çıktığı, fiilen kullanımın kira ücretine etkisi araştırılmalıdır. Bu şekilde davacının dava konusu yangın nedeniyle uçak kullanımından kaynaklanan gerçek bir zararı olup olmadığı, varsa bu zararın miktarı tespit edilmelidir.
+Anılan hususlarda araştırma yapılıp gerekirse bilirkişi raporu alındıktan sonra sonucuna göre karar verilmesi gerekirken; bu hususlar incelenmeden talep gibi kabul kararı verilmesi doğru değildir. Kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda (2) no'lu bentte açıklanan nedenlerle BOZULMASINA, davalının diğer temyiz itirazlarının (1) no'lu bentte gösterilen nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 10/10/2019 gününde oy birliğiyle karar verildi.
