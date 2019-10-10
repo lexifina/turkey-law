@@ -1,0 +1,18 @@
+21. Hukuk Dairesi 2019/5019 E. , 2019/5982 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme, bozmaya uyarak ilamında belirtildiği şekilde, asıl ve birleşen davaların kısmen kabulüne karar vermiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+K A R A R
+1-Dosyadaki temyiz kapsam ve sebeplerine göre; taraf vekillerinin aşağıdaki bendin kapsamı dışındaki sair temyiz itirazlarının reddine karar verilmiştir.
+2-Dava, sigortalının iş kazasında sürekli iş göremezliği nedeniyle maddi ve manevi zararların giderilmesi ile annesi, kardeşleri, eşi ve çocuklarının manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece neticeten sigortalı işçi için 180223,89 TL bakıcı gideri ile 70000 TL manevi tazminatın olay tarihi olan 25/08/2008 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline, sigortalı yönünden fazlaya dair istemlerin reddine; birleşen manevi tazminat davaları yönünden ise davacı eşe 5000 TL, davacı anne, kardeşler ve çocuklar lehine ise ayrı ayrı 2000 TL manevi tazminatın olay tarihi olan 25/08/2008 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile ayrı ayrı davacılara verilmesine, fazlaya dair taleplerin ise reddine yönelik hüküm kurduğu anlaşılmaktadır.
+Somut olayda; asıl dava dosyası kapsamında ıslah dilekçesi ile birlikte davacı sigortalı yararına manevi tazminat talep edildiği, Dairemiz bozma ilamı uyarınca başvuru harcının ikmal edilmemesi sebebi ile talebin ek dava olarak değerlendirilemeyeceği belirtilerek asıl dava kapsamındaki manevi tazminat isteminin reddedildiği ve neticeten reddedilen manevi tazminat istemi yönünden davalı lehine nispi vekalet ücretine hükmedildiğinin anlaşılmasına göre; asıl dava kapsamında, manevi tazminat istemi yönünden usulen açılan bir dava bulunmadığından davalı lehine vekalet ücretine hükmedilmemesi gerektiğinin gözetilmemesi ve ayrıca Dairemiz bozma ilamı akabinde açılan davacı anne, kardeşler, eş ve çocuklara dair manevi tazminat davaları yönünden kabul edilen ve reddedilen miktarlar gözetilerek her bir davacı yönünden ayrı ayrı vekalet ücreti verilmesi hatalı olmuştur.
+Mahkemece, yukarıda belirtilen maddi ve hukuksal olgular gözetilmeden yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, taraf vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır. Ne var ki bu yanlışlığın giderilmesinin yeniden yargılamayı gerektirmediği anlaşıldığından hüküm bozulmamalı, yürürlükteki 6100 sayılı HMK'nın geçici 3. maddesi ve HUMK’un 438/7. maddesi uyarınca karar düzeltilerek onanmalıdır.
+SONUÇ : Yukarıda açıklanan nedenlerle; Hükmün 14, 17 ve 18. fıkraları (bendleri ile birlikte) tamamen silinerek yerlerine;
+“14-Asıl davada reddedilen manevi tazminat istemi yönünden davalı lehine vekalet ücreti takdir edilmesine yer olmadığına,
+17-Birleşen ... 3. İş Mahkemesi’nin 2018/288 esas sayılı dava dosyası yönünden; kabul edilen toplam manevi tazminat miktarı üzerinden 2760 TL vekalet ücretinin davalıdan tahsili ile davacılara ödenmesine,
+18-Birleşen ... 3. İş Mahkemesi’nin 2018/288 esas sayılı dava dosyası yönünden; reddedilen toplam manevi tazminat miktarı üzerinden (AAÜT 10/2.madde gereğince) 2760 TL vekalet ücretinin davacılardan tahsili ile davalıya ödenmesine,” miktar ve sözcüklerinin yazılmasına ve hükmün bu DÜZELTİLMİŞ ŞEKLİ İLE ONANMASINA, temyiz harcının istek halinde temyiz eden taraflara iadesine, 10/10/2019 gününde oy birliğiyle karar verildi.
