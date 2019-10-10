@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2017/3618 E. , 2019/7301 K.
+
+"İçtihat Metni"SGK Başkanlığı adına Av. ... ile TTK Genel Müdürlüğü adına Av. ... aralarındaki dava hakkında Zonguldak 1. İş Mahkemesinden verilen 26.01.2017 günlü ve 2016/34-2017/50 sayılı karara karşı tarafların avukatları tarafından istinaf yoluna başvurulması üzerine Ankara Bölge Adliye Mahkemesi 11. Hukuk Dairesinin 25.04.2017 gün ve 2017/667-2017/720 sayılı hükmü ile istinaf isteminin esastan reddine ilişkin kararın temyizen incelenmesi taraflar avukatları tarafından istenilmesi üzerine, dosya incelendi, gereği konuşulup düşünüldü.
+Eldeki rücuan tazminat davasına konu olayla ilgili, hak sahibi sigortalının açmış olduğu tazminat dava dosyasının tümünün onaylı bir suretinin mevcut dava dosyası içerisine eklendikten sonra gönderilmek üzere, dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 10.10.2019 gününde oybirliğiyle karar verildi.
