@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2018/1127 E. , 2019/4714 K.
+
+"İçtihat Metni"Davacı ... Elek.Tur. İnş. İth. İhr. San. ve Tic. A.Ş. vek. Av. ... ile davalılar 1-... Oto Servis ve Tic. A.Ş. vek. Av. ... 2-... Oto. İth. ve Dağ. A.Ş. vek. Av. ... arasında görülen dava hakkında Bakırköy 7.Asliye Ticaret Mahkemesinden verilen 2015/984 esas ve 2016/514 karar sayılı ve 17.06.2016 tarihli hükmün onanmasına ilişkin Dairemizin 2016/19566 esas ve 2017/5826 karar sayılı ve 13.09.2017 tarihli ilamına karşı davalılar vekilleri tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği görüşülüp düşünüldü.
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere ve özellikle temyizde ileri sürülmeyen hususların karar düzeltme aşamasında ileri sürülemeyeceğine göre Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davalılar vekillerinin karar düzeltme istemlerinin REDDİNE, 27,10'ar TL harç ve takdiren 384,00'er TL. para cezasının karar düzeltme isteyen davalılardan alınarak Hazineye gelir kaydedilmesine, 10/10/2019 gününde oybirliğiyle karar verildi.
