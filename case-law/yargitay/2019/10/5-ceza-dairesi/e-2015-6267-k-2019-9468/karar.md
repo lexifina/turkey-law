@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2015/6267 E. , 2019/9468 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tefecilik
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanıkların, iş yerinde herhangi bir alışveriş yapılmadığı halde, alışveriş yapılmış gibi kendilerine para ihtiyacı nedeniyle başvuran şahısların hamili oldukları kredi kartı ile POS cihazı aracılığıyla işlem yapıp, gerçek olmayan bu alışveriş tutarlarından belli bir komisyon kesintisi yaparak geriye kalan kısmı nakit olarak ödeme biçiminde eylemler gerçekleştirmeleri ve bankaya komisyon ödememeleri veya kredi kartı sahiplerinden aldıkları komisyon miktarından az ödemeleri halinde, eylemlerinin kazanç elde etmek maksadıyla başkasına ödünç para verme niteliğinde olacağı gözetilerek, öncelikle iş yerinde yapılan aramada ele geçirilen POS cihazlarına ilişkin suç tarihlerini kapsayacak şekilde hesap dökümlerinin getirtilmesi, suç tarihlerine göre POS cihazlarından yapılan alışverişler karşılığında bankaya komisyon ödenip ödenmediği, ödenmiş ise miktarlarının sorulması, hesap dökümlerinde adı geçen kişilerden suçu aydınlatmaya yeterli olacak kadarının tanık sıfatıyla dinlenilerek dava konusu olay hakkındaki beyanlarının alınması ve gerçekten sanıkların iş yerinden alışveriş yapıp yapmadıkları, varsa ödenen komisyon oranının belirlenmesi, keza sanıkların POS tefeciliği yapıp yapmadıklarına dair kolluk marifetiyle gizli ve ayrıntılı araştırma yaptırılması, hakeza Vergi Dairesince haklarında vergi incelemesi yapılıp yapılmadığının araştırılması, yapılmışsa onaylı bir örneğinin dosya arasına getirtilmesi, aksi durumda vergi inceleme raporu düzenlettirilmesi sonrasında hasıl olacak sonuca göre sanıkların hukuki durumlarının takdir ve tayini gerekirken, eksik araştırma ile yazılı şekilde hükümler kurulması,
+Kabule göre de;
+Bir suç işleme kararının icrası kapsamında değişik zamanlarda atılı suçu birden fazla kez işledikleri kabul edilen sanıklar hakkında zincirleme suç hükümlerini içeren TCK'nın 43/1. maddesinin uygulanmaması,
+Kanuna aykırı, sanıklar müdafin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321 ve 326/son maddeleri uyarınca BOZULMASINA 10/10/2019 tarihinde oy birliğiyle karar verildi.
