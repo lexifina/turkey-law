@@ -1,0 +1,8 @@
+17. Ceza Dairesi 2019/1161 E. , 2019/12204 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanıklar ... ve ... hakkında hırsızlık suçundan verilen hükümler temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Sanıklar ... ve ... hakkında katılan ... A.Ş.'ye karşı 30/10/2014 tarihinde işlenen hırsızlık suçu nedeniyle 05/11/2014 tarihli iddianame ile açılan dava sonucunda Antalya 22. Asliye Ceza Mahkemesinin 27/03/2015 gün ve 2014/845 Esas 2015/330 Karar sayılı kararıyla sanıkların 5237 sayılı TCK’nun 142/1-a, 142/5, 143, 62. maddeleri gereğince cezalandırılmalarına karar verildiği, kararın temyizi üzerine dosyanın Yargıtay 2. Ceza Dairesinin 2019/3400 Esas sayılı sırasına kaydedildiği, yine sanıklar ... ve ... hakkında 20/10/2014 tarihide işlenen suç nedeniyle 26/02/2015 tarihli iddianame ile Antalya 15. Asliye Ceza Mahkemesinde 2015/169 Esas sayısı ile hırsızlık suçundan dava açıldığı ve bu dava sonucunda sanıkların zincirleme suç hükümleri gereğince; 5237 sayılı TCK.’nun 142/1-a, 142/5, 143, 43/1, 62. maddeleri uyarınca kurulan hükümden Antalya 22. Asliye Ceza Mahkemesinin 27/03/2015 gün ve 2014/845 Esas 2015/330 Karar sayılı kararı ile hükmolunan 5 yıl 7 ay 15 gün hapis cezası mahsup edildikten sonra neticeten 1 yıl 4 ay 25 gün hapis cezası ile cezalandırıldığı anlaşılmakla, dosyalar arasında bulunan bağlantı sebebiyle delillerin takdiri bakımından incelemenin aynı daire tarafından yapılması uygun görüldüğünden Dairemizin GÖREVSİZLİĞİNE, dosyanın Yargıtay 2. Ceza Dairesine GÖNDERİLMESİNE, 10.10.2019 tarihinde oy birliğiyle karar verildi.
