@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2019/2697 E. , 2019/4512 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 26/12/2014 gününde verilen dilekçe ile kişilik haklarına saldırı nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 13/05/2019 günlü kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava tarihinin 26/12/2014 olmasına karşın mahkemece 28/03/2019 olarak belirtilmesi mahallinde düzeltilebilir maddi hata olarak değerlendirilmiş, bozma nedeni yapılmamıştır.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davacının diğer temyiz itirazlarına gelince;
+Dava, kişilik haklarına saldırı nedeniyle manevi tazminat istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş, hüküm; davacı vekili tarafından temyiz edilmiştir.
+Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 10/1. maddesinde manevi tazminat davalarında avukatlık ücretinin, hüküm altına alınan miktar üzerinden Tarife'nin üçüncü kısmına göre belirleneceği, 3. fıkrasında ise bu davaların tamamının reddi durumunda avukatlık ücretinin, Tarife'nin ikinci kısmının ikinci bölümüne göre hükmedileceği düzenlenmiştir.
+Şu durumda mahkemece, manevi tazminat talebi tümden reddedildiğine göre davalı yararına AAÜT'nin 10/3. maddesi gereği 2.725,00 TL maktu vekalet ücreti takdir edilmesi gerekirken, 3.600,00 TL nisbi vekalet ücreti takdir edilmesine dair verilen karar usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Kanununun 438/7 maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle, hüküm fıkrasının 5 numaralı bendinde yer alan "...3.600,00..." rakamlarının çıkartılarak yerine "...2.725,00..." rakamlarının yazılmasına; davacının diğer temyiz itirazlarının (1) numaralı bentte gösterilen nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 10/10/2019 gününde oy birliğiyle karar verildi.
