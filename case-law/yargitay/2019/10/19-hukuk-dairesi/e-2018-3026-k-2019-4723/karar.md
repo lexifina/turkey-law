@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2018/3026 E. , 2019/4723 K.
+
+"İçtihat Metni"Asıl ve birleşen davada davacı ... Teks. Paz. İnş. San. Tic. Ltd. Şti. vek. Av. ... ile asıl ve birleşen dava davalıları 1-... vek. Av. ... 2-... 3-... arasında görülen dava hakkında Bakırköy 4. Asliye Ticaret Mahkemesi'nden verilen 2012/317 esas ve 2015/448 karar sayılı ve 09/06/2015 tarihli hükmün bozulmasına ilişkin Dairemizin 2016/10463 esas ve 2018/1230 karar sayılı ve 14/03/2018 tarihli ilamına karşı asıl ve birleşen davada davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği görüşülüp düşünüldü.
+- KARAR -
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanunu'nun 440.maddesinde sayılan hallerden hiçbirisine uymayan asıl ve birleşen davada davacı vekilinin karar düzeltme isteminin REDDİNE, 17,70 TL harç ve takdiren 384.00 TL para cezasının karar düzeltme isteyen asıl ve birleşen davada davacıdan alınarak Hazineye gelir kaydedilmesine, 10/10/2019 gününde oybirliğiyle karar verildi.
