@@ -1,0 +1,15 @@
+21. Hukuk Dairesi 2018/6384 E. , 2019/6053 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacılar, murisinin davalılardan işverenlere ait işyerinde geçen çalışmalarının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin reddine karar vermiştir.
+Hükmün davacılar vekilince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Dava, davacıların murisi ...'ın davalılara ait işyerinde 01/09/1989-31/12/1990 tarihleri arasında geçen ve davalı Kuruma bildirilmeyen hizmetlerinin tespiti istemine ilişkindir.
+Mahkemece , Dairemizin 08/03/2016 tarih, 2015/9092 Esas ve 2016/3816 Karar sayılı bozma ilamına uyulmuş ve yapılan yargılama neticesinde ...’ın iddia edilen tarih aralığında hizmet ilişkisi ile davalı işyerinde çalıştığının ispatlanamadığı gerekçesiyle “davanın reddine” karar verilmiştir.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 79/10. ve 5510 sayılı Yasa'nın 86/9. maddeleri bu tip hizmet tespiti davaları için özel bir ispat yöntemi öngörmemiş ise de davanın niteliği kamu düzenini ilgilendirdiği ve bu nedenle özel bir duyarlılık ve özenle yürütülmesi gerektiği Yargıtay'ın ve giderek Dairemizin yerleşmiş içtihadı gereğidir.
+Somut olayda; davacının 01/09/1989- 31/12/1990 tarihleri arasında davalı işyerinde çalışıp çalışmadığına dair yeterli tanık beyanı alınmaksızın sonuca gidilmesi usul ve yasaya aykırı olup bozma nedenidir.
+Yapılacak iş, 01/09/1989- 31/12/1990 tarihleri arasına ilişkin tüm dönem bordrolarını davalı kurumdan istemek, mahkemece dinlenen tanıkların ifadeleri karar vermeye yeterli olmadığından, bu dönemde çalışması bulunan ve dinlenmeyen bordro tanıklarının adresini Sosyal Güvenlik Kurumu ve zabıta marifetiyle araştırıp tespit ederek bu tanıkları dinlemek,...’ın ne zaman rahatsızlandığını tarih olarak ortaya koyacak şekilde beyanlarına başvurmak, bordrolarda adı geçen kişilerin adreslerinin tespit edilememesi veya bunların tanıklığıyla yetinilmediği taktirde, Kurumdan, gerekirse zabıta, vergi dairesi ve meslek odası aracılığı ve muhtarlık marifetiyle işyerine o tarihte komşu olan diğer işyerlerinde uyuşmazlık konusu dönemde çalıştığı tespit edilen kayıtlı komşu iş yeri çalışanlarının; yoksa işyeri sahipleri araştırılıp tespit edilerek davacının işe giriş tarihini net bir şekilde belirlemek ve gerçek çalışma olgusunu somut ve inandırıcı bilgilere dayalı şekilde 506 sayılı Yasanın 2,6,9 ve 79/10 maddeleri gereğince ortaya koyduktan sonra sonucuna göre karar vermekten ibarettir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın eksik inceleme ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacıların bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacılara iadesine, 10/10/2019 gününde oybirliğiyle karar verildi.
