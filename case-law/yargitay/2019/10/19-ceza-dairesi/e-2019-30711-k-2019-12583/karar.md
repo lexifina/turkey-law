@@ -1,0 +1,15 @@
+19. Ceza Dairesi 2019/30711 E. , 2019/12583 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 1163 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede:
+Konya Valiliği Çevre ve Şehircilik İl Müdürlüğü' nün 03.11.2014 tarihli şikayet dilekçesi ekinde bulunan 20.05.2012 tarihli genel kurul toplantı tutanağı içeriği uyarınca sanığın üç yıl süre ile tasfiye kurulu üyeliğine seçildiği, yönetim kuruluna herhangi bir seçim yapılmadığının anlaşıldığı, 1163 sayılı Kanunun 45. maddesi delaleti ile Ek 2/2. maddesindeki düzenleme ile sadece kooperatif yönetim kurulu üyeleri bakımından cezai müeyyide öngörüldüğü, bu haliyle sanığın sadece tasfiye kurulu üyesi olduğu ve yönetim kurulu üyesi sıfatıyla herhangi bir görevinin bulunmadığı anlaşılmakla, unsurları itibarıyla oluşmayan suçtan sanığın beraatı yerine mahkumiyetine karar verilmesi,
+Kabule göre ise;
+1-1163 Sayılı Kanun'un Ek 1. maddesinde “Bu Kanunda geçen Bakanlık isimleri "İlgili bakanlık" olarak değiştirilmiştir. İlgili bakanlık deyiminden, bu Kanun kapsamındaki tarımsal amaçlı kooperatifler ve üst kuruluşları için Tarım ve Köyişleri Bakanlığı, yapı kooperatifleri ve üst kuruluşları için Bayındırlık ve İskan Bakanlığı ve diğer kooperatifler ve üst kuruluşlar için ise Sanayi ve Ticaret Bakanlığı anlaşılır.” aynı Kanun'un Ek 2/son. maddesinde “İlgili bakanlık, kooperatifler ve üst kuruluşlarının yönetim ve denetim kurulu üyeleri ile memurları hakkında görevlerine ilişkin olarak işledikleri suçlardan dolayı açılan kamu davalarına katılma talebinde bulunabilir.” hükümleri karşısında Çevre ve Şehircilik Bakanlığı' nın söz konusu davaya katılma hakkının bulunduğu, şikayetçiye kovuşturma evresinde duruşmalardan haberdar edilme ve kovuşturmanın her aşamasında kamu davasına katılma hakkı bulunması karşısında, şikayetçiye duruşma gününü bildirir davetiye çıkartılmadan yargılamaya devam edilerek hüküm kurulmak suretiyle, CMK'nın 234. maddesinin 1. fıkrasının (b) bendine aykırı davranılması,
+2-02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 12. maddesi ile TCK'nin 75. maddesinde yapılan değişiklik sonucu 1163 sayılı Kanun'un Ek 2/2. maddesinde öngörülen suçun önödeme kapsamına alınması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+3-Gerekçeli karar başlığında suç tarihinin ''01.07.2014'' yerine ''30.06.2014'' olarak gösterilmesi,
+Bozmayı gerektirmiş ve suçtan zarar gören vekili ile sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye uygun olarak HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 10/10/2019 tarihinde oy birliğiyle karar verildi.
