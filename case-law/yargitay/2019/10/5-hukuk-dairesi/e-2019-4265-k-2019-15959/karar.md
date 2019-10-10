@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2019/4265 E. , 2019/15959 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, uyulan bozma kararı gereği tespit edilen fark kamulaştırma bedelinin verilen süreler içerisinde yatırılmadığından davanın reddine karar verilmiş; hüküm, davacı idare vekilince temyiz edilmiştir.
+Bozma sonrası tespit edilen kamulaştırma bedeli farkının bloke edilmesi için davacı idare vekiline 16.07.2018 tarihli celsede 15 günlük süre verildiği, bedelin bloke edilmemesi sebebiyle 01.10.2018 tarihli celsede 15 günlük kesin süre verildiği, mahkemece verilen süreler içerisinde kamulaştırma bedeli depo edilmemiş ise de, temyiz dilekçesi ekinde sunulan banka dekontuna göre davacı idarenin karar tarihinden sonra 19.12.2018 tarihinde depo kararını yerine getirdiği, davalı vekilinin ise 05.03.2019 havale tarihli temyize cevap dilekçesi ile idarece bloke edilen paranın ödenmesi talebi ile mahkemeye müracaat ettiği anlaşıldığından, usul ekonomisi de gözetilerek işin esasına girilip dosyada mevcut bilirkişi kurulu raporları denetlenmek suretiyle bir karar verilmesi gerekir.
+Bu itibarla davacı idare vekilinin temyiz itirazları yerinde olduğundan, hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 10/10/2019 gününde oybirliğiyle karar verildi.
