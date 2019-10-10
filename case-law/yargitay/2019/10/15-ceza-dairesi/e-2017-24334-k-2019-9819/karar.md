@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/24334 E. , 2019/9819 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : CMK'nun 233/2-a maddesi uyarınca beraat
+
+Güveni kötüye kullanma suçundan, sanığın beraatine ilişkin hüküm, katılan ... vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü,
+Mağdur ...'in,...Üniversitesi Tıp Fakültesinin 24/06/2015 tarihli raporuna göre “şizofrenisi” hastası olduğu ve tasarruf ehliyet bulunmadığı, okul yıllarında bir dönem sanığın yanında staj yaptığı, sanığın şikayet tarihinden 4 ay önce mağdurdan kullanmak amacıyla İş bankasına ait kredi kartını istediği, mağdurun da yardımcı olmak için kredi kartını sanığa verdiği; ancak sanığın kredi kartını mağdura bir daha iade etmeyerek uhdesinde tutmaya devam ederek kredi kartını kullandığı ve borcunu da ödemediği, bu surette güveni kötüye kullanma suçunu işlediği iddia olunan somut olayda,
+Sanığın eylemini gerçekleştirdiği iddia edilen tarihte, mağdur ...'in şizofreni hastası olduğuna dair adli tıp raporu mevcut olup ve olayın gelişimi de dikkate alındığında, sanığın eyleminin, 5237 Sayılı TCK'nun 158/1-c maddesinde düzenlenen kişinin algılama yeteneğinin zayıflığından yararlanmak suretiyle nitelikli dolandırıcılık suçunu oluşturup oluşturmadığına ilişkin rapor alındıktan sonra mağdurun algılama yeteneğinin suç tarihi itibariyle olmadığının belirlenmesi halinde delillerin takdir ve değerlendirilmesi üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi, sanığın algılama yeteneğinin bulunduğunun tespit edilmesi halinde ise; sanığın eyleminin TCK 245/1 maddesinde belirtilen eyleme uygun olup olmadığının karar yerinde tartışılması gerekirken duruşmaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan ... vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.un 321.maddesi uyarınca BOZULMASINA, 10/10/2019 tarihinde oybirliğiyle karar verildi.
