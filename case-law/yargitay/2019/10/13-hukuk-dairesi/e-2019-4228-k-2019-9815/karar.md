@@ -1,0 +1,11 @@
+13. Hukuk Dairesi 2019/4228 E. , 2019/9815 K.
+
+"İçtihat Metni". vekili avukat ... ile 1-... Sanayi A.Ş. vekili avukat ..., 2-...Araçlar Tur. Taş. İnş. Akary. San. Tic. A.Ş. vekili avukat ... aralarındaki dava hakkında ... Bölge Adliye Mahkemesi 7. Hukuk Dairesinden verilen 26/04/2019 tarih ve 2019/378-2019/426 sayılı hükmün davalı ... Oto. San. A.Ş. avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+K A R A R
+Davacı, 31.03.2015 tarihinde satın aldığı aracın ayıplı olduğunu ileri sürerek; satış bedeli olarak ödediği bedelin iadesini istemiştir.
+Davalılar, davanın reddini dilemişlerdir.
+İlk derece mahkemesince, davaya konu aracın ayıplı olduğu gerekçesiyle 57.347,60 TL'nin aracın davalı tarafa iade tarihinden itibaren işleyecek yasal faizi ile davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine, davaya konu aracın davacı tarafından üzerinde varsa rehin ve hacizlerden ari olarak davalılara iadesine karar verilmiş; karara karşı davalılar istinaf başvurusunda bulunmuştur.
+... Bölge Adliye Mahkemesi 7. Hukuk Dairesince, davalıların istinaf başvurusunun esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 7. Hukuk Dairesinin kararı süresi içinde davalı ... Otomobil Fabrikaları A.Ş. vekili tarafından temyiz edilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+6763 sayılı yasa ile 6100 sayılı HMK'na eklenen geçici 1. madde uyarınca, aynı kanunun 362. maddesinde öngörülen kesinlik sınırı, yeniden değerleme oranına göre 01.01.2019 tarihinden tarihinden itibaren 58.800,00 TL’na çıkarılmıştır. Davalı tarafından temyize konu edilen miktar 57.347,60 TL olup, karar tarihi (26.04.2019) itibarıyle 58.800,00 TL’yi geçmediğinden HMK.nun 362/1-a maddesi gereğince davalının temyiz hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle davalı ... Otomobil Fabrikaları A.Ş.’nin temyiz dilekçesinin REDDİNE, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, peşin alınan 44,40 TL harcın istek halinde davalı ... Oto. San. A.Ş.'ye iadesine, 27/09/2019 gününde oybirliğiyle karar verildi.
