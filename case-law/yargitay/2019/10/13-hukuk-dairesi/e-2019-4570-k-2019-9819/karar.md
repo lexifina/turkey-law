@@ -1,0 +1,5 @@
+13. Hukuk Dairesi 2019/4570 E. , 2019/9819 K.
+
+"İçtihat Metni"...vekili avukat ... ile ... vekili avukat ... aralarındaki dava hakkında ... 4. Sulh Hukuk Mahkemesinden verilen 07/09/2016 tarih ve 2015/852-2016/1042 sayılı hükmün Dairemizin 28/05/2019 tarih ve 2019/2168-2019/6688 sayılı ilamıyla bozulmasına karar verilmişti. Süresi içinde davacı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+K A R A R
+Temyiz ilamında belirtilen gerektirici nedenler karşısında usulün 440. Maddesinde sayılan nedenlerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE ve aynı kanunun 442.maddesi hükmünce 380,00 (üçyüzseksen) TL para cezasının karar düzeltme isteyene yükletilmesine, 11/10/2019 gününde oybirliğiyle karar verildi.
