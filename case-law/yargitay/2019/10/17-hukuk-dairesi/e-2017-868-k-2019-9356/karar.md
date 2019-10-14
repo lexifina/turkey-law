@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2017/868 E. , 2019/9356 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davası üzerine yapılan yargılama sonunda, kararda yazılı nedenlerle, davanın kısmen kabulüne ilişkin verilen hüküm, davacı vekili tarafından yasal süresi içerisinde temyiz edilmekle dosya incelendi, gereği düşünüldü;
+-K A R A R-
+Davacı vekili, 17.11.2013 tarihinde, davalının zorunlu mali mesuliyet sigortacısı olduğu aracın tek taraflı kazasında araçta yolcu olarak bulunan müvekkilinin yaralandığını belirterek şimdilik 100,00 TL maddi tazminatın faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş, 29.05.2015 tarihinde talebini 146.936,50 TL'ye yükseltmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece iddia, savunma, toplanan deliller ve benimsenen bilirkişi raporuna göre, davanın kısmen kabulü ile 117.629,20 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya bir yön bulunmamasına göre davacı vekilinin aşağıdaki bendin kapsamı dışında kalan ve yerinde görülmeyen sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, cismani zarar nedeniyle maddi tazminat istemine ilişkindir.
+Davacı lehine hesaplanan maddi tazminattan, hatır taşıması nedeniyle mahkemece yapılan indirim sonucu belirlenen tazminat tutarları hüküm altına alınırken, davanın kısmen reddine karar verildiğinden, davalı lehine vekalet ücretine hükmedilmiştir. Oysa, yasal düzenlemeler gereği, TBK'nun 51. ve 52. maddelerinden kaynaklanan hakkaniyet ve
+takdiri indirimler nedeniyle, davanın kısmen reddedilmesi halinde, indirimden dolayı reddedilen kısım için davalı yararına vekalet ücreti takdir edilemeyeceği göz önüne alınması gerekirken davalı yararına hatır taşıması indiriminden dolayı reddedilen kısım için vekalet ücretine hükmedilmesi doğru olmayıp bozma sebebi ise de; bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden, hükmün 6100 sayılı HMK'nın geçici 3/II. maddesi delaletiyle 1086 Sayılı HUMK’nun 438/7. maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hüküm fıkrasının yedinci paragrafında yer alan "Avukatlık Asgari Ücret Tarifesine göre davanın reddedilen kısmı üzerinden hesaplanan 3.528,00 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine," ibaresinin hükümden çıkarılmasına ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 14/10/2019 gününde oybirliğiyle karar verildi.
