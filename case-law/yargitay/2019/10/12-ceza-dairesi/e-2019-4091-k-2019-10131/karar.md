@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2019/4091 E. , 2019/10131 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Maddi tazminat talebinin reddine, manevi tazminat talebine ilişkin davanın ise kısmen kabulü ile 500 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesine, İstinaf başvurusunun DÜZELTİLEREK ESASTAN REDDİNE
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, Samsun Bölge Adliye Mahkemesi 2. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 25/12/2018 tarih, 2018/2737- 2018/2352 sayılı "istinaf başvurusunun düzeltilerek esastan reddine" ilişkin kararı davacı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin, davacı lehine maddi tazminata da hükmedilmesi gerektiğine, manevi tazminatın ise hak ve nesafete uygun olmadığına ilişkin tüm temyiz itirazlarının reddiyle, usul ve Kanuna uygun bulunan Samsun Bölge Adliye Mahkemesi 2. Ceza Dairesinin 25/12/2018 tarih, 2018/2737 Esas, 2018/2352 Karar sayılı istinaf başvurusunun düzeltilerek esastan reddine ilişkin karara karşı yapılan temyiz isteminin isteme uygun olarak 5271 sayılı CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE; 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 8. maddesi ile değişik 304/1. maddesi uyarınca, dosyanın gereği için Ünye Ağır Ceza Mahkemesine; kararın bir örneğinin de Samsun Bölge Adliye Mahkemesi 2. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE; 14/10/2019 tarihinde oybirliğiyle karar verildi.
