@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2019/6384 E. , 2019/7236 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik, İşyeri dokunulmazlığını ihlal, Hırsızlık, Mala zarar verme, Hakkı olmayan yere tecavüz, Tehdit
+HÜKÜM : Sanık ... hakkında hırsızlık, Hakkı olmayan yere tecavüz, özel belgede sahtecilik ve mala zarar verme suçlarından; mahkumiyet
+Sanık ... hakkında konut dokunulmazlığını ihlal etme suçundan; Beraat
+Sanık ... hakkında hakkı olmayan yere tecavüz, özel belgede sahtecilik suçlarından; Beraat
+
+2797 sayılı Yargıtay Yasası'nın 6545 sayılı Yasa ile değişik 14. maddesindeki “Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır. Çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir” şeklindeki düzenleme ile 31.01.2019 tarih ve 30672 sayılı Resmi Gazete’de yayımlanarak 01.02.2019 tarihinde yürürlüğe giren Yargıtay Büyük Genel Kurulu'nun işbölümüne ilişkin 30.01.2019 tarih ve 2019/1 sayılı kararının Yargıtay Ceza Daireleri İş Bölümü Ortak Hükümlerin 7. maddesindeki “Temyiz incelemesine konu olan suçların ceza miktarlarında sonradan değişiklik olması halinde tebliğname tarihindeki suçun temel şekline göre ceza miktarları göz önünde bulundurularak görevli ceza dairesi belirlenir.” şeklindeki düzenleme ve 6545 sayılı Kanunun 62. maddesi ile 5237 sayılı Yasanın 142/1-b maddesinin mülga olup aynı eylemin 142/2-h maddesinde düzenlenerek ceza üst sınırının 10 yıla çıkarılması karşısında; hükümlerin konusuna, temyizin kapsamına, tebliğname tarihindeki hırsızlık suçunun ceza miktarına göre temyiz inceleme görevi Yüksek 13. Ceza Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesine, 14.10.2019 tarihinde oy birliği ile karar verildi.
