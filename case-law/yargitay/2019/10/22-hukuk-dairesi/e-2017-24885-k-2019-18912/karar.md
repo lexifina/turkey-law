@@ -1,0 +1,6 @@
+22. Hukuk Dairesi 2017/24885 E. , 2019/18912 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Davacı Sosyal Güvenlik Kurumu kayıtlarına göre, 20.03.2011-30.01.2014 tarihleri arasında...İnş. Turizm Temizlik Ltd. Şti'nde, 31.01.2014-10.04.2014 tarihleri arasında ise davalı...İnş. Nak. Med. Ltd. Şti'nde çalışması olan işçi olup, davaya konu edilen dönemlere ilişkin Sosyal Güvenlik Kurumu tarafından gönderilen hizmet dökümünde davacının çalıştığı anlaşılan davalı şirkette dahil olmak üzere 1155270 ve 1117230 sicil nolu işverenlerin isimleri, ünvanları, ortakları, temsilcileri, faaliyet adresleri, iş kolları, faaliyet konuları, tescil bilgileri, verdikleri işyeri bildirgeleri ve sigortalı hizmet listelerini gösterir bilgiler ile işyeri dosyalarının Sosyal Güvenlik Kurumundan ve başlangıçtan itibaren şirketlerin ortakları, temsil ve ilzama yetkili kişileri (yetkili-temsilci), yönetim kurulu üyeleri, faaliyet adresleri, ortaklık payları, kuruluş tarih ve adresleri, kurucuları, iş kolları, faaliyet konularını gösteren ticaret sicil kayıtları ile gazetesinin Konya Ticaret Sicil Müdürlüğünden ekleriyle birlikte istenip gönderilmesi" için GERİ ÇEVRİLMESİNE 14.10.2019 tarihinde oy birliği ile karar verildi.
