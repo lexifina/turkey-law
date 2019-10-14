@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2019/4885 E. , 2019/7400 K.
+
+"İçtihat Metni"... adına Av. ... ile ... Trafik San. İnş. ve Tic. Ltd. Şti. arasındaki dava hakkında Devrek 1.Asliye Hukuk (İş) Mahkemesi'nden verilen 25.05.2016 günlü ve 2013/206 E. - 2016/216 K. sayılı hükmün, davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Ankara Ticaret Odasınca mahkemeye gönderilen müzekkere cevabında, davalı şirketin “Ankara 2. Asliye Ticaret Mahkemesinin 24.05.2017 tarih ve 2014/1038 sayılı kararı ile iflasının açıldığı .... iflasın açıldığı hususunun 14.06.2017 tarihinde tescil edildiği” bildirilmiştir.
+Mahkemece geri çevirme kararı gereği temyiz dilekçesi bildirilen adrese Teb.K. 35. maddeye göre 14.06.2019 tarihinde tebliğ edilmiştir.
+Bu durum karşısında, şirketin ticaret sicilinden terkin edilip edilmediği sorularak, terkin edilmediğinin anlaşılması halinde iflas idare memurları belirlenip kurum temyizi ve gerekçeli karar adı geçenlere tebliğ edilerek, cevap süreleri geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanununu Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedürün işletilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 14.10.2019 gününde oybirliğiyle karar verildi.
