@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2019/1210 E. , 2019/4660 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+Bakırköy 5. Ağır Ceza Mahkemesinin 25/06/2018 tarihli ve 2017/146 Esas, 2018/244 Karar sayılı ilamı ile mağdur ...’a karşı yağma suçundan verilen mahkumiyet hükmüne karşı, sanık ... savunmanının CMK 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; İstanbul Bölge Adliye Mahkemesi 6. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 06/11/2018 tarihli ve 2018/3181 Esas, 2018/2545 Karar sayılı ilamı ile "İstinaf başvurusunun ESASTAN REDDİNE" karar verildiği, sanık ... ve savunmanınca usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçelerinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nın 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... ve savunmanının temyiz itirazlarının CMK'nin 302/1 maddesi gereğince reddiyle, İstanbul Bölge Adliye Mahkemesi 6. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 06/11/2018 tarihli ve 2018/3181 Esas, 2018/2545 Karar sayılı hükmünün tebliğnameye uygun olarak ONANMASINA, dosyanın ilk derece mahkemesine gönderilmesine, 14/10/2019 tarihinde oy birliğiyle karar verildi.
