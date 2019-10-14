@@ -1,0 +1,32 @@
+22. Hukuk Dairesi 2017/24625 E. , 2019/18888 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin davalıya ait Konyalı Ahmet Usta unvanlı restoran işletmesinde 09.10.2011 – 29.11.2013 tarihleri arasında temizlik görevlisi olarak çalıştığını, iş akdinin haksız nedenle işverence feshedildiğini iddia ederek kıdem ve ihbar tazminatı ile diğer işçilik alacaklarının tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı Cevabının Özeti:
+Davalı vekili, davacının kıdem tazminatı talebinin yasal dayanağının bulunmadığını, davacının istifa ederek işten ayrıldığını, bordroların düzenlenip ödemelerin yapıldığını belirterek davanın reddine karar verilmesini istemiştir.
+Mahkeme Kararının Özeti:
+Mahkemece toplanan deliller ve yazılı gerekçe ile davanın kabulüne karar verilmiştir.
+Temyiz:
+Karar davalı vekili tarafından temyiz edilmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Taraflar arasında, iş ilişkisinin işçinin istifası ile sona erip ermediği konusunda uyuşmazlık bulunmaktadır.
+Genel olarak iş sözleşmesini fesih hakkı, karşı tarafa yöneltilmesi gereken tek taraflı bir irade beyanı ile iş sözleşmesini derhal veya belirli bir sürenin geçmesiyle ortadan kaldırabilme yetkisi veren, bozucu yenilik doğuran bir haktır. İşçinin haklı nedenle iş sözleşmesini derhal feshi 4857 sayılı İş Kanununun 24 üncü maddesinde düzenlenmiştir. İşçinin önelli fesih bildiriminin normatif düzenlemesi ise aynı yasanın 17 nci maddesinde ele alınmıştır. Bunun dışında Yasada işçinin istifası özel olarak düzenlenmiş değildir.
+İşçinin haklı bir nedene dayanmadan ve bildirim öneli tanımaksızın iş sözleşmesini feshi, istifa olarak değerlendirilmelidir. İstifa iradesinin karşı tarafa ulaşmasıyla birlikte iş ilişkisi sona erer. İstifanın işverence kabulü zorunlu değilse de, işverence dilekçenin işleme konulmamış olması ve işçinin de işyerinde çalışmaya devam etmesi halinde gerçek bir istifadan söz edilemez. Bununla birlikte istifaya rağmen tarafların belirli bir süre daha çalışma yönünde iradelerinin birleşmesi halinde, kararlaştırılan sürenin sonunda iş sözleşmesinin ikale yoluyla sona erdiği kabul edilmelidir.
+Şarta bağlı istifa ise kural olarak geçerli değildir. Uygulamada en çok karşılaşılan şekliyle, işçinin ihbar ve kıdem tazminatı haklarının ödenmesi şartıyla ayrılma talebi istifa olarak değil, ikale (bozma sözleşmesi) yapma yönünde bir icap olarak değerlendirilmelidir.
+İşçinin istifa dilekçesindeki iradesinin fesada uğratılması da sıkça karşılaşılan bir durumdur. İşverenin tazminatların derhal ödeneceği sözünü vermek ve benzeri baskılarla işçiden yazılı istifa dilekçesi vermesini talep etmesi ve işçinin buna uyması halinde, gerçek bir istifa iradesinden söz edilemez. Bu halde feshin işverence gerçekleştirildiği kabul edilmelidir.
+İşverenin baskı uygulaması sonucu düzenlenen istifa dilekçesine değer verilemez. Dairemizce bu gibi hallerde feshin işverence gerçekleştirildiği, bununla birlikte işveren feshinin haklı olup olmadığının değerlendirilmesi gerektiği kabul edilmektedir.
+İşçinin haklı nedenle derhal fesih nedenleri mevcut olduğu ve buna uygun biçimde bir fesih yoluna gideceği sırada, iradesi fesada uğratılarak işverence istifa dilekçesi alınması durumunda da istifaya geçerlilik tanınması doğru olmaz. Bu durumda işçinin haklı olarak sözleşmeyi feshettiği sonucuna varılmalıdır.
+İstifa belgesine dayanılmakla birlikte, işçiye ihbar ve kıdem tazminatlarının ödenmiş olması, Türkiye İş Kurumuna yapılan bildirimde işveren feshinden söz edilmesi gibi çelişkili durumlarda, her bir somut olay yönünden bu çelişkinin istifanın geçerliliğine etkisinin değerlendirilmesi gerekir.
+İstifa belgesindeki ifadenin genel bir içerik taşıması durumunda, işçinin dava dilekçesinde somut sebepleri belirtmesinde hukuka aykırı bir yön bulunmamaktadır. Bu halde de istifanın ardındaki gerçek durum araştırılmalıdır.
+İş sözleşmesinin istifa ile sona ermesi halinde, işçinin iş güvencesi hükümlerinden yararlanması mümkün olmadığı gibi, ihbar ve kıdem tazminatlarına da hak kazanamaz. İstifa durumunda işçinin işverene ihbar tazminatı ödemesi yükümü ortaya çıkabileceğinden, istifa türündeki belgelerin titizlikle ele alınması gerekir. İmzaya itiraz ya da metin kısmına ilaveler yapıldığı itirazı mutlak olarak teknik yönden incelenmelidir.
+İstifa halinde dahi işçiye kıdem tazminatı ödeneceğini öngören sözleşme hükümleri ile işyeri uygulamaları, 4857 sayılı Yasaya göre geçerli olup, bu halde kıdem tazminatı 1475 sayılı Yasanın 14 üncü maddesine göre hesaplanmalı ve anılan maddedeki kıdem tazminatı tavanı gözetilmelidir. Belirtmek gerekir ki, sözü edilen Yasada düzenlenen kıdem tazminatı tavanı mutlak emredici niteliktedir.
+Somut olayda davacı işçi, işten çıkarıldığını iddia etmiş, davalı işveren ise davacının istifa ettiğini savunmuş olup mahkemece davacının iş akdinin davalı işveren tarafından haklı bir neden olmaksızın feshedildiği sonucuna varılarak kıdem ve ihbar tazminatına hükmedilmiştir. Dosya incelendiğinde davacının el yazılı imzalı istifa dilekçesinde 29 Kasım 2013 Konyalı Ahmet Usta ... iş yerindeki temizlik görevinden istifa ettiğini ve haklarını aldığını, hiçbir alacağı kalmadığını beyan ettiği görülmektedir. Yargılama esnasında davacı veya vekilinin dava dilekçesinde ve sonraki aşamalarda bu dilekçeye ilişkin herhangi bir beyanda bulunmadığı ve mahkemece davacının davalı yanca sunulan istifa dilekçesine karşı beyanı alınmadan hüküm kurulduğu görülmüştür. Yapılacak iş, yukarıda detaylı şekilde belirtildiği üzere, öncelikle davacı asil isticvap edilerek istifa dilekçesinin altındaki imza ve içeriği davacıdan sorulmalı ve gerekli incelemeler yapıldıktan sonra tüm dosya içeriği, tanık beyanları birlikte değerlendirilerek çıkacak sonuca göre karar verilmelidir. Mahkemece bu husus üzerinde durulmadan yanılgılı değerlendirme ile yazılı şekilde karar verilmesi hatalı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 14/10/2019 gününde oybirliğiyle karar verildi.
