@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2019/2849 E. , 2019/12194 K.
+
+"İçtihat Metni" Hükümlü veya tutuklunun kaçması suçundan sanık ...'ın 5237 sayılı Türk Ceza Kanunu'nun 292/1 ve 62/1. maddeleri gereğince 7 ay 15 gün hapis cezası ile cezalandırılmasına, sanığın cezasının aynı Kanun’un 58. maddesi uyarınca ikinci kez mükerrirlere özgü infaz rejimine göre çektirilmesine dair Antalya 2. Asliye Ceza Mahkemesinin 09.07.2018 tarihli ve 2018/211 esas, 2018/725 sayılı kararını kapsayan dosyası ile ilgili olarak;
+Dosya kapsamına göre, ikinci defa tekerrüre esas alınan Tekirdağ 3. Asliye Ceza Mahkemesinin 13.06.2013 tarihli ve 2011/165 esas, 2013/297 sayılı kararında tekerrüre esas alınan bir hüküm bulunmadığı, bu cihetle 5237 sayılı Kanun'un 58/2-b maddesi uyarınca anılan cezanın tekerrüre esas alınamayacağı, dolayısıyla sanığın mükerrir olduğu sabit olmakla beraber sanık hakkında ikinci kez tekerrür hükümlerinin uygulanamayacağı gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nın 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 30.01.2019 gün ve 2018-14543 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 12.02.2019 gün ve KYB/2019-13760 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+Hükümlü hakkında ikinci kez tekerrür hükümlerinin uygulanmasına karar verilmiş ise de; ikinci kez tekerrür uygulamasına esas alınan ilamda tekerrür hükümlerinin uygulanmadığı anlaşılmakla, hükümlü hakkında 5275 sayılı Kanun'un 108/3. maddesi uyarınca ikinci defa tekerrür hükümlerinin uygulanmasının mümkün olmadığı gözetilmeden yazılı şekilde karar verilmesi,
+Yasaya aykırı ve Adalet Bakanlığı'nın kanun yararına bozma istemine dayılı Yargıtay Cumhuriyet Başsavcılığı'nın ihbarname içeriği bu itibarla yerinde görüldüğünden Antalya 2. Asliye Ceza Mahkemesi’nin 09.07.2018 gün, 2018/211-725 esas-karar sayılı kararının CMK.nın 309. maddesi gereğince BOZULMASINA,
+hükümdeki sair hususların aynen muhafazasına, ancak; hükmün 6. fıkrasında yer alan “2. kez” ibaresinin çıkarılmasına, infazın bu şekilde yapılmasına, dosyanın Adalet Bakanlığı'na gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 14.10.2019 gününde oybirliğiyle karar verildi.
