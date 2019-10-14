@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2018/10752 E. , 2019/16099 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 14. Hukuk Dairesince istinaf isteminin esastan reddi ile ilk derece mahkemesinin kararının harç ve terkine ilişkin bendinin düzeltilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare vekili tarafından yapılan istinaf başvurusunun esastan reddi ile davacı idare harçtan muaf hale geldiğinden harç alınmasına ilişkin hüküm ile terkine ilişkin hükmün düzeltilmesi için ... Bölge Adliye Mahkemesi 14. Hukuk Dairesince HMK'nun 353/1-b-2 maddesi uyarınca ilk derece mahkemesinin kararı kaldırılmak suretiyle yeniden hüküm kurulmuş, bu karar davacı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; davacı idare vekilince yapılan istinaf başvurusunun esastan reddi ile ... Asliye Hukuk Mahkemesinin 2016/18 Esas- 2017/308 Karar sayılı kararı ortadan kaldırılarak, fındıklık niteliğindeki Dilaver köyü 102 ada 39 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-f maddesi uyarınca gelir metodu esas alınarak değer biçilmesinde ve 6100 sayılı HMK'nun 353/1-b-2 maddesi uyarınca yeniden esas hakkında hüküm kurulmasında bir isabetsizlik görülmemiştir.
+Davacı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, 14/10/2019 gününde oybirliğiyle karar verildi.
