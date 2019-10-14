@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/703 E. , 2019/10111 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabülü ile 2.290 TL maddi tazminatın 11.02.2014 tarihinden, 3.000 TL manevi tazminatın 11.02.2012 tarihinden itibaren işletilecek yasal faizi ile birlikte davalı hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında, dava türü olarak, "Koruma tedbirleri nedeniyle tazminat'' yerine, ''Haksız tutuklama nedeniyle tazminat'' ibaresine yer verilmesi, mahallinde düzeltilmesi mümkün yazım yanlışlığı olarak kabul edilmiş, karar tarihinde yürürlükte bulunan düzenleme dikkate alındığında, davacı lehine hükmolunan vekalet ücreti miktarında herhangi bir isabetsizlik bulunmadığı anlaşıldığından, tebliğnamedeki görüşe istirak edilmemiştir.
+Nesnel bir ölçüt olmamakla birlikte, davacı lehine hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteligi, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve tazminat davasının kesinleseceği tarihe kadar yasal faizi ile birlikte elde edeceği parasal değer dikkate alınıp, hak ve nesafet ilkelerine uygun makul bir miktar olarak tayin ve tespiti gerekirken, belirlenen ölçütlere uymayacak miktarda eksik manevi tazminata hükmolunması ve davacının dava dilekçesinde hükmedilecek tazminatlara 10.02.2012 tarihinden itibaren faiz işletilmesini talep etmesine rağmen, faiz başlangıçlarının bu tarihten sonraki tarihler olarak belirlenmesi temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin tüm temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 14.10.2019 tarihinde oybirliğiyle karar verildi.
