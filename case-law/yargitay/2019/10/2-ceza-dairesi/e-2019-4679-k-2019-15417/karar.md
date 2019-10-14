@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2019/4679 E. , 2019/15417 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, iş yeri dokunulmazlığını bozma, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında değerlendirilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1. Katılanın olay günü saat 19.30'da iş yerini kapattığını, ertesi gün saat 07:00'de iş yerine geldiğinde hırsızlık olduğunu gördüğünü beyan etmesi ve UYAP'tan alınan güneşin doğuş ve batış çizelgesine göre suç tarihinde gece vaktinin saat 17.04’de başlayıp saat 05.22'de sona erdiğinin anlaşılması karşısında, şüpheden sanık yararlanır ilkesi gereği hırsızlık ve iş yeri dokunulmazlığını ihlal suçlarının sanık lehine gündüz sayılan zaman dilimi içerisinde işlendiğinin kabul edilmesi gerektiği gözetilmeden ve suçun gece vakti işlendiğine dair delillerin nelerden ibaret olduğu karar yerinde denetime olanak verecek şekilde açıklanıp tartışılmadan sanık hakkında 5237 sayılı TCK'nın 143 ve 116/4. maddelerinin uygulanması suretiyle fazla ceza tayin edilmesi,
+2. Adli sicil kaydında sanığın suç tarihi itibariyle hükmün açıklanmasının geri bırakılmasına engel sabıkası bulunmadığı gibi anılan suçun zarar doğurmaya elverişli suçlardan olmadığı da gözetilerek sanığın hükmün açıklanmasının geri bırakılmasına ilişkin hükümlerin uygulanmasını talep etmesi karşısında, sanığın kişilik özelliği ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işleyip işlemeyeceği hususundaki kanaat ile hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususunun değerlendirilmesi gerekirken, sanık hakkında iş yeri dokunulmazlığının ihlali suçundan kurulan mahkûmiyet hükmünde bu konuda olumlu veya olumsuz bir karar verilmesi gerektiğinin gözetilmemesi,
+3. Sanığın 04.04.2013 tarihli duruşmadaki lehe hükümlerin uygulanması isteminin, TCK’nın 51. maddesinde düzenlenen erteleme hükümlerini de kapsadığı halde mala zarar verme ve iş yeri dokunulmazlığının ihlali suçları için bu konuda olumlu ya da olumsuz bir karar verilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin açıklanan sebepten dolayı isteme aykırı olarak BOZULMASINA, 14.10.2019 gününde oy birliğiyle karar verildi.
