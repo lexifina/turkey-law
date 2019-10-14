@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2018/11151 E. , 2019/14804 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi .
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki taraflarca istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+
+Alacaklının icra mahkemesine başvurusunda; icra müdürlüğünün, icra vekalet ücretlerinin hesaplanması işleminin iptalini talep ettiği; mahkemece şikayetin reddine karar verildiği, ilk derece mahkemesi kararına karşı, alacaklı tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi .... Hukuk Dairesi'nin 29/03/2018 tarih ve 2017/2603 E. - 2018/689 K. sayılı kararı ile “ .... ... 1. İcra Hukuk Mahkemesi'nin 2016/558 Esas, 2017/7 Karar sayılı ve 05/01/2017 tarihli kararının kaldırılmasına,” "Davanın kısmen kabulüne, kısmen reddine," karar verildiği anlaşılmaktadır.
+02/03/2005 tarih ve 5311 sayılı Kanun'un 24. maddesi ile değişik 2004 sayılı İİK'nun 363/1. maddesi nazara alındığında; icra mahkemesinin, icra dairesince hesaplanan vekalet ücretine dair kararları, niteliği itibariyle kesin olup, istinaf edilemeyecek kararlardandır.
+O halde, Bölge Adliye Mahkemesince, İİK'nun 365/3. maddesi uyarınca alacaklının istinaf isteminin usulden reddine karar verilmesi gerekirken, işin esasının incelenerek yazılı şekilde hüküm tesisi isabetsiz olup bozmayı gerektirmiştir.
+SONUÇ : ... Bölge Adliye Mahkemesi .... Hukuk Dairesi'nin 29/03/2018 tarih ve 2017/2603 E. - 2018/689 K. sayılı kararı sayılı kararının yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca resen BOZULMASINA, dosyanın Bölge Adliye Mahkemesine gönderilmesine, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 14/10/2019 gününde oy birliğiyle karar verildi.
