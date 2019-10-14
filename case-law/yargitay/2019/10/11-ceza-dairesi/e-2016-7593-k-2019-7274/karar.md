@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/7593 E. , 2019/7274 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri gizleme
+HÜKÜM : Beraat
+
+31.12.2011 tarihinde mükellefiyet kaydı terkin edilen ... Limited Şirketi' nin yetkilisi olan sanığa, 2007 takvim yılına ilişkin defter ve belgelerini ibraz etmesi için 03.07.2012 tarihinde usulüne uygun tebligat yapılmasına rağmen; sanığın yasal ve geçerli bir mazereti olmaksızın defter ve belgelerini yasal süre içerisinde ibraz etmediğinin ve bu suretle üzerine atılı suçu işlediğinin iddia edildiği olayda; sanığın savunmasında şirketi aldıktan 3 ay sonra hisselerini ... isimli şahısa devrettiğini beyan ederek, dosyaya 06.08.2007 tarihli “HİSSE DEVRİ” ve “DEFTER TESLİM TUTANAĞI” başlıklı belgeleri sunması; karşısında, gerçeğin kuşkuya yer vermeyecek şekilde tespit edilmesi bakımından, “HİSSE DEVRİ” ve “DEFTER TESLİM TUTANAĞI” başlıklı belgelerinin gerçek olup olmadığının araştırılması, 2007 yılına ilişkin defter ve belgelerin ibraz için sanığa tebligatta bulunulan 03.07.2012 tarihi itibariyle şirket müdürünün tespiti, gerektiğinde ticaret sicil memurluğundan sorulması, hisse devri kararında adı geçen Erson Temel ve ...’nın tanık sıfatıyla dinlenmeleri, ve ibrazı istenen defter ve belgelerin defter teslim tutanağında ve hisse devri kararında adı geçen Erson Temel’de olup olmadığının sorulması ve sonucuna göre sanığın hukuki durumunun takdir ve tayin edilmesi gerektiği gözetilmeden eksik inceleme ile beraat kararı verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 14.10.2019 tarihinde oy birliği ile karar verildi.
