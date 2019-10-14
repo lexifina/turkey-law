@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/10719 E. , 2019/10153 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : CMK'nın 231/11. maddesi uyarınca hükmün açıklanmasıyla TCK'nın 85/1, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taksirle öldürme suçundan sanık hakkında yapılan yargılama sonucunda, TCK'nın 85/2. maddesi gereğince 2 yıl hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tabi tutulmasına dair Ilgın Asliye Ceza Mahkemesinin 18/03/2009 tarihli ve 2008/291 esas, 2009/49 karar sayılı kararının 13/05/2009 tarihinde kesinleşmesine müteakip sanığın denetim süresi içinde 28/05/2010 tarihinde TCK'nın 123/1, 106/1 ve 123/1. maddelerinde tanımlanan kişilerin huzur ve sükununu bozma, tehdit ve hakaret trafik güvenliğini tehlikeye sokma suçunu işlediği ve Salihli (kapatılan) 2. Sulh Ceza Mahkemesinin bu suçlardan sanığın mahkumiyetine karar verdiği, hükmün 02/04/2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Ilgın Asliye Ceza Mahkemesinin 18/02/2016 tarihli ve 2015/476 Esas, 2016/124 Karar sayılı kararını kapsayan dosya incelendi:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın lehe hükümlerin uygulanması gerektiğine ve sair nedenlere ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 14/10/2019 tarihinde oy birliği ile karar verildi.
