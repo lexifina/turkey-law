@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2019/4720 E. , 2019/10125 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : İstanbul Anadolu 3. Ağır Ceza Mahkemesinin 10/02/2017 tarih, 2016/283-2017/33 sayılı "davanın reddine" ilişkin kararına karşı davacı vekilinin istinaf başvurusunun ESASTAN REDDİNE
+
+Davacının tazminat talebinin reddine ilişkin hüküm, İstanbul Bölge Adliye Mahkemesi 19. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 18/05/2017 tarih, 2017/1551 - 2017/1680 sayılı "istinaf başvurusunun esastan reddine" ilişkin kararı davacı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekilinin, davacı lehine maddi ve manevi tazminata hükmedilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle, usul ve Kanuna uygun bulunan İstanbul Bölge Adliye Mahkemesi 19. Ceza Dairesinin 18/05/2017 tarih, 2017/1551 - 2017/1680 sayılı istinaf başvurusunun esastan reddine ilişkin karara karşı yapılan temyiz isteminin isteme uygun olarak 5271 sayılı CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE; 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 8. maddesi ile değişik 304/1. maddesi uyarınca, dosyanın gereği için İstanbul 3. Ağır Ceza Mahkemesine; kararın bir örneğinin de İstanbul Bölge Adliye Mahkemesi 19. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE; 14/10/2019 tarihinde oybirliğiyle karar verildi.
