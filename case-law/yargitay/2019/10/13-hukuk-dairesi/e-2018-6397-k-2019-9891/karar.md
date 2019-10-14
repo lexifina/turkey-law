@@ -1,0 +1,11 @@
+13. Hukuk Dairesi 2018/6397 E. , 2019/9891 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 13. Hukuk Dairesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı ilk derece mahkemesi sıfatıyla ... 2. Asliye Hukuk Mahkamesince verilen 2016/98 esas 2017/544 karar sayılı davanın reddine yönelik olarak verilen hükme karşı yapılan istinaf başvurusunun esastan reddine dair ... Bölge Adliye Mahkemesi 13. Hukuk Dairesi'nin 2018/261-2018/1980 karar sayılı kararının süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Davacı, davalı kamu kurumunun açtığı 2007/16329 ihale kayıt nolu ihaleyi kazandığını ve 03.03.2008 tarihinde Götürü Bedel Hizmet Alımı sözleşmesi imzalandığını, bu ihalede belirtilen işi sözleşmeye uygun bitirdiğini ve 23.07.2009 tarihinde düzenlenen iş bitirme belgesini aldığını, 2007/163632 ihale kayıt nolu ihaleyi kazandığını ve 03.03.2008 tarihinde Götürü Bedel Hizmet Alımı sözleşmesi imzaladığını, bu ihalede belirtilen işi sözleşmeye uygun bitirdiğini ve 23.07.2009 tarihinde düzenlenen iş bitirme belgesini aldığını ancak sözleşmede belirtilen miktar ile iş yapılan bedel arasında fark olduğunu, ileri sürerek 170.906,73 TL'nin iş bitirme tarihi olan 23.07.2009 tarihi itibari ile ticari faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı, davanın reddini dilemiştir.
+İlk derece Mahkemesince, davanın reddine karar verilmiş; hükme karşı, davacı tarafından istinaf başvurusunda bulunulmuştur.
+... Bölge Adliye Mahkemesi 13. Hukuk Dairesince, istinaf taleplerinin HMK 353/1-b-1 maddesi uyarınca esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 13. Hukuk Dairesinin kararı süresi içinde davacı tarafından temyiz edilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+SONUÇ: Dosya kapsamının birlikte değerlendirilmesiyle yapılan inceleme sonucunda, uyuşmazlığa uygulanması gereken hukuk kurallarına göre, Bölge Adliye Mahkemesi kararında bir isabetsizlik bulunmadığından, yerinde olmayan bütün temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda dökümü yazılı 8,50 TL. kalan harcın temyiz edenden alınmasına, dosyanın ilk derece mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 14/10/2019 gününde oybirliğiyle karar verildi
