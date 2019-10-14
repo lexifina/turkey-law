@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2017/9918 E. , 2019/10159 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Her bir sanığın; TCK'nın 85/1, 62, 53/6. maddeleri gereğince
+mahkumiyetlerine
+
+Taksirle öldürme suçundan sanıkların mahkumiyetine ilişkin hüküm, sanıklar müdafiileri ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanıklar müdafiilerinin ve katılanlar vekilinin sair temyiz itirazlarının reddine, ancak;
+Olay tarihinde ...’in işçi olarak çalıştığı ... Yem ve Yağ Sanayi A.Ş'ye ait fabrika sahası içinde yer alan ek bina inşaatındaki aspirasyon sistemi montajı faaliyeti işinde çalıştığı sırada asansör boşluğu kenarında forklifte malzeme yüklerken asansör boşluğuna düşerek öldüğü, dava dışı ...’ in asıl işveren ... Yağ Yem ve Yağ Sanayi A.Ş’nin işletme şefi ve işveren adına hareket eden birinci derece sorumlu olduğu; sanık Namık Kemal’in firması Modern Makina ile asıl işveren arasında aspirasyon sisteminin montajı için sözleşme yapıldığı; sanık ...’in asıl işverenin şantiye şefi olduğu; dava dışı ...’in ise yapı ruhsatından anlaşıldığı üzere asıl işverenin inşaat yapım sözleşmesi için anlaştığı ... İnşaat’ın yapı müteahhidi ve yapı sahibi olarak görüldüğü olayda, kusur değerlendirmesi yapmak için alınan işgüvenliği uzmanı heyet bilirkişi raporları arasında sanıklara ve dava dışı bu üçüncü kişilere kusur atfı konusunda çelişkiler mevcut olup olayda, sorumlu bu kişiler hakkında soruşturma yürütülüp, meydana gelen olayda kusurlu olup olmadığının tespiti bakımından Cumhuriyet Başsavcılığına suç ihbarında bulunularak, akabinde dava açılması halinde, açılan davanın bu dosya ile birleştirilip, tüm sanıkların kusur durumları birlikte değerlendirilerek sonucuna göre hukuki durumlarının takdir ve tayini gerektiği gözetilmeden, eksik inceleme ile yazılı şekilde sanıklar ... ve ...’in mahkumiyetlerine karar verilmesi;
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme uygun olarak BOZULMASINA, 14.10.2019 tarihinde oybirliğiyle karar verildi.
