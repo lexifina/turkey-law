@@ -1,0 +1,15 @@
+19. Ceza Dairesi 2019/26673 E. , 2019/12629 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece bozma üzerine verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca temyiz sebepleri yerinde görülmemiştir.
+Ancak;
+1- Gümrük kaçakçılığı suçlarında korunan hukuki yarar; Devletin egemenlik hakkının bir kısmı olarak ortaya çıkan kendi milli sınırları dahilindeki her türlü eşya giriş ve çıkışını kontrol etme ve düzenleme yetkisidir. Anılan fiiller ile devletin söz edilen egemenlik hakkının ihlali ile birlikte devletin vergilendirme hakkı ve mali yararlarını da ihlal ettiği kuşkusuzdur. Verginin ise devletin kamu hizmetlerini finanse etmek için toplumu oluşturan kişilerden zorunlu olarak alınan ekonomik değerler olduğu nazara alındığında gümrük kaçakçılığı suçlarının vergi kaybına sebep olması sonucu, kamu hizmetlerinin finansmanında güçlükler doğuracağı muhakkaktır. Bu itibarla, gümrük kaçakçılığı suçlarının mağdurunun da devletin yürüttüğü kamu hizmetlerinden yararlanan bireylerden oluşan toplum olduğu cihetle;
+UYAP ortamında yapılan araştırmada, sanık hakkında; 09/05/2013 tarihinde işlediği aynı suç nedeniyle açılan kamu davası üzerine, Yeşilhisar Asliye Ceza Mahkemesi'nce verilen 2014/5 Esas ve 2014/141 Karar sayılı hükmün dairemizce aynı gün incelenerek bozulmasına karar verilmesi karşısında,
+Anılan dosya getirtilip incelenerek mümkünse birleştirilmesi, suç ve iddianame tarihleri dikkate alınıp hukuki kesintinin iddianamenin düzenlenmesiyle gerçekleşeceği gözetilmek sureti ile sanığın bir suç işleme kararının icrası kapsamında, değişik zamanlarda aynı mağdura karşı aynı suçu birden fazla işleyip işlemediğinin ve hakkında TCK'nin 43/1. maddesinin uygulanması gerekip gerekmediğinin tartışılması zorunluluğu ,
+2- Sanıkta ambalajında bandrol bulunmayan 244 karton sigara yakalanan uyuşmazlıkta 5237 sayılı TCK’nin 1., 3. ve 61. maddeleri kapsamında suçun işleniş şekli ve suça konu eşyanın miktarı bakımından temel cezada teşdit uygulanmasını gerektirecek bir husus bulunmaması nazara alındığında suç tarihinde yürülükte bulunan 5607 sayılı Kanun’un 6455 sayılı Kanunla değişik 3/18. maddesi uyarınca alt sınırdan hüküm kurulması gerektiği gözetilmeksizin 5607 sayılı Kanun’un 6545 sayılı Kanunla değişik 3/18, 3/5 ve 3/10. maddelerinden teşdiden hüküm kurulması,
+Kanuna aykırı ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKMÜN tebliğnameye aykırı olarak 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 14.10.2019 tarihinde oy birliğiyle karar verildi.
