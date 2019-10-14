@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2019/2728 E. , 2019/4305 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : TCK.nin 81, 35, 29, 62, 53/1-2-3 ve 63. maddeleri uyarınca 5 yıl 6 ay 20 gün hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Oluşa ve dosya kapsamına göre, olay tarihinde sanık ...’in kardeşi olan ...’in sevk ve idaresinde bulunan aracın dikiz aynasının, mağdur ...’a çarpması nedeniyle çıkan tartışmada mağdurun, ...’i basit tıbbi müdahale ile giderilebilecek şekilde yaralayarak tehdit ve hakarette bulunması üzerine, mağdurun bulunduğu yere giderek onunla görüşmek isteyen sanığa mağdurun bu kez kafası ile vurması neticesinde sanık ...’nin üzerinde bulunan ruhsatsız tabanca ile mağdur ...’a 2 el ateş ettiği, ilk atışta mağdurun karın bölgesine isabet eden mermi çekirdeğinin "mesane perforasyonuna, bağırsak yaralanmalarına, serozada kanama ve bağırsak reziksiyonuna" sebep olup hayati tehlike geçirerek, basit tıbbi müdahale ile giderilemeyecek şekilde yaralandığı, ikinci kez yapılan atışta, mermi çekirdeğinin katılanın kafasının yanından geçerek olay yerinde bulunan araca isabet etmesi şeklinde cereyan eden olayda; 9 ile 15 yıl aralığında hapis cezası öngören TCK’nin 35. maddesinin uygulanması sırasında meydana gelen zarar ve tehlikenin ağırlığı birlikte değerlendirildiğinde makul bir ceza yerine alt sınıra yakın ceza belirlenmek sureti ile eksik ceza tayini, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanık ...’in, katılan ...’ı kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdiri indirim nedenlerinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde eleştiri nedeni dışında bir isabetsizlik görülmediğinden, sanık müdafiinin; kararın usul ve yasaya aykırı olduğuna; Cumhuriyet savcısının suç vasfına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünceye uygun olarak ONANMASINA, 14/10/2019 gününde oy birliğiyle karar verildi.
