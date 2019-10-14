@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2019/1593 E. , 2019/4656 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+Gaziantep 3. Ağır Ceza Mahkemesinin 20/12/2018 tarihli ve 2018/313 Esas, 2018/599 Karar sayılı ilamı ile mağdur ...’ya karşı yağma suçundan verilen mahkumiyet hükmüne karşı, sanıklar ... ve ... savunmanlarının CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Gaziantep Bölge Adliye Mahkemesi 7. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 01/03/2019 tarihli ve 2019/650 Esas, 2019/464 Karar sayılı ilamı ile "İstinaf başvurusunun ESASTAN REDDİNE" karar verildiği, sanıklar ... ve ... savunmanlarınca usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanıklar ... ve ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... ve ... savunmanlarının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, Gaziantep Bölge Adliye Mahkemesi 7. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 01/03/2019 tarihli ve 2019/650 Esas, 2019/464 Karar sayılı hükmünün tebliğnameye uygun olarak ONANMASINA, dosyanın ilk derece mahkemesine gönderilmesine, 14/10/2019 tarihinde oy birliğiyle karar verildi.
