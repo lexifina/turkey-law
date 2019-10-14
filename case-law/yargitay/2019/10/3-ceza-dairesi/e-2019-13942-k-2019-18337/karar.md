@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2019/13942 E. , 2019/18337 K.
+
+"İçtihat Metni"
+Kasten basit yaralama suçundan sanık ...'ın 5237 sayılı Türk Ceza Kanunu'nun 86/2, 86/3-e ve 62. maddeleri uyarınca 3.000,00 Türk lirası adli para cezası ile cezalandırılmasına dair Muğla 4. Asliye Ceza Mahkemesinin 28.12.2018 tarihli ve 2018/379 Esas, 2018/911 Karar sayılı kararına karşı Adalet Bakanlığının 04.09.2019 tarihli ve 2019/12977 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığının 11.09.2019 tarihli ve 2019/86835 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+5271 sayılı Ceza Muhakemesi Kanunu'nun 225/1. maddesi gereğince, hükmün ancak iddianamede unsurları gösterilen suça ilişkin fiil ve fail hakkında verilebileceği, Muğla Cumhuriyet Başsavcılığının 04.06.2018 tarihli ve 2017/8938 soruşturma, 2018/1579 esas, 2018/993 sayılı iddianamesinde sanık hakkında kasten yaralama suçundan açılmış kamu davasının bulunmadığı gözetilmeden, yazılı şekilde anılan suçtan dolayı mahkumiyetine karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığının kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; Muğla 4. Asliye Ceza Mahkemesinin 28.12.2018 tarihli ve 2018/379 Esas, 2018/911 Karar sayılı kararının 5271 sayılı CMK'nin 309/4. maddesi gereğince kanun yararına BOZULMASINA, müteakip işlemlerin mahallinde yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.10.2019 gününde oy birliğiyle karar verildi.
