@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2019/2541 E. , 2019/4595 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Asıl davada davacı ... ve ... vekili Avukat ... tarafından, davalı ... aleyhine 05/10/2011 gününde, birleşen davada davacı ... vekili Avukat ... tarafından davalı ... ve diğerleri aleyhine 05/10/2011 gününde verilen dilekçeler ile haksız eylem nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl ve birleşen davanın kısmen kabulüne dair verilen 09/07/2019 günlü kararın Yargıtayca incelenmesi asıl dava davacıları ... ve ... ile birleşen dava davalısı ... vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 44,40 TL'sinin davacılar ... ve ...; 410,00 TL'sinin de davacılar ile davalı ...'e yükletilmesine, peşin alınan harcın bundan mahsubuna 14/10/2019 gününde oy birliğiyle karar verildi.
