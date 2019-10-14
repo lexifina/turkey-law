@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/26358 E. , 2019/9884 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanıkların beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'ın katılan Tesko Tüketim Malları Tic. ve San. A.Ş.nin Kartal Bölge Müdürü, diğer sanık ...'ün ise .... Müdürü olarak çalıştıkları, şirket içi ani sayım raporlarına göre, sanıkların işten ayrıldıkları 26.01.2011 tarihi ve öncesinde iş yerinde faturasız mal satmak, kasadan nakit para almak yada müşterilere ürün satılıp parası alınmasına rağmen ürünleri müşteriye teslim edilmemek gibi işlemlerle katılan şirketi 60.000 TL civarında zarara uğrattıklarının tespit edildiği, bu şekilde sanıkların hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia edilen olayda; sanıkların üzerlerine atılı suçu işlemediklerine dair savunmaları, sanıkların bu savunmalarını destekler nitelite tanıkların anlatımları, bilirkişi raporları ve dosya kapsamına göre; sanıkların hizmet nedeniyle güveni kötüye kullanma suçunu işlediklerine dair mahkumiyetlerine yeter derecede her türlü şüpheden uzak, kesin ve inadırıcı delilin elde edilemediği anlaşılmakla, aynı gerekçeye dayanan mahkemeninin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, sanıkların hizmet nedeniyle güveni kötüye kullanma suçunu işlediklerine dair mahkumiyetlerine yeter derecede her türlü şüpheden uzak, kesin ve inadırıcı delilin elde edilemediği gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, beraat hükmünün kanuna aykırı olduğuna ve sanıkların eylemlerinin suç teşkil ettiğine ilişkin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 14/10/2019 tarihinde oybirliğiyle karar verildi.
