@@ -1,0 +1,9 @@
+13. Hukuk Dairesi 2016/31285 E. , 2019/9840 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davacı avukatı ile davalı-... tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+K A R A R
+1-Davacının temyizi yönünden; mahkeme kararı davacı tarafa 22.09.2016 tarihinde, karşı yan temyiz dilekçesi ise 18.10.2016 tarihinde tebliğ edilmiştir. Davacının kararı temyiz ettiğine dair dilekçesinin ise, 28.12.2016 tarihinde uyap üzerinden katılma yoluyla temyiz başlığı ile kaydedildiği, ancak dilekçede katılma yolu ile temyiz edildiğine ilişkin ibare bulunmadığı anlaşılmıştır. HUMK.nun 432/1 maddesi uyarınca temyiz talebinde bulunan tarafın 15 günlük süre içinde temyiz dilekçesini vermesi zorunlu olup, yapılan Uyap kontrolünde evrakın oluşturma tarihi itibari ile temyiz dilekçesinin süresinde verilmediği anlaşılmakla davacının temyiz dilekçesinin reddine karar vermek gerekmiştir.
+2-Davalılardan ...'in temyiz itirazlarının incelenmesinde; dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle ileri sürülen temyiz sebeplerine göre davalının yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle davacının temyiz dilekçesinin REDDİNE, 2.bentte açıklanan nedenlerle davalılardan ...'in temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda dökümü yazılı 5.551,00 TL. kalan harcın davalı-...'den alınmasına, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 14/10/2019 gününde oybirliğiyle karar verildi.
