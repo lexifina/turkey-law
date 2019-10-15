@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/2677 E. , 2019/3937 K.
+
+"İçtihat Metni"Davacı ... Madencilik Yapı Kimyasalları San. ve Tic. Ltd. Şti. ile davalı ... İnş. Taah. Tic. ve San. A.Ş. arasındaki davadan dolayı ... 2. Asliye Ticaret Mahkemesince verilen 31.03.2016 gün ve 2014/38-2016/318 sayılı hükmü düzelterek onayan Dairemizin 20.02.2018 gün ve 2016/5803-2018/688 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış, eksiklik nedeniyle mahalline iade edilen dosya ikmâl edilerek gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen davacıya, 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen davalıya yükletilmesine, 15.10.2019 gününde oybirliğiyle karar verildi.
