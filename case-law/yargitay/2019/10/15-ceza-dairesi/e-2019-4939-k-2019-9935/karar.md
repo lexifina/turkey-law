@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2019/4939 E. , 2019/9935 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Konya 5. Asliye Ceza Mahkemesinin 21/09/2017 tarih, 2016/489 E, 2017/608 K sayılı ilamı ile verilen hükme yönelik istinaf incelemesi sonucu kararın kaldırılmasına ve Sanık hakkında ...nın 157/1, 62, 52/2, 53. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan verilen mahkumiyet hükmü hakkında, sanık ve O yer Cumhuriyet savcısı tarafından istinaf başvurusunda bulunulmasından sonra, Ankara Bölge Adliye Mahkemesi 10. Ceza Dairesi'nce verilen mahkumiyet hükmünün ortadan kaldırılmasına ve sanığın mahkumiyetine dair hükmü, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşüldü;
+Sanık ...'ün, katılana kendisini ... ismi ile tanıtıp ... Nakliyat İnşaat Otomativ Gayri Menkul San. Tic. Ltd. adlı şirket yetkilisi olduğu, ziraat mühendisi olup ayrıca Şekerbank eksperi olduğunu söyleyerek, üç yıl geri ödemesiz Orköy Kredisi almasını sağlayabileceği konusunda ikna ederek ekspertiz ücreti adı altında 4.800 TL para talep ettiği, nakit parası olmayan katılanın, amcası adına kayıtlı arabayı takas yoluyla vermeyi teklif ettiği, bunun üzerine katılanın 38.500 TL fiyat biçtikleri amcasına ait aracı sanığa verdiği, sanıktan 16.000 TL fiyat biçtikleri aracı aldığı, aradaki 22.500 TL farktan ekspertiz ücreti düştükten sonra kalanın katılana verilmesi konusunda anlaştıkları, ancak bu farkın sanık tarafından ödenmediği şeklinde gerçekleşen eyleminin dolandırıcılık suçunu oluşturduğu anlaşıldığından usul ve yasaya uygun olan bölge adliye mahkemesi kararına yönelik yapılan temyiz isteminin 5271 sayılı CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE, 15/10/2019 tarihinde oybirliğiyle karar verildi.
