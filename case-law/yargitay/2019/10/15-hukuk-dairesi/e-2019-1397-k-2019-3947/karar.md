@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/1397 E. , 2019/3947 K.
+
+"İçtihat Metni"Davacı ... İnş. Taah. San. ve Tic. A.Ş. ile davalı ...Ş. arasındaki davadan dolayı ... 4. Asliye Ticaret Mahkemesince verilen 28.12.2018 gün ve 2018/1306-1333 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Mahkemece verilen karar davacı vekili tarafından temyiz edilmiş ise de; davacı vekili Avukat ...'in 25.09.2019 tarihli dilekçesi ile temyizden ve davadan feragat ettiğine dair dilekçe verdiğinden adı geçen avukatın vekaletnamesinin incelenmesinde temyizden ve davadan feragat yetkisinin bulunduğu anlaşılmakla feragat konusunda bir karar verilmek üzere kararın bozulması gerekmiştir.SONUÇ: Davadan feragat konusunda karar verilmesini teminen kararın BOZULMASINA, ödediği temyiz peşin ve Yargıtay başvurma harçlarının istek halinde temyiz eden davacıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 15.10.2019 gününde oybirliğiyle karar verildi.
