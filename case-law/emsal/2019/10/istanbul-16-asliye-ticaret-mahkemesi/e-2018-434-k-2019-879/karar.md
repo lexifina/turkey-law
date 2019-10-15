@@ -1,0 +1,33 @@
+T.C.
+İSTANBUL
+16. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2018/434
+KARAR NO : 2019/879
+DAVA : Alacak (Havale Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 31/05/2017
+KARAR TARİHİ : 15/10/2019
+
+Mahkememizde görülmekte olan Alacak (Havale Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; Müvekilinin davalı şirket ile geçmiş dönemde ticaret yaptığını, aralarında önceden beri devam eden bir cari hesap ilişkisinin mevcut olduğunu, davalı şirket ile müvekkilinin uzun süredir herhangi bir ticari faaliyet içine girmediğini, müvekkili ile davalı arasında herhangi bir alacak verecek ilişkisinin olmadığını, davalı tarafın hesap numarası ve ıban bilgilerinin eskiden devam eden ticari ilişkiden dolayı internet bankacılığında kayıtlı kaldığını, müvekkilinin başka bir firmayla ticari ilişki sırasında ödemeyi sehven davalıya yaptığını, para yapılacak olan ticari firma ile davalı firma arasında isim benzerliği olduğunu ve bu sebepten dolayı yanlışlık yapıldığını, bankaya başvuru yapılmasına rağmen bankanın sehven gönderilen parayı iade etmediğini, yanlışlıkla gönderilen 50.000,00 TL tutarındaki paranın davalıdan alınarak müvekkiline ödenmesini talep ve dava etmiştir.
+Dava dilekçesinin, davalı tarafın ticaret sicilde kayıtlı adresine Tebligat Kanunu'nun 35. maddesi uyarınca tebliğ edildiği; ancak davalı yanın davaya cevap vermediği anlaşılmıştır.
+... Asliye Hukuk Mahkemesi'nin ... Esas ve ... Karar sayılı dosyasında 22/02/2018 tarihinde görevsizlik kararı verildiği, taraflarca istinaf yoluna gidilmediğinden hükmün 10/04/2018 tarihinde kesinleştiği, akabinde iş bu dosyanın Mahkememizin yukarıdaki esasına kaydı yapıldığı anlaşılmıştır.
+Dosya kapsamına alınan 11/04/2019 tarihli bilirkişi raporunda özetle; Dosyanın özellikli bir dosya olduğunu, bu itibarla bilirkişi olarak defter incelemesi ve cari hesap incelemesi yapılmış olup, varsa özellikli durumlar belirtilmiş olduğunu, ilgililerin sunulan defter-cari hesap dökümlerine göre değerlendirme yapmakta serbest olduklarını, davacı kayıtlarında dava dışı ... İnş İç ve Dış Tic Ltd. Şti'den 50.937,33-TL alacaklı olduğunu, davacı kayıtlarında davalı ... Tic. Ltd. Şti'nin 29/05/2017 tarihinde dava konusu havale işlemi ile 50.000-TL borçlandırıldığını, 2017 yıl sonu itibariyle davacının alacağının 878.203,45-TL'ye çıktığının görüldüğünü, dava dışı ... Kozmetik hesaplarında davacı ... 'tan 136.577,92-TL alacaklı olduğunun görüldüğünü mütalaa etmiştir.
+Dava; Hataen ödendiği iddia adilen paranın davalı yandan tahsili istemine ilişkin alacak talebidir.
+Tüm dosya kapsamı ve toplanılan delillerin bir bütün olarak değerlendirilmesi sonucunda; Davacı tarafça; davalı şirket ile geçmiş dönemde ticaret yaptığını, aralarında önceden beri devam eden bir cari hesap ilişkisinin mevcut olduğunu; ancak davalı şirkete herhangi bir borcu olmamasına rağmen başka bir firmayla ticari ilişki sırasında ödemeyi sehven davalı tarafa yapıldığını, dava dışı bankaya başvuru yapılmasına rağmen bankanın sehven gönderilen parayı iade etmediğinden bahisle yanlışlıkla gönderilen 50.000,00-TL tutarındaki paranın davalı taraftan tahsili ile davacı tarafa verilmesine dair eldeki davanın açıldığı anlaşılmıştır.
+Somut olay; davacı tarafından, davacıya sağlanan internet bankacılığı hizmeti vasıtası ile davalı şirkete yapılan havalenin sehven yapıldığı iddiası ile iadesi talebine ilişkin, TBK'nın 77. maddesine dayalı sebepsiz zenginleşmeden kaynaklı alacak istemine ilişkindir.
+Dosya kapsamına alınan ve hüküm kurmaya elverişli bulunan 11.04.2019 havale tarihli bilirkişi raporunda da belirlendiği üzere; Davacı tarafın ticari defter ve kayıtlarında ödemenin gerçekleştirildiği tarih itibariyle; dava dışı ... Tic. Ltd. Şti'den 50.937,33-TL alacaklı olduğu, davalı ... Tic. Ltd. Şti'nin 29/05/2017 tarihinde dava konusu havale işlemi ile 50.000,00-TL borçlandırıldığı, 2017 yıl sonu itibariyle davacının alacağının 878.203,45-TL olduğunun belirlendiği, dava dışı ... Tic. Ltd. Şti' nin hesaplarında; davacı şirketten 136.577,92-TL alacaklı olduğunun belirlendiği anlaşılmış, bu bağlamda davacı yanın havalenin davalı tarafa sehven yapıldığına ilişkin iddiasının ticari defter ve belge incelemesi ile belirlenemediğinden davalı tarafa yemin teklif etme hakkı hatırlatılmış, davalı şirket yetkilisi yemin için belirlenen gün ve saatte hazır bulunmamış ve yemin de etmemiş olması sebebiyle yemin konusu vakıaları ikrar etmiş sayıldığından; dava konusu paranın davalı şirketin hesaplarına sehven havale edildiği, havalenin davalı açısından sebepsiz zenginleşme teşkil ettiği ve davacıya iadesinin gerektiği anlaşılmış, açıklanan sebeplerle davacı tarafça açılan davanın kabulüne karar vermek gerekmiş, ayrıca davacı yanca ticari faiz talep edilmiş ise de, faiz talebinin reeskont ya da avans faizi olarak belirtilmemiş olması sebebiyle ve davalı yan ayrıca temerrüde düşürülmediğinden dava tarihinden itibaren yasal faize hükmedilmiş, buna ilişkin aşağıdaki hüküm kurulmuştur.
+HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;
+1-Davanın KABULÜ ile;
+50.000,00 TL alacağın dava tarihi olan 31.05.2017 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı taraftan alınarak davacı tarafa verilmesine,
+2-Hüküm altına alınan miktar üzerinden hesaplanan 3.415,50-TL ilam harcından peşin alınan 853,88-TL'nin mahsubu ile bakiye 2.561,62TL ilam harcının davalıdan tahsili ile hazineye irat kaydına,
+3-Davacı tarafından yatırılan 853,88-TL peşin harç ve 31,40-TL başvurma harcı olmak üzere toplam 885,28-TL' nin davalıdan tahsili ile davacıya verilmesine,
+4-Davacı kendisini vekille temsil ettirdiğinden, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre hesaplanan 5.850,00-TL vekalet ücretinin davalıdan tahsili ile davacıya verilmesine,
+5-Davacı tarafından yapılan 821,70-TL yargılama gideri davalıdan tahsili ile davacıya verilmesine,
+6-Taraflarca yatırılan gider avansının kullanılmayan kısmının 6100 sayılı Yasanın 333. maddesi ile Yönetmeliğin 207. maddesi gereğince hükmün kesinleşmesinden sonra hesap numarası bildirilmiş ise elektronik ortamda hesaba aktarmak suretiyle; hesap numarası bildirilmemiş ise masrafı kalan paradan karşılanmak suretiyle PTT merkez ve işyerleri vasıtasıyla adreste ödemeli olarak yazı işleri müdürü tarafından iadesine,
+Dair ; davacı vekilinin yüzüne karşı, davalı tarafın yokluğunda; gerekçeli kararın tebliğinden itibaren iki hafta içerisinde mahkememize ya da mahkememize gönderilmek üzere istinaf dilekçesi sunulmak suretiyle İstanbul Bölge Adliye Mahkemesi nezdinde istinaf kanun yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı.15/10/2019
+
+Katip ...
+
+Hakim ...
