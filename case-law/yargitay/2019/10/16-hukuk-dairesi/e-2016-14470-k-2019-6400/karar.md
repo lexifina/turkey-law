@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/14470 E. , 2019/6400 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen 15.10.2019 gün ve saatte temyiz eden ... vd. vekili Avukat ... geldi. Aleyhine temyiz istenilen taraftan gelen olmadı. Gelenin yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucunda ...İlçesi ...Mahallesi çalışma alanında bulunan 392 parsel sayılı 1450 metrekare yüzölçümündeki taşınmaz, miras yoluyla gelen hak, paylaşma ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına 09.07.1987 tarihinde tescil edilmiş ve 18.04.2014 tarihinde davalı ...'a satılmıştır. Davacı ... ve müşterekleri, 09.10.2015 tarihli dilekçeleri ile miras yoluyla gelen hakka, satın almaya ve kazandırıcı zamanaşımı zilyetliğine dayanarak, çekişmeli taşınmazın bir bölümünün tapu kaydının iptali ve adlarına tescili istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın 10 yıllık hak düşürücü süre içinde açılmadığı gerekçesiyle reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 15.10.2019 gününde oybirliği ile karar verildi.
