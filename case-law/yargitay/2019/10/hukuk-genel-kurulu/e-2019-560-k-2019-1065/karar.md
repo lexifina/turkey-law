@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2019/560 E. , 2019/1065 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki “tescil” davasından dolayı, bozma kararı üzerine direnme yoluyla Korkuteli Asliye Hukuk Mahkemesinden verilen 27.06.2014 tarihli ve 2014/250 E., 2014/445 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 06.11.2018 tarihli ve 2017/16-476 E., 2018/1621 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davalı ... vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulunun bozma kararında yer alan açıklamalara göre 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 370TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine; karar düzeltme harcı peşin alındığından başka harç alınmasına yer olmadığına, 15.10.2019 tarihinde oy birliği ile kesin olarak karar verildi.
