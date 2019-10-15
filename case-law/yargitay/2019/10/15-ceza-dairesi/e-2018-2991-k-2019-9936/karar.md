@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2018/2991 E. , 2019/9936 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Sanık hakkında ...nın 155/2, 52/2, 53. maddeleri gereğince mahkumiyet
+
+Güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın mağdur ... Petrol Şirketi'ne ait ... plaka sayılı araçla, katılan ... Petrol Şirketi'ne ait 24.040 kg benzini, ..... dolum tesislerinden alıp, Irak ülkesindeki Somo şirketine götürmek üzere yüklediği, Şanlıurfa sınırları içinde ... Petrol isimli petrol istasyonunda durduğu, ertesi gün araçtan haber alınamadığı, yapılan araştırmada söz konusu petrol ofisinde, aracın içindeki benzinin boşaltılarak terk edildiğinin tespit edildiği ve sanığa ulaşılamadığı, sanığın daha sonra ortaya çıkarak, olay tarihinde ... isimli kişinin yanına gelerek, borcunu istediğini, veremeyeceğini söyledikten sonra yanındaki kişilerle birlikte kendisini başka bir araca bindirerek götürdüklerini, sabahleyin kamyonun yanına döndüğünde, içindeki benzinin boşaltıldığını gördüğünü belirterek suçlamaları kabul etmediği, dinlenen tanık beyanlarına göre, olayın meydana geldiği yerde, sanığın belirttiği şekilde bir olay olmadığının tespit edildiği, ... diye birinin var olduğu veya böyle bir yağma olayının meydana geldiğine dair delil bulunamadığı, böylece sanığın, kendisine hizmet nedeniyle teslim edilen benzini elden çıkartarak katılan ... Petrol Şirketi'ne karşı, hizmet nedeniyle güveni kötüye kullanma suçunu işlediğine dair mahkemenin kabulü ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafiinin sanığın suçu işlemediğine dair temyiz itirazlarının reddiyle, hükmün ONANMASINA, 15/10/2019 tarihinde oybirliğiyle karar verildi.
