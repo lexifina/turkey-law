@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2019/3673 E. , 2019/6429 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında,... İlçesi ... Köyü çalışma alanında bulunan 281 ada 9 parsel sayılı 179,00 metrekare yüzölçümündeki taşınmaz, tapu kaydı, taksim, ifraz ve satın alma nedeniyle davalılar ... ve müşterekleri adına tespit edilmiştir. İtirazı Kadastro Komisyonunda reddedilen davacı Hazine, tespit dayanağı kaydın çekişmeli taşınmaza uymadığını ve taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğunu öne sürerek dava açmıştır. Yargılama sırasında müdahil ..., satın alma ve kazandırıcı zamanaşımı zilyetliği iddiasına dayanarak davaya katılmıştır. Mahkemece yapılan yargılama sonunda davacı Hazinenin davasının reddine, müdahil davacının davasının kabulüne, 281 ada 9 parsel sayılı taşınmazın tespit tutanağı ve komisyon kararındaki niteliği ile miras payları oranında müdahil davacı ... mirasçıları adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 15.10.2019 gününde oybirliği ile karar verildi.
