@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2017/5826 E. , 2019/9951 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, sahtecilik
+HÜKÜM : Sanık hakkında ...nın 158/1-f, 52/2-4, 53, 204/1, 53. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık ve sahtecilik suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, katılan ... tarafından keşide edilerek kendisine verilen Denizbank ....Şubesine ait 18/07/2010 keşide tarihli, 5.000 TL bedelli, 8926627 numaralı çek üzerinde sonradan çek bedelini yazı ile değer gösteren meblağ bölümündeki "beş bin" ibaresinin önüne sonradan "on" yazısının, çekin rakamla değer gösteren bölümündeki "5.000" ibaresinin önüne de farklı bir kalemle sonradan "1" rakamı ekleyerek tahrifat yaptığı şeklinde gerçekleşen eyleminin dolandırıcılık ve sahtecilik suçlarını oluşturduğuna dair mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+1)Sanık hakkında sahtecilik suçundan kurulan hükmün incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre;sanık müdafiinin bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+2)Sanık hakkında dolandırıcılık suçundan kurulan hükmün incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafiinin sair temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK'nın 158. maddesinin 1. fıkrasının (e), (f) (j) ve (k) bentlerinde sayılan hallerde adli para cezasının tayininde tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde asgari ve bu miktara yükseltilerek belirlenecek 535 gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı kanunun 52. maddesi uyarınca, 20-100 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezasının belirlenmesi yerine yazılı şekilde uygulama yapılmak suretiyle sanık hakkında yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından adli para cezasına ilişkin sırasıyla “5 gün”, ”250 TL” ve “20.000 TL” adli para cezası terimlerinin tamamen çıkartılarak yerlerine, sırasıyla “400 gün“ ve “20.000 TL“ adli para cezası ibarelerinin suretiyle hükmün DÜZELTİLEREK ONANMASINA, 15/10/2019 tarihinde oybirliğiyle karar verildi.
