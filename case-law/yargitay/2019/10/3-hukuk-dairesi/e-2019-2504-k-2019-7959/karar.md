@@ -1,0 +1,17 @@
+3. Hukuk Dairesi 2019/2504 E. , 2019/7959 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki itirazın iptali davasının mahkemece yapılan yargılaması sonucunda, davanın reddine yönelik olarak verilen hükmün, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı, Bolu 1.Asliye Hukuk Mahkemesinde, davalının Bolu 3. İcra Müdürlüğünün 2014/174 sayılı icra takip dosyasına vaki itirazının iptali istemiyle dava açmıştır.
+Mahkemenin; davanın reddine ilişkin kararının, Yargıtay 3. Hukuk Dairesinin 17.05.2017 tarihli ve 2017/1772 E.-2015/7355 K. sayılı ilamı ile uyuşmazlığın kira ilişkisinden kaynaklandığı, görevli mahkemenin Sulh Hukuk Mahkemesi olduğu, Mahkemece görevsizlik kararı verilmesi gerekirken işin esası incelenerek davanın esastan sonuçlandırılmasının doğru olmadığı gerekçesiyle bozulmasına karar verilmiştir. Mahkemece bozma ilamına uyulmasına karar verilerek, 31/10/2017 gün ve 2017/389 E.-2017/542 K. sayılı karar ile görevsizlik kararı karar verilmiştir.
+Görevsizlik kararının kesinleşmesi üzerine, davanın yargılaması görevli Bolu 1.Sulh Hukuk Mahkemesi tarafından yürütülmüş ve 19/09/2018 gün ve 2018/50 E.-2018/868 K. sayılı karar ile davanın reddine karar verilmiştir.
+İlk derece mahkemesinin kararına karşı istinaf kanun yoluna başvurulmuş, Sakarya Bölge Adliye Mahkemesi 6. Hukuk Dairesinin 11/04/2019 tarih, 2019/300 E.-2019/288 K. sayılı kararı ile temyiz incelemesinin Yargıtay ilgili dairesince yapılması gerektiği belirtilerek, dosyanın Yargıtay ilgili dairesine gönderilmek üzere ilk derece mahkemesine geri çevrilmesine karar verilmiştir.
+6100 sayılı HMK'nun 373/4 maddesi; "Yargıtayın bozma kararı üzerine ilk derece mahkemesince bozmaya uygun olarak karar verildiği takdirde, bu karara karşı temyiz yoluna başvurulabilir." hükmünü,
+Geçici 3/2 maddesi; "Bölge adliye mahkemelerinin göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanunun 26/9/2004 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ilâ 454 üncü madde hükümlerinin uygulanmasına devam olunur. Bu kararlara ilişkin dosyalar bölge adliye mahkemelerine gönderilemez." hükmünü içermektedir.
+Yukarıda açıklanan yasa maddelerinin düzenleniş amacı, Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce verilen kararlara karşı Yargıtay yoluna başvurulmasını ve karar kesinleşinceye kadar kanun yolu denetiminin Yargıtay tarafından yapılmasını sağlamaktır.
+Diğer bir anlatımla, Yargıtay’ın verdiği bozma kararları üzerine verilen kararların tekrar Yargıtay denetiminden geçmesi, başka bir deyişle Yargıtay kararının istinaf yolu ile denetlenmesinin önüne geçilmesi amaçlanmıştır.
+Somut uyuşmazlıkta; Bolu 1.Asliye Hukuk Mahkemesinin kararı hakkında bozma kararı verilmiştir. Bu aşamadan sonra, görevli Bolu 1. Sulh Hukuk Mahkemesi tarafından esasa ilişkin yargılama yapılıp, karar verilmiştir.
+Aleyhine kanun yoluna gidilen karar, Bolu 1. Sulh Hukuk Mahkemesinin kararı olup, bu karar ile ilgili olarak Yargıtay’ın bir denetimi söz konusu değildir.
+Bu itibarla, 19/09/2018 tarihinde verilen ve daha önce Yargıtay denetiminden geçmeyen kararın kanun yolu denetimi “ İstinaf “ olup, görevli merciinin Sakarya Bölge Adliye Mahkemesi olduğu anlaşıldığından, dosyanın Sakarya Bölge Adliye Mahkemesine gönderilmek üzere ilk derece mahkemesine İADESİNE, 15.10.2019 tarihinde oy birliğiyle karar verildi.
