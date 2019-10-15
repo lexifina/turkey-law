@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/27007 E. , 2019/9980 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, suç eşyasının satın alınması ve kabul edilmesi
+HÜKÜM : Sanık Gaffure Türkmen hakkında TCK'nın 157/1, 62, 52, 51, sanık ... hakkında TCK'nın 165/1, 62, 52, 51 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanık ...’ın ve suç eşyasının satın alınması veya kabul edilmesi suçundan sanık ...’ın mahkumiyetine ilişkin hükümler, sanıklar müdafi ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık ...’nın ‘... hoca’ lakabıyla tanındığı, müşterilerine ücreti karşılığı büyü, muska yaptığı, fal baktığı, katılanın arkadaşlarının tavsiyesiyle sanık ... ile telefonla irtibata geçtiği, kocasından ayrılan katılanın aile birliğini sağlayacağı vaadiyle 37.500 TL karşılığında muska ve dua yazarak göndereceği hususunda katılan ile anlaştığı, katılanın bu ücretin bir kısmını sanık ...’nin kızı olan sanık ...’ın adına , diğer kısmını ise sanık ...’nin adına taksitler halinde gönderdiği, sanık ...’nin katılan için yazdığı muskaları da sanık ...’ın kargo vasıtasıyla katılana gönderdiği iddia olunan somut olayda, sanıkların eyleminin TCK'nın 158/1-a maddesinde düzenlenen “dini inanç ve duyguların istismarı suretiyle dolandırıcılık” suçunu oluşturup oluşturmayacağına ilişkin delilleri takdir ve değerlendirme görevinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılanın vekili ve sanıklar müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 15/10/2019 tarihinde oybirliğiyle karar verildi.
