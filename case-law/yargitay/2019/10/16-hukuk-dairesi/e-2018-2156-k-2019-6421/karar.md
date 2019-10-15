@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2018/2156 E. , 2019/6421 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... Mahallesi çalışma alanında bulunan 129 ada 4, 5, 6 ve 7 parsel sayılı sırasıyla 2.650.64, 18.298.10, 24.605,70 ve 3.388,38 metrekare yüzölçümündeki taşınmazlardan, 129 ada 4 parsel sayılı taşınmaz tapu kaydı, taksim, ifraz ve kazandırıcı zamanaşımı zilyetliği nedeniyle, 129 ada 7 parsel sayılı taşınmaz ise irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına; 129 ada 5 ve 6 parsel sayılı taşınmazlar ise irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... ve müşterekleri adına tespit ve tescil edilmiştir. Davacılar ... ve müşterekleri, çekişmeli taşınmazların murisleri ...oğlu ...’dan intikal ettiğini ve mirasçılar arasında terekenin taksim edilmediğini ileri sürerek miras paylarına yönelik olarak tapu iptali ve tescil istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda, davanın reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 15.10.2019 gününde oybirliği ile karar verildi.
