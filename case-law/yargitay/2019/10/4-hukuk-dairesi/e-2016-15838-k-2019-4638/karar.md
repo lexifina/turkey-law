@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2016/15838 E. , 2019/4638 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Davacı ... Su Ürünleri Otel İnşaat Turizm Ltd. Şti. vekili Avukat ... tarafından, davalı ... Ürt. San. Tic. Ltd. Şti. aleyhine 27/09/2012 gününde verilen dilekçe ile haksız eylem nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 20/04/2016 günlü kararın Yargıtayda duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle daha önceden belirlenen 15/10/2019 duruşma günü için yapılan tebligat üzerine duruşmalı temyiz eden davacı şirket yetkilisi... geldi, karşı taraftan davalı şirket adına gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçeksinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 15/10/2019 gününde oy birliğiyle karar verildi.
