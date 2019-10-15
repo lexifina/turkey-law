@@ -1,0 +1,11 @@
+4. Ceza Dairesi 2019/3087 E. , 2019/15850 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+KATILAN SANIKLAR : ..., ...
+SUÇLAR : Silahla tehdit, tehdit, kasten yaralama, 6136 sayılı Kanuna muhalefet
+HÜKÜMLER : İstinaf başvurusunun esastan reddi
+TEMYİZ EDENLER : Katılan sanıklar müdafileri
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle, kararın nitelik, ceza türü, süresi ve suç tarihine göre, sanık ... hakkında 6136 sayılı Kanuna muhalefet suçundan kurulan hükme yönelik istinaf talebinin reddine dair ...Bölge Adliye Mahkemesi 16. Ceza Dairesi'nin kararına karşı yapılan itirazın, ...Bölge Adliye Mahkemesi 17. Ceza Dairesi tarafından 04/01/2019 tarihli kararla kesin olarak reddedildiği ve bu karara karşı kanun yolunun tüketildiği belirlenerek dosya görüşüldü:
+Sanıklar ... ve ... hakkında silahla tehdit suçlarından kurulan beraat hükümleri ile, sanık ... hakkında 6136 sayılı Kanuna muhalefet ve sanık ... hakkında ise silahla tehdit, tehdit ve kasten yaralama suçlarından hükmolunan hapis cezalarının miktarı ile 5271 sayılı CMK'nın 286. maddesinin ikinci fıkrasının f bendinde, "on yıl veya daha az hapis cezasını veya adlî para cezasını gerektiren suçlardan, ilk derece mahkemesince verilen beraat kararları ile ilgili olarak bölge adliye mahkemesince verilen istinaf başvurusunun esastan reddine dair kararlarının temyiz edilemeyeceğinin" belirtilmesi, aynı maddenin a bendinde ise "ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezaları ile ilgili olarak bölge adliye mahkemesince verilen istinaf başvurusunun esastan reddine dair kararlarının temyiz edilemeyeceğinin" belirtilmesi karşısında; Bölge Adliye Mahkemesince verilen istinaf başvurusunun esastan reddine ilişkin kararlara karşı yapılan temyiz talebinin reddine dair kararlarının yerinde olduğu anlaşıldığından,
+Temyiz isteminin reddine ilişkin ...Bölge Adliye Mahkemesi 16. Ceza Dairesinin 13/12/2018 ve 20/12/2018 gün, 2018/1913 esas, 2018/3311 sayılı ek kararlarında bir isabetsizlik görülmediğinden, bu kararlara yönelik katılan sanıklar ... ve ... müdafiilerinin temyiz itirazlarının reddiyle, temyiz isteminin reddine dair ek kararların ONANMASINA, 15/10/2019 tarihinde oybirliğiyle karar verildi.
