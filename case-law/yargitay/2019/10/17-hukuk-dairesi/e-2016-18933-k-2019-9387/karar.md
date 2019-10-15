@@ -1,0 +1,8 @@
+17. Hukuk Dairesi 2016/18933 E. , 2019/9387 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+-K A R A R-
+Davalı ... Genel Müdürlüğünün temyiz dilekçesi temyiz defterine kaydedilmiş ise de, dosya içinde temyiz yoluna başvuru harcı ile nisbi temyiz karar harcının yatırıldığına ilişkin bir makbuza rastlanmamıştır. 21.05.1985 gün ve 1984/5 esas, 1985/1 sayılı Yargıtay İçtihadı Birleştirme Kararında, harca tabi olmasına rağmen hesap edilip ilgilisinden alınmadan temyiz defterine kaydedilen temyiz dilekçeleri hakkında da 6100 Sayılı HMK'nun geçici 3/2 maddesi delaletiyle, 1086 Sayılı HUMK'nun 434. maddesinde öngörülen eksik harç ödenmesi ile ilgili işlemin kıyasen uygulanması ve bu durumda temyiz isteminin, temyiz defterine kaydedildiği tarihte yapılmış sayılması gerektiği açıklanmıştır.
+Bu itibarla, kayıtlar üzerinde inceleme yapılarak, harçtan muaf olmayan davalı ... Genel Müdürlüğü vekili tarafından, temyiz yoluna başvuru harcı ile nisbi temyiz karar harcı yatırılıp yatırılmadığının araştırılması, şayet yatırılmamış ise HUMK'nun 434/3. maddesi uyarınca davalı ...
+Genel Müdürlüğü vekiline muhtıra çıkarılıp, temyiz yoluna başvuru harcı ile nisbi temyiz karar harcı yatırılması için süre verilmesi, süresi içinde harç ikmal edildiği takdirde dosyanın temyiz incelemesi yapılmak üzere geri gönderilmesi, süresi içinde harç yatırılmadığı takdirde kararın davalı ... Genel Müdürlüğü tarafından temyiz edilmemiş sayılmasına karar verilmesi, bilahare diğer temyiz itirazlarının incelenmesi için her halükarda dosyanın temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 15.10.2019 tarihinde oybirliğiyle karar verildi.
