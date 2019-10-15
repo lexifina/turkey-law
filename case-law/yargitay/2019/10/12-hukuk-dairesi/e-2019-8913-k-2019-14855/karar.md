@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2019/8913 E. , 2019/14855 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 30/04/2019 tarihli ve 2018/7287 Esas - 2019/7169 Karar sayılı daire ilamının müddeti içinde tashihen tetkikinin taraflarca istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Düzeltilmesi istenen Yargıtay ilamıyla bunda atıf yapılan mahkeme kararında yazılı gerekçeler ve dosyada mevcut belgeler karşısında istek yerinde görülmediği gibi, HUMK'nin 440. maddesinde yazılı dört halden hiç birine de uymadığından karar düzeltme istemlerinin İİK'nin 366. ve HUMK'nin 442. maddeleri uyarınca REDDİNE, takdiren 370,00'er TL para cezasının karar düzeltme isteyenlerden alınmasına, 92,50'şer TL karar düzeltme harcından, evvelce alınan harç varsa mahsubu ile eksik harcın karar düzeltme isteyenlerden tahsiline, 15/10/2019 gününde oy birliğiyle karar verildi.
