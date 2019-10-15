@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2017/7815 E. , 2019/9941 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanık hakkında ...nın 158/1-i, 52/2, 53, 155/2, 52/2, 53. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık ve güveni kötüye kullanma suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan ....'in trafikte ... adına kayıtlı... plaka sayılı aracı haricen satın aldığı, aracın hasarlı olması nedeni ile tamir edilmesi için tamirci olan sanık ...'a bıraktıktan sonra sanığın aracı kısmen tamir ettiği ancak bu sırada borçlu olduğu müşteki ...’ın parasını istemesi üzerine aracı müştekiye verdiği ve üstüne 500 TL para aldığı iddia edilen olayda;
+1)Sanık hakkında güveni kötüye kullanma suçundan kurulan hükmün incelenmesinde;
+Sanığın,eyleminin güveni kötüye kullanma suçunu oluşturduğuna dair mahkemenin kabulünde tanık ...’ın kovuşturma aşamasında dinlenmiş olması ve sanığın eyleminin sabit olduğunun anlaşılması karşısında tebliğnamedeki bozma düşüncesine iştirak edilmeyerek bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın suçu işlemediğine dair temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+2) Sanık hakkında nitelikli dolandırıcılık suçundan kurulan hükmün incelenmesinde;
+5237 sayılı TCK'nın 158/1-i bendinde serbest meslek sahibi kişiler tarafından mesleklerinden dolayı kendilerine duyulan güvenin kötüye kullanılması suretiyle işlenmesi halinin nitelikli dolandırıcılık olarak kabul edildiği, 193 sayılı Gelir Vergisi Kanunu'nun 65/2. maddesinde, serbest meslek faaliyeti sermayeden ziyade şahsi mesaiye ilmi veya mesleki bilgiye veya ihtisasa dayanan ve ticari mahiyette olmayan işlerin işverene tabi olmaksızın şahsi sorumluluk altında kendi nam ve hesabına yapılmasıdır” şeklinde tanımlandığı, aynı kanunun 66. maddesi ise “serbest meslek faaliyetini mutat meslek halinde ifa edenler serbest meslek erbabıdır” denildiği, bu bendin uygulanabilmesi için failin serbest meslek mensubu olması ve dolandırıcılık suçunu da mesleği gereği kendisine duyulan güveni kötüye kullanmak suretiyle işlemesi gerektiği, bu açıklamalar ışığı altında araç alım satımı hususunda aracılık işinin serbest meslek olarak nitelendirilemeyeceği, bu nedenlerle sanığın eyleminin TCK'nın 157/1 maddesinde düzenlenen basit dolandırıcılık suçunu oluşturacağı gözetilmeksizin, suç vasfında hataya düşülerek yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 15/10/2019 tarihinde oybirliğiyle karar verildi.
