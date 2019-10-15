@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/1238 E. , 2019/10268 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : CMK'nın 231/11. maddesi gereği açıklanması ile TCK'nın 179/3-2, 62, 53. maddeleri gereği mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, TCK'nın 179/3-2, 62. maddeleri gereğince 3 ay 10 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tabi tutulmasına dair Aydın (Kapatılan) 2. Sulh Ceza Mahkemesinin 30.05.2011 tarihli ve 2011/156 esas, 2011/849 karar sayılı kararının 21.06.2011 tarihinde kesinleşmesine müteakip sanığın denetim süresi içinde 05.01.2012 tarihinde 4733 sayılı Kanunun 8/4. maddesinde tanımlanan kaçak bandrolsüz sigara bulundurma suçunu işlediği ve Gaziantep 1.Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 19.02.2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Aydın 5. Asliye Ceza Mahkemesinin 28.11.2018 tarihli ve 2018/611 Esas, 2018/1112 Karar sayılı kararını kapsayan dosya incelendi.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre,sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve kanuna uygun bulunan hükmün isteme uygun olarak ONANMASINA; 15/10/2019 tarihinde oybirliği ile karar verildi.
