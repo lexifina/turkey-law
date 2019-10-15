@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2017/115 E. , 2019/4255 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki şikayetin yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı şikayetin görev nedeniyle reddine yönelik verilen hükmün süresi içinde şikayetçi vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, İzmir 11 İcra Müdürlüğünün takip dosyasında dava dışı ...'ün şikayeti üzerine resmi evrakta sahtecilik suçundan yargılama yapılarak müvekkilinin cezalandırılmasına ve takibin durdurulmasına karar verildiğini bu nedenle takibin durduğunu, bu ceza dosyasının yargılamasının neticelendirilmesi sonucunda dosya borçlusu ...'ün takibe konu evraklarla ilgili olarak borçlu olmadığının anlaşıldığını, paranın derece kararı yapılmak üzere 2 sırada İzmir 13 İcra Müdürlüğünün 2010/15580 no.lu dosyasına gönderildiğini, icra müdürlüğünün bu kararına itiraz ettiklerini, icra müdürlüğünün takip borçlusunun borçlu olmadığına karar veremeyeceğini ve hukuki yönden ceza mahkemesi kararlarının ceza-i bir bağlayıcılığının bulunmadığını ileri sürerek İzmir 11.İcra Müdürlüğünün 2008/4000 E. Sayılı dosyasında 31/05/2016 tarihinde verilmiş olan kararın iptalini talep ve dava etmiştir.
+Mahkemece iddia, savunma, toplanan deliller ve tüm dosya kapsamına göre şikayetçinin talebinin özünün sıra cetvelindeki sıraya değil, sıra cetvelindeki borçla ilgili miktara ve borcun varlığına ilişkin itirazda bulunduğu, alacağın esas ve miktarına ya da bununla birlikte sıraya yönelik şikayetlerin dava yoluyla genel mahkemede ( İİK md.142/1 ) itiraz sadece sıraya yönelikse şikayet yoluyla ancak icra mahkemesinde ileri sürülebileceği gerekçesiyle davanın görev nedeniyle reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Somut olayda davacının talebi, icra memur muamelesini şikayettir. Şikayeti de ceza dosyası dayanak gösterilerek 1.sıra haciz dosyasında sıra cetveli yapılmaması ve sıra cetveli yapılmak üzere paranın başka bir icra dairesine gönderilmesine ilişkin olan kararın iptaline yöneliktir. Bu şikayet işin esasına ilişkin olmayıp memur muamelesini şikayet olduğundan İcra Mahkemesinde bu uyuşmazlığın giderilmesi gerekir. Bu nedenle Mahkemece yargılama yapılarak işin esasına girilip karar verilmesi gerekirken yazılı gerekçeyle davanın görev nedeniyle reddine karar verilmesi doğru olmamış kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulüyle hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz edene iadesine, karar düzeltme yolu kapalı olmak üzere 15.10.2019 tarihinde oy birliğiyle karar verildi.
