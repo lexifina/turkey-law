@@ -1,0 +1,17 @@
+8. Ceza Dairesi 2019/13021 E. , 2019/12306 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli mala zarar verme, hakaret, kasten yaralama
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+1-Sanık hakkında yaralama suçundan kurulan hükme yönelik temyiz incelemesinde;
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin lehe hükümlerin uygulanmadığı, atılı suçun unsurlarının oluşmadığına ilişkin temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA,
+2-Sanık hakkında kamu görevlisine görevinden dolayı hakaret suçundan kurulan hükme yönelik temyiz incelemesinde;
+Hakaret fiillerinin cezalandırılmasıyla korunan hukuki değer, kişilerin onur, şeref ve saygınlığı olup, bu suçun oluşabilmesi için, davranışın kişiyi küçük düşürmeye matuf olarak gerçekleşmesi gerekmektedir. Bir hareketin tahkir edici olup olmadığı bazı durumlarda nispi olup, zamana, yere ve duruma göre değişebilmektedir. Kamu görevlileri veya sivil vatandaşa yönelik her türlü ağır eleştiri veya rahatsız edici sözlerin hakaret suçu bağlamında değerlendirilmemesi, sözlerin açıkça, onur, şeref ve saygınlığı rencide edebilecek nitelikte somut bir fiil veya olgu isnadını veya sövme fiilini oluşturması gerekmektedir. Öte yandan kendilerine belirli idari yetkiler verilmiş görevlilerin, sözlerine ve eylemlerine getirilen eleştirilere daha fazla hoşgörü göstermeleri gerektiği AİHM içtihatlarında kabul edilmektedir. AİHM, kamu görevlilerine karşı yapılmış hakaret içerikli ifadelerle ilgili bir başvuruda, başvuruya konu sözlerin, kamuoyunun söz konusu görevlinin performansına duyduğu güveni ortadan kaldırmaya yönelik gerçek bir tehlike meydana getirip getirmediğini incelemektedir.
+Tüm bu bilgiler ışığında; olay günü sanığın, müştekiye yönelik söylediği kabul edilen ''oradan görmüyor musun kör müsün?'' şeklindeki sözlerin, muhatabın onur, şeref ve saygınlığını rencide edici boyutta olmayıp, rahatsız edici, kaba ve nezaket dışı hitap tarzı niteliğinde olduğu ve hakaret suçunun unsurları itibariyle oluşmadığı gözetilmeden, sanığın beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA,
+3-Sanık hakkında kamu malına zarar verme suçundan kurulan hükme yönelik temyiz incelemesinde ise;
+Duruşmadan usulüne uygun haberdar edilmeyen şikayetçi İçişleri Bakanlığının gerekçeli kararın tebliği üzerine hükmü temyiz ettiği anlaşıldığından, şikayetçi kurumun 5271 sayılı CMK.nın 260/1. madde ve fıkrası uyarınca yasa yollarına başvurma hakkı bulunduğu belirlenerek yapılan incelemede;
+Şikayetçi kurumun duruşmadan haberdar edilip iddia ve delillerini sunma ve davaya katılma olanağı sağlanarak sanığın hukuki durumunun değerlendirilmesi gerektiği gözetilmeden, iddia hakkı kısıtlanmak suretiyle CMK.nın 233 ve 234. maddelerine aykırı davranılması,
+Yasaya aykırı, şikayetçi kurum vekilinin ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nın 321. maddesi uyarınca BOZULMASINA, 15.10.2019 gününde oybirliğiyle karar verildi.
