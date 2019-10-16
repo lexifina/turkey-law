@@ -1,0 +1,15 @@
+20. Ceza Dairesi 2018/3123 E. , 2019/5424 K.
+
+"İçtihat Metni"İNCELENEN KARARLA
+İLGİLİ BİLGİLER
+Mahkeme : ANKARA Bölge Adliye Mahkemesi 18. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Sanığın mahkûmiyetine ilişkin Ankara 10. Ağır Ceza Mahkemesi’nin 05.07.2017 tarih 2017/245 esas ve 2017/249 karar sayılı
+ilamına yönelik istinaf isteminin esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm sanık tarafından temyiz edilmekle, temyiz edenin sıfatı, başvurularının süreleri, kararların niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak sanığın temyiz dilekçesinde, adil bir şekilde yargılanmadığı, ele geçen maddeyi kullanmak için bulundurduğu, ele geçen teraziyi çocuğunun beslenmesini ayarlamak için kullandığına dair temyiz sebeplerinin hükmün hukuki yönlerine ilişkin olduğu belirlenerek anılan sebeplere bağlı olarak yapılan incelemede,
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilen dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+3298 sayılı Uyuşturucu Maddelerle İlgili Kanun'un 4. maddesinin 1. fıkrasında “ham afyon, hazırlanmış afyon, tıbbî afyon ve bunların müstahzarları Türk Ceza Kanunu'nun uygulanmasında uyuşturucu maddelerden sayılır” hükmünün öngörüldüğü; 13.01.1964 tarihli ve 1963/2 - 1964/2 sayılı İçtihadı Birleştirme Kararı'nda “765 sayılı TCK’nın 403/6. maddesinde sayılmayan maddelerin bu bent kapsamında değerlendirilemeyeceğinin belirtildiği”; “afyon sakızı veya ham afyonun” 5237 sayılı TCK'nın 188. maddesinin 1 ve 3. fıkraları kapsamında “uyuşturucu madde” olmasına rağmen, aynı maddenin 4. fıkrası kapsamına girmediği, bu konuda afyon sakızının (ham afyonun) içerdiği etken maddenin dikkate alınamayacağı gözetilmeden; Olay tutanağında afyon sakızı olduğu bildirilen suça konu maddenin, Ankara Adli Tıp Kurumu Kimya İhtisas Dairesi Narkotik Şubesi’nin 15.07.2017 tarihli raporunda morfin içerdiğinin belirtilmesi nedeniyle sanığın cezasının 5237 sayılı TCK'nın 188. maddesinin 4. fıkrası uyarınca artırılması suretiyle fazla ceza tayini,
+Kanuna aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden hükmün BOZULMASINA, 28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/2. maddesine eklenen (a) bendi uyarınca dosyanın Ankara 10. Ağır Ceza Mahkemesine; kararın bir örneğinin Ankara Bölge Adliye Mahkemesi 18. Ceza Dairesine gönderilmesine, 16.10.2019 tarihinde oybirliğiyle karar verildi.
