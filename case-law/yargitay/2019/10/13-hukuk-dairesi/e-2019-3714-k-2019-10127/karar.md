@@ -1,0 +1,10 @@
+13. Hukuk Dairesi 2019/3714 E. , 2019/10127 K.
+
+"İçtihat Metni"... vekili avukat ... ile 1-..., 2-... vekilleri avukat ... aralarındaki dava hakkında ... 1.Tüketici Mahkemesinden verilen 01/12/2015 tarih ve 2014/686-2015/1302 sayılı hükmün davalılar avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+KARAR
+Dairemizin 06.02.2019 tarihli geri çevirme kararında;
+"1-Temyiz eden davalılar vekili tarafından peşin temyiz harcının yatırıldığına dair dosyada herhangi bir bilgi ve belgeye rastlanmamıştır. 26.01.1985 günlü 1984/5 esas ve 1985/1 sayılı Y.İ.B. kararı uyarınca temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmemiş olduğundan harca tabi olmasına rağmen harç alınmadan temyiz defterine kayıt edilen temyiz dilekçesi hakkında HUMK’un 434/3 maddesi uyarınca işlem yapılması gerekir.
+2-Davalılar vekilinin temyiz başvuru dilekçesinin davacıya usulüne uygun tebliğ edilmediği dosya kapsamından anlaşılmaktadır. Davalı tarafından temyiz harcı yatırıldığı takdirde temyiz başvuru dilekçesi davacı tarafa tebliğe çıkartılıp, temyiz süresi geçirildikten sonra dosyanın iade edilmesi gerekmektedir.
+3-Dosya kontrol formunda ve uyapta taranmamış olarak görünen evrakta davacının temyizi görünmekte ise de, dosyada davacının temyiz dilekçesine ilişkin herhangi bir bilgi ve belgenin bulunmadığı anlaşılmaktadır. Kararın davacı tarafından temyiz edilip edilmediği açıklığa kavuşturularak dosyanın iade edilmesi gerekir." denmiştir.
+Mahkemece, geri çevirme kararına istinaden Dairemizin ilamını davalılar vekiline tebliğ etmiş ve temyiz defter kaydının eklenerek davacının temyizini işaret etmiştir. Mahkemece geri çevirme gereği yerine getirilmemiştir. Buna göre mahkemece 06.02.2019 tarihli geri çevirme kararımızın eksiksiz yerine getirilmesi ve mahkeme tarafından davacının temyizi işaret edildiğine göre ilgili temyiz dilekçesinin temini ile birlikte gönderilmesi için dosyanın ikinci kez mahalline geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın mahalline GERİ ÇEVRİLMESİNE, 16/10/2019 gününde oybirliğiyle karar verildi.
