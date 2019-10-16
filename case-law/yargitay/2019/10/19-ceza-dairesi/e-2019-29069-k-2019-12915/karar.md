@@ -1,0 +1,10 @@
+19. Ceza Dairesi 2019/29069 E. , 2019/12915 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5490 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Daha önce Yargıtay incelemesinden geçen dosyalara ilişkin temyiz süresinin 5320 sayılı Kanun’un 8. maddesi uyarınca uygulanmakta olan 1412 sayılı CMUK'nin 310. maddesine göre bir hafta olduğu gözetilmeksizin, hüküm fıkrasında temyiz süresinin 15 gün olarak belirtilmesi suretiyle sanığın yanıltıldığı anlaşıldığından, yüzüne tefhim edilen hükme karşı 12/11/2018 tarihli temyiz talebinin süresinde olduğu kabul edilerek dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre, sanık hakkında 17/05/2006 suç tarihli eylemiyle ilgili olarak mahkemece verilen hükmün açıklanmasının geri bırakılmasına dair kararın 20/02/2012 tarihinde kesinleştiği, sanığın denetim süresi içinde 11/03/2013 tarihinde işlediği uyuşturucu ticareti yapma suçundan kurulan mahkumiyet hükmünün kesinleştiğinin anlaşılması üzerine hükmün açıklandığı, CMK'nin 231/8-c maddesi uyarınca hükmün açıklanmasının geri bırakılmasına ilişkin kararın kesinleştiği 20/02/2012 tarihi ile sanığın denetim süresi içinde yeni suç işlediği 11/03/2013 tarihleri arasında zamanaşımının durduğu kabul edilerek yapılan incelemede;
+Suç tarihleri itibariyle sanığa yükletilen suç için Kanun'da öngörülen cezanın türü ve üst sınırına göre, davanın 5237 sayılı TCK'nin 66/1-e ve 67. maddelerinde öngörülen 8 yıllık asli, 12 yıllık kesintili zamanaşımı süresine tabi bulunması, suç tarihleri ile inceleme tarihi arasında 12 yıllık kesintili zamanaşımı süresi tamamlanmış olmakla sanığın temyiz itirazları yerinde görülerek, tebliğnameye uygun olarak, hükmün 5320 sayılı Kanuna 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 5271 sayılı CMK'nin 223/8. maddeleri uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 16/10/2019 tarihinde oy birliğiyle karar verildi.
