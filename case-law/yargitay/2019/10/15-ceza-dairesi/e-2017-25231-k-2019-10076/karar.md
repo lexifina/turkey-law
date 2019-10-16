@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/25231 E. , 2019/10076 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Sanığın hizmet nedeniyle güveni kötüye kullanma suçundan beraatına ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, 20/01/2011 ile 02/06/2013 tarihleri arasında katılan ...nin şehiriçi ulaşımını sağlayan otobüslerinde şoför olarak çalıştığı, 25/05/2013-29/05/2013 tarihleri arasında sevk ve idaresinde bulunan... plakalı otobüse binen toplam 150 yolcudan biniş ücreti almasına rağmen, her biniş ücreti için sisteme okutması gereken yetkili kartını sisteme okutmadığı ve bu suretle 150 yolcudan almış olduğu ücretleri hesap kesiminde katılan şirkete teslim etmeyerek üzerine atılı hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia edilen olayda;
+Sanığın aşamalardaki savunmalarında; çalıştığı süre içerisinde otobüste seferlere tek personel olarak çıktığını, hem otobüsü kullanıp hem de nakit ücret karşılığı binen vatandaşlardan muavin gibi ücretlerini aldığını, bu sırada trafik yoğunluğu da bulunduğundan kartı sisteme okutmasının mümkün olmadığını, bu nedenle okutma işlemini gün sonunda yapılan hesap sonrasında toplu olarak yaptığını, iddianamede belirtilen 25/05/2013-29/05/2013 tarihleri arasında tahsil ettiği ücretler toplamı olan 255 TL’yi 03/06/2013 tarihli tutanakla şirkete teslim ettiğini beyan ettiği ve bu tutanağın dosya içerisinde yer aldığı anlaşılmakla; sanığın suç kastıyla hareket ederek üzerine atılı suçu işlediğine dair mahkumiyetine yeterli, kesin ve inandırıcı delil bulunmadığı gerekçesiyle verilen beraat hükmünde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, sanığa atılı suçun işlendiğinin sabit olmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin atılı suçun unsurlarının oluştuğuna, hatalı değerlendirme sonucu sanığın beraatına hükmedildiğine ilişkin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 16/10/2019 tarihinde oybirliğiyle karar verildi.
