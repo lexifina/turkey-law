@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2019/2469 E. , 2019/4792 K.
+
+"İçtihat Metni"Asıl ve birleşen davada davacı ... T.A.Ş. vek. Av. ... (Temlik Alan) ...Yönetim A.Ş. vek. Av.... ile asıl davada davalılar 1- ... 2-... 3-... 4- ..., birleşen davada davalılar 1- ... Paz. San. ve Tic. Ltd. Şti. vek. Av. ... 2- ... arasında görülen davalar hakkında İstanbul 12. Asliye Ticaret Mahkemesi’nden verilen 2006/130 esas ve 2007/130 karar sayılı ve 04.04.2007 tarihli hükmün bozulmasına ilişkin Dairemizin 2016/6804 esas ve 2017/1521 karar sayılı ve 27.02.2017 tarihli ilamına karşı asıl ve birleşen davalarda davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği görüşülüp düşünüldü.
+- KARAR -
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan asıl ve birleşen davalarda davacı vekilinin karar düzeltme isteminin REDDİNE, 27,10 TL harç ve takdiren 384.00 TL para cezasının karar düzeltme isteyen asıl ve birleşen davalar davacısından alınarak Hazineye gelir kaydedilmesine, 16/10/2019 gününde oybirliğiyle karar verildi.
