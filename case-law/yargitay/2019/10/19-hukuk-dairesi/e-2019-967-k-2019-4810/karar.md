@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2019/967 E. , 2019/4810 K.
+
+"İçtihat Metni"Davacılar 1-... 2-... 3-... 4-... 5-... 6-... 7-... 8-... 9-... 10-... 11-... 12-.. vek. Av. ... ile davalı T.C. Ziraat Bankası ... Şubesi vek. Av. ... arasında görülen dava hakkında ... 2. Asliye Hukuk Mahkemesinden verilen 2015/119 esas ve 2016/309 karar sayılı ve 17/06/2016 tarihli hükmün onanmasına ilişkin Dairemizin 2016/19835 esas ve 2018/5214 karar sayılı ve 24/10/2018 tarihli ilamına karşı davalı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği görüşülüp düşünüldü.
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanunu'nun 440.maddesinde sayılan hallerden hiçbirisine uymayan davalı vekilinin karar düzeltme isteminin REDDİNE, takdiren 384,00-TL. para cezasının karar düzeltme isteyen davalıdan alınarak Hazineye gelir kaydedilmesine, 16/10/2019 gününde oybirliğiyle karar verildi.
