@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2017/5155 E. , 2019/7486 K.
+
+"İçtihat Metni" ... adına Av. ... ile 1- Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... 2- ... adına Av. ... arasındaki dava hakkında Kütahya 1. İş Mahkemesi'nden verilen 01.12.2016 günlü ve 2013/1422 E. - 2016/239 K. sayılı kararın davalılar avukatları tarafından istinaf yoluna başvurulması üzerine İzmir Bölge Adliye Mahkemesi 10. Hukuk Dairesinin 19.07.2017 gün ve 2017/251 E. - 2017/1029 K. sayılı hükmü ile istinaf isteminin esastan reddine dair verilmiş olan kararın temyizen incelenmesi davalılar avukatları tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+Dosya kapsamında davacı ...'nun ... İlköğretim Okulunda okuduğu belirtilen kızının, adı geçen okula kayıt tarihini gösterir belgelerin gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 10.10.2019 gününde oybirliğiyle karar verildi.
