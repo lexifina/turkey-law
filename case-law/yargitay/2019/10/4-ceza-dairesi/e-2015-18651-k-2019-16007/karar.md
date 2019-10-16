@@ -1,0 +1,7 @@
+4. Ceza Dairesi 2015/18651 E. , 2019/16007 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret, şantaj, 677 sayılı Kanuna aykırılık, eziyet
+HÜKÜMLER : Beraat, hükmün açıklanmasının geri bırakılması
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, katılan ... vekilinin temyiz talebinin, sanık ... hakkında eziyet ve 677 sayılı Kanuna aykırılık suçlarından kurulan beraat hükümlerine yönelik olduğu, verilen hükmün açıklanmasının geri bırakılmasına dair kararlara ise taraflarca itiraz edildiği ve...1. Ağır Ceza Mahkemesince 31/10/2014 tarih ve .... D. İş sayılı karar ile itirazların kesin olarak reddine karar verildiğinden eziyet ve 677 sayılı Kanununa aykırılık suçlarına hasren dosya görüşüldü:
+İddianame ve...2. Sulh Ceza Mahkemesinin.... karar ve 02/12/2013 tarihli görevsizlik kararı ile açıklanan eylem ve sevk maddeleri ile temyizin kapsamı ve Yargıtay Kanununun 14. maddesi, Yargıtay Büyük Genel Kurulunun Ceza Dairelerinin iş bölümünü düzenleyen hükümlerine, temyiz dilekçesi içeriğine göre, eziyet ve 677 sayılı Kanununa aykırılık suçlarından beraat kararlarının verilmiş olması ve en ağır yaptırımı içeren suçun eziyet olduğu, bu nedenle işin incelenmesinin 8. Ceza Dairesinin görevine girdiğinden Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 16/10/2019 tarihinde oybirliğiyle karar verildi.
