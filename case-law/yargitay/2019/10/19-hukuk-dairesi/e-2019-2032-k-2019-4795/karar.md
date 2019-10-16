@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2019/2032 E. , 2019/4795 K.
+
+"İçtihat Metni"Davacı Dermaklinik ... Estetik Özel Sağ.Hiz.San. Tic. Ltd. Şti. vek. Av. ... ... ile davalı ... Lab. Sağlık Hizm. ... Tıbbi Tah. İlaç San. Tic. Ltd. Şti. vek. Av. ... arasında görülen dava hakkında Bakırköy 2. Asliye Ticaret Mahkemesi'nden verilen 2014/4 esas ve 2016/464 karar sayılı ve 23/05/2016 tarihli hükmün onanmasına ilişkin Dairemizin 2016/18958 esas ve 2017/4424 karar sayılı ve 01/06/2017 tarihli ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği görüşülüp düşünüldü.
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan hallerden hiçbirisine uymayan davacı vekilinin karar düzeltme isteminin REDDİNE, takdiren 384,00-TL. para cezasının karar düzeltme isteyen davacıdan alınarak Hazineye gelir kaydedilmesine, 16/10/2019 gününde oybirliğiyle karar verildi.
