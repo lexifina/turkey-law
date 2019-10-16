@@ -1,0 +1,16 @@
+16. Ceza Dairesi 2019/4108 E. , 2019/6151 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62, 53, 58/9, 63. maddeleri uyarınca mahkumiyet kararına ilişkin istinaf
+başvurusunun esastan reddi (her sanık için ayrı ayrı)
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Sanık ... ve müdafiinin, sanık ... ve müdafiinin, sanık ... müdafiinin ve sanık ... müdafiinin duruşmalı inceleme taleplerinin yasal şartları oluşmadığından CMK'nın 299. maddesi gereğince ayrı ayrı REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilme suretiyle uygulandığı anlaşılmakla; sanıklar müdafileri ve sanıklar ..., ..., ...'nın temyiz dilekçelerinde ileri sürdükleri nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddine, ancak;
+I- Örgüt mensubu olduğu kabul edilen sanıklar hakkında verilen cezanın, mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilirken uygulama maddesi olarak karar yerinde sadece TCK’nın 58/9 maddesinin gösterilmesi gerekirken, anılan madenin atıf maddesi olarak kabulü ile uygulama yeri bulunmayan TCK’nın 58/6 maddesi gereğince tekerrür uygulanmasına karar verilmesi,
+II- Karar başlığında suç tarihinin gösterilmemesi,
+Kanuna aykırı, sanıklar müdafileri ve sanıklar ..., ..., ...' nın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerle BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususların 5271 sayılı CMK'nın 303/1-c maddesi uyarınca düzeltilmesi mümkün bulunduğundan; gerekçeli karar başlığına "SUÇ TARİHİ:" bölümü eklenmek suretiyle suç tarihinin temadinin kesildiği tarih olarak kabulü ile, herbir sanık yönünden ayrı ayrı suç tarihinin "24.08.2016 (... yönünden)", "06.10.2016 (... yönünden)", "27.07.2016 (... yönünden)", "23.07.2016 (... yönünden)", "30.07.2016 (... ve ... yönünden", "24.07.2016 (... yönünden)" ibarelerinin yazılması, hükmün 1-, 2-, 3-, 4-, 5-, 6-, 7- numaralı bentlerinin beşinci fıkralarından "maddesi delaletiyle TCK’nin 58/6." bölümünün çıkartılmak suretiyle sair yönleri usul ve Kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Manisa 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.10.2019 tarihinde oybirliğiyle karar verildi.
