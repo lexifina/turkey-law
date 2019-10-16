@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2019/4656 E. , 2019/12408 K.
+
+"İçtihat Metni" Kişiyi hürriyetinden yoksun kılma suçundan sanık ... hakkında 11.11.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nın 109/2. madde ve fıkrası uyarınca mahkumiyetine dair; ISPARTA 1. Asliye Ceza Mahkemesinin 20.03.2014 gün ve 2013/516 esas, 2014/205 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Mağdurun sanığa yönelik haksız bir eylemi olduğuna dair dosya kapsamında bir delil olmadığı anlaşılmakla hatalı gerekçe ile sanık hakkında haksız tahrik indirimi yapılması aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, bir sebebe dayanmayan temyiz itirazının reddiyle hükmün ONANMASINA, 16.10.2019 gününde oybirliğiyle karar verildi.
