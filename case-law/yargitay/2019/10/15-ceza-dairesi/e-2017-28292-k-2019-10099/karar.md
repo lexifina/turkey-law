@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/28292 E. , 2019/10099 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Dolandırıcılık suçundan sanığın beraatine ilişkin hüküm O Yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, müştekinin babasına ait olan ve müştekinin kasiyer olarak çalıştığı... Market isimli işyerine giderek 1 TL'lik ürün alarak karşılığında 100 TL verdiği, müştekiye bende bozuk para varmış diyerek 100 TLsini geri alıp 1 TL verdiği, müştekiye vermiş olduğum parayı bozar mısınız dediği, müştekinin parayı geri verdiğini söylediği, ancak sanığın müştekiye parayı geri vermediğini söylediği, müştekinin emin olamaması nedeniyle iki adet 50 TL verdiği, sanığın 50 TL nin birini daha bozdurmak için vermesi üzerine müştekinin iki adet 20 TL ve bir adet 10 TL verdiği, sanığın olay yerinden ayrılması üzerine müştekinin kamera kayıtlarını incelediğinde, sanığın müştekiyi aldatarak 100 TL fazla para aldığı, bu suretle dolandırıcılık suçunu işlediğinin iddia edildiği olayda;sanık savunması, müşteki beyanı ve tüm dosya kapsamından,suçun sanık tarafından işlendiği sabit olmakla; eylemin 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile 5271 sayılı CMK'nın 253. ve 254. maddeleri gereğince yeni düzenlemeye göre uzlaştırma tabi olan TCK'nın 157/1 maddesindeki dolandırıcılık suçunu oluşturduğu gözetilmeksizin delillerin takdirinde hataya düşülerek mahkumiyeti yerine yazılı şekilde hüküm tesisi,
+Bozmayı gerektirmiş, O yer Cumhuriyet savcısı'nın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle 5320 sayılı Kanun'un 8. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 16/10/2019 tarihinde oybirliğiyle karar verildi.
