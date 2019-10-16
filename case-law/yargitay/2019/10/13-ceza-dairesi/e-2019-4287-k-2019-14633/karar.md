@@ -1,0 +1,10 @@
+13. Ceza Dairesi 2019/4287 E. , 2019/14633 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1)Sanık hakkında, denetim süresi içinde kasıtlı bir suç işlenmesi nedeniyle açıklanmasına karar verilecek yeni hümün, Yargıtay incelemesine tabi olacak ve kesinleşmesi halinde infaza verilecek hüküm olacağı, bu nedenle kararın dayandığı tüm kanıtların, bu kanıtlara göre ulaşılan sonuçların, iddia, savunma, tanık anlatımları ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eyleminin ve yüklenen suçun unsurlarının nelerden ibaret olduğunun, hangi gerekçeyle hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması ve bu şekilde cezanın şahsileştirilmesi gerekirken, açıklanan ilkelere uyulmadan, önceki karara yollama yapılmak suretiyle, Anayasanın 141. ve 5271 sayılı CMK'nın 34, 223 ve 230. maddelerine aykırı davranılması,
+2)5271 sayılı CMK'nın 231/11. maddesinde düzenlenen "Denetim süresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranması halinde, mahkeme hükmü açıklar. Ancak mahkeme, kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumunu değerlendirerek; cezanın yarısına kadar belirleyeceği bir kısmının infaz edilmemesine ya da koşullarının varlığı halinde hükümdeki hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine karar vererek yeni bir mahkûmiyet hükmü kurabilir" şeklindeki hüküm karşısında; sanığın denetim süresi içinde yeniden kasıtlı bir suç işlemesi nedeniyle mahkemenin hükmü açıklamakla yetinmesi gerekirken, 5237 sayılı TCK'nın 51. maddesi uyarınca ertelenmesine karar verilmesi,
+Bozmayı gerektirmiş, o yer Cumhuriyet Savcısının temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle sair yönler incelenmeksizin tebliğnameye uygun olarak BOZULMASINA, 16/10/2019 tarihinde oybirliğiyle karar verildi.
