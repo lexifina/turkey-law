@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/26047 E. , 2019/10063 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka ve kredi kartının kötüye kullanılması
+HÜKÜM : Beraat
+
+Banka ve kredi kartının kötüye kullanılması suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılan ...'un Kuşadası ilçesinde bulunan... Turizm A.Ş. isimli yerinin yöneticisi olduğu, sanık ...'un ise dört yıldır bu işyerinin çalışanı bulunduğu, katılanın şirket harcamalarında kullanılmak üzere kendisine ait iki adet kredi kartını sanığa teslim ettiği, yaklaşık bir buçuk yıl süre ile teslim ettiği kredi kartlarının talimatı doğrultusunda sanık tarafından şirket harcamalarında kullanıldığı, ancak son olarak 2013 yılı temmuz ayı içerisinde eline ulaşan kredi kartı hesap özetlerini inceleyen katılanın sanık tarafından bilgi ve rızasına aykırı olarak ... ile biten kredi kartından 22.03.2013 tarihinde ... Tüketim Malları isimli işyerinden 3.780 TL, ... İletişim .... Mobilya isimli işyerinden 10.000 TL ve 8716 ile biten kredi kartından aynı tarihte ... isimli işyerinden 2.203,18 TL olmak üzere toplam 16.297,90 TL harcama yapılmış olduğunu farkettiği, sanığın bu suretle katılan tarafından şirket harcamalarında kullanılmak üzere verilen kredi kartını katılanın rızası olmaksızın kişisel harcamalarında kullanıp kendisine yarar sağlayarak üzerine atılı suçu işlediği iddia edilen olayda, eylemin 5237 sayılı TCK'nun 245. maddesi kapsamında banka ve kredi kartlarının kötüye kullanılması suçunu oluşturduğu anlaşılmakla,
+İddianamedeki sevk maddeleri ve nitelendirme, mahkeme kabulündeki anlatım ve Yargıtay Kanunu'nun Değişik 14. maddesi gereğince temyiz incelemesi Yüksek (8.) Ceza Dairesi'nin görevi dâhilinde olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye GÖNDERİLMESİNE, 16.10.2019 tarihinde oy birliğiyle karar verildi.
