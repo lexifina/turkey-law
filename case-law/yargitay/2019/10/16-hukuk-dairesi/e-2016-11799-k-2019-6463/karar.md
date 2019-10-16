@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/11799 E. , 2019/6463 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ...İlçesi ... Köyü çalışma alanında bulunan temyize konu 146 ada 4 parsel sayılı 4.002,134 metrekare yüzölçümündeki taşınmaz, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... ve arkadaşları adına tespit ve tescil edilmiştir. Davacı ..., irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptali ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda, davanın kısmen kabulüne, çekişmeli ... ada 4 parsel sayılı taşınmazın 07.04.2016 tarihli bilirkişi rapor ve eki haritada (C) harfi ile gösterilen ve mavi kalem ile boyalı ... metrekare yüzölçümündeki bölümün tapu kaydının iptali ile ... mirasçıları adına miras hisseleri oranında tapuya tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 16.10.2019 gününde oybirliği ile karar verildi.
