@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/25613 E. , 2019/10090 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Dolandırıcılık suçundan sanığın beraatlerine ilişkin hükümler katılan ve müşteki tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın gemi adamlığı belgesi veren bir kaç şirketin yetkilisi olduğu ve İskenderun'da bulunan...adlı Denizcilik ve Gemi Adamlığı yetiştirme kursuna kursiyer sağlamaya aracılık ettiği, katılanlardan gemi adamı belgesi temini için 1.600'er TL para aldıktan sonra parayı katılanlar adına ... Gemi Adamı Yetiştirme kursuna yatırması ve bir kısım evrakları hazırlaması gerektiği halde bunları yapmayarak üzerine atılı dolandırıcılık suçunu işlediği iddia edilen olayda;
+Katılanlar ve temyiz dışı katılan ...'nin, kursa para yatırdıktan sonra bir süre oyalandıklarını, 12/09/2011 de mesaj geldiğini ve İskenderun' da bulunan... isimli kursta başlayacakları bilgisi gelmesi üzerine gittiklerinde kurs parasın yatmadığından kursa başlayamadıklarını beyan ettikleri, yapılan araştırma tutanaklarına göre... Denizcilik kaşesi altındaki imza altındaki adreste böyle bir şirketin olmadığı ve ilgisiz kişilerin oturduğunun tespit edildiği, sanığın başka adresinden kira borçlarını ödemeden ve bilgi bırakmadan bırakıp gittiği anlaşıldığından,
+Gerçekliğin kuşkuya yer vermeyecek şekilde ortaya çıkarılması açısından, sanığın ve katılanların dinlenerek, katılanların sanığın şirketinde kiminle muhatap olduğunun, kurs ile ilgili bilgilendirmenin sözlü veya yazılı olarak nasıl yapıldığı, hususlarının araştırılması kurs için gerekli koşulların sağlanmadığını belirten ... adlı kursun katılanlara ait ücretleri iade ettiğini bildirdiğinden, kurs ücretinin sanığın şirketine iade edilip edilmediğinin belgelerle tespitinden sonra sonucuna göre; sanığın hukuki durumunun tayin ve takdir edilmesinin gerektiği gözetilmeden eksik inceleme ve yetersiz gerekçe ile yazılı şekilde hükümler kurulması,
+Bozmayı gerektirmiş, katılanların temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca hükümlerin BOZULMASINA, 16/10/2019 tarihinde oybirliğiyle karar verildi.
