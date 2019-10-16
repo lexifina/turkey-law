@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/14066 E. , 2019/6437 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... Köyü çalışma alanında bulunan 148 ada 1 parsel sayılı 464,44 metrekare yüzölçümündeki taşınmaz, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit ve tescil edilmiş, daha sonra taşınmaz tespit maliki tarafından dava dışı ...’e, onun tarafından da davalı ...’e satılmıştır. Davacı ... vekili, çekişmeli taşınmazın bir bölümünün yol olduğunu öne sürerek, söz konusu taşınmaz bölümünün tapu kaydının iptali ile yol olarak terkini istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişmeli ... ada 1 parsel sayılı taşınmazın ekli fen bilirkişi raporunda (A) harfi ile gösterilen alanının davalı adına olan tapu kaydının iptali ile yol olarak terkinine karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 16.10.2019 gününde oybirliği ile karar verildi.
