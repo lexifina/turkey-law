@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2019/12460 E. , 2019/12471 K.
+
+"İçtihat Metni" İftira suçundan sanık ... hakkında 15.09.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nın 267/1. madde ve fıkrası uyarınca mahkumiyetine dair; ÇİVRİL Asliye Ceza Mahkemesinin 04.06.2015 gün ve 2015/393 esas, 2015/598 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Sanığın, aşamalarda, kendisini kaçırıp darp eden kişilerin, ... isimli şahıs tarafından gönderildiğini beyan ederek, bu kişi ve kendisini darp eden 6 kişiden şikayetçi olduğu ve onlar hakkında atıfta bulunarak soruşturma yapılmasını talep etmesi karşısında; söz konusu iddialara ilişkin...hakkında soruşturma yapılıp yapılmadığının araştırıldıktan ve soruşturma yapıldığının tespiti halinde neticesi araştırılıp denetime olanak sağlayacak şekilde evrakının temin edilerek sonucuna göre, sanığın hukuki durumunun tayin ve takdiri gerekirken, eksik araştırmayla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 16.10.2019 gününde oybirliğiyle karar verildi.
