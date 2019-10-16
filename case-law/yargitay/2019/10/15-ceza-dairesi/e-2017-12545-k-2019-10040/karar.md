@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/12545 E. , 2019/10040 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat (ayrı ayrı)
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanık hakkında verilen beraat hükmü, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılan ... Finans Kiralama Anonim Şirketi ile sanık arasında, Finansal Kiralama Sözleşmesi (Leasing) yapıldığı ve sözleşmeye konu malların sanığa teslim edildiği, sanık kiracının, kira borcunun bir kısmını ödemeyerek, sözleşmedeki yükümlülüklerini yerine getirmemesi sebebiyle, katılan şirketin, sözleşmedeki fesih yetkisine dayanarak sözleşmeyi fesh etmek suretiyle sanığa ihtarname gönderdiği, ihtarnamenin sanığa tebliğ edildiği, bu ihtarnameyle sözleşmeye konu malların iadesinin talep edilmesine rağmen sanığın malları teslim etmediği, böylece sanığın, kendisine teslim edilen eşyayı iade etmeyerek hizmet nedeniyle güveni kötüye kullanmak suçunu işlediğinin iddia edildiği olayda,
+Sanığın kira bedelini ödememesi nedeniyle, katılan şirket tarafından sözleşmenin feshedildiği dikkate alınarak, sanığın suç tarihinde yürürlükte olan 3226 sayılı Finansal Kiralama Kanunu'nun 15., 17., 24., ve 25. maddeleri ile Finansal Kiralama Sözleşmesi'nde öngörülen "iade zorunluluğunu" yerine getirmeyerek, suça konu makinelerin ihbarnamenin tebliğini müteakip 60 gün içerisinde şirketin gösterdiği adrese iade etmediği, bunun için yasal bir gerekçe göstermediği ve kiralanan malların tesliminden hukuka aykırı olarak kaçındığı, böylece, sanığın hizmet nedeniyle güveni kötüye kullanma suçunu işlediği tüm dosya kapsamına göre sabit olduğunun anlaşılması karşısında, 5237 sayılı TCK'nın 155/2 maddesine göre sanığın mahkumiyetine karar verilmesi gerektiği gözetilmeden yazılı şekilde beraat kararı verilmesi
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, hükmün BOZULMASINA, 16/10/2019 tarihinde oybirliğiyle karar verildi.
