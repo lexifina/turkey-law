@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2019/4049 E. , 2019/6497 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Dava, kadastro sonucu davacının miras bırakanları ve müştereği adına tapuya tescil edilip, 1970 tarihinde ise 3194 sayılı İmar Kanunu’nun 18. madde uygulamasıyla davacının miras bırakanları ve müşterekleri adına tapuya tescil edilen 7591 ada 7 ve 8 parsel sayılı taşınmazlar hakkında açılan tapu iptali ve tescil talebine ilişkin olmakla, temyiz inceleme görevinin Yargıtay Birinci Başkanlık Kurulu'nun 30.01.2019 tarih ve 2019/1 sayılı ve önceki tarihli kararları ile 14. Hukuk Dairesi'nin görev alanına girmiş olmasına ve Yargıtay Hukuk İş Bölümü İnceleme Kurulu'nun 23.05.2016 tarih ve 2016/22168 Esas, 2016/23182 Karar sayılı kararı ile dosyanın temyiz incelemesi yapmakla görevli Yargıtay 14. Hukuk Dairesi Başkanlığı'na gönderilmesi gerekirken "maddi hata" sonucu Dairemize gönderildiği ve esas defterine kaydedildiği anlaşılmakla, dosyanın Yargıtay 14. Hukuk Dairesi Başkanlığı'na gönderilmek üzere Yargıtay Hukuk İş Bölümü İnceleme Kurulu’na GÖNDERİLMESİNE, 16.10.2019 gününde oybirliğiyle karar verildi.
