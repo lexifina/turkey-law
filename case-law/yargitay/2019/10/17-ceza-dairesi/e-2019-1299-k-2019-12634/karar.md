@@ -1,0 +1,14 @@
+17. Ceza Dairesi 2019/1299 E. , 2019/12634 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık ve iş yeri dokunulmazlığının ihlali suçlarından verilen hükümler temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+I) Sanık hakkında hırsızlık suçundan kurulan hükmün temyiz incelemesinde;
+Hırsızlık suçunun geceleyin işlenmesine rağmen sanığa verilen cezada TCK'nin 143 maddesi uyarınca arttırım yapılmaması aleyhe temyiz olmadığından bozma nedeni yapılmamış, Anayasa Mahkemesinin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/ 85 sayılı kararı ile TCK'nin 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceği mümkün görülmüş, diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Avukatlık Asgari Ücret Tarifesi'nin 13/1. maddesi uyarınca, kamu davasına katılma üzerine, mahkumiyete karar verilmiş ise vekili bulunan katılan lehine tarifenin ikinci kısım ikinci bölümünde belirlenen avukatlık ücretinin sanığa yükletilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, katılan ... A.Ş. vekili ile sanık ...'ın temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi aracılığıyla CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasına "hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 13/1. madde ve fıkrası uyarınca 1.500,00 TL vekalet ücretinin sanıktan alınarak katılana verilmesine" cümlesi yazılmak suretiyle, usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+II)Sanık hakkında iş yeri dokunulmazlığının ihlali suçundan kurulan hükmün temyiz incelemesinde;
+Dosya kapsamına göre, 5237 sayılı TCK’nun 116/2. maddesinde, açık bir rızaya gerek duyulmaksızın girilmesi mutat olan yerler dışında kalan iş yerleri ve eklentilerine hak sahibinin rızasına aykırı olarak girmek veya rıza ile girdikten sonra buradan çıkmamak suç olarak tanımlanmış olup, halka açık oldukları zamanlarda iş yerine girmenin suç oluşturmayacağı, somut olayın gerçekleştiği zaman itibari ile sanığın açık bir rızaya gerek duyulmadan herkesin girebileceği iş yerine girmek suretiyle hırsızlık suçunu işlediğinin anlaşılması karşısında, atılı iş yeri dokunulmazlığının ihlali suçunun yasal unsurlarının oluşmadığı gözetilmeden yazılı şekilde mahkumiyet kararı verilmesi,
+Bozmayı gerektirmiş, sanık ... ve o yer Cumhuriyet Savcısı’nın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 16.10.2019 gününde oy birliğiyle karar verildi.
