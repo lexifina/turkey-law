@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2018/8770 E. , 2019/16557 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu uyarınca kamulaştırılmasına karar verilen ve anılan Kanunun 8. maddesi uyarınca uzlaşma yolu ile bedeli ödenen muhdesatlar için, idarece ödenen bedelin arttırılması davasından dolayı yapılan yargılama sonunda: Davanın reddine ilişkin verilen ilk derece mahkemesinin kararına karşı davacı vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince istinaf isteminin reddi ile HMK'nun 353/1-b-2 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi, davacı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu uyarınca kamulaştırılmasına karar verilen ve anılan Kanunun 8. maddesi uyarınca uzlaşma yolu ile bedeli ödenen muhdesatlar için, idarece ödenen bedelin arttırılması istemine ilişkindir.
+İlk derece mahkemesince davanın reddine ilişkin olarak verilen karara karşı, davacı vekili tarafından yapılan istinaf başvurusunun reddi ile HMK'nun 353/1-b-2 maddesi uyarınca yeniden esas hakkında karar verilmesine ilişkin ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince verilen hüküm, davacı vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; davanın reddine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun reddi ile vekalet ücretine ilişkin olarak hükmün HMK'nun 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 17/10/2019 gününde oybirliğiyle karar verildi.
