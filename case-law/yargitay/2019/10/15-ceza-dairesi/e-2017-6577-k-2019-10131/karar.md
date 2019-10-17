@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2017/6577 E. , 2019/10131 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK'nin 158/1-f, 52/2-4, 53, 58. maddeleri gereğince mahkumiyet (ayrı ayrı)
+
+Nitelikli dolandırıcılık suçundan sanıkların mahkumiyetine ilişkin hükümler, sanık ... müdafii ve sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Fikir ve eylem birliği içerisinde hareket eden sanıkların, ...com adlı internet sitesi üzerinden ''enver sağlam'' kullanıcı adı ile cep telefonu satış ilanı verdikleri, katılanın sanık ...’un kullandığı GSM hatını arayıp satış konusunda anlaşmalarıı üzerine sanık ...'un hesabına 500.00 TL para gönderdiği fakat sanıkların katılana kargo ile boş zarf gönderdiklerinin iddia edildiği somut olayda, dosya kapsamında toplanan delillere göre sanıkların üzerlerine atılı suçu işlediklerinin sabit olduğuna ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Adli para cezasının ödenmemesi halinde hapse çevrileceğinin ihtar edilmesi hususunun, Yargıtay Ceza Genel Kurulu'nun 23/01/2018 karar tarihli 2015/962 esas ve 2018/16 karar numaralı ilamında da belirtildiği üzere; 5237 sayılı TCK'nın 52/4. maddesindeki düzenlemeye aykırı olmaması ve 5275 sayılı Kanun'un 106/3. maddesinde 18/06/2014 tarihinde yapılan değişikliğin infaz aşamasında gözetilmesinin mümkün olması nedeniyle bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık ... müdafii ve sanık ...'nun sair temyiz itirazlarının reddine, ancak;
+Sanıkların tekerrüre esas alınan mahkumiyetlerinin suç tarihinden sonra kesinleştiği gözetilmeden sanıklar hakkında TCK'nın 58. maddesi uyarınca mükerrirlere özgü infaz rejiminin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanık ... müdafii ve sanık ...'nun temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 6723 sayılı Kanun'un 33. maddesi ile değişik 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkralarından TCK'nın 58. maddesinin uygulanmasına ilişkin bölümlerin tamamen çıkartılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 17/10/2019 tarihinde oybirliğiyle karar verildi.
