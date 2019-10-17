@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2019/15605 E. , 2019/12570 K.
+
+"İçtihat Metni" Yalan tanıklık suçundan sanık ... hakkında 27.05.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nın 272/3. madde ve fıkrası uyarınca mahkumiyetine dair; DİDİM (Yenihisar) 1. Asliye Ceza Mahkemesinin 30.06.2015 gün ve 2015/227 esas, 2015/410 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Söke Ağır Ceza Mahkemesi'nin 2007/229 esas ve 2010/321 karar sayılı dosyası ile Didim (Yenihisar) 1. Asliye Ceza Mahkemesi'nin 2007/1060 esas ve 2011/358 karar sayılı dosyasına ait tüm evrakların dosya içerisinde bulunmadığı anlaşılmakla; denetime olanak sağlamak bakımından sözü edilen dosyaların aslı veya onaylı örneklerini içerir asıl dosya da eklendikten sonra iadesi için mahalline gönderilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 17.10.2019 gününde oybirliğiyle karar verildi.
