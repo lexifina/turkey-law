@@ -1,0 +1,8 @@
+16. Ceza Dairesi 2019/7104 E. , 2019/6211 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : Adana 2. Ağır Ceza Mahkemesinin 20.02.2018 tarih ve 2017/296 -2018/68 sayılı kararı ile CMK’nın 223/2-e maddesi gereğince verilen beraat kararına yönelik istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Adana 2.Ağır Ceza Mahkemesinin 20.02.2018 tarih ve 2017/296 E.-2018/68 K. sayılı kararı ile sanık hakkında CMK’nın 223/2-e maddesi gereğince beraat kararı verildiği, bu kararın istinaf mahkemesine götürülmesi üzerine Adana Bölge Adliye Mahkemesi 2. Ceza Dairesinin 27.06.2018 tarih ve 2018/1123 – 2018/1377 sayılı kararı ile istinaf başvurusunun esastan reddine karar verildiği, sanık ve müdafiinin bu kararı yasal süresi içerisinde temyiz ettiği, ancak sanığın 25.06.2019 tarihli dilekçesi ile temyiz talebinden feragat ettiğini bildirerek dosyanın yerel mahkemeye iadesini talep ettiği anlaşılmakla; sanığın dilekçesinin temyizden vazgeçme iradesini taşıdığı kabul edildiğinden, 5271 sayılı CMK’nın 266/1. maddesi uyarınca vazgeçme nedeniyle dosyanın inceleme yapılmaksızın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Adana 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Adana Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.10.2019 tarihinde oybirliğiyle karar verildi.
