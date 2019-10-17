@@ -1,0 +1,9 @@
+20. Hukuk Dairesi 2017/748 E. , 2019/5983 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı ve davalı ... Yönetimi vekilleri tarafından temyiz edilmekle, duruşma isteminin değerden reddine karar verildikten sonra dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+Temyize konu taşınmazların bulunduğu alanı kapsayan en eski hava fotoğrafı ve dava tarihi olan 1990 yılından 20 yıl önceki hava fotoğraflarının bulundukları yerlerden getirtildikten sonra; dava dosyasının keşfe katılan fen ve orman bilirkişilerine tevdi ile hava fotoğrafları ölçekleri kadastro paftası ölçeğine, yine kadastro paftası ölçeği de hava fotoğrafları ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, bu haritalar komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazlar çevre parsellerle birlikte hava fotoğrafları üzerinde gösterilmeli, hava fotoğraflarının stereoskop aletiyle üç boyutlu incelemesi yapılarak, temyize konu taşınmazların niteliği ve kullanım durumu, tarım arazisi olup olmadığı belirlenmeli, taşınmaz üzerindeki bitki örtüsünün cinsi, yaşı, dağılımı, kapalılık oranının, tasarruf sınırlarının belirgin olarak görünüp görünmediğinin açıklandığı müşterek imzalı, açıklamalı ve krokili ek rapor alınarak bu dosya içine konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun 302/4. maddesi ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddesi uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 17/10/2019 günü oybirliğiyle karar verildi.
