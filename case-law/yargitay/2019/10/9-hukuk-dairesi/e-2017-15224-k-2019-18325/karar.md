@@ -1,0 +1,11 @@
+9. Hukuk Dairesi 2017/15224 E. , 2019/18325 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı ... vekili tarafından istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+YARGITAY KARARI
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalı ... Endüstriyel Mutfak Eşy. Paz. Ambalaj Mal. İml.ve San. Ltd. Şti 'nin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Somut uyuşmazlıkta; ... Endüstriyel Mutfak Eşy. Paz. Ambalaj Mal. İml.ve San. Ltd. Şti yönünden reddedilen miktar 2.183,21 TL olup, davalı ... yönünden husumetten red kararı verilmiştir. Buna göre davalılar bakımından red sebebi ayrıdır. Avukatlık Asgari Ücret Tarifesi’nin 3/2. maddesinde müteselsil sorumluluk da dahil olmak üzere, birden fazla davalı aleyhine açılan davanın reddinde, ret sebebi ortak olan davalılar vekili lehine tek, ret sebebi ayrı olan davalılar vekili lehine ise her ret sebebi için ayrı ayrı avukatlık ücretine hükmolunur düzenlemesi gereğince davalılar lehine tek vekalet ücretine hükmedilmesi hatalı olup bozma sebebi ise de, bu yanlışlığın düzeltilmesi yeniden yargılamayı gerektirmediğinden hükmün HMK. nun geçici 3/2. maddesi yollaması ile HUMK. nun 438/7. maddesi uyarınca düzeltilerek onanmasına karar verilmiştir.
+SONUÇ:
+Hüküm fıkrasının davalılar lehine vekalet ücretine ilişkin 13 numaralı bendinin çıkartılarak yerine ;
+"13-Davalılar kendilerini vekil ile temsil ettirdiklerinden karar tarihindeki Avukatlık Asgari Ücret Tarifesine göre davalılar lehine ayrı ayrı hesap edilen 1.800,00'er TL vekalet ücretinin davacıdan alınarak ... Endüstriyel Mutfak Eşy. Paz. Ambalaj Mal. İml.ve San. Ltd. Şti ile davalı ...'a ayrı ayrı ödenmesine," ibarelerinin yazılmasına, hükmün bu şekilde DÜZELTİLEREK ONANMASINA, Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 28/09/2018 tarih ve 2018/2 E. 2018/8 K. sayılı İBK. uyarınca onama harcı alınmasına yer olmadığına, nispi temyiz harcının istek halinde ilgiliye iadesine, 17/10/2019 gününde oybirliğiyle karar verildi.
