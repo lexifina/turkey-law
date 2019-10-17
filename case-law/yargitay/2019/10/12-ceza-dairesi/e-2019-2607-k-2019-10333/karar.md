@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/2607 E. , 2019/10333 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 53/1, 58/6. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkında tekerrüre esas alınan Hatay 1. Asliye Ceza Mahkemesinin 2015/254 Esas, 2015/1695 Karar sayılı ilamındaki mahkumiyetin, 5237 sayılı TCK'nın 106/1. maddesinde düzenlenen tehdit suçuna ilişkin olması ve hükümden sonra, 02/12/2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair 6763 sayılı Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bentler arasında yer alan ve 5237 sayılı TCK'nın 106/1. maddesinde tanımı yapılan tehdit suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca, "Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur" hükmü de gözetilerek 6763 sayılı Kanunun 35. maddesi ile değişik 5271 sayılı CMK'nın 254. maddesi uyarınca, aynı Kanunun 253. maddesinde belirtilen esas ve usule göre uzlaştırma işlemleri ilgili mahkemece yerine getirildikten sonra sonucuna göre sanık hakkında bahsedilen ilam esas alınarak TCK'nın 58. maddesinin uygulanıp uygulanmayacağı hususunun değerlendirilmesi,
+Sanık hakkında 5237 sayılı TCK'nın 53. maddesi tatbik edilirken, Anayasa Mahkemesinin 24/11/2015 günlü Resmi Gazete'de yayımlanan 08/10/2015 tarihli, 2014/140 Esas, 2015/85 Karar sayılı iptal kararının gözetilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 17.10.2019 tarihinde oybirliğiyle karar verildi.
