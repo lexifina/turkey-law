@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2019/6389 E. , 2019/15137 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle dosya incelendi, gereği görüşülüp düşünüldü:
+...271 sayılı CMK'nın 288 ve 294. maddelerinde yer alan düzenlemeler nazara alınıp aynı Kanunun 289. maddesinde sayılan kesin hukuka aykırılık halleri ile müşteki vekilinin temyiz dilekçesinde belirttiği sebepler de gözetilerek yapılan değerlendirmede, ... Bölge Adliye Mahkemesi .... Ceza Dairesi tarafından yapılan inceleme sonucunda; ilk derece mahkemesince verilen mahkumiyet kararı kaldırılarak İİK'nun 331/1, TCK'nun 223/2-e maddeleri uyarınca sanığın beraatine, sanık kendisini vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunan ....’ne göre 660-TL maktu vekalet ücretinin müştekiden tahsiline, şeklinde hüküm kurulmuş ise de; sanık aleyhinde alacaklıyı zarara uğratmak kastıyla mevcudu eksiltme suçundan yapılan yargılamada; aleyhine girişilen icra takibinin “Taşınır Rehninin Paraya Çevrilmesi Yoluyla takibin yapıldığı, İİK’nun 331. maddesinde düzenlenen suçun oluşabilmesi için haciz yoluyla takibe girişilmesi gerektiğinden sonucu itibariyle hukuka uygun bulunmakla, müşteki vekilinin temyiz isteminin ...271 sayılı CMK'nın 302/1. madde gereğince ESASTAN REDDİ İLE HÜKÜMLERİN ONANMASINA, 17/10/2019 tarihinde oybirliğiyle karar verildi.
