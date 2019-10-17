@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2017/4347 E. , 2019/9548 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki rücuen tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, sigortalısının yaralanmasına sebep olan araç sürücüsü ve trafik sigortacısından trafik kazası sebebi ile yaralanan ve tedavi gören sigortalısına ödemiş olduğu tazminatın davalının 4/8 kusur oranına tekabül eden tutarı için başlattıkları icra takibine davalı borçluların haksız itiraz ettiğini belirterek borçluların icra takibine yönelik haksız itirazlarının iptaline, icra takibinin devamına, icra inkar tazminatının davalılara yükletilmesine karar verilmesini talep etmiştir.
+Davalı sigorta şirketi vekili, esasa ve faize dair itirazlarını dile getirerek davanın reddini savunmuştur.
+Davalı ..., davaya cevap vermemiştir.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; davacı-alacaklının itirazın iptali davasını icra takibinin yapıldığı yer mahkemesinde açması gerektiği, bunun re'sen gözetilmesi gerektiği, bu nedenle iş bu davanın dinlenme olanağının bulunmadığı kanaatine varıldığından davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+1-Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde bir usulsüzlük bulunmamasına ve davacı/ alacaklı tarafından yetkili icra dairesinde icra takibi
+yapılmamış olmasına, davalı/borçlu ...'nın süresine icra dairesinin yetkisine ve borcun esasına itiraz etmiş olmasına göre, davacı vekilinin aşağıdaki bendin kapsamı dışında kalan ve yerinde görülmeyen sair temyiz itirazının reddi gerekmiştir.
+2- Dava, trafik kazasından kaynaklanan ödenen tazminatın rücuen tahsili için başlatılan icra takibine yapılan itirazın iptali istemine ilişkindir. Somut olayda, davalı/borçlu ... borca ve yetkiye itiraz etmiş yetkili icra dairesinin haksız fiilin vuku bulduğu Görele İcra Daireleri olduğunu belirtmiştir. Diğer davalı/borçlu ...ise sadece borca itiraz etmiş, icra dairesinin yetkisine itiraz etmemiştir. Bu durumda, mahkemece, davalı sigorta şirketi yönünden yetki itirazı bulunmadığından davalı sigorta şirketi yönünden dava tefrik edilerek davanın esası hakkında inceleme yapılarak davanın sonuçlandırılması gerekirken yazılı şekilde davanın dinlenme olanağı bulunmadığından tümden reddine karar verilmesi isabetli değildir.
+SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazının kabulü ile hükmün BOZULMASINA, 17/10/2019 gününde oybirliğiyle karar verildi.
