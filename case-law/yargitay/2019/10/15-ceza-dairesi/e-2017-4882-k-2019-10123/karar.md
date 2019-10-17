@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/4882 E. , 2019/10123 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : TCK’nın 204/1, 62, 53.TCK’nın 158/1-f-son, 62, 52, 53. maddeleri uyarınca mahkumiyet
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından, sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Suç tarihinin gerekçeli karar başlığında “21/11/2008” olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Müşteki ...'ye ait olup, Bolu ilindeki işyerinden boş olarak çalınan Yapı Kredi Bankası .... ili .... şubesine ait .... seri nolu çekin, 27.02.2009 keşide tarihli 13.850 TL meblağlı olarak doldurulmuş şekilde, mağdur ... tarafından Gaziantep ili Yapı Kredi Bankası şubesine ibraz edildiğinde, durumun banka görevlileri tarafından kolluğa bildirildiği, üzerindeki imzaların sahteliği tespit edilen çekin sanık ... tarafından mağdura yaptıkları bir faturalı mal alış verişi ilişkisinden dolayı verildiği, Adli Tıp Kurumu raporunda çek arkasındaki ... yazısının sanığa ait olduğunun tespit edildiği, bu suretle sanığın resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarını işlediğinin iddia edildiği olayda; sanık savunması, katılan ve mağdur beyanı, bilirkişi raporu ile tüm dosya kapsamından, sanığın nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediğinin sübut bulduğuna ilişkin mahkumiyet hükümlerinde bir isabetsizlik görülmemiş; sanık hakkında nitelikli dolandırıcılık suçundan kurulan hükümde, cezanın alt sınırdan uzaklaşılarak verildiği belirtildiği halde, hapis cezasına “3 yıl” olarak alt sınırdan hükmedilmesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın kararın usul ve yasaya aykırı olduğu, mağdurla alışverişinin olmadığı, atılı suçu işlemediğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 17/10/2019 tarihinde oybirliğiyle karar verildi.
