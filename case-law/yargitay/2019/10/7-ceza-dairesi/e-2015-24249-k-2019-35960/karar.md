@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2015/24249 E. , 2019/35960 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1. Sanık hakkında 5607 sayılı Yasanın 3/5. maddesi uyarınca cezalandırılması istemi ile dava açıldığı halde, 5271 sayılı CMK'nun 226. maddesi uyarınca ek savunma hakkı tanınmadan 4733 sayılı Yasanın 8/4. madde ve fıkrası uyarınca mahkumiyetine karar verilmesi,
+2. Sanıkta 203 paket bandrolsüz ve kaçak sigara ele geçirildiği olayda; 5237 sayılı TCK'nun 61. maddesi uyarınca alt ve üst sınırlar arasında temel ceza belirlenirken suçun işleniş biçimi, suçun işlenmesinde kullanılan araçlar, suçun işlendiği zaman ve yer, suçun konusunun önem ve değeri, meydana gelen zarar veya tehlikenin ağırlığı ve failin kast veya taksire dayalı kusurunun ağırlığı unsurları dikkate alınması gerekmekte olup, dosya kapsamına göre sanığın benzer olaylarla karşılaştırıldığında vehamet arz etmeyen fiilinin, eylem ile ceza arasındaki dengeyi bozacak şekilde teşdidi gerektirmediği halde, hakkaniyet ölçüleri ile bağdaşmayacak biçimde hapis ve adli para cezasının alt sınırından uzaklaşılarak sanık hakkında fazla cezaya tayini,
+3. Sanık hakkında 5237 sayılı TCK'nun 58. maddesi gereğince, ek savunma hakkı tanınmadan tekerrür hükümlerinin uygulanması suretiyle savunma hakkının kısıtlanması ve sanığın tekerrüre esas alınan mahkumiyetine ilişkin TCK'nun 141/1. maddesinde düzenlenen hırsızlık suçunun 02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nun 253. maddesine göre uzlaşma kapsamında kaldığı anlaşılmakla; bu suç yönünden uzlaştırma hükümlerinin uygulanıp uygulanmadığı mahkemesinden araştırılarak sonucuna göre tekerrür hükümlerinin uygulanıp uygulanmayacağının yeniden değerlendirilmesinde zorunluluk bulunması,
+4. Sanık hakkında takdiri indirim uygulanırken uygulama maddesi olarak TCK'nun 62/1. madde ve fıkrası yerine TCK'nun 62. maddesinin gösterilmesi suretiyle CMK'nun 232/6. maddesine muhalefet edilmesi,
+5. Hükmolunan adli para cezasının miktarına göre, TCK'nun 52/4. maddesi uyarınca adli para cezasının taksitlendirilmesine dair hükümde değerlendirme yapılmaması,
+6. Hükümden sonra 24.11.2015 tarihli ve 29542 sayılı Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle bir karar verilmesinin gerekmesi,
+7. Suçta ele geçen eşyanın TCK'nun 54/4. maddesi gereğince müsaderesine karar verilirken, hüküm fıkrasında 4733 sayılı Yasanın 8/4. maddesinin de gösterilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 17/10/2019 tarihinde oy birliğiyle karar verildi.
