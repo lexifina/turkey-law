@@ -1,0 +1,9 @@
+14. Hukuk Dairesi 2018/5774 E. , 2019/6738 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil, ıslah ile tazminat davasından dolayı mahal mahkemesinden verilen hüküm dahili davalı ... vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+K A R A R
+7201 Sayılı Tebligat Kanunu'nun gerçek kişilere işyerinde tebliğe ilişkin 17. maddesinde; “Belli bir yerde devamlı olarak meslek veya sanatını icra edenler, o yerde bulunmadıkları takdirde tebliğ aynı yerdeki daimi memur veya müstahdemlerinden birine, meslek veya sanatını evinde icra edenlerin memur ve müstahdemlerinden biri bulunmadığı takdirde aynı konutta oturan kişilere veya hizmetçilerinden birine yapılır” hükmüne yer verilmiştir. Muhatap, o adreste olmakla beraber sadece tebliğin yapılacağı anda orada bulunmuyor ise, tebligat, 17. madde hükmü uyarınca yapılır. Ancak, 7201 Sayılı Kanun'un 17. maddesi ve Tebligat Yönetmeliği'nin 26. maddesi gereğince muhatabın tebliğ sırasında işyerinde bulunmadığı saptanmadan anılan maddeye göre tebligat yapılamaz.
+Yukarıda açıklanan ilkeler ışığında somut olaya gelince, davalı ... adına gerekçeli karar tebligatının işyeri adresine çıkartıldığı ve aynı adreste çalışan “mesai arkadaşı ehil ve yetkili Halil Toksöz imzasına” tebliğ edildiği görülmüştür. Tebliğ işlemi bu hali ile Tebligat Kanunu'nun 17. maddesine göre yapılmış ise de; tebliğ anında muhatabın orada bulunmadığı hususu tespit edilmeden doğrudan çalışana yapılmış olan bu tebligat, anılan madde hükmüne aykırı olmakla usulsüz olduğundan, adı geçen davalının adresine 7201 sayılı Tebligat Kanunu ve Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde gerekçeli kararın tebliği sağlanarak ve yasal temyiz süresi beklenildikten sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE, 17/10/2019 tarihinde oy birliği ile karar verildi.
