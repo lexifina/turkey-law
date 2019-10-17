@@ -1,0 +1,21 @@
+8. Ceza Dairesi 2019/7691 E. , 2019/12518 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, nitelikli mala zarar verme, tehdit, hakaret, kasten yaralama, görevi yaptırmamak için direnme, 6136 sayılı Yasaya aykırılık
+HÜKÜM : Mahkumiyet, hükmün açıklanmasının geri bırakılması, beraat
+
+Gereği görüşülüp düşünüldü:
+1- Sanıklar ... hakkında mala zarar verme ve hakaret suçlarından kurulan hükümlerin temyiz incelemesinde;
+Hükmün tarihi, tayin olunan cezanın miktar ve nev'i dikkate alındığında 14.04.2011 tarih 27905 sayılı Resmi Gazetede yayınlanarak yürürlüğe giren 6217 sayılı Yasanın 26. maddesi ile 23.03.2005 tarihli ve 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanuna eklenen geçici 2. madde uyarınca hüküm kesin nitelikte olup temyiz kabiliyeti bulunmadığından, sanığın temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi gözetilerek CMUK.nın 317. maddesi uyarınca REDDİNE,
+2- Sanık ... hakkında tehdit suçundan kurulan hükmün temyiz incelemesinde;
+5271 sayılı CMK. nun 231/12. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına ilişkin kararlar itiraza tabi olup temyiz yasa yoluna başvurulması olanaklı bulunmadığından; sanık ...'ün temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMK.nın 317. maddesi gereğince REDDİNE, merciide yanılma nedeniyle CMK.nın 264. maddesi gözetilerek istemin itiraz olarak kabulü ile gereğinin yerine getirilmesi için dosyanın incelenmeksizin mahalline İADESİNE,
+3- Sanıklar ..., ... ve ... hakkında görevi yaptırmamak için direnme suçundan kurulan hükümlerin temyiz incelemesinde;
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanıklar ... ile ... müdafii ve sanık ...'ün, yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+4- Sanıklar ... ve ... hakkında kasten yaralama suçlarından kurulan hükümlerin temyiz incelemesinde;
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, mahkemenin soruşturma sonucunda oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık ... müdafii ve sanık ...'ün yerinde görülmeyen sair temyiz itirazların reddine, ancak;
+İlk haksız hareketin hangi taraftan geldiği hususunda taraflar arasında farklı beyanlar bulunmasına ve bu hususun tanık görgüsü dışında olmasına göre, Yargıtay Ceza Genel Kurulu'nun 22.10.2002 tarih ve 2002/4-238 Esas, 367 sayılı Kararı uyarınca ve bu kararla uyumlu Ceza Dairelerin yerleşmiş ve süreklilik gösteren kararlarında kabul edildiği üzere, tehdit suçunda ilk haksız hareketin kimden kaynaklandığı şüpheye yer bırakmayacak şekilde belirlenemediğinde şüpheli kalan bu halin sanık lehine 5237 sayılı TCK.nın 29. maddesinde düzenlenen haksız tahrik hükümlerinin uygulanmasının gerektirdiğinin gözetilmemesi,
+Yasaya aykırı, sanık ... müdafii ve sanık ...'ün temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken CMUK.nın 321. maddesi uyarınca BOZULMASINA,
+5- Sanıklar ..., ... ve ... hakkında kamu malına zarar verme suçundan kurulan hükümlerin temyiz incelemesinde;
+Duruşmadan usulüne uygun haberdar edilmeyen şikayetçi ...'nın gerekçeli kararın tebliği üzerine hükmü temyiz ettiği anlaşıldığından şikayetçi kurumun 5271 sayılı CMUK.nın 260/1. madde ve fıkrası uyarınca yasa yollarına başvurma hakkı bulunduğu belirlenerek yapılan incelemede;
+Şikayetçi ... davadan haberdar edilip delillerini sunma ve davaya katılma olanağı sağlanarak sanığın hukuki durumunun değerlendirilmesi gerektiği gözetilmeden, yargılamaya devamla hüküm kurulması suretiyle CMK.nın 233/1 ve 234. maddelerine aykırı davranılması,
+Yasaya aykırı, müşteki vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken CMUK.nın 321. maddesi uyarınca BOZULMASINA, 17.10.2019 gününde oybirliğiyle karar verildi.
