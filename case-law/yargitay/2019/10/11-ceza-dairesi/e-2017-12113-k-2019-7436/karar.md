@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/12113 E. , 2019/7436 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Tekerrüre esas alınan Bursa 13. Asliye Ceza Mahkemesi‘nin 25.11.2008 tarih ve 2007/379 Esas ve 2008/1100 Karar sayılı ilamında yer alan 765 sayılı TCK’nin 503/1. maddesinde düzenlenen dolandırıcılık suçunun, 5237 sayılı TCK’nin 157/1. maddesinde düzenlenen dolandırıcılık suçuna karşılık geldiği ve hükümden sonra 02.12.2016 tarihinde yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu İle Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun’un 34. maddesi ile değişik CMK’nin 253/1. maddesi uyarınca, 5237 sayılı TCK’nin 157/1. maddesinde düzenlenen dolandırıcılık suçunun uzlaşma kapsamına alınması karşısında; 6763 sayılı Kanun’un 35. maddesi ile değişik CMK'nin 254. maddesi uyarınca aynı Kanun’un 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemi yerine getirildikten sonra, söz konusu ilam esas alınarak TCK'nin 58. maddesinin uygulanıp uygulanmayacağı hususlarının infaz aşamasında yeniden değerlendirilmesi, 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Toplanan deliller gerekçeli kararda gösterilip tartışılarak; sanığın suçunun sübutu kabul, oluşa uygun şekilde vasfı tayin edilmiş, cezayı artırıcı ve azaltıcı bir sebebin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik bulunmadığı anlaşılmış, sanık müdafiinin temyiz nedenleri yerinde görülmemiş olduğundan, hükmün istem gibi ONANMASINA, 17.10.2019 tarihinde oy birliğiyle karar verildi.
