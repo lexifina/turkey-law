@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2018/833 E. , 2019/12557 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması
+HÜKÜM : Beraat
+
+Gereği görüşülüp düşünüldü:
+Oluşa, mağdurun beyanına, sanığın savunmasına ve tüm dosya kapsamına göre; suç tarihinde mağdurun kullandığı ... nolu GSM hattının sanık ...'nun yetkilisi olduğu firma tarafından arandığı, sanığın mağdura Akbank A.Ş.'den aradığını, sigortasının yenilenmesi gerektiğini, aylık 24 TL ödeyeceğini, kabul etmemesi halinde 550 TL cayma cezası olduğunu söyleyerek mağdurun kredi kartı bilgilerini istediği, mağdurun da kredi kartı bilgilerini sanığa verdiği, sanığın mağdurun tekrar aranması üzerine işlemi kabul etmesi gerektiğini belirttiği, mağdurun da sanık ...'nun yetkilisi olduğu firmanın alt bayisi sanık ...'un yetkilisi olduğu ... isimli şirketçe kullanılan 444 24 18 nolu hattan arandığında işlemi kabul ettiğini beyan ettiği, bir müddet sonra hesabını kontrol ettiğinde kredi kartından 299 TL tutarında para çekildiği, herhangi bir sigorta yenilenmesi veya ürün tanıtım ve satışının gerçekleşmediği somut olayda; mağdurun Akbank Axess kredi kartı ile ilgili istenen tüm bilgileri sanık ...'nun yönlendirmesi ile sanık ...'un yetkilisi olduğu şirketin çalışanı tarafından hukuka aykırı olarak elde edildiğinin anlaşılması karşısında sanıkların eylemlerine uyan TCK.nın 245/1 maddesi uyarınca banka veya kredi kartlarının kötüye kullanılması suçundan mahkumiyetleri yerine, yeterli ve yasal olmayan gerekçeyle yazılı şekilde beraatlerine karar verilmesi,
+Yasaya aykırı, Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 17.10.2019 gününde oybirliğiyle karar verildi.
