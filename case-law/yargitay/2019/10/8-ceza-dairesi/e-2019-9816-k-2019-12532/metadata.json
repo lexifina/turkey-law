@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "8. Ceza Dairesi",
+  "chamber_as_listed": "8. Ceza Dairesi",
+  "esas_no": "2019/9816",
+  "karar_no": "2019/12532",
+  "decision_date": "2019-10-17",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=554584100",
+  "source_id": "554584100",
+  "source_sha256": "a28c57868d5ed912779acff2540554333fdeb13996eaa0268f505e754b1f0aed",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:554584100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
