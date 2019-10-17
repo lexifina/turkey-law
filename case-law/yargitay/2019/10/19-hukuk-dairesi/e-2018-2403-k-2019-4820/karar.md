@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2018/2403 E. , 2019/4820 K.
+
+"İçtihat Metni" Davacı ... İnşaat Dış Tic. Ltd. Şti. vek. Av. ... ile davalı ...Gıda ve Süt Ürünleri Paz. San. ve Tic. Ltd. Şti. vek. Av. ... arasında görülen dava hakkında İstanbul 8.Asliye Ticaret Mahkemesinden verilen 2015/126 esas ve 2015/838 karar sayılı ve 19/10/2015 tarihli hükmün onanmasına ilişkin Dairemizin 2016//15622 esas ve 2018/823 karar sayılı ve 21.02.2018 tarihli ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği görüşülüp düşünüldü.
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davacı vekilinin karar düzeltme isteminin REDDİNE, 17,70 -TL harç ve takdiren 384,00-TL. para cezasının karar düzeltme isteyen davacıdan alınarak Hazineye gelir kaydedilmesine, 17/10/2019 gününde oybirliğiyle karar verildi.
