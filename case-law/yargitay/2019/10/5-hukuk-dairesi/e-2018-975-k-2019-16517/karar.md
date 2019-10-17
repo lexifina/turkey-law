@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2018/975 E. , 2019/16517 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda; İlk Derece Mahkemesince (... 8. Asliye Hukuk Mahkemesi 2016/506 Esas–2017/24 Karar) davanın reddine ilişkin olarak verilen karara karşı, davacı vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesinin 5. Hukuk Dairesince esastan reddine dair hükmün duruşmalı olarak Yargıtay’ca incelenmesi davacı vekilince verilen dilekçe ile istenilmiş olmakla, duruşma için belirlenen 17/10/2019 günü taraf vekillerinin yüzlerine karşı duruşmaya başlanarak, sözlü açıklamaları da dinlendikten ve dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın reddine ilişkin olarak verilen karara karşı, davacı vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, davacı vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; dava konusu taşınmazın 17.02.1984 tarihinde Arsa Ofisi Genel Müdürlüğü tarafından kamulaştırıldığı, davalı adına çıkartılan ... 5. Noterliğince düzenlenen 74869 yevmiye numaralı kamulaştırma noter tebligatının davacının eşi... imzasına 21/07/1986 tarihinde tebliğ edildiği ve yapılan tebligatın usulüne uygun olduğu anlaşıldığından, 2942 sayılı Yasanın 14. maddesi hükümlerine göre 30 günlük hak düşürücü süre nedeniyle davanın reddine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, aleyhine temyiz olunan davalı idare yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 2.037,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 17/10/2019 gününde oybirliğiyle karar verildi.
