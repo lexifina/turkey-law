@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/3370 E. , 2019/10365 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : CMK'nın 231/11. maddesi gereği açıklanması ile; TCK'nın 179/3-2, 62/1, 53/1. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, TCK'nın 179/3-2, 62. maddeleri gereğince 5 ay hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tabi tutulmasına dair Erzurum 2. Asliye Ceza Mahkemesinin 14.04.2015 tarihli ve 2014/307 esas 2015/493 karar sayılı kararının 22.04.2015 tarihinde kesinleşmesine müteakip sanığın denetim süresi içinde 13.08.2015 tarihinde “Trafik güvenliğini tehlikeye sokma” suçunu işlediği ve Erzurum 2. Asliye Ceza Mahkemesinin 25.01.2016 tarihli, 2015/761 esas ve 2016/50 karar sayılı ilamı ile bu suçtan sanığın mahkumiyetine karar verildiği, hükmün 02.02.2016 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair kararını kapsayan dosya incelendi.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın kan testi yapılmadığına, bu nedenle mahkumiyet kararı verilmesinin usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 17.10.2019 tarihinde oybirliğiyle karar verildi.
