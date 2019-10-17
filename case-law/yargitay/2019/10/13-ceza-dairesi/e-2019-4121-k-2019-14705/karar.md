@@ -1,0 +1,11 @@
+13. Ceza Dairesi 2019/4121 E. , 2019/14705 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Suç tarihinde katılana ait evi kiralamak bahanesi ile yan komşuda bulunan giriş kapsının anahtarını alan sanığın mutfakta bulunan kombiyi çaldığı iddiasıyla hakkında açılan iş bu temyiz incelemesine konu davada; katılanın soruşturma aşamasında alınan beyanında, olay günü .... nolu hattan arayarak kendisini .... olarak tanıtan şahsın evi kiralamak istediğini ve bu şahısla evinde görüştüklerini, şahısın evi eşine de göstermek istediğini söyleyince evin anahtarını komşuya bıraktığını söylemiş olup, sanığa ait fotoğraflar emniyet görevlilerince katılana gösterildiğinde kendisinden evi kiralamak isteyen şahsın sanık olduğunu söyleyerek sanığı teşhis etmiş ise de aşamalardaki savunmalarında sanığın suçlamayı kabul etmemiş olduğunun anlaşılması karşısında; katılan ile sanığın mümkün olması halinde canlı olarak yüzleştirilmesi, bunun mümkün olmaması halinde ise sanığın teşhise elverişli fotoğraflarının temin edilerek katılana teşhis yaptırılması, [TELEFON] nolu hattın suç tarihinde kimin kullanımında olduğunun tespit edilmesi, gerektiğinde bu hattın suç tarihinde görüşme yaptığı kişilerin kimlik bilgileri tespit edilerek tanık sıfatıyla dinlenilmeleri ve sanığı tanıyıp tanımadıklarının sorulması sonucuna göre delillerin bir bütün halinde değerlendirilerek sanığın hukuki durumunun takdiri gerekirken, eksik inceleme ile yazılı şekilde mahkumiyetine karar verilmesi,
+Kabul ve uygulamaya göre de:
+Sanığın, katılanın evini kiralama bahanesi ile yan komşuda bulunan evin anahtarını alarak kapısını açmak suretiyle bahse konu dairenin mutfak bölümünde yer alan kombiyi çalmak şeklinde gerçekleşen eyleminin 5237 sayılı TCK'nun 142/2-d maddesinde tanımlanan "haksız yere elde bulundurulan anahtarla hırsızlık" suçunu oluşturduğu gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...’nün temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 1412 sayılı CMK' 326/son maddesi gereğince kazanılmış hakkının korunmasına 17.10.2019 tarihinde oy birliğiyle karar verildi.
