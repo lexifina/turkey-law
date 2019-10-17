@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2018/3276 E. , 2019/4821 K.
+
+"İçtihat Metni"Asıl ve birleşen dosyada davacı ... İnş. Oto Tek. İhr. İth. San. Tic. Ltd. Şti. vek. Av. ... ile asıl ve birleşen dosyada davalılar 1- ... İnş. Malz. Tic. A.Ş. vek. Av. ... 2- ... San. ve Tic. A.Ş. vek. Av. ... arasında görülen dava hakkında Karşıyaka Asliye Ticaret Mahkemesinden verilen 2014/350 esas ve 2015/450 karar sayılı ve 17.09.2015 tarihli hükmün onanmasına ilişkin Dairemizin 2016/14186 esas ve 2018/3462 karar sayılı ve 21.06.2018 tarihli ilamına karşı taraf vekillerince süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği görüşülüp düşünüldü.
+- KARAR -
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan taraf vekillerinin karar düzeltme isteminin REDDİNE, 17,70'er TL harç ve takdiren 384.00'er TL para cezalarının karar düzeltme isteyen taraflardan alınarak Hazineye gelir kaydedilmesine, 17/10/2019 gününde oybirliğiyle karar verildi.
