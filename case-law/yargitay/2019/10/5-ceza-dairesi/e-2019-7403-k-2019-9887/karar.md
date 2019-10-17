@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2019/7403 E. , 2019/9887 K.
+
+"İçtihat Metni"
+
+5607 sayılı Kanuna muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Mersin 1. Asliye Ceza Mahkemesiyle Viranşehir 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ... suçları yönünden şahsi, hukuki ve fiili irtibat bulunmakla birlikte Viranşehir 1. Asliye Ceza Mahkemesindeki dava dosyasının karara bağlanmış olması nedeniyle verilen birleştirme kararının fiilen konusuz kalması ve bu dosyadaki bilgi ve belgelerden de yararlanılarak ayrı yargılama yapılıp hüküm verme olanağının bulunması karşısında, Mersin 1. Asliye Ceza Mahkemesinin 2018/675 Esas sayılı davası ile Viranşehir 1. Asliye Ceza Mahkemesinin 2018/475 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, Mersin 1. Asliye Ceza Mahkemesinin 15/05/2019 gün ve 2018/675 E. 2019/353 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 17/10/2019 tarihinde oy birliğiyle karar verildi.
