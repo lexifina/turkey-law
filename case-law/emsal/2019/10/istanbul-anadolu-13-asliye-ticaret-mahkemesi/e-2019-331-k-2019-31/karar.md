@@ -1,0 +1,37 @@
+T.C. İstanbul Anadolu 13. ASLİYE TİCARET MAHKEMESİ
+
+GEREKÇELİ KARAR
+ESAS NO : 2019/331 Esas
+KARAR NO : 2019/31
+
+DAVA : Menfi Tespit (Abone Sözleşmesi)
+DAVA TARİHİ : 07/10/2019
+KARAR TARİHİ : 18/10/2019
+
+Mahkememizde görülmekte olan Menfi Tespit (Abone Sözleşmesi) davasının yapılan açık yargılaması sonunda dosya incelendi:
+GEREĞİ DÜŞÜNÜLDÜ /
+DAVA /TALEP ;
+Davacı vekilinin 07/10/2019 tarihinde sunmuş olduğu dava dilekçesinde özetle; müvekkilinin ------ olarak ----- lisanslı olarak internet servis sağlayıcılığı hizmeti verdiğini, 2018 yılında ------bölgesinde hizmet verecek olması sebebiyle ilk kez --------- devre başvurusu yaptığını, 14/02/2018 tarihinde ----------devresi almak için sözleşme imzaladığını, müvekkili şirketin ------ müşteri numarası ile ----- aboneliğine başladıktan kısa süre sonra davalı şirket müşteri temsilcileri ile yaşanan sorunlar nedeniyle, ------bölgesindeki bütün faaliyetlerini başka bir operatöre devir etme kararı aldığını, 21/05/2019 tarihinde abonelik devir formu ile ------------ devrettiğini, davalı şirketin müvekkilini borçlandırmak için düzenlediği; 30/06/2019 tarih 12.753,20.-TL bedelli, 31/07/2019 tarihli 12.479,30.-TL bedelli, 31/08/2019 tarihli 1.020,60.-TL bedelli 3 adet fatura içeriği nedeniyle davalı şirkete 26.253,10.-TL borçlu olmadığının tespitine, yargılama giderleri ve vekalet ücretinin davalı şirkete tahmiline hükmedilmesini talep ve dava etmiştir.
+CEVAP /TALEP : Dosya üzerinden yapılan inceleme sonucunda karar verildiğinden dosyada davalı tarafın cevap dilekçesi bulunmamaktadır.
+DEĞERLENDİRME VE SONUÇ:
+Dava, İcra İflas Kanununun 72. Maddesi uyarınca borçlu olmadığının tespiti istemine ilişkindir.
+6/12/2018 tarihli, 7155 sayılı Kanun'un 20. maddesiyle TTK'ye eklenen 5/A maddesi uyarınca, "(1) Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır."
+6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu' nun 18/A maddesi uyarınca, "(1) İlgili kanunlarda arabulucuya başvurulmuş olması dava şartı olarak kabul edilmiş ise arabuluculuk sürecine aşağıdaki hükümler uygulanır.
+(2) Davacı, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır. Bu zorunluluğa uyulmaması hâlinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir. İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir. Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir."
+Bu hukuki açıklamalar ışığında somut olaya bakıldığında; davacının istemi bir miktar paranın davalıya ödenmesinin engellenmesine ilişkindir.
+TTK'nin 5/A maddesine göre, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır.
+Bu nedenle, 6100 Sayılı Hukuk Muhakemeleri Kanununun 114(2) ve 115. maddeleri gereğince, dava açılmadan önce zorunlu arabulucuya başvurulmadan işbu davanın açılmış olduğu anlaşıldığından, davanın dava şartı yokluğu sebebiyle usulden reddine karar verilmesi gerektiği kanaat ve sonucuna varılmıştır.
+Her ne kadar, dava dilekçesinde de işaret edildiği üzere İstanbul BAM -----. Hukuk Dairesi'nin 21/03/2019 tarih, --- esas, ---- karar sayılı ilâmında "ticari dava niteliğindeki menfi tespit davalarının açılabilmesi için arabulucuya başvurma zorunluluğu bulunmadığı" yönünde görüş bildirilmiş ise de, Mahkememizce bu görüş paylaşılmamaktadır.
+Şöyle ki, menfi tespite konu olan asıl uyuşmazlığın temeli bir miktar para alacağına ilişkin anlaşmazlığa dayanmaktadır. 6102 Sayılı TTK''nin 5. maddesine eklenen 5/A maddesi de arabuluculuğa tabi ticari davaların bir miktar paranın ödenmesi olan alacak ve tazminat davaları olarak tanımlanmıştır. Bu nedenle, bu davaların türü itibariyle arabuluculuğa gidilmesi zorunludur. Bunu göre dava açılmadan önce zorunlu arabuluculuğa başvurulmuş olması 7155 sayılı Kanun'un 20. Maddesiyle TTK'ye eklenen 5/A ve HMK'nin 114/2. Madde1eri uyarınca dava şartıdır.
+Dava şartlarına ilişkin kurallar kamu düzenindendir. “Mahkeme, dava şartlarının mevcut olup olmadığını, davanın her aşamasında kendiliğinden araştırır. Taraflar da dava şartı noksanlığını her zaman ileri sürebilirler”(HMK115.md.). Yasada açıkça dava şartlarının her aşamada mahkemece kendiliğinden araştırılacağı düzenlendiğinden ve 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A maddesinin 2. Bendinin son cümlesi uyarınca "arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilmesi" gerekmektedir.
+6100 sayılı HMK'nın 137, 138 ve 140. maddedeki ön inceleme aşamasında dava şartlarının inceleneceğine dair düzenlemeler, henüz incelenmemiş ise tahkikata geçilmeden önce dava şartlarının incelenmesi zorunluluğunu belirtmektedir. Bu hükümler her aşamada dava şartlarının incelenebileceğine dair 115. madde düzenlemesine inceleme zamanı bakımından en erken zaman olarak sınır çizen bir düzenleme olmayıp incelemenin en geç ne zaman yapılması gerektiğini göstermektedir.
+6100 sayılı HMK.nın 30. Maddesine göre Hakim lüzumsuz masraf yapılmamasını sağlamakla yükümlüdür.
+6100 sayılı HMK.nın 138. madde ile öncelikle dava şartları ile ilk itirazlar hakkında dosya üzerinden karar verileceği hükme bağlanmıştır.
+6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A maddesinin 2. Bendinin son cümlesi uyarınca davanın, dava şartı yokluğu nedeniyle bir an önce sonlandırılmasının davacı tarafın da lehine olduğu değerlendilmiştir.
+Yukarıda yapılan açıklamalar ve gösterilen yasal düzenlemeler uyarınca TTK'nin 5/A, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A maddesinin 2. Bendinin son cümlesi, HMK'nin 114/(2) ve 115. Maddeleri uyarınca davanın dava şartı yokluğu nedeniyle usulden reddine karar vermek gerekmiş, aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM : Gerekçesi yukarıda açıklandığı üzere ;
+1--Davanın, TTK'nin 5/A, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A maddesinin 2. Bendinin son cümlesi uyarınca 'arabulucuya başvurulmadan dava açılması nedeniyle' 6100 sayılı HMK'nin 114/(2) ve 115. Maddelerine göre dava şartı yokluğundan USULDEN REDDİNE,
+2-Yapılan yargılama giderlerinin davacı üzerinde bırakılmasına,
+3-Harçlar Kanunu gereğince alınması gereken 44.40 TL harcın davacı tarafından yatırılan peşin harçtan mahsubuyla fazla yatan 403,94-TL Harcın karar kesinleştiğinde ve talep halinde davacıya iadesine,
+4-6100 sayılı HMK'nın 333.maddesine göre hükmün kesinleşmesinden sonra kullanılmayan gider/delil avansının yatırana iadesine ve bu konuda Hukuk Muhakemeleri Kanunu Yönetmeliğinin 47/1 maddesi gereğince Yazı İşleri Müdürü tarafından re'sen işlem yapılmasına,
+Dair, tarafların yokluğunda dosya üzerinde yapılan inceleme sonucu gerekçeli kararın tebliğinden itibaren 2 hafta içerisinde mahkememize verilecek dilekçe ile İstanbul Bölge Adliye Mahkemesinde İstinaf Kanun yolu açık olmak üzere karar verilmiştir.
