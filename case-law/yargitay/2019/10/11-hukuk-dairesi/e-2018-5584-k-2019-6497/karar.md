@@ -1,0 +1,17 @@
+11. Hukuk Dairesi 2018/5584 E. , 2019/6497 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA BÖLGE ADLİYE MAHKEMESİ 20. HUKUK DAİRESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Ankara 4. Fikri ve Sınaî Haklar Hukuk Mahkemesince verilen 27/09/2017 tarih ve 2016/336 E. - 2017/319 K. sayılı kararın davacı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin esastan reddine dair Ankara Bölge Adliye Mahkemesi 20. Hukuk Dairesi'nce verilen 21/09/2018 tarih ve 2018/230 E. - 2018/929 K. sayılı kararın Yargıtay'ca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin 2000/12156 sayılı, “Diva” ve 2006/35773 sayılı “Jewellery Diva” ibareli markaların sahibi olduğunu, davalı şahıslarca yapılan 2014/92064 sayılı, "şekil+DİVYA -NATURAL GEMSTONES-" ibareli marka başvurusuna, iltibas, tanınmışlık, kötü niyet, önceye dayalı hak sahipliği ve 556 sayılı KHK’nın 8/5. maddesine dayalı olarak yaptıkları itirazın nihai olarak TPMK YİDK tarafından reddedildiğini ileri sürerek, davaya konu YİDK kararının iptalini ve başvuruya konu markanın hükümsüz kılınarak sicilden terkinini istemiştir.
+Davalı Türk Patent ve Marka Kurumu vekili, müvekkili Kurum kararının usul ve yasaya uygun bulunduğunu savunarak, davanın reddine karar verilmesini istemiştir.
+Davalı gerçek kişiler savunmada bulunmamıştır.
+İlk derece mahkemesince, iddia, savunma ve bilirkişi raporu doğrultusunda, davacının "diva" markaları ile davalının "şekil+DİVYA -NATURAL GEMSTONES-" ibareli başvurusu arasında biçim, düzenleme ve tertip tarzı itibariyle görsel, sesçil ve anlamsal olarak, ortalama tüketicileri iltibasa düşürecek derecede bir benzerlik bulunmadığı, eskiye dayalı kullanım iddiası yönünden taraf markaları benzer bulunmadığından 556 sayılı ./..
+KHK.'nın 8/3 maddesi ve yine aynı nedenle 556 sayılı KHK.'nın 8/4 maddesi koşullarının oluşmadığı, davacının ticaret unvanının çekirdek unsurunun "DİVA" ibaresinden oluştuğu, davalının "DİVYA" ibareli markası ile benzer olmadığından, 556 sayılı KHK.'nın 8/5 maddesi koşullarının da oluşmadığı, kötü niyetin ispat olunmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Karara karşı davacı vekilince istinaf kanun yoluna başvurulmuştur.
+İstinaf mahkemesince yapılan yargılama sonucunda, mahkeme kararının usul ve yasaya uygun olduğu gerekçesiyle, davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kuralları gözetildiğinde İlk Derece Mahkemesince verilen kararda bir isabetsizlik olmadığının anlaşılmasına göre yapılan istinaf başvurusunun HMK'nın 353/b-1 maddesi uyarınca Bölge Adliye Mahkemesince esastan reddine ilişkin kararın usul ve yasaya uygun olduğu kanısına varıldığından Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının Bölge Adliye Mahkemesine gönderilmesine, aşağıda yazılı bakiye 8,50 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 21/10/2019 tarihinde kesin olarak oybirliğiyle karar verildi.
