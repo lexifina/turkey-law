@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2019/7522 E. , 2019/9932 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Isparta 1. Ağır Ceza Mahkemesiyle İstanbul Anadolu 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında olayları ve suç tarihlerine göre mağdurları bakımından fiili irtibat bulunmadığı anlaşılmakla; davaların birlikte yürütülmesinde yarar görülmediğinden Isparta 1. Ağır Ceza Mahkemesinin 2019/208 Esas sayılı davası ile İstanbul Anadolu 4. Ağır Ceza Mahkemesinin 2018/463 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Isparta 1. Ağır Ceza Mahkemesinin 2019/208 Esas 2019/306 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 21/10/2019 tarihinde oybirliğiyle karar verildi.
