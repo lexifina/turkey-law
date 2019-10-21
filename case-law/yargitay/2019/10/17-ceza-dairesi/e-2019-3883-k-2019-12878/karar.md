@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2019/3883 E. , 2019/12878 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Sanık ... hakkında hırsızlık suçundan yapılan yargılama sonucunda Adana 7. Asliye Ceza Mahkemesinin 13/03/2012 tarihli, 2011/729 Esas ve 2012/243 Karar sayılı kararı ile mahkumiyetine karar verildiği, Yargıtay Yüksek 13. Ceza Dairesi tarafından 05.05.2014 tarih, 2013/10448 Esas ve 2014/16038 Karar sayılı kararı ile eyleminin TCK'nun 165. maddesinde düzenlenen suç eşyasının satın alınması veya kabul edilmesi suçunu oluşturup oluşturmadığının karar yerinde tartışmasız bırakılması gerekçesiyle hükmün bozulmasına karar verildiği, yerel mahkeme tarafından bozmaya uyularak, sanığın hırsızlık suçundan beraatine karar verildiği ve üzerine atılı suç eşyasının satın alınması veya kabul edilmesi suçundan suç duyurusunda bulunulduğu, Adana 4. Asliye Ceza Mahkemesinin 13/05/2015 tarihli, 2014/828 Esas ve 2015/267 Karar sayılı kararı ile sanığın suç eşyasının satın alınması veya kabul edilmesi suçundan mahkumiyetine karar verildiğinin anlaşıldığı,
+İddianamedeki nitelendirmeye, sevke, temyizin kapsamına, incelemenin daha önceden Yargıtay Yüksek 13. Ceza Dairesi tarafından yapılmasına ve inceleme sonucunda Yargıtay Yüksek 13. Ceza Dairesinin 05.05.2014 tarih, 2013/10448 Esas ve 2014/16038 Karar sayılı ilamı ile hükmün bozulmasına karar verildiğinin anlaşılması ve dosyanın incelemeyi yapan dairece neticelendirilmesinin gerekmesi sebepleriyle, işin incelenmesi Yargıtay Yüksek 13. Ceza Dairesinin görevine girdiğinden Dairemizin GÖREVSİZLİĞİNE, dosyanın 13. Ceza Dairesine GÖNDERİLMESİNE, 21.10.2019 tarihinde oy birliğiyle karar verildi.
