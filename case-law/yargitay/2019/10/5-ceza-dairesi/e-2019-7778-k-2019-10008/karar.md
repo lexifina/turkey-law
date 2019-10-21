@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2019/7778 E. , 2019/10008 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma ve tehlikeli maddeleri izinsiz olarak bulundurma suçlarından sanık ...'ın yapılan yargılama sırasında; Mersin 2. Ağır Ceza Mahkemesiyle İstanbul 22. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında olayları ve suç tarihleri yönünden hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, Mersin 2. Ağır Ceza Mahkemesinin 2015/504 Esas sayılı dava dosyası ile İstanbul 22. Ağır Ceza Mahkemesinin 2018/258 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, İstanbul 22. Ağır Ceza Mahkemesinin 19/06/2019 gün 2018/258 E. 2019/210 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 21/10/2019 tarihinde oy birliğiyle karar verildi.
