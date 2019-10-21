@@ -1,0 +1,4 @@
+10. Ceza Dairesi 2019/2000 E. , 2019/6527 K.
+
+"İçtihat Metni"Adalet Bakanlığının, 02/05/2019 tarihli yazısı ile kullanmak için uyuşturucu madde bulundurma suçundan sanık ...’ın mahkûmiyetine dair İzmir 14. Asliye Ceza Mahkemesinin 04/12/2018 tarihli ve 2018/817 esas, 2018/1221 sayılı kararının kanun yararına bozulmasına yönelik talebi üzerine, Yargıtay Cumhuriyet Başsavcılığınca 20/05/2019 tarihli yazı ekinde dosyanın Dairemize gönderildiği anlaşılmış ise de,
+UYAP sisteminde sanık “...” hakkındaki “İzmir 4. Asliye Ceza Mahkemesinin 07/02/2019 tarihli ve 2018/817 esas, 2019/103 sayılı kararı”nı kapsayan dosyanın bulunduğu anlaşıldığından, kanun yararına bozulması istenilen “İzmir 14. Asliye Ceza Mahkemesinin 04/12/2018 tarihli ve 2018/817 esas, 2018/1221 sayılı kararı”nı kapsayan dosyanın UYAP üzerinden gönderilmesi için, dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 21.10.2019 tarihinde oybirliğiyle karar verildi.
