@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/12327 E. , 2019/6545 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro Müdürlüğü'nce 3402 sayılı Kadastro Kanunu'nun 41. maddesi uyarınca re'sen yapılan düzeltme işlemi sırasında, ... İlçesi ... Mahallesi çalışma alanında bulunan ve tapuda ... adına kayıtlı olan 165 ve 166 parsel sayılı sırasıyla 58.400,00 ve 38.800,00 metrekare yüzölçümündeki taşınmazlar, sırasıyla 36.865,00 ve 28.409,00 metrekare yüzölçümlü olarak belirlenerek tapu kaydında düzeltme yapılmasına karar verilmiştir. Davacı ..., düzeltme işlemi sırasında kendisine ait taşınmazın yüzölçümünün eksildiği ve eksikliğin davalılara ait taşınmazdan kaynaklandığı iddiasına dayanarak Ankara 1. Sulh Hukuk Mahkemesine dava açmış ve Ankara 1. Sulh Hukuk Mahkemesince verilen görevsizlik kararı sonrası dosyanın gönderildiği Ankara 4. Asliye Hukuk Mahkemesi tarafından karşı görevsizlik kararı verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere göre, yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 21.10.2019 gününde oybirliği ile karar verildi.
