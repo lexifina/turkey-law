@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/144 E. , 2019/4026 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-... 2-..., birleşen 2016/520 esas sayılı davada davacı ... ile davalı ... arasındaki davadan dolayı ... 24. Asliye Hukuk Hakimliğince verilen 25.05.2017 gün ve 2016/259-2017/188 sayılı hükmü onayan Dairemizin 05.11.2018 gün ve 2018/3818-4273 sayılı ilamı aleyhinde asıl dosya davalısı ... ile birleşen dosya davalısı ... tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre asıl dosya davalısı ... ile birleşen dosya davalısı ...'ın HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE, fazla alınan karar düzeltme peşin harcının istek halinde karar düzeltme isteyen asıl dosya davalısı ... ile birleşen dosya davalısı ...'a geri verilmesine, 21.10.2019 gününde oybirliğiyle karar verildi.
