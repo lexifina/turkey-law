@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2017/4703 E. , 2019/7708 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... arasındaki dava hakkında Ankara 5. İş Mahkemesinden verilen 04/05/2017 günlü ve 2014/1898-2017/189 sayılı karara karşı davalı Kurum avukatı tarafından istinaf yoluna başvurulması üzerine Ankara Bölge Adliye Mahkemesi 11. Hukuk Dairesinin 11/07/2017 gün ve 2017/1255 E. - 2017/1285 K. sayılı hükmü ile istinaf isteminin esastan reddine ilişkin kararın temyizen incelenmesi davalı Kurum avukatı tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+06.03.2007 - 01.09.2013 tarihine kadar ödenen primlere ilişkin hizmet cetveli celp edilerek ve 01.10.2008 sonrası nasıl bir değerlendirme yapıldığı hususu ayrıca sorularak yazı cevabı dosya içine konulduktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının noksanlıklar giderildikten sonra incelenmesine, 21/10/2019 gününde oybirliğiyle karar verildi.
