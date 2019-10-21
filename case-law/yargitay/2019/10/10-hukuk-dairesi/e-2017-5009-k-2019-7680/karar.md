@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2017/5009 E. , 2019/7680 K.
+
+"İçtihat Metni"Mahkemesi : Ankara Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+No : 2017/1100-2017/1096
+Mahkemesi : Sivas 1. İş Mahkemesi
+No : 2015/732-2017/154
+
+Dava, rücuan tazminat istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalı vekili tarafından istinaf yoluna başvurulması üzerine, Ankara Bölge Adliye Mahkemesi 10. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+Ankara Bölge Adliye Mahkemesi 10. Hukuk Dairesince verilen kararın, davalı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davalıdan alınmasına, dosyanın kararı veren İlk Derece Mahkemesine gönderilmesine, 21.10.2019 gününde oybirliğiyle karar verildi.
