@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2019/1728 E. , 2019/4776 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 31/08/2010 gününde verilen dilekçe ile haksız eylem nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın açılmamış sayılmasına dair verilen 03/04/2019 günlü kararın Yargıtayca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosya kapsamından, davacı asıl ...'nın 05/11/2017 tarihinde vefat ettiği, karar tarihi olan 03/04/2019 tarihi itibariyle ölü olduğu anlaşılmaktadır. Gerekçeli karar ve davalının temyiz başvuru dilekçesi, davacı adına Avukat ...'e tebliğ edilmiştir. Davacı asılın öldüğü tarihte yürürlükte bulunan 6098 sayılı Türk Borçlar Kanunu'nun 513. maddesi uyarınca; kural olarak, ölüm halinde vekâlet ilişkisi sona erer. Şu durumda; davacı asıl ...'nın mirasçılarına gerekçeli kararın ve davalının temyiz başvuru dilekçesinin usulüne uygun tebliği ile yasal temyiz süresi beklendikten sonra gönderilmek üzere dosyanın geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan şekilde işlem yapılıp eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 21/10/2019 gününde oy birliğiyle karar verildi.
