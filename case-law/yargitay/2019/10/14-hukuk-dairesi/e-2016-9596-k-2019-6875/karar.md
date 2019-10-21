@@ -1,0 +1,22 @@
+14. Hukuk Dairesi 2016/9596 E. , 2019/6875 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 05.10.2015 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 24.03.2016 günlü hükmün Yargıtayca incelenmesi davalılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+
+Dava, İcra ve İflas Kanunu'nun 121. maddesi uyarınca yetki belgesine istinaden alacaklı tarafından açılan ortaklığın giderilmesi isteğine ilişkindir.
+Davacı vekili, ...İcra Müdürlüğünün 2014/20790 Esas sayılı dosyası üzerinden davalı ... aleyhine icra takibi başlattıklarını, .... Mahallesi 27744 ada 2 sayılı parsel 12 No'lu bağımsız bölümdeki taşınmazda davalı ... hissesi üzerine haciz koyduklarını, ... 15. İcra Hukuk Mahkemesinin 2015/405-381 Esas ve Karar sayılı ilamı ile taşınmaz hakkında ortaklığın giderilmesi davası açmak için kendilerine yetki verildiğini, bu nedenle dava konusu taşınmazlar üzerindeki ortaklığın satış suretiyle giderilmesine karar verilmesini talep etmiştir.
+Davalılar, davanın reddini savunmuşlardır.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, davalılar vekili temyiz etmiştir.
+1- Yapılan yargılamaya, toplanan delillere ve tüm dosya içeriğine göre davalılar vekilinin aşağıdaki (2) numaralı bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Borçlunun elbirliği halinde ortak olduğu taşınmazlarda borçlu ortağın alacaklısı İcra Hakimliğinden İcra İflas Kanununun 121. maddesine göre alacağı yetki belgesine dayanarak borçlunun ortağı olduğu taşınmaz için ortaklığın giderilmesi davası açabilir. Bunun için icra hakiminden yetki belgesi alınması zorunludur. İcra hakiminden yetki belgesi almadan doğrudan doğruya veya yetkisi olmayan icra müdürünün verdiği yetki belgesine dayanılarak dava açılması halinde dava hemen reddedilmeyip davacı tarafa icra hakiminden yetki belgesi almak üzere süre verilmelidir.
+İcra mahkemesinden alınan yetkiye dayalı olarak açılan davalarda kural olarak borçlu ortağın mülkiyet hakkının elbirliği mülkiyetine konu olması gerekir.
+Paylı mülkiyete konu taşınmazlarda borçlunun payı alacaklı tarafından doğrudan haczedilebileceğinden davacı tarafın bu davanın açılmasında hukuki yararı yoktur.
+Paydaşlığın (ortaklığın) giderilmesi davaları, paylı mülkiyet veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan, iki taraflı, tarafları için benzer sonuçlar doğuran davalardır.
+5578 sayılı Kanunla değiştirilen 5403 sayılı Toprak Koruma ve Arazi Kullanımı Kanununun 8. maddesi gereğince bölünemez büyüklükteki tarım arazilerinin mirasa konu olmaları ve üzerlerinde her ne sebeple gerçekleşmiş olursa olsun birlikte mülkiyetin mevcut olması durumunda bu arazilerin ifraz edilemeyeceği, payların 3. şahıslara satılamayacağı, devredilemeyeceği hükmü mevcutken, 5403 sayılı Kanunun 8. maddesinde 30.04.2014 tarihli ve 6537 sayılı Kanunun 4. maddesi ile yapılan ve 15.05.2014 tarihinde yürürlüğe giren değişiklikle "Tarım arazileri Bakanlıkça belirlenen büyüklüklerin altında ifraz edilemez, hisselendirilemez. Hazine taşınmazlarının satış işlemleri hariç olmak üzere pay ve paydaş adedi artırılamaz...." şeklinde düzenleme yapıldığından artık asgari tarımsal arazi büyüklüklerinin altındaki arazilerde de payın üçüncü şahıslara satışı ve devri mümkün hale gelmiştir.
+Bu durum kanun değişikliğinden kaynaklığından usuli kazanılmış hak da oluşturmaz.
+Somut olaya gelince, dosyadaki mevcut tapu kayıtlarına göre, dava konusu 27744 ada 2 sayılı parsel 12 No'lu bağımsız bölüm niteliğindeki taşınmazda borçlu davalı ...'in elbirliği mülkiyetindeki payı mahkemece karar verilmesinden önce 13.01.2016 tarihinde sona erdiği paylı (müşterek) mülkiyete dönüştüğü gözetilerek davacının hukuki yararı kalmadığından davanın reddine karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru görülmemiş, hükmün bu nedenle de bozulması gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, (2) numaralı bent uyarınca davalının temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 21.10.2019 tarihinde oybirliğiyle karar verildi.
