@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/18233 E. , 2019/6501 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Davacı ..., ... İlçesi ... Köyü çalışma alanında bulunan ve kadastro sırasında yol olarak tespit harici bırakılan taşınmaz hakkında, kazandırıcı zamanaşımı zilyetliğine dayanarak tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, ... İlçesi ... Köyü ... ada 59 parsel sayılı taşınmazın tapu kaydının iptali ile fen bilirkişisinin krokisinde (B) harfi ile gösterilen 11,85 metrekarelik taşınmazın tescilli vasfı ile davacı adına kayıtlı ... ada 59 parsel ile tevhid edilerek 352 adanın son parsel numarasını takip eden parsel numarası ile tescilli vasfı ile davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı ... vekili ve davacı ... vekili tarafından temyiz edilmiştir.
+Dava, tapusuz taşınmazın tescili istemine ilişkindir. Kadastroca tescil harici bırakılan yerler için açılan tescil davalarında 4721 sayılı TMK'nın 713/4. ve 5. fıkraları gereğince gerekli ilanlar yapılmalı ondan sonra işin esasına ilişkin bir hüküm kurulmalıdır. Mahkemece belirtilen şekilde yasal ilanlar yapılmadan davanın esası hakkında karar verilmiş olması isabetsiz olup, temyiz itirazları açıklanan nedenlerle yerinde bulunduğundan kabulüyle hükmün BOZULMASINA, bozma nedenine göre sair yönlerin incelenmesine şimdilik yer olmadığına, peşin yatırılan temyiz karar harcının talep halinde temyiz eden davacıya iadesine, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere,
+21.10.2019 gününde oybirliğiyle karar verildi.
