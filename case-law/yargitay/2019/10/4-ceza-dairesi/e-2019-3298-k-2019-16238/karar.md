@@ -1,0 +1,12 @@
+4. Ceza Dairesi 2019/3298 E. , 2019/16238 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+CMK'nın 253. maddesinin dördüncü fıkrasında, büro tarafından görevlendirilen uzlaştırmacının, şüpheli ile mağdur veya suçtan zarar görene uzlaşma teklifinde bulunacağı, uzlaştırmacının, uzlaşma teklifini açıklamalı tebligat veya istinabe yoluyla da yapabileceği düzenlenmiş, şüpheli, mağdur veya suçtan zarar görenin, kendisine uzlaşma teklifinde bulunulduktan itibaren üç gün içinde kararını bildirmediği takdirde teklifi reddetmiş sayılacağı belirtilmiştir. Eğer uzlaştırmacı taraflara ulaşamamış ise ancak açıklamalı tebligat veya istinabe yoluyla uzlaşma teklifinde bulunabilecektir. Uzlaştırmacının tarafların bulunduğu yerdeki uzlaştırma bürosuna talimat yazma hak ve yetkisi bulunmamaktadır. Uzlaştırmanın yargı işlemi niteliğinde olduğu nazara alındığında anılan fıkrada sözü edilen açıklamalı tebligat, kazai mercilerce yapılacak tebligatı düzenleyen 7201 sayılı Tebligat Kanunu hükümlerine göre yapılacak olan tebligattır ve normal posta yoluyla bu işlem gerçekleştirilemeyecektir. Açıklamalı tebligat ya da istinabe işlemi ancak uzlaştırmacıya görev veren uzlaştırma bürosu aracılığıyla yerine getirilebilecektir.
+Bu açıklamalar karşısında, uzlaşma teklif formlarının katılanın adresinden iade olduğu anlaşıldığından, uzlaşma teklifinin katılanın yeni mernis adresleri tespiti ve cezaevinde olup olmadığı husuları da araştırılmak suretiyle, gerektiğinde 7201 sayılı tebligat Kanunun 21.maddesi de gözetilerek yöntemince tebligat yapılması gerektiği, gözetilmeden yargılamaya devamla sanığın mahkumiyetine hükmolunması,
+Kanuna aykırı ve sanık ...'in temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin HÜKÜMLERİN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 21/10/2019 tarihinde oybirliğiyle karar verildi.
