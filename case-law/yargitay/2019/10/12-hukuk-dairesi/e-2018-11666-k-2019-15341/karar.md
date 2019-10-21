@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2018/11666 E. , 2019/15341 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 18. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki şikayetçiler tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Şikayetçi 3. Kişi ... ve borçlunun, borçlunun sair itiraz ve şikayetleriyle birlikte taşınmaza konulan haczin kaldırılması istemi ile icra mahkemesine başvurduğu, mahkemece şikayetlerin reddine karar verildiği, iş bu karar aleyhine istinaf yoluna başvurulması üzerine, Bölge Adliye Mahkemesi'nce şikayetçi 3. Kişi ...'in istinaf başvuru dilekçesinin İİK'nun 363 ve 365. maddeleri gereğince kesin olarak reddine, borçlunun istinaf başvurusunun kısmen kabulü ile kararın kaldırılmasına karar verildiği görülmektedir.
+Şikayetçi 3. Kişi yönünden uyuşmazlık, İİK'nun 106 – 110 maddeleri gereğince hacizlerin kaldırılmasına ilişkin ise de, şikayetçi 3. kişi olup, ilk derece mahkemesi kararının kesin nitelikte olmadığı anlaşılmaktadır.
+O halde, Bölge Adliye Mahkemesince işin esasının incelenerek, oluşacak sonuca göre karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsiz olup, kararın belirtilen nedenle bozulması gerekmiştir.
+SONUÇ : Şikayetçilerin temyiz isteminin kabulü ile Ankara Bölge Adliye Mahkemesi 18. Hukuk Dairesi'nin 19.04.2018 tarih ve 2018/3 Esas 2018/892 Karar sayılı kararının yukarıda yazılı nedenlerle BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, dosyanın kararı veren Bölge Adliye Mahkemesine gönderilmesine, 21/10/2019 gününde oy birliğiyle karar verildi.
