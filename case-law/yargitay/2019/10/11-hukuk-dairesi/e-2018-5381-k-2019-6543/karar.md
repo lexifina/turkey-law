@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2018/5381 E. , 2019/6543 K.
+
+"İçtihat Metni"MAHKEMESİ : GAZİANTEP BÖLGE ADLİYE MAHKEMESİ 11. HUKUK DAİRESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Kahramanmaraş 3. Asliye Hukuk Mahkemesince verilen 11/04/2018 tarih ve 2016/49 E- 2018/360 K. sayılı kararın davalı şirket temsilcisi ve ihbar olunan SGK vekili tarafından istinaf edilmesi üzerine, istinaf isteminin süre yönünden reddine dair Gaziantep Bölge Adliye Mahkemesi 11. Hukuk Dairesi'nce verilen 26/09/2018 tarih ve 2018/1658 E- 2018/1222 K. sayılı kararın Yargıtay'ca incelenmesi davalı şirket temsilcisi tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin, davalı şirkette, hiç bir zaman şirket ortağı ve yönetim kurulu üyesi olmadığı halde, kendisinin sahte imzalarla şirket ortağı ve yönetim kurulu üyesi yapıldığını, bu durumu müvekkilinin şirketin vergi borçları için tebligat yapıldığında öğrendiğini ileri sürerek davalı şirketin ortağı ve yönetim kurulu üyesi olmadığının tespitine, davalı şirket ortağı ve yönetim kurulu üyeliğine ilişkin işlemlerin yok hükmünde olduğunun tespitine karar verilmesini talep etmiştir.
+Davalı şirket temsilcisi aşamalarda davanını reddini savunmuştur.
+Mahkemece; tüm dosya kapsamına göre, dava konusu olağanüstü genel kurul kararındaki ve hazirun listesindeki imzaların davacı ...’ın eli ürünü olmadığı, davacının şirket ortağı ve yönetim kurulu üyesi yapıldığını kendisine gelen ödeme emri ile öğrendiği gerekçesiyle davanın kabulüne davacının şirket ortağı ve yönetim kurulu üyesi olmadığının tespiti ile davacı yönünden şirket ortağı ve yönetim kurulu üyeliğine ilişkin genel kurul kararının yok hükmünde sayılmasına karar verilmiştir.
+Karara karşı davalı şirket temsilcisi ve ihbar olunan SGK vekili tarafından istinaf yoluna başvurulmuştur.
+Gaziantep Bölge Adliye Mahkemesince, tüm dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebeplerine göre davalı şirket temsilcisi ve ihbar olunan SGK vekilinin istinaf başvurularının süre yönünden reddine karar verilmiştir.
+Bölge Adliye Mahkemesi kararı, davalı şirket temsilcisi tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı gerektirici sebepler ile HMK'nın 352/1. maddesi uyarınca istinaf isteminin süresinde yapılmadığı yönündeki tespitin usul ve yasaya uygun olmasına göre Bölge Adliye Mahkemesi kararının onanması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı şirket temsilcisinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan Bölge Adliye Mahkemesi kararının ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının Bölge Adliye Mahkemesine gönderilmesine, aşağıda yazılı bakiye 8,50 TL temyiz ilam harcının temyiz eden davalı şirketten alınmasına, 21/10/2019 tarihinde kesin olarak oybirliği ile karar verildi.
