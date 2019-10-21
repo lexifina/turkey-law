@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2015/6524 E. , 2019/9923 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tefecilik
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+TCK'nın 241. maddesinde tanımlanan tefecilik suçunun oluşabilmesi için kazanç elde etmek amacıyla başkasına ödünç para verilmesinin yeterli oluşu, ayrıca birden fazla kişiye sistemli olarak faiz karşılığı ödünç para verilmesinin suçun unsuru olarak aranmaması ve aralarında yakın akrabalık bağı veya iş ilişkisi bulunmayan kişiler arasında günün ekonomik koşulları nazara alındığında yüksek sayılabilecek miktarda paranın karşılıksız verilmesinin hayatın olağan akışına uygun olmaması, bu bağlamda maddi gerçeğin tereddüde yer bırakmayacak şekilde ortaya çıkarılması ve suç tarihinin tespiti açısından, sanık ve suçtan zarar görenin yeniden beyanlarına başvurularak, paraların alındığı tarihler ve miktarları ayrıntılı olarak sorularak, beyanlar arasındaki çelişkiler giderilmek suretiyle suç tarihinin kesin olarak saptanmasından, icra dairelerinden sanığın alacaklı olduğu icra dosyalarının sorulup, var ise aslı veya onaylı suretleri getirtilip borçlu gözüken kişilerin faiz karşılığı sanıktan ödünç para alıp almadıkları konusunda tanıklıklarına müracaat edilmesinden, dosya içerisindeki 02/05/2011 tarihli ibranamede imzası bulunan ...'nın usulüne uygun olarak beyanının alınmasından, diğer tanıklar ..., ... ve ...'ın ise söz konusu ibranamede geçen "...faize vermiş olduğum..." ibaresi hususunda yeniden dinlenilmelerinden sonra sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik inceleme ve yetersiz gerekçeyle yazılı şekilde beraat hükmü kurulması,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA 21/10/2019 tarihinde oy birliğiyle karar verildi.
