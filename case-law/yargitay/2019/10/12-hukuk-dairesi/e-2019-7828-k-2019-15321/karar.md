@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2019/7828 E. , 2019/15321 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Şikayete konu olan icra takibinde itirazın iptali davası açılmış olması ancak bu davada kararın hangi tarihte kesinleşmiş olduğunun ve itirazın iptaline yönelik kararın kesinleşme şerhli bir örneğinin dosya kapsamında bulunmadığının anlaşılması karşısında,
+Yukarıda belirtilen eksikliğin giderilmesinden sonra dosyanın incelenmek üzere Dairemize gönderilmesi için Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 21/10/2019 tarihinde oybirliğiyle karar verildi.
