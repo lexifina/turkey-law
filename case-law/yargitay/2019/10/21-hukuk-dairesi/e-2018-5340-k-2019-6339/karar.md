@@ -1,0 +1,6 @@
+21. Hukuk Dairesi 2018/5340 E. , 2019/6339 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+... Valiliği İl Dernekler Müdürlüğü’nün 20.06.2017 tarihli yazısında,Etibank ... Alüminyum Spor Kulübü Derneği ismi ile faaliyetine başlayan derneğin, 22.04.1998 tarihinde yapılan olağan genel kurulda ismini ... olarak değiştirerek ... Mahallesi ... sokak No: .../... .../... adresinde faaliyetine devam ettiğinin belirtildiği, davacı vekilinin talebi üzerine dernek yetkilisi sıfatıyla tebligat yapılan ...’ün mahkemeye verdiği 15.11.2017 havale tarihli dilekçesinde, spor kulübünün yetkilisi olmadığı gibi, tebligat yapılan ... mahalle Ordinaryus Prof. ... Cad.No: .../... .../... adresinin de derneğe ait adres olmayıp, şahsının adresi olduğunu beyan ettiği, davalı ...’ne gerekçeli kararın Tebligat Kanunu 35.maddesine göre tebliğ edildiği, ancak tebligat adresinin ...’e ait adres olduğu anlaşılmaktadır.
+Davalı işveren ...’nin tüzel kişiliğinin sona erip ermediği araştırılarak ve derneğin tüzel kişiliği sona ermemiş ise gerekçeli karar derneğin ... Valiliği Dernekler Müdürlüğü tarafından bildirilecek adresine yöntemince tebliğ edilerek, temyiz süresi geçtikten sonra ve gerektiğinde HMK 366. maddesindeki prosedür işletildikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 21/10/2019 gününde oybirliğiyle karar verildi.
