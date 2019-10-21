@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/8143 E. , 2019/10210 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Resmi belgede sahtecilik suçundan TCK 204/1, 62, 53 maddeleri gereğince mahkumiyet,
+Nitelikli dolandırıcılık suçundan TCK 158/1-f-son, 62, 52, 53 maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın mahkumiyetine ilişkin hükümler sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, toptan meyve alım satım işi ile katılanın ise çiftçilik işi ile uğraştığı, sanığın incir ve kestane almak amacıyla katılanın ikamet ettiği köye geldiği, alışveriş için özellikle pazar gününü seçerek, 17.400 TL bedelli Garanti Bankası ... şubesine ait keşide yeri Denizli olan 15/05/2009 tarihli keşidecisi... olarak görünen ve renkli fotokopi suretiyle çoğaltılmış bir adet çek verdiği, katılanın bu çeki teyit ettiremediği, sanığın daha sonra satın aldığı malzemeyi alarak köyden ayrıldığı, daha önce de bu köyden alışveriş yapması sebebiyle tanınan ancak sadece Amasyalı ... olarak bilinen sanığın verdiği çekin ibraz tarihi yaklaştığında katılanın bu çeki arkadaşları ... ve ... aracılığıyla bankaya ibraz ettiği, ibrazında söz konusu çekin sahte olduğunun tespit edildiği, sanığın bu şekilde nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediğinin iddia edildiği olayda; sanık savunmaları, katılan ve tanık beyanları ile tüm dosya kapsamından, atılı suçların sübut bulduğuna yönelik mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın, olayla ilgisinin bulunmadığı, bilirkişi raporu hilafına mahkumiyet hükmü verildiği, cezalandırılması için kesin delil bulunmadığı, tanık beyanlarının gerçeği yansıtmayıp çelişkili olduğu, şüpheden sanığın yararlanması gerektiği ve atılı suçların unsurlarının oluşmadığına yönelik temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 21/10/2019 tarihinde oybirliğiyle karar verildi.
