@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2018/11648 E. , 2019/15244 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlunun sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibinde, borçlu vekilinin; sair itirazları ile birlikte faize ve faiz oranına itirazda bulunarak takibin durdurulmasına karar verilmesini istediği, mahkemece davanın reddine karar verildiği, borçlunun istinaf başvurusunun da esastan reddedildiği anlaşılmıştır.
+HMK.'nun 266. maddesinde; "Mahkeme, çözümü hukuk dışında, özel veya teknik bilgiyi gerektiren hâllerde, taraflardan birinin talebi üzerine yahut kendiliğinden, bilirkişinin oy ve görüşünün alınmasına karar verir.” düzenlemesine yer verilmiştir.
+Somut olayda, borçlu itiraz dilekçesinde; kambiyo vasfı dışında, işlemiş olan faize de itiraz etmiş olup mahkemece, işlemiş faiz yönünden rapor alınmadan faiz oranı (avans faiz) değerlendirmek suretiyle itirazın reddine karar verilmiştir.
+O halde mahkemece, işlemiş faiz miktarının hesaplanması özel ve teknik bilgiyi gerektirdiğinden işlemiş faize ilişkin, dosyanın konusunda uzman ehil bir bilirkişiye tevdii olunarak, Yargıtay denetimine elverişli nitelikte rapor alınmak suretiyle oluşacak sonuca göre bir karar verilmesi gerekirken yazılı şekilde hüküm tesisi bozmayı gerektirmiştir.
+SONUÇ: Borçlunun temyiz itirazlarının kısmen kabulü ile Bölge Adliyesi Mahkemesi kararının, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddeleri uyarınca (KALDIRILMASINA), ilk derece mahkemesi kararının yukarıda belirtilen nedenle (BOZULMASINA), peşin alınan temyiz harcının istek halinde ilgiliye iadesine, dosyanın ilk derece mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, 21/10/2019 tarihinde oybirliği ile karar verildi.
