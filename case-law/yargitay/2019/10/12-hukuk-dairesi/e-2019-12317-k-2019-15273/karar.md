@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2019/12317 E. , 2019/15273 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 09/09/2019 tarihli ve 2019/9109 Esas - 2019/12265 Karar sayılı daire ilamının müddeti içinde tashihen tetkikinin davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+... 2. İcra Hukuk Mahkemesi' nin 30.10.2018 tarih, 2018/324 E.-2018/580 K. sayılı kararının Dairemizin 10.04.2019 tarihli kararı ile onanmasına karar verildiği, bu karara karşı alacaklı vekilinin süresinde karar düzeltme talebinde bulunduğu, Dairemizce istemin değerlendirildiği, ancak maddi hata sonucu temyiz talebinin yerinde olmadığından kararın onandığı şeklinde ikinci kez onama kararı verildiği anlaşılmakla, onama kararının oybirliği ile kaldırılmasına karar verildi.
+Alacaklının karar düzeltme talebi incelendi:
+Düzeltilmesi istenen Yargıtay ilamıyla bunda atıf yapılan mahkeme kararında yazılı gerekçeler ve dosyada mevcut belgeler karşısında istek yerinde görülmediği gibi, HUMK'nin 440. maddesinde yazılı dört halden hiç birine de uymadığından karar düzeltme isteminin İİK'nin 366. ve HUMK'nin 442. maddeleri uyarınca REDDİNE, takdiren 370,00 TL para cezasının karar düzeltme isteyenden alınmasına, 92,50 TL karar düzeltme harcından, evvelce alınan harç varsa mahsubu ile eksik harcın karar düzeltme isteyenden tahsiline, 21/10/2019 gününde oy birliğiyle karar verildi.
