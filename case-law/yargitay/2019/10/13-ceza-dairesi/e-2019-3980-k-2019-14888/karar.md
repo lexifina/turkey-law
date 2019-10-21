@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2019/3980 E. , 2019/14888 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığını ihlal etme, mala zarar verme
+HÜKÜMLER : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanıkların üzerlerine atılı suçlamaları kabul etmediklerini beyan ettikleri olayda; dosya içeriğinden, soruşturma aşamasında beyanı alınan ....’ın, sanık ...’ın kendisine hediye ettiğini söylediği kol saatinin, yargılama konusu suça ilişkin eşyalardan olup olmadığı konusunda bilgi ve belge bulunmadığı, katılanın şikayetinde söz konusu kol saatinden bahsetmediği, katılan vekilinin ise temyiz dilekçesinde ...’ın başka suçtan suçüstü yakalandığı sırada kolunda katılanın olay tarihinde çalınan kol saatinin bulunduğunu belirtmesi karşısında; kol saatinin katılana ait olup olmadığının araştırılması, ...’ın, sanıkların yargılama konusu suçu işlediklerini nasıl ve kimden öğrendiği hususunda mahkeme huzurunda dinlenmesi, saatin katılana ait olduğunun belirlenmesi durumunda, ... hakkında atılı suçlardan zamanaşımı süresi içerisinde işlem yapılması ve mümkünse eldeki dosya ile birleştirilmesi; ayrıca gerçeğin kuşkuya yer bırakmayacak şekilde tespiti açısından sanıkların suç tarihinde kullandıkları cep telefonu numaralarının suç tarihinde ve zaman diliminde baz istasyonlarını gösterir ayrıntılı HTS kayıtlarının temin edilerek sanıkların cep telefonlarının suç saatinde olay mahallinde sinyal verip vermediği tespit edilip sonucuna göre sanıkların hukuki durumunun takdir ve tayini gerekirken, eksik araştırmayla yazılı biçimde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz istemi bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 21.10.2019 gününde oybirliğiyle karar verildi.
