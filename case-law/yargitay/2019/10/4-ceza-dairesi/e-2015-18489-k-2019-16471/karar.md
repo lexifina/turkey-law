@@ -1,0 +1,17 @@
+4. Ceza Dairesi 2015/18489 E. , 2019/16471 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, tehdit, hakaret
+HÜKÜMLER : Temyiz talebinin reddi, mahkumiyet
+TEMYİZ EDENLER : Sanıklar
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+A)Sanık ... hakkında kasten yaralama eyleminden verilen kararda öngörülen cezanın nitelik ve niceliğine göre, karar tarihi itibariyle hükmün temyiz edilemez olması nedeniyle Yerel Mahkemece verilen temyiz isteğinin reddine ilişkin 10/03/2015 tarihli ek karara karşı sanık ... tarafından yapılan itirazın, tebliğnameye uygun olarak REDDİNE, yerel mahkemenin redde ilişkin kararının ONANMASINA,
+B)Sanık ... hakkında silahla tehdit, sanık ... hakkında basit tehdit, tehdit ve hakaret suçlarından kurulan mahkumiyet hükümlerinin temyizine gelince;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1) Sanık ... hakkında silahla tehdit suçundan hükmolunan temel cezanın alt sınırdan belirlenmesine karşın, erteleme nedeniyle TCK'nın 51/3. maddesi gereğince denetim sürelerinin yasal ve yeterli gerekçe göstermeden alt sınırdan uzaklaşılarak belirlenmesi,
+2) Sanık ... hakkında kurulan mahkumiyet hükümleri yönünden;
+a) Sanığın sabıkasında görülen ilamın hükmün açıklanmasının geri bırakılmasına ilişkin olması, CMK'nın 231/8. maddesine 6545 sayılı Yasanın 28/06/2014 tarihinde yürürlüğe giren 72. maddesiyle "Denetim süresi içinde, kişi hakkında kasıtlı bir suç nedeniyle bir daha hükmün açıklanmasının geri bırakılmasına karar verilemez." cümlesi eklenmiş ise de; suç tarihi itibariyle adli sicil kaydında yer alan hükmün açıklanmasının geri bırakılmasına dair ilamın engel oluşturmaması karşısında, yargılama sürecindeki davranışları olumlu bulunarak, takdiri indirim uygulanan ve bir daha suç işlemeyeceğine ilişkin kanaat edinilerek basit tehdit, tehdit ve hakaret suçlarından verilen cezaları ertelenen sanık hakkında "daha önce hükmün açıklanmasının geri bırakılmasına ilişkin verilen karar" şeklindeki kanuni olmayan gerekçeler ile hükmün açıklanmasının geri bırakılmasına yer olmadığı kararları verilmesi,
+b) 02/12/2016 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaştırma hükümlerinin yeniden düzenlenmesi, sanık ...'e isnat edilen TCK'nın 106/1. maddesi kapsamındaki tehdit suçunun uzlaştırma kapsamında bulunması, hakaret suçunun ise, suç tarihi itibariyle 5271 sayılı CMK’nın 253/3-son cümlesi uyarınca tehditle birlikte işlenmesi nedeniyle uzlaşma kapsamında bulunmadığının anlaşılması ve yeni düzenleme karşısında, hakaret suçu yönünden de uzlaştırma önerisinde bulunulmasının gerektiği anlaşılmakla, 5237 sayılı Türk Ceza Kanunu’nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+Kanuna aykırı ve sanıklar ... ve ...'in temyiz nedenleri yerinde görüldüğünden HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 22/10/2019 tarihinde oybirliğiyle karar verildi.
