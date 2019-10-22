@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2019/641 E. , 2019/4816 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki manevi tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 20/09/2018 gün ve 2018/2859-2018/5556 sayılı ilamıyla bozulmasına karar verilmiştir. Süresi içinde davalılardan ... ve ... vekilleri, davalı ... Gazete AŞ vekili ve davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla HUMK’un 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Temyiz ilamında bildirilen gerektirici nedenler karşısında Hukuk Usulü Muhakemeleri Kanunu’nun değişik 440. maddesinde sayılan nedenlerden tarafların hiç birine uygun olmayan karar düzeltme isteklerinin reddine ve aynı kanunun 442/3. ve 4421 sayılı Kanunun 2. ve 4/b-1. maddeleri gereğince takdiren 370,00'er TL para cezalarının karar düzeltme isteyenlerden alınarak hazineye gelir kaydedilmesine ve aşağıda yazılı ret karar harcının 92,50 TL'sinin davacıya, 92,50 TL'sinin davalı ... Gazete AŞ'ye, 92,50 TL'sinin de davalılar ... Gazete AŞ ve ...'e yükletilmesine, peşin alınan harçların bundan mahsubuna 22/10/2019 gününde oy birliğiyle karar verildi.
