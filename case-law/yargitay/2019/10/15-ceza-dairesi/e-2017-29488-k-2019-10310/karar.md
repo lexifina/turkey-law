@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/29488 E. , 2019/10310 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat( her iki sanık, her iki suç yönünden)
+
+Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanıklar hakkında verilen beraat hükümleri katılan vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanık ...'in 27/09/2010 tarihinde Sosyal Güvenlik Kurumu'na başvurarak emekli olmak istediği, Lübnan'da çalıştığına ilişkin sahte belge ibraz ettiği, sanık ...'in bu belgeyi diğer sanık ... vasıtasıyla temin ettiği, söz konusu belgenin sahte olduğu, bu belgeye dayanılarak sanık ...' in 5399 gün karşılığı 43.785,89 TL borcu ödeyerek 01/01/2011 tarihinde emekliye ayrıldığı ve emekli aylığı bağlandığı, bu şekilde sanıkların resmi belgede sahtecilik, nitelikli dolandırıcılık suçlarını işledikleri iddia edilen olayda; Dışişleri Bakanlığı Konsolosluk Prensipler Daire Başkanlığı'nın 14/08/2013 tarihli yazılarıyla sanık tarafından Lübnan' da çalıştığına ilişkin ibraz olunan ve Lübnan Çalışma Bakanlığına ait "Belge" başlıklı orijinal belgenin arka kısmındaki 15/09/2010 tarihli tasdik şerhinin T.C. Beyrut Büyükelçiliği Konsolosluk Şubesine ait olduğunun bildirildiği, belirlenen bu duruma göre söz konusu belgenin gerçek olduğu, bu deliller dışında sanıkların üzerilerine atılı suçları işlediklerine dair, cezalandırılmalarına yeterli, her türlü kuşkudan uzak, kesin ve inandırıcı delil bulunmadığı, sanıkların atılı suçları işlediklerinin sabit olmadığı gerekçelerine dayanan mahkemenin kabulünde isabetsizlik bulunmamıştır.
+Yapılan yargılama sonunda, yüklenen suçun yasal unsurları oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin temyiz itirazlarının reddiyle, sanıkların beraatlerine ilişkin hükümlerin ONANMASINA, 22/10/2019 tarihinde oybirliğiyle karar verildi.
