@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2017/8274 E. , 2019/10275 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, sahtecilik
+HÜKÜM : Sanık hakkında ...nın 158/1-f-son, 52/2, 53, 58, 204/1, 53, 58. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık ve sahtecilik suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, katılan ...’dan aldığı sebze karşılığında verdiği Halk Bank... Şubesi’ne ait keşidecisi ...,keşide tarihi 20.09.2010, keşide yeri Finike, alacaklısı ... olan tamamen sahte olarak üretilmiş çeki verdiği, bilirkişi raporuna göre ciranta “...” ismi, telefon numarası ve imzasının sanığa ait olduğunun belirlendiği şeklinde gerçekleşen eyleminin dolandırıcılık ve sahtecilik suçlarını oluşturduğuna dair mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Ceza Genel Kurulu'nun 23.01.2018 tarih 2015/8-962 Esas, 2018/6 Karar sayılı kararı uyarınca sanığın tekerrüre esas alınan ilamına konu dolandırıcılık suçunun 02/12/2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı kanun ile değişik 5271 sayılı CMK'nin 253. maddesine göre uzlaşma kapsamına alındığı anlaşılmakla; tekerrüre esas alınan ilam sebebi ile uyarlama yargılaması yapılarak sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanıp uygulanmayacağı hususunun infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın sair temyiz itirazlarının reddine, ancak;
+Adli emanetin 2011/981 sırasında kayıtlı suça konu çekin dosyada delil olarak saklanmasına karar verilmesi gerekirken, TCK’nın 54. maddesi uyarınca müsaderesine karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılanmayı gerektirmeyen bu hususta, aynı kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükmün müsadere ile ilgili kısmından “Adli emanette bulunan çekin TCK’nun 54. maddesi gereğince müsaderesine,” ibaresinin çıkartılarak yerine “Suça konu çekin dosyada delil olarak saklanmasına” ibaresinin eklenmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 22/10/2019 tarihinde oybirliğiyle karar verildi.
