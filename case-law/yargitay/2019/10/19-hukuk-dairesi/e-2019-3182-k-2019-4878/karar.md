@@ -1,0 +1,6 @@
+19. Hukuk Dairesi 2019/3182 E. , 2019/4878 K.
+
+"İçtihat Metni"Davacı ... vek. Av. ... ile davalı ...Varlık A.Ş.(Eski Pamukbank A.Ş.) (Birleşim Varlık Yönetim A.Ş. Eski ...Varlık A.Ş.) vek. Av. ... arasında görülen menfi tespit davası hakkında İstanbul 4. Asliye Ticaret Mahkemesi'nden verilen 2011/139 esas ve 2017/1305 karar sayılı ve 25.12.2017 tarihli hükmün bozulmasına ilişkin Dairemizin 2018/2643 esas ve 2019/2779 karar sayılı ve 29/04/2019 tarihli ilamına karşı ihbar olunan ... Turkey Bank A.Ş.(Eski ... A.Ş.) vekili Av. ... tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği görüşülüp düşünüldü.
+- K A R A R -
+Karar düzeltme talebinde bulunan ... Turkey Bank A.Ş.(Eski ... A.Ş.)'ne dava ihbar edilmiş ise de davaya fer'i müdahale talebinin olmadığı gibi hakkında verilmiş bir hüküm de bulunmamaktadır. Bu itibarla karar düzeltme isteminde bulunma imkanı olmayan ihbar olunan ... Turkey Bank A.Ş.(Eski ... A.Ş.) vekilinin talebinin reddine karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle karar düzeltme isteminin REDDİNE, peşin harcın istek halinde karar düzeltme isteyen ihbar olunan ... Turkey Bank A.Ş.'ne iadesine, 22/10/2019 gününde oybirliğiyle karar verildi.
