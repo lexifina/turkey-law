@@ -1,0 +1,14 @@
+8. Hukuk Dairesi 2019/4792 E. , 2019/9372 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Gemlik İcra Hukuk Mahkemesi hükmüne karşı, davalı alacaklı vekili ve davacı üçüncü kişi vekili tarafından istinaf yoluna başvurulması sonunda ... Bölge Adliye Mahkemesi 6.Hukuk Dairesince istinaf başvurusunun süre yönünden reddine karar verilmiş, bu kez davalı alacaklı vekili ve davacı üçüncü kişi vekilinin Bölge Adliye Mahkemesi kararını temyizi üzerine Dairece dosya incelendi, gereği düşünüldü.
+
+K A R A R
+
+Dava, üçüncü kişinin İİK'nin 96. vd. maddelerine dayalı istihkak iddiasına ilişkindir.
+İlk Derece Mahkemesince, davanın kabulü ile dava konusu menkuller üzerindeki haczin kaldırılmasına karar verilmiş, bu karara karşı taraf vekillerince ayrı ayrı istinaf yoluna başvurulması üzerine, Bölge Adliye Mahkemesince, istinaf başvurusunun süresinde olmadığı gerekçesiyle davacı ve davalı vekilinin istinaf talebinin usulden reddine karar verilmiş, karar davalı alacaklı vekili ve davacı üçüncü kişi vekili tarafından temyiz edilmiştir.
+Mahkemece, taraflara tefhim edilen kısa kararda (hüküm özeti) hükmün tüm unsurları yer almamakla birlikte kararda temyiz süresi gerekçeli kararın tebliğinden itibaren başlar. Ancak, hüküm tüm unsurları ve gerekçesi ile birlikte tefhim edilmiş ise artık hükmün HMK’nin 321/2. maddesine göre usulüne uygun ve eksiksiz bir biçimde tefhim edildiği kabul edilir ve temyiz süresi tefhim tarihinden itibaren başlar.
+2004 sayılı İcra ve İflas Kanunu'nun 363 ve 364. maddelerinde yer alan ve temyiz süresinin başlangıcına esas alınan tefhim kavramının "hükme ilişkin tüm hususların gerekçesi ile birlikte açıklandığı hal" olarak anlaşılması zorunludur.
+Bu açıklamalar doğrultusunda 07.03.2018 tarihinde hükmün tüm unsurları ve gerekçesi ile birlikte tefhim edilememesi nedeniyle, istinaf süresinin tebliğden itibaren başladığının kabulü gerektiği, somut olayda; gerekçeli kararın davacı tarafa 06.06.2018 tarihinde davalı tarafa ise 22.06.2018 tarihinde tebliğ edildiği, davacının 14.06.2018 tarihinde; davalının ise 02.07.2018 tarihinde kararı istinaf ettiği, anlaşıldığından kararın tebliğinden itibaren 10 günlük yasal süre içerisinde istinaf yoluna başvurulduğu açıktır. Bu durumda; Bölge Adliye Mahkemesinin karara karşı süresinde istinaf yoluna başvurulmadığı gerekçesiyle başvurunun usulden reddine ilişkin kararı usul ve yasaya aykırı olduğundan temyiz olunan Bölge Adliye Mahkemesi kararının, yukarıda yazılı sebepten dolayı bozulması gerekmiştir.
+SONUÇ: Davalı alacaklı ve davacı üçüncü kişi vekilinin temyiz isteminin kabulü ile temyiz olunan Bölge Adliye Mahkemesi kararının yukarıda yazılı nedenlerle BOZULMASINA, peşin harcın istek halinde temyiz edenlere ayrı ayrı iadesine, 22.10.2019 tarihinde oybirliğiyle karar verildi.
