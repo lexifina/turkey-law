@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/7686 E. , 2019/10300 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK'nın 158/1-e-son, 43, 62, 52, 53 maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hükümler sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, ilaç mümessili olarak çalıştığı, tanık ... ve ...'den temin ettiği sağlık karneleri ile ... ilçesi devlet hastanesinde görev yapan doktorlara karne sahipleri adına bilgileri dışında kullanmadıkları halde toplam 20 kutu gelfix sprey ve 90 kutu gelfix ped isimli ilaçları yazdırdığı ve eczanelerden bu ilaçları almak sureti ile Sosyal Güvenlik Kurumu Başkanlığını 1616,61 TL. zarara uğrattığı ve bu şekilde kamu kurumu zararına dolandırıcılık suçunu işlediği iddia edilen olayda;
+Sanık hakkında içeriği itibari ile sahte reçete tanzim etmesi için doktorları azmettirmek sureti ile resmi belgede sahtecilik suçuna azmettirme suçunu işlediği iddiasıyla kamu davası açıldığı, adı geçen hastaları muayene etmeden sanığın getirdiği sağlık karnelerine ilaç yazan doktor ...,... ve...'in eylemleri nedeniyle haklarında görevi kötüye kullanma suçundan asliye ceza mahkemesine dava açıldığı ve Edremit 2.Asliye Ceza Mahkemesince 2012/559 esas numarası üzerinden yargılamalarının devam ettiği anlaşılması karşısında, Edremit 2.Asliye Ceza Mahkemesince 2012/559 esas dosyası ile bu dosyanın, kanıtların birlikte değerlendirilmesi açısından CMK 8. ve 11. maddeleri gereğince mümkünse birleştirilmesi, mümkün olmadığı takdirde gerekli belgelerin onaylı örneklerinin dosya içerisine alınması sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden eksik araştırma ve inceleme ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 22/10/2019 tarihinde oybirliğiyle karar verildi.
