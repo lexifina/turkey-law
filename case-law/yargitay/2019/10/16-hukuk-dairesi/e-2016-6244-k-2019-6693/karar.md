@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/6244 E. , 2019/6693 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen 22.10.2019 gün ve saatte temyiz eden taraftan gelen olmadı. Aleyhine temyiz istenilen Hazine vekili Avukat ... geldi. Gelenin yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Davacılar ... ve ..., ... İlçesi ... Köyü çalışma alanında bulunan 155 ada 28 ve 29 parsel sayılı taşınmazların maliki olduklarını, taşınmazların devamı niteliğindeki bir kısım yerin yol olarak tespit dışı bırakıldığını öne sürerek, bu kısmın kendi taşınmazlarına ilave edilerek adlarına tescili istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 2.037,00 TL vekalet ücretinin davacılardan alınarak, duruşmada kendisini vekil ile temsil ettiren aleyhine temyiz olunan tarafa verilmesine, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 22.10.2019 gününde oybirliği ile karar verildi.
