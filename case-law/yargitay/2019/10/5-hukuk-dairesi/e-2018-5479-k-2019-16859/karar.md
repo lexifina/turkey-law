@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2018/5479 E. , 2019/16859 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 14. Hukuk Dairesince istinaf isteminin kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince kamulaştırmasız el atma nedeniyle tazminat davasının kabulüne ilişkin olarak verilen karara karşı, taraf vekillerince yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 14. Hukuk Dairesince kabulü ile harç ve faiz hükmü yönünden HMK'nun 353/1-b-2 maddesi uyarınca düzelterek yeniden esas hakkında karar verilmiş, hüküm davalı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki ... ilçesi, ... mahallesi, 7477 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesinde yöntem itibariyle bir isabetsizlik görülmemiştir. Ancak;
+1-Dava konusu taşınmaza yakın konumda bulunan 7478 parsel taşınmaza ... 20. Asliye Hukuk Mahkemesinin 2015/59E-2017/11K sayılı kararı ile 03.02.2015 değerlendirme tarihi itibariyle 1.650,00 TL/m2 değer biçildiği , asıl davada davalı ... Belediyesi, birleşen davada davacı ... tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 14. Hukuk Dairesinin 2017/1308E-2017/1294K sayılı kararı ile HMK’nun 353/1-b-1 maddesi uyarınca esastan reddine verildiği ve söz konusu kararın da Dairemiz denetiminden geçerek onandığı anlaşıldığından, bilirkişi kurulundan dava konusu taşınmaza yakın konumda bulunan 7478 parsel için tespit edilen m2 değerinden ayrılma nedenleri konusunda ek rapor alınması gerektiği düşünülmeden eksik inceleme ile taşınmaza 26.10.2015 tarihi itibariyle 3000 TL/m² değer biçen rapora göre karar verilmesi,
+2-Tapu kaydındaki ipotek şerhinin hükmedilen bedele yansıtılması gerektiğinin düşünülmemesi,
+Doğru görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle HMK'nun 371.maddesi uyarınca BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 22/10/2019 gününde oybirliğiyle karar verildi.
