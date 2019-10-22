@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2017/8091 E. , 2019/10302 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK 158/1-g, 62, 53, 52. maddeleri uyarınca mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın ... isimli internet sitesinden Play...oyun konsolu satışına dair ilan verdiği, ilanı gören katılanın sanıkla anlaşarak sanığın hesabına 350 TL para gönderdiği, sanığın ürünü göndermediği bu şekilde sanığın hileli hareketlerle haksız menfaat temin etmek suretiyle nitelikli dolandırıcılık suçunu işlediğinin iddia edildiği olayda, banka dekontu, sanığın savunması, katılan beyanı ile dosya kapsamına göre, suçun sanık tarafından işlendiği sabit olmakla bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Sanığa yüklenen eylemin, Yargıtay CGK'nın 16/04/2013 tarih ve 2012/15-1407; 2013/140 E. K. sayılı kararında da vurgulandığı üzere; 5237 sayılı TCK'nın 158/1-f maddesinde öngörülen bilişim sistemlerinin araç olarak kullanmak suretiyle dolandırıcılık suçu kapsamında kaldığı gözetilmeden suç vasfında yanılgıya düşmek suretiyle basın ve yayın araçlarının sağladığı kolaylıktan yararlanmak suretiyle dolandırıcılık suçundan hüküm kurularak eksik ceza tayini aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanığa fazla ceza tayini,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanun'un 6723 sayılı Kanun’un 33. maddesi ile değişik 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından adli para cezasına ilişkin sırasıyla “60 gün”, “50 gün” ve “1000 TL” adli para cezası terimlerinin tamamen çıkartılarak yerlerine, sırasıyla “5 gün”, “4 gün” ve “80 TL“ adli para cezası ibarelerinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 22/10/2019 tarihinde oybirliği ile karar verildi.
