@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2019/12345 E. , 2019/12783 K.
+
+"İçtihat Metni" Kişiyi hürriyetinden yoksun kılma, kişilerin huzur ve sükununu bozma suçlarından sanık ... hakkında 20.01.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nın 109/2, 123/1. maddeleri ve fıkraları uyarınca mahkumiyetine dair; KARACABEY 1. Asliye Ceza Mahkemesinin 01.10.2015 gün ve 2015/414 esas, 2015/527 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Sanık hakkında kurulan hükümde, hükmün açıklanmasına neden olan ve denetim süresi içinde işlemiş olduğu TCK'nın 106/1-1 maddesinde düzenlenen tehdit suçunun uzlaştırma kapsamına alındığı anlaşılmış ise de; bu ilamla alakalı uyarlama yargılaması yapılıp yapılmadığı infaz aşamasında değerlendirilebilir kabul edilmekle bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanığın kararın usul ve yasaya aykırı olduğuna, eksik araştırma ile hüküm kurulduğuna yönelik temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 22.10.2019 gününde oybirliğiyle karar verildi.
