@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/29221 E. , 2019/10314 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Dolandırıcılık suçundan sanık hakkında verilen CMK 223/2-e maddesi gereği beraat hükmü sanık müdafi tarafından beraat hükmünün CMK 223/2-b maddesi gereği verilmesi gerektiğinden bahisle temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Müşteki ...’in olay günü babasına ait markette babasına yardım etmek için bulunduğu sırada sanığın babası ile telefon ile görüşüyormuş gibi yapıp dükkana girip "oğlundan parayı alıyorum’" diyerek telefonu kapattıktan sonra katılanın babasının kendisine 380 TL borcu olduğunu ve kasadan vermesini istediği babası ile durumu konuştuğunu beyan etmesi üzerine buna inanan müştekiden 250 TL para alıp dolandırdığı iddia olunan olayda; müştekinin gerek 07/10/2013 tarihli beyanı ile teşhis tutanağı gerekse mahkemede, olay sırasında sanık ...'i görmediğini, asıl sanığın başkası olduğunu belirtmesi karşısında, sanığın beraati yönünde mahkemenin kabulünde isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin sair temyiz itirazlarının reddine; Ancak,
+Dosya kapsamında toplanan deliller ışığında sanığın atılı suçu işlemediğinin sabit olmasına karşın sanık hakkında CMK 223/2-b maddesi gereği "suçu işlemediği anlaşılmakla beraatine" hükmedilmesi gerekirken CMK 223/2-e maddesi gereği "delil yetersizliği gerekçesi ile beraatine" hükmedilmesi,
+Bozmayı gerektirmiş, sanık müdafinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun'un 8. maddesi uyarınca uygulanması gereken CMUK'nın 321. maddesi gereğince BOZULMASINA; fakat, bu aykırılığın yeniden yargılama yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasının beraate ilişkin "sanığın üzerine atılı suçu işlediğine dair mahkumiyetine yeter kesin ve inandırıcı delil elde edilemediğinden atılı suçtan 5271 sayılı CMK 223/2.e maddesi gereğince beraatine," ilişkin kısmın kaldırılarak yerine "suçu işlemediği sabit olan sanık hakkında CMK 223/-b maddesi gereği beraatine" ilişkin ibarenin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 22/10/2019 tarihinde oybirliği ile karar verildi.
