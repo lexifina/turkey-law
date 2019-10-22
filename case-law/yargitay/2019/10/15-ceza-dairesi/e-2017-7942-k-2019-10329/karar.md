@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/7942 E. , 2019/10329 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK'nın 158/1-f-son, 168/2, 62, 52/2, 53 maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanık hakkında verilen mahkumiyet hükmü sanık tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanığın, ablası olan ...'a ait IP üzerinden sahibinden com. Sitesine... adını kullanarak ilanda resmi ve nitelikleri belirtilen ... marka 2000 model 1.4 LPG klimalı aracın 7.500 TL bedelle satılık ilanı verdiği, bunu gören mağdurun ilanda belirtilen telefon numarasını arayarak sanıkla iletişim kurduğu, tarafların 150 TL Kapora yatırılması ve akabinde aracın satımı için Bolu’da buluşmak konusunda anlaşmaları üzerine mağdurun, sanığın hesabına 150 TL parayı yatırdığı ve sonrasında sanığın ortadan kaybolduğu dosya kapsamından anlaşılmakla, 10.02.2014 tarihli sanığın da hazır olduğu celsede Cumhuriyet savcısının sanık hakkında TCK 158/1-f-son maddesi gereği cezalandırılması talebinde bulunduğu, mütalaaya karşı sanıktan diyeceklerinin sorulduğu, bu kapsamda tekrar ek savunma hakkı verilmesine gerek olmadığı, neticede sanığın mütalaaya karşı diyeceklerinin sorulması ile uygulanacak kanun maddesinden haberdar edildiği ve bu konuda beyanının da alınmış olduğu, ayrıca menfaat miktarının 150 TL olması nedeni ile yasaya uygun olarak 15 gün üzerinden gün para cezalandırılmaya başlanmış olması nedeni ile, tebliğnamede bozma talep eden düşünceye iştirak edilmemiş, mahkemenin kabul ve uygulamasında isabetsizlik bulunmmıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın temyiz itirazlarının reddi ile hükmün ONANMASINA, 22/10/2019 tarihinde oybirliğiyle karar verildi.
