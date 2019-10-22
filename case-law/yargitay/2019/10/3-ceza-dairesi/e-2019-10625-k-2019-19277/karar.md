@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2019/10625 E. , 2019/19277 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1)Sanık hakkında yaralama suçundan kurulan hükümde; Adli tıp kriterleri açısından kemik kırıklarının hayat fonksiyonlarına etkisinin hafif (1) ila ağır (6) derece şeklinde sınıflandırılması ve 5237 sayılı TCK'nin 87/3. maddesinde kemik kırığının hayat fonksiyonlarına etkisine göre cezanın en fazla (1/2) oranında artırılması öngörülmüş olması karşısında, mağdurun adli raporunda vücudundaki kemik kırığının hayat fonksiyonlarına etkisinin (1) derece olduğunun belirtilmesine rağmen, 5237 sayılı TCK'nin 3. maddesine göre orantılılık ilkesine aykırı olarak sanığın cezasından (1/3) oranında fazla artırım yapılması suretiyle sanığa fazla ceza verilmesi,
+2) Kabule göre de;
+a)Anayasa'nın 141/3, 5271 sayılı CMK'nin 34 ve 230. maddeleri uyarınca, mahkeme kararlarının sanıkları, mağdurları, Cumhuriyet savcısını ve herkesi inandıracak ve temyiz denetimine olanak verecek biçimde olması, Yargıtay'ın bu denetimini yerine getirmesi için, kararın dayandığı tüm kanıtların, bu kanıtlara göre ulaşılan sonuçların, iddia, savunma, tanık anlatımları ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eyleminin ve yüklenen suçun unsurlarının nelerden ibaret olduğunun, hangi gerekçeyle hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması ve bu şekilde cezanın şahsileştirilmesi gerekirken, açıklanan ilkelere uyulmadan yazılı şekilde gerekçesiz hüküm kurulması,
+b)Gerekçeli karar başlığında şikayetinden vazgeçen mağdur ...'nın isim ve kimlik bilgilerine yer verilmemesi suretiyle 5271 sayılı CMK'nin 232/2-b maddesine aykırı davranılması,
+c)Kasıtlı suçtan hapis cezasına mahkum edilen sanık hakkında 5237 sayılı TCK'nin 53/1. maddesinde belirtilen hak yoksunluğu hiç uygulanmamış ise de; Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53.maddesindeki bazı hükümlerin iptal edildiği hususu da nazara alınarak hak yoksunlukları yönünden sanığın hukuki durumunun değerlendirilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 22.10.2019 gününde oy birliğiyle karar verildi.
