@@ -1,0 +1,31 @@
+21. Hukuk Dairesi 2018/5136 E. , 2019/6365 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : ... İş Mahkemesi
+
+K A R A R
+A) Davacının İstemi :
+Davacı, sigortalılık başlangıç tarihinin limited şirket ortaklığının başladığı 09/03/21994 tarihi olarak tespitine karar verilmesini talep etmiştir.
+B) Davalının Cevabı :
+Davalı Kurum vekili, Kurum tarafından yapılan işlemlerin yasal mevzuata uygun olduğunu belirterek davanın reddine karar verilmesini talep etmiştir.
+C) İlk Derece Mahkemesinin Kararı :
+Mahkemece, “Davanın Kabulü ile, Davacının 4/1-b sigortalılılık başlangıç tarihinin 07/03/1994 olduğunun tespitine, ” karar verilmiştir.
+D) İstinaf Başvurusu :
+Davalı kurum vekili, kurum işleminin yerinde olduğunu, davacının süresinde başvurusu olmadığını belirterek istinaf yoluna başvurmuştur.
+E) Bölge Adliye Mahkemesinin Kararı ve Gerekçesi :
+Bölge Adliye Mahkemesi tarafından, “Davalı tarafın istinaf başvurusunun HMK' nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE, ” karar verilmiştir.
+F) Temyiz :
+Davalı kurum vekili, istinaf talebindeki gerekçelerle kararın bozulmasını talep etmiştir.
+G) Delillerin Değerlendirilmesi ve Gerekçe :
+Dosyadaki kayıt ve belgelerden; davacının 16/04/2002 tarihinde kurum kayıtlarına intikal eden giriş bildirgesine göre limited şirket ortaklığına istinaden 1479 sayılı Yasa kapsamında sigortalılık tescilinin yapıldığı, 1479 sayılı yasa sigortalılığının 04/10/2000 tarihinde başlatıldığı, 07/03/1994 yılından itibaren devam eden limited şirket ortaklığının bulunduğu anlaşılmaktadır.
+01/04/1972 tarihinde yürürlüğe giren 1479 sayılı Yasanın 24. maddesinde zorunlu Bağ-Kur sigortalılığı için esnaf sicili veya kanunla kurulu meslek kuruluşu kaydı aranırken 20/04/1982 tarihinde yürürlüğe giren 2654 sayılı Yasa ile 1479 sayılı Yasanın 24. maddesi değiştirilecek zorunlu Bağ-Kur sigortalılığı için gelir vergisi mükellefi olması şartı getirilmiş ancak gelir vergisinden muaf olanlar için meslek kuruluşuna kayıtlı olma yeterli görülmüş, 22/03/1985 tarihinde yürürlüğe giren 3165 sayılı Yasa ile 24. madde değiştirilerek zorunlu Bağ-Kur sigortalılığı için vergi kaydı veya esnaf sicil kaydı veya oda kaydının bulunması yeterli görülmüş, 02/08/2003 tarihinde yürürlüğe giren 4956 sayılı Yasa ile 24. madde değiştirilerek zorunlu Bağ-Kur sigortalılığı için gelir vergisi mükellefi olma şartı getirilmiş ancak gelir vergisinden muaf olanlar için esnaf sicil kaydı ve oda kaydının bir arada bulunması yeterli görülmüştür.
+1479 sayılı Yasa'ya 4956 sayılı Yasa ile eklenen Geçici 18. maddesinde; bu Kanuna göre sigortalılık niteliği taşıdıkları halde 04/10/2000 tarihine kadar kayıt ve tescilini yaptırmamış olan sigortalıların sigortalılık hak ve mükellefiyetlerinin 04/10/2000 tarihinden itibaren başlayacağı, ancak bu Kanuna göre zorunlu sigortalı olarak tescil edilmiş olanların sigortalılıklarının, bu kanunun yürürlük tarihinden itibaren altı ay içinde kuruma yazılı olarak başvurmaları ve 20/04/1982-04/10/2000 tarihleri arasındaki vergi kayıtlarını belgelemek ve belgelenen bu sürelere ilişkin olarak prim borçlarının tamamını tebliğ tarihinden itibaren 1 yıl içinde ödemek kaydıyla bu sürelerin sigortalılık süresi olarak değerlendirileceği bildirilmiştir.
+4956 sayılı Yasanın yürürlüğe girdiği 02/08/2003 tarihine kadar tescilleri, prim ödemeleri veya tescil başvuruları yoksa aynı tarihten sonra sadece aynı yasa ile 1479 sayılı Yasaya eklenen geçici 18. maddeye göre vergide kayıtlı olan süreleri için borçlanma haklarını kullanarak sigortalılık süresi elde edebilirler. Geçmişe yönelik hizmetlerini tespit ettiremezler. 02/08/2003 tarihinden önceki tarihte Kuruma tescil edilmiş, giriş bildirgesi vermiş veya bir şekilde kendi adına tescil isteği yerine geçecek şekilde prim ödemiş olan ve 1479 sayılı Yasa kapsamında kendi adına veya hesabına bağımsız çalışanlar, 20/04/1982 tarihinden itibaren vergi kaydına dayalı olarak, 22/03/1985 tarihinden itibaren de esnaf sicili veya meslek kuruluşu kayıtlarına dayalı olarak sigortalılıklarının tespitini isteyebilirler.
+Öte yandan 1479 sayılı Yasa'nın 24. maddesinde; limited şirket ortaklarının bu kanun kapsamında sigortalı sayılacağı, yine aynı Yasa'nın sigortalılığın bitimini düzenleyen 25/1-c maddesinde şirketlerle ilgisi kalmayanların, çalışmalarına son verdikleri veya ilgilerinin kesildiği tarihten, 25/1-e bendinde ise; iflasına karar verilmiş olan tasfiye halindeki şirket ortaklarının, mahkemece tasfiyesine karar verildiği tarihten bir gün önce sigortalılığın sona ereceği düzenlenmiştir.
+Somut olayda, davacının giriş bildirgesinin Kuruma kayıt tarihinin 02/08/2003 tarihinden önce 16/04/2002 tarihinde olduğu anlaşıldığından davacının dosyada yer alan ve faaliyetini gösteren belgelerine göre sigortalı olduğunun kabul edilmesi gerekmektedir. Sigortalılık hakkı kamu düzeniyle ilgili olup, bu haktan vazgeçilemez. Öte yandan, bir gün süreyle 1479 sayılı Kanun faaliyette bulunduğunun kabulü, hayatın olağan akışına da aykırıdır. Ancak, davacının dava dilekçesinin talep sonucu kısmında sigortalılık başlangıç tarihinin tespitine karar verilmesini talep ettiği anlaşıldığından ve eldeki dava ile amaçlanan davacının Bağ-Kur kapsamında sigortalı olduğu sürelerin belirlenmesi olduğundan davacının buna yönelik olarak talebi açıklattırılmalıdır.
+Yapılacak iş, davacının talebini açıklattırıp giriş bildirgesinin 16/04/2002 tarihinde Kuruma verildiğini dikkate alarak faaliyetini gösteren kayıtlarına göre yukarıda açıklanan yasal mevzuat kapsamında sigortalı olduğu süreleri belirlemekten ibarettir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı kurum vekilinin bu yönleri amaçlayan temyiz itirazlarının kabul edilmesi ve temyiz olunan Bölge Adliye Mahkemesinin kararının yukarıda yazılı sebeplerden dolayı KALDIRILMASI, İlk Derece Mahkemesi kararının bozulmasına karar vermek gerekmiştir.
+H) Sonuç :
+Temyiz olunan Bölge Adliye Mahkemesi kararının, yukarıda yazılı sebeplerden dolayı 6100 sayılı HMK'nun 373/1. maddeleri uyarınca KALDIRILMASINA, ilk derece mahkemesi kararının yukarıda belirtilen nedenle BOZULMASINA, dosyanın ilk derece mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine,22/10/2019 gününde oy birliğiyle karar verildi.
