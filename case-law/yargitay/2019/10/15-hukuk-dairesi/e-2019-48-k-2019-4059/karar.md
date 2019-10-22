@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/48 E. , 2019/4059 K.
+
+"İçtihat Metni"Davacı ... Eşya San. ve Tic. A.Ş. ile davalılar 1-... Tur. Havacılık İnş. Teks. San. ve Tic. Ltd. Şti. 2-...Rek. San. ve Tic. Ltd. Şti. arasındaki davadan dolayı ...1. Asliye Ticaret Mahkemesince verilen 20.06.2016 gün ve 2014/751-2016/795 sayılı hükmü bozan Dairemizin 18.10.2018 gün ve 2018/3296-3901 sayılı ilamı aleyhinde davalı ... Tur. Havacılık İnş. Teks. San. ve Tic. Ltd. Şti. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen davalı ... Tur. Havacılık İnş. Teks. San. ve Tic. Ltd. Şti.'ye yükletilmesine, 22.10.2019 gününde oybirliğiyle karar verildi.
