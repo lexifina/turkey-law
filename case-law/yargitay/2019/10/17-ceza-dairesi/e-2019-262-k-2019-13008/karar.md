@@ -1,0 +1,19 @@
+17. Ceza Dairesi 2019/262 E. , 2019/13008 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanıklar hakkında hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından verilen hükümler temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+I)Sanık ... hakkında mala zarar verme suçundan kurulan hükme yönelik yapılan temyiz isteminin incelenmesinde;
+Mala zarar verme suçundan doğrudan hükmolunan adli para cezaların miktarları ve türlerine göre; 14.04.2011 tarihinde yürürlüğe giren 6217 sayılı Yasa'nın 26. maddesi ile 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkındaki Kanun'a eklenen geçici 2. maddesi gereğince doğrudan hükmolunan 3.000,00 TL dahil adli para cezasına mahkumiyet hükümlerinin temyizi mümkün olmadığından, sanık ... ve müdafiinin temyiz istemlerinin 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE,
+II)Sanık ... hakkında konut dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan hükümlere yönelik yapılan temyiz isteminin incelenmesinde;
+Anayasa Mahkemesinin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı TCK'nun 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ... müdafiinin temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+III)Sanık ... hakkında hırsızlık suçu ile sanık ... hakkında hırsızlık ve konut dokunulmazlığının ihlali suçlarından kurulan hükümlere yönelik yapılan temyiz istemlerinin incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanıklar tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-Sanıkların yakalandıklarında suçları ikrar edip çaldıkları malları evlerinde sakladıklarını beyan ederek soruşturma aşamasında katılana çalınan para dışında tüm eşyaların iadesini sağladıklarının anlaşılması karşısında; katılandan kısmi iade nedeniyle sanıklar hakkında etkin pişmanlık hükümlerinin uygulanmasına rıza gösterip göstermediği sorulup sonucuna göre TCK'nın 168/1-4 maddesinin uygulanıp uygulanmayacağının değerlendirilmesi gerektiğinin gözetilmemesi,
+2-Sanık ...'un suç tarihinde sabıkasının bulunmaması, konut dokunulmazlığının ihlali suçunda niteliği gereği oluşan herhangi bir zararın söz konusu olmaması, sanığın savunmasında CMK’nın 231. maddesi ve lehe hükümlerin uygulanmasını talep etmesi karşısında, hükmün açıklanmasının geri bırakılması koşullarının oluştuğu gözetilmeden, zarar giderilmediği gerekçesi ile hakkında CMK'nun 231/5. maddesinin uygulanmaması,
+3-Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas ve 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nın 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle 5237 sayılı TCK'nın 53. maddesinde belirilen hak yoksunlukları yönünden sanıkların hukuki durumlarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... ve müdafii ile sanık ... müdafiinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 22/10/2019 tarihinde oy birliğiyle karar verildi.
