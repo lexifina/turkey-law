@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/46 E. , 2019/4061 K.
+
+"İçtihat Metni"Davacı ...İnş. San. Tic. Ltd. Şti. (eski ünvanı: ...Tic. Ltd. Şti.) adına İflas İdare Memurluğu ile davalı ... arasındaki davadan dolayı ... 3. Asliye Ticaret Mahkemesince verilen 20.03.2017 gün ve 2015/173-2017/187 sayılı hükmü onayan Dairemizin 03.10.2018 gün ve 2017/2271-2018/3569 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezasının karar düzeltme isteyen davalıya yükletilmesine, 492 sayılı Harçlar Kanunu'nun 13/j maddesi gereğince davalıdan harç alınmasına yer olmadığına, 22.10.2019 gününde oybirliğiyle karar verildi.
