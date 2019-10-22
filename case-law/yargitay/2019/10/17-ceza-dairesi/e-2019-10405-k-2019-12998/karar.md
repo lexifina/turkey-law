@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2019/10405 E. , 2019/12998 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+UYAP'tan alınan güneşin doğuş ve batış çizelgesine göre, suç tarihinde güneşin 16.40'da battığı, 5237 sayılı TCK'nun 6/1-e maddesi uyarınca saat 17.40’dan sonraki zaman diliminin gece vakti olduğu, müştekinin olayın saat 19.30 sıralarında işlendiğini belirtmesi karşısında, suçların gece vakti işlendiği sabit olmamasına rağmen sanık hakkında hırsızlık ve konut dokunulmazlığının ihlali suçlarından kurulan hükümlerde 5237 sayılı TCK'nun 143/1. ve 116/4.maddelerinin uygulanmaması suretiyle eksik ceza tayinleri ve müştekinin soruşturma aşamasındaki beyanında kapıda tanımadığı iki kişiyi gördüğünü beyan etmesi karşısında; sanık hakkında konut dokunulmazlığının ihlali suçundan kurulan hükümde TCK’nun 119/1-c maddesinin uygulanmaması sureti ile eksik ceza tayini, aleyhe temyiz bulunmadığından, Anayasa Mahkemesinin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...’nun temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiriler dışında, usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 22/10/2019 tarihinde oy birliğiyle karar verildi.
