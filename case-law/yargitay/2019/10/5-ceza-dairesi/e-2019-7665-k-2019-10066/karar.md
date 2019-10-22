@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2019/7665 E. , 2019/10066 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; Kocaeli 5. Ağır Ceza Mahkemesiyle Edirne 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Edirne 3. Ağır Ceza Mahkemesi kararının gerekçesine göre birleştirmeye yer olmadığına (Birleştirmeye muvafakat verilmemesine) dair karar niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanık ve suç yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, iddianame tarihine ve Kocaeli 5. Ağır Ceza Mahkemesinin 11/06/2019 gün ve 2019/50 Esas 2019/237 Karar sayılı birleştirme kararı gerekçesine göre, Kocaeli 5. Ağır Ceza Mahkemesinin 2019/50 Esas sayılı dava dosyası ile Edirne 3. Ağır Ceza Mahkemesinin 2018/199 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, Edirne 3. Ağır Ceza Mahkemesinin 26/08/2019 gün ve 2019/162 Esas 2019/193 Karar sayılı kararının aynı gerekçelerle KALDIRILMASINA, davanın Edirne 3. Ağır Ceza Mahkemesinin 2018/199 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 22/10/2019 tarihinde oy birliğiyle karar verildi.
