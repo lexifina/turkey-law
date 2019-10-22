@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2019/11980 E. , 2019/12725 K.
+
+"İçtihat Metni" İftira ve tehdit suçlarından sanık ... hakkında 25.10.2013 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 5237 sayılı TCK.nın 267/1 ve 106/1. maddeleri ve fıkraları uyarınca mahkumiyetine dair; KARACASU Asliye Ceza Mahkemesinin 07.02.2019 gün ve 2018/268 esas, 2019/26 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Gerekçeli kararda iddia ve savunmada ileri sürülen görüşlere yer verildiği, mevcut delillerin tartışıldığı, ulaşılan kanaat bölümünde delillerle sonuç arasında bağ kurularak sanığın mahkumiyetine karar verildiğinin anlaşılması karşısında; gösterilen gerekçe yasal ve yeterli kabul edilerek tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Bozmaya uyularak yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, suçların oluşumuna ve niteliğine uygun kabul ve uygulamalarına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin suç kastının bulunmadığı ve mahkumiyete yeterli delil mevcut olmadığına ilişkin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 22.10.2019 gününde oybirliğiyle karar verildi.
