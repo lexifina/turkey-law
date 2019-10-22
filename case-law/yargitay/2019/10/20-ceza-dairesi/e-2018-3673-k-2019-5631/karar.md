@@ -1,0 +1,23 @@
+20. Ceza Dairesi 2018/3673 E. , 2019/5631 K.
+
+"İçtihat Metni"İNCELENEN KARARLA
+İLGİLİ BİLGİLER
+Mahkeme : CEYHAN (Kapatılan) 2. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+1-Sanıklar ..., ... ve ... hakkında uyuşturucu madde ticareti yapma suçundan verilen mahkûmiyet hükmünün incelenmesinde:
+6545 sayılı Kanun'un 81. maddesi ile değişik 5275 sayılı Kanunun 106/3. maddesinde yer alan “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek...” şeklindeki düzenleme gözetildiğinde, tebliğnamedeki “ödenmeyen adli para cezasının hapse çevrileceğinin ihtarına” kısmının hüküm fıkrasından çıkartılmasına ilişkin görüşe iştirak edilmemiştir.
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile aşağıda belirtilenler dışında yaptırımın doğru biçimde belirlendiği anlaşıldığından yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1-)Gün olarak belirlenen 100 gün adli para cezasının TCK 52/2 maddesi uyarınca paraya çevrilerek sonuç adli para cezasının maddi hata yapılarak 2.000,00 TL adli para cezası yerine 2000.000 TL olarak belirlenmiş olması,
+2-)Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 esas ve 2015/85 karar sayılı kararı ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanıkların durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Kanuna aykırı, sanıklar müdafilerinin temyiz itirazları bu nedenle yerinde olduğundan, hükümlerin CMUK’nın 321. maddesi gereğince BOZULMASINA, ancak bu durumların yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan;
+1-)Hüküm fıkrasının gün adli para cezasının TL cinsinden paraya çevrildiği bölümünde yer alan "2000,000 TL" ibaresinin çıkartılıp yerine "2.000,00TL" ibaresinin yazılması,
+2-)TCK'nın 53. maddesinin uygulanması ile ilgili bölümün hüküm fıkrasından çıkarılması ve yerine “Anayasa Mahkemesi'nin 08.10.2015 tarihli iptal kararından sonra oluşan durumuna göre, sanık hakkında TCK'nın 53 maddesinin 1 ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına” ibaresinin eklenmesi,
+Suretiyle, hükümlerin DÜZELTİLEREK ONANMASINA,
+2-Sanık ... hakkında uyuşturucu madde ticareti yapma suçundan verilen mahkûmiyet hükmünün incelenmesinde:
+1- Adana Emniyet Müdürlüğü Olay Yeri İnceleme ve Kimlik Tespit Şube Müdürlüğü’nce düzenlenen Biyometrik Veri İşlemleri Uzmanlık raporlarında streç film yüzeyinde tespit edilen parmak izlerinden bir kısım parmak izinin sanığa ait olduğunun tespit edildiği, sanığın suçlamayı kabul etmediği bu rapora dayanılarak mahkumiyet hükmü kurulduğu anlaşıldığından, sanığın yakalandığında alınan parmak izleri (yakalandığında alınmadı ise parmak izleri alınarak) ile ele geçirilen materyaller üzerindeki parmak izlerinin karşılaştırması yapılarak bu izlerin sanığa ait olup olmadığı tespit edilmeden mahkûmiyet kararı verilmesi,
+2- Sanık müdafiinin 05/11/2014 havale tarihli dilekçesinde, sanığın Gaziantep 25 Aralık Devlet Hastanesi Özürlü Sağlık Kurulu'nca "Tedavi ile İşlevselliği Olmayan Şizofreni" tanısı konulduğunun belirtilmesi karşısında, sanığın akıl sağlığı yönünden cezai ehliyetinin olup olmadığı hususunda tereddüt bulunması nedeniyle, sanığın daha önce tedavi gördüğü kurumlardan teşhis ve tedaviyi gösteren hasta tedavi müşahade kağıdı, epikriz gibi tüm belgelerin celp edilip dosyanın onaylı sureti ve bu belgelerle birlikte Ruh ve Sinir Hastalıkları Hastanesine ve gerekirse Adli Tıp Kurumu İlgili İhtisas Dairesine sevki sureti ile sanığın 5237 sayılı TCK'nın 32. maddesi kapsamında işlediği fiilin hukuki anlam ve sonuçlarını algılayıp algılayamadığına, söz konusu fiille ilgili olarak davranışlarını yönlendirme yeteneğinin önemli derecede azalmış olup olmadığına dair rapor aldırıldıktan sonra sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği halde eksik inceleme ile hüküm kurulması,
+Kanuna aykırı, sanık müdafinin temyiz itirazları bu nedenle yerinde olduğundan, bu sanık yönünden hükmün CMUK’nın 321. maddesi gereğince BOZULMASINA, 22/10/2019 tarihinde oybirliğiyle karar verildi.
