@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2019/3161 E. , 2019/12712 K.
+
+"İçtihat Metni" Kişiyi hürriyetinden yoksun kılma, tehdit suçlarından sanık ... hakkında 02.06.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nın 109/2-3,a,e, 106/2a maddeleri ve fıkraları uyarınca mahkumiyetine dair; ANKARA 21. Asliye Ceza Mahkemesinin 26.06.2014 gün ve 2014/105 esas, 2014/402 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafinin, sübuta, suç kastı bulunmadığına, takdiri ve kanuni indirim nedenlerinin uygulanmadığına ve eksik araştırma ile hüküm kurulduğuna yönelik yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 22.10.2019 gününde oybirliğiyle karar verildi.
