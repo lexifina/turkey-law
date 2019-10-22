@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2019/7668 E. , 2019/10079 K.
+
+"İçtihat Metni"
+
+Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Bakırköy 7. Ağır Ceza Mahkemesiyle Ankara Batı 11. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sadece sanık ... yönünden şahsi, hukuki ve fiili irtibat bulunmakla beraber, diğer sanıklar yönünden irtibat bulunmadığı, her iki dosyada sanık ... hakkındaki mevcut delillerin onaylı örneklerinin getirtilmesi ve davanın tefrikinin mümkün bulunması hususlarına nazaran, davaların birlikte yürütülmesinde yarar görülmediğinden, Bakırköy 7. Ağır Ceza Mahkemesinin 2019/131 E. sayılı dosyasıyla Ankara Batı 11. Asliye Ceza Mahkemesi 2019/355 E. sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Ankara Batı 11. Asliye Ceza Mahkemesinin 16/09/2019 gün ve 2019/355 E. 2019/632 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 22/10/2019 tarihinde oy birliğiyle karar verildi.
