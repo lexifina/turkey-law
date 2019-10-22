@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/24401 E. , 2019/10298 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik, dolandırıcılık, iftira
+HÜKÜM 1)TCK'nın 37/1 maddesi delaletiyle 207/1, 53, 58/6. maddeleri gereğince mahkumiyet (ayrı ayrı)
+2)TCK'nın 157/1, 52/2, 52/4, 53. maddeleri gereğince mahkumiyet (ayrı ayrı)
+3)TCK'nın 268/1 maddesi delaletiyle 267/1, 53, 58/6. maddeleri gereğince mahkumiyet (ayrı ayrı)
+
+Dolandırıcılık, özel belgede sahtecilik ve iftira suçundan sanıkların mahkumiyetine ilişkin hükümler sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanıkların fikir ve eylem birliği içerisinde hareket ederek mağdur ......'un kimlik bilgileri ile sanık ...'in fotoğrafının yapıştırılan kimlik fotokopisini kullanarak, katılan ...'ya ait oto kiralama şirketinden ... plakalı aracı iki günlüğüne kiraladıkları, sanık ... tarafından mağdur .... adına kiralama sözleşmesini imzalandığı, tanık ...'dan aracı teslim aldığı, sanıkların suça konu aracı Eskişehir'e getirmek suretiyle temyiz dışı sanık ...'ya 2.500 TL karşılığında satıldığı, sanıkların aracın satışından kaynaklanan parayı kendi aralarında paylaşmak suretiyle resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarını işledikleri iddia edilen olayda; olayın kamu kurumu olan trafik tescil şube müdürlüğünün maddi varlıklarından sayılan ehliyetin kullanılması ve kamu kurumu olan nüfus müdürlüğünün maddi varlıklarından sayılan nüfus cüzdanının kullanması nedeniyle, eylemlerinin TCK'nın 158/1-d maddesinde düzenlenen nitelikli dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delilleri ve takdiri ile birlikte hukuki ve fiili irtibatı sebebiyle özel belgede sahtecilik ve iftira suçlarının değerlendirme yetki ve görevinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, aynı kanunun 326/son maddesi uyarınca ceza miktarı yönünden kazanılmış haklarının saklı tutulmasına, 22/10/2019 tarihinde oybirliğiyle karar verildi.
