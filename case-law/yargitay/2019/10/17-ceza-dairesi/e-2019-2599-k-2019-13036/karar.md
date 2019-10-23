@@ -1,0 +1,8 @@
+17. Ceza Dairesi 2019/2599 E. , 2019/13036 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme, konut dokunulmazlığının ihlali, başkasına ait kimlik bilgilerini kullanma
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık, mala zarar verme, konut dokunulmazlığının ihlali, başkasına ait kimlik bilgilerini kullanma suçlarından verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+Gerekçeli kararın temyiz dışı sanık ...’in en son bildirdiği adrese tebliğine ilişkin tebligat parçasına "Tebliğ adresine gidildi. Muhatap tebliğ saatinde adreste olmadığından ve tebliğe haiz kimse bulunmadığından Tebligat Kanunu’nun 21. maddesi uygulanarak muhatabın kapısına 2 nolu haber kağıdı yapıştırılmış, muhatabın en yakın komşusuna haber verilmiştir. Tebliğ evrakı ... Mahalle Muhtarlığı’na teslim edilmiştir. Komşusu isim ve imzadan imtina etmiştir." açıklamaları yazılarak tebliğ yapılmış ise de, beyanda bulunan kişinin kim olduğu ve imzadan çekinme durumu belirlenmediği ve aynı zamanda haber verilen komşunun adı, hangi numarada ikamet ettiği tebliğ mazbatasında belirtilmeden yapılan tebliğ, Tebligat Kanunu'nun 21/1., 23/7 ve Tebligat Yönetmeliği'nin 30 ve 35. maddeleri hükümlerine uygun olarak yapılmamış olduğu, bu nedenle gerekçeli hükmün sanık ...’e yöntemine uygun olarak tebliğ edilip, tebellüğ belgesi ile verilmesi halinde temyiz dilekçelerinin eklenmesi ve bu konuda ek tebliğname düzenlenmesi için iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 23/10/2019 tarihinde oy birliğiyle karar verildi.
