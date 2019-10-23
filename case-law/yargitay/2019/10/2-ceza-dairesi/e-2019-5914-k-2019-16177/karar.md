@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2019/5914 E. , 2019/16177 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 karar sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak
+1) Müştekinin yıkatmak amacıyla suça konu oto yıkamaya bıraktığı aracının bagajında bulunan laptop bilgisayarının aynı oto yıkamada çalışan sanık tarafından gündüz vakti çalınması şeklinde gerçekleşen eylemde, sanığın aşamalardaki ifadelerinde müştekinin aracının temizliğini yaparken bagaj kısmında bulunan laptop bilgisayarı aldığını beyan ettiğinin anlaşılması karşısında, sanığın müştekiye ait bilgisayarı aldığı yerin, olay tarihi itibarıyla bina vasfında veya bir binanın eklentisi niteliğinde bir yer olup olmadığı hususu, keşif yapılmak suretiyle duraksamaya yer bırakmayacak şekilde belirlenip, sonucuna göre suça konu yerin bina veya eklentisi niteliğinde ise eylemin 5237 sayılı TCK'nın 142/1-b maddesi kapsamında kabul edilmesi gerektiği gözetilmeyerek eksik araştırmayla yazılı şekilde 5237 sayılı TCK'nın 141/1 maddesi ile hüküm kurulması,
+2) Kolluğun sanıktan şüphelenmesi üzerine yakalanması amacıyla sanığın evine gidilip kolluk tarafından olay anlatıldıktan sonra sanığın ikrarda bulunarak evde bulunan suça konu bilgisayarı iade ettiğinin anlaşılması karşısında, sanık hakkında TCK’nın 168/1 maddesinin uygulanması suretiyle eksik ceza tayini
+3) Sanığın tekerrüre esas alınan Samsun 5. Asliye Ceza Mahkemesinin 2010/606 Esas 2013/41 Karar sayılı mahkumiyetine konu suçun 5237 sayılı TCK'nın 141/1 maddesinde yazılı ''hırsızlık'' suçuna ait olduğu ve CMK'nın 253. maddesinde 6763 sayılı Kanun ile yapılan değişiklik sonrası uzlaşma kapsamına alındığının ve sanığın başka da tekerrüre esas alınabilecek sabıkası olmadığının anlaşılması karşısında, tekerrüre esas alınan bu ilam sebebi ile uyarlama yargılaması yapılarak sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı BOZULMASINA, bozma sonrası kurulacak hükümde 1412 sayılı CMUK’nın 326/son maddesinin gözetilmesine 23/10/2019 tarihinde oy birliğiyle karar verildi.
