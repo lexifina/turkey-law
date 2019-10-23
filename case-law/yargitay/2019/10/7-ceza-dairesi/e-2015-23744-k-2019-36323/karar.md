@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2015/23744 E. , 2019/36323 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında 5607 sayılı Yasaya muhalefet iddiası ile açılan kamu davasının yapılan yargılaması neticesinde, 25/10/2010 tarihinde hükmün açıklanmasının geri bırakılmasına karar verildiği, Gümrük İdaresi vekilinin yapmış olduğu itiraz üzerine, İstanbul 1.Ağır Ceza Mahkemesi'nin 16/05/2011 tarihli kararı ile itirazın kabulüne ve hükmün açıklanmasının geri bırakılmasına dair kararın kaldırılmasına karar verildiği, bunun üzerine yeni esasa kaydedilen dosyada sanık hakkında karar verilerek temyize konu hükmün kurulduğu, suç tarihi ve ele geçen eşyanın niteliği nazara alındığında, sanığın eyleminin 4733 sayılı Yasaya muhalefet suçunu oluşturduğu, bu suçtan doğrudan zarar görenin ise Tütün ve Alkol Piyasası Düzenleme Kurumu olduğu, bu nedenle hükmün açıklanmasının geri bırakılmasına ilişkin 25/10/2010 tarihli hükme yönelik Gümrük İdaresi'nin davaya katılma hakkının bulunmadığı ve mahkemece katılma kararı verilmiş olmasının da yasa yollarını kullanma hakkını vermeyeceği gözetilerek, hükmün açıklanmasının geri bırakılmasına ilişkin karara yönelik itiraz hakkı bulunmayan Gümrük İdaresi vekilinin itirazı yönünden merciince verilen itirazın kabulüne ilişkin karar yok hükmünde olduğundan, bu haliyle itiraz üzerine kaldırılan karara ilişkin olarak sanık hakkında mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 23/10/2019 tarihinde oy birliğiyle karar verildi.
