@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/367 E. , 2019/4102 K.
+
+"İçtihat Metni"Davacılar 1-... 2-... 3-... 4-... 5-... 6-... Mirasçıları a)... b)... c)... ile davalı ... arasındaki davadan dolayı ... 16. Asliye Hukuk Mahkemesince verilen 17.02.2016 gün ve 2013/571-2016/68 sayılı hükmü bozan Dairemizin 23.10.2018 gün ve 2018/1410-2018/3995 sayılı ilamı aleyhinde bir kısım davacılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davacılardan ...'ın mahkemece verilen karardan sonra öldüğü, vekili olan Avukat ...'nun bu davacının mirasçılarından vekâlet alamadığını 29.06.2018 tarihli dilekçesinde bildirdiğinden mirasçılarının tespiti ile Dairemiz bozma ilamının tebliğ edilerek yasal karar düzeltme süresinin geçmesi beklenip ... mirasçıları tarafından karar düzeltme talebinde bulunulması halinde gerekli işlemler tamamlandıktan sonra dosyanın Dairemize gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 23.10.2019 gününde oybirliğiyle karar verildi.
