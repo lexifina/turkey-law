@@ -1,0 +1,8 @@
+20. Hukuk Dairesi 2019/4207 E. , 2019/6191 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Dairenin 12/06/2019 tarih ve 2016/13529 - 2019/3963 E.K. sayılı kararında ... Kadastro Mahkemesine ait 2002/3 - 2006/7 E.K. sayılı dosyanın iş bu dosya içine alınması amacıyla dosyanın yerel mahkemeye geri çevrilmesine karar verilmişse de, geri çevirme kararı üzerine gelen ve Dairenin 2019/4207 Esasına kaydedilen dava dosyasının incelenmesinde, söz konusu .... Kadastro Mahkemesinin 2002/3 - 2006/7 E.K. sayılı dosyasının ... Asliye Hukuk Mahkemesinin 2013/1332 Esas sayılı dosyasına gönderildiğinden bahisle istenen dava dosyasının gönderilemediğinin bildirildiği görülmüştür. Ancak .... Asliye Hukuk Mahkemesinin 2013/1332 Esas sayılı dava dosyasının incelenmesinde ise ... Kadastro Mahkemesine ait 2002/3 - 2006/7 E.K. sayılı dosyanın bulunmadığı anlaşılmıştır. Açıklanan nedenle; .... Kadastro Mahkemesine ait 2002/3 - 2006/7 E.K. sayılı dava dosyasının bulunarak bu dosya içine alınması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 23/10/2019 günü oybirliğiyle karar verildi.
