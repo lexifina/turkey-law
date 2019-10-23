@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2019/620 E. , 2019/16949 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili için açılan ilk davada saklı tutulan bedelin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 4. Hukuk Dairesince istinaf isteminin kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili için açılan ilk davada saklı tutulan bedelin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idare vekilince yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 4.Hukuk Dairesince davalı idarenin istinaf başvurusunun faiz başlangıç tarihi yönünden 6100 sayılı HMK'nun 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında karar verilmiş olup, hüküm taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; tarım arazisi niteliğindeki ... İli, ... İlçesi, ... Köyü 416 parsel sayılı taşınmaza kamulaştırmasız elatma tazminat bedelinin taraflar arasında görülüp kesinleşen ... Asliye Hukuk Mahkemesinin 2012/218 E,2015/625 K, sayılı davada tespit edilen bedel esas alınmak suretiyle davanın kabulüne karar verilmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan davalı idarenin istinaf başvurusunun esastan reddi ile faiz başlangıç tarihi yönünden 6100 sayılı HMK'nun 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1-)Dava konusu 416 parsel taşınmazın tapu kaydına göre 9/16 payın 24/11/2015 tarihinde satış yolu ile davacıya intikal ettiği davacı ...'in aynı zamanda asıl davanın davacısı ... mirasçısı olduğu anlaşıldığından ilk dava tarihinden itibaren faize hükmedilmesi gerektiğinin düşünülmemesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+... Bölge Adliye Mahkemesi 4. Hukuk Dairesinin gerekçeli kararının 1 nolu bendinde yer alan (dava tarihi olan 23/05/2017 ) ibaresinin çıkarılarak, yerine (ilk dava tarihi olan 24/05/2012) ibaresinin yazılmasına,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi'ne GÖNDERİLMESİNE, davacıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 23/10/2019 gününde oybirliğiyle karar verildi.
