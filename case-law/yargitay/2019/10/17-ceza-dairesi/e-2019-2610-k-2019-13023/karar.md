@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2019/2610 E. , 2019/13023 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme, iş yeri dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık, mala zarar verme ve iş yeri dokunulmazlığının ihlali suçlarından verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+7201 sayılı Tebligat Kanunu’nun 10. maddesine göre tebligatın, öncelikle sanığın beyan ettiği, en son adrese yapılması, bu adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilip, bu adrese tebligatın yapılması gerekir. Bir adrese ilk defa tebligat yapılacaksa 7201 sayılı Tebligat Kanunu'nun 21, daha önce tebligat yapılmış adrese tekrar tebligat yapılacaksa da aynı Kanun'un 35. maddesine göre tebliğ işlemi gerçekleştirilecektir.
+Oluşa ve tüm dosya içeriğine göre; temyiz dışı sanık ... hakkında, hırsızlık suçundan yokluğunda 16.04.2015 günü verilen kararın sanık ...’in savunmasında bildirdiği adresine tebligat çıkarılmasına rağmen iade edildiği, bila tebliğ iade edilmesi üzerine MERNİS adresinin araştırılması gerekirken daha önceden tebligat yapılmayan bir adrese doğrudan Tebligat Kanunu'nun 35. maddesine göre gerekçeli kararın tebliğ edildiği bu nedenle de bu tebligatın usulsüz olduğunun anlaşılması karşısında; yukarıda belirtilen eksiklik giderilerek MERNİS adresi araştırması yapılarak sanığın MERNİS adresine usulüne uygun olarak gerekçeli kararın tebliğ edilmesi sağlanılarak, sunulması halinde temyiz dilekçesi de eklenmek ve ek tebliğname düzenlenmek üzere incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı’na TEVDİİNE, 23/10/2019 tarihinde oy birliğiyle karar verildi.
