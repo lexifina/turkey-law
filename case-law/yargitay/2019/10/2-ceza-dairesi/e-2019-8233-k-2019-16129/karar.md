@@ -1,0 +1,19 @@
+2. Ceza Dairesi 2019/8233 E. , 2019/16129 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1-Sanık ...'in hakkında kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde;
+Yüzüne karşı verilen 01/03/2016 tarihli hükmü, 1412 sayılı CMUK'nın 310. maddesinde öngörülen bir haftalık yasal süreden sonra 10/03/2016 tarihinde temyiz eden sanığın temyiz isteminin, aynı Kanun'un 317. maddesi gereğince REDDİNE,
+2-Sanıklar ... ve ... hakkında müşteki ...'a yönelik konut dokunulmazlığını bozma ve mala zarar verme suçlarından kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde;
+Sanıklar hakkında müşteki ...'a yönelik konut dokunulmazlığını bozma suçundan kurulan hükümde, müştekinin evinin eklentisi niteliğinde olan apartman boşluğuna girmesi ile konut dokunulmazlığını bozma suçunun tamamlandığı gözetilmeden, suçun teşebbüs aşamasında kaldığı kabul edilerek sanıklar hakkında TCK'nın 35.maddesi uyarınca indirim yapılması aleyhe temyiz olmadığından bozma sebebi yapılmamış, 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 karar sayılı iptal kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle, hükümlerin istem gibi ONANMASINA,
+3-Sanıklar ... ve ... hakkında müşteki ...'a yönelik hırsızlık suçundan kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya kapsamına göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanıklar hakkında kurulan hükümlerde, TCK'nın 142/1-b maddesi uyarınca belirlenen 2 yıl hapis cezasından, aynı Kanun'un 35. maddesi uyarınca 1/3 oranında indirim yapılması sırasında 1 yıl 4 ay yerine hesap hatası sonucu 1 yıl 6 ay hapis cezasına hükmedilmesi suretiyle fazla ceza tayini,
+Bozmayı gerektirmiş, sanıklar ve sanık ... müdafiinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle BOZULMASINA, bozma kararının CMUK'nın 325. maddesi gereğince temyiz istemi reddedilen sanık ...'e sirayetine, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanıklar ..., ... ve ... hakkında 5237 sayılı TCK'nın 142/1-b maddesi uyarınca hükmolunan 2 yıl hapis cezasının aynı Kanun'un 35. maddesi uyarınca 1/3 oranında indirilmesi sonucu 1 yıl 4 ay hapis cezası olarak belirlenmesine karar verilmek suretiyle, diğer yönleri usul ve Kanuna uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA,
+4-Sanıklar ... ve ... hakkında katılanlar ... ve ...'e yönelik eylemleri nedeniyle kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde;
+Sanıkların savunmalarının aksini gösteren, mahkumiyetlerine yeterli, her türlü şüpheden uzak, hukuka uygun, kesin ve inandırıcı kanıtların bulunmaması karşısında; sanıkların beraatleri yerine yazılı şekilde mahkumiyetlerine karar verilmesi,
+Bozmayı gerektirmiş, sanıklar ve sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı BOZULMASINA, bozma kararının CMUK'nın 325. maddesi gereğince temyiz istemi reddedilen sanık ...'e sirayetine 23/10/2019 tarihinde oybirliğiyle karar verildi.
