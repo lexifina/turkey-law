@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2018/167 E. , 2019/4888 K.
+
+"İçtihat Metni"Davacı ...Ş. vekili Av. ... ile davalı ... Ltd. Şti. vekili Av. ... arasında görülen dava hakkında Ankara 12. Asliye Ticaret Mahkemesi'nden verilen 2014/748 esas ve 2014/176 karar sayılı ve 23.09.2014 tarihli hükmün onanmasına ilişkin Dairemizin 2015/9152 esas ve 2016/3198 karar sayılı ve 26/02/2016 tarihli ilamına karşı davacı vekilince süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği görüşülüp düşünüldü
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere ve özellikle davalının cari hesap alacağının dikkate alınması bir mahsup işlemi olmasına göre, Hukuk Usulü Muhakemeleri Kanunu'nun 440.maddesinde sayılan hallerden hiçbirisine uymayan davacı vekilinin karar düzeltme isteminin REDDİNE, 31,70 -TL harç ve takdiren 384,00-TL. para cezasının karar düzeltme isteyen davacıdan alınarak Hazineye gelir kaydedilmesine, 23/10/2019 gününde oybirliğiyle karar verildi.
