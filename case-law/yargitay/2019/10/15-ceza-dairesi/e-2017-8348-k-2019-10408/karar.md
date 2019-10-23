@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/8348 E. , 2019/10408 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK’nın 158/1-i, 43, 62, 52, 53 maddeleri gereğince mahkumiyet (Her iki sanık)
+
+Sanıkların nitelikli dolandırıcılık suçundan mahkumiyetine ilişkin hükümler, sanık ... ve sanık ... müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanıkların, katılana ait olan... Tekstil İnşaat ve San. Tic. Ltd. Şti.'nden aldıkları tekstil ürünlerinin semt pazarlarında sattıkları, olay tarihinde katılan şirketten satın aldıkları giysiler için suça konu çekleri katılana verdikleri, ancak suça konu 30/04/2012 keşide tarihli 10.000 TL bedelli çek ile 30/05/2012 tarihli 10.000 TL bedelli çekin keşidecisi ... olarak yazıldığı halde gerçekte çekin diğer sanık ... tarafından kardeşi ...'nun ismini yazarak imzalamak suretiyle katılana borcuna karşılık verdikleri, katılanın daha önceden aralarında ticari ilişki olduğu için çekleri kabul ettiği, çeklerin tahsili için katılan tarafından bankaya ibrazında çeklerin karşılıksız çıktığı,bunun üzerine sanıklar hakkında karşılıksız çıkan çekler ile ilgili icra takibine başlandığı, sanıkların imza inkarında bulundukları, sanıkların bu şekilde üzerine atılı suçları işlediği iddia olunan somut olayda; suça konu çekin gerçek bir çek olması, sanığın çeki kardeşi ...’nun bilgisi dahilinde katılana verdiği anlaşılmakla; atılı suçun yasal unsurlarının oluşmadığı gerekçesiyle sanıkların beraatlarına hükmedilmesi gerektiği gözetilmeden yazılı şekilde mahkumiyetlerine hükmolunması,
+Kanuna aykırı olup sanık ... ve sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı yasanın 8. maddesi uyarınca uygulanması gereken CMUK'un 321. maddesi gereğince hükümlerin BOZULMASINA, 23/10/2019 tarihinde oybirliğiyle karar verildi.
