@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2019/585 E. , 2019/4865 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki taksirle orman yangını nedeniyle maddi tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 09/10/2018 gün ve 2016/7408-2018/6006 sayılı ilamıyla onanmasına karar verilmiştir. Süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla HUMK’un 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Temyiz ilamında bildirilen gerektirici nedenler karşısında Hukuk Usulü Muhakemeleri Kanunu’nun değişik 440. maddesinde sayılan nedenlerden hiç birine uygun olmayan davacının aşağıdaki bendin kapsamı dışında kalan karar düzeltme istemleri reddedilmelidir.
+2-Davacının diğer karar düzeltme istemine gelince,
+Dava, taksirle orman yangını nedeniyle maddi tazminat istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş; davacı vekilinin temyizi üzerine karar Dairemizin 09/10/2018 gün, 2016/7408-2018/6006 sayılı ilamı ile onanmış, davacı vekili kararın düzeltilmesini istemiştir.
+7139 sayılı Kanun'un 33. maddesi ile 3234 sayılı Kanun'un 33. maddesi uyarınca davacı ... Genel Müdürlüğü, 2/7/1964 tarihli ve 492 sayılı Harçlar Kanununa göre alınan harçlardan muaftır. Bu nedenle davacı kurumdan temyiz harcı ve onama harcı alınması doğru değildir. Açıklanan nedenlerle davacının karar düzeltme isteğinin kabulü ile Dairemizin 09/10/2018 gün, 2016/7408-2018/6006 sayılı onama ilamındaki harca yönelik kısmın düzeltilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda (2) sayılı bentte açıklanan nedenle davacının karar düzeltme isteğinin kabulü ile, Dairemizin 09/10/2018 gün, 2016/7408-2018/6006 sayılı onama ilamındaki “... aşağıda yazılı onama harcının davacıya yükletilmesine, peşin alınan harcın bundan mahsubuna....” söz dizilerinin çıkarılmasına, yerine “davacı kurum harçtan muaf olduğundan harç alınmasına yer olmadığına, peşin alınan temyiz harçlarının iadesine” cümlesinin yazılarak onama ilamının bu şekilde DÜZELTİLMESİNE, davacının diğer karar düzeltme istemlerinin ilk bentte açıklanan nedenlerle REDDİNE 23/10/2019 gününde oy birliğiyle karar verildi.
