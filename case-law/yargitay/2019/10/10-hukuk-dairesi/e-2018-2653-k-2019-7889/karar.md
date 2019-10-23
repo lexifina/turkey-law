@@ -1,0 +1,33 @@
+10. Hukuk Dairesi 2018/2653 E. , 2019/7889 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : Samsun Bölge Adliye Mahkemesi 7. Hukuk Dairesi
+No : 2017/2567-2018/369
+İlk Derece
+Mahkemesi : Samsun 3. İş Mahkemesi
+No : 2016/423-2017/236
+
+Dava, sigortalılık başlangıç tarihinin tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalı kurum vekili tarafından istinaf yoluna başvurulması üzerine, Samsun Bölge Adliye Mahkemesi 7. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+Samsun Bölge Adliye Mahkemesi 7. Hukuk Dairesince verilen kararın, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+I-İSTEM:
+Davacı vekili dava dilekçesinde özetle; müvekkilinin 28.08.1984 tarihinde Samsun DSİ 7. Bölge Müdürlüğü unvanlı işyerinde işe girerek burada bir süre çalıştığını, işverenin işe ilk giriş bildirgesini kuruma verdiğini; ancak primlerin yatırılmadığını ve dönem bordrolarında da ismi bulunmadığından bu tarihin sigortalılık başlangıcına esas alınmadığını belirterek, müvekkilinin davalı SGK da işlem gören işyerinde 28.08.1984 tarihinde 1 gün süre ile hizmet akdi ile çalıştığının tespitine karar verilmesini talep ve dava etmiştir.
+II-CEVAP:
+Davalı Kurum vekili cevap dilekçesinde özetle; davanın reddine karar verilmesini talep etmiştir.
+III-MAHKEME KARARI:
+A-İLK DERECE MAHKEME KARARI
+İlk derece Mahkemesi tarafından,
+“Davanın kabulüne, davacının 41651.01 nolu iş yerinde 28/08/1984 tarihinde günün asgari ücreti üzerinden hizmet aktine dayalı olarak çalıştığının tespitine,” şeklinde karar verilmiştir.
+İSTİNAF SEBEPLERİ:
+Davalı Kurum vekili istinaf dilekçesinde özetle; aleyhe olan kararı kabul etmediklerini belirterek, kararın kaldırılmasını talep etmiştir.
+B-BÖLGE ADLİYE MAHKEMESİ KARARI
+Bölge Adliye Mahkemesi tarafından,
+“1-İlk derece mahkemesinin kararının yasal ve hukuksal gerekçeleri ile dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik bulunmadığından 6100 sayılı HMK'nun madde 353/1-b.1 hükmü gereğince davalı vekilinin istinaf başvurusunun esastan reddine,” şeklinde karar verilmiştir.
+IV-TEMYİZ KANUN YOLUNA BAŞVURU VE NEDENLERİ:
+Davalı Kurum vekili temyiz dilekçesinde özetle; işverenin dosyasının kurumdan celbi ile işverenin kim olduğunun araştırılması gerektiği, davacının hizmetlerinin eksik bildirildiği iddiasının doğru olmadığı, Mahkemece re’sen araştırma yapılarak uyuşmazlık konusu hususun kanıtlanması gerektiği gerekçeleri ile kararın bozulmasını talep etmiştir.
+V-İLGİLİ HUKUK KURALLARI VE ESASIN İNCELEMESİ:
+Davanın yasal dayanağını 5510 sayılı Kanunun Geçici 7. maddesi yollamasıyla uygulanan mülga 506 sayılı Kanunun 79/10 ve 108. maddeleri oluşturmaktadır. 506 sayılı Kanunun 108. maddesine göre, “malullük, yaşlılık ve ölüm sigortalarının uygulanmasında nazara alınacak sigortalılık süresinin başlangıcı, sigortalının, yürürlükten kaldırılmış 5417 ve 6900 sayılı Kanunlara veya bu Kanuna tabi olarak ilk defa çalışmaya başladığı tarihtir”. Olağan olarak sigortalılık niteliği, 506 sayılı Kanunun 2. maddesine göre hizmet akdinin kurulması ve 6. madde gereğince çalışmaya başlaması ile edinilir. Fiili çalışma saptanmadıkça, sadece hizmet akdine dayanılması halinde sigortalılık söz konusu olamaz. Fiili veya gerçek çalışmayı ortaya koyacak belgeler, işe giriş bildirgesiyle birlikte 506 sayılı Kanunun 79. maddesinde belirtilen sigortalının gün sayısını, kazanç durumunu, çalışma tarihleriyle birlikte ortaya koyan aylık sigorta gün bilgileri ile Sosyal Sigorta İşlemleri Yönetmeliğinin 17. maddesinde belirtilen 4 aylık prim bordroları gibi Kuruma verilmesi zorunlu belgelerdir. Yöntemince düzenlenip süresi içerisinde Kuruma verilen işe giriş bildirgesi, kişinin işe alınmış olduğunu gösterirse de fiili çalışmanın varlığının ortaya konulması açısından tek başına yeterli kabul edilemez. Sigortalılıktan söz edebilmek için, çalışmanın varlığı, Yargıtay uygulamasında 506 sayılı Kanunun 79/10. maddesine dayalı sigortalılığın tespiti davaları yönünden kabul edilen ilkelere uygun biçimde belirlenmelidir. Zira sigortalılığın başlangıcına yönelik her dava sigortalılığın tespiti istemini de içerir. Aksine düşünce, özellikle yaşlılık aylığının kabulü için öngörülen sigortalılık süresi yönünden çalışanlar ile çalışmayanlar arasında adaletsiz ve haksız bir durum yaratır. Bu nedenle, işe giriş bildirgesinin verildiği ancak yasal diğer belgelerin bulunmadığı durumlarda çalışma olgusunu ortaya koyabilecek inandırıcı ve yeterli kanıtlar aranmalı, kamu düzenine dayalı bu tür davalarda Hakim, görevi gereği doğrudan soruşturmayı genişleterek sigortalılık koşullarının oluşup oluşmadığını belirlemelidir. Bu yön, Yargıtay Hukuk Genel Kurulu’nun 16.09.1999 gün 1999/21-510-527, 30.06.1999 gün 1999/21-549-555, 05.02.2003 gün 2003/21-35-64, 15.10.2003 gün 2003/21-634-572, 03.11.2004 gün 2004/21-480-579 ve 2004/21-479-578, 10.11.2004 gün 2004/21-538 ve 01.12.2004 gün 2004/21-629 sayılı kararlarında da vurgulanmıştır.
+Yukarıdaki bilgiler ışığında, Mahkemece re’sen araştırma ilkesi ışığında, dava dışı işveren DSİ nezdindeki çalışmaya ilişkin tüm kayıt ve belgeler (özellikle işe giriş belgesi, davacıya yapılan ödemelere ait kayıtlar, davacının çalışmasına ilişkin belgeler ve şahsi sicil dosyası gibi belgeler) araştırılarak dosyaya celp edilmeli; DSİ’ye, sigortalı işe giriş belgesi eklenmek suretiyle müzekkere yazılarak, davacının iddia ettiği tarihte çalışmasının olup olmadığı araştırılmalı; dönem bordrolarından re’sen belirlenecek yeteri kadar bordro tanığının bilgi ve görgülerine başvurulmalı ve bu şekilde gerçek çalışma olgusu somut ve inandırıcı bilgilere dayalı biçimde kanıtlanmalı ve sonucuna göre karar verilmelidir.
+Mahkemece, açıklanan maddi ve hukuki esaslar gözetilmeksizin, eksik araştırma ve inceleme ile yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve Samsun Bölge Adliye Mahkemesi 7. Hukuk Dairesinin istinaf başvurusunun esastan reddine ilişkin kararının kaldırılarak İlk Derece Mahkemesince verilen hüküm bozulmalıdır.
+SONUÇ: Samsun Bölge Adliye Mahkemesi 7. Hukuk Dairesi kararının HMK’nın 373/1 maddesi gereği kaldırılarak, temyiz edilen ilk derece mahkemesi hükmünün yukarıda açıklanan nedenlerle BOZULMASINA, dosyanın kararı veren İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, 23.10.2019 gününde oybirliğiyle karar verildi.
