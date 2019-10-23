@@ -1,0 +1,10 @@
+13. Hukuk Dairesi 2019/4070 E. , 2019/10395 K.
+
+"İçtihat Metni". vekili avukat ... ile ...vekili avukat ... aralarındaki dava hakkında ... 2. Asliye Hukuk Mahkemesinden verilen 10/09/2015 tarih ve 2015/76-2015/586 sayılı hükmün Dairemizin 29/11/2018 tarih ve 2018/2970-2018/11512 sayılı ilamıyla bozulmasına karar verilmişti. Süresi içinde davacı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+K A R A R
+Davacı, davalı şirketin proje aşamasında ancak bittiğinde koşullarının çok avantajlı olduğunu iddia ettiği termal kaplıca tesisinden 6.700,00 TL olan hisselerden 24 adet hisseyi 160.800,00 TL'ye satın aldığını, bedelin tamamının ödendiğini, fakat davalı şirketin davaya konu taşınmazları teslim etmediğini ve anahtar teslimi gerçekleştirmediğini belirterek, 160.800,00 TL'nin ödendiği tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece; davanın kabulüne ilişkin verilen karar, davalının temyizi üzerine Dairemizin 29.11.2018 tarih ve 2018/2970 Esas 2018/11512 Karar sayılı ilamı ile bozulmuş, bu kez davacı tarafından karar düzeltme isteminde bulunulmuştur.
+1-Her ne kadar Dairemizin bozma ilamına yönelik davacı tarafından karar düzeltme isteminde bulunulmuş ise de, davacı vekilinin 14.10.2019 tarihli dilekçe ile davadan vazgeçtiğini beyan ettiği görülmüştür. Bu durumda, mahkemece feragat konusunda değerlendirme yapılarak bir karar verilmesi gerekliliği hasıl olmakla, bozma ilamımızın kaldırılarak hükmün bu gerekçeyle bozulmasına karar vermek gerekmiştir.
+2-Bozma nedenine göre, davacının karar düzeltme itirazlarının bu aşamada incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle Dairemizin 29.11.2018 tarih ve 2018/2970 Esas 2018/11512 Karar sayılı bozma ilamının kaldırılmasına ve hükmün yazılı gerekçeler ile BOZULMASINA, 2 nolu bentte açıklanan nedenlerle davacının karar düzeltme itirazlarının bu aşamada incelenmesine yer olmadığına, aşağıda dökümü yazılı 92,50 TL. karar düzeltme harcının karar düzeltme isteyene iadesine, 23/10/2019 gününde oybirliğiyle karar verildi.
