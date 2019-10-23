@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2018/1542 E. , 2019/6614 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Antalya 3. Asliye Ticaret Mahkemesi'nce verilen 18/02/2016 gün ve 2015/399 - 2016/112 sayılı kararı onayan Daire'nin 18/12/2017 gün ve 2016/12713 - 2017/7356 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, borçlu şirkete 31/12/2013 tarihinde kıymet takdirinin tebliğ edildiğini, bunun üzerine borçlu şirketin 07/01/2014 tarihinde Antalya 3. İcra Hukuk Mahkemesinin 2014/20 E. sayılı dosyası ile dava açtığını, davacının davayı 15 gün sonra açtığını, söz konusu davanın süresinde açılmadığını, zamanaşımı itirazında bulunulmasının 5 günlük itiraz ve 7 günlük şikayet sürelerine tabi olduğunu, 14/03/2012-01/10/2012, 07/10/2012- 24/04/2013 tarihleri arasında işlem yapılmayarak 6 aylık zamanaşımı süresinin geçtiğinin iddia edildiğini, buna göre zamanaşımı süresinin işlemeye başladığı tarihin 14/03/2012 olduğunu, çeklerde zamanaşımı süresinin 3 yıla çıkarıldığı tarihin ise 03/02/2012 olduğunu, bu kanunun yürürlüğe girmesinden sonra zamanaşımı süresinin işlemeye başladığını, bu nedenle yeni kanun hükümlerinin uygulanması gerektiğini ileri sürerek, zamanaşımının gerçekleştiği iddiasıyla icranın geri bırakılması kararının kaldırılmasını talep ve dava etmiştir.
+Davalı davanın reddini savunmuştur.
+Mahkemece iddia, savunma ve tüm dosya kapsamına göre davanın reddine dair verilen karar davacı vekilinin temyizi üzerine Dairemizce onanmıştır.
+Davacı vekili bu kez karar düzeltme talebinde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere, 6103 sayılı Türk Ticaret Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanunun 6. maddesi uyarınca, 6102 sayılı Türk Ticaret Kanunu 750. maddesi ve 6273 sayılı Çek Kanununda Değişiklik Yapılmasına Dair Kanun hükümlerinin işbu davada uygulanamayacak olmasına göre davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 17,70 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 389,49 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine'ye gelir kaydedilmesine, 23/10/2019 tarihinde oybirliğiyle karar verildi.
