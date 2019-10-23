@@ -1,0 +1,16 @@
+16. Ceza Dairesi 2019/1709 E. , 2019/6344 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Malatya 2. Ağır Ceza Mahkemesinin 11.09.2018 tarih ve 2018/261 - 2018/604 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62/1, 58/9, 53, 63. maddeleri gereği mahkumiyete dair istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Suç işlemek amacıyla örgüt kurma, yönetme, örgüte üye olma, üye olmamakla birlikte örgüt adına suç işleme veya örgüte bilerek isteyerek yardım etme suçlarında etkin pişmanlık şahsi cezasızlık veya cezadan indirim yapılması gereken haller olarak kabul edilmiştir.
+Amaç suçun işlenişine iştirak etmeksizin, hakkında bir soruşturma başlamadan önce örgütten gönüllü olarak ayrıldığını ilgili makamlara bildirmesi halinde (221/2 m.), hakkında soruşturma başladıktan sonra, gönüllü olarak teslim olup, örgütün yapısı ve faaliyetleri çerçevesinde işlenen suçlarla ilgili bilgi vermesi (221/4 m. ilk cümle), verilen bilgilerin samimi ve örgütlü suçlarla mücadelede yararlı olması halinde, sanık yakalandıktan sonra pişmanlık duyarak örgütün dağılmasını veya mensuplarının önemli ölçüde yakalanmasını sağlamaya elverişli bilgi vermesi halinde (221/3 m.), sanık hakkında şahsi cezasızlık nedeni uygulanacaktır.
+Amaç suça elverişli vahim nitelikte sayılan eylemler gerçekleştirilmeden yakalanan, örgüt kuran, yöneten, örgüte üye olan, üye olmamakla birlikte örgüt adına suç işleyen veya örgüte bilerek isteyerek yardım edenlerin örgütün yapısı ve faaliyetleri hakkında bilgi vermesi halinde cezadan indirim yapılacaktır (221/4. fıkra 2. cümle).
+Somut olayda sanığın adliye önündeki örgütsel protesto gösterilerine katıldığı ve cep telefonuna Bylock yüklediği hususlarını kabul ettiği, yükleyen kişi ve Bylock litesindeki ekli kişilerden bahsettiği anlaşılmakla vermiş olduğu bilgilerin konumuna uygun ve samimi olup olmadığı örgütsel suçlarla mücadelede yarar sağlayıp sağlamadığı ilgili birimlerden sorulup gerektiğinde bu hususta sanığında yeniden beyanı alınarak buna göre sanık hakkında TCK'nın 221/4-2. cümlesi uyarınca etkin pişmanlık hükümlerinin uygulanıp uygulanmayacağı karar yerinde tartışılıp sonucuna göre sanığın hukuki durumunun tayin ve takdiri yerine eksik araştırma sonucu yazılı şekilde karar verilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, tutuklulukta geçirdiği süreye ve mevcut delil durumuna göre tahliye talebinin reddi ile tutukluluk halinin devamına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Malatya 2. Ağır Ceza Mahkemesine, kararın bir örneğinin Gaziantep Bölge Adliye Mahkemesi 18. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.10.2019 tarihinde oybirliğiyle karar verildi.
