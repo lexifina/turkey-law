@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 13. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 13. Hukuk Dairesi",
+  "esas_no": "2019/2030",
+  "karar_no": "2019/1452",
+  "decision_date": "2019-10-23",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=540788400",
+  "source_id": "540788400",
+  "source_sha256": "b36212f375ebb5f449e9d58449fa788f1fc252b8f6086014de0bcb2f13c70f26",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:540788400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
