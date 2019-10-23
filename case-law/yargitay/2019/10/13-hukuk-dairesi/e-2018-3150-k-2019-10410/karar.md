@@ -1,0 +1,6 @@
+13. Hukuk Dairesi 2018/3150 E. , 2019/10410 K.
+
+"İçtihat Metni"1-..., 2-... vekilleri avukat ... ile ... vekili avukat ...aralarındaki dava hakkında ... Asliye Hukuk Mahkemesinden verilen 22/03/2018 tarih ve 2017/799-2018/193 sayılı hükmün taraflar avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı vekili Av. ... ile davacılar vekili ...'in gelmiş olmalarıyla duruşmaya başlanılmış ve hazır bulunan avukatların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşuldu.
+K A R A R
+Mahkeme kararının davacılar ve davalı tarafından temyiz edildiği ancak; davacıların peşin temyiz harcı ile karar ilam harcını yatırmadığı anlaşılmaktadır. Bu durumda, davacılara eksik harcı ikmal etmesi için HUMK'nun 434.maddesi uyarınca mehil verilmesi, harç süresi içinde ikmal edildiği takdirde dosyanın temyiz incelemesi yapılmak üzere geri gönderilmesi süresi içinde harç yatırılmadığı takdirde kararın davacılar yönünden temyiz edilmemiş sayılmasına, karar verilmesi için dosyanın mahalli mahkemesine geri çevrilmesine karar verilmesi gerekmiştir.
+SONUÇ ; Yukarıda açıklanan şekilde işlem yapılmak üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 23/10/2019 gününde oybirliğiyle karar verildi.
