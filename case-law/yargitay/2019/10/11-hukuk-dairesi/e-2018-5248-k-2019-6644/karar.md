@@ -1,0 +1,16 @@
+11. Hukuk Dairesi 2018/5248 E. , 2019/6644 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA BÖLGE ADLİYE MAHKEMESİ 20. HUKUK DAİRESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Ankara 4. Fikri ve Sınaî Haklar Hukuk Mahkemesince verilen 16/10/2017 tarih ve 2016/217 E- 2017/361 K. sayılı kararın davacı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin esastan reddine dair Ankara Bölge Adliye Mahkemesi 20. Hukuk Dairesince verilen 12/07/2018 tarih ve 2018/152 E- 2018/838 K. sayılı kararın Yargıtay'ca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davacı şirketin "CEP" asıl unsurlu tanınmış markaların sahibi olduğunu, davalı şirketin bu markalarla iltibas yaratacak derecede benzer olan 2014/95520 sayılı “İDOCEP” ibareli marka başvurusuna davacı tarafından yapılan itirazın nihai olarak TPMK YİDK reddedildiğini, oysa ki başvuru markası ile davacı markaları arasında iltibasa yol açacak düzeyde benzerlik bulunduğunu ve davacının seri markalarından biri olarak algılanacağını, başvurunun kötü niyetli olduğunu ileri sürerek YİDK'in 2016-M-3125 sayılı kararının iptaline, 2014/95520 sayılı “İDOCEP” ibareli marka tescil edilmişse hükümsüzlüğüne ve sicilden terkinine karar verilmesini istemiştir.
+Davalı Kurum vekili, kurum kararının usul ve yasaya uygun olduğunu savunarak, davanın reddine karar verilmesini istemiştir.
+Davalı şirket vekili, başvuru markası ile itiraza mesnet markalar arasında iltibasa yol açacak derecede benzerlik bulunmadığını savunarak davanın reddine karar verilmesini istemiştir.
+Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, taraf markaları kapsamındaki emtiaların aynı olduğu, davacının "CEP" asıl unsurlu itiraza mesnet markaları ile davalının "İDOCEP" ibareli başvuru markası arasında biçim, düzenleme, tertip ve tarzı itibariyle görsel, sescil ve anlamsal olarak ortalama tüketicileri iltibasa düşürecek derecede bir benzerlik bulunmadığı ve iltibas oluşturmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili istinaf etmiştir.
+Ankara Bölge Adliye Mahkemesince tüm dosya kapsamına göre, davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kuralları gözetildiğinde İlk Derece Mahkemesince verilen kararda bir isabetsizlik olmadığının anlaşılmasına göre yapılan istinaf başvurusunun HMK'nın 353/b-1 maddesi uyarınca Bölge Adliye Mahkemesince esastan reddine ilişkin kararın usul ve yasaya uygun olduğu kanısına varıldığından Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının Bölge Adliye Mahkemesine gönderilmesine, aşağıda yazılı bakiye 8,50 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 23/10/2019 tarihinde kesin olarak oybirliğiyle karar verildi.
