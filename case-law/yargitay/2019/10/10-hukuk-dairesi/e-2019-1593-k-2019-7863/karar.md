@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2019/1593 E. , 2019/7863 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... arasındaki dava hakkında Bolu İş Mahkemesinden verilen 20/09/2018 günlü ve 2016/616 E. - 2018/421 K. sayılı kararın davalı Kurum avukatı tarafından istinaf yoluna başvurulması üzerine Sakarya Bölge Adliye Mahkemesi 9. Hukuk Dairesinin 22/01/2019 gün ve 2019/21 E. - 2019/87 K. sayılı hükmü ile istinaf isteminin esastan reddine dair verilmiş olan kararın temyizen incelenmesi davalı Kurum avukatı tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+Dosya kapsamında davacı ...'ın askerlik sevk ve terhis tarihlerinin ilgili Askerlik Şubesi Başkanlığı'ndan gelen cevabın eklenerek Dairemize geri gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 23.10.2019 gününde oybirliğiyle karar verildi.
