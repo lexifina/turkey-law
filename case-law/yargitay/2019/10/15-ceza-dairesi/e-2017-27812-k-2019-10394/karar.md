@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/27812 E. , 2019/10394 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeni ile güveni kötüye kullanma
+HÜKÜM : Beraat (her iki sanık)
+
+Hizmet nedeni ile güveni kötüye kullanma suçundan sanıkların beraatlerine ilişkin hükümler, katılan vekili ve sanıklar müdafii tarafından (vekalet ücretiyle sınırlı) olarak temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanıklardan,....ile katılanın... Ltd. Şirketinde ortak oldukları ve birlikte işlettikleri, diğer sanığın da sanık ....’ın babası olduğu ve katılan ile ticari ilişki olduğu, şirket işlerinde kullanmak üzere... plakalı aracı satın aldıkları ancak aracın trafikte ... adına kayıtlı olduğu, şirket işlerinde kullanmak üzere tekrar araç almaya karar verdikleri ve... isimli firmadan ...plakalı suça konu aracın satış işlemlerini yaptıkları ve trafikte katılan adına kayıtlı olduğu, aracın ödemesini banka aracılığı ile yaptıktan sonra, ...’ın... plakalı aracı Bakırköy ilçesinde otoparka teslim etmesi gerekirken teslim etmediği ve sanıkların hem ... adına kayıtlı ... plakalı aracı hemde katılan adına kayıtlı .... plakalı araçları kendisine teslim etmeyip kaçtıkları bu suretle hizmet nedeni ile güveni kötüye kullanma suçunu işlediklerinin iddia edildiği olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanıklar müdafii ile katılan vekilinin sair itirazlarının reddine, ancak,
+Kendisini müdafii ile temsil ettiren sanıklar yararına karar tarihindeki Avukatlık Asgari Ücret Tarifesinin 13/son madde ve fıkrası uyarınca maktu vekalet ücretine hükmolunması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanıklar müdafiinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle BOZULMASINA, ancak bu aykırılığın yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasına, " Sanıkların kendilerini vekille temsil ettirdiği anlaşıldığından, beraat eden sanıklar yararına karar tarihindeki Avukatlık Asgari Ücret Tarifesinin II. Kısmının II. Bölümü gereğince 1.500,00 TL maktu vekalet ücretinin hazineden alınarak sanıklara verilmesi" ibaresinin eklenmesi suretiyle, DÜZELTİLEREK ONANMASINA, 23/10/2019 tarihinde oybirliğiyle karar verildi.
