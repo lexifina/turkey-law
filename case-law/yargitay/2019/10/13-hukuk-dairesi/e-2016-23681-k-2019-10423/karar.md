@@ -1,0 +1,12 @@
+13. Hukuk Dairesi 2016/23681 E. , 2019/10423 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı internetten tanışıp arkadaş olduğu davalıya güvenerek T.C. ... Bankası ... ... Şubesi 0612/43563078-5005 nolu hesabından 12.576,00 TL para cekmesi icin...’nun 16/8/2012 tarih 1562 belge nolu ... makbuz nolu vekaletnamesi ile davalıya vekalet verdiğini, bu islemden br süre sonra da davalıya western union aracılığı ile 12/9/2012 tarihinde 609 euro ve 12/10/2012 tarihinde 509 euro olmak üzere toplam 1118 euro para gönderdiğini ancak davalının geri ödeme yapmadığını beyanla şimdilik 15.000,00 TL alacağın faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne davacının fazlaya ilişkin hakları saklı kalmak kaydı ile davasının kabulü ile, 15.000,00 TL alacağın dava tarihinden itibaren işleycek yasal faizi ile davalıdan tahsiline karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Kural olarak havale borç ödeme vasıtasıdır. Davaya dayanak yapılan banka hesap hareketlerindeki açıklama kısmında paranın borç olarak gönderildiğine dair açıklama bulunmamaktadır. Havale bir ödeme vasıtası olup, var olan bir borcun ödendiğini gösterir. Bu karinenin aksini havaleyi gönderen şahsın ispat etmesi gerekir. Davacı taraf, davaya konu paranın borç olarak verildiği yolundaki iddiasını kanıtlamakla yükümlüdür; buna bağlı olarak, davalı savunmasını ispat ile yükümlü olmayacaktır. O halde, mahkemece, ispat yükünün davacı üzerinde olduğu gözetilerek ve tarafların sundukları deliller değerlendirilerek hasıl olacak sonuca göre bir karar verilmesi gerekirken, mevcut olayda ispat yükü ters çevrilerek yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davalı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 23/10/2019 gününde oybirliğiyle karar verildi.
