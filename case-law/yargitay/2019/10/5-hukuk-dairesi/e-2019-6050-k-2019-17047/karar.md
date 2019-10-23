@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2019/6050 E. , 2019/17047 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, taraf vekillerince temyiz edilmiştir.
+Arsa niteliğindeki ... Mahallesi 371 ada 2 parsel sayılı taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden, davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+6459 sayılı Yasanın 6. maddesi ile 2942 sayılı Kamulaştırma Kanununun 10. maddesine eklenen hüküm uyarınca dava dört ay içinde sonuçlandırılmadığından, Anayasa Mahkemesi'nin 19.12.2013 tarih ve 2013/817 başvuru numaralı 1. bölüm kararı da göz önüne alınarak tespit edilen ilk kararla tespit edilen kamulaştırma bedeline acele el koyma nedeniyle bloke ettirilen bedel mahsup edildikten sonra; bu bedele dört ayın bitimi tarihi olan 07.04.2013 tarihinden ilk karar tarihine,bozma sonrası fark bedele 07.04.2013 tarihinden son karar tarihine kadar faiz yürütülmesi gerekirken yazılı şekilde karar verilmesi,
+Doğru değil ise de bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden;
+Gerekçeli kararın hüküm fıkrasının;2 nolu bendinin hükümden çıkartılmasına yerine (ilk kararla tespit edilen kamulaştırma bedeline acele el koyma nedeniyle bloke ettirilen bedel mahsup edildikten sonra; bakiye 70.110,95 TL’ye dört ayın bitimi tarihi olan 07.04.2013 tarihinden ilk karar tarihi 11.07.2013 tarihine,bozma sonrası fark bedel 775,32 TL’ye 07.04.2013 tarihinden son karar tarihi 16.11.2017 tarihine kadar faiz işletilmesine) cümlesinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine, davacı idareden peşin alınan temyiz harcının istenildiğinde iadesine ve aşağıda yazılı kalan harcın alınmasına, tarafların temyize başvurma harçlarının Hazineye irad kaydedilmesine, 23/10/2019 gününde oybirliğiyle karar verildi.
