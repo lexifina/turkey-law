@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2019/2577 E. , 2019/4581 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürmeye teşebbüse azmettirme
+HÜKÜM : Direnme kararıyla; Amasya Ağır Ceza Mahkemesinin 28/02/2017 gün, 2016/3 (E) ve 2017/93 (K) sayılı ilamı ile 5237 sayılı TCK.nin 38/1. maddesi delaletiyle 81, 35/2, 53, 58. maddeleri uyarınca verilen 10 yıl hapis cezasına yönelik istinaf isteminin kabulüyle mahkumiyet hükmünün kaldırılarak CMK.nin 223/2-e maddesi uyarınca beraat.
+
+TÜRK MİLLETİ ADINA
+
+Sanık ... hakkında mağdur ...'ü öldürmeye teşebbüs suçuna azmettirme suçundan kurulan mahkumiyet hükmüne ilişkin, sanık müdafiinin istinaf yoluna başvurması üzerine; Samsun Bölge Adliye Mahkemesi 1. Ceza Dairesinin dosya üzerinden yaptığı inceleme sonucu verdiği istinaf başvurusunun kabulü ile ilk derece mahkemesince verilen mahkumiyet hükmü kaldırılarak sanığın beraatine dair verilen kararın Cumhuriyet savcısı tarafından temyiz edilmesi üzerine yapılan incelemede; Dairemizin 30.05.2018 gün ve 2018/749 esas ve 2018/2628 karar sayılı ilamı ile "ilk derece mahkemesince sanığın mağdura karşı öldürmeye teşebbüse azmettirme suçundan verilen mahkumiyet hükmünde bir isabetsizlik bulunmadığından, istinaf isteminin reddine karar verilmesi gerektiği" gerekçesiyle bozulduğu, bozma kararı üzerine Samsun Bölge Adliye Mahkemesi 1. Ceza Dairesinin 01.11.2018 tarihli, 2018/2232 esas, 2018/2710 sayılı kararıyla sanık hakkında mahkumiyete yeter derecede delil bulunamadığı gerekçesiyle önceki hükümde direnilmesine ve sanığın beraatine karar verildiği görülmekle, 5271 sayılı CMK’nin 6763 sayılı Kanunun 36. maddesiyle değişik 307. maddesi ve aynı Kanunun 38. maddesi ile değişik 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanuna eklenen geçici 10. madde uyarınca yapılan incelemede;
+Dairemizce verilen bozma kararı usul ve yasaya uygun olup, Samsun Bölge Adliye Mahkemesinin direnme gerekçesi yerinde görülmediğinden dosyanın direnme konusunda karar verilmek üzere Yargıtay Ceza Genel Kuruluna gönderilmesi amacıyla Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.10.2019 gününde oy birliğiyle karar verildi.
