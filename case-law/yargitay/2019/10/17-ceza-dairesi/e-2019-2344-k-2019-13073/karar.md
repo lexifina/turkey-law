@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2019/2344 E. , 2019/13073 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık ve konut dokunulmazlığının ihlali suçlarından verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+1-Müştekinin kollukta alınan beyanında, olay tarihinde yargılama aşamasında ölen sanık ...’ın ikametinin bütün odalarını gezdiğini, kendisine bağırıp çağırdığını, suratına yumruk attığını, açmalı tarzı bıçağı çıkarttığını, daha sonra sanık ...’ın 5-6 tane telefon ile geldiğini, elindeki bıçağı açtığını ve diğer sanık...’e bırak şunu vurayım diye bağırdığını belirtmiş olması karşısında; sanığın eyleminin, yağma suçunu oluşturup oluşturmayacağına ilişkin delilleri takdir ve tartışmanın üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerektiği halde, yazılı biçimde davaya devamla üzerine atılı hırsızlık ve konut dokunulmazlığının ihlali suçlarından mahkumiyetine karar verilmesi,
+Kabule göre;
+2-Sanık hakkında tekerrüre esas alınan ilamın, TCK'nun 191/1. maddesi uyarınca hükmolunan kullanmak için uyuşturucu madde bulundurma suçuna ilişkin olduğu, 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'la 5237 sayılı Türk Ceza Kanunu’nun 191. maddesinin değiştirilmiş olması ve anılan Kanun'un 85. maddesi ile 5320 sayılı Kanun'a eklenen geçici 7. maddesindeki düzenleme karşısında; bu suç yönünden uyarlama yargılaması yapılıp yapılmadığı araştırılıp tekerrüre esas olmaması halinde adli sicil kaydındaki diğer ilamlar incelenerek tekerrür hükümlerinin uygulanıp uygulanmayacağının değerlendirilmesinde zorunluluk bulunması,
+3-T.C. Anayasa Mahkemesinin, TCK'nun 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda hırsızlık suçundan kurulan hükümde TCK'nun 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, aleyhe temyiz bulunmadığından yeniden hüküm kurulurken 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 326/son maddesi gereğince kazanılmış hakkın saklı tutulmasına, 23.10.2019 tarihinde oy birliğiyle karar verildi.
