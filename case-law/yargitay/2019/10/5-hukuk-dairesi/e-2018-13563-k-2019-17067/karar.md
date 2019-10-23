@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2018/13563 E. , 2019/17067 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki Kamulaştırma Kanunu’nun 17.maddesine dayalı tescil davasından dolayı yapılan yargılama sonunda: Davanın reddine ilişkin verilen ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 5. Hukuk Dairesince istinaf isteminin kabulü ile HMK'nun 353/1-b-3 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi, davalı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, Kamulaştırma Kanunu’nun 17.maddesine dayalı tescil istemine ilişkindir.
+İlk derece mahkemesinin davanın reddine ilişkin olarak verilen kararına karşı, davacı idare vekilince yapılan istinaf başvurusunun kabulü ile HMK'nun 353/1-b-3 maddesi uyarınca yeniden esas hakkında karar verilmesine ilişkin olarak ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince verilen hüküm, davalı vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; ilk derece mahkemesince verilen karara karşı yapılan istinaf başvurusunun kabulü ile ... 3. Asliye Hukuk Mahkemesinin 2012/340- 2017/50 E/K. sayılı kararının kaldırılarak, dava konusu taşınmazın kamulaştırma belgelerinin 28/12/1972 tarihinde noter aracılığıyla davalıya tebliğ edilerek, kamulaştırma bedelinin bankaya 20/04/1972 tarihinde yatırıldığı ve davalı tarafından ... 3. Asliye Hukuk Mahkemesi 1981/405 esas ve 1982/375 karar sayılı dosya ile bedel artırım davası açıldığı ve kamulaştırma işleminin kesinleşmiş olduğu anlaşıldığından Kamulaştırma Kanunun 17. maddesi gereğince davanın kabulüne karar verilmek suretiyle 6100 sayılı HMK'nun 353/1-b-3 maddesi uyarınca yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 23/10/2019 gününde oybirliğiyle karar verildi.
