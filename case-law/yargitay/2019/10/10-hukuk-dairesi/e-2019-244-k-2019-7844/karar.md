@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2019/244 E. , 2019/7844 K.
+
+"İçtihat Metni" ... adına Av. ... ile 1- ... adına Av. ... 2- ... Sigorta A.Ş. adına Av. ... 3- ... Sigorta A.Ş. adına Av. ... 4- ... 5- ... Lojistik ve Pazarlama A.Ş. (... Gıda San. ve Tic. A.Ş.) arasındaki dava hakkında Ankara 4. İş Mahkemesinden verilen 27.09.2018 günlü ve 2016/377 E. - 2018/527 K. sayılı kararın davacı Kurum ile davalılardan ... Sigorta A.Ş. avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacı Kurum vekilinin temyiz dilekçesinin, davalılardan ...’a usulünce tebliği ile temyiz süresi geçtikten sonra dosyanın aynen gönderilmek üzere, mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 23.10.2019 gününde oybirliğiyle karar verildi.
