@@ -1,0 +1,8 @@
+17. Ceza Dairesi 2019/1049 E. , 2019/13208 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Beraat
+
+Yerel mahkemece sanık hakkında hırsızlık suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Katılan ...’nın 23/06/2008 tarihinde ... Firması’na ait otobüs ile...’den...’e seyahat ettiği, yolculuğu bittiğinde otobüsten indiği ve telefonunun cebinde olmadığını fark ettiği, yapılan araştırmada suç tarihinden sonra ilk kez 24.06.2008 tarihinde ... tarafından kullanıldığının tespit edildiği, ...’in alınan beyanında, söz konusu telefonu ikinci el satış yapan bir yerden aldığını ve daha sonra çaldırdığını beyan ettiği, ... hakkında mahkumiyet kararı verildiği, ...’in kararı temyiz ettiği ve temyiz dilekçesinde dava konusu telefonu eski eşi sanık ...’in bir arkadaşından aldığını ve kendisine verdiğini suçsuz olduğunu bildirdiği, Yargıtay 13. Ceza Dairesi’nce ... hakkında verilen mahkumiyet hükmünün eksik kovuşturma nedeniyle bozulmasına karar verildiği, bozma üzerine mahkemesince yapılan yargılamada ...’in beraatine, sanık ... hakkında da suçu duyurusunda bulunulmasına karar verildiği, sanık ... hakkında suç duyurusu üzerine açılan davanın, ... hakkında açılan dava ile hukuki ve fiili irtibat içinde olduğu, ... hakkında verilen hükmün temyizi üzerine Yargıtay 13. Ceza Dairesi tarafından temyizen incelendiği, aralarındaki hukuki ve fiili irtibat gözönüne alınarak, iş bu dosyanın da aynı Daire tarafından birlikte değerlendirilmesinde zorunluluk bulunması, aksi durumun telafisi mümkün olmayan sonuçlar doğurabileceği nedenleri ile Dairemizin GÖREVSİZLİĞİNE, dosyanın Yargıtay 13. Ceza Dairesi'ne GÖNDERİLMESİNE, 24.10.2019 tarihinde oy birliğiyle karar verildi.
