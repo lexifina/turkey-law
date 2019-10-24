@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/26240 E. , 2019/10536 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : CMK’nın 223/2-c maddesi gereğince sanıkların ayrı ayrı beraatine
+
+Dolandırıcılık suçundan sanıkların beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Katılanın suç tarihinden önce sanık ... oğlu ... ile araç satışı konusunda anlaştıkları, satış karşılığı hazırlanan 4 adet çekin sanık ... tarafından katılanın iş yerinde dalgınlığından faydalanarak hırsızlandığı, katılanın bu konuda herhangi bir müracaatının bulunmadığı, katılan ve diğer sanıklar arasında da benzer şekilde araç alım satımı ilişkisinden kaynaklanan alacak borç ilişkisinin bulunduğu, bu şekilde sanıkların üzerine atılı dolandırıcılık eylemini gerçekleştirdikleri iddia olunan somut olayda; katılan beyanı, sanıkların savunması, tanıklar beyanı ve tüm dosya kapsamından, sanık ... oğlu ...'ın katılana olan borcunun aralarındaki mevcut ticari ilişkiden kaynaklandığı, bu durumun katılan tarafından da kabul edildiği ve diğer sanık anlatımları ile doğrulandığı, katılan ve diğer sanıklar arasında da benzer şekilde araç alım satımı ilişkisinden kaynaklanan alacak borç ilişkisinin bulunduğu, bu duruma göre katılan ve sanıklar arasında alacak borç ilişkisinden kaynaklanan hukuki nitelikte ihtilaf bulunduğu ve sanıkların üzerine atılı dolandırıcılık suçunun unsurlarının oluşmadığı gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin sanıkların suçunun sübut bulduğuna, cezalandırılmaları gerektiğine ilişkin ve yerinde görülmeyen sair temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 24.10.2019 tarihinde oybirliğiyle karar verildi.
