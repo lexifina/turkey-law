@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2018/3836 E. , 2019/4926 K.
+
+"İçtihat Metni"Davacı ... vek. Av. ... ile davalılar 1-Türkiye ... Bankası A.Ş. vek. Av. ... 2-...Hizmetleri A.Ş. vek. Av. ... aralarında görülen dava hakkında İstanbul Anadolu 7.Asliye Ticaret Mahkemesinden verilen 2015/ 683 esas ve 2015/ 977 karar sayılı ve 02.12.2015 tarihli hükmün onanmasına ilişkin Dairemizin 2017/435 esas ve 2018/2913 karar sayılı ve 23.05.2018 tarihli ilamına karşı davalılardan ...Hizmetleri A.Ş. vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği görüşülüp düşünüldü.
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davalılardan ...Hizmetleri A.Ş. vekilinin karar düzeltme isteminin REDDİNE, 17,70 -TL harç ve takdiren 384,00-TL. para cezasının karar düzeltme isteyen davalılardan ...Hizmetleri A.Ş.'nden alınarak Hazineye gelir kaydedilmesine, 24/10/2019 gününde oybirliğiyle karar verildi.
