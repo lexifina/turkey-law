@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2018/2487 E. , 2019/4917 K.
+
+"İçtihat Metni"Asıl ve birleşen dosya davacısı T. Garanti Bankası A.Ş. vek. Av. ... ile asıl dosya davalısı ... vek. ... ve birleşen dosya davalıları 1-... A.Ş. 2-... vek. Av. Abdullah Akgül, birleşen dosya davalısı ... vek. Av. ... ve birleşen dosya davalısı ... arasında görülen dava hakkında İstanbul 16. Asliye Ticaret Mahkemesi’nden verilen 2011/82 esas ve 2015/214 karar sayılı ve 26.03.2015 tarihli hükmün bozulmasına ilişkin Dairemizin 2016/13925 esas ve 2018/792 karar sayılı ve 20.02.2018 tarihli ilamına karşı asıl dosya davalısı ... vekilince süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği görüşülüp düşünüldü.
+-KARAR-
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan asıl dosya davalısı ... vekilinin karar düzeltme isteminin REDDİNE, 17,70-TL harç ve takdiren 384,00-TL para cezasının karar düzeltme isteyen asıl dosya davalısı ...'den alınarak Hazineye gelir kaydedilmesine, 24/10/2019 gününde oybirliğiyle karar verildi.
