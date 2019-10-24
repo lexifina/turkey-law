@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2017/4789 E. , 2019/9905 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacılar vekili, 14/08/2011 tarihinde meydana gelen trafik kazası neticesinde davacılar ... ve ... araçta yolcu babaannesi ... ve kuzenleri ... vefat ettiğini, bu kazada tüm kusurun davalı sigortacının sigortaladığı karşı araç sürücüsünde olduğunu belirterek her bir davacı yönünden babaannelerinin vefatı için 20.000,00’er TL kuzenlerinin vefatı için 5.000,00'er TL manevi tazminatın dava tarihinden itibaren işleyen yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, davacı küçüklerin babaanne ve kuzenlerinin ölümünden dolayı talep ettikleri manevi tazminat tutarının fahiş olduğunu belirterek davanın reddini savunmuştur.
+Yapılan yargılama sonucu davanın kabulü ile davacı ... ve ... için 25.000,00 TL manevi tazminatın tazminine dair verilen hüküm; Dairemizin 24.11.2016 gün 2014/13243 Esas 2016/10824 Karar sayılı ilamı ile bozulmuştur. Mahkemece, uyulmasına karar verilen bozma ilamı, toplanan delillere göre; davanın kabulü ile ... için 25.000,00 TL, ... için 25.000,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacılara verilmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 2.561,63 TL kalan onama harcının temyiz eden davalıdan alınmasına 24/10/2019 gününde oybirliğiyle karar verildi.
