@@ -1,0 +1,5 @@
+13. Hukuk Dairesi 2018/2545 E. , 2019/10443 K.
+
+"İçtihat Metni"... vekili avukat ... ile ... Mirasçıları vekilleri avukat ... aralarındaki dava hakkında ... 2. Asliye Hukuk Mahkemesinden verilen 16/05/2017 tarih ve 2017/79-2017/139 sayılı hükmün davacı avukatınca duruşmasız, davalı avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde duruşmalı temyiz eden davalılar vekili avukat ... ile temyiz eden davacı Asil ... ve vekili avukat...'nın gelmeleriyle duruşmaya başlanılmış ve hazır bulunan avukatların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşuldu.
+K A R A R
+İncelenmesine gerek görülen, eldeki dava ile birleştirilen ... 2. Asliye Hukuk Mahkemesi’nin 2012/22-27-33-34-35-36-37-38-39-40-41-45-46-47-48-49 ve 50 esas sayılı dava dosyalarının eklenerek gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 24/10/2019 gününde oybirliğiyle karar verildi.
