@@ -1,0 +1,20 @@
+14. Hukuk Dairesi 2016/10253 E. , 2019/7090 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 22/04/2015 gününde verilen dilekçe ile önalım hakkından kaynaklanan tapu iptali ve tescil talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 13/04/2016 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, önalım hakkına dayalı tapu iptali ve tescil istemine ilişkindir.
+Davacı vekili, müvekkilinin paydaşı olduğu dava konusu 1673 ada 5 parsel sayılı taşınmazda 17.03.2015 tarihinde davalıya satılan 1/2 hissenin aslında 110.000,00 TL bedel ile satıldığını, resmi satış sözleşmesinde satış bedelinin önalım hakkının kullanılmasını engellemek amacıyla yüksek gösterildiğini belirterek bedelde muvazaa iddiasında bulunmuş ve dava konusu hissenin gerçek bedeli olan 110.000,00 TL üzerinden, önalım hakkını kullanmak istediğini, davalı adına olan payın iptali ile müvekkili adına tesciline karar verilmesini talep etmiştir.
+Davalı vekili, resmi senette gösterilen satış bedelinin gerçek satış bedeli olduğunu, bedeli banka kanalıyla satıcıya ödendiğini, tapu harcının da resmi senetteki bedel üzerinden yatırıldığını beyan ederek davanın reddini savunmuştur.
+Mahkemece, davacının bedelde muvazaa iddiasını ispatladığı gerekçesiyle davanın kabulüne ve dava konusu taşınmazda davalıya ait hissenin iptali ile davacı adına tesciline, depo edilen 113.606,25 TL’nin karar kesinleştiğinde davalıya ödenmesine karar verilmiştir.
+Hükmü, davalı vekili temyiz etmiştir.
+Önalım hakkı, paylı mülkiyet hükümlerine tabi taşınmazlarda bir paydaşın taşınmazdaki payını kısmen veya tamamen üçüncü kişiye satması halinde, diğer paydaşlara, satılan bu payı öncelikle satın alma yetkisi veren bir haktır. Bu hak, paylı mülkiyet ilişkisi kurulduğu anda doğar ve pay satışı yapılmasıyla kullanılabilir hale gelir.
+Önalım hakkının kullanılmasıyla bu hakkı kullanan paydaş ile alıcı arasında kapsam ve şartları satıcı ile davalı arasında yapılan sözleşmenin aynı olan bir satım ilişkisi kurulmuş olur. Önalım bedeli tapuda gösterilen satış bedeli ile davalı tarafından ödenen harç ve masrafların toplamından ibarettir.
+Dava konusu payın satışına ilişkin hukuki işlemin tarafı olan davalı üçüncü kişi durumundaki davacıya karşı bedelde muvazaa iddiasında bulunamaz ise de davacı önalım hakkına engel olmak amacıyla resmi satış senedinde satış bedelinin yüksek gösterildiğini ileri sürebilir ve bu iddiasını her türlü delille ispatlayabilir. Ancak tanık delili tek başına bedelde muvazaa iddiasını kanıtlamaya yeterli değildir.
+Somut olayda; resmi senede göre 5 parsel sayılı taşınmazın 1/2 hissesi 170.000,00 TL bedelle davalıya satılmıştır. Davacı, önalım hakkına engel olmak için dava konusu payların satış bedelinin muvazaalı olarak yüksek gösterildiğini iddia etmiş ise de davacının bu iddiasını ispatlayan dolayısıyla satış bedelinin 110.000,00 TL olduğunu gösteren yeterli ve inandırıcı bir delil bulunmadığı halde, mahkemece bedelde muvazaa iddiası ispatlanamadığından dava konusu payın tapuda gösterilen satış bedeliyle, ödenmesi zorunlu harç ve masrafın toplamından oluşan önalım bedelinin TMK'nın 734. maddesi uyarınca hükümden önce belirlenecek uygun bir zaman içinde depo edilmesi için süre verilerek sonucuna göre bir karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru görülmemiş, hükmün bu nedenle bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 24/10/2019 tarihinde oy çokluğuyla karar verildi.
+
+KARŞI OY
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün onanması görüşünde olduğumdan sayın çoğunluğun bozma kararına katılmıyorum.
