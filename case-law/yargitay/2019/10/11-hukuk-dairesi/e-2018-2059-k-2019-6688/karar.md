@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2018/2059 E. , 2019/6688 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Yozgat 2. Asliye Hukuk Mahkemesi'nce verilen 03/03/2016 gün ve 2015/835 - 2016/251 sayılı kararı bozan Daire'nin 25/01/2018 gün ve 2016/7088 - 2018/675 sayılı kararı aleyhinde davalılar Yimpaş Holding A.Ş., ... ve ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, Yimpaş Grubu yöneticilerinin, 1990'lı yıllardan itibaren yatırılan paranın her istendiği an geri ödeneceği ve yüksek faiz verileceği garantileri ile binlerce kişiden para topladıklarını, müvekkilinden de üzerinde "... İştirak Taahhütnamesi" ibaresi bulunan bir belge karşılığında 50.050 DM tahsil edildiğini ileri sürerek, müvekkilinin davalı şirketlerle geçerli bir ortaklık ilişkisinin bulunmadığının tespitine, mevzuata aykırı şekilde kurulan yatırım ilişkisinin hükümsüzlüğüne, 50.050 DM (25.590,15 Euro) karşılığı 53.455,26 TL'nin temerrüt faiziyle birlikte tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama, iddia, savunma, toplanılan deliller ve tüm dosya kapsamına göre, davanın kısmen kabulü ile davacı ile davalı şirketlerden Yimpaş Holding A.Ş. arasında geçerli bir ortaklık ilişkisi bulunmadığının tespitine, 53.235,30 TL'nin dava tarihinden itibaren işleyecek ticari avans faiziyle davalılar Yimpaş Holding A.Ş. ve ...'dan müştereken ve müteselsilen tahsiline, diğer davalılar yönünden açılan davanın ispatlanamadığından reddi ile fazlaya ilişkin istemlerin reddine dair verilen kararın taraf vekillerince temyizi üzerine karar Dairemizce bozulmuştur
+Davalı ... AŞ, ... ve ... vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalılar Yimpaş Holding A.Ş., ... ve ... vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar Yimpaş Holding A.Ş., ... ve ... vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 17,70 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 389,49 TL para cezasının karar düzeltilmesini isteyen davalılar Yimpaş Holding A.Ş., ... ve ...'den alınarak Hazine'ye gelir kaydedilmesine, 24/10/2019 tarihinde oybirliğiyle karar verildi.
