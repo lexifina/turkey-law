@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2016/21316 E. , 2019/36706 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihi ve ele geçen eşyanın niteliği nazara alındığında, sanığın eyleminin 5015 sayılı Yasaya muhalefet suçunu oluşturup, bu suçtan doğrudan zarar gören kurumun ise Enerji Piyasası Düzenleme Kurumu olduğu, bu anlamda hükmün açıklanmasının geri bırakılmasına ilişkin 23.12.2009 tarih, 2009/105 Esas ve 2009/1496 Karar sayılı hükme yönelik anılan kurumun itiraz hakkının bulunduğu gözetilerek, yargılamaya katılma hakkı bulunan kurum olan Enerji Piyasası Düzenleme Kurumu duruşmadan haberdar edilmeden yargılamanın sonlandırılması ve adı geçen kuruma hükmün açıklanmasının geri bırakılmasına ilişkin mahkemenin bahse konu kararının tebliğ edilmemesi nedeniyle henüz kesinleşmediği cihetle, sanık hakkındaki dava zamanaşımının durmadığı gözetilerek;
+Hakkında hükmün açıklanmasının geri bırakılması kararı verilen diğer sanık ...'in savunmasının alındığı 11.12.2009 tarihine göre temyiz inceleme gününde 5237 sayılı TCK'nun 66/1-e ve 67/2-a. maddelerine göre öngörülen 8 yıllık olağan zamanaşımı süresinin tamamlanmış olduğu anlaşılmış ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 5237 sayılı TCK'nun 66/1-e, 67/2-a ve 5721 sayılı CMK'nun 223/8. maddeleri uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, suça konu kaçak akaryakıtın 5607 sayılı Yasanın 13/1. maddesi delaletiyle TCK'nun 54/4. maddesi gereği MÜSADERESİNE, tasfiye edilmiş ise tasfiye bedelinin hazine adına İRAT KAYDINA, 24.10.2019 tarihinde oy birliğiyle karar verildi.
