@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2016/12970 E. , 2019/10667 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 65/1, TCK’nın 62, 52/2-4, 51/1-3.
+maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ile katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, bir nedene dayanmayan, katılan vekilinin sair temyiz itirazlarının reddine, ancak;
+1- 5237 sayılı TCK'nın 51. maddesi uyarınca hapis cezasının ertelenmesi mümkün olup, adli para cezasının ertelenmesi olanaklı bulunmadığından, erteleme kurumunun sadece hapis cezasına yönelik olarak uygulandığı kabul edilmekle birlikte, infaz aşamasında tereddüt oluşmaması bakımından hüküm fıkrasının altıncı paragrafında yer alan “sanığa verilen cezanın” ibaresinin düzeltilmesinde zorunluluk bulunması,
+2- Kendisini vekil ile temsil ettiren katılan kurum lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, sanık müdafinin ve katılan vekilinin temyiz itirazları bu nedenlerle yerinde görüldüğünden, hükmün, 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasının altıncı paragrafında yer alan “sanığa verilen cezanın” ibaresinin, “sanığa verilen hapis cezasının” şeklinde düzeltilmesi ve hükme yargılama giderlerinden önce gelmek üzere “Kendisini vekil ile temsil ettiren katılan kurum lehine karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi uyarınca maktu 1.800 TL vekalet ücretinin sanıktan alınarak katılana verilmesine” cümlesinin eklenmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 24/10/2019 tarihinde oybirliğiyle karar verildi.
