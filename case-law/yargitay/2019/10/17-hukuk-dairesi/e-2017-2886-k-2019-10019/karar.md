@@ -1,0 +1,9 @@
+17. Hukuk Dairesi 2017/2886 E. , 2019/10019 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın usulden reddine, mahkemenin görevsizliğine dair verilen hükmün süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Hükmüne uyulan Dairemizin 29.12.2016 günlü 2016/12521 E-2016/12179 K sayılı ilamında özetle; ''... 506 SSK.nun 80.maddesi 4.fıkrası ve bu maddeyi kaldıran 5510 sayılı Kanun ile getirilen aynı yasanın 88/19. maddesi ile açıkça iş mahkemesi olduğu belirtilmiş, anılan yasa maddesinde “Kurumun prim ve diğer alacaklarının tahsilinde, 6183 sayılı Amme Alacaklarının Tahsil Usûlü Hakkında Kanunun uygulamasından doğacak uyuşmazlıkların çözümlenmesinde Kurumun alacaklı biriminin bulunduğu yer iş mahkemesi yetkilidir….Yargıtay 10. Hukuk Dairesinin 18.06.2014 tarih ve 2014/13108-2014/15087 sayılı onama kararı maddi hataya dayalı olup, maddi hataya dayalı onamadan dolayı usuli kazanılmış hak doğmaz.”gerekçesi ile hükmün bozulmasına karar verilmiştir.
+Mahkemece, bozma hükmüne uyarak yapılan yargılama neticesinde HMK nın 114/1-c ve 115/2. maddeleri gereğince dava şartı yoluğu nedeni ile davanın usulden reddine, mahkemenin görevsizliğine, karar kesinleştiğinde ve talep halinde dosyanın yetkili ve görevli Bakırköy Nöbetçi İş Mahkemesine gönderilmesine karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı ... vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 13,00 TL kalan onama harcının temyiz eden davalı ...'dan alınmasına, 24/10/2019 gününde oybirliğiyle karar verildi.
