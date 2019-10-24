@@ -1,0 +1,13 @@
+18. Ceza Dairesi 2018/3472 E. , 2019/15187 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hakaret, tehdit
+HÜKÜMLER : Mahkumiyet
+
+KARAR
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanık hakkında hakaret ve TCK’nın 106/1-1. cümlesinde düzenlenen tehdit suçlarından kamu davası açıldığı, her ne kadar sanığın hakaret eylemi uzlaşma kapsamında olup, bu tarihte atılı TCK’nın 106/1-1. cümlesinde düzenlenmiş olan tehdit suçunun uzlaşma kapsamında olmaması ve CMK’nın 253/3. fıkrasının ikinci cümlesi dikkate alındığında soruşturma aşamasında taraflara uzlaşma teklifi yapılmadığı ve yapılan yargılama neticesinde sanığın tehdit eyleminin uzlaştırma kapsamına giren TCK’nın 106/1-2. cümlesinde düzenlenen tehdit suçunu oluşturduğunun kabulü sebebiyle CMK’nın 253 ve 254. maddeleri uyarınca uzlaşma hükümlerinin uygulanması ve sonucuna göre sanığın hukuksal durumunun belirlenmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı ve sanık ...'ün temyiz nedenleri yerinde görüldüğünden tebliğnameye uygun olarak, başkaca yönleri incelenmeksizin, HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 24/10/2019 tarihinde oy birliğiyle karar verildi.
