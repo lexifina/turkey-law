@@ -1,0 +1,18 @@
+16. Ceza Dairesi 2019/3120 E. , 2019/6424 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olma, Mala zarar verme
+Hüküm : Tüm sanıklar hakkında;
+TCK'nın 314/2, TCK'nın 314/3 maddesi delaletiyle
+TCK'nın 220/6, TCK'nın 62, 53. maddeleri uyarınca mahkumiyet, 2-TCK'nın 151/1.a, 62, 53. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1- Sanıklar hakkında mala zarar verme suçundan kurulan hükmün temyiz incelenmesinde;
+Bozmaya uyularak yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanıkların suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasıfları tayin edilmiş, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, sanıklar müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+2- Sanıklar hakkında silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme suçundan kurulan hükmün temyiz incelenmesinde ise;
+Uygulamaya göre, sanıklar hakkında ceza hükmü tesis edilirken hükmolunan cezanın doğru tayin edildiği gözetilerek tebliğnamedeki 1 nolu bozma düşüncesine iştirak olunmamıştır.
+Sanıklar hakkında silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme suçundan hüküm kurulurken 3713 sayılı Kanunun 5/1. maddesinin uygulanmaması sonucu eksik ceza tayin edilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak yapılan yargılama sonunda, toplanan deliller karar yerinde incelenip sanıkların suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde aşağıdaki hususlar dışında bir isabetsizlik görülmemiş olduğundan, sanıklar müdafilerinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+a-Sanıklar hakkında Gerekçeli Karar başlığında suç adının “Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme” yerine "Silahlı terör örgütüne üye olma" olarak yazılması, silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işlemek suçundan temel ceza tayin edilirken uygulama maddesinin, "TCK'nın 314/3 ve 220/6 maddeleri delaletiyle 314/2 maddesi" yerine "TCK'nın 314/2. maddesi " olarak gösterilmesi,
+b-Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 esas, 2015/85 sayılı iptal kararı ile TCK'nın 53. maddesindeki bazı düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulmasında zorunluluk bulunması,
+Kanunu aykırı olup, hükümlerin bu nedenlerle BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın CMUK'nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan, gerekçeli karar başlığından “Silahlı terör örgütüne üye olma” suç adının çıkartılarak yerine “Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme” olarak yazılması, hükmün birinci fıkrasında yer alan “TCK'nın 314/2. maddesi” ibaresinden önce gelmek üzere "TCK'nın 314/3 ve 220/6 maddeleri delaletiyle” ibaresinin karara eklenmesi ve TCK'nın 53. maddesinin uygulanmasına ilişkin kısımlarının bütünüyle çıkarılarak yerine “Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53. maddesinin sanık hakkında uygulanmasına" ibaresi eklenmek suretiyle, diğer yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 24.10.2019 tarihinde oybirliğiyle karar verildi.
