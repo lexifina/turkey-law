@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2019/5773 E. , 2019/16384 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını ihlal etme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir.Ancak;
+Sanık hakkında tekerrüre esas alınan Denizli 6. Asliye Ceza Mahkemesinin 19.01.2010 gün ve 2009/392 Esas, 2010/6 Karar sayılı ilamının, suç tarihinden sonra 23.12.2013 tarihinde kesinleştiği bu nedenle tekerrüre esas alınamayacağı; ancak sanığa ait adli sicil kaydındaki 05.10.2011 tarihinde kesinleşen ve hırsızlık suçundan 2 yıl 2 ay 20 gün hapis cezasını içeren Foça Asliye Ceza Mahkemesinin 24.03.2006 gün ve 2005/31 Esas – 2006/108 Karar sayılı ilamının tekerrüre esas alınması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı BOZULMASINA, ancak bu aykırılığın 1412 sayılı CMUK'nın 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin bölümün çıkartılarak “Foça Asliye Ceza Mahkemesinin 24.03.2006 gün ve 2005/31 Esas – 2006/108 Karar sayılı ilamı ile hırsızlık suçundan verilen 2 yıl 2 ay 20 gün hapis cezasını içeren mahkumiyet kararının tekerrüre esas alınmasına ancak aleyhe temyiz bulunmaması nedeniyle 1412 sayılı CMUK’nın 326/son maddesi uyarınca sanığın kazanılmış hakkı korunarak, 5275 sayılı Kanun’un 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek sürenin Denizli 6. Asliye Ceza Mahkemesinin 19.01.2010 gün ve 2009/392 Esas, 2010/6 Karar sayılı ilamındaki ceza süresine göre belirlenmesine,” karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 24.10.2019 tarihinde oybirliğiyle karar verildi.
