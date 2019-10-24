@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2017/2468 E. , 2019/9919 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davacının park halindeki aracının, davalıların sürücüsü, işleteni ve trafik sigortacısı olduğu aracın çarpması sonucu hasarlandığını belirterek hasar bedeli olan 4.260,00 TL'nin kaza tarihinden işleyecek yasal faizi ile davalılardan tahsiline karar verilmesini talep etmiştir.
+Davalılar, davanın reddine karar verilmesini savunmuştur.
+Mahkemece, bozmaya uyularak toplanan deliller ve tüm dosya kapsamına göre;davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı vekilinin aşağıdaki bendin kapsamı dışındaki sair temyiz itirazlarının reddi gerekmiştir.
+2- Dava trafik kazasından kaynaklanan araç hasar bedelinin tazminine ilişkindir. Karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi'nin 3. maddesinde birden fazla davalı aleyhine açılan davanın reddedilmesi halinde, red sebebi ortak olan davalılar lehine tek bir avukatlık ücretine hükmolunacağı öngörülmüştür. Mahkemece kısmen kabulüne karar verilen davada vekille temsil edilen davalılar için ayrı ayrı vekalet ücreti verilmiştir. Maddi tazminat talebinin aynı hukuki sebeple reddedildiği gözetilerek, kendisini vekil ile temsil eden davalılar yararına reddedilen
+maddi tazminat yönünden tek vekalet ücreti verilmesi gerekirken ayrı ayrı vekalet ücreti takdiri doğru görülmemiş ise de, bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden 6100 sayılı HMK'nun geçici 3/2. maddesi delaletiyle 1086 sayılı HUMK'nun 438/7. maddesi uyarınca hükmün düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının REDDİNE; (2) nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hüküm fıkrasının 4 ve 5. bendinin hüküm fıkrasından çıkartılarak yerine “4. Davalılar kendilerini vekille temsil ettirdiğinden A.A.Ü.T gereğince red olunan kısmı üzerinden hesap olunan 1.800,00 TL ücreti vekaletin davacıdan alınıp davalılara verilmesine“ ibaresi ile hükmün 6. bendinin bent numarası 5 olarak değiştirilip hükme yazılmasına, hükmün bu şekli ile DÜZELTİLEREK ONANMASINA ve peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine, 24/10/2019 gününde oybirliğiyle karar verildi.
