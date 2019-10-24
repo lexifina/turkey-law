@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2019/10088 E. , 2019/12948 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 03.03.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 15/1. madde ve fıkrası uyarınca mahkumiyetine dair; MURATLI Asliye Ceza Mahkemesinin 09.10.2018 gün ve 2018/64 esas, 2018/452 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Hüküm sanığın yüzüne karşı tefhim edilmiş olup, kararın tefhimden itibaren 15 gün içinde temyiz edilebileceği mahkemece belirtilmekle, sanık yanıltıldığından temyiz istemi süresinde kabul edilmiştir.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 24.10.2019 gününde oybirliğiyle karar verildi.
