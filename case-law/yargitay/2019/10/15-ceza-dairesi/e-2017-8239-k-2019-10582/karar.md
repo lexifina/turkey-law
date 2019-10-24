@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/8239 E. , 2019/10582 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : 1- Sanık hakkında resmi belgede sahtecilik suçundan, TCK'nın 204/1 ve 53. maddeleri uyarınca mahkumiyet
+2- Sanık hakkında nitelikli dolandırıcılık suçundan, TCK'nın 158/1-f, 52/2 ve 53. maddeleri uyarınca mahkumiyet
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından, sanığın mahkumiyetlerine ilişkin hükümler, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Sanığın, olay tarihinde daha önceden ticari ilişki içinde bulunduğu ve Konya ilinde perde malzemesi toptancılığı yapan katılandan almış olduğu perde malzemesi karşılığında, suça konu Denizbank... Şubesine ait 25/02/2009 keşide tarih 14.250 TL miktarlı... isim altı keşide imzalı ekspertiz raporları ile külliyen sahte olarak oluşturulduğu ve aldatma kabiliyetine haiz olduğu belirlenen çeki verdiği, katılanın almış olduğu çeki bankaya tahsil amacıyla verdiğinde sahte olduğunu öğrendiği, bunun üzerine sanığın yanına gittiği, sanığın da çek bedeli karşılığında senet keşide ederek katılana verdiği, katılan hakkında Konya 1. Ağır Ceza Mahkemesi'nin 2010/473 E. sayılı dosyasında aynı çek ile ilgili açılan nitelikli dolandırıcılık ve resmi belgede sahtecilik dosyasında beraat hükmü verildiği, dolayısıyla sanığın sahte olduğunu bildiği çeki katılan ile ticari alışverişinde kullanarak haksız menfaat elde ettiği, bu surette sanığın nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediği iddia ve kabul olunan somut olayda, sanığın suçlamayı kabul etmeyen çelişkili beyanlarının aksine, çeki kimden ve hangi ticari ilişki kapsamında aldığını ispatlayamaması karşısında, sanığın mahkumiyetine yönelik mahkemenin kabulünde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın herhangi bir nedene dayanmayan temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 24/10/2019 tarihinde oy birliğiyle karar verildi.
