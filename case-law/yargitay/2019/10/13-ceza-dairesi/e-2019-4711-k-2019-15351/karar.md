@@ -1,0 +1,17 @@
+13. Ceza Dairesi 2019/4711 E. , 2019/15351 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme, şantaj
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanıklar ..., ... ve ... hakkında kurulan tüm hükümlerin ve sanık ... hakkında hırsızlık, konut dokunulmazlığını ihlal ve mala zarar verme suçlarından kurulan hükümlerin incelenmesinde;
+Hırsızlık suçuna konu eşyaların değeri, meydana gelen zararın ağırlığı dikkate alınarak TCK'nın 61. maddesi uyarınca temel ceza belirlenirken alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+5237 sayılı TCK’nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi’nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının ve mükerrirlere özgü infaz rejimi ve denetimli serbestlik tedbirinin ne şekilde uygulanacağı, süresi ve bu hususta karar verecek merci 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkındaki Kanun'un 108. maddesinde düzenlendiği, aynı maddenin 5. fıkrası ile tekerrür dolayısıyla belirlenen denetim süresinde koşullu salıvermeye ilişkin hükümlerin uygulanacağı belirtilmiş olduğu; bu nedenlerle denetimli serbestlik tedbirinin süresinin infaz aşamasında 5275 sayılı Kanun hükümleri uyarınca belirlenmesinin gerektiği gözetilerek 5237 sayılı TCK'nın 58. maddesinin 7. fıkrası gereğince hükümlü ... hakkında mükerrilere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanacağının belirtilmesiyle yetinilmesi gerektiği gözetilmeden, infazı kısıtlar biçimde bir yıl süreyle denetimli serbestlik tedbirinin uygulanmasına karar verilmesinin infaz aşamasında gözetilmesi olanaklı görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre sanıkların temyiz itirazları yerinde görülmemiş olduğundan reddiyle eleştiri dışında usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+II- Sanık ... hakkında kurulan hükümlerin incelenmesinde;
+UYAP'tan alınan nüfus kaydına göre, sanık ...’nın 10.10.2018 tarihinde öldüğünün belirtilmiş olması karşısında, 5271 sayılı CMK'nın 223/8 ve TCK'nın 64/1. maddeleri uyarınca sanığın öldüğünün anlaşılması hâlinde kamu davasının düşürülmesine karar verilmesinde zorunlululuk bulunması,
+Bozmayı gerektirmiş, sanık ...’nın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükümlerin açıklanan nedenle 1412 sayılı CMUK’nun 321. maddesi uyarınca, tebliğnameye aykırı olarak BOZULMASINA,
+III-Sanık ... hakkında şantaj suçundan kurulan hükmün incelenmesinde;
+Sanığın soruşturma ve aşamasında alınan tüm ifadelerinde, evrakların çalınması eylemine iştirak ettiğini fakat şantaj suçuyla bir ilgisinin olmadığına dair savunmalarına, yine sanık ...’nin de sanık ...’le birlikte müştekiye şantaj yaptığını söylemesine rağmen, sanık ...’ın atılı suçu işlediği konusunda her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığından beraatına karar verilmesi gerektiği halde, yetersiz gerekçe ile mahkumiyet hükmü kurulması,
+Bozmayı gerektirmiş, sanık ... ’ın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 28.10.2019 tarihinde oy birliği ile karar verildi.
