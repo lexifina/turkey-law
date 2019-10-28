@@ -1,0 +1,20 @@
+14. Hukuk Dairesi 2016/10222 E. , 2019/7149 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 11.04.2013 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 16.02.2016 günlü hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, ortaklığın giderilmesi isteğine ilişkindir.
+Davacı vekili, 52 ada 4 parsel sayılı taşınmazdaki ortaklığın satış suretiyle giderilmesini talep ve dava etmiştir.
+Davalı ..., dava konusu taşınmazdaki ortaklığın aynen taksim suretiyle giderilmesini istemiştir.
+Mahkemece, davanın kabulü ile dava konusu taşınmazdaki ortaklığın satış suretiyle giderilmesine karar verilmiştir.
+Hükmü, davalı ... vekili temyiz etmiştir.
+Paydaşlığın giderilmesi davalarında mahkemece malın aynen bölünerek paylaştırılmasına karar verilebilmesi için taşınmazın yüzölçümü, niteliği, pay ve paydaş sayısı ve tarım arazilerinin niteliği ile imar mevzuatına göre aynen taksimin mümkün olup olmadığının araştırılması gerekir. Taşınmazın önemli ölçüde bir değer kaybına uğraması söz konusu ise aynen bölünerek paylaştırılmasına karar verilemez. Keza paydaşlar rıza göstermedikleri takdirde taşınmazın bir bölümü paylı bırakılamaz.
+Aynen bölünerek paylaştırmanın (taksimin) mümkün olması durumunda bölünen parçaların değerlerinin birbirine denk düşmemesi halinde eksik değerdeki parçaya para (ivaz) eklenerek denkleştirme sağlanır. Paydaşlar arasında anlaşma olmadıkça hakim kendiliğinden bazı taşınmazların bir kısım paydaşlara, kalanın diğer paydaşlara verilmesi şeklinde aynen bölünerek paylaştırmaya karar veremez.
+Aynen bölünerek paylaştırma (taksim) halinde teknik bilirkişiye ifraz projesi düzenlettirilerek bu projeye göre taşınmaz belediye ve mücavir alan sınırları içerisinde ise ilgili belediyeden, belediye dışında ise İl İdare Kurulundan bölüşmenin (taksimin) mümkün olup olmadığı sorulur.
+Belediye Encümeni veya İl İdare Kurullarınca 3194 sayılı İmar Kanunu ve ilgili Yönetmelik hükümlerine uygun bulunması halinde onaylanması gereken ifraz projesinde kimlere nerelerin verileceği, bu konuda paydaşlar aralarında anlaşamazlarsa hakim huzurunda kura çekilerek belirlenir.
+Onay makamından olumsuz cevap gelmesi halinde paydaşlığın satış suretiyle giderilmesine karar verilmesi gerekir.
+Uygulamada kısaca, İmar Affı Kanunu olarak bilinen 2981 sayılı Yasanın 1. maddesi hükmüne göre kanunun amacı, imar ve gecekondu mevzuatına aykırı olarak inşa edilmiş ve inşa halindeki bütün paylar hakkında uygulanacak işlemleri düzenlemek ve bu işlemlere dair müracaat, tespit değerlendirme, uygulama ve duyuru esaslarını ve ilgili diğer hususları belirlemektir. Görülüyor ki, kanun imar ve gecekondu mevzuatına aykırı olarak inşa edilmiş ve inşa halindeki yapı maliklerini hedeflemiştir.
+Somut olaya gelince; 06.06.2014 tarihli bilirkişi raporuna göre dava konusu 52 ada 4 parsel sayılı taşınmaz üzerinde dört katlı, dört daireden oluşan bir binanın bulunduğu, binanın imara aykırı olması nedeniyle kat irtifakı kurularak taksimi ile aynen taksiminin veya ivaz yoluyla taksiminin mümkün olmaması nedeniyle satış yoluyla ortaklığın giderilmesinin gerektiği belirtilmiştir. Ancak söz konusu binada dört dairenin bulunduğu, paydaş sayısının ise iki kişi olduğu nazara alınarak, taşınmazın kat mülkiyeti kurulmak suretiyle aynen taksiminin mümkün olup olmadığının İmar Affı Kanunu olarak bilinen 2981 sayılı Yasa da dikkate alınarak değerlendirilmesi gerekirken, binanın imara aykırı olduğu gerekçesiyle aynen taksim talebinin reddi ile satış suretiyle ortaklığın giderilmesine karar verilmesi doğru görülmemiş, kararın bu sebeple bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 28.10.2019 tarihinde oy birliği ile karar verildi.
