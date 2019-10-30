@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2019/4192 E. , 2019/16684 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+I- Sanık ... hakkında hırsızlık ve mala zarar verme suçlarından kurulan hükümlere yönelik temyiz isteminin incelenmesinde;
+28/04/2015 tarihinde tebliğ edilen hükmü 1412 sayılı CMUK'nın 310/1. maddesinde öngörülen bir haftalık yasal süreden sonra 12/05/2015 tarihinde temyiz eden sanığın süresinde olmayan temyiz isteminin aynı Kanun'un 317. maddesi gereğince istem gibi REDDİNE,
+II- Sanıklar ... ve ... hakkında hırsızlık ve mala zarar verme suçlarından kurulan hükümlere yönelik temyiz istemlerinin incelenmesinde;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA,
+III- Sanık ... hakkında hırsızlık ve mala zarar verme suçlarından kurulan hükümlere yönelik temyiz isteminin incelenmesine gelince;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydında yer alan ve tekerrüre esas alınan Ankara 6. Asliye Ceza Mahkemesinin 13/09/2011 gün ve 2010/419 esas, 2011/601 karar sayılı ilamı ile ilgili aynı mahkemenin 20/05/2013 gün ve 2010/419 Esas, 2011/601 Karar sayılı ek kararı ile zamanaşımı nedeniyle düşme kararı verildiği bu nedenle tekerrüre esas alınamayacağı, ancak sanığa ait adli sicil kaydındaki TCK'nın 142/1-b maddesi uyarınca verilmiş 2 yıl 11 ay hapis cezasını içeren Ankara 15. Asliye Ceza Mahkemesinin 10/03/2010 gün ve 2009/1524 esas, 2010/236 karar sayılı ilamının tekerrüre esas olduğu ve bu mahkumiyet hükmünün tekerrüre esas alınmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkralarından sanık ... ile ilgili TCK’nın 58. maddesinin uygulanmasına ilişkin pragrafların çıkarılması ve yerine sanık ... hakkında Ankara 15. Asliye Ceza Mahkemesinin 10/03/2010 gün ve 2009/1524 esas, 2010/236 karar sayılı ilamındaki hırsızlık suçundan verilen 2 yıl 11 ay hapis cezasının tekerrüre esas alınarak sanık hakkında mükerrirlere özgü infaz rejiminin ve infazdan sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi suretiyle sair yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 30/10/2019 gününde oybirliğiyle karar verildi.
