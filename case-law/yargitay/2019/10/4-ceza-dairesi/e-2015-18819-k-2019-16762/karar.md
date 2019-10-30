@@ -1,0 +1,15 @@
+4. Ceza Dairesi 2015/18819 E. , 2019/16762 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, sanığın yalnızca tehdit suçundan almış olduğu mahkumiyet hükmüne yönelik temyiz talebinde bulunduğu belirlenerek dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1)02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen TCK'nın 106/1. maddesi kapsamındaki tehdit suçunun uzlaştırma kapsamında bulunduğu anlaşılmış olmakla, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+2)Sanık hakkında adli sicil kaydında bulunan...1. Asliye Ceza Mahkemesinin 2008/581 - 2009/506 Esas/Karar sayılı 04/11/2009 tarihli TCK'nın 151/1. maddesi uyarınca neticeten 3 ay 10 gün hapis cezası içeren ve ertelenen ilam nedeniyle tekerrür hükümleri uygulanmışsa da, söz konusu ilamın 03/12/2009 tarihinde kesinleşmesi ve 1 yıl olarak belirlenen denetim süresinin 04/12/2010 tarihinde dolarak hükmün TCK'nın 51/8. maddesi uyarınca infaz edilmiş sayılması, yine ilamın infaz tarihinden TCK'nın 58/2. maddesinde düzenlenen 3 yıllık sürenin 04/12/2013 tarihi itibariyle dolmuş olması karşısında tekerrür hükümlerinin uygulanamayacağının gözetilmemesi,
+3)Kabule göre de;
+a)Sanığın adli sicil kaydındaki tekerrüre esas alınan ilamına konu suçun, TCK'nın 151/1. maddesinde düzenlenen mala zarar verme suçu olması, 02/12/2016 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren, 6763 sayılı Kanun'un 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaştırma hükümlerinin yeniden düzenlenmesi ve TCK’nın 151/1. maddesine uyan mala zarar verme suçunun uzlaştırma kapsamında bulunması karşısında, anılan suçla ilgili olarak uyarlama yapılıp yapılmadığı araştırılıp, sonucuna göre tekerrür hükümlerinin uygulanıp uygulanmayacağının yeniden değerlendirilmesi zorunluluğu,
+b)Anayasa Mahkemesi’nin karar tarihinden sonra 24/11/2015 günlü Resmi Gazete’de yayımlanan 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı, TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin kararın uygulanması zorunluluğu,
+Bozmayı gerektirmiş, sanık ...'nin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, HÜKMÜN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 30/10/2019 tarihinde oybirliğiyle karar verildi.
