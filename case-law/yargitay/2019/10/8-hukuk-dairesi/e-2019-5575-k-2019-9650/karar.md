@@ -1,0 +1,13 @@
+8. Hukuk Dairesi 2019/5575 E. , 2019/9650 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonucunda Mahkemece verilen davanın kısmen kabulüne, kısmen reddine dair karara karşı davalı ... vekili ve davacı vekili tarafından istinaf yoluna başvurulduğu ... Bölge Adliye Mahkemesi 1. Dairesince başvurunun esastan reddine karar verildiği, bu kez davalı ... vekili, davacı vekili ile davalı ... vekilinin kararı temyizi üzerine Dairemizin 02.07.2019 tarihli ve 2019/2147 Esas, 2019/6780 Karar sayılı ilamı ile onanmasına karar verilmişti. Davacı vekili tarafından onama ilamındaki maddi hatanın düzeltilmesi istenilmiş olmakla dosya incelendi gereği düşünüldü:
+
+KARAR
+
+Taraflar arasında görülen elatmanın önlenmesi ve ecrimisil davasında yapılan yargılama sonunda ... 2. Asliye Ticaret Mahkemesince 16/10/2018 tarihli ve 2017/443 Esas, 2018/615 Karar Sayılı kararla davanın kısmen kabul kısmen reddine karar verilmiş olup, Mahkeme hükmüne karşı taraf vekillerince istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 1. Hukuk Dairesi'nce istinaf başvurusunun esastan reddine karar verilmiştir. Taraf vekillerince Bölge Adliye Mahkemesi kararının temyizi üzerine Dairemizin 02/07/2019 tarihli ve 2019/2174 Esas, 2019/6780 Karar sayılı ilamı ile kararın onanmasına karar verilmiştir.
+Davacı vekili tarafından, 23/09/2019 tarihli dilekçe ile, Dairemizin onama kararında karar düzeltme yolunun açık olduğunun belirtilmesinin maddi hataya dayalı olduğu ve düzeltilmesi istenilmiş olmakla dosya incelendi, gereği düşünüldü:
+6100 Sayılı Kanun'a 6217 Sayılı Kanun'la ilave edilen geçici 3. maddenin (1.) bendinde bölge adliye mahkemelerinin göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1086 Sayılı Kanun'un 26.09.2014 tarihli ve 5236 Sayılı Kanunla yapılan değişiklikten önceki 427 ila 454. madde hükümlerinin uygulanmasına devam olunacağı hükme bağlanmış, HMK'de Yargıtay kararlarına karşı karar düzeltme yolu düzenlenmemiştir.
+O halde, üç dereceli yargılama sistemine geçiş ile karar düzeltme yolu kaldırıldığından Dairemizin 02/07/2019 tarihli ve 2019/2174 Esas, 2019/6780 Karar sayılı kararı kesinleşmiştir.
+Bu bakımdan, Dairemizin 02/07/2019 tarihli ve 2019/2174 Esas, 2019/6780 Karar sayılı ilamındaki, karar düzeltme yolunun açık olduğunun belirtilmesi maddi hataya dayalı olduğundan, ilamdan "... taraflarca HUMK'un 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine..." ibaresinin çıkarılmasına, 30.10.2019 tarihinde oy birliğiyle karar verildi.
