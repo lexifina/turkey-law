@@ -1,0 +1,17 @@
+2. Ceza Dairesi 2019/5274 E. , 2019/16670 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, iş yeri dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+I-Sanık hakkında hırsızlık suçundan kurulan hükme yönelik yapılan temyiz itirazlarının incelenmesinde;
+Sanık hakkında hırsızlık suçundan sırasıyla 5237 sayılı TCK'nın 142/1-b, 143. maddeleri uyarınca belirlenen 2 yıl 4 ay hapis cezasından aynı Kanun’un 62. maddesi gereğince 1/6 oranında indirim yapılırken 1 yıl 11 ay 10 gün hapis cezası yerine 1 yıl 11 ay hapis cezası olarak eksik belirlenmiş ise de aleyhe temyiz olmadığından bozma nedeni yapılmamış, TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle, hükmün istem gibi ONANMASINA,
+II-Sanık hakkında iş yeri dokunulmazlığını bozma suçundan kurulan hükme yönelik yapılan temyiz itirazlarına gelince;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1-Dosya içerisinde mevcut 21.12.2013 tarihli CD izleme tutanağına göre, iki kişinin iş yerine gelip, sanığın içeri girdiği, ikinci kişinin iş yeri önünde beklediği olayda, iş yeri dokunulmazlığını bozma suçunun birden fazla kişi tarafından birlikte işlendiğinin anlaşılması karşısında, sanık hakkında iş yeri dokunulmazlığını bozma suçundan verilen cezanın TCK'nın 119/1-c maddesi uyarınca artırılması gerektiğinin gözetilmemesi,
+2- Yargıtay Ceza Genel Kurulunun 03/02/2009 tarih ve 2008/11-250, 2009/13 sayılı kararında da belirtildiği üzere hükmün açıklanmasının geri bırakılmasına karar verilmesinin objektif koşullarından birisi de suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tamamen giderilmesi olduğu, ancak herhangi bir zararın doğmadığı veya zarar doğurmaya elverişli bulunmayan suçlar yönünden bu koşulun aranmayacağı, iş yeri dokunulmazlığını bozma suçunun zarar doğurmaya elverişli suçlardan olmadığı gözetilmeden, adli sicil kaydına göre suç tarihinde sabıkasız olduğu anlaşılan sanık hakkında 5271 sayılı CMK’nın 231. maddesinin 6. fıkrasının (b) bendinde belirtilen sanığın “kişilik özellikleri ile duruşmadaki tutum ve davranışları gözönünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması” koşulunun oluşup oluşmadığı değerlendirilerek sonucuna göre hukuki durumunun belirlenmesi ve Yargıtay denetimine elverişli olacak şekilde takdirin gerekçelerinin kararda gösterilmesi gerekirken, ''müştekinin zararı giderilmediğinden CMK'nın 231/6.c maddesindeki şart oluşmamakla...'' biçimindeki yasal ve yeterli olmayan gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+3-Kabule göre,
+Sanık hakkında iş yeri dokunulmazlığını bozma suçundan hükmedilen erteli hapis cezasının kısa süreli olması nedeniyle sanık hakkında 5237 sayılı TCK'nın 53. maddesinin 3. fıkrası da gözetilmek suretiyle anılan maddenin 1. fıkrasındaki hak yoksunluklarına hükmedilmeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı kısmen istem gibi BOZULMASINA, bozma sonrası kurulacak hükümde CMUK'nun 326/son maddesinin gözetilmesine, 30/10/2019 gününde oybirliğiyle karar verildi.
