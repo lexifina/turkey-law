@@ -1,0 +1,18 @@
+4. Ceza Dairesi 2015/14081 E. , 2019/16695 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Silahla tehdit, kasten yaralama, mala zarar verme, 6136 sayılı Yasa'ya muhalefet
+HÜKÜMLER : Mahkumiyet
+TEMYİZ EDENLER : Sanıklar ..., ..., ... müdafii, sanık ... müdafii
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, sanık ... müdafiinin temyiz isteminin, adı geçen sanık hakkında kasten yaralama ve mala zarar verme suçlarından verilen mahkumiyet hükümlerine yönelik olduğu, katılan sıfatıyla temyizin bulunmadığı belirlenerek dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre, sanıklar ... ve ...'un mala zarar verme suçlarını uzlaşma kapsamında bulunmayan suçlarla birlikte işledikleri belirlenerek yapılan incelemede;
+1-Sanık ...'a yükletilen kasten yaralama ve mala zarar verme ile sanık ...'a yükletilen silahla tehdit, mala zarar verme, kasten yaralama ve 6136 sayılı Yasa'ya muhalefet eylemleriyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemlerin sanıklar tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemlerin doğru olarak nitelendirildiği ve Kanunlarda öngörülen suç tiplerine uyduğu,
+Cezaların kanuni bağlamda uygulandığı,
+Anayasa Mahkemesi’nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete’de yayımlanan 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı ile TCK’nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının, kapsam ve içerik itibariyle infaz aşamasında mahallinde gözetilebileceği,
+Anlaşıldığından, sanıklar ... ve ... müdafiilerinin ileri sürdüğü nedenler yerinde görülmemiş olmakla, tebliğnameye uygun olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKÜMLERİN ONANMASINA,
+2-Sanıklar ... ve ... haklarında mala zarar verme ve basit yaralama suçlarından verilen hükümlere yönelik temyiz istemine gelince;
+TCK'nın 151/1. maddesine uyan mala zarar verme suçlarının, 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkrayla uzlaşma hükümlerinin yeniden düzenlenmesi, üçüncü fıkrada yer alan "etkin pişmanlık hükümlerine yer verilen suçlar ile" ibaresinin madde metninden çıkarılması nedeniyle uzlaştırma kapsamına alınması, TCK'nın 86/2. maddesinde düzenlenen basit yaralama suçları yönünden ise uzlaşma önerisinin yapıldığı tarihte 5271 sayılı CMK'nın 253/3. maddesinde engel bulunduğu gözetilerek, yeni düzenleme karşısında bu suçlar yönünden de uzlaşma önerisinde bulunulması gerektiği anlaşılmış olmakla, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, her iki suç yönünden uzlaştırma işlemi uygulanarak, sonucuna göre sanıkların hukuki durumlarının bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması
+Bozmayı gerektirmiş, sanıklar ... ve ... müdafiilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin HÜKÜMLERİN, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 30/10/2019 tarihinde oybirliğiyle karar verildi.
