@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2017/9014 E. , 2019/36703 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 Sayılı Kanuna Muhalefet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında 09.07.2008 tarihli karar ile hükmün açıklanmasının geri bırakılmasına karar verildikten sonra, kararın kesinleştiği 29.12.2008 tarihinden itibaren denetim süresi içinde kasıtlı suç işlediği gerekçesiyle hükmün açıklanmasına karar verilmiş ise de;
+Suç tarihinin 03.08.2004 olduğu, sanığın eyleminin 4926 sayılı Kanunun 4/a-2. maddesindeki cezasının türü ve üst sınırına göre, lehe olan 765 sayılı TCK'nun 102/4, 104/2. maddelerine göre asli zamanaşımının 5 yıl, olağanüstü zamanaşımının 7,5yıl olduğu, hükmün açıklanmasının geri bırakılmasına iişkin kararın kesinleştiği 29.12.2008 tarihinden itibaren zamanaşımı süresinin durduğu, 2. suçun işlendiği 14.01.2011 tarihinden itibaren ise zamanaşımı süresinin işlemeye devam ettiği gözetildiğinde denetim süresinin başladığı tarihle 2. suçun işlendiği tarih arasında geçen süre (2 yıl 16 gün) de dikkate alınarak temyiz inceleme tarihinde 765 sayılı TCK'nun 102/4. 104/2. maddelerinde öngörülen 7,5 yıllık asli zamanaşımı süresi gerçekleşmiş bulunduğundan, O Yer Cumhuriyet savcısının temyiz itirazları yerinde görülmekle, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca hükmün BOZULMASINA, anılan maddeler uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle 5271 sayılı CMK'nun 223/8. maddesine göre DÜŞÜRÜLMESİNE, dava konusu kıyılmış yerli tütünün 4733 sayılı Kanunun 8/9 ve 5326 sayılı Kanunun 18/1. maddeleri uyarınca MÜLKİYETİN KAMUYA GEÇİRİLMESİNE, 31.10.2019 tarihinde oy birliğiyle karar verildi.
