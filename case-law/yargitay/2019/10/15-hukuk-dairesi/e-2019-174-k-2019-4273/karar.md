@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/174 E. , 2019/4273 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... Tur. İnş. Eml. Tic. Ltd. Şti.'yi temsilen Şirket Müdürü ... , birleşen 2011/285 Esas sayılı davada davacı ... Tur. İnş. Eml. Tic. Ltd. Şti.'yi temsilen Şirket Müdürü ... ile davalı ... arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince verilen 17.05.2016 gün ve 2010/576-2016/308 sayılı hükmü bozan Dairemizin 10.10.2018 gün ve 2018/1073-3723 sayılı ilamı aleyhinde davacı-birleşen dosya davalısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen davacı-birleşen dosya davalısına yükletilmesine, 31.10.2019 gününde oybirliğiyle karar verildi.
