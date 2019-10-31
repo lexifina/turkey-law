@@ -1,0 +1,16 @@
+3. Hukuk Dairesi 2019/2153 E. , 2019/8552 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki itirazın iptali davasının mahkemece yapılan yargılaması sonucunda, davanın kabulüne yönelik olarak verilen hükmün, süresi içinde taraflarca temyiz edilmesi üzerine; dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı, Niksar Asliye Hukuk Mahkemesinde açtığı dava ile itirazın iptali isteminde bulunmuştur.
+Mahkemenin; davanın kabulüne ilişkin kararının, Yargıtay 6. Hukuk Dairesinin 2014/10480 Esas, 2015/5817 Karar sayılı ilamı ile uyuşmazlığın kira ilişkisinden kaynaklandığı, görevli mahkemenin Sulh Hukuk Mahkemesi olduğu, Mahkemece görevsizlik kararı verilmesi gerekirken işin esası incelenerek davanın esastan sonuçlandırılmasının doğru olmadığı gerekçesiyle bozulmasına karar verilmiştir. Mahkemece bozma ilamına uyulmasına karar verilerek, 13/01/2016 gün ve 2015/746 Esas, 2016/48 Karar sayılı karar ile görevsizlik kararı verilmiştir.
+Görevsizlik kararın kesinleşmesi üzerine, davanın yargılaması görevli Niksar Sulh Hukuk Mahkemesi tarafından yürütülmüş ve 21/06/2018 gün ve 2018/176 E. 2018/377 K. sayılı karar ile davanın kabulüne karar verilmiştir.
+İş bu kararın, taraflarca temyiz edilmesi üzerine dava dosyası temyiz incelemesi yapılmak üzere Dairemize gönderilmiştir.
+6100 sayılı HMK'nun 373/4 maddesi; "Yargıtayın bozma kararı üzerine ilk derece mahkemesince bozmaya uygun olarak karar verildiği takdirde, bu karara karşı temyiz yoluna başvurulabilir." hükmünü, Geçici 3/2 maddesi; "Bölge adliye mahkemelerinin göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanunun 26/9/2004 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ilâ 454 üncü madde hükümlerinin uygulanmasına devam olunur. Bu kararlara ilişkin dosyalar bölge adliye mahkemelerine gönderilemez." hükmünü içermektedir.
+Yukarıda açıklanan yasa maddelerinin düzenleniş amacı, Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce verilen kararlara karşı Yargıtay yoluna başvurulmasını ve karar kesinleşinceye kadar kanun yolu denetiminin Yargıtay tarafından yapılmasını sağlamaktır.
+Diğer bir anlatımla, Yargıtay’ın verdiği bozma kararları üzerine verilen kararların tekrar Yargıtay denetiminden geçmesi, başka bir deyişle Yargıtay kararının istinaf yolu ile denetlenmesinin önüne geçilmesi amaçlanmıştır.
+Somut uyuşmazlıkta; Niksar Asliye Hukuk Mahkemesinin görevsizlik kararı Yargıtay 6. Hukuk Dairesinin yukarıda belirtilen ilamı ile onanarak kesinleşmiş, Yargıtay dosyadan elini çekmiştir. Bu aşamadan sonra, görevli Niksar Sulh Hukuk Mahkemesi tarafından esasa ilişkin yargılama yapılıp, karar verilmiştir.
+Aleyhine kanun yoluna gidilen karar, Niksar Sulh Hukuk Mahkemesinin kararı olup, bu karar ile ilgili olarak Yargıtay’ın bir denetimi söz konusu değildir.
+Bu itibarla, 21.06.2018 tarihinde verilen ve daha önce Yargıtay denetiminden geçmeyen kararın kanun yolu denetimi “ İstinaf “ olup, görevli merciinin Samsun Bölge Adliye Mahkemesi olduğu anlaşıldığından, dosyanın Samsun Bölge Adliye Mahkemesine gönderilmek üzere ilk derece mahkemesine İADESİNE, 31/10/2019 tarihinde oy birliğiyle karar verildi.
