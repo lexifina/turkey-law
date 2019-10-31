@@ -1,0 +1,15 @@
+T.C. İstanbul Anadolu 7. ASLİYE TİCARET MAHKEMESİ
+ESAS NO: 2019/373 Esas
+KARAR NO: 2019/1255
+DAVA : Zayi Belgesi Verilmesi
+DAVA TARİHİ: 26/06/2019
+KARAR TARİHİ: 31/10/2019
+Mahkememizde görülmekte olan Zayi Belgesi Verilmesi davasının yapılan açık yargılaması sonunda,
+GEREKÇE: Davacı vekili, müvekkilinin ticari defter ve kayıtlarını saklaması için--------- sözleşme kurduklarını; sözleşme çerçevesinde ticari kayıt ve defterlerinin bu şirkete ait --------adresinde bulunan depoda saklanıldığını; söz konusu depoda ---- tarihinde yangın çıktığını; yangında müvekkili şirketin ticari defter ve kayıtlarının tamamının yandığını; TTK'nun 82/7 maddesi uyarınca iş bu davayı açtıklarını; bu maddede zıyaanın gerçekleştiğini öğrendiği andan itibaren ------- gün içinde ticari işletmenin bulunduğu yer mahkemesinden kendisine zayi hususunda belge vermesinin ilgili ticari şirket tarafından istenebileceğinin düzenlendiğini; müvekkilininde bu düzenleme çerçevesinde zıyaa uğrayan belgelerinden dolayı iş bu davanın açtığını belirterek; dava dilekçesinde dökümü yapılan belgelerin yangın sebebiyle zayi olduğuna dair hüküm oluşturulmasını talep ve dava etmiştir.
+Dava, hasımsız olup, mahkememizce --------- yazışma yapılmış, bu şirket tarafından verilen cevabı yazıda, davacının iddia ettiği ticari defter ve kayıtların -------- tarafından depolandığı, depolama işleminin ---şirket deposunda gerçekleştiği, ancak ---- tarihinde çıkan yangın nedeniyle de belgelerin ve ticari kayıt / defterlerin yandığı mahkememize bildirilmiş; yangın nedeniyle Gebze Cumhuriyet Başsavcılığı tarafından soruşturma açıldığı ancak yangının kasten çıkarılmadığı, herhangi bir suçlu şahsın bulunmadığı nedeniyle yangından dolayı ---- kararı verildiği mahkememizce belirlenmiş; TTK'nun 82/7 maddesi gereğince şartların oluştuğu; "bir tacirin saklamakla yükümlü olduğu defter ve belgeler yangın, su baskını ve yer sarsıntısı gibi bir afet ya da hırsızlık sebebiyle kanunu saklama sebebiple zıyaa uğrarsa tacir zıyaı öğrendiği andan itibaren ---- gün içinde ticari işletmesinin bulunduğu yer mahkemesinden kendisine bir belge verilmesini isteyebilir. Bu dava hasımsız açılır. Mahkeme gerekli gördüğü delillerin toplanmasını da emredebilir" şeklindeki düzenlemede nazara alınarak; yangının gerçekleştiği, davacının iddia ettiği ticari defter ve kayıtların bu yangın nedeniyle zıyaa uğradığı mahkememizce belirlenmiş olup, bu nedenle aşağıdaki hüküm tesis olunmuştur.
+HÜKÜM: Gerekçesi Yukarıda Açıklandığı Üzere;
+DAVANIN TTK'NUN 82. MADDESİ GEREĞİNCE KABULÜNE,
+İş bu karara ekli CD'de sunulan belgelerin 11/06/2019 tarihinde çıkan yangın nedeniyle zayi olduğunun TESPİTİNE,
+Peşin olarak alınan harç ilam harcını karşıladığından yeniden harç alınmasına mahal olmadığına,
+Davanın niteliği gereği yaptığı masrafların davacı üzerinde bırakılmasına, karar kesinleştiğinde bakiye gider avansının davacıya iadesine,
+Dair karar, davacı vekilinin yüzüne karşı, karar gerekçesinin tebliğinden itibaren 2 hafta içinde İstanbul Bölge Adliye Mahkemesinde İstinaf yolu açık olarak ve oy birliği ile verildi, açıkça okundu usulen tefhim olundu.31/10/2019
