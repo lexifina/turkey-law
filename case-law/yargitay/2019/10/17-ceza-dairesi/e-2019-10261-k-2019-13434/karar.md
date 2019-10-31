@@ -1,0 +1,18 @@
+17. Ceza Dairesi 2019/10261 E. , 2019/13434 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanıklar hakkında hırsızlık ve mala zarar verme suçlarından verilen hükümler temyiz edilmekle, başvuruların süreleri ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+I-Sanıklar ... ve ... hakkında hırsızlık ve mala zarar verme suçlarından verilen hükümler ile sanık ... hakkında hırsızlık suçundan verilen hüküm açısından yapılan incelemede;
+Üst Cumhuriyet Savcısının sanık ... hakkındaki hırsızlık suçuna ilişkin kurulan hükme yönelik temyiz talebi bulunmadığından sanık ... müdafi ve katılan ... vekilinin temyiz taleplerine hasren yapılan incelemede;
+Sanık ... hakkında hırsızlık suçundan kurulan hüküm açısından, 5237 sayılı TCK'nun 53/1. maddesine göre anılan madde ve fıkrada belirtilen hakları kullanmaktan yoksun bırakılmanın kasten işlenmiş bir suçtan dolayı verilen hapis cezası ile mahkumiyetin kanuni sonucu olması karşısında, infaz aşaması sırasında nazara alınması mümkün görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ... müdafii, katılan ... vekili ve Cumhuriyet Savcısının temyiz nedenleri yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükümlerin , tebliğnameye uygun olarak ONANMASINA,
+II-Sanık ... hakkında mala zarar verme suçundan kurulan hüküm açısından ve sanık ... hakkında hırsızlık ve mala zarar verme suçundan kurulan hükümler açısından yapılan incelemede;
+A-Sanık ... hakkında mala zarar verme suçundan kurulan hüküm açısından; Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+Olay yeri inceleme raporunda da belirtildiği şekilde sanığın... Köyüne ait su deposununun elektrik trafosundaki asma kilidi kırması şeklindeki eyleminin 5237 sayılı TCK'nun 152/1-a maddesinde düzenlenen suçu oluşturduğu gözetilmeyerek yazılı şekilde hüküm kurulması,
+B-Sanık ... hakkında hırsızlık ve mala zarar verme suçundan kurulan hükümler açısından;
+Yargıtay Ceza Genel Kurulunun 03/04/2018 tarih, 2014/851 Esas ve 2018/144 Karar sayılı kararı uyarınca aynı yargı çevresindeki ceza infaz kurumunda başka bir suçtan hükümlü olarak bulunan ve Yargıtay Ceza Genel Kurulunun 15/11/2018 tarih, 2018/339 Esas ve 2018/536 Karar sayılı kararı uyarınca farklı yargı çevresindeki ceza infaz kurumunda başka bir suçtan hükümlü olarak bulunan, asıl mahkemesince yapılan sorgusu sırasında duruşmadan bağışık tutulma isteğinde bulunmayan sanığın Cumhuriyet Savcısının esas hakkındaki görüşünü bildirdiği ve hükmün açıklandığı son oturumda hazır bulundurulmayıp yokluğunda yargılama yapılarak mahkumiyetine karar verilmesi savunma hakkının sınırlandırılması niteliğinde olduğu şeklindeki kararları uyarınca başka suçtan ... Tipi Kapalı Ceza İnfaz Kurumu'nda hükümlü olan ve duruşmalardan vareste tutulmaya dair bir talebi de bulunmayan sanığın, kısa kararın okunduğu oturuma getirtilmeyerek savunma hakkının kısıtlanması suretiyle 5271 sayılı CMK'nın 196. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanık ... müdafii, katılan ... vekili ve Cumhuriyet Savcısının temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, sanık ... açısından diğer yönleri incelenmeyen hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 31.10.2019 tarihinde oy birliğiyle karar verildi.
