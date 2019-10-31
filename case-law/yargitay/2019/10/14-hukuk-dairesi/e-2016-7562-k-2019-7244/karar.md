@@ -1,0 +1,15 @@
+14. Hukuk Dairesi 2016/7562 E. , 2019/7244 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki ortaklığın giderilmesi davasından dolayı mahal mahkemesinden verilen hüküm davalı ... vekili tarafından temyiz edilmekle dosya incelendi, gereği düşünüldü:
+-K A R A R-
+7201 sayılı Tebligat Kanunu, 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanunla değiştirildikten sonra, gerçek kişilere yapılacak tebligatla ilgili olarak iki aşamalı bir yol benimsenmiştir.
+1) Bu kanun değişikliğine göre, muhatabın adres kayıt sistemindeki adresine, Kanunun 21/2. maddesi uyarınca doğrudan tebligat yapılması mümkün değildir. Muhataba çıkarılan ilk tebligat, öncelikle bilinen veya gösterilen en son adresine, mavi renkli zarf kullanılmaksızın ve adres kayıt sistemindeki adres olduğuna ilişkin şerh verilmeksizin Kanunun 10. maddesine göre normal bir şekilde çıkarılmalıdır. Muhatabın bu adreste bulunmaması durumunda, tebliğ memurunca Kanunun 20 ve 21. maddesinin birinci fıkrası ile Tebligat Yönetmeliğinin 29. maddesi uyarınca, muhatap lehine olan araştırmalar yapılarak tebligatın kendisine ulaşması ve bilgilendirme işlemlerinin yerine getirilmesi gerekir.
+2) Muhatabın gösterilen adresten sürekli olarak ayrılması ve yeni adresinin de tebliğ memurunca tespit edilememesi durumunda, tebliğ evrakının tebligatı çıkaran mercie geri gönderilmesi gerekir. Ancak bu aşamadan sonra, Kanunun 10/2 ve Yönetmeliğin 16/2. maddeleri nazara alınarak, tebliğ evrakının açık mavi renkli zarfla, adresin muhatabın adres kayıt sistemindeki yerleşim yeri adresi olduğu belirtilerek, Kanunun 21/2. maddesine göre tebliği mümkün olabilecektir.
+Tebligat Kanununun 10/2 ve 21/2. maddeleri farklı şekilde yorumlanarak, başka adresi bilinmediği gerekçesiyle muhatabın adres kayıt sistemindeki yerleşim yeri adresine doğrudan doğruya 21/2. maddesine göre tebligat çıkartılması ve bu hükme göre tebliğ edilmesi, yukarıda belirtilen hükümlere aykırı olduğundan ve muhatabın savunma hakkını kısıtlayacağından usulüne uygun değildir.
+Yukarıda açıklanan ilkeler ışığında somut olaya gelince;
+1- Dosya içerisinde rastlanamadığından;
+Satışına karar verilen dava konusu 236 ada 3 ve 4 parsel ile 237 ada 2, 3, 6 ve 12 parsel sayılı taşınmazların güncel tapu kayıtlarının ilgili tapu müdürlüğünden getirtilerek dosyaya eklenmesi;
+2-Gerekçeli karar, davalı ...'in adres kayıt sisteminde yer alan adresine 7201 sayılı Tebligat Kanununun 21/1. maddesine göre tebliğ edilmiş ise de posta memuru tarafından adı geçen davalının adreste bulunmama nedeni araştırılmaksızın ve bu hususta herhangi bir açıklama yapılmaksızın adı geçen davalıya Tebligat Kanununun 21/1. maddesine göre yapılan bu tebligatın usulüne uygun olmadığı anlaşıldığından, davalı ...'e 7201 sayılı Tebligat Kanunu ve Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde gerekçeli kararın tebliği sağlanarak yasal temyiz süresi beklenildikten sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE, 31.10.2019 tarihinde oy birliği ile karar verildi.
