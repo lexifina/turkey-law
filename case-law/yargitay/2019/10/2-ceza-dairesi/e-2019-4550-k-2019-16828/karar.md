@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2019/4550 E. , 2019/16828 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 tarihli ve 2014/140 E. 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanık hakkında tekerrüre esas alınan Bakırköy 6. Ağır Ceza Mahkemesinin 2007/762 Esas – 2007/565 Karar sayılı ilamından dolayı sanığın mükerrir olduğu belirtilmiş ise de sanığın adli sicil kaydına göre Çatalca Asliye Ceza Mahkemesinin 06.07.2004 tarih, 2000/325 E. 2004/213 K. sayılı ilamı ile hırsızlık suçundan verilmiş 25.12.2012 tarihinde kesinleşen 8 yıl 8 ay hapis cezasının daha ağır olması sebebiyle tekerrüre esas alınması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı BOZULMASINA, ancak bu aykırılığın 1412 sayılı CMUK'nın 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin bölümün çıkartılarak “ Çatalca Asliye Ceza Mahkemesinin 06.07.2004 tarih, 2000/325 E. 2004/213 K. sayılı ilamı ile hırsızlık suçundan verilen mahkumiyet kararının tekerrüre esas alınmasına, ancak aleyhe temyiz bulunmaması nedeniyle 1412 sayılı CMUK’nın 326/son maddesi uyarınca sanığın kazanılmış hakkı korunarak, 5275 sayılı Kanun’un 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek sürenin Bakırköy 6. Ağır Ceza Mahkemesinin 2007/762 Esas – 2007/565 Karar sayılı ilamındaki ceza süresine göre belirlenmesine,” karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 31.10.2019 tarihinde oybirliğiyle karar verildi.
