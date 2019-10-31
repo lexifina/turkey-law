@@ -1,0 +1,12 @@
+13. Hukuk Dairesi 2019/5190 E. , 2019/10697 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davalılar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalıdan aldığı nakit bedel karşılığında 18.04.2009 vade tarihli 6.300,00 Euro bedelli bir adet senet imzalayarak davalıya teslim ettiğini, bu senedin karşılığını 1,5 yıl önce elden davalıya ödediğini, senedin arkasına “asıl alacağın ödendiğinin, sadece faiz borcunun kaldığının” şerh düşüldüğünü, ancak davalının, senet bedeli ödenmiş olmasına rağmen, kötü niyetli olarak icra takibi başlattığını ileri sürerek, davalıya borçlu olmadığının tespitine karar verilmesini istemiştir.
+Davalı, takip konusu bono nedeniyle alacaklı olduğunu, bu nedenle icra takibi başlattığını, bono arkasında ödeme yapıldığına dair hiç bir beyan ve şerhin bulunmadığını savunarak, davanın reddine, %40'tan aşağı olmamak üzere inkar tazminatının tahsiline karar verilmesini talep etmiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama sonucu davanın reddine karar verilmiş; hüküm, davalının mirasçıları tarafından temyiz edilmiştir.
+1-6100 sayılı Hukuk Muhakemeleri Kanunu'nun 297/2. maddesi gereğince, hüküm sonucu kısmında gerekçeye ait herhangi bir söz tekrar edilmeksizin, istek sonuçlarından her biri hakkında verilen hükümle taraflara yüklenilen borç ve tanınan hakların, mümkünse sıra numarası altında birer birer açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir. Somut olayda, mahkemece davalının inkar tazminatı talebi konusunda olumlu ya da olumsuz bir karar verilmemiştir. Mahkemece verilen karar HMK'nın 297. maddesine uygun olmayıp, davalının inkar tazminatı talebi hususunda olumlu ya da olumsuz bir karar verilmemiş olması usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre davalının sair temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA, (2) nolu bentte açılanan nedenle davalının sair temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan 35,90 TL harcın davalılara iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 31/10/2019 gününde oybirliğiyle karar verildi.
