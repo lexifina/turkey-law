@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2019/5709 E. , 2019/10041 K.
+
+"İçtihat Metni"Davacı ... ile davalı ...Ş. arasındaki dava hakkında Ankara Bölge Adliye Mahkemesi 26.Hukuk Dairesi'nden verilen 21/06/2019 gün ve 2018/1109-2019/1140 sayılı hükmün Dairemizin 16.9.2019 gün ve 2019/4117-2019/8091 sayılı kararı ile temyiz dilekçesinin reddine karar verilmiş olup, bu defa temyiz dilekçesinin reddi ilamının davalı vekilince maddi hata nedeniyle düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dairemizin 16.9.2019 gün ve 2019/4117-2019/8091 sayılı ilamı ile davalı vekilinin temyiz dilekçesinin reddine karar verildiği halde, temyiz harcı konusunda herhangi bir karar verilmediği anlaşılmakla yapılan maddi hatanın düzeltilmesi gerekmiştir. Buna göre, Dairemizin 16.9.2019 gün ve 2019/4117-2019/8091 sayılı ilamının sonuç kısmındaki “reddine” ibaresinden sonra gelmek üzere “peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine,” ibarelerinin yazılması suretiyle MADDİ HATANIN DÜZELTİLMESİNE, 01/11/2019 gününde oybirliğiyle karar verildi.
