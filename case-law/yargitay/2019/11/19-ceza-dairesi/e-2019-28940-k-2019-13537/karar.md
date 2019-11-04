@@ -1,0 +1,15 @@
+19. Ceza Dairesi 2019/28940 E. , 2019/13537 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : 5015 sayılı Kanuna Aykırılık, 5607 sayılı Kanuna Aykırılık, 4733 sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece bozma üzerine verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+5237 sayılı TCK'nin 44. maddesinde "işlediği bir fiil ile birden fazla farklı suçun oluşmasına sebebiyet veren kişinin, bunlardan en ağır cezayı gerektiren suçtan dolayı cezalandırılır." hükmüne yer verilmesi, aynı Kanunun 5. maddesinde ise "...bu kanunun genel hükümleri, özel ceza kanunları ve ceza içeren kanunlardaki suçlar hakkında da uygulanır" düzenlemesini içermesi karşısında;
+Bir fiil ile oluşan birden fazla farklı suçun TCK dışında ceza hükmü içeren özel kanunlarda da yer almasının "fikri içtima" hükümlerinin uygulanmasına engel olmaması, olay tutanağına göre sanığın üzerinde yapılan aramada kaçakçılığa konu farklı emvallerden olan çay, sigara ve akaryakıtın ele geçirilmesinden ibaret somut olayda; suça konu gümrük kaçağı eşyaların aynı anda ele geçirilmesi sonucu sanığın hareketlerinin tek bir fiili oluşturması, kaçakçılığa konu malların aynı türden olmamasının sanığın hareketlerini bir fiil olmaktan çıkarmaması, ancak kaçakçılığa konu emvallerin farklı türden olması durumunda TCK’nin 3/1. maddesi ve TCK’nin 61/1. maddesi gereği "cezanın belirlenmesi ve bireyselleştirilmesi" kapsamında ele alınıp değerlendirilmesi gerektiği anlaşılmakla; sanık hakkında TCK'nin 44. maddesi aracılığıyla 5015 sayılı Kanunun ek 5/1. maddesi ile uygulama yapılması gerekirken ayrıca ele geçen çay yönünden 5607 sayılı Kanunun 3/5. maddesi; sigara yönünden ise 4733 sayılı Kanun’un 8/4. maddesi uyarınca ayrı ayrı ceza tayin edilmesi;
+Kabule göre ise;
+Sanığın temyiz başvurusu üzerine bozma kararı verilen evvelki hükümlerde sanık hakkında 5015 sayılı Kanun ve 5607 sayılı Kanun uyarınca ayrı ayrı 1 yıl 8 ay hapis ve 80 TL adli para cezası ile 5 ay hapis ve 80 TL adli para cezasına hükmedilmesi karşısında, bozma öncesi verilen kararların sanık lehine kazanılmış hak oluşturduğu gözetilmeden sanık hakkında ayrıca önceki hükümlerde yer almayan 4733 sayılı Kanun uyarınca 1 yıl 8 ay hapis ve 80 TL adli para cezasına da hükmedilmek suretiyle CMUK’nun 326/son maddesine aykırı davranılması,
+Kanuna aykırı ve katılanlar vekillerinin temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye aykırı olarak, HÜKÜMLERİN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 04/11/2019 tarihinde oy birliği ile karar verildi.
