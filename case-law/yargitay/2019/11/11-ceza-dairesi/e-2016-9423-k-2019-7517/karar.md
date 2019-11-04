@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/9423 E. , 2019/7517 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri gizleme
+HÜKÜM : Mahkumiyet
+
+15.03.2007 tarih ve 5604 sayılı...Tatil İhdas Edilmesi Hakkında Kanun'un 1. maddesinde, her yıl Temmuz ayının biri ile yirmisi arasında mali tatil uygulanacağı ve son günü mali tatile rastlayan sürelerin, tatilin son gününü izleyen tarihten itibaren yedi gün uzamış sayılacağı öngörülmüştür. Dosya arasında mevcut 29/06/2012 tarihli incelemeye başlama tutanağı ile vergi incelemesinin mükellefin isteği üzerine müfettişlik çalışma odasında yapılacağının kayıt altına alındığı, bu suretle 19/06/2012 tarihli tebligatın hukuki geçerliliğinin bulunduğu, defter ve belge isteme yazısının 19/06/2012 tarihinde tebliğ edilmesi ve 15 günlük sürenin mali tatil içinde dolması nedeniyle, süre tatilin son gününü izleyen tarihten itibaren yedi gün uzayacağından, haftasonuna rastlayan tatil günleri de gözetildiğinde suç tarihinin 30/07/2012 olduğu anlaşılmakla gerekçeli karar başlığında suç tarihinin mahallinde düzeltilmesi mümkün görülmüştür.
+Yargılama sürecindeki işlemlerin hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen görüşler ile delillerin gerekçeli kararda gösterilip tartışılarak değerlendirildiği, vicdanî kanının deliller ve dosyadaki bilgilerle uyumlu olarak kesin verilere dayandırıldığı, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, fiile uyan suç tipi ile yaptırımların doğru biçimde belirlenip uygulandığı, kurulan hükümde bir aykırılık bulunmadığı anlaşılmış; sanığın temyiz nedenleri yerinde görülmemiş olduğundan, hükmün ONANMASINA, 04.11.2019 tarihinde oy birliğiyle karar verildi.
