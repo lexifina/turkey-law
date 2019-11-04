@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2019/5588 E. , 2019/10723 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : CMK'nın 254/2, 223/8 maddeleri gereğince düşme
+
+Dolandırıcılık suçundan sanık hakkında açılan kamu davasının düşürülmesine ilişkin hüküm, O yer Cumhuriyet Savcısı ve katılan mirasçısı ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dairemizin 16/11/2017 tarih ve 2017/24819-23508 sayılı ilamıyla önceki hükmün uzlaştırma işlemlerinin yapılması için bozulması üzerine dosyanın uzlaştırma bürosuna gönderildiği, düzenlenen 27.07.2018 tarihli raporda, sanığın, 25.12.2018 tarihinde 12.000 TL, 31.01.2019 tarihinde 14.000 TL, 25.02.2019 tarihinde 4.000 TL, 25.03.2019 tarihinde 15.000 TL olmak üzere toplam 45.000 TL banka hesabına ödenmesi koşulu ile uzlaştırmanın sağlandığı, böylelikle edimin ifasının ileri tarihe ertelendiğinin anlaşıldığı olayda;
+5271 sayılı Kanun’un “Mahkeme tarafından uzlaştırma” başlıklı 254/2. maddesindeki “Uzlaşma gerçekleştiği takdirde, mahkeme, uzlaşma sonucunda sanığın edimini def’aten yerine getirmesi halinde, davanın düşmesine karar verir. Edimin yerine getirilmesinin ileri tarihe bırakılması, takside bağlanması veya süreklilik arz etmesi halinde; sanık hakkında, 231'inci maddedeki şartlar aranmaksızın, hükmün açıklanmasının geri bırakılmasına karar verilir. Geri bırakma süresince zamanaşımı işlemez. Hükmün açıklanmasının geri bırakılmasına karar verildikten sonra, uzlaşmanın gereklerinin yerine getirilmemesi hâlinde, mahkeme tarafından, 231’inci maddenin on birinci fıkrasındaki şartlar aranmaksızın, hüküm açıklanır.” şeklindeki hükmü uyarınca edimin ifa tarihine kadar hükmün açıklanmasının geri bırakılmasına karar verilmesi gerekirken, yazılı şekilde kamu davasının düşürülmesine karar verilmesi,
+Kanuna aykırı olup, O yer Cumhuriyet Savcısı ve katılan mirasçısı ...’ın temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, hükmün BOZULMASINA, 04/11/2019 tarihinde oybirliğiyle karar verildi.
