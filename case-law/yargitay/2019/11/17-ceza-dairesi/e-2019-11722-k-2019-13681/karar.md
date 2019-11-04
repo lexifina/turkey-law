@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2019/11722 E. , 2019/13681 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık ve mala zarar verme suçlarından verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+1-Sanık hakkında açıklanması geri bırakılan hükümle ilgili .... Sulh Ceza Mahkemesinin... Karar sayılı ilamıyla yapılan ihbar üzerine hükmün açıklandığı, ancak ihbara konu olan kararda sanık hakkında TCK’nun 191/1. maddesi uyarınca hüküm kurulduğunun anlaşıldığı, 6545 sayılı Kanunla getirilen TCK'nun 191. maddesindeki değişiklikler ile koşullarının oluşması durumunda, "Hükmün açıklanmasının geri bırakılması" ve “Davanın düşmesi” seçeneklerine de yer verilmesi nedeniyle, ihbara konu olan ilamla ilgili olarak yasal değişiklik sonrası bir uyarlama işlemi yapılıp yapılmadığının araştırılması, yapılmamışsa uyarlama yargılaması yapıldıktan sonra sonucuna göre karar verilmesinde zorunluluk bulunması,
+2-Anayasa'nın 141 ve 5271 sayılı CMK'nun 34, 230 ve 289. maddeleri uyarınca mahkeme kararlarının denetimine imkan verecek şekilde açık ve gerekçeli olması, gerekçe bölümünde mevcut delillerin tartışılması, değerlendirilmesi, reddedilen veya kanıtlama yönünden üstün tutulan delillerin neler olduğu ve nedenlerinin gösterilmesi, delillerle sonuç arasında bağ kurulması, bir başka deyişle eldeki delillerle neden bu sonuca varıldığının anlatılması gerektiği, tüm bunların ışığında ulaşılan kanaat, sanığın suç oluşturduğu kabul edilen eylemi, bunun yasal unsurları ve nitelendirmesi, uygulanacak kanun maddesi ve CMK’nun 230. maddesinde belirtilen diğer unsurların bulunması gerektiği gözetilmeden 17/01/2011 tarih, 2010/785 Esas ve 2011/22 Karar sayılı hükmün açıklanmasının geri bırakılmasına dair karara atıfta bulunularak gerekçesiz hüküm kurulması,
+Bozmayı gerektirmiş, sanık ...’in temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 04.11.2019 tarihinde oy birliğiyle karar verildi.
