@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/11410 E. , 2019/6877 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, ... Köyü çalışma alanında bulunan 171 ada 1 parsel sayılı 48.963,27 metrekare yüzölçümündeki taşınmaz, tapu kaydı, harici taksim, ifraz, irsen intikal, satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit edilmiştir. Davacı ..., askı ilan süresi içinde tapu kaydına ve miras yolu ile gelen hakka dayanarak dava açmıştır. Yargılama sırasında müdahiller , ..., ..., ..., ..., ... ve ... davacı ile aynı iddialara dayanarak davaya katılmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli 171 ada 1 nolu parselin tespit gibi davalı adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 04.11.2019 gününde oybirliği ile karar verildi.
