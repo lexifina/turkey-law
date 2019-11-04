@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2019/13114 E. , 2019/16938 K.
+
+"İçtihat Metni"
+
+Hırsızlık suçundan sanık ....... 'ın 5237 sayılı Türk Ceza Kanunu'nun 142/2-h ve 43. maddeleri gereğince 12 yıl hapis cezası ile cezalandırılmasına dair ... 40. Asliye Ceza Mahkemesinin 11/07/2017 tarihli ve..... sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 04/09/2019 gün ve ..... Kyb sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 11/09/2019 gün ve .... sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre,
+1- Sanığın eylemini iki farklı kişiye yönelik gerçekleştirdiği gözetilmeksizin, sanığa verilen cezanın 5237 sayılı Kanun'un 43. maddesi gereğince artırılmasına karar verilmesinde,
+2- Sanık hakkında hırsızlık suçundan kurulan mahkûmiyet hükmünde, 5237 sayılı Türk Ceza Kanunu’nun "Etkin pişmanlık" başlıklı 168. maddesinin uygulanmama nedeninin tartışılmamış olduğu, ancak mağdur ...'in beyanının alındığı 06/07/2017 tarihli dördüncü celsede olay nedeniyle herhangi bir zararının olmadığını belirttiği anlaşılmakla, zararı gidermek isteyip istemediği hususuna ilişkin olarak sanığın savunmasının alınarak, sanık hakkında Türk Ceza Kanunu’nun 168. maddesinde düzenlenen etkin pişmanlık hükümlerinin uygulama şartlarının bulunup bulunmadığının değerlendirilmesi ve sanığın hukukî durumunun buna göre tayin edilmesi gerektiğinin belirtilmesi karşısında, yazılı şekilde karar verilmesinde, isabet görülmediğinden 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Olay anına ilişkin görüntülerin yer aldığı iş yeri güvenlik kamerası kayıtlarına göre eylem saatinin 06.16 olduğunun ve UYAP’tan alınan güneşin doğuş ve batış çizelgesine göre, suç tarihinde gece vaktinin saat 06.21’e kadar devam ettiğinin, bu suretle hırsızlık suçunun gece vakti işlendiğinin anlaşılması karşısında; sanık hakkında 5237 sayılı TCK’nın 143/1. maddesinin uygulanması gerektiğinin gözetilmemesi hususu da belirlenmiş olup, bu yönden de kanun yararına bozma isteminde bulunulup bulunulmayacağının takdiri için dosyanın Adalet Bakanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 04/11/2019 tarihinde oybirliğiyle karar verildi.
