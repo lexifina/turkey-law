@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2018/5420 E. , 2019/6784 K.
+
+"İçtihat Metni"MAHKEMESİ : İZMİR FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasındaki davadan dolayı İzmir Fikrî ve Sınaî Haklar Hukuk Mahkemesince verilen 21/06/2018 gün ve 2017/82-2018/99 sayılı hükmün Yargıtayca incelenmesinin Yargılamanın Yenilenmesini Talep Eden vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dava, iade-i muhakeme talebine ilişkin olup, dosyanın incelenmesinden, ilk derece mahkemesince, 21/06/2018 tarihinde, istinaf yolu açık olmak üzere iade-i muhakeme talebinin reddine karar verildiği, davacı vekilinin temyizi üzerine dava dosyasının temyiz incelemesi yapılmak üzere Dairemize gönderildiği anlaşılmıştır.
+6100 sayılı Hukuk Muhakemeleri Kanunu’nun 374 ve devamı maddelerinde düzenlenen yargılamanın yenilenmesi talebi, hukuki niteliği itibariyle ayrı ve bağımsız bir davadır. İBK 23.05.1956 gün ve 8/9 sayılı kararında da yargılamanın yenilenmesi talebinin müstakil bir dava olduğu, bu sebeple harca tabi olduğu ve mutlaka usulüne uygun duruşma daveti yapılmak suretiyle karara bağlanması gerektiği, evrak üzerinden değerlendirme yapılamayacağı hususu vurgulanmıştır.
+İlk derece mahkemesince 21/06/2018 tarihinde verilen nihai nitelikteki kararın, bölge adliye mahkemeleri faaliyete geçtikten sonra verildiği açıktır. Keza, dava dosyasında 6100 sayılı Kanun’un Geçici 3. maddesinin ve bu meyanda anılan maddenin 2. fıkrasının uygulanmasını gerektirir nitelikte bir kararın temyiz incelemesinin yapıldığını gösterir bilgi-belgeye de rastlanmamıştır. Bu meyanda, mahkemece evvelce verilen 2013/38 E-2014/8 K sayılı kararın Dairemizce onanmak suretiyle kesinleşmiş olmasının anılan Kanunun Geçici 3/2. maddesinin uygulanmasını gerektirmeyeceği, bir başka söyleyişle, bu durumun 21/06/2018 tarihinde verilen nihai hükmün 1086 sayılı Kanun hükümleri çerçevesinde temyiz incelemesine tabi tutulmasını gerektirici mahiyet taşımadığı anlaşılmaktadır.
+Bu nedenle, mahkemece verilen kararın kanunyolu incelemesi Bölge Adliye Mahkemesine ait olup, yasa gereğinin takdir ve ifası bakımından dava dosyasının İlk Derece Mahkemesine iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dava dosyasının kanunyolu incelemesi için ilgili Bölge Adliye Mahkemesine gönderilmek üzere İlk Derece Mahkemesine İADESİNE, 04/11/2019 tarihinde oybirliğiyle karar verildi.
