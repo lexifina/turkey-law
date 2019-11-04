@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2019/2558 E. , 2019/4628 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Altsoydan akrabayı kasten öldürmek
+HÜKÜM : Erzurum 1. Ağır Ceza Mahkemesinin 30.05.2018 tarih ve 2017/102 esas 2018/262 sayılı kararla;
+
+TÜRK MİLLETİ ADINA
+
+Sanık ... müdafiinin, karar tarihinde yürürlükte olan 5271 sayılı CMK'nin 299. maddesi uyarınca uygun görülmeyen duruşmalı inceleme talebinin takdiren reddine karar verilmiştir.
+Sanıklar ... ile ... hakkında maktul Bebek Arslan’a karşı kasten öldürme suçundan TCK’nin 82/1-d,e maddesi uyarınca ağırlaştırılmış müebbet hapis cezası ile cezalandırılmalarına, sanık ...’ın ise müsnet suçtan CMK’nin 223/2-e maddesi uyarınca beraatine dair Erzurum 1. Ağır Ceza Mahkemesince kurulan mahkumiyet hükmüne yönelik olarak sanık ... müdafii, sanık ... müdafii ile katılan Aile, Çalışma ve Sosyal Politikalar Bakanlığı vekili tarafından istinaf başvurusunda bulunulması üzerine, sanık ... ile Gülen yönünden istinaf başvurularının reddine, sanık ... yönünden ise istinaf talebinin kabulüne ve yeniden kurulan hükümle sanığın kasten öldürme suçundan CMK’nin 223/2-e maddesi uyarınca beraatine ilişkin Erzurum Bölge Adliye Mahkemesi 1. Ceza Dairesinin 26.09.2018 gün ve 2018/3158 esas, 2018/2274 sayılı kararında isabetsizlik görülmemiş olduğundan; sanık ... müdafiinin, eksik incelemeye, kararın gerekçesiz olduğuna, mahkumiyete ilişkin yeterli delil olmadığına, ancak ihmal suretiyle öldürme suçunun oluşabileceğine, sanık hakkında takdiri indirim uygulanmasına, katılan Bakanlık vekilinin, sanıklar Dilara Kübra ile Gülen’in de cezalandırılması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının, tebliğnamedeki düşünceye uygun olarak, 5271 sayılı CMK'nin 302/1. maddesi uyarınca ESASTAN REDDİNE, aynı Kanunun 304/1. maddesi uyarınca dosyanın Erzurum 1. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise Erzurum Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04/11/2019 gününde oy birliği ile karar verildi.
