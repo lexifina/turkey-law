@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2018/5695 E. , 2019/6751 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA BÖLGE ADLİYE MAHKEMESİ 20. HUKUK DAİRESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Ankara 4. Fikrî ve Sınai Haklar Hukuk Mahkemesince verilen 25/10/2017 tarih ve 2015/20 E.- 2017/396 K. sayılı kararın taraf vekilleri tarafından istinaf edilmesi üzerine, istinaf isteminin esastan reddine-kabulüne dair Ankara Bölge Adliye Mahkemesi 20. Hukuk Dairesi’nce verilen 27/09/2018 tarih ve 2018/289 E.- 2018/968 K. sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+HMK'nın 6763 sayılı Kanunun 42. maddesi ile değişik 362/1-a maddesi hükmüne göre, Bölge Adliye Mahkemelerinin miktar veya değeri 40.000,00 TL'yi geçmeyen davalara ilişkin verdiği kararlar aleyhine temyiz yoluna başvurulamaz. Bu miktar, HMK'nın Ek 1. maddesi uyarınca, Bölge Adliye Mahkemesince verilen hüküm tarihi itibarıyla 47.530,00 TL'dir. Mahkemece davacının 10.000,00 TL manevi tazminat talebinin reddine karar verilmiş olup yukarıda anılan madde hükmüne göre bu miktarın temyiz sınırının altında kaldığı anlaşılmaktadır. HMK'nın 366. maddesi delaletiyle kıyasen uygulanması gereken aynı Kanunun 346/2. maddesi hükmü uyarınca, kesin olan kararların temyiz istemleri hakkında Bölge Adliye Mahkemesince bir karar verilmesi gerekmekle birlikte, Yargıtay tarafından da bu yönde karar verilebileceğinden, davacı vekilinin kesin olan karara yönelik temyiz isteminin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerde davacı vekilinin temyiz isteminin REDDİNE, işlem yapılmak üzere dava dosyasının Bölge Adliye Mahkemesine gönderilmesine, ödediği peşin temyiz harcının isteği halinde temyiz eden davacıya iadesine, 04/11/2019 tarihinde kesin olarak oybirliğiyle karar verildi.
