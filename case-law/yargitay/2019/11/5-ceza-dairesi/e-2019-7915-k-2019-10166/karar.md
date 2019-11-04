@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/7915 E. , 2019/10166 K.
+
+"İçtihat Metni"Yakalama veya tutuklama sonrası kovuşturmaya yer olmadığına veya beraat kararı verilmesi halinde tazminat talebi üzerine yapılan yargılama sırasında; Ankara 12. Ağır Ceza Mahkemesiyle Adana 8. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Ankara 12. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 8. Ağır Ceza Mahkemesinin 03/09/2019 gün ve 2019/338 E. 2019/447 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/11/2019 tarihinde oy birliğiyle karar verildi.
