@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2015/7155 E. , 2019/10202 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İhmali davranışla görevi kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanıklar hakkında görevi kötüye kullanma suçundan kamu davası açıldığı, 10/05/1969 günlü Resmi Gazete'de yayımlanarak yürürlüğe giren 1163 sayılı Kanunun Ek 2/son maddesinde yer alan "İlgili bakanlık, kooperatifler ve üst kuruluşlarının yönetim ve denetim kurulu üyeleri ile memurları hakkında görevlerine ilişkin olarak işledikleri suçlardan dolayı açılan kamu davalarına katılma talebinde bulunabilir." şeklindeki düzenleme ile CMK'nın 234/1-b maddesi gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için Çevre ve Şehircilik Bakanlığının dava ve duruşmalardan haberdar edilmesi gerektiği, diğer yandan aynı Kanunun 260/1. maddesine göre de kamu davasından haberdar edilmemiş olup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği, ancak dosyada adı geçen Bakanlığın duruşmadan haberdar edildiğine ilişkin bilgi ve belgeye rastlanmadığının anlaşılması karşısında; evvela davanın ve hükmün Çevre ve Şehircilik Bakanlığına bildirildiğini gösteren bilgi ve belgeler var ise dosya içine konulmasından, aksi halde anılan tebligat noksanlığının giderilmesi ile tebellüğ belgesinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden, temyiz vaki olursa da bu hususta ek tebliğname düzenlenmesinden sonra iadesi için esası incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 04/11/2019 tarihinde oy birliğiyle karar verildi.
