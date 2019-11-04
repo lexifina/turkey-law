@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2015/26098 E. , 2019/36943 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1.Olay tarihinde ihbar üzerine sanığın işyerinde yapılan usulüne uygun aramada 1450 adet pilin ele geçirildiği ve sanığın aşamalardaki savunmalarında suça konu eşyayı .... isimli şahısın emaneten bıraktığını belirterek .... Tic. Ltd. Şti. tarafındın düzenlenmiş 1500 adet pile ilişkin olarak 17.12.2011 tarihli 746115 nolu 4.425 TL bedelli 8790017566 vergi numaralı .... İletişim Ltd. Şti adına kesilen irsiyali fatura ibraz ettiği olayda; düzenleyici firma yetkilisinin beyanının alınması, faturanın olayda yakalanan pillere uygunluk arz edip etmediğinin, firma defterlerinde kayıtlı olup olmadığının tespiti, ayrıca 8790017566 vergi numaralı .... İletişim Ltd. Şti'nin suç tarihinde faal olup olmadığı da Antalya Vergi Dairesinden sorulması ile ithale kadar inilmek suretiyle zincirleme menşei araştırmasının tamamlanması, ilgili Gümrük İdaresinden gümrük giriş beyannameleri tüm ekleriyle birlikte getirilip, dava konusu tüm belgeler konusunda uzman bilirkişiyle tevdi edilerek cins, miktar, menşei ve sair özellikleri itibariyle ayniyet tespiti yapılarak ithale kadar inilmek suretiyle zincirleme menşei araştırmasının tamamlanarak sonucuna göre bir hüküm kurulması gerekirken eksik incelemeye dayalı olarak yazılı şekilde karar verilmesi,
+2. Suça konu eşyanın 5607 sayılı Yasanın 13/1. maddesi yollamasıyla TCK'nun 54/4. maddesi gereğince müsaderesi yerine, 5607 sayılı Yasanın 13. maddesi yollamasıyla TCK'nun 54. maddesi gereğince müsaderesine karar verilmesi suretiyle CMK'nun 232/6. maddesine aykırı davranılması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 04.11.2019 tarihinde oy birliğiyle karar verildi.
