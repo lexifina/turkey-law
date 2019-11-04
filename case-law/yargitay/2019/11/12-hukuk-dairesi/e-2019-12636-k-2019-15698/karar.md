@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2019/12636 E. , 2019/15698 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... Bölge Adliye Mahkemesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen karar Dairemize gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+... 15. İcra Hukuk Mahkemesinin 11/07/2017 tarih ve 2016/1037 E. - 2017/583 K. sayılı kararına karşı alacaklı tarafından, aynı mahkemenin 27/07/2017 tarihli ek kararına karşı ise şikayetçi tarafından yapılan istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 21. Hukuk Daresi 2017/2313 Esas - 2018/153 Karar no ve 30/01/2018 tarihli kararı ile; alacaklının istinaf başvurusunun esastan reddine, şikayetçinin istinaf talebinin ise kabulüne ek kararın kaldırılmasına, davacı adının karar başlığında talep edildiği gibi “......Otelcilik A.Ş.” olarak düzeltilmesine karar verildiği, temyiz incelemesi sonucunda da, Dairemizin 26/06/2019 tarihli, 2018/8154 E. - 2019/11197 K. sayılı ilamı ile onanmasına karar verildiği görülmüştür.
+Şikayetçi vekili tarafından verilen 23/09/2019 tarihli dilekçede, Dairemizin onama kararında davacı taraf unvanın “..... Otelcilik A.Ş.” olarak geçtiği, istinaf kararıyla düzeltildiği üzere davacı taraf unvanın “......Otelcilik A.Ş.” olarak düzeltilmesi talebinde bulunulması üzerine yapılan incelemede;
+Dairemizin 26/06/2019 tarihli, 2018/8154 E. - 2019/11197 K. sayılı ilâmının karar başlığı kısmında maddi hata sonucu davacı unvanı olarak "..... Otelcilik A.Ş."nin yazıldığı anlaşılmakla, Dairemiz ilamının karar başlığı kısmında davacı unvanı olarak yer alan "..... Otelcilik A.Ş." ibaresinin karar metninden çıkarılmasına, yerine "......Otelcilik A.Ş." ibaresinin yazılmasına, maddi hatanın bu şekilde düzeltilmesine, anılan hususun düzeltilen kararın alt bölümüne yazılmasına, 04/11/2019 gününde oy birliğiyle karar verildi.
