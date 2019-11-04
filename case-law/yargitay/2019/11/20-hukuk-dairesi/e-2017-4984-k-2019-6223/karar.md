@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2017/4984 E. , 2019/6223 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı ... ile davalı ... tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1) Yörede 3116, 4785, 1744 ve 3302 sayılı kanunlara göre yapılan ve 538 ada 1 parsel sayılı taşınmaza ilişkin tüm çalışmaların işe başlama, çalışma, işi bitirme, sonuçlandırma, sonuçların askı ilanı ile taşınmazı orman sınır noktaları ile birlikte gösteren orijinal renkli orman kadastro haritası, 2. madde, 2/B madde ve varsa aplikasyon, düzeltme işlemleri ait evrakların eksiksiz olarak ilgili kurumdan getirtilmesi,
+2) Davalı ... tarafından sunulan bila tarih 624 sayılı cevabî yazıda bahsedile...... tarih ve 43126 sayılı yazısının davacı Üniversiteden istenmesi,
+3) Çekişmeli taşınmazların geldisi olan 538 ada 1 parsel ve dava konusu 538 ada 54, 55, 56, 57 ve 58 parsel sayılı taşınmazların ilk oluşumundan itibaren okunaklı tüm tedavülleri ile birlikte tedavüllere ilişkin işlem evraklarının, tapuda bulunan kök 538 ada 1 parsel ve çekişmeli taşınmazlara ilişkin işlem dosyalarının, varsa ifraz harita ve krokilerinin; satış, bağış, tahsis, takas, kamulaştırma işlemleri yapılmış ise bu işlemlere ait tüm evrakların, dava konusu taşınmazlar hakkında kamulaştırma yapılmış ise ilgilere kamulaştırma bedelinin ödenip ödenmediğinin, ödendi ise buna ait evrakların, tapu kaydının beyanlar hanesinde terkin edilenler ile birlikte şerhlerin dayanağı belgelerin, ilgisine göre tapu müdürlüğü, ...., Orman Yönetimi ve ilgili kurumlardan getirtilmesi, getirtilen tüm cevabî yazının bu dosya arasına konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksikliklerin giderilmesi için, dosyanın yerel mahkemeye gönderilmesine 04/11/2019 gününde oy birliği ile karar verildi.
