@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2019/9685 E. , 2019/19675 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+HÜKÜM :a) Sanığın yaralama suçundan mahkumiyetine dair; İstanbul Anadolu 56. Asliye Ceza Mahkemesinin 30/01/2018 gün ve 2016/227 Esas, 2018/98 Karar sayılı kararı
+b) İstinaf başvurusunun kabul edilerek ilk derece mahkemesinin hükmünün kaldırılması suretiyle sanığın olası kast ile yaralama suçundan mahkumiyetine dair; İstanbul Bölge Adliye Mahkemesi 10. Ceza Dairesinin 22/11/2018 gün ve 2018/2734 Esas, 2018/2938 Karar sayılı kararı
+
+İstanbul Bölge Adliye Mahkemesi 10. Ceza Dairesinin 22.11.2018 gün ve 2018/2734 Esas, 2018/2938 Karar sayılı kararının, sanık müdafii tarafından 5271 sayılı CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+Mağdur hakkında düzenlenen adli rapor içeriğine göre, sanığın eylemi nedeniyle mağdurun, yaşamını tehlikeye sokan bir duruma, organlarından birinin işlevinin zayıflamasına ve hayat fonksiyonlarını orta (2.) derecede etkileyen kemik kırığına neden olacak şekilde yaraladığı olayda, birden fazla nitelikli halin ihlali ile atılı suçu işleyen sanık hakkında, suçun işleniş biçimi, sanığın kastının yoğunluğu ve meydana gelen zararın ağırlığı dikkate alınarak, 5237 sayılı TCK'nin 61. maddesi gereğince temel cezaya hükmedilirken, TCK'nin 3. maddesindeki cezada orantılılık ilkesi de gözetilerek, hakkaniyete uygun ve sonuca etkili şekilde alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+İstanbul Bölge Adliye Mahkemesi 10. Ceza Dairesinin 22.11.2018 gün ve 2018/2734 Esas, 2018/2938 Karar sayılı“ilk derece mahkemesinin hükmü kaldırılarak sanığın olası kast ile yaralama suçundan mahkumiyetine dair” hükmünün tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından; sanık müdafiinin yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince, isteme uygun olarak TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “dosyanın İstanbul Anadolu 56. Asliye Ceza Mahkemesine, kararın bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 10. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.11.2019 gününde oy birliğiyle karar verildi.
