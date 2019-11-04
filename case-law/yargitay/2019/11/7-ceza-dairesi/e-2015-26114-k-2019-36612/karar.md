@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2015/26114 E. , 2019/36612 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1. Sanığın esas mahkemesi tarafından alınan savunmasında, hükmün açılanmasının geri bırakılması talebinde bulunması ve kamu zararın yatıracağını belirtmesi karşısında, CMK'nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesine engel hali bulunmayan sanığa dosyada bulunan KEMT varakasında yer alan vergiler toplamının kamu zararı olduğunun bildirilmesi ve makul süre verilmek suretiyle ödeme için imkan tanınması ile sonucuna göre, gerektiğinde Ceza Muhakemesi Kanunu'nun 231/9. madde ve fıkrası da gözetilerek bir karar verilmesi gerekirken, ödeme için süre verilmeden, "geçmişteki sabıkalı hali göz önünde bulundurularak koşulları oluşmadığından" bahisle sanık hakkında hükmün açıklanmasının geriye bırakılmasına yer olmadığına karar verilmesi,
+2. Sanıkta 7 karton kaçak sigara ele geçirilen olayda, suç tarihi ve ele geçen eşyanın niteliğine göre, sanığın 5752 sayılı Yasa ile değişik 4733 sayılı Yasanın 8/4. fıkrası uyarınca cezalandırılması gerektiği gözetilmeksizin yazılı şekilde 5607 sayılı Yasanın 3/5. maddesi uyarınca hüküm tesisi,
+3. 01.03.2008 tarihinde yürürlüğe giren 5739 sayılı Yasanın 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK'nun 50/6. madde ve fıkrasında yer alan “yaptırım” ibaresinin “tedbir” olarak değiştirilip, 5275 sayılı Yasanın 106. maddesinin 4. ve 9. yine 18.06.2014 tarihli 6545 sayılı Yasanın 81. maddesi ile 3. ve 8. fıkralarındaki değişiklikler göz önüne alındığında, ayrıca 10. fıkrasının da yürürlükten kaldırılması karşısında, hükümde infaz yetkisini kısıtlayacak şekilde, verilen adli para cezasının ödenmemesi durumunda, ödenmeyen para cezasının hapis cezasına çevrilmesine karar verilmesi,
+4. Açılan davanın niteliğine göre, suçtan zarar görmeyen ve davaya katılma hakkı olmayan Gümrük İdaresi lehine dilekçe yazım ücretine hükmedilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, CMUK'nun 326/son fıkrasının gözetilmesine, 04.11.2019 tarihinde oy birliğiyle karar verildi.
