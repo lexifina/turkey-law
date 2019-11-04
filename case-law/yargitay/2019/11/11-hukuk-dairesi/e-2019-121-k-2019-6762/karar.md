@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2019/121 E. , 2019/6762 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Ankara 1. Fikri ve Sınaî Haklar Hukuk Mahkemesince bozmaya uyularak verilen 17/05/2018 tarih ve 2018/77-2018/142 sayılı kararın Yargıtayca incelenmesinin davacı vekili tarafından istenildiği ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava, 6100 sayılı Kanun'un geçici 3/2. maddesi delaletiyle uygulanması gereken HUMK 3156 sayılı Kanun ile değişik 438/1 maddesi hükmü gereğince miktar veya değer söz konusu olmaksızın duruşmalı olarak incelenmesi gereken dava ve işlerin dışında bulunduğundan duruşma isteğinin reddiyle incelemenin dosya üzerinde yapılmasına karar verildikten sonra dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin esas unsurunu “Kültür” ibaresi tarafından temsil edilen markaların sahibi olduğunu, davalı şirketçe yapılan, 2012/103283 sayılı "anatolia kültür+kitap şekli" ibareli marka başvuruna iltibas, tanınmışlık ve kötü niyet vakıalarına dayalı olarak yapmış oldukları itirazın nihai olarak TPMK YİDK tarafından reddedildiğini ileri sürerek, davaya konu YİDK kararının iptalini ve başvuruya konu markanın hükümsüz kılınarak sicilden terkinini istemiştir.
+Davalı kurum vekili, açılan davanın yerinde olmadığını, YİDK kararının usul ve yasaya uygun bulunduğunu savunarak davanın reddini istemiştir.
+Davalı şirkete davaya cevap vermemiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılanma sonucunda, karıştırılma ihtimalinin tespitinde, markaların baskın unsurları da dikkate alınarak bir bütün halinde değerlendirilmesi gerektiği, davalı şirket markasında yer alan "anatoliakültür + kitap ve sütun şekli" işaretinin markanın kapsadığı 41. sınıftaki hizmetler ile ilgili ortalama tüketici kitlesinin makul derecede dikkatli ve özenli olacağı göz önüne alındığında, markanın bir bütün halindeki esaslı unsurları bakımından genel bakış açısı ve umumi intiba ve kavramsal benzerlik yönünden değerlendirildiğinde "Anadolu Kültürü" şeklindeki anlamı itibariyle, davacı markaları ile karıştırılmaya yol açamayacak ölçüde farklılaştığı ve bağımsızlaştığı gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, davacıdan harç alınmasına yer olmadığına, 04/11/2019 tarihinde oybirliğiyle karar verildi.
