@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2019/2632 E. , 2019/5001 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... temsilcisi Muhammet Bedir tarafından, davalı ... aleyhine 28/04/2003 gününde verilen dilekçe ile haksız eylem nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 26/05/2004 günlü kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyanın incelenmesinde, davaya konu olayla ilgili olarak Iğdır Cumhuriyet Başsavcılığının 2000/1264 sayılı dosyasıyla soruşturma başlatıldığı, mahkemece Iğdır Cumhuriyet Başsavcılığından ilgili dosyanın istenildiği, Iğdır Cumhuriyet Başsavcılığı'ndan gelen cevabi yazıda davalı hakkında Iğdır Asliye Ceza Mahkemesine 2000/710 Esas sayılı dosyası ile dava açıldığının bildirildiği, akabinde mahkemece Asliye Ceza Mahkemesi’ne müzekkere yazılarak anılan ceza dosyasının gönderilmesinin istenildiği, Iğdır Asliye Ceza Mahkemesinin cevabi yazısında davalı hakkında açılmış bir ceza dosyasının bulunmadığı bildirilmiştir. Davalının davaya konu eyleminden dolayı ceza yargılaması yapılıp yapılmadığı hususunda detaylı araştırma yapılarak ilgili ceza dosyasının dosyamız arasına alınmadığı anlaşılmıştır.
+Belirlenen dosyalar ile bunun dışında aynı davalı hakkında olayla ilgili açılan ceza dosyasının bulunup bulunmadığı araştırılarak mahkemenizce tespit edilerek açılmış bir ceza davası varsa bu dosyanın, aslının veya onaylı suretinin eksiksiz olarak incelenmek üzere eklenerek gönderilmesi için dosyanın mahal mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra, temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 04/11/2019 gününde oy birliğiyle karar verildi.
