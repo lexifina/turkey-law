@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/8700 E. , 2019/10653 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜM : TCK 158/1-f-son, 52, 53 maddeleri gereği mahkumiyet
+
+Banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık ... sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede;
+Sanığın ... Tekstil San. ve Tic. Ltd. Şti'nin ortağı ve yetkilisi olduğu, katılan ... Ltd. Şti. isimli şirketten 74.078,15 TL değerinde kimyevi madde satın aldığı, mal bedelinin 42.032TL'sine karşılık olarak 12 adet çek verdiği, katılan şirketçe çeklerin durumu araştırıldığında çeklerin çalıntı oldukları ve üzerilerinde mahkemece ödeme yasağı konulduğunun anlaşıldığı, sanığın bu suretle nitelikli dolandırıcılık suçunu işlediği iddia edilen olayda, sanık savunması, katılan beyanı, tanıkların anlatımları, bilirkişi raporu ile tüm dosya kapsamının incelenmesinden sanığın katılan şirket yetkilileri ile görüşerek tekstil kimyasalları satın alması ve ödemeyi çalıntı çeklerle yapması şeklinde gerçekleşen eylemde, atılı dolandırıcılık suçunun sanık tarafından işlendiği sabit olmakla bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Elde edilen haksız menfaat miktarı 74.078,15 TL iken çeklerin tutarı olan 42.032 TL esas alınması suretiyle eksik ceza tayini aleyhe temyiz olmadığın ve Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görüldüğünden bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık ... sanık müdafiinin suçun sabit olmadığı gerekçesine ilişkin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 04/11/2019 tarihinde oybirliğiyle karar verildi.
