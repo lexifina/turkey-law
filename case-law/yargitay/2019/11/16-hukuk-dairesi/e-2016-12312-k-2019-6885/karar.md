@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/12312 E. , 2019/6885 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, ... Köyü çalışma alanında bulunan 103 ada 18 parsel sayılı ve 8.620,65 metrekare yüzölçümündeki taşınmaz, vergi kaydı, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle tarla vasfıyla ölü ... adına tespit edilmiştir. Davacı ..., tapu kaydına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli 103 ada 18 nolu parselin Kadastro Yasası 22/A maddesi kapsamındaki miktarı ve haritasına göre dava konusu yerin verasete ilişkin payları oranında davalıların murisi olan ... ve ...'den olma 01.07.1838 doğumlu...'nin mirasçıları adına tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 04.11.2019 gününde oybirliği ile karar verildi.
