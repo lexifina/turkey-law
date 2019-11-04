@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2019/5765 E. , 2019/16972 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın olay günü maden ocağında çalışan müştekilerin kaldığı koğuştan suça konu cep telefonu ve paraları çalması biçiminde gerçekleşen eyleminin 5237 sayılı TCK’nın 142/1-b maddesinde tanımlanan hırsızlık suçunu oluşturduğu gözetilmeden, suç vasfının değerlendirilmesinde yanılgıya düşülerek aynı Kanun’un 141/1 maddesi gereğince uygulama yapılması aleyhe temyiz olmadığından bozma sebebi yapılmamış ve uzlaşma hükümlerinin uygulanması gerektiğine ilişkin tebliğnamedeki bozma düşüncesine iştirak edilmemiş; TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Adli sicil kaydında yer alan ve tekerrüre esas olan en ağır cezaya ilişkin ... 1. Asliye Ceza Mahkemesinin 2012/408 Esas, 2012/429 Karar sayılı ilamındaki, TCK 142/1-b kapsamında 2 yıl 6 ay hapis cezasının tekerrüre esas alınması gerektiği gözetilmeden, birden fazla hükümlülüğün tekerrüre esas alınması suretiyle yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları, bu itibarla yerinde görüldüğünden hükümlerin 1412 sayılı CMUK'nın 321. maddesi gereğince istem gibi BOZULMASINA; ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından TCK'nın 58. maddesinin uygulanmasına ilişkin bölümün çıkarılmasına ve yerine ... 1. Asliye Ceza Mahkemesinin.... Karar sayılı ilamındaki, TCK 142/1-b kapsamında 2 yıl 6 ay hapis cezasının tekerrüre esas alınarak sanık hakkında mükerrirlere özgü infaz rejiminin ve infazdan sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmek suretiyle sair yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 04.11.2019 gününde oy birliğiyle karar verildi.
