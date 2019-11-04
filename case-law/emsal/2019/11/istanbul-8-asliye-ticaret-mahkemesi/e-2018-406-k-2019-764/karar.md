@@ -1,0 +1,41 @@
+T.C.
+İSTANBUL
+8. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2018/406 Esas
+KARAR NO : 2019/764
+
+DAVA : TAZMİNAT
+DAVA TARİHİ : 04/05/2018
+KARAR TARİHİ : 04/11/2019
+
+Davacı vekili tarafından davalı aleyhine mahkememize açılan; "Tazminat" davasının yapılan yargılaması sonunda;
+D A V A /
+Davacı vekili 04/05/2018 harçlandırma tarihli dava dilekçesinde özetle: Davalı ...tarafından 14.01.2018/2019 vadeli ... sayılı Kasko Sigorta Poliçesi ile davalı şirkete sigortalı ... Plakalı araçta,17.02.2018 tarihinde meydana gelen trafik kazası sonucu , araçta KDV dahil toplam 4.393,05 TL hasar meydana geldiğini, hasar alan parçaların tespiti ile hasar bedelinin tespiti için ekspertiz raporu alınmak zorunda kalındığım ve bu rapor için 354,00 TL ekspertiz ücreti ödendiğini.... Plakalı aracın maliki ve işleteninin ...A.Ş. olduğunu, davalı ... şirketine araçta meydana gelen hasar bedelinin, alacağın temliki sözleşmesine uygun olarak taraflarına ödenmesi için 15.03.2018 tarihinde başvuru yaptıklarını, davalının 25.03.2018 tarihinde temerrüde düştüğünü, fazlaya ilişkin haklarının saklı kalması kaydıyla, şimdilik 250,00 TL hasar bedeli ile 250,00 TL ekspertiz ücreti bedelinin 25.03.2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+
+S A V U N M A /
+Davalı vekili 06.07.2018 tarihli dilekçesinde özetle Dava konusu ... plaka savdı aracın.14.01.2018/2019 tarihleri arasında, müvekkil şirkete Genişletilmiş Kasko Filo Sigorta Poliçesi ile sigortalı olduğu, sigortalı firmanın riziko gerçekleştiğinde iyi niyet kurallarına aykırı davrandığını, doğru ihbarda bulunmadığını, bu nedenle müvekkil şirketin tazminat ödeme yükümlülüğü bulunmadığını, artık kazanın sigorta teminatı içinde kaldığının ispatı yükümlülüğünün sigortalıya geçtiğini, davacının sunduğu eksper raporunu ve ücretini kabul etmediklerini, eksper ücretinin fahiş olduğunu savunmuş, davanın reddine karar verilmesini talep etmiştir.
+
+G E R E K Ç E /
+Dava; dava dışı ...A. Ş 'ye ait ticari araçta meydana gelen hasar bedelinin ve exper ücretinin, ( davacının temliki kapsamında) davalıdan tahsiline ilişkindir.
+Taraf delilleri toplanmış, kasko poliçesi ve hasar dosyası celp edilmiştir.
+Davalı ...tarafından 14.01.2018/2019 vadeli ... sayılı Kasko Sigorta Poliçesi ile davalı şirketçe sigortalı ... plakalı araçta, 17.02.2018 tarihinde meydana gelen trafik kazası sonucu hasar oluştuğu; aracın işleteni ve maliki ...A. Ş 'ın 19/02/2018 tarihli temlik sözleşmesi ile bu kaza nedeniyle sigorta şirketinden alacaklı olduğu ekspertiz ücreti ve makul giderler dahil olmak üzere hasar tazminat tutarı, değer kaybı, kazanç kaybı, ikame araç bedeli vb. maddi ve manevi tüm alacaklarının tamamını bütün hakları ile birlikte davacıya devir ve temlik ettiği; davacının sigorta şirketine yaptığı başvurunun sigorta şirketine 15/03/2018 tarihinde ulaştığı, başvuru sonrası... nolu hasar dosyasının açıldığı, hasar dosyasında davacı yana herhangi bir ödemenin yapılmamış olduğu; davacı tarafça dosyamıza sunulan 20.02.2018 tarihli ekspertiz raporunda ... plaka sayılı araçla ilgili olarak; 1.1778,00 TL kaporta işçiliği, 1.730,00 TL boya işçiliği, 214,92 TL yedek parça masrafı olmak üzere KDV hariç toplam; 3.722,92 TL tespit edildiği, KDV' li olarak rapordaki hasar bedelinini 4.393,05 TL olduğunun belirlendiği, eksper hizmeti karşılığında da 20.02.2018 tarihinde 354,00 TL bedelli fatura düzenlendiği anlaşılmıştır.
+Mahkememizce aldırılan 07/12/2018 havale tarihli bilirkişi raporunda özetle; Ekspertiz raporundaki fiyatlandırmanın, belli bir matematiksel yöntem ile yapıldığı, araç için orijinal yedek parça fiyatlarının alındığı, fiyatlandırmanın yetkili servis fiyat listeleri üzerinden yapıldığını, aracın hasar fotoğrafları ile uyumlu olduğunu, bu nedenle oluşan 4.393,05 TL hasarın kabul edilebilir ve dosya kapsamına uygun olduğunu, bu hasarın kaza tarihinde yürürlükte ve geçerli olan Kasko Poliçesi kapsamında davalı taraftan talep edilebileceğini beyan etmiştir.
+Davacı tarafça, dava dilekçesi ile fazlaya ilişkin haklarının saklı kalması kaydıyla, şimdilik 250.00 TL hasar bedeli ile 250,00 TL ekspertiz ücreti bedelinin 25.03.2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili talep ve dava edilmiştir.
+Mahkememizce aldırılan 07/12/2018 havale tarihli bilirkişi raporunda netice olarak; 4.393,05 TL araç hasarının olduğu tespit edilmiştir. Davacı, davasını bilirkişi raporunda tespit edilen değer üzerinden 08/01/2019 tarihinde ıslah etmiş harcını ikmal etmiştir.
+Davalı taraf yetki ilk itirazında bulunmuş ise de; davalı ... şirketinin ... Müdürlüğünün ...'de (mahkememiz sorumluluk sahası içinde) olması ve acenteden daha yetkili birim nezdinde dava açılmış olması nedeniyle KYTK madde 110, HMK madde 15, Kasko Sigortası Genel Şartları C.8 maddeleri uyarınca yetki ilk itirazının reddine karar verilmiştir.
+Davalı tarafça, davacının müvekkiline gereği gibi başvurmadığı ileri sürülmüş, meydana gelen zararın sigorta kapsamı içerisinde olmadığını savunmuştur. Bir mal sigortası türü olan kasko sigortalarında kusur ve kasıt kavramları birbirinden ayrıldığından, sigortacı, sigorta ettirenin kusurundan doğan hasarları da ödemekle yükümlüdür (Y. 11. HD 21/10/2002 T. E.2002 4871- K.2002/9339 SK , Y 11 HD' nin 08.11.2004 T. E.2004/1488- K.2004/10898 SK). Rizikonun gerçekleşmesinde sigorta ettirenin kusurlu davranmış olması halinde, bu halin sigorta teminatını etkilemeyeceği yönündeki görüş. Özel Daire'nin 28.03.1997 gün ve 1997/1508-2188 Sayılı Kararında da benimsenmiştir. Bu itibarla sigortalının geçirmiş olduğu kaza çerçevesinde meydana gelen 4.393,05 TL hasar bedelinin sigortacısı tarafından karşılanması gerektiği, bilirkişinin de bu yönde görüş belirttiği, yine davacı tarafından talep edilen 250,00 TL eksper ücretinin de makul bir gider olduğu, bu bedelden de davalı ... şirketinin sorumlu olduğu kanaatine ulaşılmıştır.
+Dava kısmi dava olarak açılmış sonrasında bilirkişi raporuna göre 08/01/2019 tarihinde ıslah edilmiştir.
+Hasar bedelinin ve ekspertiz ücretinin ödenmesine ilişkin başvurunun davalı ... şirketine 15.03.2018 tarihinde ulaştığı, Kasko Sigortası Genel Şartlarının 3.3.4.1 maddesi çerçevesinde temerrütün başvurudan itibaren 45 gün sonra oluşacağı dikkate alınarak dava dilekçesinde talep edilen 500,00 TL yönünden temerrüt tarihinin 30.04.2018 tarihi olduğu, ıslah edilen 4.143,05 TL TL lik kısım yönünden ise temerrüt tarihinin ıslah tarihi olan 08/01/2019 tarihi olduğu, davacının ıslah dilekçesi ile ticari avans faizi talep ettiği, tarafların tacir olduğu, ticari avans faizi talep edilebileceği değerlendirilmiş olup, tüm bu sebeplerle davanın kabulüne karar verilmesi gerekmiş ve aşağıdaki hüküm tesis edilerek yargılama sonuçlandırılmıştır.
+
+H Ü K Ü M / Yukarıda açıklanan nedenlerle;
+1-Davanın KABULÜ ile 4.393,05 TL hasar bedeli, 250.00 TL expertiz ücreti olmak üzere toplam 4.643,05 TL tazminatın, 4.143,05 TL lik kısmına ıslah tarihi olan 08/01/2019 tarihinden, 500,00 TL lik kısmına ise temerrüt tarihi olan 30/04/2018 tarihinden itibaren işleyecek ticari avans faizi ile birlikte davalıdan alınarak davacıya VERİLMESİNE,
+2-Alınması gereken 317,17 TL karar ve ilam harcından, davacı tarafından peşin ve ıslah suretiyle yatırılan toplam 108,90 TL' nin mahsubu ile bakiye 208,27 TL' nin davalıdan alınarak HAZİNEYE İRAT KAYDINA, davacı tarafından peşin ve ıslah suretiyle yatırılan 108,90 TL' nin davalıdan alınarak davacıya ÖDENMESİNE,
+3-Davacı tarafından yapılan 35,90 TL başvurma harcı parası, 141,20 TL müzekkere ve posta masrafı, 500,00 TL bilirkişi ücreti olmak üzere toplam 677,10 TL yargılama masrafının davalıdan alınarak davacıya ÖDENMESİNE,
+4-Karar tarihinde yürürlükte bulunan AAÜT uyarınca hesap ve takdir edilen 2.725,00 TL vekalet ücretinin davalıdan alınarak davacıya ÖDENMESİNE,
+5-HMK 120 maddesi uyarınca taraflarca yatırılan gider avansından arta kalan kısımların karar kesinleştiğinde ilgililere İADESİNE,
+Dair; davacı vekilinin yüzüne karşı davalı tarafın yokluğunda, mahkememize ya da mahkememize gönderilmek üzere başka yer mahkemesine kararın tebliğinden itibaren 2 haftalık süre içerisinde sunulacak dilekçe ile İstanbul Bölge Adliye Mahkemesi nezdinde İSTİNAF kanun yolu açık olmak üzere verilen karar, açıkça okunup usulen anlatıldı.
+
+Katip ...
+
+Hakim ...
