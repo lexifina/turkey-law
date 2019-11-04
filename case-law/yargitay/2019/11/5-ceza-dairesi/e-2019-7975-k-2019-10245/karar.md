@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/7975 E. , 2019/10245 K.
+
+"İçtihat Metni"Muhafaza görevini kötüye kullanma suçundan sanık ... hakkında yapılan yargılama sırasında; Gaziantep 24. Asliye Ceza Mahkemesiyle Konya 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Konya 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 24. Asliye Ceza Mahkemesinin 26/07/2019 gün ve 2019/475 E. 2019/551 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/11/2019 tarihinde oy birliğiyle karar verildi.
