@@ -1,0 +1,15 @@
+15. Ceza Dairesi 2017/13037 E. , 2019/10890 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : a-) TCK'nın 157/1, 52, 53. maddeleri gereğince mahkumiyet
+b-) TCK'nın 207/1, 43, 53. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık ve özel belgede sahtecilik suçlarından sanık hakkında verilen mahkumiyet hükümleri, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, ...'e ait kimlik bilgileri ile düzenlenmiş sahte nüfus cüzdanı ile Türk Telekom A.Ş'ye başvurarak abonelik sözleşmesini imzalayıp iki farklı tarihte 4 adet hat alarak telefon abonelikleri tesis ettirdiği ve görüşme bedellerini ödemeyerek menfaat temin ettiği iddia olunan olayda;
+1-Sanık hakkında özel belgede sahtecilik suçundan verilen mahkumiyet hükmününe yönelik temyiz incelemesinde,
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü uyarınca; sanığa yüklenen “özel belgede sahtecilik” suçunun 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK’nın 207. maddesinde öngörülen cezasının miktarı ve üst sınırı itibarıyla tabi olduğu aynı Kanunun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 03/10/2005 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK’nun 66/1-e, 67/4 ve 5271 sayılı CMK’nın 223/8. maddeleri uyarınca DÜŞMESİNE,
+2-Sanık hakkında dolandırıcılık suçundan verilen mahkumiyet hükmününe yönelik temyiz incelemesinde,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sair temyiz itirazlarının reddine; ancak,
+Sanığın sahte nüfus cüzdanını kullanarak telefon aboneliğini yaptığı ve bu telefonu sözleşmenin iptal edildiği 19.01.2006 tarihine kadar kullandığı anlaşılmakla, kamu kurumunun maddi varlığı olan nüfus cüzdanının araç olarak kullanılması nedeniyle eylemin TCK'nın 158/1-d maddesi kapsamında düzenlenen nitelikli dolandırıcılık suçunu oluşturacağı gözetilmeden, suç vasfının tayininde yanılgıya düşülerek basit dolandırıcılık suçundan yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, hükmün BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış haklarının saklı tutulmasına, 05/11/2019 tarihinde oybirliğiyle karar verildi.
