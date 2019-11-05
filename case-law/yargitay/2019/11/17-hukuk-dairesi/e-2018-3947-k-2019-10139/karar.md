@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/3947 E. , 2019/10139 K.
+
+"İçtihat Metni"Davacı ... İdaresi ile davalı ..., ... ve ... İnşaat Yakıt Ltd. Şti arasındaki dava hakkında Kayseri 1. Asliye Hukuk Mahkemesinden verilen 28.04.2015 gün ve 2013/338 Esas ve 2015/136 Karar sayılı hüküm, Dairemizin 13.03.2018 gün ve 2015/13644 Esas-2018/2259 sayılı kararı ile düzeltilerek Onanmış, süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı Hukuk Muhakemeleri Kanunu(HMK'nin)nun geçici 3. maddesi 2. fıkrası delaletiyle 1086 sayılı Hukuk Usulü Muhakem eleri Kanunu(HUMK’nın)nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 384,00 TL para cezasının davacıdan alınarak Hazineye gelir kaydettirilmesine ve 492 sayılı Harçlar Yasasının 13/J maddesi uyarınca davacıdan harç alınmamasına, 05/11/2019 tarihinde oybirliğiyle karar verildi.
