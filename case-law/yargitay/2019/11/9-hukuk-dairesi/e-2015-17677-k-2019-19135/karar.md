@@ -1,0 +1,29 @@
+9. Hukuk Dairesi 2015/17677 E. , 2019/19135 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi taraflar avukatlarınca istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+YARGITAY KARARI
+
+A) Davacı İsteminin Özeti:
+Davacı vekili; müvekkilinin, davalı işyerinde 10.05.2005-20.01.2010 ve 01.03.2010-25.10.2013 olmak üzere iki farklı dönemde uluslararası tır sürücüsü olarak çalıştığını, aylık asgari ücret + sefer başı harcırah aldığını, seferlere rastlayan tüm ulusal bayram ve genel tatillerde çalıştığını ancak ücretlerinin ödenmediğini, yıllık izinlerini kullanmadığını, ilk çalışma döneminin emeklilik nedeniyle son bulduğunu, kıdem tazminatının tamamının ödenmediğini, ikinci çalışma döneminin ise haklı nedenle fesih ile sona erdiğini ve baskı altında istifa dilekçesi alındığını ileri sürerek; bakiye kıdem tazminatı, kıdem tazminatı, yıllık izin ücreti, ulusal bayram ve genel tatil ücreti ile teminat senedinin iadesini talep ve dava etmiştir.
+B) Davalı Vekilinin Cevabının Özeti:
+Davalı vekili; talep edilen alacakların zamanaşımına uğradığını, davacının müvekkili firmada hiçbir zaman çalışmadığını ve bu nedenle davanın husumetten reddine karar verilmesi gerektiğini, davacının ... ve ... firmalarında değişik dönemlerde çalıştığını ve iki dönemde de istifa ettiğini, bu hususta istifa dilekçeleri ile ibranameler bulunduğunu, yıllık izinlerini kullandığını ve iddiaların gerçeği yansıtmadığını savunarak; davanın reddine karar verilmesini istemiştir.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece, davanın kısmen kabulüne karar verilmiştir.
+D) Temyiz:
+Karar süresinde taraflar vekilleri temyiz edilmiştir.
+E) Gerekçe:
+1-Anayasa’nın 138 ve 141. maddeleri uyarınca Hakimler, Anayasaya, kanuna ve hukuka uygun olarak vicdanı kanaatlerine göre hüküm verirler ve bütün mahkemelerin her türlü kararları gerekçeli olarak yazılır. Bu gerekçede hukuki esaslara ve kurallara dayanmalı, nedenleri açıklanmalıdır.
+Diğer taraftan 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı HMK.’un 27. maddesinde hukuki dinlenilme hakkı kurala bağlanmıştır. Hukukî dinlenilme hakkı, Anayasanın 36 ncı maddesinde ve Avrupa İnsan Hakları Sözleşmesi'nin 6 ncı maddesinde düzenlenen adil yargılanma hakkının en önemli unsurudur. Hukuki Dinlenilme Hakkı” gereğince davanın tarafları, müdahiller ve yargılamanın diğer ilgilileri, kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahip olup, bu hakkın yargılama ile ilgili olarak bilgi sahibi olunmasını, açıklama ve ispat hakkını, mahkemenin, açıklamaları dikkate alarak değerlendirmesini ve kararların somut ve açık olarak gerekçelendirilmesini içermektedir. Mahkemeler, kararlarını somut ve açık bir şekilde gerekçelendirmek zorundadırlar. Eksik, şeklî ve görünüşte gerekçe yazılması adil yargılanma hakkının (hukukî dinlenilme hakkının), ihlâlidir.
+HMK.’un 297. maddesinde de, verilecek hükümde tarafların iddia ve savunmalarının özetinin, anlaştıkları ve anlaşamadıkları hususların, çekişmeli vakıalar hakkında toplanan delillerin, delillerin tartışılması ve değerlendirilmesinin, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebeplerin yer alması gerektiği açıkça vurgulanmıştır. Kararın gerekçesinde maddi olay saptanmalı, hukuki niteliği ve uygulanacak hukuki kurallar belirlenmeli, bu konuda gerekli inceleme ve delillerden sözedilmeli, hukuk kuralları somut olaya uygulanmalı ve sonunda hüküm kurulmalıdır. Maddi olgularla hüküm fıkrası arasındaki hukuki bağlantı da ancak bu şekilde kurulabilecek, ayrıca yasal unsurları taşıyan bu gerekçe sayesinde, kararların doğruluğunun denetlenebilmesi mümkün olacaktır.
+a) Somut uyuşmazlıkta; davalı vekili husumet itirazında bulunarak, davacının müvekkili nezdinde hiçbir zaman çalışmadığını savunmuştur. Dosyaya celbedilen sigortalı hizmet cetveli incelendiğinde de davalı şirketçe, davacı adına herhangi bir çalışma bildirilmediği saptanmıştır.
+Mahkemece; husumet itirazına ilişkin hiçbir gerekçe oluşturulmaksızın, hüküm altına alınan işçilik alacaklarından davalı şirketin sorumlu tutulduğu anlaşılmıştır. Anayasa ve Yasa'nın aradığı anlamda bir gerekçe içermeyen kararın salt bu nedenle bozulması gerekmiştir.
+b) Ayrıca; mahkemece, davacının iş akdini haklı olarak feshettiği gerekçesi ile kıdem tazminatı hüküm altına alınmıştır. Dava dilekçesi incelendiğinde; davacının, ilk dönem çalışmasının emeklilik nedeni ile sona erdiğini, 2. dönem çalışmasının ise kendisinin haklı feshi ile son bulduğunu ileri sürmesine karşın; davalı şirketçe, davacının dava dışı şirketlerdeki 2 dönem çalışmasının da istifa ile son bulduğu savunulmuş olup, bu hususta bir takım belgeler sunulmuştur.
+Mahkemece; davalının husumet itirazının yerinde görülmemesi halinde, her bir çalışma dönemi için ileri sürülen iddia ve savunmalar dikkate alınarak ve sunulan deliller de bir değerlendirmeye tabi tutularak, davacının kıdem tazminatına hak kazanıp kazanmadığı da (her bir çalışma dönemi için ayrı ayrı) gerekçeleri ile birlikte ortaya konulmalıdır.
+2- Kabule göre de;
+a) Sefer primlerinin Türk Lirası karşılıklarının efektif satış kuru yerine, efektif alış kuru üzerinden hesaplanması da hatalıdır.
+b) Genel tatil ücreti alacağı hesabında da; davacının, yurda giriş ve çıkış kayıtlarına göre sefere denk gelen 46 gün çalışması bulunduğunun ek bilirkişi raporunda tespit edilmesine karşın, mahkemece kök rapora itibar edilerek alacağın hüküm altına alınması da isabetsizdir.
+F)SONUÇ:
+Temyiz olunan kararın yukarıda açıklanan sebeplerden dolayı BOZULMASINA, bozma nedenlerine göre sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 05.11.2019 tarihinde oybirliğiyle karar verildi.
