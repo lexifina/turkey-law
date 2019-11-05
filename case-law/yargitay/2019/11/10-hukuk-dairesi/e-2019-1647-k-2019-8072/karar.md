@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2019/1647 E. , 2019/8072 K.
+
+"İçtihat Metni"
+... ile ... adına Av. ... aralarındaki dava hakkında ... İş Mahkemesinden verilen 25.05.2017 günlü ve 2016/148-2017/38 sayılı karara karşı davaı Kurum avukatı tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi ... Hukuk Dairesinin 06.12.2018 gün ve 2017/2504-2018/1814 sayılı hükmü ile istinaf isteminin esastan reddine ilişkin kararın temyizen incelenmesi davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya üzerinde yapılan incelemede, davacının eski eşi dava dışı ...'un, resmi belgede sahtecilik, tehdit, suç ilemek amacıyla kurulan örgüte üye olma suçlarından dolayı, ...Asliye Ceza Mahkemesinin 2015/290 D.İş, 2015/290 D.İş Karar sayılı ilamı ile; mahkumiyetine karar verildiği anlaşılmakla, adı geçenin davaya konu dönem kapsamında cezalarının infaz durumu ile şartla veya bihakkın tahliye tarihleri belirlenip, ilişkin bilgi ve belgelerin dosyaya celbi sağlandıktan sonra, gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 05.11.2019 gününde oy birliğiyle karar verildi.
