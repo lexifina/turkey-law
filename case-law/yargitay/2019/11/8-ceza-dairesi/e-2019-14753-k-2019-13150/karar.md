@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2019/14753 E. , 2019/13150 K.
+
+"İçtihat Metni"
+
+Suç uydurma suçundan sanık ... hakkında 13.05.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nın 271/1. madde ve fıkrası uyarınca mahkumiyetine dair;...5. Asliye Ceza Mahkemesinin 08.09.2015 gün ve .... karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+5271 sayılı CMK.nın 231/8. maddesinde hükmün açıklanmasının geri bırakılması kararının verilmesi halinde sanığın beş yıl süreyle denetim süresine tâbi tutulacağı belirtilmiş olup, bu denetim süresi hükmün açıklanmasının geri bırakılması kararının usulüne uygun olarak kesinleşmesi üzerine başlamaktadır. İncelemeye konu dosyada sanık hakkında 13.05.2010 tarihinde hükmün açıklanmasının geri bırakılması kararı verildiği, sanığın yüzüne karşı verilen kararda itiraz süresinin tefhim ve tebliğ tarihinden itibaren başlayacağının belirtildiği, ancak, sanığa gerekçeli karar tebliğ edilmeden kararın 21.05.2010 tarihinde kesinleştirildiği anlaşılmış olup, 5271 sayılı CMK.nın 34/2. ve 232/6. madde ve fıkralarına göre hüküm fıkrasında, verilen karara karşı kanun yollarına başvurma olanağı bulunup bulunmadığı ve başvurma olanağı var ise süresi, mercii ve şekillerinin, tereddüde yer vermeyecek şekilde açıkça gösterilmesi gerekliliği gözetildiğinde, hükmün açıklanmasının geri bırakılmasına dair kararın usulüne uygun olarak kesinleşmediği bu nedenle denetim süresinin başlamadığı gözetilmeden yazılı şekilde hükmün açıklanmasına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, 05.11.2019 gününde oybirliğiyle karar verildi.
