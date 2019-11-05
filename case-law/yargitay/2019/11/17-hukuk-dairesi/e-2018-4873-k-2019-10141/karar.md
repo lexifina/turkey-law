@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/4873 E. , 2019/10141 K.
+
+"İçtihat Metni"Davacı ..., ... ve ... ile ... ve ... arasındaki dava hakkında Kaş Asliye Hukuk Mahkemesinden verilen 20.05.2015 gün ve 2013/317 Esas ve 2015/324 Karar sayılı hüküm, Dairemizin 15.05.2018 gün ve 2015/18966 Esas-2018/5040 sayılı kararı ile düzeltilerek onanmış, süresi içinde davacılar vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı Hukuk Muhakemeleri Kanunu(HMK'nin)nun geçici 3.maddesi 2.fıkrası delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu(HUMK’nın)nun 440.maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 384,00 TL para cezasının davacılardan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 17,70 TL kalan red harcının karar düzeltme isteyen davacılardan alınmasına 05/11/2019 tarihinde oybirliğiyle karar verildi.
