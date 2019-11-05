@@ -1,0 +1,10 @@
+4. Ceza Dairesi 2015/19786 E. , 2019/17121 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, yaralama
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, sanıklar ... ile ... müdafii olarak verilen 27.04.2015 havale tarihli temyiz dilekçesi sanık ... hakkında kurulan hükümleri katılan sıfatıyla, sanık ... hakkında yaralama suçundan verilen temyiz isteğinin reddine dair 25.05.2015 tarihli ek kararı sanık müdafii sıfatıyla temyiz etmediği belirlenerek dosya görüşüldü:
+1-Katılan sanık ... yokluğunda verilen hükmün tebliğ edildiğine ilişkin tebligat evrakına rastlanılmadığı anlaşıldığından, varsa gerekçeli kararın katılana usulüne uygun olarak tebliğ olunduğuna dair tebligat evrakının dosyasına eklenmesi, yok ise gerekçeli kararın usulüne uygun olarak katılan sanığa tebliği gerektiği,
+2- Sanıklar ... ile ... müdafii olarak verilen 27.04.2015 havale tarihli temyiz dilekçesi ile sanıklar ... ile ... hakkında kurulan hükümler temyiz edilmiş ise de, yargılama sırasında dosyaya ibraz edilen vekaletnamenin sanık ... adına düzenlenmiş olduğu, yapılan yargılamada da sanık ...'ın müdafii talebinin olmadığının anlaşılması ve temyiz dilekçesinde de ekli bir vekaletname olmaması karşısında, sanık ... adına düzenlenmiş bir vekaletname bulunup bulunmadığı araştırılarak, varsa vekaletnamenin aslı ya da onaylı örneğinin dosya arasına alınması gerektiği,
+Anlaşıldığından, sanıklar ... ile ... müdafiinin, temyiz davası isteği hakkında şimdilik bir KARAR VERMEYE YER OLMADIĞINA, dosyanın, sanık ... ya da müdafiine, müdafii adına düzenlenmiş geçerli bir vekaletname verilip verilmediği sorularak, varsa bu vekaletnamenin aslı veya onaylı örneği ile katılan sanık ...'a tebliğ işlemi gerçekleştirildikten sonra verilmesi halinde temyiz dilekçesi eklendikten, gerekirse EK TEBLİĞNAME DÜZENLENDİKTEN SONRA Dairemize yollanılmak üzere, incelenmeksizin karar mahkemesine GERİ GÖNDERİLMESİNE, 05/11/2019 tarihinde oybirliğiyle karar verildi.
