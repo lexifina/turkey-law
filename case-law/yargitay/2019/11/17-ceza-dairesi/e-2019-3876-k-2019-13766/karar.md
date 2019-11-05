@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2019/3876 E. , 2019/13766 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanıklar hakkında hırsızlık suçundan verilen hükümler temyiz edilmekle, başvuruların süreleri ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Sanık ... hakkında tekerrüre esas alınan ilamda mahkumiyetine konu suçun 5237 Sayılı TCK'nun 191/1. maddesi uyarınca hükmolunan kullanmak için uyuşturucu madde bulundurma suçuna ilişkin olduğu, 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'la 5237 sayılı Türk Ceza Kanunu’nun 191. maddesinin değiştirilmiş olması ve anılan Kanun'un 85. maddesi ile 5320 sayılı Kanun'a eklenen geçici 7. maddesindeki düzenleme karşısında; bu suç yönünden uyarlama yargılaması yapılıp yapılmadığı araştırılıp sanık ... hakkında tekerrür hükümlerinin uygulanıp uygulanmayacağı hususu ile sanıklar ... ve ... hakkında kurulan hükümler açısından, suç tarihi itibariyla 5237 sayılı TCK nun 143. maddesi uygulanması sebebiyle ½ oranında arttırım yapılması gerekirken 1/3 oranında artırım yapılmak suretiyle eksik cezalar tayin edilmesi aleyhe temyiz olmadığından ve T.C. Anayasa Mahkemesinin hükümlerden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanıklar ... ve ...’ın temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 05/11/2019 tarihinde oy birliğiyle karar verildi.
