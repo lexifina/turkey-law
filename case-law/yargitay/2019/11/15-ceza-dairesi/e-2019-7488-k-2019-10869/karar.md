@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2019/7488 E. , 2019/10869 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Zimmet, nitelikli dolandırıcılık
+HÜKÜM : İstinaf başvurusunun esastan reddi
+
+Zimmet ve nitelikli dolandırıcılık suçlarından sanığın beraatine ilişkin hükümlere yönelik, İstanbul Bölge Adliye Mahkemesi 15. Ceza Dairesi'nin istinaf başvurusunun esastan reddine dair kararı, katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+6545 sayılı Kanun'un 31. maddesiyle, 04/02/1983 tarih ve 2797 sayılı Yargıtay Kanunu'nun 14. maddesinde yapılan değişikliğin, 28/06/2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe girdiği dikkate alınarak ve söz konusu Kanun değişikliği ile Yargıtay Büyük Genel Kurulu’nun 30/01/2019 tarih ve 2019/1 sayılı kararının Yargıtay Ceza Daireleri İşbölümünü düzenleyen bölümde, “Ceza Dairelerinin görevlerinin belirlenmesinde, mahkûmiyet kararlarında mahkeme hükmündeki, mahkûmiyet dışındaki kararların temyiz incelemesinde ise iddianame, varsa görevsizlik kararı ya da diğer dava açan belgedeki nitelenen suç esas alınır, çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir” hükmüne yer verilmiştir.” hükmüne yer verilmiş olunması karşısında;
+İstanbul Anadolu 5. Ağır Ceza Mahkemesi'nin 09/10/2013 tarih, 2013/291 E, 2013/347 K, sayılı kararı ile sanık hakkında 5411 sayılı yasanın 160/1-2. maddesi ve 5237 sayılı TCK’nın 158/1-f maddeleri gereğince görevsizlik kararı verilmiş olup, iddianame yerine geçen bu belge neticesinde yapılan yargılamada bu suçlar yönünden beraat hükümleri kurulmuş olduğu gözetilerek,
+Tebliğname tarihinin 10/09/2019 olması nedeniyle incelenen dosya içeriğine göre; temyiz incelemesine konu suçlardan, 5411 sayılı yasanın 160/1,2 maddesindeki zimmet suçunun cezasının 6 yıldan 12 yıla kadar hapis; nitelikli dolandırıcılık suçunun cezası ise TCK’nın 158/1-f maddesi gereğince 4 yıldan 10 yıla kadar hapis cezasından ibaret olduğu gözetildiğinde,
+İddianamedeki nitelendirmeye, temyizin kapsamına göre, Yargıtay Kanunu'nun Değişik 14. maddesi gereğince temyiz incelemesi Yüksek (7.) Ceza Dairesi'nin görevi dahilinde olduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye GÖNDERİLMESİNE, 05/11/2019 tarihinde oybirliğiyle karar verildi.
