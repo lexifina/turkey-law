@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/1020 E. , 2019/10138 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... Petrol Tur. İnş. Nak. A.Ş., ..., ... ve dahili davalı ... Petrolcülük Taş. Tic. San. İth. ve İhr. A.Ş. arasındaki dava hakkında Trabzon 2. Asliye Hukuk Mahkemesinden verilen 28.12.2015 gün ve 2014/458-2015/1076 sayılı hüküm, Dairemizin 12.09.2017 gün ve 2016/11490- 2017/7622 sayılı kararı ile bozulmuş, süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı Hukuk Muhakemeleri Kanunu(HMK'nin)nun geçici 3.maddesi 2. fıkrası delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu(HUMK’nın)nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 384,00 TL para cezasının davacı ... Bakanlığından alınarak Hazineye gelir kaydettirilmesine ve 492 sayılı Harçlar Yasasının 13/J maddesi uyarınca davacı ... Bakanlığından harç alınmamasına, 05/11/2019 tarihinde oybirliğiyle karar verildi.
