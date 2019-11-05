@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2019/6842 E. , 2019/17065 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın hüküm tarihinde farklı yargı çevresi içerisinde bulunan... A Tipi Kapalı Ceza İnfaz Kurumunda başka bir suçtan tutuklu olduğunun UYAP kayıtlarından anlaşılması karşısında; sanığa duruşmadan vareste tutulmak isteyip istemediği sorulmadan ve bu hususta bir karar alınmadan, hükmün açıklandığı 14/05/2015 tarihli duruşmada hazır edilmeyerek hükümlülüklerine karar verilmesi suretiyle, 5271 sayılı CMK'nın 196. maddesine aykırı olarak savunma haklarının kısıtlanması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı BOZULMASINA, 05/11/2019 tarihinde oybirliğiyle karar verildi.
