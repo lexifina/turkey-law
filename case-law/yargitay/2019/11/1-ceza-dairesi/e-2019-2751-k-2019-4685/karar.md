@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2019/2751 E. , 2019/4685 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürme
+HÜKÜM : TCK.nin 81/1, 29/1, 62/1, 53/1-2-3 ve 63.maddeleri uyarınca 12 yıl 6 ay hapis cezasına ilişkin
+
+TÜRK MİLLETİ ADINA
+
+Adana Bölge Adliye Mahkemesi 4. Ceza Dairesi tarafından CMK'nin 296/1. maddesi gereğince temyiz isteminin reddine dair verilen ek karara karşı başvurulacak yasa yolu için öngörülen yasal sürenin CMK'nin 296/2. maddesi gereğince 7 gün olmasına karşın mahkemece 15 gün olarak gösterilmesi nedeniyle sanık müdafiinin yanıltıldığı, 25/12/2018 tarihinde usulüne uygun bir şekilde tebliğ olunan ek karara karşı sanık müdafiinin 15 günlük süre dolmadan 08.01.2019 tarihinde yapılan temyiz isteminin süresinde olduğu kabul edilmiştir.
+Sanık ... hakkında; maktul ...'e yönelik olarak kasten öldürme suçundan ilk derece mahkemesince kurulan mahkumiyet hükmünün o yer Cumhuriyet savcısı, sanık ... ve sanık müdafii tarafından istinaf edilmesi üzerine, Adana Bölge Adliye Mahkemesi 4. Ceza Dairesi tarafından istinaf başvurularının esastan reddine ilişkin verilen karara karşı sanık müdafii tarafından bulunulan temyiz isteminin süresinden sonra yapıldığından bahisle Adana Bölge Adliye Mahkemesi 4. Ceza Dairesi tarafından temyiz isteminin reddine dair verilen ek kararın sanık müdafii tarafından temyiz edilmesi üzerine yapılan incelemede;
+Adana Bölge Adliye Mahkemesi 4. Ceza Dairesinin 28.09.2018 gün 2018/2472 esas, 2018/1396 sayılı kararının sanık müdafiine 17.10.2018 tarihinde usulüne uygun bir şekilde tebliğ edildiği, sanık müdafii tarafından anılan karara karşı 15 günlük yasal süreden sonra 11.12.2018 tarihli dilekçe ile temyiz isteminde bulunulduğu anlaşılmakla, Adana Bölge Adliye Mahkemesi tarafından temyiz isteminin reddine ilişkin verilen ek kararda herhangi bir isabetsizlik görülmemiş olduğundan, anılan ek karara karşı yapılan temyiz isteminin CMK'nin 296/2 ve 302/1. maddeleri gereğince ESASTAN REDDİNE, 5271 sayılı Kanunun 302/1. maddesi uyarınca dosyanın Adana 6. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise Adana Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05/11/2019 gününde oy birliği ile karar verildi.
