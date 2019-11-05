@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/7899 E. , 2019/10398 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul 9. Ağır Ceza Mahkemesiyle İzmir Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, İstanbul 9. Ağır Ceza Mahkemesinin yetkisizlik kararı üzerine dosyanın İzmir Nöbetçi Ağır Ceza Mahkemesine gönderilmesi yerine Dairemize gönderildiği, İzmir Nöbetçi Ağır Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 05/11/2019 tarihinde oy birliğiyle karar verildi.
