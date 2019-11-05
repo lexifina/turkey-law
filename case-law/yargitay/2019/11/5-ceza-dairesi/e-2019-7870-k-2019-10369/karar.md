@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/7870 E. , 2019/10369 K.
+
+"İçtihat Metni"Güveni kötüye kullanma ve başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçlarından sanık ... hakkında yapılan yargılama sırasında; Oltu Asliye Ceza Mahkemesiyle Osmaniye 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçlarından niteliğine, iddianamede olayın anlatılış biçimine ve Osmaniye 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Oltu Asliye Ceza Mahkemesinin 11/07/2019 gün ve 2019/325 E. 2019/485 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/11/2019 tarihinde oy birliğiyle karar verildi.
