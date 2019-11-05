@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2019/10572 E. , 2019/19859 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Hükmün açıklanmasının geri bırakılmasına, beraatlere, mahkumiyete dair
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık ... hakkında katılan ...’i kasten yaralama suçundan verilen hükmün açıklanmasının geri bırakılması kararına yönelik temyiz talebinin incelenmesinde;
+Sanık hakkında verilen hükmün açıklanmasının geri bırakılmasına ilişkin kararın 5271 sayılı CMK'nin 231/12. maddesi gereğince itiraz kanun yoluna tabi olup temyizi mümkün bulunmadığından, katılan vekili ile sanık müdafiinin taleplerinin CMK'nin 231/12. maddesi gereğince Tokat Ağır Ceza Mahkemesince incelenip 19.01.2016 tarih ve 2016/78 Değişik İş sayılı kararı ile sonuçlandırıldığı anlaşılmakla, dosyanın incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 2) Sanık ... hakkında katılan ...’e yönelik hakaret ve tehdit, sanık ... hakkında katılan ...’a yönelik hakaret suçlarından verilen beraat hükümlerine yönelik temyiz talebinin incelenmesinde;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre katılanlar vekillerinin temyiz sebeplerinin reddiyle hükümlerin istem gibi ONANMASINA,
+3) Sanık ... hakkında katılan ...’ı kasten yaralama suçundan verilen mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde;
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+Kasıtlı suçtan hapis cezasına mahkum edilen ve uzun süreli hapis cezası ertelenen sanık hakkında 5237 sayılı TCK’nin 53. maddesinde belirtilen hak yoksunluklarının uygulanmasına karar verilmesi gerekirken, sanık hakkında hükmedilen hürriyeti bağlayıcı cezanın ertelendiğinden bahisle TCK’nin 53. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafi ile katılan vekilinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeple, 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi gereğince isteme aykırı BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK'un 322. maddesi gereğince, hükmün (B) bölümünde sanık ... hakkında TCK’nin 53. maddesinin uygulanmasına yer olmadığına ilişkin paragrafın hükümden çıkartılarak yerine, “Kasıtlı suçtan hapis cezasına mahkum edilen ve uzun süreli hapis cezası ertelenen sanık hakkında, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile bazı hükümlerin iptal edildiği hususu da dikkate alınarak 5237 sayılı TCK’nin 53. maddesindeki hak yoksunluklarının uygulanmasına” ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 05.11.2019 gününde oy birliğiyle karar verildi.
