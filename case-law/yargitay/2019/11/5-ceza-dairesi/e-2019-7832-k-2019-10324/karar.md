@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/7832 E. , 2019/10324 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sırasında; Niğde 5. Asliye Ceza Mahkemesiyle Ereğli (Konya) 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ereğli (Konya) 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Niğde 5. Asliye Ceza Mahkemesinin 26/03/2019 gün ve 2019/214 E. 2019/123 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/11/2019 tarihinde oy birliğiyle karar verildi.
