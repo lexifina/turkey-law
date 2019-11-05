@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8065 E. , 2019/10311 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçunda sanıklar ... ve ... hakkında yapılan yargılama sırasında; Ankara 39. Asliye Ceza Mahkemesiyle Mersin 19. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 39. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 19. Asliye Ceza Mahkemesinin 19/09/2019 gün ve 2019/126 E. 2019/4 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/11/2019 tarihinde oy birliğiyle karar verildi.
