@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 7. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 7. Asliye Ticaret Mahkemesi",
+  "esas_no": "2017/200",
+  "karar_no": "2019/709",
+  "decision_date": "2019-11-05",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=539915400",
+  "source_id": "539915400",
+  "source_sha256": "8d2878ace56d486a13145965c09c04d8cd2b197862e158e062f8b2b9960ac531",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:539915400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
