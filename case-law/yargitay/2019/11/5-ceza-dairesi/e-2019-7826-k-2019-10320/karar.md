@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/7826 E. , 2019/10320 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve dolandırıcılık suçlarından ... hakkında yapılan yargılama sırasında; Zonguldak 2. Ağır Ceza Mahkemesiyle Zonguldak 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Zonguldak 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Zonguldak 2. Ağır Ceza Mahkemesinin 03/04/2015 gün ve 2015/71 E. 2015/50 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/11/2019 tarihinde oy birliğiyle karar verildi.
