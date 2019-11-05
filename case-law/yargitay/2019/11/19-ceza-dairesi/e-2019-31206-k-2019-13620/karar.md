@@ -1,0 +1,11 @@
+19. Ceza Dairesi 2019/31206 E. , 2019/13620 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6831 Sayılı Kanuna Aykırılık
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede ,
+Yargılama sırasında yapılan keşif sonucu alınan inşaat mühendisi,orman mühendisi ve harita mühendisi bilirkişi raporlarında suça konu yerin Kunç Mevkii, Kaplıca Mahallesi, 428 ada 1 nolu orman parseli I.derece doğal sit alanı içinde kaldığının belirtilmesi, iddianamede ise, şüphelinin yapı yaptığı Kunç Mevkii, Kaplıca Mahallesi, 428 ada 1 nolu yerin orman alanı içinde kaldığının bu nedenle orman alanlarını işgal ve faydalanma suçunu işlediği belirtilmiş olup bu yerin sit alanı olarak belirlenen alanda yer aldığına ve dolayısıyla sanığın ruhsat almaksızın sit alanına müdahalede bulunduğuna ilişkin bir anlatıma yer verilmemiş ve sanık hakkında 6831 sayılı Kanuna aykırılık suçundan dava açılmış ise de, suça konu yerin aynı zamanda doğal sit alanında bulunması ve iddianame içeriğinde buna ilişkin anlatım bulunmaması karşısında, öncelikle Cumhuriyet Başsavcılığına dava açılması hususunda ihbarda bulunulması, dava açılması halinde halinde her iki davanın birleştirilerek fiziki müdahalenin yapıldığı yer ve tarih ile işgal ve faydalanmanın sürdürüldüğü yerler ile tarihlerin örtüşüp örtüşmediği, dolayısıyla TCK'nin 44. maddesindeki fikri içtima koşullarının oluşup oluşmadığı duraksamaya yer vermeyecek şekilde tespit edilerek sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden, eksik kovuşturma ile yazılı şekilde hüküm tesisi,
+Kanuna aykırı ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye uygun olarak, HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 05.11.2019 tarihinde oy birliğiyle karar verildi.
