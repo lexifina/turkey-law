@@ -1,0 +1,9 @@
+21. Hukuk Dairesi 2018/5398 E. , 2019/6515 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacılar, murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle 173.555,46 TL maddi ve manevi tazminatın yasal faiziyle birlikte davalılardan müştereken ve müteselsilen alınarak davacılara verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi davalılardan ... Tarım Gıda Paz.Nak.İnşaat Hayvancılık San. Tic. Ltd. Şti.vekilince duruşmalı, ... tarafından da duruşmasız olarak istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 05/11/2019 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalılardan ... Tarım Gıda Paz.Nak.İnşaat Hayvancılık San.Ve Tic.Ltd.Şti. vekili Avukat ... ile davacılar vekili Avukat ... geldiler. Diğer davalı adına gelen olmadı. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü ve aşağıdaki karar verildi.
+
+K A R A R
+
+Dosyadaki yazılara, kararın dayandığı delillerle, kanuni gerektirici sebeplere ve özellikle, maddi tazminat hesabı yapılırken, bakiye ömrün tespitinde P.M.F. 1931 yaşam tablosu yerine; yerleşik içtihatlara aykırı olacak şekilde ... adlı başka bir tablo kullanılması hatalı olmuş ise de, bu hususta açık temyiz bulunmadığından, bozma nedeni olarak kabul edilemeyeceğinin anlaşılmasına göre, davalıların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, davacılar yararına takdir edilen 2.037,00TL duruşma Avukatlık parasının karşı tarafa yükletilmesine, aşağıda yazılı temyiz harcının temyiz eden davalılara yükletilmesine, 05/11/2019 gününde oybirliğiyle karar verildi.
