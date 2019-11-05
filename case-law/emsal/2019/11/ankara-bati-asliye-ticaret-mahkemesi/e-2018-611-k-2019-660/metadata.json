@@ -1,0 +1,14 @@
+{
+  "court": "Ankara Batı Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara Batı Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/611",
+  "karar_no": "2019/660",
+  "decision_date": "2019-11-05",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=656378600",
+  "source_id": "656378600",
+  "source_sha256": "d1a516624007dc7e58e29e26432df91e8c56bd4c768b7bb57884060bf499b0fa",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:656378600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
