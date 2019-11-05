@@ -1,0 +1,14 @@
+8. Ceza Dairesi 2019/12197 E. , 2019/13169 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli mala zarar verme, resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+1)Sanık hakkında resmi belgenin düzenlenmesinde yalan beyanda bulunma suçundan kurulan hükme yönelik sanığın temyiz isteminin incelenmesinde,
+Sanığın bir suç soruşturması kapsamında ismini...olarak beyan ettiği ancak polis merkezine getirildiğinde ise farklı suçlardan kaydı olan sanığın gerçek kimliğinin tespit edilerek tutanağın bu kimlik bilgileri ile düzenlenmiş olması ve sanığın gerçeğe aykırı olarak beyan ettiği isme göre düzenlenmiş herhangi bir belgenin bulunmaması gözetildiğinde resmi belgenin düzenlenmesinde yalan beyan suçunun oluşmayacağı, sanığın eyleminin Kabahatler Kanununun 40. maddesinde “Görevle bağlantılı olarak sorulması halinde kamu görevlisine kimliği veya adresiyle ilgili bilgi vermekten kaçınılması veya gerçeğe aykırı beyanda bulunulması” şeklinde tanımlanan “kimliği bildirmeme” kabahatini oluşturacağı, bunun da aynı maddeye göre idari yaptırımı gerektirdiği,ancak anılan Yasanın 20/2-c maddesi uyarınca soruşturma zamanaşımı süresinin 3 yıl olduğu, kabahat tarihinden karar tarihine kadar bu sürenin gerçekleştiği anlaşılmakla sanığın temyiz itirazı bu nedenle yerinde görülmekle sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan 5326 sayılı Kanunun 20/2-c maddesi uyarınca sanığın kabahat oluşturan eylemiyle ilgili soruşturma zamanaşımı dolduğundan hakkında aynı Kanunun 20/1. maddesi gereğince İDARİ PARA CEZASI VERİLMESİNE YER OLMADIĞINA,
+
+2)Sanık hakkında kamu malına zarar verme suçundan kurulan hükme yönelik şikayetçi İçişleri Bakanlığı vekili ve sanığın temyiz istemlerinin incelenmesinde ise,
+Duruşmadan usulüne uygun haberdar edilmeyen şikayetçi İçişleri Bakanlığı'nın gerekçeli kararın tebliği üzerine hükmü temyiz ettiği anlaşıldığından şikayetçi kurumun 5271 sayılı CMUK.nın 260/1. madde ve fıkrası uyarınca yasa yollarına başvurma hakkı bulunduğu belirlenerek yapılan incelemede;
+Şikayetçi İçişleri Bakanlığı davadan haberdar edilip delillerini sunma ve davaya katılma olanağı sağlanarak sanığın hukuki durumunun değerlendirilmesi gerektiği gözetilmeden, yargılamaya devamla hüküm kurulması suretiyle CMK.nın 233/1 ve 234. maddelerine aykırı davranılması,
+Yasaya aykırı, şikayetçi İçişleri Bakanlığı vekili ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 05.11.2019 gününde oybirliğiyle karar verildi.
