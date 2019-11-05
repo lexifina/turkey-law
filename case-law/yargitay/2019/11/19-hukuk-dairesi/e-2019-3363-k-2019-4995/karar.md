@@ -1,0 +1,6 @@
+19. Hukuk Dairesi 2019/3363 E. , 2019/4995 K.
+
+"İçtihat Metni"
+Davacı Yapı ve Kredi Bankası A.Ş. vekili Av. ... ile davalı ... vekili Av. ... aralarındaki itirazın iptali davası hakkında Çorum 2. Asliye Hukuk Mahkemesi'nden verilen 20/04/2016 gün ve 2014/114 esas - 2016/1665 karar sayılı hükmün taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Dairemizin 2018/175 esas ve 2019/1958 karar sayılı, 25/03/2019 tarihli ilamı ile “, davaya konu kredi sözleşmesinin tüm sayfalarını içerir aslı veya onaylı örneğinin temin edilerek gönderilmesi için dosyanın yerel mahkemesine geri çevrilmesine” karar verilmiş olup mahkemece davacı tarafa müzekkere yazılması neticesinde dosyaya sözleşmenin 1. , 50. ve 56. sayfaları gönderilmiştir. Mahkemece dava konusu sözleşme içeriğinin tüm sayfalarını içerecek şekilde gönderilmesi sağlanması gerekmekte olup, geri çevrilme hususunun yerine getirilmemesinin yargılamanın uzamasına sebebiyet vereceği ve yargılamanın uzaması halinde ilgililer hakkında cezai sorumluluğun bulunduğu hatırlatılarak, davaya konu kredi sözleşmesinin tüm sayfalarını içerir aslı veya onaylı örneğinin eklendikten sonra dosyanın yeniden gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 05/11/2019 gününde oybirliğiyle karar verildi.
