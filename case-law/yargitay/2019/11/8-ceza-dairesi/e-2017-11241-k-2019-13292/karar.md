@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2017/11241 E. , 2019/13292 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkasına ait kimlik veya kimlik bilgilerini kullanma
+HÜKÜM : Mahkumiyet
+Gereği görüşülüp düşünüldü:
+5237 sayılı TCK.nın 268/1. maddesinde düzenlenen başkalarına ait kimlik veya kimlik bilgilerini kullanma suçunun oluşabilmesi için işlediği suç nedeniyle kendisi hakkında soruşturma ve kovuşturma yapılmasını engellemek amacıyla, başkasına ait kimlik veya kimlik bilgilerinin kullanılarak soruşturma ve kovuşturma işlemlerinin kimlik bilgileri verilen mağdur hakkında yapılmasına neden olunması gerekir. Bir adli soruşturma ya da kovuşturma işlemi olmaksızın kimlik bilgilerinin gizlenmesi amacıyla başkalarına ait kimlik bilgilerinin kullanılması ve verilen kimlik bilgilerine göre resmi belge düzenlenmesi halinde TCK.nın 206. maddesinde düzenlenen resmi belgenin düzenlenmesinde yalan beyanda bulunma suçu oluşur.
+Somut olayda; sanığın şüphe üzerine kimlik soran polislere kendisini kardeşi...olarak tanıttığı, devamında gerçek kimliği olan ... olarak beyan ettiği, bu aşamaya kadar ki eyleminin 5326 sayılı Kanun 40. maddesi kapsamında Kabahat oluşturduğu, ifadesinin alınacağı sırada bu kez hakkında idari yaptırım uygulanmaması için ... olduğunu beyan etmesi şeklindeki eyleminden dolayı TCK.nın 268/1. maddesi uyarınca cezalandırılması istemiyle kamu davası açılmış ise de; ilk eyleminin kabahat olması ve ortada bir suç bulunmaması nedeniyle TCK.nın 206/1. maddesinde tanımlanan resmi belgenin düzenlenmesinde yalan beyanda bulunma suçunu oluşturduğu hukuki durumunun buna göre tayin ve takdiri gerektiği gözetilmeden suç niteliğinde hataya düşülerek yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321 maddesi gereğince BOZULMASINA, 05.11.2019 gününde oybirliğiyle karar verildi.
