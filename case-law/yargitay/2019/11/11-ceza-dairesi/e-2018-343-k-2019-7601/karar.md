@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2018/343 E. , 2019/7601 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Beraat
+
+1-.... İletişim olarak ... bayiliğini yapan sanığın, katılanın bilgisi ve rızası dışında kimlik bilgilerini kullanarak farklı tarihlerde üç adet GSM abonelik sözleşmesi düzenlediği iddiasıyla açılan kamu davasında, alınan raporda her ne kadar suça konu sözleşmedeki katılan adına atılı imzaların sanığın eli ürünü olup olmadığı yönünde kanaat bildirilememiş ise de, sözleşmelerin sanığın iş yerinde düzenlendiği ve elde edilecek menfaatin sanığa ait olduğu, bu nedenle suçun sübut bulduğu nazara alındığında hükümden önce 19.02.2014 tarih ve 28918 sayılı Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren 6518 sayılı Kanunun 104 ve 105. maddeleri ile değişik 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan 56. maddesinin 4. fıkrasındaki “Kişinin bilgisi ve rızası dışında, işletmeci veya adına iş yapan temsilcisi tarafından abonelik tesisi işlemi veya elektronik kimlik bilgisini haiz cihazların kayıt işlemi yapılamaz ve yaptırılamaz, bu amaçla gerçeği aykırı evrak düzenlenemez, evrakta değişiklik yapılamaz ve bunlar kullanılamaz” ve 5. fıkrasındaki "Gerçeğe aykırı evrak düzenlemek veya değiştirmek suretiyle kişinin bilgi ve rızası dışında tesis edilmiş olan abonelikler kullanılamaz" hükmü karşısında, usulüne uygun ön ödeme önerisine uymayan sanığın özel hüküm niteliğinde bulunan ve lehe olan 5809 sayılı Elektronik Haberleşme Kanununun 56. maddesi gereğince cezalandırılması gerekirken yazılı şekilde beraatine karar verilmesi,
+
+2)Kabule göre de; suça konu son abonelik sözleşmesinin düzenlendiği tarih olan "09.02.2009" suç tarihinin gerekçeli karar başlığına "2011" şeklinde yanlış yazılması,
+Yasaya aykırı, Cumhuriyet savcısının temyiz talepleri bu nedenlerle yerinde görülmüş olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 05.11.2019 tarihinde oy birliğiyle karar verildi.
