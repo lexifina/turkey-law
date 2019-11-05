@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2017/6640 E. , 2019/7763 K.
+
+"İçtihat Metni"
+
+... adına Av. ... ile ... ve fer'i müdahil ...Kurumu Başklığı adına Av. ... arasındaki dava hakkında ... İş Mahkemesi'nden verilen 07/03/2017 günlü ve 2015/351 E. - 2017/40 K. sayılı kararın fer'i müdahil Kurum avukatı tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi'nin 31/10/2017 gün ve 2017/2303 E. - 2017/2229 K. sayılı hükmü ile istinaf isteminin esastan reddine dair verilmiş olan kararın temyizen incelenmesi fer'i müdahil Kurum avukatı tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+1-Dosya içindeki kayıt ve belgelerden; davacının, 30692.31.07 tescil nolu davalı ...'e ait işyerinde 1983/2 dönemine ilişkin işveren tarafından verilen davalı işyerinde çalışmaya başladığına ilişkin 15.08.1983 tarihli İşe Giriş Bildirgesinin aslı veya onaylı-okunaklı fer'i müdahil Kurum tarafından temin edilerek dava konusu İşe Giriş Belgesinin ilgili kuruma intikal ettiğine dair kayıt ve eklerinin sorularak istenmesine, ilgili bilgi ve belgelerin celp edilmek suretiyle dosya arasına alınmasından sonra iade edilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 05.11.2019 gününde oybirliğiyle karar verildi.
