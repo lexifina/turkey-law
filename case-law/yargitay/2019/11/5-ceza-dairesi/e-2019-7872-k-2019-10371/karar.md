@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/7872 E. , 2019/10371 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Silivri Ağır Ceza Mahkemesiyle Akhisar Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Silivri Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Akhisar Ağır Ceza Mahkemesinin 13/06/2019 gün ve 2019/215 E. 2019/248 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/11/2019 tarihinde oy birliğiyle karar verildi.
