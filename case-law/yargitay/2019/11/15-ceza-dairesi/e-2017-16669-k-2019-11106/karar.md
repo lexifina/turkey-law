@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/16669 E. , 2019/11106 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik, dolandırıcılık
+HÜKÜM : Beraat
+
+Özel belgede sahtecilik, dolandırıcılık suçlarından sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılanın, babasının ölümü sonrasında, kooperatif hissesinin sanığa devredilmiş olduğunu öğrendiği, katılanın kooperatif hissesini sanığa devrettiğine ilişkin ibarelerin yer aldığı ve imza itirazında bulunduğu belge üzerinde yaptırılan bilirkişi incelemesi neticesinde katılan adına atılmış imzanın katılanın eli ürünü olmadığı, sanığın özel belge niteliğindeki katılanın imzasını taşıdığını iddia ettiği sahte olarak düzenlenmiş dilekçeyi üyesi bulunduğu kooperatife vererek kullandığı ve sahte özel belgeye dayanarak katılanın zararına kendisine haksız yarar sağladığı, bu şekilde üzerine atılı özel belgede sahtecilik ve dolandırıcılık suçlarını işlediği iddia olunan olayda; sanığın üzerine atılı suçları kabul etmediğine dair savunması, tanık ...’un, katılanın hissesini sanığa devrettiğine dair belgeyi katılanın babası Celalettin’in imzalı şekilde getirerek sanığa teslim ettiğine dair beyanı, bilirkişi raporu ile dosya kapsamından sanığın üzerine atılı suçları işlediğine yönelik her türlü şüpheden uzak kesin ve inandırıcı delil bulunmadığı gerekçesiyle verilen beraat hükmünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yeterli inceleme yapılmadan karar verildiğine ve suçun oluştuğuna yönelik temyiz itirazlarının reddiyle hükmün ONANMASINA, 06/11/2019 tarihinde oybirliğiyle karar verildi.
