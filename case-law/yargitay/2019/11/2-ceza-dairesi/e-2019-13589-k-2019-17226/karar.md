@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2019/13589 E. , 2019/17226 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, iş yeri dokunulmazlığını bozma, mala zarar verme
+HÜKÜM : Mahkumiyet, hükmün açıklanmasının geri bırakılması
+
+Dosya incelenerek gereği düşünüldü;
+1) Sanıklar ... ve ... hakkında iş yeri dokunulmazlığını bozma suçundan kurulan hükümlere yönelik yapılan temyiz itirazlarının incelenmesinde;
+5271 sayılı CMK'nın 19/12/2006 tarihinde yürürlüğe giren 5560 sayılı Kanun ile değişik 231/12. maddesi gereğince hükmün açıklanmasının geri bırakılmasına dair kararlar itirazı kabil kararlardan olup, temyizi mümkün olmadığından sanık ... müdafii ile sanık ...'in temyiz dilekçesinin itiraz dilekçesi olarak kabulü ile itirazın merciince incelenmesi için dosyanın incelenmeksizin mahalline İADESİNE,
+2) Sanıklar ... ve ... hakkında hırsızlık ve mala zarar verme suçlarından; sanık ... hakkında hırsızlık, iş yeri dokunulmazlığını bozma, mala zarar verme suçlarından kurulan hükümlere yönelik yapılan temyiz itirazlarının incelenmesine gelince;
+Sanık ...’nin adli sicil kaydında yer alan...Asliye Ceza Mahkemesinin 2009/54 E 2010/488 K sayılı ilamına konu TCK’nın 155/2 maddesinde belirtilen Güveni Kötüye Kullanma suçundan aldığı mahkumiyet hükmü tekerrüre esas alınarak, sanık hakkında TCK'nın 58. maddesi uygulanmış ise de; 24.10.2019 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun'un 26. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, sanığın eylemine uyan TCK'nın 155/2. maddesinde düzenlenen suçun uzlaşma kapsamına alındığının ve başka da tekerrüre esas alınabilecek sabıkası olmadığının anlaşılması karşısında, tekerrüre esas alınan bu ilam sebebi ile uyarlama yargılaması yapılarak sonucuna göre sanık hakkında tekerrür hükümlerinin ve 237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 karar sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının sanıklar ... ve ... hakkında hırsızlık suçundan, sanık ... hakkında hırsızlık, iş yeri dokunulmazlığını bozma, mala zarar verme suçlarından uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA, 06.11.2019 gününde oybirliğiyle karar verildi.
