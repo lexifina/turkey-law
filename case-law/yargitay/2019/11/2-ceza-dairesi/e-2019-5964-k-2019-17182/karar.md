@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2019/5964 E. , 2019/17182 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+I) Sanık hakkında konut dokunulmazlığını bozma suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Müştekinin olay günü saat 20:00 sıralarında ayrıldığı ikametinden hırsızlık yapıldığını saat 21:15 sıralarında fark ettiğini beyan ettiği, sanığın da akşamleyin hava karardıktan sonra suçu işlediğini ifade ettiği, UYAP'tan alınan güneşin doğuş ve batış çizelgesine göre suç tarihinde gece vaktinin saat 19:09’da başladığının anlaşılması karşısında; sanık hakkında konut dokunulmazlığını bozma suçundan hüküm kurulurken aynı Kanun’un 116/4. maddesinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni yapılmamış; TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA,
+II) Sanık hakkında hırsızlık ve mala zarar verme suçlarından kurulan hükümlere yönelik temyiz isteminin incelenmesinde;
+TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1- Müştekinin olay günü saat 20:00 sıralarında ayrıldığı ikametinden hırsızlık yapıldığını saat 21:15 sıralarında fark ettiğini beyan ettiği, sanığın da akşamleyin hava karardıktan sonra suçu işlediğini ifade ettiği, UYAP'tan alınan güneşin doğuş ve batış çizelgesine göre suç tarihinde gece vaktinin 19:09’da başladığının anlaşılması karşısında; sanık hakkında hırsızlık suçundan hüküm kurulurken aynı Kanun’un 143. maddesinin uygulanması gerektiğinin gözetilmemesi,
+2- Sanığın, hükmün verildiği 04/06/2015 tarihli duruşmada müştekinin zararını gidermek istediğini beyan etmesi karşısında; müştekinin, sanığın zarar giderme talebine karşı diyecekleri de sorulup, gerektiğinde ödeme yeri de belirlenmek suretiyle sanığa makul bir süre içerisinde zararı tazmin etme imkanı sağlanıp sonucuna göre sanık hakkında hırsızlık ve mala zarar verme suçları bakımından TCK'nın 168/2. maddesinde tanımlanan etkin pişmanlık hükümlerinin uygulama olanağının tartışılması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı isteme aykırı olarak BOZULMASINA, bozma sonrası kurulacak hükümde 1412 sayılı CMUK'nın 326/son maddesinin gözetilmesine, 06/11/2019 tarihinde oybirliğiyle karar verildi.
