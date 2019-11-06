@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/12362 E. , 2019/7639 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, Dolandırıcılık
+HÜKÜM : Beraat
+
+I-... plakalı çalıntı otonun motor ve şase numaralarının silinmek suretiyle müştekiye ait ve müştekinin yedinde bulunan... plakalı araca ait motor ve şase numaralarının işlenerek sahtecilik yapıldığı ve bu şekilde tanzim edilen sahte vekaletname ile... plakalı aracın Kayseri ilinde satıldığı, böylece "change" işlemi yapılarak resmi belgede sahtecilik suçunun işlendiği iddiasıyla açılan kamu davasında; belgede sahtecilik suçlarında aldatma yeteneği bulunup bulunmadığının takdiri hakime ait olduğu cihetle, suça konu motorlu araç trafik belgesi, araç tescil belgesi, plakaların ve 06.02.2013 tarihli vekaletname aslının duruşmada incelenmek suretiyle özelliklerinin duruşma tutanağına yazılması ve karar da aldatıcılık niteliği bulunup bulunmadığının belirtilmesi suça konu belgelerin denetime olanak verecek şekilde dosya içerisinde bulundurulmaması,
+II- Soruşturma evresinde katılan ...'ın ifadesinde geçen ve araç satışının nasıl gerçekleştiğine ilişkin bilgi sahibi olduğu belirtilen ve Cumhuriyet savcısı tarafından suça konu olaya ilişkin beyanı alınan ...'in suça konu olay hakkındaki bilgi ve görgüsüne ilişkin beyanları alındıktan sonra sanıkların hukuki durumunun belirlenmesi gerektiği gözetilmeksizin eksik araştırma sonucu yazılı şekilde hüküm kurulması,Yasaya aykırı, katılan temyiz nedenleri bu itibarla yerinden görülmüş olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, 06.11.2019 tarihinde oy birliğiyle karar verildi.
