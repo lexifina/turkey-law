@@ -1,0 +1,23 @@
+20. Ceza Dairesi 2019/559 E. , 2019/5935 K.
+
+"İçtihat Metni"
+Yüksek Adalet Bakanlığı'nın, kullanmak için uyuşturucu madde bulundurma suçundan hükümlü ... hakkında İstanbul Anadolu 69.Asliye Ceza Mahkemesince 13/10/2015 tarihinde verilen 2014/805 esas ve 2014/308 sayılı kamu davasının düşmesine ilişkin ek kararın kanun yararına bozulması istemi üzerine, Yargıtay Cumhuriyet Başsavcılığı’nca 12/02/2019 tarihli ihbar yazısı ekinde dosyanın Dairemize gönderildiği anlaşıldı.
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+A-)Konuyla İlgili Bilgiler:
+İncelenen dosyadan;
+1- Sanık hakkında Pendik Cumhuriyet Başsavcılığının 22/01/2009 tarihli, 2009/18653 soruşturma,2010/602 esas ve 2010/402 sayılı iddianamesi ile açılan kamu davasında yapılan yargılama sonucunda İstanbul Anadolu 31.Sulh Ceza Mahkemesince 05/06/2013 tarihinde 2013/535 esas ve 2013/521 sayılı karar ile, sanık ...’ın 5237 sayılı TCK'nın 191/1. maddesi gereğince 1 yıl hapis cezası ile cezalandırılmasına, ayrıca aynı Kanun'un 191/2 maddesi uyarınca denetimli serbestlik tedbirine tabi tutulmasına karar verildiği, hükmün temyiz edilmeksizin 10/09/2013 tarihinde kesinleştiği,
+2- Sanığın denetimli serbestlik tedbirinin gereklerini yerine getirmesi üzerine, kanun yararına bozma istemine konu İstanbul Anadolu 69.Asliye Ceza Mahkemesinin 13/10/2015 tarihli, 2014/805 esas ve 2014/308 sayılı ek kararı ile davanın düşürülmesine karar verildiği, kararın 30/10/2015 tarihinde temyiz edilmeden kesinleştiği,
+Anlaşılmıştır.
+B-)Kanun Yararına Bozma İstemi:
+Kanun yararına bozma istemi ve ihbar yazısında,
+“Kullanmak için uyuşturucu ve uyarıcı madde bulundurmak suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanunu’nun 191/1. maddesi uyarınca 1 yıl hapis cezasıyla cezalandırılmasına, 5237 sayılı Kanun'un 191/6. maddeleri gereğince denetimli serbestlik tedbiri uygulanmasına, sanığın denetimli serbestlik tedbirinin gereklerine uymaması halinde cezasının infazına dair İstanbul Anadolu kapatılan 31. Sulh Ceza Mahkemesinin 05/06/2013 tarihli ve 2013/535 esas, 2013/521 sayılı kararının infazını müteakip hükümlünün denetimli serbestlik tedbirine uyduğunun anlaşılması sebebiyle açılan kamu davasının düşürülmesine ilişkin İstanbul Anadolu 69. Asliye Ceza Mahkemesinin 13/10/2015 tarihli ve 2014/805 esas, 2014/308 sayılı ek kararını kapsayan dosya incelendi.
+1-Sanık hakkında verilen 13/10/2015 tarihli düşme kararından önce, 28/06/2014 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6545 sayılı Kanun ile 5237 sayılı Kanun'un 191.maddesinde değişiklik yapıldığı cihetle sanığın hukuki durumunun yeniden belirlenmesi gerektiği gözetilmeksizin yazılı şekilde karar verilmesinde,
+2-5237 sayılı Türk Ceza Kanunu’nun 191/7. maddesi uyarınca, sanığın tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranması hâlinde mahkûm olduğu cezanın infaz edilmiş sayılacağı ve Cumhuriyet savcılığınca sadece yerine getirme fişi tanzim
+edilmesi gerektiği gözetilmeden, sanığın tedavi ve denetimli serbestlik tedbirine uyduğundan bahisle kamu davasının düşürülmesine karar verilmesinde isabet görülmemiştir” denilerek, İstanbul Anadolu 69. Asliye Ceza Mahkemesinin 13/10/2015 tarihli ve 2014/805 esas, 2014/308 sayılı ek kararının kanun yararına bozulması istenilmiştir.
+C-)Konunun Değerlendirilmesi ve Karar :
+Yapılan incelemede;
+1-) Sanık hakkında verilen 13/10/2015 tarihli düşme kararından önce, 28/06/2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun ile 5237 sayılı Kanun'un 191. maddesinde yapılan değişiklikler karşısında sanığın hukuki durumunun yeniden belirlenmesi gerektiği gözetilmeden yazılı şekilde karar verilmesi,
+2-) 5237 sayılı Kanun’un 191/1. maddesi gereğince hapis cezasıyla birlikte aynı kanunun 191/2.maddesi gereğince tedavi ve denetimli serbestlik tedbirine hükmedilen sanık hakkında 191/7. maddesi uyarınca, sanığın tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranması halinde mahkum olduğu cezanın infaz edilmiş sayılacağı ve Cumhuriyet savcılığınca sadece yerine getirme fişi düzenlenmesi gerektiği gözetilmeden, sanığın denetimli serbestlik tedbirine uyduğu gerekçesiyle kamu davasının düşürülmesine karar verilmesi,
+Kanuna aykırı olup, kanun yararına bozma istemi yerinde görüldüğünden; İstanbul Anadolu 69. Asliye Ceza Mahkemesinin 13/10/2015 tarihli ve 2014/805 esas, 2014/308 sayılı ek kararının 5271 sayılı CMK'nın 309. maddesinin 3. fıkrası gereğince kanun yararına BOZULMASINA, aynı Kanun'un 309. maddesinin 4. fıkrasının (c) bendi uyarınca gerekli işlemin yapılması için, dosyanın Adalet Bakanlığı'na iletilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na gönderilmesine,
+06/11/2019 tarihinde oy birliğiyle karar verildi.
