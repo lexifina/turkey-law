@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2018/1153 E. , 2019/5062 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... ve ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 18/06/2014 gününde verilen dilekçe ile yaralanma nedeniyle tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 20/01/2016 günlü kararın Yargıtayca incelenmesi davalılar tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, yaralanma sebebiyle maddi ve manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş hüküm, davalılar tarafından temyiz edilmiştir.
+Dosyanın incelenmesinde; bir kısım davalılar ..., ... ve ...’ün 14/04/2019 tarihinde temyiz dilekçesi sunduğu; ancak yalnızca davalı ...’ün harç yatırdığı, diğer davalılar ... ve ...’ün harç yatırdığına ilişkin makbuzun dosyada bulunmadığı anlaşılmıştır.
+Hukuk Usulü Muhakemeleri Kanunu’nun değişik 434. maddesinin üçüncü fıkrası hükmüne göre temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Bunların eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren hakim veya mahkeme başkanı tarafından verilecek yedi günlük kesin süre içinde tamamlanması aksi halde temyizden vazgeçilmiş sayılacağı hususu temyiz edene yazılı olarak bildirilir. Verilen kesin süre içinde harç ve giderler tamamlanmadığı takdirde mahkeme kararının temyiz edilmemiş sayılmasına karar verilir. 25/01/1985 günlü, esas: 1984/5 ve karar: 1985/1 sayılı Yargıtay İçtihadı Birleştirme Kararına göre, harca tabi olmasına rağmen mahkeme kalemince harç hesap edilip ilgilisinden istenilmeden ve dolayısıyla harç alınmadan temyiz defterine kaydedilen temyiz dilekçeleri hakkında da sözü edilen fıkrada öngörülen eksik harç ödenmesi halinde yapılacak işlemle ilgili kuralın kıyasen uygulanması ve bu durumda dilekçenin temyiz defterine kaydedildiği tarihte temyizin yapılmış sayılması gerekir.
+Davalılar tarafından yatırılan harca ilişkin makbuzun dosyaya eklenmesi, yatırılmadı ise bu eksikliğin tamamlatılması için dosyanın mahal mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Dosyanın gösterilen nedenle ve yukarıda bildirilen şekilde işlem yapılmak üzere GERİ ÇEVRİLMESİNE 06/11/2019 gününde oy birliğiyle karar verildi.
