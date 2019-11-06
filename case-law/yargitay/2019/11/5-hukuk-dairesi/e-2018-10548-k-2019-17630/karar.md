@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2018/10548 E. , 2019/17630 K.
+
+"İçtihat Metni"MAHKEMESİ : Mahkemesi 4. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın reddine ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 4. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte ... 1. Asliye Hukuk Mahkemesinin 2016/514 E. - 2018/216 K. sayılı kararın Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+İlk derece mahkemesince davanın reddine ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 4. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, taraf vekillerince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle ... Bölge Adliye Mahkemesi 4. Hukuk Dairesinin istinaf başvurusunun esastan ret kararı kaldırıldıktan sonra ... 1. Asliye Hukuk Mahkemesinin 2016/514 E. - 2018/216 K. sayılı kararının incelenmesinde,
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; tespit edilen kamulaştırma bedelinin bloke edilmesi için davacı idare vekiline verilen süreler içerisinde kamulaştırma bedeli depo edilmemiş ise de, temyiz dilekçesi ekinde sunulan banka dekontuna göre davacı idarenin karar tarihinden sonra 11.05.2018 tarihinde depo kararını yerine getirdiği anlaşıldığından, tarafların beyanları ve usul ekonomisi de gözetilerek işin esasına girilip dosyada mevcut bilirkişi kurulu raporları denetlenmek suretiyle bir karar verilmesi gerekir.
+Bu itibarla taraf vekillerinin temyiz istemlerinin kabulü ile ... 1. Asliye Hukuk Mahkemesi’nin 2016/514 E. - 2018/216 K. sayılı hükmünün HMK'nun 371.maddesi uyarınca BOZULMASINA, HMK’nın 373/1. maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 4. Hukuk Dairesine GÖNDERİLMESİNE, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 06/11/2019 gününde oybirliğiyle karar verildi.
