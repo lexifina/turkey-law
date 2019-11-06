@@ -1,0 +1,20 @@
+20. Ceza Dairesi 2019/554 E. , 2019/5940 K.
+
+"İçtihat Metni"
+Yüksek Adalet Bakanlığı'nın, kullanmak için uyuşturucu madde bulundurma suçundan hükümlü ... hakkında Denizli 9.Asliye Ceza Mahkemesince 05/05/2016 tarihinde verilen 2016/317 esas ve 2016/399 sayılı kamu davasının düşmesine ilişkin kararın kanun yararına bozulması istemi üzerine, Yargıtay Cumhuriyet Başsavcılığı’nca 11/02/2019 tarihli ihbar yazısı ekinde dosyanın Dairemize gönderildiği anlaşıldı.
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+A-)Konuyla İlgili Bilgiler:
+İncelenen dosyadan;
+1-Sanık hakkında Isparta Kara Kuvvetleri Komutanlığı Dağ Komando Okulu ve Eğitim Merkezi Komutanlığı Askeri Savcılığının 15/12/2004 tarih ve 2004/3381 esas, 2004/831 sayılı iddianamesi ile açılan kamu davasında yapılan yargılama sonucunda Denizli 1.Sulh Ceza Mahkemesince 22/03/2007 tarihinde 2006/66 esas ve 2007/235 sayılı karar ile sanık ...’ün 5237 sayılı TCK'nın 191/1 maddesi gereğince 1 yıl hapis cezası ile cezalandırılmasına, ayrıca aynı Kanun'un 191/2 maddesi uyarınca 1 yıl süre ile tedavi ve denetimli serbestlik tedbirine tabi tutulmasına karar verildiği, hükmün temyiz edilmeksizin 20/04/2007 tarihinde kesinleştiği,
+2-Sanığın denetimli serbestlik tedbirinin gereklerini yerine getirmesi üzerine kanun yararına bozma istemine konu Denizli 9. Asliye Ceza Mahkemesinin 05/05/2016 tarihli, 2016/317 esas ve 2016/399 sayılı kararı ile; davanın düşürülmesine karar verildiği, kararın 23/05/2016 tarihinde kanun yoluna gidilmeden kesinleştiği,
+Anlaşılmıştır.
+B-)Kanun Yararına Bozma İstemi:
+Kanun yararına bozma istemi ve ihbar yazısında,
+“Kullanmak için uyuşturucu ve uyarıcı madde bulundurmak suçundan sanık ... hakkında 5237 sayılı Türk Ceza Kanunu’nun 191. maddesi uyarınca 1 yıl hapis cezası ile cezalandırılmasına, anılan Kanun'un 191/2. maddesi gereğince 1 yıl süreyle tedavi ve denetimli serbestlik tedbiri uygulanmasına dair Denizli (Kapatılan) 1. Sulh Ceza Mahkemesinin 22/03/2007 tarihli ve 2006/66 esas, 2007/235 sayılı kararının infazını müteakip, Bursa Denetimli Serbestlik ve Yardım Merkezi Şube Müdürlüğünün 09/06/2008 tarihli ve 2007/DS 729 sayılı yazısı ile sanığın tedavi ve denetimli serbestlik tedbirine uyduğunun anlaşılması sebebiyle açılan kamu davasının düşürülmesine ilişkin Denizli 9. Asliye Ceza Mahkemesinin 05/05/2016 tarihli ve 2016/317 esas, 2016/399 sayılı kararını kapsayan dosya incelendi.
+Dosya kapsamına göre, 5237 sayılı Kanun'un 191/7. maddesi uyarınca, sanığın tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranması hâlinde mahkûm olduğu cezanın infaz edilmiş sayılacağı ve Cumhuriyet savcılığınca sadece yerine getirme fişi tanzim edilmesi gerektiği gözetilmeden, sanığın tedavi ve denetimli serbestlik tedbirine uyduğundan bahisle kamu davasının düşürülmesine karar verilmesinde isabet görülmemiştir.” denilerek, Denizli 9. Asliye Ceza Mahkemesinin 05/05/2016 tarihli ve 2016/317 esas, 2016/399 sayılı kararının bozulması istenilmiştir.
+C-)Konunun Değerlendirilmesi ve Karar :
+Yapılan incelemede;
+5237 sayılı Türk Ceza Kanunu’nun 191/1. maddesi gereğince hapis cezasıyla birlikte aynı Kanun'un 191/2. maddesi gereğince tedavi ve denetimli serbestlik tedbirine hükmedilen sanık hakkında 5237 sayılı Türk Ceza Kanunu’nun 191/7. maddesi uyarınca, sanığın tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranması halinde mahkum olduğu cezanın infaz edilmiş sayılacağı ve Cumhuriyet savcılığınca sadece yerine getirme fişi düzenlenmesi gerektiği gözetilmeden, sanığın denetimli serbestlik tedbirine uyduğu gerekçesiyle kamu davasının düşürülmesine karar verilmesi,
+Kanuna aykırı olup, kanun yararına bozma istemi yerinde görüldüğünden;Denizli 9. Asliye Ceza Mahkemesinin 05/05/2016 tarihli ve 2016/317 esas, 2016/399 sayılı ararının 5271 sayılı CMK'nın 309. maddesinin 3. fıkrası gereğince kanun yararına BOZULMASINA, aynı Kanun'un 309. maddesinin 4. fıkrasının (c) bendi uyarınca gerekli işlemin yapılması için, dosyanın Adalet Bakanlığı'na iletilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na gönderilmesine,
+06/11/2019 tarihinde oy birliğiyle karar verildi.
