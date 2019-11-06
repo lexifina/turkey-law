@@ -1,0 +1,23 @@
+19. Ceza Dairesi 2019/27935 E. , 2019/13875 K.
+
+"İçtihat Metni"MAHKEMESİ : 1. Ordu Komutanlığı Askeri Mah. (Kapatılan)
+SUÇ : 1632 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+1) Sanıklar ..., ..., ... ve ... hakkında kurulan mahkumiyet hükümlerine yönelik temyiz istemlerinin incelenmesinde;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yükletilen suçun sanıklar tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemlerin doğru olarak nitelendirildiği ve Kanun’da öngörülen suç tipine uyduğu, anlaşılmış ve ileri sürülen başkaca temyiz nedenleri yerinde görülmediği gibi hükümleri etkileyecek oranda hukuka aykırılıklara da rastlanmamıştır.
+Ancak,
+TCK'nin 52/4. maddesi gereğince ödenmeyen adli para cezasının infaz aşamasında hapis cezasına çevrilebileceğinin ihtarı ile yetinilmesi gerekirken adli para cezalarının ödenmemesi halinde hapis cezasına çevrilmelerine karar verilmesi suretiyle infazda yetkinin kısıtlanması,
+Kanuna aykırı ve sanık ... ile müdafiisinin, sanıklar ..., ... ve ... müdafiilerinin temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye kısmen uygun olarak, hükümlerin BOZULMASINA, bu aykırılık yeniden yargılama yapılmasına gerek olmaksızın düzeltilebilir nitelikte olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 322. maddesi uyarınca, hükmün adli para cezalarının taksitlendirilmesine ilişkin 1. maddesinin 5. fıkrası, 2. maddesinin 6. fıkrası, 3. maddesinin 6. fıkrası ve 4. maddesinin 6. fıkrasında yer alan “...taksitlerden birinin süresinde ödenmemesi halinde geri kalan miktarının tamamının tahsil edilmesine, (tahsil edilemeyen ve ödenmeyen adli para cezasının hapse çevrileceği ihtar edilemedi)” cümlelerinin çıkartılıp yerlerine "...taksitlerden birisinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edilebileceğinin ve ödenmeyen adli para cezasının infaz aşamasında Cumhuriyet Başsavcılığınca hapis cezasına çevrilebileceğinin ihtarına" cümleleri yazılması suretiyle, başkaca yönleri kanuna uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA,
+2) Sanık ... hakkında kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yükletilen suçun sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve Kanun’da öngörülen suç tipine uyduğu, anlaşılmış ve ileri sürülen başkaca temyiz nedenleri yerinde görülmediği gibi hükmü etkileyecek oranda hukuka aykırılığa da rastlanmamıştır.
+Ancak, savunmasında hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmasını kabul ettiğini beyan eden ve de duruşma tutanaklarına yansıyan herhangi bir olumsuz hareketinin olmadığı ve adli sicil kaydına göre sabıkasının bulunmadığı anlaşılan sanık hakkında birliği komutanlığınca düzenlenen disiplinsiz olduğu yönündeki vaka kanaat raporu ile madde kullandığına dair beyanlarına dayanılarak yeniden suç işlemeyeceğine dair kanaat edinilemediği şeklindeki yetersiz gerekçeyle hükmün açıklanmasının geri bırakılmasına dair hükümlerin uygulanmasına yer olmadığına karar verilmesi,
+Kabule göre de;
+TCK'nin 52/4. maddesi gereğince ödenmeyen adli para cezasının infaz aşamasında hapis cezasına çevrilebileceğinin ihtarı ile yetinilmesi gerekirken adli para cezasının ödenmemesi halinde hapis cezasına çevrilmesine karar verilmesi suretiyle infazda yetkinin kısıtlanması,
+Kanuna aykırı ve sanık ... müdafiisinin temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye aykırı olarak, HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 06/11/2019 tarihinde oy birliğiyle karar verildi.
