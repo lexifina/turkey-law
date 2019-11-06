@@ -1,0 +1,6 @@
+21. Hukuk Dairesi 2019/2832 E. , 2019/6561 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Nispi harca tabi davalarda, kararı temyiz eden her bir davalının temyiz başvuru harcı ile birlikte ilam harcının 1/4'nü (nispi temyiz karar ve ilam harcı) peşin olarak yatırması gerekir(10.5.1965 gün ve 1/1 sayılı İçtihadı Birleştirme Kararı).
+Davalılar... San. ve Tic. A.Ş., ... ve ...'in ortak vekillerinin hükmü temyiz ettiğinin anlaşılmasına rağmen dosya içinde yapılan inceleme ve sistem üzerinden yapılan araştırmada, davalı ... tarafından temyiz harçlarının yatırıldığına dair makbuza rastlanmaması, harçların yatırılmaması halinde temyiz edene gerekli harç ve giderlerin yatırılması için mahkemece çıkarılmış bir muhtıranın da bulunamaması karşısında, mahkemece kararı temyiz eden davalı ...'a HMK'nın 344. maddesi gereğince temyiz harçlarını tamamlaması için süre verilmesi, bu süre içinde harç eksikliğinin giderilmesi halinde dosyanın aynen Dairemize geri gönderilmesi, aksi halde ise harcını eksik ödeyen davalı ... bakımından "temyiz isteminden vazgeçmiş sayılmasına” karar verilerek bu kararın ilgililerine tebliği ile Dairemize gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 06/11/2019 gününde oy birliğiyle karar verildi.
