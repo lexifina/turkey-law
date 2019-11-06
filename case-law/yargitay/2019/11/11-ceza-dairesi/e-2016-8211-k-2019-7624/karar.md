@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/8211 E. , 2019/7624 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında, 213 sayılı VUK’nin 367. maddesine göre verilen mütalaa gereğince, “2008 takvim yılında sahte fatura kullanmak” suçundan Cumhuriyet savcılığınca işlem yapılması mümkün görülmüştür.
+5271 sayılı CMK’nin 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamede açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı; Adana Cumhuriyet Başsavcılığı’nın 18/04/2013 tarih ve 2013/9164 esas sayılı iddianamesi ile 213 sayılı VUK’nin 367. maddesine göre dava şartı olan mütalaa ve vergi suçu raporuna aykırı olarak sanık hakkında, “2008 takvim yılında sahte fatura düzenlemek” suçundan kamu davası açıldığı; “sahte fatura kullanmak” suçundan açılmış bir dava bulunmadığı gibi birbirinden ayrı ve bağımsız suçlar olan “sahte fatura düzenlemek” ve “sahte fatura kullanmak” suçlarının birbirine dönüşemeyeceği dikkate alınarak; öncelikle durma kararı verilip, 2008 takvim yılında sahte fatura düzenlemek suçundan sanık hakkında 213 sayılı VUK’nin 367. maddesi gereğince dava şartı olan mütalaanın verilip verilmeyeceğinin Vergi Dairesi Başkanlığından sorulması ve sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken sahte fatura kullanmak suçundan hüküm kurulması, Yasaya aykırı, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca diğer yönleri incelenmeyen hükmün BOZULMASINA, 06.11.2019 tarihinde oy birliğiyle karar verildi.
