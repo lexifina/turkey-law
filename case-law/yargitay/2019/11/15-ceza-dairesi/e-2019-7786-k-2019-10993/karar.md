@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2019/7786 E. , 2019/10993 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Sanık hakkında TCK'nın 155/2, 52/2-4 ve 53 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm ile temyiz isteminin reddine dair ek karar, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın yokluğunda verilen mahkumiyet hükmünün, sorgusunda bildirdiği adrese tebliğ edilememesi ve sanığın kayıtlı bir MERNİS adresi de bulunmaması üzerine Tebligat Kanunu'nun 35. maddesine göre tebliğ edilmiş ise de, daha önce bu adreste usulüne uygun yapılmış bir tebligat bulunmaması nedeniyle tebliğ işleminin usulsüz olduğu anlaşıldığından, sanığın 25/03/2015 tarihli temyiz isteminin öğrenme üzerine ve süresinde olduğu anlaşıldığından, mahkemenin 01/04/2015 tarihli ek kararı kaldırılarak yapılan incelemede:
+Katılanın ... Plakalı aracını satmak için internet sitesine ilan verdiği, sanığın katılanla iletişime geçerek kendisini ... Otomotiv isimli şirket yetkilisi "Kadir Kahraman" olarak tanıttığı ve katılanan aracının 1 yıllık kiralanması hususunda aralarında 24.07.2013 tarihli oto kiralama sözleşmesi düzenleyerek araçcı teslim aldığı, daha sonra iş yerini kapatarak ortadan kaybolması şeklindeki eyleminin 6763 sayılı Kanun'un 31. maddesi ile değişik 5271 sayılı CMK'nın 253 ve 254 maddeleri gereğince uzlaşma kapsamındaki TCK'nın 157. maddesinde düzenlenen dolandırıcılık suçunu oluyşturduğu gözetilmeden suç vasfında yanılgıya düşülmek suretiyle sanık hakkında yazılı şekilde hüküm tesisi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundün hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, bozma sebebine göre sanığın bu suçtan mahkumiyetine ilişkin infazının durdurulmasına, sanık başka bir suçtan tutuklu veya hükümlü değilse TAHLİYESİNE, bu suçtan derhal salıverilmesi için ilgili Cumhuriyet Başsavcılığı'na müzekkere yazılmasına, 06/11/2019 tarihinde oybirliğiyle karar verildi.
