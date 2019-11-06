@@ -1,0 +1,16 @@
+19. Ceza Dairesi 2019/29926 E. , 2019/13881 K.
+
+"İçtihat Metni"MAHKEMESİ : 7. Kolordu Komutanlığı Askeri Mah. (Kapatılan)
+SUÇ : 1632 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Sanık hakkında hükmedilen cezada önce 1632 sayılı ASCK’nin 50 ve 51/B maddesi uyarınca artırım yapılması, daha sonra da teşebbüsten dolayı 5237 sayılı TCK’nin 35’inci maddesi uyarınca indirim yapılması gerekirken, önce 5237 sayılı TCK’nin 35’inci uyarınca indirim yapılıp daha sonra 1632 sayılı ASCK’nin 50 ve 51/B maddesi uyarınca artırım yapılmasının sonuca etkili olmaması; CMK'nin 175/1. ve 191/1. maddesine aykırı olarak iddianamenin kabulü kararı okunmadan duruşmaya başlanılmasının ise esasa etkili usuli bir işlem olmaması nedeniyle bu hususlar bozma nedeni yapılmamıştır.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yükletilen suçun sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve Kanun’da öngörülen suç tipine uyduğu, anlaşılmış ve ileri sürülen başkaca temyiz nedenleri yerinde görülmediği gibi hükmü etkileyecek oranda hukuka aykırılığa da rastlanmamıştır.
+Ancak,
+1) Sanık hakkında tayin olunan adli para cezasının 24 eşit taksitle tahsiline karar verilirken infazda tereddüt oluşturacak şekilde taksit aralığının gösterilmemesi,
+2) TCK'nin 52/4. maddesi gereğince ödenmeyen adli para cezasının infaz aşamasında hapis cezasına çevrilebileceğinin ihtarı ile yetinilmesi gerekirken adli para cezasının ödenmemesi halinde hapis cezasına çevrilmesine karar verilmesi suretiyle infazda yetkinin kısıtlanması,
+Kanuna aykırı ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye kısmen uygun olarak, hükmün BOZULMASINA, bu aykırılık yeniden yargılama yapılmasına gerek olmaksızın düzeltilebilir nitelikte olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 322. maddesi uyarınca, hükmün adli para cezasının taksitlendirilmesine ilişkin 6. fıkrasında yer alan “24 eşit taksitte'' ibaresinin çıkartılarak yerine gelmek üzere hükme ''birer ay ara ile 24 eşit taksitte'' ibaresinin eklenmesi, ayrıca aynı fıkrada yer alan “...taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmının tamamının sanıktan tahsil edilmesine, ödenmeyen adli para cezasının hapse çevrilmesine” cümlesinin çıkartılıp yerine "...taksitlerden birisinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edilebileceğinin ve ödenmeyen adli para cezasının infaz aşamasında Cumhuriyet Başsavcılığınca hapis cezasına çevrilebileceğinin ihtarına" cümlesi yazılması suretiyle, başkaca yönleri kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 06/11/2019 tarihinde oy birliğiyle karar verildi.
