@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2018/635 E. , 2019/8250 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ... Radyo Tv Yayıncılık ve Reklam Tic. San. A.Ş. adına Av. ... ve fer’i müdahil ... adına Av. ... arasındaki dava hakkında Bursa 5. İş Mahkemesinden verilen 26.12.2016 günlü ve 2015/479 E. 2016/723 K. sayılı kararın davalı ve fer’i müdahil Kurum vekilleri tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi ... Hukuk Dairesinin 12.10.2017 günlü 2017/704 E. 2017/1015 K. sayılı hükmü ile istinaf isteminin esastan reddine dair verilmiş olan kararın temyizen incelenmesi davalı ve fer’i müdahil Kurum avukatları arafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+Yargıtay 21. Hukuk Dairesi’nce onanan ... 22. İş Mahkemesi 2013/696 E. 2015/220 K. sayılı delil dosyasının işbu dosyaya celp edilerek; gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 06.11.2019 gününde oybirliğiyle karar verildi.
