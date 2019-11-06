@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/16674 E. , 2019/11113 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanıkların beraatine ilişkin hükümler, katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılanın duruşmalı inceleme isteminin, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'nın 318 ve 5271 sayılı CMK'nın 299. maddeleri gereğince koşulları mevcut olmadığından reddine karar verilerek yapılan incelemede;
+Sanıkların ... Körler Derneği başkanı ve sekreteri olarak görev yaptıkları, usulsüz harcamalarda bulundukları, alışveriş merkezleri ve çarşılarda bulunan tartılardan elde edilen gelirlerin derneğe kaydının yapılmadığı, makbuz kesilmediği, ücretsiz düzenlenen organizasyonlara katılan dernek üyelerinden para talep edildiği ve alındığı, okullara dernek adına kalem satışı yapıldığı, elde edilen gelirlerin derneğe girişinin ve kaydının yapılmadığı, sanıkların bu suretle üzerlerine atılı suçu işledikleri iddia olunan olayda; kalem satışı ve tartı cihazları işletmeciliği faaliyetlerinin dernek iktisadi işletmesi üzerinden yürütülmesi ve gezi organizasyonlarında sanıklar tarafından para toplandığı ya da toplanan paraların sanıklara verildiği ve usulsüz şekilde sarfedildiği iddialarına ilişkin olarak sanıkların savunmaları, bilirkişi raporları, tanık beyanları ile dosya kapsamından sanıkların üzerlerine atılı suçu işlediklerine yönelik her türlü şüpheden uzak kesin ve inandırıcı delil bulunmadığı gerekçesiyle verilen beraat hükmünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanın eksik inceleme ile hüküm verildiğine ve kararın usul ve yasaya aykırı olduğuna yönelik temyiz itirazlarının reddiyle hükmün ONANMASINA, 06/11/2019 tarihinde oybirliğiyle karar verildi.
