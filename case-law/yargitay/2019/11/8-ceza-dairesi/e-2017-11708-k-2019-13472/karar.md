@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2017/11708 E. , 2019/13472 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suçluyu kayırma
+HÜKÜM : Mahkumiyet
+Gereği görüşülüp düşünüldü:
+Sadece sanık ... müdafiinin temyiz talebinde bulunması konusunda bu sanık hakkında kurulan hükümle sınırlı olarak yapılan incelemede;
+Suçluyu kayırma suçunun oluşabilmesi için, sanığın kayırdığı kişinin suçlu olduğunu bilmesi gerektiği, somut olayda, düzenlenen oturma eylemi sırasında grup içerisinde bulunan bir şahsın saat 10.30'da PKK terör örgütü elebaşı Abdullah Öcalan'ın pankartını asarak TCK.nın 215/1. maddesinde yer alan suçluyu övme suçunu işlediği, bilahare aynı gün saat 17.00'den sonra etkinliğin sona erip kalabalığın dağılması üzerine güvenlik güçlerinin pankart asan şahsı yakalamak istedikleri sırada sanığın içerisinde bulunduğu grubun kolluk güçlerinin yanına gelerek "bırakın onu neden alıyorsunuz, biz kimseyi veremeyiz, onu alamazsınız" şeklinde sözler sarfettiği ve şahsın da kaçmasına imkan sağladığı şeklinde iddia edilen olayda, TCK.nın 215/1. maddesinde tanımlanan suçu işlediğini bilip bilmediği ve şahsın kolluk güçlerinin yanından kaçması sırasında kolluk güçlerine karşı cebir veya tehdit uygulayıp uygulamadığı tanık polis memurlarından sorularak sanığın kaçan kişinin suç işlediğini bilmesi halinde eyleminin TCK.nın 283/1. maddesinde tanımlanan suçluyu kayırma suçunu oluşturacağı, suç işlediğini bilmemesi halinde ise cebir veya tehdit uygulaması durumunda eyleminin kamu görevlisine karşı görevi yaptırmamak için direnme suçunu oluşturacağı gözetilmeden, eksik araştırma ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 07.11.2019 gününde oybirliğiyle karar verildi.
