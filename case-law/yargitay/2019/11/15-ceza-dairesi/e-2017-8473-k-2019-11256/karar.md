@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/8473 E. , 2019/11256 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat (ayrı ayrı )
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıkların beraatlerine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...’in, kardeşi olan diğer sanık ... ile birlikte işlettikleri zeytin yağı fabrikası için katılandan satın aldıkları zeytin yağı karşılığında, kendisine sanık ... yerine imza atmak suretiyle sahte olarak keşide ettiği 6.500 TL bedelli çeki vererek haksız yarar sağladıkları, bu suretle sanıkların nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediklerinin iddia edildiği olayda; sanık savunmaları, katılan beyanları, uzmanlık raporları ve tüm dosya kapsamına göre; sanık ...’nin, diğer sanık ... tarafından kendi adına çek keşide edilmesine izin ve rızası bulunduğunun anlaşılması karşısında, Yargıtay Ceza Genel Kurulu’nun 30.03.1992 gün ve 80/98 sayılı kararında da vurgulandığı üzere, ilgilinin önceden verdiği açık ya da örtülü rıza üzerine onun imzasını taklit ederek kullanan failde zarar verme bilinci bulunmayacağından kastın varlığının ileri sürülemeyeceği, bu rızaya dayanarak başkasının imzasını atan kimsede suç kastının varlığının kabul edilemeyeceği dikkate alınarak, sanıkların suç kastının bulunmadığı gerekçesine dayanan, beraate ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, atılı suçlar açısından sanıkların kastının bulunmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, sanıkların dolandırıcılık kastıyla hareket ettiklerine ve atılı suçlardan sanıkların mahkumiyetlerine hükmedilmesi gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 07/11/2019 tarihinde oybirliğiyle karar verildi.
