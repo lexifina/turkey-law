@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2019/265 E. , 2019/4464 K.
+
+"İçtihat Metni"Davacılar 1-... 2-... Tur. Otomotiv İnş. ... Taah. San. ve Tic. Ltd. Şti. ile davalı ... arasındaki davadan dolayı ... 3. Asliye Hukuk Hakimliğince verilen 15.06.2016 gün ve 2015/537-2016/435 sayılı hükmü düzelterek onayan Dairemizin 22.10.2018 gün ve 2018/1298-3937 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dairemizin düzeltilerek onama ilamı üzerine taraf vekillerince karar düzeltme isteminde bulunulmuş ise de;
+Dosyanın incelenmesinde, davalı arsa sahibi ...'in 15.03.2017 tarihinde vefat ettiği, mirasçısı olan Durdane Doğaner vekili sıfatıyla karar düzeltme isteminde bulunan Avukat ... ve Avukat ...nun vekâletnamesinin dosyada bulunmadığı anlaşıldığından, mahkemece Avukat ... ve Avukat ...a davalı arsa sahibi mirasçısı Durdane Doğaner adına düzenlenen vekâletnamesini dosyaya sunması için süre verilmesi, vekâletname ibraz edilmez ise, Dairemiz ilamının ve davacı yüklenicinin karar düzeltme dilekçesinin davalı asıla tebliğ edilerek karar düzeltme ve karar düzeltmeye cevap süreleri beklenerek müteakip işlemlerin ikmâl edilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 07.11.2019 gününde oybirliğiyle karar verildi.
