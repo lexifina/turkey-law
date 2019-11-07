@@ -1,0 +1,8 @@
+13. Ceza Dairesi 2019/10010 E. , 2019/16298 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık ... hakkında, Niğde 1. Asliye Ceza Mahkemesi'nin 01.04.2010 tarih ve 2009/324-252 E.-K. sayılı ilamı ile verilen mahkumiyet kararının temyizi üzerine, Yargıtay 2. Ceza Dairesi'nin 24.06.2013 tarih, 2012/26471 Esas ve 2013/16925 Karar sayılı ilamı ile karar verildiği, temyize gelen sanık ... hakkında Niğde 1. Asliye Ceza Mahkemesinin 01.04.2010 tarih ve 2009/324-252 E.-K. sayılı ilamı ile hükmün açıklanmasının geri bırakılması ve 5 yıl denetim süresine tabi tutulması kararı verildiği, sanık ...’ün denetim süresi içinde kasıtlı bir suç işlemesi nedeniyle hükmün açıklanmasının geri bırakılması kararı kaldırılarak, Niğde 1. Asliye Ceza Mahkemesinin 01.10.2015 tarih ve 2015/470-764 E.-K. sayılı ilamı ile hükmün açıklanmasına karar verildiği, temyize gelen sanık ... hakkındaki davanın sanık ... hakkında açılan anılan dava dosyası ile aralarında hukuki ve fiili bağlantı bulunduğunun anlaşılması karşısında, Niğde 1. Asliye Ceza Mahkemesinin 01.10.2015 tarih ve 2015/470-764 E.-K. sayılı ilamının da temyiz incelemesinin, Niğde 1. Asliye Ceza Mahkemesi'nin 01.04.2010 tarih ve 2009/324-252 E.-K. sayılı ilamını inceleyerek görüşünü açıklayan Yargıtay 2. Ceza Dairesi'nce yapılması gerekmesine göre, işin incelemesi Yüksek Yargıtay 2. Ceza Dairesinin görevine girdiğinden Dairemizin GÖREVSİZLİĞİNE, dosyanın Yüksek Yargıtay 2. Ceza Dairesine gönderilmesine, 07.11.2019 tarihinde oybirliğiyle karar verildi.
