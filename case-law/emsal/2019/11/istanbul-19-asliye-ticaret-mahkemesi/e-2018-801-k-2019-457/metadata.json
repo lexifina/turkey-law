@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 19. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 19. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/801",
+  "karar_no": "2019/457",
+  "decision_date": "2019-11-07",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=541094800",
+  "source_id": "541094800",
+  "source_sha256": "d48b3e0d83888d8a38ae202ac581034cd43749e24798cdd22c7763d24d7c6835",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:541094800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
