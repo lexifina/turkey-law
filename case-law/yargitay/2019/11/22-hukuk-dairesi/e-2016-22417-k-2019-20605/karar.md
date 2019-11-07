@@ -1,0 +1,21 @@
+22. Hukuk Dairesi 2016/22417 E. , 2019/20605 K.
+
+"İçtihat Metni"MAHKEMESİ:İş Mahkemesi
+DAVA TÜRÜ: ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı İsteminin Özeti:
+Davacı vekili, davacı çalıştığı halde ücretinin ödenmediğini öne sürerek fazla çalışma, hafta tatili ve ulusal bayram ve genel tatil ücreti alacakları ile yıllık ücretli izin alacağının davalıdan tahsilini talep etmiştir.
+Davalılar Cevabının Özeti:
+Davalı vekili, davanın reddine karar verilmesini istemiştir.
+Mahkeme Kararının Özeti:
+Mahkemece yapılan yargılama sonucunda toplanan delillere göre ve bilirkişi raporu doğrultusunda yazılı gerekçe ile davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı davalı vekili temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere göre davalının aşağıdaki bentlerin dışındaki temyiz itirazlarının reddine,
+2-Taraflar arasında, ıslaha karşı zamanaşımı savunmasının dikkate alınması gerekip gerkemediği konusunda uyuşmazlık bulunmaktadır.Zamanaşımı, alacak hakkının belli bir süre kullanılmaması yüzünden dava edilebilme niteliğinden yoksun kalmasını ifade eder. Bu tanımdan da anlaşılacağı üzere zamanaşımı, alacak hakkını sona erdirmeyip sadece onu "eksik bir borç" haline dönüştürür ve "alacağın dava edilebilme özelliği"ni ortadan kaldırır.Uygulamada, fazlaya ilişkin hakların saklı tutulması, dava açma tekniği bakımından, tümü ihlal ya da inkâr olunan hakkın ancak bir bölümünün dava edilmesi, diğer bölümüne ait dava ve talep hakkının bazı nedenlerle geleceğe bırakılması anlamına gelir. Yargıtay Hukuk Genel Kurulunca benimsenmiş ilkeye göre, kısmi davada fazlaya ilişkin hakların saklı tutulmuş olması, saklı tutulan kesim için zamanaşımını kesmez, zamanaşımı, alacağın yalnız kısmi dava konusu yapılan miktar için kesilir.
+Dava konusunun ıslah yoluyla arttırılması durumunda, mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu hükümlerinin uygulandığı dönemde, ıslah dilekçesinin tebliğini izleyen ilk oturuma kadar ya da ilk oturumda yapılan zamanaşımı defi de ıslaha konu alacaklar yönünden hüküm ifade eder. Ancak Hukuk Muhakemeleri Kanunu’nun yürürlüğe girdiği 01.10.2011 tarihinden sonraki uygulamada, 371/2 ve 319. maddeler uyarınca ıslah dilekçesinin davalı tarafa tebliği üzerine iki haftalık süre içinde ıslaha konu kısımlar için zamanaşımı definde bulunulabileceği kabul edilmelidir.Mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu yürürlükte iken süre geçtikten sonra yapılan zamanaşımı define davacı taraf süre yönünden hemen ve açıkça karşı çıkmamışsa (suskun kalınmışsa) zamanaşımı def'i geçerli sayılmakta iken, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun uygulandığı dönemde süre geçtikten sonra yapılan zamanaşımı definin geçerli sayılabilmesi için davacının açıkça muvafakat etmesi gerekir. Başka bir anlatımla 01.10.2011 tarihinden sonraki uygulamalar bakımından süre geçtikten sonra ileri sürülen zamanaşımı def'ine davacı taraf muvafakat etmez ise zamanaşımı defi dikkate alınmaz.Somut uyuşmazlıkta, dava kısmi dava olarak açılmış olup 31.03.2016 tarihli ıslah dilekçesi ile davada talep edilen alacaklar miktar itibariyle ıslah edilmiştir. Davalı yan 13.04.2016 tarihli dilekçe ile ıslaha karşı zamanaşımı savunmasında bulunmuştur. Mahkemece ıslaha karşı süresinde yapılan zamanaşımı savunması değerlendirilmeden karar verilnmesi hatalı olup bozmayı gerektirmiştir.
+3-Taraflar arasında davacıya 116,00 TL fazla çalışma ödemesi yapılıp yapılmadığı konusunda da uyuşmazlık bulunmaktadır.
+Davacıya ait banka kayıtlarında 17.11.2014 tarihinde davalı işveren tarafından davacıya fazla çalışma ödemesi açıklaması ile 116,00 TL ödeme yapıldığı görülmektedir. Mahkemece bu ödeme değerlendirilmeden karar verilmesi hatalı olup ayrıca bozmayı gerektirmiştir.Sonuç: Temyiz olunan kararın yukarıda yazılı nedenlerle BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgilisine iadesine, 07.11.2019 gününde oybirliğiyle karar verildi.
