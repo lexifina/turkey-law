@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8007 E. , 2019/10524 K.
+
+"İçtihat Metni"Terör örgütü propagandası yapmak suçundan sanık ... hakkında yapılan yargılama sırasında; Van 2. Ağır Ceza Mahkemesiyle Diyarbakır 10. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, İstanbul 25. Ağır Ceza Mahkemesinin uyuşmazlık tarafı olmayışına, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 10. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Van 2. Ağır Ceza Mahkemesinin 18/07/2019 gün ve 2019/444 E. 2019/726 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/11/2019 tarihinde oy birliğiyle karar verildi.
