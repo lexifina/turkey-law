@@ -1,0 +1,13 @@
+5. Ceza Dairesi 2015/7440 E. , 2019/10479 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tefecilik
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanık ...'un ...'e, sanık ...'nın ...'a faiz karşılığı borç para verdiği, sanık ...'un ise adı geçen suçtan zarar görenlerden alınan çek ve senetleri icraya koyarak tefecilik suçunu işlediği iddia ve kabul edilen somut olayda; kazanç karşılığı ödünç para verilmesiyle tamamlanan tefecilik suçunda TCK'nın 39. maddesindeki düzenleme uyarınca, suçun kanuni tanımında yer alan fiili gerçekleştirmeyen ancak suç işlemeye teşvik eden veya suç işleme kararını kuvvetlendiren veya fiilin işlenmesinden sonra yardımda bulunacağını vaat eden, suçun nasıl işleneceği hususunda yol gösteren veya fiilin işlenmesinde kullanılan araçları sağlayan, suçun işlenmesinden önce veya işlenmesi sırasında yardımda bulunarak icrasını kolaylaştıran kimselerin "suça yardım eden" olarak sorumlu tutulabilecekleri ve bu itibarla suçun tamamlanmasından sonra yukarıda anlatılan fiili gerçekleştirdiği kabul edilen sanık ...'un eyleminin suça iştirak niteliğinde olmadığı gözetilerek beraatine karar verilmesi gerektiği, keza sanık ... hakkında...'in, sanık ... hakkında ise ...'in beyanları dışında delil bulunmaması, suçtan zarar gören ...'in kovuşturma aşamasında beyanından dönmesi, yaptırılan kolluk araştırmasında sanıkların tefecilik yaptığına dair bilgi bulunmadığının belirtilmesi, alacaklı oldukları icra dosyalarında borçlu görünen tanıkların sanıklardan faiz karşılığı ödünç para almadıklarını belirtmeleri karşısında, sanıklar ... ve...'in de yüklenen tefecilik suçundan mahkumiyetlerine yeterli, somut, tarafsız, bilimsel ve her türlü şüpheden uzak, kesin, inandırıcı ve yeterli delil bulunmadığı gözetilmeden beraatleri yerine yazılı şekilde mahkumiyetlerine karar verilmesi,
+Kabule göre de;
+1-TCK'nın 241. maddesinde hapis ve adli para cezası birlikte öngörülmesine karşın sadece hapis cezasına hükmedilmek suretiyle sanıklar hakkında eksik ceza tayini,
+2-Yüklenen suçu bir suç işleme kararının icrası kapsamında değişik zamanlarda birden fazla işlediği kabul edilen sanık ... hakkında TCK'nın 43/1. maddesinin uygulanmaması,
+3-Anayasa Mahkemesinin 08/10/2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren TCK'nın 53. maddesiyle ilgili iptal kararının nazara alınmaması,
+Kanuna aykırı, sanıkların ve katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA 07/11/2019 tarihinde oy birliğiyle karar verildi.
