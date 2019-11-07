@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2019/7432 E. , 2019/11281 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/1, 62, 53, 52. maddeleri gereğince mahkumiyet
+
+Güveni kötüye kullanma suçundan hükümlünün mahkumiyetine ilişkin hüküm, hükümlü tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Hükümlü hakkında Bursa 6. Sulh Ceza Mahkemesi tarafından 17/05/2013 tarihinde 2011/538 Esas - 2013/477 Karar sayılı dosyası ile TCK'nın 155/1, 62, 53, 52 maddeleri gereği 5 ay hapis cezası, 80.00 TL adli para cezası verilip hapis cezasının ertelendiği, bu kararın 25/06/2013 tarihinde temyiz edilmeksizin kesinleştiği,sanığın denetim süresi içerisinde Gemlik 2. Asliye Ceza Mahkeme'sinin 2014/24 Esas - 2014/462 Karar sayılı ilamı ile alkol veya uyuşturucu maddenin etkisi altındayken araç kullanma suçundan cezalandırılmasına 19/06/2014 tarihinde karar verilmiş ve kararın 09/10/2014 tarihinde kesinleştiği, yapılan ihbar neticesinde mahkemenin yeni esasına kaydedilerek verilen hükmün hapis cezasının aynen infazına yönelik olduğu anlaşıldığından, verilen kararın 5275 sayılı Kanun'un 98-101 maddeleri uyarınca itirazı kabil kararlardan olup 5271 sayılı CMK'nın 264. maddesi uyarınca kabul edilebilir bir başvuruda kanun yolunda yada merciin belirlenmesinde yanılma, başvuranın haklarını ortadan kaldırmayacağından, hükümlünün 25/12/2014 tarihli hükme yönelik itiraz dilekçesinin görevli ve yetkili ilk derece mahkemesince itiraz konusunda inceleme yapılması için, dosyanın incelenmeksizin iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07/11/2019 tarihinde oybirliğiyle karar verildi.
