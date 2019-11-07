@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/7748 E. , 2019/10504 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; Çankırı 2. Asliye Ceza Mahkemesiyle Adana 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çankırı 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 5. Asliye Ceza Mahkemesinin 08/07/2019 gün ve 2019/486 E. 2019/424 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/11/2019 tarihinde oy birliğiyle karar verildi.
