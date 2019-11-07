@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2017/3203 E. , 2019/10306 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacı vekili, 16.04.2010 tarihinde dava dışı sürücü ...'ın idaresindeki davalı şirkete trafik sigortalı ...plaka sayılı araç ile davacının idaresindeki ... plaka sayılı aracın çarpması sonucu davacının ağır şekilde yaralandığını, davacının kaza sonrası gördüğü tedavilere rağmen sakat kaldığını, yapılan müracaat üzerine sigorta şirketi tarafından 18.541,00 TL ödeme yapıldığını, ödemenin yetersiz olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile 8.000,00 TL daimi maluliyet tazminatının davalı şirketin temerrüde düştüğü tarihten itibaren işleyecek yasal faizi ile birlikte tahsilini talep etmiştir.
+Davalı vekili, davacıya 23.06.2011 tarihinde 18.541,00 TL ödeme yapıldığını belirterek davanın reddini savunmuştur.
+Yapılan yargılama sonucu davanın kısmen kabulüne dair verilen hüküm; Dairemizin 24.11.2016 gün 2014/13373 Esas 2016/10818 Karar sayılı ilamı ile bozulmuştur. Mahkemece, uyulmasına karar verilen bozma ilamı, toplanan delillere göre; davanın kısmen kabulü ile 5.103,28 TL’nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 317,20 TL kalan onama harcının temyiz eden davalıdan alınmasına 07/11/2019 gününde oybirliğiyle karar verildi.
