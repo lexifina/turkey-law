@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2019/4884 E. , 2019/6409 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+Taraflar arasındaki davada....Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile dosyada son karar bölge adliye mahkemelerinin faaliyete geçmesinden sonra verilmiş ise de iki farklı bölge adliye mahkemesinin yargı çevresinde kalan mahkemelerce karşılıklı olarak yetkisizlik kararı verilmiş olması ve 5235 sayılı Kanunun 36/3. maddesi gereğince bölge adliye mahkemeleri hukuk dairelerinin görevinin yargı çevresi içerisinde bulunan adlî yargı ilk derece hukuk mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, mirasçılık belgesi verilmesi istemine ilişkindir.
+... Sulh Hukuk Mahkemesince; talep edenin ve murisin yerleşim yerinin "..." olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+...uk Mahkemesi, mirasçılık belgesi verilmesi davalarında kesin yetki kuralı olmayıp somut uyuşmazlıkta yetki itirazı da bulunulmadığına göre mahkemece resen yetkisizlik kararı verilemeyeceği gerekçesi ile karşı yetkisizlik kararı verilmiştir.
+Mirasçılık belgesi verilmesine ilişkin dava 6100 sayılı HMK'nın geçici 3/2. maddesi ve HMK'nın 382. maddesinde çekişmesiz yargı işlerinden sayılmış 384. maddede ise Kanunda aksine hüküm bulunmadıkça, çekişmesiz yargı işleri için talepte bulunan kişinin veya ilgililerden birinin oturduğu yer mahkemesinin yetkili olduğu, HMK'nın 11/3. maddesinde ise (3) mirasçılık belgesinin iptali ve yeni mirasçılık belgesi verilmesine ilişkin davalarda mirasçıların her birinin oturduğu yer mahkemesinin de yetkili olduğu belirtilmiştir. Bu hale göre mirasçılık belgesi verilmesi davalarında kesin yetki kuralı bulunmayıp, yetki itirazı da olmadığına göre, davanın açıldığı ilk mahkeme olan ...Mahkemesinde görülüp sonuçlandırılması gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri ile 5235 sayılı Kanunun 36/3. maddesi gereğince ..... Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 07/11/2019 gününde oy birliğiyle karar verildi.
