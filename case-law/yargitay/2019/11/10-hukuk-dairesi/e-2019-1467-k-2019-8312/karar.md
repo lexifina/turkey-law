@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2019/1467 E. , 2019/8312 K.
+
+"İçtihat Metni"
+Şerafettin Kabakadına Av. ... ile ... adına Av. ... aralarındaki dava hakkında ... İş Mahkemesinden verilen 05.04.2018 günlü ve 2017/195-2018/232 sayılı karara karşı davalı Kurum avukatı tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 3. Hukuk Dairesinin 12.12.2018 gün ve 2018/2073-2018/3002 sayılı hükmü ile istinaf isteminin kabulü, kararın kaldırılarak, davanın kabulüne ilişkin kararın temyizen incelenmesi davalı Kurum avukatı tarafından istenilmesi üzerine, dosya incelendi, gereği konuşulup düşünüldü.
+Davacıya ait sigorta sicil numarası da belirtilmek suretiyle, davalı kuruma müzekkere yazılarak; davacıya, işveren ...’ya ait işyerinden 1986 yılında verilmiş herhangi bir işe giriş bildirgesinin bulunup bulunmadığı, bulunuyorsa söz konusu işe giriş bildirgesi ile dayanak belgeler istenerek ve gelen cevap eklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 07.11.2019 gününde oybirliğiyle karar verildi.
