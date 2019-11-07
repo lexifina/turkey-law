@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2019/8902 E. , 2019/11266 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK’nın 37/1 maddesi delaletiyle 157/1, 62, 52/2, 53 ve 63. maddeleri gereğince her bir sanık için ayrı ayrı mahkumiyet
+
+Dolandırıcılık suçundan sanıklar ..., ... ve ...’in mahkumiyetine ilişkin hükümler, sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanıkların katılan ile yaptıkları telefon görüşmelerinde kendilerini telefonda polis, savcı olarak tanıtıp, katılanı kandırdıkları, sanıklarla yüzyüze görüşme yapmadan katılanın söylenen sözlere itibar ederek kendisinden talep edilenleri yerine getirdiği, katılanın kendisinden istenen parayı, banka aracılığıyla sanıkların verdiği hesaplara havale ettiği ve bu şekilde sanıkların katılan aleyhine haksız menfaat temin ederek dolandırıcılık suçunu işledikleri iddia ve kabul olunan somut olayda; sanıkların eylemlerinin, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 14. maddesi ile 5237 sayılı TCK'nın 158/1. maddesine eklenen (L) bendi kapsamında öngörülen nitelikli dolandırıcılık suçunu oluşturmasına rağmen, suç tarihinde bu hükmün yürürlükte bulunmaması nedeniyle, sanıkların eyleminin TCK'nın 157/1. maddesinde düzenlenen basit dolandırıcılık suçunu oluşturduğuna dair mahkemenin kabulünde bir isabetsizlik görülmemiştir. Ancak;
+Sanıklara yüklenen dolandırıcılık suçları nedeniyle, hükümden sonra 02/12/2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaştırma işlemleri için gereği yapılarak sonucuna göre sanıkların hukuki durumunun takdir ve tayini zorunluluğu,
+Bozmayı gerektirmiş, sanıklar ..., ... ve ...’in temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 07.11.2019 tarihinde oybirliğiyle karar verildi.
