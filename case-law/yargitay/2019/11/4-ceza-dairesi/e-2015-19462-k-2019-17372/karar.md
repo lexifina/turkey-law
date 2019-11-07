@@ -1,0 +1,20 @@
+4. Ceza Dairesi 2015/19462 E. , 2019/17372 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇLAR : Yaralama, tehdit, hakaret
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+A-Sanığa yükletilen 17.03.2009 tarihinde, katılan ...'a yönelik silahla yaralama eylemiyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemin sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tipine uyduğu,
+Cezanın yasal bağlamda uygulandığı,
+Anlaşıldığından, sanık ...'ın ileri sürdüğü nedenler yerinde görülmemiş olmakla TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKMÜN ONANMASINA,
+B-Sanığın, katılan ...'a yönelik zincirleme tehdit ve hakaret eylemlerinden kurulan mahkumiyet hükmümlerine yönelik temyize gelince,
+Başkaca nedenler yerinde görülmemiştir, Ancak,
+1-Mahkemece, sanığın katılana yönelik yaralama eylemi sırasında tehdit ve hakaret sözleri yönelttiği ve ayrıca farklı tarihte gönderdiği mesajlarla tehdit ve hakaret ettiği kabul edilerek, tehdit ve hakaret suçları için TCK'nın 43/1. maddesi gereği artırım yapılmıştır.
+Oysa katılan ...'ın soruşturma evresindeki, "sanık kafama bıçağın kabzasıyla vurup kaçtı, ayrıca telefonla mesaj gönderip beni tehdit edip bana hakaret ediyor" şeklindeki beyanı, kovuşturma evresinde de bunu tekrar etmesi, tanık ...'ın da aşamalarda, yaralama esnasında tehdit ve hakaret eylemlerinden hiç bahsetmemesi, sanığın da suçlamaları kabul etmemesi, yalnızca tanık Hülya Sarı'nın "tartışma esnasında hakaret ve tehdit sözleri duydum ama kim kime söylüyordu anlamadım" şeklindeki muğlak anlatımı karşısında, sanık, katılan ve tanık anlatımlarının yöntemince irdelenmesi, ifadeler arasındaki çelişkilerin giderilmesi ve hangi anlatımlara hangi nedenlerle üstünlük tanındığı açıklanıp sonucuna göre tüm kanıtlar birlikte değerlendirilerek, sanığın yaralama suçunu işlediği anda tehdit ve hakaret suçlarını da işleyip işlemediğinin tartışılıp açıklanması gerektiği gözetilmeden, bu suçlar yönünden eksik araştırma ve yetersiz gerekçe ile TCK'nın 43/1. maddesinin uygulanması suretiyle fazla ceza tayini,
+2-Sanığın, katılana yönelik yaralama eylemi sırasında tehdit ve hakaret eylemlerinin gerçekleşmediğinin kabulü halinde,
+Sanığın, katılana mesaj göndererek hakaret ve tehdit eylemlerinin, silahla yaralama eyleminden farklı tarihlerde işlendiğinin anlaşılması, mesaj yoluyla tehdit ve hakaret eylemleri açısından, 02/12/2016 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK’nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen TCK'nın 106/1. maddesinin 1. cümlesi kapsamındaki tehdit suçunun uzlaştırma kapsamında bulunduğu, hakaret suçu yönünden ise uzlaşma önerisinin yapıldığı tarihte 5271 sayılı CMK'nın 253/3. maddesinde engel bulunduğu gözetilerek, yeni düzenleme karşısında bu suç yönünden de uzlaşma önerisinde bulunulması gerektiği anlaşılmış olmakla, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, HÜKÜMLERİN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 07/11/2019 tarihinde oybirliğiyle karar verildi.
