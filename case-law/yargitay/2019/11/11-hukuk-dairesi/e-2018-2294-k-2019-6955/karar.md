@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2018/2294 E. , 2019/6955 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL 1. FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada İstanbul 1. Fikrî ve Sınaî Haklar Hukuk Mahkemesi'nce verilen 04/02/2016 gün ve 2012/264 - 2016/15 sayılı kararı onayan Daire'nin 12/02/2018 gün ve 2016/6168 - 2018/982 sayılı kararı aleyhinde asıl davada davacı-birleşen davada davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Asıl davada davacı- birleşen davada davalı vekili, müvekkiline ait faydalı model ve tasarımın davalı ürünlerinde birebir kullanıldığını ileri sürerek faydalı model ve tasarım hakkına tecavüzün tespiti, önlenmesi ile 15.000,00 TL maddi, 15.000,00 TL manevi tazminatın, kötü üretim nedeniyle 1.000,00 TL maddi tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
+Asıl davada davalı-birleşen davada davacı vekili, asıl davanın reddini savunmuş, birleşen davada ise asıl davada davacı-birleşen davada davalı adına tescilli faydalı model belgesi ile tasarımın yeni ve ayırt edici olmadığını ileri sürerek asıl davada davacı-birleşen davada davalı adına kayıtlı 2007/06047 sayılı endüstriyel tasarım ile 2009/01931 sayılı faydalı model belgesinin hükümsüzlüğüne karar verilmesini istemiştir.
+Mahkemece, asıl davanın reddine, birleşen davanın kabulü ile 2009/01931 nolu faydalı model belgesi ile 2007/06047 nolu tasarımın 3. ve 8. nolu tasarımlarının hükümsüzlüğüne dair verilen kararın taraf vekillerince temyizi üzerine karar Dairemizce onanmıştır.
+Asıl davada davacı-birleşen davada davalı vekili bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, asıl davada davacı-birleşen davada davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, asıl davada davacı-birleşen davada davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 110,20 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 389,49 TL para cezasının ayrı ayrı karar düzeltilmesini isteyen asıl davada davacı-birleşen davada davalıdan alınarak Hazine'ye gelir kaydedilmesine, 07/11/2019 tarihinde oybirliğiyle karar verildi.
