@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/7744 E. , 2019/10500 K.
+
+"İçtihat Metni"Terör örgütü propagandası yapmak suçundan sanık ... hakkında yapılan yargılama sırasında; İzmir 20. Ağır Ceza Mahkemesiyle Diyarbakır 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 20. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 5. Ağır Ceza Mahkemesinin 24/05/2019 gün ve 2019/308 E. 2019/304 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/11/2019 tarihinde oy birliğiyle karar verildi.
