@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2019/11750 E. , 2019/20187 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet, hükmün açıklanmasının geri bırakılması
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık hakkında mağdurlar ... ve ...'a yönelik kasten yaralama suçlarından verilen hükmün açıklanmasının geri bırakılmasına dair kararlara yönelik temyiz nedenlerinin incelenmesinde;
+Yargıtay Ceza Genel Kurulunun 03.02.2009 gün 2009/13-12 sayılı kararı uyarınca, sanık hakkında 5271 sayılı CMK'nin 231. maddesi gereğince verilen hükmün açıklanmasının geri bırakılması kararlarının, aynı Kanun'un 231/12. maddesi uyarınca itirazı kabil olup temyizi mümkün bulunmadığından, itiraz mercii tarafından tetkik edilmek üzere, temyizen incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+2) Sanık hakkında mağdur ...'a karşı kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik temyiz nedenlerinin incelenmesinde;
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+a) Ceza Genel Kurulunun 25.04.2017 tarih ve 2015/1167 Esas- 2017/247 Karar sayılı kararında belirtildiği üzere, sanığa ek savunma hakkı tanınmadan iddianamede gösterilmeyen 5237 sayılı TCK’nin 87/1-son maddesinin uygulanması suretiyle 5271 sayılı CMK'nin 226. maddesine muhalefet edilmesi,
+b) Mağdur ... hakkında düzenlenen Van Bölge Eğitim ve Araştırma Hastanesinin 02.04.2015 tarihli raporunda, duyularından veya organlarından birinin işlevinin sürekli zayıflamasına ya da yitirilmesine neden olup olmadığı hususunun Van Yüzüncü Yıl Üniversitesi Tıp Fakültesinden sorulmasının uygun olacağının bildirilmesi karşısında, mağdurun geçici ve kesin raporları ile yaralanmasına ilişkin tüm tıbbi evrakların en yakın Adli Tıp Şube Müdürlüğüne gönderilerek 5237 sayılı TCK'nin 86. ve 87. maddelerinde belirlenen ölçütlere göre rapor aldırılması gerektiğinin gözetilmemesi,
+c) 21.03.2011 tarihli olay yeri tespit tutanağında, sanık tarafı ile mağdur tarafının kalabalık gruplar halinde karşılıklı olarak birbirlerine taş attıkları ve birbirlerini darp ettiklerinin belirtilmesi karşısında, ilk haksız hareketin kimden kaynaklandığının şüpheye yer bırakmayacak şekilde tespit edilememesi halinde, CGK'nin 22.10.2002 tarih 2002/4-238 Esas ve 2002/367 sayılı kararı gereğince şüpheli kalan bu halin sanık lehine 5237 sayılı TCK'nin 29. maddesinde düzenlenen haksız tahrik hükümlerinin asgari oranda uygulanması gerektiğinin gözetilmemesi,
+d) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas- 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle, hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, CMUK'un 326/son maddesi gereğince ceza miktarı bakımından sanığın kazanılmış hakkının dikkate alınmasına, 07.11.2019 gününde oy birliğiyle karar verildi.
