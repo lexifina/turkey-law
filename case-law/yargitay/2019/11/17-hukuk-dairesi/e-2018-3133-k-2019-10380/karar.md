@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/3133 E. , 2019/10380 K.
+
+"İçtihat Metni"Davacılar ..., ... ile davalılar Anadolu Anonim Türk Sigorta AŞ, ... Sigorta AŞ, ..., ... aralarındaki dava hakkında İzmir 7. Asliye Hukuk Mahkemesinden verilen 24/12/2014 gün ve 2010/601-2014/595 sayılı hükmün Dairenin 06/12/2017 gün ve 2015/5739-2017/11329 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davacılar vekiuli ve davalı ... Anonim Türk Sigorta A.Ş. vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nın geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 384,00'er TL para cezasının davacılar ve davalı ... Anonim Türk Sigorta A.Ş.'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 17,70'er TL kalan red harcının karar düzeltme isteyen davacılar ve davalı ... Anonim Türk Sigorta A.Ş.'den alınmasına, 07/11/2019 tarihinde oybirliğiyle karar verildi.
