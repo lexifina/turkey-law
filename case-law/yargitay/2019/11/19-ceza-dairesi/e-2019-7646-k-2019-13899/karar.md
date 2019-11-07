@@ -1,0 +1,27 @@
+19. Ceza Dairesi 2019/7646 E. , 2019/13899 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Kanuni Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede:
+A) Sanık ... hakkında kurulan mahkumiyet hükmüne yönelik temyiz incelemesinde;
+Yükletilen suçun sanık tarafından işlendiğinin kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve Kanun’da öngörülen suç tipine uyduğu,
+Cezanın kanuni bağlamda uygulandığı,
+Anlaşılmış ve ileri sürülen başkaca temyiz nedenleri yerinde görülmediği gibi hükmü etkileyecek oranda hukuka aykırılığa da rastlanmamıştır.
+Ancak,
+Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nin 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş, katılan vekilinin temyiz nedenleri yerinde görüldüğünden, hükmün BOZULMASINA, bozma sebebi 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 322. maddesi uyarınca, yeniden yargılama yapılmasına gerek olmaksızın düzeltilebilir nitelikte bulunduğundan, hükümden TCK’nin 53. maddesinin uygulanmasına ilişkin bölümün çıkartılıp, yerine "24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı iptal kararı da gözetilerek, kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak TCK’nin 53. maddesinin uygulanmasına" ibaresinin eklenmesi suretiyle, başkaca yönleri Kanuna uygun bulunan hükmün tebliğnameye uygun olarak DÜZELTİLEREK ONANMASINA,
+B)Sanık ... hakkında kurulan mahkumiyet hükmüne yönelik temyiz incelemesinde;
+Gümrük kaçakçılığı suçlarında korunan hukuki yarar; devletin egemenlik hakkının bir kısmı olarak ortaya çıkan kendi milli sınırları dahilindeki her türlü eşya giriş ve çıkışını kontrol etme ve düzenleme yetkisinin ihlalidir. Anılan fiiller ile devletin söz edilen egemenlik hakkının ihlali ile birlikte devletin vergilendirme hakkı ve mali yararlarını da ihlal ettiği kuşkusuzdur. Verginin ise devletin kamu hizmetlerini finanse etmek için toplumu oluşturan kişilerden zorunlu olarak alınan ekonomik değerler olduğu nazara alındığında gümrük kaçakçılığı suçlarının vergi kaybına sebep olması sonucu, kamu hizmetlerinin finansmanında güçlükler doğuracağı muhakkaktır. Bu itibarla, gümrük kaçakçılığı suçlarının mağdurunun da devletin yürüttüğü kamu hizmetlerinden yararlanan bireylerden oluşan toplum olduğu cihetle;
+UYAP ortamında yapılan araştırmada sanık hakkında 10.05.2013 tarihinde işlediği aynı suç nedeniyle açılan Pınarbaşı (Kayseri) Asliye Ceza Mahkemesi'nin 2013/174 E. sayılı dosyasında verilen mahkumiyet hükmünün Dairemizce aynı gün 2019/9662 E sayılı dosya üzerinden incelenerek bozulmasına karar verilmesi karşısında;
+Anılan dava ile iş bu dava birleştirilerek, suç ve iddianame tarihleri dikkate alınıp, hukuki kesintinin iddianamenin düzenlenmesiyle gerçekleşeceği gözetilmek sureti ile, sanığın bir suç işleme kararının icrası kapsamında, değişik zamanlarda aynı mağdura karşı, aynı suçu birden fazla işleyip işlemediğinin ve hakkında TCK'nin 43/1. maddesinin uygulanması gerekip gerekmediğinin tartışılması zorunluluğu,
+Kabule göre de;
+1) Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nin 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+2) Suça konu sigaraların bandrolsüz olduğuna ilişkin tereddüt olmadığının anlaşılması karşısında; suçun sübutu ve nitelendirilmesi açısından etkisi olmadığı halde bilirkişi tayin edilerek, sanığın sebep olmadığı keşif ve bilirkişi ücretinin sanığa yükletilmesi,
+3) Dosya içerisinde bulunan 09.07.2013 tarihli tutanaktan ele geçirilen kaçak sigaraların numuneler dışındaki kısmının imha edilmiş olduğunun anlaşılmasına rağmen ele geçirilen sigaraların tamamının müsaderesine karar verilmesi,
+4) Dava konusu eşyanın müsaderesi sırasında uygulama maddesi olan TCK'nin 54/4. maddesi yerine TCK'nin 54/1. maddesinin gösterilmesi,
+Bozmayı gerektirmiş ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKMÜN, tebliğnameye aykırı olarak 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 07/11/2019 tarihinde oy birliğiyle karar verildi.
