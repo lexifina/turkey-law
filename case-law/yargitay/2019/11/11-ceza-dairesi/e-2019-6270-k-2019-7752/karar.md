@@ -1,0 +1,24 @@
+11. Ceza Dairesi 2019/6270 E. , 2019/7752 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Mahkumiyet
+
+“2009 takvim yılında sahte fatura düzenleme” suçuna ilişkin Mahkeme tarafından ayrıca hüküm kurulması mümkün görülmüştür.
+A) “2008 takvim yılında sahte fatura düzenleme” suçundan kurulan hükme yönelik sanık müdafiinin temyiz talebinin incelenmesi:
+Aynı takvim yılına ait birden fazla fatura düzenlenmesi hâlinde zincirleme suç hükümlerinin uygulanması gerektiği dikkate alınarak, sanık hakkında TCK'nin 43. maddesinin 1. fıkrasının uygulanması gerektiğinin gözetilmemesi isabetsizliği aleyhe temyiz bulunmadığından bozma nedeni sayılmamıştır.
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+1- Hüküm fıkrasında uygulama maddesi olarak 213 sayılı Kanun’un 359/b maddesi yerine, 352/b-1 maddesi yazılması,
+2- Kabule göre; 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın, Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140-2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususta 1412 sayılı CMUK'nin 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından “352/b-1” ibaresinin çıkartılması ve yerine “359/b” ibaresinin yazılması, 5237 sayılı TCK'nin 53. maddesinin uygulanması ile ilgili bölümün hüküm fıkrasından çıkarılması ve yerine “Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140-2015/85 sayılı iptal kararından sonra oluşan duruma göre, sanık hakkında, 5237 sayılı TCK'nin 53. maddesinin 1. ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına” ibaresinin yazılması suretiyle eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+B) “2006 takvim yılında sahte fatura düzenleme” suçundan kurulan hükme yönelik sanık müdafiinin temyiz talebinin incelenmesi:
+5271 sayılı CMK'nin 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamade açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı; sanık hakkında, “2006 takvim yılında sahte fatura düzenleme” suçundan açılmış bir dava bulunmadığı gözetilmeden, iddianame dışına çıkılarak “2006 takvim yılında sahte fatura düzenleme” suçundan hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA,
+C) “2007 takvim yılında sahte fatura düzenleme” suçundan kurulan hükme yönelik sanık müdafiinin temyiz talebinin incelenmesi:
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+1- 213 sayılı Vergi Usul Kanunu’nun 4369 sayılı Kanun ile değişik 359/b-1. maddesinde onsekiz aydan üç yıla kadar hapis cezası; aynı suçun düzenlendiği ve suç tarihinden sonra 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Kanun'un 276. maddesi ile değişik 213 sayılı Vergi Usul Kanunu’nun 359/b maddesinde ise üç yıldan beş yıla kadar hapis cezası öngörülmesi karşısında, 2007 takvim yılında sahte fatura düzenleme suçunun cezasının alt sınırının 18 ay hapis olduğu gözetilmeden ve temel cezanın teşdiden uygulandığına ilişkin bir gerekçe de gösterilmeden, temel cezanın 3 yıl hapis cezası olarak belirlenmesi suretiyle fazla ceza tayini,
+2- Kabule göre;
+a) Hüküm fıkrasında uygulama maddesi olarak 213 sayılı Kanun’un 359/b-1 maddesi yerine, 352/b-1 maddesi yazılması,
+b) Aynı takvim yılına ait birden fazla fatura düzenlenmesi hâlinde zincirleme suç hükümlerinin uygulanması gerektiği dikkate alınarak, sanık hakkında TCK'nin 43. maddesinin 1. fıkrasının uygulanması gerektiğinin gözetilmemesi,
+c) 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın, Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140-2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, kazanılmış hakkın saklı tutulmasına, 07.11.2019 tarihinde oy birliği ile karar verildi.
