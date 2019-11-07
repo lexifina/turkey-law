@@ -1,0 +1,13 @@
+5. Ceza Dairesi 2015/7899 E. , 2019/10466 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+CMK'nın 216/3. maddesindeki "hükümden önce son söz hazır bulunan sanığa verilir" hükmü uyarınca hazır bulunmayan sanık yerine, sanık müdafine son sözün verilmediğine dair bozma isteyen düşünceye iştirak edilmemiş, yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Yargıtay Ceza Genel Kurulunun 03/06/2008 tarihli ve 2008/149-163, 13/11/2007 tarihli ve 2007/171-235 sayılı Kararlarında da belirtildiği üzere, hükmün açıklanmasının geri bırakılmasına karar verilip verilmeyeceğinin CMK’nın 231/5-6. maddesindeki şartlar gözetilmek suretiyle seçenek yaptırımlara çevirme ve erteleme gibi diğer kişiselleştirme nedenlerinden önce hakim tarafından değerlendirilmesinin zorunlu olduğu ve 6545 sayılı Yasa ile yapılan değişiklikten önceki hükmün açıklanmasının geri bırakılmasına ilişkin kararların niteliği gereği yasal engel teşkil etmeyeceği gözetilerek, daha önce kasıtlı bir suçtan mahkumiyeti bulunmayan sanığın kişilik özellikleri ve duruşmadaki tutum ve davranışları irdelenerek yeniden suç işleyip işlemeyeceği hususunda ulaşılacak kanaate göre hükmün açıklanmasının geri bırakılmasının gerekip gerekmediğine karar verilmesi gerekirken “Sanığın sabıkalı kişiliği göz önünde bulundurularak CMK 231. maddesinin uygulanmasına yer olmadığına" şeklindeki yasal ve yeterli olmayan gerekçeyle anılan hükmün uygulanmasına yer olmadığına karar verilmesi,
+Yüklenen suçu TCK'nın 53/1-a maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği kabul edilen ve adli para cezası ile cezalandırılmasına karar verilen sanık hakkında, aynı Kanunun 53/5. maddesi gereğince, ayrıca, hükümde belirtilen gün sayısının yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi,
+28/06/2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasanın 81. maddesi ile değişik 5275 sayılı Kanunun 106/3. maddesindeki düzenlemeye aykırı olarak infaz yetkisini kısıtlayacak şekilde ödenmeyen adli para cezasının hapse çevrilmesine karar verilmesi,
+Kanuna aykırı, sanık müdafin temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321 ve 326/son maddeleri uyarınca hükmün BOZULMASINA 07/11/2019 tarihinde oy birliğiyle karar verildi.
