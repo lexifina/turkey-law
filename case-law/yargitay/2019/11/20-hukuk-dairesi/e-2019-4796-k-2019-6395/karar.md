@@ -1,0 +1,9 @@
+20. Hukuk Dairesi 2019/4796 E. , 2019/6395 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+Taraflar arasındaki davada .... 6. Sulh Hukuk ve ... 9 Sulh Hukuk Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, murisin taşınır ve taşınmaz malları üzerindeki ortaklığın giderilmesine karar verilmesi istemine ilişkindir.
+9. Sulh Hukuk Mahkemesince, ortaklığın giderilmesi istenilen taşınmazlardan birinin..... mahallesinde bulunduğu gerekçesiyle tefrik ve mahkemenin yetkisizliğine karar verilmiştir.... 6. Sulh Hukuk Mahkemesi ise birden fazla taşınmazın aynına ilişkin davanın, taşınmazlardan birinin bulunduğu yer mahkemesinde açılabileceği gerekçesiyle yetkisizlik kararı vermiştir.
+Taşınmazın aynından doğan davalarda yetki başlıklı 6100 sayılı HMK'nın 12. maddesinin birinci fıkrasında "Taşınmaz üzerindeki ayni hakka ilişkin veya ayni hak sahipliğinde değişikliğe yol açabilecek davalar ile taşınmazın zilyetliğine yahut alıkoyma hakkına ilişkin davalarda, taşınmazın bulunduğu yer mahkemesi kesin yetkilidir", üçüncü fıkrasında "bu davalar, birden fazla taşınmaza ilişkin ise, taşınmazlardan birinin bulunduğu yerde, diğerleri hakkında da dava açılabilir” hükmüne yer verilmiştir. Bu madde gereğince davanın ilk açıldığı ..... dava konusu ..... 394 ada, 111 parsel 23 numaralı daire,..... mevkii, 1636 ada 15 parsel sayılı, ...... mevkii 2508 pafta 213 ada 8 numaralı daire yönünden yetkili olmakla dava konusu edilen diğer taşınmazlar için de yetkili olacaktır. Bu durumda uyuşmazlığın .......Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ:Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 21 ve 22. maddeleri gereğince ....... 9. Sulh Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 07/11/2019 tarihinde oy birliğiyle karar verildi.
