@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/28491 E. , 2019/11327 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : CMK'nun 223/2-e maddesi uyarınca ayrı ayrı beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan, sanıkların beraatlerine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Sanıkların, suç tarihi itibari ile yetkilisi olduğu ... Vinç Sanayi Limited Şti. ile katılan şirket arasında iki adet vinç yapımı ve montajı konusunda sözleşme yapıldığı, kullanılacak levha saçların 22/08/2008 ve 26/08/2008 tarihlerinde toplam 574.100 kg olarak katılan şirket tarafından sanıklara teslim edildiği, uzun süre işe hiç başlanılmaması nedeniyle katılan şirket tarafından sözleşme feshedilerek sanıklara teslim edilen levha sacın 395.376 kilogramı kadarının müşteki şirket tarafından geri alındığı; ancak yapılan ihtara rağmen kalan 178.724 kg levha sacın katılan şirkete iade edilmediği, bu surette sanıkların hizmet nedeniyle güveni kötüye kullanma suçunu işledikleri iddia olunan somut olayda,
+Sanıkların aşamalarda değişmeyen inkara yönelik savunmaları, katılan beyanları, taraflar arasında devam eden hukuk dava dosyalarının da bulunduğu göz önüne alındığında, taraflar arasında sözleşme hükümlerinin yerine getirilmemesinden kaynaklı hukuki ihtilaf bulunduğu, sanıkların atılı suçtan mahkumiyetlerine yeterli kesin, inandırıcı ve her türlü kuşkudan arındırılmış delil elde edilemediği, yüklenen suçun sanıklar tarafından işlendiği sabit olmadığı gerekçelerine dayanan mahkemenin beraat hükmünde bir isabetsizlik görülmemiş olup, esasa etkili görülmediğinden tebliğnamede bozma isteyen görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin eksik araştırma ile hüküm kurulduğu ve atılı eylemin sabit olduğuna yönelik temyiz itirazlarının reddiyle, hükümlerinp ONANMASINA, 07/11/2019 tarihinde oybirliğiyle karar verildi.
