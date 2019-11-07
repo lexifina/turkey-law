@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2018/3195 E. , 2019/10385 K.
+
+"İçtihat Metni"Asıl davada davacı ..., birleşen davalarda davacılar ... ile asıl ve birleşen davalarda davalılar ..., ..., ... aralarındaki dava hakkında İzmir 2. Asliye Hukuk Mahkemesinden verilen 10.01.2017 gün ve 2016/189-2017/11 (Birleşen 8. Asl. Huk. Mah. 2007/122 Esas, Birleşen 4. Asl. Huk. Mah. 2007/355 Esas, Birleşen 9. Asl. Huk. Mah. 2007/155 Esas, Birleşen 11.Sulh Huk. Mah. 2007/1323 Esas sayılı dosyaları) sayılı hükmün Dairenin 13.02.2018 gün ve 2017/2839-2018/882 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davacılar vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Birleşen 11. Sulh Hukuk Mahkemesinin 2007/1323 Esas sayılı dosyası yönünden HUMK'nın 440/III. maddesi uyarınca Sulh Hukuk Mahkemesi kararları ile ilgili olarak karar düzeltme başvurusunda bulunulamayacağı dikkate alınarak,
+Diğer dosyalar yönünden;
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 384,00 TL para cezasının davacılardan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 17,70 TL kalan red harcının karar düzeltme isteyen davacılardan alınmasına 07/11/2019 tarihinde oybirliğiyle karar verildi.
