@@ -1,0 +1,11 @@
+20. Ceza Dairesi 2018/3375 E. , 2019/5993 K.
+
+"İçtihat Metni"Mahkeme : İSTANBUL Bölge Adliye Mahkemesi 4. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : 1-Bakırköy 8. Ağır Ceza Mahkemesinin 08/11/2016 tarih, 2016/227 E. 2016/318 K. sayılı mahkûmiyet hükmü
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edenin sıfatı, başvurusunun süresi, kararın niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler dikkate alınarak, CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri ile sanık müdafiinin temyiz dilekçesinde belirttiği temyiz sebeplerinin hükümlerin hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Sanığın adli sicil kaydında yer alan ve tekerrüre esas alınan hükümlülüğün “kullanmak için uyuşturucu madde bulundurma” suçuna ilişkin olduğu, 6545 sayılı Kanunla getirilen TCK'nın 191. maddesindeki değişiklikler ile koşullarının oluşması durumunda, "hükmün açıklanmasının geri bırakılması" ve “davanın düşmesi” seçeneklerine de yer verilmesi nedeniyle, tekerrüre esas alınan ilamla ilgili olarak yasal değişiklik sonrası bir uyarlama işlemi yapılıp yapılmadığının araştırılması, yapılmamışsa uyarlama yargılaması yapıldıktan sonra sonucuna göre tekerrür hükümlerinin uygulanıp uygulanmayacağı hususunun infaz aşamasında gözetilmesi mümkün görülmüştür.
+Sanık hakkında uyuşturucu madde ticareti yapma suçundan kurulan mahkumiyet hükmüne yönelik istinaf talebinin esastan reddine dair İstanbul Bölge Adliye Mahkemesi 4. Ceza Dairesinin kararı hukuka uygun bulunduğundan, sanık müdafiinin temyiz istemleri yerinde görülmediğinden CMK'nın 302/1. maddesi uyarınca temyiz istemlerinin ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre dikkate alınarak sanık hakkındaki tahliye talebinin reddine, 28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Bakırköy 8. Ağır Ceza Mahkemesine, kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 4. Ceza Dairesi'ne gönderilmesine, 07/11/2019 tarihinde oybirliğiyle karar verildi.
