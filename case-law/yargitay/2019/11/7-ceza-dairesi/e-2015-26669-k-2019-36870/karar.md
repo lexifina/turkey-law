@@ -1,0 +1,18 @@
+7. Ceza Dairesi 2015/26669 E. , 2019/36870 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1. Açılan kamu davasına katılma ve hükmü temyize hakkı bulunan Tütün ve Alkol Piyasası Düzenleme Kurumu'na duruşma gününü bildirir davetiye tebliğ edilip, katılma imkanı tanınmadan, yokluğunda yargılamaya devamla yazılı şekilde hüküm kurulması,
+2. Sanığın eyleminin 4733 sayılı Yasaya muhalefet suçunu oluşturduğu ve anılan Yasanın 8/4. fıkrası gereğince cezalandırılması gerektiği halde yazılı şekilde 5607 sayılı Yasanın 3/5. maddesine aykırılıktan hüküm kurulması,
+3. CMK'nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesine engel adli sicil kayıtları olmayan sanığın savunmasında, hükmün açıklanmasının geri bırakılmasına karar verilmesini talep ettiği ve karar yerinde 5271 sayılı CMK'nun 231/6-(b) bendinde düzenlenen sübjektif şarta ilişkin bir değerlendirme de yapılmadığı nazara alınarak; dava konusu eşya için kaçak eşyaya mahsus tespit varakası düzenlettirilmesinin ardından eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler miktarın kamu zararı olduğunun sanığa bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanunu'nun 231/9. madde ve fıkrası da gözetilerek bir karar verilmesi gerekirken "Sanığın geçmişteki hali sabıkalı oluşu atılı suçu işleyiş şekline ve özelliğine binaen hakkında CMK'nun 231. maddelerinin lehine uygulanmasına takdiren yer olmadığına" şeklindeki yasal olmayan gerekçeyle sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+4. Gün adli para cezası, paraya çevrilirken yasa maddesi gösterilmediği gibi, temel gün adli para cezası tayin edilip, artırım ve indirim nedenleri uygulandıktan sonra gün adli para cezasının paraya çevrilmesi gerektiği kuralının gözetilmemesi,
+5. Sanık hakkında takdiri indirim uygulanırken uygulama maddesi olarak TCK'nun 62/1. madde ve fıkrası yerine TCK'nun 62. maddesinin gösterilmesi suretiyle CMK'nun 232/6. maddesine muhalefet edilmesi,
+6. Sanık hakkında verilen kısa süreli hapis cezasının gün adli para cezasına çevrilmesi sırasında uygulama maddesi olan TCK'nun 50/1-a maddesinin gösterilmemesi,
+7. 5237 sayılı TCK'nun 51. maddesi gereğince yalnızca hapis cezasının ertelenebileceği, adli para cezasının ertelenemeyeceği gözetilmeden, sanık hakkında hükmolunan adli para cezalarının ertelenmesine karar verilmesi,
+8. Suça konu kaçak sigaraların 5607 sayılı Yasanın 13/1. maddesi delaleti ile TCK'nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerekirken, yazılı şekilde TCK'nun 54/1. maddesi uyarınca müsaderesine karar verilmesi,
+9. Suçtan doğrudan zarar görmeyen ve katılma hakkı bulunmayan Gümrük İdaresi'nin davaya katılan olarak kabul edilip lehine dilekçe yazım ücretine hükmolunması,
+10. 5271 sayılı CMK'nun 324/4. maddesi uyarınca Devlete ait yargılama giderlerinin 21/07/1953 tarihli ve 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunu’nun 106. maddesindeki terkin edilmesi gereken tutarlardan (20,00 TL dahil) az olması halinde, bu giderin Devlet Hazinesine yüklenmesine karar verilmesi gerekirken, 18,00 TL tutarındaki yargılama giderinin sanıktan tahsiline karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, sonuç cezada sanığın kazanılmış hakkının saklı tutulmasına, 07/11/2019 tarihinde oy birliğiyle karar verildi.
