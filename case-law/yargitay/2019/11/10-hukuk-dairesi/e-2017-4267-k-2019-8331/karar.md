@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/4267 E. , 2019/8331 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-... adına Av. ... 2-... Renkstar Tekstil Turizm Gıda İth. İhr. San. Tic. Ltd. Şti. adına Av. ... arasındaki dava hakkında... İş Mahkemesinden verilen 12/01/2017 günlü ve 2015/86 E. - 2017/10 K. sayılı karara karşı davalılardan ... Tekstil Turizm Gıda İth. İhr. San. Tic. Ltd. Şti. avukatı tarafından istinaf yoluna başvurulması üzerine... Bölge Adliye Mahkemesi 6. Hukuk Dairesinin 12/04/2017 gün ve 2017/341 E. - 2017/366 K. sayılı hükmü ile istinaf isteminin esastan reddine ilişkin kararın temyizen incelenmesi davalılardan ...Tekstil Turizm Gıda İth. İhr. San. Tic. Ltd. Şti. avukatı tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+05.09.1996 doğumlu davacı ...'ın talebine konu çalışma döneminde (11.02.2012 - 21.03.2013) öğrencilik durumunun denetlenebilmesi için, eğitim-öğretimine ilişkin kayıt ve belgelerin ilçe Milli Eğitim Müdürlüğünden celbi ile dosyaya eklendikten sonra dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 07/11/2019 gününde oybirliğiyle karar verildi.
