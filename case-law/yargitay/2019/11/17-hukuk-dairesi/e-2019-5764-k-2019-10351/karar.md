@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2019/5764 E. , 2019/10351 K.
+
+"İçtihat Metni" Asıl dava davacıları ..., ..., ..., ..., birleşen dava davacıları ... mirasçıları ..., ..., ... ile asıl dava davalıları ..., ..., Sağlık Bakanlığı, birleşen dava davalıları Sağlık Bakanlığı, ... aralarındaki dava hakkında İstanbul Anadolu 16. Asliye Hukuk Mahkemesi’nden verilen 26/02/2015 gün ve 2014/325-2015/95 sayılı kararın Dairemiz’in 07/11/2018 gün ve 2015/17555-2018/10266 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde asıl-birleşen dava davalısı Sağlık Bakanlığı vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+6100 sayılı HMK'nun geçici 3/2. maddesi delaletiyle 1086 sayılı HUMK'nun 440/III-1 maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2018 tarihinden itibaren 15.910 TL olarak belirlenmiştir.
+Mahkemece asıl davada 1.000,00 TL maddi, 300,00 TL manevi, birleşen davada 3.324,04 TL maddi tazminata hükmedilmiştir. Dairemizin onama ilam tarihi dikkate alındığında, asıl-birleşen dava davalısı Sağlık Bakanlığı vekilinin karar düzeltme dilekçesinin maddi ve manevi tazminat yönünden ayrı ayrı miktar itibariyle REDDİNE 07/11/2019 tarihinde oybirliğiyle karar verildi.
