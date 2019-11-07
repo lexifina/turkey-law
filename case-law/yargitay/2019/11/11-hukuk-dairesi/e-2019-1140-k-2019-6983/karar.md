@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2019/1140 E. , 2019/6983 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+.
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasındaki itirazın iptali davasından dolayı mahkemece verilen yukarıda tarih ve numarası yazılı olup davanın kısmen kabulüne yönelik hükmün davalılar vekilince temyizi üzerine onanmasına ilişkin Dairemizin 18.12.2018 gün ve 2017/2087 - 2018/8023 sayılı kararının düzeltilmesi davalılardan ... vekili tarafından istenilmiş olmakla, dava dosyası mahallinden Dairemize gönderilmiş olup, bu aşamada karar düzeltme isteminde bulunan davalı ... ve diğer davalı ... vekili Av. ... tarafından elden verilen dilekçe ile karar düzeltme isteminden vazgeçildiğinin bildirildiği, saniyen davalı gerçek kişilerin de 30.09.2019 havale tarihli ve ortak imzalı dilekçeleriyle aynı yönde feragat beyanında bulundukları gözlenmiş olmakla dosya re'sen ele alındı, gereği görüşülüp düşünüldü.
+1- Dairemizin onama kararına karşı davalılardan sadece ... tarafından karar düzeltme isteminde bulunulmuştur. Diğer davalı bakımından, süresinde karar düzeltme isteminde bulunulmaması nedeniyle Dairemizin onama ilamı ve buna bağlı olarak mahkemece verilen davanın kısmen kabulüne ilişkin karar kesinleşmiştir. Bu durumda, davalı ...’un gerek bizzat ve gerekse de vekili marifetiyle karar düzeltme isteminden feragati ile ilgili bir karar verilmesine gerek görülmemiştir.
+2- Davalı ... vekilinin incelenen vekaletnamesinde HMK’nın 74. maddesinde açıkça belirtildiği üzere, zaman itibariyle uygulanması gereken HUMK çerçevesinde bir kanunyolu niteliğindeki karar düzeltme isteminden feragate ilişkin özel bir yetkiyi içermediği anlaşılmış olup söz konusu feragat beyanının hukuken sonuç doğurması değildir. Ancak, davalı asil ...’nın 30.9.2019 tarihli dilekçesinde açıkça karar düzeltme isteğinden feragat ettiğini beyan ettiği gözlenmiş olup bu beyanın usulen tevsik olunmakla HMK’nın 307 vd. maddeleri uyarınca sonuç doğurucu mahiyette olduğu anlaşıldığından davalı ...’nın karar düzeltme isteminin vazgeçme nedeniyle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenle, davalılardan ...’un karar düzeltme isteminden vazgeçmesi ile ilgili bir karar verilmesine yer olmadığına, (2) numaralı bentte açıklanan nedenlerle, davalı ...’nın karar düzeltme isteminin vazgeçme nedeniyle REDDİNE, ödediği temyiz peşin, temyiz ilam ve karar düzeltme harçlarının istekleri halinde karar düzeltme isteyen davalı ... ve davalı ...'a iadesine, 07/11/2019 tarihinde oybirliğiyle karar verildi.
