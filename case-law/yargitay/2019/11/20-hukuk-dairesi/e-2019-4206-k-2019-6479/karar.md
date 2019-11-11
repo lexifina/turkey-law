@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2019/4206 E. , 2019/6479 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ..... köyü 152 ada 55 parsel sayılı taşınmaz 3403 m2 yüzölçümü ve tarla vasfı ile ... ve arkadaşları adına paylı olarak tespit edilmiştir.
+Davacı Hazine; taşınmazın kayıp ve yitik kişilerden Hazineye kalan Devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasıyla ...... Kadastro Mahkemesine dava açmış ancak askı ilan süresi içinde dava açılmadığı gerekçesiyle ..... Kadastro Mahkemesince verilen görevsizlik kararı üzerine davacı yanın başvurusu ile dosya sulh hukuk mahkemesine gönderilmiş, sulh hukuk mahkemesince davanın 30 günlük askı ilan süresi içinde açıldığı gerekçesi ile karşı görevsizlik kararı verilmiş, merci tayini için Daireye gelen dosya hakkında Dairenin 23/05/2013 tarih, 2013/575- 5975 sayılı kararı ile davanın 30 günlük askı ilan süresi içinde açılması sebebi ile kadastro mahkemesinin görevli olduğuna karar verilmiş,
+Kadastro mahkemesince yapılan yargılama sonucu davacı Hazinenin davasının kabulü ile dava konusu 152 ada 55 parsel sayılı taşınmazın kadastro tespitinin iptali ile orman vasfıyla Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı Hazine vekili tarafından taşınmazın orman vasfında olmadığı ham toprak vasfı ile tescil edilmesi gerektiği iddiası ile temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 sayılı Kanunun 4. maddesi hükmüne göre yapılarak 27/08/2008 ila 25/09/2008 tarihleri arasında sonuçları ilan edilerek kesinleşmiş ve çekişmeli parsel orman alanı dışında bırakılmıştır
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA Harçlar Kanununun değişik 13/j maddesi gereğince Hazineden harç alınmasına yer olmadığına 11/11/2019
+gününde oy birliği ile karar verildi.
