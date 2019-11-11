@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2018/6586 E. , 2019/8420 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ... adına Av ... arasındaki dava hakkkında ...İş Mahkemesince verilen 26.9.2017 gün ve 2015/265E. - 2017/476 K. sayılı hükmün davacı Kurum avukatı tarafından istinaf edilmesi üzerine ... Bölge Adliye Mahkemesi 10. Hukuk Dairesince verilen 2018/492 E. - 2018/1409 K. sayılı istinaf isteminin esastan reddine dair verilen kararın temyizen incelenmesi davacı avukatı tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+Dava itirazın iptali istemine ilişkin olup, yersiz sağlık karnesi kullanımı nedeniyle davalıya karşı açılan icra takibine vaki itirazın iptali istenmektedir. Mahkeme tarafından davanın reddine karar verilmiş ise de, dava konusu ve tarafları aynı olan ... 8. İş Mahkemesinin 2015/669 esas ve 2017/306 K sayılı dosyası bulunduğu Uyap sorgusundan belirlendiğinden ... 8 İş Mahkemesinin esas numarası belirtilen dava dosyasının celp edilerek iş bu dava dosyası arasına eklendikten sonra gönderilmek üzere, dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 11.11.2019 gününde oybirliğiyle karar verildi.
