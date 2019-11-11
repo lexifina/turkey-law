@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2019/4522 E. , 2019/14108 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü;
+Kovuşturma aşamasında şikayetten vazgeçen mağdur ...'ın gerekçeli karar başlığında şikayetçi olarak yazılması, mahallinde düzeltilebilir hata olduğundan, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve Yasa'ya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+Sanık hakkında 2. defa tekerrür hükümlerinin uygulanması için her iki suçun da suç tarihlerinin 08/07/2005'ten sonra olması gerektiği, sanık hakkında daha önceden tekerrür hükümlerinin uygulanmasına esas teşkil eden Çanakkale ... Asliye Ceza Mahkemesinin 08/10/2007 tarih ... Karar sayılı ilamındaki suç tarihinin 31/05/2002 olması sebebiyle ikinci kez mükerrir hükümlerinin uygulanamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...'ın temyiz talebi bu bakımdan yerinde görüldüğünden, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8/1. maddesi göndermesiyle 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından "Sanığın... 1. Asliye Ceza Mahkemesinin 03/02/2015 tarih, .... karar sayılı ilamı ile 5 ay hapis cezası ile cezalandırılması nedeniyle 2.kez mükerrir olduğu anlaşıldığından, 2. kez mükerrir sanık hakkında verilen cezanın TCK 58/6 maddesi gereğince 2. kez mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına" cümlesinin çıkarılarak yerine "Sanığın... 1. Asliye Ceza Mahkemesinin 03/02/2015 tarih, ... Karar sayılı ilamı ile 5 ay hapis cezası ile cezalandırılması nedeniyle mükerrir olduğu anlaşıldığından, mükerrir sanık hakkında verilen cezanın 5237 sayılı TCK'nun 58/6 maddesi gereğince MÜKERRİRLERE ÖZGÜ İNFAZ REJİMİNE GÖRE ÇEKTİRİLMESİNE ve cezanın infazından sonra denetimli serbestlik tedbirinin UYGULANMASINA" cümlesinin eklenmesi suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 11/11/2019 tarihinde oy birliğiyle karar verildi.
