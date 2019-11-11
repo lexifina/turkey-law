@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2017/2917 E. , 2019/10429 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacı vekili, 20.04.2012 tarihinde, müvekkili şirkete ait olup kiralama suretiyle (Rent a car) kullanılan ... plakalı aracın seyir halinde iken, davalının ... plakalı aracı ile yol kontrolünü yapmadan yolun karşısına geçmek isterken müvekkiline ait araca çarparak hasar verdiğini, İzmir 13. Asliye Hukuk Mahkemesinde 2012/41 D.İş sayısı ile tespit yaptırdıklarını ve hasar bedelinin ödenmemesi üzerine davalılar aleyhine icra takibi başlattıklarını, takipten sonra davalı ... tarafından 8.360,00 TL, davalı ... tarafından ise kazanç kaybı için 1.350,00 TL ödeme yapıldığını belirterek davalıların icra takibine yaptıkları kısmi itirazın iptali ile takibin 16.302,00 TL yönünden devamına ve icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
+Davalılar vekilleri; davanın reddini savunmuştur.
+Mahkemece, Yargıtay 17.Hukuk Dairesi'nin 10.11.2015 tarih ve 2015/2637 Esas 2015/11920 Karar sayılı bozma ilamına uyularak yapılan yargılama sonunda, davanın kısmen kabulü ile davalıların İzmir 7.İcra Müdürlüğü'nün 2012/8464 sayılı dosyasındaki itirazlarının 3.970,00 TL üzerinden iptali ile takibin devamına, davalı ... tarafından 30.12.2014 tarihinde yapılan 6.054,00 TL'lik ödemenin icra müdürlüğünce nazara alınmasına, karar verilmiş; hüküm, davalı ... vekili tarafından süresi içerisinde temyiz edilmiştir.
+Dosya içeriğine, bozmaya uygun karar verilmiş olmasına, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve bozma ile kesinleşen yönlere ilişkin inceleme yapılmasının mümkün olmamasına göre; davalı ... vekilinin tüm temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 271,19 TL onama harcının temyiz eden davalı ...'den alınmasına, 11/11/2019 gününde oybirliğiyle karar verildi.
