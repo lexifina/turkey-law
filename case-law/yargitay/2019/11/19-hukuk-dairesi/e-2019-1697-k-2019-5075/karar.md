@@ -1,0 +1,6 @@
+19. Hukuk Dairesi 2019/1697 E. , 2019/5075 K.
+
+"İçtihat Metni"
+Davacı Yapı Kredi Bankası A.Ş. vekili Av. ... ile davalı ... arasında görülen itirazın iptali davası hakkında Bursa 3. Tüketici Mahkemesi'nden verilen 2015/249 esas, 2015/833 karar sayılı ve 16.09.2015 tarihli hükmün davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Dairemizin 11.03.2019 tarih 2018/4011 esas 2019/1520 sayılı geri çevirme kararında önceki geri çevirme kararıyla dosyaya yanlış icra dosyasının gönderildiği, davaya konu Bursa 10. İcra Müdürlüğü’nün 2014/8461 esas sayılı dosyasının aslının ya da onaylı örneğinin gönderilmesi istenmişse de, mahkemece söz konusu dosya yerine aynı icra müdürlüğünün 2014/8464 esas sayılı dosyasının gönderildiği anlaşılmış olup, mahkemece ihmal sonucu iki kez dosyanın geri çevrilmesine yol açıldığı ve dosyanın sürüncemede bırakıldığı, bu durumun hukuki ve cezai sorumluluk gerektirdiği göz önünde bulundurularak ve üzerinde titizlikle durularak davaya konu Bursa 10. İcra Müdürlüğü’nün 2014/8461 esas sayılı dosyasının aslının veya onaylı örneğinin gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 11/11/2019 gününde oybirliğiyle karar verildi.
