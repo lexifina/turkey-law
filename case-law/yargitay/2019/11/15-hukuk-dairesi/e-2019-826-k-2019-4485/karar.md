@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/826 E. , 2019/4485 K.
+
+"İçtihat Metni"Davacı...A.Ş. ile davalı ... ve ... San. Tic. Ltd. Şti., birleşen 2014/1162 Esas sayılı davada .... ve ... San. Tic. Ltd. Şti. ile davalı ... Eğitim Hiz. Tur. İşlet. A.Ş. arasındaki davadan dolayı ... 3. Asliye Ticaret Mahkemesince verilen 02.10.2014 gün ve 2012/438-2016/211 sayılı hükmü onayan Dairemizin 20.11.2018 gün ve 2017/412-2018/4571 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezasının karar düzeltme isteyen davacı-birleşen dosya davalısına, 384,00 TL para cezasının karar düzeltme isteyen davalı-birleşen dosya davacısına yükletilmesine, 11.11.2019 gününde oybirliğiyle karar verildi.
