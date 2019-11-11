@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2017/9222 E. , 2019/11416 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : 1-Dolandırıcılık suçundan beraat, 2-TCK'nın 204/1, 62, 53, 51. maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın beraatine, resmi belgede sahtecilik suçundan sanığın beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, keşidecisi müşteki ... tarafından imzalanmamış olan 5.000 TL bedelli çeki daha önce bankadan aldığı kredi borcuna mahsup edilmek üzere Fortisbank/Eskişehir Şubesi’ne verdiği, çekin karşılıksız çıkması üzerine yapılan yargılama sonucu keşideci imzasının müşteki ...’in eli ürünü olmadığının belirlendiği, bu şekilde sanığın nitelikli dolandırıcılığa teşebbüs ve resmi belgede sahtecilik suçunu işlediği iddia edilen olayda;
+1-Resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmüne yönelik katılan vekilinin temyiz itirazlarının incelenmesinde,
+Sanığa yüklenen resmi belgede sahtecilik suçunun gerektirdiği cezanın miktar ve nev’i nazara alınarak, 28/08/2006 olan suç tarihinden temyiz inceleme tarihine kadar, 5237 sayılı TCK’nın 66/1-e ve 67/4. maddelerinde öngörülen 12 yıllık dava zamanaşımının dolduğu anlaşıldığından; 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca hükmün BOZULMASINA; ancak, bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı kanunun 322. maddesinin verdiği yetkiye dayanılarak 5271 sayılı CMK’nın 223/8. maddesi gereğince sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE,
+2-Nitelikli dolandırıcılık suçundan kurulan beraat hükmüne yönelik katılan vekilinin temyiz itirazlarının incelenmesinde,
+Sanık savunmaları, müşteki beyanları, kredi sözleşmesi, ekspertiz ve bilirkişi raporu ile dosya kapsamına göre; suça konu çekin katılan bankaya önceden doğan borç nedeni ile verildiği anlaşıldığından, ayrıntıları Yargıtay Ceza Genel Kurulu'nun 03/03/1998 gün ve 6/8–69 sayılı kararında açıklandığı üzere, önceden doğmuş bir borç için hileli davranışlarda bulunulması halinde, zarar veya borç kandırıcı nitelikte davranışlar sonucu doğmayacağından, dolandırıcılık suçunun unsurları itibariyle oluşmayacağının belirtilmesi karşısında, nitelikli dolandırıcılık suçunun unsurlarının oluşmadığı gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin herhangi bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün ONANMASINA, 11/11/2019 tarihinde oybirliğiyle karar verildi.
