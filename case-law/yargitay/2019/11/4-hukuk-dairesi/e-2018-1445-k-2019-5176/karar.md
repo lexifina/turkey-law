@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2018/1445 E. , 2019/5176 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 14/06/2013 gününde verilen dilekçe ile trafik kazası sonucu yaralanma nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 10/06/2016 günlü kararın Yargıtayca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazlarına gelince:
+Dava, trafik kazası sonucu yaralanma nedeniyle maddi ve manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Davacı, dava dilekçesinde hükmedilecek tazminata faiz yürütülmesi isteminde bulunmadığı halde mahkemece, olay tarihinden itibaren faiz yürütülmesine karar verilmiştir. 6100 sayılı Hukuk Muhakemeleri Kanununun "Taleple Bağlılık" başlıklı 26.maddesinin 1. fıkrasına göre hâkim, tarafların talep sonuçlarıyla bağlıdır; ondan fazlasına veya başka bir şeye karar veremez. Bu nedenle mahkemece talep aşılarak olay tarihinden itibaren faize hükmedilmiş olması doğru değildir. Ne var ki belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, 6217 sayılı Kanun'un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 438/7. maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz edilen kararın, yukarıda (2) no'lu bentte açıklanan nedenle hüküm fıkrasının 1. ve 2 bentlerinde yer alan "kabul edilen kısma olay tarihinden itibaren yasal faiz yürütülmesine" ibarelerinin çıkarılmasına, davalının diğer temyiz itirazlarının (1) no'lu bentte gösterilen nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 11/11/2019 gününde oy birliğiyle karar verildi.
