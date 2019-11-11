@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2019/2953 E. , 2019/11397 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK 157/1, 62, 52, 53, 58. maddeleri gereği mahkumiyet,
+
+Bozma sonrası, dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılanın yürüyemeyen ve konuşamayan engelli oğlunun olduğu, tedavisi için Çapa Tıp Fakültesi'ne gittiği bir gün hastanede tanıştığı bir bayanın televizyonda bir doktorun benzer hastaları iyileştirdiğini gördüğünü söylemesi üzerine sanığı televizyonda izlediği, daha sonra oğlunu alıp sanığın muayenehanesine götürdüğü, muayene sonunda sanığın "oğlunu hem konuşturacağım, hem de yürüteceğim, 4 ay sonra senin oğlunu sapasağlam yaparım" diyerek katılandan 2400 TL para aldığı, katılanın, oğlunu 3-4 kez sanığın ofisine götürdüğü, çocuk dışarıda beklerken sanığın odasında bilgisayarla uğraşarak çocuğa enerji verdiğini, iyileştirdiğini söylediği, en son ofise gittiğinde ofisin kapalı olduğunu gördüğü ve sanığa ulaşamadığı, sanığın bu suretle dolandırıcılık suçunu işlediği iddia edilen olayda, katılan beyanı, sanık savunması ile tüm dosya kapsamının incelenmesinden sanığın atılı suçu işlediğine ilişkin mahkemenin mahkumiyet yönündeki kabulünde bir isabetsizlik görülmemiştir.
+TCK'nun 157/1 maddesi düzenlemesine göre hapis cezası ile birlikte adli para cezasına hükmedilmemesi suretiyle eksik ceza tayini aleyhe temyiz bulunmadığından ve Anayasa Mahkemesi'nin TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görüldüğünden bozma sebebi yapılmamıştır.
+Bozma sonrası yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafiinin suçun unsurlarının oluşmadığı ve hükmün kanuna aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 11/11/2019 tarihinde oybirliğiyle karar verildi.
