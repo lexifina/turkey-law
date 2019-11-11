@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2019/4333 E. , 2019/14121 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlali
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanıklar hakkında hırsızlık ve iş yeri dokunulmazlığının ihlali suçlarından verilen hükümler temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+Suç tarihinin 24/10/2014 olduğu, 18/6/2014 tarihli ve 6545 sayılı Kanun'un 63. maddesiyle, 5237 sayılı Kanun'un 143. maddesindeki artırım oranının ''üçte birine kadar'' yerine “yarı oranında” şeklinde değiştirildiği, dolayısıyla söz konusu düzenlemenin suç tarihinden sonra yürürlüğe girdiğinin anlaşılması karşısında, aynı Kanun'un 7/2. maddesinde düzenlenen ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' şeklindeki hüküm de göz önüne alındığında; sanık hakkında belirlenen temel ceza üzerinden TCK'nun 143. maddesine göre 1/2 oranında artırım yapılabileceği gözetilmeden, yazılı şekilde 1/5 oranında arttırım yapılarak eksik ceza tayini, aleyhe temyiz olmadığından ve Anayasa Mahkemesinin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nun 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ... ve müdafiinin ile sanık ...’ın temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 11.11.2019 tarihinde oy birliğiyle karar verildi.
