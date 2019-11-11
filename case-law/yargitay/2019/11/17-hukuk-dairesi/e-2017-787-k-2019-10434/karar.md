@@ -1,0 +1,17 @@
+17. Hukuk Dairesi 2017/787 E. , 2019/10434 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili; davalı ... nezdinde ... poliçesi ile sigortalı bulunan, dava dışı ...’nun sevk ve idaresindeki aracın, davacının sevk ve idaresindeki motosikletle çarpışması neticesinde 24/09/2008 tarihinde meydana gelen trafik kazasında davacının yaralandığını ve malul kaldığını beyanla fazlaya ilişkin haklarını saklı tutarak, 3.000,00 TL güç kaybı tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili; davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre; davanın kabulüne, 86.019,00 TL maddi tazminatın dava tarihinden işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm davalı vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi tazminat istemine ilişkindir.
+Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ve buna yönelik bir talebin bulunması halinde, zararın kapsamının belirlenmesi açısından maluliyetin varlığı ve oranının belirlenmesi gerekmektedir.
+Söz konusu belirlemenin ise Adli Tıp Kurumu İhtisas Dairesi veya Üniversite Hastanelerinin Adli Tıp Anabilim Dalı bölümleri gibi kuruluşların çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikayetler dikkate alınarak oluşturulacak uzman doktor heyetinden, haksız fiilin gerçekleştiği tarihte yürürlükte olan mevzuat hükümleri dikkate alınarak yapılması gerekmektedir.
+Maluliyete ilişkin alınacak raporlar kaza tarihi 11.10.2008 tarihinden önce ise Sosyal Sigorta Sağlık İşlemleri Tüzüğü, 11.10.2008 tarihi ile 01.09.2013 tarihleri arasında Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği, 01.09.2013 tarihinden sonrada Maluliyet Tespiti İşlemleri Yönetmeliğine uygun olarak düzenlenmesi gerekir.
+Maluliyetin haksız fiil sorumlusunun fiili sonucu oluştuğunun, yani haksız fiil ile maluliyet arasında illiyet bağı bulunduğunun da belirlenmesi sorumluluk açısından zorunludur.
+Somut olayda mahkemece Adli Tıp Uzmanı Dr. ... tarafından düzenlenen ve hükme esas alınan 15.11.2015 tarihli raporda, davacının yaralanmaya bağlı olarak Çalışma Gücü Ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği’ne göre %42 oranında meslekte kazanma gücünden kaybetmiş sayılacağı bildirilmiştir. Kaza tarihi itibari ile Sosyal Sigorta Sağlık İşlemleri Tüzüğü, yürürlükte olup, maluliyet raporu kaza tarihinde yürürlükte olmayan Çalışma Gücü Ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği’ne göre maluliyet belirlenmiştir.
+Bu durumda mahkemece yapılacak iş, Adli Tıp Kurumu 3. İhtisas Kurulu’ndan, davacının maluliyet durumuna ilişkin kaza tarihi itibari ile yürürlükte bulunan Sosyal Sigorta Sağlık İşlemleri Tüzüğü hükümlerine uygun ve trafik kazası ile davacıda meydana gelen maluliyet arasında illiyet bağı bulunup bulunmadığının irdelendiği yeni bir rapor alınarak, sonucuna göre hüküm tesis etmek olmalıdır. Eksik incelem ile hüküm verilemez.
+SONUÇ:Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 11/11/2019 gününde oybirliğiyle karar verildi.
