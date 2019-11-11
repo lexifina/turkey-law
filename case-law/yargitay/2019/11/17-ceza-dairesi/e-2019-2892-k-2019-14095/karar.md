@@ -1,0 +1,20 @@
+17. Ceza Dairesi 2019/2892 E. , 2019/14095 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık, konut dokunulmazlığın ihlali ve mala zarar verme suçlarından verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü;
+I- Sanık hakkında mağdur ...'e yönelik hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçları ile katılan ...'e yönelik konut dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde;
+Anayasa Mahkemesinin hükümden sonra 24/11/2015 tarih 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih 2014/140 Esas 2015/85 sayılı kararı ile 5237 sayılı Türk Ceza Kanunu'nun 53. maddesinin 1. fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararı kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, 5271 sayılı Ceza Muhakemesi Kanunu'nun 232. maddesinin 2. fıkrasının (c) bendi uyarınca gerekçeli karar başlığında suçların işlendiği zaman diliminin yazılması gerekirken yazılmaması, mahallinde giderilebilir eksiklik olduğundan, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre; suçların sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+Denizli D Tipi Kapalı Ceza İnfaz Kurumu Müdürlüğünün 23/10/2014 tarih 2014/46954 sayılı yazısında sanık hakkındaki tutukluluk müzekkeresinin infaz görmediğinin belirtilmesine rağmen sanığın tutuklulukta geçirdiği sürelerin cezasından mahsubuna karar verilmesi,
+Bozmayı gerektirmiş, sanık ...'ın temyiz talebi bu bakımdan yerinde görüldüğünden, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8/1. maddesi göndermesiyle 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, 9 sayılı hüküm fıkrasından sanığın tutuklulukta geçirdiği sürelerin cezasından mahsubuna ilişkin kısmın çıkarılması suretiyle diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA,
+II- Sanık hakkında katılan ...'e yönelik hırsızlık suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1- Katılanın 22/01/2015 tarihli duruşmadaki beyanına göre, sanığın çaldığı eşyanın bir adet altın görünümlü 5,00 - 10,00 TL değerinde imitasyon bilezik ile 5,00 TL değerindeki para olduğunun anlaşılması karşısında, sanık hakkında suçun işleniş şekli ve özellikleri itibarıyla ceza vermekten vazgeçilemeyecek ise de hırsızlık konusunu oluşturan malın değerinin miktar olarak az olması nedeniyle 5237 sayılı TCK'nun 145. maddesi uyarınca verilen cezadan belirlenecek oranda indirim yapılması gerektiğinin gözetilmemesi suretiyle sanık hakkında yazılı şekilde fazla ceza tayini,
+2- Anayasa Mahkemesinin hükümden sonra 24/11/2015 tarih 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih 2014/140 Esas 2015/85 sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin 1. fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararının yeniden değerlendirilmesinde zorunluluk bulunması,
+3- Gerekçeli karar başlığında suçun işlendiği zaman diliminin yazılmaması suretiyle 5271 sayılı CMK'nun 232. maddesinin 2. fıkrasının (c) bendine aykırı davranılması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz talebi bu bakımdan yerinde görüldüğünden, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 11/11/2019 tarihinde oy birliğiyle karar verildi.
