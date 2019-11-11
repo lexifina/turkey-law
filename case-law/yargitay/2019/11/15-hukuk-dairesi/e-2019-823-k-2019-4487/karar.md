@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/823 E. , 2019/4487 K.
+
+"İçtihat Metni"Davacı ... ve Yat. Ltd. Şti. ile davalı ..., birleşen 2013/686 Esas sayılı davada davacı ... ile davalı ... . ve Yat. Ltd. Şti. arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince verilen 01.06.2016 gün ve 2013/450-2016/290 sayılı hükmü onayan Dairemizin 05.12.2018 gün ve 2018/3997-4873 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezasının karar düzeltme isteyen davacı-birleşen dosya davalısına, 384,00 TL para cezasının karar düzeltme isteyen davalı-birleşen dosya davacısına yükletilmesine, 11.11.2019 gününde oybirliğiyle karar verildi.
