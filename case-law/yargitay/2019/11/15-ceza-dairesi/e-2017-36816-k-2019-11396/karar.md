@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/36816 E. , 2019/11396 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : CMK'nın 223/2-a maddesi gereği beraat
+
+Dolandırıcılık suçundan sanığın beraatine ilişkin hüküm katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılanın, izlediği televizyon programlarında kendisini bioenerji uzmanı olarak tanıtan ve bioenerji yöntemiyle hastaları iyileştirdiğini söyleyen sanığın yayınlarını gördüğü, televizyonda verilen telefon numarasını aradığı ve sanığın asistanı olduğunu söyleyen şahısla görüştüğü, boyun fıtığı, bel fıtığı ve miyom rahatsızlığı olduğunu anlattığında kendisine hastalığının tedavi edilebileceğinin söylendiği ve verilen hesap numarasına 4000 TL yatırması ile bir fotoğrafını göndermesi istendiği, katılan istenilen parayı sanığın hesabına yatırdığı ve bir fotoğrafını da gönderdiği, sonrasında telefonla aranan katılana buz aküsüyle 21 gün soğuk masaj yapması söylendiği, katılan kendisinden yapılmasını istenilenleri yerine getirmesine rağmen herhangi bir faydasını görmediği gibi sonrasında telefonla sanığa ulaşmaya çalıştığında telefonlarına cevap verilmediği, sanığın bu suretle dolandırıcılık suçunu işlediği iddia edilen olayda, katılan beyanı, sanık savunması, tanık anlatımı, ödeme dekontları ile tüm dosya kapsamının incelenmesinden, sanığın TCK 158/1-g maddesinde düzenlenen basın ve yayın araçlarının sağladığı kolaylıktan yararlanmak suretiyle dolandırıcılık suçu sübut bulduğu halde delillerin takdirinde yanılgıya düşülerek mahkumiyeti yerine beraatine hükmedilmesi,
+Bozmayı gerektirmiş olup, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 11/11/2019 tarihinde oybirliğiyle karar verildi.
