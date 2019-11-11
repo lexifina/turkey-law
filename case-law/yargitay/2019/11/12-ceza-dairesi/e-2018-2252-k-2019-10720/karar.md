@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2018/2252 E. , 2019/10720 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : CMK'nın 231/11. maddesi maddesi uyarınca hükmün açıklanmasıyla TCK'nın 85/1, 62, 63. maddeleri uyarınca mahkumiyetine
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taksirle yaralama suçundan sanık hakkında yapılan yargılama sonucunda, Türk Ceza Kanununun TCK'nın 85/1, 62, 63. maddeleri gereğince 1 yıl 11 ay 10 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Beykoz 2. Asliye Ceza Mahkemesinin 07.12.2009 tarihli ve 2008/1041 esas, 2009/935 sayılı kararının 10.03.2010 tarihinde kesinleşmesini müteakip sanığın denetim süresi içerisinde 19.11.2013 tarihinde TCK'nın 86. maddesinde tanımlanan kasten yaralama suçunu işlediği ve Yalova 1. Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 24.11.2014 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Beykoz 2. Asliye Ceza Mahkemesinin 23.06.2015 tarihli ve 2014/867 esas, 2015/539 sayılı kararını kapsayan dosya incelendi.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın olay tarihinden ikinci suçun işlendiği tarihe kadar aradan beş yıldan fazla zaman geçtiğinden bahisle CMK'nın 231. maddesine konu hükmün açıklanmasının hatalı olduğuna ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 11.11.2019 tarihinde oybirliğiyle karar verildi.
