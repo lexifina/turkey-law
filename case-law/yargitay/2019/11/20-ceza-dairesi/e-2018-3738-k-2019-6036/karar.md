@@ -1,0 +1,12 @@
+20. Ceza Dairesi 2018/3738 E. , 2019/6036 K.
+
+"İçtihat Metni"
+Mahkeme : İSTANBUL 4. Çocuk Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Bozmaya uyulduğu, yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile aşağıda belirtilenler dışında yaptırımların doğru biçimde belirlendiği anlaşıldığından yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Hükümden önce, 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanunla TCK'nın 191. maddesinde yapılan değişiklik nedeniyle, TCK'nın 191. maddesinin 4. fıkrasının (a) bendinde yer alan, "kişinin, erteleme süresi zarfında; kendisine yüklenen yükümlülüklere veya uygulanan tedavinin gereklerine uygun davranmamakta ısrar etmesi hâlinde, hakkında kamu davası açılır" hükmü gözetildiğinde dosya kapsamına göre; Bakırköy Denetimli Serbestlik Müdürlüğü'nün 07.11.2012 tarihli çağrı yazısının sanığa 07.12.2012 tarihinde tebliğ edilmesine rağmen sanığın müdürlüğe başvurmadığının, Denetimli Serbestlik Müdürlüğü'nce dosyanın kapatılarak 23.01.2013 tarihinde Bakırköy Cumhuriyet Başsavcılığı’na gönderildiğinin anlaşılması karşısında; sanığın kendisine yüklenen yükümlülüklere veya tedavinin gereklerine uygun davranmamakta "ısrar" ettiğinin kabul edilebilmesi için önceki tebligat gereğince başvuruda bulunmadığı, bu tebligat üzerine öngörülen süre içinde de başvurmaması halinde yükümlülüklere ve tedavinin gereklerine uymamakta "ısrar etmiş sayılacağı" uyarısı ile yeniden tebligat yapılması, bu tebligata karşın başvuruda bulunmaması halinde sanığın yükümlülük ihlalinden söz edileceği, somut olayda hükümlünün Denetimli Serbestlik Müdürlüğünce çıkarılan çağrı yazısına karşın 10 gün içinde Müdürlüğe başvurmamasının tek başına ısrar olarak değerlendirilemeyeceği, ısrar şartının gerçekleşmediği gözetilmeden, yargılama sonucunda denetimli serbestlik tedbirinin devamına karar verilmesi gerekirken yazılı şekilde sanık hakkında mahkûmiyet hükmü kurulması,
+Kanuna aykırı, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün BOZULMASINA, 11.11.2019 tarihinde oybirliğiyle karar verildi.
