@@ -1,0 +1,18 @@
+14. Hukuk Dairesi 2019/852 E. , 2019/7575 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 13.11.2014 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine bozma ilamına uyularak yapılan duruşma sonunda; davanın kısmen kabulüne dair verilen 01.07.2015 günlü hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+K A R A R
+
+Dava, ortaklığın giderilmesi isteğine ilişkindir.
+Davacı, 118 ada 1108 parsel sayılı taşınmaz üzerindeki ortaklığın satış sureti ile giderilmesini talep ve dava etmiştir.
+Mahkemece, davanın kısmen kabulüne, dava konusu taşınmaz üzerindeki ortaklığın satış yoluyla giderilmesine ilişkin verilen kararın, davalı ... vekili tarafından temyizi üzerine, Dairemizin 29.09.2014 tarih 2014/6284-2014/10600 Esas-Karar sayılı ilamı ile "... davalı ... vekili, yargılama sırasında 20.11.2013 tarihli celsede dava konusu taşınmazdaki iki ayrı evin mülkiyeti konusunda mahalli bilirkişilerin taşınmaz üzerindeki evlerden birinin murisi ... tarafından yapıldığına ilişkin beyanları dikkate alınarak karar verilmesini talep etmiştir.
+Bu durumda davalının, muhdesat iddiasında bulunduğu kabul edilerek Dairemizin yukarıda açıklanan ilkeleri doğrultusunda öncelikle muhdesat iddiası açıklattırılmalı, diğer paydaşlar yönünden uzlaşma sağlanamadığı takdirde HMK'nın 165. maddesi gereğince görevli mahkemede dava açması için uygun bir süre verilmeli ve muhdesatların davalıya ait olduğu anlaşıldığı takdirde taşınmazın bulunan toplam değerinin ne kadarının arza, ne kadarının muhdesata isabet ettiği yüzdelik oran kurulmak suretiyle belirlenerek sonucuna göre bir karar verilmesi gerekir..." gerekçesiyle bozulmuştur.
+Bozmaya uyularak yapılan yargılama sonunda mahkemece; davanın kısmen kabulü ile ortaklığın satış suretiyle giderilmesine karar verilmiştir.
+Hükmü; davalı ... temyiz etmiştir.
+1)Yapılan yargılamaya, toplanan delillere ve tüm dosya içeriğine göre davalı ...’ın aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2)492 sayılı Harçlar Kanununun eki Tarifenin "Karar ve İlam Harcı" başlığı altında düzenlenen 1. maddesinin (c) fıkrası uyarınca bir gayrimenkulün hissedarlar arasında satış suretiyle şuyuun izalesine dair hükümlerde gayrimenkulün satış bedeli üzerinden binde 11,38 oranında, menkul niteliğindeki mallar üzerindeki paydaşlığın satış suretiyle giderilmesine karar verilmesi halinde ise 2. maddesinin (a) fıkrası hükmü uyarınca maktu harç ile yetinilmesi gerekir.
+Mahkemece davaya konu taşınmaz bakımından satış bedeli üzerinden hüküm tarihi itibariyle binde 11.38 oranında harç alınmasına karar verilmesi gerekirken, " %11,38 harç alınmasına” karar verilmesi doğru görülmemiş ise de bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, HUMK'nun 438/7. maddesi gereğince hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle; davalı ...’ın diğer temyiz itirazlarının reddine; (2) numaralı bent uyarınca davalı ...’ın temyiz itirazlarının kabulü ile hüküm sonucunun harç ile ilgili 4 numaralı bendi çıkartılarak, yerine "Satış bedeli üzerinden hesaplanacak binde 11,38 oranındaki harcın paydaşlardan satış bedelinin dağıtılmasındaki oranlarda alınarak Hazineye gelir kaydına" sözcüklerinin eklenmesine, hükmün DÜZELTİLMİŞ ve DEĞİŞTİRİLMİŞ bu şekli ile ONANMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 11.11.2019 tarihinde oy birliği ile karar verildiBaşkan
