@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2019/3068 E. , 2019/7858 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belge gizleme
+HÜKÜM : Beraat
+
+Sanık hakkında defter ve belgeleri gizleme suçundan açılan kamu davasının yargılaması sonucunda, bozma üzerine her ne kadar sanığın beraatine karar verilmiş ise de, mahkumiyet hükmünün Dairemizin 06.11.2018 tarih ve 2016/4082-2018/8812 Esas ve Karar sayılı bozma ilamı ile, ''213 sayılı Vergi Usul Kanununun 139. maddesinde yazılı istisnalardan birinin bulunmaması halinde vergi incelemesinin mükellefin işyerinde yapılması gerektiği, vergi denetmeni tarafından defter ve belgelerini ibraz etmesi için çıkarılan tebligatın işyerinde bizzat sanığa 21.12.2010 tarihinde yapılması, hesapların dairede incelenmesine imkan veren 213 sayılı Yasanın 139/2. maddesindeki istisnalardan birinin varlığının önceden belirlenip belirlenmediğinin incelemeyi yapan vergi denetmeninden sorulması, işyeri dışında inceleme yapılmasına ilişkin bir tespiti varsa belgesinin dosyaya ibrazının istenmesi, aksi takdirde yapılan tebligatın hukuki sonuç doğurmadığından sanığın beraatine karar verilmesi gerektiği'' gerekçesi ile bozulmasına karar verilmesine ve mahkemece bozma ilamına uyulmasına rağmen, bozma nedeni hususunda herhangi bir araştırma yapılmaksızın eksik araştırma ile yazılı şekilde sanığın beraatine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz talebi bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca istem gibi BOZULMASINA, 12.11.2019 tarihinde oy birliği ile karar verildi.
