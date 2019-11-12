@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/6048 E. , 2019/10497 K.
+
+"İçtihat Metni"Davacı ... ... ile davalılar ... ve ... arasındaki dava hakkında Bursa 7.Asliye Hukuk Mahkemesinden verilen 30.12.2014 gün ve 2013/406 Esas ve 2014/703 Karar sayılı hüküm, Dairemizin 17.07.2018 gün ve 2017/3252 Esas-2018/7267 sayılı kararı ile Bozulmuş, süresi içinde davacı ... ... tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere ve borçlunun 24.09.2013 tarihli keşifteki beyanına göre 6100 sayılı Hukuk Muhakemeleri Kanunu(HMK'nin)nun geçici 3. maddesi 2. fıkrası delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu (HUMK’nın)nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 384,00 TL para cezasının davacı ... ...'tan alınarak hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 17,70 TL kalan red harcının karar düzeltme isteyen davacıdan alınmasına, 12/11/2019 tarihinde oybirliğiyle karar verildi.
