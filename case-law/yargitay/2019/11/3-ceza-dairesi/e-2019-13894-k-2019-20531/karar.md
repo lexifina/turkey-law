@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2019/13894 E. , 2019/20531 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) 5271 sayılı CMK'nin 253/3. maddesinin 2. cümlesine göre; “Uzlaştırma kapsamına giren bir suçun, bu kapsama girmeyen bir başka suçla birlikte işlenmiş olması halinde uzlaşma hükümleri uygulanmaz” hükmü dikkate alındığında, suç tarihinde 5237 sayılı TCK’nin 106/1-1. cümle, 106/2-c'de düzenlenen tehdit suçunun uzlaştırma kapsamında olmadığı, bu nedenle bu suçla birlikte işlenen TCK'nin 86/2. maddesinde düzenlenen kasten yaralama suçu hakkında da uzlaştırma hükümlerinin uygulanamadığı yargılama sonucunda tehdit suçundan beraatine karar verildiği de dikkate alınarak, müşteki ile sanık arasında 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince TCK'nin 86/2. maddesinde düzenlenen basit kasten yaralama suçundan uzlaştırma işlemi yapılması için dosyanın uzlaştırma bürosuna gönderilmesi, uzlaştırma girişiminin başarısızlıkla sonuçlanması halinde yargılamaya devamla hüküm kurulması gerektiğinin gözetilmemesi,
+2) Sanık hakkında hüküm kurulurken, 5237 sayılı TCK'nin 86/2. maddesi gereğince belirlenen "4 ay" hapis cezası üzerinden, TCK'nin 62/1. maddesine göre (1/6) oranında indirim yapılırken ''3 ay 10 gün'' hapis yerine hesap hatası yapılarak ''3 ay 15 gün" hapis cezasına karar verilmesi suretiyle sanığa fazla ceza tayini,
+3) Kasti suçtan verilen hapis cezasına mahkumiyetin kanuni sonucu olarak, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 12.11.2019 gününde oy birliğiyle karar verildi.
