@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2019/588 E. , 2019/1174 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki “tapu iptali ve tescil” davasından dolayı bozma kararı üzerine direnme yoluyla Kayseri 3. Asliye Hukuk Mahkemesince verilen 01.12.2014 tarihli ve 2014/293 E., 2014/459 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulunca verilen 14.05.2019 tarihli ve 2017/16-1112 E., 2019/563 K. sayılı kararın, karar düzeltme yoluyla incelenmesi dahili davalı Hazine vekilince verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu bozma kararında yer alan açıklamalara göre, 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanun'un 442/3 ve 4421 sayılı Kanun'un 4/b-1 maddeleri gereğince takdiren 370TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 12.11.2019 tarihinde oy birliği ile kesin olarak karar verildi.
