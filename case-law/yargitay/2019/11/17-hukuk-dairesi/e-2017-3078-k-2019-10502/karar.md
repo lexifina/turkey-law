@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2017/3078 E. , 2019/10502 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki, murisin taraf olduğu ihtiyaç kredisi sözleşmesine bağlı hayat sigortası sözleşmesinden kaynaklanan tazminat davasının yapılan yargılaması sonunda kararda yazılı nedenlerden dolayı, davanın reddine dair verilen hükmün süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili; müvekkillerinin murisi ...'ın ... Şubesi'nden 12/06/2013 tarihinde 48 ay vadeli 20.000,00 TL tutarında ihtiyaç kredisi kullandığını, öldüğü tarihe kadar kredi taksitlerini muntazam ödediğini, ...'ın 24/04/2014 tarihinde vefat etmesi üzerine, kredinin ödenmesi istendiğinde banka yetkilisinin geri kalan kredinin hayat poliçesi düzenlenen davalı şirketten alınacağını belirtmesi üzerine, hayat sigortasından paranın alınmasının istendiğini, davalı şirketin taleplerini reddettiğini, ret kararının usul ve yasaya aykırı olduğunu, çünkü müvekkillerinin murisinin kredi için hayat sigortası yaptırılırken gerçekleri gizlemediğini, davalı şirketin hastalığını gizlediğini gerekçe göstererek sigorta tazminatını ödememek istemesinin usul ve yasaya aykırı olduğunu beyanla, fazlaya ilişkin dava ve talep hakları saklı kalmak kaydıyla, davalı şirketin hayat poliçesine göre poliçede belirtilen tazminatın, kredi borcu ödenmek suretiyle, geri kalan miktarının müvekkillerine ödemesi için şimdilik 10.000,00 TL'nin vefat tarihinden itibaren
+kısa vadeli uygulanan reeskont faizi ile birlikte davalı şirketten tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, görevli Mahkemenin tüketici mahkemesi olduğunu ileri sürmek suretiyle davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve tüm dosya kapsamına göre, davanın reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 1,70 TL kalan onama harcının temyiz eden davacılardan alınmasına 12/11/2019 gününde oybirliğiyle karar verildi.
