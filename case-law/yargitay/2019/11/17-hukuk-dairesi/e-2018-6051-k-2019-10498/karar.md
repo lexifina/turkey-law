@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/6051 E. , 2019/10498 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... ve ... arasındaki dava hakkında Sakarya 3. Asliye Hukuk Mahkemesinden verilen 13.10.2015 gün ve 2014/226-2015/984 sayılı hüküm, Dairemizin 11.09.2018 gün ve 2016/2818-2018/7625 sayılı kararı ile bozulmuş, süresi içinde davacı vekili ve davalı ... tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK'nın geçici 3. maddesi 2. fıkrası delaletiyle 1086 sayılı HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 315,00'er TL para cezalarının davacı ve davalı ...'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 17,70 TL kalan red harcının karar düzeltme isteyen davalı ...'den alınmasına, 492 sayılı Harçlar Yasasının 13/J maddesi uyarınca davacıdan harç alınmamasına, 12/11/2019 tarihinde oybirliğiyle karar verildi.
