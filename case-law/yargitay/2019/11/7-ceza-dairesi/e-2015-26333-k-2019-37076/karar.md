@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2015/26333 E. , 2019/37076 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere, tasfiye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık dava konusu çayları ....’dan faturalı olarak satın aldığını beyan ederek buna ilişkin .... Bakliyat Ürünleri... tarafından düzenlenmiş 04.04.2013 tarih 009151 numaralı fatura ile 01.04.2013 tarih 3317 numaralı sevk irsaliyesini ve 04.04.2013 tarih 009152 numaralı fatura ile 03.04.2013 tarihli 3318 numaralı sevk irsaliyesini ibraz etmesi ve çayların kaçak olmadığını beyan etmesi karşısında; gerçeğin kuşkuya yer bırakmayacak şekilde belirlenmesi açısından, .... Bakliyat Ürünleri adlı firma yetkilisi ....'ın dinlenmesi, dava konusu çayları sanığa satıp satmadığının, çayları nereden aldığının ve buna dayanak belgelerin sorulması, belge ibrazı halinde düzenleyici firma yetkililerinin beyanlarının alınması, 04.04.2013 tarihli 009151 numaralı fatura ile 04.04.2013 tarih 009152 numaralı faturaların ve sunulacak diğer faturaların ilgili firma defterlerinde kayıtlı olup olmadığının, olayda yakalanan çaylarla uygunluk arz edip etmediğinin tespiti ile ithale kadar inilmek suretiyle zincirleme menşei araştırmasının tamamlanması, ilgili Gümrük İdaresinden gümrük giriş beyannameleri tüm ekleriyle birlikte getirtilip, dava konusu tüm belgeler konusunda uzman bilirkişiye tevdi edilerek cins, miktar, menşei ve sair özellikleri itibariyle ayniyet tespiti yaptırılması ve sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi,
+Kabule göre de;
+1. Sanığın eylemi 5607 sayılı Yasaya muhalefet suçunu oluşturduğu ve anılan Yasanın 3/5. madde ve fıkrası gereğince cezalandırılması gerektiği halde yazılı şekilde 4733 sayılı Yasanın 8/4. maddesine aykırılıktan hüküm kurulması,
+2. Sanık hakkında verilen gün adli para cezasının bir gün karşılığı 20,00 TL üzerinden hesaplanması sırasında uygulama maddesinin TCK'nun 52/2. maddesi yerine, aynı Yasanın 50/1. maddesi olarak gösterilmesi suretiyle CMK'nun 232/6. maddesine aykırı davranılması,
+3. TCK'nun 53. maddesinin uygulanması açısından 24.11.2015 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli ve 2014/140 E. - 2015/85 K. sayılı kararı gözönünde bulundurularak hüküm oluşturulmasının gerekmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 12.11.2019 tarihinde oy birliği ile karar verildi.
