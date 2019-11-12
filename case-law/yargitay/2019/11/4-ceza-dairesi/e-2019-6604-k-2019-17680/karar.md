@@ -1,0 +1,15 @@
+4. Ceza Dairesi 2019/6604 E. , 2019/17680 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Sanığın aşamalarda üzerine atılı suçlamayı kabul etmediğini beyan etmesi, katılanın soruşturma aşamasında sanığın yalnızca suç tarihinde babasını arayarak kendisinin gıyabında tehditte bulunduğunu ileri sürmesi, yargılama aşamasında da önce soruşturma beyanını doğrular nitelikte beyanda bulunmasına karşın sanığın arkadaşı olan ve birlikte çalıştıkları tanık ...'ın, sanık ...'in pastanede katılanı tehdit ettiğine yönelik beyanda bulunması üzerine, bu defa katılanın önceki beyanından dönerek çelişkili olacak biçimde tanık ...'ın beyanına benzer açıklamalar yapması, temyiz dışı sanık ...'ın ise sanığı doğrular nitelikte ifadesi karşısında, katılan ...'ün aşamalardaki beyanları arasında çelişkiler tamamen giderilmeden, katılan ile birlikte çalışan ve arkadaşı olan tanık ... ile katılan ...'ın babası ...'ün beyanlarının ne şekilde sanığın savunmalarına üstün tutulduğu denetime elverişli olacak biçimde tartışılıp açıklanmadan sanığın mahkumiyetine karar verilmesi,
+2)Kabule göre de;
+a-02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen TCK'nın 106/1. maddesi kapsamındaki tehdit suçunun uzlaştırma kapsamında bulunduğu anlaşılmış olmakla, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+b-TCK’nın 43/1. maddesinin uygulanabilmesi için, bir suç işleme kararıyla, değişik zamanlarda aynı kişiye karşı aynı suçun birden fazla işlenmesi gerekli olup, somut olayda, sanık ...'in pastanede gerçekleştirdiği kabul edilen tehdit eylemi ile sanığın katılan ...'ün babasını arayarak telefonda gerçekleştirdiği kabul edilen ikinci tehdi eylemi arasında yaklaşık 6-7 saatlik bir süre olduğu nazara alındığında sanığın eylemlerinin araya belli bir zaman aralığı girmeksizin aynı eylemin devamı niteliğinde olduğu ve sanık hakkında zincirleme suç hükümlerinin uygulanamayacağının gözetilmemesi,
+c-Sanık hakkında hükmolunan hapis cezasının kanuni sonucu olarak, TCK'nın 53/1. maddesindeki hak yoksunluklarına karar verilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...'in temyiz itirazları bu nedenle yerinde görülmüş olduğundan, HÜKMÜN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 12/11/2019 tarihinde oybirliğiyle karar verildi.
