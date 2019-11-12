@@ -1,0 +1,6 @@
+19. Hukuk Dairesi 2019/3355 E. , 2019/5095 K.
+
+"İçtihat Metni"
+Davacı ... vekili Av. ... ile davalı ... vekili Av. ... aralarındaki ipoteğin fekki ve alacak davası hakkında Dinar Asliye Hukuk Mahkemesi'nden verilen 05.02.2015 gün ve 2013/410 esas, 2015/58 karar sayılı hükmün davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği görüşüldü.
+- K A R A R -
+Dairemizin 19/03/2019 tarih, 2018/406 esas, 2019/1817 karar sayılı kararı ile “Heyetçe incelenmesine gerek görülen, itirazın iptaline ilişkin Dinar Asliye Hukuk Mahkemesi'nin 2012/111 esas, 2013/457 karar sayılı dava dosyasının ve Afyonkarahisar 2. Ağır Ceza Mahkemesinin 2012/138 esas sayılı dava dosyasının tasdikli fotokopisi eklenmek üzere ” dosya yerel mahkemesine geri çevrilmiş ise de; dosya arasına itirazın iptaline ilişkin Dinar Asliye Hukuk Mahkemesi'nin 2012/111 esas, 2013/457 karar sayılı dava dosyasının alınmadığı anlaşılmıştır. O halde yargılamanın uzamasına neden olunmaması için Dairemizin geri çevirme kararları gereklerinin özen ve dikkatle yerine getirilmesi ile, anılan itirazın iptali dosyasının eklenerek, yeniden Dairemize gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 12/11/2019 gününde oybirliğiyle karar verildi.
