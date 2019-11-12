@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2019/4470 E. , 2019/10209 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Elatmanın Önlenmesi, Kal, Tapu İptali Ve Tescil
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonucunda Mahkemece verilen asıl davanın kabulüne, karşı davanın reddine dair kararın davalı-karşı davacı vekili tarafından temyiz edilmesi üzerine Dairenin 16.04.2019 tarihli ve 2018/9700 Esas, 2019/4202 Karar sayılı ilamı ile onanmasına karar verilmişti. Davalı-karşı davacı vekili tarafından süresinde kararın düzeltilmesi istenmiş olmakla dosya incelendi gereği düşünüldü:
+K A R A R
+Mahkemece, asıl davanın kabulüne, karşı davanın reddine karar verilmiş, hükmün davalı-karşı davacı vekili tarafından duruşma istemli olarak temyiz edilmesi üzerine, Dairenin 16.04.2019 tarihli ve 2018/9700 Esas, 2019/4202 Karar sayılı ilamıyla hükmün onanmasına karar verilmiştir. Davalı-karşı davacı vekilince, yasal süresi içerisinde, karar düzeltme isteğinde bulunulmuştur.
+Dairenin ilamı incelendiğinde; hükmü temyiz eden davalı-karşı davacı tarafın duruşma isteğinin değerden reddine karar verildiği halde bu hususun ilama yazılmayarak maddi hata yapıldığı görülmektedir. Maddi hatanın Yargıtay ilamında yer alması halinde, bu maddi hatanın HMK'nin 305 (HUMK'un 459). maddesi gereğince hükmün infazına kadar Dairesince düzeltilmesi mümkündür.
+Dairenin 16.04.2019 tarihli ve 2018/9700 Esas, 2019/4202 Karar sayılı ilamına "duruşma isteğinin değerden reddine" kelimelerinin yazılmak suretiyle dosya muhtevasına, dava evrakı ile tutanaklar münderecatına ve Yargıtay ilâmında açıklanan gerektirici sebeplere göre yerinde olmayan ve HUMK'un 440. maddesinde yazılı hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, anılan Kanunun 442. maddesi uyarınca (6100 Sayılı HMK'nin Geçici 3. maddesi gereğince 1086 Sayılı HUMK'un 427 ila 454. maddeleri yürürlükte bulunduğundan) takdiren 370,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye irad kaydına ve 92,50 TL peşin harcın red harcına mahsubuna, 12/11/2019 tarihinde oy birliğiyle karar verildi.
