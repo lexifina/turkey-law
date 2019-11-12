@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2019/4747 E. , 2019/14250 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanıklar hakkında hırsızlık suçundan verilen hükümler temyiz edilmekle, başvuruların süreleri ve kararların nitelikleri ile suç tarihine göre dosya görüşüldü:
+Sanıklar ... ve ... hakkında konut dokunulmazlığının ihlali suçundan 5271 sayılı CMK’nun 231. maddesi gereğince hükmün açıklanmasının geri bırakılması kararı verildiği, bu karara karşı sanıklar tarafından itiraz edilmesi sonucunda itirazların, ...1. Ağır Ceza Mahkemesinin 02.06.2015 tarihli, 2015/514 Değişik İş numaralı kararıyla reddedildiği anlaşılmakla yapılan incelemede;
+Dosya içeriğine ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanıklar tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığından diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-T.C. Anayasa Mahkemesinin, 5237 sayılı TCK'nun 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda 5237 sayılı TCK'nun 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+2-Yargılama giderlerinin sanıklara eşit olarak yükletilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ... ve ...’ın temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi aracılığıyla CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak; T.C. Anayasa Mahkemesinin, 5237 sayılı TCK'nun 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; hükümlerden "5237 sayılı TCK'nun 53. maddesinin uygulanmamasına ilişkin olan tüm kısımların" çıkartılması ile yerlerine "5237 sayılı TCK'nun 53. maddesinin Anayasa Mahkemesinin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" hükümlerden yargılama giderine ilişkin kısım çıkartılarak yerlerine "Neden oldukları yargılama giderinin sanıklardan ayrı ayrı, ortak yargılama giderlerinin de paylarına düşen miktarda eşit olarak tahsiline" cümlelerinin eklenmesi suretiyle, sair yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 12.11.2019 tarihinde oy birliğiyle karar verildi.
