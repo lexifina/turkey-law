@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2014/5403 E. , 2019/10594 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İhaleye fesat karıştırma
+HÜKÜM : Beraat, hükmün açıklanmasının geri bırakılması
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Bir kısım sanıklar hakkında verilen hükmün açıklanmasının geri bırakılmasına dair kararların 5271 sayılı CMK'nın 231/12. maddesi uyarınca itirazı kabil olup temyizinin mümkün bulunmadığı, katılanlar vekillerinin itirazlarının da mercince incelenerek reddine karar verildiği anlaşılmakla, incelemenin katılan ... vekilinin sanıklar ..., ... ve ... haklarında verilen beraat hükümlerine, katılanlar Hazine ve ... vekilinin ise sanık ... hakkında verilen beraat hükmü ile vekalet ücretine yönelik temyiz itirazları ile sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Sanık ... hakkında kurulan beraat hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükmü usul ve kanuna uygun olduğundan yerinde görülmeyen katılanlar vekillerinin temyiz itirazlarının reddiyle hükmün ONANMASINA,
+Sanıklar ... ve ... haklarında kurulan beraat hükümlerine yönelik temyiz itirazlarının incelenmesinde ise;
+Sanıklar hakkında ihaleye fesat karıştırma suçundan kamu davası açılmış ise de; doğrudan teminin bir ihale usulü olmaması nedeniyle somut olayda ihaleye fesat karıştırma suçunun oluşmadığı, açılan davalarda konuları itibarıyla başka firmaların katılımını engellemek, alımın kendi firmasından yapılmasına yönelik içerik olarak başka firmalar adına düzenlenmiş sahte teklif mektuplarını sunma şeklindeki isnatların ancak TCK'nın 257. maddesinde tanımlanan görevi kötüye kullanma suçuna iştirak ve aynı Kanunun 207. maddesinde düzenlenen özel belgede sahtecilik suçlarını oluşturabileceği, söz konusu suçların bu maddelerde öngörülen cezalarının üst sınırlarına göre aynı Kanunun 66/1-e maddesi gereğince 8 yıllık asli dava zamanaşımı süresine tabi olduğu, zamanaşımını kesen son işlem olan 04/10/2011 tarihli sorgular ile inceleme günü arasında da bu sürenin gerçekleştiği anlaşıldığından hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilmek suretiyle CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322/1 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca sanıklar hakkında açılan kamu davalarının zamanaşımı nedeniyle ayrı ayrı DÜŞMESİNE 12/11/2019 tarihinde oy birliğiyle karar verildi.
