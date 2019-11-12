@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2019/2123 E. , 2019/9068 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL BÖLGE ADLİYE MAHKEMESİ 36. HUKUK DAİRESİ
+
+Taraflar arasındaki ilk derece mahkemesinde görülen uyarlama davasının reddine dair verilen karar hakkında Bölge Adliye Mahkemesi tarafından yapılan istinaf incelemesi sonucunda; davacı tarafın istinaf başvurusunun esastan reddine, davalı tarafın istinaf başvurusunun kabulü ile düzelterek yeniden esas hakkında verdiği kararın, davacı tarafından temyiz edilmesi üzerine; bölge adliye mahkemesi tarafından verilen ek kararla temyiz isteminin reddine karar verilmiş olup, ek kararın duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle; daha önceden belirlenen 12/11/2019 tarihli duruşma günü için yapılan tebligat üzerine temyiz eden davacı vekili Av. ... geldi. Karşı taraf davalı vekili Av. ... geldi. Açık duruşmaya başlandı ve hazır bulunanların sözlü açıklamaları dinlenildikten sonra işin incelenerek karara bağlanması için saat 14.00'e bırakılması uygun görüldüğünden, belli gün ve saatte dosyadaki bütün kağıtlar okunarak, Tetkik Hakiminin açıklamaları dinlenip, gereği düşünüldü:
+YARGITAY KARARI
+İstinaf incelemesi sonucunda verilen karar hakkında, 6100 sayılı HMK' nın 362/b maddesi uyarınca temyiz yoluna başvurulamayacağı Bölge Adliye Mahkemesince saptanmıştır.
+SONUÇ : Yukarıda açıklanan nedenlerle, davacı tarafın temyiz isteminin reddi ile yasaya uygun bulunan red kararının 6100 sayılı HMK'nın 370/1. maddesi uyarınca ONANMASINA, 2.037 TL Yargıtay duruşması vekalet ücretinin davacı taraftan alınıp davalı tarafa verilmesine, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de bölge adliye mahkemesine gönderilmesine, 12/11/2019 tarihinde oy birliği ile karar verildi.
