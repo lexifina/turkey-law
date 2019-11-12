@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2015/22320 E. , 2019/37188 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1. Hapis cezası ertelenen sanık hakkında TCK'nun 51/7. maddesi gereğince denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezanın '' kısmen veya tamamen'' infaz kurumunda çektirilmesine karar verilmesi gerektiği halde infazı kısıtlayacak şekilde ertelenen cezasının tamamen infaz kurumunda çektirilmesine karar verilmesi ve TCK'nun 51/7-8. maddesi ihtaratlarına karar verildiği halde sevk maddesinin gösterilmemesi suretiyle CMK'nun 232/6. maddesine aykırı davranılması,
+2. 24.11.2015 tarihli 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli ve 2014/140 esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+Sanık hakkında verilen ve ertelenen hapis cezasının kanuni sonucu olarak TCK'nun 53/1-a,b,c,d bentlerinde yer alan hak ve yetkilerden cezanın infazı tamamlanıncaya kadar yoksun bırakılmasına, TCK'nun 53/1-c bendinde yer alan hak yoksunluklarının yalnızca kendi altsoyu bakımından uygulanmasına yer olmadığına karar verilmesi gerekirken yazılı şekilde karar verilmesi,
+3. Dava konusu eşyaların 5015 sayılı Kanunun ek madde 5/1- son uyarınca müsaderesine karar verilmesi gerekirken yazılı şekilde hüküm tesisi,
+Yasaya aykırı, katılan EPDK vekilinin temyiz itirazları bu nedenlerle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi uyarınca,
+1. Hükmün sanık hakkında hapis cezasının ertelenmesine ilişkin paragrafının devamında yer alan ''denetim süresi içerisinde kasıtlı yeni bir suç işlemesi halinde ertelenen cezanın tamamen çektirileceği hususunun sanığa ihtarına'' ibaresinin çıkartılarak yerine gelmek üzere '''TCK'nun 51/7. maddesi uyarınca denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezanın kısmen veya tamamen infazına,'' ibaresinin eklenmesi ile sonraki paragrafın başına '' TCK'nun 51/8. maddesi uyarınca'' ibaresinin eklenmesi,
+2. Hükmün sanık hakkında TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün çıkarılması, yerine "24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı kararındaki iptal edilen hususlar gözetilerek, 5237 sayılı TCK'nun 53/1-2-3. madde ve fıkralarının tatbikine," ibaresinin eklenmesi,
+3. Hükmün dava konusu eşyanın müsaderesine ilişkin kısmında yer alan ''ve TCK'nun 54. maddesi'' ibaresinin çıkartılması ve sair kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 12.11.2019 tarihinde oy birliğiyle karar verildi.
