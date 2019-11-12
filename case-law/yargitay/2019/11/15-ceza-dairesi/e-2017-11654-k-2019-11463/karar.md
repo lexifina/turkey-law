@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/11654 E. , 2019/11463 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat (ayrı ayrı)
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanıklar hakkında verilen beraat hükümleri, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılana ait... Market Ltd. Şirketinde tahsilat kayıt işlerinde çalışan sanık ... ile insan kaynakları bölümünde çalışan ve muhasebede getir götür işlerine bakan şirket çalışanı sanık ...'in çalıştığı dönemde şirketin gerçekte kullanmadığı sanıkların dışarıdan temin ettikleri sahte faturaları muhasebe kayıtlarına geçirterek 285.473,72 TL'yi merkez kasadan tahsil ettikleri, şirket tarafından söz konusu olay nedeniyle verilen düzeltme beyannamesi sonucunda 162.039,48 TL vergi ve gecikme cezası ödedikleri, şirketi toplam 447.513,20 TL zarara soktukları ve bu şekilde güveni kötüye kullandıkları iddia edildiği olayda; sanıkların savunması, katılan ve tanıkların beyanı, bilirkişi raporları ve tüm dosya kapsamına göre, sanıklara teslim edilmiş her hangi bir mal olmadığı, dışarıdan temin edildiği iddia edilen bu faturaların şirkete giriş ve çıkışlarının yapılması yani KDV iadelerinin alınması durumunda sanıkların her hangi bir maddi çıkarlarının olmadığı, faturaların dışarıdan temin edildiği ve şirket kayıtlarına geçirildiği konusunda sanıklara yönelik her hangi bir maddi bulgu mevcut olmadığı ve yasal unsurları da oluşmadığı gerekçelerine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiş tebliğnamedeki bozma yönündeki düşünceye iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin suçun sübutuna ve eksik incelemeye ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 12/11/2019 tarihinde oybirliğiyle karar verildi.
