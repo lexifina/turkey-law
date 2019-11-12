@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2015/9131 E. , 2019/10602 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükmü usul ve kanuna uygun olduğundan katılanın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA 12/11/2019 tarihinde oy birliğiyle karar verildi.
