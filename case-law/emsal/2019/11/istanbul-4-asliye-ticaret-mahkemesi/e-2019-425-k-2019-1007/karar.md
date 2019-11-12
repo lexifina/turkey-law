@@ -1,0 +1,31 @@
+T.C.
+İSTANBUL
+4. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2019/425 Esas
+KARAR NO : 2019/1007
+
+DAVA : İtirazın İptali
+DAVA TARİHİ : 05/04/2018
+KARAR TARİHİ : 12/11/2019
+
+Mahkememizde görülmekte olan İtirazın İptali (Haksız Eylemden Kaynaklanan Zarar Nedeniyle) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili ... 16. Asliye Hukuk Mahkemesine verdiği dava dilekçesinde özetle; davalı aleyhine ... 31 İcra Müdürlüğü'nün ... E sayılı dosyası üzerinden takip başlatıldığını, davalının borca, faize ve ferilerine ilişkin itirazda bulunduğunu, söz konusu itirazların haksız olduğunu, davalının, ...'da ... şirketini (anonim şirket) iki ortak ile kurmuş ve şirketine yatırımcı arayışına girdiğini, davalının şirkete yatırım yapmak isteyenlere, şirketin amacının ve hedefinin yenilenen enerjiye ve solar enerjisine yatırım yapmak olduğunu ifade ettiğini, şirkete yatırım yapan yatırımcıların, borçlu tarafından kendilerine şirketin kuruluş amacı olarak ifade edilen bu amaca yönelik olması şartı ile yatırım yaptıklarını, davalının yatırımcıların sermayelerini başka amaçlara kullandığını ve şirkette vaat edilen hedefe uygun şekilde kullanmadığını ... Asliye Ceza Mahkemesi'nin 09.04.2013 tarihli ve 620 KLs 1/ 11 ve 5500 Js 24/06 (5550) sayılı kararı ile borçlu ... aleyhine dolandırıcılık suçundan 5 yıllık mahkumiyet kararı verildiğini, adı geçen kararda, mahkeme, borçlunun şirkete yatırılan paraların sadece çok ufak bir bölümünü şirketin amacına uygun kullandığını, geriye kalan asıl paralan başka işlerinde borçlarını ödemeye, başka işlerini yeniden yapılandırmaya ve sanat eserleri almaya harcadığının tespit edildiğini, davalı hakkında ... Sulh Hukuk Mahkemesi'nin 15.07.2008 tarihli kararı ile 15.07.2008 tarihinde saat 12.40'da tüketici iflası açıldığını, şirkete para yatıran ve dolandırılan alacaklıların birçoğu, alacaklarını, kasten işlenmiş haksız fiilden doğan alacak sebebi ile iflas masasına yazdırdığını, davacının davalıdan 25.549,31 Euro alacağının bulunduğunu, davalının ... ..., ... 256 ada 35 parsel sayılı taşınmazını beyan etmediğini bildirerek, davalının ... 31 İcra Müdürlüğü'nün ... E sayılı dosyasına yaptığı itirazın iptali ile takibin dava değeri oranında devamına, asıl alacağa temmerrüt faizi uygulanmasına, % 20 den aşağı olmamak kaydı ile icra inkar tazminatına, yargılama giderleri ve vekalet ücretinin davalı üzerinde bırakılmasına karar verilmesini talep ve dava etmiştir.
+Davalı vekili ... 16. Asliye Hukuk Mahkemesine verdiği cevap dilekçesinde özetle; Müvekkilinin ... nin yetkilisi ulunduğunu aslen sorumlu olmasının mümkün olmadığını, davaya bakma yetkisinin Berlin Mahkemelerinde olduğunu, davaya bakma görevinin Asliye Ticaret Mahkemesinde olduğunu, alacağın zamanaşımına uğradığını, davanın derdestlik nedeniyle reddinin gerektiğini, İhtiyati haciz kararı verilebilmesi için kanunda aranan koşulların hiçbirinin gerçekleşmediğini, dava konusu uyuşmazlıkla müvekkilinin bir ilgisinin bulunmadığını, müvekkilinin muayyen bir adresinin mevcut olduğunu, dava konusu ile bir ilgisinin bulunmadığından taahhütten kurulmak maksadının ve mallarını gizleme, kaçırma, alıcı tarafın ahklarını ihlal eden hileli işlemlerde bulunması gibi durumun söz konusu olmadığını, davacının, dava dışı ... den alacaklı olduğu iddiası ile ... Asliye Hukuk Mahkemesinin ... nolu dosya ile dava açıldığı, mahkeme kararının incelenmesinde davanın ... aleyhine açılmış olduğu, müvekkilinin şirketin yetkilisi olduğunu ancak ticari ilişki ile aslen sorumlu olmadığını bildirerek davanın reddine karar verilmesini talep etmiştir.
+...16. Asliye Hukuk Mahkemesi'nce yapılan değerlendirme sonucu 11/04/2019 tarih ve 2018/170 Esas, 2019/140 Karar sayılı kararıyla; davanın Ticaret Mahkemesinin görev alanına girdiği gerekçesiyle görevsizlik kararı verilmesi üzerine dosya tevzi bürosu tarafından mahkememize tevzi edilmesi üzerine mahkememiz esasına kayıt edilerek yargılamaya devam olunmuştur.
+TÜM DOSYA KAPSAMINDAN;Dava; davalının şirkete yatırım yapmak amacıyla davacının yatırdığı parayı şahsi işleri için kullanmak suretiyle dolandırıcılık yaptığı ve bu hususta Almanya'da yapılan yargılamada ceza aldığı ve davalının iflas etmesi nedeniyle davacının alacağını tahsil edemediği iddiası ile iflas masasına davalının kaydetmediği taşınmazın bulunduğu, bu nedenle davacının alacağını tahsil amacıyla yaptığı icra takibine itirazın iptali talebine ilişkindir.
+Buna göre, 6762 sayılı 336/5 - 321/son ve yine TMK 50/son madde ile BK 41.50 ve 51. madde gözönüne alındığında yönetim kurulu üyelerini vazifelerini kasten veya ihmal neticesi kanunun yüklediği vazifeleri yapmamalarından ötürü şirkete pay sahiplerine ve şirket alacaklılarına karşı müteselsilen mesul oldukları, 6102 sayılı TTK'da da 553 madde kapsamında bu yönde düzenleme olduğu, ancak bu tür davaların TTK 561. madde gereğince şirket merkezinin bulunduğu yer mahkemesinde açılması gerektiği, davalının yönetim kurulu başkanı ve ortağı olduğu ...'den'nin merkezinin ... olduğu, davalının süresinde yetki itirazında bulunduğu, bu haliyle davanın yetkisiz mahkemede açıldığı, Türk Mahkemelerinin yargı hakkının bulunmadığı, buna göre HMK 114/1-a ve 115/2 maddesi uyarınca dava şartı yokluğundan davanın usul yönünden reddine dair aşağıdaki hüküm kurulmuştur.
+HÜKÜM :Açıklanan gerekçeye göre;
+1-Dava şartı yokluğundan davanın reddine,
+2-Karar tarihine göre alınması gereken 44,40 TL harcın peşin alınan 1.559,84 TL harçtan mahsubu ile bakiye 1.515,44 TL'nin karar kesinleştiğinde ve talep halinde davacı tarafa iadesine,
+3-Davalı kendisini duruşmalarda vekil ile temsil ettirdiğinden karar tarihi itibarıyla yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince hesaplanan 2.725,00 TL (AAÜT 7/2 Maddesi Gereğince )vekalet ücretinin davacıdan tahsili ile davalıya verilmesine,
+4-Davacı tarafından yapılan yargılama giderlerinin davacı üzerinde bırakılmasına,
+5-Davacı tarafından yatırılan ve artan gider avansının karar kesinleştiğinde ve talep halinde davacıya iadesine,
+Dair verilen karar davacı vekilinin ve davalı vekilinin yüzüne karşı, gerekçeli kararın tebliğden itibaren 2 hafta içerisinde İstanbul Bölge Adliyesi ( İstinaf Mahkemesi ) nezdinde istinaf yolu açık olmak üzere verilen karar açıkça okunup, usülen anlatıldı12/11/2019
+
+Katip ...
+(e-imza)
+
+Hakim ...
+(e-imza)
