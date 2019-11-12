@@ -1,0 +1,13 @@
+8. Ceza Dairesi 2019/11177 E. , 2019/13716 K.
+
+"İçtihat Metni"
+
+İhbarname No : KYB - ....
+
+Başkasına ait banka veya kredi kartlarının izinsiz kullanılması suretiyle yarar sağlama suçundan şüpheli ... hakkında yapılan soruşturma sırasında, suç yeri itibarıyla dosyanın... Cumhuriyet Başsavcılığına gönderilmesine dair ...Cumhuriyet Başsavcılığının 10.09.2018 tarihli ve 2016/1565 soruşturma, 2018/69 sayılı yetkisizlik kararını müteakip, bu kez suç yeri bakımından dosyanın ...Cumhuriyet Başsavcılığına gönderilmesine ilişkin... Cumhuriyet Başsavcılığınca verilen 14.11.2018 tarihli ve 2018/183936 soruşturma,.... sayılı yetkisizlik kararı üzerine, ...Cumhuriyet Başsavcılığının yetkisizlik kararının kaldırılmasına dair... 18. Ağır Ceza Mahkemesinin 05.12.2018 tarihli ve 2018/1098 değişik iş sayılı kararını kapsayan dosyası ile ilgili olarak;
+Benzer bir olay sebebiyle Yargıtay 15. Ceza Dairesinin 26.11.2018 tarihli ve.... karar sayılı ilâmında "....Dairemizin 15.10.2018 tarih ve .... sayılı ilamı ile istikrar kazanmış daha birçok kararında da belirtildiği üzere, menfaat konusu paranın çekildiği yerde dolandırıcılık suçu tamamlanacağından yetkili yerin de bu doğrultuda belirlenmesi gerektiği...." şeklinde belirtildiği üzere, somut olayda, müştekinin .... .. Şubesi nezdinde bulunan kredi kartından internetten şifresiz şekilde.... adresinde bulunan üye iş yerinden para çekme işleminin yapıldığının anlaşılması karşısında, haksız menfaatin temin edildiği yerin... Cumhuriyet Başsavcılığının yargı çevresinde kaldığı gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nın 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 20.03.2019 gün ve 2087 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 04.04.2019 gün ve KYB/2019-35150 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+Kanun yararına bozma isteminin, yargı yerinin belirlenmesine ilişkin... 18. Ağır Ceza Mahkemesi'nin 05.12.2018 tarih ve .... değişik iş sayılı kararına yönelik karara ilişkin olması karşısında, Yargıtay Birinci Başkanlık Kurulu'nun 21.02.2018 günlü Resmi Gazete'de yayımlanan 09.02.2018 gün ve 2018/1 sayılı kararının Ceza Daireleri İşbölümüne ilişkin ortak hükümlerin 6. fıkrası ve 6545 sayılı Kanunun 31. maddesi ile değişik Yargıtay Yasasının 14. maddesi uyarınca, temyiz inceleme görevi Yargıtay Yüksek (5.) Ceza Dairesine ait olmakla Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesine, 12.11.2019 gününde oybirliğiyle karar verildi.
