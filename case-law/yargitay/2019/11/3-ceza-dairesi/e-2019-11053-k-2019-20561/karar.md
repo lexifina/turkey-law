@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2019/11053 E. , 2019/20561 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanığın adli sicil kaydında bulunan tekerrüre esas ilamlarından Trabzon 2. Sulh Ceza Mahkemesinin 07.01.2011 karar tarihli, 2010/335 Esas - 2011/11 Karar sayılı kararında TCK'nin 58. maddesinin birinci kez uygulandığı ve yargılama konusu suçun da bu karardan sonra yine tekerrür süresi içerisinde işlendiği, sanığın 5275 sayılı Kanun'un 108/3. maddesi gereğince ikinci kez mükerrir olduğunun gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+1)Hüküm tarihinde Akçaabat Açık Ceza İnfaz Kurumunda başka suçtan hükümlü olarak bulunan sanık duruşmaya getirtilmeden ya da SEGBİS sistemi aracılığıyla duruşmada hazır edilmeksizin hakkında mahkumiyet hükmü kurulması suretiyle, Avrupa İnsan Hakları Mahkemesinin (Ludi/İsviçre, B. No: 12433/86, 15/06/1992 P. 49/50; Artico/İtalya, B. No: 6694/74, 13/5/1980 P. 33; Sejdovic/İtalya, B. No: 56581/00, 1/3/2006 P. 81) kararlarında belirtildiği üzere savunma hakkı kısıtlanarak Avrupa İnsan Hakları Sözleşmesinin “Adil yargılanma hakkı” başlıklı 6. maddesine, Türkiye Cumhuriyeti Anayasası'nın “Hak arama hürriyeti” başlıklı 36. maddesi ile 5271 sayılı CMK'nin 196. maddesine muhalefet edilmesi,
+2)Sanığın yaralama eylemini 10 aylık kendini savunamayacak durumda bulunan altsoyuna karşı gerçekleştirmesi karşısında; 5237 sayılı TCK'nin 86/2. maddesine göre temel cezanın aynı olayda iki nitelikli halin (TCK'nin 86/3-a ve 86/3-b maddelerinin) birleşmesi nedeniyle 5237 sayılı TCK'nin 61. maddesindeki ölçütler ve 5237 sayılı TCK'nin 3. maddesindeki cezada orantılılık ilkesi dikkate alınarak alt sınırdan uzaklaşılarak tayin edilmesi gerekirken, yazılı şekilde cezanın alt sınırdan belirlenmesi suretiyle eksik cezaya hükmedilmesi,
+3)Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53/1. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, CMUK'un 326/son maddesi gereğince kazanılmış hakkın dikkate alınmasına,12.11.2019 gününde oy birliğiyle karar verildi.
