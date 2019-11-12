@@ -1,0 +1,11 @@
+13. Ceza Dairesi 2019/12458 E. , 2019/16549 K.
+
+"İçtihat Metni"BOZMA ÜZERİNE
+İTİRAZ
+Resmi belgede sahtecilik suçundan sanıklar ... ve ... hakkında yapılan duruşma sonunda; sanıkların mahkumiyetlerine ilişkin İzmir 3. Asliye Ceza Mahkemesi'nce verilen 04.11.2015 tarih ve 2015/435-922 E.-K. sayılı hükmün sanıklar tarafından temyizi üzerine, Dairemizin 19.03.2018 tarih ve 2016/16867-2018/3920 E.-K. sayılı ilamı ile düzeltilerek onanmasına karar verildiği, bu karara karşı Yargıtay Cumhuriyet Başsavcılığı’nın 18.10.2019 tarih ve 2019/95897 sayılı yazısı ile özetle, “dava zamanaşımının gerçekleşmesi nedeniyle sanıklar hakkındaki kamu davasının 5237 sayılı TCK'nın 66/1-e, 67/4 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca düşürülmesine karar verilmesi” gerektiği belirtilerek itiraz talebinde bulunulması üzerine dosya Dairemize gönderilmekle okunarak gereği görüşülüp düşünüldü:
+TÜRK MİLLETİ ADINA
+Yargıtay Cumhuriyet Başsavcılığı’nın 18.10.2019 tarih ve 2019/95897 sayılı itiraz istemi yerinde olduğundan KABULÜ ile;
+Dairemizin 19.03.2018 tarih ve 2016/16867-2018/3920 E.-K. sayılı ilamının kaldırılarak yeniden yapılan incelemede;
+Sanık ...'ın, yüzüne karşı verilen 04.11.2015 tarihli kararı 05.11.2015 tarihinde temyiz ettiğinin anlaşılması karşısında, sanığın temyiz isteminin süresinde olduğu kabul edilerek yapılan incelemede;
+Sanıkların eylemlerine uyan 5237 sayılı TCK'nın 204/1. maddesinde düzenlenen resmi belgede sahtecilik suçu için öngörülen cezanın türü ve üst sınırına göre, aynı Kanun’un 66/1-e ve 67/4. maddelerinde belirtilen 12 yıllık genel dava zamanaşımının, (sanıklardan en son ...’ın yakalandığı tarih olan 30.01.2006 tarihi esas alındığında) suç tarihi olarak kabul edilen 30.01.2006 gününden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanıklar ... ve ...’ın temyiz istemleri bu bakımdan yerinde görülmüş olduğundan hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun’un 8/1. maddesi aracılığıyla 1412 sayılı CMUK’nın 322. maddesinin verdiği yetkiye dayanılarak, 5271 sayılı CMK’nın 223/8. maddesi uyarınca sanıklar hakkında açılan kamu davalarının zamanaşımı nedeniyle DÜŞMESİNE, 12.11.2019 gününde oy birliğiyle karar verildi.
