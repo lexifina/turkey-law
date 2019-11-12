@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/27368 E. , 2019/11471 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm katılan adına ... Varlık Yönetimi A.Ş. vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanığın yetkilisi olduğu ... Boya ve Tekstil Ürün. Turz. İnş. San. ve Tic. A.Ş.nin, müşteki Finans Kiralama AŞ.den tarama ve tıraş makinası kiraladığı sonrasında kira bedelini ödeyememesi nedeniyle iade etmesi gereken suça konu eşyaları iade etmeyerek üzerine atılı güveni kötüye kullanma suçunu işlediği iddia edilen olayda, sanığın suç kastı olmadığına yönelik savunmaları, katılan vekili ve tanık beyanları ile tüm dosya bulunmaları ve tüm dosya kapsamından, suça konu eşya ile ilgili yapılan finans kiralama sözleşmesinin niteliği itibariyle belirli bir süre ödenen kira bedeli sonunda mülkiyetinin sanığa geçtiği, bu süre içinde kira bedelinin ödenmemesi yada eksik ödenmesi halinde akdin feshedilerek suça konu eşyanın müşteki tarafa iadesi ile birlikte ancak sanığın mevcut borçları nedeniyle yapılan haciz işlemi sırasında eşyaların alacaklılar tarafından alınması nedeniyle katılan şirkete iadeyi gerçekleştiremediği, taraflar arasındaki ihtilafa konu hukuki ilişkinin sözleşme şartlarını ihlal niteliğinde olduğu, sanığın üzerine atılı suçun unsurlarının oluşmadığı, taraflar arasındaki ihtilafın hukuki nitelikte olduğu gerekçesine dayanan mahkemenin beraat hükmünde bir isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan adına ... Varlık Yönetimi A.Ş. vekilinin suçun sübutuna ve eksik incelemeye yönelik temyiz itirazlarının reddiyle, hükmün ONANMASINA, 12/11/2019 tarihinde oybirliğiyle karar verildi.
