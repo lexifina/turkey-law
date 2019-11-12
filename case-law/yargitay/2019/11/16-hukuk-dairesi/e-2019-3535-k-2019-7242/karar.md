@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2019/3535 E. , 2019/7242 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın onanmasına ilişkin yukarıda belirtilen ilamın karar düzeltme yolu ile incelenmesi ... tarafından süresinde istenilmekle; inceleme raporu ve dosyadaki belgeler okundu GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay ilam tarihinde yürürlükte bulunan 5219 sayılı Kanunla değişik HUMK'nın 440. maddesi uyarınca, miktar ve değeri 19.680,00 TL'den az olan davalara ait hükümlerin onanması ve bozulmasına ilişkin Yargıtay kararlarına karşı, karar düzeltme yoluna gidilemez. Somut olayda; asıl davada dava dilekçesinde bildirilen dava değerinin 1.000,00 TL olarak gösterildiği, keşif sonucunda düzenlenen zirai bilirkişi raporunda çekişmeli taşınmaz bölümünün dava tarihi itibariyle değerinin 429,16 TL (ağaç ve zemin değerinin toplamı) olarak belirlendiği, yargılama sırasında da bir değer artışının yapılmadığı ve davanın bu değerler üzerinden karara bağlandığı anlaşılmakta olup davanın değerlerinin az yukarıda belirten miktarın altındadır. Bu nedenle davacı ... vekilinin karar düzeltme isteminin REDDİNE, peşin yatırılan karar düzeltme harcınının istek halinde ilgilisine iadesine, 12.11.2019 gününde oybirliğiyle karar verildi.
