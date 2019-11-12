@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2017/9359 E. , 2019/11499 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum veya kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık ve özel belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK'nın 158/1-d, 43/1, 62, 52/2, 53 ve 207/1, 62, 53 maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın sahte olarak oluşturduğu katılanın kimlik bilgileri ile düzenlenen sürücü belgesi fotokopisi ile ... abone numaralı telefon hattını çıkarttığı ve kullandığı, kullanımına ilişkin fatura bedelini ödemediği, bu suretle nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarını işlediğinin iddia edildiği somut olayda;
+1-Nitelikli dolandırıcılık suçundan kurulan mahkumiyet hükmünün incelenmesinde;
+Somut olayda, sanığın katılan adına tek telefon hattı çıkardığı, aynı telefon hattını birden fazla fatura dönemi kullanması şeklinde eylemin zincirleme suç hükümleri kapsamında değerlendirilemeyeceği gözetilmeksizin, 5237 sayılı TCK’nun 43/1. maddesinin uygulanması suretiyle fazla ceza tayini,
+2-Özel belgede sahtecilik suçundan kurulan mahkumiyet hükmünün incelenmesinde;
+Sanığın, sahte olarak oluşturduğu sürücü belgesiyle katılan adına abonelik sözleşmesi düzenlemesi şeklindeki eyleminin, 19.02.2014 tarih ve 28918 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 6518 sayılı Kanunun 104 ve 105. maddeleri ile değişik 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan 56. maddesinin 4. fıkrasındaki "Kişinin bilgisi ve rızası dışında işletmeci veya adına iş yapan temsilcisi tarafından abonelik tesisi, işlemi veya elektronik kimlik bilgisini haiz cihazların kayıt işlemi yapılamaz ve yaptırılamaz, bu amaçla gerçeğe aykırı evrak düzenlenemez, evrakta değişiklik yapılamaz ve bunlar kullanılamaz" ve 5. fıkrasındaki "Gerçeğe aykırı evrak düzenlemek veya değiştirmek suretiyle kişinin bilgi ve rızası dışında tesis edilmiş olan abonelikler kullanılamaz" hükmü karşısında; özel hüküm niteliğinde bulunan ön ödemeye tabi olan 5809 sayılı Elektronik Haberleşme Kanunu'nun 56. ve 63/10 . maddelerindeki suçu oluşturacağı gözetilmeden, suç vasfının özel belgede sahtecilik olarak kabulü ile yazılı şekilde hüküm kurulması,
+3-Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 Esas, 2015/85 Karar sayılı iptal kararının uygulanmasında zorunluluk bulunması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 12.11.2019 tarihinde oybirliğiyle karar verildi.
