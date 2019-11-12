@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2017/3841 E. , 2019/8469 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi 7. Hukuk Dairesi
+
+Rücuan tazminat davasının yapılan yargılaması sonunda; ilk derece mahkemesince ilâmda yazılı nedenlerle davanın kısmen kabulüne dair verilen karara karşı davacı Kurum ve davalı avukatları tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 7. Hukuk Dairesince davacı Kurum'un istinaf isteminin reddine, davalının istinaf isteminin kabulüne karar verilmiştir.
+... Bölge Adliye Mahkemesi 7. Hukuk Dairesince verilen kararın davacı Kurum ve davalı avukatlarınca temyiz edilmesi ve davalı avukatı tarafından da duruşma talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tâbi olduğu anlaşılmış ve duruşma için 12.11.2019 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü duruşmalı temyiz eden davalı adına Av. ... ile davacı Kurum adına Av. ... geldiler. Duruşmaya başlanarak, hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı günde Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davalıdan alınmasına, dosyanın kararı veren İlk Derece Mahkemesine gönderilmesine, 12/11/2019 gününde oybirliğiyle karar verildi.
