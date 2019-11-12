@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2019/5668 E. , 2019/37085 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dairemizin 16/04/2019 tarihli ve 2015/16402 Esas, 2019/30304 Karar sayılı ilamı ile hükmü temyiz etmeyen sanık ...'nun gıyabında verilen kararın, dosya kapsamına göre sanığın bilinen en son adresi olan ve yargılama aşamasında bildirilen adresine tebligat yapılması, tebligatın bila-tebliğ iade olması halinde 6099 sayılı Yasa ile değişik 7201 sayılı Yasanın 21/2. maddesi uyarınca MERNİS adresine tebligat yapılması gerekirken, bu hususa uyulmadan doğrudan 7201 sayılı Yasanın 35. maddesine göre yapılan tebligat usulsüz olduğundan, sanığa gerekçeli kararın bilinen en son adresi olan ve yargılama aşamasında bildirilen adresine usulüne uygun olarak tebliği için tevdii kararı verildiği halde, mahallinde Dairemiz kararının gereğinin yerine getirilmediğinin anlaşılması karşısında, 13/12/2011 tarihli kararın sanığın bilinen en son adresi olan ve yargılama aşamasında bildirilen adresine tebliğe çıkarıldığı ancak yapılan tebligatın bila-tebliğ iade olması nedeniyle sanık ...'nun MERNİS'te kayıtlı olan ".... Paşa Sk. No:15 D:2 .... 9875 ...." adresine 6099 sayılı Yasa ile değişik 7201 sayılı Yasanın 21/2. maddesine göre gerekçeli kararın tebliğ edilmesi, hükmü temyiz etmesi halinde temyiz dilekçesi eklendikten ve bu temyize ilişkin ek tebliğname de düzenlendikten sonra Dairemize iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.11.2019 tarihinde oy birliği ile karar verildi.
