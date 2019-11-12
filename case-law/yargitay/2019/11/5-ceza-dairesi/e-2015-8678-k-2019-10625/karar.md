@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2015/8678 E. , 2019/10625 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tefecilik
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Anayasanın 141/3, CMK'nın 34/1, 230/2 ve 289/1-g maddeleri gereğince, hakim ve mahkemelerin her türlü kararının gerekçeli olarak yazılmasının zorunlu olduğu, CMK'nın 230. maddesine göre de gerekçede delillerin tartışılması ve değerlendirilmesi, hükme esas alınan ve reddedilen kanıtların belirtilmesi, ulaşılan kanaatin denetime imkan verecek şekilde gerekçeleriyle gösterilmesi gerektiği, ayrıca sanığın katılana kazanç elde etmek amacıyla borç para vererek tefecilik suçunu işlediği iddia olunan somut olayda; katılandan faiz almadığına yönelik sanık savunması ile katılanın sanığın faiz karşılığı borç para verdiği yönündeki beyanları karşısında, maddi gerçeğin hiçbir kuşkuya yer vermeyecek şekilde ortaya çıkarılması açısından, sanığın, icra müdürlükleri nezdinde alacaklı olduğu takip dosyalarının araştırılıp, borçlularının faiz karşılığı sanıktan ödünç para alıp almadıklarına ilişkin olarak tanık sıfatıyla beyanlarına başvurulması, tefecilik yapıp yapmadığı hususunda kolluk araştırması yaptırılması, el konulan senetlerin bir kısmının alacaklısı olan ve sanığın kollukta alınan ifadesinde adı geçen ... ile ... ve...'ın tanık olarak dinlenmeleri sonrasında hasıl olacak sonuca göre hukuki durumunun takdir ve tayin edilmesi gerektiği gözetilmeden, eksik araştırma sonucu ve gerekçesiz olarak yazılı şekilde beraatine karar verilmesi,
+Kanuna aykırı, katılan Hazine vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca hükmün BOZULMASINA 12/11/2019 tarihinde oy birliğiyle karar verildi.
