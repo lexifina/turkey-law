@@ -1,0 +1,13 @@
+15. Hukuk Dairesi 2019/3423 E. , 2019/4586 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dava, sözleşmenin imzalanmayıp ihalenin iptâl edilmesi nedeniyle uğranılan zararların tahsili istemine ilişkindir. Mahkemece davanın reddine dair verilen karar, davacı vekilince yasal süresi içerisinde temyiz edilmiştir.
+Davacı vekili; davalı İdarenin 25.12.2005 tarihli "... Merkez ... Köyü İçme Suyu Tesisi + ... ... İnşaatı" ihalesini 31.12.2007 tarihinde hukuka aykırı şekilde iptâl etmesi nedeniyle, davacı şirketin uğradığı zararlardan fazlaya dair haklarını saklı tutarak, 50.000.00 TL zararın, ihalenin feshi tarihi olan 31.12.2007 tarihinden itibaren işleyecek ticari faiziyle birlikte davalı İdareden alınarak davacı şirkete verilmesine karar verilmesini istemiştir.
+Mahkemece, sözleşmenin yapılmasına hazırlık aşaması sayılan ihaleden dönülmesi ve yazılı sözleşme yapılamamış olması sebebiyle davacının, davalıdan olumlu zarar kapsamında gelir ya da kâr kaybı isteyemeyeceği gerekçesi ile davanın reddine karar verilmiştir.
+Yargıtay Hukuk Genel Kurulu'nun 21.03.2001 gün 2001/257-285 sayılı Kararı, Dairemizin yerleşik uygulama ve içtihatları ile Uyuşmazlık Mahkemesi'nin 03.02.1997 gün 4/3 sayılı kararlarına göre kamu kurumlarının taraf olduğu eser sözleşmesinden doğan davalarda feshin sözleşmeden önce veya sonraki sebeplere göre yapılıp yapılmadığı değerlendirilmeksizin sözleşmenin imzalanmasından önce ortaya çıkacak ihtilâflarda idari
+yargı görevlidir. Davada, sözleşmenin imzalanmayıp ihalenin iptâl edilmesi nedeniyle uğranılan zararların tahsili talep edilmiş olup, sözleşmenin imzalanmamış olması sebebiyle davaya konu taleplerin idari yargıda incelenmesi gerekir. Görev-yargı yolu hususu kamu düzeni ile ilgili olduğundan görevi gereği mahkemeler ve temyiz halinde Yargıtay'ca bu husus kendiliğinden gözönünde tutulması gerektiğinden davanın mahkemece yargı yolunun caiz olmaması nedeniyle usulden reddine kararı verilmesi gerekirken, yargılamaya devamla esas yönünden red kararı verilmesi doğru olmamıştır.
+Belirtilen sebeple kararın bozulması uygun bulunmuştur.
+SONUÇ: Yukarıda açıklanan nedenle davacının temyiz itirazının kabulü ile hükmün davacı yararına BOZULMASINA, 5766 sayılı Kanun'un 11. maddesi ile yapılan değişiklik gereğince Harçlar Kanunu 42/2-d maddesi uyarınca alınması gereken bakiye 37,20 TL temyiz başvurma harcının temyiz eden davacıdan alınmasına, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 13.11.2019 gününde oybirliğiyle karar verildi.
