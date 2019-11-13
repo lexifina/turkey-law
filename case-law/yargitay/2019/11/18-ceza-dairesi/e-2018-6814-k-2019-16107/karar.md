@@ -1,0 +1,16 @@
+18. Ceza Dairesi 2018/6814 E. , 2019/16107 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hakaret, tehdit
+HÜKÜMLER : Mahkumiyet
+
+KARAR
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu’nun 25/10/2018 tarihli 2018/4-394 esas ve 2018/478 sayılı kararında belirtildiği üzere; 6763 sayılı Yasa değişikliğinden önce de uzlaştırma kapsamında olan TCK’nın 125/1. maddesinde düzenlenen hakaret ve aynı Kanun'un 106/1. maddesinin 2. cümlesinde düzenlenen tehdit suçlarına ilişkin olarak usulüne uygun yerine getirilmiş olan uzlaştırma işlemlerinin yenilenmesinin gerekmediğinin anlaşılması karşısında tebliğnamedeki düşünceye iştirak edilmeyerek yapılan incelemede; başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1- Hakaret fiillerinin cezalandırılmasıyla korunan hukuki değer, kişilerin onur, şeref ve saygınlığı olup, bu suçun oluşabilmesi için, davranışın kişiyi küçük düşürmeye matuf olarak gerçekleşmesi gerekmektedir. Bir hareketin tahkir edici olup olmadığı bazı durumlarda nispi olup, zamana, yere ve duruma göre değişebilmektedir. Kişilere yönelik her türlü ağır eleştiri veya rahatsız edici sözlerin hakaret suçu bağlamında değerlendirilmemesi, sözlerin açıkça, onur, şeref ve saygınlığı rencide edebilecek nitelikte somut bir fiil veya olgu isnadını veya sövmek fiilini oluşturması gerekmektedir.
+Olay günü sanığın gönderdiği kabul edilen "Ben geliyom bak pazartesi beni bu şekil uğraştıracaksan işimiz var, hayırdır bak şu telfona ben yarın ordayım arkadaş senin için geliyom açta konuşak telefonu ", "insan gibi konuşuyok ya senin anlaman kıt galiba adam ol lan bak benim ağzımı bozdurma aç şu telefonu", "bak arkadaş ben Çorumdayım, geldim, senetteki adrese geliyom dünden beri arıyom adam gibi aç telefonu, beni ara konuşmamız lazım acil ber biçer döveri alacak adamları çağırdım adamlarda geliyo", "sen adam değil misin lan bir şey de ona göre iş yapak hangi dilden anlıyorsan o dilden konuşak bak insan gibi son msj atmam bundan sonra olacakları sen düşün" şeklinde ve kaba hitap tarzı niteliğindeki mesajların, katılanın onur, şeref ve saygınlığını rencide edici boyutta olmaması nedeniyle hakaret suçunun yasal unsurlarının somut olayda oluşmadığı gözetilmeden yetersiz gerekçe ile sanığın mahkûmiyetine karar verilmesi,
+2- Sanığın tehdit eyleminin yalnızca “...son msj atmam bundan sonra alacaklari sen dusun” şeklindeki sözleriyle oluştuğu, sanık tarafından gönderilen diğer mesajlar incelenip, tartışmanın bütünü ve söylendiği bağlam içinde değerlendirildiğinde tehdit niteliğinde olmadığı gözetilmeksizin, sanık hakkında TCK’nın 43. maddesinin uygulanması suretiyle fazla ceza tayini,
+Kanuna aykırı ve sanık ...'nın temyiz nedenleri yerinde görüldüğünden, tebliğnamedeki isteme uygun olarak HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 13/11/2019 tarihinde oy birliğiyle karar verildi.
