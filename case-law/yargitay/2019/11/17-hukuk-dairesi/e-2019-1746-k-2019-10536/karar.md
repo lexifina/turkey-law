@@ -1,0 +1,8 @@
+17. Hukuk Dairesi 2019/1746 E. , 2019/10536 K.
+
+"İçtihat Metni"Davacı ...ile davalılar ..., ... aralarındaki dava hakkında Alanya 2.Asliye Hukuk Mahkemesinden verilen 08.12.2015 gün ve 2015/363-2015/937 sayılı hükmün Dairenin 05.12.2018 gün ve 2016/9275-2018/11761 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davalı ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Mahkemenin, davanın açılmamış sayılmasına ilişkin kararı Dairemizin 05.12.2018 gün ve 2016/9275 Esas, 2018/11761 Karar sayılı ilamı ile bozulmuş kararın hatalı olduğundan bahisle davalı ... vekili karar düzeltme isteminde bulunmuştur.
+Karar düzeltme aşamasında davacı ...24.09.2019 tarihinde davadan feragat ettiğini beyan etmiş mahkemece davacının kimlik tespiti yapılmış, tercüman tarafından da beyanı tasdik edilmiştir. Davacı vekili davadan feragat ettiğinden, HUMK.’nun 95. maddesi gereği, feragat kesin bir hükmün hukuki sonuçlarını doğurur.
+Karar kesinleşinceye kadar davadan feragat edilebileceğinden feragata ilişkin bir karar verilmesi için kararın bozularak dosyanın mahalline gönderilmesi gerekir. (11.4.1940 gün ve 70 sayılı İ.İ.B.K. ve H.G.K.’nun 20.10.1981 gün ve E: 2-5, K: 683 sayılı kararı)
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin davadan feragati nedeni ile Dairemiz bozma karar gerekçesinin "davadan feragat nedeniyle bir karar verilmesi" şeklinde değiştirilerek yerel mahkeme kararının BOZULMASINA, tashihi karar peşin harcın karar düzeltme isteyen davalı ...'a geri verilmesine 13/11/2019 tarihinde oybirliğiyle karar verildi.
