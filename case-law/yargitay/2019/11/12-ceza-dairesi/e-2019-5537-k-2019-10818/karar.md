@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/5537 E. , 2019/10818 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/2-3, 62/1, 52/2-4. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, sanık müdafinin ceza miktarına ve sair nedenlere ilişkin temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmedilen kısa süreli hapis cezasının adli para cezasına çevrilmesine karar verilirken uygulanan Kanun maddesinin (50/1-a) gösterilmemesi suretiyle CMK'nın 232/6. maddesine ve adli para cezasının belirlenmesine esas alınan tam gün sayısının gösterilmemesi suretiyle TCK'nın 52/3. maddesine aykırı hareket edilmesi;
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün adli para cezasına çevirmeye ilişkin (3.) paragrafının hükümden çıkarılarak yerine “Sanığa verilen kısa süreli hapis cezasının sanığın kişiliği, şahsi, sosyal ve ekonomik durumu, yargılama sürecindeki davranışları ve suçun işlenmesindeki özelliklere göre, TCK’nın 50/1-a, 52/3. maddeleri gereğince 75 gün adli para cezasına çevrilmesine, TCK 52/2 maddesi gereğince günlüğü takdiren 20 TL'den paraya çevrilerek 1.500 TL ADLİ PARA CEZASI İLE CEZALANDIRILMASINA,” ibarelerinin eklenmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA; 13.11.2019 tarihinde oybirliğiyle karar verildi.
