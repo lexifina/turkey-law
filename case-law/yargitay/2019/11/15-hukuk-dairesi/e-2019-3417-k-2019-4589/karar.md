@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2019/3417 E. , 2019/4589 K.
+
+"İçtihat Metni"Davacı-birleşen dosya davalısı ... ile davalı-birleşen dosya davacısı ... İnş. Tur. Tic. ve San. A.Ş. arasındaki davadan dolayı ... 2. Asliye Ticaret Mahkemesince verilen 26.06.2019 gün ve 2017/571-2019/823 sayılı bozmaya uyularak verilen hükmün Yargıtayca incelenmesi davacı-birleşen dosya davalısı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Kararı temyiz eden davacı-birleşen dosya davalısından 218,50TL temyiz yoluna başvurma harcı, 44,40 TL maktu temyiz karar harcı, 44.40TL nispi temyiz karar harcı alınmış olup, birleşen dava yününden temyiz yoluna başvurma harcı alınmamış, nispi karar harcı eksik alınmıştır.
+492 sayılı Harçlar Kanunu'nun 32. maddesi uyarınca yargı işlemlerinden alınacak harçlar ödenmedikçe müteakip işlemler yapılmayacağından; mahkemece 6100 sayılı HMK geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nın 434/III. maddesindeki prosedüre göre birleşen davaya ilişkin 3.597,51 TL nispi temyiz karar harcı ile 218,50 TL temyiz yoluna başvurma harcı olmak üzere toplam 3.816,01 TL noksan harcın ikmâlinin sağlanarak temyiz incelemesini yapmak üzere Dairemize gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 13.11.2019 gününde oybirliğiyle karar verildi.
