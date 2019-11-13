@@ -1,0 +1,14 @@
+8. Ceza Dairesi 2019/14092 E. , 2019/13793 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama, hakaret, tehdit, mala zarar verme
+HÜKÜM : Mahkumiyet, beraat, düşme
+
+Gereği görüşülüp düşünüldü:
+Sanıklar ... ve ...'in temyizlerinin, haklarında verilen mahkumiyet kararlarına yönelik olduğu belirlenerek yapılan incelemede;
+1- Sanık ... hakkında kardeşe karşı basit yaralama suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde,
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanığın suçu işlemediğine ilişkin temyiz itirazı yerinde görülmediğinden reddiyle hükmün ONANMASINA,
+2- Sanık ... hakkında tehdit, hakaret, basit yaralama ve mala zarar verme suçlarından kurulan hükümlere yönelik temyiz isteminin incelenmesinde,
+Taraflara uzlaştırma teklifi yapılmış ise de, uzlaşma teklifinin yapıldığı tarihte sanığa atılı mala zarar verme ve tehdit suçlarının uzlaşma kapsamında bulunmadığı gibi sanığın katılanlara karşı suç tarihi itibariyle uzlaşma kapsamında bulunan hakaret ve basit yaralama suçlarını, uzlaşma kapsamına girmeyen mala zarar verme ve tehdit suçları ile birlikte işlemesi nedeniyle, 5271 sayılı Kanun'un 253/3. maddesinde “Uzlaştırma kapsamına giren bir suçun, bu kapsama girmeyen bir başka suçla birlikte işlenmiş olması hâlinde de uzlaşma hükümleri uygulanmaz.” hükmü uyarınca, uzlaşma hükümlerinin uygulanamayacağı ve yapılan uzlaştırma teklifinin de hukuken geçersiz olduğu, sanığın nitelikli tehdit suçunu işlediğine dair yeterli delil bulunmadığının anlaşılması karşısında; birlikte işlenen mala zarar verme, tehdit, hakaret ve basit yaralama suçlarının hüküm tarihinden sonra 02.12.2016 tarihinde yürürlüğe giren 6763 sayılı Kanunun 34. maddesi ile uzlaşma kapsamına alınması ve bu nedenle CMK.nın 253/3. maddesinin 2. cümlesinde yer alan engelin ortadan kaldırıldığı belirlenerek yapılan incelemede;
+02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK.nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve suç tarihi itibariyle sanığa isnat edilen 5237 sayılı TCK.nın 86/2, 125/1, 151/1, 106/1. maddeleri kapsamındaki suçların uzlaştırma kapsamına alındığı nazara alınarak, uzlaştırma işlemi yapılıp sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükümlerin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 13.11.2019 gününde oybirliğiyle karar verildi.
