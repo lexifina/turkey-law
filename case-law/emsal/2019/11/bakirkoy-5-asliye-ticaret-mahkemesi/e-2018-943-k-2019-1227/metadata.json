@@ -1,0 +1,14 @@
+{
+  "court": "Bakırköy 5. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Bakırköy 5. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/943",
+  "karar_no": "2019/1227",
+  "decision_date": "2019-11-13",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=540847000",
+  "source_id": "540847000",
+  "source_sha256": "11c8256972dc4692bda302d71c938c6df81a41c6c38f6b4bcea69efb4f2e397a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:540847000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
