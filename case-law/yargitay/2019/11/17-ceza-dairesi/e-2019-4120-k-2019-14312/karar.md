@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2019/4120 E. , 2019/14312 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanıklar hakkında hırsızlık, iş yeri dokunulmazlığının ihlali ve mala zarar verme suçlarından verilen hükümler temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+Sanıklar hakkında hırsızlık suçundan kurulan hükümlerde, haklarında TCK'nun 142/2-h, 143. maddeleri uyarınca tayin olunan 7 yıl 6 ay hapis cezası üzerinden aynı Yasa’nın 62. maddesi gereğince 1/6 oranında indirim yapılırken 6 yıl 3 ay hapis cezası yerine hesap hatası sonucunda 5 yıl 15 ay hapis cezası verilmek sureti ile eksik cezaya hükmedilmiş olması; eylemi birden fazla kişi ile gerçekleştiren sanıklar hakkında iş yeri dokunulmazlığının ihlali suçundan kurulan hükümde TCK'nun 119/1-c maddesinin uygulanmaması aleyhe temyiz bulunmadığından; iş yeri dokunulmazlığının ihlali suçundan kurulan hükümde, suç adının konut dokunulmazlığının ihlali olarak yanlış yazılması mahallinde düzeltilebilir yazım hatası olarak kabul edildiğinden; Anayasa Mahkemesinin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nun 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararları da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden; bozma sebebi yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanıklar ... ve ...’ın temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiriler dışında, usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 13.11.2019 tarihinde oy birliğiyle karar verildi.
