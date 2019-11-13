@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2019/4330 E. , 2019/5813 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada;
+Davacılar, mirasbırakanları ...'ın, ... ada ... parseldeki 19 nolu bağımsız bölümünü mirasçılarından mal kaçırmak amacıyla bedelsiz ve muvazaalı olarak ikinci eşi olan davalı ...'a satış suretiyle devrettiğini ileri sürerek tapunun iptali ile miras payları oranında adlarına tesciline karar verilmesini istemişlerdir.
+Davalı, bizzat parasını ödeyerek taşınmazı edindiğini, satış tarihinde bankadan parasını çektiğine dair banka dekontları olduğunu, mirasbırakanın ilk eşinden boşanırken bir kısım taşınmazlarını davacılara devrettiğini belirterek davanın reddini savunmuştur.
+Mahkemece, temlikin mal kaçırmak amacıyla muvazaalı olarak gerçekleştirildiği gerekçesi ile davanın kabulüne karar verilmiş, davalı vekilinin istinaf başvurusu ... Bölge Adliye Mahkemesi 1. Hukuk Dairesi tarafından esastan reddedilmiş; anılan kararın davalı vekili tarafından temyizi üzerine Dairece; “...Somut olayda; dinlenen davacı tanıklarından davacı ...’nin eşi, mirasbırakanın ilk eşinden boşanırken bir kısım taşınmazlarını davacılara bıraktığını, diğer davacı tanığı ... ise mirasbırakanın mallarının ölümünden sonra tüm mirasçılar arasında paylaşıldığını ifade etmiş, temlikin diğer mirasçılardan mal kaçırma amacıyla yapıldığı yönünde bir beyanda bulunmamışlardır. Öte yandan, salt bedeller arasındaki fark tek başına muvazaanın kanıtı değildir. Hal böyle olunca TMK 6. ve HMK 190. maddeleri uyarınca iddianın usulünce kanıtlanamadığı gözetilerek davanın reddine karar verilmesi gerekirken delillerin takdirinde yanılgıya düşülerek yazılı şekilde karar verilmesi doğru değildir...” gerekçesiyle bölge adliye mahkemesi kararı ortadan kaldırılarak, ilk derece mahkemesi kararı bozulmuş, ilk derece mahkemesince bozma ilamına uyularak yapılan yargılamada davanın reddine karar verilmiştir.
+Karar, davacılar vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...’ün raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+-KARAR-
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davacının yerinde bulunmayan temyiz itirazının reddiyle usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, harç peşin alındığından başkaca harç alınmasına yer olmadığına, 13/11/2019 tarihinde oybirliğiyle karar verildi.
