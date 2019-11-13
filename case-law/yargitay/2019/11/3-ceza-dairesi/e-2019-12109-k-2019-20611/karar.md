@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2019/12109 E. , 2019/20611 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Beraate dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Suç tarihi ve yargılama aşamasında 12 yaşından küçük mağdur ... adına şikayet hakkının ve kamu davasına katılma yetkisinin, yasal temsilcisi olan annesi ...’e ait olduğu, mağdurun annesinin 30.03.2015 tarihinde talimatla alınan ifadesinde sanıktan şikayetçi olmadığını beyan ettiği anlaşılmakla, Yargıtay Ceza Genel Kurulunun 20.05.2014 tarih, 2013/287 Esas ve 2014/273 sayılı kararı gereğince, katılan sıfatını almayan mağdurun temyiz hakkı bulunmadığından, mağdur vekilinin temyiz isteminin 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi uyarınca REDDİNE, 13.11.2019 gününde oy birliğiyle karar verildi.
