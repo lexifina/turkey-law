@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/4150 E. , 2019/10580 K.
+
+"İçtihat Metni"Davacı ... Varlık Yönetim A.Ş. ile davalılar ..., ... ve dahili davalı ... aralarındaki dava hakkında Doğubayazıt Asliye Hukuk Mahkemesinden verilen 05/02/2015 gün ve 2013/219-2015/63 sayılı hükmün Dairenin 05/02/2018 gün ve 2015/11750-2018/596 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde dahili davalı ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 384,00 TL para cezasının dahili davalı ...'dan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 17,70 TL kalan red harcının karar düzeltme isteyen dahili davalı ...'dan alınmasına, 13/11/2019 tarihinde oybirliğiyle karar verildi.
