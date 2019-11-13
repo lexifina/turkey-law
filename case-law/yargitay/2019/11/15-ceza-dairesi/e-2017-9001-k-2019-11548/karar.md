@@ -1,0 +1,17 @@
+15. Ceza Dairesi 2017/9001 E. , 2019/11548 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : 1-Sanık hakkında; TCK’nun 158/1-f-son, 62, 52/2, 53 maddeleri gereğince mahkumiyet
+2-Sanık hakkında; TCK’nun 204/1, 43/1, 62, 53 maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık müdafi tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın katılandan aldığı akaryakıt karşılığında suça konu sahte çekleri vermek suretiyle üzerine atılı suçları işlediği iddia edilen olayda;
+1-Dolandırıcılık suçu yönünden yapılan incelemede;
+Sanık savunmaları, katılan beyanları ile tüm dosya kapsamına göre;suça konu çeklerin önceden doğan borca karşılık verildiğinin anlaşılması karşısında, Yargıtay Ceza Genel Kurulu'nun 03/03/1998 gün ve 6/8–69 sayılı kararında açıklandığı üzere, önceden doğmuş bir borç için hileli davranışlarda bulunulması halinde, zarar veya borç kandırıcı nitelikte davranışlar sonucu doğmayacağından nitelikli dolandırıcılık suçunun unsurları itibariyle oluşmayacağı gözetilmeden, sanığın beraati yerine yazılı şekilde mahkumiyetine hükmedilmesi,
+Kabule göre de;
+5237 sayılı TCK'nın 158. maddesinin 1. fıkrasının (e), (f), (j) ve (k) bentlerinde sayılan hallerde adli para cezasının tayininde eğer suçtan elde edilen haksız menfaat miktarı belli ise; o takdirde tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde, asgari bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı kanunun 52. maddesi uyarınca, 20-100 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezası belirlenmesi gerektiği gözetilmeksizin, yazılı şekilde hüküm kurmak suretiyle eksik adli para cezası tayini,
+2-Resmi belgede sahtecilik suçu yönünden yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK'nın 43. maddesine göre "Bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi ya da aynı suçun birden fazla kişiye karşı tek bir fiille işlenmesi" durumunda zincirleme suç hükümlerinin uygulanması mümkün olup; aynı anda işlenen eylemlerde zincirleme suça ilişkin hükümlerin uygulanma olanağı bulunmadığı cihetle, somut olayda suça konu senetlerin farklı zamanlarda verilip verilmediği araştırılarak, farklı zamanlarda verildiğinin tespit edilmesi halinde eylemin kül halinde zincirleme şekilde resmi belgede sahtecilik suçunu oluşturacağı, farklı tarihlerde verildiğine dair delil bulunmaması halinde ise tek bir resmi belgede sahtecilik suçunu oluşturacağı ancak sanığın güttüğü amaç ve saik, suç konusunun önemi, kastın yoğunluğu ve sahte belge çeşitliliği dikkate alınarak temel cezanın alt sınırdan uzaklaşılarak belirlenmesi gerektiği gözetilmemesi,
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 13.11.2019 tarihinde oybirliğiyle karar verildi.
