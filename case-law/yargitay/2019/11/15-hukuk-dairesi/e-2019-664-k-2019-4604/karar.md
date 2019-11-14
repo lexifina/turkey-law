@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/664 E. , 2019/4604 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-... 2-... 3-... 4-... 5-...Mirasçıları a-... b-... c-... d-... e-... f-... g-..., feri müdahil ... (...) arasındaki davadan dolayı ... 1. Asliye Ticaret Mahkemesince verilen 15.12.2017 gün ve 2012/569-2017/643 sayılı hükmü bozan Dairemizin 21.11.2018 gün ve 2018/2258-4591 sayılı ilamı aleyhinde davalılar ile feri müdahil vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezasının karar düzeltme isteyen davalı ...'e, 384,00 TL para cezasının karar düzeltme isteyen davalılar ..., ..., ..., Mirasçıları ..., ..., ..., ..., ..., ... ve ...'e, 384,00 TL para cezasının karar düzeltme isteyen feri müdahil'e, yükletilmesine, 14.11.2019 gününde oybirliğiyle karar verildi.
