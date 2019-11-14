@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2019/10053 E. , 2019/16558 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-İİK'nın 333/a maddesine aykırılık suçuna ilişkin olarak kurulan hükme yönelik incelemede,
+Hükmüne uyulan Yargıtay bozma ilamı uyarınca, sanığa isnat edilen İİK’nın 333/a maddesinde düzenlenen “ticari işletme yöneticisinin alacaklıları zarara sokmak kastı ile borcu ödememesi” suçunun oluşması için, takibin kesinleştiği tarih itibariyle şirketin borcu ödeme gücüne sahip olması ve şirketin hukuken veya fiilen yönetim yetkisine sahip olan şirket yetkilisinin alacaklıyı zarara uğratmak kastıyla şirket borcunu ödememesi gerekmekte olup, takibin kesinleştiği 22/01/2015 tarihi itibariyle şirketin borcu ödeme gücüne sahip olup olmadığının tespiti için borçlu şirket defter ve belgeleri ile banka hesapları üzerinde karşılaştırılmalı olarak bilirkişi marifeti ile inceleme yaptırılıp, sonucuna göre sanığın hukuki durumlarının takdiri gerekirken, herhangi bir inceleme yapmadan eksik kovuşturma ile yazılı şekilde beraat karar verilmesi,
+Kanuna aykırı ve şikayetçi vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA,
+2-İİK'nın 337/a maddesine aykırılık suçuna ilişkin olarak kurulan hükme yönelik incelemede ise,
+Dosya kapsamında yer alan borçlu şirketin kayıtlı olduğu Vergi Dairesi Müdürlüğünün cevabı yazısı ile ticari faaliyetine devam edip etmediğinin tespiti amacıyla tescil adresinde yaptırılan Emniyet Müdürlüğü cevabı yazısının çelişkili olduğunun anlaşılması karşısında mahkemece bu çelişki giderilip, şikayet tarihini de kapsayan en son beyanname örnekleri getirtildikten sonra, delillerin bir bütün halinde değerlendirilmesi suretiyle sanığın hukuki durumunun tayin ve takdiri gerekirken, eksik kovuşturma ile yetinilerek yazılı şekilde beraat kararı verilmesi,
+Kanuna aykırı ve şikayetçi vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 14/11/2019 tarihinde oybirliğiyle karar verildi.
