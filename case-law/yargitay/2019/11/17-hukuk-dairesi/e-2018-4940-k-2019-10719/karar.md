@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2018/4940 E. , 2019/10719 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... Sigorta A.Ş., ..., ... aralarındaki dava hakkında ... 1. Asliye Hukuk Mahkemesinden verilen 03/11/2014 gün ve 2010/323-2014/547 sayılı hükmün Dairenin 12/04/2018 gün ve 2015/6142-2018/4094 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davacı ve davalılar ... ile ... vekilleri tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+6100 sayılı HMK'nun geçici 3/2. maddesi delaletiyle 1086 sayılı HUMK'nun 440/III-1 maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2018 tarihinden itibaren 15.910,00.-TL olarak belirlenmiştir.
+Davacı dava dilekçesiyle fazlaya dair haklarını saklı tutarak 20.000,00 TL maddi, 10.000,00 TL manevi tazminat talep etmiş, mahkemece 15.331,00 TL maddi, 5.000,00 TL manevi tazminata hükmedilmiş, davalılar ... Sigorta A.Ş., ..., ...’in temyizi üzerine maddi ve manevi tazminat hükümlerinin davalılar yararına bozulmasına karar verilmiştir. Dairemizin bozma ilam tarihi dikkate alındığında, davacı ve davalılar ... ile ... vekillerinin karar düzeltme dilekçesinin miktar itibariyle REDDİNE, tashihi karar peşin harcının istek halinde karar düzeltme isteyen davacı ve davalılar ... ile ...'e geri verilmesine, 14/11/2019 tarihinde oybirliğiyle karar verildi.
