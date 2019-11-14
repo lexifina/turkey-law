@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2017/2025 E. , 2019/10669 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki, tazminat davasının yapılan yargılaması sonunda, kararda yazılı nedenlerle davanın kabulüne dair hüküm davacı vekili tarafından yasal süresi içerisinde temyiz edilmekle dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalıya trafik sigortalı (...) aracın sebebiyet verdiği trafik kazasında, davacının ağır derecede yaralandığını, sürekli ve geçici iş gücü kaybına uğradığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, 100,00 TL. maddi tazminatın faizi ile davalıdan tahsiline karar verilmesini talep etmiştir.
+Mahkemece davanın kabulüne, 18.818,43 TL'nin 28/09/2012 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Davacı vekili, haricen yatırılan ve dosyaya dekont olarak sunulan 24/02/2016 tarihli 600,00 TL tutarındaki rapor ücretinin yargılama giderlerine eklenmediğini belirterek yapılan bu masrafı talep etmiştir. Davacı tarafça yargılama esnasında yatırılan ve belgesi dosyaya sunulan rapor ücreti de yargılama giderlerinden olup, bu masrafların da hükümde yargılama giderleri arasında gösterilmesi gerekirken bu yönden olumlu ya da olumsuz bir hüküm kurulmaması doğru değil bozma nedeni ise de; bu yanılgının giderilmesi yeniden yargılamayı gerektirmeyeceğinden hükmün bu yönden düzelterek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hüküm fıkrasının 5.bendinin hükümden tümden çıkarılarak yerine "Yine davacı tarafından yapılan 24,30 TL başvuru harcı, 206,95 TL posta masrafı, 600,00 TL bilirkişi ücreti, 675,00 TL Adli Tıp gideri olmak üzere toplam 1.506,25 TL yargılama giderinin davalıdan alınarak davacıya ödenmesine," ibaresinin yazılmasına, hükmün bu haliyle DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine, 14/11/2019 gününde oybirliğiyle karar verildi.
