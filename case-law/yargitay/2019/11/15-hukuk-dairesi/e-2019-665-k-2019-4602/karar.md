@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/665 E. , 2019/4602 K.
+
+"İçtihat Metni"Davacı ... İnş. Nak. ... San. ve Tic. Ltd. Şti. ile davalı ... Kaymakamlığı Sosyal Yardımlaşma ve Dayanışma Vakfı Başkanlığı arasındaki davadan dolayı ... Asliye Hukuk Mahkemesince verilen 17.03.2016 gün ve 2014/393-2016/124 sayılı hükmü onayan Dairemizin 19.12.2018 gün ve 2018/3972-2018/5164 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezasının karar düzeltme isteyen davalıya yükletilmesine, 492 sayılı Harçlar Kanunu'nun 13/j maddesi gereğince davalıdan harç alınmasına yer olmadığına, 14.11.2019 gününde oybirliğiyle karar verildi.
