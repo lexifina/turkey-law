@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2017/4073 E. , 2019/10640 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davalı vekilince istenmiş olmakla duruşma için tayin edilen 12.11.2019 Salı günü davacılar vekili Av. ...geldi. Davalı tarafından gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davacılar vekili dinlendikten sonra vaktin darlığından dolayı işin incelenerek karara bağlanması başka güne bırakılmış olup dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, 30.08.2011 günü meydana gelen tek taraflı trafik kazasında davalının trafik sigortacısı (...) olduğu araçta yolcu olan davacıların oğlunun vefat ettiğini, davacıların ölenin desteğinden yoksun kaldığını belirterek fazlaya ilişkin hakları saklı kalmak üzere şimdilik her bir davacı için 500,00 TL olmak üzere toplam 1.000,00 TL destekten yoksun kalma tazminatının davalıdan tahsilini talep etmiş, ıslah dilekçesi ile talebini artırmıştır.
+Davalı vekili, muhtelif tarihlerde hak sahiplerine ödemeler yapıldığını, ödemeler sonrasında müvekkilinin başka sorumluluğunun kalmadığını belirterek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre, davanın kabulü ile davacı ... için 17.391,00 TL, davacı ... için 15.178,00 TL destek tazminatının davalıdan alınarak davacılara verilmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 2.037,00 TL vekalet ücretinin davalıdan alınarak duruşmada vekille temsil olunan davacılara verilmesine, aşağıda dökümü yazılı 1.668,78 TL kalan onama harcının temyiz eden davalıdan alınmasına 14/11/2019 gününde oybirliğiyle karar verildi.
