@@ -1,0 +1,10 @@
+18. Ceza Dairesi 2018/4191 E. , 2019/16263 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakaret
+HÜKÜM : Mahkumiyet
+
+KARAR
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliğine göre dosya görüşüldü:
+Hakaret suçundan sanığa doğrudan tayin olunan adli para cezasının miktarına göre, karar tarihinde yürürlükte bulunan 6217 sayılı Yasa'nın 26. maddesiyle, 5320 sayılı Yasa'ya eklenen geçici 2. maddesi uyarınca, kesin nitelikte olduğu cihetle, Yerel Mahkeme tarafından temyiz isteminin reddine karar verilmesinde bir isabetsizlik görülmediğinden, sanığın temyiz itirazlarının reddiyle, tebliğnameye uygun olarak usul ve yasaya uygun bulunan temyiz isteminin reddine ilişkin kararın ONANMASINA, 14/11/2019 tarihinde oy birliğiyle karar verildi.
