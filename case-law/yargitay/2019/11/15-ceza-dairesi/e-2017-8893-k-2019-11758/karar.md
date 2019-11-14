@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/8893 E. , 2019/11758 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Beraat (ayrı ayrı)
+
+Nitelikli dolandırıcılık suçundan sanıkların beraatlerine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıkların yetkilisi ve yönetim kurulu üyesi oldukları özel hastane ile katılan kurum arasında imzalanan sözleşme uyarınca, söz konusu hastanede dahiliye servisine gelen hastaların katılan kurum nam ve hesabına tedavi edilmeleri mümkün olmadığı halde, sanıkların, gerçekte hastanenin dahiliye servisine gelip ortopedi servisinde muayene ve tedavileri yapılmayan 15 adet hastayı katılan kurumla anlaşma kapsamında bulunan ortopedi servisine gelen hastalar olarak göstermek suretiyle fatura düzenledikleri ve söz konusu faturaları katılan kuruma göndererek 769,77 TL kamu zararına neden oldukları, bu suretle sanıkların nitelikli dolandırıcılık suçunu işlediklerinin iddia edildiği olayda; sanık savunmaları, katılan ve tanık beyanları, katılan kuruma ait inceleme raporu ve ekleri, katılan kurum zararının sanık ... tarafından giderildiğine dair dekont ve tüm dosya kapsamına göre; söz konusu hastaneye gelen hastaların fiilen muayene ve tedavilerinin yapılmış olması karşısında, sanıkların suç işleme kastıyla hareket ettiklerine dair, mahkumiyetlerine yeterli her türlü şüpheden uzak kesin ve inandırıcı delil elde edilemediği anlaşılmakla, beraate ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin herhangi bir gerekçeye dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddi ile hükümlerin ONANMASINA, 14/11/2019 tarihinde oybirliğiyle karar verildi.
