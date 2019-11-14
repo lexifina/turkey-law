@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2018/5287 E. , 2019/7260 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL 1.FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada İstanbul 1.Fikrî ve Sınaî Haklar Hukuk Mahkemesi bozmaya uyularak verilen 25/09/2018 tarih ve 2018/179-2018/353 sayılı kararın Yargıtay'ca incelenmesinin davacı vekili tarafından istenilmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı şirket adına TPMK nezdinde 2004/29705 sayılı 3, 5 ve 35. sınıfta yer alan mal ve hizmetler bakımından tescilli “ALIX AVIEN OCEAN BREEZE” ibareli markanın tescil edildiği mal ve hizmetler yönünden KHK'da belirtildiği biçimde ciddi kullanımının bulunmadığını, söz konusu markanın müvekkili adına tescilli 2003/38014 sayılı “OCEAN” ibareli marka ile iltibasa mahal verir nitelikte bulunduğunu ileri sürerek davalı adına tescilli 2004/29705 sayılı markanın tescil olduğu tüm sınıflar yönünden kullanılmama nedeniyle hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama ve tüm dosya kapsamına göre, davanın açıldığı tarihte yürürlükte bulunan 556 sayılı KHK'nın 14. maddesinin Anayasa Mahkemesi kararı ile iptal edildiğinden oluşan hukuki boşluk nedeniyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava, kullanmama nedenine dayalı markanın hükümsüzlüğü istemine ilişkindir. Mahkemece, davanın açıldığı tarihte yürürlükte bulunan 556 sayılı KHK’nın 14. maddesinin Anayasa Mahkemesi'nin 14/12/2016 tarih, 2016/148/ E-2016/189 K. sayılı kararı ile iptal edildiğinden oluşan hukuki boşluk nedeniyle davanın reddine ve karşılıklı olarak yargılama masrafları ile vekalet ücretine hükmedilmesine yer olmadığına karar verilmiştir. Davanın dayanağı olan 556 sayılı KHK’nın 14. ve 42. maddelerinin Anayasa Mahkemecesince iptali nedeniyle hukuki dayanağı kalmayan dava hakkında konusuz kaldığı için karar verilmesine yer olmadığına ve yargılama masrafları ile vekalet ücretine ilişkin olarak davanın açılma tarihi itibariyle davacının dava açmakta haklı olup olmadığı değerlendirilmek suretiyle bir karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru görülmemiş, kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazının kabulüyle kararın BOZULMASINA, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine,14/11/2019 tarihinde oybirliğiyle karar verildi.
