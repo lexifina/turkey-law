@@ -1,0 +1,17 @@
+19. Ceza Dairesi 2019/31211 E. , 2019/14423 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 1072 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Aynı tarihli eylemi uyarınca sanık hakkında 7258 sayılı Kanuna aykırılık suçundan verilen mahkumiyet kararının, Dairemizin 26.03.2019 tarih, 2018/2246 Esas, 2019/6288 Karar sayılı ilamı ile düzeltilerek onanmasına karar verildiği anlaşılmakla tebliğnamedeki görüşe iştirak edilmemiştir.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yükletilen suçların sanık tarafından işlendiğinin kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmalann temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemlerin doğru olarak nitelendirildiği ve Kanunlar'da öngörülen suç tiplerine uyduğu,
+Anlaşılmış ve ileri sürülen başkaca temyiz nedenleri yerinde görülmediği gibi hükümleri etkileyecek oranda hukuka aykırılığa da rastlanmamıştır.
+Ancak,
+1-Sanığın adli sicil kaydında tekerrüre esas başka ilamı bulunmasına karşın, kesin nitelikteki Mersin (Kapatılan) 9. Sulh Ceza Mahkemesinin 21.05.2014 tarihli, 2014/166 Esas ve 2014/465 numaralı kararının TCK'nin 58. maddesi uyarınca tekerrüre esas alınması,
+2- Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nin 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş ve sanık müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün BOZULMASINA, bozma sebepleri 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 322. maddesi uyarınca, yeniden yargılama yapılmasına gerek olmaksızın düzeltilebilir nitelikte bulunduğundan, tekerrür uygulanmasına ilişkin hüküm fıkralarının çıkartılarak yerine, “ Mersin (Kapatılan) 9. Sulh Ceza Mahkemesinin 2013/257 E ve 2014/314 Karar sayılı ilamındaki kasten yaralama suçundan verilen 5 ay hapis cezasının tekerrüre esas olduğu anlaşıldığından, sanığa verilen hapis cezasının TCK’nin 58. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına; CMUK’nin 326/son maddesi uyarınca koşullu salıverme süresine eklenecek miktarın ‘3000,00 TL’ adli para cezası üzerinden belirlenmesine” ibaresi yazılmak ve hükümlerden TCK’nin 53. maddesinin uygulanmasına ilişkin bölümün çıkartılıp, yerine ''24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı iptal kararı da gözetilerek, kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak, TCK’nin 53. maddesinin uygulanmasına," ibaresi yazılmak suretiyle, başkaca yönleri kanuna uygun bulunan hükmün tebliğnameye uygun olarak DÜZELTİLEREK ONANMASINA, 14/11/2019 tarihinde oy birliğiyle karar verildi.
