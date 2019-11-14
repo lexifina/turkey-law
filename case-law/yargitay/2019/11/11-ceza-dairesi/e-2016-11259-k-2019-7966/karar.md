@@ -1,0 +1,19 @@
+11. Ceza Dairesi 2016/11259 E. , 2019/7966 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Mahkumiyet
+
+1-Sanık hakkında “2011 ve 2012 takvim yıllarında sahte fatura düzenleme” suçlarından açılan kamu davasında; sanığın, ...’ın kendisine bir hisse devri var, kabul edersen 500 TL vereceğini, bir sorun olmayacağını söylediğini, birlikte notere giderek şirketin eski ortağı ...’dan hisseleri devralıp ...’a şirket idaresi için vekalet verdiğini, sahte fatura düzenlemediğini savunması karşısında, maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti için;
+a) Sanığın 2011 ve 2012 takvim yıllarında düzenlendiği iddia olunan faturalardan, her takvim yılına ait kanaat oluşturacak sayıdaki asıllarının getirtilip sanığa gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması, kendisine ait olmadığını, ... veya...’a ait olduğunu söylemesi halinde; bu kişilerin CMK'nin 48. maddesi uyarınca çekinme hakkı hatırlatılarak tanık sıfatıyla dinlenmeleri ve faturalar gösterilerek faturalardaki yazı ve imzaların kendilerine ait olup olmadığının sorulması,
+b) ... veya... da faturalardaki yazı ve imzaların kendilerine ait olmadığını söyledikleri takdirde; yazı ve imza örnekleri temin edilerek, faturalardaki yazı ve imzaların sanığa veya bu kişilere ait olup olmadığı konusunda uzman bir kurum veya kuruluştan rapor alınması,
+c) Faturalardaki yazı ve imzaların, bu kişilere ait olduğunun belirlenmesi halinde, bu kişiler hakkında suç duyurusunda bulunulması ve dava açıldığı taktirde bu dava ile birleştirilmesi,
+d) Faturalardaki yazı ve imzaların sanığa ve bu kişilere ait olmadığının anlaşılması halinde ise;
+aa- Faturaları kullandığı belirlenen mükellefler hakkında karşıt inceleme raporu düzenlenip düzenlenmediğinin ilgili vergi dairesinden sorularak, düzenlenmiş ise onaylı örneklerinin getirtilmesi,
+bb- Aynı mükellefler hakkında dava açılıp açılmadığını araştırılması; dava açılmış ise, dosyalarının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin çıkartılarak dosya içine konulması,
+cc- Faturaları kullanan şirket yetkilileri veya kişilerin, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının, sanığı tanıyıp tanımadıklarının ve faturaların alınması konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması, sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ile yazılı şekilde hükümler kurulması,
+2- Kabule göre de;
+a)Yargıtay Ceza Genel Kurulu’nun 27.09.2011 tarih ve 2011/3-167-2011/194 sayılı kararında da açıklandığı üzere, sanığın mahkûmiyetine hükmedilen ceza davasında katılan kendisini vekille temsil ettirdiğinde, vekil duruşmalara katılmasa dahi karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca katılan lehine maktu vekâlet ücretine hükmedilmesi zorunlu olup, katılan lehine vekâlet ücreti yerine dilekçe yazım ücretine hükmedilmesi,
+b) Suç tarihlerinin “31.12.2011 ve 30.09.2012” tarihleri olmasına rağmen gerekçeli karar başlığında 31.12.2011 olarak eksik yazılması, yasaya aykırı,
+c) Hükümden sonra 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08/10/2015 tarihli 2014/140 esas ve 2015/85 karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın ve katılan vekilinin temyiz sebepleri bu nedenlerle yerinde görülmüş olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin istem gibi BOZULMASINA, 14.11.2019 tarihinde oy birliğiyle karar verildi.
