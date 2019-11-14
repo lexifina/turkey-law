@@ -1,0 +1,17 @@
+10. Hukuk Dairesi 2019/5825 E. , 2019/8640 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, bozmaya uyularak yapılan yargılama sonunda, ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, fer'i müdahil Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Mahkemenin, Yargıtay Dairesince verilen bozma kararına uyması sonunda, kendisi için o kararda gösterilen şekilde inceleme ve araştırma yaparak, yine, o kararda belirtilen hukuki esaslar gereğince hüküm verme yükümlülüğü doğar. “Usuli kazanılmış hak” olarak tanımlayacağımız bu olgu; mahkemeye, hükmüne uyduğu Yargıtay bozma kararında belirtilen çerçevede işlem yapma ve hüküm kurma zorunluluğu getirdiği gibi, mahkemenin kararını bozmuş olan Yargıtay Hukuk Dairesince; sonradan, ilk bozma kararı ile benimsemiş olduğu esaslara usuli kazanılmış hakka aykırı bir şekilde, ikinci bir bozma kararı verilememektedir (09.05.1960 gün ve 21/9 sayılı Yargıtay İçtihadı Birleştirme Kararı, Hukuk Genel Kurulu’nun 12.07.2006 gün, 2006/9-508 E., 2006/521 sayılı kararı).
+Mahkemenin, Yargıtay’ın bozma kararına uyması ile bozma kararı lehine olan taraf yararına bir usuli kazanılmış hak doğabileceği gibi, bazı konuların bozma kararı kapsamı dışında kalması yolu ile de usuli kazanılmış hak gerçekleşebilir. (Prof. Dr.Baki KURU, Usuli Müktesep Hak (Usule İlişkin Kazanılmış Hak) Dr. A. Recai Seçkin’e Armağan, Ankara Üniversitesi Hukuk Fakültesi Yayınları No. 351 Ankara, 1974, sayfa 395 vd.)
+Yargıtay tarafından bozulan bir hükmün bozma kararının kapsamı dışında kalmış olan kısımları kesinleşir. Bozma kararına uymuş olan mahkeme kesinleşen bu kısımlar hakkında yeniden inceleme yaparak karar veremez. Bir başka anlatımla, kesinleşmiş bu kısımlar, lehine olan taraf yararına usuli kazanılmış hak oluşturur. (04.02.1959 gün ve 13/5 sayılı YİBK).
+Eldeki davada ise, “ …Somut olayda; işyerinin kime ait olduğunun tam olarak belirlenmediği, adi ortaklık olarak ... ve ... adına mı tescil edildiği yoksa sadece ...’a mı ait olduğu belirlenmediği ve hüküm tesis edildiği anlaşılmıştır.
+Mahkemece, İşyerinin adi ortaklık olarak ... adına mı tescil edildiği yoksa sadece ...adına mı tescil edildiği saptanmalı ve sonucuna göre karar verilmelidir.” şeklinde verilen bozma ilamının yerine getirilmediği anlaşılmıştır.
+Mahkemece; bozma ilamının gereği yerine getirilerek, işyerinin adi ortaklık olarak Macit ve Remzi adına mı tescil edildiği yoksa sadece Remzi adına mı tescil edildiği saptanmalı, dönem bordrolarında işveren olarak Macit-... işveren olarak göründüğü de dikkate alınarak bunun sebebi araştırılmalı, işverenliğin belirlenmesi için oda kaydı, vergi dairesi kayıtları araştırılmalı ve sonucuna göre karar verilmelidir.
+Mahkemenin, yukarıda açıklanan maddi ve hukuki olgular doğrultusunda araştırma yaparak, elde edilecek sonuca göre bir karar vermesi gerekirken, eksik araştırma sonucu yazılı şekilde hüküm kurması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, fer'i müdahil Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hükmün sair yönleri incelenmeksizin bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 14/11/2019 gününde oybirliğiyle karar verildi.
