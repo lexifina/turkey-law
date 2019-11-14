@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2018/12629 E. , 2019/18406 K.
+
+"İçtihat Metni"MAHKEMESİ : Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 6. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte ... 1. Asliye Hukuk Mahkemesinin 2016/406 E. - 2018/290 K. sayılı kararın Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare vekilince yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 6. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, davacı idare vekilince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle ... Bölge Adliye Mahkemesi 6. Hukuk Dairesince verilen istinaf başvurusunun esastan ret kararı kaldırıldıktan sonra ... 1. Asliye Hukuk Mahkemesinin 2016/406 E.-2018/290 K. sayılı kararının incelenmesinde,
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki ... ili Merkez ilçesi .... mahallesi 188 ada 5 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsalin üstün ve eksik yönleri belirlenip kıyaslaması yapılarak değer biçilmesine ve tespit edilen bedelin davacı idarenin kıymet takdir komisyonu raporunda belirlenen kısmının hükmün kesinleşmesi beklenmeden, kalan kısmının ise Kamulaştırma Kanununun 7139 sayılı Kanun ile değişik 10. maddesi uyarınca karar kesinleştiğinde davalı tarafa ödenmek üzere bloke edilmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Dava konusu taşınmazın tapu maliki ... kızı...'ye kayyım tayin edilerek taraf teşkili sağlandığından bu davalı payına düşen kamulaştırma bedelinin derhal kayyıma ödenmesine karar verilmesi gerekirken, 3'er aylık vadeli hesaba yatırılarak tapu malikine ödenmesine karar verilmesi,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapmayı gerektirmediğinden;
+Gerekçeli kararın hüküm fıkrasının 1'inci bendinin 3'üncü paragrafında yazılı (tapu malikine) kelimelerinin çıkartılmasına, yerine (davalı kayyımına derhal) yazılmasına, aynı fıkranın 4'üncü paragrafında yazılı (tapu malikine) kelimelerinin çıkartılarak, yerine (davalı kayyımına) yazılmasına,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin .... Bölge Adliye Mahkemesi 6. Hukuk Dairesi'ne GÖNDERİLMESİNE, 14/11/2019 gününde oybirliğiyle karar verildi.
