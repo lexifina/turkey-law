@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2018/7840 E. , 2019/18392 K.
+
+"İçtihat Metni"MAHKEMESİ : Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı taraf vekilleri ile feri müdahil vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 5. Hukuk Dairesince istinaf isteminin kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi taraf vekilleri ile feri müdahil vekilince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri ile feri müdahil vekilince yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince kabulü ile kamulaştırma bedeline uygulanacak yasal faiz hükmü yönünden HMK’nun 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında hüküm kurulmasına dair verilen karar davacı idare, davalılar ile feri müdahil vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki ... İlçesi, ... Mahallesi 43576 ada 2 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1)Hazine fazlalığına karşılık gelen kısım 97.55 m2 olup bu kısmın bedeli depo edilmesine rağmen, hüküm de alanın 95.56 m2 olarak gösterilmesi,
+2)Dava konusu taşınmazın mülkiyet ihtilafı bulunan kısma isabet eden bedelin Kamulaştırma Kanunu 18/3 maddesi uyarınca mülkiyet ihtilafıyla ilgili davanın sonucunda belli olacak hak sahibine ödenmek üzere üçer aylık vadeli hesaba yatırılmış olup, bu bedel hak sahibine karar tarihi itibariyle ödenemeyeceğinden aynı yasanın 10/9. fıkrası uyarınca işletilecek yasal faizin bitiş tarihinin mülkiyet ihtilafına ilişkin ... 3. Asliye Hukuk Mahkemesinin 2017/133 E sayılı kararının kesinleşme tarihi olması gerektiğinin düşünülmemesi,
+Doğru değilse de; bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının;
+a)3 numaralı bendinde yer alan (95.56) sayısının hükümden çıkartılmasına, yerine (97.55) sayısının yazılmasına,
+b)3 numaralı bendinde yer alan (17.10.2017) ibaresinin çıkartılmasına, yerine (mülkiyet ihtilafına ilişkin ... 3. Asliye Hukuk Mahkemesinin 2017/133 E. sayılı kararının kesinleşme ) cümlesinin yazılmasına,
+Hükmün böylece HMK'nun 370/2.maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nın 373/1 maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 5. Hukuk Dairesine GÖNDERİLMESİNE, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 14/11/2019 gününde oybirliğiyle karar verildi.
