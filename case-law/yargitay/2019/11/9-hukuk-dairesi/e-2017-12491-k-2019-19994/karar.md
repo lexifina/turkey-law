@@ -1,0 +1,8 @@
+9. Hukuk Dairesi 2017/12491 E. , 2019/19994 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+YARGITAY KARARI
+
+1-)Davacının hizmet döküm cetvelinde 01/01/2004-29/02/2004 tarihleri arasında çalıştığı görünen ... SGK sicilli işyerinin davalılar ile ilgisini gösteren belgelerin, bu işyerinin Devlet kurumu ile olan var ise hizmet alım sözleşmesi, taşeronluk, müteahhitlik, alt işverenlik ve sair sözleşmenin, bu işyerine ait işyeri bilgilerini içeren belgelerin SGK’ndan, davalılardan ve vekillerinden, ayrıca davacı vekilinden Mahkeme tarafından yazı ile istenerek gönderilmesi,
+2-)Bu işyerinin tespiti bakımından, davalılardan ve vekillerinden Mahkeme tarafından yazı ile 01/01/2004-29/02/2004 tarihleri arasında davalı Kurum’a bağlı olan hastahanenin yaptığı hizmet alım sözleşmelerinin celbedilerek gönderilmesi,
+3-)SGK’na Mahkeme tarafından müzekkere yazılarak, davacının 01/08/2011 tarihi itibari ile emekliliğe hak kazanıp kazanmadığı, bu tarih veya civarında emekliye ayrılıp ayrılmadığı, bu tarih ve civarında emekliye ayrılmadı ise ya da emekliliğe hak kazanmadı ise hangi tarihte emekliliğe hak kazandığı, hangi tarihte emekliye ayrıldığı hususlarına ilişkin tüm belgelerin, ayrıca bu tarih itibari ile yaş hariç emeklilik koşullarını prim gün sayısı ve sigortalılık süresi bakımından tamamlayıp tamamlamadığının, SGK’na emeklilik ya da yaş hariç emeklilik koşulları olan prim gün sayısı ve sigortalılık süresinin bildirilmesi / tespiti bakımından başvurup başvurmadığı, başvurmuş ise hangi tarihte başvurduğuna ilişkin belgelerin ve davacının başvuru dilekçelerinin celbedilerek gönderilmesi için dosyanın ilk derece Mahkemesi’ne GERİ ÇEVRİLMESİNE 14/11/2019 gününde oybirliği ile karar verildi.
