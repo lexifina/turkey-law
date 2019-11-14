@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2019/2846 E. , 2019/13881 K.
+
+"İçtihat Metni"
+
+6136 sayılı Ateşli Silâhlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun'a muhalefet suçundan sanık ...’un anılan Kanun'un 12/1-son ve 5237 sayılı Türk Ceza Kanunu'nun 62/1. maddeleri gereğince 4 yıl 2 ay hapis ve 10.000,00 Türk lirası adli para cezası ile cezalandırılmasına dair... Asliye Ceza Mahkemesinin 27.03.2012 tarihli ve 2007/271 esas, 2012/230 sayılı kararını kapsayan dosyası ile ilgili olarak;
+Dosya kapsamına göre, iddianamedeki anlatıma, sevk maddesine ve hüküm tarihine göre, sanık hakkında 6136 sayılı Kanun'un 12/1. maddesine aykırı davranma suçundan açılan davaya bakma ve delillerin takdir görevinin anılan Kanun'un 12/1. maddesinde öngörülen cezanın üst sınırı ve hüküm tarihi itibariyle yürürlükte bulunan 5728 sayılı Kanun'la 6136 sayılı Kanun'da yapılan değişiklik ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 12. maddesi uyarınca ağır ceza mahkemesine ait bulunduğu gözetilmeden yazılı biçimde hüküm kurulmasında isabet görülmediğinden bahisle 5271 sayılı CMK.nın 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 21.01.2019 gün ve 2017/5477 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 14.02.2019 gün ve KYB/2019-15346 sayılı ihbarnamesi ile Dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+İddianamedeki anlatıma, sevk maddesine ve hüküm tarihine göre, hükümlü ... hakkında 6136 sayılı Yasanın 12/1-son madde ve fıkrasına aykırı davranma suçundan açılan davaya bakma ve delillerin takdir görevini 6136 sayılı Yasanın 12/1. madde ve fıkrasında öngörülen cezanın üst sınırı ve hüküm tarihi itibariyle yürürlükte bulunan 5728 sayılı Yasayla 6136 sayılı Yasada yapılan değişiklik ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 12. maddesi uyarınca ağır ceza mahkemesine ait bulunduğu gözetilmeden yazılı biçimde hüküm kurulması,
+Yasaya aykırı ve Adalet Bakanlığının kanun yararına bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığınca düzenlenen ihbarname yerinde görüldüğünden... Asliye Ceza Mahkemesinin 27.03.2012 tarih ve .... sayılı kararının CMK.nın 309/4-b maddesi uyarınca BOZULMASINA, müteakip işlemlerin merciince yapılmasına, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 14.11.2019 gününde oybirliğiyle karar verildi.
