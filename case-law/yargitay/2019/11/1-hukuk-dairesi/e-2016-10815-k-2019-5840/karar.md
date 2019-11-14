@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2016/10815 E. , 2019/5840 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada;
+Davacılar, mirasbırakan ...'ın zilyedi olduğu ve yapılan kadastro uygulaması sonucunda oluşan ... ada ... parseli 2981 Sayılı Yasanın 13. maddesindeki yasal sınırlamayı bertaraf etmek amacıyla davalı oğlu ... adına tescil ettirdiğini, tescilin muvazaalı olduğunu ileri sürerek ... ada ... parsel sayılı taşınmazın davalı adına olan tapu kaydının iptali ile miras payları oranında adlarına tesciline karar verilmesini istemişlerdir.
+Davalı, dava konusu taşınmazın tescil tarihinde tapusuz olduğunu, bu nedenle muris muvazaasına dayalı eldeki davanın açılamayacağını, taşınmazın kadastro tespiti ile adına tescil edildiğini, mirasbırakandan intikal etmediğini belirterek davanın reddini savunmuştur.
+Mahkemece, davada muris muvazaasına dayanılamayacağı, tenkis isteminde de bulunulmadığı gerekçesi ile davanın reddine karar verilmiştir.
+Karar, davacılar vekili tarafından süresinde duruşma istekli temyiz edilmiş olmakla; Tetkik Hakimi ...’nun raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+-K A R A R-
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye, delillerin takdirinde bir isabetsizlik bulunmamasına ve özellikle HMK’nın 140/3. bendinde belirtildiği üzere; ön inceleme duruşmasının sonunda, tarafların sulh veya arabuluculuk faaliyetinden bir sonuç alıp almadıklarının, sonuç alamadıkları takdirde anlaşamadıkları hususların nelerden ibaret olduğunun tutanakla tespit edileceği, bu tutanağın altının, duruşmada hazır bulunan taraflarca imzalanacağı ve tahkikatın bu tutanak esas alınmak suretiyle yürütüleceği düzenlenmiş olup somut olayda ön inceleme duruşmasında uyuşmazlığın "... ilçesi, ... ada, ... nolu parselle ilgili davalıya intikalinde muris muvazaası (dava dilekçesinde ve tedbire itiraz dilekçesinde, bu celse duruşma tutanağında belirtildiği şekilde) bulunup bulunmadığı buna dayalı tapu iptal davası olduğu’’ şeklinde nitelendirildiği ve davacı tarafın buna bir itirazda bulunmadığı gözetilerek yazılı şekilde karar verilmesi doğru olduğuna göre; davacıların yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı 15.20 TL bakiye onama harcının temyiz eden davacılardan alınmasına, 14/11/2019 tarihinde oybirliğiyle karar verildi.
