@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2019/3092 E. , 2019/5329 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+01/07/2016 tarihinde kabul edilip 23/07/2016 günlü Resmi Gazetede yayımlanarak yürürlüğe giren 6723 sayılı Yasa'nın 21. maddesi ile 2797 sayılı Yargıtay Kanunu'nun 60. maddesinin 3. fıkrası değiştirilmiştir. Bu düzenlemeye göre, dosya kendisine gönderilen ilgili hukuk dairesi bir ay içinde yapacağı ön inceleme sonucunda işbölümü bakımından kendisini görevli görmez ise gerekçeleri ile birlikte dosyayı bir ay içinde görevli Daireye gönderecektir.
+Bu durumda dosya içeriğine, temyizin kapsamına, uyuşmazlığın bir bölümünün kooperatif ile üyesi arasında bulunduğu ve dosya kapsamından mahkemece ilk olarak 07/10/2010 tarihinde karar verildiği, temyizi üzerine dosyanın Yargıtaya geldiği Dairemizce ve Yargıtay 23. Hukuk Dairesi'nce görevsizlik kararı verilmesi üzerine Yargıtay Hukuk Daireleri Başkanlar Kurulunun 12/04/2012 tarihli kararıyla Yargıtay 23.Hukuk Dairesi'nin görevli Daire olarak belirlendiği, anılan Dairece temyiz incelemesi duruşmalı yapılarak 29/09/2012 tarihinde mahkeme kararının bozulduğu, bozmaya uyularak yapılan yargılama sonucu 24/10/2013 tarihli kararın verildiği, temyizi üzerine dosyanın Yargıtay'a gönderildiği Yargıtay 13.Hukuk Dairesi ve Dairemizce görevsizlik kararı verildiği ve temyiz incelemesinin yine duruşmalı olarak Yargıtay 23. Hukuk Dairesi tarafından yapılarak mahkeme kararının bozulduğu, mahkemece bozmaya uyularak karar verildiği anlaşılmakla temyiz inceleme görevi Yargıtay Kanunu'nun 14. maddesi ve Başkanlar Kurulu kararı uyarınca Yargıtay 23. Hukuk Dairesine aittir.
+Ne var ki Yargıtay 23. Hukuk Dairesince de görevsizlik kararı verildiğinden dosyanın görevli Dairenin belirlenmesi için Yargıtay Hukuk İşbölümü İnceleme Kuruluna gönderilmesine 15/11/2019 gününde oy birliğiyle karar verildi.
