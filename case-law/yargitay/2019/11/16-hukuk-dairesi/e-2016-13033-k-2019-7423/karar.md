@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/13033 E. , 2019/7423 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "ara karar uyarınca, delillerini bildirmesi için davalıya yapılan tebligat, Tebligat Yasası'nın 21/2. maddesine uygun olmadığı halde mahkemece, "kesin süre içerisinde delil bildirilmediği" gerekçesiyle yazılı şekilde hüküm kurulmasının isabetsiz olduğuna" değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne 402 ada 1 ve 403 ada 1 parsel sayılı taşınmazların kadastro tespitlerinin iptali ile tarla vasfıyla beyanlar hanesine "Taşınmaz 2/B maddesi uyarınca orman sınırları dışına çıkartılmıştır, taşınmazın 3/9 hissesi ..., 3/9 hissesi ..., 1/9 hissesi ..., 1/9 hissesi..., 1/9 hissesi ...'ın kullanımındadır." şerhi verilerek Hazine adına tapuya tescillerine karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 18.11.2019 gününde oybirliği ile karar verildi.
