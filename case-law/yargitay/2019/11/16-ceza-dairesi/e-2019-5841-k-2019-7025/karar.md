@@ -1,0 +1,19 @@
+16. Ceza Dairesi 2019/5841 E. , 2019/7025 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm :TCK'nın 314/2, 3713 sayılı Kanunun 3, 5/1, TCK'nın 62/1, 53, 58/9, 63. maddeleri gereği
+mahkumiyetine dair istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Dosya kapsamında bulunan ve hükme esas alınan hukuka uygun şekilde elde edilmiş delillere göre sanığın örgüt üyesi olarak kabulünde isabetsizlik bulunmadığından yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Suç işlemek amacıyla örgüt kurma, yönetme, örgüte üye olma, üye olmamakla birlikte örgüt adına suç işleme veya örgüte bilerek isteyerek yardım etme suçlarında etkin pişmanlık, şahsi cezasızlık veya cezadan indirim yapılması gereken haller olarak kabul edilmiştir.
+Amaç suçun işlenişine iştirak etmeksizin, hakkında bir soruşturma başlamadan önce örgütten gönüllü olarak ayrıldığını ilgili makamlara bildirmesi halinde (221/2 m.), hakkında soruşturma başladıktan sonra, gönüllü olarak teslim olup, örgütün yapısı ve faaliyetleri çerçevesinde işlenen suçlarla ilgili bilgi vermesi (221/4 m. ilk cümle), verilen bilgilerin samimi ve örgütlü suçlarla mücadelede yararlı olması halinde, sanık yakalandıktan sonra pişmanlık duyarak örgütün dağılmasını veya mensuplarının önemli ölçüde yakalanmasını sağlamaya elverişli bilgi vermesi halinde (221/3 m.), sanık hakkında şahsi cezasızlık nedeni uygulanacaktır.
+Amaç suça elverişli vahim nitelikte sayılan eylemler gerçekleştirilmeden yakalanan, örgüt kuran, yöneten, örgüte üye olan, üye olmamakla birlikte örgüt adına suç işleyen veya örgüte bilerek isteyerek yardım edenlerin örgütün yapısı ve faaliyetleri hakkında bilgi vermesi halinde cezadan indirim yapılacaktır (221/4. fıkra 2. cümle).
+Bu açıklamalar karşısında tüm dosya kapsamı değerlendirildiğinde;
+Sanığın tüm aşamalarda etkin pişmanlık hükümlerinden faydalanmak istediğini beyanla, örgüte katılışı, örgütsel faaliyetleri ve bildiği örgüt mensuplarına ilişkin bilgi vererek, kendisinin sabit hattan arandığını ifade edip, mahrem imamın kod ismini bildiren sanığın, etkin pişmanlıktan yararlandırılmaması için bu beyanlarının samimi olmadığı ve örgütün faaliyetlerini ve mensuplarını gizlemek istediği iradesinin açıkça ortaya konulması gerektiği, daha önce deşifre olmuş örgüt mensuplarının isimlerinin ifadede yer almış olması nedeniyle etkin pişmanlıktan yararlanamayacağına ilişkin kabulün yasanın gerekçesi ve amacına hizmet etmeyeceği gibi, yerleşik uygulamalara da aykırı olacağı gözetilerek;
+Gerektiği takdirde sanığın beyanlarına başvurup ifadesinde geçen mahrem imam da teşhis ettirilerek, ayrıca sabit hat ve ardışık aramaya ilişkin ilgili emniyet birimlerince araştırma yapılmak suretiyle sanığın hukuki konumunun buna göre belirlenmesi gerekirken yetersiz gerekçeyle yazılı olduğu şekilde karar verilmesi;
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı BOZULMASINA, sanığın tutuklulukta geçirdiği süre, atılı suç için kanun maddelerinde öngörülen ceza miktarı ve mevcut delil durumu gözetilerek tutukluluk halinin devamına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Şanlıurfa 5. Ağır Ceza Mahkemesine, kararın bir örneğinin Gaziantep Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.11.2019 tarihinde oybirliğiyle karar verildi.
