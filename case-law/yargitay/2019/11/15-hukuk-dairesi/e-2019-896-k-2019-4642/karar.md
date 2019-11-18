@@ -1,0 +1,10 @@
+15. Hukuk Dairesi 2019/896 E. , 2019/4642 K.
+
+"İçtihat Metni"Davacı ... Müt. İnşaat Emlak Taah. Tic. Ltd. Şti. ile davalılar 1-... 2-... 3-..., birleşen 2010/513 Esas sayılı davada davacılar 1-... 2-... 3-... ile davalı ... ... Müh. Müt. İnşaat Emlak Taah. Tic. Ltd. Şti. arasındaki davadan dolayı ... 11. Asliye Hukuk Mahkemesince verilen 01.04.2015 gün ve 2015/61-2015/146 sayılı hükmü onayan 23. Hukuk Dairesi'nin 07.11.2018 gün ve 2016/308-2018/5187 sayılı ilamı aleyhinde davacı-birleşen dosya davalısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Karar düzeltme talebinin kural olarak temyiz incelemesini yapan Yargıtay Hukuk Dairesince incelenmesi gerekmekte ise de; Yargıtay Büyük Genel Kurulu'nun 09.02.2018 gün 2018/1 sayılı işbölümü kararı ile arsa payı karşılığı inşaat yapım sözleşmesinden kaynaklanan ve 01.07.2016 tarihinden sonra temyiz ya da karar düzeltme talepli olarak Yargıtay'a gelen dosyalardaki temyiz ya da karar düzeltme taleplerini incelemek görevi Yargıtay 15. Hukuk Dairesi'ne verildiğinden karar düzeltme talebi Dairemizce incelenmiştir.
+Birleşen davada 16.000,00 TL'nin tahsili talep edilmiş, 10.587,01 TL'ye hükmedilmiştir. 14.07.2004 gün ve 5219 sayılı Yasa'nın 2 A-e maddesiyle değiştirilen HUMK'nın 440. maddesi uyarınca 01.01.2018 tarihinden itibaren miktar ve değeri 15.910,00 TL'den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “Karar düzeltme” yoluna başvurulamayacağından birleşen dosya davalısının karar düzeltme dilekçesinin REDDİNE,
+Asıl davada davacının karar düzeltme talebine gelince;
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen davacı-birleşen dosya davalısına yükletilmesine, 18.11.2019 gününde oybirliğiyle karar verildi.
