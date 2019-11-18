@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8291 E. , 2019/10726 K.
+
+"İçtihat Metni"Terör örgütü propagandası yapmak suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul 14. Ağır Ceza Mahkemesiyle Tunceli 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve İstanbul 14. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tunceli 2. Ağır Ceza Mahkemesinin 27/09/2019 gün ve 2019/194 E. 2019/189 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 18/11/2019 tarihinde oy birliğiyle karar verildi.
