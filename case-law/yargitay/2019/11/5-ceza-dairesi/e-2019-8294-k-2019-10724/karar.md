@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8294 E. , 2019/10724 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Bursa 14. Ağır Ceza Mahkemesiyle Zonguldak Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Bursa 14. Ağır Ceza Mahkemesinin yetkisizlik kararı üzerine Zonguldak Nöbetçi Ağır Ceza Mahkemesine gönderilmesi yerine Dairemize gönderildiği, Zonguldak Nöbetçi Ağır Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 18/11/2019 tarihinde oy birliğiyle karar verildi.
