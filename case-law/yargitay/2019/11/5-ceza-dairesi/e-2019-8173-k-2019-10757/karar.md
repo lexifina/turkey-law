@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8173 E. , 2019/10757 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Silifke Ağır Ceza Mahkemesiyle İstanbul 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Silifke Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 7. Ağır Ceza Mahkemesinin 01/07/2019 gün ve 2019/344 E. 2019/354 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 18/11/2019 tarihinde oy birliğiyle karar verildi.
