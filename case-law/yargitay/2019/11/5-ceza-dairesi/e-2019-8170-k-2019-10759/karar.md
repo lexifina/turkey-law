@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8170 E. , 2019/10759 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Adana 14. Asliye Ceza Mahkemesiyle Kayseri 16. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kayseri 16. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 14. Asliye Ceza Mahkemesinin 01/07/2019 gün ve 2019/483 E. 2019/497 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 18/11/2019 tarihinde oy birliğiyle karar verildi.
