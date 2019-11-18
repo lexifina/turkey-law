@@ -1,0 +1,30 @@
+9. Hukuk Dairesi 2019/7262 E. , 2019/20160 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+YARGITAY KARARI
+A) Davacı İsteminin Özeti:
+Davacı vekili, davacının ücretlerinin ödenmemesi nedeniyle iş akdinin davacı tarafça haklı nedenle feshedildiğini ileri sürerek, kıdem tazminatı, fazla mesai ücreti ve yıllık izin ücreti alacaklarının davalıdan tahsilini istemiştir.
+B) Davalı Cevabının Özeti:
+Davalı vekili, davanın reddini istemiştir.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece, toplanan delillere ve bilirkişi raporuna dayanılarak, iş akdinin davacı tarafından haklı nedenle feshedildiği ve davacının kıdem tazminatına hak kazandığı gerekçesiyle, davanın kısmen kabulüne karar verilmiştir.
+D) Temyiz:
+Kararı davalı vekili temyiz etmiştir.
+E) Gerekçe:
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Davacı işçinin fazla çalışma yapıp yapmadığı konusunda taraflar arasında uyuşmazlık bulunmaktadır.
+Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. Ücret bordrolarına ilişkin kurallar burada da geçerlidir. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp kanıtlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.
+Fazla çalışmanın ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları delil niteliğindedir. Ancak, fazla çalışmanın yazılı belgelerle kanıtlanamaması durumunda tarafların, tanık beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada göz önüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
+İmzalı ücret bordrolarında fazla çalışma ücreti ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha fazla çalışma yaptığının ileri sürülmesi mümkün değildir. Ancak, işçinin fazla çalışma alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille yapılabilir. Bordroların imzalı ve ihtirazi kayıtsız olması durumunda, işçinin bordroda belirtilenden daha fazla çalışmayı yazılı belge ile kanıtlaması gerekir.
+İşçinin imzasını içermeyen bordrolarda fazla çalışma tahakkuku yer aldığında ve tahakkukta yer alan miktarların karşılığı banka hesabına ödendiğinde, tahakkuku aşan fazla çalışmalar her türlü delille ispatlanabilir. Tahakkuku aşan fazla çalışma hesaplandığında, bordrolarda yer alan fazla çalışma ödeme tutarları mahsup edilmelidir.
+İşyerinde üst düzey yönetici konumda çalışan işçi, görev ve sorumluluklarının gerektirdiği ücretinin ödenmesi durumunda, ayrıca fazla çalışma ücretine hak kazanamaz. Bununla birlikte üst düzey yönetici konumunda olan işçiye aynı yerde görev ve talimat veren bir başka yönetici ya da şirket ortağı bulunması halinde, işçinin çalışma gün ve saatlerini kendisinin belirlediğinden söz edilemeyeceğinden, yasal sınırlamaları aşan çalışmalar için fazla çalışma ücreti talep hakkı doğar. O halde üst düzey yönetici bakımından şirketin yöneticisi veya yönetim kurulu üyesi tarafından fazla çalışma yapması yönünde bir talimatın verilip verilmediğinin de araştırılması gerekir. İşyerinde yüksek ücret alarak görev yapan üst düzey yöneticiye işveren tarafından fazla çalışma yapması yönünde açık bir talimat verilmemişse, görevinin gereği gibi yerine getirilmesi noktasında kendisinin belirlediği çalışma saatleri sebebiyle fazla çalışma ücreti talep edemeyeceği kabul edilmelidir.
+Somut uyuşmazlıkta; davacının davalı şirkete ait fabrikanın müdürü olduğu ve doğrudan yönetim kuruluna bağlı olarak çalıştığı, işyerinde üst düzey yönetici konumunda olan davacıya aynı yerde görev ve talimat veren bir başka yönetici ya da şirket ortağı bulunmadığı, davacının kendi mesaisini kendisinin belirlediği, ancak şirket yönetim kurulu üyelerinden ...’nın 29.08.2012 tarihli yazısı ile davacının 08:30-18:30 saatleri arası olarak belirlenen mesaisine uymasının davacıdan talep edildiği anlaşılmıştır. Buna göre davacının fazla mesai ücreti talebinin 29.08.2012 tarihi sonrası için hesaplanması gerektiği düşünülmeksizin yazılı şekilde karar verilmesi hatalıdır.
+3-Taraflar arasında diğer bir uyuşmazlık, işçinin kullandırılmayan izin sürelerine ait ücretlere hak kazanıp kazanmadığı noktasında toplanmaktadır.
+4857 sayılı İş Kanunu'nun 59. maddesinde, iş sözleşmesinin herhangi bir nedenle sona ermesi halinde, işçiye kullandırılmayan yıllık izin sürelerine ait ücretlerin son ücret üzerinden ödeneceği hükme bağlanmıştır. Yıllık izin hakkının ücrete dönüşmesi için iş sözleşmesinin feshi şarttır. Bu noktada, sözleşmenin sona erme şeklinin ve haklı nedene dayanıp dayanmadığının önemi bulunmamaktadır.
+Yıllık izinlerin kullandırıldığı noktasında ispat yükü işverene aittir. İşveren yıllık izinlerin kullandırıldığını imzalı izin defteri veya eşdeğer bir belge ile kanıtlamalıdır. Bu konuda ispat yükü üzerinde olan işveren, işçiye yemin teklif edebilir.
+Somut uyuşmazlıkta, dava dilekçesinde açıkça davacının hak ettiği yıllık izinlerin bir kısmını kullandığı beyan edilerek bakiye izin süresi için talepte bulunulmuştur.
+Dosya içeriğine göre davalı tarafından davacının yıllık izin kullandığı sürelere ilişkin imzalı bir kısım personel izin belgeleri ibraz edildiği görülmüştür. Buna rağmen Mahkemece, davacının çalışma süresi içinde hiç yıllık izin kullanmadığı kabul edilerek alacağın hüküm altına alınması isabetsizdir.
+F) SONUÇ:
+Temyiz olunan kararın, yukarıda yazılı sebeplerden dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 18.11.2019 tarihinde oybirliğiyle karar verildi.
