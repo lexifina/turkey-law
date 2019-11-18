@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2019/53 E. , 2019/18486 K.
+
+"İçtihat Metni"MAHKEMESİ : Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 6. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte ... 2. Asliye Hukuk Mahkemesinin 2018/213 E. - 2018/458 K. sayılı kararının Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare vekili tarafından yapılan istinaf başvurusunun .. Bölge Adliye Mahkemesi 6. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, davacı idare vekilince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle ... Bölge Adliye Mahkemesi 6. Hukuk Dairesinin istinaf başvurusunun esastan ret kararı kaldırıldıktan sonra ... 2. Asliye Hukuk Mahkemesinin 2018/213 E- 2018/458 K. sayılı kararının incelenmesinde,
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; tarım arazisi niteliğindeki ... ili, Merkez ilçesi, ... köyü 101 ada 191 parsel sayılı taşınmazın zemininin 2942 sayılı Kamulaştırma Kanununun 11/1-f maddesi uyarınca olduğu gibi kullanılması halinde getireceği net geliri üzerinden bilimsel yolla değerinin tespit edilmesinde; üzerinde bulunan ve taşınmaz mala bahçe niteliği vermeyen ağaçlara ise maktuen değer biçilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Kamulaştırma bedelinin davalının tapu kaydındaki hissesine karşılık gelen miktarının tespiti ile tespit edilen bu miktara faiz uygulanmasına karar verilmesi gerekirken infazda tereddüt oluşturacak şekilde hüküm kurulması,
+Doğru değil ise de bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden;
+İlk derece mahkemesi olan ... 2. Asliye Hukuk Mahkemesinin 2018/213 E- 2018/458 K sayılı ilamının hüküm fıkrasının 3 ve 4 numaralı bentlerinin hüküm fıkrasından çıkartılmasına, yerine (Davalının hissesine isabet eden kamulaştırma bedelinin 129.672,76 TL olduğunun tespitine, tespit edilen bedele 31.08.2018 tarihinden karar tarihi 10.09.2018 tarihine kadar yasal faiz işletilmesine,) cümlesinin yazılmasına,
+Hükmün böylece HMK'nun 370/2.maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1.maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 6. Hukuk Dairesine GÖNDERİLMESİNE, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 18/11/2019 gününde oybirliğiyle karar verildi.
