@@ -1,0 +1,14 @@
+5. Ceza Dairesi 2015/6305 E. , 2019/10779 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Göreve ilişkin sırrın açıklanması, icbar suretiyle irtikap (sanık ... hakkında), icbar suretiyle irtikap suçuna yardım etme (sanık ... hakkında)
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Sanık ... müdafin yasal koşulları bulunmayan vaki duruşma isteminin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 318. maddesi uyarınca REDDİYLE, incelemenin duruşmasız olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Suç tarihinde ... İlçe Jandarma Komutanlığı Merkez Karakolunda uzman jandarma çavuş olarak görev yapan sanık ...'in, Söğüt Cumhuriyet başsavcılığı tarafından yürütülen bir soruşturmaya esas olmak üzere müşteki ...'un evinde arama yapılacağı bilgisine jandarma karakolunda görev yapması nedeniyle ulaştığı, arama yapılacağını diğer sanık ... aracılığı ile müşteki...'a haber verdiği anlaşılmakla; soruşturma aşamasında alınmış bir arama kararından ikametinde arama yapılacak şahsın haberdar edilmesi eyleminin TCK'nın 285. maddesinde düzenlenen gizliliğin ihlali suçunu oluşturacağı, 05/07/2012 tarihinde yayımlanarak yürürlüğe giren 6352 sayılı Yasanın 92. maddesi ile söz konusu maddede yapılan değişiklik de nazara alınarak, maddenin değişiklik öncesi ve sonrası bütün hükümleri olaya uygulanarak ortaya çıkan sonuçlarının birbiriyle karşılaştırılması suretiyle lehe yasa değerlendirmesi yapılması gerektiği gözetilmeden, suç vasfında yanılgıya düşülerek, göreve ilişkin sırrın açıklanması suçundan yazılı şekilde hüküm kurulması,
+Sanıklar ... ve ... hakkında, irtikap edilen menfaatin 750 TL olduğu nazara alınarak, TCK'nın 250/4. madde ve fıkra hükmünün uygulanması gerektiği gözetilmeden, söz konusu hükmün uygulanmasına yer olmadığına karar verilmesi,
+Yüklenen suçu TCK'nın 53/1-a maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği kabul edilen sanık ... hakkında aynı Yasanın 53/5. maddesinin uygulanması sırasında, hükmolunan cezanın yarısından bir katına kadar sadece 53/1-a maddesindeki hak ve yetkileri kullanmasından yasaklanmasına karar verilmesi yerine, hangi hak ve yetkiye ilişkin olduğu gösterilmeksizin maddenin tümünü kapsayacak ve "1 yıl kadar", "6 yıl kadar" şeklindeki ibarelerle infazda tereddüt oluşturacak biçimde kararlar verilmesi,
+Kanuna aykırı, sanıklar müdafilerin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321 ve 326/son maddeleri uyarınca BOZULMASINA 18/11/2019 tarihinde oy birliğiyle karar verildi.
