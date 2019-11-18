@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2016/11950 E. , 2019/8086 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belge gizleme
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilen delillere, Mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen diğer temyiz taleplerinin reddine, ancak;
+1)Defter ve belge gizleme suçu nedeniyle açılan kamu davasında sanığın savunmasında elinde bulunan tüm faturaları götürüp maliyeye teslim ettiğini savunması karşısında, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından faturaların teslim edilip edilmediğinin vergi dairesinden sorularak var ise kayıt ve belgelerin getirtilmesi, ve sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ile hüküm kurulması,
+2- Kabule göre ise;
+a) Suç tarihi itibarıyla sanığın adli sicil kaydında sadece hükmün açıklanmasının geri bırakılmasına ilişkin kararlar mevcut olup, ayrıntıları Yargıtay Ceza Genel Kurulu’nun 19.02.2008 tarihli ve 346-25 esas ve karar sayılı kararında vurgulandığı üzere, kurulan mahkûmiyet hükmünün hukuki bir sonuç doğurmamasını ifade eden ve doğurduğu sonuçlar itibarıyla karma bir özelliğe sahip bulunan hükmün açıklanmasının geri bırakılması kurumu, davayı sonuçlandıran ve uyuşmazlığı çözen bir hüküm niteliğinde olmadığı, dolayısıyla suç tarihi itibarıyla sanığın kasten işlediği suçtan dolayı kesinleşmiş mahkûmiyet hükmünün bulunmadığı, 5271 sayılı CMK'nin 231. maddesinin 8. fıkrasına eklenen 2. cümle hükmünün suç tarihinden sonra 18.06.2014 tarihinde yürürlüğe girdiği gözetilmeden; alt sınırdan ceza tayin edilen ve bir daha suç işlemeyeceği kanaati oluşması nedeniyle cezası ertelenen sanık hakkında daha önceden hükmün açıklanmasının geri bırakılmasına karar verildiği şeklindeki yasal olmayan ve çelişkili gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+b) 5237 sayılı TCK’nın 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 18.11.2019 tarihinde oy birliğiyle karar verildi.
