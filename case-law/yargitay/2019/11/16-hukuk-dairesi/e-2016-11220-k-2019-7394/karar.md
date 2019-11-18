@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2016/11220 E. , 2019/7394 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Dava konusu 66 parsel sayılı taşınmazın, kadastro tespiti 1969 yılında ... ve arkadaşları adına yapılıp 07.05.1976 tarihinde kesinleştiği, 232 parsel sayılı taşınmazın kadastro tespiti 1970 yılında tarafların murisi ... adına yapılıp 12.04.1974 tarihinde kesinleştiği dosya kapsamından anlaşılmaktadır. Davacılar ... ve arkadaşları, dava konusu taşınmazların kök muris ...’dan davalılara intikal eden payların davacılar ... ve ölü ... tarafından 1972 ve 1973 yıllarında haricen satın alındığından adlarına (... mirasçıları ve ... adına) tescilini istemişlerdir. Ancak açılan davanın kadastro tesbitinden sonraki hukuki nedene dayalı olduğu açık olmakla, verilen kararı inceleme görevi Yargıtay Birinci Başkanlık Kurulu'nun 30.01.2019 tarih, 2019/1 sayılı kararı ile kabul edilen Hukuk Dairelerine ilişkin iş bölümü uyarınca Yargıtay 8. Hukuk Dairesi'ne ait olduğu halde bu husus maddi hata sonucu göz ardı edilerek dosyanın Dairemize gönderilmiş olduğu anlaşılmış olmakla, dosyanın Hukuk İş Bölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 18.11.2019 gününde oybirliğiyle karar verildi.
