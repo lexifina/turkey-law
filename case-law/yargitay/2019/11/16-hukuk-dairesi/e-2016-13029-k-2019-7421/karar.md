@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/13029 E. , 2019/7421 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... Köyü çalışma alanında bulunan 106 ada 18 parsel sayılı 2.149,16 metrekare yüzölçümündeki taşınmaz, 20 yılı aşkın süreden beri ... ailesinin nizasız fasılasız malik sıfatıyla zilyet ve tasarrufunda olduğunun bilindiği, ancak başkaca malumata sahip olunamadığı belirtilerek, hak kaybına sebebiyet vermemek için Hazine adına tespit ve tescil edilmiştir. Davacı ..., satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak, dava konusu taşınmazın tapu kaydının iptali ile adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 106 ada 18 parsel sayılı taşınmazın Hazine adına olan tapu kaydının iptali ile davacı ... adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 18.11.2019 gününde oybirliği ile karar verildi.
