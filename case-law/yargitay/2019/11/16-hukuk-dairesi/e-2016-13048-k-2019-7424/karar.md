@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/13048 E. , 2019/7424 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... İlçesi'nde 3402 sayılı Kadastro Kanunu’nun Geçici 8. maddesi gereğince yapılan kadastro çalışmaları sırasında, ... Köyü çalışma alanında bulunan 1169 ve 1411 parsel sayılı sırasıyla 3.751,02 ve 3.389,57 metrekare yüzölçümündeki taşınmazlar, kadastro komisyonunca devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu belirtilerek ham toprak vasfıyla Hazine adına tespit edilmiştir. Davacı ..., irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, 1169 ve 1411 parsel sayılı taşınmazların kadastro komisyonu kararı gibi tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 18.11.2019 gününde oybirliği ile karar verildi.
