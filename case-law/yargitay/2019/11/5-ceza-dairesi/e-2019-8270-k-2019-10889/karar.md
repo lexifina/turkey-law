@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8270 E. , 2019/10889 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Erzincan 1. Ağır Ceza Mahkemesiyle Gebze 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gebze 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Erzincan 1. Ağır Ceza Mahkemesinin 12/06/2019 gün ve 2019/161 E. 2019/175 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 19/11/2019 tarihinde oy birliğiyle karar verildi.
