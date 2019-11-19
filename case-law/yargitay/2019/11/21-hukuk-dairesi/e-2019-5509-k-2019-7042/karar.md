@@ -1,0 +1,8 @@
+21. Hukuk Dairesi 2019/5509 E. , 2019/7042 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, iş kazası sonucu malüliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün taraf vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi. KARAR
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle, 13/06/2006 tarihinde meydana gelen dava konusu olayda zararlandırıcı sigorta hadisesinin aynı zamanda olay tarihinde yürürlükte bulunan 5237 sayılı TCK'nun 89. maddesinde belirtilen "Taksirle Yaralama" suçunu oluşturduğu ve aynı Kanunun 66/1-e ve 67/4. maddelerinde belirtilen uzamış ceza zamanaşımı süresinin kesilmelerle birlikte 8+4=12 yıl olduğu anlaşılmış ise de; 5237 sayılı yeni Türk Ceza Yasası’nın 66’ncı maddesinde asli ceza zamanaşımı süresi olarak belirtilen 8 yıllık süre içerisinde, ceza yargılaması bakımından zamanaşımını kesen bir işlem bulunmadığı, tazminat davasının ise Türk Borçlar Kanununda düzenlenen 10 yıllık zamanaşımı süresi geçtikten sonra ıslah edildiği ve usulünce zamanaşımına uğradığı anlaşıldığından davacı ve davalı vekillerinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle sonucu itibariyle usul ve yasaya uygun olan hükmün ONANMASINA, dosyanın ilk derece Mahkemesine gönderilmesine, aşağıda yazılı temyiz harcının davalıya yükletilmesine, 19/11/2019 gününde oybirliğiyle karar verildi. Başkan
