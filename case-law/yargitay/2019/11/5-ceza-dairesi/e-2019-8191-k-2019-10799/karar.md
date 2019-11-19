@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8191 E. , 2019/10799 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde kullanılmasını özendirme suçundan sanık ... hakkında yapılan yargılama sırasında; Elazığ 3. Asliye Ceza Mahkemesiyle Bakırköy 45. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C. Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bakırköy 45. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Elazığ 3. Asliye Ceza Mahkemesinin 23/05/2019 gün ve 2019/350 E. 2019/616 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 19/11/2019 tarihinde oybirliğiyle karar verildi.
