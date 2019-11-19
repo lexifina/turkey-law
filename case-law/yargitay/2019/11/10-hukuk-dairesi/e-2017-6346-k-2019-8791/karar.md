@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/6346 E. , 2019/8791 K.
+
+"İçtihat Metni"
+... Temizlik Bakım Hizmetleri Turizm İlaçlama Otomasyon ve Yemek Hizmetleri San.Tic.Ltd.Şti. adına Av. ... ile ... adına Av. ... arasındaki dava hakkında ... İş Mahkemesince verilen 02.03.2017 gün ve 2015/319 E. - 2017/44 Karar sayılı Hükmün davalı vekili tarafından istinaf edilmesi üzerine ... Bölge Adliye Mahkemesi 34. Hukuk Dairesince verilen 19.09.2017 günlü ve 2017/814 E. - 2017/869 K. sayılı istinaf isteminin esastan reddine dair verilen kararın temyizen incelenmesi davalı vekili tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+Davacı ... Temizlik Bakım Hizmetleri Turizm İlaçlama Otomasyon ve Yemek Hizmetleri San.Tic.Ltd.Şti. ait 1086298 041.01.07 sicil sayılı işyerinden tahakkuk ve tahsil edilen primlerin içeresinde yol yardımının prime esas kazanca dahil edilip edilmediği, dava konusu 20.05.2008-31.12.2008 dönemine ilişkin yol yardım miktarının belirtilmesi için ilgili sigorta il müdürlüğünden sorularak celp edilmesi, dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 19.11.2019 gününde oybirliğiyle karar verildi.
