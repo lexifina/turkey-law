@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/6056 E. , 2019/10801 K.
+
+"İçtihat Metni" Davacı ... ile davalılar ... ve ... arasındaki dava hakkında Trabzon 1.Asliye Hukuk Mahkemesinden verilen 17.09.2015 gün ve 2015/383 Esas ve 2015/616 Karar sayılı hüküm, Dairemizin 11.09.2018 gün ve 2016/2876 Esas-2018/7629 sayılı kararı ile bozulmuş, süresi içinde davalılar vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı Hukuk Muhakemeleri Kanunu(HMK'nin)nun geçici 3.maddesi 2.fıkrası delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu(HUMK’nın)nun 440.maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 384,00 TL para cezasının davalılardan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 17,70 TL kalan red harcının karar düzeltme isteyen davalılardan alınmasına 19/11/2019 tarihinde oybirliğiyle karar verildi.
