@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2019/2446 E. , 2019/5206 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı tarafından temyiz edilmesi üzerine dosya incelendi, gereği görüşülüp düşünüldü.
+- K A R A R -
+Davacı vekili, davalı ile davacı banka arasında imzalanan genel hizmet sözleşmesi gereğince davalıya kredi kullandırıldığını, davalının ödemeleri yerine getirmemesinden dolayı hesabının kat edildiğini, borçlu aleyhine icra takibine girişildiğini, borçlunun süresinde itirazla takibi durdurduğunu ileri sürerek itirazın iptali ile takibin devamına, davalının %40’dan az olmamak koşulu ile icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
+Davalıya duruşma günü ve saatini bildirir usulüne uygun tebligat yapıldığı halde herhangi bir yazılı beyanda bulunmamıştır.
+Mahkemece, toplanan deliller ve tüm dosya kapsamına göre, davacı banka ile davalı borçlu arasında 01/11/2007 tarihli sözleşme imzalandığı, davalıya kredi kullandırıldığı, davalının kredi borcunu ödemediği, 30.04.2009 tarihli hesap kat ihtarnamesi çekilerek davacı banka tarafından davalı aleyhine icra takibi yapıldığı, davalı-borçlunun icra takibine itiraz ettiği, davalı-borçlu tarafından icra takibine yapılan itirazın haksız olduğu, alacağın krediden kaynaklanan likit nitelikte bir alacak olduğu gerekçesiyle davanın kabulü ile davalının İstanbul 12.İcra Müdürlüğü'nün 2009/27510 Esas sayılı takip dosyasına yaptığı itirazın iptali ile takibin devamına, %40 icra inkar tazminatı olan 5.183,88TL’nin davalıdan tahsiline karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalının yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 19/11/2019 gününde oybirliğiyle karar verildi.
