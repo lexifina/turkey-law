@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2018/11291 E. , 2019/18571 K.
+
+"İçtihat Metni"MAHKEMESİ : Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 14. Hukuk Dairesince istemin kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekillerince yapılan istinaf başvurusunun kabulü ile ... Bölge Adliye Mahkemesinin 14. Hukuk Dairesince HMK'nun 353/1-b-2 maddesi uyarınca, ilk derece mahkemesinin kararı kaldırılmak suretiyle yeniden hüküm kurulmuş, bu karar taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; kapama fındık bahçesi niteliğindeki ... ili, ... ilçesi, ... köyü 105 ada 1 parsel sayılı taşınmazın zemininin 2942 sayılı Kamulaştırma Kanununun 11/1-f maddesi uyarınca olduğu gibi kullanılması halinde getireceği net geliri üzerinden bilimsel yolla değerinin tespit edilmesine, üzerinde bulunan yapılara ise aynı kanunun 11/1-h maddesi uyarınca resmi birim fiyatları esas alınıp yıpranma payı düşülerek değer biçilmesine ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine ilişkin ilk derece mahkemesinden verilen karara karşı taraf vekilleri tarafından yapılan istinaf başvurusunun kabulü ile hükmün harca ilişkin bendinin HMK'nun 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1-Faiz bitiş tarihinin hatalı gösterilmesi doğru olmadığı gibi,
+2-Avrupa İnsan Haklari Mahkemesinin 12055/17 numaralı başvuru sonucu verilen 23.10.2018 tarihli kararı ve Anayasa Mahkemesinin 2016/9364 başvuru numaralı, 01.06.2019 gün 30791 sayılı Resmi Gazete'de yayımlanan kararı da göz önüne alınarak davacı idare lehine vekalet ücretine hükmedilmemesi gerektiğinden,
+... Bölge Adliye Mahkemesi 14. Hukuk Dairesinin 2017/2923 esas, 2018/1420 karar sayılı ilamının hüküm fıkrasının;
+a- A-1 nolu bendindeki (16.08.2017) tarihinin çıkartılmasına yerine (15.08.2017) tarihinin yazılmasına,
+b- A-8 nolu bendinin hükümden çıkartılmasına,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 14. Hukuk Dairesi'ne GÖNDERİLMESİNE, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 19/11/2019 gününde oybirliğiyle karar verildi.
