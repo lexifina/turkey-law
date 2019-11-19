@@ -1,0 +1,10 @@
+15. Hukuk Dairesi 2019/356 E. , 2019/4677 K.
+
+"İçtihat Metni"Mahkemesi :... Bölge Adliye Mahkemesi 17. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı olan Bölge Adliye Mahkemesi Hukuk Dairesince verilen kararın temyizen tetkiki davacı vekili tarafından duruşmalı olarak istenmiş, duruşma talebi kabul edilerek 12.11.2019 tarihinde yapılan duruşmaya davacı şirket yetkilisi Tevfik ...le davalı vekili Avukat ...geldi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davacı şirket yetkilisi Tevfik ... ile davalı avukatı dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve 6100 sayılı HMK 355. maddedeki, kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş ve özellikle nakit bedel karşılığı düzenlenen eser sözleşmesinin tek taraflı fesih irade beyanı ve bunun karşı tarafa ulaşmasıyla hukuki sonuç doğuracağından eda istemi olmaksızın sözleşmenin feshinin haksız olduğunun tespitinde hukuki yarar bulunmadığı gibi mahkemece bu şekildeki bir sözleşmenin feshinin iptâl edilmesi ve iş sahibini sözleşmenin devamına zorlayacak şekilde karar verilmesinin mümkün bulunmamasına göre verilen kararda bir isabetsizlik görülmemiş olduğundan yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün
+ONANMASINA, 2.037,00 TL duruşma vekâlet ücretinin davacıdan alınarak Yargıtay'daki duruşmada vekille temsil olunan davalıya verilmesine, aşağıda yazılı bakiye 8,50 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 6100 sayılı HMK 373. madde hükümleri gözetilerek dosyanın ilk derece mahkemesine, karardan bir örneğin ise Bölge Adliye Mahkemesi Hukuk Dairesi’ne gönderilmesine, 19.11.2019 gününde kesin olmak üzere oybirliğiyle karar verildi.
