@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/28174 E. , 2019/12133 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Sanık hakkında ...nın 155/2, 62, 50/1-a, 52/2-4 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, katılan kurum ile arasında finansal kiralama sözleşmesi akdedilerek sözleşme konusu 1 adet traktörü finansal kiraladığı ancak ihtarnamenin sanığa tebliğine rağmen borcun tebliğden itibaren yasal 60 günlük süre içerisinde ödenmemesi nedeniyle sözleşmenin fesh edildiğini ve bu ödeme süresinin bitiminden yani fesihten itibaren teslim için öngörülen 3 günlük süre sonunda sözleşme konusu malların da katılan kuruma teslim edilmediği iddia edilen olayda; suç tarihinde yürürlükte bulunan mülga 3226 sayılı Finansal Kiralama Kanunundaki sözleşmeden doğan davaların ticari dava niteliğinde bulunduğu yönündeki 31. madde hükmüne benzer bir düzenlemenin inceleme tarihinde yürürlükte bulunan 6361 sayılı Finansal Kiralama, Faktoring ve Finansman Şirketleri Kanunu’nda yer almaması ve finansal kiralama sözleşmesinin tarafı konumunda bulunan sanığın kira konusu aracı ticari bir işletmenin faaliyetleri çerçevesinde kiralamamış olduğunun anlaşılması karşısında;sanığın eyleminin sübutu halinde uzlaşmaya tabi olan 5237 sayılı TCK’nın 155/1. maddesinde düzenlenen güveni kötüye kullanma suçunu işlediğinin sabit olduğu gözetilmeden yazılı şekilde 155/2 maddesi uyarınca fazla ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 19/11/2019 tarihinde oybirliğiyle karar verildi.
