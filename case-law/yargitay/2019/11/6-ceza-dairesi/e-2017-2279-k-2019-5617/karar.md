@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2017/2279 E. , 2019/5617 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+Bakırköy 16. Ağır Ceza Mahkemesinin 2016/154 Esas, 2016/245 Karar sayılı ilamı ile yağma suçundan verilen mahkumiyet kararına karşı, sanık ... savunmanının CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; İstanbul Bölge Adliye Mahkemesi 14. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 02.11.2016 gün, 2016/22 Esas, 2016/24 Karar sayılı "Esastan red" kararına karşı, sanık ... savunmanı tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+İstanbul Bölge Adliye Mahkemesi 14. Ceza Dairesi’nin başkan ve üyelerinin isim ve soyisimlerinin karar yerinde gösterilmemesi suretiyle CMK'nin 220/1-c maddesine aykırı davranılması kanuna aykırı ise de; mahallinde ikmali mümkün görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre, sanık hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf başvurusunun esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... savunmanının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, İstanbul Bölge Adliye Mahkemesi 14. Ceza Dairesi'nin 02.11.2016 gün, 2016/22 Esas, 2016/24 Karar sayılı "İstinaf Başvurusunun Esastan Reddi” hükmünün tebliğnameye uygun olarak ONANMASINA, CMK'nin 7165 sayılı Kanun ile değişik 304. maddesi gereğince, dosyanın Bakırköy 16. Ağır Ceza Mahkemesine gönderilmesine, 19.11.2019 tarihinde oy birliğiyle karar verildi.
