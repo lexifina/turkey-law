@@ -1,0 +1,13 @@
+15. Hukuk Dairesi 2019/3551 E. , 2019/4709 K.
+
+"İçtihat Metni"Mahkemesi:... Bölge Adliye Mahkemesi 7. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı olan Bölge Adliye Mahkemesi Hukuk Dairesince verilen kararın temyizen tetkiki davacı vekili tarafından istenmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+... Bölge Adliye Mahkemesi 7. Hukuk Dairesi’nin 13.11.2019 tarihli yazısı ile, Dairemizin 08.10.2019 tarih, 2019/2679 Esas ve 2019/3826 Karar sayılı ilamı ile bozma kararı verilerek dosyanın Bölge Adliye Mahkemesi’ne gönderilmesinin HMK 373/1. maddesine aykırılık oluşturacağı gözetilerek maddi bir hata bulunup bulunmadığının değerlendirilmesi için dosya Dairemize gönderilmiştir.
+... Bölge Adliye Mahkemesi 7. Hukuk Dairesi’nce, ... 1. Asliye Hukuk Mahkemesi’nin 19.03.2018 tarih, 2015/208 Esas ve 2018/239 Karar sayılı ilamının davacı vekilince istinaf edilmesi üzerine yapılan değerlendirmede, ilk derece mahkemesinin gerekçesinin değiştirilerek, dosyaya sunulan 15.06.2017 tarihli feragatname içeriğine göre, davacının davasından vazgeçtiği dikkate alındığında, mahkemece verilen red kararının sonucu itibariyle doğru olduğu belirtilerek ilk derece mahkemesi kararının gerekçesi değiştirilmiş olmasına karşın davacı vekilinin istinaf başvurusunun HMK 353/1-b-1 maddesi gereğince esastan reddine karar verilmiştir. Hükmün davacı vekilince temyiz edilmesi üzerine, Dairemizin 08.10.2019 tarih, 2019/2679 Esas ve 2019/3826 Karar sayılı ilamı ile, ilk derece mahkemesinin gerekçesinin değiştirilmesine rağmen, HMK 353/1-b/1 maddesi gereğince, ilk derece mahkemesi kararının usul ve esas yönünden hukuka uygun olduğu sonucunu doğuracak şekilde, hüküm ile gerekçe arasında çelişki yaratılarak, davacı vekilinin istinaf başvurusunun esastan reddine karar verildiği gerekçesiyle, hükmün Dairemizce bozulması uygun bulunmuştur. Her ne
+kadar Bölge Adliye Mahkemesi’nce davacı vekilinin istinaf başvurusu üzerine başvurunun HMK 353/1-b/1 maddesi gereğince reddine karar verilmiş ise de; yukarıda belirtildiği üzere, hüküm ile gerekçe arasındaki çelişki ... Bölge Adliye Mahkemesi 7. Hukuk Dairesi’nce yapıldığından ... Bölge Adliye Mahkemesi 7. Hukuk Dairesi’nin 13.05.2019 tarih, 2018/650 Esas ve 2019/434 Karar sayılı ilamının bozulması uygun bulunmuştur.
+Tüm bu hususlar dikkate alındığında, Dairemizin 08.10.2019 tarih, 2019/2679 Esas ve 2019/3826 Karar sayılı bozma ilamında maddi hata bulunmadığı anlaşılmıştır.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın ... Bölge Adliye Mahkemesi 7. Hukuk Dairesi’ne İADESİNE, esasın bu şekilde kapatılmasına, 19.11.2019 gününde oybirliğiyle karar verildi.
