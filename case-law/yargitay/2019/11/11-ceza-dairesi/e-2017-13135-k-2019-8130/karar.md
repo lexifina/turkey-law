@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2017/13135 E. , 2019/8130 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanığın sahte nüfus cüzdanı talep belgesi düzenletip bununla nüfus müdürlüğünden nüfus cüzdanı aldığının, yapılan uygulamada polis görevlilerine bu sahte nüfus cüzdanını ibraz etmek suretiyle kullandığının anlaşılması karşısında, sahtecilik suçunun zincirleme olarak işlendiği dikkate alınarak hakkında 5237 sayılı TCK'nin 43. maddesinin uygulanması gerektiği gözetilmeden eksik ceza tayini, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarih 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi; gerekçeli karar başlığında “23.06.2013” şeklinde yanlış gösterilen suç tarihinin, “15.04.2014” olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin inanç ve takdirine, incelenen dosya içeriğine göre, sanığın diğer temyiz talepleri yerinde görülmemiştir, ancak;
+Yargılama gideri olarak hesaplanan miktarın CMK'nin 324/4. Maddesi uyarınca, terkin edilecek miktar olan 20,00 TL'nin altında kaldığı gözetilmeden, hazine yerine sanığa yükletilmesi,Yasaya aykırı, sanığın temyiz nedenleri yerinde görüldüğünden, hükmün bu sebepten dolayı, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden duruşma yapılmasını gerektirmeyen bu hususların aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından yargılama giderlerine ilişkin bölüm çıkarılarak yerine “9,00 TL yargılama giderinin hüküm tarihi itibarıyla 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutardan -20,00 TL'den- az olması nedeniyle 5271 sayılı CMK'nin 324/4. maddesi gereğince hazine üzerinde bırakılmasına" ibaresinin yazılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 19.11.2019 tarihinde oy birliği ile karar verildi.
