@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2018/3336 E. , 2019/18596 K.
+
+"İçtihat Metni"MAHKEMESİ : Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil davasından dolayı yapılan yargılama sonunda: Davanın ecrimisil yönünden feragat nedeniyle reddine, kamulaştırmasız el atma nedeniyle tazminat istemine ilişkin davanın kabulüne ilişkin olarak verilen karara karşı davalı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince HMK’nun 353/1-b-3 maddesi uyarınca ilk derece mahkemesinin kararı kaldırılmak suretiyle yeniden hüküm kurulmasına ilişkin yukarıda gün ve sayıları yazılı kararının Yargıtayca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş; davacı vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 19/11/2019 günü temyiz eden davacı vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davalı idare vekilinin yokluğunda duruşmaya başlanarak davacı vekilinin sözlü açıklamaları dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil istemine ilişkindir.
+İlk derece mahkemesince ecrimisil istemine ilişkin davanın feragat nedeniyle reddine, kamulaştırmasız el atma nedeniyle tazminat istemine ilişkin davanın kabulüne ilişkin olarak verilen karara karşı, davalı idare vekilince yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince davalı idare yönünden kabulü ile HMK'nun 353/1-b-3 maddesi uyarınca yeniden esas hakkında hüküm kurulmasına dair verilen karar taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre arsa niteliğindeki dava konusu ... ili, ... İlçesi, ... Mahallesi, 121 ada 1 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca
+emsal karşılaştırması yapılarak emsal ile eşit değerde olduğu kabul edilmek suretiyle taşınmazın metrekare birim fiyatı 63 TL belirlenip yerel mahkeme kararının 6100 sayılı Yasanın HMK’nun 353/1-b-3 maddesi uyarınca kaldırılarak yeniden karar verilmesinde bir isabetsizlik görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde görülmediğinden hükmün açıklanan nedenlerle HMK'nun 370. maddesi uyarınca ONANMASINA, davalı idare harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı harcın istenildiğinde davacıya iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 19/11/2019 gününde oybirliğiyle karar verildi.
