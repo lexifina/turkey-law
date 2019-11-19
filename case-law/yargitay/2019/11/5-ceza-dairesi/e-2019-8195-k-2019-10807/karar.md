@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8195 E. , 2019/10807 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında, İstanbul Anadolu 8. Ağır Ceza Mahkemesiyle Burhaniye Ağır Ceza Mahkemesi ve Balıkesir 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C. Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Burhaniye Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 8. Ağır Ceza Mahkemesinin 18/04/2019 gün ve 2019/236 E. 2019/277 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 19/11/2019 tarihinde oybirliğiyle karar verildi.
