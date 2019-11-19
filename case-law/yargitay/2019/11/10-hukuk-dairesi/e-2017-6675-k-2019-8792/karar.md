@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/6675 E. , 2019/8792 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... 2-... Ticaret ve Sanayi Koll.Şti. arasındaki dava hakkında ... İş Mahkemesince verilen 08.06.2017 gün ve 2015/604 E. - 2017/211 K. sayılı hükmün davalı Kurum vekili tarafından istinaf edilmesi üzerine ...Bölge Adliye Mahkemesi 10. Hukuk Dairesince verilen 30.10.2017 günlü ve 2017/1849 E. - 2017/1348 K. sayılı istinaf isteminin esastan reddine dair verilen kararın temyizen incelenmesi davalı Kurum vekili tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+Davalı...Tic.A.Ş ait 668953.301 sicil sayılı işyerinden bildirilen davacıya ait 19.08.1982 işe giriş bildirgesinin aslı veya kuruma intikal ettiğine dair varide numarasının tarih ve sayısı, 10027248 sigorta sicil numarasının 1982 serilerinden olup olmadığı birlikte ilgili Sigorta İl Müdürlüğünden sorularak celb edilmesi, dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 19.11.2019 gününde oybirliğiyle karar verildi.
