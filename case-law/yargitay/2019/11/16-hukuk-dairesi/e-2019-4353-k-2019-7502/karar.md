@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2019/4353 E. , 2019/7502 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Önceki tarihli geri çevirme kararının gerekleri yerine getirilmemiştir. Bu nedenle çekişmeli taşınmazlardan 153 ada 100 parsel sayılı taşınmazın Kadastro Mahkemesine aktarılmasına esas olan dava dosyalarından ... Asliye Hukuk Mahkemesi’nin 2004/241 Esas sayılı (dosyanın bozma sonucunda aynı mahkemenin 2007/190 Esas, 2008/196 Karar sayılı kararı ile Kadastro Mahkemesine aktarıldığı ve Ürgüp Kadastro Mahkemesi’nin 2008/247 Esasına kaydedildikten sonra eldeki dosya ile birleştirildiği de dikkate alınarak) dosyası titizlikle aranarak getirtilip dosya içine konulması, bulunamaması halinde bu hususun tutanak altına alınması, geri çevirme kararı ile istenilen hususların gereği gibi yerine getirilip getirilmediğinin yetkili hakim tarafından kontrol edilmesi; yargılamanın uzamasına neden olabilecek davranışların yasal sorumluluğu gerektirdiğinin dikkate alınması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 19.11.2019 gününde oybirliğiyle karar verildi.
