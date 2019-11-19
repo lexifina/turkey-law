@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8237 E. , 2019/10847 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 10. Ağır Ceza Mahkemesiyle Bolu İnfaz Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 10. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bolu İnfaz Hakimliğinin 11/06/2019 gün ve 2019/903 E. 2019/1322 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 19/11/2019 tarihinde oy birliğiyle karar verildi.
