@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2018/1488 E. , 2019/5408 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... İnşaat San. ve Tic. Ltd. Şti. ve ... aleyhine 19/06/2013 gününde verilen dilekçe ile trafik kazası nedeniyle maddi ve manevi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın yargı yolu nedeniyle reddine dair verilen 09/09/2014 günlü kararın Yargıtayda duruşmalı olarak incelenmesi davacı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 19/11/2019 duruşma günü için yapılan tebligat üzerine duruşmalı temyiz eden davacı adına gelen olmadı. Karşı taraftan davalı ... San. ve Tic. Ltd. Şti. vekili Avukat Ali Doğan geldi. Diğer davalı ... adına gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hâkimi tarafından hazırlanan rapor ile dosya içerisindeki kâğıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA davalılardan ... İnş. Ltd. Şti. yararına takdir olunan 2.037,00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının davacıya yükletilmesine, peşin alınan harcın bundan mahsubuna 19/11/2019 gününde oybirliğiyle karar verildi.
