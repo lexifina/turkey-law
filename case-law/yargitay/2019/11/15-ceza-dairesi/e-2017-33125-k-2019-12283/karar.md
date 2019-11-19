@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/33125 E. , 2019/12283 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 43, 52, 53 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanığın serbest muhasebeci olan ...’ın yanında çalıştığı,katılan şirketin vergi ve sigorta borçlarının ödenmesi için kendisine verilen toplam 16.000 TL'yi vergi dairesi ve SGK’ya yatırmama şeklindeki eyleminin ,serbest muhasebecilerin, 3568 sayılı Serbest Muhasebeci ve Mali Müşavirlik Kanunu'nun 2/A maddesinde belirtilen görevleri arasında “vergi ve prim borcunu yatırmak” gibi bir görevinin olmadığı, ayrıca Türkiye Serbest Muhasebeciler Mali Müşavirler ve Yeminli Mali Müşavirler Odaları Birliğinin Mecburi Meslek Kararları'na ilişkin 26/01/1996 tarihli Resmi Gazete'de yayımlanan 1996/1 sayılı genelgesinin 1. maddesinde yer alan "meslek mensupları, müşteri adına üçüncü kişilere ödeme yapmak üzere her ne isim altında olursa olsun mali değerler alamazlar" şeklindeki hükmü de dikkate alınmak suretiyle;sanığın eyleminin hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. maddeleri gereğince uzlaştırmaya tabi TCK’nın 155/1 maddesinde belirtilen güveni kötüye kullanma suçu kapsamında olduğu anlaşılmakla, uzlaştırma işlemleri yapılmasından sonra sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 19/11/2019 tarihinde oybirliğiyle karar verildi.
