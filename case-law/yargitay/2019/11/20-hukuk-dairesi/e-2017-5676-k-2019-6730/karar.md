@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2017/5676 E. , 2019/6730 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalı Hazine vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1-Dosyanın incelenmesinde dava dilekçesinde davacı asil ...'ın imzasının bulunduğu, dilekçe başlığında davacı vekili olarak Avukat ...'nin yer aldığı, ön inceleme tensip tutanağının 7. maddesinde dava dilekçesine ekli ve usulüne uygun şekilde ibraz edilen vekaletnameye istinaden Avukat ...'nin davacı vekili olarak kabulüne karar verildiği, davacının duruşmalarda ismi geçen avukat tarafından temsil edildiği ve gerekçeli karar ve temyiz başvuru dilekçesinin aynı avukata tebliğ edildiği ancak dosya içerisinde davacıya ait vekaletname tespit edilemediği anlaşılmakla Davacı ...'a ait vekaletnamenin temin edilmesi,
+2-..... Asliye Hukuk Mahkemesi tarafından 18/01/2016 tarihli ilan tutanağı düzenlendiği anlaşılmakla davanın niteliği gereği gazete ilanı yapılıp yapılmadığının araştırılarak, yapılmış ise ilan yapılan gazete örneğinin,
+3-Hükme esas alınan orman bilirkişisi raporunda dava konusu (A) harfi ile gösterilen 8.815,27 m2'lik alanın 6831 sayılı Kanunun 1. maddesi uyarınca orman sayılan yerlerden olduğunun bildirildiği ve mahkemece bu kısmın Hazine adına ham toprak vasfıyla tesciline karar verildiği anlaşılmakla; çekişmeli taşınmazın 1996 yılında yapılarak 2003 yılında kesinleşen orman kadastrosu sınırları içinde kalan alanları için tapu kaydının oluşturulup oluşturulmadığı başka deyişle, kesinleşen orman alanlarının 6831 sayılı Kanunun 11. maddesine göre tapuya kayıt edilip edilmediği tapu müdürlüğü ve Orman Yönetiminden sorularak, tescil edilmiş ise parsel numarası ve ve tapu kayıt örneği getirilerek bu dosya arasına konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 19/11/2019 günü oy birliğiyle karar verildi.
