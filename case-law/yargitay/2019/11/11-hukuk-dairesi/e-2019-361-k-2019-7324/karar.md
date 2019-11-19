@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2019/361 E. , 2019/7324 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA BÖLGE ADLİYE MAHKEMESİ 21. HUKUK DAİRESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Ankara 5. Asliye Ticaret Mahkemesince verilen 19/06/2017 tarih ve 2009/151 E- 2017/537 K. sayılı kararın asıl ve birleşen davada davacı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin esastan reddine dair Ankara Bölge Adliye Mahkemesi 21. Hukuk Dairesince verilen 24/10/2018 tarih ve 2018/1730 E- 2018/1123 K. sayılı kararın Yargıtayca incelenmesi asıl ve birleşen davada davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+6100 sayılı HMK'nın 6763 sayılı Kanunun 42. maddesi ile değişik 362/1-a maddesi hükmüne göre, Bölge Adliye Mahkemelerinin miktar veya değeri 40.000,00 TL'yi geçmeyen davalara ilişkin verdiği kararlar aleyhine temyiz yoluna başvurulamaz. Bu miktar, HMK'nın Ek 1. maddesi uyarınca, Bölge Adliye Mahkemesince verilen hüküm tarihi itibariyle 47.530,00 TL'dir. İşbu davada, davacının asıl davada 10.000,00 TL, birleşen davada 27.719,00 TL olmak üzere toplam 37.719,00 TL’nin davalıdan tahsilini istediği ancak talebinin reddedildiği anlaşılmaktadır. Reddedilen talebin, yukarıda anılan madde hükmüne göre temyiz sınırının altında kaldığı anlaşılmaktadır. HMK'nın 366. maddesi delaletiyle kıyasen uygulanması gereken aynı Kanunun 346/2. maddesi hükmü uyarınca, kesin olan kararların temyiz istemleri hakkında Bölge Adliye Mahkemesince bir karar verilmesi gerekmekle birlikte, Yargıtay tarafından da bu yolda karar verilebileceğinden, davacı vekilinin kesin olan karara yönelik temyiz isteminin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz isteminin miktar yönünden REDDİNE, işlem yapılmak üzere dava dosyasının Bölge Adliye Mahkemesine gönderilmesine, 19/11/2019 tarihinde kesin oybirliğiyle karar verildi.
