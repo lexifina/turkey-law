@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2019/693 E. , 2019/6715 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacılar vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Dairemizin 2016/5041 E. - 2017/9367 K. sayılı kararında 1986 tarih ve 23, 24, 25, 26 ve 27 sıra numaralı tapu kayıtlarının tüm geldi ve gittileriyle birlikte dosya arasına konulması istenilmiş fakat iade kararında istenilen bilgi ve belgeler temin edilmeden dosya Dairemize gönderilmiş ve böylece Dairemizin geri çevirme kararının gereği tam olarak yerine getirilmemiştir.
+Geri çevirme kararlarının gereğinin aynen ve eksiksiz yerine getirilmesi zorunlu olup, aksi davranış işin sürüncemede kalmasına yol açacağından, hâkim ve ilgili personellerin sorumluluğunu doğurur.
+Bu nedenle, 2016/5041 E. - 2017/9367 K. sayılı geri çevirme kararında belirtildiği gibi; dosya içerisinde bulunan 1986 tarih ve 23, 24, 25, 26 ve 27 sıra numaralı tapu kaydı ilk tesis tarihinden itibaren tüm geldi ve gittileri ile birlikte getirtilmeli, tapu kaydı mahkeme kararı sonucu oluşmuş ise mahkeme karar örneği ve tescile esas krokisi temin edilmeli, kadastro sırasında revizyon görüp görmediği araştırılmalı, revizyon görmüş ise revizyon gördüğü kadastro parsellerine ait kadastro tespit tutanakları getirtilmeli ve bu tapu kaydına dayanılan ve çekişmeli taşınmaza komşu olan taşınmazlara ilişkin açılmış bulunan başkaca dava bulunup bulunmadığı araştırılarak varsa bu dava dosyaları tespit edilerek bu dosya arasına konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksikliklerin giderilmesi için, dosyanın yerel mahkemeye gönderilmesine 19/11/2019 günü oy birliğiyle karar verildi.
