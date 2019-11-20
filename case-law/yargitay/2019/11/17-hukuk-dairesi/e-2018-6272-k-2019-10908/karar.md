@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/6272 E. , 2019/10908 K.
+
+"İçtihat Metni"Davacı küçükler ..., ... ve ...’a vesayeten ... ile davalılar ... İnş. Ltd. Şti., Axa Sigorta A.Ş., ... (vasisi ...) arasındaki dava hakkında Dinar Asliye Hukuk Mahkemesi’nden verilen 14/05/2015 gün ve 2014/69-2015/201 sayılı kararın Dairemiz’in 02/07/2018 gün ve 2015/12574- 2018/6589 sayılı kararı ile hükmün onanmasına karar verilmiş olup, süresi içinde davalı ... İnş. Ltd. Şti. vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK'nın geçici 3. maddesi 2.fıkrası delaletiyle 1086 sayılı HUMK’nın 440.maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 384,00 TL para cezasının davalı ... İnş. Ltd. Şti.'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 17,70 TL kalan red harcının karar düzeltme isteyen davalı ... İnş. Ltd. Şti.'den alınmasına, 20/11/2019 tarihinde oybirliğiyle karar verildi.
