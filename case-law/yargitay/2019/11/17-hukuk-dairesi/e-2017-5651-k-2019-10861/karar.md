@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2017/5651 E. , 2019/10861 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki maddi tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacı vekili; davalının maliki olduğu araç sürücüsünün, davacıya ait park halindeki araca çarptığını, bu kaza nedeniyle meydana gelen zararın Zonguldak 2.Asliye Hukuk Mahkemesinin 2013/85 D.İş sayılı dosyası ile tespit edildiğini, davacı aracında oluşan 7.056,92 TL hasar bedeli ve fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 10,00 TL değer kaybının kaza tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsiline karar verilmesini talep etmiştir.
+Davacı vekili değer kaybına ilişkin talebini 2.500,00 TL'ye ıslah etmiştir.
+Davalı vekili; kusur durumunu ve talep edilen hasar bedelini kabul etmediklerini, yeniden inceleme yapılması gerektiğini belirterek davanın reddine karar verilmesini istemiştir.
+Mahkemece, davanın kabulü ile 7.056,92 TL araç hasarı ile 2.500,00 TL değer kaybı nedeniyle toplam 9.556,92 TL maddi tazminatın 15/07/2014 tarihinden işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine karar verilmiş; hükmün, davalı vekili tarafından temyiz edilmesi üzerine Dairemizin 30/05/2016 gün ve 2016/3617 Esas 2016/6493 karar sayılı ilamı ile "araçtaki değer kaybının tespitinin,
+Dairemizce değer kaybının belirlenmesi hususunda esas alınan, aracın kaza tarihindeki hasar görmemiş 2.el piyasa değeri ile kazadan sonra onarılmış haldeki 2.el piyasa değeri arasındaki fark kriterine uyulmaksızın aracın yaşı, hasar durumu ve piyasa koşullarına göre genel bir niteleme yapılarak sağlandığı" gerekçeleriyle karar bozulmuş ve mahkemece bozma ilamına uyulmuştur.
+Bozma sonrası yapılan yargılama sonrasında mahkemece, bozma ilamının gerekleri yerine getirilerek davanın kabulü ile 7.056,92 TL araç hasarı ile 2.500,00 TL değer kaybı nedeniyle toplam 9.556,92 TL maddi tazminatın 15/07/2014 tarihinden işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve kararda yazılan diğer gerekçelere göre davalı vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun hükmün ONANMASINA ve aşağıda dökümü yazılı 489,62 TL kalan onama harcının temyiz eden davalıdan alınmasına 20/11/2019 gününde oybirliğiyle karar verildi.
