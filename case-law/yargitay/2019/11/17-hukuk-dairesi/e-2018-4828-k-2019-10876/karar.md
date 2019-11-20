@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/4828 E. , 2019/10876 K.
+
+"İçtihat Metni"Davacı .... (Turkasset Varlık Yönetim A.Ş.) ile davalılar ..., ... ..., ... aralarındaki dava hakkında İstanbul 11. Asliye Hukuk Mahkemesinden verilen 21.05.2015 gün ve 2013/458-2015/234 sayılı hükmün Dairenin 04.04.2018 gün ve 2015/15600-2018/3792 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davalılar vekilleri tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 384,00'er TL para cezalarının davalılar ... ... ile ... ve davalı ...'den ayrı ayrı alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 57,10 TL fazla alınan tashihi karar peşin harcının istek halinde davalılara geri verilmesine, 20/11/2019 tarihinde oybirliğiyle karar verildi.
