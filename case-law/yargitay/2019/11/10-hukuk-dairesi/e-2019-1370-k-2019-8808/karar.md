@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2019/1370 E. , 2019/8808 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Davacı, Kurum işleminin iptali, 22.03.1985 - 10.07.1998 tarihleri arasındaki dönemde Bağ-Kur sigortalısı olduğunun tespiti ile 14.09.2012 tarihli talebi ile 01.10.2012 tarihinden itibaren yaşlılık aylığı bağlanmasına hak kazandığının ve birikmiş yaşlılık aylıklarının yasal faiziyle birlikte ödenmesi gerektiğinin tespitine karar verilmesini istemiştir.
+Mahkemece, uyulan bozma ilamı sonrası davanın reddine karar verilmiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Mahkemece uyulan bozma ilamı sonrası, bozma ilamı kapsamında yapılan araştırma sonucu ile davacının 5510 sayılı Yasa’nın Geçici 54. maddesinden yararlanamayacağı gerekçesiyle, davanın reddine karar verilmiş ise de, söz konusu hüküm eksik araştırmaya dayalıdır.
+6552 sayılı Yasanın 58. maddesi ile 5510 sayılı Yasaya eklenen Geçici 54. madde “Mülga 4355 sayılı Ticaret ve Sanayi Odaları, Esnaf Odaları ve Ticaret Borsaları Kanunu, mülga 5373 sayılı Esnaf Dernekleri ve Esnaf Dernekleri Birlikleri Kanunu ve mülga 507 sayılı Esnaf ve Küçük Sanatkârlar Kanununa göre; esnaf ve sanatkâr siciline veya odasına ya da her ikisine birden kayıtları bulunmakla birlikte üye kayıtlarının mevzuata uygun olarak yapılmadığının tespit edilmesi üzerine, Kuruma kayıt ve tescili yapılmakla birlikte, 4 üncü maddenin birinci fıkrasının (b) bendi kapsamındaki sigortalılık süreleri geçersiz sayılarak iptal edilen sigortalılardan 22.03.1985 tarihinden sonraki sürelere ait prim, gecikme zammı ve gecikme cezalarının 31.12.2013 tarihine kadar ödenmiş olması şartıyla 4 üncü maddenin birinci fıkrasının (b) bendi kapsamındaki sigortalılıkları başlangıç tarihinden itibaren geçerli sayılır..." hükmünü içermekte olup; anılan yasal düzenlemeyle getirilen lehe uygulamanın, sahte sigortalılıkta uygulanması mümkün değil ise de; Mahkemece öncelikle, davacının anılan yasal düzenlemeden yararlandırılıp-yararlandırılmayacağı yararlandırma hususunun Kurumun kabulünde olup olmadığı konusunda davacıya verilecek mehille kuruma başvuru sağlanmalı ve varılacak sonuca göre değerlendirme yapılmalıdır.
+Mahkemenin, bu maddi ve hukuki olguları gözetmeksizin eksik araştırma ve inceleme sonucu yazılı şekilde hüküm kurması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacı vekilinin temyiz itirazları kabul edilmeli ve hüküm sair yönler incelenmeksizin bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 20/11/2019 gününde oybirliği ile karar verildi.
