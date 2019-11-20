@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/13403 E. , 2019/7578 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, ... Köyü çalışma alanında bulunan 113 ada 2 parsel sayılı 9.470,27 metrekare yüzölçümündeki taşınmaz, irsen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar ..., ..., ... ve ... adlarına tespit edilmiştir. Davacı ..., miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava konusu taşınmazın 1/2 payının tespitinin iptali ve adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, davacı dava konusu taşınmaz üzerinde zilyet olduğunu iddia ve ispat etmediğine göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 20.11.2019 gününde oybirliği ile karar verildi.
