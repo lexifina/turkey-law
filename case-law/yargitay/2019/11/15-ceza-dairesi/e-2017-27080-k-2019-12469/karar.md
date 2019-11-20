@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/27080 E. , 2019/12469 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın 01.09.2011 tarihinde katılanın toptan kot kumaşı ticareti yapan işyerinde satış elamanı olarak işe başladığı, görevi gereği kendisine deponun da sorumluluğunun verildiği, sanığın işe başladıktan bir süre sonra depodan gizlice çıkarttığı toplam 100 top kadar kumaşı piyasada yarı fiyatına satarak paraya çevirdiği ve parayı kendisine mal edindiği, 15.10.2011 tarihi itibariyle sanığın işten ayrılması ile durumun fark edildiği, sanığın görevi nedeniyle teslim edilmiş olan malları kendisine mal edinmek suretiyle üzerine atılı suçu işlediği iddia olunan olayda; bilirkişi raporu ile, sanığa satması için teslim edilen mal mevcudu ile bu malların satışı neticesinde yaptığı tahsilatlara ait herhangi bir belgenin bulunmadığı, suçun oluşup oluşmadığının ve miktarının tespitinin mümkün olmadığının anlaşılması, sanıktan alınan senedin icraya konulması neticesinde sanığın malvarlığı olmadığının tespiti üzerine sanık hakkında şikayette bulunulması, katılanın iddiaları dışında sanığın atılı suçu işlediğini gösterir her türlü şüpheden uzak, kesin, somut ve inandırıcı delil bulunmadığı gerekçesiyle verilen beraat hükmünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin tanık beyanları ile suçun sabit olduğuna yönelik temyiz itirazlarının reddiyle hükmün ONANMASINA, 20/11/2019 tarihinde oybirliğiyle karar verildi.
