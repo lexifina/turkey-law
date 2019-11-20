@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/13427 E. , 2019/7528 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Uygulama kadastrosu sırasında, ... Mahallesi çalışma alanında ve tapuda ... adına kayıtlı bulunan eski 1579 parsel sayılı 1128 metrekare yüzölçümündeki taşınmaz, 123 ada 18 parsel numarasıyla ve 1.100,80 metrekare yüzölçümlü olarak tespit edilmiştir. Davacı ..., uygulama kadastrosu sırasında kendisine ait taşınmazın yüzölçümünün eksildiğini belirterek, eksikliğin düzeltilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve 27.05.2016 havale tarihli fen bilirkişi raporu ve krokisinde ekli (A) harfiyle gösterilen 13,85 metrekare yüzölçümündeki bölümün 1579 (eski) 123 ada 18 parsel sayılı uygulama parseline eklenmek suretiyle 123 ada 18 parselin 1.114,65 metrekare yüzölçümlü olarak tapuya tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 20.11.2019 gününde oybirliği ile karar verildi.
