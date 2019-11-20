@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2019/12666 E. , 2019/16746 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu aleyhine başlatılan ilamlı icra takibinde, borçlunun icra mahkemesine başvurusunda; aleyhine aynı ilama dayalı olarak mükerrer takip yapıldığı şikayeti ile son takibin iptalini talep ettiği, mahkemece, davanın kabulü ile anılan takibin iptaline hükmolunduğu görülmektedir.
+6100 sayılı HMK'nin 30. maddesinde; “Hâkim, yargılamanın makul süre içinde ve düzenli bir biçimde yürütülmesini ve gereksiz gider yapılmamasını sağlamakla yükümlüdür.” hükmü yer almaktadır.
+Öte yandan, tarafları aynı olan ve aynı ilamdan kaynaklanan alacakların, aynı takip dosyası üzerinden harcı yatırılarak tahsili mümkün iken, makul ve kabul edilebilir bir gerekçe olmaksızın ayrı takip başlatılması, yukarıda yasa ile düzenleme altına alınan usul ekonomisi ilkesine aykırılık teşkil etmektedir.
+Somut olayda; alacaklı tarafından, borçlu aleyhine ilk olarak 23.05.2014 tarihinde, .... İcra Dairesi’nin 2014/8216 Esas sayılı takip dosyası ile ..... Asliye Hukuk Mahkemesi’nin 12.03.2014 tarih, 2009/167 Esas ve 2014/104 Karar sayılı ilamı gereği takip başlatıldığı, yine aynı ilama dayalı olarak 26.05.2014 tarihinde ikinci takibin başlatıldığı fakat alacaklı talebi ile 30.05.2014 tarihinde ilk takip dosyasının işlemden kaldırıldığı, dolayısıyla son takip dosyası yönünden usul ekonomisine aykırılık nedeniyle derdestlik halinin oluşmadığı görülmektedir.
+O halde, mahkemece davanın reddine hükmolunması gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nin 366. ve HUMK’nin 428. maddeleri uyarınca BOZULMASINA, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 20/11/2019 gününde oy birliğiyle karar verildi.
