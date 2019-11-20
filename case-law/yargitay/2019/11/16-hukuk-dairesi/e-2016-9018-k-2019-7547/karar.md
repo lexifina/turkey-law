@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/9018 E. , 2019/7547 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Çekişmeli 161 ada 29 parsel sayılı taşınmazın tespitine esas 21.05.1969 tarih ve 952 sıra numaralı tapu kaydı, 161 ada 30 parsel sayılı taşınmazın tespitine esas 21.05.1969 tarih ve 950 sıra numaralı tapu kaydı, 161 ada 31 parsel sayılı taşınmazın tespitine esas 21.05.1969 tarih ve 707 sıra numaralı tapu kaydı, çekişmeli taşınmazlara komşu 161 ada 28 parsel sayılı taşınmazın tespitine esas 21.05.1969 tarih ve 851 sıra numaralı tapu kaydı ve 161 ada 25 parsel sayılı taşınmazın tespitine esas 15.07.1969 tarih ve 41 sıra numaralı tapu kaydının tesisinden itibaren tüm tedavülleri ile haritalarının,
+2- Tespite esas 21.05.1969 tarih, 950 ve 952 sıra numaralı tapu kayıtlarının uygulandığı 161 ada 29 ve 30 parsel sayılı taşınmazların bulunduğu yörede 19 nolu Toprak Tevzii Komisyonunun çalışma yaptığı anlaşıldığından, bu taşınmazlar ile komşu taşınmazlara ait belirtmelik tutanakları, tablendikatif cetvelleri ile çekişmeli taşınmazlar ve çevresini gösterir tevzii haritaları ve varsa belirtmelikte yazılı kayıtların tesisinden itibaren tüm tedavüllerinin,
+3- Çekişmeli 161 ada 31 parsel sayılı taşınmazın oluşumundan itibaren tedavüllü tapu kaydının (tapu kütük sayfasının onaylı örneği ile birlikte) onaylı örneğinin,
+4- Çekişmeli taşınmazlara komşu 161 ada 24, 26, 27, 34 ve 39 parsel sayılı taşınmazların kadastro tutanaklarının onaylı örnekleri ile varsa tespite dayanak belgelerin ve kadastro sonucu oluşan tapu kayıtlarının onaylı örneklerinin getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 20.11.2019 gününde oybirliğiyle karar verildi.
