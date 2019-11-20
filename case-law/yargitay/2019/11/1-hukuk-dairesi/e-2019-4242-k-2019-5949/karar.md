@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2019/4242 E. , 2019/5949 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL-TAZMİNAT-TENKİS
+
+Taraflar arasında görülen davada;
+Davacılar, mirasbırakanları ...'ın, çekişme konusu ... parsel sayılı taşınmazı (yeni ... ada ... parsel) 11/04/1985 tarihinde bir kısım davalılar murisi ...'na satış suretiyle devrettiğini, mirasbırakanın asıl amacının bağış olduğunu, ...'nun ölümünden sonra mirasçılarının taşınmazı diğer davalı ...'ya satış yoluyla temlik ettiklerini, muris ...'ın taşınmaz satmaya ihtiyacı olmadığını, ...'nın da alım gücü bulunmadığını, ayrıca akit tarihinde muris ...'ın temyiz kudretine haiz olmadığını ileri sürerek, çekişme konusu ... ada ... parsel sayılı taşınmazın tapu kaydının iptali ile adlarına tescilini, olmazsa taşınmaz bedeli olan 47.000,00 TL'nin davalılar ..., ... ve ...'dan tahsilini, olmazsa tenkis istemişlerdir.
+Davalılar, tenkis talebinin zamanaşımına uğradığını, satışın gerçek olduğunu belirterek davanın reddini savunmuşlardır.
+Mahkemece, muvazaa iddiasının ispatlandığı gerekçesiyle ... yönünden davanın kabulüne, diğer davalılar yönünden husumet yokluğundan davanın reddine dair verilen karar Dairece ‘’..Somut olayda, yukarıda değinilen ilkeler tüm dosya içeriği ile birlikte değerlendirildiğinde, kök mirasbırakan ...'ın 23/05/1985 tarihinde öldüğü, ölümünden kısa bir süre önce bacağını kırdığı, bu aşamada 11/04/1985 tarihinde dava konusu taşınmazı yeğeni ...'e ihtiyacı nedeniyle temlik ettiği, mirasbırakanın bu taşınmaz dışında başka taşınmazları da bulunduğu, davacıların mirasbırakan .. ile bir sorununun bulunmadığı, temlikin mirasçılardan mal kaçırma amacıyla ve muvazaalı olduğu iddiasının kanıtlanamadığı gibi son kayıt maliki ...'nin kötü niyetli olduğunun da kanıtlanamadığı gözetilerek davanın reddine karar verilmesi gerekirken, yanılgılı değerlendirme ile davanın kabul edilmesi isabetsizdir.’’ gerekçesi ile bozulmuş, bozmaya uyularak yapılan yargılama neticesinde davanın reddine karar verilmiştir.
+Karar, davacılar vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...’un raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+-KARAR-
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davacıların yerinde bulunmayan temyiz itirazının reddiyle, usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, harç peşin alındığından başkaca harç alınmasına yer olmadığına, 20.11.2019 tarihinde oybirliğiyle karar verildi.
