@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/5466 E. , 2019/10901 K.
+
+"İçtihat Metni"Davacı ... Ser. Taş. Nak. Day. Tük. Mal. Bey. Eşy. Giy. Aky. Tel. İnş. San. Tic. Ltd.Şti. ile davalı ...Ş. arasındaki dava hakkında Ankara 8. Asliye Ticaret Mahkemesi’nden verilen 21/05/2015 gün ve 2012/79-2015/326 sayılı kararın Dairemiz’in 14/05/2018 gün ve 2015/17504-2018/4967 sayılı kararı ile hükmün onanmasına karar verilmiş olup, süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK'nın geçici 3. maddesi 2.fıkrası delaletiyle 1086 sayılı HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 384,00 TL para cezasının davacıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 17,70 TL kalan red harcının karar düzeltme isteyen davacıdan alınmasına 20/11/2019 tarihinde oybirliğiyle karar verildi.
