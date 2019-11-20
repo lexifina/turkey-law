@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2019/1243 E. , 2019/8807 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, ölüm aylığının kesilmesine yönelik davalı Kurum işleminin iptali ile aylığın kesilme tarihinden itibaren yeniden bağlanması gerektiğinin ve Kuruma borçlu olunmadığının tespiti istemlerine ilişkindir.
+Mahkemece, uyulan bozma ilamı sonrası davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Mahkemenin Yargıtay Dairesince verilen bozma kararına uyması sonunda, kendisi için o kararda gösterilen şekilde inceleme ve araştırma yaparak, yine o kararda belirtilen hukuki esaslar gereğince hüküm verme yükümlülüğü doğar.
+“Usuli kazanılmış hak” olarak tanımlayacağımız bu olgu mahkemeye, hükmüne uyduğu Yargıtay bozma kararında belirtilen çerçevede işlem yapma ve hüküm kurma zorunluluğu getirdiği gibi, mahkemenin kararını bozmuş olan Yargıtay Hukuk Dairesince de, sonradan, ilk bozma kararı ile benimsemiş olduğu esaslara usuli kazanılmış hakka aykırı bir şekilde ikinci bir bozma kararı verilememektedir (09.05.1960 gün ve 21/9 sayılı Yargıtay İçtihadı Birleştirme Kararı, Hukuk Genel Kurulu’nun 12.07.2006 gün, 2006/9-508 E., 2006/521 sayılı kararı).
+Mahkemenin, Yargıtay’ın bozma kararına uyması ile bozma kararı lehine olan taraf yararına bir usulü kazanılmış hak doğabileceği gibi, bazı konuların bozma kararı kapsamı dışında kalması yolu ile de usulü kazanılmış hak gerçekleşebilir. (Prof. Dr. Baki Kuru, Usuli Müktesep Hak (Usule İlişkin Kazanılmış Hak) Dr. A. Recai Seçkin’e Armağan, Ankara Üniversitesi Hukuk Fakültesi Yayınları No. 351 Ankara, 1974, sayfa 395 vd.)
+Yukarıda belirtilen hukuki ve fiili durumlar ışığında somut olaya dönüldüğünde, mahkemenin 02.03.2015 tarihli kabul kararının Dairemizin 02.06.2016 tarih ve 2015/9971 E.-2016/9141 K. sayılı ilamı ile davalı lehine bozulması sonrası, mahkemece bozma ilamına uyularak davanın reddine dair verilen kararın davacı vekili tarafından temyiz edilmesi üzerine, Dairemizin 21.02.2017 tarih 2017/273 E. 2017/1355 K. sayılı ilamı ile davacının sair temyiz itirazları reddedilerek, 5510 sayılı Yasa’nın 96. Maddesi kapsamında irdeleme yapılması için bozulmasına karar verildiği ve bu karara yerel mahkemece uyulduğu dikkate alındığında, davalı Kurum yönünden usulü kazanılmış hak söz konusu olacağından, mahkemece bu husus gözetilerek karar verilmesi gerekirken, yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma sebebidir.
+O hâlde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 20/11/2019 gününde oybirliğiyle karar verildi.
