@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/3506 E. , 2019/4766 K.
+
+"İçtihat Metni"Davacı-birleşen dosya davalısı .... ile davalı-birleşen dosya davacısı ... arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince verilen 24.01.2019 tarih ve 2018/507-2019/140 sayılı hükmün duruşmalı olarak temyizen tetkiki davalı-birleşen dosya davacısı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı-birleşen dosya davalısı vekili Avukat ... ile davalı-birleşen dosya davacısı vekili Avukat ... geldi. Hazır bulunan taraflar avukatları dinlendikten sonra eksiklik nedeniyle mahalline iade edilen dosya gelmiş olmakla dosyadaki kağıtlar okundu işin gereği konuşulup düşünüldü:
+- K A R A R -
+Dairemizin 10.10.2019 tarihli geri çevirme kararının 2. bendinde “18.05.2017 tarihli dosya gönderme formunda dosya eki olarak gösterilen 5 adet klasörün eklenerek birlikte gönderilmesi” istendiği halde anılan klasörlerin dosyaya eklenmediği anlaşılmıştır. Dairemizin geri çevirme ilamının 2. bendinde belirtilen 5 adet klasörün eklenerek birlikte gönderilmesi için dosyanın 2. kez mahalline GERİ ÇEVRİLMESİNE, 21.11.2019 gününde oybirliğiyle karar verildi.
