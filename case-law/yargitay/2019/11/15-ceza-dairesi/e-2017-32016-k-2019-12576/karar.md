@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/32016 E. , 2019/12576 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Sanık hakkında; TCK’nın 155/2, 62/1, 52/2, 51. maddeleri gereğince erteli mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılanın 26/11/2009 tarihinde sanığa ait kuyumcu dükkanından 22 ayar, 94,58 gram ağırlığında altın bilezik satın aldığı, bu bilezikleri sanığa ait kuyumcu dükkanına emanet olarak bıraktığı, bir süre sonra katılanın altınları geri istediği ancak sanığın maddi durumunun kötüleştiği iddiası ile katılandan aldığı altınları iade etmediği ve böylece hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia olunan somut olayda; sanık savunması, katılan beyanı ve tüm dosya kapsamına göre; sanık ile katılan arasındaki ilişkinin kuyumcu kasasında emaneten değerli eşya saklamaktan ibaret olduğu, bu nedenle de sanığın eyleminin güveni kötüye kullanma suçunun basit halini oluşturduğunun kabulü gerektiği, sanığın sübut bulan eyleminin TCK'nın 155/1. maddesinde düzenlenip hükümden sonra 02/12/2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaştırma kapsamında kalan güveni kötüye kullanma suçunun basit halini oluşturduğu gözetilmeden, suç vasfında hataya düşülerek hizmet nedeniyle güveni kötüye kullanma suçundan hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 21.11.2019 tarihinde oybirliğiyle karar verildi.
