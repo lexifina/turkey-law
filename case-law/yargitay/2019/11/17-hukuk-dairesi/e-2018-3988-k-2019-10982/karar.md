@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/3988 E. , 2019/10982 K.
+
+"İçtihat Metni"Davacı ... ile davalılar... ve ... Sigorta A.Ş arasındaki dava hakkında Ankara 27. Asliye Hukuk Mahkemesinden verilen 28.11.2013 gün ve 2013/499-2013/190 sayılı hükmün davacı vekilince temyizi üzerine Dairenin 13.12.2017 gün ve 2017/3903-2017/11661 sayılı kararı ile temyiz dilekçesinin süre yönünden reddine karar verilmiş olup, süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440/III-3. maddesinde belirtildiği üzere, "Görevsizlik, yetkisizlik, hakimin reddi, dava veya karşılık davanın açılmamış sayılması, davaların birleştirilmesi ve merci belirtilmesi kararlarına" karşı karar düzeltme yolunun kapalı olması nedeni ile davacı vekilinin karar düzeltme isteğinin REDDİNE, 21/11/2019 tarihinde oybirliğiyle karar verildi.
