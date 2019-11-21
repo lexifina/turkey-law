@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2017/5095 E. , 2019/10970 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalılar ... ve ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, 24/12/2001 tarihinde... plakalı minübüs ile ... plakalı kamyonun çarpışmasıyla meydana gelen trafik kazasında, 58 M 0267 plakalı araçta yolcu olarak bulunan davacıların yakını ...'ın hayatını kaybettiğini, ölümü ile babası, eşi ve çocukları olan davacıların onun desteğinden mahrum kaldıklarını, manevi yönden de acı ve elem duyduklarını, kazanın araçların sürücüsü bulunan davalıların kusurundan kaynaklandığını ileri sürerek, davacıların herbiri için fazlaya ilişkin hakları saklı kalmak kaydıyla 3.000,00'er TL maddi ve 3.250,00'er TL manevi olmak üzere toplam 24.000,00 TL maddi ve 26.000,00 TL manevi tazminatın faiziyle birlikte davalılardan tahsilini talep ve dava etmiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama sonucunda; temyiz edilmeyen ve bozma kapsamı dışında kalan kısımlar kesinleştiğinden bu yönlerde yeniden hüküm tesisine yer olmadığına, tüm davacılar için toplam 133.251,61 TL maddi tazminatın davalılar ... ve ...'dan 24/12/2001 tarihinden itibaren yasal faiziyle birlikte müştereken ve müteselsilen tahsiline karar verilmiş; hüküm, davalılar ... ve ... vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
+Davacı vekili bozmadan sonra 26/11/2014 tarihli ıslah dilekçesi ile davacılar için maddi tazminat talebini 133.251,61 TL'ye yükseltmiştir.
+Bozmadan sonra ıslah yapılıp yapılamayacağı, Yargıtay İçtihatları Birleştirme Genel Kurulu'nda değerlendirilmiş ve Yargıtay İçtihatları Birleştirme Genel Kurulu'nun 06.05.2016 tarih ve 2015/1 Esas- 2016/1 sayılı kararı ile "Her ne sebeple verilirse verilsin bozmadan sonra ıslah yapılamayacağına dair 04.02.1948 tarih ve 1944/10 E.- 1948/3 K. sayılı YİBK'nın değiştirilmesine gerek olmadığına" karar verilmiştir.
+Somut olayda bozmadan sonra maddi tazminata yönelik sunulan ıslah dilekçesi Mahkemece kabul edilerek karar verilmiştir. Bu durumda; mahkemece, bozmadan sonra ıslah yapılamayacağı kabul edilerek karar verilmesi gerekirken, bozmadan sonra ıslah edilen miktar üzerinden davanın kabulüne karar verilmesi doğru görülmemiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle, davalılar ... ve ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA ve peşin alınan harcın istek halinde temyiz eden davalılar ... ve ...'ya geri verilmesine, 21/11/2019 gününde oybirliğiyle karar verildi.
