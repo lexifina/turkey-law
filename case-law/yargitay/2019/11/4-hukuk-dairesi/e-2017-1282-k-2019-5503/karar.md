@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2017/1282 E. , 2019/5503 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ...tarafından, davalı Nokta Dergi Gazetecilik Tic. Ltd. Şti. aleyhine 10/11/2015 gününde verilen dilekçe ile basın yoluyla kişilik haklarına saldırı sebebiyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 10/05/2016 günlü kararın Yargıtayca incelenmesi davacı vekili. tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, basın yolu ile kişilik haklarına saldırıdan kaynaklanan manevi tazminat istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş; hüküm davacı vekili tarafından temyiz edilmiştir.
+Davacı vekili; davalı şirkete ait Nokta Dergisi’nin 21. sayısında davacı kuruma ilişkin bir resim yayınlandığını, bahsi geçen resmin kurumsal yapıyı zedeleyici nitelikte, hakaret içerikli ve kişilik haklarına saldırı mahiyetinde olduğunu belirterek manevi tazminat talebinde bulunmuştur.
+Davalı taraf herhangi bir cevap vermemiş, duruşmalara da katılmamıştır.
+Mahkemece, davalı şirkete ait dergide yayınlanan fotoğraf ile eleştiri sınırlarının aşılarak davacı Bakanlığın kişilik haklarının ihlal edildiği gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+03/10/2016 tarih ve 675 sayılı Olağanüstü Hâl Kapsamında Bazı Tedbirlerin Alınması Hakkında Kanun Hükmünde Kararnamenin ''Dava ve takip usulü'' başlıklı 16/1. maddesinde "20/07/2016 tarihli ve 2016/9064 sayılı Bakanlar Kurulu Kararıyla ülke genelinde ilan edilen olağanüstü hal kapsamında yürürlüğe konulan kanun hükmünde kararnameler gereğince kapatılan kurum, kuruluş, özel radyo ve televizyonlar, gazete, dergi, yayınevi ve dağıtım kanalları ile bunların sahibi gerçek veya tüzel kişiler aleyhine 17/08/2016 tarihinden önce açılan davalar ile bu kapsamda Hazine ile Vakıflar Genel Müdürlüğüne husumet yöneltilen davalarda mahkemelerce, 15/08/2016 tarihli ve 670 sayılı Olağanüstü Hal Kapsamında Alınması Gereken Tedbirler Hakkında Kanun Hükmünde Kararnamenin 5'inci maddesi uyarınca dava şartı yokluğu nedeniyle ret kararı verilir." hükmü yer almaktadır.
+Davalı Nokta Dergi Gazetecilik Tic. Ltd. Şti.'nin, anılan Kanun Hükmünde Kararnameye ekli listede belirtilen şirketler arasında olduğu anlaşıldığından, dava hakkında; 675 sayılı KHK’nın 16. maddesi kapsamında değerlendirme yapılmak üzere kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA, bozma nedenine göre davacının temyiz itirazlarının bu aşamada incelenmesine yer olmadığına 21/11/2019 gününde oy birliğiyle karar verildi.
