@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2019/13279 E. , 2019/21384 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyete dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanığa gerekçeli karar Tebligat Kanunu'na uygun şekilde yapılmadığından, sanığın öğrenme üzerine verdiği temyiz dilekçesi süresinde kabul edilerek yapılan temyiz incelemesinde;
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+1) Anayasa'nın 141/3, 5271 sayılı CMK'nin 34. ve 230. maddeleri uyarınca, mahkeme kararlarının sanıkları, mağdurları, Cumhuriyet savcısını ve herkesi inandıracak ve temyiz denetimine olanak verecek biçimde olması, Yargıtayın gerekçedeki disiplin işlemini yerine getirmesi için, kararın dayandığı tüm verilerin, bu veriler konusunda mahkemenin ulaştığı sonuçların, iddia, savunma ve tanık anlatımlarına ilişkin değerlendirmelerin açık olarak gerekçeye yansıtılması, suçun öğeleri ve kanıtlandığı kabul edilen olayların açıkça gösterilmesi gerekirken, bu ilkelere uyulmadan gerekçesiz hüküm kurulması,
+2) Sanığın denetim süresi içerisinde kasıtlı bir suç işlediğinden bahisle ihbarda bulunulması üzerine, 5271 sayılı CMK'nin 231/11. maddesi gereğince hükmün açıklanmasına karar verilmiş ise de; ihbara konu Hatay 5. Asliye Ceza Mahkemesinin 02.07.2015 tarih 2015/5 Esas, 2015/405 Karar sayılı ilamında, 5237 sayılı TCK'nin 106/1.1.cümle maddesi uyarınca tehdit suçundan beraat ettiği ve TCK'nin 86/1.maddesinde tanımlanan kasten yaralama suçundan mahkumiyet hükmü kurulduğu, tehdit suçunun uzlaşma kapsamında bulunmaması ve uzlaşma kapsamında bulunan kasten yaralama ile birlikte işlenmesi nedeniyle 5271 sayılı CMK'nin 253/3. maddesi gereğince kasten yaralama suçu hakkında soruşturma aşamasında yapılan uzlaştırma önerisinin geçersiz olduğu anlaşılmakla, mahkemesince ihbara konu ilam hakkında uzlaştırma yapılıp yapılmadığı araştırılarak, uzlaştırma işleminin olumlu sonuçlanmış olması durumunda, sanığın denetim süresinde işlediği başkaca kasıtlı suçlardan mahkum olup olmadığı tespit edilip sonucuna göre, açıklanması geri bırakılan hükmün açıklanıp açıklanmayacağının değerlendirilmesinde zorunluluk bulunması,
+3) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, 21.11.2019 gününde oy birliğiyle karar verildi.
