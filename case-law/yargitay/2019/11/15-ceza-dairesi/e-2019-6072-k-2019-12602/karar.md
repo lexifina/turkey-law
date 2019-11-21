@@ -1,0 +1,15 @@
+15. Ceza Dairesi 2019/6072 E. , 2019/12602 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : 1- Sanık ... hakkında resmi belgede sahtecilik suçundan, CMK'nın 223/2-a maddesi uyarınca beraat
+2- Sanıklar hakkında nitelikli dolandırıcılık suçundan, CMK'nın 223/2-a maddesi uyarınca ayrı ayrı beraat
+
+Nitelikli dolandırıcılık suçundan sanıkların, resmi belgede sahtecilik suçundan sanık ...'ın beraatlerine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Sanık ...'ın 16/05/2019 tarihli dosyanın sistemden düşülerek kararın kesinleştirilmesi ile sanık ... müdafisinin 23/11/2017 tarihli talebinin mahallinde değerlendirilmesi mümkün görülmüştür.
+1-Sanık ... Şaylak hakkında resmi belgede sahtecilik suçundan verilen beraat hükmüne yönelik yapılan temyiz başvurusunun incelemesinde;
+Sanığa yüklenen “resmi belgede sahtecilik” suçunun 5237 sayılı TCK’nın 204/1. maddesinde öngörülen cezasının miktarı ve nevi itibariyle tabi olduğu aynı Kanun'un 66/1-e ve 67/4. maddelerinde öngörülen 12 yıllık olağanüstü dava zamanaşımı süresinin, suç tarihi olan 01/08/2005 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşıldığından 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca hükümlerin BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak sanık hakkında “resmi belgede sahtecilik” suçundan açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5271 sayılı CMK’nın 223/8. maddesi uyarınca DÜŞMESİNE,
+2- Sanıklar hakkında nitelikli dolandırıcılık suçundan verilen beraat hükümlerine yönelik yapılan temyiz başvurusunun incelemesinde;
+a-)Yargıtay Ceza Genel Kurulu'nun 25.03.2014 tarih ve 2013/12-74-2014/140 E-K sayılı ilamı ile istikrarlı diğer kararlarında da vurgulandığı üzere; ceza yargılanmasında sanığın sorgusu yapılmadan hüküm kurulabileceğine ilişkin kuralın, fiilin suç oluşturmaması veya yeni bir yasal düzenleme ile suç olmaktan çıkarılması gibi herhangi bir araştırmayı gerektirmeyen bir durumun varlığı halinde, başka bir deyişle derhal beraat kararı verilmesi ile sınırlı olarak uygulanabileceği, delillerin takdir ve tayini gereken durumlarda ise sanığın savunması alınmadan hüküm kurulamayacağı gözetilmeden, 5271 sayılı CMK'nın 193. maddesine yanlış anlam verilerek sanıklar ... ile ...'in sorgusu yapılmadan eksik kovuşturma ile yazılı şekilde hükümler kurulması,
+b-)Sanık ...'ın 22/09/2007 tarihinde, sanık ...'in ise 11/01/2009 tarihinde öldüğünün UYAP'tan temin edilen nüfus kaydından anlaşılması karşısında, sanıklar hakkında açılan kamu davalarının 5237 sayılı TCK'nın 64/1. maddesi uyarınca düşürülmesine karar verilip verilmeyeceğinin mahkemesince değerlendirilmesinde zorunluluk bulunması,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, hükümlerin BOZULMASINA, 21.11.2019 tarihinde oybirliğiyle karar verildi.
