@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8315 E. , 2019/10997 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve kişisel verileri hukuka aykırı olarak ele geçirmek suçlarından sanık ... hakkında yapılan yargılama sırasında; Yalova 1. Ağır Ceza Mahkemesiyle Gebze 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Yalova 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze 1. Ağır Ceza Mahkemesinin 04/10/2019 gün ve 2019/404 E. 2019/266 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 21/11/2019 tarihinde oy birliğiyle karar verildi.
