@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8152 E. , 2019/10940 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; Konya 2. Ağır Ceza Mahkemesiyle Çorum 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığı tarafından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Konya 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çorum 2. Ağır Ceza Mahkemesi'nin 19/12/2018 gün ve 2018/469 E. 2018/665 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığı'na TEVDİNE, 21/11/2019 tarihinde oybirliğiyle karar verildi.
