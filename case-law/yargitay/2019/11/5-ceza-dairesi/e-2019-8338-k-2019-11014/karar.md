@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8338 E. , 2019/11014 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Isparta 1. Ağır Ceza Mahkemesiyle Kocaeli 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, Bakırköy Ağır Ceza Mahkemelerinin uyuşmazlık tarafı olmayışına ve Kocaeli 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Isparta 1. Ağır Ceza Mahkemesinin 12/06/2019 gün ve 2019/286 E. 2019/259 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 21/11/2019 tarihinde oy birliğiyle karar verildi.
