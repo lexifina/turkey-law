@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2017/3732 E. , 2019/11018 K.
+
+"İçtihat Metni"MAHKEMESİ : Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasındaki tazminat davasının yargılaması sonunda; kararda yazılı nedenlerle istinaf başvurusunun kabulü ile yerel mahkeme kararının kaldırılmasına dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacı vekili, 23.10.2015 tarihinde, müvekkillerinin eş/babaları ...'ın, sevk ve idaresindeki davalıya zorunlu mali mesuliyet sigortalı aracın tek taraflı kazasında vefat ettiğini belirterek belirsiz alacak olarak 3.500,00 TL destekten yoksun kalma tazminatının dava tarihinden işleyecek avans faiziyle davalıdan tahsilini istemiş, 02.11.2016 tarihinde talebini 290.000,00 TL'ye artırmıştır.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, davanın kabulü ile toplamda 290.000,00 TL destekten yoksun kalma tazminatının dava tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmiş; hükme karşı davalı vekili tarafından istinaf kanun yoluna başvurulmuştur.
+Bölge Adliye Mahkemesince davalı vekilinin istinaf başvurusunun kabulüne, Bafra 1. Asliye Hukuk Mahkemesi'nin 2015/829 E. - 2017/27 K. ve 16.01.2017 tarihli kararının kaldırılmasına, 01.06.2015 tarihli Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları A.6 maddesi gereğince talep teminat dışı olduğundan davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+İlk derece mahkemesince verilen karara yönelik olarak davalı vekili tarafından yapılan istinaf başvurusu üzerine HMK'nın 355 vd. maddeleri kapsamında yöntemince yapılan inceleme sonucunda Bölge Adliye Mahkemesince maddi tazminat yönünden esastan verilen nihai kararda, dosya kapsamına göre saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kurallarına aykırı bir yön olmadığı gibi HMK'nın 369/1. ve 371. maddelerinin uygulanmasını gerektirici nedenlerin de bulunmamasına göre davacı vekilinin temyiz itirazlarının reddiyle usul ve yasaya uygun Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine ve aşağıda dökümü yazılı 13,00 TL kalan onama harcının temyiz eden davacıdan alınmasına, 25/11/2019 gününde oybirliğiyle karar verildi.
