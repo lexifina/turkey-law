@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/1127 E. , 2019/4822 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... arasındaki davadan dolayı ... 1. Asliye Hukuk Mahkemesince verilen 03.05.2018 gün ve 2016/691-2018/192 sayılı hükmü bozan Dairemizin 07.01.2019 gün ve 2018/3815-2019/14 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında ve özellikle Dairemiz bozma ilamında götürü bedele dahil olduğu kabul edilen prim borçları ve yapı denetim bedelinden davalı iş sahibince ödendiği kanıtlanan miktar varsa bunların bozmadan sonra düzenlenecek bilirkişi raporunda fiziki oran tespitinde dikkate alınacağının tabi bulunmasına göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezasının karar düzeltme isteyen davalıya yükletilmesine, 25.11.2019 gününde oybirliğiyle karar verildi.
