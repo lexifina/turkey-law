@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2018/2088 E. , 2019/10908 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK'nın 89/4, 62/1, 50/1-a, 52/2-4, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Dosya içeriğine göre sanığın yerleşim yeri dışında, iki şeritli, bölünmüş, asfalt kaplama, düz, eğimsiz yolda seyir halindeyken, kendisi ile aynı istikamette seyir halinde olan katılan ...’nin idaresindeki araca arkadan çarpması şeklinde meydana gelen ve katılanların basit tıbbi müdahale ile giderilebilecek şekilde yaralanması ile sonuçlanan olayda, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle aynı Kanunun 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, tamamen kusurlu olarak meydana getirdiği kaza sonucu iki kişinin basit şekilde yaralanmasına neden olan sanık hakkında, adalet ve hakkaniyet kuralları uyarınca cezada orantılılık ilkesi gözetilerek alt sınırdan uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde hüküm kurularak sanık hakkında eksik cezaya hükmolunması, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusur tayinine, TCK’nın 51. ve CMK’nın 231. maddelerinin uygulanmamasına ve sair nedenlere ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA; 25/11/2019 tarihinde oybirliğiyle karar verildi.
