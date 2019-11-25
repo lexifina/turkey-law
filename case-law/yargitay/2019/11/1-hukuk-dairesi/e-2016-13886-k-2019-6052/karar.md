@@ -1,0 +1,17 @@
+1. Hukuk Dairesi 2016/13886 E. , 2019/6052 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ :TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen tapu iptali ve tescil davası sonunda, yerel mahkemece davanın kabulüne ilişkin olarak verilen karar davalı vekili tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi ...'nın raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+-KARAR-
+Dava muris muvazaası ve ehliyetsizlik hukuksal nedenlerine dayalı tapu iptali-tescil istemlerine ilişkindir.
+Davacılar, mirasbırakan babaları ...’nın ... parsel sayılı taşınmazını ikinci eşi olan davalıya satış suretiyle temlik ettiğini, temlik işleminin mirasçılardan mal kaçırma amaçlı ve muvazaalı olduğunu, mirasbırakanın temlik tarihinde fiil ehliyeti bulunmadığını ileri sürerek, davalı adına olan tapunun iptali ile miras payları oranında adlarına tesciline karar verilmesini istemişlerdir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne ilişkin verilen karar Dairece ‘’...tarafların delilleri eksiksiz toplanmak suretiyle tahkikat yapıldıktan sonra, davalıya yapılan temlik tarihi itibariyle murisin ehliyetsiz olduğunun anlaşılması halinde davanın kabulüne karar verilmesi, yok eğer murisin ehliyetli olduğunun anlaşılması halinde muris muvazaasına dayanan isteğin değerlendirilmesi ve sonucuna göre bir karar verilmesi gerekir. Hal böyle olunca; yukarıda değinilen ilkeler çerçevesinde gerekli araştırma ve incelemenin yapılması, soruşturmanın eksiksiz tamamlanması, sonucuna göre bir karar verilmesi gerekirken eksik soruşturma ile yetinilerek yazılı olduğu üzere hüküm kurulması doğru değildir.’’ gerekçeleri ile bozulmuş, mahkemece bozmaya uyularak yapılan yargılama sonunda davanın kabulüne karar verilmiştir.
+Dosya içeriğinden ve toplanan delillerden; ortak mirasbırakan ...'nın 11/11/2007 tarihinde öldüğü, geriye mirasçı olarak birinci eşi ...'den olma kız çocukları davacılar ..., ..., ..., ... ve ... ile ikinci eşi olan davalı ...'i ve ...'den olma kızı ...'yı bıraktığı, maliki olduğu ... parsel sayılı taşınmazı 05.07.2007 tarihinde satış suretiyle ikinci eşi olan davalıya temlik ettiği kayden sabittir.
+Bozma sonrası yapılan yargılamada Adli Tıp Kurumu Dördüncü İhtisas Kurulu'nun 01/06/2015 tarihli raporu ile mirasbırakan ...'nın akit tarihi olan 05/07/2007 tarihinde fiil ehliyetine haiz olduğu anlaşılmış, mahkemece muris muvazaası hukuksal nedeni bakımından ise ispatlandığı gerekçesiyle davanın kabulüne karar verilmiştir.
+Bilindiği gibi muris muvazaası hukuksal nedenine dayalı davalarda mirasbırakanın kastının açık bir şekilde saptanması gerekmektedir. Bu kapsamda temlikin mirasçılardan mal kaçırmak amacıyla yapıldığını ispat külfeti 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 190. maddesi ile TMK'nun 6. maddesi gereğince davacı tarafa aittir.
+Ne var ki, davacı tanıkları mirasbırakanın iradesinin tereken mal kaçırmaya yönelik olduğuna ilişkin beyanda bulunmadıkları gibi, tanık beyanlarından murisin iradesinin yaşlılığı ve hastalığı sebebi ile kendisine baktırmak olduğu anlaşılmaktadır.
+Hal böyle olunca, ispat edilemeyen davanın reddine karar verilmesi gerekirken, yanılgılı değerlendirme ile yazılı şekilde kabul kararı verilmesi doğru değildir.
+Davalının yerinde bulunan temyiz itirazlarının kabulü ile hükmün (6100 sayılı Yasanın geçici 3. maddesi yollaması ile) 1086 sayılı HUMK’un 428. maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 25/11/2019 tarihinde oybirliğiyle karar verildi.
