@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2017/5793 E. , 2019/6883 K.
+
+"İçtihat Metni"MAHKEMESİ:Kadastro Mahkemesi
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı Hazine vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1) Çekişmeli taşınmazın bulunduğu yerde 1994 yılında yapılarak sonuçları 10/06/1997 tarihinde ilân edilerek kesinleşen orman kadastrosuna ve 2/B madde uygulamalarına ait tüm tutanaklar ile 6831 sayılı Kanunun 4999 sayılı Kanunla değişik 9. maddesi uyarınca yapılan kadastro çalışmalarına ait tüm tutanaklar (işe başlama, çalışma, sonuçlandırma, askı ilânı vs.) ve 6292 sayılı Kanunun 11. maddesinin 10. fıkrasına göre yapılan düzeltme çalışmasına ait tüm tutanaklar ile taşınmazın konumunu gösterir orman tahdit harita örneği getirtildikten sonra,
+2) Dava dosyasının, raporları hükme dayanak yapılan, orman ve fen bilirkişisine verilerek;
+Kesinleşmiş orman kadastrosu, aplikasyon ve 2/B madde haritaları, 4999 sayılı Kanun gereğince yapılan çalışmalar, 6292 sayılı Kanunun 11. maddesinin 10. fıkrasına göre yapılan düzeltme çalışmaları ile tapulama paftası ölçekleri denkleştirilip birbiri üzerine aplike edilerek değişik açı ve uzaklıklarda olan, en az 4 ya da 5 orman tahdit sınır (OTS) noktası görülecek biçimde dava konusu taşınmazın ve komşu taşınmazların orman kadastrosu ve aplikasyon hattına göre konumu, 4999 sayılı Kanun gereğince yapılan çalışma hattına göre konumu , 6292 sayılı kanun gereğince yapılan çalışma hattına göre konumu,orman kadastro haritasındaki sınır noktaları ile varsa aplikasyon haritasındaki sınır noktalar kadastro paftası üzerinde ayrı renkli kalemlerle çizilmek suretiyle müşterek imzalı krokili ek rapor alınarak bu dosya arasına konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksikliklerin giderilmesi için, dosyanın yerel mahkemeye gönderilmesine 25/11/2019 günü oy birliğiyle karar verildi.
