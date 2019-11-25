@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2018/6371 E. , 2019/9248 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL BÖLGE ADLİYE MAHKEMESİ 3. HUKUK DAİRESİ
+
+Taraflar arasında ilk derece mahkemesinde görülen alacak davasının reddine dair verilen hüküm hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelemesi sonucunda; davacı tarafın istinaf başvurusunun kısmen kabulüne yönelik olarak verilen hükmün, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere ve özellikle davacı vekilinin İstanbul BAM 3. Hukuk Dairesi'nin 15/03/2017 tarihli ve 2017/218 E. - 2017/198 K. sayılı ilamına yönelik sunduğu 12/06/2017 tarihli temyiz dilekçesinde "vekalet ücreti ve yargılama gideri yönünden verilen karara karşı temyiz yoluna başvurmadıkları" yönündeki beyanı da dikkate alındığında temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan Bölge Adliye Mahkemesi kararının 6100 sayılı HMK’nun 370/1. maddesi uyarınca ONANMASINA, 8,50 TL bakiye temyiz harcının temyiz edene yükletilmesine, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de bölge adliye mahkemesine gönderilmesine, 25/11/2019 tarihinde oy birliği ile karar verildi.
