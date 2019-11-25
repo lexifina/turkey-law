@@ -1,0 +1,21 @@
+7. Ceza Dairesi 2019/3429 E. , 2019/37602 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna Muhalefet
+HÜKÜM : Hükümlülük, müsadere, aracın müsaderesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Gümrük İdaresi vekilinin temyizinin araç müsaderesi ve vekalet üceretine ilişkin olduğu kabul edilerek yapılan incelemede;
+I) Sanık ... ile Katılan ... İdaresi vekilinin temyiz taleplerinin incelemesinde;
+1. Sanık hakkında suç tarihinde yürürlükte bulunan ve 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasanın 89. maddesiyle değişik 5607 sayılı Yasanın 3/18-son cümle delaletiyle anılan Yasanın 3/5. ve 3/10. madde ve fıkraları gereğince uygulama yapılarak cezanın belirlenmesi yerine, suç tarihinde yürürlükte bulunmayan 6455 sayılı Yasanın 3/18. maddesi gereğince yazılı şekilde hüküm tesisi,
+2. 24.11.2015 tarihli 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli ve 2014/140 esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+3. Dosyada bulunan 20.11.2014 tarihli imha tutanağına göre dava konusu 662 karton sigaradan 654 kartonu imha edildiğinden bu konuda karar verilmesine yer olmadığına, 17.11.2014 tarihli tutanağa göre ise Gümrük Müdürlüğü'ne teslim edilen 8 karton sigaranın 5607 sayılı Yasanın 13/1. maddesi yollamasıyla TCK.nun 54/4. maddesi gereğince müsaderesi yerine, suça konu kaçak sigaraların tamamı hakkında 5607 sayılı Yasanın 13/1. maddesi yollamasıyla TCK'nun 54. maddesi gereğince müsadere kararı verilmesi,
+4. Açılan davanın niteliğine göre, suçtan zarar gören ve davaya katılma hakkı olan Gümrük İdaresi lehine vekalet ücretine hükmedilmemesi,
+Yasaya aykırı, sanık ... katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA,
+II) Sanık ... ile Katılan ... İdaresi vekilinin temyiz taleplerinin incelemesinde;
+Sanık hakkında suç tarihinde yürürlükte bulunan ve 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasanın 89. maddesiyle değişik 5607 sayılı Yasanın 3/18-son cümle delaletiyle anılan Yasanın 3/5. ve 3/10. madde ve fıkraları gereğince uygulama yapılması gerektiği gözetilerek yapılan incelemede;
+Dairemizce de kabul gören Yargıtay Ceza Genel Kurulu'nun 08.04.2014 tarihli, 2013/7-591 Esas ve 2014/171 Karar sayılı kararında ayrıntıları belirtildiği gibi; suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işleniş yer ve zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özellikler birlikte değerlendirilip, sanığın eylemlerini bir suç işleme kararının icrası kapsamında gerçekleştirip gerçekleştirmediği ve hakkında TCK'nun 43. maddesinin uygulanıp uygulanmayacağı hususlarının tartışılarak belirlenmesi bakımından;
+İncelemeye konu bu dosyaya ilişkin suç tarihinin 17.11.2014, iddianame düzenleme tarihinin ise 14.01.2015 olduğu,
+Aynı gün incelenen Dairemizin 2019/1590 Esas numarasında kayıtlı Kayseri 1. Asliye Ceza Mahkemesi'nin 2014/884 Esas, 2016/269 Karar sayılı dosyasında sanığa atılı eylem ile ilgili olarak suç tarihinin 07.11.2014, iddianame düzenleme tarihinin ise 25.11.2014 olduğu,
+Anılan dosyada sanığın eyleminin benzer mahiyette olduğu dikkate alınarak anılan dosyanın incelenip gerektiğinde birleştirilerek sanığın bu eylemi bir suç işleme kararı icrası kapsamında işleyip işlemediği ve hakkında TCK'nun 43. maddesi uyarınca zincirleme suç hükümlerinin uygulanıp uygulanamayacağı hususu tartışıldıktan sonra bir karar verilmesinin gerekmesi,
+Yasaya aykırı, sanık ... katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün sair yönleri incelenmeksizin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 25.11.2019 tarihinde oy birliğiyle karar verildi.
