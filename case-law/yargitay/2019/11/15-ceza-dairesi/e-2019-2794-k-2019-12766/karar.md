@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2019/2794 E. , 2019/12766 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK 155/2, 62, 52, 53, 51. maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Hükümden önce 05/08/2017 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 7035 sayılı Kanun’un 21. maddesi ile 5271 sayılı CMK'nın 291. maddesinin birinci fıkrasında düzenlenen ve bölge adliye mahkemelerinin kararlarına karşı yedi gün olarak öngörülen temyiz süresinin onbeş gün olarak değiştirildiği; ancak bölge adliye mahkemelerinin faaliyete geçtiği 20/07/2016 tarihinden önce verilen ve Yargıtay'dan geçen dosyalar hakkında 5320 sayılı Yasanın 8. maddesi uyarınca hüküm kesinleşinceye kadar 1412 sayılı CMUK'nın 305 ilâ 326. maddelerinin uygulanması gerektiği ve 1412 sayılı CMUK'nın 310. maddesi uyarınca da temyiz süresinin bir hafta olduğu gözetilmeden, hüküm fıkrasında kanun yoluna başvuru süresinin 15 gün olduğu belirtilmek suretiyle yanıltıcı ifade kullanılmış olması karşısında; sanık müdafiinin 7 günlük yasal süresi geçtikten sonra yaptığı temyiz isteminin süresinde olduğu kabul edilerek yapılan incelemede;
+Sanığa yüklenen ve 5237 sayılı TCK'nın 155/2. maddesinde düzenlenen hizmet nedeniyle güveni kötüye kullanma suçu nedeniyle, hükümden sonra 24.10.2019 tarih ve 30928 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 7188 sayılı Kanun'un 26. maddesi ile değişik 5271 sayılı CMK'nın 253 ve 254. maddeleri gereğince uzlaştırma işlemleri yapılmasından sonra sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 25/11/2019 tarihinde oybirliğiyle karar verildi.
