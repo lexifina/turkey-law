@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2019/12552 E. , 2019/16921 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+1-Sanıklar müdafiinin temyiz talebi yönünden yapılan değerlendirmede;
+Sanıklar müdafiinin 18/05/2019 tarihinde tebliğ olunan kararı, CMUK'nın 310/1. maddesinde öngörülen bir haftalık süreden sonra 28/05/2019 tarihinde temyiz etmesi nedeniyle, temyiz isteminin, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 317. maddesi uyarınca tebliğnameye aykırı olarak REDDİNE,
+2-Sanık ...'ın temyiz talebi yönünden yapılan değerlendirmede ise;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, sanığın üzerine atılı 2004 sayılı İİK’nın 345/a. maddesine aykırılık suçunun soruşturma ve kovuşturmasının şikayet şartına bağlı olduğu, İİK’nın Onaltıncı Bab’ında düzenlenen bir kısım suçlar bakımından şikayet hakkının doğması için bu suçların niteliği gereği icra takibinin kesinleşmesi gerektiği, icra takibi kesinleşmeden yapılacak olan şikayetin henüz doğmamış bir hakkın kullanımı niteliğinde olacağı ve usulüne uygun bir şikayet konumuna getirmeyeceği,
+Somut uyuşmazlıkta, şikayete dayanak olan icra takip dosyasında ödeme emrinin borçlu şirket ...ve Dış Tic San Ltd Şti’e 21/03/2011 tarihinde tebliğ edildiği ve takibin 27/03/2011 tarihinde kesinleştiği, bu haliyle takip kesinleşmeden 24/08/2009 tarihinde şikayette bulunulduğu ve buna göre kovuşturma şartının gerçekleşmeyeceğinin anlaşılması karşısında, sanık hakkında açılan davanın CMK’nın 223/8. maddesi gereğince “düşmesine” karar verilmesi gerekirken yazılı şekilde hüküm kurulması,
+Kanuna aykırı ve sanık ...'ın temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye uygun olarak HÜKMÜN 1412 sayılı CMUK’nın 321. maddesi gereğince BOZULMASINA, bozmanın CMUK’nın 325. maddesi uyarınca hükmü temyiz etmeyen sanıklara sirayet ettirilmesine, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK’nın 322. maddesinin verdiği yetkiyle soruşturma ve kovuşturma şartının gerçekleşmeyeceği anlaşıldığından 5271 sayılı CMK’nın 223/8 maddesi uyarınca sanıklar hakkında açılan KAMU DAVASININ DÜŞMESİNE, 25/11/2019 tarihinde oy birliğiyle karar verildi.
