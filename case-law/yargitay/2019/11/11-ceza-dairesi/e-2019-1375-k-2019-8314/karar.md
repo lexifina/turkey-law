@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2019/1375 E. , 2019/8314 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+HÜKÜM : Mahkumiyet
+
+Sahte faturaların KDV beyannamelerinde kullanılmaları nedeniyle 2002 takvim yılı yönünden suç tarihinin 26.01.2003, 2003 takvim yılı yönünden ise 26.08.2003 olacağı; 5271 sayılı CMK’nin 231/8-son cümlesi hükmü uyarınca, suç tarihlerinden hükmün açıklanmasının geri bırakılması kararının kesinleştiği 29.06.2009 tarihine kadar bazı kesintilerle dava zamanaşımı süresinin işlediği, bu tarihten sonra denetim süresi içinde işlenen kasıtlı suçtan dolayı verilen ve 05.05.2014 tarihinde kesinleşen mahkumiyet hükmü nedeniyle ihbar üzerine dosyanın yeniden ele alındığı, böylelikle hükmün açıklanmasının geri bırakılması kararının kesinleştiği 29.06.2009 tarihinden itibaren, deneme süresi içinde işlenen ikinci suçun suç tarihi olan 06.06.2013 tarihine kadar dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “2002 ve 2003 takvim yıllarında sahte fatura kullanma” suçlarının cezasının türü ve üst sınırına göre, 765 sayılı TCK’nin 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, suç tarihinden hüküm tarihine kadar gerçekleştiği gözetilmeden, yargılamaya devamla mahkûmiyet hükmü kurulması,
+Yasaya aykırı, sanık müdafiinin ve Cumhuriyet savcısının temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca hükmün BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 25.11.2019 tarihinde oy birliğiyle karar verildi.
