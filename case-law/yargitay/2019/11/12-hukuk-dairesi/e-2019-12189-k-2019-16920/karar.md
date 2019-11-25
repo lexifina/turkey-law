@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2019/12189 E. , 2019/16920 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+
+Yerel Mahkemece bozma üzerine verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede,
+1-İİK'nun 333/a maddesinde öngörülen suç yönünden yapılan incelemede;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Eyleme ve yükletilen suça yönelik şikayetçiler vekilinin temyiz nedenleri yerinde görülmediğinden tebliğnameye uygun olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKMÜN ONANMASINA,
+2-İİK'nun 331. ve 345/a maddelerinde öngörülen suçlar yönünden yapılan incelemede ise;
+İİK'nun 345/a maddesindeki suçun oluşabilmesi için, aynı Kanun'un 179 ve TTK’nun 376. maddesinde öngörülen koşullarda şikayet tarihi itibariyle şirketin aktif ve pasif durumunun belirlenerek sonucuna göre şirketin iflasının istenmesi şartlarının bulunup bulunmadığının tespit edilmesi gerektiği cihetle; borçlu şirkete ait tüm ticari defterler ile ticari defterlerin yanısıra banka hesapları üzerinde inceleme yapılması, ayrıca borçlu şirket hakkında kesinleşmiş icra takibi olup olmadığı hususu da araştırılarak, borçlu şirket hakkındaki kesinleşmiş icra takip dosyalarında bunlarla belirlenecek mevcut borçlar ile borçlu şirkete ait vergi borçları, SGK borçları da dikkate alınarak şirketin pasifine eklenmesi suretiyle bilirkişi incelemesi yaptırıldıktan sonra, şikayet tarihi itibariyle şirket hakkında iflas şartlarının oluşup oluşmadığının bilirkişi raporu ile kesin olarak tespit edilerek sonucuna göre hukuki durumun takdiri yerine yetersiz bilirkişi raporuna dayanılarak eksik inceleme ile yazılı şekilde karar verilmesi,
+Temyiz davasına konu eylemler nedeniyle,... İcra Ceza Mahkemesi’nin 2017/27 Esas, 2019/22 Karar sayılı kararıyla aynı sanık hakkında verilen beraat hükmünün, Dairemizce 2016/11852 E. ve 2019/16596 Karar sayılı dava dosyası üzerinde yapılan inceleme sonucu 18/11/2019 tarihinde bozulmasına karar verildiği anlaşılmakla, mümkünse anılan dosyalar birleştirilerek her iki dava dosyasının aynı ticari işletmeyle ilgili olup olmadığı duraksamaya yer vermeyecek şekilde tespit edildikten sonra aynı ticari işletmeyle ilgili eylemlerin tek suç oluşturacağı gözetilerek buna göre hüküm kurulması zorunluluğu,
+Kanuna aykırı ve şikayetçiler vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye uygun olarak HÜKÜMLERİN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 25/11/2019 tarihinde oy birliğiyle karar verildi.
