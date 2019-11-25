@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/11535 E. , 2019/12658 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık suçundan sanıkların beraatine ilişkin hüküm, katılan ..., ve ..., ve ... vekilleri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanıklardan ...'nin ... İnşaat Taahhüt Turizm Limited Şirketi'nin yetkilisi, diğer sanık ...'in ise kardeşi olduğu, sözleşme imzalaması amacıyla ... tarafından genel vekaletname verildiği, sanık ...'nin şirket adına 09.01.2007 tarihinde ... İlçesi ... beldesi ... mevkiinde bulunan 2452 ve 2453 parseller üzerinde 102 adet bağımsız bölüm inşaa etmek amacıyla ½ pay sahibi olan arsa sahipleri ... ve ... ile Gayrimenkul Satış vaadi ve Kat karşılığı inşaat sözleşmesi imzaladıkları, inşaata başlanılmasından sonra da müşteki ve katılanlar ile harici satış sözleşmeleri imzalanarak müşteki ve katılanların sözleşme karşılığı olan bedellerini sanıklara veya şirkete ödedikleri ancak sanıkların gayrimenkullerin tapularını devretmeyip 3. kişilere tapuda satış yaptıkları, böylece sanıkların nitelikli dolandırıcılık suçunu işledikleri iddia edilen olayda;
+Sanıklar ile katılanların gayrimenkullere ilişkin harici satış sözleşmeleri imzaladıkları, katılan ve müştekiler tarafından sözleşme karşılığı olan bedellerin sanıklar veya şirket hesaplarına ödenmesine rağmen, davaya konu olan taşınmazları hak sahibi olan müşteki ve katılanlara tapu da devirlerini yapmayıp, gayrimenkulleri tapuda 3. kişilere mükerrer satışlarının yapıldığı, bu şekilde haksız menfaat temin edildiği, taraflar arasındaki sözleşmeler ve tapu kayıtları ile sabit olması karşısında, sanıkların eylemine uyan 5237 sayılı TCK'nın 158/1-h maddesi gereğince nitelikli dolandırıcılık suçundan cezalandırılması gerektiği gözetilmeksizin, yazılı şekilde sanıkların beraatine hükmedilmesi,
+Kanuna aykırı olup, katılanlar vekillerinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, hükmün BOZULMASINA, 25/11/2019 tarihinde oybirliğiyle karar verildi.
