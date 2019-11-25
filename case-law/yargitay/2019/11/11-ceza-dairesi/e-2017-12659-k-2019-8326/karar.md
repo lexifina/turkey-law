@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2017/12659 E. , 2019/8326 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan duruşmaya, toplanıp gerekçeli kararda gösterilen delillere, mahkemenin kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın diğer temyiz nedenlerinin reddine; ancak;
+Yargıtay Ceza Genel Kurulu'nun 22.04.2014 gün, 2013/11-397 E., 2014/202 K. sayılı kararında da belirtildiği üzere, 765 sayılı TCK ile 5237 sayılı TCK'nın “Kamu güvenine karşı suçlar” bölümünde düzenlenen ve belgenin gerçeğe aykırı olarak düzenlenmesi ile kamu güveninin sarsıldığı kabul edilerek suç sayılıp yaptırıma bağlanan sahtecilik suçlarının hukuki konusunun kamu güveni olduğu, suçun işlenmesi ile kamu güveninin sarsılması dışında, bir veya birden fazla kişi de haksızlığa uğrayıp, suçtan zarar görmesi halinde dahi, suçun mağdurunun toplumu oluşturan bireylerin tamamının, diğer bir ifadeyle kamunun olduğuna dair kabulünün etkilenmeyeceği, eylemin belirli bir kişinin zararına olarak işlenmesi halinde bu kişinin mağdur değil, suçtan zarar gören olacağının kabulü gerekeceği de gözetilerek açıklanan ilkeler doğrultusunda; somut olayda suça konu sahte nüfus cüzdanı ve sürücü belgesinin sanıktan aynı anda ele geçirildiği, belgelerin farklı tarihlerde düzenlendiğine dair kesin delil elde edilemediği anlaşıldığından, eylemin tek bir resmi belgede sahtecilik suçunu oluşturacağı, sahte belge çeşitliliğinin TCK'nın 61. maddesi uyarınca temel cezanın belirlenmesinde dikkate alınabileceği gözetilmeden, sanık hakkında iki ayrı resmi belgede sahtecilik suçundan hüküm kurulması,
+Yasaya aykırı, sanığın temyiz talepleri bu nedenle yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 25.11.2019 tarihinde oybirliğiyle karar verildi.
