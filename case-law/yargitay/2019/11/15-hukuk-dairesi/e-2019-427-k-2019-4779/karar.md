@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/427 E. , 2019/4779 K.
+
+"İçtihat Metni"Davacı ... Sağ. ... Şti. ile davalı Adia ... Teknolojileri San. ve Tic. Ltd. Şti., birleşen 2015/384 Esas sayılı davada davacı ... Sağ. Hiz. San. Tic. Ltd. Şti. ile davalı ... Teknolojileri San. ve Tic. Ltd. Şti. arasındaki davadan dolayı ... 7. Asliye Ticaret Mahkemesince verilen 23.02.2016 gün ve 2014/1202-2016/152 sayılı hükmü bozan Dairemizin 24.10.2018 gün ve 2018/25-2018/4026 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen davalıya yükletilmesine, 25.11.2019 gününde oybirliğiyle karar verildi.
