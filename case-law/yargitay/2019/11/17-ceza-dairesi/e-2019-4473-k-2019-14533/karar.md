@@ -1,0 +1,16 @@
+17. Ceza Dairesi 2019/4473 E. , 2019/14533 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık ve mala zarar verme suçlarından verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+I)Sanık ... hakkında mala zarar verme suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Sanık ... hakıkında mala zarar verme suçundan kurulan hükümde, 18.05.2015 tarihli talimat duruşmasında katılanın, arabanın kırılan camı için 100,00 TL masraf yaptığını ancak zararının karşılanması için talebinin olmadığını beyan etmesi karşısında; katılanın zarar talebi bulunmasa da sanığın, katılanın zararını gidermediği halde, sanık hakkında 5237 sayılı TCK'nun 168/1. maddesi ile indirim yapılması, aleyhe temyiz olmadığından ve Anayasa Mahkemesinin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nun 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...’ün temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+II)Sanık ... hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığından diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-Yargıtay Ceza Genel Kurulunun 01.03.2016 tarih, 2015-2-832 Esas ve 2016/102 Karar sayılı ilamında da belirtildiği gibi "Mağdur ve katılanın zararı soruşturma aşamasında giderildiğinden ceza adaletinin sağlanması, hak ve nesafet kuralları ve TCK'nun 168. maddesinde belirtilen indirim oranları gözetilerek mahkemece sanıkların cezasının 1/2 oranından daha fazla olmak koşuluyla indirilmesi gerekirken, 1/2 oranında indirim yapılması isabetsizdir"şeklinde gerçekleşen kabul ile 5237 sayılı TCK'nun 168. maddesinin 1. fıkrasında etkin pişmanlık nedeniyle 2/3 oranına kadar indirim yapılacağının ifade edilmesi, aynı maddenin 2. fıkrasında ise indirim oranının 1/2 olarak öngörüldüğünün anlaşılması karşısında; sanık hakkında 1/2'den daha fazla oranda indirim yapılması gerektiğinin gözetilmemesi,
+2-T.C. Anayasa Mahkemesinin, TCK'nun 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nun 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...’ün temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 25.11.2019 tarihinde oy birliğiyle karar verildi.
