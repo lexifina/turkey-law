@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8471 E. , 2019/11089 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; Kocaeli 3. Ağır Ceza Mahkemesiyle İstanbul Anadolu 26. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev ve yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 26. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kocaeli 3. Ağır Ceza Mahkemesinin 29/05/2019 gün ve 2019/288 E. 2019/271 K. sayılı YETKİSİZLİK-GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 25/11/2019 tarihinde oy birliğiyle karar verildi.
