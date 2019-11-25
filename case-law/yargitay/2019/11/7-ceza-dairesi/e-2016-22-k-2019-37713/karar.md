@@ -1,0 +1,16 @@
+7. Ceza Dairesi 2016/22 E. , 2019/37713 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere, aracın müsadere talebinin reddine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Gümrük İdaresi vekilinin temyizine göre yapılan incelemede;
+Açılan kamu davasının niteliğine göre, suçtan doğrudan zarar görmeyen Gümrük İdaresinin, davaya katılma hakkı bulunmadığı, davaya katılmasına karar verilmesinin de temyize yetki vermeyeceğinden, anılan idare vekilinin vaki temyiz isteğinin, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan CMUK'nun 317. maddesi uyarınca REDDİNE,
+II) 5271 sayılı CMK'nun 260/1. maddesi gereğince katılan sıfatını alabilecek surette suçtan zarar görmüş bulunan müşteki TAPDK'nun sanık ... hakkında verilen mahkumiyet kararını temyize hakkı bulunduğu gözetilerek müşteki TAPDK vekili ile sanık ...'un temyizi üzerine yapılan incelemede;
+1. Suçtan doğrudan zarar gören ve sanık hakkında açılan kamu davasına katılma hakkı bulunan Tütün ve Alkol Piyasası Düzenleme Kurumu, sanık hakkında açılan davadan haberdar edilmeden, yargılamaya devamla yazılı şekilde hüküm kurulmak suretiyle CMK'nun 233, 234. maddelerine aykırı davranılması,
+2. Sanıkta 1.400 karton kaçak sigara ele geçirilen olayda, suç tarihi ve ele geçen eşyanın niteliğine göre, sanığın 5752 sayılı Yasa ile değişik 4733 sayılı Yasanın 8/4. fıkrası uyarınca cezalandırılması gerektiği gözetilmeksizin yazılı şekilde 5607 sayılı Yasanın 3/5. maddesi uyarınca hüküm tesisi,
+3. Sanığın kullandığı araçta 1.400 karton kaçak sigara ele geçirilen olayda; 5237 sayılı TCK'nun 61. maddesi uyarınca alt ve üst sınırlar arasında temel ceza belirlenirken suçun işleniş biçimi, suçun işlenmesinde kullanılan araçlar, suçun işlendiği zaman ve yer, suçun konusunun önem ve değeri, meydana gelen zarar veya tehlikenin ağırlığı ve failin kast veya taksire dayalı kusurunun ağırlığı unsurlarının dikkate alınması gerekmekte olup dosya kapsamına göre sanığın benzer olaylarla karşılaştırıldığında vehamet arz eden fiili, eylem ile ceza arasındaki denge gözetildiğinde teşdidi gerektirdiği halde, sanık hakkında hükmolunan hapis ve adli para cezalarının alt sınırdan uzaklaşılmadan tayin edilmesi,
+4. Suça konu eşyanın 5607 sayılı Yasanın 13/1. maddesi yollamasıyla TCK'nun 54/4. maddesi gereğince müsaderesi yerine, yanlış fıkra uygulanarak doğrudan TCK'nun 54/1. maddesi gereğince eşya müsaderesine karar verilmesi suretiyle CMK'nun 232/6. maddesine aykırı davranılması,
+5. Sanığın kullandığı ve sanığa ait ... plakalı araçta 1.400 karton kaçak sigara ele geçen olayda; eşyanın naklinin aracın kullanılmasını gerekli kılması ile aracın ve kaçak eşyanın değeri itibarıyla müsaderesinin hakkaniyete aykırı olmayacağı gözetilmeksizin, nakil aracının müsaderesi yerine yazılı şekilde iadesine karar verilmesi,
+Yasaya aykırı, TAPDK vekili ile sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 25.11.2019 tarihinde oy birliğiyle karar verildi.
