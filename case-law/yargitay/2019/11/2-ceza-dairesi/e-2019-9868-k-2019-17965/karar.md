@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2019/9868 E. , 2019/17965 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, iş yeri dokunulmazlığını bozma, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1-Sanık hakkında mala zarar verme suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde;
+14.04.2011 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Yasanın 26. maddesi ile 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'a eklenen geçici 2. maddesi gereğince doğrudan hükmolunan 3.000,00 TL dahil adli para cezasına mahkumiyet hükmünün temyizi mümkün olmadığından sanığın temyiz isteminin 1412 sayılı CMUK'nın 317. maddesi gereğince isteme aykırı olarak REDDİNE,
+2-Sanık hakkında hırsızlık ve iş yeri dokunulmazlığını bozma suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz isteminin incelenmesinde;
+Sanığın denetim süresi içinde işlediği, 5237 sayılı TCK'nın 125/1. maddesi hakaret suçu ile birlikte gerçekleşen aynı Kanun'un 106/1 maddesinin 1. cümlesinde tanımlanan tehdit suçunun, 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi ile yeniden düzenlenen uzlaştırma hükümleri kapsamına alınması nedeniyle, öncelikle hükmün açıklanmasına esas alınan bu ilam sebebiyle uyarlama yargılaması yapılarak sonucuna göre sanık hakkındaki hükmün açıklanıp açıklanmayacağının değerlendirilmesi gerekmekte ise de; sanığın güncel adli sicil kaydının incelenmesinde; deneme süresi içinde 06/01/2015 tarihinde işlediği TCK’nın 149/1-a-h ve 35. maddelerine uyan yağma suçu nedeniyle ...3. Ağır Ceza Mahkemesinin 13/03/2015 tarihli ve .... K. sayılı ilamı nedeniyle sanık hakkında hükmün açıklanması koşulları oluştuğundan, hükmün açıklanmasını gerektirmeyen karar nedeniyle hükmün açıklanmış olması sonuca etkili görülmemiş, TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 tarihli ve.... K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA, 25/11/2019 gününde oybirliğiyle karar verildi.
