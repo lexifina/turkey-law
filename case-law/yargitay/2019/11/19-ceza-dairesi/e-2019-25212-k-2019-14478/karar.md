@@ -1,0 +1,19 @@
+19. Ceza Dairesi 2019/25212 E. , 2019/14478 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca temyiz sebepleri yerinde görülmemiştir.
+Ancak;
+1- Suçtan zarar gören Gümrük İdaresi’nin duruşmadan haberdar edilip iddia ve delillerini sunma ve davaya katılma olanağı sağlanarak sanığın hukuki durumunun değerlendirilmesi gerektiği gözetilmeden, iddia hakkı kısıtlanmak suretiyle karar verilerek CMK'nin 233 ve 234. maddelerine aykırı davranılması,
+2- 5607 sayılı Kanun’un 5/2. maddesinin "Yedinci fıkrası hariç, 3'üncü maddede tanımlanan suçlardan birini işlemiş olan kişi, etkin pişmanlık göstererek, soruşturma evresi sona erinceye kadar suç konusu eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hazinesine ödediği takdirde, hakkında, bu kanunda tanımlanan kaçakçılık suçlarından dolayı verilecek ceza yarı oranında indirilir. Bu fıkra hükmü, mükerrirler hakkında veya suçun bir örgütün faaliyeti çerçevesinde işlenmesi halinde uygulanmaz" hükmünü içermesi karşısında, ele geçirilen sigara miktarı da gözetilerek, savunmasında pişman olduğunu belirten sanığa, soruşturma evresinde suça konu eşyanın gümrüklenmiş değerinin iki katı tutarı hesaplanarak bu tutarı ödemesinin adil yargılanma hakkının bir unsuru olan “sanığa haklarının öğretilmesi yükümlülüğü” kapsamında, usulüne uygun olarak hukuki sonuçlarıyla birlikte açıklanmadığı anlaşıldığından sanığa bu hak tanınmadan mahkumiyet hükmü kurulması,
+3- Sanık hakkında verilen adli para cezasınn gün karşılığının belirlenmesinde TCK’nin 52/2. maddesi yerine anılan Kanun'un 52. maddesinin gösterilmesi suretiyle 5271 sayılı CMK’nin 232/6. maddesine aykırı davranılması,
+4- 5237 sayılı TCK’nin 52/4. maddesi uyarınca taksitlerden birinin zamanında ödenmemesi hâlinde geri kalan kısmın tamamının tahsil edilebileceği ve ödenmeyen adlî para cezasının hapse çevrilebileceğinin ihtarı ile yetinilmesi gerekirken yazılı şekilde hüküm kurulması,
+5- Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nin 53. maddesi uyarınca hak yoksunluklarına hükmedilirken anılan maddenin 1-c bendindeki hak yoksunluklarının sanığın alt soyu haricindekiler hakkında cezanın infazına kadar uygulanması gerektiğinin gözetilmemesi ve 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+6- Bandrolsüz olduğu hususunda itiraz ve tereddüt bulunmayan sigaralar ile ilgili keşif yapılarak sanık aleyhine sebep olmadığı yargılama giderine hükmedilmesi,
+7- Suça konu eşyanın 5237 sayılı TCK’nin 54/4. maddesi gereğince müsaderesine 5607 sayılı Kanunun 13/1. maddesi delaletiyle karar verilmesi gerektiğinin gözetilmemesi,
+8- Suç tarihi itibarıyla uygulanması gereken 6455 sayılı Kanun ile değişik 5607 sayılı Kanun kapsamında TAPDK’nin davaya katılma hakkı bulunmadığı gözetilmeksizin davaya katılmasına karar verilerek lehine vekalet ücretine hükmedilmesi,
+Kanuna aykırı ve sanık ile suçtan zarar gören vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKMÜN, tebliğnameye uygun olarak 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 25/11/2019 tarihinde oy birliğiyle karar verildi.
