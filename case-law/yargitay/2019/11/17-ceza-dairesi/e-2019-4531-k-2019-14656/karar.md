@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2019/4531 E. , 2019/14656 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanıklar hakkında hırsızlık ve mala zarar verme suçlarından verilen hükümler temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü;
+I- Sanıklar hakkında mala zarar verme suçundan kurulan mahkumiyet hükümlerine yönelik temyiz istemlerinin incelenmesinde;
+Sanıkların, mağdura ait araçtan suça konu aküleri çalmak için akü kablolarını kesmeleri şeklindeki eylemlerinin Yargıtay Ceza Genel Kurulunun 08/04/2014 tarih, 2013/2-685 Esas ve 2014/176 Karar sayılı kararı uyarınca hırsızlık suçu kapsamında kalıp ayrıca mala zarar verme suçunun yasal unsurlarının oluşmayacağının kabulünde zorunluluk bulunduğu gözetilmeksizin, sanıkların atılı suçtan beraatleri yerine yazılı biçimde mahkumiyetlerine karar verildiğinden, mala zarar verme suçundan kurulan hükümlere yönelik kanun yararına bozma isteminde bulunulması olanaklı kabul edilmiştir.
+Doğrudan tayin edilen adli para cezalarının miktarları itibarıyla hükümlerin verildiği tarihte yürürlükte bulunan ve 14/04/2011 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6217 sayılı Kanun'un 26. maddesi ile 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'a eklenen geçici 2. madde uyarınca kesin nitelikte olup, temyizleri olanaklı bulunmadığından, sanıklar ... ve ... müdafilerinin temyiz istemlerinin 5320 sayılı Kanun'un 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nın 317. maddesi uyarınca REDDİNE,
+II- Sanıklar hakkında hırsızlık suçundan kurulan mahkumiyet hükümlerine yönelik temyiz istemlerinin incelenmesinde;
+Anayasa Mahkemesinin hükümden sonra 24/11/2015 tarih 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih 2014/140 Esas 2015/85 sayılı kararı ile 5237 sayılı Türk Ceza Kanunu'nun 53. maddesinin 1. fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararı kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, gerekçeli karar başlığında; kovuşturma aşamasında şikayetten vazgeçen mağdur ...'ün şikayetçi, sanıklar müdafilerinin vekil olarak yazılmaları, mahallinde düzeltilebilir hatalar olduğundan, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre, sanıklar ...ve ... müdafiilerinin temyiz nedenleri yerinde görülmediğinden reddiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 25/11/2019 tarihinde oy birliğiyle karar verildi.
