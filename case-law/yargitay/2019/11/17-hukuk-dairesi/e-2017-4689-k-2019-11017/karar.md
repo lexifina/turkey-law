@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2017/4689 E. , 2019/11017 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki ölümlü trafik kazası nedeniyle maddi tazminat davası üzerine yapılan yargılama sonunda, kararda yazılı nedenlerle, davanın reddine ilişkin verilen hüküm, davacı vekili tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalının trafik sigortacısı olduğu aracın yaptığı kazada, araçta yolcu olarak bulunan davacının eşi Nafia'nın öldüğünü, davacının ölen eşinin desteğinden yoksun kaldığını, davalıya başvuru yapıldığı halde ödeme yapılmadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000,00 TL. maddi tazminatın başvuru tarihinden işleyecek yasal faiziyle birlikte davalıdan tahsilini talep etmiştir.
+Davalı vekili, davaya konu alacağın zamanaşımına uğradığını, davacı ... araç işleteni ve şirketleri tarafından düzenlenen poliçenin sigortalısı olduğundan tazminat talebinin teminat dışı olduğunu belirterek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, yapılan yargılama ve toplanan delillere göre; davalı tarafından düzenlenen ZMSS poliçesinin tarafı olan davacının tam kusuruyla gerçekleşen kazada ölen eşi nedeniyle davalıdan destekten yoksun kalma tazminatı talep hakkı bulunmadığı gerekçesiyle, davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına; kaza tarihi itibariyle geçerli olan Zorunlu Mali Mesuliyet Sigortası Genel Şartlarının A.3-b maddesi uyarınca, araç işleteni konumunda olan davacı tarafından ileri sürülecek tazminat taleplerinin, poliçe teminat kapsamı dışında olduğunun kabulünde bir usulsüzlük bulunmamasına göre; davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile hükmün ONANMASINA ve aşağıda dökümü yazılı 13,00 TL kalan onama harcının temyiz eden davacıdan alınmasına, 25/11/2019 gününde oybirliğiyle karar verildi.
