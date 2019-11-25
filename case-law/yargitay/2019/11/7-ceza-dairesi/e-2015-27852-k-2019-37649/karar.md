@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2015/27852 E. , 2019/37649 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1. CMK'nun 231. maddesinde düzenlenen hükmün açıklanmasının geriye bırakılması müessesine engel hali bulunmayan sanığın talimatla alınan savunmasında, hükmün açıklanmasının geriye bırakılması müessesesinden yararlanmak istediğini beyan ettiği ve talimatta ödenmesi gereken zarar miktarını bildirir KEMT varakası bulunmadığı da nazara alınarak, kaçakçılık suçlarında yasal olmayan yollardan yurda getirilen veya yurt içinde alım satıma konu edilen eşyanın, ithalinde öngörülen gümrük vergileri ile diğer eş etkili vergiler ve mali yüklerin ödenmemesi nedeniyle, yoksun kalınan miktarın kamu zararı olduğu ve bu zararın ödenmesi için süre verilerek sonucuna göre gerektiğinde CMK'nun 231/9. maddesi de gözetilerek bir karar verilmesi gerekirken, "Sanığın katılan kurumun suç nedeniyle uğramış olduğu maddi zararı karşılamadığı taksitlendirme yapılması halinde karşılayacağı yönünde olumlu kanaat oluşmadığından hakkında CMK'nun 231/5 maddesinde düzenlenen hükmün açıklanmasının geri bırakılmasına ilişkin hükümlerin uygulanmasına takdiren yer olmadığına," şeklindeki hatalı ve yasal olmayan gerekçelerle 5271 sayılı CMUK'nun 231. maddesi gereğince hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2. Dava konusu eşyanın müsaderesi sırasında uygulama maddesi olan TCK'nun 54/4. madde ve fıkrası yerine TCK'nun 54/1. madde ve fıkrasının gösterilmesi suretiyle CMUK'nun 232/6. maddesine muhalefet edilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarlarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 25/11/2019 tarihinde oy birliğiyle karar verildi.
