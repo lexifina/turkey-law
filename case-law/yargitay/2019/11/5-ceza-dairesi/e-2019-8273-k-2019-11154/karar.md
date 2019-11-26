@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8273 E. , 2019/11154 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 7. Ağır Ceza Mahkemesiyle Trabzon 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine ve aynı konuda soruşturmaya ilişkin olarak Yargıtay 15. Ceza Dairesinin 01/10/2018 gün ve 2018/5830 E. 2018/6121 sayılı kanun yararına bozma kararı gözetilerek, yerinde görülmeyen İstanbul Anadolu 7. Ağır Ceza Mahkemesinin 18/03/2019 gün ve 2019/167 E. 2019/89 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/11/2019 tarihinde oy birliğiyle karar verildi.
