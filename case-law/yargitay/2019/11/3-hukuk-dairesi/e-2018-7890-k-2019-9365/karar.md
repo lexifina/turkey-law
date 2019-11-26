@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2018/7890 E. , 2019/9365 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL BÖLGE ADLİYE MAHKEMESİ 2. HUKUK DAİRESİ
+
+Taraflar arasındaki illk derece mahkemesinde görülen kira sözleşmesinin iptali ve elatmanın önlenmesi davasının reddine dair verilen karar hakkında Bölge Adliye Mahkemesi tarafından yapılan istinaf incelemesi sonucunda; davacı tarafın istinaf başvurusunun esastan reddine yönelik olarak verilen hükmün, duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle daha önceden belirlenen 25/06/2019 duruşma günü için tebligat üzerine davacı vekili Av.... ile davalı ... Üretim ve Paz.Ltd.Şti. vekili Av.... geldi. Açık duruşmaya başlandı. Davalı ... Müt. ve Tic. A.Ş.'ye usulüne uygun tebligat yapılamadığı görüldü, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Davalı ... Müt. Ve Tic. A.Ş,'yi temsile yetkili olan iflas idaresi memurlarının münferiden ya da müştereken mi temsil yetkisi olduğunun sorulması üzerine ... 8.İcra Dairesi 2019/11 İflas sayılı dosyasında, iflas idare memurlarının 27/12/2018 tarihinde istifa ettikleri ve İİK 223.maddesi gereğince yeni iflas idaresi oluşturulamadığı bildirilmiş olmakla iflas idare memurlarının seçilmesinin beklenilip, seçilecek iflas idare memurlarının isim ve adresleri ile temsil yetkilerinin kapsamının bildirilmesi için dosyanın Bölge Adliye Mahkemesine GERİ ÇEVRİLMESİNE, 26/11/2019 tarihinde oy birliğiyle karar verildi.
