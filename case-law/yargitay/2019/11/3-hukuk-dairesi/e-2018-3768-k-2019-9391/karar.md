@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2018/3768 E. , 2019/9391 K.
+
+"İçtihat Metni"MAHKEMESİ : İZMİR BÖLGE ADLİYE MAHKEMESİ 13. HUKUK DAİRESİ
+
+Taraflar arasında asıl ve birleşen dosyalara ilişkin ilk derece mahkemesinde görülen alacak davasında karar verilmesine yer olmadığına dair verilen karar hakkında Bölge Adliye Mahkemesi tarafından yapılan istinaf incelemesi sonucunda davacı tarafın istinaf başvurusunun reddine davalı ...Ş. vekilinin istinaf başvurusunun kısmen kabulüne yönelik olarak verilen kararın süresi içinde davacı vekili ve davalı ...Ş. vekili tarafından temyiz edilmesi üzerine; temyiz dilekçelerinin kabulüne karar verildikten sonra, dosyadaki bütün kağıtlar okunarak, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyada, İzmir Bölge Adliye Mahkemesi 13. Hukuk Dairesinin istinaf kararının ilk derece mahkemesinde asıl dosya ile birleşen Kütahya 2. Asliye Hukuk Mahkemesi 2015/181 E. 2015/474 K. sayılı dosya davalısı olan ... Elektrik Perakende Satış A.Ş. vekiline tebliğine dair belgeye rastlanılamamıştır. Söz konusu istinaf kararı tebliğ edilmişse, tebliğ belgelerinin eklenmesi, tebliğ belgesi yok ise kayıtlara dayanılarak tebliğ tarihlerinin saptanması, istinaf kararı tebliğ edilmemişse, Tebligat Kanununa uygun şekilde tebliği sağlanarak temyiz süresi beklenmesinden sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Bölge Adliye Mahkemesine GERİ ÇEVRİLMESİNE, 26/11/ 2019 tarihinde oy birliğiyle karar verildi.
