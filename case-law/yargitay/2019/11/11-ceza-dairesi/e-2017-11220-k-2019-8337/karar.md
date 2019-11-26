@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2017/11220 E. , 2019/8337 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Mahkumiyet
+
+1-Sanık hakkında 2010 ve 2011 takvim yıllarında sahte fatura düzenleme suçunu işlediği iddiasıyla açılan kamu davasında; maddi gerçeğin kuşkuya yer vermeyecek şekilde tespit edilmesi bakımından; sanığın yetkilisi olduğu... Yedek Parça Petrol Üretim İnş. Mal. Nakliye San. Tic. Ltd. Şirketi tarafından düzenlenmiş faturaları kullanan mükellefler hakkında karşıt inceleme raporu düzenlenip düzenlenmediğinin araştırılması; suç konusu faturaları kullanan şirket yetkilileri veya mükellefler hakkında sahte fatura kullanma suçundan dava açılmış olup olmadığı belirlenip, açıldığının tespiti halinde dava dosyaları getirtilip incelenerek bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi; faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri, bedellerinin ödendiğine ilişkin ticari teamüle uygun kanıtlama yeteneği olan geçerli ödeme belgeleri ve satıcının kasasına ya da banka hesabına girip girmediğinin tespiti ile mükellefin yeterli üretimi, mal girişi ya da stoku olup olmadığı da araştırılıp, karşılaştırmalı bilirkişi incelemesi yaptırılması ve sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken eksik araştırma ile hüküm kurulması,
+2-Kabule göre de; 5237 sayılı TCK’nin 53. maddesinin, Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 26.11.2019 tarihinde oy birliği ile karar verildi.
