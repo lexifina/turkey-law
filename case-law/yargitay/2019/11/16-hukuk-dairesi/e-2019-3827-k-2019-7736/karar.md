@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2019/3827 E. , 2019/7736 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, ... Köyü çalışma alanında bulunan temyize konu 111 ada 16 parsel sayılı 2.143,37 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle ölü olduğu tutanağın beyanlar hanesinde gösterilerek ... adına tespit edilmiştir. Davacılar ... ve ..., tapu kaydı ve miras yoluyla gelen hakka dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın tespitinin iptali ile hükümde gösterilen paylarla kök muris ... mirasçıları olan ... ve diğerleri adına tapuya tesciline karar verilmiş; hüküm, davalılardan ... mirasçısı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 26.11.2019 gününde oybirliği ile karar verildi.
