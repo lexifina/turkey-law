@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2016/16349 E. , 2019/7729 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Dava, konusu taşınmazın kadastro tespit tarihi 1970 olup, davacı taraf, kadastro tespit gününden sonra 1996 tarihinde düzenlenen satış senedine dayalı olarak dava açmış olup; çekişmeli taşınmazın dosya arasında bulunan kadastro komisyon tutanağı incelendiğinde de davacının bayii olan İbrahim Koçyiğit ve diğerlerinin komisyon nezdinde yapmış oldukları itirazların da, tespit sonrasındaki harici satışlara dayalı olduğu belirtilerek, reddedildiğinin anlaşılmasına göre dava, kadastro tespitinden sonraki sebeplere dayalı olarak açılan tapu iptali ve tescil istemine ilişkin olmakla, Yargıtay Hukuk İş Bölümü İnceleme Kurulu'nun 25.10.2016 tarih ve 2016/46852 Esas, 2016/46905 Karar sayılı kararı ile dosyanın temyiz incelemesi yapmakla görevli Yargıtay 8. Hukuk Dairesi Başkanlığı'na gönderilmesi gerekirken, maddi hata sonucu Dairemize gönderildiği anlaşılmakla, dosyanın Yargıtay 8. Hukuk Dairesi Başkanlığı'na gönderilmek üzere Yargıtay Hukuk İş Bölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 26.11.2019 gününde oybirliğiyle karar verildi.
