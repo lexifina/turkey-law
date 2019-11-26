@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2019/3560 E. , 2019/7734 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 21.02.2019 tarihli geri çevirme ilamının gerekleri tam olarak yerine getirilmemiştir. Çekişmeli ... Köyü 118 ada 12, 118 ada 91; 118 ada 113, 118 ada 109; 122 ada 5, 129 ada 10, 147 ada 22 parsel sayılı taşınmazların kadastro tutanak asılları ile kadastro komisyon tutanak asılları dosya içerisinde bulunmamakta olup, geri çevirme ilamı sonucu dosyaya gönderilen ... Tapu Müdürlüğü’nün 11.07.2019 tarih ve 23333529-160.01-E.2947851 sayılı yazısına ekli tutanaklar ise asıl değil onaylı örneklerdir. Kadastro davalarında tutanak aslının dosyada bulunması zorunludur. Bu nedenle çekişmeli taşınmazlara ait kadastro tutanak asıllarının ve başka bir dosyada dava konusu iseler ilgili dava dosyasının getirtilerek dosya içine konulması, parsel tutanaklarının bulunamaması halinde yöntemince ihya edilmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 26.11.2019 gününde oybirliğiyle karar verildi.
