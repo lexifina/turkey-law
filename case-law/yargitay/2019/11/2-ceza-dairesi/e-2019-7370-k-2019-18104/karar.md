@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2019/7370 E. , 2019/18104 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme, iş yeri dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanık hakkında iş yeri dokunulmazlığını bozma suçundan hüküm kurulurken gerekçede iş yeri dokunulmazlığını bozma suçu kabul edildiği halde hüküm fıkrasında uygulama maddesinin 5237 sayılı TCK'nın 116/2 yerine 116/1 olarak hatalı yazılması mahallinde düzeltilebilir yazım hatası olarak kabul edilmiş, TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre sair temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın tekerrüre esas alınan ...14. Asliye Ceza Mahkemesinin 27.10.2008 tarih, ... esas sayılı ilamında iki ayrı suçtan hükümlülük kararı bulunması karşısında; 5275 sayılı Kanun'un 108/2. maddesi dikkate alınarak, en ağır cezaya ilişkin hükümlülüğün mükerrerliğe esas alınması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, ancak bu aykırılığın aynı Kanun’un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından TCK’nın 58. maddesinin uygulanmasına ilişkin bölüm çıkartılarak yerine “sanığın adli sicil kaydına esas ...14. Asliye Ceza Mahkemesinin 17.10.2008 tarih, 2008/554-1405 karar sayılı ilamına konu hırsızlık suçu nedeniyle hükmolunan 1 yıl 4 ay 15 gün hapis cezasına ilişkin mahkumiyet hükmünün tekerrüre esas alınarak sanık hakkında mükerrirlere özgü infaz rejimi ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına” karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 26.11.2019 tarihinde oy birliğiyle karar verildi.
