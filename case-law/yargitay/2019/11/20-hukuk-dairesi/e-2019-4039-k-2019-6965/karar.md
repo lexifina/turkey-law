@@ -1,0 +1,8 @@
+20. Hukuk Dairesi 2019/4039 E. , 2019/6965 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Dava dilekçesinde;.....112 pafta, 866 ada, 197 parselde tapuya kayıtlı taşınmaz bölümünde bulunan 1 nolu depolu dükkanın maliki olduğu, davaya konu ve kat mülkiyetine tabi anataşınmazda röleve projesiyle bir takım değişiklikler yapıldığı ancak arsa paylarının bu tadilat projesine göre düzeltilmediği, bu durumun haksızlık oluşturduğu nedeniyle arsa paylarının düzenlenmesi istenilmiştir.
+Mahkemece davanın kabulüne karar verilmiş, hükmün bir kısım davalılar vekili tarafından temyiz edilmesi üzerine Yargıtay 18. Hukuk Dairesinin 02.06.2016 gün ve 2016/3350 E- 2016/8898 K. sayılı ilamıyla bozulmuştur. Mahkemece bozma ilamına uyularak yapılan yargılamada, davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir. Dairemizin 17.12.2018 gün ve 2017/3768 E- 2018/8280 K. sayılı ilamı ile hükmün bozulmasına karar verilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılamada, davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere göre, bozma ilamına uygun yargılama sonucu verilen kararda bir isabetsizlik bulunmadığından, yerinde görülmeyen temyiz itirazlarının reddi ile usule ve kanuna uygun olan hükmün ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına yer olmadığına 26/11/2019 günü oy birliği ile karar verildi.
