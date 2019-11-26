@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2019/6180 E. , 2019/11114 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet, 1163 sayılı Kooperatifler Kanununa muhalefet
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Dairemizin 30/04/2019 tarihli, 2015/1182 Esas ve 2019/4700 sayılı Tevdi Kararında, 07/01/2013 hakim havale tarihli dilekçesiyle katılma talebinde bulunan ...'ın kooperatif üyeliğine ilişkin belgelerin getirtilerek dosya arasına alınması ve gerekçeli kararın adı geçene tebliğ edilmesi gerektiğinin bildirildiği ancak ...'a tebligatın Tebligat Kanununun 21. maddesine göre mahkemeye beyanda bulunduğu dilekçedeki adresine yapılması gerekirken hükmün aynı Yasanın 35. maddesine göre usulsüz olarak tebliğ edildiği ve evrakların ilgili kooperatiften temin edilmediği anlaşıldığından, gerekçeli kararın adı geçene usulüne uygun tebliğinden ve kooperatif evraklarının dosya arasına getirtilmesinden, keza suçtan zarar gören Hazine vekilinin temyizine rağmen tebliğnamede sanıklar ... ve ... haklarında kurulan hükümlerle ilgili görüş bildirilmediği belirtilmesine karşın bu konuda yine görüş bulunmadığından, anılan eksikliğin de giderilerek hükmün ... tarafından temyiz edilmesi halinde bu konuda da ek tebliğname düzenlenmesinden, ayrıca hükümlerin suçtan zarar gören ... vekilinin 02/12/2014 havale tarihli dilekçesi ile temyiz edilmesini takiben 30/01/2015 havale tarihli dilekçe ile temyizden vazgeçildiği belirtilmiş ise de buna ilişkin Olur yazısı var ise aslının veya onaylı suretinin temin edilip dosyaya eklenmesinden sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/11/2019 tarihinde oy birliğiyle karar verildi.
