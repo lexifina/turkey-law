@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2018/766 E. , 2019/4918 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki elatmanın önlenmesi davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili, arsa payı karşılığı inşaat sözleşmesi uyarınca hak sahibi olduğu taşınmazın davalı tarafından işgal edildiğini öne sürerek davalının haksız işgalinin önlenmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini dilemiştir.
+Mahkemece iddia, savunma ve tüm dosya kapsamına göre; davacının dayandığı arsa payı karşılığı inşaat sözleşmesi uyarınca arsa payının davacıya özgülenmediği gerekçesiyle davanın aktif husumet yokluğundan reddine karar verilmiştir.
+Kararı davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, karar düzeltme yolu kapalı olmak üzere 26.11.2019 tarihinde oy birliğiyle karar verildi.
