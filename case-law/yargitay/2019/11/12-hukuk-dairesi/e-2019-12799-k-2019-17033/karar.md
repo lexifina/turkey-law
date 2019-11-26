@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2019/12799 E. , 2019/17033 K.
+
+"İçtihat Metni"
+
+Borçlunun ödeme şartını ihlâl suçundan sanık ...'ın beraatine dair ... İcra Ceza Mahkemesinin 26/02/2019 tarihli ve 2018/365 esas, 2019/45 sayılı kararına karşı yapılan itirazın kabulü ile anılan kararın ortadan kaldırılmasına ilişkin ... 1. Asliye Ceza Mahkemesinin 10/05/2019 tarihli ve 2019/161 değişik iş sayılı kararı aleyhine ... Bakanlığının 11/10/2019 gün ve 94660652-105-45-12855-2019-Kyb sayılı kanun yararına bozma istemini içeren yazısı ekindeki dava dosyası Yargıtay Cumhuriyet Başsavcılığının 22/10/2019 gün ve KYB.2019-100892 sayılı ihbarnamesi ile Dairemize gönderilmekle okundu.
+Anılan ihbarnamede;
+5271 sayılı Ceza Muhakemesi Kanunu'nun 271/2. maddesinde yer alan, “İtiraz yerinde görülürse merci, aynı zamanda itiraz konusu hakkında da karar verir.” şeklindeki düzenleme uyarınca, merciinin itirazı yerinde görmesi halinde itiraz konusu hakkında bir karar vermesi gerektiği gözetilmeden, itirazın kabulüne mercii sıfatıyla karar veren ... 1. Asliye Ceza Mahkemesince itiraz konusu hakkında bir karar verilmemesinde, isabet görülmediği gerekçesiyle 5271 Sayılı Ceza Muhakemesi Kanunu’nun 309.maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, ... 1. Asliye Ceza Mahkemesinin 10/05/2019 tarihli ve 2019/161 değişik iş sayılı kararının CMK’nın 309/4. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yapılmasına; 26/11/2019 tarihinde oy birliğiyle karar verildi.
