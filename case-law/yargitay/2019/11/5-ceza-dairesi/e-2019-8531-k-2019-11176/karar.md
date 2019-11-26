@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8531 E. , 2019/11176 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Geyve Asliye Ceza Mahkemesiyle Nazilli 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Nazilli 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Geyve Asliye Ceza Mahkemesinin 24/02/2015 gün ve 2015/156 E. 2015/133 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/11/2019 tarihinde oy birliğiyle karar verildi.
