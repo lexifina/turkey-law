@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2019/5247 E. , 2019/11022 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesi uyarınca açıklanması ile TCK'nın 179/3-2, 62/1, 53/1-2-3. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, TCK'nın 179/3-2, 62/1, 53/1-2-3 maddeleri gereğince 2 ay 15 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tabi tutulmasına dair Torbalı (Kapatılan) 2. Sulh Ceza Mahkemesinin 20.12.2012 tarihli ve 2012/341 esas, 2012/217 karar sayılı kararının 24.01.2013 tarihinde kesinleşmesine müteakip sanığın denetim süresi içinde 30.09.2014 tarihinde TCK'nın 106/1-2. cümle ve 125/1 maddesinde tanımlanan tehdit ve hakaret suçlarını işlediği ve Kula Asliye Ceza Mahkemesinin bu suçlardan sanığın mahkumiyetine karar verdiği, hükmün 02.04.2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Torbalı 3. Asliye Ceza Mahkemesinin 01.10.2015 tarihli ve 2015/553 Esas, 2015/1015 Karar sayılı kararını kapsayan dosya incelendi.
+T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK.nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Hüküm fıkrasının gerekçe içermesi sebebiyle, kararın gerekçesiz olarak verildiğinden bahisle bozma talep eden tebliğnamedeki görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın, nedensiz temyiz itirazlarının reddiyle hükmün isteme aykırı olarak ONANMASINA, 26/11/2019 tarihinde oybirliğiyle karar verildi.
