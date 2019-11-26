@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8487 E. , 2019/11129 K.
+
+"İçtihat Metni"Türkiye Cumhuriyeti Devletini, Türkiye Cumhuriyeti Hükümetini ve Devletin yargı organlarını alenen aşağılama suçundan sanık ... hakkında yapılan yargılama sırasında; Silivri 7. Asliye Ceza Mahkemesiyle Ankara 44. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 44. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silivri 7. Asliye Ceza Mahkemesinin 12/06/2019 gün ve 2019/91 E. 2019/377 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/11/2019 tarihinde oy birliğiyle karar verildi.
