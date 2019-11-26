@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2019/9606 E. , 2019/18938 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki Kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemli asıl davanın kabulüne, birleştirilen davanın ise uzlaşma şartı yerine getirilmediğinden reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında Daireden çıkan kararı kapsayan 21/05/2019 gün ve 2018/9652 Esas - 2019/10256 Karar sayılı ilama karşı davalı idare vekilince verilen karar düzeltme dilekçesinin süresinde olmadığından bahisle reddine karar verilmiş ve bu karar davalı idare vekilince temyiz edilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+-K A R A R-
+
+Kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemli davada, asıl davanın kabulüne, birleştirilen davanın reddine ilişkin mahkemece verilen karara karşı davacı ... vekilinin temyizi üzere, karar dairemizce bozulmuş, bu ilama karşı davalı idare vekilince karar düzeltme istemine bulunulmuş mahkemece karar düzeltme başvurusu süresinde olmadığından talebin reddine karar verilmiş ve bu karara karşı davalı idare vekilince temyiz isteminde bulunulmuştur.
+Her ne kadar 6100 sayılı HMK'nun 103. maddesinin (h) bendi gereği kanunlarda ivedi olduğu belirtilen dava ve işler adli tatilde görülür ise de, görülmekte olan dava kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkin olup, 4650 sayılı Kanunla değişik 2942 sayılı Kanun gereğince ivedi olduğu belirlenen davalardan olmayıp adli tatilde görülen dava türlerinden olmadığından karar düzeltme dilekçesi süresi içerisinde verildiği gibi dilekçenin süresinde olup olmadığı hususunun Yargıtay tarafından incelenmesi gerekir.
+Bu nedenlerle mahkemenin 16/08/2019 gün ve 2019/531 Esas sayılı ek kararının kaldırılmasına karar verildikten sonra davalı idare vekilinin karar düzeltme talebinin incelenmesinde,
+Dosyada bulunan kanıt ve belgelere, Yargıtay kararında yazılı gerekçelere göre; karar düzeltme isteği HUMK'nun 440. maddesinde yazılı nedenlerden hiçbirisine uymadığından REDDİNE, peşin alındığından harç alınmasına yer olmadığına, H.U.M.K’nun 442. maddesi göz önünde bulundurularak takdiren 370,00-TL. para cezasının karar düzeltme isteyenden alınarak Maliye Hazinesine gelir kaydedilmesine, 26/11/2019 gününde oybirliğiyle karar verildi.
