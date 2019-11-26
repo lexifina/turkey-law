@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8533 E. , 2019/11178 K.
+
+"İçtihat Metni"Karşılıksız çek düzenleme suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul 19. İcra Ceza Mahkemesiyle Diyarbakır 1. İcra Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, 5941 sayılı Yasanın 5/1. maddesine ve Diyarbakır 1. İcra Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 19. İcra Ceza Mahkemesinin 10/07/2019 gün ve 2019/488 E. 2019/406 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/11/2019 tarihinde oy birliğiyle karar verildi.
