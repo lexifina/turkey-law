@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8524 E. , 2019/11169 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Amasya 1. Ağır Ceza Mahkemesiyle Bursa 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Amasya 1. Ağır Ceza Mahkemesinin 12/04/2019 gün ve 2019/177 E. 2019/269 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/11/2019 tarihinde oy birliğiyle karar verildi.
