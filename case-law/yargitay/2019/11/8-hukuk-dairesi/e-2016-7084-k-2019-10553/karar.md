@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2016/7084 E. , 2019/10553 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tescil
+KARAR
+Uyuşmazlık, kadastro çalışmaları sırasında tespit dışı bırakılan taşınmazın TMK'nin 713/1 ve 3402 sayılı Kadastro Kanununun 14 ve 17.maddeleri hükümleri uyarınca tescili istemine ilişkindir.
+Dosya kapsamından, teknik bilirkişi raporunda (A) harfi ile gösterilen dava konusu yerin 1977 yılında yapılan kadastro çalışmalarında tapulama sınırları dışında kalmış olması nedeniyle tespit dışı bırakıldığı anlaşılmaktadır.
+Dairemizce her ne kadar 2013 yılında bozma kararı verilmiş ise de; dosyanın maddi hata ile Dairemize gönderildiği anlaşılmakla Yargıtay Başkanlar Kurulu'nun 11.01.2019 tarihli ve 1 sayılı kararı ile hazırlanan, 30.01.2019 tarihli ve 2019/1 sayılı Yargıtay Büyük Genel Kurulunca kabul edilip 31.01.2019 tarihli ve 30672 sayılı Resmi Gazete'de yayımlanarak 01.02.2019 tarihinde yürürlüğe giren Hukuk Dairelerine ilişkin iş bölümü uyarınca, “Kadastro sırasında tespit harici bırakılan ve hakkında kadastro tutanağı düzenlenmeyen taşınmazlar hakkında açılan tescil ile bu nitelikteki taşınmazların daha sonra her ne suretle olursa olsun tapuya kaydedilmesi nedeniyle (imar mevzuatına göre oluşturulan tapu kayıtlarına karşı açılan tapu iptali ve tescil davaları hariç) bu taşınmazlar hakkında açılan tapu iptali ve tescil davaları sonucu verilen... ” ilişkin hüküm ve kararlara yönelik temyiz itirazlarının incelenmesi Yargıtay (16.) Hukuk Dairesi'nin görevi cümlesinden bulunmakla, dosyanın anılan Daire Başkanlığı'na GÖNDERİLMESİ için HUKUK İŞBÖLÜMÜ İNCELEME KURULUNA GÖNDERİLMESİNE, 26/11/2019 tarihinde oy birliğiyle karar verildi.
