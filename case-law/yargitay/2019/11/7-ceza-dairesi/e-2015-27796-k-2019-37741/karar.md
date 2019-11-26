@@ -1,0 +1,16 @@
+7. Ceza Dairesi 2015/27796 E. , 2019/37741 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Gümrük İdaresi adına Hazine vekilinin temyiz istemi yönünden yapılan incelemede;
+Sanığın eyleminin suç tarihi ve ele geçen eşyanın niteliği itibariyle 5752 sayılı Yasa ile değişik 4733 sayılı Yasa kapsamında kaldığı cihetle, suçtan doğrudan zarar görmeyen Gümrük İdaresi'nin kamu davasına katılmasına karar verilmiş olması hükmü temyize hak vermeyeceğinden Gümrük İdaresi adına Hazine vekilinin temyiz isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE,
+II) Sanığın temyiz istemi yönünden yapılan incelemede;
+Dairemizce de kabul gören Yargıtay Ceza Genel Kurulu'nun 08.04.2014 tarihli ve 2013/7-591 Esas, 2014/171 Karar sayılı kararında ayrıntıları belirtildiği gibi; suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işleniş yer ve zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özellikler birlikte değerlendirilip, sanığın eylemlerini bir suç işleme kararının icrası kapsamında gerçekleştirip gerçekleştirmediği ve hakkında TCK'nun 43. maddesinin uygulanıp uygulanmayacağı hususlarının tartışılarak belirlenmesi bakımından;
+Temyiz incelemesine konu bu dosyaya ilişkin suç tarihinin 12/11/2011, iddianame düzenleme tarihinin ise 05/01/2012 olduğu,
+UYAP kayıtlarının incelenmesi sonunda Yargıtay Cumhuriyet Başsavcılığı’nın 2016/162990 sırasında kayıtlı Rize 1. Asliye Ceza Mahkemesi'nin 2012/696 Esas, 2015/735 Karar sayılı dosyasında suç tarihinin 09/12/2011, iddianame tarihinin 01/11/2012 olduğu,
+Yine sanık hakkında Dairemizce 12/01/2015 tarihinde onanmasına karar verilerek kesinleşen Dairemizin 2014/236 Esasına kayıtlı Gaziantep 1. Asliye Ceza Mahkemesinin 2012/20 Esas - 2012/847 Karar sayılı dosyasında suç tarihinin 26/12/2011, iddianame düzenleme tarihinin ise 02/01/2012 olduğu anlaşılmakla;
+Bu dosyalardaki eylemlerin benzer suç vasfına yönelik olduğu gözetilerek suç tarihine ve işlenen suçun niteliğine göre adı geçen sanığın eylemlerinin TCK'nun 43. maddesi kapsamında zincirleme biçimde kaçakçılık suçunu oluşturup oluşturmadığının takdir ve değerlendirilmesi bakımından, sanığa ait dosyaların incelenmesi, derdest dosyanın gerektiğinde birleştirilmesi, kesinleşen dosyanın getirtilip incelenerek ilgili belgelerin örneklerinin dosya arasına konulması, eylemin TCK'nun 43. maddesi kapsamında değerlendirilmesi halinde kesinleşen cezanın mahsubunun düşünülmesi ve sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 26/11/2019 tarihinde oy birliğiyle karar verildi.
