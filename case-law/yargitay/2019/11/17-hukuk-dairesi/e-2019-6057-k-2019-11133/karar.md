@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2019/6057 E. , 2019/11133 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... Petrol Dağ. ve Paz. San. Dış. Tic. Ltd. Şti, ... Sigorta A.Ş., ... Sigorta A.Ş., ... aralarındaki dava hakkında ... 15. Asliye Hukuk Mahkemesi’nden verilen 29/01/2015 gün ve 2012/117-2015/13 sayılı kararın Dairemiz’in 21/12/2015 gün ve 2015/8412-2015/14644 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davalı ... Dağ. ve Paz. San. Dış. Tic. Ltd. Şti vekili tarafından karar düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+6100 sayılı HMK'nun geçici 3/2. maddesi delaletiyle 1086 sayılı HUMK'nun 440/III-1 maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2015 tarihinden itibaren 12.690 TL olarak belirlenmiştir.
+Dava dilekçesinde harca esas değer 12.685,00 TL gösterilmiş, mahkemece davalı ... hakkındaki davanın feragat nedeniyle reddine, diğer davalılar yönünden davanın kabulü ile 12.685,00 TL esas alınarak itirazın iptaline, takibin devamına hükmedilmiştir. Dairemizin onama ilam tarihi dikkate alındığında, davalı ... Dağ. ve Paz. San. Dış. Tic. Ltd. Şti vekilinin karar düzeltme dilekçesinin miktar itibariyle REDDİNE, tashihi karar peşin harcın karar düzeltme isteyen davalı ... Dağ. ve Paz. San. Dış. Tic. Ltd. Şti'ne geri verilmesine 26/11/2019 tarihinde oybirliğiyle karar verildi.
