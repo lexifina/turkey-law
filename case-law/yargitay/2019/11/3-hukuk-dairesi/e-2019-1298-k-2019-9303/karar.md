@@ -1,0 +1,11 @@
+3. Hukuk Dairesi 2019/1298 E. , 2019/9303 K.
+
+"İçtihat Metni"Davacılar ... ve ... ile davalı ... aralarındaki vasiyetnamenin iptali ve mirasçılık sıfatının tespiti davasına dair İstanbul 7.Asliye Hukuk Mahkemesinden verilen 23/06/2016 tarihli ve 2006/20 E.-2016/367 K. sayılı hükmün gerekçesi değiştirilerek onanması hakkında dairece verilen 25/09/2018 tarihli ve 2016/17770 E.-2018/8970 K. sayılı ilama karşı asli müdahiller ve fer'i müdahiller vekili tarafından kararın düzeltilmesi istenilmiştir.
+Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Taraflar arasındaki vasiyetnamenin iptali ve mirasçılık sıfatının tespiti davasının mahkemece yapılan yargılaması sonucunda, davanın hukuki yarar yokluğundan reddine dair verilen hükmün, süresi içinde taraf vekilleri ile müdahale talebinde bulunanlar vekili tarafından temyiz edilmesi üzerine karar Dairemizce gerekçe değiştirilerek onanmıştır.
+Bu defa asli müdahiller ve fer’i müdahil vekili tarafından kararın düzeltilmesi istenilmektedir.
+1) ...’nin, davacı yanında feri müdahil olarak davaya katıldığı, davacı tarafından karar düzeltme talebinde bulunulmadığı, fer-i müdahil olan ... tarafından karar düzeltme talep edildiği anlaşılmaktadır.
+Ancak; HMK’nın 66 ve devamı maddeleri gereğince fer’i müdahilin, yanında katılmayı talep ettiği tarafla birlikte hareket etmesi gerektiği dikkate alındığında, davacının karar düzeltme isteminde bulunmaması ve fer-i müdahil hakkında bir hüküm kurulmamış olması nedeniyle fer-i müdahilin tek başına karar düzeltme hakkı bulunmamaktadır.
+2) ... mirasçısı olduklarını ileri sürerek asli müdahale talebinde bulunan ... ve diğerlerinin, asli müdahale davası için gerekli harcı yatırmamış olmaları nedeniyle (usulüne uygun olarak açılmış bir dava bulunmadığından) mahkemece müdahale talebi inceleme konusu yapılamayacağından ve Dairemizce de adı geçenlerin, temyiz talepleri bu kapsamda değerlendirilerek reddine karar verildiğinden, karar düzeltme hakları da bulunmamaktadır.
+SONUÇ : Yukarıda açıklanan nedenlerle, asli ve feri müdahil vekilinin vaki düzeltme isteğinin REDDİNE, 370.00 TL para cezası ile17,70 TL bakiye karar düzeltme harcının asli müdahillerden alınarak hazineye gelir kaydettirilmesine, 26.11.2019 gününde oybirliğiyle karar verildi.
