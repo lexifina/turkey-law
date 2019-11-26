@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2018/14213 E. , 2019/17074 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacılar tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Mükerrerlik iddiasında bulunulan ilamlı icra takibine dayanak ilamın Beykoz Sulh Hukuk Mahkemesinin 27/02/2001 tarih,2000/1002 E. 2001/133 K. sayılı ilamı olup şikayete konu takibe dayanak ilamın ise Beykoz 2. Asliye Hukuk Mahkemesinin 29/05/1996 tarih 1996/128 E. 1996/198 K.sayılı ilamı olduğunun anlaşılmasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nin 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nin 370. maddeleri uyarınca ONANMASINA, alınması gereken 44,40 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, 26/11/2019 gününde oy birliğiyle karar verildi.
