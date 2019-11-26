@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8485 E. , 2019/11127 K.
+
+"İçtihat Metni"Türk Milletini, Cumhuriyeti ve Türkiye Büyük Millet Meclisini alenen aşağılama suçundan sanık ... hakkında yapılan yargılama sırasında; Şanlıurfa 4. Asliye Ceza Mahkemesiyle Ordu 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ordu 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şanlıurfa 4. Asliye Ceza Mahkemesinin 16/04/2019 gün ve 2019/474 E. 2019/681 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/11/2019 tarihinde oy birliğiyle karar verildi.
