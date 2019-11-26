@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/33712 E. , 2019/12900 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK 155/2, 62, 62/1, 52 ve 51. maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, katılan şirket ile yaptığı Beşiktaş 16. Noterliğinin 20.04.2007 tarih ve 76294 yevmiye numaralı finansal kiralama sözleşmesi uyarınca 1 adet traktör ve aksesuarlarını kiraladığı, ancak kira bedelini ödememesi nedeniyle kiralayan şirket tarafından sözleşmenin feshedilerek suça konu makinenin iade edilmesi için noterlik vasıtasıyla ihtarname gönderildiği, buna rağmen sanığın kira konusu makineleri iade etmediği, bu şekilde sanığın üzerine atılı hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda,
+Suç tarihinde yürürlükte bulunan mülga 3226 sayılı Finansal Kiralama Kanunu'ndaki, sözleşmeden doğan davaların ticari dava niteliğinde bulunduğu yönündeki 31. madde hükmüne benzer bir düzenlemenin inceleme tarihinde yürürlükte bulunan 6361 sayılı Finansal Kiralama Faktoring ve Finansman Şirketleri Kanunu’nda yer almaması ve finansal kiralama sözleşmesinin tarafı konumunda bulunan sanığın kira konusu aracı ticari bir işletmenin faaliyetleri çerçevesinde kiralamamış olduğunun anlaşılması karşısında; eylemin 5237 sayılı TCK’nın 155/1. maddesinde düzenlenen güveni kötüye kullanma suçunu oluşturduğu bu nedenle hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaştırma işlemleri için gereği yapılarak sonucuna göre sanığın hukuki durumunun takdir ve tayini zorunluluğu,
+Bozmayı gerektirmiş olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün BOZULMASINA, 26/11/2019 tarihinde oybirliğiyle karar verildi.
