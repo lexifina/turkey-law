@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2019/7101 E. , 2019/11213 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Basit zimmet
+HÜKÜM : Sanık ... hakkında zincirleme basit zimmet suçundan mahkumiyet, diğer sanıklar hakkında hükmün açıklanmasının geri bırakılması
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Sanıklardan ... ve ... haklarında zimmet suçundan CMK'nın 231. maddesi uyarınca verilen hükmün açıklanmasının geri bırakılmasına dair kararların 5271 sayılı CMK'nın 231/12. maddesi karşısında itiraza tabi olup temyizi mümkün bulunmadığından aynı Kanunun 264. maddesi de gözetilerek suçtan zarar gören Tarım ve Orman Bakanlığı vekilinin temyiz isteğinin itiraz mahiyetinde kabulü ile mercince değerlendirilip gerekli kararın da verildiği gözetilerek incelemenin sanık ... hakkında zimmet suçundan verilen mahkumiyet hükmüne yönelik temyiz itirazlarıyla sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Suç tarihinde ... yönetim kurulu başkanı olan sanık hakkında zimmet suçundan kamu davası açıldığı, 1163 sayılı Kooperatifler Kanununun Ek 2/son maddesine göre Tarım ve Orman Bakanlığının kooperatifler ve üst kuruluşlarının yönetim ve denetim kurulu üyeleri ile memurları hakkında görevlerine ilişkin olarak işledikleri suçlardan dolayı açılan kamu davalarına katılma hakkı olduğu, bu sıfatının gereği olarak CMK'nın 233 ve 234. maddeleri gereğince kovuşturma evresinde sahip olduğu davaya katılma ve diğer haklarını kullanabilmesi için duruşmadan haberdar edilmesi gerektiği halde, usulen dava ve duruşmalar bildirilmeden, davaya katılma ve Ceza Muhakemesi Kanununun mağdur ... katılanlar için öngördüğü haklardan yararlanma olanağı sağlanmadan yargılamaya devam edilerek yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık müdafi ile suçtan zarar gören Tarım ve Orman Bakanlığı vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA 27/11/2019 tarihinde oy birliğiyle karar verildi.
