@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/5540 E. , 2019/11125 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 53/1, a, b, c, d, e, 2-3 maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin sair nedenlere ilişkin temyiz itirazlarının reddine, ancak;
+Olay günü saat 00:45 sıralarında 07 H 0844 plaka sayılı ticari taksinin Kale yolu istikametinden Tünel istikametine seyri sırasında virajı alamayarak uçurumdan aşağı düştüğü, ticari taksiden 75 m uzaklıkta ağaçların arasında sanık ...’in görüldüğü, olaydan yarım saat sonra diğer sanığın olay yerine geldiği, sanık ...’nın 196 promil alkollü olduğu, sanığın alkollü olması nedeniyle aracı kendisinin kullanmadığını, sanık ...’in kullandığını beyan ettiği ancak toplanan deliller neticesinde sanık ...’nın trafik güvenliğini tehlikeye sokma suçunu, diğer sanık ...’in ise suç üstlenme suçunu işlediği iddiası üzerine yapılan yargılamada; hakkında HAGB kararı verilen sanık ... ve kararı temyiz eden sanık ...'nın olay anında ve aşamalarda ısrarla aracı sanık ...’in kullandığını beyan ettikleri, HTS raporu ve tanık ...’in ifadesi birlikte değerlendirildiğinde, sanıkların beyanlarını doğrular nitelikte olduğu anlaşılmakla, atılı suçtan dolayı sanığın cezalandırılabilmesi için kesin ve yeterli delil bulunmadığı anlaşılmakla, sanığın beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 27.11.2019 tarihinde oybirliğiyle karar verildi.
