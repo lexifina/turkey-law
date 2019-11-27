@@ -1,0 +1,21 @@
+22. Hukuk Dairesi 2017/25270 E. , 2019/21588 K.
+
+"İçtihat Metni"MAHKEMESİ:İş Mahkemesi
+DAVA TÜRÜ: ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi taraf vekillerince istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin davalı işyerinde 26.12.2011-29.05.2013 tarihleri arasında satış temsilcisi olarak çalıştığını, iş sözleşmesini davalı işverence haksız olarak feshedildiğini beyanla, kıdem ve ihbar tazminatı ile genel tatil, hafta tatili ile fazla çalışma ücreti alacaklarının davalıdan tahsiline karar verilmesini istemiştir.
+Davalı Savunmasının Özeti:
+Davalı vekili, davanın reddini savunmuştur.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan deliller ve bilirkişi raporuna dayanılarak, yazılı gerekçe ile davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı, taraf vekilleri süresinde temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının tüm davacının aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Taraflar arasında davacının fazla çalışma alacağının bulunup bulunmadığı konusunda uyuşmazlık vardır.Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir.
+Fazla çalışma yapıldığının ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları delil niteliğindedir. Ancak, bu çalışmaların yazılı belgelerle kanıtlanamaması durumunda tarafların, tanık beyanları ile sonuca gidilmesi gerekir.Prim fazla çalışmanın karşılığı değildir. Prim, çalışanı özendirici ve ödüllendirici bir ücret ödemesi olup, işverence işçiye garanti edilmiş bir temel ücretin üzerine belirli bir usule bağlı olarak, çoğunlukla uygulamada belirlenen hedeflerin tutturulmasına bağlı olarak, ödenen ek bir ücrettir. Fazla çalışma ise, kural olarak 4857 sayılı Kanun'a göre, kanunda yazılı şartlar çerçevesinde haftalık 45 saati aşan çalışmalardır. İşçi kanuni çalışma saatleri dışında çalışsa da çalışmasa da koşulları oluştuğunda söz konusu ek ücrete hak kazanacaktır. 4857 sayılı Kanunun 41. maddesinin ikinci fıkrası uyarınca, fazla çalışma saat ücreti, normal çalışma saat ücretinin yüzde elli fazlasıdır. İşçiye fazla çalışma yaptığı saatler için normal çalışma ücreti ödenmişse, sadece kalan yüzde elli kısmı ödenir. Bahşiş, yüzde usulü ya da parça başı ücret ödemesinin öngörüldüğü çalışma biçiminde, fazla çalışma ücretlerinin zamsız kısmının sabit ücret içerisinde ödendiği kabul edildiğinden, fazla çalışmalar, saat ücretinin %150 zamlı miktarına göre değil, sadece %50 zam nispetine göre hesaplanmalıdır.Dosya içeriğine göre, davacı davalı işyerinde 26.12.2011-29.05.2013 tarihleri arasında satış temsilcisi olarak çalışmıştır.
+Mahkemece davacının ücret+prim esasına göre çalıştığı, fazla çalışma karşılığının prim ücreti olarak kendisine ödendiği gerekçesiyle fazla çalışma ücreti alacağı isteğinin reddine karar verilmiştir. Yukarıda da belirtildiği üzere prim ve fazla çalışma birbirinden farklı kavramlardır. Davacının aldığı satış primi yaptığı satışlara bağlı olarak davacıya yapılan bir ödeme olup esas itibariyle çalışanı özendirme ve ödüllendirme amacına matuf ek ücret niteliğindedir. Fazla çalışma karşılığı yapılan ödeme ise bizatihi ücretin kendisidir. Fazla çalışma yapılsın veya yapılmasın, şartlar oluştuğunda prim ödemesine hak kazanıldığı nazara alındığında, prim ödemesinin, fazla çalışma ücreti yerine geçtiğinin kabul edilerek, fazla çalışma ücreti alacağının reddine karar verilmesi isabetli değildir. Davacının fazla çalışma ücret alacağının tanık beyanları doğrultusunda değerlendirilerek sonucuna göre karar verilmesi gerekirken yazılı şekilde reddi hatalı olup bozmayı gerektirmiştir.
+Sonuç: Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgililere iadesine, 27.11.2019 tarihinde oybirliğiyle karar verildi.
