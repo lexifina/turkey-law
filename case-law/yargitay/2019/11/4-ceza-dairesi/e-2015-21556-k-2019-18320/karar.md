@@ -1,0 +1,13 @@
+4. Ceza Dairesi 2015/21556 E. , 2019/18320 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Silahla tehdit, yaralama
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, temyiz kapsamının sanık sıfatıyla olduğu anlaşılarak dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanıklara yükletilen yaralama ve sanık ...'ye yükletilen silahla tehdit eylemleriyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemlerin sanıklar tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemlerin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tiplerine uyduğu,
+Sanıklar hakkında denetim süresi içinde kasıtlı suç işlemeleri sebebiyle hükmün açıklanmasına karar verilirken, 5271 sayılı CMK'nın 231/11. maddesinin 1. cümlesi gereğince hükmün açıklanmasıyla yetinilmesi yerine hapis cezasının paraya çevrilmesi ve sanık ... hakkında yaralama suçunda verilen 1 ay 7 gün sonuç cezanın günlüğü 20TL'den adli para cezasına çevrilmesi sırasında 740TL yerine 640TL adli para cezasına hükmedilmiş ise de; aleyhe temyiz olmadığından bozma yapılamayacağı,
+Anlaşıldığından sanık ... ile sanık ... müdafiinin ileri sürdüğü nedenler yerinde görülmemiş olmakla, tebliğnameye uygun olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKÜMLERİN ONANMASINA, 27/11/2019 tarihinde oybirliğiyle karar verildi.
