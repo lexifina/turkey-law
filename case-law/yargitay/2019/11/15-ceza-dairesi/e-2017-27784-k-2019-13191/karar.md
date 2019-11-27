@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/27784 E. , 2019/13191 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+2005-2009 yılları arasında site yönetim kurulu başkanı olan sanığın, yönetimi devrettiğinde kendisinin de ikrarı ile site yönetimine ait 18.000 TL parayı site yönetim kurulu ya da genel kurul kararına dayanmaksızın şahsi tasarrufunda kullandığı, sigorta bedellerinde gecikme ile faiz işlenmesine neden olduğu, sitenin elektriğinin kesilmesine neden olduğu, bu şekilde sanığın başkasının mallarını idare etme yetkisinin gereği olarak tevdi ve teslim edilmiş eşya hakkında üzerinde atılı suçu işlediği iddia olunan olayda; gerçeğin kuşkuya yer vermeyecek şekilde ortaya çıkarılması bakımından apartman yönetimince tutulan kayıt defter ve makbuzlar üzerinde bilirkişi incelemesi yaptırılarak, sanığın yöneticilik yaptığı dönemde gelir-gider miktarları ile hizmeti karşılığı alması gereken ücretin tespit edilerek, sanığın sorumluluğuna esas eylemler ayrı ayrı açıklandıktan sonra sanığın eyleminin 24/10/2019 tarih ve 30928 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun’un 26. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. maddeleri gereğince uzlaştırma kapsamındaki hizmet nedeniyle güveni kötüye kullanma suçunu oluşturup oluşturmayacağının tayin ve takdiri gerekirken, eksik araştırma ve inceleme ile beraatine hükmedilmesi,
+Kanuna aykırı olup, katılan tarafın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle 5320 sayılı Kanun'un 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 27/11/2019 tarihinde oybirliğiyle karar verildi.
