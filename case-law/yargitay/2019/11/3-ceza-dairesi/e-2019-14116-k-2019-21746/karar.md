@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2019/14116 E. , 2019/21746 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, hakaret
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Ulusal Yargı Ağı Bilişim Sistemi (UYAP) aracılığıyla temin edilen kayıtlar ile dosya kapsamına göre, yargılama aşamasında ve kısa kararın açıklandığı celsede aynı yargı çevresindeki Kırkağaç K2 Tipi Kapalı Ceza İnfaz Kurumunda başka suçtan tutuklu olduğu anlaşılan ve savunmasının alındığı 07.03.2015 tarihinde duruşmadan bağışık tutulmak isteyip istemediği sorulmayan sanığın duruşmaya getirtilip veya SEGBİS ile esas hakkındaki savunması sorulduktan sonra hüküm kurulması gerekirken, yokluğunda yargılama yapılarak karar verilmesi suretiyle Avrupa İnsan Hakları Mahkemesinin (Ludi/İsviçre, B. No: 12433/86, 15/06/1992 P. 49/50; Artico/İtalya, B. No: 6694/74, 13/5/1980 P. 33; Sejdovic/İtalya, B. No: 56581/00, 1/3/2006 P. 81) kararlarında belirtildiği üzere savunma hakkı kısıtlanarak Avrupa İnsan Hakları Sözleşmesinin “Adil yargılanma hakkı” başlıklı 6. maddesine, Türkiye Cumhuriyeti Anayasası'nın “Hak arama hürriyeti” başlıklı 36. maddesi ile 5271 sayılı CMK'nin 193 ve 196. maddesine muhalefet edilmesi,
+2) Katılanların aşamalarda değişmeyen sanığın kendilerini sandalye ile yaraladığına ilişkin beyanları ile uyumlu doktor raporlarına göre, sanığın kasten yaralama eylemlerini silahtan sayılan sandalye ile gerçekleştirdiği sabit olduğu halde hakkında 5237 sayılı TCK'nin 86/3-e maddesinin uygulanmaması suretiyle eksik cezalar verilmesi,
+3) Anayasa Mahkemesinin 24.11.2015 tarihli ve 29542 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 08.10.2015 tarihli ve 2014/140 Esas - 2015/85 Karar sayılı ilamı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+4)Yargılamaya konu dosyada keşfe gidilmediği, yargılama giderleri kısmında "keşif heyeti 48,12 TL, bilirkişi ücreti 150,00 TL, araç ücreti 100,00 TL" şeklinde belirtilen giderlerin aynı mahkemenin 2014/193 Esas sayılı dosyasında yapılan keşfe ait olduğunun gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden 6723 sayılı Kanun’un 33. maddesi ile değişik 5320 sayılı Kanun’un 8/1 maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, 1412 sayılı CMUK'un 326/son maddesi uyarınca sanığın kazanılmış hakkının dikkate alınmasına, 27.11.2019 gününde oy birliğiyle karar verildi.
