@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2019/475 E. , 2019/19195 K.
+
+"İçtihat Metni"MAHKEMESİ : Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 5.Hukuk Dairesince istinaf isteminin davacı idare yönünden reddine, davalı yönünden ise kısmen kabulü ile HMK'nun 356.maddesi uyarınca duruşma yapılarak esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun, davacı idare vekili yönünden reddine, davalı vekili yönünden ise kısmen kabulü ile ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince HMK'nun 356.maddesi uyarınca duruşma yapılarak ilk derece mahkemesinin kararı kaldırılmak suretiyle yeniden hüküm kurulmuş; bu karar, davacı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arazi niteliğindeki ... ili, ... ilçesi, ... mahallesi, 37 parsel sayılı taşınmazın zemininin 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca olduğu gibi kullanılması halinde getireceği net geliri üzerinden bilimsel yolla değerinin tespit edilmesine ilişkin ilk derece mahkemesinden verilen karara karşı taraf vekilleri tarafından yapılan istinaf başvurusunun, davacı idare vekili yönünden reddine, davalı vekili yönünden ise kısmen kabulü ile ... 1. Asliye Hukuk Mahkemesinin 2016/1114 Esas - 2017/293 sayılı kararı ortadan kaldırılıp duruşma yapılarak, dava konusu taşınmaz üzerindeki havuz bedelinin tespit edilen kamulaştırma bedeline eklenmek suretiyle HMK'nun 353/1-b-3 maddesi uyarınca yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.Ancak;
+Dava konusu taşınmazın bulunduğu mahalle adının gerekçeli kararda sehven yanlış yazılması,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden;
+... Bölge Adliye Mahkemesinin 5.Hukuk Dairesinin 2017/1415E-2018/1616K sayılı ilamının hüküm fıkrasının 1 nolu bendindeki (Yazıhan mahallesi) kelimelerinin çıkartılmasına yerine (... mahallesi) kelimelerinin yazılmasına,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 5.Hukuk Dairesi'ne GÖNDERİLMESİNE, 27/11/2019 gününde oybirliğiyle karar verildi.
