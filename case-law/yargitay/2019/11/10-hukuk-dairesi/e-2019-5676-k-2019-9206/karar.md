@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2019/5676 E. , 2019/9206 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, bozma üzerine ilamında belirtildiği şekilde davanın kabülüne karar verilmiştir.
+Hükmün, davacı Kurum ve davalı ... Enerji Entegre Elektrik Ür. A.Ş. vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği görüşülüp düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalılardan ... Enerji Entegre Elektrik Ür. A.Ş. vekilinin tüm, davacı Kurum vekilinin sair temyiz itirazlarının reddi gerekir.
+2-Mahkemenin, Yargıtay Dairesince verilen bozma kararına uyması sonunda, kendisi için o kararda gösterilen şekilde inceleme ve araştırma yaparak, yine, o kararda belirtilen hukuki esaslar gereğince hüküm verme yükümlülüğü doğar. “Usuli kazanılmış hak” olarak tanımlayacağımız bu olgu; mahkemeye, hükmüne uyduğu Yargıtay bozma kararında belirtilen çerçevede işlem yapma ve hüküm kurma zorunluluğu getirdiği gibi, mahkemenin kararını bozmuş olan Yargıtay Hukuk Dairesince; sonradan, ilk bozma kararı ile benimsemiş olduğu esaslara usuli kazanılmış hakka aykırı bir şekilde, ikinci bir bozma kararı verilememektedir (09.05.1960 gün ve 21/9 sayılı Yargıtay İçtihadı Birleştirme Kararı, Hukuk Genel Kurulu’nun 12.07.2006 gün, 2006/9-508 E. - 2006/521 sayılı Kararı).
+Mahkemenin, Yargıtay’ın bozma kararına uyması ile bozma kararı lehine olan taraf yararına bir usuli kazanılmış hak doğabileceği gibi, bazı konuların bozma kararı kapsamı dışında kalması yolu ile de usuli kazanılmış hak gerçekleşebilir. (Prof. Dr. Baki Kuru, Usuli Müktesep Hak (Usule İlişkin Kazanılmış Hak) Dr. A. Recai Seçkin’e Armağan, Ankara Üniversitesi Hukuk Fakültesi Yayınları No. 351 Ankara, 1974, sayfa 395 vd.)
+Yargıtay tarafından bozulan bir hükmün bozma kararının kapsamı dışında kalmış olan kısımları kesinleşir. Bozma kararına uymuş olan mahkeme kesinleşen bu kısımlar hakkında yeniden inceleme yaparak karar veremez. Bir başka anlatımla, kesinleşmiş bu kısımlar, lehine olan taraf yararına usuli kazanılmış hak oluşturur. (04.02.1959 gün ve 13/5 sayılı YİBK).
+Mahkemece Dairemizce verilen bozma kararına uyulmuş ise de, bozma gereğinin tam olarak yerine getirildiğinden bahsedilmesi mümkün değildir. Zira Dairemizin 07.11.2018 tarihli, 2018/4543 E. - 2018/9099 K. sayılı bozma ilamının 3. bendinde bozma sonrası yapılacak yargılamada hükmü temyiz etmeyen davalı Fermanoğlu İnş. Turizm San. Tic. Ltd. Şti. yönünden davacı kurum lehine oluşan usuli kazanılmış hak gözetilerek karar verilmesi gerektiği belirtilmesine rağmen, mahkemece bu husus gözardı edilerek yazılı şekilde karar verilmiştir.
+Bu maddi ve hukuki olgular göz önünde bulundurulmaksızın, mahkemece yazılı şekilde karar verilmesi, usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davacı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 27/11/2019 gününde oybirliğiyle karar verildi.
