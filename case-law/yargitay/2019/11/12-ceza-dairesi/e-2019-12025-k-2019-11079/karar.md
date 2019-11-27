@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2019/12025 E. , 2019/11079 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : 5271 sayılı CMK'nın 231/11. maddesi uyarınca
+hükmün açıklanması ile TCK'nın 179/3-2, 62/1,
+50/3-1-a, 52/2-4. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan yapılan yargılama sonucunda, sanığın TCK’nın 179/3-2. maddeleri gereğince 1 ay hapis cezasıyla cezalandırılmasına, CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca sanığın 5 yıllık denetim süresine tabi tutulmasına dair Çorum 2. Sulh Ceza Mahkemesinin 17.04.2008 tarih, 2008/153 esas, 2008/317 karar sayılı, 22.05.2008 tarihinde kesinleşmesi yapılan kararını müteakip denetim süresi içerisinde 04.05.2011 tarihinde hakaret suçunu işlediği ve Çorum 1. Sulh Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 10/06/2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Çorum 5. Asliye Ceza Mahkemesinin 24/12/2015 tarihli ve 2015/59– 2015/977 karar sayılı ilamını kapsayan dosya incelendi;
+CMK'nın 231. maddesinin 11. fıkrasında, denetim süresi içerisinde kasten yeni bir suçun işlenmesi halinde veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranılması halinde mahkemece hükmün açıklanacağı belirtilmiş olup, bu iki halin gerçekleştiğinin saptanması durumunda, mahkemece yapılacak işlem, önceden verilen ancak, hükmün açıklanmasının geri bırakılması kararına konu olması nedeniyle hukuki varlık kazanmayan hükmün açıklanmasından ibarettir. Bu iki şarttan birine aykırılık nedeniyle hükmün açıklanması halinde mahkemece, uygulanmasında yasal zorunluluk bulunduğu halde, hükmün açıklanmasının geri bırakılması kararı verilmesi nedeniyle uygulanamayan yasal hükümler hariç olmak üzere önceki hükümde bir değişiklik yapılamayacağı gözetilmeden sanık hakkında takdiri indirim maddesinin uygulanması, sanığın aleyhine bir durum olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA; 27.11.2019 tarihinde oybirliğiyle karar verildi.
