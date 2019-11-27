@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2019/4765 E. , 2019/14836 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-5237 sayılı TCK'nun 43/1. maddesinde bir suç işleme kararının icrası kapsamında değişik zamanlarda aynı suçun birden fazla işlenmesi zincirleme suç olarak kabul edilmiştir. Bu maddenin uygulanabilmesi için; a)Aynı suçun değişik zamanlarda birden fazla işlenmesi, b)İşlenen suçların mağdurunun aynı kişi olması, c)Bu suçların aynı suç işleme kararı altında işlenmesi gerekmektedir. Aynı TCK'nun 43/2. maddesinde de aynı suçun birden fazla kişiye karşı tek bir fiille işlenmesi durumunda aynı hükmün uygulanacağı belirtilmiştir.Somut olayda ise sanığın müşteki ...'ın müdürlüğünü yaptığı A 101 isimli marketten 17/08/2014 tarihinden 2 ay öncesinde 1 paket fıstık çaldıktan sonra 11/08/2014 tarihinde ise 400 gram antep fıstığı çalması şeklinde gerçekleşen olayda, suç tarihleri arasındaki yakın zaman dilimi de dikkate alındığında sanığın eylemlerinin zincirleme suç kapsamında değerlendirilmesi gerektiği gözetilmeden; sanık hakkında TCK'nun 43/1. maddesi gereğince artırım yapılmayarak eksik ceza tayini,
+2-5237 sayılı TCK'nun 51/7. maddesinde "Hükümlünün denetim süresi içinde kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere hakimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin" belirtilmesi karşısında, mahkemece infazı da kısıtlayacak şekilde "Denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezanın tamamen infaz edilmesine" karar verilmesi,
+3-Kasıtlı suçtan kısa süreli olmayan erteli hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nun 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarihli ve 2014/140 Esas ve 2015/85 Karar sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş, o yer Cumhuriyet Savcısının temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 27.11.2019 tarihinde oy birliğiyle karar verildi.
