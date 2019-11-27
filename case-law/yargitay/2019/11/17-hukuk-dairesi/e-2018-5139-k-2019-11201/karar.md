@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/5139 E. , 2019/11201 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ..., ..., ..., ..., ..., ... aralarındaki dava hakkında Ünye 2.Asliye Hukuk Mahkemesinden verilen 10.04.2015 gün ve 2014/113-2015/215 sayılı hükmün Dairenin 05.06.2018 gün ve 2015/13248-2019/5851 sayılı kararı ile düzeltilerek onanmasına karar verilmiş olup, süresi içinde davalılar ... ve diğerleri vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 384,00'er TL para cezasının davalılar ... ve diğerlerinden alınarak Hazineye gelir kaydettirilmesine ve aşağıda yazılı 131,90 TL tashihi karar peşin harcının karar düzeltme isteyen davalılara geri verilmesine 27/11/2019 tarihinde oybirliğiyle karar verildi.
