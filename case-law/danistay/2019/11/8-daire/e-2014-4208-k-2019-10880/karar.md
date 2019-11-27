@@ -1,0 +1,14 @@
+Danıştay 8. Daire Başkanlığı 2014/4208 E. , 2019/10880 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2014/4208
+Karar No : 2019/10880
+
+DAVANIN AÇILMAMIŞ SAYILMASI KARARI
+
+Davacı ... vekili Av. ... tarafından, Yurtdışına Lisansüstü Öğrenim Görmek Üzere Gönderilecek Adayları Seçme ve Yerleştirme (2013-YLSY) Kılavuzu'nun "Sözlü Sınav Yerleştirme" başlıklı 4. bölümünün ve sözlü sınav sonucunda birinci yedek olarak belirlenmesine ilişkin işlemin iptali istemiyle Milli Eğitim Bakanlığı, Yükseöğretim Kurulu Başkanlığı ve Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığı'na karşı açılan davaya ait dosya incelenerek gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanununun 4001 sayılı Kanunla değişik 6. maddesinin 5. fıkrasında; dava açıldıktan sonra posta ücretinde tebliğ işlemlerinin yapılmasını engelleyecek şekilde azalma olması halinde, otuz gün içinde posta ücretinin tamamlanması daire başkanı veya görevlendireceği tetkik hakimi, mahkeme başkanı veya hakim tarafından ilgiliye tebliğ olunacağı, tebligata rağmen gereği yerine getirilmediği takdirde bildirimin aynı şekilde bir daha tekrarlanacağı, posta ücreti süresi içinde tamamlanmazsa dosyanın işlemden kaldırılmasına karar verileceği, bu kararın tebliğinden itibaren üç ay içinde, noksanı tamamlanmak suretiyle yeniden işleme konulması istenmediği takdirde davanın açılmamış sayılmasına karar verileceği ve davacıya tebliğ olunacağı hükme bağlanmıştır.
+Dava dosyasının incelenmesinden; dava açıldıktan sonra posta ücretinde tebliğ işlemlerinin yapılmasını engelleyecek şekilde azalma olduğunun belirlenmesi üzerine 23/01/2019 günlü yazıyla 100,00 TL eksik posta ücretinin 30 gün içinde tamamlanması gerektiği hususunun davacıya 26/02/2019 tarihinde tebliğ edildiği halde, gereğinin yerine getirilmemesi nedeniyle 09/04/2019 tarihli yazıyla bildirimin aynı şekilde bir daha tekrarlandığı ve 07/05/2019 tarihinde yapılan ikinci tebliğe rağmen, posta ücretindeki eksikliğin süresi içinde tamamlanmadığı gerekçesiyle Dairemizin 01/07/2019 günlü ve E:2014/4208 sayılı kararıyla dosyanın işlemden kaldırılmasına karar verildiği, söz konusu kararın davacıya 10/08/2019 tarihinde tebliğ edildiği ancak üç ay içinde noksanı tamamlanmak suretiyle yeniden dosyanın işleme konulmasının istenmediği anlaşılmaktadır.
+Bu nedenle; 2577 sayılı Kanunun değişik 6. maddesinin 5. fıkrası uyarınca davanın açılmamış sayılmasına, yargılama giderlerinin davacı üzerinde bırakılmasına, kararın verildiği tarihte yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca belirlenen ... TL avukatlık ücretinin davacı tarafından davalı Milli Eğitim Bakanlığı vekiline ödenmesine, kararın tebliğinden itibaren 30 gün içinde Danıştay İdari Dava Daireleri Kurulu nezdinde temyiz yolu açık olmak üzere, 27/11/2019 tarihinde oybirliğiyle karar verildi.
