@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/17771 E. , 2019/7811 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... Köyü çalışma alanında bulunan 104 ada 1, 104 ada 2, 108 ada 2, 112 ada 8, 123 ada 13, 127 ada 4 parsel sayılı sırasıyla 212.64, 55.17, 48.04, 172, 1.188.71 ve 80,29 metrekare yüzölçümündeki taşınmazlar, kazandırıcı zamanaşımı zilyetliğine dayanılarak, davalı köy tüzel kişiliği adına tespit ve tescil edilmiştir. Davacı Hazine, çekişmeli taşınmazların devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu iddiasıyla tapu iptali ve adına tapuya kayıt ve tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, 123 ada 13 parsel sayılı taşınmazın ... Köyü Tüzel Kişiliği adına olan tapu kaydının iptali ile Hazine adına tesciline, fazlaya ilişkin istemlerin reddine karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 27.11.2019 gününde oybirliği ile karar verildi.
