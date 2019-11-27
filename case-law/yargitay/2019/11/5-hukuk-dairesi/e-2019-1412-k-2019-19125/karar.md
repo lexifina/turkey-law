@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2019/1412 E. , 2019/19125 K.
+
+"İçtihat Metni"MAHKEMESİ : Mahkemesi 4. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 4. Hukuk Dairesinin istinaf isteminin miktar yönünden reddine dair kararı ile birlikte ... Asliye Hukuk Mahkemesinin 2017/1297 E. - 2018/585 K. sayılı kararının Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 4. Hukuk Dairesince miktar yönünden reddine karar verilmiş olup; hüküm, davacı idare vekilince süresi içerisinde temyiz edilmiştir.
+Karar tarihinde yürürlükte bulunan 6100 sayılı Hukuk Muhakemeleri Kanununun 341/2 maddesi gereğince, miktarı veya her paydaş için değeri 3.560,00-TL'yi geçmeyen davalara ilişkin olarak ilk derece mahkemesinden verilen kararlar kesin olup bu kararlar aleyhine istinaf kanun yoluna başvurulamaz. Bu nedenle ... Bölge Adliye Mahkemesi 4. Hukuk Dairesince davacı idare vekilinin istinaf başvurusunun HMK’nun 341 ve 352. maddeleri uyarınca miktar yönünden reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 27/11/2019 gününde oybirliğiyle karar verildi.
