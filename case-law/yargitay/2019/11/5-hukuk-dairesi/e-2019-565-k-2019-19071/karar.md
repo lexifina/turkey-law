@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2019/565 E. , 2019/19071 K.
+
+"İçtihat Metni"MAHKEMESİ : Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 36. maddesine dayanan irtifak hakkı bedelinin tesisi ile bu hakkın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın süreden reddine ilişkin ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusu ilk derece mahkemesinin istinaf süresi geçtiğinden ek karar ile istemin reddi üzerine ... Bölge Adliye Mahkemesinin 14. Hukuk Dairesince istinaf isteminin usulden reddine dair kararının davacı vekilince temyizine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 36. maddesine dayanan irtifak hakkı bedelinin tesisi ile bu hakkın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın reddine ilişkin olarak verilen karara karşı, davacı idare vekili tarafından yapılan istinaf başvurusunun ek karar ile istinaf süresi geçtiğinden reddine dair ek kararın istinaf istemi sonucu ... Bölge Adliye Mahkemesi 14. Hukuk Dairesince HMK'nun 346/2 ve 352/1 maddeleri uyarınca reddine karar verilmesine ilişkin karar davacı vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; ... Asliye Hukuk Mahkemesinin 27/04/2018 tarihli ek karar ile HMK'nun 432-426/F maddelerine göre 2 haftalık istinaf süresi geçtiğinden davacı vekilinin istinaf isteminin reddine ilişkin ek kararın 6100 sayılı HMK'nun 346/2 ve 352/1 maddeleri uyarınca süre yönünden reddine dair ek karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 27/11/2019 gününde oybirliğiyle karar verildi.
