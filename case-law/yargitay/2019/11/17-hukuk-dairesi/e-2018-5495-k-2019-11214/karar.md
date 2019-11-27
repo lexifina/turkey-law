@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/5495 E. , 2019/11214 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ..., ... aralarındaki dava hakkında ... 5. Asliye Hukuk Mahkemesinden verilen 30.12.2013 gün ve 2011/631-2013/635 sayılı hükmün Dairenin 09.05.2018 gün ve 2015/7701-2018/1438 sayılı kararı ile düzeltilerek onanmasına karar verilmiş olup, süresi içinde davacı vekili ile davalı ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 384,00'er TL para cezalarının davacıdan ve davalı ...'den ayrı ayrı alınarak Hazineye gelir kaydettirilmesine, 492 Sayılı Harçlar Yasasının 13/J maddesi uyarınca davacıdan harç alınmamasına ve aşağıda dökümü yazılı 17,70 TL kalan red harcının karar düzeltme isteyen davalı ...'den alınmasına, 27/11/2019 tarihinde oybirliğiyle karar verildi.
