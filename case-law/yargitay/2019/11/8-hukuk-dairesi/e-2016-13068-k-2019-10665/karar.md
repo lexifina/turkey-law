@@ -1,0 +1,19 @@
+8. Hukuk Dairesi 2016/13068 E. , 2019/10665 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İstihkak
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın karar verilmesine yer olmadığına karar verilmiş olup hükmün davacı üçüncü kişi vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+KARAR
+Davacı üçüncü kişi vekili, 28.07.2015 tarihinde mülkiyeti müvekkiline ait malların haczedildiğini öne sürerek, istihkak iddiasının kabulü ile haczin kaldırılmasına karar verilmesini talep ve dava etmiştir.
+Davalı alacaklı vekili, takibe konu borcun ödendiğini, bu nedenle hacizlerin kaldırıldığını savunarak, davanın reddini istemiştir.
+Mahkemece takibe konu borcun ödendiği, davanın konusuz kaldığı gerekçesi ile esas hakkında karar verilmesine yer olmadığına, dava açıldığı tarihteki haklılık durumu gözetilerek davacı üçüncü kişinin yargılama giderleri ve vekalet ücretinden sorumlu tutulmasına karar verilmiş, karar davacı üçüncü kişi vekili tarafından yargılama giderleri ve vekalet ücretine yönelik olarak temyiz edilmiştir.
+Dava, üçüncü kişinin İİK'nin 96. vd. maddelerine dayalı istihkak iddiasına ilişkindir.
+1.Dava dosyası içerisindeki bilgi ve belgelere,mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp,değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı üçüncü kişi vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2.Davacı üçüncü kişi vekilinin vekalet ücretine yönelik temyiz itirazlarının incelenmesinde;
+İstihkak davası konusuz kaldığında karar tarihi itibariyle yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca alacak miktarı ile haczedilen taşınır malın değerinden hangisi az ise onun üzerinden nispi olarak hesaplanacak vekalet ücretinin davanın açılmasına sebebiyet veren tarafa yükletilmesi gerekir.
+Öte yandan, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 6. maddesine göre “Anlaşmazlık, davanın konusuz kalması, feragat, kabul, sulh veya herhangi bir nedenle; ön inceleme tutanağı imzalanıncaya kadar giderilirse, Tarife hükümleriyle belirlenen ücretlerin yarısına, ön inceleme tutanağı imzalandıktan sonra giderilirse tamamına hükmolunur. Bu madde yargı mercileri tarafından hesaplanan akdi avukatlık ücreti sözleşmelerinde uygulanmaz." hükmü yer almaktadır.
+Somut uyuşmazlıkta; uyuşmazlığın ön inceleme tutanağı imzalanmadan önce konusuz kaldığı anlaşılmaktadır.
+O halde; Mahkemece; karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 6. maddesi uyarınca davalı lehine tarife hükümleriyle belirlenen ücretlerin yarısı oranında vekalet ücretine hükmedilmesi gerekirken, yanılgılı değerlendirme ile yazılı şekilde fazla hesaplanan vekalet ücretinin tamamına hükmedilmesi doğru görülmemiştir.
+Ne var ki, bu yanlışlığın giderilmesi, yeniden yargılama yapılmasını gerektirir nitelikte görülmediğinden 6100 sayılı HMK'nin ek Geçici 3. maddesi yollaması ile 1086 sayılı HUMK’un 438/7. maddesi uyarınca hükmün düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı üçüncü vekilinin sair temyiz itirazlarının REDDİNE, (2) nolu bentte açıklanan nedenlerle davacı üçüncü kişi vekilinin vekalet ücretine yönelik temyiz itirazlarının kabulü ile hükmün 3. bendinde yer alan “Avukatlık Asgari Ücret Tarifesine göre 1.152,00 TL..." ibaresinin çıkartılarak yerine “Avukatlık Asgari Ücret Tarifesinin 6. maddesi uyarınca hesaplanan 414,00 TL..." ibaresinin yazılmasına, hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, taraflarca İİK'nin 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, peşin harcın istek halinde temyiz edene iadesine, 27.11.2019 tarihinde oy birliğiyle karar verildi.
