@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/5234 E. , 2019/11220 K.
+
+"İçtihat Metni"Asıl ve birleşen davada davacı ...Ş. ile asıl ve birleşen davada davalı ... Turizm Servis ve Tic. Ltd. Şti. aralarındaki dava hakkında ... 5.Asliye Ticaret Mahkemesinden verilen 15.12.2015 gün ve 2014/850-2015/891 sayılı hükmün Dairenin 07.05.2018 gün ve 2018/1410-2018/4696 sayılı kararı ile gerekçesi değiştirilerek onanmasına karar verilmiş olup, süresi içinde davalı vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 384,00 TL para cezasının davalıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 17,70 TL kalan red harcının karar düzeltme isteyen davalıdan alınmasına 27/11/2019 tarihinde oybirliğiyle karar verildi.
