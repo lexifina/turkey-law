@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/34232 E. , 2019/13130 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 52/2, 51, 53. maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+1-) Sanığa yüklenen ve 5237 sayılı TCK’nın 155/2. maddesinde düzenlenen hizmet nedeniyle güveni kötüye kullanma suçu nedeniyle, 24/10/2019 tarih ve 30928 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun’un 26. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. maddeleri gereğince uzlaştırma işlemleri yapılmasından sonra sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+2-) Kabule göre de; dosya içerisinde bulunan ve katılan vekili tarafından ibraz edildiği anlaşılan fotokopiden ibaret evrak içerisinde katılan şirket tarafından gönderilen ihtarnamenin usulüne uygun olarak tebliğ edildiğine dair belgenin bulunmadığının anlaşılması karşısında, Yargıtay denetimine uygun olacak şekilde ilgili belge asılları ya da onaylı imzalı suretleri getirtilip söz konusu ihtarnamenin sanığa usulüne uygun olarak tebliğ edilip edilmediği belirlendikten sonra, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 27/11/2019 tarihinde oybirliği ile karar verildi.
