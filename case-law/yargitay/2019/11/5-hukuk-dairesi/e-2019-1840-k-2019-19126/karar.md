@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2019/1840 E. , 2019/19126 K.
+
+"İçtihat Metni"MAHKEMESİ : Mahkemesi 4. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 4. Hukuk Dairesinin istinaf isteminin süre yönünden reddine dair kararı ile birlikte .... Asliye Hukuk Mahkemesinin 2017/193 E. - 2018/237 K. sayılı kararın Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 4. Hukuk Dairesince süre yönünden reddine karar verilmiş olup; hüküm, davacı idare vekilince temyiz edilmiştir.
+6100 sayılı HMK'nin 345. maddesi uyarınca ilk derece mahkemesince verilen nihai kararlara karşı istinaf süresi iki haftadır. Davacı idare vekiline, ... Asliye Hukuk Mahkemesinin 2017/193-2018/237 sayılı kararı 28.09.2018 tarihinde tebliğ edilmiş, davacı idare vekilince UYAP sistemi üzerinden gönderilen dilekçe ile 10.10.2018 tarihinde istinaf kanun yoluna süresinde başvurulmuş olduğu anlaşıldığından, ... Bölge Adliye Mahkemesi 4. Hukuk Dairesinin davacı idarenin istinaf başvurusunun süreden reddine ilişkin kararı kaldırıldıktan sonra yapılan incelemede;
+Yukarıda açıklandığı üzere istinaf talebinin süresinde olduğu gözetildiğinde davacı idare vekilinin istinaf talebinin esası hakkında Bölge Adliye Mahkemesi tarafından bir değerlendirme yapılması gerektiğinden
+Davacı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle HMK'nun 371.maddesi uyarınca BOZULMASINA, 27/11/2019 gününde oybirliğiyle karar verildi.
