@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2019/4092 E. , 2019/8402 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri gizlemek
+HÜKÜM : Beraat
+
+Sanık hakkında defter ve belgeleri gizlemek suçundan açılan kamu davasında, sanığın defter ve belgeleri vergi denetmenine ibraz ettiğini ve istendiği tarihte iş yerinin faal olduğunu savunmasına karşın, 28.08.2012 tarihli defter ve belge isteme yazısının mükellef kurumun adreste bulunmaması nedeniyle tebliğ edilememesi üzerine 06.09.2012 tarihinde yapılan yoklamada, mükellef kurumun 8 ay önce adresi terk ettiğinin, başka bir mükellefin faaliyet gösterdiğinin, başkaca bilinen adresinin bulunmadığının tespit edilmesinden sonra 07.09.2012 tarihinde ikamet adresinde kızına tebliğ edildiğinin anlaşılması karşısında, 213 sayılı Kanun'un 139/2. maddesindeki istisnai şartların varlığının kabulü gerekeceği, savunma doğrultusunda, ibraz edilmeyen belge olup olmadığı hususunun araştırılarak sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden, incelemenin iş yerinde yapılması kuralının uygulanmamasını gerektirecek herhangi bir tespit bulunmadığı şeklindeki dosya kapsamına uymayan gerekçeyle beraat hükmü kurulması, Yasaya aykırı, Cumhuriyet savcısı ile katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi gereğince BOZULMASINA, 27/11/2019 tarihinde oy birliği ile karar verildi.
