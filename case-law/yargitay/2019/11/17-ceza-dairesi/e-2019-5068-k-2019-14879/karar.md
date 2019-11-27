@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2019/5068 E. , 2019/14879 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+TEBLİĞNAMEDEKİ İSTEK : Onama
+
+Yerel mahkemece sanık hakkında hırsızlık suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+...Büyükşehir Belediyesi vekilinin 14/01/2015 tarihli dilekçesinde ... Müh.Müş.Taah. ve Tic.Tur. A.Ş. ile yapılan ihale sözleşmesi gereğince çevre düzenleme işi kapsamında işin geçici kabulü henüz yapılmadığından mülkiyetin müvekkili belediyeye henüz teslim edilmediğini belirtmesi karşısında, ilgili şirketin suçtan zarar gören olduğu anlaşılmaktadır. Mağdur, şikâyetçi ve suçtan zarar görenin yargılama aşamasında öncelikle duruşmadan haberdar edilmesi gerekmektedir. CMK'nun 234. maddesinde düzenlenen bu hakkın kullandırılmaması kanuna aykırıdır. Kanun koyucu, CMK'nun 234. maddesine aykırı davranılması durumunda anılan hukuka aykırılığın telafisine imkân sağlayacak şekilde bir düzenlemeye yer vermiş ve "Katılan sıfatını alabilecek surette suçtan zarar görmüş olanlara" kanun yoluna başvurma hakkı tanımıştır. Bu hakkın kullanılabilmesi için de yargılama sonucunda verilen kararın aynı Kanun'un 35. maddesi uyarınca mağdur, şikâyetçi veya suçtan zarar görene tebliği gerekmektedir. Gerekçeli kararın tebliğ edilmesiyle suçtan zarar gören geç de olsa davadan haberdar olarak kararı temyiz etme imkânı bulmuş olacaktır.
+İlgili şirketin kovuşturma aşamasında 5271 sayılı CMK'nun 234/1-b maddesinde belirtilen davaya katılma ve diğer haklarını kullanabilmesi için duruşmadan haberdar edilmesi gerektiğinden; usulüne uygun olarak temyiz hakkını kullanabilmesi için gerekçeli kararın, hükmü temyiz etme yetkisi olduğu, nereye, nasıl ve ne şekilde başvurabileceği, temyiz süresi de gösterilmek suretiyle, açıklamalı davetiye ile tebliğ edilerek, sunarsa temyiz dilekçesi eklendikten ve bu hususta ek tebliğname de düzenlendikten sonra incelenmek üzere dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 27/11/2019 tarihinde oy birliğiyle karar verildi.
