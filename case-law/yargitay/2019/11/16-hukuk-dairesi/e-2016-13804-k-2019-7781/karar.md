@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/13804 E. , 2019/7781 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... Mahallesi çalışma alanında bulunan 2699 parsel sayılı 370,00 metrekare yüzölçümündeki taşınmaz, irsen intikal ve pay temliki nedeniyle davalı yanların miras bırakanı ... ve müşterekleri adına tespit ve tapuya tescil edilmiştir. Davacı ..., çekişmeli taşınmazın bir bölümü hakkında, irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptali ve adına tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere ve çekişmeli taşınmaza ait kadastro tespit tutanağının kesinleştiği 23.11.1990 tarihi ile dava tarihi olan 05.11.2015 tarihi arasında 3402 sayılı Yasa'nın 12/3 maddesinde öngörülen 10 yıllık hak düşürücü sürenin dolmuş olmasına göre, yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 27.11.2019 gününde oybirliği ile karar verildi.
