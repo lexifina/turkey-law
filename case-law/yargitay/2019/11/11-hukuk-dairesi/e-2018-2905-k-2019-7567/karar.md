@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2018/2905 E. , 2019/7567 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+(FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ SIFATIYLA)
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Silifke 3. Asliye Hukuk Mahkemesi'nce verilen 23/02/2016 gün ve 2016/41 - 2016/87 sayılı kararı onayan Daire'nin 08/01/2018 gün ve 2016/5984 - 2018/46 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin 10.07.2011 tarihinden itibaren Silifke Belediyesi tarafından ruhsatlı vergi mükellefi olduğunu, 2001 tarihinden bu yana balıkçılık yaptığını, Silifke Balıkçılık ismini başlangıç tarihinden itibaren kullanmakta olduğunu, halen faaliyetini bu unvanla devam ettirmekte olduğunu, Silifke Belediyesi’nin bütün balıkçı esnafını bir araya toplamak için kapalı pazar yeri projesini hayata geçirdiğini, bütün balıkçı esnafının bu pazar yerinde bir araya toplandığını, müvekkilinin de “Silifke Balıkçılık” tabelasını asarak kendisine tahsis edilen yerde kiracı olarak faaliyetine devam ettiğini, davalı yan tarafından evvelden “Silifke Olta ve Ağ Balıkçılık Derneği” adı altında faaliyet gösteren derneğin taşındığını, taşındıktan itibaren “Silifke Balıkçılık Limited Şirketi” adı altında tabela asıldığını, müvekkilinin Türk Patent Enstitüsü’ne 22.02.2010 tarihinde marka tescili için müracaat ettiğini, talep ettiği “... Silifke Balıkçılık” ibaresinin uygun bulunarak on yıl süre ile tescil edildiğini, davalının, müvekkilinin markasını kullanarak şirketine haksız kazanç sağladığını, bu nedenle davalının bu şekilde haksız kazanç sağlamasının önlenmesine ve kullanılan tabelanın kaldırılmasına karar verilmesini talep ve dava etmiştir.
+Davalı davanın reddini savunmuştur.
+Mahkemece uyulan bozma ilamı sonrasında yapılan yargılamada iddia, savunma ve tüm dosya kapsamına göre davanın reddine dair verilen davacı vekilinin temyizi üzerine Dairemizce onanmıştır.
+Davacı vekili bu kez karar düzeltme talebinde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 17,70 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 389,49 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine'ye gelir kaydedilmesine, 27/11/2019 tarihinde kesin olarak oybirliğiyle karar verildi.
