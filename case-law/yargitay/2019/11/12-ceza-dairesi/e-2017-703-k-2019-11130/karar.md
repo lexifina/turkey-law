@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2017/703 E. , 2019/11130 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların beraatlerine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+İstanbul I Numaralı Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulunun 09/10/2008 tarih ve 811 sayılı kararı ile tecilli, aynı kurulun 11/11/2008 tarih ve 847 sayılı kararı ile koruma grubu I olarak belirlenen tescilli yapılar komşuluğunda bulunan dava konusu parselde suç tarihinde yapılan incelemeler sonunda, mülga İstanbul VII Numaralı Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulunun 13/03/2012 tarih ve 129 sayılı kararı ile onaylanan projesine göre, yapının iç planlarında bazı değişiklikler yapıldığının, bütün dış cephe kaplamalarının onaylı projesine göre yapılmadığının, yan görünüşte (Camii Sokak) kapı önüne bir adet basamak yapıldığının, birinci bodrum pencerelerinden iki adedinin yapılmadığının tespit edilmesi ile İstanbul I Numaralı Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulunun 20/03/2014 tarih ve 961 sayılı kararı ile ilgililer hakkında suç duyurusunda bulunulması üzerine sanıklar hakkında dava açıldığı anlaşılmakla,
+Mahallinde konusunda uzman inşaat mühendisi, mimar ve fen bilirkişiler refakatinde keşif icra edilerek, dava konusu taşınmazın bizatihi kendisi tescilli kültür varlığı olmadığından, iddianameye konu edilen ve yalnız dış dünyaya yansıyan müdahalelerle sınırlı olarak inceleme yapılıp, taşınmazda onaylı mimari/tadilat projelerine aykırılıkların halihazırda bulunup bulunmadığı tespit edildikten sonra sanıkların hukuki durumlarının takdir ve tayin edilmesi gerektiği gözetilmeksizin, eksik iceleme ile sanıklar hakında beraat kararı verilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince, hükmün isteme aykırı olarak BOZULMASINA, 28/11/2019 tarihinde oybirliğiyle karar verildi.
