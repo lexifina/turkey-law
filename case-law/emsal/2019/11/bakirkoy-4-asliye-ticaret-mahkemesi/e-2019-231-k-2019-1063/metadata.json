@@ -1,0 +1,14 @@
+{
+  "court": "Bakırköy 4. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Bakırköy 4. Asliye Ticaret Mahkemesi",
+  "esas_no": "2019/231",
+  "karar_no": "2019/1063",
+  "decision_date": "2019-11-28",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=545320100",
+  "source_id": "545320100",
+  "source_sha256": "793a6318a16d285edfa839267ef1d019eac0e0b9af39a7ce669f0f0a7fae7cda",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:545320100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
