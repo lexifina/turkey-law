@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8142 E. , 2019/11237 K.
+
+"İçtihat Metni"Silahlı terör örgütüne yardım etme suçundan sanık ... hakkında yapılan yargılama sırasında; Bitlis 2. Ağır Ceza Mahkemesiyle Şanlıurfa 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bitlis 2. Ağır Ceza Mahkemesinin 20/08/2019 gün ve 2019/351 E. 2019/238 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 28/11/2019 tarihinde oy birliğiyle karar verildi.
