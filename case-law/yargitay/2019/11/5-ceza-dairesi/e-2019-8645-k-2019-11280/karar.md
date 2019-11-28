@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8645 E. , 2019/11280 K.
+
+"İçtihat Metni"Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Çanakkale 1. Ağır Ceza Mahkemesiyle Mersin 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çanakkale 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 9. Ağır Ceza Mahkemesinin 30/10/2019 gün ve 2019/233 E. 2019/218 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 28/11/2019 tarihinde oy birliğiyle karar verildi.
