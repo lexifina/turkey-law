@@ -1,0 +1,15 @@
+19. Ceza Dairesi 2019/32620 E. , 2019/14783 K.
+
+"İçtihat Metni"MAHKEMESİ :Fikri ve Sınaî Haklar Ceza Mahkemesi
+SUÇ : Marka Hakkına Tecavüz
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Hüküm fıkrasında, açıklanmasına karar verilen 2011/209 E. sayılı dosyanın hüküm tarihinin 04.10.2012 yerine 04.12.2012 olarak yazılması mahallinde düzeltilmesi olanaklı yazım hatası kabul edilmiş, 20.10.2015 tarihinde açıklanan hükümde, kendisini vekil ile temsil ettiren katılan lehine, karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi'ne göre; 04.10.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin kararla verilen maktu vekalet ücreti mahsup edilerek ek vekalet ücretine hükmedilmesi gerektiği halde, vekalet ücretiyle ilgili yeniden karar verilmesine yer olmadığına karar verilmişse de, bu husus karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede; başkaca nedenler yerinde görülmemiştir.
+Ancak;
+Uzlaşma teklifinde bulunulduğu tarihte uzlaşma hükümlerinin uygulanmasına yasal olanak bulunmadığı halde, kollukta düzenlenen matbu form üzerinde katılan vekili ile sanık uzlaşmayı kabul etmediklerine dair seçeneği imzalamışlarsa da, bir hakkın doğmadan önce kullanılması söz konusu olamayacağından, uzlaşma teklifinin hukuken geçerli olmadığı anlaşılmakla, 02.12.2016 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle Ceza Muhakemesi Kanunu’nun 253. maddesinde değişiklik yapılarak madde içeriğinden “etkin pişmanlık hükümlerine yer verilen suçlar ile” ibaresinin çıkarılması nedeniyle özel bir etkin pişmanlık hükmü olan (suç ve karar tarihinde yürürlükte bulunan) 556 sayılı Kanun Hükmünde Kararnamenin 61/7. maddesinin aynı Kanun Hükmünde Kararnamenin 61/A maddesinde düzenlenen satışa arz etme veya satma suçu yönünden de uzlaştırma kurumunun uygulanmasına engel teşkil etmemesi, uzlaştırmanın soruşturma ve kovuşturmalarda mutlaka öncelikle uygulanması zorunlu bir maddi ceza hukuku ve ceza muhakemesi hukuku kurumu olması karşısında, sanık hakkında 6763 sayılı Kanun'un 34. maddesiyle değişik CMK’nin 253. ve 254. maddelerinin uygulanması zorunluluğu,
+Kabule göre de;
+Hükmün açıklanmasının geri bırakılması kararlarının infazı kabil kesinleşmiş mahkumiyet kararı niteliğinde olmadığı dikkate alınarak, suça konu ürünlerin müsaderesi hususunda olumlu veya olumsuz bir karar verilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş ve sanık müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca tebliğnameye uygun olarak BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 28.11.2019 tarihinde oy birliğiyle karar verildi.
