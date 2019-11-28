@@ -1,0 +1,35 @@
+T.C. BURSA 3. ASLİYE TİCARET MAHKEMESİ
+T.C.
+BURSA
+3. ASLİYE TİCARET MAHKEMESİ TÜRK MİLLETİ ADINA
+GEREKÇELİ KARAR
+
+ESAS NO : 2019/627
+KARAR NO : 2019/86
+HAKİM : ... ...
+KATİP : ... ...
+DAVACI : ... -TC kimlik no- ...
+VEKİLİ : Av. ... -
+DAVA : Kıymetli Evrak İptali
+DAVA TARİHİ :
+KARAR TARİHİ : 28/11/2019
+Davacı vekili tarafından hasımsız açılan davanın Hukuk Mahkemeleri Tevzi Bürosunca
+mahkememize tevzi olunmakla dilekçe ve ekleri incelendi;
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde; Finansbank Fomara şubesine ait keşidecisi ... olan, 30/11/2019 vade tarihli 17.500,00.-TL bedelli müvekkilinin rızası dışında kaybolduğundan bahisle; ödeme yasağı konularak çekin iptaline karar verilmesini talep ve dava etmiştir.
+Dava, kıymetli evrakın zayii nedeniyle iptali isteminden ibarettir.
+İptal hükümleri TTK'nun 757. ve devamı maddelerinde düzenlenmiştir.
+Davacı vekilinin dilekçesinden anlaşıldığı üzere, çekin keşidecisinin kendisi olduğunu, zayi nedeni ile iptaline ilişkin TTK'nun 757 ve devamı maddeleri hükümlerinin burada uygulanması söz konusu olmadığından ve davacının bu davada hukuki yararı bulunmadığından; yerinde görülmeyen davanın ve ihtiyati tedbir talebinin reddine karar verilmesi gerektiği sonuç ve kanaatine varılmıştır.
+HÜKÜM:
+1-TTK hükümlerine göre keşideci iptal isteminde bulunamayacağından yasal koşulları oluşmayan davanın ve ihtiyati tedbir talebinin REDDİNE,
+2-Karar tarihi itibari ile alınması gereken 44,40 TL harç peşin olarak alındığından; başkaca harç alınmasına YER OLMADIĞINA,
+3- Yapılan giderlerin davacı üzerinde BIRAKILMASINA,
+4-Davacı tarafça yatırılan gider avansından arta kalanının karar kesinleştiğinde ve talep halinde davacı tarafa İADESİNE,
+Dair dosya üzerinden yapılan inceleme sonucunda kararın tebliğinden itibaren 2 haftalık süre içinde istinaf yargı yolu açık olmak üzere karar verildi. 28/11/2019
+
+İş bu kararın gerekçesi 02/12/2019 tarihinde yazılmıştır.
+Katip ...
+e-imza
+
+Hakim ...
+e-imza
