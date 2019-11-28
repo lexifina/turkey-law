@@ -1,0 +1,12 @@
+16. Ceza Dairesi 2019/3236 E. , 2019/7316 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 220/7. maddesi yollamasıyla TCK'nın 314/2, 220/7, 35/2, 62, 53, 63, 3713 sayılı Kanunun 5. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1-Dairemizde aynı gün temyiz incelemesine konu edilen Muş 2. Ağır Ceza Mahkemesinin 19.09.2018 tarihli ve 2017/455 esas - 2018/490 karar sayılı dosyasında; örgütün kırsalına eleman temin etme faaliyetleri nedeniyle 28.10.2017 tarihli iddianame ile açılan davanın silahlı terör örgütüne üye olma suçundan mahkumiyetine karar verildiği ve sanık müdafii tarafından istinaf edilmesi üzerine Erzurum Bölge Adliye Mahkemesi 2. Ceza Dairesince mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddine karar verildiği; incelen dosyada ise sanık hakkında 02.10.2014 tarihinde araç ile terör örgütü elemanlarına verilmek üzere yiyecek ve giyecek malzemelerini götürürken yakalandığı eylem nedeniyle silahlı terör örgütüne yardım etme suçundan dava açıldığı anlaşılmakla; incelenen hükme ilişkin iddianamede gösterilen suç tarihi, sanığa yüklenen eylemler, silahlı terör örgütü üyesi olma suçunun temadi etmesi ve hukuki kesintinin iddianame/yakalanma ile gerçekleşeceği gözetildiğinde, mükerrer davanın önlenmesi ve yüklenen yardım eyleminin mahkumiyet hükmüne konu olan örgüte üye olma suçunun temadi ettiği süreçte kaldığı anlaşılmakla; mükerrer yargılama ve cezalandırmanın önlenmesi bakımından her iki dosya birleştirilip tüm deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir veya tayini ile TCK'nın 61. maddesi uyarınca temel cezanın da buna göre belirlenmesi gerekirken yazılı şekilde hüküm kurulması,
+2-Kabul ve uygulamaya göre de;
+a-Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile TCK'nın 53/1. maddesindeki bazı düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulmasında zorunluluk bulunması,
+b-Örgüt mensubu olmayan ancak silahlı terör örgütüne yardım suçunu işleyen sanık hakkında TCK'nın 58/9. maddesi uyarınca mükerrirlere özgü infaz rejiminin uygulanmasına ve cezanın infazından sonra denetimli serbestlik tedbirine karar verilmesi;
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı BOZULMASINA, 28.11.2019 tarihinde oybirliğiyle karar verildi.
