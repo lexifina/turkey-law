@@ -1,0 +1,17 @@
+13. Ceza Dairesi 2019/4374 E. , 2019/17290 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme, suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Sanık ... hakkında kurulan hükümlerin temyiz isteminin incelenmesinde,
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre; suçların sanık ... tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+a) Mala zarar verme suçunun nitelikli hâllerinin düzenlendiği 152. maddenin 2. fıkrasının a) bendine göre, fiilin “yakarak, yakıcı veya patlayıcı madde kullanarak” işlenmesi hâlinde, ... verilecek ceza bir kat artırılır ve re’sen takibat yapılır. hükmün gerekçesinde de “Bu nitelikli hâllerin kabulünde, mala zarar verme suçunun işleniş şeklinin ortaya çıkardığı tehlikeli durum göz önünde bulundurulmuştur.” denilerek yakma suretiyle işlenen mala zarar suçunun nitelikli hâl oluşturduğunun kabul edilebilmesi için bu fiilin işlenmesi dolayısıyla kamu güvenliği bakımından somut bir tehlikenin ortaya çıkması gerekir. Diğer bir ifadeyle salt yakma fiilinin nitelikli hâl olarak kabulü mümkün değildir.
+Somut olayda sanığın, katılana ait evin mutfak kapısının camında bulunan havalandırma menfezinin vidasının bulunduğu orta kısmını yakmak suretiyle eritip menfezi yerinden çıkarmaktan ibaret eyleminin 5237 sayılı TCK’nın 151/1 maddesinde düzenlenen mala zarar verme suçunu oluşturduğunun anlaşılması karşısında yazılı şekilde karar verilmek suretiyle fazla ceza tayini,
+b) Hırsızlık ve konut dokunulmazlığını ihlal suçlarının gece sayılan zaman diliminde işlendiğine dair deliller gösterilmeden sanık hakkında TCK'nın 143. Ve 116/4 maddelerinin uygulanması,
+Bozmayı gerektirmiş, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA,
+2- Sanık ... hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan kurulan hükmün temyiz isteminin incelenmesinde,
+Hükümden sonra 24/10/2019 tarihinde 30928 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 7188 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 26. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 165. maddesinde tanımı yapılan suç eşyasının satın alınması veya kabul edilmesi suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek 6763 sayılı Kanunun 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumlarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün açıklanan nedenle 1412 sayılı CMUK’nun 321. maddesi uyarınca, tebliğnameye aykırı olarak BOZULMASINA, 28/11/2019 tarihinde oybirliği ile karar verildi.
