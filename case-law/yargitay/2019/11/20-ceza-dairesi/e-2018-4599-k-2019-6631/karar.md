@@ -1,0 +1,14 @@
+20. Ceza Dairesi 2018/4599 E. , 2019/6631 K.
+
+"İçtihat Metni"Mahkeme : SAKARYA 5. Asliye Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Dairemizin 07/09/2015 tarih, 2015/12068 esas, 2015/3254 karar sayılı ilamı ile bozmaya uyulduğu halde,
+Sanık hakkında kullanmak için uyuşturucu veya uyarıcı madde bulundurma suçundan dolayı başka dava olup olmadığı, varsa sanığın bu suçu diğer davaya konu olan suç nedeniyle verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işleyip işlemediği belirlendikten sonra;
+1- Sanık bu suçu, daha önce işlediği suçtan dolayı yapılan kovuşturma aşamasında hükmolunan tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemiş ise, 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesinin 5. fıkrasında öngörülen “Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlâl nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz.” hükmü uyarınca, ikinci suçtan açılan bu davanın kovuşturma şartının ortadan kalkması nedeniyle, CMK'nın 223. maddesinin 8. fıkrası uyarınca “davanın düşmesine” karar verilmesinde zorunluluk bulunduğundan; bu hususta sanığın adli sicil kaydının, hakkında açılan davalara ilişkin UYAP çıktısının dosyaya konulması ve ayrıca Cumhuriyet Başsavcılığı ve Denetimli Serbestlik Müdürlüğü kanalıyla araştırma yapılması gerektiği gözetilmeden, yazılı şekilde eksik araştırma ile hüküm kurulması,
+2- Kabule göre de;
+Sanık hakkında Sakarya 1. Sulh Ceza Mahkemesi'nin 24/07/2008 tarih ve 2007/257 esas 2008/847 karar sayılı ilamı ile verilen denetimli serbestlik tedbirinin infazı sırasında 10 gün içinde İzmir Denetimli Serbestlik Müdürlüğü'ne başvurması gerektiği uyarısını içeren çağrı kağıdının usule uygun şekilde tebliğ edildiği, sanığın müdürlüğe başvuruda bulunmadığı; ancak sanığın kendisine yüklenen yükümlülüklere veya tedavinin gereklerine uygun davranmamakta "ısrar" ettiğinin kabul edilebilmesi için önceki tebligat gereğince başvuruda bulunmadığı, bu tebligat üzerine öngörülen süre içinde de başvurmaması halinde yükümlülüklere ve tedavinin gereklerine uymamakta "ısrar etmiş sayılacağı" uyarısı ile yeniden tebligat yapılması, bu tebligata karşın başvuruda bulunmaması halinde sanığın yükümlülük ihlalinden söz edileceği, somut olayda hükümlünün Denetimli Serbestlik Müdürlüğünce çıkarılan çağrı yazısına karşın 10 gün içinde Müdürlüğe başvurmamasının tek başına ısrar olarak değerlendirilemeyeceği,ısrar şartının gerçekleşmediği gözetilmeden, yazılı şekilde sanık hakkında mahkûmiyet hükmü kurulması,
+Kanuna aykırı olup sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün BOZULMASINA, 28.11.2019 tarihinde oy birliğiyle karar verildi.
