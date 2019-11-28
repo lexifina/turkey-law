@@ -1,0 +1,6 @@
+19. Hukuk Dairesi 2019/3113 E. , 2019/5360 K.
+
+"İçtihat Metni"
+Davacı ... vek. Av. ... ile davalı ... vek. Av. ... aralarındaki menfi tespit davası hakkında Kayseri 1. Asliye Ticaret Mahkemesi'nden verilen 2019/295 esas, 2019/598 karar sayılı ve 27.06.2019 tarihli hükmün davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği görüşülüp düşünüldü.
+- KARAR -
+Yerel mahkemenin 20.11.2019 tarihli yazısı ile temyiz edilen mahkeme dosyası ile birlikte 2019/35 esas sayılı dava dosyası aslı ve eklerinin de gönderildiği, ancak bu dosyanın temyiz incelemesi için gönderilen 2019/295 esas sayılı dosyasıyla bir ilgisinin olmadığı, mahkemenin 2019/295 esas sayılı dava dosyası içerisinde sehven gönderilen yine mahkemenin 2019/35 esas sayılı dava dosyası ve eklerinin mahkemeye gönderilmesi hususu belirtilmiştir. Yerel mahkemece asıl dava dosyası ile birlikte yanlış bir dava dosyasının gönderildiği belirtilerek bu dosyanın geri gönderilmesi talep edilmiş olmakla, yargılamanın sağlıklı bir şekilde yapılması amacıyla temyiz edilen dosyanın bütün halinde yerel mahkemeye gönderilerek sehven içerisine girdiği belirtilen dosyanın mahkemece ayrıldıktan sonra, 2019/295 esas sayılı dava dosyasının ve eklerinin yeniden gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 28/11/2019 gününde oybirliğiyle karar verildi.
