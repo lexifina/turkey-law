@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8650 E. , 2019/11285 K.
+
+"İçtihat Metni"Halkı kin ve düşmanlığa alanen tahrik etme suçundan sanık ... hakkında yapılan yargılama sırasında; Siverek 3. Asliye Ceza Mahkemesiyle İstanbul Anadolu 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Siverek 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 3. Asliye Ceza Mahkemesinin 31/05/2019 gün ve 2019/604 E. 2019/979 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 28/11/2019 tarihinde oy birliğiyle karar verildi.
