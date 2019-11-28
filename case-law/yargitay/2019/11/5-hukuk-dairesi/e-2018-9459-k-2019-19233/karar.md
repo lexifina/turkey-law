@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2018/9459 E. , 2019/19233 K.
+
+"İçtihat Metni"MAHKEMESİ : Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmazlar bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 14. Hukuk Dairesinin istinaf isteminin esastan reddi ile ilk derece mahkemesinin kararının tescile ilişkin bendinin düzeltilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmazlar bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince, davanın kabulüne ilişkin olarak verilen karara karşı, davalı idare vekilince yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 14. Hukuk Dairesince HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine, gerekçeli kararın hüküm fıkrasının tescile ilişkin bendinin, HMK'nun 353/1-b-2 maddesi uyarınca düzeltilmesine ilişkin hüküm, davalı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki ... ili, ... ilçesi, Sebzebahçeleri mahallesi, 2594 ada 7 ve 8 parsel, ... mahallesi 4684 ada 3 parsel sayılı taşınmazlara 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesine ve alınan rapor uyarınca bedelinin davalı idareden tahsiline ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1 maddesi uyarınca esastan reddi ile gerekçeli kararın hüküm fıkrasının tescile ilişkin bentlerinin HMK'nun 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.Ancak;
+Dava konusu ... mahallesi 4684 ada 3 parsel sayılı taşınmazın tapu kaydı üzerinde bulunan haciz şerhinin hükmedilen bedele yansıtılması gerektiğinin gözetilmemesi,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+... Bölge Adliye Mahkemesi 14. Hukuk Dairesinin 2018/933 E.- 2018/1391 K. sayılı ilamının hüküm fıkrasına ayrı bir bent olarak (Dava konusu ... mahallesi 4684 ada 3 parsel sayılı taşınmazın tapu kaydı üzerinde bulunan haciz şerhinin hükmedilen bedele yansıtılmasına ,) cümlesinin yazılmasına,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 14. Hukuk Dairesi'ne GÖNDERİLMESİNE, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 28/11/2019 gününde oybirliğiyle karar verildi.
