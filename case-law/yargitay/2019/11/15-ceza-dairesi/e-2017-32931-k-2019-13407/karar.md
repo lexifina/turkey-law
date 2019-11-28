@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2017/32931 E. , 2019/13407 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 168/2, 62, 50/1-a maddeleri uyarınca mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ile katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Suç tarihinin, ihtarnamenin tebliğ tarihi olan 05/07/2008 tarihinden itibaren ihtarnamede belirtilen 60 ve 5 günlük sürelerin bitim tarihi olan 09/09/2008 tarihi olmasına rağmen, hükümde 2011 yılı olarak yazılması mahallinde düzeltilmesi mümkün görülmüştür.
+Sanığın, katılan şirketten finansal kiralama sözleşmesi ile 1 adet traktör kiraladığı; ancak borçlarını süresinde ödememesi üzerine, altmış gün içerisinde borcun ödenmesi, aksi takdirde 5 gün içerisinde finansal kiralamaya konu malın teslim edilmesi gerektiğine dair ihtarnamenin sanığa tebliğ edildiği, sanığın ihtarnameye rağmen borcun tamamını ödemediği gibi suça konu traktörü de teslim etmediği, bu suretle hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda;
+1-Katılan vekilinin temyiz isteminin incelenmesinde;
+Katılan vekilinin yokluğunda verilen mahkumiyet hükmünün, 07/11/2014 tarihinde usulune uygun tebliğ edildiği, katılan vekilinin Uyaptan yapılan incelemede yasal süresi geçtikten sonra 17/11/2014 tarihinde temyiz inceleme başvurusunda bulunduğu anlaşılmakla; vaki temyiz isteminin 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 317. maddesi uyarınca REDDİNE,
+2-Sanığın temyiz isteminin incelenmesinde;
+Suç tarihinde yürürlükte bulunan mülga 3226 sayılı Finansal Kiralama Kanunu'ndaki sözleşmeden doğan davaların ticari dava niteliğinde bulunduğu yönündeki 31. madde hükmüne benzer bir düzenlemenin inceleme tarihinde yürürlükte bulunan 6361 sayılı Finansal Kiralama, Faktoring ve Finansman Şirketleri Kanunu’nda yer almaması ve finansal kiralama sözleşmesinin tarafı konumunda bulunan sanığın kira konusu eşyayı ticari bir işletmenin faaliyetleri çerçevesinde kiralamamış olduğunun anlaşılması karşısında; eylemin, uzlaştırma kapsamında bulunan 5237 sayılı TCK’nın 155/1. maddesinde düzenlenen güveni kötüye kullanma suçunu oluşturduğu, bu suçun soruşturulması ve kovuşturulmasının şikayete tabi olduğu, sanığa ihtarnamenin tebliğ tarihinin 05/07/2008 olduğu ve şikayetçinin 07/03/2011 tarihinde sanığı şikayet etmesi gözetilerek, davanın şikayet süresi geçirildiğinden düşmesine karar verilmesi gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 28/11/2019 tarihinde oybirliğiyle karar verildi.
