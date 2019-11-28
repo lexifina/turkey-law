@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8369 E. , 2019/11238 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma ve silahlı terör örgütüne bilerek ve isteyerek yardım etme suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; Kütahya 3. Ağır Ceza Mahkemesiyle Zonguldak 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Zonguldak 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kütahya 3. Ağır Ceza Mahkemesinin 17/10/2019 gün ve 2019/166 E. 2019/180 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 28/11/2019 tarihinde oy birliğiyle karar verildi.
