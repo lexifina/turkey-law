@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/4786 E. , 2019/9264 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ... adına Av. ...arasındaki dava hakkında ... İş Mahkemesinden verilen 24.01.2017 günlü ve 2015/559 E. - 2017/26 K. sayılı kararın davalı Kurum avukatı tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 10. Hukuk Dairesinin 05.07.2017 gün ve 2017/634 E. - 2017/1134 K. sayılı hükmü ile davalı Kurumun istinaf isteminin kabulüne, davanın kısmen kabulüne dair verilmiş olan kararın temyizen incelenmesi taraf avukatları tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+Eldeki dosya incelendiğinde, davalı kurum vekili tarafından davacının şirket yetkilisi olarak bulunduğu şirket hakkında, iflas erteleme davasının devam ettiğinin belirtildiği görülmekle, yeni bir geri çevirmeye mahal vermeden anılan şirketin borçlarına ilişkin açılan iflas ertelemeye konu dava dosyasının onaylı bir suretinin getirtilip mevcut dosya içine eklendikten sonra gönderilmek üzere, dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 28.11.2019 gününde oybirliğiyle karar verildi.
