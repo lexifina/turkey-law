@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2016/24812 E. , 2019/11669 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı avukat, davalı ile aralarında imzalanan avukatlık sözleşmesine ve çıkarılan vekaletnameye istinaden davalının ortaklığın giderilmesi davasını masraflarını kendisi karşılayarak açtığını, aradan 2 gün geçmesine rağmen davalı tarafından haksız azledildiğini, yaptığı masraflar ve ücretinin kendisine ödenmediğini, alacağın tahsili amacıyla başlatılan icra takibine haksız itiraz edildiğini ileri sürerek; vaki itirazın iptali ile icra inkar tazminatına hükmedilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-6502 Sayılı Tüketicinin Korunması Hakkında Kanunun 3. maddesine göre tüketici; ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi, tüketici işlemi; mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder.
+6502 sayılı yasanın 73. maddesi, bu kanunun uygulanması ile ilgili her türlü ihtilafa Tüketici Mahkemelerinde bakılacağını öngörmüştür.
+Somut olayda davacı avukat, davalı müvekkilinin haksız azli nedeniyle ödenmeyen masraf ve avukatlık ücretinin tahsili amacıyla başlatılan icra takibine itirazın iptali istemiyle eldeki davayı açmıştır. Davalı ile davacı avukat arasında imzalanan Avukatlık Sözleşmesi başlıklı belgede, davacı avukatın üstlendiği işin, davalıya murisinden kalan taşınmazların tespiti ve bu taşınmazlara ilişkin ortaklığın giderilmesi davasının açılması olduğu anlaşılmaktadır. Vekalet akdi 28.5.2014 tarihinde yürürlüğe giren 6502 sayılı yasa kapsamına alınmış olup, 28/5/2014 tarihinden sonra açılan davalarda, Tüketici Mahkemesi görevlidir. Nitekim bu husus 6502 sayılı yasanın geçici 1. maddesiyle çözüme bağlanmış durumdadır. Mahkemece, davanın 6502 sayılı yasanın yürürlüğe girmesinden sonra 20.05.2015 tarihinde açıldığı ve bu bağlamda davaya bakmanın tüketici mahkemesinin görev alanına girdiği anlaşılmaktadır. Görev kamu düzenine ilişkin olup, yargılamanın her aşamasında resen gözetilir. Mahkemece, Tüketici Mahkemesi sıfatıyla davaya bakılması gerekirken, aksi düşüncelerle genel mahkeme sıfatıyla davaya bakılması ve hüküm tesisi usul ve yasaya aykırı olup, bozma nedenidir.
+2-Bozma nedenine göre davalının temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA, 2. bentte açıklanan nedenlerle davalının temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan 1.018,00 TL harcın davalıya iadesine, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 28/11/2019 gününde oybirliğiyle karar verildi.
