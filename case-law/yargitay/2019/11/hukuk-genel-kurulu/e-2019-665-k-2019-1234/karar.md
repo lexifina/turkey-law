@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2019/665 E. , 2019/1234 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki “tazminat” davasından dolayı, bozma kararı üzerine direnme yoluyla İstanbul 2. Tüketici Mahkemesince verilen 06.06.2014 tarihli, 2014/458 E., 2014/923 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 04.04.2019 tarihli, 2017/13-574 E., 2019/412 K. sayılı kararın karar düzeltme yoluyla incelenmesi davalı ... vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu bozma kararında yer alan açıklamalara göre 6217 sayılı Kanun'un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen “geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan sebeplerden hiçbirine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 370TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine; gerekli karar düzeltme harcı peşin alındığından başka harç alınmasına yer olmadığına, 28.11.2019 tarihinde oy birliği ile kesin olarak karar verildi.
