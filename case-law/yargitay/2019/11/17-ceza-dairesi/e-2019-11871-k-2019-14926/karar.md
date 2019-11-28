@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2019/11871 E. , 2019/14926 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından verilen hükümler temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+1-...Cumhuriyet Başsavcılığı tarafından düzenlenen 31/08/2014 tarihli ve 2014/12387 Esas sayılı iddianame içeriğine göre, 05/08/2014 tarihinde, sanığın, aynı müştekiye yönelik ve aynı yerde hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarını işlediğinden bahisle kamu davasının açıldığı, yapılan yargılama sonucunda ...2. Asliye Ceza Mahkemesinin ... Karar numaralı, 10/03/2015 tarihli ilamı ile sanığın atılı suçlardan mahkumiyetine hükmedildiğinin anlaşılması karşısında; anılan dava dosyasının onaylı bir örneğinin dosya arasına alınarak incelenmesi ve derdest ise dosyaların birleştirilerek 5237 sayılı TCK'nun 43. maddesinin uygulanma şartlarının bulunup bulunmadığının da tartışılması suretiyle tüm delillerin birlikte değerlendirilmesi; karar kesinleşmiş ise ilgili sanık hakkında hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından TCK'nun 43. maddesi de uygulanarak tek bir mahkumiyet hükmü kurulması, ancak kesinleşen dosyadaki ceza miktarları mahsup edilerek denetime olanak verecek şekilde cezanın belirlenmesi gerekirken, eksik kovuşturma ile yazılı şekilde karar verilmesi,
+2-T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... ve o yer Cumhuriyet Savcısının temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 28.11.2019 tarihinde oy birliğiyle karar verildi.
