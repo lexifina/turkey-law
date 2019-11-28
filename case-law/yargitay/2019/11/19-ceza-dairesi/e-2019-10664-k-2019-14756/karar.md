@@ -1,0 +1,19 @@
+19. Ceza Dairesi 2019/10664 E. , 2019/14756 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede; başkaca nedenler yerinde görülmemiştir.
+Ancak;
+I-Gümrük kaçakçılığı suçlarında korunan hukuki yarar; devletin egemenlik hakkının bir kısmı olarak ortaya çıkan kendi milli sınırları dahilindeki her türlü eşya giriş ve çıkışını kontrol etme ve düzenleme yetkisinin ihlalidir. Anılan fiiller ile devletin söz edilen egemenlik hakkının ihlali ile birlikte devletin vergilendirme hakkı ve mali yararlarını da ihlal ettiği kuşkusuzdur. Verginin ise devletin kamu hizmetlerini finanse etmek için toplumu oluşturan kişilerden zorunlu olarak alınan ekonomik değerler olduğu nazara alındığında gümrük kaçakçılığı suçlarının vergi kaybına sebep olması sonucu, kamu hizmetlerinin finansmanında güçlükler doğuracağı muhakkaktır. Bu itibarla, gümrük kaçakçılığı suçlarının mağdurunun da devletin yürüttüğü kamu hizmetlerinden yararlanan bireylerden oluşan toplum olduğu cihetle;
+Sanık ... hakkkında UYAP ortamında yapılan araştırmada 12/07/2013 tarihinde işlediği aynı suç nedeniyle açılan Baykan Asliye Ceza Mahkemesinin 2013/141 Esas sayılı dosyasında verilen mahkumiyet hükmünün Dairemizce aynı gün 2019/10678 Esas sayılı dosya üzerinden incelenerek bozulmasına karar verildiği ve yine 20/07/2013 tarihinde işlediği aynı suç nedeniyle açılan Siirt 1. Asliye Ceza Mahkemesinin 2013/456 Esas sayılı dosyasında verilen mahkumiyet hükmünün Dairemizce aynı gün 2019/20265 Esas sayılı dosya üzerinden incelenerek bozulmasına karar verildiği ve 13/08/2013 tarihinde işlediği aynı suç nedeniyle açılan Nizip 1. Asliye Ceza Mahkemesinin 2013/722 Esas sayılı davasında verilen hükmün Yargıtay 7. Ceza Dairesinin 2015/25383 Esas sayılı dosyasında kayıtlı bulunduğunun anlaşılması karşısında;
+Anılan davalar ile iş bu dava birleştirilerek, suç ve iddianame tarihleri dikkate alınıp, hukuki kesintinin iddianamenin düzenlenmesiyle gerçekleşeceği gözetilmek sureti ile, sanığın bir suç işleme kararının icrası kapsamında, değişik zamanlarda aynı mağdura karşı, aynı suçu birden fazla işleyip işlemediğinin ve hakkında TCK'nin 43/1. maddesinin uygulanması gerekip gerekmediğinin tartışılması zorunluluğu,
+II-Kabule göre de;
+a-Suç konusu 1036 karton sigaranın miktarı gözetildiğinde, temel cezanın hak ve nesafet kuralları oranında alt sınırdan uzaklaşılarak tayini gerekirken, alt sınırdan hüküm kurulması,
+b-Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nin 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+c-Dava konusu kaçak eşyanın müsaderesine karar verilmesi ile yetinilmesi gerekirken söz konusu eşyanın tasfiyesine de hükmolunması,
+d-Açılan davanın niteliğine göre, suçtan zarar görmeyen ve davaya katılma hakkı olmayan TAPDK lehine vekalet ücretine hükmedilmesi,
+Bozmayı gerektirmiş katılan vekili ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKMÜN, tebliğnameye aykırı olarak 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 28/11/2019 tarihinde oy birliğiyle karar verildi.
