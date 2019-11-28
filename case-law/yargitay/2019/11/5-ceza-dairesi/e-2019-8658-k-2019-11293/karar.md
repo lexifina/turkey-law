@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8658 E. , 2019/11293 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sırasında; Akyurt Asliye Ceza Mahkemesiyle Van 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Van 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Akyurt Asliye Ceza Mahkemesinin 09/05/2019 gün ve 2019/218 E. 2019/168 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 28/11/2019 tarihinde oy birliğiyle karar verildi.
