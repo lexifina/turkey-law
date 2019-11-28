@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2019/4234 E. , 2019/11292 K.
+
+"İçtihat Metni"Asıl davada davacılar ..., ..., birleşen davada davacılar ... ile asıl ve birleşen davada davalı ... arasındaki dava hakkında ... Asliye Hukuk Mahkemesinden verilen 26.11.2015 gün ve 2014/331 - 2015/622 sayılı hükmün Dairenin 17.04.2019 gün ve 2016/6502 - 2019/4941 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davacılar vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 384,00 TL para cezasının davacılardan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 92,50 TL peşin harcın karar düzeltme harcına mahsubuna 28/11/2019 tarihinde oybirliğiyle karar verildi.
