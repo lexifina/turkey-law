@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/30002 E. , 2019/13459 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62, 52/2-4, 58 ve 53. Maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, oto kiralama işiyle uğraşan şikayetçiden kiraladığı aracı, kira süresi sona erdiği halde, iade etmeyip uhdesinde tutarak yarar sağladığı şeklinde iddia edilen eyleminin, suça konu aracın TCK'nın 155/2. maddesinde tanımlanan mahiyette bir hizmet veya meslek dolayısıyla sanığa tevdii ve teslim edilmemiş olması sebebiyle, 5237 sayılı TCK’nın 155/1.maddesinde düzenlenen güveni kötüye kullanma suçu kapsamında kaldığı dikkate alınarak, sanığa yüklenen güveni kötüye kullanma suçu nedeniyle, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesi ile değişik 5271 sayılı CMK’nın 253. ve 254. madde fıkraları gereğince uzlaştırma işlemleri için gereği yapılarak sonucuna göre sanığın hukuki durumunun takdir ve tayini zorunluluğu,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 28/11/ 2019 tarihinde oybirliğiyle karar verildi.
