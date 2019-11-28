@@ -1,0 +1,16 @@
+23. Hukuk Dairesi 2018/1790 E. , 2019/4994 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının bozma ilamına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın usulden reddine yönelik verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+
+Davacı vekili, davalının davacı kooperatifin üyesi ve ...sitesinde C Blok 7 no.lu dairenin maliki olduğunu, davalının 2005 - 2006 - 2007 yıllarına ait 1.572,80 TL ortak gider ile 2.572,87 TL site aidat bedelini ödemediğini, ödenmeyen kısım için davalı aleyhine icra takibi başlatıldığını, davalının borca itiraz ettiğini ileri sürerek itirazın iptaline, %40 inkâr tazminatı ve genel kurulca alınan karara göre aylık %10 oranında faize karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkili aleyhine başlatılan icra takibinin 2006-2007-2008 yıllarına ait site ortak gider ve aidatı alacaklarına dayandığını, oysa davalının taşınmazı 24.11.2008 tarihinde satın aldığını, alırken borçlu olduğunu bilmediğini, borcunun olduğuna ilişkin kooperatif veya site defterinde herhangi bir kayıt bulunmadığını savunarak davanın reddine ve %40 kötü niyet tazminatına karar verilmesini istemiştir.
+Dairemiz göreve ilişkin bozma kararı üzerine mahkemece davanın kabulüne dair verilen kararın, davacı vekilince temyizi üzerine Dairemizin 03.10.2016 tarihli ve 2015/6425 Esas 2016/4301 Karar sayılı ilamı ile hükme esas alınan bilirkişi raporunun yetersiz olduğu gerekçesiyle hüküm bozulmuş, mahkemece bozma ilamına uyularak yapılan yargılama sonucunda 14.06.2017 tarihli celsede bilirkişi ücretini yatırmak üzere davacı vekiline iki haftalık kesin süre verilmesine dair ara karara rağmen davacının bilirkişi ücretini yatırmadığı, 08.11.2017 tarihli celsede bilirkişi ücretini yatırmak üzere son kez iki haftalık süre verildiği ve davacı tarafın yine bilirkişi ücretini yatırmadığı gerekçesiyle davanın HMK'nın 94. maddesi gereğince davanın usulden reddine karar verilmiştir.
+Karar davacı vekilince temyiz edilmiştir.
+Bozma ilamı doğrultusunda mahkemece bilirkişi ücretine ilişkin verilen ara kararı uyarınca yatırılması istenen avans HMK 324. maddesinde düzenlenen delil avansı niteliğindedir. HMK 324. maddesi gereğince tarafların talep ettiği delil için mahkemece belirlenen avansı kesin süre içinde yatırmak zorundadır. Aksi halde bu delilden vazgeçmiş sayılır.
+Davanın niteliği itibariyle ispat yükü davacıdadır. Bu nedenle bozma ilamı doğrultusunda bilirkişi incelemesi yapılması için verilen kesin süreye rağmen ara karar yerine getirilmediğinden ve bu avansın delil avansı olması itibariyle ispat edilemeyen
+davanın reddine karar verilmesi gerekir. Mahkemece bu nedenle davanın reddine karar verilmesi gerekirken usulden reddine karar verilmesi doğru değilse de sonuç itibariyle red kararı doğru olduğundan hükmün davanın esastan reddine şeklinde düzeltilerek onanmasına karar verilmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin tüm temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, karar düzeltme yolu kapalı olmak üzere 28.11.2019 tarihinde oy birliğiyle karar verildi.
