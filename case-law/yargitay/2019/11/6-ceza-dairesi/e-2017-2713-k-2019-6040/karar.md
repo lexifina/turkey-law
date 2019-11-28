@@ -1,0 +1,19 @@
+6. Ceza Dairesi 2017/2713 E. , 2019/6040 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma, kişiyi hürriyetinden yoksun kılma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+1-Sanık ... hakkında yakınana yönelik yağma ve kişiyi hürriyetinden yoksun kılma suçlarına ilişkin kurulan hükümlerin temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre, sanık ... savunmanının temyiz itirazları yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün, tebliğnameye uygun olarak ONANMASINA,
+2-Sanık ... hakkında yakınana yönelik kişiyi hürriyetinden yoksun kılma suçuna ilişkin kurulan hükmün temyiz incelemesine gelince;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, ve Hakimler Kurulunun takdirine göre, suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+Hapis cezasının ertelenmesi, sanığın kişiliğine uydurulmasını öngören bir kurum olup talep halinde veya resen ele alınıp olumlu veya olumsuz bir karar verilirken gerekçe gösterilmesi zorunludur.
+5237 sayılı TCK 51. maddesinde düzenlenen ertelemenin koşulları, daha önce başka bir suçtan mahkum olmamış olmak, ceza miktarı, cezanın nevi ile sanığın bir daha suç işlemeyeceği hususunda kanıya yer verilmesi, olarak sıralanabilir. TCK 51/1. maddesine göre kural olarak iki yıl ve daha az hapis cezaları ertelenebilir. Ancak; yasa koyucu suç işlediği tarihte 18 yaşını bitirmemiş ve 65 yaşını doldurmuş olanlar için erteleme sınırını 3 yıl hapis cezası olarak kabul etmiş olup, kanunda anılan ceza miktarını aşmayan bir hal varsa bu halde değerlendirme sanığın kişiliği, sair halleri, suçun işleniş biçimi ve işlenmesindeki özellikler nazara alınarak belirlenmelidir.
+Sanığın kişiliği, sair halleri dahilince sanığın sabıkasının bulunup bulunmadığı, medeni hali, işi, muhitindeki durumu, duruşmadaki tutum ve davranışları mahkemeye karşı tavrı,
+Bunların olup olmadığı mahkemece belirlenip bir yargıya varılmalıdır.
+Suçun işlenmesindeki özellikler ise; sanığı suç işlemeye iten sebep ve sair, kast ve yoğunluk suç işlemesinden sonraki davranışlar gözetilip, cezanın ertelenmesinde suçlunun yargılama sürecinde gösterdiği pişmanlığı ile sanığın duruşmadaki davranışları, mağdura yönelik hareketleri, zararı karşılaması, yardım etmesi gibi olay sonrası ve yargılama sürecindeki tutumu gözetilerek pişmanlık duyup duymadığı saptanmalıdır. Başka bir anlatımla TCK'nin 51. maddesinde öngörülen ceza miktarına ilişkin koşulların bulunduğu belirlendiğinde bu kere cezanın ertelenmesi için suçtan duyulan pişmanlığın yanı sıra bir daha suç işlemeyeceği yönünde yargıç üzerinde olumlu etki halinde cezanın ertelenmesi, olumsuz etki halinde de bunun gerekçesinin gösterilmesi gerektiği, cezanın şahsilendirilmesi, 5237 sayılı TCK'nin 51. maddesinde öngörülen normlar olup bu açıklamalar ışığında somut dosyamıza gelince;
+Hakkında 2 yıl 2 ay 20 gün hapis cezasına hükmedilen, adli sicil kaydına göre herhangi bir mahkumiyet kararı olmayan, yüklenen suç dışında dosyaya yansıyan başka bir olumsuzluğu bulunmayan sanık ... hakkında "Sanığa verilen ceza miktarı bakımından cezasının ertelenmesine yer olmadığına” şeklinde, yerinde ve yeterli olmayan gerekçe ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ... savunmanının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle isteme aykırı olarak BOZULMASINA, 28.11.2019 tarihinde oy birliğiyle karar verildi.
