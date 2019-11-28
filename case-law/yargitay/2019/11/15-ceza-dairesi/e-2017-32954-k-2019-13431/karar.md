@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/32954 E. , 2019/13431 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nun 155/2, 52/2 ve 51. maddeleri uyarınca mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ile katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Katılan ...'ın ... Gökçen Havalimanı'nda bulunan “... Oto kiralama” isimli işyerinde satış müdürü olarak görev yaptığı, sanığın 20.04.2014 tarihinde işyerine gelerek katılandan 2014 model mercedes marka aracı 2 günlüğüne ve 614 TL bedelle kiraladığı, 1.000 TL de depozit bıraktığı, aracın teslim tarihinde teslim edilmemesi üzerine katılanın sanık ile görüştüğü, sanığın da katılana ... isimli bir arkadaşının aracı alıp gittiğini, kendisine ulaşamadığını beyan ettiği ve aracın katılana iade edilmediğinden şikayette bulunulduğu, bu suretle sanığın hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda;
+Suça konu aracın, TCK'nın 155/2 maddesinde tanımlanan mahiyette bir hizmet veya meslek dolayısıyla sanığa tevdii ve teslim edilmemiş olması sebebiyle, sanığın katılandan toplam iki gün süre ile kullanmak üzere teslim aldığı suça konu aracı iade etmemesi şeklinde sübut bulan eyleminin, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaştırma kapsamında kalan ve TCK'nın 155/1 maddesinde düzenlenen güveni kötüye kullanma suçunu oluşturduğu gözetilmeden, suç vasfında yanılgıya düşülerek sanık hakkında hizmet nedeniyle güveni kötüye kullanma suçundan yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 28/11/2019 tarihinde oybirliğiyle karar verildi.
