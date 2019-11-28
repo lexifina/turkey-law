@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2016/9458 E. , 2019/8464 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+HÜKÜM : Beraat
+
+Sanık hakkında 2007 ve 2008 takvim yıllarında sahte fatura kullandığı iddiasıyla açılan kamu davasında, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından, sanığın kullandığı ve sahte olduğu iddia olunan faturaları düzenleyen şirket yetkilileri hakkında açılan dava dosyaları getirtilip incelenerek özetinin duruşma tutanağına geçirilmesi, bu davayı ilgilendiren ve sahtecilikle ilgili olan delillerin onaylı örneklerinin dava dosyasına konulması, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri, bedellerinin ödendiğine ilişkin ticari teamüle uygun kanıtlama yeteneği olan geçerli ödeme belgeleri ve satıcının kasasına ya da banka hesabına girip girmediğinin tespiti ile faturaları düzenleyen mükelleflerin yeterli üretimi, mal girişi ya da stoku olup olmadığı da araştırılıp, defter ve belgeler üzerinde karşılaştırmalı bilirkişi incelemesi yaptırılması ve toplanan tüm deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden, eksik araştırma ile karar verilmesi,Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 28.11.2019 tarihinde oy birliği ile karar verildi.
