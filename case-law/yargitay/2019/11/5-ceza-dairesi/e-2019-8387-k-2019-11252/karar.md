@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8387 E. , 2019/11252 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Sakarya 3. Ağır Ceza Mahkemesiyle Burdur Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Sakarya 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Burdur Ağır Ceza Mahkemesinin 16/10/2019 gün ve 2019/517 E. 2019/434 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 28/11/2019 tarihinde oy birliğiyle karar verildi.
