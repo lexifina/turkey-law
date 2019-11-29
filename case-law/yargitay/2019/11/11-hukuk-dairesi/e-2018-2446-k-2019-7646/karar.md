@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2018/2446 E. , 2019/7646 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada İstanbul 10. Asliye Ticaret Mahkemesi'nce verilen 02/12/2015 gün ve 2014/369 - 2015/712 sayılı kararı onayan Daire'nin 09/01/2018 gün ve 2016/12222 - 2018/95 sayılı kararı aleyhinde davacılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacılar vekili, davalının 03/11/2010 tarihinde müvekkili aleyhine aşağılayıcı ifadeler içeren bir yazı yazdığını, yine davalının 08/06/2011, Kasım 2011 ve Aralık 2011 tarihli yazılarında da müvekkilleri hakkında aşağılayıcı ifadelerle gerçek dışı ithamlarda bulunduğunu, nihayetinde davalı şirketin imtiyaz sahibi olduğu ve diğer davalının genel yayın yönetmenliği ve sorumlu yazı işleri müdürlüğünü yaptığı Sigortalı Dergisinin Ocak 2012 sayısında “TSRŞB'nin Basın Danışmanı Var Mı?’’ ve ”Yılbaşı Hediyesi Göndermeyerek Cezalandırırım” başlıklı yazıların yayınlandığı, yazıların içeriği itibariyle şirketlerinin faaliyetlerini yanıltıcı ve kötüler nitelikte bulunduğunu ve gerçek dışı isnatlar içerdiğini, kişilik haklarına ağır surette saldırı oluşturan yazıların haksız rekabet ve haksız fiil teşkil ettiği ileri sürerek, davalıların eyleminin haksız fiil ve haksız rekabet teşkil ettiğinin tespitini, her bir müvekkili için 250.000,00 TL olmak üzere toplam 500.000.- TL manevi tazminatın dava tarihinden itibaren işleyecek ticari avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, davanın reddine dair verilen kararın davacılar vekilince temyizi üzerine karar Dairemizce onanmıştır.
+Davacılar vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacılar vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacılar vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 17,70 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 389,49 TL para cezasının karar düzeltilmesini isteyen davacılardan alınarak Hazine'ye gelir kaydedilmesine, 29/11/2019 tarihinde oybirliğiyle karar verildi.
