@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+9.HUKUK DAİRESİ
+TÜRK T Ü R K M İ L L E T İ A D I N A
+K A R A R
+ESAS NO : 2019/3200
+KARAR NO : 2019/3818
+İNCELENEN DOSYANIN
+MAHKEMESİ: İSTANBUL ANADOLU 8. ASLİYE TİCARET MAHKEMESİ
+KARAR TARİHİ: 16/10/2019
+NUMARASI : 2019/7559 Hakem Kar. Saklama -Esas 2019/216 Karar
+DAVA : Maddi Tazminat (Trafik Kazasından Kaynaklanan)
+KARAR TARİHİ: 29/11/2019
+Yukarıda yazılı Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına karşı istinaf yasa yoluna başvurulması üzerine Dairemiz Heyetince yapılan müzakere sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ:Davacı vekili, başvuru dilekçesinde, meydana gelen trafik kaza neticesinde aracının hasara uğradığını, 39.550,00 TL hasar bedeli, 250,00 TL araç mahrumiyet bedeli, 250,00 TL çekici ücreti, delil tespiti için mahkemede yapılan toplam 1.048,40 TL sarf edildiğini, hasar bedeli araç mahrumiyet bedeli ve çekici ücreti masrafı olan toplam 40.050,00 TL'nin dava tarihinden itibaren avans faizi ile davalıdan tahsiline karar verilmesini talep etmiştir. Uyuşmazlık Hakem Kararı ile,"başvuranın talebinin kısmen kabulüne, 39.550,00 TL hasar bedelinin tazminat talebi ve 250,00 TL çekici gideri olmask üzere toplam 39.800,00 TL'nin davalıdan alınarak başvuru sahibine ödenmesine, alacağa talep gibi 20/12/2018 tarihinen itibaren avans faizi işletilmesine, 250,00 TL'lik araç mahrumiyet bedeli talebinin reddine" karar vermiş, bu karara karşı davalı vekilinin yaptığı itiraza karşı İtiraz Hakem Heyeti " itirazın reddine" karar vermiştir. Davalı vekili, bu kararın usul ve yasaya aykırı olduğunu iddia ederek istinaf yasa yoluna başvurmuştur.5684 sayılı Sigortacılık Kanunu'nun 30. maddesinin 12. fıkrasında 5.000,00 TL'nin altındaki uyuşmazlıklar hakkında verilen hakem kararlarının kesin olduğu, 5.000,00 TL ve daha üzerindeki uyuşmazlıklar hakkında verilen hakem kararlarına karşı kararın Komisyonca ilgiliye bildiriminden itibaren on gün içinde bir defaya mahsus olmak üzere Komisyon nezdinde itiraz edilebileceği, 40.000,00 TL'nin üzerindeki uyuşmazlıklar hakkında itiraz üzerine verilen kararlar için temyize gidilebileceği belirtilmiştir.İtiraz Hakem Heyeti tarafından karara bağlanan uyuşmazlık konusu miktar dikkate alındığında, verilen karar, 5684 sayılı Kanunu'nun 30/12. maddesi uyarınca kesin nitelikte olup dosya kapsamı itibariyle karara karşı her halükarda temyiz/istinaf yolunun açık olmasını gerektirir 5684 sayılı Kanunu'nun 30/12. fıkrasında sayılan istisnai hallerden birinin varlığı da iddia ve ispat edilememiştir. Bu nedenlerle davalı vekilinin istinaf başvurusunun 5684 sayılı Yasa'nın 30/12.fıkrası ile HMK'nın 352/1-b maddesi uyarınca reddine karar verilmiştir.
+KARAR : Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istinaf dilekçesinin 5684 sayılı Kanun'un 30/12. maddesi ve HMK'nın 352/1-b maddesi uyarınca REDDİNE,2-6728 sayılı Kanun'un 36.maddesi ile değişik 492 sayılı Harçlar Kanunu'na bağlı 1 sayılı Tarifenin A) Mahkeme Harçları başlıklı bölümünün III- Karar ve ilam harcı başlıklı alt bölümünün birinci fıkrasının (a) bendi gereğince harç alınmasına yer olmadığına,3-Peşin alınan karar harcının İlk Derece Mahkemesince yatırana iadesine,4- İstinaf yargılama giderlerinin istinaf talep eden üzerinde bırakılmasına, artan gider avansının İlk Derece Mahkemesince istinaf talebinde bulunana iadesine,5-İstinaf incelemesi duruşmalı yapılmadığından, vekalet ücreti hükmedilmesine yer olmadığına, Dosya üzerinde yapılan inceleme sonucunda, HMK'nın 362/1-a maddesi uyarınca kesin olmak üzere, oy birliği ile karar verildi.29/11/2019
