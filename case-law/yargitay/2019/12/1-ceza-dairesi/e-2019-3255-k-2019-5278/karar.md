@@ -1,0 +1,14 @@
+1. Ceza Dairesi 2019/3255 E. , 2019/5278 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürme
+HÜKÜM : 1-Sanıklar ... ve ... haklarında; TCK'nin 37. maddesi delaletiyle, 82/1-a, 53/1, 58/6-7. ve 63. maddeleri uyarınca, ayrı ayrı ağırlaştırılmış müebbet hapis cezası,
+2-Sanık ... hakkında; TCK'nin 37. maddesi delaletiyle, 82/1-a, 53/1 ve 63. maddeleri uyarınca, ağırlaştırılmış müebbet hapis cezasına ilişkin, İstanbul 21. Ağır Ceza Mahkemesinin 23/01/2018 tarih, 2017/119 esas ve 2018/8 karar sayılı hükmünün duruşmalı istinaf incelemesi sonucu CMK'nin 280/2. maddesi uyarınca kaldırılarak,
+1-Sanık ...'ın TCK. 38. maddesi delaletiyle, 81/1, 53/1-2-3, 58/6-7-8 ve 63. maddeleri uyarınca, müebbet hapis cezası,
+2-Sanık ...'ün TCK'nin 37. maddesi delaletiyle, 81/1, 53/1-2-3 ve 63. maddeleri uyarınca, müebbet hapis cezası,
+3-Sanık ...'ın TCK'nin 37. maddesi delaletiyle, 81/1, 62, 53/1-2-3, 58/6-7-8 ve 63. maddeleri uyarınca, 25 yıl hapis cezasına dair.
+
+TÜRK MİLLETİ ADINA
+
+Sanık ... müdafiinin uygun görülmeyen duruşmalı inceleme talebinin 5271 sayılı CMK’nin 299.maddesi uyarınca reddine karar verilmiştir.
+Sanıklar ... ve ...’ın maktul ...’i tasarlayarak kasten öldürme suçlarından TCK'nin 82/1-a maddesi uyarınca ayrı ayrı ağırlaştırılmış müebbet hapis cezası ile sanık ...’nin maktul ...’i tasarlayarak kasten öldürme suçundan TCK’nin 82/1-a ve 62. maddeleri uyarınca müebbet hapis cezasıyla cezalandırılmalarına dair İstanbul 21. Ağır Ceza Mahkemesinin 23.01.2018 tarih 2017/119 esas 2018/8 sayılı kararıyla kurulan hükümlere yönelik olarak sanıklar müdafileri tarafından istinaf başvurusunda bulunulması üzerine, sanıklar müdafilerinin istinaf başvurularının kabulüne ve yeniden kurulan hükümlerle, sanık ...’ın maktul ...’i kasten öldürme suçundan TCK'nin 81. maddesi uyarınca müebbet hapis cezasıyla, sanık ...’nin maktul ...’i azmettiren sıfatıyla kasten öldürme suçundan TCK'nin 81. maddesi uyarınca müebbet hapis cezasıyla ve sanık ...’nin maktul ...’i kasten öldürme suçundan TCK’nin 81 ve 62. maddeleri uyarınca 25 yıl hapis cezasıyla cezalandırılmalarına dair İstanbul Bölge Adliye Mahkemesi 1. Ceza Dairesinin 19/11/2018 gün ve 2018/568 esas, 2018/1581 karar sayılı kararında bir isabetsizlik görülmemiş olduğundan, anılan karara karşı süresi içerisinde temyiz talebinde bulunan sanık ... müdafiinin haksız tahrikin varlığına, sanık ... müdafiinin sübuta, yardım etme koşullarının oluştuğuna, cezadan takdire bağlı indirim yapılmasına, sanık ... müdafiinin mahkumiyete yeterli delil bulunmadığına yönelen ve yerinde görülmeyen sair temyiz başvurularının tebliğnamedeki düşünceye uygun olarak 5271 sayılı CMK'nin 302/1. maddesi uyarınca ESASTAN REDDİNE, aynı Kanunun 304/1. maddesi uyarınca dosyanın İstanbul 21. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02/12/2019 gününde oy birliği ile karar verildi.
