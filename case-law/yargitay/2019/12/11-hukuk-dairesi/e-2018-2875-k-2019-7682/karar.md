@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2018/2875 E. , 2019/7682 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Düzce 2. Asliye Hukuk Mahkemesi'nce verilen 18/12/2015 gün ve 2014/580 - 2015/490 sayılı kararı onayan Daire'nin 28/02/2018 gün ve 2018/333 - 2018/1539 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin 1581 sayılı Yasa uyarınca kurulmuş özel hukuk tüzel kişiliğine haiz kooperatif olduğunu, Tarım Kredi Kooperatifleri Anasözleşmesi uyarınca kooperatifi taahhüt altına koyacak işlemlerin müşterek imza koşuluna bağlanıldığını, müvekkil kurumun eski personellerinden muhasebeci unvanlı Yahya Kemal Kıllıçarslan'ın 03.10.2000-03.10.2006 tarihleri arasında faiz hariç 941.892,00 TL'yi zimmetine geçirdiğini, bu eylemlerin bir bölümünün kooperatifin davalı bankadaki parasının tek imza kullanılarak veya sahte imza karşılığı yedine almak veya üçüncü şahıslara havale etmek veya elektronik fon transferi yapmak suretiyle gerçekleştirildiğini, bu eylem nedeniyle Yahya Kemal Kılıçarslan'ın yargılanıp ceza aldığını, davalı bankanın kooperatif anasözleşmesi kendisine ibraz edilmesine karşın anasözleşme hükümleri uyarınca kooperatifi temsile yetkili kişiyi basiretli bir tacir gibi tespit etmeyip müvekkil kurumca kendine emanet edilen paraların kurum personelince zimmete geçirilmesine olanak sağladığını ileri sürerek fazlaya ilişkin haklar saklı kalmak kaydıyla 238.981,30 TL'nin yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece davanın kısmen kabulüne dair verilen kararın taraf vekillerince temyizi üzerine karar Dairemizce onanmıştır.
+Bu kez davalı vekili karar düzeltme talebinde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 17,70 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 389,49 TL para cezasının karar düzeltilmesini isteyen davalıdan alınarak Hazine'ye gelir kaydedilmesine, 02/12/2019 tarihinde oybirliğiyle karar verildi.
