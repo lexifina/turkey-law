@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2019/18654 E. , 2019/14016 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 13.10.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca mahkumiyetine dair; KORKUTELİ Asliye Ceza Mahkemesinin 07.04.2015 gün ve 2015/136 esas, 2015/178 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine göre sanık müdafinin sair temyiz itirazlarının reddine, ancak;
+Sanığa verilen hapis cezası adli para cezasına çevrilirken günlüğünün 20 TL'den belirlenmesi sırasında dayanak kanun ve maddesinin TCK.nın 52/2 olarak gösterilmemesi suretiyle CMK.nın 232/6. maddesine aykırı davranılması.
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 2. bendinde yer alan ‘’1 yıl hapis ve’’ ibaresinden sonra gelmek üzere “TCK.nın 52/2. maddesi uyarınca” ibareleri eklenmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 02.12.2019 gününde oybirliğiyle karar verildi.
