@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2016/25904 E. , 2019/11980 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+
+Davacı, İl Özel İdaresince (kapatılan) yürütülen geri dönüşümlü hayvancılık projesi kapsamında talebi üzerine davalı ile geri dönüşümlü hayvancılık projesi çiftçi sözleşmesi imzalandığını ve hayvan teslim tutanağıyla 5 adet büyükbaş hayvanın teslim edildiğini, davalının 5 adet gebe hayvandan hiçbirisinin geri dönüşümünü sağlayamaması üzerine hesaplama yapılarak belirlenen bedelin ödenmesi için yazı gönderilmesine rağmen ödeme yapılmadığını ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydı ile 16.740,00 TL’nin hayvanların teslim alındığı 01.01.2006 tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsilini istemiştir.
+Davalı, sözleşme hükümlerinin genel işlem koşulu niteliğinde olduğunu, davacının proje kapsamında yükümlülüklerini yerine getirmediğini savunarak, davanın reddini dilemiştir.
+Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dava, geri dönüşümlü hayvancılık projesi kapsamında taraflar arasında imzalanan geri dönüşümlü hayvancılık projesi çiftçi sözleşmesinden kaynaklı olup, davacı davalıya teslim hayvanların bir kısmının sözleşme gereğince geri dönüşümünün sağlanamadığını ileri sürerek, sözleşme gereği uğranılan zararın tazmini istemiyle eldeki davayı açmıştır. Öncelikle taraflar arasında imzalanan sözleşme tarafları bağlar. Davalı sözleşme şartlarını yerine getirmemiş, sözleşmeyi ihlal etmiştir. Davalı, davacı tarafın proje kapsamında yükümlülüklerini yerine getirmediğinden dolayı geri dönüşümün sağlanamadığını savunmuş ise de bu hususu yazılı belge ile ispat edememiştir. O halde, mahkemece, davanın kabulüne karar verilmesi gerekirken, yazılı gerekçe ile davanın reddine karar verilmesi usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün davacı yararına BOZULMASINA, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 02/12/2019 gününde oybirliğiyle karar verildi.
