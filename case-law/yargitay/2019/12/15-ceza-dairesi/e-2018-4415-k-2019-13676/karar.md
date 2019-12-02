@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2018/4415 E. , 2019/13676 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK 157/1, 62/1, 52/2,4, 53, 58. maddeleri uyarınca mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Katılanın çalıştığı kargo firmasına ait hasılat olan 2.333 TL’yi firmanın hesabına yatırmak üzere PTT şubesine gittiği, sıra beklerken kendisini PTT çalışanı olarak tanıtan sanığın katılan ile selamlaşarak yakınlık kurduğu, katılanın müdürünü tanıdığını söyleyerek müdürünün numarasını istediği, arama yapıp konuşuyormuş gibi göründükten sonra müdürünün katılanı bir evrak teslim etmek için çağırdığını, geri gelinceye kadar paranın sayma işlemini yapacağını belirterek parayı katılandan aldığı, sanığın katılandan sonra şubeden ayrıldığı olayda, dosya kapsamında toplanan delillere göre Dairemizin 2017/25104 E. 2017/26083 K. sayılı ilamı ile hükümden sonra 02/12/2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nın 253 ve 254. madde fıkraları gereğince dolandırıcılık suçunun uzlaştırma kapsamına alınması nedeniyle uzlaştırma işlemleri yapılmak üzere bozulmasına karar verildiği, bozma kararı üzerine yapılan yargılamada, usulüne uygun uzlaştırma işlemlerine rağmen taraflar arasında uzlaşmanın sağlanamadığına dair 09.03.2018 tarihli rapor ve dosya kapsamı birlikte değerlendirildiğinde, sanığın dolandırıcılık suçunu işlediğinin sabit olduğuna ilişkin mahkeme kabulünde bir isabetsizlik görülmemiştir.
+Bozma üzerine yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın yerinde görülmeyen temyiz itirazının reddiyle, hükmün ONANMASINA, 02/12/ 2019 tarihinde oybirliğiyle karar verildi.
