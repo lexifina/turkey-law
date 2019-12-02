@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2017/4555 E. , 2019/11350 K.
+
+"İçtihat Metni"MAHKEMESİ : Erzurum Bölge Adliye Mahkemesi 3. Hukuk Dairesi
+MAHKEMESİ : Muradiye Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki ilk derece mahkemesinde görülen tazminat davasında verilen davanın reddine ilişkin hüküm hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelenmesi sonucunda; istinaf başvurusunun reddine ilişkin kararın süresi içinde Yargıtay'ca incelenmesi davacılar vekili tarafından istenilmekle, dosyadaki kağıtlar okundu gereği düşünüldü:
+
+-K A R A R-
+
+Davacılar vekili, davalının trafik sigortacısı olduğu aracın davacıların oğlu ...'ın idaresindeki bisiklete çarpmasıyla ölümlü kaza meydana geldiğini, davacıların ölen oğullarının desteğinden yoksun kaldıklarını belirterek, alacağın kesin biçimde saptanmasından sonra artırılmak üzere şimdilik 200,00 TL. maddi tazminatın kaza tarihinden işleyecek ticari faiziyle birlikte davalıdan tahsilini talep etmiştir.
+Davalı vekili, davaya konu alacağın zamanaşımına uğradığını, sigortalı araç sürücüsünün kazada kusuru olmadığını belirterek davanın reddini savunmuştur.
+İlk derece mahkemesi tarafından, iddia, savunma, yapılan yargılama ve toplanan delillere göre; davaya konu kazada ölen davacıların oğlu sürücünün tam kusurlu olduğu ve davacıların zararından davalının sorumlu olmadığı gerekçesiyle, davanın reddine dair verilen hükme karşı, davacılar vekili tarafından istinaf kanun yoluna başvurulmuştur.
+Erzurum Bölge Adliye Mahkemesi 3. Hukuk Dairesi tarafından; davacılar desteğinin çift taraflı kazada tam kusurlu olduğunun kaza tespit tutanağı ve ATK raporunda uyumlu biçimde saptandığı; davalı sigortalısı kazada kusursuz olduğundan davalının da zarardan sorumlu olmadığı; ilk derece mahkemesi kararının usul ve yasaya uygun olduğu gerekçesiyle, davacılar vekilinin istinaf başvurusunun HMK'nun 353/1-b.1 maddesi gereği esastan reddine karar verilmiş; karar, davacılar vekili tarafından temyiz edilmiştir.
+İlk derece mahkemesince verilen karara yönelik olarak davacılar vekilince yapılan istinaf başvurusu üzerine HMK'nın 355 vd. maddeleri kapsamında yöntemince yapılan inceleme sonucunda Bölge Adliye Mahkemesi'nce esastan verilen nihai kararda, dosya kapsamına göre saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kurallarına aykırı bir yön olmadığı gibi, HMK'nın 369/1. ve 371. maddelerinin uygulanmasını gerektirici nedenlerin de bulunmamasına göre; usul ve yasaya uygun Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesi'nce verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA; HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının Muradiye Asliye Hukuk Mahkemesi'ne, Dairemiz karar örneğinin ise Erzurum Bölge Adliye Mahkemesi 3. Hukuk Dairesi'ne gönderilmesine, aşağıda dökümü yazılı 13,00 TL kalan onama harcının temyiz eden davacılardan alınmasına 02/12/2019 gününde oybirliğiyle karar verildi.
