@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2016/5107 E. , 2019/5040 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetvelindeki sıraya şikayetin yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı şikayetin reddine yönelik verilen hükmün süresi içinde şikayetçi vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Şikayetçi vekili, borçlu ... adına tescilli aracın 25.12.2015 tarihinde 65.850,00 TL bedelle ihale edilerek 12.02.2016 tarihli derece kararı tanzim edildiğini, ihale bedelinden Vergi Dairesinin 29.05.2012 tarihli haczine dayalı aracın aynından kaynaklanan vergi borçlarının ödenmesinden sonra kalan bedelin müvekkiline ödenmesi gerekirken sıra cetvelinde 1.sırada yer verilen şikayet olunan Vergi Dairesi Müdürlüğüne ödeme yapıldığını fakat şikayet olunan Vergi Dairesinin alacağının borçlunun başkaca vergi borçlarından kaynaklandığını ileri sürerek sıra cetvelinin iptaline karar verilmesini talep ve şikayet etmiştir.
+Şikayet olunan vekili, vergi dairesinin yapmış olduğu haczin hukuka uygun olduğunu savunarak şikayetin reddini istemiştir.
+Mahkemece iddia, savunma ve tüm dosya kapsamına göre; şikayet olunan Vergi Dairesinin haczinin şikayet olunanın haczinden çok önce olduğu, şikayetçinin haczinin, şikayet olunan Vergi Dairesinin haczine iştirakine imkan bulunmadığı gibi İİK’nın 206.maddesinin de uygulama kabiliyeti olmadığı, şikayete konu derece kararınında sıralamanın bu esaslar gözetilerek düzenlendiği gerekçesiyle şikayetin reddine karar verilmiştir.
+Kararı, şikayetçi vekili temyiz etmiştir.
+Dava, sıra cetveline şikayet davasıdır.
+Satışa konu araç üzerindeki ilk haciz 29.05.2012 tarihli olup şikayet olunan Vergi Dairesine aittir. Bu haczin kapsamında olan alacaktan dolayı Vergi Dairesinin ilk sırada alacağını alması mümkün ise de, Vergi Dairesinin bu hacizden sonra doğan alacaklar icra takibine konu edilmek ve satıştan önce haciz konulmak kaydıyla şikayetçinin haczine iştirak edebilir. Bu nedenle mahkemece Vergi Dairesinin 29.05.2012 tarihli haczinin kapsamı belirlenerek Vergi Dairesince sonradan talep edilen alacakla ilgili icra takibi ve haciz bulunup bulunmadığı tespit edildikten sonra yukarıdaki ilkeler çerçevesinde sonuca gidilmesi gerekirken yazılı şekilde şikayetin reddine karar verilmesi doğru görülmemiş bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin temyiz itirazlarının kabulü ile hükmün, şikayetçi yararına BOZULMASINA, peşin alınan harcın istek halinde temyiz edene iadesine, kararın tebliğinden itibaren 10 gün içerisinde karar düzeltme yolu açık olmak üzere, 02.12.2019 tarihinde oybirliğiyle karar verildi
