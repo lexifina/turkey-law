@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2019/19830 E. , 2019/13974 K.
+
+"İçtihat Metni" Genel güvenliği tehlikeye sokacak şekilde kasten silahla ateş etme suçundan sanık ... hakkında 03.06.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nın 170/1-c. madde ve fıkrası uyarınca mahkumiyetine dair; ÇAYIRALAN Asliye Ceza Mahkemesinin 01.10.2015 gün ve 2015/77 esas, 2015/114 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, bir sebebe dayanmayan temyiz itirazı yerinde görülmediğinden reddiyle hükmün ONANMASINA, 02.12.2019 gününde oybirliğiyle karar verildi.
