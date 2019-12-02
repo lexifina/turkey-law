@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2019/10285 E. , 2019/13552 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK 155/2, 62, 52/2, 53/1, 51/1-3. maddeleri gereği mahkumiyet
+
+Özel belgede sahtecilik suçundan sanık hakkında verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar ile hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1-Sanık hakkında özel belgede sahtecilik suçundan verilen hükmün açıklanmasının geri bırakılması kararına yönelik temyiz talebinin incelenmesinde;
+5271 sayılı CMK'nın 231. maddesine göre verilen ve davayı sonuçlandırıcı nitelikte olmayan "hükmün açıklanmasının geri bırakılmasına" ilişkin karara karşı aynı Kanun'un 231/12. maddesine göre itiraz yolu açık olup temyiz olanağı bulunmadığı, sanık hakkında verilen hükmün açıklanmasının geri bırakılmasına ilişkin karara karşı yapılan itiraz üzerine, İstanbul Anadolu 6. Ceza Mahkemesi’nin yaptığı inceleme sonucunda verilen ret kararı ile verilen hükmün kesinleştiği anlaşıldığından, katılan vekilinin temyiz isteminin, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 317. maddesi gereğince REDDİNE,
+2- Hizmet nedeniyle güveni kötüye kullanma suçundan verilen mahkumiyet hükmünün temyiz incelemesinde;
+Orel Endüstriyel Mutfak A.Ş.'de muhasebe sorumlusu olarak çalışan sanığın, şirketin bankada takasta bulunan toplam 75.000 TL bedelli üç adet çekini, şirketin temsilcisi ...'ın imzasını başka belgeden fotokopi yoluyla aktararak düzenlediği sahte belge ile bankadan iade aldığı, çekleri piyasada düşük bedelle bozdurup karşılığını uhdesine geçirmek suretiyle menfaat temin ettiği iddia edilen olayda, sanığın eyleminin TCK 158/1-f maddesinde düzenlenen banka veya kredi kurumlarının araç olarak kullanılması suretiyle nitelikli dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delilleri takdir ve değerlendirme görevinin üst dereceli Ağır Ceza Mahkemesi'ne ait olduğu gözetilip görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu nedenle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 02/12/2019 tarihinde oybirliğiyle karar verildi.
