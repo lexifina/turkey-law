@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2019/8011 E. , 2019/8596 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : Mahkumiyet
+
+1-Sanık ... hakkında kurulan mahkûmiyet hükmüne yönelik sanık müdafinin temyiz itirazlarının incelenmesinde:
+5271 sayılı CMK'nin 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamade açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı, sanık hakındaki 213 sayılı VUK‘nin 367. maddesi uyarınca dava şartı olan Marmara Küçük ve Orta Ölçekli Mükellefler Grup Başkanlığı‘nın 15.03.2012 tarihli ve RDK-42-3/27 sayılı Komisyon Mütalaası ve dayanağı olan vergi suçu raporu ile eklerinin, "2007 takvim yılında sahte fatura kullanma" suçuna ilişkin olmasına karşın, Bakırköy Cumhuriyet Başsavcılığı‘nın 23.05.2012 tarihli 2012/46449 Soruşturma ve 2012/21622 Esas sayılı iddianamesi ile mütalaa ve vergi suçu raporuna aykırı olarak sanık hakkında, "2007 takvim yılında sahte fatura düzenleme“ suçundan kamu davası açıldığı, “2007 takvim yılında sahte fatura kullanma” suçundan açılmış bir dava bulunmadığı gibi birbirinden ayrı ve bağımsız suçlar olan "sahte fatura düzenleme" ve “sahte fatura kullanma” suçlarının birbirlerine dönüşmeyeceği gözetilmeksizin, iddianame dışına çıkılarak sanık hakkında “2007 takvim yılında sahte fatura kullanma” suçundan yazılı şekilde mahkûmiyet hükmü kurulması,
+2- Sanık ... hakkında kurulan mahkûmiyet hükmüne yönelik sanık müdafinin temyiz itirazlarının incelenmesinde:
+Sanığın UYAP aracılığı ile MERNİS üzerinden temin edilen nüfus kaydında, hükümden sonra 04.01.2016 tarihinde vefat ettiği belirtildiğinden, bu durumun kesin olarak tespiti halinde 5237 sayılı TCK'nin 64. maddesi uyarınca kamu davasının düşürülmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar müdafinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca istem gibi BOZULMASINA, 02.12.2019 tarihinde oy birliğiyle karar verildi.
