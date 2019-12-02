@@ -1,0 +1,13 @@
+20. Ceza Dairesi 2017/2272 E. , 2019/6717 K.
+
+"İçtihat Metni"
+Mahkeme : ANKARA 7. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+20.03.2014 tarihli tutanak içeriklerine göre polis memurları olay tarihinde Hacıbayram Mahallesi Akşehir Sokak içerisine kontrol amacıyla gittiklerinde hakkında beraat kararı verilen ... isimli şahsı yakaladıkları ve yakınlarında poşet içerisinde beyaz kağıtlara sarılı vaziyette 53 adet eroin buldukları, ...’ın uyuşturucu maddeleri ...’dan aldığını beyan etmesi nedeniyle sanık ... hakkında uyuşturucu madde ticareti yapma suçundan soruşturma sonunda sanık hakkındaki yargılamaya konu edilen davanın açıldığı; 14.06.2014 tarihinde ise sanığın yanında eşi ile birlikte güvenlik güçlerince bir miktar uyuşturucu madde ile yakalandığı, bu olay nedeniyle Ankara 11. Ağır Ceza Mahkemesinin 2014/249 esas ve 2014/60 karar sayılı dosyasında yargılama yapıldığı, temyize konu dava dosyasının konusunun 20.03.2014 tarihli olaya ilişkin olduğu anlaşılmıştır.
+Türkiye Cumhuriyeti Anayasa’nın 141/3, CMK’nın 34 ve 230/1. maddeleri gereğince hükmün gerekçe bölümünde kamu davasına konu olayla ilgili olarak sanığın lehindeki ve aleyhindeki delillerin belirtilmesi, bu kapsamda ele geçen uyuşturucu maddelerle ilgisi olduğuna ilişkin ve gerçekleşen somut olgularla bağlantısının gösterilmesi, tüm delillerin ayrı ayrı tartışılarak değerlendirilmesi, hükme esas alınan ve reddedilenlerin belirlenmesi, ulaşılan kanıya göre sanığın hukuki durumunun belirlenmesi gerektiğidir.
+Sanık hakkındaki kararın gerekçesinde ise güvenlik güçlerince sanık ...’in sanık ...’a eroin verirken görüldüğü, güvenlik güçlerinin olaya müdahale ederken yakalanmamak için sanık ...’in kaçmaya çalıştığı ancak fazla uzaklaşamadan yakalandığı, sanık ...’in ...plaka sayılı aracında yapılan aramada 3,20 gram eroin ele geçirildiğinin belirtildiği ancak dosyanın incelenmesinde sanık ...’in 20.03.2014 günü yakalanmadığı, olay tutanağında sanık ...’in isminin geçmediği, sanık ... ismine sanık ...’ın beyanlarından yola çıkılarak ulaşıldığı, ...plaka sayılı araçta uyuşturucu bulunmasının ise 14.06.2014 tarihli olaya ilişkin olduğu anlaşılması karşısında oluşa uygun düşmeyen ve 14.06.2014 tarihinde gerçekleşen olay esas alınmak suretiyle olay nedeniyle açılan davaya ilişkin gerekçe gösterilmeden hüküm kurulması,
+Kanuna aykırı, sanık ve müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün CMUK’nın 321. maddesi gereğince BOZULMASINA, 02.12.2019 tarihinde oybirliğiyle karar verildi.
