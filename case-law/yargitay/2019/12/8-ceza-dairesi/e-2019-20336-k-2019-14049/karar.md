@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2019/20336 E. , 2019/14049 K.
+
+"İçtihat Metni"Zorla kaçırmaya teşebbüs suçundan sanık ... hakkında 28.03.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 765 sayılı Kanun'un TCK.nın 64/1. madde ve fıkrası uyarınca mahkumiyetine dair; BALIKESİR 1. Ağır Ceza Mahkemesinin 26.02.2019 gün ve 2019/36 esas, 2019/67 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii ve şikayetçi Bakanlık vekili tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Sanık hakkında verilen 05.04.2012 kesinleşme tarihli hükmün açıklanmasının geri bırakılması kararıyla işleyen dava zamanaşımı süresinin, denetim süresi içerisinde işlenen ve yeni suç tarihi olan 13.09.2016 tarihine kadar durduğu ve yasada düzenlenen zamanaşımı süresinin henüz dolmadığı görülmekle, tebliğnamedeki düşme isteyen görüşe iştirak edilmemiştir.
+Duruşmadan usulüne uygun haberdar edilmeyen şikayetçi Aile, Çalışma ve Sosyal Hizmetler Bakanlığının gerekçeli kararın tebliği üzerine hükmü temyiz ettiği anlaşıldığından şikayetçi kurumun 5271 sayılı CMK'nın 260/1. madde ve fıkrası uyarınca yasa yollarına başvurma hakkı bulunduğu belirlenerek yapılan incelemede;
+Şikayetçi Aile, Çalışma ve Sosyal Hizmetler Bakanlığı davadan haberdar edilip delillerini sunma ve davaya katılma olanağı sağlanarak sanığın hukuki durumunun değerlendirilmesi gerektiği gözetilmeden, yargılamaya devamla hüküm kurulması suretiyle CMK'nın 233/1 ve 234. maddelerine aykırı davranılması,
+Yasaya aykırı, sanık müdafii ile şikayetçi Bakanlık vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, 02.12.2019 gününde oy birliğiyle karar verildi.
