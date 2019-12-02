@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2019/7054 E. , 2019/17413 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında tekerrüre esas alınan Turgutlu 2. Asliye Ceza Mahkemesi 2007/383-629 esas-karar sayılı ilamındaki mahkumiyeti, TCK'nın 151/1 maddesinde düzenlenen mala zarar verme suçlarına ilişkin olması ve hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bentler arasında yer alan ve 5237 sayılı TCK'nın 151. maddesinde tanımı yapılan mala zara verme suçunun da uzlaşma kapsamına alındığı, yine 5271 sayılı CMK'nın 253. maddesinin 3. fıkrasında yer alan ''etkin pişmanlık hükümlerine yer verilen suçlar ile'' ibaresinin madde metninden çıkarıldığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek sanığın eylemine uyan 5237 sayılı TCK'nın 151/1. maddelerinde düzenlenen mala zarar verme suçunun uzlaşma kapsamında bulunduğu, sanık hakkında bahsedilen ilamın tekerrüre esas alınamayacağı hususu infaz aşamasında gözetilmesi olanaklı kabul edilerek bozma sebebi yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre sanık Rıza Karan'ın temyiz itirazı yerinde görülmemiş olduğundan reddiyle, usul ve yasaya uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 02.12.2019 tarihinde oybirliği ile karar verildi.
