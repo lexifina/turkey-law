@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2017/6220 E. , 2019/7045 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalılar vekilleri tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1)Temyize konu taşınmazın bulunduğu alanı kapsayan en eski hava fotoğrafı ve tespit tarihinden 20 yıl önceki hava fotoğraflarının bulundukları yerlerden getirtildikten sonra; dava dosyasının keşfe katılan fen ve orman bilirkişilerine tevdi ile hava fotoğrafları ölçekleri kadastro paftası ölçeğine, yine kadastro paftası ölçeği de hava fotoğrafları ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, bu haritalar komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazlar çevre parsellerle birlikte hava fotoğrafları üzerinde gösterilmeli, hava fotoğraflarının stereoskop aletiyle üç boyutlu incelemesi yapılarak, temyize konu taşınmazların niteliği ve kullanım durumu, tarım arazisi olup olmadığı belirlenmeli, taşınmaz üzerindeki bitki örtüsünün cinsi, yaşı, dağılımı, kapalılık oranının, tasarruf sınırlarının belirgin olarak görünüp görünmediğinin açıklandığı müşterek imzalı, açıklamalı ve krokili ek rapor alınması,
+2)Dava konusu taşınmazın kadastro tutanağının incelemesi neticesinde; üzerinde "kadastro mahkemesi 2008/1 "yazıldığı tespit edilmekle ilgili dava dosyası ve ayrıca başka dosyalarda davalı olup olmadığı araştırılarak davalı ise dava dosyasının getirtilerek bu dosya içine konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun 302/4. maddesi ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddesi uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 02/12/2019 günü oy birliği ile karar verildi.
