@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2015/10010 E. , 2019/11346 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Suç tarihinde... ... Göğüs Hastalıkları ve Cerrahisi Eğitim ve Araştırma Hastanesinde görev yapan sanıklar hakkında iddianamede yer alan; 03/11/2008 tarihinde yapılan 2008/86844 ve 26/11/2009 tarihinde yapılan 2008/86834 ihale kayıt numaralı ihalelerle ilgili olarak, idari şartnamelerin benzer iş tanımında yer alan "hastane", ihale dökümanlarında benzer iş tanımında yer alan "malzeme dahil" ve "her türlü yemek hizmetlerini kapsayan hastane genel hizmet alımları" kriterlerinin rekabeti engelleyici nitelikte olduğunun, ihalenin kısmi teklife açık olmadığının ve yaklaşık maliyetin üzerinde olan tekliflerin sorgulanmadıklarının tespit edildiği şeklindeki isnatların sübutu halinde ihaleye fesat karıştırma suçunu oluşturabileceği anlaşılmakla, delillerin takdir ve tartışmasının, davaya bakmanın 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 11. maddesi uyarınca Asliye Ceza Mahkemesinin görevi kapsamında bulunduğu ve görevsizlik kararı verilmesi gerektiği gözetilmeden yargılamaya devamla yazılı şekilde hükümler kurulması, Kanuna aykırı, sanıkların temyiz itirazları bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321 ve 326/son maddeleri uyarınca BOZULMASINA 02/12/2019 tarihinde oy birliğiyle karar verildi.
