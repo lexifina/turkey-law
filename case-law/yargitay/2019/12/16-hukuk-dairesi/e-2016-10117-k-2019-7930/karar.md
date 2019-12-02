@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/10117 E. , 2019/7930 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, ... İlçesi Çığşar Köyü çalışma alanında bulunan 108 ada 173 parsel sayılı 31.120,41 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı ..., tapu kaydına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli 108 ada 173 parsel sayılı taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+6100 sayılı HMK'nın, "hükmün kapsamı" başlığını taşıyan 297. maddesinin (b) bendinde tarafların ve davaya katılanların kimlikleri ile TC kimlik numarası, varsa kanuni temsilci ve vekillerinin ad soyadları ile adreslerinin de kararda yer alması gerektiği düzenlenmiştir. Belirtilen Yasa hükmüne göre, tarafların ve davaya katılanların kimlikleri ile varsa kanuni temsilci ve vekillerinin ad ve soyadları ile adreslerinin karar başlığında gösterilmesi zorunludur.
+Somut olayda, dava dosyasının davacısı ..., davalısı ise ... olduğu halde, karar başlığında ... hem davacı hem de davalı olarak gösterilmiştir. Mahkemece, HMK'nın 297. madde uyarınca karar başlığında bulunması zorunlu olan bilgilerin eksik ve hatalı gösterilmesi isabetsiz olup, temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz edene iadesine, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere,
+02.12.2019 gününde oybirliğiyle karar verildi.
