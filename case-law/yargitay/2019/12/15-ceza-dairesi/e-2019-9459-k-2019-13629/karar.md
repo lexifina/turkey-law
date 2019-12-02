@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2019/9459 E. , 2019/13629 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62, 52/2, 53. maddeleri gereğince mahkumiyet
+
+Sanık hakkında hizmet nedeniyle güveni kötüye kullanma suçundan hükmün açıklanmasının geri bırakılmasına ilişkin karar verildiği, denetim süresi içinde sanığın yeniden suç işlemesi üzerine dosya yeniden ele alınarak sanık hakkında hizmet nedeniyle güveni kötüye kullanma suçundan verilen mahkumiyet hükmü sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Sanığın 5 yıllık denetim süresi içerisinde TCK'nın 86/2 maddesinde düzenlenen basit yaralama suçunu işlediği gerekçesi ile Kayseri 14. Asliye Ceza Mahkemesi tarafından ihbarda bulunulduğu olayda, 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümlerinin yeniden düzenlendiği ve TCK'nın 86/2 maddesi kapsamındaki basit yaralama suçunun da yeniden düzenlenen sisteme göre uzlaşma kapsamına alındığı, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetildiğinde Kayseri 14. Asliye Ceza Mahkemesinin ilamına konu basit yaralama suçu yönünden, uyarlama yargılaması yapılıp yapılmadığı araştırılarak, anılan hüküm yönünden uzlaştırma işleminin olumlu sonuçlanmış olması durumunda, sanığın denetim süresinde işlediği başkaca kasıtlı suçlardan mahkum olup olmadığı tespit edilip sonucuna göre, Kayseri 4. Asliye Ceza Mahkemesi'nin 30/04/2015 tarih, 2015/89 esas, 2011/366 karar sayılı hükmünün açıklanıp açıklanmayacağının değerlendirilmesinde zorunluluk bulunması,
+Kabule göre de;
+Sanığa yüklenen ve 5237 Sayılı TCK’nın 155/2. maddesinde düzenlenen hizmet nedeniyle güveni kötüye kullanma suçu nedeniyle, 24/10/2019 tarih ve 30928 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun’un 26. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. maddeleri gereğince uzlaştırma işlemleri yapılmasından sonra sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+
+Bozmayı gerektirmiş, sanık müdafiiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 02/12/2019 tarihinde oybirliğiyle karar verildi.
