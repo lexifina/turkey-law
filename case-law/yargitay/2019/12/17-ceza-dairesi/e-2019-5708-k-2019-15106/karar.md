@@ -1,0 +1,16 @@
+17. Ceza Dairesi 2019/5708 E. , 2019/15106 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanıklar hakkında hırsızlık ve iş yeri dokunulmazlığının ihlali suçlarından verilen hükümler temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü;
+I- Sanıklar hakkında hırsızlık suçundan kurulan mahkumiyet hükümlerine yönelik temyiz istemlerinin incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre; suçun sanıklar tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1- Sanık ... hakkında tekerrüre esas alınan cezanın kesin nitelikte adli para cezası olması nedeniyle tekerrüre esas olmayacağının düşünülmemesi,
+2- 5271 sayılı Ceza Muhakemesi Kanunu'nun 324. maddesinin 2. ve 3. fıkralarında yargılama giderlerinin neleri kapsayacağının, kimin tarafından belirleneceğinin, kime ve nasıl yükletileceğinin düzenlendiği, buna göre iştirak halinde her bir sanığın sebebiyet verdiği yargılama giderlerinin ayrı ayrı, ortak yargılama giderlerinden ise paylarına düşen oranın belirlenerek karar verilmesi gerekirken yargılama giderlerinin sanıklardan hangi oranda alınacağının belirtilmemesi suretiyle infazda tereddüt oluşturacak şekilde hüküm kurularak 5271 sayılı CMK'nun 326/2 maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanıklar ... ve ...'nin temyiz nedenleri bu bakımdan yerinde görüldüğünden, hükümlerin açıklanan nedenlerle tebliğnameye kısmen uygun olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8/1. maddesi göndermesiyle 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, 1 sayılı hüküm fıkrasından sanık ... hakkında 5237 sayılı TCK'nun 58. maddesine konu tekerrür hükümlerinin uygulanmasına ilişkin kısmın çıkarılması, yine hüküm fıkrasından "Yargılama gideri olarak sarf edilen 5 davetiye gideri 45TL'nin sanıklardan alınmasına" cümlesinin çıkarılarak yerine "Her bir sanığın sebebiyet verdiği yargılama giderlerinden ayrı ayrı, ortak yargılama giderlerinden ise eşit olarak sorumlu tutulmaları suretiyle yargılama giderlerinin sanıklardan TAHSİLİNE" cümlesinin eklenmesi suretiyle diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA,
+II- Sanıklar hakkında iş yeri dokunulmazlığının ihlali suçundan kurulan mahkumiyet hükümlerine yönelik temyiz istemlerinin incelenmesinde;
+Kolluk tarafından düzenlenen 13/06/2013 tarihli Olay Yeri İnceleme Raporu'nda söz konusu iş yerinin çalışmadığının tanık Aydın Alıcı'nın beyanına göre depo olarak kullanılan bir yer olarak belirtildiği anlaşılmakla, sanıkların, unsurları oluşmayan iş yeri dokunulmazlığının ihlali suçundan beraatlerine karar verilmesi gerekirken yazılı şekilde mahkumiyetlerine karar verilmesi,
+Bozmayı gerektirmiş, sanıklar ... ve ...'nin temyiz nedenleri bu bakımdan yerinde görüldüğünden, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 02/12/2019 tarihinde oy birliğiyle karar verildi.
