@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2017/2268 E. , 2019/5957 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+İzmir 9. Ağır Ceza Mahkemesinin 10/10/2016 tarihli ve 2016/43 Esas, 2016/260 Karar sayılı ilamı ile mağdur ...’a karşı yağma suçundan verilen mahkumiyet hükmüne karşı, sanık ... savunmanının CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; İzmir Bölge Adliye Mahkemesi 5. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 17/11/2016 tarihli ve 2019/64 Esas 2019/64 Karar sayılı ilamı ile "İstinaf başvurusunun esastan reddine" karar verildiği, sanık ... savunmanınca usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+İzmir Bölge Adliye Mahkemesi 5. Ceza Dairesi’nin başkan ve üyelerinin isim ve soyisimlerinin karar yerinde gösterilmemesi suretiyle 5271 sayılı CMK'nin 232/2-b maddesine aykırı davranılması kanuna aykırı ise de; yerinde eklenilerek düzeltilmesi mümkün görülmekle, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... savunmanının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, eleştiri dışında İzmir Bölge Adliye Mahkemesi 5. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 17/11/2016 tarihli ve 2019/64 Esas 2019/64 Karar sayılı hükmünün tebliğnameye uygun olarak ONANMASINA, dosyanın ilk derece mahkemesine gönderilmesine, 02/12/2019 tarihinde oy birliğiyle karar verildi.
