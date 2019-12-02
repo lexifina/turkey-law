@@ -1,0 +1,7 @@
+6. Ceza Dairesi 2018/3205 E. , 2019/5962 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma, hürriyeti tahdit
+HÜKÜM : Kartal 2.Ağır Ceza Mahkemesinin 12/07/2001 tarih 2001/284 Esas, 2001/290 karar sayılı ilamın iptaline, hükümlünün TCK'nin 149/1-a-c, 35/2, 62, 53. maddeleri gereğince 7 yıl 6 ay hapis cezası ile cezalandırılmasına ve hak yoksunluğuna, hükümlünün TCK'nin 109/2, 109/3-a-b, 62, 53. maddeleri gereğince 4 yıl 2 ay hapis cezası ile cezalandırılmasına Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Oluş ve dosya kapsamına göre; yağmaya kalkışma suçunu, silahla, birden fazla kişi ile birlikte ve gece vakti gerçekleştiren hükümlü ... hakkında, 5237 sayılı TCK’nin 149/1. madde ve fıkrasının (a) ve (c) bentlerinin yanısıra (h) bendi ile de uygulama yapılması gerektiğinin gözetilmemesi; gösterilen teşdit gerekçesi ve cezanın ölçülülük ilkesi uyarınca, bu hususun mahallinde eklenmesi olanaklı görülmekle, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre, hükümlü ... savunmanının temyiz itirazları yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 02.12.2019 tarihinde oy birliği ile karar verildi.
