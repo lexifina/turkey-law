@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2019/1689 E. , 2019/19393 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ...Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın reddine ilişkin ilk derece mahkemesinin kararına karşı davacının istinaf başvurusu üzerine ...Bölge Adliye Mahkemesinin 14. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte ... 3. Asliye Hukuk Mahkemesinin 2016/653 E. - 2018/285 K. sayılı kararının Yargıtay'ca incelenmesi davacı tarafından verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın reddine ilişkin olarak verilen karara karşı, davacı ... tarafından yapılan istinaf başvurusunun ...Bölge Adliye Mahkemesi 14. Hukuk Dairesince HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; dava konusu Karatay ilçesi, Zencirli mahallesi, 366 parsel sayılı taşınmazda yapılan toplulaştırma işleminin sonuçlandığı, toplulaştırma işlemi sonucunda oluşan yeni tapu kayıtlarının mahallinde uygulanması sonucunda, dava konusu taşınmaza el atılan bölümünün kamu kesintisi olarak ayrılan kısımda kaldığı ve davacının hak sahibi olduğu taşınmaza ise el atmanın olmadığı anlaşıldığından davanın reddine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı ...'nun temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 02/12/2019 gününde oybirliğiyle karar verildi.
