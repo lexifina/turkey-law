@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2015/27609 E. , 2019/37952 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1. Sanıkta 22 adet cep telefonu ele geçirilen olayda; suça konu cep telefonlarının kaçak ve aynı zamanda IMEI numaralarının kopyalanmış olduğunun anlaşılması karşısında 5809 sayılı Yasaya muhalefet suçundan ayrıca hüküm kurulması gerektiği gözetilmeden, 5809 sayılı Yasaya muhalefet suçu yönünden işlenemez suç bulunduğu ve eylemin sadece 5607 sayılı Yasaya aykırılık suçunu oluşturduğu, eylemin bölünmezliği ilkesi gereğince aynı eylem sebebiyle iki ayrı hüküm kurulması mümkün olmadığı gerekçesiyle 5809 sayılı Yasaya aykırılık suçu yönünden hüküm kurulmasına yer olmadığına karar verilmesi,
+2. Suç tarihi itibarıyla adli sicil kaydı bulunmayan sanığın talimat mahkemesi tarafından alınan savunmasında, hükmün açılanmasının geri bırakılması talebinde bulunduğu ancak talimat evrakı ekinde KEMT varakası bulunmadığından sanığın kamu zararından haberdar olmadığı gözetilmeden CMK'nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesine engel hali bulunmayan sanığa dava konusu eşyanın KEMT varakasında yer alan vergiler toplamının kamu zararı olduğunun bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanunu'nun 231/9. madde ve fıkrası da gözetilerek bir karar verilmesi gerekirken, sanığın geçmişteki hali, suç işleme hususundaki eğilimi ve sabıkalı olması gerekçeleriyle, yazılı şekilde karar verilmesi,
+3. Dava konusu kaçak eşyalar hakkında 04.07.2011 tarihinde tasfiye kararı verildiği gözetilerek "dava konusu kaçak eşyalar tasfiye edilmiş ise tasfiye bedelinin Hazine adına irad kaydına, tasfiye edilmemiş ise 5607 sayılı Yasanın 13/1. maddesi delaletiyle TCK'nun 54/4. maddesi gereğince müsaderesine" karar verilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 02.12.2019 tarihinde oy birliğiyle karar verildi
