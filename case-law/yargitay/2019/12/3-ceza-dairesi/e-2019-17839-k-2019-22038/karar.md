@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2019/17839 E. , 2019/22038 K.
+
+"İçtihat Metni"
+Kasten yaralama suçundan sanık ...'in, 5237 sayılı Türk Ceza Kanunu'nun 86/2, 86/3-e, 62/1 ve 52/2. maddeleri gereğince 3.000,00 Türk lirası adlî para cezası ile cezalandırılmasına ilişkin Aliağa 1. Asliye Ceza Mahkemesinin 08.01.2019 tarihli ve 2018/1009 Esas, 2019/8 Karar sayılı kararına karşı Adalet Bakanlığının 16.10.2019 tarihli ve 2019/2011 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığının 30.10.2019 tarihli ve 2019/103724 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre, Aliağa 1. Asliye Ceza Mahkemesinin 08.01.2019 tarihli kararında delillerin değerlendirilmesi ve gerekçe kısmına yargılama konusu suçun kasten yaralama olmasına rağmen başka suç ve olaya ilişkin gerekçenin yazılması suretiyle hüküm ile gerekçe arasında çelişki oluşturulmasında isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığının kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; Aliağa 1. Asliye Ceza Mahkemesinin 08.01.2019 tarihli ve 2018/1009 Esas, 2019/8 Karar sayılı kararının 5271 sayılı CMK'nin 309/4. maddesinin (a) bendi gereğince kanun yararına BOZULMASINA, müteakip işlemlerin mahallinde yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.12.2019 gününde oy birliğiyle karar verildi.
