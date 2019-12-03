@@ -1,0 +1,11 @@
+4. Ceza Dairesi 2019/7950 E. , 2019/18786 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanığın yokluğunda verilen, 13.05.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin kararın, sanığın bildirdiği en son adrese tebliğe çıkartıldığı ve tebligatın iade edilmesinin akabinde aynı adreste Tebligat Kanununun 35. maddesine göre tebliğ yapıldığı ancak Tebligat Kanunu'nun 35. maddesine göre yapılan tebligatın geçerli olabilmesi için, daha önce o adrese geçerli bir tebligatın yapılmış olması gerektiği, dolayısıyla anılan kararın usulüne uygun olarak kesinleştiğinden ve denetim süresinin de başladığından bahsedilemeyeceği, Yargıtay Ceza Genel Kurulu’nun 04.10.2018 tarihli ve 2017/8-952 esas, 2018/403 sayılı kararında da açıklandığı üzere, hükmün açıklanmasının geri bırakılması kararının kesinleşmemesi nedeniyle zamanaşımının durmayacağı, denetim süresi başlamadığı için de, bu süre içerisinde kasıtlı suç işlendiğinden bahsedilemeyeceği ve açıklanması geri bırakılan hükmün açıklanması koşullarının bulunmadığı cihetle, Yerel Mahkemece verilen 05.02.2015 tarihli ve 2014/1088 Esas, 2015/146 karar sayılı hükmün açıklanmasına ilişkin kararın hukuki değerden yoksun olduğu, hukuki değerden yoksun olan mahkumiyet kararının da dava zamanaşımını kesmeyeceği ve bu nedenle dava zamanaşımını kesen son işlemin, sanığın sorgusu olduğu anlaşıldığından, sanığın 28/01/2010 tarihli sorgusuna göre, 5237 sayılı Kanunun 66/1-e maddesinde öngörülen 8 yıllık olağan dava zamanaşımının inceleme tarihine kadar gerçekleşmesi,
+Bozmayı gerektirmiş, sanık ...'un temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, tehdit suçundan açılan kamu davasının, 5320 sayılı Yasanın 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, 5271 sayılı CMK'nın 223/8.maddesi gereğince, zamanaşımı nedeniyle DÜŞMESİNE, 03/12/2019 tarihinde oybirliğiyle karar verildi.
