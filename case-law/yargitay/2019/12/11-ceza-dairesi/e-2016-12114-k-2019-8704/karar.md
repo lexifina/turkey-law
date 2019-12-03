@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/12114 E. , 2019/8704 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belge gizleme
+HÜKÜM : Mahkumiyet
+
+“...” isimli balık avlama gemisi ile su ürünleri faaliyetinde bulunan sanık hakkında, 2014 yılı için düzenlenen “ÖTV’si İndirilmiş Yakıt Alım Defterini” kaybetmesi nedeniyle ibraz etmediği iddiasıyla “defter ve belge gizleme” suçundan açılan kamu davasında; sanığın, 2014 yılına ait ÖTV’si İndirilmiş Yakıt Alım Defterini kaybetmesi nedeniyle 07/05/2014 tarihinde gazete ilanı vererek 09/05/2014 tarihinde Samsun Liman Başkanlığı’na müracaat edip yenisini almak istediğini beyan ettiği, vergi dairesince yapılan inceleme neticesinde de defterin yeniden verilmesinde bir sakınca bulunmadığı anlaşılarak sanığa yeniden ÖTV’si İndirilmiş Yakıt Alım Defterinin verildiği, defter ve belgeleri gizlemek suçunun oluşabilmesi için, "varlığı noter tasdik kayıtları veya sair suretlerle sabit..." olan defter ve belgelerin, saklama zorunluluğu olan 5 yıllık süre içerisinde usulüne uygun olarak yapılan tebligata rağmen vergi incelemesi için yetkili memura ibraz edilmemesi gerektiği, sanığın defterini kaybettiğini belirterek kendiliğinden Vergi Dairesine müracaat ettiği, suç işleme kastının bulunmadığının anlaşılması karşısında, atılı suçtan beraati yerine hatalı gerekçe ile mahkumiyetine hükmolunması,
+Yasaya aykırı, katılan vekilinin temyiz talepleri bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 03/12/2019 tarihinde oy birliği ile karar verildi.
