@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2017/2134 E. , 2019/5740 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 20/08/2014 gününde verilen dilekçe ile haksız şikayet nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 27/01/2016 günlü kararın Yargıtayca incelenmesi davacı vekili ile davalı asil tarafından istenilmekle süresinde olduğu anlaşılan davacının temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1) Dosyanın incelenmesinde; davalı asile 30/01/2017 gününde ilamın tebliğ edildiği, temyiz dilekçesinin ise temyiz harcı yatırılmaksızın 01/03/2017 tarihinde verildiği görülmüştür. HUMK’un 432/1. maddesi uyarınca temyiz süresi onbeş gün olup kararın tebliğ tarihi ile temyiz edildiği gün gözetildiğinde onbeş günlük yasal süresinin geçtiği anlaşılmaktadır. Bu nedenle davalının temyiz dilekçesinin reddine karar verilmelidir.
+2) Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün onanması gerekmektedir.
+SONUÇ: Temyiz edilen kararın yukarıda (2) nolu bentte açıklanan nedenlerle ONANMASINA, (1) nolu bentte açıklanan nedenlerle davalının temyiz dilekçesinin reddine ve aşağıda yazılı onama harcının davacıya yükletilmesine 03/12/2019 gününde oy birliğiyle karar verildi.
