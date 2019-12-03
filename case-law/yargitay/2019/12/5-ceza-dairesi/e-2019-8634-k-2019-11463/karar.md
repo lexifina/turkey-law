@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8634 E. , 2019/11463 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; ...13. Ağır Ceza Mahkemesiyle ... 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, ...13. Ağır Ceza Mahkemesinin gerekçesine göre davaların birlikte yürütülmesinde yarar görülmediğinden, ...13. Ağır Ceza Mahkemesinin 2015/371 Esas sayılı davası ile ... 4. Ağır Ceza Mahkemesinin 2019/326 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, ... 4. Ağır Ceza Mahkemesinin 07/10/2019 gün ve 2019/326 E. 2019/398 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 03/12/2019 tarihinde oy birliğiyle karar verildi.
