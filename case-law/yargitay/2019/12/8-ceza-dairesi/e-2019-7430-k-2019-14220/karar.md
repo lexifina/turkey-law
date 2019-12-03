@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2019/7430 E. , 2019/14220 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ... hakkında 06.03.2008 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nın 109/1 madde ve fıkrası uyarınca mahkumiyetine dair; BURSA 13. Asliye Ceza Mahkemesinin 03.03.2015 gün ve 2014/493 esas, 2015/178 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen sair temyiz itirazların reddine, ancak;
+Mağdurun aşamalardaki istikrarlı beyanları, tanık Selim'in mağduru doğrulayan anlatımları ve tüm dosya içeriğine göre mağduru kolundan tutarak zorla evin dışına çıkarmaya teşebbüs eden sanığın eylemini cebir kullanmak suretiyle gerçekleştirdiğinin anlaşılması karşısında, TCK'nın 109/2, 35. maddeleri gereğince cezalandırılması yerine yazılı şekilde aynı Kanunun 109/1, 35 maddeleri uyarınca hüküm kurulması suretiyle eksik ceza tayini,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321 ve 326/son maddeleri gereğince ceza miktarı yönünden kazanılmış hak saklı kalmak kaydıyla BOZULMASINA, 03.12.2019 gününde oybirliğiyle karar verildi.
