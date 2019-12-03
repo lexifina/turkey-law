@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2019/12980 E. , 2019/17364 K.
+
+"İçtihat Metni"
+
+Borçlunun ödeme şartını ihlâl suçundan sanık ...'ın, 2004 sayılı İcra ve İflas Kanunu’nun 340. maddesi gereğince 3 aya kadar tazyik hapsi ile cezalandırılmasına ilişkin talebin reddine dair ... İcra Ceza Mahkemesinin 28/02/2019 tarihli ve 2018/609 esas, 2019/390 sayılı kararına karşı yapılan itirazın kabulüne dair ... 4. Asliye Ceza Mahkemesinin 05/04/2019 tarihli ve 2019/71 değişik iş sayılı kararı aleyhine ... Bakanlığının 17/10/2019 gün ve 94660652-105-64-10908-2019-Kyb sayılı kanun yararına bozma istemini içeren yazısı ekindeki dava dosyası Yargıtay Cumhuriyet Başsavcılığının 25/10/2019 gün ve KYB.2019-101450 sayılı ihbarnamesi ile Dairemize gönderilmekle okundu.
+Anılan ihbarnamede;
+5271 sayılı Ceza Muhakemesi Kanunu'nun 271. maddesinin 2. fıkrasında yer alan "İtiraz yerinde görülürse merci, aynı zamanda itiraz konusu hakkında da karar verir." şeklindeki düzenleme karşısında itirazı yerinde gören merciin işin esasına girerek hem maddî olay hem de hukukî yönden inceleme yaparak itiraz hakkında bir karar vermesi gerektiği gözetilmeden yazılı şekilde karar verilmesinde, isabet görülmediği gerekçesiyle 5271 Sayılı Ceza Muhakemesi Kanunu’nun 309.maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, ... 4. Asliye Ceza Mahkemesinin 05/04/2019 tarihli ve 2019/71 değişik iş sayılı kararının CMK’nın 309/4 maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yapılmasına; 03/12/2019 tarihinde oy birliğiyle karar verildi.
