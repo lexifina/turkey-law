@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2019/8660 E. , 2019/13924 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62/1, 52/2, 52/4, 53. maddeleri gereğince mahkumiyet
+
+Sanıkların hizmet nedeniyle güveni kötüye kullanma suçundan mahkumiyetine ilişkin hüküm, sanıklar müdafii ve O yer Cumhuriyet Savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanıklar ile müşteki arasında yapılan yazılı sözleşme gereği sanıkların müştekiden bir adet traktör kiraladıkları, sanıkların kira süresi sona ermesine rağmen hem sözleşmeye konu traktörü hem de müştekinin sanıklara destek amaçlı olarak verdiği bir adet Toros marka aracını müşteki talep etmesine rağmen iade etmedikleri, bu suretle sanıkların hizmet nedeniyle güveni kötüye kullanma suçunu işlediklerinin iddia edildiği olayda;
+Sanıklara, suça konu traktör ve aracın ifa ettiği bir hizmet veya meslek dolayısıyla kendilerine tevdi ve teslim edilmemiş olması, bu kapsamda kanunda tanımlanan mahiyette bir hizmet ilişkisinin bulunmaması sebebiyle, sanıkların eyleminin TCK'nın 155/1. maddesinde düzenlenen güveni kötüye kullanma suçunu oluşturduğu, bu suçun soruşturulması ve kovuşturulmasının şikayete tabi olduğu, katılan vekilinin 20.03.2015 havale tarihli dilekçesinde sanıklar hakkındaki şikayetinden vazgeçtiği dikkate alındığında, sanıkların şikayetten vazgeçmeyi kabul etmesi halinde CMK 223/8. maddesi gereği düşme kararı verilmesi gerektiği gözetilerek, 5237 sayılı TCK'nın 73/6. maddesi gereğince şikayetten vazgeçmeyi kabul edip etmediği hususunda sanıkların beyanı saptanarak, sonucuna göre hukuki durumunun değerlendirilmesi gerekirken, suç vasfında hataya düşülmek suretiyle hizmet nedeniyle güveni kötüye kullanma suçundan mahkumiyetine hükmedilmesi
+Bozmayı gerektirmiş, sanıklar müdafiinin ve O yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 03/12/2019 tarihinde oy birliğiyle karar verildi.
