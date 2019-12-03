@@ -1,0 +1,18 @@
+T.C. İstanbul Anadolu 6. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2018/678 Esas
+KARAR NO : 2019/1148
+
+DAVA : Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ : 04/06/2018
+KARAR TARİHİ : 03/12/2019
+
+Mahkememizde görülmekte olan Kıymetli Evrak İptali (Çek İptali (Hasımsız)) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı asilin --------tarihli duruşmaya gelmediğinden, davanın------- tarihinde taraflarca takipsizliği nedeniyle işlemden kaldırıldığı, aradan 3 aydan fazla zaman geçtiği halde yenilenmediği görülmekle; davanın açılmamış sayılmasına; karar vermek gerekmiş aşağıda yazılı olduğu şekilde hüküm kurulmuştur.
+HÜKÜM:Yukarıda açıklanan nedenlerle;
+1-Davanın H.M.K.nun 150-(5). madde hükmü gereğince davanın açılmamış sayılmasına,
+2-Alınması gerekli olan ---------- maktu harçtan davacı tarafından peşin olarak yatırılan ----harcın mahsubu ile bakiye ------ harcın davacıdan tahsili ile hazineye irad kaydına,
+3-Davacı tarafından yapılan yargılama giderlerinin üzerinde bırakılmasına,
+4-Davacı tarafından yatırılan gider avansından artan kısmın HMK. 333.maddesi gereğince karar kesinleştikten sonra davacıya iadesine,
+İlişkin; dosya üzerinden yapılan inceleme sonucunda; kararın, taraflara tebliğinden itibaren (2) hafta içinde istinaf yolu açık olmak üzere karar verildi.
