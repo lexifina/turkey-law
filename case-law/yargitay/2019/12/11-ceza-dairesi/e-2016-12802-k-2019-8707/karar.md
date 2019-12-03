@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/12802 E. , 2019/8707 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Beraat
+
+1-Defter ve belgeleri gizleme suçunun varlığı noter tasdik kayıtları veya sair suretlerle sabit ve saklama mecburiyeti bulunan defter ve belgelerin vergi incelemesine yetkili kimselere ibraz edilmemesi ile oluştuğu, yüklenen defter ve belgeleri gizleme suçunun oluşmasında defter ve belgeleri saklama sorumluluğunun mükellef sanığa ait olduğu, 213 sayılı VUK'nin 253. maddesi uyarınca defter ve belgelerin ait olduğu yılı takip eden takvim yılından başlamak üzere 5 yıl saklama ve tekrar istendiğinde ibraz edilme zorunluluğu bulunduğu; ayrıntıları Ceza Genel Kurulu'nun 23.11.1999 gün ve 1999/11-273/288 sayılı içtihadında da açıklandığı üzere; defter ve belgelerin çalındığı- kaybolduğu-bulunmadığı ileri sürülerek ibrazından kaçınılması halinde VUK'nin 139. maddesinde yazılı hususlarda usulüne uygun tebligat aranmayacağı; somut olayda, 2009 takvim yılına ait defter ve belgelerin vergi incelemesi için istenmesine dair yazının 25/04/2013 tarihinde sanık ile aynı ikamette oturan kızına tebliğine rağmen ibraz etmeyen sanığın, 2009 yılına ait defter ve belgelerini kaybettiğini savunmasının, 213 sayılı VUK'nin 13. maddesinde belirtilen mücbir sebeplere veya kastı kaldıran diğer nedenlerden birine dayanmadığından, defter ve belgeleri saklama ve ibraz etme zorunluluğunun ortadan kalkmayacağı ve sanığın tüm unsurları itibariyle oluşan "defter ve belgeleri gizleme" suçundan mahkumiyeti yerine beraatine karar verilmesi,
+2-11/05/2013 olan suç tarihinin gerekçeli karar başlığında yazılmamış olması,
+Yasaya aykırı, katılan vekilinin temyiz talebi bu nedenlerle yerinde görülmüş olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 03/12/2019 tarihinde oy birliği ile karar verildi.
