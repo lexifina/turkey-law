@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2019/7171 E. , 2019/8721 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+İstanbul 14. Asliye Ceza Mahkemesi’nin 28/06/2007 tarihli 2007/2006 esas ve 2007/512 karar sayılı ilamının mahkumiyet hükmünün ertelenmesine ilişkin olduğu, hükmün 06/07/2007 tarihinde kesinleştiği, sanığın denetim süresi içinde 31/12/2007 tarihinde işlemiş olduğu ikinci suçtan dolayı yargılamasının yapılarak mahkumiyet hükmü kurulduğu ve hükmün 08/10/2009 tarihinde kesinleştiği, ikinci suçun kesinleşmesi nedeniyle yargılamayı yapan Bakırköy 10. Ağır Ceza Mahkemesince temyize konu erteli mahkumiyet hükmünün aynen infaz edilmesi konusunda karar verilmesi için Mahkemesine ihbarda bulunulduğu, ihbarda bulunulan İstanbul 14. Asliye Ceza Mahkemesi tarafından kesinleşmiş erteli mahkumiyet hükmünün TCK’nin 51/7. maddesi uyarınca aynen infazına karar verilmesi gerekirken önceki hükmün sehven hükmün açıklanmasının geri bırakılması kararı gibi kabul edilerek hükmün açıklanmasına dair verilen kararın HUKUKEN YOK HÜKMÜNDE olduğu ve temyizi kabil hüküm niteliğinde bulunmadığı anlaşıldığından sanığın temyiz talebinin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 317. maddesi uyarınca REDDİNE, erteli ilk mahkumiyet hükmünün infazı ile ilgili mahallinde bir karar verilmek üzere dosyanın mahalline İADESİNE, 03/12/2019 tarihinde oy birliği ile karar verildi.
