@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2018/2922 E. , 2019/11341 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK’nın 89/4. maddesi gereği mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre yerleşim yeri içi, iki yönlü, aydınlatma bulunan, düz, tehlikeli eğimli, 4 yönlü kavşak olan asfalt yolda, gece vakti, hava açık ve zemin kuru iken; sanık idaresindeki kamyonet ile kavşağa geldiğinde sağ taraftan kavşağa giriş yapan katılan sürücü ... yönetimindeki kamyonetin sol yan kısmına aracının ön kısmı ile çarpışması şeklinde meydana gelen ve katılanların basit tıbbi müdahale ile giderilecek şekilde yaralanması ile sonuçlanan olayda, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle aynı Kanun'un 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekmekte olup, dava konusu olayda sanık tam kusurlu olmakla birlikte yaralanan kişi sayısı, yaralanmaların niteliği, maddede öngörülen cezanın alt sınırı nazara alınmak suretiyle, cezada orantılılık ilkesi ile adalet ve hakkaniyet kurallarına uygun bir cezaya hükmedilmesi gerektiği gözetilmeden, alt sınırdan çok fazla uzaklaşılarak teşdidin derecesinde yanılgıya düşülmek suretiyle sanık hakkında fazla ceza tayini;
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün isteme uygun olarak BOZULMASINA, 03/12/2019 tarihinde oybirliğiyle ile karar verildi.
