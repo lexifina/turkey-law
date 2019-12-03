@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2017/1755 E. , 2019/5747 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve ... aleyhine 22/05/2015 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; manevi tazminat istemlerinin reddine; maddi tazminat istemlerinin ise ... aleyhine açılan davanın kısmen kabulüne, davalı ... aleyhine açılan davanın pasif husumet yokluğundan reddine dair verilen 12/04/2016 günlü kararın Yargıtayca incelenmesi davalılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 44,40 TL'sinin davalı ...'na, 3.415,50 TL'sinin de davalı ...'na yükletilmesine, peşin alınan harcın bundan mahsubuna 03/12/2019 gününde oy birliğiyle karar verildi.
