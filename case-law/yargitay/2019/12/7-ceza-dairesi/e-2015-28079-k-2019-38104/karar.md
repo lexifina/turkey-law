@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2015/28079 E. , 2019/38104 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1. 5271 sayılı CMK'nun 231. maddesinde düzenlenen Hükmün Açıklanmasının Geri Bırakılması müessesesine objektif koşullar bakımından engel hali bulunmadığı anlaşılan, hapis cezasının ertelenmesi sırasında tekrar suç işlemeyeceği yönünde olumlu kanaat oluştuğu şeklinde subjektif değerlendirme yapılan, talimat mahkemesindeki savunmasında kamu zararını taksitle ödemek istediğini beyan eden ve Hükmün Açıklanmasının Geri Bırakılmasına karar verilmesini talep eden sanığa dava konusu eşyanın gümrüklenmiş değeri olan 4.295,00 TL'nin kamu zararı olarak bildirildiği ve sanığın taksitlendirme talebine ilişkin değerlendirme yapılmadığı anlaşılmakla; dava konusu eşyanın “ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler” toplam tutarı olan 1.545,00 TL miktarın kamu zararı olduğunun sanığa bildirilmesi ve sonucuna göre, gerektiğinde 5271 sayılı CMK'nun 231/9. madde ve fıkrası da gözetilerek bir karar verilmesi gerekirken, taksitlendirme talebi hususunda bir değerlendirme de yapılmaksızın “kamu zararının giderilmediği” şeklindeki hatalı ve başka gerekçe de gösterilmeden Hükmün Açıklanmasının Geri Bırakılmasına yer olmadığına karar verilmesi,
+2. Gün adli para cezasının paraya çevrilmesi sırasında uygulama maddesinin 5237 sayılı TCK'nun 52/2. maddesi yerine TCK'nun 52. maddesinin yazılması suretiyle CMK’nun 232/6. maddesine muhalefet edilmesi,
+3. Suça konu kaçak cep telefonlarının 5607 sayılı Yasanın 13/1. maddesi yollamasıyla TCK'nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerekirken, yazılı şekilde TCK'nun 54. maddesi uyarınca müsaderesine karar verilmesi,
+Yasaya aykırı, katılan ... İdaresi adına Hazine vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten 5320 sayılı Yasanın 8/l. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 03.12.2019 tarihinde oy birliğiyle karar verildi.
