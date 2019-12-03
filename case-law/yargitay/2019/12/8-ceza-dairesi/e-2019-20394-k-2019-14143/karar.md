@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2019/20394 E. , 2019/14143 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ...'ya hakkında 10.07.2013 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 15/1. madde ve fıkrası uyarınca mahkumiyetine dair; ZONGULDAK (Kapatılan) 5. Asliye Ceza Mahkemesinin 12.03.2015 gün ve 2014/855 esas, 2015/350 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Mahkemenin kabul ve uygulamasında bir isabetsizlik görülmediğinden tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine,incelenen dosya kapsamına göre sanığın, yerinde görülmeyen temyiz itirazının reddine, ancak:
+Temel hapis cezası alt sınırdan tayin edildiği halde, aynı gerekçelerle adli para cezasına esas birim gün sayısının alt sınırın üstünde belirlenmesi suretiyle hükümde çelişkiye neden olunması,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususların, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, sanık hakkında 5237 sayılı TCK.nın 245/1. madde ve fıkrası uyarınca hapis cezası yanında hükmolunan adli para cezasına esas alınan 30 günün 25 güne, TCK.nın 62. maddesi uyarınca belirlenen 25 günün 20 güne, 5237 sayılı TCK.nın 52/2. maddesi uyarınca günlüğü 20,00 TL'den hükmolunan 500,00 TL adli para cezasının 400,00 TL'ye indirilmek suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 03.12.2019 gününde oybirliğiyle karar verildi.
