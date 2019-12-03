@@ -1,0 +1,8 @@
+22. Hukuk Dairesi 2016/24582 E. , 2019/22228 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+DAVA TÜRÜ : İŞ (HİZMETLERİN BİRLEŞTİRİLMESİNDEN KAYNAKLANAN)
+
+Yargıtay Büyük Genel Kurulunun dairelerin iş bölümüne ilişkin 30.01.2019 tarihli ve 2019/1 sayılı kararı, 31.01.2019 tarihli ve 30672 sayılı Resmi Gazete'de yayımlanarak 01.02.2019 tarihinde yürürlüğe girmiştir. Danıştay Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair 6723 sayılı Kanun 23.07.2016 tarih ve 29779 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe girmiştir.
+Davacı dava dışı işveren kurum nezdinde 1992 yınını Eylül ayında kaloferci, temizlikçi olarak işe başladığını ve Mayıs 2011 yılında işine son verildiği, arada geçen sürede kesintisiz olarak çalıştığını ancak Sosyal Güvenlik Kurumuna bu çalışmasının bildirilmediğini ileri sürerek hizmet tespiti ile birlikte bir kısım işçilik alacaklarının tahsili için dava açmış, tefik kararı üzerine yargılamaya hizmet tespiti yönünden devam edilerek karar verilmiştir. Yargıtay Büyük Genel Kurulunun anılan kararına göre, hizmet tespiti ve birlikte işçilik hakları istemiyle Sosyal Güvenlik Kurumu Başkanlığı ve işveren hakkında açılan davalar sonucu verilen hüküm ve kararların temyiz incelemesi Yargıtay 21. Hukuk Dairesinin görev alanı içerisine girmektedir.
+SONUÇ: Taraflar arasındaki uyuşmazlığın niteliğine, Yargıtay Büyük Genel Kurulunun anılan kararı ve Danıştay Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair 6723 sayılı Kanun'un 21. maddesine göre dosyanın YARGITAY 21. HUKUK DAİRESİNE GÖNDERİLMESİNE, 03.12.2019 tarihinde oybirliği ile karar verildi.
