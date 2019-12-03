@@ -1,0 +1,23 @@
+22. Hukuk Dairesi 2017/25676 E. , 2019/22201 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili, davacının davalıya ait market iş yerinde kasa ve reyon personeli olarak 11/01/2008 -29/03/2013 tarihleri arasında çalıştığını, iş akdinin işverence haksız şekilde feshedildiğini ileri sürerek, kıdem ve ihbar tazminatı ile bir kısım işçilik ücret alacaklarına hükmedilmesini istemiştir.
+Davalı Cevabının Özeti:
+Davalı, zamanaşımı def’inde bulunarak davanın reddi gerektiğini savunmuştur.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan delillere ve bilirkişi raporuna göre, davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Karar süresi içinde davalı vekili tarafından temyiz edilmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Zamanaşımı, alacak hakkının belli bir süre kullanılmaması yüzünden dava edilebilme niteliğinden yoksun kalmasını ifade eder. Bu tanımdan da anlaşılacağı üzere zamanaşımı, alacak hakkını sona erdirmeyip sadece onu "eksik bir borç" haline dönüştürür ve "alacağın dava edilebilme özelliği"ni ortadan kaldırır.Uygulamada, fazlaya ilişkin hakların saklı tutulması, dava açma tekniği bakımından, tümü ihlal ya da inkâr olunan hakkın ancak bir bölümünün dava edilmesi, diğer bölümüne ait dava ve talep hakkının bazı nedenlerle geleceğe bırakılması anlamına gelir. Yargıtay Hukuk Genel Kurulunca benimsenmiş ilkeye göre, kısmi davada fazlaya ilişkin hakların saklı tutulmuş olması, saklı tutulan kesim için zamanaşımını kesmez, zamanaşımı, alacağın yalnız kısmi dava konusu yapılan miktar için kesilir. Dava konusunun ıslah yoluyla arttırılması durumunda, 1086 sayılı HUMK hükümlerinin uygulandığı dönemde, ıslah dilekçesinin tebliğini izleyen ilk oturuma kadar ya da ilk oturumda yapılan zamanaşımı defi de ıslaha konu alacaklar yönünden hüküm ifade eder. Ancak Hukuk Muhakemeleri Kanunu’nun yürürlüğe girdiği 01.10.2011 tarihinden sonraki uygulamada, 371/2 ve 319. maddeler uyarınca ıslah dilekçesinin davalı tarafa tebliği üzerine iki haftalık süre içinde ıslaha konu kısımlar için zamanaşımı definde bulunulabileceği kabul edilmelidir.
+Somut uyuşmazlıkta, davanın kısmi alacak davası biçiminde açıldığı konusunda bir tereddüt söz konusu değildir. Davacı tarafın 26.06.2015 tarihinde harçlandırarak dosyaya sunduğu ıslah dilekçesi 05.11.2015 tarihli duruşmada davalı vekiline elden tebliğ edilmiş ve ıslaha karşı beyanlarının sunulması için iki haftalık süre verilmiştir. Davalı vekilince 19.11.2015 tarihli dilekçe ile ıslaha yönelik zamanaşımı def’inde bulunulmuştur. Buna göre, süresinde ileri sürülen zamanaşımı def’i dikkate alınarak ıslah tarihine göre 26.06.2010 öncesi fazla çalışma ücret alacağının dava dilekçesi ile istenen tutar hariç olmak üzere zamanaşımına uğradığı gözetilmeden hüküm kurulması hatalı olup, bozmayı gerektirmiştir.
+SONUÇ:
+Temyiz olunan kararın yukarıda yazılı sebeplerden BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 03.12.2019 tarihinde oybirliğiyle karar verildi.
