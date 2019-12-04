@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2019/19120 E. , 2019/14311 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 06.06.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca mahkumiyetine dair; İZMİR 2. Asliye Ceza Mahkemesinin 27.12.2018 gün ve 2018/914 esas, 2018/1274 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafi tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Olay yerinde bulunan 2 adet 9x17 mm çap ve tipinde boş kovanın 6136 sayılı Yasa kapsamında kalan silahtan atıldığına dair dosya içerisinde bulunan ekspertiz raporunda görüş bulunmadığı gözetilerek, Adli Tıp Kurumu, Emniyet Kriminal veya Jandarma Kriminal Laboratuvar Müdürlüğü'nden alınacak raporla söz konusu boş kovanların 6136 sayılı Yasa kapsamında yasak niteliği haiz olup olmadığının tespitinden sonra sanığın hukuki durumunun tayin ve takdiri gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nın 321. maddesi uyarınca BOZULMASINA, 04.12.2019 gününde oybirliğiyle karar verildi.
