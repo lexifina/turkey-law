@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2016/12399 E. , 2019/8730 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri gizleme
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında, yetkilisi olduğu şirkete ait ticari defter ve belgeleri yasal süresi içinde ibraz etmediği iddiasıyla açılan kamu davasında; sanığın “... ben elimdeki tüm belgeleri vergi incelemesi yapan... isimli vergi denetmeni bayana teslim ettim, benden istenen tüm belgeleri ben verdim, teslim etmediğim belge yoktur, bu nedenle suçlamayı kabul etmiyorum, defter ve belgelerim istendiği tarihte ben iş yerimi kapatmıştım, daha sonra ben vergi dairesinden de iş yerinin kapanışını verdim..” şeklindeki savunması karşısında gerçeğin kuşkuya yer bırakmayacak şekilde ortaya çıkarılması ve sanığın suç kastı olup olmadığının tespiti için defterlerin daha önce başka bir vergi incelemesi için istenip istenmediği, istenmişse incelemeden sonra kime teslim edildiğinin ilgili vergi dairesine sorulması, suça konu belgelerin sanık ... tarafından beyanında geçen vergi denetmeni...’a teslim edilmiş olması halinde teslim ettiğine dair tutanak düzenlenip düzenlenmediği sorulmak suretiyle, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ile yazılı şekilde karar verilmesi; Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 04.12.2019 tarihinde oy birliği ile karar verildi.
