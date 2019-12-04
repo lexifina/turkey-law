@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2018/5883 E. , 2019/9513 K.
+
+"İçtihat Metni"Mahkemesi : İstanbul 19. İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalı vekili tarafından istinaf yoluna başvurulması üzerine, İstanbul Bölge Adliye Mahkemesi 34. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+İstanbul Bölge Adliye Mahkemesi 34. Hukuk Dairesince verilen kararın, davalı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davalı şirket vekili tarafından temyiz dilekçesi verilirken nispi temyiz karar harcı ve temyiz başvuru harcı yatırılması gerekirken, maktu temyiz karar harcı yatırılmak suretiyle temyiz harcının eksik tahsil edildiğinden, davalı şirket vekiline temyiz harcının yatırılması için yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilmesi ve çıkartılan muhtıraya rağmen temyiz harcının tamamlanmaması halinde temyiz isteğinin reddi hususunda bir karar verilerek yöntemince tebliğ edildikten sonra, bu karar yönünden temyiz süresi geçtikten sonra, temyizin süresinde yapıldığı sonucuna varıldığı takdirde doğrudan geri gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazın bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 04.12.2019 gününde oybirliğiyle karar verildi.
