@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8678 E. , 2019/11512 K.
+
+"İçtihat Metni" Çekle ilgili karşılıksızdır işlemi yapılmasına sebebiyet verme suçundan ... yetkilisi hakkında yapılan yargılama sırasında; ... 7. İcra Ceza Mahkemesiyle ... 2. İcra Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 7. İcra Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. İcra Ceza Mahkemesinin 28/10/2019 gün ve 2019/83 E. 2019/16 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/12/2019 tarihinde oy birliğiyle karar verildi.
