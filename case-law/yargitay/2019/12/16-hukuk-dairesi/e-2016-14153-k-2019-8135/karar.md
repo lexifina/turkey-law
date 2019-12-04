@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/14153 E. , 2019/8135 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : UYGULAMA KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Uygulama kadastrosu sırasında, ... Mahallesi çalışma alanında ve tapuda Hazine adına kayıtlı bulunan eski 3957 parsel sayılı 11.640,00 metrekare yüzölçümündeki taşınmaz, 430 ada 4 parsel numarasıyla 11.499,38 metrekare yüzölçümlü olarak tespit edilmiştir. Davacı Hazine, uygulama kadastrosu sırasında kendisine ait taşınmazın yüzölçümünün eksildiğini ve eksikliğin davalılar ... ve ...'ye ait yeni 430 ada 3 parsel sayılı taşınmazdan kaynaklandığını öne sürerek dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, sair temyiz itirazları yerinde değildir. Ancak, dava açılmakla tutanak itirazlı hale geldiğine ve kadastro hakimi sicil oluşturmak zorunda olduğuna göre, mahkemece davanın reddine ilişkin kararla birlikte uygulama kadastrosu tespiti gibi taşınmazın tesciline karar verilmesi gerekirken, bu yönün göz ardı edilmesi isabetsiz ise de, bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, hüküm fıkrasının 1. bendinde yer alan “davanın reddine” sözlerinden sonra gelmek üzere “3957 ve 3958 parsel sayılı taşınmazlar arasındaki sınırın uygulama tespiti gibi tapuya tesciline” ibaresinin eklenmesine ve hükmün DÜZELTİLEN bu şekliyle ONANMASINA, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 04.12.2019 gününde oybirliği ile karar verildi.
