@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/12896 E. , 2019/11399 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suçlar : Özel belgede sahtecilik, verileri hukuka aykırı olarak verme veya ele geçirme
+Hükümler : CMK’nın 223/2-e maddesi gereğince beraat
+
+Özel belgede sahtecilik ve verileri hukuka aykırı olarak verme veya ele geçirme suçlarından sanığın beraatine ilişkin hükümler, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkında özel belgede sahtecilik ve verileri hukuka aykırı olarak verme veya ele geçirme suçlarından dava açılmasına ve anılan suçlardan dolayı beraat hükümleri kurulmasına rağmen gerekçeli karar başlığına suçun ismininin resmi belgede sahtecilik yazılması, mahallinde düzeltilmesi olanaklı yazım yanlışı olarak kabul edilip, sanık müdafinin sanığın beraatine dair hükümlerin gerekçesine yönelik temyiz isteminde bulunmadığı ve temyiz isteminin vekalet ücretine ilişkin olduğu tespit edilerek yapılan incelemede:
+Beraat eden ve kendisini vekil ile temsil ettiren sanık yararına, hazine aleyhine, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince maktu vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazı bu itibarla yerinde görüldüğünden, hükümlerin bu nedenle 5320 sayılı Kanun’un 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılama gerektirmeyen bu konuda, aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasına, “Beraat eden sanık yargılamada kendini vekil ile temsil ettirdiğinden, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca Asliye Mahkemelerinde takip edilen davalar için öngörülen 1.500,00 TL maktu vekalet ücretinin hazineden alınarak sanığa verilmesine,” ibarelerinin eklenmesi suretiyle, eleştiri dışında, sair yönleri usul ve kanuna uygun bulunan hükümlerin isteme uygun olarak DÜZELTİLEREK ONANMASINA, 04.12.2019 tarihinde oybirliğiyle karar verildi.
