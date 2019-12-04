@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/27636 E. , 2019/14032 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 43/1, 62, 52/2, 52/4 ve 53. maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+5271 sayılı CMK'nın 253/3. maddesi gereğince hizmet nedeniyle güveni kötüye kullanma suçunun uzlaşmaya tabi olmayan resmi belgede sahtecilik suçu ile birlikte işlendiği ve resmi belgede sahtecilikten kurulan hükmün, Dairemizin 05/11/2013 tarihli kararı ile onandığı anlaşılmakla, uzlaşma kapsamında olmayacağı belirlenerek yapılan incelemede;
+Sanığın Milas Sosyal Yardımlaşma ve Dayanışma Vakfında sözleşmeli personel olduğu, sanığın vakıftaki görevinin vakfın muhasebeciliğini yapmak ve yardım çeklerini düzenlemek olup vakfın müdürü ...'ın göreve başlamasından önce de düzenlenen yardım çeklerini imza ve tahsile yetkili olduğu, vakıf müdürü ...'ın göreve başlamasıyla sanığın imza yetkisinin kaldırıldığı, ilgili vakıf çeklerinin iki imza içermesinin gerektiği, sanığın yardım çeklerine vakıf müdürünün kaşesini bastığı üzerine kendi imzası ile çekte bulunması gereken ikinci imza için ikinci personel yerine sahte imzaları atarak Milas Vakıfbank ve Ziraat Bankası Şubelerinden dava konusu çeklere ilişkin Vakıf Karar Defterine ve Yevmiye Defterine kaydetmeksizin vakıf hesabından 79.459,73 TL'lik haksız menfaat elde ettiği, sanığın müsnet suçlamayı kabul ettiği miktara ilişkin olarak 25.650,00 TL ödeme yaptığı, kalan kısmına ilişkin eylemleri kabul etmediği şeklinde gerçekleşen eyleminin hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğuna dair mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafiinin temyiz itirazlarının reddi ile hükmün ONANMASINA, 04/12/2019 tarihinde oybirliği ile karar verildi.
