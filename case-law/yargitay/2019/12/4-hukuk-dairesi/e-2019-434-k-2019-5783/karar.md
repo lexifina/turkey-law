@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2019/434 E. , 2019/5783 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalılar ... ve ... aleyhine 07/08/2009 gününde verilen dilekçe ile haksız eylem nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 09/10/2017 günlü kararın Yargıtayca incelenmesi davalılar vekili tarafından süresi içinde istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Hukuk Usulü Muhakemeleri Kanunu'nun 5236 sayılı Kanun ile eklenen ek 4. madde gereğince HUMK’nun 427. maddesi uyarınca temyize konu bölümünün 2.270,00 TL’yi geçmemesi durumunda karar kesindir. Somut olayda temyize konu olan tutar, bu düzeye ulaşmadığından davalılar vekilinin temyiz inceleme isteğinin reddine ve peşin alınan harcın istek halinde geri verilmesine 04/12/2019 gününde oy birliğiyle karar verildi.
