@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2019/12719 E. , 2019/14134 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK 155/2, 53, 52/2. maddeleri uyarınca mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanık ... ve Nihat’ın, katılan ... ile iletişime geçerek araç kiralamak istedikleri, suça konu kamyonetin, sanık ...’ın kiracı, sanık ...’ın kefili olduğu araç kiralama sözleşmesiyle altı aylığına kiralanarak sağlam bir şekilde teslim edildiği, kiralama işleminin ertesi günü aracın Konya’ya götürüldüğü, orada aracın motor ve şasesinin söküldüğü, katılanın aracı polis marifetiyle parçalanmış vaziyette ve kullanılamaz halde teslim aldığı bu suretle TCK’nın 155/2. maddesinde yer alan hizmet nedeniyle güveni kötüye kullanma suçunun işlendiği iddia edilen olayda; sanıklar aracı teslim aldıktan bir gün sonra aracı Konya’ya götürerek parçalattıkları, aracı teslim aldıkları anda kiralama amaçlarının bulunmadığı, başından beri dolandırma kastıyla hareket ettikleri, eylemin bu haliyle TCK’nın 157/1. maddesinde yer alan dolandırıcılık suçuna temas etmesi nedeniyle; hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK’nın 253. ve 254. madde fıkraları gereğince uzlaştırma işlemleri için gereği yapılarak sonucuna göre sanığın hukuki durumunun takdir ve tayini zorunluluğu,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 04/12/2019 tarihinde oybirliğiyle karar verildi..
