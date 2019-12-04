@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2018/3357 E. , 2019/11412 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 62, 50/4-1.a, 52/2-4. maddeleri gereğince
+mahkûmiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü saat 10.45 sıralarında katılan ...'in idaresindeki kamyonet ile meskun mahal dışında, bölünmüş, tek yönlü, 7 metre genişliğinde, asfalt kaplama, eğimsiz yol üzerinde bulunan tehlikeli virajda, açık havada, kuru zeminde, gündüz vakti seyri sırasında olay mahalli sağa viraja geldiğinde, karşı istikametten şerit ihlali yaparak kendi yol bölümünde seyrederek gelmekte olan sanık ...'in kullandığı kamyoneti görüp, frenli vaziyette sola yönelerek, bu kamyonetle yolun sol platformunda çarpışmaları sonucu ...'in ölümü, ...'in nitelikli şekilde, katılan ve sanık sürücünün ise basit tıbbi müdahale ile giderilir şekilde yaralanması ile neticelenen olayda, sanığın asli kusurlu olduğuna ilişkin mahkeme kabulü yerinde görülmekle yapılan incelemede;
+Taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1 ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK'nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen cezanın alt ve üst sınırları arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken; sanığın asli kusurlu olarak, bir kişinin ölümüne ve iki kişinin yaralanmasına sebebiyet verdiği somut olayda, taksirinin yoğunluğu ve meydana gelen zararın ağırlığı gözetilerek, alt sınırdan daha fazla uzaklaşılıp, hak ve nasafete uygun bir ceza tayini yerine, teşdidin derecesinde yanılgıya düşülerek eksik ceza tayini, aleyhe temyiz bulunmadığından bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin, eksik incelemeye, kusura ve teşdiden hüküm kurulmasına ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 04/12/2019 tarihinde oybirliğiyle karar verildi.
