@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/13455 E. , 2019/8106 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... Köyü çalışma alanında bulunan 121 ada 52 parsel sayılı 4500 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle Ali Kekliktepe adına, 121 ada 157 parsel sayılı 1036000 metrekare yüzölçümündeki taşınmaz ise, devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu belirtilerek ham toprak vasfıyla Hazine adına tespit ve 17.01.1995 gününde tescil edilmiş, 121 ada 157 parsel sayılı taşınmaz daha sonra mera vasfıyla sınırlandırılarak özel siciline kaydedilmiştir. Davacı ..., satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak, elatmanın önlenmesi ve tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davacının tapu iptali ve tescil talebinin hak düşürücü sürenin geçmiş olması nedeniyle reddine, davacının elatmanın önlenmesi davasının ise, davalının 121 ada 52 parsel sayılı taşınmaza herhangi bir müdahalesinin bulunmadığı anlaşıldığından reddine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 04.12.2019 gününde oybirliği ile karar verildi.
