@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2016/13860 E. , 2019/8151 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... Köyü çalışma alanında bulunan 101 ada 603 parsel sayılı 654,53 metrekare yüzölçümündeki taşınmaz, devletin hüküm ve tasarrufu altında bulunan ve tarım alanına dönüştürülmesi mümkün olan yerlerden olduğu belirtilerek, ham toprak vasfıyla davalı Hazine adına tespit ve tescil edilmiştir. Davacı ..., miras yoluyla gelen hakka dayanarak tapu iptali ve adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın davalı Hazine adına olan tapu kaydının iptali ile davacı adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Mahkemece, çekişmeli taşınmazın davacıya babasından miras yoluyla kaldığı gerekçesiyle yazılı olduğu şekilde hüküm kurulmuş ise de, varılan sonuç dosya kapsamına uygun bulunmamaktadır. Ziraatçi bilirkişi tarafından hazırlanan raporda, taşınmaz üzerinde 20-25 yaşlarında meşe ağaçlarının ve yer yer büyük kayaların bulunduğu belirtilmiş olup, dosyadaki fotoğrafların da bu durumu teyit ettiği görülmüş ve keşifte dinlenen mahalli bilirkişi ve tanıklar taşınmazın 20-30 yıldan beri kullanılmadığını ifade etmişlerdir. Bu duruma göre, çekişmeli taşınmazda zilyetlikle iktisap koşullarının davacı lehine gerçekleşmediği anlaşılmaktadır.
+Hal böyle olunca; mahkemece davanın reddine karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsiz olup, davalı Hazine vekilinin temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 04.12.2019 gününde oybirliğiyle karar verildi.
