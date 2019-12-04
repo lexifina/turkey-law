@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2019/6099 E. , 2019/15366 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık, mala zarar verme suçundan verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü;
+UYAP'tan alınan güneşin doğuş-batış çizelgesine göre suç tarihi olan 19/11/2011 de kış saati uygulaması ile birlikte güneşin 06.43'de doğduğu, 16.52'de battığı, 5237 sayılı TCK'nın 6/1-e maddesi uyarınca saat 17:52’den sonraki zaman diliminin gece vakti olduğu, somut olayımızda suç saatinin 21.00 olduğu, suçun gece vakti işlendiğinin anlaşılması karşısında, sanık hakkında 5237 sayılı TCK'nın 143. maddesinin uygulanmaması suretiyle eksik ceza tayini,aleyhe temyiz bulunmadığından, Anayasa Mahkemesinin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, Adli sicil kaydında bulunan Kadıköy 5 Asliye Ceza Mahkemesi 2005/453 Esas 2006/926 Karar 10/01/2012 yerine getirme tarihi 17/03/2007 kesinleşme tarihi 3 yıl hapis cezasına ilişkin ilam, tekerrüre esas olmasına rağmen sanık hakkında TCK'nın 58. maddesinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...’un temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiriler dışında, usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 04/12/2019 tarihinde oy birliğiyle karar verildi.
