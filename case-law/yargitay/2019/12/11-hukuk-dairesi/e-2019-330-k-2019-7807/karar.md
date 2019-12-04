@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2019/330 E. , 2019/7807 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA BÖLGE ADLİYE MAHKEMESİ 21. HUKUK DAİRESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Kırşehir 2. Asliye Hukuk Mahkemesince verilen 16/01/2018 tarih ve 2017/19 E. - 2018/12 K. sayılı kararın davacı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin esastan reddine dair Ankara Bölge Adliye Mahkemesi 21. Hukuk Dairesi'nce verilen 25/10/2018 tarih ve 2018/1482 E. - 2018/1152 K. sayılı kararın Yargıtay'ca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davacının davalı şirketin ortağı iken 100 pay değerindeki hissesini Ankara 36. Noterliği’nin 21.08.2015 tarih 014422 yevmiye numaralı hisse devir sözleşmesi ile davalı ...’ya devrettiğini, hisse devrinin ticaret sicilinde yayımlanmadığını, bu nedenle davacının halen davalı şirketin ortağı olarak göründüğünü ve borçlarından sorumlu tutulduğunu ileri sürerek davacının davalı şirket ortaklığından ayrıldığının tesciline karar verilmesini istemiştir.
+Davalılar davaya cevap vermemiştir.
+Mahkemece iddia, savunma ve dosya kapsamına göre, davacı vekilince şirket pay devrine ilişkin devir sözleşmesi sunulduğu halde genel kurul kararının sunulmadığı, ticaret sicil kayıtlarında da böyle bir karara rastlanılmadığı, davacı vekilinin talebinin tescile ilişkin olduğu, limited şirketlerde pay devri için genel kurul kararı alındığında devir işleminin tescili için şirket müdürü tarafından 30 gün içinde ticaret siciline başvurulmaması halinde ayrılan ortağın tescil için ticaret siciline başvurma hakkı bulunduğu, davacının ticaret siciline başvurarak tescil yaptırması mümkün iken dava açmakta hukuki yararının bulunmadığı gerekçesiyle davanın usulden reddine karar verilmiştir.
+Kararı, davacı vekili istinaf etmiştir.
+Ankara Bölge Adliye Mahkemesince tüm dosya kapsamına göre, davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kuralları gözetildiğinde İlk Derece Mahkemesince verilen kararda bir isabetsizlik olmadığının anlaşılmasına göre yapılan istinaf başvurusunun HMK'nın 353/b-1 maddesi uyarınca Bölge Adliye Mahkemesince esastan reddine ilişkin kararın usul ve yasaya uygun olduğu kanısına varıldığından Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının Bölge Adliye Mahkemesine gönderilmesine, aşağıda yazılı bakiye 8,50 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 04/12/2019 tarihinde kesin olarak oybirliğiyle karar verildi.
