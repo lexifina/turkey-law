@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2018/2611 E. , 2019/7792 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Ankara 3. Fikri ve Sınaî Haklar Hukuk Mahkemesi'nce verilen 29/09/2015 gün ve 2014/212 - 2015/282 sayılı kararı onayan Daire'nin 10/01/2018 gün ve 2016/5799 - 2018/171 sayılı kararı aleyhinde davalı şirket vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin "turuncu hesap+şekil" ibaresinin marka olarak tescili için TPMK’ye başvuruda bulunduğunu, başvurunun 2011/08818 kod numarasını aldığını, davalı şirketin başvuruya 2006/40354, 2009/17289, 2009/36384 kod numaralı "turuncu 24 kredisi", "denizbank turuncu mobil", "denizbank turuncu çek+şekil" ibareli markalara benzer olduğu gerekçesiyle yaptığı itiraz üzerine TPMK'nin başvuruyu 2006/40354 sayılı marka ile benzer bularak 36.sınıftaki "finansal ve parasal hizmetler" yönünden kısmen reddettiğini, ret kararına itirazda bulunduklarını ve itirazlarının da TPMK YİDK kararı ile reddedildiğini, müvekkilinin başvurusu ile davalının markaları arasında benzerlik ve karıştırma ihtimalinin bulunmadığını, benzer bir başvuru ve aynı yönde tesis edilen YİDK kararının Ankara 2.Fikri ve Sınai Haklar Hukuk Mahkemesinin 2012/52 E, 2013/24 K. sayılı kararıyla iptal edildiğini, bu kararın kesinleşmesinin beklenmesi gerektiğini ileri sürerek TPMK YİDK kararının iptaline, marka başvurularının tesciline karar verilmesini talep ve dava etmiştir.
+Davalılar davanın reddini savunmuştur.
+Mahkemece iddia, savunma ve tüm dosya kapsamına göre davanın kabulüne dair verilen karar davalılar vekillerinin temyizi üzerine Dairemizce onanmıştır.
+Davalı şirket vekili bu kez karar düzeltme talebinde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı şirket vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı şirket vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 17,70 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 389,49 TL para cezasının karar düzeltilmesini isteyen davalı şirketten alınarak Hazine'ye gelir kaydedilmesine, 04/12/2019 tarihinde oybirliğiyle karar verildi.
