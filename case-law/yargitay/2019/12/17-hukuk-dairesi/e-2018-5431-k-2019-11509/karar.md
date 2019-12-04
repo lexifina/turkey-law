@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2018/5431 E. , 2019/11509 K.
+
+"İçtihat Metni"Asıl ve birleşen davada davacı ..., asıl ve birleşen davada davalı ... ile birleşen davada davalı ... aralarındaki dava hakkında Ankara 11. Asliye Hukuk Mahkemesinden verilen 29/04/2015 gün ve 2013/286-2015/184 sayılı hükmün Dairenin 29/01/2018 gün ve 2015/10046-2018/349 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde asıl ve birleşen davada davacı ... ile birleşen davada davalı ... ve asıl ve birleşen davada davalı ... vekilleri tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 384,00 TL para cezasının asıl ve birleşen davada davacı ...'den alınarak Hazineye gelir kaydettirilmesine aynı Yasanın 442. maddesi uyarınca 384,00 TL para cezasının asıl ve birleşen davada davalı ... ve birleşen davada davalı ...'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 17,70'er TL kalan red harçlarının karar düzeltme isteyen asıl ve birleşen davada davacı ... ile birleşen davada davalı ... ve asıl ve birleşen davada davalı ...'dan alınmasına, 04/12/2019 tarihinde oybirliğiyle karar verildi.
