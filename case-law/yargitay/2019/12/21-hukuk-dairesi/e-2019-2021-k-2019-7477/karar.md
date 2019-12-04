@@ -1,0 +1,8 @@
+21. Hukuk Dairesi 2019/2021 E. , 2019/7477 K.
+
+"İçtihat Metni"MAHKEMESİ: Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+TÜRK MİLLETİ ADINA
+
+K A R A R
+Taraf vekillerinin temyiz itirazlarının incelenmesinde, Bölge Adliye Mahkemesince verilen kararlar için kesinlik sınırının karar tarihi itibariyle 58.800,00TL olduğu; Ölümlü iş kazası nedeniyle davacılar vekili, davacılardan eş için 182.751,74TL maddi 50.000,00TL manevi, çocuk ... için 45.681,24TL maddi 10.000,00TL manevi, çocuk ... için 18.520,83TL maddi 10.000TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.Mahkemece verilen 18/04/2018 tarihli kararda, davacılardan eş için 182.751,74TL maddi 15.000,00TL manevi, çocuk ... için 45.681,24TL maddi 10.000,00TL manevi, çocuk ... için 18.520,83TL maddi 10.000TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsiline, fazlaya ilişkin istemin reddine karar verilmiştir.... Bölge Adliye Mahkemesi 8. Hukuk Dairesince verilen 10/01/2019 tarihli kararda, davacılar vekilinin, istinaf başvurusunun esastan reddine dair hüküm tesis edilmiştir.
+Karar ilamının, davacılar vekilince temyize getirildiği dikkate alındığında, hükmedilen maddi ve manevi tazminat miktarlarlarının temyiz sınırının altında kaldığı açıktır.O halde Bölge Adliye Mahkemesi kararının maddi ve manevi tazminat yönünden temyiz kabiliyeti olmayıp, davacı yönünden temyiz itirazlarının 6100 sayılı HMK.'nın 362/1-a maddesi uyarınca KESİNLİKTEN REDDİNE, dosyanın ilk derece Mahkemesine gönderilmesine, temyiz harcının istek halinde temyiz eden davacılara iadesine, 04/12/2019 gününde oybirliğiyle karar verildi.
