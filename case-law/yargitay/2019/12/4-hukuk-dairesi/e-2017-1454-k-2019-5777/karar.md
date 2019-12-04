@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2017/1454 E. , 2019/5777 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı İZSU Genel Müdürlüğü aleyhine 30/09/2014 gününde verilen dilekçe ile haksız eylem nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 08/12/2015 günlü kararın Yargıtayca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, tacirler arası haksız fiil nedeniyle maddi tazminat istemine ilişkindir. Mahkemece, istemin kabulüne karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Davacı vekili, davalı tarafından içme suyu şebeke hattında yapılan kazı çalışması sırasında müvekkil şirkete ait kablolara zarar verildiğini belirterek uğranılan zararın giderilmesi isteminde bulunmuştur.
+Davalı ise, davanın reddedilmesi gerektiğini savunmuştur.
+Mahkemece, alınan bilirkişi raporu benimsenerek istemin kabulüne karar verilmiştir.
+6102 sayılı Türk Ticaret Kanunu'nun 4. maddesine göre, bir davanın ticari dava olabilmesi için uyuşmazlığın her iki tarafının da tacir olması ve ticari işletmeleriyle ilgili hususlardan doğmuş bulunması veya anılan Kanun maddesinde sayılan mutlak ticari davalardan olması gerekli ve yeterlidir. Aynı Kanun’un 5/2. maddesinde ticari davaların, ayrı Asliye Ticaret Mahkemesi olan yerlerde o yerdeki Asliye Ticaret Mahkemesinde görüleceği hükme bağlanmış, maddenin 3. fıkrasında; Asliye Ticaret Mahkemesi ile Asliye Hukuk Mahkemesi arasındaki ilişki görev ilişkisi olarak belirlenmiştir.
+Eldeki dosyada; taraflar tacir olup; davalı tarafından yapılan kazı çalışması sırasında dava konusu zararın gerçekleştiği iddia olunmuştur. Bu eylem her iki tarafın ticari işletmeleriyle ilgilidir. Tarafları da tacir olan uyuşmazlığın ticari dava olarak Asliye Ticaret Mahkemesinde görülüp çözülmesi gerekmektedir.
+Görev sorunu, kamu düzenine ilişkin olup açıkça veya hiç ileri sürülmese bile yargılamanın her aşamasında mahkemelerce kendiliğinden gözetilir. Açıklanan nedenle ve İzmir'de müstakil Asliye Ticaret Mahkemesi bulunduğundan mahkemece, davanın görevsizlik nedeniyle usulden reddine karar verilmesi gerekirken bu yön üzerinde durulmadan işin esasının incelenmesi doğru olmadığından kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının bu aşamada incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 04/12/2019 gününde oy birliğiyle karar verildi.
