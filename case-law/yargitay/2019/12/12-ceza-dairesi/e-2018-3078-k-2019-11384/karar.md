@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2018/3078 E. , 2019/11384 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Sanık ... hakkında TCK’nın 85/1, 62 maddeleri gereğince mahkumiyet,
+Sanıklar ..., ..., ... hakkında TCK’nın 85/1, 62, 51/1-3-7-8 maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanıkların mahkumiyetine ilişkin hüküm, sanıklar müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, sanıklar müdafinin ve katılanlar vekilinin sair temyiz itirazlarının reddine, ancak;
+Olay tarihinde, sanık ...’a ait yıkama ve boyama tekstil firmasında çocuk işçi olarak çalışan ...’ın çalıştığı esnada,santfirüj makinasına çarşaf koyup makinanın kapağını kapatıp makinayı çalıştırdığında makinanın dengesiz çalıştığını farketmesi üzerine, makinayı durdurmak için frene basıp makine tam durmadan kapağı açmak istediği esnada sağ elinin kayıp makinanın içine sıkışması ve makinanın çekmesi neticesinde çocuk işçinin hayatını kaybetmesi ile sonuçlanan olayda; suç tarihinde Ağır ve Tehlikeli İşler Yönetmeliği yürürlükte olmayıp İşyeri Tehlike Sınıfları Tebliğine göre olayın meydana geldiği tekstil ürünlerinin yıkanmasına ilişkin işyerinin tehlikeli sınıfta yer aldığı, Çocuk ve Genç İşçilerin Çalıştırılması Usul ve Esasları Hakkındaki Yönetmelikte genç işçilerin çalıştırılacağı iş kolları belirtilmiş olup, bu işler arasında tekstil yıkama, boyama işlerinin bulunmadığı, bu mevzuat hükümleri kapsamında, henüz 16 yaşını bitirmemiş çocuk işçi sınıfında olan ölenin yasak olmasına rağmen tehlikeli işler kapsamında yer alan bir işte çalışmasına göz yuman ve yeterli denetim ve kontrol mekanizması oluşturmayan sanıkların eyleminde bilinçli taksirin koşullarının oluştuğu ve tayin olunan cezasında TCK'nın 22/3. maddesi uyarınca arttırılması gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 04.12.2019 tarihinde oybirliğiyle karar verildi.
