@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2015/28423 E. , 2019/38210 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Kanuna muhalefet
+HÜKÜM : Sanıklar ... ve ... haklarında beraat, diğer sanıklar haklarında hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanıklar hakkında teşekkül halinde kaçakçılık suçundan açılan kamu davasında, eylemlerinin 4926 sayılı Yasanın 5/3. maddesinde yer alan toplu kaçakçılık suçunu oluşturduğu gözetilerek yapılan incelemede;
+Sanıklara isnat edilen suç için eylem tarihinde yürürlükte bulunan 4926 sayılı Yasanın 3/a-2 delaletiyle aynı Kanunun 4/a-2. maddesinde tazmini para cezası; suç tarihinden sonra 31.03.2007 tarihinde yürürlüğe giren 5607 sayılı Yasanın 3/1. maddesinde 1 yıldan beş yıla kadar hapis ve onbin günü kadar adli para cezası olarak öngörülmesi karşısında, sanıklar lehine olan Yasanın 4926 sayılı Yasa olması nedeniyle olayda uygulanması gerekeceğinden suç tarihinde yürürlükte bulunan 5237 sayılı TCK'nun 66/l-e ve 67/4. maddelerinde öngörülen uzatılmış zamanaşımının 12 yıl olduğu, suçun 04.12.2006 ve 10.10.2006 tarihlerinde işlendiği, suç tarihlerinden itibaren uzatılmış dava zamanaşımının temyiz inceleme gününde tamamlanmış bulunduğu anlaşıldığından, sanıklar hakkındaki hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi gereğince BOZULMASINA, anılan maddeler ve 5271 sayılı CMK'nun 223/8. maddesi gereğince kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, suça konu birleşen dosyada ele geçen eşyaların 5607 sayılı Yasanın 13/1. maddesi delaletiyle TCK'nun 54/4. maddesi gereğince müsaderesine, 04.12.2019 tarihinde oy birliğiyle karar verildi.
