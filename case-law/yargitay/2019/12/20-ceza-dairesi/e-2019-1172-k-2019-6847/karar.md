@@ -1,0 +1,20 @@
+20. Ceza Dairesi 2019/1172 E. , 2019/6847 K.
+
+"İçtihat Metni"
+Yüksek Adalet Bakanlığı'nın, kullanmak için uyuşturucu madde bulundurma suçundan sanık ... hakkında İstanbul Anadolu (Kapatılan) 12. Sulh Ceza Mahkemesince 13/05/2014 tarihinde verilen 2010/2587 esas ve 2012/3604 sayılı kamu davasının düşmesine ilişkin ek kararın kanun yararına bozulması istemi üzerine, Yargıtay Cumhuriyet Başsavcılığı’nca 03/05/2019 tarihli ihbar yazısı ekinde dosyanın Dairemize gönderildiği anlaşıldı.
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+A-)Konuyla İlgili Bilgiler:
+İncelenen dosyadan;
+1)Sanık hakkında açılan kamu davasında yapılan yargılama sonucunda (Kapatılan) Ümraniye 1. Sulh Ceza Mahkemesinin 15/10/2012 tarihli, 2010/2587 esas ve 2012/3604 sayılı kararı ile 5237 sayılı TCK’nın 191/1, 62/1 ve 50/1-a maddeleri uyarınca 6.000,00TL adli para cezası ile cezalandırılmasına ve ayrıca aynı kanunun 191/2. maddesi uyarınca 1 yıl süre ile denetimli serbestlik tedbiri uygulanmasına karar verildiği, kararın 22/10/2012 tarihinde temyiz edilmeden kesinleştiği,
+3)Üsküdar Denetimli Serbestlik Müdürlüğünce, tedbirin infazının tamamlandığının bildirilmesi üzerine, kanun yararına bozma istemine konu İstanbul Anadolu (Kapatılan) 12. Sulh Ceza Mahkemesinin 13/05/2014 tarihli, 2010/2587 esas ve 2012/3604 sayılı ek kararı ile davanın düşürülmesine karar verildiği, kararın kanun yoluna gidilmeden kesinleştiği,
+Anlaşılmıştır.
+B-)Kanun Yararına Bozma İstemi:
+Kanun yararına bozma talebi ve ihbar yazısında,
+“Kullanmak için uyuşturucu madde bulundurmak suçundan sanık ...'nın, 5237 sayılı Türk Ceza Kanunu'nun 191/1, 62 ve 52/2. maddeleri gereğince 6.000,00 Türk lirası adlî para cezası ile cezalandırılmasına, aynı Kanun'un 191/6. maddeleri gereğince denetimli serbestlik tedbiri uygulanmasına, sanığın denetimli serbestlik tedbirinin gereklerine uymaması hâlinde cezasının infazına dair (Kapatılan) Ümraniye 1. Sulh Ceza Mahkemesinin 15/10/2012 tarihli ve 2010/2587 esas, 2012/3604 sayılı kararının infazını müteakip hükümlünün denetimli serbestlik tedbirine uyduğunun anlaşılması sebebiyle açılan kamu davasının düşürülmesine ilişkin İstanbul Anadolu (Kapatılan) 12. Sulh Ceza Mahkemesinin 13/05/2014 tarihli ve 2010/2587 esas, 2012/3604 sayılı ek kararını kapsayan dosya incelendi.
+5237 sayılı Türk Ceza Kanunu’nun 191/7. maddesi uyarınca, sanığın tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranması hâlinde mahkûm olduğu cezanın infaz edilmiş sayılacağı ve Cumhuriyet savcılığınca sadece yerine getirme fişi tanzim edilmesi gerektiği gözetilmeden, sanığın tedavi ve denetimli serbestlik tedbirine uyduğundan bahisle kamu davasının düşürülmesine karar verilmesinde isabet görülmemiştir.” denilerek 5271 Sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca İstanbul Anadolu (Kapatılan) 12. Sulh Ceza Mahkemesinin 13/05/2014 tarihli ve 2010/2587 esas, 2012/3604 sayılı ek kararının bozulması istenilmiştir.
+C-)Konunun Değerlendirilmesi ve Karar :
+Yapılan incelemede;
+5237 sayılı Kanun’un 191/1. maddesi gereğince adli para cezasıyla birlikte aynı Kanun’un 191/2.maddesi gereğince denetimli serbestlik tedbirine hükmedilen sanık hakkında Kanun’un 191/7. maddesi uyarınca, sanığın denetimli serbestlik tedbirinin gereklerine uygun davranması halinde mahkum olduğu cezanın infaz edilmiş sayılacağı ve Cumhuriyet savcılığınca sadece yerine getirme fişi düzenlenmesi gerektiği gözetilmeden, sanığın denetimli serbestlik tedbirine uyduğu gerekçesiyle kamu davasının düşürülmesine karar verilmesi,
+Kanuna aykırı olup, kanun yararına bozma istemi yerinde görüldüğünden; İstanbul Anadolu (Kapatılan) 12. Sulh Ceza Mahkemesinin 13/05/2014 tarihli ve 2010/2587 esas, 2012/3604 sayılı ek kararının 5271 sayılı CMK'nın 309. maddesinin 3. fıkrası gereğince kanun yararına BOZULMASINA, aynı Kanun'un 309. maddesinin 4. fıkrasının (a) bendi uyarınca gerekli işlemin yapılması için, dosyanın Adalet Bakanlığı'na iletilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na gönderilmesine,
+04/12/2019 tarihinde oy birliğiyle karar verildi.
