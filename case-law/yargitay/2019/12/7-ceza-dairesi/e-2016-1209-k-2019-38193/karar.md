@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2016/1209 E. , 2019/38193 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 Sayılı Kanuna Muhalefet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında hükmün açıklanmasının geri bırakılmasına ilişkin 2011/64 esas, 2011/181 karar sayılı hükmün 02/05/2011 tarihinde kesinleştiği, ikinci suçun hükmün açıklanmasının geri bırakılmasına ilişkin hükmün kesinleşmesinden önce 28/04/2011 tarihinde işlendiği ve deneme süresi içinde işlenmediği gözetilerek yapılan incelemede;
+Suç tarihi ve ele geçen eşyanın niteliği nazara alındığında, sanığın eyleminin 4733 sayılı Yasaya muhalefet suçu kapsamında kaldığı, bu suçtan doğrudan zarar görenin ise Tütün ve Alkol Piyasası Düzenleme Kurumu olduğu, bu anlamda hükmün açıklanmasının geri bırakılmasına ilişkin 31/03/2011 tarihli karara yönelik davadan haberdar olmayan TAPDK'nun itiraz hakkının bulunduğu ve anılan kuruma tebligat yapılmadan kararın kesinleştirildiği, bu nedenle sanık hakkında denetim süresinin henüz başlamadığı anlaşılmakla, kesinleşmemiş karara dayanılarak Edremit 2. Asliye Ceza Mahkemesince sanık hakkında açıklanması geri bırakılan hükmün açıklanmasına karar verilerek yazılı şekilde hüküm tesisi mümkün değil ise de,
+Zamanaşımını kesen son işlem olan sanık ...'ın savunmasının alındığı 31.03.2011 tarihinden sonra zamanaşımını kesen başkaca bir işlem yapılmadığından temyiz inceleme gününde 5237 sayılı TCK’nun 66/1-e maddesinde öngörülen 8 yıllık asli zamanaşımı süresi tamamlanmış olmakla sanığın temyiz itirazları yerinde görülerek hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, 5271 sayılı CMK’nun 223/8. maddeleri uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, dava konusu kaçak eşyanın 5607 sayılı Kanunun 13/1. maddesi yollamasıyla TCK’nun 54/4. maddesi uyarınca MÜSADERESİNE, 04.12.2019 tarihinde oy birliğiyle karar verildi.
