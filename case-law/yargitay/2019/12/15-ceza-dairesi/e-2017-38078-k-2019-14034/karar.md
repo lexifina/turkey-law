@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/38078 E. , 2019/14034 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK’nın 155/2, 62/1, 52/2, 53/1, 58/6. maddeleri uyarınca mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Oto alım satım işleri ile uğraşan sanığın, aracı almak için talepte bulunan katılan ... ile araç maliki müşteki Emre'yi bir araya getirdiği, tarafların araç alım satımı konusunda 13.500 TL’ye anlaştıkları, Emre'nin 6.000 TL’sini peşin aldığı, suç tarihinde katılan, müşteki ve sanığın aracın devrini gerçekleştirmek için Muğla’ya geldikleri, noterde devir işlemlerinin gerçekleştirileceği sırada aracın 500 TL trafik vergi borcunun olduğunun anlaşılması üzerine sanık ile katılan ...'in oğlu olan Barış’ın vergi borcunu ödemek amacıyla noterden ayrıldıkları, sanığın geriye kalan satım bedelini istemesi nedeniyle Barış’ın kalan parayı sanığa ödediği ancak sanığın devir işlemlerinin yapılacağı notere bir daha gitmeyerek yüklenen suçu işlediği iddia edilen olayda; eylemin sûbutu halinde TCK’nın 157/1. maddesinde düzenlenen dolandırıcılık suçunu oluşturacağı, bu suçun da hükümden sonra 02/12/2016 tarih ve 29906 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253 ve 254. maddeleri gereğince uzlaştırmaya tabi olduğu anlaşılmakla, uzlaştırma işlemleri için gereği yapılarak sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 04/12/2019 tarihinde oybirliğiyle karar verildi.
