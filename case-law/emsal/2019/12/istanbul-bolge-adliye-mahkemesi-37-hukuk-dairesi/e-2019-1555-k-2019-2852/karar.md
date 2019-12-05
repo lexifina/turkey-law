@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+37. HUKUK DAİRESİ
+DOSYA NO: 2019/1555
+KARAR NO : 2019/2852
+KARAR TARİHİ: 05/12/2019
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL ANADOLU 4. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 15/03/2019
+NUMARASI : 2017/497 2019/312
+DAVA: Sıra Cetveline İtiraz (İcra Yoluyla Takipten Kaynaklanan Sıra Cetveline İtiraz)
+Taraflar arasında görülen davada Beykoz 1. Asliye Hukuk ile İstanbul Anadolu 4. Asliye Ticaret Mahkemelerinin ayrı ayrı görevsizlik kararı vermesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R Beykoz 1. Asliye Hukuk Mahkemesince; davanın niteliği itibariyle sadece sıraya değil, alacağın esasına ve muvazaa idiasına ilişkin itirazlar olup, İİK 142 maddesindeki cetvele itiraz değil, aynı yasanın 235 maddesindeki itiraz durumu olup bu tür davalara ticaret mahkemelerinin bakması gerektiği, Beykoz Mahkemelerinin ticari dava yönünden İstanbul Anadolu Asliye Ticaret Mahkemesine bağlı olup Beykoz' da Asliye Ticaret Mahkemesi bulunmadığı cihetle HSYK' nun 24/03/2005 gün ve 188 sayılı kararı dikkate alınarak dava dilekçesinin görev yönünden reddine, mahkememizin görevsizliğine, dosyanın görevli ve yetkili İstanbul Anadolu Nöbetçi Asliye Ticaret Mahkemesine gönderilmesi gerekçesiyle görevsizliğine karar verilmiştir. İstanbul Anadolu 4. Asliye Ticaret Mahkemesince ; Dava, muvazaa nedenine dayalı sıra cetvelinin iptali istemine ilişkindir. İİK'nın 142/1. maddesinde "Cetvel suretinin tebliğinden yedi gün içinde her alacaklı takibin icra edildiği mahal mahkemesinde alakadarlar aleyhine dava etmek suretiyle cetvel mündericatına itiraz edebilir." hükmü düzenlenmiştir. Bu hükümde belirtilen mahal mahkemesinin hangi mahkeme olduğu konusunda bir açıklık bulunmamakla birlikte İİK'nin 235/1. maddesindeki gibi kayıt kabul ve 154/3. maddesindeki gibi iflas davaları için Ticaret Mahkemelerinin görevli olduğu yolundaki açık bir düzenleme bulunmadığından bu mahkemenin Asliye Hukuk Mahkemesi olduğunun kabulü gerekir. Yüksek Yargıtay 23. Hukuk Dairesi'nin 04.06.2013 tarih ve 3440 E., 3763 K. sayılı ilamında da açıklandığı üzere; HMK'nin yürürlüğe girdiği 01.10.2011 tarihinden sonra açılan sıra cetveline itiraz davaları için görevli mahkeme (alacağın sıra cetveline göre düşen hissenin miktarına bakılmaksızın) HMK'nın 2/1. maddesi uyarınca Asliye Hukuk Mahkemesi olduğu gerekçesiyle görevsizlik kararı verilmiştir.Dava, muvazaa nedenine dayalı sıra cetvelinin iptali istemine ilişkindir. İİK'nın 142/1. maddesinde "Cetvel suretinin tebliğinden yedi gün içinde her alacaklı takibin icra edildiği mahal mahkemesinde alakadarlar aleyhine dava etmek suretiyle cetvel mündericatına itiraz edebilir." hükmü düzenlenmiştir. Bu hükümde belirtilen mahal mahkemesinin hangi mahkeme olduğu konusunda bir açıklık bulunmamakla birlikte İİK'nın 235/1. maddesindeki gibi kayıt kabul ve 154/3. maddesindeki gibi iflas davaları için Ticaret Mahkemelerinin görevli olduğu yolundaki açık bir düzenleme bulunmadığından bu mahkemenin Asliye Hukuk Mahkemesi olduğunun kabulü gerekir. HMK'nın yürürlüğe girdiği 01.10.2011 tarihinden sonra açılan sıra cetveline itiraz davaları için görevli mahkeme (alacağın sıra cetveline göre düşen hissenin miktarına bakılmaksızın ) HMK'nın 2/1. maddesi uyarınca Asliye Hukuk Mahkemesidir.
+SONUÇ: Yukarıda açıklanan nedenlerle; HMK’nın 21 ve 22. maddeleri gereğince Beykoz 1. Asliye Hukuk Mahkemesinin GÖREVLİ MAHKEME OLARAK BELİRLENMESİNE 05/12/2019 gününde oy birliğiyle karar verildi.
