@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2018/9211 E. , 2019/14413 K.
+
+"İçtihat Metni"Parada sahtecilik suçundan sanık ... hakkında 18.04.2013 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nın 197/1. madde ve fıkrası uyarınca mahkumiyetine dair; ESKİŞEHİR 1. Ağır Ceza Mahkemesinin 09.06.2015 gün ve 2015/163 esas, 2015/246 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın bir nedene dayanmayan temyiz itirazı yerinde görülmediğinden reddiyle hükmün ONANMASINA, 05.12.2019 gününde oybirliğiyle karar verildi.
