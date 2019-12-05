@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/11894 E. , 2019/11444 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/2, 62/1, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taksirle birden fazla kişinin yaralanmasına neden olma suçundan sanık hakkında yapılan yargılama sonucunda, TCK'nın 89/4, 50/1-a, 52/-4. maddeleri gereğince 7300-TL adli para cezası ile cezalandırılmasına ilişkin hükmün, katılan vekili tarafından temyizi üzerine, Dairemizin 04.12.2014 tarih, 2014/2164 E. ve 2014/24686 K. sayılı kararı ile bozulduğu, mahkemenin bozma ilamına uyduğu ve yaralılardan ...’nun 16.01.2015 tarihinde öldüğünün bildirilmesi üzerine sanık hakkında taksirle öldürme suçundan suç duyurusunda bulunulduğu, Adli Tıp Kurumu 1.İhtisas Kurulunun 09.09.2015 tarih 3845 sayılı raporuna göre; sanığın neden olduğu kaza ile 5 yaşındaki ...’nun ölümü arasına illiyet bağının olduğuna oybirliği ile karar verilmesi üzerine sanık hakkında taksirle öldürme suçundan dava açıldığı, bu davanın taksirle yaralama davası ile birleştirildiği, birleşen dava Kayseri 1. Ağır Ceza Mahkemesinin 18.04.2016 tarihli ve 2016/70 Esas, 2016/121 Karar sayılı kararını kapsayan dosya incelendi;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin lehe hükümlerin uygulanması gerektiğine, kazadan 5 yıl sonra gerçekleşen ölümün hastane mikrobundan ve başka dış etkenlerden kaynaklanmış olabileceğine, sanığın küçük çocuğu olduğundan hapis cezasının ailesini etkileyeceğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 05.12.2019 tarihinde oybirliğiyle karar verildi.
