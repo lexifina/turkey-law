@@ -1,0 +1,10 @@
+20. Ceza Dairesi 2019/2911 E. , 2019/6896 K.
+
+"İçtihat Metni"Mahkeme : KÜÇÜKÇEKMECE 15. Asliye Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurmak
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Küçükçekmece 2. Sulh Ceza Mahkemesinin 16/05/2013 tarihli hükmün açıklanılmasının geri bırakılması kararının 24/06/2013 tarihinde 7201 sayılı Tebligat Kanunu’nun 21. maddesine göre sanığın mernis adresi olan Karlıtepe Mh. Şengül sk. no 7 iç Kapı no:A Kartal/ İSTANBUL adresine yapılan tebligat üzerine kesinleştirildiği, belirtilen tarihe kadar sanığın bilinen son adresinin 24/06/2012 tarihli celsede beyan ettiği ... /b Kartal İSTANBUL olduğu, Tebligat Kanunu'nun 10/1-2. madde ve fıkralarında yer alan "Tebligat, tebliğ yapılacak şahsa bilinen en son adresinde yapılır. Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır." şeklindeki düzenleme nazara alındığında; muhatabın en son beyan ettiği adresine yapılmayan tebligatın usulsüz olduğu ve 16/05/2013 tarihli kararın kesinleşmediği buna bağlı olarak Mahkemenin daha sonra yapmış olduğu işlemlerin hukuki geçerliliğinin bulunmadığı ve "yok" hükmünde olduğu anlaşıldığından, sanığın 02/03/2015 tarihli temyiz dilekçesinin Küçükçekmece 2. Sulh Ceza Mahkemesinin 16/05/2013 tarih 2013/57 esas ve 2013/536 karar sayılı hükmün açıklanılmasının geri bırakılmasına ilişkin karara yönelik itiraz dilekçesi niteliğinde olduğu kabul edilerek yapılan incelemede;
+Sanık hakkında 5271 sayılı CMK’nın 231/5. maddesi uyarınca verilen, hükmün açıklanmasının geri bırakılmasına ilişkin kararı, aynı maddenin 12. fıkrasına göre temyizi mümkün olmayıp, itiraza tabi olması nedeniyle, Cumhuriyet savcısının bu konudaki temyiz isteği itiraz olarak kabul edilerek merciince karar verilmek üzere, dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE, 05/12/2019 tarihinde oybirliğiyle karar verildi.
