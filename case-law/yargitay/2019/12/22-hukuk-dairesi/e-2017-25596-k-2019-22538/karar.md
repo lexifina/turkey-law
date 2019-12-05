@@ -1,0 +1,16 @@
+22. Hukuk Dairesi 2017/25596 E. , 2019/22538 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-4857 sayılı İş Kanununun çeşitli hükümlerinde faiz konusunda düzenlemelere yer verilmiştir. Anılan Yasanın 34. maddesinde, gününde ödemeyen ücretler için mevduata uygulanan en yüksek faizin uygulanacağı hükmü bulunmaktadır. Maddede sözü edilen ücret geniş anlamda ücret olup, çalışma karşılığı ücretler, ikramiye, pirim, jestiyon ve benzeri ödemelerin yanı sıra, fazla çalışma, hafta tatili ile ulusal bayram ve genel tatil ücretleri de bu kapsama dahildir.
+Ücret alacağı bakımından faize hak kazanmak için kural olarak işveren temerrüde düşürülmelidir. Ancak, bireysel ya da toplu iş sözleşmesinde açıkça bir ödeme günü kararlaştırılmış ise, belirlenen ödeme tarihi sonrasında faiz işlemeye başlar.İşverenin dava tarihinden önce temerrüde düşürülmesi durumunda, istekle bağlı olarak temerrüt tarihinden itibaren faiz yürütülmelidir. Bunun dışında dava veya ıslah tarihlerinden itibaren talep edilen miktarlarla sınırlı olarak faize karar verilmelidir.
+Diğer taraftan alacağın belirsiz alacak davası yolu ile talep edilmesi durumunda faiz başlangıç tarihlerinin belirlenmesinde, dava tarihi ve miktar artırım tarihi şeklinde ayrım yapılmamalı, anılan alacaklarda hüküm altına alınacak tüm miktara dava tarihinden itibaren faiz işletilmelidir.
+Somut olayda, davacının dava konusu fazla çalışma ve hafta tatili alacaklarını belirsiz alacak davası ile talep ettiği ve dava tarihinden önce davalıyı temerrüde düşürmediği gözetilerek anılan alacaklara dava tarihinden itibaren faiz yürütülmesine karar verilmesi gerekirken yazılı şekilde fesih tarihinden itibaren faize hükmedilmesi hatalı olup bozma sebebi ise de bu yanlışlıkların düzeltilmesi yeniden yargılamayı gerektirmediğinden hükmün 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438/7. maddesi uyarınca kararın düzelterek onanmasına karar verilmiştir.
+SONUÇ: Hükmün 1 ve 2. fıkralarının çıkarılarak yerine “1-)Takdiri indirim neticesinde belirlenen 7.625,00 TL fazla mesai alacağının dava tarihinden itibaren işleyecek en yüksek banka mevduat faizi ile birlikte davalıdan alınarak davacıya verilmesine,fazlaya ilişkin talebin reddine,
+2-)Takdiri indirim neticesinde belirlenen 829,00 TL hafta tatili alacağının dava tarihinden itibaren işleyecek en yüksek banka mevduat faizi ile birlikte davalıdan alınarak davacıya verilmesine," rakam ve sözcüklerinin eklenmesine, hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 05/12/2019 gününde oybirliğiyle karar verildi.
