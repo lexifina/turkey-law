@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2019/6649 E. , 2019/18780 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında değerlendirilmesi mümkün görülmüş , dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanık ...'nin şikayetçiye ait işyerinden 1 adet ruhsatlı silah ile 4500 TL para çaldığı, 22.01.2015 tarihli Sulh Ceza Hakimliği sorgusunda silahı, kendisini yakalayan ekibin arka koltuğunun arkasına sakladığını belirterek silahın yerini söylediği ve 11.02.2015 tarihli Teslim Tutanağı ile şikayetçiye tam ve sağlam teslim edilmesi suretiyle çalınan eşyadan bir kısmını soruşturma aşamasında şikayetçiye iade edildiği ve şikayetçinin geriye kalan zararın kovuşturma aşamasında 09.04.2015 tarihli duruşmada sanık tarafından giderildiği beyan ettiği anlaşılmakla; soruşturma aşamasında yapılan kısmi iade nedeniyle şikayetçinin, sanık hakkında TCK'nın 168/1-4. maddesi uyarınca etkin pişmanlık hükümlerinin uygulanmasına rıza gösterip göstermediği sorularak sonucuna göre sanığın hukuki durumunun belirlenmesi ile müştekinin kısmi iade nedeniyle etkin pişmanlık hükümlerinin uygulanmasına rıza göstermesi durumunda zararın soruşturma aşamasında giderildiğinin kabulü ile TCK'nın 168/1. maddesinin uygulanması, rıza göstermemesi durumunda katılanın zararının kovuşturma aşamasında giderildiğinin kabulü ile TCK'nın 168/2. maddesinin uygulanması gerektiği gözetilmeden yazılı şekilde doğrudan TCK'nın 168/2. maddesi uygulanarak hüküm kurulması,
+Bozmayı gerektirmiş sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı istem gibi BOZULMASINA, bozma sonrası kurulacak hükümde 1412 sayılı CMUK'nun 326/son maddesinin gözetilmesine, 05/12/2019 gününde oybirliğiyle karar verildi.
