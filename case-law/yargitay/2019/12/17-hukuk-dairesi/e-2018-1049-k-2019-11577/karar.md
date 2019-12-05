@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2018/1049 E. , 2019/11577 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalının işletmecisi olduğu Mersin Liman içerisinde seyir halindeyken tren geçeceği zaman, barikatı indirmekle görevli davalıya ait işyerinde çalışan güvenlik görevlileri sigortalı araç sürücüsünü yanlış yönlendirdikleri için yük vagonlu trenle çarpıştıklarını, sigortalısına hasar bedeli olarak 5.831,56 TL ödeme (28.5.2013) yaptığını belirterek itirazın iptali takibin devamı ile icra inkar tazminatı talep etmiştir.
+Davalı vekili, davanın reddine karar verilmesini savunmuştur.
+Mahkemece, iddia, savunma, toplanan delillere ve benimsenen bilirkişi raporuna göre; davanın kısmen kabulü ile Mersin 7. İcra Müdürlüğünün 2013/5202 esas sayılı takip dosyasına davalı tarafından yapılan itirazın iptali takibin 2.883,99 TL asıl alacak ve 17,07 TL işlemiş faiz üzerinden devamına, kabul edilen 2.883,99 TL asıl alacağın %20'si oranında davalı tarafın icra inkar tazminatına mahkum edilmesine, karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalı vekilinin sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, kasko sigorta poliçesi gereği sigortalısına ödeme yapan davacının ödediği bedelin, zarardan sorumlu olduğu iddia edilen davalıdan rücuen tahsili istemine ilişkindir.
+Davacı tarafın davalılardan rücuen tazminat talep ettiği, davacının rücu şartlarının bulunup bulunmadığı ve kapsamı ile zararın miktarının belirlenmesi, yargılama kapsamında bilirkişi raporu alınmasıyla mümkün olduğundan, talep edilen tazminat miktarının likit (muayyen, belirli) olmadığı gözetilmek suretiyle, yasal şartları oluşmayan icra inkar tazminatı talebinin reddine karar verilmesi gerekirken, yazılı olduğu gibi davalılar aleyhine icra inkar tazminatına karar verilmesi doğru değil bozma sebebi ise de, bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden, 6100 Sayılı HMK'nun geçici 3. maddesi delaletiyle mülga 1086 sayılı HUMK'nun 438/7. maddesi uyarınca hükmün düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin sair temyiz itirazlarının REDDİNE; (2) nolu bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün 2. bendinin çıkarılmasına, bent numaralarının yapılan değişikliğe uygun olarak yeniden teselsül ettirilmesine ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA ve aşağıda dökümü yazılı 148,67 TL kalan onama harcının temyiz eden davalıdan alınmasına, 05/12/2019 gününde oybirliğiyle karar verildi.
