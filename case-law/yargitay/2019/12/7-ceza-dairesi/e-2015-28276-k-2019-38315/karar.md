@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2015/28276 E. , 2019/38315 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere, HAGB
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+İncelemeye konu hükmün sanık ... hakkında kurulduğu ve sanık ... tarafından 28/06/2012 havale tarihli dilekçe ile temyiz edildiği, tebliğnamenin temyiz eden kısmında ... yazılmış olsa da bunun yazım hatasından kaynaklandığı anlaşılmakla yapılan incelemede;
+Sanık ... hakkında açılan kamu davasının yapılan yargılaması neticesinde, 16/06/2011 tarihinde hagb kararı verildiği, suç tarihinin 07/03/2011 ve ele geçen eşyanın 110 paket sigara olduğu dikkate alınarak sanığa atılı eylemin 4733 sayılı Kanuna muhalefet suçunu oluşturduğu anlaşılmakla; 4733 sayılı Kanun uyarınca suçtan zarar gören ve katılma hakkı bulunan TAPDK’nin aşamalardan haberdar olmadığı, 16/06/2011 tarihli hükme yönelik TAPDK’nin itiraz hakkı bulunduğundan anılan kuruma tebliğ edilmeyen hükmün henüz kesinleşmediği ve infaz yönüyle zamanaşımını durdurmadığı, mahkemece Gümrük İdaresi’nin itirazının kabulü üzerine verilen 28/06/2012 tarihli kararın hukuki değerden yoksun olduğu, zamanaşımını kesen en son işlemin 16/06/2011 tarihli mahkeme huzurunda savunma alma işlemi olduğu anlaşılmakla yapılan incelemede;
+Zamanaşımını kesen son işlem olan sanığın savunmasının alındığı 16/06/2011 tarihinden sonra zamanaşımını kesen başkaca bir işlem yapılmadığından temyiz inceleme gününde 5237 sayılı TCK'nun 66/1-e maddesinde öngörülen 8 yıllık asli zamanaşımı süresi tamamlanmış olmakla sanık ...’in temyiz itirazları yerinde görülerek hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 5271 sayılı CMK'nun 223/8. maddesi uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 05/12/2019 tarihinde oy birliğiyle karar verildi.
