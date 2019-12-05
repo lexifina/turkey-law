@@ -1,0 +1,9 @@
+(Kapatılan)15. Ceza Dairesi 2019/13306 E. , 2019/14326 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK 155/2, 62/1, 53. maddeleri uyarınca mahkumiyeti
+
+Güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın TSA Turizm Ltd. Şti'den 3 ..... plakalı aracı 21/03/2014 günü kiraladığı 04/04/2014 tarihinde İzmir Kemalpaşa ilçesinde ... isimli kişiye kendisini Hüseyin olarak tanıtarak hamile olan eşinin doğum masrafları bulunduğundan bahisle satmaya çalıştığı bu kişinin ihbarı üzerine katılanın sanığı aradığı ancak ulaşamadığı, aracı GTRS sistemi ile park halinde bulduğu, sanığın bu suretle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda; sanık savunması, katılan beyanı ile tüm dosya kapsamından, sanığın eyleminin gerçekte kiralama olmayıp katılana ait araç üzerinden haksız menfaat sağlamak suretiyle dolandırıcılık suçunu oluşturacağı, kiralamanın gerçek amacı gizlemeye yönelik bir hile olduğu hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile 5271 sayılı CMK'nın 253. ve 254. maddeleri gereğince yeni düzenlemeye göre uzlaştırma tabi olan TCK'nın 157/1. maddesindeki dolandırıcılık suçu bakımından uzlaştırma işlemleri için gereği yapılarak sonucuna göre sanığın hukuki durumunun takdir ve tayini zorunluluğu,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış haklarının saklı tutulmasına, 05/12/2019 tarihinde oybirliğiyle karar verildi.
