@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/16946 E. , 2019/8921 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanığın, müşteki adına sahte abonelik sözleşmesi düzenlediğinin iddia olunduğu olayda, gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından; ilgili kurumdan suça konu telefon hattına ilişkin, suç tarihlerini kapsar HTS raporlarının getirtilerek, en çok görüşme yapılan numaraların ve bu numaraları kullanan şahısların tanık sıfatıyla dinlenmek suretiyle suça konu hatların fiilen kim tarafından kullanıldığı belirlenip, fiili olarak kullanan kişilerin sanık ya da katılan olup olmadığının tespiti, başka kişiler olmaları halinde ise, bu kişilerin tarafların tanıdıkları olup olmadıklarının araştırılması, suçun sanık tarafından işlendiğinin sübut bulması halinde eylemin, suç ve hüküm tarihinden önce 10.11.2008 gün ve 27050 sayılı Resmi Gazete'de yayınlanarak yürürlüğe giren 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan 56. maddesinin 2. fıkrasındaki "İşletmeci veya adına iş yapan temsilcisine abonelik kaydı sırasında abonelik bilgileri konusunda gerçek dışı bilgi ve belge verilemez” hükmü karşısında, özel hüküm niteliğinde bulunan ve lehe olan 5809 sayılı Elektronik Haberleşme Kanunu'nun 56. maddesindeki düzenleme gereğince, sanığa ön ödeme önerisinde bulunulması, sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 05.12.2019 tarihinde oy birliğiyle karar verildi.
