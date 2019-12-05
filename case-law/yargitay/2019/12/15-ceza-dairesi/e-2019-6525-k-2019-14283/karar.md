@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2019/6525 E. , 2019/14283 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nun 155/2, 52, 53 ve 58 maddeleri uyarınca mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ile katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanığın, olay tarihinde katılanın yetkilisi olduğu “Ülger Rent a Car” firmasına giderek şirkete ait bulunan 34 DK 6468 plaka sayılı aracı kira sözleşmesi ile teslim aldığı, sözleşme süresinin geçmesinden sonra aracın zamanında teslim edilmemesi üzerine katılan şirket görevlilerince araç üzerinde bulunan GPS sistemi tespitinde, aracın Suriye ülkesine götürüldüğünün anlaşıldığı, yapılan şikayet üzerine yürütülen soruşturmada sanığın söz konusu araç ile Suriye ülkesine gitmek üzere Hatay Cilvegözü sınır kapısından bir başkasının kullanımı ile geçiş yaparken aracın yakalandığı, sanığa çıkarılan yakalama emrine rağmen kaçtığı ve yakalanamadığı, bu suretle hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda;
+Suça konu aracın, TCK'nın 155/2 maddesinde tanımlanan mahiyette bir hizmet veya meslek dolayısıyla sanığa tevdii ve teslim edilmemiş olması sebebiyle, sanığın katılan şirketten kiralayarak teslim aldığı suça konu aracı iade etmemesi şeklinde sübut bulan eyleminin, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaştırma kapsamında kalan ve TCK'nın 155/1 maddesinde düzenlenen güveni kötüye kullanma suçunu oluşturduğu gözetilmeden, suç vasfında yanılgıya düşülerek sanık hakkında hizmet nedeniyle güveni kötüye kullanma suçundan yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ile katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle , 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 05/12/2019 tarihinde oybirliği ile karar verildi.
