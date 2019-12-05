@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2019/4081 E. , 2019/7200 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm birleşen dosya davacısı ... vekili ile bir kısım davalı gerçek kişiler tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+Kadastro sırasında dava konusu 182 ada 30 parsel adına tespit edilen ...'ın mirasçıları dahili davalı ...., dava konusu 182 ada 43 parselin adına tespit edilen ...'ın mirasçıları dahili davalı .... ...., dava konusu 182 ada 34 parselin adına tespit edilen ...'nün mirasçıları dahili davalı ...., dava konusu 182 ada 39 parselin adına tespit edilen ...'nın mirasçıları dahili davalı ... ., dava konusu 182 ada 43 parselin adına tespit edilen ...'nın ölü olduğu anlaşıldığından tüm mirasçılarına, dava konusu 182 ada 41 parselin adına tespit edilen .... ölü olduğu anlaşıldığından tüm mirasçılarına, dava konusu 182 ada 42 parselin adına tespit edilen Naci Yazan'a (davaya dahil edilmemiş - ölü olduğu anlaşılması halinde tüm mirasçılarına )gerekçeli kararın tebliğ edilmediği anlaşılmıştır.
+Hüküm ve temyiz dilekçesi tebliğ olunmuş ise, tebliğ belgesi; tebliğe çıkarılmış ve parçası bulunamıyor ise, tebliğ tarihi ..... Müdürlüğünden sorularak, alınacak cevap veya mahkemedeki kayıt ve belgeler incelenerek tebliğ tarihi saptanıp, bu konuda düzenlenecek belgenin dosyaya eklenmesi; ancak, tebligat yapılmamış ise, usulünce yapılıp; gerekli temyiz süresinin beklenmesi;
+yrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+ONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 05/12/2019 günü oy birliğiyle karar verildi.
