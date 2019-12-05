@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2019/6193 E. , 2019/14202 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 52/2-4, 53. maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Suç tarihinde katılanın muhasebe işlerini yürüten Hasan Ildıra ait mali müşavirlik bürosunda çalışan sanığın, katılanın Bağkur prim borçlarının yatırılması için göndermiş olduğu paraları kendi nam ve hesaplarına kullandığı ve bu şekilde hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia olunan somut olayda; serbest muhasebecilerin, 3568 sayılı Kanun'un 2. maddesinde belirtilen görevleri arasında prim borcu yatırmak olmadığı ayrıca, Türkiye Serbest Muhasebeciler Mali Müşavirler ve Yeminli Mali Müşavirler Odaları Birliği’nin Mecburi Meslek Kararlarına ilişkin 26.01.1996 tarihli Resmi Gazete'de yayımlanan 1996/1 sayılı genelgesinin 1. maddesinde yer alan “meslek mensupları, müşteri adına üçüncü kişilere ödeme yapmak üzere her ne isim altında olursa olsun mali değerler alamazlar” hükmüne göre; sanığın katılandan prim borçlarını yatırmak üzere aldığı parayı yatırmayarak özel işlerinde kullandığının iddia ve kabul olunması karşısında, eyleminin görevi ile ilgisi bulunmayıp, suç tarihinde yürürlükte bulunan ve uzlaşma kapsamında kalan 5237 sayılı TCK'nın 155/1. maddesindeki “güveni kötüye kullanma” suçunu oluşturacağı gözetilmeden suç vasfının tayininde yanılgıya düşülerek yazılı şekilde hizmet nedeniyle güveni kötüye kullanma suçundan hüküm kurulması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 05/12/2019 tarihinde oybirliğiyle karar verildi.
