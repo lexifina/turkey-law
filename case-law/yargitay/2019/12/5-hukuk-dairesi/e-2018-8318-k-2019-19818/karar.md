@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2018/8318 E. , 2019/19818 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davacı idare ile bir kısım davalılar vekillerinin istinaf başvurusu üzerine Ankara Bölge Adliye Mahkemesinin 14. Hukuk Dairesince istinaf isteminin davacı idare yönünden esastan reddine, bir kısım davalılar yönünde ise kabulü ile HMK'nun 356. maddesi uyarınca duruşma yapılarak esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare ve bir kısım davalı vekilleri tarafından yapılan istinaf başvurusunun davacı idare vekili yönünden reddine, bir kısım davalılar vekili yönünden kabulü ile Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesince HMK'nın 356. maddesi uyarınca duruşma yapılarak ilk derece mahkemesinin kararı kaldırılmak suretiyle yeniden hüküm kurulmuş, bu karar davacı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; davacı idare ve bir kısım davalı vekillerince süresinde yapılan istinaf başvurusunun bir kısım davalı vekili yönünden kabulü ile Kayseri 3. Asliye Hukuk Mahkemesinin 2016/15 Esas - 2016/323 Karar sayılı kararı ortadan kaldırılıp duruşma yapılarak, arsa niteliğindeki Kayseri İli, Melikgazi İlçesi, Gültepe Mahallesi 2923 ada 70 parsel sayılı taşınmazın zeminine 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsalin üstün ve eksik yönleri belirlenip kıyaslaması yapılarak; üzerindeki yapılara aynı kanunun 11/1-h maddesi uyarınca resmi birim fiyatları esas alınıp yıpranma payı düşülerek, ağaçlara ise yaş, cins ve verim durumu dikkate alınarak değer biçilmek suretiyle esas hakkında yeniden hüküm kurulmasında bir isabetsizlik görülmemiştir.
+
+Davacı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 05/12/2019 gününde oybirliğiyle karar verildi.
