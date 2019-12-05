@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2019/7652 E. , 2019/14469 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 04.12.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca mahkumiyetine dair; KUŞADASI 1. Asliye Ceza Mahkemesinin 24.12.2015 gün ve 2015/690 esas, 2015/681 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Mağdur ve sanığın grupları arasında meydana gelen kavga sırasında ele geçirilemeyen tabanca ile bir el ateş edilen olayda, tabancanın ele geçirilemediği, sanığın eli üzerinde svap artığı ve atış izi bulunduğuna ilişkin bir tespitin yapılmadığı, tabancanın sanığa ait olmadığına dair savunmanın aksine sanığın 6136 sayılı Yasaya muhalefet suçunu işlediğine dair her türlü şüpheden uzak kesin ve inandırıcı delil bulunmadığı gözetilmeden beraati yerine yazılı şekilde mahkumiyet kararı verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nın 321. maddesi uyarınca BOZULMASINA, 05.12.2019 gününde oybirliğiyle karar verildi.
