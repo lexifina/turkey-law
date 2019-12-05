@@ -1,0 +1,19 @@
+5. Hukuk Dairesi 2018/10763 E. , 2019/19802 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 5. Hukuk Dairesince istinaf isteminin kabulü ile HMK'nun 353/1-b-3 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne dair verilen karara karşı; taraf vekillerince yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince kabulü ile HMK’nun 353/1-b-3 maddesi uyarınca yeniden esas hakkında hüküm kurulmasına dair verilen karar taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; ilk derece mahkemesince verilen karara karşı taraf vekillerince yapılan istinaf başvurusunun kabulü ile Mersin 1. Asliye Hukuk Mahkemesinin 2016/245- 638 E/K. sayılı kararını ortadan kaldırılarak, kapama şeftali bahçesi niteliğindeki Mersin İli, Toroslar İlçesi, Doruklu mahallesi 11 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-f maddesi uyarınca gelir metodu esas alınarak değer biçilmesinde ve 4650 sayılı yasayla değişik 2942 Sayılı Kamulaştırma Kanununun 15/son maddesine göre değerlendirmenin dava tarihi esas alınıp yapılarak, taşınmazın sulu tarım arazisi niteliği, konumu ve yüzölçümü dikkate alındığında kapitalizasyon faiz oranının %4, objektif değer artış oranının ise %60 olarak kabulü ile hesaplanan bedel üzerinden 6100 sayılı HMK'nun 353/1-b-3 maddesi uyarınca yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Bu itibarla davacı idare vekilinin tüm, davalı vekilinin ise sair temyiz itirazları yerinde değildir. Şöyleki;
+1)2942 sayılı Kamulaştırma Kanununun 7139 sayılı Yasa ile değişik 10/9. maddesi uyarınca bozma sonrası oluşacak fark bedele işletilecek yasal faizin bitiş tarihinin kararın kesinleşme tarihi olması gerektiği düşünülmeden yazılı şekilde bölge adliye mahkemesinin karar tarihine kadar faiz işletilmesine karar verilmesi doğru olmadığı gibi;
+2)Avrupa İnsan Hakları Mahkemesinin 12055/17 numaralı başvuru sonucu verilen 23.10.2018 tarihli kararı ve Anayasa Mahkemesinin 2016/9364 başvuru numaralı, 01.06.2019 gün ve 30791 sayılı Resmi Gazete'de yayımlanan kararı da göz önüne alınarak davacı idare lehine vekalet ücretine hükmedilmemesi gerekmekte ise de;
+Bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+... Bölge Adliye Mahkemesi 5. Hukuk Dairesinin 2017/228 E. -2018/478 K. sayılı gerekçeli kararının hüküm fıkrasının;
+a) 4 numaralı bendinde yer alan (Dairemiz karar tarihi olan 30.04.2018) ibaresinin hükümden çıkartılmasına, yerine (kararın kesinleşme) kelimelerinin yazılmasına,
+b) 10 numaralı bendinin hükümden çıkartılmasına,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi'ne GÖNDERİLMESİNE, idare harçtan muaf olduğundan harç alınmamasına, davalıdan peşin alınan temyize başvurma harcının Hazineye irad kaydedilmesine, 05/12/2019 gününde oybirliğiyle karar verildi.
