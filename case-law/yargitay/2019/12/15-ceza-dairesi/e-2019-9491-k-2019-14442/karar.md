@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2019/9491 E. , 2019/14442 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK’nın 155/2, 62/1, 52/2, 51. maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm katılan vekili ve sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Sanığın kuyumcu olduğu, katılanın 182,55 gr 22 ayar altını ve daha sonra aldığı 13,45 gr altını satın aldığı ve güvenli olması nedeni ile muhafaza etmesi için emaneten sanığına verdiği, ancak sanığın kuyumcu dükkanını kapatması sonucu emanet verilen altınların katılana iade etmediği, böylece sanığın hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia edilen olayda; katılanın satın aldığı altınları sanığa vermesinin hizmet ilişkisi ile ilgili olmayıp güven ilişkisine dayandığı, zira kuyumcularının müşterilerinin altınlarını saklama vazifelerinin bulunmadığı, olayda katılanın sanığa kendine ait altınları saklaması için emaneten verdiği, bu kapsamda eylemin 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaştırma kapsamına alınan ve TCK 155/1.maddesinde düzenlenen güveni kötüye kullanma suçunu oluşturduğu gözardı edilerek vasıfta hataya düşülmek sureti ile hizmet nedeni ile güveni kötüye kullanma suçundan hüküm kurulması,
+Kanuna aykırı olup, sanık müdafii ve katılan vekilinin sübuta dair temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 09/12/2019 tarihinde oybirliğiyle karar verildi.
