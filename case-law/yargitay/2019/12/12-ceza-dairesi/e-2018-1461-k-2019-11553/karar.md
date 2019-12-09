@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/1461 E. , 2019/11553 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1 ve 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine, ancak;
+Olay günü saat 17.00 sıralarında sanık sürücü ... sevk ve idaresindeki kamyon ile olay mahallinde duraklar vaziyette iken seyir istikametine göre yolun sağ tarafından kaplamaya girerek yolun soluna geçiş yapmakta olan müteveffa yaya ...'un geçişi esnasında sanık sürücü ... sevk ve idaresindeki kamyon ile ileri doğru hareketlenerek kamyonun ön kısımları ile müteveffa yaya ...'a çarparak aracın altında sürüklemesi neticesinde meydana gelen ölümlü trafik kazasında alınan bilirkişi raporuna göre; sanık sürücünün asli kusurlu olduğu anlaşılmakla, 5237 sayılı TCK'nın 53/6. maddesinde, belli bir meslek veya sanatın ya da trafik düzeninin gerektirdiği dikkat ve özen yükümlülüğüne aykırılık dolayısıyla işlenen taksirli suçtan mahkûmiyet hâlinde, üç aydan az ve üç yıldan fazla olmamak üzere, bu meslek veya sanatın icrasının yasaklanmasına ya da sürücü belgesinin geri alınmasına karar verilebileceği düzenlenmiş olup, aynı Kanunun 3/1. maddesi uyarınca tayin olunacak güvenlik tedbirinin süresinin, fiilin ağırlığı ile orantılı, adalet ve hakkaniyet kurallarına uygun olacak şekilde belirlenmesi gerektiği gözetilmeden, sürücü belgesinin asgari hadden fazla uzaklaşmak suretiyle 3 yıl süre ile geri alınmasına karar verilmesi;
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 09.12.2019 tarihinde oybirliğiyle karar verildi.
