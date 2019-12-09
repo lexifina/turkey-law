@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2019/19882 E. , 2019/14505 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 27.05.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 15/1. madde ve fıkrası uyarınca mahkumiyetine dair; İSTANBUL ANADOLU 17. Asliye Ceza Mahkemesinin 30.09.2015 gün ve 2015/285 esas, 2015/559 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine göre sanığın sair temyiz itirazlarının reddine, ancak;
+Sanığa verilen hapis cezası adli para cezasına çevrilirken günlüğünün 20 TL'den belirlenmesi sırasında dayanak kanun ve maddesinin TCK.nın 52/2 olarak gösterilmemesi suretiyle CMK.nın 232/6. maddesine aykırı davranılması.
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükmün 3. fıkrasında yer alan ''Para cezasının'' ibaresinden önce gelmek üzere “TCK.nın 52/2. maddesi uyarınca” ibareleri eklenmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 09.12.2019 gününde oybirliğiyle karar verildi.
