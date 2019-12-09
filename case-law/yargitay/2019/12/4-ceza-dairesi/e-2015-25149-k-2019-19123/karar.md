@@ -1,0 +1,12 @@
+4. Ceza Dairesi 2015/25149 E. , 2019/19123 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇLAR : Tehdit, yaralama
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede:
+1-Açıklanmasına karar verilecek yeni hükümlerin Yargıtay incelemesine tabi olacak ve kesinleşmesi halinde infaza verilecek hükümler olacağı bu nedenle kararın dayandığı tüm kanıtların, bu kanıtlara göre ulaşılan sonuçların, iddia, savunma, tanık anlatımları ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eylemlerinin ve yüklenen suçların unsurlarının nelerden ibaret olduğunun, hangi gerekçeyle hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması gerekirken, açıklanan ilkelere uyulmadan, Anayasanın 141/3 ve 5271 sayılı CMK'nın 34 ve 230, 232, 289/1-g (1412 sayılı CMUK'nun 308/7) maddelerine aykırı davranılarak gerekçesiz hükümler kurulması,
+2-Yargıtay Ceza Genel Kurulunun 25/03/2014 tarih ve 2013/12-74-2014/140 E-K sayılı ilamı ile istikrarlı diğer kararlarında da vurgulandığı üzere; ceza yargılanmasında sanığın sorgusu yapılmadan hüküm kurulabileceğine ilişkin kuralın, fiilin suç oluşturmaması veya yeni bir yasal düzenleme ile suç olmaktan çıkarılması gibi herhangi bir araştırmayı gerektirmeyen bir durumun varlığı halinde, başka bir deyişle derhal beraat kararı verilmesi ile sınırlı olarak uygulanabileceği, delillerin takdir ve tayini gereken durumlarda ise sanığın savunması alınmadan hüküm kurulamayacağı gözetilmeden, denetim süresi içerisinde suç işleyen sanığın, duruşmadan haberdar edilmesinin sağlanması ve sonucuna göre hükümler kurulması gerekirken, duruşma açılmadan tensip kararıyla hükümlerin açıklanmasına karar verilmesi suretiyle savunma hakkının kısıtlanması,
+Kanuna aykırı, sanık ...'ın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin HÜKÜMLERİN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 09/12/2019 tarihinde oybirliğiyle karar verildi.
