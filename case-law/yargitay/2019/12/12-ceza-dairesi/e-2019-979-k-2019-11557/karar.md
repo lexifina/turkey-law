@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2019/979 E. , 2019/11557 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabülü ile 4.000 TL manevi tazminatın tutuklama tarihi olan 27.11.2012 tarihinden itibaren işletilecek yasal faizi ile birlikte davalı hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dairemizin 16.04.2018 tarih ve 2017/11672 Esas - 2018/4353 Karar sayılı bozma ilamı öncesi, 04.06.2015 tarihli maddi tazminata ilişkin hükmün açıkça onanmadıkça kesinleşmiş sayılamayacağı gözetilmeden, bozma sonrası yapılan yargılama sonunda maddi tazminat konusunda karar verilmemiş ise de bu hususta mahallinde her zaman karar verilmesi mümkün görülmüştür.
+Bozma ilamına uyularak yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+05.08.2017 tarih ve 694 sayılı KHK'nın 144. maddesi ile eklenen, 5271 sayılı CMK'nın 142. maddesinin 9. fıkrasında belirtilen, tazminat davaları nedeniyle Avukatlık Asgari Ücret Tarifesi gereğince hesaplanan nisbî avukatlık ücreti ödeneceği, ancak, ödenecek miktarın tarifede sulh ceza hâkimliklerinde takip edilen işler için belirlenen maktu ücretten az, ağır ceza mahkemelerinde takip edilen davalar için belirlenen maktu ücretten fazla olamayacağı hususu dikkate alınarak davacı lehine 845 TL vekalet ücreti ödenmesi gerekirken 4.360 TL vekalet ücretine hükmedilmesi,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasının 2. bendinde yer alan 4.360 TL vekalet ücretinin 845 TL’ye düşürülmesi suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 09.12.2019 tarihinde oybirliğiyle karar verildi.
