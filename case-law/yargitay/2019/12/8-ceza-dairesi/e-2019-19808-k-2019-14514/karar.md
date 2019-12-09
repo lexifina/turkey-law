@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2019/19808 E. , 2019/14514 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık, silahla tehdit suçlarından sanık ... hakkında 21.02.2013 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1., 5237 sayılı TCK.nın 106/2-a maddeleri ve fıkraları uyarınca mahkumiyetine dair; ANKARA 2. Asliye Ceza Mahkemesinin 25.06.2015 gün ve 2015/218 esas, 2015/552 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, bir sebebe dayanmayan, müdafiinin, sanığın kendisini korumak için ateş ettiğine yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükümlerin ONANMASINA, 09.12.2019 gününde oybirliğiyle karar verildi.
