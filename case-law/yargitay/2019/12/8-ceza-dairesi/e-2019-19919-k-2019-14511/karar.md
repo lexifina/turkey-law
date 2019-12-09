@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2019/19919 E. , 2019/14511 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 28.05.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca mahkumiyetine dair; ANKARA 2. Asliye Ceza Mahkemesinin 29.04.2015 gün ve 2015/136 esas, 2015/315 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Hüküm açıklanırken hapis cezasının adli para cezasına çevrilmesi suretiyle CMK.nın 231/11. madde ve fıkrasına muhalefet edilmesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır,
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, bir sebebe dayanmayan temyiz itirazı yerinde görülmediğinden reddiyle hükmün ONANMASINA, 09.12.2019 gününde oybirliğiyle karar verildi.
