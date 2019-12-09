@@ -1,0 +1,22 @@
+14. Hukuk Dairesi 2016/10815 E. , 2019/8395 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 02.09.2015 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 04.05.2016 günlü hükmün Yargıtayca incelenmesi davalı ... vekili ve davalı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, ortaklığın giderilmesi istemine ilişkindir.
+Davacı vekili, tarafların müşterek mülkiyetinde bulunan 9 parsel sayılı taşınmaz üzerindeki ortaklığın satış yoluyla giderilmesini talep etmiştir.
+Mahkemece, davanın kabulü ile dava konusu 9 parsel sayılı taşınmaz üzerindeki ortaklığın satış yoluyla giderilmesine karar verilmiştir.
+Hükmü, davalı ... vekili ve davalı ... vekili temyiz etmiştir.
+1) Yapılan yargılamaya, toplanan delillere ve tüm dosya içeriğine göre davalı ... vekili ve davalı ... vekilinin aşağıdaki (2) numaralı bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2) Davalı ... vekili ve davalı ... vekilinin temyiz itirazlarına gelince;
+Ortaklığın giderilmesi davaları, paylı mülkiyet veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan, iki taraflı, tarafları için benzer sonuçlar doğuran davalardır.
+Mahkemece paydaşlığın satış suretiyle giderilmesine karar verilmesi halinde satışın nasıl yapılacağının, satış bedeli, harç ve yargılama giderlerinin ne şekilde dağıtılacağının hüküm sonucunda gösterilmesi gerekir.
+Satışına karar verilen taşınmaz;
+a) Paylı mülkiyet hükümlerine konu ise satış bedelinin paydaşların tapudaki payları oranında,
+b) Elbirliği mülkiyeti hükümlerine tabi olması halinde satış bedelinin mirasçılık belgesindeki paylar oranında,
+c) Hem paylı, hem de elbirliği mülkiyeti halinin bir arada bulunması halinde ise satış bedeli, harç ve yargılama giderlerinin tapudaki ve mirasçılık belgesindeki paylar nazara alınarak dağıtılmasına karar verilmesi gerekir.
+Mahkeme kararının infazı için satış memuru görevlendirilmesi gerekli olmakla, bu görevlendirme yapılırken isim belirtilmemesi gerekmektedir.
+Paydaşlığın satış suretiyle giderilmesine karar verilmesi halinde 492 Sayılı Harçlar Kanunu ve eki Tarifenin karar ve ilam harcına ilişkin hükmü uyarınca karar tarihi itibariyle taşınmazların satış bedeli üzerinden binde 11,38 oranında harç alınması gerekir.
+Mahkemece, satış bedeli üzerinden alınacak harç, yargılama giderlerinin paydaşların tapu kaydındaki payları oranında hesap edilerek hisselerinden alınması gerekirken, davalılardan müşterek ve müteselsilen tahsili ile davacıya verilmesine karar verilmesi, taşınmazın satış bedeli üzerinden binde 11,38 oranında nispi harç alınmasına karar verilmesi gerekirken bu yönde hüküm kurulmaması, satış memuru olarak zabıt katibinin görevlendirilmesi yeterli iken satış memurunun ismen gösterilmesi doğru görülmemiş ise de, belirtilen hususlar kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden HUMK'nun 438/7. maddesi gereğince hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ... vekili ve davalı ... vekilinin sair temyiz itirazlarının reddine, (2) numaralı bent uyarınca davalı ... vekili ve davalı ... vekilinin temyiz itirazlarının kabulü ile hüküm sonucunun (3.) bendinin çıkarılarak yerine “Davacı tarafından yapılan toplam 480 TL gider avansı olan yargılama giderinin davalılardan tapu kaydındaki hisseleri oranında alınarak davacıya verilmesine” ibaresinin eklenmesine, hükmün (3.) bendinde “vekaletin” sözcüğünden sonra gelen “davalılardan tahsili ile müştereken ve müteselsilen tahsili ile” ibaresinin çıkarılarak yerine “davalılardan tapu kaydındaki hisseleri oranında alınarak” ibarelerinin eklenmesine, hükmün (5.) bendinden sonra yeni bir bent olarak “6- Satış bedeli üzerinden % 011,38 (binde onbir, otuzsekiz) oranında ilam harcının taraflardan tapu kaydındaki payları oranında alınarak Hazineye gelir kaydına, davacı tarafından gereksiz yatırılan 240,00TL harcın davacıya iadesine” ibaresinin eklenmesine hükmün değiştirilmiş ve DÜZELTİLMİŞ bu şekliyle ONANMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 09.12.2019 tarihinde oy birliğiyle karar verildi.Başkan
