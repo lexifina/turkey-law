@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2019/4139 E. , 2019/11521 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 6.082,96 TL maddi ve 6.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Davacı vekilinin, davalı vekilinin temyiz dilekçesinin kendisine tebliği üzerine süresinde verdiği cevap dilekçesinde hükme ilişkin itirazlarını bildirerek, Hukuk Usulü Muhakemeleri Kanunu hükümlerine uygun olarak katılma yoluyla temyiz isteminde bulunduğu belirlenerek yapılan incelemede;
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin ve davacı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1- Tazminat talebinin dayanağı olan ceza dosyasında davacı hakkında düzenlenen tutuklamaya sevk, sorgu, tutuklama ve tahliyeye ilişkin tüm tutanak, müzekkere ve belgelerin Yargıtay denetimine olanak verecek şekilde onaylı birer sureti temin edilip dosya içine alınarak, davacının hangi suç ya da suçlardan tutuklandığı belirlenip, tutuklama müzekkeresinin infaz edilip edilmediği, infaz edilmiş olması halinde, infaz tarihleri ceza infaz kurumundan sorularak infaz edilen tutukluluk süresinin tereddüde mahal vermeyecek şekilde tespit edilmesi ve infaz edilen tutukluluk süresinin davacının diğer bir hükümlülüğünden mahsup edilip edilmediği de yeniden araştırılarak tüm bu hususların sonucuna göre karar verilmesi gerektiği gözetilmeden, eksik inceleme ve araştırma ile yazılı şekilde karar verilmesi,
+2- Gerekçeli karar başlığında, ''Dava'' yerine ''Suç'', ''Koruma tedbirleri nedeniyle tazminat'' olan dava türü yerine ''Kanun dışı yakalanan veya tutuklanan kişilere tazminat verilmesi'' yazılması ile ''24/02/2015'' olan dava tarihinin ''27/02/2015'' olarak belirtilmesi ve ''Suç yeri: İstanbul'' ve ''Davacı: K.H.'' ibarelerine yer verilmesi,
+Kabule ve uygulamaya göre de;
+Nesnel bir ölçüt olmamakla birlikte, davacı lehine hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve tazminat davasının kesinleşeceği tarihe kadar faizi ile birlikte elde edeceği parasal değer dikkate alınıp, hak ve nesafet ilkelerine uygun, makul bir miktar olarak tayin ve tespiti gerekirken, belirlenen ölçütlere uymayacak miktarda az manevi tazminata hükmolunması,
+Kanuna aykırı olup, davalı vekili ve davacı vekilinin temyiz itirazları bu nedenlerle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca, hükmün isteme uygun olarak BOZULMASINA, 09/12/2019 tarihinde oybirliğiyle karar verildi.
