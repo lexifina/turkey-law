@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2017/6849 E. , 2019/11641 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tefecilik, tehdit
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelendi;
+Tehdit suçundan doğrudan zarar görmediği anlaşılan Hazinenin bu suçtan kurulan beraat hükmünü temyiz hakkı bulunmadığı nazara alınarak, vekilinin bu hükme yönelik temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 317. maddesi uyarınca REDDİYLE, incelemenin katılan Hazine vekilinin tefecilik suçundan kurulan beraat hükmüne yönelik temyiz itirazlarıyla SINIRLI OLARAK YAPILMASINA karar verildikten sonra gereği düşünüldü:
+TCK'nın 241. maddesinde tanımlanan tefecilik suçunun oluşabilmesi için kazanç elde etmek amacıyla başkasına ödünç para verilmesinin yeterli oluşu, ayrıca birden fazla kişiye sistemli olarak faiz karşılığı ödünç para verilmesinin suçun unsuru olarak aranmaması ve aralarında yakın akrabalık bağı veya iş ilişkisi bulunmayan kişiler arasında günün ekonomik koşulları nazara alındığında yüksek sayılabilecek miktarda paranın karşılıksız verilmesinin hayatın olağan akışına uygun olmaması, bu bağlamda katılan ...'in, oğlu ...'in sanıktan 5.000 TL borç alıp karşılığında 11.000 TL bedelli senet verdiğini iddia etmesi, tanık ...'nın bu iddiayı doğrulayan beyanı ile sanığın da söz konusu borcun varlığını kabul etmesi hususları nazara alınarak, maddi gerçeğin hiçbir kuşkuya yer vermeyecek şekilde ortaya çıkarılması ve sanığın faiz karşılığı ödünç para verip vermediğinin kesin olarak belirlenmesi amacıyla, suçtan zarar gören ...'in de dinlenilmesi sonrasında tüm bu deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden, eksik inceleme ve yetersiz gerekçeyle yazılı şekilde beraat hükmü kurulması,
+Kanuna aykırı, katılan Hazine vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA 09/12/2019 tarihinde oy birliğiyle karar verildi.
