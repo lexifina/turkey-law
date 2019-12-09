@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2019/19963 E. , 2019/14502 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 05.12.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca mahkumiyetine dair; GAZİANTEP 1. Asliye Ceza Mahkemesinin 22.10.2015 gün ve 2015/626 esas, 2015/1060 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Başka suçtan Gaziantep E Tipi Kapalı Ceza İnfaz Kurumu'nda tutuklu olarak bulunan ve duruşmalardan vareste tutulmayan sanığın 17.09.2013 tarihli duruşmada hazır bulundurulmayıp yokluğunda hükümlülüğüne karar verilmesi suretiyle 5271 sayılı CMK.nın 196. maddesine aykırı olarak savunma hakkının kısıtlanması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 09.12.2019 gününde oybirliğiyle karar verildi.
