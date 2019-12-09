@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2018/3061 E. , 2019/7920 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL(KAPATILAN) 4.FİKRÎ VE SINAÎHAKLAR HUKUK MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada İstanbul(Kapatılan) 4.Fikrî ve Sınaî Haklar Hukuk Mahkemesi'nce verilen 21/04/2016 gün ve 2014/42-2016/73 sayılı kararı onayanDaire'nin 26/02/2018 gün ve 2016/8455-2018/1421 sayılı kararı aleyhinde davacı-karşı davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı-karşı davalı vekili; müvekkilinin uzun yıllardır tesisat malzemeleri sektöründe faaliyet gösterdiğini, müvekkiline ait 2011/02659 sayılı “yekpare gövdeye haiz duş ızgarası su gideri” başlıklı faydalı model belgesi bulunduğunu, davalı tarafın müvekkiline ait faydalı model belgesine konu buluşu izinsiz olarak kullanmak suretiyle müvekkilinin faydalı model tescilinden kaynaklanan haklarını ihlal ettiğini, bu durumun ayrıca haksız rekabet oluşturduğunu ileri sürerek faydalı model haklarına tecavüzün ve haksız rekabetin tespitine, durdurulmasına, önlenmesine, davalıya ait dava konusu ürünlere, üretim araçlarına makine ve kalıplara el konularak imhasına, fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000,00 TL belirsiz alacak ile 10.000,00 TL manevi tazminatın faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiş, karşı davanın ise reddini istemiştir.
+Davalı-karşı davacı vekili, davanın reddini istemiştir.
+Mahkemece karşı davanın kabulü ile 2011/02659 sayılı faydalı model belgesinin hükümsüzlüğüne ve asıl davanın reddine dair verilen kararın davacı-karşı davalı vekilince temyizi üzerine karar Dairemizce onanmıştır.
+Bu kez davacı-karşı davalı vekili karar düzeltme talebinde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı-karşı davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı-karşı davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 110,20 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 778,98 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, 09/12/2019 tarihinde oybirliğiyle karar verildi.
