@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2019/1207 E. , 2019/7994 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada İstanbul 8. Asliye Ticaret Mahkemesince bozmaya uyularak verilen 06/11/2018 tarih ve 2018/651-2018/1052 sayılı kararın Yargıtayca incelenmesinin davalı vekili tarafından istenildiği ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin aracı kurum olan Merkez Menkul Değerler A.Ş’de hesabı bulunduğunu, sermaye piyasasında yatırım yapan bir yatırımcı olduğunu, davalının aracı kuruma verdiği kredi karşılığında müvekkilinin hisse senetlerini usulsüz olarak rehin aldığını, Merkez Menkul Değerler A.Ş’nin faaliyetlerinin usulsüz ve mevzuata aykırı işlemleri nedeniyle tedrici tasfiye sürecine alındığını, müvekkilinin rıza ve muvafakati bulunmaksızın hisse senetlerinin rehnedildiğini, müvekkile ait hisse senetlerini elinde tutma yetkisi olmayıp, aynen iade etmeleri gerektiğini ileri sürerek davalı bankaya rehnedilen hisse senetlerinin bedelli ve bedelsiz sermaye artırımı ile birlikte aynen iadesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkil bankanın dava konusu hisse senetlerini rehin hakkına dayanarak zilyetliğinde bulundurmasında ve davacıya iade etmekten kaçınmasında hukuka aykırı bir yön bulunmadığını savunarak davanın reddine karar verilmesini istemiştir.
+Mahkemece, uyulan bozma ilamı ve tüm dosya kapsamına göre, sonucu beklenen İstanbul 36. Asliye Ticaret Mahkemesinin 2011/103 Esas, 2012/30 Karar sayılı dosyasında hisse senetlerinin tüm semereleriyle iadesine karar verildiği, kararın kesinleştiği, hisse senetlerinin iadesi nedeniyle davanın konusuz kaldığı, ancak davacının dava açmakta hukuki yararının bulunduğu, hisse senetlerinin iadesi talebinde haklı bulunduğu gerekçesiyle dava konusuz kaldığından esas hakkında hüküm tesisine yer olmadığına, taraflarca yapılan yargılama giderlerinin davalı yan üzerine bırakılmasına ve davacı lehine vekalet ücreti takdirine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 8,50 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, 09/12/2019 tarihinde oybirliğiyle karar verildi.
