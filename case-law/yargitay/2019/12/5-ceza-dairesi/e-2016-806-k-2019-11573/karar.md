@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2016/806 E. , 2019/11573 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Kooperatif yönetim kurulu başkan ve üyeleri ile denetim kurulu üyeleri olan sanıklar hakkında görevi kötüye kullanma suçundan kamu davası açıldığı, kooperatif tüzel kişiliğinin bu suçun zarar göreni olduğu, bu sıfatının gereği olarak CMK'nın 234/1-b maddesi gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için ilgili kooperatifin dava ve duruşmalardan haberdar edilmesi gerektiği, diğer yandan aynı Kanunun 260/1. maddesi uyarınca kamu davasından haberdar edilmemiş olup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği, ancak dosyada S.S. 34 Nolu ... İli ... İlçesi ... Turizm ve Taksiciler Motorlu Taşıyıcılar Kooperatifinin duruşmadan haberdar edildiğine ve temyiz haklarını kullanabilmesi için hükmün tebliğ edildiğine ilişkin bilgi ve belgeye rastlanmadığının anlaşılması karşısında; evvela davanın ve hükmün adı geçen kooperatife bildirildiğini gösteren bilgi ve belgeler var ise dosya içine konulmasından, aksi halde anılan tebligat noksanlığının giderilerek alınacak tebligat parçaları ile verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden ve temyiz vaki olursa bu hususta ek tebliğname düzenlenmesinden sonra iadesi için esası incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 09/12/2019 tarihinde oy birliğiyle karar verildi.
