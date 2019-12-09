@@ -1,0 +1,8 @@
+21. Hukuk Dairesi 2019/2764 E. , 2019/7615 K.
+
+"İçtihat Metni"MAHKEMESİ:Bölge Adliye Mahkemesi 11. Hukuk Dairesi
+TÜRK MİLLETİ ADINA
+
+Davacı, aksine Kurum işleminin iptali ile 1999, 2002, 2003, 2005 yılı tevkifatlarının tarafına ait olduğunun tespiti ile kurumca tevkifatlara göre adına işlem yapılması gerektiğinin ve bu tevkifat kesintilerine göre 1999 yılında ilk tevkifatı takip eden aydan 31.12.1999 tarihine kadar,2002 yılı tevkifatını takip eden ay başından 03.11.2002 tarihine kadar, 2005 yılı tevkifatını takip eden ay başından 31.12.2005 tarihine kadar tarım bağ-kur siortalısı olduğunun tespitine karar verilmesini istemiştir.İlk Derece Mahkemesince davanın kabulüne karar verilmesi üzerine taraf vekilince istinaf kanun yoluna başvurulmuştur.Bölge Adliye Mahkemesince davalı Kurum vekilinin istinaf başvurusunun esastan reddine davacı vekilinin istinaf isteminin kabulüne, İlk Derece Mahkemesi kararının kaldırılmasına, davanın kabulüne karar verilmiştir.Bölge Adliye Mahkemesi kararının davalı Kurum vekilince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+KARAR
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine, Bölge Adliye Mahkemesi kararında bir isabetsizlik bulunmadığından, davalı Kurum vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, dosyanın ilk derece Mahkemesine gönderilmesine, 09/12/2019 gününde oybirliğiyle karar verildi.
