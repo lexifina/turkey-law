@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2019/18961 E. , 2019/14567 K.
+
+"İçtihat Metni"Parada sahtecilik suçundan sanık ... hakkında 08.07.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nın 197/1. madde ve fıkrası uyarınca mahkumiyetine dair; İZMİR 2. Ağır Ceza Mahkemesinin 30.09.2015 gün ve 2015/107 esas, 2015/234 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafinin, suçun sabit olmadığına ve takdiri indirim uygulanmamasına yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 09.12.2019 gününde oybirliğiyle karar verildi.
