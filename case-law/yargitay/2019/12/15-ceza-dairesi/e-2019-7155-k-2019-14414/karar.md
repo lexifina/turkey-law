@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2019/7155 E. , 2019/14414 K.
+
+"İçtihat Metni"
+
+Güveni kötüye kullanma suçundan şüpheli ... ve ... haklarında yapılan soruşturma evresi sonunda İstanbul Anadolu Cumhuriyet Başsavcılığınca verilen 02/10/2018 tarihli ve 2018/179890 soruşturma, 2018/118439 sayılı kovuşturmaya yer olmadığına dair karara karşı yapılan itirazın kabulü ile anılan kararın kaldırılmasına ilişkin İstanbul Anadolu 8. Sulh Ceza Hâkimliğinin 09/04/2019 tarihli ve 2018/5150 değişik iş sayılı kararı aleyhine, Yüksek Adalet Bakanlığınca verilen 04/09/2019 gün ve 94660652-105-34-9706-2019 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 11/09/2019 gün ve 2019/86803 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+İstanbul Anadolu 8. Sulh Ceza Hâkimliğince, şüphelilerin ifadelerinin alınması ve birtakım belgelerin temin edilmesi gerektiğinden bahisle kovuşturmaya yer olmadığına dair karara karşı yapılan itirazın kabulü ile anılan kararın kaldırılmasına karar verilmiş ise de,
+5271 sayılı Ceza Muhakemesi Kanunu'nun 6545 sayılı Kanun'un 71. maddesi ile değişik 173/3. maddesinde yer alan, “Sulh ceza hâkimliği, kararını vermek için soruşturmanın genişletilmesine gerek görür ise bu hususu açıkça belirtmek suretiyle, o yer Cumhuriyet başsavcılığından talepte bulunabilir; kamu davasının açılması için yeterli nedenler bulunmazsa, istemi gerekçeli olarak reddeder...” ile şeklindeki düzenleme karşısında, Sulh Ceza Hâkimliğince soruşturmanın genişletilmesi kararı verilmesi ve Cumhuriyet savcılığınca söz konusu bu hususlarla ilgili eksiklikler giderildikten sonra şüpheliler hakkında itirazla ilgili bir karar verilmesi gerektiği gözetilmeden, doğrudan kovuşturmaya yer olmadığına dair kararın ortadan kaldırılmasına karar verilmesinde isabet görülmemiştir.
+5271 Sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden, İstanbul Anadolu 8. Sulh Ceza Hâkimliğinin 09/04/2019 tarihli ve 2018/5150 değişik iş sayılı kararının, 5271 sayılı CMK'nın 309. maddesi gereğince BOZULMASINA, aynı maddenin 4. fıkrasının (a) bendi uyarınca müteakip işlemlerin mahallinde merciince yerine getirilmesine, 09/12/2019 tarihinde oybirliğiyle karar verildi.
