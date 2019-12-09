@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2019/1315 E. , 2019/11490 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : İstinaf başvurusunun ESASTAN REDDİNE
+
+Davacının tazminat talebinin reddine ilişkin hüküm, Samsun Bölge Adliye Mahkemesi 3. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 23/10/2018 tarih, 2018/1612-2018/2446 sayılı "istinaf başvurusunun esastan reddine" ilişkin kararı davacı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekilinin, davacıya ait şirkete kayyum atanmasına ilişkin kararın hukuka aykırı olduğuna ve tazminat talebinin asıl davanın sonuna bağlı olmadığından esastan incelenmesi gerektiğine ilişkin tüm temyiz itirazlarının reddiyle, usul ve Kanuna uygun bulunan Samsun Bölge Adliye Mahkemesi 3. Ceza Dairesinin 23/10/2018 tarih, 2018/1612 Esas, 2018/2446 Karar sayılı istinaf başvurusunun esastan reddine ilişkin karara karşı yapılan temyiz isteminin isteme uygun olarak 5271 sayılı CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE; 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 8. maddesi ile değişik 304/1. maddesi uyarınca, dosyanın gereği için Giresun 2. Ağır Ceza Mahkemesine; kararın bir örneğinin de Samsun Bölge Adliye Mahkemesi 3. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE; 09/12/2019 tarihinde oybirliğiyle karar verildi.
