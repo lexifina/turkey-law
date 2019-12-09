@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2019/13100 E. , 2019/15658 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık ve konut dokunulmazlığının ihlali suçlarından verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+Sanık hakkında CMUK'nun 326/son maddesi uyarınca kazanılmış hakka konu olan ceza mahkemece 3.000,00 TL ve 80,00 TL adli para cezası olarak belirlenmesi suretiyle, infazın bu belirlenen miktar üzerinden yapılmasına karar verilmesi gerektiği gözetilmeden, kazanılmış hak oluşturduğundan bahisle sanığın 3.000,00 TL ve 80,00 TL adli para cezası ile cezalandırılmasına karar verilmesi,
+Bozmayı gerektirmiş, sanık ...’ın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından "aleyhe bozma yasağı ilkesi gereğince 1412 sayılı CMUK’nın 326/4 maddesi nazara alınarak; sanık hakkında hırsızlık suçundan verilen 4 yıl 2 ay hapis cezası ile konut dokunulmazlığını ihlal suçundan verilen 5 ay hapis cezası’nın; 2014/756 Esas ve 2015/22 Karar sayılı hükümde belirtilen miktara düşürülerek neticede sanığın 80,00 TL adli para cezası ve 3.000,00 TL adli para cezası ile cezalandırılmasına," cümlesinin çıkarılarak yerine "CMUK'nun 326/son maddesi uyarınca kazanılmış hak nedeniyle, sanığa hakkında hükmolunan 4 yıl 2 ay ve 5 ay hapis cezalarının 3.000,00 TL ve 80,00 TL adli para cezası üzerinden infazına" cümlesinin yazılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 09.12.2019 tarihinde oy birliğiyle karar verildi.
