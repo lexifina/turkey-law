@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2017/6502 E. , 2019/7302 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ... Yönetimi vekili, .... parsel sayılı taşınmazın bir bölümünün orman tahdit alanında kaldığı iddiasıyla tapusunun iptali ile orman niteliğiyle Hazine adına tescili, taşınmaza elatmanın önlenmesi ve üzerindeki şerhlerin kaldırılması istemiyle dava açmıştır.
+Mahkemece davanın kabulü ile dava konusu ..... parsel sayılı taşınmazın fen bilirkişi raporunda (B2) ile gösterilen 18,02 m2'lik bölümünün tapusunun iptali ile bu bölümün orman vasfı ile Hazine adına tesciline, davalı gerçek kişilerin elatmalarının önlenmesine, taşınmaz üzerindeki şerh terkin edilmiş olduğundan bu konuda karar verilmesine yer olmadığına karar verilmiş, hüküm davalı Hazine vekili tarafından temyiz edilmiştir.
+Dava, kesinleşen orman tahdidi nedeniyle tapu iptali ve tescil istemine ilişkindir.
+Yörede 1975 yılında yapılmış arazi kadastrosu ve sonuçları 13.10.1998 tarihinde ilan edilmiş orman kadastrosu ve 2/B çalışması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın fen bilirkişi raporunda (B2) ile gösterilen 18.02 m2'lik bölümünün orman tahdidi içinde kalan yerlerden olduğu ve dava tarihinde taşınmazın tapu kaydında Hazine yararına yazılmış 2/A ve 2/B şerhi bulunduğu ve yargılama sırasında şerhin kaldırıldığı belirlenerek yazılı biçimde hüküm kurulduğuna göre temyiz itirazlarının reddi ile usul ve kanuna uygun hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince Hazineden harç alınmasına yer olmadığına 10/12/2019 günü oy birliği ile karar verildi.
