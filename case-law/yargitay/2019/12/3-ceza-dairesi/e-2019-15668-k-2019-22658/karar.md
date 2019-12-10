@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2019/15668 E. , 2019/22658 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık hakkında yaralama suçundan hükmün açıklanmasının geri bırakılmasına dair verilen 02.02.2011 tarih, 2010/1398 Esas - 2011/28 sayılı kararın kesinleşmesinden sonra, denetim süresi içinde işlediği kasıtlı bir suçtan dolayı mahkum olması üzerine, dosyayı ele alan mahkemece duruşma açılarak, sanık hakkında yeniden yapılacak değerlendirme sonucu CMK'nin 231. maddesine uygun olarak hükmün açıklanması gerektiği gözetilmeden, yazılı şekilde dosya üzerinden karar verilmesi suretiyle savunma hakkının kısıtlanması,
+2) 02.02.2011 tarihli hükmün açıklanmasının geri bırakılmasına dair karardan sonra sanığın denetim süresi içinde yeni bir suç işlemesi sebebiyle dosya yeniden ele alınıp hüküm kururlurken, Türkiye Cumhuriyeti Anayasası'nın 141/3, 5271 sayılı CMK'nin 34, 230 ve 289. maddeleri uyarınca, mahkeme kararlarının Yargıtay denetimine olanak sağlayacak şekilde açık olması ve Yargıtay'ın bu işlevini yerine getirebilmesi için kararın dayandığı tüm kanıtların, bu kanıtlara göre mahkemenin ulaştığı sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmelerin, suça sanığın eyleminin ne olduğunun açık olarak gerekçeye yansıtılması gerekirken bu ilkelere uyulmadan gerekçeden yoksun olarak yazılı şekilde hüküm kurulması,
+3) Hükmün katılanın yokluğunda verildiği ve dosyada gerekçeli kararın katılana usulüne uygun tebliğ edildiğine ilişkin tebligat parçalarına rastlanılmadığı, bu eksikliğin giderilmesi kapsamında, varsa gerekçeli kararın katılana usulüne uygun olarak tebliğ olunduğuna dair tebligat parçalarının dosyasına eklenmesi, yok ise gerekçeli kararın usulüne uygun olarak katılana tebliği ve kararı temyiz ettiği takdirde temyiz dilekçesinin eklenmesi gerektiğinin gözetilmemesi,
+4) Sanık hakkında kasten yaralama suçundan kurulan hükümde, 5237 sayılı TCK'nin 86/2 maddesi uyarınca tayin olunan "4 ay hapis" cezasından TCK'nin 62. maddesi uyarınca (1/6) oranında indirim yapılırken hesap hatası yapılarak “3 ay 10 gün hapis cezası” yerine "3 ay 15 gün hapis cezasına” karar verilmesi suretiyle fazla ceza tayini,
+5) Dosya kapsamında yapılan yargılama giderleri hesaplanmadan yazılı şekilde hüküm kurulması,
+6) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme uygun olarak BOZULMASINA, 10.12.2019 gününde oy birliğiyle karar verildi.
