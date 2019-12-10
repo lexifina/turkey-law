@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2019/5961 E. , 2019/15774 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık, iş yeri dokunulmazlığının ihlali ve mala zarar verme suçlarından verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü;
+UYAP verilerine göre güneşin yaz saati uygulaması ile 20.05’te battığı, gecenin 21.05’te başladığı, kamera görüntülerine göre eylemin 21.35’te meydana geldiğinin anlaşılmasına rağmen sanık hakkında TCK’nun 143 ve 116/4. maddelerinin uygulanmaması ve Ceza Genel Kurulu’nun 2013/152 Esas ve 2016/55 Karar sayılı kararında kabul edildiği üzere mahkemece bir ödeme noktası belirlenmek suretiyle zararı gidermek isteyen sanığa zararı giderme imkanı sunulması gerekirken müştekinin zarar talebinin bulunmamasının mahkemece zarar tazmini olarak kabul edilerek mala zarar verme suçu bakımından TCK’nun 168/2 maddesi hükümlerine göre ½ oranında indirim yapılması, aleyhe temyiz olmadığından ve T.C. Anayasa Mahkemesinin hükümlerden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı kararı ile TCK'nun 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre, sanık ...’nın temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiriler dışında usûl ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 10/12/2019 tarihinde oy birliğiyle karar verildi.
