@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/28522 E. , 2019/14599 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Sanığın hizmet nedeniyle güveni kötüye kullanma suçundan beraatine ilişkin hüküm, O yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın Irak’a götürmek üzere teslim aldığı LPG yükünü boşalttıktan sonra tekrar Habur Gümrük Kapısı'na geldiğinde aracın yapılan boş tartımında 312 kg. eksikliğin tespit edildiği, sanığın bu miktar LPG yükünü satarak sarf ettiği, bu şekilde sanığın hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia edilen olayda; Habur Gümrük Müdürlüğü’nce yükün araçtan nasıl boşaltıldığı, mühürlerde oynama olup olmadığı, araca İskenderun’da yükleme yapılırken yakıt tanklarında bulunan akaryakıtın Habur’da yapılan ölçümlerde dikkate alınıp alınmadığı, İskenderun ile Habur arasındaki yolda tüketilen mazot miktarının tespit edilemediğine ilişkin cevabi yazısı ile müştekinin ise olaya ilişkin arşiv kayıtlarındaki belgelere ulaşılamadığı, bu nedenle aynı gün yüklenen diğer araçların tespit edilmesi ve bu araçların Habur Gümrük kapısından çıkış yapıp yapmadıklarının da saptanamadığı yönündeki beyanı birlikte değerlendirildiğinde, bozma ilamına uyularak, eksik hususlarının giderilmiş olduğunun anlaşılması karşısında; sanığın atılı suçu işlemediğine dair savunmasının aksine mahkumiyetine yeter derecede, her türlü şüpheden uzak delilin elde edilemediği gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; O yer Cumhuriyet savcısının suçun temyiz itirazlarının reddiyle, hükmün ONANMASINA, 10/12/2019 tarihinde oybirliğiyle karar verildi.
