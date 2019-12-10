@@ -1,0 +1,18 @@
+4. Ceza Dairesi 2019/6831 E. , 2019/19386 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Siyasi hakların kullanılmasının engellenmesi
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, iddianameye konu olayın 25/02/2006 tarihinde gerçekleşmesine karşın, gerekçeli karar başlığında suç tarihinin 01/03/2006 olarak gösterilmesinin mahallinde giderilebilir maddi hata niteliğinde olduğu kabul edilerek ve hükmolunan ceza miktarı nedeniyle sanık ... müdafiinin duruşmalı inceleme isteğinin 1412 sayılı CMUK’nın 318/1. maddesi uyarınca reddine karar verilerek, dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1-2820 sayılı Siyasi Partiler Yasası’nın partilerde “seçimlerin yapılması” başlıklı 21 nci maddesinde , “Siyasi partilerin genel merkez, il ve ilçe organları seçimleri ile il kongresi ve büyük kongre delegelerinin seçimleri, yargı gözetimi altında gizli oy ve açık tasnif esasına göre aşağıdaki şekilde yapılır” (2820, m.21/1) ve “26 Nisan 1961 tarihli ve 298 sayılı Seçimlerin Temel Hükümleri ve Seçmen Kütükleri Hakkında Kanunun bu Kanuna aykırı olmayan hükümleri, önseçimlerde ve kullanılacak parti seçmen kütükleri hakkında da uygulanır” (2820, m.39) düzenlemelerinin yer aldığı,
+2820 sayılı Yasanın 21 ve 39 ncu maddeleri ile 298 sayılı Yasanın 16/7 ve 20/7 nci maddeleri birlikte değerlendirildiğinde, 298 sayılı Seçimlerin Temel Hükümleri ve Seçmen Kütükleri Hakkında Yasa hükümlerinin siyasal partilerin il ve ilçe seçimleri bakımından da uygulanabilirliğini ortaya koyduğu ve bu düzenlemelerin, partinin iç oylamalarının da kamusal yön kazandığına işaretle, konunun 298 sayılı Yasa kapsamında değerlendirilmesini zorunlu kıldığı,
+Bu değerlendirmeler ışığında, 25/02/2006 tarihinde Milliyetçi Hareket Partisi Afşin ilçe Başkanlığı yönetim kurulu üyelikleri ve il delegeliklerini belirleme amacıyla yapılan seçimde sanığın kimliği belirlenemeyen bir kişi ile birlikte hareket ederek oyların sayımı esnasında oy pusulalarının konulduğu ilçe seçim müdürlüğüne ait sandığa tiner döküp ateşe vererek sandığı ve oy pusulalarını yakmak suretiyle gerçekleştirdiği kabul edilen ve doğrudan parti ve partililerle ilgili olmayan eylemi hakkında 298 sayılı Seçimlerin Temel Hükümleri ve Seçmen Kütükleri hakkında kanunun 161. maddesinde düzenlenen oy sandığı üzerinde suçlar başlıklı hükmün uygulanması gerektiği gözetilmeden, yazılı şekilde sanığın TCK'nın 114/2. maddesi uyarınca mahkumiyetine karar verilmesi,
+
+2-Kabule göre de;
+a-Sanık hakkında TCK'nın 62. maddesi uygulanması sırasında sonuç cezanın 4 yıl 2 ay hapis yerine hesap hatası nedeniyle 3 yıl 14 ay hapis olarak eksik tayin edilmesi,
+b-Anayasa Mahkemesi'nin 24.11.2015 günü, Resmi Gazete'de yayınlanarak yürürlüğe giren 08.10.2015 gün ve 2014/140 esas, 2015/85 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin kararının yeniden değerlendirilmesi zorunluluğu,
+Kanuna aykırı ve sanık ... müdafiinin temyiz nedenleri yerinde görüldüğünden, HÜKMÜN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yeniden hüküm kurulurken karşı temyiz olmadığından ceza miktarı açısından 1412 sayılı CMUK'nın 326/son maddesinin gözetilmesine, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 10/12/2019 tarihinde oybirliğiyle karar verildi.
