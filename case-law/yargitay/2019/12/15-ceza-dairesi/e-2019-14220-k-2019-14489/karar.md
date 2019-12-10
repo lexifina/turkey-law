@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2019/14220 E. , 2019/14489 K.
+
+"İçtihat Metni"
+
+Dolandırıcılık ve sahtecilik suçlarından sanık ...’ın mahkumiyetine dair Konya 4. Ağır Ceza Mahkemesi'nin 14/01/2015 tarihli ve 2013/43 esas, 2015/18 sayılı karar lehine vaki temyiz istemi bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 07/05/2019 gün ve 2015/79548 sayılı tebliğnamesi ile dairemize gönderilmiş, Dairemizin 24/09/2019 gün ve 2019/4978 Esas 2019/8723 sayılı kararıyla hükmün onanmasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan Kanunun 99. maddesiyle değişik 5271 sayılı CMK’nın 308.maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine dosya incelenerek gereği düşünüldü,
+Sanığın savunmasının alındığı 17/04/2013 tarihinde cezaevinde hükümlü olmadığı, bu tarihten sonra hükümden önce 18/11/2014 tarihinde cezaevine girdiği ve cezaevinde bulunduğu dönemde duruşmalara katılmak hususunda talepte bulunmadığı, kaldı ki temyiz dilekçesinde de bu yönde bir talep ve itirazı olmadığı gibi, sadece dosyasının sonucundan bilgi almak istediğini belirttiği anlaşılmakla savunma hakkının kısıtlandığına dair Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görülmediğinden REDDİNE,
+Dairemizin 24/09/2019 gün ve 2019/4978 Esas, 2019/8723 Karar sayılı kararının KALDIRILMASINA YER OLMADIĞINA, itirazın incelenmesi için dosyanın Yargıtay Ceza Genel Kurul Başkanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 10/12/2019 tarihinde oybirliğiyle karar verildi.
