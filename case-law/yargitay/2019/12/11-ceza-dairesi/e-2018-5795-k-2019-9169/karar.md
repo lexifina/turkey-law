@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2018/5795 E. , 2019/9169 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Bozmaya uyularak yapılan duruşmaya, toplanıp gerekçeli kararda gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında, yetkisi olmadığı şirket adına düzenlediği çekleri katılanlara vermek suretiyle resmi belgede sahtecilik suçunu işlediğinin iddia ve kabul olunduğu olayda; Yargıtay Ceza Genel Kurulu'nun 22.04.2014 tarih ve 2013/11-397 Esas, 2014/202 Karar sayılı ilamında da belirtildiği üzere, 5237 sayılı TCK'nin “Kamu güvenine karşı suçlar” bölümünde düzenlenen ve belgenin gerçeğe aykırı olarak düzenlenmesi ile kamu güveninin sarsıldığı kabul edilerek suç sayılıp yaptırıma bağlanan “resmi belgede sahtecilik” suçlarının hukuki konusunun kamu güveni olduğu, suçun işlenmesi ile kamu güveninin sarsılması dışında, bir veya birden fazla kişinin de haksızlığa uğrayıp suçtan zarar görmesi halinde dahi, suçun mağdurunun toplumu oluşturan bireylerin tamamının, diğer bir ifadeyle kamunun olduğuna dair kabulünün etkilenmeyeceği, eylemin belirli bir kişinin zararına olarak işlenmesi halinde bu kişinin mağdur değil, suçtan zarar gören olacağının kabulü gerekeceği de gözetilerek; sanığın fiillerinin farklı zamanlarda işlenen zincirleme suçları oluşturduğu gözetilmeden, beş kez resmi belgede sahtecilik suçundan hüküm kurulması;
+Yasaya aykırı, sanık müdafinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 10.12.2019 tarihinde oy birliğiyle karar verildi.
