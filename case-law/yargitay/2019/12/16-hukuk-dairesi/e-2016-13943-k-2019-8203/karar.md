@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/13943 E. , 2019/8203 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, Pervari İlçesi Ekindüzü Köyü çalışma alanında bulunan 154 ada 9, 12 ve 15 parsel sayılı 6.608.55, 4.867,23 ve 9.563,31 metrekare yüzölçümündeki taşınmazlar, kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı Hazine, çekişme konusu taşınmazların mütegayyip eşhastan kalıp devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasıyla, tapu kaydına ve vergi kaydına dayanarak dava açmıştır. Mahkemece, usule ilişkin bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazların tespit gibi tescillerine karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 10.12.2019 gününde oybirliği ile karar verildi.
