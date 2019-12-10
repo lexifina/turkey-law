@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2018/9613 E. , 2019/20068 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız elatılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine Ankara Bölge Adliye Mahkemesinin 14. Hukuk Dairesince istinaf isteminin kabulü ile HMK'nun 353/1-b-3 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava ve birleştirilen davalar, kamulaştırmasız elatılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince dava ve birleştirilen davalarınn kabulüne ilişkin olarak verilen karara karşı, davalı idare vekili tarafından yapılan istinaf başvurusunun Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesince kabulü ile ilk derece mahkemesince verilmiş olan karar kaldırılmak suretiyle yeniden esas hakkında karar verilmiş; hüküm, davalı idare vekilince temyiz edilmiştir.
+Karar tarihinde yürürlükte bulunan 6100 sayılı Hukuk Muhakemeleri Kanununun 362/1-a maddesi gereğince, miktarı veya her paydaş için değeri 47.530,00-TL'yi geçmeyen davalara ilişkin olarak Bölge Adliye Mahkemesi kararları kesin olup bu kararlar aleyhine temyiz yoluna başvurulamaz. Bu itibarla davalı idare vekilinin birleştirilen davaların davacılarından Birsen Yıldırım, Derviş Yıldırım, Birol Yıldırım, Zafer Yıldırım,..., ..., ..., ..., ..., ... ve ... yönünden temyiz talebinin reddine karar verilmiştir.
+Asıl davanın davacısı ... ile birleştirilen davaların davacıları ..., ..., ... ve ... yönünden davalı idare vekilinin temyizine gelince;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki Etimesgut ilçesi, Erler Mahallesi 44987 ada 1 ile 42420 ada 15 parsel sayılı taşınmazlara değer biçilmesine ve alınan rapor uyarınca bedelinin tahsiline karar verilmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun kabulü ile asıl davada talepte bulunulan ve üzerinden hat geçmediği anlaşılan 42421 ada 7 parsel yönünden davanın reddine karar verilmemiş olması nedeniyle 6100 sayılı HMK’nun 353/1-b-3 maddesi uyarınca ilk derece mahkemesince verilmiş olan karar kaldırılmak suretiyle yeniden esas hakkında hüküm kurulmasında bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 10/12/2019 gününde oybirliğiyle karar verildi.
