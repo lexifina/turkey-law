@@ -1,0 +1,14 @@
+19. Ceza Dairesi 2019/31614 E. , 2019/15310 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6222 Sayılı Kanuna Muhalefet
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+I) Sanık hakkında 6222 sayılı Kanun’un 18/9. maddesine muhalefet suçundan kurulan hükme yönelik temyiz istemine ilişkin olarak;
+14.04.2011 gün ve 27905 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6217 sayılı Yargı Hizmetlerinin Hızlandırılması Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 23. maddesi ile 5271 sayılı Ceza Muhakemesi Kanunu'nun 272. maddesinin 3. fıkrasının (a) bendinde “hapis cezasından çevrilen adlî para cezaları hariç olmak üzere sonuç olarak belirlenen 3.000 Türk Lirası dâhil adlî para cezasına mahkûmiyet hükümlerine karşı istinaf yoluna başvurulamayacağı” şeklinde yapılan değişiklik ve 6217 sayılı Kanun'un 26. maddesi ile 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkındaki Kanuna eklenen “bölge adliye mahkemeleri faaliyete geçinceye kadar hapis cezasından çevrilenler hariç olmak üzere, sonuç olarak belirlenen üçbin Türk Lirası dâhil adlî para cezasına mahkûmiyet hükümlerine karşı temyiz yoluna başvurulamaz” şeklindeki geçici 2. maddesi göz önünde bulundurulduğunda, 14.04.2011 tarihinden sonra doğrudan hükmolunan 3.000 Türk Lirası dahil adli para cezalarına ilişkin mahkumiyet hükümleri kesin nitelikte olduğu cihetle, sanık müdafiinin temyiz talebinin, tebliğnameye uygun olarak, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 317. maddesi uyarınca REDDİNE,
+II) Sanık hakkında 6222 sayılı Kanun’un 16/1. maddesine muhalefet suçundan kurulan hükme yönelik temyiz istemine ilişkin olarak;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Suç tarihi itibariyle, yürürlükte bulunan 6259 sayılı Kanun’un 5. maddesi ile değişik 6222 sayılı Kanun’un 16/1. maddesinde, sanığın sabit görülen eylemi için, 5237 sayılı Kanun’un 75. maddesi uyarınca önödeme kapsamında bulunan, 20 günden az olmamak üzere adli para cezası öngörüldüğü cihetle, sanık hakkında 6222 sayılı Kanun’un 16/1. maddesinin 6259 sayılı Kanun ile değiştirilmeden önceki haline göre, temel ceza 3 ay hapis cezası belirlenmek suretiyle, yüksek ceza tayini,
+Kanuna aykırı olup, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, HÜKMÜN, tebliğnameye aykırı olarak, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 10/12/2019 tarihinde oy birliğiyle karar verildi.
