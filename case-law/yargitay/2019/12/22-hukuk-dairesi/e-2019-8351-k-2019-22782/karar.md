@@ -1,0 +1,22 @@
+22. Hukuk Dairesi 2019/8351 E. , 2019/22782 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili, davacının davalı işyerinde en son insan kaynakları şefi olarak 17.02.2003-24.07.2014 tarihleri arasında çalıştığını, iş sözleşmesini 15 yıl ve 3600 gün prim şartını sağladığından emeklilik nedeniyle feshettiğini, işyerinde normal mesai saatleri 08:00-18:00 arası olmasına rağmen hergün saat 20:00 a kadar çalıştığını, bilgisayar sistemindeki sorunlar nedeniyle hafta sonu da çalıştığını beyanla fazla çalışma ve hafta tatili ücreti alacağının tahsilini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı vekili; zamanaşımı itirazında bulunarak davacının kendi isteğiyle işten ayrıldığını, cumartesi ve hafta sonu çalışmadığını çalışmasının 08:00-18:00 saatleri arasında olup haftalık 45 saati aşan çalışmasının bulunmadığını savunarak davanın reddini istemiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan deliller ve bilirkişi raporuna dayanılarak, davacının fazla mesai ücreti talebinin reddine, hafta tatili ücreti talebinin kısmen kabulüne karar verilmiştir. Dairemizin 18.12.2018 tarihli 2017/19098 esas, 2018/27658 karar sayılı kararı ile “ davacının 2013 yılı 8. ayda insan kaynakları şefi olduğu, üst kadrosunda insan kaynakları direktörü ve şirket yetkilileri olduğundan kendi mesaisini kendisi belirleyen yönetici konumunda olmadığı, tanıklarca davacının kapsam dışı personel olup kart basma zorunluluğu olmadığı belirtildiği halde davacıya ait işe giriş çıkış kayıtlarında kart basılan dönemlerin bulunduğu anlaşıldığından kart basılan dönemde bu kayıtlara itibar edilerek kart basılmayan dönem için ise davacının ... 6. İş Mahkemesinin 2014/822 esas sayılı dosyasında bilirkişi raporuna yansıyan beyanları ile tüm dosya kapsamı ve tanık beyanları birlikte değerlendirilerek fazla çalışma alacağının hesaplanması gerektiği gerekçesiyle” bozulmasına karar verilmiştir. Mahkemece bozma ilamına uyulmasına dair ara karar verilerek bozma gerekleri yerine getirilmeksizin işe giriş çıkış saatleri konusunda işverence sunulan kart basım kayıtları dikkate alınmaksızın ve yeniden hesap yaptırılmaksızın tanık beyanlarına göre hesaplama yapılan önceki rapora göre hüküm kurulmuştur.
+Temyiz:
+Karar davalı vekili tarafından temyiz edilmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Somut olayda, Mahkemece, Dairemizin bozma ilamına uyulmasına karar verilmesine rağmen bozma kararı doğrultusunda inceleme yapılıp yapılmadığının belirlenmesi gerekmektedir.
+Mahkemece 14.05.2019 tarihli celsede bozma ilamına uyulmasına karar verildiği ve bozma ilamında belirtilen hususlar araştırılmadan karar verildiği anlaşılmaktadır. Vermiş olduğu bir hüküm Yargıtay tarafından bozulan ve Yargıtayın bu bozma kararına gerek iradi ve gerekse kanuni şekilde uymuş olan yerel Mahkeme, bozma kararı doğrultusunda inceleme yapmak ve hüküm kurmak zorundadır. Bozma ilamına uyulduğunda, bozma kararı lehine olan taraf için usuli kazanılmış hak oluşturduğundan, Mahkemece bozma gereklerinin yerine getirilerek karar verilmesi zorunludur. Yerel Mahkemece bozmaya uyulmuş, ancak bozma doğrultusunda değerlendirme yapılmaksızın karar verilmiştir. Önceki raporda bilirkişi kayıtların düzensiz olması nedeniyle kayıtlara itibar edilmediğini belirterek tanık beyanı ve davacının başka dosyadaki kendi beyanını dikkate alarak hesaplama yapmıştır. Bozma gerekçesi kart basılan dönemlerin hafta hafta ayrıca değerlendirilmesi gerektiği yönündedir. Kart basılan dönemde bu kayıtlara itibar edilerek kart basılmayan dönem için ise davacının ... 6. İş Mahkemesinin 2014/822 esas sayılı dosyasında bilirkişi raporuna yansıyan beyanları ile tüm dosya kapsamı ve tanık beyanları birlikte değerlendirilerek hüküm kurulması gerekirken Mahkemece bozma gerekleri yerine getirilmeden karar verilmesi isabetsiz olup yeniden bozmayı gerektirmiştir.
+SONUÇ: Bu nedenlerle mahkeme kararının BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 10.12.2019 tarihinde oybirliği ile karar verildi.
