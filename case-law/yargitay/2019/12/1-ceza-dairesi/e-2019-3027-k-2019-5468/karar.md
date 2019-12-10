@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2019/3027 E. , 2019/5468 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Öldürmeye teşebbüs
+HÜKÜM : a) Mağdur ...'u öldürmeye teşebbüs suçundan; Afyonkarahisar 1. Ağır Ceza Mahkemesinin 15/10/2018 gün ve 2018/62 esas-2018/462 karar sayılı, sanığın "öldürmeye teşebbüs" suçundan TCK'nin 81, 35, 53. maddeleri uyarınca 12 yıl hapis cezasına ilişkin hükmün, sanık müdafiinin yasal süresi içinde istinafı üzerine, CMK'nin 280/1-a maddesi uyarınca istinaf başvurusunun esastan reddi,
+b) Mağdur ...'i öldürmeye teşebbüs suçundan; Afyonkarahisar 1. Ağır Ceza Mahkemesinin 15/10/2018 gün ve 2018/62 esas-2018/462 karar sayılı, sanığın "öldürmeye teşebbüs" suçundan TCK'nin 81, 35, 53. maddeleri uyarınca 12 yıl hapis cezasına ilişkin hükmün, sanık müdafiinin yasal süresi içinde istinafı üzerine, CMK'nin 280/1-a maddesi uyarınca istinaf başvurusunun esastan reddi,
+c) Ruhsatsız silah taşıma suçundan; Afyonkarahisar 1. Ağır Ceza Mahkemesinin 15/10/2018 gün ve 2018/62 esas-2018/462 karar sayılı, sanığın "ruhsatsız silah taşıma" suçundan 6136 sayılı Kanunun 13/1; TCK'nin 52, 53. maddeleri uyarınca 1 yıl 6 ay hapis ve 800 TL adli para cezasına ilişkin hükmün, sanık müdafiinin yasal süresi içinde istinafı üzerine, CMK'nin 280/1-a maddesi uyarınca istinaf başvurusunun esastan reddi.
+
+TÜRK MİLLETİ ADINA
+
+Sanık ... hakkında 6136 sayılı Yasaya aykırılık suçu nedeniyle verilen hükmün incelenmesinde, yerel mahkemece hükmolunan cezanın miktarı gözetildiğinde istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararının 5271 sayılı CMK'nin 286/2-a maddesi uyarınca temyizi mümkün olmadığından, 5271 sayılı CMK'nin 298. maddesi gereğince sanık ... müdafiinin temyiz istemlerinin reddine karar verilmiştir.
+Sanık ... hakkında mağdurlar ... ve...'e yönelik kasten öldürmeye teşebbüs suçlarından yerel mahkemece kurulan mahkumiyet hükümlerine yönelik yapılan istinaf başvurusu üzerine verilen karara karşı sanık ... ve müdafiinin temyiz istemi ile ilgili yapılan incelemede;
+Konya Bölge Adliye Mahkemesi 1. Ceza Dairesinin 03/12/2018 gün ve 2018/119 esas, 2018/124 sayılı kararında isabetsizlik görülmemiş olduğundan, sanık müdafiinin meşru savunmaya, haksız tahrikin varlık ve derecesine, suç niteliğine yönelen ve yerinde görülmeyen temyiz itirazlarının tebliğnamedeki düşünce gibi ESASTAN REDDİNE, aynı Kanunun 304/1. maddesi uyarınca dosyanın Afyonkarahisar 1. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise Konya Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Bassavcılığına TEVDİİNE, 10/12/2019 gününde oy birliği ile karar verildi.
