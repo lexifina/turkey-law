@@ -1,0 +1,18 @@
+14. Hukuk Dairesi 2019/2175 E. , 2019/8492 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 23/01/2015 gününde verilen dilekçe ile tapu iptali ve tescil, ikinci kademede tazminat talebi üzerine yapılan duruşma sonunda; tapu iptali ve tescil isteminin reddine, tazminat isteminin kabulüne dair verilen 22/03/2016 günlü hükmün Yargıtayca incelenmesi bir kısım davalılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Dava, yükleniciden bağımsız bölüm temlik alınmasına dayalı tapu iptali ve tescil istemine ilişkindir.
+Davacı, arsa payı karşılığı inşaat sözleşmesi uyarınca yükleniciye düşen C blok, 1. kat, kuzey-güney cepheli daireyi temlik aldığını, arsa sahibinin vefatı nedeniyle henüz kat irtifakının kurulamadığını; ... Belediyesi Kentsel Dönüşüm Projesi kapsamında taşınmazın bulunduğu bölgenin kamulaştırma işlemlerine başlandığını, kat irtifakı kurulamadığı için kamulaştırma bedelinin arsa sahibine ödeneceğini ileri sürerek dava konusu dairenin tapusunun iptali ve adına tescilini olmazsa tazminini bu da mümkün değilse kamulaştırma bedelinin yapı ve zemin bedeli olarak davacıya ödenmesini dava ve talep etmiştir.
+Davalı ... varisleri, davanın reddini savunmuşlardır.
+Mahkemece, davacının terditli taleplerinden alacak talebinin kabulü ile; davacıya ait dairenin arsa payına isabet eden kamulaştırma bedelinin davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine, davacının tapu iptali ve tescil talebinin şartlar oluşmadığından reddine, karar verilmiştir.
+Hükmü, davalı ... varisleri vekili temyiz etmiştir.
+Davacı vekili ile davalı ... varisleri vekili tarafından mahkemesine sunulan 10.03.2017 tarihli dilekçede taraflar, aralarında akdettikleri protokol gereğince davalarından geri dönülmez bir biçimde tüm sonuçlarıyla birlikte feragat ettiklerini, birbirlerinden yargılama masrafı vs. talebinde bulunmayacaklarını bildirmişlerdir.
+Davacı vekilinin ... 4. Noterliğinin 03.12.2013 tarihli 19590 yevmiye numaralı vekaletnamesinde davadan feragat yetkisi bulunduğu anlaşılmıştır.
+6100 sayılı HMK’nin 307. maddesinde feragatin, davacının, talep sonucundan kısmen veya tamamen vazgeçmesi olduğu belirtilmiştir.
+6100 sayılı HMK’nin “Feragat ve kabulün şekli” başlıklı 309. maddesi hükmüne göre de feragat ve kabul, dilekçeyle veya yargılama sırasında sözlü olarak yapılır. Feragat ve kabulün hüküm ifade etmesi, karşı tarafın ve mahkemenin muvafakatine bağlı değildir. Kısmen feragat veya kabulde, feragat edilen veya kabul edilen kısmın, dilekçede yahut tutanakta açıkça gösterilmesi gerekir. Feragat ve kabul, kayıtsız ve şartsız olmalıdır.
+Yukarıda belirtildiği üzere feragatin kati bir hükmün hukuki neticelerini hasıl edeceği hükme bağlanmıştır. Yine belirtmek gerekir ki feragatin geçerliliği karşı tarafın muvafakatine bağlı değildir. Etkisini onu yapanın tek yönlü irade beyanı ile doğurur. Yargıtay’ın yerleşmiş uygulamaları da bu doğrultudadır. (11.4.1940 tarihli ve 70 sayılı Yargıtay İçtihadı Birleştirme Kararı, Yargıtay Hukuk Genel Kurulunun 27.05.1992 tarihli ve 1992/2-250/364 sayılı kararı)
+Bu nedenle kararın davacı vekilinin davadan feragati hakkında mahkemesince bir karar verilmek üzere bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle bir kısım davalılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair hususların şimdilik incelenmesine yer olmadığına, istek halinde temyiz harcının yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 10/12/2019 tarihinde oy birliği ile karar verildi.
