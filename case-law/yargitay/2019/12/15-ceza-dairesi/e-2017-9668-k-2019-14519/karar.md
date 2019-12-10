@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/9668 E. , 2019/14519 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Serbest meslek sahibi kişilerin dolandırıcılığı
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık suçundan sanık hakkında verilen beraat hükmü, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılanın, Gastroenteroloji Dal Merkezi sahibi olduğu, tıp merkezini hastaneye çevirmek amacıyla AB standartlarında proje hazırlatmak ve sunmak için sanık ...'ün AB Özel Proje Eğitim Kursu adı altındaki iş yerinde sanık ile görüşerek verilecek kurs eğitimi de dahil yapılacak projenin 15 gün sonra teslim edilmek üzere aralarında yaptıkları sözlü anlaşma gereği katılanın sanığa 7500.00 TL gönderdiği, sanığın İstanbul'dan bir hoca ile Ankara'dan birileri ile görüşeceğim diyerek katılanı oyaladığı, sanığın AB standartlarında proje yapacağını söyleyerek para aldıktan sonra projeyi hazırlamamak suretiyle nitelikli dolandırıcılık suçunu işlediği iddia edilen olayda, sanık savunması, katılan ve tanık beyanları ve tüm dosya kapsamı uyarınca, bilirkişi raporunda da belirtildiği üzere sanık ile katılan arasında sözlü anlaşma olduğu ve anlaşmanın gereğini yerine getirmediği anlaşılmakla, sanığın eyleminin 24/10/2019 tarih ve 30928 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun’un 26. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. maddeleri gereğince uzlaştırma kapsamındaki TCK.nın 155/2. maddesinde öngörülen hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğu gözetilmeden sanığın mahkumiyeti yerine yazılı şekilde beraatine hükmedilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle 5320 sayılı Kanun'un 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 10/12/2019 tarihinde oybirliğiyle karar verildi.
