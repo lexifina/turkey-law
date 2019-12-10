@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/2696 E. , 2019/11632 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 22/3, 62/1, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii, katılan vekili, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin Yıldız Teknik Üniversitesinden rapor alınması gerektiği, beraat verilmesi gerektiğine ilişkin, katılan vekilinin sanığın bilirkişi raporuna göre de birden fazla kural ihlali yaptığı, daha fazla teşdit yapılması gerektiğine ilişkin ve mahalli Cumhuriyet savcısının yerinde görülmeyen sair temyiz itirazlarının reddine; ancak;
+Sanık hakkında belirlenen temel cezasında TCK'nın 22/3. maddesi uyarınca 1/3 oranında artırım yapılması sırasında hesap hatası sonucu 3 yıl 4 ay hapis cezası yerine 2 yıl 16 ay hapis, yine bu cezasından da TCK'nın 62. maddesi uyarınca 1/6 oranında indirim yapılırken 2 yıl 9 ay 10 gün hapis cezası yerine 1 yıl 21 ay 10 gün hapis cezasına hükmedilmek suretiyle sanık hakkında eksik ceza tayini,
+Kanuna aykırı olup, katılan vekili ile mahalli Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün 1 nolu bendinin 1.paragrafındaki “2 yıl 16 ay hapis” ibaresi çıkarılarak yerine “3 yıl 4 ay hapis” ibaresinin eklenmesi, yine 1 nolu bendin 3. paragrafındaki “1 yıl 21 ay 10 gün hapis” ibaresi çıkarılarak yerine “2 yıl 9 ay 10 gün hapis” ibaresinin eklenmesi suretiyle sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA; isteme uygun olarak 10/12/2019 tarihinde oybirliğiyle karar verildi.
