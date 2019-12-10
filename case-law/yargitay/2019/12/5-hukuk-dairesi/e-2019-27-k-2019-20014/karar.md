@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2019/27 E. , 2019/20014 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili için açılan ilk davada saklı tutulan bölümün tahsili davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine Ankara Bölge Adliye Mahkemesi 14.Hukuk Dairesince istinaf isteminin davalı idare yönünden esastan reddine, davacılar yönünden ise kabulü ile HMK'nun 353/1-b-3 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Kamulaştırmasız el atılan taşınmaz bedelinin tahsili için açılan ilk davada saklı tutulan bölümün tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kısmen kabulüne ilişkin olarak verilen karara karşı, taraf vekillerince yapılan istinaf başvurusunda Ankara Bölge Adliye Mahkemesi 14.Hukuk Dairesince davalı idare vekilinin istinaf başvurusunun HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine, davacılar vekilinin ise kabulü ile acele el koyma bedelinin mahsubuyla yetinilmesi gerektiğinden bahisle 353/1-b-3 maddesi uyarınca yeniden esas hakkında hüküm kurulmasına dair verilen karar, taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçeler göre; Ankara ili, Altındağ ilçesi, 19974 ada 1 parsel sayılı taşınmaza emsal incelemesi yapılarak zeminine, üzerindeki yapıya dava tarihindeki resmi birim fiyatları esas alınıp, yıpranma payı düşülmek suretiyle değer biçilmesinde ve acele el koyma bedelinin mahsubuyla HMK'nun 353/1-b-3 maddesi uyarınca yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, taraflardan peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 10/12/2019 gününde oybirliğiyle karar verildi.
