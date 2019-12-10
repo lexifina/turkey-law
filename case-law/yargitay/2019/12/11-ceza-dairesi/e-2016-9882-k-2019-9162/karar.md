@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/9882 E. , 2019/9162 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : Beraat
+
+Sanık hakkında 2009 takvim yıllarında sahte fatura kullanmak suçundan açılan kamu davasında, sanığın faturaların gerçek mal alışverişine dayandığını savunmasına rağmen suça konu faturaları düzenleyen AKS Mensucat yetkilisi hakkında sahte fatura düzenlemekten vergi tekniği raporunun bulunması karşısında; gerçeğin kuşkuya yer vermeyecek şekilde tespit edilmesi bakımından, faturaları düzenleyen mükellef ile sanığa ait defter ve belgeler üzerinde bilirkişi incelemesi yaptırılarak, faturaların gerçek alım satım karşılığı olup olmadığının, mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri, bedellerinin ödendiğine ilişkin ticari teamüle uygun kanıtlama yeteneği olan geçerli ödeme belgeleri ve satıcının kasasına ya da banka hesabına girip girmediğinin tespiti ile faturaları düzenleyen mükellefin yeterli üretimi, mal girişi ya da stoku olup olmadığının araştırılması, faturaları düzenleyen kişilerin, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak düzenlediklerinin sorulması, toplanan tüm deliller değerlendirilip sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden, eksik araştırma ve inceleme ile hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz talepleri bu nedenle yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 10.12.2019 tarihinde oy birliği ile karar verildi.
