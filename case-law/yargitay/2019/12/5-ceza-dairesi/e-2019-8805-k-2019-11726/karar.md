@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8805 E. , 2019/11726 K.
+
+"İçtihat Metni"Atatürk'ün hatırasına alanen hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; ... Asliye Ceza Mahkemesiyle ... 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 4. Asliye Ceza Mahkemesinin 30/09/2019 gün ve 2019/1109 E. 2019/1107 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 10/12/2019 tarihinde oy birliğiyle karar verildi.
