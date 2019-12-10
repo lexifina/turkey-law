@@ -1,0 +1,9 @@
+21. Hukuk Dairesi 2018/7375 E. , 2019/7640 K.
+
+"İçtihat Metni"MAHKEMESİ:Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+TÜRK MİLLETİ ADINA
+
+Davacı, davalı işçinin maluliyet oranının tespiti ile tespit edilecek maluliyet oranına göre davalının geçici iş göremezlik gelirine ve sürekli iş göremezlik gelirinin belirlenmesinin tespiti davasının yapılan yargılaması sonunda; İlk Derece Mahkemesince davanın reddine karar verilmesi üzerine davacı vekilince istinaf kanun yoluna başvurulmuştur.
+Bölge Adliye Mahkemesince, davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.Bölge Adliye Mahkemesi kararının süresi içinde temyizen incelenmesi davacı vekilince duruşmalı olarak istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 10/12/2019 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davacı şirket yetkilisi ... ile vekili Avukat ... ve davalılardan Kurum vekili Avukat ... geldiler. Diğer davalı adına kimse gelmedi. Duruşmaya başlanarak hazır bulunan davacı şirket yetkilisi ile Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü ve aşağıdaki karar verildi.
+KARAR
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine, Bölge Adliye Mahkemesi kararında bir isabetsizlik bulunmadığından, davalı vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, dosyanın ilk derece Mahkemesine gönderilmesine, davalı ... yararına takdir edilen 2.037,00 TL duruşma vekalet ücretinin karşı tarafa yükletilmesine, aşağıda yazılı temyiz harcının temyiz edene yükletilmesine, 10/12/2019 gününde oybirliğiyle karar verildi.
