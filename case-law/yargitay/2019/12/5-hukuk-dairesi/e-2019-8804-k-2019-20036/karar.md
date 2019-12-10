@@ -1,0 +1,22 @@
+5. Hukuk Dairesi 2019/8804 E. , 2019/20036 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında Daireden çıkan kararı kapsayan 08/04/2019 gün ve 2017/34886 Esas - 2019/6567 Karar sayılı ilama karşı davacılar vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+- K A R A R –
+
+Kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrisimisil istemine ilişkin davanın mahkemece bozma ilamı uyarınca inceleme ve işlem yapılarak kabulüne dair verilen hüküm, davacılar ile davalı ... vekillerinin temyizi üzerine Dairemizce bozulmuş; bu karara karşı, davacılar vekilince karar düzeltme isteminde bulunulmuştur.
+Davacılar vekilinin sair karar düzeltme istekleri HUMK'nun 440.maddesinde yazılı nedenlerden hiçbirisine uymadığından yerinde değildir. Ancak;
+Kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil davası; dava açıldığı tarihte taşınmazın değerinin davacı tarafça tam ve kesin olarak belirlenmesi mümkün olmadığından HMK'nun 107/1.maddesi uyarınca belirsiz alacak davası niteliğindedir.
+Yargılama sırasında toplanan deliller sonunda tazminat miktarının tam ve kesin olarak belirlenmesinin mümkün olduğu anda, davacı iddianın genişletilmesi yasağına tabi olmaksızın dava dilekçesinde belirttiği miktarı arttırabilir.
+Bu durumda; davanın niteliği gereği bozmadan sonra ıslah yapılmaz kuralı uygulanmaksızın bozmadan sonra alınan bilirkişi raporuna göre davacıların dava dilekçesinde belirttiği miktarı arttırması mümkün olduğundan, bu hususta bozma yapılmaması gerekirken, bozma yapıldığı bu kez yapılan incelemede anlaşılmakla;
+Davacılar vekilinin karar düzeltme isteminin kabulü ile Dairemizin 08/04/2019 gün ve 2017/34886 Esas - 2019/6567 sayılı bozma kararının kaldırılmasına karar verildikten sonra işin esasının incelenmesinde;
+
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil istemine ilişkindir.
+Mahkemece uyulan bozma ilamı uyarınca inceleme ve işlem yapılarak hüküm kurulmuş; karar, davacılar ile davalı ... vekillerince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Arsa niteliğindeki Antalya ili, Muratpaşa ilçesi, Kızılsaray mahallesi, 214 ada 8 parsel sayılı taşınmazın kamulaştırmaya ayrılan ve ana arter kapsamında fiilen el atılan bölümünün dava tarihindeki değerinin ve ecrimisil bedelinin hesaplanması yöntem itibariyle doğrudur. Ancak;
+Hükme esas alınan bilirkişi raporunda taşınmazın değerinin tespitinde emsal olarak incelenen taşınmazın emlak vergi değeri ile dava konusu taşınmazın emlak vergi değerinin karşılaştırmasında; emsal taşınmazın daha değerli olduğu anlaşıldığı halde, ters orantı kurularak dava konusu taşınmazın emsal taşınmazdan daha değerli olduğu kabul edilmek suretiyle bedel belirlendiğinden, rapor hüküm kurmaya elverişli değildir.
+Bu durumda; taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde re'sen emsal celbi yoluna gidilmesi, taşınmazın, değerlendirme tarihi itibariyle, emsal alınacak taşınmazın ise satış tarihi itibariyle imar ya da kadastro parselleri olup olmadığı ilgili Belediye Başkanlığı ve Tapu Müdürlüğünden sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu, emsallere ve değerini etkileyen merkezi yerlere olan uzaklığını da gösterir krokisi ve dava konusu taşınmaz ile emsal taşınmazların resen belirlenen vergi değerleri ve emsal taşınmazların satış akit tablosu getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu değerinin belirlenmesi bakımından, yeniden oluşturulacak bilirkişi kurulu marifetiyle mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi,
+Doğru görülmemiştir.
+Davacılar ile davalı ... vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U....nun 428. maddesi gereğince BOZULMASINA, davacılardan peşin alınan karar düzeltme harcının istenildiğinde iadesine, temyiz edenlerden peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 10/12/2019 gününde oybirliğiyle karar verildi.
