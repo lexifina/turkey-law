@@ -1,0 +1,28 @@
+22. Hukuk Dairesi 2017/26080 E. , 2019/22981 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalılar vekilleri tarafından istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin ... Çocuk Hastanesinde, değişen taşeronlar nezdinde bilgi işlem personeli olarak çalıştığını, ihale süresinin bitmesi nedeniyle iş sözleşmesinin feshedildiğini ileri sürerek kıdem ve ihbar tazminatı ile yıllık izin ücreti alacaklarının hüküm altına alınmasını talep etmiştir.
+
+Davalı Cevabının Özeti:
+Davalı Sağlık Bakanlığı vekili, husumet itirazında bulunarak davanın reddini talep etmiştir.
+Davalı ... Ticaret A.Ş. vekili, ihale süresinin bitmesi nedeni ile iş sözleşmesinin sona erdirildiğini, ancak davacının İzmir ilindeki şirket merkezinde işe davet edildiğini, davacının işe başlama davetini kabul etmediğini, yapılan feshin haksız olmadığını ileri sürerek, davanın reddini talep etmiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanılan deliller ve bilirkişi raporuna dayanılarak davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Karar süresi içerisinde davalılar vekilleri tarafından temyiz edilmiştir.
+Gerekçe:
+1-Dosyadaki yazılara, belgelere ve tüm dosya kapsamına göre; davalıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Taraflar arasında, davacının yıllık izin ücreti alacağının miktarı noktasında uyuşmazlık vardır.
+6100 sayılı HMK'nun 31. maddesinde hâkim, uyuşmazlığın aydınlatılmasının zorunlu kıldığı durumlarda, maddi veya hukuki açıdan belirsiz yahut çelişkili gördüğü hususlar hakkında, taraflara açıklama yaptırabilir, soru sorabilir, delil gösterilmesini isteyebilir şeklinde düzenleme yapılarak hakime yargılama sonunda doğruya ulaşma görevini yüklemiştir. Anayasamızın 141. maddesine göre, yargı basit, çabuk ve ucuz gerçekleşmelidir. Devlet yargının basit, ucuz ve çabuk gerçekleşmesi için gerekli düzenlemeleri yapmak durumundadır. Zira hakkın tanınması ve korunmasındaki gecikmeler, hukuk devleti ilkesi ile uyumlu değildir, adil yargılanma hakkını ihlâl eder. Bu sebeple yargılama sonucunda ulaşılacak hüküm, doğru, gecikmemiş ve kendisinden beklenen etkiyi gösteren bir niteliğe sahip olmalıdır. Bundan dolayı belirsiz vakıaların açıklattırılmasına, eksikliklerin hâkim tarafından işaret edilerek taraflarca giderilerek yargılamanın uzatılmasının önüne geçilmesine ilişkin hâkimin davayı aydınlatma yükümlülüğü bulunmaktadır. Usul hukuku için haksızlığın önlenmesinin anlamı, doğru hüküm kurulmasıdır. Bu hususta yapılacak bir inceleme içinse, tarafların iddialarını eksiksiz ve zaman, yer gibi somut unsurlarıyla tam bir açıklık içinde yargılamaya getirmeleri gerekmektedir. Doğru hüküm kuramama, bazen ise zayıf olan tarafın bir usuli hakkı bilmiyor olması dolayısıyla söz konusu olmaktadır. Böyle bir durumda, hakkın özünün, usule kurban edilmesi mümkün olmadığından, tarafın bir vakıayı bütün ayrıntılarıyla getirmemiş olması dolayısıyla yargılamanın doğru ve adil bir hüküm kurmaya elverişli olacak şekilde aydınlatılmamış olması durumunda hâkim devreye girecek ve söz konusu usûlî olanağı tarafa hatırlatacaktır.
+Somut olayda davacı vekili süre belirtmeksizin yıllık izin haklarının kullandırılmadığını iddia etmiştir. Mahkemece, ispat yükü üzerinde olan işverence imzalı yıllık izin defteri ve eşdeğer belge sunulmadığı gerekçesiyle davacının toplam hizmet süresine göre 11 yıllık dönemde hiç izin kullanmadığı gerekçesiyle 190 gün yıllık izin hakkının bulunduğu kabul edilerek yıllık ücretli izin alacağı hüküm altına alınmıştır.
+Mahkemece, davacının davayı somutlaştırma yükü (HMK m.194), hakimin de davayı aydınlatma yükümlülüğü (HMK m. 31) bulunduğu göz önüne alınarak, davacının 11 yıllık çalışma süresi boyunca hiç yıllık izin kullanmadığı hayatın olağan akışına ters olduğundan, davacının beyanı alındıktan sonra tüm deliller birlikte değerlendirilip, sonucuna göre karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde karar verilmesi hatalı olup bozmayı gerektirmiştir.
+3-6100 sayılı Hukuk Muhakemeleri Kanunu'nun 26. maddesi “Hâkim, tarafların talep sonuçlarıyla bağlıdır; ondan fazlasına veya başka bir şeye karar veremez. Duruma göre, talep sonucundan daha azına karar verebilir.” hükmü uyarınca taleple bağlılık kuralına aykırı olarak talepten fazlasına karar verilmesi usule aykırıdır.
+Somut olayda, davacı dava dilekçesinde ücrete ilişkin herhangi bir açıklamada bulunmadığı gibi, giydirilmiş ücretin hesabında işverence sağlanan yol yardımının esas alınması gerektiğine ilişkin herhangi bir talepte de bulunmamıştır. Hal böyle olmakla birlikte, mahkemece hükme esas alınan bilirkişi raporunda, aynı davalılara karşı açılmış, aynı talepleri içeren ve rapor tanzimi için tarafına gönderilmiş emsal dosyalardaki tetkik ve tespitler doğrultusunda, davalı hastanede çalışan personellere her ay ücretine ilave olarak brüt 98,02 TL yol yardımı verildiği belirtilmek suretiyle, işbu dosya bakımından da aylık brüt 98,02 TL yol yardımı eklenmek suretiyle tespit edilen giydirilmiş ücret üzerinden kıdem ve ihbar tazminatı alacakları hesaplanmıştır. Ancak davacının talebi aşılmak ve yukarıdaki Kanun hükmü ihlal edilmek suretiyle giydirilmiş ücret hesabına yol yardımının eklenmesi hatalı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda yazılı sebeplerle BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgililerden ... Bilgi Teknolojileri Ticaret A.Ş.'ye iadesine, 11.12.2019 tarihinde oybirliğiyle karar verildi.
