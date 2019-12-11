@@ -1,0 +1,21 @@
+10. Ceza Dairesi 2015/3187 E. , 2019/7967 K.
+
+"İçtihat Metni"Mahkeme : BAKIRKÖY 7. Ağır Ceza Mahkemesi
+Suçlar : a) Uyuşturucu madde ticareti yapma
+b) Kullanmak için uyuşturucu madde bulundurma
+Hükümler : a) Beraat: Uyuşturucu madde ticareti yapma yönünden
+b) Mahkûmiyet: Kullanmak için uyuşturucu madde bulundurma suçu yönünden
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+A) Sanık hakkında ''uyuşturucu madde ticareti yapma'' suçundan verilen hükmün incelenmesinde:
+20/09/2012 tarihli telefon ihbar tutanağı ile olay tutanağı içeriği ve tüm dosya kapsamına göre, sanığın ikametinde uyuşturucu madde sattığına yönelik ihbar üzerine yapılan aramada ikametinin farklı yerlerinde ve aracında gizlenmiş şekilde suç konusu maddelerin ele geçirildiğinin anlaşılması karşısında sanığın atılı suçu işlediği sabit olduğu halde, mahkûmiyeti yerine dosya kapsamına uygun düşmeyen gerekçelerle beraatine karar verilmesi,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA,
+B) Sanık hakkında ''kullanmak için uyuşturucu madde bulundurma'' suçundan verilen hükmün incelenmesinde:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre diğer temyiz itirazlarının reddine, ancak;
+Hükümden sonra 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 68. maddesi ile değiştirilen TCK'nın 191. maddesi ve aynı Kanunun 85. maddesi ile eklenen 5320 sayılı Kanunun geçici 7. maddesi sanık lehine hükümler içerdiğinden, öncelikle; 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesinin 5. fıkrası ve aynı Kanunun 85. maddesi ile eklenen 5320 sayılı Kanunun geçici 7. maddesinin olaya tatbik kabiliyeti bulunup bulunmadığının tesbiti için, sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan dolayı bu suç tarihinden önce açılmış başka dava olup olmadığı, varsa sanığın bu suçu diğer davaya konu olan suç nedeniyle verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işleyip işlemediğinin ve önceki dava sonucunun araştırılması, gerektiğinde Denetimli Serbestlik Müdürlüğünden suç tarihinde sanığın infazda olan başka bir tedavi ve denetimli serbestlik tedbiri kararının bulunup bulunmadığı sorulup belirlendikten sonra;
+a) Sanık bu suçu, daha önce işlediği suçtan dolayı yapılan kovuşturma aşamasında hükmolunan tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemiş ve önceki suçtan mahkûmiyet kararı verilmiş ise, 6545 sayılı Kanunun 68. maddesi ile değiştirilen TCK'nın 191. maddesinin 5. fıkrasında öngörülen “Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlâl nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz” hükmü uyarınca, ikinci suçtan açılan bu davanın kovuşturma şartının ortadan kalkması nedeniyle, CMK'nın 223. maddesinin 8. fıkrası uyarınca “davanın düşmesine”,
+b) Sanık hakkında aynı suçtan açılmış başka dava yoksa veya sanık bu suçu daha önce işlediği suçtan dolayı verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemiş değilse veya daha önce işlediği suçtan dolayı yapılan kovuşturma aşamasında hükmolunan tedavi ve denetimli serbestlik tedbirinin infazı sırasında işlemiş ve önceki suçtan mahkûmiyet dışında bir hüküm verilmiş ise, daha önceki tarihlerde işlediği aynı suçtan dolayı verilmiş olan tedavi ve denetimli serbestlik tedbiri kararları ve önceki hükümlülükleri dikkate alınmaksızın, bu suç nedeniyle doğrudan tedavi ve denetimli serbestlik tedbiri uygulanmamış olan sanık hakkında, 6545 sayılı Kanunun 68. maddesi ile değişik TCK'nın 191. maddesi ve aynı Kanunun 85. maddesi ile eklenen 5320 sayılı Kanunun geçici 7. maddesinin 2. fıkrası çerçevesinde, suç tarihi itibarıyla, 5560 sayılı Yasa ile değişik TCK'nın 191. maddesine göre ceza takdir edilip “hükmün açıklanmasının geri bırakılmasına”,
+Karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün BOZULMASINA
+11/12/2019 tarihinde oybirliğiyle karar verildi.
