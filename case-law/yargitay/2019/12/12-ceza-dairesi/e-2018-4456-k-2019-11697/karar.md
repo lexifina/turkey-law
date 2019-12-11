@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2018/4456 E. , 2019/11697 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : CMK’nın 223/2-c maddesi gereğince beraat
+
+Taksirle öldürme suçundan sanığın beraatine ilişkin hüküm, katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü, sanığın idaresindeki aracı ile meskun mahalde gündüz vakti saat 13.15 sıralarında hız limitinin 82 km/saat olduğu, 60 cm yüksekliğindeki tretuar taşlarla bölünmüş, 4 şeritli düz, yoğun ve akıcı trafiğin olduğu yolda sol şeritte seyretmek iken, 133 metre gerisindeki güvenli geçiş yapabilecekleri üst geçitte bulunmasına rağmen sanığın gidiş istikametine göre sağından soluna doğru akan trafiğin arasından karşıdan karşıya geçmeye çalışan yayalara çarpması sonucunda, bir kişinin öldüğü bir kişinin de nitelikli şekilde yaralandığı olayda, sanığın aşamalarda verdiği beyanlarında, sağ tarafında seyreden kamyonun önünden yayaların önüne aniden çıktığını beyan etmesi ile tarafsız tanık...'ın aşamalardaki beyanlarının sanığın beyanlarını desteklemesi ve sanığın orta refüjünde yayaların geçişini engellemek için bariyerin bulunduğu dört şeritli bölünmüş yolun en sol şeridinde seyri sırasında olay mahalline geldiğinde, karşıya geçmek için seyrine göre sağdan yola girmiş olan ve sağında seyir halinde olan araçların önünden seyir şeridine giren yayalara karşı fren tedbiri almasına rağmen çarpmayı engelleyemediği durumda sanığa kusur yüklenemeyeceği anlaşılmakla, teblignamede bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılama sonunda, yüklenen suçun işlenmesinde sanığın taksirinin bulunmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılanlar vekilinin, beraat kararının kanuna aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme aykırı olarak ONANMASINA, 11.12.2019 tarihinde oybirliğiyle karar verildi.
