@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2019/488 E. , 2019/20255 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmaz el atılan taşınmaz bedelinin tahsili ve ecrimisil davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine Antalya Bölge Adliye Mahkemesi 5.Hukuk Dairesince istinaf isteminin kısmen kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca esas hakkında yeniden karar verilmesine dair kararının davalı idare vekilince temyizi üzerine hükmün kesin olduğundan bahisle istemin reddine ilişkin yukarıda gün ve sayıları yazılı ek kararının Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, kamulaştırmaz el atılan taşınmaz bedelinin tahsili ve ecrimisil istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, Antalya Bölge Adliye Mahkemesi 5.Hukuk Dairesince taraf vekillerinin istinaf başvuru talebinin kısmen kabulü ile gerekçeli kararın hüküm fıkrasının; tescile ilişkin bendinin HMK'nun 353/1-b-2 maddesi uyarınca düzeltilmesine ilişkin hüküm kurulmuş ve bu karar davalı idare vekilince temyiz edilmiş ise de Antalya Bölge Adliye Mahkemesi 5. Hukuk Dairesinin 25.05.2018 gün 2017/1025 Esas - 2018/34 Karar sayılı ek kararı ile hükmün kesin olduğundan bahisle HMK'nın 362/1-a maddesi gereğince davalı idare vekilinin temyiz talebinin reddine karar verilmiş; bu ek karar, davalı idare vekilince süresi içerisinde temyiz edilmiştir.
+Karar tarihinde yürürlükte bulunan 6100 sayılı Hukuk Muhakemeleri Kanununun 362/1-a maddesi gereğince, miktarı veya her paydaş için değeri 47.530,00-TL'yi geçmeyen davalara ilişkin olarak Bölge Adliye Mahkemesi kararları kesin olup bu kararlar aleyhine temyiz yoluna başvurulamaz. Bu nedenle davalı idare vekilinin temyiz talebinin reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, davalı idare harçtan muaf olduğundan harç alınmamasına, 11/12/2019 gününde oybirliğiyle karar verildi.
