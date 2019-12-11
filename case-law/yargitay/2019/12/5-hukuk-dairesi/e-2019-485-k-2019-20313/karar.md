@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2019/485 E. , 2019/20313 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Antalya Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine Antalya Bölge Adliye Mahkemesinin 5. Hukuk Dairesince istinaf isteminin kabulü ile HMK'nun 353/1-b-3 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, Antalya Bölge Adliye Mahkemesi 5. Hukuk Dairesince davalı idare vekilince yapılan istinaf başvurusunun kabulü ile hükme esas alınan raporda emsal olarak incelenen taşınmazın değerlendirme tarihindeki değeri üzerinden %40 oranında düzenleme ortaklık payına karşılık gelecek miktarda indirim yapılması gerekirken %32,9505 oranında indirim yapılmasının hatalı olduğu gerekçesiyle hüküm altına alınması gereken bedelin resen hesaplanmasına ilişkin verilen karar, taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki Antalya ili, Konyaaltı ilçesi, Liman Mahallesi, 20342 ada 32 parsel sayılı taşınmazın dava tarihindeki değerinin biçilmesinde ve alınan rapor uyarınca bedelinin tahsiline karar verilmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-3 maddesi uyarınca kabulü ile yerel mahkemece hüküm altına alınan tazminat bedeli yönünden düzeltilerek yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Bu nedenle davacı vekilinin tüm, davalı idare vekilinin aşağıdaki bent kapsamı dışında kalan sair temyiz itirazları yerinde değildir. Şöyle ki;
+İlk kararla birlikte bakiye karar harcı olarak 3.791,14-TL davalı idare tarafından ödendiği halde, mükerrer olacak şekilde harç tahsiline karar verilmesi,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının harca ilişkin 5 nolu bendinin hükümden çıkartılmasına, yerine (Karar harcı ilk kararla birlikte tahsil edildiğinden yeniden harç alınmasına yer olmadığına,fazla ödenen toplam 3.791,14 -TL bakiye karar harcının talep halinde davalı idareye iadesine,) cümlesinin yazılmasına,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin Antalya Bölge Adliye Mahkemesi 5. Hukuk Dairesi'ne GÖNDERİLMESİNE, davalı idareden peşin alınan temyiz harcının istenildiğinde iadesine ve davacı idareden peşin alınan temyiz harcı ile tarafların temyize başvurma harçlarının Hazineye irad kaydedilmesine, 11/12/2019 gününde oybirliğiyle karar verildi.
