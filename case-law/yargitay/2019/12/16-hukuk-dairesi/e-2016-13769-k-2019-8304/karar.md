@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/13769 E. , 2019/8304 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, .... Köyü çalışma alanında bulunan 150 ada 38 parsel sayılı 333,61 metrekare yüzölçümündeki taşınmaz, devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu belirtilerek, Hazine adına tespit ve tescil edilmiştir. Davacı ... ve ..., çekişmeli taşınmazın bir bölümünün miras bırakanları adına tapuda kayıtlı olan 150 ada 36 parsel sayılı taşınmazın devamı olduğu iddiasına dayanarak tapu iptali ve tescil istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli 150 ada 38 parsel sayılı taşınmazın tapu kaydının iptaline, hükme esas alınan bilirkişi raporunda (A) ile gösterilen 35,48 metrekare yüzölçümüne sahip bölümün çekişmeli taşınmazdan ifrazı ve 150 ada 36 parsel sayılı taşınmaza tevhidi suretiyle tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 11.12.2019 gününde oybirliği ile karar verildi.
