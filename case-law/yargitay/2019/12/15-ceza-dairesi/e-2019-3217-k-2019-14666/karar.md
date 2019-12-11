@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2019/3217 E. , 2019/14666 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+KATILANLAR : Enerji Piyasası Düzenleme Kurulu Başkanlığı, Sağlık Bakanlığı
+SUÇ : 5015 sayılı Petrol Piyasası Kanunu'na aykırılık
+HÜKÜM : Sanıklar ... ve ... 'ın 5015 sayılı petrol piyasası kanununa aykırılık suçundan beraat
+2- Sanıklar ..., Şehmuz Gülbeyaz ve Murat Uzun, ..., ..., ..., ... hakkında 5015 sayılı petrol piyasası kanununa aykırılık suçundan 5015 sayılı Kanun'un ek-5/1, TCK'nın 43/1., 62/1., 52/3., 52/4., 53/1 maddeleri gereğince mahkumiyet
+
+Sanıklar ..., ..., ..., ..., ..., ..., ... hakkında petrol piyasası kanununa aykırılık suçundan kurulan mahkumiyet hükümleri sanıklar ..., ..., ..., ..., ..., ..., ... müdafiileri ve katılan ... vekili tarafından ve sanıklar ... ve ... hakkında petrol kanununa aykırılık suçundan verilen beraat hükümleri katılanlar vekilleri tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanıklar ... ve ... hakkında kurulan hükmün 4 nolu bendinin birinci paragrafında adı geçen sanıklar yerine "..., ..."ın isimlerinin yazılması, yerinde düzeltilmesi mümkün görüldüğünden bozma nedeni yapılmamıştır.
+
+Sanıklara isnat edilen suç için; suç tarihinden sonra 25.01.2007 tarihinde yürürlüğe giren ve Ek 5. maddesinde iki yıldan beş yıla kadar hapis cezası öngörülen 5015 sayılı yasanın lehe yasa olması nedeniyle olayda uygulanması gerekeceğinden, 5015 sayılı Yasanın Ek 5. maddesinin yürürlüğe girdiği tarihte yürürlükte bulunan 5237 sayılı TCK'nun 66/l-e ve 67/4. maddelerinde öngörülen toplam zamanaşımının 12 yıl olduğu, suçun 02.01.2007 tarihinde işlendiği, suç tarihinden itibaren toplam dava zamanaşımının temyiz inceleme gününde tamamlanmış bulunduğu anlaşıldığından, sanıklar hakkındaki hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi gereğince BOZULMASINA, anılan maddeler ve 5271 sayılı CMK'nun 223/8. maddesi gereğince kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, suça konu akaryakıtın tasfiye edilmiş olması halinde tasfiye bedelinin hazineye irat kaydına, tasfiye edilmemiş olması halinde ise 5607 sayılı Yasanın 13/1. maddesi delaletiyle TCK'nın 54/4. maddesi gereğince müsaderesine, adli emanetin 2007/235 esasında kayıtlı eşyaların ve 35 HMS 23 plakalı, 35 HEC 07 plakalı, 35 HLP 13 plakalı, 35 PCN 05 plakalı araçların sahibine iadesine ve araçlar üzerindeki şerhlerin kaldırılmasına, 11/12/2019 tarihinde oybirliğiyle karar verildi.
