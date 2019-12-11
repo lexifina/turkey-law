@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/14252 E. , 2019/8344 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, .... Köyü çalışma alanında bulunan temyize konu 133 ada 12 parsel sayılı 1.538,03 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına; 133 ada 23 parsel sayılı 2.236,86 metrekare yüzölçümündeki taşınmaz, devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu belirtilerek ham toprak vasfıyla Hazine adına tespit ve tescil edildikten sonra, 133 ada 12 parsel sayılı taşınmaz 09.05.2014 tarihinde yapılan satış işlemi ile kayden ...’a intikal etmiştir. Davacılar ... ve arkadaşları, miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak, tapu iptali ve tescil istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda çekişmeli 133 ada 12 ve 23 parsel sayılı taşınmazlar hakkında açılan davanın reddine karar verilmiş; hüküm, davacılar ... ve arkadaşları vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 11.12.2019 gününde oybirliği ile karar verildi.
