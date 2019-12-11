@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2019/7055 E. , 2019/20162 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca DÜZELTİLEREK ONANMASI hakkında Daireden çıkan kararı kapsayan 11.03.2019 gün ve 2018/11351 Esas- 2019/4202 Karar sayılı ilama karşı davalı vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+
+- K A R A R -
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili istemine ilişkin davanın kabulüne dair verilen hüküm davacı idare vekilinin temyizi üzerine dairemizce düzeltilerek onanmış, bu karara karşı davalı vekilince karar düzeltme isteminde bulunulmuştur.
+Dosyada bulunan kanıt ve belgelere, Yargıtay ilamında yazılı gerekçelere göre davalı vekilinin aşağıdaki bentler kapsamı dışında kalan sair karar düzeltme istekleri HUMK’nun 440.maddesinde yazılı nedenlerden hiç birisine uymadığından yerinde değildir. Ancak;
+Taşınmazın değeri belirlenirken kapitalizasyon faizinin %5 oranında uygulanması gerektiğinden bahisle yapılan bozmaya uygun hüküm kurulduğu bu kez yapılan değerlendirmede anlaşılmakla;
+Davalı vekilinin bu yönlere ilişkin karar düzeltme isteminin kabulü ile Dairemizin 11.03.2019 gün ve 2018/11351 Esas- 2019/4202 Karar sayılı bozma kararının kaldırılmasına karar verildikten sonra yapılan incelemede;
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili istemine ilişkindir.
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş, karar davalı vekilince temyiz edilmiştir.
+Davacı idare vekilinin temyiz itirazları bozma ile kesinleşen yönlere ilişkin olduğundan usul ve yasaya uygun hükmün ONANMASINA, idare harçtan muaf olduğundan harç alınmamasına, davalıdan peşin alınan karar düzeltme harcının istenildiğinde iadesine, 11/12/2019 gününde oybirliğiyle karar verildi.
