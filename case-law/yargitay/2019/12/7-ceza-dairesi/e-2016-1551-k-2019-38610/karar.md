@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2016/1551 E. , 2019/38610 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1. TCK'nun 61. maddesi uyarınca suçun işleniş biçimi, suçun işlenmesinde kullanılan araçlar, suçun işlendiği zaman ve yer, suçun konusunun önem ve değeri, meydana gelen zarar veya tehlikenin ağırlığı ile failin kast veya taksire dayalı kusurunun ağırlığı unsurları dikkate alınarak temel cezanın belirlenmesi gerektiği gözetilmeden, uygulama yeri bulunmayan sanığın sosyal ve ekonomik durumu gerekçe gösterilerek gün adli para cezasının tayininde alt sınırdan uzaklaşılarak teşdiden hüküm kurulması,
+2. 5271 sayılı CMK'nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesine objektif koşullar bakımından engel hali bulunmadığı anlaşılan, talimatla alınan savunmasında hükmün açıklanmasının geri bırakılmasına karar verilmesini talep eden ve talimat evrakı ekinde KEMT varakası bulunmadığından kamu zararından haberdar olmayan sanığa dava konusu eşyalar yönüyle dosyada mevcut KEMT varakasındaki gümrüklenmiş değere dahil olan dava konusu eşyanın “ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler” toplam tutarı olan miktarın kamu zararı olduğunun bildirilmesi ve sonucuna göre, gerektiğinde 5271 sayılı CMK'nun 231/9. madde ve fıkrası da gözetilerek bir karar verilmesi gerekirken, sanık hakkında bir daha suç işlemeyeceğine dair olumsuz kanaatin nasıl oluştuğu da açıklanmadan, dosya kapsamına uygun düşmeyen yetersiz ve yasal olmayan gerekçeler ile hükmün açıklanmasının geri bırakılmasına yer olmadığına hükmedilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 11.12.2019 tarihinde oy birliğiyle karar verildi.
