@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2019/14206 E. , 2019/19173 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+I) Sanıklar hakkında mala zarar verme suçundan kurulan hükümlere yönelik temyiz isteminin incelenmesinde;
+14/04/2011 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 31/03/2011 tarihli ve 6217 sayılı Kanun'un 26. maddesi ile 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'a eklenen geçici 2. maddesi gereğince doğrudan hükmolunan 3.000,00 TL dahil adli para cezasına mahkûmiyet hükümlerinin temyizi mümkün olmadığından sanık ... müdafii ile sanık ...’ün temyiz istemlerinin 1412 sayılı CMUK'nın 317. maddesi gereğince istem gibi REDDİNE,
+II) Sanıklar hakkında hırsızlık ve konut dokunulmazlığını bozma suçlarından kurulan hükümlere yönelik temyiz isteminin incelenmesinde;
+Sanıkların adli sicil kayıtlarına göre kasıtlı suçtan mahkum olduklarının anlaşılması karşısında, CMK’nın 231/6-a maddesinde gösterilen “kasıtlı suçtan mahkum olmama” koşulunun bulunmaması nedeniyle, sanıklar hakkında hırsızlık ve konut dokunulmazlığını bozma suçlarından verilen hükümlerin açıklanmasının geri bırakılmasına karar verilemeyeceği belirlenerek yapılan incelemede;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1- Hüküm tarihinde aynı yargı çevresinde bulunan ... Tipi Kapalı Ceza İnfaz Kurumunda başka bir suçtan hükümlü olduğu anlaşılan sanık ...’e duruşmadan bağışık tutulmak isteyip istemediği sorulmadan ve bu hususta bir karar alınmadan, hükmün açıklandığı 30/04/2015 tarihli duruşmada hazır edilmeyerek hükümlülüğüne karar verilmesi suretiyle, 5271 sayılı CMK'nın 196. maddesine aykırı olarak savunma hakkının kısıtlanması,
+2- İddianame içeriğine göre sanık ... hakkında TCK'nın 39/2-c. maddesinin uygulanması talep edildiği halde, sanığa ek savunma hakkı verilmeden belirtilen maddenin uygulanmaması suretiyle CMK'nın 226. maddesine aykırı davranılması,
+3- 18.06.2014 tarihinde kabul edilip 28.06.2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 81. maddesi ile değişik 5275 sayılı Kanun'un 106/3. maddesi gereğince “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün, hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir.” hükmü gözetilmeden, sanıklar hakkında yazılı şekilde ödenmeyen adli para cezasının hapse çevrileceğinin ihtarına karar verilmesi,
+Bozmayı gerektirmiş, sanık ... müdafii ile sanık ...’ün temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı isteme aykırı olarak BOZULMASINA, 11/12/2019 tarihinde oybirliğiyle karar verildi.
