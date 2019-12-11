@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/5726 E. , 2019/11727 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 1- Sanık ... hakkında; TCK'nın 89/4, 62, 53/6. maddeleri gereğince mahkumiyet
+2-Sanık ... hakkında; TCK'nın 89/1, 2-b, 62/1, 52/2-4, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ... müdafii, sanık ..., katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü, saat 23:30 sıralarında, meskun mahalde, aydınlatmanın olduğu, çift yönlü, orta refüjle bölünmüş, çift şeritli, her bir şerit genişliği 3.5 metre ve yol platform genişliği 10 metre olan, yağmurlu havada, asfalt yolda, katılan sanık ...’ün idaresindeki aracıyla seyir halindeyken dört yönlü kontrolsüz kavşağa girdiğinde, seyir istikametine göre sol taraftan kavşağa giren sanık ...’ın sevk ve idaresindeki aracın sağ ön tarafı ile katılan sanık ... ...’ün kullandığı aracın sol ön yan kısmına çarpması neticesinde kontrolden çıkan ...’ün idaresindeki aracının kaldırıma çıkarak kaldırımda yaya olarak bulunan katılan ...’a çarptıktan sonra aracının sol ön kısmı ile trafik ışıklarına çarparak durabildiği, ...’un basit tıbbi müdahale ile giderilemez, hayat fonksiyonlarına 5. derece etkileyecek nitelikte kemik kırığı oluşacak şekilde; katılan sanık ... ...’ün basit tıbbi müdahale ile giderilemez, hayat fonksiyonlarına etkisi orta 2. derece etkileyecek nitelikte kemik kırığı oluşacak şekilde yaralandıkları olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ... müdafiin, sanığa fazla ceza verildiğine, lehine olan Kanun hükümleri ile hükmün açıklanmasının geri bırakılmasına ilişkin Kanun hükümlerinin uygulanmadığına, sanık ...’un eksik inceleme ile karar verildiğine, verilen cezanın ertelenmediğine, katılan vekilinin, yaralanmasının niteliği konusunda kati raporun alınmadığına dair temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 11/12/2019 tarihinde oybirliğiyle karar verildi.
