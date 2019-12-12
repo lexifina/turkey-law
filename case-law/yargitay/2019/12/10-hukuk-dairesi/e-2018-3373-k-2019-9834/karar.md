@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2018/3373 E. , 2019/9834 K.
+
+"İçtihat Metni"Mahkemesi : Denizli 4. İş Mahkemesi
+
+Dava, Kurum işleminin iptali istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalı Kurum vekili tarafından istinaf yoluna başvurulması üzerine, Antalya Bölge Adliye Mahkemesi 10. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+Antalya Bölge Adliye Mahkemesi 10. Hukuk Dairesince verilen kararın, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, Bağ-Kur emekli aylığı üzerine Kurum tarafından konulan haczin kaldırılması ve yapılan kesintilerin faiziyle iadesi istemine ilişkindir.
+Dosyanın incelenmesinde eksik olduğu belirlenen; ... Tekstli San. Ltd. Şti.'nin ... Tekstil İthalat İhr. San. Tic. Ltd. Şti. 11/06/2004 tarihli Kurum müfettiş raporu ile devir edildiğininin belirlenmiş olması ile birlikte bu devir iddiasının ilgili Ticaret Sicil Müdürlüğünden de sorularak devir bulunması halinde ilgili ticaret sicil kayıtlarının dosya arasına alınmasına, ... Tekstli San. Ltd. Şti. hakkında takip yapılıp yapılmadığı, yapılmış ise buna ilişkin ödeme emirleri ve tebligat parçalarının yine ... Tekstil İthalat İhr. San. Tic. Ltd. Şti. hakkında takip yapıldığı ancak bir kısım takip ödeme emirlerinin ve tebligat parçalarının dosya içerisinde bulunmadığı belirlenmiş olup yapılan tüm takiplere ilişkin ödeme emirleri ve tebligat parçalarında dosya arasına alınarak gönderilmek üzere, dosyanın ilk derece mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 12/12/2019 gününde oybirliğiyle karar verildi.
