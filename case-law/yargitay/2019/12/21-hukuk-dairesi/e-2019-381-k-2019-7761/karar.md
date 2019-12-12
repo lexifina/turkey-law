@@ -1,0 +1,8 @@
+21. Hukuk Dairesi 2019/381 E. , 2019/7761 K.
+
+"İçtihat Metni"MAHKEMESİ: Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+TÜRK MİLLETİ ADINA
+
+Davacı, süper emeklilik primi ödediği için süper emeklilik maaşı bağlanması gerektiğinin tespitine, 2013 yılında sigortanın tavanından emekli aylığı bağlanması veya emekli olmak için yatırdığı paranın döviz ve altın kurları alım gücü dikkate alınarak ödediği paranın iadesine karar verilmesi istemiştir.İlk Derece Mahkemesince davanın kabulüne karar verilmesi üzerine davalı vekilince istinaf kanun yoluna başvurulmuştur.Bölge Adliye Mahkemesince, davalı vekilinin istinaf başvurusunun kabulüne, ilk derece Mahkemesi kararının kaldırılmasına, davanın reddine karar verilmiştir.Bölge Adliye Mahkemesi kararının davacı vekilince duruşmalı olarak temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu ve temyiz konusu hükme ilişkin dava, Hukuk Muhakemeleri Kanununun 369. maddesinde sayılı ve sınırlı olarak gösterilen hallerden hiçbirine uymadığından Yargıtay incelemesinin duruşmalı olarak yapılmasına ilişkin isteğin reddine karar verildikten sonra işin gereği düşünüldü ve aşağıdaki karar verildi.
+K A R A R
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine, Bölge Adliye Mahkemesi kararında bir isabetsizlik bulunmadığından, davacı vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, dosyanın ilk derece Mahkemesine gönderilmesine, aşağıda yazılı temyiz harcının temyiz edene yükletilmesine, 12/12/2019 gününde oybirliğiyle karar verildi.
