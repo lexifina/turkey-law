@@ -1,0 +1,22 @@
+5. Hukuk Dairesi 2019/5182 E. , 2019/20400 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında Daireden çıkan kararı kapsayan 02/10/2018 gün ve 2018/3604 Esas - 2018/16081 Karar sayılı ilama karşı davacı idare vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+
+- K A R A R –
+
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemli davada, davacı idare ile davalı ... vd. vekillerinin temyizi üzerine Dairemizce bozulmuş; bu ilama karşı, davacı idare vekilince karar düzeltme isteminde bulunulmuştur.
+Dosya içindeki bilgi ve belgelere göre; davacı idare vekilinin aşağıdaki bent kapsamı dışında sair karar düzeltme nedenleri HUMK'nun 440. maddesinde yazılı nedenlerden hiçbirisine uymadığından yerinde değildir. Ancak;
+Bozma ilamında maddi hata sonucu; dava konusu taşınmazın arsa kabulü ile taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde bir isabetsizlik görülmediği, acele el koyma dosyalarında değerlendirilen yapılara davalı payı yönünden dava tarihi itibariyle yeniden değer biçilmeden, acele el koyma dosyalarındaki bedele hükmedilerek eksik bedel tespit edildiği, dava dört ay içerisinde sonuçlandırılamadığından, kamulaştırma bedeline yasal faiz yürütülmesi gerektiğinin düşünülmediği, davanın niteliği gereği taraf vekilleri lehine maktu vekalet ücreti takdir edilmesi gerektiğinin belirtilmiş olduğu, bu kez yapılan incelemede anlaşılmakla,
+Davacı idare vekilinin karar düzeltme isteminin kabulü ile Dairemizin 02/10/2018 gün ve 2018/3604 Esas - 2018/16081 Karar sayılı bozma ilamının kaldırılmasına karar verildikten sonra yapılan incelemede;
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davacı idare ile davalı ... vd. vekillerince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Alınan rapor ve yapılan inceleme hüküm kurmaya elverişli değildir. Şöyle ki;
+1-Dosyada bulunan kanıt ve belgelere göre; dava konusu İstanbul ili, Arnavutköy ilçesi, Yeniköy köyü, 181 ada 39 parsel sayılı taşınmaz için İstanbul 3. Havaalanı projesi nedeniyle Ulaştırma, Denizcilik ve Haberleşme Bakanlığı'nın 15.01.2013 tarih 4727 sayılı oluru ile davacı idare tarafından kamu yararı kararı alındığı, Bakanlar Kurulunun 02.01.2014 tarih ve 2014/5768 sayılı kararı ile acele kamulaştırılmasına karar verildiği, daha sonra kamulaştırma amacına uygun olarak yapılan 05.06.2014 tasdik tarihli 1/1000 ölçekli İstanbul Bölgesi 3. Havalimanı Uygulama İmar planında taşınmazın hava limanı alanında kaldığı anlaşılmıştır.
+2942 sayılı Kamulaştırma Kanununun kıymet takdir esaslarını gösterir 11/3 maddesi gereğince kamulaştırmayı gerektiren imar ve hizmet teşebbüsünün sebep olacağı değer artışları ile ilerisi için düşünülen kullanma şekillerine göre getireceği kar kıymet takdirinde nazara alınmaz.
+Bu nedenle taşınmaz kamulaştırma kararından sonra düzenlenen 1/1000 ölçekli imar planı içinde ise de, söz konusu imar planı kamulaştırma amacına uygun yapıldığından taşınmazın arsa olarak kabul edilemeyeceği gözetilip, taşınmaza ekilebilir net ürün gelirine göre arazi olarak değer biçilmesi ve biçilen değere objektif değer arttırıcı unsur ilave edilmesi gerektiği gözetilmeden, yazılı şekilde hüküm kurulması doğru olmadığı gibi,
+2-7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince, bozma sonrası bankaya hak sahibi adına yatırılacak bedelde artış olması halinde bu kısım için; 7139 sayılı Kanun ile yapılan değişiklik hükümlerine göre işlem yapılması gerektiğinden,
+Hükmün yukarıda açıklanan gerekçelerle davacı idare ile davalı ... vd. vekillerinin temyiz istemlerinin kabulü ile BOZULMASINA, davacı idareden peşin alınan karar düzeltme harcının istenildiğinde iadesine, temyiz edenlerden peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 12/12/2019 gününde oybirliğiyle karar verildi.
