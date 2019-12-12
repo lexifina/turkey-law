@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/26758 E. , 2019/14840 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Sanık hakkında; TCK'nın 155/2, 43/1, 168/1, 62/1, 52/2, 51. maddeleri gereğince erteli mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın denetim süresinde işlediği ve hükmün açıklanmasına neden olan kasıtlı suçun, TCK'nın 86/2. maddesi kapsamında kasten yaralama suçu olduğu, 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümlerinin yeniden düzenlendiği, sanığın denetim süresinde işlediği kasten yaralama suçunun önceden de uzlaşma kapsamında olduğu ancak, 6763 sayılı Kanun'un 34. maddesiyle, 5271 sayılı CMK'nın 253. maddesinin 24. ve 25. fıkralarındaki uzlaştırma bürosuna ilişkin düzenleme dikkate alınıp, 5237 sayılı Türk Ceza Kanunu'nun 2. ve 7. maddeleri de gözetilerek, uyarlama yargılaması yapılıp yapılmadığı araştırılıp, sanığın denetim süresinde işlediği kasten yaralama suçuna yönelik hakkında kurulan mahkumiyet hükmüne ilişkin, uzlaştırma işleminin olumlu sonuçlanmış olması durumunda, denetim süresinde işlediği başka kasıtlı suçlardan mahkum olup olmadığı tespit edilip sonucuna göre, açıklanması geri bırakılan hükmün açıklanıp açıklanmayacağının değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 12.12.2019 tarihinde oy birliğiyle karar verildi.
