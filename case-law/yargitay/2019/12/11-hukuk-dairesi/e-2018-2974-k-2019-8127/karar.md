@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2018/2974 E. , 2019/8127 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Büyükçekmece 3. Asliye Hukuk Mahkemesi'nce verilen 17/03/2016 gün ve 2014/308 - 2016/147 sayılı kararı onayan Daire'nin 13/02/2018 gün ve 2016/7623 - 2018/1008 sayılı kararı aleyhinde davalı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, İstanbul 1. İş Mahkemesinin 2002/1777 E. - 2005/184 K. sayılı ilamı ile davalıların sahibi, işleteni ve ortağı bulundukları dava dışı Abone Mermer San. ve Tic. Ltd. Şti.'de işçi olarak çalışmakta olan müvekkilinin geçirdiği iş kazası sebebiyle, lehine tazminata hükmedildiğini, ilamın takibe konulduğunu, ancak takip dosyasına borçlu şirket vekili tarafından sunulan dilekçe ile borçlu şirketin tasfiye edildiğinin belirtildiğini, müvekkilini mağdur etmek amacıyla hileli yollarla MK 2/2 maddesine aykırı şekilde şirketin tasfiyesini sağlayan şirket ortak ve temsilcisi olan davalıların TTK'nın 552 va 555 maddeleri uyarınca şahsi sorumluluklarının bulunduğunu ileri sürerek, 27.500,00 TL'nin yasal faizi ile davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
+Davalı ... vekili, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, davanın kısmen kabulüne 27.188,53 TL alacağın alacak aslı olan 11.322,50 TL'sine dava tarihi olan 21/11/2006 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'dan tahsiline, davalı ...'a yönelik davasının açılmamış sayılmasına dair verilen kararın davalı ... vekilince temyizi üzerine karar Dairemizce onanmıştır.
+Davalı ... vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı ... vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı ... vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 17,70 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 389,49 TL para cezasının karar düzeltilmesini isteyen davalı ...'dan alınarak Hazine'ye gelir kaydedilmesine, 12/12/2019 tarihinde oybirliğiyle karar verildi.
