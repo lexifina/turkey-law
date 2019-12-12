@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2019/661 E. , 2019/1343 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasından dolayı, bozma kararı üzerine direnme yoluyla Mersin 1. Asliye Ticaret Mahkemesince verilen 26.03.2014 tarihli ve 2014/61 E., 2014/68 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 11.04.2019 tarihli ve 2017/11-23 E., 2019/441 K. sayılı kararın karar düzeltme yoluyla incelenmesi davacı vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu bozma kararında yer alan açıklamalara göre 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanun'un 4/b-1 maddeleri gereğince takdiren 370TL para cezasının karar düzeltme isteyenlerden alınarak Hazineye gelir kaydedilmesine gerekli karar düzeltme harcı peşin alındığından başka harç alınmasına yer olmadığına, 12.12.2019 tarihinde oy çokluğuyla ve kesin olarak karar verildi.
