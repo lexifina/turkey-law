@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+40. HUKUK DAİRESİ
+TÜRK MİLLETİ ADINA
+BÖLGE ADLİYE MAHKEMESİ KARARI
+DOSYA NO: 2019/2908
+KARAR NO : 2019/694
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL ANADOLU 1. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 25/09/2018
+NUMARASI : 2018/5158 Esas - 2018/5158 Karar
+DAVANIN KONUSU: Trafik Kazası Nedeniyle Maluliyet Tazminatı
+KARAR TARİHİ: 12/12/2019
+Yukarıda yazılı Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına karşı istinaf yasa yoluna başvurulması üzerine Dairemiz Heyetince yapılan müzakere sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ:Dava ve uyuşmazlık, trafik kazası nedeniyle maluliyet tazminatı istemine dayanmaktadır. Uyuşmazlık Hakem Heyeti kararında ... A.Ş. Tarafından 70.500,00 TL ... A.Ş. Tarafından 215.500,00 TL tazminatın davacıya ödenmesine karar verilmiş, davalı vekili tarafından itiraz edilmesi üzerine İtiraz Hakem Heyetince itirazın reddine karar verilmiştir. Dava dosyası istinaf incelemesi için Dairemizde bulunduğu esnada, vekaletnamesinde davadan feragat yetkisi bulunan davacı vekilinin feragat dilekçesi 27/11/2019 tarihinde Dairemize gönderilerek davadan feragat edildiği bildirilmiş, davalı vekilince 27/11/2019 tarihinde davalı vekili feragati kabul dilekçesi göndererek, yargılama gideri ve vekalet ücreti talepleri olmadığını bildirmiştir. HMK’nın 307. maddesine göre feragat, davacıların talep sonucundan kısmen veya tamamen vazgeçmesidir. HMK'nın 309 ve 310. maddelerine göre davadan feragat; dava hakkında verilen kararın kesinleşmesine kadar her zaman yapılabilir ve feragat davayı neticelendiren tek taraflı hukuki işlemlerden olup karşı tarafın kabulüne bağlı değildir. HMK’nın 311/1. maddesine göre ise feragat kesin hüküm gibi hukuki sonuç doğurur. Bu çerçevede, HMK'nın 353/1-b-2 maddesi gereğince İlk Derece Mahkemesi kararının kaldırılmasına ve HMK'nın 307 vd. maddeleri gereğince feragat nedeniyle davanın reddine, istinaf talebi konusuz kaldığından, davacı vekilinin istinaf başvurusu hakkında karar verilmesine yer olmadığına karar verilmesi gerektiği kanaatine varılarak, aşağıdaki şekilde karar verilmiştir.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere ; A- Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin yukarıda tarih ve numarası yazılı kararının, HMK'nın 353/1-b-2. maddesi uyarınca KALDIRILMASINA,Buna göre: 1-HMK'nın 307 vd. maddeleri uyarınca başvurunun FERAGAT NEDENİYLE REDDİNE, 2-6728 sayılı Kanun'un 36.maddesi ile değişik 492 sayılı Harçlar Kanunu'na bağlı 1 sayılı Tarifenin A) Mahkeme Harçları başlıklı bölümünün III- Karar ve ilam harcı başlıklı alt bölümünün birinci fıkrasının (a) bendi uyarınca harç alınmasına yer olmadığına,3-Davalı vekili vekalet ücreti talep etmediğini beyan ettiğinden, lehine vekalet ücreti verilmesine yer olmadığına,4-Yargılama giderlerinin davacı üzerinde bırakılmasına,B-İSTİNAF TALEBİ BAKIMINDAN ;1-İstinaf talebi konusuz kaldığından, davacının istinaf başvurusu hakkında karar verilmesine yer olmadığına, 2-İstinaf başvurusu için yatırılan karar harcının istek halinde mahkemesince yatırana iadesine,3-İstinaf aşamasında yapılan masrafların istinaf eden üzerinde bırakılmasına, artan gider avansının İlk Derece Mahkemesince istinaf talebinde bulunana iadesine,4-İstinaf incelemesi duruşmalı yapılmadığından, vekalet ücreti hükmedilmesine yer olmadığına, Dosya üzerinde yapılan inceleme sonucunda, kararın tebliğinden itibaren iki haftalık süre içerisinde Yargıtay ilgili hukuk dairesine hitaben verilecek temyiz dilekçesi ile temyiz yolu açık olmak üzere, oy birliği ile karar verildi.12/12/2019
