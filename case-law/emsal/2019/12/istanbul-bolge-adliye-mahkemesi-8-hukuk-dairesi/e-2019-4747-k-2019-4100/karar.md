@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+8. HUKUK DAİRESİ
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F MAHKEMESİ K A R A R I
+DOSYA NO: 2019/4747
+KARAR NO : 2019/4100
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL ANADOLU 8. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 21/11/2019
+NUMARASI : 2019/8343 E. - 2019/289 K.
+DAVANIN KONUSU: Hakem Kararının Tebliğe Çıkarılması / Saklanması
+İSTİNA KARAR TARİHİ : 12/12/2019
+Sigorta Tahkim Komisyonu kararına karşı, istinaf yasa yoluna başvurulması üzerine yapılan ön inceleme sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ:Başvuran vekili sigorta tahkim komisyonuna sunduğu dilekçesi ile; davalının trafik sigortacısı olduğu ... plaka sayılı aracın yaptığı tek taraflı kazada yolcu olan davacının yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak üzere 5.000-TL (ıslah ile 35.275,00-TL ) maddi tazminatın temerrüt tarihinden itibaren yasal faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.Davalı; davanın reddini talep etmiştir.Uyuşmazlık Hakem Heyeti alınan bilirkişi raporu doğrultusunda ıslah edilen 35.275,00-TL ) maddi tazminatın temerrüt tarihinden itibaren yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine karar vermiştir.İtiraz Hakem Heyeti davalının itirazının kabulü ile Uyuşmazlık Hakem Heyetinin kararının kaldırılmasına, davacının davasının reddine karar karar vermiştir.Davalı vekili tarafından istinaf yoluna başvurulmuştur.Davalı vekili istinaf dilekçesinde; kararın kesin olduğunun kararda belirtilmediği gerekçesi ile istinaf yoluna başvurmuştur. İstinaf edenin sıfatı ve istinaf sebepleri ile sınırlı olarak yapılan incelemede; davalının trafik sigortacısı olduğu ... plaka sayılı aracın yaptığı tek taraflı kazada yolcu olan davalının yaralandığın anlaşılmıştır.Yapılan değerlendirmede; dava trafik kazasından kaynaklı maluliyet tazminatına ilişkindir.6456 sayılı Kanunun 45.maddesi ile değişik 5684 sayılı kanunun 30/12.maddesi gereğince; Beşbin Türk Lirası altındaki uyuşmazlıklar hakkında verilen hakem kararları kesindir. Beşbin Türk Lirası ve daha üzerindeki uyuşmazlıklar hakkında verilen hakem kararlarına karşı komisyonca ilgiliye bildirimden itibaren 10 gün içerisinde bir defaya mahsus olmak üzere komisyon nezdinde itiraz edilebilir. İtiraz üzerine Sigorta Tahkim İtiraz Hakem Heyetinin 40.000,00 Türk Lirasını geçmeyen uyuşmazlıklar hakkında verdiği kararlar ise kesindir. 40.000,00-TL'nin üzerindeki kararlar için temyize gidilebilir" hükmünü içermektedir.Talebe konu tazminat miktarının 35.275,00-TL olduğu anlaşıldığından ve 5684 sayılı kanunun 30/12-son şartları da bulunmadığından karar kesin niteliktedir. Açıklanan nedenlerle kesin karara karşı davalı vekilince yapılan istinaf talebinin HMK.346/1, 352 , 5684 sayılı kanun 30/12 maddesi uyarınca reddi gerektiği sonuç ve kanaatine varılmıştır.
+HÜKÜM: Gerekçe uyarınca;1-Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince verilen 31/10/2019 gün ve 2019/i.12926-2019/İHK-15519 sayılı kararına karşı davalı vekili tarafından verilen istinaf dilekçesinin ve isteminin 5684 sayılı yasanın 30/12 ve HMK.346/1 ve 352.maddeleri gereğince kararın kesin olması nedeniyle REDDİNE, 2-Peşin olarak davalı tarafından yatırılan 44,40-TL nispi karar ve ilam harcının isteği halinde kendisine İADESİNE, 3-İncelemenin dosya üzerinden yapılması nedeniyle avukatlık ücreti takdirine YER OLMADIĞINA,4-İstinaf yasa yoluna başvuran davalı tarafından yapılan giderlerin üzerinde bırakılmasına, HMK. m.352 hükmü uyarınca dosya üzerinde yapılan ön inceleme sonucunda ve HMK. m. 362/1-a gereğince, KESİN olmak üzere oy birliğiyle karar verildi.12/12/2019
