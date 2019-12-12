@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/12251 E. , 2019/9323 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter, kayıt ve belgeleri gizleme
+HÜKÜM : Mahkumiyet
+
+1- Sanık hakkında, 2007 takvim yılına ait defter ve belgelerin ibraz edilmesine ilişkin istem yazısını 18.12.2009 tarihinde tebellüğ etmesine rağmen, defter ve belgeleri ibraz etmemesi nedeniyle “defter, kayıt ve belgeleri gizleme” suçundan açılan kamu davasında; sanığın, şirkete bir hafta süreyle müdürlük yaptığını, bunun dışında şirkette herhangi bir yetkisinin bulunmadığını savunması; 07.12.2009 tarih ve 7452 sayılı Türkiye Ticaret Sicil Gazetesi’nde, sanığın iki yıllığına şirket müdürlüğüne atandığının ve şirket ortağı olan Kamil Girgin’in de müdürlük görevinin devam ettiğinin belirtilmesi karşısında; gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından, sanığın, şirkete ait defter ve belgeleri teslim alıp almadığı, şirket müdürlüğü görevinin fiilen kimin tarafından yürütüldüğünün tespit edilmesi, sonucuna göre sanığın, suç kastının bulunup bulunmadığıda gözününde bulundurularak hukuki durumunun değerlendirilmesi gerekirken eksik araştırma ile mahkûmiyetine hükmedilmesi,
+2- Kabule göre de; hükümden sonra 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi’nin 08/10/2015 tarihli 2014/140 esas ve 2015/85 karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 12.12.2019 tarihinde oy birliğiyle karar verildi.
