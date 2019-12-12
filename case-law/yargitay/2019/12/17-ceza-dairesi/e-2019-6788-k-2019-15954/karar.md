@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2019/6788 E. , 2019/15954 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkeme sanık hakkında hırsızlık, iş yeri dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan mahkumiyet hükümleri temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+I-Sanık hakkında iş yeri dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan hükümlerin temyiz incelemesinde;
+Sanık hakkında iş yeri dokunulmazlığının ihlali ve mala zarar verme suçundan verilen hükmün açıklanmasının geri bırakılması kararları da temyize konu etmiş ise de; 5271 sayılı CMK'nun 231. maddesinin 5. fıkrasına göre verilen hükmün açıklanmasının geri bırakılmasına ilişkin kararlar aynı kanun maddesinin 12. fıkrası uyarınca itiraza tabi olduğu, bu kararların temyizi mümkün olmadığı ve 5271 sayılı CMK'nun 264. maddesine göre de kanun yolunun ve merciin belirlenmesinde yanılma başvuranın hakkını ortadan kaldırmayacağından sanığın dilekçesi itiraz niteliğinde kabul edilerek itirazın merciince incelenmesi için dosyanın, incelenmeksizin mahalline İADESİNE,
+II-Sanık hakkında hırsızlık suçundan kurulan hükmün temyiz incelemesinde;
+UYAP kayıtlarına göre, suç tarihinde güneşin doğuş saatinin 06.55 olduğu, saat 05.55’a kadarki zaman diliminin gece olarak kabul edilmesi gerektiği, sanığın savunmasında suçu gece 03.00'te işlediğini savunduğunun anlaşılması karşısında; hırsızlık suçunun gece vakti işlendiğinin kabulü gerekirken, 5237 sayılı TCK'nun 143. maddesi gereğince artırım yapılmayarak eksik cezaya hükmedilmesi, aleyhe temyiz olmadığından, Anayasa Mahkemesinin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı TCK'nun 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...'ün temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiri dışında, usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 12/12/2019 tarihinde oy birliğiyle karar verildi.
