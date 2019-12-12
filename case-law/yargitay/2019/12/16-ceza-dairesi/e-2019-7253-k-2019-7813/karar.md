@@ -1,0 +1,12 @@
+16. Ceza Dairesi 2019/7253 E. , 2019/7813 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme
+Hüküm : TCK’nın 314/3 ve 220/6 maddeleri yollamasıyla 314/2, 220/6, 3713 sayılı Kanunun 5/1, TCK’nın 62, 53, 58/9, 63 maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Bozmaya uyularak yapılan yargılama sonunda toplanan deliller karar yerinde incelenip sanığın suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde aşağıdaki hususlar dışında bir isabetsizlik görülmemiş olup sanık müdafiinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1-Gerekçeli karar başlığında suç adının "Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme" yerine "silahlı terör örgütüne üye olma" yazılması,
+2-Sanık hakkında TCK’nın 220/6. maddesi uyarınca indirim yapılmasına ilişkin hüküm fıkrasında TCK’nın 220/6. maddesinin 2. cümlesi belirtildikten sonra uygulama olanağı bulunmayan anılan maddenin 2. fıkrasının belirtilmesi,
+3-TCK'nın 53. maddesinde düzenlenen hak yoksunluklarının uygulanması bakımından, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararının gözetilmesi lüzumu,
+Kanuna aykırı olup hükümlerin bu nedenlerle BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın CMUK'nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan, gerekçeli karar başlığında suç adı kısmından “Silahlı terör örgütüne üye olma” ibaresinin çıkartılarak yerine “Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme” ibarelerinin eklenmesi, hükmün TCK’nın 220/6. maddesinin uygulanmasına ilişkin fıkrasından “2’inci fıkrası” ibarelerinin çıkarılarak yerine “6. fıkrasının 2. cümlesi” ibarelerinin eklenmesi, hükümden TCK'nın 53. maddesinin uygulanmasına ilişkin kısımların bütünüyle çıkarılarak yerine "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 esas, 2015/85 karar sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53. maddesinin uygulanmasına" ibarelerinin eklenmesi suretiyle diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 12.12.2019 tarihinde oybirliğiyle karar verildi.
