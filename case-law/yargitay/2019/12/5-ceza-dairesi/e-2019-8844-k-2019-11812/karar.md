@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8844 E. , 2019/11812 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Osmaniye 1. Ağır Ceza Mahkemesiyle İzmir 23. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine ve iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve İzmir 23. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Osmaniye 1. Ağır Ceza Mahkemesinin 28/06/2019 gün ve 2019/397 E. 2019/395 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 12/12/2019 tarihinde oy birliğiyle karar verildi.
