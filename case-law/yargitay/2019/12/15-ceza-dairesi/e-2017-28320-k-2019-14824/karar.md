@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/28320 E. , 2019/14824 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın temsile ve imzaya yetkili olduğu ... Tekstil San. ve Tic. Ltd. Şti.adına Yapı Kredi Finansal Kiralama A.O.ile Finansal Kiralama Sözleşmesi yaparak iki adet bölme makinasını teslim aldığı, yükümlülüklerini yerine getirmemesi üzerine katılan şirket tarafından Beyoğlu 8. Noterliğinin 23/10/2008 tarih, 2571 Yevmiye nolu ihtarnamesinin çekildiği, buna rağmen sanığın sözleşme şartlarına uymadığı ve malları teslim etmediği, bu şekilde atılı suçu işlediği iddia olunan somut olayda;
+Sanığın, 3226 sayılı Finansal Kiralama Kanunu'nun 15., 17., 24., ve 25. maddeleri ile tanzim edilen finansal kiralama sözleşmesi'nde öngörülen "iade zorunluluğunu" yerine getirmeyerek, suça konu eşyaların ihbarnamenin tebliğini müteakip belirlenen süre içerisinde şirketin gösterdiği adrese iade etmediği, bunun için yasal bir gerekçe göstermediği ve kiralanan malların tesliminden hukuka aykırı olarak kaçındığı gözetilerek sanığın hizmet nedeniyle güveni kötüye kullanma suçundan cezalandırılmasına karar verilmesi gerekirken yazılı şekilde beraatine hükmedilmesi ,ayrıca sanığa yüklenen ve 5237 sayılı TCK’nın 155/2. maddesinde düzenlenen hizmet nedeniyle güveni kötüye kullanma suçu nedeniyle, 24/10/2019 tarih ve 30928 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun’un 26. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. maddeleri gereğince uzlaştırma işlemleri yapılmasından sonra sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 12/12/2019 tarihinde oybirliğiyle karar verildi.
