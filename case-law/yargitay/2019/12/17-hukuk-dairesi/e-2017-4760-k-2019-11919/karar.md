@@ -1,0 +1,8 @@
+17. Hukuk Dairesi 2017/4760 E. , 2019/11919 K.
+
+"İçtihat Metni"Asıl ve birleştirilen davada davacı ... ile asıl ve birleştirilen davada davalılar ..., ... ve birleştirilen davada davalılar ... Sigorta AŞ., ..., ... Yapı Endüstri A.Ş., ... İnş. ve Tic. A.Ş aralarındaki dava hakkında Ankara 8. Asliye Hukuk Mahkemesinden verilen 16.09.2014 gün ve 2014/330-2014/441 sayılı hükmün Dairenin 26.04.2016 gün ve 2014/24957-2016/5189 sayılı kararı ile onanmasına karar verilmiş, akabinde Dairemizin 15.03.2017 gün 2016/15872 - 2017/2793 sayılı ilamı ile davalı ... AŞ'nin karar düzeltme dilekçesinin reddine karar verilmiş olup, davalı ... Tic AŞ vekilince karar düzeltme taleplerinin incelenmemesi nedeniyle karar düzeltme ilamının maddi hata nedeniyle düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Dairemizin 15.03.2017 gün 2016/15872 - 2017/2793 K. sayılı ilamı ile sehven davalı ... Tic AŞ vekilinin karar düzeltme talebinin değerlendirilmediği anlaşılmakla Dairemizin 15.03.2017 gün 2016/15872 - 2017/2793 sayılı ilamının ortadan kaldırılması suretiyle MADDİ HATANIN DÜZELTİLMESİNE ve davalı ... Tic AŞ vekilinin karar düzeltme itirazlarının incelenmesine;
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 384,00 TL para cezasının davalı ...'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 31,70 TL kalan red harcının karar düzeltme isteyen davalı ...'den alınmasına 12/12/2019 tarihinde oybirliğiyle karar verildi.
