@@ -1,0 +1,7 @@
+22. Hukuk Dairesi 2019/8461 E. , 2019/23190 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Dairemizin 26.06.2019 tarihli geri çevirme kararında; temyiz harçlarını yatırmayan davalı ... ... Hizm. San. ve Tic. A.Ş.'nin temyiz harçlarını yatırması için çıkarılan muhtırada eksik harcın dosyaya yatırılmasının talep edilmiş olduğu ve usulüne uygun bir muhtıra düzenlenmediğinin görüldüğü belirtilerek Dairemizin 29.11.2018 tarihli yazısı gereğinin yerine getirilmesi yönünden usulüne uygun muhtıra tebliğinin istenildiği Dairemizin 12.02.2019 ve 25.04.2019 tarihli yazılarının gereğinin yerine getirilmediği ve Dairemize herhangi bir cevap verilmediği bu nedenle aynı eksiklik sebebiyle yapılan yazışmalar ve aradan geçen süre dikkate alındığında, sorumluların bu aşamada uyarılarak yeni bir gecikmeye sebebiyet verilmeksizin gereğinin ivedilikle yerine getirilmesi istenilmiştir. Ancak dosya içeriğinden ve UYAP sisteminden, 26.06.2019 tarihli geri çevirme kararının gereğinin yerine getirilmediği ve herhangi bir işlem yapılmadan dosyanın Dairemize gönderildiği anlaşılmaktadır.
+Bu kez de gereğinin yerine getirilmemesi halinde sorumlular hakkında yasal işlem yapılabileceği ihtarıyla Dairemizin 26.06.2019 tarihli geri çevirme kararı gereği ivedilikle yerine getirildikten sonra tekrar Dairemize gönderilmesi için dosyanın Mahkemesine İKİNCİ KEZ GERİ ÇEVRİLMESİNE, 12.12.2019 tarihinde oybirliği ile karar verildi.
