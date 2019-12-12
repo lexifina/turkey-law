@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2019/20649 E. , 2019/14905 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Oluşa ve tüm dosya kapsamına göre; katılanlar ... ve ...'ın internet üzerinden tanıştıkları sanık ile birlikte cep telefonu onarım ve bakım işi üzerine işyeri işletmek üzere anlaştıkları ve çalışmaya başladıkları, işyerinden elde edilen günlük hasılatın katılanlardan ...'ın Türkiye İş Bankasından verilme banka kartına yatırılacağının kararlaştırıldığı, kartın bu amaçla işyerinde bulundurulduğu, sanığın da 17.05.2006 tarihinde kendisine havale yoluyla para geleceğinden bahisle banka kartını üzerinde bulunduran katılan ...'tan istediği, katılan ...'un da kartı verdiği, sanığın 18.05.2006 tarihinde ise işyerinden katılanların beyanlarının aksine cep telefonları ve tamir malzemelerinin alındığına dair delil bulunmaması nedeniyle yalnızca katılan ...'a ait banka kartını alarak kaçtığı, bu kart ile 18.05.2006 tarihinde katılan ...'ın şahsi hesabından Türkiye İş Bankası .... Şube ATM'den saat 09:44,09:45 ve 09:46 'da 200'er TL olmak üzere toplamda 600 TL para çektiği anlaşılan somut olayda;sanığın ortağı olduğu işyerine tahsis edilen banka kartını alması TCK'nın 155/2 maddesinde düzenlenen hizmet nedeniyle güveni kötüye kullanma, banka kartıyla katılanın hesabından bilgisi ve rızası dışında 600 TL para çekmesi ise TCK'nın 245/1 maddesinde düzenlenen banka veya kredi kartının kötüye kullanılması suçlarını oluşturduğu gözetilmeden,''eylemin bir bütün halinde TCK'nın 245. maddesini oluşturduğu'' gerekçesiyle sanığın TCK'nın 245. maddesi uyarınca cezalandırılmasına karar verilmesi,
+Kabule göre de;
+Sanık müdafiinin lehe hükümlerin uygulanması talebinin TCK'nın 62. maddesini de kapsadığı gözetilmeden sanık hakkında TCK.nun 62. maddesinin uygulanıp uygulanmayacağı hususunda bir karar verilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321 ve 326/son. maddeleri gereğince sayılı ceza itibariyle kazanılmış hakkı saklı kalmak kaydıyla BOZULMASINA, 12.12.2019 gününde oybirliğiyle karar verildi.
