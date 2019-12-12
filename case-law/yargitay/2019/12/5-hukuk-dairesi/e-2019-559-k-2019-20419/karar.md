@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2019/559 E. , 2019/20419 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın davalı ... yönünden reddine, davalı ... yönünden ise kısmen kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalı ... vekilinin istinaf başvurusu üzerine Ankara Bölge Adliye Mahkemesinin 14. Hukuk Dairesince istinaf isteminin kısmen kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi, davalı ... vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davalı ... Başkalığı hakkında açılan davanın reddine, davalı ... hakkında açılan davanın ise kısmen kabulüne ilişkin olarak verilen karara karşı, davalı ... vekili tarafından yapılan istinaf başvurusunun Ankara Bölge Adliye Mahkemesi 5. Hukuk Dairesince kabulü ile terkin hükmü yönünden HMK’nun 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında hüküm kurulmasına dair verilen karar davalı ... vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki Tepebaşı ilçesi Şirintepe Mahallesi 15097 ada 14 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesine ve alınan rapor uyarınca bedelinin tahsiline karar verilmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun kabulü ile terkin hükmü yönünden 6100 sayılı HMK'nun 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı ... vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK 370. maddesi gereğince ONANMASINA, aşağıda yazılı kalan harcın alınmasına, temyize başvurma harcının Hazineye irad kaydedilmesine, 12/12/2019 gününde oybirliğiyle karar verildi.
