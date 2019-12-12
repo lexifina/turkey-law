@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2019/6977 E. , 2019/11831 K.
+
+"İçtihat Metni"
+
+Kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek veya bulundurmak ya da uyuşturucu veya uyarıcı madde kullanmak suçundan sanık ... hakkında yapılan yargılama sırasında; ...1. Asliye Ceza Mahkemesiyle Mersin 16. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, ...1. Asliye Ceza Mahkemesinin 2018/648 Esas sayılı davası ile Mersin 16. Asliye Ceza Mahkemesinin 2018/1035 Esas sayılı davasının BİRLEŞTİRİLMESİNE, ...1. Asliye Ceza Mahkemesinin 08/03/2019 gün ve 2018/648 E. 2019/486 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın... 1. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 12/12/2019 tarihinde oy birliğiyle karar verildi.
