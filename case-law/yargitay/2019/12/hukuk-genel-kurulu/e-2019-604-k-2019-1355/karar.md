@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2019/604 E. , 2019/1355 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki ayıp nedeniyle sözleşmeden dönme, bedel iadesi ve manevi tazminat davasından dolayı, bozma kararı üzerine İstanbul 4. Tüketici Mahkemesince direnme yoluyla verilen 16.02.2016 tarihli, 2015/1967 E., 2016/385 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 30.05.2019 tarihli, 2019/13-114 E., 2019/632 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davacı vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu bozma kararında yer alan açıklamalara göre 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 370TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 12.12.2019 tarihinde oy birliği ile kesin olarak karar verildi.
