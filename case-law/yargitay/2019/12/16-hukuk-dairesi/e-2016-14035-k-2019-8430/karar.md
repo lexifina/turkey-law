@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/14035 E. , 2019/8430 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+3402 sayılı Kadastro Kanunu'nun Geçici 8. maddesine istinaden yapılan tescil harici yerlerin kadastrosu sırasında, Menderes İlçesi Özdere Köyü/Mahallesi çalışma alanında bulunan 1177 ada 287 parsel sayılı, 11.201,78 metrekare yüzölçümündeki taşınmaz, devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu belirtilerek, tarla vasfıyla Hazine adına tespit edilmiştir. Davacılar ... ve ..., taşınmazda işgalci oldukları iddiasıyla taşınmaz üzerinde bulunan muhtesatların tapu kaydının beyanlar hanesine 3402 sayılı Kadastro Kanunu'nun 19/2. maddesine uygun olarak şerh verilmesi istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 1177 ada 287 parsel sayılı taşınmazın beyanlar hanesine; "Taşınmaz üzerinde bulunan ve ekli 11.04.2016 tarihli ek bilirkişi kurulu raporunda konumu gösterilen 60 adet 7-8 aşı yaşlı zeytin ağacı davacılar ... ve ...'a aittir" şerhinin yazılması suretiyle kadastro komisyon tutanağındaki gibi tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 13.12.2019 gününde oybirliği ile karar verildi.
