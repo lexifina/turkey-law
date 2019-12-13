@@ -1,0 +1,15 @@
+16. Ceza Dairesi 2019/10599 E. , 2019/8458 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Ankara 20. Ağır Ceza Mahkemesinin 09.10.2017 tarih ve 2017/41 - 2017/49 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : Sanık hakkında 5237 sayılı TCK'nın 314/2, 53, 58/9, 63 ve 3713 sayılı TMK'nın 5/1. maddeleri
+uyarınca kurulan mahkumiyet kararına yapılan istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Hükmolunan cezanın süresine göre şartları bulunmadığından sanık ve müdafiinin duruşmalı inceleme istemlerinin CMK'nın 299. maddesi uyarınca REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede,
+5235 sayılı Kanunun 33. maddesi gereğince adli yargı ilk derece mahkemelerince verilen ve kesin olmayan hüküm ve kararlara karşı yapılacak başvuruları inceleyip karara bağlamakla görevli olan bölge adliye mahkemelerinin, adli yargı ilk derece mahkemelerine ve sulh ceza hakimliklerine nazaran yüksek görevli mahkeme olduğunda tereddüt bulunmamasına, 5320 sayılı Kanunun 11. maddesinin CMK'nın 23/2 maddesinin uygulanma alanı ile ilgili olmasına, bir karar veya hükme katılan hakimin, yüksek görevli mahkemece bu hükme ilişkin olarak verilecek karar veya hükme katılamayacağına ilişkin aynı yasanın 23/1 maddesi sarahatine ve Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 04.02.2014 tarih 1-538, 29 sayılı kararlarına nazaran; soruşturma aşamasında Ankara 4. Sulh Ceza Hakimi sıfatıyla 07.03.2017 tarih 1703 d.iş, 08.02.2017 tarih 972 d.iş ve 08.12.2006 tarih 6666 d.iş sayılı, şüphelinin (sanığın) tutukluluk halinin devamına ilişkin kararları veren 40869 sicil numaralı Hakim Abdurrahman Gün'ün bu kez mahkemenin kanuna uygun şekilde teşekkül ettirilmemesi sonucunu doğuracak biçimde (CMK. m. 289/1-a) Ankara Bölge Adliye Mahkemesi 4. Ceza Dairesinde yapılan istinaf incelemesine üye hakim sıfatıyla katılmak suretiyle 5271 sayılı CMK'nın 23/1 maddesine muhalefet edilmesi,
+Bozmayı gerektirmiş olup, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönler incelenmeyen hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, her ne kadar 5271 sayılı CMK'nın 304/2-a maddesi gereğince dava dosyasının kararı veren ilk derece mahkemesine gönderilmesi gerekmekte ise de, hukuka aykırılığın Ankara Bölge Adliye Mahkemesi 4. Ceza Dairesi heyetinin kanuna uygun şekilde teşekkül ettirilmemesinden kaynaklanması ve bu hukuka aykırılığın ancak anılan Dairenin usulüne uygun olarak oluşturulan heyeti tarafından yeniden verilecek bir kararla mümkün bulunmasına nazaran, bozma kararının içeriği gözetilerek anılan Kanunun 304/2-b maddesi gereğince dosyanın Ankara Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.12.2019 tarihinde oybirliğiyle karar verildi.
