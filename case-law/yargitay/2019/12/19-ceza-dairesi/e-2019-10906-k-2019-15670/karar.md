@@ -1,0 +1,19 @@
+19. Ceza Dairesi 2019/10906 E. , 2019/15670 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+I)Sanığın hakkında kurulan mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde;
+Sanığın gıyabında verilen hükmün aynı zamanda MERNİS adresi olan mahkemeye son bildirmiş olduğu adrese 6099 sayılı Kanun ile değişik 7201 sayılı Kanun'un 21/2.maddesi uyarınca 30.05.2014 tarihinde usulüne uygun olarak tebliğ edildiği, hükmü yasal süresinden sonra 10.07.2014 tarihinde temyiz etmiş bulunan sanığın temyiz talebinin 5320 sayılı yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nin 317. maddesi uyarınca, tebliğnameye uygun olarak REDDİNE,
+II)Katılan vekilinin sanık hakkında kurulan mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Sanık hakkında mahkumiyet hükmü kurulan Hassa Asliye Ceza Mahkemesi'nin 2013/456 Esas sayılı dosyasında suç tarihinin 26.09.2013, iddianame düzenleme tarihinin 08.11.2013 olduğu ve yine sanık hakkında mahkumiyet hükmü kurulan İslahiye 1. Asliye Ceza Mahkemesi'nin 2013/622 Esas sayılı dosyasında suç tarihinin 19.09.2013, iddianame düzenleme tarihinin ise 30.09.2013 olduğu ve 2013/622 Esas sayılı dava dosyasındaki 30.09.2013 düzenleme tarihli iddianame ile hukuki kesinti oluştuğu anlaşıldığından tebliğnamedeki (1) numaralı bozma düşüncesine iştirak edilmemiştir.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan; başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1)5237 sayılı TCK'nin 3/1. maddesindeki “Suç işleyen kişi hakkında işlenen fiilin ağırlığıyla orantılı ceza ve güvenlik tedbirine hükmolunur.” düzenlemesi ile aynı Kanun'un 61. maddesi uyarınca alt ve üst sınırlar arasında temel ceza belirlenirken suçun işleniş biçimi, suçun işlenmesinde kullanılan araçlar, suçun işlendiği zaman ve yer, suçun konusunun önem ve değeri, meydana gelen zarar veya tehlikenin ağırlığı ve failin kast veya taksire dayalı kusurunun ağırlığı unsurlarının dikkate alınması gerekmekte olup, dosya kapsamına göre sanığın benzer olaylarla karşılaştırıldığında fiili, eylem ile ceza arasındaki dengeyi bozacak şekilde alt sınırdan uzaklaşarak teşdit uygulanmasını gerektirmediği halde, hakkaniyet ölçüleri ile bağdaşmayacak biçimde sanık hakkında fazla ceza tayini,
+2)Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nin 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+3)Adli sicil kaydına göre mükerrir olan sanık hakkında 5237 sayılı TCK'nin 58. maddesi uyarınca tekerrür hükümlerinin uygulanması gerektiğinin gözetilmemesi,
+4)Dosya kapsamından aracın değeri ile suça konu eşyanın değeri karşılaştırıldığında müsaderenin hakkaniyete aykırı olmayacağı gibi, suça konu eşyanın miktar bakımından aracın kullanımını zorunlu kılması ile aracın sanığa ait olduğu hem malen sorumlunun hem de sanığın beyanlarından anlaşılması karşısında, aracın müsaderesine karar verilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKMÜN, tebliğnameye uygun olarak 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 16/12/2019 tarihinde oy birliğiyle karar verildi.
