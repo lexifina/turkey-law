@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/9912 E. , 2019/14912 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK.nın 158/1-f-son, 52/2-4, 53. maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın www.arabam.com isimli internet sitesine satılık araç ilanı verdiği, katılanın ilanda belirtilen numaradan irtibata geçtiği, sanığın kendisini Sinan Demir olarak tanıtarak görüştüğü, aracın alım satımı hususunda anlaşmaları üzerine, katılanın sanığın bulunduğu Davutlar Beldesi’ne geldiği, sanığın katılana “siz parayı verin, ben bahçeden arabayı getireyim” şeklindeki sözü üzerine katılanın 3.500 TL parayı sanığa verdiği, sanığın arabayı getireceğim bahanesi ile oradan ayrıldıktan sonra bir daha geri dönmediği, bu şekilde sanığın dolandırıcılık suçunu işlediği iddia edilen olayda; sanık savunmaları, katılan beyanları, tanık anlatımları ve dosya kapsamına göre; sanığın internet sitesindeki ilanının ardından, katılan ile telefonda görüştükten sonra, katılanla buluşarak yüz yüze görüştüğü ve bu görüşmelerde sanığın hileyi sergileyip katılanı aldattığı anlaşılmakla; eylemin 5237 sayılı TCK'nın 157/1. maddesinde düzenlenen ve 02.12.2016 tarih ve 29906 sayılı Resmî Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaşma kapsamına alınan basit dolandırıcılık suçunu oluşturduğu gözetilmeden, suç vasfının tayininde yanılgıya düşülmek sureti ile TCK'nın 158/1-f maddesinde düzenlenen nitelikli dolandırıcılık suçundan hüküm kurulması,
+Kabule göre de;
+5237 sayılı TCK'nun 53. maddesinin 1, 2 ve 4. numaralı fıkralarıyla ilgili olarak Anayasa Mahkemesi’nin verdiği 08/10/2015 tarihli ve E. 2014/140, K. 2015/85 sayılı kısmi iptal kararının, 24/11/2015 tarihli Resmi Gazete'de yayımlayarak yürürlüğe girdiğinden, iptal kararına göre değerlendirme yapılmasında zorunluluk,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, hükmün BOZULMASINA, 16/12/2019 tarihinde oybirliğiyle karar verildi.
