@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/12553 E. , 2019/9430 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Beraat
+
+Mütalaada belirtilen Defter ve belge gizleme suçundan mahallinde dava açılması mümkün görülmüştür.
+5271 sayılı CMK'nin 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamede açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı, Gaziantep Cumhuriyet Başsavcılığının 12.03.2013 tarih ve 2013/4996 esas sayılı iddianamesi ile sevk maddesi VUK 359/a-2 maddesi gösterilmesine karşın, iddianame anlatımında defter ve belge ibraz etmeme suçuna ilişkin anlatımda bulunulmadığı ve 213 sayılı Yasanın 367. maddesine göre dava şartı olan mütalaa ve vergi suçu raporuna uygun olarak sanık hakkında, "2010-2011 ve 2012 takvim yıllarında sahte fatura düzenlemek" suçlarından kamu davası açıldığı, defter ve belgeleri gizleme suçundan açılmış bir dava bulunmadığı gibi birbirinden ayrı ve bağımsız suçlar olan "sahte fatura düzenlemek" ve "defter ve belgeleri gizlemek" suçlarının birbirine dönüşmeyeceği gözetilmeden iddianame dışına çıkılarak sanık hakkında “defter ve belgeleri gizlemek” suçundan savunma alınarak beraat hükümleri kurulması, Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi gereğince BOZULMASINA, 16.12.2019 tarihinde oy birliği ile karar verildi.
