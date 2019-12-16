@@ -1,0 +1,17 @@
+17. Hukuk Dairesi 2018/1289 E. , 2019/12052 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki trafik kazası sonucu oluşan cismani zarar nedeniyle maddi tazminat davası üzerine yapılan yargılama sonunda, kararda yazılı nedenlerle davanın kısmen kabulüne ilişkin verilen hüküm, davalı ... ve davalı ... vekili tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Davacı vekili, davalıların işleteni, sürücüsü olduğu araçların, kusurlu olarak sebebiyet verdiği trafik kazası sonucu müvekkilinin yaralandığını ve aracında hasar meydana geldiğini belirterek, 700,00 TL tedavi gideri, 500,00 TL iş kaybı, 5.000,00 TL araç hasarı, 500,00 TL araç iş kaybı ve 10.000,00 TL manevi tazminatın davalılardan faiziyle birlikte tahsiline karar verilmesinin talep ve dava etmiştir.
+Davalılar, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, yapılan yargılama ve toplanan delillere göre; davanın kısmen kabulü ile 391,15 TL geçici iş göremezlik tazminatı, 2.661,00 TL araç hasarı tazminatı ve 340,38 TL tedavi masrafı toplamı olan 3.392,53 TL maddi tazminatın olay tarihi olan 22/10/2001 tarihinden itbaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine, fazlaya ilişkin istemin reddine, 3.000,00 TL manevi tazminatın olay tarihi olan 22/10/2001 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine, fazlaya ilişkin istemin reddine, karar verilmiş; hüküm, davalı ... ve davalı ... vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı ...'ün tüm, davalı ... vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi tazminat ve hasar bedeli istemine ilişkindir.
+Somut olayda dava 17.02.2009 tarihinde açılmıştır.
+Yargılama sırasında yürürlüğe giren ve 2918 sayılı yasanın 98. maddesinde değişiklik yapan 6111 sayılı Yasanın 59. maddesinde, “trafik kazaları nedeniyle üniversitelere bağlı hastaneler ve diğer resmi ve özel sağlık kuruluşlarının sundukları sağlık hizmet bedellerinin kazazedenin sosyal güvencesi olup olmadığına bakılmaksızın "Sosyal Güvenlik Kurumu tarafından karşılanacağı" hükmü getirilmiştir. Bu düzenlemeye göre, sigorta poliçe primleri aktarıldığından ZMMS işleten ve sürücünün sorumluluğu sona erdiğinde 2918 sayılı Yasanın 98. maddesinde belirtilen tedavi giderleri yönünden sorumluluk "Sosyal Güvenlik Kurumu'na" geçtiğinden artık eldeki davada yasal hasmın Sosyal Güvenlik Kurumu olması gerekir.
+Bu durumda, davacı tarafından talep edilen faturalı tedavi giderlerinin Sosyal Güvenlik Kurumunun sorumluluğunda olan tedavi giderlerinden olduğu anlaşıldığından mahkemece Sosyal Güvenlik Kurumu'nun davaya dahil edilmesi ve sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı ...'ün tüm, davalı ... vekilinin sair temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA ve aşağıda dökümü yazılı 327,50 TL kalan onama harcının temyiz eden davalı ...'den alınmasına, peşin alınan harcın istek halinde temyiz eden davalı ...'a geri verilmesine, 16/12/2019 gününde oybirliğiyle karar verildi.
