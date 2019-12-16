@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/13220 E. , 2019/11861 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : İstinaf Başvurusunun Esastan Reddine
+
+Davacının tazminat talebinin reddine ilişkin hüküm, İstanbul Bölge Adliye Mahkemesi 19. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 18/07/2018 tarih, 2018/2323 - 2018/2344 sayılı "istinaf başvurusunun esastan reddine" ilişkin kararı davacı tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre davacının sair temyiz itirazlarının reddine, ancak;
+5320 sayılı Kanunun 6/1. maddesine göre, davacının tazminat talebinin 5271 sayılı CMK'nın 141. - 144. maddeleri hükümlerine göre incelenip karara bağlanacağı gözetilerek, 5271 sayılı CMK'nın 142/5. maddesi gereğince dava dilekçesi ve ekindeki belgeler davalı kuruma tebliğ edilip, aynı Kanunun 142/7. maddesi gereğince duruşmadan haberdar edilerek, diğer yandan temyize konu tazminat davası kapsamında, davacının gözaltına alınmasına, tutuklamasına ve tutuklamanın devamına ilişkin evrak dosyaya getirtilip incelenerek, sonucuna göre karar verilmesi gerektiği düşünülmeden yazılı şekilde hüküm tesis edilmesi,
+Kanuna aykırı olup, davacının temyiz itirazları bu nedenle yerinde görülmüş olduğundan, açıklanan nedenle isteme uygun olarak, İstanbul Bölge Adliye Mahkemesi 19. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 18/07/2018 tarih, 2018/2323 - 2018/2344 sayılı "istinaf başvurusunun esastan reddine" dair hükmünün 5271 sayılı CMK'nın 302/2. madde ve fıkrası uyarınca BOZULMASINA; bozma kararı doğrultusunda işlem yapılmak üzere 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 8. maddesi ile değişik 304/2. maddesi uyarınca, dosyanın gereği için Kocaeli 3. Ağır Ceza Mahkemesine; kararın bir örneğinin de İstanbul Bölge Adliye Mahkemesi 19. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na GÖNDERİLMESİNE; 16/12/2019 tarihinde oybirliğiyle karar verildi.
