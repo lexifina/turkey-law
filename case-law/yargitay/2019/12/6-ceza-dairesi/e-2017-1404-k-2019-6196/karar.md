@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2017/1404 E. , 2019/6196 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Sanıklar ..., ... ve ... hakkında mağdur ...'a yönelik yağma suçundan kurulan mahkumiyet hükmünün incelenmesinde;
+Yargıtay Ceza Genel Kurulunun 26/03/2013 günlü, 2012/6-1232 Esas ve 2013/106 sayılı kararı ışığında; sanıkların, mağdurdan yağmalamak suretiyle aldığı cep telefonunu sattığı ...'nın adresini göstermesi sonucu, görevlilerin telefonu mağdura bu şekilde iade ettiğinin anlaşılması karşısında; yağmalanan malın üçüncü kişiye satılması halinde 5237 sayılı TCK'nin 168. maddesinin uygulanabilmesi için failin, bizzat pişmanlık göstererek, mağdurun zararını tazmin etmesi yanında, satın alan iyi niyetli ise satın alanın zararını da gidermesi; kötü niyetli ise, satın alandan elde ettiği para veya sağladığı menfaati kazanç müsaderesine konu edilmek üzere soruşturma makamlarına teslim etmesi lazım geldiğinden; bu hususlar araştırılarak sonucuna göre 5237 sayılı TCK'nin 168. maddesinde düzenlenen etkin pişmanlık hükümlerinin uygulanması gerektiğinin gözetilmemesi; sanık ... hakkında ceza miktarı 5237 sayılı TCK'nin 62/1. maddesiyle indirilirken 4 yıl 7 ay hapis cezası yerine, 4 yıl 5 ay hapis cezasına hükmolunması suretiyle eksik ceza tayini, karşı temyiz olmadığından; sanıklar ... ve ... hakkında ceza belirlenirken 5237 sayılı TCK'nin 168/3 maddesinin, 31/3. maddesinden önce uygulanması suretiyle aynı kanunun 61. maddesine aykırı davranılmış olması sonuca etkili görülmediğinden; bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre, sanıklar ..., ... ve ... savunmanlarının temyiz itirazları yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükmün istem gibi ONANMASINA, 16.12.2019 tarihinde oy birliğiyle karar verildi.
