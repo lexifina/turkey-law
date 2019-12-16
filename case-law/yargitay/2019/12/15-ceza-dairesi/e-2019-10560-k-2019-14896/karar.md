@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2019/10560 E. , 2019/14896 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK 155/2, 52/2-4, 53/1. maddeleri gereği mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın fırın olarak işletmek üzere katılanın dükkanını kiraladığı, kira sözleşmesi uyarınca dükkan ile birlikte burada bulunan 1 adet hamur makinesi, 1 adet çuvallık, 1 adet pasa arabası, 1 adet tezgahın da kira süresince kullanılmak üzere sanığa teslim edildiği, kira süresi sonunda sanık dükkanı boşalttığı halde kendisine teslim edilen eşyaları katılana iade etmediği, bu suretle hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia edilen olayda; suça konu eşyaların TCK'nın 155/2. maddesinde tanımlanan mahiyette bir hizmet veya meslek dolayısıyla sanığa tevdii ve teslim edilmemiş olması sebebiyle, sanığın eşyalarla birlikte kiraladığı dükkanda bulunan eşyaları mal edinmesi şeklindeki eyleminin, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaştırma kapsamında kalan ve TCK'nın 155/1. maddesinde düzenlenen güveni kötüye kullanma suçunu oluşturduğu gözetilmeden, suç vasfında yanılgıya düşülerek hizmet nedeniyle güveni kötüye kullanma suçundan yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 16/12/2019 tarihinde oybirliğiyle karar verildi.
