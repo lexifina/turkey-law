@@ -1,0 +1,16 @@
+19. Ceza Dairesi 2019/19430 E. , 2019/15673 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede; başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1)4733 sayılı Tütün, Tütün Mamulleri ve Alkol Piyasasının Düzenlenmesine Dair Kanun'da düzenlenmiş olan ve kısaca "tütün, tütün mamulleri ve alkol ürünlerinde bandrol, etiket, hologram, pul, damga ve benzeri işaret bulundurma zorunluluğuna aykırılık" olarak tanımlanan suçla korunan hukuki yarar, öncelikle tütün, tütün mamulleri ve alkol ürünlerinin ithali, satışı, üretimi, ticareti ve tüketiminin belirli kurallara bağlanılarak bireylerin yaşam haklarının güvenceye alınmasıdır. Bununla birlikte, bu ürünler üzerinde bulundurulması gerekli bandrol ve benzeri işaretlerle Devletin vergi, harç vb. Şekilde ortaya çıkan mali yararlarının da korunması amaçlanmaktadır. Bu itibarla tütün, tütün mamulleri ve alkol ürünlerinde bandrol, etiket, hologram, pul, damga veya benzeri işaret bulundurma zorunluluğuna aykırılık suçlarının mağdurunun da Devletin yürüttüğü kamu hizmetlerinden yararlanan ve yaşam hakkını koruma yükümlülüğü altındaki bireylerden oluşan toplum olduğu cihetle;
+UYAP ortamında yapılan araştırmada sanık hakkında 12/01/2013 tarihinde işlediği aynı suç nedeniyle açılan kamu davası üzerine Kayseri 1. Asliye Ceza Mahkemesi'nce verilen 2014/154 Esas ve 2014/567 Karar sayılı temyiz incelemesinden geçmeden kesinleşen mahkumiyet hükmünün bulunduğunun anlaşılması karşısında;
+Anılan dosya getirtilip incelenerek, suç ve iddianame tarihleri dikkate alınıp hukuki kesintinin iddianamenin düzenlenmesiyle gerçekleşeceği gözetilmek suretiyle sanığın bir suç işleme kararının icrası kapsamında değişik zamanlarda aynı mağdura karşı aynı suçu birden fazla işleyip işlemediğinin ve hakkında TCK'nin 43/1. maddesinin uygulanması gerekip gerekmediğinin tartışılması zorunluluğu,
+2)Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nin 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+3)Açılan davanın niteliğine göre, suçtan zarar görmeyen ve davaya katılma hakkı olmayan Tütün ve Alkol Piyasası Düzenleme Kurumu lehine vekalet ücretine hükmedilmesi,
+Bozmayı gerektirmiş ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKMÜN, tebliğnameye kısmen uygun olarak 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 16/12/2019 tarihinde oy birliğiyle karar verildi.
