@@ -1,0 +1,17 @@
+14. Hukuk Dairesi 2019/847 E. , 2019/8734 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 19.08.2014 gününde verilen dilekçe ile önalım hakkına dayalı tapu iptali ve tescil, birleştirilen 2017/362 ile gayrimenkul satış vaadi sözleşmesine dayalı tapu iptali ve tescil talebi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 21.12.2018 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Asıl dava, önalım hakkından kaynaklanan tapu iptali ve tescil, bozma sonrası birleştirilen dava satış vaadi sözleşmesinden kaynaklanan tapu iptali ve tescili isteğine ilişkindir.
+Asıl davada davacı vekili, davacının 349 ada 3 parselde paydaş olduğunu, davalı ...'a ait 1/3 hissenin 28.10.2013 tarihinde davalı ...'na satıldığını beyan ederek ön alım hakkından kaynaklanan tapu iptal ve tescil isteğinde bulunmuştur.
+Davalılar vekilleri ayrı ayrı davanın reddini savunmuşlardır.
+Mahkemece, davanın açılmamış sayılmasına dair verilen ilk karar, davacı vekilinin temyizi üzerine Dairemizin 16.01.2017 tarihli 2015/7295 Esas ve 2015/277 Karar sayılı kararıyla; "...Davacı tarafından HMK 119/b maddesindeki noksanlıkların yerine getirildiği anlaşıldığından mahkemece, taraf teşkiline ilişkin başkaca noksanlıklar giderilerek taraf teşkili tamamlandıktan sonra davanın esasına girilerek bir karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiş, ..." gerekçesiyle bozulmuştur.
+Bozma sonrasında birleştirilen davada davacı vekili, davacı ...'nun 349 ada 2 parsel sayılı taşınmazdaki ... hissesini 04/05/2006 tarihli satış vaadi sözleşmesi ile, ... hissesini ise 28/12/2006 tarihli satış vaadi sözleşmesi ile satın aldığını, davalı ...'nun bu durumu bilmesine rağmen hisseleri hile ile ...'a devredip, daha sonra kendi adına tescilini sağladığını beyan ederek satış vaadi sözleşmelerine dayalı tapu iptali ve tescili isteğinde bulunmuştur.
+Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda, davanın reddine karar verilmiştir.
+Hükmü, davacı vekili temyiz etmiştir.
+Hükmün hangi hususları kapsayacağı 6100 sayılı HMK'nın 297. maddesinde belirtilmiştir. Ayrıca hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir.
+Bu yargıda açıklık ve netlik prensibinin gereğidir. Aksi uygulama, yeni tereddüt ve ihtilaflar yaratır, hükmün hedefine ulaşmasını engeller, kamu düzeni ve barışı oluşturulamaz.
+Somut olaya gelince; mahkemece davacı tarafından 04.05.2006 tarih 04825 yevmiye numaralı ve 28.12.2006 tarih 17171 yevmiye numaralı satış vaadi sözleşmelerine dayanılarak davalılar ..., ..., ... aleyhine açılan 349 ada 2 parsel sayılı taşınmazın tapusunun iptali ile adına tesciline dair birleştirilen dosya hakkında bir karar verilmemesi doğru görülmemiş, hükmün bu nedenle bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 16.12.2019 tarihinde oy birliği ile karar verildi.
