@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/11005 E. , 2019/8486 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucunda, kadastro komisyonu kararı ile ... Köyü çalışma alanında bulunan 121 ada 9 parsel sayılı 228,52 metrekare yüzölçümündeki taşınmaz, beyanlar hanesinde “doğal sit alanında kaldığı ve korunması gerekli kültür varlığı olduğu” belirtilmek suretiyle Hazine adına tespit ve tescil edilmiştir. Davacı ..., satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptali ve adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 121 ada 9 parsel sayılı taşınmazın davalı Hazine adına olan tapu kaydının iptali ile davacı ... adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, sair temyiz itirazları yerinde değildir. Ancak dava konusu taşınmazların arkeolog bilirkişi raporuna göre kentsel arkeolojik sit alanında kaldığı anlaşıldığı halde, tapu kaydına bu hususun şerh verilmesi gerektiğinin göz ardı edilmesi isabetsiz ise de, bu yanılgının düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden, hüküm fıkrasında 1 numaralı bendin sonuna gelmek üzere "taşınmazın kentsel arkeolojik sit alanında kaldığının tapunun beyanlar hanesinde gösterilmesine" sözlerinin eklenmesine ve hükmün DÜZELTİLMİŞ bu şekliyle ONANMASINA, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 16.12.2019 gününde oybirliğiyle karar verildi.
