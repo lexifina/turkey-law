@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2019/8999 E. , 2019/14887 K.
+
+"İçtihat Metni"
+
+Dolandırıcılık suçundan şüpheli Nakış Kocatürk hakkında yapılan soruşturma evresi sonunda Adana Cumhuriyet Başsavcılığınca verilen 06/03/2018 tarihli ve 2017/69081 soruşturma, 2018/11573 sayılı kovuşturmaya yer olmadığına dair karara yönelik itirazın reddine dair mercii Adana 5. Sulh Ceza Hâkimliğinin 24/12/2018 tarihli ve 2018/4838 değişik iş sayılı kararı aleyhine, Yüksek Adalet Bakanlığınca verilen 17/09/2019 gün ve 94660652-105-01-8647-2019 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 02/10/2019 gün ve 2019/93895 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre, şüphelinin müşteki ile dosyada örneği bulunan gayrimenkul satış vaadi sözleşmesi imzalamasını müteakip, müştekinin anılan sözleşme kapsamında birtakım ödemeler yapmasına rağmen, satış sözleşmesine konu olan gayrimenkul ile ilgili olarak hiçbir işlem yapılmadığı gibi, ruhsat başvurusunda dahi bulunulmadığının anlaşıldığı, müştekinin yapmış olduğu ödemeleri şüpheliden geri istemesine rağmen, paraların müştekiye iade edilmediği, yine şüpheli hakkında aynı eylem nedeniyle farklı mağdurlara yönelik olarak açılmış ve karara bağlanmış kamu davalarının bulunduğu da gözetildiğinde, şüphelinin eylemi nedeniyle delillerin takdir ve değerlendirmesinin mahkemesince incelenmesi gerektiği gözetilmeksizin, kovuşturmaya yer olmadığına dair karara yönelik itirazın kabulü yerine, yazılı şekilde reddine karar verilmesinde isabet görülmemiştir.
+5271 Sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden Adana 5. Sulh Ceza Hâkimliğinin 24/12/2018 tarihli ve 2018/4838 değişik iş sayılı kararının BOZULMASINA, aynı maddenin 4. fıkrasının (a) bendi uyarınca müteakip işlemlerin mahallinde merciince yerine getirilmesine, 16/12/2019 tarihinde oybirliğiyle karar verildi.
