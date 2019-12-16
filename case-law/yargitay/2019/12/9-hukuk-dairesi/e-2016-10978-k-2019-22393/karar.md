@@ -1,0 +1,15 @@
+9. Hukuk Dairesi 2016/10978 E. , 2019/22393 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İŞ MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi süresi içinde davalı vekili tarafından istenilmiştir.
+Mahkemece, davalı vekilinin temyiz talebi 17/02/2016 tarihli ek karar ile "HMK'nın 344. maddesi gereğince tebliğ edilen muhtıraya rağmen temyiz karar harcı ve delil avansının yatırılmadığı" gerekçesi ile reddedilmiştir.
+Davalı vekili tarafından 17/02/2016 tarihli temyiz talebinin reddi kararı da süresi içinde temyiz edilmekle, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+YARGITAY KARARI
+
+6100 sayılı HMK'nın geçici 3. maddesinin 1. fıkrasına göre; “Bölge Adliye Mahkemelerinin, 26/9/2004 tarihli ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un geçici 2'nci maddesi uyarınca Resmî Gazete’de ilan edilecek göreve başlama tarihine kadar, 1086 sayılı Kanunun temyize ilişkin yürürlükteki hükümlerinin uygulanmasına devam olunur.” 2. fıkrasına göre; Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce aleyhine temyiz yoluna başvurulmuş olan kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanunun 26/09/2004 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ilâ 454'üncü madde hükümlerinin uygulanmasına devam olunur. Yine geçici 1. madde 2. fıkrasına göre; “Bu Kanunun, senetle ispat, istinaf ve temyiz ile temyizde duruşma yapılmasına ilişkin parasal sınırlarla ilgili hükümleri Kanunun yürürlüğe girmesinden önceki tarihte açılmış olan dava ve işlerde uygulanmaz.”
+5521 sayılı İş Mahkemeleri Kanunu'nun 5. maddesine göre iş mahkemesinden verilen kararlar tefhim ve tebliğ tarihinden itibaren 8 gün içinde temyiz olunabilir. Bu süre içinde temyiz dilekçesinin hakime havale edildikten sonra temyiz defterine kaydının yaptırılması ve harcının yatırılması gerekir. Temyiz süresi içinde temyiz dilekçesi temyiz defterine kaydedilmiş, ancak harç yatırılmamış ise, harç ve temyiz giderlerinin yatırılması için ilgili tarafa HUMK.’nun 434/3. Maddesi gereği 7 günlük kesin süre verilmesi gerekir. 8 günlük süre içinde temyiz edilmeyen (HUMK.432/4), temyiz defterine kaydı yapılmayan (HUMK. 434/2) veya verilen kesin süre içinde temyiz harç ve gideri yatırılmayan (HUMK. 434/3) kararlar kesinleşmiş olur.
+Davalı vekilinin süresinde temyiz dilekçesi vermesine rağmen bir kısım temyiz harçlarını yatırmaması sebebiyle mahkemece usulüne uygun olarak muhtıra çıkarıldığı, muhtıranın 20/01/2016 tarihinde usulünce tebliğ edilmesine rağmen verilen 7 günlük süre içerisinde eksiklerin giderilmediği anlaşılmaktadır.
+Temyiz isteminin reddine ilişkin mahkemece verilen 17/02/2016 tarihli karar Hukuk Usulü Muhakemeleri Kanunu’nun 434/3, 432/4 maddelerine uygun olduğundan davalının bu karara yönelik temyiz isteminin reddi ile EK KARARIN ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine, 16.12.2019 gününde oybirliği ile karar verildi.
