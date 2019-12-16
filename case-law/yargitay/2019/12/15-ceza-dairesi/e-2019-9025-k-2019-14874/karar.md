@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2019/9025 E. , 2019/14874 K.
+
+"İçtihat Metni"
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan şüpheli ... ve meçhul şüpheli haklarında yapılan soruşturma sırasında, suç yeri itibarıyla evrakın Aliağa Cumhuriyet Başsavcılığına gönderilmesine dair İzmir Cumhuriyet Başsavcılığının 08/02/2019 tarihli ve 2018/110769 soruşturma, 2019/1586 sayılı yetkisizlik kararını müteakip, bu kez suç yeri bakımından dosyanın İzmir Cumhuriyet Başsavcılığına gönderilmesine ilişkin Aliağa Cumhuriyet Başsavcılığınca verilen 22/02/2019 tarihli ve 2019/1367 soruşturma, 2019/156 sayılı yetkisizlik kararı üzerine, yetki uyuşmazlığının çözümü için dosyanın gönderildiği merciince Manisa Cumhuriyet Başsavcılığının yetkili olarak belirlenmesine dair İzmir 5. Ağır Ceza Mahkemesinin 11/03/2019 tarihli ve 2019/275 değişik iş sayılı kararı aleyhine, Yüksek Adalet Bakanlığınca verilen 12/09/2019 gün ve 94660652-105-45-9404-2019 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 30/09/2019 gün ve 2019/93048 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Somut soruşturma dosyasına konu olayda, şüpheli ...Kargo A.Ş.'nin 10/01/2019 tarihli yazısına göre, müşteki tarafından İstanbul iline gönderilmek üzere ... Kargo A.Ş. Aliağa ilçesi şubesine teslim edilen kargonun, anılan kargo şirketinin İzmir Aktarma Merkezine varış yaptıktan sonra kaybolduğunun anlaşılması karşısında, suçun işlendiği yerin İzmir Cumhuriyet Başsavcılığının yargı çevresinde kaldığı gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmemiştir.
+5271 Sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+
+GEREĞİ DÜŞÜNÜLDÜ:
+Şüpheli tarafından paranın çekildiği yerin İzmir Cumhuriyet Başsavcılığı yargı çevresinde kaldığı gözetilmeden, yazılı şekilde karar verilmesinde isabet bulunmadığından, kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde görülmekle İzmir 5. Ağır Ceza Mahkemesinin 11/03/2019 tarihli ve 2019/275 değişik iş sayılı kararının 5271 sayılı CMK'nın 309. maddesi gereğince BOZULMASINA, aynı maddenin 4. fıkrasının (a) bendi uyarınca müteakip işlemlerin mahallinde mahkemesince yerine getirilmesine, 16/12/2019 tarihinde oybirliğiyle karar verildi.
