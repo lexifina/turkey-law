@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2016/8513 E. , 2019/5350 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalı ile finansal danışmanlık konusunda hizmet vermek üzere sözleşme imzaladıklarını, yükümlülüklerini yerine getirerek davalının kredi almasını sağladığını, sözleşme gereği finansman tutarının davalı şirket hesabına geçtiği tarihte %3,5 oranındaki ilk ücretini aldığını, finansman kaynağının vadesi boyunca %1 ücret ödemesinin de 2014 yılında muaccel hale geldiğini, davalının faturayı gizlilik hükümlerinin ihlal edildiği gerekçesiyle iade ettiğini, başlatılan takibe itiraz ettiğini, itirazın iptaline, %20 icra inkar tazminatı ile mahkeme masrafları ve avukatlık ücretinin davalı tarafa yükletilmesini talep ve dava etmiştir.
+Davalı vekili, davacıya gizlilik nedeni ile ihlal ettikleri sözleşmeye ilişkin fesih bildiriminde bulunduklarını, davacının borçlarla ilgili müvekkilini ibra ettiğini, sözleşmede yer alan finansman kaynağın vadesi boyunca her yıl %1 masraf ödeneceği maddesi, bu oranın her yıl yıl toplam kredi tutarına uygulanacağını ifade etmediğini, o yıla ait vade tutarına uygulanacağını savunarak açılan davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve dosya kapsamına göre; taraflar arasındaki sözleşmenin ediminin davacı tarafça yerine getirildiği, davalının söleşmeyi feshettiği; ancak sözleşmenin feshinin geçmişe dönük olarak yerine getirilmiş edimlerin varlığını etkilemeyeceği, davacının komisyon bedeline hak kazandığı, davacı tarafından verilen ibranın, sözleşmenin %3,5 komisyon bedelinin davacı isteği üzerine başka şirket hesabına yatırıldığından kaynaklandığı ve %1 komisyon alacağını kapsamadığı gerekçesiyle davanın kabulüne karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere 16.12.2019 tarihinde oy birliğiyle karar verildi.
