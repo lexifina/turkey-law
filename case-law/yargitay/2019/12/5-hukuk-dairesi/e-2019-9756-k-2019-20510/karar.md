@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2019/9756 E. , 2019/20510 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine Samsun Bölge Adliye Mahkemesinin 6. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte Tokat 2. Asliye Hukuk Mahkemesinin 2016/382 E. - 2017/391 K. sayılı kararın Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, taraf vekillerince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesinin istinaf başvurusunun esastan ret kararı kaldırıldıktan sonra Tokat 2. Asliye Hukuk Mahkemesinin 2016/382-2017/391 E/K sayılı kararının incelenmesinde;
+Dosyada bulunan kanıt ve belgelere göre; dava konusu taşınmazın tapu maliki Nigar Türk olduğu halde, malik olmayan ... hakkında yargılama yapıldığı anlaşılmıştır.
+Bu nedenle Kamulaştırma Kanununun 14/5 maddesindeki 'İdare tarafından, bu Kanun hükümlerine göre tespit olunan malike ve zilyede karşı açılan davaların görülmesi sırasında, taşınmaz malın gerçek malikinin başka bir şahıs olduğu anlaşıldığı takdirde, davaya bu gerçek malik, tapu malikinin daha önce öldüğü sabit olursa mirasçıları da dahil edilmek suretiyle devam olunur.' hükmü gözetilerek, tapu malikinin, ölü ise mirasçılarının davaya dahil edilerek taraf teşkili sağlandıktan sonra yargılamaya devam edilmesi gerektiğini düşünülmemesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazlarının kabulü ile sair yönler incelenmeksizin hükmün HMK 371. md gereği BOZULMASINA, HMK’nun 373/1. maddesi uyarınca kararın bir örneğinin Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesi'ne GÖNDERİLMESİNE, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 16/12/2019 gününde oybirliğiyle karar verildi.
