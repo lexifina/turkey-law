@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/35147 E. , 2019/14932 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık, özel belgede sahtecilik suçlarından sanığın beraatine ilişkin hüküm katılan kurum vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+İstanbul Küçükçekmece Belediyesi tarafından 2010 Haziran ve Temmuz ayında sünnet kampanyası düzenlendiği ve sanık ...’nın başhekim olduğu Dr. Sadık Ahmet Hastanesi ile de sözleşme yapılarak çocukların sünnet edildiği, hastanede sünneti yapılan çocuklara hastane tarafından yapılan sağlık kontrolleri ve bu muayenelerle ilgili kurumdan talep edilen vizite ücretlerinin de liste halinde SGK'ya gönderildiği, sünnet yapılan çocuklara ait medula çıktılarına göre sünnet işleri hariç çocuk hastalıkları, kulak burun boğaz ve göz hastalıkları branşlarında muayenelerinin yapıldığı ve muayene ücretlerinin kuruma fatura edildiği, çocuk hastalıkları, kulak burun boğaz ve göz hastalıkları branşlarında muayene işlem bedelleri olarak KDV dahil toplam 36.249,77 TL'nin hastaneye yersiz olarak ödendiği ve kurumun zarara uğratıldığı, böylece sanığın nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediğinin iddia edildiği olayda; sanık savunması, katılan, tanık beyanları ve alınan bilirkişi raporu ile tüm dosya kapsamından mahkemenin her türlü şüpheden uzak kesin ve inandırıcı maddi bir delil elde edilemediği, gerekçesiyle sanığın beraatine yönelik kabulünde isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suçun unsurlarının oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 16/12/2019 tarihinde oy birliğiyle karar verildi.
