@@ -1,0 +1,10 @@
+22. Hukuk Dairesi 2017/26479 E. , 2019/23346 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Bir kısım işçilik alacaklarının tahsili ile açılan davada Mahkemece verilen karar temyiz edilmiş ve dosya temyiz incelemesi için Dairemize gönderilmiştir.
+Davacının vekaletnamesinde davadan feragat yetkisi bulunmakta olup, davacı vekili 23.01.2019 tarihli dilekçesinde;”Yukarıda taraf ve numarası yazılı olan dosyamızda davalıların vekalet ücreti ve yargılama gideri talep etmediklerini beyan etmeleri halinde davamızdan feragat ediyoruz. Davalıların feragat nedeni ile vekalet ücreti ve yargılama gideri talep etmeyeceklerini beyan etmeleri halinde davanın feragat nedeni ile reddine karar verilmesini saygı ile vekaleten arz ve talep ederiz. ” şeklinde beyanda bulunmuş, ... Mühendislik Enerji Telekomünikasyon İnşaat Sanayi ve Ticaret Limited Şirketi vekilininde temyizden feragat yetkisi bulunmakta olup temyizden feragat etmiş ve taraflar arasında anlaşma bulunduğunu beyan etmiştir. Davalı ... A.Ş’nin de temyiz istemi bulunmakta olup, davacının davadan feragatına karşı diyeceklerinin sorulması ve feragat konusunda işlem tesis edilmesi gerekmektedir.
+06.08.2015 tarihli ve 29347 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren, Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhiyet Başsavcılıkları İdari ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 215. maddesinde "Hükmün kesinleşmesinden önce davadan feragat, davayı kabul veya sulh halinde, hakim dosya üzerinden bu konuda ek karar verir. Taraflarca kanun yoluna başvurulmuş olsa dahil sırf bu nedenlerle dosya istinaf veya temyiz incelemesine gönderilemez." düzenlemesi yer almaktadır.
+Anılan sebeple, hükümden sonra ortaya çıkan ve temyiz incelemesine usulen engel oluşturan davadan feragat beyanının Mahkemece değerlendirilip karara bağlanması için dosyanın İlk Derece Mahkemesine iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan sebeple, dava dosyasının MAHKEMESİNE İADESİNE, 16/12/2019 tarihinde oybirliğiyle karar verildi.
