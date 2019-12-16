@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2019/13199 E. , 2019/11867 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : İstinaf Başvurusunun Esastan Reddine
+
+Davacının tazminat talebinin reddine ilişkin hüküm, Gaziantep Bölge Adliye Mahkemesi 16. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 27/02/2019 tarih, 2018/3781 - 2019/815 sayılı "istinaf başvurusunun esastan reddine" ilişkin kararı davacı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekilinin, davacının hakkında delil olmadığı halde tutuklandığına, arama kararının ölçüsüz bir şekilde yerine getirildiğine, davacı lehine tazminat koşullarının oluştuğuna ve sair tüm temyiz itirazlarının reddiyle, usul ve Kanuna uygun bulunan Gaziantep Bölge Adliye Mahkemesi 16. Ceza Dairesinin 27/02/2019 tarih, 2018/3781 - 2019/815 sayılı “istinaf başvurusunun esastan reddine” ilişkin karara karşı yapılan temyiz isteminin isteme uygun olarak 5271 sayılı CMK.nın 302/1. maddesi uyarınca ESASTAN REDDİNE; 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 8. maddesi ile değişik 304/1. maddesi uyarınca, dosyanın gereği için Gaziantep 6. Ağır Ceza Mahkemesine; kararın bir örneğinin de Gaziantep Bölge Adliye Mahkemesi 16. Ceza Dairesi'ne iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE; 16/12/2019 tarihinde oybirliğiyle karar verildi.
