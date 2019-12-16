@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2019/5290 E. , 2019/8465 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, ... İli Kavak İlçesi Ağcakise Köyü çalışma alanında bulunan 101 ada 290 ve 292; 104 ada 112 ve 129; 105 ada 25 ve 60 parsel sayılı ve sırasıyla 215.15, 640.67, 7.946.95, 3.681.08, 7.436.28 ve 3.160,56 metrekare yüzölçümündeki taşınmazlar, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle tarla vasfıyla eşit payla ..., ..., ... ve ... adına tespit edilmiştir. Davacılar ... ve ..., çekişmeli 101 ada 290 ve 292 parsel sayılı taşınmazların adlarına tescili, diğer taşınmazların ise müşterek muristen intikal ettiği ve mirasçılar arasında terekenin taksim edilmediği iddiasına dayanarak miras payları oranında adlarına tescili istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 16.12.2019 gününde oybirliği ile karar verildi.
