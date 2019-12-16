@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/14218 E. , 2019/8460 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Çekişmeli taşınmaz üzerinde, Kadastro Müdürlüğünce 3402 sayılı Yasa'nın Ek-4. maddesi gereği kullanım kadastrosu yapıldığı, dava tarihinden önce 26.04.2012 tarihli 28275 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6292 sayılı Kanun'un 9. maddesinin 2. bendi ile; "Bu Kanuna göre yapılacak işlemler sonuçlanıncaya kadar 2/B alanları hakkında Hazine tarafından kişiler aleyhine açılması gereken davalar açılmaz, açılmış ve devam eden davalar durdurulur." hükmü getirildiği, somut olayda davacı Hazine tarafından, 6292 sayılı Kanun'un yürürlüğünden sonra 03.07.2014 tarihinde, taşınmazın niteliğinin taşlık, makilik, fundalık olduğu iddiasına dayanarak beyanlar hanesindeki kullanıcı şerhinin terkini istemiyle dava açıldığından, 6292 sayılı Kanun'un 9/2. maddesi göz önüne alınarak davanın, dava şartı yokluğundan usulden reddine karar verilmesinin gerekirken yazılı şekilde kabul kararı verilmesinin isabetsizliğine" değinilmiştir. Mahkemece, bozma ilamına uyularak yapılan yargılama sonucunda 6292 sayılı Kanun'un 9/2. maddesine göre, dava şartı yokluğundan davanın usulden reddine karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 16.12.2019 gününde oybirliği ile karar verildi.
