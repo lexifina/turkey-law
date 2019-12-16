@@ -1,0 +1,7 @@
+22. Hukuk Dairesi 2016/11435 E. , 2019/23434 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Dairemiz 16.04.2019 tarihli Dosyanın eksiklik talebi konulu yazısı ile mahkemenizden istenen evrakların temini için herhangi bir işlem yapılmadığı, bu sebeple 08.10.2019 tarihinde eksikliğin ivedi şekilde tamamlanmasının istendiği anlaşılmaktadır. Mahkemenizden istenen evrakların temini için 14.10.2019 tarihinden sonra herhangi bir işlem yapılmadığının uyap sorgulamasından anlaşılması ile 10.12.2019 tarihli karar ile gelen cevabi yazı ile evraklar eklendikten sonra İVEDİ OLARAK gönderilmesi, karar gereğinin daha titiz bir şekide yerine getirilmesi, bu kez ihmali olanlar hakkında kanuni işlem yapılabileceği gözönünde bulundurularak gerekli işlemlerin tamamlanması istenmesine rağmen her hangi bir cevap verilmediği anlaşılmaktadır.
+Davacı ile hizmet alımı yapılan dava dışı alt işverenler arasında düzenlenen tüm iş sözleşmelerinin, iddia edilen dönemdeki hizmet alım sözleşmelerinin eki niteliğindeki şartnamelerin ve davacının 2009 yılı ücret bordrolarının fiilen çalıştığı Özalp Devlet Hastanesinden istenerek, gelen cevabi yazı ile evraklar eklenerek gönderilmesi, karar gereğinin tamamlanmasının mümkün olmaması halinde gerekçesinin bildirilmesi, aksi halde sorumlular hakkında işlem yapılmak üzere gerekli bildirimde bulunulacağı hususu gözönünde bulundurularak dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 16.12.2019 gününde oybirliği ile karar verildi.
