@@ -1,0 +1,19 @@
+11. Hukuk Dairesi 2019/1222 E. , 2019/8172 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Bakırköy 1. Fikri ve Sınai Haklar Hukuk Mahkemesince bozmaya uyularak verilen 29/11/2018 tarih ve 2018/341-2018/371 sayılı kararın Yargıtayca incelenmesinin davacı vekili tarafından istenildiği ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalının TEN ana karakterinden ürettiği ek unvanlar ile adına marka tescil başvuruları yaptığını, bu başvuruları yanında davacının ticaret unvanını oluşturan ve tescilsiz olarak kullandığı "TEN CLUB" markasını 2012/15448 sayı ile 21.06.2002 tarihinde kendi adına tescil ettirdiğini, davalının marka hakkını suistimal ettiğini, tescil ettirdiği markayı da kullanmadığını ileri sürerek davalı adına 2002/15448 sayı ile tescilli markanın hükümsüzlüğüne ve sicilinden terkinine karar verilmesini istemiştir.
+Davalı vekili, davalının markayı kullandığını savunarak davanın reddini istemiştir.
+Mahkemece Dairemiz bozma ilamına uyularak yapılan yargılama sonucunda, davaya dayanak yapılan 556 sayılı KHK'nin 14. maddesinin Anayasa Mahkemesi’nin 2016/148 Esas, 189 Karar sayılı ilamıyla iptal edildiği, yeni 6769 sayılı Sınai Mülkiyet Kanunu'nun 10.01.2017 tarihinde yürürlüğe girdiği için dava tarihi itibariyle dava konusu uyuşmazlığa uygulanmasının mümkün olmadığı, dava konusunun mülkiyeti sınırlandırmaya ilişkin bir nedene dayılı olup yasal boşluğun hakim tarafından doldurulmasının da söz konusu olamayacağı gerekçesiyle dava şartı yokluğu nedeniyle davanın usulden reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, davanın yasal dayanağının Anayasa Mahkemesi tarafından iptal edilmesi nedeniyle mahkemece konusu kalmayan dava hakkında karar verilmesine yer olmadığına karar verilmesi gerekli ise de yargılama giderlerinin tarafların haklılık durumuna göre belirlenmiş olması nedeniyle bu hususun sonuca etkili olmamasına göre davacı vekilinin temyiz itirazlarının reddiyle kararın onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının reddiyle kararın ONANMASINA, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 16/12/2019 tarihinde oyçokluğuyla karar verildi.
+
+KARŞI OY
+
+Dava, 556 sayılı KHK'nın 14 ve 42. maddelerine dayalı olarak açılan markanın kullanmama nedeniyle hükümsüzlüğü istemine ilişkin olup, dayanak maddeler Anayasa Mahkemesince iptal edilmiştir.
+Davada uygulanacak hukuki sebebin (kanun hükmünün) Anayasa'ya aykırılığı davanın taraflarınca ileri sürülebileceği gibi mahkemede, hükmün Anayasa'ya aykırı olduğunu ileri sürerek Anayasa Mahkemesi'ne başvurabilir. Uygulanacak hükmün iptali halinde ise davacının netice-i talebini haklı kılacak bir kanun hükmü bulunmayacağından yani dava dayanaksız kalacağından bu durumda davanın konusu kalmayacağına veya karar verilemeyeceğine değil davanın reddine karar verilmesi gerekir.
+HMK'nın 326/1 maddesi gereğince ise kanunda yazılı haller dışında yargılama giderleri aleyhine hüküm verilen taraftan alınacağına ve somut uyuşmazlıkta olduğu gibi kanun hükmünün Anayasa Mahkemesince iptali nedeniyle davanın reddine karar verilmesinde yargılama giderlerinin ne suretle hükmedileceğine ilişkin kanunda ayrıksı bir hükümde bulunmadığına göre davanın reddiyle, yargılama giderlerinin davacı üzerinde bırakılması gerekmekle, Sayın Çoğunluk görüşüne katılmıyorum.
