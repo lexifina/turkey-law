@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2019/13030 E. , 2019/16043 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜMLER : İstinaf isteminin esastan reddi
+
+Van 3. Asliye Ceza Mahkemesinin 2018/216 Esas ve 2018/786 Karar sayılı ilamı ile hırsızlık, iş yeri dokunulmazlığının ihlali ve mala zarar verme suçlarından verilen mahkumiyet hükümlerine karşı, sanığın CMK'nın 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Erzurum Bölge Adliye Mahkemesi 4. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 21.03.2019 gün, 2018/4146 Esas ve 2019/618 Karar sayılı "Esastan Red" kararına karşı, sanık tarafından usulüne uygun olarak açılan temyiz davası incelenip görüşüldü:
+Sanık hakkında konut dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan hükümler açısından, hükmolunan cezaların miktarları ve türleri gözetildiğinde, 5271 sayılı CMK'nin 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararlarının temyizleri mümkün olmadığından;
+Sanık hakkında hırsızlık suçundan kurulan hüküm açısından ise, 5271 sayılı CMK'nın 288. maddesi ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesi ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesi ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlenmiştir.
+Sanığın temyiz isteminin haksız ceza verildiğine, beraat kararı verilmesi gerektiğine yönelik olduğu belirlenmekle sanığın temyiz isteminin maddi vakıa denetimi gerektiren bir sebebe dayandığının ve CMK’nın 289. maddesinde düzenlenen hukuka aykırılık nedenlerinin de bulunmadığının anlaşılması karşısında;
+Sanık ...’nin temyiz isteminin, yukarıda açıklanan nedenlerle 5271 sayılı CMK'nin 298. maddesi uyarınca ayrı ayrı REDDİNE, 16.12.2019 tarihinde oy birliğiyle karar verildi.
