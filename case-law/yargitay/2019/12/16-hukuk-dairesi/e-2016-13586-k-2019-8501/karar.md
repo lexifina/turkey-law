@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/13586 E. , 2019/8501 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... İlçesi Höbek Köyü çalışma alanında bulunan 146 ada 33, 35, 36, 38 ve 39 parsel sayılı 6.247.66, 2.134.38, 2.359.01, 5.393,71 ve 4.212,95 metrekare yüzölçümündeki taşınmazlar, zilyedi tarafından terk edilen ve devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu belirtilerek, ham toprak vasfıyla Hazine adına tespit ve tescil edilmişlerdir. Davacı ..., kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptali ve taşınmazların adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazların Hazine adına olan tapu kayıtlarının iptali ile davacı adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, karar düzeltme yolu kapalı olmak üzere, 16.12.2019 gününde oybirliği ile karar verildi.
