@@ -1,0 +1,18 @@
+5. Ceza Dairesi 2016/738 E. , 2019/11875 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇTAN ZARAR GÖREN : Hazine
+SUÇ : Rüşvet alma ve rüşvet verme
+HÜKÜM : Eylemlerin görevin gereklerine uygun davranmak için çıkar sağlama ve bu suça azmettirme suçlarını oluşturduğunun kabulüyle mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Sanık ... müdafin gıyabında verilen hükmü, tebliğ tarihinden itibaren CMUK'nın 310/1. maddesinde öngörülen bir haftalık yasal süre geçtikten sonra temyiz ettiği anlaşılmakla, aynı Kanunun 317. maddesi uyarınca temyiz isteminin REDDİNE, CMK'nın 260/1. maddesine göre rüşvet alma ve rüşvet verme suçlarından katılan sıfatını alabilecek surette zarar görmüş olan Hazinenin kanun yoluna başvurma hakkının bulunması ve hükmün vekili tarafından süresinde temyiz edilmesi karşısında, 3628 sayılı Yasanın 18 ve CMK'nın 237/2. maddelerinin verdiği yetkiye dayanılarak katılma talebinin KABULÜNE, incelemenin katılan Hazine vekilinin mahkumiyet hükümlerine yönelik temyiz itirazlarıyla sınırlı yapılmasına karar verildikten sonra gereği düşünüldü:
+1-Sanık ... hakkında kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Anayasa Mahkemesinin 08/10/2015 tarihli ve 2014/140 Esas, 2015/85 sayılı TCK'nın 53. maddesinde yer alan bazı ibarelerin iptaline ilişkin Kararının infaz aşamasında nazara alınması mümkün bulunmuş, bozmaya uyularak gereği yerine getirilmek, delilleri takdir ve gerekçesi gösterilmek suretiyle kurulan mahkumiyet hükmü usul ve kanuna uygun olduğundan yerinde görülmeyen katılan Hazine vekilinin temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2-Sanık ... hakkında kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde ise;
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+UYAP sisteminden yapılan sorgulamada; suç tarihinde ... Vergi Dairesi müdürü olarak görev yapan sanık hakkında benzer nitelikteki eylemlerinden dolayı aynı suçtan açılan kamu davaları bulunduğunun anlaşılması karşısında, tüm mevcut davaların araştırılarak, derdest ise birleştirilmesinden, karara çıkmış ve kesinleşmiş ise onaylı örneklerinin getirtilerek incelenmesinden sonra suç ve iddianame tarihlerine göre eylemler arasında hukuki kesinti oluşup oluşmadığı ile zincirleme suç hükümlerinin uygulanıp uygulanmayacağının saptanması, zincirleme suç hükümlerinin uygulanması gerektiğinin belirlenmesi halinde, sanığa isnat edilen eylemlerden hangilerinin teselsül kapsamında kabul edildiği de gerekçeleriyle birlikte açıklanıp karar yerinde tartışılmak ve TCK'nın 3 ve 61. maddelerindeki yasal düzenlemeler de gözetilmek suretiyle temel cezanın ve zincirleme suç nedeniyle yapılacak artırım oranının belirlenmesi, varsa kesinleşen dava dosyalarından verilen cezanın mahsubu ile oluşursa aradaki fark kadar cezaya hükmedilmesi, hukuki kesintinin gerçekleşmesi halinde ise ayrı cezalar verilmesi gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+Kabule göre de;
+Anayasa Mahkemesinin 08/10/2015 tarihli ve E. 2014/140, K. 2015/85 sayılı Kararının 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe girmiş olması nedeniyle TCK'nın 53/1. maddesiyle ilgili olarak yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA 17/12/2019 tarihinde oy birliğiyle karar verildi.
