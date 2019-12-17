@@ -1,0 +1,12 @@
+10. Ceza Dairesi 2016/600 E. , 2019/8367 K.
+
+"İçtihat Metni"Mahkeme : CEYHAN 1. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Olay tutanağı içeriğine, suç konusu uyuşturucu maddenin ele geçiriliş biçimi ve tüm dosya kapsamına göre, suçun niteliğinin belirlenmesine ilişkin mahkemenin takdirinde bir isabetsizlik görülmediğinden tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile aşağıda belirtilenin dışında yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanık müdafiinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+TCK'nın 51. maddesinin 1. fıkrasının 2. cümlesi uyarınca "fiili işlediği sırada 18 yaşını doldurmamış olan kişiler hakkında hükmolunan hapis cezasının erteleme üst sınırının 3 yıl" olarak düzenlenmesi karşısında, suç tarihinde 16 yaşında olduğu anlaşılan sanık hakkında, sanık müdafiinin lehe olan hükümlerin uygulanmasına yönelik isteğinin TCK'nın 51. maddesini de kapsadığı gözetilmeden, hapis cezasının ertelenmesi konusunda olumlu ya da olumsuz bir karar verilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA, 17/12/2019 tarihinde oybirliğiyle karar verildi.
