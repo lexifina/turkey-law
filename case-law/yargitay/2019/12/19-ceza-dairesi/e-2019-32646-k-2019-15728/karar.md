@@ -1,0 +1,14 @@
+19. Ceza Dairesi 2019/32646 E. , 2019/15728 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 1072 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede:
+Hükmün açıklanmasına neden olan kasıtlı suçun, TCK'nin 157/1. maddesinde düzenlenen dolandırıcılık suçu olduğu, 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nin 253. maddesi ve bu maddeye eklenen fıkraya göre, uzlaşma hükümleri yeniden düzenlenerek dolandırıcılık suçunun uzlaşma kapsamına alındığı, bu nedenle 6763 sayılı Kanun'un 34. maddesi ve 5271 sayılı CMK'nin 253. maddesinin 24 ve 25. fıkralarındaki uzlaştırma bürosuna ilişkin düzenleme dikkate alınıp, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilmesinin gerekmesi karşısında; dolandırıcılık suçu yönünden uyarlama yargılaması yapılıp yapılmadığı araştırılarak, uzlaştırma işleminin olumlu sonuçlanmış olması durumunda, sanığın denetim süresinde işlediği başkaca kasıtlı suçlardan mahkum olup olmadığı da tespit edildikten sonra hükmün açıklanıp açıklanmayacağının değerlendirilmesinde zorunluluk bulunması,
+Kabule göre ise;
+1-Sanığın, 1072 sayılı Kanun kapsamında bulunan tombala makinasının maliki, zilyedi ya da işleteni olduğuna dair dosya içerisinde delil bulunmadığı, olay yerinde bulunuş amacı ve faaliyetlerinin kumar oynanması için yer ve imkan sağlama suçuna ilişkin olduğunun anlaşılması karşısında, sanığın eyleminin TCK'nin 228. maddesi uyarınca kumar oynanması için yer ve imkan sağlama suçunu oluşturduğu gözetilmeden hatalı kabul ve gerekçe ile sanık hakkında 1072 sayılı Kanuna muhalefet suçundan mahkumiyetine karar verilmesi,
+2-Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında TCK'nin 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+Bozma gerektirmiş ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye aykırı olarak HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 17/12/2019 tarihinde oy birliğiyle karar verildi.
