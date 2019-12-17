@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2019/874 E. , 2019/8758 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 7. Hukuk Dairesi
+
+Davacı vekili tarafından, davalı aleyhine 04/03/2016 tarihinde verilen dilekçeyle ipoteğin fekki talep edilmesi üzerine yapılan duruşma sonunda davanın kabulüne dair verilen 29/09/2017 tarihli hükmün ... Bölge Adliye Mahkemesince istinaf yoluyla incelenmesi davalı vekili tarafından talep edilmiştir. ... Bölge Adliye Mahkemesi 7. Hukuk Dairesince istinaf talebinin kabulüne, yerel mahkeme kararının kaldırılmasına, davanın reddine dair verilen kararın Yargıtayca, duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle, tayin olunan 17/12/2019 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av. ... geldi. Başka gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen tarafın sözlü açıklaması dinlendi. Açık duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği görüşülüp düşünüldü:
+KARAR
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, temyiz olunan kararda yazılı gerekçelere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun Bölge Adliye Mahkemesi kararının ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 17/12/2019 tarihinde oy birliğiyle karar verildi.
