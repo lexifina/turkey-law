@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2019/591 E. , 2019/8745 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Davacı vekili tarafından, davalı aleyhine 18.12.2018 tarihinde verilen dilekçeyle önalım hakkından kaynaklanan tapu iptali ve tescil talep edilmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 23.05.2018 tarihli hükmün Antalya Bölge Adliye Mahkemesince istinaf incelenmesi davacı vekili tarafından talep edilmiştir. Bölge adliye mahkemesince istinaf talebinin esastan reddine dair verilen kararın Yargıtayca duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle tayin olunan 17.12.2019 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av. ... geldi. Karşı taraftan gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen tarafın sözlü açıklaması dinlendi. Duruşmanın bittiği bildirildi. İş karar bırakıldı. Bilahare dosya ve içeriğindeki tüm kağıtlar incelenerek gereği düşünüldü.
+KARAR
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, temyiz olunan kararda yazılı gerekçelere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun Bölge Adliye Mahkemesi kararının ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 17.12.2019 tarihinde oy birliği ile karar verildi.
