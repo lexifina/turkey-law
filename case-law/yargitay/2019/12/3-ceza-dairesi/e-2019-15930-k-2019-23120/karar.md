@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2019/15930 E. , 2019/23120 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Hüküm tarihinde Giresun (Kapatılan) Açık Ceza İnfaz Kurumunda başka suçtan hükümlü olarak bulunan sanık duruşmaya getirtilmeden ya da SEGBİS sistemi aracılığıyla duruşmada hazır edilmeksizin hakkında mahkumiyet hükmü kurulması suretiyle, Avrupa İnsan Hakları Mahkemesinin (Ludi/İsviçre, B. No: 12433/86, 15/06/1992 P. 49/50; Artico/İtalya, B. No: 6694/74, 13/5/1980 P. 33; Sejdovic/İtalya, B. No: 56581/00, 1/3/2006 P. 81) kararlarında belirtildiği üzere savunma hakkı kısıtlanarak Avrupa İnsan Hakları Sözleşmesinin “Adil yargılanma hakkı” başlıklı 6. maddesine, Türkiye Cumhuriyeti Anayasasının “Hak arama hürriyeti” başlıklı 36. maddesi ile 5271 sayılı CMK'nin 196. maddesine muhalefet edilmesi,
+2) Sanık hakkında tekerrüre esas alınan Espiye Asliye Ceza Mahkemesinin 13.03.2012 tarih, 2012/63 Esas, 2012/72 Karar sayılı ilamı ile hükmolunan 3 ay 10 gün kısa süreli hapis cezasının 5237 sayılı TCK'nin 50/1-f maddesi gereğince 2 ay 15 gün süreyle kamuya yararlı bir işte çalıştırılma seçenek tedbirine çevrildiği, TCK'nin 58/2-a-b maddelerine göre sadece hapis veya adli para cezalarının tekerrüre esas alınabileceği ve TCK'nin 50/5. maddesi uyarınca da uygulamada asıl mahkumiyetin bu madde hükümlerine göre çevrilen adli para cezası veya tedbir olduğunun belirtildiği, bu itibarla söz konusu seçenek tedbirden ibaret mahkumiyet hükmünün tekerrüre esas alınamayacağı ve sanığın başkaca tekerrüre esas sabıkasının da bulunmadığı gözetilmeden, sanık hakkında tekerrür hükümlerinin uygulanması,
+3) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme uygun olarak BOZULMASINA, 17.12.2019 gününde oy birliğiyle karar verildi.
