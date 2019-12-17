@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2019/1230 E. , 2019/6077 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki maddi tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 12/02/2019 gün ve 2018/4271-2019/632 sayılı ilamıyla bozulmasına karar verilmiştir. Süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava; iş makinesinin çalınması nedeni ile maddi tazminat istemine ilişkindir. ... Asliye Hukuk Mahkemesi tarafından verilen 18/01/2018 tarihli, 2016/155 esas, 2018/20 karar sayılı kararının taraf vekillerinin başvurusu üzerine yapılan incelemede; Dairemizin 12/02/2018 gün, 2019/1230 esas ve 2019/6077 karar sayılı ilamı ile bozulmasına karar verilmiştir. Anılan bozma ilamına karşı davacı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Dosyanın incelenmesinde; Dairemizin bozma ilamının, davacı vekiline tebliğ edildiğine dair tebligat evrakının bulunmadığı ayrıca UYAP sitemi üzerinden yapılan incelemede kayıtlı olan tebligat parçasının PTT aracılığı ile yapılan sorgulamasında her hangi bir bilgiye ulaşılamadığı anlaşılmıştır. Şu halde davacı vekili tarafından karar düzeltme başvurusunun süresinde yapılıp yapılamadığı anlaşılamadığından, ilgili tebligat evrakının dosya arasına alınarak eksikliğin giderilmesi gerekmektedir
+SONUÇ: Yukarıda açıklanan şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 17/12/2019 gününde oy birliğiyle karar verildi.
