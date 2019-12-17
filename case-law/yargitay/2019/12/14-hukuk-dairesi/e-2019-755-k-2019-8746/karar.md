@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2019/755 E. , 2019/8746 K.
+
+"İçtihat Metni"MAHKEMESİ : Gaziantep Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+
+Davacı vekili tarafından, davalı aleyhine 08.01.2019 tarihinde verilen dilekçeyle miras payına dayalı tazminat talep edilmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 22.02.2018 tarihli hükmün istinaf yoluyla incelenmesi davalı vekili tarafından talep edilmiştir. Gaziantep Bölge Adliye Mahkemesi 1. Hukuk Dairesince istinaf talebinin esastan reddine dair verilen kararın Yargıtayca duruşmalı olarak incelenmesi davalı vekili tarafından istenilmekle tayin olunan 17.12.2019 günü için yapılan tebligat üzerine temyiz eden davalı vekili Av. Pınar Koçyiğit geldi. Karşı taraftan gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen tarafın sözlü açıklamaları dinlenildi. Duruşmanın bittiği bildirildi. İş karar bırakıldı. Bilahare dosya ve içeriğindeki tüm kağıtlar incelenerek gereği düşünüldü.
+KARAR
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, temyiz olunan kararda yazılı gerekçelere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun Bölge Adliye Mahkemesi kararının ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 17.12.2019 tarihinde oy birliği ile karar verildi.
