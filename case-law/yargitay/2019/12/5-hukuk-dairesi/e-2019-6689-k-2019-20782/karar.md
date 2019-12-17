@@ -1,0 +1,19 @@
+5. Hukuk Dairesi 2019/6689 E. , 2019/20782 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 27/03/2018 gün ve 2016/18338 Esas – 2018/5560 Karar sayılı ilama karşı taraf vekillerince verilen dilekçeler ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+
+- K A R A R -
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkin davanın kabulüne dair mahkemece verilen karar, taraf vekillerincei temyizi üzerine Dairemizce onanmış, bu karara karşı taraf vekillerince karar düzeltme isteminde bulunulmuştur.
+Dosyada bulunan kanıt ve belgelere Yargıtay ilamında yazılı gerekçelere göre bir davalı vekilinin tüm, davacı idare vekilinin ise aşağıdaki bendin kapsamı dışında kalan sair karar düzeltme istekleri HMK'nun 440. maddesinde yazılı nedenlerden hiçbirine uymadığından yerinde değildir. Ancak;
+Dava dilekçesinde dava konusu taşınmaz için tescil talep edildiği halde terkin kararı verildiği,
+Bu defa yapılan incelemede anlaşıldığından; davacı idare vekilinin karar düzeltme isteminin kabulüne, Dairemizin 27/03/2018 tarih ve 2016/18338 Esas – 2018/5560 Karar sayılı onama ilamının kaldırılmasına karar verildikten sonra işin esasının incelenmesinde;
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Arsa niteliğindeki Kocaali İlçesi, Koğukpelit Köyü 169 ada 7 parsel sayılı taşınmaza emsal karşılaştırması yapılarak, üzerindeki fındıklara kapama fındık net gelirine belirlenen bedelden mutad münavebe ürünlerine göre belirlenen bedel indirilmek suretiyle, tel çite maktuen değer biçilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine, karar verilmesinde bir isabetsizlik görülmemiştir.
+Bu nedenle davalı vekilinin tüm, davacı idare vekilinin ise aşağıdaki bent kapsamı dışındaki temyiz itirazları yerinde değildir. Ancak;
+Dava dilekçesinde dava konusu taşınmaz için tescil talep edildiği halde terkin kararı verilmesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının; 4 nolu bendinin (İPTALİ ile) ibaresinden sonra gelen cümlenin çıkartılmasına, yerine (davacı idare adına tapuya TESCİLİNE,) cümlesinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davalıdan peşin alınan harçların Hazineye irad kaydedilmesine, H.U.M.K’nun 442. maddesi göz önünde bulundurularak takdiren 370,00-TL. para cezasının karar düzeltme isteyen davalıdan alınarak Maliye Hazinesine gelir kaydedilmesine, 17/12/2019 gününde oybirliğiyle karar verildi.
