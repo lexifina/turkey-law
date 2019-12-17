@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2019/14983 E. , 2019/23098 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, mala zarar verme
+HÜKÜMLER : Mahkumiyet, beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Düzenlenen ek tebliğnamede, katılan sanık ... ve katılan sanık ... müdafiinin, katılan sanık ...'ün katılan sanık ...'na karşı işlediği basit kasten yaralama suçundan kurulan beraat hükmüne yönelen temyiz istemi yönünden görüş bildirilmediği; katılan sanık ... ve katılan sanık ... müdafiinin dosya içindeki imzasız, 31.12.2015 Uyap oluşturma ve havale tarihli dilekçesinin 3 numaralı bendinde katılan sanık ...'ün katılan sanık ...'na karşı işlediği basit kasten yaralama suçundan kurulan beraat hükmüne yönelen temyiz isteminde bulunduğu, katılan sanık ... müdafiinin 26.01.2016 tarihli dilekçesi ile bu hükme yönelen temyiz isteminde bulunmadığı, Dairemizin 24.09.2019 tarih, 2019/6586 Esas - 2019/16875 Karar sayılı ilamında da katılan sanık ... ve katılan sanık ... müdafiinin katılan sanık ...'ün katılan sanık ...'na karşı işlediği basit kasten yaralama suçundan kurulan beraat hükmüne yönelen temyiz istemi yönünden görüş bildirilmek üzere ek tebliğname düzenlenmesi için Yargıtay Cumhuriyet Başsavcılığı'na tevdii edilmesine karar verildiği, ancak katılan sanık ... müdafiinin, katılan sanık ...'ün katılan sanık ...'na karşı işlediği basit kasten yaralama suçundan kurulan beraat hükmü yönünden olmayan temyiz istemi ile ilgili görüş bildirildiği anlaşılmakla, katılan sanık ... ve katılan sanık ... müdafiinin, katılan sanık ...'ün katılan sanık ...'na karşı işlediği basit kasten yaralama suçundan kurulan beraat hükmüne yönelen temyiz istemi yönünden görüş bildirilmek üzere EK TEBLİĞNAME düzenlenmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.12.2019 gününde oy birliğiyle karar verildi.
