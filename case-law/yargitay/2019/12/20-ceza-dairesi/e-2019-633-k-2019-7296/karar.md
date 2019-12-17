@@ -1,0 +1,20 @@
+20. Ceza Dairesi 2019/633 E. , 2019/7296 K.
+
+"İçtihat Metni"
+Adalet Bakanlığının, 14/01/2019 tarihli yazısı ile kullanmak için uyuşturucu madde bulundurma suçundan sanık ... hakkındaki kamu davasının düşürülmesine dair Kadıköy 2. Sulh Ceza Mahkemesinin 09/05/2011 tarihli ve 2006/1408 esas, 2008/521 sayılı ek kararına yönelik itirazın reddine dair İstanbul Anadolu 4. Ağır Ceza Mahkemesinin 22/11/2017 tarihli ve 2017/1280 değişik iş sayılı kararının kanun yararına bozulmasının istenmesi üzerine, Yargıtay Cumhuriyet Başsavcılığınca 21/01/2019 tarihli yazı ekinde dosyanın Dairemize gönderildiği anlaşıldı.
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+A) Konuyla İlgili Bilgiler:
+1- Sanığın 22/09/2006 tarihinde işlediği iddia edilen kullanmak için uyuşturucu madde bulundurma suçundan dolayı TCK'nın 191/1 ve 62. maddeleri uyarınca 10 ay hapis cezası ile cezalandırılmasına, aynı Kanunun 191/6. maddesi gereğince tedavi ve denetimli serbestlik tedbiri uygulanmasına dair, Kadıköy 2. Sulh Ceza Mahkemesinin 17/04/2008 tarihli ve 2006/1408 esas, 2008/521 sayılı kararının kesinleşmesini müteakip tedavi ve denetimli serbestlik tedbirinin infazına başlandığı,
+2- Hükümlünün, tedavi ve denetimli serbestlik tedbirinin gereklerini yerine getirdiği gerekçesiyle, Kadıköy 2. Sulh Ceza Mahkemesinin 09/05/2011 tarihli ve 2006/1408 esas, 2008/521 sayılı ek kararı ile TCK'nın 191. maddesinin 5. fıkrası ve CMK'nın 223. maddesinin 8. fıkrası uyarınca «kamu davasının düşmesine» karar verildiği,
+3- Cumhuriyet savcısınca bu karara karşı temyiz kanun yoluna başvurulduğu ancak Dairemizin 16/10/2017 tarihli ve 2017/3951 esas, 2017/5135 sayılı ilamı ile, düşme kararının temyiz değil itiraz yoluna tabi olduğu belirtilmek suretiyle dosyanın incelenmeksizin iade edildiği,
+4- İtiraz incelemesini yapan İstanbul Anadolu 4. Ağır Ceza Mahkemesinin 22/11/2017 tarihli ve 2017/1280 değişik iş sayılı kararı ile itirazın reddine kesin olarak karar verildiği,
+Anlaşılmıştır.
+B) Kanun Yararına Bozma Talebi:
+Kanun yararına bozma talebi ve ihbar yazısında, "5237 sayılı Türk Ceza Kanunu’nun 191/7. maddesi uyarınca, sanığın tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranması hâlinde mahkûm olduğu cezanın infaz edilmiş sayılacağı ve Cumhuriyet savcılığınca sadece yerine getirme fişi tanzim edilmesi gerektiği gözetilmeden, sanığın tedavi ve denetimli serbestlik tedbirine uyduğundan bahisle kamu davasının düşürülmesine karar verilmesinde isabet görülmemiştir." denilerek, İstanbul Anadolu 4. Ağır Ceza Mahkemesinin 22/11/2017 tarihli ve 2017/1280 değişik iş sayılı kararının bozulması istenmiştir.
+C) Konunun Değerlendirilmesi:
+Kanun yararına bozma incelemesinde, hüküm tarihindeki hukuka aykırılıklar inceleme konusu yapıldığından sanık hakkında verilen düşme kararından sonra, 28/06/2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun ile yeniden düzenlenen 5237 sayılı Kanun'un 191. maddesi ile aynı Kanunla 5320 sayılı Kanun’a eklenen ek 7. maddenin 2. fıkrası uyarınca uyarlama yapılması mümkün görülmüştür.
+5237 sayılı Kanun’un 191/1. maddesi gereğince hapis cezasıyla birlikte aynı kanunun 191/2. maddesi gereğince tedavi ve denetimli serbestlik tedbirine hükmedilen sanık hakkında TCK’nın 191/7. maddesi uyarınca, sanığın tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranması halinde mahkum olduğu cezanın infaz edilmiş sayılacağı ve Cumhuriyet savcılığınca sadece yerine getirme fişi düzenlenmesi gerektiği gözetilmeden, sanığın denetimli serbestlik tedbirine uyduğu gerekçesiyle kamu davasının düşürülmesine ilişkin karara yapılan itirazın merciince kabulü yerine reddine karar verilmesi kanuna aykırı olup kanun yararına bozma talebi yerindedir.
+D-)Karar:
+Açıklanan nedenlerle;
+İstanbul Anadolu 4. Ağır Ceza Mahkemesinin 22/11/2017 tarihli ve 2017/1280 değişik iş sayılı kararının 5271 sayılı CMK'nın 309. maddesinin 3. fıkrası gereğince kanun yararına BOZULMASINA, aynı Kanun'un 309. maddesinin 4. fıkrasının (a) bendi uyarınca gerekli işlemin yapılması için, dosyanın Adalet Bakanlığı'na iletilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na gönderilmesine, 17.12.2019 tarihinde oybirliğiyle karar verildi.
