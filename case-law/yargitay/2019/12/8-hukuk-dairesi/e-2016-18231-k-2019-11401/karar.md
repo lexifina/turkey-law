@@ -1,0 +1,17 @@
+8. Hukuk Dairesi 2016/18231 E. , 2019/11401 K.
+
+"İçtihat Metni"
+
+T.C. YARGITAY 8. Hukuk Dairesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün davalı alacaklı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+K A R A R
+
+Davacı üçüncü kişi, hacze konu aracı mülkiyeti muhafaza kaydıyla borçlu ...’a sattığını ve fakat satıştan sonra edimlerin yerine getirilmediğini, aracın mülkiyetinin halen kendisine ait olduğunu belirterek, araç üzerindeki haczin kaldırılmasına karar verilmesini talep ve dava etmiştir.
+Davalı alacaklı vekili, davanın reddine karar verilmesi gerektiğini savunmuştur
+Mahkemece, davaya konu araç üzerine 27.08.2013 tarihinde haciz uygulandığı, borçluya 15.05.2013 tarihinde hacze konu aracın taksitler halinde mülkiyeti muhafaza kaydı ile satıldığı, araç bedelinin ödenip ödenmediği hususunda davalı yana kesin süre verilmiş olup, verilen kesin süre içerisinde araç bedelinin ödendiğine dair dosyaya delil ibraz edilmediği, Noterlik Sözleşmesi gereği aracın mülkiyetinin halen davacıya ait olduğu gerekçesiyle davanın kabulüne karar verilmiş, karar davalı alacaklı vekili tarafından temyiz edilmiştir.
+Dava, üçüncü kişinin İİK'nin 96. vd. maddelerine dayalı istihkak iddiasına ilişkindir.
+1. Yargıtayın ve Dairemizin istikrar kazanan uygulamasına göre; borçlunun, istihkak iddiasına karşı tutumu belirli ise veya duruşmalara dahil edilmesi, işin esasına etki etmeyecekse, davada taraf olarak gösterilmesi gerekli değildir. Ne var ki, somut olayda yokluğunda alınan haciz kararlarından haberdar edilmeyen, İİK'nin 103. maddesine göre davetiye tebliğ edilmeyen borçlu ...’ın istihkak iddiasına karşı tutumu belirlenememiştir. Bu nedenle borçlunun davalı sıfatı ile davaya katılmasının sağlanması amacıyla davet kağıdı ve dava dilekçesinin borçluya tebliğ edilmesi için davacı alacaklıya süre ve imkan verilerek taraf teşkilinin sağlanması, bundan sonra tarafların tüm delillerinin toplanmasının ardından, işin esası hakkında bir karar verilmesi gerekir. Mahkemece taraf teşkili sağlanmadan, işin esasına yönelik karar verilmesi isabetli olmamıştır.
+2. Başkasına devredilen bir malın mülkiyetinin saklı tutulması kaydı, ancak resmî şekilde yapılacak sözleşmenin devralanın yerleşim yeri noterliğinde özel siciline kaydedilmesiyle geçerli olur (TMK mad. 764/1). Mahkeme, yargılama sırasında satıcı davacı tarafından sunulan mülkiyeti muhafaza kaydıyla satış sözleşmesinin, alıcının yerleşim yeri noterliğindeki özel sicile tescil edilip edilmediğini kendiliğinden araştırmakla yükümlüdür. Somut olayda bu yükümlülük yerine getirilmemiştir. Bu açıklamalara göre, davaya konu aracın mülkiyeti muhafaza kaydıyla satışına ilişkin, satış sözleşmesinin, alıcı ...’ın, sözleşme tarihi itibariyle belirlenecek olan yerleşim yeri noterliğindeki özel sicile tescil edilip edilmediğinin Mahkemece araştırılarak, tüm deliller birlikte değerlendirilip gerçekleşecek sonuç uyarınca karar verilmesi gerekirken yazılı gerekçe ile karar verilmesi hatalı olmuştur.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı alacaklı vekilinin temyiz itirazlarının kabulü ile hükmün, İİK'nin 366 ve HUMK'un 428. maddeleri uyarınca BOZULMASINA, taraflarca İİK'nin 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, peşin harcın istek halinde temyiz edene iadesine, 17.12.2019 tarihinde oybirliğiyle karar verildi.
