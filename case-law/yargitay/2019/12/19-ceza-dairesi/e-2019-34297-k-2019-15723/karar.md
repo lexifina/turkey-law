@@ -1,0 +1,11 @@
+19. Ceza Dairesi 2019/34297 E. , 2019/15723 K.
+
+"İçtihat Metni"
+
+Mal beyanında bulunmamak suçundan sanık ... hakkında hapsen tazyik talebinin reddine dair Balıkesir İcra Ceza Mahkemesinin 11/02/2019 tarihli ve 2019/87 değişik iş sayılı kararına yönelik itirazın reddine ilişkin Balıkesir 1. Asliye Ceza Mahkemesinin 29/03/2019 tarihli ve 2019/160 değişik iş sayılı kararı aleyhine Adalet Bakanlığının 12/11/2019 gün ve 94660652-105-10-15673-2019-Kyb sayılı yazılı kanun yararına bozma istemini içeren yazısı ekindeki dava dosyası Yargıtay Cumhuriyet Başsavcılığının 15/11/2019 gün ve K.Y.B- 2019/110345 sayılı ihbarnamesi ile Dairemize gönderilmekle okundu.
+Anılan ihbarnamede;
+Dosya kapsamına göre,
+1- Balıkesir İcra Ceza Mahkemesinin 11/02/2019 tarihli ve 2019/87 değişik iş sayılı kararı ile borçlu sanığın üzerine atılı suçun yasal unsurlarının oluşmadığından bahisle alacaklı vekilinin hapsen tazyik talebinin reddine karar verilmiş ise de, suçun yasal unsurlarının oluşmadığına kanaat getirilmesi halinde, mahkemesince beraat kararı verilmesi gerektiği,
+2- Dosya arasında mevcut Balıkesir 2. İcra Dairesinin 2019/89 sayılı icra takip dosyası sureti içeriğine göre, borçlu sanığa usulüne uygun olarak 09/01/2019 tarihinde ödeme emri tebliğ edilmesine rağmen, yasal 10 günlük süre zarfında mal bildiriminde bulunmadığının anlaşılması karşısında, borçlu sanığın 2004 sayılı İcra ve İflas Kanunu'nun 76. maddesi gereğince hapsen tazyikine karar verilmesi gerektiği gözetilmeden itirazın kabulü yerine, yazılı şekilde reddine karar verilmesinde isabet görülmediği gerekçesi ile 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla gereği görüşülüp düşünüldü;
+Kanun yararına bozma isteminin (2) no’lu nedeni yönünden yapılan incelemede;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Balıkesir 1. Asliye Ceza Mahkemesinin 29/03/2019 tarihli ve 2019/160 Değişik İş sayılı kararının, CMK’nin 309/4. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yapılmasına, bozma sebebine göre bu aşamada kanun yararına bozma isteminin (1) no’lu nedeni yönünden karar verilmesine yer olmadığına, 17/12/2019 tarihinde oy birliğiyle karar verildi.
