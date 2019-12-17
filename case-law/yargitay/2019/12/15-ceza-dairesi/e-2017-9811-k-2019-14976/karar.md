@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2017/9811 E. , 2019/14976 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanık hakkında; TCK'nın 158/1-f-son, 52/2-4, 62, 53. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, Türkiye Ekonomi Bankası Atatürk Caddesi Şubesine ait çek hesabından 17.000 TL bedelli, 6956297 numaralı ve 30.11.2009 keşide tarihli yazı ve imzası kendisine ait olmayan ve kabul etmediği çeki müştekiye verdiği şeklinde gerçekleşen eyleminin dolandırıcılık suçunu oluşturduğuna dair mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Sanığın, suça konu çeki kabul etmediği ve müştekinin de sanık ile yaptığı alışveriş sonucunda çeki aldığını beyan ettiğinin anlaşılması karşısında tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın suçu işlemediğine dair temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK'nın 158. maddesinin 1. fıkrasının (e), (f) (j), (k) ve (l) bentlerinde sayılan hallerde adli para cezasının tayininde tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde asgari ve bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı kanunun 52. maddesi uyarınca, 20-100 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezasının belirlenmesi gerekirken yazılı şekilde ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu nedenle 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, nitelikli dolandırıcılık suçu yönünden ilgili hüküm fıkrasından adli para cezasına ilişkin sırasıyla "7000 gün", "14.000 TL", "34.000 TL" ve "28.333 TL" adli para cezası terimlerinin tamamen çıkartılarak yerine sırasıyla "1700 gün", "1416 gün" ve "28.320 TL" ibarelerinin eklenmesi suretiyle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 322. maddesi uyarınca hükmün DÜZELTİLEREK ONANMASINA, 17/12/2019 tarihinde oybirliğiyle karar verildi.
