@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2019/3327 E. , 2019/9564 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+HÜKÜM : Beraat
+
+A) 2006 yılında sahte fatura kullanma suçundan verilen beraat hükmüne yönelik katılan vekilinin temyiz nedenlerinin incelenmesinde;
+Suça konu faturaların 2006 takvim yılında en son Aralık ayı KDV beyannamesinde kullanılmasından dolayı, suç tarihinin 21.01.2007 olduğu belirlenerek yapılan incelemede;
+Sanığa yüklenen "2006 takvim yılında sahte fatura kullanma" suçunun cezasının miktarı ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suç tarihinden hüküm tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca hükmün BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, kamu davasının gerçekleşen zamanaşımı nedeniyle, 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE,
+B) 2007 yılında sahte fatura kullanma suçundan verilen beraat hükmüne yönelik katılan vekilinin temyiz nedenlerinin incelenmesine gelince;
+Suça konu faturaların 2007 takvim yılında en son Ocak ayı KDV beyannamesinde kullanılmasından dolayı, suç tarihinin 21.02.2007 olduğu belirlenerek yapılan incelemede; Sanığa yüklenen "2007 takvim yılında sahte fatura kullanma" suçunun cezasının miktarı ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca hükmün BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, kamu davasının gerçekleşen zamanaşımı nedeniyle, 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 17/12/2019 tarihinde oybirliği ile karar verildi.
