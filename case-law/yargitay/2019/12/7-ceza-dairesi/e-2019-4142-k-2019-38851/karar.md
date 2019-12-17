@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2019/4142 E. , 2019/38851 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 Sayılı Kanuna Muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Malen sorumlu ... talimatla alınan beyanında katılma talebinde bulunduğu halde katılma talebi hakkında olumlu veya olumsuz bir karar verilmemiş ise de, 5271 sayılı CMK'nun 260. maddesi gereğince, katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için yasa yollarının açık olduğu ve malen sorumlu ...'nun aracın müsaderesi hususunda hükmü temyize hakkı bulunduğu belirlendikten sonra; 7201 sayılı Tebligat Kanunu'nun 11. maddesi gereğince vekil ile takip edilen işlerde tebligatın vekile yapılması gerektiği gözetilmeden kararın vekile değil asile tebliğ edilmesi sebebiyle malen sorumlu ... vekilinin temyizinin süresinde olduğu kabul edilerek sanığın ve malen sorumlu ... vekilinin temyiz istemlerinin incelenmesinde;
+
+1. Hükümden sonra 24.11.2015 tarihli ve 29542 sayılı Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+2. 5237 sayılı TCK'nun 54/1. maddesi uyarınca zoralım kararı verilebilmesi için zoralıma konu aracın iyiniyetli üçüncü kişilere ait olmaması gerektiğine göre, ruhsat sahibi malen sorumlu ... tarafından.... plakalı nakil aracının kaçakçılık suçunda kullanılması amacıyla sanığa teslim edildiğine ilişkin dosya kapsamında delil bulunmadığı gözetilmeden sahibine iadesi yerine müsaderesine karar verilmesi,
+Yasaya aykırı, sanığın ve malen sorumlu ... vekilinin temyiz itirazları bu nedenlerle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi uyarınca,
+1. Hükümden TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün çıkarılması, yerine "24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 08/10/2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararındaki iptal edilen hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3. madde ve fıkralarının tatbikine," ifadesinin eklenmesi,
+2. Hükmün müsadereyi düzenleyen bendinin çıkartılması ile yerine ... plaka no.lu aracın iyiniyetli üçüncü kişiye ait olduğu anlaşıldığından nakil aracının sahibine iadesine, araç kaydındaki tedbirin kaldırılmasına," ibaresinin eklenmesi ve diğer yönlerinin aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 17/12/2019 tarihinde oy birliğiyle karar verildi.
