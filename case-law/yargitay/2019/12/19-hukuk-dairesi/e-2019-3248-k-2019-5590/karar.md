@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2019/3248 E. , 2019/5590 K.
+
+"İçtihat Metni"Davacı ... Petrol Ofisi A.Ş. vekili Av. ... ile davalılar 1- ... Petrol Ür. Oto. İnş. Taah. Tar. Ür. Tic. Ltd. Şti. vekili Av. ... 2- ... 3- ... Oto. İlet. Petrol Ür. ve Tur. San. Tic. Ltd. Şti. aralarındaki tazminat davası hakkında İstanbul Asliye 6. Ticaret Mahkemesi'nden verilen 2015/1012 esas, 2017/665 karar sayılı ve 03.10.2017 tarihli hükmün onanmasına ilişkin Dairemizin 2018/1016 esas, 2019/3330 karar sayılı ve 20.05.2019 tarihli ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği görüşülüp düşünüldü.
+
+- KARAR -
+
+Dairemizin 05.11.2019 tarihli daire eksikliğin giderilmesi talebini içeren yazıda, karar düzeltme talep eden davacı vekili Av. ...'nun vekaletnamesi 31.12.2012 tarihine kadar geçerli olup, Yargıtay ilamının tebliğ edildiği 25.06.2019 ve karar düzeltme dilekçesinin verildiği tarih olan 04.07.2019 itibariyle süresi dolduğundan, var ise yeni vekaletnamenin temin edilmesi istenmiş, yerel mahkemece davacıya tebligat yapılmış, adı geçen avukata ilişkin vekaletname dosyaya ibraz edilmemiştir. Karar düzeltme talep eden Av. ... için verilmiş vekaletnamenin süresi Yargıtay ilamının tebliği ve karar düzeltme talep edildiği tarih itibariyle dolduğundan, var ise yeni vekaletnamenin eklenmesi, yok ise Yargıtay ilamının davacı şirkete tebliği ile karar düzeltme talep süresi de beklenilip sonucuna göre yeniden gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 17/12/2019 gününde oybirliğiyle karar verildi.
