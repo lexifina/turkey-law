@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2019/6013 E. , 2019/7590 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı ile davalılar Orman Yönetimi, Hazine ve ... tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1) Hükme esas alınan fen bilirkişi krokisi müzekkereye eklenerek dava konusu (A, B ve C) kısımlarının imar planı içerisine alınıp alınmadığının, imar planı içerisine alındı ise hangi tarih itibariyle alındığının, ilgili belediyeden sorulması
+2) 3402 sayılı Kanunun 14. maddesi uyarınca, davacı ve dava dışı babası ... yönünden tapu ve ilgili kadastro müdürlükleri ile mahkeme yazı işleri müdürlüğünden araştırma yapılıp, aynı Kanunun 03.07.2005 gün ve 5403 sayılı Toprak Koruma ve Arazi Kullanımı Kanunu ile değiştirilen 14/2. maddesi gereğince 3402 sayılı Kanunun 14/1. maddesinde yazılı 40 ve 100 dönüm kısıtlama araştırmasının aynı maddenin 03/07/2005 tarihli ve 5403 sayılı Toprak Koruma ve Arazi Kullanımı Kanunu ile değiştirilen ikinci fıkrası hükümleri gözetilmek suretiyle yapılması, adına tescil kararı verilecek kişiler yönünden aynı çalışma alanı içerisinde belgesizden zilyetliğe dayalı olarak tesbit ve tescil edilen taşınmaz olup olmadığı, varsa cinsi, parsel numaraları ve miktarı, tapu ve ilgili kadastro müdürlüklerinden ve yine aynı kişiler tarafından açılan tescil davası olup olmadığı hukuk mahkemesi yazı işleri müdürlüklerinden ayrı ayrı sorulması, tesbit tutanak örnekleri ve tapu kayıtları ya da tescil dava dosyalarının alınması, alınacak tüm cevabî yazının bu dosya arasına konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksikliklerin giderilmesi için, dosyanın yerel mahkemeye gönderilmesine 18/12/2019 günü oy birliğiyle karar verildi.
