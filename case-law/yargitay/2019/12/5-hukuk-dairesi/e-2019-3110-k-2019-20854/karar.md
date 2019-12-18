@@ -1,0 +1,22 @@
+5. Hukuk Dairesi 2019/3110 E. , 2019/20854 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil davasının ecrimisil talebinin reddine, tazminat isteminin kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında Daireden çıkan kararı kapsayan 04/12/2018 gün ve 2017/13149 Esas - 2018/23398 Karar sayılı ilama karşı davalı idare vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil istemine ilişkin davada ecrimisil talebinin reddine, tazminat isteminin kabulüne dair verilen hüküm taraf vekillerinin temyizi üzerine Dairemizce bozulmuş; bu karara karşı, davalı idare vekilince karar düzeltme isteminde bulunulmuştur.
+Dosya içindeki bilgi ve belgelere, Yargıtay ilamında yazılı gerekçelere göre, davalı idare vekilinin sair karar düzeltme nedenleri HUMK'nun 440.maddesinde yazılı nedenlerden hiçbirisine uymadığından yerinde değildir. Ancak;
+1-Dava konusu taşınmaların imar uygulamasına tabi tutularak,yeni tapu kayıtlarının oluştuğu iddia edildiğinden; öncelikle, şuyulandırma öncesi ve sonrası çaplı krokiler ilgili Kadastro Müdürlüğünden getirtilip mahallinde yeniden keşif yapılarak imar uygulaması sonucu oluşan yeni parsellerin tapu kaydı zemine uygulanıp, yeni oluşan parsellere davalı idarece fiilen el atılıp atılmadığı, fiilen el atılmasa bile kamuya tahsisli alan olarak ayrılıp ayrılmadığı araştırılarak sonucuna göre karar verilmesi gerektiği,
+2-Dairemizin bozma kararında davacı vekilinin temyizi kabul edilerek bozma yapıldığı halde bozma ilamının son paragrafında maddi hata sonucu (davalı idare vekilinin temyizi) yazıldığı,
+Bu defa yapılan değerlendirmede anlaşıldığından;
+Davalı idare vekilinin karar düzeltme isteminin kabulüne, Dairemizin 04.12.2018 gün ve 2017/13149 Esas - 2018/23398 Karar sayılı bozma ilamının kaldırılmasına karar verildikten sonra yapılan incelemede;
+Dava, kamulaştırmasız el atılan taşınmazlar bedelinin tahsili ve ecrimisil istemine ilişkindir.
+Mahkemece ecrimisil talebinin reddine, tazminat isteminin ise kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Mahallinde yapılan keşif sonucu; Melikgazi ilçesi, Karacaoğlu mahallesi, 11216 ada 25, 36, 37, 46, 47, 48, 51 ve 11217 ada 7 parsel sayılı taşınmazların dava tarihindeki değerinin biçilmesinde ve alınan rapor uyarınca bedelinin tahsiline karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1-Dava konusu taşınmaların imar uygulamasına tabi tutularak,yeni tapu kayıtlarının oluştuğu iddia edildiğinden; öncelikle, şuyulandırma öncesi ve sonrası çaplı krokiler ilgili Kadastro Müdürlüğünden getirtilip mahallinde yeniden keşif yapılarak imar uygulaması sonucu oluşan yeni parsellerin tapu kaydı zemine uygulanıp, yeni oluşan parsellere davalı idarece fiilen el atılıp atılmadığı, fiilen el atılmasa bile kamuya tahsisli alan olarak ayrılıp ayrılmadığı araştırılarak sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+2-Ecrimisil talep edilebilmesi için kullanımın var olması ve haksız olması gerekli ve yeterlidir. Ecrimisil kötüniyetli şagilin ödemekle sorumlu olduğu tazminat miktarı olup en azı kira geliri, en fazlası ise tam kâr mahrumiyetidir. Dosyadaki bilgi ve belgelere göre dava konusu taşınmaza davalı idarece haksız olarak el atılmış olduğu sabit olduğundan, bu itibarla benzer (boş arsa niteliğindeki) yerlerin kamulaştırmasız olarak el atılan haksız işgal dönemindeki kira paraları, tarafların sunacakları ya da re'sen Belediye, Vergi Dairesi gibi kurumlardan kira sözleşmeleri getirtilerek araştırılmalıdır. Bundan sonra mahallinde bilirkişi heyeti ile keşif yapılıp, ilk dönem ecrimisil miktarına sonraki dönemler için ÜFE artış oranı yansıtılarak hesaplanacak rapor doğrultusunda ecrimisil miktarına hükmedilmesi gerekirken yazılı gerekçe ile davanın ecrimisil talebi yönünden reddine karar verilmesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, davalı idareden peşin alınan karar düzeltme harcının istenildiğinde iadesine, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 18/12/2019 gününde oybirliğiyle karar verildi.
