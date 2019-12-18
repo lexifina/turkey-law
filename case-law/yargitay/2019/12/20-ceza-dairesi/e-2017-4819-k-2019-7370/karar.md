@@ -1,0 +1,12 @@
+20. Ceza Dairesi 2017/4819 E. , 2019/7370 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+1- Sanık hakkında kullanmak için uyuşturucu veya uyarıcı madde bulundurma suçundan dolayı başka dava olup olmadığı, varsa sanığın bu suçu diğer davaya konu olan suç nedeniyle verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işleyip işlemediği belirlendikten sonra;
+Sanık bu suçu, daha önce işlediği suçtan dolayı yapılan kovuşturma aşamasında hükmolunan tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemiş ise, 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesinin 5. fıkrasında öngörülen “Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlâl nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz” hükmü uyarınca, ikinci suçtan açılan bu davanın kovuşturma şartının ortadan kalkması nedeniyle, CMK'nın 223. maddesinin 8. fıkrası uyarınca “davanın düşmesine” karar verilmesinde zorunluluk bulunması,
+2- Mahkemenin 15/04/2015 tarihli, 2014/228 esas ve 2015/259 sayılı kararı ile 6545 sayılı Kanun’un 85. maddesi ile 5320 sayılı Kanun’a eklenen geçici 7. maddesi yollamasıyla 6545 sayılı Kanun ile değişik 5237 sayılı Kanun’un 191/2-3-8 maddesi yerine CMK 231/5 maddesine göre hükmün açıklanmasının geri bırakılmasına karar verilmiş ise de bu durumun sonuca etkili olmayacağı, bu nedenle sanık hakkında verilen hükmün açıklanması koşullarının 5237 sayılı Kanun'un 191/4. maddesinde yeralan; "a) Kendisine yüklenen yükümlülüklere veya uygulanan tedavinin gereklerine uygun davranmamakta ısrar etmesi, b) Tekrar kullanmak için uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması, c) Uyuşturucu veya uyarıcı madde kullanması..." hallerinde hükmün açıklanmasına karar verilebileceği gözetilmeden, sanık hakkında Burhaniye 1. Asliye Ceza Mahkemesi 04/12/2015 tarihli 2015/869 esas ve 2015/1062 sayılı kararı ile hükümlü ve tutuklunun kaçması suçundan verilen mahkûmiyet hükmünün ihbar kabul ederek İzmir 39. Asliye Ceza Mahkemesi’nin 24/05/2016 tarihli, 2016/221 esas ve 2016/351 sayılı kararı ile hükmün açıklanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün BOZULMASINA, 18/12/2019 tarihinde oybirliğiyle karar verildi.
