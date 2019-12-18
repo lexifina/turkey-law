@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2019/3497 E. , 2019/9650 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Beraat, düşme
+
+Sanık müdafiinin verilen beraat kararlarında vekalet ücretine hükmedilmemesine, katılan vekilinin ise düşme ve beraat kararlarının esaslarına yönelik yaptığı temyiz taleplerinin incelenmesi:
+1- 2005 takvim yılında sahte fatura düzenleme suçundan verilen düşme hükmüne yönelik katılan vekilinin temyiz talebinin incelenmesi:
+Sanığa yüklenen 2005 takvim yılında sahte fatura düzenleme suçunun, yasada gerektirdiği cezasının türü ve üst sınırı itibarıyla tabi olduğu, 5237 sayılı Kanunun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, en aleyhe kabulle 31.12.2005 olan suç tarihinden hüküm tarihine kadar gerçekleştiği gerekçeleri gösterilerek Mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin yerinde görülmeyen temyiz nedenlerinin reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA,
+2- 2006 takvim yılında sahte fatura düzenleme suçundan verilen beraat hükmüne yönelik sanık müdafii ve katılan vekilinin temyiz taleplerinin incelenmesi:
+Sanığa yüklenen 2006 takvim yılında sahte fatura düzenleme suçunun, yasada gerektirdiği cezasının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde düzenlenen dava zamanaşımının, en aleyhe kabulle 31.12.2006 olan suç tarihinden hüküm tarihine kadar gerçekleştiği gözetilmeden, yargılamaya devamla sanık hakkında beraat hükmü kurulması,
+Yasaya aykırı, sanık müdafii ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak, sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE,
+3- 2007 ve 2008 takvim yıllarında sahte fatura düzenleme suçlarından verilen beraat hükümlerine yönelik sanık müdafii ve katılan vekilinin temyiz taleplerinin incelenmesi:
+Sanığa yüklenen 2007 ve 2008 takvim yıllarında sahte fatura düzenleme suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibarıyla tabi olduğu, suç tarihlerinde yürürlükte bulunan 5237 sayılı TCK'nin 66/1-e maddesinde öngörülen 8 yıllık asli dava zamanaşımının, son kesici işlem olan sanığın sorgusunun yapıldığı 04.12.2011 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafii ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun'un 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı CMK'nin 223/8. maddeleri uyarınca DÜŞMESİNE,
+18.12.2019 tarihinde oy birliğiyle karar verildi.
