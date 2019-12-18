@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2019/11897 E. , 2019/15202 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2 , 62, 168/1, 52/2, 52/4, 53. maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan yapılan yargılama sonucunda, sanığın TCK’nın 155/2, 168/1, 62, 52/2, 52/4 ve 53. maddeleri gereğince cezalandırılmasına, CMK’nın 231/5. maddesi gereğince hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca denetim süresine tabi tutulmasına dair Bursa 5. Asliye Ceza Mahkemesi’nin 07/04/2011 tarih ve 2011/8 Esas, 2011/183 Karar sayılı kararının 15/04/2011 tarihinde kesinleştiği, sanığın denetim süresi içinde 22/05/2014 tarihinde yeniden işlediği ikinci suçtan dolayı mahkumiyetine karar verildiği ve bu kararın 11/03/2015 tarihinde kesinleşmesiyle yapılan ihbar üzerine CMK'nın 231/11. maddesi gereğince hükmün açıklanmasına ilişkin Bursa 5. Asliye Ceza Mahkemesi’nin 15/07/2015 tarih ve 2015/339 E, 2015/520 K sayılı ilamı ile sanığın atılı suçtan mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Sanığa yüklenen ve 5237 sayılı TCK’nın 155/2. maddesinde düzenlenen hizmet nedeniyle güveni kötüye kullanma suçu nedeniyle, 24/10/2019 tarih ve 30928 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun’un 26. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. maddeleri gereğince uzlaştırma işlemleri yapılmasından sonra sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 18/12/2019 tarihinde oybirliği ile karar verildi.
