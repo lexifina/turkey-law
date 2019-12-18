@@ -1,0 +1,11 @@
+4. Ceza Dairesi 2019/7945 E. , 2019/20031 K.
+
+"İçtihat Metni"
+
+Genel güvenliğin kasten tehlikeye sokulması suçundan sanık ...'nün, 5237 sayılı Türk Ceza Kanunu’nun 170/1-c maddesi gereğince 9 ay hapis cezası ile cezalandırılmasına dair, İstanbul 65. Asliye Ceza Mahkemesi'nin 31/05/2017 tarihli ve 2015/60 esas, 2017/446 sayılı kararının, Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü'nün 16/09/2019 gün ve 94660652-105-34-12936-2019-Kyb sayılı istemleri ve Yargıtay Cumhuriyet Başsavcılığının 30/09/2019 gün ve 2019/93028 sayılı bozma düşüncesini içeren ihbarnamesiyle Daire'ye gönderilmiş olduğu görülmekle, dosya incelendi:
+
+Kanun yararına bozma isteyen ihbarnamede;
+Benzer bir olayla ilgili olarak, Yargıtay 4. Ceza Dairesi'nin 28/11/2018 tarihli 2014/34014 esas, 2018/20606 karar sayılı ilâmında da belirtildiği üzere, sanığın olay tarihinde müşteki ile sokakta karşılaşması sonrasında, üzerinde bulunan silahı çıkararak yere doğru ateş etmesi ve akabinde müştekiye tehdit içeren sözler söylemesi şeklinde gelişen somut olayda, sanığın eyleminin 5237 sayılı Türk Ceza Kanunu'nun 106/2-a maddesinde tanımlanan silahla tehdit ve aynı Kanun'un 170/1-c maddesinde yer alan genel güvenliğin kasten tehlikeye sokulması suçlarını oluşturması karşısında, 5237 sayılı Kanun’un 44. maddesinde düzenlenen fikrî içtima kuralı gereğince en ağır cezayı gerektiren silahla tehdit suçundan hükümlülük kararı verilmesi gerektiği gözetilmeden, ayrıca genel güvenliğin kasten tehlikeye sokulması suçundan da mahkûmiyet hükmü kurulmasında isabet görülmediğinden, 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunduğu anlaşılmıştır.
+
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozma talebinin içeriğine, ihbarname tarihine, Yargıtay Kanunu'nun 14. maddesine, Yargıtay Büyük Genel Kurulu'nun 30/01/2019 gün ve 2019/1 sayılı iş bölümü kararına göre, sanık hakkında, TCK'nın 170/1-c maddesi kapsamında genel güvenliğin kasten tehlikeye sokulması suçundan hüküm kurulmuş bulunmakla, işin incelenmesinin, Yüksek 8. Ceza Dairesi'nin görevine girdiği anlaşıldığından, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daire'ye GÖNDERİLMESİNE, 18/12/2019 tarihinde oybirliğiyle karar verildi.
