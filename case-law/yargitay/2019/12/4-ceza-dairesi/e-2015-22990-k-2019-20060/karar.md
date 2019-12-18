@@ -1,0 +1,9 @@
+4. Ceza Dairesi 2015/22990 E. , 2019/20060 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, kasten yaralama, 6136 sayılı Yasaya muhalefet
+HÜKÜMLER : Mahkumiyet, beraat, hükmün açıklanmasının geri bırakılması
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Katılan ...'nun yokluğunda verilen gerekçeli kararın en son bildirdiği adrese tebliğe çıkarıldığı ve tebligatın birlikte sakin oğlu ...'na yapıldığının belirtildiği, Mahkemece 2013/340 Esas, 2014/620 Karar ve 24.02.2014 tarihli ek karar ile katılanın temyiz isteğinin süresinde olmadığı belirlenerek temyiz talebinin reddine karar verildiği ve anılan ek kararın da yine katılanın birlikte sakin oğlu ...'na 14.03.2015 tarihinde yapıldığının belirtildiği ancak katılanın UYAP sisteminden alınan güncel nüfus kaydına göre ... adında bir oğlu bulunmadığı ayrıca 7201 sayılı Tebligat Kanunu’nun 16. maddesinde "Kendisine tebliğ yapılacak şahıs adresinde bulunmazsa tebliğ kendisi ile aynı konutta oturan kişilere veya hizmetçilerinden birine yapılır" ve “Muhatap yerine kendisine tebliğ yapılacak kimsenin görünüşüne nazaran onsekiz yaşından aşağı olmaması ve bariz bir surette ehliyetsiz bulunmaması lazımdır” şeklindeki 22. maddesi gereğince de tebligatı alan ...'nun, tebliğ tarihinde sanık ile aynı konutta ikamet edip etmediği belirlenmeden ve fiziki görünüşünün yaşına uygun olup olmadığı değerlendirilmeden, yapılan tebligatın usulsüz olduğu,
+Anlaşıldığından, katılan ... vekili ile sanık ...'ın temyiz davası istekleri hakkında şimdilik bir KARAR VERMEYE YER OLMADIĞINA ve dosyanın, katılan ...'na ek kararın tebliğ işlemi gerçekleştirildikten sonra tebliğ edildiğine dair evrak, verilmesi halinde temyiz dilekçesi de eklenmek ve EK TEBLİĞNAME DÜZENLENDİKTEN sonra Dairemize yollanılmak üzere, incelenmeksizin karar mahkemesine geri GÖNDERİLMESİNE, 18/12/2019 tarihinde oybirliğiyle karar verildi.
