@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 18. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 18. Hukuk Dairesi",
+  "esas_no": "2017/3068",
+  "karar_no": "2019/2226",
+  "decision_date": "2019-12-18",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=555133700",
+  "source_id": "555133700",
+  "source_sha256": "3204fda58a3a54bf1caf6a3b82b35e6be50639e079e18f1072f974c4901012ce",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:555133700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
