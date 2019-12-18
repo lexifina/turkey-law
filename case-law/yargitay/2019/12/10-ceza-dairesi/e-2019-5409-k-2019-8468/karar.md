@@ -1,0 +1,10 @@
+10. Ceza Dairesi 2019/5409 E. , 2019/8468 K.
+
+"İçtihat Metni"Mahkeme : BAKIRKÖY 3. Çocuk Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Geri bırakılmasına karar verilen hükmün açıklanması talebinin reddi ile 06.05.2010 tarihli hükmün aynen infazı
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Mahkemece, hükümlü hakkında 06/05/2010 tarihinde 2009/662 esas ve 2010/481 karar sayı ile TCK'nın 191/1, 31/3, 62, 50/1 ve 52/2 maddeleri uyarınca 4000 TL adli para cezası ile birlikte tedavi ve denetimli serbestlik tedbirine hükmolunduğu, kararın 13/05/2010 tarihinde kesinleştiği, hükmün infazı aşamasında, tedavi ve denetimli serbestlik tedbirinin gereklerine uygun davranılmaması nedeniyle, 5237 sayılı TCK'nın 191. maddesinin 7. fıkrası uyarınca, kesinleşmiş olan cezanın aynen infazına karar verilmesi gerekirken, 19/02/2013 tarihli ek karar ile hükümlünün TCK'nın 191/1, 31/3, 62, 50/1 ve 52/2 maddeleri uyarınca 4000 TL adli para cezası ile tecziyesine ve CMK'nın 231. maddesi gereğince "hükmün açıklanmasının geri bırakılmasına" karar verildiği, 26.05.2015 günlü kararla da 19.02.2013 tarihli ek kararla sehven hükmün açıklanmasının geri bırakılmasına karar verildiğinden hükmün açıklanması talebinin reddi ile 28/06/2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 68. maddesi ile değiştirilen TCK'nın 191. maddesi ve aynı Kanunun 85. maddesi ile 5320 sayılı Kanuna eklenen geçici 7. maddenin 2. fıkrası dikkate alınmadan uyarlama yapılmaksızın 06.05.2010 tarihli kararda yer alan 4000 TL adli para cezasının aynen infazına karar verildiği anlaşılmıştır.
+5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 98 ve 101. maddeleri uyarınca infaza yönelik olarak verilen 19/02/2013 ve 26/05/2015 tarihli kararların 5275 sayılı Kanunun 101/3. maddesi uyarınca temyiz değil, itiraza tabi olması nedeniyle, 5271 sayılı CMK'nın 264/2 maddesi uyarınca itirazla ilgili olarak gerekli kararın yetkili ve görevli itiraz merciince verilmesi için, dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 18/12/2019 tarihinde oybirliğiyle karar verildi.
