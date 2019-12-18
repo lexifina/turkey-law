@@ -1,0 +1,15 @@
+4. Ceza Dairesi 2015/23100 E. , 2019/20078 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret, kasten yaralama
+HÜKÜMLER : Mahkumiyet, beraat
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, müşteki sanıklar..., ... ve ...'in şikayetçi olup katılma talebinde bulundukları ancak mahkemece bu hususta karar verilmediği anlaşılmakla, kararı temyiz ederek katılma iradesini ortaya koyan müşteki sanıklar..., ... ve ...'in CMK'nın 237/2. maddesi uyarınca kamu davasına katılmalarına karar verilerek ve gerekçeli kararın sanıklar ..., ...ve katılan sanık ...'in doğrudan mernis adresine tebliğe çıkartıldığı ve Tebligat Kanunun 21/2'ye göre muhtara tebliğ edilmesi nedeniyle usule uygun tebliğ edilmediği belirlenerek, sanıklar ..., ...ve katılan sanık ...'in temyiz talepleri süresinde kabul edilerek dosya görüşüldü:
+A-Sanıklar ... ve ... hakkında katılan ...'e yönelik kasten yaralama ve hakaret suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz incelemesinde;
+Sanıklar ... ve ...'ın yokluklarında verilen ve 12.02.2014 tarihinde usulüne uygun olarak tebliğ edilen hükümleri 1412 sayılı CMUK'nın 310/1-2. maddesinde öngörülen bir haftalık yasal süreden sonra 21.02.2014 tarihinde temyiz ettikleri anlaşıldığından, 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK’nın 317. maddeleri uyarınca sanıklar ... ve ...'ın, TEMYİZ İSTEKLERİNİN REDDİNE,
+B-Sanıklar ..., ..., ..., ..., ... ,...'un katılan ...'e yönelik kasten yaralama ve hakaret suçlarından, sanık ...'in katılan ...'e yönelik hakaret suçundan, sanıklar ..., ..., .. ve ...'ın mağdur ...'e yönelik kasten yaralama ve hakaret suçları ile sanık ...'in katılanlar... ve ...'a yönelik hakaret suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz incelemesinde;
+Kasten yaralama ve hakaret suçlarına ilişkin kararda öngörülen cezaların nitelik ve niceliğine göre, verildiği tarih itibariyle hükümlerin temyiz edilemez olduğu anlaşıldığından, 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK’nın 317. maddeleri uyarınca sanıklar Mehmet Akif, ..., ..., ...ve ... ile katılan sanıklar... ,... ve ...'in TEMYİZ İSTEKLERİNİN REDDİNE,
+C-Sanıklar ..., ..., ... ,..., ... ve ...'un katılan ...'e yönelik birden fazla kişi tarafından birlikte tehdit suçlarından kurulan beraat hükümleri, sanıklar ... ve ...'in katılan ...'e yönelik kasten yaralama, birden fazla kişi tarafından birlikte tehdit ve hakaret suçlarından kurulan beraat hükümleri, sanık ...'in katılan ...'e yönelik tehdit suçundan verilen beraat hükmü ile sanık ... hakkında katılanlar... ve ...'a yönelik kasten yaralama suçlarından kurulan beraat hükümlerine yönelik temyiz incelemesinde;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Eylemlere ve yükletilen suçlara yönelik katılanlar ..., ... ve ...'un temyiz iddiaları yerinde görülmediğinden TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKÜMLERİN ONANMASINA, 18/12/2019 tarihinde oybirliğiyle karar verildi.
