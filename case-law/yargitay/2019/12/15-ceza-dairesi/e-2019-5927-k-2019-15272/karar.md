@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2019/5927 E. , 2019/15272 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Sanıklar hakkında resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından, CMK'nın 223/2-a maddesi uyarınca ayrı ayrı beraat
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıkların beraatlerine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık ...'nın, ... Tekstil....Ltd.Şti'nin yöneticisi, sanık ...'in ise şirket ortağı olduğu, 2012 yılında katılan kurum tarafından yapılan denetim ile şirketin 2008 yılının 8. ayından sonra işçilerin tümünün işten çıkarıldığı, işyeri faaliyetini sonlandırdığı halde 2008 yılının 11. Ayından sonra sanık ...'in diğer sanıklar ..., ..., ..., ..., ... ve kendisini belirli tarihlerde iş yerinde çalışıyormuş gibi sigortalı olarak gösterdiği, işe giriş ve çıkış bildirgelerini internet üzerinden katılan kuruma bildirdiği, bazı sanıklar tarafından sağlık harcalamaları nedeniyle kurumu zarara uğrattıkları, bu surette sanıkların resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarını işledikleri iddia olunan somut olayda;
+Sanık savunmaları, katılan kurum yazı cevapları ve dosya kapsamına göre; sanıkların kurumun denetim imkanını ortadan kaldıracak mahiyette hileli bir hareketinin bulunmaması, kurumun kendisine bildirilen işyerini ve işe giriş bildirgelerini denetleme yetkisinin her zaman bulunması, sanığın sigorta primlerini katılan kuruma yatırmış olması halinde, 5510 sayılı Kanunun 89.maddesince primlerin irat kaydedileceği, aynı kanunun 96. maddesince de yapılan sağlık harcamalarının da geri alınacağının düzenlenmiş olması, primlerin yatırılmamış olması halinde de katılan kurumun alacaklarını her zaman tahsil etme imkanının bulunması, işyeri bildirgelerinin internet üzerinden verilmiş olması karşısında; sanıklar hakkında nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından verilen beraat hükümlerinde bir isabetsizlik görülmemiştir.
+
+Yapılan yargılama sonunda, yüklenen suçun yasal unsurları oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin temyiz itirazlarının reddiyle, sanıkların beraatlerine ilişkin hükümlerin ONANMASINA, 19/12/2019 tarihinde oybirliğiyle karar verildi.
