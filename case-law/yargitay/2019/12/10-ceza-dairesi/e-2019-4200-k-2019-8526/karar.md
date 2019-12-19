@@ -1,0 +1,15 @@
+10. Ceza Dairesi 2019/4200 E. , 2019/8526 K.
+
+"İçtihat Metni"Mahkeme : ANKARA 5. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Temyiz incelemesi, yöntemine uygun davetiye tebliğine rağmen müdafileri gelmeyen sanıklar Mine ve Mahsun ile duruşmalı inceleme talebi bulunmayan diğer sanık yönünden duruşmasız olarak yapıldı.
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipinin aşağıda belirtilenlerin dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1- Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanıkların durumlarının yeniden belirlenmesinde zorunluluk bulunması,
+2- 5237 sayılı TCK’nın 58. maddesi ile 5275 sayılı Kanunun 108. maddesinin 2. fıkrasına göre, birden fazla tekerrüre esas alınabilecek hükümlülüğün bulunması durumunda bunlardan en ağırının esas alınması gerektiği gözetilmeden, sanık ...'in adli sicil kaydında yer alan mahkûmiyetlerden en ağır cezayı içeren Ankara 16. Asliye Ceza Mahkemesinin 2009/1509 esas ve 2010/962 karar sayılı 5 ay hapis cezasına ilişkin ilamı yerine, Erzincan 1. Asliye Ceza Mahkemesinin 2012/319 esas ve 2012/590 karar sayılı 2 ay 15 gün hapis cezasına ilişkin ilamının tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanıkların müdafileri ile sanık ...'in temyiz itirazları bu nedenle yerinde görülmüş olduğundan, CMUK'nın 321. maddesi gereğince hükmün BOZULMASINA; ancak bu aykırılıkların yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan;
+1- TCK'nın 53. maddesinin uygulanması ile ilgili bölümün hüküm fıkrasından çıkarılması ve yerine “Anayasa Mahkemesi'nin 08.10.2015 tarihli iptal kararından sonra oluşan durumuna göre, sanıklar hakkında, TCK'nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına” ibaresinin yazılması,
+2- Hüküm fıkrasında sanık ... hakkındaki tekerrüre ilişkin ilgili bölümün çıkarılması ve yerine “Sanık ...'in Ankara 16. Asliye Ceza Mahkemesi'nin 2009/1509 esas ve 2010/962 karar sayılı ilamı ile verilen 5 ay hapis cezası nedeniyle, hükmolunan cezanın TCK’nın 58. maddesinin 6 ve 7. fıkraları uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezasının infazından sonra sanık hakkında denetimli serbestlik tedbirinin uygulanmasına; ancak sanığın kazanılmış hakkı nedeniyle infaz sırasında tekerrüre esas alınan hapis cezası miktarının 2 ay 15 gün olarak dikkate alınmasına” ibaresinin eklenmesi suretiyle, hükümlerin DÜZELTİLEREK ONANMASINA, 19/12/2019 tarihinde oybirliğiyle karar verildi.
