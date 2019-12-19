@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/9943 E. , 2019/15279 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : 1-Sanık hakkında nitelikli dolandırıcılık suçundan,TCK'nun 158/1-f,son,52/2 ve 53 maddeleri uyarınca mahkumiyet
+2-Sanık hakkında resmi belgede sahtecilik suçundan,TCK'nun 204/1,62 ve 53 maddeleri uyarınca mahkumiyet
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından, sanığın mahkumiyetlerine ilişkin hükümler, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Sanığın, katılan ...'dan almış olduğu 19 ton patates karşılığı 5.700.TL'lik borcuna istinaden orjinal başka bir çekten yararlanmak suretiyle renkli kopya yöntemiyle tümden sahte olarak oluşturulmuş 14/01/2012 keşide tarih 18.500.TL bedelli çeki verdiği,çekin katılan tarafından tahsil amaçlı olarak bankaya ibrazında sahte olduğunun anlaşıldığı, bu şekilde sanığın nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediği iddia ve kabul olunan somut olayda;
+Sanık her ne kadar suça konu çeki Lüleburgaz'da patates sattığı bir şahıstan alarak, katılana verdiğini savunmuşsa da; çeki aldığını iddia ettiği bu kişiye ait kimlik ve adres bilgilerinin tespitine yarar her hangi bir somut bilgi veremediği, çeki hangi hukuki ilişki karşılığında aldığını açıklayamadığı, bu alışverişle ilgili her hangi bir fatura, irsaliye veya belge sunamadığı, soruşturma aşamasında alınan ekspertiz raporunda;suça konu çekin kopya özelliği taşıdığı, tamamen sahte olarak üretildiği, mevcut delil durum itibariyle aldatma kabiliyetine haiz olduğu görüş ve kanaatinin bildirildiği anlaşılmakla, sanığın katılandan aldığı mal karşılığında aldatıcılık kabiliyetini haiz, unsurları tamam olan sahte çeki vererek haksız yarar sağlamak şeklindeki eylemi nedeniyle, resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarının oluştuğu gerekçesine dayanan mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın eksik incelemeye ve suçun sübut bulmadığına yönelik temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 19/12/2019 tarihinde oybirliğiyle karar verildi.
