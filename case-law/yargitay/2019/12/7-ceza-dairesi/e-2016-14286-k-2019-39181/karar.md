@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2016/14286 E. , 2019/39181 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında 5607 sayılı Yasaya Muhalefet iddiası ile açılan kamu davasının yapılan yargılaması neticesinde, 17.07.2012 tarihinde 5607 sayılı Yasaya muhalefetten hükmün açıklanmasının geri bırakılmasına karar verildiği, bu karara karşı Gümrük İdaresi adına Hazine vekilinin yapmış olduğu itiraz üzerine ...6. Ağır Ceza Mahkemesinin 01.10.2012 tarih ve 2012/117 sayılı kararı ile kamu zararının giderilip giderilmediği tespit edilmediğinden bahisle hükmün açıklanmasının geri bırakılması kararının kaldırıldığı ve mahkemesince duruşma açılarak yeniden yapılan yargılama sonucunda da temyize konu 13.03.2013 tarihli hükmün kurulduğu anlaşılmakla,
+Suç tarihi ve ele geçen eşyanın niteliği nazara alındığında, sanığın eyleminin 4733 sayılı Yasaya muhalefet suçu kapsamında kaldığı, bu suçtan doğrudan zarar görenin ise Tütün ve Alkol Piyasası Düzenleme Kurumu olduğu, Gümrük İdaresinin davaya katılma hakkının olmadığı ve mahkemece katılmasına karar verilmesinin de yasa yollarını kullanma hakkını vermeyeceği, bu anlamda hükmün açıklanmasının geri bırakılmasına ilişkin 17.07.2012 tarihli hükme yönelik Gümrük İdaresinin değil, Tütün ve Alkol Piyasası Düzenleme Kurumu'nun itiraz hakkının bulunduğu, itiraz hakkı bulunmayan Gümrük İdaresinin itirazı üzerine itiraz merciinin yazılı şekilde karar vermesinin mümkün olmadığı gözetilmeden, itiraz üzerine verilen karara dayanılarak yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 19/12/2019 tarihinde oy birliğiyle karar verildi.
