@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2018/5574 E. , 2019/9835 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında TCK'nin 58. maddesinin uygulanması sırasında adli sicil kaydında yer alan ilamlardan hangisinin tekerrüre esasa teşkil ettiği belirtilmemiş ise de; ayrıntısı Yargıtay Ceza Genel Kurulu'nun 18.06.2013 tarih, 2013/134 esas ve 2013/320 karar sayılı kararında açıkladığı üzere, hükümlülüklerinden en ağır olanının infaz aşamasında gözetilmesi mümkün görüldüğünden ve tekerrüre esas alınabilecek bir kısım ilamda sanık hakkında 5237 sayılı TCK'nin 58. maddesinin uygulanmış olması karşısında, sanığın ikinci kez mükerrir olduğunun ve hakkında 5275 sayılı Kanunun 108/3. maddesinde belirlenen "ikinci defa tekerrür" hükümlerinin uygulanması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamış, 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesi’nin 08.10.2015 tarih ve 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılama sürecindeki işlemlerin hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen görüşler ile delillerin gerekçeli kararda gösterilip tartışılarak değerlendirildiği, vicdanî kanının deliller ve dosyadaki bilgilerle uyumlu olarak kesin verilere dayandırıldığı, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, fiile uyan suç tipi ile yaptırımların doğru biçimde belirlenip uygulandığı, kurulan hükümde bir aykırılık bulunmadığı anlaşılmış; sanığın temyiz nedenleri yerinde görülmemiş olduğundan, hükmün ONANMASINA, 19.12.2019 tarihinde oy birliğiyle karar verildi.
