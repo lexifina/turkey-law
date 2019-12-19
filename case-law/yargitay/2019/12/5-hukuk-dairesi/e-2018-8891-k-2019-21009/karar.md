@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2018/8891 E. , 2019/21009 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki 3194 sayılı Yasanın 18.maddesinin uygulaması sonucu fazla kesilen Düzenleme Ortaklık Payı nedeniyle taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda; Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine Ankara Bölge Adliye Mahkemesinin 14. Hukuk Dairesinin istinaf isteminin esastan reddine dair karar ile birlikte Kayseri 3. Asliye Hukuk Mahkemesince 2017/45-2018/9 sayılı kararının Yargıtay’ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş; davacılar vekili de temyize cevap dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 19/12/2019 günü temyiz eden davacılar vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden davalı idare vekilinin yokluğunda duruşmaya başlanarak, davacılar vekilinin sözlü açıklamaları dinlendikten ve dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Dava, 3194 sayılı Yasanın 18.maddesinin uygulaması sonucu fazla kesilen Düzenleme Ortaklık Payı nedeniyle taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idare vekili tarafından yapılan istinaf başvurusunun Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesince HMK’nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmiş, hüküm davalı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; 3194 sayılı İmar Kanununun 18/6 maddesine göre "Herhangi bir parselden bir defadan fazla düzenleme ortaklık payı alınamaz" hükmü karşısında ikinci defa düzenleme ortaklık payı alınmasının kamulaştırmasız el atma niteliğinde olduğu kabul edilerek, arsa niteliğindeki Melikgazi ilçesi, Yıldırım Beyazit Mahallesi 12238 ada 1, 3 ve 12242 ada 1 parsel sayılı taşınmazlara 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesine ve alınan rapor uyarınca bedelinin tahsiline karar verilmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, aşağıda yazılı kalan harcın davalı idareden alınmasına ve peşin alınan temyize başvurma harcının Hazineye irad kaydedilmesine, 19/12/2019 gününde oybirliğiyle karar verildi.
