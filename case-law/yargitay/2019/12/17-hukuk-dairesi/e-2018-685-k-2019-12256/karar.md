@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2018/685 E. , 2019/12256 K.
+
+"İçtihat Metni"MAHKEMESİ : Adana Bölge Adliye Mahkemesi 3. Hukuk Dairesi
+MAHKEMESİ : Adana 3. Asliye Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı istinaf başvurusunun esastan reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Davacı vekili; müvekkilinin 21/06/2016 tarihinde meydana gelen kaza sonucu yaralanarak sakat kaldığını, kazaya karışan ... plaka sayılı aracın davalı ... nezdinde sigortalı olduğunu belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 200,00 TL maddi tazminat tutarının dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Adana 3. Asliye Ticaret Mahkemesi’nin 21.09.2017 tarih, 2017/1293 - 2017/411 sayılı ilamında tüm dosya kapsamı ve benimsenen bilirkişi raporuna göre; davanın reddine
+karar verilmiş; karara karşı davacı vekili tarafından istinaf yoluna başvurulmuş, Adana Bölge Adliye Mahkemesince; mahkemece alınan ve birbirini doğrulayan iki adet kusur raporuna itibar edilerek karar verilmesinde herhangi bir isabetsizlik olmadığı davacı vekilinin istinaf sebeplerinin yersiz olduğu kanaatine varılmakla, dosya içeriği, tarafların dayandığı ve davanın niteliği gereğince toplanan deliller, hükmün dayandığı yasal ve hukuksal gerekçe ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre mahkeme kararında HMK 355 maddesine göre istinaf sebepleri ile sınırlı olarak yapılan incelemelerde ve kamu düzenine yönelik olarak yapılan incelemelerde kararda usul ve esas yönünden yasaya herhangi bir aykırılık bulunmadığı anlaşılmakla HMK 352/1-b-1 maddesi gereğince, davacı vekilinin tüm istinaf sebeplerinin reddi ile istinaf isteminin esastan reddine karar verilmiş; Bölge Adliye Mahkemesi kararı davacı vekili tarafından temyiz edilmiştir.
+İlk Derece Mahkemesince verilen karara yönelik olarak davacı vekili tarafından yapılan istinaf başvurusu üzerine HMK'nın 355 vd. maddeleri kapsamında yöntemince yapılan inceleme sonucunda, Bölge Adliye Mahkemesince esastan verilen nihai kararda dosya kapsamına göre saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kurallarına aykırı bir yön olmadığı gibi, HMK'nın 371. maddesinin uygulanmasını gerektirici nedenlerin de bulunmamasına göre, usul ve yasaya uygun Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin tüm temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA, dosyanın ilk derece mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesi’ne gönderilmesine, aşağıda dökümü yazılı 8,50 TL kalan onama harcının temyiz eden davacıdan alınmasına 19/12/2019 gününde oybirliğiyle karar verildi.
