@@ -1,0 +1,10 @@
+(Kapatılan)17. Ceza Dairesi 2019/5275 E. , 2019/16416 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık ve konut dokunulmazlığının ihlali suçlarından verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+5237 sayılı TCK'nın 62. maddesinin 2. fıkrasının ''Takdiri indirim nedeni olarak, failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri gibi hususlar göz önünde bulundurulabilir. Takdiri indirim nedenleri kararda gösterilir.'' şeklinde düzenlendiği, suç tarihinde ve sonrasında aynı tür suçlardan sabıkalı olan sanık hakkında mahkemenin ''kanunen ve takdiren başkaca artırma ve eksiltmeye yer olmadığına'' şeklindeki yasal ve yeterli gerekçesi ile anılan madde hükmünün uygulanmamasına karar vermesi karşısında, tebliğnamedeki bu yönde bozma isteyen görüşe iştirak edilmemiştir.
+Sanığın sabıkasında görülen Silivri 1. Asliye Ceza Mahkemesinin 2006/1517 Esas, 2008/444Karar sayılı ilamın tekerrüre esas olmasına rağmen sanık hakkında tekerrür hükümlerinin uygulanmaması , 5237 sayılı TCK'nun 63. maddesi uyarınca sanığın gözaltında geçirdiği sürenin cezasından mahsubuna karar verilmesi gerekirken gözardı edilmesi ve Anayasa Mahkemesinin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nun 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararları kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkim’in takdirine göre, sanık ...’in temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükümlerin tebliğnameye aykırı olarak ONANMASINA, 19.12.2019 tarihinde oy birliğiyle karar verildi.
