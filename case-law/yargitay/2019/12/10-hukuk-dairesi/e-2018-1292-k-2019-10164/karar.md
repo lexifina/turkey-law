@@ -1,0 +1,43 @@
+10. Hukuk Dairesi 2018/1292 E. , 2019/10164 K.
+
+"İçtihat Metni"Mahkemesi : Bakırköy 3. İş Mahkemesi
+
+Dava, 04.03.2007 tarihinde yaşanılan olayın iş kazası olduğunun tespiti istemine ilişkindir.
+İlk Derece Mahkemesince hükümde belirtilen gerekçelerle davanın reddine dair verilen karara karşı davacı vekili tarafından istinaf yoluna başvurulması ve İstanbul Bölge Adliye Mahkemesi 34. Hukuk Dairesince, istinaf başvurusunun esastan reddine dair verilen kararın temyizen incelenmesi davacı vekili tarafından istenilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+I-İSTEM:
+Davacı vekili dava dilekçesinde özetle; davacının 04.03.2007 tarihinde davalı şirkette geçirdiği kazanın iş kazası olduğunun tespitini talep etmiştir.
+II-CEVAP:
+Davalılar vekilleri cevap dilekçesinde özetle; davanın reddine karar verilmesini istemiştir.
+III-MAHKEME KARARI:
+A-İLK DERECE MAHKEME KARARI
+İlk derece Mahkemesi tarafından, davanın reddine karar verilmiştir.
+B-BÖLGE ADLİYE MAHKEMESİ KARARI
+Mahkemece, ilk derece mahkemesinin somut olaya ilişkin olarak vakıa ve hukuki değerlendirmesinde usul ve yasaya aykırılık bulunmadığı gerekçesiyle davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b.1 maddesi gereğince esastan reddine dair karar verilmiştir.
+IV-TEMYİZ KANUN YOLUNA BAŞVURU VE NEDENLERİ:
+Davacı vekili temyiz dilekçesindeki beyanında özetle, söz konusu olayın iş kazası olduğunu, aksi halde meslek hastalığı olarak nitelendirilmesi gerektiği ile suulüne uygun oluşmuş heyetten rapor aldırılması gerektiğinden bahisle kararın bozulmasını istemiştir.
+V-İLGİLİ HUKUK KURALLARI VE ESASIN İNCELEMESİ:
+Dava, iş kazası olduğunun tespiti istemine ilişkindir.
+Davaya konu olan ve tespiti istenen "iş kazası" mevzuatımızda 506 sayılı Kanunun 11-A ve 5510 sayılı Kanunun 13. maddesi ve devamı maddelerinde düzenlenmiş olup, her iki kanunda da iş kazası tanımlanmamış, kazanın hangi hal ve durumlarda iş kazası sayılacağı yer ve zaman koşulları ile sınırlandırılarak belirlenmiştir.
+Eldeki davaya konu olayın meydana geldiği tarih itibari ile davanın yasal dayanağı mülga 506 sayılı Kanunun 11/A maddesidir. Anılan maddeye göre eldeki davayla ilgili olarak iş kazası;
+a-)Sigortalının iş yerinde bulunduğu sırada,
+b-)İşveren tarafından yürütülmekte olan iş dolayısıyla,
+Hemen veya sonradan sigortalıyı bedence veya ruhça arızaya uğratan olaydır.
+Olayın, işkazası olarak kabul edilebilmesi için;
+A-)Olaya, maruz kalan kişinin 506 sayılı Kanunun 2. maddesi anlamında sigortalı olması,
+B-)Olayın, 506 sayılı Kanunun 11/A maddesinde sayılı ve sınırlı olarak belirtilen hal ve durumlardan birinde meydana gelmesi koşuldur. Başka bir anlatımla, Olayın, iş kazası sayılabilmesi için iki koşulun birlikte gerçekleşmesi zorunludur.
+Açıklanan bu madde hükmüne göre, iş kazası; maddede sayılı olarak belirtilmiş hal ve durumlardan herhangi birinde meydana gelen ve sigortalıyı hemen veya sonradan bedence veya ruhça arızaya uğratan olaydır.
+Gerek uygulama ve gerek öğretide açıkça kabul edildiği ve madde metninden de anlaşıldığı üzere bu maddede sayılan haller örnekleme niteliğinde değil, sınırlayıcı niteliktedir. Bu hallerden birine girmeyen sigorta olayı iş kazası sayılamaz. Sayılan bu hallerin birlikte gerçekleşme koşulu bulunmayıp, herhangi birinin gerçekleşmiş olması gerekli ve yeterlidir.
+Eş söyleyişle, iş kazası hukuksal nitelikte bir olay olup, bu olayın yukarıda açıklanan yasa maddesinde sınırlandırılan ve belirtilen hallerden herhangi birinin oluşmasıyla ortaya çıkması gerekir.
+İş kazasının unsurları üzerinde de kısaca durmak gerekirse, şöyle sıralanabilir; kazaya uğrayan 506 sayılı Kanun anlamında sigortalı sayılmalı; bu sigortalı bir kazaya uğramalı ve uğranılan kaza 506 sayılı Kanunun yukarıda ayrıntısı açıklanan 11. maddesinin (A) fıkrasında sayılan hal ve durumlardan birinde meydana gelmeli; sigortalıyı hemen veya sonradan bedence veya ruhça arızaya uğratan bir olay biçiminde gerçekleşmeli; bu olay ile sigortalının uğradığı zarar arasında uygun illiyet (nedensellik) bağı bulunmalıdır.
+506 sayılı Kanunun 4. maddesinde “sigortalıları çalıştıran gerçek ve tüzel kişiler” işveren olarak tanımlanmıştır. ”Çalıştıran” olgusu, tespiti istenen sürelere ilişkin hizmet akdinin tarafı konumunda olan ve hizmet akdini düzenleyen “işvereni” ifade etmektedir.
+Kaza tarihinden sonra yürürlüğe giren 5510 sayılı Yasa'nın 13. maddenin birinci fıkrasında ise iş kazası,
+“a) Sigortalının işyerinde bulunduğu sırada,
+b)(Değişik bend:17.04.2008-5754 S.K./8.mad) İşveren tarafından yürütülmekte olan iş nedeniyle sigortalı kendi adına ve hesabına bağımsız çalışıyorsa yürütmekte olduğu iş nedeniyle,
+c)Bir işverene bağlı olarak çalışan sigortalının, görevli olarak işyeri dışında başka bir yere gönderilmesi nedeniyle asıl işini yapmaksızın geçen zamanlarda,
+d)(Değişik bend: 17.04.2008-5754 S.K./8. mad) Bu Kanunun 4'üncü maddesinin birinci fıkrasının (a) bendi kapsamındaki emziren kadın sigortalının, iş mevzuatı gereğince çocuğuna süt vermek için ayrılan zamanlarda,
+e) Sigortalıların, işverence sağlanan bir taşıtla işin yapıldığı yere gidiş gelişi sırasında meydana gelen ve sigortalıyı hemen veya sonradan bedenen ya da ruhen özüre uğratan olaydır.” şeklinde tanımlanmıştır.
+İş kazası nedeniyle sosyal sigorta yardımlarının yapılabilmesi öncelikle Kurumun zararlandırıcı sigorta olayının iş kazası olduğunu kabul etmesine bağlıdır. İş kazası olgusu Kurumca kabul edilmezse somut olayda olduğu gibi sigortalının ya da hak sahiplerinin olayın iş kazası olduğunu dava yolu ile tespit ettirmesi gerekmektedir.
+İş kazasını meslek hastalığından ayıran en önemli husus iş kazasının ani meydana gelen bir olay olmasıdır. Ani olayın gerçekleşmesinden sonraki bir vakitte sigortalıda bedenen veya ruhen zararlar meydana gelebilmektedir. Burada önemli olan husus meydana gelen zarar ile ani olay arasında illiyet bağının olup olmadığı meselesidir. Kanunda iş kazası tanımlanırken dıştan gelen bir etkinin varlığından bahsedilmemiştir. Bu nedenle sigortalının kalp krizi veya beyin kanaması geçirmesi ile intihar etmesi de iş kazası kapsamında değerlendirilmektedir. Burada önemli olan bir husus, olayın iş kazası sayılması ile işverenin kazanın meydana gelmesinde kusuru olup olmadığı halinin karıştırılmaması gerektiğidir. Zira bir olayın iş kazası sayılması ile işverenin kusurunun bulunması durumu aynı değildir. Önemine binaen belirtmek gerekir ki illiyet bağının varlığı için sigortalının yaptığı iş ile gerçekleşen kaza arasında bir bağ olması gerekmektedir. (Özdemir, Halil, Türk Mevzuatında İş Kazasının Tespiti Davaları, Yargıtay Dergisi, Temmuz 2018, cilt 44, sayı 3)
+Yukarıdaki maddi ve hukuki olgular birlikte değerlendirildiğinde; davacının iddia edilen olayda beyin kanaması geçirip geçirmediği, davacıda meydana gelen bedenen veya ruhen zararın yapılan iş ile ilgili olup olmadığı, davacının önceden gelen bir hastalığının (özellikle epilepsi tanısının) olup olmadığı araştırılmalı, önceden devam eden bir hastalık nedeniyle iddia edilen olay meydana gelmiş ise bu durumun iş kazası olarak değil hastalık kapsamında değerlendirilmesi gerektiği göz önüne alınarak olayın 506 sayılı Yasanın 11/A maddesi kapsamında irdelenerek bir iş kazası olup olmadığının tespiti gerekirken, yazılı şekilde hüküm kurulmuş olması usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve İstanbul Bölge Adliye Mahkemesi 34. Hukuk Dairesinin istinaf başvurusunun esastan reddine ilişkin kararının kaldırılarak İlk Derece Mahkemesince verilen hüküm bozulmalıdır.
+SONUÇ: İstanbul Bölge Adliye Mahkemesi 34. Hukuk Dairesi kararının HMK’nın 373/1 maddesi gereği kaldırılarak temyiz edilen ilk derece mahkemesi hükmünün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, dosyanın kararı veren İlk Derece Mahkemesine gönderilmesine, 23.12.2019 gününde oybirliğiyle karar verildi.
