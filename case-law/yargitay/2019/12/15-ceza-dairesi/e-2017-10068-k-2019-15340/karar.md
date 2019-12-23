@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/10068 E. , 2019/15340 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : TCK 158/1-f-son, 52, 53 maddeleri gereğince mahkumiyet
+TCK 204/1, 53 maddeleri gereğince mahkumiyet
+
+Nitelkli dolandırıclık ve resmi belgede sahtecilik suçlarından sanığın mahkumiyetine ilişkin hükümler sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, suça konu .... Eskişehir Şubesine ait, keşidecisi ... İnşaat San. ve Tic. Ltd. Şti. olan, hamiline yazılı, 30/08/2010-Eskişehir keşide tarih ve yerli, 8.750 TL bedelli, 8203110 nolu çeki bir şekilde eline geçirdiği, daha sonra ciro ederek satın aldığı iki adet büyükbaş hayvan karşılığında müştekiye verdiği, çekin müşteki tarafından ödeme için bankaya ibrazında çalıntı olduğu için bankaca herhangi bir işlem yapılmadığı, bu şekilde sanığın nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediğinin iddia edildiği olayda; sanık savunması, müşteki ve tanık beyanları, kriminal rapor ile tüm dosya kapsamından, atılı suçların sübut bulduğuna yönelik mahkemenin kabulünde bir isabetsizlik görülmemiş olup 5237 sayılı TCK'nın 158. maddesinin 1. fıkrasının (e), (f), (j) ve (k) bentlerinde sayılan hallerde adli para cezasının tayininde tespit olunacak temel gün adli para cezasının, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde belirlenecek gün sayısı olarak tayini gerekirken, sanık hakkında TCK'nın 158/1-f-son maddesi gereğince 120 gün gün adli para cezası belirlenip ardından suçtan elde olunan haksız menfaatin iki katından az olamayacağından 17.500 TL adli para cezasına çıkartılması sonuca etkili olmadığından bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın, atılı suçları işlemediğine ve lehine olan hükümlerin uygulanmadığına yönelik temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 23/12/2019 tarihinde oybirliğiyle karar verildi.
