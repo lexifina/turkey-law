@@ -1,0 +1,17 @@
+17. Hukuk Dairesi 2018/1471 E. , 2019/12336 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+MAHKEMESİ : Kocaeli 1. Asliye Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yargılaması sonunda; kararda yazılı nedenlerle istinaf başvurusunun esastan reddine dair verilen hükmün süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, 24.01.2013 tarihinde, müvekkilinin, sevk ve idaresindeki motorsiklet ile davalıların sürücüsü ve zorunlu mali mesuliyet sigortacısı olduğu aracın çarpışması sonucu yaralandığını belirterek fazlaya dair hakları saklı kalmak ve sigorta şirketi poliçe limitiyle sorumlu olmak kaydıyla, 1.000,00 TL maddi tazminat ile 30.000,00 TL manevi tazminatın kaza tarihinden işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiş, 06.10.2016 tarihinde maddi talebini 57.471,39 TL'ye artırmıştır.
+Davalılar, davanın reddini savunmuştur.
+Mahkemece, maddi tazminat davası konusuz kaldığından karar verilmesine yer olmadığına; manevi tazminat davasının kısmen kabulü ile 16.000,00 TL'nin kaza tarihinden işleyecek yasal faiziyle birlikte davalı ...'ten tahsiline; davalı ... şirketine karşı açılan manevi tazminat davasının reddine karar verilmiş; hükme karşı davalı ... vekili tarafından istinaf kanun yoluna başvurulmuştur.
+İstanbul Bölge Adliye Mahkemesince, davalı ... vekilinin istinaf başvurusunun HMK'nın 353/1-b,1 maddesi uyarınca esastan reddine karar verilmiş; Bölge Adliye Mahkemesi kararı, davalı ... vekili tarafından temyiz edilmiştir.
+1-6100 Sayılı Hukuk Mahkemeleri Kanunu’nun 362/1.a maddesinde öngörülen kesinlik sınırı, 6763 Sayılı Kanunun 44. maddesiyle HMK'ya eklenen EK-Madde 1'de öngörülen yeniden değerleme oranı da dikkate alındığında 2018 yılı için 47.530,00 TL'dir.
+Davacı lehine hükmedilen manevi tazminat miktarı itibariyle temyize konu edilen karar kesin niteliktedir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 1/6/1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay tarafından da temyiz isteminin reddine karar verilebileceğinden davalı ... vekilinin temyiz dilekçesinin manevi tazminat yönünden reddine karar vermek gerekmiştir.
+2-İlk derece mahkemesince verilen karara yönelik olarak davalı ... vekili tarafından yapılan istinaf başvurusu üzerine HMK'nın 355 vd. maddeleri kapsamında yöntemince yapılan inceleme sonucunda Bölge Adliye Mahkemesince maddi tazminat yönünden verilen kararda, dosya kapsamına göre saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kurallarına aykırı bir yön olmadığı gibi HMK'nın 369/1. ve 371. maddelerinin uygulanmasını gerektirici nedenlerin de bulunmamasına göre davalı ... vekilinin maddi tazminat yönünden temyiz itirazlarının reddiyle usul ve yasaya uygun Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ... vekilinin, manevi tazminat yönünden temyiz isteminin (dilekçesinin) REDDİNE, (2) numaralı bentte açıklanan nedenlerle davalı ... vekilinin maddi tazminat yönünden temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, aşağıda dökümü yazılı 8,50 TL kalan onama harcının temyiz eden davalı ...'den alınmasına 23/12/2019 gününde oybirliğiyle karar verildi.
