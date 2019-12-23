@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2019/10054 E. , 2019/15318 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : 1-TCK’nın 157/1, 62, 52/2. maddeleri gereğince mahkumiyet
+2-TCK’nın 207/1, 62. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık ve özel belgede sahtecilik suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, katılan ...'e ait daireyi aylık 450 TL'ye kira sözleşmesi ile kendisini... olarak tanıtarak ve...'e ait olan, üzerine kendi fotoğrafını yapıştırdığı, aslı elde edilemeyen nüfus cüzdanının fotokopisini ibraz ederek kiralayıp daire anahtarını teslim aldığı, sanığın daha sonra bu daireyi Facebook internet sitesi vasıtasıyla kiraya verdiğini duyurduğu, katılan ...'nın tanık olarak dinlenen arkadaşı Gulnaza ile görüşerek Edirne'de kiralık ev bakmasını istediği, tanığın Facebook sitesinden sanığın ...ismiyle verdiği ilanı gördüğü ve irtibata geçtiği, sanığın daireyi aylık 300 TL'ye kiraya verdiği, katılanın kiraladığı eve gittiğinde ev sahibinin gerçekte ... olduğunu öğrendiği, böylece sanığın dolandırıcılık ve özel belgede sahtecilik suçlarını işlediğinin iddia edildiği olayda; sanığın Nüfus Müdürlüğü'nün maddi varlığı olan “nüfus cüzdanı” kullanılarak eylemin gerçekleştirildiğinin iddia olunması karşısında, dolandırıcılık eyleminin 5237 sayılı TCK'nın 158/1-d maddesinde öngörülen nitelikli dolandırıcılık ve özel belgede sahtecilik eylemine ilişkin delillerin takdirinin üst dereceli Ağır Ceza Mahkemesine ait olduğu ve görevsizlik kararı verilmesi gerektiği gözetilmeksizin, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin bu nedenlerle, 5320 sayılı Kanun’un 8/1. maddesine istinaden uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, aynı Kanun'un 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış haklarının saklı tutulmasına, 23/12/2019 tarihinde oybirliğiyle karar verildi.
