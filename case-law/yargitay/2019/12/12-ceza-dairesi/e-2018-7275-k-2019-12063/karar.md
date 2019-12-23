@@ -1,0 +1,27 @@
+12. Ceza Dairesi 2018/7275 E. , 2019/12063 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 22/3, 62/1, 51/1-3, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafiinin kusur durumuna, eksik incelemeye ve sair nedenlere ilişkin temyiz itirazlarının reddine, ancak;
+İstisnai bir kusurluluk şekli olan taksir, 5237 sayılı TCK’nın 22/2. maddesinde “dikkat ve özen yükümlülüğüne aykırılık dolayısıyla, bir davranışın suçun kanuni tanımında belirtilen neticesi öngörülmeyerek gerçekleştirilmesi” şeklinde tanımlanmış olup, 5237 sayılı TCK’da, 765 sayılı TCK’da yer verilen, “tedbirsizlik”, “dikkatsizlik”, “meslek ve sanatta acemilik”, “nizamat, evamir ve talimata riayetsizlik”, “kayıtsızlık veya tedbirsizlik”, “hataen ve kayıtsızlıkla”, “müsamaha ve dikkatsizlik” şeklindeki taksir kalıplarına ilgili suç tiplerinde yer verilmemiş, ancak gerek öğretide, gerekse uygulamada, bu taksir kalıplarına yer verilmemiş olmasının, bir eksiklik veya farklılık oluşturmayacağı kabul edilmektedir.
+Toplumsal yaşamda belli faaliyetlerde bulunan kimselerin başkalarına zarar vermemek için bir takım önlemler alması ve bazı davranış kurallarına uyma zorunlulukları bulunmaktadır. Bu kurallar toplum olarak yaşama zorunluluğundan doğabileceği gibi, Devletin müdahalesiyle de ortaya çıkabilmektedir. Taksirli suç bu kuralların ihlal edilmesi sonucu belirir, fail tedbirli ve öngörülü davranmamış olduğu için cezalandırılır. Bu bakımdan sorumluluğun nedeni, öngörebilme imkân ve ödevinin varlığına rağmen sonuca iradi bir hareketle neden olmaktan kaynaklanmaktadır.
+Öğretide ve yargı kararlarında taksirin unsurları,
+a) Fiilin taksirle işlenebilen bir suç olması,
+b) Hareketin iradiliği,
+c) Neticenin iradi olmaması,
+d) Hareketle netice arasında nedensellik bağının bulunması,
+e) Neticenin öngörülebilmesi, ancak bu neticenin fail tarafından öngörülmemesi,
+şeklinde belirtilmiştir.
+Bilinçli taksir kavramı mülga 765 sayılı TCK’nın 45. maddesine 8.1.2003 tarihli ve 4758 sayılı Kanun ile eklenen son fıkra ile hukukumuza girmiş olup, anılan fıkrada, “Failin öngördüğü neticeyi istememesine rağmen neticenin meydana gelmesi halinde bilinçli taksir vardır; bu halde ceza ... arttırılır.” hükmüne yer verilmiş, aynı hüküm, 5237 sayılı TCK’nın 22. maddenin 3. fıkrasında da korunmuştur.
+Taksirden söz edilebilmesi için neticenin öngörülebilir olması gerekli ve yeterli olmasına karşılık, bilinçli taksir halinde failin somut olayda ayrıca bu neticeyi öngörmüş olması da gereklidir.
+Bilinçli taksirde gerçekleşen sonuç, fail tarafından öngörüldüğü halde istenmemiştir. Gerçekten neticeyi öngördüğü halde, sırf şansına veya başka etkenlere, hatta kendi beceri veya bilgisine güvenerek hareket eden kimsenin tehlike hali, bunu öngörmemiş olan kimsenin tehlike hali ile bir tutulamaz; neticeyi öngören kimse, ne olursa olsun, bu neticeyi meydana getirecek harekette bulunmamakla yükümlüdür.
+Bilinçli taksirde netice somut olarak öngörüldüğü halde, istenmemiştir.
+Bilinçli taksiri, taksirden ayıran özellik, bilinçli taksirde istenmeyen netice fiilen öngörülürken, taksirde öngörülmemektedir.
+Yasada, taksirin bir türü olarak düzenlenmiş bulunan bilinçli taksir esas itibariyle olası kastın sınırlarını daraltıcı bir işlev görmektedir. Bu nedenle, olası kastın anlamı ve sınırları belirlenmeden, bilinçli taksirin kapsamının tayini mümkün değildir.
+Olası kast ve bilinçli taksir öngörme unsuru itibariye örtüşmesine rağmen, isteme unsuru bakımından ayrılmaktadır.
+Olası kastı bilinçli taksirden ayıran özellik, mümkün ya da muhtemel olarak öngörülen neticenin kabullenilmesi, failin öngördüğü tipik neticenin meydana gelmeyeceğine yönelik bir güveni olmadan hareket etmesidir. Başka bir anlatımla, fail öyle ya da böyle herhalde hareketi gerçekleştirirdim diyorsa olası kast, neticenin gerçekleşeceğini bilseydim hareketi gerçekleştirmezdim, diyorsa bilinçli taksir söz konusudur.
+Somut olaya gelince; olay günü katılanın meskun mahal içindeki, iki şeritli, iki yönlü, azami hız limitinin 50 km/s olduğu, yağış dolayısıyla ıslak yolda seyir halindeyken, kendisi ile aynı yönde ve önünde seyreden sanığın idaresindeki otomobili sollamaya başladığı anda, sanığın aracını katılanın aracını sıkıştıracak şekilde yönlendirmesi sebebiyle katılanın solunda kalan park halindeki 3 araca çarpmasını takiben takla atarak durduğu ve basit tıbbi müdahale ile giderilebilir şekilde yaralandığı olayda, sanığın meydana gelen neticeyi öngördüğü, bununla beraber öngördüğü tipik neticenin meydana gelmeyeceğine yönelik bir güveni olmadan hareket ettiğinin kabulü ile TCK'nın 21/2.ve 86/2. maddeleri uyarınca "olası kastla yaralama" suçundan cezalandırılması gerektiği gözetilmeden, suç vasfında yanılgıya düşülerek "bilinçli taksirle yaralama" suçundan mahkumiyetine karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca ceza miktarı yönünden sanığın kazanılmış hakkının saklı tutulmasına, 23/12/2019 tarihinde oy birliğiyle karar verildi.
