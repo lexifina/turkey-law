@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2019/9412 E. , 2019/16493 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık ve konut dokunulmazlığının ihlali suçlarından verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+I-)Sanık ... hakkında konut dokunulmazlığının ihlali suçundan kurulan hükme yönelik yapılan temyiz incelemesinde;
+Sanık ... hakkında konut dokunulmazlığının ihlali suçundan verilen hükmün açıklanmasının geri bırakılması kararını da temyize konu etmiş ise de; temyiz incelemesindeki talep itiraza tabi olmakla; 5271 sayılı CMK'nun 231. maddesinin 5. fıkrasına göre verilen hükmün açıklanmasının geri bırakılmasına ilişkin kararlar aynı Kanun maddesinin 12. fıkrası uyarınca itiraza tabi olduğu, bu kararların temyizi mümkün olmadığı ve 5271 sayılı CMK'nun 264. maddesine göre de kanun yolunun ve merciin belirlenmesinde yanılma başvuranın hakkını ortadan kaldırmayacağından sanık müdafisinin dilekçesi itiraz niteliğinde kabul edilerek itirazın merciince incelenmesi için dosyanın, incelenmeksizin mahalline İADESİNE,
+II-)Sanık ... hakkında hırsızlık suçundan kurulan hükme yönelik yapılan temyiz incelemesinde;
+Suç tarihi itibarıyla sanık hakkında belirlenen temel ceza üzerinden TCK'nun 143. maddesine göre 1/2 oranında artırım yapılabileceği gözetilmeden, yazılı şekilde 1/4 oranında arttırım yapılarak eksik ceza tayini, TCK’nun 142/2-h, 143, 35/1 uyarınca belirlenen 3 yıl 1 ay 15 gün hapis cezasının aynı Kanun'un 62/1. maddesi ile 1/6 indirilmesi ile cezanın 2 yıl 7 ay 7 gün olarak belirlenmesi gerekirken 2 yıl 6 ay 25 gün olarak hesaplanması suretiyle eksik ceza tayini aleyhe temyiz olmadığından ve Anayasa Mahkemesinin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nun 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden,bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ... müdafinin temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiriler dışında usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 23.12.2019 tarihinde oy birliğiyle karar verildi.
