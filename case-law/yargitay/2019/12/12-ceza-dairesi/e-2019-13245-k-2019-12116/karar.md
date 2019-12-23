@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2019/13245 E. , 2019/12116 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : İstinaf Başvurusunun Esastan Reddine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, İstanbul Bölge Adliye Mahkemesi 19. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 10/07/2018 tarih, 2018/2333 - 2018/2249 sayılı "istinaf başvurusunun esastan reddine" ilişkin kararı davacı vekili ve davalı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+1-Davalı vekilinin temyiz isteminin incelenmesinde;
+6100 sayılı HMK’nın 24/11/2016 tarih ve 6763 sayılı Kanun'un 42 nci maddesi ile değişik 362. maddesinin 1/a bendinde yer alan temyiz sınırı ve hükmolunan tazminat miktarına göre hükmün davalı taraf yönünden kesin olması nedeniyle, davalı vekilinin temyiz istemin CMK'nın 298. maddesi gereğince isteme uygun olarak REDDİNE,
+2-Davacı vekilinin temyiz itirazlarının incelenmesine gelince;
+Davacının haksız tutuklu kaldığı süreçte oluşan maddi zararı işten çıkarıldığı 03/01/2012 ile tahliye edildiği 14/09/2012 arasında net asgari ücret üzerinden hesaplanan ‘’5.941,12’’ TL yerine, hatalı bilirkişi raporuna dayanılarak ‘’9.130,74’’ TL olarak tayin edilmesi suretiyle, davacı lehine fazla maddi tazminata hükmolunması, temyiz eden tarafın sıfatı dikkate alınarak, bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre davacı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Nesnel bir ölçüt olmamakla birlikte, davacı lehine hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve tazminat davasının kesinleşeceği tarihe kadar yasal faizi ile birlikte elde edeceği parasal değer dikkate alınıp, hak ve nesafet ilkelerine uygun makul bir miktar olarak tayin ve tespiti gerekirken, belirlenen ölçütlere uymayacak miktarda çok eksik manevi tazminata hükmolunması,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, açıklanan nedenlerle, İstanbul Bölge Adliye Mahkemesi 19. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 10/07/2018 tarihli, 2018/2333 - 2018/2249 sayılı "istinaf başvurusunun esastan reddine" dair hükmünün 5271 sayılı CMK'nın 302/2. madde ve fıkrası uyarınca BOZULMASINA; bozma kararı doğrultusunda işlem yapılmak üzere 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 8. maddesi ile değişik 304/2. maddesi uyarınca, dosyanın gereği için İstanbul Anadolu 3. Ağır Ceza Mahkemesi'ne; kararın bir örneğinin de İstanbul Bölge Adliye Mahkemesi 19. Ceza Dairesi'ne iletilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na GÖNDERİLMESİNE; 23/12/2019 tarihinde oybirliğiyle karar verildi.
