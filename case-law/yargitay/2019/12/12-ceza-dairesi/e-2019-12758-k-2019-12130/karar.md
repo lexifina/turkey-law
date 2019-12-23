@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2019/12758 E. , 2019/12130 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : İstinaf başvurusunun düzeltilerek esastan reddine
+
+Davacının maddi tazminat talebinin reddine, manevi tazminat talebin ise kısmen kabulüne ilişkin hüküm, Gaziantep Bölge Adliye Mahkemesi 16. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 02/01/2019 tarih, 2018/2699 - 2019/1 sayılı "istinaf başvurusunun düzeltilerek esastan reddine" ilişkin kararı davacı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekilinin, davacının tutuklandığı halde makul sürede hakkında karar verilmediğine, tutuklama koşulları oluşmadığı halde tutuklandığına, tutuklama ve tutukluluk inceleme kararlarının gerekçeli olmadığına ve sair tüm temyiz itirazlarının reddiyle, Gaziantep Bölge Adliye Mahkemesi 16. Ceza Dairesi'nin 02/01/2019 tarih, 2018/2699 Esas, 2019/1 Karar sayılı istinaf başvurusunun düzeltilerek esastan reddine ilişkin karara karşı yapılan temyiz isteminin isteme uygun olarak 5271 sayılı CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE; 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 8. maddesi ile değişik 304/1. maddesi uyarınca, dosyanın gereği için Diyarbakır 3. Ağır Ceza Mahkemesi'ne; kararın bir örneğinin de Gaziantep Bölge Adliye Mahkemesi 16. Ceza Dairesi'ne iletilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na GÖNDERİLMESİNE; 23/12/2019 tarihinde oybirliğiyle karar verildi.
