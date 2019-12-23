@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/4198 E. , 2019/12083 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabülü ile 26.858,16 TL maddi, 100.000 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı ve davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+05.08.2017 tarihli ve 30145 Mükerrer sayılı Resmi Gazete'de yayımlanan 7035 sayılı Bölge Adliye ve Bölge İdare Mahkemelerinin İşleyişinde Ortaya Çıkan Sorunların Giderilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 21. maddesi ile değişik 5271 sayılı CMK'nın 291. maddesinin 1. fıkrasındaki 15 günlük sürenin istinaf mahkemelerine ilişkin temyiz süresini düzenlediği, daha önce Yargıtay incelemesinden geçen dosyalara ilişkin temyiz süresinin 5320 sayılı Kanun'un 8. maddesi uyarınca uygulanmakta olan 1412 sayılı CMUK'un 310. maddesine göre 1 hafta olduğu gözetilmeksizin, hüküm fıkrasında temyiz süresinin 15 gün olarak belirlenmesi suretiyle davacının yanıltıldığı anlaşıldığından, davacının yüzüne karşı verilen 03.10.2018 tarihli hükme ilişkin 15.10.2018 tarihli temyiz talebinin süresinde olduğu kabul edilerek yapılan incelemede:
+Davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre dikkate alınıp, hak ve nesafet ilkelerine uygun makul bir miktarda manevi tazminata hükmedilmesi karşısında tebliğnamedeki bozma isteyen görüşe iştirak edilmemiştir.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacının tazminat miktarlarının az olduğuna, davalı vekilinin tazminat miktarlarının fazla olduğuna ilişkin tüm temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 23.12.2019 tarihinde oy birliğiyle karar verildi.
