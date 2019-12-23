@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/14486 E. , 2019/8744 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, ... İlçesi Kozanlı Kasabası Kalealtı Mahallesi çalışma alanında bulunan 226 ada 50 ve 66 parsel sayılı sırasıyla 21.167,10 ve 13.031,40 metrekare yüzölçümündeki taşınmazlar, toprak tevzi komisyonunca oluşturulan tapu kaydı nedeniyle davalı Hazine adına tespit edilmiştir. Davacı ..., irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 266 ada 50 ve 66 parsel sayılı taşınmazların kadastro tespitlerinin iptali ile çekişmeli taşınmazların davacı adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 23.12.2019 gününde oybirliği ile karar verildi.
