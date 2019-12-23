@@ -1,0 +1,16 @@
+7. Ceza Dairesi 2016/1784 E. , 2019/39292 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük, müsadere, aracın iadesine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Hakkında HAGB kararı verilen sanık ...'ın kullandığı diğer sanık ...'nın içinde bulunduğu çekicinin arkasına bağlı römorkun tabanına yapıştırılmış gizli bölmede 5.560 karton kaçak sigara ele geçirilen olayda; sanık ... tarafından da doğrulanan sanık ...'nın aşamalarda değişmeyen savunmalarında, sigaralardan haberinin olmadığını, sadece sanık ...'a arkadaşlık etmek amacıyla araçta olduğunu beyan etmesi, suça konu sigaraların gizli bölmede ele geçirilmesi ve dosya kapsamı birlikte değerlendirildiğinde, sanık...nın diger sanık ...'ın eylemine iştirak ettiğine ilişkin savunmasının aksine kesin, inandırıcı ve şüpheden uzak delil bulunmaması nedeniyle beraati yerine yazılı şekilde, mahkumiyetine hükmedilmesi,
+Kabule göre;
+1. Suç tarihi ve ele geçen eşyanın niteliğine göre, sanığın 5752 sayılı Yasa ile değişik 4733 sayılı Yasanın 8/4. fıkrası uyarınca cezalandırılması gerektiği gözetilmeksizin yazılı şekilde 5607 sayılı Yasanın 3/5. maddesi uyarınca hüküm tesisi,
+2. 5237 sayılı TCK'nun 61. maddesi uyarınca alt ve üst sınırlar arasında temel ceza belirlenirken suçun işleniş biçimi, suçun işlenmesinde kullanılan araçlar, suçun işlendiği zaman ve yer, suçun konusunun önem ve değeri, meydana gelen zarar veya tehlikenin ağırlığı ve failin kast veya taksire dayalı kusurunun ağırlığı unsurlarının dikkate alınması gerekmekte olup dosya kapsamına göre sanığın benzer olaylarla karşılaştırıldığında vehamet arz eden fiili, eylem ile ceza arasındaki denge gözetildiğinde teşdidi gerektirdiği halde, sanık hakkında hükmolunan hapis cezasının alt sınırdan uzaklaşılmadan tayin edilmesi,
+3. 24.11.2015 tarihli 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli ve 2014/140 esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+4. Suça konu eşyanın 5607 sayılı Yasanın 13/1. maddesi yollamasıyla TCK'nun 54/4. maddesi gereğince müsaderesi yerine, 5607 sayılı Yasanın 13. maddesi yollamasıyla TCK'nun 54. maddesi gereğince müsaderesine karar verilmesi suretiyle CMK'nun 232/6. maddesine aykırı davranılması,
+5. Açılan davanın niteliğine göre, suçtan zarar görmeyen ve davaya katılma hakkı olmayan Gümrük İdaresi lehine vekalet ücretine hükmedilmesi,
+6. Sanığın adli sicil kaydında bulunan 16.05.2007 kesinleşme ve 25.09.2010 yerine getirme tarihli ...3. Asliye Ceza Mahkemesi'nin 25.04.2006 tarihli, ... karar sayılı ilamı tekerrüre esas olduğu halde TCK 58. maddesinin uygulanmaması,
+Yasaya aykırı, o yer Cumhuriyet Savcısı ile sanık ...'nın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 23.12.2019 tarihinde oy birliğiyle karar verildi.
