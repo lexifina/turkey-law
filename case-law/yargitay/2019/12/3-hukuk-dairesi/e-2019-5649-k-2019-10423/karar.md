@@ -1,0 +1,22 @@
+3. Hukuk Dairesi 2019/5649 E. , 2019/10423 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK (TÜKETİCİ) MAHKEMESİ
+
+Taraflar arasındaki istirdat davasının mahkemece yapılan yargılaması sonucunda, davanın reddine yönelik olarak verilen hükmün, süresi içinde davacı tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı, elektrik abonesi olduğu davalı şirketin ilgili mevzuata aykırı olarak kayıp-kaçak, sayaç okuma, dağıtım, iletim ve perakende satış hizmet bedeli tahsil ettiğini ileri sürerek; fazlaya ilişkin hakları saklı kalmak üzere, şimdilik 3.301.00.-TL'nin davalıdan tahsilini talep etmiştir.
+Davalı, davanın reddini istemiştir.
+Mahkemece, Tüketici Hakem Heyetine başvurulması gerektiği gerekçesi ile davanın dava şartı yokluğundan usulden reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+1- Mahkemece, davacının tahsil edilen kayıp kaçak vb. bedeline konu edilen alacak istemi on yıllık döneme ilişkin olduğundan, fazlaya ilişkin haklarını saklı tuttuğundan, talebin Tüketici Hakem Heyetine başvuruda bulunmasını zorunlu kılan miktarda olmadığı gözetilerek davanın esasına girilmesi gerekirken yazılı şekilde karar verilmesi bozmayı gerektirmiştir.
+2-Dava, elektrik abonelerinden tahsil edilen kayıp-kaçak, iletim, dağıtım, sayaç okuma ve perakende satış hizmet bedelinin istirdatı istemine ilişkindir.
+6719 sayılı kanunun 21. maddesi ile 6446 Sayılı Elektrik Piyasası Kanunu'nun 17. maddesinde yapılan değişiklikler ile dava konusu uyuşmazlığın da özünü oluşturan bedel konusunda, davanın açıldığı tarihteki içtihat durumundan farklı ve yeni bir düzenleme getirilmiş; hem de, geçici 20. maddeyle, anılan düzenleme devam etmekte olan davalarda da uygulanacak şekilde geçmişe yürütülmüştür.
+Bu aşamada, davanın konusuz kalması hakkında genel açıklama yapılmasında yarar görülmüştür.
+İlke olarak her dava, açıldığı tarihteki fiili ve hukuki duruma göre hükme bağlanır (28/11/1956 tarih ve 15/15 sayılı İBK). Ne var ki, dava açıldıktan sonra meydana gelen bir nedenle dava konusunun ortadan kalkması halinde işin esası hakkında infaz kabiliyeti olan bir hüküm kurulmamaktadır.
+Dava konusu hakkın davacıya ödenmesi, verilmesi ya da müdahalenin kaldırılması, davacı ve davalı sıfatının birleşmesi, yeni çıkan bir kanun yada Anayasa Mahkemesi kararı ile ya da kişiye sıkı sıkıya bağlı ve mirasçılara geçmeyen bir hakka ilişkin davalarda taraflardan birinin ölümü gibi nedenlerle artık dava konusu edilen talep hakkında olumlu ya da olumsuz bir karar verilmesine gerek ya da neden kalmıyorsa, burada davanın konusuz kalmasından söz edilebilir. Bu durumda, mahkemenin, bir tespit hükmü niteliğinde olmak üzere esas hakkında karar verilmesine yer olmadığına hükmetmesi gerekmektedir.
+Yapılan bu açıklamalar ışığında uyuşmazlık değerlendirildiğinde; yargılama sırasında yürürlüğe giren geçmişe etkili yasa değişikliklerinin, dava konusu hakkın özünü ortadan kaldırdığı açıktır. Diğer bir anlatımla, geçmişe etkili yeni yasa nedeniyle dava konusuz kalmıştır.
+Bu noktada, mahkemece; HMK'nın 331 inci maddesinin birinci fıkrası uyarınca, konusuz kalan dava hakkında yargılamaya devam edilerek, dava açıldığı zaman hangi tarafın haksız olduğu tesbit edilmeli ve o tarafın yargılama giderlerine (bu bağlamda vekalet ücretine de) mahkum edilmesi gerekir.
+Eldeki davada; davacı, davanın açıldığı andaki mevzuat ve içtihat durumuna göre dava açmakta haklıdır. Eş söyleyişle, davaya konu bedelleri tahsil eden davalı, davanın açılmasına sebebiyet vermiştir.
+Mahkemece; yargılama sırasında yürürlüğe giren yasa değişiklikleri nedeniyle konusuz kalan davanın esası hakkında karar verilmesine yer olmadığına, davacı tarafça yapılan yargılama giderlerinin ve bu giderlere dahil olan maktu vekalet ücretinin davalıdan tahsiline karar verilmesi gerekirken, yanılgılı değerlendirme ile yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozmayı gerektirmiştir.
+SONUÇ: Yukarıda birinci ve ikinci bentte açıklanan nedenlerle hükmün HUMK'nın 428 inci maddesi gereğince davacı yararına BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK'nın 440.maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içerisinde karar düzeltme yolu açık olmak üzere, 23/12/2019 tarihinde oy birliğiyle karar verildi.
