@@ -1,0 +1,10 @@
+(Kapatılan) 13. Hukuk Dairesi 2019/6570 E. , 2019/12927 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı ilk derece mahkemesi sıfatıyla ... 1. Tüketici Mahkemesince 2016/397 esas 2018/586 karar sayılı karar ile davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükme karşı yapılan istinaf başvurusunun esastan reddine dair ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi'nin 24/10/2019 tarihli kararının süresi içinde davalı ... Finans Katılım Bankası A.Ş avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+1-Davacının açtığı dava sonucunda davanın davalı şirket yönünden kabulüne, davalı banka yönünden kısmen kabulüne dair verilen ilk derece mahkemesi kararına karşı davalı banka vekilinin istinaf başvurusunda bulunması üzerine ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince, davalı bankanın istinaf başvurusunun esastan reddine karar verilmiş, verilen bu karar davalı banka vekili tarafından temyiz edilmiş ise de; davacı asil 12.11.2019 havale tarihli dilekçe ile davadan feragat ettiğini bildirmiştir. Hükmün kesinleşmesinden önce davacının davadan feragat etmesi nedeniyle bu konuda hüküm kurulması görevi ilk derece mahkemesine ait bulunduğundan, davacının vaki feragati nedeniyle bir karar verilmek üzere hükmün bozulmasına karar verilmesi gerekmiştir.
+2-Bozma nedenine göre davalı ... Finans Katılım Bankası A.Ş.’nin temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz olunan hükmün feragat nedeniyle işlem yapılmak üzere BOZULMASINA, (2) nolu bentte açıklanan nedenle davalı ... Finans Katılım Bankası A.Ş.’nin temyiz itirazlarının incelenmesine şimdilik yer olmadığına, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine GÖNDERİLMESİNE, aşağıda dökümü yazılı 1.536,98 TL. harcın davalı ... Finans Katılım Bankası A.Ş'ye iadesine, 23/12/2019 gününde oybirliğiyle karar verildi.
