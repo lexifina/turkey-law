@@ -1,0 +1,17 @@
+16. Ceza Dairesi 2019/8300 E. , 2019/8187 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Ankara 22. Ağır Ceza Mahkemesinin 14.11.2018 tarih ve 2018/49 - 2018/343 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62, 53, 58/9, 63 maddeleri gereğince mahkumiyetine dair
+hükme yönelik istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurularının süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz taleplerinin reddi nedenleri bulunmadığından, işin esasına geçildi;
+Dosyada mevcut diğer delillerin atılı suçun sübutu için yeterli olduğu görülmekle, ByLock tespit ve değerlendirme tutanağı beklenilmeden karar verilmesi sonuca etkili görülmemiştir.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık ve müdafiinin temyiz dilekçelerinde ileri sürdükleri nedenler yerinde görülmediğinden, CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddine, ancak;
+1-Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 Karar sayılı iptal kararı ile TCK'nın 53/1. maddesindeki bazı düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulması gerektiğinin gözetilmemesi,
+2-Örgüt mensubu olduğu kabul edilen sanık hakkında verilen cezanın, mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilirken uygulama maddesi olarak karar yerinde sadece TCK’nın 58/9 maddesinin gösterilmesi gerekirken, uygulama yeri bulunmayan TCK’nın 58/6 maddesi gereğince tekerrür uygulanmasına karar verilmesi,
+Kanuna aykırı olup, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle BOZULMASINA, ancak bu hususların yeniden yargılamayı gerektirmeden CMK'nın 303/1. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, TCK'nın 53. maddesinin uygulanmasına ilişkin kısmın bütünüyle çıkarılarak yerine "Anayasa Mahkemesi’nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 Karar sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53. maddesinin sanık hakkında uygulanmasına" ibaresinin eklenmesi ve hükmün altıncı fıkrasından “5237 sayılı TCK’nın 58/6. maddesi gereğince” kısmının çıkartılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Ankara 22. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Ankara Bölge Adliye Mahkemesi 21. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.12.2019 tarihinde oybirliğiyle karar verildi.
