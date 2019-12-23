@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/10255 E. , 2019/15349 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Sanık ... hakkında nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından beraat (ayrı ayrı)
+Sanık ... hakkında nitelikli dolandırıcılık suçundan beraat
+
+Sanık ...’ın nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından beraatine ve sanık ...’in nitelikli dolandırıcılık suçundan beraatine ilişkin hükümler katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanıkların, karşılıklı alışveriş yaptıkları ve suça konu tamamen sahte üretilen Akbank Çiftehavuzlar Şubesine ait, keşidecisi ... Ür. ve Gıda Mad. San. ve Tic. Ltd. Şti. olan, hamiline yazılı, 31.10.2010 keşide tarihli, 9.800 TL bedelli, Z0997300 numaralı çeki sanık ...’ın, borcuna karşılık olarak katılan ...’a verdiği, çekin katılan tarafından bankaya ibrazında sahte olduğunun belirlendiği, sanık ...’ın söz konusu çeki sattığı mobilya karşılığında diğer sanık ...’dan aldığını savunduğu ve bu şekilde sanık ...’ın nitelikli dolandırıcılık ile resmi belgede sahtecilik, diğer sanık ...’ın nitelikli dolandırıcılık suçlarını işlediklerinin iddia edildiği olayda, sanıkların savunmaları, katılanların beyanları, uzmanlık ve ekspertiz raporları ile tüm dosya kapsamına göre; suça konu çekteki yazı ve imzaların sanık ...’a ait olmadığının kriminal raporlarla belirlendiği ve çeki kullanan sanık ...’ın da söz konusu çeki önceden doğan borcuna karşılık katılana verdiği gerekçesine dayanan mahkemenin beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, suça konu çekteki yazı ve imzaların sanık ...’a ait olmadığının kriminal raporlarla belirlendiği ve çeki kullanan sanık ...’ın da söz konusu çeki önceden doğan borcuna karşılık katılana verdiği gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, sanıklara atılı suçların sabit olduğuna yönelik temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 23/12/2019 tarihinde oybirliğiyle karar verildi.
