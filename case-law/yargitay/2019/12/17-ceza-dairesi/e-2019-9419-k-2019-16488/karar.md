@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2019/9419 E. , 2019/16488 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜMLER : Mahkumiyet, beraat
+
+Yerel mahkemece sanık hakkında hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından verilen hükümler temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+I-Sanık ... hakkında mala zarar verme suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Doğrudan tayin edilen adli para cezasının miktarı itibarıyla hüküm tarihinde yürürlükte bulunan ve 14.04.2011 tarihinde yayınlanarak yürürlüğe giren Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'a 6217 sayılı Yasa ile eklenen geçici 2. maddesi uyarınca kesin nitelikte olup, temyizi olanaklı bulunmadığından, sanık ...’in temyiz istemlerinin 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 317. maddesi uyarınca tebliğnameye uygun olarak REDDİNE,
+II-Sanık ... hakkında hırsızlık ve konut dokunulmazlığının ihlali suçlarından kurulan hükümlere yönelik temyiz isteminin incelenmesinde;
+Yargıtay Ceza Genel Kurulu'nun 03/04/2018 tarih, 2014/851 Esas ve 2018/144 Karar sayılı kararı uyarınca aynı yargı çevresindeki ceza infaz kurumunda başka bir suçtan hükümlü olarak bulunan ve Yargıtay Ceza Genel Kurulunun 15/11/2018 tarih, 2018/339 Esas ve 2018/536 Karar sayılı kararı uyarınca farklı yargı çevresindeki ceza infaz kurumunda başka bir suçtan hükümlü olarak bulunan, asıl mahkemesince yapılan sorgusu sırasında duruşmadan bağışık tutulma isteğinde bulunmayan sanığın Cumhuriyet Savcısının esas hakkındaki görüşünü bildirdiği ve hükmün açıklandığı son oturumda hazır bulundurulmayıp yokluğunda yargılama yapılarak mahkumiyetine karar verilmesi savunma hakkının sınırlandırılması niteliğinde olduğu şeklindeki kararları uyarınca başka suçtan Muş E Tipi Kapalı Ceza İnfaz Kurumunda hükümlü olan ve duruşmalardan vareste tutulmaya dair bir talebi de bulunmayan sanığın, kısa kararın okunduğu oturuma getirtilmeyerek savunma hakkının kısıtlanması suretiyle 5271 sayılı CMK'nun 196. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanık ... ve o yer Cumhuriyet Savcısının temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin açıklanan nedenle tebliğnameye kısmen uygun olarak BOZULMASINA, 23.12.2019 tarihinde oy birliğiyle karar verildi.
