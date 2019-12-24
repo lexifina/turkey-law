@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "2. Daire",
+  "chamber_as_listed": "2. Daire",
+  "esas_no": "2016/15181",
+  "karar_no": "2019/7438",
+  "decision_date": "2019-12-24",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=577571900",
+  "source_id": "577571900",
+  "source_sha256": "9f35e9dfa308881083c1f969a135bec670ce8c36892cd4015eeb5bde636679b3",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:577571900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
