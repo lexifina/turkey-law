@@ -1,0 +1,13 @@
+16. Ceza Dairesi 2019/5916 E. , 2019/8216 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme
+Hüküm : 3713 sayılı Kanunun 2/2 maddesi yollamasıyla
+TCK'nın 314/2, 220/6, 3713 sayılı Kanunun 5/1, TCK’nın 62, 53, 58/9 maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Bozmaya uyularak yapılan yargılama sonunda toplanan deliller karar yerinde incelenip sanığın suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, savunmaları inandırıcı gerekçelerle reddedilmiş olduğundan, sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında silah terör üyesi olmamakla birlikte örgüt adına suç işlemek suçundan hüküm tesis edilirken TCK'nın 314/2. maddesine yapılan atfın "TCK'nın 314/3 yollamasıyla TCK'nın 220/6 maddesi" yerine hüküm tarihinde yürürlükte bulunmayan, "3713 sayılı Kanunun 2/2. maddesi" olarak gösterilmesi,
+2- Terör örgütüne üye olmak suçundan mahkumiyetine karar verilen sanık hakkında doğrudan ve yalnızca TCK’nın 58/9. maddesi uyarınca tekerrür hükümlerinin uygulanmasına karar verilmesi gerekirken, uygulama maddesi olarak aynı Kanunun 58/6. maddesinin de gösterilmesi,
+3-Önceki hükmün sanık tarafından temyiz edildiği ve Yargıtay bozma ilamının sanık lehine olduğu gözetilmeden bozma sonrası yapılan yargılama giderlerinin sanıktan tahsiline karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususların CMUK'nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan, silahlı terör örgütü üyesi olmamakla birlikte örgüt adına suç işlemek suçuna ilişkin hükmün 1. fıkrasından, "3713 sayılı Kanunun 2/2. maddesi yollamasıyla" kısmı çıkartılarak, yerine "TCK'nın 314/3 ve 220/6. maddeleri yollamasıyla" ibaresinin; hükmün tekerrür uygulamasına dair kısmından “5237 sayılı TCK'nun 58/9.maddesi göndermesi gereği TCK.nun 58/6-7. maddesi uyarınca sanığa hükmolunan cezanın mükerrilere özgü infaz rejimine göre çektirilmesine” ibaresi çıkarılarak yerine “5237 sayılı TCK'nın 58/9. maddesi uyarınca sanığa hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine” ibaresinin; “Yargıtay Bozma ilamı öncesi 38,80-TL, Yargıtay Bozma ilamı sonrası yapılan 27,00-TL (tebligat gideri) ile posta gideri 8,15 olmak üzere toplam 73,95-TL yargılama giderinin sanıktan tahsili” ibaresi çıkartılarak yerine “Yargıtay Bozma ilamı öncesi yapılan 38,80-TL yargılama giderinin sanıktan tahsili” ibaresi eklenmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 24.12.2019 tarihinde oy birliği ile karar verildi.
