@@ -1,0 +1,14 @@
+(Kapatılan)17. Ceza Dairesi 2019/8947 E. , 2019/16610 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme, suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanıklar hakkında verilen hükümler temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+A-Sanıklar ... ve ... hakkında hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından verilen hükümlerin temyiz incelemesi neticesinde;
+Sanıkların konut dokunulmazlığının ihlali eylemini birden fazla kişi tarafından birlikte gerçekleştirdikleri sabit olduğu halde, TCK’nın 119/1-c maddesinin uygulanmaması, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Anayasa Mahkemesinin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ... ve sanık ... müdafiinin temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+B-Sanık ... hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan verilen hükmün temyiz incelemesi neticesinde;
+Hükümden sonra 24/10/2019 tarihinde 30928 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 26. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bentler arasında yer alan ve 5237 sayılı TCK'nın 165. maddesinde tanımı yapılan suç eşyasının satın alınması veya kabul edilmesi suçunun uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek 7188 sayılı Kanunun 26. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...’ın temyiz nedeni bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 24.12.2019 tarihinde oy birliğiyle karar verildi.
