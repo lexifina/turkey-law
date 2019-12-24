@@ -1,0 +1,26 @@
+22. Hukuk Dairesi 2016/25385 E. , 2019/24149 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili; davacının, davalı Bakanlığa ait işyerinde çalıştığını, Türkiye Sağlık İşçileri Sendikasına üye olduğunu, üyeliğinin işverene ve ilgili mercilere bildirildiğini, fiilen teknik personel olarak çalıştırılmasına rağmen işverence hizmet zammının düz işçi gibi ücretinin %13 olarak eksik ödendiğini, 01.01.2013-31.12.2014 tarihlerinde yürürlükte olan toplu iş sözleşmesinin 36/1. maddeye göre ödenmesi gereken hizmet zammı ile toplu İş Sözleşmesinin 36/2. maddesine göre ödenen hizmet zammı arasındaki hizmet zammı farkının ödenmesi gerektiğini ileri sürerek, hizmet zammı alacağının temerrüt tarihlerinden itibaren bankalarca uygulanan en yüksek işletme kredisi faizi ile birlikte davalıdan tahsilini istemiştir.
+Davalı Cevabının Özeti:
+Davalı vekili; zamanaşımı def'inde bulunarak, davanın reddini talep etmiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, davacının, bilirkişi raporu doğrultusunda davanın kabulüne karar verilmiştir.
+Temyiz:
+Kararı kanuni süresi içinde davalı vekili temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Davacının hizmet zammı farkına hak kazanıp kazanmadığı hususu taraflar arasında uyuşmazlık konusudur.
+Dosya içeriğinden, davacının sendika üyesi olduğu, üyeliğinin işverene bildirildiği, 01.01.2013-31.12.2014 tarihleri arasında işyerinde geçerli olan toplu iş sözleşmesinin 36. maddesinin I. ve II. fıkralarında, “Bu toplu iş sözleşmesinin kapsamında bulunan teknik elemanlara kariyerlerinin karşılığı emsali memur personele ödenen iş güçlüğü, iş riski, temininde güçlük zammı ve özel hizmet tazminatı tutarı, hizmet zammı olarak ödenir. Bu toplu iş sözleşmesinin kapsamında bulunan teknik elemanlar dışındaki işçilere; hiçbir ödemeyi etkilememek kaydı ile her ay aylık çıplak ücretlerinin %13'lük tutarı hizmet zammı olarak ödenir.” hükümlerinin düzenlendiği, davacıya toplu iş sözleşmesinin 36. maddesinin II. fıkrasınca ödeme yapıldığı anlaşılmaktadır.
+657 sayılı Devlet Memurları Kanunu 36. maddeye göre; Bu Kanunun kapsamına giren kurumlarda meslekleriyle ilgili görevlerini fiilen ifa eden ve meri hükümlere göre yüksek mühendis, mühendis, yüksek mimar, mimar, jeolog, hidro-jeolog, hidrolog, jeofizikçi, fizikçi, kimyager, matematikçi, istatistikçi, yöneylemci (Hareket araştırmacısı), matematiksel iktisatcı, ekonomici ve benzeri ile teknik öğretmen okulların-dan mezun olup da, öğretmenlik mesleği dışında teknik hizmetlerde çalışanlar, Mimarlık ve Mühendislik Fakültesi veya bölümlerinden mezun şehir plancısı, yüksek şehir plancısı, yüksek Bölge Plancısı, 3437 ve 9/5/1969 tarih 1177 sayılı Kanunlara göre tütün eksperi yetiştirilenler ile müskirat ve çay eksperleri, fen memuru, yüksek tekniker, tekniker teknisyen ve emsali teknik unvanlara sahip olup, en az orta derecede mesleki tahsil görmüş bulunanlar, Teknik Hizmetler sınıfını teşkil eder.(1)(2)
+Somut olayda, Mahkemece davacı tarafından yapılan işin toplu iş sözleşmesi 36. madde birinci fıkrada yer alan teknik elemanların yaptıkları işler kapsamında olduğu değerlendirilmiş ise de, davacının ilkokul mezunu olduğu, maddede emsali memur personele atıf yapıldığından 657 sayılı Devlet Memurları Kanunu 36. maddesi uyarınca gerekli mesleki eğitiminin (en az orta derecede mesleki tahsil/teknik lise veya dengi okul) bulunmadığı ve Toplu İş Sözleşmesi'nin 36. madde birinci fıkra hükmünden yararlanamayacağı anlaşılmaktadır.
+Buna göre davanın reddine karar verilmesi gerekirken kabulü hatalı olup bozmayı gerektirmiştir.
+SONUÇ:
+Temyiz olunan kararın yukarıda yazılı sebeplerden BOZULMASINA, 24.12.2019 tarihinde oybirliğiyle karar verildi.
