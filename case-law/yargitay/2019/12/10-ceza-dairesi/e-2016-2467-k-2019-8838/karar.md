@@ -1,0 +1,14 @@
+10. Ceza Dairesi 2016/2467 E. , 2019/8838 K.
+
+"İçtihat Metni"Mahkeme : BERGAMA Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile aşağıda belirtilenler dışındaki yaptırımların doğru biçimde belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- Gerekçeli karar başlığında suç tarihinin “23.05.2013” yerine “23.05.201” olarak yazılması,
+2- Soyut ihbar dışında aleyhinde kuşkuyu aşan kesin delil bulunmadığı aşamada, kendisinde ele geçen uyuşturucu maddeyi uyuşturucu madde kullanıcısı sanık ...'e vermek için inceleme dışı diğer sanık ...'den aldığını beyan etmek suretiyle ikrarı ile hem kendi suçunun hem de diğer sanık ...'in suçunun ortaya çıkmasına yardım eden sanık hakkında etkin pişmanlıkla ilgili TCK' nın 192. maddesinin 3. fıkrası uygulanırken yardımın niteliğine göre daha yüksek oranda indirim yapılması gerektiğinin gözetilmemesi,
+3- Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+4- Sanığın adli sicil kaydında bulunan ve tekerrüre esas alınan hırsızlık suçundan verilmiş hükümden sonra 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümlerinin yeniden düzenlenmesi, hırsızlık suçunun uzlaşma kapsamına alınması, 6763 sayılı Kanunun 34. maddesiyle, 5271 sayılı CMK'nın 253. maddesinin 24 ve 25. fıkralarındaki uzlaştırma bürosuna ilişkin düzenleme dikkate alınıp, 5237 sayılı Türk Ceza Kanununun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması, tekerrüre esas alınan ilam ile ilgili 6763 sayılı Kanun ile getirilen yeni düzenleme nedeniyle uzlaştırma işlemi yapılıp yapılmadığı araştırıldıktan sonra sanık hakkında TCK'nın 58. maddesi uyarınca mükerrirlere özgü infaz rejiminin uygulanıp uygulanmayacağının tartışılması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün BOZULMASINA, 24.12.2019 tarihinde oybirliğiyle karar verildi.
