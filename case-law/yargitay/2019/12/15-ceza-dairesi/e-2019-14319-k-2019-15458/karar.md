@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2019/14319 E. , 2019/15458 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : TCK’nın 155/1, 62, 52, 50. maddeleri uyarınca mahkumiyet
+
+Güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, ortağı ve temsilcisi olduğu şirketle müşteki ... Sanayi ve Ticaret Türk A.Ş. arasında 14/06/2012 tarihinde yapılan ariyet sözleşmesi gereği müşteki şirketten satın alacağı dondurmaları satmak için kendisine teslim edilen ve saklama yükümlülüğü altına girdiği derin dondurucunun, müşteki şirket bölge çalışanları tarafından sipariş almak üzere şirkete gidildiğinde yerinde olmadığının tespit edildiği, bu suretle hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia ve değişen suç vasfına göre güveni kötüye kullanma suçundan cezalandırılmasına karar verilen olayda; sanığın iddia konusu eyleminin sübutu halinde, hükümden sonra 24/10/2019 tarih ve 30928 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun’un 26. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. maddeleri gereğince uzlaştırma kapsamında kalan ve TCK'nın 155/2. maddesinde düzenlenen hizmet nedeniyle güveni kötüye kullanma suçunu oluşturacağı gözetilerek, uzlaştırma işlemleri için gereği yapılarak sonucuna göre sanığın hukuki durumunun takdir ve tayini zorunluluğu,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin hükmün BOZULMASINA, aynı Kanun'un 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış hakkının saklı tutulmasına, 24/12/2019 tarihinde oybirliğiyle karar verildi.
