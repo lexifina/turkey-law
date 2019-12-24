@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2018/5763 E. , 2019/8777 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen kararın bozulmasına ilişkin yukarda belirtilen ilamın karar düzeltme yolu ile incelenmesi ... Ağa mirasçıları, Ali Güngördü ve diğerleri tarafından süresinde istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Dosya içeriğine, mahkeme kararında belirtilip, Yargıtay ilamında benimsenen gerektirici sebeplere göre Hukuk Usulü Muhakemeleri Kanunu'nun 440.maddesinde sayılan nedenlerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanun'un 442.maddesi uyarınca 389.10 TL para cezasının karar düzeltme isteğinde bulunanlardan alınmasına, 92,50 TL red harcının karar düzeltme isteğinde bulunan Haci İbiş Ağa mirasçılarından alınmasına, aşağıda yazılı bakiye red karar düzeltme harcının karar düzeltme isteğinde bulunan Ali, Ramazan, Hüseyin Güngördü ve Güncüoğlu İsmail ve Musa'nın bir kısım mirasçılarından alınmasına, 24.12.2019 gününde oybirliği ile karar verildi.
