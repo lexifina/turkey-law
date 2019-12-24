@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2019/13514 E. , 2019/18367 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Şikayetçi borçlunun, taşınmaz ihalesinin feshi istemi ile icra mahkemesine başvurduğu, icra mahkemesince istemin reddi ile para cezasına hükmedildiği, şikayetçinin istinaf yoluna başvurması üzerine Bölge Adliye Mahkemesince istinaf başvurusunun kabulü ile mahkeme kararının kaldırılmasına, davanın kabulü ile ihalenin feshine ve ihale bedelinin %10’u oranında para cezasının davalıdan alınarak hazineye gelir kaydına hükmedildiği, bu karara karşı alacaklı tarafından temyiz yoluna başvurulduğu anlaşılmaktadır.
+İİK'nun 134/2. maddesi uyarınca ihalenin feshi talebinin reddine karar verilmesi halinde, mahkeme şikayetçiyi, feshi istenilen ihale bedelinin yüzde onu oranında para cezasına mahkum eder.
+Somut olayda, bölge adliye mahkemesince ihalenin feshine karar verilmesine rağmen para cezasına hükmedilmesi isabetsiz olup Bölge Adliye Mahkemesi kararının para cezası yönünden bozulması gerekir ise de anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından, bölge adliye mahkemesi kararının düzeltilerek onanması gerekmiştir.
+SONUÇ :Alacaklının temyiz isteminin kısmen kabulü ile ... Bölge Adliye Mahkemesi ... Hukuk Dairesi'nin 15/10/2019 tarih ve 2019/710 E. - 2019/977 K. sayılı kararının, hüküm bölümünün %10 para cezasına ilişkin “2” nolu bendinin tamamen silinerek karar metninden çıkarılmasına kararın düzeltilmiş bu şekliyle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 370/2. maddesi uyarınca ONANMASINA, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, 24/12/2019 gününde oy birliğiyle karar verildi.
