@@ -1,0 +1,9 @@
+16. Ceza Dairesi 2019/6594 E. , 2019/8241 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütü propagandası yapma
+Hüküm : CMK'nın 223/2-a maddesi uyarınca ayrı ayrı beraat
+
+Dosya incelenerek gereği düşünüldü:
+Görüntü inceleme tutanakları, bilirkişi raporları, tespit tutanakları, sanıkların savunmaları ve tüm dosya kapsamına göre; Diyarbakır ili Lice ilçesi Kayacık köyünde yapımı devam eden karakol şantiyesinin 28/06/2013 tarihinde örgüte mensup kişiler tarafından basılarak askerlere ve işçilere ait çadırların yakılması sırasında güvenlik güçlerince yapılan müdahale sonrası 1 kişinin ölümü ve 9 kişinin yaralanması olayını protesto etmek amacıyla, 29/06/2013 günü Barış ve Demokrasi Partisi Antalya İl Teşkilatı organizesinde Antalya ili Muratpaşa ilçesi Elmalı Mahallesi Halkbankası önünde 190 kişiden oluşan grubun toplandıkları, buradan hareket ederek Kazım Özalp Caddesi'ni takip ederek Attalos Heykeli önüne intikal ettikleri, Attalos Heykeli önünde BDP İl Başkanı İhsan NERGİZ tarafından basın açıklaması yapılmasından sonra grubun 5 dakikalık oturma eylemi ve daha sonra çoğunluğu Attalos Heykeli önünden dağılmayarak tekrar Barış ve Demokrasi Partisi Antalya İl Teşkilat binası önüne gelerek dağıldıkları anlaşılmakla, silahlı terör örgütünün propagandasına dönüşen yürüyüş ve basın açıklamalarına katılarak, silahlı terör örgütünün cebir, şiddet veya tehdit içeren yöntemlerini meşru gösterecek veya övecek ya da bu yöntemlere başvurmayı teşvik edecek şekilde slogan atmak suretiyle silahlı terör örgütünün propagandasını yapan sanıkların atılı suçtan mahkumiyetlerine karar verilmesi gerekirken delillerin değerlendirilmesinde yanılgıya düşülerek yazılı şekilde beraatlerine karar verilmesi,
+Kanuna aykırı, o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı BOZULMASINA, 24.12.2019 tarihinde oybirliğiyle karar verildi.
