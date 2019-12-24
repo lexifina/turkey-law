@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2015/13369 E. , 2019/11967 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tefecilik
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Tefecilik suçunda suç tarihinin kazanç elde etmek amacıyla ödünç paranın verildiği tarih, zincirleme suçlarda ise son suçun işlendiği gün olduğu, Dairemizce de benimsenen Ceza Genel Kurulunun 12/05/2015 tarihli ve 2014/4-655 Esas, 2015/152 sayılı Kararında da açıklandığı üzere, değişik zamanlarda birden fazla kişiye kazanç karşılığı ödünç para verilmesi halinde zincirleme tek tefecilik suçunun oluşacağı nazara alındığında; UYAP sisteminde yapılan sorgulamada, sanık hakkında aynı suçtan Adana 2. Asliye Ceza Mahkemesinin 2015/587 Esas, 2019/186 Karar sayılı ilamıyla tefecilik ve 5464 sayılı Kanuna aykırılık suçlarından açılan kamu davasında 5464 sayılı Kanuna aykırılık suçundan mahkumiyetine karar verildiğinin anlaşılması karşısında, anılan davanın akıbetinin araştırılması, derdest ise birleştirilmesi, karara çıkmış ve kesinleşmiş ise onaylı örneğinin getirtilerek incelenmesi sonrasında suç ve iddianame tarihlerine göre eylemler arasında hukuki kesinti oluşup oluşmadığının, zincirleme suç hükümlerinin uygulanıp uygulanmayacağının ve mükerrer dava olup olmadığının saptanması, ayrıca maddi gerçeğin hiçbir kuşkuya yer vermeyecek şekilde ortaya çıkarılması açısından, sanığın, icra müdürlükleri nezdinde alacaklı olduğu takip dosyalarının araştırılıp varsa borçlularının sanıktan faiz karşılığında ödünç para alıp almadıkları hususunda tanık olarak beyanlarına başvurulması ile gerektiğinde vergi incelemesi yaptırılması, tüm deliller birlikte değerlendirilip, sonucuna göre hukuki durumunun takdir ve tayini yerine eksik araştırma ve yetersiz gerekçelerle yazılı şekilde hüküm kurulması,
+Kabule göre de;
+Anayasa Mahkemesinin 08/10/2015 tarihli ve 2014/140 Esas, 2015/85 sayılı iptal Kararının 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe girmiş olması nedeniyle TCK'nın 53/1. maddesiyle ilgili olarak yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321 ve 326/son maddeleri uyarınca hükmün BOZULMASINA 24/12/2019 tarihinde oy birliğiyle karar verildi.
