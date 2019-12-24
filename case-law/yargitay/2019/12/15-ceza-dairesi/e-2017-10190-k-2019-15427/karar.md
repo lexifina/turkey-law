@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/10190 E. , 2019/15427 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜM : TCK'nın 158/1-g, 62, 53, 52. maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık tarafından “www.sahibinden.com” isimli internet sitesine Kemal Doğan sahte ismiyle satılık araç ilanı koyduğu, ilanı gören katılanın ilanda verilen [TELEFON] numaralı telefonu arayarak 07 LV 501 plakalı beyaz renkli Tempra 1995 model aracın satışı hususunda sanıkla anlaşarak 500,00 TL kaporayı sanığın kız arkadaşı Selin Erdil adına kayıtlı hesaba yatırdığı, daha sonra anlaşmaları gereğince Zonguldak iline aracı teslim almak üzere gittiğinde sanığa ulaşamadığı bu şekilde sanığın nitelikli dolandırıcılık suçunu işlediği iddia edilen olayda; sanık savunmaları, katılan ve tanık beyanları, banka yazı ve kayıtları ile dosya kapsamına göre; sanığın üzerine atılı nitelikli dolandırıcılık suçunu işlediğinin sabit olduğu gerekçesine dayanan mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Sanığa yüklenen eylemin, Yargıtay CGK'nın 16/04/2013 tarih ve 2012/15-1407; 2013/140 E. K. sayılı kararında da vurgulandığı üzere; 5237 sayılı TCK'nın 158/1-f maddesinde öngörülen bilişim sistemlerinin araç olarak kullanmak suretiyle dolandırıcılık suçu kapsamında kaldığı gözetilmeden suç vasfında yanılgıya düşmek suretiyle basın ve yayın araçlarının sağladığı kolaylıktan yararlanmak suretiyle dolandırıcılık suçundan hüküm kurularak eksik ceza tayini, aleyhe temyiz bulunmadığından ve ceza sonucunu da değiştirmeyeceğinden tebliğnamedeki bozma yönündeki düşünceye iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın suçun sübut bulmadığına yönelik temyiz itirazının reddiyle hükmün ONANMASINA, 24/12/2019 tarihinde oybirliğiyle karar verildi.
