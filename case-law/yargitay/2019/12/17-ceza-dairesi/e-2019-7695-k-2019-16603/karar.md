@@ -1,0 +1,17 @@
+(Kapatılan)17. Ceza Dairesi 2019/7695 E. , 2019/16603 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanıklar hakkında hırsızlık suçundan verilen hükümler temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+A-Sanık ... hakkında hırsızlık suçundan verilen hükmün temyiz incelemesi neticesinde;
+Sanığın duruşmada verdiği adresine yokluğunda verilen gerekçeli kararın 28.04.2015 tarihinde tebliğ edildiği, sanığın kararı 04.05.2014 tarihinde temyiz ettiği, ön büro havale tarihinin 04.05.2015 olduğu sanığın temyiz talebinin süresinde olduğu belirlenerek yapılan inceleme neticesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+2-Sanıkların birlikte sebebiyet verdikleri yargılama giderlerinden ayrı ayrı, ortak yargılama giderlerinden ise eşit olarak sorumlu tutulmalarına karar verilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...’in temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından TCK'nın 53. maddesinin uygulanmasına ilişkin bölümlerin çıkarılarak yerine "T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının uygulanmasına" cümlesinin eklenmesi ve hüküm fıkrasından "Mahkememizce yapılan 150,00 TL bilirkişi ücreti, 18,00 TL 2 davetiye gideri, 7,65 TL posta gideri olmak üzere toplam 175,65 TL nin sanıklardan eşit oranda tahsiline," cümlesinin çıkarılarak yerine "Sanıkların birlikte sebebiyet verdikleri yargılama giderlerinden ayrı ayrı, ortak yargılama giderlerinden ise eşit olarak sorumlu tutulmalarına" cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+B-Sanık ... hakkında hırsızlık suçundan verilen hükmün temyiz incelemesi neticesinde;
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 15.11.2018 tarih, 2018/339 Esas ve 2018/536 Karar sayılı kararında açıklandığı üzere; karar tarihinde, başka suçlardan Maltepe 3 Nolu L Tipi Kapalı Ceza İnfaz Kurumunda hükümlü olan ve duruşmalardan vareste tutulmaya dair bir talebi de bulunmayan sanığın kısa kararın okunduğu oturuma getirtilmeyerek savunma haklarının kısıtlanması suretiyle 5271 sayılı CMK'nın 196. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanık ...’ın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 24.12.2019 tarihinde oy birliğiyle karar verildi.
