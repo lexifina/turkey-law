@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2019/2468 E. , 2019/15623 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma, hakaret
+HÜKÜM : Mahkumiyet, beraat
+
+Gereği görüşülüp düşünüldü:
+Sanık hakkında Antalya 11. Asliye Ceza Mahkemesinin 06.11.2013 tarih, 2012/982 esas, 2013/707 karar sayılı kararı ile hakaret suçundan 75 gün adli para cezası ve hükmün açıklanmasını geri bırakılması kararı ile kişiyi hürriyetinden yoksun kılma suçundan mahkumiyet kararı verildiği, sanık müdafinin itirazı üzerine hükmün açıklanmasının geri bırakılması kararının Antalya 6. Ağır Ceza Mahkemesinin 2014/53 değişik iş sayılı kararı ile beraat kararı verilmesi gerekçesiyle ortadan kaldırıldığı,bunun üzerine hakaret suçuna ilişkin olarak mahkemece dosyanın yeni bir esasa kaydı yapılarak aynı mahkemenin 2014/66 esas, 2014/152 karar sayılı 17.03.2014 tarihli kararı ile hakaret suçundan sanığın beraatine karar verildiği, UYAP sistemi üzerinden yapılan kontrolde, Antalya 11. Asliye Ceza Mahkemesinin 06.11.2013 tarih, 2012/982 esas, 2013/707 karar sayılı dosyasının kişiyi hürriyetinden yoksun kılma suçundan verilen hükmün sanık müdafi tarafından temyizi üzerine 21.02.2014 tarihli dosya gönderme formu ile Yargıtay Cumhuriyet Başsavcılığına gönderilmiş olduğu ve Dairemizin 2019/3646 esas sırasında incelemede olduğu, incelemeye konu dosyanın ise 16.06.2014 tarihli dosya gönderme formu ile birlikte Antalya 11. Asliye Ceza Mahkemesinin 2014/66 esas, 2014/152 karar sayılı hakaret suçundan verilen beraat hükmüne ilişkin olarak temyiz incelemesine gönderilmiş olduğu belirlenerek hakaret suçundan verilen hüküm ile sınırlı olarak inceleme yapılmıştır.
+Mahkemece kanıtlar değerlendirilip gerektirici nedenleri açıklanmak suretiyle verilen beraat kararı usul ve yasaya uygun bulunduğundan katılan vekilinin suçun sabit olduğuna yönelik yerinde görülmeyen temyiz itirazının reddiyle hükmün ONANMASINA, 24.12. 2019 gününde oybirliğiyle karar verildi.
