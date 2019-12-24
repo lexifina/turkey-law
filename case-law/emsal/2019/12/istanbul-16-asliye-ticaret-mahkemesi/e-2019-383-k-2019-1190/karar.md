@@ -1,0 +1,39 @@
+T.C.
+İSTANBUL
+16. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2019/383 Esas
+KARAR NO : 2019/1190
+DAVA : İtirazın İptali
+DAVA TARİHİ : 20/11/2015
+KARAR TARİHİ : 24/12/2019
+GEREKÇELİ KARAR TARİHİ : 14/01/2020
+
+Mahkememizde görülmekte olan İtirazın İptali davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; müvekkilinin kaporta boya dükkanına sahip bir esnaf olduğunu, davalıya ait ... plakalı kazalı aracı tamir ederek davalıya teslim edildiğini, yapılan işe karşılık icra takibine konu 28/08/2015 tarih ... numaralı 4.530,02TL tutarındaki faturayı düzenlediğini, davalının sigorta şirketine yaptığı hasar bildiriminin olumsuz sonuçlandığını ve sigortanın ödeme yapmadığını, sigorta tahkim komisyonuna başvuru yapacağını bu sebeple tamir ücretini başvuru neticesinde kadar yapamayacağı beyan ederek imtina ettiğini, borcunu ödememesi üzerine araç tamir ücretinin tahisili için ... İcra Müdürlüğünün ... esas sayılı dosyası ile ilamsız icra takibi başlatıldığını, davalının icra takibine itiraze ederek takibi durdurduğunu beyanla davanın kabulü ile itirazın iptaline, takibin devamına, takip konusu alacağın %20sinden az olmamak üzere tazminata hükmedilmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili cevap dilekçesinde özetle; görevli mahkeme ticaret mahkemesi olduğundan öncelikle görevsizlik kararı verilmesini, davacının iddia ettiği gibi bir tamirin söz konusu olmadığı, yedek parça değişimi yapılmadığı, faturanın müvekkile teslim edilmediği ve hasarın yüksek tespit edilmesi nedeniyle sigorta şirketi tarafından ödeme yapılmadığını beyanla davanın esastan reddini talep etmiştir.
+TAHKİKAT, DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE;
+Mahkememizce celp edilen ... İcra Müdürlüğü'nün ... takip sayılı icra dosyasının yapılan tetkikinde; takibin davacı tarafça davalı aleyhine 4.530,02 TL fatura alacağının ticari temerrüt faizi ile birlikte tahsili için yapılan ilamsız icra takibinden ibaret bulunup davalının vekili marifetiyle yasal süre içerisinde sunduğu itiraz dilekçesi ile; ödeme emrine, borca, ferilerine itiraz ettiği, takibin durduğu ve davanın yasal süre içerisinde açıldığı anlaşılmıştır.
+Bilirkişi ... tarafından düzenlenen 05/02/2018 tarihli bilirkişi raporunda; "davaya konu ... plakalı araç hasarının, dosyadaki ve tarafımca elde edilen verilerin ışığında teknik olarak değerlendirilmesi sonucu; değişimi/onarımı gerekli parçaların tespiti ile hasar tarihi itibariyle parça fiyatları onarım işçilikleri dikkate alınarak KDV dahil 4.152,60 TL hasar maliyeti oluşacağı tespit görüş ve kanaatim saygı ile takdirlerinize arz olunur. " şeklinde rapor yazmıştır.
+Dava; faturaya dayalı olarak başlatılan icra takibine yapılan itirazın iptali davasıdır.
+Davacı tarafça "... plakalı araç kaporta ve boya yedek parça işçilik" açıklaması ile 4.530,02 TL tutarlı faturanın davalı yana keşide edildiği, ... plakalı aracın tescil kaydında davalı ... üzerine kayıtlı olduğu, eldeki davanın bu fatura bedelinin ödenmediğinden bahisle açıldığı anlaşılmıştır.
+Davalı yan, faturaya konu işin yapıldığı tamamen reddetmeyip, yedek parça değişimi yapılmadığını yalnızca kaportanın kusurlu olarak düzeltildiğini, far, ön tampon ve panjurun değiştirildiğini ve iki parça boya yapıldığını, işçilikle birlikte faturanın 960 TL tutması gerektiğini ileri sürerek fatura bedelinin fazla olduğunu beyan etmiştir.
+Davacının araca yönelik onarımı dava dışı sigorta şirketinin hasar dosyası kapsamında alınan ekspertiz raporunda esas alınmış olup, sigorta eksperi ... tarafından düzenlenen 10/07/2015 tarihli ekspertiz raporunda; ... Otomotiv'e gidilerek aracın ekspertiz çalışmalarının yapıldığı söylenerek aracın ön kaput, ön tampon, ön panel ve mekanik kısımlarının hasarlı olduğunun tespit edildiği görülmüştür. Raporda tamirhane olarak davacının servisinin adı geçmekle, davalı beyanının aksine araçta değişimi gereken parçaların olduğu tespit edilmiştir. Mahkememizce denetlenmekle, gerekçeli ve ayrıntılı yazılmakla itibar edilir bulunan bilirkişi raporunda tespit edildiği üzere, aracın onarımı nedeniyle hasar maliyetinin 4.142,60 TL olduğu, davacı faturası kısmen fazla düzenlenmiş olup farkın nedeninin parça alış faturasının KDV dahil olduğu gözetilmeden bu tutara ikinci kez KDV yansıtılmasından dolayı olduğu, faturada yer alan tüm parçaların teknik olarak değişmesinin gerektiği, orijinal parça fiyatları esas alındığında 6.552,76 TL KDV hariç parça tutarına ulaşılacağı halde araç eskiden ticari taksi olarak kullanıldığından yan sanayi parçaları kullanılarak onarımının uygun maliyetle iki bin TL altı bedele tamamlandığı, bu nedenle davalının hasarın yüksek tespit edildiği savunmasının yerinde olmadığı, dava dışı sigorta şirketince davalıya ödeme yapılmamasının aracın kısa dönem kiralamalarda kullanılması nedeniyle teminat dışı kalmasından kaynaklandığı, davalının ileri sürdüğü üzere hasarın faturada yüksek tespit edildiği gerekçesi ile sigorta şirketinin ödemeden imtina etmediği anlaşılmakla; celp edilen hasar dosyası kapsamında alınan ekspertiz raporu ve mahkememiz dosyası kapsamında konusunda uzman bilirkişi tarafından hazırlanan raporda tespit edildiği üzere davacının davalıya ait aracı onarmakla tamir faturasına konu hizmeti verdiği, nitekim davalının davacı servisinde aracın onarıldığına dair bir itirazı olmayıp fatura konusu bazı şeylerin yapılmadığından bahisle fatura bedeline yönelik itirazının mevcut olduğu, KDV'nin iki kez yansıtılması nedeniyle fatura bedelinin davacı yanca kısmen fazla düzenlendiği anlaşıldığından davacı alacağının 4.152,60 TL üzerinden kabulünün gerektiği sonuç ve kanaatine varılmakla; taraflar tacir olduğundan alacağa avans faizi işletilmesine, alacak faturaya dayalı olup davalı tarafça da belirlenebilir ve likit olduğundan, takibe haksız itiraz nedeniyle alacağına geç kavuşan davacı lehine %20 icra inkar tazminatına hükmedilmesine dair aşağıdaki şekilde karar vermek gerekmiştir.
+H Ü K Ü M : Gerekçesi açıklandığı üzere;
+1-Davanın KISMEN KABULÜ İLE,
+... İcra Müdürlüğünün ... esas sayılı takip dosyasında, takip tarihi itibari ile davacının davalıdan 4.152,60 TL alacaklı olduğunun tespiti ile bu miktara vaki itirazın iptali asıl alacak 4.152,60 TL'ye takip tarihinden itibaren yıllık % 10,50 oranını geçmemek üzere değişen oranlarda avans faizi uygulanmak sureti ile takibin diğer kayıt ve şartlarla aynen devamına, fazlaya ilişkin talebin reddine,
+2- Alacağın % 20'si oranındaki 830,52 TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine,
+3-Alınması gerekli 283,66 TL karar harcından davacının peşin yatırdığı 77,37 TL'nin mahsubu ile 206,29 TL ilam harcının davalıdan tahsili ile Hazineye irat kaydına,
+4-Davacı tarafından yatırılan 77,37 TL peşin, 27,70 başvurma harcı olmak üzere toplam 105,07 TL harcın davalıdan tahsili ile davacıya verilmesine,
+5-Davacı kendisine vekille temsil ettirdiğinden, karar tarihinden yürürlükte bulunan A.A.Ü.T. göre davanın kabul kısmı üzerinden hesaplanan 2.725,00 TL vekalet ücretinin davalıdan tahsili ile davacıya verilmesine,
+6-Davalı kendisini vekille temsil ettirdiğinden, karar tarihinden yürürlükte bulunan A.A.Ü.T. göre davanın red oranı üzerinden hesaplanan 377,42 TL vekalet ücretinin davacıdan tahsili ile davalıya verilmesine,
+7-Davacı tarafından yapılan 450,00 bilirkişi ücreti, 629,00 tebligat vs.posta masrafı olmak üzere toplam 1.079,00 TL yargılama giderinin ret ve kabul oranına göre hesap edilen 980,10 TL'sinin davalıdan alınarak davacıya verilmesine,
+8-Davacı tarafından yatırılan gider avansından kullanılmayan kısmın karar kesinleştiğinde davacı tarafa iadesine,
+Dair, davacı vekilinin yüzüne karşı, gerekçeli kararın tebliğinden itibaren iki hafta içerisinde mahkememize ya da mahkememize gönderilmek üzere istinaf dilekçesi sunulmak suretiyle İstanbul Bölge Adliye Mahkemesi nezdinde istinaf kanun yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı. 24/12/2019
+
+Katip ...
+E-imza
+
+Hakim ...
+E-imza
