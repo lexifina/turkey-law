@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2018/540 E. , 2019/10042 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1- Sanığın, katılanın kimlik bilgileri ile kendi fotoğrafını yapıştırarak aldığı nüfus cüzdanı talep belgesi ile nüfus müdürlüğünden nüfus cüzdanı çıkarttırıp HSCB Bankasına başvurup kredi kartı sözleşmesi imzaladığı, bankaca düzenlenen kredi kartını alarak değişik tarihlerde kullandığı iddia edilen olayda; nüfus cüzdanı talep belgesi ile sahte nüfus cüzdanı çıkartma eylemi yönünden ayırma kararı verilerek Aydın Cumhuriyet Başsavcılığı'na gönderildiği ve Aydın 3. Asliye Ceza Mahkemesinde dava açıldığı, söz konusu belgeler kullanılarak adı geçen bankada kredi kartı sözleşmesi düzenletmek ve kredi kartı çıkartıp kullanmak şeklinde gerçekleşen eylemlerin ise kül halinde TCK’nin 245/2,3. maddesinde düzenlenen “Banka veya kredi kartlarının kötüye kullanılması” suçu kapsamında kaldığı gözetilmeden, adı geçen bu belgeler ve eylemler nedeniyle ayrıca resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından kamu davaları açıldığı görülmüş ise de; dolandırıcılık suçu yönünden hükmün açıklanmasının geri bırakılması kararı verildiği anlaşılmakla; aynı eylem ikiye bölünerek hem resmi belgede sahtecilik suçu hem de nitelikli dolandırıcılık suçundan dava açıldığı nazara alındığında, tek hüküm kurulması gerektiği gözetilmeden ayrıca dava konusu yapılmayan sahte nüfus cüzdanı talep belgesi ve nüfus cüzdanı nedeniyle zincirleme şekilde resmi belgede sahtecilik suçundan mahkumiyet hükmü kurulması,
+2- Suça konu belgelerin akıbeti hakkında karar verilmemiş olması,
+Yasaya aykırı, sanık müdafinin temyiz talepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ceza miktarı yönünden kazanılmış hakkının saklı tutulmasına, 24/12/2019 tarihinde oy birliği ile karar verildi.
