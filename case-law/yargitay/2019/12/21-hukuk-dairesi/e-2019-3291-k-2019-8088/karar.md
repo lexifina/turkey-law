@@ -1,0 +1,8 @@
+21. Hukuk Dairesi 2019/3291 E. , 2019/8088 K.
+
+"İçtihat Metni"MAHKEMESİ: Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+TÜRK MİLLETİ ADINA
+
+Davacı,14/03/2008 tarihinden itibaren Tarım Bağ-Kur sigortalısı olduğunun tespitine, bu tarihten itibaren primlerin hesap edilerek ödemeye devam etmesinin sağlanmasına karar verilmesini istemiştir.İlk Derece Mahkemesince davanın reddine karar verilmesi üzerine davacı vekilince istinaf kanun yoluna başvurulmuştur.Bölge Adliye Mahkemesince, davacı vekilinin istinaf başvurusunun reddine karar verilmiştir.Bölge Adliye Mahkemesi kararının, davacı vekilince temyiz edilmesi üzerine Dairemizin 11/12/2018 tarih ve 2017/5023Esas 2018/9192 Karar sayılı ilamıyla bozulmakla, Bölge Adliye Mahkemesince bozmaya uyarak yapılan yargılama sonucunda davanın reddine karar verilmiştir.Bölge Adliye Mahkemesi kararının, davacı ve davalı Kurum vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+K A R A R
+Dosyadaki yazılara, hükmün uyulan önceki Yargıtay bozma ilamına uygun biçimde verilmiş olmasına, bozma ile kesinleşen ve karşı taraf yararına kazanılmış hak durumunu oluşturan yönlerin yeniden incelenmesine hukukça ve yasaca cevaz bulunmamasına göre, davacı ve davalı Kurum vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, dosyanın ilk derece Mahkemesine gönderilmesine,fazla alınan temyiz harcının istek halinde temyiz edenlerden davacıya iadesine 24/12/2019 gününde oybirliğiyle karar verildi.
