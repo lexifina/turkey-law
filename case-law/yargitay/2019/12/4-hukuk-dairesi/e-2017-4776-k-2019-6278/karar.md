@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2017/4776 E. , 2019/6278 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : ... Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalılar ... ve diğerleri aleyhine 02/10/2013 gününde verilen dilekçe ile haksız eylem nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 09/03/2017 günlü karara karşı davacı tarafın istinaf başvurusu üzerine yapılan incelemede; istinaf başvurusunun HMK'nun 353/1-b.1 maddesi gereğince esastan reddine dair ... Bölge Adliye Mahkemesi 4. Hukuk Dairesince verilen 22/09/2017 günlü kararın Yargıtayca duruşmalı olarak incelenmesi davacı tarafından süresi içinde istenilmekle daha önceden belirlenen 24/12/2019 duruşma günü için yapılan tebligat üzerine taraflardan kimsenin gelmediği görüldü, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Davacı dava dilekçesi ile davalı ... aleyhine de dava açmış olduğu halde adı geçen davalının karar başlığında gösterilmemesi doğru değil ise de, bu yanlışlığın maddi hatadan kaynaklandığı ve mahallinde düzeltilebileceği değerlendirilmekle bozma sebebi yapılmamıştır.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş ve verilen kararda bir isabetsizlik görülmemiş olmasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK 370/1. maddesi gereğince ONANMASINA, HMK 302/5 ve 373. maddeleri uyarınca dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesi Hukuk Dairesine gönderilmesine, ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 24/12/2019 gününde kesin olarak oy birliğiyle karar verildi.
+.
