@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/205 E. , 2019/10025 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel Belgede Sahtecilik
+HÜKÜM : Mahkumiyet
+
+Suç tarihinde ... Konut Yapı Kooperatifi yönetim kurulu başkanı olarak görev yapan sanık ...’ın, kooperatifin olağan genel kurul toplantısında oy kullanmaları için katılanların bilgisi ve rızası dışında oluşturulan sahte vekaletnameler ile aralarında sanık ...’nun da bulunduğu ve haklarında hükmün açıklanmasının geri bırakılması kararı verilen kooperatif üyesi diğer sanıklara oy kullandırtarak hazirun cetvelini imzallattığı iddiasıyla özel belgede sahtecilik suçundan açılan kamu davasında; sanıkların eyleminin sübutu halinde, 1163 sayılı Kooperatifler Kanunu‘nun 62/son. maddesinde öngörülen, kooperatif yönetim kurulu üyeleri ile memurlarının kooperatifin para ve malları ile evrak ve belgeleri üzerinde işledikleri suçlar nedeniyle kamu görevlisi gibi cezalandırılacaklarına dair hüküm karşısında; 5237 sayılı TCK'nin 204/2. maddesinde yazılı “kamu görevlisinin resmi belgede sahteciliği" suçunu oluşturup oluşturmayacağına ilişkin delillerin takdirinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hükümler kurulması,
+Yasaya aykırı, sanıklar müdafilerinin temyiz talepleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, sanıkların kazanılmış haklarının saklı tutulmasına, 24.12.2019 tarihinde oy birliğiyle karar verildi.
