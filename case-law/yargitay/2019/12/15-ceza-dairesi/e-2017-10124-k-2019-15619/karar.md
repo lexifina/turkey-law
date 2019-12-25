@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/10124 E. , 2019/15619 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık suçundan sanıkların beraatine ilişkin hükümler katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan şirket adına kayıtlı ... plaka sayılı aracın geçirdiği kaza sonrası pert işlemi yapılmasından sonra sanıklardan ... tarafından bu haliyle galeriden satın alınarak ... plakaya tescil ettirilerek bir süre kullanıldığı, daha sonra devredildiği, devralan kişi tarafından da temyiz dışı sanık ...’e satıldığı, bahse konu araç üzerinde unutulan taşıt tanıma sistemini kullanarak sanıklardan ... ve...’in yetkilisi oldukları petrol istasyonlarından mazot alınıp satıldığı, bu şekilde sanıkların fikir ve eylem birliği içinde hareket ederek, üzerlerine atılı suçu işledikleri iddia edilen olayda; temyiz dışı sanık ...'in araç üzerinde unutulan taşıt tanıma sistemini kullanarak petrol istasyonlarından mazot alıp sattığı yönündeki ikrarı, diğer sanıklar ..., ... ve...'in bilerek ve isteyerek Mehmet'in eylemine iştirak ettiklerine dair delil elde edilemediği, ...’ın ruhsat sahibi olup aracı devrettiği, ... ve...'in istasyon yetkilisi olup mazot alım satımının pompacılar aracılığı ile gerçekleştiği, Bilgin ve ...'ın eylemlerinin ancak sözleşmeye aykırılık şeklinde hukuki uyuşmazlık konusu olabileceği kabulü ile dolandırıcılık suçunun unsurlarının oluşmadığı gerekçesiyle verilen beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin beraat eden sanıklar yönünden de suçun subut bulduğuna yönelik temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 25/12/2019 tarihinde oybirliğiyle karar verildi.
