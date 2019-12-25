@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/29597 E. , 2019/15627 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Dolandırıcılık suçundan sanığın beraatine ilişkin hüküm katılan tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanığın, oto kiralama işiyle uğraştığı, başkaları adına otomobil alıp bunları kiraya verebileceği hususunda çevresindeki kişilere haber saldığı, katılanın, oğlunun arkadaşı vasıtasıyla sanığın işyerine geldiği, yapılan görüşmede sanığın katılan adına 18.000 TL'ye bir otomobil satın alıp bunu 1.500 TL'ye kiraya verebileceği hususunda katılanı ikna ettiği, bilahare katılanın sanığın banka hesabına istemiş olduğu 18.000 TL parayı havale ettiği, sanığın inandırıcılığını arttırmak için katılana aracı satın aldığını şu an geçici plaka takılı bulunduğunu, ruhsatının kısa bir süre içerisinde teslim edileceğini söyleyip bu araç için sözde kira sözleşmesi hazırladığı ancak böyle bir aracın alınmadığı gibi sanığın, vaadettiği kira parasını ödemediği ve katılandan aldığı parayı vermediği, bu şekilde üzerine atılı suçu işlediği iddia olunan olayda; gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından, sanığın 19/11/2013 tarihli duruşmadaki, aracın tekrar ... Otomotiv isimli işyerine satıldığı ve parasının doğrudan sanık tarafından alındığı yönündeki savunması doğrultusunda adı geçen işyeri yetkilileri dinlenerek ve katılanın oğlunun beyanı alınarak sanığın hukuki durumunun tayin ve takdiri gerekirken eksik inceleme ile yazılı şekilde beraat hükmü verilmesi,
+Kanuna aykırı olup, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 25/12/2019 tarihinde oybirliğiyle karar verildi.
