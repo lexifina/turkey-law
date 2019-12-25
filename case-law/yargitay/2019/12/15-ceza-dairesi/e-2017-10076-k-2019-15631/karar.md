@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/10076 E. , 2019/15631 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık, sahtecilik suçlarından sanığın beraatine ilişkin hükümler O yer Cumhuriyet savcısı ve katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan sıfatını alabilecek şekilde suçtan zarar gören ve Serik Asliye Ceza Mahkemesi’nce alınan 17/06/2013 tarihli ifadesinde katılma talebinde bulunan ancak katılma talebi konusunda bir karar verilmeyen müşteki ...’ün, CMK'nın 260. maddesi uyarınca kurulan hükmü temyiz ve kamu davasına katılma hakkı bulunduğunun anlaşılması karşısında, CMK'nın 237/2, 238. maddeleri uyarınca katılan olarak davaya kabulüne karar verilerek yapılan incelemede;
+Sanığın, bir şekilde ele geçirdiği, katılan ...'a ait olup çalınmış olan Eurobank Tekfen nezdinde bulunan hesaptan verilen H-5202480 numaralı ve 20.000,00 TL bedelli çeki, sahte olarak düzenlenmiş olarak katılan ...'ten aldığı sebze bedeli olarak ve kısmen de önceki borcuna karşılık ciro etmeksizin verdiği, bu şekilde üzerine atılı suçları işlediği iddia olunan olayda; gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından, katılanın aşamalarda değişmeyen beyanları, sahte çekin iğfal kabiliyeti bulunması, sanığın katılan ile aralarında ticari ilişki bulunduğunu ve değişik zamanlarda çek alıp verdiklerini kabul etmesi karşısında, katılanın çekin kendisine sanık tarafından verildiğine ilişkin gösterdiği tanıkların dinlenmelerinden sonra sanığın hukuki durumunun tayin ve takdiri gerekirken eksik inceleme ile yazılı şekilde beraat hükmü verilmesi,
+Kanuna aykırı olup, O yer Cumhuriyet savcısı ve katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 25/12/2019 tarihinde oybirliğiyle karar verildi.
