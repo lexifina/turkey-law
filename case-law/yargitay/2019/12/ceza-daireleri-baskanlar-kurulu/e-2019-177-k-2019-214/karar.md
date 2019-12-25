@@ -1,0 +1,23 @@
+Ceza Daireleri Başkanlar Kurulu 2019/177 E. , 2019/214 K.
+
+"İçtihat Metni"Yargıtay Daireleri : 4 ve 18. Ceza
+Mahkemesi :Sulh Ceza
+Sayısı : 3321-1160
+
+Sanıklar ... ve ... hakkında hakaret ve tehdit suçlarından açılan kamu davasında yapılan yargılama sonucunda İstanbul (Kapatılan) 18. Sulh Ceza Mahkemesince 16.05.2013 tarih ve 3321-1160 sayı ile sanıkların aynı suçlardan mahkûmiyetlerine karar verilmiştir.
+Hükümlerin sanıklar tarafından temyiz edilmesi üzerine dosyayı inceleyen Yargıtay 4. Ceza Dairesince 13.06.2017 tarih ve 44086-17524 sayı ile;
+"2297 sayılı Yargıtay Yasasının 14. maddesinde 'Ceza Dairelerinin görevlerinin tayininde iddianamedeki niteleme esas alınır. Muhtelif suçlara ait davaların en ağırını incelemeye yetkili daire görevlidir.' hükmü yer almaktadır. Yasa, sevk maddelerine değil, iddianamedeki tavsife ağırlık tanınmıştır. Bu nedenle Ceza Dairelerinin görevinde Ceza Daireleri Başkanlar Kurulunun yerleşik kararlarında da belirtildiği üzere suçu niteleme esas alınmalıdır. Sanıklar hakkında avukatlık görevini yapan katılana karşı görevinden dolayı hakaret ve tehdit suçlarından dava açılmış, Mahkeme de bu tavsife uygun olarak sanıklar hakkında mahkumiyet kararı vermiştir. Bu itibarla iddianamedeki anlatıma, Yargıtay Kanununun 14. maddesine, Yargıtay Büyük Genel Kurulunun kararına ve temyizin kapsamına göre, işin incelenmesi Yüksek 18. Ceza Dairesinin görevine girdiği" ,
+Dosyanın gönderildiği Yargıtay 18. Ceza Dairesince de 26.06.2019 tarih ve 5461-11240 sayı ile;
+"Tebliğname tarihine, temyizin kapsamına, 6572 sayılı Kanun’un 27. maddesi ile değişik Yargıtay Kanunu’nun geçici 14. maddesi uyarınca oluşturulan Birinci Başkanlık Kurulu’nun hazırlamış olduğu işbölümü kararına göre, işin incelenmesi Yüksek 4. Ceza Dairesi’nin görevine girdiği"
+Gerekçesiyle karşılıklı görevsizlik kararları verilmiştir.
+Oluşan olumsuz görev uyuşmazlığının çözümlenmesi için Yargıtay Birinci Başkanlığına gönderilen dosya, Ceza Daireleri Başkanlar Kurulunca değerlendirilmiş ve açıklanan gerekçe ile karara bağlanmıştır.
+CEZA DAİRELERİ BAŞKANLAR KURULU KARARI
+Yargıtay 4 ve 18. Ceza Daireleri arasında oluşan ve çözümlenmesi gereken uyuşmazlık; temyiz incelemesinin hangi Özel Dairece yapılması gerektiğinin belirlenmesine ilişkindir.
+2797 sayılı Yargıtay Kanunu'nun 28.06.2014 tarihli ve 6545 sayılı Kanun'la değişik, Ceza Dairelerinin görevlerini düzenleyen, 14. maddesinin 3. fıkrasının (a) bendinde; "Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır", (b) bendinde de; "Çeşitli suçlara ait davalarda suçların en ağırını incelemeye yetkili olan daire görevlidir" hükmüne yer verilmiştir.
+Yargıtay Ceza Daireleri Başkanlar Kurulunun istikrarlı kararlarıyla sürdürülen uygulamaya göre, temyiz incelemesine konu olan suçların yaptırım miktarlarında suç tarihinden sonra tebliğname tarihine kadar yapılan değişiklikler dikkate alınmalı ve tebliğname tarihindeki yaptırım miktarları göz önünde bulundurularak görevli ceza dairesi belirlenmeli, çeşitli suçlara ilişkin açılan davalardan en ağırı belirlenirken de suçun temel şekline göre hapis cezasının üst sınırı daha fazla olan suça ilişkin dava daha ağır olarak kabul edilip üst sınırların eşit olması hâlinde alt sınırı daha fazla hapsi gerektiren suça ilişkin davanın daha ağır olduğu sonucuna varılmalıdır. Hapis cezası ile birlikte öngörülen adlî para cezaları ise her iki suça ilişkin hapis cezalarının alt ve üst sınırlarının eşit olması hâlinde nazara alınmalıdır.
+İncelemeye konu dosyada tebliğname tarihinin 23.10.2014 olduğu, mahkûmiyet kararındaki nitelendirmeye ve tebliğname tarihindeki yaptırım miktarlarına göre temyiz incelemesine konu olan suçlardan tehdit suçunun müeyyidesi, hakaret suçuna göre fazla olduğundan, bu hükümleri temyizen inceleme görevi 2797 sayılı Yargıtay Kanunu'nun 14. maddesine dayalı olarak hazırlanan iş bölümü kararı uyarınca tehdit suçuna ilişkin temyiz davalarına bakmakla yetkili ve görevli Yargıtay 4. Ceza Dairesine aittir.
+Bu itibarla, Yargıtay 18. Ceza Dairesinin görevsizlik kararı isabetli olduğundan, Yargıtay 4. Ceza Dairesinin görevsizlik kararının kaldırılmasına ve dosyanın temyiz incelemesi yapılmak üzere anılan Daireye gönderilmesine karar verilmelidir.
+SONUÇ:
+Açıklanan nedenlerle;
+1- Yargıtay 4. Ceza Dairesinin 13.06.2017 tarihli ve 44086-17524 sayılı görevsizlik kararının KALDIRILMASINA,
+2- Dosyanın, temyiz incelemesi yapılması için Yargıtay 4. Ceza Dairesine GÖNDERİLMESİNE, 25.12.2019 tarihinde yapılan müzakerede oy birliğiyle karar verildi.
