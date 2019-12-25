@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/30300 E. , 2019/15626 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm katılanlar vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanığın galerici olduğu, katılanların 28/10/2011 tarihinde satış sözleşmesi ile ... plaka sayılı aracı sanıktan satın aldıkları, aracın 02/01/2012 tarihinde trafik görevlileri tarafından trafikten men edilerek yeddiemin otoparkına çekildiği, eksikliklerin giderilmesinden sonra aracın yeddiemin oto parkından ruhsat sahibi tarafından çıkarılabilmesi nedeniyle katılanların sanıktan vekaletname verilmesi ya da aracın teslim alınması için yardım talebinde bulundukları, sanığın katılandan alacağı olduğu gerekçesiyle ... plaka sayılı aracı yeddiemin oto parkından aldıktan sonra katılana teslim etmediği, bu şekilde üzerine atılı suçu işlediği iddia olunan olayda; gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından, aracın yeddiemin otoparkından kim tarafından ve ne şekilde teslim alındığının sorularak sanık tarafından teslim alınmış ise kayıt malikine teslim edilip edilmediği konusunda gerekirse kayıt malikinin tanık sıfatıyla beyanının alınması, aracın satışının yapılıp yapılmadığının trafik tescilden sorulması, aracın katılanlara devri yapılmamış ise katılanlar tarafından yapılan ödemeler ile verilen senetlerin iade edilip edilmediği araştırılarak sanığın hukuki durumunun tayin ve takdiri gerekirken eksik inceleme ile yazılı şekilde beraat hükmü verilmesi,
+Kanuna aykırı olup, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 25/12/2019 tarihinde oybirliğiyle karar verildi.
