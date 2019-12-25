@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/1071 E. , 2019/12268 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 13.166,84 TL maddi ve 26.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+05/08/2017 tarihli ve 30145 Mükerrer sayılı Resmi Gazete'de yayımlanan 7035 sayılı Kanunun 21. maddesi ile değişik 5271 sayılı CMK'nın 291. maddesinin 1. fıkrasındaki 15 günlük sürenin istinaf mahkemelerine ilişkin temyiz süresini düzenlediği, daha önce Yargıtay incelemesinden geçen dosyalara ilişkin temyiz süresinin 5320 sayılı Kanunun 8. maddesi uyarınca uygulanmakta olan 1412 sayılı CMUK'un 310. maddesine göre 1 hafta olduğu gözetilmeksizin, hüküm fıkrasında temyiz süresinin "15 gün" olarak belirlenmesi suretiyle tarafların yanıltıldığı anlaşıldığından, davacı vekilinin yüzüne karşı verilen hükme yönelik 04/06/2018 tarihli temyiz isteminin ve davalı vekilinin yokluğunda verilip 13/06/2018 tarihinde tebliğ edilen hükme yönelik 25/06/2018 tarihli temyiz isteminin süresinde olduğu kabul edilerek yapılan incelemede;
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin, davanın reddine karar verilmesi gerektiğine, koşulları oluşmadığı halde davacı lehine tazminata hükmolunduğuna, tazminat miktarına, maddi zararın ispatlanmadığına, vekalet ücretine ve sair nedenlere, davacı vekilinin, manevi tazminat miktarına ilişkin temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 25/12/2019 tarihinde oybirliğiyle karar verildi.
