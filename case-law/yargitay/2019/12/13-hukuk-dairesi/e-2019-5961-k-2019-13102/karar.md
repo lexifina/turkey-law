@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2019/5961 E. , 2019/13102 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+
+Davacı, Adıyaman İl ... Müdürlüğüne bağlı ambulansın, 19.02.2013 tarihinde davalının işlettiği akaryakıt istasyonundan yakıt alındıktan sonra arızalandığını, arızanın ayıplı akaryakıttan kaynaklandığını ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla aracın tamiri için ödenen 6.001,02 TL’nin davalıdan tahsilini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Davanın açıldığı tarihte yürürlükte olan 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek ya da tüzel kişiyi, Hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyeti sağlayıcı; Kamu tüzel kişileri de dahi olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye hizmet sunan gerçek veya tüzel kişileri ifade eder şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı Yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir. Somut olayda davacı, kamu tüzel kişisi olması nedeni ile kanunda belirtilen tüketici vasfına sahip değildir. Hal böyle olunca, davanın 4077 sayılı Tüketicinin Korunması Hakkında Kanunun kapsamına girmediğinin kabulü gerekir. Öyle olunca, davanın tüketici mahkemesinde görülmesi doğru olmayıp, tarafların sıfatına ve aradaki ilişkiye göre genel mahkemede görülmelidir. Görev kamu düzeninden olup, yargılamanın her safhasında ileri sürülebileceği gibi mahkemece resen de gözetilmesi gerekir. Mahkemece, genel mahkeme sıfatıyla davanın görülmesi gerekirken, Tüketici Mahkemesi sıfatıyla yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre, davalının temyiz itirazlarının bu aşamada incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenle temyiz olunan kararın BOZULMASINA, (2) nolu bentte açıklanan nedenlerle davalının temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 25/12/2019 gününde oybirliğiyle karar verildi.
