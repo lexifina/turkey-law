@@ -1,0 +1,17 @@
+17. Hukuk Dairesi 2018/5956 E. , 2019/12539 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacılar vekili, davalı ... nezdinde sigortalı aracın dava dışı sürücüsünün davacıların murisi desteğe çarpması sonucu desteğin vefat ettiğini belirterek destek zararını dava etmiştir.
+Mahkemece tüm dosya kapsamına göre; Davacıların maddi tazminat davalarının reddine, manevi tazminat davasının, desteğin kazanın meydana gelmesinde aslı kusurlu olmasına, davalı sürücünün kaza sonrası asgari insani nezakati göstermesine nazaran kısmen kabulü ile takdiren her bir davacı için 500'er TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile davalı sürücüden alınarak davacılara verilmesine, karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+6100 Sayılı HMK'nun 297/1-2 maddeleri uyarınca, mahkeme kararında; hüküm sonucunun, taraflara yükletilen hak ve sorumlulukların şüphe ve tereddüt uyandırmayacak şekilde ayrı ayrı ve açıkça gösterilmesi gerekmektedir. Yine, HMK. 297/c maddesi gereğince hükmün gerekçesinde tarafların iddia ve savunmalarının özeti, anlaştıkları ve anlaşamadıkları hususlar, çekişmeli konular hakkında toplanan deliller, delillerin tartışılması ve değerlendirilmesi, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebeplerin gösterilmesi gerekmektedir.
+Bütün mahkemelerin her türlü kararlarının gerekçeli olarak yazılması gerektiği T.C. Anayasasının 141/3.maddesinde de açıkça belirtilmiştir.
+Bu hükümler yargıda açıklık ve netlik prensibinin gereği ve kamu düzeni ile ilgili olup, yasanın aradığı anlamda oluşturulacak kısa ve gerekçeli kararların hüküm fıkralarının açık, anlaşılır, çelişkisiz, uygulanabilir olmasının gerekliliği kadar, kararın gerekçesinin de, sonucu ile tam bir uyum içinde, ifadeleri özenle seçilmiş ve kuşkuya yer vermeyecek açıklıkta olması zorunludur. Zira, tarafların o dava yönünden, hukuk düzenince hangi nedenle haklı veya haksız görüldüklerini anlayıp değerlendirebilmeleri, davaya konu maddi olguların mahkemece nasıl nitelendirildiğini bilmeleri gerekir.
+Yargıtay'ın hukuka uygunluk denetimini yapabilmesi için de ortada usulüne uygun şekilde oluşturulmuş bir hükmün bulunması gerektiği açıktır. Gerekçesiz bir kararın Yargıtay tarafından denetlenmesi mümkün değildir. Ayrıca kararda maddi olguların mahkemece nasıl nitelendirildiği, kurulan hükmün hangi nedenlere ve hukuksal düzenlemelere dayandırıldığı ortaya konulmalı, maddi olgular ile hüküm arasındaki mantıksal bağlantı açıklanmalıdır.
+Somut olayda, davacıların maddi tazminat taleplerinin reddine karar verilmiş ise de hangi gerekçelerle reddedildiği tartışılmamıştır bu biçimi ile karar denetime elverişli değildir. Bu husus yukarıda açıklanan ilkelere aykırılık oluşturduğundan, hükmün bozulması gerekmiştir.
+2-Bozma nedenine göre, davacılar vekilinin sair temyiz itirazlarının şimdilik incelenmesine gerek görülmemiştir.
+SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, (2) nolu bentte açıklanan nedenlerle bozma neden ve şekline göre davacılar vekilinin sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde temyiz eden davacılara geri verilmesine, 26/12/2019 gününde oybirliğiyle karar verildi.
