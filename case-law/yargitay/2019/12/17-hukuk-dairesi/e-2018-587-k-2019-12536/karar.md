@@ -1,0 +1,21 @@
+17. Hukuk Dairesi 2018/587 E. , 2019/12536 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : İstanbul Anadolu 7. Asliye Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davasının yapılan yargılaması sonunda kararda yazılı nedenlerden dolayı talebin reddine ilişkin kararın İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesince yapılan istinaf incelemesi sonucunda verilen karar süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalı ... şirketi nezdinde Karayolu Yolcu Taşımacılığı Zorunlu Koltuk Ferdi Kaza Sorumluluk Sigorta Poliçesi ile sigortalı bulunan ... plaka sayılı otobüsün 14/09/2014 tarihinde karıştığı trafik kazasında davacının en az %13,2 oranında çalışma gücünü kaybettiğini ileri sürerek ve fazlaya ilişkin hakları saklı tutarak genel şartların A.3.2 hükmü uyarınca teminat bedeli olan 175.000,00 TL'nin %13.2'si olan 23.100,00 TL'nin davalı ... şirketinden tahsiline karar verilmesini istemiştir.
+Davalı ... şirketi vekili, kaza ile davacıda meydana geldiği iddia edilen maluliyet arasında nedensellik bağının bulunmadığını ileri sürerek davanın reddine karar verilmesini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince; talebin reddine karar verilmiş, davacı tarafça itiraz edilmesi üzerine, İtiraz Hakem Heyeti tarafından; itirazın reddine karar verilmiş, karara karşı davacı vekilince istinaf kanun yoluna başvurulmuştur.
+İstanbul Bölge Adliye Mahkemesince, istinaf başvurusunun reddine
+karar verilmiş; Bölge Adliye Mahkemesi kararı, davacı vekili tarafından temyiz edilmiştir.
+Dava zorunlu koltuk ferdi kaza poliçesinden kaynaklanan maddi tazminat istemine ilişkindir.
+Ferdi kaza Sigortaları, can sigortası türlerinden olup, meblağ sigortası olması itibariyle de, ölüm halinde limit kadar olmak üzere maktu; yaralanma halinde ise, yapılan tedavi giderleri bakımından buna ilişkin limiti geçmemek üzere ve yapılan harcama kadar nispi; sürekli sakatlık halinde ise, sakat kalma oranı ve sakatlığın derecesine göre limitin belli oranı olmak üzere, sigorta bedelinin ödenmesini gerektirir.
+25.03.2004 tarihli Karayolu Yolcu Taşımacılığı Zorunlu Koltuk Ferdi Kaza Sigortası Genel Şartları A.3.2 maddesinde " Bu sigorta ile teminat altına alınan bir kaza, sigortalının kaza tarihinden itibaren iki yıl içinde sakatlığına yol açtığı takdirde, tıbbi tedavinin sona ermesi ve sakatlığın kesin olarak tespiti sonucunda, sakatlık tazminatı aşağıda belirtilen oranlar dahilinde kendisine ödenir." şeklinde düzenlenilmiştir. Maluliyetlerin sayıldığı fıkranın sonrasında yer alan fıkrada ise "Yukarıdaki tabloda zikredilmemiş bulunan maluliyetlerin oranı, daha az vahim olsalar bile, bunların önem derecelerine göre ve tabloda yazılı oranlara kıyasen tayin olunur." denilmiştir.
+Somut olayda; davalı kazaya sebebiyet veren aracın karayolu yolcu taşımacılığı zorunlu koltuk ferdi kaza sigortacısıdır. Poliçe klozlarında maluliyet cetvelleri belirtilmiş, zikredilmemiş bulunan maluliyetlerin oranı, daha az vahim olsalar bile, bunların önem derecelerine göre ve tabloda yazılı oranlara kıyasen tayin olunur denilmiştir. Buna göre; mahkemece, doktor bilirkişiden rapor alınarak, davacının maluliyetinin poliçe şartlarında ve klozlarında düzenlenmiş olan maluliyet cetvelinden hangisi kapsamında kaldığı belirlenmeli, değilse bunların önem derecelerine göre ve cetvelde yazılı oranlara göre kıyasen belirlenmesi gerekmektedir.
+Açıklanan bu hususlar çerçevesinde, bir meblağ sigortası olan zorunlu koltuk ferdi kaza sigortacısı olan davalının sorumluluğunun, tespit edilen sakatlık oranı ve Genel Şartlar'a ekli cetvellere göre ödenmesi gereken meblağın, konusunda uzman bir doktor bilirkişi marifetiyle tespit ettirilerek davalının sorumluluğunun tespiti gerekirken, yazılı olduğu şekilde hüküm verilmesi bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 371. maddesi uyarınca BOZULMASINA, dosyanın karar veren Bölge Adliye Mahkemesine gönderilmesine, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 26/12/2019 gününde oybirliğiyle karar verildi.
