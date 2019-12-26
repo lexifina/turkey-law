@@ -1,0 +1,9 @@
+3. Hukuk Dairesi 2019/5737 E. , 2019/10606 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Mirasbırakana ait vasiyetnamenin açılması davasının mahkemece yapılan yargılaması sonucunda, vasiyetnamenin açılıp okunduğunun tespitine yönelik olarak verilen kararın, süresi içinde mirasçılardan ... vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın bozmaya uygun olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, 6100 sayılı HMK'nın geçici madde 3 atfıyla 1086 sayılı HUMK'nın 440.maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 26/12/2019 tarihinde oy birliği ile karar verildi.
