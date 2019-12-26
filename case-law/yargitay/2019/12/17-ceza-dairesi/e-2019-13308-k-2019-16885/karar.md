@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2019/13308 E. , 2019/16885 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Sanığın, suça konu telefonu müştekinin iş yeri içerisinden aldığının anlaşılması karşısında eyleminin TCK’nun 142/1-b maddesinde düzenlenen uzlaşmaya tabi olmayan hırsızlık suçunu oluşturduğu gözetilmeden aynı Kanun’un 141/1. maddesi uyarınca hüküm kurulması suretiyle eksik ceza tayini ve 5237 sayılı TCK'nun 6. maddesinin (e) bendinde gece vaktinin, güneşin batmasından bir saat sonra başlayan ve doğmasından bir saat evvele kadar devam eden zaman dilimi olarak tanımlandığı; dosya içeriğine göre, hırsızlık suçunun işlendiği saatin 17.30 suları olduğu, UYAP'tan alınan güneşin doğuş ve batış çizelgesine göre suç tarihinde güneşin batış saatinin 16.25 olduğu, gece vaktinin 17.25’te başladığının ve de hırsızlık suçunun gece vakti işlendiğinin anlaşılması karşısında sanık hakkında hükmolunan cezanın 5237 sayılı TCK'nun 143/1. maddesi uyarınca arttırılmaması suretiyle eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamış, Anayasa Mahkemesinin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceği mümkün görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...’ın temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiriler dışında usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 26.12.2019 gününde oy birliğiyle karar verildi.
