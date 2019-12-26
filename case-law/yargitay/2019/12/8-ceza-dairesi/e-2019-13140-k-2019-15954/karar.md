@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2019/13140 E. , 2019/15954 K.
+
+"İçtihat Metni"Bıçak veya diğer aletleri izinsiz olarak satma, satın alma taşıma veya bulundurma suçundan sanık ...'ın 6136 sayılı Kanun'un 15/1, 5237 sayılı Türk Ceza Kanunu'nun 62 ve 52/2. maddeleri gereğince 7 ay 15 gün hapis cezası ve 820,00 Türk lirası adlî para cezası ile cezalandırılmasına dair İstanbul Anadolu 8. Asliye Ceza Mahkemesinin 06/11/2018 tarihli ve 2017/406 esas, 2018/691 sayılı kararını kapsayan dosyası ile ilgili olarak;
+İstanbul Anadolu 8. Asliye Ceza Mahkemesince sanık hakkında 6136 sayılı Kanun'un 15/1. maddesi gereğince hükmolunan 8 ay hapis cezasından, 5237 sayılı Türk Ceza Kanunu'nun 62. maddesi gereğince 1/6 oranında indirim yapıldığında 6 ay 20 gün hapis cezasına hükmedilmesi gerektiği hâlde, hesap hatası yapılarak sanığa fazla ceza tayini ile 7 ay 15 gün hapis cezasına hükmedilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nın 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 29.04.2019 gün ve 2019-5325 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 20.05.2019 gün ve KYB/2019-49286 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+İstanbul Bölge Adliye Mahkemesi 17. Ceza Dairesinin 2017/2255 Esas, 2017/1917 karar sayılı 13.10.2017 tarihli kararında da belirtildiği gibi; üzerinde bir adet bıçağın yanında bir adet muşta yakalanan sanık hakkında oluşan tek suç nedeniyle 6136 sayılı Yasaya aykırılık suçundan bıçak sayısı dikkate alınarak TCK.nın 61. maddesine göre suçun işlenmesindeki özellikler dikkate alınarak alt sınırdan uzaklaşılarak tek ceza tayini yerine, iki kez cezalandırılmasına karar verilmesi,
+Hususuna yönelik olarak kanun yararına bozma isteminde bulunulup bulunulmayacağının takdiri için dosyanın Adalet Bakanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, sonucuna göre diğer kanun yararına bozma isteminin incelenmesine, 26.12.2019 gününde oybirliğiyle karar verildi.
