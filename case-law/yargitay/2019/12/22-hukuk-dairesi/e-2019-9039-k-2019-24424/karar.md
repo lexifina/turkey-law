@@ -1,0 +1,7 @@
+22. Hukuk Dairesi 2019/9039 E. , 2019/24424 K.
+
+"İçtihat Metni"MAHKEMESİ : 9. Hukuk Dairesi
+DAVA TÜRÜ : ALACAK
+
+Miktar veya değeri temyiz kesinlik sınırını geçmeyen davalara ilişkin nihai kararlar 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 362/1-(a) maddesi uyarınca temyiz edilemez. Kesinlik sınırı kamu düzeni ile ilgilidir.
+Dosya içeriğine göre, dava tarihi itibariyle işyerinde çalışması bulunmadığı anlaşılan işçinin açtığı davada; İlk Derece Mahkemesince verilen karara karşı sadece davalı taraf istinaf kanun yoluna başvurmuş olup Bölge Adliye Mahkemesi tarafından bu başvuru üzerine Hukuk Muhakemeleri Kanunu 353/1-b 2 maddesi gereğince kaldırılan İlk Derece Mahkemesi kararında hüküm altına alınan ve Bölge Adliye Mahkemesince reddedilmek ile davacı yönünden temyize konu edilen miktar asıl davada 26.023,61 TL, birleşen davada ise 572,08 TL; davalı yönünden ise Bölge Adliye Mahkemesi tarafından hüküm altına alınmak ile temyize konu edilen miktar asıl davada 34.996,75 TL, birleşen davada ise 33.164,12 TL olup, belirtilen miktarlar Bölge Adliye Mahkemesi karar tarihi itibari ile 58.800,00 TL olan temyiz kesinlik sınırı kapsamında kaldığından davacı ve davalı vekillerinin temyiz isteminin, 6100 sayılı Kanun'un 362/1-(a), 366. ve 352. maddeleri uyarınca REDDİNE, peşin alınan temyiz karar harcının istek halinde ilgililere iadesine, kararın bir örneğinin kararı veren Bölge Adliye Mahkemesi'ne gönderilmesine, 26.12.2019 tarihinde oybirliği ile karar verildi.
