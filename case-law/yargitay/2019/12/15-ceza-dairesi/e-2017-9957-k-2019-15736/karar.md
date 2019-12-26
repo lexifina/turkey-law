@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/9957 E. , 2019/15736 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın katılana işçilik alacakları karşılığında suça konu yetkilisi olduğu çeki verdiği, çek bankaya ibraz edildiğinde karşılıksız çıktığı, sanık hakkında karşılıksız çek keşide etmek suçundan yapılan yargılamada çek üzerindeki imzanın sanığa ait olmadığının mahkemece tespit edildiği, bu suretle sanığın sahte imza ile düzenlenmiş suça konu çeki katılana vermek suretiyle üzerine atılı suçları işlediğinin iddia edildiği olayda; sanığın savunmasında; suça konu çekteki keşideciye atfen atılan imza kendisine ait olmadığını, şirket ortağı olan kardeşi Vahdettin Barış Demirtaş tarafından düzenlenerek ve imzalandığını, şirket müdürü olarak kardeşine şirketi temsil etmesi ve şirket namına çek keşide etme yetkisini de içeren vekaletname verdiğini, şirket işlerinin bozulması nedeniyle çekin karşılığının bankada hazır edilemediğini, bu çekin düzenlenmesinde kendisininde haberinin olduğuna ilişkin ifadesi, katılan ve vekili beyanı, bilirkişi raporu, vekaletname ve dosya kapsamından; suç konusu çekteki imzanın sanığa ait olmadığı, bu çekin sanık tarafından vekaletname ile yetkilendirilen ... tarafından bu yetkiye dayanılarak imzalandığı anlaşılmakla; sanığın üzerine atılı suçlardan beraatine ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiştir,
+Yapılan yargılama sonunda, yüklenen suç yönünden gerekçesi gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin temyiz itirazlarının reddiyle, beraate ilişkin hükümlerin ONANMASINA, 26.12.2019 tarihinde oybirliğiyle karar verildi.
