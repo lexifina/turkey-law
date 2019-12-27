@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+40. HUKUK DAİRESİ
+T Ü R K M İ L L E T İ A D I N A
+BÖLGE ADLİYE MAHKEMESİ K A R A R I
+DOSYA NO: 2019/4433
+KARAR NO : 2019/835
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL ANADOLU 3. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 02/10/2019
+NUMARASI : 2019/220 D.İş
+DAVANIN KONUSU: Tazminat
+KARAR TARİHİ : 27/12/2019
+Yukarıda yazılı Sigorta Tahkim Komisyonu/İtiraz Hakem Heyeti kararına karşı istinaf yasa yoluna başvurulması üzerine, Dairemiz Heyetince yapılan ön inceleme sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ:Dava ve uyuşmazlık, sürekli iş göremezlik tazminatı istemine ilişkindir. Sigorta Tahkim Komisyonu/İtiraz Hakem Heyeti kararına karşı davalı tarafça yasal süresi içerisinde istinaf yoluna başvurulmuş ise de davacı vekili UYAP üzerinden sunduğu 20/12/2019 tarihli dilekçesi ile davadan feragat ettiğini bildirmiştir.HMK’nın 307. maddesine göre feragat, davacının talep sonucundan kısmen veya tamamen vazgeçmesidir. HMK'nın 309 ve 310. maddelerine göre davadan feragat; dava hakkında verilen kararın kesinleşmesine kadar her zaman yapılabilir ve feragat davayı neticelendiren tek taraflı hukuki işlemlerden olup karşı tarafın kabulüne bağlı değildir. HMK’nın 311/1. maddesine göre ise feragat kesin hüküm gibi hukuki sonuç doğuracaktır. Bu nedenlerle, dosyanın istinaf incelemesi için Dairemizde bulunduğu sırada vekaletnamesinde davadan feragat yetkisi bulunan davalı vekili tarafından davadan feragat dilekçesi verildiğinden, HMK'nın 353/1-b-2 maddesi uyarınca, Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının kaldırılmasına, HMK'nın 307 vd. maddeleri uyarınca başvurunun feragat nedeniyle reddine; istinaf konusuz kaldığından davalı vekilinin istinaf başvurusu hakkında karar verilmesine yer olmadığına karar verilmiştir.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere ; A- Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin yukarıda tarih ve numarası yazılı kararının, HMK'nın 353/1-b-2. maddesi uyarınca KALDIRILMASINA,Buna göre: 1-HMK'nın 307 vd. maddeleri uyarınca başvurunun FERAGAT NEDENİYLE REDDİNE, 2-6728 sayılı Kanun'un 36.maddesi ile değişik 492 sayılı Harçlar Kanunu'na bağlı 1 sayılı Tarifenin A) Mahkeme Harçları başlıklı bölümünün III- Karar ve ilam harcı başlıklı alt bölümünün birinci fıkrasının (a) bendi uyarınca harç alınmasına yer olmadığına,3-Davalı vekili vekalet ücreti talep etmediğini beyan ettiğinden, lehine vekalet ücreti verilmesine yer olmadığına,4-Yargılama giderlerinin davacı üzerinde bırakılmasına,B-İSTİNAF BAŞVURUSU BAKIMINDAN :1-İstinaf talebi konusuz kaldığından, davalı vekilinin istinaf başvurusu hakkında karar verilmesine yer olmadığına, 2-6728 sayılı Kanun'un 36.maddesi ile değişik 492 sayılı Harçlar Kanunu'na bağlı 1 sayılı Tarifenin A) Mahkeme Harçları başlıklı bölümünün III- Karar ve ilam harcı başlıklı alt bölümünün birinci fıkrasının (a) bendi uyarınca harç alınmasına yer olmadığına, peşin alınan istinaf harçlarının talep halinde mahkemesince yatıran tarafa iadesine,3-İstinaf aşamasında yapılan masrafların istinaf eden üzerinde bırakılmasına, artan gider avansının İlk Derece Mahkemesince istinaf talebinde bulunana iadesine,4-İstinaf incelemesi sırasında duruşma açılmadığından vekalet ücreti takdirine yer olmadığına,Dair, dosya üzerinde yapılan inceleme sonucunda, 5684 sayılı Yasanın 30/12. ve HMK'nın 361/1. maddesi uyarınca, gerekçeli kararın tebliğinden itibaren 2 hafta içinde Yargıtay ilgili hukuk dairesine hitaben verilecek temyiz dilekçesi ile temyiz yasa yolu açık olmak üzere oy birliği ile karar verildi.27/12/2019
