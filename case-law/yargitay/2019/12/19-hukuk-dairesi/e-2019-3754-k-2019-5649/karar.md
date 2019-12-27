@@ -1,0 +1,11 @@
+19. Hukuk Dairesi 2019/3754 E. , 2019/5649 K.
+
+"İçtihat Metni"Davacı ...Ş. vekili Av. ... ile davalıları 1-... 2-... 3-... 4-... 5-... vekili Av. ... arasındaki itirazın iptali davası hakkında Samsun Asliye Ticaret Mahkemesi’nden verilen 2018/197 esas ve 2019/417 karar sayılı ve 30.04.2019 tarihli davada davanın kısmen kabulüne karar verilmiş, hükme karşı davacı vekilince istinaf kanun yoluna başvurulması sonucunda Samsun Bölge Adliye Mahkemesi 3. Hukuk Dairesi tarafından verilen davacı vekilinin istinaf başvurusunun reddine yönelik kararın süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+HMK’nın 366/1 maddesi yollamasıyla HMK'nun 346/1 maddesi gereğince Bölge Adliye Mahkemesi'nce verilen kesin bir karara karşı yapılan temyiz isteminin bu mahkeme tarafından reddine karar verilmesi gerekir.
+Samsun BAM 3. Hukuk Dairesi’nin 01.10.2019 gün, 2019/1081 esas, 2019/1195 karar sayılı kararı ile; davacı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun reddine karar verilmiş, iş bu karar davacı vekilince temyiz edilmiştir. Bölge Adliye Mahkemesi’nce 01.10.2019 tarihinde hükme bağlanan miktar 13.590 TL’dir. İstinaf kararlarında temyiz kesinlik sınırı yeniden değerleme oranı da dikkate alındığında 2019 yılı için 58.800,00 TL’dir.
+Temyize konu edilen miktarın 13.590 TL olması nedeniyle 01.10.2019 tarihli karar kesin niteliktedir.
+HUMK döneminde oluşturulan 1.6.1990 gün ¾ sayılı İçtihadı Birleştirme Kararı uyarınca kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi Yargıtay tarafından da temyiz isteminin reddine karar verilebilecektir. Anılan içtihadı birleştirme kararının HMK döneminde de uygulanması mümkündür. Ne var ki bu içtihadı birleştirme kararı Yargıtay’a bir mecburiyet getirmemekte, bir seçenek sunmaktadır. Yeni HMK sisteminin sağlıklı bir şekilde yerleşmesi için Dairemizce bu seçeneğin kullanılmamasının uygun olacağı düşünülmüş ve dosyanın davacı vekilinin temyiz isteminin HMK’nın 366/1 ve 346/1 maddeleri uyarınca değerlendirilmesi için Samsun BAM 3. Hukuk Dairesi’ne tetkiksiz iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın gereği için Samsun BAM 3. Hukuk Dairesi’ne TETKİKSİZ İADESİNE, 27/12/2019 gününde oybirliğiyle karar verildi.
