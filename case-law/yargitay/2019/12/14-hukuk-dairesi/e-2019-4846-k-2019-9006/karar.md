@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2019/4846 E. , 2019/9006 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Davacı vekili tarafından davalı aleyhine 27.09.2017 tarihinde verilen dilekçeyle önalım hakkından kaynaklanan tapu iptali ve tescil talep edilmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 24.01.2019 tarihli hükmün ... Bölge Adliye Mahkemesince istinaf yoluyla incelenmesi davacı vekili tarafından talep edilmiştir.... Bölge Adliye Mahkemesi 4. Hukuk Dairesince istinaf talebinin kabulüne ve ... 2. Asliye Hukuk Mahkemesi kararının kaldırılmasına dair verilen kararın davalı vekili tarafından temyiz edilmesi üzerine ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi tarafından 11.11.2019 tarihli ek kararı ile temyiz talebinin reddine karar verilmiştir. Temyiz talebinin reddine dair ek kararın davalı vekili tarafından temyiz edilmesi üzerine dosya ve içeriği incelenerek gereği görüşülüp düşünüldü.
+KARAR
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, temyiz olunan kararda yazılı gerekçelere ve özellikle dava değeri ve hükme esas alınan miktar (12.281,50TL) itibari ile geçerli olan 2019 yılı için 58.800,00TL miktarındaki temyiz sınırının altında kaldığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun ... Bölge Adliye Mahkemesi 4. Hukuk Dairesinin ek kararının ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 27/12/2019 tarihinde oybirliği ile karar verildi.Başkan
