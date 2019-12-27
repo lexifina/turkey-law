@@ -1,0 +1,952 @@
+T.C.
+İSTANBUL
+16. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2019/196
+KARAR NO : 2019/1238
+DAVA : Kıymetli Evrak İptali (Bono İptali)
+DAVA TARİHİ : 04/04/2019
+KARAR TARİHİ : 27/12/2019
+
+Mahkememizde görülmekte olan Kıymetli Evrak İptali (Bono İptali) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; -Şube Kodu; ..., Keşideci; ... LTD ŞTİ Senet No: ... Senet bedeli; 250-TL-, Son ödeme tarihi ;11.03.2019 -Şube Kodu; ..., Keşideci; ... LTD ŞTİ Senet No: ..., Senet bedeli; 250-TL, Son ödeme tarihi ; 08.04.2019,
+-Şube Kodu; ..., Keşideci; ... LTD ŞTİ Senet No: ..., Senet bedeli; 250-TL, Son ödeme tarihi ;08.05.2019
+-Şube Kodu; ..., Keşideci; ... LTD ŞTİ Senet No: ..., Senet bedeli; 250-TL, Son ödeme tarihi ;07.06.2019
+-Şube Kodu; ..., Keşideci; ... LTD ŞTİ Senet No: ..., Senet bedeli; 249-TL, Son ödeme tarihi ;08.07.2019
+-Şube Kodu; ..., Keşideci; ... LTD ŞTİ Senet No: ..., Senet bedeli; 121-TL, Son ödeme tarihi ;06.08.2019
+-Şube Kodu; ..., Keşideci; ...Senet No: ..., Senet bedeli; 840-TL, Son ödeme tarihi ;25.03.2019
+-Şube Kodu; ..., Keşideci; ...Senet No: ..., Senet bedeli; 840-TL, Son ödeme tarihi ;24.04.2019
+-Şube Kodu; ..., Keşideci; ...Senet No: ..., Senet bedeli; 164-TL, Son ödeme tarihi ;14.03.2019
+-Şube Kodu; ..., Keşideci; ...Senet No: ..., Senet bedeli; 164-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ...Senet No: ..., Senet bedeli; 164-TL, Son ödeme tarihi ;13.05.2019
+-Şube Kodu; ..., Keşideci; ...Senet No: ..., Senet bedeli; 164-TL, Son ödeme tarihi ;12.06.2019
+-Şube Kodu; ..., Keşideci; ...Senet No: ..., Senet bedeli; 164-TL, Son ödeme tarihi ;12.07.2019
+-Şube Kodu; ..., Keşideci; ...Senet No: ..., Senet bedeli; 164-TL, Son ödeme tarihi ;12.08.2019
+-Şube Kodu; ..., Keşideci; ...Senet No: ..., Senet bedeli;119-TL, Son ödeme tarihi ;22.03.2019
+-Şube Kodu; ..., Keşideci; ...Senet No: ..., Senet bedeli; 119-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ...Senet No: ..., Senet bedeli; 119-TL, Son ödeme tarihi ;21.05.2019
+-Şube Kodu; ..., Keşideci; ...Senet No: ..., Senet bedeli; 119-TL, Son ödeme tarihi ;20.06.2019
+-Şube Kodu; ..., Keşideci; ...Senet No: ..., Senet bedeli; 119-TL, Son ödeme tarihi ;22.07.2019
+-Şube Kodu; ..., Keşideci; ...Senet No: ..., Senet bedeli; 119-TL, Son ödeme tarihi ;19.08.2019
+-Şube Kodu; ..., Keşideci; ...Senet No: ..., Senet bedeli; 119-TL, Son ödeme tarihi ;18.09.2019
+-Şube Kodu; ..., Keşideci; ...Senet No: ..., Senet bedeli; 119-TL, Son ödeme tarihi ;18.10.2019
+-Şube Kodu; ..., Keşideci; ...Senet No: ..., Senet bedeli; 110-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ...Senet No: ..., Senet bedeli; 110-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ...Senet No: ..., Senet bedeli; 110-TL, Son ödeme tarihi ;08.05.2019
+-Şube Kodu; ..., Keşideci; ...Senet No: ..., Senet bedeli; 110-TL, Son ödeme tarihi ;07.06.2019
+-Şube Kodu; ..., Keşideci; ...Senet No: ..., Senet bedeli; 110-TL, Son ödeme tarihi ;08.07.2019
+-Şube Kodu; ..., Keşideci; ...Senet No: ..., Senet bedeli; 110-TL, Son ödeme tarihi ;06.08.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 110-TL, Son ödeme tarihi ;05.09.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;07.10.2019
+-Şube Kodu; ..., Keşideci; ... LTD.ŞTİ. Senet No: ..., Senet bedeli; 354-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ... LTD.ŞTİ. Senet No: ..., Senet bedeli; 354-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ... LTD.ŞTİ. Senet No: ..., Senet bedeli; 354-TL, Son ödeme tarihi ;08.05.2019
+-Şube Kodu; ..., Keşideci; ... LTD.ŞTİ. Senet No: ..., Senet bedeli; 354-TL, Son ödeme tarihi ;07.06.2019
+-Şube Kodu; ..., Keşideci; ... LTD.ŞTİ. Senet No: ..., Senet bedeli; 354-TL, Son ödeme tarihi ;08.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli; 110-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli; 110-TL, Son ödeme tarihi ;09.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli; 110-TL, Son ödeme tarihi ;09.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli; 193-TL, Son ödeme tarihi ;25.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;193-TL, Son ödeme tarihi ;24.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;193-TL, Son ödeme tarihi ;23.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;193-TL, Son ödeme tarihi ;24.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;193-TL, Son ödeme tarihi ;22.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;10.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;10.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;10.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;09.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;08.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;09.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;07.10.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;445-TL, Son ödeme tarihi ;25.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;445-TL, Son ödeme tarihi ;24.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;445-TL, Son ödeme tarihi ;23.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;445-TL, Son ödeme tarihi ;24.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;443-TL, Son ödeme tarihi ;22.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;162-TL, Son ödeme tarihi ;21.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;120-TL, Son ödeme tarihi ;08.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;120-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;120-TL, Son ödeme tarihi ;07.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;18.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;16.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;16.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;17.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., 100-TL, Son ödeme tarihi ;15.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;14.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;13.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ... -TL, Senet bedeli;100-TL, Son ödeme tarihi ;14.10.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli; 8804-TL, Son ödeme tarihi ; 25.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli; 8804-TL, Son ödeme tarihi ;24.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli; 8804-TL, Son ödeme tarihi ;23.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli; 8804-TL, Son ödeme tarihi ;24.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ... Senet bedeli; 8804 22.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli; 8804-TL, Son ödeme tarihi; 21.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;102-TL, Son ödeme tarihi ;18.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;102-TL, Son ödeme tarihi ;16.04.2019
+-Şube Kodu; ..., Keşideci; ...,Senet No: ..., Senet bedeli;102-TL, Son ödeme tarihi ;16.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;102-TL, Son ödeme tarihi ;17.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;102-TL, Son ödeme tarihi ;15.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;102-TL, Son ödeme tarihi ;14.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;247-TL, Son ödeme tarihi ;22.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;247-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;247-TL, Son ödeme tarihi ;21.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;247-TL, Son ödeme tarihi ;20.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;247-TL, Son ödeme tarihi ;22.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;247-TL, Son ödeme tarihi ;19.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;247-TL, Son ödeme tarihi ;18.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;247-TL, Son ödeme tarihi ;18.10.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;247-TL, Son ödeme tarihi ;18.11.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;153-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;153-TL, Son ödeme tarihi ;10.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;153-TL, Son ödeme tarihi ;10.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;153-TL, Son ödeme tarihi ;10.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;153-TL, Son ödeme tarihi ;09.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;153-TL, Son ödeme tarihi ;08.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;153-TL, Son ödeme tarihi ;09.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;153-TL, Son ödeme tarihi ;07.10.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;234-TL, Son ödeme tarihi ;18.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;234-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;234-TL, Son ödeme tarihi ;15.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;234-TL, Son ödeme tarihi ;14.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;233-TL, Son ödeme tarihi ;15.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;211-TL, Son ödeme tarihi ;13.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;182-TL, Son ödeme tarihi ;15.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;182-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;182-TL, Son ödeme tarihi ;14.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;182-TL, Son ödeme tarihi ;13.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;182-TL, Son ödeme tarihi ;15.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;182-TL, Son ödeme tarihi ;12.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;182-TL, Son ödeme tarihi ;11.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;182-TL, Son ödeme tarihi ;11.10.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;182-TL, Son ödeme tarihi ;11.11.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;08.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;07.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;08.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;25.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;22.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;21.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;22.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;20.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;19.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;21.10.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;940-TL, Son ödeme tarihi ;22.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;940-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;940-TL, Son ödeme tarihi ;21.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;940-TL, Son ödeme tarihi ;20.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;940-TL, Son ödeme tarihi ;22.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;940-TL, Son ödeme tarihi ;19.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;940-TL, Son ödeme tarihi ;18.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;940-TL, Son ödeme tarihi ;18.10.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;940-TL, Son ödeme tarihi ;18.11.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;940-TL, Son ödeme tarihi ;17.12.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;940-TL, Son ödeme tarihi ;16.01.2020
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;940-TL, Son ödeme tarihi ;17.02.2020
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;250-TL, Son ödeme tarihi ;22.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;250-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;250-TL, Son ödeme tarihi ;21.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;250-TL, Son ödeme tarihi ;20.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;250-TL, Son ödeme tarihi ;22.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;250-TL, Son ödeme tarihi ;19.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;136-TL, Son ödeme tarihi ;14.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;136-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;136-TL, Son ödeme tarihi ;13.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;413-TL, Son ödeme tarihi ;07.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;413-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;413-TL, Son ödeme tarihi ;06.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;413-TL, Son ödeme tarihi ;05.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;412-TL, Son ödeme tarihi ;05.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;391-TL, Son ödeme tarihi ;05.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;106-TL, Son ödeme tarihi ;14.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;106-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;106-TL, Son ödeme tarihi ;13.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;409-TL, Son ödeme tarihi ;21.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;409-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;409-TL, Son ödeme tarihi ;20.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;409-TL, Son ödeme tarihi ;19.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;409-TL, Son ödeme tarihi ;19.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;166-TL, Son ödeme tarihi ;25.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;166-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;166-TL, Son ödeme tarihi ;22.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;166-TL, Son ödeme tarihi ;21.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;166-TL, Son ödeme tarihi ;22.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;166-TL, Son ödeme tarihi ;20.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;131-TL, Son ödeme tarihi ;07.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;131-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;131-TL, Son ödeme tarihi ;06.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;131-TL, Son ödeme tarihi ;05.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;131-TL, Son ödeme tarihi ;05.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;131-TL, Son ödeme tarihi ;05.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;121-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;121-TL, Son ödeme tarihi ;10.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;121-TL, Son ödeme tarihi ;10.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;121-TL, Son ödeme tarihi ;10.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;121-TL, Son ödeme tarihi ;09.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;319-TL, Son ödeme tarihi ;07.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;319-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;319-TL, Son ödeme tarihi ;06.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;319-TL, Son ödeme tarihi ;05.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;319-TL, Son ödeme tarihi ;05.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;159-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;159-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;159-TL, Son ödeme tarihi ;08.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;159-TL, Son ödeme tarihi ;07.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;159-TL, Son ödeme tarihi ;08.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;159-TL, Son ödeme tarihi ;06.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;18.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;15.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;14.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;15.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;13.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;12.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;14.10.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;18.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;15.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;14.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;15.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;13.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;111-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;111-TL, Son ödeme tarihi ;10.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;111-TL, Son ödeme tarihi ;10.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;111-TL, Son ödeme tarihi ;10.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;111-TL, Son ödeme tarihi ;09.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;111-TL, Son ödeme tarihi ;08.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;4171-TL, Son ödeme tarihi ;25.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;104-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;104-TL, Son ödeme tarihi ;10.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;104-TL, Son ödeme tarihi ;10.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;104-TL, Son ödeme tarihi ;10.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;348-TL, Son ödeme tarihi ;25.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;348-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;348-TL, Son ödeme tarihi ;22.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;348-TL, Son ödeme tarihi ;21.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;349-TL, Son ödeme tarihi ;22.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;285-TL, Son ödeme tarihi ;20.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;285-TL, Son ödeme tarihi ;19.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;285-TL, Son ödeme tarihi ;21.10.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;284-TL, Son ödeme tarihi ;18.11.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;142-TL, Son ödeme tarihi ;07.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;142-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;142-TL, Son ödeme tarihi ;06.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;125-TL, Son ödeme tarihi ;25.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;125-TL, Son ödeme tarihi ;24.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;125-TL, Son ödeme tarihi ;24.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;125-TL, Son ödeme tarihi ;24.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;125-TL, Son ödeme tarihi ;23.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;125-TL, Son ödeme tarihi ;22.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;136-TL, Son ödeme tarihi ;21.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;136-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;136-TL, Son ödeme tarihi ;20.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;120-TL, Son ödeme tarihi ;07.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;120-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;120-TL, Son ödeme tarihi ;06.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;120-TL, Son ödeme tarihi ;05.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;120-TL, Son ödeme tarihi ;05.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;120-TL, Son ödeme tarihi ;05.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;254-TL, Son ödeme tarihi ;18.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;254-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;254-TL, Son ödeme tarihi ;15.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;254-TL, Son ödeme tarihi ;14.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;254-TL, Son ödeme tarihi ;15.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;254-TL, Son ödeme tarihi ;13.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;254-TL, Son ödeme tarihi ;12.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;254-TL, Son ödeme tarihi ;14.10.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;254-TL, Son ödeme tarihi ;11.11.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;254-TL, Son ödeme tarihi ;11.12.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;477-TL, Son ödeme tarihi ;21.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;477-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;477-TL, Son ödeme tarihi ;20.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;477-TL, Son ödeme tarihi ;19.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;477-TL, Son ödeme tarihi ;19.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;477-TL, Son ödeme tarihi ;19.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;18.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;15.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;14.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;15.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;123-TL, Son ödeme tarihi ;14.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;123-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;123-TL, Son ödeme tarihi ;13.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;123-TL, Son ödeme tarihi ;12.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;123-TL, Son ödeme tarihi ;12.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;299-TL, Son ödeme tarihi ;18.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;299-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;299-TL, Son ödeme tarihi ;15.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;299-TL, Son ödeme tarihi ;14.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;299-TL, Son ödeme tarihi ;15.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;299-TL, Son ödeme tarihi ;13.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;119-TL, Son ödeme tarihi ;14.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;119-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;119-TL, Son ödeme tarihi ;13.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;119-TL, Son ödeme tarihi ;12.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;119-TL, Son ödeme tarihi ;12.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;119-TL, Son ödeme tarihi ;12.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;119-TL, Son ödeme tarihi ;10.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;123-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;123-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;123-TL, Son ödeme tarihi ;08.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;123-TL, Son ödeme tarihi ;07.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;135-TL, Son ödeme tarihi ;08.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;135-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;135-TL, Son ödeme tarihi ;07.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;135-TL, Son ödeme tarihi ;06.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;135-TL, Son ödeme tarihi ;08.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;135-TL, Son ödeme tarihi ;05.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;129-TL, Son ödeme tarihi ;22.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;129-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;129-TL, Son ödeme tarihi ;21.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;129-TL, Son ödeme tarihi ;20.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;129-TL, Son ödeme tarihi ;22.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;129-TL, Son ödeme tarihi ;19.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;411-TL, Son ödeme tarihi ;18.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;411-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;411-TL, Son ödeme tarihi ;15.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;411-TL, Son ödeme tarihi ;14.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;411-TL, Son ödeme tarihi ;15.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;125-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;125-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;125-TL, Son ödeme tarihi ;08.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;125-TL, Son ödeme tarihi ;07.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;125-TL, Son ödeme tarihi ;08.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;1352-TL, Son ödeme tarihi ;25.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;3244-TL, Son ödeme tarihi ;25.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;3244-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;3244-TL, Son ödeme tarihi ;22.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;3244-TL, Son ödeme tarihi ;21.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;3244-TL, Son ödeme tarihi ;22.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;3244-TL, Son ödeme tarihi ;20.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;3244-TL, Son ödeme tarihi ;19.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;3244-TL, Son ödeme tarihi ;21.10.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;3244-TL, Son ödeme tarihi ;18.11.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;08.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;07.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;08.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;06.08.2019
+-Şube Kodu; ..., Keşideci; ... ..., Senet bedeli;110-TL, Son ödeme tarihi ;05.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;263-TL, Son ödeme tarihi ;07.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;263-TL, Son ödeme tarihi ;08.04.2019 olan 324 adet bononun kaybolmak suretiyle zayii olduğunu, iptaline karar verilmesini ve ödeme yasağı kararı verilmesini talep ve dava etmiştir.
+Dava, kıymetli evrakın zayii nedeniyle iptali istemidir.
+Kıymetli evrakın zayii nedeniyle iptali kararı ve bu kararın hükümleri TTK' nun 563. ve 564. maddelerinde düzenlenmiştir. TTK'nun 563/1. maddesine göre; “Kıymetli evrak zayi olduğu takdirde mahkeme tarafından iptaline karar verilebilir.“ Aynı yasanın 564/1. maddesinde ise; “İptal kararı üzerine hak sahibi hakkını senetsiz olarak da dermeyan veya yeni bir senet ihdasını talep edebilir.” hükmüne yer verilmiştir.
+İptal kararının niteliğinden doğan iki önemli sonucu vardır. Bunlar, iptal kararının olumsuz ve olumlu sonuçları olarak belirtilmektedir.
+İptal kararının verilmesiyle kıymetli evrakın en önemli özelliklerinden biri olan senedin hak sahibini teşhis fonksiyonu ortadan kalkar. Bu, iptal kararının olumsuz sonucudur. İptal kararını alan davacı, borçludan, kendisine senedi ibraz etmeden ödemede bulunmak hakkını kazanmaktadır. Borçlu da hile ve ağır kusuru bulunmadıkça iptal kararını ibraz edene karşı ödemede bulunmakla borcundan kurtulmaktadır (TTK md.558/2).
+İptal kararının olumlu sonucu ise davacının hak sahipliğini borçluya karşı göstermesi yani hak sahibinin teşhisine imkan vermesi olarak karşımıza çıkar. Buna göre, iptal kararı davacının (iptal kararını elde eden kişinin) senette mündemiç bulunan ve iptal ile artık senetten ayrılan hakkın sahibi olduğuna ilişkin bir karine yaratır.
+İptal kararının her iki etkisi de hak sahipliğinin teşhisi (hak sahipliğinin tespiti) meselesine ilişkindir. Başka bir anlatımla, iptal kararı sadece senedi zayi eden hamilin senette mündemiç hakkı senetsiz olarak borçluya dermeyan edebilmesini ve borçlunun da iptal kararını alan kişiye ifada bulunmak suretiyle borcundan kurtulabilmesini sağlar. Kararın maddi hukuk yönünden bir etkisi yoktur. Maddi hukuk yönünden mevcut durum aynen kalır. Başka bir deyişle, iptal kararı hakkın mevcudiyetine, muhtevasına ve bu hak üzerinde tasarruf yetkisine tesir etmez.
+İptal kararı, iptal olunan senet yerine kaim olan bir senet niteliği taşımamaktadır. Sadece, elden çıkmış bulunan senedin teşhis fonksiyonunu ifa etmekte ve iptal kararı hamiline senetsiz olarak alacağı talep hakkı vermektedir. Görüldüğü gibi, borçlu, iptal kararı hamilinin sadece kararı ibraz etmesi ve kararda adı geçen alacaklının kendisi olduğunu ispatlaması üzerine, ağır kusur ve hilesi bulunmaksızın borcunu ifa ederse, borcundan kurtulmaktadır.
+Açıklanan bilgiler ışığında tüm dosya kapsamı birlikte değerlendirildiğinde; Davaya konu bonolar ile ilgili Ticaret Sicil Gazetesi'nde gerekli ilanların yapıldığı ve süresi içerisinde her hangi bir itirazın olmadığı görülmüştür. Davaya konu; Şube Kodu; ..., Keşideci; ... LTD ŞTİ Senet No: ... Senet bedeli; 250-TL-, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ... LTD ŞTİ Senet No: ..., Senet bedeli; 250-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ... LTD ŞTİ Senet No: ..., Senet bedeli; 250-TL, Son ödeme tarihi ;08.05.2019
+-Şube Kodu; ..., Keşideci; ... LTD ŞTİ Senet No: ..., Senet bedeli; 250-TL, Son ödeme tarihi ;07.06.2019
+-Şube Kodu; ..., Keşideci; ... LTD ŞTİ Senet No: ..., Senet bedeli; 249-TL, Son ödeme tarihi ;08.07.2019
+-Şube Kodu; ..., Keşideci; ... LTD ŞTİ Senet No: ..., Senet bedeli; 121-TL, Son ödeme tarihi ;06.08.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 840-TL, Son ödeme tarihi ;25.03.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 840-TL, Son ödeme tarihi ;24.04.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 164-TL, Son ödeme tarihi ;14.03.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 164-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 164-TL, Son ödeme tarihi ;13.05.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 164-TL, Son ödeme tarihi ;12.06.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 164-TL, Son ödeme tarihi ;12.07.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 164-TL, Son ödeme tarihi ;12.08.2019
+-Şube Kodu; ..., Keşideci; ... Senet No:..., Senet bedeli;119-TL, Son ödeme tarihi ;22.03.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 119-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 119-TL, Son ödeme tarihi ;21.05.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 119-TL, Son ödeme tarihi ;20.06.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 119-TL, Son ödeme tarihi ;22.07.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 119-TL, Son ödeme tarihi ;19.08.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 119-TL, Son ödeme tarihi ;18.09.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 110-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 110-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 110-TL, Son ödeme tarihi ;08.05.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 110-TL, Son ödeme tarihi ;07.06.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 110-TL, Son ödeme tarihi ;08.07.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 110-TL, Son ödeme tarihi ;06.08.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 110-TL, Son ödeme tarihi ;05.09.2019
+-Şube Kodu; ..., Keşideci; ... LTD.ŞTİ. Senet No: ..., Senet bedeli; 354-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ... LTD.ŞTİ. Senet No: ..., Senet bedeli; 354-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ... LTD.ŞTİ. Senet No: ..., Senet bedeli; 354-TL, Son ödeme tarihi ; 08.05.2019
+-Şube Kodu; ..., Keşideci; ... LTD.ŞTİ. Senet No: ..., Senet bedeli; 354-TL, Son ödeme tarihi ;07.06.2019
+-Şube Kodu; ..., Keşideci; ... LTD.ŞTİ. Senet No: ..., Senet bedeli; 354-TL, Son ödeme tarihi ;08.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli; 110-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli; 110-TL, Son ödeme tarihi ;09.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli; 110-TL, Son ödeme tarihi ;09.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli; 193-TL, Son ödeme tarihi ;25.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;193-TL, Son ödeme tarihi ;24.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;193-TL, Son ödeme tarihi ;23.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;193-TL, Son ödeme tarihi ;24.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;193-TL, Son ödeme tarihi ;22.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;10.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;10.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;10.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;09.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;08.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;09.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;445-TL, Son ödeme tarihi ;25.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;445-TL, Son ödeme tarihi ;24.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;445-TL, Son ödeme tarihi ;23.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;445-TL, Son ödeme tarihi ;24.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;443-TL, Son ödeme tarihi ;22.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;162-TL, Son ödeme tarihi ;21.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;120-TL, Son ödeme tarihi ;08.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;120-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;120-TL, Son ödeme tarihi ;07.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;18.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;16.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;16.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;17.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., 100-TL, Son ödeme tarihi ;15.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;14.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;13.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli; 8804-TL, Son ödeme tarihi ; 25.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli; 8804-TL, Son ödeme tarihi ;24.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli; 8804-TL, Son ödeme tarihi ; 23.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli; 8804-TL, Son ödeme tarihi ;24.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ... Senet bedeli; 8804 22.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli; 8804-TL, Son ödeme tarihi; 21.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;102-TL, Son ödeme tarihi ;18.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;102-TL, Son ödeme tarihi ;16.04.2019
+-Şube Kodu; ..., Keşideci; ...,Senet No: ..., Senet bedeli;102-TL, Son ödeme tarihi ;16.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;102-TL, Son ödeme tarihi ;17.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;102-TL, Son ödeme tarihi ;15.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;102-TL, Son ödeme tarihi ;14.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;247-TL, Son ödeme tarihi ;22.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;247-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;247-TL, Son ödeme tarihi ;21.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;247-TL, Son ödeme tarihi ;20.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;247-TL, Son ödeme tarihi ;22.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;247-TL, Son ödeme tarihi ;19.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;247-TL, Son ödeme tarihi ;18.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;153-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;153-TL, Son ödeme tarihi ;10.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;153-TL, Son ödeme tarihi ;10.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;153-TL, Son ödeme tarihi ;10.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;153-TL, Son ödeme tarihi ;09.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;153-TL, Son ödeme tarihi ;08.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;153-TL, Son ödeme tarihi ;09.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;234-TL, Son ödeme tarihi ;18.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;234-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;234-TL, Son ödeme tarihi ;15.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;234-TL, Son ödeme tarihi ;14.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;233-TL, Son ödeme tarihi ;15.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;211-TL, Son ödeme tarihi ;13.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;182-TL, Son ödeme tarihi ;15.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;182-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;182-TL, Son ödeme tarihi ;14.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;182-TL, Son ödeme tarihi ;13.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;182-TL, Son ödeme tarihi ;15.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;182-TL, Son ödeme tarihi ;12.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;182-TL, Son ödeme tarihi ;11.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;08.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;07.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;08.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;25.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;22.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;21.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;22.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;20.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;19.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;940-TL, Son ödeme tarihi ;22.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;940-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;940-TL, Son ödeme tarihi ;21.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;940-TL, Son ödeme tarihi ;20.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;940-TL, Son ödeme tarihi ;22.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;940-TL, Son ödeme tarihi ;19.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;940-TL, Son ödeme tarihi ;18.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;250-TL, Son ödeme tarihi ;22.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;250-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;250-TL, Son ödeme tarihi ;21.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;250-TL, Son ödeme tarihi ;20.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;250-TL, Son ödeme tarihi ;22.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;250-TL, Son ödeme tarihi ;19.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;136-TL, Son ödeme tarihi ;14.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;136-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;136-TL, Son ödeme tarihi ;13.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;413-TL, Son ödeme tarihi ;07.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;413-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;413-TL, Son ödeme tarihi ;06.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;413-TL, Son ödeme tarihi ;05.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;412-TL, Son ödeme tarihi ;05.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;391-TL, Son ödeme tarihi ;05.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;106-TL, Son ödeme tarihi ;14.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;106-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;106-TL, Son ödeme tarihi ;13.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;409-TL, Son ödeme tarihi ;21.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;409-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;409-TL, Son ödeme tarihi ;20.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;409-TL, Son ödeme tarihi ;19.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;409-TL, Son ödeme tarihi ;19.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;166-TL, Son ödeme tarihi ;25.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;166-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;166-TL, Son ödeme tarihi ;22.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;166-TL, Son ödeme tarihi ;21.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;166-TL, Son ödeme tarihi ;22.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;166-TL, Son ödeme tarihi ;20.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;131-TL, Son ödeme tarihi ;07.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;131-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;131-TL, Son ödeme tarihi ;06.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;131-TL, Son ödeme tarihi ;05.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;131-TL, Son ödeme tarihi ;05.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;131-TL, Son ödeme tarihi ;05.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;121-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;121-TL, Son ödeme tarihi ;10.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;121-TL, Son ödeme tarihi ;10.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;121-TL, Son ödeme tarihi ;10.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;121-TL, Son ödeme tarihi ;09.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;319-TL, Son ödeme tarihi ;07.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;319-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;319-TL, Son ödeme tarihi ;06.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;319-TL, Son ödeme tarihi ;05.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;319-TL, Son ödeme tarihi ;05.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;159-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;159-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;159-TL, Son ödeme tarihi ;08.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;159-TL, Son ödeme tarihi ;07.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;159-TL, Son ödeme tarihi ;08.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;159-TL, Son ödeme tarihi ;06.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;18.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;15.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;14.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;15.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;13.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;12.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;18.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;15.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;14.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;15.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;13.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;111-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;111-TL, Son ödeme tarihi ;10.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;111-TL, Son ödeme tarihi ;10.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;111-TL, Son ödeme tarihi ;10.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;111-TL, Son ödeme tarihi ;09.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;111-TL, Son ödeme tarihi ;08.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;4171-TL, Son ödeme tarihi ;25.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;104-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;104-TL, Son ödeme tarihi ;10.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;104-TL, Son ödeme tarihi ;10.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;104-TL, Son ödeme tarihi ;10.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;348-TL, Son ödeme tarihi ;25.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;348-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;348-TL, Son ödeme tarihi ;22.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;348-TL, Son ödeme tarihi ;21.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;349-TL, Son ödeme tarihi ;22.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;285-TL, Son ödeme tarihi ;20.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;285-TL, Son ödeme tarihi ;19.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;142-TL, Son ödeme tarihi ;07.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;142-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;142-TL, Son ödeme tarihi ;06.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;125-TL, Son ödeme tarihi ;25.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;125-TL, Son ödeme tarihi ;24.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;125-TL, Son ödeme tarihi ;24.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;125-TL, Son ödeme tarihi ;24.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;125-TL, Son ödeme tarihi ;23.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;125-TL, Son ödeme tarihi ;22.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;136-TL, Son ödeme tarihi ;21.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;136-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;136-TL, Son ödeme tarihi ;20.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;120-TL, Son ödeme tarihi ;07.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;120-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;120-TL, Son ödeme tarihi ;06.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;120-TL, Son ödeme tarihi ;05.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;120-TL, Son ödeme tarihi ;05.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;120-TL, Son ödeme tarihi ;05.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;254-TL, Son ödeme tarihi ;18.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;254-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;254-TL, Son ödeme tarihi ;15.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;254-TL, Son ödeme tarihi ;14.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;254-TL, Son ödeme tarihi ;15.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;254-TL, Son ödeme tarihi ;13.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;254-TL, Son ödeme tarihi ;12.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;477-TL, Son ödeme tarihi ;21.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;477-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;477-TL, Son ödeme tarihi ;20.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;477-TL, Son ödeme tarihi ;19.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;477-TL, Son ödeme tarihi ;19.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;477-TL, Son ödeme tarihi ;19.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;18.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;15.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;14.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;15.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;123-TL, Son ödeme tarihi ;14.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;123-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;123-TL, Son ödeme tarihi ;13.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;123-TL, Son ödeme tarihi ;12.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;123-TL, Son ödeme tarihi ;12.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;299-TL, Son ödeme tarihi ;18.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;299-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;299-TL, Son ödeme tarihi ;15.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;299-TL, Son ödeme tarihi ;14.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;299-TL, Son ödeme tarihi ;15.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;299-TL, Son ödeme tarihi ;13.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;119-TL, Son ödeme tarihi ;14.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;119-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;119-TL, Son ödeme tarihi ;13.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;119-TL, Son ödeme tarihi ;12.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;119-TL, Son ödeme tarihi ;12.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;119-TL, Son ödeme tarihi ;12.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;119-TL, Son ödeme tarihi ;10.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;123-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;123-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;123-TL, Son ödeme tarihi ;08.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;123-TL, Son ödeme tarihi ;07.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;135-TL, Son ödeme tarihi ;08.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;135-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;135-TL, Son ödeme tarihi ;07.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;135-TL, Son ödeme tarihi ;06.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;135-TL, Son ödeme tarihi ;08.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;135-TL, Son ödeme tarihi ;05.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;129-TL, Son ödeme tarihi ;22.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;129-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;129-TL, Son ödeme tarihi ;21.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;129-TL, Son ödeme tarihi ;20.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;129-TL, Son ödeme tarihi ;22.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;129-TL, Son ödeme tarihi ;19.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;411-TL, Son ödeme tarihi ;18.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;411-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;411-TL, Son ödeme tarihi ;15.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;411-TL, Son ödeme tarihi ;14.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;411-TL, Son ödeme tarihi ;15.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;125-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;125-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;125-TL, Son ödeme tarihi ;08.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;125-TL, Son ödeme tarihi ;07.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;125-TL, Son ödeme tarihi ;08.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;1352-TL, Son ödeme tarihi ;25.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;3244-TL, Son ödeme tarihi ;25.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;3244-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ...LMT.ŞTİ., Senet No: ..., Senet bedeli;3244-TL, Son ödeme tarihi ;22.05.2019
+-Şube Kodu; ..., Keşideci; ...LMT.ŞTİ., Senet No: ..., Senet bedeli;3244-TL, Son ödeme tarihi ;21.06.2019
+-Şube Kodu; ..., Keşideci; ...LMT.ŞTİ., Senet No: ..., Senet bedeli;3244-TL, Son ödeme tarihi ;22.07.2019
+-Şube Kodu; ..., Keşideci; ...LMT.ŞTİ., Senet No: ..., Senet bedeli;3244-TL, Son ödeme tarihi ;20.08.2019
+-Şube Kodu; ..., Keşideci; ...LMT.ŞTİ., Senet No: ..., Senet bedeli;3244-TL, Son ödeme tarihi ;19.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;08.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;07.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;08.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;06.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet bedeli;110-TL, Son ödeme tarihi ;05.09.2019 olmak üzere işbu bonoların, davacı tarafından kayıp edildiği kanaatine varıldığı, yapılan araştırmada bulunamadığı, bonolar ile ilgili Ticaret Sicil Gazetesi'nde en son 20/05/2019 tarihinde olmak üzere gerekli ilanların yapıldığı, ilk ilan tarihinden itibaren üç aylık süre içerisinde bonolar ile ilgili olarak mahkememize müracaat eden ya da hak talebinde bulunan olmadığı anlaşılmakla davanın kabulüne karar verilerek aşağıdaki şekilde hüküm kurulmuştur.
+Davaya konu; Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;263-TL, Son ödeme tarihi ;07.03.2019 ve Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;263-TL, Son ödeme tarihi;08.04.2019 olan 2 adet bonolar yönünden verilen ihtiyati tedbir kararı gereği bedelleri borçlu ... tarafından ödenmiş olmakla bu bonolar yönünden iptal talebinin reddine karar vermek gerekmiş, vade tarihlerinden itibaren 3 aylık ilan süresi henüz dolmayan bonolar yönünden ise; tefrik kararı verilerek ayrı bir esasa kaydına karar verilmiş ve buna dair aşağıdaki şekilde hüküm kurmak gerekmiştir.
+HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;
+1-Davanın KISMEN KABULÜ İLE,
+Davaya konu; Şube Kodu; ..., Keşideci; ... LTD ŞTİ Senet No: ... Senet bedeli; 250-TL-, Son ödeme tarihi; 11.03.2019
+-Şube Kodu; ..., Keşideci; ... LTD ŞTİ Senet No: ..., Senet bedeli; 250-TL, Son ödeme tarihi; 08.04.2019
+-Şube Kodu; ..., Keşideci; ... LTD ŞTİ Senet No: ..., Senet bedeli; 250-TL, Son ödeme tarihi ; 08.05.2019
+-Şube Kodu; ..., Keşideci; ... LTD ŞTİ Senet No: ..., Senet bedeli; 250-TL, Son ödeme tarihi ; 07.06.2019
+-Şube Kodu; ..., Keşideci; ... LTD ŞTİ Senet No: ..., Senet bedeli; 249-TL, Son ödeme tarihi ;08.07.2019
+-Şube Kodu; ..., Keşideci; ... LTD ŞTİ Senet No: ..., Senet bedeli; 121-TL, Son ödeme tarihi ;06.08.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 840-TL, Son ödeme tarihi ;25.03.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 840-TL, Son ödeme tarihi ;24.04.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 164-TL, Son ödeme tarihi ;14.03.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 164-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 164-TL, Son ödeme tarihi ;13.05.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 164-TL, Son ödeme tarihi ;12.06.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 164-TL, Son ödeme tarihi ;12.07.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 164-TL, Son ödeme tarihi ;12.08.2019
+-Şube Kodu; ..., Keşideci; ... Senet No:..., Senet bedeli;119-TL, Son ödeme tarihi ;22.03.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 119-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 119-TL, Son ödeme tarihi ;21.05.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 119-TL, Son ödeme tarihi ;20.06.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 119-TL, Son ödeme tarihi ;22.07.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 119-TL, Son ödeme tarihi ;19.08.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 119-TL, Son ödeme tarihi ;18.09.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 110-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 110-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 110-TL, Son ödeme tarihi ;08.05.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 110-TL, Son ödeme tarihi ;07.06.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 110-TL, Son ödeme tarihi ;08.07.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 110-TL, Son ödeme tarihi ;06.08.2019
+-Şube Kodu; ..., Keşideci; ... Senet No: ..., Senet bedeli; 110-TL, Son ödeme tarihi ;05.09.2019
+-Şube Kodu; ..., Keşideci; ... LTD.ŞTİ. Senet No: ..., Senet bedeli; 354-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ... LTD.ŞTİ. Senet No: ..., Senet bedeli; 354-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ... LTD.ŞTİ. Senet No: ..., Senet bedeli; 354-TL, Son ödeme tarihi ;08.05.2019
+-Şube Kodu; ..., Keşideci; ... LTD.ŞTİ. Senet No: ..., Senet bedeli; 354-TL, Son ödeme tarihi ;07.06.2019
+-Şube Kodu; ..., Keşideci; ... LTD.ŞTİ. Senet No: ..., Senet bedeli; 354-TL, Son ödeme tarihi ;08.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli; 110-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli; 110-TL, Son ödeme tarihi ;09.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli; 110-TL, Son ödeme tarihi ;09.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli; 193-TL, Son ödeme tarihi ;25.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;193-TL, Son ödeme tarihi ;24.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;193-TL, Son ödeme tarihi ;23.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;193-TL, Son ödeme tarihi ;24.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;193-TL, Son ödeme tarihi ;22.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;10.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;10.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;10.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;09.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;08.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;09.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;445-TL, Son ödeme tarihi ;25.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;445-TL, Son ödeme tarihi ;24.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;445-TL, Son ödeme tarihi ;23.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;445-TL, Son ödeme tarihi ;24.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;443-TL, Son ödeme tarihi ;22.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;162-TL, Son ödeme tarihi ;21.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;120-TL, Son ödeme tarihi ;08.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;120-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;120-TL, Son ödeme tarihi ;07.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;18.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;16.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;16.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;17.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., 100-TL, Son ödeme tarihi ;15.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;14.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;13.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli; 8804-TL, Son ödeme tarihi ; 25.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli; 8804-TL, Son ödeme tarihi ;24.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli; 8804-TL, Son ödeme tarihi ;23.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli; 8804-TL, Son ödeme tarihi ;24.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ... Senet bedeli; 8804 22.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli; 8804-TL, Son ödeme tarihi; 21.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;102-TL, Son ödeme tarihi ;18.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;102-TL, Son ödeme tarihi ;16.04.2019
+-Şube Kodu; ..., Keşideci; ...,Senet No: ..., Senet bedeli;102-TL, Son ödeme tarihi ;16.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;102-TL, Son ödeme tarihi ;17.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;102-TL, Son ödeme tarihi ;15.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;102-TL, Son ödeme tarihi ;14.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;247-TL, Son ödeme tarihi ;22.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;247-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;247-TL, Son ödeme tarihi ;21.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;247-TL, Son ödeme tarihi ;20.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;247-TL, Son ödeme tarihi ;22.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;247-TL, Son ödeme tarihi ;19.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;247-TL, Son ödeme tarihi ;18.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;153-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;153-TL, Son ödeme tarihi ;10.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;153-TL, Son ödeme tarihi ;10.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;153-TL, Son ödeme tarihi ;10.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;153-TL, Son ödeme tarihi ;09.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;153-TL, Son ödeme tarihi ;08.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;153-TL, Son ödeme tarihi ;09.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;234-TL, Son ödeme tarihi ;18.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;234-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;234-TL, Son ödeme tarihi ;15.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;234-TL, Son ödeme tarihi ;14.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;233-TL, Son ödeme tarihi ;15.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;211-TL, Son ödeme tarihi ;13.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;182-TL, Son ödeme tarihi ;15.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;182-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;182-TL, Son ödeme tarihi ;14.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;182-TL, Son ödeme tarihi ;13.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;182-TL, Son ödeme tarihi ;15.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;182-TL, Son ödeme tarihi ;12.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;182-TL, Son ödeme tarihi ;11.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;08.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;07.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;08.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;25.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;22.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;21.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;22.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;20.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;115-TL, Son ödeme tarihi ;19.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;940-TL, Son ödeme tarihi ;22.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;940-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;940-TL, Son ödeme tarihi ;21.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;940-TL, Son ödeme tarihi ;20.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;940-TL, Son ödeme tarihi ;22.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;940-TL, Son ödeme tarihi ;19.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;940-TL, Son ödeme tarihi ;18.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;250-TL, Son ödeme tarihi ;22.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;250-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;250-TL, Son ödeme tarihi ;21.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;250-TL, Son ödeme tarihi ;20.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;250-TL, Son ödeme tarihi ;22.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;250-TL, Son ödeme tarihi ;19.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;136-TL, Son ödeme tarihi ;14.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;136-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;136-TL, Son ödeme tarihi ;13.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;413-TL, Son ödeme tarihi ;07.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;413-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;413-TL, Son ödeme tarihi ;06.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;413-TL, Son ödeme tarihi ;05.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;412-TL, Son ödeme tarihi ;05.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;391-TL, Son ödeme tarihi ;05.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;106-TL, Son ödeme tarihi ;14.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;106-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;106-TL, Son ödeme tarihi ;13.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;409-TL, Son ödeme tarihi ;21.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;409-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;409-TL, Son ödeme tarihi ;20.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;409-TL, Son ödeme tarihi ;19.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;409-TL, Son ödeme tarihi ;19.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;166-TL, Son ödeme tarihi ;25.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;166-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;166-TL, Son ödeme tarihi ;22.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;166-TL, Son ödeme tarihi ;21.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;166-TL, Son ödeme tarihi ;22.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;166-TL, Son ödeme tarihi ;20.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;131-TL, Son ödeme tarihi ;07.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;131-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;131-TL, Son ödeme tarihi ;06.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;131-TL, Son ödeme tarihi ;05.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;131-TL, Son ödeme tarihi ;05.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;131-TL, Son ödeme tarihi ;05.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;121-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;121-TL, Son ödeme tarihi ;10.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;121-TL, Son ödeme tarihi ;10.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;121-TL, Son ödeme tarihi ;10.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;121-TL, Son ödeme tarihi ;09.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;319-TL, Son ödeme tarihi ;07.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;319-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;319-TL, Son ödeme tarihi ;06.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;319-TL, Son ödeme tarihi ;05.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;319-TL, Son ödeme tarihi ;05.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;159-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;159-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;159-TL, Son ödeme tarihi ;08.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;159-TL, Son ödeme tarihi ;07.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;159-TL, Son ödeme tarihi ;08.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;159-TL, Son ödeme tarihi ;06.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;18.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;15.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;14.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;15.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;13.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;12.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;18.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;15.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;14.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;15.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;13.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;111-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;111-TL, Son ödeme tarihi ;10.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;111-TL, Son ödeme tarihi ;10.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;111-TL, Son ödeme tarihi ;10.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;111-TL, Son ödeme tarihi ;09.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;111-TL, Son ödeme tarihi ;08.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;4171-TL, Son ödeme tarihi ;25.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;104-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;104-TL, Son ödeme tarihi ;10.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;104-TL, Son ödeme tarihi ;10.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;104-TL, Son ödeme tarihi ;10.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;348-TL, Son ödeme tarihi ;25.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;348-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;348-TL, Son ödeme tarihi ;22.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;348-TL, Son ödeme tarihi ;21.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;349-TL, Son ödeme tarihi ;22.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;285-TL, Son ödeme tarihi ;20.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;285-TL, Son ödeme tarihi ;19.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;142-TL, Son ödeme tarihi ;07.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;142-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;142-TL, Son ödeme tarihi ;06.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;125-TL, Son ödeme tarihi ;25.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;125-TL, Son ödeme tarihi ;24.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;125-TL, Son ödeme tarihi ;24.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;125-TL, Son ödeme tarihi ;24.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;125-TL, Son ödeme tarihi ;23.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;125-TL, Son ödeme tarihi ;22.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;136-TL, Son ödeme tarihi ;21.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;136-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;136-TL, Son ödeme tarihi ;20.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;120-TL, Son ödeme tarihi ;07.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;120-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;120-TL, Son ödeme tarihi ;06.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;120-TL, Son ödeme tarihi ;05.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;120-TL, Son ödeme tarihi ;05.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;120-TL, Son ödeme tarihi ;05.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;254-TL, Son ödeme tarihi ;18.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;254-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;254-TL, Son ödeme tarihi ;15.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;254-TL, Son ödeme tarihi ;14.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;254-TL, Son ödeme tarihi ;15.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;254-TL, Son ödeme tarihi ;13.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;254-TL, Son ödeme tarihi ;12.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;477-TL, Son ödeme tarihi ;21.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;477-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;477-TL, Son ödeme tarihi ;20.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;477-TL, Son ödeme tarihi ;19.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;477-TL, Son ödeme tarihi ;19.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;477-TL, Son ödeme tarihi ;19.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;18.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;15.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;14.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;100-TL, Son ödeme tarihi ;15.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;123-TL, Son ödeme tarihi ;14.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;123-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;123-TL, Son ödeme tarihi ;13.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;123-TL, Son ödeme tarihi ;12.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;123-TL, Son ödeme tarihi ;12.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;299-TL, Son ödeme tarihi ;18.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;299-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;299-TL, Son ödeme tarihi ;15.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;299-TL, Son ödeme tarihi ;14.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;299-TL, Son ödeme tarihi ;15.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;299-TL, Son ödeme tarihi ;13.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;119-TL, Son ödeme tarihi ;14.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;119-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;119-TL, Son ödeme tarihi ;13.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;119-TL, Son ödeme tarihi ;12.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;119-TL, Son ödeme tarihi ;12.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;119-TL, Son ödeme tarihi ;12.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;119-TL, Son ödeme tarihi ;10.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;123-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;123-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;123-TL, Son ödeme tarihi ;08.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;123-TL, Son ödeme tarihi ;07.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;135-TL, Son ödeme tarihi ;08.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;135-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;135-TL, Son ödeme tarihi ;07.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;135-TL, Son ödeme tarihi ;06.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;135-TL, Son ödeme tarihi ;08.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;135-TL, Son ödeme tarihi ;05.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;129-TL, Son ödeme tarihi ;22.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;129-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;129-TL, Son ödeme tarihi ;21.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;129-TL, Son ödeme tarihi ;20.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;129-TL, Son ödeme tarihi ;22.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;129-TL, Son ödeme tarihi ;19.08.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;411-TL, Son ödeme tarihi ;18.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;411-TL, Son ödeme tarihi ;15.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;411-TL, Son ödeme tarihi ;15.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;411-TL, Son ödeme tarihi ;14.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;411-TL, Son ödeme tarihi ;15.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;125-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;125-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;125-TL, Son ödeme tarihi ;08.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;125-TL, Son ödeme tarihi ;07.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;125-TL, Son ödeme tarihi ;08.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;1352-TL, Son ödeme tarihi ;25.03.2019
+-Şube Kodu; ..., Keşideci; ...LMT.ŞTİ., Senet No: ..., Senet bedeli;3244-TL, Son ödeme tarihi ;25.03.2019
+-Şube Kodu; ..., Keşideci; ...LMT.ŞTİ., Senet No: ..., Senet bedeli;3244-TL, Son ödeme tarihi ;22.04.2019
+-Şube Kodu; ..., Keşideci; ...LMT.ŞTİ., Senet No: ..., Senet bedeli;3244-TL, Son ödeme tarihi ;22.05.2019
+-Şube Kodu; ..., Keşideci; ...LMT.ŞTİ., Senet No: ..., Senet bedeli;3244-TL, Son ödeme tarihi ;21.06.2019
+-Şube Kodu; ..., Keşideci; ...LMT.ŞTİ., Senet No: ..., Senet bedeli;3244-TL, Son ödeme tarihi ;22.07.2019
+-Şube Kodu; ..., Keşideci; ...LMT.ŞTİ., Senet No: ..., Senet bedeli;3244-TL, Son ödeme tarihi ;20.08.2019
+-Şube Kodu; ..., Keşideci; ...LMT.ŞTİ., Senet No: ..., Senet bedeli;3244-TL, Son ödeme tarihi ;19.09.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;11.03.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;08.04.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;08.05.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;07.06.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;08.07.2019
+-Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;110-TL, Son ödeme tarihi ;06.08.2019
+-Şube Kodu; ..., Keşideci; ... ..., Senet bedeli;110-TL, Son ödeme tarihi ;05.09.2019 olmak üzere işbu bonoların ZAYİ NEDENİYLE İPTALİNE,
+2- Davaya konu; Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;263-TL, Son ödeme tarihi ;07.03.2019 ve Şube Kodu; ..., Keşideci; ..., Senet No: ..., Senet bedeli;263-TL, Son ödeme tarihi ;08.04.2019 olan 2 adet bonolar yönünden REDDİNE,
+3-Davacı taraf 6219 sayılı yasanın geçici 5.maddesi gereğince harçtan muaf olduğundan bu hususta karar verilmesine yer olmadığına,
+4-Yargılama giderinin davacı üzerinde bırakılmasına,
+5-Davacı tarafça yatırılan gider avansından kullanılmayan kısmın karar kesinleştiğinde ve talep halinde davacı tarafa iadesine,
+Dair ; davacı vekili ile ilgili ... ün yüzüne karşı, gerekçeli kararın tebliğinden itibaren iki hafta içerisinde mahkememize ya da mahkememize gönderilmek üzere istinaf dilekçesi sunulmak suretiyle İstanbul Bölge Adliye Mahkemesi nezdinde istinaf kanun yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı. 27/12/2019
+
+Katip ...
+
+Hakim ...
