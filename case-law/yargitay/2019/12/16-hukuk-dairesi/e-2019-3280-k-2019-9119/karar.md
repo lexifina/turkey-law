@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2019/3280 E. , 2019/9119 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında, ... Mahallesi çalışma alanında bulunan, 238 ada 1 parsel 9.210,35 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve taşınmaz üzerindeki fındık bahçesinin 1964 yılından beri ... kızı ...'in kullanımında olduğu şerhi yazılarak Hazine adına tespit edilmiştir. Davacı ...oğlu ..., miras yoluyla gelen hakka dayanarak, taşınmazda tüm ... Dinç mirasçıları lehine kullanım şerhi verilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, dava konusu 238 ada 1 parsel sayılı taşınmazın kadastro tutanağının beyanlar hanesindeki kullanım şerhinin iptaline, taşınmazın (isimleri ve payları açıkça yazılmak suretiyle) tarafların müşterek murisi olan ... Dinç mirasçılarının müştereken kullanımlarında olduğunun şerhine karar verilmiş; hüküm, davacı ... vekili ile davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve mirasçılar arasında oluşan kesin hüküm terekeyi bağlamayacağına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, davalı Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 27.12.2019 gününde oybirliği ile karar verildi.
