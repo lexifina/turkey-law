@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 1.Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "İstanbul 1.Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "esas_no": "2019/355",
+  "karar_no": "2019/478",
+  "decision_date": "2019-12-30",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=555254500",
+  "source_id": "555254500",
+  "source_sha256": "201bf63beb2f12fc1586ebde54b33c573d89871e9c3de3a0003fd1e1212ebd51",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:555254500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
