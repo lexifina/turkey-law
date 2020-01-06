@@ -1,0 +1,20 @@
+3. Ceza Dairesi 2019/16383 E. , 2020/106 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama
+HÜKÜMLER : Mahkumiyet
+TEMYİZ EDENLER : Sanıklar müdafiileri
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık ... hakkında katılan ...'a yönelik kasten yaralama eylemi nedeniyle kurulan mahkumiyet hükmüne ilişkin yapılan temyiz incelemesinde;
+Sanığın yaralama eyleminin, katılanın hayati tehlike geçirmesine ve organlarından birinin işlevinin sürekli yitirilmesine neden olması karşısında; TCK'nin 86/1. maddesine göre temel hapis cezasının, aynı olayda iki nitelikli halin (TCK 87/1-a, ve 87/2-b maddelerinin) birleşmesi nedeniyle TCK'nin 61. maddesindeki ölçütler ve TCK'nin 3. maddesindeki orantılılık ilkesi dikkate alınarak alt sınırdan uzaklaşılarak sonuca etkili olacak şekilde tayin edilmesi gerekirken yazılı şekilde cezanın alt sınırdan belirlenmesi suretiyle eksik cezaya hükmedilmesi aleyhe temyiz olmadığından tebliğnamedeki düşünceye iştirak edilmemiş ve bu husus bozma nedeni yapılmamıştır,
+Sanık hakkında 5237 sayılı TCK'nin 53/1. maddesi uygulanmamış ise de, hak yoksunuğu kasıtlı suçtan verilen hapis cezasına mahkumiyetin kanuni sonucu olup, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı iptal kararı da gözetilerek infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık müdafiinin yerinde görülmeyen temyiz sebeplerinin reddiyle hükmün istem gibi ONANMASINA,
+2) Sanık ... hakkında katılan ...'a yönelik kasten yaralama eylemi nedeniyle kurulan mahkumiyet hükmüne ilişkin yapılan temyiz incelemesinde;
+a- Oluşa ve tüm dosya içeriğine göre, kavga sırasında sanık ...'un elinde bıçak bulunduğu, sanık ...'nın ise sopayla katılanı yaraladığı kabul edilip, eylemleri müstakilen değerlendirilerek, meydana gelen ağır neticeden sanık ... sorumlu tutulmamış ise de; sanıklar ... ve ...'nın fikir ve eylem birliği içerisinde mağdura karşı silahla kasten yaralama suçunu işlemeleri karşısında, her iki sanığın aynı suçu işleme kararının icrası kapsamında iştirak halinde eylemlerini gerçekleştirmeleri nedeniyle, 5237 sayılı TCK'nin 37/1. maddesi gereğince, aynı Kanun'un 86/1, 3-e, 87/2 -b- son maddelerinin uygulanması gerektiği gözetilmeden, yazılı şekilde hüküm kurulması suretiyle eksik ceza tayini,
+Kabule göre de;
+b- Sanığın 5237 sayılı TCK'nin 86/1, 86/3-e. maddeleri uyarınca belirlenen cezasından TCK'nin 62. maddesi uyarınca (1/6) oranında indirim uygulanması sırasında hesap hatası yapılarak " 1 yıl 3 ay " hapis cezası yerine "1 yıl 5 ay 15 gün" hapis cezasına hükmedilmesi suretiyle fazla ceza tayini,
+c- Uzun sürekli hapis cezası ertelenen sanık hakkında TCK'nin 51/3. maddesi gereğince belirlenen denetim süresinin, hükmolunan hapis cezasından daha az olamayacağının gözetilmemesi,
+d- Uzun süreli hapis cezası ertelenen sanık hakkında, hapis cezasına mahkumiyetin kanuni sonucu olarak TCK'nin 53/1. maddesindeki hak yoksunluklarına karar verilmesi gerektiği gözetilmemiş ise de, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile bazı kısımların iptal edilmesi hususu da dikkate alınarak sanığın hukuki durumunun değerlendirilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme uygun olarak BOZULMASINA, ceza miktarı açısından CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınmasına, 06.01.2020 gününde oy birliğiyle karar verildi.
