@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2019/8215 E. , 2020/95 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali, suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1- Sanık ... hakkında hırsızlık suçundan kurulan hükme yönelik sanığın ve katılanlar vekilinin temyiz istemlerinin incelenmesinde;
+Mahkemece, sanık hakkında alt sınırdan uzaklaşılmak suretiyle tayin olunan ceza miktarına göre, tebliğnamedeki bozma düşüncesine iştirak edilmemiş; 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 karar sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün isteme aykırı olarak ONANMASINA,
+2- Sanık ... hakkında konut dokunulmazlığının ihlali suçundan kurulan hüküm ile sanık ... hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan kurulan hükme yönelik sanıkların ve katılanlar vekilinin temyiz istemlerinin incelenmesinde;
+Oluşa ve dosya içeriğine göre; mahkemenin sanık ...’in eyleminin suç eşyasının satın alınması veya kabul edilmesi suçunu oluşturduğuna ilişkin ve sanık ... hakkında konut dokunulmazlığının ihlali suçu yönünden alt sınırdan ceza tayinine ilişkin delilleri kabul ve değerlendirmesinde isabetsizlik bulunmadığından tebliğnamedeki bozma düşüncelerine iştirak edilmemiş; 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 karar sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak,
+a) 24.10.2019 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun'un 26. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, 5237 sayılı TCK'nın 165/1. maddesinde düzenlenen suç eşyasının satın alınması veya kabul edilmesi suçunun uzlaşma kapsamına alındığı nazara alınarak, uzlaştırma işlemi yapılıp sonucuna göre sanık ...’in hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+b) Olay yerinden elde edilen kan izlerinin birden fazla kişiye ait olması ve tanık ...’ın suç saatinde olay yeri civarında iki kişiyi gördüğünü beyan etmesi karşısında, atılı konut dokunulmazlığının ihlali suçunun birden fazla kişi ile birlikte işlendiği anlaşılmakla; sanık ... hakkında konut dokunulmazlığının ihlali suçundan kurulan hükümde 5237 sayılı TCK’nın 119/1-c maddesinin uygulanması gerektiği gözetilmeden yazılı şekilde eksik ceza tayini,
+Bozmayı gerektirmiş, sanıkların ve katılanlar vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebeplerden dolayı BOZULMASINA, 06/01/2020 gününde oybirliğiyle karar verildi.
