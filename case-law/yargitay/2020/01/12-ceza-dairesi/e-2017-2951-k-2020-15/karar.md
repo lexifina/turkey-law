@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2017/2951 E. , 2020/15 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1, 50/4, 50/1-a, 52/4, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Olay günü askerli görevini şoför olarak yapan sanığın idaresindeki askeri kamyonetle, saat 01:15 sularında, meskun mahal dışındaki, bölünmüş, iki şeritli, tek yönlü, 7 metre genişliğindeki, asfalt kaplama, düz, kuru yolda seyir halindeyken, direksiyon hakimiyetini kaybederek sağından doğru yoldan çıkarak önce bir reklam tabelasına ve daha sonra da park halinde duran araçlara tam kusurlu olarak çarptığı, çarpmanın etkisiyle savrulan araçtaki Güner'in araçtan dışarı düşerek öldüğü olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusur durumuna, eksik incelemeye ve sair nedenlere ilişkin itirazlarının reddine, ancak;
+Sanık hakkında belirlenen 2 yıl 6 ay süreli hapis cezasının adli para cezasına çevrilmesi esnasında netice cezaya esas gün tam sayısı ve uygulama maddeleri tam olarak gösterilmeyerek CMK'nın 232/6. maddesine aykırı davranılması;
+Kanuna aykırı olup, hükmün 5320 sayılı Kanunun 8/1. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak yeniden yargılama yapmayı gerektirmeyen bu hususun aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının paraya çevirmeye ilişkin "dördüncü" paragrafının hükümden çıkarılarak yerine "Sanık hakkında hükmedilen uzun süreli hapis cezasının suçun işlenmesindeki özellikler göz önüne alınarak TCK'nın 50/1-a, 50/4, 52/3. maddeleri gereğince 910 gün karşılığı adli para cezasına çevrilmesine, aynı Kanunun 50/1-a ve 52/2. maddeleri gereğince bir günlüğü taktiren 20,00 TL üzerinden paraya çevrilerek sanığın neticeten 18.200.00 TL adli para cezası ile cezalandırılmasına" ibaresinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun olan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 06/01/2020 tarihinde oy birliğiyle karar verildi.
