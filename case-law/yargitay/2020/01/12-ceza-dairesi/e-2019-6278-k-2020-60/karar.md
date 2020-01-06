@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2019/6278 E. , 2020/60 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK’nın 179/3-2, 62, 50/1-a, 52/2 maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre,
+Kasıtlı suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1. maddesinde yer alan ölçütlerden olan failin kastı, suçun işleniş biçimi ile meydana gelen tehlikenin ağırlığı nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken; olay günü yapılan rutin yol kontrolünde durdurulan ve güvenli sürüş yeteneğini ortadan kaldıracak şekilde 1,94 promil alkollü olarak araç kullandığı tespit edilen sanık hakkında, tespit edilen alkol promil miktarı itibariyle kastının yoğunluğu ve meydana gelen tehlikenin ağırlığı gözetilerek, alt sınırdan uzaklaşılarak hak ve nesafete uygun bir ceza tayini yerine, sanık hakkında eksik cezaya hükmolunması,
+Kabul ve uygulamaya göre ise;
+1-Sanık hakkında hükmedilen kısa süreli hapis cezasının adli para cezasına çevrilmesine karar verilirken uygulanan Kanun maddesinin TCK’nın 50/3 delaletiyle 50/1-a maddesi olarak gösterilmesi gerekirken, TCK 50/1-a maddesi olarak gösterilmesi,
+2-Sanığın adli sicil kaydına konu ilamın 3167 sayılı Kanuna aykırılık suçuna ilişkin olması, hükümden önce 03/12/2012 tarih ve 28193 (Mükerrer) sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 31/01/2012 gün ve 6273 sayılı Kanun ile 5941 sayılı Çek Kanununa eklenen geçici 3. maddenin 7. fıkrasındaki düzenleme ile, sanığın adli sicil kaydında yer alan hükmün açıklanmasının geri bırakılması kararına konu eylemin suç olmaktan çıkartılması karşısında; mahkemece “Sanığın HAGB niteliğinde adli sicil kaydının bulunması nazara alındığında” şeklindeki dosya kapsamına uygun olmayan gerekçe ile sanık hakkında 5271 sayılı CMK'nın 231/5. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+Kanuna aykırı olup, mahalli Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 06/01/2020 tarihinde oybirliğiyle karar verildi.
