@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2019/9545 E. , 2020/43 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1)Sanık hakkında hırsızlık suçundan verilen hapis cezaları hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilirken, 5271 sayılı CMK'nun 231. maddesinde sayılan nesnel ve öznel koşulların değerlendirilip buna ilişkin gerekçelerin gösterilmesi gerektiği, sanığın adli sicil kaydına göre daha önce kasıtlı suçtan mahkumiyetinin bulunmadığı, adli sicil kaydındaki ilamın hükmün açıklanmasının geri bırakılmasına ilişkin olduğu ve atılı suçun 6545 sayılı Kanun'un 72. maddesi ile değişik 5271 sayılı CMK'nun 231/8. maddesinin yürürlüğe girmesinden önce işlendiği, dolayısıyla hükmün açıklanmasının geri bırakılmasına karar verilmesi için aranan 5271 sayılı CMK'nun 231/6-a maddesinde gösterilen “Kasıtlı suçtan mahkum olmama” nesnel koşulunun bulunduğu, müşteki ...’nın zararının giderilmiş olması nedeniyle de hükmün açıklanmasının geri bırakılmasına ilişkin nesnel koşullardan bir diğeri olan mağdurun maddi bir zararının olmadığı da gözetilerek, sanık hakkında 5271 sayılı CMK'nun 231. maddesinin 6. fıkrasının (b) bendinde belirtilen, “Sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması” öznel koşulunun da TCK’nun 62. maddesinin uygulanma gerekçesinde gerçekleştiğinin açıklanmış olması karşısında, sanık hakkında “Hükmün açıklanmasının geri bırakılması kararı bulunduğundan” biçimindeki yasal ve yeterli olmayan gerekçe ile hırsızlık suçundan hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Kabule göre de;
+2) T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 06.01.2020 tarihinde oy birliğiyle karar verildi.
