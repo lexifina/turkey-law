@@ -1,0 +1,14 @@
+17. Ceza Dairesi 2019/11348 E. , 2020/60 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1- Sanığın apartmanın alt katında yer alan iş yeri önünde, yolun kenarına konulmuş bulunan masa üzerinden cep telefonu çalma biçimindeki eyleminde masanın bulunduğu alanın tel örgü, duvar ve benzeri araçlarla çevrili bina veya eklentileri niteliğinde olup olmadığının tespiti açısından gerekirse mahallinde keşif yapılarak suç vasfı belirlendikten sonra, sonucuna göre eylemin 5237 sayılı TCK 141/1, 142/2-h maddelerinden hangisine uyduğunun tartışılıp değerlendirilmesi gerekirken, eksik kovuşturma ile yazılı şekilde 5237 sayılı TCK' nun 141/1 maddesinden hüküm kurulması,
+2- Sanık hakkında tekerrür uygulanmasına esas alınan ilamda yer alan birden fazla mahkumiyet hükmünden en ağır olan belirlenerek sanığın cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi gerektiği gözetilmeden birden fazla mahkumiyet hükmü içeren ilam bütünü ile tekerrüre esas alınacak şekilde karar verilmesi,
+3- Kabule göre de;
+Hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK' nun 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK' nun 141. maddesinde tanımı yapılan hırsızlık suçunun uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK' nun 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek 6763 sayılı Kanunun 35. maddesi ile değişik CMK' nun 254. maddesi uyarınca aynı kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...’ın temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, aleyhe temyiz bulunmadığından 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 326/son maddesi uyarınca sanığın kazanılmış hakkının gözetilmesine, 06.01.2020 tarihinde oy birliğiyle karar verildi.
