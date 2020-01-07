@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2019/8453 E. , 2020/258 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi, hırsızlık, konut dokunulmazlığını ihlal
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak,
+1. 24.10.2019 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun'un 26. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, sanık ...’ın eylemine uyan 5237 sayılı TCK'nın 165/1. maddesinde düzenlenen suç eşyasının satın alınması veya kabul edilmesi suçunun uzlaşma kapsamına alındığı nazara alınarak, uzlaştırma işlemi yapılıp sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+2. Sanık ... hakkında tekerrüre esas alınan Kahramanmaraş 3. Asliye Ceza Mahkemesinin 03.02.2010 tarihli, 2007/832 Esas, 2010/148 Karar sayılı ilamında birden fazla suçtan verilmiş cezalar olduğu gözetilerek, bu cezalardan en ağırının tekerrüre esas alınması gerektiği gözetilmeden, ilamın tamamının tekerrüre esas alınması suretiyle yazılı şekilde hüküm kurulması,
+3. Sanıklar ... ve ...’in tüm aşamalarda üzerilerine atılı suçları kabul etmemeleri karşısında, sanık ...’nin suç atma niteliğindeki soyut beyanları dışında, sanıkların atılı hırsızlık ve konut dokunulmazlığının ihlal suçlarını işlediklerine dair, her türlü şüpheden uzak, mahkumiyetlerine yeterli, kesin ve inandırıcı delil elde edilemediğinden beraatleri yerine yazılı şekilde mahkumiyetlerine karar verilmesi,
+4. Kabule göre de;
+Sanık ... hakkında tekerrüre esas alınan Kahramanmaraş Kapatılan 2. Sulh Ceza Mahkemesinin 07.06.2011 tarihli, 2010/918 esas, 2011/782 karar sayılı ilamındaki mahkûmiyetin kullanmak için uyuşturucu madde bulundurma suçuna ilişkin olması ve hükümden sonra 18/06/2014 tarihli Resmi Gazete'de yayımlanarak 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanun'la yeniden düzenlenen TCK’nın 191. maddesi ile aynı Kanun’la 5320 sayılı Kanun’a eklenen geçici 7. maddenin 2. fıkrası gereğince uyarlanması sonucu "hükmün açıklanmasının geri bırakılmasına" ve koşulları gerçekleştiğinde CMK'nın 231. maddesinin 10. fıkrası uyarınca "davanın düşmesine" karar verileceğinin öngörülmesi nedeniyle tekerrüre esas alınamayacağının kabulünde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı istem gibi BOZULMASINA, 07.01.2020 gününde oybirliğiyle karar verildi.
