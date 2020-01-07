@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2019/4424 E. , 2020/188 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Taksirle yaralama
+Hüküm :TCK’nın 89/4, 62, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanığın idaresindeki otomobil ile gündüz vakti bölünmüş tek yönlü caddede seyri sırasında olay mahalline geldiğinde seyrine göre sağından karşıdan karşıya geçmeye çalışan ve yolun büyük bölümünü tamamlamış olan yayalara 12 metre fren izi bırakarak aracının sol ön kısımları ile çarpması sonucu bir kişinin basit, bir kişinin hayat fonksiyonlarına (2.) derece etkileyecek şekilde kırık oluşmasına asli kusuruyla neden olduğu olayda, mahkemenin kabul ve takdirinde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusurlu olmadığına ve sair temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulunun 07.07.2009 tarih ve 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (g) bendinde yer alan "failin güttüğü amaç ve saiki" gerekçesine, (b) bendinde yer alan ''suçun işlenmesinde kullanılan araçlar'' gerekçesine ve (f) bendinde yer alan ''failin kasta dayalı kusurunun ağırlığı'' gerekçesine dayanılamayacağının gözetilmemesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; sanığa verilen temel cezanın belirlenmesinde gösterilen diğer gerekçeler yasal ve yeterli olduğundan, hüküm fıkrasının birinci paragrafında yer alan “suçun işlenmesinde kullanılan araçlar”, “kast veya” ve “sanığın güttüğü amaç ve saik” ibarelerinin hükümden çıkarılması suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 07.01.2020 tarihinde oybirliğiyle karar verildi.
