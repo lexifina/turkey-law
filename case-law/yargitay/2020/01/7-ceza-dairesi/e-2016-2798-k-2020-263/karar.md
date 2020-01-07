@@ -1,0 +1,21 @@
+7. Ceza Dairesi 2016/2798 E. , 2020/263 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 Sayılı Kanuna Muhalefet
+HÜKÜM : Hükümlülük, sanık ... hakkında erteleme; müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Sanık ... hakkındaki hükme yönelik üst Cumhuriyet Savcısı ile sanık ...’in temyiz itirazlarının incelenmesinde;
+1.5237 sayılı TCK'nun 53/4. maddesinde yer alan "Kısa süreli hapis cezası ertelenmiş veya fiili işlediği sırada onsekiz yaşını doldurmamış olan kişiler hakkında birinci fıkra hükmü uygulanmaz" hükmüne aykırı olarak, sanık hakkında erteli 1 yıl 8 ay hapis cezasına hükmolunduğu halde güvenlik tedbiri olması nedeniyle kazanılmış hakka konu olmayan TCK'nun 53/1. maddesi gereğince hak yoksunluklarına hükmedilmemesi,
+2. Dava konusu kaçak eşyanın 5607 sayılı Yasanın 13/1. maddesi yollamasıyla 5237 sayılı TCK'nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerekirken yazılı şekilde “TCK'nun 54. maddesi gereğince müsaderesine" hükmedilmesi,
+3. CMK'nun 326/2. maddesi uyarınca sebebiyet verdikleri yargılama giderlerinin sanıklara eşit olarak yükletilmesi gerekirken, yazılı şekilde müştereken ve müteselsilen alınmasına karar verilmesi,
+Yasaya aykırı, Üst Cumhuriyet Savcısı ile sanık ...’in temyiz itirazları bu nedenlerle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi uyarınca;
+1. Hükmün A-7 bendinde yer alan ''TCK'nun 53/4. maddesinde öngörülen düzenleme nazara alınarak, sanık hakkında TCK'nun 53/1. maddesinin tatbikine yer olmadığına,'' ifadesinin çıkartılarak hükme "24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 08/10/2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı kararındaki iptal edilen hususlar gözetilerek, 5237 sayılı TCK’nun 53/1-2-3. madde ve fıkralarının tatbikine," ifadesinin eklenmesi,
+2. Hükmün müsadereye ilişkin 10. bendindeki “...TCK’nun 54. maddesi...” ibaresinin çıkartılarak, yerine"...5607 sayılı Yasanın 13/1. maddesi yollamasıyla 5237 sayılı TCK'nun 54/4. maddesi” ibaresinin yazılması,
+3. Hükmün yargılama giderine ilişkin 13. bendinde yer alan "...müştereken ve müteselsilen..." ifadesinin çıkartılarak yerine "...eşit olarak..." ifadesinin eklenmesi ile diğer hususların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA,
+II) Sanık ...’nun temyiz itirazlarının incelenmesinde;
+Dairemizce de kabul gören Yargıtay Ceza Genel Kurulu'nun 08.04.2014 tarih ve 2013/7-591 Esas, 2014/171 Karar sayılı kararında ayrıntıları belirtildiği gibi; suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işleniş yer ve zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özellikler birlikte değerlendirilip, sanığın eylemlerini bir suç işleme kararının icrası kapsamında gerçekleştirip gerçekleştirmediği ve hakkında TCK'nun 43. maddesinin uygulanıp uygulanmayacağı hususlarının tartışılarak belirlenmesi bakımından;
+Temyiz incelenmesine konu bu dosyaya ilişkin suç tarihinin 03.02.2012, iddianame düzenleme tarihinin ise 25.04.2012 olduğu,
+Yapılan UYAP sorgulamasında Dairemizin 2017/8134 Esas sırasında kayıtlı olan Sakarya 1. Asliye Ceza Mahkemesi'nin 2012/393 Esas, 2013/1290 Karar sayılı dosyada suç tarihinin 10.03.2012, iddianame düzenleme tarihinin ise 26.03.2012 olduğu,
+Bu dosyadaki eylemin benzer suç vasfına yönelik olduğu gözetilerek suç tarihine ve işlenen suçun niteliğine göre adı geçen sanığın eylemlerinin TCK'nun 43. maddesi kapsamında zincirleme biçimde kaçakçılık suçunu oluşturup oluşturmadığının takdir ve değerlendirilmesi bakımından dosyanın incelenmesi, gerektiğinde birleştirilmesi ve sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 07.01.2020 tarihinde oy birliğiyle karar verildi.
