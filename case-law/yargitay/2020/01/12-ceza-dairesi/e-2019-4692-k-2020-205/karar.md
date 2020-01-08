@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2019/4692 E. , 2020/205 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62/1, 50/4, 50/1-a, 52/2-4, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık ...'in sevk ve idaresindeki otomobili ile gündüz vakti, yerleşim yeri içerisinde, bölünmüş asfalt kaplı yol üzerinde Düşkünler Yurdu istikametine seyri sırasında, beyanına göre solundan geçen aracın , ...ve ...’ın basit tıbbi müdahale ile giderilir şekilde yaralanmalarıyla neticelenen olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, sanığın bilirkişi raporuna, eksik inceleme ile karar verildiğine, ceza miktarına, hakkında lehe kanun maddelerinin uygulanmadığına ve sair nedenlere ilişkin temyiz itirazlarının reddine; ancak;
+Sanık hakkında hükmedilen kısa süreli hapis cezasının adli para cezasına çevrilmesine karar verilirken, adli para cezasının belirlenmesine esas alınan tam gün sayısının gösterilmemesi suretiyle TCK'nın 52/3. maddesine aykırı hareket edilmesi;
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün adli para cezasına çevirmeye ilişkin (3.) paragrafının hükümden çıkarılması ve yerine “Sanığın kişilik ve sosyal özellikleri nazara alınarak, sanığa verilen hapis cezasının 50/1-a maddesi gereğince adli para cezasına çevrilmesine, sanığa verilen adli para cezasının TCK'nın 52/3. maddesi gereğince 300 tam gün karşılığı adli para cezası olarak belirlenmesine, TCK'nın 52/2. maddesi gereğince sanığın ekonomik ve şahsi halleri gözönünde bulundurularak bir gün karşılığı adli para cezasının takdiren 20 tl olarak hesabıyla 6000 tl adli para cezası ile cezalandırılmasına “ibarelerinin eklenmesine ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA; 08.01.2020 tarihinde oybirliğiyle karar verildi.
