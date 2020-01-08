@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2018/3840 E. , 2020/135 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Konya 2. Asliye Ticaret Mahkemesi'nce verilen 30/05/2017 gün ve 2017/279 - 2017/458 sayılı kararı bozan Daire'nin 14/05/2018 gün ve 2017/3449 - 2018/3512 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili; davalının müvekkili aleyhine Almanya’da alacak davası açtığını, Almanya Stuttgart Eyalet Mahkemesi’nce davanın kabulüne karar verildiğini, işbu yabancı mahkeme kararının Konya 4. Asliye Hukuk Mahkemesi'nin 2010/472 Esas sayılı dosyası ile tenfizine karar verildiğini ve tenfiz kararının Yargıtay incelemesinden geçerek kesinleştiğini, bunun üzerine müvekkili tarafından davalının tenfiz davasındaki avukatının banka hesabına 30/11/2012 tarihinde toplam 122.062,67 EURO’nun TL karşılığınca ödemede bulunulduğunu, ancak davalının tenfiz kararına konu yabancı mahkeme ilamındaki tüm haklarını tahsil etmesine rağmen elinde kalan müvekkili şirkete ait hisse senetlerini iade etmeyerek sebepsiz zenginleştiğini, ayrıca aslında yabancı mahkeme ve tenfiz kararı gereği müvekkilinin davalıya 99.557,31 EURO ödeme yapması gerekirken fazladan 22.505,36 EURO fazla ödemede bulunduğunu ileri sürerek davalıda bulunan 1860 adet hisse senetlerinin müvekkiline iadesine ve 22.505,36 EURO’nun banka yoluyla gönderildiği tarihinden itibaren bankaların uyguladığı en yüksek döviz mevduat faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı davanın reddini savunmuştur.
+Mahkemece uyulan bozma ilamı sonrasında yapılan yargılamada iddia, savunma ve tüm dosya kapsamına göre davanın kısmen kabulüne dair verilen karar davalı vekilinin temyizi üzerine Dairemizce bozulmuştur.
+Bu kez davacı vekili karar düzeltme talebinde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 38,50 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 477,45 TL para cezasının karar düzeltilmesini isteyen davacı alınarak Hazine'ye gelir kaydedilmesine, 08/01/2020 tarihinde oybirliğiyle karar verildi.
