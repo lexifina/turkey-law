@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2017/15952 E. , 2020/355 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Muhafaza görevini kötüye kullanması
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+5607 sayılı Yasanın 10/1 maddesindeki "Bu Kanunda tanımlanan suçların işlenmesinde kullanılan taşıtlara, Ceza Muhakemesi Kanunu'nun 128 inci maddesinin dördüncü fıkrası hükmüne göre elkonulur." şeklindeki ve CMK'nın 128/4 maddesindeki "Kara, deniz ve hava ulaşım araçları hakkında verilen elkoyma kararı, bu araçların kayıtlı bulunduğu sicile şerh verilmek suretiyle icra olunur." şeklindeki düzenlemeler nazara alındığında; sanık adına tescilli otomobilin 5607 sayılı Yasaya muhalefet suçu nedeniyle kolluk tarafından fiilen elkonulmasından sonra 13/10/2013 tarihli "Yediemin olarak teslim tutanağı" başlıklı tutanak ile yine sanığa yediemin sıfatıyla teslim edilmesinin mevzuata uygun bir elkoyma işlemi olmadığı, Pasinler Sulh Ceza Mahkemesi'nin 2013/519 Değişik İş sayılı Kararı ile 22.11.2013 tarihinde CMK 128/4 maddesi gereği sicile şerh verilmek suretiyle el konulma işleminin yediemin teslim tutanağından sonraki tarihte verildiği nazara alındığında müsnet suçun unsurlarının oluşmayacağı gözetilmeden, sanığın beraati yerine yazılı şekilde mahkumiyetine karar verilmesi, Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, CMUK.nın 325. maddesi uyarınca bozmanın hükmü temyiz etmeyen sanık ...'a siyaretine, 08.01.2020 gününde oybirliğiyle karar verildi.
