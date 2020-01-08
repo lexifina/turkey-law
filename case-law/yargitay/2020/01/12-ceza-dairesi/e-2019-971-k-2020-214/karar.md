@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2019/971 E. , 2020/214 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Haberleşmenin gizliliğini ihlal
+Hüküm : TCK'nın 123/3, 62, 50/1-a, 52/2-3-4. maddeleri gereğince mahkumiyet
+
+Haberleşmenin gizliliğini ihlal suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...’nin, mağdur ... tarafından twitter hesabına gönderilen mesajları, aynı sitede, belirsiz sayıdaki birden fazla kişinin okuyup, öğrenebileceği şekilde paylaşarak, kendisiyle yapılan haberleşmelerin içeriğini mağdurun rızası olmaksızın alenen ifşa etmesi ve yayımlaması biçiminde sübut bulan eyleminin, TCK'nın 132/3. madde ve fıkrasında tanımlanan haberleşmenin gizliliğini ihlal suçunu oluşturduğuna dair yerel mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine, ancak;
+Sanığın, üzerine atılı TCK'nın 132/3. madde ve fıkrasındaki haberleşmenin gizliliğini ihlal suçunun sübut bulduğu kabul edilmesine rağmen ve anılan suç için bir yıldan üç yıla kadar hapis cezası öngörülmüş olup, temel ceza 1 yıl hapis cezası olarak tayin edildiği ve sonraki uygulama bu ceza miktarı esas alınarak belirlendiği halde, hüküm fıkrasının ilk paragrafında, sehven; “cezanın alt sınırının üstünde teşdiden TCK'nın 123/3. maddesi” ibareleri yazılarak, hükümde karışıklığa neden olunması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanun’un 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılama gerektirmeyen bu konuda, aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının ilk paragrafının, “Yapılan yargılama sonunda, sanığa yüklenen haberleşmenin gizliliğini ihlal suçunun sanık tarafından işlendiğinin sabit olduğu anlaşıldığından, sanığın, sübut bulan eyleminden dolayı TCK'nın 132/3. madde ve fıkrası gereğince, aynı Kanun'un 61/1. madde ve fıkrasındaki ölçütler göz önünde bulundurularak,
+takdiren alt sınırdan 1 yıl hapis cezası ile cezalandırılmasına,” ibareleri ile değiştirilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 08.01.2020 tarihinde oybirliğiyle karar verildi.
