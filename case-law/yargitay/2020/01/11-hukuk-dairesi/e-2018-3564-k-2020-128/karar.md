@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2018/3564 E. , 2020/128 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 12. Asliye Ticaret Mahkemesi'nce verilen 18/02/2016 gün ve 2015/156 - 2016/89 sayılı kararı düzeltilerek onayan Daire'nin 12/04/2018 gün ve 2017/1986 - 2018/2693 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili; davalının özelleştirme kapsamına alınması ve 20 ayrı dağıtım şirketine ayrılması kapsamında müvekkili ile davalı arasında 24.07.2006 tarihinde "İşletme Hakkı Devir Sözleşmesi (İHDS)” akdedildiğini, anılan sözleşmenin üçüncü kişilerin hak iddialarını düzenleyen 7. maddesinde dağıtım faaliyetinin yürütülmesi amacıyla gerçekleştirilen iş ve işlemlerden kaynaklanan sorumluluğun dönemsel olarak paylaştırıldığını, anılan sözleşmeden önce dağıtım faaliyetlerin davalı tarafından yürütüldüğü sırada davalı ile dava dışı üçüncü kişi arasında yapılan endeks okuma sözleşmesinden kaynaklanan alacak için müvekkili aleyhine açılan dava sonucunda müvekkili tarafından icra dosyasına toplam 290.307,92 TL ödeme yapıldığını ileri sürerek bu meblağın ödeme tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline ayrıca 100,00 TL temyiz harç ve masrafının ödenme tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiş, yargılama sırasında temyiz harç ve masrafı talebini 5.000,00 TL olarak ıslah etmiştir.
+Davalı davanın reddini savunmuştur.
+Mahkemece yapılan yargılamada iddia, savunma ve tüm dosya kapsamına göre davanın kabulüne dair verilen karar taraf vekillerinin temyizi üzerine Dairemizce düzelterek onanmıştır.
+Davalı vekili bu kez karar düzeltme talebinde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 38,50 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 477,45 TL para cezasının karar düzeltilmesini isteyen davalıdan alınarak Hazine'ye gelir kaydedilmesine, 08/01/2020 tarihinde oyçokluğuyla karar verildi.
+
+KARŞI OY
+
+Dairenin, 12.04.2018 gün ve 2017/1986 Esas, 2018/2693 Karar sayılı düzeltilerek onama ilamındaki karşı oy gerekçesi doğrultusunda, davalı vekilinin karar düzeltme isteminin kabulü ile onama ilamının kaldırılarak, dava reddedilmek üzere yerel mahkeme kararının bozulmasına karar verilmesi gerekirken yazılı şekilde davalı vekilinin karar düzeltme isteminin reddine ilişkin sayın çoğunluk görüşüne karşıyız.
