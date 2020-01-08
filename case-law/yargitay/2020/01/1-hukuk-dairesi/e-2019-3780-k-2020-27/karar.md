@@ -1,0 +1,8 @@
+1. Hukuk Dairesi 2019/3780 E. , 2020/27 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TENKİS
+
+Taraflar arasındaki davadan dolayı İzmir 6.Asliye Hukuk Mahkemesinden verilen 21.03.2016 gün ve 2015/84 Esas 2016/116 Karar sayılı hükmün onanmasına ilişkin olan 26.06.2019 gün ve 10965-4085 sayılı kararın düzeltilmesi süresinde davacı vekili tarafından istenilmiş olmakla, dosya incelendi gereği görüşülüp düşünüldü:
+-KARAR-
+Karar düzeltme dilekçesinde yazılı nedenler HUMK'nun 440. maddesinde gösterilen dört halden hiçbirine uymamaktadır. Bu nedenle, 6100 sayılı Yasanın geçici 3. maddesi yollamasıyla karar düzeltme isteklerinin REDDİNE, HUMK'nun 442/3. maddesi ve 4421 sayılı Yasa gereğince takdiren 460,00 TL para cezası ve 492 sayılı Harçlar Kanunu uyarınca bakiye 20.80 TL karar düzeltme harcının davacıdan alınmasına, 08/01/2020 tarihinde oybirliğiyle karar verildi.
