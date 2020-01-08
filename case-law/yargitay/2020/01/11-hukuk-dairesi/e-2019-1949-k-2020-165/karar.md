@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2019/1949 E. , 2020/165 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Iğdır 2. Asliye Hukuk Mahkemesince bozmaya uyularak verilen 12.12.2018 tarih ve 2015/80-2018/465 sayılı kararın Yargıtayca incelenmesinin davacı vekili tarafından istenildiği ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, 1987 yılında nama yazılı hisse senedi satın alarak davalı şirketin ortağı olduğunu, 2000 yılında şirketin sermaye artırım kararı aldığını, sermaye artırımına uymayan ortakların şirket ile ilişiğinin kesildiğini ileri sürerek davalı şirketin ortağı olduğunun tespiti ile dava tarihi itibariyle hisse değerinin tespitini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılamaya ve dosya kapsamına göre; şirket yönetim kurulunun şirket ana sözleşmesinin ve genel kurulun vermiş olduğu yetki kapsamında iş ve işlemler yapacağı, bu kapsamda ıskata dayanak yönetim kurulunca alınan bir nevi sermaye artırımına icbar niteliğindeki kararın yok hükmünde olduğu, bu karara icazet verilmesinin kararı geçerli hale getirmeyeceği ve bu durumda ıskata dayanak yönetim kurulu kararı ile bunu onaylayan genel kurul kararının yok hükmünde olduğu, ticaret sicil kayıtlarına göre davalı şirketin sermayesinin dava tarihi itibariyle 500.000,00 TL olduğu, davacı vakfın ise 10.000.000 TL ile hissedar olduğu, 5083 sayılı Kanun ile bu hissenin karşılığının günümüzde 10,00 TL'ye karşılık geldiği, bu haliyle davacı vakfın davalı şirketteki payının (10,00TL/500.000,00TL=)%0,002 olduğu gerekçesiyle davanın kabulü ile davacının ıskatına ilişkin davalı şirketin 16/11/2000 tarihli yönetim kurulu kararı ve 24/08/2002 tarihli genel kurul kararının yok hükmünde olduğunun tespitine, davacının davalı şirketle %0,002 pay karşılığı 10 TL sermaye ile hissedar olduğunun tespitine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 10,00 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 08/01/2020 tarihinde oybirliğiyle karar verildi.
