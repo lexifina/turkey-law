@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2018/3766 E. , 2020/211 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada... 3. Asliye Ticaret Mahkemesi'nce verilen 24/03/2016 gün ve 2014/1464 - 2016/196 sayılı kararı onayan Daire'nin 21/03/2018 gün ve 2016/9397 - 2018/2153 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu'nun 5219 sayılı Kanun ile değişik 440/III-1 nci maddesi uyarınca 01/01/2018 tarihinden itibaren karar düzeltme sınırının 15.910,00 TL'ye yükseltilmiş olmasına ve somut olayda ise, daacı tarafça, davalı şirkette sahip olduğu 300 adet hissenin değerinin tespiti ile bedelinin tahsili istemi ile açılan işbu davada, hisse bedelinin tahsili istemi yönünden davanın açılmamış sayılmasına, hissenin değerinin belirlenmesi yönünden ise, hukuki yarar yokluğundan reddine karar verilmesine, davanın da 10.000,00 TL üzerinden açılıp, harçlandırılmış olmasına, bu miktarın yukarıda anılan Kanun hükmü uyarınca karar düzeltme sınırının altında kalmasına göre, Dairemizin 21.03.2018 tarihli kararına yönelik karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davacıya iadesine, 09/01/2020 tarihinde oybirliğiyle karar verildi.
