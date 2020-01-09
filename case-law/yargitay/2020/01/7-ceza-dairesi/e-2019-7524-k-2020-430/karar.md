@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2019/7524 E. , 2020/430 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Olay tutanağına göre iş yerinde kaçak sigara sattığı yönünde ihbar bulunan sanığın iş yerine giden kolluk görevlilerinin, sanığa ihbardan bahsetmeleri üzerine sanığın ayakkabı kutuları ile kolilerden çıkardığı kaçak sigara ve kıyılmış tütünü kendi rızasıyla polislere teslim etmesi şeklinde gerçekleşen olayda;
+Sanığın iş yerinde arama yapılmasına dayanak teşkil eden mahkemece verilmiş usulüne uygun bir arama kararı olmadığı gibi, gecikmesinde sakınca olduğu gerekçesiyle Cumhuriyet Savcısı tarafından da verilmiş bir yazılı arama izni de bulunmaması karşısında, hukuka aykırı arama sonucu ele geçen eşyanın yasak delil niteliğinde olduğu, ele geçirilen eşyaların kaçak olmasının durumu değiştirmeyeceği nazara alındığında sanığın beraati yerine mahkumiyetine hükmedilmesi,
+Kabule göre de;
+1. Sanık hakkında suç tarihinde yürürlükte bulunan ve 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasanın 89. maddesiyle değişik 5607 sayılı Yasanın 3/18-son cümle delaletiyle anılan yasanın 3/5. maddesi uyarınca temel ceza belirlendikten sonra 3/10. madde ve fıkrası gereğince uygulama yapılması ve yine aynı Yasanın 3/22. maddesinin de uygulama şartlarının oluşup oluşmadığının değerlendirilmesi gerektiği gözetilmeden yazılı şekilde hüküm tesisi,
+2. 5237 sayılı TCK'nun 61 ve 3/1. maddeleri uyarınca alt ve üst sınırlar arasında temel ceza belirlenirken, suçun işleniş biçimi, suçun işlenmesinde kullanılan araçlar, suçun işlendiği zaman ve yer, suçun konusunun önem ve değeri, meydana gelen zarar veya tehlikenin ağırlığı, failin kastı ve işlenen suçun ağırlığıyla orantılı ceza tayini gerekirken dosya kapsamına göre sanığın benzer olaylarla karşılaştırıldığında vehamet arz etmeyen fiili ile ceza arasındaki dengeyi bozacak şekilde teşdidi gerektirmediği halde alt sınırdan ceza tayini yerine, hakkaniyet ölçüleri ile bağdaşmayacak biçimde alt sınırdan uzaklaşılarak hüküm kurulması suretiyle sanık hakkında fazla ceza tayini,
+3. 24.11.2015 tarihli 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+4. Kaçak sigaraların 5607 sayılı Yasanın 13/1. maddesi yollamasıyla 5237 sayılı TCK'nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerektiği gözetilmeden yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 09.01.2020 tarihinde oy birliğiyle karar verildi
