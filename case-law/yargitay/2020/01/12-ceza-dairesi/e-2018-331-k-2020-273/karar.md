@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/331 E. , 2020/273 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 5271 sayılı CMK'nın 231/11 maddesi uyarınca hükmün açıklanması ile, 2863 sayılı Kanunun 65/1, TCK'nın 62, 52/2, 53. maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+2863 sayılı Kanuna aykırılık suçundan suçundan yapılan yargılama sonunda, 2863 sayılı Kanunun 65/1, TCK’nın 62, 52/2, 53. maddeleri gereğince 1 yıl 8 ay hapis ve 80 TL adli para cezası ile cezası ile cezalandırılmasına, 5271 sayılı CMK'nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası gereğince 5 yıllık denetim süresine tabi tutulmasına dair Selçuk Asliye Ceza Mahkemesinin 09/01/2014 tarih ve 2013/298 Esas, 2014/7 Karar sayılı kararının 31/03/2014 tarihinde kesinleşmesine müteakip, sanığın denetim süresi içinde 08/08/2014 tarihinde trafik güvenliğini tehlikeye sokma suçunu işlediği sabit kabul edilerek Selçuk Asliye Ceza Mahkemesinin 30/10/2014 tarihli ilamı ile mahkumiyetine hükmedildiği, anılan hükmün 20/01/2016 tarihinde kesinleştiği, ihbar üzerine dosya yeniden ele alınarak 5271 sayılı CMK’nın 231/11. maddesi gereğince hükmün açıklanmasına dair Selçuk Asliye Ceza Mahkemesinin 23/03/2017 tarih ve 2016/179 Esas, 2017/174 Karar sayılı kararını kapsayan dosya incelendi:
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24/11/2015 günlü Resmi Gazete'de yayımlanan 08/10/2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, sanığın suç işleme kastının bulunmadığına, lehe hükümlerin uygulanmadığına ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 09/01/2020 tarihinde oybirliğiyle karar verildi.
