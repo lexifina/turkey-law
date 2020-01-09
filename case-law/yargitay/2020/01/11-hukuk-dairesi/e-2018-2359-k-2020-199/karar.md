@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2018/2359 E. , 2020/199 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ...11.Asliye Ticaret Mahkemesi'nce verilen 16/02/2016 gün ve 2014/538-2016/43 sayılı kararı red-duzelterek onama Daire'nin 15/02/2018 gün ve 2016/7674-2018/1087 sayılı kararı aleyhinde davalı Banka vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Mahkemece, davanın kısmen kabulüne dair verilen kararın, davalı banka vekili, fer'i müdahil TMSF vekili ve OYAK vekilince temyizi üzerine Dairemizin 15.02.2018 günlü ilamı ile davalı banka ve fer'i müdahil TMSF yararına düzeltilerek onanması kararına karşı davalı banka vekili tarafından karar düzeltme isteminde bulunulmuş ise de Dairemiz ilamının fer'i müdahil TMSF vekiline tebliğ edilmediğinin, tebliğ edildi ise de tebliğ evrakının dosya arasında bulunmadığının anlaşılması karşısında Dairemiz ilamı TMSF vekiline tebliğ edilmedi ise Dairemiz ilamının usulüne uygun şekilde tebliği sağlanarak yasal karar düzeltme süresinin geçmesi de beklendikten sonra, tebliğ edilmiş ise tebliği evrakının dosya arasına alınmasından sonra her halükarda davalı banka vekilinin karar düzeltme istemlerinin incelemesinin yapılması için iade edilmek üzere dosyanın mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenle eksik hususun ikmali için dosyanın mahalline GERİ ÇEVRİLMESİNE, 09/01/2020 tarihinde oybirliğiyle karar verildi.
