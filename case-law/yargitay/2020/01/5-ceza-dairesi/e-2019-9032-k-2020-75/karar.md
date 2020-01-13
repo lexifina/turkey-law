@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9032 E. , 2020/75 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Uludere Asliye Ceza Mahkemesiyle Taşköprü Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Uludere Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Taşköprü Asliye Ceza Mahkemesinin 28/11/2018 gün ve 2018/415 E. 2018/388 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/01/2020 tarihinde oy birliğiyle karar verildi.
