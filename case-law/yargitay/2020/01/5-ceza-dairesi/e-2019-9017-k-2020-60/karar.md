@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9017 E. , 2020/60 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Niğde 1. Ağır Ceza Mahkemesiyle Konya 3. Ağır Ceza Mahkemesi ve Ereğli (Konya) Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Konya 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Niğde 1. Ağır Ceza Mahkemesinin 21/10/2019 gün ve 2019/252 E. 2019/390 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/01/2020 tarihinde oy birliğiyle karar verildi.
