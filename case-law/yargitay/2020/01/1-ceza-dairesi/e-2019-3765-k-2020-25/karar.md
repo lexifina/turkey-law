@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2019/3765 E. , 2020/25 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : İzmir 10. Ağır Ceza Mahkemesinin 24/12/2018 tarih, 2018/228 (E) ve 2018/533 (K) sayılı ilamı ile; sanıkların TCK'nin 81/1, 35/2, 53, 58. maddeleri uyarınca ayrı ayrı 12 yıl hapis cezasına yönelik istinaf istemlerinin esastan reddine.
+
+TÜRK MİLLETİ ADINA
+
+Şikayetçi ...’ün 23.10.2018 tarihli celsede davaya katılmak istediğini, 13/12/2018 tarihli celsede ise sanık ... hakkındaki şikayetinden vazgeçtiğini, ancak; diğer sanıklara yönelik şikayetinin devam ettiğini bildirdiği, Yargıtay Ceza Genel Kurulunun 06.03.2007 tarih ve 31/56 sayılı ve Ceza Genel Kurulunun 19.10.2010 tarih ve 2010/149-205 sayılı kararları uyarınca, ilk derece mahkemesince karara bağlanmayan katılma isteklerinin, temyiz incelemesi sırasında karara bağlanması mümkün görüldüğünden, katılma talep eden ...’ün kasten öldürmeye teşebbüs suçundan açılan kamu davasında katılan olarak KABULÜNE karar verilerek, sanıklar ... ve ...’ın, katılana yönelik kasten öldürmeye teşebbüs suçundan kurulan mahkumiyet hükümlerinin sanıklar ve müdafileri tarafından temyiz edilmesi üzerine yapılan incelemede;
+İzmir Bölge Adliye Mahkemesi 1. Ceza Dairesinin vermiş olduğu 08.02.2019 tarih ve 2019/321 esas, 2019/286 sayılı kararında isabetsizlik görülmemiş olduğundan, sanık ... ve müdafiinin; sübuta, meşru savunma hükümlerinin gözetilmesi gerektiğine, haksız tahrike; sanık ... ve müdafiinin; eksik incelemeye, sübuta yönelen ve yerinde görülmeyen sair temyiz itirazlarının 5271 sayılı CMK'nin 302/1. maddesi uyarınca ESASTAN REDDİNE, aynı Kanunun 304/1. maddesi uyarınca dosyanın İzmir 10. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, sanık hakkında tayin olunan ceza miktarı ile tutuklu kaldığı süre dikkate alınarak sanık ... müdafiinin tahliye taleplerinin REDDİNE, 13/01/2020 gününde oy birliği ile karar verildi.
