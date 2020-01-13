@@ -1,0 +1,29 @@
+10. Hukuk Dairesi 2018/3750 E. , 2020/56 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+
+Dava, hizmet tespiti ve prime esas kazanç tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, davanın kabulüne dair verilen karara karşı davalılardan Kurum vekili tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 10. Hukuk Dairesince istinaf isteminin esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 10. Hukuk Dairesince verilen kararın, davalılardan Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi
+I-İSTEM:
+Davacı vekili, davacının 17.01.2011 - 14.10.2013 tarihleri arasında davalı işverene ait işyerinde usta yardımcısı olarak günlük 40,00 TL yevmiye karşılığı çalışmasına rağmen hizmet süresinin ve sigorta primine esas kazanç miktarının eksik bildirildiğini belirtmek sureti ile 17.01.2011 - 17.07.2011 tarihleri arasındaki eksik hizmet süresinin ve sigortalı çalışmalarının Kuruma bildirildiği sürede de sigorta primine esas gerçek kazanç miktarının tespitine karar verilmesini talep etmiştir.
+II-CEVAP:
+Davalı Kurum vekili, davanın reddine karar verilmesini talep etmiştir.
+Davalı ... İnş. Müh. Sağ. Hiz. Gıda Bil. Eğt. ve Öğrt. Hiz. Ltd. Şti. vekili, zamanaşımı itirazında bulunduklarını ve davacının iddialarının haksız ve mesnetsiz olduğunu belirtmek sureti ile davanın reddine karar verilmesini talep etmiştir.
+III-MAHKEME KARARI:
+A-İLK DERECE MAHKEME KARARI
+Mahkeme, “1-Davanın kabulü ile; Davacının davalı şirkete ait 21519.46.01 sicil sayılı işyerinde 17/01/2011 - 17/07/2011 tarihleri arasında asgari ücretin 1,64 katı ücretle hizmet akdi ile sigortalı olarak çalıştığının tespiti ile, davacının 17/07/2011 - 14/10/2013 tarihleri arasında davalı işyerinden bildirilmesi gereken sigorta primine esas kazancının asgari ücretin 1,64 katı olduğunun tespitine,” karar vermiştir.
+
+B-BÖLGE ADLİYE MAHKEMESİ KARARI
+Davalı Kurum vekilinin istinaf isteminin 6100 sayılı HMK'nın 353/1-b.1 maddesi uyarınca esastan reddine karar verilmiştir.
+IV-TEMYİZ KANUN YOLUNA BAŞVURU VE NEDENLERİ:
+Davalı Kurum vekili, tanıkların çelişkili beyanlarda bulunduklarını, Kurum kayıtları ile aynı mahiyetteki deliller ile aksi ispat edilmesi gereken davada, eksik inceleme yapılmak sureti ile hukuka aykırı hüküm kurulduğunu, kararın bozulmasını talep etmiştir.
+V-İLGİLİ HUKUK KURALLARI VE ESASIN İNCELEMESİ:
+1-Hizmet tespitine yönelik davanın kabulü yerindedir.
+2-Prime esas kazanç tespitine yönelik talebe gelince;
+Davanın yasal dayanaklarından olan 5510 sayılı Kanunun “Prime esas kazançlar” başlıklı 80. maddesinin 1. fıkrasında, sigortalıların prime esas kazançlarının nasıl belirleneceği açıklanmıştır. 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun; 288. maddesinde, bir hakkın doğumu, düşürülmesi, devri, değiştirilmesi, yenilenmesi, ertelenmesi, ikrarı ve itfası amacıyla yapılan hukuki işlemlerin, yapıldıkları zamanki miktar veya değerleri belir bir tutarı geçtiği takdirde senetle kanıtlanması gerektiği, bu hukuki işlemlerin miktar veya değeri, ödeme veya borçtan kurtarma (ibra) gibi herhangi bir sebeple belir bir tutardan aşağı düşse bile senetsiz kanıtlanamayacağı bildirilmiş, 289. maddesinde, 288. madde uyarınca senetle kanıtlanması gereken konularda yukarıdaki hükümler hatırlatılarak karşı tarafın açık muvafakati durumunda tanık dinlenebileceği, 292. maddesinde de, senetle kanıtlanması zorunlu konularda yazılı bir delil başlangıcı varsa tanık dinlenebileceği açıklanarak delil başlangıcının, dava konusunun tamamen kanıtlanmasına yeterli olmamakla birlikte, bunun var olduğunu gösteren ve aleyhine sunulmuş olan tarafça verilen kağıt ve belgeler olduğu belirtilmiştir. 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanununun 200. ve 202. maddelerinde de bu düzenlemeler korunmuştur.
+Kuruma ödenmesi gereken sigorta primlerinin hesabında gerçek ücretin/kazancın esas alınması gerekmektedir. Ücret tutarı maddede belirtilen sınırları aştığı takdirde, tespiti gereken gerçek ücretin; hukuksal geçerliliğe sahip olarak düzenlenmiş bulunmaları kaydıyla, sigortalının imzasını içeren aylık ücreti gösteren para makbuzları, banka kayıtları, ticari defter kayıtları, ücret bordroları gibi belgelerle kanıtlanması olanaklıdır. Yazılı delille ispat sınırının altında kalan miktar için tanık dinlenebileceği gibi, tespiti istenen miktar sınırı aşsa dahi varlığı iddia edilen çalışmanın öncesine ve sonrasına ait yazılı delil başlangıcı sayılabilecek belgeler bulunuyorsa tanık dinlenmesi mümkündür. Nitekim Yargıtay Hukuk Genel Kurulu’nun 20.10.2010 gün ve 2010/10-480 Esas - 2010/523 Karar, 20.10.2010 gün ve 2010/10-481 Esas - 2010/524 Karar, 20.10.2010 gün ve 2010/10-482 Esas - 2010/525 Karar, 19.10.2011 gün ve 2011/10-608 Esas - 2011/649 Karar, 19.06.2013 gün ve 2012/10-1617 Esas - 2013/850 Karar sayılı ilamlarında da aynı görüş ve yaklaşım benimsenmiştir.
+Prime esas kazanç tespiti istemine ilişkin olarak yukarıda belirtilen açıklamalar kapsamında irdeleme yapılarak karar verilmesi gerekirken mevcut şekilde karar verilmesi hatalı olmuştur.
+O hâlde, davalılardan Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve ... Bölge Adliye Mahkemesi 10. Hukuk Dairesinin istinaf başvurusunun esastan reddine ilişkin kararının kaldırılarak İlk Derece Mahkemesince verilen hüküm bozulmalıdır.
+SONUÇ: ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi kararının HMK'nın 373/1 maddesi gereğince kaldırılarak temyiz edilen ilk derece mahkemesi hükmünün yukarıda açıklanan nedenlerle BOZULMASINA, dosyanın kararı veren İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, 13/01/2020 gününde oybirliğiyle karar verildi.
