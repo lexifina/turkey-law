@@ -1,0 +1,21 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+16. HUKUK DAİRESİ
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+DOSYA NO: 2019/2919 Esas
+KARAR NO : 2020/24
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL 11. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 10/10/2019
+NUMARASI : 2019/49 E. - 2019/743 K.
+DAVANIN KONUSU: 3. Şahıs Tarafından Açılan Menfi Tespit
+KARAR TARİHİ: 13/01/2020
+İstinaf incelemesi için dairemize gönderilen dosyanın ilk incelemesi tamamlanmış olmakla, HMK 353. ve 356. maddeleri gereğince dosya içeriğine göre duruşma yapılmasına gerek görülmeden dosya üzerinde yapılan inceleme sonucu;
+G E R E Ğ İ D Ü Ş Ü N Ü L D Ü :TARAFLARIN İDDİA VE SAVUNMALARININ ÖZETİ DAVA: Üçüncü kişi/davacı vekili dava dilekçesinde özetle; alacaklı davalı ... San. Ve Tic. A.Ş.tarafından, borçlu davalı ... ve diğer takip borçluları aleyhine İstanbul .... İcra Müdürlüğünün ... Esas sayılı dosyasından kambiyo senetlerine özgü takip başlatıldığını, takip dosyasından müvekkili şirkete gönderilen birinci ve ikinci haciz ihbarnamelerine, o dönemde şirket yetkilisi olan davalı ... tarafından kötüniyetli olarak itiraz edilmemesi üzerine müvekkilinin takip dosyasından dolayı borçlu konumuna geçtiğini ve müvekkili şirketin taşınmazı üzerine haciz tesis edildiğini, takip dosyasından üçüncü haciz ihbarnamesinin gönderildiğini, müvekkilinin takip borçlusu davalı borçlu ...'e borçlu olmadığını ileri sürerek dilekçesinde bildirdiği diğer nedenlerle İstanbul ... İcra Müdürlüğünün ... Esas sayılı dosyasında borçlu davalı ...'e, müvekkili şirketteki payına bağlı hak ve alacağı dışında borçlu olunmadığının tespitine karar verilmesini talep ve dava etmiştir.
+CEVAP:Davalı şirket vekili cevap dilekçesinde özetle; müvekkilinin alacağının tahsili amacıyla başlatılan takip dosyasından üçüncü kişi davacıya gönderilen birinci ve ikinci haciz ihbarnamelerine cevap verilmemesi nedeniyle borcun yedinde olduğunun varsayıldığını, davacının işbu menfi tespit davasını ispat mecburiyeti bulunduğunu belirterek davanın reddini savunmuştur.
+İLK DERECE MAHKEMESİNİN KARARI:İlk derece mahkemesince yapılan yargılama sonucunda, uyuşmazlığın asliye hukuk mahkemesinin görev alanına girdiği, görevli mahkemenin genel mahkemeler olduğu, tarafların tacir olmasının ve temel ilişkinin ticari olmasının görev yönünden etkisinin bulunmadığı gerekçesi ile HMK'nın 114/1-c ve 115/2.maddeleri gereği görev dava şartı yokluğu nedeni ile davanın usulden reddine karar verilmiştir.
+İSTİNAF İSTEMİ:Davacı vekili istinaf dilekçesinde özetle; tarafların tacir olduğu ve müvekkilinin davalı şirket ile doğrudan ilişkisinin olmamasının sonucu değiştirmeyeceğini, TTK 3,4 ve 5 maddeleri gereğince Asliye Ticaret Mahkemesi'nin görevli olduğunu belirterek ilk derece mahkemesinin kararının kaldırılmasını talep etmiştir.
+İNCELEME VE GEREKÇE:Dava, İİK 89. maddesine dayalı olarak üçüncü kişi tarafından açılan menfi tespit davasıdır.İlk derece mahkemesince davanın usulden reddine karar verilmiş olup karara karşı davacı vekili istinaf kanun yoluna başvurmuştur.Somut uyuşmazlık; mahkemenin görevli olup olmadığı hususuna ilişkindir.Üçüncü kişi ile takip alacaklısı arasında doğrudan bir ticari ilişki bulunmadığından uyuşmazlığı çözmekle görevli mahkeme; genel mahkeme olan asliye hukuk mahkemesidir. (Aynı yönde Yargıtay 19.HD'nin 2015/15365 Esas, 2016/3253 Karar sayılı, 26/02/2016 tarihli ilamı)İlk derece mahkemesince davanın usulden reddine ilişkin verilen karar yerinde olup davacı vekilinin yerinde görülmeyen istinaf isteminin HMK 353/1-b-1maddesi gereğince esastan reddine karar vermek gerekmiştir.
+HÜKÜM : Gerekçesi ayrıntılı kararda açıklandığı üzere;1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE,2-Alınması gereken 54,40 TL harçtan, peşin alınan 44,40 TL harcın mahsubu ile bakiye 10,00 TL eksik harcın davacıdan alınarak hazineye irat kaydına, 3-İstinaf incelemesi duruşmasız yapıldığından avukatlık ücreti takdirine yer olmadığına,4-Davacı tarafça yapılan masrafların üzerinde bırakılmasına,5-Artan gider avanslarının karar kesinleştiğinde ve talep halinde taraflara iadesine, Dair, dosya üzerinde yapılan inceleme sonucu 13/01/2020 tarihinde oy birliği ile kesin olarak karar verildi.
