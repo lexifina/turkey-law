@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2019/6144 E. , 2020/24 K.
+
+"İçtihat Metni"DAVA TÜRÜ : Dernek Tüzük Maddesinin İptali İstemli
+MAHKEMESİ : ... 23. Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda ... 23. Asliye Hukuk Mahkemesinin 15.03.2018 tarihli ve 2017/160 Esas, 2018/91 Karar sayılı kararıyla davanın reddine karar verilmiş, Mahkeme hükmüne karşı davacı tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 4. Hukuk Dairesince istinaf başvurusunun esastan reddine şeklinde hüküm kurulmuş olup, bu kez davacı vekilinin Bölge Adliye Mahkemesi kararını temyizi üzerine Dairece dosya incelendi, gereği düşünüldü:
+K A R A R
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, 44,40 TL peşin harcın onama harcına mahsubu ile kalan 10,00 TL'nin davacıdan alınmasına 13.01.2020 tarihinde oy birliğiyle karar verildi.
