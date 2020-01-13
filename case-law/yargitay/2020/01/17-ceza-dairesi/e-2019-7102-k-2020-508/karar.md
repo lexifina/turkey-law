@@ -1,0 +1,20 @@
+17. Ceza Dairesi 2019/7102 E. , 2020/508 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanıklar hakkında hırsızlık, iş yeri dokunulmazlığının ihlali ve mala zarar verme suçlarından verilen hükümler temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+1-Sanık ...’in katılan ...’a yönelik tüm suçları ile katılan ...’na yönelik hırsızlık suçundan kurulan hükümlerin yapılan incelemesinde;
+Sanığın katılan ...’nun aracını camı kırıp, düz kontak yaparak çaldığının anlaşılması karşısında; eylemin 5237 sayılı TCK’nun 142/1-b maddesine uyduğu gözetilmeden, aynı Yasanın 142/1-e maddesinden uygulama yapılması, ceza miktarı açısından sonuca etkili olmadığından, katılan ...’a yönelik işlenen iş yeri dokunulmazlığının ihlali suçunun birden fazla kişi tarafından birlikte işlendiğinin anlaşılması karşısında; sanık hakkında 5237 sayılı TCK'nun 119/1-c maddesinin uygulanmaması, karşı temyiz bulunmadığından, bozma nedeni yapılmamıştır.
+Anayasa Mahkemesinin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...’in temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiriler dışında diğer yönleri usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+2- Sanık ...’un tüm suçlarından kurulan hükümler ile sanık ...’in katılan ...’na yönelik mala zarar verme suçundan kurulan hükümlerin yapılan incelemesinde;
+
+./..
+
+1-Yargıtay Ceza Genel Kurulunun 03/04/2018 tarih, 2014/851 Esas ve 2018/144 Karar sayılı kararı uyarınca aynı yargı çevresindeki ceza infaz kurumunda başka bir suçtan hükümlü olarak bulunan ve Yargıtay Ceza Genel Kurulunun 15/11/2018 tarih, 2018/339 Esas ve 2018/536 Karar sayılı kararı uyarınca farklı yargı çevresindeki ceza infaz kurumunda başka bir suçtan hükümlü olarak bulunan, asıl mahkemesince yapılan sorgusu sırasında duruşmadan bağışık tutulma isteğinde bulunmayan sanığın Cumhuriyet Savcısının esas hakkındaki görüşünü bildirdiği ve hükmün açıklandığı son oturumda hazır bulundurulmayıp yokluğunda yargılama yapılarak mâhkumiyetine karar verilmesi savunma hakkının sınırlandırılması niteliğinde olduğu şeklindeki kararları uyarınca başka suçtan Çankırı Cezaevinde hükümlü olan ve duruşmalardan vareste tutulmaya dair bir talebi de bulunmayan sanık ...’un kısa kararın okunduğu oturuma getirtilmeyerek savunma hakkının kısıtlanması suretiyle 5271 sayılı CMK'nın 196. maddesine aykırı davranılması,
+2-Sanık ...’in katılan ...’nun aracının camını kırıp, düz kontak yaparak ve araca hasar vererek eylemini gerçekleştirmiş olduğunun anlaşılması karşısında; araçta meydana gelen hasarın, sanığın eyleminin aracın mülkiyetine yönelik olması nedeniyle ayrıca mala zarar verme suçunu oluşturmayacağının göz ardı edilerek, beraati yerine yazılı biçimde mahkumiyetine karar verilmesi,
+Kabule göre de;
+3-Sanık ... için, Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar ... ve ...'in temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, sanık ... yönünden diğer yönleri incelenmeyen hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nın 325. maddesi gereğince (2) numaralı bozmanın hükmü temyiz etmeyen sanık ...’a sirayetine, 13.01.2020 tarihinde oy birliğiyle karar verildi.
