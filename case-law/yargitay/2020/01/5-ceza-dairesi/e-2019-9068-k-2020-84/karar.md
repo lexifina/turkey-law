@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9068 E. , 2020/84 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve kişisel verilerin kaydedilmesi suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Malatya 3. Ağır Ceza Mahkemesiyle Sakarya 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Sakarya 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Malatya 3. Ağır Ceza Mahkemesinin 03/10/2019 gün ve 2019/267 E. 2019/301 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/01/2020 tarihinde oy birliğiyle karar verildi.
