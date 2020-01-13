@@ -1,0 +1,13 @@
+13. Ceza Dairesi 2019/9688 E. , 2020/526 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün, 2014/140 esas ve 2015/85 sayılı kararı da nazara alınarak anılan maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-Yargıtay Ceza Genel Kurulu'nun Dairemizce de benimsenen 28.02.2017 gün ve 2016/2-833 Esas ve 2017/115 Karar sayılı ilamında, 28.06.2014 tarihinden sonra işlenen hırsızlık suçunun bina veya eklentileri içinde muhafaza altına alınmış olan eşya hakkında işlenmesi halinde eylemin 5237 sayılı TCK'nın 142/2-h maddesinde düzenlenen hırsızlık suçuna uyduğunun belirtildiği, somut olayda hırsızlığın cami içerisinden yapıldığının anlaşılması karşısında, sanığın eyleminin 5237 sayılı TCK'nın 142/2-h maddesine uyduğu gözetilmeyerek, aynı Kanun'un 142/1-a maddesi ile hüküm kurulması,
+2-Sanığın, tekerrüre esas alınan Konya (Kapatılan) 2. Sulh Ceza Mahkemesi'nin 08.04.2014 tarih, 2013/261 Esas ve 2014/308 Karar sayılı ilamındaki mahkumiyetinin, 5237 sayılı TCK'nın 106/1. maddesinin ilk cümlesinde tanımı yapılan “vücut bütünlüğüne yönelik tehdit” suçuna ilişkin olması ve hükümden sonra 02.12.2016 tarihinde 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bentler arasında yer alan ve 5237 sayılı TCK'nın 106/1. maddesinde tanımı yapılan “vücut bütünlüğüne yönelik tehdit” suçunun da uzlaşma kapsamına alındığı, UYAP üzerinden yapılan inceleme sonucunda Konya(Kapatılan) 2. Sulh Ceza Mahkemesi'nce 27.01.2018 tarihli ek karar ile 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nın 253. ve 254. maddeleri gereğince taraflar arasında uzlaşma sağlandığından kamu davasının düşürülmesine karar verildiğinin anlaşılması karşısında, anılan ilamın tekerrüre esas alınmayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanık ... ile o yer Cumhuriyet Savcısının temyiz istemleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 13.01.2020 gününde oy birliğiyle karar verildi.
