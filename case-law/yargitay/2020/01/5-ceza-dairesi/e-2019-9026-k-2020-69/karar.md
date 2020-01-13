@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2019/9026 E. , 2020/69 K.
+
+"İçtihat Metni"Yaralama ve tehdit suçlarından sanık ... hakkında yapılan yargılama sırasında; İstanbul Bölge Adliye Mahkemesi 12. Ceza Dairesiyle İstanbul 17. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İstanbul 17. Ağır Ceza Mahkemesinin itiraz üzerine verdiği 26/11/2018 gün ve 2018/891 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede,
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Bölge Adliye Mahkemesi 12. Ceza Dairesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 17. Ağır Ceza Mahkemesinin 26/11/2018 gün ve 2018/891 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/01/2020 tarihinde oy birliğiyle karar verildi.
