@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2019/15297 E. , 2020/638 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+HÜKÜM : a) Sanık ...’ın...i yaralama ve sanık ...’un ...ı yaralama suçlarından mahkumiyetlerine, sanık ...’un...i yaralamadan beraatine dair; ...1. Ağır Ceza Mahkemesinin 01/12/2016 gün ve 2016/169 Esas, 2016/374 Karar sayılı kararları
+b) Sanık ... ve ...hakkındaki mahkumiyet hükümlerine yönelik istinaf başvurularının esastan reddine, sanık ... hakkındaki beraat hükmüne yönelik istinaf başvurusunun sıfattan reddine dair; ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 06/02/2019 gün ve 2018/306 Esas, 2019/300 Karar sayılı kararları
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 06.02.2019 gün ve 2018/306 Esas, 2019/300 Karar sayılı kararlarının sanık ..., sanıklar ... ve ...müdafii ile katılan ... vekili tarafından CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+1) Sanık ... hakkında yaralamadan kurulan beraat hükmüne yönelik istinaf başvurusunun reddine dair karara karşı katılan ... vekilinin temyiz itirazlarının incelenmesinde;
+Sanık ... hakkında Bilal yaralama suçundan verilen beraat hükmüne yönelik istinaf başvurusunun 5271 sayılı CMK’nin 279/1-b maddesi uyarınca başvuranın buna hakkı bulunmaması nedeniyle reddine dair ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin kararının temyizi kabil olmayıp bu kararın 5271 sayılı CMK’nin 279/1. maddesinin son cümlesi uyarınca itiraza tabi olduğu anlaşılmakla, itiraz merciince karar verilmek üzere dosyanın incelenmeksizin mahalline İADESİNE,
+2) Sanık ... hakkında ...ı yaralama suçundan kurulan hükme yönelik istinaf başvurusunun esastan reddine dair karara karşı sanık müdafiinin temyiz itirazlarının incelenmesinde;
+Hükmolunan cezanın miktarı ve türü gözetildiğinde, 5271 sayılı CMK'nin 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları, miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanık müdafiinin temyiz isteminin 5271 sayılı CMK'nin 298. maddesi uyarınca REDDİNE,
+3) Sanık ... hakkında...i yaralama suçundan kurulan hükme yönelik istinaf başvurusunun esastan reddine dair karara karşı sanık ve müdafii ile katılan vekilinin temyiz itirazlarının incelenmesinde;
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 06.02.2019 gün ve 2018/306 Esas, 2019/300 Karar sayılı“istinaf başvurusunun esastan reddine dair” hükmünün tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından; sanık ve müdafii ile katılan vekilinin yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince, isteme uygun olarak TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “dosyanın ...1. Ağır Ceza Mahkemesine, kararın bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.01.2020 gününde oy birliğiyle karar verildi.
