@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2019/11137 E. , 2020/450 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Sanığın, fal bakma bahanesiyle, müştekinin cüzdanını elinin üstüne koyarak, içerisinden el çabukluğuyla 300,00 TL'yi alması şeklindeki eyleminin, bina niteliğindeki iş yerinin içerisinde gerçekleşmesi nedeniyle sanık hakkında 5237 sayılı Türk Ceza Kanunu'nun 142/2-h maddesinin uygulanması gerektiği gözetilmeden, aynı Yasa'nın 142/2-b maddesinin uygulanması, sonuca etkili olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-Soruşturma aşamasında, etkin pişmanlık göstererek müştekinin tüm zararını gideren sanık hakkında, etkin pişmanlık hükümleri uygulanırken, hükümde 5237 sayılı TCK’nun 168/1. maddesinin gösterilmemesi suretiyle 5271 sayılı CMK'nun 232/6. maddesine aykırı davranılması,
+2-T.C. Anayasa Mahkemesinin, TCK'nun 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nun 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...’ün temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak T.C. Anayasa Mahkemesinin, TCK'nun 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; hüküm fıkralarından TCK'nun 53. maddesinin uygulanmasına yönelik bölümün çıkartılması ile yerine "TCK'nun 53. maddesinin Anayasa Mahkemesinin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" ve ayrıca hüküm fıkrasının 2. paragrafına “5237 sayılı TCK’nun 168/1. maddesi uyarınca” cümlelerinin yazılması suretiyle, eleştiri dışında, diğer yönleri usul ve yasaya uygun bulunan hükmün, DÜZELTİLEREK ONANMASINA, 13/01/2020 tarihinde oy birliğiyle karar verildi.
