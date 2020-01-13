@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2019/7636 E. , 2020/77 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Sanık hakkında nitelikli dolandırıcılık suçundan; düşme
+Resmi belgede sahtecilik suçundan; beraat
+
+1-Sanık hakkında "Nitelikli Dolandırıcılık" suçundan verilen zamanaşımı nedeniyle düşme kararına yönelik katılan vekilinin temyiz itirazlarının incelenmesinde:
+5237 sayılı Türk Ceza Kanunu'nun 7 ve 5252 sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri karşısında; sanığa yüklenen “Nitelikli Dolandırıcılık” suçunun, 765 sayılı TCK'nin 504. maddesinde öngörülen cezasının türü ve üst sınırı itibarıyla tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nin 102/4. maddesinde yazılı 5 yıllık asli zamanaşımı süresinin, suç tarihinden iddianame tarihine kadar gerçekleştiği anlaşıldığından, katılan vekilinin yerinde görülmeyen temyiz nedenlerinin reddiyle, sonucu itibarıyla doğru bulunan kararın ONANMASINA,
+2-Sanık hakkında "Resmi Belgede Sahtecilik" suçundan verilen beraat kararına yönelik katılan vekilinin temyiz itirazlarının incelenmesinde:
+5237 sayılı Türk Ceza Kanunu'nun 7 ve 5252 sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri uyarınca; sanığa yüklenen “resmi belgede sahtecilik” suçunun suç tarihinden sonra yürürlüğe giren ve lehe olan 5237 sayılı TCK'nin 204/1. maddesindeki cezasının türü ve üst sınırına göre tabi olduğu, aynı Kanunun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, "28.05.2004 olan suç tarihinden temyiz inceleme tarihine kadar" gerçekleştiği anlaşılmış ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında resmi belgede sahtecilik suçundan açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddeleri uyarınca DÜŞMESİNE, 13.01.2020 tarihinde oy birliğiyle karar verildi.
