@@ -1,0 +1,11 @@
+22. Hukuk Dairesi 2017/25925 E. , 2020/81 K.
+
+"İçtihat Metni"MAHKEMESİ:İş Mahkemesi
+DAVA TÜRÜ: ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen karar, süresi içinde taraf vekillerince temyiz edilmiş ve davalı vekilince duruşma talep edilmiş ise de; 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 369. maddesi gereğince duruşma isteğinin miktardan reddine ve incelemenin dosya üzerinden yapılmasına karar verildikten sonra Tetkik Hakimi ... tarafından düzenlenen rapor sunuldu, dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının tüm, davacının aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dosya içeriğine göre davacı 25.09.2014 tarihinde davalıya ihtarname çekerek fazla çalışma ücret alacaklarının bir hafta içerisinde ödenmesini talep etmiştir. İhtarname davalı tarafa 29.09.2014 tarihinde tebliğ edilmiştir. Bu ihtarname ile davacı talep ettiği alacak kalemi için davalıyı temerrüde düşürmüş olup faiz başlangıç tarihi davalının temerrüde düşürüldüğü tarih olan 07.10.2014 olduğu halde kararda yazılı gerekçe ile dava ve ıslah tarihinden itibaren faize karar verilmiş olması hatalı olup bozma sebebi ise de bu yanlışlığın düzeltilmesi yeniden yargılamayı gerektirmediğinden hükmün 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438/7. maddesi uyarınca kararın düzelterek onanmasına karar verilmiştir.
+SONUÇ: Temyize konu olan kararın hüküm fıkrasının (1) numaralı bendinin hükümden çıkartılarak yerine; “1-Davanın KISMEN KABULÜ İLE;
+a-)Bilirkişi raporunda belirlenen fazla mesai ücreti alacağına takdiren 1/3 oranında hakkaniyet indirimi uygulanarak 14.101,19-TL Brüt olarak belirlenmesine ve temerrüt tarihi olan 07.10.2014 tarihinden itibaren işleyecek mevduata uygulanan en yüksek banka faizi ile birlikte davalıdan tahsili ile davacıya ödenmesine, fazlaya ilişkin talebin reddine,” rakam ve sözcüklerinin eklenmesine, hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istek halinde davacıya iadesine, aşağıda yazılı temyiz giderinin temyiz edenlerden davalıya yükletilmesine, 13.01.2020 gününde oybirliğiyle karar verildi.
