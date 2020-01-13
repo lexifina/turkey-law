@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/10662 E. , 2020/96 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Nitelikli dolandırıcılık suçundan TCK 158/1-f-son, 168/1, 52, 53. maddeleri gereğince mahkumiyet; resmi belgede sahtecilik suçundan TCK 204/1, 53. maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın mahkumiyetine ilişkin hükümler sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, hurda toptancılığı yapan katılan ... ile toptan hurda alışverişi konusunda anlaştıkları, renkli fotokopi veya renkli yazıcı yardımıyla tamamen sahte olarak oluşturulmuş suça konu Yapı Kredi Bankası Altıyol Şubesine ait, keşidecisi ... Gıda Tur. İnş. İth. İhr. San. ve Tic. Ltd. Şti. olan, hamiline yazılı, 22/09/2010 keşide tarihli, 11.000 TL bedelli, ... numaralı çeki katılan ...'a kargo ile gönderdiği, katılan ...'ın da çeki aldıktan sonra sanığa hurdaları gönderdiği, çekin tahsili için diğer katılan ... tarafından bankaya ibraz edildiğinde sahte olduğunun anlaşıldığı, bu suretle sanığın nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediğinin iddia edildiği olayda; sanık savunması, katılanların beyanlerı, ekspertiz raporu ile tüm dosya kapsamından, atılı suçların sübut bulduğuna yönelik mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın, atılı suçları işlemediğine, alt sınırdan uzaklaşılarak hüküm kurulmasının ve hükmün açıklanmasının geri bırakılması kararı verilmemesinin yasaya aykırı olduğuna yönelik temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 13/01/2020 tarihinde oybirliğiyle karar verildi.
