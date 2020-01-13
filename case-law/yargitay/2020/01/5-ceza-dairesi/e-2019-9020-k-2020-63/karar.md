@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9020 E. , 2020/63 K.
+
+"İçtihat Metni"Çekle ilgili karşılıksızdır işlemi yapılmasına sebebiyet verme suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul 22. İcra Ceza Mahkemesiyle Saruhanlı İcra Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Saruhanlı İcra Ceza Mahkemesinin yetkisizlik nedeniyle davanın reddine dair verdiği karar üzerine dosyayı ele alan İstanbul 22. İcra Ceza Mahkemesinin dosyanın Saruhanlı İcra Ceza Mahkemesine geri gönderilmesine karar verdiği, mahkemeler arasında karşılıklı verilmiş yetkisizlik kararı bulunmadığı, bu haliyle henüz bir yetki ihtilafı da oluşmadığı anlaşıldığından, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/01/2020 tarihinde oy birliğiyle karar verildi.
