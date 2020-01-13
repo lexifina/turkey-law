@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2019/13482 E. , 2020/428 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1)Anayasa'nın 141 ve 5271 sayılı CMK'nin 34, 230. ve 289. maddeleri uyarınca mahkeme kararlarının denetimine imkan verecek şekilde açık ve gerekçeli olması, gerekçe bölümünde mevcut delillerin tartışılması, değerlendirilmesi, reddedilen veya kanıtlama yönünden üstün tutulan delilerin neler olduğu ve nedenlerinin gösterilmesi, delillerle sonuç arasında bağ kurulması, bir başka deyişle eldeki delillerle neden bu sonuca varıldığının anlatılması gerektiği, tüm bunların ışığında ulaşılan kanaat, sanığın suç oluşturduğu kabul edilen eylemi, bunun yasal unsurları ve nitelendirmesi, uygulanacak kanun maddeleri ve CMK’nin 230. maddesinde belirtilen diğer unsurların bulunması gerektiği gözetilmeden 30.12.2010 günlü hükmün açıklanmasının geriye bırakılmasına dair karara atıfta bulunularak gerekçesiz hüküm kurulması,
+Kabule göre de;
+2)Kırklareli Cumhuriyet Başsavcılığınca düzenlenen 17.09.2010 tarihli iddianamede, sanık hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan cezalandırılması için kamu davası açılmadığı halde, ayrıntıları Ceza Genel Kurulunun 06/05/2014 tarih, 2012/6-1486 Esas ve 2014/238 sayılı kararında belirtildiği üzere 5271 sayılı Ceza Muhakemesi Kanunu’nun 225/1. maddesinde yer alan, "Hüküm, ancak iddianamede unsurları gösterilen suça ilişkin fiil ve faili hakkında verilir" şeklindeki düzenlemeye aykırı olarak, hakkında açılmış dava bulunmayan ve iddianamede anlatılış tarzına göre unsurları gösterilmeyen 5237 sayılı Kanun'un 165/1. maddesinde düzenlenen suç eşyasının satın alınması veya kabul edilmesi suçundan birleştirme talepli kamu davası açılması sağlanıp, bu dosya ile birleştirildikten sonra hüküm kurulması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...’ın temyiz nedeni bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 13.01.2020 tarihinde oy birliğiyle karar verildi.
