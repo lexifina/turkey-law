@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2019/13966 E. , 2020/51 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Basın İlan Kurumu'nun 03/10/2019 havale tarihli cevap yazısına göre; satış ilanının yayınlandığı gazete tirajının İİK'nun 126/6. maddesinin yollamasıyla taşınmazlar hakkında da uygulanan İİK'nun 114/2. maddesine uygun olarak satış talep tarihinde 50.000'in üzerinde olduğunun anlaşılmasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nin 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nin 370. maddeleri uyarınca ONANMASINA, alınması gereken 54,40 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, 13/01/2020 gününde oy birliğiyle karar verildi.
