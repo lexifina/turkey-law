@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9016 E. , 2020/59 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Bodrum Ağır Ceza Mahkemesiyle Ünye Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ünye Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bodrum Ağır Ceza Mahkemesinin 18/10/2019 gün ve 2019/339 E. 2019/320 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/01/2020 tarihinde oy birliğiyle karar verildi.
