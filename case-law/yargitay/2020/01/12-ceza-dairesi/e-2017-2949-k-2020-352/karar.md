@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2017/2949 E. , 2020/352 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 50/4, 50/1-a, 52/2-4, 63. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Olay günü sanığın idaresindeki kamyonla, saat 18:40 sularında, meskun mahal dışındaki, iki şeritli, iki yönlü, 6,40 metre genişliğindeki, asfalt kaplama, iniş yönünde eğimli, yağmur dolayısıyla ıslak yolda seyir halindeyken, yolun sola doğru virajlanan kısmına geldiğinde karşı yönden gelen araçların kullanımındaki şeride tecavüz ederek, karşı yönden gelen ...'un idaresindeki Ford Transit marka araçla çarpışması neticesinde ...'un kullandığı araç içinde yolcu olarak bulunan ...'nun ölümü ile neticelenen olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin kusur durumuna, eksik incelemeye ve sair nedenlere ilişkin itirazlarının reddine, ancak;
+Sanık hakkında belirlenen 2 yıl 6 ay süreli hapis cezasının adli para cezasına çevrilmesi esnasında netice cezaya esas gün tam sayısı ve uygulama maddeleri tam olarak gösterilmeyerek CMK'nın 232/6. maddesine aykırı davranılması;
+Kanuna aykırı olup, hükmün 5320 sayılı Kanunun 8/1. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak yeniden yargılama yapmayı gerektirmeyen bu hususun aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının paraya çevirmeye ilişkin 5. maddesinin hükümden çıkarılarak yerine "Sanığın kişiliği, sosyal ve ekonomik durumu, yargılama sürecinde duyduğu pişmanlık ve suçun işlenmesindeki özellikler dikkate alınarak sanık hakkında taksirli suçtan verilen uzun süreli hapis cezasının TCK'nın 52/3. maddesi gereğince 910 gün karşılığı adli para cezasına çevrilmesine, TCK'nın 50/1-a ve 52/2. maddeleri gereğince bir günlüğü taktiren 20,00 TL üzerinden paraya çevrilerek sanığın 18.200.00 TL adli para cezası ile cezalandırılmasına" ibaresinin eklenmesi suretiyle, sair yönleri usul ve Kanuna uygun olan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 13/01/2020 tarihinde oy birliğiyle karar verildi.
