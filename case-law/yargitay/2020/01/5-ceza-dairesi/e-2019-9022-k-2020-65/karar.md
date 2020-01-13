@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9022 E. , 2020/65 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Salihli Ağır Ceza Mahkemesiyle Kilis Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Salihli Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kilis Ağır Ceza Mahkemesinin 17/06/2019 gün ve 2019/321 E. 2019/297 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/01/2020 tarihinde oy birliğiyle karar verildi.
