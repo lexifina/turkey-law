@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2017/7304 E. , 2020/13 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Temyiz incelemesi yapılabilmesi için;
+1) Çekişmeli taşınmazın bulunduğu yörede yapılan tüm orman tahdidi, aplikasyon ile 2/B madde uygulamalarına ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilan tutanakları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı orman tahdit harita örneğinin istenmesi,
+2) Çekişmeli taşınmazın imar uygulamasına konu edilip edilmediği, nazım veya uygulamalı imar planları kapsamında kalıp kalmadığı ve imar uygulamasının kesinleşip kesinleşmediği ilgili belediyeden sorulmalı, imar planı, ada dağıtım cetveli ve haritası getirtilmeli, çekişmeli yer için imar parselleri oluşturulmuş ve tapuya kayıt edilmişse, bu parsellerin tapu kayıtları, ilgili imar planları ve haritaları getirtilmesi,
+3)1 ve 2 numaralı bentlerdeki eksiklikler giderildikten sonra dava dosyasının raporları hükme dayanak yapılan orman ve fen bilirkişilerine tevdii ile; orman kadastro haritaları, 2/B maddesi haritaları varsa aplikasyon ve düzeltme haritaları ile yine varsa uygulama kadastrosu haritaları, imar paftası ile kadastro paftası ölçekleri denkleştirilip birbiri üzerine aplike edilerek, değişik açı ve uzaklıklardaki en az 6-7 adet orman sınır noktası bulunup röperlenmeli, orman kadastrosu ile ilgili sınır noktaları aynı ölçeğe çevrilerek, çekişmeli taşınmazın 3116 sayılı Kanuna göre yapılan orman tahdidi ile, 2/B madde uygulamaları, imar paftası, uygulama kadastrosu paftası, varsa düzeltme ve aplikasyon çalışmalarına göre konumları genel kadastro paftası üzerinde ve aynı ya da yakın orman sınır hatlarında, dava konusu edilen parseller varsa, bunların tümü birleşik harita üzerinde gösterilmeli, tutanaklardaki anlatımlar değerlendirilmeli, tutanaklarla tahdit haritası arasında çelişki bulunup bulunmadığı belirlenmeli, çelişki bulunmakta ise çekişmeli parseller yönünden tahdit tutanakları ile haritalar arasındaki çelişki tahdit tutanaklarına değer verilmek suretiyle giderilecek şekilde müşterek imzalı, tereddüte mahal bırakmayacak, açıklamalı, krokili ek rapor alınması ve getirtilen bütün cevabi yazıların bu dosya arasına konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksikliklerin giderilmesi için, dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 13/01/2020 günü oy birliği ile karar verildi.
