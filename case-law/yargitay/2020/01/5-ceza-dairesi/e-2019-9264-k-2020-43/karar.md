@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9264 E. , 2020/43 K.
+
+"İçtihat Metni"5607 sayılı Yasaya muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Van 1. Asliye Ceza Mahkemesiyle Bakırköy 34. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Van 1. Asliye Ceza Mahkemesinin yetkisizlik kararı üzerine; Bakırköy 34. Asliye Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 13/01/2020 tarihinde oy birliğiyle karar verildi.
