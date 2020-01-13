@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9273 E. , 2020/33 K.
+
+"İçtihat Metni"Suç uydurma suçundan sanık ... hakkında yapılan yargılama sırasında; Gebze 7. Asliye Ceza Mahkemesiyle İstanbul Anadolu 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 9. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze 7. Asliye Ceza Mahkemesinin 01/07/2019 gün ve 2019/372 E. 2019/466 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/01/2020 tarihinde oy birliğiyle karar verildi.
