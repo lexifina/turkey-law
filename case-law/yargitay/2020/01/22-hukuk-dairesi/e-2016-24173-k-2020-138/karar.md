@@ -1,0 +1,20 @@
+22. Hukuk Dairesi 2016/24173 E. , 2020/138 K.
+
+"İçtihat Metni"MAHKEMESİ:İş Mahkemesi
+DAVA TÜRÜ: ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi taraf vekillerince istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı İsteminin Özeti:
+Davacı vekili , iş sözleşmesinin müvekkili tarafından fazla mesai ücretlerinin ödenmemesi nedeniyle haklı olarak feshedildiğini beyanla kıdem tazminatı , yıllık izin ücreti ve bir kısım işçilik alacaklarının davalıdan tahsilini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı, davanın reddine karar verilmesini istemiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, davanın kısmen kabulüne karar evrilmiştir.
+Temyiz:
+Kararı, taraf vekilleri temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, tarafların aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Taraflar arasındaki uyuşmazlık konusu davacının fazla mesai yapıp yapmadığı noktasındadır.Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp ispatlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.Fazla çalışmanın ispatı konusunda iş yeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları, delil niteliğindedir. Ancak, fazla çalışmanın bu tür yazılı belgelerle ispatlanamaması durumunda tarafların dinletmiş oldukları şahit beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada gözönüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.İmzalı ücret bordrolarında fazla çalışma ücreti ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha fazla çalışma yaptığının ileri sürülmesi mümkün değildir. Ancak, işçinin fazla çalışma alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille söz konusu olabilir. Buna karşın, bordroların imzalı ve ihtirazi kayıtsız olması durumunda dahi, işçinin geçerli bir yazılı belge ile bordroda yazılı olandan daha fazla çalışmayı yazılı delille ispatlaması gerekir. Bordrolarda tahakkuk bulunmasına rağmen bordroların imzasız olması halinde ise, varsa ilgili dönem banka ve tüm ödeme kayıtları celp edilmeli ve ödendiği tespit edilen miktarlar yapılan hesaplamadan mahsup edilmelidir.
+Fazla çalışmanın yazılı delil ya da tanıkla ispatı imkan dahilindedir. İşyerinde çalışma düzenini bilmeyen ve bilmesi mümkün olmayan tanıkların anlatımlarına değer verilemez.
+Fazla çalışmanın belirlenmesinde 4857 sayılı İş Kanunu'nun 68. maddesi uyarınca ara dinlenme sürelerinin dikkate alınması gerekir.Somut uyuşmazlıkta, davacı hizmet sözleşmesini fazla mesai yaptığı ve yaptığı fazla mesailerin ücretinin ödenmediği gerekçesi ile feshetmiştir. Mahkemece hükme esas alınan bilirkişi raporunda; ücret bordrolarında fazla mesai tahakkuku bulunduğu ve puantaj kayıtları ile tahakkukların uyumlu olduğu gerekçesi ile davacının fazla mesaisi hesaplanmamış ve mahkemece fazla mesai ücret talebinin reddine karar verilmiş, ancak davacının yıllık fazla çalışma ve gece çalışması sürelerinin yasal sınırları aştığı gerekçesi ile kıdem tazminatı talebinin kabulüne karar verilerek çelişki yaratılmıştır.Dosyada yer alan bordroların bir kısmının imzasız olduğu görülmektedir. Fazla çalışma alacağına ilişkin talebin buna göre yeniden değerlendirilerek, sonucuna göre davacının kıdem tazminatına hak kazanıp kazanmadığı nın belirlenmesi gerekirken yanılgılı değerlendirme ile kıdem tazminatı talebinin kabulü hatalıdır.Sonuç: Temyiz olunan kararın yukarıda yazılı sebeplerden BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgililere iadesine, 13.01.2020 gününde oybirliği ile karar verildi.
