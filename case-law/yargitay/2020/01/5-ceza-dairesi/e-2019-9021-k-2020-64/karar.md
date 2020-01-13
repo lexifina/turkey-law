@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9021 E. , 2020/64 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Eskişehir 9. Asliye Ceza Mahkemesiyle Erzurum 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Erzurum 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Eskişehir 9. Asliye Ceza Mahkemesinin 11/06/2019 gün ve 2019/1022 E. 2019/1132 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/01/2020 tarihinde oy birliğiyle karar verildi.
