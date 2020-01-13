@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2019/5097 E. , 2020/302 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA BÖLGE ADLİYE MAHKEMESİ 21. HUKUK DAİRESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Ankara 5. Asliye Ticaret Mahkemesince verilen 27/12/2018 tarih ve 2017/385 E- 2018/1151 K. sayılı kararın davalı tarafından istinaf edilmesi üzerine, istinaf isteminin esastan reddine dair Ankara Bölge Adliye Mahkemesi 21. Hukuk Dairesi'nce verilen 19/09/2019 tarih ve 2019/535 E- 2019/1042 K. sayılı kararın Yargıtay'ca incelenmesi davalı tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili tarafından Filika Otel Motel Lokantacılık ve Eğlence Yerleri Ltd. Şti. aleyhine açılan hizmet tespiti davasında şirketin sicilden terkin edildiğinin anlaşıldığını belirterek Filika Otel Motel Lokantacılık ve Eğlence Yerleri Ltd. Şti.'nin ihyasına karar verilmesini talep ve dava etmiştir.
+Davalı cevap dilekçesi sunmamış ve duruşmalara katılmamıştır.
+İlk derece mahkemesi, iddia, savunma, toplanan deliller ve tüm dosya kapsamına göre; TTK'nın geçici 7/4-a maddesi ve Münfesih Olmasına veya Sayılmasına Rağmen Tasfiye Edilmemiş Anonim ve Limited Şirketler ile Kooperatiflerin Tasfiyelerine ve Ticaret Sicili Kayıtlarının Silinmesine İlişkin Tebliğin 6. maddesinde müdürlük tarafından yapılacak tebliğin şirketin kayıtlı son adresine ve temsil ve ilzama yetkili kişilere yapılması gerektiği, buna rağmen davalı tarafından ihyası talep edilen şirketin yetkili temsilcilerine ihtar yapılmadığı, bu nedenle terkin işleminin yerinde görülmediği gerekçesiyle davanın kabulüne karar verilmiştir.
+Karar, davalı tarafından istinaf edilmiştir.
+İstinaf Mahkemesince iddia, savunma ve tüm dosya kapsamına göre, mahkemenin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığı gerekçesiyle, davalının istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince esastan reddine karar verilmiştir.
+Karar, davalı tarafından temyiz edilmiştir.
+Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kuralları gözetildiğinde İlk Derece Mahkemesince verilen kararda bir isabetsizlik olmadığının anlaşılmasına göre yapılan istinaf başvurusunun HMK'nın 353/b-1 maddesi uyarınca Bölge Adliye Mahkemesince esastan reddine ilişkin kararın usul ve yasaya uygun olduğu kanısına varıldığından Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarda açıklanan nedenlerle, davalının temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının Bölge Adliye Mahkemesine gönderilmesine, aşağıda yazılı bakiye 10,00 TL temyiz ilam harcının temyiz eden davalıdan alınmasına,13/01/2020 tarihinde kesin olarak oybirliğiyle karar verildi.
