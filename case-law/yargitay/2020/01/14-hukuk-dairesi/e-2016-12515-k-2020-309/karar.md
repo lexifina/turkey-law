@@ -1,0 +1,16 @@
+14. Hukuk Dairesi 2016/12515 E. , 2020/309 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 06.07.2015 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 10.05.2016 günlü hükmün Yargıtayca incelenmesi davalılardan ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+K A R A R
+
+Dava, ortaklığın giderilmesi isteğine ilişkindir.
+Davacılar vekili, müvekkillerinin muris babaları ...’ın üzerine kayıtlı olan 1462 parsel sayılı taşınmaz üzerindeki ortaklığın satış yoluyla giderilmesini talep etmiştir.
+Davalılardan ..., mirasçılar ile aralarında miras taksim sözleşmesi yaptıklarını, taşınmazın aynen taksiminin mümkün olduğunu ve taşınmaz için kendisinin 6.752,00TL harcama yaptığını belirterek davanın reddini savunmuş; davalılardan ... ise, ortaklığın giderilmesini istemiştir.
+Mahkemece, davanın kabulü ile “... ili, ... ilçesi, ... Mahallesi, 1462 parselde kayıtlı taşınmaz üzerindeki ortaklığın satış suretiyle giderilmesine” karar verilmiştir.
+Hükmü, davalılardan ... temyiz etmiştir.
+Mirasçılar arasında payların oluşturulması ve fiilen alınması veya aralarında yapacakları paylaşma sözleşmesi mirasçıları bağlar. Paylaşma sözleşmesiyle mirasçılar, tereke mallarının tamamı veya bir kısmı üzerindeki elbirliği mülkiyetinin miras payları oranında paylı mülkiyete dönüştürülmesini de kabul edebilirler. Paylaşma sözleşmesinin geçerliliği yazılı şekilde yapılmasına bağlıdır. 4721 sayılı TMK’nın 676. madde hükmünden de açıkça anlaşıldığı üzere elbirliği mülkiyetine konu mallarda ortaklar paylaşma sözleşmesi (miras taksim sözleşmesi) yapmış iseler bu sözleşmeyle elbirliği haline son vermiş olduklarından artık ortaklığın giderilmesi davası açamazlar. Mirasçıların aralarında yapacakları paylaşma sözleşmesi kendilerini bağlar. Paylaşma sözleşmesinin geçerli olabilmesi için paylaşma konusu şeyin mirasbırakana ait olması gerekir. Paylaşma sözleşmesinin yazılı şekilde yapılmış olması ve bütün mirasçıların katılması zorunludur. Bütün mirasçıların katılmadığı paylaşma sözleşmeleri geçersizdir.
+Somut olayda; 4721 sayılı Türk Medeni Kanununun 676. maddesine göre, paylaşma sözleşmesinin geçerliliği yazılı şekilde yapılmasına bağlı olup eldeki davanın mirasçıları arasında 09.10.1995 tarihli adi yazılı miras taksim sözleşmesi yapılmış olmakla geçerliliği ortada olan miras taksim sözleşmesine rağmen paydaşlardan birinin taşınmaz üzerindeki ortaklığın giderilmesini dava etmekte 6100 sayılı Hukuk Muhakemeleri Kanununun 114/1-h. maddesi gereği dava şartı olan hukuki yararı bulunmamaktadır. Tüm bu nedenlerle; mahkemece, davacının davayı açmada hukuki yararı bulunmadığından davanın reddine karar verilmesi gerekirken davaya konu taşınmaz üzerindeki ortaklığın satış yoluyla giderilmesine karar verilmesi doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalılardan ...’ın temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 13.01.2020 tarihinde oy birliği ile karar verildi.
