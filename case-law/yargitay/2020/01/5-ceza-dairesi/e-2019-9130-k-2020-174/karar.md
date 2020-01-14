@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9130 E. , 2020/174 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartlarının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Gaziantep 21. Asliye Ceza Mahkemesiyle İstanbul 10. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 10. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 21. Asliye Ceza Mahkemesinin 07/08/2019 gün ve 2019/570 E. 2019/462 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 14/01/2020 tarihinde oy birliğiyle karar verildi.
