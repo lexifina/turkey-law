@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2019/4279 E. , 2020/490 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62, 50, 52/2. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın idaresindeki araçla tek yönlü üç şeritli yolun sol şeridinde seyir halinde iken, ilerideki okul geçidinden 13 metre önce sağdan kaplamaya inen yaya olan katılan ve müştekiye çarptığı olayda,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafiinin sanığın kusurlu olmadığı, beraatine karar verilmesi gerektiği, CMK'nın 231. maddesinin uygulanmamasının yasaya aykırı olduğuna ilişkin ve sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmedilen hapis cezasının adli para cezasına çevrilmesine karar verilirken uygulanan Kanun maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine ve adli para cezasının belirlenmesine esas alınan tam gün sayısının gösterilmemesi suretiyle TCK'nın 52/3. maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün 3. fıkrası çıkarılarak yerine "Sanığa verilen 5 ay hapis cezasının sanığın kişiliği, sosyal ve ekonomik durumu ve suçun işlenmesindeki özellikler nazara alınarak TCK‘nın 50/1-a.maddesi gereğince adli para cezasına çevrilmesine; TCK‘nın 52/3. maddesi gereğince adli para cezasının belirlenmesine esas tam gün sayısının 150 tam gün olarak belirlenmesine, TCK‘nın 52/2. maddesi gereğince sanığın ekonomik ve diğer şahsi halleri göz önünde bulundurularak bir gün karşılığı adli para cezasının takdiren 20 TL hesabıyla 3.000 TL adli para cezası ile cezalandırılmasına" ibarelerinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 14/01/2020 tarihinde oybirliğiyle karar verildi.
