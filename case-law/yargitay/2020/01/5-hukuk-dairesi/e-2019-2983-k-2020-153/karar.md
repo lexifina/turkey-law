@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2019/2983 E. , 2020/153 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10.maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca DÜZELTİLEREK ONANMASI hakkında Daireden çıkan kararı kapsayan 28/06/2018 gün ve 2016/22998 Esas - 2018/13358 Karar sayılı ilama karşı davacı idare ile bir kısım davalılar vekillerince verilen dilekçeler ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+- K A R A R -
+
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10.maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkin davada, mahkemece davanın kabulüne dair verilen karar davacı idare ile bir kısım davalılar vekillerince temyizi üzerine düzeltilerek onanmış, bu ilama karşı davacı idare ile muris ... mirasçılarınca karar düzeltme isteminde bulunulmuştur.
+Dosya içindeki bilgi ve belgelere, Yargıtay ilamında yazılı gerekçelere göre; davacı idare vekilinin tüm, muris ... mirasçılarının sair karar düzeltme istekleri HUMK'un 440.maddesinde yazılı gerekçelerden hiçbirisine uymadığından yerinde değildir. Ancak;
+Dosya içindeki veraset ilamına göre muris ... mirasçılarının tapu kayıt maliki ... mirasçıları olduklarından lehlerine kamulaştırma bedeline hükmedilmesinde bir hata olmadığı bu kez yapılan incelemede anlaşılmakla, muris...
+mirasçılarının karar düzeltme istemlerinin bu yönden kabulü ile 28.06.2018 tarih 2016/22998 E.- 2018/13358 K. sayılı düzeltilerek onama ilamında 1 nolu ve a harfi bentlerinde yazılı ( ...) isminin çıkartılmasına, diğer kısımlarının aynen MUHAFAZASINA, bu değişikliğin Dairemizde bulunan ilam aslına da İŞLENMESİNE, davacı idareden peşin alındığından harç alınmasına yer olmadığına, H.U.M.K’nun 442. maddesi göz önünde bulundurularak takdiren 450,00-TL. para cezasının karar düzeltme isteyenden alınarak Maliye Hazinesine gelir kaydedilmesine, davalılardan peşin alınan karar düzeltme harcının istenildiğinde iadesine, 14/01/2020 gününde oybirliğiyle karar verildi.
