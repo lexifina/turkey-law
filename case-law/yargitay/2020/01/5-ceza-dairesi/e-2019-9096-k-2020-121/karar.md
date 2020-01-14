@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9096 E. , 2020/121 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Kayseri 10. Asliye Ceza Mahkemesiyle Trabzon 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Trabzon 7. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kayseri 10. Asliye Ceza Mahkemesinin 01/08/2019 gün ve 2019/578 E. 2019/757 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 14/01/2020 tarihinde oy birliğiyle karar verildi.
