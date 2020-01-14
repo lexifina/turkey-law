@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2017/11197 E. , 2020/183 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : TCK'nın 157/1, 53, 58, 52 maddeleri gereğince mahkumiyet
+TCK'nın 207/1, 53, 58 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık ve özel belgede sahtecilik suçlarından sanık hakkında verilen mahkumiyet hükümleri, O yer Cumhuriyet savcısı ve sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık ...’un, katılan ...’a ait kimlik fotokopisini bir şekilde ele geçirip katılana ait bilgilerle oluşturulan, üzerinde sanığa ait fotoğraf bulunan ve aslı ele geçirilemeyen sürücü belgesi ile Turkcell bayisinden katılan adına hat çıkardığı, suça konu hattın kullanımından doğan fatura borçlarını ödemeyerek haksız yarar sağladığı, bu suretle nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediğinin iddia edildiği olayda;
+1-Sanık hakkında özel belgede sahtecilik suçundan verilen mahkumiyet hükmününe yönelik temyiz incelemesinde,
+Hükümden sonra 19.02.2014 tarih ve 28918 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 6518 sayılı Kanun'un 104 ve 105 . maddeleri ile değişik 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan 56. maddesinin 4. fıkrasındaki "kişinin bilgisi ve rızası dışında işletmeci veya adına iş yapan temsilcisi tarafından abonelik tesisi, işlemi veya elektronik kimlik bilgisini haiz cihazların kayıt işlemi yapılamaz ve yaptırılamaz, bu amaçla gerçeğe aykırı evrak düzenlenemez, evrakta değişiklik yapılamaz ve bunlar kullanılamaz" ve 5. Fıkrasındaki "gerçeğe aykırı evrak düzenlemek veya değiştirmek suretiyle kişinin bilgi ve rızası dışında tesis edilmiş olan abonelikler kullanılamaz" hükmü karşısında; özel hüküm niteliğinde bulunan 5809 sayılı Elektronik Haberleşme Kanunu'nun 56. maddesindeki düzenleme de gözetilip, sonucuna göre sanığın hukuki durumunun takdir ve tayininde zorunluluk bulunması,
+2-Sanık hakkında dolandırıcılık suçundan verilen mahkumiyet hükmününe yönelik temyiz incelemesinde,
+Sanığın asli ele geçirilemeyen sahte sürücü belgesinin fotokopisini kullanarak telefon aboneliğini yaptığı anlaşılmakla, kamu kurumu olan trafik tescil müdürlüğünün maddi varlığı sayılan sahte sürücü belgesinin araç olarak kullanılması nedeniyle eylemin TCK'nın 158/1-d maddesi kapsamında düzenlenen nitelikli dolandırıcılık suçunu oluşturacağı gözetilmeden, suç vasfının tayininde yanılgıya düşülerek basit dolandırıcılık suçundan yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, O yer Cumhuriyet savcısı ve sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, hükmün BOZULMASINA, 14/01/2020 tarihinde oybirliğiyle karar verildi.
