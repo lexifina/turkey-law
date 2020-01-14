@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/10720 E. , 2020/218 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Özel belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanıklar hakkında verilen beraat hükümleri katılan vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Suç tarihinin 11.02.2009 olduğu tespit edilerek yapılan incelemede;
+Katılanın meyve sebze çiftçisi, ... isimli şirket sahibi olan sanıkların ise komisyoncu oldukları ve uzun zamandır katılanla birlikte çalıştıkları, 2009 yılı şubat ayı başında sanıkların katılandan 90.000 TL borç para aldıkları ve karşılığında 11/02/2009 tarihli şirketi temsil yetkisi olmayan sanık ... tarafından imzalanmış ödeme talimatını katılana verdikleri, akabinde ödemenin gerçekleşmemesi için ... Meyve ve Sebze Pazarlama Tic. ve San. Ltd. Şti ismini 16.03.2009'da İ... Tarım Ürün. Petrol İnş. Oto. San ve Tic. Ltd. Şti olarak değiştirmek suretiyle özel belgede sahtecilik ve dolandırıcılık suçlarını işledikleri iddia olunan olayda; suça konu olduğu iddia edilen belge aslının bulunamaması sebebiyle bu belgedeki yazı ve imzaların sanıkların eli ürünü olup olmadığının belirlenmesinin mümkün olmaması, sanıklar tarafından ortağı oldukları şirketin isminin 16.03.2009 tarihinde vergi numarası ve Ticaret Sicil kayıt numarası aynı kalmak üzere değiştirildiğinin belirlenmesi karşısında, ödemenin şirket adı değişikliği nedeni ile yapılmadığı yönündeki katılan beyanının mesnetsiz olduğu, sanıkların dolandırıcılık kastıyla hareket ettiklerine dair delil bulunmadığı gibi bu belgenin gerçek olup olmadığının da tespit edilemediği, taraflar arasındaki uyuşmazlığın hukuki nitelikte olduğu TCK açısından suç teşkil etmediği gerekçelerine dayanan mahkemenin kabullerinde isabetsizlik bulunmamıştır.
+Yapılan yargılama sonunda, yüklenen suçun yasal unsurları oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin temyiz itirazlarının reddiyle, sanıkların beraatlerine ilişkin hükümlerin ONANMASINA, 14/01/2020 tarihinde oybirliğiyle karar verildi.
