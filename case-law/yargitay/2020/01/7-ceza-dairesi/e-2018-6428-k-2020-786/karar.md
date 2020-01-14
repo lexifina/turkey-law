@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2018/6428 E. , 2020/786 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında 5607 sayılı muhalefet iddiası ile açılan kamu davasının yapılan yargılaması neticesinde verilen hükmün sanık tarafından temyizi üzerine 31.03.2016 tarihinde bozulmasına karar verildiği, mahkemece 23.03.2017 tarihli karar ile hükmün açıklanmasının geri bırakılmasına karar verildiği, bu karara karşı Gümrük İdaresi vekilinin yapmış olduğu itiraz üzerine bu kez Erciş Ağır Ceza Mahkemesi'nin 21/04/2017 tarihli, 2017/263 Değişik iş sayılı kararı ile hükmün açıklanmasının geri bırakılması kararının kaldırıldığı, mahkemesince duruşma açılarak yeniden yapılan yargılama sonucunda da temyize konu 21.09.2017 tarihli hükmün kurulduğu anlaşılmakla,
+Suç tarihi ve ele geçen eşyanın niteliği nazara alındığında, sanığın eyleminin 4733 sayılı Yasaya muhalefet suçunu oluşturup bu suçtan doğrudan doğruya zarar görenin ise ... (Tütün ve Alkol Piyasası Düzenleme Kurumu) olduğu, bu kararın sanığa 06.04.2017 tarihinde, katılan TAPDK'a dosya içeriğine göre 10.04.2017 tarihinde tebliğ edildiği ve yasal sürede itiraz edilmeyerek kesinleştiği, Gümrük İdaresinin davaya katılma hakkı olmadığı ve katılmasına karar verilmesinin de yasa yollarını kullanma hakkını vermeyeceği, bu anlamda hükmün açıklanmasının geri bırakılmasına ilişkin 23.03.2017 tarihli hükme yönelik itiraz hakkı olmayan Gümrük İdaresi'nin itirazı üzerine itiraz merciince hükmün açıklanmasının geri bırakılması kararının kaldırılmasına karar verilmesinin mümkün olmadığı gözetilmeden, itiraz üzerine verilen karara dayanılarak yazılı şekilde hüküm tesisi,
+Yasaya aykırı, o yer Cumhuriyet Savcısı'nın temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 14.01.2020 tarihinde oy birliğiyle karar verildi.
