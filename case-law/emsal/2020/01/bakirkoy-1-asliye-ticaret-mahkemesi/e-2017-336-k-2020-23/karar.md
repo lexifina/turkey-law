@@ -1,0 +1,40 @@
+T.C. BAKIRKÖY 1. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2017/336 Esas
+KARAR NO : 2020/23
+
+DAVA : Kayıt Kabul
+DAVA TARİHİ : 20/01/2016
+KARAR TARİHİ : 14/01/2020
+KARARIN YAZILDIĞI TARİH : 20/01/2020
+
+Mahkememizde görülmekte olan davanın yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde; Kurum sigortalısı ...'ın 18/10/2003 tarihinde davalı iş yerinde çalışmakta iken geçirdiği iş kazası sonucu yaralandığını, sigortalının yaralanmasına ve malül kalmasına yol açan iş kazasının davalının kusuruyla meydana geldiğini, iş kazası nedeniyle sigortalıya 415,27 TL geçici iş göremezlik ödeneği, 98,14 TL sosyal yardım zammı ödendiğini, 12.114,73 TL peşin sermaye değerli gelir bağlandığını, bunların sonucunda kurumun 12.628,14 TL zararının oluştuğunu, Ankara .... İş Mahkemesi'nin ... Esas sayılı dosyası ile kurum zararının tazmini için dava açtıklarını, 7.000,00 TL alacaklarının hüküm altına alındığını belirterek bakiye 5.628,14 TL kurum zararının davalıdan gelirin onay tarihinden, masrafların ödeme tarihinden itibaren işleyecek yasal faiziyle birlikte tahsiline karar verilmesini talep etmiştir.
+Davanın açıldığı Ankara .... İş Mahkemesi'nce görevsizlik kararı verilerek dosya mahkememize gönderilmiştir.
+Davalı şirketin dava tarihinden önce iflas etmiş olduğu anlaşılmakla davaya kayıt kabul davası olarak devam olunmuştur.
+Davalı şirketin iflas dosyasında iflas idare memurlarının atandığı anlaşılmakla iflas idare memurlarına dava dilekçesi ve duruşma günü tebliğ edilmiştir.
+Bakırköy ... Asliye Ticaret Mahkemesi'nin ... Esas sayılı dosyasının incelenmesinde; davacı .... Tekstil tarafından iflas istemiyle dava açıldığı, mahkemece yapılan yargılama sonucunda 20/10/2010 tarihi itibariyle davacı şirketin iflasına karar verildiği görülmüştür.
+Ankara ... İş Mahkemesi'nin ... Esas sayılı dosyasınnı incelenmesinde; davacı ... tarafından davalı ... Tekstil hakkında sigortalı ...'ın iş kazası sonucu yaralanması nedeniyle oluşan kurum zararının tahsili istemiyle dava açıldığı, mahkemece yapılan yargılama sonucunda 7.000,00 TL alacak üzerinden davanın kabulüne karar verildiği görülmüştür.
+Ankara ... İş Mahkemesi'nin .... Esas sayılı dosyasının incelenmesinde; davacı ... tarafından davalı ... Tekstil hakkında işçilik alacakları ile iş kazası nedeniyle maddi ve manevi tazminat istemiyle dava açıldığı, mahkemece yapılan yargılama sonucunda kıdem tazminatı yönünden davanın kabulüne, manevi tazminat yönünden davanın reddine, diğer talepler yönünden davanın ayrılmasına karar verildiği görülmüştür.
+Bakırköy .... İflas Müdürlüğü'nün ... İflas sayılı dosyasının incelenmesinde ... Tekstil'in Bakırköy ... Asliye Ticaret Mahkemesi'nin ... Esas sayılı kararı ile 20/10/2010 tarihi itibariyle iflasına karar verildiği, davacının alacak kayıt talebine ilişkin dilekçesi üzerine iflas idaresince istemin reddine karar verildiği, tebliğ tarihi dikkate alındığında davanın yasal süresinde açılmış olduğu görülmüştür.
+Davacı tarafından bildirilen deliller toplanmış, iş kazası sonucunda yaralanan sigortalıya yapılan ödeme ve bağlanan gelire ilişkin tüm kayıt ve belgeler getirtilmiştir.
+Mahkememizce tüm deliller toplandıktan sonra dosya meydana gelen iş kazasında tarafların kusur oranlarının tespiti bakımından bilirkişi incelemesi yaptırılmış, bilirkişi tarafından düzenlenen 22/11/2017 tarihli raporda: davalı iş verenin kazanın oluşumunda %70 oranında, sigortalı ...'ın ise %30 oranında kusurlu olduğu belirtilmiştir.
+Sigortalının malüliyet oranının tespiti bakımından Yüksek Sağlık Kurulu'ndan rapor alınmış, Yüksek Sağlık Kurulu tarafından düzenlenen 03/12/2018 tarihli raporda; sigortalının 18/10/2003 tarihinde geçirmiş olduğu iş kazası nedeniyle maluliyet oranının %11,1 olduğu belirtilmiştir.
+Davacının talep edebileceği tazminat miktarının tespiti bakımından hesap raporu alınmış, bilirkişi tarafından düzenlenen 04/08/2019 tarihli raporda; sigortalıya SGK tarafından 415,30 TL geçici iş göremezlik ödeneği ödendiği, 12.114,73 TL peşin sermaye değerli gelir bağlandığı, sigortalının geçici iş göremezlik zararının 237,30 TL, sürekli iş göremezlik tazminat tutarının 53.061,49 TL olmak üzere toplam sürekli iş göremezlik tazminatının 53.298,79 TL olduğu, sigortalıya ödenen rücuya tabi geçici iş göremezlik peşin sermaye değerinin 237,30 TL olduğu, rücuya tabi sürekli iş göremezlik peşin sermaye değerinin 12.114,73 TL olduğu, bu nedenle davacının rücu edebileceği tutarın toplam 12.352,03 TL olduğu, hüküm altına alınan 7.000,00 TL dikkate alındığında bakiye zararın 5.352,03 TL olduğu, bu tutarın dava tarihine kadar işlemiş faizinin ise 1.806,31 TL olduğu belirtilmiştir.
+Dava, İİK'nın 235.maddesinde düzenlenen kayıt kabul istemine ilişkindir.
+Tüm dosya kapsamına göre; Sigortalı ...'ın 18/10/2003 tarihinde müflis ... Tekstil iş yerinde sigortalı olarak çalışmakta iken iş kazası geçirmesi sonucunda davacı kurum tarafından sigortalıya 415,30 TL geçici iş göremezlik ödeneği, 98,14 TL sosyal yardım zammı ödendiği, sigortalıya 12.114,73 TL peşin sermaye değerli gelir bağlanmış olduğu, davalı şirketin Bakırköy ... Asliye Ticaret Mahkemesi'nin ... Esas sayılı dosyasında 20/10/2010 tarihi itibariyle iflasına karar verilmiş olduğu, iflas tasfiye işlemlerinin Bakırköy ... İflas Müdürlüğü'nün ... Esas sayılı dosyası üzerinden yürütüldüğü, davacı tarafından iflas masasına yapılan başvuru sonucunda iflas idaresince alacağa ilişkin olarak dava açılmış olduğu anlaşılmakla dava sonucunda verilecek kesinleşmiş mahkeme kararı doğrultusunda işlem yapılmak üzere alacağın ihtilaflı olarak sıra cetveline işlenmesine karar verildiği, iflas idaresinin karar tarihi ve tebliğ tarihleri dikkate alındığında davanın yasal süresinde açılmış olduğu, mahkememizce alınan kusur raporu ile iş kazasının oluşumunda sigortalı işçinin %30 oranında, müflis iş verenin ise %70 oranında kusurlu olduğunun tespit edildiği, yine mahkememizce Yüksek Sağlık Kurulu'ndan alınan rapora göre sigortalının kaza nedeniyle %11,1 oranında sürekli iş göremez duruma geldiği, mahkememizce alınan hesap raporu ile de tespit edildiği üzere davacı kurumun rücuya tabi alacağı 237,30 TL geçici iş göremezlik ödeneği ile 12.114,73 TL peşin sermaye değerli gelir olmak üzere toplam 12.352,03 TL olduğu, kurum zararının daha önce açılan dava sonucunda Ankara ... İş Mahkemesi'nin ... Esas sayılı dosyası ile 7.000,00 TL yönünden hüküm altına alındığı, dolayısıyla bu tutarın tespit edilen kurum zararından düşülmesi sonucunda davacı kurumun bakiye zararının 5.352,03 TL olduğu, davacının dava tarihine kadar talep edebileceği işlemiş yasal faiz tutarının ise 1.806,31 TL olarak tespit edildiği anlaşılmakla davanın kısmen kabulüne karar vermek gerekmiş ve aşağıdaki hüküm kurulmuştur.
+HÜKÜM : Yukarıda Açıklanan Nedenlerle;
+1-DAVANIN KISMEN KABULÜNE,
+2-5.352,03 TL alacağın 1.806,31 TL işlemiş faizi ile birlikte Bakırköy ... İflas Müdürlüğü'nün .... İflas sayılı dosyasında iflas tasfiye işlemleri yürütülen müflis ... Tekstil San. Ve Tic. A.Ş.'nin iflas masasına davacının imtiyazlı kamu alacağı olarak kayıt ve kabulüne,
+3-Fazlaya ilişkin istemin reddine,
+4-Davacı kurum harçtan muaf olduğundan harçlar tarifesi uyarınca alınması gereken 54,40 TL harcın davalıdan tahsili ile hazineye irat kaydına,
+5-Davacı tarafça sarf edilen 54,40 TL peşin harç, 1.200,00 TL bilirkişi ücreti, 258,90 TL tebligat ve posta masrafı olmak üzere toplam 1.513,30 TL yargılama giderinden davanın kabul oranı dikkate alınarak 1.437,63 TL yargılama giderinin davalıdan alınarak davacıya verilmesine, bakiye kısmın davacı üzerinde bırakılmasına,
+6-Karar tarihinde yürürlükte bulunan Avukatlık Ücret tarifesi gereğince 3.400,00 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+7-Davacı tarafından yatırılan ve kullanılmayan bakiye gider avansının karar kesinleştiğinde davacıya iadesine,
+Dair; 6100 sayılı HMK.'nun 341. ve devamı maddeleri gereğince gerekçeli kararın tebliğinden itibaren 2 haftalık süre içerisinde İstanbul Bölge Adliye Mahkemesi nezdinde İSTİNAF kanun yolu açık olmak üzere davacı vekilinin yüzüne karşı karar verildi.14/01/2020
+Katip ....
+¸e-imza
+
+Hakim ....
+¸e-imza
