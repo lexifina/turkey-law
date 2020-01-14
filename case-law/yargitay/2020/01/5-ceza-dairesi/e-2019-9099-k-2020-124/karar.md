@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9099 E. , 2020/124 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Niğde 5. Asliye Ceza Mahkemesiyle Akçakale 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Niğde 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Akçakale 1. Asliye Ceza Mahkemesinin 20/09/2019 gün ve 2019/319 E. 2019/470 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 14/01/2020 tarihinde oy birliğiyle karar verildi.
