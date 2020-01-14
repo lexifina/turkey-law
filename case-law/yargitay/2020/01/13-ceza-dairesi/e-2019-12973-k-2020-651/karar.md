@@ -1,0 +1,10 @@
+13. Ceza Dairesi 2019/12973 E. , 2020/651 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Yediemin ücreti ödenmesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Bölge adliye mahkemelerinin, 26.09.2004 tarihli 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un geçici 2. maddesi uyarınca “Resmi Gazete'de ilan edilecek göreve başlama tarihinden önce aleyhine temyiz yoluna başvurulmuş olan kararlar hakkında, kesinleşinceye kadar Ceza Muhakemeleri Usulü Kanunu'nun 322. maddesinin dördüncü, beşinci ve altıncı fıkraları hariç olmak üzere, 305 ilâ 326. maddelerinin uygulanacağı..." hususu nazara alındığında temyiz süresinin 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 310/1. maddesi uyarınca bir hafta olduğu, ancak 7035 sayılı Kanun ile değişik 5271 sayılı Ceza Muhakemesi Kanunu'nun 291. maddesine göre ise bir hafta olan temyiz süresinin on beş güne çıkarıldığı, bu itibarla; 05.08.2017 ve bu tarihten sonra verilen kararlar yönünden sanık lehine değerlendirme ile temyiz süresinin on beş gün olarak kabul edilmesi gerektiği belirlenmekle tebliğnamedeki temyiz süresine ilişkin görüşe iştirak edilmemiştir.
+Mahkemenin 24.02.2018 tarih 2016/44 Esas 2017/18 Ek Karar sayılı Yedieminlik Ücretinin sanık tarafından ödenmesine yönelik Ek Kararına karşı sanık müdafiinin istinaf talebi üzerine Ankara Bölge Adliye Mahkemesi 13. Ceza Dairesinin 03/04/2019 tarihli kararı ile dosyanın daha önce Yargıtay denetiminden geçtiği gerekçesiyle iade edildiği belirlenerek yapılan incelemede;
+Dairemizin 09.03.2016 gün 2014/38339 Esas 2016/3970 Karar sayılı ilamı ile hırsızlık suçu yönünden inceleme yapıldığı, hükmün Ek Karar ile hükmedilen Yedieminlik ücreti yönünden Yargıtay denetiminden geçmediği ve hükmün Bölge Adliye Mahkemelerinin göreve başladığı 20.07.2016 tarihinden sonra verilmiş bulunması da gözetilerek kanun yolu incelemesinin istinaf olduğu anlaşılmakla, istinaf talebinin merciince incelenmesi için dosyanın incelenmeksizin mahaline İADESİNE, 14.01.2020 gününde oy birliğiyle karar verildi.
