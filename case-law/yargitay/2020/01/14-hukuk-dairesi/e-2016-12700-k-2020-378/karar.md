@@ -1,0 +1,17 @@
+14. Hukuk Dairesi 2016/12700 E. , 2020/378 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 30/12/2015 gününde verilen dilekçe ile ön alım hakkından kaynaklanan tapu iptali ve tescil talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 23/05/2016 günlü hükmün Yargıtayca incelenmesi davalı tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+K A R A R
+
+Dava, ön alım hakkından kaynaklanan tapu iptali ve tescil istemine ilişkindir.
+Davacı vekili, müvekkilinin paydaşı olduğu dava konusu 115 ada 6 parsel sayılı taşınmazda, 10.12.2015 tarihli satış işlemiyle davalıya satılan hissenin ön alım hakkı nedeniyle müvekkili adına tesciline karar verilmesini talep etmiştir.
+Davalı, dava konusu taşınmazda satın aldığı hissenin durumunun satıcılardan sorulmasını istemiştir.
+Mahkemece, davanın kabulüne, 115 ada 6 parsel sayılı taşınmazda davalı adına kayıtlı ½ payın iptali ile davacı adına tapuya tesciline karar verilmiştir.
+Hükmü, davalı temyiz etmiştir.
+Ön alım hakkı paylı mülkiyet hükümlerine tabi taşınmazlarda bir paydaşın taşınmaz üzerindeki payını kısmen veya tamamen üçüncü bir kişiye satması halinde diğer paydaşlara bu satılan payı öncelikle satın alma yetkisi veren bir haktır. Bu hak paylı mülkiyet ilişkisi kurulduğu anda doğar ve satışın yapılmasıyla kullanılabilir hale gelir.
+Ön alım davasına konu paya ilişkin taşınmaz paydaşlarca özel olarak kendi aralarında taksim edilip her bir paydaş belirli bir kısmı kullanırken bunlardan biri kendisinin kullandığı yeri ve bu yere tekabül eden payı bir üçüncü şahsa satarsa, satıcı zamanında bu yerde hak iddia etmeyen davacının tapuda yapılan satış nedeniyle ön alım hakkını kullanması Türk Medeni Kanununun 2. maddesinde yer alan dürüst davranma kuralı ile bağdaşmaz. Kötüniyet iddiası 14.02.1951 tarihli ve 17/1 sayılı Yargıtay İçtihadı Birleştirme Kararı uyarınca davanın her aşamasında ileri sürülebileceği gibi mahkemece de kendiliğinden nazara alınması gerekir. Bu gibi halde savunmanın genişletilmesi söz konusu değildir. Eylemli paylaşmanın varlığı halinde davanın reddi gerekir.
+Somut olaya gelince; davalı temyiz aşamasında, taşınmaz üzerinde fiili taksim bulunduğunu ileri sürmüştür. Yargılama aşamasında dava konusu ön alıma konu payın bulunduğu taşınmazın başında keşif yapılmamış, fiili taksimin olup olmadığı açıklığa kavuşturulmamıştır. Yukarıdaki ilkede açıklandığı üzere, fiili taksim savunması davanın her aşamasında ileri sürülebilir. Bu nedenle, davalının ileri sürdüğü fiili taksim savunmasının araştırılması, yerinde keşif yapılarak tarafların tüm delillerinin toplanması, özellikle dava konusu taşınmazda davacının ve davalıya pay satanların kullandığı yer olup olmadığı, bu bölümlerin kullanımına itirazın bulunup bulunmadığının araştırılması, keşifte gösterilecek yerlerin fen bilirkişisi tarafından denetime elverişli şekilde düzenlenecek krokide işaretlenmek suretiyle eylemli paylaşımın olup olmadığı tespit edilerek, sonucuna göre bir karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiş, hükmün bu nedenle bozulması gerekmiştir
+SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 14.01.2020 tarihinde oy birliği ile karar verildi.
