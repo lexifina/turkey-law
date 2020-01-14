@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9086 E. , 2020/111 K.
+
+"İçtihat Metni"5607 sayılı Yasaya muhalefet suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Tatvan 2. Asliye Ceza Mahkemesiyle Baykan Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Baykan Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tatvan 2. Asliye Ceza Mahkemesinin 30/04/2019 gün ve 2019/339 E. 2019/631 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 14/01/2020 tarihinde oy birliğiyle karar verildi.
