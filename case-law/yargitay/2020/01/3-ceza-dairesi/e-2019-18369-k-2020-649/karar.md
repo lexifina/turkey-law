@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2019/18369 E. , 2020/649 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık ...'in hakkında mağdur ...'a karşı kasten yaralama suçundan verilen mahkumiyet hükmüne yönelik temyiz taleplerinin incelenmesinde;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık müdafiinin yerinde görülmeyen temyiz sebeplerinin reddiyle hükmün isteme uygun olarak ONANMASINA,
+2) Sanıklar ...ve ...hakkında mağdur ...'a karşı kasten yaralama suçundan verilen mahkumiyet hükümlerine yönelik temyiz taleplerinin incelenmesinde;
+a) Sanıklar ...ve ...hakkında, mağdur ...'ın yaralanmasına ilişkin ... Devlet Hastanesi'nin 10.08.2013 tarihli raporunun geçici rapor olduğu ve hükme esas alınacak ölçüde yeterli olmaması nedeniyle, mağdurun tedavi evrakları, geçici ve kesin raporlarıyla birlikte en yakın Adli Tıp Kurumu Şube Müdürlüğüne sevk edilerek, özellikle söz konusu yaralanmanın basit tıbbi müdahele ile giderilip giderilemeyeceği ve mağdurda kemik kırığı meydana gelip gelmediği hususlarını gösterir şekilde, 5237 sayılı TCK'nin 86 ve 87. maddelerinde belirlenen ölçütlere göre rapor alınması gerektiği gözetilmeden, yetersiz rapora dayanılarak eksik inceleme ile yazılı şekilde hüküm kurulması,
+b) Sanık ... hakkında mağdur ...'a yönelik kasten yaralama suçundan kurulan mahkumiyet hükmüne ilişkin olarak, 24.10.2019 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun'un 26. maddesiyle değişik 5271 sayılı CMK'nin 253. maddesine eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş olduğu ve sanığa isnat edilen TCK'nin 86/1. maddesi kapsamındaki kasten yaralama suçunun mağdurunun farklı olması nedeniyle uzlaştırma kapsamına alındığı anlaşılmakla, 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince TCK'nin 86/1. maddesinde düzenlenen basit kasten yaralama suçundan uzlaştırma işlemi yapılması için dosyanın uzlaştırma bürosuna gönderilmesi, uzlaştırma girişiminin başarısızlıkla sonuçlanması halinde yargılamaya devamla hüküm kurulması lüzumu,
+c) Uzun süreli hapis cezası ertelenen sanık ... hakkında, Anayasa Mahkemesinin 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08/10/2015 tarihli ve Esas 2014/140 - Karar 2015/85 sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar müdafiinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerle 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, ceza miktarı açısından CMUK'un 326/son maddesi gereğince sanıkların kazanılmış hakkının dikkate alınmasına, 14.01.2020 gününde oy birliğiyle karar verildi.
