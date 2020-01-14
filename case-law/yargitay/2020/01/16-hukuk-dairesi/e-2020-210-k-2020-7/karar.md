@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2020/210 E. , 2020/7 K.
+
+"İçtihat Metni"MAHKEMESİ : İZMİR BÖLGE ADLİYE MAHKEMESİ 16. HUKUK DAİRESİ
+
+Davada, Hazine ve Orman İdaresi taraf olup, çekişmeli 101 ada 1 parsel sayılı taşınmazın orman vasfı ile tespit edilmiş olmasına, taşınmaz hakkında yapılan araştırmada orman sayılan alanlardan olduğuna dair bilirkişi raporu bulunmasına göre çekişmeli taşınmaz hakkında mahkemece yapılan orman araştırmasının denetlenmesi yönünden temyiz inceleme görevi Yargıtay Birinci Başkanlık Kurulu'nun 30.01.2019 tarih ve 2019/1 sayılı iş bölümü kararı ile 20. Hukuk Dairesi'ne aittir. Yargıtay Hukuk İş Bölümü İnceleme Kurulu’nun 23.05.2016 tarih ve 2016/18747 Esas, 2016/23112 Karar sayılı kararı ile dosyanın temyiz incelemesi yapmakla görevli Yargıtay 20. Hukuk Dairesi Başkanlığı'na gönderilmesi gerekirken, maddi hata sonucu Dairemize gönderildiği ve esas defterine kaydedildiği anlaşılmakla, dosyanın temyiz incelemesi yapmakla görevli Yargıtay 20. Hukuk Dairesi Başkanlığı'na GÖNDERİLMESİNE, 14.01.2020 gününde oybirliğiyle karar verildi.
