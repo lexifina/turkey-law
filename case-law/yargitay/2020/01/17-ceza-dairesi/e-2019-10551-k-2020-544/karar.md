@@ -1,0 +1,16 @@
+17. Ceza Dairesi 2019/10551 E. , 2020/544 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanıklar hakkında hırsızlık, iş yeri dokunulmazlığının ihlali ve mala zarar verme suçlarından verilen hükümler temyiz edilmekle, başvuruların süresi, kararların gerekçesi ve niteliği ile suçların tarihine göre dosya görüşüldü;
+I)Sanıklar hakkında hırsızlık ve iş yeri dokunulmazlığının ihlali suçlarından verilen hükümlerin temyiz incelemesinde;
+T.C. Anayasa Mahkemesinin hükümlerden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı kararı ile TCK'nun 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre, sanıklar Mehmet Mustafa Turgut ve ...’nün temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+II)Sanıklar hakkında mala zarar verme suçundan kurulan hükümlerin temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre; suçun sanıklar tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1)Sanıklar hakkında mala zarar verme suçundan TCK'nun 151, 168/2 ve 62. maddeleri uygulanırken yapılan hesap hatası sonucu sonuç cezanın 1 ay 20 gün hapis cezası olması gerekirken 3 ay 10 gün hapis cezası olarak fazla tayin edilmesi,
+2)Anayasa Mahkemesinin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nun 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar ... ve ...’nün temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasında sanıklara mala zarar verme suçundan verilen sonuç cezaların "1 ay 20 gün hapis cezası" olarak düzeltilmesi ve TCK'nun 53. maddesinin uygulanmasına ilişkin kısımlarının bütünüyle çıkarılarak yerine “Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nun 53. maddesinin sanık hakkında uygulanmasına” cümlesinin yazılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 14/01/2020 tarihinde oy birliğiyle karar verildi.
