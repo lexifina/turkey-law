@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2017/6861 E. , 2020/72 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı Zülfükül Şimşek mirasçıları vekili ile davalılar Hazine ve Orman Yönetimi vekilleri tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1- Davacı ... mirasçılarının dayandığı tapu kaydının oluşumuna esas Kulp Asliye Hukuk Mahkemesinin 1961/1 E. - 1963/30 K. sayılı dava dosyasının getirtilmesi,
+2- Davacı ... mirasçılarının dayandığı ve birleşen dosya davacısı ...'in dayandığı tapu kayıtlarının ilk tesisinden itibaren tüm tedavüllerinin getirtilerek dosya arasına konulması, kadastro müdürlüğünden dayanak tapu kayıtlarının kadastro sırasında uygulanıp uygulanmadıklarının sorulması, uygulanmış ise hangi taşınmazlara uygulandığının bildirilmesi,
+3- En eski tarihli ve kadastro tespit tarihinden önceki 20-25 yıl önce iki ayrı tarihte çekilmiş hava fotoğrafları ve bu fotoğraflara dayanılarak üretilmiş orijinal renkli memleket haritaları bulunduğu yerlerden istenerek, bu belgeler dava konusu taşınmazlar ile çevresine uygulanıp bu belgelerde dava konusu yerler belirlendikten sonra, hava fotoğrafları ve dayanağı haritalar stereoskop aletiyle ve üç boyutlu olarak incelettirilip taşınmazların niteliğinin bu belgelerde ne şekilde görüldüğü, bu tarihlerde dava konusu taşınmazlarda imar-ihya ve zilyetliğin devam edip etmediği belirlenmeli, bu belgeler ile kadastro paftası, hem 1/5000 ve hem de 1/25000 ölçeklerinde eşitlenerek kadastro paftası ile düzenlenen harita, komşu ve yakın komşu taşınmazları da içine alacak şekilde birbiri üzerine aplike edilmek suretiyle çekişmeli taşınmazların konumu, toprak yapısı, bitki örtüsü, varsa üzerindeki ağaçların yaşı, cinsi, sayısı, kapalılık durumu, çevresi incelenmeli, hava fotoğrafları ile orijinal renkli memleket haritaları üzerinde gösterir biçimde keşfe katılan ... ve fen bilirkişisinden ayrıntılı ve bilimsel verileri içerir ek rapor alınması, dosya arasına konulması,
+4- Tapu ve kadastro müdürlüklerinden fen bilirkişi raporunda (A), (B), (C) ile gösterilen dava konusu taşınmazlara komşu taşınmazların kadastro tespit tutanakları ile oluşmuş ise tapu kayıtlarının davalı ise dava dosyalarının getirtilerek dosya arasına konulması,
+Ayrıca dava dosyasının da 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 14/01/2020 günü oy birliğiyle karar verildi.
