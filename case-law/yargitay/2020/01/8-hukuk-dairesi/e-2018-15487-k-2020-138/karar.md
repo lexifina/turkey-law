@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2018/15487 E. , 2020/138 K.
+
+"İçtihat Metni"DAVA TÜRÜ : Elatmanın Önlenmesi Ve Ecrimisil
+MAHKEMESİ : Erzurum 4. Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Erzurum 4. Asliye Hukuk Mahkemesinin 15.12.2016 tarihli ve 2015/659. Esas, 2016/618 Karar sayılı kararıyla davanın kısmen kabulüne kısmen reddine karar verilmiş, Mahkeme hükmüne karşı davalı tarafından istinaf yoluna başvurulması üzerine Erzurum Bölge Adliye Mahkemesi 1. Hukuk Dairesince istinaf başvurusunun kısmen kabulüne, kararın kaldırılarak yeniden hüküm kurulmasına, şeklinde hüküm kurulmuş olup, bu kez davalının Bölge Adliye Mahkemesi kararını temyizi üzerine Dairece dosya incelendi, gereği düşünüldü:
+K A R A R
+Erzurum 4.Asliye Hukuk Mahkemesinin 15.12.2016 tarihli ve 2015/659 Esas, 2015/618 Karar sayılı kararıyla, davanın kısmen kabulüne ve kısmen reddine karar verilmiş olup, hükme karşı süresi içerisinde davalı tarafından istinaf yoluna başvurulmuştur. Erzurum Bölge Adliye Mahkemesi 1. Hukuk Dairesince 24.4.2017 tarihli ve 2017/186 Esas, 2017/258 Karar sayılı kararıyla, davalı vekilinin istinaf talebinin kısmen kabulüne, kararın kaldırılarak yeniden hüküm kurulmasına karar verilmiş, davalı tarafından süresi içerisinde Bölge Adliye Mahkemesi kararı temyiz edilmiştir.
+Davacı, 12.12.2019 tarihli Erzurum 4.Asliye Hukuk Mahkemesi’ne hitaben yazdığı dilekçesinde “Yukarıda esas sayılı dosyada görülen lüzum üzerine feragat ediyorum” şeklinde beyanda bulunmuştur.
+Temyiz aşamasında davacı tarafından davadan feragat edildiğine ve Bölge Adliye Mahkemesi tarafından Yerel Mahkeme kararının kaldırılarak yeniden hüküm kurulduğuna göre, dava dosyasının, davadan feragate ilişkin bir hüküm verilmek üzere Erzurum Bölge Adliye Mahkemesi 1. Hukuk Dairesine gönderilmesi gerekmektedir.
+SONUÇ: Erzurum Bölge Adliye Mahkemesi 1. Hukuk Dairesinin 24.4.2017 tarihli ve 2017/186 Esas, 2017/258 Karar sayılı kararının BOZULARAK ortadan kaldırılmasına, bozma nedenine göre davalı vekilinin temyiz itirazlarının şimdilik incelenmesine yer olmadığına, dava dosyasının davadan feragate ilişkin bir hüküm verilmek üzere Erzurum Bölge Adliye Mahkemesi (1.) Hukuk Dairesine gönderilmesine, peşin harcın istek halinde temyiz edene iadesine, 14/01/2020 tarihinde oy birliğiyle karar verildi.
