@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2019/13049 E. , 2020/722 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Gerekçeli kararın, süre tutum dilekçesi verip kararın tebliğini isteyen sanığa, önce bilinen en son adres (bilinen bir adres yoksa ya da bilinen en son adres ile adres kayıt sistemindeki adres aynı ise MERNİS adresi olduğu belirtilmeksizin adres kayıt sistemindeki adres) esas alınarak, Tebligat Kanunu'nun 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanun'un 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, merci tarafından, tebligata, Tebligat Kanunu'nun 23/1-8 ve Tebligat Kanunu'nun Uygulanmasına Dair Yönetmeliğin 16/2. maddesi hükümlerine göre, “Tebligat çıkarılan adres muhatabın adres kayıt sistemindeki adresi olduğundan, tebliğ imkansızlığı durumunda, tebligatın, Tebligat Kanunu'nun 21/2. maddesine göre bu adrese yapılması” gerektiğine dair şerh düşülerek tebliğ işlemlerinin tamamlanması gerektiği gözetilmeksizin,hükmün doğrudan en son bildirdiği adrese, 7201 sayılı Tebligat Kanunu'nun 21/2. maddesine göre yapılan karar tebliği işleminin geçersiz olması karşısında, gerekçeli kararın sanığın temyiz dilekçesinde bildirdiği adresine usulüne uygun olarak tebliğinin yapılması, bu adresine tebliğ yapılamaması halinde sanığın güncel MERNİS adresine usulüne uygun olarak tebliği ile tebligat ilmühaberi ile birlikte verilmesi halinde temyiz dilekçesi de eklenerek incelenmek üzere iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 14/01/2020 tarihinde oybirliğiyle karar verildi.
