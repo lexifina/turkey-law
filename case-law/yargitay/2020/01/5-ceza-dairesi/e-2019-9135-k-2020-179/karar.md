@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9135 E. , 2020/179 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Doğubayazıt 1. Asliye Ceza Mahkemesiyle İstanbul 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Doğubayazıt 1. Asliye Ceza Mahkemesinin 03/01/2018 gün ve 2017/2364 E. 2018/4 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 14/01/2020 tarihinde oy birliğiyle karar verildi.
