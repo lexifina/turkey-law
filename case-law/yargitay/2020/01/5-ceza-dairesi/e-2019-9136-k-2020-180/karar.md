@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9136 E. , 2020/180 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Kocaeli 7. Ağır Ceza Mahkemesiyle İzmir 4. Ağır Ceza Mahkemesi ve Karşıyaka 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kocaeli 7. Ağır Ceza Mahkemesiyle İzmir 4. Ağır Ceza Mahkemesi kararlarındaki gerekçeye göre, yerinde görülmeyen Karşıyaka 3. Ağır Ceza Mahkemesinin 13/11/2019 gün ve 2019/221 E. 2019/45 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 14/01/2020 tarihinde oy birliğiyle karar verildi.
