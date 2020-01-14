@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9132 E. , 2020/176 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olmamakla birlikte örgüte bilerek ve isteyerek yardım etme suçundan sanık ... hakkında yapılan yargılama sırasında; Gaziantep 7. Ağır Ceza Mahkemesiyle Kırşehir Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kırşehir Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 7. Ağır Ceza Mahkemesinin 31/07/2019 gün ve 2019/158 E. 2019/297 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 14/01/2020 tarihinde oy birliğiyle karar verildi.
