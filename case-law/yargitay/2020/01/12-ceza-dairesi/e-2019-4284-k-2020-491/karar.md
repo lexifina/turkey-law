@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2019/4284 E. , 2020/491 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62, 50/1-a, 52/2-4. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+Dosya içeriğine göre sanığın idaresindeki traktör ve buna takılı römork ile gündüz vakti iki yönlü 14 metre genişliğindeki yolda seyir halinde iken, geldiği yöne dönüş yapmak istediği, aynı istikamette gerisinden gelen katılan ...'in idaresindeki motosiklet ile traktörü sollamak istediği sırada, katılanın motosikletinin sanığa ait traktör römorkunun sol yan kısmına çarpması şeklinde meydana gelen ve katılan ...'in hayati tehlike geçirecek, arkasındaki yolcusu katılan ...'in ise vücudunda orta (3) derece kemik kırığı oluşacak şekilde yaralanması ile sonuçlanan olayda, sanığın yol ortasındaki devamlı çizgiye rağmen "U" dönüşü yapmaya çalıştığı anlaşılmakla, sanık yönünden bilinçli taksir koşullarının oluştuğu ve hakkında TCK'nın 22/3. maddesi hükümlerinin uygulanması gerektiğinin gözetilmemesi,
+Kabule göre de
+1-Taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle aynı Kanunun 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, asli kusurlu olarak meydana getirdiği kaza sonucu iki kişinin nitelikli şekilde yaralanmasına neden olan sanık hakkında, adalet ve hakkaniyet kuralları uyarınca cezada orantılılık ilkesi gözetilerek alt sınırdan uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde hüküm kurularak sanık hakkında eksik cezaya hükmolunması,
+2-Sanık hakkında hükmedilen kısa süreli hapis cezasının adli para cezasına çevrilmesine karar verilirken, adli para cezasının belirlenmesine esas alınan tam gün sayısının gösterilmemesi suretiyle TCK'nın 52/3. maddesine aykırı hareket edilmesi,
+3-Hükmedilen adli para cezasının taksitlendirilmesi sırasında, 5237 sayılı TCK'nın 52/4. maddesi gereğince, ödenmeyen adli para cezasının hapse çevrileceğinin belirtilmemesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, CMUK’un 326/son. maddesi uyarınca sanığın ceza miktarı itibariyle kazanılmış hakkı saklı tutulmak koşuluyla, hükmün 5320 sayılı Kanunun 8. maddesi ve halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 14/01/2020 tarihinde oybirliğiyle karar verildi.
