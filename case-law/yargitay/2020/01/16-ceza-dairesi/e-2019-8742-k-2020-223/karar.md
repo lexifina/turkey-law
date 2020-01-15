@@ -1,0 +1,17 @@
+16. Ceza Dairesi 2019/8742 E. , 2020/223 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : İzmir 16. Ağır Ceza Mahkemesinin 30.01.2019 gün 2018/132 - 2019/76 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 62/1, 53/1-2-3, 58/9, 63. maddeleri ve 3713 sayılı Kanunun 3, 5/1. maddesi uyarınca hükmedilen mahkumiyet kararına yönelik istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Sanık müdafiinin duruşmalı inceleme isteminin, İlk Derece Mahkemesinde, silahların eşitliği ve çelişmeli yargılama ilkesi doğrultusunda, savunmaya yeterli imkanın sağlanması ve bu hakkın etkin şekilde kullandırılmış olması, temyiz denetiminde sınırsız şekilde yazılı savunma imkanının kullanılabilme olanağının bulunması karşısında savunma hakkının kısıtlanması söz konusu olmadığından, 01.02.2018 tarihli ve 7079 sayılı Kanunun 94. maddesi ile değişik CMK'nın 299/1. maddesi uyarınca takdiren REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, dosya kapsamında
+elde edilen delillerin atılı suçun sübutu için yeterli olduğu görülmekle, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu anlaşılmakla sair itirazların reddine, ancak;
+1-Anayasanın 138/1. maddesi hükmü, TCK'nın 61. maddesinde düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerle 3/1. maddesinde düzenlenen orantılılık ilkesi çerçevesinde, suçun işleniş biçimi, işlenmesinde kullanılan araçlar, işlendiği zaman ve yer, konusunun önem ve değeri, meydana getirdiği zarar ve tehlikenin ağırlığı ile kasta dayalı kusurun ağırlığı, güdülen amaç ve saik de göz önünde bulundurularak işlenen fiilin ağırlığıyla orantılı olacak şekilde hakkaniyete uygun makul bir cezaya hükmedilmesi gerektiği gözetilmeden, teşdidin derecesinde yanılgıya düşülmek suretiyle yazılı şekilde fazla ceza tayin edilmesi,
+2-Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararı ile TCK'nın 53/1-b. maddesindeki düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulması gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, sanığın tutuklulukta geçirdiği süre, atılı suç için kanun maddelerinde öngörülen ceza miktarı ve bozma nedeni gözetilerek tutukluluk halinin devamına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın İzmir 16. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için İzmir Bölge Adliye Mahkemesi 18. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.01.2020 tarihinde oybirliğiyle karar verildi.
