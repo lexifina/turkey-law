@@ -1,0 +1,12 @@
+10. Ceza Dairesi 2019/3641 E. , 2020/275 K.
+
+"İçtihat Metni"Mahkeme : SİLİVRİ Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Değişen suç vasfına göre kullanmak için uyuşturucu madde bulundurma suçundan mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre diğer temyiz itirazlarının reddine, ancak;
+Suç tarihinden önce 28/06/2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 68. maddesi ile değik TCK'nın 191. maddesinin 8. fıkrasında, 188 veya 190. maddelerde tanımlanan suçlardan dolayı yapılan kovuşturma evresinde, suçun 191. madde kapsamına girdiğinin anlaşılması halinde, sanık hakkında "hükmün açıklanmasının geri bırakılmasına" karar verilmesi hükme bağlanmış, 191. maddenin 9. fıkrasında ise "Bu maddede aksine düzenleme bulunmayan hâllerde, Ceza Muhakemesi Kanununun kamu davasının açılmasının ertelenmesine ilişkin 171 inci maddesi veya hükmün açıklanmasının geri bırakılmasına ilişkin 231 inci maddesi hükümlerinin uygulanacağı..." belirtilmiştir.
+Dolayısıyla sanık hakkında "uyuşturucu madde ticareti yapma" suçundan dolayı açılan davada, yapılan kovuşturma sonucunda sanığın sabit olan eyleminin "kullanmak için uyuşturucu madde bulundurma" suçunu oluşturduğunun anlaşılması durumunda, suç vasfındaki değişiklik nedeniyle Mahkemece 6545 sayılı Kanunun 68. maddesi ile değişik TCK'nın 191. maddesinin 8. fıkrası uyarınca, "kullanmak için uyuşturucu madde bulundurma" suçundan hüküm kurulurken sanık hakkında, 5271 sayılı CMK'nın 231. maddesindeki şartlar dikkate alınmaksızın, hükmün açıklanmasının geri bırakılmasına karar verilmesi zorunlu olup, Yasanın amir hükmü olduğu için sanığın önceki hükümlülükleri bu maddenin uygulanmasına engel teşkil etmeyeceğinden, 6545 sayılı Kanunun 68. maddesi ile değişik TCK'nın 191. maddesinin 8. fıkrası uyarınca, 5271 sayılı CMK'nın 231. maddesinin 6. fıkrasında belirtilen şartlar aranmaksızın, suç tarihi itibarıyla, 6545 sayılı Yasa ile değişik TCK'nın 191. maddesi hükümleri çerçevesinde “hükmün açıklanmasının geri bırakılmasına”, karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün BOZULMASINA, 15.01.2020 tarihinde oybirliğiyle karar verildi.
