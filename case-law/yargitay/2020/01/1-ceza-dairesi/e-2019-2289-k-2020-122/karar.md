@@ -1,0 +1,14 @@
+1. Ceza Dairesi 2019/2289 E. , 2020/122 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürme, suç delillerini gizleme
+HÜKÜM : 1- Sanık ... hakkında; Kırıkkale 1. Ağır Ceza Mahkemesinin 25/07/2017 gün ve 2015/319 esas-2017/216 karar sayılı, "kasten öldürme" suçundan sanığın, CMK'nin 223/2-e maddesi uyarınca beraatına ilişkin hükmün, katılanlar vekilinin yasal süresi içinde istinafı üzerine, Mahkemenin anılan kararının CMK'nin 280/2 maddesi uyarınca kaldırılarak, sanığın aynı suçtan TCK'nin 81, 29, 53. maddeleri uyarınca 18 yıl hapis cezası,
+2- Sanık ... hakkında: Kırıkkale 1. Ağır Ceza Mahkemesinin 25/07/2017 gün ve 2015/319 esas-2017/216 karar sayılı, "kasten öldürme" suçundan sanığın, TCK'nin 81, 62, 53. maddeleri uyarınca 25 yıl hapis cezası ile cezalandırılması ilişkin hükmün, sanık müdafii ve katılanlar vekilinin yasal süresi içinde istinafı üzerine, Mahkemenin anılan kararının CMK'nin 280/2 maddesi uyarınca kaldırılarak, sanığın aynı suçtan CMK'nin 223/2-e maddesi uyarınca beraat,
+3- Sanıklar ..., ..., ... hakkında: Kırıkkale 1. Ağır Ceza Mahkemesinin 25/07/2017 gün ve 2015/319
+esas-2017/216 karar sayılı, sanığın "suç delillerini gizleme" suçundan, TCK'nin 37, 281/1, 62, 53. maddeleri uyarınca 2 yıl 6 ay hapis cezasıyla cezalandırılmasına ilişkin hükmün, sanıklar müdafileri ile katılanlar vekilinin yasal süresi içinde istinafı üzerine, CMK'nin 280/1-a maddesi uyarınca istinaf başvurusunun esastan reddi.
+
+TÜRK MİLLETİ ADINA
+
+Katılanların doğrudan zarar görmediği ve katılma hakkı bulunmadığı suç delillerini gizleme suçundan kurulan hükümleri temyiz etmeye hak ve yetkisi bulunmadığından, katılanlar vekilinin bu suçtan kurulan hükümlere yönelik temyiz talebinin CMK'nin 298. maddesi uyarınca reddine karar verilmiştir.
+Sanık ... hakkında maktul ...'ı kasten öldürme suçundan beraat, sanık ... hakkında mahkumiyete dair hükümlere karşı yapılan istinaf başvurularının kabulüyle yeniden kurulan sanık ... hakkında mahkumiyet ve sanık ... hakkında beraat kararına yönelik katılanlar vekilinin ve sanık ... müdafiinin temyiz istemlerine yönelik yapılan incelemede;
+Ankara Bölge Adliye Mahkemesi 2. Ceza Dairesinin 11/07/2018 tarihli, 2017/2942 esas, 2018/1748 sayılı kararında isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin delillerin hatalı değerlendirildiğine, sübuta; katılan vekilinin sanıklar ... ve...'un tasarlayarak öldürme suçundanbuta; katılan vekilinin sanıklar ... ve...'un tasarlayarak öldürme suçundan cezalandırılmaları gerektiğine yönelen yerinde görülmeyen temyiz itirazlarının CMK'nin 302/1. maddesi uyarınca tebliğnamedeki düşünceye uygun olarak ESASTAN REDDİNE, aynı Kanunun 304/1. maddesi uyarınca dosyanın Kırıkkale 1. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise Ankara Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.01.2020 gününde oy birliğiyle karar verildi.
