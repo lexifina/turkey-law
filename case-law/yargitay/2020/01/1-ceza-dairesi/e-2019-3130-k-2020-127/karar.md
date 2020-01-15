@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2019/3130 E. , 2020/127 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Tehlikeli maddeleri izinsiz olarak imal etme, tasarlayarak bomba kullanmak suretiyle babasını öldürmeye teşebbüs, olası kastla yaralama
+HÜKÜM : Sanık ... hakkında;
+1-Babası mağdur ...'ı tasarlayarak öldürmeye teşebbüs suçundan, TCK'nin 82/1-a-c-d, 35 ve 53/1-2-3. maddeleri uyarınca 20 yıl hapis cezası,
+2-Katılan ...'ı olası kastla yaralama suçundan, TCK'nin 86/1, 86/3-e, 87/1-c, 21/2 ve 53/1-2-3. maddeleri uyarınca 6 yıl hapis cezası,
+3-Tehlikeli maddeleri izinsiz olarak imal etme suçundan, TCK'nin 174/1, 52, 52/4 ve 53/1-2-3. maddeleri uyarınca 6 yıl hapis ve 12.000 TL adli para cezasına ilişkin, İstanbul Anadolu 1. Ağır Ceza Mahkemesinin 13/07/2018 tarih, 2017/29 esas ve 2018/313 karar sayılı hükmüne karşı, istinaf başvurularının esastan reddine.
+
+TÜRK MİLLETİ ADINA
+
+24.12.2017 tarihinde yürürlüğe giren 696 sayılı Kanun Hükmünde Kararnamenin 100. maddesi ile değişik 5271 sayılı Kanunun 299. maddesi uyarınca, sanık ... müdafiinin duruşmalı inceleme isteminin takdiren reddiyle, incelemenin dosya üzerinden yapılmasına karar verilmiştir.Sanık ... hakkında mağdur ...'a yönelik olarak nitelikli kasten öldürmeye teşebbüs, katılan ...'a yönelik olarak olası kastla nitelikli yaralama ve tehlikeli maddelerin izinsiz olarak bulundurulması veya el değiştirilmesi suçlarından ilk derece mahkemesince kurulan mahkumiyet hükümlerinin sanık ... müdafii, o yer Cumhuriyet savcısı ve katılan ... vekili tarafından istinaf edilmesi üzerine İstanbul Bölge Adliye Mahkemesi 1. Ceza Dairesi tarafından istinaf başvurularının esastan reddine ilişkin verilen kararın sanık ... müdafii ve katılan Kurum vekili tarafından temyiz edilmesi üzerine yapılan incelemede;
+İstanbul Bölge Adliye Mahkemesi 1. Ceza Dairesinin 21.12.2018 gün 2018/1783 esas 2018/1879 karar sayılı kararında herhangi bir isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin suç vasfına, fikri içtima kurumu gereğince tehlikeli maddelerin izinsiz olarak bulundurulması veya el değiştirilmesi suçundan mahkumiyet hükmü kurulamayacağına ve takdiri indirim hükümlerinin uygulanması gerektiğine, katılan kurum vekilinin tayin olunan cezaların yetersiz olduğuna ve lehe yasa hükümlerinin uygulanmaması gerektiğine yönelen ve yerinde görülmeyen sair temyiz itirazlarının ESASTAN REDDİNE, CMK'nin 304/1. maddesi uyarınca dosyanın İstanbul Anadolu 1. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, tebliğnamedeki düşünceye uygun olarak 15.01.2020 gününde oy birliği ile karar verildi.
