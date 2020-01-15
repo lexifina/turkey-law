@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2019/4179 E. , 2020/177 K.
+
+"İçtihat Metni"MAHKEMESİ : ADANA 4. SULH HUKUK MAHKEMESİ
+
+Taraflar arasında ilk derece mahkemesinde görülen alacak- menfi tespit -itirazın iptali davasında verilen karar hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelemesi sonucunda, asıl dosya davacısı- birleşen dosya davalısı T.C. Ziraat Bankası A.Ş.'nin istinaf başvurusunun esastan reddine yönelik olarak verilen hükmün süresi içinde asıl dosya davacısı- birleşen dosya davalısı T.C. Ziraat Bankası A.Ş. vekili tarafından duruşma istemli temyiz edilmesi üzerine; dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyanın incelenmesinde; asıl dosya davacısı- birleşen dosya davalısı T.C. Ziraat Bankası A.Ş.'yi temsilen yargılamalara katılan ve hükmü temyiz eden vekili Av. ...'a verilen vekaletnamenin süreli olarak verildiği ve bu sürenin ise 31.12.2018 tarihinde bittiği görülmekle, 31.12.2018 tarihinden sonra, adı geçen davalı tarafından davayı takip eden avukatlara verilen harçlandırılmış vekaletname suretine de dosyada rastlanamadığından varsa 31.12.2018 tarihinden sonrası için verilen vekaletnamenin ilgilisinden temin edilerek dosya arasına alınması; aksi halde gerekçeli kararın asıl dosya davacısı- birleşen dosya davalısı T.C. Ziraat Bankası A.Ş.'ye tebliğ edilerek temyiz süresi beklendikten sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 15.01.2020 gününde oy birliğiyle karar verildi.
