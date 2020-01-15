@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2019/2335 E. , 2020/383 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Ankara 11. Asliye Ticaret Mahkemesince bozmaya uyularak verilen 10/12/2018 tarih ve 2017/470-2018/718 sayılı kararın Yargıtayca incelenmesinin davalı vekili tarafından istenildiği ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalının, Sevgi Emek Eğt. Öğr. Bas. Yay. Org. Tic. Ltd. Şti'deki ...'e ait hisseyi satın alarak dava dışı şirkete ortak olduğunu, müvekkilinin dışarıdan şirket müdürü olarak atandığını, şirketin zarar ettiğini, ortakların şirkete kaynak aktarımında bulunmalarının karar altına alındığını, her ortağın şirket borcunu hissesi oranında üstlendiğini, diğer iki ortağın bu durumu kabul ettiğini, ancak davalının bu durumu kabul etmediğini, şirket faaliyetlerinin sürdürülmeye çalışıldığını; ancak sürdürülemeyeceği anlaşıldığında şirketin tasfiyesine karar verildiğini, davacı tarafından çeşitli kurumlara kendi cebinden ödeme yapıldığını, ödeme miktarının toplamının 102.100,57 TL olup, bu miktarın 40.840,22 TL'sinden davalının sorumlu olduğunu belirterek bu miktar için yürütülen icra takibine karşı ileri sürülen itirazın iptalini talep ve dava etmiştir.
+Davalı vekili, limited şirket ortağına başvuru şartlarının oluşmadığını belirterek davanın reddini istemiştir.
+Mahkemece, bozma ilamı ve tüm dosya kapsamına göre, davalının dava dışı şirketin %40 hissesine sahip ortağı olduğu, amme alacakları şirketten tahsil edilemediği için davacının şirket namına 43.923,56 TL ödeme yaptığı, bu miktardan davalı hissesine düşen kısmın 17.569,42 TL olduğu gerekçesi ile davanın kısmen kabulüne, itirazın 17.569,42 TL yönünden iptaline, bu miktar üzerinden hesaplanan 3.515,88 TL icra inkar tazminatının davalıdan alınarak davacıya ödenmesine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 900,07 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, 15/01/2020 tarihinde oybirliğiyle karar verildi.
