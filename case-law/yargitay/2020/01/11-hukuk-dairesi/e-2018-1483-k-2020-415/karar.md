@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2018/1483 E. , 2020/415 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada...1. Asliye Ticaret Mahkemesi'nce verilen 08/01/2016 gün ve 2011/474 - 2016/4 sayılı kararı bozan Daire'nin 27/12/2017 gün ve 2016/3057 - 2017/7623 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, taraflar arasında 20.03.2004 tarihli Garanti Kontenjan Sözleşmesi ve bu sözleşmeye bağlı 26.04.2004 tarihli bir ek protokol bulunduğunu, davalı şirketin taraflar arasındaki sözleşmeyi 2004 yılı Mayıs ayından itibaren ihlal etmeye başladığını, sözleşme gereğince konaklatması gereken davacı yolcularını davalı tarafın otele almadığını, davacı tarafından davalıya ödenen 440.414 USD'dan 349.612 USD'nin karşılığının alınamadığını, bu bedelin istirdadı amacı ile başlatılan icra takibine davalının itiraz ettiğini ileri sürerek, itirazın iptali ile icra inkar tazminatının tahsiline karar verilmesini talep etmiştir.
+Davalı davanın reddini savunmuştur.
+Mahkemece uyulan bozma ilamı sonrasında yapılan yargılamada iddia, savunma ve tüm dosya kapsamına göre davanın kısmen kabulüne dair verilen karar davalı vekilinin temyizi üzerine Dairemizce bozulmuştur.
+Bu kez davacı vekili karar düzeltme talebinde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere ve uyuşmazlıkta değişken ispat kuralının uygulanmasında bir isabetsizlik bulunmamasına göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 38,50 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 477,45 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine'ye gelir kaydedilmesine, 15/01/2020 tarihinde oybirliğiyle karar verildi.
