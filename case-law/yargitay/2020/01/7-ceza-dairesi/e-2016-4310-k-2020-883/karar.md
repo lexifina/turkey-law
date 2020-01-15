@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2016/4310 E. , 2020/883 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında açılan kamu davasının yapılan yargılaması neticesinde, 03.05.2011 tarihinde HAGB kararı verildiği, suç tarihinin 18.11.2009 ve ele geçen eşyanın 30 paket sigara olduğu dikkate alınarak sanığa atılı eylemin 4733 sayılı Kanuna muhalefet suçunu oluşturduğu anlaşılmakla; 4733 sayılı Kanun uyarınca suçtan zarar gören ve katılma hakkı bulunan ...’nin aşamalardan haberdar olmadığı, 03.05.2011 tarihli hükme yönelik ...'nin itiraz hakkı bulunduğundan anılan kuruma tebliğ edilmeyen hükmün henüz kesinleşmediği ve infaz yönüyle zamanaşımını durdurmadığı, mahkemece ... İdaresi’nin itirazının kabulü üzerine verilen 19.09.2011 tarihli kararın hukuki değerden yoksun olduğu, zamanaşımını kesen en son işlemin 19.07.2010 tarihli mahkeme huzurunda savunma alma işlemi olduğu anlaşılmakla yapılan incelemede;
+Zamanaşımını kesen son işlem olan sanığın savunmasının alındığı 19.07.2010 tarihinden sonra zamanaşımını kesen başkaca bir işlem yapılmadığından temyiz inceleme gününde 5237 sayılı TCK'nun 66/1-e maddesinde öngörülen 8 yıllık asli zamanaşımı süresi tamamlanmış olmakla sanık ...’in temyiz itirazları yerinde görülerek hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 5271 sayılı CMK'nun 223/8. maddesi uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, dava konusu eşyanın 5607 sayılı Yasanın 13/1. maddesi delaletiyle 5237 sayılı TCK'nun 54/4. maddesi gereğince MÜSADERESİNE, 15/01/2020 tarihinde oy birliğiyle karar verildi.
