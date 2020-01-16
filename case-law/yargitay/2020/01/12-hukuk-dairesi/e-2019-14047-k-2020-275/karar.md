@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2019/14047 E. , 2020/275 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi
+
+Taraflar arasındaki dava sonucu mahkemece verilen hükmün Dairemizce bozulması üzerine, verilen direnme kararına ilişkin dava dosyası 02.12.2016 tarihinde yürürlüğe giren 6763 sayılı Yasa'nın 45. maddesi ile 6100 sayılı HMK'na eklenen geçici 4/1.maddesi uyarınca Dairemize gönderilmiş olmakla, dosyadaki kağıtlar okundu, gereği görüşülüp, düşünüldü:
+2004 sayılı İcra ve İflas Kanunu’nun 364. maddesinde yer alan bölge adliye mahkemeleri tarafından verilen nihai kararlara ilişkin temyiz edilebilirlik sınırı, 20/2/2019 tarihli ve 7165 sayılı Kanunun 1 inci maddesiyle 58.800 TL olarak değiştirilmiş, aynı değişiklikle Ek Madde 1’de İİK 364. maddesine atıf yapılmış, aynı maddenin ikinci fıkrasında yapılan değişiklikle de; parasal sınırların uygulanmasında (temyizen denetlenecek) hükmün verildiği tarihteki miktarın esas alınacağı hüküm altına alınmıştır.
+İncelenmesi istenilen ... Bölge Adliye Mahkemesi 21. Hukuk Dairesi’nin 10/10/2019 gün, 2019/1841 E.- 2019/2053 K. sayılı Direnme Kararı, kararın verildiği tarihte geçerli olan 58.800 TL tutarındaki temyiz edilebilirlik sınırının altında olduğundan, direnme kararının esası incelenmeksizin dosyanın 6763 sayılı Kanunun 43.maddesi ile değişik 6100 sayılı HMK'nun 373. maddesinin 5.fıkrası uyarınca Yargıtay Hukuk Genel Kurulu'na gönderilmesine, 16/01/2020 gününde oy birliğiyle karar verildi.
