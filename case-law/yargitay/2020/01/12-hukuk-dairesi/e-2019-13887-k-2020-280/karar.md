@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2019/13887 E. , 2020/280 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki ...'den gayrı borçlular ve alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1-Şikayetçi borçlular ..., ..., ... ve ...'ın temyiz isteminin incelenmesinde;
+Temyiz dilekçesi içeriğine, Yargıtay ilamında belirtilen bozma sebepleri çerçevesinde işlem yapılarak karar verilmiş, bozma ile kesinleşen hususların yeniden temyiz sebebi yapılmasına usul hükümleri elvermemiş bulunmasına ve temyiz edilen kararda yazılı gerekçelere göre yerinde olmayan temyiz itirazlarının reddiyle bozma gereğine ve usule uygun mahkeme kararının İİK'nin 366. ve HUMK'nin 438. maddeleri uyarınca ONANMASINA, alınması gereken 54,40 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere,
+2-Alacaklının temyiz isteminin incelenmesinde;
+Taraflar arasındaki şikayet sonucu mahkemece verilen hükmün Dairemizce bozulması üzerine, verilen direnme kararına ilişkin dava dosyası 02.12.2016 tarihinde yürürlüğe giren 6763 sayılı Yasa'nın 45. maddesi ile 6100 sayılı HMK'na eklenen geçici 4/1.maddesi uyarınca Dairemize gönderilmiş olmakla, dosyadaki kağıtlar okundu, gereği görüşülüp, düşünüldü:
+Dairemizce verilen 18.02.2019 gün ve 2018/5841 E. - 2019/2344 K. sayılı bozma ilâmı usul ve yasaya uygun bulunmuş olup, mahkemece verilen direnme kararının yerinde olmadığı anlaşıldığından, temyiz incelemesi yapılmak üzere dosyanın 6763 sayılı Kanun’un 43. maddesi ile değişik 6100 sayılı HMK'nun 373. maddesinin 5. fıkrası uyarınca yetkili ve görevli Yargıtay Hukuk Genel Kurulu’na gönderilmesine, 16/01/2020 gününde oy birliğiyle karar verildi.
