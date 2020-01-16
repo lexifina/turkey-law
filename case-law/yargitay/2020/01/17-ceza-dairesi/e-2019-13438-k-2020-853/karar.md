@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2019/13438 E. , 2020/853 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü: Sanık için; mahkemenin 10.07.2010 tarihinde işlenen suç için 15.12.2010 tarihinde 5271 sayılı CMK'nın 231/6-son cümlesi hükmü uyarınca hükmün açıklanmasının geri bırakılmasına karar verdiği ve bu kararın 23.12.2010 tarihinde kesinleştiği, hükmün açıklanmasının geri bırakılmasına dair kararın kesinleşmesinden itibaren ve denetim süresi içinde işlenen kasıtlı suçtan dolayı verilen ve 12.11.2014 tarihinde kesinleşen mahkumiyet hükmü nedeniyle 24.12.2014 tarihinde hükmün açıklandığı; böylelikle hükmün açıklanmasının geri bırakılması kararının kesinleştiği 23.12.2010 ila deneme süresi içinde ikinci suçu işlediği 22.06.2014 tarihleri arasında dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+Avukatlık Asgari Ücret Tarifesinin 13/1. maddesi uyarınca, kamu davasına katılma üzerine, mahkumiyete karar verilmiş ise vekili bulunan katılan lehine Tarifenin ikinci kısım ikinci bölümünde belirlenen avukatlık ücretinin sanığa yükletilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, katılan ... Belediyesi vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi aracılığıyla CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasına “Hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13/1. madde ve fıkrası uyarınca 2.725 TL vekalet ücretinin sanıktan alınarak katılan şirkete verilmesine" cümlesi yazılmak suretiyle, usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 16.01.2020 tarihinde oy birliğiyle karar verildi.
