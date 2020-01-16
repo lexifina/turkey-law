@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9013 E. , 2020/296 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanık ... hakkında yapılan yargılama sırasında; Bolu 3. Asliye Ceza Mahkemesiyle Büyükçekmece 15. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bolu 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Büyükçekmece 15. Asliye Ceza Mahkemesinin 11/09/2019 gün ve 2019/281 E. 2019/264 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 16/01/2020 tarihinde oy birliğiyle karar verildi.
