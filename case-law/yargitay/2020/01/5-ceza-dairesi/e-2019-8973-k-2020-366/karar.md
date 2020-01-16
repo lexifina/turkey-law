@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8973 E. , 2020/366 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Küçükçekmece 8. Asliye Ceza Mahkemesiyle Eskişehir 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Eskişehir 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Küçükçekmece 8. Asliye Ceza Mahkemesinin 22/10/2019 gün ve 2019/546 E. 2019/522 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 16/01/2020 tarihinde oy birliğiyle karar verildi.
