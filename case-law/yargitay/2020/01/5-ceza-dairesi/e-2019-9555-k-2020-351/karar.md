@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9555 E. , 2020/351 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; Amasya 2. Ağır Ceza Mahkemesiyle Kırıkkale 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara Ağır Ceza Mahkemesinin uyuşmazlık tarafı olmayışına ve Kırıkkale 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Amasya 2. Ağır Ceza Mahkemesinin 27/09/2019 gün ve 2019/437 E. 2019/179 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 16/01/2020 tarihinde oy birliğiyle karar verildi.
