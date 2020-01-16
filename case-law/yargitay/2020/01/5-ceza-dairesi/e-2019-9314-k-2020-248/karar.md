@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9314 E. , 2020/248 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Kırklareli 1. Ağır Ceza Mahkemesiyle Balıkesir 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Balıkesir 1. Ağır Ceza Mahkemesinin yetkisizlik kararındaki gerekçeye göre, yerinde görülmeyen Kırklareli 1. Ağır Ceza Mahkemesinin 12/11/2019 gün ve 2019/483 E. 2019/387 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 16/01/2020 tarihinde oybirliğiyle karar verildi.
