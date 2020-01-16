@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/10875 E. , 2020/397 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan, nitelikli dolandırıcılık
+HÜKÜM : TCK'nın 25/2 ve CMK'nın 223/3-b maddeleri gereğince ceza verilmesine yer olmadığına
+
+Resmi belgenin düzenlenmesinde yalan beyan ve nitelikli dolandırıcılık suçlarndan sanıklar hakkında ceza verilmesine yer olmadığına ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay tarihinde hamile olan sanık ...'nin, kardeşi olan sanık ...'a ait nüfus cüzdanı ile...Eğitim ve Araştırma Hastanesi ile... Devlet Hastanesi'nde muayene olduğu, masrafların da katılan kuruma fatura edildiğinin iddia edildiği somut olayda, Dairemizin daha önceki emsal olan 28.05.2012 tarih ve .... sayılı kararında da belirlenip kabul edildiği üzere, sanık ...'nin hiçbir sosyal güvencesinin olmaması ve ödeme gücünün bulunmaması nedeniyle kendisinden acil sağlık hizmet bedellerinin alınamayacağı ve bu nedenle herhangi bir zararın söz konusu olmayacağı anlaşılmakla, sanıklara atılı suçların unsurları bakımından oluşmadığı nazara alınarak beraatlerine karar verilmesi gerekirken yazılı şekilde ceza verilmesine yer olmadığına hükmedilmesi,
+Kanuna aykırı olup, hükümlerin bu nedenle 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olap 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılanmayı gerektirmeyen bu hususta, aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasından, “TCK'nın 25/2 ve CMK'nın 223/3-b maddeleri uyarınca sanıklara ceza verilmesine yer olmadığına” kısmının çıkarılarak yerine CMK'nın 223/2-a maddesi uyarınca “yasal unsurları oluşmadığından sanıkların atılı suçlardan beraatine” ibaresinin eklenmesi suretiyle hükümlerin DÜZELTİLEREK ONANMASINA, 16/01/2020 tarihinde oybirliğiyle karar verildi.
