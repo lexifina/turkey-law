@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9164 E. , 2020/322 K.
+
+"İçtihat Metni"Hakaret ve tehdit suçlarından sanık ... hakkında yapılan yargılama sırasında; Bakırköy 40. Asliye Ceza Mahkemesiyle Ezine 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bakırköy 40. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ezine 1. Asliye Ceza Mahkemesinin 11/06/2019 gün ve 2019/224 E. 2019/271 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 16/01/2020 tarihinde oy birliğiyle karar verildi.
