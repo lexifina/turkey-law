@@ -1,0 +1,22 @@
+5. Hukuk Dairesi 2019/3442 E. , 2020/558 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki imar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığına arttırılması davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 24/12/2018 gün ve 2018/7999 Esas - 2018/25698 Karar sayılı ilama karşı taraf vekillerince verilen dilekçeler ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+
+- K A R A R -
+İmar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığına arttırılması istemine ilişkin davanın kabulüne dair mahkemece verilen karar, taraf vekillerinin temyizi üzerine onanmış, bu karara karşı taraf vekillerince karar düzeltme isteminde bulunulmuştur.
+Dosyada bulunan kanıt ve belgelere, Yargıtay ilamında yazılı gerekçelere göre; davacı vekilinin tüm, davalı idare vekilinin ise sair karar düzeltme istekleri HUMK.nun 440. maddesinde yazılı nedenlerden hiçbirisine uymadığından yerinde değildir. Şöyle ki;
+20.08.2016 tarihinde kabul edilerek 07.09.2016 gün 29824 sayılı Resmi Gazete'de yayımlanan 6745 sayılı Kanunun 35. maddesi ile 2942 sayılı Yasaya eklenen geçici 12. maddesinin 2. fıkrası ile getirilen;
+Bu Kanunun geçici 6. maddesinin üçüncü, yedinci, sekizinci ve on birinci fıkra hükümleri, bu madde kapsamındaki davalar ve icra takipleri için de uygulanır. Devam eden dava ve icra takipleri ise, bu madde hükümlerine göre sonuçlandırılır.”hükmü uyarınca harç ve vekalet ücretinin maktu olarak hesaplanması gerektiği bu kez yapılan incelemede anlaşıldığından,
+Davalı idare vekilinin karar düzeltme isteminin kabulü ile Dairemizin 24.12.2018 günlü 2019/7999 E.- 2018/25698 K. sayılı onama ilamının kaldırılmasına karar verildikten sonra yapılan değerlendirmede;
+Dava, imar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığına arttırılması istemine ilişkindir.
+Mahkemece uyulan bozma ilamı uyarınca inceleme ve işlem yapılarak karar verilmiş hüküm; taraf vekillerince temyiz edilmiştir.
+Mahkemece bilirkişi incelemeleri yaptırılmıştır. Alınan raporlar yasa hükümlerine uygundur. Arsa niteliğindeki ... ilçesi ... Mahallesi 154 parsel sayılı taşınmaza 6745 sayılı Kanunun 35. maddesi ile 2942 sayılı Yasaya eklenen geçici 12. maddesi uyarınca uygulamanın tapuda tescil edildiği tarih değerlendirme tarihi olarak esas alınıp, emsal karşılaştırması sonucu tespit edilen bedelin, Türkiye İstatistik Kurumu tarafından açıklanan Yurt İçi Üretici Fiyat Endeksi tablosuna göre dava tarihine güncellenmesi suretiyle değer biçilmesinde bir isabetsizlik görülmemiştir. Ancak;
+20.08.2016 tarihinde kabul edilerek 07.09.2016 gün 29824 sayılı Resmi Gazete'de yayımlanan 6745 sayılı Kanunun 35. maddesi ile 2942 sayılı Yasaya eklenen geçici 12. maddesinin 2. fıkrası ile getirilen;
+Bu Kanunun geçici 6. maddesinin üçüncü, yedinci, sekizinci ve on birinci fıkra hükümleri, bu madde kapsamındaki davalar ve icra takipleri için de uygulanır. Devam eden dava ve icra takipleri ise, bu madde hükümlerine göre sonuçlandırılır.”hükmü uyarınca harç ve vekalet ücretinin maktu olarak hesaplanması gerektiğinden,
+Gerekçeli kararın hüküm fıkrasının;
+a)Harca ilişkin 2 numaralı bendinin tümü ile hükümden çıkartılmasına, yerine (Alınması gereken 35.90-TL karar ve ilam harcının peşin alınan harçtan mahsubu ile fazla yatan harcın talep halinde yatırana iadesine) cümlesinin yazılmasına,
+b)Yargılama giderlerine ilişkin 3 numaralı bendindinin hükümden çıkartılmasına, yerine (3-Davacı tarafından yapılan 1.935,60-TL (Yargılama gideri ayrıntısı tebligat-posta gideri:346,30-TL, bilirkişi ücreti:1.200,00-TL, keşif harcı-araç ücreti: 319,30-TL- 70,00-TL") yargılama giderinin davalıdan alınarak davacıya verilmesine,) cümlesinin yaızlmasına,
+c)Vekalet ücretine ilişkin 4 numaralı bendindeki (15.236,00 TL) sayısının çıkartılmasına, yerine (2.180,00 ) sayısının yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davalıdan peşin alınan temyiz ve karar düzeltme harçlarının istenildiğinde iadesine ve taraflardan peşin alınan temyize başvurma harçlarının Hazineye irad kaydedilmesine, davacıdan peşin alındığından harç alınmasına yer olmadığına, H.U.M.K’nun 442. maddesi göz önünde bulundurularak takdiren 370,00-TL. para cezasının karar düzeltme isteyen davacıdan alınarak Maliye Hazinesine gelir 16/01/2020 gününde oybirliğiyle karar verildi.
