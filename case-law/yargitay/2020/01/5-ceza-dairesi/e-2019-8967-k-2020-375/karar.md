@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8967 E. , 2020/375 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Eskişehir 3. Asliye Ceza Mahkemesiyle Beylikova Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı ağır ceza mahkemesi yargı çevresinde bulunan Eskişehir 3. Asliye Ceza Mahkemesiyle Beylikova Asliye Ceza Mahkemesi arasında meydana gelen yetki uyuşmazlığının çözüm yeri CMK'nın 17. maddesi uyarınca ortak yüksek görevli Eskişehir Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 16/01/2020 tarihinde oy birliğiyle karar verildi.
