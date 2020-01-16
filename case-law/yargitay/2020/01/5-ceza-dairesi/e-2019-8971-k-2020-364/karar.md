@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8971 E. , 2020/364 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Adana 4. Asliye Ceza Mahkemesiyle Edremit 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Edremit 1. Asliye Ceza Mahkemesinin 13/05/2019 gün ve 2019/556 E. 2019/661 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 16/01/2020 tarihinde oy birliğiyle karar verildi.
