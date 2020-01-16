@@ -1,0 +1,13 @@
+18. Ceza Dairesi 2019/7304 E. , 2020/1220 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi yaptırmamak için direnme
+HÜKÜM : Mahkumiyet
+
+KARAR
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede,
+1- Hükmün açıklanmasının geri bırakılması kararının kesinleşmesinden sonra, denetim süresi içerisinde kasıtlı bir suç işlenmesi nedeniyle açıklanmasına karar verilecek yeni hükmün, Yargıtay incelemesine tabi olacak ve kesinleşmesi halinde infaza verilecek hüküm olacağı, bu nedenle kararın dayandığı tüm kanıtların, bu kanıtlara göre ulaşılan sonuçların, iddia, savunma, tanık anlatımları ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eylemlerinin ve yüklenen suçların unsurlarının nelerden ibaret olduğunun, hangi gerekçeyle hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması ve bu şekilde cezanın şahsileştirilmesi gerekirken, açıklanan ilkelere uyulmadan, önceki karara yollama yapılmak suretiyle, Anayasa'nın 141 ve 5271 sayılı CMK'nın 34, 223 ve 230. maddelerine aykırı davranılması,
+2- CMK'nın 231/11. maddesi uyarınca, sanık tarafından denetim süresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülükleri yerine getirmemesi halinde, duruşma açılmasını müteakip, sanığın duruşmaya gelmediği takdirde yokluğunda duruşmaya devam edilerek hükmün açıklanacağına ilişkin ihtarı içeren meşruhatlı davetiye ile duruşmadan haberdar edilerek savunması alındıktan sonra, hükmün açıklanmasına karar verilmesi gerektiği gözetilmeksizin, sanığın savunması alınmadan ve duruşmaya gelmediği takdirde yokluğunda duruşmaya devam edilerek hükmün açıklanacağına dair meşruhatlı davetiyenin de, bilinen en son adresi olan MERNİS adresine, öncelikle Tebligat Kanunu’nun 21/1. maddesine göre tebliği, mümkün olmaması durumunda aynı maddenin 2. fıkrası uyarınca tebliğ edilmesi gerektiğinden, doğrudan Tebligat Kanunu’nun 21/2. maddesi gereğince yapılarak, usulüne göre tebliğ olunmadan yazılı şekilde karar verilmesi,
+Kanuna aykırı ve sanık ...’in temyiz nedenleri bu nedenle yerinde görüldüğünden tebliğnamedeki isteme aykırı olarak, sair hususlar incelenmeksizin, HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 16/01/2020 tarihinde oy birliğiyle karar verildi.
