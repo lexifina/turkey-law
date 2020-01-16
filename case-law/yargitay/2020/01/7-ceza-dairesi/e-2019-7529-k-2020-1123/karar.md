@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2019/7529 E. , 2020/1123 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Kanuna Muhalefet
+HÜKÜM : Hükümlülük, müsadere, tasfiye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1.Sanıklara atılı eylemlerin şahsi ve fiili bakımdan birbirinden bağımsız olaylar oldukları, aralarında bir irtibat bulunmadığı, sanıklar hakkındaki soruşturmanın birlikte yapılmış olmasının davaların birlikte görülmesini de gerektirmeyeceği cihetle, sanıklar hakkında birlikte açılmış kamu davasının tefriki yerine birlikte görülerek sonuçlandırılması suretiyle savunma haklarının kısıtlanması,
+2. Sanıklar hakkında suç tarihinde yürürlükte bulunan ve 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasanın 89.maddesiyle değişik 5607 sayılı Yasanın 3/18-son cümle delaletiyle anılan yasanın 3/5. maddesi uyarınca temel ceza belirlendikten sonra 3/10. madde ve fıkrası gereğince uygulama yapılması gerektiği gözetilmeden yazılı şekilde hüküm tesisi,
+3. Otobüste yolcu olarak bulunan sanıkların şahsi valizlerinde ve poşetlerinde yapılan aramada, Ayshe'de 600 paket, Ognyana'da 700 paket ve İvan'da 700 paket kaçak sigara ele geçirilmesi şeklinde gerçekleşen olayda; sanıkların mahal mahkemedeki beyanlarında aralarında eylem birliği olmadığını, herkesin sigarasının belli olduğunu ifade ederek belirtilen sigaraları sahiplenmeleri karşısında, sanıkların atılı suçu toplu olarak işlemedikleri, bireysel olarak gümrük kaçağı bandrolsüz sigara bulundurdukları gözetilmeden eylemin toplu kaçakçılık olarak değerlendirilmesi suretiyle sanıklar hakkında tayin edilen cezada 5607 sayılı Yasanın 4/2. maddesi gereğince artırım yapılmak suretiyle yazılı şekilde fazla ceza tayini,
+4. 24/11/2015 tarihli 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08/10/2015 tarihli ve 2014/140 esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK’nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+5. Kaçak sigaraların 5607 sayılı Yasanın 13/1. maddesi yollamasıyla 5237 sayılı TCK'nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerektiği gözetilmeden yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 16.01.2020 tarihinde oy birliğiyle karar verildi.
