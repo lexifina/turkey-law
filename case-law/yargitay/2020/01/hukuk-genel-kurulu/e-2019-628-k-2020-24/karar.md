@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2019/628 E. , 2020/24 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki tazminat davasından dolayı, bozma kararı üzerine direnme yoluyla İstanbul 1. Tüketici Mahkemesince verilen 01.07.2014 tarihli, 2012/725 E., 2014/1132 K. sayılı kararın oy çokluğuyla bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 02.05.2019 tarihli, 2018/13-929 E., 2019/515 K. sayılı kararın karar düzeltme yoluyla incelenmesi davalı TOKİ vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu bozma kararında yer alan açıklamalara göre 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 450TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine; Harçlar Kanunu uyarınca eksik yatırılan 20,8TL harcın karar düzeltme talep edenden alınmasına, 16.01.2020 tarihinde oy çokluğu ile kesin olarak karar verildi.
