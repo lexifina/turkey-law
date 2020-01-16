@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2019/10686 E. , 2020/772 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Hükmün birinci fıkrasında, “TCK 142/1-e" yerine “TCK 141/1-e" yazılması, mahallinde düzeltilebilir maddi hata olarak değerlendirilmiştir.
+UYAP kayıtlarına göre, suç tarihinde güneşin batış saatinin 17.58 olduğu, saat 18.58’den sonraki zaman diliminin gece olarak kabul edilmesi gerektiği; katılanın olay tarihinde saat 20:30 sıralarında ikametinden ayrılarak kahvehaneye gittiği bu sırada suça konu aracın kapıları kilitli vaziyette park halinde ikametinin önünde olduğunu, saat 22:30 sıralarında döndüğünde aracın olmadığını gördüğünü belirttiği ve görüntü izleme tutanağına göre kamera saatinin 1 saat ileri olduğu ve 22.02 sıralarında çalınan araca yakıt alındığının anlaşılması karşısında; hırsızlık suçunun gece vakti işlendiğinin kabulü gerekirken, 5237 sayılı TCK'nun 143. maddesi gereğince artırım yapılmayarak eksik cezaya hükmedilmesi aleyhe temyiz olmadığından, sanığın eyleminin suç tarihine göre, TCK’nun 142/1-b bendinde tanımlı suçu oluşturduğu gözetilmeden, TCK’nun 142/1-e bendinden hüküm kurulması, her iki bendin öngördüğü ceza miktarının da aynı olması nedeni ile sonuca etkili olmadığından ve Anayasa Mahkemesinin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...'ın temyiz nedeni yerinde görülmemiş olduğundan reddiyle, eleştiriler dışında usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 16/01/2020 tarihinde oy birliğiyle karar verildi.
