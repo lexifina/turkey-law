@@ -1,0 +1,9 @@
+22. Hukuk Dairesi 2019/9133 E. , 2020/543 K.
+
+"İçtihat Metni"MAHKEMESİ:İş Mahkemesi
+DAVA TÜRÜ: ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Hüküm altına alınan sendikal tazminat için mevduata uygulanan en yüksek faizin yürütülmesi hatalıdır. Ne var ki bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden hükmün, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438/7. maddesi uyarınca düzelterek onanması uygun bulunmuştur.Sonuç: Temyiz konusu kararın hüküm fıkrasının “-13.179,60-TL brüt sendikal tazminatın 1.200,00-TL’lik kısmının dava tarihi olan 18/06/2014 tarihinden itibaren, 11.979,60-TL’lik kısmının ıslah tarihi olan 28.09.2015 tarihinden itibaren işleyecek bankalarca mevduata uygulanan en yüksek faiz üzerinden hesaplanacak faiz ile birlikte davalıdan tahsili ile davacıya ödenmesine, ” bendinin çıkarılarak yerine “-13.179,60-TL brüt sendikal tazminatın 1.200,00-TL’lik kısmının dava tarihi olan 18/06/2014 tarihinden itibaren, 11.979,60-TL’lik kısmının ıslah tarihi olan 28.09.2015 tarihinden itibaren işleyecek yasal faiz faiz üzerinden hesaplanacak faiz ile birlikte davalıdan tahsili ile davacıya ödenmesine,” rakam ve sözcükleri eklenerek hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 16.01.2020 gününde oybirliği ile karar verildi.
