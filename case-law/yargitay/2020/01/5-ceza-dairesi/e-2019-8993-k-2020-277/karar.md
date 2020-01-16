@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8993 E. , 2020/277 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Siirt 1. Ağır Ceza Mahkemesiyle Siverek Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Siirt 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Siverek Ağır Ceza Mahkemesinin 21/05/2019 gün ve 2019/231 E. 2019/297 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 16/01/2020 tarihinde oy birliğiyle karar verildi.
