@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2018/712 E. , 2020/118 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ...Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+İLK DERECE MAHKEMESİ : ...Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 22/05/2015 gününde verilen dilekçe ile yaralama sebebiyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın maddi tazminat yönünden reddine ve manevi tazminat yönünden kısmen kabulüne dair verilen 26/12/2016 günlü karara karşı davacı vekilinin istinaf başvurusu üzerine yapılan incelemede; istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına ve yeniden hüküm kurularak davanın kısmen kabulüne dair verilen 09/10/2017 günlü karar ve temyiz başvuru isteminin reddine dair 28/11/2017 ek kararın Yargıtayca incelenmesi davalı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Hükmü temyiz eden tarafın temyiz istemi miktar itibariyle kesin olduğu gerekçesiyle reddedilmiştir. Bölge Adliye Mahkemesince bu yön belirlenmek suretiyle verilen temyiz isteminin reddine ilişkin kararda isabetsizlik bulunmamaktadır. Bu nedenle yerinde olmayan temyiz itirazlarının reddi ile temyiz isteminin reddine ilişkin ek kararın 6100 sayılı HMK'nın 370/1. maddesi uyarınca ONANMASINA, dosyanın ilk derece mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine ve aşağıda yazılı onama harcının davalıya yükletilmesine, peşin alınan harcın bundan mahsubuna 16/01/2020 gününde kesin olarak oy birliğiyle karar verildi.
