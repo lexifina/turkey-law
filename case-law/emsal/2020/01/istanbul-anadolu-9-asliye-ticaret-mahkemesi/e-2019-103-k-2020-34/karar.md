@@ -1,0 +1,34 @@
+T.C. İstanbul Anadolu 9. ASLİYE TİCARET MAHKEMESİ
+
+GEREKÇELİ KARAR
+
+ESAS NO : 2019/103
+KARAR NO : 2020/34
+
+DAVA : İtirazın İptali (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ : 02/04/2019
+KARAR TARİHİ : 16/01/2020
+
+DAVA :
+Davacı vekili Mahkememize sunduğu ----- havale tarihli ve aynı tarihte harçlandırdığı dava dilekçesinde özetle; müvekkili firmanın borçlu firma ile girdiği ticari ilişki neticesi davalı firmaya ------- nolu faturalar ile ---- bedelli ----nolu fatura ve ---------- nolu fatura olmak üzere ----- fatura kesildiği ve davalı firmaca bu faturaların kabul edildiğini, davalı firmanın borcunu ödemediği ve bu sebeple İstanbul Anadolu -----------. İcra Müdürlüğünün ------- Esas sayılı dosyası ile takibe geçildiğini ancak borçlu şirket tarafından borca itiraz edildiğini beyanla davalının icraya yaptığı itirazın iptali ile takibin devamına karar verilmesini talep ve dava etmiştir.
+SAVUNMA :
+Davalıya dava dilekçesi usulüne uygun olarak tebliğ edilmiş, davalı cevap dilekçesi sunmadığı gibi duruşmalara da katılmamıştır.
+Davalı ------- tarihli beyan dilekçesinde ticaret erbabı olmadığı gibi herhangi bir vergiye de tabi olmadığını, fazlaya ilişkin aldığı ürünleri ----- vasıtasıyla sattığını beyan etmiştir.
+Davanın Hukuki Niteliği: Dava, icra takibine yapılan itirazın iptali davasıdır.
+Davanın Hukuki Sebebi: İtirazın iptalini düzenleyen 2004 sayılı İcra ve İflas Kanunu(İİK)'nun 67/1. Maddesindeki "Takip talebine itiraz edilen alacaklı, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının varlığını ispat suretiyle itirazın iptalini dava edebilir." şeklindeki düzenlemedir.
+DELİLLER :
+------Ticaret Sicil Müdürlüğü -------sayılı yazı cevabında, -------- adında şirket kaydına rastlanmadığı bildirilmiştir.
+------------- sayılı yazı cevabında, ------ 'nden -------- tarihi itibariyle potansiyel numara aldığının tespit edildiği, herhangi bir mükellefiyet kaydının bulunmadığı bildirilmiştir.
+----------------- sayılı müzekkere cevabında davacı ------ kaydının bulunmadığı bildirilmiştir.
+Davacının -------- sorgu kaydına göre, kaydının bulunmadığı anlaşılmıştır.
+DELİLLERİN DEĞERLENDİRİLMESİ VE KANAAT :
+Her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ticari dava sayılır(TTK m.4). Aksine hüküm bulunmadıkça, dava olunan şeyin değerine veya tutarına bakılmaksızın asliye ticaret mahkemesi tüm ticari davalara bakmakla görevlidir.(TTK m.5).
+Ticari işletme, esnaf işletmesi için öngörülen sınırı aşan düzeyde gelir sağlamayı hedef tutan faaliyetlerin devamlı ve bağımsız şekilde yürütüldüğü işletmedir(TTK m.11 ).
+Esnaf ise; ister gezici olsun ister bir dükkânda veya bir sokağın belirli yerlerinde sabit bulunsun, ekonomik faaliyeti sermayesinden fazla bedenî çalışmasına dayanan ve geliri esnaf işletmesi için öngörülen sınırda kalan, sanat veya ticaretle uğraşan kişidir(TTK m.15 ).
+Yargı yetkisini, Anayasanın 9. Maddesine göre, Türk Milleti adına kullanan Mahkememizce, uyuşmazlık konusu hakkında, yapılan açık duruşmalar ve yargılama sonunda(Ay. m.141); toplanan deliller, ticaret sicil kayıtları, esnaf odası kayıtları, tarafların-----sorgu kayıtları, ----- Faturalar iddia ve savunmalar ile tüm dosya mündericatı incelenip hep birlikte değerlendirildiğinde; davacının davalıya yönelik olarak--------bedelli üç ayrı fatura düzenlediği, fatura alacağının tahsili için davacı tarafından davalı hakkında icra takibi başlatıldığı, davalının takibe itirazı üzerine takibin durduğu ve eldeki itirazın iptali davasının süresi içerisinde açıldığı, davalının ticari defterlerinin incelenmesi için yazılan talimat üzerine davalı tarafın talimat mahkemesine sunmuş olduğu beyan dilekçesinde, ticaret erbabı olmayıp seyyar satıcı olduğunu beyan ettiği, celbedilen ve uyap sorgusu yapılan kurum kayıtlarına göre davacının ticari işletmesi bulunmadığı, ayrıca uyuşmazlığın Ticaret Kanununda düzenlenen bir husustan da kaynaklanmadığı, davanın her iki tarafın ticari işletmesi ile ilgili olmaması nedeni ile ticari dava niteliğinde olmadığı, taraflardan yalnızca birinin ticari işletmesi ile ilgili olması halinde davanın ticari dava olarak kabul edilemeyeceği, Mahkememizin görevinin tayininde Ticaret Kanununda düzenlenenler hariç uyuşmazlığa konu mal ve/veya hizmetin türünün ve ticari iş karinesinin etkili olmadığı Ticaret Kanununu ticari davayı ticari iş esasına göre değil, ticari işletme esasına göre belirlediği(Hukuk Genel Kurulunun ------- Karar), uyuşmazlığın Mahkememizin görevine girmediği, 6102 sayılı Ticaret Kanunun 5/3. Maddesinde 26/6/2012 tarihinde yapılan değişiklik ile Ticaret Mahkemesi ile Asliye Hukuk Mahkemesi arasındaki ilişkinin görev ilişkisine dönüştüğü, görevin genel mahkeme olan Asliye Hukuk Mahkemesine(HMK m.2) ait olduğu, mahkemenin görevli olmasının(HMK m.114/1-c) dava şartlarından olduğu, mahkemece, dava şartlarının mevcut olup olmadığının, davanın her aşamasında kendiliğinden(HMK m. 115/1) nazara alınacağı, tespit edilen dava şartı noksanlığının giderilmesinin mümkün olmadığı sonuç ve vicdani kanaatine(Ay. m.138) varılarak yargılama harç ve giderleri görevli mahkemede değerlendirilmek üzere Mahkememizin görevsizliğine karar vermek gerekmiş ve aşağıdaki şekilde hüküm tesis edilmiştir.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
+1-Mahkememizin GÖREVSİZLİĞİNE, bu nedenle 6100 sayılı HMK'nın 115/2. Maddesi uyarınca dava şartı noksanlığından davanın usulden REDDİNE,
+2-Taraflardan birinin, karar süresi içinde kanun yoluna başvurulmayarak kesinleşmiş ise kararın kesinleştiği tarihten; kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliğ tarihinden itibaren iki hafta içinde Mahkememize başvurarak, dava dosyasının görevli mahkemeye gönderilmesini talep etmesi halinde dosyanın görevli İstanbul Anadolu Nöbetçi Asliye Hukuk Mahkemesi'ne gönderilmesine,
+3-Yasal süre içinde Mahkememize başvurarak, dava dosyasının görevli mahkemeye gönderilmesi talep edilmediği takdirde, Mahkememize davanın açılmamış sayılmasına karar verileceğinin iş bu kararın tefhim/tebliği ile İHTARINA,
+4-Dava dosyasının talep üzerine gönderilmesi halinde yargılama giderlerine görevli mahkemece hükmedilmesine,
+Dair, davacı vekilinin yüzüne karşı, diğerlerinin yokluğunda, gerekçeli kararın taraflara tebliğinden itibaren 2(iki) hafta içerisinde mahkememize veya mahkememize gönderilmek üzere bulunulan yer yada başka bir yer Asliye Ticaret Mahkemesine verilecek bir dilekçe ile başvurmak ve istinaf harç ve masraflarını karşılamak koşulu ile İstanbul Bölge Adliye Mahkemesi'ne istinaf yolunun açık olduğu, istinaf dilekçesinde istinaf edilen hususlar ile nedenlerinin belirtilmesinin gerektiği, süresi içerisinde kararın istinaf edilmemesi halinde hükmün kesinleşeceği ve infaz edilebileceği açıklanmak suretiyle açık duruşmada verilen karar açıkça okunup usulen anlatıldı.
