@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2019/3590 E. , 2020/290 K.
+
+"İçtihat Metni"
+Davacı ... Kültür - Yardımlaşma Ve Dayanışma Derneği ile davalılar ... vd. aralarındaki tazminat davasına dair İstanbul Anadolu 12. Sulh Hukuk Mahkemesinden verilen 25/12/2015 tarihli ve 2014/669 E. - 2015/959 K. sayılı hükmün onanması hakkında dairece verilen 14/03/2019 tarihli ve 2017/5044 E. - 2019/2086 K. sayılı ilama karşı davalı ... tarafından kararın düzeltilmesi istenilmiştir.
+Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı dernek, olağanüstü hal kapsamında alınan tedbirler çerçevesinde çıkarılan 668 sayılı KHK’nın 2/1-c hükmüne ve ekli listeye göre kapatılmış olup, davacı derneğin bu suretle tüzel kişiliği son bularak malvarlığı bedelsiz olarak Hazineye devredilmiştir. Bu durumda, HMK 50 vd. maddeleri çerçevesinde söz konusu malvarlığına devir suretiyle sahip olan Hazinenin buna dayalı olarak açılmış işbu davada tasarrufta bulunma yetkisine sahip olduğu değerlendirilerek, Dairemizin 14.03.2019 günlü ve 2017/5044 Esas, 2019/2086 Karar sayılı ilamının ve davalının Karar Düzeltme dilekçesinin Hazineye tebliğ edilmesinin ve tebliğe ilişkin tebligat parçasının dosyasına eklenmesinin sağlanması gerekmektedir. Bu durumda ilgili tebligatların usulüne uygun yapılmasının sağlanarak eksiklikler tamamlandıktan sonra inceleme yapılmak üzere Dairemize gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 16.01.2020 gününde oybirliğiyle karar verildi.
