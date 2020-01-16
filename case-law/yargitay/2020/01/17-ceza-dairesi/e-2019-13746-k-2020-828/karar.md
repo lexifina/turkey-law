@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2019/13746 E. , 2020/828 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında, hırsızlık, iş yeri dokunulmazlığının ihlali ve mala zarar verme suçlarından verilen mahkumiyet hükümleri temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+Mahkemece, Dairemizin 23/10/2017 tarih, 2015/21626 Esas ve 2017/12340 Karar sayılı Bozma kararına uyulmasına karar verdiği anlaşıldığından, yeniden kurulan hükümde bozma kararında gösterilen hususlara uymaması Yargıtay Ceza Genel Kurulunun 26.01.2016 tarih, 2014/620 Esas ve 2016/36 Karar sayılı kararı gereğince eylemli direnme niteliğinde sayılamayacağı gözetilerek yapılan incelemede;
+Dairemizin 23/10/2017 tarih, 2015/21626 Esas ve 2017/12340 Karar sayılı ilamı ile, hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan beraat kararı verilen sanık ...'nun aşamalarda suça konu malzemeleri sanık ...'dan aldığını beyan etmiş ise de; sanık ...'ın atılı suçu işlemediğini, suçsuz olduğunu savunması karşısında; suça konu fırın tepsilerinin sanık ... tarafından sanık ...'ya satıldığının tek tanığı olan ve soruşturma aşamasında dinlenilen tanık ...'nin CMK'nın 210/1. maddesi uyarınca yargılamada dinlenmediğinden bozma kararı verildiği, tanık ...'nin 25/03/2018 tarihinde talimat yoluyla ifadesinin alındığı, mahkeme huzurunda, ''Olayı hatırlayamadım.'' şeklinde ifade verdiği, talimat duruşmasında önceki ifadeleri bulunmadığından okunmadığı, tanığın "Bahse konu fırın tepsilerini tam hatırlamadığım bir tarihte ..., ...'ya 100,00 TL karşılığında satmıştır. Bu alış-verişlerinde ben onların yanındaydım.'' şeklindeki 05/01/2012 tarihli beyan ile arasındaki çelişki giderilmeden, önceki beyanlara itibar edilerek yazılı şekilde üzerine atılı suçlardan mahkumiyet kararı verilmesi,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 16/01/2020 gününde oy birliğiyle karar verildi.
