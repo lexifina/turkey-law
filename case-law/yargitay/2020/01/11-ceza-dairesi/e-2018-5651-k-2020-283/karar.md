@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2018/5651 E. , 2020/283 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Ayrıntıları Yargıtay Ceza Genel Kurulu’nun 19.02.2008 tarih ve 346-25 sayılı kararında açıklandığı üzere, kurulan mahkûmiyet hükmünün hukuki bir sonuç doğurmamasını ifade eden ve doğurduğu sonuçlar itibarıyla karma bir özelliğe sahip bulunan hükmün açıklanmasının geri bırakılması kurumunun, davayı sonuçlandıran ve uyuşmazlığı çözen bir hüküm niteliğinde olmadığı; suç tarihi itibarıyla sanığın kasten işlediği suçtan dolayı kesinleşmiş mahkûmiyet hükmünün bulunmadığı; 5271 sayılı CMK'nin 231. maddesinin 8. fıkrasına eklenen 2. cümle hükmünün suç tarihinden sonra yürürlüğe girdiği gözetilmeden; sanık hakkında daha önce de hükmün açıklanmasının geri bırakılmasına karar verilmiş olup bu nedenle şartları oluşmadığı şeklindeki yetersiz gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmişse de; sanığın suç işlemekten çekineceğine dair kanaat oluşmadığından cezanın ertelenmesine yer olmadığına karar verilmiş olması nedeniyle bu husus bozma nedeni yapılmamış; 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesi’nin 08.10.2015 tarih, 2014/140 Esas ve 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Toplanan deliller gerekçeli kararda gösterilip tartışılarak; sanığa yüklenen suçun sübutu kabul, oluşa uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan, sanığın yerinde görülmeyen temyiz taleplerinin reddiyle hükmün ONANMASINA, 16.01.2020 tarihinde oy birliğiyle karar verildi.
