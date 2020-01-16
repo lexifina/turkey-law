@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9159 E. , 2020/317 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; İzmir 3. Asliye Ceza Mahkemesiyle Konya 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine ve iddianamede olayın anlatılış biçimine, Manavgat Asliye Ceza Mahkemelerinin uyuşmazlık tarafı olmayışına ve Konya 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 3. Asliye Ceza Mahkemesinin 28/06/2019 tarihli ve 2019/917 E. 2019/1422 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 16/01/2020 tarihinde oy birliğiyle karar verildi.
