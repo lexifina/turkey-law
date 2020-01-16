@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2018/149 E. , 2020/117 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : ... Anadolu 4. Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 15/04/2016 gününde verilen dilekçe ile haksız eylem sebebiyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 09/05/2017 günlü karar ve 13/09/2017 günlü ek karara karşı davacı tarafın istinaf başvurusu üzerine yapılan incelemede; istinaf başvurusunun kabulüne, ek kararın kaldırılarak HMK 353/1-b-2 maddesi gereğince düzeltilmesine dair verilen 08/11/2017 günlü kararın Yargıtayca incelenmesi davacı vekili ve davalı tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş olmasına, dava şartları, delillerin toplanması ve hukukun uygulanması bakımından da hükmün bozulmasını gerektirir bir neden bulunmamasına göre tarafların yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK’nun 370/1. maddesi gereğince ONANMASINA, HMK 302/5 ve 373. maddeleri uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesi hukuk dairesine gönderilmesine ve aşağıda yazılı onama harcının 54,40 TL'sinin davacıya, 1.708,00 TL'sinin de davalıya yükletilmesine, peşin alınan harçların bundan mahsubuna 16/01/2020 gününde kesin olarak oy birliğiyle karar verildi.
