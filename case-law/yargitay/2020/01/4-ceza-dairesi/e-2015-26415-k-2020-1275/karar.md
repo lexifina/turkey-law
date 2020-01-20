@@ -1,0 +1,8 @@
+4. Ceza Dairesi 2015/26415 E. , 2020/1275 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Hükümlerde "Sanıklardan ...'in, tanık olarak dinlenilen mağdur ...'in eşi ...'ten bir miktar alacağının olduğu, olay günü olaydan önce ...'ın evine giderek ...'ı sorduğu, alacağının ödenmemesi nedeniyle ...'a husumet besleyen sanık ...'ın yanına diğer sanığı da alarak aracı ile birlikte tanık ...'ın eşi olan mağdur ... ve kızı mağdur ... ile mağdur ...'nin evde bulunduğu sırada eve doğru bir kaç el ateş ettiği, saçmaların eve isabet ettiği, eylem neticesinde mağdurların huzur ve sükununun bozulduğu korkuya kapıldıkları, sanıkların bu eylemi tanık ...'a yönelik husumetleri nedeniyle tehdit kastıyla işledikleri, sanık ...'ün de ...'ın eylemine bizzat iştirak ettiği, her iki sanığın üzerlerine atılı tehdit suçunu bu şekilde işledikleri" şeklinde kabul edilen eylemlere, Yargıtay Kanunu’nun 14. maddesine, Yargıtay Büyük Genel Kurulunun kararına, sanıklar ... ve ... hakkında hukuki alacağın tahsili amacıyla tehdit suçundan hüküm kurulmasına, Ceza Daireleri Başkanlar Kurulu'nun 27/12/2016 tarihli ve 2016/215, 19/04/2017 tarihli ve 2017/110 sayılı kararlarının içeriğine, Yargıtay Ceza Genel Kurulu'nun 13/12/2018 tarihli ve 2017/402 esas, 2018/644 sayılı kararına ve temyizin kapsamına göre, işin incelenmesi Yüksek 6. Ceza Dairesinin görevine girdiğinden, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 20/01/2020 tarihinde oybirliğiyle karar verildi.
