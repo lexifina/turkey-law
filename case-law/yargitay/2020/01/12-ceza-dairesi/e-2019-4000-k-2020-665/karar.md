@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2019/4000 E. , 2020/665 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/2, 62, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın gözaltında ve tutuklulukta geçirdiği sürenin, 5237 sayılı TCK'nın 63. maddesi uyarınca cezasından mahsup edilmesine karar verilmemesi, infaz aşamasında gözetilmesi mümkün görüldüğünden ve sanık müdafine son celse esas hakkındaki savunması sorulduktan sonra, son sözün sanık müdafii yerine katılan vekiline verilmiş olması, sanık müdafinin savunmasının tespit edilmiş olması nedeniyle sonuca etkili olmadığından bozma sebebi yapılmamıştır.
+Olay günü, saat 04:55 sıralarında, meskun mahal dışında, çift yönlü, çift şeritli, bölünmüş, kuru, düz, 9.6 metre genişliğinde 2.20 cm emniyet şeridi olan ve aydınlatması bulunmayan yolda, sanık sevk ve idaresindeki minibüs ile seyir halinde iken kendisiyle aynı istikamette sağ şeridi takiben seyir halinde olan ... yönetimindeki kamyona aracının sağ ön kısmı ile arkadan çarpması sonucu, sanığın asli kusurlu olarak aracında yolcu olarak bulunan üç kişinin ölümüne ve iki kişinin ise yaralanmasına sebebiyet verdiği olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin eksik incelemeye yönelik yerinde görülmeyen, katılan vekilinin, sanığa az ceza verildiğine yönelik temyiz itirazlarının reddine, ancak,
+Kendisini vekille temsil ettiren katılan ... lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, hükme son bir fıkra eklenerek "Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca belirlenen 3.000 TL vekalet ücretinin sanıktan alınarak katılan ...’e verilmesine” ibaresinin eklenmek suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün, isteme uygun olarak DÜZELTİLEREK ONANMASINA, 20.01.2020 tarihinde oybirliğiyle karar verildi.
