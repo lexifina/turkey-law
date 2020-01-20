@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9361 E. , 2020/431 K.
+
+"İçtihat Metni"Cumhurbaşkanına hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Ankara 2. Asliye Ceza Mahkemesiyle İstanbul Anadolu 53. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 53. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 2. Asliye Ceza Mahkemesinin 19/09/2019 gün ve 2019/738 E. 2019/727 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 20/01/2020 tarihinde oy birliğiyle karar verildi.
