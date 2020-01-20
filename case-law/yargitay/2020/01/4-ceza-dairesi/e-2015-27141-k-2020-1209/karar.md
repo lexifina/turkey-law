@@ -1,0 +1,8 @@
+4. Ceza Dairesi 2015/27141 E. , 2020/1209 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Yardım ve bildirim yükümlülüğünü yerine getirmeme
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Sanıklar ... ve ... hakkında 25/02/2012 suç tarihli yardım ve bildirim yükümlülüğünü yerine getirilmemesi suçu ile ilgili açılan davada yapılan yargılama neticesinde 15/07/2014 tarih 2014/93 Esas 2014/176 Karar ile sanıklar hakkında Türk Ceza Kanun'un 98/2 maddesi uyarınca ayrı ayrı 1 yıl 8 ay hapis cezasına hükmolunduğu, doktor olan sanık ... hakkında da dolandırıcılık, resmi belgede sahtecilik, çocuk düşürtme ve kamu görevlisinin suçu bildirmemesi suçlarından yargılamasının yapıldığı Bolu 1. Ağır Ceza Mahkemesince verilen 27.03.2014 gün ve 2013/65 Esas, 2014/54 sayılı Kararının temyiz edildiği, söz konusu dava dosyasındaki sanık hakkında çocuk düşürtme suçundan da dava olduğu gözetilerek, Ulusal Yargı Ağı Bilişim Sistemi (UYAP) üzerinden yapılan incelemede dosyanın halen Yargıtay 15. Ceza Dairesinin 2017/35488 Esas sırasında incelemede bulunduğunun anlaşılması karşısında, Yargıtay 15. Ceza Dairesiyle yapılan görüşme neticesinde, en ağır yaptırımı içeren suçun dolandırıcılık suçu olduğu ve aralarındaki hukuki ve fiili irtibat göz önüne alınarak dosyaların aynı daire tarafından birlikte değerlendirilmesinde zorunluluk bulunması nedenleri ile temyiz incelemesinin birlikte yapılabilmesi için Dairemizin GÖREVSİZLİĞİNE, dosyanın Yüksek 15. Ceza Dairesine gönderilmesine, 20/01/2020 tarihinde oybirliğiyle karar verildi.
