@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2018/3561 E. , 2020/520 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada... 2. Asliye Ticaret Mahkemesi'nce verilen 29/06/2016 gün ve 2009/746 - 2016/603 sayılı kararı bozan Daire'nin 17/04/2018 gün ve 2016/10306 - 2018/2816 sayılı kararı aleyhinde asıl davada davalı-birleşen davada davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Dairemizin 17.04.2018 gün ve 2016/10306 E., 2018/2816 K. sayılı ilamının asıl davada davacı-birleşen davada davalı ... Sigorta Aracılık Hiz. Ltd. Şti.’ye tebliğ edildiği, tebligata ‘‘Vekiliniz avukatlıktan ayrıldığından şirketinize tebliğe gönderilmiştir.’’ notunun düşüldüğü anlaşılmış, ancak dosya kapsamından ve UYAP ortamından yapılan incelemede asıl davada davacı-birleşen davada davalı vekilinin vekillikten çekildiğine dair herhangi bir belgeye rastlanılmamıştır. Bu durumda, asıl davada davacı-birleşen davada davalı vekilinin vekillikten çekildiğine dair belgenin dosyaya ibrazı, aksi halde bozma ilamının asıl davada davacı-birleşen davada davalı vekiline tebliği ile karar düzeltme süresinin beklenerek her halükarda asıl davada davalı-birleşen davada davacı tarafın karar düzeltme itirazlarının incelenmesi için Dairemize gönderilmek üzere dosyanın mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle, dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 20/01/2020 tarihinde oybirliğiyle karar verildi.
