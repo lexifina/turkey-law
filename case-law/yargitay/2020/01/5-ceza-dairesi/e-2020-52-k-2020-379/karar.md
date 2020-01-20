@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/52 E. , 2020/379 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 63. Asliye Ceza Mahkemesiyle Antalya 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev ve yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 63. Asliye Ceza Mahkemesinin kararındaki gerekçeye göre, yerinde görülmeyen Antalya 6. Ağır Ceza Mahkemesinin 22/11/2019 gün ve 2019/469 E. 2019/547 K. sayılı YETKİSİZLİK-GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 20/01/2020 tarihinde oybirliğiyle karar verildi.
