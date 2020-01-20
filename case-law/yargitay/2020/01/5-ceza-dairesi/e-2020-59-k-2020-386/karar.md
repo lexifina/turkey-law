@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/59 E. , 2020/386 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Yozgat 1. Asliye Ceza Mahkemesiyle Mustafakemalpaşa 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mustafakemalpaşa 2. Asliye Ceza Mahkemesinin kararındaki gerekçeye göre, yerinde görülmeyen Yozgat 1. Asliye Ceza Mahkemesinin 19/02/2019 gün ve 2019/69 E. 2019/105 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 20/01/2020 tarihinde oybirliğiyle karar verildi.
