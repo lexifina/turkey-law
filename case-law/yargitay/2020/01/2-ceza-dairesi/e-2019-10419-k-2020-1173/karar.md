@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2019/10419 E. , 2020/1173 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1- Sanık ... hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Sanık ...’in babası olan... tarafından imzalanarak sunulan ve herhangi bir kimlik tespiti bulunmayan 07/05/2015 havale tarihli temyiz dilekçesi ile karar temyiz edilmiş ise de, temyiz tarihi itibariyle sanık ...’un yaşının 18’den büyük olup, sanığın babasının, sanığın vasisi olduğuna dair herhangi bir kararın dosya içerisinde bulunmadığı, UYAP’tan sanık ...’un nüfus kaydının incelenmesinde vasiliğe ilişkin kararın da bulunmadığı anlaşılmakla; temyiz tarihinde yasal temsilci sıfatı bulunmayan sanık ...’un babasının sanık hakkında verilen mahkumiyet hükmünü temyize yetkisi bulunmadığı nazara alındığında, temyize hakkı olmayan sanık ...’un babasının temyiz isteminin 1412 sayılı Kanun'un 317. maddesi gereğince istem gibi REDDİNE,
+2- Sanık ... hakkında hırsızlık suçundan kurulan hükmün incelenmesinde;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA,
+3- Sanık ... hakkında hırsızlık suçundan kurulan hükmün incelenmesinde;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydında yer alan ... 1. Asliye Ceza Mahkemesinin 14.01.2011 tarihli ve 2009/33 Esas - 2011/12 Karar sayılı ilamına konu suçtan verilen mahkumiyet hükmünün 16.02.2011 olan kesinleşme tarihinin suçun işlendiği tarihten sonra olduğunun, sanığın suç tarihi itibari ile de adli sicil kaydında tekerrüre esas nitelikte başkaca bir mahkumiyet kaydının bulunmadığının anlaşılması karşısında; suç tarihinden sonra kesinleşen hükümlülüğün tekerrüre esas alınamayacağı gözetilmeden, sanık hakkında tekerrüre esas mahkumiyeti bulunduğu gerekçesiyle, TCK’nın 58. maddesi uyarınca cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 1412 sayılı CMUK'nın 321. maddesi gereğince isteme aykırı olarak BOZULMASINA; ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan; sanık hakkında kurulan hükümdeki tekerrür uygulamasına ilişkin bölümün çıkartılmasına karar verilmek suretiyle diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 20/01/2020 gününde oybirliğiyle karar verildi.
