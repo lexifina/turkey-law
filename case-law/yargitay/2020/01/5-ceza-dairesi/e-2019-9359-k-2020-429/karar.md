@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9359 E. , 2020/429 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; İstanbul 6. Ağır Ceza Mahkemesiyle Gaziantep 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine ve iddianamede olayın anlatılış biçimine göre, yerinde görülmeyen Gaziantep 6. Ağır Ceza Mahkemesinin 22/07/2019 gün ve 2019/413 E. 2019/378 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 20/01/2020 tarihinde oy birliğiyle karar verildi.
