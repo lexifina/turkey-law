@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9375 E. , 2020/444 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Elbistan Ağır Ceza Mahkemesiyle İstanbul Anadolu 10. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve CMK'nın 18/2. maddesi hükmüne göre, yerinde görülmeyen İstanbul Anadolu 10. Ağır Ceza Mahkemesinin 25/07/2019 gün ve 2019/421 E. 2019/356 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 20/01/2020 tarihinde oy birliğiyle karar verildi.
