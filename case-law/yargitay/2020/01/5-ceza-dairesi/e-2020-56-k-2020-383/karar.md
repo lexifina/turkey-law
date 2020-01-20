@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/56 E. , 2020/383 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Konya 5. Ağır Ceza Mahkemesiyle İstanbul 18. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Konya 5. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 18. Ağır Ceza Mahkemesinin 03/12/2019 gün ve 2019/561 E. 2019/494 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 20/01/2020 tarihinde oybirliğiyle karar verildi.
