@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2020/41 E. , 2020/28 K.
+
+"İçtihat Metni"Davacı ... Moda Tekstil Araştırma Tasarım Reklam San. ve Dış. Tic. Ltd. Şti. vekili Av. ... ile davalılar 1- ... vekili Av. ... 2- ... Tekstil Tur. San. ve Tic. Ltd. Şti. arasındaki menfi tespit davası hakkında ... 5. Asliye Ticaret Mahkemesi'nden verilen 2012/21 esas ve 2014/502 karar sayılı ve 01.12.2014 tarihli hükmün davacı vekilince temyizi üzerine dosya incelendi, gereği görüşüldü.
+- K A R A R -
+Her ne kadar dosya daha önce Dairemizin 2017/1778 esas ve 2019/76 karar sayılı ve 14.01.2019 tarihli kararı ile geri çevrilmiş ve geri çevirme kararında belirtilen diğer eksiklikler giderilmişse de dava konusu çeklerin arkalı-önlü fotokopilerinin dosyaya eklenmediği anlaşılmıştır. Yargılamanın uzamasına neden olunmaması için geri çevirme kararları gereklerinin özen ve dikkatle yerine getirilmesi ile dava konusu çeklerin arkalı-önlü fotokopileri eklenmek suretiyle dosyanın yeniden Dairemize gönderilmek üzere yerel mahkemesine GERİ ÇEVRİLMESİNE, 20.01.2020 gününde oybirliğiyle karar verildi.
