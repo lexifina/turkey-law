@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/1526 E. , 2020/119 K.
+
+"İçtihat Metni"Davacılar ... Mirasçıları a-... b-... c-... d-... e-... ile davalılar ... Mirasçıları ... ... b-...(vekâleten Veli Kaplan) c-Veli Kaplan d-... (Kaplan) e-... f-... g-... h-... ı-... i-... j-... arasındaki davadan dolayı ... 5. Asliye Hukuk Hakimliğince verilen 30.03.2017 gün ve 2005/374 E.-2017/106 K. sayılı hükmü bozan Dairemizin 24.12.2018 gün ve 2018/1534 E.-2018/5244 K. sayılı ilamı aleyhinde davacılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezası ile bakiye 20,80 TL red harcının karar düzeltme isteyen davacılara yükletilmesine, 20.01.2020 gününde oybirliğiyle karar verildi.
