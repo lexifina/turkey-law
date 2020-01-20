@@ -1,0 +1,15 @@
+20. Ceza Dairesi 2019/4375 E. , 2020/639 K.
+
+"İçtihat Metni"
+Mahkeme : OSMANİYE 1. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu veya uyarıcı madde ticareti yapma
+Hüküm : Değişen suç vasfına göre Kullanmak için uyuşturucu madde bulundurma mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+1-Sanık hakkındaki olay tutanağı, ifade tutanağı, ekspertiz raporu dahil olmak üzere tüm soruşturma evraklarının aslı yada onaylı suretlerinin dosyada bulunmadığı anlaşıldığından, belirtilen evrakların hukuki denetime elverişli olacak şekilde, asılları yada onaylı örneklerinin dosya arasına konulması ve sanığın hukuki durumunun değerlendirilmesi gerektiği gözetilmeden hüküm kurulması,
+2-Sanık hakkında kullanmak için uyuşturucu veya uyarıcı madde bulundurma suçundan dolayı başka dava olup olmadığı, varsa sanığın bu suçu diğer davaya konu olan suç nedeniyle verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işleyip işlemediği belirlendikten sonra;
+Sanık bu suçu, daha önce işlediği suçtan dolayı yapılan kovuşturma aşamasında hükmolunan tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemiş ise, 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesinin 5. fıkrasında öngörülen “Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlâl nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz” hükmü uyarınca, ikinci suçtan açılan bu davanın kovuşturma şartının ortadan kalkması nedeniyle, CMK'nın 223. maddesinin 8. fıkrası uyarınca “davanın düşmesine”
+Karar verilmesi gerektiğinin gözetilmemesi,
+3-Sanık hakkında Osmaniye 1. Ağır Ceza Mahkemesi'nin 20.12.2012 tarih 2011/238 esas 2012/301 karar sayılı ilamı ile verilen denetimli serbestlik tedbirinin infazı sırasında, sanığa, 10 gün içinde Osmaniye Denetimli Serbestlik Müdürlüğüne başvurması gerektiği uyarısını içeren çağrı kağıdının usule uygun şekilde tebliğ edildiği, sanığın müdürlüğe başvuruda bulunmadığı; ancak sanığın kendisine yüklenen yükümlülüklere veya tedavinin gereklerine uygun davranmamakta "ısrar" ettiğinin kabul edilebilmesi için önceki tebligat gereğince başvuruda bulunmadığı, bu tebligat üzerine öngörülen süre içinde de başvurmaması halinde yükümlülüklere ve tedavinin gereklerine uymamakta "ısrar etmiş sayılacağı" uyarısı ile yeniden tebligat yapılması, bu tebligata karşın başvuruda bulunmaması halinde sanığın yükümlülük ihlalinden söz edileceği, somut olayda hükümlünün Denetimli Serbestlik Müdürlüğünce çıkarılan çağrı yazısına karşın 10 gün içinde Müdürlüğe başvurmamasının tek başına ısrar olarak değerlendirilemeyeceği, ısrar şartının gerçekleşmediği gözetilmeden, yapılan yargılama sonucunda denetimli serbestlik tedbirinin devamına karar verilmesi gerekirken yazılı şekilde sanık hakkında mahkûmiyet hükmü kurulması,
+Kanuna aykırı, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün BOZULMASINA, 20.01.2020 tarihinde oy birliği ile karar verildi.
