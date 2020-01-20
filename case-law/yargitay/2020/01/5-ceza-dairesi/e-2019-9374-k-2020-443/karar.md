@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9374 E. , 2020/443 K.
+
+"İçtihat Metni"Terör örgütü propagandası yapmak suçundan sanık ... hakkında yapılan yargılama sırasında; Tunceli 2. Ağır Ceza Mahkemesiyle İstanbul 35. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Tunceli 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 35. Ağır Ceza Mahkemesinin 16/07/2019 gün ve 2019/275 E. 2019/271 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 20/01/2020 tarihinde oy birliğiyle karar verildi.
