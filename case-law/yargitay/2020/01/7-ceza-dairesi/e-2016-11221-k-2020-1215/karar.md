@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2016/11221 E. , 2020/1215 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya Aykırılık
+HÜKÜM : Hükümlülük, iade
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Sanık ... hakkındaki hükme yönelik sanık müdafii ile katılan ... İdaresi vekilinin temyiz itirazlarının incelenmesinde;
+UYAP'tan alınan güncellenmiş nüfus kayıt örneğine göre, sanık ...'ın hükümden sonra 12.04.2017 tarihinde öldüğü anlaşıldığından, 5237 sayılı TCK'nun 64. maddesi uyarınca sanık hakkındaki kamu davasının düşürülmesi hususunun mahallinde değerlendirilmesinin gerekmesi,
+Bozmayı gerektirmiş, sanık müdafii ile katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca hükmün sair yönleri incelenmeksizin BOZULMASINA,
+II) Katılan ... İdaresi vekili ile sanıklar ..., ..., ..., ..., ... müdafiilerinin temyiz istemlerine yönelik yapılan incelemede ise;
+Sanıklar hakkında teşekkül halinde kaçakçılık suçunu işlediklerinden bahisle yargılama yapıldığı gözetilerek, isnat edilen suç için öncelikle sanıklar lehine olan yasanın belirlenmesi gerektiği dikkate alınarak, eylem için suç tarihinde yürürlükte bulunan 1918 sayılı Yasanın 27/1-3. maddesinde 10 yıldan 15 yıla kadar hürriyeti bağlayıcı ceza, 19.07.2003 - 31.03.2007 tarihleri arasında yürürlükte bulunan 4926 sayılı Yasanın 5/1. maddesinde 2 yıldan 6 yıla kadar hürriyeti bağlayıcı ceza ve 31.03.2007 tarihinde yürürlüğe giren 5607 sayılı Yasanın 3/2 ve 4/1. maddelerinde bu suçun yaptırımının 1 yıldan 5 yıla kadar hapis cezasının iki kat artırılması ile birlikte üç yıldan 15 yıla kadar hürriyeti
+bağlayıcı ceza olarak öngörülmesi karşısında, 4926 sayılı Yasada belirtilen ceza miktarının sanıklar lehine olduğu cihetle, olayda uzatılmış dava zamanaşımının da 765 sayılı TCK'nun 102/3. ve 104/2. maddelerinde öngörülen 15 yıllık süreye tabi bulunduğu ve en son eylem esas alınarak beyanname tarihi olan 18.10.1999 tarihinden itibaren anılan maddelerde öngörülen uzatılmış zamanaşımı süresi gerçekleşmiş bulunduğundan, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi uyarınca hükmün BOZULMASINA, anılan maddeler gereğince sanıklar ..., ..., ..., ..., ... hakkındaki kamu davasının zamanaşımı nedeniyle 5271 sayılı CMK'nun 223/8. maddesine göre DÜŞÜRÜLMESİNE, davaya konu İnter (...) isimli geminin sahibine İADESİNE, 21.01.2020 tarihinde oy birliği ile karar verildi.
