@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9518 E. , 2020/598 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sırasında; Diyarbakır 12. Asliye Ceza Mahkemesiyle Kuşadası 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 12. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kuşadası 1. Asliye Ceza Mahkemesinin 06/09/2019 gün ve 2019/409 E. 2019/509 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 21/01/2020 tarihinde oy birliğiyle karar verildi.
