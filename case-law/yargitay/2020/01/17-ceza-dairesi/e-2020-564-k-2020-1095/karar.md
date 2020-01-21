@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2020/564 E. , 2020/1095 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+I-Sanık hakkında konut dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan hükümlerin temyiz incelemesinde;
+Sanığın eylemlerine uyan 5237 sayılı TCK'nin 116/4, 151/1 maddelerinde düzenlenen konut dokunulmazlığının ihlali ve mala zarar verme suçlarının gerektirdiği cezaların türleri ve üst sınırlarına göre, aynı Kanunun 66/1-e ve 67/4 maddelerinde öngörülen 12 yıllık kesintili dava zamanaşımı süresinin, suçların işlendiği 18/09/2007 gününden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanık ...’nın temyiz istemi bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanunun 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak sanık hakkında konut dokunulmazlığının ihlali ve mala zarar verme suçlarından açılan kamu davalarının 5271 sayılı CMK'nin 223/8 maddesi uyarınca zamanaşımı nedeniyle DÜŞÜRÜLMESİNE,
+II-Sanık hakkında hırsızlık suçundan kurulan hükmün temyiz incelemesinde;
+Yargıtay Ceza Genel Kurulunun 03/04/2018 tarihli, 2014/851 Esas ve 2018/144 Karar sayılı ilamı uyarınca aynı yargı çevresindeki ceza infaz kurumunda başka bir suçtan hükümlü olarak bulunan ve Yargıtay Ceza Genel Kurulunun 15/11/2018 tarihli, 2018/339 Esas ve 2018/536 Karar sayılı ilamı uyarınca farklı yargı çevresindeki ceza infaz kurumunda başka bir suçtan hükümlü olarak bulunan, asıl mahkemesince yapılan sorgusu sırasında duruşmadan bağışık tutulma isteğinde bulunmayan sanığın, Cumhuriyet Savcısının esas hakkındaki görüşünü bildirdiği ve hükmün açıklandığı son oturumda hazır bulundurulmayıp yokluğunda yargılama yapılarak mahkumiyetine karar verilmesinin savunma hakkının sınırlandırılması niteliğinde olduğu şeklindeki kararları uyarınca başka suçtan Bafra T Tipi Kapalı Ceza İnfaz Kurumunda hükümlü olan ve duruşmalardan vareste tutulmaya dair bir talebi de bulunmayan sanığın, kısa kararın okunduğu oturuma getirtilmeyerek savunma hakkının kısıtlanması suretiyle 5271 sayılı CMK'nin 196. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanık ...’nın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 21/01/2020 günü oy birliğiyle karar verildi.
