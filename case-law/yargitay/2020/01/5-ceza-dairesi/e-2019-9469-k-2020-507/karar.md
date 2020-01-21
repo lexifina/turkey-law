@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9469 E. , 2020/507 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Antalya 4. Ağır Ceza Mahkemesiyle Bursa 15. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 4. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre, yerinde görülmeyen Bursa 15. Ağır Ceza Mahkemesinin 11/10/2019 gün ve 2019/383 E. 2019/68 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 21/01/2020 tarihinde oybirliğiyle karar verildi.
