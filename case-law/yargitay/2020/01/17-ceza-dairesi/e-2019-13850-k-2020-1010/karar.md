@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2019/13850 E. , 2020/1010 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında 21/05/2019 ek karar ile hırsızlık suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+5271 sayılı CMK’nın 291/1. fıkrasında temyiz istemi ve süresine ilişkin düzenlemede, "Tutuklu bulunan sanık hakkında 263 üncü madde hükmü saklıdır" hükmü, CMK’nın 263. maddesinde ise "Tutuklu bulunan şüpheli veya sanık, zabıt kâtibine veya tutuklu bulunduğu ceza infaz kurumu ve tutukevi müdürüne beyanda bulunmak suretiyle veya bu hususta bir dilekçe vererek kanun yollarına başvurabilir." hükmünün yer alması, yine CMK’nın 232/6. fıkrasında "Hüküm fıkrasında, 223 üncü maddeye göre verilen kararın ne olduğunun, uygulanan kanun maddelerinin, verilen ceza miktarının, kanun yollarına başvurma ve tazminat isteme olanağının bulunup bulunmadığının, başvuru olanağı varsa süresi ve merciinin tereddüde yer vermeyecek şekilde açıkça gösterilmesi gerekir." şeklindeki düzenlemeler karşısında ceza infaz kurumunda bulunan ve SEGBİS ile duruşmaya katıldığı anlaşılan sanık ...’ın yukarıdaki maddeler çerçevesinde CMK’nın 263. maddesinde gösterilen usul ile de temyiz başvurusunda bulunabileceğinin hatırlatılmaması karşısında; sanık ...’ın temyizinin süresinde olduğu kabul edilerek ve temyiz isteminin reddine ilişkin Fethiye 1. Asliye Ceza Mahkemesinin 21/05/2019 tarihli ek kararı kaldırılarak yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...’ın temyiz nedeni yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 21.01.2020 tarihinde oy birliğiyle karar verildi.
