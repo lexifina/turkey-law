@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2017/10746 E. , 2020/558 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanıklar hakkında verilen beraat hükümleri katılan ... vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanıkların... Yapı ve Kredi Bankası ...şubesine ait, 15.000.-TL meblağı, 8463933 seri numaralı ... namına düzenlenmiş, keşidecisi...Kalıp Makina Yedek Parça İmalat Sanayi Pazarlama ve Dış Ticaret Ltd. Şti.'ye ait çalıntı çeki sahte imza ile keşide ettirip katılana yaptığı elektrik işlerine karşılık verdikleri, sanıkların sahte olduğunu bildiği çeki kullanıp menfaat temin etmek sureti ile nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işledikleri iddia olunan olayda; sanıkların katılana peşin ya da şahsi çekleri ile ödeme yaptıkları, müşteri çeki ile ödeme yapmadıkları ... isimli bir kişiyi tanımadıkları ve katılana bu çeki vermedikleri yönünde aksi ispatlanamayan beyanları, davaya konu çek üzerindeki sanıkların cirolarının sahte olduğunun tespit edilmesi, çekin sanıklar tarafından katılana verildiğinin ispat edilmemesi karşısında, sanıkların atılı suçu işledikleri yönünde cezalandırılmalarına yeterli delil bulunmadığı gerekçesi ile verilen beraat hükümlerinde isabetsizlik bulunmamıştır.
+Yapılan yargılama sonunda, yüklenen suçun yasal unsurları oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin temyiz itirazlarının reddiyle, sanıkların beraatlerine ilişkin hükümlerin ayrı ayrı ONANMASINA, 21/01/2020 tarihinde oybirliğiyle karar verildi.
