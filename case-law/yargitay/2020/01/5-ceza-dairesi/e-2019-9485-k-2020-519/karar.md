@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9485 E. , 2020/519 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Alaşehir Ağır Ceza Mahkemesiyle Kütahya 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kütahya 1. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre, yerinde görülmeyen Alaşehir Ağır Ceza Mahkemesinin 23/09/2019 gün ve 2019/183 E. 2019/162 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 21/01/2020 tarihinde oybirliğiyle karar verildi.
