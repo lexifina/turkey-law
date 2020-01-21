@@ -1,0 +1,25 @@
+10. Hukuk Dairesi 2018/5282 E. , 2020/335 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi 9. Hukuk Dairesi
+
+Davacı tarafından sigortalılık başlangıcının tespiti talebiyle açılan davanın yargılaması sonucu, ... İş Mahkemesince davanın kabulüne dair verilen hükme karşı davalı Kurum vekilince istinaf yoluna başvurulması ve ... Bölge Adliye Mahkemesi 9. Hukuk Dairesince, istinaf başvurusunun esastan reddine dair verilen kararın temyizen incelenmesi davalı Kurum vekilince istenilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+I-İSTEM
+Davacı, sigortalılık başlangıç tarihinin 01.03.1989 tarihi olduğunun tespitini talep etti.
+II-CEVAP
+Davalı Kurum davacının çalıştığını gösteren belgelerin bulunmadığını, davacının çalışmasını yazılı delille ispatlaması gerektiğini iddia ederek, davanın reddini savunmuştur.
+III-MAHKEME KARARI
+A-İLK DERECE MAHKEME KARARI
+İlk derece mahkemesi, davanın kabulüne, davacının ...'a ait Ana Halıcılık ünvanlı iş yerinde 01.03.1989 tarihinde çalıştığının tespiti ile 18 yaşını doldurduğu tarih olan 06.09.1991 tarihinin sigorta başlangıç tarihi olarak tespitine karar vermiştir.
+B-BAM KARARI
+... Bölge Adliye Mahkemesi, usul ve esas açısından ilk derece mahkemesi kararını yerinde bulmak suretiyle; davalı Kurum vekilinin istinaf başvurusunun esastan reddine karar vermiştir.
+IV-TEMYİZ KANUN YOLUNA BAŞVURU VE NEDENLERİ:
+Davalı Kurum, Bölge Adliye Mahkemesi kararının yerinde olmadığı, davacının çalışmasını ispatlayamadığı davanın reddine karar verilmesi gerekirken davanın kabulüne hükmedilmesinin hatalı olduğunu beyanla kararın bozulmasını istemiştir.
+V-İLGİLİ HUKUK KURALLARI VE İNCELEME:
+Davanın yasal dayanağı 5510 sayılı Kanunun 86/9. maddesidir. 506 sayılı Kanunun 6. maddesinde ifade edildiği üzere, “sigortalı olmak hak ve yükümünden kaçınılamaz ve vazgeçilemez.” Anayasal haklar arasında yer alan sosyal güvenliğin yaşama geçirilmesindeki etkisi gözetildiğinde, sigortalı konumunda geçen çalışma sürelerinin saptanmasına ilişkin davaların, kamu düzenine ilişkin olması nedeni ile özel bir duyarlılık ve özenle yürütülmesi zorunludur. Bu bağlamda, hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyip, gerek görüldüğünde resen araştırma yapılarak kanıt toplanması gerektiği özellikle göz önünde bulundurulmalıdır.
+İnceleme konusu dosyada; Davacı ...'a ait Ana Halıcılık ünvanlı iş yerinde 01.03.1989 tarihinde çalışmaya başladığından bahisle sigortalılık başlangıç tarihinin 01.03.1989 tarihi olduğunun tespitini talep etmiş, mahkemece davanın kabulüne karar verilmiştir.
+Davanın yasal dayanağı olan 506 sayılı Kanunun 3. maddesinin II numaralı fıkrasına, 09.07.1987 tarihinde yürürlüğe giren 3395 sayılı Kanunun 1. maddesiyle eklenen (D) bendinde “El halıcılığı dokuma işlerinde çalışanlar hakkında yalnız iş kazaları ile meslek hastalıkları, analık ve hastalık sigorta kolları uygulanır. Ancak bunlar istekleri halinde malullük, yaşlılık ve ölüm sigorta kolları bakımından 85 inci madde hükmüne göre isteğe bağlı sigortalı olabilirler.” düzenlemesine yer verilmiş, sonrasında 06.08.2003 günü yürürlüğe giren 4958 sayılı Kanunun 57. maddesiyle söz konusu bent ilga edilmiş olup yürürlükten kaldırmaya yönelik yasama işleminin geriye yürütüleceğine ilişkin herhangi bir yasal düzenleme bulunmadığından, şu durumda 09.07.1987 – 05.08.2003 (dahil) dönemi bakımından bentte yazılı nitelikteki hizmetin 506 sayılı Kanun hükümleri gereğince uzun vadeli sigorta kollarına tabi zorunlu sigortalılık olarak değerlendirilemeyeceği belirgindir.
+Yukarıdaki yasal düzenleme ve açıklamalar ışığında dava irdelendiğinde, anılan Kanun kapsamında malûllük, yaşlılık ve ölüm sigorta kolları bakımından 85.madde gereğince isteğe bağlı sigortalılık başvurusu bulunmayan davacının sunduğu yazılı belgeler karşısında uyuşmazlık konusu dönemde hizmet akdine tabi olarak çalıştırıldığı anlaşılmış bulunmakla, işverene bağlı olarak yerine getirdiği faaliyetin “el halıcılığı dokuma işi” niteliğinde olup olmadığı belirlenmeli, söz konusu nitelikte ise davacının talep tarihindeki çalışmasının sigortalılık başlangıcı olarak alınamayacağı değerlendirilerek hüküm kurulmalıdır.
+Mahkemece yukarıda belirtilen hukuki ve maddi olgular gözetilmeksizin yazılı şekilde karar verilmiş olması usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve ... Bölge Adliye Mahkemesi 9. Hukuk Dairesinin istinaf başvurusunun esastan reddine ilişkin kararı kaldırılarak İlk Derece Mahkemesince verilen hüküm bozulmalıdır
+SONUÇ : ... Bölge Adliye Mahkemesi 9. Hukuk Dairesi kararının HMK’nın 373/1 maddesi gereği kaldırılarak temyiz edilen ilk derece mahkemesi hükmünün yukarıda açıklanan nedenlerle BOZULMASINA, dosyanın kararı veren İlk derece Mahkemesine gönderilmesine, 21.01.2020 gününde oybirliğiyle karar verildi.
