@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2017/7784 E. , 2020/482 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme, defter ve belge gizleme
+HÜKÜM : Mahkumiyet
+
+Cumhuriyet savcısının temyiz taleplerinin sahte fatura düzenleme suçundan verilen hükümlere yönelik olduğu kabul edilerek yapılan incelemede;
+1- Sanıklar hakkında sahte fatura düzenleme suçundan verilen mahkumiyet hükmüne yönelik katılan vekili ve Cumhuriyet savcısının temyiz taleplerinin incelenmesinde;
+Sanıklara atılı sahte fatura düzenleme suçunun 213 sayılı Vergi Usul Kanunu’nun 359/b-1 maddesinde öngörülen cezasının üst sınırı itibariyle, TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımı süresinin, suçun işlendiği tarihten temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla, hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASI, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Yasanın 322. Maddesi gereğince sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK'nin 66/1-e, 67/4 ve 5271 sayılı CMK'nin 223/8. maddeleri uyarınca DÜŞMESİNE,
+2- Sanık ... hakkında defter ve belge gizleme suçundan verilen mahkumiyet hükmüne yönelik katılan vekilinin temyiz nedenlerinin incelenmesinde;
+Yapılan yargılamaya, gerekçeli kararda gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre katılan vekilinin yerinde görülmeyen diğer temyiz nedenlerinin reddine, ancak;
+5271 sayılı CMK'nin 5728 sayılı Yasa ile değişik 231/5. maddesi uyarınca, mahkemece hükmolunan iki yıl veya daha az süreli hapis veya adli para cezasına ilişkin hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için, sanığın daha önce kasıtlı bir suçtan mahkum olmamış bulunması, mahkemece sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak, yeniden suç işlemeyeceği hususunda kanaate varılması ve suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi gerekmektedir. Zarar değil tehlike suçu olması nedeniyle defter ve belgeleri ibraz etmeme suçu neticesinde oluşan herhangi bir somut maddi zarar bulunmadığı halde, engel sabıkası bulunmayan ve takdiri indirim uygulanarak cezası ertelenen sanık hakkında "zararın karşılanmadığı" şeklindeki yasal olmayan gerekçe ile yazılı şekilde hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi;
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA,
+21.01.2020 tarihinde oybirliği ile karar verildi.
