@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9551 E. , 2020/550 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıkar ... ve ... hakkında yapılan yargılama sırasında; Giresun 1. Ağır Ceza Mahkemesiyle Bakırköy 20. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve Giresun 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 20. Ağır Ceza Mahkemesinin 16/10/2019 gün ve 2019/134 E. 2019/17 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 21/01/2020 tarihinde oybirliğiyle karar verildi.
