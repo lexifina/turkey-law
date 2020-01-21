@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9528 E. , 2020/608 K.
+
+"İçtihat Metni"6102 sayılı Yasaya muhalefet suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; İstanbul 30. Asliye Ceza Mahkemesiyle Bulanık Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bulanık Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 30. Asliye Ceza Mahkemesinin 13/03/2019 gün ve 2019/143 E. 2019/242 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 21/01/2020 tarihinde oy birliğiyle karar verildi.
