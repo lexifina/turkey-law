@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9548 E. , 2020/547 K.
+
+"İçtihat Metni"7258 sayılı Yasaya muhalefet ve 5549 sayılı Yasaya muhalefet suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Ankara 18. Asliye Ceza Mahkemesiyle İstanbul 46. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 18. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 46. Asliye Ceza Mahkemesinin 25/10/2019 gün ve 2019/1028 E. 2019/841 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 21/01/2020 tarihinde oybirliğiyle karar verildi.
