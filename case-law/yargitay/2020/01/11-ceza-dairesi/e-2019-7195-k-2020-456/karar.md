@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2019/7195 E. , 2020/456 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5809 sayılı Kanuna muhalefet
+HÜKÜM : Düşme
+
+Mahkemece sanığın eyleminin 5809 sayılı ... Haberleşme Kanunu’nun 56/4. maddesinde yazılı suçu oluşturduğuna ilişkin takdir ve kabulünde isabetsizlik bulunmadığı; Yargıtay Ceza Genel Kurulunun 31.12.2012 tarihli 2011/3-222 Esas ve 2012/5 Karar, sayılı kararında da vurgulandığı üzere, ön ödeme sonucu verilen düşme kararları da 5271 sayılı CMK'nin 223. maddesinde sayılan hükümlerden olup, bu kararların temyiz edilebilirlik sınırı 5320 sayılı Kanun’un 8. maddesi gereğince hüküm tarihi itibarıyla halen uygulanma zorunluluğu bulunan 1412 sayılı CMUK’nin 305. maddesinin 2. fıkrasının 1. bendine göre saptanması gerektiğinden, ön ödemeye esas alınan miktarın temyiz edilebilirlik sınırını belirleyeceği cihetle; 14.04.2011 tarih ve 27905 sayılı Resmi Gazete'de yayımlanan 6217 sayılı Kanun’un 26. maddesi ile değişik 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun’un geçici 2. maddesi uyarınca temyiz kesinlik sınırının 14.04.2011 tarihinden itibaren 3000 TL'ye çıkartılmış olması nedeniyle, sanık hakkında 5809 sayılı Kanun’a muhalefet suçundan ön ödemeye esas alınan 1.042,15 TL'nin miktarı itibarıyla belirtilen kesinlik sınırının altında kaldığı anlaşıldığından, Cumhuriyet savcısının temyiz isteminin 5320 sayılı Kanun’un 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nin 317. maddesi gereğince REDDİNE, 21.01.2020 tarihinde oy birliğiyle karar verildi.
