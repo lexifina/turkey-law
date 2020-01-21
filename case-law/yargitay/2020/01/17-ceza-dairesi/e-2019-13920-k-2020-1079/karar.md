@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2019/13920 E. , 2020/1079 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Konya 17. Asliye Ceza Mahkemesinin 2018/69 Esas ve 2019/45 Karar sayılı ilamı ile hırsızlık suçundan verilen mahkumiyet hükmüne karşı, sanık müdafiinin CMK'nin 272. ve müteakip maddeleri uyarınca istinaf kanun yoluna başvurması üzerine; dosya üzerinde yapılan inceleme sonucunda Konya Bölge Adliye Mahkemesi 4. Ceza Dairesinin 04/04/2019 tarihli, 2019/687 Esas ve 2019/719 Karar sayılı ilamı ile verilen “Esastan Ret” kararına karşı sanık müdafii tarafından usulüne uygun olarak açılan temyiz davası incelenip görüşüldü:
+5271 sayılı CMK'nin 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanığın temyiz isteminin hükmün hukuki yönüne ilişkin olduğu belirlenerek yapılan incelemede;
+Katılanın aşamalardaki ifadelerinde 12.000,00 TL parasının çalındığını belirttiği, buna göre hırsızlık suçuna konu eşyanın önem ve değeri, meydana gelen zararın ağırlığı ve suçun işleniş biçimi dikkate alınarak 5237 sayılı TCK'nin 61. maddesi uyarınca temel ceza belirlenirken alt sınırdan uzaklaşılması gerekirken alt sınırdan hüküm kurulması, aleyhe temyiz bulunmadığından bozma sebebi yapılmamıştır.
+Dosya içeriğine göre, kurulan hükümde fiilin uyduğu suç ve kanun maddelerinin doğru olarak uygulandığı, sanık hakkında hırsızlık suçundan kurulan hükümde isabetsizlik bulunmadığı anlaşılmakla, Konya Bölge Adliye Mahkemesi 4. Ceza Dairesinin “İstinaf isteminin esastan reddi” kararı hukuka uygun bulunduğundan, sanık ... müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı CMK'nin 302/1. maddesi uyarınca, eleştiri dışında usul ve yasaya uygun olan Bölge Adliye Mahkemesi kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİNE, 21/01/2020 günü oy birliğiyle karar verildi.
