@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/11428 E. , 2020/667 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşları, vb.tüzel kişiliklerin araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : 1-TCK'nın 204/1, 62/1. maddeleri gereğince mahkumiyet
+2-TCK'nın 158/1-d, 35, 62 maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın mahkumiyetine ilişkin hükümler sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın yetkilisi olduğu oto kiralama şirketinden katılanlar tarafından araç kiralama sözleşmesi düzenledikleri sırada sözleşmenin altına konulmuş boş sayfaları da katılana imzalatıldığı, kira süresi sonunda aracın sağlam olarak teslim edildiği halde katılanlar aleyhine 4.150 TL bedelli icra takibi yapıldığı ve bu suretle sanığın resmi belgede sahtecilik ve nitelikli dolandırıcılık suçunu işlediğinin iddia edildiği olayda; sanığın savunmaları, katılan ve tanık beyanları, bilirkişi raporu ve tüm dosya kapsamına göre, suça konu senet hakkında ... Kriminal Polis Laboratuvarı Müdürlüğünce düzenlenen 22.05.2013 tarihli ekspertiz raporunda senedin evvelce başka amaçla imzalanmış olan bir belgenin üzerinin doldurulması ve üst kenar kısmından kesilmesi suretiyle tahrifen oluşturulmuş olduğunun belirlendiği, sanığın, katılanların boş şekilde imzaladıkları başka bir belgenin eki olan belgeyi kesip senet haline getirerek icraya koymak suretiyle, yüklenen resmi belgede sahtecilik ve sahte senedi icra dairesini aracı kılarak icraya koyup menfaat temin etmeye kalkışarak nitelikli dolandırıcılığa teşebbüs suçunu işlediği gerekçelerine dayanan mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafii tarafından, sanığın beraat etmesi gerektiğine ilişkin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 21/01/2020 tarihinde oybirliğiyle karar verildi.
