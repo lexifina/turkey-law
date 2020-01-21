@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9480 E. , 2020/517 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; İstanbul 6. Ağır Ceza Mahkemesiyle Kütahya 1. Ağır Ceza Mahkemesi ve Kars 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kütahya 1. Ağır Ceza Mahkemesi ile Kars 1. Ağır Ceza Mahkemesi kararlarındaki gerekçeye göre, yerinde görülmeyen İstanbul 6. Ağır Ceza Mahkemesinin 24/10/2019 gün ve 2019/115 E. 2019/341 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 21/01/2020 tarihinde oybirliğiyle karar verildi.
