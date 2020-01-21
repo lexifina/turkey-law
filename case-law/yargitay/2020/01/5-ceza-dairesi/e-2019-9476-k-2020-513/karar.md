@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9476 E. , 2020/513 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Adana 8. Ağır Ceza Mahkemesiyle Eskişehir 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Eskişehir 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 8. Ağır Ceza Mahkemesinin 27/09/2019 gün ve 2019/377 E. 2019/487 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 21/01/2020 tarihinde oybirliğiyle karar verildi.
