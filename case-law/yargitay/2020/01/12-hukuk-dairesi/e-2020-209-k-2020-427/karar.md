@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2020/209 E. , 2020/427 K.
+
+"İçtihat Metni"
+
+Ticareti usulüne aykırı terk etmek suçundan sanık ...’ın 2004 sayılı İcra ve İflas Kanunu'nun 337/a-1, 5237 sayılı Türk Ceza Kanunu'nun 53/2. maddeleri uyarınca 3 ay hapis cezası ile cezalandırılmasına dair ... 11. İcra Ceza Mahkemesinin 09/04/2019 tarihli ve 2018/87 esas, 2019/189 sayılı kararı aleyhine ... Bakanlığının 24/12/2019 gün ve ,,,Kyb sayılı kanun yararına bozma istemini içeren yazısı ekindeki dava dosyası Yargıtay Cumhuriyet Başsavcılığının 03/01/2020 gün ve KYB.2019/136186 sayılı ihbarnamesi ile Dairemize gönderilmekle okundu.
+Anılan ihbarnamede;
+Dosya kapsamına göre, sanık hakkında ticareti usulüne aykırı terk etmek suçu nedeni ile ... 7. İcra Ceza Mahkemesinin 21/02/2019 tarihli ve 2018/486 esas, 2019/134 sayılı kararı ile mahkumiyet kararı verilmiş olması karşısında, aynı sebeple açılan incelemeye konu davanın 5271 sayılı Ceza Muhakemesi Kanunu'nun 223/7. maddesi gereğince mükerrer olduğundan bahisle reddine karar verilmesi gerektiği gözetilmeden, yazılı şekilde mahkumiyet hükmü kurulmasında, isabet görülmediği gerekçesiyle 527 Sayılı Ceza Muhakemesi Kanunu’nun 309.maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, ... 11. İcra Ceza Mahkemesinin 09/04/2019 tarihli ve 2018/87 esas, 2019/189 sayılı kararının CMK’nın 309/4-d maddesi uyarınca BOZULMASINA, sanık hakkında “ticareti usulüne aykırı terk etmek” suçundan dolayı verilen mahkumiyet hükmünün kaldırılmasına, bu suçla ilgili olarak sanık hakkında mahkumiyet hükmü infaz edilmekte ise salıverilmesine; 21/01/2020 tarihinde oy birliğiyle karar verildi.
