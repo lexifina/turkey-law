@@ -1,0 +1,18 @@
+19. Ceza Dairesi 2019/15458 E. , 2020/129 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede; başkaca nedenler yerinde görülmemiştir.
+Ancak,
+Sanığın askeri malzeme satışı yaptığı iş yerinde yapılan aramada masanın çekmecesinde 10 paket sigara ele geçirildiği, sanığın aşamalarda değişmeyen savunmasında suça konu gümrük kaçağı sigaraları satmadığını ve içmek için bulundurduğunu beyan etmesi, sanığın iş yerinden çıkan ve üzerinde 2 paket kaçak sigara ele geçirilen Cüneyt Adıyaman adlı tanığın soruşturma aşamasında sigaraları aldığı yeri hatırlamadığını ancak sanığın dükkanından almadığını beyan etmesi ve ele geçen gümrük kaçağı sigaraların ticari miktarda bulunmaması karşısında sanığın savunmasının aksine suça konu sigaraları ticari amaçla bulundurduğuna dair mahkumiyetine yeterli her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı halde, beraati yerine mahkumiyetine karar verilmesi,
+Kabule göre de;
+1- 5607 sayılı Kanun’un 5/2. fıkrasında "Yedinci fıkrası hariç, 3'üncü maddede tanımlanan suçlardan birini işlemiş olan kişi, etkin pişmanlık göstererek, soruşturma evresi sona erinceye kadar suç konusu eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hâzinesine ödediği takdirde, hakkında, bu kanunda tanımlanan kaçakçılık suçlarından dolayı verilecek ceza yarı oranında indirilir. Bu fıkra hükmü, mükerrirler hakkında veya suçun bir örgütün faaliyeti çerçevesinde işlenmesi halinde uygulanmaz" hükmünü içermesi ve sanığın kendi araştırması ile tespit edebilme ve hesaplama olanağı bulunmayan suça konu eşyanın gümrüklenmiş değerinin iki katı tutarının sanığa bildirilmesi,yasal sonuçları da hatırlatılarak bunu karşılamak isteyip istemediği sorulup, gerektiğinde ödeme hususunda makul bir süre de verilip sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde uygulama yapılması,
+2- Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nin 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+3- Dosya kapsamı ve sanığın ikrarı ile suça konu sigaraların bandrolsüz olduğuna ilişkin tereddüt olmadığının anlaşılması karşısında; suçun sübutu ve nitelendirilmesi açısından etkisi olmadığı halde keşif yapılarak, sebep olmadığı keşif giderinin sanığa yükletilmesi,
+4- TCK'nin 52/4. maddesi gereğince ödenmeyen adli para cezasının infaz aşamasında hapis cezasına çevrilebileceğinin ihtarı ile yetinilmesi gerekirken; adli para cezasının ödenmemesi halinde hapis cezasına çevrilmesine karar verilmesi suretiyle infazda yetkinin kısıtlanması,
+5- Tek sanık bulunmasına rağmen vekalet ücretinin "sanıklardan müştereken" tahsiline şeklinde hüküm kurulması,
+Bozmayı gerektirmiş ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye kısmen uygun olarak, HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 21/01/2020 tarihinde oy birliğiyle karar verildi.
