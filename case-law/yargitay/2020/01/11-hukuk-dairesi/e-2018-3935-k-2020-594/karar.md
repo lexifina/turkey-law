@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2018/3935 E. , 2020/594 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada İstanbul 11. Asliye Ticaret Mahkemesi'nce verilen 21/04/2016 gün ve 2014/916 - 2016/341 sayılı kararı onayan Daire'nin 04/06/2018 gün ve 2016/13374 - 2018/4215 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin taraflar arasında imzalanan sözleşmenin gereklerini yerine getirmesine rağmen davalının sözleşmeyi haksız ve usulsüz şekilde feshettiğini, bu nedenle müvekkilinin maddi ve manevi zararlara uğradığını, müvekkili tarafından davalıya müşteri potansiyeli kazandırıldığını ileri sürerek HMK’nın 107. maddesi gereğince şimdilik gelir kaybı için 5.000,00 TL ve portföy tazminatı için 5.000,00 TL olmak üzere toplam 10.000,00 TL tazminatın 26.06.2006 tarihinden itibaren işleyecek değişen oranlarda avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir. Davacı vekili, 12.03.2015 tarihli dilekçesi ile portföy tazminatı yönünden talep sonucunu 20.867,15 TL'ye çıkarmıştır.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davanın reddine dair verilen kararın davacı vekilince temyizi üzerine karar Dairemizce onanmıştır.
+Davacı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere, davalı, acentelik sözleşmesini 10/a maddesi uyarınca feshettiğini bildirmişse de, bilirkişi incelemesi sonucunda fesihten önce davalı şirket için poliçe üretiminin 2011 yılında büyük oranda düştüğünün, 2012 yılında ise hiç poliçe üretimi yapılmadığının, davacının acenteliğini yaptığı diğer sigorta şirketleri için poliçe üretimine devam ettiğinin ve davalının yargılama aşamalarındaki bu yöne ilişkin savunmalarının doğrulandığının anlaşılmış olmasına göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 38,50 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 477,45 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine'ye gelir kaydedilmesine, 21/01/2020 tarihinde oybirliğiyle karar verildi.
