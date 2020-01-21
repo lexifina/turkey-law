@@ -1,0 +1,19 @@
+12. Ceza Dairesi 2019/2932 E. , 2020/756 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : 1.Sanık ... hakkında; TCK'nın 179/3-2, 53/1-2-3, 58/6. maddeleri uyarınca mahkumiyet
+2.Sanık ... hakkında; TCK'nın 179/3-2, 62/1, 53/1-2-3, 58/6-7. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanıkların mahkumiyetine ilişkin hüküm sanık ... ile sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre; olay günü 23.00 sıralarında sanık ... alkollü bir şekilde motosiklet ile başka bir suçtan yakalanması olan kardeşi sanık ...'ı eğlenmekte olduğu müzikoldan almaya gittiği, sanık ...'ın müzikolde olduğunun bildirilmesi üzerine Jandarmalar ekibinin, müzikola gittiği esnada sanık ...'ın sevk ve idaresindeki motosiklet ile kaçmaya çalıştıkları sırada direksiyon hakimiyeti kaybederek maddi hasarlı trafik kazası meydana geldiği, yapılan alkol ölçümün de; sanık ... 1,74 promil, sanık ... ise 2,98 promil olduğu olayda,
+A.Sanık ... hakkında verilen mahkumiyet hükme yönelik temyiz isteminin incelenmesinde;
+T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+TCK'nın 58/6-7. maddesi gereğince mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi ile yetinilmesi gerekirken, ayrıca infazı kısıtlar biçimde 1 yıl denetim süresi belirlenmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükmün 58. maddenin uygulanmasına ilişkin bölümündeki ''1 yıl süre ile'' ibaresinin çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+B.Sanık ... hakkında verilen mahkumiyet hükme yönelik temyiz isteminin incelenmesinde;
+T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+TCK'nın 58/6-7. maddesi gereğince mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi ile yetinilmesi gerekirken, ayrıca infazı kısıtlar biçimde 1 yıl denetim süresi belirlenmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükmün 58. maddenin uygulanmasına ilişkin bölümündeki ''1 yıl süre ile'' ibaresinin çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 21/01/2020 tarihinde oybirliğiyle karar verildi.
