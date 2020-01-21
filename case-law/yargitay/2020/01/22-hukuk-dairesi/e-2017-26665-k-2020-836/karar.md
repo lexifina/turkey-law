@@ -1,0 +1,18 @@
+22. Hukuk Dairesi 2017/26665 E. , 2020/836 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk (İş) Mahkemesi
+DAVA TÜRÜ: ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı ... vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı İsteminin Özeti:
+Davacı, davalı Belediyeye ait işyerinde diğer davalı şirket bünyesinde güvenlik görevlisi olarak çalıştığını, güvenlik personellerinin 2 vardiya şeklinde sabah 07.00 akşam 19.00, akşam 19.00 sabah 07.00 saatleri arasında çalıştığını, çalışma usulünün 12 saat çalışıp 24 saat dinlenmek şeklinde olduğunu, iş sözleşmesinin davalı işveren tarafından haklı bir neden olmadan feshedildiğini ileri sürerek, fazla çalışma ücreti ile birlikte bir kısım işçilik alacaklarının davalılardan tahsiline karar verilmesini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı ... davanın reddini istemiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan deliller ve bilirkişi raporuna dayanılarak, davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı davalı ... vekili temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalı ... Başkanlığının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-İşçiye, işyerinde çalıştığı sırada ara dinlenmesi verilip verilmediği ve süresi konularında taraflar arasında uyuşmazlık bulunmaktadır. Ara dinlenme 4857 sayılı İş Kanunu'nun 68 inci maddesinde düzenlenmiştir. Anılan hükümde ara dinlenme süresi, günlük çalışma süresine göre kademeli bir şekilde belirlenmiştir. Buna göre dört saat veya daha kısa süreli günlük çalışmalarda ara dinlenmesi en az onbeş dakika, dört saatten fazla ve yedibuçuk saatten az çalışmalar için en az yarım saat ve günlük yedibuçuk saati aşan çalışmalar bakımından ise en az bir saat ara dinlenmesi verilmelidir. Uygulamada yedibuçuk saatlik çalışma süresinin çok fazla aşıldığı günlük çalışma sürelerine de rastlanılmaktadır. İş Kanunu'nun 63 üncü maddesi hükmüne göre, günlük çalışma süresi onbir saati aşamayacağından, 68 inci maddenin belirlediği yedibuçuk saati aşan çalışmalar yönünden en az bir saatlik ara dinlenmesi süresinin, günlük en çok onbir saate kadar olan çalışmalarla ilgili olduğu kabul edilmelidir. Başka bir anlatımla günde onbir saate kadar olan (onbir saat dahil) çalışmalar için ara dinlenmesi en az bir saat, onbir saatten fazla çalışmalarda ise en az birbuçuk saat olarak verilmelidir.Somut olayda, davacının ikili vardiya sistemine göre 12/24 saat çalışma düzenine göre saat 07.00 - 19.00 saatleri ile 19.00 - 07.00 saatleri arasında haftanın 5 günü günde 12 saat çalıştığı, buna göre haftada 15 saat fazla çalışma yaptığı sonucuna varılmıştır. Ancak davacının hiç ara dinlenme süresi kullanmadan günlük 12 saat çalıştığının kabulü isabetsizdir. Mahkemece belirlenen günlük 12 saat çalışma süresi dosya kapsamına uygun ise de, bu süreden ara dinlenme süresi düşülmeden haftalık 60 saat çalışma yapıldığının kabulü yerinde değildir. Yukarıda belirtilen ilkeler çerçevesinde, tespit edilen günlük 12 saat çalışma süresinden bir buçuk saat ara dinlenme süresi indirilmek suretiyle davacının fazla çalışma süresinin belirlenmesi ve buna göre hesaplama yapılması gerekirken yazılı şekilde karar verilmesi bozmayı gerektirmiştir.Sonuç: Temyiz olunan hükmün yukarıda açıklanan sebeplerden BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 21.01.2020 tarihinde oybirliği ile karar verildi.
