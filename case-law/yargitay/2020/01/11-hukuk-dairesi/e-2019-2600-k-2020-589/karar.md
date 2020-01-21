@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2019/2600 E. , 2020/589 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasındaki davanın Trabzon 2. Asliye Hukuk Mahkemesi bozmaya uyularak verilen 08/01/2019 tarih ve 2019/12 sayılı kararın Yargıtay'ca incelenmesinin taraf vekilleri tarafından istenilmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili kurumun mülkiyetinde bulunan enerji nakil hatlarından, müvekkili kurumun muvafakatinin alınması ve hat katılım payı ödenmesi koşuluyla elektrik dağıtımı yapan kuruluşlarca üçüncü kişilere müstakil abonelikler tesis edilebileceğini, müstakil aboneliklerle enerji nakil hatlarının kullanılması karşılığında müvekkili kurumun yönetim kurulunca belirlenen tarifeye göre hesaplanan hat katılım payının ve bakım işletme masraflarının müvekkili kuruma ödenmesinin gerektiğini, elektrik dağıtım firmalarının müvekkiline ait enerji nakil hatları üzerinde herhangi bir müşterisinin bağlantı talebini karşılamaksızın kendi ihtiyaçları için kullanımları durumunun da üçüncü kişi kullanımı gibi değerlendirildiğini, bu nedenle davalının belirtilen enerji nakil hatlarından enerji kullanması halinde müvekkiline hat katılım payı ödemek zorunda olduğunu, bu kapsamda davalının Yağlıdere-Üçtepe enerji nakil hattından müvekkilinin bilgisi dışında ve katılım payını ödemeksizin 04.07.2002 tarihinden itibaren enerji kullandığının tespit edildiğini ileri sürerek, 8.856,46 TL'nin 04.07.2002 tarihinden itibaren hesaplanacak reeskont faizi ve diğer ferileri ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Dairemizin bozma ilamına uyan mahkemece, davanın kısmen kabulü ile 5.612,00. TL. hat katılım payı bedelinin KDV’si ve dava tarihinden itibaren avans faizini geçmemek üzere reeskont faizi ile birlikte davalıdan alınarak davacıya verilmesine ve fazlaya ilişkin istemin reddine karar verilmiştir.
+Kararı, taraf vekilleri temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, taraf vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, taraf vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 287,54 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, istek halinde aşağıda yazılı 41,43TL harcın temyiz eden davacıya iadesine, 21/01/2020 tarihinde oybirliğiyle karar verildi.
