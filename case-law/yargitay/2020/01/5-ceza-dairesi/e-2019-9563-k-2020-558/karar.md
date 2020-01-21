@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9563 E. , 2020/558 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; Şanlıurfa 4. Ağır Ceza Mahkemesiyle Kırklareli 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kırklareli 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şanlıurfa 4. Ağır Ceza Mahkemesinin 29/07/2019 gün ve 2019/251 E. 2019/345 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 21/01/2020 tarihinde oy birliğiyle karar verildi.
