@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2019/3609 E. , 2020/474 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Mahkumiyet
+
+1- Sanığın 2008 takvim yılında ... Elektrik Met. İnş. Ltd. Şti. İle ... Gıda Peyzaj tem. Ltd. Şti adına sahte fatura düzenlediği iddiasıyla açılan kamu davasında; sanık ... müdafinin savunmalarında bu firmalardan ... Ltd. Şti.’yi hiç tanımadığı, ...... isimli firmada ise 2007 yılında bir süre sigortalı olarak pazarlama elamanı olarak çalıştığını, bu firmalar adına fatura düzenlemediğini beyan etmesi karşısında gerçeğin kuşkuya yer bırakmayacak şekilde ortaya çıkarılması için; faturaları kullanan mükelleflerden kanaat edinilecek sayıda mükellefin de tanık sıfatıyla dinlenerek faturaları ve faturalara konu malları kimden teslim aldıklarını, sanığı tanıyıp tanımadıklarının ve faturaların verilmesi konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması, ayrıca kanaat oluşturacak sayıda temin edilecek suça konu faturalar üzerindeki imza ve yazıların sanığa ait olup olmadığı konusunda bilirkişi incelemesi yaptırılması, iş yerine ait faturaların bastırıldığı matbaadan belgelerin kime teslim edildiğinin sorulması, eylemleri gerçekleştiren kişinin başkası olduğunun belirlenmesi durumunda sanığın eylemlere iştirak edip etmediği de değerlendirilerek hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile mahkûmiyet hükmü kurulması;
+2- Kabule göre de;
+a) Her bir mükellefiyet altında fatura düzenleme eyleminin ayrı suçları oluşturduğu, sanığın iki ayrı mükellef adına fatura düzenlediğinin iddia ve kabul edilmesine karşın hangi mükellefiyet için hüküm kurulduğu belirtilmeden tek bir hüküm kurulması,
+b) 5237 sayılı TCK’nın 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ceza miktarı bakımından sanığın kazanılmış hakkının saklı tutulmasına, 21.01.2020 tarihinde oybirliğiyle karar verildi.
