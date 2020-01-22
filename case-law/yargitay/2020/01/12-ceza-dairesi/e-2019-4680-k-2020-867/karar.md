@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2019/4680 E. , 2020/867 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 63. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Olay günü, gündüz vakti sürücü belgesi bulunmayan sanığın sevk ve idaresindeki otomobili ile, yerleşim yeri içerisinde iki yönlü asfalt kaplama yol üzerinde Güney Yan yol istikametinde İstasyon Caddesi istikametine doğru seyri sırasında, sağ tarafından karşıdan karşıya geçmek için demir korkuluklardan geçip yola giren yaya ...’a çarpması ile yayanın hayatını kaybetmesine tali kusurlu olarak sebebiyet verdiği olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin olası kast ya da bilinçli taksir hükümlerinin uygulanması gerektiğine, bilirkişi raporuna, ceza miktarına ve sair nedenlere, sanığın kusur durumuna ilişkin temyiz itirazlarının reddine, ancak;
+TCK'nın 50. maddesinin sanık hakkında uygulanıp uygulanmamasına karar verilirken, sanığın kişiliği, sosyal ve ekonomik durumu, suçun işlenmesindeki özellikler yine TCK'nın 51. maddesinin uygulanıp uygulanmamasına karar verilirken, daha önce kasıtlı bir suçtan dolayı üç aydan fazla hapis cezasına mahkûm edilmemiş olması, suçu işledikten sonra yargılama sürecinde gösterdiği pişmanlık dolayısıyla tekrar suç işlemeyeceği konusunda mahkemede bir kanaatin oluşması gerektiği nazara alınarak, dosyaya yansıyan bilgi ve kanıtlar isabetle değerlendirilip, denetime olanak verecek ve somut gerekçeler de gösterilmek suretiyle takdir hakkının kullanılması gerektiği, dosya içeriğine göre; sabıkası olmayan, TCK'nın 62. maddesi gereğince cezasında indirim yapılan sanık hakkında yetersiz gerekçe ile TCK’nın 50. ve 51. maddesinin uygulanmamasına karar verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Kanunun 8/1. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün isteme aykırı olarak BOZULMASINA; 22.01.2020 tarihinde oybirliğiyle karar verildi.
