@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2019/2372 E. , 2020/639 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasındaki davanın...3. Fikri ve Sınaî Haklar Hukuk Mahkemesi bozmaya uyularak verilen 12/03/2019 tarih ve 2018/410-2019/94 sayılı kararın Yargıtay'ca incelenmesinin davacı vekili tarafından istenilmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava, 6100 sayılı Kanun'un geçici 3/2. maddesi delaletiyle uygulanması gereken HUMK 3156 sayılı Kanun ile değişik 438/1 maddesi hükmü gereğince miktar veya değer söz konusu olmaksızın duruşmalı olarak incelenmesi gereken dava ve işlerin dışında bulunduğundan duruşma isteğinin reddiyle incelemenin dosya üzerinde yapılmasına karar verildikten sonra
+dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin 2008/00321, 2011/05360, 2006/00506, 2002/01457, 2007/01166, 2006/ 04938, 2002 /03886, 2002/00764, 2013/04692, 2005/02730, 2007/01678, 2006/01941, 2007/02549 no'lu tasarımların sahibi olduğunu, davalı şirketin 26/03/2013 tarihinde, 2013/02443 no'lu tasarım başvurusunda bulunduğunu, başvuruya müvekkilinin 2007/01166 sayılı tasarımı karşısında yenilik ve ayırt edicilik niteliklerini taşımadığı gerekçesiyle itiraz edildiğini ancak, itirazın reddedildiğini ileri sürerek TPE YİDK'in 2014/T-120 sayılı kararının iptalini, tescili halinde davalı tasarımının hükümsüzlüğü ile sicilden terkinini talep ve dava etmiştir.
+Davalı ... vekili, Kurum kararının usul ve yasaya uygun olduğunu savunarak davanın reddini istemiştir.
+Davalı şirket vekili, müvekkili başvurusunun yenilik ve ayırt edicilik vasıflarına haiz olduğunu savunarak davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılamaya ve dosya kapsamına göre; davalı tasarımının yenilik ve ayırt ediciliğini ortadan kaldıracak nitelikte deliller bulunmadığı gerekçesiyle bilirkişi raporu kapsamında davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 10,00 TL temyiz ilam harcının temyiz edenden alınmasına, 22/01/2020 tarihinde oybirliğiyle karar verildi.
