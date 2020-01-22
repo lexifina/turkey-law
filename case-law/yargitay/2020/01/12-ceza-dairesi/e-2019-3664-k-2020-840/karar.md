@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2019/3664 E. , 2020/840 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Katılanlar : 1- ..., 2- ...
+Suçlar : Hakaret, verileri hukuka aykırı olarak verme veya ele geçirme
+Suç Tarihleri : 06/03/2016, 11/07/2016
+Hükümler : 1- Sanık hakkında katılanlara yönelik hakaret suçundan açılan davanın CMK’nın 223/7. maddesi gereğince reddine ilişkin İzmir 17. Asliye Ceza Mahkemesinin 02.02.2017 tarihli, 2016/872-2017/34 sayılı hükmüne yönelik istinaf başvurusu üzerine ilk derece mahkemesi hükmünün CMK’nın 280/2. maddesi uyarınca kaldırılarak, şikayet yokluğu nedeniyle
+TCK’nın 73 ve CMK’nın 223/8. maddeleri gereğince düşme
+2- Sanığın katılan ...’ye yönelik özel hayatın gizliliğini ihlal suçundan CMK’nın 223/2-a maddesi gereğince beraatine ilişkin İzmir 17. Asliye Ceza Mahkemesinin 02.02.2017 tarihli, 2016/872-2017/34 sayılı hükmüne yönelik istinaf başvurusu üzerine ilk derece mahkemesi hükmünün CMK’nın 280/2. maddesi uyarınca kaldırılarak, sanık hakkında verileri
+hukuka aykırı olarak verme veya ele geçirme suçundan TCK’nın 136/1,62, 50/1-a, 52. maddeleri gereğince mahkumiyet
+
+Hakaret suçundan sanık hakkındaki davanın reddine ve sanığın özel hayatın gizliliğini ihlal suçundan beraatine ilişkin hükümlere yönelik İzmir Bölge Adliye Mahkemesi 14. Ceza Dairesince yapılan istinaf incelemesi sonucunda verilen 09.07.2018 tarihli, 2017/1090-2018/1657 sayılı “istinaf talebinin kabulüyle ilk derece mahkemesi hükümlerinin kaldırılmasından sonra yeniden kurulan düşme ve mahkumiyet hükümlerine” ilişkin karar, bölge adliye mahkemesi Cumhuriyet savcısı, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yargıtay Kanunu'nun 28 ve Yargıtay İç Yönetmeliği'nin 37. maddeleri gereğince ilk derece ve bölge adliye mahkemelerince verilen kararların temyiz yolu ile incelenmesinde Yargıtay Cumhuriyet Başsavcılığınca o konudaki hukuki görüşün açıklandığı bir tebliğname düzenlenmesi gerekmekte olup, Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğnamede hakaret suçundan sanık hakkındaki davanın reddine ilişkin hükme yönelik İzmir Bölge Adliye Mahkemesi 14. Ceza Dairesince yapılan istinaf incelemesi sonucunda verilen 09.07.2018 tarihli, 2017/1090-2018/1657 sayılı “istinaf talebinin kabulüyle ilk derece mahkemesi hükmünün kaldırılmasından sonra yeniden kurulan düşme hükmüne” ilişkin kararla ilgili katılanlar vekilinin temyizi hakkında görüş belirtilmediği anlaşıldığından; dosyanın incelenerek bu hususta görüş bildirilmek ve düzenlenecek ek tebliğname ile birlikte gönderilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.01.2020 tarihinde oybirliğiyle karar verildi.
