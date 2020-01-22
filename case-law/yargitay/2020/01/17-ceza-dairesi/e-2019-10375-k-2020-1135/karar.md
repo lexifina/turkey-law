@@ -1,0 +1,16 @@
+17. Ceza Dairesi 2019/10375 E. , 2020/1135 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanık hakkında verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+I-Sanık hakkında konut dokunulmazlığının ihlali suçundan kurulan hükme yönelik temyiz talebinin incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre, sanık ... müdafiinin temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usûl ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+II-Sanık hakkında hırsızlık suçundan kurulan hükme yönelik temyiz talebinin incelenmesinde;
+Sanığın, müştekinin zararını soruşturma aşamasında gidermesi sebebiyle, sanık hakkında kurulan hükümde etkin pişmanlık hükümleri uygulanırken uygulama maddesinin 5237 sayılı Kanun'un TCK'nun 168/1 yerine TCK'nun 168/2. maddesi olarak yanlış gösterilmesi mahallinde düzeltilebilir yanlışlık olarak görüldüğünden bozma sebebi yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-Uzun süreli hapis cezası ertelenen sanık hakkında TCK'nun 53/3. maddesi uyarınca 53/1. maddede belirtilen bir kısım hak yoksunluklarına karar verilmesi gerektiği gözetilmeden, kısa süreli hapis cezalarının ertelenmesi halinde uygulama imkanı bulunan 53/4. maddesi uyarınca hak yoksunluklarının uygulanmasına yer olmadığına karar verilmesi,
+2-Yargıtay Ceza Genel Kurulunun 17.11.2015 tarih, 2014/12-388 Esas ve 2015/403 Karar sayılı kararında belirtildiği üzere erteleme kararı ile belirlenecek denetim süresinin kazanılmış hakka konu olamayacağı hususu dikkate alındığında, cezası ertelenen sanık hakkında belirlenen denetim süresinin hükmolunan ceza süresinden az olamayacağının gözetilmemesi suretiyle TCK'nın 51/3. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkrasına ''Uzun süreli hapis cezası ertelenen sanık hakkında, kasten işlemiş olduğu suçtan dolayı hapis cezasına mahkumiyetin kanuni sonucu olan ve TCK'nun 53. maddesinde düzenlenen hak yoksunluklarının, T.C. Anayasa Mahkemesinin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" cümlesinin eklenmesi ve hüküm fıkrasındaki TCK’nun 51/3. maddesi uyarınca belirlenen denetim süresinin “1 yıl 4 ay 20 gün ” olarak değiştirilmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 22.01.2020 tarihinde oy birliğiyle karar verildi.
