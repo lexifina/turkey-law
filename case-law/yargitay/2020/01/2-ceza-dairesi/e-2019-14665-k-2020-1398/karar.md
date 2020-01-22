@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2019/14665 E. , 2020/1398 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+TCK’nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının ve hüküm tarihine kadar yapılan sanık başına düşen yargılama gideri toplamı, CMK'nın 324/4 maddesinde atıfta bulunulan 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutar olan 20 TL'den az olduğu halde yargılama giderlerinin sanık ... ile temyiz dışı sanık ...’den tahsiline karar verilmiş ise de, hüküm kesinleşinceye kadar yapılacak yargılama giderlerinin de toplam yargılama gideri kapsamında olması nedeniyle hükmün kesinleştiği tarihte sanıklardan ayrı ayrı tahsili gereken yargılama giderinin yukarıda açıklanan terkin edilmesi gereken miktardan az olması halinde Devlet Hazinesi üzerinde bırakılmasının infaz aşamasında değerlendirilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1- Tüm dosya içeriğine göre; müştekiye ait motosikletin çalınmasına ilişkin kamera kayıtlarının incelenmesi sonucu kimliği tespit edilip yakalanan sanığın, suça konu motosikleti bıraktığı yeri söyleyerek müştekiye iadesini sağladığı ve hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan hükmün açıklanmasının geri bırakılması kararı verilmiş olan ...’in suça konu motosikleti satın almak üzere anlaşıp teslim aldığını, ancak herhangi bir ödeme yapmadığını beyan ettiğinin anlaşılması karşısında, sanığın elde ettiği bir menfaat bulunmadığından hakkında TCK'nın 168/1. maddesinin uygulanıp uygulanmayacağının değerlendirilmesi gerekirken yazılı şekilde karar verilmesi,
+
+2- 23/10/2014 tarihli CD çözüm ve inceleme tutanağına göre; hırsızlık eyleminin saat 19:47 sıralarında gerçekleştiği, UYAP'tan alınan güneşin doğuş ve batış çizelgesine göre, suç tarihinde gece vaktinin saat 19:39’da başladığı, bu suretle hırsızlık suçunun gece vakti işlendiğinin anlaşılması karşısında; sanık hakkında TCK'nın 143. maddesinin uygulanması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı BOZULMASINA, bozma sonrası kurulacak hükümde CMUK'nin 326/son maddesinin gözetilmesine, 22/01/2020 tarihinde oybirliğiyle karar verildi.
