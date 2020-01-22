@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/1021 E. , 2020/194 K.
+
+"İçtihat Metni"Davacı ... ile davalı ...Konut Yapı Kooperatifi, birleşen 2009/126 Esas sayılı davada davacı ... ile davalı ...Konut Yapı Kooperatifi arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince verilen 04.05.2017 gün ve 2014/337 E.-2017/337 K. sayılı hükmü düzelterek onayan Dairemizin 19.12.2018 gün ve 2018/1782 E.-2018/5159 K. sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezası ile bakiye 20,80 TL red harcının karar düzeltme isteyen asıl ve birleşen dosya davacısına, 384,00 TL para cezası ile bakiye 20,80 TL red harcının karar düzeltme isteyen asıl ve birleşen dosya davalısına yükletilmesine, 22.01.2020 gününde oybirliğiyle karar verildi.
