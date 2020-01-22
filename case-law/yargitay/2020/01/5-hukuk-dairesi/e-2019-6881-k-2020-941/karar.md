@@ -1,0 +1,22 @@
+5. Hukuk Dairesi 2019/6881 E. , 2020/941 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı idare adına tescili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında Daireden çıkan kararı kapsayan 06/03/2019 gün ve 2017/27795 Esas - 2019/3803 Karar sayılı ilama karşı davalılar vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu’nun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı idare adına tescili istemine ilişkin davanın kabulüne dair karar, taraf vekillerinin temyizi üzerine Dairemizce bozulmuş; bu karara karşı, davalılar vekilince karar düzeltme isteminde bulunulmuştur.
+1-Dava konusu taşınmazdan geçirilen kamulaştırma konusu 7.758,50 m²'lik irtifak nedeniyle oluşacak değer düşüklüğü oranı bozma öncesinde %7 olarak tespit edilmiş olup, bu hususun bozma konusu yapılmadığı ve davalılar lehine oluşan usuli kazanılmış hak teşkil ettiği,
+2-Avrupa İnsan Hakları Mahkemesinin 12055/17 numaralı başvuru sonucu verilen 23.10.2018 tarihli kararı ve Anayasa Mahkemesinin 2016/9364 başvuru numaralı, 01.06.2019 gün 30791 sayılı Resmi Gazete'de yayımlanan kararı da göz önüne alınarak davacı idare lehine vekalet ücretine hükmedilmemesi gerektiği,
+Bu defa yapılan incelemede anlaşıldığından;
+Dairemizin 06/03/2019 gün ve 2017/27795 Esas –2019/3803 Karar sayılı bozma ilamının kaldırılmasına karar verildikten sonra yapılan incelemede;
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, taraf vekillerince temyiz edilmiştir.
+Arsa niteliğindeki ... Mahallesi 65 ada 48 parsel sayılı taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde, taşınmaz malın niteliği, tamamının yüzölçümü, geometrik durumu ve irtifak hakkına konu olan bölüm dikkate alınarak değer düşüklüğü oranı belirtilmek suretiyle irtifak hakkı karşılığının tespit edilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1-2942 sayılı Kamulaştırma Kanunu’nun 10. maddesine 6459 sayılı Yasanın 6. maddesi ile eklenen hüküm uyarınca, dava dört ay içerisinde sonuçlandırılamadığından, Anayasa Mahkemesinin 19.12.2013 tarih ve 2013/817 başvuru numaralı 1. bölüm kararı da göz önüne alınarak kamulaştırma bedeline yasal faiz yürütülmesine karar verilmiş ise de; bozma kararı öncesi hükmedilen bedelden acele el koyma bedelinin mahsubuyla bakiye bedele ilk karar tarihine, bozma sonrası fark bedele ise son karar tarihine kadar faiz yürütülmesi gerekirken, bozma kararı sonrası hükmedilen bedelden acele el koyma bedelinin mahsubuyla bakiye bedelin tamamına son karar tarihine kadar faiz işletilmesi doğru olmadığı gibi,
+2-Avrupa İnsan Hakları Mahkemesinin 12055/17 numaralı başvuru sonucu verilen 23.10.2018 tarihli kararı ve Anayasa Mahkemesinin 2016/9364 başvuru numaralı, 01.06.2019 gün 30791 sayılı Resmi Gazete'de yayımlanan kararı da göz önüne alınarak davacı idare lehine vekalet ücretine hükmedilmemesi gerektiğinden,
+Gerekçeli kararın hüküm fıkrasının;
+a- 1 nolu bendindeki (yansıtılmasına) kelimesinden sonra gelen kısmın tümüyle hükümden çıkartılmasına, yerine (bozma kararı öncesi hükmedilen 707.980,00-TL bedelden acele el koyma bedelinin mahsubuyla bakiye 663.731,25-TL bedele 22.10.2012 tarihinden ilk karar tarihi olan 26.04.2013 tarihine, bozma sonrası artan fark bedel 37.441,75-TL‘ye ise 22.10.2012 tarihinden son karar tarihi olan 27.05.2016 tarihine kadar yasal faiz işletilmesine,) cümlesinin yazılmasına,
+b- Vekalet ücretine ilişkin 5 numaralı bendinin hükümden çıkartılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davalıdan peşin alınan karar düzeltme harcının ve taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 22/01/2020 gününde oybirliğiyle karar verildi.
