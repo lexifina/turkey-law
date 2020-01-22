@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/15939 E. , 2020/596 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Suç tarihinde ... sürücü kursu müdürü olan sanığın, hakkındaki beraat hükmü temyize konu olmayan ...'nın ehliyet alabilmesi için Samsun 19 Mayıs İlköğretim Okulundan verilmiş gibi diplomasını kaybedenlere mahsus öğrenim belgesini sahte olarak düzenlemek suretiyle resmi belgede sahtecilik suçunu işlediği iddiasıyla açılan kamu davasında; sanığın, sürücü kursunun müdürü iken diğer sanık ...'nın sürücü belgesi almak için müracaat ettiğini, diploma gerektiğini söyleyince “memleketten isteteceğim” diyerek ayrıldığını, bundan sonra kendisinin de sürücü kursundan istifa ettiğini, suça konu belgeyle ilgisinin bulunmadığını savunması, ...'nın kurs müdürü olan diğer sanığın "sen diğer belgelerini hazırla, gel." dediğini, başka bir şey söylemediğini, belgelerini hazırlayarak kursa katıldığını, sürücü belgesi almak için emniyete gittiğinde suça konu belgeden haberi olduğunu savunması karşısında; suça konu belge nedeniyle menfaat sağlayacak kişinin hakkındaki beraat hükmü temyize konu olmayan ... olduğu, sanığın suça konu belge nedeniyle menfaat temin ettiğine ve suça konu belgeyi düzenlediğine dair mahkumiyetine yeterli ve kesin delil bulunmadığı halde beraati yerine mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 22.01.2020 tarihinde oy birliği ile karar verildi.
