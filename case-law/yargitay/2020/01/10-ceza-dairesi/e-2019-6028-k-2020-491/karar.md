@@ -1,0 +1,9 @@
+10. Ceza Dairesi 2019/6028 E. , 2020/491 K.
+
+"İçtihat Metni"Mahkeme : KAYSERİ 5. Asliye Ceza Mahkemesi
+Suç : Sağlık için tehlikeli madde temin etme
+Hüküm : Beraat (Her iki sanık hakkında)
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Kovuşturma aşamasında 15-18 yaş grubunda olması nedeniyle şikayet ve kamu davasına katılma hakkı kendisine ait olan mağdurun, kovuşturma aşamasında şikayetçi olmadığını bildirdiği anlaşıldığından, hükmü temyiz etme hakkı bulunmayan mağdur vekilinin temyiz isteminin 1412 sayılı CMUK'nın 317. maddesi gereğince isteme aykırı olarak REDDİNE, 22.01.2020 tarihinde oybirliğiyle karar verildi.
