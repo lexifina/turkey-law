@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2019/9598 E. , 2020/940 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı ve pilon yeri bedelinin tespiti ile bu hakkın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Tavzih talebinin reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Talep, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı ve pilon yeri bedelinin tespiti ile bu hakkın davacı idare adına tescili istemine ilişkin olarak açılan davanın kabulüne dair verilen ve kesinleşen hükmün tavzihi istemine ilişkindir.
+Mahkemece, tavzih talebinin reddine karar verilmiş; hüküm, tavzih talebinde bulunan davacı idare vekilince temyiz edilmiştir.
+Dava konusu ... İli, ... İlçesi, ... Köyü 175 parsel sayılı taşınmazın kararın kesinleşmesinden sonra 3402 sayılı Kadastro Kanunu’nun 22/a maddesi gereğince yenileme çalışmaları sonucu yeni tapu kayıtlarının oluşması nedeniyle hükmün infaza elverişli bulunmadığı anlaşılmış olup, kararın infaz edilememesi hali kamu düzenine ilişkin olduğundan hükmün infazı sağlanmalıdır.
+HMK'nun 305.maddesindeki "Hüküm yeterince açık değilse veya icrasında tereddüt uyandırıyor yahut birbirine aykırı fıkralar içeriyorsa, icrası tamamlanıncaya kadar taraflardan her biri hükmün açıklanmasını veya tereddüt ya da aykırılığın giderilmesini isteyebilir." hükmü gözetildiğinde, kararın tavzihi gerekir.
+Açıklanan nedenle; oluşan yeni tapu kayıtları ve kadastro krokileri dosyaya getirtilip fen bilirkişisinden ek rapor alınmak suretiyle hükmün infazının sağlanması için ... 1. Asliye Hukuk Mahkemesi’nin 19.07.2019 tarih ve 2017/331 Esas 2018/197 Karar sayılı tavzih talebinin reddine ilişkin kararın BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 22/01/2020 gününde oybirliğiyle karar verildi.
