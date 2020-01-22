@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2019/14394 E. , 2020/723 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın... Konut Yapı Kooperatifinde sigortalı işçi olarak çalıştığı, görevi gereği üyelerden topladığı aidatları, kooperatif yönetim kurulu başkanı katılan ...'a teslim etmek yada kooperatifin banka hesabına yatırmakla sorumlu olduğu, suç tarihinde sanığın üyelerden toplamış olduğu 39,421 TL tutarındaki aidatı kooperatife teslim etmeyip yedinde alıkoyarak kayıplara karıştığının iddia edildiği olayda; sanık savunması, katılan beyanı, bilirkişi raporu ve dosya kapsamından; sanığın mahkumiyetine yeterli her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilemediği gerekçesiyle verilen beraat hükmünde bir isabetsizlik görülmemiş olup,sanığın katılanın yetkilisi olduğu kooperatifte işçi olarak çalışmış olması nedeniyle; 1163 sayılı yasanın 62/son. Maddesinde: ‘’Yönetim Kurulu üyeleri ve kooperatif memurları, kendi kusurlarından ileri gelen zararlardan sorumludurlar. Bunların suç teşkil eden fiil ve hareketlerinden ve özellikle kooperatifin para ve malları bilanço, tutanak, rapor ve başka evrak, defter ve belgeleri üzerinde işledikleri suçlardan dolayı kamu görevlisi gibi cezalandırılır.’’ hükmünde belirtilen görevlilerden olması karşısında bu hususta görev yönünden bozma isteyen tebliğnamedeki düşünceye iştirak edilmemiştir.
+Yapılan yargılama sonunda, sanığın atılı suçları işlediğine dair mahkumiyetine yeter nitelikte delil elde edilemediği mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin suçun sübut bulduğuna ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükmün ONANMASINA, 22.01.2020 tarihinde oy birliğiyle karar verildi.
