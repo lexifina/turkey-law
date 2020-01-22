@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2019/13204 E. , 2020/839 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Haberleşmenin gizliliğini ihlal
+Karar : Sanığın TCK’nın 132/3, 62/1, 53/1-2-3. maddeleri gereğince 10 ay hapis cezası ile cezalandırılmasına ilişkin Zonguldak 2. Asliye Ceza Mahkemesinin 26.10.2017 tarihli, 2017/198-2017/446 sayılı hükmüne yönelik istinaf başvurusunun esastan reddine dair karara karşı yapılan temyiz isteminin reddine ilişkin ek karar
+
+Haberleşmenin gizliliğini ihlal suçundan sanığın mahkumiyetine ilişkin Zonguldak 2. Asliye Ceza Mahkemesinin 26.10.2017 tarihli, 2017/198 esas, 2017/446 sayılı hükmüne yönelik istinaf başvurusunun esastan reddine dair Ankara Bölge Adliye Mahkemesi 12. Ceza Dairesinin 22.01.2019 tarihli, 2018/7 esas, 2019/181 sayılı kararına karşı yapılan temyiz isteminin reddine ilişkin 09.04.2019 tarihli ek karar, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yargıtay Kanunu'nun 28 ve Yargıtay İç Yönetmeliği'nin 37. maddeleri gereğince ilk derece ve bölge adliye mahkemelerince verilen kararların temyiz yolu ile incelenmesinde Yargıtay Cumhuriyet Başsavcılığınca o konudaki hukuki görüşün açıklandığı bir tebliğname düzenlenmesi gerekmekte olup, Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğnamede Ankara Bölge Adliye Mahkemesi 12. Ceza Dairesinin 09.04.2019 tarihli ve 2019/181 sayılı ek kararına yönelik sanığın temyizi ile ilgili olarak görüş belirtilmediği anlaşıldığından; dosyanın incelenerek bu hususta görüş bildirilmek ve düzenlenecek ek tebliğname ile birlikte gönderilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.01.2020 tarihinde oybirliğiyle karar verildi.
