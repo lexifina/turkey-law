@@ -1,0 +1,21 @@
+5. Hukuk Dairesi 2019/5732 E. , 2020/1037 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı Hazine tescili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında Daireden çıkan kararı kapsayan 04/10/2018 gün ve 2017/12312 Esas - 2018/16425 Karar sayılı ilama karşı davacı idare ile davalılardan ... vd. vekillerince verilen dilekçeler ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+
+- K A R A R –
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu’nun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili istemine ilişkin davanın kabulüne dair verilen hüküm, davacı idare ve bir kısım davalılar vekillerinin temyizi üzerine Dairemizce bozulmuş, bu karara karşı davacı idare ve bir kısım davalılar vekillerince karar düzeltme isteminde bulunulmuştur.
+Dosyada bulunan kanıt ve belgelere, Yargıtay ilamında yazılı gerekçelere göre bir kısım davalılar vekilinin tüm, davacı idare vekilinin aşağıdaki bent kapsamı dışında kalan sair karar düzeltme istekleri HUMK’nun 440.maddesinde yazılı nedenlerden hiç birisine uymadığından yerinde değildir. Ancak;
+Dava konusu taşınmazın kısmen kapama kiraz ve kısmen kapama zeytin niteliğinde olduğunun kabulü durumunda, münavebe ürünlerinden zeytin ve kirazın dekara verim ve brüt gelirinden indirilen üretim masraflarının uygun olduğu,
+Bu kez yapılan incelemede anlaşıldığından;
+Davacı idare vekilinin bu yönlere ilişkin karar düzeltme isteminin kabulü ile Dairemizin 04/10/2019 gün ve 2017/12312 Esas – 2018/16425 Karar sayılı bozma kararının kaldırılmasına karar verildikten sonra yapılan incelemede;
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, davacı idare ve bir kısım davalılar vekillerince temyiz edilmiştir.
+Kısmen sulu kapama zeytinlik, kısmen sulu kiraz bahçesi niteliğindeki ... Köyü 293 parsel sayılı taşınmazın zeminine gelir metoduna göre, değer biçilmesi yöntem itibariyle doğru olduğu gibi, üzerinde bulunan yapıya niteliğine göre değer biçilmesinde de bir isabetsizlik görülmemiştir. Ancak;
+1)Taşınmazın sulu tarım arazisi niteliği, konumu ve yüzölçümü dikkate alındığında değeri belirlenirken kapitalizasyon faiz oranının % 4 uygulanması gerekirken, bu oranın % 5 kabulü ile az bedel tespiti,
+2)Dava konusu taşınmazın konumu ve bilirkişi kurulu raporunda belirtilen özellikleri dikkate alınarak, tespit edilen metrekare birim fiyatına ilave edilecek objektif değer artırıcı unsurun % 250 oranında olacağı gözetilmeden, daha düşük objektif değer artış oranı kabul eden bilirkişi raporuna göre az bedele hükmedilmesi,
+3)Tespit edilen bedelden acele el koyma bedelinin mahsubundan sonra kalan fark bedele dava tarihinden itibaren dört aylık sürenin dolduğu tarihi takip eden 14.09.2013 tarihinden karar tarihine kadar yasal faiz uygulanmasına karar verilmesi gerektiği halde, faiz başlangıç tarihi hüküm fıkrasında açıkça gösterilemeyerek infazda tereddüte yol açılması,
+Doğru olmadığı gibi;
+4)7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince bankaya hak sahibi adına yatırılacak bedel bakımından; 7139 sayılı Kanun ile yapılan değişiklik hükümlerine göre işlem yapılması gerektiğinden,
+Hükmün yukarıda açıklanan gerekçelerle davacı idare ile bir kısım davalılar vekillerince temyiz istemlerinin kabulü ile BOZULMASINA, davacı idare harçtan muaf olduğundan harç alınmamasına, davalılardan ... vd. ile davalılardan ... vd. peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, davalılardan ... vd. peşin alındığından karar düzeltme harcının alınmasına yer olmadığına, H.U.M.K’nun 442. maddesi göz önünde bulundurularak takdiren 450,00-TL. para cezasının davalılardan ... vd. alınarak Maliye Hazinesine gelir kaydedilmesine, 22/01/2020 gününde oybirliğiyle karar verildi.
