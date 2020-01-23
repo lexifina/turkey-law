@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2019/17725 E. , 2020/1570 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece bozma üzerine verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Hükümden önce 05.08.2017 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7035 sayılı Kanun'un 21.maddesi ile 5271 sayılı CMK'nin 291.maddesinin 1.fıkrasında düzenlenen ve Bölge Adliye Mahkemelerinin kararlarına karşı yedi gün olarak öngörülen temyiz süresinin on beş gün olarak değiştirildiği, ancak Bölge Adliye Mahkemelerinin faaliyete geçtiği 20.07.2016 tarihinden önce verilen ve Yargıtay incelemesinden geçen dosyalar hakkında 5320 sayılı Kanun'un 8.maddesi uyarınca hüküm kesinleşinceye kadar 1412 sayılı CMUK'un 305 ilâ 326. maddelerinin uygulanması gerektiği ve aynı Kanun'un 310. maddesi uyarınca da temyiz süresinin bir hafta olduğu gözetilmeden temyiz süresinin 15 gün olduğu belirtilmek sureti ile yanıltıcı ifade kullanılmış olması, Kanun yoluna ilişkin süreler konusunda 1412 sayılı Kanun'da ve 5271 sayılı Kanun'da farklı düzenlemelere yer verilmesi, 7035 sayılı Kanun ile yapılan değişiklikten sonra temyiz süresi konusunda tereddütler oluşması ve ilk derece mahkemelerince yanıltıcı ifadeler kullanılmasının, Yargıtay Ceza Genel Kurulunun 13.10.2015 gün, 2015/11-120 Esas, 2015/313 Karar sayılı ilamında da belirtildiği üzere, avukatlar da dahil olmak üzere başvurucuların Kanun yolunda yanılmalarına sebep olduğu gibi, Anayasa Mahkemesinin 09.06.2016 tarihli (Başvuru numarası:2014/4987) ve 22/09/2016 tarihli (Başvuru numarası:2014/1382) kararlarına göre bu durumun adil yargılanma hakkı kapsamında mahkemeye erişim hakkının ihlali niteliğinde bulunması nedeni ile temyiz taleplerinin süresinde olduğu kabul edilerek yapılan incelemede;
+Hüküm kısmında uygulama maddesinin 5237 sayılı TCK'nin 87/1-son. maddesi yerine, 87/1-d olarak gösterilmesi mahallinde düzeltilebilir yazım hatası kabul edildiğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanıklar müdafii ve katılanın yerinde görülmeyen temyiz sebeplerinin reddiyle hükümlerin ONANMASINA, 23.01.2020 gününde oy birliğiyle karar verildi.
