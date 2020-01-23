@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/43 E. , 2020/729 K.
+
+"İçtihat Metni"Halkı kin ve düşmanlığa alenen tahrik etme suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul 7. Ağır Ceza Mahkemesiyle Gaziantep 8. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine ve iddianamede olayın anlatılış biçimine ve İstanbul 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 8. Ağır Ceza Mahkemesinin 28/11/2019 tarihli ve 2019/176 E. 2019/347 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 23/01/2020 tarihinde oy birliğiyle karar verildi.
