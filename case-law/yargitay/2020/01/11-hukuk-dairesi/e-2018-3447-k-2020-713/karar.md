@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2018/3447 E. , 2020/713 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada...18. Asliye Ticaret Mahkemesince bozmaya uyularak verilen 17/05/2018 tarih ve 2015/387-2018/589 sayılı kararın Yargıtayca duruşmalı olarak incelenmesi davacı vekili tarafından istenmiş olduğu anlaşılmakla, duruşma için belirlenen 21.01.2020 günü tebligata rağmen gelen olmadığı yoklama ile anlaşıldı, duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı nezdinde emtia nakliyat sigorta poliçesi ile sigortalı emtianın nakliye sırasında dorsede çıkan yangında tamamen yandığını, sigortalı dava dışı Degar Elektronik Dan. İç ve Dış Tic. Ltd. Şti. tarafından davalı ... şirketine başvurulmuş ise de zararın karşılanmadığını, davalının başlatılan takibe haksız olarak itiraz ettiğini, müvekkilince alacağın sigortalı şirketten temlik alındığını ileri sürerek, 2.734.266,70 TL borca itirazının iptalini, takibin devamını, dava aleyhine % 20 oranında icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
+Davalı vekili, yangına konu malların poliçedeki mallarla uyuşmadığını, ekonomik değerlerinin olmadığını, çıkar sağlamak amacıyla kötüniyetle yapılan aşkın sigorta sözleşmesinin geçersiz olacağını savunarak, davanın reddini istemiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılama, iddia, savunma ve tüm dosya kapsamına göre, yanan malların fatura ve poliçe ile uyumlu olmadığı, mali değeri bulunmayan üretim sonrası çıkan çöp niteliğindeki kırpıntılar olduğu gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 18,50 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 23/01/2020 tarihinde oybirliğiyle karar verildi.
