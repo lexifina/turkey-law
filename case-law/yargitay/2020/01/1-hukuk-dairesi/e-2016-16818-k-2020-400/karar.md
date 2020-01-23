@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2016/16818 E. , 2020/400 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada;
+Davacı, mirasbırakan ...’un %55 pay sahibi olduğu ... Ticaret ve Sanayi Kollektif Şirketi - ... ve ... adına kayıtlı ... parsel sayılı taşınmazı davalı ikinci eşine satış suretiyle devrettiğini, mirasbırakanın taşınmaz satmaya ihtiyacı olmadığı gibi davalının da alım gücünün bulunmadığını, temlikin mirasçıdan mal kaçırma amaçlı, bedelsiz ve muvazaalı olduğunu ileri sürerek, tapu kaydının iptali ile miras payı oranında adına tesciline karar verilmesini istemiştir.
+Davalı, zamanaşımı ve hak düşürücü süre itirazında bulunup, dava konusu taşınmazı mirasbırakandan değil mirasbırakanın ortağı olduğu şirketten devraldığını, satış işleminin gerçek olduğunu belirterek davanın reddini savunmuştur.
+Mahkemece, iddianın kanıtlanamadığı gerekçesiyle davanın reddine karar verilmiştir.
+Karar, davacı vekili tarafından süresinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 23.01.2020 Perşembe günü için yapılan tebligat üzerine temyiz eden davacı vekili Avukat ... ile temyiz edilen davalı vekili Avukat ... geldiler, duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekillerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Bilahare Tetkik Hakimi ... tarafından düzenlenen rapor okundu, düşüncesi alındı. Dosya incelenerek gereği görüşülüp düşünüldü:
+-KARAR-
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye, delillerin takdirinde bir isabetsizlik bulunmamasına ve özellikle; çekişmeli taşınmaz üçüncü kişi adına kayıtlı iken davalıya temlik edildiği, mirasbırakan tarafından davalıya yapılmış bir temlik bulunmadığından 01.04.1974 tarihli 1/2 sayılı İçtihadı Birleştirme Kararının somut olayda uygulanamayacağı gözetilerek davanın reddedilmiş olması bu gerekçeyle ve sonucu itibariyle doğru olduğuna göre, davacının yerinde bulunmayan temyiz itirazının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 02.01.2020 tarihinde yürürlüğe giren Avukatlık Ücret Tarifesi gereğince gelen temyiz edilen davalı vekili için 2.540.00. TL. duruşma vekâlet ücretinin ve aşağıda yazılı 25.20. TL bakiye onama harcının temyiz edenden alınmasına, 23.01.2020 tarihinde oybirliğiyle karar verildi.
