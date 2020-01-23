@@ -1,0 +1,6 @@
+5. Hukuk Dairesi 2019/7410 E. , 2020/1185 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkin davada, mahkemece, davanın kabulüne dair verilen karar taraf vekillerinin temyizi üzerine dairemizce bozulmuş, bozma sonrasında yapılan yargılama sonunda mahkemece ilk kararda direnilmiş, dava dosyasını inceleyen Hukuk Genel Kurulu'nca 06/11/2018 tarih ve 2017/5-3111 Esas ve 2018/1616 Karar sayılı kararı ile direnme kararının uygun bulunduğuna karar verilerek, hüküm altına alınan miktara yönelik temyiz itrazlarının incelenmesi için dosya Dairemize gönderilmiş, Dairemiz tarafından hüküm 04/04/2019 tarih 2019/1986-6408 sayılı kararla düzeltilerek onanmış, Dairemiz ilamı 12/05/2019 tarihinde davalı idare vekiline tebliğ edilmiştir. Davalı idare vekili 28/05/2019 tarihli dilekçesinde "HGK'nun 06/11/2018 tarih ve 2017/5-3111 Esas ve 2018/1616 Karar sayılı" ilamının kendilerine tebliğ edilmediğini, bu karara karşı karar düzeltme yolu tüketilmeden Dairemizce karar verildiğini belirterek HGK kararına karşı karar düzeltme kapsamında itirazlarını ileri sürdüğünden;
+Dairemizin 04/04/2019 tarih 2019/1986-6408 sayılı düzeltilerek onama ilamının kaldırılmasına, dosyanın gereği için Hukuk Genel Kurulu'na GÖNDERİLMESİNE, 23/01/2020 gününde oybirliğiyle karar verildi.
