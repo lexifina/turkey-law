@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2018/3739 E. , 2020/700 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada... 2. Asliye Hukuk Mahkemesi'nce (Ticaret Mahkemesi Sıfatıyla) verilen 14/01/2016 gün ve 2014/1013-2016/15 sayılı kararı onayan Daire'nin 15/05/2018 gün ve 2016/8082 - 2018/3553 sayılı kararı aleyhinde davalı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin ortağı olduğu davalı şirketin iki ortaklı bir şirket olduğunu, şirketin ticari faaliyette bulunamadığını, kuruluş amacında gerçekten ticari faaliyette bulunma iradesi olmayan sadece kooperatif üyesi olunabilmesi için kurulan şirketin faaliyetlerinin devamı ve amacının gerçekleştirilmesinin mümkün görünmediğini, şirketin borca batık olduğunu ve sermayesini kaybettiğini, sermaye artışı için yapılan toplantıda diğer davalı ortağın ret oyu kullandığını, ortaklar arasında ciddi anlaşmazlıklar bulunduğunu, diğer davalı ortağın şirketle ilgilenmediğini belirterek, davalı şirketin fesih ve tasfiyesine karar verilmesini talep ve dava etmiştir.
+Davalı ... vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, davanın kabulüne dair verilen kararın davalı Şükrü Ünan vekilince temyizi üzerine karar Dairemizce onanmıştır.
+Davalı ... vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı ... vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı ... vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 38,50 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 477,45 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, 23/01/2020 tarihinde oybirliğiyle karar verildi.
