@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/27 E. , 2020/715 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Adana 14. Ağır Ceza Mahkemesiyle Söke 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 14. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Söke 1. Ağır Ceza Mahkemesinin 29/11/2019 gün ve 2019/386 E. 2019/463 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 23/01/2020 tarihinde oybirliğiyle karar verildi.
