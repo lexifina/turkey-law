@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2019/10939 E. , 2020/1243 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık ... hakkında hırsızlık suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+15.04.2015 tarihli hırsızlık müracat ve görgü tespit tutanağı içeriği ve müşteki ...’un hazırlık aşamasındaki beyanlarına göre, sanığın eyleminin kamu malına zarar verme suçunu oluşturma ihtimaline karşılık zamanaşımı süresi içerisinde işlem yapılması olanaklı görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-Sanığın, kamu kurumu niteliğindeki Ankara Üniversitesi Cebeci Tıp Fakültesi Hastanesi içerisindeki gündüz bakımevinden yazıcıyı çalması şeklindeki eylemi nedeniyle, Yargıtay Ceza Genel Kurulu'nun 28/02/2017 tarih, 2016/2-833 Esas ve 2017/115 Karar sayılı ilamında belirtildiği üzere “TCK'nın 142. maddesinin 1. fıkrasının (a) bendinde düzenlenen kamu kurum ve kuruluşlarında veya ibadete ayrılmış yerlerde bulunan ya da kamu yararına veya hizmetine tahsis edilen eşya hakkında ve 2. fıkrasının (h) bendinde düzenlenen herkesin girebileceği bir yerde bırakılmakla birlikte kilitlenmek suretiyle ya da bina veya eklentileri içinde muhafaza altına alınmış olan eşya hakkında olmak üzere hırsızlık suçunun iki farklı nitelikli halini ihlal eden sanığa, suçun daha ağır cezayı içeren nitelikli hali olan TCK'nın 142. maddesinin 2. fıkrasının (h) bendi uyarınca cezalandırılması” gerekmesine rağmen aynı Kanun'un 142/1-a maddesi ile hüküm kurulması suretiyle hakkında eksik ceza tayini,
+2- Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/ 85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararları kapsamında hak yoksunluklarına ilişkin hükümlerin yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...’ın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, aleyhe temyiz bulunmadığından, yeniden hüküm kurulurken, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 326/son maddesi uyarınca sanığın kazanılmış hakkının gözetilmesine, 23.01.2020 tarihinde oy birliğiyle karar verildi.
