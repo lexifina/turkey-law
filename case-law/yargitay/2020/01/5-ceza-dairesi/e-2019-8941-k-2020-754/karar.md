@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/8941 E. , 2020/754 K.
+
+"İçtihat Metni"Başkalarına ait banka hesaplarıyla ilişkilendirilerek sahte banka veya kredi kartı üretme, satma vb. suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Antalya 33. Asliye Ceza Mahkemesiyle Gaziantep 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 33. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 2. Asliye Ceza Mahkemesinin 18/01/2019 gün ve 2018/791 E. 2019/23 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 23/01/2020 tarihinde oy birliğiyle karar verildi.
