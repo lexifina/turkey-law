@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9350 E. , 2020/684 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve iftira suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Afyonkarahisar 3. Asliye Ceza Mahkemesiyle Kütahya 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suların niteliğine, iddianamede olayın anlatılış biçimine ve Kütahya 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Afyonkarahisar 3. Asliye Ceza Mahkemesinin 14/10/2019 gün ve 2019/567 E. 2019/489 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 23/01/2020 tarihinde oybirliğiyle karar verildi.
