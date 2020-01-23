@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/37 E. , 2020/723 K.
+
+"İçtihat Metni"Terör örgütü propagandası yapmak suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Isparta 3. Ağır Ceza Mahkemesiyle Diyarbakır 8. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 8. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Isparta 3. Ağır Ceza Mahkemesinin 01/07/2019 gün ve 2019/173 E. 2019/244 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 23/01/2020 tarihinde oy birliğiyle karar verildi.
