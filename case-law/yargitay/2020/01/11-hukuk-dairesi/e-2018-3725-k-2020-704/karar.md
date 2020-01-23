@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2018/3725 E. , 2020/704 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Antalya 1. Asliye Hukuk Mahkemesi'nce verilen 25/03/2016 gün ve 2014/418 - 2016/110 sayılı kararı bozan Daire'nin 01/03/2018 gün ve 2016/12776 - 2018/1562 sayılı kararı aleyhinde davalılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, davacının tahditli plaka sınıfına giren “M” plakalı minibüs sahibi olduğunu, Antalya Büyükşehir Belediyesi Ulaşım Koordinasyon Kurulu tarafından “M” seri plakalı 14+1 oturma kapasiteli minibüslerin yerine 18+9 yolcu kapasiteli otobüslere geçilme kararı alındığını, bu karar sonrasında davacı tarafından yeni araç alınarak işletilen halk otobüsleri ile aynı anda toplu taşıma hizmeti verilmeye başlandığını, davalı SS 21 Nolu Özel Halk Otobüsleri Kooperatifi üyeleri ile oluşan uyuşmazlıklar neticesinde müvekkilinin de üyesi olduğu Antalya Minibüsçüler Esnaf ve Sanatkarlar Odası ile SS 21 No'lu Özel Halk Otobüsleri Motorlu Taşıyıcılar Kooperatifi arasında protokoller düzenlendiğini, bu protokoller çerçevesinde davacı tarafından 38.100,00 TL bono keşide edilerek verildiğini, ancak protokollere rağmen davalı kooperatif üyeleri tarafından açılan dava sonucunda Koordinasyon Kurulu kararının Antalya 2. İdare Mahkemesi kararıyla iptal edildiğini, davacının senet karşılığında 38.100,00 TL ödemek zorunda kaldığını ileri sürerek; 38.100,00 TL'nin ödeme tarihinden itibaren işleyecek avans faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve dosya kapsamına göre, davanın reddine dair verilen kararın davacı vekilince temyizi üzerine karar Dairemizce bozulmuştur.
+Davalılar vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalılar vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 38,50 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 477,45 TL para cezasının karar düzeltilmesini isteyen davalılardan alınarak Hazine'ye gelir kaydedilmesine, 23/01/2020 tarihinde oybirliğiyle karar verildi.
