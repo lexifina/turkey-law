@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/42 E. , 2020/728 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Ağrı 1. Ağır Ceza Mahkemesiyle Bakırköy 14. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine ve iddianamede olayın anlatılış biçimine ve Ağrı 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 14. Ağır Ceza Mahkemesinin 17/10/2019 tarihli ve 2019/177 E. 2019/460 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 23/01/2020 tarihinde oy birliğiyle karar verildi.
