@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/46 E. , 2020/732 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Gebze 2. Ağır Ceza Mahkemesiyle Niğde 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine ve iddianamede olayın anlatılış biçimine, Kahramanmaraş Ağır Ceza Mahkemelerinin uyuşmazlık tarafı olmayışına ve Niğde 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze 2. Ağır Ceza Mahkemesinin 08/10/2019 tarihli ve 2019/407 E. 2019/269 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 23/01/2020 tarihinde oy birliğiyle karar verildi.
