@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/9339 E. , 2020/673 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Konya 9. Ağır Ceza Mahkemesiyle Gebze 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gebze 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 9. Ağır Ceza Mahkemesinin 19/09/2019 gün ve 2019/345 E. 2019/341 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 23/01/2020 tarihinde oy birliğiyle karar verildi.
