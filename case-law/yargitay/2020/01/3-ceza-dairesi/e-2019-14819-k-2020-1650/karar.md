@@ -1,0 +1,17 @@
+3. Ceza Dairesi 2019/14819 E. , 2020/1650 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜMLER : Mahkumiyetlerine dair
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanıklar Murat ve Cüneyt hakkında kasten yaralama suçundan kurulan mahkumiyet hükümlerine yönelik temyiz nedenlerinin incelenmesinde;
+Haksız tahrik oluşturan eylemin, katılanın sanık ...'e hakaret etmesinden ibaret olması ve katılanın sanıklara yönelik haksız eylemi olmadığı halde, sanıkların cezasında haksız tahrik indirimi uygulanması suretiyle eksik ceza tayin edilmesi, aleyhe temyiz olmadığından ve Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanıkların yerinde görülmeyen temyiz sebeplerinin reddiyle hükümlerin istem gibi ONANMASINA,
+2) Sanık ... hakkında kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik temyiz nedenlerinin incelenmesinde;
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+a) Sanığın adli sicil kaydında yer alan ve tekerrüre esas alınan Çeşme Asliye Ceza Mahkemesinin 22.03.2012 tarih, 2011/106 Esas, 2012/188 Karar sayılı ilamı ile TCK'nin 151/1 maddesi gereğince hükmedilen 3 ay hapis cezasına ilişkin mahkumiyetinin 25.04.2012 tarihinde kesinleştiği, 02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle değişik 5271 sayılı CMK'nin 253. maddesi gereğince uzlaşma hükümleri yeniden düzenlenerek, mala zarar verme suçunun uzlaşma kapsamına alındığı gözetildiğinde; TCK'nin 2. ve 7. maddeleri de gözetilerek, sanık hakkında mala zarar verme suçundan kurulan mahkumiyet hükmüne ilişkin uzlaştırma işlemi yapılıp yapılmadığının mahkemesinden sorularak, sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanıp uygulanmayacağının değerlendirilmesinde zorunluluk bulunması,
+b) Haksız tahrik oluşturan eylemin katılanın sanığa hakaret etmesinden ibaret olduğunun mahkemece kabulü karşısında, 5237 sayılı TCK'nin 3. maddesi gereğince orantılılık ilkesi gözetilerek TCK'nin 29. maddesi gereğince asgari oranda indirim yapılması gerektiği gözetilmeden yazılı şekilde (1/2) oranında indirim yapılması suretiyle eksik ceza tayin edilmesi,
+c) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle, hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, CMUK'un 326/son maddesi gereğince ceza miktarı bakımından sanığın kazanılmış hakkının dikkate alınmasına, 23.01.2020 gününde oy birliğiyle karar verildi.
