@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/31245 E. , 2020/946 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Bedelsiz senedi kullanma
+HÜKÜM : Her iki sanık hakkında beraat
+
+Bedelsiz senedi kullanma suçundan sanıkların beraatine ilişkin hükümler, katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılanın emlakçılık yapan sanıklarla ev satın almak üzere anlaşma yaptığı, bu anlaşmaya istiden sanıkların katılanın borçlu olduğu 10,000 TL bedelli senet aldıkları, katılanın anlaşma konusu evi satın almaktan vazgeçmesine rağmen, üzerinde teminat senedi olduğu konusunda bir açıklama bulunmayan senedin sanıklar tarafından...e devredilerek, katılan aleyhine...30. İcra Müdürlüğü’nde 2013/7032 takip sayılı dosyası icra takibi başlatıldığı, bu şekilde sanıkların bedelsiz senedi kullanma suçunu işledikleri iddia edilen olayda; sanıkların savunmaları, katılan beyanları ve dosya kapsamına göre; ev satışı için teminat olarak suça konu senedin verildiği, satışın evin iskansız olması nedeniyle gerçekleşmediği, sanıklar tarafından edimin yerine getirilmemesi nedeniyle senedin bedelsiz kaldığı bu haliyle sanıkların sübut bulan eyleminin hükümlerden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaştırma işlemleri için yeniden kanuni düzenleme yapılan bedelsiz senedi kullanma suçunu oluşturduğu halde, yazılı şekilde sanıklar hakkında beraat hükümlerinin tesisi,
+Bozmayı gerektirmiş, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 27/01/2020 tarihinde oybirliğiyle karar verildi.
