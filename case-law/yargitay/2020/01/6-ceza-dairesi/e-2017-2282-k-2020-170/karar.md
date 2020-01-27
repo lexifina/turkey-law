@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2017/2282 E. , 2020/170 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten yaralama (yağmadan dönüşen)
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+Turgutlu Ağır Ceza Mahkemesinin 29/09/2016 tarih, 2016/154 Esas - 2016/163 Karar sayılı ilamı ile değişen suç vasfı ile kasten yaralama suçundan verilen mahkumiyet hükmüne karşı, sanık savunmanı ile katılan vekilinin, CMK'nin 272 ve müteakip maddeleri uyarınca, istinaf kanun yoluna başvurması üzerine; İzmir Bölge Adliye Mahkemesi 6.Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 12.12.2016 tarih, 2016/122 Esas ve 2016/110 Karar sayılı "İstinaf başvurusunun esastan reddi'' kararına karşı, sanık savunmanı ile katılan vekili tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçelerinde ileri sürülen hukuka aykırılıklar ile re'sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf başvurusunun esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... savunmanı ile katılan ... vekilinin temyiz itirazlarının CMK'nin 302/1 maddesi gereğince reddiyle, İzmir Bölge Adliye Mahkemesi 6. Ceza Dairesinin 12.12.2016 tarih, 2016/122 Esas, 2016/110 Karar sayılı mahkumiyet hükmünün tebliğnameye uygun olarak ONANMASINA, CMK'nin 7165 sayılı Kanun ile değişik 304. maddesi gereğince, dosyanın Turgutlu Ağır Ceza Mahkemesine; kararın bir örneğinin İzmir Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmesine, 27.01.2020 tarihinde oy birliğiyle karar verildi.
