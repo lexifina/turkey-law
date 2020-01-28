@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/14576 E. , 2020/59 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında,... Köyü çalışma alanında bulunan 105 ada 1 parsel sayılı 2.125,98 metrekare yüzölçümündeki taşınmaz, Asliye Hukuk Mahkemesinde dava konusu olduğu gözden kaçırılarak irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayalı olarak (İbrahim oğlu) ... adına tespit edilmiştir. Davacılar (... mirasçıları) ... ve arkadaşları tarafından, davalılar ... ve diğerleri aleyhine Asliye Hukuk Mahkemesinde açılan tapu iptal ve tescil davası, davaya konu olan parsel hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde, çekişmeli parsel tutanağı davalı hale getirilerek ve aktarılan dava dosyası ile birleştirilerek yapılan yargılama sonunda davanın reddine taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacılar ... ve arkadaşları vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 28.01.2020 gününde oybirliği ile karar verildi.
