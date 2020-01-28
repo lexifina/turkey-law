@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2019/1302 E. , 2020/103 K.
+
+"İçtihat Metni"Davacı ... vekili Av. ... ile davalılar 1-... vekili Av. ... 2- ... arasında görülen dava hakkında Ankara 3. Asliye Ticaret Mahkemesi'nden verilen 2014/1453 esas ve 2015/474 karar sayılı ve 27.05.2015 tarihli hükmün onanmasına ilişkin Dairemizin 2018/3142 esas ve 2018/5667 karar sayılı ve 08.11.2018 tarihli ilamına karşı davalı ... vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği görüşülüp düşünüldü.
+- KARAR -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere ve özellikle temyiz sebebi olarak gösterilmeyen sebeplerin karar düzeltme sebebi olarak gösterilemeyeceğine göre, Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan hallerden hiçbirisine uymayan davalı ... vekilinin karar düzeltme isteminin REDDİNE, 20,80 TL harç ve takdiren 450,00 TL para cezasının karar düzeltme isteyen davalı ...'den alınarak Hazineye gelir kaydedilmesine, 28.01.2020 gününde oybirliğiyle karar verildi.
