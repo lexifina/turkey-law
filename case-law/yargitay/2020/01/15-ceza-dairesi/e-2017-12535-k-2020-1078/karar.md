@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2017/12535 E. , 2020/1078 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık, resim belgede sahtecilik
+HÜKÜM : Tüm sanıkların nitelikli dolandırıcılık suçundan CMK'nın 223/2-a maddesi gereğince beraatlerine, sanıklar ... ve ... resmi belgede sahtecilik suçundan CMK'nın 223/2-e maddesi gereğince beraatlerine
+Nitelikli dolandırıcılığa teşebbüs suçundan tüm sanıkların beraatine, resmi belgede sahtecilik suçundan sanıklar Reşat ve Abdulbaki’nin beraatine ilişkin hükümler, katılan kurum vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanıkların sahte reçete kullanarak katılan kurumun zararına menfaat temin etmek için bu reçeteyi işleme aldıkları, daha sonra işlemden kaldırarak katılan kuruma fatura etmedikleri, bu suretle üzerilerine atılı suçları işlediklerinin iddia edildiği somut olayda; sanıkların savunması, katılan ve tanık anlatımları, bilirkişi raporları ve tüm dosya kapsamından sanıkların üzerine atılı suçların yasal unsurlarının oluşmadığı, mahkumiyetlerine yeter kesin veya inandırıcı delil bulunmadığı gerekçesine dayanan mahkemenin beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan kurum vekilinin eksik incelemeye ve beraat hükümlerinin usul ve yasaya aykırı olduğuna ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 28/01/2020 tarihinde oybirliğiyle karar verildi.
