@@ -1,0 +1,15 @@
+19. Ceza Dairesi 2018/6303 E. , 2020/529 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6831 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Beraat, Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre kanuni olanak bulunmadığından sanık ... müdafiinin duruşmalı inceleme isteğinin 1412 sayılı CMUK'nin 318/1. maddesi uyarınca reddine karar verilerek dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre;
+I-Sanıklar ... ve ... hakkında verilen beraat hükümlerine yönelik yapılan incelemede;
+Eyleme ve yükletilen suça yönelik katılan vekilinin temyiz nedenleri yerinde görülmediğinden tebliğnameye aykırı olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKÜMLERİN ONANMASINA,
+II-Sanık ... hakkında verilen mahkumiyet hükmüne yönelik yapılan incelemede;
+1-28.06.2014 tarihinde yürürlüğe giren 6545 sayılı Kanun'un 81. maddesi ile değişik 5275 sayılı Kanunun 106/3. maddesi uyarınca adli para cezalarının ödenmemesi halinde kamuya yararlı bir işte çalışma kararı verilebileceği de gözetilerek hükümde infaz yetkisini kısıtlayacak şekilde adli para cezasının ödenmemesi halinde kalan kısmın tamamının tahsiline ve ödenmeyen adli para cezasının kamuya yararlı işte çalışmaya çevrilmesine karar verilmesi,
+2-24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı ile 5237 sayılı TCK’nin 53. maddesinin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+Kanuna aykırı ve sanık müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün BOZULMASINA, bu aykırılık yeniden yargılama yapılmasına gerek olmaksızın düzeltilebilir nitelikte olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 322. maddesi uyarınca, hükmün (6-b) bendinde yer alan "... taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edilmesine ve ödenmeyen adli para cezasının kamuya yararlı işte çalışmaya çevrilmesine," ibaresinin çıkartılıp yerine "TCK'nin 52/4. maddesi gereğince taksitlerden birisinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edilebileceğinin ve ödenmeyen adli para cezasının infaz aşamasında Cumhuriyet Başsavcılığı'nca hapis cezasına çevrilebileceğinin ihtarına" ibaresinin yazılması; TCK’nin 53. maddesinin uygulanmasına ilişkin bölümün çıkartılıp yerine ''24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı iptal kararı da gözetilerek, kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak, TCK’nin 53. maddesinin uygulanmasına," ibaresinin yazılması suretiyle başkaca yönleri kanuna uygun bulunan hükmün, tebliğnameye uygun olarak, DÜZELTİLEREK ONANMASINA, 28/01/2020 tarihinde oy birliği ile karar verildi.
