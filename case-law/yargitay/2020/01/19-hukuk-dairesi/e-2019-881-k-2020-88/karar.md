@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2019/881 E. , 2020/88 K.
+
+"İçtihat Metni" Davacı ... İnş. Nak. Tur. Gıda Fırın İşl. San. ve Tic. Ltd. Şti. vekili Av. ... ile davalı ... Alan ... Varlık Yönetim A.Ş. vekili Av. ... ... arasında görülen menfi tespit davası hakkında ... Asliye 2. Hukuk Mahkemesi'nden verilen 2014/535 esas ve 2016/202 karar sayılı 05.04.2016 tarihli hükmün onanmasına ilişkin Dairemizin 2017/5574 esas ve 2018/6579 karar sayılı 13.12.2018 tarihli ilamına karşı davalı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği görüşülüp düşünüldü.
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davalı vekilinin karar düzeltme isteminin REDDİNE, 20,80 -TL harç ve takdiren 450,00-TL. para cezasının karar düzeltme isteyen davalıdan alınarak Hazineye gelir kaydedilmesine, 28.01.2020 gününde oybirliğiyle karar verildi.
