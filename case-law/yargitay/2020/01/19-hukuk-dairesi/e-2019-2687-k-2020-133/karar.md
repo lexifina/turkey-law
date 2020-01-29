@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2019/2687 E. , 2020/133 K.
+
+"İçtihat Metni"Davacı-birleşen dosya davalısı ... Yazılım San. ve Tic. A.Ş. vekili Av. ... ile davalı-birleşen dosya davacısı ... Bilgisayar Sistemleri A.Ş. vekili Av. ... arasında görülen dava hakkında İstanbul Anadolu 6. Asliye Ticaret Mahkemesi'nden verilen 2014/988 esas, 2016/339 karar sayılı ve 20.04.2016 tarihli hükmün bozulmasına ilişkin Dairemizin 2017/2205 esas, 2019/1697 karar sayılı ve 14.03.2019 tarihli ilamına karşı davalı-birleşen dosya davacısı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği görüşülüp düşünüldü.
+- KARAR -
+Karar düzeltme talep edilen dosya incelenmiş olup, dosya gönderme formunun ekinde 1 dosya, 7 klasör ve iki adet icra takip dosyasının gönderildiği belirtilmesine rağmen, dosyanın tamamının çuval olduğu ve çuvalın içinde 4 klasör ve 1 dosyanın bulunduğu, sair klasör, icra takip dosyaları, asıl davanın dava dilekçesi ve ekleri bulunmadığından, eksik dava dilekçesi, icra takip dosyaları ve klasörlerin birlikte gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 29.01.2020 gününde oybirliğiyle karar verildi.
