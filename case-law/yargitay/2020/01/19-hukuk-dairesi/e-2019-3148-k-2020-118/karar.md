@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2019/3148 E. , 2020/118 K.
+
+"İçtihat Metni"Asıl davada davacı, birleşen davada davalı ... Tekstil Konf. Tic. San. Ltd. Şti. vekili Av. ... ile asıl davada davalı, birleşen davada davacı ... vekili Av. ... arasında görülen dava hakkında Bursa 2. Asliye Ticaret Mahkemesi’nden verilen 2014/585 esas 2016/651 karar sayılı ve 09.06.2016 tarihli hükmün onanmasına ilişkin Dairemizin 2017/947 esas 2019/49 karar sayılı ve 14.01.2019 tarihli ilamına karşı asıl davada davalı, birleşen davada davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği görüşülüp düşünüldü.
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440. maddesinde sayılan hallerden hiçbirisine uymayan asıl davada davacı birleşen davada davalı vekilinin karar düzeltme isteminin REDDİNE, 20,80 TL harç ve takdiren 450,00 TL para cezasının karar düzeltme isteyen asıl davada davacı birleşen davada davalıdan alınarak Hazineye gelir kaydedilmesine, 29.01.2020 gününde oybirliğiyle karar verildi.
