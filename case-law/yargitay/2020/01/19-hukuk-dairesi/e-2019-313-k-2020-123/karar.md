@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2019/313 E. , 2020/123 K.
+
+"İçtihat Metni"Davacılar 1-... 2-... vekilleri Av. ... ile davalılar 1- ... Tic. Gıda Tur. Taah. San. A.Ş. 2- ... 3- ... 4- ... vekilleri Av. ... arasında görülen dava hakkında Fethiye 1. Asliye Hukuk Mahkemesi’nden (Tic. Mah. Sıf.) verilen 2015/547 esas, 2015/648 karar sayılı ve 13.11.2015 tarihli hükmün onanmasına ilişkin Dairemizin 2017/2093 esas, 2018/5373 karar sayılı ve 31.10.2018 tarihli ilamına karşı taraf vekillerince süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği görüşülüp düşünüldü.
+- KARAR -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan hallerden hiçbirisine uymayan taraf vekillerinin karar düzeltme istemlerinin REDDİNE, 38,50'şer TL harç ve takdiren 450,00'şer TL para cezalarının karar düzeltme isteyen taraflardan alınarak Hazineye gelir kaydedilmesine, 29.01.2020 gününde oybirliğiyle karar verildi.
