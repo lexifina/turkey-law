@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2017/3610 E. , 2020/235 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+Ankara 11. Ağır Ceza Mahkemesinin 2016/236 Esas, 2017/31 Karar sayılı ilamı ile nitelikli yağma suçundan verilen mahkumiyet ve beraat hükümlerine karşı, sanık ... ve savunmanı ile katılan ... savunmanının CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Ankara Bölge Adliye Mahkemesi 15. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 09.05.2017 gün, 2017/1052 Esas, 2017/949 Karar sayılı "Esastan red" kararına karşı, katılan vekili tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre, sanık ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf başvurusunun esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, katılan ... savunmanının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, Ankara Bölge Adliye Mahkemesi 15. Ceza Dairesi'nin 09.05.2017 gün, 2017/1052 Esas. 2017/949 Karar sayılı "İstinaf Başvurusunun Esastan Reddi” hükmünün tebliğnameye uygun olarak ONANMASINA, CMK'nin 7165 sayılı Kanun ile değişik 304. maddesi gereğince, dosyanın Ankara 11. Ağır Ceza Mahkemesi’ne; kararın bir örneğinin Ankara Bölge Adliye Mahkemesi 15. Ceza Dairesine gönderilmesine, 29.01.2020 tarihinde oy birliğiyle karar verildi.
