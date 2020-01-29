@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2018/2853 E. , 2020/751 K.
+
+"İçtihat Metni"MAHKEMESİ : FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 1. Fikrî ve Sınaî Haklar Hukuk Mahkemesi'nce verilen 23/02/2016 gün ve 2014/270 - 2016/28 sayılı kararı onayan Daire'nin 19/03/2018 gün ve 2016/9434 - 2018/2090 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin sinema sektöründe 59 yıldan beri bir çok filmde yönetmen, senaryo yazarı, diyalog yazarı olarak emek verdiğini, bu filmlerin büyük ilgi gördüğünü ve halen izlenmeye devam ettiğini, davalıya ait çeşitli kanallarda 03 Ocak 2006- 20 Ekim 2012 tarihleri arasında 656 defa gösterilen Türk filmlerinin diyalog ve senaryo yazarı olarak, Anayasa Mahkemesinin kararı ve FSEK anlamında eser sahibi olan müvekkiline bu gösterimler karşılığı davalı şirket tarafından herhangi bir gösterim ve telif ücreti ödenmediğini,bu ücretin tahsili için yapılan icra takibine davalının haksız olarak itiraz ettiğini ileri sürerek, itirazın iptali ile alacağın %20'sinden aşağı olmak üzere icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
+Davalı davanın reddini savunmuştur.
+Mahkemece iddia, savunma ve tüm dosya kapsamına göre davanın reddine dair verilen karar davacı vekilinin temyizi üzerine Dairemizce onanmıştır.
+Davacı vekili bu kez karar düzeltme talebinde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 38,50 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 477,45 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine'ye gelir kaydedilmesine, 29/01/2020 tarihinde oybirliğiyle karar verildi.
