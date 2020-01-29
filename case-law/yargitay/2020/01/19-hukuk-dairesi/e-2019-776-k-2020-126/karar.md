@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2019/776 E. , 2020/126 K.
+
+"İçtihat Metni"Davacı ...Ş. vekili Av. ... ile davalılar 1-... Akaryakıt Otom. Oto Alım Satım Nakl. San. ve Tic. Ltd. Şti. 2- ... vekili Av. ... arasında görülen dava hakkında İstanbul 5. Asliye Ticaret Mahkemesinden verilen 2014/837 esas ve 2015/113 karar sayılı ve 03/03/2015 tarihli hükmün onanmasına ilişkin Dairemizin 2018/1175 esas ve 2018/5942 karar sayılı ve 20/11/2018 tarihli ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği görüşülüp düşünüldü.
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanunu'nun 440.maddesinde sayılan hallerden hiçbirisine uymayan davacı vekilinin karar düzeltme isteminin REDDİNE, 20,80 -TL harç ve takdiren 450,00-TL. para cezasının karar düzeltme isteyen davacıdan alınarak Hazineye gelir kaydedilmesine, 29.01.2020 gününde oybirliğiyle karar verildi.
