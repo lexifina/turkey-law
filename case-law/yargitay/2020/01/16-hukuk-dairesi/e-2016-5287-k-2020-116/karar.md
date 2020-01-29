@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/5287 E. , 2020/116 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Çekişmeli 110 ada 14 ve 28 parsel sayılı taşınmazların tespit maliki ... oğlu ...’nın veraset ilamının ya da kapalı kayıt kalmayacak ve birbirini takip eder şekilde tüm mirasçılarını gösterir aile nüfus kayıt tablosunun Nüfus Müdürlüğünden getirtilerek dosyasına konulması,
+2- Dosya arasında gerekçeli kararın ..., ..., mirasçısısı ... mirasçısı ..., ...mirasçısı... ve ...’ya tebliğ edildiğine dair bir bilgi ve belge bulunmamaktadır. Gerekçeli karar adı geçenlere tebliğ edilmişse buna ilişkin tebliğ belgesinin dosyaya eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması; tebliğ edilmemişse gerekçeli kararın, adı geçene 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi,
+3- Tebligat Kanunu'na göre tebligat evrakı üzerinde tebliğ memurunun ad, soyad ve kaşesinin bulunması zorunludur. Davalılar ... mirasçıları ... ve ... mirasçısı ...'ya gerekçeli kararın tebliğine ilişkin tebligat evraklarında dağıtıcı ad, soyad ve kaşesi bulunmamakta olup, bu nedenle adı geçenlere yapılan gerekçeli karar tebliği usulüne uygun değildir. Bu itibarla, gerekçeli kararın adı geçen davalılara 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 29.01.2020 gününde oybirliğiyle karar verildi.
