@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2019/3485 E. , 2020/136 K.
+
+"İçtihat Metni"Davacı ... vekili Av. ... ile davalı ... vekili Av. ... arasında görülen dava hakkında İstanbul 5. Asliye Ticaret Mahkemesi'nden verilen 2015/145 esas, 2016/649 karar sayılı ve 14.07.2016 tarihli müdahale talep eden ...’in temyiz talebinin reddine yönelik ek kararın kaldırılarak, müdahale talep eden ...’in temyiz talebinin reddine ilişkin Dairemizin 2017/2658 esas, 2019/1252 karar sayılı ve 28.02.2019 tarihli ilamına karşı müdahale talep eden ... tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği görüşülüp düşünüldü.
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanunu'nun 440.maddesinde sayılan hallerden hiçbirisine uymayan müdahale talep eden ... vekilinin karar düzeltme isteminin REDDİNE, 20,80 -TL harç ve takdiren 450,00 TL. para cezasının karar düzeltme isteyen, müdahale talep eden ...'den alınarak Hazineye gelir kaydedilmesine, 29.01.2020 gününde oybirliğiyle karar verildi.
