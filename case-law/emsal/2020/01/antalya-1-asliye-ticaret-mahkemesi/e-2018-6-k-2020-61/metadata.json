@@ -1,0 +1,14 @@
+{
+  "court": "Antalya 1. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Antalya 1. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/6",
+  "karar_no": "2020/61",
+  "decision_date": "2020-01-29",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1064235400",
+  "source_id": "1064235400",
+  "source_sha256": "58a3ff0c032a0e3398f7594d9ef875e1ef0250646e17277d07f8f6579804f82c",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1064235400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
