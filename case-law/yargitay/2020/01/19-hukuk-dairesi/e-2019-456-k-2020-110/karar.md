@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2019/456 E. , 2020/110 K.
+
+"İçtihat Metni"Davacı - karşı davalı ... vekili Av. ... ile davalı - karşı davacı ... Turz. Pet. Ür Gıda Mad. Orm. Ür. Nak. San. Tic. Ltd. Şti. vekili Av. ... arasında görülen davalar hakkında Bolu 1. Asliye Hukuk Mahkemesi’nden verilen 2014/379 esas ve 2016/175 karar sayılı ve 10.03.2016 tarihli hükmün onanmasına ilişkin Dairemizin 2017/70 esas ve 2018/5886 karar sayılı ve 19.11.2018 tarihli ilamına karşı davacı-karşı davalı vekilince süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği görüşülüp düşünüldü.
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davacı - karşı davalı vekilinin karar düzeltme isteminin REDDİNE, 20,80 -TL harç ve takdiren 450,00-TL. para cezasının karar düzeltme isteyen davacı - karşı davalıdan alınarak Hazineye gelir kaydedilmesine, 29.01.2020 gününde oybirliğiyle karar verildi.
