@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2019/1833 E. , 2020/158 K.
+
+"İçtihat Metni"Davacı ... Sportif Denizcilik Tur. Su Ürün. İth. İhr. Pet. Ürün. İnş. ve Tic. A.Ş. vekili Av. ... ile davalılar 1- ... 2- ... 3- ... 4- ... Yatçılık ve Tur. Hiz. A.Ş. 5- ... vekili Av. ... arasında görülen dava hakkında İstanbul 10.Asliye Ticaret Mahkemesinden verilen 2015/698 esas ve 2017/205 karar sayılı ve 22.02.2017 tarihli hükmün onanmasına ilişkin Dairemizin 2017/3283 esas ve 2019/1579 karar sayılı ve 12.03.2019 tarihli ilamına karşı davalılar vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği görüşülüp düşünüldü.
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davalılar vekilinin karar düzeltme isteminin REDDİNE, 20,80 -TL harç ve takdiren 450,00-TL. para cezasının karar düzeltme isteyen davalılardan alınarak Hazineye gelir kaydedilmesine, 30.01.2020 gününde oybirliğiyle karar verildi.
