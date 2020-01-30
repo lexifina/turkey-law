@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2019/2272 E. , 2020/247 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli yağma
+HÜKÜM : İstinaf başvurusunun esastan reddi
+
+Erzurum 1. Ağır Ceza Mahkemesinin 21/02/2019 tarih ve 2018/677 Esas- 2019/103 Karar sayılı ilamı ile nitelikli yağma suçundan verilen mahkumiyet hükmüne karşı, sanıklar ... ve ... savunmanı ile sanık ... savunmanının, CMK 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Erzurum Bölge Adliye Mahkemesi 4. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 02/05/2019 gün ve 2019/1695 Esas, 2019/1036 Karar sayılı "Esastan red" kararına karşı, sanıklar savunmanlarınca usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+1-) Sanıklar ... ve ... hakkında nitelikli yağma suçundan kurulan mahkumiyet hükmünün incelenmesinde;
+Sanıklar ... ve ... savunmanının hükmü 27/05/2019 tarihli dilekçesi ile temyiz ettiği, ancak 06/09/2019 günlü dilekçesiyle temyizden feragat ettiği anlaşıldığından, dosyanın bu sanıklar yönünden incelenmeksizin mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına İADESİNE,
+II) Sanık ... hakkında nitelikli yağma suçundan kurulan mahkumiyet hükmünün incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... savunmanının temyiz itirazlarının CMK'nin 302/1 maddesi gereğince reddiyle, Erzurum Bölge Adliye Mahkemesi 4. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 02/05/2019 gün ve 2019/1695 Esas, 2019/1036 Karar sayılı "Esastan red" hükmünün tebliğnameye uygun olarak ONANMASINA, CMK'nin 7165 sayılı Kanun ile değişik 304. maddesi gereğince, dosyanın Erzurum 1. Ağır Ceza Mahkemesine; kararın bir örneğinin Erzurum Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmesine 30/01/2020 tarihinde oy birliğiyle karar verildi.
