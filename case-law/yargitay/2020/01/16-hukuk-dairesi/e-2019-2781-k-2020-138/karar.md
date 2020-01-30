@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2019/2781 E. , 2020/138 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Dosyada, Mahkemece lehlerine hüküm kurulan ... ve ... tarafından davaya müdahale harcının yatırıldığına dair bilgi ve belge bulunmamaktadır. Adı geçenler tarafından müdahale harcı yatırılmışsa buna ilişkin sayman alındı belgesinin dosya içerisine konulması veya kayıtlara dayanılarak durumun belgelendirilmesi, müdahale harcı yatırılmamışsa adı geçenlere eksik olan müdahale harcının yatırılması hususunda yasal ihtaratları içeren kesin süre verilmek suretiyle muhtıra çıkartılarak harç eksikliğinin giderilmesinin sağlanması,
+2- Dosya arasında gerekçeli kararın davacı ... mirasçıları ..., ... ve ..., dahili davalılar ..., ..., ..., ..., ..., ... ve ..., asli müdahiller ... ve ...’a tebliğine ilişkin tebligat belgesine rastlanmamıştır. Gerekçeli karar adı geçenlere (ölmüş iseler mirasçılarına) tebliğ edilmişse buna ilişkin tebliğ belgesinin eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması; tebliğ edilmemiş ise, kararın adı geçenlere 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi; temyiz süresi geçtikten sonra, inceleme yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 30.01.2020 gününde oybirliğiyle karar verildi.
