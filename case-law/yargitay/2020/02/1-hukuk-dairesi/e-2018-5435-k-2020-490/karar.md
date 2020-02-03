@@ -1,0 +1,11 @@
+1. Hukuk Dairesi 2018/5435 E. , 2020/490 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasındaki davadan dolayı ....Asliye Hukuk Mahkemesinden verilen 07.05.2015 gün ve 2015/21- Esas 2015/241 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından yasal süre içerisinde duruşma istekli temyiz edilmiş olup, duruşma isteğinin değerden reddine karar verilmekle, dosya tetkik olunarak gereği düşünüldü.
+
+-KARAR-
+
+Temyiz incelemesine esas olmak üzere;
+Dairenin 28.06.2018 tarih 2015/13675 Esas 2018/11585 Karar sayılı geri çevirme kararı ile ...1. Asliye Hukuk Mahkemesinin 2009/155 Esas 2012/926 Karar sayılı dosyası ve bu dosya ile birleştirilen aynı mahkemenin 2011/198 Esas 2011/1111 Karar sayılı dosyasının mahkemesinden temini ile gönderilmesinin istenildiği, ...1. Asliye Hukuk Mahkemesinin 2009/155 Esas sayılı dosyası üzerinden eldeki dosyaya yazılan 17.10.2018 tarihli müzekkere cevabında , ...1. Asliye Hukuk Mahkemesinin 2009/155 Esas 2012/926 karar Sayılı dosyasının ek kararın temyizi üzerine Yargıtay incelemesine gönderildiğinin ve henüz dönmediğinin bildirilmesi üzerine eldeki dosyanın 20.11.2018 tarihli Yargıtaya Dosya Gönderme Kontrol Formu ile Dairemize gönderildiği, Dairenin bu kez 09.01.2020 tarihli dosya eksiklik talep yazısıyla, ...1. Asliye Hukuk Mahkemesinin 2009/155 Esas 2012/926 Karar sayılı dosyasının kül halinde okunaklı bir şekilde uyap ortamından gönderilmesinin istenildiği, mahkemece istenilen dosyanın uyap ortamından gönderildiği fakat ...1. Asliye Hukuk Mahkemesinin 2009/155 Esas 2012/926 Karar sayılı dosyası ile birleştirilen ...1. Asliye Hukuk Mahkemesinin 2011/198 Esas 2011/1111 Karar sayılı dosyasının gönderilmediği anlaşılmış olup; yeniden yazışmaya mahal verilmeyerek ...1. Asliye Hukuk Mahkemesinin 2009/155 Esas 2012/926 Karar sayılı dosyası ile bu dosyayla birleştirilen ...1. Asliye Hukuk Mahkemesinin 2011/198 Esas 2011/1111 Karar sayılı dosyasının mahkemesinden temin edilerek kül halinde fiziken gönderilmesi, değinilen eksikliğin yerine getirilip getirilmediğinin mahkeme hakimince denetlendikten sonra gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 03.02.2020 tarihinde oybirliğiyle karar verildi.
