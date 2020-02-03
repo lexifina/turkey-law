@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2018/4071 E. , 2020/343 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+Taraflar arasındaki tahkim davası hakkında Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından verilen karara karşı davalı vekilinin istinaf başvurusunun reddine dair hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacı (başvuran) vekili; 17.01.2015 tarihinde, davalıya zorunlu mali mesuliyet sigortalı aracın yaya müvekkiline çarpması sonucu müvekkilinin %18 oranında malul kaldığını belirterek fazlaya dair hakları saklı kalmak kaydıyla 5.000,00 TL maddi tazminatın kaza tarihinden işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş, 30.05.2016 tarihinde talebini 83.597,44 TL'ye artırmıştır.
+Davalı vekili, davanın reddini savunmuştur.
+Uyuşmazlık Hakem Heyeti tarafından, iddia, savunma, yapılan yargılama ve toplanan delillere göre; davacının başvurusunun kabulü ile, 83.597,44 TL tazminatın 22.10.2015 tarihinden işleyecek avans faiziyle birlikte davalıdan tahsiline dair verilen karara, davalı vekili İtiraz Hakem Heyeti nezdinde itiraz etmiştir. İtiraz Hakem Heyeti tarafından, itirazın reddine karar verilmiş; bu karara karşı, davalı vekili tarafından istinaf kanun yoluna başvurulmuştur.
+Davalı vekilinin İtiraz Hakem Heyeti kararına yönelik istinaf kanun yoluna başvurması üzerine İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesince başvurunun HMK'nın 353/1-b/1 maddesi gereğince reddine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Davalı vekili tarafından yapılan istinaf başvurusu üzerine HMK'nın 355 vd. maddeleri kapsamında yöntemince yapılan inceleme sonucunda Bölge Adliye Mahkemesince esastan verilen nihai kararda, dosya kapsamına göre saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kurallarına aykırı bir yön olmadığı gibi, HMK'nın 371. maddesinin uygulanmasını gerektirici nedenlerin de bulunmamasına göre, davalı vekilinin temyiz itirazlarının reddiyle usul ve yasaya uygun Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının Ticaret Mahkemesi’ne, Dairemiz karar örneğinin ise Bölge Adliye Mahkemesine gönderilmesine ve aşağıda dökümü yazılı 18,50 TL kalan onama harcının temyiz eden davalıdan alınmasına 03/02/2020 gününde oybirliğiyle karar verildi.
