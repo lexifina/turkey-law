@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/1939 E. , 2020/259 K.
+
+"İçtihat Metni"Davacı ... Plastik San. Tic. A.Ş. ile davalı ... ve Dolum Tesisleri San. ve Tic. A.Ş., birleşen 2013/496 Esas sayılı davada davacı ... Paketleme ve Dolum Tesisleri San. ve Tic. A.Ş. ile davalı ... Plastik San. Tic. A.Ş. arasındaki davadan dolayı ... 1. Asliye Ticaret Mahkemesince verilen 17.01.2018 gün ve 2017/674 E.-2018/59 K. sayılı hükmü onayan Dairemizin 23.01.2019 gün ve 2018/3402 E.-2019/335 K. sayılı ilamı aleyhinde davalı-birleşen dosya davacısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezası ile bakiye 20,80 TL red harcının karar düzeltme isteyen davalı-birleşen dosya davacısına yükletilmesine, 03.02.2020 gününde oybirliğiyle karar verildi.
