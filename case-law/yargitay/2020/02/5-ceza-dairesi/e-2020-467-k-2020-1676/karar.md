@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/467 E. , 2020/1676 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık suçundan sanık Nuri Didikoğlu hakkında yapılan yargılama sırasında; Gebze 1. Ağır Ceza Mahkemesiyle Kayseri 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Yargıtay C.Başsavcılığından gelen 10/01/2020 gün 5-2020/1626 sayılı tebliğnamede Gebze 1. Ağır Ceza Mahkemesinin 2019/533 Esas sayılı dosyası ile Kayseri 1. Ağır Ceza Mahkemesinin dosyası arasındaki yargı yeri belirleme uyuşmazlığı konusunda sanık Nuri Didikoğlu hakkında tebliğname düzenlendiği, UYAP'daki dosyada ise Gebze 1. Ağır Ceza Mahkemesinin 2019/553 Esas sayılı dosyasının yetkisizlik kararı ile Balıkesir Ağır Ceza Mahkemesine gönderildiği, Balıkesir Ağır Ceza Mahkemesince verilmiş bir karşı yetkisizlik kararı bulunmadığı ve sanıkların ..., ... ve ... olduğu, bu haliyle tebliğnamenin UYAP kayıtları fiziki dosyaya uygun olarak düzenlenmesi gerektiği anlaşılmakla, açıklanan noksanlığın giderilip ek tebliğname düzenlenmek üzere, incelenmeyen dosyanın Yargıtay C.Başsavcılığına TEVDİNE 03/02/2020 tarihinde oy birliğiyle karar verildi.
