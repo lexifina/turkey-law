@@ -1,0 +1,8 @@
+17. Ceza Dairesi 2019/13900 E. , 2020/1429 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf isteminin esastan reddi
+
+Van 3. Asliye Ceza Mahkemesinin 2018/275 Esas ve 2018/994 Karar sayılı ilamı ile hırsızlık, iş yeri dokunulmazlığının ihlali ve mala zarar verme suçlarından verilen mahkumiyet hükümlerine karşı, sanık ve müdafiinin CMK'nın 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Erzurum Bölge Adliye Mahkemesi 4. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 25.01.2019 gün, 2019/287 Esas ve 2019/106 Karar sayılı "Esastan Red" kararına karşı, sanık müdafii tarafından usulüne uygun olarak açılan temyiz davası incelenip görüşüldü:
+Temyiz dışı sanık ...’a Erzurum Bölge Adliye Mahkemesi 4. Ceza Dairesinin 25.01.2019 tarih, 2019/287 Esas ve 2019/106 Karar sayılı ilamın 25.03.2019 tarihinde tebliğinde, 5271 sayılı CMK'nun 35/3. maddesine uygun şekilde kararın okunup anlatıldığına dair tebligat evrakının bulunmadığı, sadece okumak almak suretiyle tebliğ edildiğine dair evrakın bulunduğunun anlaşılması karşısında; sanık ...’a hükmü temyiz etme yetkisi olduğu, nereye, nasıl ve ne şekilde başvurabileceği ve temyiz süresi de gösterilmek suretiyle açıklamalı davetiyeyle cezaevinde ise CMK'nun 35/3. fıkrası gereğince "Okunup anlatılarak" usulüne uygun tebliği ile bunu gösterir belgeler ve sunması halinde temyiz dilekçesi ve bu konuda düzenlenecek olan ek tebliğname de eklendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 03.02.2020 tarihinde oy birliğiyle karar verildi.
