@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2019/10106 E. , 2020/710 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1- Sanığın, katılanın vefat eden babası Şükrü Tütüncüler’in kendisine borca binaen vermiş olduğu 15.000 TL bedelli bononun rakam ve yazıyla değer gösteren kısmına '1' ve 'yüz' ibarelerini ilave edip 115.000 TL bedelli bono haline getirmek ve Şükrü adına sahte imza atmak suretiyle resmi belgede sahtecilik suçunu işlediği iddia ve kabul edilen olayda, sanığın suçlamaları kabul etmeyerek, Şükrü ile aralarında alacak verecek meselesi olduğunu, bononun üzerine Şükrü'nün bilgi ve rızası ile ekleme yapıldığını ve Şükrü’nün imzalayıp kendisine geri verdiğini beyan ettiği, sanığın başlatmış olduğu icra takibine Şükrü Tütüncüler’in imzaya itiraz ettiği ve dava süreci içerisinde Şükrü ile sanığın aralarında protokol anlaşması yapmaları nedeniyle Şükrü’nün bu davadan feragat ettiği, aralarında 45.000 TL bedel ile anlaştıklarına ilişkin protokol evrakının ve iki adet 20.000 TL’lik bononun dosyaya sunulmuş olduğu, dosya kapsamında bulunan protokolde Şükrü Tütüncüler adına atılı imza ile suça konu senet üzerinde bulunan imzanın farklı olduğunun anlaşıldığı, her iki belgedeki imzaların farklı olması, gerekçeli kararda Şükrü adına atılan imzanın sahteciliğinden bahsedilmediğinin anlaşılması karşısında; bu belgelerin sanığın savunmaları ile birlikte değerlendirilerek sanığın savunmalarına itibar edilip edilmeyeceğinin tartışılması, itibar edilmemesi halinde sanık hakkında TCK'nin 211. maddesinin uygulanıp uygulanmayacağının tartışılması gerektiğinin gözetilmemesi,
+2- Kabule göre de;
+a) Suç tarihinin, bononun icra takibine konulduğu 07.12.2010 olması gerekirken gerekçeli karar başlığında 14.01.2007 olarak yazılması, yasaya aykırı,
+b) 5237 sayılı TCK'nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 03.02.2020 tarihinde oy birliği ile karar verildi.
