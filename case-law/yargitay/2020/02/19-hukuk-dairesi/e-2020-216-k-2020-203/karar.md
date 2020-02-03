@@ -1,0 +1,6 @@
+19. Hukuk Dairesi 2020/216 E. , 2020/203 K.
+
+"İçtihat Metni"
+Davacı Müflis ... Matbaacılık Reklam Hiz. ve Otomotiv San. Tic. Ltd. Şti. vekili Av. ... ile davalılar 1-Reproset Matbaa Mak. ve Malz. Tic. ve San. A.Ş. vekili Av. ... 2-... ve asli müdahil ... Kiralama A.Ş. vekili Av. Dr. ... ile davalılar 1-Müflis ... Matbaacılık Reklam Hiz. ve Otomotiv San. Tic. Ltd. Şti. vekili Av. ... 2-Reproset Matbaa Mak. ve Malz. Tic. ve San. A.Ş. vekili Av. ... 3-... vekili Av. Dr. ... arasındaki alacak davası hakkında İstanbul 8. Asliye Ticaret Mahkemesi'nden verilen 2016/755 esas, 2019/404 karar sayılı ve 09.05.2019 tarihli hükmün davalılar 1-Reproset Matbaa Mak. ve Malz. Tic. ve San. A.Ş. vekili ile 2-Agfa Graphics N.V vekilince temyizi üzerine dosya incelendi, gereği görüşülüp düşünüldü.
+- KARAR -
+Kararı temyiz eden davalı ... Matbaa Mak. ve Malz. Tic. ve San. A.Ş. vekilinin temyiz dilekçesinin asli müdahil ... Finansal Kiralama A.Ş. vekiline tebliğ edilmediği anlaşıldığından, davalı ... Matbaa Mak. ve Malz. Tic. ve San. A.Ş. vekili tarafından sunulan temyiz dilekçesinin asli müdahil ... Finansal Kiralama A.Ş. vekiline tebliği ile eksiklik tamamlandıktan sonra dosyanın yeniden Dairemize gönderilmek üzere yerel mahkemesine GERİ ÇEVRİLMESİNE, 03.02.2020 gününde oybirliğiyle karar verildi.
