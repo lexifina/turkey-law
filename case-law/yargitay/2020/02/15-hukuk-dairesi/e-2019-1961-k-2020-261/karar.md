@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/1961 E. , 2020/261 K.
+
+"İçtihat Metni"Davacı ... Mak. İth. İhr. San. Tic. Ltd. ile davalı ... (... Bölge Başkanlığı'na İzafeten), birleşen 2014/159 Esas sayılı davada davacı ... (... Bölge Başkanlığı'na İzafeten) ile davalı ... Mak. İth. İhr. San. Tic. Ltd. arasındaki davadan dolayı ... 4. Asliye Hukuk Hakimliğince verilen 01.10.2015 gün ve 2014/110 E.-2015/236 K. sayılı hükmü bozan Dairemizin 09.01.2019 gün ve 2018/5160 E.-2019/94 K. sayılı ilamı aleyhinde davacı-birleşen dosya davalısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezası ile bakiye 20,80 TL red harcının karar düzeltme isteyen davacı-birleşen dosya davalısına yükletilmesine, 03.02.2020 gününde oybirliğiyle karar verildi.
