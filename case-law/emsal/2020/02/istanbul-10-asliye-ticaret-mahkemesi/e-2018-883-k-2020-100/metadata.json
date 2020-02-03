@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 10. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 10. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/883",
+  "karar_no": "2020/100",
+  "decision_date": "2020-02-03",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=574610300",
+  "source_id": "574610300",
+  "source_sha256": "e030da455e83bf35991b10fabbd6f10709afc69e66cf4458388201fca3a553c1",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:574610300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
