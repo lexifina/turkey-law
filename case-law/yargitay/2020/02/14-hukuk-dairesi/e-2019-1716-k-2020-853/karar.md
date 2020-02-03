@@ -1,0 +1,15 @@
+14. Hukuk Dairesi 2019/1716 E. , 2020/853 K.
+
+"İçtihat Metni" 14. Hukuk Dairesi
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 18.02.2010 gününde verilen dilekçe ile suya elatmanın önlenmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 15.11.2018 günlü hükmün Yargıtayca incelenmesi davalılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, suya vaki elatmanın önlenmesi isteğine ilişkindir.
+Davalılar, davanın reddini savunmuşlardır.
+Mahkemece, davanın reddine dair verilen kararın davacılar vekili tarafından temyizi üzerine Dairemizin 12.10.2016 tarihli 2015/541 Esas, 2016/8340 Karar sayılı ilamı ile "...Hükme esas alınan bilirkişi raporlarının uyuşmazlığı çözmeye yeterli ve elverişli olmadığı anlaşılmıştır. Bu durumda mahkemece, suların en az olduğu dönemde uzman bilirkişi kurulu (jeoloji mühendisi, ziraat mühendisi ve fen elemanı) marifetiyle yeniden keşif yapılarak, yukarıda değinilen ilkeler gözetilmek suretiyle rapor alınması, davacıların suya ihtiyacı olup olmadığının bilimsel verilere uygun olarak tespit edilmesi, davacıların paydaşı olduğu taşınmazdaki dava konusu sudan, taşınmazın paydaşlarının neden yararlanamadıkları, suyun yapılandırılmasının ne şekilde yapılabileceği hususlarının da kuşkuya yer bırakmayacak biçimde belirlenmesi, Kaymakamlık Makamının 28.10.2009 tarih ve 2009/29 Karar sayılı idari men kararına ilişkin evraklar ile Çaycuma Asliye Ceza Mahkemesi'nin 2014-97 Esas, 2014-176 Karar sayılı dosyası getirtilerek incelenmesi, ondan sonra toplanan ve toplanacak olan deliller birlikte değendirilmek suretiyle bir karar verilmesi gerekirken, noksan soruşturmayla yetinilerek yazılı olduğu üzere hüküm kurulması doğru görülmemiş, bu nedenlerle hükmün bozulması gerekmiştir..." gerekçesiyle hüküm bozulmuştur.
+Mahkemece, bozma ilamına uyularak yapılan yargılama sonucunda davanın kabulüne karar verilmiştir.
+Hükmü, davalılar vekili temyiz etmiştir.
+Somut olayda; mahkemece bozma ilamına uyulmasına rağmen bozma gereklerinin tamamen yerine getirildiği söylenemez. Mahkemece, mahallinde yeniden keşif yapılarak tarafların gösterdiği tanıklar dinlenerek, davalıların ne şekilde kaynak suyuna el attıkları tanıklara sorularak belirlenmeli, elatmanın varlığının tespiti halinde fen bilirkişinin krokili raporunda bu durum gösterilmeli, daha sonra bu elatmanın davacıların su hakkına müdahale niteliğinde olup olmadığı ve elatmanın nasıl önleneceği kuşkuya yer bırakmayacak biçimde saptanmalı ve gerekirse su rejimi kurulmak suretiyle infaza elverişli şekilde hüküm kurulması gerekirken eksik inceleme ve araştırma ile yazılı şekilde hüküm kurulması doğru görülmemiş, bu nedenle kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalılar vekilinin temyiz itirazlarını kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 03.02.2020 gününde oy birliği ile karar verildi.
