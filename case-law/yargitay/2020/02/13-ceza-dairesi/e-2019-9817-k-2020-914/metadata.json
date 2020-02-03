@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "13. Ceza Dairesi",
+  "chamber_as_listed": "13. Ceza Dairesi",
+  "esas_no": "2019/9817",
+  "karar_no": "2020/914",
+  "decision_date": "2020-02-03",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=584747400",
+  "source_id": "584747400",
+  "source_sha256": "685efa0a25278ddd69c8561fd7c7e1c94f8f8196c962e5a8f19bf17aaf09816a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:584747400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
