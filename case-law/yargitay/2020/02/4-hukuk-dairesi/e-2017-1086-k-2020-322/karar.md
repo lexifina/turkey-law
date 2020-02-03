@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2017/1086 E. , 2020/322 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı ... aleyhine 18/11/2015 gününde verilen dilekçe ile siyasi parti üyeliğinden kesin çıkarma kararına itiraz istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 14/01/2016 günlü kararın Yargıtayca incelenmesi davacı tarafından süresi içinde istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Siyasi Partiler Kanunu’nun 57. maddesinde; hakkında partiden veya gruptan geçici veya kesin çıkarma cezası verilen parti üyesinin, bu cezaya karşı disiplin kuruluna sevk eden organ veya merci veya disiplin kurulunun görev ve yetkisizliği veya alınan kararların kanuna, parti tüzüğüne ve iç yönetmeliğe şekil ve usul bakımından aykırı bulunduğu iddiasıyla, parti itiraz yollarını kullandıktan sonra nihai karar niteliğindeki son karara karşı otuz gün içinde nihai kararı veren merciin bulunduğu yer asliye hukuk mahkemesine itiraz edebileceği, mahkemenin bu itirazları, diğer işlerden önce ve en geç otuz gün içinde basit muhakeme usulüne göre inceleyerek karara bağlayacağı ve bu kararın kesin olduğu belirtilmiştir.
+Yukarıdaki yasal düzenleme gereğince; parti üyeliğinden kesin olarak çıkarılmaya ilişkin displin kurulu kararının iptali istemine ilişkin asliye hukuk mahkemesince verilen kararlar kesin olup temyizi kabil olmadığına göre, davacının temyiz dilekçesinin reddine karar vermek gerekmiştir.
+SONUÇ: Temyiz edilen karar kesin olduğundan, davacının temyiz dilekçesinin REDDİNE 03/02/2020 gününde oy birliğiyle karar verildi.
