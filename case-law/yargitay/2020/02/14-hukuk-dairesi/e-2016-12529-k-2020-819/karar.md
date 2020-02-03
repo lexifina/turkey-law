@@ -1,0 +1,15 @@
+14. Hukuk Dairesi 2016/12529 E. , 2020/819 K.
+
+"İçtihat Metni" 14. Hukuk Dairesi
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı tarafından, davalı aleyhine 07/01/2015 gününde verilen dilekçe ile mirasın hükmen reddi talebi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 22/12/2015 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Davacı, 14.11.2013 tarihinde vefat eden mirasbırakanı ...'nin terekesinin borca batık olduğunun tespiti ile mirasın hükmen reddine karar verilmesini istemiştir.
+Mahkemece, davanın reddine karar verilmiştir.
+Hükmü, davacı vekili temyiz etmiştir.
+Dava, TMK'nin 605/2. maddesi gereğince açılan mirasın hükmen reddi istemine ilişkindir. Ölüm tarihinde miras bırakanın ödemeden aczi açıkça belli veya resmen tespit edilmiş ise, miras reddedilmiş sayılır (TMK m. 605/2). Mirasçılar Türk Medeni Kanunu'nun 610. maddesinde yazılı aykırılık da bulunmadıkça yani zımnen mirası kabul etmiş duruma düşmüş olmadıkça her zaman murisin ödemeden aczinin tespitini isteyebilir. Türk Medeni Kanununun 606. maddesinde belirtilen süre bu davada uygulanmaz. Dava alacaklılara husumet yöneltilerek görülür. Bu davada yetkili mahkeme ise alacaklıların davanın açıldığı zamandaki ikametgahı mahkemesidir.
+Mirasın hükmen reddine ilişkin olarak açılan davalarda, terekenin açıkça borca batık olup olmadığının araştırılması gerekmektedir. İcra takibi sonunda aciz vesikası düzenlenmesi halinde terekenin borca batık olduğu kabul edilir. Aksi halde terekenin borca batık olup olmadığı, murisin malvarlığı bulunup bulunmadığının usulüne uygun olarak, bankalar, trafik tescil müdürlüğü, vergi daireleri, belediyeler, tapu müdürlüğü v.b. kurum ve kuruluşlardan sorulması, murisin alacak ve borçları zabıta marifetiyle de araştırılarak aktif malvarlığı ile takibe konu borç miktarı gözönünde tutularak aktif ve pasifinin tereddüde neden olmayacak şekilde belirlenmesi, mirasçıların mirası kabul anlamına gelcek davranışlarda bulunup bulunmadığı araştırılması gerekir.
+Somut olayda, murisin 14.11.2013 tarihinde meydana gelen trafik kazası sonucu öldüğü, davalı alacaklı tarafından ise kaza nedeniyle ödenen zararın rücuen tazmini için 28.11.2014 tarihinde Kayseri 7. İcra Müdürlüğü 2014/2095 Esas sayılı dosyada davacıya yönelik takip başlattığı anlaşılmıştır. Alacak murisin eyleminden kaynaklanmış olduğu, davalı tarafından yöneltilen takibin de bu eyleme bağlı olarak başlatılmış olduğundan yukarıda açıklanan şekilde araştırmalar yapılarak davalı alacaklının alacağı da göz önüne alınmak suretiyle terekenin borca batık olup olmadığının tespiti ile sonucuna göre bir karar verilmesi gerekirken, yanılgılı gerekçeyle davanın reddine karar verilmesi doğru görülmemiş, bu nedenle hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 03.02.2020 tarihinde oy birliği ile karar verildi.
