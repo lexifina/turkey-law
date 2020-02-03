@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2019/5134 E. , 2020/980 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK'nın 89/1, 89/2-b, e, 62, 52/2-4. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanıkların mahkumiyetine ilişkin hüküm, sanıklar müdafileri tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıklar müdafilerinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+A) Sanık ... hakkında kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Sanık müdafine 05/11/2015 tarihinde usulüne uygun olarak tebliğ edilen hükmü hükmü, sanık müdafinin CMUK’un 310/1. maddesinde öngörülen yasal bir haftalık süre geçtikten sonra 13/11/2015 arihinde temyiz ettiğinin anlaşılması karşısında; 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 317. maddesi gereğince temyiz isteminin isteme uygun olarak REDDİNE;
+B) Sanık ... hakkında kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Dosya içeriğine göre...Tur. Müh. Mim. San. Ve Tic. A.Ş. unvanlı firma tarafından yapılan inşaatın dış cephe kaplama işlerini yapan alt işveren ...Dekorasyon Yapı Ürün. İnş. Taah. Ltd. Şti. unvanlı firma çalışanı olan katılanın olay günü inşaatın 15. katındaki işini bitirdikten sonra inşaat merdivenlerinden inerken 2 kat kadar aşağıya düşmesi şeklinde meydana gelen iş kazasına sanığın tali kusurlu olarak sebebiyet verdiği olayda...Tur. Müh. Mim. San. Ve Tic. A.Ş. unvanlı firma ile ...Dekorasyon Yapı Ürün. İnş. Taah. Ltd. Şti. unvanlı firma arasında düzenlenen taşeronluk sözleşmesinde yer alan “Taşeronun sözleşme konusunu ifa için görevlendirdiği personeller ile ilgili ve iş yerinde meydana gelebilecek her türlü kazalardan, ... hukuki veya cezai sorumluluk doğuracak diğer her türlü olaydan taşeron tek başına sorumludur. Herhangi bir nedenle işveren bu nedenlerden herhangi biriyle sorumlu tutulacak olursa bu sorumluluğu taşeron üstlenecek, buna ilişkin uyuşmazlığa taraf olacak ve sorumululuğun işverenin üzerinden kalkmasını temin edecektir.” hükmü gereğince asıl işveren firma olan... Tur. Müh. Mim. San. Ve Tic. A.Ş.’nin sorumluluğu bulunmadığından, ortağı ve yönetim kurulu üyesi olan sanık hakkında beraat kararı verilmesi gerektiği gözetilmeksizin, yazılı şekilde mahkumiyetine karar verilmesi;
+Kanuna aykırı olup, sanık ... müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 03/02/2020 tarihinde oybirliğiyle karar verildi.
