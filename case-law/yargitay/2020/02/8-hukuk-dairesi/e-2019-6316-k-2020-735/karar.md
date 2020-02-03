@@ -1,0 +1,5 @@
+8. Hukuk Dairesi 2019/6316 E. , 2020/735 K.
+
+"İçtihat Metni"Yargıtay Başkanlar Kurulunun 10.01.2020 tarih ve 2020/1 sayılı Kararı ile hazırlanan, 23.01.2020 tarih ve 2020/1 karar ile Yargıtay Büyük Genel Kurulunca kabul edilen, 28.01.2020 tarih ve 31022 sayılı Resmi Gazete'de yayımlanarak 01.02.2020 tarihinde yürürlüğe giren Yargıtayın Ceza ve Hukuk Dairelerine ilişkin iş bölümü uyarınca Dairemizin bakmakta olduğu,
+2004 Sayılı İİK'nin 10.babında yazılı hükümlerden (kira alacağı ve tahliye) kaynaklanan itirazın kaldırılması ve tahliyeye ilişkin icra mahkemelerince verilen hüküm ve kararlar ile kira alacağı nedeniyle başlatılan takipler üzerine icra mahkemelerince verilen itirazın kaldırılması kararlarının temyiz incelemesinin Yargıtay Onikinci Hukuk Dairesinin görevine girdiğine ilişkin karar verilmiştir.
+Bu nedenle, iş bu dava türlerine ait Dairemizin esasına kayıtlı dosyaların UYAP bilişim sistemi üzerinden Onikinci (12.) Hukuk Dairesine gönderilmesine, esasın bu şekilde kapatılmasına ve dosyaların fiziki olarak dairesine teslimine karar verildi.
