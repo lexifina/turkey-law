@@ -1,0 +1,19 @@
+14. Hukuk Dairesi 2016/12513 E. , 2020/820 K.
+
+"İçtihat Metni" 14. Hukuk Dairesi
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalı aleyhine 18/08/2014 gününde verilen dilekçe ile mirasın hükmen reddi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 21/04/2016 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Dava, mirasın hükmen reddi isteğine ilişkindir.
+Davacılar vekili, 15.08.2000 tarihinde vefat eden miras bırakan ...’ın terekesinin borca batık olması nedeni ile mirasın hükmen reddinin tespitini istemiştir.
+Mahkeme, davanın kabulüne karar vermiştir.
+Hükmü, davalı vekili temyiz etmiştir.
+Mirasın hükmen reddine ilişkin olarak açılan davalarda, murisin ölüm tarihi itibariyle terekesinin açıkça borca batık olup olmadığının ve mirasçıların terekeyi kabul anlamına gelen işlemler yapıp yapmadıklarının araştırılması gerekmektedir. Türk Medeni Kanununun 605/2 maddesi hükmü gereğince mirasın hükmen reddine (terekenin borca batık olduğunun tespitine) ilişkin talepler, süreye tabi olmayıp mirasçıların iyiniyetli ya da kötüniyetli olmalarının bir önemi bulunmamaktadır. Murisin ödemeden aczi ölüm tarihine göre belirlenir. Ölüm tarihi itibariyle, murisin tüm malvarlığı terekenin aktifini, tüm borçları ise terekenin pasifini oluşturur. Terekenin pasifinin aktifinden fazla olması terekenin ödemeden aczini ve dolayısıyla da terekenin borca batık olduğunu gösterir (TMK m. 605/2). Mirasın hükmen reddine ilişkin olarak açılan davalarda, terekenin açıkça borca batık olup olmadığının araştırılması gerekmektedir. İcra takibi sonunda aciz vesikası düzenlenmesi halinde terekenin borca batık olduğu kabul edilir. Aksi halde terekenin borca batık olup olmadığı, murisin malvarlığı bulunup bulunmadığının usulüne uygun olarak bankalar, trafik tescil müdürlüğü, vergi daireleri, belediyeler ve tapu müdürlüğü v.b. kurum ve kuruluşlardan sorulması, murisin alacak ve borçları zabıta marifetiyle de araştırılarak aktif malvarlığı ile takibe konu borç miktarı gözönünde tutularak aktif ve pasifinin tereddüde neden olmayacak şekilde belirlenmesi gerekmektedir.
+Somut olayda;
+1)Murisin ölüm tarihi itibariyle terekesinin açıkça borca batık olup olmadığı araştırılmamıştır. Terekenin aktif ve pasifi mirasbırakanın ölüm tarihi itibari ile araştırılmalıdır.
+2)Tereke mevcudunda bulunan 42 N 0708 plakalı International marka 1975 model traktörün, mirasbırakanın ölüm tarihi itibari ile değeri belirlenmelidir. Ayrıca, kolluk araştırması sonucu mirasbırakanın eşinden 8-10 dönüm arazi bulunabileceğinin beyan edilmesi karşısında, mirabırakanın eşinin kendisinden önce vefat ettiği, bu yönden taşınmazın intikalinin yapılmamış olduğu gözetilerek eşinden dolayı kendisine gerçek taşınmaz olup olmadığının araştırılması gerekmektedir.
+3)Kabule göre de, davanın niteliği gereği davalı-alacaklının, murisin terekesinin borca batık olduğunu bilmediği, bilmesinin de mümkün olmadığı, terekenin borca batık olup olmadığına yapılan yargılama sonrasında karar verildiği göz önünde bulundurularak yargılama gideri ve harçtan davalının değil davacıların sorumlu tutulması, davacılar lehine vekalet ücretine hükmedilmemesi gerekirken yazılı şekilde karar verilmesi de doğru görülmemiştir.
+Mahkemece, belirtilen hususlar üzerinde durulmadan eksik inceleme ve yanılgılı değerlendirmeyle yazılı şekilde karar verilmesi hükmün bozulmasını gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 03.02.2020 tarihinde oy birliği ile karar verildi.
