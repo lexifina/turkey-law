@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2019/1445 E. , 2020/328 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+.
+
+Taraflar arasındaki basın yoluyla kişilik haklarına saldırı nedeniyle manevi tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 26/02/2019 gün ve 2016/16704-2019/1000 sayılı ilamıyla onanmasına karar verilmiştir. Süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosya kapsamından; mahkemece ... Cumhuriyet Başsavcılığının 2011/4997 sayılı soruşturma dosyasında davacı hakkında “özel belgede sahtecilik” suçundan iddianame düzenlenerek ... 12. Asliye Ceza Mahkemesinde 2013/2 esas sayılı ceza davası açıldığı, ancak dosya içerisinde yalnızca iddianame örneğinin bulunduğu ve ceza davasına ilişkin başkaca bir bilgi ve belgenin bulunmadığı anlaşılmıştır. Yine gerekçeli kararda davacının şikayeti üzerine davalı ... hakkında ... Cumhuriyet Başsavcılığının 2012/58346 sayılı soruşturma dosyasında hakaret, gizliliğin ihlali, adil yargılamayı etkilemeye teşebbüs suçundan açılan soruşturmada kovuşturmaya yer olmadığına karar verildiği belirtilmekte ise de, bu soruşturma dosyasının da dosyamız arasına alınmadığı görülmektedir.
+Karar düzeltme isteminde bulunan davacı ile ilgili yukarıda belirtilen ... 12. Asliye Ceza Mahkemesinin 2013/2 esas sayılı dosyasının aslının veya onaylı örneğinin ve davalı ... hakkında yürütülen ... Cumhuriyet Başsavcılığının 2012/58346 sayılı soruşturma dosyasının aslının veya onaylı örneğinin eklenerek tekrar gönderilmesi için dosyanın mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklandığı şekilde işlem yapılıp eksiklikler tamamlandıktan sonra karar düzeltme incelemesi yapılmak üzere Yargıtaya yeniden gönderilmesi için, dosyanın yerel mahkemeye GERİ ÇEVRİLMESİNE 03/02/2020 gününde oy birliğiyle karar verildi.
