@@ -1,0 +1,16 @@
+14. Hukuk Dairesi 2016/13156 E. , 2020/811 K.
+
+"İçtihat Metni" 14. Hukuk Dairesi
+
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+.
+. Davacılar vekili tarafından, davalılar aleyhine 27/08/2015 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın açılmamış sayılmasına dair verilen 18/11/2015 günlü hükmün Yargıtayca incelenmesi davalı Hazine vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Dava, ortaklığın giderilmesi istemine ilişkindir.
+Davacı vekili, .. ili, ... ilçesi 62 parsel sayılı taşınmaz üzerindeki ortaklığın aynen taksim, mümkün olmaması halinde satış yoluyla giderilmesine karar verilmesini talep etmiştir.
+Mahkemece, davanın 6100 sayılı HMK'nin 150. maddesi uyarınca açılmamış sayılmasına karar verilmiştir.
+Davalı Hazine vekili, hükmü vekalet ücreti yönünden temyiz etmiştir.
+6100 sayılı Hukuk Muhakemeleri Kanununun 323. maddesinin (ğ) bendindeki düzenlemeye göre, vekille takip edilen davalarda kanun gereğince takdir olunacak vekalet ücreti yargılama giderlerindendir; aynı Kanunun 331/3 maddesine göre ise davanın açılmamış sayılmasına karar verilen hallerde yargılama giderleri davacıya yükletilir.
+Öte yandan, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 7/1. maddesine göre; “Görevsizlik veya yetkisizlik nedeniyle dava dilekçesinin reddine, davanın nakline veya davanın açılmamış sayılmasına ön inceleme tutanağı imzalanıncaya kadar karar verilmesi durumunda Tarifede yazılı ücretin yarısına, ön inceleme tutanağı imzalandıktan sonra karar verilmesi durumunda tamamına hükmolunur. Şu kadar ki, davanın görüldüğü mahkemeye göre hükmolunacak avukatlık ücreti, Tarifenin ikinci kısmının ikinci bölümünde yazılı miktarları geçemez. Davanın dinlenebilmesi için kanunlarda öngörülen ön şartın yerine getirilmemiş olması ve husumet nedeniyle davanın reddine karar verilmesinde, davanın görüldüğü mahkemeye göre Tarifenin ikinci kısmının ikinci bölümünde yazılı miktarları geçmemek üzere üçüncü kısımda yazılı avukatlık ücretine hükmolunur.”
+Somut olaya gelince; davalı Hazine yargılama sırasında kendisini vekil ile temsil ettirmiş olduğundan ve mahkemece davanın açılmamış sayılmasına karar verildiğinden, kendisini vekil ile temsil ettiren davalı lehine karar tarihindeki Avukatlık Asgari Ücret Tarifesine göre vekalet ücretine hükmedilmesi gerekirken, vekalet ücretine hükmedilmemesi doğru görülmemiş ise de bu husus kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden HMK’nin 370/II maddesi gereğince hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı Hazine vekilinin temyiz itirazlarının kabulü ile hüküm sonucuna 5. madde olarak "Kendisini vekille temsil ettiren davalı Hazine lehine karar tarihinde yürürlükte bulunan AAÜT'nin 7/1. maddesi uyarınca belirlenen 600,00TL vekalet ücretinin davacılardan alınarak davalı Hazine'ye verilmesine" cümlesinin eklenmesi suretiyle düzeltilmesine, hükmün değiştirilmiş ve DÜZELTİLMİŞ bu şekliyle ONANMASINA, 03.02.2020 tarihinde oy birliğiyle karar verildi.
