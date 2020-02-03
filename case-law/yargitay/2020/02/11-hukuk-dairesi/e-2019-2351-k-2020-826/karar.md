@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2019/2351 E. , 2020/826 K.
+
+"İçtihat Metni"MAHKEMESİ : ADLİYE MAHKEMESİ 21. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada Ankara 6. Asliye Ticaret Mahkemesince verilen 22/02/2018 tarih ve 2014/1263 E- 2018/102 K. sayılı kararın asıl ve birleşen davada davacı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin esastan reddine dair Ankara Bölge Adliye Mahkemesi 21. Hukuk Dairesi’nce verilen 21/03/2019 tarih ve 2018/1330 E- 2019/351 K. sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dosyanın incelenmesinde; karar tarihinden önce 26.07.2015'de vefat etmiş olmasına rağmen asıl davada davalı ...'ın veraset ilamının dosya evrakları içinde yer almadığı ve yasal mirasçılarının davaya dahil edilerek bölge adliye mahkemesinin karar ilamının tebliğinin yapılmamış olduğu; asıl davadan önce vefat etmiş olan ... ...'ın
+mirasçıları oldukları iddiasıyla asıl davada davalı sıfatını haiz ..., ... ve ...'ın anılan şahsın yasal mirasçıları olduklarını ispata yarar veraset ilamının dosya evrakları arasında bulunmadığı, yine asıl davada davalı ... ...'nun vekili olarak gösterilen ve kendisine bölge adliye mahkemesinin karar ilamıyla davacı vekilinin temyiz dilekçesi tebliğ edilen Av. ...'nın anılan şahsın vekili olduğunu gösterir vekaletnamenin de dosya evrakları arasında bulunmadığı; birleşen davada ise davalı ...'na bölge adliye mahkemesinin karar ilamının tebliğinin yapılmadığı anlaşılmıştır.
+Şu halde, mahkemece;
+1- Asıl davada davalı ...'ın 26.07.2015 tarihinde vefat ettiği gözetilerek veraset ilamının dosyaya kazandırılması ve yasal mirasçılarının davaya dahil edilmesi için davacı vekiline imkan tanınması, anılan şahsın veraset ilamı dosyaya kazandırılıp yasal mirasçıları davaya dahil edildikten sonra, mirasçılara bölge adliye mahkemesi kararının ve davacı vekilinin temyiz dilekçesinin tebliğ edilmesi,
+2- Asıl davada davalı ..., ... ve ...'ın ... ... mirasçıları olduklarını gösterir veraset ilamının dosyaya ibrazı,
+3- Asıl davada Av. ...'nın davalı ... ... vekili olduğunu gösterir vekaletnamenin dosyaya ibrazı,
+4- Birleşen davada davalı ...'na bölge adliye mahkemesi kararının ve davacı vekilinin temyiz dilekçesinin Tebligat Kanunu ve Tebligat Yönetmeliği hükümlerine uygun olarak tebliği sağlandıktan sonra dosyanın her halde, davacı vekilinin temyiz isteminin incelenmesi için Dairemize gönderilmek üzere bölge adliye mahkemesine geri çevrilmesine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın yerel mahkemeye GERİ ÇEVRİLMESİNE, işlem yapılmak üzere dava dosyasının Bölge Adliye Mahkemesine gönderilmesine, 03/02/2020 tarihinde oybirliğiyle karar verildi.
