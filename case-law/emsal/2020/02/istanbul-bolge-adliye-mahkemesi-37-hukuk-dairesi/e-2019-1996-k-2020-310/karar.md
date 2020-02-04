@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+37. HUKUK DAİRESİ
+DOSYA NO: 2019/1996
+KARAR NO : 2020/310
+KARAR TARİHİ: 04/02/2020
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: BAKIRKÖY 5. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 15/04/2019
+NUMARASI : 2019/27 2019/440
+DAVA:İTİRAZIN İPTALİ
+Taraflar arasında görülen davada Bakırköy 10. Asliye Hukuk ve Bakırköy 5. Asliye Ticaret Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R Dava, kasko sigortası poliçesinden kaynaklanan rücuan tazminat talebiyle başlatılan takibe yapılan itirazın iptali istemine ilişkindir.Bakırköy 10. Asliye Hukuk Mahkemesince, dava konusu alacağın teminatı olarak gösterilen poliçe kasko sigorta poliçesi ise de gerek davacının gerekse davalının şirket olduğu bu nedenle davaya bakmaya Asliye Ticaret Mahkemelerinin görevli olduğu gerekçesiyle görevsizliğine karar verilmiştir.Bakırköy 5. Asliye Ticaret Mahkemesi ise davanın haksız fiile dayalı tazminat davası olduğunu belirterek görevsizlik kararı vermiştir.Somut olayda uyuşmazlık, 6102 sayılı Türk Ticaret Kanununun 1472/1. maddesi uyarınca, sigorta şirketi tarafından sigortalısına ödenen tazminatın, kusurlu olan davalıdan rücuen tahsiline ilişkindir. TTK'nın 1472/1. maddesinde düzenlenen halefiyet, yasal, sınırlı ve cüz’î halefiyet niteliğindedir. Bu maddeden doğan halefiyet hakkına istinaden açılan veya açılacak olan dava, esas itibariyle sigortalının, kendisine zarar verene karşı açacağı tazminat davasının, onun halefi sıfatıyla sigortacı tarafından açılmasıdır. TTK'nın 1472/1. maddesi uyarınca sigortacı, sigorta bedelini ödedikten sonra hukuken sigorta ettiren yerine geçer ve dava, tazmin ettiği bedel nisbetinde sigortacıya intikal eder. Bu şekilde sigortalısının haklarına halef olan sigorta şirketinin, ödediği tazminat miktarınca hukuken sigortalı yerine geçerek açtığı rücû davası, aslında bir tazminat davası olup, bu niteliği itibariyle aynı zamanda şahsî nitelikte bir eda davasıdır. Burada sigortacı, sigorta ettiren yerine geçtiği için şahsî ve rücûu ödediği bedelle sınırlı olduğundan dolayı da cüz'î haleftir. Sigortacının, sigortalıya ödediği tazminat oranında sigortalının yerine geçeceği ve onun kanunî halefi olacağı, ilke olarak 31.03.1954 gün ve 1953/18 E. - 1954/11 K. sayılı Yargıtay İçtihadı Birleştirme Kararında da belirtilmiştir. 17.01.1972 tarih ve 1970/2 E. - 1972/1 K. sayılı Yargıtay İçtihadı Birleştirme Kararında da sigortacının, zarara sebebiyet veren aleyhinde açtığı rücû davasının, kanundan doğan halefiyete dayandığı ve halef olanın, halefiyet yolu ile nasıl bir hak iktisap etmiş ise o hakka sahip olacağı vurgulanmış; velhasıl sigorta ettirenin ne hakkı varsa bunların, şartları gerçekleşince sigortacıya geçeceği; sigortacının, sigorta ettirenin bütün def’lerini üçüncü şahsa karşı ileri sürebileceği gibi eylemin haksız fiîlden kaynaklandığı açıktır. Buna göre, sigortalının halefi olan davacı ..., davalının kusuru nedeniyle kasko sigortası yapılmış araçta oluşan zararın rücuan tahsilini talep etmekte olup, bu şekilde uyuşmazlığın haksız fiîlden kaynaklandığı anlaşılmakla asliye hukuk mahkemesinde görülmesi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince Bakırköy 10. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 04/02/2020 gününde oy birliğiyle karar verildi.
