@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/13262 E. , 2020/1379 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : TCK 158/1-a-d, 52, 53, TCK 207/1, 53 md gereği mahkumiyet
+
+Nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından sanık hakkında verilen mahkumiyet hükümleri sanık ... ve sanık ...’in müdafisi tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+İngiltere vatandaşı ve müslüman olan katılanla, sanıkların, katılanın arkadaşının doğum günü partisinde tanıştıkları, sanıkların kendilerini imam olarak tanıttıkları, katılana caminin minaresi için yardım almak üzere daha sonra evine gelmek istediklerini söyledikleri, katılanın davet ettiği, bir kaç gün sonra katılanın evine giden sanıkların katılandan yardım adı altında 20 TL para istedikleri, katılanın parayı verdiği, sanıkların '' biz aldığımız paraları belgelemek zorundayız şuraya bir imza at '' diyerek boş kağıda imza attırdıkları, daha sonra bu belge üzerine ekleme yapılması sağlanarak sanıkların belgeyi alacaklısı sanık ..., borçlusu katılan ... olan, 24.000 Euro bedelli, 25.05.2010 düzenleme tarihli, 25.06.2009 vade tarihli, düzenleme yeri Güneşli/Fethiye olan özel belgeye dönüştürüp fikir ve irade birliği içerisinde, 25.06.2009 tarihinde, Fethiye 2.İcra Müdürlüğünün 2009/4263 esas sayılı dosyası üzerinden sahtecilik yapılan suça konu özel belgeye dayalı olarak katılan aleyhine icra takibi başlattıkları, sanıklar bu şekilde katılanı belgede sahtecilik yapmak sureti ile dolandırdıkları oluş ve dosya kapsamından anlaşılmakla, mahkemenin kabul ve uygulamalarında isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık ... ve sanık ...’in müdafisinin temyiz itirazlarının reddi ile hükümlerin ONANMASINA, 04.02.2020 tarihinde oybirliği ile karar verildi.
