@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2019/11698 E. , 2020/1494 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık suçundan verilen hüküm temyiz edilmekle, başvurunun süresi, kararın niteliği ile suç tarihine göre dosya görüşüldü;
+Müştekinin beyanları ve sanığın kabulüne göre müştekinin yürüme engelli olduğu anlaşılmasına rağmen mahkemece sanık hakkında hüküm kurulurken TCK’nun 142/2-b-son fıkrasının tartışılmaması, aleyhe temyiz olmadığından, Yargıtay Ceza Genel Kurulu'nun 22.01.2013 tarih ve 2012/6-1431 Esas ve 2013/18 Karar sayılı kararı ile 2012/13-1444 Esas ve 2013/305 Karar sayılı kararında kabul edildiği üzere, hükümde sanığın mükerrir olduğunun belirtilmesinin yeterli olduğu, ayrıca tekerrüre esas alınan ilamın gösterilmesine gerek olmadığı, bu nedenle mahkemece sanık ... hakkında Kahramanmaraş 1.Asliye Ceza Mahkemesininin hangi hükmü olduğu açıklanmayan şekilde tekerrür hükümlerinin uygulanmasına karar verilmesine rağmen tekerrüre esas alınması gereken Kahramanmaraş 4. Asliye Ceza Mahkemesinin 2012/500 Esas ve 2012/985 Karar sayılı ilam kararda gösterilmemiş ise de bu hususun infaz aşamasında gözetilmesi olanaklı bulunduğundan ve T.C. Anayasa Mahkemesinin hükümlerden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı kararı ile TCK'nun 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre, sanık ...’ın temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 04/02/2020 tarihinde oy birliğiyle karar verildi.
