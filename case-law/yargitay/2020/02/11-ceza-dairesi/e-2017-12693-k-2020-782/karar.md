@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2017/12693 E. , 2020/782 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+Sanığın sahte nüfus cüzdanı ile Kadıköy 22. Noterliği’nde 14.03.2008 tarih ve 8676 yevmiye numaralı vekaletname düzenlettirdiği olayda, vekaletnamenin “kanun hükmü gereği sahteliği sabit oluncaya kadar geçerli belgelerden” olup, sanığa verilen cezanın, TCK'nin 204/3. maddesi gereğince artırılması ve adli sicil kaydında tekerrüre esas sabıkası bulunan sanık hakkında TCK’nin 58. madde hükümlerinin uygulanması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamış; 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 esas 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılama sürecindeki işlemlerin hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen görüşler ile delillerin gerekçeli kararda gösterilip tartışılarak değerlendirildiği, vicdanî kanının deliller ve dosyadaki bilgilerle uyumlu olarak kesin verilere dayandırıldığı, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, fiile uyan suç tipi ile yaptırımların doğru biçimde belirlenip uygulandığı, kurulan hükümde eleştiri dışında bir aykırılık bulunmadığı anlaşılmış; sanık ve müdafinin temyiz nedenleri yerinde görülmemiş olduğundan, hükmün ONANMASINA, 04.02.2020 tarihinde oy birliği ile karar verildi.
