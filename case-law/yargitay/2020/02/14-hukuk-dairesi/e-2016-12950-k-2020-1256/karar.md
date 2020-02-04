@@ -1,0 +1,19 @@
+14. Hukuk Dairesi 2016/12950 E. , 2020/1256 K.
+
+"İçtihat Metni" 14. Hukuk Dairesi
+
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 21.01.2013 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 22.03.2016 günlü hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, ortaklığın giderilmesi isteğine ilişkindir.
+Davacılar vekili, 1721 ada 4 ve 9 parsel sayılı taşınmazlarda ortaklığın giderilmesini dava ve talep etmiştir.
+Davalı ..., muhdesat iddiasında bulunarak davanın reddini talep etmiştir.
+Mahkemece, davanın kabulü ile davaya konu taşınmazlar üzerindeki ortaklığın satış yoluyla giderilmesine, satıştan elde edilecek gelirin; muhtesata ilişkin bölümünün tarafların beyanları doğrultusunda çıplak mülkiyete ilişkin bölümünün ise tapu kaydındaki payları ve veraset ilamlarındaki miras payları oranında taraflara dağıtılmasına, karar verilmiştir.
+Hükmü, davalı ... temyiz etmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları, paylı mülkiyet veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan, iki taraflı, tarafları için benzer sonuçlar doğuran davalardır.
+Paydaşlığın giderilmesi davasını paydaşlardan biri veya birkaçı diğer paydaşlara karşı açar. HMK'nın 27. maddesi uyarınca davada bütün paydaşların yer alması zorunludur. Paydaşlardan veya ortaklardan birinin ölümü halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Somut olaya gelince; dava konusu 1721 ada 4 ve 9 parsel sayılı taşınmazların paydaşlarından ...'nın davada taraf olmadığı anlaşılmakla, sağ ise kendisinin davaya dahil edilmesi, ölmüş ise veraset ilamı temin edilerek mirasçılarının davaya dahil edilmesi gerekir. Mahkemece taraf teşkili sağlandıktan sonra işin esası hakkında karar verilmesi gerekirken taraf teşkili sağlanmadan karar verilmesi doğru görülmemiş, hükmün bu nedenle bozulması gerekmiştir.
+Kabule göre de; paydaşlığın (ortaklığın) satış yoluyla giderilmesi halinde dava konusu taşınmaz üzerinde bina, ağaç v.s. gibi bütünleyici parçalar (muhdesat) varsa bunların arzla birlikte satılması gerekir. Ancak muhdesatın bir kısım paydaşlara (ortaklara) ait olduğu konusunda tapuda şerh varsa veya bu hususta bütün paydaşlar ittifak ediyorlarsa ve muhdesat arzın değerinde bir artış meydana getiriyorsa bu artışın belirlenmesi için dava tarihi itibariyle arzın ve muhdesatın değerleri ayrı ayrı tespit edilir. Belirlenen bu değerler toplanarak taşınmazın tüm değeri bulunur. Bulunan bu değerin ne kadarının arza ne kadarının muhdesata isabet ettiği yüzdelik (%...) oran kurulmak suretiyle belirlenir. Satış sonunda elde edilecek bedelin bölüştürülmesi de bu oranlar esas alınarak yapılır. Muhdesata isabet eden kısım muhdesat sahibi paydaşa, geri kalan bedel ise payları oranında paydaşlara (ortaklara) dağıtılır.
+Dava konusu 1721 ada 4 parsel sayılı taşınmazın tespit edilen toplam değerinin ne kadarının arza ne kadarının muhdesata isabet ettiğinin yüzdelik oran kurulmak suretiyle belirlenmesi ve muhdesata isabet eden kısmın muhdesat sahibi paydaşa, geri kalan bedelin ise tapu kaydı ve mirasçılık belgesindeki payları oranında tüm paydaşlara dağıtılmasına karar verilmesi gerekirken infaza elverişli olmayan biçimde yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı ...'in temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 04.02.2020 tarihinde oy birliğiyle karar verildi
