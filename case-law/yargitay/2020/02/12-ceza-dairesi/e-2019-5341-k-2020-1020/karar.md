@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2019/5341 E. , 2020/1020 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesi gereğince hükmün açıklanması ile TCK'nın 179/2-3, 62/1, 53/1-2-3. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, TCK'nın 179/3-2, 62/1. maddeleri gereğince 1 ay 20 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tabi tutulmasına dair...i (Kapatılan) 1. Sulh Ceza Mahkemesinin 13.11.2009 tarihli ve 2019/564 esas, 2009/807 karar sayılı kararının 07.12.2009 tarihinde kesinleşmesine müteakip sanığın denetim süresi içinde 24.10.2014 tarihinde TCK'nın 125/1 ve 151/1. maddesinde tanımlanan hakaret ve mala zarar verme suçunu işlediği ve...i 3. Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 28.04.2014 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair...i 4. Asliye Ceza Mahkemesinin 28.09.2015 tarihli ve 2015/265 Esas, 2015/330 Karar sayılı kararını kapsayan dosya incelendi.
+T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Dosya içeriğine göre; olay günü sanığın alkollü vaziyette motosikleti ile seyir halindeyken direksiyon hakimiyetini kaybederek tek taraflı kazaya sebebiyet verdiği olayda,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmaya temyiz temyiz itirazının reddi ile hükmün isteme uygun olarak ONANMASINA, 04.02.2020 tarihinde oybirliğiyle karar verildi.
