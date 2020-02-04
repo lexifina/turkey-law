@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2019/9866 E. , 2020/1110 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜMLER : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Oluşa ve dosya içeriğine göre 03/04/2014 günü saat 21.30'da katılana ait ve ...otoparkında bulunan ... plaka sayılı aracın sol arka camı kırılarak hırsızlık yapılmış ve fail veya failler... plakalı ... marka siyah bir araçla olay yerinden kaçmışlardır. Ayın gün saat 21.50'de bu kez soruşturması ayrı yürütülen...Market'in otoparkında bulunan müşteki ...'a ait ... plakalı aracın kelebek camı kırılarak hırsızlık yapılmıştır. Kolluk görevlilerince düzenlenen görüntü tespit tutanağına göre bu hırsızlık suçunu işleyen kişiler sanıklar ... ve ... olup yine... plakalı ...marka siyah bir aracı kullanmışlardır. Suçta kullanılan Jetta marka siyah araca takılı olan... sayılı plakaların ise ...'a ait araçtan 29-30 Mart 2014 tarihinde çalındığı ve bu konuda ayrı bir soruşturma yapıldığı tespit edilmiştir. Açıklanan nedenlerle ve özellikle sanıklar hakkında benzer şekilde işlenen suçlara ait dava dosyaları ile plakanın çalınmasına ilişkin dosya getirtilip incelenerek mümkün ise birleştirilmeleri , dosyalardaki kamera kayıtlarındaki kişilerin sanıklar olup olmadığı yönünde kriminal raporu alınıp ve sanıkların bilinen numaralarının suç tarihine ait HTS kayıtları arayan, aranan ve baz istasyonlarını gösterir şekilde getirilip incelenerek, sonucuna göre hukuki durumlarının tespiti yerine yazılı şekilde beraaat kararı verilmesi
+Bozmayı gerektirmiş, o yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin açıklanan nedenle 1412 sayılı CMUK’nun 321. maddesi uyarınca, tebliğnameye uygun olarak BOZULMASINA, 04/02/2020 tarihinde oy birliği ile karar verildi.
