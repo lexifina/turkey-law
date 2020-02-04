@@ -1,0 +1,5 @@
+13. Hukuk Dairesi 2018/2795 E. , 2020/1125 K.
+
+"İçtihat Metni" Asıl ve Birleşen Dava Davacısı T.C. Sosyal Güvenlik Kurumu Başkanlığı Emekli Sandığı vekili avukat ... ile Asıl Dava Davalısı T.C. ... Bankası Genel Müdürlüğüne İzafeten T.C. ... Bankası ... Şubesi Müdürlüğü vekili avukat ..., Birleşen Dava Davalıları: 1-..., 2-..., 3-... vekili avukat ..., 4-..., 5-... (vefat) aralarındaki dava hakkında ... 9. Asliye Hukuk Mahkemesinden verilen 28/05/2015 tarih ve 2015/22-2015/199 sayılı hükmün Dairemizin 21/03/2018 tarih ve 2015/39497-2018/3406 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde asıl ve birleşen dava davacısı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+KARAR
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve aynı kanunun 442. maddesi hükmünce 465,00 (dörtyüzaltmışbeş) TL para cezasının karar düzeltme isteyen asıl ve birleşen dava davacısına yükletilmesine, 04/02/2020 gününde oybirliğiyle karar verildi.
