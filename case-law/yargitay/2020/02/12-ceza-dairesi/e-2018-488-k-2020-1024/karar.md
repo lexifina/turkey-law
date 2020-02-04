@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2018/488 E. , 2020/1024 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 62/1, 51/3-6-7-8. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanlar vekilinin sair temyiz itirazlarının reddine, ancak;
+1-Dosya içeriğine göre; olay günü saat 21.30 sıralarında meskun mahal dışı, 2 yönlü, 7 metre genişliğinde, aydınlatma bulunmayan yolda katılan ...'ın sevk ve idaresindeki kamyonet ile seyir halindeyken, olay mahalline geldiğinde, seyir yönüne göre sağ tarafta bulunan servis yoluna yönelip seyrini sürdüreceği yerde, işaretleme eksikliği nedeniyle yol yapımının devam ettiği yoldan seyrini sürdürerek yol içerisinde açılan menfeze düşmesi şeklinde meydana gelen ve Halit Kubat'ın ölümü ile katılanlar ... ve ...'ın basit tıbbi müdahale ile iyileşebilecek şekilde, ...'ın ise basit tıbbi müdahale ile iyileşemeyecek ve 3. derecede kemik kırığı oluşacak şekilde yaralanması ile sonuçlanan olayda, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle aynı Kanunun 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, kusurlu olarak meydana getirdiği kaza sonucu bir kişinin ölümü ile üç kişinin de yaralanmasına neden olan sanık hakkında, adalet ve hakkaniyet kuralları uyarınca cezada orantılılık ilkesi gözetilerek alt sınırdan uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde hüküm kurularak sanık hakkında eksik cezaya hükmolunması,
+2-Kendisini vekille temsil ettiren katılanlar lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+
+Kanuna aykırı olup, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün isteme uygun olarak BOZULMASINA; 04/02/2020 tarihinde oybirliğiyle karar verildi.
