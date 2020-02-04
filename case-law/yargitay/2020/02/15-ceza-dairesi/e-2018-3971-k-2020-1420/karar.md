@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2018/3971 E. , 2020/1420 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Sanığın hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın sevk ve idaresindeki araç ile nakliyesi katılan şirket tarafından üstlenilen 15.760 kg benzin yükünü alarak yola çıktığı, Habur Gümrük Müdürlüğü'nde yapılan kontrollerde araçtan şüphelenilmesi üzerine x-ray cihazından geçirildiği ve 2 bölge tespit edilerek buralarda yapılan aramada su olduğunun anlaşıldığı, tespit edilen su boşaltıldıktan sonra yükün 240 kg eksik olduğunun tespit edildiği, sanığın eksik çıkan miktarı yurtiçinde bilinmeyen bir yerde ve şekilde kendi yararına kaçağa sarf ederek üzerine atılı suçu işlediği iddia olunan somut olayda;sanık savunması , katılan beyanı Habur Gümrük Müdürlüğü’nün cevabi yazısı, tutanaklar ve tüm dosya kapsamından sanığın üzerine atılı suçu işlediğinin sabit olmadığı gerekçesine dayanan beraat hükmünde bir isabetsizlik görülmemiş, 18/07/2005 tarihli mevcut yük teslim tutanağında da sanığın sevk ve idaresindeki 15.760 kg kurşunsuz benzin taşıyan ... plaka sayılı araçta 17/07/2005 tarihinde Habur Gümrük Müdürlüğünde yapılan kontrolde 15.720 kg kurşunsuz benzin tespit edildiğinin belirtildiği , benzinin uçuculuk özelliği nedeniyle binde 3 oranında eksilme olabilmesi ihtimali karşısında sanığın taşıdığı kurşunsuz benzin yükündeki 40 kg eksiğin normal olduğu anlaşılmakla tebliğnamede bozma isteyen düşünceye iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin suçun sübut bulduğuna ve eksik inceleme yapıldığına yönelik temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 04/02/2020 tarihinde oybirliğiyle karar verildi.
