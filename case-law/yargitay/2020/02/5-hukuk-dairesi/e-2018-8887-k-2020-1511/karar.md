@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2018/8887 E. , 2020/1511 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın idare adına tescili davasından dolayı yapılan yargılama sonunda; İlk Derece Mahkemesince (... Asliye Hukuk Mahkemesi 2016/668 Esas–2017/396 Karar) davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesinin 5. Hukuk Dairesince HMK’nun 353/1-b-1 maddesi uyarınca esastan reddine dair hükmün Yargıtay’ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş; davalı ... vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 04/02/2020 günü temyiz eden davacı idare ve davalı ... vekillerinin yüzlerine karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden davalı ... vekilinin yokluğunda duruşmaya başlanarak, sözlü açıklamalar da dinlendikten ve dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 4. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, taraf vekillerince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle ... Bölge Adliye Mahkemesi 4. Hukuk Dairesinin istinaf başvurusunun esastan ret kararı kaldırıldıktan sonra ... Asliye Hukuk Mahkemesinin 2016/668 E. 2017/396 K. sayılı kararının incelenmesinde,
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçeye göre çayır niteliğindeki ... Köyü, 103 ada 5 parsel sayılı taşınmazın zeminini 2942 sayılı
+Kamulaştırma Kanununun 11/1-f maddesi uyarınca net gelirine göre değer biçilmesi yöntem itibariyle doğru olduğu gibi üzerinde bulunan ağaçlara yaş, cins ve verimlerine göre maktuen değer biçilmesinde de bir isabetsizlik görülmemiştir. Ancak;
+1-Hükme esas alınan bilirkişi raporunda dava konusu taşınmazın sulu tarım arazisi niteliğinde olduğu kabul edildiği halde kapitalizasyon faizin % 4 yerine % 5 oranında uygulanması suretiyle eksik bedel tespiti,
+2-Davacı idare kamulaştırılan taşınmazın tescilini talep ettiği halde dava konusu taşınmazın tapudan terkinine karar verilmesi,
+Doğru olmadığı gibi,
+3-Avrupa İnsan Hakları Mahkemesinin 12055/17 numaralı başvuru sonucu verilen 23.10.2018 tarihli kararı ve Anayasa Mahkemesinin 2016/9364 başvuru numaralı, 01.06.2019 gün 30791 sayılı Resmi Gazete'de yayımlanan kararı da göz önüne alınarak davacı idare lehine vekalet ücretine hükmedilmemesi,
+4-7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince, bozma sonrası bankaya hak sahibi adına yatırılacak bedelde artış olması halinde bu kısım için; 7139 sayılı Kanun ile yapılan değişiklik hükümlerine göre işlem yapılması,
+Gerektiğinden,
+Taraf vekillerinin temyiz istemlerinin kabulü ile hükmün BOZULMASINA, HMK’nın 373/1. maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 4. Hukuk Dairesine GÖNDERİLMESİNE, davalılardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, temyiz eden davacı idare ve davalı ... yararına karşılıklı olarak yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 2.540,00-TL. vekalet ücretinin verilmesine, 04/02/2020 gününde oybirliğiyle karar verildi.
