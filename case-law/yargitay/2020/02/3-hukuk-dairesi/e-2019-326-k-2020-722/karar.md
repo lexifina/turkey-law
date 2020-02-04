@@ -1,0 +1,9 @@
+3. Hukuk Dairesi 2019/326 E. , 2020/722 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki alacak davasının mahkemece yapılan yargılaması sonucunda, davanın kısmen kabulüne yönelik olarak verilen hüküm, davalılar vekili tarafından duruşma istemli, davacı vekili tarafından katılma yoluyla duruşmasız olarak temyiz edilmiş ise de, dosyanın temyiz incelemesinin zuhulen duruşma yapılmaksızın tamamlandığı anlaşılmakla, HUMK'nun 440.maddesi uyarınca davalılar vekilinin bu yöne ilişkin karar düzeltme talebinin kabulü ile Dairemizin 05/11/2018 tarihli ve 2017/1037 E.-2018/11009 K.sayılı onama ilamının kaldırılmasına ve dava dosyasının temyiz incelemesinin duruşmalı olarak yapılmasına karar verilmekle; duruşma günü olarak belirlenen 04/02/2020 tarihinde davalılar vekili Av.... geldi. Başka gelen olmadı. Açık duruşmaya başlandı ve hazır bulunan vekilin sözlü açıklamaları dinlenildikten sonra işin incelenerek karara bağlanması için saat 14.00'e bırakılması uygun görüldüğünden, belli saatte dosyadaki bütün kağıtlar okunarak, Tetkik Hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın bozmaya uygun olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, 2.540 TL Yargıtay duruşması vekalet ücretinin davacıdan alınıp davalılara verilmesine, 25,20 TL bakiye temyiz harcının temyiz eden davacıya, 2.407,55 TL bakiye temyiz harcının temyiz eden davalılara yükletilmesine, 6100 sayılı HMK'nın Geçici Madde 3 atfıyla 1086 sayılı HUMK'nın 440. maddesi gereğince davacı yönünden karar düzeltme yolu kapalı, davalı yönünden kararın tebliğinden itibaren 15 günlük süre içinde karar düzeltme yolu açık olmak üzere, 04/02/2020 tarihinde oy birliği ile karar verildi.
