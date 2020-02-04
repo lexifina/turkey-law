@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/747 E. , 2020/2336 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; Tekirdağ 2. Ağır Ceza Mahkemesiyle Zonguldak 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve daha önce Zonguldak 2. Ağır Ceza Mahkemesiyle İzmir 21. Ağır Ceza Mahkemesi arasında doğan yetki uyuşmazlığının çözümü için dosyanın gönderilmesi üzerine Dairemizin 09/07/2019 gün ve 2019/5622 Esas 2019/7104 sayılı Kararı ile yetki uyuşmazlığının daha önce çözüldüğü ve mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdi edildiği anlaşıldığından, 16/02/2016 tarihli 2016/339-1685 Esas ve Karar sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı uyarınca kesin ve uyulmasının zorunlu bulunmasına göre yetki hususu tekrar değerlendirme konusu yapılamayacağından Dairemizce yeniden karar verilmesine yer olmadığına, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/02/2020 tarihinde oy birliğiyle karar verildi.
