@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+17. HUKUK DAİRESİ
+DOSYA NO: 2020/333 Esas
+KARAR NO: 2020/295
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL 4. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 04/04/2019
+NUMARASI: 2015/1257 Esas, 2019/338 Karar
+DAVANIN KONUSU: Alacak (Hizmet Sözleşmesinden Kaynaklanan)
+KARAR TARİHİ:04/02/2020
+6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 352. Maddesi uyarınca dosya incelendi,
+GEREĞİ DÜŞÜNÜLDÜ: İstanbul 4. Asliye Ticaret Mahkemesi'nin 2015/1257 Esas, 2019/338 Karar ve 04/04/2019 tarihli kararına karşı davacı vekili tarafından istinaf kanun yoluna başvurulmuş, dosya istinaf incelemesi yapılmak üzere dairemize gönderilmiştir. Davacı vekili dilekçesinde özetle; müvekkili ile davalı ... şirket arasında kredi sigortası akdedildiğini, teminat riziko bedelinin ödenmediğini belirterek 50.000,00 TL hasar bedelinin faizi ile birlikte tahsiline talep ve dava etmiştir. Dava, “Kredi Sigortası Poliçesi “kapsamında tazminat İstemine ilişkindir. 5235 sayılı Adli Yargı İlk Derece Mahkemeleri İle Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 7035 sayılı kanun ile değişik 35. maddesi gereğince Bölge Adliye Mahkemeleri Ceza Ve Hukuk Daireleri arasındaki iş bölümünün belirlenmesine yönelik Hakimler ve Savcılar Kurulu Birinci Dairesinin kararı gereğince, 6102 sayılı Türk Ticaret Kanununda yer alan ...sigorta ( hayat, mal, sorumluluk ve deniz sigortaları )...sigorta hukukundan kaynaklanan alacak davaları yanında İİK nun 67. maddesine dayalı İtirazın iptali ve İİK nun 72. maddesinden kaynaklanan borçlu olmadığının tespiti davaları sonucu verilen hüküm ve kararlara yönelik istinaf kanun yolu başvurularını İnceleme görevi İstanbul Bölge Adliye Mahkemesi 12,13 ve 14. Hukuk Dairesine verilmiştir. Aynı kararda, “ Riziko mahalli konut ve iş yeri olan mal ve sorumluluk sigortası ile taşıma hukukundan doğup doğmadığına bakılmaksızın can hayat sigortası sözleşmelerinden kaynaklanan davalar sonucu ( rücu dahil) verilen hüküm ve kararlara yönelik istinaf kanun yolu başvuru inceleme görevi İstanbul Bölge Adliye Mahkemesi 17. Hukuk Dairesine verilmiştir. Görüldüğü üzere, Dairemizin sigorta sözleşmesine dair görevleri tahdidi olarak sayılmıştır. Sorumlulukla ilgili uyuşmazlıklarda da yalnızca konut ve işyeri sigortaları için geçerli ve sınırlı tutulmuştur. Diğer sigorta sorumlulukları ile ilgili davalar sonucu verilen hüküm ve kararlara yönelik istinaf inceleme görevi Dairemize ait kabul edilemeyecektir. Temyiz inceleme görevi de, Yargıtay Hukuk Dairelerinin iş bölümü kararında açıkça belirtildiği üzere Yargıtay 11. Hukuk Dairesine aittir. Emsal, Yargıtay 11. HD’nin 2013/1265 Esas, 2014/7209 Karar vb .gibi. Açıklanan nedenlerle ve özellikle taraflar arasında Dairemizin görev alanına giren bir uyuşmazlık bulunmadığından, Dairemizin görevsizliğine, Dosyanın görevli ve İş bölümü bakımından yetkili İstanbul Bölge Adliye Mahkemesi 12,13 veya 14. Hukuk Dairesine gönderilmesine ön inceleme sonucunda karar vermek gerekmiş olup, aşağıdaki hüküm kurulmuştur.
+H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere, 1- İş bölümü yönünden Dairemizin GÖREVSİZLİĞİNE, 2- Dosyanın istinaf incelemesi yapmakla görevli İstanbul Bölge Adliye Mahkemesi Hukuk 12. 13. veya 14. Dairesine GÖNDERİLMESİNE, 6100. Sayılı HMK'nın 352/1. Maddesi gereğince dosya üzerinde yapılan ön inceleme sonunda oy birliği ile karar verildi.04/02/2020
