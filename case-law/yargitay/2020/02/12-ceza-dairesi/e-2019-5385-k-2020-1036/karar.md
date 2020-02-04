@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2019/5385 E. , 2020/1036 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Taksirle yaralama
+Hüküm :TCK’nın 89/4, 22/3. maddeleri gereğice mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kırmızı ışıkta geçmediğine ilişkin temyiz itirazlarının reddine, ancak;
+Dosya içeriğine göre, meskun mahalde saat 22.30 sıralarında sanığın idaresindeki kamyon ile karayolunda seyri sırasında geldiği olay mahalli ışık kontrollü kavşaktan kırmızı ışıkta geçişi sırasında, seyrine göre solundaki yoldan, kavşağa giren katılanın idaresindeki kamyonetle asli kusurlu olarak çarpışması sonucu üç kişinin basit şekilde yaralanmasıyla sonuçlanan olayda,
+1- Taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle aynı Kanun'un 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekmekte olup, dava konusu olayda sanık asli kusurlu olmakla birlikte yaralanmaların niteliği, maddede öngörülen cezanın alt sınırı nazara alınmak suretiyle, cezada orantılılık ilkesi ile adalet ve hakkaniyet kurallarına uygun bir cezaya hükmedilmesi gerektiği gözetilmeden, alt sınırdan çok fazla uzaklaşılarak teşdidin derecesinde yanılgıya düşülmek suretiyle sanık hakkında fazla ceza tayini,
+2-Sanık hakkında tayin edilen temel cezanın bilinçli taksirle artırılması sırasında, bilinçli taksir oluşturan ihlalin yalnızca kırmızı ışıkta geçmekten ibaret olduğu, hız sınırını iki katından fazla aştığına ilişkin bir tespitin de dosya içerisinde yer almadığı anlaşıldığından TCK'nın 22/3. maddesi uyarınca temel cezanın 1/3 oranı yerine, 1/2 oranında artırılmak suretiyle sanık hakkında fazla ceza tayini,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 04.02.2020 tarihinde oybirliğiyle karar verildi.
