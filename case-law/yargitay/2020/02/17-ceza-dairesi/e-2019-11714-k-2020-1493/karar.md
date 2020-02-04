@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2019/11714 E. , 2020/1493 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık ve mala zarar verme suçlarından verilen hükümler temyiz edilmekle, başvurunun süresi, kararların niteliği ile suçların tarihine göre dosya görüşüldü;
+Müştekinin 30/10/2012 tarihli soruşturma aşamasındaki beyanında 01.30 ile 03.00 saatleri arasında meydana geldiğini beyan etmesine ve eylemin gece vakti gerçekleşmiş olmasına rağmen sanık hakkında TCK’nun 143.maddesi hükümlerinin uygulanmaması ve sanığın adli sicil kaydının incelenmesinde tekerrüre esas en ağır ilam niteliğinde olan Antalya 5. Asliye Ceza Mahkemesinin 2007/1304 Esas ve 2007/1720 Karar sayılı 13/04/2012 yerine getirme tarihli TCK’nun 267/1 maddesi uyarınca verilmiş 2 yıl hapis cezası bulunmasına rağmen mahkemece Kalecik Sulh Ceza Mahkemesinin 2009/102 Esas ve 2010/7 Karar sayılı 13/04/2012 yerine getirme tarihli 292/1’den verilmiş bulunan 6 ay hapis cezasının tekerrüre esas alınması aleyhe temyiz olmadığından ve T.C. Anayasa Mahkemesinin hükümlerden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı kararı ile TCK'nun 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre, sanık ...’nin temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiriler dışında usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 04/02/2020 tarihinde oy birliğiyle karar verildi.
