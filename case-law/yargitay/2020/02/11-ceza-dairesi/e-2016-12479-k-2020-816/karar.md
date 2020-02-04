@@ -1,0 +1,16 @@
+11. Ceza Dairesi 2016/12479 E. , 2020/816 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Sanık ... (Karadağ) Günay hakkında; beraat
+Sanık ... hakkında; mahkumiyet
+
+A) Sanık ... (...) ... hakkında sahte fatura düzenleme suçundan verilen beraat hükmüne yönelik katılan vekilinin temyiz talebinin incelenmesi:
+Yargılama sürecindeki işlemlerin hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen görüşler ile delillerin gerekçeli kararda gösterilip tartışılarak değerlendirildiği, yüklenen suçun sanık tarafından işlendiğinin sabit olmadığına ilişkin vicdanî kanının deliller ve dosyadaki bilgilerle uyumlu verilere dayandırıldığı, kurulan hükümde bir aykırılık bulunmadığı anlaşılmış; katılan vekilinin temyiz nedenleri yerinde görülmemiş olduğundan, hükmün ONANMASINA,
+B) Sanık ... hakkında sahte fatura düzenleme suçundan verilen mahkumiyet hükmüne yönelik sanığın temyiz talebinin incelenmesi:
+1-Sanığın savunmasında, köyde çiftçilik ile uğraştığını, halasının oğlu olan ... ile ablasının damadı olan ... isimli kişilerin borçları olduğundan üzerlerine kayıtlı iş yeri açamadıklarını söylemeleri nedeniyle söz konusu iş yerinin kendi üzerine kayıtlı göründüğünü ancak fiilen işleri ... ile ...'ın idare ettiğini, kendisinin iş yerine hiç gitmediğini, fatura düzenlemediğini savunması; vergi raporlarının düzenlenilmesi sırasında ifadelerine başvurulan İbrahim Uçkaç ile hakkında beraat hükmü verilen diğer sanık ... (...) ...'ın şirketin defter ve belgeleri ile faturaları kendilerine İlker isimli kişinin getirdiğini, sanığı hiç görmediklerini beyan etmeleri karşısında, gerçeğin kuşkuya yer vermeyecek şekilde tespit edilmesi bakımından; sanığın savunmasının doğru olup olmadığının anlaşılması için faturaları kullanan şirket yetkililerinin CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının, sanığı tanıyıp tanımadıklarının ve faturaların alınması konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması, sanığın savunmasında ismi geçen ... ile ...'ın CMK'nin 48. maddesi uyarınca çekinme hakkı hatırlatılarak tanık sıfatıyla dinlenmesi, faturalarda yer alan imza ve yazıların sanığa ve yukarıda ismi geçen ... ile ...'a ait olup olmadığı hususunda bilirkişi incelemesi yaptırılması, sonucuna göre toplanan tüm deliller değerlendirilip sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden, eksik araştırma ve inceleme ile hüküm kurulması,
+2-Kabule göre;
+a)Aynı takvim yılına ait birden fazla fatura düzenlenmesi halinde zincirleme suç hükümlerinin uygulanması gerektiği dikkate alınarak, sanık hakkında TCK'nin 43. maddesinin 1. fıkrasının uygulanması gerektiğinin gözetilmemesi,
+b) 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, aleyhe temyiz olmadığından ceza miktarı itibarıyla sanığın kazanılmış hakkının saklı tutulmasına, 04.02.2020 tarihinde oy birliği ile karar verildi.
