@@ -1,0 +1,14 @@
+13. Ceza Dairesi 2019/10205 E. , 2020/1020 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜMLER : Mahkumiyet.
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık hakkında konut dokunulmazlığını ihlal suçundan kurulan hükmün incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ...’in temyiz itirazı yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+II-Sanık hakkında hırsızlık suçundan kurulan hükmün incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede, usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Yargıtay Ceza Genel Kurulu'nun Dairemizce de benimsenen 26.03.2013 günlü, 2012/6-1232 esas ve 2013/106 karar sayılı içtihadında belirtildiği üzere, çalınan malın üçüncü kişiye satılması halinde; 5237 sayılı TCK’nın 168. maddesinin uygulanabilmesi için hırsızlık suçunun failinin, sattığı yeri veya kişiyi söyleyerek çalınan malın, hırsızlık suçunun mağduruna iadesini sağlamasının tek başına yeterli olmadığı, failin bizzat pişmanlık göstererek, satın alan iyiniyetli ise; sattığı yeri veya kişiyi söyleyerek çalınan malın hırsızlık suçunun mağduruna iadesini sağlamasının yanında aynen geri verme veya tazmin suretiyle satın alanın zararını da gidermesi, kötü niyetliyse; satın alandan elde ettiği para veya sağladığı menfaati, kazanç müsaderesine konu edilmek üzere soruşturma makamlarına teslim etmesi gerekir. Somut olayda, sanığın 400TL değerindeki dizüstü bilgisayarı çaldığı ve 120TL bedelle faturasız bir şekilde hakkında beraat kararı verilen temyiz dışı diğer sanık ...’a satığı, yürütülen soruşturma sonucu ulaşılan sanığın da suça konu eşyayı sattığı yeri kolluk görevlilerine göstermesi suretiyle diğer sanık ...’da bulunan suç eşyasının şikayetçiye iade edilmiş olduğunun anlaşılması karşısında suç eşyasınının orantısız bedelle faturasız bir şekilde satın alan diğer sanık ...’ın kötüniyetli olduğu kabul edilerek sanığın suça konu eşyadan elde ettiği paranın kazanç müsaderesine konu edilmek üzere soruşturma makamlarına teslim etmesi gerektiği gözetilmeksizin koşulları oluşmadığı halde sanık hakkında TCK'nın 168/1. maddesinin uygulanmış olması,
+Bozmayı gerektirmiş, sanık ... ile Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 04/02/2020 tarihinde oybirliği ile karar verildi.
