@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2019/11101 E. , 2020/1398 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK 157/1, 52, 53, 58 md gereği mahkumiyet
+
+Dolandırıcılık suçundan sanık hakkında verilen mahkumiyet hükmü sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'in Körfez Star gazetesine "Altınoluk ve Güre'de bulunan sitemize yatılı aile aranmaktadır, yapılacak iş: bekçilik ve bahçe işleridir, lojman SGK maaş yemek imkanlarımız mevcuttur, yetkili kişi ... Tel.: ... "şeklinde ilan verdiği, ilan üzerine müşteki ...'in ilanda belirtilen numarayı arayarak Sanık ... ile irtibata geçtiği sanığın telefonda kendisini ... olarak müştekiye tanıttığı, müştekiye söz konusu iş için bekçilik belgesine ihtiyaç olduğunu ve bu belge için 420 TL gerektiğini, vereceği hesaba yatırması durumunda işe başlayabileceğini söylediği, müşteki ...'in bunun üzerine ...'e ait olan .... nolu PTT hesabına 420 TL parayı havale ettiği iddia olunan eylemde; sanığın gazeteye ilan verip banka hesabına havale yaptırması karşısında eylemin TCK’nın 158/1-g maddesinde düzenlenen basın ve yayın araçlarının sağladığı kolaylıktan yararlanmak suretiyle nitelikli dolandırıcılık suçunu oluşturup oluşturmayacağı yönündeki delillerin takdirinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hükümlerin kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin bu nedenle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış haklarının saklı tutulmasına 04/02/2020 tarihinde oybirliğiyle karar verildi.
