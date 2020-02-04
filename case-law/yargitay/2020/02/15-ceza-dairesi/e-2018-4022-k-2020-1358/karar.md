@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2018/4022 E. , 2020/1358 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık
+HÜKÜM : TCK 158/1-e, 35/2, 52/2, 53 maddeleri gereğince mahkumiyet
+
+Kamu kurum ve kuruluşlarının zararına dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, katılan vekili ve sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+1- Sanık hakkında kamu kuruluşlarının zararına dolandırıcılık suçuna teşebbüsten kurulan mahkumiyet hükmüne yönelik katılan vekilinin temyiz incelemesinde;
+Sanığın, bir kısım kişileri çalışmadıkları halde çalışıyor gibi gösterip Sosyal Güvenlik Kurumuna bildirmek suretiyle kamu kurumu zararına dolandırıcılığa teşebbüs suçunu işlediğinin iddia olunması karşısında, katılan ...'ın bu suçtan doğrudan doğruya zarar gören sıfatı bulunmaması nedeniyle kamu davasına katılma hakkı bulunmadığı ve usulsüz verilmesinden dolayı hukuken geçersiz olan katılma kararının hükmü temyiz etme yetkisi vermeyeceği cihetiyle ve kararı mevcut temyiz isteminin 5320 sayılı Kanunu'nun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 317. maddesi uyarınca REDDİNE,
+2- Sanık hakkında kamu kuruluşlarının zararına dolandırıcılık suçuna teşebbüsten kurulan mahkumiyet hükmüne yönelik sanık müdafiinin temyiz incelemesinde;
+Sanık ...'nin, birahanelerde sigortasız çalışan bayanlar ile işsiz, geliri olmayan kişileri hiçbir ticari faaliyeti ve çalışanı bulunmayan ... Gıda ve Turizm Ltd. Şti, Asina Madencilik ve Gıda San. Tic. Ltd. Şti ile ... isimli şirketlerde sigortalı olarak çalışıyormuş gibi gösterip gerçek dışı beyannameler doldurarak, Sosyal Güvenlik Kurumuna bildirilerek sigortalı olarak sisteme kayıt ettirdiği ancak sanığın bu eyleminden dolayı SGK'nın herhangi bir zarara uğradığının tespit edilemediği bu suretle sanığın kamu kurumu zararına dolandırıcılığa teşebbüs suçunu işlediğinin iddia edildiği olayda; sanık savunması, katılan ve tanık beyanları ve dosya kapsamından; sanığın mahkumiyetine ilişkin mahkemenin kabulünde ve uygulamasında herhangi bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin suçu işlemediğine ilişkin temyiz itirazlarının reddiyle hükmün ONANMASINA, 04/02/2020 tarihinde oybirliğiyle karar verildi.
