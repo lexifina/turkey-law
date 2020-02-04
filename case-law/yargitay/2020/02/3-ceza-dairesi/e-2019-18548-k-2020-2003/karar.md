@@ -1,0 +1,18 @@
+3. Ceza Dairesi 2019/18548 E. , 2020/2003 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten Yaralama
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık hakkında mağdur ...'i kasten yaralama suçundan verilen mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde;
+Kasti suçtan verilen hapis cezasına mahkumiyetin kanuni sonucu olarak, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de; bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın yerinde görülmeyen temyiz sebeplerinin reddiyle hükmün istem gibi ONANMASINA,
+2) Sanık hakkında mağdur ...'i kasten yaralama suçundan verilen mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde;
+a) Adli Tıp Kurumu uygulama ve kriterlerine göre mağdurun yüzünde sürekli değişikliğe neden olup olmadığı yönündeki raporun olay tarihinden en az 6 aylık süre geçtikten sonra yapılacak muayene sonucunda düzenlenmesi gerekirken, mağdurda meydana gelen yaralanmanın yüzün sürekli değişikliğine neden olduğuna dair Konya Numune Hastanesi Plastik Cerrahi Uzmanı tarafından 05/11/2014 tarihinde tanzim olunan raporun, olayın üzerinden 6 ay geçmeden düzenlendiği anlaşılmakla, tüm tedavi evrakları, raporları, film ve grafilerinin temin edilip Adli Tıp Kurumu ilgili İhtisas Dairesine gönderilerek yaralanmasının 5237 sayılı TCK’nin 86 ve 87. maddelerindeki ölçütlere göre niteliği hususunda duraksamaya yer vermeyecek şekilde yeniden raporu aldırılarak sonucuna göre sanığın hukuki durumun belirlenmesi gerektiği gözetilmeksizin eksik araştırma ile yazılı şekilde hüküm kurulması,
+b) Sanık ...'in evden ayrıldıktan sonra evin içine doğru attığı taşın evde bulunan mağdur ...'in yüzünden yaraladığına dair iddia ve kabul karşısında; sanığın eylemi sonucu gerçekleşebilecek neticeyi öngördüğü, bu nedenle sanık hakkında olası kast hükümlerinin uygulanıp uygulanmayacağının tartışılmaması,
+Kabule göre,
+c) T.C. Anayasa'sının 90. maddesinin son fıkrası ve Avrupa İnsan Hakları Sözleşmesinin 6/3-c maddesi uyarınca, 5271 sayılı CMK'nin 150, 234 ve 239. maddeleri ile 5320 sayılı Kanun'un 13. maddesine dayanılarak hazırlanan Ceza Muhakemesi Kanun'u Gereğince Müdafii ve Vekillerin Görevlendirilmeleri ile Yapılacak Ödemelerin Usul ve Esaslarına İlişkin Yönetmeliğin 8. maddesi gereğince, yaşı küçük mağdur için baro tarafından görevlendirilen zorunlu vekil ve 5271 sayılı CMK'nin 150/3. maddesi uyarınca sanığa atanan zorunlu müdafii ücretlerinin sanıktan alınmasına hükmedilemeyeceği, bu ücretlerin Adalet Bakanlığı bütçesinde bu amaçla ayrılan ödenekten karşılanacağının gözetilmeksizin, zorunlu vekil ücretinin yargılama giderinden sayılması,
+d) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme uygun olarak BOZULMASINA, 04.02.2020 gününde oy birliğiyle karar verildi.
