@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2015/1315 E. , 2020/2349 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zincirleme nitelikli zimmet, kamu görevlisinin resmi belgede zincirleme sahteciliği
+HÜKÜM : Zincirleme olarak resmi belgede sahtecilik ve atılı diğer suçtan mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Sanık ...'ın ve sanık ... müdafin süresinden sonra vaki ve sonuç ceza miktarı itibarıyla da koşulları bulunmayan duruşmalı inceleme taleplerinin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 318. maddesi uyarınca ayrı ayrı reddiyle, incelemenin duruşmasız yapılmasına karar verildikten sonra gereği düşünüldü:
+Sanıklar hakkında zimmet suçundan kamu davası açıldığı, 3628 sayılı Yasanın 17 ve 18. maddelerine göre Milli Eğitim Bakanlığının bu suçun zarar göreni olduğu, bu sıfatının gereği olarak CMK'nın 234/1-b maddesi gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için ilgili Bakanlığın dava ve duruşmalardan haberdar edilmesi gerektiği, diğer yandan aynı Kanunun 260/1. maddesine göre kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma hakkının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği, ancak dosyada adı geçen Bakanlığın duruşmadan haberdar edildiğine ilişkin bilgi ve belgeye rastlanmadığının anlaşılması karşısında; evvela davanın ve hükmün Milli Eğitim Bakanlığına bildirildiğini gösteren bilgi ve belgeler var ise dosya içine konulmasından, aksi halde anılan tebligat noksanlığının giderilerek tebellüğ belgesinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden, hükmün temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlenmesinden sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/02/2020 tarihinde oy birliğiyle karar verildi.
