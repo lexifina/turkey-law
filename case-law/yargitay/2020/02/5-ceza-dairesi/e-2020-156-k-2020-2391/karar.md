@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/156 E. , 2020/2391 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Tekirdağ 1. Ağır Ceza Mahkemesiyle Çorlu 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Yargıtay İçtihadı Birleştirme Kurulu Kararı ile Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 23/05/2000 gün ve 111-117; 27/12/2011 gün ve 2010/1-158 E. 2011/296 K. sayılı kararında vurgulandığı gibi merci tayini kararları kesin olup yetki hususu tekrar değerlendirme konusu yapılamayacağından, Dairemizce aynı dosya hakkında 20/06/2019 tarihli ve 2019/4554 Esas, 2019/6443 Karar sayılı ilamla Tekirdağ 1.Ağır Ceza Mahkemesinin yetkisizlik kararının kaldırılmış olması ve Çorlu 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tekirdağ 1. Ağır Ceza Mahkemesinin 09/07/2019 gün ve 2019/367 Esas 2019/262 Karar sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/02/2020 tarihinde oy birliğiyle karar verildi.
