@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2019/14106 E. , 2020/777 K.
+
+"İçtihat Metni"
+
+Borçlunun ödeme şartını ihlâl suçundan sanık ... hakkında açılan kamu davasının, müşteki vekilinin şikayetten vazgeçmesi nedeni ile 2004 sayılı İcra ve İflâs Kanunu’nun 354/1. maddesi gereğince düşürülmesine dair... İcra Ceza Mahkemesinin 20/09/2019 tarihli ve 2019/23 esas, 2019/24 sayılı kararına yönelik itirazın kabulü ile anılan kararın kaldırılmasına dair mercii ... Asliye Ceza Mahkemesinin 09/10/2019 tarihli ve 2019/154 değişik iş sayılı kararı aleyhine ... Bakanlığının 11/12/2019 gün ve 94660652-105-54-18876-2019-Kyb sayılı kanun yararına bozma istemini içeren yazısı ekindeki dava dosyası Yargıtay Cumhuriyet Başsavcılığının 24/12/2019 gün ve KYB.2019-130110 sayılı ihbarnamesi ile Dairemize gönderilmekle okundu.
+Anılan ihbarnamede;
+Dosya kapsamına göre, mercii tarafından yapılan itiraz incelemesi sonucunda itirazın kabulüne karar verilmesi halinde, 2004 sayılı İcra ve İflâs Kanunu'nun 353/2. maddesi yollaması ile 5271 sayılı Ceza Muhakemesi Kanunu'nun 271/2. maddesi hükmü doğrultusunda itirazın esası hakkında da karar verilmesi gerekirken bu konuda herhangi bir karar verilmeyerek, sadece Mahkeme kararının kaldırılması ile yetinilmesinde, isabet görülmediği gerekçesiyle 271 Sayılı Ceza Muhakemesi Kanunu’nun 309.maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, ... Asliye Ceza Mahkemesinin 09/10/2019 tarihli ve 2019/154 değişik iş sayılı kararının CMK’nın 309/4. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yapılmasına; 04/02/2020 tarihinde oy birliğiyle karar verildi.
