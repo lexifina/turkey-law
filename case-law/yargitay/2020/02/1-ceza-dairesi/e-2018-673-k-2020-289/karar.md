@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2018/673 E. , 2020/289 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Tasarlayarak öldürmeye teşebbüs
+HÜKÜM : TCK'nin 82/1-a, 35, 53. maddeleri uyarınca 18 yıl hapis cezası.
+
+TÜRK MİLLETİ ADINA
+Mahkemenin kabul ve uygulamasına göre, sanık ...’in suçunun vasıflandırılmasında bir isabetsizlik görülmemiş olduğundan tebliğnamedeki bozma görüşü benimsenmemiştir.
+Toplanan deliller karar yerinde incelenip, sanık ...’in mağdur ...’u nitelikli kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin suç niteliğine, TCK’nin 62. maddesinin uygulanması gerektiğine, Cumhuriyet savcısının suç niteliğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 E-2015/85 K sayılı kararı ile TCK'nin 53. maddesinin iptal edilen bölümleri nazara alınarak yeniden değerlendirme yapılmasında zorunluluk bulunması bozmayı gerektirmiş, ancak; bu husus yeniden yargılama yapılmasını gerektirmediğinden, CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, TCK'nin 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek TCK'nin 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN, re’sen de temyize tâbi bulunan hükmün tebliğnamedeki düşünce hilafına ONANMASINA, hükmolunan cezaların miktarı ve temyiz incelemesi dışında tutuklulukta geçen süre göz önüne alınarak sanığın tahliye taleplerinin reddine, 04/02/2020 gününde oy birliği ile karar verildi.
+04/02/2020 gününde verilen işbu karar Yargıtay Cumhuriyet savcısı ...'in huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ... (CMK)'in yokluğunda 06/02/2020 gününde usulen ve açık olarak anlatıldı.
