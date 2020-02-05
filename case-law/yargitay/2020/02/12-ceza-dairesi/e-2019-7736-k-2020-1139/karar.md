@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2019/7736 E. , 2020/1139 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesi uyarınca açıklanan TCK'nın 179/3-2, 62, 53. maddeleri gereğince mahkûmiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, 5237 sayılı Türk Ceza Kanununun 179/3-2, 62. maddeleri gereğince 2 ay 15 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair...12. Sulh Ceza Mahkemesinin 10/06/2014 tarihli ve 2014/436 esas, 2014/690 karar sayılı kararını müteakip sanığın denetim süresi içerisinde 10/07/2014 tarihinde nitelikli yağma suçunu işlediği ve...12. Ağır Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği ve hükmün 03/07/2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. maddesi gereğince açıklanmasına dair...33. Asliye Ceza Mahkemesinin 19/11/2015 tarihli ve 2015/626 esas, 2015/830 karar sayılı ilamını kapsayan dosya incelendi;
+Olay tarihinde sanığın 1.79 promil alkollü vaziyette idaresindeki aracı ile seyri sırasında maddi hasarlı trafik kazasına sebebiyet verdiği olayda, mahkemenin kabul ve mahkumiyete ilişkin uygulaması yerinde görülmekle yapılan incelemede;
+T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 05/02/2020 tarihinde oybirliğiyle karar verildi.
