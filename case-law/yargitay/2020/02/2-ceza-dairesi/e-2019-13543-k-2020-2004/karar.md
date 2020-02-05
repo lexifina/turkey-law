@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2019/13543 E. , 2020/2004 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın tekerrüre esas alınan Bakırköy 15. Ağır Ceza Mahkemesinin 09/09/2009 gün ve 2008/227 Esas, 2009/217 Karar sayılı ilamı ile TCK’nın 188/3. maddesi gereğince 5 yıl hapis cezasının yanı sıra 100 TL adli para cezasına da hükmedildiği halde, yalnızca hapis cezasının esas alınması ve sanık hakkında mükerrirliğe esas alınan ilamda da 5237 sayılı TCK’nın 58. maddesinin uygulanmış olması nedeniyle sanığın ikinci kez mükerrir sayılması gerekirken, mükerrirlere özgü infaz rejiminin uygulanmasına karar verilmesi ile yetinilmesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamış; TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+I) Sanık hakkında konut dokunulmazlığını bozma suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Müştekinin olay günü saat 02:00 sıralarında uyuduğunu ve saat 05:00 sıralarında uyandığında ikametinden hırsızlık yapıldığını fark ettiğini beyan ettiği ve UYAP'tan alınan güneşin doğuş ve batış çizelgesine göre yaz saati uygulaması da dikkate alındığında suç tarihinde gece vaktinin saat 05:10’da sona erdiği, bu nedenle konut dokunulmazlığını bozma suçunun gece vakti işlendiğinin anlaşılması karşısında, sanık hakkında hüküm kurulurken 5237 sayılı TCK'nın 116/4. maddesinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA,
+II) Sanık hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1- Müştekinin olay günü saat 02:00 sıralarında uyuduğunu ve saat 05:00 sıralarında uyandığında ikametinden hırsızlık yapıldığını fark ettiğini beyan ettiği ve UYAP'tan alınan güneşin doğuş ve batış çizelgesine göre yaz saati uygulaması da dikkate alındığında suç tarihinde gece vaktinin saat 05:10’da sona erdiği, bu nedenle hırsızlık suçunun gece vakti işlendiğinin anlaşılması karşısında, sanık hakkında 5237 sayılı TCK'nın 143. maddesinin uygulanmaması suretiyle eksik ceza tayini,
+2- Sanığın, hükmün verildiği 18/11/2015 tarihli duruşmada müştekinin zararını gidermek istediğini beyan etmesi karşısında; müştekinin, sanığın zarar giderme talebine karşı diyecekleri de sorulup, gerektiğinde ödeme yeri de belirlenmek suretiyle sanığa makul bir süre içerisinde zararı tazmin etme imkanı sağlanıp sonucuna göre sanık hakkında TCK'nın 168. maddesinde tanımlanan etkin pişmanlık hükümlerinin uygulama olanağının tartışılması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı isteme aykırı olarak BOZULMASINA, bozma sonrası kurulacak hükümde 1412 sayılı CMUK'nın 326/son maddesinin gözetilmesine, 05/02/2020 tarihinde oybirliğiyle karar verildi.
