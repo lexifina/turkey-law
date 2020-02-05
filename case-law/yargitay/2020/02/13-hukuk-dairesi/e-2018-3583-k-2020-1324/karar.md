@@ -1,0 +1,5 @@
+13. Hukuk Dairesi 2018/3583 E. , 2020/1324 K.
+
+"İçtihat Metni"1-..., 2-... 3-... (Çocuk) vekili ... ile 1-... ... Hizm. Tic. ve San. Ltd. Şti vekili avukat ... , 2-..., 3-... vekili avukat..., 4-... aralarındaki dava hakkında ... 25. Asliye Hukuk Mahkemesinden verilen 24/11/2015 tarih ve 2013/44-2015/404 sayılı hükmün Dairemizin 28/11/2017 tarih ve 2016/13799-2017/11661 sayılı ilamıyla bozulmasına karar verilmişti. Süresi içinde davalı ... Hizm. Tic. ve San. Ltd. Şti. ile davalı ... avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+K A R A R
+Temyiz ilamında belirtilen gerektirici nedenler karşısında usulün 440. maddesinde sayılan nedenlerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE ve aynı kanunun 442. maddesi hükmünce 465,00 (dörtyüzaltmışbeş) TL para cezası ile aşağıda dökümü yazılı 38,50 TL. kalan harcın karar düzeltme isteyen davalı ... Sağ. Hiz. Tic. ve San. Ltd. Şti.'ye, 38,50 TL. kalan harcın davalı ...'na yükletilmesine, 05/02/2020 gününde oybirliğiyle karar verildi.
