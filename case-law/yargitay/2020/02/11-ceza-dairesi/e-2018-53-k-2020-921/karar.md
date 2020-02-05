@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2018/53 E. , 2020/921 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+Sanık hakkında tekerrür uygulamasına esas alınan ilamın TCK’nin 157/1. maddesinde düzenlenen dolandırıcılık suçuna ilişkin olması ve hükümden sonra 02.12.2016 tarihinde yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu İle Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun’un 34. maddesi ile değişik CMK’nin 253/1. maddesi uyarınca, 5237 sayılı TCK’nin 141. maddesinde düzenlenen dolandırıcılık suçunun uzlaşma kapsamına alınması karşısında; 6763 sayılı Kanun’un 35. maddesi ile değişik CMK'nin 254. maddesi uyarınca aynı Kanun’un 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemi yerine getirildikten sonra, söz konusu ilam veya diğer adli sicil kayıtlarının esas alınarak TCK'nin 58. maddesinin uygulanıp uygulanmayacağı ile 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesi'nin 08.10.2015 tarih 2014/140 Esas, 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Gerekçeli kararda gösterilerek tartışılan delillere uygun şekilde; sanığın savunması inandırıcı gerekçelerle reddedilmiş, suçun sübutu kabul edilmiş, niteliği ile cezayı artırıcı ve azaltıcı sebepler ve derecesi doğru olarak belirlenmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafinin yerinde görülmeyen temyiz talebinin reddiyle hükmün ONANMASINA, 05.02.2020 tarihinde oy birliği ile karar verildi.
