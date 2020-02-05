@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/6263 E. , 2020/814 K.
+
+"İçtihat Metni"Davacı ... Tekstil Kasar Baskı San. ve Tic. A.Ş. ile davalı ... Sigorta Şirketi A.Ş. aralarındaki dava hakkında ... 2. Asliye Ticaret Mahkemesi’nden verilen 18/06/2015 gün ve 2010/173-2015/822 sayılı kararın Dairemiz’in 28.03.2018 gün ve 2015/13609-2018/3507 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davacı vekili ve davalı vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiçbirisine uygun olmayan davacı vekili ve davalı vekilinin karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00'er TL para cezalarının davacı ile davalıdan ayrı ayrı alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümleri yazılı 38,50'er TL kalan red harçlarının karar düzeltme isteyen davacı ile davalıdan alınmasına 05/02/2020 tarihinde oybirliğiyle karar verildi.
