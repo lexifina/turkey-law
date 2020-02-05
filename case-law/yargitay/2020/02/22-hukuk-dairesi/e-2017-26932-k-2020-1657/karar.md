@@ -1,0 +1,9 @@
+(Kapatılan)22. Hukuk Dairesi 2017/26932 E. , 2020/1657 K.
+
+"İçtihat Metni"MAHKEMESİ:İş Mahkemesi
+DAVA TÜRÜ: ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışındaki tüm temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Kıdem tazminatının gününde ödenmemesi durumunda ödenmesi gereken faiz mevduata uygulanan en yüksek faizdir. Faiz başlangıcı fesih tarihi olmalıdır. Somut olayda; kıdem tazminatı için fesih tarihinden itibaren faiz işletilmesi yerinde ise de, fesih tarihinin 23.12.2012 tarihi değil, 11.12.2014 tarihi olduğuna dikkat edilmemesi hatalı olmuştur.Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438/7. maddesi uyarınca aşağıda belirtilen şekilde düzeltilerek onanması uygun bulunmuştur.SONUÇ: Yukarıda açıklanan gerekçeler ile hükmün, kıdem tazminatına yönelik "1" numaralı bendinin hüküm yerinden tamamen çıkartılmasına; yerine;"1- 21.186,40-TL brüt kıdem tazminatı alacağının akdin fesih tarihi olan 11.12.2014 tarihinden itibaren işleyecek bankalarca mevduata uygulanan en yüksek faizi ile davalıdan alınarak davacıya verilmesine," rakam ve sözcüklerinin yazılmasına, hükmün bu şekilde DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde ilgilisine iadesine, 05.02.2020 tarihinde oybirliği ile karar verildi.
