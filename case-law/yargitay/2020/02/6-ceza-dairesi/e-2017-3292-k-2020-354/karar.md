@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2017/3292 E. , 2020/354 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddi
+
+İzmir 5. Ağır Ceza Mahkemesinin 2016/142 Esas, 2016/355 Karar sayılı ilâmı ile yağma suçundan verilen mahkûmiyet hükmüne karşı, sanıklar ... ve ... savunmanlarının CMK'nin 272 ve müteakip maddeleri uyarınca istinaf kanun yoluna başvurmaları üzerine; İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 16.03.2017 gün, 2017/357 Esas, 2017/385 Karar sayılı "Esastan red" kararına karşı, sanıklar ... ve ... savunmanları tarafından usûlüne uygun olarak açılan temyiz dâvası üzerine, temyiz dilekçelerinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hâkimler Kurulunun takdirine göre, sanıklar ... ve ... hakkında kurulan hükmün usûl ve mevzuata uygun olduğu gerekçesiyle, istinaf başvurularının esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanıklar ... ve ... savunmanlarının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesinin 16.03.2017 gün, 2017/357 Esas, 2017/385 Karar sayılı "İstinaf Başvurusunun Esastan Reddi” hükmünün tebliğnameye uygun olarak ONANMASINA, CMK'nin 7165 sayılı Kanun ile değişik 304. maddesi gereğince, dosyanın İzmir 5. Ağır Ceza Mahkemesine; kararın bir örneğinin İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmesine, 05.02.2020 tarihinde oy birliğiyle karar verildi.
