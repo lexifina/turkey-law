@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/35845 E. , 2020/1543 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK’nın 158/1-f-son, 62,52,53,58 maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın orijinal Iphone 4S ve Nokıa N8 marka iki adet cep telefonu 800,00 TL diye belirterek internet sitesine ilan verdiği, katılanın sanığın internette bildirdiği cep telefonu numarasından sanığa ulaştığı, sanıkla anlaşarak birer adet cep telefonu istediği, telefon görüşmesinde sanıkla anlaştığı miktar olan 800,00 TL parayı ödeyerek sanığın göndermiş olduğu kargoyu teslim aldığı,katılanın kargo paketini açtığında sanığın kendisine orijinal olmayan Çin malı bir adet Nokıa cep telefonu gönderdiğinin anlaşıldığı daha sonra katılanın sanığa ulaşamadığı gibi sanığın da katılanın parasını iade etmediği bu suretle sanığın üzerine atılı suçu işlediği iddia edilen olayda; sanık savunması, katılan beyanı ve tüm dosya kapsamından; sanığın mahkumiyetine ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Sanığın tekerrüre esas alınan ilamına konu dolandırıclık suçunun 02/12/2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nin 253. maddesine göre uzlaşma kapsamına alındığı anlaşılmakla; tekerrüre esas alınan ilam sebebi ile uyarlama yargılaması yapılarak sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanıp uygulanmayacağı hususu ve 5237 sayılı TCK.'nın 53. maddesinin (1), (2), ve (4) numaralı fıkralarıyla ilgili olarak Anayasa Mahkemesi'nin verdiği 08.10.2015 tarihli ve E.2014/140, K.2015/85 sayılı kısmi iptal kararının, 24.11.2015 tarihli Resmi Gazete'de yayımlanarak yürürlüğe girdiğinden koşulları oluşması halinde infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın temyiz itirazlarının reddiyle, hükmün ONANMASINA, 05/02/2020 tarihinde oy birliğiyle karar verildi.
