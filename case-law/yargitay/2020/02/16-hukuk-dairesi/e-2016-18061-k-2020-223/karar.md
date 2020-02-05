@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/18061 E. , 2020/223 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kadastro sonucu, ... İli Midyat İlçesi ... Köyü/Mahallesi çalışma alanında bulunan 270 ada ...,... ve 56 parsel sayılı muhtelif yüzölçümündeki taşınmazlardan; 270 ada 56 parsel sayılı taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle tarla vasfıyla ... adına ve 270 ada 44, 46, 47, 52 ve 54 parsel sayılı taşınmazlar ise, devletin hüküm ve tasarrufu altında bulunan yerlerden oldukları gerekçesiyle ham toprak vasfıyla Hazine adına tespit ve tescil edilmiştir. Davacı ..., kazandırıcı zamanaşımı zilyetliğine dayanarak, tapu iptali ve adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda feragat nedeniyle davanın reddine karar verilmiş; hüküm, Hazine vekili tarafından temyiz edilmiştir.
+Hazinenin temyizi vekalet ücretine yöneliktir. Mahkemece, davacının davasından feragat etmesi nedeniyle davanın reddine karar verilmiş olduğuna ve tespit maliki olan davalı Hazine kendisini vekille temsil ettirdiğine göre; hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca davalı Hazine lehine vekalet ücretine hükmedilmesi gerekirken, bu yönün göz ardı edilmesi isabetsiz olup, temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 05.02.2020 gününde oybirliğiyle karar verildi.
