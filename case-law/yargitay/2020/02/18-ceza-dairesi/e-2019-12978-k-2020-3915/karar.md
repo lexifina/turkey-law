@@ -1,0 +1,10 @@
+18. Ceza Dairesi 2019/12978 E. , 2020/3915 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : Mahkumiyet
+
+KARAR
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, dosya görüşüldü:
+İddianamede açıklanıp hükümde kabul edilen eyleme, 2797 sayılı Yargıtay Kanunu'nun 14. maddesi uyarınca Yargıtay Başkanlar Kurulu tarafından kabul edilip ve Yargıtay Büyük Genel Kurulu'nca onaylandıktan sonra 28/01/2020 tarih ve 31022 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Yargıtay iş bölümü kararı uyarınca, temyizin incelenmesi Yüksek (6.) Ceza Dairesinin görevine girdiğinden, Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesine, 05/02/2020 tarihinde oy birliğiyle karar verildi.
