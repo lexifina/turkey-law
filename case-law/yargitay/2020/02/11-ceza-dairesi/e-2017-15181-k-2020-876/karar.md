@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2017/15181 E. , 2020/876 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+Ayrıntıları Ceza Genel Kurulunun 14.10.2003 gün ve 232-250 sayılı, 09.10.2012 gün 2011/8-335 Esas 2012/1804 sayılı kararlarında da açıklandığı üzere, sahtecilik suçunun oluşabilmesi için belgenin nesnel olarak aldatıcılık niteliğinin bulunması ve keyfiyetin belgeden objektif olarak anlaşılması gerektiği, muhatabın hatasından, dikkatsizlik veya özensizliğinden kaynaklanan fiili iğfalin, aldatıcılık niteliğinin varlığını göstermeyeceği cihetle; suça konu olup, aslı dosya içerisinde bulunan sahte nüfus cüzdanı üzerinde heyet olarak yapılan incelemede, fotoğraf üzerinde bulunması gereken mühür izinin mevcut olmadığı gibi, belge üzerindeki fotoğrafın sonradan yapıştırılmış olduğunun çıplak gözle dahi anlaşılabilmesi karşısında, mevcut haliyle nüfus cüzdanı üzerinde yapılan sahteciliğin ilk bakışta farkedilebildiği ve belgenin aldatıcı niteliğinin bulunmadığı cihetle, yasal unsurları itibarıyla oluşmayan "resmi belgede sahtecilik" suçundan sanığın beraati yerine mahkumiyetine karar verilmesi;
+Yasaya aykırı, sanık ve müdafinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 05.02.2020 tarihinde oy birliği ile karar verildi.
