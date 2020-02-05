@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/5149 E. , 2020/771 K.
+
+"İçtihat Metni"Asıl davada ..., birleşen davada ... ile asıl ve birleşen davada davalılar ..., ..., ..., birleşen davada davalı ..., ..., ... aralarındaki dava hakkında Bursa 7.Asliye Hukuk Mahkemesinden verilen 07.06.2016 gün ve 2016/189-2016/278 sayılı hükmün Dairenin 24.04.2018 gün ve 2016/16978-2018/4426 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde asıl ve birleşen davada davacılar vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00 TL para cezasının asıl ve birleşen davada davacılardan alınarak Hazineye gelir kaydettirilmesine ve aşağıda yazılı 36,35 TL fazla alınan tashihi karar peşin harcının karar düzeltme isteyen asıl ve birleşen davada davacılara geri verilmesine 05/02/2020 tarihinde oybirliğiyle karar verildi.
