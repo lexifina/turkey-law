@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/1796 E. , 2020/326 K.
+
+"İçtihat Metni"Davacı ... İnş. Mim. Müh. Taah. San. ve Tic. Ltd. Şti. ile davalı ... arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince verilen 17.02.2015 gün ve 2013/118 E.-2015/71 K. sayılı hükmü onayan Dairemizin 21.03.2019 gün ve 2018/5174 E.-2019/1294 K. sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezası ile bakiye 20,80 TL red harcının karar düzeltme isteyen davacıya, 384,00 TL para cezası ile bakiye 20,80 TL red harcının karar düzeltme isteyen davalıya yükletilmesine, 06.02.2020 gününde oybirliğiyle karar verildi.
