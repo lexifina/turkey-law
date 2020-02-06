@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/4611 E. , 2020/861 K.
+
+"İçtihat Metni"Davacı ..., Temlik Alan ... ve davalılar ... Sigorta AŞ., ... Şeker Tarım Ürünleri Doğal Minaralli Su ve İçecekler Nakliyat Sanayi Ticaret Anonim Şirketi ve ... arasındaki dava hakkında ... 3. Asliye Hukuk Mahkemesince verilen 20/02/2015 gün ve 2010/240 Esas 2015/83 Karar sayılı hükmün, Dairemizin 17/05/2018 gün ve 2015/10711 Esas ve 2018/5162 Karar sayılı ilamı ile bozulmasına karar verilmiş olup, süresi içinde davacı ve temlik alan vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK'nın geçici 3. maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK'nın 440. maddesinde sayılan nedenlerden hiçbirisine uygun olmayan davacı ve temlik alan vekilinin karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00 TL para cezasının davacıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 38,50 TL kalan red harcının karar düzeltme isteyen davacı ve temlik alandan alınmasına 06/02/2020 tarihinde oybirliğiyle karar verildi.
