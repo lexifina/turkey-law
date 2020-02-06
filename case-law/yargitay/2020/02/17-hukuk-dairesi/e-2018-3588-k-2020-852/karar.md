@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2018/3588 E. , 2020/852 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen kararın süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacılar vekili, 14/07/2008 tarihinde davacı ...'in eşi diğer davacı ...'in babası olan destek ...'in davalıya trafik sigortalı aracı kullanırken meydana gelen tek taraflı trafik kazasında vefat ettiğini, kazanın meydana gelmesinde her ne kadar davacıların desteği kusurlu ise de, davacıların 3. kişi konumunda bulunduklarını belirterek her bir davacı için 500,00 TL olmak üzere toplam 1.000,00 TL destekten yoksun kalma tazminatının faizi ile birlikte davalıdan tahsilini talep etmiş, ıslah dilekçesi ile talebini artırmıştır.
+Davalı vekili, zamanaşımı nedeni ile davanın reddine karar verilmesi gerektiğini, ayrıca kazanın davacıların desteğinin %100 kusuru ile meydana geldiğini, bu nedenle davacıların desteklerinin kusurundan yararlanarak tazminat talebinde bulunamayacaklarını belirterek davanın reddini savunmuştur.
+Yapılan yargılama sonucu davanın kabulüne dair verilen hüküm, davalı vekilinin temyizi üzerine, Dairemizin 24.02.2016 gün ve 2015/18212-2016/2231 sayılı ilamı ile bozulmuştur. Mahkemece, uyulmasına karar verilen bozma ilamı, toplanan delillere göre; davacı ... bakımından
+açılan davanın kısmen kabulü ile 80.170,78 TL tazminatın temerrüt tarihi olan 26/10/2012 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsili ile davacıya verilmesine, davacı ... bakımından açılan davanın reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde bir usulsüzlük bulunmamasına, uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına göre davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 18,50 TL kalan onama harcının temyiz eden davacılardan alınmasına 06/02/2020 gününde oybirliğiyle karar verildi.
