@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2018/7093 E. , 2020/819 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : İzmir Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+
+Dava, davacının ilk prim tevkifatını takip eden ay başından itibaren Tarım Bağ-Kur sigortalılığının tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalı Kurum vekili tarafından istinaf yoluna başvurulması üzerine, İzmir Bölge Adliye Mahkemesi 10. Hukuk Dairesince istinaf başvurusunun kabulüne ve davanın reddine karar verilmiştir.
+İzmir Bölge Adliye Mahkemesi 10. Hukuk Dairesince verilen kararın, davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1- Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre sair temyiz itirazlarının reddi gerekir.
+2- Hukuk Muhakemeleri Kanununun “Onama Kararları” başlıklı 370. maddesinde; “Temyiz olunan kararın, esas yönünden kanuna uygun olup da kanunun olaya uygulanmasında hata edilmiş olmasından dolayı bozulması gerektiği ve kanuna uymayan husus hakkında yeniden yargılama yapılmasına ihtiyaç duyulmadığı takdirde Yargıtay'ın, kararı düzelterek onayabileceği ile karar, usule ve kanuna uygun olup da gösterilen gerekçenin doğru bulunmaması halinde, gerekçenin değiştirilerek ve düzeltilerek onanacağı” belirtilmiştir.
+İzmir Bölge adliye Mahkemesince, davalı Kurum vekilinin istinaf başvurusunun kabulüne, ilk derece mahkemesi kararının kaldırılmasına, davanın reddine dair kararının gerekçesinde 01/10/1999 tescil talebinden 01-06/2007 dönemi arasında tevkifat bulunmadığı, 01/06/2007 dönemi sonrası için uyuşmazlık bulunmadığı belirtilerek ret kararı verilmesi gerekirken bunun belirtilmeden ret kararı verilmesi usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden karar bozulmamalı, 6100 sayılı Hukuk Muhakemesi Kanunu'nun geçici 3. maddesi yollamasıyla mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: İzmir Bölge adliye Mahkemesi 10. Hukuk Dairesi Kararın gerekçe bölümünün 5. sayfasının 2. paragragına "Dava, 01/10/1999 ile tescil tarihi 01/06/2007 dönemine ilişkin olup bu döneme ilişkin intikal etmiş bir tevkifat bulunmadığından, tescil sonrası dönem yönünden de bir uyuşmazlık bulunmayıp hukuki yarar bulunmadığından" ibaresinin eklenmesi, kararın bu şekliyle DÜZELTİLEREK ONANMASINA, temyiz harcının istek halinde davacıya iadesine, 06.02.2020 gününde oybirliğiyle karar verildi.
