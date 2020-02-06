@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2017/1945 E. , 2020/1390 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı tarafınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı şirket, 2012/2013 yılı eğitim öğretim yılında öğrenci olarak bulunan davacının kızı ... Yılmaz'ın okul ücretini ödememesi nedeni ile hakkında girişilen icra takibine davalının haksız ve kötü niyetli olarak itiraz ettiğini belirterek, itirazın iptali ile takibine devamına ve %20 icra inkar tazminatının davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulü ile, ... 2. İcra Müdürlüğü’nün 2013/2826 Esas sayılı takip dosyasına vaki itirazın iptali ile takibin devamına, icra inkar tazminatı talebinin reddine karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-6502 Sayılı Tüketicinin Korunması Hakkında Kanunu’nun 3.maddesine göre tüketici; ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi, tüketici işlemi; mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder.
+6502 sayılı Yasanın 73. maddesi bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür. Bir hukuki işlemin sadece 6502 sayılı Yasada düzenlenmiş olması tek başına o işlemden kaynaklanan uyuşmazlığı tüketici mahkemesinde görülmesini gerektirmez. Bir hukuki işlemin 6502 sayılı Yasa kapsamında kaldığının kabul edilmesi için taraflardan birinin tüketici olması gerekir.
+Somut olay değerlendirildiğinde, davacı ile davalı arasındaki uyuşmazlık eğitim hizmetinden kaynaklanmakta olup, dava 6502 sayılı Tüketicinin Korunması Hakkındaki Kanun kapsamında kalmaktadır. O halde, görevli mahkeme tüketici mahkemesidir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup, taraflar ileri sürmese dahi yargılamanın her aşamasında re’sen gözetilir ve bu konuda kazanılmış hak da söz konusu olamaz. Mahkemece, görevsizlik kararı verilmesi gerekirken, davanın esasına girilerek hüküm kurulması usul ve yasaya aykırı olup, bozma nedenidir.
+2-Bozma nedenine göre davalının diğer temyiz itirazlarının bu aşamada incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle kararın BOZULMASINA, ikinci bentte yazılı nedenlerle davalının diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 06/02/2020 gününde oybirliğiyle karar verildi.
