@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/201 E. , 2020/3475 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul 32. Ağır Ceza Mahkemesiyle Konya 8. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine ve iddianamede olayın anlatılış biçimine ve Konya 8. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 32. Ağır Ceza Mahkemesinin 11/10/2019 gün ve 2019/360 E. 2019/340 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, 5271 sayılı CMK'nın 102. maddesinde öngörülen tutuklama sürelerindeki sınırların aşılmadığı, sürdürülen tutuklama tedbirinin orantılı olduğu, tutuklama koşullarında bir değişiklik bulunmadığı, esasa ilişkin inceleme sırasında tutuklama koşullarının mahkemesince değerlendirilme imkanı mevcut olduğunun anlaşılmasına göre bu aşamada sanığın tahliye isteminin REDDİNE, karardan bir suretin istemde bulunana tebliğine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/02/2020 tarihinde oy birliğiyle karar verildi.
