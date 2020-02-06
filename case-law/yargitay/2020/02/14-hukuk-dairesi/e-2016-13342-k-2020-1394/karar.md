@@ -1,0 +1,21 @@
+14. Hukuk Dairesi 2016/13342 E. , 2020/1394 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 15. Sulh Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 18/03/2013 ve 05/07/2013 günlerinde verilen dilekçelerle asıl ve birleştirilen davada ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 20/02/2016 günlü hükmün Yargıtayca incelenmesi davacı- birleştirilen davada davalı, davalı- birleştirilen davada davacı, davalı Hazine tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Asıl ve birleşen dava, 448 parsel sayılı taşınmaz üzerindeki ortaklığın giderilmesi isteğine ilişkindir.
+Mahkemece, davanın kabulü ile ortaklığın satış yoluyla giderilmesine karar verilmiştir.
+Hükmü, davacı vekili, davalılar-birleştirilen davada davacılar vekili ile davalı Hazine vekili temyiz etmiştir.
+Dava konusu taşınmazda kamulaştırma şerhi bulunduğu takdirde kamulaştırma belgeleri getirtilerek kamulaştırma işlemlerinin kesinleşip kesinleşmediği araştırılmalı, kamulaştırma kesinleşmişse kamulaştırılan kısmın ifrazı için davacıya uygun bir süre verilerek taşınmazın kalan kısmının ortaklığının giderilmesine karar verilmesi gerekir.
+Ortaklığının giderilmesi istenen taşınmaz üzerinde intifa hakkı var ise bu hak sahibinin davaya dahil edilmesi zorunludur. Satış suretiyle ortaklığın giderilmesi istenen taşınmaz üzerinde 4721 sayılı TMK'nın yürürlüğe girdiği 01.01.2002 tarihinden önce kurulmuş bir intifa hakkı varsa taşınmazın 14.3.1960 tarihli ve 1/3 sayılı Yargıtay İçtihadı Birleştirme Kararı uyarınca intifa hakkı ile yükümlü olarak satılması gerekir.
+İntifa hakkı sahibi yalnız başına bu hakkının paraya çevrilmesini, taşınmazın intifasız satışını isterse diğer paydaşların muvafakati aranmaksızın taşınmazın intifasız satışına karar verilmelidir.
+İntifa hakkı 01.01.2002 tarihinden sonra kurulmuş ise, 4721 sayılı TMK'nın 700. maddesi uyarınca “Bir paydaşın kendi payı üzerinde intifa hakkı kurması halinde, diğer paydaşlardan biri intifa hakkının kurulduğunun kendisine tebliğinden başlayarak üç ay içinde paylaşma isteminde bulunursa; satış yoluyla paylaşmada intifa hakkı, buna ilişkin paya düşecek bedel üzerinde devam eder.”
+Paydaşlığın (ortaklığın) giderilmesi davaları iki taraflı, taraflar için benzer sonuçlar doğuran davalar olup, sonuçta kazanan ve kaybeden taraftan söz edilemeyeceğinden yargılama giderleri ve vekalet ücretinin taraflara payları oranında yükletilmesi gerekir.
+Somut olaya gelince; dava konusu 448 parsel sayılı taşınmazın tapu kaydında kamulaştırma şerhi olduğu bulunduğundan yukarıda açıklanan ilkeler ışığında, mahkemece kamulaştırmaya ilişkin belgeler getirtilerek kamulaştırma işlemlerinin kesinleşip kesinleşmediğinin araştırılması, kamulaştırma işlemleri kesinleşmiş ise kamulaştırılan kısmın ifrazı için davacı tarafa uygun bir süre verilmesi ve taşınmazın kalan kısmının ortaklığının giderilmesine karar verilmesi gerekmektedir.
+Öte yandan, dava konusu taşınmaz üzerinde davalı ... lehine intifa hakkı bulunduğu anlaşıldığından 4721 sayılı TMK'nın yürürlüğe girdiği 01.01.2002 tarihinden sonra kurulan bu intifa hakkı ile ilgili TMK'nun 700.maddesi çerçevesinde araştırma ve değerlendirme yapıldıktan sonra oluşacak sonuca göre bir karar verilmesi gerekirken bu konuda herhangi bir hüküm kurulmaması doğru değildir.
+Taşınmazda pay sahibi olan davalı Hazine 492 sayılı Harçlar Kanununun 13/j maddesi gereğince harçtan muaf olduğu halde başvurma harcı ve peşin harç ile satış bedeli üzerinden alınacak binde 11,38 oranındaki harçtan taraflarla birlikte sorumlu tutulması doğru görülmemiştir.
+Yargılama giderleri ve vekalet ücretinin taraflara satış bedelinin dağıtılmasındaki oranlarda yükletilmesi gerekirken yazılı olduğu şekilde tapu kaydındaki payları oranında yükletilmesi doğru de değildir.
+Mahkemece, değinilen hususlar gözetilmeksizin yazılı şekilde hüküm kurulması doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda yazılı nedenlerle temyiz itirazlarının kabulüyle hükmün BOZULMASINA, temyiz harcının istek halinde iadesine, 06.02.2020 tarihinde oy birliği ile karar verildi.
