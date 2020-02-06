@@ -1,0 +1,6 @@
+13. Hukuk Dairesi 2017/24 E. , 2020/1438 K.
+
+"İçtihat Metni".. vekili avukat ... ile ... İnşaat Turizm San. ve Dış. Tic. Ltd. Şti. aralarındaki dava hakkında ... 1. Tüketici Mahkemesinden verilen 07/04/2016 tarih ve 2014/2190-2016/1209 sayılı hükmün davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+K A R A R
+Davalı ... İnşaat Turizm Sanayi ve Dış Ticaret Limited Şirketi'ne mahkemenin gerekçeli kararı ve davacının temyiz başvuru dilekçesi 7201 sayılı TK'nın 21. maddesine göre tebliğ edilmiştir. Oysa, davalı tarafın şirket olduğu gözetilerek TK'nın 35/4 maddesi uyarınca tebliğ işleminin yapılması gerektiğinden, mahkemece, gerekçeli karar ve davacının temyiz başvuru dilekçesinin tebliğine ilişkin yapılan işlem geçersizdir. Temyiz incelemesi yapılabilmesi için gerekçeli karar ve davacının temyiz başvuru dilekçesinin davalıya Tebligat Kanunu ve Tüzüğü hükümlerine uygun olarak tebligat yapılıp, temyiz için gerekli süre beklendikten ve bu şirket tarafından hüküm temyiz edildiğinde gerekli usuli işlemler tamamlandıktan sonra dosyanın tekrar Yargıtay’a gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın mahalline GERİ ÇEVRİLMESİNE, 06/02/2020 gününde oybirliğiyle karar verildi.
