@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2020/278 E. , 2020/1016 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davalı vekili tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+... 2. İcra Hukuk Mahkemesi'nin 06/02/2019 tarih ve 2018/681 E.-2019/103 K. sayılı kararına karşı davacılar vekili tarafından istinaf yoluna başvurulduğu, ... Bölge Adliye Mahkemesi... Hukuk Dairesi'nin 29/11/2019 tarih ve 2019/1011 E.-2019/3064 K. sayılı istinaf başvurusunun kabulüne, ilk derece mahkemesinin kararının kaldırılmasına ve yeniden esas hakkında verilen kararına karşı davalı vekili tarafından temyiz yoluna başvurulduktan sonra, davacılar vekilinin 29/01/2020 havale tarihli dilekçesi ile davadan feragat ettiği anlaşıldığından, davadan feragat hakkında Bölge Adliye Mahkemesince bir karar verilmek üzere hükmün bozulması gerekmiştir.
+SONUÇ : Davacılar vekilinin davadan feragatı hakkında Bölge Adliye Mahkemesince bir karar verilmek üzere Bölge Adliyesi Mahkemesi kararının, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca BOZULMASINA, 06/02/2020 gününde oy birliğiyle karar verildi.
