@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/31134 E. , 2020/1581 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma, özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma ve özel belgede sahtecilik suçlarından sanığın beraatine ilişkin hükümler, katılan vekili ve O yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın 06/03/2007-12/08/2008 tarihlerinde katılan şirkette muhasebe sorumlusu olarak görev yaptığı, maaş listesini şirket müdürüne imzalattıktan sonra listede değişiklik yaparak kendi maaşını yüksek göstererek bankaya faksladığı, bu şekilde atılı suçları işlediği iddia olunan somut olayda;
+Sanık savunması, katılan beyanı ile tüm dosya kapsamından banka ile yapılan yazışmada gönderildiği belirtilen talimat asılları ile fakslarının tespit edilemediği, dosyada bulunan 08/11/2007 tarihli tutanak ile dosyaların ...'a teslim edildiği, sanığın katılan şirket ile 04/12/2007 tarihinde yapılan protokol ile 01/10/2007 tarihine kadar almakta olduğu aylık brüt 20.93,51 TL'nin 01/11/2007 tarihi itibariyle 1.256,11 TL olarak ödenmesinin kararlaştırıldığı buna rağmen sanığın sigortasının 2008 yılının Mart, Nisan, Mayıs aylarında 1.744,59 TL olarak Haziran ayında da 1.773,20 TL, Temmuz ayında ise 1.854,60 TL olarak yatırılmış olması, sanığın bu konuda çalıştığı kurumun maaşını zaman zaman SSK bodrosunda düşük göstererek ödemeyi tam yaptığı ve bankaya gönderilen talimat yazısının aslının ve faks yazısının da temin edilememesi dikkate alınarak belge üzerinde inceleme yapılamadığı,iğfal kabiliyetini haiz olup olmadığı tespit edilemediği bu nedenle atılı suçların yasal unsurların oluşmadığı gerekçesine dayanan mahkemenin beraat hükümlerinde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekili ve O yer Cumhuriyet savcısının yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 06/02/2020 tarihinde oybirliğiyle karar verildi.
