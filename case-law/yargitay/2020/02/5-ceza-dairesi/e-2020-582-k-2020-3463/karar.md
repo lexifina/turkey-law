@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/582 E. , 2020/3463 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Muş 2. Ağır Ceza Mahkemesiyle Mardin 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıklar ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Muş 2. Ağır Ceza Mahkemesinin 2019/130 Esas sayılı davası ile Mardin 4. Ağır Ceza Mahkemesinin 2019/131 Esas sayılı davasının BİRLEŞTİRİLMESİNE, Mardin 4. Ağır Ceza Mahkemesinin 30/10/2019 gün ve 2019/131 E. 2019/404 K. sayılı birleştirme kararının KALDIRILMASINA, davanın Mardin 4. Ağır Ceza Mahkemesinin 2019/131 Esas dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 06/02/2020 tarihinde oy birliğiyle karar verildi.
