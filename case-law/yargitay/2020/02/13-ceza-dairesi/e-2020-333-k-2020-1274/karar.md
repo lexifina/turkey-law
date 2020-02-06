@@ -1,0 +1,13 @@
+13. Ceza Dairesi 2020/333 E. , 2020/1274 K.
+
+"İçtihat Metni"KANUN YARARINA BOZMA
+Bina içerisinde muhafaza altına alınmış eşya hakkında hırsızlık suçundan sanık ...'in, 5237 sayılı Türk Ceza Kanunu’nun 142/1-b ve 62. maddeleri uyarınca 1 yıl 8 ay hapis cezası ile cezalandırılmasına, cezasının ikinci kez mükerrirlere özgü infaz rejimine göre çektirilmesine dair Giresun 2. Asliye Ceza Mahkemesi'nin 05/10/2012 tarihli ve 2012/331 esas, 2012/436 sayılı kararma karşı, Adalet Bakanlığı'nın 30/12/2019 gün ve 94660652-105-28-17824-2019-Kyb sayılı yazısı ile Yargıtay Cumhuriyet Başsavcılığı'nın 06/01/2020 gün ve 2020/1420 sayılı ihbarnamesiyle Dairemize gönderildiği,
+
+MEZKUR İHBARNAMEDE;
+
+Dosya kapsamına göre,
+1- Benzer bir olay sebebiyle Yargıtay 13. Ceza Dairesinin 2018/14894 esas, 2019/10584 karar sayılı ilamında "..Suça konu şort ve gömleğin değerinin tespit edilerek, sonucuna göre suç tarihindeki brüt asgari ücretin onda birinden az olduğunun anlaşılması karşısında, sanık hakkında değer azlığı nedeniyle 5237 sayılı TCK’nın 145. maddesinin uygulanması gerekip gerekmeyeceğinin gözetilmemesi..." şeklinde belirttiği üzere, olay günü müştekinin sorumlu müdür olduğu marketten, müştekinin beyanına göre 13.25 Türk lirası değerinde 1 kg çay hırsızlayan sanık hakkında 5237 sayılı Kanun'un 145. maddesi uyarınca cezadan indirim yapılması veya ceza verilmekten vazgeçilmesi hususları tartışılmadan, yazılı şekilde karar verilmesinde;
+2- Sanığın mahkumiyetine karar verilmekle birlikte sanık hakkında ikinci kez mükerrir olduğundan bahisle tekerrür uygulandığı görülmüş ise de, birinci kez tekerrür hükümleri uygulandığı belirtilen Giresun Ağır Ceza Mahkemesi'nin 29/09/2005 tarihli ve 2004/101 esas, 2005/344 sayılı kararında sanık hakkında tekerrür hükümlerinin uygulanmadığı anlaşılmakla, her ne kadar adli sicil kaydına göre hükümlünün mükerrir olduğu sabit ise de, hakkında birinci kez tekerrür hükümlerinin uygulanması gerektiği, dolayısıyla ikinci kez tekerrür hükümlerinin uygulanamayacağı gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediğinden anılan kararın bozulması gerektiğinin ihbar olunduğu anlaşılmıştır.
+
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Giresun 2. Asliye Ceza Mahkemesi’nin 28/11/2012 tarihli ve 2012/331 esas sayılı ek kararına yönelik kanun yararına bozma istemi üzerine Yargıtay 2. Ceza Dairesi'nin 06.03.2014 tarih, 2014/9056 esas ve 2014/6090 karar sayılı kararı ile incelendiği, yeniden gelen kanun yararına bozma talebinin daha önce incelemede bulunan Yargıtay 2. Ceza Dairesi tarafından incelenmesi uygun görüldüğünden Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 06/02/2020 tarihinde oybirliğiyle karar verildi.
