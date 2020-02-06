@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2019/10659 E. , 2020/1684 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan bilgi ve belgelere göre, dava konusu... Mahallesi 221 ada 8 parsel sayılı taşınmazın kamulaştırılmasına ilişkin ... Büyükşehir Belediye Başkanlığının 16.10.2012 tarihli, 4769 sayılı Encümen Kararı ile bu kararın dayanağı olan 1/5000 ölçekli nazım imar planı değişikliği ve 1/1000 ölçekli uygulama imar planı değişikliğine ilişkin 12.05.2011 tarihli, 467 sayılı Belediye Meclisi kararının ... 1. İdare Mahkemesinin 23.02.2015 tarihli 2013/363 E.-2015/200 K. sayılı kararı ile iptal edildiği, bu kararın Danıştay 6.Dairesinin 22.12.2015 tarihli 2015/7767 E. - 2015/7721 K. sayılı kararı ile onandığı ve nihayet aynı Dairenin 14.05.2019 tarihli, 2016/12726 E. - 2019/4127 K. sayılı karar düzeltme talebinin reddi kararı ile kesinleştiği anlaşıldığından, konusuz kalan dava hakkında karar verilmesine yer olmadığına karar verilmesi gerektiğinden,
+Mahkeme kararının açıklanan nedenle taraf vekillerinin temyiz itirazları doğrultusunda H.U.M.K'nun 428. maddesi uyarınca BOZULMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 06/02/2020 gününde oybirliğiyle karar verildi.
