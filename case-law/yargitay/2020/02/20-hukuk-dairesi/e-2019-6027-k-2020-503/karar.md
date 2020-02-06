@@ -1,0 +1,8 @@
+20. Hukuk Dairesi 2019/6027 E. , 2020/503 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Kısıtlı adayı hakkında vesayet hukukuna ilişkin olarak açılan davada İstanbul 4. Sulh Hukuk, Nazilli 2. Sulh Hukuk ve Kuşadası Sulh Hukuk Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, 4721 sayılı TMK'nın 405. maddesi uyarınca vasi atanmasına ilişkindir.
+İstanbul 4. Sulh Hukuk Mahkemesince kısıtlı adayının adresinin “Özel ... Engelli Bakım Merkezi ...olduğu; Nazilli 2. Sulh Hukuk Mahkemesince kısıtlı adayının “...” adresinde bulunan Kuşadası Özel Su Yanı Bakım Merkezi adresinde kaldığı; Kuşadası Sulh Hukuk Mahkemesince ise kısıtlı adayının MERNİS adresinin ... olduğu olduğu gerekçesiyle yetkisizlik kararı verilmişse de kısıtlı adayının hangi tarihten itibaren bakımevinde kaldığına, bakımevinde kalmaya başlamadan önceki yerleşim yeri adresinin neresi olduğuna ve kısıtlı adayının halen nerede olduğuna dair araştırma yapılmamıştır. Bu nedenle, kısıtlı adayının hangi tarihten itibaren bakımevinde kaldığı, bakımevinde kalmaya başlamadan önceki yerleşim yeri adresinin neresi olduğu ve kısıtlı adayının halen nerede bulunduğu araştırılıp kısıtlı adayının varsa bakımevinde bulunan ve kısıtlı adayı hakkındaki sosyal inceleme raporlarını da içeren özlük dosyası sureti ve kısıtlı adayı ile ilgili verilmiş bir kısıtlama kararı varsa bu karar da dosya arasına getirtildikten sonra merci tayini incelemesi yapılmak üzere dosyanın Dairemize gönderilmesi için mahkemesine GERİ ÇEVRİLMESİNE 06/02/2020 tarihinde oy birliğiyle karar verildi.
