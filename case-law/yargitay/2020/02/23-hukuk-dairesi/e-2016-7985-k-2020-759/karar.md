@@ -1,0 +1,17 @@
+23. Hukuk Dairesi 2016/7985 E. , 2020/759 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki kayıt kabul davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik verilen hükmün süresi içinde davalı iflas idaresi vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin davalı müflis aleyhine iş mahkemesinde dava açtığını, alınan mahkeme ilamına dayanılarak takip yaptığı sırada davalı şirketin iflasına karar verildiğini, müvekkilinin alacağının iflas masasına kaydı için yapılan başvuru sonucunda iflas masasının sadece 29.671,77 TL 'lik alacağın kaydının kabul edildiğini, kalan 11.112,26 TL 'lik kısmının reddedildiğini ileri sürerek reddedilen alacak kaleminin iflas masasına kaydedilmesini talep ve dava etmiştir.
+Davalı iflas idaresi vekili, davanın süresinde açılmadığını, davacı alacağının miktarına ilişkin alınan bilirkişi raporuna göre alacağın masaya kaydının yapıldığını savunarak davanın reddini istemiştir.
+Mahkemece iddia, savunma, bilirkişi raporu ve dosya kapsamına göre, davacının iflas masasına kaydı gereken alacağının 50.169,76 TL olarak belirlendiği, faiz miktarının da 33.922,67 TL olduğu, davacının toplam 40.784,03 TL 'nin iflas masasına kaydedilmesi için başvuruda bulunduğu, iflas masası tarafından 29.671,77 TL 'lik miktarın iflas masasına kaydedildiği, kalan 11.112,26 TL 'lik kısmın reddedilerek masaya kaydedilmediği anlaşılmakla davacı vekilinin 11.112,26 TL faiz alacağının iflas masasına kaydına karar verilmiştir.
+Kararı, davalı iflas idaresi vekili temyiz etmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, müflis davalı şirket iflas idaresi vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiştir.
+2-Dava, alacağın iflas masasına kayıt kabul istemine ilişkindir. İİK'nın 235. maddesine göre, kural olarak sıra cetveline itiraz edenler, cetvelin ilanından itibaren 15 gün içinde ticaret mahkemesine dava açabilirler. Ancak aynı Kanun'un 223. maddesi hükmüne göre alacaklı tebligata elverişli adresini bildirip kararın tebliği için avans yatırmışsa 15 günlük dava açma süresi, kararın tebliğ tarihinden itibaren işlemeye başlar.
+Somut olayda, iflas sıra cetveli, son olarak 02.12.2013 tarihli Ticaret Sicil Gazetesin'de ilan edilmiştir. Davacı kayıt başvurusu sırasında tebliğ avansı yatırmamıştır. Buna rağmen iflas sıra cetvelinin 18.12.2013 tarihinde davacıya bilgi mahiyetinde ayrıca tebliğ edildiği görülmüştür.
+Dava dosyasında mevcut harçlandırma formu, tevzi formuna göre dava 31.12.2013 tarihinde açılmış olup ilan tarihine göre yasal 15 günlük hak düşürücü süreden sonra davanın açıldığı anlaşılmaktadır. Hak düşürücü süre, dava şartı olup, yargılamanın her aşamasında mahkemece re'sen gözetilmesi gerekmektedir. Bu durumda mahkemece, hak düşürücü süre geçtikten sonra açılan davanın HMK'nın 114/2 ve 115/2. maddeleri uyarınca dava şartı yokluğundan usulden reddine karar verilmesi gerekirken, yazılı şekilde hüküm kurulması doğru olmamıştır.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, müflis davalı şirket iflas idaresi vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA, peşin harcın istek halinde iadesine, karar düzeltme yolu kapalı olmak üzere 06.02.2020 tarihinde oy birliğiyle karar verildi.
