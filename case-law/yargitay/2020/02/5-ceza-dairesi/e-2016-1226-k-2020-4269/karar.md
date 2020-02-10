@@ -1,0 +1,24 @@
+5. Ceza Dairesi 2016/1226 E. , 2020/4269 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sanık ... hakkında zincirleme basit zimmet, diğer sanıklar hakkında bu suça yardım etme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanık ... hakkında zincirleme basit zimmet suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Anayasa Mahkemesinin 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 08/10/2015 tarihli ve 2014/140 Esas, 2015/85 sayılı TCK'nın 53/1. maddesiyle ilgili iptal Kararının infaz aşamasında nazara alınması mümkün görülmüş, bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Suçu TCK'nın 53/1-a maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği kabul edilen sanık hakkında aynı Yasanın 53/5. maddesinin uygulanması sırasında, sadece 53/1-a maddesindeki hak ve yetkileri kullanmasından yasaklanmasına karar verilmesi yerine, hangi hak ve yetkiye ilişkin olduğu gösterilmeksizin maddenin tümünü kapsayacak ve infazda tereddüt oluşturacak biçimde hüküm kurulması,
+Kanuna aykırı, sanık müdafin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı
+
+gerektirmediğinden aynı Kanunun 322. maddesi uyarınca hüküm fıkrasının 1 no'lu bendinin 7. paragrafının "Suçu 5237 sayılı TCK'nın 53/1-a maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işleyen sanığın aynı Kanunun 53/5. madde ve fıkrası gereğince, ayrıca, cezasının infazından sonra başlamak üzere TCK'nın 53/1-a maddesinde belirtilen hak ve yetkileri kullanmaktan 2 yıl 6 ay süreyle yasaklanmasına," şeklinde değiştirilmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+Sanıklar ... ve ... hakkında zincirleme basit zimmet suçuna iştirak etmekten kurulan mahkumiyet hükümlerine yönelik temyiz itirazlarının incelenmesinde ise;
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+TCK'nın 247/1, 39, 43, 62. maddelerinin bu sıra dahilinde uygulanması gerektiği nazara alınmadan hüküm kurulması suretiyle TCK'nın 61/5. maddesine muhalefet edilmesi,
+5237 sayılı TCK'nın 61. maddesi uyarınca temel ceza belirlenirken, söz konusu maddenin 1. fıkrasında yedi bent halinde sayılan hususlarla aynı Kanunun 3. maddesinin 1. fıkrasındaki "suç işleyen kişi hakkında işlenen fiilin ağırlığıyla orantılı ceza ve güvenlik tedbirine hükmolunur" şeklindeki yasal düzenlemeler ile dosyaya yansıyan bilgi ve kanıtlar birlikte ve isabetle değerlendirilip, denetime olanak verecek şekilde ve somut gerekçeler de gösterilmek suretiyle ilgili kanun maddesindeki cezanın alt ve üst sınırları arasında takdir hakkının kullanılması zorunluluğuna uyulmayarak, olayın oluş biçimine ve dosya içeriğine uygun olmayan şekilde, hukuki statüsü farklı olan sanık ...'nın eylemlerinin tamamına iştirak etmeyen sanıklar hakkında temel cezanın asli fail ... ile aynı oranda olacak şekilde alt sınırdan uzaklaşılarak belirlenmesi suretiyle 5237 sayılı TCK'nın 3/1. maddesindeki orantılılık ilkesine aykırı olarak fazla ceza tayini,
+İştirak halinde suçu işlediği iddia olunan sanıklardan birinin yaptığı ödemeye açıkça karşı çıkmayan diğer suç ortaklarının da pişmanlık hükümlerinden yararlandırılması gerektiği nazara alınarak, sanık ...’nın kovuşturma aşamasında zimmet miktarının tamamını ödediği ve sanıkların da açıkça karşı çıkmaması nedeniyle, haklarında TCK'nın 248/2. maddesi uyarınca etkin pişmanlık hükümlerinin uygulanması gerektiğinin gözetilmemesi,
+Sanık ...'in iştirak ettiği zimmet eylemine konu 7.262,00 TL'nin suç tarihi olan 2009 yılı itibarı ile ekonomik koşullar ve paranın alım gücü nazara alındığında değerinin azlığı karşısında, hakkında TCK'nın 249/1. maddesi uygulanarak cezasında indirim yapılması gerektiğinin dikkate alınmaması,
+Anayasa Mahkemesinin 08/10/2015 tarihli ve 2014/140 Esas, 2015/85 sayılı iptal Kararının 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle TCK'nın 53/1. maddesiyle ilgili yeniden değerlendirme yapılmasında zorunluluk bulunması,
+
+Kanuna aykırı, sanık ...'in ve sanık ... müdafin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA 10/02/2020 tarihinde oy birliğiyle karar verildi.
