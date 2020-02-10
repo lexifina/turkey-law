@@ -1,0 +1,8 @@
+19. Ceza Dairesi 2019/33882 E. , 2020/1175 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 7258 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihlerine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Açılan kamu davasının niteliğine göre, suçtan doğrudan doğruya zarar görmediği ve bu nedenle davaya katılma hakkı bulunmadığı halde mahkemece kanuna aykırı gerekçeyle kamu davasına katılan olarak kabulünün, şikayetçiye bu niteliği ve dolayısıyla kanun yoluna başvurmak hak ve yetkisini kazandırmadığı anlaşıldığından, adı geçen kurum vekilinin temyiz isteminin, tebliğnameye uygun olarak, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 317. maddesi uyarınca REDDİNE, 10.02.2020 tarihinde oy birliğiyle karar verildi.
