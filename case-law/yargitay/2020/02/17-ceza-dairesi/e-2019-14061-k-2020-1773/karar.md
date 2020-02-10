@@ -1,0 +1,8 @@
+17. Ceza Dairesi 2019/14061 E. , 2020/1773 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlali
+HÜKÜMLER : İstinaf isteminin esastan reddi, temyiz isteminin reddi
+
+Mardin 2. Asliye Ceza Mahkemesinin 2018/106 Esas ve 2018/318 Karar sayılı ilamı ile hırsızlık, iş yeri dokunulmazlığının ihlali ve mala zarar verme suçlarından verilen mahkumiyet hükümlerine karşı, sanığın CMK'nın 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Gaziantep Bölge Adliye Mahkemesi 7. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 29.11.2018 gün, 2018/3701 Esas ve 2018/2268 Karar sayılı "Red, Esastan Red" ve 27.05.2019 gün, 2018/3701 Esas ve 2018/2268 Karar sayılı "Temyiz İsteminin Reddi" kararlarına karşı, sanık tarafından usulüne uygun olarak açılan temyiz davası incelenip görüşüldü:
+Sanığın kendisine 09/01/2019 tarihinde tebliğ edilen hükme karşı, 5271 sayılı CMK'nın 291. maddesinde belirtilen yasal süreden sonra 15/05/2019 günü yaptığı temyiz isteminin Bölge Adliye Mahkemesi tarafından CMK'nın 296/1. maddesi ile verilen yetkiye dayanılarak reddedildiği, sanığın CMK'nın 296/2. maddesindeki düzenleme ile temyizi kabil hale getirilen bu karara karşı temyiz talebinde bulunduğu, Bölge Adliye Mahkemesince verilen temyiz isteminin reddine ilişkin 27.05.2019 tarihli, 2018/3701 Esas ve 2018/2268 Karar sayılı ek kararda bir isabetsizlik görülmediği anlaşılmakla CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Bölge Adliye Mahkemesi kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİNE, 10.02.2020 tarihinde oy birliğiyle karar verildi.
