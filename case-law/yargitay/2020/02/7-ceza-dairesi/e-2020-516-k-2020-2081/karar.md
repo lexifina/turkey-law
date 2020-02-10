@@ -1,0 +1,20 @@
+7. Ceza Dairesi 2020/516 E. , 2020/2081 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dairemizin 23.12.2019 tarihli ve 2019/5723 Esas, 2019/39277 karar sayılı ilamı ile sanıklar ... ve ... müdafiinin temyiz inceleme isteğinin reddine karar verilmiş olup, Yargıtay Cumhuriyet Başsavcılığı tarafından 21.01.2020 tarihli ve 7- 2015/341908 sayılı yazısı ile Dairemiz kararının kaldırılarak adı geçen sanıklar müdafiinin süresi içerisinde olan temyiz istemi üzerine inceleme yapılarak hükmün bozulması telep edilmiş olmakla,
+Yargıtay Cumhuriyet Başsavcılığının itirazı yerinde görüldüğünden, 6352 sayılı Yasa ile değişik CMK'nun 308/3. maddesi gözetilerek itirazın kabulüne,
+Dairemizin 23.12.2019 tarihli ve 2019/5723 Esas, 2019/39277 Karar sayılı kararının kaldırılarak yeniden yapılan incelemede;
+Tüm dosya kapsamından, sigaraların ele geçirildiği çuvallarda bulunan etikette gönderici kısmında ... , alıcı kısmında ise ... yazıldığının anlaşılması karşısında, belirtilen kişilerin beyanları alındıktan sonra sanıkların hukuki durumu hakkında bir karar verilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi,
+Kabule göre de;
+1. Sanıklar hakkında suç tarihinde yürürlükte bulunan ve 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasanın 89. maddesiyle değişik 5607 sayılı Yasanın 3/18-son cümle delaletiyle anılan Yasanın 3/5. maddesi ve fıkrası uyarınca temel cezanın belirlenmesinden sonra 3/10. madde ve fıkrası gereğince uygulama yapılması ve yine aynı Yasanın 3/22. maddesinin de uygulama şartlarının oluşup oluşmadığının değerlendirilmesi gerektiği gözetilmeden yazılı şekilde hüküm tesisi,
+2. 24/11/2015 tarihli 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08/10/2015 tarihli ve 2014/140 esas, 2015/85 karar sayılı iptal kararı ile 5237 sayılı TCK’nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+3. Dava konusu kaçak sigaraların 5607 sayılı Kanunun 13/1. maddesi yollamasıyla TCK'nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerekirken yazılı şekilde karar verilmesi,
+4. Dairemizce de kabul gören Yargıtay Ceza Genel Kurulu'nun 08.04.2014 tarihli ve 2013/7-591 Esas, 2014/171 Karar sayılı kararında ayrıntıları belirtildiği gibi; suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işleniş yer ve zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özellikler birlikte değerlendirilip, sanık ...'ın eylemlerini bir suç işleme kararının icrası kapsamında gerçekleştirip gerçekleştirmediği ve hakkında TCK'nun 43. maddesinin uygulanıp uygulanmayacağı hususlarının tartışılarak belirlenmesi bakımından;
+Temyiz incelenmesine konu bu dosyaya ilişkin suç tarihinin 28.01.2015, iddianame düzenleme tarihinin ise 17.02.2015 olduğu,
+UYAP sorgulamasında halen derdest olan Aksaray 1. Asliye Ceza Mahkemesi'nin 2019/787 Esas sayılı dosyada suç tarihinin 29.10.2014, iddianame düzenleme tarihinin ise 16.04.2019 olduğu,
+Bu dosyalardaki eylemlerin benzer suç vasfına yönelik olduğu gözetilerek suç tarihine ve işlenen suçun niteliğine göre adı geçen sanığın eylemlerinin TCK'nun 43. maddesi kapsamında zincirleme biçimde kaçakçılık suçunu oluşturup oluşturmadığının takdir ve değerlendirilmesi bakımından dosyaların incelenmesi, gerektiğinde birleştirilmesi ve sonucuna göre sanık ...'ın hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanıklar ... ve ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 10.02.2020 tarihinde oy birliğiyle karar verildi.
