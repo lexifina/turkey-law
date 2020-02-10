@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/17803 E. , 2020/314 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Uygulama kadastrosu sırasında, ... İli ... İlçesi ... Mahallesi çalışma alanında ve tapuda ... ve müşterekleri ile Hazine adına kayıtlı bulunan eski 670 parsel sayılı 14.250,00 metrekare yüzölçümündeki taşınmaz, 119 ada ... parsel numarasıyla ve 15.428,46 metrekare yüzölçümlü olarak; Hazine adına kayıtlı eski 762 parsel sayılı 12.500,00 metrekare yüzölçümündeki taşınmaz, 119 ada 422 parsel numarasıyla ve 11.877,60 metrekare yüzölçümlü olarak tespit edilmiştir. Davacı Hazine vekili, uygulama kadastrosu sırasında Hazine adına kayıtlı eski 762 (yeni 119 ada 422) parsel sayılı taşınmazın yüzölçümünün azaldığını ve eksikliğin komşu yeni 119 ada 420 parsel sayılı taşınmazda kaldığını ileri sürerek dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, dava konusu 119 ada 420 ve 422 parsel sayılı taşınmazların uygulama tespiti gibi tescillerine karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 10.02.2020 gününde oybirliği ile karar verildi.
