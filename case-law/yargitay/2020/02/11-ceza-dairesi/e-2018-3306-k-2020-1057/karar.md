@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2018/3306 E. , 2020/1057 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanığın 2008 model Ssang Young marka .... şasi No'lu Actyon Sports 2.0, 4X4 T model araç 09/09/2008 tarihinde 34 UD 9773 plaka ile ... adına tescilli olmasına rağmen aynı aracı katılanın yetkilisi olduğu ...a Otomotiv Kauçuk San. Dış. Tic. Ltd. şirketine 18/09/2008 tarihli sahte fatura düzenleyerek satmak suretiyle özel belgede sahtecilik suçunu işlediği iddia edildiği olayda; aracın 28/10/2008 tarihinde Küçükçekmece Trafik Tescil Şube Müdürlüğünde Mersa şirketi adına kayıt ve tescil edildiği ve tescil belgesi tanzim edildiği, İlçe Emniyet Müdürlüğünün 21.03.2016 tarihli yazısına göre işlerin yoğunluğundan bilgisayar kayıtları yapılmadan mevcut belgelere istinaden motorlu araçlar tescil ve trafik belgelerinin düzenlendiği, araç tescilinin bilgisayar kayıtları yapılırken aynı aracın başka plakada tescilli olduğunun görülmesi üzerine araç tescil kaydının yapılmadığının belirtilmiş olması karşısında; belgelerin gerçekliğinin İlçe Emniyet Müdürlüğü tarafından yapılan mutat araştırma sonucu tespit edildiği, araştırma sonunda belgenin sahteliğinin ortaya çıkması nedeniyle hukuki sonuç doğurmayacağından özel belgede sahtecilik suçunun unsurları itibarıyla oluşmayacağı gözetilmeden, sanığın beraati yerine yazılı şekilde mahkumiyetine hükmolunması,
+Yasaya aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 10.02.2020 tarihinde oy birliği ile karar verildi.
