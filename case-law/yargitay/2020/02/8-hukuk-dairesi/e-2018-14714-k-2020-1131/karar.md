@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2018/14714 E. , 2020/1131 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Elatmanın Önlenmesi
+
+K A R A R
+
+1.Davalılar ... ve ...'a gerekçeli kararın doğrudan Tebligat Kanunu'nun 21/2. maddesine göre tebliğ edildiği anlaşılmaktadır.
+Tebligat Kanunu'nun 10. maddesi gereği tebligat ilk olarak şahsa bilinen en son adresinde yapılır, Tebligat Kanunu'nun 21. maddesi gereğince de kendisine tebligat yapılacak kimse veya tebligat yapılabilecek kimselerden hiçbiri gösterilen adreste bulunmaz veya tebellüğden imtina ederse, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza mukabilinde teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber, adreste bulunmama halinde tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine, varsa yönetici veya kapıcıya da bildirir; bilinen son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi bilinen en son adresi kabul edilir ve tebligat buraya yapılır. Mernis adresine yapılan tebligatın da iade edilmesi halinde, Tebligat Kanunu'nun 21/2. maddesine göre tebligatın yapılması gerekir.
+Hal böyle olunca; yukarıda belirtilen davalılar ... ve ...'a gerekçeli karar tebliğinin Tebligat Kanunu hükümlerine aykırı şekilde, usulsüz yapıldığı anlaşılmıştır. Açıklanan bu sebeplerle bahsi geçen davalılara gerekçeli karar tebligatının usulüne uygun olarak 7201 sayılı Tebligat Kanunu hükümleri uyarınca yöntemine uygun bir biçimde yapılması, bu noksanlığın yerine getirilmesi, temyiz süresinin beklenmesi,
+2.Dava konusu 2715 parsel sayılı taşınmazın tapu kaydının ilk tesisinden itibaren tüm tedavülleriyle birlikte (resmi senet ve dayanak belgeler, kadastro tutanağı, dayanak tapu kaydı, ifraz belgeleri, imar cetvelleri gibi) ilgili Tapu Müdürlüğünden temini ile evraka eklenmesi, taşınmaz yenileme, imar veya ifraz vs. gibi bir işlem görmüşse bu işlem belirtilerek yeni oluşan ada parsel numarasının bildirilmesi ve tapu kaydının dosya içine alınması, ondan sonra gönderilmesi için, dosyanın Yerel Mahkemesine GERİ ÇEVRİLMESİNE, 10.02.2020 tarihinde oy birliğiyle karar verildi.
