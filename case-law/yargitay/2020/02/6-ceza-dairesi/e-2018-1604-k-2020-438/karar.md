@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2018/1604 E. , 2020/438 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma, kişiyi hürriyetinden yoksun kılma
+HÜKÜM : İstinaf isteminin esastan reddi
+
+Ankara 12. Ağır Ceza Mahkemesi’nin 12/04/2017 tarihli ve 2016/184 Esas, 2017/151 Karar sayılı ilamı ile mağdurlar ... ve ...’a karşı yağma ve kişiyi hürriyetinden yoksun kılma suçlarından sanık ... hakkında verilen beraat kararına karşı, katılanlar vekilinin CMK 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 31/10/2017 tarihli ve 2017/1506 Esas, 2017/1918 Karar sayılı ilamı ile "İstinaf başvurusunun ESASTAN REDDİNE" karar verildiği, katılanlar vekilince usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında verilen kararın usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, katılanlar vekilinin temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 31/10/2017 tarihli ve 2017/1506 Esas, 2017/1918 Karar sayılı hükmünün tebliğnameye uygun olarak ONANMASINA, dosyanın ilk derece mahkemesine gönderilmesine, 10/02/2020 tarihinde oy birliğiyle karar verildi.
