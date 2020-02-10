@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2019/6421 E. , 2020/928 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, hak sahibi konumundaki davalıya yersiz olarak ödenen aylıkların yasal faizi ile tahsili istemine ilişkindir.
+Mahkemece, hükümde belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-) Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davacı Kurum vekilinin sair temyiz itirazlarının reddi gerekir.
+2-) 5510 sayılı Yasanın 96. maddesinde, “Kurumca işverenlere, sigortalılara, isteğe bağlı sigortalılara gelir veya aylık almakta olanlara ve bunların hak sahiplerine, genel sağlık sigortalılarına ve bunların bakmakla yükümlü olduğu kişilere, fazla veya yersiz olarak yapıldığı tespit edilen bu Kanun kapsamındaki her türlü ödemeler;
+a)Kasıtlı veya kusurlu davranışlarından doğmuşsa, hatalı işlemin tespit tarihinden geriye doğru en fazla on yıllık sürede yapılan ödemeler, bu ödemelerin yapıldığı tarihlerden,
+b)Kurumun hatalı işlemlerinden kaynaklanmışsa, hatalı işlemin tespit tarihinden geriye doğru en fazla beş yıllık sürede yapılan ödemeler toplamı, ilgiliye tebliğ edildiği tarihten itibaren (Değişik ibare:13.02.2011 - 6111 S.K./44. mad) yirmi dört ay içinde yapılacak ödemelerde faizsiz, (Değişik ibare:13.02.2011 - 6111 S.K./44.mad) yirmi dört aylık sürenin dolduğu tarihten sonra yapılacak ödemelerde ise bu süre sonundan, itibaren hesaplanacak olan kanunî faizi ile birlikte, ilgililerin Kurumdan alacağı varsa bu alacaklarından mahsup edilir, alacakları yoksa genel hükümlere göre geri alınır. Alacakların yersiz ödemelere mahsubu, en eski borçtan başlanarak borç aslına yapılır, kanunî faiz kalan borca uygulanır. …” hükmünü içermektedir.
+Kabule göre de; Mahkemece, yersiz ödenen aylıklar nedeniyle, faizin başlangıç tarihi belirlenirken, her bir ödeme tarihine göre ayrı ayrı belirlenmesi gerekirken, bütün ödemelere dava tarihi itibariyle faiz işletilmesi usul ve yasaya aykırı olup, bozma nedenidir
+Ne var ki; bu aykırılıkların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 günü yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesinin yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ : 1-Hükmün (1) bendinin silinerek yerine "9.061,10 TL yersiz ödemenin her bir aylığın ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine" ibaresinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, 10/02/2020 gününde oybirliğiyle karar verildi.
