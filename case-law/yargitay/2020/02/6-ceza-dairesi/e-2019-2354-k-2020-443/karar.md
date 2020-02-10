@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2019/2354 E. , 2020/443 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli yağmaya teşebbüs
+HÜKÜM : Mahkumiyet
+
+Ankara 12. Ağır Ceza Mahkemesi’nin 17/04/2018 tarihli ve 2018/206 Esas, 2018/226 Karar sayılı ilamı ile mağdur ...’e karşı yağma suçundan verilen mahkumiyet hükmüne karşı, sanıklar ... ve ... savunmanlarının CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesince duruşmalı yapılan inceleme sonucu verilen 09/04/2019 tarihli ve 2019/942 Esas, 2019/765 Karar sayılı ilamı ile "Sanıklar ... ve ... haklarında, katılan ...'e yönelik nitelikli yağma suçundan kurulan ve hukuka aykırı bulunan Ankara 12. Ağır Ceza Mahkemesi'nin 17/04/2018 günlü 2018/206 Esas, 2018/226 Karar sayılı hükümlerinin Ceza Muhakemesi Kanununun 280. maddesinin 2. fıkrası uyarınca KALDIRILMASINA ve sanıklar ... ve ... hakkında katılan ...'e yönelik nitelikli yağmaya teşebbüs suçundan; TCK'nin 149/1-a-c-d-h, 35/2, 53/1. maddeleri uyarınca 5 yıl 10 ay hapis cezası ve hak yoksunluğuna" karar verildiği, katılan ... vekili ile sanıklar ... ve ... savunmanlarınca usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanıklar ... ve ... hakkında kurulan hükmün Ankara 14. Bölge Adliye Mahkemesince usul ve mevzuata aykırı olduğu gerekçesi ile kaldırılarak sanıklar hakkında yeniden kurulan hükümde hukuka aykırılık bulunmadığından, katılan ... vekili ile sanıklar ... ve... savunmanlarının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle,
+Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesince duruşmalı yapılan inceleme sonucu verilen 09/04/2019 tarihli ve 2019/942 Esas, 2019/765 Karar sayılı hükmünün tebliğnameye uygun olarak ONANMASINA, dosyanın ilk derece mahkemesine gönderilmesine, 10/02/2020 tarihinde oy birliğiyle karar verildi.
