@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2020/27 E. , 2020/323 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kullanım kadastrosu sonucunda, ... İlçesi ... Mahallesi çalışma alanında bulunan 303 ada 443 parsel sayılı 5.804,67 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı şerhi yazılarak, çalılık vasfı ile Hazine adına tespit ve tescil edilmiştir. Davacı ..., taşınmazın bir bölümünün murisi olan ... in zilyetliğinde olduğunu ileri sürerek dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, dava konusu ... ada 443 parsel sayılı taşınmazın tapu kaydının beyanlar hanesine, "13.01.2014 tarihli teknik bilirkişi raporuna ekli krokide (A) harfi ile gösterilen 1.748,00 metrekarelik mavi renk ile taralı alan, ... oğlu ... 'nun zilyetliğindedir" şerhinin yazılmasına karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 10.02.2020 gününde oybirliği ile karar verildi.
