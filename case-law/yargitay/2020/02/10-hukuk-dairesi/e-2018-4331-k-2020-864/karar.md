@@ -1,0 +1,41 @@
+10. Hukuk Dairesi 2018/4331 E. , 2020/864 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : Bölge Adliye Mahkemesi 33. Hukuk Dairesi
+
+Dava, prime esas kazancın tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın reddine dair verilen karara karşı davacı vekili tarafından istinaf yoluna başvurulması üzerine, İstanbul Bölge Adliye Mahkemesi 33. Hukuk Dairesince davacı yönünden istinaf başvurularının esastan reddine dair karar verilmiştir.
+İstanbul Bölge Adliye Mahkemesi 33. Hukuk Dairesince verilen kararın, davacı vekilince temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+I-İSTEM:
+Davacı vekili dilekçesinde, davacının davalı işveren nezdinde tır şoförü olarak 01.08.2005-01.04.2015 tarihleri arasında asgari ücret + sefer primi karşılığı çalıştığını, aylık 2 sefer yaptığını, sefer primlerinin sigorta primlerine yansıtılmadığını, davacının asgari ücret + 450 Euro sefer primi aldığını belirterek sefer primlerinin sigorta primlerine işlemesine karar verilmesini istemiştir.
+II- CEVAP:
+Davalı şirket vekili; davacının davalı işyerinde asgari ücretle çalıştığını, ücret bordrolarının ihtirazi kayıtsız imzalandığını, davacının iddia ettiği gibi işyerinde sefer primi ödemesi bulunmadığını, yurtdışına gidenlere yol harcırahı verildiğini, verilen bu ödemelerin SGK primlerine dahil olmadığını belirterek davanın reddini istemiştir.
+Feri Müdahil Kurum vekili; davacının çalışmalarında Kurum kayıtlarının esas olduğunu, işyerine asılan dönem bordrolarına rağmen davacının şikayette bulunmadığını, Kurumun dava açılmasına sebebiyet vermediğini belirterek davanın reddini istemiştir.
+III- MAHKEME KARARI:
+A- İLK DERECE MAHKEME KARARI
+Mahkemece, davanın reddine dair karar verilmiştir.
+İSTİNAF SEBEPLERİ:
+Davacı vekili istinaf dilekçesinde özetle; davacının uluslararası tır şoförü olarak davalı işyerinde çalıştığını, 20 yıl çalışan tecrübeli tır şoförünün asgari ücretle çalışmasının hayatın olağan akışına aykırı olduğunu, davacıya her yurtdışı seferinde 450 Euro ücret ödendiğini, ayrıca harcırah altında sefer esnasında kullanılacak mazot, otel, otoyol ücretleri v.s harcamaların ödendiği belge ile ispatlanmış olmasına rağmen davanın reddine karar verilmesinin yerinde olmadığını belirterek ilk derece mahkemesi kararının kaldırılmasını istemiştir.
+B- BAM KARARI
+Bölge Adliye Mahkemesince, davacı vekilinin, istinaf başvurusunun HMK 353/1-b-1 maddesi gereğince esastan reddine dair karar verilmiştir.
+TEMYİZ KANUN YOLUNA BAŞVURU VE NEDENLERİ:
+Davacı vekili aynı gerekçelerle İstanbul BAM 33. Hukuk Dairesi Kararının bozulması istemiştir.
+IV- İLGİLİ HUKUK KURALLARI VE İNCELEME:
+Davanın temel yasal dayanağı olan 506 sayılı Kanunun 77. maddesinin 1. fıkrasında, sigortalılarla işverenlerin 1 ay için ödeyecekleri primlerin hesabında esas alınacaklara yer verilerek (a) bendinde, sigortalıların o ay için hak ettikleri ücretler, (b) bendinde, prim, ikramiye ve bu nitelikteki her çeşit istihkaktan sigortalılara o ay içinde ödenenler, (c) bendinde, idare veya yargı organlarınca verilen karar gereğince (a) ve (b) bentlerinde yazılı kazançlar niteliğinde olmak üzere sigortalılara o ay içinde yapılan ödemeler belirtilmiş, 2. fıkrasında, sigorta primlerinin hesabına esas tutulacak kazançların aylık tutarının belirlenmesinde dikkate alınmayacak ödeme ve yardımlar sıralanarak bunlar arasında yolluklara yer verilmiş, 5510 sayılı Kanunun 01.10.2008 günü yürürlüğe giren 80. maddesinin 1. fıkrasında bu kez “görev yollukları” ibareleriyle benzer düzenleme yapılmıştır. Buna göre, maddenin 2. fıkrasında sayılan istisnalara girmemesi koşuluyla hizmet akdi karşılığı elde edilen gelirlerden sigorta primi kesilmesi asıldır.
+Türk Dil Kurumu Sözlüğü’nde yolluk; yol gideri olarak ödenen para, harcırah olarak tanımlanmış, 6245 sayılı Harcırah Kanununun 3. maddesinde, bu Kanunda geçen harcırahın, bu Kanuna göre ödenmesi gereken yol gideri, gündelik, aile gideri ve yer değiştirme giderinden birini, birkaçını veya tamamını ifade ettiği, 5. maddesinde, harcırahın; yol gideri, yevmiye, aile gideri ve yer değiştirme giderini içerdiği, ilgilinin, bu Kanun hükümlerine göre bunlardan birine, birkaçına veya tamamına hak kazanabileceği belirtilmiştir.
+Diğer taraftan 28.08.2008 tarihli Resmi Gazete’de yayımlanarak 01.10.2008 günü yürürlüğe giren Sosyal Sigorta İşlemleri Yönetmeliği’nin 103. maddesinde, değinilen 77. ve 80. maddelere koşut düzenleme yapılmış, 28.09.2008 tarihinde Resmi Gazete’de yayımlanarak yürürlüğe giren 5510 sayılı Kanunun 4. maddesinin 1. Fıkrasının (a) ve (b) Bentleri Kapsamındaki Sigortalılar İle Sadece Genel Sağlık Sigortasına Tabi Sigortalıların Prime Esas Tutulacak Kazançlarına Dair Tebliğ’in “Prime tabi tutulmayacak kazançlar” başlığını taşıyan 2.3. maddesinde,
+“2.3.1 - Ayni yardımlar;
+2.3.3 - Görev yollukları;
+Görev yolluklarından ne anlaşılması gerektiği, işverenlerin sigortalılar için ödediği yollukların neleri kapsadığı, 6245 sayılı Harcırah Kanununun 3'üncü maddesinde açıklanmıştır.
+Buna göre, anılan maddede belirtilen yol masrafı, gündelik, aile masrafı ve yer değiştirme masrafı niteliğinde yapılan ödemeler yolluk kapsamındadır.
+Bu bakımdan, sigortalılara bireysel iş sözleşmesine veya toplu sözleşmeye dayanılarak ve işveren tarafından sigortalının geçici bir görevle başka yere gönderilmesi veya görev yerini değiştirmesi dolayısıyla verilen ve yolluk kavramına giren ödemeler prime esas kazanca dahil edilmeyecektir….” düzenlemesine yer verilmiş, 01.09.2012 günü Resmi Gazete’de yayımlanarak yürürlüğe girip anılan Tebliği ilga eden İşveren Uygulama Tebliği’nin “Prime Esas Kazancın Tespitine İlişkin Usul ve Esaslar” başlıklı 7. maddesinde,
+“7.8 - Prime Tabi Tutulmayacak Kazançlar
+7.8.1 - Ayni Yardımlar
+7.8.3 - Görev Yollukları
+Görev 6245 sayılı Harcırah Kanununun 3 üncü maddesinde açıklanmıştır.
+Anılan maddede belirtilen yol masrafı, gündelik, aile masrafı ve yer değiştirme masrafı niteliğinde yapılan ödemeler yolluk kapsamındadır.
+Bu bakımdan, sigortalılara bireysel iş sözleşmesine veya toplu sözleşmeye dayanılarak ve işveren tarafından sigortalının geçici bir görevle başka yere gönderilmesi veya görev yerini değiştirmesi dolayısıyla verilen ve yolluk kavramına giren ödemeler prime esas kazanca dâhil edilmeyecektir.” hükmü öngörülmüştür.
+Yukarıdaki yasal düzenlemeler ve açıklamalar ışığında yapılan değerlendirmede, uluslar arası nakliyat faaliyetini yürüten işverene ait işyerlerinde hizmet akdine tabi şoför olarak çalışanlara yurt dışı görevlendirmelerde “sefer primi”, “sefer yolluğu”, “harcırah” adı altında işverenlerce gerçekleştirilen ödemeler, 506 sayılı Kanunun 77. maddesinde yer alan “yolluk” veya 5510 sayılı Kanunun 80. maddesindeki “görev yolluğu” ibareleriyle teknik ve somut olarak tam anlamıyla örtüşmediğinden, bu tür uyuşmazlıklar yönünden maddelerdeki kavramlar, yalnızca araca bağlı zorunlu giderler şeklinde anlaşılmalı, başka anlatımla, sigortalılara söz konusu adlar altında yapılan ödemeler içerisinden yalnızca araca bağlı zorunlu harcamalar ayrıştırılıp geri kalan tutar sigorta primine esas kazanca dâhil edilmeli, iddianın kanıtlanması konusunda 6100 sayılı Kanun hükümleri uygulanmalıdır. Buna göre inceleme konusu dosyada yer alan yazılı belgeler irdelenmeli, ödemeler değinilen kapsamda ayrıştırmaya tabi tutulmalı, belgelerin, ait olduğu çalışma dönemi bakımından yazılı delil oluşturacağı gözetilerek elde edilecek sonuca göre hüküm kurulmalıdır.
+Yukarıda belirtilen bu maddi ve hukuki olgular göz ardı edilerek, yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve İstanbul Bölge Adliye Mahkemesi 33. Hukuk Dairesinin istinaf başvurularının esastan reddine ilişkin kararının kaldırılarak, İlk Derece Mahkemesince verilen hüküm bozulmalıdır.
+SONUÇ : İstanbul Bölge Adliye Mahkemesi 33. Dairesi kararının HMK’nın 373/1 maddesi gereği kaldırılarak temyiz edilen ilk derece mahkemesi hükmünün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, dosyanın kararı veren İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, 10.02.2020 gününde oybirliğiyle karar verildi.
