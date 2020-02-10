@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2020/505 E. , 2020/1742 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : 1- Sanıklar ... ve ... hakkında resmi belgede sahtecilik suçundan, beraat
+2- Sanık ... hakkında resmi belgede sahtecilik ve dolandırıcılık suçlarından, beraat
+
+Dolandırıcılık ve resmi belgede sahtecilik suçundan sanık ...’nin, resmi belgede sahtecilik suçundan sanıklar ... ve ...’ın beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'nin katılan ...Ş. ile genel kredi sözleşmesi imzaladığı ve bu sözleşmeye istinaden diğer sanıklar ... ile ...'ın yetkilisi olduğu .... Hayvancılık Gıda Nak. Tur. San. ve Tic. A.Ş.’ye ait, keşideci imzası sahte olarak atılan çeki verdiği, katılan banka tarafından kredi borcunun ödenmemesi üzerine yapılan takibat neticesinde çekin sahte olduğunun ortaya çıktığı, bu şekilde sanık ...'nin dolandırıcılık ve resmi belgede sahtecilik, sanıklar ... ile ...'ın resmi belgede sahtecilik suçunu işledikleri iddia edilen olayda, 03/09/2014 tarihli iddianame ile sanık ... hakkında dolandırıcılık ve resmi belgede sahtecilik suçlarından, sanıklar ... ile ...'ın resmi belgede sahtecilik suçundan kamu davasının açılması karşısında; sanık ...'ye yüklenen eylemin, 5237 sayılı TCK'nın 158/1-j maddesinde öngörülen “tahsis edilmemesi gereken bir kredinin açılmasını sağlamak maksadıyla” nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını oluşturup oluşturmadığına ilişkin delilleri takdir ve değerlendirmenin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken yargılamaya devamla yazılı şekilde hükümlerin kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 10/02/2020 tarihinde oybirliğiyle karar verildi.
