@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2018/4642 E. , 2020/950 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 22.Hukuk Dairesi
+
+-K A R A R-
+Davalı ...Ş. vekili Avukat ...’ün UYAP sistemi üzerinden gönderdiği 28/09/2017 tarihli dilekçeyle vekillikten çekildiği, bundan sonra yapılacak tebligatların müvekkili şirketin Poligon Cad. Buyaka 2 Sitesi, No.8, Kule:1 Kat:0-6 ... 34471 ... adresine yapılmasını talep ettiği, ancak söz konusu dilekçeye dosya içerisinde fiziki olarak rastlanmadığı gibi vekillikten çekilme dilekçesinin davalı ...Ş.’ye tebliğ edilmediği, Bölge Adliye Mahkemesi kararının ve temyiz dilekçesinin davalı asıl ... Sigorta A.Ş. yerine vekillikten çekilen vekilin dosyada hiç bildirilmeyen İnönü Mahallesi Alpkaya Cad. No:35 D.1 Ataşehir/... adresinde muhtar ... imzasına tebliğ edildiği anlaşılmakla, davalı asil ... Sigorta A.Ş.’ye usulüne uygun olarak vekillikten çekilme dilekçesi, Bölge Adliye Mahkemesi karar ilamı ve temyiz dilekçesinin tebliğ edilerek, tebligat parçasının dosyaya eklenmesi, beklenmesi gereken yasal süre geçtikten sonra temyiz incelemesi yapılmak üzere her halükarda gönderilmesi için dosyanın Bölge Adliye Mahkemesi’ne GERİ ÇEVRİLMESİNE 10/02/2020 tarihinde oybirliğiyle karar verildi.
