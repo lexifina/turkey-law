@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2017/2515 E. , 2020/428 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma, tehdit, kasten yaralama
+HÜKÜM : Beraat, Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+Oluş ve dosya içeriğine göre; olay günü mağdur ...'ın mahalleden tanıdığı sanık ile karşılaştığı, sanığın mağdurun kolunu tutup "Seninle konuşmamız lazım" dediği, birlikte taksi durağına gidip taksiye binerek oturdukları mahalledeki harabeler civarına geldikleri, sanığın mağdur ...'dan mağdur ...'ı arayıp çağırmasını istediği, mağdur ...'ın telefonla mağdur ...'ı arayıp yanına çağırdığı, ancak mağdur ...'ın gelmek istememesi üzerine sanığın, mağdur ...'ın elindeki cep telefonunu alarak ...'a hitaben "Gelmezsen senin ananı avradını sinkaf ederim, ... elimde, buraya geleceksin, yoksa eve gelip seni evden alır döverim" dediği, mağdur ... geldiğinde sanığın elindeki bıçağı yere saplayarak "Ya kombine yolu tarafına gideceğiz ya da bekar evine gideceğiz, bu gün ikinizin de kanı dökülecek, niye telefonumu açmıyorsunuz, nasıl telefon kullanıyorsunuz, telefonlarınızı alıp kullanmasını öğrenene kadar geri vermeyeceğim" diyerek mağdurlardaki telefonları çekip aldığı, birlikte bekar evine gittikleri, burada sanığın mağdurlara "Siz yanlış adamsınız, kahpesiniz, telefonlarımı neden açmıyorsunuz" diyerek tehditlerini sürdürdüğü, belinde bulunan bıçağı masanın üzerine koyup elektrik kablolarını birbirine sararak mağdurların vücutlarının muhtelif yerlerine vurduğu, "Elektrik vereceğim" diyerek tehdit edip mağdurlara "Telefonlarınız artık bende kalacak, arefe günü geri vereceğim" dediği ve birlikte evden ayrıldıkları olayda; sanığın eyleminin nitelikli yağma ve kişiyi hürriyetinden yoksun kılma suçlarını oluşturduğu gözetilmeden, mağdurların sanığı suçtan kurtarmaya yönelik sonradan değişen beyanlarına itibar edilip delillerin takdirinde yanılgıya düşülerek yazılı şekilde kasten yaralama ve tehdit suçlarından mahkumiyet, yağma suçundan beraat kararı verilmesi,
+Bozmayı gerektirmiş, o yer Cumhuriyet Savcısı ile sanık ... savunmanının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle isteme uygun olarak BOZULMASINA, 10/02/2020 tarihinde oy birliğiyle karar verildi.
