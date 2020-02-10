@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/2072 E. , 2020/359 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-... 2-... arasındaki davadan dolayı ... 5. Tüketici Mahkemesince verilen 12.06.2017 gün ve 2016/378 E.-2017/715 K. sayılı hükmü onayan Dairemizin 14.11.2018 gün ve 2018/3805 E.-2018/4473 K. sayılı ilamı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezasının davacıya yükletilmesine, 6502 sayılı Kanun'un 73. maddesi gereğince tüketici mahkemeleri nezdinde tüketiciler, tüketici örgütleri ve Bakanlıkça açılacak davalar her türlü harçtan muaf olduğundan davacıdan harç alınmasına yer olmadığına, 10.02.2020 gününde oybirliğiyle karar verildi.
