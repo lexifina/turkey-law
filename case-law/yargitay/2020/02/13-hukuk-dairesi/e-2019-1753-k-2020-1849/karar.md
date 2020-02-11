@@ -1,0 +1,10 @@
+13. Hukuk Dairesi 2019/1753 E. , 2020/1849 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı ilk derece mahkemesi sıfatıyla Korgan Asliye Hukuk Mahkemesince (Tüketici Mahkemesi Sıfatıyla) verilen 2017/20 esas 2018/37 karar sayılı davanın kabulüne yönelik olarak verilen hükme karşı yapılan istinaf başvurusunun esastan reddine dair ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi'nin 2018/2083-2019/84 karar sayılı kararının süresi içinde davalılar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+K A R A R
+Davacı, 10.02.2016 tarihinde dava konusu otomobili satın aldığını, sonraki tarihte yetkili servis eliyle yapılan kontrol neticesinde aracın kaputunda boya atması olduğunun belirlendiğini, bu haliyle aracın ayıplı olduğunu ileri sürerek; dava konusu otomobilin ayıpsız misli ile değişimine karar verilmesini talep etmiştir.
+Davalılar ilk derece yargılama makamına sunmuş oldukları yanıt dilekçeleri ile dava konusu aracın ayıplı olmadığını savunarak davanın reddine karar verilmesini istemişlerdir.
+İlk derece yargılama makamınca, davanın kabulüne, karar verilmiş; davalıların istinaf talepleri, ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince incelenerek, davalıların istinaf başvurularının esastan reddine karar verilmiştir. Bu karar, süresi içinde her iki davalı tarafından temyiz edilmiş olmakla, dosya incelendi, gereği konuşulup düşünüldü.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle davaya konu aracın her türlü takyidattan ari olarak davalılara iadesinin gerektiğinin anlaşılmasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda dökümü yazılı 2.083,62 TL kalan harcın davalı ... Oto'dan, 2.083,10 TL kalan harcın davalı .... A.Ş'den alınmasına, dosyanın ilk derece mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, 11/02/2020 gününde oybirliğiyle karar verildi.
