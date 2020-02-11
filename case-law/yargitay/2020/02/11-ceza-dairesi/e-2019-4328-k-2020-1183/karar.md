@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2019/4328 E. , 2020/1183 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+... Sanayi Sitesi Mensupları Toplu İşyeri Yapı Kooperatifi yönetim kurulu başkanı olan sanık ...’ın kooperatif adına kendi imzası dışında kooperatif üyesi iki kişiden birinin imzası ile çek düzenlemesi gerektiği halde tek imza ile suça konu çeki düzenleyerek, kooperatifin eski üyesi olan ve kooperatif adına tek imza ile çek keşide edilemeyeceğini bilen sanık ...’e verdiği, sanık ...’in de çeki cirolayarak katılana verdiği, daha sonra sanık ...’un bankaya çeki ödemeden men talimatı verdiği iddiasıyla açılan kamu davasında; 5237 sayılı TCK'nin 204/1. maddesindeki resmi belgede sahtecilik suçunun oluşması için belgenin sahte olarak düzenlenmesi, başkasını aldatacak şekilde değiştirilmesi veya sahte olarak düzenlenen belgenin kullanılması eylemlerinden birisinin gerçekleştirilmesinin gerektiği, sanık ...’ın yöneticisi olduğu kooperatif adına tek imza ile çek keşide etmesinin sadece çeki geçersiz hale getireceği, resmi bir belgenin sahte olarak düzenlenmesi, değiştirilmesi yahut kullanılmasından söz edilemeyeceğinden maddi unsurları oluşmayan resmi belgede sahtecilik suçundan sanıkların beraatleri yerine, yazılı şekilde mahkumiyetlerine karar verilmesi,
+Yasaya aykırı, sanık ... ve müdafi ile sanık ... müdafinin temyiz talepleri bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebepten dolayı, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 11/02/2020 tarihinde oy birliği ile karar verildi.
