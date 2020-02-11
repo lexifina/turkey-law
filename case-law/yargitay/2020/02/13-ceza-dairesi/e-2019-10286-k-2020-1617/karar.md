@@ -1,0 +1,18 @@
+13. Ceza Dairesi 2019/10286 E. , 2020/1617 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığını ihlal, mala zarar verme
+HÜKÜMLER : Mahkumiyet, hükmün açıklanmasının geri bırakılması
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık ... hakkında konut dokunulmazlığının ihlali suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Sanık hakkında konut dokunulmazlığının ihlali suçundan 5271 sayılı CMK'nın 231/5. maddesi uyarınca verilen “hükmün açıklanmasının geri bırakılması” kararına karşı, 19.12.2006 tarihinde yürürlüğe giren 5560 sayılı Kanun’un 23. maddesi ile eklenen CMK'nın 231/12. fıkrası uyarınca itiraz yasa yolu açık olup temyiz olanağı bulunmadığından, CMK’nın 264/1. maddesi uyarınca sanığın yasa yolu ile merciinde yanılması sanığın hakkını ortadan kaldırmayacağından, aynı maddenin 2. fıkrası uyarınca itirazı incelemeye görevli ve yetkili mahkemeye iletilmek üzere, dosyanın incelenmeksizin mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığı’na İADESİNE,
+II-Sanık ... hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün, 2014/140 esas ve 2015/85 sayılı kararı da nazara alınarak anılan maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ...’nın temyiz istemi yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+III-Sanık ... hakkında hırsızlık ve sanık ... hakkında konut dokunulmazlığının ihlali suçlarından kurulan hükümlere yönelik temyiz istemlerinin incelenmesine gelince;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; konut dokunulmazlığının ihlali suçunun sanık ... tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-Sanık ...'un aşamalarda değişmeyen savunmasına göre, kahvehanede otururken olay öncesinde tanıdığı diğer sanık ...'nın paraya ihtiyacı olduğunu kuşlarını satmak istediğini söyleyerek kendisinden yardımcı olmasını istemesi üzerine kuş satışı ile uğraşan arkadaşı tanık ...'u aradığını durumu ona anlattığını bu nedenle tanığın evine birlikte gittiklerini söylediği, sanık ...'nın da savunmasında kuşların satışı konusunda sanık ...’dan yardımcı olmasını istediğini, kuşları ... ile birlikte onun tanıdığı tanık ...’a satarken yakalandıklarını beyan ettiği ve müştekinin olay günü gece 01:00’de çatıdan ses gelmesi üzerine çatıya çıktığında bir kişinin atlayarak kaçtığını gördüğünü söylediğinin anlaşılması karşısında; sanık ...'un hırsızlık suçundan beraati yerine hatalı değerlendirme ile yazılı şekilde mahkumiyetine karar verilmesi,
+2-(1)numaralı bozma nedeni doğrultusunda, her iki sanığın birlikte konut dokunulmazlığınının ihlali suçunu işledikleri sabit olmadığı halde, sanık ... hakkında verilen cezada 5237 sayılı TCK’nın 119/1-c maddesi ile artırım yapılması,
+Bozmayı gerektirmiş, sanıklar ... ve ...’nın temyiz istemleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 11.02.2020 gününde oy birliğiyle karar verildi.
