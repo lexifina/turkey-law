@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2016/5196 E. , 2020/2099 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı Kanuna muhalefet
+HÜKÜM : Sanık ... hakkında beraat; diğer sanık hakkında hükümlülük, müsadere, aracın tescil sahibine iadesine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Katılan ... vekilinin sanık ... hakkındaki hükme yönelik temyiz itirazlarının incelenmesinde;
+Suç tarihinde yürürlükte bulunan 5237 sayılı TCK'nun 66. maddesinin 1. fıkrasının (e) bendine göre suç için asli dava zamanaşımı süresinin 8 yıl olduğu, zamanaşımını kesen en son işlem olan sanıkların savunmalarının alındığı 24.02.2011 tarihinden itibaren 8 yıllık asli dava zamanaşımının temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla katılan ... vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca hükmün BOZULMASINA, anılan maddeler uyarınca sanık ... hakkındaki davanın zamanaşımı nedeniyle 5271 sayılı CMK'nun 223/8. maddesine göre DÜŞÜRÜLMESİNE,
+II) Sanık ... ile katılan ... vekilinin sanık ... hakkındaki hükme ve nakil aracına yönelik temyiz itirazlarının incelenmesinde ise;
+1. Ele geçirilen kaçak eşyanın miktarına göre, temel cezada TCK'nun 3/1 ve 61. maddesi uyarınca teşdit uygulanarak alt sınırdan uzaklaşılması suretiyle hüküm kurulması gerekirken, alt sınırdan hüküm kurmak suretiyle eksik ceza tayini,
+2. TCK'nun 53. maddesinin uygulanması açısından 24.11.2015 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 E. - 2015/85 K. sayılı kararı gözönünde bulundurularak hüküm oluşturulmasının gerekmesi,
+3. Sanığın aşamalardaki savunmasında nakil aracının kendisine ait olduğunu beyan etmesi, yargılama sırasında da ... Akaryakıt Ltd. Şirketi’ni temsilen ...vekilinin davaya konu aracın kiraya verildiğini iddia ederek iadesini talep etmesi karşısında; davaya konu nakil aracının iyi niyetli 3. kişiye ait olup olmadığının tespiti bakımından, Emniyet Müdürlüğü’nden aracın tescil evrakları istenilip, kayıt maliki dinlenilerek, aracın hangi sebeple sanığa verildiği belirlenip dava konusu nakil aracına ilişkin sanığın savunması da birlikte değerlendirilerek, aracın iyi niyetli üçüncü kişiye ait olup olmadığı belirlendikten sonra müsaderesine ya da iadesine karar verilmesi gerektiği gözetilmeden eksik soruşturma ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık ... ile katılan ... vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 11.02.2020 tarihinde oy birliğiyle karar verildi.
