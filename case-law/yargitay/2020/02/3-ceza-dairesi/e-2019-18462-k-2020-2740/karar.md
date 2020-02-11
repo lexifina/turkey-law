@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2019/18462 E. , 2020/2740 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1)Mağdur hakkında, hükme esas alınan Alaşehir Devlet Hastanesinde tek uzman hekim tarafından düzenlenen 09.05.2011 tarihli raporunda "Sağ el 1. metakarp kırıklı çıkığı tespit edilmiş ve malunion olup sağ el 1. parmak fonksiyonlarında işlevin sürekli zayıflaması gelişmiştir, hayat fonksiyonlarını orta (3) derecede etkileyecek nitelikte olduğunu, yaşamını tehlikeye sokmadığı, basit tıbbi müdahale ile giderilemez" olduğunun belirtildiği, raporun duyularından veya organlarından birinin sürekli zayıflamasına neden olup olmadığı yönünde yetersiz olduğu anlaşılmakla, mağdurun tüm tedavi evrakları ile birlikte en yakın Adli Tıp Kurumuna sevki ile, TCK'nin 86. ve 87. maddelerini kapsayacak nitelikte rapor alınarak sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması,
+Kabule göre de;
+2)Sanığın mağdura karşı kasten yaralama eylemi sonucunda mağdurdaki yaralanmanın duyularından veya organlarından birinin işlevinin sürekli zayıflamasına ve orta (3) derecede kemik kırığı oluşacak şekilde yaralayan sanık hakkında en ağır cezayı gerektiren sonuçtan dolayı bir defa cezalandırılması gerekmekte olup, 5237 sayılı TCK'nin 86/1. maddesinin uygulanmasından sonra TCK'nin 87/1-a ve 87/1-son. maddelerinin uygulanması ile yetinilmesi gerekirken, uygulama yeri bulunmayan TCK'nin 87/3. maddesi ile artırım yapılmak suretiyle fazla cezaya hükmolunması,
+3)Sanığın mağdura karşı kasten yaralama eylemi sonucunda mağdurun duyularından ve organlarından birinin sürekli zayıflaması ve orta (3) derecede kemik kırığı oluşacak şekilde yaralayan sanık hakkında, TCK’nin 86/1. maddesi uyarınca temel ceza belirlenirken, TCK'nin 61. maddesindeki ölçütler ve TCK'nin 3. maddesindeki cezada orantılılık ilkesi gereğince alt sınırdan uzaklaşmak gerektiği halde asgari hadden ceza verilmesi suretiyle sanığa eksik ceza tayini,
+4)Kasti suçtan verilen hapis cezasına mahkumiyetin kanuni sonucu olarak, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, CMUK'un 326/son maddesi gereğince kazanılmış hakkın dikkate alınmasına, 11.02.2020 gününde oy birliğiyle karar verildi.
