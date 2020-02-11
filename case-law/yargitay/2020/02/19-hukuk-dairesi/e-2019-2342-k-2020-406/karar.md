@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2019/2342 E. , 2020/406 K.
+
+"İçtihat Metni"
+Davacı ... Tur. Eğitim Sağ. İnş. San. ve Tic. A.Ş. vekili Av. ... ile davalılar 1-... Mimarlık İnş.Teknik Müşavirlik Tur. Gıda Tic. Ltd. Şti. 2-... - O ve N Mimarlık vekili Av. ... aralarındaki itirazın iptali davası hakkında Bakırköy 6.Asliye Ticaret Mahkemesi'nden verilen 2013/164 esas 2015/800 karar sayılı ve 15/10/2015 tarihli hükmün davalılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği görüşülüp düşünüldü.
+- K A R A R -
+Heyetçe incelenmesine gerek görülen Küçükçekmece 4. İcra Müdürlüğü’nün 2012/3449 esas sayılı icra takip dosyası aslı ya da onaylı suretinin dosya arasına alınarak birlikte gönderilmesi için dosya Dairemizin 2018/2078 esas ve 2018/3720 karar sayılı ve 02/07/2018 tarihli kararı ile geri çevrilmesine rağmen dosyanın geri çevirme gereğinin yerine getirilmeden gönderildiği görülmüştür.
+Geri çevirme gereklerinin titizlikle yerine getirilmemesinin ilgililerin sorumluluğunu doğuracağı kuşkusuzdur. Gecikmeye mahal vermeden Küçükçekmece 4. İcra Müdürlüğü’nün 2012/3449 esas sayılı icra takip dosyasının aslı veya onaylı örneğinin (yeniden geri çevirmeye mahal verilmemesi, bu doğrultuda; içeriğinde takip talebi, ödeme emri, tarih şerhli ödeme emri tebligat parçası, takibe itiraz dilekçesinin bulunduğunun özellikle kontrol edilerek) eklenerek birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 11.02.2020 gününde oybirliğiyle karar verildi.
