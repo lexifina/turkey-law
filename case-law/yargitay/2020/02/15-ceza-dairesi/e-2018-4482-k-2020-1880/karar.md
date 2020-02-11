@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2018/4482 E. , 2020/1880 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : 5237 sayılı TCK'nın 155/1, 52/2, 50/1-a, 52/2-4 maddeleri gereğince mahkumiyet
+
+Güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Hükümden önce 05/08/2017 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 7035 sayılı Kanun'un 21. maddesi ile 5271 sayılı CMK'nın 291. maddesinin birinci fıkrasında düzenlenen ve bölge adliye mahkemelerinin kararlarına karşı yedi gün olarak öngörülen temyiz süresinin on beş gün olarak değiştirildiği; ancak bölge adliye mahkemelerinin faaliyete geçtiği 20/07/2016 tarihinden önce verilen ve Yargıtay'dan geçen dosyalar hakkında 5320 sayılı Yasanın 8. maddesi uyarınca hüküm kesinleşinceye kadar 1412 sayılı CMUK'un 305 ila 326. maddelerinin uygulanması gerektiği ve 1412 sayılı CMUK'un 310. maddesi uyarınca da temyiz süresinin bir hafta olduğu gözetilmeden, hüküm fıkrasında kanun yoluna başvuru süresinin 15 gün olduğu belirtilmek suretiyle yanıltıcı ifade kullanılmış olması karşısında; sanığın yedi günlük yasal süresi geçtikten sonra yaptığı temyiz isteminin süresinde olduğu kabul edilerek ve Dairemizin bozma ilamı doğrultusunda dosyanın uzlaştırma bürosu gönderildiği, ancak; uzlaştırmanın sağlanamadığı belirlenerek yapılan incelemede;
+Sanığın ... plaka sayılı aracı katılan ...’ın işyerinden kiralayıp kira süresi bitmesine rağmen teslim etmediği, bu suretle üzerine atılı suçu işlediğinin iddia edildiği somut olayda; sanık savunması, katılan beyanı, tanık beyanı ve tüm dosya kapsamından, sanığın üzerine atılı suçu işlediğinin sabit olduğu gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Adli sicil kaydına göre tekerrüre esas sabıkası bulunan sanık hakkında 5237 sayılı TCK'nın 58. maddesi uyarınca mükerrirlere özgü infaz rejiminin uygulanmaması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 11/02/2020 tarihinde oybirliğiyle karar verildi.
