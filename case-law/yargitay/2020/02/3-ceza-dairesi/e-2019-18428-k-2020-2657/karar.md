@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2019/18428 E. , 2020/2657 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten Yaralama
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü,
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+1) Sanık hakkında hüküm kurulurken Avrupa İnsan Hakları Mahkemesinin (Hadjianastassiou/Yunanistan, 16.12.1992; .../Hollanda, 19.04.1994; ... .../İspanya 09.12.1994; .../İspanya, 09.12.1994) kararlarında, Türkiye Cumhuriyeti Anayasasının 141/3. maddesinde, 5271 sayılı CMK'nin 34, 230 ve 289. Maddeleri ile Yargıtay Ceza Genel Kurulunun 05/05/2015 tarih ve 2014/145 Esas sayılı kararı uyarınca, mahkeme kararlarının Yargıtay denetimine olanak sağlayacak şekilde açık olması ve Yargıtayın bu işlevini yerine getirebilmesi için, sonuca etkili tüm argümanların, kararın dayandığı tüm kanıtların, bu kanıtlara göre mahkemenin ulaştığı sonuçların , iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmelerin açık olarak gerekçeye yansıtılması gerekirken bu ilkelere uyulmadan gerekçeden yoksun olarak yazılı şekilde hüküm kurulması,
+Kabule göre de;
+2) Yargıtay Ceza Genel Kurulunun 25.04.2017 gün, 2015/1167 Esas ve 2017/247 sayılı Kararında belirtildiği üzere, sanığa ek savunma hakkı tanınmadan, iddianamede gösterilmeyen 5237 sayılı TCK'nin 86/3-a maddesinin uygulanması suretiyle Avrupa İnsan Hakları Mahkemesinin (....../Fransa, No: .../94, P. 67, Sadak ve diğerleri/Türkiye No:......, 17.07.2001) kararlarında belirtildiği üzere, Avrupa İnsan Hakları Sözleşmesinin “Adil yargılanma hakkı” başlıklı 6. maddesine, Türkiye Cumhuriyeti Anayasası'nın “Hak arama hürriyeti” başlıklı 36. maddesine ve CMK’nin 226. maddesine muhalefet edilerek sanığın savunma hakkının kısıtlanması,
+3) Sanığın mağdura yönelik eylemini, kardeşe karşı silahtan sayılan kürek ile gerçekleştirdiğinin kabul edilmesi karşısında, birden fazla nitelikli halin (TCK'nin 86/3-a, 86/3-e) aynı olayda gerçekleşmesi nedeniyle 5237 sayılı TCK'nin 61. maddesindeki ölçütler ve TCK'nin 3. maddesindeki cezada orantılılık ilkesi dikkate alınarak TCK'nin 86/1. maddesi gereğince temel cezaya hükmedilirken alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi nedeniyle eksik ceza tayin edilmesi,
+4) TCK'nin 86/3-a,e maddeleri uyarınca bir kez arttırım yapılması yerine yazılı şekilde her bir nitelikli hal için ayrı ayrı artırım yapılarak hüküm kurulması,
+5) 5237 sayılı TCK'nin 86/3-e maddesi uyarınca belirlenen ''1 yıl 6 ay hapis cezası'' üzerinden TCK'nin 86/3-a maddesi gereği 1/2 arttırılırken ''1 yıl 15 ay hapis cezası'' yerine hesap hatası yapılarak ''1 yıl 12 ay hapis cezası'' na karar verilmesi,
+6) Mağdur hakkında düzenlenen 13.02.2009 tarihli Ankara Adli Tıp Kurumu raporuna göre mağdurun kemik kırığı oluşacak şekilde yaralanması karşısında sanığa verilen temel cezada TCK'nin 87/3. maddesi uyarınca artırım yapılması gerektiğinin gözetilmemesi,
+7) Sanık hakkında haksız tahrikten hüküm kurulur iken uygulama maddesi olarak TCK'nin 29. maddesinin gösterilmemesi suretiyle CMK'nin 232/6. maddesine aykırı davranılması,
+8) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınmasına, 11.02.2020 gününde oy birliğiyle karar verildi.
