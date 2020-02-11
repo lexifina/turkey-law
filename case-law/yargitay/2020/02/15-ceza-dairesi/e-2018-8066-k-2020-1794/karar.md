@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2018/8066 E. , 2020/1794 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 62, 53, 58 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+TCK'nın 157/1. maddesi uyarınca hükmolunan hapis cezası yanında adli para cezası da tayin olunması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni olarak gösterilmemiştir.
+Sanığın hurdacılık yapan katılana ait Kartal'da bulunan işyerine giderek elinde sarı talaş bulunduğunu ve bunu satmak istediğini söylemesi ve anlaşmaları üzerine katılana buluşma yeri olarak Tuzla ... köprüsünü söylediği, sanığı kendisine bildirilen cep telefonu numarasından aradığı, sanığın katılana ... isimli akaryakıt istasyonuna gelmesini söylediği, katılanın istasyona gittiğinde sanığın nakliyeci olan tanık ... ile birlikte karşıladığı, sanığın akaryakıt istasyonunun yan tarafında bulunan vinçlerin bulunduğu yeri katılana göstererek "malzemeler orada, alırsınız" dediği, bunun üzerine katılanın da sanığa kapora olarak 1.100 TL nakit para verdiği, parayı alan sanığın ayrıldığı, sanığın ayrılmasından sonra katılan ve tanık ...'in sanığın kendilerine gösterdiği yere gittiklerinde burada herhangi bir malzeme bulamadıkları, sanığın bu suretle dolandırıcılık suçunu işlediğinin iddia edildiği olayda, dosya kapsamında toplanan delillere göre Dairemizin 10/04/2017 tarih ve 2015/793 E. 2017/8903 K. sayılı bozma ilamı doğrultusunda yargılama yapıldığı, usûlüne uygun uzlaştırma işlemlerine rağmen taraflar arasında uzlaşmanın sağlanamadığına dair rapor ve dosya kapsamı birlikte değerlendirildiğinde, sanığın üzerine atılı suçu işlediğinin sabit olduğuna ilişkin mahkeme kabulünde bir isabetsizlik görülmemiştir.
+Bozma üzerine yapılan yargılamaya, toplanan delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığınn yerinde görülmeyen uzlaşma talebi ve temyiz itirazının reddine, mahkûmiyete ilişkin hükmün isteme uygun olarak ONANMASINA, 11/02/2020 tarihinde oybirliğiyle karar verildi.
