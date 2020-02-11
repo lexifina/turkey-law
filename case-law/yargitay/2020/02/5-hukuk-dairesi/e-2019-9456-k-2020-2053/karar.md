@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2019/9456 E. , 2020/2053 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili ve tapu iptali davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare ile davalılardan ...vd. vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Mahkemece bozma ilamana uyularak davanın kabulüne karar verilmiş; hüküm, davacı idare ile davalılardan ...vd. vekillerince temyiz edilmiştir.
+Dosya içindeki bilgi ve belgelerden ... 6. Asliye Hukuk Mahkemesinin 2007/479 Esas- 2008/21 Karar sayılı dosyasında da dava konusu taşınmaz için 32,500 YTL'nin bankaya bloke edildiği ve bu nedenle mahkemece tespit edilen kamulaştırma bedelinden, ... 27. Asliye Hukuk Mahkemesinin 2013/482-81 sayılı dosyasında ve ... 6. Asliye Hukuk Mahkemesinin 2007/479-2008/21 Karar sayılı dosyasında yatırılan acele el koyma bedellerinin mahsubundan sonra davacıya ödenmesi gereken fark bedelin bulunmadığı dikkate alındığında davacı idarece fazla yatırılan bedelin davacı idareye iadesine karar verilmemesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının 2 nolu bendinin 2.paragrafından (geri ödenmesine kelimesi sonuna kadar) hükümden çıkartılmasına, yerine (27.Asliye Hukuk Mahkemesinin 2013/482 Esas sayılı dosyasında davalıların payına düşen 52.000 TL ile 6. Asliye Hukuk Mahkemesinin 2017/479 Esas sayılı dosyasında yatan 32.500 YTL'nin mahsubuyla idarece fazla yatırılan 13.000 TL'nin ödemeye yapılmamış ise davalı idareye iadesine ödeme yapılmış ise yapılan ödemeler dikkate alınacak ve veraset ilamındaki paylarına göre davalılardan alınıp davacı idareye ödenmesine) cümlesinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA,temyiz edenlerden peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 11/02/2020 gününde oybirliğiyle karar verildi.
