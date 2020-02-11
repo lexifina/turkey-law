@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2018/5836 E. , 2020/992 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+
+Dava, davacının sigortalılık aidiyeti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalılardan Kurum vekili tarafından istinaf yoluna başvurulması üzerine, Gaziantep Bölge Adliye Mahkemesi 10. Hukuk Dairesince istinaf isteminin esastan reddine dair karar verilmiştir.
+Gaziantep Bölge Adliye Mahkemesi 10. Hukuk Dairesince verilen kararın temyizen incelenmesi davalılardan Kurum vekili tarafından istenmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+5510 sayılı Kanun'un Geçici 7. maddesi yollamasıyla uygulanan mülga 506 sayılı Kanun'un 60/G maddesinde "Bu maddenin uygulanmasında; 18 yaşından önce malullük, yaşlılık ve ölüm sigortalarına tabi olanların sigortalılık süresi, 18 yaşını doldurdukları tarihte başlamış kabul edilir. Ancak bu tarihten önceki süreler için ödenen malullük, yaşlılık ve ölüm sigortaları primleri prim ödeme gün sayılarının hesabına dahil edilir" hükmü öngörülmüştür.
+Buna göre; 05.02.1962 doğumlu olan davacı yönünden sigortalılık başlangıç tarihinin 18 yaşının doldurulduğu 05.02.1980 olarak kabulü, bu tarihten önceki hizmet sürelerinin ise, yalnızca prim ödeme gün sayısına dahil edilmesi gerekirken yazılı şekilde karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki bu konuların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370. maddesi gereğince düzeltilerek onanmalıdır.
+O hâlde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve davalı Kurum yönünden Gaziantep Bölge Adliye Mahkemesi 10. Hukuk Dairesinin istinaf başvurusunun esastan reddine ilişkin kararı kaldırılarak İlk Derece Mahkemesince verilen hüküm düzeltilerek onanmalıdır.
+SONUÇ: Gazinatep Bölge Adliye Mahkemesi 10. Hukuk Dairesi kararının HMK’nın 373/1 maddesi gereği kaldırılması ile İlk Derece Mahkemesinin hüküm fıkrasının 1 nolu bendinin devamına gelmek üzere, “...davacının 18 yaşını ikmal ettiği 05.02.1980 tarihinden önceki bu çalışma süreleri yönünden sigorta primlerinin, prim ödeme gün sayısının hesabına dahil edilmesi gerektiğinin tespitine” ibarelerinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, dosyanın kararı veren İlk Derece Mahkemesine gönderilmesine, 11/02/2020 gününde oybirliğiyle karar verildi.
