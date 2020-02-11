@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2019/10828 E. , 2020/2073 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki imar uygulaması sırasında davacı payına takdir edilen karşılığın arttırılması davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, imar uygulaması sırasında davacı payına takdir edilen karşılığın arttırılması istemine ilişkindir.
+Mahkemece bozma kararına uyulmasına karar verilmiş; ancak, dava konusu taşınmazın ilk karar tarihinden sonra bedelinin bozma ilamından önce 28/06/2016 tarihli ibraname uyarınca davalı tarafça davalı tarafa ödendiği bu nedenle davanın konusuz kaldığı anlaşılmakla karar verilmesine yer olmadığına karar verilmiş, Sulh HMK'nun 313. vd. maddelerinde düzenlemiştir. Sulh görülmekte olan bir davada tarafların uyuşmazlığı kısmen veya tamamen sona erdirmek amacıyla mahkeme huzurunda yapmış oldukları bir sözleşme olup, hüküm kesinleşinceye kadar her zaman yapılabilir. Karar kesinleşinceye kadar yapılan her türlü sulh anlaşması mahkeme huzurunda yapılmış sulh olarak kabul edilir Sulh ilgili bulunduğu davayı sona erdirir ve kesin hüküm gibi sonuç doğurur. Ancak;
+5393 sayılı Belediye Kanunun 18.maddesinin "h" bendi uyarınca; Vergi, resim ve harçlar dışında kalan ve miktarı beşbin YTL'den fazla olan belediye uyuşmazlıklarını sulh ile tasfiyeye, kabul ve feragate karar vermek, yetkilerin Belediye Meclisinde olduğu, dosya içerisinde taraflar arasındaki uyuzmazlığa ilişkin olarak Belediye Meclisine alınmış bir sulh ve kabul kararı bulunmadığı anlaşıldığından işin esasına girilerek bozma kararı uyarınca işlem ve inceleme yapılarak karar verilmesi gerektiği gözetilmeden yazılı şekilde karar verilmesi
+Doğru görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U....nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 11/02/2020 gününde oybirliğiyle karar verildi.
