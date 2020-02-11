@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2019/6992 E. , 2020/991 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+
+Dava, 01.06.1987 tarihinin sigorta başlangıç tarihi olarak tespiti, diğer hizmetleri ile birleştirilmesi ve 05.01.2015 tarihli emeklilik başvurusunun reddine ilişkin Kurum işleminin iptali istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalı Kurum vekili tarafından istinaf yoluna başvurulması üzerine, Gaziantep Bölge Adliye Mahkemesi 10. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+Gaziantep Bölge Adliye Mahkemesi 10. Hukuk Dairesince verilen kararın, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dairemizin geri çevirme kararının tüm gerekleri yerine getirilmemiştir.
+Dairemizin bir önceki geri çevirmeye konu kararında; “davacının bildirime ve kabule ilişkin sürenin ilişkin olduğu, davalı ...’na ait işyerine ait dönem bordrolarının celbi ile, davacının 01.06.1987-30.06.1987 tarihleri arasında, 506 sayılı Kanun kapsamında, Kurumca geçersiz sayılan 15 günlük sürenin, tarih ve dönemi, gün olarak Kurumdan sorulmak suretiyle belirlenerek, ilişkin bilgi ve belgelerin dosyaya celbi gerektiği” belirtilmekle, geri çevirme gereği olarak, davalı ...’na ait dönem bordroların celbi sağlanmakla birlikte, davacının 01.06.1987-30.06.1987 tarihleri arasında, 506 sayılı Kanun kapsamında, Kurumca geçersiz sayılan 15 günlük sürenin, başlangıç ve bitiş tarihleri, gün olarak Kurumdan öğrenilmeden, dosyanın Dairemize gönderildiği anlaşılmaktadır.
+Gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, davacının 01.06.1987-30.06.1987 tarihleri arasında, 506 sayılı Kanun kapsamında, Kurumca geçersiz sayılan 15 günlük sürenin, başlangıç ve bitiş tarihleri, Kurumdan sorulmak suretiyle, belirlenmek kaydıyla ilişkin bilgi ve belgelerin celbi sağlandıktan sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 11.02.2020 gününde oybirliğiyle karar verildi.
