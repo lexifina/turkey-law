@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/4820 E. , 2020/1407 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Taksirle yaralama
+Hüküm :CMK’nın 223/2-c. maddesi gereğince beraat
+
+Taksirle yaralama suçundan sanığın beraatine ilişkin hüküm katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya incelenen dosya kapsamına göre katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak,
+Olay günü saat 19.00 sıralarında sanığın sevk ve idaresindeki otomobil ile.... sokakta seyri sırasında kağıt toplama işi yapan katılan yayaya çarparak, katılanın yaşam fonksiyonlarını ağır (5.) derecede etkili kemik kırığı oluşacak şekilde yaralanmasıyla sonuçlanan olayda, kaza tespit tutanağının tutulmadığı ve olay yeri yol ve çevre özelliklerini gösteren herhangi bir kroki bulunmadığı görülmekle , mahkemece hükme esas alınan Adli Tıp Kurumu ... Trafik İhtisas Dairesi tarafından düzenlenen raporda terditli olarak kusur durumunun mahkemenin takdirinde olduğunun bildirildiği, mahkemece olayı gören tanık bulunmadığı için dinlenemediği bu nedenle tarafların beyanlarına göre karar verildiği belirtilerek şüpheden sanık yararlanır ilkesi gereğince sanık beyanının kabulüyle sanığın kusursuz olduğu gerekçesiyle beraat kararı verilmiş ise de, sanık, katılan ve yargılama aşamasında dinlenen tanık ... hazır edilip mahallinde keşif icra edilerek kaza mahallinin özellikleri, araç istikameti, yayanın konumu, çarpma noktası belirlendikten sonra sanığın kusur durumunun mahkemece belirlenebilmesi amacıyla dosyanın konusunda uzman yeni bir bilirkişi heyetine tevdii edilerek tarafların kusur oranına ilişkin rapor aldırılıp tüm deliller değerlendirildikten sonra sanığın hukuki durumunun tayini ve tespiti gerekirken, eksik inceleme ile yazılı şekilde beraat kararı verilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 11.02.2020 tarihinde oybirliğiyle karar verildi.
