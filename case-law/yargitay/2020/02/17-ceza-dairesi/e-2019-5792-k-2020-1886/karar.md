@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2019/5792 E. , 2020/1886 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜM : Beraat
+
+Yerel mahkemece sanıklar hakkında hırsızlık ve mala zarar verme suçlarından verilen beraat hükümleri temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+Sanıkların 06/05/2013 tarihinde ... plakalı araç içerisinde yakalandıkları, araçta 3 adet demir makası bulunduğu ancak o ana kadar kablo hırsızlığı yapıldığı anlaşılamadığından tutunak tutularak sanıkların serbest bırakıldğı, 2013 yılı Haziran ayında Zümrüt Köyü muhtarının şifahi olarak müracaatta bulunması üzerine yapılan araştırmada, kesilen kabloların tespit edildiği, şikayetçi Telekom yetkilisinin beyanında, 02/04/2013 tarihinde telefon arızası nedeni ile aynı mevkiye geldiklerinde kabloların bir kısmının çalındığının tespit edildiği, sanıkların 06/05/2013 tarihinde kabloları kesmek için aynı mevkiye geldikleri ancak köylülerin aracı görmesi üzerine olay yerinden kaçtıkları iddiası ile açılan kamu davasında, tanıkların olay tarihinde gördükleri aracın sanıkların yakalandıkları araç olup olmadığı, katılan kurum personeli ...'nin beyanında geçen 02/04/2013 tarihli tespite ilişkin bir işlem yapılıp yapılmadığı şüpheye yer bırakmayacak şekilde tespit edilmeden, tanıkların iddia kapsamındaki olaya ilişkin ayrıntılı beyanı alınmadan ve sanıkların suç tarihinde kullandıkları cep telefonlarının olay yerindeki baz istasyonlarından sinyal alıp almadığının tespiti bakımından HTS kayıtları getirtilmeden eksik kovuşturma ile beraatlerine karar verilmesi,
+Bozmayı gerektirmiş, katılan ...Ş. vekilinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 11.02.2020 gününde oy birliğiyle karar verildi.
