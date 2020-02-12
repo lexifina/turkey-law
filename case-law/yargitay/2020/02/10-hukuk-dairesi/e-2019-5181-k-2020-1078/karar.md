@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2019/5181 E. , 2020/1078 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, bozmaya uyularak yapılan yargılama neticesinde ilamında belirtildiği şekilde davanın yargı yolunun caiz olmaması nedeniyle usulden reddine karar verilmiştir.
+Hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Anayasanın 129/5 maddesinde “memurlar ve diğer kamu görevlilerinin yetkilerini kullanırken işledikleri kusurlardan doğan tazminat davaları, kendilerine rücu edilmek kaydıyla ve Kanunun gösterdiği şekil ve şartlara uygun olarak, ancak idare aleyhine açılabilir.” hükmünün öngörülmüş olmasına, keza 657 sayılı Kanununun 13. maddesi de bu hususu amir olduğundan yetkilerini kullanırken deyiminin, uygulamada görevlerini yaparken biçiminde yorumlanmasına, normlar hiyerarşisine göre önce Anayasa ve sonra sırasıyla, Kanun, tüzük ve yönetmelik hükümlerinin uygulanması prensibinin hukukun evrensel kurallarından bulunmasına göre eylem veya işlemin görev kusuru olarak nitelendirilebildiği hallerde, kişisel kusura dayanılarak memur hakkında adli yargıda doğrudan doğruya dava açılmayacağı açıktır.
+Davalılar ... ile ... murisi ...'ün memur statüsünde olduğu, davalı ...'in Belediye Başkanı statüsünde çalıştığının anlaşılması karşısında; davalılar hakkında açılan davanın husumet yokluğundan reddine karar verilmesi gerekirken, yargı yolunun caiz olmaması nedeniyle usulden reddine karar verilmesi isabetsizdir.
+Ne var ki, bu konuların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının 1. bendinin silinerek yerine "Davalılar hakkında açılan davanın husumet yokluğundan reddine" sözcüklerinin yazılmasına ve bu şekliyle hükmün DÜZELTİLEREK ONANMASINA, 12/02/2020 gününde oybirliğiyle karar verildi.
