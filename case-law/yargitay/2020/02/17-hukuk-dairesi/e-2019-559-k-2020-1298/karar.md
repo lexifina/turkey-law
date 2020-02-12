@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2019/559 E. , 2020/1298 K.
+
+"İçtihat Metni" Davacı temlik alan ... ve ... ile davalılar ..., ..., ... aralarındaki dava hakkında ... 2.Asliye Hukuk Mahkemesinden verilen 11/07/2014 gün ve 2011/337-2014/255 sayılı hükmün Dairenin 03/10/2018 gün ve 2017/2590 2018/8537 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davalılar ... ve... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00 TL para cezasının davalılar ... ve...'dan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 38,50 TL kalan red harcının karar düzeltme isteyen davalılar ... ve...'dan alınmasına, 12/02/2020 tarihinde oybirliğiyle karar verildi.
