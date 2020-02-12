@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2019/4171 E. , 2020/1226 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanığın, katılanın rıza ve vekaleti olmaksızın onun adına bono düzenleyip kullanmak suretiyle atılı resmi belgede sahtecilik suçunu işlediği iddia ve kabul edilen kamu davasında, sanığın suçlamaları kabul etmediği, katılanın verdiği vekalet uyarınca senet düzenleme yetkisi olduğu kanaati ile belgeyi tanzim ettiğini savunduğu; katılan ve sanık arasında yoğun bir hukuki ilişkinin var olduğu ve dosyada dinlenilen sanık, katılan ve tanık beyanlarının birbirlerini doğrular nitelikte olmadığı tüm dosya kapsamından anlaşılmakla gerçeğin kuşkuya yer vermeyecek şeklide belirlenmesi bakımından suça konu senedin sanık tarafından, tanık ...’ya ciro edilmesine sebep olan hukuki ilişkinin katılanla arasındaki vekalet ilişkisi kapsamında değerlendirilebilecek bir alışveriş olup olmadığının araştırılması, Yargıtay Ceza Genel Kurulu’nun 30.03.1992 tarih ve 80/98 sayılı kararında da açıklandığı üzere, belgede sahtecilik suçlarında önceden verilen rıza üzerine borçlu yerine onun imzasının atılmasında zarar verme bilinç ve iradesi ile hareket edilmediğinden suç kastından söz edilemeyeceği, rızanın açık veya zımni olabileceği gözetilerek, sanık tarafından daha önce de bu şekilde katılan adına düzenlenen ve ödenen senet ve çekler olup olmadığı, işletme kayıtlarına girip girmediğine dair defter ve belgeleri incelenerek bu hususta araştırma yapılmasından sonra sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme ile hüküm kurulması,
+
+Yasaya aykırı, sanık müdafinin temyiz talepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 12.02.2020 tarihinde oy birliğiyle karar verildi.
