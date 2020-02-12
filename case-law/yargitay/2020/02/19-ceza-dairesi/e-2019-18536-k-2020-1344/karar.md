@@ -1,0 +1,14 @@
+19. Ceza Dairesi 2019/18536 E. , 2020/1344 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede; başkaca nedenler yerinde görülmemiştir.
+Ancak;
+Suç tarihinden sonra 28.06.2014 tarihinde yürürlüğe giren 6545 sayılı Kanun ile 5271 sayılı CMK'nin 231/8. fıkrasına eklenen cümle gereği her ne kadar denetim süresi içinde kasıtlı suç işlenmesi hâlinde bir daha hükmün açıklanmasının geri bırakılmasına karar verilemez ise de CMK'nin 231. maddesinde düzenlenen hükmün maddi hukuka yönelik sonuçları olacağı gözetilip 5237 sayılı TCK'nin 7/2. maddesi uyarınca suç tarihinde sanığın lehine olan hükmün uygulanacağı cihetle, suç tarihi itibarıyla CMK'nin 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesine engel adli sicil kaydı bulunmayan sanığın talimatla alınan savunmasında; hakkında hükmün açıklanmasının geri bırakılmasına karar verilmesini talep ettiği ve miktarı bildirilirse zararı ödeyeceğini beyan ettiği, ancak sanığa zarar miktarının bildirilmediği nazara alınarak, dava konusu akaryakıtın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplam tutarı olan miktarın kamu zararı olduğunun sanığa bildirilmesi ve sonucuna göre gerektiğinde Ceza Muhakemesi Kanunu'nun 231/9. maddesi de gözetilerek bir karar verilmesi gerekirken, açıklanan hususlara riayet edilmeden hüküm kurulması,
+2-Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nin 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+3-5271 sayılı CMK'nin 324/4 maddesi uyarınca devlete ait yargılama giderlerinin 21/7/1953 tarihli ve 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutarlardan az olması halinde, bu giderin Devlet Hazinesine yüklenmesine karar verilmesi gerekirken 19,80 TL yargılama giderinin sanıktan tahsiline karar verilmesi,
+Kanuna aykırı, katılan vekili ile sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKMÜN, tebliğnameye uygun olarak 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 12/02/2020 tarihinde oy birliğiyle karar verildi.
