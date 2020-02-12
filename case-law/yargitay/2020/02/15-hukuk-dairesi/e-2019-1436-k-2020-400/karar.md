@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/1436 E. , 2020/400 K.
+
+"İçtihat Metni"Davacılar 1-... 2-... 3-... ile davalı ..., birleşen 2004/248 Esas sayılı davada davacılar 1-... 2-... 3-... 4-... ile davalı ..., birleşen 2004/544 Esas sayılı davada davacı ... ile davalılar 1-... 2-... 3-... 4-... arasındaki davadan dolayı ... 1. Asliye Ticaret Mahkemesince verilen 26.12.2008 gün ve 2004/846 E.-2008/701 K. sayılı hükmü onayan Dairemizin 11.02.2019 gün ve 2018/1718 E.-2019/515 K. sayılı ilamı aleyhinde davalı-birleşen dosya davacısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezası ile bakiye 20,80 TL red harcının karar düzeltme isteyen davalı-birleşen dosya davacısına yükletilmesine, 12.02.2020 gününde oybirliğiyle karar verildi.
