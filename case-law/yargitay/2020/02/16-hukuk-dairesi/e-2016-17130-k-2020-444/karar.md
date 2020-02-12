@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2016/17130 E. , 2020/444 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Çekişmeli 30 ada 22 parsel sayılı taşınmazın kadastro tespiti 1951 yılında yapılmıştır. Davacı ..., kadastro tespitinden sonraki 12.08.1997 tarihli gayrimenkul satış vaadi sözleşmesi ile taşınmazı tespit malikinden satın aldığı iddiasına dayanarak tapu iptali ve tescil istemiyle dava açmıştır. Davacı kadastro tespitinden sonraki satın alma hukuki nedenine dayandığına göre bu nitelikteki davayı temyizen inceleme görevi Yargıtay Birinci Başkanlık Kurulu'nun 23.01.2020 tarih ve 2020/1 sayılı iş bölümü kararı ile 14. Hukuk Dairesi'ne aittir. Yargıtay Hukuk İş Bölümü İnceleme Kurulu'nun 22.11.2016 tarih ve 2016/47118-47431 Esas, Karar sayılı kararı ile dosyanın temyiz incelemesi yapmakla görevli Yargıtay 14. Hukuk Dairesi Başkanlığı'na gönderilmesi gerekirken, maddi hata sonucu Dairemize gönderildiği anlaşılmakla, dosyanın temyiz incelemesi yapmakla görevli Yargıtay 14. Hukuk Dairesi Başkanlığı'na gönderilmek üzere Hukuk İş Bölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 12.02.2020 gününde oybirliğiyle karar verildi.
