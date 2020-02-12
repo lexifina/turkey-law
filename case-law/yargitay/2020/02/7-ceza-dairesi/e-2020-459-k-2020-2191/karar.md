@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2020/459 E. , 2020/2191 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük ( Asıl karar), Temyiz isteminin reddine( Ek karar)
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dairemizin 01.10.2015 tarihli ve 2015-18421 esas 2015-19364 karar sayılı kararına karşı Yargıtay Cumhuriyet Başsavcılığının 14.01.2020 tarihli ve 7-2015/396176 sayılı yazısı ile ''sanığın temyiz talebinin reddi kararının kaldırılması ile sanığın yokluğunda verilen hükmün sanığa usulüne uygun olarak tebliğ edildiğinden eski hale getirme talebi yerinde görülmediğinden, sanığa 12/12/2014 tarihinde tebliğ edilen hükmü, yasal süresinden sonra 22/06/2015 tarihli temyiz inceleme isteğinin 5320 sayılı yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi gereğince reddine karar verilmesi''düşüncesiyle itirazda bulunulduğu anlaşılmakla;
+Yeniden yapılan inceleme sonucunda, Yargıtay Cumhuriyet Başsavcılığının itiraz nedenleri yerinde görüldüğünden, 6352 sayılı Yasa ile değişik 5271 sayılı CMK'nun 308. maddesi gözetilerek,
+Dairemizin 01.10.2015 tarihli ve 2015-18421 esas 2015-19364 karar sayılı kararında sanığın temyiz talebine hasren verilen TEVDİİ kararınin kaldırılmasına,
+Sanığın 22.06.2015 havale tarihli dilekçe ile eski hale getirme talebinde bulunduğu, mahkeme tarafından eski hale getirme talebinin 01.07.2015 tarihli ve 2014-447 karar sayılı ek karar ile reddine karar verilmiş ise de, temyiz talebi ile birlikte yapılan eski hale getirme talebi 5271 sayılı CMK’nun 42/1. maddesi gereğince Yargıtayca karara bağlanacağı cihetle, bu konuda verilen red kararı kaldırılarak yapılan incelemede;
+26.05.2014 tarihli gıyabi karar tebligatının sanığın mahkemeye bildirdiği adreste tanınmaması nedeni ile gıyabi karar ekli tebligatın 06.11.2014 tarihinde iade olması üzerine, MERNİS adresinde 12.12.2014 tarihinde Tebligat Kanunun 21. maddesi gereği usulünce tebliğ edildiği anlaşılmakla, sanığın eski hale getirme taleplerinin reddi ile hükmü yasal süresinden sonra 22.06.2015 tarihinde temyiz ettiği anlaşıldığından temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE, 12.02.2020 tarihinde oy birliğiyle karar verildi.
