@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2019/719 E. , 2020/1302 K.
+
+"İçtihat Metni" Davacılar ..., ... ile davalılar ..., ... Çimento San. ve Tic AŞ aralarındaki dava hakkında ... 7.Asliye Ticaret Mahkemesinden verilen 23/12/2014 gün ve 2014/150-2014/495 sayılı hükmün Dairenin 06/11/2018 gün ve 2015/10846 -2018/10150 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davacı vekili ile davalı ... tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00'er TL para cezasının davacılar ve davalı ...'dan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 38,50 TL kalan red harcının karar düzeltme isteyen davacılardan alınmasına, aşağıda dökümü yazılı 20,80 TL kalan red harcının karar düzeltme isteyen davalı ...'dan alınmasına 12/02/2020 tarihinde oybirliğiyle karar verildi.
