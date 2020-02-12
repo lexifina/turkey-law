@@ -1,0 +1,9 @@
+20. Hukuk Dairesi 2017/7587 E. , 2020/663 K.
+
+"İçtihat Metni"Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalılartarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+Mahkemece, dava tarihi olan 2003 yılından geriye doğru 15-20 yıl önceki memleket haritası, hava fotoğrafları (1983-1988 yıllarına ait) ile varsa 1983 öncesi yıllara ait hava fotoğrafı ve memleket haritaları bulundukları yerden getirtilerek dava dosyası hükme esas raporları sunan fen ve orman bilirkişilerine verilerek, bu hava fotoğrafları ile memleket haritalarının ölçekleri kadastro paftası ölçeğine, yine kadastro paftası ölçeği de memleket haritaları ve hava fotoğrafları ölçeğine 1/5000 ölçekte bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, bu haritalar komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli (A2) ve (A3) ile gösterilen bölümlerin davacılar tarafından kullanılıp kullanılmadığı, tasarruf sınırlarının belirgin olup olmadığı, o tarihlerde tarım arazisi vasfında olup olmadığı ve bitki örtüsü ile üzerinde bulunan ağaçların cinsi ve yaşlarının bu raporda belirtilmesi,
+İade gereklerinin tam olarak yerine getirilip getirilmediğinin bizzat hakim tarafından incelenip denetlenmesi ve dosyanın bundan sonra gönderilmesi,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun 302/4. maddesi ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddesi uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 12/02/2020 günü oy birliğiyle karar verildi.
