@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2019/746 E. , 2020/1304 K.
+
+"İçtihat Metni"Davacı Hazine ile davalılar ..., .... aralarındaki dava hakkında ... 13. Asliye Hukuk Mahkemesinden verilen 05.05.2009 gün ve2001/802-2009/164 sayılı hükmün Dairenin 08.10.2018 gün ve 2017/176-2018/8753 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davacı vekili ve davalı Müflis ... İflas İdaresi vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00'er TL para cezasının davacı ve davalı Müflis ... İflas İdaresi'nden alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 20,80 TL kalan red harcının karar düzeltme isteyen davalı Müflis ... İflas İdaresi'nden alınmasına 12/02/2020 tarihinde oybirliğiyle karar verildi.
