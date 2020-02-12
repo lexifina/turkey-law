@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/11952 E. , 2020/1969 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Nitelikli dolandırıcılık TCK’nın 158/1-f,52,53 maddeleri gereğince mahkumiyet, Resmi belgede sahtecilik TCK’nın 204/1, 52, 53 maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın mahkumiyetine ilişkin hükümler sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, bir şekilde ele geçirdiği ... Limited Şirketine ait tamamen sahte olarak oluşturulmuş çek yaprağını katılan ...’un kendisine satmış olduğu mermer karşılığı verdiği, katılan tarafından çekin bankaya ibrazı sırasında sahte olduğunun anlaşıldığı, bilirkişi raporuna göre çekteki 1. ciro yazısı ve imzasının sanığın eli mahsulu olduğunun tespit edildiği bu şekilde sanığın üzerine atılı suçları işlediği iddia edilen somut olayda; sahte çekin sanık tarafından katılana verilerek haksız menfaat sağlanması,sanığın gerçeği yansıtmayan soyut beyanları, katılan beyanı, tanık beyanı, bilirkişi raporu ile tüm dosya kapsamına göre, sanık müdafiinin sair temyiz itirazlarının reddine ancak;
+Sonuç olarak belirlenen 1550 tam gün adli para cezasının 5237 sayılı TCK'nın 52/2. maddesi gereğince günlüğü 20 TL'den olmak üzere 31000,00 TL adli para cezasına çevrilmesi gerekirken hesap hatası sonucu 31500,00 TL adli para cezasına çevrilmek suretiyle, sanık hakkında fazla ceza tayini,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılanmayı gerektirmeyen bu hususta, aynı kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasından adli para cezasına ilişkin “31500,00 TL” adli para cezası ibaresinin çıkarılarak, yerine "31000,00 TL" adli para cezası ibaresini eklenmesi suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 12/02/2020 tarihinde oybirliğiyle karar verildi.
