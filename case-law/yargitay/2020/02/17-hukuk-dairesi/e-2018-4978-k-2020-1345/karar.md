@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/4978 E. , 2020/1345 K.
+
+"İçtihat Metni"Davacılar ..., ...,..., ..., ... ile davalılar ... Sigorta A.Ş., ... ve dahili davalı Sosyal Güvenlik Kurumu aralarındaki dava hakkında ... 9. Asliye Hukuk Mahkemesi’nden verilen 28/05/2015 gün ve 2010/170-2015/189 sayılı kararın Dairemiz’in 12.07.2018 gün ve 2015/13272-2018/7112 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde dahili davalı Sosyal Güvenlik Kurumu vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiçbirisine uygun olmayan dahili davalı Sosyal Güvenlik Kurumu vekili karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00 TL para cezasının davalı Sosyal Güvenlik Kurumundan alınarak Hazineye gelir kaydettirilmesine ve 492 Sayılı Harçlar Yasasının 13/J maddesi uyarınca davalı Sosyal Güvenlik Kurumundan harç alınmamasına 12/02/2020 tarihinde oybirliğiyle karar verildi.
