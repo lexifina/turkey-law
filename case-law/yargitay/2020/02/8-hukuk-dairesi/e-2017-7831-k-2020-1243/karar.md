@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2017/7831 E. , 2020/1243 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İstihkak
+
+KARAR
+
+Dairemizin 15.01.2020 tarihli yazısı ile davacı üçüncü kişi dava dilekçesinde, İstanbul Anadolu 9. İcra Müdürlüğünün 2015/6275 Esas sayılı icra dosyasında takip başlatıldığını ve İstanbul Anadolu 14. İcra Hukuk Mahkemesinin 2015/506 Esas sayılı dosyasında takibin devamı ile taraflarına istihkak davası açmak üzere 7 günlük süre verildiğini belirtmiş ise de, dosya içerisinde bahsedilen dosyaların bulunmadığından bahisle, incelenmesi gerekli bulunduğundan; İstanbul Anadolu 9. İcra Müdürlüğünün 2015/6275 Esas sayılı icra dosyasının aslının, takibin devamına ilişkin İstanbul Anadolu 14. İcra Hukuk Mahkemesinin 2015/506 Esas sayılı dosyası ile kararın davacı üçüncü kişiye tefhim veya tebliğ edilip edilmediğinin araştırılarak, tebliğ edilmiş ise tebligat parçasının okunaklı ve onaylı bir suretinin bulunduğu yerlerden temin edilip eklenmesinden sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi istenilmiş olup;
+Mahkemeden gelen yazı cevabında, İstanbul Anadolu 14. İcra Hukuk Mahkemesinin 2015/506 Esas sayılı dosyasında karar verildikten sonra işlem yapılmak üzere merciine (İstanbul Anadolu 9. İcra Müdürlüğü 2015/6275 E.) iade edildiği bildirilmiş ise de, bahsolunan icra dosyaları gönderilmediği gibi, takibin devamına ilişkin İstanbul Anadolu 14. İcra Hukuk Mahkemesi’nin 2015/506 Esas sayılı dosyasında kararın davacı üçüncü kişiye tefhim veya tebliğine dair bilgi de edinilememiştir. Bu şekli ile Dairemiz yazı gereğinin yerine getirilmediği anlaşılmakla,
+1. İstanbul Anadolu 9. İcra Müdürlüğünün 2015/6275 Esas sayılı icra dosyasının aslının,
+2. Takibin devamına ilişkin İstanbul Anadolu 14. İcra Hukuk Mahkemesinin 2015/506 Esas sayılı dosyası ile kararın davacı üçüncü kişiye tefhim veya tebliğ edilip edilmediğinin araştırılarak, tebliğ edilmiş ise tebligat parçasının okunaklı ve onaylı bir suretinin, bulunduğu yerlerden temin edilip eklenmesinden ve yeni bir yazışmaya neden olunmaması için belirtilen eksikliklerin mahkeme hakiminin denetiminden geçtikten sonra temyiz incelemesi yapılmak üzere dosyanın Dairemize gönderilmesi için Yerel Mahkemeye GERİ ÇEVRİLMESİNE, 12.02.2020 tarihinde oy birliğiyle karar verildi.
