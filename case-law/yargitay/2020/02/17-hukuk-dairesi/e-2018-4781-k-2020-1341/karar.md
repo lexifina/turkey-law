@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/4781 E. , 2020/1341 K.
+
+"İçtihat Metni"Davacı-karşı davalı ...Ş. ile davalı-karşı davacı ...Ş. aralarındaki dava hakkında ... 7. Asliye Ticaret Mahkemesi’nden verilen 19/12/2013 gün ve 2012/353-2013/670 sayılı kararın Dairemiz’in 20.06.2018 gün ve 2015/17198-2018/6164 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davacı-karşı davalı ...Ş. vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiçbirisine uygun olmayan davacı-karşı davalı ...Ş. vekili karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00 TL para cezasının davacı-karşı davalı ...Ş.'nden alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 38,50 TL kalan red harcının karar düzeltme isteyen davacı-karşı davalı ...Ş.'nden alınmasına 12/02/2020 tarihinde oybirliğiyle karar verildi.
