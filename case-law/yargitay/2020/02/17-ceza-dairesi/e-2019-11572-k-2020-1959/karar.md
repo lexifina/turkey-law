@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2019/11572 E. , 2020/1959 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, dolandırıcılık
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık ve dolandırıcılık suçlarından verilen hükümler temyiz edilmekle, başvuruların süresi kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-Sanığın katılandan hile ile 500,00 TL almasına ilişkin eyleminin 5237 TCK'nun 157/1. maddesinde düzenlenen dolandırıcılık suçuna ilişkin olması ve hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nun 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bentler arasında yer alan ve 5237 sayılı TCK'nun 157/1. maddesinde tanımı yapılan dolandırıcılık suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nun 7/2. maddesi uyarınca "Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur" hükmü de gözetilerek 6763 sayılı Kanun'un 35. maddesi ile değişik CMK'nun 254. maddesi uyarınca aynı Kanun'un 253. maddesinde belirtilen esas ve usule göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre, sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+2-28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanun'un 62. maddesi ile eklenen 5237 sayılı TCK'nun 142/2-h maddesinin, 23/06/2014 olan suç tarihi itibarıyla yürürlükte olmadığı, sanık hakkında 5237 sayılı TCK'nun 7/2. maddesi uyarınca ceza miktarı bakımından lehine olan ve eylemine uyan TCK'nun 142/1-b maddesi uyarınca hüküm kurulması gerektiği gözetilmeden, aynı Yasa'nın 142/2-h maddesi ile uygulama yapılarak fazla cezaya hükmedilmesi,
+3) Anayasa Mahkemesinin, TCK'nun 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nun 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... ve müdafiinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 12/02/2020 tarihinde oy birliğiyle karar verildi.
