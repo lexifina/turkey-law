@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/5893 E. , 2020/1294 K.
+
+"İçtihat Metni"Asıl ve birleşen davada davacı ... ile asıl davada davalılar ..., ..., ..., ..., ... ve birleşen davada davalılar ..., ... aralarındaki dava hakkında ... 6. Asliye Hukuk Mahkemesinden verilen 04.06.2015 gün ve 2012/381-2015/491 sayılı hükmün Dairenin 27.06.2018 gün ve 2015/19110-2018/6482 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde asıl ve birleşen davada davacı vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00 TL para cezasının asıl ve birleşen davada davacıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 38,50 TL kalan red harcının karar düzeltme isteyen asıl ve birleşen davada davacıdan alınmasına 12/02/2020 tarihinde oybirliğiyle karar verildi.
