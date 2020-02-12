@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2019/12412 E. , 2020/1964 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Bedelsiz senedi kullanma
+HÜKÜM : Beraat
+
+Sanık hakkında bedelsiz senedi kullanma suçundan verilen beraat hükmü katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Suç tarihinin, bedelsiz kalan senetlerin icraya verildiği “19/01/2009” olmasına rağmen, gerekçeli kararda “04/07/2012” tarihinin suç tarihi olarak yazılması mahallinde düzeltilebilir maddi hata olarak kabul edilmiştir.
+Sanığın katılana satmış olduğu akaryakıt borcundan kaynaklı olarak katılan tarafından verilen 7.500 TL'lik senedin ödenmemesi nedeni ile Antalya 5. İcra Müdürlüğünün 2009/1889 esas sayılı dosyası üzerinden vekili aracılığıyla icra takibi başlattığı, katılanın borcuna karşılık olarak 11/03/2009 tarihinde 15.000 TL'lik çek almasına rağmen icra takibini devam ettirmek suretiyle bedelsiz senedin kullanılması suçunu işlediğinin iddia edildiği olayda; sanığa yüklenen ve TCK 156. maddede düzenlenen “bedelsiz senedi kullanma” suçunun takibinin şikayete bağlı bulunduğu, TCK 73. maddesinde de şikayet süresinin “fiil ve failin öğrenildiği günden itibaren 6 ay” olduğu ve şikayetin süresi içerisinde yapılıp yapılmadığının yargılama şartı olarak kabul edildiği, bu açıklamalar ışığında somut olay değerlendirildiğinde, suça konu senetlerin 27/01/2009 tarihli ödeme emriyle katılandan tahsil edilmeye çalışıldığı gözönüne alındığında, katılanın, altı aylık şikayet süresi geçtikten sonra, 04/07/2012 tarihinde sanık hakkında şikayetçi olduğu anlaşıldığından, şikayetin süresinde yapılmadığı gerekçesiyle kamu davasının düşmesine karar verilmesi gerektiği gözetilmeden, yargılamaya devam etmek suretiyle yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 12/02/2020 tarihinde oybirliği ile karar verildi.
