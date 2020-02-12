@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2019/3894 E. , 2020/496 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : Sanığın ...'ü öldürmeye teşebbüs suçundan TCK'nin 81/1, 35/1-2, 29, 62, 53, 63. maddeleri uyarınca 7 yıl 6 ay hapis cezası.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...'nın, katılan ...'e yönelik kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrike ve takdire ilişkin cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, bozma üzerine verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin, kast yokluğuna, vasfa, meşru müdafaaya, tahrik indiriminin azami hadden yapılması gerektiğine, katılan vekilinin ise, sanık lehine haksız tahrik hükümlerinin uygulanmaması gerektiğine, ceza miktarına ilişkin ve yerinde görülmeyen temyiz itirazlarının reddiyle, 24.11.2015 tarihli Resmi Gazetede yayınlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 E. Ve 2015/85 K. Sayılı kararı ile TCK'nin 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu madde ile yaptığı uygulama kanuna aykırı ise de, bu aykırılıklar yeniden yargılama yapılmasını gerektirmediğinden, TCK'nin 53. maddesinin uygulanmasına ilişkin bölümün ise "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek TCK'nin 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN, hükmün tebliğnamedeki düşünce gibi ONANMASINA, 12/02/2020 gününde oy birliği ile karar verildi.
