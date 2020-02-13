@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2019/504 E. , 2020/993 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili ile davalı şirket arasında hizmet alım sözleşmesi bulunduğunu, sözleşme kapsamında davalı tarafından çalıştırılan dava dışı işçinin müvekkili aleyhine açtığı işçilik alacakları ile ilgili davanın işçi lehine sonuçlandığını ve bu kapsamda müvekkili tarafından dava dışı işçiye icra takibi sonucunda ödeme yapıldığını, yapılan bu ödemeden sözleşme hükümlerine göre davalının sorumlu olduğunu ve tahsili için girişilen icra takibine itiraz edildiğini ileri sürerek davalının itirazının iptali ile %20 icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
+Davalı vekili işçinin ücretlerinden davacının sorumlu olduğunu savunarak davanın reddini istemiştir.
+Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre; davacının davalı ile yapılan sözleşme kapsamında SGK kayıtlarına göre davalı bünyesinde çalışan işçiye yapılan ödemeyi aralarında imzalanan sözleşme hükümlerine göre davalıdan talep edebileceği gerekçesiyle davalının sorumluluğunu belirleyen bilirkişi raporu doğrultusunda davanın kabulüne, icra inkar tazminatının reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+1) Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiştir.
+2) Dava, itirazın iptaline ilişkindir. Davacı icra inkar tazminatı talebinde bulunmuş, mahkemece davacının bu konudaki talebinin reddine karar verilmiştir. İİK’nin 67/2 maddesi hükmünce icra inkar tazminatına hükmedilebilmesi için, borçlunun takip sırasında ödeme emrine itiraz etmesi, alacağın likit ve belli olması, yani borçlu tarafından alacağın gerçek miktarının belli, sabit veya belirlenmesi için bütün unsurlarının bilinmesi veya bilinebilir olması, böylece borçlu tarafından tahkik ve tayin edilmesinin mümkün olması yeterlidir. Borçlu, yalnız başına ne kadar borçlu olduğunu tespit edebilir durumda ise, alacağın likit ve muayyen olduğunun kabulü zorunludur.
+Açıklanan yasal kuralların ışığında takip konusu alacak değerlendirildiğinde; davacı yararına icra inkar tazminatına hükmedilmesi gerekirken, mahkemece, bu kalem istemin reddine karar verilmesi doğru olmamış, bozmayı gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazının kabulü ile hükmün davacı yararına BOZULMASINA, karar düzeltme yolu kapalı olmak üzere 13.02.2020 tarihinde oy birliğiyle karar verildi.
