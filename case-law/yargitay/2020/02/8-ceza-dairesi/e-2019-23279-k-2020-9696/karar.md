@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2019/23279 E. , 2020/9696 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması
+
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, mahkemenin soruşturma sonucunda oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın, yerinde görülmeyen sair temyiz itirazların reddine, ancak;
+
+Temel hapis cezası alt sınırdan tayin edildiği halde, aynı gerekçelerle adli para cezasına esas birim gün sayısının alt sınırın üstünde belirlenmesi suretiyle hükümde çelişkiye neden olunması,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümde sanık hakkında 5237 sayılı TCK.nın 245/1. madde ve fıkrası uyarınca hapis cezası yanında hükmolunan adli para cezasına esas alınan 200 günün 5 güne,TCK.nın 245/5 yollamasıyla TCK'nın 168/1. maddesinin uygulanması ile belirlenen 66 günün 1 güne, TCK'nın 62. maddesi ile belirlenen 55 günün 1 güne,TCK.nın 52/2. maddesi uyarınca günlüğü 20.00 liradan hükmolunan 1100 TL adli para cezasının 20.00 TL'ye indirilmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 13.02.2020 gününde oybirliğiyle karar verildi.
