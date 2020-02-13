@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2018/786 E. , 2020/1509 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 67/2, TCK'nın 62, 52/2-4, 53, 63. maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ... müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Kültür varlığı ticaretine aykırı hareket etmek suçundan sanığın mahkumiyetine ilişkin... 3. Asliye Ceza Mahkemesinin 01/10/2010 tarihli ve 2009/218 Esas, 2010/694 Karar sayılı hükmünün sanık müdafii tarafından temyizi üzerine, Dairemizin 26/11/2013 tarihli, .... Karar sayılı ilamı ile hükmün düzeltilerek onandığı, sanığın 01/08/2014 tarihli dilekçe ile yargılamanın yenilenmesi ve infazın durdurulması talebinde bulunması üzerine, ...25. Asliye Ceza Mahkemesinin 12/08/2014 tarihli ek kararı ile sanığa ait infazın durdurulmasına karar verildiği, anılan mahkemenin 24/10/2014 tarihli kararı ile... 3. Asliye Ceza Mahkemesinin 01/10/2010 tarihli ve 2009/218 Esas, 2010/694 Karar sayılı hükmünün iptaline karar verilerek sanık hakkında yeniden hüküm tesis edildiği anlaşılmıştır.
+... 3. Asliye Ceza Mahkemesinin 01/10/2010 tarihli ve 2009/218 Esas, 2010/694 Karar sayılı hükmünün iptaline karar verilerek sanık hakkında tesis edilen yeni hüküm, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 98 ve 101. maddeleri uyarınca itiraza tabi olduğu ve 5271 sayılı CMK’nın 264. maddesine göre de kabul edilebilir bir başvuruda mercide yanılmanın başvuranın hakkını ortadan kaldırmayacağı nazara alınarak, sanık ... müdafinin söz konusu hükme yönelik temyiz istemlerinin, itiraz mahiyetinde değerlendirilmesi suretiyle CMK'nın 264/2. maddesi uyarınca gereği merciince yapılmak üzere dosyanın incelenmeksizin mahkemesine iadesinin temini için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13/02/2020 tarihinde oybirliğiyle karar verildi.
