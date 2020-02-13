@@ -1,0 +1,6 @@
+19. Hukuk Dairesi 2020/289 E. , 2020/480 K.
+
+"İçtihat Metni"
+Asıl davada davacı-birleşen davada davalı ... İnş. ve Tic.Ltd. Şti. vekili Av. ... ile asıl davada davalı- birleşen davada davacı ... İnş. Tur Karadeniz Orman Ürn. Pet. Mad. Tic. Ltd. Şti vekili Av. ... aralarındaki itirazın iptali davaları hakkında Antalya 1. Asliye Ticaret Mahkemesi’nden verilen 2015/556 esas, 2018/217 karar sayılı ve 27.03.2018 tarihli hükmün onanmasına ilişkin Dairemizin 2018/2411 esas, 2019/4972 karar sayılı ve 04.11.2019 tarihli ilamına karşı asıl davada davalı- birleşen davada davacı vekili tarafından maddi hatanın düzeltilmesi talebini içeren dilekçe sunulmuş olmakla dosya incelendi, gereği görüşülüp düşünüldü.
+- K A R A R -
+Asıl davada davalı- birleşen davada davacı vekilinin maddi hatanın düzeltilmesi talebini içeren dilekçesinin, davacı-birleşen davada davalı vekiline tebliğ edildiğine ilişkin tebliğat parçasına rastlanılmadığından, maddi hata dilekçesinin davacı-birleşen davada davalı vekiline tebliğ olunarak karar düzeltme yoluna ilişkin sürenin kıyasen uygulanarak 15 günlük cevap süresi beklenildikten sonra yeniden gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 13.02.2020 gününde oybirliğiyle karar verildi.
