@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2018/4321 E. , 2020/1372 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 7. Asliye Ticaret Mahkemesi'nce verilen 07/04/2016 gün ve 2014/440 - 2016/338 sayılı kararı onayan Daire'nin 04/06/2018 gün ve 2016/11662 - 2018/4233 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu'nun 5219 sayılı Kanun ile değişik 440/III-1'inci maddesi uyarınca 01/01/2018 tarihinden itibaren karar düzeltme sınırının 15.910,00 TL'ye yükseltilmiş olmasına ve somut olayda davacı tarafça asıl davada 6.000 TL çek bedelinin tahsilinin, birleşen davada ise aynı tutarlı çekin istirdatının olmadığı takdirde bedelinin tahsiline karar verilmesinin talep edilmesine, mahkemece asıl ve birleşen davanın reddine dair verilen kararın davacı vekilince temyizi üzerine Dairemizce onanmış olmasına, asıl ve birleşen davada talep edilen miktarların yukarıda anılan Kanun hükmü uyarınca karar düzeltme sınırının altında kalmasına göre, Dairemizin 04/06/2018 tarihli kararına yönelik karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyene iadesine, 13/02/2020 tarihinde oybirliğiyle karar verildi.
