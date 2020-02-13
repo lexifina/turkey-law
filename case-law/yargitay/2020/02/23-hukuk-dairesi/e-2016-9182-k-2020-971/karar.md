@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2016/9182 E. , 2020/971 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi(Ticaret Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki iflasın kapatılması davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik verilen hükmün süresi içinde alacaklı SGK vekili ile alacaklı ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Talepte bulunan ... 1. İflas Müdürlüğü, müflis şirkete borçları nedeniyle haciz yapıldığını, müflise ait masaya girebilecek herhangi bir mal bulunmaması nedeniyle iflasın tatiline karar verildiğini, iflasın açıldığı ve tasfiyenin tatil edildiğine ilişkin ilan tarihinden itibaren alacaklıların otuz gün içerisinde gideri peşin verilerek iflasa ilişkin işlemlerin yürütülmesini istemedikleri takdirde iflasın kapatılacağı ile ihtarının ilan edildiğini, iflasa devam için gerekli masraflar yatırılmadığını ileri sürerek müflis hakkında iflasın kapatılmasına karar verilmesini talep etmiştir.
+Alacaklılardan SGK vekili, talebin reddini istemiştir.
+Mahkemece tüm dosya kapsamına göre; gerekçesiyle, iflasın açıldığı ve tasfiyenin tatil edildiğine ilişkin ilan tarihinden itibaren alacaklıların 30 gün içerisinde gideri peşin verilerek iflasa ilişkin işlemlerin yürütülmesini istemedikleri takdirde iflasın kapatılacağı ile ihtarı ilan edildiği, ancak tasfiyenin devamı yönünde talep gelmediği, dosyaya müracaat eden alacaklılara iflas müdürlüğü tarafından borç ödemeden aciz vesikası verilebileceği, iflas tasfiye işlemlerinin tamamlandığı, iflasın kapanması için yasal koşulların bulunduğu gerekçesiyle, iflasın kapatılmasına karar verilmiştir.
+Kararı, alacaklılardan Sosyal Güvenlik Kurumu Başkanlığı vekili ve ... temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, Sosyal Güvenlik Kurumu Başkanlığı vekili ve ...’nın temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, alacaklılar Sosyal Güvenlik Kurumu Başkanlığı vekili ve ...’nın tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz eden alacaklı ...'dan alınmasına, 492 Sayılı Harçlar Kanunu'nun 13/j maddesi uyarınca alacaklı SGK'dan harç alınmasına yer olmadığına, kararın tebliğinden itibaren 10 gün içerisinde karar düzeltme yolu açık olmak üzere 13.02.2020 tarihinde oy birliğiyle karar verildi.
