@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2018/4182 E. , 2020/1346 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 3. Asliye Ticaret Mahkemesi'nce verilen 07/04/2016 gün ve 2015/17 - 2016/242 sayılı kararı bozan Daire'nin 17/05/2018 gün ve 2016/10060 - 2018/3689 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, davalının özelleştirme kapsamına alınması ve 20 ayrı dağıtım şirketine ayrılması kapsamında müvekkili ile davalı arasında 24/07/2006 tarihinde “İşletme Hakkı Devir Sözleşmesi (İHDS)” akdedildiğini, anılan sözleşmenin üçüncü kişilerin hak iddialarını düzenleyen 7. maddesinde dağıtım faaliyetinin yürütülmesi amacıyla gerçekleştirilen iş ve işlemlerden kaynaklanan sorumluluğun dönemsel olarak paylaştırıldığını, anılan sözleşmeden önce dağıtım faaliyetlerin davalı tarafından yürütüldüğü sırada Beyoğlu 2. Asliye Ticaret Mahkemesinde açılan ve bozma ilamı sonrasında İstanbul 50. Asliye Ticaret Mahkemesinde görülen dava sonucunda müvekkili tarafından ödeme yapıldığını ileri sürerek, hak sahiplerine ödenmek zorunda kalınan 45.248,03 TL'nin 24/09/2012 tarihinden itibaren işleyecek, 100,00 TL temyiz harç ve masrafları, 100,00 TL bakiye karar ve ilam harcının da ödeme tarihlerinden itibaren işleyecek avans faizleri ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre; davanın kısmen kabulüne, 33.247,69 TL'nin 1.357,20 TL'sine ıslah tarihi olan 21/09/2015, bakiye miktara ise dava tarihi olan 08/01/2015 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline, fazlaya ilişkin istemin reddine dair verilen kararın taraf vekillerince temyizi üzerine karar Dairemizce davacı yararına bozulmuştur.
+Davalı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 38,50 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 477,45 TL para cezasının karar düzeltilmesini isteyen davalıdan alınarak Hazine'ye gelir kaydedilmesine, 13/02/2020 tarihinde oybirliğiyle karar verildi.
+
+14.02.2020 - S/V
