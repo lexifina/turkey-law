@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2019/10584 E. , 2020/9704 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması
+
+Gereği görüşülüp düşünüldü:
+Sanıklar hakkında, katılana ait bankamatik ve kredi kartlarını katılanın rızası dışında çantasından alarak zilyetliğine geçirmesi sebebiyle hırsızlık suçundan zamanaşımı süresi içinde işlem yapılması mümkün görülmüştür.
+Oluşa, dosya kapsamına, sanıkların bozma ilamından önce aşamalardaki özünde tevil yollu ikrar içeren ve birbiriyle çelişen savunmalarına, sanık ...'ın kovuşturma aşamasında katılanın bilgisi ve rızası dahilinde aldığı kredi kartlarını kullandığına yönelik savunmasının hayatın olağan akışına uygun düşmemesine, katılanın istikrar içeren beyanına, bu beyanı doğrular ve destekler nitelikteki tanık ...'nın bilgisi ve görgüsüne, bozma ilamından sonra ... Bankası A.Ş.'nin 30.01.2018 günlü yazı cevabında; katılanın yetkilisi olduğu şirkete ait bankamatik kartından 06.08.2012 tarihinde 02:55'te çekilen 950 TL ve 04:53'te çekilen 600 TL paranın sanık ...'a ait karta yatırılmasına dair tespite, hesap döküm özetlerinde katılana ait kartlarla yapılan para çekim ve alışverişlerin katılanın ...'daki otele yerleştiği zaman diliminden sonra ve ...-... güzergahında bulunan ATM'ler ve işyerlerinde gerçekleşmesine göre; sanıkların katılan ...'a ait banka ve kredi kartlarını kullanmak suretiyle birden çok kez alışveriş yaptığı ve para çektiklerinin anlaşılması karşısında; sanıkların eyleminin TCK.nın 245/1. ve 43/1. maddelerinde düzenlenen başkasına ait banka veya kredi kartlarının zincirleme şekilde kötüye kullanılması suçunun unsurlarını oluşturduğu gözetilmeden mahkumiyetleri yerine yazılı şekilde beraatlerine karar verilmesi,
+
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 13.02.2020 gününde oybirliğiyle karar verildi.
