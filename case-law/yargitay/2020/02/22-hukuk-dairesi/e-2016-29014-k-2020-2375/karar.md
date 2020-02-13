@@ -1,0 +1,30 @@
+(Kapatılan)22. Hukuk Dairesi 2016/29014 E. , 2020/2375 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davacı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin davalı işyerinde 01/05/2002-25/10/2013 tarihleri arası her yaz sezonunda çalıştığını, iş sözleşmesinin haklı neden olmaksızın işverence feshedildiğini beyanla kıdem ve ihbar tazminatı, fazla çalışma, asgari geçim indirimi, ulusal bayram ve genel tatil, hafta tatili alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı vekili, davacının 20/05/2005 tarihinden itibaren mevsimlik işçi olarak çalıştığını, 01/05/2014 tarihinde işverence işe davet edildiğini ancak davacının başka bir iş bulması nedeniyle işe gelmeyeceğini beyan ettiğini ileri sürerek davanın reddine karar verilmesini talep etmiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan delillere ve bilirkişi raporuna göre, yazılı gerekçe ile davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı davacı vekili temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davacının aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-İş hukukunda çalışma olgusunu ve hizmet süresini ispat yükü, bunu iddia eden işçiye düşer. Çalışma olgusu her türlü delille kanıtlanabilir. Çalışmanın ispatı konusunda, Sosyal Güvenlik Kurumu ve işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları, delil niteliğindedir. Özellikle iddia edilen çalışma döneminde Sosyal Güvenlik Kurumu kayıtlarındaki işverenlerin araştırılması ve kayden görünen işverenlerle işçi arasında iş görme ediminin yerine getirilip getirilmediği, kaydın ne şekilde oluştuğu araştırılmalıdır.
+İşçinin çalışma olgusunun tespitinde işyerinde veya komşu işyerinde çalışanların tanıklığı önemli olduğu gibi tanık olarak dinlenecek kişinin tanıklığına güveni etkileyebilecek bir durumun olup olmadığı da araştırılmalıdır. Tanıklar belirli bir dönem çalışmışlarsa ve başkaca delil yok ise beyanlarının belirtikleri dönemle sınırlandırılması gerekir.
+Somut olayda, davacı işçi, davalı nezdinde 01/05/2002 tarihinden itibaren çalıştığını ileri sürmüştür. Mahkemece davacının Sosyal Güvenlik Kurumu kayıtlarına göre 20/05/2005 tarihinden itibaren çalıştığı kabulü ile dava konusu alacaklara hükmedilmiş ise de tüm dosya kapsamı, davalının savunmaları, taraf tanık beyanları ve özellikle davacı tanık beyanları birlikte değerlendirildiğinde; davacının davalı işyerinde 01/05/2004-30/10/2004 tarihleri arası dönemde de çalıştığını ispatladığı anlaşılmış olup mahkemece yanılgılı değerlenme ile yazılı şekilde karar verilmesi bozmayı gerektirmiştir.
+3-6098 sayılı Türk Borçlar Kanunu’nun yürürlüğe girdiği 01.07.2012 tarihinden sonra düzenlenen ibra sözleşmeleri için yasal koşulların varlığı aranmalıdır. Ancak 6098 sayılı Borçlar Kanununun yürürlükte olmadığı dönemde imzalanan ibranamenin geçerliliği sorunu, Dairemizin konuyla ilgili ilkeleri çerçevesinde değerlendirilmelidir. İbranamenin feshi izleyen bir aylık süre içinde düzenlenmesi ve ödemelerin banka kanalıyla yapılmamış oluşu 01.07.2012 tarihinden önce düzenlenen ibra sözleşmeleri için geçersizlik sonucu doğurmaz.
+İbra sözleşmesi, varlığı tartışmasız olan bir borcun sona erdirilmesine dair bir yol olmakla, varlığı şüpheli ya da tartışmalı olan borçların ibra yoluyla sona ermesi mümkün değildir. Bu nedenle, işçinin hak kazanmadığı ileri sürülen bir borcun ibraya konu olması düşünülemez. Savunma ve işverenin diğer kayıtları ile çelişen ibra sözleşmelerinin geçersiz olduğu kabul edilmelidir.
+Miktar içeren ibra sözleşmelerinde ise, alacağın tamamen ödenmiş olması durumunda borç ifa yoluyla sona ermiş olur. Buna karşın kısmi ödeme hallerinde, Dairemizin kökleşmiş içtihatlarında ibraya değer verilmemekte ve yapılan ödemenin makbuz hükmünde olduğu kabul edilmektedir. Miktar içeren ibranamenin çalışırken alınmış olması makbuz etkisini ortadan kaldırmaz.
+İbranamede yer almayan işçilik alacakları bakımından, borcun sona erdiği söylenemez. İbranamede yer alan işçilik alacaklarının bir kısmı yönünden savunma ile çelişkinin varlığı ibranameyi bütünüyle geçersiz kılmaz. Savunma ile çelişmeyen kısımlar yönünden ibra iradesine değer verilmelidir. Başka bir anlatımla, bu gibi durumlarda ibranamenin bölünebilir etkisinden söz edilebilir. Bir ibraname bazı alacaklar bakımından makbuz hükmünde sayılırken, bazı işçilik hak ve alacakları bakımından ise çelişki sebebiyle geçersizlikten söz edilebilir. Aynı ibranamede çelişki bulunmayan ve miktar içermeyen kalemler bakımından ise borç ibra yoluyla sona ermiş sayılabilir.
+Somut uyuşmazlıkta; dosya içerisinde, 6098 Sayılı Borçlar Kanunu yürürlüğe girmeden önce 30/03/2012 tarihinde düzenlenerek davacı tarafından imzalanmış ibraname bulunmaktadır. Söz konusu belgenin fazla çalışma alacağı yönünden kendi içinde ve davalının savunması ile çeliştiği anlaşılmış olup varlığı şüpheli ya da tartışmalı olan borçların ibra yoluyla sona ermesi mümkün olmadığı, işçinin hak kazanmadığı ileri sürülen bir borcun ibraya konu olması düşünülemeyeceğinden yukarıda işaret edilen ibranın bölünebilir etkiside gözetildiğinde dava konusu fazla çalışma alacağı yönünden 30/03/2012 tarihli ibranameye itibarla karar verilmesi isabetsizdir. Anılan fazla çalışma alacağı yönünden dosya kapsamında sunulan deliller değerlendirilerek sonuca gidilmesi gerekirken bu husus gözetilmeden yazılı şekilde karar verilmesi hatalı olup bozma nedenidir.
+SONUÇ: Temyiz olunan hükmün yukarıda açıklanan sebeplerden BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 13/02/2020 tarihinde oybirliği ile karar verildi.
