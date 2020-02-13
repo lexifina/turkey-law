@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2019/10537 E. , 2020/1860 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın olay tarihinde gündüz vakti müştekiye ait kafenin kapı kilidini kırıp girerek, işyerinde bulunan televizyonu çaldığının anlaşılması karşısında, sanık hakkında işyeri dokunulmazlığının ihlali ve mala zarar verme suçlarından zamanaşımı süresi içerisinde işlem yapılması olanaklı kabul edilmiş, 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Müştekinin 04.05.2011 tarihinde kollukta alınan beyanında; olay günü 01:30 sıralarında kafenin kapı ve pencerelerini kapatıp eve gittiğini, aynı gün saat 10:30 sıralarında geldiğinde işyerinin kapı kilidinin kırılıp girilerek televizyonun çalındığını anladığını belirttiği, suç tarihinde yaz saati uygulaması da gözetilerek İstanbul İli Kadıköy İlçesinde güneşin 05:54’te doğduğunun anlaşılması karşısında, şüpheden sanık yararlanır ilkesi gereğince suçun gündüz sayılan zaman diliminde işlendiğinin kabulü gerektiği gözetilmeden, hırsızlık suçundan tayin edilen cezadan TCK’nın 143.maddesi gereğince artırım yapılarak fazla ceza tayini,
+Bozmayı gerektirmiş, sanık ...’ın temyiz istemi bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, hükümden 5237 sayılı TCK'nın 143. maddesinin uygulanmasına ilişkin bölüm çıkartılarak, aynı yasanın 142/1-b maddesi gereğince sonuç cezanın 2 yıl hapis cezası cezası olarak belirlenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 13.02.2020 tarihinde oybirliğiyle karar verildi.
