@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2019/14532 E. , 2020/1293 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Dairemizin 10.02.2020 tarihli eksiklik talep yazısında; 16.10.2015 tarihli temlik sözleşmesi ile, takip konusu alacağın icra vekalet ücreti ile icra masrafları hariç omak üzere temlik edildiği görüldüğünden, mahkeme kararları, Dairemizin onama ve bozma ilamları ile temlik alacaklısı ...'in karar düzeltme dilekçesinin temlik eden Sezai Üstündağ'a, varsa vekiline tebliğ edilerek yasal temyiz süresi beklendikten sonra verilmesi halinde temyiz dilekçesi ve tebliğ mazbatalarının ivedi olarak gönderilmesinin istendiği, mahkemece verilen cevabi yazıda; UYAP sisteminin “Yargıtaydaki dosya üzerinde işlem yapamazsınız” şeklinde uyarı verdiği belirtilerek talebin yerine getirilemediğinin bildirildiği anlaşılmaktadır.
+İkinci bir geri çevirmeye mahal bırakılmaksızın, en kısa zamanda, mahkeme kararları, Dairemizin onama ve bozma ilamları ile temlik alacaklısı ...'in karar düzeltme dilekçesinin temlik eden Sezai Üstündağ'a, varsa vekiline tebliğ edilerek yasal temyiz süresi beklendikten sonra verilmesi halinde temyiz dilekçesi ve tebliğ mazbataları ile birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 13/02/2020 gününde oybirliğiyle karar verildi.
