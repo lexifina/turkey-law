@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2018/4704 E. , 2020/1357 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 17. Hukuk Dairesi
+
+Taraflar arasındaki davanın yapılan yargılaması sonunda kararda yazılı nedenlerden dolayı davanın kabulüne dair mahkeme kararına karşı davalı vekilinin istinaf başvurusunun reddine dair verilen kararın Yargıtayca incelenmesi süresi içinde davalı vekili tarafından istenmiş olmakla dosya incelendi, gereği düşünüldü:
+-K A R A R-
+DDavacılar vekili, müvekkillerinin desteğinin davalıya zorunlu mali sorumluluk sigortalı aracın sürücüsü iken gerçekleşen kazada öldüğünü açıklayıp fazlaya ilişkin hakkı saklı kalmak üzere 2.000,00 TL'nin tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile talebini artırmıştır.
+İlk Derece mahkemesince, dosya kapsamı, tarafların iddia ve savunmaları değerlendirilerek davanın kabulü ile davacı ... için 59.829,07 TL’nin, davacı ... için 170,93 TL’nin tahsiline karar verilmiş; karara karşı davacı vekili tarafından istinaf yoluna başvurulmuştur.
+... Bölge Adliye Mahkemesi 17. Hukuk Dairesince, davalı vekilinin istinaf başvurusunun esastan reddine karar verilmiş; Bölge Adliye Mahkemesi kararı, davalı vekili tarafından temyiz edilmiştir.
+İlk derece mahkemesince verilen karara yönelik olarak davalı vekili tarafından yapılan istinaf başvurusu üzerine HMK'nın 355 vd. maddeleri kapsamında yöntemince yapılan inceleme sonucunda Bölge Adliye Mahkemesince verilen nihai kararda, dosya kapsamına göre saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kurallarına aykırı bir yön olmadığı gibi HMK'nın 369/1. ve 371. maddelerinin uygulanmasını gerektirici nedenlerin de bulunmamasına göre usul ve yasaya uygun Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davalı vekilinin temyiz istemlerinin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının ... 2. Asliye Ticaret Mahkemesine, Dairemiz karar örneğinin ise ... Bölge Adliye Mahkemesi 17. Hukuk Dairesine gönderilmesine ve aşağıda dökümü yazılı 3.073,60 TL kalan onama harcının temyiz eden davalıdan alınmasına, 13/02/2020 gününde oybirliğiyle karar verildi.
