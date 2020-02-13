@@ -1,0 +1,20 @@
+19. Ceza Dairesi 2019/31882 E. , 2020/1421 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+A- Şikayetçi vekilinin temyiz istemlerine yönelik incelemede,
+Suç tarihine ve suça konu eşyanın niteliğine göre uygulanması gereken 4733 sayılı Kanun kapsamında Gümrük İdaresi’nin davaya katılma hakkı bulunmamakla hükmü temyize etmeye de hakkı bulunmadığından şikayetçi vekilinin temyiz isteminin, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 317. maddesi uyarınca, tebliğnameye uygun olarak, REDDİNE,
+B- Sanık ... müdafii ve sanık ...’in temyiz istemlerine yönelik incelemede,
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yükletilen suçların sanıklar tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemlerin doğru olarak nitelendirildiği ve Kanun'da öngörülen suç tipine uyduğu,
+Anlaşılmış ve ileri sürülen başkaca temyiz nedenleri yerinde görülmediği gibi hükmü etkileyecek oranda hukuka aykırılığa da rastlanmamıştır.
+Ancak,
+1-Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanıklar hakkında 5237 sayılı TCK'nin 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+2-Hakkında erteleme hükümleri uygulanan ...’e, TCK'nin 51/7. maddesi uyarınca denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirileceğinin ihtarına karar verilmesi gerekirken yazılı şekilde hüküm kurulması ve 5237 sayılı TCK'nin 51/8. maddesi uyarınca sanığın denetim süresini iyi halli olarak geçirdiği takdirde ertelenmiş bulunan hapis cezasının infaz edilmiş sayılacağının ihtar edilmesi gerektiğinin gözetilmemesi,
+3-Bandrolsüz olduğu hususunda itiraz ve tereddüt bulunmayan sigaralar ile ilgili keşif yapılarak sanıklar aleyhine sebep olmadıkları yargılama giderine hükmedilmesi,
+Bozmayı gerektirmiş, sanık ... müdafiinin ve sanık ...’in temyiz nedenleri bu itibarla yerinde görüldüğünden hükümlerin BOZULMASINA, bu aykırılıklar yeniden yargılama yapılmasına gerek olmaksızın düzeltilebilir nitelikte olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 322. maddesi uyarınca TCK’nin 53. maddesinin uygulanmasına ilişkin bölüm çıkartılıp, yerine “24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı iptal kararı da gözetilerek, kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak, TCK’nin 53. maddesinin uygulanmasına,” ibaresi yazılmak, hükmün 5237 sayılı TCK’nin 51/7. maddesinin uygulandığı bölümdeki “infaz edileceği” ibaresi çıkartılarak yerine “kısmen veya tamamen infaz edilebileceğinin” ibaresi yazılmak, hükmün erteleme ile ilgili bölümünün sonuna “5237 sayılı TCK'nin 51/8. maddesi uyarınca sanığın denetim süresini iyi halli olarak geçirdiği takdirde ertelenmiş bulunan hapis cezasının infaz edilmiş sayılacağının ihtarına” yazılmak ve hükmün yargılama giderine ilişkin bölümdeki “332,27” ibaresinden sonra gelmek üzere “TL yargılama giderinden sanıkların sebep olmadıkları 269,27 TL bilirkişi gideri düşüldükten sonra kalan 63” ibaresi yazılmak suretiyle, başkaca yönleri kanuna uygun bulunan hükümlerin, tebliğnameye uygun olarak, DÜZELTİLEREK ONANMASINA, 13/02/2020 tarihinde oy birliğiyle karar verildi.
