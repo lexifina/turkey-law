@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2019/612 E. , 2020/1366 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki rücuen tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili, davalıların maliki ve sürücüsü olduğu araç ile kazaya karışan davadışı aracın sürücünün maluliyeti nedeniyle ödediği 40.191,00 TL tazminatın rücuen tahsili için davalılara icra takibi başlatıldığını, davalıların icra takibine itiraz ettiklerini belirterek, itirazın iptali ile takibin devamına karar verilmesini talep etmiştir.
+Davalılar, davanın reddine karar verilmesini savunmuştur.
+Mahkemece, iddia, savunma, toplanan delillere ve benimsenen bilirkişi raporuna göre; Davanın asıl alacak yönünden kabulü, faiz yönünden reddi ile ... 2. İcra Müdürlüğünün 2012/1825 sayılı takip dosyasında davalı borçluların itirazının asıl alacak yönünden iptaline, takibin asıl alacak yönünden devamına, davacı tarafın icra inkar tazminatı talebinin reddine karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalılar vekilinin sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, dava dışı 3. kişiye ödeme yapan Güvence Hesabının ödediği bedelin rücuen tahsili istemi ile başlatılan takibe itirazın iptali istemine ilişkindir.
+Davacı ..., davalıların sorumlu olduğu aracın karıştığı kazada cismani zarara uğrayan 3. kişiye ödediği iş göremezlik tazminatının, davalılardan rücuen tahsilini talep etmiştir.
+Rücu davaları; gerçek zararının giderilmesi amacına yönelik olup, zenginleşmeye bir vesile teşkil etmemelidir. Dolayısıyla zarar sorumlusundan halefiyet ilkelerine dayalı olarak talepte bulunan davacı da, ödediği meblağın tamamını değil, ancak zarar görenin uğradığı gerçek zararı, zarar sorumlusu bulunanlardan isteyebilir.
+Somut olayda; mahkemece usulüne uygun bir maluliyet raporu alınmadan zararın hesaplanması yoluna gidilmiştir. Eksik inceleme ile hüküm kurulamaz.
+Davalı, davacının ödediği miktardan değil, kaza nedeni ile ortaya çıkan gerçek zarardan kusurları oranında sorumludurlar. Bu durumda mahkemece yapılacak iş, dava dışı ...'in maluliyet oranının usulüne uygun olarak kaza tarihinde yürürlükte bulunan Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliğine göre belirlenmesi, maluliyet oranının tespitinden sonra aktüer bilirkişisinden ödeme tarihi itibari ile zarar görenin uğradığı gerçek zarar miktarının belirlenmesi yönünde tazminat raporu alınarak(kazanılmış haklar gözetilmek kaydıyla) davalının kusuruna denk gelen kısımdan sorumluluğuna karar vermesi gerekirken yazılı şekilde eksik inceleme ile hüküm kurulması bozmayı gerektirmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalılar vekilinin sair temyiz itirazlarının REDDİNE; (2) nolu bentte açıklanan nedenlerle, davalılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalılara geri verilmesine 13/02/2020 gününde oybirliğiyle karar verildi.
