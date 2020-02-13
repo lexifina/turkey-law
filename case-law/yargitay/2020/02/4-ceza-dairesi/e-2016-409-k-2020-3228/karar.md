@@ -1,0 +1,8 @@
+4. Ceza Dairesi 2016/409 E. , 2020/3228 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret, işyeri dokunulmazlığını ihlal
+HÜKÜMLER : Beraat
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Sanıkların, katılana narenciye ürünleri satmaları karşılığında alacaklı oldukları, bir kaç kez istemelerine rağmen alacaklarını alamamaları üzerine, olay günü yine katılanın işyerine gidip alacaklarını istemeleri, borçlu olduğunu kabul eden katılanın da o an itibarı ile borcu ödeyememesi üzerine sanıkların, katılana karşı birden fazla kişiyle birlikte tehdit, hakaret ve işyeri dokunulmazlığının ihlali eylemlerini gerçekleştirdiklerinin iddia edilmesine, ve gerekçeli kararda da taraflar arasında bu alacak-borç çekişmesi yüzünden bir tartışma olduğunun kabul edilip, mahkemece atılı suçların oluştuğuna dair delil olmadığı gerekçesiyle her üç eylemden kurulan beraat hükümlerine, Yargıtay Kanunu’nun 14. maddesine, Yargıtay Büyük Genel Kurulunun kararına, sanıklar hakkında hakaret ve işyeri dokunulmazlığının ihlali suçlarıyla birlikte, yaptırımı bu suçlardan daha ağır olan, hukuki alacağın tahsili amacıyla birlikte tehdit suçlarından da beraat hükümleri kurulmasına, Ceza Daireleri Başkanlar Kurulu'nun 27/12/2016 tarihli ve 2016/215, 19/04/2017 tarihli ve 2017/110 sayılı kararlarının içeriğine, Yargıtay Ceza Genel Kurulu'nun 13/12/2018 tarihli ve 2017/402 esas, 2018/644 sayılı kararına ve temyizin kapsamına göre, işin incelenmesi Yüksek 6. Ceza Dairesinin görevine girdiğinden, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 13/02/2020 tarihinde oybirliğiyle karar verildi.
