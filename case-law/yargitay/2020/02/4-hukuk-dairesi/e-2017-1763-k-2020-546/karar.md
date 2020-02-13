@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2017/1763 E. , 2020/546 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 09/05/2013 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 24/03/2016 günlü kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, idari para cezasının tahsili için yapılan icra takibine itirazın iptali istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davacı vekili, 4857 sayılı yasa hükümleri uyarınca verilen idari para cezasının tahsili amacıyla icra takibi yaptıklarını, davalının takibe itiraz ettiğini, itirazın haksız olduğunu belirterek itirazın iptaline ve icra inkar tazminatına karar verilmesini istemiştir.
+Davalı vekili, davanın reddedilmesi gerektiğini savunmuştur.
+Mahkemece, dava konusu idari para cezasının 7201 sayılı Tebligat Kanunu’nun 12. ve 13. maddelerine aykırı olarak tebliğ edildiği, bu nedenle usulüne uygun bir davet mektubu olmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Dosyadaki bilgi ve belgelere göre; 4857 sayılı İş Kanunu'nun 92. maddesine muhalefetten davalı şirkete idari para cezası tahakkuk ettirildiği ve davalı şirketin çalışanına davet mektubunun 22/03/2012 tarihinde tebliğ edildiği, idari para cezasının iptali için Sulh Ceza Hakimliğine itirazda bulunulmadığı ve süresinde ödenmemesi üzerine tahsili için davacı tarafından 12/10/2012 tarihinde ilamsız icra takibi yapıldığı anlaşılmaktadır.
+Dava ve takip konusu alacak, davacının yasa gereği kestiği idari para cezasının süresinde ödenmemesinden kaynaklanmaktadır. Davalı tarafından idari para cezanın yasal olmadığına ve tebliğinin usulsüz bulunduğuna ilişkin süresinde Sulh Ceza Hakimliğine itiraz edilmediğinden idari para cezası kesinleşmiştir. Kesinleşen idari para cezasının, artık yasal olup olmadığı, tebliğinin usulüne uygun olup olmadığı konusunda yargılama yapılamaz (YHGK'nın 2000/21-135 E, 2000/149 K.). İdari para cezasının muhatabına usulüne uygun tebliğ edilip edilmediği hususu itiraz merci olan Sulh Ceza Hakimliğinde çözüme kavuşturulacak husustur. Davalı kesinleşen idari para cezasından sorumludur. Mahkemece, olaya uygun düşmeyen gerekçelerle istemin reddi doğru görülmemiş; kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda açıklanan nedenle davacı yararına BOZULMASINA 13/02/2020 gününde oy birliğiyle karar verildi.
