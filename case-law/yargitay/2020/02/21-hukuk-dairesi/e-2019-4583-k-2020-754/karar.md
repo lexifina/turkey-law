@@ -1,0 +1,13 @@
+21. Hukuk Dairesi 2019/4583 E. , 2020/754 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVALILAR : 1-...
+: 2-....
+: 3-...
+: 4-...
+
+TÜRK MİLLETİ ADINA
+
+KARAR
+
+Dosyanın incelenmesinde, Dairemizin 09/05/2019 tarih 2017/3967 Esas ve 2019/3590 Karar sayılı ilamı ile dosyanın eksiklik nedeniyle Mahkemesine gönderilmesine karar verildiği, Mahkemece posta giderinin ve ek temyiz harcının yatırılması için davalı Güröz Teknik ve Sosyal Hizm. San. Tic. Ltd.Şti. vekiline muhtıra gönderildiği, muhtıranın tebliğine rağmen davalı şirketçe kesin süre içerisinde gerekli olan posta gideri ve harçları yatırılmadığından Mahkemece 18/07/2019 tarihli ek karar ile “temyiz talebinden vazgeçilmiş sayılmasına” şeklinde karar verildiği, kararın tebliğinden sonra davalı şirketçe 18/07/2019 tarihli ek karara karşı temyiz yoluna başvurulmadığı anlaşıldığından dosyanın işlem yapılmadan gereği için mahalli Mahkemesine İADESİNE,06/02/2020 gününde oybirliğiyle karar verildi.
