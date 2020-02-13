@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2019/4786 E. , 2020/1524 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Karar Tarihi : 21.06.2016
+Suç : Taksirle yaralama
+Hüküm : TCK’nın 89/4, 62, 50/1-a, 52/4. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanıkların mahkûmiyetine ilişkin hüküm, sanık ... müdafii ve sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıklardan ...’in...k Otelinde sorumlu müdür, sanık ...’un ise iş güvenliği uzmanı olarak çalıştığı, olay tarihinde otele ait teleferikten indikten sonra kayak alanına doğru yürümekte olan katılanların otelin çatısından düşen karların altında kalması sonucu basit tıbbi müdahale ile giderilebilecek şekilde yaralandığı, soruşturma aşamasında yapılan keşif ve bilirkişi incelemesi ile olayın meydana geldiği otelde kış şartlarında yoğun kar yağışı sonucunda oluşabilecek tehlike ve risklere karşı gerekli iş güvenliği önlemlerini almak ve denetlemekle yükümlü olan sanık ...'in asli kusurlu olduğu, sanık ...'un ise meydana gelen kaza ile ilgili herhangi bir tehlike ve risk öngörüsünde bulunmaması, teleferiğe binmek isteyen ve teleferikten inen müşterilerin güvenliğini sağlayacak yönlendirmelerin ve giriş çıkışların yeterli olmaması, müşterilerin hata yapmalarını veya dikkatsiz davranmalarını engelleyecek bir bilgilendirme ve yönlendirme yapılmaması nedeniyle tali kusurlu olduğunun tespit edildiği olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin ve sanık ...’ın sair temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulunun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (g) bendinde yer alan "failin güttüğü amaç ve saik" gerekçesine dayanılamayacağının gözetilmemesi,
+İsabetsiz olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 1. bendinde yer alan "failin güttüğü amaç ve saik" ibaresinin çıkarılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 13.02.2019 tarihinde oybirliğiyle karar verildi.
