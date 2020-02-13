@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2019/13878 E. , 2020/2063 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : CMK'nın 223/2-e maddesi uyarınca beraat
+
+Güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+UYAP sistemi üzerinde yapılan incelemede katılan vekili tarafından 23/06/2015 tarihinde süre tutum dilekçesinin verildiğinin anlaşılması karşısında; tebliğnamedeki temyiz talebinin süresinde olmadığından reddine dair görüşe iştirak edilmeksizin yapılan temyiz incelemesinde;
+Katılanın, suç tarihi itibari ile müteahhitlik yaptığı, olay tarihi öncesinde sanık ile “... İlçesi, ...Mahallesi,... Ada...parselde” bulunan arsasına tek katlı ev yapmak konusunda 30.000.TL'ye anlaşarak yazılı adi yazılı bir sözleşme düzenledikleri, ilerleyen zamanlarda sözleşme dışında kalan bir takım işlerin yapılması konusunda da tarafların anlaştıkları; ancak yapılan işler ile ödemeler konusunda taraflar arasında uyuşmazlık çıktığından, katılanın sanık hakkında ...İcra Müdürlüğü'nün 2014/1111 E. sayılı dosyası ile icra takibi başlattığı, bunun üzerine tarafların tekrar bir araya gelerek ödeme planı belirledikleri, sanığın yapılan ödeme planı doğrultusunda bir kısım ödeme yaptıktan sonra, 05/03/2014 tarihinde ödemesi gereken 5.000.TL parayı ödemek amacı ile tanık ...'ın bürosuna geldiği, katılanın tanık ...'a bırakmış olduğu makbuz koçanını sanığın daha önceki yapmış olduğu ödemelere ilişkin makbuzlarını kaybettiğini söyleyerek tanıktan aldığı ve ödemesi gereken parayı da ödemeyip makbuz koçanını da iade etmediği, bu surette sanığın güveni kötüye kullanma suçunu işlediği iddia olunan somut olayda,
+Sanık savunması, katılan beyanları ile tanık anlatımları, hukuk dava ve icra dosyaları ile oluşa ve tüm dosya kapsamına göre, sanığın üzerine atılı güveni kötüye kullanma suçunu işlediğinin sabit olmadığı gerekçesine dayanan sanığın beraatine ilişkin mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin herhangi bir gerekçeye dayanmayan temyiz itirazlarının reddiyle, hükmün ONANMASINA, 13/02/2020 tarihinde oybirliğiyle karar verildi.
