@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2018/5673 E. , 2020/1512 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 65/b, TCK'nın 62, 52/2-4, 51/1-3, 53. maddeleri uyarınca mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafileri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafilerinin, sanığın beraatine karar verilmesi gerektiğine ilişkin temyiz itirazlarının reddine, ancak;
+1- Sanık hakkında tesis edilen mahkumiyet hükmünde, 2863 sayılı Kanunun 5728 sayılı Kanun ile değişik ve Anayasa Mahkemesince iptal edilen 65/b maddesi yerine, suç tarihinden sonra yürürlüğe giren 6498 sayılı Kanun ile değişik 65/1. maddesinin dayanak gösterilmesi gerektiğinin gözetilmemesi,
+2- Sanık hakkında hükmedilen adli para cezasının, 5237 sayılı TCK'nın 52/4. maddesi uyarınca taksitlendirilmesine karar verilerek, taksitlerden birinin zamanında ödenmemesi halinde, geri kalan kısmın tamamının tahsil edileceğinin ve ödenmeyen adli para cezasının hapse çevrileceğinin ihtarından sonra hükmün (10). paragrafında, “taksitlerden birisi süresi içerisinde ödenmediği takdirde tamamının birden alınmasına, ödenmeyen para cezasının hapis cezasına çevrilmesine ” karar verilmesi,
+Kanuna aykırı olup, sanık müdafilerinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının (1) numaralı bendinde yer alan “65/b” ibaresi hükümden çıkarılarak yerine, “65/1” ibaresinin yazılması, (10). paragrafın hükümden çıkarılması ve diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 13/02/2020 tarihinde oybirliğiyle karar verildi.
