@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2020/518 E. , 2020/2877 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Temyiz isteminin reddine dair ek karar
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Temyiz süresinin geçirilmiş olması nedeniyle ileri sürülen eski hale getirme istemleri hakkında inceleme ve karar verme yetkisinin, 5271 sayılı CMK'nin 42/1. maddesi gereğince Yargıtay’a ait olması nedeni ile, sanığın eski hale getirme istemini de içeren temyiz dilekçesi üzerine yerel mahkemece verilen 27.09.2019 tarihli eski hale iade ve temyiz talebinin reddine dair ek kararının yok hükmünde olduğu kabul edilerek yapılan incelemede;
+Sanığın yokluğunda verilen kararın, yakalama emri ile savunması alınırken bildirdiği dosyada bilinen son adresi yerine, farklı bir adrese tebliğe çıkartılarak Tebligat Kanunu'nun 35. maddesine göre tebliğ edilmesinin usulüne uygun olmadığı anlaşılmış ise de; Tebligat Kanunu'nun "Usulüne aykırı tebliğin hükmü" başlıklı 32. maddesinde, "Tebliğ usulüne aykırı yapılmış olsa bile, muhatabı tebliğe muttali olmuş ise muteber sayılır. Muhatabın beyan ettiği tarih, tebliğ tarihi addolunur." şeklindeki düzenleme ile 5271 sayılı CMK'nin 41. maddesindeki "Eski hâle getirme dilekçesi, engelin kalkmasından itibaren yedi gün içinde, süreye uyulduğunda usule ilişkin işlemleri yapacak olan mahkemeye verilir." şeklindeki düzenleme de dikkate alındığında, sanığın karar tarihinden sonra, hükümlü olarak bulunduğu ceza infaz kurumu aracılığıyla gönderdiği 09.01.2017 tarihli dilekçesi ile uzlaştırma yasasından faydalanmak istediği, bu talebin reddinden sonra 04.07.2019 tarihli dilekçesi ile yokluğunda verilen kararı temyiz etmek istediğini bildirmiş ise de; sanığın uzlaştırma talebini içeren 09.01.2017 tarihli dilekçesi ile karardan haberdar olduğu halde, bu tarihten itibaren 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 310/1. maddesinde öngörülen bir haftalık yasal süreden sonra hükmü temyiz ettiği anlaşılmakla, sanığın temyiz isteminin 6723 sayılı Kanun'un 33. maddesiyle değişik
+5320 sayılı Kanun'un 8. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi uyarınca isteme aykırı olarak REDDİNE, 13.02.2020 gününde oy birliğiyle karar verildi.
