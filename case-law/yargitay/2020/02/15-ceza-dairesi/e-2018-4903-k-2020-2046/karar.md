@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2018/4903 E. , 2020/2046 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nin 157/1, 52/2, 53. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında 2013 olarak yazılan suç tarihinin 19/06/2013 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Sanığın olay tarihinde katılanın bulunduğu kıraathaneye gelerek, demir doğrama işi yaptığına yönelik kartvizit dağıttığı, katılanın da sanığa iş yaptırma teklifinde bulunması üzerine eve giderek ölçü aldıkları ve işin maliyetinin 3.000-4.000 TL tutacağını, kampanyadan yararlanırsa 1.600 TL ye yapacağını ancak kendisine 250 TL peşin ödeme yapması gerektiğini söylediği ve birlikte ATM’ ye gittikleri, katılanın 300 TL para çektiği, sanığın bu sırada telefon görüşmesi yaptıktan sonra peşinat miktarının 500 TL olduğunu bildirerek katılandan yine para çekmesini istediği, katılanın 200 TL daha para çektiği ve sanığa verdiği, sanığın bu kez... Parti Gençlik Kolları Başkanı olduğunu, katılanın evindeki işi ücretsiz yapabileceğini ancak 270 TL bağışta bulunması gerektiğini söylediği, bu kez katılanın 270 TL daha para çekerek sanığa verdikten sonra sanıktan şüphelenip parasını istemesi üzerine sanığın parayı vermeden olay yerinden uzaklaştığının iddia edildiği somut olayda, dosya kapsamında toplanan delillere göre taraflar arasında uzlaştırma yönünde verilen bozma sonucu uzlaştırma sağlanamadığı ve sanığın üzerine atılı suçu işlediğinin sabit olduğuna ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Aynı suç işleme kararı ile katılandan farklı gerekçelerle birden fazla kez para alan sanık hakkında TCK'nın 43. maddesi gereğince zincirleme suç hükümlerinin uygulanması gerektiğinin gözetilmemesi aleyhe temyiz olmasığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın, yeride görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 13/02/2020 tarihinde oybirliğiyle karar verildi.
