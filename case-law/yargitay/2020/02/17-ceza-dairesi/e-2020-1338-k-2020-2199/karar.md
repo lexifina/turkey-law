@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2020/1338 E. , 2020/2199 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf isteminin esastan reddi
+
+Akşehir 2. Asliye Ceza Mahkemesinin 2019/254 Esas ve 2019/411 Karar sayılı ilamı ile hırsızlık suçundan verilen mahkumiyet hükmüne karşı, sanık müdafiinin CMK'nın 272 ve müteakip maddeleri uyarınca istinaf kanun yoluna başvurması üzerine; Konya Bölge Adliye Mahkemesi 4. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 09.07.2019 gün, 2019/1771 Esas ve 2019/1321 Karar sayılı "Esastan Red" kararına karşı, sanık müdafii tarafından usulüne uygun olarak açılan temyiz davası incelenip görüşüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin, suçu diğer sanığın işlediğine ve sanığın beraat etmesi gerektiğine yönelik olduğu belirlenerek yapılan incelemede;
+Dosya içeriğine göre, kurulan hükümde fiilin uyduğu suç ve kanun maddelerinin doğru olarak uygulandığı, sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, istinaf isteminin esastan reddine dair karar hukuka uygun bulunduğundan, sanık ... müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Bölge Adliye Mahkemesi kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİNE, 17.02.2020 tarihinde oy birliğiyle karar verildi.
