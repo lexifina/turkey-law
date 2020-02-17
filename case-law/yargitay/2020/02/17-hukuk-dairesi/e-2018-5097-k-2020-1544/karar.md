@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/5097 E. , 2020/1544 K.
+
+"İçtihat Metni"Davacılar ..., ... ve ... ile davalılar ..., ..., ... (...) arasında görülen dava hakkında ... Asliye Hukuk Mahkemesi'nden verilen 03.02.2015 gün ve 2008/309 E.- 2015/54 K. sayılı hükmün, Dairemizin 04.06.2018 gün ve 2015/10070 E.- 2018/5767 K. sayılı ilamı ile bozulmasına karar verilmiş olup, süresi içinde davalı ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre; 6100 sayılı HMK'nun geçici 3. maddesinin 2. fıkrası delaletiyle, 1086 sayılı HUMK'nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan, davalı ... vekilinin karar düzeltme isteminin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00 TL para cezasının davalı ...'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 38,50 TL kalan red harcının karar düzeltme isteyen davalı ...'den alınmasına 17/02/2020 tarihinde oybirliğiyle karar verildi.
