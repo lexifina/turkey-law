@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2019/1523 E. , 2020/1594 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 23,37 TL maddi ve 1.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+1- Davalı vekilinin temyiz isteminin incelenmesinde;
+6100 sayılı HMK’nın geçici 3. maddesi uyarınca halen uygulanmakta olan ve 21.07.2004 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 5219 sayılı Kanunun 2. maddesi ile değişik HUMK’un 427. ve ek 4. maddelerindeki temyiz sınırı ve hükmolunan tazminat miktarına göre hükmün davalı taraf açısından kesin olması nedeniyle davalı vekilinin temyiz isteminin 1086 sayılı HUMK’un 432. maddesi gereğince isteme aykırı olarak REDDİNE,
+2- Davacı vekilinin temyiz isteminin incelenmesine gelince;
+Nesnel bir ölçüt olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, gözaltına alınmasına neden olan olayın cereyan tarzı, gözaltında kaldığı süre ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar davacının elde edeceği parasal değer dikkate alınıp, hak ve nesafet ilkelerine uygun, makul bir miktar olarak tayin ve tespiti gerekirken, davacı lehine belirlenen ölçütlere uymayacak miktarda fazla manevi tazminata hükmolunması, yalnızca davacı vekilinin temyizi ile sınırlı inceleme yapılması sebebiyle bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekilinin tazminat miktarına ve yerinde görülmeyen sair nedenlere ilişkin temyiz itirazlarının reddine, ancak;
+Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince kendisini vekil ile temsil ettiren davacı lehine 3.600 TL maktu vekalet ücretine hükmolunması gerekirken, yazılı gerekçe ile 1.000 TL vekalet ücretine hükmedilmesi,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün vekalet ücretine ilişkin c bendinin içeriği hüküm fıkrasından çıkarılarak yerine ''Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince 3.600 TL maktu vekalet ücretinin davalı ... Hazinesinden alınarak davacıya verilmesine'' cümlesinin yazılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 17/02/2020 tarihinde oybirliğiyle karar verildi.
