@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2020/361 E. , 2020/575 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... vs. arasındaki davadan dolayı ... 1. Asliye Hukuk Mahkemesince verilen 05.05.2015 gün ve 2006/53 E.-2015/198 K. sayılı hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Yargıtay Büyük Genel Kurulu’nun 23.01.2020 tarih ve 1 sayılı kararı gereğince Dairemizin görevi 30.09.1988 tarihli 1987/2 Esas, 1988/2 Karar sayılı Yargıtay İçtihadı Birleştirme Kurulu kararı kapsamında kat karşılığı inşaat sözleşmesine göre yükleniciden haricen satın alınan bağımsız bölüme ilişkin uyuşmazlıklarla ilgilidir.Taraflar arasındaki uyuşmazlık kat karşılığı inşaat sözleşmesine göre inşaat yapan yükleniciden haricen satın alınan taşınmazla ilgili olmayıp, davacı tapu tahsis belgesine dayatarak tapu iptâli, tescil istediğinden temyiz incelemesi yapma görevi Yargıtay Yüksek 14. Hukuk Dairesi'ne aittir. Ne var ki uyuşmazlıkla ilgili Yargıtay 14. Hukuk Dairesi'ne görevsizlik kararı verilmeksizin UYAP sistemi üzerinden Dairemize gönderildiğinden dosyanın temyiz incelemesi yapmakla görevli Yargıtay 14. Hukuk Dairesi'ne gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın görevli Yargıtay Yüksek 14. Hukuk Dairesi’ne GÖNDERİLMESİNE, 17.02.2020 gününde oybirliğiyle karar verildi.
