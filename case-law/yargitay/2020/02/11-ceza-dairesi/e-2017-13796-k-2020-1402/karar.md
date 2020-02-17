@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2017/13796 E. , 2020/1402 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Başkalarına ait kimlik veya kimlik bilgilerini kullanma
+HÜKÜM : Mahkumiyet
+
+1-Müşteki Sosyal Güvenlik Kurumu vekilinin temyiz nedenlerinin incelenmesinde;
+Sanığa yüklenen resmi belgenin düzenlenmesinde yalan beyan suçundan doğrudan zarar görmeyen müşteki Sosyal Güvenlik Kurumunun kamu davasına katılma hakkı bulunmadığı anlaşıldığından, müşteki vekilinin temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 317. maddesi uyarınca REDDİNE,
+2-Sanık hakkında resmi belgenin düzenlenmesinde yalan beyan suçundan verilen mahkumiyet hükmüne yönelik sanığın temyiz nedenlerinin incelenmesinde ise;
+TCK'nin 206. maddesindeki "resmi belgenin düzenlenmesinde yalan beyan" suçunun oluşması için, resmi belgeyi düzenlemeye yetkili, Türk Ceza Kanunu'nun 6. maddesindeki tanıma uyan kamu görevlisinin sanığın açıklamalarına dayanarak ve bu beyanı araştırma yükümlülüğü olmaksızın resmi bir belgeyi düzenliyor olması ve Yargıtay Ceza Genel Kurulunun 01/04/2014 tarih ve 2014/153 Karar sayılı kararı uyarınca bu beyan sonucunda düzenlenen imzalı ve tüm unsurları tamam olan bir resmi belgenin bulunması gereklidir.
+
+Yine TCK'nin 268. maddesinde tanımlanan başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçunun oluşması için ise, failin işlediği suç nedeniyle kendisi hakkında soruşturma ve kovuşturma yapılmasını engellemek amacıyla, başkasına ait kimlik veya kimlik bilgilerinin kullanılması, TCK'nin 267/1. maddesinde tanımlanan “iftira” suçunun oluşması için ise, yetkili makamlara ihbar veya şikayette bulunmak suretiyle işlemediğini bildiği halde hakkında soruşturma ve kovuşturma başlatılmasını ya da idari yaptırım uygulanmasını sağlamak için bir kimseye hukuka aykırı bir fiil isnat etmesi gerekir.
+Somut olayda, sanığın akciğer solunum rahatsızlığı nedeni ile tedavi amaçlı Şevket Yılmaz Eğitim ve Araştırma hastanesine gittiği, hakkında kesinleşmiş hapis cezası olduğu için kardeşi mağdur ...'in T.C. kimlik numarasını kullanarak tedavi olmak istediği iddiasıyla açılan kamu davasında; dosya kapsamındaki Şevket Yılmaz Eğitim ve Araştırma hastanesi yazı cevabında tedavilerin sanık ... ismiyle yapıldığından belgelerin sanığın gerçek ismi ile düzenlendiğinin anlaşıldığı, bu suretle sanığın yalan beyanı ile düzenlenmiş herhangi bir resmi belgenin bulunmaması nedeniyle sanığa yüklenen suçun yasal unsurlarının oluşmadığı ve beraatine karar verilmesi gerektiği gözetilmeden mahkumiyetine dair hüküm kurulması,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 17/02/2020 tarihinde oy birliğiyle karar verildi.
