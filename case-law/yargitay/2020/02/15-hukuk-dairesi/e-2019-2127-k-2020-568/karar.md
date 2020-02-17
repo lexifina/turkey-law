@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/2127 E. , 2020/568 K.
+
+"İçtihat Metni"Davacı ... San. İnş. Loj. Bilg. San. ve Tic. Ltd. Şti. ile davalı İçişleri Bakanlığı, birleşen 2011/209 Esas sayılı davada davacı ... San. İnş. Loj. Bilg. San. ve Tic. Ltd. Şti. ile davalı ... Bakanlığı arasındaki davadan dolayı ... 12. Asliye Ticaret Mahkemesince verilen 26.05.2016 gün ve 2014/378 E.-2016/358 K. sayılı hükmü düzelterek onayan Dairemizin 18.03.2019 gün ve 2019/305 E.-2019/1208 K. sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Davada 10.290,00 TL'nin tahsili talep edilmiş, 4.995,85 TL'ye hükmedilmiştir. 14.07.2004 gün ve 5219 sayılı Yasa'nın 2 A-e maddesiyle değiştirilen HUMK'nın 440. maddesi uyarınca 01.01.2019 tarihinden itibaren miktar ve değeri 19.680,00 TL'den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “Karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, 17.02.2020 gününde oybirliğiyle karar verildi.
