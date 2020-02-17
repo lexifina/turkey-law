@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2016/17107 E. , 2020/462 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Davacı ... ve arkadaşları tarafından Bayramiç Asliye Hukuk Mahkemesi'ne 09.08.1985 tarihinde kadastro tespitine itiraz davası açılmış ve 21.08.1985 tarihinde aynı Mahkemeye orman olduğu iddiasıyla Bayramiç Orman İşletme tarafından açılan dava, eldeki dosya ile birleştirilmiştir. Bayramiç Asliye Hukuk Mahkemesi tarafından 3402 sayılı Yasa'nın yürürlüğe girmesi nedeni ile görevsizlik kararı verilmiş, birleşen dosya davacısı Bayramiç Orman İşletme Müdürlüğü tarafından temyiz edilmiştir. Davada Orman İdaresi taraf olup, Mahkemece yapılan yargılama sonunda birleşen dosya davacısı olarak her ne kadar karar başlığında gösterilmemiş ise de temyiz istemini inceleme görevi Yargıtay Büyük Genel Kurulu'nun 23.01.2020 tarih, 2020/1 sayılı kararı ile kabul edilen Hukuk Dairelerine ilişkin iş bölümü uyarınca Yargıtay 20. Hukuk Dairesine ait olduğu anlaşılmakla dosyanın, anılan Daire Başkanlığına GÖNDERİLMESİNE, 17.02.2020 gününde oybirliğiyle karar verildi.
