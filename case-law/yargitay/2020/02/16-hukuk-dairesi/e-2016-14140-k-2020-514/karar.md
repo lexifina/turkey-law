@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/14140 E. , 2020/514 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kadastro sırasında, ... İlçesi ... Köyü çalışma alanında bulunan ...,... parsel sayılı muhtelif yüzölçümlü taşınmazlar, Asliye Hukuk Mahkemesinde dava konusu olduklarından söz edilerek malik haneleri açık bırakılmak suretiyle tespit edilmişlerdir. Davacılar ... ve arkdaşları tarafından, davalı ... ve arkadaşları aleyhine Asliye Hukuk Mahkemesinde açılan müdahalenin men’i davası, davaya konu olan parseller hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde, çekişmeli parsel tutanakları ile aktarılan dava dosyası birleştirilerek yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli 130, 160, 164, ...,... parsel sayılı taşınmazların tarafların müşterek murisi ... mirasçıları adına hüküm yerinde yazılı paylarla tesciline karar verilmiş; hüküm, tespit malikleri ...,...’e atanan kayyım vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 17.02.2020 gününde oybirliği ile karar verildi.
