@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/5636 E. , 2020/1601 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/2, 62/1, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü saat 17:56 sıralarında maktul ... yönetimindeki... plaka sayılı 3 tekerlekli sepetli motosikleti ile ... ilçesi istikametinden... ili yönüne doğru seyir halinde iken,... Kavşağında sağ tarafta bekledikten sonra sola kontrolsüz dönüş yaptığı sırada, aynı istikamette seyreden sanık ... sevk ve idaresindeki... plaka sayılı kamyon ile çarpışmasıyla iki kişinin ölümü iki kişinin nitelikli yaralanmasıyla neticelenen, sanığın tali, maktul sürücünün asli kusurlu bulunduğu olayda;taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle aynı Kanunun 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, sanık hakkında, adalet ve hakkaniyet kuralları uyarınca cezada orantılılık ilkesi gözetilerek alt sınırdan daha fazla uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde hüküm kurularak sanık hakkında eksik cezaya hükmolunması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin savunma hakkının kısıtlandığına, kusur durumuna ve sair nedenlere ilişkin temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 17/02/2020 tarihinde oy birliği ile karar verildi.
