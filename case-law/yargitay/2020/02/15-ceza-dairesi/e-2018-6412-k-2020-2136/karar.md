@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2018/6412 E. , 2020/2136 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK.'nın 157/1, 52/2, 53, 58 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dairemizin bozma ilamı doğrultusunda dosyanın uzlaştırma bürosuna gönderildiği, ancak; uzlaştırmanın sağlanamadığı belirlenerek yapılan incelemede;
+Müştekinin sıva yaparken yanına sanığın geldiği, kendisinin de sıva işinin olduğunu söylediği, müştekinin kabul etmesi üzerine, beş dakika sonra kardeşim gelecek sana sıva yapacağın yeri gösterecek dediği, akabinde kimliği tespit edilemeyen şahsın gelerek müştekiyi sıva yapılacağını söylediği evin duvarını gösterdiği, bu sırada sanığın söz konusu yerde beklediği, müştekinin 1.000 TL'ye sıva yapabileceğini, kapora vermesi gerektiğini belirtmesiyle, sanığın ben almancıyım bende bozuk para yok diyerek, müştekiye 500 EURO göstererek, bu paranın 1.050 TL olduğunu müştekinin kendisine 800 TL vermesi halinde 500 EURO'yu verebileceğini söylediği, bunun üzerine müştekinin 800 TL parayı bir başkasından bularak sanığa verdiği, sanığın 500 EURO para arabada sen bekle ben alıp geleceğim diyerek müştekinin yanından ayrıldığı ve birdaha geri dönmediği; bu şekilde sanığın dolandırıcılık suçunu işlediği iddia edilen olayda; her ne kadar sanık savunmasında suçlamayı kabul etmese de; müştekinin aşamalardaki istikrarlı beyanları, teşhis tutanağı, uzlaştırmanın sağlanamadığına dair rapor ve dosya kapsamı birlikte değerlendirildiğinde; sanığın eylemi sonucu dolandırıcılık suçunun oluştuğu gerekçesine dayanan mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın müştekinin gerçek zarardan fazlasını talep etmesi nedeniyle uzlaşılamadığı gerekçesine ilişkin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 17/02/2020 tarihinde oybirliğiyle karar verildi.
