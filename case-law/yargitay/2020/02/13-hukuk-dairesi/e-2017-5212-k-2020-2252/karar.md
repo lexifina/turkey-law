@@ -1,0 +1,5 @@
+13. Hukuk Dairesi 2017/5212 E. , 2020/2252 K.
+
+"İçtihat Metni".. vekili avukat ... ile ... vekili avukat ... aralarındaki dava hakkında Silivri 3. Asliye Hukuk Mahkemesinden verilen 03/03/2016 tarih ve 2015/130-2016/38 sayılı hükmün davalı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+KARAR
+Dosya kapsamında "geri dönüşümlü hayvancılık projesi çiftçi sözleşmesi", "mikro kredi sözleşmesi" komisyon kararı ve proje şartnamesinden bahsedilmesine rağmen söz konusu belgelerin dosya içinde olmadığının anlaşılması üzerine, incelenmesine gerek görüldüğünden, dava konusu geri dönüşümlü hayvancılık projesi ile ilgili sözleşme, proje şartnamesi ve her ne adla düzenlenmiş olursa olsun tarafların arasındaki sözleşme ilişkisine dair her türlü irade beyanı ya da proje genel kurallarını içeren diğer evrakların (örneğin talep/başvuru belgesi, tutanak, proje komisyon kararı) asıllarının veya tasdikli örneklerinin ilgili yerden celbi ile eklenerek gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 17/02/2020 gününde oybirliğiyle karar verildi.
