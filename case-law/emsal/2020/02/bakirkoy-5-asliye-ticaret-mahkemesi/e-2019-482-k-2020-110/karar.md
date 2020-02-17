@@ -1,0 +1,31 @@
+T.C. BAKIRKÖY 5. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2019/482 Esas
+KARAR NO : 2020/110
+
+DAVA : İstirdat (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ : 08/01/2013
+KARAR TARİHİ : 17/02/2020
+KARARIN YAZILDIĞI TARİH: 17/02/2020
+Davacı tarafından mahkememizde açılan davada yapılan açık yargılama sonunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde ;Müvekkilinin ,davalı kooperatifçe yaptırılan ..... Merkezi ..... Blok No:... ve Blok ..... numaralı iş yerlerinde oto alım satımı yaptıklarını, davalı kooperatif in müvekkili iş yerinin önünden geçen cadde bulunan yerleri sarı çizgilerle ayırdığını ve bu alanlarndan otopark ücreti adı altında para tahsil ettiğini , kooperatife yazılan yazı sonucunda 2012 yılı 4 ayından itibaren açıklama yapmadan otopark ücretini kestiklerini, söz konusu ödenen otopark ücretini faiziyle birlikte taraflarına ödenmesi gerektiğini, bu nedenlerle davalarının kabulü ile dava haklarının saklı kalması kaydıyla 5.000 TL ödeme tarihlerinden faiziyle birlikte tahsiline , vekalet ücreti ve yargılama giderlerinin davalıya yükletilmesine karar verilmesin vekaleten arz ve talep etmiştir.
+Davacı vekili cevap dilekçesinde; Davacı taraf otopark kullanım bedeli olarak ödediği meblağı tamamen kendi gönlü ve rızası ile ödemiş olduğunu, şimdi istirdat etmek istemesinin hiçbir sebep ve gerekçesinin olmadığı ,davacılardan ...... son olarak kullandığı alana dair otopark bedelini de ödememiş olup bu hususta aleyhine Bakırköy ..... İcra Müdürlüğü'nün .... Asliye Ticaret Mahkemesi'nin ..... E. Sayılı takip ikame edilmiş ve itiraza uğraması nedeni ile de Bakırköy.... Asliye Ticaret Mahkemesi'nin ..... E. Sayılı itirazın iptali davası açılmış olduğu ve halen de derdest olduğu ,ayrıca İstirdat davası nitelik ve mahiyeti gereği haklı bir neden olmaksızın mal kazanımından doğan ve kazanılan malın geri alınmasını amaçlayan dava olup İİK 72. Madde gereği 1 yıllık süreye tabi olduğunu davacı taraf ödemelerini tarihinde yapmış olup dava tarihi itibarı ile 1 yıllık zamanaşımı süresinin dolmuş olduğu bu nedenlerle davanın usulden ve esastan reddi gerektiğini, bu nedenlerle yargılama ve vekalet ücretinin davacı yan üzerinde bırakılmasına vekaleten arz ve talep etmiştir.
+Davacı açmış bulunduğu dava ile davalı kooparetifçe tahsil edilen otopark ücretlerinin iadesi talebi ile dava açtığı ancak dava açtığı sırada davalı tarafa ödediği otopark ücretinin miktarının kendisi tarafından bilindiği buna rağmen kısmi dava açtığı , ancak toplam ödenen miktarın 16.036,20 TL. olduğu dava dilekçesinde de belirtildiği halde HMK 109/2 ye aykırı olarak kısmi dava açıldığı , HMK 109/2 maddesine göre talep konusunun miktarı taraflar arasında tartışmasız veya açıkça belirli ise kısmi dava açılamaz hükmünü getirdiği, olayımıza da davacı ve davalı tarafça tahsil edilen otopark ücretinin miktarı konusunda bir anlaşmazlık yoktur. Davacı ödediği otopark ücretini tamamını bilmesine rağmen kısmi dava açmıştır. Bu durum HMK 109/2 aykırı olması nedeniyle mahkememizce davacı davasının reddi karar verilmiş, iş bu kararın temyiz edilmesi üzerine Yargıtay 23.HD 2015/8388 esas 2017/1799 karar sayılı ilamıyla "HMK'nın 109/2. maddesine göre kısmi dava açılması yasaklanmış iken bu madde 01.04.2015 tarih ve 6644 sayılı kanunla ilga edilmiş olup artık kısmi dava açma yasağı kalkmıştır. Usul hükümleri yayımlandığı anda yürürlüğe girer. Her ne kadar karar verildiğinde anılan usul hükmü yürürlükte ise de, henüz derdest olan eldeki davada da uygulanması dairemizin yerleşmiş uygulamasıdır. Bu durumda mahkemece yargılamaya devam edilerek davanın esası hakkında bir karar verilmesi gerektiği" gerekçesiyle yerel mahkeme kararını bozmuştur.
+Yargıtay bozma ilamından sonra mahkememizce mahallinde keşif yapılmış, keşif mahallinde hazır bulunan bilirkişi ...... düzenlemiş olduğu 10/01/2020 tarihli raporunda; "davalı tarafın alacağına dayanak yapmış olduğu otopark cezasının uygulandığı alanın imar yolu olduğunun, söz konusu alanın davalı kooperatifin tasarrufunda bulunan ortak yerlerden olmadığını" teknik kanaati olarak belirtmiş, mahkememizce de düzenlenen bilirkişi raporu yeterli görülerek hükme esas alınmıştır.
+Her ne kadar davacı taraf düzenlenen rapor sonrasında 5.000-TL olarak açmış olduğu istirdat davasını ıslah etmek üzere süre talep etmiş ise de; davanın kısmi dava olarak açıldığı, arttırımın ıslah mahiyetinde olduğu, Yargıtayın yerleşmiş içtihatlarına göre bozma ilamından sonra davanın ıslahının hukuken mümkün olmadığı ve bu nedenle davacı tarafa davasını ıslah etmek üzere süre verilmemiştir.
+Toplanan deliller ve tüm dosya kapsamına göre; davalı kooperatif tarafından davacı adına düzenlenen otopark ücretinin uygulandığı alanın bilirkişi tarafından düzenlenen raporda ayrıntılı ve gerekçeli olarak belirtildiği üzere davalı kooperatifin tasarrufunda bulunan ortak yerlerden olmadığı, otopark ücretinin uygulandığı kısmın imar yolu olduğu, imar yoluyla ilgili davalı kooperatifin ücret tahakkuk ettiremeyeceği, bu nedenlerle taleple bağlı kalınarak tahsil edilen 5.000-TL'nin ödeme tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar vermek gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
+HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;
+1-Davacının davasının kabülu ile 5.000-TL nin ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine,
+2-Harçlar Kanunu'na göre belirlenen 341,55-TL ilam harcından peşin alınan 85,40-TL harcın mahsubu ile bakiye 256,15-TL harcın davalıdan alınarak Hazine'ye irat kaydına,
+3-Davacı tarafından yapılan 2.744,70-TL (Yargılama gideri ayrıntısı "Tevzide dava açma gideri: 113,45-TL, temyiz masrafı: 163,70-TL, tebligat-posta gideri:653,55-TL, bilirkişi ücreti:1.500,00-TL, keşif harcı-araç ücreti: 314,00-TL") yargılama giderinin davalıdan alınarak davacıya verilmesine,
+4-Davacı vekili için AAÜT'ne göre belirlenen 3.400,00-TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+5-Karar kesinleştiğinde ve istek halinde kullanılmayan gider avansının ilgilisine iadesine,
+Dair tarafların yüzüne karşı gerekçeli kararın tebliğinden itibaren 15 gün içerisinde Yargıtay nezdinde temyiz yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı.
+17/02/2020
+
+Katip ... ¸e-imzalıdır
+
+Hakim ... ¸e-imzalıdır
+
+*Bu belge 5070 sayılı Elektronik İmza Kanunu kapsamında e-imza ile imzalanmıştır.
