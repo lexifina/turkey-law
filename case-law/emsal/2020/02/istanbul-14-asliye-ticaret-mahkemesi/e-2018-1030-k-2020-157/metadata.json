@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 14. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 14. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/1030",
+  "karar_no": "2020/157",
+  "decision_date": "2020-02-17",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=577127100",
+  "source_id": "577127100",
+  "source_sha256": "8a36bb147829f32e0220f61bcdca4b55e2ed7bc9b32f822471830c0b7686cc50",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:577127100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
