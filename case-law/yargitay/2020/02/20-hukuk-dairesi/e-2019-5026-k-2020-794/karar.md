@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2019/5026 E. , 2020/794 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 36. Hukuk Dairesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Dava dilekçesinde, davacı ile davalıların dört daireden ibaret anataşınmazda kat maliki olduklarını, burada kat irtifakı kurulurken ana gayrimenkulun bağımsız bölümlerinden her birinin konum ve büyüklüklerine göre hesaplanarak ve orantılı biçimde arsa payı verilmesi gerekir iken, diğer maliklere orantısız bir şekilde fazladan pay verildiğini, belirterek davalılara ait dairelerdeki fazlalığın tespiti ile fazla olan kısmın diğer malikler arasında payları oranında dağıtılarak tapu kayıtlarının bu hali ile yeniden düzenlenerek tesciline karar verilmesi istenilmiştir.
+Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından istinaf edilmesi üzerine İstanbul Bölge Adliye Mahkemesi 36. Hukuk Dairesi 2017/3327 E. - 2019/1252 K. sayılı ilamı ile davacı vekilinin istinaf başvurusunun esastan reddine karar vermiş, karar davacı vekili tarafından temyiz edilmiştir.
+Dava, arsa paylarının düzeltilmesi istemine ilişkindir.
+Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere ve HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş ve verilen kararda bir isabetsizlik görülmemiş olmasına göre yerinde olmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun hükmün HMK 370/1. maddesi gereğince ONANMASINA, HMK 302/5 ve 373. maddeleri uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesi hukuk dairesine gönderilmesine, aşağıda yazılı onama harcının davacıya yükletilmesine 17/02/2020 günü oy birliğiyle karar verildi.
