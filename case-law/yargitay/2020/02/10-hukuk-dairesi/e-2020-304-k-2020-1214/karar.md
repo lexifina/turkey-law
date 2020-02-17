@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2020/304 E. , 2020/1214 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk(İş) Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtilen gerekçelerle davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davacı Kurum ile davalı ..., ..., .... vekilleri tarafından temyiz edilmesi üzerine temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davacı Kurum’um tüm diğer davalılar vekillerinin sair temyiz itirazlarının reddi gerekir
+2-Dava, 02.08.2003 tarihli trafik kazası sonucu yaşamını yitiren sigortalının hak sahiplerine bağlanan ölüm aylığının ilk peşin değeri gelirler ve cenaze gideri nedeniyle uğranılan Kurum zararının davalılardan teselsül hükümleri gereğince rücuan tahsili istemine ilişkin olup, davanın yasal dayanağı 1479 sayılı Kanunun 63. maddesidir.
+Sigorta şirketleri, sigortaladığı aracın sürücüsü ile şayet tespit edilmişse araç malikinin kusurlarıyla ve poliçe limitleriyle sınırlı biçimde zarardan sorumlu tutulabilirler. Sigorta Şirketlerinin 2918 sayılı Kanun kapsamında poliçeye dayalı akdi sorumluluğu nedeniyle poliçe limitini teşkil eden miktar, Kurumun rücu davasından önce sigortalı ya da hak sahiplerine ödediğinin geçerli belgelerle kanıtlanması durumunda; Sigorta Şirketlerinin mükerrer ödeme ile karşı karşıya bırakılmaması bakımından ödediği miktar kadar sorumlu tutulmaması ve yargılama giderleriyle vekalet ücretinden sorumluluğun da, poliçe limiti kapsamındaki ödeme yükümlülüğüyle orantılı olarak belirlenmesi gerekir.
+Davalı ... şirketi zorunlu mali mesuliyet sigorta poliçesi kapsamında, hak sahiplerine 21.183,00 TL’yi 22.01.2004 tarihinde ödediğini savunmuştur.
+Eldeki davada, poliçe limitinin, 30.000,00 TL olduğu, hak sahiplerine bağlanan ilk peşin sermaye değerli gelirin 39.506,00 TL olduğu, cenaze giderinin ise, 129,00 TL olduğu, davalı ... şirketinin, 21.183,00 TL’yi hak sahiplerine ödediği iddiasında bulunduğu anlaşılmakta olup, Mahkemece; yukarıda açıklanan ilkeler gözetilmek suretiyle ödeme iddiası üzerinde durularak, ödeme yapılıp yapılmadığı, yapılmışsa tarih ve miktarı dayanağı belgeler, özellikle imzalı ve onaylı dekont örnekleri getirtilerek, yöntemince araştırıldıktan sonra, bahsi geçen ödemenin yapıldığının anlaşılması halinde bakiye Kurum alacağı olup olmadığı belirlenerek sonuca karar verilmesi gerekirken yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalı ..., ..., .... vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan ..., ... ve ....'ye iadesine, 17.02.2020 gününde oybirliği ile karar verildi.
