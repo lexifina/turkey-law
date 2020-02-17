@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2016/4572 E. , 2020/5708 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanık hakkında zimmet suçundan kamu davası açıldığı, 10/05/1969 günlü Resmi Gazete'de yayımlanarak yürürlüğe giren 1163 sayılı Kanunun Ek 2. maddesinde yer alan "İlgili bakanlık, kooperatifler ve üst kuruluşlarının yönetim ve denetim kurulu üyeleri ile memurları hakkında görevlerine ilişkin olarak işledikleri suçlardan dolayı açılan kamu davalarına katılma talebinde bulunabilir." şeklindeki düzenleme karşısında, CMK'nın 234/1-b maddesi gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için ilgili Bakanlığın dava ve duruşmalardan haberdar edilmesi gerektiği, diğer yandan CMK'nın 260/1. maddesine göre kamu davasından haberdar edilmemiş olup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği, ancak dosyada Tarım ve Orman Bakanlığının duruşmadan haberdar edildiğine ilişkin bilgi ve belgeye rastlanmadığı anlaşıldığından, evvela davanın ve hükmün Tarım ve Orman Bakanlığına bildirildiğini gösteren bilgi ve belgeler var ise dosya içine konulmasından, aksi halde anılan tebligat noksanlığının giderilmesi ile tebellüğ belgesinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden, hükmün temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlenmesinden sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 17/02/2020 tarihinde oy birliğiyle karar verildi.
