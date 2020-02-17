@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/2295 E. , 2020/584 K.
+
+"İçtihat Metni"Davacı ... Mirasçıları 1-... 2-... 3-... 4-... ile davalı ..., birleşen 2005/131 Esas sayılı davada davacı ... ile davalı ... Mirasçıları 1-... 2-... 3-... 4-... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 09.05.2018 gün ve 2017/56 E.-2018/97 K. sayılı hükmü onayan Dairemizin 11.04.2019 gün ve 2018/4314 E.-2019/1705 K. sayılı ilamı aleyhinde davacı-birleşen dosya davalısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezası ile bakiye 20,80 TL red harcının karar düzeltme isteyen davacı-birleşen dosya davalısına yükletilmesine, 17.02.2020 gününde oybirliğiyle karar verildi.
