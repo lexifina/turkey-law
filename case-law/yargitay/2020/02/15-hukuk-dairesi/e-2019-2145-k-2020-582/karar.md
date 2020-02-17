@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/2145 E. , 2020/582 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-... 2-... arasındaki davadan dolayı ... 1. Asliye Hukuk Mahkemesince verilen 23.02.2011 gün ve 2007/1295 E.-2011/106 K. sayılı hükmü bozan Dairemizin 01.04.2019 gün ve 2018/4561 E.-2019/1478 K. sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezası ile bakiye 20,80 TL red harcının karar düzeltme isteyen davacıya, 384,00 TL para cezasının karar düzeltme isteyen davalılara yükletilmesine, 492 sayılı Harçlar Kanunu'nun 13/j maddesi gereğince davalılardan harç alınmasına yer olmadığına, 17.02.2020 gününde oybirliğiyle karar verildi.
