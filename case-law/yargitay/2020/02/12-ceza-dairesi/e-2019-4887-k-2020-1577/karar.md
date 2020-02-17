@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2019/4887 E. , 2020/1577 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 22/3, 62, 51/1-3, 53/1-3, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanık üzerine atılı taksirle yaralama suçu TCK'nın 89. maddesinde hükme bağlanmış olup aynı maddenin 5. fıkrası gereğince 1. fıkrası kapsamı dışında bulunan bilinçli taksir hali hariç şikayete tabi olduğu, 17/11/2015 tarihli hükümden sonra katılan vekilinin 21/12/2015 havale tarihli dilekçesiyle şikayetten ve temyiz talebinden vazgeçtiklerini beyan ettiği, sanık tarafından da aynı tarihli dilekçe ile vazgeçmenin kabul edildiği dosya içeriği itibariyle de CMK'nın 223/9. maddesindeki derhal beraat kararı verilmesini gerektirir şartların bulunmadığı anlaşılmakla; hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; sanık hakkındaki davanın TCK'nın 73/4. ve CMK'nın 223. maddeleri gereğince DÜŞMESİNE; 17/02/2020 tarihinde oy birliğiyle karar verildi.
