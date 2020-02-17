@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2016/7507 E. , 2020/2546 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1. Mahkemenin sanık ...'ya yönelik vermiş olduğu 09/04/2010 tarihli ilk kararında sanık hakkında 1 yıl hapis cezası ve 400,00 TL doğrudan verilen adli para cezasına hükmedildiği, bu kararın sanık tarafından temyiz edildiği ve Dairemizce 09/12/2013 tarihli, 2012/26022 Esas - 2013/23658 Karar sayılı ilamı ile hükmün bozulmasına hükmedildiği, bozmadan sonra kurulan incelemeye konu kararda ise CMK'nun 326/son maddesi gereğince sanığın kazanılmış hakkı gereği önceki hükümde yer alan sonuç cezanın infazına karar verilmesi gerekirken, aleyhe bozma yasağına aykırı olarak sanık hakkında 1 yıl 8 ay hapis cezası ve 80,00 TL adli para cezasına hükmedilmesi,
+2. 24.11.2015 tarihli 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+3. Dava konusu kaçak eşyanın 5607 sayılı Yasanın 13/1. maddesi yollamasıyla 5237 sayılı TCK'nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerekirken yazılı şekilde müsaderesine hükmedilmesi,
+Yasaya aykırı, sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, CMUK'NUN 325. MADDESİ UYARINCA, BOZMANIN İÇERİĞİNE GÖRE KARARI TEMYİZ ETMEYEN SANIK ...'A SİRAYETİNE, ancak bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi gereğince;
+1. Hükme 3 numaralı paragraftan sonra gelmek üzere “1412 sayılı CMUK'nun 326/son maddesi gereğince kazanılmış hak nedeniyle sanıklara verilen cezanın 1 yıl hapis ve 400,00 TL adli para cezası üzerinden infazına" ibaresinin eklenmesine,
+2. Hüküm fıkrasından sanıklar hakkında hak yoksunluklarının uygulanmasına ilişkin bendin çıkarılması ile yerine "24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 08/10/2015 tarihli ve 2014/140 E. , 2015/85 K. sayılı kararındaki iptal edilen hususlar gözetilerek, 5237 sayılı TCK'nun 53/1-2-3. madde ve fıkralarının tatbikine," ifadesinin eklenmesi,
+3. Hükmün eşya müsaderesine ilişkin fıkrasından "TCK'nun 54/1" ifadesinin çıkartılarak yerine "TCK'nun 54/4." ifadesinin eklenmesi ve diğer kısımlarının aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 17.02.2020 tarihinde oy birliğiyle karar verildi.
