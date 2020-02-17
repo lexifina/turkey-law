@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/1024 E. , 2020/6113 K.
+
+"İçtihat Metni"
+
+5607 sayılı Yasaya muhalefet suçundan sanık ... ve ..... hakkında yapılan yargılama sırasında; Erzincan 1. Asliye Ceza Mahkemesiyle Suşehri Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıklar ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Erzincan 1. Asliye Ceza Mahkemesinin 2017/361 Esas sayılı davası ile Suşehri Asliye Ceza Mahkemesinin 2018/406 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın Erzincan 1. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, Erzincan 1. Asliye Ceza Mahkemesinin 26/04/2019 tarih 2017/361 E. 2019/534 K. sayılı kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 17/02/2020 tarihinde oy birliğiyle karar verildi.
