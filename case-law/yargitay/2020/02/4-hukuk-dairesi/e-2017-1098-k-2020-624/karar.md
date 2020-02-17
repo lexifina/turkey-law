@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2017/1098 E. , 2020/624 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... Başkanlığına izafeten ... İl Başkanlığı aleyhine 11/01/2016 gününde verilen dilekçe ile 20/12/2015 tarihli CHP ... İl Başkanlığı seçimlerinin iptali ile disiplin kuruluna sevk edilen davacı hakkında ... İl Başkanlığının verdiği 15/12/2015 tarihli tedbir kararının kaldırılmasının istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kongre iptali istemi yönünden esastan reddine, tedbir kararının kaldırılması istemi yönünden usulden reddine dair verilen 22/03/2016 günlü kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 17/02/2020 gününde oy birliğiyle karar verildi.
