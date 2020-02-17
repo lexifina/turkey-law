@@ -1,0 +1,13 @@
+4. Ceza Dairesi 2016/2089 E. , 2020/3324 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Açıklanmasına karar verilecek yeni hükmün Yargıtay incelemesine tabi olacak ve kesinleşmesi halinde infaza verilecek hüküm olacağı bu nedenle kararın dayandığı tüm kanıtların, bu kanıtlara göre ulaşılan sonuçların, iddia, savunma, tanık anlatımları ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eyleminin ve yüklenen suçun unsurlarının nelerden ibaret olduğunun, hangi gerekçeyle hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması gerekirken, açıklanan ilkelere uyulmadan, Anayasanın 141/3 ve 5271 sayılı CMK'nın 34, 230, 232, 289/1-g (1412 sayılı CMUK'nın 308/7.) maddelerine aykırı davranılarak gerekçesiz hüküm kurulması,
+2-Kabule göre de; sanığa ait mahkumiyet kararı, açıklandığı 13/11/2014 tarihinden itibaren hukuki sonuç doğurmaya başlayacağı için, açıklanması yönünden CMK'nın 231/1-4 maddesinde öngörülen yönteme bağlıdır. Deneme süresi içerisinde suç işlenmiş olması nedeniyle yeniden duruşma açılmasının amacı, oluşan yeni durum karşısında duruşma açıldığından ve yargılamaya devam olunduğundan sanığın bir şekilde haberdar edilmesini ve bu şekilde savunma hakkının kısıtlanmasını önlemektir. Bununla birlikte, duruşmanın usulüne uygun olarak sanığa bildirilmesine karşın duruşmaya katılmaması halinde, önceki savunması ile yetinilerek, hüküm kurulabilecektir. Bu itibarla, denetim süresi içerisinde suç işleyen sanığın, duruşmadan haberdar edilmesinin sağlanması ve sonucuna göre hüküm kurulması gerekirken, duruşma gününün sanığa bildirilmesi için çıkarılan tebligatın 02/10/2014 tarihinde bizzat sanığa tebliğ edildiğinin belirtilmesine rağmen, UYAP sisteminden yapılan araştırmada, sanığın 12/09/2014 ile 01/06/2015 tarihleri arasında Kula K2 Tipi Kapalı Cezaevinde hükümlü olduğunun anlaşılması karşısında; bu husus araştırılmadan ve vareste tutulma talebi bulunmayan sanığın, hükmün açıklandığı 13/11/2014 tarihli son oturumda hazır bulundurulmayarak hükümlülüğüne karar verilmesi suretiyle 5271 sayılı CMK'nın 196. maddesine aykırı davranılarak savunma hakkının kısıtlanması,
+
+Kanuna aykırı ve sanık ...’nin temyiz nedenleri yerinde görüldüğünden, HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 17/02/2020 tarihinde oybirliğiyle karar verildi.
