@@ -1,0 +1,23 @@
+3. Hukuk Dairesi 2018/4935 E. , 2020/1303 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL BÖLGE ADLİYE MAHKEMESİ 3. HUKUK DAİRESİ
+
+Taraflar arasında ilk derece mahkemesinde görülen alacak davasının reddine dair verilen hüküm hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelemesi sonucunda; davacı tarafın istinaf başvurusunun reddine yönelik olarak verilen hükmün, süresi içinde davacı tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı; elektrik abonesi olduğu davalı şirketin ilgili mevzuata aykırı olarak kayıp-kaçak bedeli tahsil ettiğini ileri sürerek; fazlaya ilişkin hakları saklı kalmak üzere, şimdilik 5.000.00-TL'nin kesinti tarihinden ticari faiziyle birlikte davalıdan tahsilini talep etmiştir.
+Davalı, davanın reddini istemiştir.
+İlk derece mahkemesi, davanın reddine karar vermiş, davacı istinaf yasa yoluna başvurmuş, Bölge Adliye Mahkemesi istinaf taleplerinin reddine karar vermiş, hüküm davacı tarafından temyiz edilmiştir .
+1-Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, sair temyiz itirazlarının reddi gerekir.
+2-Dava, elektrik abonesi olan davacıdan tahsil edilen kayıp-kaçak bedelinin istirdatı istemine ilişkindir.
+Mahkemece, 6719 sayılı Elektrik Piyasası Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 21 ve 26 ncı maddeleri ile 6446 sayılı Elektrik Piyasası Kanunu'na eklenen geçici 19 ve 20'nci maddeleri değerlendirilerek karar tesis edilmiştir.
+Bu aşamada, davanın konusuz kalması hakkında genel açıklama yapılmasında yarar görülmüştür.
+İlke olarak her dava, açıldığı tarihteki fiili ve hukuki duruma göre hükme bağlanır (28/11/1956 tarih ve 15/15 sayılı İBK). Ne var ki, dava açıldıktan sonra meydana gelen bir nedenle dava konusunun ortadan kalkması halinde işin esası hakkında infaz kabiliyeti olan bir hüküm kurulmamaktadır.
+Dava konusu hakkın davacıya ödenmesi, verilmesi ya da müdahalenin kaldırılması, davacı ve davalı sıfatının birleşmesi, yeni çıkan bir kanun ya da Anayasa Mahkemesi kararı ile ya da kişiye sıkı sıkıya bağlı ve mirasçılara geçmeyen bir hakka ilişkin davalarda taraflardan birinin ölümü gibi nedenlerle artık dava konusu edilen talep hakkında olumlu ya da olumsuz bir karar verilmesine gerek ya da neden kalmıyorsa, burada davanın konusuz kalmasından söz edilebilir. Bu durumda, mahkemenin, bir tespit hükmü niteliğinde olmak üzere esas hakkında karar verilmesine yer olmadığına hükmetmesi gerekmektedir.
+Yapılan bu açıklamalar ışığında uyuşmazlık değerlendirildiğinde; yargılama sırasında yürürlüğe giren geçmişe etkili yasa değişikliklerinin, dava konusu hakkın özünü ortadan kaldırdığı açıktır. Diğer bir anlatımla, geçmişe etkili yeni yasa nedeniyle dava konusuz kalmıştır.
+Bu noktada, mahkemece; HMK'nın 331 inci maddesinin birinci fıkrası uyarınca, konusuz kalan dava hakkında yargılamaya devam edilerek, dava açıldığı zaman hangi tarafın haksız olduğu tespiti ve o tarafın yargılama giderlerine (bu bağlamda vekalet ücretine de) mahkum edilmesi gerekir.
+Eldeki davada; davacı, davanın açıldığı andaki mevzuat ve içtihat durumuna göre dava açmakta haklıdır. Eş söyleyişle, davaya konu bedelleri tahsil eden davalı, davanın açılmasına sebebiyet vermiştir.
+Mahkemece; yargılama sırasında yürürlüğe giren yasa değişiklikleri nedeniyle konusuz kalan davanın esası hakkında karar verilmesine yer olmadığına, davacı tarafça yapılan yargılama giderlerinin ve bu giderlere dahil olan maktu vekalet ücretinin davalıdan tahsiline karar verilmesi gerekirken, yanılgılı değerlendirme ile yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozmayı gerektirir .
+İlk derece mahkemesi kararının, yukarıda açıklanan nedenlerle bozulmasına karar verilmiş olduğundan, HMK'nın 373 üncü maddesinin birinci fıkrası uyarınca, bu karara karşı yapılan istinaf başvurusunun esastan reddine ilişkin olan bölge adliye mahkemesi kararının da kaldırılmasına karar verilmiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle sair temyiz itirazlarının reddine; ikinci bentte açıklanan nedenlerle 6100 sayılı HMK'nun 373 üncü maddesinin birinci fıkrası uyarınca temyiz olunan bölge adliye mahkemesi kararının KALDIRILMASINA, aynı Kanunun 371 inci maddesi uyarınca ilk derece mahkemesi kararının davacı yararına BOZULMASINA, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, dosyanın ilk derece mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, 17/02/2020 tarihinde oy birliği ile karar verildi.Başkan
