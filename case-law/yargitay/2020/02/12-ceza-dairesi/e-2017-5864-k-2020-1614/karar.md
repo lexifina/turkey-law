@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2017/5864 E. , 2020/1614 K.
+
+"İçtihat Metni"
+İNCELENEN KARARIN;
+Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/2, 62, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii, Katılan ... vekili ile ..., ...a ve ...vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın gözaltında ve tutuklulukta geçirdiği sürenin, TCK'nın 63. maddesi uyarınca hükmedilen cezasından mahsup edilmesine karar verilmemiş ise de, bu hususun infaz aşamasında değerlendirilebileceği dikkate alınarak bozma nedeni yapılmamıştır.
+Olay günü, saat 10.40 sıralarında, meskun mahal dışında, hafif eğimli, 7 metre genişliğinde tek yönlü, bölünmüş, çift şeritli, kuru, asfalt, yolda sanık sürücü ... idaresindeki otomobil ile ... istikametinden ... istikametine doğru seyir halindeyken yolun her iki yanında köy yolu mahiyetinde tali yol bulunan ve geçişi sağlamak için yol kenarları ile orta refüjde bariyer bulunmayan olay mahalline geldiğinde, direksiyon hakimiyetini kaybederek girdiği orta refüjde fidan niteliğindeki iki ağaca çarparak 50 metre orta refüjde ilerledikten sonra duramayarak yolun karşı şeridine girmesi ile kendi istikametinde sol şeritte seyir halinde olan sanatçıları taşıyan aracın şoförünün direksiyonu sağa kırması ile aracın hemen arkasında escort olarak koruma görevini ifa eden ... idaresindeki sivil ekip otosunun sol ön kısımlarına aracının ön kısımları ile karşı yönün sol şeridinde çarpması sonucu ekip aracının spin atıp bariyerlere çarparak durduğu, görevli polis memurları ... ve araçta bulunan iki kişinin öldüğü olayda; sanığın soruşturmadan itibaren tüm aşamalarda sürücüsü tespit edilemeyen 3.aracın aniden yolun sağ tarafından tali yoldan orta refüje girerek seyir dengesini bozmasının olayda asli etken olduğu değerlendirilerek tali kusurlu olarak üç kişinin ölümüne neden olduğunun kabulü ile yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiin, eksik inceleme ile karar verildiğine, sanığa fazla ceza verildiğine, katılanlar vekillerinin sanığa az ceza verildiğine, sanığın plakası tespit edilemeyen üçüncü aracın kazaya sebep olduğuna ilişkin beyanının suçtan kurtulmaya yönelik olduğuna, sanığın asli kusurlu kabul edilmesi gerektiğine yönelik temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 17.02.2020 tarihinde oybirliğiyle karar verildi.
