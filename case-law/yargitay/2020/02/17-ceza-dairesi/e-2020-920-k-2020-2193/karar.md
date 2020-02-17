@@ -1,0 +1,8 @@
+17. Ceza Dairesi 2020/920 E. , 2020/2193 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜMLER : İstinaf isteminin esastan reddi
+
+Kars 2. Asliye Ceza Mahkemesinin 2019/98 Esas ve 2019/181 Karar sayılı ilamı ile hırsızlık, iş yeri dokunulmazlığının ihlali ve mala zarar verme suçlarından verilen mahkumiyet hükümlerine karşı, sanık müdafiinin CMK'nın 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Erzurum Bölge Adliye Mahkemesi 4. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 24.05.2019 gün, 2019/2278 Esas ve 2019/1330 Karar sayılı "Esastan Red" kararlarına karşı, sanık müdafii tarafından usulüne uygun olarak açılan temyiz davası incelenip görüşüldü:
+Temyiz dışı sanık ...’a Erzurum Bölge Adliye Mahkemesi 4. Ceza Dairesinin 24.05.2019 tarih, 2019/2278 Esas ve 2019/1330 Karar sayılı ilamın 26.08.2019 tarihinde tebliğinde, 5271 sayılı CMK'nun 35/3. maddesine uygun şekilde kararın okunup anlatıldığına dair tebligat evrakının bulunmadığı, sadece okumak almak suretiyle tebliğ edildiğine dair evrakın bulunduğunun anlaşılması karşısında; sanık ...’a hükmü temyiz etme yetkisi olduğu, nereye, nasıl ve ne şekilde başvurabileceği ve temyiz süresi de gösterilmek suretiyle açıklamalı davetiyeyle cezaevinde ise CMK'nun 35/3. fıkrası gereğince "Okunup anlatılarak" usulüne uygun tebliği ile bunu gösterir belgeler ve sunması halinde temyiz dilekçesi ve bu konuda düzenlenecek olan ek tebliğname de eklendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 17.02.2020 tarihinde oy birliğiyle karar verildi.
