@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2017/7367 E. , 2020/1358 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+HÜKÜM : Mahkumiyet
+
+Sanık müdafinin duruşmalı inceleme isteminin, hükmolunan cezanın türü ve süresine göre koşulları bulunmadığından, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 318. maddesi uyarınca reddine karar verilerek yapılan incelemede;
+... Otomotiv San. ve Tic. Ltd. Şti. yetkilisi olan sanık hakkında, "2008 takvim yılında sahte fatura kullanma" suçunu işlediği iddiasıyla açılan kamu davasında; sanığın faturaların gerçek alışverişlere dayandığını beyan ederek suçlamaları kabul etmemesi karşısında, gerçeğin kuşkuya yer bırakmayacak şekilde tespit edilmesi bakımından;
+1-Sahte olduğu iddia olunan faturaları düzenleyen Ümit Çakır (Gündem Ajans) hakkında tanzim edilen vergi inceleme raporunun tamamının dosyaya getirtilmesi; UYAP üzerinden yapılan incelemede, Mahkemece hükme esas alınan Samsun 3. Asliye Ceza Mahkemesi'nin 04.04.2013 tarihli 2012/1024 Esas ve 2013/397 Karar sayılı ilamının sahte olduğu iddia olunan faturaları düzenleyen ...'ın defter ve belge gizleme suçuna yönelik olup, bu dava ile ilgisi bulunmadığı anlaşılmakla,... hakkında ... Ajans yetkilisi sıfatıyla "2008 takvim yılında sahte fatura düzenleme" suçundan kamu davası açılıp açılmadığının araştırılması, açıldığının tespiti halinde dava dosyası getirtilip incelenerek bu davayı ilgilendiren delillerin onaylı örneklerinin dosyaya eklenmesi,
+2-Gerektiğinde faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden, varsa mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim ve tesellüm belgeleri, bedelinin ödendiğine dair ticari teamüle uygun, kanıtlama yeterliliği olan makbuzlar, diğer banka hesapları ve kasa mevcuduyla uyumlu geçerli belgeler, faturaları düzenleyenin yeterli mal girişi veya üretimi olup olmadığı da dikkate alınarak, faturaları düzenleyen mükellef ile sanığın ticari defter ve belgeleri üzerinde karşılıklı bilirkişi incelemesi yaptırılması, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme ve araştırma sonucu yazılı şekilde mahkûmiyet hükmü kurulması,
+3-Kabule göre de;
+a)Kurumlar vergisi indiriminde de kullanılan faturalar yönünden, “26.04.2009” olan suç tarihinin, gerekçeli karar başlığında “2008” olarak yanlış yazılması,
+b)5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın, Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 17.02.2020 tarihinde oy birliğiyle karar verildi.
