@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2019/3342 E. , 2020/1401 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Konya 1. Asliye Ticaret Mahkemesi'nce verilen 28/12/2017 gün ve 2015/780 - 2017/1219 sayılı kararı onayan Daire'nin 06/02/2019 gün ve 2018/1972 - 2019/864 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin davalı şirketin ortağı bulunduğunu, diğer davalıların ise davalı şirketin çeşitli dönemlerde görevli yönetim ve denetim kurulu üyeleri olduğunu, kamu oyuna yansımış bir çok eylem ve işlemlerle davalı şirketi zarara uğrattıklarını, ortaklık senetlerinin ilk çıkışında bile şekil şartlarına uymadıklarını, senetlerdeki nominal değer ile hisse senedi ihraç primlerinin anormal şekilde farklı olduğunu, müvekkilinin doğrudan ve dolaylı olarak zarara uğratıldığını ileri sürerek, müvekkilinin ortaklığının ve ortaklık oranının tespit ve tesciline, işbu tarihte yedinde bulunmayan yasal şartları haiz senetlerin verilmesine, doğrudan ve dolaylı zararı karşılığı 5.500,00 TL'nin davalılardan tahsiline karar verilmesini istemiştir.
+Davalılar vekili, davacının ortak olduğunu, şirket hisselerinin kendisine verildiğini savunarak, davanın reddini istemiştir.
+Mahkemece, davanın reddine dair verilen kararın davacı vekilince temyizi üzerine, karar Dairemizce onanmıştır.
+Bu kez davacı vekili, karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 20,80 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 477,45 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine'ye gelir kaydedilmesine, 17/02/2020 tarihinde oybirliğiyle karar verildi.
