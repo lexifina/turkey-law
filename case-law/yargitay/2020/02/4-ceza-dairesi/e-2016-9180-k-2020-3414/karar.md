@@ -1,0 +1,8 @@
+4. Ceza Dairesi 2016/9180 E. , 2020/3414 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Hükümlerde "Olay tarihinden yaklaşık 30 yıl önce katılan ile sanık arasında yapılan anlaşma uyarınca katılanın sanığa iki dönüm tarlasını işlemesi için verdiği, bunun karşılığında sanığın da katılana gremse denilen iki adet altın verdiği, para faizsiz, tarla icarsız şeklinde anlaşma yaptıkları, ancak olay günü sanığın ısrarla altınlarını istediği, katılanın da maddi durumu iyi olmadığı için hemen veremeyeceğini beyan ettiği, bunun üzerine taraflar arasında tartışma olduğu, tartışma sırasında sanığın bir anlık kızgınlıkla elinde bulunan nacağı katılana doğru kaldırarak "dışarıya çıkarsan seni geberteceğim, seni öldüreceğim, senin ananı avradını sinkaf ederim, ya altınlarımı vereceksin ya da seni keser öldürürüm" şeklinde tehdit ve hakaret içeren sözler söylediği" şeklinde kabul edilen eylemlere, Yargıtay Kanunu’nun 14. maddesine, Yargıtay Büyük Genel Kurulunun kararına, sanık hakkında hukuki alacağın tahsili amacıyla tehdit suçundan hüküm kurulmasına, Ceza Daireleri Başkanlar Kurulu'nun 27/12/2016 tarihli ve 2016/215, 19/04/2017 tarihli ve 2017/110 sayılı kararlarının içeriğine, Yargıtay Ceza Genel Kurulu'nun 13/12/2018 tarihli ve 2017/402 esas, 2018/644 sayılı kararına ve temyizin kapsamına göre, işin incelenmesi Yüksek 6. Ceza Dairesinin görevine girdiğinden, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 18/02/2020 tarihinde oybirliğiyle karar verildi.
