@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2019/11292 E. , 2020/2035 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde, usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-Sanığın katılana ait işyerine müşteri gibi girdikten sonra tezgah üzerinde duran cep telefonunu çalmış olduğunun anlaşılması karşısında sanığın bina dahilinde hırsızlık eyleminin 28.06.2014 tarihli 6545 sayılı Yasa ile değişik 5237 sayılı TCK'nın 142/2-h maddesinde yer alan suçu oluşturduğu halde, TCK'nın 141/1. maddesi ile uygulama yapılarak eksik cezaya hükmedilmesi,
+2-Sanık hakkında tekerrrüre esas alınan Bakırköy 10. Asliye Ceza Mahkemesi'nin 2008/149 Esas 2009/349 Karar sayılı ilamındaki mahkumiyetin, TCK'nın 157/1. maddesinde düzenlenen dolandırıcılık suçuna ilişkin olması ve hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 157/1. maddesinde tanımı yapılan dolandırıcılık suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek 6763 sayılı Kanun'un 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilip hakkında bahsedilen ilamın esas alınarak TCK'nın 58. maddesinin uygulanıp uygulanmayacağının tartışılması zorunluluğu,
+Bozmayı gerektirmiş, sanık ...’in temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, CMUK'un 326/son. maddesi gereğince sanığın ceza süresi yönünden kazanılmış hakkının gözetilmesine, 18/02/2020 tarihinde oybirliği ile karar verildi.
