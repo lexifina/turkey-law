@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2019/13641 E. , 2020/1414 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+
+Yerel Mahkemece bozma üzerine verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede,
+Sanıklara isnat edilen suçun oluşabilmesi için tacirin fiili olarak ticareti terk etmesi bu durumu on beş günlük süre içerisinde kayıtlı olduğu ticaret siciline bildirmemesi, bütün aktif ve pasifi ile alacaklılarının isim ve adreslerini içeren bir mal beyannamesi vermemesinin gerekmesi nedeniyle, dosya kapsamı itibariyle, öncelikle sanıklar hakkında cezai sorumluluğun hiçbir kuşkuya yer vermeyecek şekilde belirlenmesi bakımından şirket ana sözleşmesi getirtilerek şikayet tarihi itibariyle suçun oluşumundaki temsilci veya temsilciler tespit edilip, kayıtlı olduğu Vergi Dairesi Müdürlüğünden şikayet tarihi olan 06/01/2014 tarihi itibariyle en son vermiş olduğu vergi beyanname örnekleri getirtilerek borçlu şirketin faaliyetinin olup olmadığı açısından incelenip, delillerin bir bütün halinde değerlendirilmesi suretiyle sanıkların hukuki durumunun tayin ve takdiri gerekirken, eksik kovuşturma ile yazılı şekilde beraat kararı verilmesi,
+Kanuna aykırı ve şikayetçi vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye uygun olarak HÜKÜMLERİN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 18/02/2020 tarihinde oy birliğiyle karar verildi.
