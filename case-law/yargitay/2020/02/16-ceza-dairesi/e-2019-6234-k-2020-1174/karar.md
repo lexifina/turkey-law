@@ -1,0 +1,15 @@
+16. Ceza Dairesi 2019/6234 E. , 2020/1174 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 62, 53, 58/9, 63, 3713 sayılı Kanunun 5/1. maddeleri uyarınca mahkumiyet kararına yönelik istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Tayin olunan cezanın süresi itibariyle yasal şartları oluşmadığından, sanık müdafiinin duruşma isteminin CMK'nın 299. maddesi gereğince REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre örgüte müzahir ...'daki rutin bankacılık işlemlerinin ve Zaman Gazetesi aboneliğinin müsnet suç yönünden delil veya örgütsel faaliyet olarak kabul edilemeyeceği belirlenerek yapılan incelemede;
+Diğer delillerin atılı suçun sübutu için yeterli olduğu görülmekle, sanığın ... kullanıcısı olduğunu bildiren ayrıntılı ... tespit ve değerlendirme tutanağı beklenilmeden karar verilmesi sonuca etkili bulunmamıştır.
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımın kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık, müdafii ve Bölge Adiye Mahkemesi Cumhuriyet Başsavcılığının temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden sair temyiz itirazlarının esastan reddine, ancak;
+Hüküm kurulurken, 6 yıl 6 ay hapis cezası olarak belirlenen temel cezada TMK'nın 5/1 maddesi uyarınca 1/2 arttırım yapılıp tayin olunan 9 yıl 9 ay hapis cezasından TCK'nın 62/1. maddesi gereği 1/6 indirim yapılırken hesap hatası sonucu "8 yıl 1 ay 15 gün" yerine "7 yıl 13 ay 15 gün" yazılarak eksik ceza tayini,
+Bozmayı gerektirmiş sanık, müdafi ve Bölge Adliye Mahkemesi Cumhuriyet Başsavcılığının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmeden CMK'nın 303/1 maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün A-2. bendinin 4. paragraflarında yer alan "7 yıl 13 ay 15 gün" ibaresinin çıkarılarak yerlerine "8 yıl 1 ay 15 gün" ibaresinin yazılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Burdur Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Antalya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.02.2020 tarihinde oybirliğiyle karar verildi.
