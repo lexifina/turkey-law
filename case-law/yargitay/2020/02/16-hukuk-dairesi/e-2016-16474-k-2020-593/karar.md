@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/16474 E. , 2020/593 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kadastro sırasında, ... İlçesi ... Köyü çalışma alanında bulunan temyize konu 136 ada 2 ve 137 ada 10 parsel sayılı ...,... metrekare yüzölçümündeki taşınmazlar, irsen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... ve müşterekleri adına tespit edilmiştir. Davacı ..., çekişmeli taşınmazların kendi miras bırakanı ...’dan hibe yoluyla kendisine intikal ettiğini ileri sürerek dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 136 ada 2 ve 137 ada 10 parsel sayılı taşınmazların kadastro tespitlerinin iptali ile taşınmazların Akseki Sulh Hukuk Mahkemesi'nin 2011/240 Esas, 2011/289 Karar sayılı veraset ilamı uyarınca ayrı ayrı tamamı 112 pay kabul edilerek hüküm yerinde gösterilen payları oranında ... mirasçıları adına tapuya kayıt ve tescillerine karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 18.02.2020 gününde oybirliği ile karar verildi.
