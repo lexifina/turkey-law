@@ -1,0 +1,7 @@
+13. Hukuk Dairesi 2019/6307 E. , 2020/2360 K.
+
+"İçtihat Metni"1-..., 2-..., 3-..., 4-..., 5-..., 6-..., 7-..., 8-..., 9-..., 10- ... vekili avukat ... ile Uyanıklar İnşaat Taahhüt San. ve Tic. A.Ş vekili avukat ...
+aralarındaki dava hakkında ... 2. Tüketici Mahkemesinden verilen 09/05/2016 tarih ve 2014/1185-2016/591 sayılı hükmün davalı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+K A R A R
+Dairemizin 16.10.2019 tarih, 2016/22106 Esas, 2019/10102 Karar sayılı ilamı ile “dava konusu konutların tüm tedavülleri ile birlikte tapu kayıtlarının ve tapulama tutanak örneğinin ilgili Tapu Sicil Müdürlüğünden temini ile, var ise davacılar ile davalı arasında konut satışına ilişkin düzenlenen sözleşmelerin dosyaya eklendikten sonra dairemize gönderilmesi için” dosyanın mahalline geri çevrilmesine karar verilmiş, ancak mahkemece sadece bağımsız bölümlerin bulunduğu arsaya ilişkin tapu kayıtları eklenip gönderilmek suretiyle geri çevirme kararının gerekleri yerine getirilmemiştir. Hal böyle olunca dava konusu olan her bir bağımısız bölümün ayrı ayrı tüm tedavülleri ile birlikte tapu kayıtlarının ve tapulama tutanaklarının örneğinin ilgili Tapu Müdürlüğünden celbi ile birlikte gönderilmesi için dosyanın yeniden mahalline geri çevrilmesine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın mahalline GERİ ÇEVRİLMESİNE, 18.02.2020 gününde oybirliğiyle karar verildi.
