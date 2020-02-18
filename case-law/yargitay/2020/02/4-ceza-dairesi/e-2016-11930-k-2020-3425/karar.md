@@ -1,0 +1,12 @@
+4. Ceza Dairesi 2016/11930 E. , 2020/3425 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret, yaralama
+HÜKÜMLER : Hüküm kurulmasına yer olmadığı, temyiz isteminin reddi
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, verilen karara ilişkin temyiz yolunun açık olması nedeniyle, temyiz davasına konu olabilecek nitelikte bir hüküm bulunmadığı gerekçesiyle, temyiz isteminin reddine dair 04/03/2016 tarihli ek karar kaldırılarak dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanık hakkında düzenlenen iddianamede sanığa isnat olunan eylemler gösterilmiş, atılı suçları işlediği hususunda yeterli şüphenin mevcut olduğu belirtilmiştir. Cumhuriyet savcısı tarafından düzenlenen iddianame yerel mahkeme tarafından kabul edilmiş ve yargılama başlamıştır. Yargılama neticesinde yerel mahkeme tarafından sanık hakkında açılan kamu davasına ait iddianamede sanığın üzerine atılı suçları içeren herhangi bir eylemin isnat edilmediği gerekçesiyle hüküm kurulmasına yer olmadığına ve Cumhuriyet savcılığına suç duyurusunda bulunulmasına karar verilmiş ise de, iddianamede eylemlerin açık bir şekilde belirtilmemesi, eylemlerin delillerle ilişkilendirilerek açıklanmaması gibi hususların varlığı halinde, CMK'nın 170. maddesine göre ancak mahkemenin iddianamenin iadesi yetkisinin gerekçesi olabileceği, mahkeme tarafından iddianame kabul edildikten sonra ise, varsa eksiliklerin kovuşturma aşamasında mahkemesince giderilmesi gerekeceği, yargılama sonucunda ise ancak aynı Kanunun 223.maddesinin “Duruşmanın sona erdiği açıklandıktan sonra hüküm verilir. Beraat, ceza verilmesine yer olmadığı, mahkûmiyet, güvenlik tedbirine hükmedilmesi, davanın reddi ve düşmesi kararı, hükümdür.” düzenlemesine göre, yargılamaya devam edilerek sanık ve müştekiler dinlenip tüm deliller toplandıktan ve varsa eksiklikler giderildikten sonra, CMK’nın 223. maddesinde yazılı hükümlerden birinin verilmesi gerektiğinin gözetilmemesi,
+
+Kanuna aykırı, o yer Cumhuriyet savcısının temyiz itirazları yerinde görülmüş olduğundan, HÜKÜMLERİN, 5320 sayılı Kanunun 8/1. maddesi gereğince BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 18/02/2020 tarihinde oybirliğiyle karar verildi.
