@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2019/1066 E. , 2020/1639 K.
+
+"İçtihat Metni"Davacı ...ile davalılar ... ve ... arasındaki dava hakkında ... Asliye Hukuk Mahkemesinin 22.04.2015 gün ve 2014/257 Esas ve 2015/141 Karar sayılı hüküm, Dairemizin 11.09.2018 gün ve 2016/2839 Esas-2018/7627 sayılı kararı ile Onanmış,süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere ve davalı ...’in kötü niyetli olduğuna ilişkin somut delil sunulmamasına göre davacı vekilinin 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi 2. fıkrası delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00 TL para cezasının davacıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 38,50 TL kalan red harcının karar düzeltme isteyen davacıdan alınmasına, 18/02/2020 tarihinde oybirliğiyle karar verildi.
