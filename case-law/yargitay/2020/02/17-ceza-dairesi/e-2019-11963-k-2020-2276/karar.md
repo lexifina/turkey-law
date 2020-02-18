@@ -1,0 +1,17 @@
+17. Ceza Dairesi 2019/11963 E. , 2020/2276 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık, iş yeri dokunulmazlığının ihlali ve mala zarar verme suçlarından verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+I-Sanık hakkında mala zarar verme suçundan kurulan hükmün temyiz incelemesinde;
+Doğrudan tayin edilen adli para cezasının miktarı itibarıyla hüküm tarihinde yürürlükte bulunan ve 14.04.2011 tarihinde yayınlanarak yürürlüğe giren Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'a 6217 sayılı Yasa ile eklenen geçici 2. maddesi uyarınca kesin nitelikte olup, temyizi olanaklı bulunmadığından, sanık ... müdafinin temyiz isteminin 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nın 317. maddesi uyarınca tebliğnameye uygun olarak REDDİNE,
+II-Sanık hakkında hırsızlık ve iş yeri dokunulmazlığının ihlali suçlarından kurulan hükümlerin temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkim’in takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-Hırsızlık ve iş yeri dokunulmazlığının ihlali suçları açısından, müştekinin 16.05.2015 günü saat 20.00 sıralarında iş yerinden kapıları kilitleyerek ayrıldığını ve 18.05.2015 günü saat 08.00 sıralarında iş yerine geldiğinde hırsızlık yapıldığı anladığını belirtmiş olması karşısında eylemin gece vakti işlendiğine dair delillerin nelerden ibaret olduğu tartışılmadan sanık hakkında TCK’nun 143/1 ve 116/4. maddeleri uyarınca ceza verilmesi,
+2- Sanık hakkında iş yeri dokunulmazlığının ihlali suçundan neticeten 1 yıl 8 ay hapis cezası verildiği, 5237 sayılı TCK'nun 51/3. maddesindeki "Cezası ertelenen hükümlü hakkında, 1 yıldan az, 3 yıldan fazla olmamak üzere, bir denetim süresi belirlenir. Bu sürenin alt sınırı, mahkum olunan ceza süresinden az olamaz" şeklindeki düzenlemeye rağmen sanık hakkında hükmedilen ceza süresinden az olacak şekilde 1 yıl denetim süresi belirlenmesi,
+3- Sanık hakkında iş yeri dokunulmazlığının ihlali suçundan neticeten hükmedilen 1 yıl 8 ay hapis cezasının 5237 sayılı TCK'nun 51. maddesi uyarınca ertelenmesine karar verildiği, aynı Yasa'nın 53/4. maddesi gereğince "Kısa süreli hapis cezası ertelenmiş olan kişiler hakkında aynı maddenin 1. fıkra hükmünün uygulanamayacağı" öngörüldüğünden, bu haliyle uzun süreli hapis cezası ertelenen sanık hakkında, TCK 53/1-c maddesindeki haklar dışında diğer haklardan yoksun kılınma kararı verilmemesi,
+4- Sanık hakkında hırsızlık suçundan kurulan hüküm yönünden, T.C. Anayasa Mahkemesinin, TCK'nun 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nun 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 18/02/2020 tarihinde oy birliğiyle karar verildi.
