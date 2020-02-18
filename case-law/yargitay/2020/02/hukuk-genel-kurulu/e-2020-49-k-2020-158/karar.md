@@ -1,0 +1,12 @@
+Hukuk Genel Kurulu 2020/49 E. , 2020/158 K.
+
+"İçtihat Metni"MAHKEMESİ : Yargıtay 4. Hukuk Dairesi (İlk Derece)
+
+Taraflar arasındaki “tazminat” davasından dolayı yapılan yargılama sonunda; Yargıtay 4. Hukuk Dairesince görevsizliğe ilişkin verilen 13.11.2015 tarihli ve 2015/76 E., 2015/84 K. sayılı karar davacı vekili tarafından temyiz edilmiştir.
+Hukuk Genel Kurulunca dosya üzerinde yapılan ön inceleme sonunda gereği görüşüldü.
+Yargıtay Hukuk Genel Kurulunun 08.11.2017 tarihli ve 2017/4-2386 E., 2017/1323 K. sayılı ilamı ile “Hukuk Muhakemeleri Kanunu’nun (HMK) 115/2. maddesi uyarınca davacıya HMK’nın 74. maddesine uygun vekâletname ibraz etmesi için kesin süre verilmesi, verilen kesin süre beklenildikten sonra Yargıtay Hukuk Genel Kuruluna gönderilmek üzere dosyanın mahalline geri çevrilmesine” karar verilmiştir.
+Özel Dairece, geri çevirme kararı gereğince davacı asile HMK’nın 74. maddesine uygun vekâletname ibraz etmesi için kesin süre verilmesi gerekirken davacı vekiline kesin süre verildiği ve vekaletname eksikliğinin giderilmediği anlaşılmıştır.
+Bu durumda; HMK’nın 115/2. maddesi uyarınca davacı asile HMK’nın 74. maddesine uygun vekâletname ibraz etmesi için kesin süre verilmesi, verilen kesin süre beklenildikten sonra Yargıtay Hukuk Genel Kuruluna gönderilmek üzere dosyanın mahalline geri çevrilmesi gerekmiştir.
+
+SONUÇ
+Yukarıda açıklanan usul işlemlerinin yerine getirilmesi için dosyanın Özel Dairesine GERİ ÇEVRİLMESİNE, 18.02.2020 tarihinde oy birliği ile karar verildi.
