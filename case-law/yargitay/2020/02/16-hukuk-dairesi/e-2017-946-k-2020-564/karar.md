@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2017/946 E. , 2020/564 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen 18.02.2020 gün ve saatte temyiz eden ... geldi. Aleyhine temyiz istenilen taraftan gelen olmadı. Gelenin yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+
+Kadastro sırasında, ... İlçesi ... Köyü çalışma alanında bulunan temyize konu 150 ada 39 parsel sayılı 6.183,00 metrekare yüzölçümündeki taşınmaz, kadim mera niteliği ile sınırlandırılmıştır. Davacı ..., temyiz dışı diğer bir kısım taşınmazlarla birlikte çekişmeli taşınmaz hakkında, kazandırıcı zamanaşımı zilyetliğine dayanarak adına tescili istemiyle dava açmıştır. Yargılama sırasında müdahil ..., 02.10.1998 tarihli harçlandırılmış dilekçesiyle satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak, taşınmazın adına tescili istemiyle davaya katılmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli 150 ada 39 parsel sayılı taşınmazın tespit gibi tesciline (mera özel siciline tesciline) karar verilmiş; hüküm, müdahil ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 18.02.2020 gününde oybirliği ile karar verildi.
