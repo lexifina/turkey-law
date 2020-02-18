@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2019/825 E. , 2020/1470 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : Mahkumiyet
+Ayrıntıları Ceza Genel Kurulunun 18.11.2014 gün ve 2013/830 Esas, 2014/502 Karar sayılı ilamında da belirtildiği üzere CMK'nin 231/11. maddesine göre hükmün açıklanmasına dair kararda; Türkiye Cumhuriyeti Anayasası'nın 141/3, CMK'nin 34 ve 230. maddeleri uyarınca hükmün gerekçesinde, iddia ve savunmada ileri sürülen görüşlerin belirtilmesi, mevcut delillerin tartışılması ve değerlendirilmesi, hükme esas alınan ve reddedilen delillerin açıkça gösterilmesi, bu delillere göre ulaşılan sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eyleminin ve yüklenen suçun unsurlarının nelerden ibaret olduğunun, hangi gerekçeyle hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması, delillerle sonuç arasında bağ kurulması gerektiği; somut olayda sanığın sabit kabul edilen fiilinin ne şekilde sübut bulduğu ve belirtilip buna dayanak olan deliller gösterilip tartışılmadan yetersiz gerekçe ile hüküm kurulması,
+Yasaya aykırı, sanığın temyiz talepleri bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelemeyen hükmün bu sebepten dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 18.02.2020 tarihinde oy birliğiyle karar verildi.
