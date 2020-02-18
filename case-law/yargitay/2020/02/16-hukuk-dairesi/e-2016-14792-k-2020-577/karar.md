@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/14792 E. , 2020/577 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kadastro Müdürlüğü'nce 3402 sayılı Kadastro Kanunu'nun 41. maddesi uyarınca re'sen yapılan düzeltme işlemi sırasında, ... İlçesi ... Köyü çalışma alanında bulunan ve tapuda ... adına kayıtlı olan 48 parsel sayılı 18.400,00 metrekare yüzölçümündeki taşınmaz, 117.131,64 metrekare yüzölçümlü olarak belirlenerek tapu kaydında düzeltme yapılmasına karar verilmiştir. Davacı Hazine, 15.07.2013 tarihli düzeltme işleminin iptali ve fazlalığın adına tescili istemiyle Sulh Hukuk Mahkemesinde dava açmış, Sulh Hukuk Mahkemesi tarafından verilen görevsizlik kararına istinaden dosyanın gönderildiği Asliye Hukuk Mahkemesince yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve davacı Hazinenin özel mülk olarak adına tescil istemiyle kadastro tespitinden önceye ilişkin hakka dayalı olarak açmış olduğu davası yönünden kadastro tespitinin kesinleştiği 25.09.1991 tarihinden dava tarihine kadar 3402 sayılı Kadastro Kanunu'nun 12/3. maddesinde öngörülen hak düşürücü süre geçmiş olduğuna göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 18.02.2020 gününde oybirliği ile karar verildi.
