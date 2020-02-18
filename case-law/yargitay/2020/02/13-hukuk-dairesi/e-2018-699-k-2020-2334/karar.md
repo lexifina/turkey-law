@@ -1,0 +1,5 @@
+13. Hukuk Dairesi 2018/699 E. , 2020/2334 K.
+
+"İçtihat Metni"... vekili avukat ... ile ... Eğitim ve ... Hizmetleri Tic. Ltd. Şti vekili avukat ... aralarındaki dava hakkında ... Asliye Hukuk Mahkemesinden verilen 02/03/2016 tarih ve 2013/233-2016/186 sayılı hükmün Dairemizin 21/09/2017 tarih ve 2016/20059-2017/8452 sayılı ilamıyla düzeltilerek onanmasına karar verilmişti. Süresi içinde taraflar avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+K A R A R
+Dosyadaki yazılara mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere ve Dairemizin 21.09.2017 tarih 2016/20059 esas, 2007/8542 karar sayılı ilamında alacak miktarı olarak 62.964,19 TL yerine 62.914,69 TL. olarak yazılmasının maddi hata olduğunun anlaşılmasına göre de, HUMK'nun 440. maddesinde sayılan nedenlerden hiçbirine uygun olmayan tarafların tüm karar düzeltme isteklerinin REDDİNE, 65,40 TL. harcın karar düzeltme isteyen davalıya iadesine, 18/02/2020 gününde oybirliğiyle karar verildi.
