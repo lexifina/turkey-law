@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/948 E. , 2020/6228 K.
+
+"İçtihat Metni"
+
+Kaçakçılık Kanununa muhalefet suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Bakırköy 1. Asliye Ceza Mahkemesiyle Nusaybin 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine ve iddianamelerde olayların anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıklar ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Bakırköy 1. Asliye Ceza Mahkemesinin 04/11/2019 gün ve 2018/526 E. 2019/661 K. sayılı birleştirme kararı gerekçesine göre, Nusaybin 1. Asliye Ceza Mahkemesinin 2015/363 Esas sayılı davası ile Bakırköy 1. Asliye Ceza Mahkemesinin 2018/526 Esas sayılı davasının BİRLEŞTİRİLMESİNE, Nusaybin 1. Asliye Ceza Mahkemesinin 25/12/2019 gün ve 2015/363 E. 2019/1140 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Nusaybin 1. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 18/02/2020 tarihinde oy birliğiyle karar verildi.
