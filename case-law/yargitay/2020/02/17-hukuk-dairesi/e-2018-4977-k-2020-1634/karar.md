@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/4977 E. , 2020/1634 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... ve ... arasındaki dava hakkında ... 3. Asliye Hukuk Mahkemesinin 18.04.2017 gün ve 2015/863 Esas ve 2017/272 Karar sayılı hüküm, Dairemizin 02.07.2018 gün ve 2017/4029 Esas-2018/6611 sayılı kararı ile bozulmuş, süresi içinde davalı ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere ve alacağın gerçekliği hususunun 30.09.2014 tarihli bozma ilamında kesinleşmiş bulunmasına göre davalı ... vekilinin 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi 2. fıkrası delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00 TL para cezasının davalı ...'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 38,50 TL kalan red harcının karar düzeltme isteyen davalı ...'den alınmasına 18/02/2020 tarihinde oybirliğiyle karar verildi.
