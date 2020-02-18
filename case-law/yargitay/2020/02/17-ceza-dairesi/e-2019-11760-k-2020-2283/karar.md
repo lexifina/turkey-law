@@ -1,0 +1,21 @@
+17. Ceza Dairesi 2019/11760 E. , 2020/2283 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanıklar hakkında hırsızlık, iş yeri dokunulmazlığının ihlali ve mala zarar verme suçlarından verilen hükümler temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+I-Sanık ... hakkında iş yeri dokunulmazlığının ihlali suçundan kurulan hükmün temyiz incelemesinde;
+Sanık hakkında verilen “Hükmün açıklanmasının geri bırakılmasına” ilişkin kararlara karşı, aynı Yasa'nın 231/12. maddesi uyarınca itiraz yolu açık olup, temyiz olanağı bulunmadığından, 5271 sayılı CMK'nun 264/1. maddesi uyarınca sanık ... ve müdafinin yasa yolu merciinde yanılması, haklarını ortadan kaldırmayacağından, aynı maddenin 2. fıkrasına göre itirazı incelemeye yetkili ve görevli mahkemeye iletilmek üzere, dosyanın bu suç bakımından incelenmeksizin İADESİNE,
+II-Sanık ... hakkında mala zarar verme suçundan kurulan hükmün temyiz incelemesinde;
+Doğrudan tayin edilen adli para cezasının miktarı itibarıyla hüküm tarihinde yürürlükte bulunan ve 14.04.2011 tarihinde yayınlanarak yürürlüğe giren Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'a 6217 sayılı Yasa ile eklenen geçici 2. maddesi uyarınca kesin nitelikte olup, temyizi olanaklı bulunmadığından, sanık ... ve müdafinin temyiz istemlerinin 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nın 317. maddesi uyarınca tebliğnameye uygun olarak REDDİNE,
+III- Sanıklar ... ve ... hakkında iş yeri dokunulmazlığının ihlali ve mala zarar verme suçlarından verilen hükümlerin temyiz incelemesinde;
+Anayasa Mahkemesinin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanıklar ... ve ... ile müdafilerinin temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+III- Sanıklar ..., ... ve ... hakkında hırsızlık suçundan verilen hükümlerin temyiz incelemesinde;
+Dosya kapsamına göre, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1- Sanıkların yakalandıklarında suça konu 700 kg kabloyu 4500 TL’ye sattıkları ancak bu paradan ellerinde kalan 3800 TL’yi kendi rızaları ile müştekiye iade ettiklerinin, böylece müştekinin hırsızlık suçu nedeniyle oluşan zararının kısmen giderilmesi karşısında; TCK'nun 168/4. maddesi uyarınca müştekiden kısmi iade nedeniyle sanıklar hakkında etkin pişmanlık hükümlerinin uygulanmasına rızasının bulunup bulunmadığı sorularak sonucuna göre TCK'nun 168/1. maddesinin uygulanıp uygulanmayacağının değerlendirilmesi gerekirken eksik kovuşturma ile sanıklar hakkında fazla ceza tayini,
+2- Dosya içerisinde bulunan olay yerinin gören güvenlik kamera kayıtlarının incelenmesi neticesinde hazırlanan 25/08/2015 tarihli bilirkişi raporuna göre, sanıkların tanınmamak için yüzlerine maske takarak mağdura ait iş yerinden suça konu eşyaları çalmış olduklarının anlaşılması karşısında, sanıkların eyleminin TCK'nun 142/2-f maddesinde düzenlenen hırsızlık suçuna uyduğu gözetilmeden, vasıfta yanılarak TCK'nun 142/2-h maddesinde düzenlenen suçtan hüküm kurulması,
+3-Anayasa Mahkemesinin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar ..., ... ve ... ile müdafilerinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 18/02/2020 tarihinde oy birliğiyle karar verildi.
