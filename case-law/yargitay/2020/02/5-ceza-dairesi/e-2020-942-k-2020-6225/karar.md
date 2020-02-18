@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/942 E. , 2020/6225 K.
+
+"İçtihat Metni"
+
+5607 sayılı Kanuna muhalefet suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Düzce 1. Asliye Ceza Mahkemesiyle Şanlıurfa 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine ve iddianamelerde olayların anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıklar ve suçlar yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Şanlıurfa 1. Asliye Ceza Mahkemesinin 2014/306 Esas sayılı davası ile Düzce 1. Asliye Ceza Mahkemesinin 2019/97 Esas sayılı davasının BİRLEŞTİRİLMESİNE, Şanlıurfa 1. Asliye Ceza Mahkemesinin 30/10/2019 gün 2014/306 E. 2019/1170 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Şanlıurfa 1. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 18/02/2020 tarihinde oy birliğiyle karar verildi.
