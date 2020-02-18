@@ -1,0 +1,20 @@
+16. Ceza Dairesi 2019/3994 E. , 2020/1701 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Anayasal düzeni ortadan kaldırmaya teşebbüs etme, Türkiye Cumhuriyeti hükümetini ortadan kaldırmaya veya görevini yapmasını engellemeye teşebbüs etme, Silahlı terör örgütüne üye olma, Türkiye Büyük Millet Meclisini ortadan kaldırmaya veya görevini yapmasını engellemeye teşebbüs etme
+Hüküm : 1-TCK'nın 309/1, 312/1, 311/1, CMK'nın 223/2-e maddeleri uyarınca beraat kararına yönelik istinaf başvurusunun esastan reddi
+2-TCK'nın 314/2, 53, 58/9, 63, 3713 sayılı Kanunun 5/1 maddeleri uyarınca mahkumiyet kararına yönelik istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanığa yüklenen silahlı terör örgütüne yardım etme suçunun niteliği itibariyle suçtan doğrudan doğruya zarar görmeyen ve bu nedenle de davaya katılma hakkı bulunmayan TBMM'nin bu suç yönünden davaya katılmasına ilişkin verilen karar hukuki değerden yoksun olup, hükmü temyiz yetkisi vermeyeceğinden, katılanlar vekillerinin temyiz taleplerinin 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİNE,
+I)Katılanlar Türkiye Büyük Millet Meclisi vekilinin, temyiz taleplerinin incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre TBMM vekilinin temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükmün ONANMASINA,
+II-)Sanık ve müdafiinin temyiz taleplerinin incelenmesinde;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımın kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla sanık ve müdafiinin sair temyiz itirazlarının reddine, ancak;
+1-Anayasanın 138/1. maddesi hükmü, TCK'nın 61. maddesinde düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerle 3/1. maddesinde düzenlenen orantılılık ilkesi çerçevesinde, suçun işleniş biçimi, işlenmesinde kullanılan araçlar, işlendiği zaman ve yer, suç konusunun önem ve değeri, meydana gelen tehlike ile sanığın kasta dayalı kusurunun ağırlığı, güttüğü amaç ve saik de göz önünde bulundurularak makul bir cezaya hükmedilmesi gerekirken, temel cezanın belirlenmesinde alt sınırdan makul suretle ayrılmak yerine teşdidin derecesinde yanılgıya düşülerek yazılı şekilde ceza tayin edilmesi,
+2-Zaman Gazetesine aboneliğin örgütsel faaliyet olarak kabul edilemeyeceğinin düşünülmemesi,
+3-5237 sayılı TCK'nın 54. maddesinde yazılı hususlar gözetilmeden ve yasaklı nitelikte olup olmadığı değerlendirilmeden emanete alınan tüm dökümanların yazılı şekilde tamamının müsaderesine karar verilmesi,
+Kanuna aykırı, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, bu sebeplerden dolayı hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Çanakkale 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Bursa Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, verilen ceza miktarı ile tutuklulukta geçirilen süre ve mevcut delil durumu dikkate alınarak tahliye talebinin reddiyle sanığın tutukluluk halinin devamına, 18.02.2020 tarihinde oybirliğiyle karar verildi.
