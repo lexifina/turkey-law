@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/2201 E. , 2020/633 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-... T.A.Ş. Genel Müdürlüğü temlik alan ... Yönetim A.Ş. (Eski unvan: ... Yönetimi A.Ş.) 2-... Yapı Mim. Müh. Ltd. Şti. arasındaki davadan dolayı ... 8. Asliye Ticaret Mahkemesince verilen 15.06.2017 gün ve 2017/311 E.-2017/469 K. sayılı hükmü düzelterek onayan Dairemizin 07.02.2019 gün ve 2018/2924 E.-2019/496 K. sayılı ilamı aleyhinde davalı ...A.Ş. Genel Müdürlüğü vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezası ile bakiye 20,80 TL red harcının karar düzeltme isteyen davalı ...A.Ş. Genel Müdürlüğü'ne yükletilmesine, 18.02.2020 gününde oybirliğiyle karar verildi.
