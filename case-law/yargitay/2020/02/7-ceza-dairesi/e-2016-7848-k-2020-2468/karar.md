@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2016/7848 E. , 2020/2468 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1. CMK'nun 231. maddesinde düzenlenen hükmün açıklanmasının geriye bırakılması müessesesine objektif koşullar bakımından engel hali bulunmayan sanığa mahallinde alınan savunmasında hükmün açıklanmasının geri bırakılması müessesesinden yararlanmak isteyip istemediğinin sorulmadığı ve savunmasının alındığı tarihte KEMT varakası düzenlenmediğinden, sanığa hakkında hükmün açıklanmasının geri bırakılmasını isteyip istemediği sorularak, ardından eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler miktarın kamu zararı olduğunun sanığa bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanunu'nun 231/9. fıkrası da gözetilerek bir karar verilmesi gerekirken "kamu zararını gidermemiş olması" şeklindeki yetersiz ve yasal olmayan gerekçeyle sanığın hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2. Sanık hakkında takdiri indirim uygulanırken uygulama maddesi olarak TCK’nun 62/1. maddesi yerine 62. maddesinin gösterilmesi suretiyle CMK’nun 232/6. maddesine muhalefet edilmesi,
+3. Hükümden sonra 24.11.2015 tarihli ve 29542 sayılı Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+4. 01.03.2008 tarihinde yürürlüğe giren 5739 sayılı Yasanın 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK'nun 50/6. madde ve fıkrasında yer alan “yaptırım” ibaresinin “tedbir” olarak değiştirilip, 5275 sayılı Yasanın 106. maddesinin 4. ve 9. yine 18.06.2014 tarihli 6545 sayılı Yasanın 81. maddesi ile 3. ve 8. fıkralarındaki değişiklikler göz önüne alındığında, ayrıca 10. fıkrasının da yürürlükten kaldırılması karşısında, hükümde infaz yetkisini kısıtlayacak şekilde, adli para cezası ödeme emrinin tebliğinden sonra verilecek sürede ödenmezse, 5275 sayılı Kanun hükümlerine göre hapse çevrilerek infazına şeklinde karar verilmesi,
+5. Dava konusu kaçak eşyanın 5607 sayılı Yasanın 13/1. maddesi yollamasıyla TCK'nun 54/4. maddesi uyarınca müsaderesi yerine yazılı şekilde hüküm tesisi,
+6. Suçtan doğrudan zarar görmeyen ve katılma hakkı bulunmayan Gümrük İdaresi'nin davaya katılan olarak kabul edilip lehine vekalet ücretine hükmolunması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 18/02/2020 tarihinde oy birliğiyle karar verildi.
