@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/2232 E. , 2020/659 K.
+
+"İçtihat Metni"Davacı ... İnş. Taah. Tur. Tic. ve San. Ltd. Şti. ile davalı ..., birleşen 2007/332 Esas sayılı davada davacı ... ile davalı ... İnş. Taah. Tur. Tic. ve San. Ltd. Şti. arasındaki davadan dolayı ...1. Asliye Ticaret Mahkemesince verilen 06.04.2016 gün ve 2007/228 E.-2016/346 K. sayılı hükmü bozan Dairemizin 25.03.2019 gün ve 2017/2085 E.-2019/1324 K. sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezası ile bakiye 20,80 TL red harcının karar düzeltme isteyen davacı-birleşen dosya davalısına, 384,00 TL para cezası ile bakiye 20,80 TL red harcının karar düzeltme isteyen davalı-birleşen dosya davacısına yükletilmesine, 19.02.2020 gününde oybirliğiyle karar verildi.
