@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2020/1300 E. , 2020/2398 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığından diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-Sanık hakkında CMUK'nun 326/son maddesi uyarınca kazanılmış hakka konu olan cezanın mahkemece 11 ay 20 gün hapis cezası olarak belirlenmesi suretiyle, infazın bu belirlenen miktar üzerinden yapılmasına karar verilmesi gerektiği gözetilmeden, kazanılmış hak oluşturduğundan bahisle sanığın 11 ay 20 gün hapis cezası ile cezalandırılmasına karar verilmesi,
+2-Lehe bozma sonrası yapılan yargılama giderlerinin sanığa yargılama gideri olarak yükletilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi aracılığıyla CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak; hükümden "Sivrihisar Asliye Ceza Mahkemesinin 2010/138 Esas ve 2013/255 Karar sayılı ilamının sanık müdafii tarafından temyiz edilmesi sonucu bozulduğu dikkate alındığında sanığın 5320 sayılı Yasa'nın 8/1 maddesi aracılığı ile 1412 sayılı CMUK'un 326/son maddesi uyarınca kazanılmış hakkının korunması gerektiğinden sanığın NETİCETEN 11 AY 20 GÜN HAPİS CEZASI İLE CEZALANDIRILMASINA," cümlesinin çıkarılarak yerine "CMUK'nun 326/son maddesi uyarınca kazanılmış hak nedeniyle, sanık hakkında hükmolunan 1 yıl 5 ay 15 gün hapis cezasının 11 ay 20 gün hapis cezası üzerinden infazına" ve yargılama giderine ilişkin kısım çıkartılarak yerine "Bozma kararı öncesi, kararda belirtilen yargılama giderlerinden sanığın payına düşen miktarın alınarak Hazineye irat kaydına, bozma kararı sonrası yapılan yargılama giderlerinin ise Hazine üzerinde bırakılmasına" cümlelerinin eklenmesi suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 19.02.2020 tarihinde oy birliğiyle karar verildi.
