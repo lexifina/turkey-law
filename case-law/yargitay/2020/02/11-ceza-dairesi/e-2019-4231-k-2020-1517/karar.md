@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2019/4231 E. , 2020/1517 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+HÜKÜM : Düşme
+
+2005 takvim yılında kullanılan son fatura tarihinin 06.01.2005, 2006 takvim yılında son kullanılan fatura tarihinin ise 03.07.2006 olduğu ve faturaların KDV indiriminde kullanıldığı anlaşılmakla, gerekçeli karar başlığında 2005 ve 2006 olarak eksik yazılan suç tarihlerinin "21.02.2005" ve "21.08.2006" olduğu kabul edilerek yapılan incelemede;
+Bozmaya uyularak yapılan yargılamada, sanığın 2005 takvim yılında kullandığı son sahte fatura tarihinin 06.01.2005 olduğu ve KDV indiriminde kullanıldığı, buna göre suç tarihinin 21.02.2005 olduğu ve 213 sayılı Vergi Usul Kanunu'nun 359/b-1 maddesinde düzenlenen "sahte fatura kullanma" suçunun cezasının üst sınırı ve suç tarihi itibarıyla yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK'nin 102/4 ve 104/2 maddelerinde öngörülen zamanaşımı süresine tabi olduğu gözetilmeden ve hangi yıllardan hüküm verildiği belirtilmeden, 5237 sayılı TCK hükümleri uygulanmak suretiyle zamanaşımı nedeniyle düşme hükmü verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz talepleri bu nedenle yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Yasanın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 1. maddesinde "anlaşılmakla" kelimesinden sonra gelmek üzere "2005 takvim yılı yönünden sanığın 765 sayılı TCK'nin 102/4, 104/2 maddeleri uyarınca, 2006 takvim yılı yönünden ise" ibareleri eklenmesi suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 19.02.2020 tarihinde oy birliğiyle karar verildi.
