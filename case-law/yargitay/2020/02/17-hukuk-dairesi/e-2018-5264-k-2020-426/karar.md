@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/5264 E. , 2020/426 K.
+
+"İçtihat Metni"Davacılar ..., ..., ..., ... ile davalılar ..., ..., ... Büyükşehir Belediye Başkanlığı aralarındaki dava hakkında ... 2. Asliye Hukuk Mahkemesi’nden verilen 29/11/2012 gün ve 2008/280-2012/516 sayılı kararın Dairemiz’in 11.07.2018 gün ve 2015/13640-2018/7060 sayılı kararı ile düzelterek onanmasına karar verilmiş olup, süresi içinde davacılar vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiçbirisine uygun olmayan davacılar vekili karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00 TL para cezasının davacılardan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 38,50 TL kalan red harcının karar düzeltme isteyen davacılardan alınmasına 19/02/2020 tarihinde oybirliğiyle karar verildi.
