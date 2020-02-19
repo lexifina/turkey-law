@@ -1,0 +1,24 @@
+1. Hukuk Dairesi 2016/17662 E. , 2020/1091 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen tapu iptali ve tescil davası sonunda, yerel mahkemece davanın kabulüne ilişkin olarak verilen karar davalı vekili tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi ...'ün raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+
+-KARAR-
+
+Dava, muris muvazaası hukuksal nedenine dayalı tapu iptali ve tescil istemine ilişkindir.
+Davacı, mirasbırakan ...'ın 117 ada 38, 48, 50, 71, 73, 120 ada 3, 7 ada 17 parsel sayılı taşınmazlarını kızı olan davalı ...'e satış suretiyle temlik ettiğini, işlemlerin mirasçıdan mal kaçırma amaçlı ve muvazaalı olduğunu ileri sürerek tapu kayıtlarının iptali ile veraset ilamındaki miras payları oranında mirasçılar adına tescilini istemiş, yargılama aşamasında 7 ada 17 parsel sayılı taşınmazın sehven yazıldığını, anılan parsel yönünden talebinin bulunmadığını, diğer parseller yönünden talebin miras payı oranında olduğunu belirtmiştir.
+Davalı, satışın gerçek olduğunu belirterek davanın reddini savunmuştur.
+Mahkemece, 7 ada 7 parsel sayılı taşınmaz yönünden karar verilmesine yer olmadığına, diğer taşınmazlar yönünden işlemlerin mirasçılardan mal kaçırma amaçlı ve muvazaalı olduğunun ispatlandığı gerekçesiyle davanın kabulüne karar verilmiştir.
+Dosya içeriği ve toplanan delillerden; 1935 doğumlu mirasbırakan ...’ın 24.06.2012 tarihinde ölümüyle geride mirasçı olarak davacı oğlu ..., davalı kızı ... ile kendisinden önce ölen kızı ...’in dava dışı çocukları ..., ... ve ...’ı bıraktığı, mirasbırakanın 117 ada 38, 48, 50, 71, 73 parseller ve 120 ada 3 parsel sayılı taşınmazlarını 04.05.2009 tarihinde davalı kızı ...’e satış suretiyle temlik ettiği anlaşılmaktadır.
+Bilindiği üzere; uygulamada ve öğretide "muris muvazaası" olarak tanımlanan muvazaa, niteliği itibariyle nisbi (mevsuf-vasıflı) muvazaa türüdür. Söz konusu muvazaada miras bırakan gerçekten sözleşme yapmak ve tapulu taşınmazını devretmek istemektedir. Ancak mirasçısını miras hakkından yoksun bırakmak için esas amacını gizleyerek, gerçekte bağışlamak istediği tapulu taşınmazını, tapuda yaptığı resmi sözleşmede iradesini satış veya ölünceye kadar bakma sözleşmesi doğrultusunda açıklamak suretiyle devretmektedir.
+
+./..
+
+Bu durumda, yerleşmiş Yargıtay içtihatlarında ve 01.04.1974 tarihli 1/2 sayılı İçtihadı Birleştirme Kararında açıklandığı üzere görünürdeki sözleşme tarafların gerçek iradelerine uymadığından, gizli bağış sözleşmesi de Türk Medeni Kanunu'nun (TMK) 706., Türk Borçlar Kanunu'nun (TBK) 237. (Borçlar Kanunu'nun (BK) 213.) ve Tapu Kanunu'nun 26. maddelerinde öngörülen şekil koşullarından yoksun bulunduğundan, saklı pay sahibi olsun veya olmasın miras hakkı çiğnenen tüm mirasçılar dava açarak resmi sözleşmenin muvazaa nedeni ile geçersizliğinin tespitini ve buna dayanılarak oluşturulan tapu kaydının iptalini isteyebilirler.
+Hemen belirtmek gerekir ki; bu tür uyuşmazlıkların sağlıklı, adil ve doğru bir çözüme ulaştırılabilmesi, davalıya yapılan temlikin gerçek yönünün diğer bir söyleyişle miras bırakanın asıl irade ve amacının duraksamaya yer bırakmayacak biçimde ortaya çıkarılmasına bağlıdır. Bir iç sorun olan ve gizlenen gerçek irade ve amacın tespiti ve aydınlığa kavuşturulması genellikle zor olduğundan bu yöndeki delillerin eksiksiz toplanılması yanında birlikte ve doğru şekilde değerlendirilmesi de büyük önem taşımaktadır. Bunun için de ülke ve yörenin gelenek ve görenekleri, toplumsal eğilimleri, olayların olağan akışı, mirasbırakanın sözleşmeyi yapmakta haklı ve makul bir nedeninin bulunup bulunmadığı, davalı yanın alım gücünün olup olmadığı, satış bedeli ile sözleşme tarihindeki gerçek değer arasındaki fark, taraflar ile miras bırakan arasındaki beşeri ilişki gibi olgulardan yararlanılmasında zorunluluk vardır.
+Öte yandan, muvazaa iddiasına dayalı davalarda mirasbırakanın kastının açık bir şekilde saptanması gerekmektedir. Bu kapsamda HMK 190. madde ve TMK 6. madde gereğince herkes iddiasını ispatla mükelleftir.
+Somut olaya gelince, davacı, temlikin mal kaçırma amacıyla yapıldığını kanıtlayamamış, dinlenen davacı tanıkları da temliklerin muvazaalı olduğu yönünde beyanda bulunmamışlardır. Toplanan tüm deliller yukarıda açıklanan ilkeler uyarınca değerlendirildiğinde temliklerin muvazaalı olduğunu söyleyebilme olanağı yoktur. Halen mirasbırakan adına başka taşınmazlar da bulunmakta olup, murisin amacı mal kaçırmak olsa idi onları da temlik edecekken bu yapılmamıştır.
+Hâl böyle olunca, davanın reddine karar verilmesi gerekirken yanılgılı değerlendirme ile davanın kabulüne karar verilmiş olması doğru değildir.
+Davalının yerinde bulunan temyiz itirazlarının kabulü ile, hükmün (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 19.02.2020 tarihinde oybirliğiyle karar verildi.
