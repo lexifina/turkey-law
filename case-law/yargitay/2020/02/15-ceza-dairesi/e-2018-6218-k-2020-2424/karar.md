@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2018/6218 E. , 2020/2424 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, katılanın yetkilisi olduğu şirkette sigortalı şoför olarak çalıştığı, 2009 yılı haziran ayı içinde adı geçen şirket tarafından İran’a götürüp teslim etmesi için sanığa inşaat malzemesi verildiği, sanığın da şirkete ait olan... ve ... plakalı çekici ve römork ile söz konusu malları İran'a götürüp teslim ettiği, akabinde inşaat malzemelerini teslim ettiği şirketten 500 USD alarak şirkete ait tırı İran'da bırakıp Türkiye'ye döndüğü ve aldığı parayı da katılana vermediği, bu şekilde üzerine atılı suçu işlediği iddia olunan olayda; dosya kapsamından sanığın söz konusu tırı kilitleyerek anahtarı katılanın alabileceği bir yere bıraktığı, daha sonra bu tırın şirketin bir başka şoförü tarafından Iğdır'a getirildiği, sanığın tır ve römork bakımından, kendisine devredilmiş mal üzerinde zilyetliğin devri amacı dışında kendisi veya başkası yararına tasarrufta bulunmadığı, ayrıca sanığın katılanın müşterisinden nakliye parası olarak 500 USD tahsil edip etmediğinin ya da bu paranın sanığa harcırah olarak verilen para olup olmadığının sabit olmadığı, sanığın savunması ile dosya kapsamı itibariyle sanığın suç işleme kastı ile hareket etmediği gerekçesiyle verilen beraat hükmünde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin suçun sübuta erdiğine yönelik temyiz itirazlarının reddiyle hükmün ONANMASINA, 19/02/2020 tarihinde oybirliğiyle karar verildi.
