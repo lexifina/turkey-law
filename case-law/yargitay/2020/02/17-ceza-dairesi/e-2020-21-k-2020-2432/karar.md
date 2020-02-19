@@ -1,0 +1,8 @@
+17. Ceza Dairesi 2020/21 E. , 2020/2432 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜMLER : Hüküm kurulmasına yer olmadığı
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+Dairemizin 03.04.2019 tarih, 2019/2766 Esas ve 2019/4639 Karar sayılı ilamı ile sanık hakkında hırsızlık suçundan kurulan hükmün onanmasına, konut dokunulmazlığının ihlali ve mala zarar verme suçundan verilen hükümlerin ise sanık hakkında “Konut dokunulmazlığının ihlali ve mala zarar verme suçlarından 5271 sayılı CMK'nun 170. maddesine uygun olarak açılmış bir dava bulunmadığı gibi ek iddianame de düzenlenmediğinin anlaşılması karşısında; hükmün konusunun iddianamede gösterilen eylemle sınırlı olduğu gözetilmeden, ek savunma ile yazılı biçimde konut dokunulmazlığının ihlali ve mala zarar verme suçlarından da hüküm kurulması suretiyle 5271 sayılı CMK’nun 225/1. maddesine aykırı davranılması nedeniyle bozulmasına karar verildiği, bozma ilamı üzerine Akçaabat 1. Asliye Ceza Mahkemesinin 2019/311 Esas sayılı dosyasında tensiben konut dokunulmazlığının ihlali ve mala zarar verme suçlarından hüküm kurulmasına yer olmadığına karar verildiği anlaşılmakla, mahkemece verilen 24.05.2019 tarihli kararın 5271 sayılı CMK'nun 223/1. maddesi uyarınca hüküm niteliğinde olmadığı ve ortada temyiz incelemesine konu bir hüküm bulunmadığından, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 19.02.2020 tarihinde oy birliğiyle karar verildi.
