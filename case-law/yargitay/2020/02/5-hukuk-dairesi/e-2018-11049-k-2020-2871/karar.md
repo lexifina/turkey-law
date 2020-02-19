@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2018/11049 E. , 2020/2871 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+Vek.Av. ...
+2-... Vek.Av. ...
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesince HMK’nun 356. maddesi uyarınca duruşma yapılarak ilk derece mahkemesinin kararı kaldırılmak suretiyle yeniden hüküm kurulmasına ilişkin yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacı idare ve davalı ... vekillerince verilen dilekçeler ile istenilmiş; davalı ... vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 18/02/2020 günü usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediklerinden taraf vekillerinin yokluklarında incelemenin evrak üzerinden yapılmasına karar verilerek, dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare ve davalı ... vekillerince yapılan istinaf başvurunun kabulü ile Ankara Bölge Adliye Mahkemesi 14. Hukuk Dairesince HMK’nun 356. maddesi uyarınca duruşma yapılarak ilk derece mahkemesinin kararı kaldırılmak suretiyle yeniden esas hakkında hüküm kurulmuş, bu karar davacı idare ve davalı ... vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; ilk derece mahkemesince verilen karara karşı davalı vekilinin istinaf başvurusunun kabulü ile Eskişehir 1. Asliye Hukuk Mahkemesinin 2016/416-2017/268 E/K. sayılı kaldırılıp duruşma yapılarak, arsa niteliğindeki ... ili, ... İlçesi,... Mahallesi parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesinde, tapu kaydındaki önceki irtifak nedeniyle oluşacak değer düşüklüğü oranı yeniden belirlenmek suretiyle kamulaştırma bedelinin yeniden hesaplanmasında ve fark bedelin 7139 sayılı yasa uyarınca üçer aylık vadeli hesapta nemalandırılarak, Avrupa İnsan Hakları Mahkemesinin 12055/17 numaralı başvuru sonucu verilen 23/10/2018 tarihli kararı ve Anayasa Mahkemesinin 2016/9364 numaralı başvuru sonucu verilen 09.05.2019 tarihli kararı dikkate alınarak ilk derece mahkemesince davacı idare lehine hükmedilen vekalet ücretine ilişkin bent kaldırılmak suretiyle yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı idare ve davalılardan ... vekillerinin temyiz itirazları yerinde olmadığından hükmün ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 19/02/2020 gününde oybirliğiyle karar verildi.
