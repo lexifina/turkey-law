@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2016/6664 E. , 2020/1106 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetvelindeki sıraya itiraz davasının bozma ilamına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik verilen hükmün süresi içinde şikayet olunan vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Şikayetçi vekili, Akhisar 2. İcra Müdürlüğü'nün 2014/2501 Esas sayılı takip dosyasından tanzim edilen 25.03.2015 tarihli sıra cetvelinde rüçhanlı olan şikayetçi alacağına ilk sırada yer verilmemesinin ve şikayet olunana ödenecek bedelin tespiti bakımından Adalet Bakanlığına Ait Depo ve Garajlarda Muhafaza Edilen Mahcuz Mallar İçin Alınacak Ücret Tarifesi Hakkında Tebliğin 4. maddesinin dikkate alınmamasının usul ve yasaya aykırı olduğunu ileri sürerek, sıra cetvelinin iptaline karar verilmesini talep ve şikayet etmiştir.
+Şikayet olunan vekili, şikayetin reddini istemiştir.
+Mahkemece iddia, savunma ve tüm dosya kapsamına göre, şikayetçi alacağının motorlu taşıtlar vergisinden kaynaklandığı ve rehinli alacaklardan önce rüçhanlı olarak sıra cetveline kaydı gerektiği belirtilerek, şikayetin kabulü ile sıra cetvelinin iptaline karar verilmiştir.
+Kararı, şikayet olunan vekili temyiz etmiştir.
+1-İtiraz, alacağın esas ve miktarına yönelik ise dava yoluyla genel mahkemede (İİK m.142/1), yalnız sıraya ilişkin ise icra mahkemesinde (İİK m.142/son) ileri sürülmelidir. Somut olayda uyuşmazlık, bedeli paylaşıma konu aracın muhafaza ücretinin MTV'den önce ödenip ödenmeyeceği ve yediemin ücretinin miktarına ilişkindir. Motorlu Taşıtlar Vergisinin muhafaza masraflarından önce ödenip ödenmeyeceği hususu icra mahkemesinde şikayet yoluyla çözülebilir ise de, yediemin ücretinin miktarı yani yediemine ödenen ücretin sıra cetveline ödenen kadar olup olmadığı genel mahkemelerde yapılacak yargılama sırasında çözümlenebilir. Dairemizin yerleşik içtihatlarına göre de, muhafaza masraflarının tespitinde yedieminin kendi tarifesi değil Adalet Bakanlığınca belirlenen tarifenin uygulanacağına ilişkin bu belirleme genel mahkemelere aittir. Bu nedenle mahkemece asliye hukuk mahkemesinin görevli olduğundan bahisle, göreve ilişkin dava şartı noksanlığı nedeniyle şikayetin usulden reddine karar verilmesi gerekirken yazılı gerekçe ile hüküm kurulması bozmayı gerektirmiştir.
+2) Bozma nedenine göre, şikayet olunan vekilinin temyiz itirazlarının şimdilik incelenmesine gerek görülmemiştir
+SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, hükmün re'sen BOZULMASINA, (2) numaralı bentte açıklanan nedenlerle, bozma nedenine göre şikayet olunan vekilinin temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan temyiz harcının talep halinde temyiz edene iadesine, karar düzeltme yolu kapalı olmak üzere, 19.02.2020 tarihinde oy birliğiyle karar verildi.
