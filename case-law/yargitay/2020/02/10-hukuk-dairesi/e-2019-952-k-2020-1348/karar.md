@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2019/952 E. , 2020/1348 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+
+Dava, tarım Bağ- Kur sigortalılığın tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalı vekili tarafından istinaf yoluna başvurulması üzerine, İzmir Bölge Adliye Mahkemesi 10. Hukuk Dairesince istinaf başvurusunun kabulü ile davanın kısmen kabulüne karar verilmiştir.
+İzmir Bölge Adliye Mahkemesi 10. Hukuk Dairesince verilen kararın, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+İzmir Bölge Adliye Mahkemesi'nin 03.12.2018 tarihli kararında; "Davanın kısmen kabulüne, davacının çekişmesiz sigortalılık süresine ek olarak 01.01.1997 - 31.12.1997 tarihleri arası dönemde 2926 sayılı yasa kapsamında zorunlu Bağ - Kur sigortalısı olduğunun tespitine; 29.07.2011 tarihi ve sonrasında 6111 sayılı Yasa kapsamında yapılan prim ödemelerinin zorunlu sigortalılık süresini karşılayan tutarı aşan kısmının, 18.11.2011 tarihi sonrası dönem yönünden davacı adına isteğe bağlı sigortalılık süresi olarak değerlendirilmesine, fazlaya ilişkin istemin reddine, " şeklinde hüküm tesis edildiğinin anlaşılması karşısında; ilgili kararda bahsi geçen prim ödemelerinin Kurumca kabul edilen sürelere ilişkin olup olmadığı; şayet bu ödemeler fazla ödeme ise ilişkin olduğu tarih ve miktarları gözetilerek, ileriye doğru hizmet verildiğinde davacının hangi dönemlere ilişkin olarak isteğe bağlı sigortalı sayılacağı hususlarının Kurumdan sorulup, dayanağı belgeler istenilerek gelen belgelerin dosyaya eklenmesi için, dosyanın GERİ ÇEVRİLMESİNE, 19.02.2020 gününde oybirliğiyle karar verildi.
