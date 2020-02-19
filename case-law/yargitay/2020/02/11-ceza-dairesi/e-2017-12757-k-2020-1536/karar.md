@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2017/12757 E. , 2020/1536 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri gizleme
+HÜKÜM : Mahkumiyet
+
+Defter ve belgeleri gizleme suçunda suç tarihinin, sanığa ibraz için verilen 15 günlük sürenin bitimini izleyen tarih olduğu cihetle; sanığa 20.03.2013 tarihinde tebligat yapıldığı gözetildiğinde 05.04.2013 olan suç tarihinin karar başlığında 04.04.2013 olarak yanlış yazılması isabetsizliğinin mahallinde düzeltilmesi ve 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkeme’nin oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanığın diğer temyiz talepleri yerinde görülmemiştir, ancak;
+1-Yargılama gideri olarak hesaplanan miktarın CMK'nin 324/4. maddesine 6352 sayılı Kanun’un 100. maddesiyle eklenen değişiklik doğrultusunda terkin edilecek miktarın altında kalması nedeniyle hazine yerine sanığa yükletilmesi,
+2-Katılan idare lehine asgari ücret tarifesi uyarınca maktu vekalet ücreti tayin edilmesi gerekirken, dilekçe yazım ücreti takdir olunması,
+Yasaya aykırı, sanık ve katılan vekilinin temyiz talepleri bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu aykırılıkların aynı Kanun’un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün 7. bendinin çıkarılarak yerine ”Katılan ...’nın kendisini vekil ile temsil ettirdiği anlaşıldığından hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 1.500,00 TL vekalet ücretinin sanıktan alınarak katılan ...’na verilmesine” yazılması ve hükmün 8. bendinden “sanıktan tahsiline” ibaresinin çıkarılarak, yerine, “Hüküm tarihi itibarıyla 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutardan daha az olması nedeniyle 5271 sayılı CMK'nin 324/4. maddesi gereğince hazineye yükletilmesine" ibaresinin yazılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 19.02.2020 tarihinde oy birliği ile karar verildi.
