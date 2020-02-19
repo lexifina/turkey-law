@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2018/4186 E. , 2020/1742 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Eskişehir 3. Asliye Hukuk Mahkemesi'nce verilen 21/05/2009 gün ve 2007/361 - 2009/161 sayılı kararı bozan Daire'nin 24/05/2018 gün ve 2016/12574 - 2018/3933 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin İstanbul Ticaret Odasında kayıtlı bir şirket olduğunu, müvekkilinin unvanının vurgulayıcı kök kelimesinin BEYAZ olup, bu kelime bakımından davalı şirket ile ayniyet bulunduğunu, inşaat işleri ile uğraşan müvekkili şirketin 1983 yılında kurulduğunu, davalının ise 25/06/2002 tarihinde TPMK’den bu ibareyi marka olarak aldığını, bu durumun karışıklığa yol açtığı gibi iş kaybına da neden olduğunu, davalı şirketin "BEYAZ" kelimesini ticaret unvanında haksız kullanması sebebiyle haksız rekabet oluşturduğunu ileri sürerek bu durumun önlenmesini, kelimenin unvanından ve kullandığı tüm materyallerden silinmesini, davalının ticaret unvanının kullanımı ve devrinin durdurulmasını, haksız rekabetin tespitini, tescilli markadaki "BEYAZ" ibaresinin çıkartılmasını ve bu unvanın ticaret sicil kaydının terkinini talep ve dava etmiştir.
+Davalı davanın reddini savunmuştur.
+Mahkemece iddia, savunma ve tüm dosya kapsamına göre davanın reddine dair verilen karar davacı vekilinin temyizi üzerine Dairemizce bozulmuştur.
+Bu kez davalı vekili karar düzeltme talebinde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 38,50 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 477,45 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, 19/02/2020 tarihinde oybirliğiyle karar verildi.
