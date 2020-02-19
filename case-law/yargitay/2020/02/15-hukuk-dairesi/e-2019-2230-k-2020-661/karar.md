@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/2230 E. , 2020/661 K.
+
+"İçtihat Metni"Davacı ... Ltd. Şti. ile davalılar 1-... Mirasçıları a-... b-... c-... d-... e-... f-... 2-... 3-... 4-... 5-..., birleşen 2011/268 Esas sayılı davada davacılar 1-... 2-... 3-... 4-... ile davalı ... Ltd. Şti. arasındaki davadan dolayı ... 1. Asliye Ticaret Mahkemesince verilen 23.01.2018 gün ve 2017/111 E.-2018/79 K. sayılı hükmü düzelterek onayan Dairemizin 08.04.2019 gün ve 2019/863 E.-2019/1563 K. sayılı ilamı aleyhinde davalı-birleşen dosya davacıları vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezası ile bakiye 20,80 TL red harcının karar düzeltme isteyen davalı-birleşen dosya davacılarına yükletilmesine, 19.02.2020 gününde oybirliğiyle karar verildi.
