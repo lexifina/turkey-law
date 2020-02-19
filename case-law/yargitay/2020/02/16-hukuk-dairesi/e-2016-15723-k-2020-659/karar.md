@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/15723 E. , 2020/659 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Yargıtay bozma ilamında özetle; "yapılan araştırma, inceleme ve uygulamanın karar vermek için yeterli bulunmadığı belirtilerek; taşınmazlar başında yapılacak keşif sırasında yerel bilirkişiler ve taraf tanıklarından, kadastro tespit gününe kadar taşınmazlarda kimin, hangi tarihten itibaren ne şekilde ve hangi sıfatla zilyet olduğu, çekişmeli taşınmazların taksim sonucunda kime düştüğü, davacı tarafından taşınmazda sürdürülen zilyetliğin kendi adına mı yoksa davalıya izafeten mi olduğu, hangi sebeple davacının zilyetliğinin bulunduğunun maddi olaylara dayalı olarak sorulmak suretiyle kesin olarak belirlenmesi, zilyetlik durumunun kuşkuya yer bırakmayacak şekilde aydınlatılması, bundan sonra tüm deliller birlikte değerlendirilerek sonucuna göre karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, çekişmeli ...,...,... parsel sayılı taşınmazların davalı adına olan tapu kayıtlarının iptali ile, davacı adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 19.02.2020 gününde oybirliği ile karar verildi.
