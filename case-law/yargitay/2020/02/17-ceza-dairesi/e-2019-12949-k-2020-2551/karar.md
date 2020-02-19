@@ -1,0 +1,14 @@
+17. Ceza Dairesi 2019/12949 E. , 2020/2551 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+1-Sanık hakkında hırsızlık ve mala zarar verme suçlarından kurulan hükümlerin temyiz incelemesinde:
+Sanık hakkında mala zarar verme suçu yönünden hüküm kurulurken TCK’nun 50/2. bendi hükmü gözetilmeksizin seçenek yaptırımlar arasından tercih edilen hapis cezasının adli para cezasına çevrilmesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ...’in temyiz nedeni yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+2-Sanık hakkında konut dokunulmazlığının ihlali suçu yönünden kurulan hükmün temyiz incelemesinde:
+Dosya kapsamına göre, diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Sanık hakkında konut dokunulmazlığının ihlali suçundan verilen hapis cezası hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilirken, 5271 sayılı CMK'nun 231. maddesinde sayılan nesnel ve özel koşulların değerlendirilip buna göre ilişkin gerekçelerin gösterilmesi gerektiği, sanığın adli sicil kaydında daha önce kasıtlı suçtan mahkumiyetinin bulunmadığı, dolayısıyla hükmün açıklanmasının geri bırakılmasına karar verebilmek için aranan 5271 sayılı CMK'nun 231/6-a maddesinde gösterilen ''Kasıtlı suçtan mahkum olmama'' nesnel koşulunun bulunduğu, konut dokunulmazlığının ihlali suçunun niteliği itibarıyla zarar doğuran suçlardan olmadığı bu sebeple hükmün açıklanmasının geri bırakılmasına ilişkin nesnel koşullardan bir diğeri olan mağdurun maddi zararının olmadığı da gözetilerek, sanık hakkında 5271 sayılı CMK'nun 231. maddesinin 6. fıkrasının (b) bendinde belirtilen, ''Sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması'' öznel koşulunun da tartışılmadan, sanık hakkında " Sanık hakkında sabıkalı oluşu daha önce hakkında hükmün açıklanmasının geri bırakılması kararlarının verilmiş oluşu dikkate alınarak taktiren sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına '' biçimindeki yasal ve dosya içeriğine uygun olmayan gerekçe ile konut dokunulmazlığının ihlali suçundan hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanık ...’in temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle, tebliğnameye aykırı olarak BOZULMASINA, 19.02.2020 tarihinde oy birliğiyle karar verildi.
