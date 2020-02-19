@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2019/18498 E. , 2020/3374 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1)Sanığın üzerine atılı suça ilişkin, 5237 sayılı TCK'nin 86/1, 86/3-e ve 87/2-b-son maddelerinde öngörülen hapis cezasının alt sınırının 8 yıl olduğu nazara alınarak, 5271 sayılı CMK'nin 150/3. maddesi uyarınca sanığa istemi aranmaksızın zorunlu bir müdafii atanması, savunmasının müdafii huzurunda alınması ve yine müdafiin hazır olduğu duruşmada karar verilmesi gerektiği gözetilmeden, müdafii yokluğunda savunması alınarak karar verilmesi suretiyle, Avrupa İnsan Hakları Mahkemesinin (Colozza et Rubinat/İtalya, 12.02.1985 A. 89, Is-30; Campbell ve Fell/Birleşik Krallık, A.80 28.06.1984) kararlarında belirtildiği üzere, Avrupa İnsan Hakları Sözleşmesinin “Adil yargılanma hakkı” başlıklı 6. maddesine, Türkiye Cumhuriyeti Anayasası'nın “Hak arama hürriyeti” başlıklı 36. maddesine ve 5271 sayılı CMK’nin 150/3-2. ve 188/1. maddelerine muhalefet edilerek sanığın savunma hakkının kısıtlanması,
+Kabule göre de;
+2)Yargıtay Ceza Genel Kurulunun 25.04.2017 gün, 2015/1167 Esas - 2017/247 sayılı kararında da belirtildiği üzere, sanığa ek savunma hakkı tanınmadan, iddianamede gösterilmeyen 5237 sayılı TCK'nin 87/2-son maddesinin uygulanması suretiyle, Avrupa İnsan Hakları Mahkemesinin (Pelissier ve Sassi/Fransa, No: 25444/94, P. 67, Sadak ve diğerleri/Türkiye No: 29900/96, 29901/96, 29902/96, 29903/96, 17.07.2001) kararlarında belirtildiği üzere, Avrupa İnsan Hakları Sözleşmesinin “Adil yargılanma hakkı” başlıklı 6. maddesine, Türkiye Cumhuriyeti Anayasası'nın “Hak arama hürriyeti” başlıklı 36. maddesine ve CMK'nin 226. maddesine aykırı davranılması,
+3)Sanık hakkında hüküm kurulurken, 5237 sayılı TCK'nin 86/1, 86/3-e maddeleri gereğince belirlenen "3 yıl" hapis cezasının, TCK'nin 87/2-b maddesi gereğince iki kat artırıldığında, "9 yıl" yerine "6 yıl" hapis cezasına hükmedilmesi, yine bu miktar üzerinden TCK'nin 29. maddesi gereğince (1/4) oranında indirim yapıldığında, sonuç cezanın "6 yıl 9 ay" yerine "6 yıl" olarak hatalı hesaplanması suretiyle eksik ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, ceza miktarı açısından CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınmasına, 19.02.2020 gününde oy birliğiyle karar verildi.
