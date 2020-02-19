@@ -1,0 +1,14 @@
+19. Ceza Dairesi 2019/33047 E. , 2020/1634 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5809 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Beraat
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre, dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanıkların 5809 sayılı Kanun'un 56/4. maddesi kapsamında "...işletmeci veya adına iş yapan temsilcisi..." sıfatıyla, yine aynı maddede geçen "...Abonelik tesisi veya işlemi yapma, gerçeğe aykırı evrak düzenleme, değişiklik yapma ve bu evrakları kullanma..." seçimlik fiillerini işlediğinin ve sahte abonelik tesisi gerçekleştirdiklerinin iddia edildiği kamu davasında, suçun sübutu bakımından, sanıkların adı geçen sözleşmeyi mutlaka kendi el yazılarıyla düzenleyip imzalamaları şartı aranmadığı, adı geçen evrakta, değişiklik yapmak veya gerçek dışı hazırlanan evrakı kullanmak fiillerinden her hangi birini gerçekleştirmeleri, abonelik sözleşmesi hazırlamak dışında herhangi bir abonelik tesisi veya işlemi yapmaları veya yaptırmaları halinde de suçun maddi unsurlarının oluştuğu kabul edilebilecektir.
+Yapılan açıklamalar ışığında; maddi gerçeğin kuşkuya yer vermeyecek biçimde belirlenebilmesi için katılanın açık ve anlaşılabilir fotoğraflarının bulunduğu belgeler getirtilerek abonelik sözleşmesi ekinde yer alan kimlikteki fotoğrafın katılana ait olup olmadığı araştırılıp mahkeme huzurunda hazır edilecek katılan ile fotoğrafların karşılaştırması da yapılarak sanıkların abonelik sözleşmeleri düzenlenirken sahte kimlik belgesi ile yanıltılıp yanıltılmadığı tespit edildikten sonra, yanıltılmadıklarının anlaşılması halinde sanıkların sözleşmenin düzenlendiği bayii olan EN Telekomünikasyon ünvanlı iş yerinin yetkilisi ve temsilcisi olduklarını kabul etmeleri, abonelik sözleşmesi ve ekleri üzerinde bayii kaşesinin bulunması da göz önünde bulundurularak mahkumiyetlerine karar verilmesi gerekirken yazılı şekilde beraatlerine karar verilmesi,
+Kabule göre;
+Suçtan zarar gören ...'na kovuşturma evresinde duruşmalardan haberdar edilme ve kovuşturmanın her aşamasında kamu davasına katılma hakkı bulunması karşısında, anılan kuruma duruşma gününü bildirir davetiye çıkartılmadan yargılamaya devam edilerek hüküm kurulmak suretiyle, CMK'nın 234. maddesinin 1. fıkrasının (b) bendine aykırı davranılması,
+Kanuna aykırı ve katılan ile suçtan zarar gören vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye uygun olarak, HÜKÜMLERİN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 19/02/2020 tarihinde oy birliği ile karar verildi.
