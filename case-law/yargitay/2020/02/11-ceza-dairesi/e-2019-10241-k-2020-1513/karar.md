@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2019/10241 E. , 2020/1513 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+5237 sayılı TCK’nin 53. maddesine ilişkin uygulamada Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanığın yerinde görülmeyen diğer temyiz nedenlerinin reddine, ancak;
+Sanığın üzerinde kendisine ait fotoğraf bulunan, kimlik bilgilerine göre düzenlenmiş nüfus cüzdanı talep belgesi ile 25/01/2008 tarihinde Nüfus Müdürlüğü'ne müracaat ederek suça konu sahte nüfus cüzdanını çıkarttırması ve 02/01/2009 suç tarihinde üzerinde suça konu nüfus cüzdanı olduğu halde kolluk güçlerince yakalanması şeklinde gerçekleşen olayda, suça konu nüfus cüzdanı talep belgesi ve nüfus cüzdanının 5237 sayılı Kanun'un 204/3. Madde ve fıkrası kapsamında kanun hükmü gereği sahteliği sabit oluncaya kadar geçerli belgelerden olmadığı gözetilmeden, sanık hakkında anılan fıkra uyarınca cezada artırım yapılması suretiyle fazla ceza tayini,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından 5237 sayılı TCK'nin 204/3. maddesinin uygulandığı ikinci bölüm tamamen ve TCK'nin 43. maddesinin uygulanmasıyla ilgili bölümünde yer alan "3 Yıl 9 Ay" ibaresi çıkarılarak yerine "2 Yıl 6 Ay" ibaresi yazılması ve yine hüküm fıkrasından TCK'nin 62. maddesinin uygulamasıyla ilgili bölümünde yer alan "3 Yıl 1 Ay 15 gün" ibaresi çıkarılarak yerine "2 Yıl 1 Ay" ibaresi yazılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 19.02.2020 tarihinde oy birliği ile karar verildi.
