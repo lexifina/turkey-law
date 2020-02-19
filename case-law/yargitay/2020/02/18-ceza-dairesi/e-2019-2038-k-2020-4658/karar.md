@@ -1,0 +1,11 @@
+18. Ceza Dairesi 2019/2038 E. , 2020/4658 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İmar kirliliğine neden olma
+HÜKÜMLER : Beraat
+KARAR
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi, kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanıkların taşınmazı 2010 yılında satın aldıktan sonra çatı katında tadilat yaptıkları yönündeki savunmaları ile bilirkişi raporlarında bilimsel yeterlilikten uzak değerlendirmelerde bulunulması nedeniyle yeterli araştırma yapılmadan hüküm kurulduğunun anlaşılması karşısında, suça konu dairenin tapu kayıtları getirtilip taşınmazın sanıklarca hangi tarihte satın alındığının belirlenmesi, binaya dair yapı ruhsatı ile iskan belgesinin temin edilmesi, tasdikli projesinin ilgili belediyeden getirtilmesi, taşınmazın bulunduğu yere dair suç tarihi ve öncesini kapsar bir şekilde yıllara göre güncellenmiş hava fotoğraflarının belediye veya diğer ilgili kuruluşlardan temin edilmesi, çatı katındaki imalatların yapım tarihine dair kolluk araştırması yapılması, bina sakinleri ile komşuları kamu tanığı olarak dinlenerek çatı katındaki imalatın yapım tarihi ile kim veya kimler tarafından yapıldığı konusunda görgülerinin sorulmasından sonra yapı hakkında eskime, yıpranma, kabarma, dökülme ve korozyon durumları gibi yıpranma oranını içeren teknik verilere göre bilirkişiden ek rapor alınarak, suça konu imalat ile binanın yapım tarihlerinin kesin olarak tespit ettirilmesi, bu incelemeler neticesinde çatı katındaki imalatların bina niteliğinde olduğunun ve sanıklar tarafından yapıldığının anlaşılması halindeyse, hükümden sonra 18/05/2018 tarih ve 30425 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7143 sayılı Kanun'un 16. maddesi ile 3194 sayılı İmar Kanunu’na eklenen geçici 16. maddesi uyarınca sanığın hukuki durumunun belirlenmesi, gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş ve katılan ... vekilinin temyiz nedenleri yerinde görüldüğünden, tebliğnameye aykırı olarak, HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 19/02/2020 tarihinde oy birliğiyle karar verildi.
