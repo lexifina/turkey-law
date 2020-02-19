@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2019/6228 E. , 2020/1736 K.
+
+"İçtihat Metni"
+İNCELENEN KARARIN;
+Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62, 50/1-a, 52/2-4, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Olay günü saat 22:00 sıralarında sanığın sevk ve idaresindeki kamyoneti ile yerleşim yeri içerisinde iki yönlü asfalt kaplama yol üzerinde seyri sırasında olay mahalline geldiğinde önünde seyir halinde bulunan aracı sollamaya geçtiği sırada karşı istikametten gelmekte olan ...’un sevk ve idaresindeki motosiklete çarpması neticesinde ...’un hayati tehlike geçirecek ve 6. derece kemik kırığı oluşacak şekilde, arkasında yolcu olarak bulunan...’ın basit tıbbi müdahale ile giderilebilir şekilde yaralanmalarına asli kusurlu olarak sebebiyet verdiği olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık sair nedenlere ilişkin temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmedilen uzun süreli hapis cezasının adli para cezasına çevrilmesine karar verilirken uygulanan Kanun maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine ve adli para cezasının belirlenmesine esas alınan tam gün sayısının gösterilmemesi suretiyle TCK'nın 52/3. maddesine aykırı hareket edilmesi;
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün adli para cezasına çevirmeye ilişkin (4.) paragrafının hükümden çıkarılması ve yerine “Sanığın kişilik ve sosyal özellikleri nazara alınarak, sanığa verilen hapis cezasının TCK'nın 50/4 maddesi delaletiyle 50/1-a maddesi gereğince adli para cezasına çevrilmesine, sanığa verilen adli para cezasının TCK'nın 52/3 maddesi gereğince 760 tam gün karşılığı adli para cezası olarak belirlenmesine, TCK'nın 52/2. maddesi gereğince sanığın ekonomik ve şahsi halleri gözönünde bulundurularak bir gün karşılığı adli para cezasının takdiren 20 TL olarak hesabıyla 15.200 TL adli para cezası ile cezalandırılmasına“ ibarelerinin eklenmesine ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 19.02.2020 tarihinde oybirliğiyle karar verildi.
