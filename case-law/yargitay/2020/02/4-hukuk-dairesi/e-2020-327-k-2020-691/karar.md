@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2020/327 E. , 2020/691 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... ve ... vekili Avukat ... tarafından, davalılar ...ve ... aleyhine 17/03/2010 gününde verilen dilekçe ile trafik kazasına bağlı ölüm ve yaralama nedeniyle manevi tazminat istenmesi üzerine mahkemece bozmaya uyularak yapılan yargılama sonunda; davalılardan ...yönünden talebin reddine; diğer davalılar yönünden istemin kısmen kabulüne dair verilen 06/09/2017 günlü kararın Yargıtayda duruşmalı olarak incelenmesi dahili davalı Denizbank AŞ vekili tarafından istenilmekle, daha önceden belirlenen 18/02/2020 duruşma günü için yapılan tebligat üzerine taraflardan kimsenin gelmediği görüldü, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosyanın görüşülmesine geçildi. Tetkik hâkimi tarafından hazırlanan rapor ile dosya içerisindeki kâğıtlar incelenerek gereği düşünüldü.
+Mahkeme gerekçeli karar başlığında, dava tarihinin 17/03/2010 olarak yazılması gerekirken, 01/08/2016 tarihi olarak yazılması mahallinde düzeltilebilir maddi hata olarak görülmekle bozma sebebi yapılmamıştır.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 19/02/2020 gününde oy birliğiyle karar verildi.
