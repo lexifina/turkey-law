@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/10901 E. , 2020/1761 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Hükmün düzeltilerek istinaf başvurusunun esastan reddi
+
+... Bölge Adliye Mahkemesi 10. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda,... Asliye Ceza Mahkemesinin 15/05/2018 tarih 2017/150 esas, 2018/285 sayılı kararı ile 2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin kurulan hükmün düzeltilerek istinaf talebinin esastan reddine dair verilen karar, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü, 2863 sayılı Kanunun 6. maddesi kapsamında kalan alanda, sanığın, temyiz dışı sanıklar ile birlikte, define bulmak amacıyla kazı yapmak üzere, kazıya yarar aletler ile giderek, üzerinde kabartma şeklinde ev figürü bulunan kayalığı hilti ile defalarca delmek ve balyoz ile kaya parçasını kırmak suretiyle üzerine atılı suçu işlediği sabit olan dosya kapsamında;
+Yapılan yargılamaya, toplanıp yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, bir nedene dayanmayan temyiz itirazlarının reddiyle, usul ve yasaya uygun... Bölge Adliye Mahkemesi 10. Ceza Dairesinin 04/04/2019 tarih, 2018/3101 esas, 2019/930 karar sayılı hükmün düzeltilerek istinaf başvurusunun esastan reddine ilişkin karara karşı yapılan temyiz isteminin isteme uygun olarak CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE; 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 8. Maddesi ile değişik 304/1. maddesi uyarınca, dosyanın gereği için... Asliye Ceza Mahkemesine; kararın bir örneğinin de... Bölge Adliye Mahkemesi 10. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE; 19/02/2020 tarihinde oy birliği ile karar verildi.
