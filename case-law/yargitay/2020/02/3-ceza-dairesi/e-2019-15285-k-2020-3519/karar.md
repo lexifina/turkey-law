@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2019/15285 E. , 2020/3519 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜMLER : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1)Sanığın, müşteki ... ...'nı kasten yaralama suçundan verilen mahkumiyet hükmüne yönelik temyiz sebeplerinin incelenmesinde;
+Hükmolunan adli para cezasının tür ve miktarı 14.04.2011 tarihinde yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Kanun'un 26. maddesiyle 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkındaki Kanun'a eklenen geçici 2. maddesi uyarınca kesin nitelikte bulunduğundan, sanığın temyiz isteminin 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi uyarınca REDDİNE,
+2)Sanığın, müşteki ... ...'i kasten yaralama suçundan verilen mahkumiyet hükmüne yönelik temyiz sebeplerinin incelenmesinde;
+Sanığa yüklenen suçun öngördüğü cezanın, TCK'nin 86/1, 87/1-d-son. maddeleri uyarınca 5 yıl hapis cezasından az olduğu anlaşılmakla, esas mahkemesince dinlenmesi gerekmediğinden tebliğnamenin (1) numaralı bozma düşüncesine iştirak edilmemiştir.
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+a)Yargıtay Ceza Genel Kurulunun 25.04.2017 gün, 2015/1167 Esas ve 2017/247 sayılı Kararında belirtildiği üzere, sanığa ek savunma hakkı tanınmadan, iddianamede gösterilmeyen 5237 sayılı TCK'nin 87/1-son maddesinin uygulanması suretiyle, Avrupa İnsan Hakları Mahkemesinin (Pelissier ve Sassi/Fransa, No: ..., P. 67, ... ve diğerleri/Türkiye No: 29900/96, 29901/96, 29902/96, 29903/96, 17.07.2001) sayılı kararları ile, Avrupa İnsan Hakları Sözleşmesinin “Adil yargılanma hakkı” başlıklı 6. maddesine, Türkiye Cumhuriyeti Anayasası'nın “Hak arama hürriyeti” başlıklı 36. maddesine ve yine 5271 sayılı CMK’nin 226. maddesine muhalefet edilerek sanığın savunma hakkının kısıtlanması,
+b)Sanığın, müştekiyi, hem hayati tehlike oluşturacak hem de orta (2.) derecede kemik kırığına neden olacak şekilde yaraladığı olayda, birden fazla nitelikli halin birleşmesi halinde sanığa verilecek cezanın TCK'nin 87. maddesinden ancak bir kez arttırılabileceği, bu durumun TCK'nin 3. maddesindeki orantılılık ilkesi ve TCK'nin 61. maddesi dikkate alınarak temel cezanın belirlenmesinde alt sınırdan uzaklaşma nedeni yapılması gerektiğinin gözetilmemesi,
+c)Sanık hakkında yalnızca daha ağır neticesi olan hayati tehlike oluşacak şekilde yaralama nedeniyle aynı kanunun 86/1, 87/1-d, 87/1-son maddeleri uyarınca uygulama yapılması gerekli ve yeterli iken, kemik kırığının da meydana geldiğinden bahisle ayrıca TCK'nin 87/3. maddesi gereğince arttırım yapılması suretiyle fazla ceza tayini,
+d)Haksız tahrik oluşturan eylemin müştekinin sanığa hakaret edip sopayla vurarak basit tıbbi müdahale ile giderilebilecek şekilde yaralamasından ibaret olmasına göre, TCK'nin 3. maddesi uyarınca orantılılık ilkesi de gözetilerek cezadan TCK'nin 29. maddesi gereğince makul oranda indirime gidilmesi gerekirken, (3/4) oranında uygulama yapılmak suretiyle eksik ceza tayini,
+e)Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas- 2015/85 Karar sayılı iptal kararı da gözetilerek, 5237 sayılı TCK'nin 53/1. maddesinde belirtilen hak yoksunluklarına karar verilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, CMUK'un 326/son maddesi gereğince ceza miktarı açısından sanığın kazanılmış hakkının dikkate alınmasına, 20.02.2020 gününde oy birliğiyle karar verildi.
