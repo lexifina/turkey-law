@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2018/5048 E. , 2020/2507 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, Basit tehdit
+HÜKÜM : 1-Sanık hakkında katılan ...'a yönelik eylemi nedeniyle dolandırıcılık suçundan, TCK'nın 157/1, 62/1,52/2, 53 ve 58 maddeleri uyarınca mahkumiyet
+2-Sanık hakkında katılan ...'a yönelik eylemi nedeniyle, basit tehdit suçundan, TCK'nın 106/1-2.cümle, 62/1, 52/2, 53 ve 58 maddeleri uyarınca mahkumiyet
+
+Dolandırıcılık ve basit tehdit suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığa atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK’nın 253. ve 254. madde fıkraları gereğince uzlaşma kapsamında olması, TCK'nın 106/1-ikinci cümlesinde düzenlenen ve daha önce uzlaşmaya tabi olan tehdit suçu bakımından ise, yeni düzenlemeye göre uzlaştırma işlemleri nedeniyle, dosyanın uzlaşma bürosuna tevdii edildiği; ancak uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Sanığın, olay tarihinde katılan ...'un işyerinin önünde kendisini yere attığı, katılan ...'un sanığa yardım etmek amacıyla sanığın yanına gittiği, burada sanığın katılan ...'a sara hastası olduğunu, parası olmadığı için ilaç alamadığını söylediği, katılan ...'un sanığın bu durumuna acıyarak kredi kartını dosyanın tanığı ...'a vererek ilaçları alması için gönderdiği ve temin ettiği ilaçları sanığa verdiği, ilaçları alan sanığın eczaneye geri dönerek burada ilaçları iade ederek parasını istediği, eczane sahibinin "ilaçların parasını sen vermedin, parayı veren kişiyi getir, ona vereyim" demesi üzerine eczane sahibi olan katılan ...'a hitaben "bana ilacımın parasını verin, yoksa ben almasını bilirim" diyerek sair bir kötülük edeceğinden bahisle tehdit ettiği, bu surette sanığın dolandırıcılık ve basit tehdit suçlarını işlediği iddia olunan somut olayda,
+Sanığın suçtan kurtulmaya yönelik soyut savunmaları, katılan beyanları, tanık anlatımları ve dosya kapsamından; sanığın üzerine atılı suçlardan mahkumiyetine ilişkin mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın suçun sübutuna yönelik temyiz itirazlarının reddiyle, hükmün ONANMASINA, 20/02/2020 tarihinde oybirliğiyle karar verildi.
