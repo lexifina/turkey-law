@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2019/4815 E. , 2020/1841 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Karar Tarihi : 24/03/2016
+Suç : Taksirle yaralama
+Hüküm : 5271 sayılı CMK'nın 231/11. maddesi uyarınca hükmün
+açıklanması ile; TCK'nın 89/4. maddesine göre mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taksirle yaralama suçundan sanık hakkında yapılan yargılama sonucunda, TCK'nın 89/4. maddesi gereğince 2 yıl hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tabi tutulmasına dair...5. Asliye Ceza Mahkemesinin 21.01.2009 tarihli ve 2009/936-2011/232 sayılı kararının 14.09.2011 tarihinde kesinleşmesine müteakip, sanığın denetim süresi içinde 18.08.2013 tarihinde TCK'nın 179/3-2. maddesinde tanımlanan trafik güvenliğini tehlikeye sokma suçunu işlediği ve...74. Asliye Ceza Mahkemesinin 27.02.2014 tarih ve 2013/235-2014/1183 sayılı kararı ile sanığın bu suçtan mahkumiyetine karar verildiği, hükmün 09.06.2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün açıklanmasına dair kararı kapsayan dosya incelendi.
+Olay günü saat 23:45 sıralarında, sanığın sevk ve idaresindeki otomobili ile gece vakti, meskun mahalde, üç şeritli tek yönlü asfalt kaplama yolda seyir halindeyken, olay mahalline geldiğinde, aynı istikamette giden müşteki ...'nun sevk ve idaresindeki otomobilin sol yan tarafına çarparak direksiyon hakimiyetini kaybettiği, savrulan aracın önce sol taraftaki bariyerlere çarptığı, sonrasında sağda otobüs durağında bekleyen katılanlara çarparak, katılan ... Ekmekçi' nin basit tıbbi müdahale ile giderilemeyecek, hayati tehlike geçirecek, kemik kırığı oluşturacak ve kemik kırığının katılanın hayat fonksiyonlarını ağır (6. derecede) etkileyecek nitelikte, katılan ...' in ise basit tıbbi müdahale ile giderilecek şekilde yaralanmasına sebebiyet verdiği ve mahkemece sanığın asli kusurlu olduğunun kabul edildiği olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafinin kararın usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA; 20.02.2020 tarihinde oybirliğiyle karar verildi.
