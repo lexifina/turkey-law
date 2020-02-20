@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2019/12597 E. , 2020/2965 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 5. Hukuk Dairesi tarafından verilen düzeltme kararının Dairemizce bozulması üzerine uyulan bozma kararı gereğince inceleme ve işlem yapılarak ... Bölge Adliye Mahkemesinin 5. Hukuk Dairesince esastan reddi ile esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalı ... vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+... Bölge Adliye Mahkemesi 5. Hukuk Dairesince uyulan bozma kararı gereğince yapılan inceleme ve işlem sonucunda ilk derece mahkemesinin kararı kaldırılmak suretiyle yeniden esas hakkında hüküm kurulmuş; bu karar, davalı ... vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki ... İli, ... İlçesi, ... Mahallesi, 117 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesine ve alınan rapor uyarınca bedelinin tahsiline ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun esastan reddi ile hükmün davacı ... hakkındaki davanın atiye bırakılmasına rağmen bu davacının da payını kapsar şekilde terkine karar verilmesi nedeniyle düzeltilerek yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı ... vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, davalı ... harçtan muaf olduğundan harç alınmamasına, 20/02/2020 gününde oybirliğiyle karar verildi.
