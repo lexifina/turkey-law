@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2018/4726 E. , 2020/1835 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Isparta 1. Asliye Hukuk Mahkemesi'nce verilen 05/04/2016 gün ve 2015/595 - 2016/260 sayılı kararı onayan Daire'nin 20/06/2018 gün ve 2016/13422 - 2018/4608 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, davalının %2 hisse ile şirket ortağı olduğunu, ancak ana sözleşmede ana sermayenin ödenmesine ilişkin hükme aykırı olarak ana sermaye borcunu ödemediği gibi şirketin her türlü ortaklar genel kurul kararlarına da muhalefet ederek şirketin işleyişine zarar verdiğini, ortaklar arasındaki barışı ve huzuru bozduğunu, ortaklar genel kurulunda oy çokluğu ile davalının şirketten çıkarılmasına karar verildiğini ileri sürerek haklı nedenlerin varlığının tespiti ile davalının şirket ortaklığından çıkarılmasına karar verilmesini talep ve dava etmiştir.
+Davalı, davanın reddini istemiştir.
+Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davalıya esas sermaye borcunu ödemesi için ihtar çekilip 7 gün süre verildiği ancak çekilen ihtarın ve verilen sürenin yasaya uygun olmadığı gerekçesiyle, davanın reddine dair verilen kararın davacı vekili tarafından temyizi üzerine karar Dairemizce değişik gerekçe ile onanamıştır.
+Davacı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, alınmadığı anlaşılan 113,30 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca, takdiren 477,45 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine’ye gelir kaydedilmesine, 20/02/2020 tarihinde oybirliğiyle karar verildi.
