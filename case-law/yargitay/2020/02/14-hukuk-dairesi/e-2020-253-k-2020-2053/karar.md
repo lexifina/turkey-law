@@ -1,0 +1,15 @@
+14. Hukuk Dairesi 2020/253 E. , 2020/2053 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 21/05/2012 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 26/03/2015 günlü hükmün Yargıtayca incelenmesi davalı Hazine vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Dava, ortaklığın giderilmesi istemine ilişkindir.
+Davacı vekili, tarafların müştereken ve iştirak halinde malik olduğu 3 adet taşınmaz üzerindeki ortaklığın satış yoluyla giderilmesini talep etmiştir.
+Davalı Hazine vekili, paydaşlardan birinin başvurusu halinde Hazineye ait payın satışının yapılabileceğini belirterek davanın reddini savunmuş; bir kısım davalılar vekili, ortaklığın aynen taksim yoluyla giderilmesini istemiş; diğer davalılar, davaya cevap vermemişlerdir.
+Mahkemece, davanın kabulü ile 162 ada 6, 8 ve 10 parsel sayılı taşınmazlar üzerindeki ortaklığın, aynen taksim mümkün olmadığından, satış yoluyla giderilmesine karar verilmiştir.
+Hükmü, davalı Hazine vekili temyiz etmiştir.
+1) Yapılan yargılamaya, toplanan delillere ve tüm dosya içeriğine göre davalı Hazine vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiş, bu nedenle reddi gerekmiştir.
+2) Paydaşlığın satış suretiyle giderilmesine karar verilmesi halinde satışın nasıl yapılacağının, satış bedelinin paydaşlara ne şekilde dağıtılacağının, harcın ve yargılama giderlerinin paydaşlara hangi oranda yükleneceğinin hüküm sonucunda gösterilmesi gerekir.
+Somut olayda mahkemece, satış bedelinin tapu kaydı ve mirasçılık belgesindeki payları oranında paydaşlara dağıtılmasına karar verilmesi gerekirken bilirkişi raporuna atıf yapmakla yetinilmesi ve 492 sayılı Harçlar Kanununun 13/j maddesi gereğince Hazine harçtan muaf olduğu halde harçla yükümlü tutulması doğru değil ise de belirtilen hususlar kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden HUMK’nun 438/7 maddesi gereğince hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) No'lu bentte açıklanan nedenlerle davalı Hazine vekilinin sair temyiz itirazlarının reddine; (2) No'lu bentte açıklanan nedenlerle davalı Hazine vekilinin temyiz itirazlarının kabulü ile hüküm sonucunun 5. paragrafında yer alan "08.04.2014 tarihli bilirkişi raporundaki tevzi tablosundaki oranlar dahilinde" sözcüklerinin çıkarılarak yerine "Tapu kaydı ve mirasçılık belgesindeki payları oranında" sözcüklerinin eklenmesine; 7. paragrafında yer alan "Paydaşlardan payları oranında alınmasına" sözcüklerinin çıkarılarak "Davalı Hazinenin payına düşen kısım çıkarıldıktan sonra geri kalan kısmının tapu kaydı ve mirasçılık belgesindeki payları oranında paydaşlardan alınarak Hazineye gelir kaydına” sözcüklerinin eklenmesine; hükmün DÜZELTİLMİŞ ve değiştirilmiş bu şekli ile ONANMASINA, 20.02.2020 tarihinde oy birliği ile karar verildi.
