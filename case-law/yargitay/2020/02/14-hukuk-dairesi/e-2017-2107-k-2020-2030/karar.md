@@ -1,0 +1,14 @@
+14. Hukuk Dairesi 2017/2107 E. , 2020/2030 K.
+
+"İçtihat Metni"14. Hukuk Dairesi
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 26/03/2013 gününde verilen dilekçe ile önalım hakkına dayalı tapu iptali ve tescil talebi üzerine yapılan duruşma sonunda; davanın açılmamış sayılmasına dair verilen 16/12/2015 günlü hükmün Yargıtayca incelenmesi davacılar ortak vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Dava, önalım hakkı nedeniyle tapu iptali ve tescil isteğine ilişkindir.
+Mahkemece, 6100 sayılı HMK’nin 150. maddesi gereğince davanın açılmamış sayılmasına karar verilmiştir.
+Hükmü, davacılar vekili vekalet ücreti yönünden temyiz etmiştir.
+Davanın açılmamış sayılmasına karar verildiğinde, yargılama giderleri ve yargılama giderlerinden olan vekalet ücretine dair istemlerin de kararı veren mahkemece hüküm altına alınması zorunludur.
+Avukatlık Asgari Ücret Tarifesi madde 7’de, “Görevsizlik veya yetkisizlik nedeniyle dava dilekçesinin reddine, davanın nakline veya davanın açılmamış sayılmasına ön inceleme tutanağı imzalanıncaya kadar karar verilmesi durumunda Tarifede yazılı ücretin yarısına, ön inceleme tutanağı imzalandıktan sonra karar verilmesi durumunda tamamına hükmolunur. Şu kadar ki, davanın görüldüğü mahkemeye göre hükmolunacak avukatlık ücreti, Tarifenin ikinci kısmının ikinci bölümünde yazılı miktarları geçemez. Davanın dinlenebilmesi için kanunlarda öngörülen ön şartın yerine getirilmemiş olması ve husumet nedeniyle davanın reddine karar verilmesinde, davanın görüldüğü mahkemeye göre Tarifenin ikinci kısmının ikinci bölümünde yazılı miktarları geçmemek üzere üçüncü kısımda yazılı avukatlık ücretine hükmolunur.” şeklinde düzenleme yer almaktadır.
+Somut olayda, mahkemece, davanın açılmamış sayılmasına karar verildiği halde vekille temsil edildiği anlaşılan davalı yararına takdir edilecek vekalet ücreti Avukatlık Asgari Ücret Tarifesinin 7. madde yollaması ile tarifenin ikinci kısmının ikinci bölümünde yazılı miktarları geçemeyeceğinden, davalı yararına 1.500,00TL maktu vekalet ücretine hükmedilmesi gerekirken, 6.900,00TL nispi vekalet ücreti takdir edilmesi doğru görülmemiş ise de bu husus kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden HUMK’nun 438/7. maddesi gereğince hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davacılar vekilinin temyiz itirazlarının kabulü ile hüküm sonucunun 3. bendinde yer alan “6.900,00TL nispi” ibaresinin hükümden çıkartılarak yerine “1.500,00TL maktu” ibaresinin eklenmesine, hükmün DÜZELTİLMİŞ ve DEĞİŞTİRİLMİŞ bu şekli ile ONANMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 20.02.2020 tarihinde oy birliği ile karar verildi.
