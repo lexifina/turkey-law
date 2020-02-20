@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2019/4789 E. , 2020/1818 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : CMK'nın 223/8. maddesi gereğince düşme
+
+Taksirle yaralama suçundan sanıklar hakkında açılan kamu davasının şikayet yokluğu nedeniyle düşürülmesine ilişkin hükümler, katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılanın... ilçesinde bulunan...isimli işyerinde taş işçisi olarak çalıştığı, sanık ...’in aynı şirketin yönetim kurulu başkanı, sanık ...’ın şantiye şefi, sanık ...’ın işveren temsilcisi olarak görev yaptığı, 22/12/2011 tarihinde çalıştığı sırada el parmağını sayalama makinasına kaptırarak parmağında kemik kırığı oluşacak şekilde yaralanan katılanın 05.01.2012 tarihinde... Cumhuriyet Savcılığına başvurarak şikayetçi olduğunu beyan ettiği, 03.02.2011 tarihli dilekçe ile “şirket yetkilileri ve işyeri sahibi hakkındaki şikayetimi geri alıyorum vazgeçiyorum” şeklinde ... Cumhuriyet Savcılığı aracılığı ile kimlik tespiti yapılmış dilekçe verdiği, soruşturma aşamasında 08.02.2012 tarihli ifadesinde ve kovuşturma aşamasındaki beyanlarında sanıklardan şikayetçi olduğunu bildirmiş ise de şikayetten vazgeçmeden vazgeçme niteliğinde olması nedeniyle hukuki sonuç doğurmayacağı, 16.12.2014 tarihli duruşmada verilen katılma kararı hükümsüz olmakla, CMK'nın 243. maddesi hükmü de nazara alınarak mağdurun katılan sıfatını kazanamayacağı, katılana hükmü temyiz yetkisi vermeyeceği anlaşıldığından katılanın temyiz isteminin, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMK’nın 317. maddesi uyarınca REDDİNE, 20.02.2020 tarihinde oybirliğiyle karar verildi.
