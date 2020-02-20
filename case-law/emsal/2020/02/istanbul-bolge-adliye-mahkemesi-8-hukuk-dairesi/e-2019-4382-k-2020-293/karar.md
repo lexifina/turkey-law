@@ -1,0 +1,18 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+8. HUKUK DAİRESİ
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F MAHKEMESİ K A R A R I
+DOSYA NO: 2019/4382
+KARAR NO : 2020/293
+İNCELENEN KARARIN
+MAHKEMESİ: İstanbul Anadolu 11. Asliye Ticaret Mahkemesi
+TARİHİ: 26/09/2019
+NUMARASI : 2019/617 Hakem Kar. Saklama, 2019/603 K.
+DAVANIN KONUSU: Hakem Kararının Tebliğe Çıkarılması / Saklanması
+İSTİNAF KARAR TARİHİ: 20/02/2020
+Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına karşı, istinaf yasa yoluna başvurulması üzerine yapılan inceleme sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ: Başvuran vekili Sigorta Tahkim Komisyonuna sunduğu dilekçe ile; 16/02/2017 tarihinde, meydana gelen trafik kazasında başvuranın malul kaldığını belirterek tazminat talebinde bulunmuştur.Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince; başvuru talebinin kabulü ile 50.681,00-TL tazminatın 22/10/2018 tarihinden itibaren yasal faizi ile birlikte davalı ... şirketinden tahsiline karar verilmiş, yapılan itiraz üzerine İtiraz Hakem Heyetince, itirazın kısmen kabulü ile davacı tarafından açılan davanın kısmen kabulüne 40.544,80-TL sürekli iş göremezlik tazminatının 22/10/2018 tarihinden işleyecek yasal faizi ile birlikte sigorta şirketinden alınarak davacıya verilmesine karar verilmiş ve davalı ... şirketi vekili tarafından karara karşı istinaf yasa yoluna başvurulmuştur.İstinaf aşamasında davacı vekili tarafından UYAP üzerinden dosyaya sunulan 15/01/2020 tarihli dilekçe ile açılan davadan feragat edilmiştir. Davacı vekilinin vekâletnamesinde davadan feragat yetkisi bulunduğu anlaşılmaktadır. Davalı vekili de, Uyap'tan gönderdiği 13/02/2020 tarihli dilekçede; davacı ile aralarında düzenlenen sulh sözleşmesi uyarınca, tazminat ödemesi yaptıklarını belirterek, davacı vekilinin feragat beyanı doğrultusunda işlem yapılmasını talep etmiş, davacı taraftan vekâlet ücreti ve yargılama gideri taleplerinin bulunmadığını belirtmiştir. İstinaf aşamasında davacı vekili tarafından davadan feragat edildiği ve tarafların birbirlerinden vekalet ücreti ve yargılama gideri talep etmediği anlaşıldığından, HMK.m.353/1-b/2 hükmü uyarınca Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının kaldırılarak HMK'nun 307.maddesi uyarınca davanın feragat nedeniyle reddine karar verilmesi gerekmiştir.
+HÜKÜM: Gerekçe uyarınca;1-Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 07/09/2019 gün ve 2019/İ.8639-2019/İHK.11267 sayılı kararının yukarıda açıklanan nedenlerle HMK.m.353/1-b/2 hükmü uyarınca KALDIRILMASINA,
+2-İstinaf yasa yoluna başvuran davalı vekili tarafından peşin olarak yatırıldığı anlaşılan 44,40-TL istinaf karar ve ilam harcının talebi halinde kendisine İADESİNE,3-İstinaf yasa yoluna başvuran davalı vekili tarafından istinaf aşamasında yapılan giderlerin kendi üzerinde bırakılmasına,4-İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına,5-Başvuran vekili tarafından açılan davadan istinaf aşamasında feragat edildiği anlaşıldığından HMK'nın 307.maddesi gereğince davanın feragat nedeniyle REDDİNE,6-Başvuru sahibi davacı tarafından tahkim yargılaması sırasında yapılan giderlerin üzerlerinde bırakılmasına,7-Davadan feragat nedeniyle davacı lehine vekalet ücreti takdirine yer olmadığına, 8-Davalı ... A.Ş. yargılama sırasında vekille temsil edilmekte ise de; vekili tarafından vekalet ücreti istemedikleri bildirildiğinden davalı yararına vekalet ücreti takdirine YER OLMADIĞINA,9-Yatırılan gider avansından kullanılmayan kısmın karar kesinleştiğinde ilgilisine iadesine,HMK. m. 353/1-b/2 hükmü uyarınca, dosya üzerinde yapılan inceleme sonucunda ve HMK. m. 362/1-a gereğince, miktar itibariyle KESİN olmak üzere oy birliği ile karar verildi.20/02/2020
