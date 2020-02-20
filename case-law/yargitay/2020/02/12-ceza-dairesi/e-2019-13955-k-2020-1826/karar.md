@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2019/13955 E. , 2020/1826 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 5607 sayılı yasaya muhalefet, Trafik güvenliğini tehlikeye sokma,
+Hüküm : TCK’nın 64/2. maddesi gereğince düşme
+
+5607 sayılı yasaya aykırılık ve trafik güvenliğini tehlikeye sokmak suçundan sanık hakkında açılan kamu davasının sanığın 26.01.2017 tarihinde ölümü nedeniyle düşmesine ilişkin hüküm, katılan Kahramanmaraş İl Gümrük Müdürlüğü tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan kurum vekili tarafından temyiz incelemesine konu edilen eyleme ilişkin iddianamedeki sevk ve anlatıma, tebliğname tarihinde yürürlükte bulunan 6545 sayılı Kanunun 31. maddesi ile değişik Yargıtay Kanununun 14. maddesindeki; "Ceza dairelerinde: a) Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır, b) Çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir" hükmüne göre, tebliğname tarihi itibariyle esas alınması gereken ve Yargıtay Kanununun 14. maddesi uyarınca hazırlanan 23.01.2020 gün ve 2020/1 sayılı sayılı Yargıtay Büyük Genel Kurul kararı gereğince temyize konu hükmün incelenmesi Yargıtay 19. Ceza Dairesine ait bulunduğundan, sanık hakkında verilen mahkumiyet hükmünün temyizi üzerine, Yargıtay 19. Ceza Dairesinin 10.06.2019 tarihli 2019/26941 Esas sayılı ilamı ile hükmün bozulmasına karar verildiğinden, Dairemizin GÖREVSİZLİĞİNE; dosyanın ilgili Daireye gönderilmesine; 20/02/2020 tarihinde oybirliğiyle karar verildi.
