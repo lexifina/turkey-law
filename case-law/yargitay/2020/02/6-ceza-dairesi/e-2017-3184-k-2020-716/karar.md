@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2017/3184 E. , 2020/716 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+İzmir 9. Ağır Ceza Mahkemesinin 2016/210 Esas ve 2016/231 Karar sayılı ilamı ile yağma suçundan verilen mahkumiyet hükmüne karşı sanık ... savunmanının ve sanık ... ile savunmanının CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesince duruşmalı olarak yapılan inceleme sonucu verilen 07/12/2016 gün ve 2016/10 Esas, 2016/105 karar sayılı "Esastan red" kararına karşı, sanıklar savunmanları tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü:
+Sanıklar ... ve ... hakkında yağma suçundan kurulan mahkumiyet hükmünün incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanıklar ... ve ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf başvurusunun esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanıklar ... ve ... savunmanlarının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesince duruşmalı olarak yapılan inceleme sonucu verilen 07/12/2016 gün ve 2016/10 Esas, 2016/105 sayılı "İstinaf başvurusunun esastan reddi” hükmünün tebliğnameye uygun olarak ONANMASINA, CMK'nin 7165 sayılı Kanun ile değişik 304. maddesi gereğince, dosyanın İzmir 9. Ağır Ceza Mahkemesine; kararın bir örneğinin, İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmesine, 20.02.2020 tarihinde oy birliğiyle karar verildi.
