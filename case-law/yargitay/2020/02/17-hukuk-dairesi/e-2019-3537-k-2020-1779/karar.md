@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2019/3537 E. , 2020/1779 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+-K A R A R-
+Dairemizin 18.04.2019 gün ve 2016/10964-2019/5072 E-K sayılı ilamı ile; 30.05.2013 tarihli 5.520,02 TL ödemeye ilişkin evrakların (başvuru belgesi, hasar dosyasının açılış tarihi, ödemeye ilişkin belgeler vs) içerisinde yer aldığı hasar dosyası aslının kazaya karışan aracın Zorunlu Mali Mesuliyet Sigortasını düzenleyen ... Sigorta A.Ş.'den istenilerek eksiksiz olarak eklendikten sonra temyiz incelemesi yapılmak üzere gönderilmesi dosyanın mahkemesine geri çevrilmesine karar verilmiştir.
+Mahkemece geri çevirme ilam gereği olarak, ... Sigorta Aş ye müzekkere yazılmış gerekli evraklar istenilmiş ancak ... Sigorta Aş tarafından verilen cevapta zms sigorta poliçesine dair başvuru olmadığından hasar dosyasının bulunmadığı bildirerek kaza tarihine ait olmayan poliçe örneği gönderildiği ve cevapta ödemeye ilişkin bilgi ve belge ise olmadığı anlaşılmıştır. ... Sigorta Aş'ye tekrar müzekkere yazılarak davacı vekilinin yargılama sırasında maddi zararlarını sigorta şirketinin karşıladığını bildirdiği, davalı sürücü ve işleten vekilinin aracın zorunlu mali sorumluluk sigortasını yapan ... Sigorta Aş tarafından davacıya ödeme yapıldığını bildirdiği gözetilerek davaya konu kazaya karışan araca ilişkin herhangi bir ödeme yapılıp yapılmadığı ödeme yapılmış ise tarihi ve ödemeye ilişkin makbuz vb evrakların sigorta şirketinden istenilerek dosya arasına alınması için dosyanın mahalline İKİNCİ KEZ GERİ ÇEVRİLMESİNE, 20/02/2020 gününde oybirliğiyle karar verildi.
