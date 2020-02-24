@@ -1,0 +1,18 @@
+17. Ceza Dairesi 2019/12842 E. , 2020/2696 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanıklar ..., ... hakkında hırsızlık, ... hakkında hırsızlık ve konut dokunulmazlığının ihlali suçlarından verilen hükümler temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+1-Sanık ... hakkında hırsızlık ve konut dokunulmazlığının ihlali suçlarından kurulan hükümlere yönelik temyiz talebinin incelenmesinde;
+Hükümlü hakkında deneme süresi içerisinde tekrar suç işlediğinden bahisle aynen infazına dair verilen kararın 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 98. ve 101. maddeleri uyarınca itirazı olanaklı kararlardan olduğu ve 5271 sayılı CMK'nun 264/1. maddesi uyarınca hükümlü ...’nin yasa yoluna başvuruda ve mercide yanılmalarının haklarını ortadan kaldırmayacağının anlaşılması karşısında; 5271 sayılı Yasa'nın 264/2. maddesi uyarınca itirazı incelemeye yetkili ve görevli mahkemeye mahkemesince iletilmek üzere, dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE,
+2-Sanık ... hakkında hırsızlık suçundan kurulan hükme yönelik temyiz talebinin incelenmesinde;
+Sanığın tekerrüre esas alınan mahkumiyetine konu suçun 5237 sayılı Kanun'un 141/1. maddesinde düzenlenen hırsızlık suçuna ait olduğu ve CMK'nun 253. maddesinde 6763 sayılı Kanun ile yapılan değişiklik sonrası uzlaşma kapsamına alındığının anlaşılması karşısında, tekerrüre esas alınan bu ilam sebebi ile uyarlama yargılaması yapılıp yapılmadığı araştırılarak ayrıca tekerrüre esas alınacak başka ilam olup olmadığı da değerlendirilerek, sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanıp uygulanmayacağı hususu infaz aşamasında gözetilebileceğinden bozma nedeni yapılmamıştır.
+Anayasa Mahkemesinin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nun 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...'ın temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+3-Sanık ... hakkında hırsızlık suçundan kurulan hükme yönelik temyiz talebinin incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğinin kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+5237 sayılı TCK’nun 51. maddesi uyarınca mahkum olduğu kısa süreli hapis cezası ertelenen sanık hakkında, aynı Yasa'nın 53. maddesindeki hak yoksunluklarına karar verilmesi suretiyle, anılan Yasa'nın 53/4. maddesine aykırılık oluşacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...’ın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi aracılığıyla CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında kurulan hükümden TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün çıkartılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 24/02/2020 tarihinde oy birliğiyle karar verildi.
