@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2019/3999 E. , 2020/658 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs, tasarlayarak öldürme
+HÜKÜM : 1)Sanık ... hakkında; TCK'nin 81/1, 35/2, 53, CMK'nin 307/4. maddeleri uyarınca 5 yıl 4 ay hapis cezası,
+2)Sanık ... hakkında; ...'e yönelik tasarlayarak öldürme suçundan TCK'nin 82/1-a, 53, 63. maddelerine göre ağırlaştırılmış müebbet hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ... hakkında maktul ...’i nitelikli kasten öldürme, sanık ... hakkında mağdur ...’i öldürmeye teşebbüs suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç nitelikleri tayin ve takdir kılınmış, sanık savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık ... ve sanıklar müdafiilerinin, eksik inceleme ve hatalı değerlendirmeye, takdiri indirim maddesinin uygulanması gerektiğine ve suç vasfına yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, sanık ... hakkında kasten öldürmeye teşebbüs suçundan kurulan hükümde, ceza miktarı bakımından kazanılmış hak nedeniyle indirim yapılırken, 5320 sayılı Ceza Muhakemeleri Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 8/1. maddesi uyarınca uygulama maddesinin halen yürürlükte olan 1412 sayılı CMUK'un 326/son maddesi yerine, 5271 sayılı CMK'nin 307/4. maddesinin yazılması yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, CMUK'un 322. maddesi gereğince; "5271 sayılı CMK'nin 307/4. maddesi" ibaresinin hükümden çıkartılmasına, "1412 sayılı CMUK'un 326/son maddesi" ibaresinin hüküm fıkrasının ilgili kısmına eklenmesine karar verilmek suretiyle DÜZELTİLEN, nitelikli kasten öldürme suçu açısından re’sen de temyize tabi hükümlerin tebliğnamedeki düşünceye uygun olarak ONANMASINA, sanık ... hakkında tayin olunan ceza miktarı ile tutuklu kaldığı süre dikkate alınarak sanık ... müdafiinin tahliye talebinin reddine, 24/02/2020 gününde oy birliği ile karar verildi.
