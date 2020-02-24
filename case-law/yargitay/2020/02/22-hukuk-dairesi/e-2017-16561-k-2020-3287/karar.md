@@ -1,0 +1,29 @@
+(Kapatılan)22. Hukuk Dairesi 2017/16561 E. , 2020/3287 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :İş Mahkemesi (Müstemir Yetkili)
+DAVA TÜRÜ : ALACAK
+
+Davacı, depo görevlisi olarak 02.01.2010- 21.03.2015 tarihleri arası davalı işyerinde 08.00-20.00 arası çalıştığını, ramazan aylarında haftanın 7 günü ve resmi tatillerde aynı şekilde çalıştığını, yıllık izinlerinin bir hafta dışında kullandırılmadığını iş sözleşmesinin işveren tarafından haksız feshedildiğini iddia ederek kıdem ve ihbar tazminatı ile bir kısım işçilik alacaklarının davalıdan tahsilini talep etmiştir.
+Davalı, taleplerinin zaman aşımına uğradığını, iş sözleşmesinin devamsızlık sebebiyle haklı olarak feshedildiğini savunarak davanın reddini istemiştir.
+Mahkemece, yapılan yargılama sonucu yazılı gerekçe ile davanın kısmen kabulüne karar verilmiştir.
+Karar, davacı vekili ve davalı vekili tarafından temyiz edilmiştir.
+Dairemizce davacı tarafın kararı süre tutum dilekçesi ile temyiz etmesine rağmen temyiz yoluna başvuru harcı ve maktu harç yatırmadığı için 17.11.2016 tarihinde geri çevirme kararı verilmiştir.
+Muhtıranın usulüne uygun olması için aşağıdaki hususlara dikkat edilmelidir:
+Temyiz harç ve giderlerinin eksik ödendiğinin anlaşılması halinde muhtıra gönderilerek kararı veren Hâkim veya Mahkeme Başkanı tarafından yedi günlük kesin süre içinde harç ve giderin tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı hususu temyiz edene yazılı olarak bildirilir. Verilen süre içinde harç ve giderler tamamlanmadığı takdirde, mahkeme kararın temyiz edilmemiş sayılmasına karar verir. Bu kararın da temyiz edilmesi halinde 432’nci maddenin son fıkrası hükmü kıyasen uygulanır.
+Hâkim veya Mahkeme Başkanı tarafından “temyiz harç ve giderlerinin tamamlanması için yedi günlük kesin süre” verilmesi ve ayrıca yazılı olarak “aksi halde temyizden vazgeçmiş sayılacağı hususu" nun bildirilmesi gerekmektedir.
+Bu nedenle muhtırada Hâkim veya Mahkeme Başkanı’nın sicili ve imzası bulunmalıdır. Muhtıra Hâkim veya Mahkeme Başkanı tarafından imzalanmadan verilmişse, dolayısıyla da Hâkim tarafından usulünce düzenlenmiş muhtıra yoksa geçerli bir bildirimin yapıldığından söz etmeye de olanak yoktur.
+Mahkeme Yazı İşleri Müdürü’nün veya Kalem personelinin temyiz harcı veya giderinin tamamlanması için temyiz edene süre vermesi veya tebligat zarfı üzerine ihtar/uyarı şeklinde yazılan ve Hâkim imzası taşımayan muhtıra usule aykırıdır, Mahkeme Yazı İşleri Müdürü’nün veya Kalem personelinin vermiş olduğu süre ya da tebligat zarfı üzerine ihtar/uyarı şeklinde yazılan ve Hâkim imzası taşımayan muhtıra üzerine temyiz harcını veya giderini ödememiş olan taraf, temyiz talebinden vazgeçmiş sayılamaz.
+Yargıtay’ın kararlılık kazanmış uygulamasına göre, muhtırada yapılması gereken işlemin ne olduğu açıkça ve ilgili tarafın yanılmasına neden olmayacak biçimde gösterilmeli; bu açıdan ikmal edilecek harç ya da giderin miktarı ve yatırılma merci ve süresi, bunun yapılmamasının sonuçları net biçimde açıklanmalıdır. Örneğin, “dosyaya yatırılması ” şeklindeki ifade tarafın yanılmasına neden olabileceğinden, bu ifadeyi taşıyan muhtıra geçersiz olacaktır.
+Somut olayda, mahkemece davalı tarafa gönderilen muhtırada "dosyamıza yatırılması" ibaresi geçmektedir. Yukarıda belirtilen ilkeler doğrultusunda muhtıranın usulüne uygun olmadığı anlaşılmaktadır.
+Davacı tarafa gönderilen muhtıranın tebliğine rağmen süresinde harç yatırılmaması üzerine dosyanın Dairemize gönderilmesi gerekirken temyiz aşamasında olduğu gözetilmeden mahkemece hatalı şekilde 20.01.2017 tarihinde ek karar ile temyiz başvurusunun yapılmamış sayılmasına karar verilmiştir.
+Anılan sebeplerle, muhtıra usulsüz olduğundan, muhtıra tebliğine rağmen harcın süresinde tamamlanmaması sebebi ile temyiz aşamasında olan dosyanın Dairemize gönderilmesi gerekirken hatalı şekilde EK KARAR İLE davacının temyiz isteminin reddine dair karar tesisi hatalı olup, Mahkemece verilen 20.01.2017 tarihli 2015/ 166 Esas ve 2016/ 30 karar numaralı EK KARARIN BOZULARAK ORTADAN KALDIRILMASINA karar verildi.
+Hüküm süresi içinde taraf vekilleri tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Yargıtay tarafından temyiz incelemesi yapılabilmesi için, temyiz harç ve giderlerinin temyiz eden tarafından mutlaka tam olarak yatırılması gerekir.
+Temyiz giderleri, dava dosyasının Yargıtay'a gönderilmesi ve temyiz incelemesinden sonra Yargıtay tarafından dosyanın mahkemeye iadesi için gereken giderler ile temyiz incelemesi sırasında Yargıtay'da ve temyiz incelemesi sonrası yerel mahkemede yapılması gereken tebligatlar için gerekli giderleri kapsar.
+Temyiz harçları ise (mahkemece alınması gereken temyiz harçları) başvurma harcı ile karar ve ilam harcından oluşmaktadır.
+Dosya içeriğine göre; davacı tarafından yatırılması gereken temyiz yoluna başvurma harcı ile maktu temyiz karar harcı yönünden usulüne uygun sayman mutemedi alındısı düzenlenmesi ve varsa eksik temyiz giderinin kanunda öngörülen yedi günlük kesin süre içinde davacı tarafından tamamlanması, aksi halde temyiz başvurusundan vazgeçilmiş sayılacağı konusunda 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 434. maddesi uyarınca davacı tarafa usulüne uygun muhtıra çıkartılarak (muhtırada yapılması gereken işlemin ne olduğu açıkça ve ilgili tarafın yanılmasına neden olmayacak biçimde gösterilmeli; bu açıdan ikmal edilecek harç ya da giderin miktarı ve yatırılma merci ve süresi, bunun yapılmamasının sonuçları net biçimde açıklanmalıdır. Örneğin, “dosyaya yatırılması ” şeklindeki ifade tarafın yanılmasına neden olabileceğinden, bu ifadeyi taşıyan muhtıra geçersiz olacaktır.) kanuni süre beklendikten sonra dosyanın tekrar Dairemize gönderilmesi için Mahkemesine GERİ ÇEVRİLMESİNE, 24.02.2020 gününde oybirliğiyle karar verildi.
