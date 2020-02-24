@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2019/12652 E. , 2020/2648 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanıklar hakkında hırsızlık ve mala zarar verme suçlarından verilen hükümler temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+I-Sanıklar ... ve ... hakkında mala zarar verme suçundan kurulan hükümlere yönelik temyiz istemlerinin incelenmesinde;
+Doğrudan tayin edilen adli para cezaların miktarları itibarıyla hüküm tarihinde yürürlükte bulunan ve 14.04.2011 tarihinde yayınlanarak yürürlüğe giren Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'a 6217 sayılı Yasa ile eklenen geçici 2. maddesi uyarınca kesin nitelikte olup, temyizi olanaklı bulunmadığından, sanıklar ... ve ...’in temyiz istemlerinin 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 317. maddesi uyarınca tebliğnameye uygun olarak REDDİNE,
+II-Sanıklar ... ve ... hakkında hırsızlık suçundan kurulan hükümlere yönelik temyiz istemlerinin incelenmesinde;
+Sanıklar hakkında hırsızlık suçundan temel ceza belirlenirken suça konu zeytinlerin değeri gözetilerek, 5237 sayılı TCK'nun 61. maddesi uyarınca alt sınırdan orantılı şekilde ayrılmak gerekirken, alt sınırdan uygulamalar yapılması, aleyhe temyiz bulunmadığından ve sanıkların, müşteki ... ve karşı olan hırsızlık eylemlerini gece 22.00 sıralarında, katılan ...’e karşı olan hırsızlık eylemini gece 00.00 sıralarında yaptıklarını savunmaları karşısında; hırsızlık suçlarının gece işlendiğinin sabit olmasına rağmen haklarında TCK’nun 143/1. maddesi uyarınca arttırım yapılmaması, aleyhe temyiz olmadığından ve Anayasa Mahkemesinin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nun 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanıklar ... ve ...’in temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 24.02.2020 tarihinde oy birliğiyle karar verildi.
