@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/2453 E. , 2020/709 K.
+
+"İçtihat Metni"Davacı ... Elekt. Makina Hır. San. Tic. Ltd. Şti. ile davalı ... arasındaki davadan dolayı ... 26. Asliye Hukuk Hakimliğince verilen 26.03.2015 gün ve 2013/719 E.-2015/129 K. sayılı hükmü onayan Dairemizin 08.04.2019 gün ve 2018/5194 E.-2019/1610 K. sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezası ile bakiye 20,80 TL red harcının karar düzeltme isteyen davacıya, 384,00 TL para cezasının davalıya yükletilmesine, 492 sayılı Harçlar Kanunu'nun 13/j maddesi gereğince davalıdan harç alınmasına yer olmadığına, 24.02.2020 gününde oybirliğiyle karar verildi.
