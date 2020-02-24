@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2017/20662 E. , 2020/10257 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehlikeli maddelerin izinsiz olarak bulundurulması veya el değiştirmesi
+
+Gereği görüşülüp düşünüldü:
+TCK'nın 174/1. maddesinde, tehlikeli maddelerin izinsiz olarak bulundurulması veya el değiştirmesi suçunun “Yetkili makamlardan gerekli izni almaksızın, patlayıcı, yakıcı, aşındırıcı, yaralayıcı, boğucu, zehirleyici, sürekli hastalığa yol açıcı nükleer, radyoaktif, kimyasal, biyolojik maddeyi imal, ithal veya ihraç eden, ülke içinde bir yerden diğer bir yere nakleden, muhafaza eden, satan, satın alan veya işleyen kişi.." tarafından işlenebileceğinin belirtildiği; bu suçun işlenebilmesi için tehlikeli olarak sayılan maddelerin ancak yetkili makamlardan izin alınmak suretiyle naklinin, muhafazasının, satılmasının, satın alınmasının veya işlenmesinin mümkün olduğu, oluşa ve dosya içeriğine göre, sanık ...'ın ... ilinde sahibi olduğu fabrikasına fabrika yetkilisi ... aracılığıyla ... ilinden 5750 litre sülfirik asit aldığı ve bu maddelerin ... iline taşımacılığı yapıldığı esnada ... ili ... ilçesinde kolluk kuvvetleri tarafından sülfirik asit dolu aracın durdurulması şeklinde gerçekleşen olayda, suç konusu sülfirik asit maddesinin üretiminin, alım ve satımının izne tabi olup olmadığının yetkili mercilerden sorularak araştırıldıktan sonra hüküm kurulması gerekirken, eksik araştırma ile sanıklar hakkında yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık ... müdafisi ve sanık ...'nın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nın 321. maddesi uyarınca BOZULMASINA, 24.02.2020 gününde oybirliğiyle karar verildi.
