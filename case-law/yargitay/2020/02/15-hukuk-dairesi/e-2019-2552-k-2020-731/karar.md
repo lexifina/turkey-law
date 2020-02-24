@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/2552 E. , 2020/731 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-... 2-... Özel Sağlık Tesisleri ve Eğitim Müesseseleri Ltd. Şti. 3-... Özel Sağlık Hiz. A.Ş., ihbar olunan ... A.Ş. arasındaki davadan dolayı ... 3. Asliye Hukuk Mahkemesince verilen 16.11.2017 gün ve 2016/139 E.-2017/375 K. sayılı hükmü bozan Dairemizin 07.01.2019 gün ve 2018/5219 E.-2019/46 K. sayılı ilamı aleyhinde davalı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada 55.000,00 TL'nin tahsili talep edilmiş, 15.000.00 TL'ye hükmedilmiştir. 14.07.2004 gün ve 5219 sayılı Yasa'nın 2 A-e maddesiyle değiştirilen HUMK'nın 440. maddesi uyarınca 01.01.2019 tarihinden itibaren miktar ve değeri 19.680,00 TL'den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “Karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davalı ...'a geri verilmesine, 24.02.2020 gününde oybirliğiyle karar verildi.
