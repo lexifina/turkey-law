@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2015/12752 E. , 2020/2790 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi Belgede Sahtecilik, 5607 sayılı Yasaya muhalefet
+HÜKÜM : Sanıklar ..., ..., ..., ..., ..., ... hakkında Resmi Belgede Sahtecilik suçundan hükümlülük, 5607 sayılı Yasaya muhalefetten beraat, sanıklar ..., ..., ..., ..., ..., ... (... doğumlu), ... (... doğumlu), ..., ..., ..., ..., ..., ..., ..., ..., ..., ... haklarında her iki suçtanda beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Temyiz dilekçesinin İstanbul Muhakemat Müdürlüğü adına kurum vekili tarafından sunulduğu gözetilerek yapılan incelemede;
+5607 sayılı Kaçakçılık Kanununa Muhalefet ve Resmi Belgede Sahtecilik suçlarından doğrudan zarar görmeyen ve davaya katılma ve hükmü temyize hakkı bulunmayan İstanbul Defterdarlığı Muhakemat Müdürlüğü adına vekilinin temyiz inceleme isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan CMUK'nun 317. maddesi uyarınca REDDİNE,
+II) O yer Cumhuriyet Savcısının temyiz isteminin sanıklar ... doğumlu ... ve ... doğumlu ... hakkında "Resmi Belgede Sahtecilik" suçundan kurulan beraat hükmüne yönelik olduğu kabul edilerek o yer Cumhuriyet Savcısının anılan hükme ve sanıklar ..., ... müdafii ile ...'ün "Resmi Belgede Sahtecilik" suçundan verilen mahkumiyet hükmüne yönelik temyiz istemlerinin incelenmesinde;
+Sanıklara isnat edilen eylemler için öngörülen cezanın türü ve miktarı açısından 5237 sayılı TCK’nun 66/1-e ve 67/4. maddeleri gereğince eylemin 12 yıllık olağanüstü zamanaşımı süresine tabi bulunduğu, suçun 15.03.2006 tarihinde işlendiği, suç tarihinden itibaren toplam dava zamanaşımının adı geçen sanıklar yönünden temyiz inceleme gününde tamamlanmış bulunduğu cihetle, o yer Cumhuriyet Savcısının ve sanıklar ..., ... müdafii ile ...'ün temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, anılan maddeler ve CMK'nun 223/8. maddesi uyarınca sanıklar hakkındaki "Resmi Belgede Sahtecilik" suçundan açılan kamu davalarının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 24/02/2020 tarihinde oy birliğiyle karar verildi.
