@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/1126 E. , 2020/9014 K.
+
+"İçtihat Metni"
+
+Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 8. Ağır Ceza Mahkemesiyle Gebze 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında suçlar yönünden hukuki ve fiili irtibat bulunmakla birlikte Gebze 2. Ağır Ceza Mahkemesindeki dava dosyasının karara bağlanmış olması nedeniyle birleştirme kararının fiilen konusuz kalması ve bu dosyadaki bilgi ve belgelerden de yararlanılarak ayrı yargılama yapılıp hüküm verme olanağının bulunması karşısında, İstanbul Anadolu 8. Ağır Ceza Mahkemesinin 2019/170 Esas sayılı davası ile Gebze 2. Ağır Ceza Mahkemesinin 2019/119 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, İstanbul Anadolu 8. Ağır Ceza Mahkemesinin 13/06/2019 gün ve 2019/170 E. 2019/373 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C. Başsavcılığına TEVDİNE 24/02/2020 tarihinde oy birliğiyle karar verildi.
