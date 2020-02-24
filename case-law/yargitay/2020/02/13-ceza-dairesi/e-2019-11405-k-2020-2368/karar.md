@@ -1,0 +1,15 @@
+13. Ceza Dairesi 2019/11405 E. , 2020/2368 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, işyeri dokunulmazlığını ihlal etme, mala zarar verme
+HÜKÜMLER : Mahkumiyet, hükmün açıklanmasının geri bırakılması
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın bilinen en son adresinin mernis adresi olması durumunda öncelikle Tebligat Kanunu'nun 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanun'un 21/2. maddesi uyarınca tebligat çıkarılması gerekirken yokluğunda verilen kararın sanığa, Tebligat Kanunu’nun 21/2. maddesine göre kovuşturma aşamasında bildirdiği ve aynı zamanda da MERNİS adresine doğrudan tebliğ edilmesi sebebiyle yapılan tebliğin usulsüz olduğu, sanığın öğrenmekle yapmış olduğu temyiz talebinin süresinde olduğu ve verilen ek kararın hükümsüz olduğu kabul edilerek yapılan incelemede;
+I-Sanık hakkında mala zarar verme suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+14/04/2011 tarihinde yayınlanarak yürürlüğe giren 6217 sayılı Kanun'un 26. maddesi ile 5320 sayılı Kanuna eklenen ek 2. madde uyarınca doğrudan verilen 3.000. TL'ye kadar olan adli para cezalarından ibaret mahkumiyet hükümleri kesin olup, sanık hakkında mala zarar verme suçundan dolayı tayin edilen adli para cezasına ilişkin hükmün, cezanın türü ve miktarı itibariyle temyizi mümkün bulunmadığından, 5320 sayılı Yasanın 8/1. maddesi aracılığı ile 1412 sayılı CMUK'un 317. maddesi gereğince sanığın temyiz itirazlarının tebliğnameye uygun olarak REDDİNE,
+II-Sanık hakkında işyeri dokunulmazlığını bozma suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Sanık hakkında işyeri dokunulmazlığını bozma suçundan 5271 sayılı CMK’nın 231/5. maddesi uyarınca verilen hükmün açıklanmasının geri bırakılmasına ilişkin karara karşı, 5271 sayılı CMK’nın 231/12. maddesinde 06.12.2006 tarih ve 5560 sayılı Yasa ile ek fıkrası uyarınca itiraz yolu açık olup, temyiz olanağı bulunmadığından 5271 sayılı CMK’nın 264/1. maddesi uyarınca sanığın yasa yolu ile merciinde yanılması haklarını ortadan kaldırmayacağından, aynı maddenin 2. fıkrasına göre itirazı incelemeye yetkili ve görevli mahkemeye iletilmek üzere, dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığı’na İADESİNE,
+III-Sanık hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesine gelince;
+5237 sayılı TCK’nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi’nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanığın temyiz itirazları yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 24/02/2020 tarihinde oy birliği ile karar verildi.
