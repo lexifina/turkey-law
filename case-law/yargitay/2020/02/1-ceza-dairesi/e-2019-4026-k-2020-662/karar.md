@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2019/4026 E. , 2020/662 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürme
+HÜKÜM : Boyabat Ağır Ceza Mahkemesinin 29/03/2017 gün ve 2016/42 esas-2017/11 karar sayılı, sanığın "kasten öldürme" suçundan TCK'nin 81, 29, 62, 53. maddeleri uyarınca 10 yıl 10 ay hapis cezası ile cezalandırılmasına ilişkin hükmün, sanık müdafii ile katılanlar vekilinin yasal süresi içinde istinafı üzerine, Samsun Bölge Adliye Mahkemesi 1. Ceza Dairesinin 28/06/2017 gün ve 2017/1047 esas- 2017/1022 karar numaralı istinaf başvurusunun esastan reddine kararının, tarafların temyizi üzerine Yargıtay 1. Ceza Dairesinin 07/11/2018 gün ve 2018/2718 esas- 2018/4486 karar numaralı ilamıyla bozulması karşısında, Samsun Bölge Adliye Mahkemesi 1. Ceza Dairesinin 17/01/2019 gün ve 2018/3544 esas- 2019/171 karar numaralı, yerel mahkemenin mezkur kararının CMK'nin 280/2. maddesi uyarınca kaldırılarak, sanığın "kasten öldürme" suçundan, TCK'nin 81, 29, 62, 53. maddeleri uyarınca 12 yıl 6 ay hapis cezası ile cezalandırılması.
+
+TÜRK MİLLETİ ADINA
+
+Sanık müdafiinin yasal süresinden sonra olan duruşmalı inceleme isteminin CMK’nin 299. maddesi uyarınca reddine karar verilmiştir.
+Sanık ...’nın maktul ...’e yönelik kasten öldürme suçundan TCK’nin 81, 29 ve 62. maddeleri uyarınca 12 yıl 6 ay hapis cezası ile cezalandırılmasına ilişkin Samsun Bölge Adliye Mahkemesi 1. Ceza Dairesinin, bozma üzerine kurulan, 17.10.2019 gün ve 2018/3544 esas, 2019/171 sayılı kararında isabetsizlik görülmemiş olduğundan; sanık müdafiinin, eksik incelemeye, meşru müdafaaya, haksız tahrik derecesine, katılanlar vekilinin, suçun tasarlanarak işlendiğine, ceza miktarına yönelen ve yerinde görülmeyen temyiz itirazlarının, tebliğnamedeki düşünceye uygun olarak, 5271 sayılı CMK'nin 302/1. maddesi uyarınca ESASTAN REDDİNE, aynı Kanunun 304/1. maddesi uyarınca dosyanın Boyabat Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin Samsun Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24/02/2020 gününde oy birliği ile karar verildi.
