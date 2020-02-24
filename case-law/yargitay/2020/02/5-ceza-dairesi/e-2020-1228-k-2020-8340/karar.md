@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/1228 E. , 2020/8340 K.
+
+"İçtihat Metni"
+
+6136 sayılı Yasaya muhalefet ve zimmet suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Mersin 3. Ağır Ceza Mahkemesiyle Diyarbakır 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıklar ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Mersin 3. Ağır Ceza Mahkemesinin 2019/161 Esas sayılı davası ile Diyarbakır 2. Ağır Ceza Mahkemesinin 2019/394 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın Mersin 3. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, Mersin 3. Ağır Ceza Mahkemesinin 25/09/2019 gün ve 2019/161 E. 2019/347 K. sayılı kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 24/02/2020 tarihinde oy birliğiyle karar verildi.
