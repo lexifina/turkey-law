@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2019/3016 E. , 2020/1899 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Nizip 1. Asliye Hukuk Mahkemesince bozmaya uyularak verilen 28/03/2019 tarih ve 2018/269-2019/517 sayılı kararın Yargıtayca incelenmesinin davacı vekili tarafından istenildiği ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalıya 10.800 USD karşılığı taşıma işi yaptığını, davalının sadece 4.000 USD tutarındaki kısmını ödediğini, bakiye 6.800 USD'nin TL karşılığı olarak tahsili amacıyla başlatılan icra takibine davalının itirazının haksız olduğunu ileri sürerek itirazın iptalini ve icra inkar tazminatının tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama ve tüm dosya kapsamına göre, iş bu itirazın iptali davasına konu ödeme emrinin Nizip İcra Hukuk Mahkemesinin 2015/19 Esas sayılı dosyası üzerinden yapılan yargılama sonucunda iptaline karar verildiği, ödeme emrinin bu şekilde iptal edilmesinden sonra davalı tarafa usulüne uygun olarak yeniden ödeme emri tebliğ edilmediğinin icra dosyanın incelenmesi neticesinde anlaşıldığı, keza davacının icra müdürlüğüne hitaben yeniden ödeme emri gönderilmesine ilişkin bir talebine de icra dosyasında rastlanılmadığı, borçluya usulüne uygun bir ödeme emri gönderilmesinin itirazın iptali davasının esastan incelenebilmesinin şartlarından olduğu gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 10,00 TL temyiz ilam harcının temyiz edenden alınmasına, 24/02/2020 tarihinde oybirliğiyle karar verildi.
