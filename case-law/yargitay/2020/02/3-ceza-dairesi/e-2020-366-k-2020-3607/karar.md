@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2020/366 E. , 2020/3607 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, tehdit
+HÜKÜMLER : Mahkumiyet, beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Yargıtay 4. Ceza Dairesinin 24.06.2019 tarih, 2017/17975 Esas ve 2019/11610 Karar sayılı ilamı ile dosyanın eksikliğin giderilmesi için Yargıtay Cumhuriyet Başsavcılığına geri gönderilmesine karar verildiği, Yargıtay Cumhuriyet Başsavcılığınca 13.07.2019 tarih, 2016/205690 numaralı tebliğname düzenlenerek eksikliğin giderildiği ve temyiz incelemesi için dosyanın Yargıtay 4. Ceza Dairesine gönderildiği, Yargıtay 4. Ceza Dairesi tarafından temyiz incelemesi yapılarak, 11.11.2019 tarih, 2019/5957 Esas ve 2019/17529 Karar sayılı ilam ile sanık ... hakkında katılan ...'a yönelik kasten yaralama suçundan kurulan mahkumiyet hükmüne ilişkin sanık ... müdafiinin temyiz isteğinin reddine, sanık ... hakkında katılan ...'a yönelik kasten yaralama suçundan kurulan beraat hükmünün onanmasına, sanık ... hakkında katılan ...'a yönelik tehdit suçundan kurulan mahkumiyet hükmünün ise bozulmasına karar verildiği, akabinde Yargıtay Cumhuriyet Başsavcılığınca dosyanın gereği için mahalline iade edildiği, ancak mahkemece sehven Yargıtay 4. Ceza Dairesinin 24.06.2019 tarih, 2017/17975 Esas ve 2019/11610 Karar sayılı ilamı ile dosyanın eksikliğin giderilmesi için Yargıtay Cumhuriyet Başsavcılığına geri gönderildiğinden bahisle, 25.12.2019 tarihli temyiz formu düzenlenerek dosyanın Dairemize gönderildiği anlaşılmakla; Yargıtay 4. Ceza Dairesinin 11.11.2019 tarih, 2019/5957 Esas ve 2019/17529 Karar sayılı ilamı ile temyizen incelenen dosyanın gereği yerine getirilmek üzere mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.02.2020 gününde oy birliğiyle karar verildi.
