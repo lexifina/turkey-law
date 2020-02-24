@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2019/2592 E. , 2020/1699 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Beraat
+
+Sanık hakkında “2004, 2005 ve 2006 takvim yıllarında sahte fatura düzenleme” suçundan kamu davası açıldığı, ancak bu suçlara ilişkin 213 sayılı VUK’nin 367. maddesine göre verilmiş bir mütalaanın bulunmadığı anlaşılmış ise de, zamanaşımı olumsuz bir muhakeme şartı olarak kovuşturmaya engel olacağından, 5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri karşısında; sanığa yüklenen “2004 takvim yılında sahte fatura düzenleme” suçunun cezasının türü ve üst sınırına göre, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK’nin 102/4. maddesinde öngörülen asli dava zamanaşımının, suç tarihinden iddianame tarihine kadar; “2005 takvim yılında sahte fatura düzenleme” suçuna ilişkin 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suç tarihinden hüküm tarihine kadar; “2006 takvim yılında sahte fatura düzenleme” suçu yönünden ise, 5237 sayılı TCK'nin 66/1-e maddesinde öngörülen asli dava zamanaşımının, kesici son işlem olan sanığın sorgusunun yapıldığı 14.09.2010 tarihinden hüküm tarihine kadar gerçekleştiği gözetilmeden, yargılamaya devamla beraat hükümleri kurulması,
+
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca hükümlerin BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 24.02.2020 tarihinde oy birliğiyle karar verildi.
