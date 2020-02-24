@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2017/5326 E. , 2020/1892 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : CMK'nın 223/2-c maddesi uyarınca beraat
+
+Taksirle öldürme suçundan sanığın beraatine ilişkin hüküm, katılanlar vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Olay günü saat 04:00 sularında, sanık sürücünün yaklaşık iki saat önce direksiyonuna geçtiği otobüsle, yerleşim yeri içindeki, yol bakım çalışmaları dolayısıyla gidiş-geliş olmak üzere karşılıklı iki şerit üzerinden trafik akışının devam ettiği, asfalt kaplama, düz, kuru, eğimsiz ve aydınlatmanın bulunmadığı yolda, kendi şeridinde seyir halindeyken, karşı yönden gelip şerit ihlali yapan sürücü ...'ın idaresindeki otomobille, kendi kullanımındaki şerit üzerinde çarpıştığı, her iki aracın da kendi gidiş istikametlerine göre sağ taraflarından yoldan çıktığı, sanığın idaresindeki otobüsün orta refüj üzerindeki su kanalını aşarak trafiğe kapalı alan yolun kenarındaki bariyerleri de aşarak yan yattığı, meydana gelen kaza neticesinde otomobil sürücüsü ..., aynı otomobilde yolcu olarak bulunan ..., ..., ... ile sanığın kullandığı araç içinde yolcu olarak bulunan...ın öldüğü, on sekiz katılanın basit tıbbi müdahale ile giderilebilir şekilde, bir katılanın basit tıbbi müdahale ile giderilemeyecek şekilde, bir katılanın hayati tehlike geçirecek ve kemik kırığı oluşacak şekilde, bir katılanın ise kemik kırığı oluşacak şekilde yaralandığı olaya ilişkin;
+Yapılan yargılama sonunda, yüklenen suç açısından sanığın taksirinin bulunmadığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılanlar vekilinin sanığın kusur bulunduğu ve cezalandırılması gerektiğine ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 24/02/2020 tarihinde oy birliğiyle karar verildi.
