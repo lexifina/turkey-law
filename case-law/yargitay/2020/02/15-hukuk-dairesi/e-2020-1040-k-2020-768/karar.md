@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2020/1040 E. , 2020/768 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... arasındaki davadan dolayı ... Asliye Hukuk Mahkemesince verilen 15.05.2015 gün ve 2013/24 E.-2015/160 K. sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Taraflar arasındaki uyuşmazlık, adi ortaklık ilişkisinden kaynaklanmaktadır. Kararın temyizen incelenmesi görevi Yargıtay Yüksek 3. Hukuk Dairesi'ne aittir. Ne var ki dosya 1. Hukuk Dairesi'nin görevsizlik kararı üzerine Dairemize Hukuk İşbölümü İnceleme Kurulu tarafından incelenmeksizin gönderildiğinden 6723 sayılı Danıştay Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 21/2. maddesi ile değişik 2797 sayılı Kanun'un 60/3. maddesi gereğince dosyanın Hukuk İşbölümü İnceleme Kurulu'na gönderilmesi gerekmiştir.SONUÇ: Yukarıda açıklanan nedenlerle dosyanın Yargıtay Yüksek Hukuk İşbölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 25.02.2020 gününde oybirliğiyle karar verildi.
