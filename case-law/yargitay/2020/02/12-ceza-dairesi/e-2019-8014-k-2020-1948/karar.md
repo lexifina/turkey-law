@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2019/8014 E. , 2020/1948 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Trafik güvenliğini tehlikeye sokma
+Hüküm :TCK’nın 179/3-2, 62/1, 53/1-3, 58/6. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanığın 2,21 promil alkollü vaziyette araç kullanırken tek taraflı maddi hasarlı trafik kazasına sebebiyet vermesi şeklinde gerçekleşen olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+Hükmolunan cezanın, 5237 sayılı TCK'nın 58. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine ve mükerrir hakkında cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına karar verilirken tekerrüre esas alınan ilamda sanığın birden fazla mahkumiyetinin bulunması sebebiyle en ağır ilamın tekerrüre esas alınması gerektiği gözetilmeden, birden fazla mahkumiyetin tekerrüre esas alınması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının dördüncü bendinin hükümden çıkarılarak yerine “Sanığın adli sicil kaydında bulunan,...1. Sulh Ceza Mahkemesine ait 28.10.2010 tarih, 2010/701 Esas, 2010/992 Karar sayılı, TCK’nın 125/1, 124/3-a, 125/4, 62/1, 52/2. maddeleri gereği verilen ve 25.12.2013 tarihinde kesinleşen 7080 TL adli para cezası mahkumiyetine ilişkin ilam tekerrüre esas olup, sanık hakkında hükmolunan hapis cezasının, 5237 sayılı TCK'nın 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine,” ibaresinin eklenmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 25.02.2020 tarihinde oybirliğiyle karar verildi.
