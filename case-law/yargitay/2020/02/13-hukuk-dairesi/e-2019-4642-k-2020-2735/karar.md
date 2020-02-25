@@ -1,0 +1,11 @@
+13. Hukuk Dairesi 2019/4642 E. , 2020/2735 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı ilk derece mahkemesi sıfatıyla ... 4. Asliye Hukuk Mahkemesince verilen 2017/84 Esas 2018/644 Karar sayılı davanın reddine yönelik olarak verilen hükme karşı yapılan istinaf başvurusunun esastan reddine dair ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi'nin 2019/1533-2019/1457 karar sayılı kararının süresi içinde davacılar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+K A R A R
+Dava, satışı yapılan taşınmazın ayıplı olduğundan bahisle sözleşmenin iptali ile satış bedeli olarak ödenen 85.000,00 TL’nin tahsili istemine ilişkindir.
+İlk Derece Mahkemesince, davanın reddine karar verilmiş, davacılar vekilinin istinaf başvurusu üzerine 11.04.2019 tarihli ek kararla, davacının istinaf başvurusunun süresinde olmadığı gerekçesiyle istinaf başvurusunun reddine karar verilmiş; karara karşı, davacı vekili istinaf başvurusunda bulunmuştur.
+... Bölge Adliye Mahkemesi 5. Hukuk Dairesince, yerel mahkemenin istinaf isteminin süresinde olmadığından reddine dair verdiği 11.04.2019 tarihli kararın davacılar vekiline 25.04.2019 tarihinde tebliğ edildiği, istinaf başvurusunun ise yasal süresi geçtikten sonra 16.05.2019 tarihinde yapıldığı gerekçesiyle ek karara yönelik istinaf dilekçesinin 6100 sayılı HMK.'nun 346/2. maddesi gereğince süresinde olmadığından reddine, karar verilmiştir.
+... Bölge Adliye Mahkemesi 5. Hukuk Dairesinin kararı davacılar vekili tarafından temyiz edilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+SONUÇ: Dosya kapsamının birlikte değerlendirilmesiyle yapılan inceleme sonucunda, uyuşmazlığa uygulanması gereken hukuk kurallarına göre, Bölge Adliye Mahkemesi kararında bir isabetsizlik bulunmadığından, yerinde olmayan bütün temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda dökümü yazılı 10,00 TL. kalan harcın temyiz eden davacılardan alınmasına, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 25/02/2020 gününde oybirliğiyle karar verildi.
