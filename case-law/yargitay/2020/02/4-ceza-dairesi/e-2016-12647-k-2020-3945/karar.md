@@ -1,0 +1,8 @@
+4. Ceza Dairesi 2016/12647 E. , 2020/3945 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, yaralama
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Hükümde, "müşteki sanıklar ... ile ...'in arasında alacak verecek meselesi olduğu, olay tarihinde müşteki sanık ... ile ...'ın birlikte ikametlerinde oturdukları sırada diğer müşteki şüpheli ...'in alacağını istemek amacı ile ikametlerine gelip kapıyı çaldığı, burada tarafların arasında paranın ödenmesi konusunda tartışma yaşandığı, müşteki sanık ...'in diğer müşteki sanıklara hitaben ele geçirilemeyen bıçakla "paramı vereceksiniz lan" diyerek silahla tehdit ve hakaret suçunu işlediği, yaşanan tartışmanın karşılıklı yumruklaşmaya döndüğü, bu kavga sonucunda ...'in ele geçirilemeyen bıçakla vurmak sureti ile ... ve ...'i alınan doktor raporlarına göre basit tıbbi müdahale ile giderilebilecek şekilde yaraladığı" şeklinde kabul edilen eylemlere Yargıtay Kanunu’nun 14. maddesine, Yargıtay Büyük Genel Kurulunun kararına, sanık hakkında hukuki alacağın tahsili amacıyla tehdit suçundan hüküm kurulmasına, Ceza Daireleri Başkanlar Kurulu'nun 27/12/2016 tarihli ve 2016/215, 19/04/2017 tarihli ve 2017/110 sayılı kararlarının içeriğine, Yargıtay Ceza Genel Kurulu'nun 13/12/2018 tarihli ve 2017/402 esas, 2018/644 sayılı kararına ve temyizin kapsamına göre, işin incelenmesi Yüksek 6. Ceza Dairesinin görevine girdiğinden, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 25/02/2020 tarihinde oybirliğiyle karar verildi.
