@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2018/4414 E. , 2020/2688 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı banka, ticari faaliyetlerini devam ettirdiği dönemde davalının, bankanın ... Şubesinden 18/05/2000 tarihli bireysel kredi sözleşmesi ile kredi kullanan davalı ve müşterek borçlu-müteselsil kefilleri aleyhine icra takibi başlatıldığını ve icra takibine itiraz edildiğini belirterek itirazın iptali ile takibin devamına, %20 oranında icra inkar tazminatına hükmedilmesini istemiştir.
+Davalı, davaya cevap vermemiştir.
+Mahkemece, davanın kısmen kabulü ile ... 8. İcra Müdürlüğünün 2013/13789 E sayılı takip dosyasında yapılan itirazın iptaliyle takibin 752,80 TL alacak, 1.604,22 TL faiz 80,22 TL BSMV olmak üzere toplam 2.437,24 TL üzerinden devamına karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-Davanın açıldığı tarihte yürürlükte bulunan 6502 Sayılı Tüketicinin Korunması Hakkında Kanunun 3. maddesine göre tüketici; ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi, tüketici işlemi; mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder.
+6502 sayılı yasanın 73. maddesi, bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür.
+Bir hukuki işlemin sadece 6502 Sayılı Yasada düzenlenmiş olması tek başına o işlemden kaynaklanan uyuşmazlığın tüketici mahkemesinde görülmesini gerektirmez. Bir hukuki işlemin 6502 sayılı Yasa kapsamında kaldığının kabul edilmesi için taraflardan birinin tüketici olması gerekir.
+Eldeki davada taraflar arasındaki temel ilişki, kullanılan bireysel kredi sözleşmesinden kaynaklanmakta olup, kredi kullanan davalı tüketici konumundadır. Bu nedenle taraflar arasındaki hukuki ilişkinin tüketici işlemi olduğu ve bu itibarla davaya bakmakla Tüketici Mahkemelerinin görevli bulunduğu anlaşılmaktadır. Görev kamu düzenine ilişkin olup yargılamanın her aşamasında re'sen gözetilir. O halde mahkemece, davaya bakmakla Tüketici Mahkemeleri görevli olduğundan görevsizlik kararı verilmesi gerekirken, yazılı şekilde davanın esasının görülmüş olması usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre davacının temyiz itirazlarının bu aşamada incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA, (2) nolu bentte açıklanan nedenle davacının temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 25/02/2020 gününde oybirliğiyle karar verildi.
