@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2019/17582 E. , 2020/3840 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanığın eylemini eşine karşı silahtan sayılan terlikle gerçekleştirdiği olayda, birden fazla nitelikli hal (TCK'nin 86/3-a ve 86/3-e) ihlaline neden olan sanık hakkında TCK'nin 86/2 maddesince temel cezaya hükmedilirken meydana gelen zararın ağırlığı ve kastının yoğunluğu da dikkate alınarak TCK'nin 61 ve TCK'nin 3. maddesindeki orantılılık ilkesi gözetilerek alt sınırdan uzaklaşılmaması aleyhe temyiz olmadığından ve kasti suçtan verilen hapis cezasına mahkumiyetin kanuni sonucu olarak, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de; bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Sanığın adli sicil kaydında yer alan Mersin 3. Ağır Ceza Mahkemesinin 12.09.2007 tarih, 2007/199 Esas - 2007/301 Karar sayılı ilamının, tekerrüre esas alınan ilamdan daha ağır ceza içerdiği gözetilmeden, daha az cezayı içeren ilamın tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK’un 322. maddesi gereğince, hükmün TCK'nin 58. maddesinin uygulanmasına ilişkin fıkrasından "Silifke 2. Asliye Ceza Mahkemesinin 2006/268 Esas ve 2009/143 Karar sayılı ilamı ile 2 yıl hapis cezasına çarptıldığı, bu ilamın 16.04.2013 tarihinde kesinleştiği'' ibaresi çıkartılarak yerine "Mersin 3. Ağır Ceza Mahkemesinin 12.09.2007 tarih, 2007/199 Esas - 2007/301 Karar sayılı ilamı ile 6 yıl hapis cezasına çarptırıldığı, bu ilamın 09.10.2007'de kesinleştiği'' ibaresinin eklenmesi, suretiyle hükmün DÜZELTİLEREK ONANMASINA, tekerrüre esas alınan ceza yönünden CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınmasına, 25.02.2020 gününde oy birliğiyle karar verildi.
