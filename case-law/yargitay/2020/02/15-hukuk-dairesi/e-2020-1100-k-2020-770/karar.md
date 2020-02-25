@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2020/1100 E. , 2020/770 K.
+
+"İçtihat Metni"Mahkemesi:... Bölge Adliye Mahkemesi 15. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı olan Bölge Adliye Mahkemesi Hukuk Dairesince verilen kararın temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve HMK 355. maddedeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş ve verilen kararda bir isabetsizlik görülmemiş olmasına ve özellikle gerekçeli kararın davalı vekiline 15.08.2017 tarihinde tebliğ edildiği, istinaf süresinin 07.09.2017 tarihine kadar uzadığı, istinaf başvurusunun süresinden sonra 11.09.2017 tarihinde yapılmış olduğunun anlaşılmasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye 4.286,00 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, 6100 sayılı HMK 373. madde hükümleri gözetilerek dosyanın ilk derece mahkemesine, karardan bir örneğin ise Bölge Adliye Mahkemesi Hukuk Dairesine gönderilmesine, 25.02.2020 gününde kesin olmak üzere oybirliğiyle karar verildi.
