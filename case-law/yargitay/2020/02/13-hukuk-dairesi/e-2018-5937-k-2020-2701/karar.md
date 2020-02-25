@@ -1,0 +1,5 @@
+13. Hukuk Dairesi 2018/5937 E. , 2020/2701 K.
+
+"İçtihat Metni" ... ve diğer 41 kişi vekilleri avukat ... ile 1-... vekili avukat ..., 2-... vekili avukat ..., 3-... A.Ş. (İhlas Sigorta) vekili avukat ..., 4-...Sarartma Paketleme İhr. İth. ve Paz. Ltd. Şti. vekili avukat ... aralarındaki dava hakkında Tarsus 1. Asliye Hukuk Mahkemesinden verilen 16/04/2014 tarih ve 2014/58-2014/162 sayılı hükmün Dairemizin 20/05/2015 tarih ve 2014/23546-2015/16162 sayılı ilamıyla düzeltilerek onanmasına karar verilmişti. Süresi içinde davalı-... Sarartma Paketleme İhr. İth. ve Paz. Ltd. Şti. avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+KARAR
+Temyiz ilamında belirtilen gerektirici nedenler karşısında usulün 440. maddesinde sayılan nedenlerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE ve aynı kanunun 442.maddesi hükmünce 465,00 (dörtyüzaltmışbeş) TL para cezası ile aşağıda dökümü yazılı 55,70 TL. kalan harcın davalı-Serhat Narenciye Sarartma Paketleme İhr. İth. ve Paz. Ltd. Şti.'ne yükletilmesine, 25/02/2020 gününde oybirliğiyle karar verildi.
