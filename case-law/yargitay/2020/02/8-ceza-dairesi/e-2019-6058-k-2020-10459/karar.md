@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2019/6058 E. , 2020/10459 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Ağır Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Anayasa'nın hak arama hürriyeti kenar başlıklı 36. maddesinin 1. fıkrasında, herkesin, meşru vasıta ve yollardan faydalanmak suretiyle yargı mercileri önünde davacı veya davalı olarak iddia ve savunma ile adil yargılanma hakkına sahip olduğu, Avrupa İnsan Hakları Sözleşmesi (AİHS)’nin adil yargılanma hakkı kenar başlıklı 6. maddesinin 3. fıkrasının (c) bendinde, bir suç ile itham edilen herkesin kendisine yöneltilen suçlamanın niteliği ve nedeninden en kısa zamanda, anladığı bir dille ve ayrıntılı olarak haberdar edilmek ve savunmasını hazırlamak için gerekli zamana ve kolaylıklara sahip olmak hakkının bulunduğu, 5271 sayılı Ceza Muhakemesi Kanununun ifade ve sorgunun tarzı kenar başlıklı 147. maddesinin 1. fıkrasında, sorgu sırasında sanığın sahip olduğu hakların belirtildiği, aynı kanunun duruşmanın başlaması kenar başlıklı 191. maddesinde de duruşmaya başlamadan önce, iddianame veya iddianame yerine geçen belgenin okunacağı, sanığa yüklenen suç hakkında açıklamada bulunmamasının kanuni hakkı olduğu ve 147. maddedeki diğer hakların bildirileceğinin yazılı bulunduğu belirtilmesine rağmen, sanığın Anayasa'nın 36/1, AİHS 6/3, CMK.nın 147 ve 191. maddeleri uyarınca Üsküdar Çocuk Ağır Ceza Mahkemesi'nde yasaya uygun olarak sorgusunun yapılmadığı gibi, hükmün açıklanmasına konu İstanbul Anadolu Çocuk Ağır Ceza Mahkemesi'nde de savunmasının usulüne uygun olarak alınmamak suretiyle savunma hakkının kısıtlanması,
+Yasaya aykırı, sanık müdafii ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 25.02.2020 gününde oybirliğiyle karar verildi.
