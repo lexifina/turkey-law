@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2020/149 E. , 2020/2029 K.
+
+"İçtihat Metni"
+MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ
+
+Dairemizin 08/10/2019 tarihli 2018/4873 E.-2019/6296 K. sayılı kararı ile davalıların kanun yoluna ilişkin harç ve giderler bakımından adli yardım talebinin HMK'nın 337/2. maddesi uyarınca reddine karar verilmiştir. Davalılar tarafından adli yardım talebinin reddine ilişkin Dairemiz kararına süresi içinde itiraz edilmiştir. HMK 337/2. maddesi gereğince adli yardım talebinin reddine ilişkin kararlara karşı, tebliğinden itibaren bir hafta içinde kararı veren mahkemeye dilekçe vermek suretiyle itiraz edilebilir. Kararına itiraz edilen mahkeme, itirazı incelemesi için dosyayı o yerde adli yardım talebi yapılan hukuk mahkemesinin birden fazla dairesinin bulunması halinde, numara olarak kendisini izleyen daireye, son numaralı daire için birinci daireye, o yerde adli yardım talebi yapılan hukuk mahkemesinin tek dairesi bulunması halinde ise aynı işlere bakmakla görevli en yakın mahkemeye gönderir. İtiraz incelemesi neticesinde verilen karar kesindir. Dairemizce verilen karara ilişkin itirazı incelemeye yetkili merci Yargıtay 12. Hukuk Dairesi olup davalıların adli yardım talebinin reddine ilişkin itirazını değerlendirmek üzere dosyanın Yargıtay 12. Hukuk Dairesi'ne gönderilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dava dosyasının Yargıtay 12. Hukuk Dairesine GÖNDERİLMESİNE, 25/02/2020 tarihinde oybirliğiyle karar verildi.
