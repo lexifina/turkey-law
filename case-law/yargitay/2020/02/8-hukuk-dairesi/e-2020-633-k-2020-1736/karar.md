@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2020/633 E. , 2020/1736 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İstihkak
+
+KARAR
+
+Gerekçeli karar ile temyiz harç ve giderlerinin tamamlanmasına ilişkin muhtıra davalı üçüncü kişi vekili ...’ın vekaletnamede yer alan ve dilekçelerinde yer verdiği adresine tebliğ edilmiştir. Mahkemece ek karar ile, temyiz harç ve giderinin tamamlanmadığı gerekçesi ile temyiz başvurusunun yapılmamış sayılmasına karar verilmiş, anılan karar ise davalı üçüncü kişi vekili adına farklı bir adrese Tebligat Kanunu'nun 21. maddesi uyarınca tebliğ edilmiştir. 7201 sayılı Tebligat Kanunu’nun 10. maddesine göre tebligat, tebliğ yapılacak şahsa bilinen en son adresinde yapılır. Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır. Öte yandan, ek kararın vekile tebliğine ilişkin tebliğ mazbatasında "muhatap tevziat saatlerinde adresinde bulunmadığından" ibaresi yazılı olup, vekilin bulunmama sebebinin tespiti yapılmadan Tebligat Kanunu'nun 21. maddesi uyarınca tebligat yapılmıştır.
+Öte yandan, 7201 sayılı Tebligat Kanunu’nun Elektronik Tebligat başlıklı 7/a maddesinin birinci fıkrası; “Aşağıda belirtilen gerçek ve tüzel kişilere tebligatın elektronik yolla yapılması zorunludur.” hükmünü içerir. Yine aynı maddenin 1/9. fıkrasına göre de, baro levhasına yazılı avukatların bu kapsamda olduğu, 3. fıkrasında; birinci ve ikinci fıkra hükümlerine göre elektronik yolla tebligatın zorunlu bir sebeple yapılamaması hâlinde, bu Kanunda belirtilen diğer usullerle tebligat yapılabileceği düzenlemeleri yer almaktadır.
+Buna göre, davalı üçüncü kişi vekiline ek kararın 7201 sayılı Tebligat Kanunu'nun ilgili hükümleri uyarınca usulüne uygun olarak tebliğ edilerek temyiz süresinin beklenilmesi, ondan sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın Yerel Mahkemesine GERİ ÇEVRİLMESİNE, 25.02.2020 tarihinde oy birliğiyle karar verildi.
