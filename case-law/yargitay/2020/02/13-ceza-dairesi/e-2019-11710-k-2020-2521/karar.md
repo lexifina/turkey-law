@@ -1,0 +1,10 @@
+13. Ceza Dairesi 2019/11710 E. , 2020/2521 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Suç tarihinde yürürlükte bulunan CMUK'un 231/6-a maddelerine göre, sanığın denetim süresi içersinde yeniden suç işlemesi halinde hükmün açıklanabilmesi için bahse konu yeni suçtan mahkum olması gerektiği, sonradan işlendiğinden bahisle ihbara konu Adana 1.Asliye Ceza Mahkemesinin 2015/316E- 2015/799K sayılı kararında belirtilip, TCK'nın 141/1. maddesinde düzenlenen hırsızlık suçunun 02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı kanun ile değişik 5271 sayılı CMK'nın 253. maddesine göre uzlaşma kapsamında kalması ve sanık ile mağdur arasında 6763 sayılı Yasa ile değişik 5271 sayılı CMK' nın 253. ve 254. maddeleri gereğince uzlaştırma işlemi yapılması için dosyanın yeniden değerlendirilmesi lüzumu karşısında, ihbara konu suça ilişkin belirtilen işlemlerin akıbetinin mahkemesinden sorulup sonucuna göre hükmün açıklanıp açıklanamayacağının tartışılması zorunluluğu,
+2-Yargıtay incelemesine tabi olan ve kesinleşmesi halinde infaza verilecek hükmün, açıklanan hüküm olması karşısında; 5271 sayılı CMK'nın 230 ve 223. maddeleri gereğince kararın dayandığı tüm kanıtların, bu kanıtlara göre ulaşılan sonuçların, iddia, savunma, tanık anlatımları ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eyleminin ve yüklenen suçun unsurlarının nelerden ibaret olduğunun, hangi gerekçe ile hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması ve bu şekilde cezanın şahsileştirilmesi gerekirken, açıklanan ilkelere uyulmadan önceki karara yollama yapılmak suretiyle Anayasa'nın 141/3 ve 5271 sayılı CMK'nın 34, 230, 232, ve 289/1-g (1412 sayılı CMUK'un 308/7) maddelerine aykırı davranılarak hükmün gerekçesiz bırakılması,
+Bozmayı gerektirmiş, sanık ...’ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 25/02/2020 tarihinde oybirliği ile karar verildi.
