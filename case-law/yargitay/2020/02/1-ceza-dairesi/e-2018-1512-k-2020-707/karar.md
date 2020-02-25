@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2018/1512 E. , 2020/707 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürme
+HÜKÜM : Sakarya 3. Ağır Ceza Mahkemesi'nin 26/01/2017 tarih 2016/274 esas 2017/28 karar sayılı, TCK'nin 82/1-a, 29 ve 53. maddeleri uyarınca 20 yıl hapis cezasına ilişkin hükme yönelik katılanlar vekili ile sanık müdafii tarafından bulunulan istinaf başvurusunun sanık müdafiinin talebi yönünden kabulü ile anılan hükmün kaldırılarak, TCK'nin 81/1, 29, 62/1 ve 53. maddeleri uyarınca sanığın 10 yıl hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Sanık ... hakkında maktul ...’e yönelik nitelikli kasten öldürme suçundan ilk derece mahkemesince kurulan mahkumiyet hükmüne karşı istinaf kanun yoluna başvurulması üzerine, İstanbul Bölge Adliye Mahkemesi 1. Ceza Dairesinin, duruşma açıp, önceki hükmü kaldırmak suretiyle verdiği kasten öldürme suçuna ilişkin, 19.06.2017 gün, 2017/229 E. ve 2017/560 K. sayılı mahkumiyet kararına karşı; sanık ... müdafii ile katılanlar ... ile ... vekilinin yasal süresi içerisinde yapmış oldukları temyiz talepleri üzerine yapılan incelemede,
+İstanbul Bölge Adliye Mahkemesi 1. Ceza Dairesinin 19.06.2017 gün, 2017/229 E. ve 2017/560 K. sayılı sayılı kararında isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin temyiz dilekçesi ve duruşmalı incelemedeki; sübuta yönelen, katılanlar ... ile ... vekilinin ise; suç vasfına ve sanık hakkında tahrik indirimi uygulanmaması gerektiğine yönelen temyiz itirazları yerinde görülmediğinden, temyiz başvurularının 5271 sayılı CMK’nin 302/1. maddesi uyarınca tebliğnamedeki düşünceye uygun olarak ESASTAN REDDİNE, aynı Kanunun 304/1. maddesi uyarınca, dosyanın Sakarya 3. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin İstanbul Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE ve hükmolunan ceza miktarına ve tutuklulukta geçen süreye göre tahliye talebinin reddine, 25.02.2020 gününde oy birliği ile karar verildi. 25/02/2020 gününde verilen işbu karar Yargıtay Cumhuriyet savcısı ...'ın huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...'in yokluğunda 27/02/2020 gününde usulen ve açık olarak anlatıldı.
