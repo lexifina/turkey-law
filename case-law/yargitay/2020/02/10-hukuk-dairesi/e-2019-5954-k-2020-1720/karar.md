@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2019/5954 E. , 2020/1720 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, itirazın iptali ile icra inkar tazminatı istemine ilişkindir.
+Mahkemece, bozmaya uyularak yapılan yargılama neticesinde ilamında belirtildiği şekilde karar verilmesine yer olmadığına karar verilmiştir.
+Hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-)Yasa Koyucu tarafından, 25.02.2011 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren, 6111 sayılı Yasa'nın 59. maddesi ile 2918 sayılı Karayolları Trafik Kanunu'nun 98. maddesi değiştirilmiş, anılan değişiklik ile trafik kazaları sebebiyle üniversitelere bağlı hastaneler ve diğer bütün resmî ve özel sağlık kurum ve kuruluşlarının sundukları sağlık hizmet bedelleri, kazazedenin sosyal güvencesi olup olmadığına bakılmaksızın Sosyal Güvenlik Kurumu tarafından karşılanacağı esası getirilmiştir.
+6111 sayılı Kanun'un, yayımı tarihinde yürürlüğe giren Geçici 1. maddesi ile de bu Kanunun yayımlandığı tarihten önce meydana gelen trafik kazaları nedeniyle sunulan sağlık hizmet bedelleri, yine Sosyal Güvenlik Kurumu tarafından karşılanacağı belirtilmiştir. Tedavi giderleri kapsamında, sigorta şirketlerinin ve Güvence Hesabının, sürücünün ve işletenin, zorunlu olarak sigorta teminatına bağlanması nedeniyle yasadan ve sözleşmeden doğan bu yükümlülüğü, 6111 sayılı Yasa ile getirilen düzenlemenin yürürlüğe girmesi ile sona erdirilmiş bulunmaktadır.
+Eldeki davada, 6111 sayılı Yasa'nın 59 ve Geçici 1. maddeleri gereği, trafik kazaları nedeniyle oluşan tedavi giderlerinin dava tarihinde yürürlükte olan kanun maddeleri gereği talep edilememesi, bir başka deyişle kurum alacağının yalnızca tedavi giderlerinden oluşması ve 6111 sayılı Kanun'un ilgili maddeleri yürürlüğe girdikten sonra eldeki davanın açılmış olması karşısında davanın reddi gerekirken karar verilmesine yer olmadığına hükmedilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu aykırılıkların giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının ilk bendinde yer alan "Konusuz kalan dava hakkında karar verilmesine yer olmadığına" ibaresinin silinmesi ile yerine “Davanın reddine” ibaresinin yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA, 26.02.2020 gününde oybirliğiyle karar verildi.
