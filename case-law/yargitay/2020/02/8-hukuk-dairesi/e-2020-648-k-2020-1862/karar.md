@@ -1,0 +1,17 @@
+8. Hukuk Dairesi 2020/648 E. , 2020/1862 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İstihkak
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup hükmün davacı üçüncü kişi vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+K A R A R
+
+Davacı üçüncü kişi vekili, alacaklı vekilince, davalı borçlu ... Su Ürünleri İth. İhr. San. Tic. Ltd. Şti aleyhine takibe başlandığını, alacaklı vekilinin talebi üzerine müvekkilinin, ".... Cadde No:74-76 Kısıkköy/MENDERES" adresindeki işyerinde haciz yapıldığını ancak borçlu şirketin adresinin "3. Cadde No:77 Kısıkköy/Menderes" olduğunu, haciz işleminin borçlu elinde değil müvekkil şirketin elinde ve adresinde yapıldığını, bu nedenle İİK'nin 97. madde hükmünün uygulanma yerinin olmadığını, alacaklı vekili tarafından borçluya ait adres ile müvekkil şirkete ait adresin aynı adres olduğu ve aranın duvar örülerek bölündüğünün iddia edilmekte olduğunu, ancak bu hususun da doğru olmadığını, bu adresin müvekkili tarafından kiralandığını, haczedilen menkul malların müvekkili şirkete ait olduğunu, haczedilen soğuk hava sistemleri iç ve dış üniteler ve diğer bazı cihazların Menderes İcra Müdürlüğünün 2013/389 talimat sayılı dosyasından 11.06.2012 tarihli icra ihalesi ile satın alındığını belirterek, davanın kabulünü istemiştir.
+Davalı alacaklı vekili, davanın reddini savunmuştur.
+Mahkemece, borçlu şirket ile davacı şirket arasında esasen organik bağ ve muvazaalı işlemler bulunduğu, her iki şirketin de aynı iş kolunda faaliyet gösterdiği gerekçesi ile davanın reddine karar verilmiş, karar davacı üçüncü kişi vekili tarafından temyiz edilmiştir.
+Dava, üçüncü kişinin İİK’nin 96 vd. maddelerine dayalı istihkak iddiasına ilişkindir.
+1.Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, mevcut deliller Mahkemece takdir edilerek karar verildiğine, takdirde bir isabetsizlik bulunmadığına göre davacı üçüncü kişi vekilinin aşağıdaki bendin dışında kalan temyiz itirazları yerinde görülmemiştir.
+2.Davacı üçüncü kişi vekilinin vekalet ücretine ilişkin temyiz itirazlarının incelenmesinde; karar tarihi itibarı ile yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca hacizli malların değeri ile alacak miktarından hangisi az ise onun üzerinden hesaplanacak nispi vekâlet ücretine hükmedilmesi gerekir. Somut olayda, alacak miktarı davaya konu mahcuzların toplam değerinden az olduğundan avukatlık ücretinin bu miktar üzerinden hesap edilmesi gerekirken Mahkemece alacaklı lehine mahcuz malların değeri üzerinden vekalet ücretine hükmedilmesi doğru olmamıştır.
+Ne var ki yapılan bu yanlışlığın giderilmesi, yargılamanın tekrarını gerektirir nitelikte görülmediğinden, davacı üçüncü kişinin bu yöndeki temyiz itirazının kabulü ile hükmün düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı 3. kişi vekilinin temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle, davacı üçüncü kişi vekilinin vekalet ücretine yönelik temyiz itirazlarının kabulüne ve kararın hüküm fıkrasının .... bendindeki “ 7940-TL...,” ibaresinin çıkarılarak yerine “ 5.087,00 TL..,” ibaresinin yazılmasına, hükmün düzeltilen bu şekli ile ONANMASINA, taraflarca İİK'nin 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, peşin harcın istek halinde temyiz edene iadesine, 26.02.2020 tarihinde oy birliğiyle karar verildi.
