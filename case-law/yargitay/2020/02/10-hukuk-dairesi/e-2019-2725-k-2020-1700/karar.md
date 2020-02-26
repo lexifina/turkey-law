@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2019/2725 E. , 2020/1700 K.
+
+"İçtihat Metni"
+Dava, ödeme emrinin iptali istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın karar verilmesine yer olmadığına dair verilen karara karşı davalı Kurum vekili tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 11. Hukuk Dairesince istinaf başvurusunun kabulü ile dava hakkında karar verlmesine yer olmadığına karar verilmiştir.
+... Bölge Adliye Mahkemesi 11. Hukuk Dairesince verilen kararın, taraf vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosya kapsamından, her ne kadar davacıya yapılan takibin iptal edildiğinden dolayı karar verilmesine yer olmadığına karar verilmiş ise de; dava dilekçesinde belirtilen takip numaraları, ödeme emri sayıları ile kurum yazılarında belirtilenler arasında çelişkilerin olduğu ve takibe konu ödeme emirlerinin kurumca iptal edilip edilmediği hususunda terddüt oluştuğu, bu bağlamda uyuşmazlığı aydınlatmaya yeterli belgelerin bulunmadığı anlaşılmakla; takibe ve davaya konu ödeme emirlerinin iptal edilip edilmediği davalı kurumdan sorularak, ilgili belgelerin dosya arasına celbedildikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 26/02/2020 gününde oybirliğiyle karar verildi
