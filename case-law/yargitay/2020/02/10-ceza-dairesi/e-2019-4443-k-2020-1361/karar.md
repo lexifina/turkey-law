@@ -1,0 +1,16 @@
+10. Ceza Dairesi 2019/4443 E. , 2020/1361 K.
+
+"İçtihat Metni"
+İNCELENEN KARARLA
+İLGİLİ BİLGİLER :
+Mahkeme :... 21. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti
+Hüküm : Değişen suç vasfına göre kullanmak için uyuşturucu madde bulundurma suçundan verilen denetimli serbestlik tedbirlerine uyulmaması nedeniyle hükmün açıklanması suretiyle mahkûmiyet
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Bozmaya uyulmakla, sanık hakkında suça konu 12/07/2008 tarihli eylemi nedeniyle "uyuşturucu madde ticareti yapma" suçundan dolayı açılan davada, yapılan kovuşturma sonucunda sanığın sabit olan eyleminin "kullanmak için uyuşturucu madde bulundurma" suçunu oluşturduğundan bahisle 02/07/2014 tarihinde suç tarihinden sonra 28/06/2014 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 68. maddesi ile değişik TCK'nın 191. maddesinin 8. fıkrası çerçevesinde mahkûmiyet ile beraber “hükmün açıklanmasının geri bırakılmasına” karar verildiği ve 1 yıl boyunca denetimli serbestlik kararına hükmolunduğu, denetim yükümlülüklerine uymadığından bahisle hükmün açıklandığı anlaşılmakla,
+1- 6545 sayılı Kanunun 68. maddesi ile değişik TCK'nın 191. maddesinin 2 ve 3. fıkraları uyarınca tedavi ve denetimli serbestlik tedbirine ilişkin infaz işlemlerinde, tedavi ve denetimli serbestlik tedbirinin infazına başlamak üzere çıkarılan ilk uyarılı başvuru davetiyesinin tebliği üzerine, müracaatta bulunmayan şüphelinin, aynı Kanunun 191. maddesinin 4. fıkrasının (a) bendi uyarınca kendisine yüklenen yükümlülüklere veya tedavinin gereklerine uygun davranmamakta "ısrar" ettiğinin kabul edilebilmesi için; "önceki tebligat gereğince başvuruda bulunmadığı, bu tebligat üzerine öngörülen süre içinde de başvurmaması halinde yükümlülüklere ve tedavinin gereklerine uymamakta ısrar etmiş sayılacağı" uyarısı ile yeniden tebligat yapılması, bu tebligata rağmen de başvuruda bulunmadığı takdirde davaya devam edilerek sanık hakkında hüküm kurulması, aksi halde yukarıda belirtildiği şekilde 2. kez uyarılı başvuru davetiyesi tebliğ edilmemiş ise tedavi ve denetimli serbestlik tedbiri kararının infazının devamına karar verilmesi gerekirken, yargılamaya devam edilme şartları ve hükmün açıklanma koşulları oluşmadan sanık hakkında mahkûmiyet kararı verilmesi,
+2- Kabule göre,
+a) Sanıkla ilgili olarak CMK'nın 231/11. maddesi gereğince, açıklanması geri bırakılan hükümde herhangi bir değişiklik yapma imkanı bulunmadığı ve hükmün ilk şekliyle açıklanması gerektiği halde, 10 ay olarak hükmolunan cezanın hüküm açıklanırken adli para cezasına çevrilerek karar verilmesi suretiyle CMK'nın 231/7. maddesine aykırı davranılması,
+b) 18/06/2014 tarihinde kabul edilip 28/06/2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 81. maddesi ile değişik 5275 sayılı Kanunun 106/3. maddesi hükmü gözetilmeden, sanık hakkında adli para cezasını ödemediği takdirde ödenmeyen para cezasının hapse çevrileceğine karar verilmesi,
+Yasaya aykırı, sanık müdafiinin ve Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA, 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK’nın 326/son maddeleri uyarınca sonuç ceza yönünden sanığın kazanılmış hakkının saklı tutulmasına, 26.02.2020 tarihinde oybirliğiyle karar verildi.
