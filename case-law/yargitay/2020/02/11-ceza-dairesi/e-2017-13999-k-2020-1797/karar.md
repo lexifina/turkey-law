@@ -1,0 +1,21 @@
+11. Ceza Dairesi 2017/13999 E. , 2020/1797 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek, defter ve belge gizlemek
+HÜKÜM : Mahkumiyet
+
+A) Sanık hakkında sahte fatura düzenlemek suçundan kurulan mahkumiyet hükmüne yönelik temyiz taleplerinin incelenmesinde;
+1- Sanık hakkında 2008 takvim yılında sahte fatura düzenlediği iddiasıyla açılan kamu davasında; sanığın suça konu olan faturaların gerçek bir ticari ilişkiye dayandığını, sahte fatura düzenlemediğini savunması karşısında, gerçeğin kuşkuya yer vermeyecek şekilde tespit edilmesi bakımından; sahte olarak düzenlendiği iddia olunan faturaların kanaat oluşturacak sayıdaki asılları getirtilip, faturalardaki yazı ve imzaların sanığa ait olup olmadığı konusunda uzman bir kurum veya kuruluştan rapor alınması, faturaları kullandığı belirlenen mükellefler hakkında karşıt inceleme raporu düzenlenip düzenlenmediğinin ilgili vergi dairesinden sorularak, düzenlenmiş ise onaylı örneklerinin getirtilmesi, aynı mükellefler hakkında dava açılıp açılmadığının araştırılması; dava açılmış ise, dosyalarının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin çıkartılarak dosya içine konulması, faturaları kullanan şirket yetkilileri veya kişilerin, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının, sanığı tanıyıp tanımadıklarının ve faturaların alınması konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması,
+
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ile hüküm kurulması,
+2- Kabule göre de;
+a) Her takvim yılı içinde düzenlenen faturaların ayrı suçları oluşturması, ancak aynı takvim yılına ait birden fazla fatura düzenlenmesi halinde zincirleme suç hükümlerinin uygulanması gerektiği gözetilmeden, hangi yıldan hüküm kurulduğu da belirtilmeden yazılı şekilde zincirleme tek suçtan hüküm kurulması, yasaya aykırı,
+b) 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz talepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA,
+B) Sanık hakkında defter ve belge gizlemek suçundan kurulan mahkumiyet hükmüne yönelik temyiz taleplerinin incelenmesinde;
+1- Defter ve belgeleri gizleme suçunun oluşabilmesi için defter ve belgelerin vergi incelemesi amacıyla istenmesi gerektiği dikkate alınarak, “defter ve belge isteme yazısı” temin edilip defter ve belgelerin hangi amaçla istendiğinin tespit edilmesi, sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken eksik araştırma ve inceleme ile hüküm kurulması,
+2- Kabule göre;
+a) Zarar değil, tehlike suçu olan defter ve belgeleri gizleme suçu neticesinde oluşan herhangi bir somut maddi zarar bulunmadığı gibi, adli sicil kaydı bulunmayan, yargılama sürecindeki davranışları lehine takdiri indirim nedeni sayılan ve hakkında olumlu kanaate varıldığından hükmolunan hapis cezası ertelenen sanık hakkında, “katılan kurumun zararını gidermediği” şeklindeki hatalı gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+b) Defter ve belge gizleme suçunda, sanığa ibraz için verilen 15 günlük sürenin bitimini izleyen tarih olan 04/07/2012 olması gereken suç tarihinin, gerekçeli karar başlığında 2012 olarak eksik yazılması yasaya aykırı,
+c) 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz talepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, sahte fatura düzenleme suçundan sanığın kazanılmış haklarının saklı tutulmasına, 26/02/2020 tarihinde oy birliğiyle karar verildi.
