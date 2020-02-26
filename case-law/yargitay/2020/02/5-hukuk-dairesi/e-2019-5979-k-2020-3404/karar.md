@@ -1,0 +1,20 @@
+5. Hukuk Dairesi 2019/5979 E. , 2020/3404 K.
+
+"İçtihat Metni"MAHKEMESİ :... Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+TARİHİ : 27/11/2018
+NUMARASI : 2018/5130-2018/5004
+DAVACI : K.. M.. Vek.Av.Enes Göbel
+DAVALI : K.. Ö.. vd.Vek.Av.Ahmet Gül
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusu üzerine Samsun Bölge Adliye Mahkemesi 6.Hukuk Dairesince istinaf isteminin, esastan reddi ile ilk derece mahkemesinin kararının bedele ilişkin bendinin düzeltilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı vekili tarafından yapılan istinaf başvurusunun... Bölge Adliye Mahkemesi 6. Hukuk Dairesince HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine, gerekçeli kararın hüküm fıkrasının bedele ilişkin bendinin HMK'nun 353/1-b-2 maddesi uyarınca düzeltilmesine ilişkin hüküm, taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; tarım arazisi niteliğindeki ... İli,... İlçesi, ... Köyü 155 ada 1 parsel ve 156 ada 1 sayılı taşınmazların zemininin 2942 sayılı Kamulaştırma Kanununun 11/1-f maddesi uyarınca gelir metodu esas alınarak; üzerindeki yapılara 2942 sayılı Kamulaştırma Kanununun 11/1-h maddesi uyarınca resmi birim fiyatları esas alınıp yıpranma payı düşülerek değer biçilmesi ve taşınmaz mala bahçe niteliği vermeyen ağaçlara ise maktuen değer biçilmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun kabulü ile bilirkişi raporunda yazılı özelliklerine göre arta kalan alana %10 oranında değer azalışı verilerek 6100 sayılı HMK'nun 353/1-b-2 maddesi uyarınca yeniden esas hakkında hüküm kurulmasında bir isabetsizlik görülmemiştir. Ancak;
+1-6100 sayılı HMK'nun 353/1-b-2 nolu bendinde "Yargılamada eksiklik bulunmamakla beraber, kanunun olaya uygulanmasında hata edilip de yeniden yargılama yapılmasına ihtiyaç duyulmadığı takdirde veya kararın gerekçesinde hata edilmiş ise düzelterek yeniden esas hakkında duruşma yapılmadan karar verileceği" düzenlenmiştir.
+Bu itibarla; Bölge Adliye Mahkemesince, ilk derece mahkemesinden verilen kararı bedele ilişkin bölümünde kanunun olaya uygulanmasında hata edildiği gerekçesiyle yapılan düzeltmenin yeniden esas hakkında hüküm kurulmak suretiyle yapılması gerektiği gözetilmeden, yazılı şekilde sadece bedele ilişkin olarak yapılan düzeltmenin ilk derece mahkemesi kararına şerh verilmesi ile yetinilmesi,
+Kabule göre ise;
+2-İlk derece mahkemesince tespit edilen bedelden davacı idarenin kıymet takdir komisyonu raporunda belirlenen ve hemen ödenmesine karar verilen bedel mahsup edildikten sonra kalan fark bedele dava tarihinden dört ay sonrasından başlamak üzere karar tarihine kadar, 3'er aylık vadeli hesaba depo edilen bedele ise karar kesinleşinceye kadar faiz işletilmesi gerekirken, tüm bedele karar tarihine kadar faiz işletilmesine karar verildiğinden, bu hususun da HMK'nun 353/1-b-2 maddesi uyarınca düzeltilmesi gerektiğinin gözetilmemesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan sair hususlar incelenmeksizin hükmün açıklanan nedenle HMK'nun 371. maddesi uyarınca BOZULMASINA, HMK’nun 373/1. maddesi uyarınca kararın bir örneğinin Samsun Bölge Adliye Mahkemesi 6.Hukuk Dairesi'ne GÖNDERİLMESİNE, davalılardan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 26/02/2020 gününde oybirliğiyle karar verildi.
