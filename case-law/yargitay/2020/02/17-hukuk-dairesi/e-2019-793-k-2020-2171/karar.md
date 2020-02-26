@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2019/793 E. , 2020/2171 K.
+
+"İçtihat Metni"Asıl Davada Davacı ... A.Ş., Birleşen Davada Davacı ... Varlık Yönetimi A.Ş. ile davalılar ..., ..., ..., ..., ... aralarındaki dava hakkında ... 6. Asliye Hukuk Mahkemesinden verilen 25/11/2014 gün ve 2013/33-2014/561 sayılı hükmün Dairenin 14/05/2018 gün ve 2015/16979-2018/4974 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davacı vekili ve davalı ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00'er TL para cezasının davacı ve davalı ...'dan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 20,80 TL kalan red harcının karar düzeltme isteyen davacıdan alınmasına, aşağıda dökümü yazılı 38,50 TL kalan red harcının karar düzeltme isteyen davalı ...'dan alınmasına, 26/02/2020 tarihinde oybirliğiyle karar verildi.
