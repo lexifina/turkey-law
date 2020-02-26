@@ -1,0 +1,5 @@
+13. Hukuk Dairesi 2017/5866 E. , 2020/2841 K.
+
+"İçtihat Metni"1-..., 2-... vekilleri avukat ... ile 1-... Mirasçıları; a) ..., b-..., c-..., d-..., e-..., ... Mirasçıları; a) ..., b) Zülfikar ..., c)..., ... Mirasçılaır; a)..., b)..., c) ... vekilleri avukat ..., 2-..., 3-..., 4-..., 5-..., 6-..., 7-..., 8-..., 9-..., 10-..., 11-..., 12-..., 13-..., 14-..., 15-..., 16-..., 17-..., 18-... aralarındaki dava hakkında Gaziosmanpaşa 3. Asliye Hukuk Mahkemesinden verilen 03/11/2015 tarih ve 2012/307-2015/343 sayılı hükmün Dairemizin 23/03/2017 tarih ve 2016/8837-2017/3518 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde davalı-... tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+KARAR
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve aynı kanunun 442.maddesi hükmünce 465,00 (dörtyüzaltmışbeş) TL para cezası ile aşağıda dökümü yazılı 47,90 TL. kalan harcın davalı-...'a yükletilmesine, 26/02/2020 gününde oybirliğiyle karar verildi.
