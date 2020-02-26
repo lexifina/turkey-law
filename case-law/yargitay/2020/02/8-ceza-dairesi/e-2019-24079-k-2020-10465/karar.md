@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2019/24079 E. , 2020/10465 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakkı olmayan yere tecavüz etme
+
+Gereği görüşülüp düşünüldü:
+Mahkemece, kanıtlar değerlendirilip gerektirici nedenleri açıklanmak suretiyle verilen beraat kararı usul ve yasaya uygun bulunduğundan katılanın, eksik araştırma ve inceleme ile hüküm kurulduğuna yönelik temyiz itirazlarının reddiyle hükmün ONANMASINA, 26.02.2020 gününde oybirliğiyle karar verildi.
