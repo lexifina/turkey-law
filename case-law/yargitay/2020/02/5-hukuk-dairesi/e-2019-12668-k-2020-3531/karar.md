@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2019/12668 E. , 2020/3531 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil davasından dolayı yapılan yargılama sonunda: ... ... Genel Müdürlüğü hakkında açılan davanın pasif husumet yokluğu nedeniyle reddine, ... Genel Müdürlüğü hakkında açılan davanın ise, kamulaştırmasız el atma nedeniyle tazminat talebi yönünden davacının aktif husumet yokluğu nedeniyle reddine, ecrimisil talebi yönünden ise kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı ile davalılardan ... Genel Müdürlüğü vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil istemine ilişkindir.
+Mahkemece ... Genel Müdürlüğü hakkında açılan davanın pasif husumet yokluğu nedeniyle reddine, ... Genel Müdürlüğü hakkında açılan davanın ise, kamulaştırmasız el atma nedeniyle tazminat talebi yönünden davacının aktif husumet yokluğu nedeniyle reddine, ecrimisil talebi yönünden ise kısmen kabulüne, karar verilmiş, hüküm davacı ve davalılardan ... Genel Müdürlüğü vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre, kamulaştırmasız el atma nedeniyle tazminat talebi yönünden husumet nedeniyle ret kararı verilmesinde mahallinde yapılan keşif sonucu; ... İli, ... İlçesi, ... Mahallesi, 11324 ada 53 parsel sayılı taşınmaza ilişkin alınan rapor uyarınca belirlenen ecrimisil bedelinin tahsiline karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı ile davalılardan ... Genel Müdürlüğü vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, davalı ... Genel Müdürlüğünden aşağıda yazılı kalan harcın alınmasına, davacıdan peşin alınan temyiz ve temyiz edenlerden peşin alınan temyize başvurma harçlarının Hazineye irad kaydedilmesine, 27/02/2020 gününde oybirliğiyle karar verildi.
