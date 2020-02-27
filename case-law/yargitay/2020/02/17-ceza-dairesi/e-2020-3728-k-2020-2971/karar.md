@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2020/3728 E. , 2020/2971 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Muhafaza görevini kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında muhafaza görevini kötüye kullanma suçundan verilen hüküm temyiz edilmekle, başvuruların süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1)Takip tarihi dikkate alınarak satış isteme süresi yönünden yürürlükte bulunan İcra ve İflas Kanununun 106. maddesi gereğince haczedilen menkul malların 6 ay içerisinde satışının istenmemesi halinde haciz işleminin hukuki sonuçlarının ortadan kalkacağı ve müsnet suçun da oluşmayacağı, dosya kapsamına göre; haciz tarihinin 09.05.2013 olduğu ve bu tarihte mahcuzun yediemin olarak sanığa teslim edildiği, 06.02.2014 tarihinde ise adreste borçlunun oturmadığı dolayısıyla mahcuzun yerinde olmadığının tespit edilmesi karşısında; hükme esas alınan icra dosyasının aslı veya onaylı örneğinin getirtilerek incelenmesi, satış isteme süresini durduran veya kesen herhangi bir işlem yapılmadığının ve süresinde satış istenmediğinin tespit edilmesi halinde atılı suçun hukuka aykırılık öğesinin oluşmayacağı; satış isteme süresini durduran veya kesen bir işlem yapılması ve satışın süresinde istendiğinin saptanması halinde ise; sanığın savunması doğrultusunda yeni adresinde mahcuz malın bulunup bulunmadığı araştırılarak sanığın mahcuz mal üzerinde teslim amacı dışında tasarrufta bulunup bulunmadığı, dikkat ve özen yükümlülüğüne aykırı davranması nedeniyle kaybolmasına veya bozulmasına neden olup olmadığı belirlendikten sonra sanığın hukuki durumunun takdir ve tayini gerekirken eksik kovuşturma ile mahkumiyet kararı verilmesi,
+Suça konu mahcuzun sahibinin sanık olup olmadığının araştırılarak sanığa ait olduğunun tespit edilmesi halinde, TCK'nın 289/1-2. cümle ile temel cezadan ½ oranında indirim yapılması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, katılan ... ve sanık ...’ın temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 27/02/2020 tarihinde oy birliğiyle karar verildi.
