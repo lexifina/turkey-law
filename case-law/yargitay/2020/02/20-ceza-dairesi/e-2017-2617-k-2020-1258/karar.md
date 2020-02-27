@@ -1,0 +1,14 @@
+20. Ceza Dairesi 2017/2617 E. , 2020/1258 K.
+
+"İçtihat Metni"
+Mahkeme : ISPARTA 1. Ağır Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+29/08/2013 tarihli, sanığın savunmasının alındığı celsede iddianame ve eklerinin okunmuş olması karşısında, iddianame ve ekleri okunmadan alınan savunmanın hükme esas alındığı gerekçesiyle bozma isteyen tebliğname görüşüne iştirak edilmemiş, bu husus bozma nedeni olarak gösterilmemiştir.
+1-Sanık hakkında kullanmak için uyuşturucu veya uyarıcı madde bulundurma suçundan dolayı başka dava olup olmadığı, varsa sanığın bu suçu diğer davaya konu olan suç nedeniyle verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işleyip işlemediği belirlendikten sonra;
+Sanık bu suçu, daha önce işlediği suçtan dolayı yapılan kovuşturma aşamasında hükmolunan tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemiş ise, 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesinin 5. fıkrasında öngörülen “Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlâl nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz” hükmü uyarınca, ikinci suçtan açılan bu davanın kovuşturma şartının ortadan kalkması nedeniyle, CMK'nın 223. maddesinin 8. fıkrası uyarınca “davanın düşmesine” karar verilmesi gerektiğinin gözetilmemesi,
+2-28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanunla TCK'nın 191. maddesinde yapılan değişiklik nedeniyle, TCK'nın 191. maddesinin 4. fıkrasının (a) bendinde yer alan, "kişinin, erteleme süresi zarfında; kendisine yüklenen yükümlülüklere veya uygulanan tedavinin gereklerine uygun davranmamakta ısrar etmesi hâlinde, hakkında kamu davası açılır." hükmü gözetildiğinde dosya kapsamına göre; sanığa Isparta Denetimli Serbestlik Şube Müdürlüğünün davetnamesi ile 10 gün içerisinde adı geçen müdürlüğe gelmesi konusunda ihtarda bulunulduğu; bu ihtardan sonra sanığın denetime başladığı, sanığın tedavi programının gereklerine uygun davranmaması üzerine, sanığa Isparta Denetimli Serbestlik Şube Müdürlüğü tarafından 21.05.2014 tarihli birinci uyarının tebliğ edilerek ihtarda bulunulduğu; bunun üzerine sanığın başvuruda bulunduğu ancak ikinci kez tedavi programı gereklerine aykırı davranması üzerine sanığa tekrar yeni bir süre verilerek başvuru yapması konusunda ihtaratta bulunulmadığının anlaşılması karşısında; sanığın ilk uyarıya uymamasının, kendisine yüklenen yükümlülüklere uygun davranmamakta ısrar etmesi olarak kabul edilemeyeceği gözetilmeden mahkûmiyetine karar verilmesi,
+Kanuna aykırı, sanığın temyiz itirazı bu nedenle yerinde görülmüş olduğundan hükmün BOZULMASINA, 27.02.2020 tarihinde oy birliği ile karar verildi.
