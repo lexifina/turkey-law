@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2017/15562 E. , 2020/1896 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : Mahkumiyet
+
+Sanığın, katılan adına düzenlenmiş sahte sürücü belgesini kullanmak suretiyle 11.02.2010 tarihinde iki farklı ilde Uşak ve Afyonkarahisar Bölge Trafik Şube Müdürlüklerince trafik idari para cezası karar tutanaklarının katılan adına düzenlenmesine sebep olmaktan ibaret eylemlerinin, zincirleme şekilde resmi belgenin düzenlenmesinde yalan beyan suçunu oluşturduğu gözetilmeden, yazılı biçimde uygulama yapılarak eksik ceza tayini isabetsizliği aleyhe temyiz olmadığından bozma nedeni yapılmamış, TCK'nin 53. maddesinin uygulanmasında, Anayasa Mahkemesi’nin 08.10.2015 tarihli 2014/140 esas ve 2015/85 karar sayılı iptal kararı ile birlikte infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin kovuşturma neticesinde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanığın yerinde görülmeyen diğer temyiz nedenlerinin reddine, ancak;
+Tekerrüre esas alınan İzmir 10. Asliye Ceza Mahkemesi'nin 2012/711 esas 2012/975 karar sayılı ilamının, suç tarihinden sonra kesinleşmesi nedeniyle tekerrüre esas alınamayacağının gözetilmemesi,
+
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Yasanın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından "Sanığın sabıka kaydında gözüken İzmir 10. Sulh Ceza Mahkemesi'nin 2012/711 Esas 2012/975 Karar Sayılı kararı ile verilen hapis cezasının kesinleşme tarihinden itibaren tekerrür süresi içinde yargılamaya konu suçun işlendiği anlaşılmakla 5237 sayılı TCK'nun. 58/6-7. maddeleri gereğince sanık hakkında mükerrerlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına" kısmının çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 27.02.2020 tarihinde oy birliğiyle karar verildi.
