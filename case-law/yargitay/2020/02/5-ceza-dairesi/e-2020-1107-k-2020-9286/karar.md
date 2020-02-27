@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/1107 E. , 2020/9286 K.
+
+"İçtihat Metni"
+
+5607 sayılı Yasaya muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Silopi 1. Asliye Ceza Mahkemesiyle Adana 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Silopi 1. Asliye Ceza Mahkemesinin 2019/707 Esas sayılı davası ile Adana 1. Asliye Ceza Mahkemesinin 2019/754 Esas sayılı davasının BİRLEŞTİRİLMESİNE, Silopi 1. Asliye Ceza Mahkemesinin 21/11/2019 gün ve 2019/707 Esas, 2019/1145 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Silopi 1. Asliye Ceza Mahkemesinin 2019/707 Esas dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/02/2020 tarihinde oy birliğiyle karar verildi.
