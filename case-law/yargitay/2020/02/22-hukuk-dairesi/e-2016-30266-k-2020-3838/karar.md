@@ -1,0 +1,20 @@
+(Kapatılan)22. Hukuk Dairesi 2016/30266 E. , 2020/3838 K.
+
+"İçtihat Metni"MAHKEMESİ:İş Mahkemesi
+DAVA TÜRÜ: ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı İsteminin Özeti:Davacı vekili, müvekkili çalıştığı halde karşılığının işverence ödenmediğini öne sürerek fazla çalışma, hafta tatili ve ulusal bayram ve genel tatil ücreti alacaklarının davalıdan tahsilini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı vekili, davanın reddine karar verilmesini istemiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan delillere göre ve bilirkişi raporu doğrultusunda yazılı gerekçe ile davanın davanın kabulüne karar verilmiştir.
+Temyiz:
+Kararı, davalı vekili temyiz etmiştir.
+Gerekçe:
+Mahkeme kararında yazılacak hususlar 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 297. maddesinde belirtilmiştir. Maddeye göre, hüküm sonucu kısmında gerekçeye ait herhangi bir söz tekrar edilmeksizin, isteklerin her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların sıra numarası altında açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gerekir.Öte yandan, kanunun aradığı anlamda oluşturulacak kısa ve gerekçeli kararın hüküm fıkralarının, açık, anlaşılır, çelişkisiz ve uygulanabilir olması gerekmekle birlikte, kararın gerekçesinin de, sonucu ile tam bir uyum içinde, o davaya konu maddi olguların mahkemece nasıl nitelendirildiğini, kurulan hükmün hangi sebeplere ve hukuksal düzenlemelere dayandırıldığını ortaya koyacak, kısaca maddi olgular ile hüküm arasındaki mantıksal bağlantıyı gösterecek nitelikte olması gerekir. Zira tarafların o dava yönünden, hukuk düzenince hangi sebeple haklı veya haksız görüldüklerini anlayıp değerlendirebilmeleri ve Yargıtayın hukuka uygunluk denetimini yapabilmesi için, ortada, usulüne uygun şekilde oluşturulmuş, hükmün hangi sebeple o içerik ve kapsamda verildiğini ayrıntılarıyla gösteren, ifadeleri özenle seçilmiş ve kuşkuya yer vermeyecek açıklıktaki bir gerekçe bölümünün ve buna uyumlu hüküm fıkralarının bulunması zorunludur.
+Kısa karar ile gerekçeli karar çelişkisi, Yargıtay İçtihatları Birleştirme Büyük Genel Kurulunun 10.04.1992 tarihli ve 1991/7 esas, 1992/4 karar sayılı ilamı gereğince bozma sebebidir.
+Hakimin son oturumda tutanağa yazdırıp tefhim ettiği karar, esas karar olup, 6100 sayılı HMK'nun 298/2.maddesi gereğince sonradan yazılan gerekçeli kararın bu karara aykırı olmaması gerekir.
+Ayrıca, hükmün tashihi 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 304. maddesinde düzenlenmiş olup buna göre tashih ancak hükümdeki yazı ve hesap hataları diğeri benzeri açık hatalar için mümkündür.Somut uyuşmazlıkta; mahkemece gerekçede, ücret bordrosundaki ücretin gerçek ücret olduğu, davacı tarafından ıslahın da bu ücrete göre hesaplanan miktar dikkate alınarak yapıldığı belirtilmesine karşın bilirkişi raporundaki sendika tarafından bildirilen ücrete göre yapılan hesaplamaya göre bulunan miktarların hüküm altına alındığı, bu nedenle gerekçe ve hükmün çeliştiği görülmektedir.Yukarıda açıklandığı üzere, gerekçe ile hüküm arasında çelişki oluşturulmuş olmakla, bu husus başlı başına bozma nedenidir. Konuyla ilgili gerçeğe ve hukuka uygun bir karar verilmesi gereği açıktır.Öte yandan, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 26. maddesi “Hâkim, tarafların talep sonuçlarıyla bağlıdır; ondan fazlasına veya başka bir şeye karar veremez. Duruma göre, talep sonucundan daha azına karar verebilir.” hükmü uyarınca taleple bağlılık kuralına aykırı olarak talepten fazlasına karar verilmesi usule aykırıdır.
+Mahkemece dava ve ıslah dilekçesi ile talep edilen toplam miktarı aşacak şekilde hüküm kurulması da usule aykırı olduğundan ayrıca bozmayı gerektirmiştir.SONUÇ: Temyiz olunan kararın, yukarıda yazılı nedenle BOZULMASINA, bozma nedenine göre davalının diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, 27.02.2010 gününde oybirliğiyle karar verildi.
