@@ -1,0 +1,12 @@
+21. Hukuk Dairesi 2019/3016 E. , 2020/1237 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : ... İş Mahkemesi
+
+Davacı, sigorta başlangıç tarihinin 01.03.1980 olarak tespitini karar verilmesini istemiştir.
+İlk Derece Mahkemesince davanın davalı ... Kollektif şirketi açısından açılmamış sayılmasına, karar verilmesi üzerine davalı Kurum vekilince istinaf kanun yoluna başvurulmuştur.
+Bölge Adliye Mahkemesince davalı Kurum vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
+Bölge Adliye Mahkemesi kararının davalı Kurum vekilince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+KARAR
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine, Bölge Adliye Mahkemesi kararında bir isabetsizlik bulunmadığından, davalı Kurum vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, dosyanın ilk derece Mahkemesine gönderilmesine, 27/02/2020 gününde oybirliğiyle karar verildi.
