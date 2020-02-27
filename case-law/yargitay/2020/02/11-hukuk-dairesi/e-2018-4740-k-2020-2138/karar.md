@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2018/4740 E. , 2020/2138 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 8. Asliye Ticaret Mahkemesi'nce verilen 05/11/2015 gün ve 2015/297 - 2015/704 sayılı kararı onayan Daire'nin 30/05/2018 gün ve 2016/11708 - 2018/4130 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, davacıya ait boru hatları ve tesislerin davalı nezdinde Yangın All Risk ve Makine Kırılması Sigorta Poliçesi ile sigortalandığını, Türkiye-Irak arasındaki petrol boru hattında meydana gelen hasar nedeniyle eksper tarafından belirlenen miktarı davalının ödemediğini ileri sürerek hasar nedeniyle kendisinin ödemek zorunda kaldığı 165.798,54 USD'nin hasar tarihinden itibaren en yüksek reeskont faiziyle tahsilini talep ve dava etmiştir.
+Davalı vekili, dava konusu hasarın, poliçe teminatı kapsamında olmadığını, zamana bağlı olarak meydana gelen titreşimlerden meydana geldiğini ve bunun için önlem alınmadığını savunarak davanın reddine istemiştir.
+Mahkemece bozmaya uyularak yapılan yargılama sonunda davanın kısmen kabulüne dair verilen karar davacı vekilinin temyizi üzerine Dairemizce onanmıştır.
+Bu kez davacı vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere ve her ne kadar ferilere ilişkin talep bakımından davanın kısmen kabulü yerinde değil ise de bu hususun sonuca etkili bulunmamasına göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 38,50 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 477,45 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine'ye gelir kaydedilmesine, 27/02/2020 tarihinde oybirliğiyle karar verildi.
