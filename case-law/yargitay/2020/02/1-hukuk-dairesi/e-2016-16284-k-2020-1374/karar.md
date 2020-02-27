@@ -1,0 +1,22 @@
+1. Hukuk Dairesi 2016/16284 E. , 2020/1374 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL-TENKİS-ECRİMİSİL
+
+Taraflar arasında görülen tapu iptali ve tescil, tenkis, ecrimisil davası sonunda, yerel mahkemece davanın kabulüne ilişkin olarak verilen karar davalı tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi ...'un raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+
+-KARAR-
+
+Dava, muris muvazaası hukuksal nedenine dayalı tapu iptali-tescil tenkis ve ecrimisil isteklerine ilişkindir.
+Davacı, mirasbırakanı babası ...’ın 6 parsel sayılı taşınmazını mirastan mal kaçırma amaçlı ve muvazaalı olarak satış suretiyle, davalı oğluna devrettiğini ileri sürerek, davalı adına olan tapu kaydının iptali ile veraset ilamındaki payları oranında mirasçılar adlarına tescilini, 2004 yılının mayıs ayından itibaren hesaplacak olan ecrimisilin tahsilini, olmazsa tenkis istemiştir.
+Davalı, zamanaşımı itirazında bulunmuş, taşınmazın satış bedelini mirasbırakana ödediğini, satın aldıktan sonra üzerinde inşaat başlattığını, temlik nedeniyle davacının da muvafakatinin alındığını, iddiaların doğru olmadığını ve davacının ecrimisil talebinin yersiz olduğunu belirterek davanın reddini savunmuştur.
+Mahkemece, temlikin mal kaçırma amaçlı ve muvazaalı olduğu gerekçesiyle davanın kabulüne ve 18.450,00 TL ecrimisil bedelinin faiziyle davalıdan tahsiline karar verilmiştir.
+Hemen belirtilmelidir ki, davada mirasbırakan adına tapu iptali-tescil isteğinde bulunulduğuna göre, mirasçılar arasında elbirliği halinde mülkiyetin söz konusu olduğu ve davanın tereke adına sürdürülmesi gerektiği kuşkusuzdur.
+Bilindiği üzere, elbirliği (iştirak) halinde mülkiyet, yasa veya yasada belirtilen sözleşmeler uyarınca aralarında ortaklık bağı bulunan kişilerin bu ortaklık nedeniyle bir mala veya hakka birlikte malik olma durumudur.
+
+./..
+
+4721 sayılı Türk Medeni Kanunu'nun(TMK) 701 ila 703. maddelerinde düzenlenen bu tür mülkiyetin (ortaklığın) tüzel kişiliği olmadığı gibi eşya üzerinde ortaklardan herbirinin doğrudan doğruya bir hakkı da yoktur. Mülkiyet bir bütün olarak ortakların tümüne aittir. Başka bir anlatımla, ortaklık tasfiye oluncaya kadar ortaklardan birinin ayrı mal veya hak sahipliği bulunmayıp, hak sahibi ortaklıktır. Sözü edilen mülkiyet türünde malikler mülkiyet payları ayrılmadığından paydaş değil ortaktır. Bu kural TMK'nın 701. maddesinde "Kanun ve kanunda öngörülen sözleşmeler uyarınca oluşan topluluk dolayısıyla mallara birlikte malik olanların mülkiyeti, elbirliği mülkiyetidir. Elbirliği mülkiyetinde ortakların belirlenmiş payları olmayıp her birinin hakkı, ortaklığa giren malların tamamına yaygındır." biçiminde açıklanmıştır. Elbirliği (iştirak) halinde mülkiyetin bu özelliği itibariyle ortaklar arasında zorunlu dava arkadaşlığı bulunmaktadır. Şayet yasa veya elbirliği (iştirak) halinde mülkiyeti oluşturan anlaşmada ortaklık adına hareket etme yetkisinin kime ait olacağı belirtilmemişse, ortaklığın tasfiyesini isteme hakkı dışındaki tüm işlemlerde ortakların (iştirakçilerin) oybirliği ile karar almaları ve birlikte hareket etmeleri zorunluluğu vardır. Nitekim, TMK'nın 702/2. maddesi de bu yönde açık hüküm getirmiştir. Ancak, açıklanan kural yargısal uygulamada kısmen yumuşatılmış bir ortağın tek başına dava açabileceği, ne var ki, davaya devam edebilmesi için öteki ortakların olurlarının alınması veya miras şirketine atanacak temsilci aracılığı ile davanın sürdürülmesi gerektiği kabul edilmiş (11.10.982 tarih l982/3-2 sayılı İçtihadı Birleştirme Kararı), bu görüş bilimsel alanda da aynen benimsenmiştir.
+Somut olayda, mirasbırakan ...’ın davacı ve davalı dışında mirasçısının bulunduğu veraset ilamıyla sabittir.
+Hal böyle olunca, davada yer almayan mirasçının olurlarının alınması ya da miras şirketine TMK'nin 640. maddesi uyarınca atanacak temsilci aracılığı ile yargılamanın sürdürülmesi gerekirken, davanın görülebilirlik koşulu gözardı edilerek yazılı olduğu üzere davanın esası hakkında hüküm kurulması isabetsizdir.
+Davalının açıklanan nedenden ötürü yerinde bulunan temyiz itirazının kabulüyle, hükmün (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA, bozma nedenine göre diğer hususların incelenmesine şimdilik yer olmadığına, alınan peşin harcın temyiz edene geri verilmesine, 27.02.2020 tarihinde oybirliğiyle karar verildi.
