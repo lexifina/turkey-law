@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/1098 E. , 2020/9278 K.
+
+"İçtihat Metni"
+
+6134 sayılı Kanuna muhalefet suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Ağrı 4. Asliye Ceza Mahkemesiyle Van 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıklar ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunmakla birlikte Van 4. Asliye Ceza Mahkemesindeki dava dosyasının karara bağlanmış olması nedeniyle verilen birleştirme kararının fiilen konusuz kalması ve bu dosyadaki bilgi ve belgelerden de yararlanılarak ayrı yargılama yapılıp hüküm verme olanağının bulunması karşısında, Ağrı 4. Asliye Ceza Mahkemesinin 2019/340 Esas sayılı davası ile Van 4. Asliye Ceza Mahkemesinin 2019/516 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, Ağrı 4. Asliye Ceza Mahkemesinin 03/01/2020 gün ve 2019/340 E. 2020/1 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/02/2020 tarihinde oy birliğiyle karar verildi.
