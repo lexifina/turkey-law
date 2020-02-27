@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2019/19020 E. , 2020/10577 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Bilişim suçu
+
+Gereği görüşülüp düşünüldü:
+Sanığın, olay tarihinde adına kayıtlı bulunan ... IP numarası ile şikayetçiye ait ...@hotmail.com isimli facebook adresine izinsiz olarak girerek bilişim sistemindeki verileri erişilmez hale getirip kalmak suretiyle yükletilen bilişim sistemindeki verileri bozma yoketme, erişilmez kılma suçunu işlediğinden bahisle açılan davada; sanığın savunmasında suçlamayı kabul etmediği, evinin öğrenci evi olduğu için başkalarının da internet hattına girip hattı kullanmış olabileceği ve olay tarihlerinde Denizli ilinde çalıştığına ilişkin savunması karşısında; bildirilen IP numarasının bağlı bulunduğu internet hattında ne özellikte modem kullanıldığı, şifreli olup olmadığı, modemden başka kullanıcıların internete bağlanılıp bağlanılmadığının belirlenmesi açısından ilgili internet sağlayıcısından bilgi istenmesi ve sanığa ait bilgisayara el konulup, suç tarihine ilişkin LOG kayıtlarının uzman bilirkişi tarafından incelenmesi sanığın telefonunun suç tarihlerine ilişkin HTS kayıtları getirtilerek olay tarihi ve öncesinde Denizli'de olup olmadığının belirlenmesi ile sonucuna göre, toplanan deliller değerlendirilerek sanığın hukuki durumunun takdir ve tayini gerekirken, eksik incelemeye dayanarak yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 27.02.2020 gününde oybirliğiyle karar verildi.
