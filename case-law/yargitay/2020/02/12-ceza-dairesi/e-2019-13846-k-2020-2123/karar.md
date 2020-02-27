@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2019/13846 E. , 2020/2123 K.
+
+"İçtihat Metni"
+İNCELENEN KARARIN;
+Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2, 62, 53. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafi tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, sanığın TCK'nın 179/3-2, 62, 50/1-a, 52, 58. maddeleri gereğince 1.000 TL adli para cezası ile cezalandırılmasına dair... Sulh Ceza Mahkemesi'nin 2008/37-2010/54 sayılı ve 21.04.2020 tarihli hükmünün 22.09.2010 tarihinde kesinleşmesi akabinde Kanun yararına bozma talebi üzerine Dairemizin 15.10.2015 tarihli ilamı ile hükmün Kanun yararına bozulması akabinde devam eden yargılamada sanığın TCK'nın 179/3-2,62. maddeleri gereğince 1 ay 20 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tabi tutulmasına dair... Asliye Ceza Mahkemesinin 13.04.2016 tarihli ve 2016/22 Esas-2016/104 karar sayılı kararının 23.05.2016 tarihinde kesinleşmesine müteakip, sanığın denetim süresi içinde 08.11.2016 tarihinde TCK'nın 179/3. maddesinde tanımlanan trafik güvenliğini tehlikeye sokma suçunu işlediği,... 4. Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 16.01.2018 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair... Asliye Ceza Mahkemesinin 17.05.2019 tarihli ve 2019/51 Esas, 2019/166 Karar sayılı kararını kapsayan dosya incelendi.
+T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, sanık müdafinin, suçun unsurlarının oluşmadığına, ceza miktarına ve lehe hükümlerin uygulanmadığına ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA; 27.02.2020 tarihinde oybirliğiyle karar verildi.
