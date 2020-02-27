@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/1114 E. , 2020/9293 K.
+
+"İçtihat Metni"
+
+Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Gaziantep 3. Asliye Ceza Mahkemesiyle Erzurum 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunmakla birlikte Erzurum 3. Asliye Ceza Mahkemesindeki dava dosyasının karara bağlanmış olması nedeniyle Dairemizce verilen birleştirme kararının fiilen konusuz kalması ve bu dosyadaki bilgi ve belgelerden de yararlanılarak ayrı yargılama yapılıp hüküm verme olanağının bulunması karşısında, Erzurum 3. Asliye Ceza Mahkemesinin 2017/945 Esas sayılı davası ile Gaziantep 3. Asliye Ceza Mahkemesinin 2018/304 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, Gaziantep 3. Asliye Ceza Mahkemesinin 02/10/2019 gün ve 2018/304 E. 2019/793 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/02/2020 tarihinde oy birliğiyle karar verildi.
