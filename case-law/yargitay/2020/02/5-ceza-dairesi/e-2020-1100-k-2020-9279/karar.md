@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/1100 E. , 2020/9279 K.
+
+"İçtihat Metni"
+
+5607 sayılı Yasaya muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Gaziantep 1. Asliye Ceza Mahkemesiyle Kırıkkale 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Gaziantep 1. Asliye Ceza Mahkemesinin 2019/118 Esas sayılı davası ile Kırıkkale 1. Asliye Ceza Mahkemesinin 2017/679 Esas sayılı davasının BİRLEŞTİRİLMESİNE, Gaziantep 1. Asliye Ceza Mahkemesinin 09/12/2019 gün ve 2019/118 E. 2019/326 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Gaziantep 1. Asliye Ceza Mahkemesinin 2019/118 E. sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/02/2020 tarihinde oy birliğiyle karar verildi.
