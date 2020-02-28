@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2020/965 E. , 2020/2379 K.
+
+"İçtihat Metni"Davacılar ..., ..., ..., ... ile davalılar ... Genel Müdürlüğü, Genel Sigorta A.Ş.(... Genel Sigorta), ..., ihbar olunan ... Hiz.Pro.Taah.San. Tic. A.Ş. aralarındaki dava hakkında ... 18. Asliye Hukuk Mahkemesi’nden verilen 18/05/2017 gün ve 2017/162-2017/165 sayılı kararın Dairemiz’in 17.12.2019 gün ve 2017/5348- 2019/12072 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davalı ... Genel Müdürlüğü vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+6100 sayılı HMK'nun geçici 3/2. maddesi delaletiyle 1086 sayılı HUMK'nun 440/III-1 maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2019 tarihinden itibaren 19.680 TL olarak belirlenmiştir.
+Mahkemece davalı aleyhine olarak davacı ... için 13.000,00 TL, davacılar Abdülhamit, Feryal Zülal ve Koray için ayrı ayrı 5.000,00’er TL manevi tazminata hükmedilmiştir. Dairemizin onama ilam tarihi dikkate alındığında, davalı ... Genel Müdürlüğü vekilinin karar düzeltme dilekçesinin her bir davacı yönünden ayrı ayrı miktar itibariyle REDDİNE, tashihi karar peşin harcının istek halinde karar düzeltme isteyen davalı ... Genel Müdürlüğüne geri verilmesine, 28/02/2020 tarihinde oybirliğiyle karar verildi.
