@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "5. Ceza Dairesi",
+  "chamber_as_listed": "5. Ceza Dairesi",
+  "esas_no": "2018/12663",
+  "karar_no": "2020/9576",
+  "decision_date": "2020-02-28",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=591234800",
+  "source_id": "591234800",
+  "source_sha256": "8d38f335d3c67ef29af6ab021ca33977fedab4968f4b265acfdec00b4651b2fb",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:591234800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
