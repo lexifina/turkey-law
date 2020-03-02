@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2020/177 E. , 2020/857 K.
+
+"İçtihat Metni"Davacılar (tavzih talep edenler) 1-... 2-... 3-... 4-... 5-... ile davalı (karşı taraf) ... İmar ve .... İnş. Gay. Tur. ve Tic. Ltd. Şti. ve asli müdahil ... arasındaki davadan dolayı ... 9. Asliye Hukuk Hakimliğince verilen 24.09.2018 gün ve 2018/2 D. iş-2018/38 K. sayılı hükmü bozan Dairemizin 25.03.2019 gün ve 2019/189 E.-2019/1322 K. sayılı ilamı aleyhinde davacılar vekili ile dava dışı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezası ile bakiye 20,80 TL red harcının karar düzeltme isteyen davacılara, 384,00 TL para cezası ile 113,30 TL karar düzeltme harcının dava dışı ...'ye yükletilmesine, 02.03.2020 gününde oybirliğiyle karar verildi.
