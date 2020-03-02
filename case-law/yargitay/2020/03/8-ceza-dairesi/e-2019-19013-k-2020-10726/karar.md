@@ -1,0 +1,14 @@
+8. Ceza Dairesi 2019/19013 E. , 2020/10726 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5464 sayılı Kanuna aykırılık
+HÜKÜM : Beraat
+
+Gereği görüşülüp düşünüldü:
+AİHS'nin 6/3-a maddesine göre resmi merciiler tarafından bir suç isnadına maruz kalan kişi, kendisine yöneltilen suçlamanın niteliğini ve sebeplerini ayrıntılı olarak öğrenme hakkına sahiptir. İsnat edilen suçun dayanağı olan maddi olaylar (fiil) hakkında sanığın bilgilendirilmemesi, sözleşmenin 6/3-a maddesinin açıkça ihlalidir.
+CMK.nın 225/1. maddesine göre "Hüküm, ancak iddianamede unsurları gösterilen suça ilişkin fiil ve fail hakkında verilir."
+CMK.nın 170. maddesi uyarınca iddianamede, maddede yazılı diğer unsurların yanında "yüklenen suç ve uygulanması gereken kanun maddeleri", "suçun işlendiği yer, tarih ve zaman dilimi", "suçun delilleri" gösterilip, yüklenen suçu oluşturan olaylar, mevcut delillerle ilişkilendirilerek açıklanır. İddianamenin sonuç kısmında, işlenen suç dolayısıyla ilgili kanunda öngörülen ceza ve güvenlik tedbirlerinden hangilerine hükmedilmesinin istendiği yani hangilerine göre cezalandırılmasının talep edildiği açıkça belirtilmelidir.
+CMK.nın 174/4. maddesine göre 15 günlük süre içinde iade edilmeyen iddianamenin kabul edilmiş sayılacağı hükme bağlanmış ise de; bu belgenin iddianamenin zorunlu unsurlarını taşımaması halinde, kabulü ya da süresi içinde iade edilmemesi ona iddianame olarak hukuki geçerlilik sağlamaz.
+Kanuni düzenlemelerde açıkça belirtildiği gibi, hükmün konusu iddianamede gösterilen eylemdir. Bu nedenle iddianamenin ayrıntılı olması, sanığa yüklenen fiilin nelerden ibaret olduğunun hiçbir duraksamaya meydan vermeyecek şekilde açıklanması zorunludur. Sanık sorgusundan önce iddianame okunduğunda yüklenen suçun ne olduğunu anlamalı ve buna göre savunmasını yapabilmeli, fiille ilişkilendirilen kanıtlara karşı kendi kanıtlarını sunabilmelidir. İşlendiği iddia edilen fiil ve yüklenen suç belirsiz olmamalı açık ve net olarak anlaşılmalı, savunma hakkı kısıtlanmamalıdır.
+Bu durumda iddianamede bulunması gereken "unsurları gösterilen suça ilişkin fiil" ile "işlenen suç dolayısıyla ilgili kanunda öngörülen ceza ve güvenlik tedbirlerinden hangilerine göre cezalandırılması talebini içermesi" şeklindeki zorunlu unsurları taşımayan ve "şüphelinin sevk edilen suçtan beraatini" talep eden bu nedenle de suç yükleme özelliği bulunmayan 16.02.2015 tarih, 2015/15284 soruşturma sayılı iddianame vasfı taşımadığı anlaşılan belgeye istinaden Anayasanın 90. maddesi yollamasıyla AİHS'nin adil yargılamayı düzenleyen 6. ve CMK.nın 170. ve 225. maddelerine aykırı olarak yargılamaya devamla yazılı şekilde karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 02.03.2020 gününde oybirliğiyle karar verildi.
