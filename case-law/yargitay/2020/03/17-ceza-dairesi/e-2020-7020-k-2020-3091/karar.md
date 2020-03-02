@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2020/7020 E. , 2020/3091 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında konut dokunulmazlığının ihlali suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Sanık ... hakkında hırsızlık ve mala zarar verme suçlarından yapılan yargılama sonucunda Tokat 1. Asliye Ceza Mahkemesinin 2013/280 Esas ve 2013/529 Karar sayılı kararı ile mahkumiyetine karar verildiği, Yargıtay Yüksek 13. Ceza Dairesi tarafından 11.12.2014 tarih, 2014/15427 Esas ve 2014/35433 Karar sayılı kararı ile, sanığın eyleminin hırsızlık ve mala zarar verme suçlarının yanında konut dokunulmazlığının ihlali suçunu da oluşturduğu anlaşılarak, sanık hakkında anılan suç nedeniyle zamanaşımı içinde işlem yapılması olanaklı görülerek hükmün onanmasına karar verildiği, yerel mahkeme tarafından sanık hakkında konut dokunulmazlığının ihlali suçundan suç duyurusunda bulunulduğu, Tokat 2. Asliye Ceza Mahkemesinin 07.09.2015 tarihli, 2015/278 Esas ve 2015/318 Karar sayılı kararı ile sanığın mahkumiyetine karar verildiğinin anlaşıldığı,
+İddianamedeki nitelendirmeye, sevke, temyizin kapsamına, sanığın aynı eylemiyle ilgili olarak incelemenin daha önceden Yargıtay Yüksek 13. Ceza Dairesi tarafından yapılması ve inceleme sonucunda Yargıtay Yüksek 13. Ceza Dairesinin 07.09.2015 tarihli, 2015/278 Esas ve 2015/318 Karar sayılı kararı ile hükmün onanmasına karar verildiğinin anlaşılması ve dosyanın incelemeyi yapan dairece neticelendirilmesinin gerekmesi sebepleriyle, işin incelenmesi Yargıtay Yüksek 13. Ceza Dairesinin görevine girdiğinden Dairemizin GÖREVSİZLİĞİNE, dosyanın 13. Ceza Dairesi’ne GÖNDERİLMESİNE, 02.03.2020 tarihinde oy birliğiyle karar verildi.
