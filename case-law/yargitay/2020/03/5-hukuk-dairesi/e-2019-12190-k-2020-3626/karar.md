@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2019/12190 E. , 2020/3626 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacılar ile davalı ... vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R -
+Dava kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil istemine ilişkindir.
+Mahkemece bozma ilamına uyularak davanın kısmen kabulüne karar verilmiş; hüküm, davacılar ile davalı ... vekillerince temyiz edilmiştir.Davalı ... vekilinin tüm, davacılar vekilinin sair temyiz itirazları bozma ile kesinleşen yönlere ilişkin olduğundan yerinde değildir.Şöyle ki;Davacılar lehine hükmedilen bedel üzerinden ayrı ayrı nisbi vekalet ücreti hükmedilmesi gerektiğinin düşünülmemesi,Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, a)Gerekçeli kararın hüküm fıkrasına ayrı bir bent olarak (Kendisini vekil ile temsil ettiren davacı ... lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereği hesaplanan 5.153,83TL nisbi vekalet ücretinin davalı ... Komutanlığından alınarak davacıya verilmesine,) cümlesinin yazılmasına,
+b)Gerekçeli kararın hüküm fıkrasına ayrı bir bent olarak (Kendisini vekil ile temsil ettiren davacı ... lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereği hesaplanan 2.725,00 TL maktu vekalet ücretinin davalı ... Komutanlığından alınarak davacıya verilmesine,) cümlesinin yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, davacılardan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 02/03/2020 gününde oybirliğiyle karar verildi.
