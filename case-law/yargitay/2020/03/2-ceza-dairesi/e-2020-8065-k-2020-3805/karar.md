@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2020/8065 E. , 2020/3805 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, iş yeri dokunulmazlığını bozma, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mahkemenin 05.05.2015 tarihli ve 2014/2139 E., 2015/754 K. sayılı kararının sanık tarafından temyizi üzerine, Yargıtay 17. Ceza Dairesinin 11.11.2019 tarihli ve 2019/4306 E., 2019/14099 K. sayılı ilamı ile dosyanın eksiklik nedeni ile iade olunduğunun anlaşılması karşısında, sehven Dairemize gönderilen dosyanın Yüksek 17. Ceza Dairesine GÖNDERİLMESİNE, 02.03.2020 gününde oybirliğiyle karar verildi.
