@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2019/18949 E. , 2020/4234 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de; bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+Sanık hakkında tekerrür hükümleri uygulanırken, 5275 sayılı Kanun'un 108/2 ve 5237 sayılı TCK'nin 58/7. maddeleri dikkate alınarak, tekerrüre esas mahkûmiyetlerden en ağır cezayı içeren Batman 2. Sulh Ceza Mahkemesinin 25.01.2013 tarihinde kesinleşen 2012/524 esas, 2012/700 karar sayılı ilamı ile 5237 sayılı TCK'nin 86/2, 86/3-a, 62 ve 51. maddeleri gereğince
+hükmolunan, erteli 5 ay hapis cezasına ilişkin mahkûmiyet hükmünün tekerrüre esas alınması gerektiği gözetilmeden, kesin nitelikteki tekerrüre esas teşkil etmeyen Batman 1. Sulh Ceza Mahkemesinin 13.12.2012 tarihinde kesinleşen 2012/440 Esas, 2012/1015 Karar sayılı ilamı ile TCK'nin 86/2, 86/3-a, 62 ve 52. maddeleri gereğince hükmolunan 3.000,00TL adli para cezasına ilişkin hükmün tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak sanığın tekerrüre esas daha ağır bir ilamı bulunduğu anlaşılmakla ve bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince,, hüküm fıkrasından tekerrüre ilişkin 3. Bendin çıkartılarak yerine, "Sanığın Batman 2. Sulh Ceza Mahkemesinin 25.01.2013 tarihinde kesinleşen 2012/524 Esas, Esas No : 2019/18949 2012/700 Karar sayılı ilamı ile 5237 sayılı TCK'nin 86/2,86/3-a, 62 ve 51. maddeleri gereğince hükmolunan, erteli 5 ay hapis cezası nedeniyle mükerrir olduğu anlaşıldığından, sanık hakkında hükmolunan cezanın 5237 sayılı TCK'nin 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine, mükerrir olan sanık hakkında cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına, cümlesinin eklenmesi suretiyle diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, tekerrüre esas alınan ceza yönünden CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınmasına, 02.03.2020 gününde oy birliğiyle karar verildi.
