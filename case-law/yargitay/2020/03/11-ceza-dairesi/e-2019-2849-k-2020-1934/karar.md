@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2019/2849 E. , 2020/1934 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik, hakkı olmayan yere tecavüz
+HÜKÜM : Makumiyet
+
+5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 8/1. maddesinin, "Bölge adliye mahkemelerinin, 26.09.2004 tarihli ve 5235 sayılı Adlî Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2’nci maddesi uyarınca Resmi Gazetede ilân edilecek göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar Ceza Muhakemeleri Usulü Kanunu'nun 322. maddesinin dördüncü, beşinci ve altıncı fıkraları hariç olmak üzere, 305. ve 326. maddeleri uygulanır. (Ek cümle: 1/7/2016-6723/33 md.) Bu kararlara ilişkin dosyalar bölge adliye mahkemelerine gönderilemez." şeklinde düzenlendiği, somut olayda sanık hakkında incelemeye konu hakkı olmayan yere tecavüz ve özel belgede sahtecilik suçlarından kurulan mahkûmiyet hükümleri hakkında daha önce Yargıtay 21. Ceza Dairesinin 21.04.2015 tarihli 2015/602 Esas, 2015/331 Karar sayılı ilamı ile bozma kararı verildiği anlaşılmakla, tebliğnamede iade isteyen düşünceye iştirak edilmemiştir.
+5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamada, toplanan deliller karar yerinde incelenip, sanığa yüklenen suçların sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, temel cezaları azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 02.03.2020 tarihinde oy birliği ile karar verildi.
