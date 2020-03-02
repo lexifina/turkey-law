@@ -1,0 +1,24 @@
+18. Ceza Dairesi 2019/18461 E. , 2020/5242 K.
+
+"İçtihat Metni"
+
+KARAR
+
+Görevi yaptırmamak için direnme suçundan sanık ...'in, 5237 sayılı Türk Ceza Kanunu’nun 265/1 ve 62. maddeleri gereğince (iki kez) 5’er ay hapis cezası ile cezalandırılmasına dair Iğdır 4. Asliye Ceza Mahkemesinin 26/09/2017 tarihli ve 2015/825 esas, 2017/241 sayılı kararını kapsayan dosya incelendi.
+İstem yazısında: “Dosya kapsamına göre, sanığın üzerine atılı bulunan görevi yaptırmamak için direnme suçunu müşteki polis memurları Akın Çalımlıdağ ve ...'e yönelik olacak şekilde, bir suç işleme kararının icrası kapsamında aynı anda birden fazla mağdura karşı işlediği anlaşıldığından, 5237 sayılı Türk Ceza Kanunu’nun 43. maddesinde öngörülen zincirleme suç hükümlerinin uygulanarak cezanın arttırılması gerektiği gözetilmeksizin, yazılı şekilde ayrı ayrı mahkûmiyetine karar verilerek fazla ceza tayininde isabet görülmemiştir.” denilmektedir.
+I- Olay:
+Şüpheli hakkında Iğdır Cumhuriyet Başsavcılığı'nca diğer suçlarla birlikte görevi yaptırmamak için direnme ithamı ile yürütülen soruşturma kapsamında iddianame düzenlenerek Iğdır 4. Asliye Ceza Mahkemesi nezdinde kamu davası açıldığı, yapılan yargılama sonucunda sanığın müştekiler ... ve ...’e yönelik eylemleri nedeni ile ayrı ayrı iki defa TCK'nın 265/1, 62/1. maddeleri gereğince cezalandırılmasına karar verildiği, kararın istinaf incelemesinden geçmeksizin kesinleştiği, bu hükümlere yönelik kanun yararına bozma talebinde bulunulduğu anlaşılmıştır.
+II- Kanun Yararına Bozma İstemine İlişkin Uyuşmazlığın Kapsamı:
+Aynı suç kastı ile birden fazla mağdura yönelik eylemleri nedeni ile sanık hakkında hükmün mağdur sayısınca mı yoksa zincirleme suç hükümlerine göre mi kurulacağına ilişkindir.
+III- Hukuksal Değerlendirme:
+5237 sayılı TCK’nın “Zincirleme Suç” başlıklı 43. maddesinin 1. fıkrasında; “Bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi durumunda, bir cezaya hükmedilir. Ancak bu ceza, dörtte birinden dörtte üçüne kadar artırılır. Bir suçun temel şekli ile daha ağır veya daha az cezayı gerektiren nitelikli şekilleri, aynı suç sayılır. Mağduru belli bir kişi olmayan suçlarda da bu fıkra hükmü uygulanır” şeklinde zincirleme suç tanımlanmış, ikinci fıkrasında ise; “Aynı suçun birden fazla kişiye karşı tek bir fiille işlenmesi durumunda da, birinci fıkra hükmü uygulanır” denilmek suretiyle zincirleme suçtan farklı bir müessese olan, aynı nev’iden fikri içtima kuralı düzenlenmiştir.
+Türk Ceza Kanunu sistematiğinde, kural olarak yasadaki suç tanımına uygun her bir netice ayrı bir suç oluşturmasına karşın, bu kuralın istisnaları olarak, TCK’nın “suçların içtimaı” bölümünde, 42, 43 ve 44. maddelerine yer verilmiştir. Aynı nev’iden fikri içtima halinde, fiil yani hareket hukuksal anlamda tektir ve bu fiille aynı suç birden fazla kişiye karşı işlenmektedir. Bu durumda hareket tek olduğu için, fail hakkında tek bir ceza verilecek, ancak bu ceza mağdur sayısı fazla olduğu için, TCK’nın 43/1. maddesine göre artırılacaktır. (Ceza Genel Kurulunun 05/06/2012 tarih ve 15/491-219 sayılı ilamı da bu doğrultudadır.)
+İnceleme konusu somut olayda; sanığın kavga olayına müdahale eden iki polis memuruna yönelik görevi yaptırmamak için direnme suçunu oluşturan eylemleri nedeni ile zincirleme görevi yaptırmamak için direnme suçundan tek hüküm kurulması gerekirken her polis memuru mağdur için sanık hakkında ayrı ayrı mahkumiyet hükmü kurulması hukuka aykırı olduğu belirlenmekle kanun yararına bozma talebinin kabulü gerekmiştir.
+IV- Sonuç ve Karar:
+Yukarıda açıklanan nedenlerle;
+Yargıtay Cumhuriyet Başsavcılığının, düzenlediği tebliğnamedeki düşünce yerinde görüldüğünden,
+1- Görevi yaptırmamak için direnme suçundan sanık ... hakkında, Iğdır 4. Asliye Ceza Mahkemesinin 26/09/2017 tarihli ve 2015/825 esas, 2017/241 sayılı kararının sanık hakkında kurulan görevi yaptırmamak için direnme suçlarından kurulan mahkumiyet hükümleri bakımından 5271 sayılı CMK'nın 309. maddesi uyarınca BOZULMASINA,
+2- Kararlardaki hukuka aykırılık sanığa daha hafif bir cezanın verilmesini gerektirmekle, aynı yasa maddesinin 4-d fıkrası uyarınca, yerel Mahkemece yapılan uygulama da gözetilerek, sanığın, TCK'nın 265/1. maddesi gereğince 6 ay hapis cezası ile cezalandırılmasına,
+3- Sanığın eylemini tek bir fiille birden fazla kişiye karşı gerçekleştirdiği anlaşıldığından TCK’nın 43/2. maddesi uyarınca sanığın cezasının ¼ oranında artırılarak 7 ay 15 gün hapis cezası ile cezalandırılmasına,
+4- TCK’nın 62/1. maddesi gereğince takdiren 1/6 oranında indirilerek, sanığın 6 ay 7 gün hapis cezası ile cezalandırılmalarına,
+5- İnfazın bu miktar üzerinden yapılmasına, kararda yer alan diğer hususların olduğu gibi bırakılmasına, dosyanın Adalet Bakanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 02/03/2020 tarihinde oy birliğiyle karar verildi.
