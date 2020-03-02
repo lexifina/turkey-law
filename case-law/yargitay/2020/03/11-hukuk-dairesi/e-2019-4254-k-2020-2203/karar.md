@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2019/4254 E. , 2020/2203 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı Bakırköy 2. Asliye Ticaret Mahkemesince bozmaya uyularak verilen 13/06/2019 gün ve 2015/531-2019/622 sayılı hükmün Yargıtayca incelenmesinin taraf vekilleri tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Mahkemece verilen kararın temyizi üzerine Dairemize gönderilen dosyanın yapılan ilk incelenmesinde, davalı vekilinin temyiz dilekçesinin davacı vekiline tebliğinden sonra davacı vekili tarafından katılma yolu ile temyiz süresi içerisinde temyize cevap dilekçesi ibraz edildiği, işbu dilekçede temyize cevapların yanı sıra mahkemece belirlenen alacak miktarına, yapılan araştırmaya, icra inkar tazminatına ve vekalet ücretine ilişkin hususlarda temyiz itirazları ileri sürülerek kararın bozulmasının talep edildiği, katılma yoluyla temyiz süresi içerisinde ibraz edilen bu dilekçenin katılma yoluyla temyiz dilekçesi olarak kabul edilmesi gerektiği ancak temyiz harcının yatırılmamış olduğu anlaşılmıştır.
+Bu durumda, temyiz incelemesi yapılabilmesi için, HUMK 434/son maddesi gereğince işlem tesis edilerek, temyiz harç ve giderlerinin yatırılması hususunda davacı vekiline usulüne uygun olarak süre verilmesi ve anılan eksikler giderildikten sonra ve her halükarda davalı vekilinin temyiz itirazları incelenmek üzere Dairemize gönderilmesi için dosyanın mahal mahkemesine iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle eksik hususun tamamlanması için dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 02/03/2020 tarihinde oybirliğiyle karar verildi.
