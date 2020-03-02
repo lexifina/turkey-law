@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2019/8740 E. , 2020/2179 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK’nın 179/3-2, 53/1, 58. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü, yapılan yol kontrolünde sanığın güvenli sürüş yeteneğini etkileyecek şekilde 1,25 promil alkollü vaziyette araç kullandığının tespit edildiği olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, olay günü alkol almadığına, sadece ağzını alkol ile çalkaladığına, verilen kararın usul ve yasaya aykırı olduğuna yönelik temyiz itirazlarının reddine, ancak;
+Sanık hakkında tekerrüre esas alınan Bartın Asliye Ceza Mahkemesinin 2008/875 Esas, 2009/24 Karar sayılı ilamındaki mahkumiyetin, 5237 sayılı TCK'nın 157/1. maddesinde düzenlenen dolandırıcılık suçuna ilişkin olması ve hükümden sonra, 02/12/2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair 6763 sayılı Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bentler arasında yer alan ve 5237 sayılı TCK'nın 157/1. maddesinde tanımı yapılan dolandırıcılık suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca, "Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur" hükmü de gözetilerek 6763 sayılı Kanunun 35. maddesi ile değişik 5271 sayılı CMK'nın 254. maddesi uyarınca, aynı Kanunun 253. maddesinde belirtilen esas ve usule göre uzlaştırma işlemleri ilgili mahkemece yerine getirildikten sonra sonucuna göre sanık hakkında bahsedilen ilam esas alınarak TCK'nın 58. maddesinin uygulanıp uygulanmayacağı hususunun değerlendirilmesinde zorunluluk bulunması,
+Kabul ve uygulamaya göre ise;
+T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin gözetilmemesi,
+Kanuna aykırı olup, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 02/03/2020 tarihinde oybirliğiyle karar verildi.
