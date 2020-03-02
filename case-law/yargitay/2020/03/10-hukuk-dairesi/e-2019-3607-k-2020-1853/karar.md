@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2019/3607 E. , 2020/1853 K.
+
+"İçtihat Metni"Mahkemesi : İstanbul Bölge Adliye Mahkemesi 34. Hukuk Dairesi
+
+Dava, 1 günlük sigortalılık tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalı Kurum vekili tarafından istinaf yoluna başvurulması üzerine, İstanbul Bölge Adliye Mahkemesi 34. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+İstanbul Bölge Adliye Mahkemesi 34. Hukuk Dairesince verilen kararın, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Kurumca dosyaya sunulan 13.03.2017 tarihli yazı cevabı ekinde, Malullük, Yaşlılık ve Ölüm Sigortalarına Tabi Olanlar İçin Düzenlenen 1990/1 dönem bordrosunda davacı ... adına ... sigorta sicil numarasıyla Nisan ayından 6 gün bildirimin bulunduğu, yine aynı yazı ekinde, Malullük, Yaşlılık ve Ölüm Sigortalaraına Tabi Olmayanlar İçin Düzenlenen bordroda da ... sigorta sicil numarasıyla ... adına 4 aylık toplam 34 gün kısa vade sigorta kollarına tabi bildirim olduğu görülmekle; iki ayrı dönem bordrosu kuruma gönderilip çelişki giderilmesi ve okunaklı ilgili bordroların gönderilmesi istenerek, gelen yazı cevaplarıyla birlikte dairemize gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklikler giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine 02.03.2020 gününde oy birliğiyle karar verildi.
