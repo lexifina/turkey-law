@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2020/947 E. , 2020/832 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sonucunda, ... İlçesi Yenimahalle çalışma alanında bulunan 1250 ada 239 parsel sayılı 1.485,74 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı, 20 yıldan beri ... kızı ...'ların müşterek kullanımında olduğu, üzerinde bulunan 1 katlı kargir ve krokide (A) harfi ile gösterilen 1 katlı kargir evin kısmen 2/B alanında kaldığı şerhi verilerek bahçe niteliği ile davalı Hazine adına tespit edilmiştir. Davacı ..., isminin beyanlar hanesine "..." olarak yazıldığını öne sürerek dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, dava konusu taşınmazın beyanlar hanesinde yazan "..." ibaresinin "..." olarak düzeltilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, karar düzeltme yolu kapalı olmak üzere, 02.03.2020 gününde oybirliği ile karar verildi.
