@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2019/17640 E. , 2020/10690 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ...'nin, 5237 sayılı Türk Ceza Kanunu’nun 245/1, 62/1 ve 52/2. maddeleri gereğince 2 yıl 6 ay hapis ve 80,00 Türk lirası adli para cezası ile cezalandırılmasına dair Kayseri 10. Asliye Ceza Mahkemesinin 28/02/2019 tarihli ve 2018/488 esas, 2019/259 sayılı kararını kapsayan dosyası ile ilgili olarak,
+Dosya kapsamına göre, gerekçeli kararın "delillerin değerlendirilmesi ve gerekçe" bölümünde sanığın bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçunu işlediğinin belirtilmesine karşın, kısa kararda ve gerekçeli karara ilişkin hüküm fıkrasında sanığın başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan cezalandırılmasına karar verilerek hüküm ile gerekçe arasında çelişki oluşturulmasında isabet görülmediğinden bahisle 5271 sayılı CMK.nın 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 19.07.2019 gün ve 10317 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 03.08.2019 gün ve KYB/2019-80851 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+Hükmün gerekçe kısmında, eylemin nitelikli dolandırıcılık olarak kabul edildiği belirtilmesine karşın, gerek kısa kararda, gerekse gerekçeli kararın hüküm fıkrasında başkasına ait banka veya kredi kartının kötüye kullanılması suçundan hüküm kurulması suretiyle hüküm ile gerekçe arasında çelişki yaratılması,
+Yasaya aykırı ve Adalet Bakanlığı'nın Kanun Yararına Bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığı'nın ihbarname içeriği bu itibarla yerinde görüldüğünden Kayseri 10. Asliye Ceza Mahkemesi’nin 28.2.2019 tarihli, 2018/488-2019/259 Esas-Karar sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yapılmasına, dosyanın Adalet Bakanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.03.2020 gününde oybirliğiyle karar verildi.
