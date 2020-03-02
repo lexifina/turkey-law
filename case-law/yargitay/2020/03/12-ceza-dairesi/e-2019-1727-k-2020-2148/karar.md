@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2019/1727 E. , 2020/2148 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Dava tarihi : 02/11/2015
+Hüküm : 15.664,73 TL maddi ve 25.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat talebinin dayanağı olan Bakırköy 8. Ağır Ceza Mahkemesinin 2014/102 Esas – 2015/143 Karar sayılı ceza dosyası kapsamında, davacının silahlı terör örgütüne üye olma suçundan 07/01/2012 – 21/11/2013 tarihleri arasında tutuklu kaldığı, yapılan yargılama sonunda beraatine karar verildiği, beraat kararının 29/09/2015 tarihinde kesinleştiği, davanın tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK’nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı ve dava için kanunda öngörülen yasal şartların oluştuğu anlaşılmakla,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin, davanın reddine karar verilmesi gerektiğine, tutuklama tedbirinin yetkili makamların kusurundan ve keyfi işleminden kaynaklanmadığına, hükmolunan tazminat miktarlarının fazla olduğuna ve yerinde görülmeyen sair nedenlere ilişkin temyiz itirazları ile davacı vekilinin hükmolunan manevi tazminat miktarının az olduğuna ilişkin temyiz itirazlarının reddine, ancak;
+1- Davacının tutuklu kaldığı süreye ilişkin olarak 16 yaşından büyükler için belirlenen net asgari ücret miktarları üzerinden hesaplama yapılarak 16.893,85 TL’nin maddi tazminat olarak davacıya ödenmesine karar verilmesi gerekirken, bilirkişi raporunda hatalı hesaplama yapılarak belirlenen miktarın hükme esas alınması suretiyle maddi tazminatın eksik tayini,
+2- Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca hükmedilmesi gereken nisbi vekalet ücretinin fazla hesaplanması,
+Kanuna aykırı olup, davalı vekilinin ve davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden maddi tazminat miktarının 16.893,85 TL'ye yükseltilmesi, değişen toplam tazminat miktarı da dikkate alınarak vekalet ücreti miktarının 4.958,32 TL'ye indirilmesi suretiyle sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 02/03/2020 tarihinde oybirliğiyle karar verildi.
