@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2019/19926 E. , 2020/10645 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : İşkence yapma
+HÜKÜMLER : Beraat
+
+Gereği görüşülüp düşünüldü:
+Oluş, tüm dosya kapsamı ve katılanın şikayet dilekçesinde, soruşturma aşamasında ve 06.05.2014 tarihli duruşmada sanıkların 14.11.2013 tarihinde 16:00-17:00 saatleri arasında kendisine işkence yaptıklarına, ayaklarına jopla vurduklarına ve 24 saat müşahede odasında aç ve susuz bıraktıklarına ilişkin iddiaları ve 31.11.2014 tarihli Adli Tıp Kurumu raporuna göre "katılanın ayaklarında meydana gelen yaralanmaların iddia ettiği gibi jopla olmasının mümkün" olarak tespit edildiğinin anlaşılması karşısında ; 11.12.2013 tarihli CD görüntü inceleme tutanağının 14.11.2013 tarihi 16:13:20 ile 16:28:50 saatleri arası ile 15:11:2013 tarihi saat 13:03:58 ile 16:53:20 saatleri arasındaki katılana yemek, su ve ilaç verildiği anlara ilişkin olan kısa zaman dilimlerini kapsadığı ve değerlendirme bölümünde "kameraya uzak bölümlerdeki hareketliliğinin net olarak tespitinin yapılabilmesi için daha uygun mesafede kamera olup olmadığının tespiti ve incelenmesi önem kazanmaktadır" şeklindeki görüş dikkate alındığında; gerçeğin tereddüte mahal vermeyecek şekilde tespiti bakımından, katılanın iddia ettiği 14.11.2013 tarihinde müşahede odasına girdiği andan 15:11:2013 tarihinde müşahede odasından çıktığı ana kadarki tüm görüntüler ile süngerli oda içindeki kameraya ilişkin belirtilen zaman dilimine ait görüntülerin dosyaya getirtilerek bilirkişi incelemesi yaptırılması suretiyle karar verilmesi gerekirken yazılı şekilde eksik araştırmayla beraat kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nın 321. maddesi uyarınca BOZULMASINA, 02.03.2020 gününde oybirliğiyle karar verildi.
