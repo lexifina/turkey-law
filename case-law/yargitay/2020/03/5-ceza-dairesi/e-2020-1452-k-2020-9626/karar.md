@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/1452 E. , 2020/9626 K.
+
+"İçtihat Metni"
+
+Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Diyarbakır 7. Ağır Ceza Mahkemesiyle Mersin 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden hukuki ve fiili irtibat bulunmadığı anlaşılmakla; davaların birlikte yürütülmesinde yarar görülmediğinden Diyarbakır 7. Ağır Ceza Mahkemesinin 2019/430 Esas sayılı davası ile Mersin 5. Ağır Ceza Mahkemesinin 2019/166 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Diyarbakır 7. Ağır Ceza Mahkemesinin 14/01/2020 gün ve 2019/430 Esas, 2020/6 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 02/03/2020 tarihinde oy birliğiyle karar verildi.
