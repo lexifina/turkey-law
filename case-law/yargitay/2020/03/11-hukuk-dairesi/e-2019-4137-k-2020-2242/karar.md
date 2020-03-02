@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2019/4137 E. , 2020/2242 K.
+
+"İçtihat Metni"MAHKEMESİ : ADLİYE MAHKEMESİ 14. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada İstanbul Anadolu 7. Asliye Ticaret Mahkemesince verilen 12/04/2018 tarih ve 2017/955 E- 2018/399 K. sayılı kararın davacı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin esastan reddine dair İstanbul Bölge Adliye Mahkemesi 14. Hukuk Dairesi'nce verilen 24/05/2019 tarih ve 2018/1185 E- 2019/758 K. sayılı kararın Yargıtay'ca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili şirket genel kurulunca alınmış bulunan 06/03/2003 tarihli ve 24 numaralı Genel Kurul Kararıyla ...'a şirketi temsil ve ilzam yetkisi verilmiş gibi gösterildiğini, ...'ın bu yetkiye dayanarak davalı bankalarla işlemler yaptığını ve şirketin zarara uğradığını belirterek, 02.04.2003 tarihinde tescil olunan 24 nolu 06.03.2003 tarihli ortaklar kurulu kararının iptaline karar verilmesini talep ve dava etmiştir.
+Davalılar vekilleri, davanın reddini savunmuşlardır.
+Mahkemece, genel kurul kararının iptali veya bulunmadığının tespiti davalarının ancak şirkete karşı hissedarlarca açılabileceği gerekçesiyle davanın husumetten reddine karar verilmiştir.
+Karar, davacı vekili tarafından istinaf edilmiştir.
+İstanbul Bölge Adliye Mahkemesince, mahkemenin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığı gerekçesiyle davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kuralları gözetildiğinde İlk Derece Mahkemesince verilen kararda bir isabetsizlik olmadığının anlaşılmasına göre yapılan istinaf başvurusunun HMK'nın 353/b-1 maddesi uyarınca Bölge Adliye Mahkemesince esastan reddine ilişkin kararın usul ve yasaya uygun olduğu kanısına varıldığından Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının Bölge Adliye Mahkemesine gönderilmesine, aşağıda yazılı bakiye 10,00 TL temyiz ilam harcının temyiz edenden alınmasına, 02/03/2020 tarihinde kesin olarak oybirliğiyle karar verildi.
