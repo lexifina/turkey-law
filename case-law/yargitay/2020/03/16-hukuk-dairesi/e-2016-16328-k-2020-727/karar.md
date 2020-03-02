@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/16328 E. , 2020/727 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sonucunda, ... İlçesi Çankaya Mahallesi çalışma alanında bulunan 28192 ada 20 parsel sayılı 2.500,00 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve taşınmazın ... oğlu ...’un kullanımında olduğu şerhi yazılarak tarla vasfı ile Hazine adına tespit ve tescil edilmiştir. Davacı Hazine, dava konusu taşınmazın taşlık, çalılık, fundalık niteliğinde olduğunu ve taşınmaz üzerinde herhangi bir kullanımın bulunmadığını ileri sürerek, taşınmazın tapu kaydında bulunan kullanım şerhinin terkini istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın usulden reddine karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına,yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 02.03.2020 gününde oybirliği ile karar verildi.
