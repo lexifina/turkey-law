@@ -1,0 +1,11 @@
+15. Hukuk Dairesi 2020/380 E. , 2020/887 K.
+
+"İçtihat Metni"
+Davacı ... ile davalılar 1-... 2-... Mirasçıları a-... b-... c-... d-... 3-... 4-... İnş. San. ve Tic. Ltd. Şti. arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 07.06.2016 gün ve 2013/149 E.-2016/146 K. sayılı hükmün Yargıtayca incelenmesi davalılar ..., ... Mirasçıları ..., ..., ..., ... ile ... vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, davalı yüklenicinin alacağının devri mahiyetindeki düzenleme şeklinde yapılmış taşınmaz mal satış vaadi sözleşmesine dayalı tapu iptâli ve tescil istemine ilişkin olup, mahkemece davanın kabulüne karar verilmiş, karar davalı arsa sahipleri vekilince temyiz edilmiştir.
+Temyiz talebinde bulunan davalı arsa sahipleri vekili tarafından temyiz dilekçesi 08.09.2016 tarihinde temyiz harcı yatırılarak dosyaya sunulmuştur.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 102. maddesinde adli tatilin, her yıl 20 Temmuz'da başlayacağı ve 31 Ağustos'ta sona ereceği, yeni adli yılın 1 Eylül'de başlayacağı düzenlenmiştir. Yine aynı Kanun'un 104. maddesinde adli tatile tabi olan dava ve işlerde, bu Kanun'un tayin ettiği sürelerin bitmesi tatil zamanına rastlarsa, bu sürelerin ayrıca bir karara gerek olmaksızın adli tatilin bittiği günden itibaren bir hafta uzatılmış sayılacağı düzenleme altına alınmıştır. Adli tatil de dikkate alındığında, temyiz süresi 07.09.2016 tarihinde mesai bitiminde sona ermektedir. Somut olayda gerekçeli karar davalı arsa sahipleri vekiline 12.07.2016 tarihinde tebliğ edilmiş ve temyiz süresinin bitimi de adli tatil zamanına rastlamıştır. Bu durumda davalı arsa sahipleri vekilinin kararı, 07.09.2016 tarihinde sona eren temyiz süresinden sonra, 08.09.2016 tarihinde temyiz ettiğinin anlaşılmış olmasına göre temyiz isteminin süre yönünden reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı arsa sahipleri vekilinin temyiz isteminin süre yönünden REDDİNE, ödediği temyiz peşin ve Yargıtay başvurma harçlarının istek halinde temyiz eden davalılara geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 03.03.2020 gününde oybirliğiyle karar verildi.
