@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/15999 E. , 2020/840 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... İli Merkez İlçesinde 1978 yılında yapılan kadastro sonucu, Büyükhataplı Köyü çalışma alanında bulunan 1365 ve 1406 parsel sayılı 9400 ve 4000 metrekare yüzölçümündeki taşınmazlar, Asliye Hukuk Mahkemesinde dava konusu oldukları gerekçesiyle malik haneleri açık olarak tespit edildikten sonra, hükmen davalı ... ve diğerleri adına tespit ve sırasıyla 21.09.1995 ve 01.03.1993 tarihlerinde tapuya tescil edilmiştir. Davacı ..., 1956 tarihli gayrimenkul satış vaadi senedine dayanarak, tapu iptali ve miras hissesi oranında adına tescili istemiyle 19.09.2014 tarihinde dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 03.03.2020 gününde oybirliği ile karar verildi.
