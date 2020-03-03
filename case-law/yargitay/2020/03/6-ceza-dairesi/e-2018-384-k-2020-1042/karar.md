@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2018/384 E. , 2020/1042 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+5237 sayılı TCK’nin 150. maddesinin 2. fıkrasındaki “Malın değerinin azlığı” kavramının, 765 sayılı TCK’nin 522. maddesindeki hafif ve pek hafif ölçütleriyle, her iki maddenin de cezadan indirim olanağı sağlanmak dışında benzerliği bulunmadığı, “Değerin azlığı” nın 5237 sayılı Yasaya özgü ayrı ve yeni bir kavram olduğu, yasa koyucunun amacı ve suçun işleniş biçimi, olayın özelliği ve sanığın özgülenen kastı da gözetilmek suretiyle, daha çoğunu alabilme olanağı varken, yalnızca gereksinimi kadar değer olarak da gerçekten az olan şeylerin alınması durumunda, yasal ve gerekçeleri de açıklanarak uygulanabileceği; somut olayda sanıkların, mağdurdan yağmaladıkları cep telefonun, mağdurun beyanına göre, birinci el değerinin 200-TL, ikinci el değerinin ise 100-TL olduğu, bu miktar TCK'nin 150/2. maddesi kapsamında az olarak kabul edilemeyeceğinden, koşulları oluşmadığı halde değer azlığı nedeniyle cezadan indirim yapılması; kolluk tarafından düzenlenen 12.10.2011 tarihli teslim tesellüm tutanağında, 'Suça konu cep telefonunun ... isimli şahısta ele geçirilerek, mağdura teslim edildiğinin' belirtildiği, bu husus sanıklardan sorulduğunda, sanık ...'in ...'ı tanımadığını, sanık ...'ın da telefonu sattıkları ikinci el telefoncu olabileceğini beyan ettikleri anlaşıldığından; mahkemece suça konu cep telefonun mağdura iadesinde, sanıkların katkısının ne olduğu, etkin pişmanlığın ne şeklide gerçekleştiği açıklanmadan yazılı şekilde TCK'nin 168. maddesinin uygulanması suretiyle noksan ceza tayini, karşı temyiz bulunmadığından;
+5237 sayılı TCK’nin 168/3. maddesinin 31/3. maddesinden önce uygulanması suretiyle, aynı Yasa’nın 61. maddesine aykırı davranılması, sonuç cezayı değiştirmediğinden;
+Anılan hususlar bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre, sanık ... ve savunmanının temyiz itirazları yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve yasaya uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 03/03/2020 tarihinde oy birliğiyle karar verildi.
