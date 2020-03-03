@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2019/8447 E. , 2020/3726 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkin asıl ve birleştirilen davaların kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca DÜZELTİLEREK ONANMASI hakkında Daireden çıkan kararı kapsayan 28/02/2019 gün ve 2017/25137 Esas - 2019/3309 Karar sayılı ilama karşı davalı ... ve ... vekillerince verilen dilekçeler ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+-K A R A R-
+Kamulaştırmasız el atmaya dayalı asıl ve birleştirilen davaların kısmen kabulüne dair mahkeme kararı, taraf vekillerinin temyizi üzerine Dairemizce düzeltilerek onanmış; bu ilama karşı, davalı idareler vekillerince karar düzeltme isteminde bulunulmuştur.
+Dava edilip sonuca bağlanan miktar 19.680,00-TL'nin altındadır.HUMK'nun değişik 440. maddesinin 3 nolu fıkrasının 1 nolu bendine göre miktar ve değeri 19.680,00-TL'den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay kararlarına karşı, karar düzeltme yoluna gidilemez.Yukarıda açıklanan nedenle ... vekilinin karar düzeltme dilekçesinin REDDİNE karar verildikten sonra;Davalı ... vekilinin karar düzeltme istemine gelince; Dosyada bulunan kanıt ve belgelere, Yargıtay kararında yazılı gerekçelere göre; karar düzeltme isteği HUMK'nun 440. maddesinde yazılı nedenlerden hiçbirisine uymadığından REDDİNE, davalı ...'ndan peşin alındığından harç alınmasına yer olmadığına, H.U.M.K’nun 442. maddesi göz önünde bulundurularak takdiren 450,00-TL. para cezasının karar düzeltme isteyen davalı ...'ndan alınarak Maliye Hazinesine gelir kaydedilmesine, 03/03/2020 gününde oybirliğiyle karar verildi.
