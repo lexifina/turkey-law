@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/1411 E. , 2020/9779 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Batman 1. Ağır Ceza Mahkemesiyle Zonguldak 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Batman 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Zonguldak 1. Ağır Ceza Mahkemesinin 18/11/2019 gün ve 2019/639 E. 2019/427 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 03/03/2020 tarihinde oy birliğiyle karar verildi.
