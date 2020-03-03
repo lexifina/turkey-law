@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2019/1599 E. , 2020/3798 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kısmen kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün duruşmalı olarak Yargıtayca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, duruşma için belirlenen 03/03/2020 günü taraf vekillerinin yüzlerine karşı duruşmaya başlanarak, sözlü açıklamaları da dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, davalı idare vekilince temyiz edilmiştir.Mahkemece bozma ilamına uyularak yapılan inceleme sonucunda davanın kabulüne karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;Tapu kaydında bulunan takyidatların bedele yansıtılması gerektiğinin düşünülmemesi,Doğru değil ise de, bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden;Gerekçeli kararın hüküm fıkrasına ayrı bir bent olarak (Tapu kaydında bulunan takyidatların hükmedilen bedele yansıtılmasına,) cümlesinin eklenmesine,Hükmün böylece DÜZELTİLEREK ONANMASINA, davalı idareden peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, temyiz eden davalı idare yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 2.540,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 03/03/2020 gününde oybirliğiyle karar verildi.
