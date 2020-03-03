@@ -1,0 +1,16 @@
+7. Ceza Dairesi 2016/10472 E. , 2020/3324 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı Yasaya aykırılık
+HÜKÜM : Sanık ... hakkında beraat, sanık ... hakkında hükümlülük, müsadere, nakil aracın iadesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Katılan EPDK vekilinin sanık ... hakkında kurulan beraat hükmüne yönelik temyiz isteminin incelenmesinde;
+... Akaryakıt istasyonunda EPDK görevlileri tarafından yapılan denetimlerde sanık ...'in sevk ve idaresinde bulunan ... plakalı tankerden istasyonda bulunan yeraltı tanklarına akaryakıt aktarımı yapıldığının görülmesi üzerine marker seviyesi geçersiz 420 litre akaryakıt ele geçirilmesi şeklinde gerçekleşen olayda; iş yerinin sahibi ve yetkilisi olduğu tespit edilen ... hakkındaki suç duyurusu neticesinin beklenmesi, dava açılması halinde dosyaların birleştirilmesi, dava açılmaması halinde evrakın celp edilerek denetime imkan verecek şekilde dosya içerisine alınmasından sonra, TSG ve VEDOP kayıtlarına göre sanık ...'ın 10.06.2009 tarihi itibarıyla şirket ortağı olduğu da gözetilerek sanığın hukuki durumunun tayin ve takdiri gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan EPDK vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA,
+II) Sanık ... müdafiinin temyiz isteminin incelenmesinde;
+Dairemizce de kabul gören Yargıtay Ceza Genel Kurulu'nun 08.04.2014 tarihli ve 2013/7-591 Esas, 2014/171 Karar sayılı kararında ayrıntıları belirtildiği gibi; suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işleniş yer ve zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özellikler birlikte değerlendirilip, sanığın eylemlerini bir suç işleme kararının icrası kapsamında gerçekleştirip gerçekleştirmediği ve hakkında TCK'nun 43. maddesinin uygulanıp uygulanmayacağı hususlarının tartışılarak belirlenmesi bakımından;
+Temyiz incelenmesine konu bu dosyaya ilişkin suç tarihinin 22.07.2010, iddianame düzenleme tarihinin ise 21.04.2011 olduğu,
+UYAP sisteminden yapılan incelemede Susurluk Asliye Ceza Mahkemesi'nin 2013/139 Esas sayılı derdest dosyasına ilişkin suç tarihinin 06/05/2010, iddianame düzenleme tarihinin ise 14.03.2013 olduğu,
+Her iki dosyadaki eylemlerin benzer suç vasfına yönelik olduğu gözetilerek suç tarihine ve işlenen suçun niteliğine göre adı geçen sanığın eylemlerinin TCK'nun 43. maddesi kapsamında zincirleme biçimde kaçakçılık suçunu oluşturup oluşturmadığının takdir ve değerlendirilmesi bakımından dosyaların incelenmesi, gerektiğinde birleştirilmesi ve sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 03.03.2020 tarihinde oy birliğiyle karar verildi.
