@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2019/12175 E. , 2020/3733 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R –
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.Mahkemece, bozma ilamına uyularak davanın kabulüne karar verilmiş; hüküm, davacı idare vekilince temyiz edilmiştir.Davacı vekilinin sair temyiz itirazları bozma ile kesinleşen yönlere ilişkin olduğundan yerinde değildir. Şöyle ki;
+Mahkemenin 07/07/2015 tarihli kararının davacılardan ... ve ... vekilleri ile davalı ...'ın temyizi üzerine ek rapor alınması hususunda bozulduğu, diğer davalılar kararı temyiz etmediğinden mahkemece bozma öncesi tespit edilen kamulaştırma bedelinin bu davalılar yönünden idare lehine usuli kazanılmış hak teşkil ettiği gözetildiğinde, bu hak ihlal edilmek suretiyle fazla bedel tespiti,Doğru görülmemiştir.Davacı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, 03/03/2020 gününde oybirliğiyle karar verildi.
