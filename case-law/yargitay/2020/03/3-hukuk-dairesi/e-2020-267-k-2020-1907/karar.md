@@ -1,0 +1,9 @@
+3. Hukuk Dairesi 2020/267 E. , 2020/1907 K.
+
+"İçtihat Metni"
+Davacı ... Başkanlığı ile davalı ... aralarındaki menfi tespit davasına dair ...Sulh Hukuk Mahkemesinden verilen 12/07/2016 tarihli ve 2015/1624 K.- 2016/1082 E. sayılı hükmün onanması hakkında dairece verilen 26/09/2019 tarihli ve 2018/772 E.-2019/7202 K. sayılı ilama karşı davalı vekili tarafından kararın düzeltilmesi istenilmiştir.
+Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Düzeltilmesi istenilen Yargıtay ilamında benimsenen mahkeme kararındaki gerekçelere göre düzeltme dileğinde ileri sürülen sebepler HUMK'nun 440. maddesindeki yazılı hallerden hiç birisine uymadığından vaki düzeltme isteğinin REDDİNE, 450.00 TL para cezası ile 20,80 TL bakiye karar düzeltme harcının düzeltme isteyenden alınarak hazineye gelir kaydettirilmesine, 03/03/2020 tarihinde oy birliği ile karar verildi.
