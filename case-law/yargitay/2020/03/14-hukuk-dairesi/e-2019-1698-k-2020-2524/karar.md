@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2019/1698 E. , 2020/2524 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 01.03.2018 gününde verilen dilekçe ile önalım hakkına dayalı tapu iptali ve tescil, intifa hakkının terkini talebi üzerine yapılan muhakeme sonunda; davanın reddine dair verilen 29.11.2018 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalı ... vekili, davalı ... vekili ve davacı vekili tarafından istenilmekle, tayin olunan 03.03.2020 günü için yapılan tebligat üzerine temyiz eden davalı ... vekili Av. ... ile karşı taraftan davacı vekili Av. ... ile davalı ... vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Mahkemece uyulan Dairemizin bozma ilamı doğrultusunda hüküm kurulmuş olmasına göre yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 2.540,00TL Yargıtay duruşma vekalet ücretinin davacıdan alınarak davalı ...'a verilmesine, yine 2.540,00TL Yargıtay duruşma vekalet ücretinin davacıdan alınarak davalı ...'ya verilmesine, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 03.03.2020 tarihinde oy birliği ile karar verildi.
