@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2019/10388 E. , 2020/3330 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Beraat, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5271 sayılı CMK'nun 116/119. maddelerinde arama kararının hangi hallerde ve ne şekilde alınacağı kanun koyucu tarafından açıkça düzenlenmiş olup, sanığa ait iş yerinde kolluk görevlilerinin denetimi sırasında tütün mamülü satıp satmadığının sorulması üzerine suça konu kaçak sigaralar ele geçirilmiştir. Sanık ve kaçak eşya konusunda mahkemece verilmiş usulüne uygun bir arama kararı olmadığı gibi gecikmesinde sakınca olduğu gerekçesiyle Cumhuriyet Savcısı tarafından da verilmiş bir yazılı arama izni ya da Cumhuriyet Savcısına ulaşılamaması nedeniyle kolluk amirince verilmiş yazılı arama emri de bulunmaması karşısında hukuka aykırı arama sonucu ele geçen eşyanın yasak delil niteliğinde olduğu, bu eşyanın kaçak olmasının durumu değiştirmeyeceği, sanığın sigaraları ticari amaçla aldığına dair herhangi bir ikrarı da bulunmadığı nazara alındığında Anayasa'nın 38/2, 5271 sayılı CMK'nun 206/2-a, 217/2, 230/1. madde ve fıkralarına göre hukuka aykırı surette elde edilen delillere dayanılarak mahkumiyet hükmü kurulamayacağı ve bu gerekçeyle sanığın beraatine karar verilmesi gerekirken, dosya kapsamına uygun olmayan gerekçeyle beraat kararı verilmesi sonuca etkili görülmediğinden, o yer Cumhuriyet Savcısı ile katılan... İdaresi vekilinin temyiz itirazlarının reddiyle sonucu itibarıyla doğru olan hükmün ONANMASINA, 03.03.2020 tarihinde oy birliği ile karar verildi.
