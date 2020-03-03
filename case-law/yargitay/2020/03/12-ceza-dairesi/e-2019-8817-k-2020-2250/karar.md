@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2019/8817 E. , 2020/2250 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2, 62, 53/1. maddeleri gereği mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Kasıtlı suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1. maddesinde yer alan ölçütlerden olan failin kastı, suçun işleniş biçimi ile meydana gelen tehlikenin ağırlığı nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken; olay günü kırmızı ışık yandığını gören sanığın aracıyla yavaşlamak istediğinde, trafik ışığının yanması üzerine bekleyen müştekilere ait araçlara arkadan çarpması şeklinde meydana gelen trafik kazasına sebebiyet veren ve yapılan ölçümde güvenli sürüş yeteneğini ortadan kaldıracak derecede 2,65 promil alkollü olarak araç kullandığı tespit edilen sanık hakkında, tespit edilen alkol promil miktarı ve trafik kazasına sebebiyet vererek yarattığı tehlike itibariyle kastının yoğunluğu ve meydana gelen tehlikenin ağırlığı gözetilerek, alt sınırdan daha fazla uzaklaşılarak hak ve nesafete uygun bir ceza tayini yerine, sanık hakkında eksik cezaya hükmolunması; aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilmesi mümkün görülmüştür
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın hakkında şikayet yokluğu nedeniyle düşme kararı verilmesi gerektiğine, verilen cezanın ertelenmesi, seçenek yaptırımlara çevrilmesi ve hakkında
+hükmün açıklanmasının geri bırakılması kararı verilmesi gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün isteme uygun olarak ONANMASINA, 03/03/2020 tarihinde oy birliğiyle karar verildi.
