@@ -1,0 +1,8 @@
+15. Hukuk Dairesi 2020/377 E. , 2020/885 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... vs. arasındaki davadan dolayı ... 11. Tüketici Mahkemesince verilen 30.06.2016 gün ve 2014/1366 E.-2016/874 K. sayılı hükmün Yargıtayca incelenmesi davalılar vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Asıl ve birleşen ... 16. Tüketici Mahkemesi'nin 2014/971 Esas sayılı dosya davalısı Ziba Konut Üretim Pazarlama Mühendislik Hizmetleri San. ve Tic. Ltd. Şti. vekili olarak Avukat ... 24.12.2015 tarihli duruşmaya katılarak vekâletnamesini ibraz ettiği ve adı geçen avukatın daha sonra vekâletten çekildiği veya vekillikten azledildiğine dair dosyada bilgi olmayıp asıl ve birleşen ... 16. Tüketici Mahkemesi'nin 2014/971 Esas sayılı dosyasında verilen kararın bu davalı vekiline tebliği gerektiği halde davalı asile tebliğ edildiği anlaşıldığı ve birleşen ... 1. Tüketici Mahkemesi'nin 2015/148 Esas sayılı dosya davalısı şirkete mahkeme kararının hiç tebliğ edilmediği anlaşıldığından;
+1-Mahkemenin gerekçeli kararının ... Konut Üretim Pazarlama Mühendislik Hizmetleri San. ve Tic. Ltd. Şti. vekili Avukat ...'ın .... Mahallesi Yeşilırmak Sokak No: 7/2 .... adresine usulüne uygun tebliğ edilip,
+2-Yine mahkemenin gerekçeli kararının birleşen ... 1. Tüketici Mahkemesi'nin 2015/148 Esas sayılı dosya davalısı Ziba Konut Üretim Pazarlama Mühendislik Hizmetleri San. ve Tic. Ltd. Şti.'nin birleşen 2015/148 Esas sayılı davadaki adresine tebliğ edilip,
+Temyiz süresi geçmesi beklendikten ve temyiz halinde gerekli işlemler tamamlandıktan sonra dosyanın Dairemize gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 03.03.2020 gününde oybirliğiyle karar verildi.
