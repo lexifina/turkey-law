@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2016/16337 E. , 2020/898 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Her ne kadar Hukuk İş bölümü İnceleme Kurulu’nun 25.10.2016 tarihli kararı ile uyuşmazlığın “kadastro öncesi nedene dayalı tapu iptali ve tescil istemine” ilişkin olduğundan bahisle Dairemizin görevli olduğu belirtilmiş ise de; dava, tapu iptali ve tescil ile terditli olarak açılan sebepsiz zenginleşmeden kaynaklanan tazminat istemine ilişkin olup, tapu iptali ve tescil istemi yönünden verilen ret kararı temyiz edilmeyip kesinleştiğinden temyize konu sebepsiz zenginleşmeden kaynaklı tazminat istemine yönelik olarak verilen kararı inceleme görevi Yargıtay Büyük Genel Kurulu‘nun 23.01.2020 tarih, 2020/1 sayılı kararı ile kabul edilen Hukuk Dairelerine ilişkin iş bölümü uyarınca Yargıtay 3. Hukuk Dairesi'ne ait olduğu halde bu husus maddi hata sonucu göz ardı edilerek dosyanın Dairemize gönderilmiş olduğu anlaşılmış olmakla dosyanın Hukuk İş Bölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 03.03.2020 gününde oybirliğiyle karar verildi.
