@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2019/11824 E. , 2020/3747 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki imar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığın arttırılması davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Mahkemece uyulan bozma kararı uyarınca inceleme ve işlem yapılarak hüküm kurulmuş; karar, davalı idare vekilince temyiz edilmiştir.Davalı idare vekilinin sair temyiz itizları bozma ile kesinleşen yönlere ilişkindir. Şöyle ki;Dava konusu ve talep nazara alındığında davacılar lehine tek vekalet ücretine hükmedilmesi gerekirken, davacılar lehine ayrı ayrı maktu vekalet ücretine hükmedilmesi,Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden;Gerekçeli kararın hüküm fıkrasının 3. bendinin çıkartılması, yerine (davacı taraf kendini vekil ile temyiz ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 2.725,00 TL maktu vekalet ücretinin davalı idareden alınarak davacılara ödenmesine,) cümlesinin yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 03/03/2020 gününde oybirliğiyle karar verildi.
