@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2019/4266 E. , 2020/3209 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet Nedeniyle Güveni Kötüye Kullanma
+HÜKÜM : Beraat
+
+Sanıkların hizmet nedeniyle güveni kötüye kullanma suçundan beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'in 08/05/2007 tarihine kadar, sanık ...’in ise 08/05/2007–04/11/2010 tarihleri arasında katılan ... Merkezinde yönetici oldukları, sanık ...’in yönetici olduğu dönemde 582.871.678 TL (Eski Türk Lirası) gelir makbuzunu deftere işlemediği, 2005 yılında 5.151.00 TL bir çift gelir makbuzunu deftere işlemediği, 2005-2006 yıllarında mükerrer numaralı tahsilat makbuzu kullandığı ve bu makbuzları işletme defterine kayıt etmediği, sanık ...'in ise yönetici olduğu dönemde aidatları zamanında toplamadığı, gecikmeli tahsilat yapılmasına rağmen bazı kat maliklerinden gecikme zammı tahsil etmediği, toplanan aidatları bankaya yatırmayarak uhdesinde tuttuğu, ayrıldıktan sonra ihbar ve kıdem tazminatını gerekli prosedürüne uymadan kendiliğinden aldığı, sanıkların bu şekilde üzerlerine atılı suçları işlediklerinin iddia edildiği olayda; sanık savunmaları, katılan beyanları, bilirkişi raporu, İş Merkezi Yöneticiliğine ait defterler ve tüm dosya kapsamından sanıkların üzerine atılı suçları işlediğinin sabit olmadığı gerekçesine dayanan mahkemenin beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin eksik inceleme yapıldığına, yetersiz bilirkişi raporu ile hüküm kurulduğuna ilişkin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 03/03/2020 tarihinde oybirliğiyle karar verildi.
