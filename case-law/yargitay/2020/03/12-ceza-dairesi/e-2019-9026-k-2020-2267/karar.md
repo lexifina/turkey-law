@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2019/9026 E. , 2020/2267 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3. maddesi delaletiyle 179/2, 62/1, 52/2-4. maddeleri gereği mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine, ancak;
+Dosya içeriğine göre olay günü saat. 02.55 sıralarında sanığın sevk ve idaresindeki araç ile kolluk kuvvetleri tarafından yapılan kontrolde durdurulduğu, güvenli sürüş yeteneğini ortadan kaldıracak şekilde 1,33 promil alkollü olarak araç kullandığı tespit edildiği olayda;
+1-) Hükmolunan taksitli adli para cezasının taksitlerinden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsiline karar verileceğinin ve ödenmeyen adli para cezasının hapis cezasına çevrileceğinin ihtaratı yerine, taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edilmesine ihtaratı ile yetinilerek TCK'nın 52/4. maddesine aykırı hareket edilmesi,
+2-) Sanık hakkında hükmedilen kısa süreli hapis cezasının adli para cezasına çevrilmesi sırasında uygulama maddesinin TCK'nın 50/3. maddesi delaletiyle 50/1-a maddesi yerine 50/3. maddesi şeklinde gösterilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususun aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün 7. fıkrasındaki “ 5 ay içinde her ay taksitler halinde ödenmek üzere taksitlendirilmesine” ibaresinden sonraki kısmın cümle sonuna kadar hükümden çıkarılarak yerine “taksitlerinden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceğinin ve ödenmeyen adli para cezasının hapis cezasına çevrileceğinin ihtarına” ibaresinin ve 6. fıkrada yer alan “Sanığa verilen kısa süreli hapis cezsının” ibaresinden sonra gelmek üzere, “TCK'nın 50/3. maddesi delaletiyle 50/1-a maddesi gereği” ibaresinin eklenmesi suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 03/03/2020 tarihinde oybirliğiyle karar verildi.
