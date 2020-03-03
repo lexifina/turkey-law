@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/1557 E. , 2020/9851 K.
+
+"İçtihat Metni"
+
+Kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek, bulundurmak ve kullanmak suçundan sanık ... hakkında yapılan yargılama sırasında; Kocaeli 6. Asliye Ceza Mahkemesiyle İstanbul 12. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında olayları ve suç tarihleri yönünden hukuki ve fiili irtibat bulunmadığı anlaşılmakla; davaların birlikte yürütülmesinde yarar görülmediğinden Kocaeli 6. Asliye Ceza Mahkemesinin 2019/180 Esas sayılı davası ile İstanbul 12. Asliye Ceza Mahkemesinin 2019/58 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Kocaeli 6. Asliye Ceza Mahkemesinin 24/01/2020 gün ve 2019/180 Esas, 2020/91 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 03/03/2020 tarihinde oy birliğiyle karar verildi.
