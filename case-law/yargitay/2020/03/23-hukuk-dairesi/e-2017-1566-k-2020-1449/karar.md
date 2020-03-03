@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2017/1566 E. , 2020/1449 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik verilen hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı şirket vekili Avukat... ile davalı şirket vekili Avukat ...n gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- KARAR -
+Davacı vekili, davalı şirketçi ... Kontrolü yükümlülüğünün ihlal edildiği gerekçesiyle müvekkiline Mart 2013 dönemi için idari para cezası uygulandığını, müvekkili şirket tarafından 130.262,97 TL'nin itirazi kayıtla 13.05.2013 tarihinde ödendiğini, uygulanan cezanın yasaya ve mevzuata aykırı olduğunu ileri sürerek, ödenen miktarın faizi ile davalıdan istirdatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkili tarafından yapılan tüm işlemlerin mevzuata uygun olduğunu, davacı şirkete Yönetmeliğin 16. maddesi uyarınca 16.04.2013 tarihli uyarı yazısının gönderildiğini savunarak, davanın reddini istemiştir.
+Mahkemece iddia, savunma tüm dosya kapsamına göre; uyuşmazlığın, davacı tarafın ... kontrolü yükümlülüğünü kasten ihmal edip etmediği, uygulanaan cezanın mevzuata uygun olup olmadığı noktasında toplandığı, davanın ... kontrol rezerv miktarını, Elektrik Piyasası Yan Hizmetler Yönetmeliğinde belirlenen tolerans değerinin altında sağladığı, buna göre uygulanan cezanın Yönetmeliğin 16. maddesine uygun olduğu, iadenin istenemeyeceği gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, Yargıtay duruşmasında vekille temsil olunan davalı yararına takdir olunan 2.540,00 TL duruşma vekalet ücretinin davacıdan alınarak, davalıya verilmesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere 03.03.2020 tarihinde oy birliğiyle karar verildi.
