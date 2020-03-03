@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/1380 E. , 2020/9748 K.
+
+"İçtihat Metni"
+
+5607 sayılı Yasaya muhalefet suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Ödemiş 1. Asliye Ceza Mahkemesiyle İvrindi Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ... ve suç yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, İvrindi Asliye Ceza Mahkemesinin 2018/547 Esas sayılı davası ile Ödemiş 1. Asliye Ceza Mahkemesinin 2018/410 Esas sayılı davasının BİRLEŞTİRİLMESİNE, Ödemiş 1. Asliye Ceza Mahkemesinin 19/04/2019 gün ve 2018/410 Esas 2019/311 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Ödemiş 1. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 03/03/2020 tarihinde oy birliğiyle karar verildi.
