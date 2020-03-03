@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2019/9592 E. , 2020/2334 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 62/1, 50/3-1-a, 52/2-4. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tek taraflı maddi hasarlı trafik kazasına sebebiyet veren sanığın kaza sonrası kolluk ekipleri tarafından yapılan kontrolde güvenli sürüş yeteneğini ortadan kaldıracak şekilde 1,21 promil alkollü oldugunun tespit edildiği olayda,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın herhangi bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+1-Suç tarihi itibariyle 18 yaşın altında veya 65 yaşın üstünde olmayan sanık hakkında hükmedilen 5 ay hapis cezasının adli para cezasına çevrilmesi sırasında ugulama maddesinin TCK'nın 50/1-a. maddesi yerine, uygulama olanağı bulunmayan TCK'nın 50/3. maddesi delaletiyle TCK’nın 50/1. maddesi şeklinde gösterilmesi ,
+2-Sanık hakkında hükmedilen kısa süreli hapis cezasının adli para cezasına çevrilmesi sırasında adli para cezasına esas alınan tam gün sayısının gösterilmemesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün C ile gösterilen bendinin 4. paragrafının hükümden çıkarılarak yerine “Sanığın kişilik ve sosyal özellikleri nazara alınarak, sanık hakkında hükmedilen kısa süreli hapis cezasının TCK'nın 50/1-a maddesi gereğince adli para cezasına çevrilmesine, sanığa verilen adli para cezasının TCK'nın 52/3 maddesi gereğince 150 tam gün karşılığı adli para cezası olarak belirlenmesine, TCK'nın 52/2 maddesi gereğince sanığın ekonomik ve şahsi halleri göz önünde bulundurularak bir gün karşılığı adli para cezasının takdiren 20 TL olarak hesabıyla 3.000 TL adli para cezası ile cezalandırılmasına” ibaresinin eklenmek suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 03/03/2020 tarihinde oybirliğiyle karar verildi.
