@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2018/8710 E. , 2020/3221 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 5237 sayılı TCK.nun 157/1, 62, 52/2, 53. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın üzerine atılı dolandırıcılık suçunun uzlaştırma kapsamında olması nedeniyle dosyanın uzlaştırma bürosuna gönderildiği; ancak taraflar arasında uzlaşma sağlanamadığı belirlenerek yapılan incelemede;
+Sanığın temyiz dışı sanık ... ile birlikte hareket ederek katılan ile telefonla irtibat kurup katılanın satmak için ilan verdiği ... plakalı aracını alacaklarını beyan ettikleri, katılan ile buluşup pazarlık etttikleri, fiyatta anlaştıkları, paranın satış sırasında peşin olarak ödeneceğini belirledikleri, birlikte notere gittikleri, katılana paranın hemen hazır olduğunu, işlemi yaptıktan sonra bankaya gidip alacaklarını söyledikleri, katılanın da bu beyana inanarak noterde devir yaptığı, daha sonra bir kafeye giderek oturdukları, arkadaşlarının parayı getireceğini, onu beklediklerini söyledikleri, uzun bir süre beklemelerine rağmen kimsenin gelmediğini bu arada aracın anahtarlarını alan temyiz dışı sanık ...'nin arabayı da alarak oradan uzaklaştığı, dolandırıldığını anlayan katılanın yanında olan sanığı kaçmaması için tuttuğu, ancak sanığın katılanın elinden kurtulup kaçtığı, bu suretle sanığın üzerine atılı suçu işlediğinin iddia edildiği somut olayda; sanık savunması, katılan beyanı ve tüm dosya kapsamında göre sanığın üzerine atılı suçu işlediğinin sabit olduğu gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+5237 sayılı TCK'nın 53. maddesinin (1), (2) ve (4) numaralı fıkralarıyla ilgili olarak Anayasa Mahkemesi'nin verdiği 08.10.2015 tarihli ve E.2014/140, K.2015/85 sayılı kısmi iptal kararının, 24.11.2015 tarihli Resmi Gazete'de yayımlanarak yürürlüğe girdiğinden koşulları oluşması halinde infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın temyiz itirazlarının reddi ile hükmün ONANMASINA, 03/03/2020 tarihinde oybirliği ile karar verildi.
