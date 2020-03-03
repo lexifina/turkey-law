@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2020/40 E. , 2020/900 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Dava konusu 428 ada 1 parsel sayılı taşınmaz 2006 yılında yapılan kadastroda Hazine adına tespit ve 14.09.2006 tarihinde kesinleşerek tapuya tescil edilmiş olup, satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanılarak açılan davada, davacının dava konusu taşınmazı zilyedinden kadastro tespitinden sonra satın aldığı anlaşıldığına göre, dava kadastro sonrası hukuki nedene dayanılarak açılmış olup Yargıtay Büyük Genel Kurulu‘nun 23.01.2020 tarih, 2020/1 sayılı kararı ile kabul edilen Hukuk Dairelerine ilişkin iş bölümü uyarınca temyiz incelemesi Yargıtay 8. Hukuk Dairesine ait olmakla beraber dosya daha önce Yargıtay 8. Hukuk Dairesi'nin görevsizlik kararı ile Dairemize gönderilmiş olduğundan, görevli Dairenin belirlenmesi bakımından dosyanın, 6723 sayılı Kanunla değişik 2797 sayılı Yargıtay Kanunu'nun 60/2 maddesi uyarınca Hukuk İş Bölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 03.03.2020 gününde oybirliğiyle karar verildi.
