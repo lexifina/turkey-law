@@ -1,0 +1,31 @@
+(Kapatılan)22. Hukuk Dairesi 2017/28317 E. , 2020/4092 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi taraf vekillerince istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili dava dilekçesinde özetle; davalıya ait işyerinde 01.08.1999 - 10.05.2012 tarihleri arasında kesintisiz olarak çalıştığını, işyerinde yönetimin değiştiğini ve yeni yönetimin kendisini işten çıkardığını, kıdem ve ihbar tazminatlarını ödemediğini, yıllık izinlerinin çoğunu kullanmadığını, ücretlerinin de ödenmediğini, resmi bayramlarda çalıştıklarını ancak ücretlerinin ödenmediğini ileri sürerek kıdem tazminatı, ihbar tazminatı, yıllık izin ücreti alacağı, hafta tatili alacağı, fazla çalışma ücreti alacağı, ulusal bayram ve genel tatil alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı vekili cevap dilekçesinde özetle; davacının iddia ettiği dönemde kesintisiz çalışmayıp, aralıklı olarak çalıştığını, işten çıkarıldığı iddiasının gerçeği yansıtmadığını, yeni yönetim gelmeden davalı işyeri sahipleri ile davacının aynı köyden olduklarını ve davacının aynı köyden olduğu kişinin yönetimi altında çalışmayacağını beyanla istifa ederek, haksız bir şekilde işten ayrıldığını, işyerinde vardiyalı çalışıldığı için fazla mesainin söz konusu olmadığını, fazla mesai yapıldığında da ücretinin ödendiğini belirterek davanın reddine karar verilmesi gerektiğini savunmuştur.
+Mahkeme Kararının Özeti:
+Mahkemece, yapılan yargılama sonucunda toplanan deliller, tanık beyanları ve bilirkişi raporuna dayanılarak davanın kısmen kabulüne karar verilmiştir.
+Temyiz Başvurusu:
+Kararı davalı vekili temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazları yerinde değildir
+2-Taraflar arasındaki uyuşmazlık işçilik alacaklarının zamanaşımına uğrayıp uğramadığı, ıslaha karşı ileri sürülen zamanaşımı itirazının değerlendirilmesi gerekip gerekmediği konusundadır.
+Zamanaşımı, alacak hakkının belli bir süre kullanılmaması yüzünden dava edilebilme niteliğinden yoksun kalınmasını ifade eder. Bu tanımdan da anlaşılacağı üzere zamanaşımı, alacak hakkını sona erdirmeyip sadece onu "eksik bir borç" haline dönüştürür ve "alacağın dava edilebilme özelliğini ortadan kaldırır.
+Bu itibarla zamanaşımı savunması ileri sürüldüğünde, eğer savunmanın doğru olduğu anlaşılırsa hakkın dava edilebilme niteliği ortadan kalkacağından, artık mahkemenin işin esasına girip onu incelemesi mümkün değildir.
+4857 sayılı Kanundan daha önce yürürlükte bulunan 1475 sayılı Yasada ücret alacaklarıyla ilgili olarak özel bir zamanaşımı süresi öngörülmediği halde, 4857 sayılı İş Kanunu'nun 32/8 maddesinde, işçi ücretinin beş yıllık özel bir zamanaşımı süresine tabi olduğu açıkça belirtilmiştir. Ancak bu Kanundan önce tazminat niteliğinde olmayan, ücret niteliği ağır basan işçilik alacakları, Borçlar Kanununun 126/1 maddesi (6098 sayılı Türk Borçlar Kanunu 147) uyarınca beş yıllık zamanaşımına tabidir.
+5521 sayılı İş Mahkemeleri Kanunu'nun 7'nci maddesinde, iş mahkemelerinde sözlü yargılama usulü uygulanır. Ancak 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 447'inci maddesi ile sözlü yargılama usulü kaldırılmış, aynı yasanın 316 ve devamı maddeleri gereğince iş davaları için basit yargılama usulü benimsenmiştir.
+Sözlü yargılama usulünün uygulandığı dönemde zamanaşımı def'i ilk oturuma kadar ve en geç ilk oturumda yapılabilir. Ancak 6100 sayılı Hukuk Muhakemeleri Kanunu’nun yürürlükte olduğu dönemde 319 uncu madde hükmü uyarınca savunmanın değiştirilmesi yasağı cevap dilekçesinin verilmesiyle başlayacağından, zamanaşımı def'i cevap dilekçesi ile ileri sürülmelidir. 01.10.2011 tarihinden sonraki dönemde ilk oturuma kadar zamanaşımı definin ileri sürülmesi ve hatta ilk oturumda sözlü olarak bildirilmesi mümkün değildir.
+Dava konusunun ıslah yoluyla arttırılması durumunda, 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu hükümlerinin uygulandığı dönemde, ıslah dilekçesinin tebliğini izleyen ilk oturuma kadar ya da ilk oturumda yapılan zamanaşımı defi de ıslaha konu alacaklar yönünden hüküm ifade eder. Ancak Hukuk Muhakemeleri Kanunu’nun yürürlüğe girdiği 01.10.2011 tarihinden sonraki uygulamada, 317/2 ve 319. maddeler uyarınca ıslah dilekçesinin davalı tarafa tebliği üzerine iki haftalık süre içinde ıslaha konu kısımlar için zamanaşımı def'inde bulunulabileceği kabul edilmelidir.
+Uygulamada, fazlaya ilişkin hakların saklı tutulması, dava açma tekniği bakımından, tümü ihlal ya da inkâr olunan hakkın ancak bir bölümünün dava edilmesi, diğer bölümüne ait dava ve talep benimsenmiş ilkeye göre, kısmi davada fazlaya ilişkin hakların saklı tutulmuş olması, saklı tutulan hakkının bazı sebeplerle geleceğe bırakılması anlamına gelir. Kısmi davada fazlaya ilişkin hakların saklı tutulmuş olması, saklı tutulan kesim için zamanaşımını kesmez, zamanaşımı alacağın yalnız kısmi dava konusu yapılan miktarı için kesilir. Bunun gibi kısmi dava ile alacağın yalnız kısmi dava konusu yapılan kesimi için hak düşürücü süre korunmuş olur. Kısmi dava dışı kalan (saklı tutulan) alacak kesimi için hak düşürücü süre korunmuş olmaz. ( Yargıtay Hukuk Genel Kurulu’nun 05.03.2003 tarih ve 2003/9-76 Esas 2003/126 Karar sayılı kararı )
+Dosya içeriğinden, 01.12.2015 tarihli ıslah işlemine ilişkin dilekçenin davalıya 14.12.2015 tarihinde tebliğ edildiği anlaşılmaktadır. Davalı tarafından, ıslah talebine karşı yasal süresi içerisinde; 21.12.2015 tarihinde zamanaşımı savunmasında bulunulmuştur. Bu durumda, davacının talep ettiği ve hüküm altına alınan alacak kalemleri yönünden, yöntemine uygun biçimde ileri sürülen ıslaha karşı zamanaşımı savunması gözetilerek bir karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması hatalı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı nedenle BOZULMASINA, peşin alınan temyiz harcının talep halinde davalıya iadesine, 03.03.2020 tarihinde oybirliği ile karar verildi.
