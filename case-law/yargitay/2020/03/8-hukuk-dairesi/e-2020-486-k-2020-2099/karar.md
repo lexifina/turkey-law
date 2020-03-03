@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2020/486 E. , 2020/2099 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Elatmanın Önlenmesi Ve Ecrimisil
+
+K A R A R
+
+Davacı vekili tarafından Bayburt Asliye Hukuk Mahkemesine açılan elatmanın önlenmesi, ecrimisil davası sonunda 19.02.2015 tarihinde verilen görevsizlik kararının temyizi üzerine Yargıtay 8. Hukuk Dairesinin 05.04.2018 tarihli ilamıyla onama kararı verildiği, bundan sonra görevli Bayburt Sulh Hukuk Mahkemesince 26.03.2019 tarihinde verilen esasa ilişkin kararın temyiz edildiği görülmektedir.
+6100 sayılı HMK'nin 373/4. maddesi; "Yargıtayın bozma kararı üzerine ilk derece mahkemesince bozmaya uygun olarak karar verildiği takdirde, bu karara karşı temyiz yoluna başvurulabilir." hükmünü, Geçici 3/2. maddesi ise; "Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanun'un 26.09.2004 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ilâ 454 üncü madde hükümlerinin uygulanmasına devam olunur. Bu kararlara ilişkin dosyalar bölge adliye mahkemelerine gönderilemez." hükmünü içermektedir.
+Yukarıda açıklanan yasa maddelerinin düzenleniş amacı, Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce verilen kararlara karşı Yargıtay yoluna başvurulmasını ve karar kesinleşinceye kadar kanun yolu denetiminin Yargıtay tarafından yapılmasını sağlamaktır. Diğer bir anlatımla, Yargıtay’ın verdiği bozma kararları üzerine verilen kararların tekrar Yargıtay denetiminden geçmesi amaçlanmıştır.
+Bayburt Asliye Hukuk Mahkemesinin görevsizlik kararı Yargıtay ilgili dairesi tarafından onanarak kesinleşmiş, Yargıtay dosyadan elini çekmiş, bu aşamadan sonra görevli Bayburt Sulh Hukuk Mahkemesi tarafından esasa ilişkin yeni bir karar verilmiş olup aleyhine kanun yoluna başvurulan karar Bayburt Sulh Mahkemesinin kararı olduğundan ve Yargıtay'ın bozma kararı bulunmadığından, son karar tarihi ve 6100 sayılı HMK'nin 373/4. maddesi karşısında başvurulması gereken kanun yolu istinaftır. Buna göre incelemenin Bölge Adliye Mahkemesi tarafından yapılması gerektiğinden dosyanın kanun yolu incelemesi yapılabilmesi için ilgili Bölge Adliye Mahkemesine gönderilmek üzere dosyanın Yerel Mahkeme'ye geri çevrilmesine karar verilmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın ilgili Bölge Adliye Mahkemesi Hukuk Dairesine gönderilmek üzere Yerel Mahkemeye İADESİNE, 03.03.2020 tarihinde oy birliğiyle karar verilmiştir.
