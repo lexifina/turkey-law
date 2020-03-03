@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/17902 E. , 2020/855 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; “Dava konusu taşınmazların öncesi tapusuz olup tapusuz taşınmazlar menkul mal hükmünde olduğundan zilyetliğin devrinin teslimle birlikte gerçekleşeceği, tarafların miras bırakanı ...'in sağlığında taşınmazları satarak zilyetliğini de davalı tarafa devrettiği, miras bırakanın sağlığında zilyetliği devretmesi ile birlikte mülkiyetin de davalı tarafa geçtiği ve dava konusu taşınmazlarda davacıların miras payına dayalı bir haklarının bulunmadığı dikkate alınarak, mahkemece davanın reddine ve dava konusu taşınmazların tespit gibi tesciline karar verilmesi gerekirken, yazılı şekilde kabul kararı verilmesinin isabetsizliğine” değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, çekişmeli ... İlçesi Hacıoğlan Köyü 120 ada 2, 3, 4, 5, 6, 7, 8 parsel sayılı taşınmazların tespit gibi tapuya kayıt ve tescillerine karar verilmiş; hüküm, davacı ... ve müşterekleri vekili tarafından temyiz edilmiştir
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 03.03.2020 gününde oybirliği ile karar verildi.
