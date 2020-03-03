@@ -1,0 +1,26 @@
+4. Ceza Dairesi 2016/4948 E. , 2020/4541 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hakaret, tehdit
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+A-Sanıklar hakkında hakaret suçlarından kurulan hükümlerin temyizinde;
+Sanıklara yükletilen hakaret eylemleriyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemlerin sanıklar tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemlerin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tipine uyduğu,
+Cezaların kanuni bağlamda uygulandığı,
+Anlaşıldığından, katılanlar ... ve ... vekili ile sanık ...'un ileri sürdüğü nedenler yerinde görülmemiş olmakla, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKÜMLERİN ONANMASINA,
+B-Sanıklar hakkında birden fazla kişi tarafından birlikte tehdit suçlarından kurulan hükümlerin temyizinde;
+Başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1-Olay tarihinde sanık ...'in,...Devlet Hastanesi bahçesine geldiğinde, sanık ...'ı yerde yatar vaziyette görmesi üzerine, kendisine ne olduğunu sorduğunda ...ın ayağını burktuğunu söylediği, bunun üzerine sanık ...'in 1 Nolu Acil Sağlık Hizmetleri İstasyonuna gidip kapısını tekmeleyeme başlayarak "arkadaşımın ayağı kırıldı, çıksanıza lan" diye bağırdığı, ardından katılanların istasyondan çıkarak şahıslara 112 acil servisini arayıp aramadıklarını sordukları ve sanık ...'ın yanına gittikleri sırada çıkan tartışma sonrasında sanıkların katılanlara karşı "size de başlarım 112 ye de, yapacağınız işe, bakacaksınız lan bize, sizi gömerim buraya, siz kimsiniz lan" demek sureti ile tehdit ettiklerinin iddia ve kabul edilmesi karşısında; sanıkların ani gelişen bu olayda nasıl bir iştirak iradesi ile eylemi gerçekleştirdikleri açıklanıp tartışılmadan yetersiz gerekçeyle sanıklar hakkında TCK'nın 106/2-c maddesi uyarınca hükümler kurulması,
+
+2-Sanıkların eyleminin ayrı ayrı TCK’nın 106/1. maddesi kapsamındaki tehdit suçunu oluşturduğunun kabulü halinde ise; 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanıklara isnat edilen TCK'nın 106/1. maddesi kapsamındaki tehdit suçunun uzlaştırma kapsamında bulunduğu anlaşılmış olmakla, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanıkların hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+3-Sağlık Bakanlığı Personeline Karşı İşlenen Suçlar Nedeniyle Yapılacak Hukuki Yardımın Usul ve Esasları Hakkında Yönetmeliğin 11. maddesinde: “Bu Yönetmelik kapsamında yapılacak hukuki yardıma bağlı olarak Avukatlık Asgarî Ücret Tarifesi uyarınca lehe hükmedilecek vekâlet ücretleri hakkında 26/9/2011 tarihli ve 659 sayılı Kanun Hükmünde Kararnamenin 14 üncü maddesi uygulanır.” hükmü,
+659 sayılı Kanun Hükmünde Kararnamenin 14. maddesinde ise: “(1) Tahkim usulüne tabi olanlar dahil adli ve idari davalar ile icra dairelerinde idarelerin vekili sıfatıyla hukuk birimi amirleri, muhakemat müdürleri, hukuk müşavirleri ve avukatlar tarafından yapılan takip ve duruşmalar için, bu davaların idareler lehine neticelenmesi halinde, bunlar tarafından temsil ve takip edilen dava ve işlerde ilgili mevzuata göre hükmedilmesi gereken tutar üzerinden İdareler lehine vekalet ücreti takdir edilir.
+İdareler lehine karara bağlanan ve tahsil olunan vekalet ücretleri, hukuk biriminin bağlı olduğu idarenin merkez teşkilatında bir emanet hesabında toplanarak idare hukuk biriminde fiilen görev yapan personele aşağıdaki usul ve sınırlar dahilinde ödenir.” hükümleri düzenlenmiştir.
+Bu düzenlemeler karşısında, katılanların Sağlık Bakanlığının görevlendirdiği vekil ile temsil edilmesi ve Sağlık Bakanlığı Personeline Karşı İşlenen Suçlar Nedeniyle Yapılacak Hukuki Yardımın Usul ve Esasları Hakkında Yönetmeliğin 11. maddesi ile 659 sayılı Kanun Hükmünde Kararnamenin 14. maddesi uyarınca İdare lehine vekâlet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+4-Anayasa Mahkemesi’nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete’de yayımlanan 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı ile TCK’nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının uygulanması zorunluluğu,
+Bozmayı gerektirmiş, katılanlar ... ve ... vekili ile sanık ...'un temyiz itirazları bu nedenle yerinde görülmüş olduğundan, HÜKÜMLERİN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 03/03/2020 tarihinde oybirliğiyle karar verildi.
