@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/1500 E. , 2020/9808 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma suçundan sanıklar ... ve ... ... hakkında yapılan yargılama sırasında; İstanbul 36. Ağır Ceza Mahkemesiyle Malatya 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıklar ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Malatya 1. Ağır Ceza Mahkemesinin 2017/759 Esas sayılı davası ile İstanbul 36. Ağır Ceza Mahkemesinin 2019/240 Esas sayılı davasının BİRLEŞTİRİLMESİNE, Malatya 1. Ağır Ceza Mahkemesinin 10/12/2019 gün ve 2017/759 E. 2019/352 K. Sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Malatya 1. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 03/03/2020 tarihinde oy birliğiyle karar verildi.
