@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2020/430 E. , 2020/639 K.
+
+"İçtihat Metni" Davacı ... Hammadde ve Geri Dönüşüm San. ve Tic. Ltd. Şti. vekili Av. ... ile davalı ... vekili Av...., feri’i müdahil ... aralarındaki menfi tespit davası hakkında Manisa 2.Asliye Hukuk (Tic. Mah. Sıf.) Mahkemesi'nden verilen ve 2015/609 esas ve 2017/159 karar sayılı ve 23.03.2017 tarihli davanın reddine dair verilen hükmün istinaf edilmesi üzerine İzmir Bölge Adliye Mahkemesi 17. Hukuk Dairesi'nin 2017/703 esas ve 2017/1004 karar sayılı ve 05.10.2017 tarihli hüküm ile davacı vekilinin istinaf talebinin esastan dair kararın davacı vekili tarafından temyiz edilmesi üzerine Dairemizin 2018/50 esas ve 2019/5249 karar sayılı ve 21/11/2019 tarihli onama ilamına karşı davacı vekili tarafından karar düzeltme yoluna başvurmuş olmakla dosya incelendi, gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Karar düzeltme talebine konu olan ilam, Bölge Adliye Mahkemesi kararının temyizi üzerine Dairemizce verilmiş olan onama kararına ilişkindir. Yargıtay’ın temyiz incelemesi sonucunda vermiş olduğu bir kısım kararlara yönelik 1086 sayılı HUMK döneminde tanınmış olan “karar düzeltme” hakkına, istinaf müessesesini getiren 6100 sayılı Hukuk Muhakemeleri Kanunu'nda yer verilmediğinden davacı vekilinin Dairemizin 2018/50 esas ve 2019/5249 karar sayılı ve 21/11/2019 tarihli kararına yönelik karar düzeltme talebinin REDDİNE, peşin harcın istek halinde karar düzeltme isteyen davacıya iadesine, 04.03.2020 gününde oybirliğiyle karar verildi.
