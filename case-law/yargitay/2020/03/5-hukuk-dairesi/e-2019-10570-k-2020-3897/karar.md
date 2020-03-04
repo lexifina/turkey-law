@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2019/10570 E. , 2020/3897 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R –
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın idare adına tescili istemine ilişkindir.Mahkemece davanın kabulüne karar verilmiş; hüküm, davacı idare vekilince temyiz edilmiştir.Arazi niteliğindeki ... İlçesi, ... Köyü 114 ada 14 parsel sayılı taşınmaza gelir metodu esas alınarak değer biçilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1-Dava konusu taşınmazın kullanım amacı, yüzölçümü ve geometrik şekli dikkate alındığında kamulaştırmadan arta kalan ve fen bilirkişi rapor ve krokisinde (A) harfi ile gösterilen 5.033,87m²'lik bölümünde herhangi bir değer kaybı olmayacağı gözetilmeden, kalan alanın bir kısmı için değer azalışı hesaplayan bilirkişi raporu hükme esas alınmak suretiyle fazlaya hükmedilmesi,
+2-Dava konusu taşınmazın yüzölçümü ve malikleri ile tapu kaydında yer alan irtifak şerhinde belirtilen yüzölçümü ve maliklerin farklı olduğu anlaşılmakla; böyle bir şerhin olup olmadığı Tapu Müdürlüğünden sorularak dayanak belgeleri getirtilip sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi,
+3-Dava konusu taşınmazın tapu kaydında bulunan haciz şerhinin hükmedilen bedele yansıtılmaması,
+4-Davalılardan ... vekille temsil edildiği halde, gerekçeli karar başlığında vekil adının gösterilmemesi,Doğru görülmemiştir.Davacı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 04/03/2020 gününde oybirliğiyle karar verildi.
