@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2018/28 E. , 2020/2073 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, Trafik güvenliğini tehlikeye sokmak
+HÜKÜM : Mahkumiyet
+
+5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesi'nin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+I- Sanık hakkında Trafik güvenliğini tehlikeye sokmak suçundan açılan kamu davasında sanık müdafinin temyiz nedenlerinin incelenmesinde;
+Dosyada mevcut adli sicil kaydına göre tekerrüre esas geçmiş hükümlülüğü bulunan sanık hakkında tekerrür hükümlerinin uygulanmaması ve Yargıtay Ceza Genel Kurulunun 2012/2-1500 E., 2013/95 K. nolu kararından da anlaşılacağı üzere 5237 sayılı TCK'nin 58/3. maddesinde, "Tekerrür halinde, sonraki suça ilişkin kanun maddesinde seçimlik olarak hapis cezası ile adli para cezası öngörülmüşse, hapis cezasına hükmolunur" ve ayrıca TCK'nin 50/2. maddesinde ise "suç tanımında hapis cezası ile adli para cezasının seçenek olarak öngörüldüğü hallerde; hapis cezasına hükmedilmişse; bu ceza artık adli para cezasına çevrilmez," denilmesi karşısında, mahkemece hükmedilen hapis cezasının adli para cezasına çevrilmesi isabetsizlikleri aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamada, toplanan deliller karar yerinde incelenip, sanığa yüklenen suçun sübutu kabul, oluşa ve soruşturma sonucuna uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafinin yerinde görülmeyen temyiz nedenlerinin reddiyle hükmün ONANMASINA,
+II- Sanık hakkında Resmi belgede sahtecilik suçundan açılan kamu davasında sanık müdafinin temyiz nedenlerinin incelenmesinde ise;
+Yapılan duruşmaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık müdafinin yerinde görülmeyen diğer temyiz nedenlerinin reddine, ancak;
+Adli emanetin 2014/3743 sırasında kayıtlı suça konu sürücü belgesinin dosyada delil olarak saklanması yerine müsaderesine karar verilmesi,
+Yasaya aykırı, sanık müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından müsadere ile ilgili bölüm çıkarılarak yerine "Adli emanetin 2008/2522 sırasında kayıtlı suça konu sürücü belgesinin dosyada delil olarak saklanmasına" ibaresinin yazılması suretiyle, eleştiri dışındaki diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 04.03.2020 tarihinde oy birliği ile karar verildi.
