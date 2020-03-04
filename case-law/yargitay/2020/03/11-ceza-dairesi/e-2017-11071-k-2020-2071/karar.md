@@ -1,0 +1,27 @@
+11. Ceza Dairesi 2017/11071 E. , 2020/2071 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme ve kullanma
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında 2008 takvim yılında sahte fatura düzenleme ve kullanma suçlarından açılan kamu davasında; sanığın “...üzerime atılı suçlamayı kabul etmiyorum, ben suç tarihinde yetkili müdür olan ...'in vekaleti ile şirketi yönetiyordum, 2008 yılının 4 ayında ... vefat etti, öldükten kısa bir süre şirketi devam ettirdik, daha sonra bıraktık, suç tarihinde kesinlikle komisyon karşılığında herhangi bir fatura düzenlemiş değiliz, aldığımız faturalar gerçek satışlara dayanmaktadır, bununla ilgili tüm belgeleri sunacağız, ayrıca şirkete ait bilgi, belge ve defterleri muhasebecilerden araştırıp var ise mahkemeye sunacağız...”şeklindeki savunması ve aşamalarda fatura bedellerini çek karşılığı ödediğini ifade etmesi ve bu firmalara yönelik karşı inceleme raporlarının dosya içerisinde bulunmaması karşısında maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından;
+I- 2008 yılında sahte fatura düzenleme suçu ile ilgili olarak yapılan değerlendirme de;
+a) Sanık tarafından düzenlendiği iddia edilen 2008 takvim yılına ait fatura asıllarının getirtilmesi, sanığa gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması, kendisine ait olmadığını söylemesi halinde; faturalardaki yazı ve imzaların sanığa ait olup olmadığı konusunda uzman bir kurum veya kuruluştan rapor alınması,
+b) Faturalardaki yazı ve imzaların sanığa ait olmadığının anlaşılması halinde ise;
+aa) Faturaları kullandığı belirlenen mükellefler hakkında karşıt inceleme raporu düzenlenip düzenlenmediğinin ilgili vergi dairesinden sorularak, düzenlenmiş ise onaylı örneklerinin getirtilmesi,
+bb) Aynı mükellefler hakkında dava açılıp açılmadığının araştırılması; dava açılmış ise dosyalarının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin çıkartılarak dosya içine konulması,
+cc) Faturaları kullanan şirket yetkilileri veya kişilerin, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının, sanığı tanıyıp tanımadıklarının ve faturaların alınması konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması,
+c) Gerektiğinde, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi için;
+aa) Sanığın mükellefiyetiyle ilgili iş yerine ait mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim ve tesellüm belgeleri, bedelinin ödendiğine ilişkin ticari teamüle uygun ve kanıtlama yeterliliği olan banka hesapları ve kasa mevcuduyla uyumlu geçerli belgeler olup olmadığının araştırılması,
+bb) Daha sonra, sanığın iş yeri ile faturaları kullanan şirket ve kişilerin ticari defterleri ve belgeleri üzerinde karşılıklı bilirkişi incelemesi yaptırılması,
+II-2008 yılında sahte fatura kullanma suçu ile ilgili olarak yapılan değerlendirme de;
+a)Faturaları düzenlediği belirlenen mükellefler hakkında karşıt inceleme raporu düzenlenip düzenlenmediğinin ilgili vergi dairesinden sorularak, düzenlenmiş ise onaylı örneklerinin getirtilmesi,
+b) Aynı mükellefler hakkında dava açılıp açılmadığının araştırılması; dava açılmış ise dosyalarının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin çıkartılarak dosya içine konulması,
+c) Faturaları düzenleyen şirket yetkilileri veya kişilerin, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; atılı suça konu faturaları kendilerinin düzenleyip verip vermedikleri, sanığı tanıyıp tanımadıkları ve faturaların alınması konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması,
+d) Gerektiğinde, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi için;
+aa) Sanığın mükellefiyetiyle ilgili iş yerine ait mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim ve tesellüm belgeleri, bedelinin ödendiğine ilişkin ticari teamüle uygun ve kanıtlama yeterliliği olan banka hesapları ve kasa mevcuduyla uyumlu geçerli belgeler olup olmadığının araştırılması,
+bb) Daha sonra, sanığın iş yeri ile faturaları düzenleyen şirket ve kişilerin ticari defterleri ve belgeleri üzerinde karşılıklı bilirkişi incelemesi yaptırılması,
+III-Kabule göre de;
+a) Konya Cumhuriyet Başsavcılığı’nın 15.07.2013 tarihli, 2013/30938 sayılı iddianamesi ile 213 sayılı VUK’nin 367. maddesi uyarınca dava şartı olan mütalaa ve ekindeki vergi suçu raporuna uygun olarak sanık hakkında 2008 takvim yılında sahte fatura düzenleme ve kullanma suçlarından kamu davası açıldığı, sahte fatura kullanma ve düzenleme suçlarının birbirinden ayrı ve bağımsız suçları oluşturduğu, her bir suçtan ayrı ayrı hüküm kurulması gerektiği gözetilmeden hangi suçtan hüküm kurulduğu da belirtilmeksizin tek hüküm kurulması,
+b) Sanığın 2008 takvim yılında farklı beyanname dönemlerinde birden fazla sahte fatura kullanmak şeklinde gerçekleşen eylemlerine ilişkin olarak, TCK'nin 43. maddesi uyarınca zincirleme suç hükümleri uygulanmayarak eksik ceza tayini,
+Yasaya aykırı, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, sonuç ceza miktarı yönünden sanığın kazanılmış hakkının saklı tutulmasına, 04.03.2020 tarihinde oy birliği ile karar verildi.
