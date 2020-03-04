@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2018/4823 E. , 2020/2344 K.
+
+"İçtihat Metni"
+MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 2. Fikri ve Sınaî Haklar Hukuk Mahkemesi'nce verilen 25/05/2016 gün ve 2015/211 - 2016/166 sayılı kararı bozan Daire'nin 14/05/2018 gün ve 2016/11842 - 2018/3517 sayılı kararı aleyhinde davalılar vekilleri tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin ticaret unvanının ayırıcı unsuru da olan "BAMBİ" ve "BAMBİNİ" ibareli tanınmış markaların sahibi olduğunu, müvekkilinin markalarının tanınmışlığından yararlanmak isteyen davalının "AMELETO PER BAMBİNİ" ibareli, 25 ve 35.sınıf ürün ve hizmetleri içeren marka tescil başvurusunda bulunduğunu, başvurunun ilânı üzerine haksız rekabet, iltibas ve tanınmışlık vakıasına dayanarak başvurunun reddi istemi ile itirazda bulunduklarını, itirazlarının nihai olarak reddedildiğini, kararın haksız ve hukuka aykırı olduğunu, başvurunun tescilinin müvekkilinin BAMBİ esas ve ayırt edici unsurlu ticaret unvanı ve markaları ile iltibasa ve haksız rekabete sebebiyet vereceği gibi, markalarının tanınmışlığından haksız yarar sağlayıp itibar ve ayırt edici karakterini de zedeleyeceğini ileri sürerek, YİDK kararının iptalini talep ve dava etmiştir.
+Davalılar, davanın reddini savunmuşlardır.
+Mahkemece iddia, savunma ve tüm dosya kapsamına göre davanın reddine dair verilen karar davacı vekilinin temyizi üzerine Dairemizce bozulmuştur.
+Bu kez davalılar vekilleri karar düzeltme talebinde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalılar vekillerinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekillerinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 38,50 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 477,45 TL para cezasının karar düzeltilmesini isteyen davalılardan ayrı ayrı alınarak Hazine'ye gelir kaydedilmesine, 04/03/2020 tarihinde oybirliğiyle karar verildi.
