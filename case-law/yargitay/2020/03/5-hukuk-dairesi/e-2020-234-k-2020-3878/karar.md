@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2020/234 E. , 2020/3878 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacılardan ... ve Enis Adlim vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+1-)Söz konusu dava dosyasına ilişkin Hazine avukatı listesinin dosya arasına alındıktan,
+2-)Davanın niteliği gereği tebligatların temsil yetkisine sahip vekile tebliğ edilmesi gerektiği; dosyanın tetkikinde; karar başlığında davalılardan Milli Savunma Bakanlığının vekili olarak Av.... -Defterdarlık Muhakemat İl Müdürlüğü ... olarak adres gösterildiği halde gerekçeli karar ve davalıya ait temyiz dilekçesinin hazine vekili olarak Av.... adına İl Sağlık Müdürlüğü adresine tebliğ edildiği anlaşıldığından, tebliğatı alan ... 'in davalı ... Bakanlığını temsil eden Muhakemet Müdürlüğü ile bağlantısı anlaşılamadığı adı geçen Bakanlığa usulüne uygun tebliğat yapılıp yapılmadığının araştırılarak, yapılan tebligatların usule uygun olmadığı anlaşılması halinde gerekçeli karar ve temyiz dilekçelerinin davalı idareye tebliği ile temyiz süresi beklenildikten,
+3)Dosyada mevcut Yargıtaya Dosya Gönderme Kontrol Formuna göre Asli Müdahil ... ve ... 'in de kararı temyiz ettiği yazılmasına rağmen uyap kayıtlarında temyiz dilekçesi ve temyiz harcının yatırıldığına dair belgeye rastlanılmadığından adı geçen davalılara ait varsa temyiz dilekçesi ile harç tahsil makbuzları dosya arasına alındıktan,
+4-) Münavebeye esas alınan pamuk, mercimek, buğday, yan ürün buğday samanı ve mısır ürünlerinin, değerlendirme tarihi olan 2011 yılı Tarım ve Orman İlçe Müdürlüğünden resmi verileri ile ürünlerin hasat zamanı ortalama fiyatı üretim masraflarını gösterir belgelerin dosya arasına alındıktan,Sonra, birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 04/03/2020 gününde oybirliğiyle karar verildi.
