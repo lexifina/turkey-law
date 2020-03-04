@@ -1,0 +1,15 @@
+19. Ceza Dairesi 2020/332 E. , 2020/2454 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5809 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Beraat
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, katılan sıfatını alabilecek surette suçtan zarar görmüş bulunan, CMK'nın 260/1. maddesi uyarınca hükmü temyize hakkı bulunduğu belirlenen ve 20/07/2018 tarihli temyiz dilekçesinde katılma talebinde bulunan suçtan zarar gören Bilgi Teknoloji ve İletişim Kurumu’nun CMK'nın 237/2. maddesi uyarınca davaya katılmasına karar verilerek gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+I- Sanık ... hakkında kurulan hükme ilişkin temyiz talebinin incelenmesinde;
+Eyleme ve yükletilen suça yönelik katılan kurum vekili ile katılanın temyiz nedenleri yerinde görülmediğinden tebliğnameye uygun olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKMÜN ONANMASINA,
+II- Sanık ... hakkında kurulan hükme ilişkin temyiz talebinin incelenmesinde ise;
+Sanığın, 5809 sayılı Kanun'un 56/4. maddesi kapsamında "...işletmeci veya adına iş yapan temsilcisi..." sıfatıyla, yine aynı maddede geçen "...Abonelik tesisi veya işlemi yapma, gerçeğe aykırı evrak düzenleme, değişiklik yapma ve bu evrakları kullanma..." seçimlik fiillerini işlediğinin ve sahte abonelik tesisi gerçekleştirdiğinin iddia edildiği kamu davasında, suçun sübutu bakımından, sanığın adı geçen sözleşmeyi mutlaka kendi el yazısıyla düzenleyip imzalaması şartı aranmadığı, adı geçen evrakta, değişiklik yapmak veya gerçek dışı hazırlanan evrakı kullanmak fiillerinden her hangi birini gerçekleştirmesi, abonelik sözleşmesi hazırlamak dışında herhangi bir abonelik tesisi veya işlemi yapması veya yaptırması halinde de suçun maddi unsurlarının oluştuğu kabul edilebilecektir.
+Yapılan açıklamalar ışığında; sanığın hattın aktivasyon işlemlerini yapan bayii olan...Dağıtım A.Ş.’nin yetkilisi ve temsilcisi olduğunu kabul etmesi, abonelik sözleşmesi üzerinde bayii kaşesinin bulunması, sözleşme üzerinde alt bayiye ait kaşenin bulunmaması ve böylece sanığın üzerine atılı suçun sübuta erdiğinin anlaşılması karşısında; öncelikle MERNİS adresine doğrudan 7201 sayılı Tebligat Kanunu’nun 21/2. maddesi uyarınca önödeme ihtarını içeren tebligatın tebliğinin usule aykırı olduğu gözetilerek TCK’nın 75. maddesi hükümlerine göre usulüne uygun önödeme teklifinde bulunulup sonucuna göre kamu davasının düşmesine veya davaya devamla sanığın mahkumiyetine karar verilmesi yerine yazılı şekilde beraatine karar verilmesi,
+Kanuna aykırı ve katılan kurum vekili ile katılanın temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye aykırı olarak, HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 04/03/2020 tarihinde oy birliği ile karar verildi.
