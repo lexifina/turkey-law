@@ -1,0 +1,9 @@
+19. Ceza Dairesi 2018/8582 E. , 2020/2420 K.
+
+"İçtihat Metni"
+
+5403 sayılı Toprak Koruma ve Arazi Kullanımı Kanunu'na muhalefet eyleminden dolayı kabahatli ... hakkında İstanbul Valiliği İl Gıda Tarım ve Hayvancılık Müdürlüğünün 29/03/2017 tarihli ve 2017/42 sayılı kararı ile uygulanan 1.375,00 Türk lirası idarî para cezasına yönelik itirazın kabulüne dair Silivri Sulh Ceza Hâkimliğinin 08/09/2017 tarihli ve 2017/1818 değişik iş sayılı kararı aleyhine Adalet Bakanlığının 11/12/2018 gün ve 14418 sayılı kanun yararına bozma istemini içeren yazısı ekinde bulunan dava dosyası Yargıtay Cumhuriyet Başsavcılığının 18/12/2018 gün ve KYB-2018-102168 sayılı ihbarnamesi ile Dairemize gönderilmekle okundu.
+Anılan ihbarnamede;
+Dosya kapsamına göre, başvuruyu inceleyen Silivri Sulh Ceza Hâkimliğince, somut olayda, yetkili olmayan İstanbul Valiliği tarafından idarî para cezası düzenlendiğinden bahisle söz konusu idarî para cezasının kaldırılmasına karar verilmiş ise de;
+5403 sayılı Kanun'un 22. maddesinde yer alan, "Bu Kanunda yazılı olan idarî cezalar mahallî mülkî amir tarafından verilir." şeklinde düzenleme karşısında, her ne kadar karar başlığında ... yazılmış ise de, söz konusu idarî yaptırım kararının Silivri ilçesi mülki idare amiri olan Silivri Kaymakamlığı tarafından verildiği gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediği gerekçesiyle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla, gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığı'nın kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Silivri Sulh Ceza Hâkimliğinin 08/09/2017 tarihli ve 2017/1818 değişik iş sayılı kararının CMK'nin 309/4-c maddesi uyarınca aleyhe tesir etmemek ve yeniden yargılamayı gerektirmemek üzere KANUN YARARINA BOZULMASINA, 04/03/2020 tarihinde oy birliğiyle karar verildi.
