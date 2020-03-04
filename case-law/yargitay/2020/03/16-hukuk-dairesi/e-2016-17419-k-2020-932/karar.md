@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2016/17419 E. , 2020/932 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Davacı ..., 1966 tarihinde kesinleşen kadastro sonucu ortak murisleri ... adına tespit ve tescil edilen dava konusu 254 parsel sayılı taşınmazın 1975 tarihinde muvazaalı bir işlemle davalı ...’e devredildiği iddiasıyla açıkça kadastro sonrası nedene dayalı olarak açılan muris muvazaasına dayalı tapu iptali ve tescil istemine ilişkin olup (murisin ölümü ve devir tarihinin kadastrodan sonraya ilişkin olması nedeniyle) 2797 sayılı Yargıtay Kanunu'nun Geçici 14. maddesi ve Yargıtay Büyük Genel Kurulu'nun 2020/1 sayılı iş bölümü kararı uyarınca temyiz inceleme görevi Yargıtay 1. Hukuk Dairesi'ne ait olmakla beraber daha önce Yargıtay 1.Hukuk Dairesi’nin 30.11.2016 tarih ve 2016/17230-2016/10745 Esas, Karar sayılı kararı ile Dairemize gönderildiği anlaşılmakla, dosyanın temyiz incelemesi yapmakla görevli Yargıtay 1. Hukuk Dairesi Başkanlığı'na gönderilmek üzere Hukuk İş Bölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 04.03.2020 gününde oybirliğiyle karar verildi.
