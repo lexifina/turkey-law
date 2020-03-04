@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2018/8640 E. , 2020/3314 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 52/2-3, 53, 58/6 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, katılan S.S. ... Köyü Tarımsal Kalkınma Kooperatifi Yönetim Kurulu Başkanı ile kooperatife ait ve ... Köyünde bulunan kereste fabrikasının işletilmesi hususunda "kira sözleşmesi" imzalandığı, ancak fabrikada bulunan ve üretimde kullanılan makinelerin mülkiyetinin anılan kooperatife ait olduğu, sanığın kira sözleşmesi imzalandıktan sonra bahsi geçen kereste fabrikasında birtakım tadilatlar yapılması için çatı ustaları ve beton ustaları getirerek kooperatif başkanına ve yetkililerine suça konu kereste fabrikasını işleteceği hususunda güven telkin ettiği, daha sonra fabrikada bulunan makinaların ve bir kısım ekipmanların eski olduğunu ve bakıma ihtiyaçlarının olduğunu, bunların tamir edilmesi gerektiğini, iş makinalarının tamir ve bakımının bir hafta kadar süreceğini belirterek piyasa değeri yaklaşık 100.000 TL olan söz konusu iş makinaları ve ekipmanlarını götürdüğü ve katılana iade etmediği bu suretle hileli hareketlerle haksız menfaat elde ederek üzerine atılı basit dolandırıcılık suçunu işlediği iddia edilen olayda;
+Dairemizin 05/12/2017 tarih ve 2017/24314 esas, 2017/25895 karar sayılı bozma ilamı doğrultusunda dosyanın uzlaştırma işlemleri yapılmak üzere uzlaşma bürosuna gönderilmesi neticesinde, uzlaştırmanın gerçekleşmediğine dair 23/02/2018 tarihli rapor, sanığın tevil yoluyla ikrarı, katılan beyanı, tanıkların beyanları ile tüm dosya kapsamından sanığın atılı suçu işlediğinin sabit olduğu gerekçesine dayanan mahkemenin mahkumiyet yönünde kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın temyiz itirazlarının reddi ile hükmün ONANMASINA, 04/03/2020 tarihinde oybirliğiyle karar verildi.
