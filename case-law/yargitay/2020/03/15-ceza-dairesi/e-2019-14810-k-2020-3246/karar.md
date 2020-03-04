@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2019/14810 E. , 2020/3246 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 52/2 ve 58/6-7. maddeleri gereğince mahkumiyet
+
+Sanığın hizmet nedeniyle güveni kötüye kullanma suçundan mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık ...'ın, ...'a ait sürücü belgesi üzerindeki fotoğrafı çıkarıp yerine kendi fotoğrafını yapıştırdığı ve bu sürücü belgesini kullanarak araç kiralama işi yapan katılandan Skoda Fabia marka bir araç kiraladığı, araç kiralama sözleşmesini de ... ismiyle imzaladığı, sözleşme gereği sanığın aracı 02/01/2011 tarihinde getirmesi gerekirken getirmediği, aracın yakıtının bitmesi üzerine aracı terk ettiği, katılanın ise araçta bulunan takip sistemi yardımıyla aracını terk edildiği yerde bulduğu şeklindeki olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın sair temyiz itirazlarının reddine; ancak,
+Sanığın, katılandan araç kiraladığı sırada trafik tescil şube müdürlüğünün maddi varlıklarından olan sahte sürücü belgesi kullanması karşısında; eylemin TCK'nın 158/1-d maddesinde düzenlenen kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık suçunu oluşturduğu gözetilmeksizin, suç vasfının tayininde yanılgıya düşülmek suretiyle yazılı şekilde hüküm kurulması,
+Kabul ve uygulamaya göre de;
+1-Sanığa yüklenen ve TCK’nın 155/2. maddesinde düzenlenen hizmet nedeniyle güveni kötüye kullanma suçu nedeniyle, hükümden sonra 24/10/2019 tarih ve 30928 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun'un 26. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaştırma işlemleri yapılmasından sonra sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+2-Sanık hakkında kurulan hükümde tekerrüre esas alınan Antalya Kale Asliye Ceza Mahkemesi'nin 2008/69 Esas, 2008/766 Karar sayılı ilamına konu dolandırıcılık suçunun 02/12/2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı kanun ile değişik 5271 sayılı CMK'nın 253. maddesine göre uzlaşma kapsamına alındığı anlaşılmakla; bu suç yönünden uyarlama yargılaması yapılıp yapılmadığı araştırılıp tekerrüre esas olmaması halinde adli sicil kaydındaki diğer ilamlar incelenerek tekerrür hükümlerinin uygulanıp uygulanmayacağı hususunun değerlendirilmesinde zorunluluk bulunması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, aynı kanunun 326/son maddesi gereğince ceza miktarı bakımından kazanılmış hakkın gözetilmesine, 04/03/2020 tarihinde oybirliğiyle karar verildi.
