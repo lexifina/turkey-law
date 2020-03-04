@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2018/11683 E. , 2020/10871 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+MTA GROOUP adlı şirketin bir yetkilisi olduğunu belirten kişi tarafından aranıp istemediği halde check-up satıldığı ve izni dışında kredi kart bilgileri kullanılarak 260 lira harcama yapıldığı için şikayetçi olunduğundan bahisle açılan davada; sanığın “çağrı merkezim vardır, anlaşmalı kurumlarla check-up hizmeti vermekteyiz, kurumların müşteri portfeyini arayarak check-up hizmetini kabul edenler için Mail Order yoluyla kredi kartının çekimini yaparız, daha sonra kargo aracılığı ile de evrakları gönderilir, katılana da mail order formunu kargo ile gönderdik, imzalamadığı için kredi kartından çekmiş olduğumuz meblağı hesabına iade ettik, katılanla yapılan görüşme sırasında iş yerimde çalışan kişilere kredi kartı bilgilerini rızasıyla vermiştir, suçlamaları kabul etmiyorum,” şeklindeki savunması, katılanın ise bu hususları doğrulamamakla birlikte, banka cevabına göre Mail Order ile 24.04.2012 tarihinde yapılan işlem sonucu kargonun 01.06.2012 tarihinde teslim edildiği, mail order evrakları imzalanmadan geri gelmesi üzerine bedelin 08.06.2012 tarihinde iade edildiğinin anlaşılması karşısında, dosyadaki tüm bilgi ve belgelerden sanığın, aşamalarda değişmeyen savunmalarının aksine, katılanın bilgisi ve rızası dışında kredi kartını kullanarak yarar sağladığına dair mahkumiyetine yeterli, her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı gözetilmeden beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321. maddesi uyarınca BOZULMASINA, 04.03.2020 gününde oybirliğiyle karar verildi.
