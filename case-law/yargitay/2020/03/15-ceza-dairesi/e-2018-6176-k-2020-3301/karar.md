@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2018/6176 E. , 2020/3301 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 52/2-4, 51/1-3. maddeleri uyarınca mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık müdafiinin duruşmalı inceleme isteminin, hükmolunan ceza miktarına nazaran, 5320 sayılı Kanun’un 8/1 maddesine istinaden uygulanması gereken 1412 sayılı CMUK'nın 318. maddesi uyarınca reddine karar verilerek ve Dairemiz’in bozma ilamı doğrultusunda dosyanın uzlaştırma bürosuna gönderildiği, ancak uzlaştırmanın sağlanamadığı belirlenerek yapılan incelemede;
+Sanığın, katılanı emekli edeceğini vaat edip buna inandırarak 1500 TL aldığı ancak katılanın emekli olmasını sağlayamadığı gibi parayı da iade etmeyerek üzerine atılı suçu işlediği iddia olunan olayda; dosya kapsamından, sanığın katılanı emekli edeceğine inandırarak bir dilekçe yazma ya da iş takibi ile izah edilemeyecek miktarda parasını aldığı, ödenen para miktarı nazara alındığında emekli edileceği yönünde bir vaat olmadan bu miktardaki parayı ödemeye katılanın ikna edilemeyeceği, sanığın eyleminin hukuki mesele dışına çıkıp dolandırıcılık suçunu oluşturduğu kabulü ile üzerine atılı dolandırıcılık suçunu işlediğinin sabit olduğu gerekçesine dayanan mahkemenin mahkumiyet yönünde kabulünde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin sair temyiz itirazlarının reddine, ancak;
+Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle sanığa fazla ceza tayini,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun'un 8. maddesi uyarınca uygulanması gereken CMUK'nın 321. maddesi gereğince BOZULMASINA; ancak bu aykırılığın yeniden yargılama yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasının adli para cezasına ilişkin kısmından “60 gün’’, “1.200,00 TL’’ adli para cezası kısımlarının çıkarılarak yerine “5 gün’’, “100,00 TL’’ adli para cezası ibarelerinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 04/03/2020 tarihinde oybirliğiyle karar verildi.
