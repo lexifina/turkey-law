@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2018/1293 E. , 2020/2526 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sırasında; kararda yazılı nedenlerden dolayı ihtiyati tedbir konulmasına dair verilen hükmün süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalı borçlu ... aleyhine icra takibi yaptıklarını, borcu karşılayacak mal bulunamadığını, dava konusu taşınmazın mal kaçırma gayesi ile davalı ...’a devredildiğinin tespit edildiğini, tapu bilgileri verilen taşınmazın kaydına İİK 281/2 gereğince ihtiyati tedbir konulması talep edilmiştir.
+Mahkemece, davacı vekilinin ihtiyati tedbir talebinin kabul edilmiş, ihtiyati tedbirin kaldırılması davalı ... vekili tarafından talep edilmiş, mahkemece talebin reddedilmesi üzerine red kararı davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, İİK’nın 281/II fıkrası hükmüne göre hâkimin iptale tabi tasarrufların konusu olan mallar hakkında alacaklının talebi üzerine ihtiyati haciz kararı verebilmesine somut olayda da iptali istenen tasarruflar için açılmış olan işbu tasarrufun iptali davasında, alacaklının davasının kabulü halinde alacağına kavuşmasını tehlikeye düşürmemeye yönelik olarak ihtiyati haciz mahiyetinde ihtiyati tedbir kararı verilmiş olmasına, tasarrufun iptali davalarında uygulanacak olan ihtiyati haczin, davacının alacağına kavuşması açısından getirilmiş bir uygulama
+olmasına nitekim istikrar kazanan Yargıtay uygulamasında da verilmiş olan ihtiyati tedbirlerin, “ihtiyati haciz mahiyetinde” olduğunun kabul edilmesine ve kararda yazılı diğer gerekçelere göre davalı vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan kararın ONANMASINA ve aşağıda dökümü yazılı 10,00 TL kalan onama harcının temyiz eden davalı ...'dan alınmasına 04/03/2020 gününde oybirliğiyle karar verildi.
