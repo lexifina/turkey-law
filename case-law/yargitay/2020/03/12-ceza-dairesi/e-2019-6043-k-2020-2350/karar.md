@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/6043 E. , 2020/2350 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK’nın 89/1, 2-b, 62, 52/2-4. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay tarihinde sanığın firma yetkilisi müdür yardımıcısı olarak organizasyonu sağladığı Saray Mahallesi Keresteciler Sitesi adresinde bulunan ... Ses ve Prodüksiyon Deposunda katılanın işçi olarak çalıştığı sırada, ayağına 70 kg ağırlığındaki kutunun düşmesi sonucu sol bacak kaval kemiğinde yaşam fonksiyonlarını 4. derecede etkileyecek şekilde kırığın meydana geldiği olay sebebi ile 20.11.2015 tarihinde iş güvenliği uzmanından alınan bilirkişi raporunda; sanığın kendi işyeri sınırları içerisinde sigortasız 17 yaşında genç işçi çalıştıran, bu işçinin velisi ya da vasisine haber vermeyen, onunla sözleşme imzalamayan, işyerindeki riskler ve yaptığı işin niteliğine ilişkin çalışanı bilgilendirmeyen, eğitim, deney eksikliği, güvenlik konusunda dikkat eksikliğine bağlı olarak maruz kalabileceği kaçınılması veya fark edilmesi mümkün olmadığına inanılan iş kazası riski taşıyan bir işte çalıştıran ... Ses ve Prodüksiyon firmasının olayın vukuunda sorumluluğu olduğu, cezaların şahsiliği ilkesi doğrultusunda da müdür yardımcısı sanığın asli kusurlu olduğu anlaşılmakla, mahkemenin kabul ve takdirinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin kusur durumuna ve eksik inceleme yapıldığına ilişkin temyiz itirazlarının reddiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün isteme uygun olarak ONANMASINA, 04.03.2020 tarihinde oy birliğiyle karar verildi.
