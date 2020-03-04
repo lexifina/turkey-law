@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2018/4815 E. , 2020/2342 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 2. Fikri ve Sınaî Haklar Hukuk Mahkemesi'nce verilen 14/07/2016 gün ve 2015/282 - 2016/270 sayılı kararı bozan Daire'nin 20/06/2018 gün ve 2016/13373 - 2018/4629 sayılı kararı aleyhinde davalı TPMK vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği düşünüldü:
+Davacı vekili, müvekkilinin COMBİSAR, COMBİCURE, COX-SEL, COMBİCİD, COMBİDEX, COMBİPUF, ARTISPOT, COMBİTANS ibareli 5. sınıf ürünleri içeren, 2011/11124, 2011/113373, 2001/16367, 147484, 2088/36175, 2011/113365, 2011/16367, 2011/113360 sayılı tanınmış markaların sahibi olduğunu, davalının COMBİSEL ibareli 5.sınıf ürünleri içeren 04.03.2014/18170 sayılı marka tescil başvurusunda bulunduğunu, başvuru konusu işaretin müvekkilinin seri markalarıyla iltibasa neden olacağından başvurunun reddi istemiyle itirazda bulunduğunu, itirazın nihai olarak da YİDK tarafından reddedildiğini ileri sürerek YİDK kararının iptaline, davalı markasının hükümsüzlüğü ile sicilden terkinine karar verilmesini talep ve dava etmiştir.
+Davalılar, davanın reddini savunmuşlardır.
+Mahkemece iddia, savunma ve tüm dosya kapsamına göre davanın kısmen kabulüne dair verilen karar davacı ve davalı TPMK vekilinin temyizi üzerine Dairemizce bozulmuştur.
+Davalı TPMK vekili bu kez karar düzeltme talebinde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı TPMK vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı TPMK vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 38,50 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 477,45 TL para cezasının karar düzeltilmesini isteyen davalı TPMK'dan alınarak Hazine'ye gelir kaydedilmesine, 04/03/2020 tarihinde oybirliğiyle karar verildi.
