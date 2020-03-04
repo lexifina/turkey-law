@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2019/11006 E. , 2020/3207 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Olay tutanağına göre hırsızlık yapılan tankerin, bulunduğu yerde bırakılmasının adet veya tahsis gereği olup olmadığı hususu araştırılarak çalınan malzemelerin hurda olup olmadığı ve tanker içinde kilitli olup olmadığı belirlenerek sonucuna göre sanıkların eylemlerinin TCK'nın 142/2-h,142/1-e,141/1 maddelerinde düzenlenen suçu oluşturup oluşturmayacağının belirlenmesi gerekirken eksik inceleme ve araştırma ile yazılı şekilde karar verilmesi,
+2-Dosya içeriğinde yer alan değer tespit tutanağına göre suça konu 12 adet hurda parçaların 35-TL olduğu, 12 kg’lik tüpün ise 30-TL tutarında olduğunun tespit edilmesi karşısında; sanıklar hakkında, suçun işleniş şekli ve özellikleri itibariyle ceza vermekten vazgeçilemeyecek ise de, hırsızlık konusunu oluşturan malın değerinin az olması nedeniyle, TCK'nın 145. maddesi gereğince sanıklara verilen cezadan belirlenecek oranda indirim yapılması gerektiğinin düşünülmemesi,
+3 -Kabule göre de;
+Hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 141. maddesinde tanımı yapılan hırsızlık suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek 6763 sayılı Kanunun 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanıkların hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar ..., ... ve ...’nın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 5320 sayılı Yasanın 8/1. maddesi aracılığı ile 1412 sayılı CMUK’nun 326/son maddesi uyarınca kazanılmış haklarının korunmasına, 04.03.2020 tarihinde oybirliğiyle karar verildi.
