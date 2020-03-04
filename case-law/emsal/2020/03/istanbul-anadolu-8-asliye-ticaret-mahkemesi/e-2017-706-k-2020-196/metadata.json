@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 8. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 8. Asliye Ticaret Mahkemesi",
+  "esas_no": "2017/706",
+  "karar_no": "2020/196",
+  "decision_date": "2020-03-04",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=575754300",
+  "source_id": "575754300",
+  "source_sha256": "4d1b3ca2503c1d8c61613bd6f2209ccb1672f7dcc686e164634b2149000a6037",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:575754300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
