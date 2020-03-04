@@ -1,0 +1,13 @@
+8. Hukuk Dairesi 2019/6113 E. , 2020/2167 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İstihkak
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün davalı alacaklı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+K A R A R
+1. Tarafların karşılıklı iddia ve savunmalarına, dayandıkları bilgi belgelere, temyiz olunan kararda yazılı gerekçelere, bozma ilamına uyularak karar verilmiş olmasında usul ve yasaya aykırı bir yön bulunmamasına göre, davalı alacaklı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazları yerinde görülmemiştir.
+2. Davalı alacaklı vekilinin tazminata ilişkin temyiz itirazlarının incelenmesinde;
+Davacı üçüncü kişi yararına tazminata hükmolunması için, üçüncü kişinin davasının kabulü yanında, davacı üçüncü kişinin talepte bulunması ve istihkak iddiasına karşı itiraz eden alacaklının kötüniyetinin gerçekleşmesi zorunludur. Buradaki kötü niyetten maksat haciz sırasında mahcuzun davacıya ait olduğu, alacaklı tarafından bilindiği halde, kötü niyetli olarak haczin tatbikinin talep edilmesidir. Somut olayda, haciz adresinin borçlunun Ticaret Sicil Müdürlüğünde kayıtlı eski şube adresi olması nazara alındığında alacaklının kötüniyeti kanıtlanamamıştır.
+Mahkemece anılan gerekçeyle tazminat isteminin reddine karar verilmesi gerekirken, yazılı şekilde hüküm tesisi doğru değil ise de, yapılan bu yanlışlığın giderilmesi, yargılamanın tekrarını gerektirir nitelikte görülmediğinden 6100 sayılı HMK'nin ek Geçici 3. maddesi yollaması ile 1086 sayılı HUMK'un 438/7. maddesi uyarınca hükmün düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Davalı alacaklı vekilinin yukarıda (1) nolu bentte açıklanan nedenlerle hükmün esasına ilişkin temyiz isteminin reddine, (2) nolu bentte açıklanan nedenlerle, davalı alacaklı vekilinin tazminata yönelik temyiz itirazlarının kabulüne ve kararın hüküm fıkrasının 2. bendindeki “İstihkaka konu olan menkul malların kıymeti olan 15.000,00 TL'nin %15'i oranındaki 2.250,00 TL tazminatın davalı ... Ayakkabı Otelcilik Tic. A.Ş'den alınarak davacıya verilmesine,” rakam ve sözcüklerinin çıkartılarak, yerine “Yasal şartları oluşmadığından davacının tazminat talebinin reddine” ibaresinin yazılmasına hükmün düzeltilen bu şekli ile ONANMASINA, taraflarca İİK'nin 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine,
+peşin harcın istek halinde temyiz edene iadesine, 04.03.2020 tarihinde oy birliğiyle karar verildi.
