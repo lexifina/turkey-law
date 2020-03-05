@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2018/5365 E. , 2020/2746 K.
+
+"İçtihat Metni"
+Davacı ... ile davalılar kendi adına asaleten ve ... mirasçısı olan ..., ... mirasçısı ... aralarındaki dava hakkında İzmir 9. Asliye Hukuk Mahkemesi'nden verilen 17/11/2014 gün ve 2012/322-2014/572 sayılı kararın Dairemizin 10/07/2018 gün ve 2015/8672-2018/6994 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davalı ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere Güvence Hesabının trafik kazası nedeniyle zorunlu taşıma sigortası bulunmayan araç için yaptığı destek tazminatı ödemesinde yasal bir engelin bulunmamasına göre 6100 Sayılı HMK'nun geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK'nun 440. maddesinde sayılan nedenlerden hiçbirisine uygun olmayan davalı ... vekilinin karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00 TL para cezasının davalı ...'tan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 38,50 TL kalan red harcının karar düzeltme isteyen davalı ...'dan alınmasına 05/03/2020 tarihinde oybirliğiyle karar verildi.
