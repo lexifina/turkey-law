@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2019/2937 E. , 2020/2079 K.
+
+"İçtihat Metni"Mahkemesi : İzmir Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+
+Dava ve birleşen dava sigortalılık başlangıç tarihinin tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalı Kurum vekili tarafından istinaf yoluna başvurulması üzerine, İzmir Bölge Adliye Mahkemesi 10. Hukuk Dairesince istinaf başvurusunun, asıl ve birleşen davaların kabulüne karar verilmiştir.
+İzmir Bölge Adliye Mahkemesi 10. Hukuk Dairesince verilen kararın, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi
+Geç ödenen aylıklarda faizin başlangıç tarihinin belirlenmesi yönünden, aylıkların bağlanmasında Kuruma tanınan 5510 sayılı Yasanın 42. maddesindeki (506 sayılı yasanın 116. maddesi) 3 aylık işlem süresi gözetilmesi gerekirken, bu husus gözetilmeksizin yazılı şekilde karar tesisi, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu aykırılıkların giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/2. maddesi gereğince, söz konusu karar düzeltilerek onanmalıdır.
+SONUÇ : İzmir Bölge Adliye Mahkemesi 10. Hukuk Dairesi'nin 13.03.2019 tarih ve 2019/198 E. – 2019/349 K. sayılı ilamının hüküm fıkrasının (1-) nolu kısmında yer alan “bağlanacak yaşlılık aylıklarının hakediş tarihlerinden itibaren yasal faizi ile birlikte davacıya ödenmesine” ibaresi HMK’nın 373/1. maddesi gereği silinerek yerine, "bağlanan yaşlılık aylıklarının 01.03.2016 tarihinden itibaren ödenmesi gereken tarihlerden itibaren ayrı ayrı işletilecek yasal faiziyle birlikte davalı Kurumdan tahsili ile davacıya ödenmesine," ibaresinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, dosyanın kararı veren İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, 05.03.2020 gününde oybirliğiyle karar verildi.
