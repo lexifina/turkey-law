@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2020/6679 E. , 2020/4125 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Konut dokunulazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Tarsus 1. Sulh Ceza Mahkemesi'nin 2010/665 E. – 2011/498 K. sayı ve 04.05.2011 tarihli kararı ile sanık hakkında konut dokunulmazlığını bozma suçundan hükmün açıklanmasının geri bırakılmasına karar verildiği, kararın 13.06.2011 tarihinde kesinleşmesinden sonra denetim süresi içinde 19.05.2014 tarihinde ''mala zarar verme'' suçunu işlediği, bu suçtan yargılanarak 5237 sayılı TCK'nın 151/1 maddesinde tanımlanan mala zarar verme suçundan adli para cezası ile cezalandırılmasına karar verildiği, kararın 14.04.2015 tarihinde kesinleşmesi üzerine Tarsus 1. Sulh Ceza Mahkemesi'nin 2010/665 E. – 2011/498 K. sayı ve 04.05.2011 tarihli hükmün açıklanmasının geri bırakılmasına dair kararının yeniden ele alınması için mahkemesine ihbarda bulunulduğunun anlaşılması karşısında; sanığın denetim süresi içinde işlediği ihbara konu olan Tarsus 2. Asliye Ceza Mahkemesinin 14.04.2015 tarih ve 2014/304 E. 2015/1112 K. sayılı mahkumiyetine konu suçun 5237 sayılı TCK'nın 151/1. maddesinde tanımlanan mala zarar verme suçuna ait olduğu ve CMK'nın 253. maddesinde 6763 sayılı Kanunla yapılan değişiklik ile uzlaşma kapsamına alınmasına müteakiben yapılan uyarlama yargılama sonucu tarafların uzlaşması nedeni ile mahkemesince verilen 30.12.2019 tarihli ek karar ile ihbara konu kamu davasının düşürülmesine karar verildiği ve ihbara konu olabilecek başka bir ilamın da güncel adli sicil kaydında bulunmadığı gözetilerek, açıklanması koşulları oluşmayan 04.05.2011 tarihli hükmün açıklanmasına dair yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı BOZULMASINA, 05.03.2020 tarihinde oybirliğiyle karar verildi.
