@@ -1,0 +1,18 @@
+18. Ceza Dairesi 2019/11560 E. , 2020/5694 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakaret
+HÜKÜM : Mahkumiyet
+
+KARAR
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede; başkaca nedenler yerinde görülmemiştir.
+Ancak;
+Dairemizce de benimsenen YCGK'nın 17/07/2007 tarih ve 2007/105-174 sayılı kararı ile 5728 sayılı TCK'nın 128. maddesindeki "Yargı mercileri veya idari makamlar nezdinde yapılan yazılı veya sözlü başvuru, iddia ve savunmalar kapsamında, kişilerle ilgili olarak somut isnadlarda ya da olumsuz değerlendirmelerde bulunulması halinde, ceza verilmez" şeklindeki yasal düzenleme birlikte değerlendirildiğinde; "savunma (veya iddia) amacıyla vaki olan yazı ve sözlerin" hakaret suçları açısından hukuka uygunluk nedenlerinden birisini teşkil eden "hakkın kullanılmasını" oluşturabileceği belirtilmiştir.
+TCK’nın 128. maddesinde düzenlenen ve Anayasanın 36. maddesiyle de güvence altına alınan iddia ve savunma dokunulmazlığı; şahısların yargı mercileri veya idari makamlar nezdinde, serbestçe ve hiçbir endişenin etkisi altında kalmaksızın haklarını özgürce iddia edebilmeleri veya kendilerini savunabilmeleri imkanının sağlanmasını ifade eder. Eğer böyle bir hak olmazsa, iddia ve savunma serbestçe yapılamayacak ve söylenmesi gereken, cezai yaptırıma maruz kalma korkusuyla ifade edilemeyeceğinden, yapılan yargılama sonucunda hedeflenen, “gerçeğe ulaşma” ve “adaletin gerçekleşmesi” de söz konusu olamayacaktır.
+Madde gerekçesinde de açıklandığı üzere; iddia ve savunma hakkının kullanılması bağlamında, kişiler açısından somut isnat ifade eder nitelikte maddi vakıaların ortaya konulması ya da kişilerle ilgili olumsuz değerlendirmelerde bulunulması mümkündür. Bu somut isnatlar veya olumsuz değerlendirmeler, iddia ve savunma hakkının kullanılmasıyla ilişkilendirilememesi durumunda, hakaret ve hatta iftira suçu oluşturur.
+İddia ve savunma kapsamında, kişilerle ilgili olarak bulunulan somut isnatların gerçek olması ve yapılan olumsuz değerlendirmelerin somut vakıalara dayanması gerekir. Keza, bulunulan somut isnatların veya yapılan olumsuz değerlendirmelerin uyuşmazlıkla ilişkili olması lazımdır ancak, uyuşmazlığın çözümü açısından faydalı olması aranmamalıdır. Somut uyuşmazlıkla bağlantılı olmayan isnatlar gerçek olsa bile iddia ve savunma dokunulmazlığının varlığından bahsedilemez. Keza, somut vakıalara dayansa dahi uyuşmazlıkla alakası olmayan olumsuz değerlendirmeler açısından iddia ve savunma hakkının kullanılması söz konusu değildir.
+Yargılamaya konu somut olayda; sanığın kendisine karşı açılmış olan kira tespit davasına karşı cevap olarak dosyaya sunduğu dilekçesindeki "... Davacı vekili vekilliğini kendi çıkarları için kötüye kullanmaktadır.Açılan dava kısmen kabul, kısmen red dahi olsa vekalet ücreti ve masraf alma düşüncesiyle bu davayı öylesine açtığı anlaşılmaktadır.” şeklindeki savunması, YCGK'nın 17/07/2007 tarihli içtihadıyla birlikte ve bir bütün olarak değerlendirildiğinde; hakaret suçlarında hukuka uygunluk nedeni oluşturan iddia ve savunmanın dokunulmazlığı kapsamında kaldığı gözetilmeden, sanığın beraati yerine, yerinde olmayan gerekçeyle yazılı şekilde mahkumiyet hükmü kurulması,
+Kanuna aykırı ve sanık ...’un temyiz nedenleri yerinde görüldüğünden tebliğnameye uygun olarak, HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 05/03/2020 tarihinde oy birliğiyle karar verildi.
