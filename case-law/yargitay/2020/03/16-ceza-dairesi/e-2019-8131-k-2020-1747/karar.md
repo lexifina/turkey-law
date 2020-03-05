@@ -1,0 +1,14 @@
+16. Ceza Dairesi 2019/8131 E. , 2020/1747 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Bursa 2. Ağır Ceza Mahkemesinin 13.02.2019 tarih ve 2018/280 - 2019/37 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62, 53, 58/9, 63 maddeleri gereğince mahkumiyete dair istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanığın soruşturma aşamasından itibaren, silahlı terör örgütü üyeliğini kabul etmeyerek örgütsel iletişim ağına dahil olmadığını ısrarla ifade etmesi nazara alındığında;
+Öncelikle sanık hakkında soruşturma başlatılmasına neden olan,.... nolu TT kartın bugüne kadar herhangi bir mahrem imam tarafından kullanılıp kullanılmadığının tespit edilip edilmediği, eğer bu konuda bir tespit yok ise bu kartın hangi ankesörlü hatlar üzerinden kullanıldığı da belirlenerek, dosya kapsamında alınan bilirkişi raporu da göz önüne alınmak suretiyle, özellikle Askeri Hava Lisesi Komutanlığı dışından aranan 2243980149, 2243980242, 2243981619 ve 3124882090 numaralı ankesörlü hatlar ile 2481126681 nolu TT Kartın kullanıldığı tespit edilen başkaca ankesörlü hatlara ilişkin mahkemeden alınacak karar neticesinde temin edilen HTS kayıtları incelenerek, sanığın tekil ya da başkaca asker şahıslar ile birlikte ardışık şekilde aranıp aranmadığının saptanması, ayrıca mahkeme kabulünde, 2481126681 nolu TT Kart kullanılarak sanık dışında arandığı belirtilen....hakkında herhangi bir soruşturma ve/veya kovuşturma olup olmadığı, var ise aşama beyanlarının dosya içerisine getirtilmesi, gerek duyulması halinde mahkeme huzurunda tanık olarak dinlenmesi de sağlanması, yine UYAP’ta oluşturulan örgütlü suçlar bilgi bankasında sanık hakkında bilgi ve beyan olup olmadığı araştırılarak varsa aşama beyanlarının dosya içerine alınması, tüm bu delillere göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, bu sebeplerden dolayı CMK'nın 302/2. maddesi uyarınca hükmün BOZULMASINA, sanığın tutuklulukta geçirdiği süre, atılı suç için kanun maddelerinde öngörülen ceza miktarı ve bozma nedeni gözetilerek tutukluluk halinin DEVAMINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Bursa 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Bursa Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.03.2020 tarihinde oybirliğiyle karar verildi.
