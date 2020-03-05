@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 1.Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "İstanbul 1.Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "esas_no": "2017/57",
+  "karar_no": "2020/119",
+  "decision_date": "2020-03-05",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=579023700",
+  "source_id": "579023700",
+  "source_sha256": "e2d83ab2639610d47836d49a832c2ae191ba495a26e64d1a54429a2c25c8644a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:579023700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
