@@ -1,0 +1,11 @@
+15. Hukuk Dairesi 2020/636 E. , 2020/914 K.
+
+"İçtihat Metni"
+Davacı ... ile davalılar 1-... 2-.... İnş. Gıda Tic. Ltd. Şti. vs. arasındaki davadan dolayı Ergani 1. Asliye Hukuk Hakimliğince (Tük. Mah. Sıf.) verilen 01.11.2018 gün ve 2015/1050 E.-2018/757 K. sayılı hükmün Yargıtayca incelenmesi davalılar ... vekili ile Yavuzlar Metal Pls. İnş. Gıda Tic. Ltd. Şti. vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Mahalli mahkemesince verilen kararın temyiz edildiğinden bahisle dosya Dairemize gönderilmiş ise de, temyiz incelemesinin yapılabilmesi için aşağıda açıklanan işlemlerin tamamlanması gerekmektedir.
+Bilindiği üzere, 6502 sayılı Tüketici Kanunu'nun 73/2. maddesinde "Tüketici Mahkemesi nezdinde Bakanlık, tüketiciler ve tüketici örgütleri tarafından asılan davalar 02.07.1964 tarihli ve 492 sayılı Harçlar Kanunu'nda düzenlenen harçlardan muaftır" hükmü düzenlenmiş olup, bu doğrultuda aynı Kanun'un 3. maddesinin 1 nolu fıkrasının (1) bendi uyarınca sağlayıcı sıfatını haiz olan davalı yüklenici ... Metal Pls. İnş. Gıda Tic. Ltd. Şti.’nin yerel mahkeme kararını temyiz etmesi halinde harçtan muaf olamayacağı açık olup, bahse konu eksikliğin tamamlanmadığı anlaşılmıştır.
+492 sayılı Harçlar Kanunu'nun 16. 30. ve 32. maddeleri uyarınca davalı .... İnş. Gıda Tic. Ltd. Şti.’nin temyiz itirazlarının incelenmesinin yapılabilmesi için 1.110,03 TL nispi temyiz karar harcı ile temyiz tarihinde geçerli olan 218,50 TL temyiz başvuru harcının yatırılması zorunludur. Davalı .... İnş. Gıda Tic. Ltd. Şti. tarafından ise hiç harç yatırılmamıştır. Harçlar Kanunu'nun 32. maddesi uyarınca eksik harçlar ikmâl edilmeden temyiz incelemesi yapılamayacağından, davalı .... İnş. Gıda Tic. Ltd. Şti.’nin temyiz itirazlarının incelenmesinin yapılabilmesi için 218,50 TL temyiz başvuru harcı ile 1.110,03 TL nispi temyiz karar harcının 6100 sayılı HMK'nın geçici 3. maddesi yollamasıyla 1036 sayılı HUMK'nın 434/III. maddesinde açıklanan prosedürün uygulanması suretiyle ikmâlinin sağlanması, ondan sonra dosyanın Dairemize gönderilmesi için mahalline geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın mahalline GERİ ÇEVRİLMESİNE, 05.03.2020 gününde oybirliğiyle karar verildi.
