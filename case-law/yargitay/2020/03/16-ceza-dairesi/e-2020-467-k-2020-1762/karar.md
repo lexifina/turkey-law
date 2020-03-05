@@ -1,0 +1,8 @@
+16. Ceza Dairesi 2020/467 E. , 2020/1762 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : Sanığın CMK’nın 223/2-e maddesi gereğince beraatına ilişkin yapılan sanık müdafii ve o yer Cumhuriyet savcısının istinaf başvurularının esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Samsun 4. Ağır Ceza Mahkemesinin 19.07.2018 tarih ve 2017/337 – 2018/442 sayılı kararı ile sanık hakkında CMK’nın 223/2-e maddesi gereğince beraat kararı verildiği, bu kararın istinaf mahkemesine götürülmesi üzerine Samsun Bölge Adliye Mahkemesi 2. Ceza Dairesinin 14.05.2019 tarih ve 2018/3226 - 2019/1056 sayılı kararı ile istinaf başvurusunun esastan reddine karar verildiği, sanık müdafiinin bu kararı yasal süresi içerisinde temyiz ettiği, ancak sanık müdafiinin 13.06.2019 tarihli dilekçesi ile temyiz talebinden feragat ettiğini bildirdiği, sanık ...’un da 14.10.2019 tarihli dilekçesi ile temyiz talebinden feragatı kabul ettiğini bildirerek dosyanın yerel mahkemeye iadesini talep ettiği anlaşılmakla; sanık ve müdafiinin dilekçelerinin temyizden vazgeçme iradesini taşıdığı kabul edildiğinden, 5271 sayılı CMK’nın 266/1. maddesi uyarınca vazgeçme nedeniyle dosyanın inceleme yapılmaksızın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Samsun 4. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Samsun Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.03.2020 tarihinde oybirliğiyle karar verildi.
