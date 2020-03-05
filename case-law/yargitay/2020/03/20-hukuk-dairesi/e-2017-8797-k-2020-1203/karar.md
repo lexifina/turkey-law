@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2017/8797 E. , 2020/1203 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalı Hazine vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1- Mahkeme hükmünün davalı ... Yönetimine tebliğine ilişkin tebligatın usulüne uygun yapılmadığı -tebligat adresinin ... olduğu ve tebliğ mazbatasında evrakın kime tebliğ edildiğinin yazılmadığı- anlaşıldığından hükmün Tebligat Kanunu hükümlerine uygun bir biçimde tebliğ edilerek gerekli temyiz süresinin beklenmesi,
+2- Dava konusu taşınmazın bulunduğu çevrede (..., köyü) yetiştirilen ürünlerin münavebesi, dekar başına ortalama verim, toptan satış fiyatı ve üretim maliyetinin 2013 yılına ait resmî verilerinin ilçe tarım müdürlüğünden getirtilmesi,
+3- Dava konusu taşınmazın bulunduğu yörede yapılan orman tahdidine ve varsa 2. madde ve 2/B uygulamalarına ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilan tutanakları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir orijinal orman tahdit harita örneği getirtilip dava dosyası hükme esas alınan raporu düzenleyen fen ve orman bilirkişilere verilerek değişik açı ve uzaklıklarda olan en az 4 ya da 5 orman tahdit sınır (OTS) noktası görülecek biçimde, dava konusu taşınmaz ile komşu taşınmazların orman kadastro haritası ile varsa aplikasyon ve 2/B madde uygulama haritasına göre konumu ve orman kadastro haritasındaki sınır noktaları ile varsa aplikasyon haritasındaki sınır noktaları bu haritalar ile paftaların tümü üzerinde ayrı renkli kalemlerle çizilip gösterilecek şekilde ve dava konusu taşınmazın orman tahdit sınırı içinde kalıp kalmadığına, kalıyorsa ne kadarının orman tahdit sınırı içinde kaldığına veya dava konusu taşınmazın 2/B alanında kalıp kalmadığına, kalıyorsa ne kadarının 2/B alanında kaldığına dair kendilerinden müşterek imzalı krokili rapor alınıp dava dosyası içine konulması,
+4- Dava konusu ... köyü, 467 parsel sayılı taşınmazın tapulama tutanağı, tüm tedavülleri ile tapu kaydı ve taşınmaz hükmen davacı adına tescil edildiğinden tescile esas mahkeme hükmü ve dosyasının bulunduğu yerden getirtilerek bu dosya içine konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun 302/4. maddesi ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddesi uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 05/03/2020 günü oy birliğiyle karar verildi.
