@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2019/11573 E. , 2020/4022 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil davasından dolayı yapılan yargılama sonunda: Davanın reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R –
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil istemine ilişkindir.
+Mahkemece, kamulaştırma işleminin kesinleştiğinden hak düşürücü süreden davanın reddine karar verilmiştir.Dava konusu taşınmazın kamulaştırılmasına ilişkin evrakının ... , ..., ... , ..., ..., ..., ... , ... yada seleflerine noter aracılığıyla usulüne uygun tebliği edilip edilmediği ilgili noterlikten araştırılarak tebligatının bulunmaması halinde Kamulaştırma Kanununun 7. maddesinde sayılan tapu, vergi ve nüfus kayıtları üzerinden adres araştırması yapılıp akabinde ilanen tebligatın yapılıp yapılmadığı araştırılıp kamulaştırma işleminin tamamlanmadığının tespit edilmesi halinde, davacının kamulaştırmasız el atmadan kaynaklanan tazminat talep etme imkanı bulunduğu gözetilerek işin esasına girilip sonucuna göre hüküm kurulması gerekirken yasal olmayan gerekçelerle eksik inceleme ile davanın reddine karar verilmesi,Doğru görülmemiştir.Davacılar vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 05/03/2020 gününde oybirliğiyle karar verildi.
