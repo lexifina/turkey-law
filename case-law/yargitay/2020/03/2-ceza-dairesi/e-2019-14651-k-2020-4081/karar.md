@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2019/14651 E. , 2020/4081 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet, beraat
+
+Dosya incelenerek gereği düşünüldü;
+6545 sayılı Kanun'un 31. maddesiyle, 04.02.1983 tarih ve 2797 sayılı Yargıtay Kanunu'nun 14. maddesinde yapılan değişikliğin, 28.06.2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe girdiği dikkate alınarak ve söz konusu Kanun değişikliğine göre, “Ceza dairelerinde, daireler arasındaki iş bölümünün belirlenmesinde; mahkeme kararındaki nitelendirme, mahkumiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır, çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir” hükmüne yer verilmiştir.
+5237 sayılı TCK'nın 165/1 maddesinde düzenlenen suç eşyasının satın alınması veya kabul edilmesi suçunun 6 aydan 3 yıla kadar hapis cezası ve onbin güne kadar adli para cezasını; 5237 sayılı TCK'nın 157/1 maddesinde düzenlenen suç eşyasının satın alınması veya kabul edilmesi suçunun 1 yıldan 5 yıla kadar hapis cezası ve beşbin güne kadar adli para cezasını öngördüğü, bu halde tebliğname tarihinde temyiz incelemesine konu olan suçlardan en ağırının dolandırıcılık suçu olduğu ve Yargıtay Büyük Genel Kurulunun İş Bölümüne İlişkin 30/01/2019 tarihli ve 2019/1 sayılı Kararı iş bölümü kararına göre, dairelerin görevlerinin tebliğname tarihine göre belirleneceğinin anlaşılması karşısında,
+İddianamedeki sevk ve anlatıma, hükmün konusu ile temyizin kapsamına, tebliğname tarihine, 2797 sayılı Yargıtay Kanunu'nun 6110 sayılı Kanun'un 8. maddesi ile değişik 14. maddesine ve Yargıtay Büyük Genel Kurulunun İş Bölümüne İlişkin 30/01/2019 tarihli ve 2019/1 sayılı Kararı iş bölümü kararına göre; sanıklar ... ve ...'e yüklenen temyize konu suçlardan en ağır cezayı içeren ve dolandırıcılık suçundan kurulan hükümlere yönelik temyiz incelemesinin Yargıtay 15. Ceza Dairesi'nin görevine dahil olduğu anlaşılmakla; Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 05/03/2020 gününde oy birliğiyle karar verildi.
