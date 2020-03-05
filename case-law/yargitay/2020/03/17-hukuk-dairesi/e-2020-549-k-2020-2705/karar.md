@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2020/549 E. , 2020/2705 K.
+
+"İçtihat Metni"
+Davacı ..., ..., ... ile davalılar ...,... Sigorta A.Ş, ... arasındaki dava hakkında Kahramanmaraş 3. Asliye Hukuk Mahkemesi'nden verilen 22/03/2016 gün ve 2014/244-2016/265 sayılı hükmün Dairemizin 11/04/2019 gün ve 2016/11098-2019/4622 sayılı ilamı ile onanmasına karar verilmiş olup, bu defa mahkemece onama ilamının maddi hata nedeniyle düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dairemizin 11/04/2019 gün ve 2016/11098-2019/4622 sayılı ilamı ile yerel mahkeme hükmünün onanmasına karar verildiği halde, hükmün yazımı sırasında temyize gelen davalının adının yanlış yazıldığı anlaşılmakla yapılan maddi hatanın düzeltilmesi gerekmiştir. Buna göre, Dairemizin 11/04/2019 gün ve 2016/11098-2019/4622 sayılı ilamının, 1.sayfasında 1.paragrafının 4. satırındaki “...” ibaresi çıkarılarak yerine “...” ibaresinin yazılmasına; 4.paragrafının 3.satırındaki “...” ibaresinin çıkarılarak yerine “ ...” ibaresinin yazılmasına; 2.sayfanın 4. satırdaki “...’ın” ibaresi çıkarılarak yerine “ ...’nun” ibaresinin yazılmasına, 7. satırdaki “...’dan” ibaresi çıkarılarak yerine “ ...’ndan” ibaresinin yazılmasına, harç hesaplamasındaki “...” ibaresi çıkarılarak yerine “...” ibaresinin yazılmasına, ilamın bu şekilde DÜZELTİLMESİNE, 05/03/2020 gününde oybirliğiyle karar verildi.
