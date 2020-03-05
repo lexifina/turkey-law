@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2019/8859 E. , 2020/4041 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi Davalı idare vekilince verilen dilekçe ile istenilmiş; davacı vekili de temyize cevap dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 05/03/2020 günü temyiz eden taraf vekillerinin yüzlerine karşı duruşmaya başlanarak, sözlü açıklamaları da dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece uyulan bozma karar gereğince inceleme ve işlem yapılarak hüküm kurulmuş, karar davalı idare vekilince temyiz edilmiştir.Mahallinde yapılan keşif sonucu ... ilçesi ... Mahallesi 374 ada 3 ve 4 parsel sayılı taşınmazların dava tarihindeki değerinin biçilmesinde yöntem itibariyle bir isabetsizlik görülmemiştir. Ancak;Dava konusu taşınmazların emsal karşılaştırması sonucu tespit edilen bedeline; dava konusu taşınmazların icra satışı sırasında ödenen vergiler adı altında masraf kalemi eklemek suretiyle fazla bedele hükmedilmesi,Doğru görülmemiştir.Davalı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle HUMK 428. maddesi uyarınca BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, temyiz eden davalı idare yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 2.540,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 05/03/2020 gününde oybirliğiyle karar verildi.
