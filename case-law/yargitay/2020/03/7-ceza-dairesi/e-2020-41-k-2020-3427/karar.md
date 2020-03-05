@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2020/41 E. , 2020/3427 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında isnat edilen eylem için öngörülen cezanın türü ve miktarı açısından 5237 sayılı TCK’nun 66/1-e ve 67/4. maddeleri gereğince eylemin 12 yıllık olağanüstü zamanaşımı süresine tabi bulunduğu, 5271 sayılı CMK’nun 231/8-c maddesi uyarınca hükmün açıklanmasının geri bırakılması kararının kesinleştiği 29.05.2012 tarihinden itibaren denetim süresi içinde işlenen 18.08.2012 tarihli suça kadar zamanaşımı süresinin durduğu, 18.08.2012 tarihli suçun işlenmesiyle zamanaşımı süresinin işlemeye devam ettiği, suç tarihi olan 11.07.2006 tarihi itibarı ile temyiz inceleme gününde 12 yıllık olağanüstü zamanaşımı süresinin tamamlanmış bulunduğu anlaşılmakla, katılan ... İdaresi vekili ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi maddesi uyarınca BOZULMASINA, anılan maddeler uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle 5271 sayılı CMK’nun 223/8. maddesine göre DÜŞÜRÜLMESİNE, suça konu kaçak sigaraların 5607 sayılı Yasanın 13/1. maddesi yollamasıyla TCK'nun 54/4. maddesi gereğince MÜSADERESİNE, suçta kullanılan 34 ZA 2456 plakalı aracın sahibine iadesine, araç üzerindeki tedbirin kaldırılmasına, 05/03/2020 tarihinde oy birliğiyle karar verildi.
