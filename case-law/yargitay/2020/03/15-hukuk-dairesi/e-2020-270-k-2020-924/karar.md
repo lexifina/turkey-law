@@ -1,0 +1,11 @@
+15. Hukuk Dairesi 2020/270 E. , 2020/924 K.
+
+"İçtihat Metni"
+Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün duruşmalı olarak temyizen tetkiki davacı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili Avukat ... ile davalı vekili Avukat ... geldi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra eksiklik nedeniyle mahalline iade edilen dosya ikmâl edilerek gelmiş olmakla dosyadaki kağıtlar okundu işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+2797 sayılı Yargıtay Kanunu'nun 41/III. maddesi gereğince, bir işin duruşmasında bulunan başkan ve üyelerin çoğunluğunun kurul kadrolarında değişiklik, izin veya hastalık gibi nedenler dışında o işin görülmesinin yapıldığı kurullarda yer alması zorunlu ise de 15.11.2016 tarihli duruşmada hazır bulunan başkan ...ile üye Necdet Şatır'ın emeklilik nedeni ile görevden ayrılmış olmaları, üye ... 'un Yargıtay Hukuk Genel Kurulu üyeliğinde görevlendirilmiş olması sebebi ile işin görülmesinin yapıldığı bugünkü kurulda yer almaları fiilen ve hukuken mümkün olmadığından kararın temyizen incelenmesinin Daire başkanı ... başkanlığında duruşmaya katılan üyeler ..., ... ve duruşmada hazır bulunmayan Daire üyeleri ... ve ...'ın katılımı ile yapılmasına karar verilerek işin esası incelendi;
+Dosyadaki yazılara ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve özellikle sözleşme eki idari şartnamenin 48.2.3.1.4. maddesine göre yüklenicinin şartnamede belirtilen belgeleri vermek zorunda olup, vermemesi ya da eksik verilmesi halinin ret sebebi olarak kabul edildiği ve yüklenicinin idari şartnamenin belirtilen maddesindeki belgeleri vermediğinin anlaşılmasına göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 1.350,00 TL duruşma vekâlet ücretinin davacıdan alınarak Yargıtay'daki duruşmada vekille temsil olunan davalıya verilmesine, aşağıda yazılı bakiye 25,20 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 05.03.2020 gününde oybirliğiyle karar verildi.
