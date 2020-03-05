@@ -1,0 +1,12 @@
+20. Ceza Dairesi 2018/5631 E. , 2020/1582 K.
+
+"İçtihat Metni"Mahkeme : ANTALYA Bölge Adliye Mahkemesi 5. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : a) Mahkûmiyet; Alanya 1. Ağır Ceza Mahkemesi’nin 06.07.2017 tarihli 2015/96 esas ve 2017/133 sayılı kararı
+b) İstinaf başvularının esastan reddi; Antalya Bölge AdliyeMahkemesi 5. Ceza Dairesi’nin 20.09.2018 tarihli 2017/1437 esas ve 2018/696 sayılı kararı
+
+Bölge Adliye Mahkemesi’nce verilen hüküm sanık müdafii tarafından temyiz edilmekle, temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile, CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık müdafiinin; sanığın uyuşturucu madde ticareti yaptığına dair şüpheden uzak, yeterli ve kesin delil bulunmadığına, tanık beyanının soyut ve gerçeğe aykırı olduğuna, sanık hakkında etkin pişmanlık hükümlerinin uygulanması gerektiğine, sanığın yaşına ilişkin sağlık kurulu raporları arasındaki çelişki giderilmeden eksik araştırma ile hüküm kurulduğuna, sanığın yardım eden sıfatı ile cezalandırılması gerektiğine, İlk Derece Mahkemesi ile Bölge Adliye Mahkemesi kararlarının usul ve yasaya aykırı olduğuna ilişkin temyiz isteminin hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere bağlı olarak yapılan incelemede,
+Dosya kapsamında bulunan Batman Bölge Devlet Hastanesi'nin 14.08.2014 tarihli sağlık kurulu raporunda sanığın kemik yaşının 18 yaş ile uyumlu olduğunun; yine aynı hastanenin 26.01.2017 tarihli sağlık kurulu raporunda sanığın kemik yaşının 22-40 yaş aralığı ile uyumlu olduğunun; Adli Tıp Kurumu 6. Adli Tıp İhtisas Kurulunun 15.05.2017 tarihli raporunda ise sanığın olay tarihinde 16 yaşını doldurduğunun ve 17 yaşı içerisinde olduğunun bildirildiği görülmekle, raporlar arasında çelişki bulunduğu anlaşıldığından; raporlar arasındaki çelişkinin Adli Tıp Kurumu Üst Kurulu tarafından giderilmesi gerektiği gözetilmeden, yazılı şekilde eksik araştırma ile hüküm kurulması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün BOZULMASINA, 28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Alanya 1. Ağır Ceza Mahkemesi'ne; kararın bir örneğinin Antalya Bölge Adliye Mahkemesi 5. Ceza Dairesi'ne gönderilmesine, 05/03/2020 tarihinde oy birliği ile karar verildi.
