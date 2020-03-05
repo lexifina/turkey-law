@@ -1,0 +1,37 @@
+22. Hukuk Dairesi 2017/28015 E. , 2020/4257 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :İş Mahkemesi
+İHBAR
+OLUNANLAR : 1-... ADINA VEKİLİ
+AVUKAT ...
+2-DOĞAN SOS. HİZ. KUR. DAĞ. TAŞ. İNŞ. YATIRIM SAN. TİC. LTD. ŞTİ. YENİ ÜNVAN ( DOĞAN SOSYAL HİZMETLER KURYE DAĞITIMI TAŞIMACILIK İNŞAAT YATIRIM SANAYİ VE TİCARET ANONİM ŞİRKETİ )
+3-MNA TABLDOT TEMİZLİK HİZ. İNŞ. BİLGİSAYAR OTOMASYON TUR. NAK. SAN. TİC. LTD. ŞTİ.
+4-(ESKİ ÜNVAN)ACAR GENEL HİZ. TEM. MAD. ÜR. TAŞ. TİC. LTD. ŞTİ. (YENİ ÜNVAN) YENİ DOĞUŞ TAŞ. GEN. HİZ. TEM. MAD. ÜR. İNŞ. VE MALZ. TEKS. MOB. GIDA. DAN. SAN. TİC. LTD. ŞTİ.
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin 21/04/2009 tarihinde davalı ... Belediyesi Başkanlığı nezdinde iş yapan alt işveren şirketlere bağlı park bahçe işçisi olarak çalıştığını, müvekkilinin çalışmasının 20/11/2014 tarihinde işverence feshedildiğini, işçilik alacaklarının eksik ödendiğini öne sürerek fark kıdem tazminatı ile yıllık ücretli izin alacaklarının davalıdan tahsilini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı vekili, davanın reddine karar verilmesini istemiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, bilirkişi raporu doğrultusunda davanın kabulüne karar verilmiştir.
+
+Temyiz:
+Karar davalı vekili tarafından temyiz edilmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışındaki tüm temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-İşyerinin tamamının veya bir bölümünün hukukî bir işleme dayalı olarak başka birine devri işyeri devri olarak tanımlanabilir. 4857 sayılı Kanunun 6 ncı maddesinde, işyerinin bir bütün olarak veya bir bölümünün hukukî bir işleme dayalı olarak başkasına devri halinde mevcut iş sözleşmelerinin devralana geçeceği düzenlenmiştir. Bu anlatıma göre, alt işverence asıl işverenden alınan iş kapsamında faaliyetini yürüttüğü işyerinin tamamen başka bir işverene devri 4857 sayılı İş Kanununun 6 ncı maddesi kapsamında işyeri devri niteliğindedir. Dairemizin kökleşmiş içtihatları da bu yöndedir .
+Süresi sona eren alt işverenle yeni ihaleyi alan alt işveren arasında açık biçimde işyeri devrini öngören bir sözleşme yapılması da imkân dahilindedir. Alt işverenin değişmesine rağmen yeni alt işveren nezdinde işyerinde çalışmaya devam edecek olan işçilerin belirlendiği hallerde, sözü edilen işçiler bakımından iş sözleşmelerinin devralan işveren geçtiği tartışmasızdır. Ancak yeni alt işverende çalışacak olan işçiler arasında gösterilmeyen ve süresi sona eren alt işveren tarafından başka bir işyerinde çalıştırılmak üzere bildirimde bulunulmayan işçilerin iş sözleşmelerinin devreden alt işveren tarafından feshedildiğini kabul etmek gerekir.
+Alt işverenin asıl işverenle akdettiği çalışma süresinin sonunda veya süresinden önce alt işverenin, ilişkinin sonlandırılması nedenine dayalı olarak tüm işçilerine başka işyeri göstererek işyerinden ayrılması, ardından işin asıl işveren tarafından başka bir alt işverene verilmesi örneğinde alt işverenler arasında hukukî bir ilişki bulunmamaktadır. Hukukî ilişki, alt işverenler ile asıl işveren arasında gerçekleştiğinden belirtilen durum alt işverenler arasında işyeri devri olarak değerlendirilemez.
+Alt işverenlerin değişmesi en yaygın biçimde, süresi sona eren alt işverenin işyerinden ayrılması ve işçilerin yeni alt işveren nezdinde çalışmaya devam etmeleri şeklinde gerçekleşmektedir. Bu eylemli durumun işyeri devri niteliğinde olup olmadığının tespiti ile hukukî sonuçlarının belirlenmesi önemlidir. Alt işverenlerin değişiminde olması gereken, süresi sona eren alt işverenin işyerinden ayrılması anında işçilerini de beraberinde başka işyerlerine götürmesi veya iş sözleşmelerinin sona erdirilmesidir. Bunun tersine alt işveren işçilerinin alt işverenin işyerinden ayrılmasına rağmen yeni alt işveren yanında aynı şekilde çalışmayı sürdürmeleri halinde, alt işverenler arasında İş Kanununun 6 ncı maddesi anlamında bir işyeri devrinin kabulü gerekir. Bu durumda yeni alt işverenin, devam eden hizmet akitlerini de devraldığı aynı maddede hükme bağlanmıştır.
+İşçinin asıl işverenden alınan iş kapsamında ve değişen alt işverenlere ait işyerinde ara vermeden çalışması halinde, işyeri devri kurallarına göre çözüme gidilmesi gerekmektedir. Bu durumda değişen alt işverenler işçinin iş sözleşmesini ve doğmuş bulunan işçilik haklarını da devralmış sayılırlar. İş sözleşmesinin tarafı olan işçi veya alt işveren tarafından bir fesih bildirimi yapılmadığı sürece, iş sözleşmeleri değişen alt işverenle devam edeceğinden, işyerinde çalışması devam eden işçi açısından, feshe bağlı haklar olan ihbar ve kıdem tazminatı ile izin ücreti talep koşulları gerçekleşmiş sayılmaz. Buna karşın, süresi sona eren alt işverence işçinin iş sözleşmesinin feshedilmesi halinde, yapılan fesih bildirimi ile iş ilişkisi sona ereceğinden, işçinin daha sonra yeni alt işveren yanındaki çalışmaları yeni bir iş sözleşmesi niteliğindedir. Bu durumda feshe bağlı hakların talep koşulları gerçekleşeceğinden, feshin niteliğine göre hak kazanma durumunun değerlendirilmesi gerekecektir.
+
+Somut uyuşmazlıkta, davacının davalı ... Belediyesi bünyesinde değişen alt işverenlerin işçisi olarak çalıştığı anlaşılmaktadır. Davalı Belediyenin asıl işveren olarak tüm çalışma süresinden sorumlu olacağı muhakkaktır. Ne var ki, işyeri devrinden söz edilebilmesi için çalışma süresinin kesintisiz olması gerekmektedir. Davacıya ait işe giriş ve çıkışları gösteren Sosyal Güvenlik Kurumu kayıtları incelendiğinde; davacının dava dışı alt işverenlerde geçen çalışma süresinin bazı dönemler kesintiye uğradığı, davacı yanca da çalışmanın kesintisiz devam ettiğinin yöntemince ispatlanamadığı anlaşılmaktadır. O halde, dava dışı değişen alt işverenlerdeki çalışmanın hukuki nitelendirilmesi yapılırken, bir alt işverendeki çalışma süresinin sona erdiği ve diğer alt işverendeki çalışma süresinin başladığı tarih arasında 10-15 gün gibi makul süreyi aşan çalışma aralıklarının varlığının tespiti halinde artık işyeri devrinden söz edilemeyeceği kabul edilmelidir. Davacının bu süreyi aşan bir kesintiden sonra başlayan çalışması, yeni bir iş sözleşmesine dayalıdır.Bu kabule göre davacının kesintisiz kaç dönem halinde çalıştığı belirlenmeli ve belirlenen çalışma dönemlerinin her biri için, o dönem için belirlenen çalışma süresi ve dönemin son bulduğu tarihteki ücret seviyesine göre kıdem tazminatı ile yıllık ücretli izin alacakları hesaplanmalıdır.
+Davacının, 21/04/2009-31/12/2009 ve 25/01/2010-20/11/2014 tarihleri arasında işyerinde iki dönem halinde çalışmasının olduğunun kabulü gerekmektedir. Belirlenen çalışma dönemlerinin her biri için, o dönem için belirlenen çalışma süresi ve dönemin son bulduğu tarihteki ücret seviyesine göre kıdem tazminatı ile yıllık ücretli izin alacakları hesaplanmalıdır. Davalı belediyenin asıl işveren olarak iki dönemden de belirtilen hesaplama şekline göre sorumlu olduğu gözetilerek sonucuna göre bir karar verilmelidir
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebeplerden BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 05/03/2020 gününde oybirliği ile karar verildi.
