@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/1300 E. , 2020/9914 K.
+
+"İçtihat Metni"
+
+5607 sayılı Yasaya muhalefet suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Samsun 1. Asliye Ceza Mahkemesiyle İstanbul 57. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında olayları ve suç tarihi yönünden hukuki ve fiili irtibat bulunmadığı anlaşılmakla; davaların birlikte yürütülmesinde yarar görülmediğinden İstanbul 57. Asliye Ceza Mahkemesinin 2019/590 Esas sayılı davası ile Samsun 1. Asliye Ceza Mahkemesinin 2020/131 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, İstanbul 57. Asliye Ceza Mahkemesinin 30/12/2019 gün ve 2019/590 Esas, 2019/580 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, Samsun 1. Asliye Ceza Mahkemesinin 27/01/2020 gün ve 2020/131 Esas, 2020/118 Karar sayılı YETKİSİZLİK KARARININ KALDIRILMASINA dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/03/2020 tarihinde oy birliğiyle karar verildi.
