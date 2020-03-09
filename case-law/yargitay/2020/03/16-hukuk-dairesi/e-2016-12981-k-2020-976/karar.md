@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/12981 E. , 2020/976 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro Müdürlüğünce, davacı ...'ün talebi üzerine 3402 sayılı Kadastro Kanunu'nun 41. maddesi uyarınca yapılan düzeltme işlemi sırasında, ... İli Tepebaşı İlçesi, Keskin Köyü çalışma alanında bulunan ve tapuda davacı adına kayıtlı olan 11173 ada 3 parsel sayılı 11.500,00 metrekare yüzölçümündeki taşınmaz, 10.987,43 metrekare yüzölçümlü olarak belirlenerek tapu kaydında düzeltme yapılmasına karar verilmiştir. Davacı ..., düzeltme işlemi sırasında kendisine ait taşınmazın yüzölçümünün eksildiği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 11173 ada 3 parsel sayılı taşınmazın yüzölçümünün 11.039,08 metrekare olduğunun tespiti ile yüzölçümünün bu şekilde düzeltilmesine ve bu şekilde tapuya tesciline karar verilmiş; hüküm, davalı ... Müdürlüğü vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Kadastro Müdürlüğü harçtan muaf olduğundan harç alınmasına yer olmadığına, karar düzeltme yolu kapalı olmak üzere, 09.03.2020 gününde oybirliği ile karar verildi.
