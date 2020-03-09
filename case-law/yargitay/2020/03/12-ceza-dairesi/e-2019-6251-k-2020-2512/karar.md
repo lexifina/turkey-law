@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/6251 E. , 2020/2512 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK’nın 89/1, 22/3, 62/1, 51. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin kurulan hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Olay günü saat 13.55 sıralarında, sanığın sevk ve idaresindeki kamyoneti ile seyir halinde iken kavşağa geldiği esnada kırmızı ışıkta durmayarak, istikametine göre solundan kavşağa giriş yapan katılanın sevk ve idaresindeki otomobilin çarpışmasıyla katılanın basit tıbbi müdahale ile giderilebilecek şekilde yaralanması ile neticelenen, sanığın asli ve tam kusurlu bulunduğu olayda; taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle aynı Kanunun 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, asli ve tam kusurlu olarak meydana getirdiği kaza sonucu katılanın yaralanmasına neden olan sanık hakkında, adalet ve hakkaniyet kuralları uyarınca cezada orantılılık ilkesi gözetilerek alt sınırdan uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde hüküm kurularak sanık hakkında eksik cezaya hükmolunması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın usule, yasaya ve sair nedenlere ilişkin temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 09/03/2020 tarihinde oy birliği ile karar verildi.
