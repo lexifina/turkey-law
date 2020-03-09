@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2018/8984 E. , 2020/3472 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : TCK 155/1, 62, 52, 50, 52, 52/4. maddeleri gereğince mahkumiyet
+
+Güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamı sonrasında dosyanın uzlaştırma bürosuna gönderildiği, ancak 31/10/2017 tarihli uzlaştırma raporuna göre taraflar arasında uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Katılan ... Turiz Gıda Sanayi ve Ticaret Limited şirketi kendi adına kayıtlı ... ve ... plakalı iki aracı sanığın yetkilisi olduğu ... Gıda Tic. ve San. Ltd. Şti'ne bir yıl için kiraladığı, süre geçmesine rağmen kiralayan şirketin araçları katılan şirkete iade etmediği, kiralanan araçlardan birini satan sanığın bu suretle hizmet nedeni ile güveni kötüye kullanma suçunu işlediği iddia olunan olayda; sanığın aşamalarda, katılan şirketten satın aldığı iki araç karşılığında çekler verdiğini, çekler ödendiğinde araçların devrinin sağlanacağını, bu aşamaya kadar da aralarında ayrıca görünürde kira sözleşmesi akdedildiğini, bir kısım çekleri ödeyerek ... plakalı aracın devrinin sağlandığını, diğer araçla ilgili çek bedellerinin ödenmemesi nedeniyle devrini alamadığını ve daha önce sattığı üçüncü kişiye devrini sağlayamadığını savunması, tanık olarak beyanı alınan ...'in sanığın savunmasını teyid eden anlatımları, katılanın da sanığın savunmasını doğrulayarak ayrıca sanık tarafından diğer aracın da iade edildiğini beyan etmesi karşısında, taraflar arasındaki uyuşmazlığın hukuki ihtilaf mahiyetinde bulunduğu ve sanığa atılı güveni kötüye kullanma suçunun yasal unsurlarının oluşmadığı anlaşılmakla sanığın beraati yerine yazılı şekilde mahkumiyetine hükmedilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 09/03/2020 tarihinde oybirliğiyle karar verildi.Başkan
