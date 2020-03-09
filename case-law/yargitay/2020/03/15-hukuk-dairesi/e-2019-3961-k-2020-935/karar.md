@@ -1,0 +1,12 @@
+15. Hukuk Dairesi 2019/3961 E. , 2020/935 K.
+
+"İçtihat Metni"
+Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Taraflar arasında arsa payı karşılığı inşaat yapım sözleşmesinden kaynaklanan davaların birleştirilerek ve Yargıtay bozmasından sonra yürütülen yargılaması sırasında davacı ve bir kısım birleşen dosyalar davalısı SS ... Konut Yapı Kooperatifi'nin iflas etmesi üzerine sözkonusu kooperatifin bir kısım üyeleri ve vekilleri ile müflis kooperatif yönetim kurulu vekili tarafından 3194 sayılı Kanuna eklenen geçici 16. madde kapsamında yapı kayıt belgesi almak için Çevre ve Şehircilik Bakanlığı'nın yetkilendirdiği kurum ve kuruluşlara başvurmak üzere müflis kooperatif yönetim kuruluna yetki verilmesi talep edilmiş, mahkemece 26.12.2018 tarihli ara kararı ile talebin reddine karar verilmiş, müflis kooperatif yönetim kurulu vekili olarak ara kararını temyiz eden Avukat ...un temyiz talebi 15.03.2019 tarihli karar ile reddedilmiş, yine müflis kooperatif yönetim kurulu vekili Avukat ...ve Avukat ...tarafından temyiz talebinin reddine dair mahkeme ek kararı temyiz edilmiştir.
+İcra-İflas Kanunu'nun 257. ve devamı maddelerinde düzenlenen ihtiyati haciz talebi ve 6100 sayılı HMK'nın 389 ve devamı maddelerinde düzenlenen ve ara kararı ile oluşturulan ihtiyati tedbir talepleriyle ilgili kanun yoluna başvurma imkanı tanınmış ise de; bunun dışında yargılamanın devamı süresinde verilen ara kararları ya da somut olayda olduğu gibi yetki verilmesi talebinin kabul ya da reddine ilişkin ara kararları nihai karar olmayıp, ancak nihai kararla birlikte temyiz edilmeleri mümkün olduğu, nihai karar niteliğinde olmadıkları ve mahkemece işten el çekilmediğinden talepte bulunan müflis kooperatif yönetim kurulu vekillerinin yetki verilmesi ve temyiz isteminin reddine ilişkin ara ve ek kararları usul ve yasaya uygun ve doğru olduğundan temyiz itirazları yerinde görülmemiş, ek kararın onanması uygun bulunmuştur.
+SONUÇ: Yukarıda açıklanan nedenlerle müflis kooperatif yönetim kurulu vekillerinin yerel mahkemenin temyiz talebinin reddine ilişkin 15.03.2019 tarihli ara kararına yönelik temyiz itirazlarının reddiyle ONANMASINA, aşağıda yazılı bakiye 10,00 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, karar düzeltme yolu kapalı olmak üzere 09.03.2020 gününde oybirliğiyle karar verildi.
