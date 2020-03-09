@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2018/4256 E. , 2020/3079 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, 18.10.2011 tarihinde davalı ...'in sahibi olduğu ... Otomotivden 20.500,00 TL bedel karşılığı bir otomobil satın aldığını, 10.000,00 TL'yi Tahir'in banka hesabına 9.000,00 TL'yi ise diğer davalı ...'e elden ödediğini, araca aynı gün chek-up yaptırdığını servisin araçta birtakım arızalar tespit ettiğini bunların davacıya bildirildiğini, aynı gün aracı bir yerden bir yere götürürken aracın bilinmeyen bir nedenle yandığını ve kullanılamaz hale geldiğini ileri sürerek, ayıplı mal nedeniyle sözleşmenin feshine ödenen 19.000,00 TL. satış bedelinin iadesine karar verilmesini talep ve dava etmiş, daha sonra verdiği ıslah dilekçesiyle alacağına 18/10/2011 tarihinden itibaren faiz işletilmesini istemiştir.
+Davalılar, davanın reddini istemiştir.
+Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dava ayıplı mal nedeniyle sözleşmenin feshi nedeniyle satış bedelinin iadesi talebine ilişkindir. Mahkemece, satın alma sürecinde ehil teknik serviste aracın test ve muayene edildikten sonra aracın teslim alındığı, teknik servisçe tespit edilen arızalar nedeniyle bedelde indirim yapıldığı, davalının aracı arızalarıyla birlikte kabul ettiği dolayısıyla sözleşme yapıldıktan sonra belirlenemeyen bir nedenden dolayı araçta yangın çıkması nedeniyle sözleşmenin feshedilemeyeceği gerekçesiyle davanın reddine karar verilmiş ise de alınan bilirkişi raporlarıyla, aracın tamamen yanmış olması nedeniyle yangının sebebi kesin olarak belirlenememekle birlikte, servis tarafından tespit edilen arızaların aracın yanmasına sebep olacak nitelikte olmadığı, araçta kundaklama izinin de bulunmadığı, yangın sebebinin araçta bulunan ancak, servis tarafından tespit edilmeyen bir başka ayıptan kaynaklandığının bildirilmesi, aracın teslim alındığı gün yanması karşısında araçta servis tarafından belirlenen arızalardan başka gizli ayıp olduğunun kabulü gerekir. Mahkemece, bu husus gözardı edilerek, yazılı şekilde karar verilmiş olması usul ve yasaya aykırı olup, kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle kararın davacı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 09/03/2020 gününde oybirliğiyle karar verildi.
