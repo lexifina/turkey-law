@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/15881 E. , 2020/1007 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, Ekinözü İlçesi Çiftlikkale Köyü çalışma alanında bulunan 103 ada 27, 43, 47, 104 ada 11, 12, 14, 15, 18, 19, 22, 105 ada 1 parsel sayılı taşınmazlar ile Kandili Köyü çalışma alanında bulunan 119 ada 209, 210, 211, 212, 213, 214, 215, 216, 226 parsel sayılı muhtelif yüzölçümlü taşınmazlar, kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit ve tescil edilmiştir. Davacı ..., miras yoluyla gelen hakka dayanarak, tapu iptali ve payı oranında adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 09.03.2020 gününde oybirliği ile karar verildi.
