@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/14532 E. , 2020/981 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... İlçesi Ezgil Köyü çalışma alanında bulunan 30 parsel sayılı 6.255,47 metrekare yüzölçümündeki taşınmaz, davalı ... ve müşterekleri adına tespit ve tescil edilmiş; Hazinenin, 3402 sayılı Kadastro Kanunu'nun 41. maddesine dayanarak yaptığı teknik hataların düzeltilmesi talebi Kadastro Müdürlüğünce reddedilmiştir. Davacı Hazine, arazide yapılan toplulaştırma çalışmaları sırasında davalılar adına tapuya kayıtlı bulunan 30 sayılı parselin hassas yapılan ölçümünde 4.600,00 metrekare olduğunu ve miktar fazlasının Hazine adına tescil edilmesi gerektiğini ileri sürerek, teknik hatanın düzeltilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 09.03.2020 gününde oybirliği ile karar verildi.
