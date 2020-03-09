@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2019/12411 E. , 2020/4181 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R –
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.Mahkemece davanın kabulüne karar verilmiş, hüküm davacı idare vekilince temyiz edilmiştir.Meyve bahçesi niteliğindeki ... köyü, 115 ada 146 parsel sayılı taşınmazın olduğu gibi kullanılması halinde getireceği net geliri üzerinden bilimsel yolla değerinin tespit edilmesinde yöntem itibariyle bir isabetsizlik görülmemiştir. Ancak; Münavebe ürünü olarak alınan kiraz ve elmada Türkiye ortalamasına göre üretim masraflarının brüt gelirin 1/3'ünden az olamayacağı gözetilmeden hesap yapan bilirkişi kurulu raporuna göre fazla bedel tespiti,Doğru görülmemiştir.Davacı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, 09/03/2020 gününde oybirliğiyle karar verildi.
