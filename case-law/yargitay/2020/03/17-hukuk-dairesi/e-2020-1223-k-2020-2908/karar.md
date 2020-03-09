@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2020/1223 E. , 2020/2908 K.
+
+"İçtihat Metni"
+iAsıl-birleşen davalar davacısı ... Sigorta A.Ş. ile asıl dava davalıları ... Türk Sigorta A.Ş., Teta Mak. San. Tic. Ltd. Şti., birleşen davalar davalıları ... , ... Türk Sigorta A.Ş., ... . San. Tic. Ltd. Şti. aralarındaki dava hakkında İstanbul 6. Asliye Hukuk Mahkemesi’nden verilen 08/12/2016 gün ve 2015/466-2016/437 sayılı kararın Dairemiz’in 05/12/2019 gün ve 2017/1936-2019/11590 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde asıl-birleşen davalar davacısı vekili tarafından karar düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+6100 sayılı HMK'nun geçici 3/2. maddesi delaletiyle 1086 sayılı HUMK'nun 440/III-1 maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2019 tarihinden itibaren 19.680 TL olarak belirlenmiştir.
+Davacı tarafça asıl davada fazlaya dair haklar saklı tutulmadan 18.942,37 TL’nin, birleşen davada ödenen 145,94 TL'nin, birleşen diğer davada ödenen 7.644,78 TL'nin rücuen tahsili talep edilmiş, mahkemece asıl ve birleşen davaların reddine hükmedilmiştir. Dairemizin onama ilam tarihi dikkate alındığında, asıl-birleşen davalar davacısı vekilinin karar düzeltme dilekçesinin her bir dava yönünden ayrı ayrı miktar itibariyle REDDİNE, tashihi karar peşin harcın karar düzeltme isteyen asıl-birleşen davalar davacısına geri verilmesine, 09/03/2020 tarihinde oybirliğiyle karar verildi.
