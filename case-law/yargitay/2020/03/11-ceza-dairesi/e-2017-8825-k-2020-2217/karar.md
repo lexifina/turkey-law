@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2017/8825 E. , 2020/2217 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen diğer temyiz nedenlerinin reddine; ancak:
+1-Sanığın "2008 takvim yılında sahte fatura düzenleme" suçunu işlediğinin iddia ve kabul olunduğu olayda; sahte fatura düzenleme suçunda suç tarihinin, düzenlenen en son fatura tarihi olarak belirlendiği, sanığın düzenlediği faturaları kullanan ... Kardeşler Unlu Mamüller Gıda San. Tic. Ltd. Şti. hakkında tanzim edilen ve dosya içerisinde bir sureti bulunan 22.06.2010 tarihli ve VDENR-2010-1888/44 sayılı Basit Rapor ve ekindeki 21.06.2010 tarihli tutanak doğrultusunda 03.01.2008 ve 06.01.2008 tarihli 2 adet faturanın bilgilerinin temin edildiği, diğer 71 adet faturanın düzenleme tarihleri hakkında dosya kapsamında bir bilgi bulunmadığı; 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Yasanın 276. maddesi ile değişik 213 sayılı Vergi Usul Kanununun 359/b. maddesinde “üç yıldan beş yıla” kadar hapis cezası öngörüldüğü nazara alındığında, katılan kurumdan 2008 takvim yılında düzenlenen tüm faturaların tarih ve ayrıntı bilgileri sorulmak suretiyle suç tarihinin ve buna göre uygulanacak kanun maddesinin tespit edilmesi gerektiği gözetilmeden, eksik araştırma ve inceleme ile yazılı şekilde mahkûmiyet hükmü kurulması,
+2-Sanık hakkında 213 sayılı VUK'nin 359/b. ve TCK’nin 43. maddesi uyarınca hükmedilen 3 yıl 9 ay hapis cezasından, TCK’nin 62. maddesi uyarınca indirim yapılırken, sonuç cezanın “3 yıl 1 ay 15 gün” yerine “2 yıl 13 ay 15 gün” olarak belirlenmesi suretiyle eksik ceza tayini, yasaya aykırı
+3-5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın, Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ceza miktarı itibarıyla sanığın kazanılmış hakkının saklı tutulmasına, 09.03.2020 tarihinde oy birliğiyle karar verildi.
