@@ -1,0 +1,15 @@
+4. Ceza Dairesi 2016/6213 E. , 2020/4873 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, alkol veya uyuşturucu maddenin etkisi altındayken araç kullanma
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, sanığın, tehdit suçunu uzlaşma kapsamında bulunmayan TCK'nın 179/3-2. maddesinde düzenlenen alkol veya uyuşturucu maddenin etkisi altındayken araç kullanma suçu ile birlikte işlemediği belirlenerek dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1-Dosyaya yansıyan ve talep edilen somut (maddi) bir zararın bulunmaması, manevi zararın ise hükmün açıklanmasının geri bırakılmasının uygulanmasına engel oluşturmaması, sanığın duruşmadaki hali olumlu görülerek takdiri indirim uygulanması, yeniden suç işlemeyeceği kanaatine varılarak hükmolunan hapis cezalarının ertelenmesi ve sanığın CMK'nın 231/5. maddesinin uygulanmasını talep etmesi karşısında, adli sicil kaydında yer alan hükmün açıklanmasının geri bırakılmasına dair kararların kesinleşme tarihinin 28/06/2014 öncesi olduğu gözetilip, CMK'nın 231/6. maddesi uyarınca, sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları gözönünde bulundurularak, yeniden suç işleyip işlemeyeceği konusunda bir değerlendirme yapıldıktan sonra hükmün açıklanmasının geri bırakılması ile ilgili bir karar verilmesi gerekirken "sanık hakkında yasal unsurları oluşmadığından bahisle 5271 sayılı CMK’nun 231/5. maddesinin uygulanmasına yer olmadığına" şeklindeki kanuni olmayan gerekçeyle, hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2-Tehdit suçu yönünden; 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen TCK'nın 106/1. maddesi kapsamındaki tehdit suçunun uzlaştırma kapsamında bulunduğu anlaşılmış olmakla, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+3-5237 sayılı TCK'nın 53/4. maddesi uyarınca, hükmolunan kısa süreli hapis cezaları ertelenen sanık hakkında, aynı maddenin birinci fıkrasındaki hak yoksunluklarına karar verilemeyeceğinin gözetilmemesi,
+
+Bozmayı gerektirmiş, sanık ...'nün temyiz itirazları bu nedenle yerinde görülmüş olduğundan, HÜKÜMLERİN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 09/03/2020 tarihinde oybirliğiyle karar verildi.
