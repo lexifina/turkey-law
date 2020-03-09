@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2018/2585 E. , 2020/1143 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+Bakırköy 8. Ağır Ceza Mahkemesinin 15/12/2016 tarih, 2016/212 esas 2016/376 karar sayılı ilamı ile nitelikli yağma suçundan verilen mahkumiyet hükmüne karşı, sanık savunmanının, CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; İstanbul Bölge Adliye Mahkemesi 14. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 02/02/2017 tarihli, 2017/96 esas, 2017/135 karar sayılı "İstinaf başvurusunun esastan reddi'' kararına karşı, sanık savunmanı tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde ileri sürülen hukuka aykırılıklar CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+İstanbul Bölge Adliye Mahkemesi 14. Ceza Dairesinin başkan ve üyelerinin isim ve soyisimleri karar başlığında gösterilmeyerek CMK'nin 232. maddesinin 2. fıkrasının (b) bendine aykırı davranılması kanuna aykırı ise de, bu hususun yerinde eklenerek giderilmesi olanaklı görüldüğünden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf başvurusunun esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... savunmanının, temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, eleştiri dışında İstanbul Bölge Adliye Mahkemesi 14. Ceza Dairesi'nin 02/02/2017 tarihli, 2017/96 esas, 2017/135 karar sayılı mahkumiyet hükmünün tebliğnameye uygun olarak ONANMASINA, CMK‘nin 7165 sayılı Kanun ile değişik 304.maddesi gereğince, dosyanın Bakırköy 8. Ağır Ceza Mahkemesine; kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 14.Ceza Dairesine gönderilmesine, 09.03.2020 tarihinde oy birliğiyle karar verildi.
