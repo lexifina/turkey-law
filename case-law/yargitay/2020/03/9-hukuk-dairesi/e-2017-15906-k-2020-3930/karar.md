@@ -1,0 +1,15 @@
+9. Hukuk Dairesi 2017/15906 E. , 2020/3930 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalılar vekilleri tarafından istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+YARGITAY KARARI
+
+1- Dosyadaki bilgi ve belgelere, delillerin taktirinde bir isabetsizlik görülmemesine göre davalılar vekillerinin aşağıdaki bendin dışındaki temyiz itirazları yerinde görülmemiştir.
+2- Somut uyuşmazlıkta; davacı tarafından açılan dava, belirsiz alacak davası türlerinden kısmi eda, külli tespit davası niteliğinde olduğundan ve davacı dava açmadan önce davalı işvereni temerrüde düşürmediğinden, kıdem tazminatı dışındaki ihbar tazminatı, yıllık izin, ulusal bayram ve genel tatil alacağı ve fazla mesai ücreti alacaklarının arttırılan miktarlarına artırım tarihinden itibaren faiz yürütülmesi gerekirken, bu alacakların tamamına dava tarihinden itibaren faiz yürütülmesi, hatalı olup bozma sebebi ise de, bu yanlışlıkların giderilmesi yeniden yargılamayı gerektirmediğinden hükmün 6100 sayılı HMK'nun geçici 3/2. maddesi yollaması ile 1086 sayılı HUMK.nun 438/7. maddesi uyarınca düzeltilerek onanmasına karar verilmiştir.
+SONUÇ:
+Hüküm fıkrasının 1 numaralı bendinin ihbar tazminatı, yıllık izin, ulusal bayram ve genel tatil alacağı ve fazla mesai ücretine dair paragraflarının çıkartılarak yerlerine;
+“2.299,61 TL net ihbar tazminatının; 500,00 TL'sinin dava tarihi olan 17/02/2015 tarihinden itibaren bakiye 1.799,61 TL ’sinin talep artırım tarihi olan 03/03/2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili ile davacıya ÖDENMESİNE,
+6.503,51 TL net yıllık ücretli izin alacağının; 250,00 TL'sinin dava tarihi olan 17/02/2015 tarihinden itibaren bakiye 6.253,51 TL ’sinin talep artırım tarihi olan 03/03/2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili ile davacıya ÖDENMESİNE, 995,36 TL Net ulusal bayram ve genel tatil alacağının; 250,00 TL'sinin dava tarihi olan 17/02/2015 tarihinden itibaren, bakiye 745,36 TL ’sinin talep artırım tarihi olan 03/03/2016 tarihinden itibaren işleyecek yasal faizi aşmamak üzere mevduata uygulanan en yüksek faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili ile davacıya ÖDENMESİNE,
+2.465,36 TL. net fazla mesai alacağının; 250,00 TL'sinin dava tarihi olan 17/02/2015 tarihinden itibaren bakiye 2.215,36 TL ’sinin talep artırım tarihi olan 03/03/2016 tarihinden itibaren işleyecek yasal faizi aşmamak üzere mevduata uygulanan en yüksek faiz ile birlikte davalılardan müştereken ve müteselsilen tahsili ile davacıya ÖDENMESİNE, ” bentlerinin yazılmasına, hükmün bu şekilde DÜZELTİLEREK ONANMASINA, Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 28.09.2018 tarih ve 2018/2 E. 2018/8 K. sayılı İBK. uyarınca onama harcı alınmasına yer olmadığına, nisbi temyiz harcının istek halinde ilgiliye iadesine, 09.03.2020 tarihinde oybirliği ile karar verildi.
