@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2015/6543 E. , 2020/9991 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İhaleye fesat karıştırma
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+CMK'nın 260/1. maddesine göre ihaleye fesat karıştırma suçundan katılan sıfatını alabilecek surette zarar görmüş olan Hazinenin kanun yoluna başvurma hakkının bulunması ve hükümlerin vekili tarafından temyiz edilmesi karşısında, 3628 sayılı Yasanın 18. maddesinin verdiği yetkiye dayanılarak CMK'nın 237/2. maddesi hükmü uyarınca katılma talebinin KABULÜNE, incelemenin katılan ... diğer katılan vekilleri ile O yer Cumhuriyet savcısının ihaleye fesat karıştırma suçundan kurulan beraat hükümlerine yönelik temyiz itirazlarıyla sınırlı yapılmasına karar verildikten sonra gereği düşünüldü:
+Dava konusu ihale nedeniyle ilgili kamu kurumu veya kuruluşu açısından bir zarar meydana gelmediği nazara alındığında; sanıklara isnat edilen suçun 5237 sayılı TCK'nın 6459 sayılı Yasanın 12. maddesiyle değişik 235/3-b maddesi kapsamında düzenlenen ihaleye fesat karıştırma suçunu oluşturabileceği, bu suçun söz konusu maddede öngörülen cezasının üst sınırı itibarıyla aynı Kanunun 66/1-e ve 67/4. maddelerinde belirtilen 8 yıllık asli ve 12 yıllık ilaveli dava zamanaşımı sürelerine tabi olduğu, 08/11/2006 olan suç tarihi ile inceleme günü arasında ilaveli dava zamanaşımı süresinin gerçekleştiği anlaşıldığından hükümlerin 5237 sayılı TCK'nın 7/2 ve 5320 sayılı Kanunun 8/1. maddeleri de gözetilmek suretiyle CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK'nın 223/8. maddeleri gereğince sanıklar hakkında açılan kamu davalarının zamanaşımı nedeniyle ayrı ayrı DÜŞMESİNE 10/03/2020 tarihinde oy birliğiyle karar verildi.
