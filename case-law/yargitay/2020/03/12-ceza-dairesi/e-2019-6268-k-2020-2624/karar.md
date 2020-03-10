@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2019/6268 E. , 2020/2624 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Taksirle yaralama
+Hüküm :CMK'nın 223/2-b. maddesi gereğince beraat
+
+Taksirle yaralama suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Dosya içeriğine göre, sürücü belgesiz katılanın idaresindeki motosikleti ile gündüz vakti saat 20.20 sıralarında meskun mahal içinde çift yönlü virajlı karayolunda seyir halindeyken şerit ihlali yaparak karşı istikametten gelen sanığın idaresindeki beton mikserinin sol ön kısmına çarpması neticesinde hayat fonksiyonlarına ağır (5) derecede etkili kemik kırığı oluşacak şekilde yaralanmasıyla sonuçlanan olayda,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin, kaza tespit tutanağının hatalı olduğuna, sanığın olay yerini değiştirmeye çalıştığına, katılanın aracının sanık tarafından kendi şeridine taşındığına, sanığın kaza tespit tutanağının hatalı tutulmasına yol açarak kendi kusurunu örtmeye çalıştığına ilişkin temyiz itirazlarının reddine, ancak;
+Olayda kusuru bulunmayan sanık hakkında CMK'nın 223/2-c maddesi uyarınca beraat kararı verilmesi gerekirken, yüklenen suçun sanık tarafından işlenmediği gerekçe gösterilerek CMK'nın 223/2-b maddesi uyarınca beraat kararı verilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının (1.) paragrafında yer alan "yüklenen suçun sanık tarafından işlenmediğinin sabit olması nedeniyle sanığın CMK'nın 223/2-b maddesi gereğince BERAATİNE" ibaresinin kaldırılarak, yerine "Sanığın taksire dayalı kusurunun bulunmaması nedeniyle CMK'nın 223/2-c maddesi gereğince BERAATİNE" ibaresinin eklenmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 10.03.2020 tarihinde oybirliğiyle karar verildi.
