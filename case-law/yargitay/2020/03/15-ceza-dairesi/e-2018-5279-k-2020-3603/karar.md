@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2018/5279 E. , 2020/3603 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanıklar hakkında ayr ayrı; TCK’nın 157/1, 62/1, 52/2-4, 53. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanıkların mahkumiyetine ilişkin hükümler, sanık ...’ın müdafii ve sanık ... tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Katılan ...'ın kavak alım satım işi yaptığı, olay tarihinde internet ortamında kavak alım satımı işi yapımına ilişkin bir ilan görmesi üzerine ilanda belirtilen numarayı aradığı şahsın Uşak ilinde tanıdığı bir şahısta kavak olduğunu belirtmesi üzerine katılanların birlikte Uşak iline gelip sanıklardan ... ile görüştükleri, sanığın kendisini ... olarak tanıtarak Sivaslı ilçesinde bulunan başkasına ait bir kavak tarlasını katılanlara gösterip, kavakların alımı konusunda 30.000 TL karşılığında anlaştıkları, parayı da aldığı, daha sonra kendilerine gösterilen kavaklık alanına giden katılanların burada tarlanın sahibi olan ... olduğunu öğrendikleri, sanıkların bu şekilde fikir ve eylem birliği içerisinde katılanları dolandırdıkları iddia ve kabul olunan olayda;
+Sanıkların savunmaları, katılanların beyanları, teşhis tutanakları ile sanıkların eylemlerinin uzlaştırma kapsamında kalması nedeniyle usulüne uygun olarak yapılan uzlaştırma işleminde; uzlaştırmanın gerçekleşmediğine dair rapor da göz önünde bulundurularak dosya kapsamına göre; sanıkların hileli hareketlerle haksız menfaat elde ettiği anlaşıldığından dolandırıcılık suçunun oluştuğuna yönelik kabul ve uygulamada bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ...'ün, atılı suçu işlemediğine, sübutun bulunmadığına, kararın hukuka aykırı olduğuna, sanık ... müdafinin, eksik araştırma ile karar verildiğine, sanığın mahkumiyetine yeterli delilin elde edilmediğine, lehe hükümlerin uygulanmadığına dair temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 10/03/2020 tarihinde oybirliğiyle karar verildi.
