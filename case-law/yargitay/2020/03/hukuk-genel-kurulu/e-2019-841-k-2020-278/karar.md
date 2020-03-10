@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2019/841 E. , 2020/278 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki “istihkak” davasından dolayı, bozma kararı üzerine direnme yoluyla İstanbul 11. İcra (Hukuk) Mahkemesinden verilen 07.02.2013 tarihli ve 2012/1259 E., 2013/75 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 25.06.2019 tarihli ve 2017/17-1504 E., 2019/791 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davalı alacaklı Tarkan Ersin vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulunun bozma kararında yer alan açıklamalara göre 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 450,00TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine; Harçlar Kanunu uyarınca eksik yatırılan 20,80TL harcın karar düzeltme talep edenden alınmasına, 10.03.2020 tarihinde oy birliği ile kesin olarak karar verildi.
