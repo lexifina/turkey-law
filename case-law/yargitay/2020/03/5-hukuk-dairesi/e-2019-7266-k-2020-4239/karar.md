@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2019/7266 E. , 2020/4239 K.
+
+"İçtihat Metni"MAHKEMESİ:... Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 14. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte ... 2. Asliye Hukuk Mahkemesinin 2017/107 Esas - 2017/419 Karar sayılı kararının Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R –
+... Bölge Adliye Mahkemesi 14. Hukuk Dairesinin 2018/3170 E. -2019/690 K. sayılı hükmü davalılardan ... vekili Av. ... tarafından temyiz edilmiş ise de; harç alınıp alınmadığı dosya kapsamından anlaşılamamaktadır.Temyiz harcı alınmış ise, buna ait belgenin dosyasına konulması, harç alınmamış ise HMK'nun 366. maddesi yollaması ile 344. maddesi gereğince temyiz harcının yatırılması için adı geçen vekile muhtıra tebliğ edilip harcın yatırılmaması durumunda 344. maddesi uyarınca işlem yapıldıktan sonra,Birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 10/03/2020 gününde oybirliğiyle karar verildi.
