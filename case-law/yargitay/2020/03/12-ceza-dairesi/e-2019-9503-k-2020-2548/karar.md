@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2019/9503 E. , 2020/2548 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3, 2, 53/1-a-b-c-d-e. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın sadece alkollü olmanın suçun oluşması için yeterli olmadığına ilişkin temyiz itirazlarının reddine, ancak;
+Kasıtlı suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1. maddesinde yer alan ölçütlerden olan failin kastı, suçun işleniş biçimi ile meydana gelen tehlikenin ağırlığı nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken; idaresindeki araçla seyir halinde iken, trafik ekiplerinin yaptığı kontrol ile 2.71 promil alkollü olduğu tespit edilen sanık hakkında kastının yoğunluğu ve meydana gelen tehlikenin ağırlığı gözetilerek, temel cezanın alt sınırdan uzaklaşılarak belirlenmesi isabetli olmakla birlikte, hak ve nesafete uygun bir cezaya hükmolunması gerekirken, benzer olaylar ile karşılaştırıldığında eylem ile ceza arasındaki dengeyi bozacak, adalet ve hakkaniyete uygun düşmeyecek biçimde yetersiz gerekçe ile alt sınırdan çok fazla uzaklaşılarak, teşdidin derecesinde yanılgıya düşülmek suretiyle sanık hakkında fazla ceza tayini,
+Kabule göre de;
+1-Duruşmayı takip eden ve sabıkası olmayan sanık hakkında "kişilik özellikleri göz önünde bulundurularak yeniden suç işlemeyeceğine dair mahkememizde kanaat oluşmaması" şeklindeki dosya kapsamıyla uyuşmayan gerekçeyle CMK'nın 231. maddesinin, yine "olumsuz kişilik özellikleri itibariyle ve suçun işlenmesindeki özellikler" şeklindeki dosya kapsamıyla uyuşmayan yetersiz gerekçeyle de TCK'nın 50. ve 51.maddelerinin uygulanmasına yer olmadığına karar verilmesi,
+2-Sanık hakkında TCK’nın 53/1. maddesinin uygulanması sırasında T.C. Anayasa Mahkemesinin 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olan 2014/140 esas, 2015/85 karar sayılı iptal kararının gözetilmemesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 10/03/2020 tarihinde oybirliğiyle karar verildi.
