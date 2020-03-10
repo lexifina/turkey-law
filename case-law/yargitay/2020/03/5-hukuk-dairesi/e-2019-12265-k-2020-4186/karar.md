@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2019/12265 E. , 2020/4186 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R -
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, taraf vekillerince temyiz edilmiştir.Dosyadaki bilgi ve belgelere göre; bozma ilamına uyularak yapılan inceleme sonucunda davanın kabulüne karar verilmesinde bir isabetsizlik görülmemiştir.Ancak;84193/16 nolu parselasyon planı ile davacının dava konusu taşınmazdaki payının şuyulandığı ve tapuya tescili sağlanan 64786 ada 1 parseldeki payının iptali ile davalı idare adına tesciline karar verilmesi gerekirken, yazılı şekilde karar verilmesi,Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,Gerekçeli kararın hüküm fıkrasının 2. bendinin hükümden çıkartılmasına, yerine (Dava konusu Ankara ili, Yenimahalle ilçesi, Yakacık mahallesi, 64786 ada 1 parseldeki davacı payının iptali ile davalı idare adına tesciline,) cümlesinin yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 10/03/2020 gününde oybirliğiyle karar verildi.
