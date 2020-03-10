@@ -1,0 +1,14 @@
+14. Hukuk Dairesi 2019/2442 E. , 2020/2972 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 24.07.2015 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine bozma ilamına uyularak yapılan duruşma sonunda; davanın kabulüne dair verilen 05.03.2019 günlü hükmün Yargıtayca incelenmesi davalılar ... vekili, ... vekili ve ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, ortaklığın giderilmesi istemine ilişkindir.
+Davacı vekili, ... Mahallesi, 10186 ada 3 parsel parsel sayılı taşınmazlardaki ortaklığın satış yoluyla giderilmesini talep ve dava etmiştir.
+Mahkemece davanın kabulüne dair verilen kararın davalı ... vekili tarafından temyiz edilmesi üzerine Dairemizin 27.03.2018 tarih, 2017/6200 Esas, 2018/2391 Karar sayılı ilamı ile '' .. dosya arasına alınmış 05.12.2017 tarihli tapu kaydına göre, ...'nin taşınmazdaki payını 04.12.2017 tarihinde dava dışı ...'ne sattığı anlaşıldığından; taşınmazda pay satın alan, anılan şirketin davaya dahil edilerek, adresine 7201 sayılı Tebligat Kanunu ve Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun olarak dava dilekçesi ve duruşma günü tebliğ edilip, savunma ve delilleri toplandıktan sonra işin esası hakkında bir karar verilmesi gerekir... '' gerekçesiyle hükmün bozulmasına karar verilmiştir.
+Mahkemece bozma ilamına uyularak davanın kabulüne karar verilmiştir.
+Hükmü, davalılar ... vekili, ... vekili ile davalı ... temyiz etmişlerdir.
+1-Yapılan yargılamaya, toplanan delillere, dosya kapsamına göre davalı ... vekili ile...tüm, davalı ... vekilinin aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddine,
+2-Davalı ... vekilinin vekalet ücreti bakımından temyiz itirazına gelince; davalı ... kendisini vekille temsil ettirdiğinden, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre maktu vekalet ücretine hükmedilmesi gerekirken, vekalet ücretine hükmedilmemiş olması doğru değil ise de, bu husus kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden HMK'nun 370/II. maddesi gereğince hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hüküm sonucuna 11. bent olarak ''Davalı ... kendisini bir vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 2.268,00TL maktu vekalet ücretinin paydaşlardan payları oranında alınarak davalı ...'e verilmesine'' cümlesinin eklenmesi suretiyle düzeltilmesine, hükmün DEĞİŞTİRİLMİŞ VE DÜZELTİLMİŞ BU ŞEKLİYLE ONANMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 10.03.2020 tarihinde oy birliğiyle karar verildi.
