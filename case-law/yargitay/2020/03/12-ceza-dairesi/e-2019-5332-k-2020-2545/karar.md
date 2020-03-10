@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2019/5332 E. , 2020/2545 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 50/1-a, 52/2, 4. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın idaresindeki araçla gece vakti aydınlatmanın olduğu yerleşim yeri tek yönlü iki şeritli yolda seyir halinde iken sağdaki kaldırımdan kaplamaya inerek karşıya geçmeye çalışan ölene çarptığı olayda, kaldırımdaki çocukları görmesine rağmen tehlike ihtimaline karşı güvenle durabilecek şekilde önlem almayıp aracın hızını azaltmadığından alt düzeyde tali kusurlu olan sanığın mahkumiyetine ilişkin yerel mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafinin sanığın kusurunun olmadığı, olaydan sonra sanığın öleni hemen hastaneye götürdüğü, daha sonra da ölenin ailesiyle görüşüp zarar gideriminde bulunduğu, bu hususun müştekiden sorulması gerektiği, cezanın ertelenmesi gerektiğine ilişkin ve sair temyiz itirazlarının reddine, ancak;
+1-Yargıtay Ceza Genel Kurulunun 07.07.2009 tarih ve 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (f) bendinde yer alan ''failin kasta dayalı kusurunun ağırlığı'' gerekçesine dayanılamayacağının gözetilmemesi,
+2-Sanık hakkında hükmedilen uzun süreli hapis cezasının adli para cezasına çevrilmesine karar verilirken uygulanan Kanun maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden sanığa verilen temel cezanın belirlenmesinde gösterilen diğer gerekçeler yasal ve yeterli olduğundan, hükmün 1. fıkrasında yer alan “kastın yoğunluğu” ibarelerinin hükümden çıkartılması; yine hükmün 3. fıkrasındaki "TCK'nın 50/1-a" ibaresinden önce gelmek üzere "TCK'nın 50/4. maddesi yollamasıyla" ibaresi eklenmek suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 10/03/2020 tarihinde oybirliğiyle karar verildi.
