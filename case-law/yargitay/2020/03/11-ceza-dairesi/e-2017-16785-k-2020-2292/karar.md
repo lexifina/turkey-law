@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/16785 E. , 2020/2292 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanığın kullandığı otomobile takılı plakanın gerçek başka bir otomobile ait gerçek plaka olduğunun anlaşılması karşısında; suç tarihi itibariyle Karayolları Trafik Kanunu'nun 03.10.2016 tarih, 676 sayılı KHK ile değiştirilen 23. maddesinin son fıkrasındaki “başka bir araca tescilli veya sahte plakayı takan veya kullananlar TCK’nin 204. maddesine göre cezalandırılır” hükmünün yürürlüğe girmediği, sanığın eyleminin suç tarihi itibarıyla yürürlükte bulunan 2918 sayılı Karayolları Trafik Kanunu'nun 21. maddesine uygun bulunduğu gözetilmeden, unsurları bulunmayan sahtecilik suçundan mahkumiyetine hükmolunması,
+Yasaya aykırı, sanık müdafinin temyiz talepleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak sanık lehine bulunan ve eylemine uyan 2918 sayılı Karayolları Trafik Kanunu'nun 21. maddesinde öngörülen idari para cezasının miktarına göre 5326 sayılı Kabahatler Kanunu'nun 20/2-c maddesinde yazılı soruşturma zamanaşımının eylemin gerçekleştiği 12.08.2013 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşıldığından ve yeniden yargılama yapılmasını gerektirmeyen bu hususta CMUK'nin 322 ve Kabahatler Kanunu’nun 24. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün bulunduğundan Kabahatler Kanunu’nun 20/1. maddesi uyarınca sanık hakkında İDARİ PARA CEZASI VERİLMESİNE YER OLMADIĞINA, 10.03.2020 tarihinde oy birliğiyle karar verildi.
