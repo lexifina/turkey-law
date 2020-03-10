@@ -1,0 +1,15 @@
+17. Ceza Dairesi 2020/6999 E. , 2020/3649 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Konut dokunulmazlığının ihlali, kasten yaralama
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanıklar hakkında konut dokunulmazlığının ihlali ve kasten yaralama suçlarından verilen hükümler temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+A-Sanık ... hakkında kasten yaralama suçundan verilen hükmün temyiz incelemesi neticesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...’in temyiz nedeni yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+B-Sanıklar ... ve ... hakkında konut dokunulmazlığının ihlali suçundan verilen hükümlerin temyiz incelemesi neticesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-Sanıklar hakkında TCK’nın 58. maddesi uygulamasına esas alınan 6352 sayılı kanunun geçici 1. maddesinin 1. fıkrasına göre verilen kovuşturmanın ertelenmesine ilişkin kararların anılan maddenin 4. fıkrası ile CMK'nın 223. maddesinin 8. fıkrası 2. cümlesi hükmü karşısında durma kararı niteliğinde olup CMK'nın 223/1. maddesinde sayılan hüküm niteliğindeki kararlardan olmadığından; tekerrür uygulamasına esas alınamayacağının gözetilmemesi,
+2- T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... ile sanık ... ... müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından her iki sanık hakkında TCK’nın 58. maddesinin uygulanmasına ilişkin bölümlerin çıkarılması ve hüküm fıkrasından TCK'nın 53. maddesinin uygulanmasına ilişkin bölümlerin çıkarılarak yerine "T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının uygulanmasına" cümlesinin eklenmesi suretiyle diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 10.03.2020 tarihinde oy birliğiyle karar verildi.
