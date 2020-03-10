@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2019/10567 E. , 2020/4259 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 28/05/2019 gün ve 2018/13445 Esas – 2019/10757 Karar sayılı ilama karşı taraf vekillerince verilen dilekçeler ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü.
+K A R A R –
+Davacılar vekilince süresinde verilmiş olan 18.08.2016 havale tarihli temyize cevap dilekcesinde, temyiz talebinde bulunmuş olduğu anlaşıldığından, dilekçesi temyiz defterine kaydedilmiş ise Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 25.01.1985 gün ve 1984/5 Esas 1985/1 Karar sayılı kararı uyarınca temyiz harcının hesaplanarak temyiz edenden istenip istenmediği araştırılarak harç istenmiş ve yatırılmış ise makbuzunun, istenmesine rağmen harç yatırılmamış ise, bu konuda mahkeme kalemince tanzim edilen belge varsa, bu belge dosya içine konulduktan,Mahkeme kalemince belge tanzim edilmemiş ise HUMK. nun 2494 sayılı Kanunla değişik 434/3 maddesi uyarınca temyiz harcının süresinde yatırılması için muhtıra tebliğ edilip, harcın yatırılmaması durumunda 434/son maddesi uyarınca işlem yapıldıktan,Sonra, birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 10/03/2020 gününde oybirliğiyle karar verildi.
