@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2020/122 E. , 2020/1217 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Asıl ve birleşen davalarda davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 02/06/2011, 07/07/2011 ve 04/02/2019 günlerinde verilen dilekçeler ile taksirle ölüme neden olma nedeniyle (asıl davada maddi ve manevi tazminat, birleşen davalarda maddi tazminat) maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl davanın maddi tazminat yönünden kabulüne, manevi tazminat yönünden kısmen kabulüne, birleşen davaların kabulüne dair verilen 17/09/2019 günlü kararın Yargıtayca incelenmesi taraflar vekillerince süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının davacılara yükletilmesine, peşin alınan harcın bundan mahusuna 10/03/2020 gününde oy birliğiyle karar verildi.
