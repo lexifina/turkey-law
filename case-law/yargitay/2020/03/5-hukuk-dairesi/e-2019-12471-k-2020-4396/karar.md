@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2019/12471 E. , 2020/4396 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R –
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak terkini istemine ilişkindir.Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, taraf vekillerince temyiz edilmiştir.Davalı vekilinin tüm, davacı idare vekilinin aşağıdaki bent kapsamı dışında kalan sair temyiz itirazları bozma ile kesinleşen yönlere ilişkin olduğundan yerinde değildir.Şöyle ki;Bozma öncesi hükme esas bilirkişi raporunda %5 oranında kapitalizasyon faizi uygulanmak suretiyle bedel belirlendiği ve bu hususta bozma yapılmadığı halde, davacı idarenin usuli kazanılmış hakkı gözetilmeksizin kapitalizasyon faiz oranını %4 uygulayan rapora göre karar verilmesi,
+Doğru görülmemiştir.Davacı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, aşağıda yazılı kalan harcın istenildiğinde davalıya iadesine ve peşin alınan temyize başvurma harcının Hazineye irad kaydedilmesine, 11/03/2020 gününde oybirliğiyle karar verildi.
