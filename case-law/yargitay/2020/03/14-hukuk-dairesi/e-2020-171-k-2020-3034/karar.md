@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2020/171 E. , 2020/3034 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine bozma öncesi 11/08/2008 gününde verilen dilekçe ile asıl dava müdahalenin önlenmesi ve kal, birleştirilen davalarda sözleşmenin geçersizliğinin tespiti veya feshi ile müdahalenin önlenmesi ve kal'i talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 17/09/2019 günlü ek kararın Yargıtayca incelenmesi asıl dava davacısı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün evrak incelenerek gereği düşünüldü:
+KARAR
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, temyiz olunan kararda yazılı gerekçelere ve özellikle 6100 sayılı HMK'nın hükmün tavzihi başlıklı 305/2 maddesinde "(2) Hüküm fıkrasında taraflara tanınan haklar ve yüklenen borçlar, tavzih yolu ile sınırlandırılamaz, genişletilemez ve değiştirilemez." hükmü dikkate alındığında, davacı vekilinin vekalet ücreti ile ilgili talebinin tavzih yolu ile değiştirilemeyeceğinin anlaşılmasına göre yerinde olmayan temyiz itirazlarının reddiyle 17.09.2019 tarihli ek kararın ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 11.03.2020 tarihinde oy birliği ile karar verildi.
