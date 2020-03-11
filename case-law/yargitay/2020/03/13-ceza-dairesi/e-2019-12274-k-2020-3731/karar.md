@@ -1,0 +1,10 @@
+13. Ceza Dairesi 2019/12274 E. , 2020/3731 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, orman emvalini kaçak kesme ve nakil
+HÜKÜMLER : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Suç tarihinin 26.02.2015 tarihinden yaklaşık 1 hafta 10 gün önce olduğu halde gerekçeli kararda ihbar tarihinin yazılması mahallinde düzeltilir bir yazım hatası olarak kabul edilmiştir.
+26.02.2015 tarihli olay yeri görgü tespit tutanağı ve 28.02.2015 tarihli tutanak içeriğinden, sanık ... isimli şahıs hakkında yapılan aramada "Evinin yan tarafında odun yığınlarının üst üste konulu olduğu, evin bir eklentisinde de küçük küçük kesilmiş vaziyette odunların olduğunun" belirtildiği, tutanak içeriğinden anlaşıldığı üzere kapalı alanda ev içerisinde suça konu emvallerin ele geçirilmediği, ele geçen emvallerin açık alanda ele geçirildiği, yine bu durumun dosya kapsamındaki arama sonucu el konulan orman emvallerini gösteren fotoğraflardan da anlaşıldığı, CMK 119/4. maddesinde kapalı yerde yapılan aramalar için o yer ihtiyar heyetinden ve komşularından iki kişinin bulundurulacağının belirtildiği, ancak dosya kapsamı incelendiğinde ele geçirilen emvallerin açık alanda ele geçirildiği, mahkemece tanık olarak dinlenen ...'in aşamalarda değişmeyen beyanlarında şüpheli ...'in suça konu yerlerden ağaç kestiğini gördüğünü beyan ettiği, sanığın ağaç kestiğini iddia ettiği yerlerden ağaç kesilip kesilmediğine ilişkin Orman İşletme Müdürlüğü ekiplerince şüphelinin tapulu arazisine gidildiği, fakat el konulan emvale dayanak olabilecek düzeyde bir bulguya rastlanılamadığının tespit edildiği halde, sanığın TCK’nın 141/1. ve 6831 sayılı Kanunun 91/1. maddelerinden mahkumiyeti yerine yazılı şekilde beraat hükmü kurulması,
+Bozmayı gerektirmiş, o yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 11.03.2020 gününde oybirliğiyle karar verildi.
