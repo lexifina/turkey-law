@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/16804 E. , 2020/1225 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... Köyü/Mahallesi çalışma alanında bulunan 103 ada 35 parsel sayılı 5359 metrekare, 105 ada 10 parsel sayılı 21.142 metrekare, 105 ada 14 parsel sayılı 26535 metrekare, 108 ada 53 parsel sayılı 4568 metrekare, 109 ada 29 parsel sayılı 5922 metrekare, 109 ada 36 parsel sayılı 14788 metrekare, 112 ada 15 parsel sayılı 1075 metrekare, 112 ada 22 parsel sayılı 615 metrekare, 119 ada 29 parsel sayılı 12582 metrekare ve 123 ada 2 parsel sayılı 907 metrekare yüzölçümündeki taşınmazlar, kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına, 107 ada 15 parsel sayılı 11787 metrekare yüzölçümündeki taşınmaz ise kazandırıcı zamanaşımı zilyetliği nedeniyle ... ve Mehmet Salman adına tespit ve tescil edilmiştir. Davacı Hazine, çekişmeli taşınmazların devletin hüküm ve tasarrufu altındaki yerlerden olduğunu ileri sürerek, tapu iptali ve adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 11.03.2020 gününde oybirliği ile karar verildi.
