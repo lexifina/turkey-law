@@ -1,0 +1,23 @@
+14. Hukuk Dairesi 2019/3031 E. , 2020/3041 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 07.10.2010 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 13.02.2014 günlü hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, ortaklığın giderilmesi isteğine ilişkindir.
+Davacılar vekili; dava konusu 4632 parsel sayılı taşınmaz üzerindeki ortaklığın satış suretiyle giderilmesini talep etmiştir.
+Davalı ... vekili, dava konusu taşınmazın sırt sırta iki bina şeklinde olduğunu, bu binaların fiilen taksim edildiğini, maliklerin binalara yapmış oldukların katkıların tespit edilmesini, davanın reddini savunmuştur.
+Diğer davalılar, davaya cevap vermemiştir.
+Mahkemece, dava konusu 4632 parsel sayılı taşınmaz üzerindeki ortaklığın satış suretiyle giderilmesine karar verilmiştir.
+Hükmü, davalı ... vekili temyiz etmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları, paylı mülkiyet veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan, iki taraflı, tarafları için benzer sonuçlar doğuran davalardır.
+Paydaşlığın giderilmesi davasını paydaşlardan biri veya bir kaçı diğer paydaşlara karşı açar. HMK’nin 27. maddesi hükmü uyarınca davada bütün paydaşların yer alması zorunludur. Paydaşlardan veya ortaklardan birisinin ölmesi halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Mahkemece paydaşlığın satış suretiyle giderilmesine karar verilmesi halinde satışın nasıl yapılacağının ve satış bedelinin ne şekilde dağıtılacağının hüküm sonucunda gösterilmesi gerekir.
+Satışına karar verilen taşınmaz;
+a)Paylı mülkiyet hükümlerine konu ise satış bedelinin paydaşların tapudaki payları oranında,
+b)Elbirliği mülkiyeti hükümlerine tabi olması halinde satış bedelinin mirasçılık belgesindeki paylar oranında,
+c)Hem paylı, hem de elbirliği mülkiyeti halinin bir arada bulunması halinde ise satış bedelinin tapudaki ve mirasçılık belgesindeki paylar nazara alınarak dağıtılmasına karar verilmesi gerekir.
+Muhdesata isabet eden kısım muhdesat sahibi paydaşa, geri kalan bedel ise payları oranında paydaşlara (ortaklara) dağıtılır.
+492 sayılı Harçlar Kanununun eki Tarifenin "Karar ve İlam Harcı" başlığı altında düzenlenen 1. maddesinin (c) fıkrası uyarınca bir gayrimenkulün hissedarlar arasında satış suretiyle şuyuun izalesine dair hükümlerde gayrimenkulün satış bedeli üzerinden binde 11,38 oranında, menkul niteliğindeki mallar üzerindeki paydaşlığın satış suretiyle giderilmesine karar verilmesi halinde ise 2. maddesinin (a) fıkrası hükmü uyarınca maktu harç ile yetinilmesi gerekir.
+Somut olaya gelince; dava konusu 4632 parsel sayılı taşınmaz üzerindeki 27 ve 30 No'lu yapılarla ilgili muhdesat oranları belirlenerek hükümde bu muhdesatlara isabet eden kısımların muhdesat sahibi paydaşlara dağıtılmasına karar verilmiştir. Bu muhdesatlar satış bedelinden çıkartıldıktan sonra geri kalan bedelin nasıl paylaştırılacağından ise hiç bahsedilmemiştir. Mahkemece, satış bedelinden muhdesat oranları çıkartıldıktan sonra geri kalan bedelin tapu kaydı ve mirasçılık belgesindeki payları oranında paydaşlara dağıtılmasına karar verilmesi gerekirken hiç bahsedilmemesi ve davaya konu taşınmaz bakımından satış bedeli üzerinden hüküm tarihi itibariyle binde 11,38 oranında harç alınmasına karar verilmesi gerekirken, "Binde 9,9 oranında harç alınmasına" karar verilmesi doğru görülmemiş ise de bu hususlar hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden HUMK'nun 438/7. maddesi gereğince hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile; hüküm sonucunun 3 numaralı bendin sonuna yeni bir paragraf eklenerek "Taşınmazın satış bedelinden kalan %56,25 oranının ise tapu kaydındaki ve mirasçılık belgesindeki payları oranında taraflara ödenmesine," ibaresinin yazılmasına, hüküm sonucunun harç ile ilgili 4 numaralı bendinde yer alan "Binde 9,9" ibaresinin hükümden çıkartılarak, yerine "Binde 11,38" ibaresinin eklenmesine, hükmün DÜZELTİLMİŞ ve DEĞİŞTİRİLMİŞ bu şekli ile ONANMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 11.03.2020 tarihinde oy birliği ile karar verildi.
