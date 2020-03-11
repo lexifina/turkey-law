@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2020/1073 E. , 2020/3819 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık ve konut dokunulmazlığının ihlali suçlarından verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+Sanık hakkında konut dokunulmazlığının ihlali suçundan kurulan hükümde TCK'nun 119/1-c maddesinin uygulanmaması, aleyhe temyiz olmadığından; sanık hakkında tekerrüre esas alınan ilamda mahkumiyetine konu suçun 5237 sayılı TCK'nun 106/1-1 cümlesinde yazılı tehdit suçuna ait olduğu ve CMK'nun 253. maddesinde 6763 sayılı Kanun ile yapılan değişiklik sonrası uzlaşma kapsamına alındığının anlaşılması karşısında; tekerrüre esas alınan bu ilam sebebi ile uyarlama yargılaması yapılarak sonucuna göre, sanık hakkında tekerrür hükümlerinin uygulanmasının infaz aşamasında gözetilmesi mümkün görüldüğünden bozma sebebi yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve Yasa'ya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+Sanık hakkında 2. defa tekerrür hükümlerinin uygulanması için her iki suçun da suç tarihlerinin 08/07/2005'ten sonra olması gerektiği, sanık hakkında daha önceden tekerrür hükümlerinin uygulanmasına esas teşkil eden Diyarbakır 3. Ağır Ceza Mahkemesinin 19/10/1987 tarih, 1987/111 Esas ve 1987/1194 Karar sayılı ilamındaki suç tarihinin 15/05/1987 olması sebebiyle ikinci kez mükerrir hükümlerinin uygulanamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...’in temyiz nedenleri bu bakımdan yerinde görüldüğünden, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8/1. maddesi göndermesiyle 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fırkasından TCK’nun 58. maddesinin uygulanmasına ilişkin bölümden “Sanığın 2. kez mükerrir sayılmasına” ilişkin kısım çıkarılmak suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 11.03.2020 tarihinde oy birliğiyle karar verildi.
