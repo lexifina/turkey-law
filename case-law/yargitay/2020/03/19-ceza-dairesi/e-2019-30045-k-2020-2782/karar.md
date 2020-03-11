@@ -1,0 +1,18 @@
+19. Ceza Dairesi 2019/30045 E. , 2020/2782 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul(Kapatılan) 3.Fikrî ve Sınaî Haklar Ceza Mahkemesi
+SUÇ : 5846 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanığın yetkisi olduğu “Ring Reklamcılık A.Ş.” isimli iş yerinde bulunan bilgisayarlarda yapılan yapılan denetimde, katılan şirketin hak sahibi olduğu 2 adet bilgisayar yazılımın lisanssız olarak ele geçtiğinden bahisle açılan kamu davasının yargılaması sonucunda sanığın 5846 sayılı Kanun'un 71/1. maddesi gereğince mahkumiyetine karar verilmiş ise de;
+Bilgisayar ve bilgisayar kütüklerinde yapılacak aramaları düzenleyen ve tespit işleminin yapıldığı tarihte yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanunu'nun 134. maddesinde;
+(1)Bir suç dolayısıyla yapılan soruşturmada, başka surette delil elde etme imkânının bulunmaması halinde, Cumhuriyet savcısının istemi üzerine şüphelinin kullandığı bilgisayar ve bilgisayar programları ile bilgisayar kütüklerinde arama yapılmasına, bilgisayar kayıtlarından kopya çıkarılmasına, bu kayıtların çözülerek metin hâline getirilmesine hâkim tarafından karar verilir.
+2)Bilgisayar, bilgisayar programları ve bilgisayar kütüklerine şifrenin çözülememesinden dolayı girilememesi veya gizlenmiş bilgilere ulaşılamaması halinde çözümün yapılabilmesi ve gerekli kopyaların alınabilmesi için, bu araç ve gereçlere elkonulabilir. Şifrenin çözümünün yapılması ve gerekli kopyaların alınması halinde, elkonulan cihazlar gecikme olmaksızın iade edilir.
+(3)Bilgisayar veya bilgisayar kütüklerine elkoyma işlemi sırasında, sistemdeki bütün verilerin yedeklemesi yapılır.
+(4)İstemesi halinde, bu yedekten bir kopya çıkarılarak şüpheliye veya vekiline verilir ve bu husus tutanağa geçirilerek imza altına alınır.
+(5)Bilgisayar veya bilgisayar kütüklerine elkoymaksızın da, sistemdeki verilerin tamamının veya bir kısmının kopyası alınabilir. Kopyası alınan veriler kâğıda yazdırılarak, bu husus tutanağa kaydedilir ve ilgililer tarafından imza altına alınır.” şeklindeki düzenleme uyarınca, bilgisayar ve harddisklerinde arama ve elkoyma işleminin yalnızca hakim kararı ile yapılabileceği açıktır.
+Bu açıklamalar ışığında; dava konusu somut olayda, İstanbul 14. Sulh Ceza Mahkemesi'nin 02.05.2013 tarih, 2013/327 D. İş sayılı kararında, CMK'nin 116. ve 119. maddeleri uyarınca sanığın yetkilisi olduğu iş yerinde arama yapılmasına karar verilmesine karşın, aynı işyerinde bulunan bilgisayarlar üzerinde arama yapılabilmesine olanak tanıyan CMK'nin 134. maddesine göre verilmiş bir arama kararı bulunmadığı anlaşılmakla, iş yerinde bulunan bilgisayarlar üzerinde yapılan arama sonucunda ele geçen lisanssız yazılımların hukuka aykırı delil niteliğinde olması nedeniyle hükme esas alınamayacağı ve atılı suçlamayı kabul etmeyen sanık hakkında hukuka aykırı şeklinde elde edilmiş bu delil dışında mahkumiyetine yeterli başkaca bir delil de bulunmadığı gözetilmeden, beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Kanuna aykırı ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca, tebliğnameye aykırı olarak, BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 11.03.2020 tarihinde oy birliğiyle karar verildi.
