@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/17293 E. , 2020/1187 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... Köyü çalışma alanında bulunan 117 ada 7 ve 118 ada 4 parsel sayılı sırasıyla 35.544,30 ve 1.293,29 metrekare yüzölçümündeki taşınmazlar, ayrı ayrı tapu kaydı, irsen intikal, taksim, satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit ve tescil edilmiştir. Davacılar ... ve arkadaşları, çekişmeli taşınmazların 1/2 payının müşterek muristen intikal ettiği ve mirasçılar arasında terekenin taksim edilmediği iddiasına dayanarak, tapu iptali ve adlarına tescili istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 117 ada 7 ve 118 ada 4 parsel sayılı taşınmazların tapu kaydının 144/720 oranında iptaline, muris Mehmet Sarıyıldız'ın İstanbul 12. Sulh Hukuk Mahkemesi'nin 2012/546-813 Esas, Karar sayılı veraset ilamı esas alınarak miras payları oranında davacılar ... ve arkadaşları adlarına tapuya tesciline, geriye kalan 576/720 payın tespit gibi davalı adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 11.03.2020 gününde oybirliği ile karar verildi.
