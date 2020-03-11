@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2019/12340 E. , 2020/4399 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti istemine ilişkindir.Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, davacı idare vekilince temyiz edilmiştir.Dosyadaki delil ve belgelere, hükmün bozmaya uygun olmasına göre davacı idare vekilinin sair temyiz itirazları yerinde değildir. Şöyle ki;
+28.04.2018 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7139 sayılı Yasanın 6. maddesi gereğince davacı idare harçtan muaf olup, aleyhine harca hükmedilmemesi gerektiğinden,Gerekçeli kararın hüküm fıkrasının harca ilişkin 8. bendinin çıkartılmasına, yerine (28.04.2018 tarihinde yayımlanarak yürürlüğe giren 7139 sayılı Yasanın 6. maddesi gereğince DSİ Genel Müdürlüğü harçtan muaf hale getirildiğinden harç alınmasına yer olmadığına, davacı tarafından yatırılan 35,90-TL harcın karar kesinleştiğinde ve talep halinde davacı tarafa iadesine,) cümlesinin yazılmasına, Hükmün böylece DÜZELTİLEREK ONANMASINA, 11/03/2020 gününde oybirliğiyle karar verildi.
