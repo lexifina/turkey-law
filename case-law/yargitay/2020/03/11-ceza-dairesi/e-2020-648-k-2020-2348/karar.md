@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2020/648 E. , 2020/2348 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, mühür bozma
+HÜKÜM : Mahkumiyet
+
+2797 sayılı Yargıtay Yasası'nın 6545 sayılı Yasa ile değişik 14. maddesindeki “Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır. Çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir” şeklindeki düzenleme ile bu hususu teyit eden tebliğname tarihinde uygulanacak olan 31.01.2019 tarih ve 30672 sayılı Resmi Gazete’de yayımlanarak 01.02.2019 tarihinde yürürlüğe giren Yargıtay Büyük Genel Kurulu'nun işbölümüne ilişkin 30.01.2019 tarih ve 2019/1 sayılı kararı ve tebliğnamenin 2019/1 sayılı iş bölümünün yürürlüğe girdiği 01.02.2019 tarihi ve sonrası olması halinde uygulanacak olan 5. maddede yer alan “Daha önce başka dairelerde görülmekte olup da dairesi değiştirilen dava dosyaları tekrar Yargıtay’a gelmesi halinde mevcut halleriyle ilgili daireye gönderilir ve bu dairece sonuçlandırılır.” şeklindeki düzenleme karşısında; tebliğname tarihine, mahkemenin hükmüne, temyizin kapsamına, işbölümüne ve Yargıtay Kanunu'nun 14. maddesine göre temyiz inceleme görevi Yüksek 2. Ceza Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmesine, 11.03.2020 tarihinde oy birliği ile karar verildi.
