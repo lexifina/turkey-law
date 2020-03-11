@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/13874 E. , 2020/2647 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK’nın 231/11. maddesi gereğince hükmün açıklanması ile; TCK’nın 179/3-2, 62/1, 50/3, 50/1-a, 52/2-4 . maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yargıtay Ceza Genel Kurulunun 13.03.2012 gün, 6-386; 30.11.2010 gün, 5-237; 29.05.2007 gün, 114-113; 26.05.2009 gün ve 50-130 sayılı ve benzer kararlarında vurgulandığı üzere; 2709 sayılı Türkiye Cumhuriyeti Anayasasının 40/2, 5271 sayılı CMK'nın 34/2, 231/3, 232/6. maddeleri gereğince, hüküm ve kararlarda, başvurulacak yasa yolu, süresi, başvuru yapılacak merci ile başvuru şeklinin anlaşılabilir nitelikte açıkça gösterilmesi zorunluluğuna rağmen, sanığın mahkumiyetine ilişkin hükme yönelik temyiz yoluna başvuru süresinin 1 hafta olduğu gözetilmeden, Mahkemece dosyanın esası hakkında karar verildikten sonra, hükmün yasa yolu kısmında temyiz yasa yoluna başvuru süresi 15 gün olarak belirtilerek yasa yolunun yanlış gösterilmesi suretiyle sanığın yanıltıldığının anlaşılması karşısında, sanık hakkında kurulan mahkumiyet hükmüne yönelik temyiz başvuru süresinin 15 gün olduğu kabul edilerek yapılan incelemede;
+Sanığın yokluğunda verilen hükmün sanığın kovuşturma aşamasında bildirdiği en son adresinde 14/06/2019 tarihinde usulüne uygun olarak tebliğ edildiği, sanığın da hükmü mahkemenin gerekçeli kararda belirttiği 15 günlük süre geçtikten sonra 03/07/2019 tarihinde temyiz ettiğinin anlaşılması karşısında; 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 317. maddesi gereğince temyiz isteminin isteme uygun olarak REDDİNE; 11/03/2020 tarihinde oybirliğiyle karar verildi.
