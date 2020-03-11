@@ -1,0 +1,10 @@
+13. Ceza Dairesi 2019/8727 E. , 2020/3704 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması
+HÜKÜMLER : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanıklardan ...’ın motorsikleti satın aldığını belirttiği ... ... adlı şahıs hakkında zamanaşımı süresi içerisinde işlem yapılması olanaklı kabul edilmiştir.
+1-Sanıkların noterde düzenlenecek sözleşme ile mülkiyeti devredilebilen müştekiye ait çalıntı motosikleti plakasız olarak TCK'nın 21/2 maddesi kapsamında suç eşyası olduğunu öngörebilmelerine rağmen bu hususu kabul ederek satın almalarında üzerlerine atılı müsnet suçun oluştuğu ve TCK'nın 165/1, 21/2 maddeleri gereğince cezalandırılmaları yerine yazılı şekilde uygulama yapılması,
+2-Mahkemece suçun unsurlarının oluştuğu kabul edildiği takdirde hükümden sonra 24/10/2019 tarihinde 30928 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 26. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 165. maddesinde tanımı yapılan suç eşyasının satın alınması veya kabul edilmesi suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek 7188 sayılı yasa ile değişik CMK'nın 254. maddesi uyarınca aynı kanunun 253. maddesinde belirtilen esas ve usule göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanıkların hukuki durumlarının yeniden değerlendirilmesinde zorunluluk bulunması, Bozmayı gerektirmiş, Cumhuriyet Savcısı'nın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 11.03.2020 gününde oybirliğiyle karar verildi.
