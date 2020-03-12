@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2020/434 E. , 2020/2469 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+5271 sayılı CMK’nin 231/8-son cümlesi hükmü uyarınca suç tarihinden hükmün açıklanmasının geri bırakılması kararının kesinleştiği 01.10.2012 tarihine kadar bazı kesintilerle her seferinde yeniden başlayan dava zamanaşımı süresinin işlediği, bu tarihten sonra denetim süresi içinde işlenen kasıtlı suçtan dolayı verilen ve kesinleşen mahkumiyet hükmü nedeniyle ihbar üzerine dosyanın yeniden ele alındığı, böylelikle hükmün açıklanmasının geri bırakılması kararının kesinleştiği 01.10.2012 tarihinden itibaren deneme süresi içinde işlenen ikinci suçun suç tarihi olan 26.08.2014 tarihine kadar dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+Sanığa yüklenen "resmi belgede sahtecilik" suçunun 5237 sayılı TCK'nin 204/1. maddesinde belirtilen cezasının türü ve üst sınırına göre, TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış olduğundan, sanık müdafinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun‘un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun‘un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen dava zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8. maddesi gereğince DÜŞMESİNE, 12.03.2020 tarihinde oy birliği ile karar verildi.
