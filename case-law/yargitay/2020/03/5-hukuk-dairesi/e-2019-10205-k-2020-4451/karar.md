@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2019/10205 E. , 2020/4451 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.Arazi niteliğindeki ...ili, ... ilçesi, ... köyü, 1474 parsel sayılı taşınmaza gelir metodu esas alınarak değer biçilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;Davalı idarenin harçtan muaf olduğunun düşünülmemesi,Doğru değil ise de, bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,Gerekçeli kararın hüküm fıkrasının 5. bendinden (harç ve) kelimelerinin çıkarılmasına, bendin sonuna (Davacı ... harçtan muaf olduğundan harç alınmasına yer olmadığına, yatırılan harçların talep halinde yatırana iadesine) cümlesinin yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, 12/03/2020 gününde oybirliğiyle karar verildi.
