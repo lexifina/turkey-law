@@ -1,0 +1,17 @@
+10. Ceza Dairesi 2016/425 E. , 2020/1908 K.
+
+"İçtihat Metni"
+Mahkeme : ...Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+A) Sanık ... hakkındaki mahkûmiyet hükmünün incelenmesinde:
+5237 sayılı TCK’nın 52/4. maddesindeki; “Kararda, taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceği belirtilir.” hükmü yürürlükte olduğundan, özel nitelikte olan 6545 sayılı Kanunun 81. maddesi ile değişik 5275 sayılı Kanunun 106/3. maddesi ile 24.11.2015 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 esas, 2015/85 karar sayılı hükmü gözetilerek, sanık hakkında 5237 sayılı TCK'nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının 1. cümlesinin uygulanmasının infaz aşamasında dikkate alınması mümkün görülmüştür.
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemlere uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+A) Sanık ... hakkındaki mahkûmiyet hükmünün incelenmesinde:
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemlere uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 106. maddesinin 4. fıkrasında, “Çocuklar hakkında hükmedilen adli para cezasının ödenmemesi halinde, bu ceza hapse çevrilmez. Bu takdirde onbirinci fıkra hükmü uygulanır.” hükmünün öngörülmüş olması karşısında; sanığın ödenmeyen adli para cezasının hapse çevrilmesinin olanaklı olmadığı ve sözü edilen maddenin 11. fıkrası uyarınca 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanuna göre tahsil edilmesi gerektiği gözetilmeden, “ödenmeyen adli para cezasının hapse çevrileceğinin” belirtilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde olduğundan, hükmün CMK'nın 302. maddesi gereğince BOZULMASINA; ancak bu durumun yeniden yargılama yapılmaksızın aynı Kanunun 303. maddesi uyarınca düzeltilmesi mümkün bulunduğundan;
+Hüküm fıkrasının sanık hakkında hükmolunan adli para cezasının taksitlendirilmesine ilişkin bölümünde yer alan "ve ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına, (ihtarat yapıldı)" ibaresinin çıkarılarak yerine "ödenmeyen adli para cezasının 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 106. maddesinin 4 ve 11. fıkraları uyarınca 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanuna göre tahsil edileceğinin bildirilmesine” ibaresinin eklenmesi suretiyle, hükmün DÜZELTİLEREK ONANMASINA,12/03/2020 tarihinde oybirliğiyle karar verildi.
