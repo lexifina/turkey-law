@@ -1,0 +1,22 @@
+8. Hukuk Dairesi 2018/5596 E. , 2020/2511 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Ecrimisil ve Elatmanın Önlenmesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kısmen kabulüne karar verilmiş olup hükmün davalı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+Davacı vekili, davalı şirketin müvekkilinin maliki olduğu taşınmazlarda fuzuli şagil olduğunu, taraflar arasında her hangi bir hukuki ilişki bulunmaksızın tecavüzün devam ettiğini belirterek, davalı yanın elatmasının önlenmesine ve ecrimisile karar verilmesini istemiştir .
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, davanın kısmen kabulüne karar verilmiştir. Karar, davalı vekili tarafından temyiz edilmiştir.
+Dava; elatmanın önlenmesi ve ecrimisil istemine ilişkindir .
+1.Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, mevcut deliller Mahkemece takdir edilerek karar verildiğine ve takdirde bir isabetsizlik bulunmadığına göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiştir.
+2.Dosya içeriği ve toplanan delillerden dava konusu taşınmazların davacı adına kayıtlı olduğu, taraflar arasında bir kira ilişkisi bulunmadığı, dava konusu taşınmazlardan 61 parsel sayılı taşınmazda bir adet depo olduğu, 65 parsel sayılı taşınmazda ise bir adet tek katlı ve bir adet iki katlı bina bulunduğu, davacının 01.04.2009 tarihinde keşide edilen ihtarname ile 2007 yılı Mart ayından itibaren taşınmazda işgalci olduğunu belirterek, davalıdan ecrimisil talebinde bulunduğu sabittir .
+Bilindiği, gerek öğretide ve gerekse yargısal uygulamalarda ifade edildiği üzere ecrimisil, diğer bir deyişle haksız işgal tazminatı, zilyet olmayan hak sahibinin, hak sahibi olmayan kötü niyetli zilyetten isteyebileceği bir tazminat türüdür.
+Hemen belirtelim ki, ecrimisil hesabı uzmanlık gerektiren bir husus olup , taşınmazın niteliğine uygun bilirkişi marifetiyle keşif ve inceleme yapılarak ve taleple bağlı kalınarak haksız işgal tazminatı miktarı belirlenmelidir . Alınan bilirkişi raporu, somut bilgi ve belgeye dayanmalı, tarafların ve hakimin denetimine açık değerlendirmenin gerekçelerinin bilimsel verilere ve HMK'nin 266 vd. maddelerine uygun olarak açıklanması gereklidir.
+Eğer, özellikle arsa ve binalarda kira esasına göre talep varsa, taraflardan emsal kira sözleşmeleri istenmeli, gerekirse benzer nitelikli yerlerin işgal tarihindeki kira bedelleri araştırılıp, varsa emsal kira sözleşmeleri de getirtilmeli, dava konusu taşınmaz ile emsalin somut karşılaştırması yapılmalı, üstün veya eksik tarafları belirlenmelidir .
+İlke olarak, kira geliri üzerinden ecrimisil belirlenmesinde, taşınmazın dava konusu ilk dönemde mevcut haliyle serbest şartlarda getirebileceği kira parası, emsal kira sözleşmeleri ile karşılaştırılarak, taşınmazın büyüklüğü, niteliği ve çevre özellikleri de nazara alınarak yöredeki rayiçe göre belirlenir. Sonraki dönemler için ecrimisil değeri ise ilk dönem için belirlenen miktara ÜFE artış oranının tamamının yansıtılması suretiyle bulunacak miktardan az olmamak üzere takdir edilir .
+Yine 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 26.maddesinin 1.fıkrasında, hakimin; tarafların talep sonuçları ile bağlı olduğu belirtildikten sonra, bu talepten fazlasına veya başkasına karar veremeyeceği hükme bağlanmıştır.
+Somut olaya gelince; davacı yanca Nisan 2009 tarihli ihtarnamede davalı tarafın 2007 yılının Mart ayından bu yana işgalci olduğu belirtilerek ecrimisil talep edilmesine karşın mahkemece yukarıda belirtilen ilkeler de dikkate alınarak ilk dönem için belirlenen miktara ÜFE artış oranının tamamının yansıtılması suretiyle bulunacak miktardan az olmamak üzere ecrimisile hükmedilmesi gerekirken 2006 yılının 7 aylık dönemi için ve 2007 yılının tamamı için belirlenen ecrimisile, talep aşılmak suretiyle karar verilmesi doğru değildir .
+SONUÇ: Yukarıda (2) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulüne , usul ve yasaya aykırı olan hükmün 6100 sayılı HMK'nin Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'un 428. maddesi uyarınca BOZULMASINA, (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, HUMK’un 440/1. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, peşin harcın istek halinde temyiz edene iadesine, 12.03.2020 tarihinde oy birliğiyle karar verildi.
