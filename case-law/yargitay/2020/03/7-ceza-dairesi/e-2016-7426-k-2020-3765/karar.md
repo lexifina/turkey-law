@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2016/7426 E. , 2020/3765 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1. Hükümden sonra 24.11.2015 tarihli ve 29542 sayılı Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+2. Açılan davanın niteliğine göre, suçtan doğrudan zarar görmeyen ve davaya katılma hakkı bulunmayan ... İdaresi'nin müdahilliğine karar verilerek lehine vekalet ücreti takdir edilmesi ve hükmolunan vekalet ücretinin sanıklara eşit olarak yükletilmesi gerekirken, yazılı şekilde müteselsilen alınmasına karar verilmesi,
+3. Davaya konu kaçak akaryakıt hakkında tasfiye kararı verildiğinin anlaşılması karşısında, kaçak akaryakıt tasfiye edilmemiş ise 5015 sayılı Yasanın Ek 5/1. maddesi uyarınca müsaderesine karar verilmesi, tasfiye edilmiş ise; tasfiye bedelinin hazine adına irad kaydına karar verilmesi gerektiğinin gözetilmemesi ve davaya konu kaçak akaryakıtın ve suça konu eşyaların 5015 sayılı Yasanın Ek 5/1. maddesi gereğince müsaderesi yerine TCK'nun 54. maddesi uyarınca müsaderesine karar verilmesi,
+Yasaya aykırı, sanıklar ... ve ... müdafii ve sanık ...'nin temyiz itirazları bu nedenlerle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi uyarınca,
+1. Hükümden sanıklar ..., ... ve ... hakkında TCK'nun 53. maddesinin uygulanmasına ilişkin bölümlerin çıkarılması, yerine "24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 08/10/2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararındaki iptal edilen hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3. madde ve fıkralarının tatbikine," ifadesinin eklenmesi,
+2. Hükmün vekalet ücretine ilişkin bendinin çıkarılması, yerine gelmek üzere "Katılan EPDK kendisini vekil ile temsil ettirdiğinden, yürürlükteki tarifeye göre 1.500,00 TL vekalet ücretinin sanıklardan eşit olarak alınarak katılan EPDK'na verilmesine," ibaresinin eklenmesi,
+3. Hükmün müsadereye ilişkin bendinden önce gelmek üzere "Dava konusu kaçak akaryakıt tasfiye edilmiş ise tasfiye bedelinin hazine adına irad kaydına, tasfiye edilmemiş ise" ibaresinin eklenerek aynı bentten "TCK nun 54 maddesi" ibaresinin çıkartılıp yerine ''5015 sayılı Yasanın Ek 5/1. maddesi'' ibaresinin eklenmesi ile sair kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 12/03/2020 tarihinde oy birliğiyle karar verildi.
