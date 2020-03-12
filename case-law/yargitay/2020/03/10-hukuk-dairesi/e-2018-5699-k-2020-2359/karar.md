@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2018/5699 E. , 2020/2359 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Mahkemece, gerekçeli kararın Tebligat Kanunu'nun 21/2 maddesine göre davalı ... 5.9.2018 tarihinde usulsüz olarak tebliğ edildiği anlaşılmaktadır.
+Bazı maddeleri dışında 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanunun 3. maddesi ile değişik 7201 sayılı Tebligat Kanunu’nun 10/2. maddesine göre “bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.”; Yine, 6099 sayılı Kanunun 5. maddesi ile 7201 sayılı Kanunun 21. maddesine eklenen ikinci fıkrasına göre,“gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır.”
+Tebligat Kanunu'nun 21/2 maddesine göre mernis adresine tebligat, tebliğat yapılacak muhattabın adresinin elverişli olmaması ve tebliğat yapılmaması halinde, adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat yapılır.
+Davacının mernis adresinin ... olduğu tebliğat iade gelen adresin “... ” olduğu öncelikle mernis adresine normal tebliğat yapılmasına normal tebliğatın iade gelmesi durumunda 21/2 göre mernis adresine tebliğat yapılması gerekecektir.
+Mahkemece, gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, gıyabi hükmün davalı ...'a usulüne uygun tebliğ yapılarak takiben, temyiz süresi geçtikten ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 12/03/2020 gününde oybirliğiyle karar verildi.
