@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2018/12619 E. , 2020/2454 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Ecrimisil
+
+KARAR
+
+Davanın kısmen kabulüne kısmen reddine dair hüküm, davacı vekili tarafından temyiz edilmiştir.
+Temyiz harcının kaynağı, 6100 sayılı HMK'nin Geçici 3. maddesi yollamasıyla uygulanması gereken HUMK'un 434/2 maddesi ile 10.05.1965 tarihli ve 1965/1-1 sayılı Yargıtay İçtihadı Birleştirme Kurulu kararıdır. Bu İçtihadı Birleştirme Kurulu kararına göre, temyiz yoluna başvurmada maktu ilam harcının tamamının ya da nispi ilam harcının dörtte birinin peşin olarak alınması gerekir. Davanın kısmen kabulüne kısmen reddine dair hükmü, davacı vekilinin temyiz ettği ancak temyiz yoluna başvurma ve karar harcını yatırmadığı anlaşıldığından, hükmü temyiz eden davacı tarafın, temyiz yoluna başvurma ve karar harcını yatırması gerektiğinden, 25.01.1985 tarihli ve 5/1 sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı ile 6100 sayılı HMK'nin Geçici 3. maddesi yollamasıyla uygulanması gereken HUMK'un 434/3. maddesi gereğince, temyiz yoluna başvurma ve karar harcını tamamlaması için adına muhtıra çıkarılması, verilecek yedi günlük kesin süre içerisinde temyiz karar harcını tamamlaması aksi halde temyizden vazgeçmiş sayılacağı hususunun muhtırada belirtilmesi, verilen kesin süre içinde temyiz harçlarının tamamlanmaması halinde Mahkemece başvurunun yapılmamış sayılmasına karar verileceği konusunda aynı biçimde muhtırada uyarı yapılması, tebliğ tarihinden itibaren yedi günlük kesin sürenin dolmasının beklenmesi, verilen kesin süre içinde harçların tamamlanması halinde dosyanın temyiz incelemesi için gönderilmesi, tamamlanmaması halinde ise Mahkemece, kararın temyiz edilmemiş sayılmasına karar verilerek, yedi günlük temyiz süresinin beklenilmesi, bu kararın temyiz edilmesi halinde temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın Yerel Mahkemeye GERİ ÇEVRİLMESİNE, 12.03.2020 tarihinde oy birliğiyle karar verildi.
