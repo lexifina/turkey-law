@@ -1,0 +1,12 @@
+14. Hukuk Dairesi 2019/2036 E. , 2020/3120 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki ortaklığın giderilmesi davasından dolayı mahal mahkemesinden verilen hüküm davalı ... tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+K A R A R
+7201 sayılı Tebligat Kanunu’nun “Aynı konutta oturan kişilere veya hizmetçiye tebligat” başlıklı 16. maddesinde, “Kendisine tebliğ yapılacak şahıs adresinde bulunmazsa tebliğ kendisi ile aynı konutta oturan kişilere veya hizmetçilerinden birine yapılır” hükmü yer almaktadır.
+Tebligat Kanununun 21. maddesine göre de; kendisine tebligat yapılacak kimse gösterilen adreste bulunmaz veya tebellüğden çekinirse tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine ya da memuruna imza karşılığı teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber, adreste bulunmama halinde tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine bildirir. İhbarnamenin kapıya yapıştırıldığı tarih tebliğ tarihi sayılır.
+Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin 30/1 maddesi uyarınca da; tebliğ memurunun muhatabın adreste bulunmama sebebini bilmesi muhtemel olan komşu, kapıcı gibi kimselerden veya o yerin muhtar veya ihtiyar kurulu üyelerinden veyahut zabıta amir veya memurlarından soruşturularak, alınan beyanı tebliğ mazbatasına yazıp, altını imzalatması gerekir. Yönetmeliğin 30/1 maddesi hükmünün aynen yerine getirilmesi halinde, tebligat memurunun gerçekten muhatabın adresine gittiği ve adreste bulunmadığı tevsik edilmiş ve tebligatın Tebligat Kanununun 21. maddesinde öngörülen koşullara uyularak yapıldığı kabul edilebilir.
+Yukarıda açıklanan ilkeler ışığında somut olaya gelince,
+Davalı ...’e tebliğe çıkarılan gerekçeli karara ait tebligatın farklı adreste oturan davalı ...’e tebliğ edildiği anlaşıldığından gerekçeli karara ait tebligat zarfı üzerine gerekli uyarı konularak 7201 sayılı Tebligat Kanunu ve Yönetmelik hükümlerine uygun şekilde tebliğinin sağlanması ile kanun yoluna başvuru süresinin beklenilmesinden sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi gerekmektedir.
+...in mirasını reddeden mirasçılar yönünden mirasın, kendileri sağ değilmiş gibi mirası kabul etmiş hak sahiplerine geçeceği kabul edilerek tanzim edilmiş mirasçıları gösterir yakın tarihli mirasçılık belgesinin de dosyaya ikmali için dosyanın MAHALLİNE İADESİNE, 12.03.2020 tarihinde oy birliği ile karar verildi.
