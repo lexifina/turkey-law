@@ -1,0 +1,16 @@
+7. Ceza Dairesi 2016/7613 E. , 2020/3798 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 ve 5809 sayılı Kanunlara muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın, hakkında 5607 sayılı Yasa uyarınca verilen hükme yönelik temyiz isteminin incelenmesinde;
+Anayasa Mahkemesi'nin, TCK'nun 53. maddesindeki hak yoksunluklarına ilişkin 24/11/2015 tarihli Resmi Gazete'de yayımlanan 08/10/2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede;
+Sanık hakkında hem hapis hem de adli para cezasına hükmedilmesi karşısında, TCK'nun 58. maddesinin uygulanmasında adli para cezalarında mükerrirlere özgü infaz rejimi uygulanmasına yasal olanak bulunmadığı halde hiçbir ayrım yapılmaksızın sanığın cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenlerle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 322. maddesi uyarınca, sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin fıkradaki "...mükerrir durumda bulunduğu anlaşılmakla, hükmolunan..." ibaresinden sonra gelmek üzere "hapis" ifadesinin hükme eklenmesi ve diğer kısımlarının aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA,
+Sanığın, hakkında 5809 sayılı Yasa uyarınca verilen hükme yönelik temyiz isteminin incelenmesinde;
+TCK'nun 53. maddesindeki hak yoksunluklarının, hapis cezalarına yönelik olduğu cihetle hakkında adli para cezasına hükmolunan sanık hakkında ilgili maddenin uygulanamayacağı gözetilmeden yazılı şekilde hüküm tesisi,
+TCK'nun 58. maddesinde yer alan tekerrür hükümlerinin hapis cezalarına yönelik olduğu cihetle hakkında adli para cezasına hükmolunan sanık hakkında ilgili maddenin uygulanamayacağı gözetilmeden yazılı şekilde hüküm tesisi,
+Ele geçen 45 adet kaçak cep telefonu ile klonlama işleminde kullanılan harddisc ve box cihazının, 5607 sayılı Yasanın 13/1. maddesi yollamasıyla TCK'nun 54/4. maddesi gereğince müsaderesine karar verilmesi gerekirken yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi uyarınca, hükmün TCK’nun 53. maddesinin uygulanmasına ilişkin fıkralarının hükümden çıkartılması, hükmün TCK’nun 58. maddesinin uygulanmasına ilişkin fıkrasının hükümden çıkartılması, hükmün müsadereye ilişkin 3. bendinin 2. fıkrasında yer alan “ ... cihazının” ibaresinden sonra gelen yine aynı bendin 3. fıkrasında yer alan “...45 adet cep telefonun” ibaresinden sonra gelen “TCK’nın 54/1 maddesi uyarınca MÜSADERESİNE” ibareleri hükümden çıkartılarak yerlerine “5607 sayılı Yasanın 13/1. maddesi yollamasıyla TCK'nun 54/4. maddesi gereğince müsaderesine,” ibaresinin eklenmesi ve sair kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 12/03/2020 tarihinde oy birliğiyle karar verildi.
