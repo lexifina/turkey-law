@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2017/392 E. , 2020/1236 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... İlçesi Yazlık Köyü çalışma alanında bulunan 104 ada 5 ve 127 ada 13 parsel sayılı sırasıyla 12.905,61 ve 4.142,62 metrekare yüzölçümündeki taşınmazlar, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle, tarla vasfıyla Mazhar Başpınar ve müşterekleri adına tespit edilmiştir. Davacı ..., taşınmazların kendi miras bırakanı olan dedesi ...'dan kaldığını ileri sürerek, çekişmeli taşınmazların kadastro tespitinin iptali ve muris ... mirasçıları adına tescili istemiyle dava açmıştır. Mahkemece, usule ilişkin bozma ilamına uyularak yapılan yargılama sonucunda davanın reddine, taşınmazların tespit gibi tescillerine karar verilmiş; hüküm, davacı ve müdahil davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 16.03.2020 gününde oybirliği ile karar verildi.
