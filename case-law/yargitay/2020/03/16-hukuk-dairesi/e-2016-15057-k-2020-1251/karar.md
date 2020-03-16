@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/15057 E. , 2020/1251 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, ... İlçesi Çiğşar Köyü çalışma alanında bulunan 124 ada 2 parsel sayılı 1.674,80 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle arsa vasfıyla ... oğlu ... adına; 124 ada 3 parsel sayılı 1.332,92 metrekare yüzölçümündeki taşınmaz ise, 1997 tarihli satış senedi ile satın alındığı gerekçesiyle 2 katlı ahşap ev vasfıyla ... adına tespit edilmiştir. Davacı ..., miras yoluyla gelen hak, irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak, tespitin iptali ile murisi ... mirasçıları adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına,yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 16.03.2020 gününde oybirliği ile karar verildi.
