@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2016/15152 E. , 2020/1249 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Dava, kadastro öncesi nedenlerden kaynaklanan tapunun iptali istemine ilişkin olmayıp, dosya kapsamına ve dava dilekçesi içeriğine göre kadastro tespitinin kesinleşmesinden sonra yapılan imar uygulanmasındaki hata nedenine dayalı olarak açılan tapu iptal ve tescil davası olaması nedeniyle, Yargıtay Birinci Başkanlık Kurulu'nun 23.01.2020 tarih ve 1 sayılı iş bölümü kararı ve önceki tarihli kararları uyarınca temyiz inceleme görevinin Yargıtay 14. Hukuk Dairesi’nin görev alanına girmiş olmasına ve Yargıtay Hukuk İş Bölümü İnceleme Kurulu’nun 08.12.2015 tarih ve 2014/14 Esas, 2015/603 Karar sayılı kararı ile dosyanın temyiz incelemesi yapmakla görevli Yargıtay 14. Hukuk Dairesi Başkanlığı'na gönderilmesi gerekirken, maddi hata sonucu Dairemize gönderildiği ve esas defterine kaydedildiği anlaşılmakla dosyanın temyiz incelemesi yapmakla görevli Yargıtay 14. Hukuk Dairesi Başkanlığı'na gönderilmek üzere Yargıtay Hukuk İş Bölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 16.03.2020 gününde oybirliğiyle karar verildi.
