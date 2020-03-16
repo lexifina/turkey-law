@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "8. Ceza Dairesi",
+  "chamber_as_listed": "8. Ceza Dairesi",
+  "esas_no": "2019/7533",
+  "karar_no": "2020/11511",
+  "decision_date": "2020-03-16",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=594449000",
+  "source_id": "594449000",
+  "source_sha256": "f6ecac7d1f7a4d1a1c4f002f6876ee7fa5b3d67cef721987d2b72bf89858f3db",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:594449000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
