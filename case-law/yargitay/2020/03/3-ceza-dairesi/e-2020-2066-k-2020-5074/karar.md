@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2020/2066 E. , 2020/5074 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten yaralama
+HÜKÜM : a) Sanığın öldürmeye teşebbüs suçundan mahkumiyetine dair; Bakırköy 14. Ağır Ceza Mahkemesinin 31/10/2018 gün ve 2015/274 Esas, 2018/373 Karar sayılı kararı
+b) İstinaf başvurusunun kabulü ile sanığın yaralama suçundan mahkumiyetine dair; İstanbul Bölge Adliye Mahkemesi 1. Ceza Dairesinin 09/09/2019 gün ve 2019/943 Esas, 2019/1313 Karar sayılı kararı
+
+İstanbul Bölge Adliye Mahkemesi 1. Ceza Dairesinin 09.09.2019 gün ve 2019/943 Esas, 2019/1313 Karar sayılı kararının katılan vekili tarafından 5271 sayılı CMK’nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 21.03.2019 tarihli, 2018/13-387 Esas ve 2019/246 Karar sayılı kararında belirtildiği üzere; “Temyiz nedenleri bakımından ...5271 sayılı Kanun’un 294. maddesinin ikinci fıkrasında temyiz sebebinin ancak hükmün hukuki yönüne ilişkin olabileceği açıkça belirlenmiştir. ...Temyiz nedeni olan hukuka aykırılık, hâkimin olaya en uygun normu bulamaması veya bulsa da yanlış değerlendirip uygulama yapmasıdır. Hukuka aykırılığa yol açan norm muhakeme hukuku normu veya maddi hukuk normu olabilir. Maddi hukuk normunun ihlâli hâlinde temyiz edenin sıfatı da dikkate alınarak kararın bozulması gerekmekte ise de muhakeme hukukuna ilişkin ihlâllerde, ihlâlin hükmü etkileyip etkilemediği gözetilmelidir. Bu kapsamda muhakeme hukukuna aykırılık iddiasının temyiz nedeni olarak açıkça ileri sürülmesi gerekmektedir. Temyiz nedeninin, maddi hukuka aykırılık iddiasına dayanması hâlinde ise maddi hukuka aykırılık nedeniyle hükmün temyiz edilmesi yeterli olup cezaî yaptırımların kişiler üzerindeki telafisi mümkün olmayan ağır sonuçları da gözetilerek somut olayda adaleti gerçekleştirme ve doğru bir
+hüküm oluşturma ile yükümlü olan Yargıtayca dosyaya yansıyan tüm maddi hukuka aykırılıklar tespit edilip temyiz edenin sıfatı da dikkate alınmak suretiyle bozma nedeni yapılması gerekecektir.”
+Katılan vekilinin temyiz dilekçesinde, kararın usul ve yasaya aykırı olduğunun belirtilmesi karşısında, temyiz isteminin 5271 sayılı CMK’nin 294/2. maddesi kapsamında olduğu ve hükmün hukuki yönüne ilişkin olduğu belirlenerek yapılan incelemede;
+İstanbul Bölge Adliye Mahkemesi 1. Ceza Dairesinin 09.09.2019 gün ve 2019/943 Esas, 2019/1313 Karar sayılı mahkumiyet hükmünün tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından; katılan vekilinin yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince, isteme uygun olarak TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “dosyanın Bakırköy 14. Ağır Ceza Mahkemesine, kararın bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.03.2020 gününde oy birliğiyle karar verildi.
