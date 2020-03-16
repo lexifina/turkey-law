@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/17399 E. , 2020/1291 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Mahkemece, dava konusu taşınmazın uygulama kadastrosu sonucu oluşan yüzölçümü ile önceki yüzölçümü arasındaki farkın nereden kaynaklandığının araştırılmadığı belirtilerek, yerel bilirkişi ve taraf tanıkları hazır olduğu halde mahallinde yöntemine uygun şekilde keşif yapılması, yerel bilirkişi ve tanık sözlerine göre taşınmazın sınırlarının belirlenmesi, teknik bilirkişiden tesis paftası ile uygulama paftası çakıştırılmak suretiyle eksikliğin nereden kaynaklandığını gösterir rapor tanzim edilmesinin istenilmesi, bundan sonra toplanan deliller uyarınca karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, dava konusu 121 ada 54, 56, 58 ve 60 parsel sayılı taşınmazların uygulama tespiti gibi tescillerine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 16.03.2020 gününde oybirliği ile karar verildi.
