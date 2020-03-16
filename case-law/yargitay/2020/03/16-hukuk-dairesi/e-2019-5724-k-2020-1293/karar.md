@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2019/5724 E. , 2020/1293 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Uygulama kadastrosu sırasında, Karabük İli Eskipazar İlçesi Köyceğiz Köyü çalışma alanında bulunan ve tapuda ... ve müşterekleri adına kayıtlı bulunan eski 171 ada 1 parsel sayılı 316,38 metrekare yüzölçümündeki taşınmaz, 293.49 metrekare yüzölçümlü olarak tespit edilmiştir. İtirazı kadastro komisyonunca reddedilen davacı ... ve müşterekleri ile ..., dava konusu taşınmazın bir bölümünün, uygulama kadastrosu sırasında yola bırakıldığını ileri sürerek dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine, dava konusu 171 ada 1 parsel sayılı taşınmazın kadastro komisyonunca belirlenen yüzölçümü uyarınca tesciline karar verilmiş; hüküm, davacılar ... ve müşterekleri vekili ile davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden ayrı ayrı alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 16.03.2020 gününde oybirliği ile karar verildi.
