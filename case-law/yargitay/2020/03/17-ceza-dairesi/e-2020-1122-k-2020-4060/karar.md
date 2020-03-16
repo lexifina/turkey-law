@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2020/1122 E. , 2020/4060 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık suçlarından verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü;
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre; suçların sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1- Sanık hakkında 1412 sayılı CMUK'nun 326/son maddesi uyarınca kazanılmış hakka konu olan cezaların 3 ay 10 gün ve 10 ay hapis cezaları olduğu ve infazın bu miktarlar üzerinden yapılmasına karar verilmesi gerektiği gözetilmeden, sanığın 3 ay 10 gün ve 10 ay hapis cezaları ile cezalandırılmasına karar verilmesi,
+2- Önceki hükümler sanık tarafından temyiz edildiğinden lehe bozma sonrası yapılan yargılama giderlerinin sanığa yükletilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...'ın temyiz talebi bu bakımdan yerinde görüldüğünden, hükümlerin açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8/1. maddesi göndermesiyle 1412 sayılı CMUK'un 322. maddesi uyarınca; 1-A sayı ve harfli hüküm fıkrasından “Önceki hükmün sanık tarafından temyiz edilmesi nedeniyle CMK'nın 307/4 maddesi uyarınca aleyhe değiştirme yasağı ilkesi gereğince SANIĞIN SONUÇ OLARAK 3 AY 10 GÜN HAPİS CEZASIYLA CEZALANDIRILMASINA” cümlesinin çıkarılarak yerine “1412 sayılı CMUK'nun 326/son maddesi uyarınca kazanılmış hak nedeniyle, sanık hakkında hükmolunan 4 yıl 2 ay hapis cezasının 3 ay 10 hapis cezası üzerinden infazına” cümlesinin eklenmesi, 1-B sayı ve harfli hüküm fıkrasından “Önceki hükmün sanık tarafından temyiz edilmesi nedeniyle CMK'nın 307/4 maddesi uyarınca aleyhe değiştirme yasağı ilkesi gereğince SANIĞIN SONUÇ OLARAK 10 AY HAPİS CEZASIYLA CEZALANDIRILMASINA” cümlesinin çıkarılarak yerine “1412 sayılı CMUK'nun 326/son maddesi uyarınca kazanılmış hak nedeniyle, sanık hakkında hükmolunan 4 yıl 2 ay hapis cezasının 10 ay hapis cezası üzerinden infazına” cümlesinin eklenmesi, 2 sayılı hüküm fıkrasından bozma sonrası yapılan yargılama giderlerinin sanıktan tahsiline ilişkin kısmın çıkarılması suretiyle diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 16/03/2020 tarihinde oy birliğiyle karar verildi.
