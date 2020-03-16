@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/15125 E. , 2020/1246 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu,... Köyü çalışma alanında bulunan temyize konu 397 ada 65 parsel sayılı 1.459,87 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit ve tescil edildikten sonra paylaşma nedeniyle ... ve ... adlarına kayden intikal ettirilmiştir. Davacı ... ve müşterekleri, tapu kaydına dayanarak tapu iptali ve adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, 397 ada 65 parsel sayılı taşınmazın teknik bilirkişiler ...tarafından düzenlenen 25.05.2016 tarihli rapora ekli (Ek-2 nolu) krokide (A) harfi ile gösterilen 988,59 metrekare yüzölçümündeki bölümünün hüküm yerinde gösterilen payları oranında davacı ... ve müşterekleri adına tapuya kayıt ve tesciline, kalan kısmın ise aynı pay oranlarıyla davalılar üzerinde bırakılmasına karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı fazla yatırılan bakiye temyiz karar harcının temyiz edene iadesine, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 16.03.2020 gününde oybirliği ile karar verildi.
