@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2020/1170 E. , 2020/2836 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değilse de,
+Alacaklı tarafından başlatılan adi kira ve hasılat kiralarına ait ilamsız icra takibinde örnek 13 numaralı ödeme emrinin tebliği üzerine borçlunun yasal sürede borca itiraz ettiği, alacaklının takibin devamını sağlamak amacıyla itirazın kaldırılması istemiyle icra mahkemesine başvurduğu, mahkemece davanın kabulüne karar verildiği, borçlunun yasal süre içinde istinaf yoluna başvurduğu, Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verildiği anlaşılmaktadır.
+Ödeme def’i yargılamanın her aşamasında ileri sürülebilecek bir def’i olup, borçlu tarafından yargılama sırasında mahkemeye ibraz edilen ödeme makbuzlarının takibe konu ödemeleri gösteren dekontlar olduğunu ileri sürdüğü anlaşılmaktadır.
+Yine alacaklı vekilin 09.07.2018 havale tarihli dilekçesinde “...davalının takip sonrası ödemesinin dosya hesabından mahsubuna karar verilmesini talep ediyoruz” şeklinde beyanda bulunduğu görülmüştür.
+O halde mahkemece, borçlunun ödeme iddiasının değerlendirilmesi ve hasıl olacak sonuca göre bir karar verilmesi gerekirken eksik incelemeye dayalı olarak yazılı şekilde hüküm tesisi isabetsiz olup, Bölge Adliye Mahkemesi kararının kaldırılması, İlk Derece Mahkemesi kararının bozulması gerekmiştir.
+SONUÇ: Borçluların temyiz isteminin kısmen kabulü ile, yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK’nun 364/2.maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK’nun 373/1. maddesi uyarınca ... Bölge Adliye Mahkemesi 8. Hukuk Dairesinin 12.11.2019 tarih ve 2019/1172 E.-2019/2874K sayılı kararının KALDIRILMASINA, Akhisar İcra Hukuk Mahkemesinin 26.02.2019 tarihli ve 2018/63 E. - 2019/37 K. sayılı kararının BOZULMASINA, dosyanın ilk derece mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, 17/03/2020 gününde oy birliğiyle karar verildi.
