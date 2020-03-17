@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2019/19051 E. , 2020/11617 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Parada sahtecilik
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+5237 sayılı Türk Ceza Kanunu'nun 7, 5252 sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 9. maddeleri karşısında; sanığa yüklenen suçun yasa maddesinde öngörülen cezasının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nın 102/3. maddesinde belirlenen 10 yıllık olağan dava zamanaşımı süresinin, mahkumiyet tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanığın temyiz itirazları bu nedenle yerinde görülmekle sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak; yeniden yargılama yapılmasını gerektirmeyen ve bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK.nın 102/3. ve CMK.nın 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE, Adli emanette kayıtlı suça konu sahte paranın 5237 sayılı TCK.nın 54. maddesi uyarınca müsaderesine ve karar kesinleştiğinde 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 17. maddesi ve bu maddeye dayanılarak çıkarılan Sahte Banknotun İncelenmesi ve Değerlendirilmesinde Uyulacak Usul ve Esaslar Hakkında Yönetmelik'in 16. maddesi uyarınca işlem yapılmak üzere Merkez Bankasına gönderilmesine 17.03.2020 gününde oybirliğiyle karar verildi.
