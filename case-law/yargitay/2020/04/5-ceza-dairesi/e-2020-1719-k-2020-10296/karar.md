@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/1719 E. , 2020/10296 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Denizli 4. Ağır Ceza Mahkemesiyle Uşak 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Denizli 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Uşak 1. Ağır Ceza Mahkemesinin 08/11/2019 gün ve 2019/433 E. 2019/359 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/04/2020 tarihinde oy birliğiyle karar verildi.
