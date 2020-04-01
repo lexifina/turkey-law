@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/1802 E. , 2020/10352 K.
+
+"İçtihat Metni"Tehdit ve özel hayatın gizliliğini ihlal etmek suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; İstanbul Anadolu 49. Asliye Ceza Mahkemesiyle Kuşadası 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 49. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kuşadası 2. Asliye Ceza Mahkemesinin 17/12/2019 gün ve 2019/743 E. 2019/818 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/04/2020 tarihinde oy birliğiyle karar verildi.
