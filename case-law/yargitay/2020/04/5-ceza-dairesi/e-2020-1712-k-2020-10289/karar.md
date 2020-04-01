@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/1712 E. , 2020/10289 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Karamürsel Asliye Ceza Mahkemesiyle Yalova 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Yalova 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Karamürsel Asliye Ceza Mahkemesinin 14/03/2019 gün ve 2019/150 E. 2019/223 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/04/2020 tarihinde oy birliğiyle karar verildi.
