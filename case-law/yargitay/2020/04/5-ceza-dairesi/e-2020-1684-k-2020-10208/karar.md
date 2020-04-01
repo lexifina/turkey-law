@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/1684 E. , 2020/10208 K.
+
+"İçtihat Metni"Hükümlü veya tutuklunun kaçması suçundan sanık ... hakkında yapılan yargılama sırasında; Akşehir 2. Asliye Ceza Mahkemesiyle Gölpazarı Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve Akşehir 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gölpazarı Asliye Ceza Mahkemesinin 10/04/2019 gün ve 2018/516 E. 2019/110 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/04/2020 tarihinde oy birliğiyle karar verildi.
