@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/1735 E. , 2020/10320 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Erbaa 2. Asliye Ceza Mahkemesiyle Büyükçekmece 11. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, Büyükçekmece 11. Asliye Ceza Mahkemesinin yetkisizlik kararına itiraz edilmiş olduğu, bu itirazın merci Bakırköy 9. Ağır Ceza Mahkemesince usulünce incelenerek kararın kesinleşmesi sağlanmadan karar verilmesine yer olmadığına karar verilip dosyanın Dairemize gönderildiği, bu haliyle henüz yetki ihtilafı oluşmadığı anlaşıldığından, gereği için incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/04/2020 tarihinde oy birliğiyle karar verildi.
