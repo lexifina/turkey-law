@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/1669 E. , 2020/10193 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Bursa 15. Ağır Ceza Mahkemesiyle Ereğli (Konya) Ağır Ceza Mahkemesi ve Gebze 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ereğli (Konya) Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 15. Ağır Ceza Mahkemesinin 23/12/2019 gün ve 2019/583 E. 2019/160 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/04/2020 tarihinde oy birliğiyle karar verildi.
