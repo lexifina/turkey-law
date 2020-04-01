@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/1863 E. , 2020/10155 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Ankara 27. Ağır Ceza Mahkemesiyle Karaman Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine; Ankara 27. Ağır Ceza Mahkemesince Karaman Ağır Ceza Mahkemesine birleştirme önerisinde bulunulduğu, birleştirme önerisinin kabul edilmemesi üzerine Ankara 27. Ağır Ceza Mahkemesince ara kararı ile birleştirme kararı verilmeden dosyanın Dairemize gönderildiği, gerekçeli olarak bir karar verilmemiş olması nedeniyle henüz ortada çözümü gereken bir birleştirme ihtilafı doğmadığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/04/2020 tarihinde oy birliğiyle karar verildi.
