@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/1868 E. , 2020/10159 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçlarından sanık ... hakkında yapılan yargılama sırasında; Bakırköy 9. Ağır Ceza Mahkemesiyle İzmir 12. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bakırköy 9. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 12. Ağır Ceza Mahkemesinin 11/12/2019 gün ve 2019/461 E. 2019/338 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/04/2020 tarihinde oy birliğiyle karar verildi.
