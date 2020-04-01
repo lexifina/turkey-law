@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/1808 E. , 2020/10358 K.
+
+"İçtihat Metni"5607 Sayılı Yasaya Muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Edirne 1. Asliye Ceza Mahkemesiyle İzmir 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Edirne 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 1. Asliye Ceza Mahkemesinin 03/02/2020 gün ve 2020/51 E. 2020/73 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/04/2020 tarihinde oy birliğiyle karar verildi.
