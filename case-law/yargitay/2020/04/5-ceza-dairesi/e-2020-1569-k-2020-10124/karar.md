@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/1569 E. , 2020/10124 K.
+
+"İçtihat Metni"Tehdit, hakaret, kişiyi hürriyetinden yoksun kılma ve konut dokunulmazlığının ihlali suçlarından sanık ... hakkında yapılan yargılama sırasında; Gaziantep Bölge Adliye Mahkemesi 17. Ceza Dairesiyle Adana Bölge Adliye Mahkemesi 12. Ceza Dairesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Adana Bölge Adliye Mahkemesi 12. Ceza Dairesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep Bölge Adliye Mahkemesi 17. Ceza Dairesinin 30/12/2019 gün ve 2018/1225 E. 2019/1632 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/04/2020 tarihinde oy birliğiyle karar verildi.
