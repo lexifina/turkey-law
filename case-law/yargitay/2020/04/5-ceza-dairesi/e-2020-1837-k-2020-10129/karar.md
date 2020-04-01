@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/1837 E. , 2020/10129 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma, nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... hakkında yapılan yargılama sırasında; Van 7. Ağır Ceza Mahkemesiyle Trabzon 2. Ağır Ceza Mahkemesi ve Ankara 15. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Trabzon 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Van 7. Ağır Ceza Mahkemesinin 29/01/2020 gün ve 2020/21 E. 2020/34 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/04/2020 tarihinde oy birliğiyle karar verildi.
