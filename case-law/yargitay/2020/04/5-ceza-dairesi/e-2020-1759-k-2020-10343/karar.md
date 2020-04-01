@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/1759 E. , 2020/10343 K.
+
+"İçtihat Metni"Basit tehdit ve hakaret suçlarından sanık ... hakkında yapılan yargılama sırasında; Edremit 3. Asliye Ceza Mahkemesiyle Kocaeli 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kocaeli 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Edremit 3. Asliye Ceza Mahkemesinin 02/01/2020 gün ve 2020/3 E. 2020/2 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/04/2020 tarihinde oy birliğiyle karar verildi.
