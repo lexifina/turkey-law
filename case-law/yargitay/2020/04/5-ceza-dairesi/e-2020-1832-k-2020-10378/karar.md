@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/1832 E. , 2020/10378 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Samsun 4. Ağır Ceza Mahkemesiyle Şanlıurfa 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 3. Ağır Ceza Mahkemesi kararındaki gerekçeye ve CMK'nın 18/2 maddesi hükmüne göre yerinde görülmeyen Samsun 4. Ağır Ceza Mahkemesinin 12/09/2019 gün ve 2019/220 E. 2019/239 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/04/2020 tarihinde oy birliğiyle karar verildi.
