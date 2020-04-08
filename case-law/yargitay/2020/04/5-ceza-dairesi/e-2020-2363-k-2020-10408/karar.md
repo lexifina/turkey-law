@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/2363 E. , 2020/10408 K.
+
+"İçtihat Metni"İftira, görevi kötüye kullanma ve kamu görevlisinin resmi belgede sahteciliği suçlarından sanık ... hakkında yapılan yargılama sırasında; Ankara 21. Ağır Ceza Mahkemesiyle Van 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 21. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Van 2. Ağır Ceza Mahkemesinin 06/12/2019 gün ve 2019/575 E. 2019/890 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 08/04/2020 tarihinde oy birliğiyle karar verildi.
