@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/2331 E. , 2020/10402 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma ve resmi belgede sahtecilik suçlarından sanık ... hakkında yapılan yargılama sırasında; Şırnak 2. Ağır Ceza Mahkemesiyle İstanbul 27. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Şırnak 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 27. Ağır Ceza Mahkemesinin 07/01/2020 gün ve 2020/9 E. 2020/3 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 08/04/2020 tarihinde oy birliğiyle karar verildi.
