@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/2017 E. , 2020/10472 K.
+
+"İçtihat Metni"Karşılıksız çek düzenleme suçundan sanık ... hakkında yapılan yargılama sırasında; Gebze 1. İcra Ceza Mahkemesiyle İstanbul Anadolu 19. İcra Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, 5941 sayılı Yasanın 5/1. maddesine, CMK'nın 18/2. maddesi hükmüne ve İstanbul Anadolu 19. İcra Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze 1. İcra Ceza Mahkemesinin 17/01/2019 gün ve 2016/306 E. 2019/45 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 08/04/2020 tarihinde oy birliğiyle karar verildi.
