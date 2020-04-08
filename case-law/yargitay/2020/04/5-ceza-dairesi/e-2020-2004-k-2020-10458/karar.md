@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/2004 E. , 2020/10458 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Bakırköy 20. Ağır Ceza Mahkemesiyle Van 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bakırköy 20. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Van 1. Ağır Ceza Mahkemesinin 16/12/2019 gün ve 2019/300 E. 2019/408 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 08/04/2020 tarihinde oy birliğiyle karar verildi.
