@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/1568 E. , 2020/10416 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama ve verileri hukuka aykırı olarak verme veya ele geçirme suçlarından sanık ... hakkında yapılan yargılama sırasında; Hizan Asliye Ceza Mahkemesiyle Batman 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Hizan Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Batman 5. Asliye Ceza Mahkemesinin 14/11/2019 gün ve 2019/435 E. 2019/455 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 08/04/2020 tarihinde oy birliğiyle karar verildi.
