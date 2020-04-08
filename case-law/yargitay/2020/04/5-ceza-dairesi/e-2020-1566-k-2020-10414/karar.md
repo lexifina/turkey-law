@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/1566 E. , 2020/10414 K.
+
+"İçtihat Metni"Kamu görevlisine karşı görevinden dolayı hakeret suçundan sanık ... hakkında yapılan yargılama sırasında; Burhaniye 1. Asliye Ceza Mahkemesiyle Antalya 34. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Burhaniye 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Antalya 34. Asliye Ceza Mahkemesinin 03/02/2020 gün ve 2020/70 E. 2020/75 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 08/04/2020 tarihinde oy birliğiyle karar verildi.
