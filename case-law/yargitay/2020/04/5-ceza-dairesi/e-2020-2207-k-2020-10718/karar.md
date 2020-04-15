@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/2207 E. , 2020/10718 K.
+
+"İçtihat Metni"Kasten yaralama suçundan müşteki sanık ... ve diğer müşteki sanıklar hakkında yapılan yargılama sırasında; Gaziosmanpaşa 4. Asliye Ceza Mahkemesiyle İstanbul 18. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, müşteki sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gaziosmanpaşa 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 18. Ağır Ceza Mahkemesinin 15/04/2016 gün ve 2016/163 E. 2016/126 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 15/04/2020 tarihinde oy birliğiyle karar verildi.
