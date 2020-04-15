@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/2199 E. , 2020/10711 K.
+
+"İçtihat Metni"Başkasına ait bir banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Büyükçekmece 15. Asliye Ceza Mahkemesiyle Ankara 12. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine göre, yerinde görülmeyen Büyükçekmece 15. Asliye Ceza Mahkemesinin 27/11/2019 gün ve 2019/312 E. 2019/437 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 15/04/2020 tarihinde oy birliğiyle karar verildi.
