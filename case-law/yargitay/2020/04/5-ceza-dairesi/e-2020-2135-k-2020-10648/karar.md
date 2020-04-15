@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/2135 E. , 2020/10648 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 8. Asliye Ceza Mahkemesiyle Kandıra 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kandıra 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 8. Asliye Ceza Mahkemesinin 20/08/2019 gün ve 2019/833 E. 2019/405 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 15/04/2020 tarihinde oy birliğiyle karar verildi.
