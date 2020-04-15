@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/1919 E. , 2020/10721 K.
+
+"İçtihat Metni"İdari para cezasına itiraz hakkında yapılan yargılama sırasında; Nizip Sulh Ceza Hakimliğiyle Bahçe Sulh Ceza Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Bahçe Sulh Ceza Hakimliği kararındaki gerekçeye göre, yerinde görülmeyen Nizip Sulh Ceza Hakimliğinin 24/05/2018 gün ve 2016/439 D. İş Sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 15/04/2020 tarihinde oy birliğiyle karar verildi.
