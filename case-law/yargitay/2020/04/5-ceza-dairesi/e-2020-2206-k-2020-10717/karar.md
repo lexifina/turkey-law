@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/2206 E. , 2020/10717 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Kdz. Ereğli Ağır Ceza Mahkemesiyle Osmaniye 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Osmaniye 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kdz. Ereğli Ağır Ceza Mahkemesinin 02/01/2020 gün ve 2020/1 E. 2020/1 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 15/04/2020 tarihinde oy birliğiyle karar verildi.
