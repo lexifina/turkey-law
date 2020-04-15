@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/2162 E. , 2020/10674 K.
+
+"İçtihat Metni"Cumhurbaşkanına hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul 24. Asliye Ceza Mahkemesiyle Bozova Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 24. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bozova Asliye Ceza Mahkemesinin 14/01/2020 gün ve 2020/27 E. 2020/20 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 15/04/2020 tarihinde oy birliğiyle karar verildi.
