@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/2111 E. , 2020/10627 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Ankara 6. Ağır Ceza Mahkemesiyle Manisa 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Manisa 1. Ağır Ceza Mahkemesinin yetkisizlik kararı üzerine Malatya Nöbetçi Ağır Ceza Mahkemelerine gönderilmesi yerine Dairemize gönderildiği, Malatya Ağır Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 15/04/2020 tarihinde oy birliğiyle karar verildi.
