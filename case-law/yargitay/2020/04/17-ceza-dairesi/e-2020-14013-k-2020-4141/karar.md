@@ -1,0 +1,8 @@
+17. Ceza Dairesi 2020/14013 E. , 2020/4141 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜM : İstinaf isteminin esastan reddi
+
+Adana 9. Asliye Ceza Mahkemesinin 2018/1055 Esas, 2019/229 Karar sayılı ilamı ile hırsızlık ve konut dokunulmazlığının ihlali suçlarından verilen mahkumiyet hükümlerine karşı, sanığın CMK'nın 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Adana Bölge Adliye Mahkemesi 8. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 24.05.2019 gün, 2019/1849 Esas, 2019/1208 Karar sayılı "Esastan Red" kararlarına karşı, sanık tarafından usulüne uygun olarak açılan temyiz davası incelenip görüşüldü;
+Sanık ...’ın Türkoğlu 1 Nolu L Tipi Kapalı Ceza İnfaz kurumunda idareye yapmış olduğu 05.03.2020 tarihli beyanı ile temyiz hakkını kullanmak istemediğini belirttiğinin anlaşılması karşısında; sanığın beyanı ile temyizden vazgeçme iradesini ortaya koyduğundan dosyanın incelenmeksizin mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE, 15/04/2020 günlü Resmi Gazete de yayımlanarak yürürlüğe giren 7242 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun’un 48 maddesi ve 52. maddesi ile değişik 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun’un 6. maddesi gereğince sanığın tutuklu bulunduğu hırsızlık suçundan TAHLİYESİNE, başka suçtan tutuklu veya hükümlü değil ise derhal salıverilmeleri için ilgili yer Cumhuriyet Başsavcılığına yazı yazılmasına, 16.04.2020 tarihinde oy birliğiyle karar verildi.
