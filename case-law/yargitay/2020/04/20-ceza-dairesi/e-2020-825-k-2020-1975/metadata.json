@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "20. Ceza Dairesi",
+  "chamber_as_listed": "20. Ceza Dairesi",
+  "esas_no": "2020/825",
+  "karar_no": "2020/1975",
+  "decision_date": "2020-04-16",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=580095900",
+  "source_id": "580095900",
+  "source_sha256": "2ebceef03190fc9e6874e80fad02ded490a5a3368afdeed6de2e27b68906fe9b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:580095900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
