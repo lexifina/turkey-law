@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2020/1376 E. , 2020/2476 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 11. HUKUK DAİRESİ
+
+Taraflar arasındaki dava, hayat sigorta poliçesinden kaynaklanan alacak istemine ilişkindir.
+Uyuşmazlığın niteliğine ve tarafların sıfatına göre, dosyanın temyiz incelemesi Yargıtay 17. Hukuk Dairesi'nin görevine girmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın görevli Yargıtay 17. Hukuk Dairesi Başkanlığı'na GÖNDERİLMESİNE, 22/04/2020 tarihinde oybirliğiyle karar verildi.
