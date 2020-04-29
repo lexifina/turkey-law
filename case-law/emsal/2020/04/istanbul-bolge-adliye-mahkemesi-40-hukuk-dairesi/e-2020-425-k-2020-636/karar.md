@@ -1,0 +1,18 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+40. HUKUK DAİRESİ
+TÜRK MİLLETİ ADINA
+BÖLGE ADLİYE MAHKEMESİ KARARI
+DOSYA NO: 2020/425
+KARAR NO: 2020/636
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL ANADOLU 4. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 02/12/2019
+NUMARASI: 2019/8370 Esas - 2019/294 Karar
+(Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 20/10/2019 gün ve 2019/İHK-14519 sayılı kararı)
+DAVANIN KONUSU:Trafik Kazasından Kaynaklanan Bedensel Zarar Tazminatı
+KARAR TARİHİ: 29/04/2020
+Yukarıda yazılı Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına karşı istinaf yasa yoluna başvurulması üzerine, Dairemiz Heyetince yapılan müzakere sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ: Davacı vekili başvuru dilekçesinde özetle; sürücü ...'nin sevk ve idaresindeki ... plaka sayılı araç ile ... plaka sayılı aracın çarpışmaları sonucunda müvekkilinin yaralandığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla geçici iş göremezlik tazminatı olarak 50,00 TL, sürekli iş göremezlik tazminatı olarak 50,00 TL olmak üzere toplam 100,00 TL maddi tazminatın tahsil edilmesine karar verilmesini talep etmiştir. Davacı vekili dilekçesiyle talep ettiği maddi tazminat miktarını 52.108,09 TL'ye yükseltmiştir. Uyuşmazlık Hakem Heyeti davacının talebinin kısmen kabulü ile 46.295,45 TL sürekli iş göremezlik tazminatının 15/02/2019 tarihinden itibaren işleyecek yasal faiziyle birlikte davalı ... şirketinden tahsiline karar vermiş, davalı ... vekilinin itiraz başvurusu üzerine İtiraz Hakem Heyeti, başvurunun kısmen kabulü ile 38.937,48 TL tazminatın 15/02/2019 tarihinden itibaren işleyecek yasal faiziyle birlikte davalı ... şirketinden alınarak başvurana verilmesine, fazlaya ilişkin talebin reddine karar vermiştir. Davalı vekili, İtiraz Hakem Heyeti kararının usul ve yasaya aykırı olduğunu ileri sürerek istinaf kanun yoluna başvurmuştur. Dava ve uyuşmazlık, trafik kazasından kaynaklanan bedensel zarar tazminatına ilişkindir. 5684 sayılı Sigortacılık Kanunu'nun 30'uncu maddesinin 12'nci fıkrasında beş bin TL'nin altındaki uyuşmazlıklar hakkında verilen hakem kararlarının kesin olduğu, beş bin TL ve daha üzerindeki uyuşmazlıklar hakkında verilen hakem kararlarına karşı kararın Komisyonca ilgiliye bildiriminden itibaren on gün içinde bir defaya mahsus olmak üzere Komisyon nezdinde itiraz edilebileceği, kırk bin TL'nin üzerindeki uyuşmazlıklar hakkında itiraz üzerine verilen kararlar için temyize gidilebileceği belirtilmiştir. Davacı vekili tarafından talep ve bedel arttırım dilekçeleriyle talep edilen, Uyuşmazlık Hakem Heyetince kısmen kabulüne karar verilen, davalı vekilinin itirazı üzerine İtiraz Hakem Heyetince kısmen kabulüne karar verilen uyuşmazlık konusu miktar dikkate alındığında, İtiraz Hakem Heyeti tarafından verilen karar 5684 sayılı Sigortacılık Kanunu'nun 30/12'nci maddesi gereğince kesin niteliktedir. Bu nedenle davalı vekilinin istinaf dilekçesinin 5684 sayılı Sigortacılık Kanunu'nun 30/12'nci maddesi ile HMK'nin 352/1-b maddesi gereğince reddine karar verilmesi gerektiği sonucuna varılarak aşağıdaki şekilde hüküm kurulmuştur.
+KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istinaf dilekçesinin, HMK'nin 352/1-b maddesi gereğince REDDİNE, 2-İstinaf incelemesi esastan yapılmadığından, istinaf başvurusu sırasında yatırılan istinaf karar harcının istek halinde mahkemesince yatırana iadesine, 3-İstinaf aşamasında yapılan masrafların istinaf eden üzerinde bırakılmasına, artan gider avansının İlk Derece Mahkemesince istinaf talebinde bulunana iadesine, 4-İstinaf incelemesi duruşmalı yapılmadığından, vekâlet ücreti hükmedilmesine yer olmadığına, Dosya üzerinde yapılan inceleme sonucunda, HMK'nin 362/1-a maddesi gereğince kesin olmak üzere oy birliği ile karar verildi. 29/04/2020
