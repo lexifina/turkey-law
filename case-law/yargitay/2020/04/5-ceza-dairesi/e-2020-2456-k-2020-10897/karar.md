@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/2456 E. , 2020/10897 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık, resmi belgede sahtecilik ve silahlı terör örgütüne üye olma suçlarından sanık ... hakkında yapılan yargılama sırasında; Mersin 7. Ağır Ceza Mahkemesiyle Mardin 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mardin 3. Ağır Ceza Mahkemesinin 28/02/2020 gün ve 2020/43 E. 2020/87 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 29/04/2020 tarihinde oy birliğiyle karar verildi.
