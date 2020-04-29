@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/2471 E. , 2020/10960 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Adana 14. Ağır Ceza Mahkemesiyle Malatya 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 14. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Malatya 1. Ağır Ceza Mahkemesinin 04/03/2020 gün ve 2020/93 E. 2020/83 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 29/04/2020 tarihinde oy birliğiyle karar verildi.
