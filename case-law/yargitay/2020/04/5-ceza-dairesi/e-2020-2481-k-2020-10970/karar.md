@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/2481 E. , 2020/10970 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Yüksekova Ağır Ceza Mahkemesiyle Batman 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Yüksekova Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Batman 1. Ağır Ceza Mahkemesinin 20/12/2019 gün ve 2019/874 E. 2019/897 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 29/04/2020 tarihinde oy birliğiyle karar verildi.
