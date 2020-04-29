@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/2520 E. , 2020/10861 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Baykan Asliye Ceza Mahkemesi ve İstanbul 19. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Baykan Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 19. Asliye Ceza Mahkemesinin 04/02/2020 gün ve 2020/51 E. 2020/103 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 29/04/2020 tarihinde oy birliğiyle karar verildi.
