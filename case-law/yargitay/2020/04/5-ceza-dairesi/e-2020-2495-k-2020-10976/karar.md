@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/2495 E. , 2020/10976 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sırasında; Mersin 20. Asliye Ceza Mahkemesiyle Eskişehir 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 20. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Eskişehir 3. Asliye Ceza Mahkemesinin 11/12/2019 gün ve 2019/1631 E. 2019/1211 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 29/04/2020 tarihinde oy birliğiyle karar verildi.
