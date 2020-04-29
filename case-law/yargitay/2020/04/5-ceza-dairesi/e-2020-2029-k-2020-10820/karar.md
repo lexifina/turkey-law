@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/2029 E. , 2020/10820 K.
+
+"İçtihat Metni" Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanık ... hakkında yapılan yargılama sırasında; Gaziantep 3. Ağır Ceza Mahkemesiyle Ankara 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 9. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 3. Ağır Ceza Mahkemesinin 02/01/2020 gün ve 2019/640 E. 2020/1 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 29/04/2020 tarihinde oy birliğiyle karar verildi.
