@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2020/2414 E. , 2020/10927 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 14. Ağır Ceza Mahkemesiyle Gebze 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev ve yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Gebze 8. Asliye Ceza Mahkemesi tarafından İstanbul Anadolu 14. Ağır Ceza Mahkemesine yetkisizlik ve görevsizlik kararı verildiği, ancak Gebze 8. Asliye Ceza Mahkemesi ile İstanbul Anadolu 14. Ağır Ceza Mahkemesi arasında görev uyuşmazlığı çıkmayacağı gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, İstanbul Anadolu 14. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze 8. Asliye Ceza Mahkemesinin 09/10/2019 gün ve 2019/271 E. 2019/457 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 29/04/2020 tarihinde oy birliğiyle karar verildi.
