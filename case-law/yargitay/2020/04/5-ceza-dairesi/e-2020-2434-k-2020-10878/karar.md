@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/2434 E. , 2020/10878 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... hakkında yapılan yargılama sırasında; Sinop Ağır Ceza Mahkemesiyle Ankara 11. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 11. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sinop Ağır Ceza Mahkemesinin 04/04/2019 gün ve 2019/98 E. 2019/108 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 29/04/2020 tarihinde oy birliğiyle karar verildi.
