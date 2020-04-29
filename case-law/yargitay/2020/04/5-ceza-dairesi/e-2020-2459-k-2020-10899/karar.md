@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/2459 E. , 2020/10899 K.
+
+"İçtihat Metni"Resmi belgenin düzenlenmesinde yalan beyan ve göçmen kaçakçılığı suçlarından sanık ... hakkında yapılan yargılama sırasında; İstanbul 51. Asliye Ceza Mahkemesiyle Hatay 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Hatay 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 51. Asliye Ceza Mahkemesinin 09/07/2019 gün ve 2019/394 E. 2019/539 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 29/04/2020 tarihinde oy birliğiyle karar verildi.
