@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/2452 E. , 2020/10838 K.
+
+"İçtihat Metni"Devletin birliğini ve ülke bütünlüğü bozma, silahlı terör örgütü kurma veya yönetme, terörizmin finansmanının önlenmesi hakkındaki kanuna muhalefet suçlarından sanık ... hakkında yapılan yargılama sırasında; Osmaniye 2. Ağır Ceza Mahkemesiyle İstanbul 37. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 37. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Osmaniye 2. Ağır Ceza Mahkemesinin 10/01/2020 gün ve 2019/392 E. 2020/15 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 29/04/2020 tarihinde oy birliğiyle karar verildi.
