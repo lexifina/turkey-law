@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/2420 E. , 2020/10932 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Amasya 2. Ağır Ceza Mahkemesiyle Aksaray 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Aksaray 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Amasya 2. Ağır Ceza Mahkemesinin 06/02/2020 gün ve 2020/15 E. 2020/19 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 29/04/2020 tarihinde oy birliğiyle karar verildi.
