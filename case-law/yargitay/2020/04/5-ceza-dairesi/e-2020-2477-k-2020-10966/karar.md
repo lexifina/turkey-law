@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/2477 E. , 2020/10966 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...hakkında yapılan yargılama sırasında; Amasya 1. Ağır Ceza Mahkemesiyle Muğla 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Amasya 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Muğla 1. Ağır Ceza Mahkemesinin 10/12/2019 gün ve 2019/533 E. 2019/497 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 29/04/2020 tarihinde oy birliğiyle karar verildi.
