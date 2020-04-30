@@ -1,0 +1,8 @@
+16. Ceza Dairesi 2019/10711 E. , 2020/2053 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62, 53, 58/9, 63 maddeleri gereğince mahkumiyetine dair hükme yönelik istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+İstanbul Bölge Adliye Mahkemesi 3. Ceza Dairesinin 09.05.2019 tarih ve 2019/275 - 2019/562 E, K. sayılı kararına karşı sanık ve müdafilerinin yasal süresi içerisinde temyiz başvurusunda bulundukları, ancak sanık ile müdafiinin 20.01.2020 ve 24.01.2020 tarihli dilekçeleri ile temyiz talebinden feragat ettiklerini bildirerek dosyanın kesinleştirilmesini talep ettikleri anlaşılmakla; sanık ve müdafiinin dilekçelerinin temyizden vazgeçme iradesini taşıdığı kabul edildiğinden, 5271 sayılı CMK’nın 266/1. maddesi uyarınca vazgeçme nedeniyle dosyanın inceleme yapılmaksızın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın İstanbul 26. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için İstanbul Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.04.2020 tarihinde oybirliğiyle karar verildi.
