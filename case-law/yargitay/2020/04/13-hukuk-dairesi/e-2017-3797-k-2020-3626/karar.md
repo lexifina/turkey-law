@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2017/3797 E. , 2020/3626 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı; davalının ... 4. İcra Müdürlüğü’nün 2010/1819 ve 2010/1818 Esas sayılı dosyaları üzerinden dava dışı borçlu aleyhine icra takibi başlattığını, bu takipler ile 11.02.2010, 12.02.2010, ve 19.02.2010 tarihlerinde menkul haczi neticesinde davalının dava dışı borçlunun bir kısım menkul mallarının muhafazaya altına aldırarak, yediemin sıfatıyla kendisine teslim ettirdiğini, ilgili menkullerin 15.07.2010 tarihinde davalı borçluya iade edildiğini, İİK'nun ilgili maddeleri gereğince yediemin ücretinin alacaklı tarafından peşin olarak ödenmesi gerektiğini, davalının yediemin ücretini ödememesi üzerine aleyhine icra takibi başlattığını, davalının borca itiraz ederek icra takibin durdurduğunu, davalının itirazının haksız olduğunu ileri sürerek; itirazın iptali ile takibin devamına ve davalı aleyhine alacağın %20’si oranında inkar tazminatına hükmedilmesine karar verilmesini istemiştir.
+Davalı; davaya cevap vermemiştir.
+Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+6100 sayılı HMK'nın 294.maddesi gereğince mahkeme, yargılamanın sona erdiği duruşmada hükmü vererek tefhim eder. Hükmün tefhimi her halde hüküm sonucunun duruşma tutanağına geçirilerek okunması suretiyle olur. Zorunlu nedenlerle sadece hüküm sonucunun tefhim edildiği hallerde, gerekçeli kararın tefhim tarihinden başlayarak bir ay içinde yazılması gerekir. HMK'nın 297/2 maddesi gereğince hükmün sonuç kısmında taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir. HMK'nın 298/2 maddesi gereğince de gerekçeli karar, tefhim edilen hüküm sonucuna aykırı olamaz. Esasen kısa kararı yazıp, tefhim etmekle davadan elini çekmiş olan hakimin artık bu kararını değiştirmesine yasal olanak da yoktur. Kısa kararla gerekçeli kararın birbirinden farklı olması yargılamanın aleniyeti, kararların alenen tefhim olunmasına ilişkin Anayasanın 141. maddesi ile HMK'nın yukarıda değinilen buyurucu nitelikteki maddelerine de aykırı bir durum yaratır. Ayrıca bu husus kamu düzeni ile ilgili olup, gözetilmesi yasa ile hakime yükletilmiş bir görevdir.
+Somut olayda, mahkemece, kısa kararda davanın reddine karar verilmiş gerekçede ise davanın kabulüne karar verilmesi gerekirken sehven davanın reddine karar verildiği bildirilmiştir. Bu şekilde hüküm ile gerekçe arasında çelişki oluşturulması usul ve yasaya aykırı olup, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 297. maddesi gereğince hükmün bozulmasını gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 30/04/2020 gününde oybirliğiyle karar verildi.
