@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2020/373 E. , 2020/1427 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Konya 1. Ağır Ceza Mahkemesinin 2018/350-394 sayılı ilamı ile nitelikli yağma suçlarından verilen beraat hükümlerine karşı Cumhuriyet Savcısının CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Konya Bölge Adliye Mahkemesi 4. Ceza Dairesince duruşma açılarak yapılan yargılama sonucu verilen 19/12/2018 gün, 2018/211-332 sayılı mahkumiyet hükümlerine karşı sanık tarafından usulüne uygun olarak açılan temyiz davasında, Yargıtay 6. Ceza Dairesinin 20.06.2019 gün 2019/1118-3664 sayılı sanık ... hakkında mağdur ...’e yönelik eylem nedeniyle “Kısmen onama”; mağdur ...’e yönelik eylem nedeniyle verilen “Kısmen bozma” kararları üzerine dosyanın 5271 sayılı CMK’nin 307. maddesi uyarınca ilk derece mahkemesine gönderildiği, bozmaya uyma kararı ile Konya 1. Ağır Ceza Mahkemesince 22.10.2019 gün 2019/417-471 sayılı ilam ile verilen “Mahkumiyet” hükmüne karşı sanık savunmanı tarafından açılan temyiz davası, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında yeniden incelenip görüşüldü;
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle verilen kararda hukuka aykırılık bulunmadığından, sanık ... savunmanının, temyiz itirazlarının reddiyle hükmün tebliğnameye uygun olarak ONANMASINA, 08.05.2020 tarihinde oy birliğiyle karar verildi.
