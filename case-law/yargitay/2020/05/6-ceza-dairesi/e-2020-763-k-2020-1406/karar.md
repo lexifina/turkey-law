@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2020/763 E. , 2020/1406 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : Eleştirerek istinaf başvurusunun esastan reddine
+
+Bakırköy 14. Ağır Ceza Mahkemesinin 2018/41 Esas, 2019/25 Karar sayılı ilamı ile nitelikli yağma suçundan verilen mahkumiyet hükmüne karşı, sanık ... savunmanının CMK'nin 272 ve müteakip maddeleri uyarınca istinaf kanun yoluna başvurması üzerine; İstanbul Bölge Adliye Mahkemesi 6. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 09.04.2019 gün, 2019/1003 Esas, 2019/1018 Karar sayılı "Eleştirerek istinaf başvurusunun esastan reddi" kararına karşı, sanık ... ve savunmanı tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü:
+Diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+1- Oluş ve dosya kapsamına göre, yağma suçunu işlemek amacıyla, siperli şapka ile yüzünün diğer bölümlerini açık bırakacak şekilde kapatan sanık ile mağdurun boğuşması sırasında, şapkanın düştüğü ve sanığın yüzünün açıldığı ancak sanığın yüzü yere yakın olduğu için mağdurun tam olarak yüzünü göremediği dikkate alındığında, sanığın kendini tanınmayacak bir hale koymasından bahsedilemeyeceği dikkate alınmadan 5237 sayılı TCK'nin 149/1. maddesinin uygulama koşulları oluşmayan (b) bendine yer verilerek, olayla nispetli olmayan şekilde temel ceza belirlenmesi,
+2- "Değer azlığının" 5237 sayılı Yasaya özgü ayrı ve yeni bir kavram olduğu, yasa koyucunun amacı ve suçun işleniş biçimi, olayın özelliği ve sanığın özgülenen kastı da gözetilmek suretiyle, daha çoğunu alabilme olanağı varken, yalnızca gereksinimi kadar, değer olarak da gerçekten az olan şeylerin alınması durumunda,
+yasal ve gerekçeleri de açıklanarak uygulanabileceği; somut olayda sanığın iki adet araç anahtarını yağmaladığının anlaşılması karşısında, koşulları oluşmadığı halde aynı Yasanın 150/2. maddesiyle cezadan indirim yapılması,
+Bozmayı gerektirmiş, sanık ... ve savunmanının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, İstanbul Bölge Adliye Mahkemesi 6. Ceza Dairesinin 09.04.2019 tarih, 2019/1003 Esas, 2019/101 Karar sayılı "Eleştirerek istinaf başvurusunun esastan reddi" hükmünün 5271 sayılı CMK'nin 302/2. maddesi ve fıkrası uyarınca, açıklanan nedenlerle istem gibi BOZULMASINA, 5320 sayılı Yasanın 8/1. maddesi aracılığı ile 1412 sayılı CMUK’un 326/son maddesi uyarınca sanığın kazanılmış hakkının korunmasına, CMK'nin 7165 sayılı Kanun ile değişik 304. maddesi gereğince, dosyanın Bakırköy 14. Ağır Ceza Mahkemesine gönderilmesine, 08.05.2020 tarihinde oybirliğiyle karar verildi.
