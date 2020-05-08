@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2020/231 E. , 2020/1405 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun düzeltilerek esastan reddine
+
+Vezirköprü Ağır Ceza Mahkemesinin 2018/66 Esas ve 2019/4 Karar sayılı ilamı ile nitelikli yağma suçundan verilen mahkumiyet kararına karşı, sanık ... savunmanının, CMK 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Samsun Bölge Adliye Mahkemesi 4. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 11.07.2019 gün, 2019/846 Esas ve 2019/2038 Karar sayılı "Düzeltilerek istinaf başvurusunun esastan reddi" kararına karşı sanık ... savunmanınca usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçelerinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... savunmanının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, Samsun Bölge Adliye Mahkemesi 4. Ceza Dairesi’nin 11.07.2019 gün, 2019/846 Esas, 2019/2038 Karar sayılı "Düzeltilerek istinaf başvurusunun esastan reddi" hükmünün tebliğnameye uygun olarak ONANMASINA, CMK‘nin 7165 sayılı Kanun ile değişik 304. maddesi gereğince, dosyanın Vezirköprü Ağır Ceza Mahkemesine; kararın bir örneğinin Samsun Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmesine, 08.05.2020 tarihinde oy birliğiyle karar verildi.
