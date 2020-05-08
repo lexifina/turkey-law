@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2020/720 E. , 2020/1410 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : Mahkumiyet
+
+Ankara 3. Ağır Ceza Mahkemesinin 2018/153 Esas, 2019/97 Karar sayılı ilamı ile sanık ... hakkında yağmaya teşebbüs suçundan verilen mahkumiyet kararına karşı, sanık savunmanının CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurmaları üzerine; Ankara Bölge Adliye Mahkemesi 13. Ceza Dairesince duruşmalı olarak yapılan inceleme sonucu verilen 14.05.2019 gün, 2019/1161 Esas, 2019/934 Karar sayılı "Ankara 3. Ağır Ceza Mahkemesinin 2018/153 Esas, 2019/97 Karar sayılı ilamındaki mahkumiyet hükmünün 5271 sayılı CMK’nin 280/2. maddesi uyarınca kaldırılarak, sanık ...’in 5237 sayılı TCK'nin 149/1-a-d-h, 35/2, 62, 58, 53. maddeleri gereğince 7 yıl 6 hapis cezası ile cezalandırılması” kararına karşı, sanık savunmanı tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçelerinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+15.04.2020 gün ve 13100 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanunun 10. maddesi ile 5237 sayılı TCK'nin 53. maddesinde yapılan değişikliğin, infaz aşamasında gözetilmesi olanaklı görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre, sanık ... hakkında yağmaya teşebbüs suçundan ilk derece mahkemesi kararının kaldırılarak nitelikli yağmaya teşebbüs suçundan yeniden kurulan mahkumiyete dair hükümde hukuka aykırılık bulunmadığından, sanık ... savunmanının temyiz itirazlarının reddiyle, Ankara Bölge Adliye Mahkemesi 13. Ceza Dairesinin 14.05.2019 gün, 2019/1161 Esas, 2019/934 Karar sayılı hükmünün tebliğnameye uygun olarak ONANMASINA, dosyanın ilk derece mahkemesine gönderilmesine, 08.05.2020 tarihinde oy birliğiyle karar verildi.
