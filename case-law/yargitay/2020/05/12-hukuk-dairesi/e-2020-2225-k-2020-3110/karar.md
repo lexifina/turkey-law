@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2020/2225 E. , 2020/3110 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+
+Yerel Mahkemece bozma üzerine verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan inceleme;
+İİK'nın 345/a maddesindeki suçun oluşabilmesi için, aynı Kanun'un 179 ve 6102 sayılı TTK.'nun 376. maddesinde öngörülen koşullarda şikayet tarihi itibariyle şirketin aktif ve pasif durumunun belirlenerek sonucuna göre şirketin iflasının istenmesi şartlarının bulunup bulunmadığının tespit edilmesi gerektiği cihetle; öncelikle borçlu şirketin kayıtlı olduğu vergi dairesinden muhasebecisi belirlenip buradan veya zabıta marifetiyle ticari defterler temin edilip, borçlu şirkete ait ticari defterler, bilançolar ve banka hesapları üzerinde karşılaştırmalı olarak bilirkişi incelemesi yaptırılması, ticari defterler ve diğer deliller bu şekilde de temin edilemediği takdirde bilanço ve dosya içerisindeki mevcut deliller üzerinden bilirkişi incelemesi yaptırılıp, aldırılacak olan bilirkişi raporuna göre şikayetin süresinde olması halinde şikayet tarihi olan 11.07.2014 tarihi itibariyle şirketin iflasının istenmesi şartlarının oluşup oluşmadığı saptanıp sonucuna göre sanığın hukuki durumunun tayini gerekirken, eksik kovuşturma ile yazılı şekilde şikayet hakkının düşürülmesine karar verilmesi,
+Kanuna aykırı ve şikayetçi vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye aykırı olarak HÜKMÜN, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 11/05/2020 tarihinde oy birliğiyle karar verildi.
