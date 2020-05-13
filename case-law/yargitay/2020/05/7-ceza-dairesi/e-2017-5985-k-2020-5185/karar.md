@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2017/5985 E. , 2020/5185 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Katılan ... İdaresi vekili yerine dosyanın tarafı olmayan Tütün ve Alkol Piyasası Düzenleme Kurumu vekiline hükmün tefhim edilmesi karşısında hükmün katılan ... İdaresi'nin yokluğunda verildiği ve sanık ...'nın yokluğunda verilen mahkumiyet hükmünü içerir gerekçeli kararın aynı konutta birlikte oturan kızının imzasına 24.02.2015 tarihinde tebliğ edilmiş ise de, tebligat tarihinde cezaevinde bulunan sanık yerine kızı imzasına yapılan tebligatın usulsüz olduğundan öğrenme üzerine sanığın katılan ... İdaresi'nin temyiz isteği yasal süresinde kabul edilerek;
+Suç vasfına göre sanıkların eyleminin 5607 sayılı Yasanın 3/5. maddesi kapsamında kaldığı gözetilerek yapılan incelemede;
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanunun 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+Bozmayı gerektirmiş, katılan ... İdaresi vekili ile sanıklar ..., ... ve ...'nın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 13.05.2020 tarihinde oy birliğiyle karar verildi.
