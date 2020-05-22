@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2020/985 E. , 2020/1499 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun ayrı ayrı esastan reddi
+
+Bakırköy 6. Ağır Ceza Mahkemesinin 19.10.2018 gün 2017/303 Esas ve 2018/518 Karar sayılı ilamı ile; sanıklar ... ve ... hakkında yağma suçundan kurulan ayrı ayrı mahkumiyet hükümlerine karşı, sanık ... ve ... savunmanının CMK 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; İstanbul Bölge Adliye Mahkemesi 6. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 12.03.2019 gün, 2019/403 Esas ve 2019/695 Karar sayılı ilamı ile sanıklar ... ve ... hakkında yağma suçundan "İstinaf başvurusunun ayrı ayrı esastan reddine" ilişkin kararlara karşı, sanık ... ve ... savunmanınca usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde ileri sürülen hukuka aykırılıklar CMK.nun 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+15.04.2020 gün ve 13100 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile 5237 sayılı TCK'nin 53. maddesinde yapılan değişikliğin, infaz aşamasında gözetilmesi olanaklı görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre, sanık ... ve sanık ... savunmanının temyiz itirazlarının CMK'nın 302/1. maddesi gereğince esastan reddiyle, usul ve kanuna uygun bulunan İstanbul Bölge Adliye Mahkemesi 6. Ceza Dairesinin 12.03.2019 gün, 2019/403 Esas ve 2019/695 Karar sayılı hükmünün tebliğnameye uygun olarak ONANMASINA, CMK'nin 7165 sayılı Kanun ile değişik 304. maddesi gereğince dosyanın Bakırköy 6. Ağır Ceza Mahkemesine gönderilmesine ilişkin oybirliğiyle alınan karar, 22.05.2020 tarihinde oy birliğiyle karar verildi.
