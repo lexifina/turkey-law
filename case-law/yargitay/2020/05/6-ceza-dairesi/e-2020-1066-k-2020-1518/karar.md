@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2020/1066 E. , 2020/1518 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+Alaşehir Ağır Ceza Mahkemesinin 2019/157-194 sayılı kararı ile sanık ... hakkında yağma suçundan TCK’nin 149/1-a-d, 35. madde ve fıkraları uyarınca verilen 2 kez “ 9 yıl 4 ay 15 gün ” mahkumiyet hükmüne karşı, sanık savunmanının CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; İzmir Bölge Adliye Mahkemesi 5. Ceza Dairesinin 08.01.2020 gün, 2019/3954 Esas, 2020/52 sayılı kararıyla duruşma açılarak yapılan yargılama sonucu ilk derece mahkemesinin mahkumiyet hükmü kaldırılarak TCK’nin 149/1-a-d, 35, 62. maddeleri ve fıkraları uyarınca “5 yıl” mahkumiyet hükmüne karşı, sanık savunmanı tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf başvurusu üzerine duruşma açılarak yapılan yargılama sonunda verilen kararda hukuka aykırılık bulunmadığından, sanık ... savunmanının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, İzmir Bölge Adliye Mahkemesi 5. Ceza Dairesince duruşma açılarak yapılan yargılama sonucu verilen 08.01.2020 gün, 2019/3954 Esas, 2020/52 sayılı kararının tebliğnameye uygun olarak ONANMASINA, 22/05/2020 tarihinde oy birliğiyle karar verildi.
