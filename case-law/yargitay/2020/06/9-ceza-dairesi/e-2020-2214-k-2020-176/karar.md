@@ -1,0 +1,14 @@
+9. Ceza Dairesi 2020/2214 E. , 2020/176 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Tefecilik yapmak
+Hüküm : TCK'nın 241/1, 53/1, 52/2, 51. maddeleri gereğince erteli 2 yıl hapis, 100 TL adli para cezası, hak yoksunluğu
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+1- Tefecilik suçunda suç tarihinin kazanç elde etmek için ödünç paranın verildiği tarih, zincirleme suçlarda ise son suçun işlendiği gün olduğu Dairemizce de benimsenen Ceza Genel Kurulunun 12/05/2015 tarihli ve 2014/4655 Esas, 2015/152 sayılı Kararında da açıklandığı üzere, değişik zamanlarda birden fazla kişiye kazanç karşılığı ödünç para verilmesi halinde zincirleme tefecilik suçunun oluşacağı nazara alındığında; UYAP kayıtlarına göre sanık ... hakkında suç tarihi 2009 olan tefecilik suçundan Konya 5. Asliye Ceza Mahkemesinin 2015/200 Esas sayılı dosyasının açık olduğunun anlaşılması karşısında, anılan davanın akıbetinin araştırılması, derdest ise bu dava ile birleştirilmesi, karar verilmiş ve kesinleşmiş ise onaylı örneklerinin getirtilerek incelenmesinden sonra suç ve iddianame tarihlerine göre eylemler arasında hukuki kesintinin oluşup oluşmadığının ve zincirleme suç hükümlerinin uygulanıp uygulanmayacağının saptanması, zincirleme suç hükümlerinin uygulanması gerektiğinin belirlenmesi halinde sanığa TCK'nın 241. maddesi gereğince verilecek cezadan aynı Kanunun 43. maddesi uyarınca artırım yapıldıktan sonra kesinleşen davada verilen cezanın mahsubu ile oluşur ise aradaki fark kadar cezaya hükmedilmesi, hukuki kesintinin gerçekleşmesi halinde ise ayrı ceza verilmesi gerektiği gözetilmeden, eksik inceleme ile yazılı şekilde sanığın mahkumiyetine karar verilmesi,
+2- Kabule göre de;
+a) Sanığın bir suç işleme kararının icrası kapsamında değişik zamanlarda birden fazla kişiye kazanç elde etmek amacıyla ödünç para verdiği kabul edilen sanık hakkında TCK'nın 43/1 maddesinin uygulanması gerektiğinin gözetilmemesi,
+b) TCK'nın 62. maddesi uyarınca sanığın geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri gibi hususları içeren takdiri indirim nedenlerinin varlığı karar yerinde tartışılıp gösterilmeden karar verilmesi,
+c) Sanık hakkında temel ceza alt sınırdan belirlendiği halde, herhangi bir yasal gerekçe gösterilmeden TCK'nın 51/3 maddesi uyarınca denetim süresinin 2 yıl olarak belirlenmesi,
+d) Anayasa Mahkemesinin 24/11/2015 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 2014/140 Esas, 2015/85 sayılı TCK'nın 53. maddesinde yer alan bazı ibarelerin iptaline ilişkin Kararının değerlendirilmesi lüzumu,
+Kanuna aykırı, sanık müdafin ve katılan Hazine vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca hükmün BOZULMASINA, 01.06.2020 tarihinde oy birliğiyle karar verildi.
