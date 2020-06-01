@@ -1,0 +1,8 @@
+17. Ceza Dairesi 2019/14163 E. , 2020/4273 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Zara Asliye Ceza Mahkemesinin 2017/37 Esas ve 2018/144 Karar sayılı ilamı ile hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından verilen mahkumiyet ve düşürülme hükümlerine karşı, sanık ve o yer Cumhuriyet Savcısının CMK'nın 272 ve müteakip maddeleri uyarınca istinaf kanun yoluna başvurması üzerine; Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesince duruşma açılarak yapılan yargılama sonucu verilen 09.04.2019 gün, 2018/2351 Esas ve 2019/762 Karar sayılı "Mahkumiyet" ve 09.05.2019 gün, 2018/2351 Esas ve 2019/762 Karar sayılı "Temyiz isteminin reddi" kararlarına karşı, sanık tarafından usulüne uygun olarak açılan temyiz davası incelenip görüşüldü:
+Sanığın SEGBİS sistemi ile yüzüne karşı verilen Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesinin 09.04.2019 tarih, 2018/2351 Esas ve 2019/762 Karar sayılı hükmün 5271 sayılı CMK'nın 291/1. maddesinde öngörülen 15 günlük yasal süreden sonra 26/04/2019 tarihinde temyiz eden sanığın temyiz isteminin süresinde olmaması nedeniyle Bölge Adliye Mahkemesi tarafından CMK'nun 296/1. maddesi ile verilen yetkiye dayanılarak reddedildiği, sanığın CMK'nun 296/2. maddesindeki düzenleme ile temyizi kabil hale getirilen bu karara karşı temyiz talebinde bulunduğu, Bölge Adliye Mahkemesince verilen temyiz isteminin reddine ilişkin 09.05.2019 tarih, 2018/2351 Esas ve 2019/762 Karar sayılı ek kararda bir isabetsizlik görülmediği anlaşılmakla, CMK'nun 302/1. maddesi uyarınca, usul ve yasaya uygun olan Bölge Adliye Mahkemesi kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİNE, 01.06.2020 tarihinde oy birliğiyle karar verildi.
