@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2018/5442 E. , 2020/4028 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK 157/1, 62, 52, 53 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, O yer Cumhuriyet savcısı ve sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Müşteki ...’ın, diğer müşteki ...'e tamir için bıraktığı 5.000 TL değerindeki Lombardini marka, turuncu renkli, büyük boy jenaratörün ... adresinde faaliyet gösteren... Elektrik ve Bobinaj isimli işyerinde müşteki ...’in bulunduğu sırada, sanığın, müşteki ...’e kendisini jeneratörün sahibi müşteki ...’ın gönderdiğini söyleyerek 250 TL tamir masrafını da ödemeden ...plaka sayılı araca yükleyip ... Mahallesinin girişinde bulunan boş bir mağazaya jeneratörü bıraktığı, bu şekilde müşteki ...’a ait jeneratörü hileli davranışlarla müşteki ...’den alıp götürdüğü ve üzerine atılı dolandırıcılık suçunu işlediğinin iddia edildiği olayda;
+Sanık savunmasında, müşteki ...’a ait iş yerinde 18 gün süreyle çalıştığını, ancak emeğinin karşılığının tam olarak ödenmemesi sonucu bir miktar alacağının kaldığını, paraya ihtiyacı olduğu için de müştekiye ait jeneratörü sattığını beyan etmesi, müşteki ...’ın ise sanığın iş yerinde bir süre çalıştığını doğrulamakla birlikte belirttiği süre kadar çalışmadığını ve alacağının olmadığını iddia etmesine karşın, istenen HTS kayıtları içeriğinin sanığın savunmasını doğrular nitelikte olduğunun anlaşılması karşısında, sanığın eyleminin 5237 sayılı TCK’nın 159. maddesinde belirtilen “Bir hukuki ilişkiye dayanan alacağı tahsil amacıyla dolandırıcılık” suçunu oluşturduğu gözetilmeksizin suç vasfında yanılgıya düşülerek, yazılı şekilde basit dolandırıcılık suçundan mahkumiyet hükmünün tesisi,
+Kanuna aykırı olup, O yer Cumhuriyet savcısı ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 01/06/2020 tarihinde oybirliğiyle karar verildi.
