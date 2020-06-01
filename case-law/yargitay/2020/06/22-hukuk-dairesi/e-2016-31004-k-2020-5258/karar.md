@@ -1,0 +1,22 @@
+(Kapatılan)22. Hukuk Dairesi 2016/31004 E. , 2020/5258 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı-birleşen dosya davalısı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı İsteminin Özeti:
+Davacı, Köylere Hizmet Götürme Birliğinde birlik memuru olarak çalışmaya başladığını 11 yıllık birlik memurluğu görevinde kaymakamlık sekreteri olarak 1.295,00 TL ücret aldığını yıllık izin ücretlerinin ödenmediğini fazla çalışma ve ulusal bayram ve tatil günlerinde çalışmasına rağmen ücretlerinin ödenmediğini belirterek bu ücretlerin davalıdan tahsil edilmesine karar verilmesini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı, davanın reddine karar verilmesini istemiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, yapılan yargılama sonucunda yazılı gerekçeyle davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Karar, davalı-birleşen dosya davalısı vekilince temyiz edilmiştir.
+Gerekçe:
+1-Taraf ehliyeti konusu, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 114. maddenin 1. fıkrasının (d) bendi uyarınca dava şartlarındandır, davanın her aşamasında ileri sürülebilir. Taraflarca ileri sürülmese dahi gerek mahkemece, gerekse Yargıtayca tarafların bu yönde bir savunmasının olup olmadığına bakılmaksızın kendiliğinden göz önünde tutulur.
+6360 sayılı Kanun'un 1. maddesinde “...... illerinde, sınırları il mülki sınırları olmak üzere aynı adla büyükşehir belediyesi kurulmuş ve bu illerin il belediyeleri büyükşehir belediyesine dönüştürülmüştür. (2) .... büyükşehir belediyelerinin sınırları il mülki sınırlarıdır. (3) Birinci ve ikinci fıkrada sayılan illere bağlı ilçelerin mülki sınırları içerisinde yer alan köy ve belde belediyelerinin tüzel kişiliği kaldırılmış, köyler mahalle olarak, belediyeler ise belde ismiyle tek mahalle olarak bağlı bulundukları ilçenin belediyesine katılmıştır. (4) ... ve ... il mülki sınırları içerisinde bulunan köylerin tüzel kişiliği kaldırılarak bağlı bulundukları ilçe belediyesine mahalle olarak katılmıştır. (5) Birinci, ikinci ve dördüncü fıkrada sayılan illerdeki il özel idarelerinin tüzel kişiliği kaldırılmıştır. (6) Birinci ve ikinci fıkrada sayılan illerin bucakları ve bucak teşkilatları kaldırılmıştır” düzenlemesi getirilmiştir.
+Tüzel kişiliği sona eren belediyelerin devir, tasfiye ve paylaştırılma işlemlerini düzenleyen 6360 sayılı Kanun'un geçici 1. maddesinin 1. fıkrasında; devir, tasfiye ve paylaştırma işlemlerini yürütmek üzere vali tarafından, bir vali yardımcısının başkanlığında, valinin uygun göreceği kurum ve kuruluş temsilcilerinin ve ilgili belediye başkanlarının katılımıyla devir, tasfiye ve paylaştırma komisyonu kurulacağı bu komisyona yardımcı olmak üzere valinin görevlendirmesi ile alt komisyonlar da kurulabileceği, 3. fıkrasında 1. maddeye göre tüzel kişilikleri kaldırılan belediye ve köylerin personeli, her türlü taşınır ve taşınmaz malları, hak, alacak ve borçları, komisyon kararıyla ilgisine göre bakanlıklara, büyükşehir belediyesi, bağlı kuruluşu veya ilçe belediyesine devredileceği, 8. fıkrasında ise büyükşehir ilçe belediyesi olan belediyelerce yürütülen su, kanalizasyon, katı atık depolama ve bertaraf, ulaşım, her çeşit yolcu ve yük terminalleri, toptancı halleri, mezbaha, mezarlık ve itfaiye hizmetlerine ilişkin olmak üzere personel, her türlü taşınır ve taşınmaz malları ve bu hizmetlerin yerine getirilmesine yönelik yatırım, alacak ve borçları, komisyonca ilgisine göre büyükşehir belediyesi ile ilgili bağlı kuruluş arasında paylaştırılacağı düzenlenmiştir.
+Somut olayda, dava ... hasım gösterilmek sureti ile açılmış ise de kaymakamlığın tüzel kişiliği bulunmamaktadır, aynı zamanda dosya arasında bulunan devir tasfiye ve paylaştırma komisyonu kararı ile davacının ... Belediyesi'ne devredildiği anlaşılmaktadır.
+Mahkemece, 6100 sayılı Kanun'un 124. maddesi gereğince husumetin doğru tarafa yöneltilmesi için davacıya mehil verilerek, ... Belediyesi'ne dava dilekçesi ve duruşma günü tebliğ edilip davaya iştiraki sağlanmalı, bu davalının göstereceği deliller de gözetilerek, sonucuna göre karar verilmelidir.
+Sonuç: Temyiz olunan kararın yukarıda yazılı sebeplerden BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 01/06/2020 gününde oybirliğiyle karar verildi.
