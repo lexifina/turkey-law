@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2018/4413 E. , 2020/3007 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki rücuen tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili; 17.11.2010 günü meydana gelen ve müvekkil şirkete ZMSS ile sigortalı olan, davalının sigortalısı olduğu aracın yaptığı tek taraflı kazada araç içinde bulunan ve ölen ... İrten mirasçılarına müvekkili şirket tarafından toplam 8.941,71 TL ödendiğini, karacın keyif verici maddeler alınmış iken kullanılması nedeniyle davalının araç maliki sıfatıyla sorumluluğu olduğunu, rücu hakkı olduğunu belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 8.900 TL'nin bedelin ödeme tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan rücuen tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı davanın reddini savunmuşlardır.
+Mahkemece, toplanan deliller ve tüm dosya kapsamına göre, davanın talep gibi kabulü ile 8.900, 00 TL'nin ödeme tarihi olan 18.11.2011 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan rücuen tahsiline karar verilmiş; davalı vekili tarafından tarafından temyiz edilen karar, Dairemizin 2014/23587 Esas 2017/4708 K. sayılı kararı ile, "...somut olayda, araç sürücüsü olduğu kabul edilen ve kazada vefat eden Turgay Aslan'ın otopsi raporunda kan ve idrarında esrar maddesine rastlandığı belirtilmiştir. Ancak Mahkemece, kazanın salt uyuşturucu/ keyif verici maddenin trafik kazasına etkisi olup olmadığı araştırılmadan 24.01.2014 tarihli kusur ve hasara ilişkin heyet raporuna göre karar verilmiştir. Eksik inceleme ile hüküm kurulamaz.
+Bu durumda Mahkemece; İTÜ veya Karayolları Trafik Fen heyeti gibi kuruluşlardan seçilecek trafik uzmanı ile nöroloji uzman doktorundan oluşturulacak bilirkişi kurulundan inceleme yaptırılarak, olayın meydana geliş şekli, yol ve hava durumu nazara alınarak trafik kazasının münhasıran keyif verici maddenin etkisi altında meydana gelip gelmediği, alkolden başka etkilerinde bulunup bulunmadığı konularında ayrıntılı, gerekçeli ve denetime açık rapor alınarak sonucuna göre karar verilmesi gerekirken eksik inceleme yazılı şekilde hüküm kurulması doğru görülmemiştir" gerekçesi ile bozulmuştur.
+Mahkemece, bozmaya uyularak toplanan deliller ve tüm dosya kapsamına göre davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece, uyulan bozma kararı gereğince hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 18,50 TL kalan onama harcının temyiz eden davacıdan alınmasına, 01/06/2020 gününde oybirliğiyle karar verildi.
