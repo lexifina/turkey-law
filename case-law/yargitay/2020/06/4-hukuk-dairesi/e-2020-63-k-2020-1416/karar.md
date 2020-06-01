@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2020/63 E. , 2020/1416 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 23/01/2009 gününde adli yardım talepli olarak verilen dilekçe ile haksız eylem nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece adli yardım talebi kabul edilerek yapılan yargılama sonunda; davalılardan ... ve ... aleyhine açılan davanın reddine, davalılardan ... aleyhine açılan davanın kısmen kabulüne dair verilen 21/03/2019 günlü kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylem nedeniyle maddi ve manevi tazminat istemine ilişkindir. Mahkemece, davalılardan ... ve ... aleyhine açılan davanın reddine, davalılardan ... aleyhine açılan davanın kısmen kabulüne karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosyanın incelenmesinde; vekaletnamesinde davadan feragat yetkisi bulunan davacı ... vekili Avukat ...’nun 11/11/2019 tarihli dilekçe ile davadan feragat ettiği anlaşılmıştır.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 307. ve devamı maddeleri uyarınca davadan feragat, hüküm kesinleşinceye kadar her zaman yapılabilir ve kesin hükmün sonuçlarını doğurur. Feragat, niteliği gereği karşı tarafın kabulüne bağlı olmayan tek taraflı irade beyanı ile davayı sonuçlandıran bir usul işlemidir. Temyiz aşamasında hüküm henüz kesinleşmemiş olduğundan, davadan feragat edilmesi de mümkündür. Bu aşamada feragat hakkında karar verme yetkisi yerel mahkemeye ait olduğuna göre, davacının davadan feragat beyanı hakkında bir karar verilmek üzere hükmün bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 01/06/2020 gününde oy birliğiyle karar verildi.
