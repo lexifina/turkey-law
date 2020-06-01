@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2016/20702 E. , 2020/6647 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+Kabule göre;
+Sanıklarda 3.025 adet cep telefonu, 2.160 adet cep telefonu bataryası ve 12.756 adet zayıflama hapı ele geçen olayda; sanık ...'ın mahkemede usulüne uygun olarak alınan ifadesinde, eşyaların kaçak olmadığını beyan ile Murat İthalat-İhracat firmasına ait 27.01.2014 tarih, 001545 seri nolu faturayı sunması karşısında; gerçeğin kuşkuya yer bırakmayacak şekilde belirlenmesi açısından, faturayı düzenleyen firma yetkilisinin dinlenip, faturanın firmasına ait olup olmadığının sorulması, suça konu eşyaları sattığını kabul etmesi halinde, faturanın olayda yakalanan eşyalara uygunluk arz edip etmediğinin, firmanın defterinde kayıtlı olup olmadığının tespiti ile ilgili Gümrük İdaresinden gümrük giriş beyannameleri tüm ekleriyle birlikte getirtilip, dava konusu tüm belgeler konusunda uzman bilirkişiye tevdi edilerek cins, miktar, menşei ve sair özellikleri itibarıyla ayniyet tespiti yapılarak ithale kadar inilmek suretiyle zincirleme menşei araştırmasının tamamlanarak sonucuna göre bir hüküm kurulması gerekirken eksik incelemeye dayalı olarak yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 01.06.2020 tarihinde oy birliğiyle karar verildi.
