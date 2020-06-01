@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2018/6657 E. , 2020/3910 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanık hakkında,
+1-Katılanlar ....Gıda A.Ş. ve Karaca Züccaciye Ticaret ve Sanayi A.Ş. 'ye yönelik eylemleri nedeniyle; TCK’nın 157/1, 52 ve 53. maddeleri gereği mahkûmiyet (2 kez)
+2-Katılan ...Gıda İnş. Tem. Kozm. Sanayi ve Ticaret Ltd. Şti.'ne yönelik eylemi nedeniyle; TCK’nın 157/1, 35/2, 52 ve 53 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığa atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK.nın 253. ve 254. madde fıkraları gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaştırma bürosuna tevdii edildiği ancak; uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Sanığın, katılan şirketlerin yetkililerini arayarak taklit ürünlerinin satıldığını, bunların yerlerini gösterebileceğini söyleyerek para istediği, ancak bu yerleri göstermediği ve katılan ... Züccaciye Ticaret ve Sanayi A.Ş.'den 300 TL, yine katılan ...Ş.'den 500 TL haksız menfaat temin ettiği, katılan...Gıda İnş. Tem. Kozm. Sanayi ve Ticaret Ltd. Şti.'ni aradığında 2.500 TL para istediği ancak şirket yetkilisinin bu tür olaylardan haberi olduğu için para vermediği, bu suretle sanığın katılanlar ....Gıda A.Ş. ve Karaca Züccaciye Ticaret ve Sanayi A.Ş. 'ye yönelik dolandırıcılık, katılan...Gıda İnş. Tem. Kozm. Sanayi ve Ticaret Ltd. Şti.'ne yönelik dolandırıcılığa teşebbüs suçunu işlediği iddia edilen olayda, sanık savunması, katılan şirket yetkilisi beyanları, tutanaklar ile dosya kapsamına göre sanığın mahkumiyetine ilişkin mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiş, sanığın katılan...Gıda...Gıda İnş. Tem. Kozm. Sanayi ve Ticaret Ltd. Şti.'ne yönelik eyleminde suçun unsurlarının oluştuğu ve eylemin teşebbüs aşamasında kaldığı anlaşılmakla suçun unsurlarının oluşmadığına yönelik tebliğnamedeki bozma isteyen görüşe iştirak edilmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın atılı suçu işlemediğine, kararın usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 01/06/2020 tarihinde oybirliğiyle karar verildi.
