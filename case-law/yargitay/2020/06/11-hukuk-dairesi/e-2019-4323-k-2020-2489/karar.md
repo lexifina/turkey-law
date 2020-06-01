@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2019/4323 E. , 2020/2489 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 11. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada...1. Asliye Hukuk Mahkemesince verilen 19/12/2017 tarih ve 2017/44 E- 2017/508 K. sayılı kararın davacı tarafından istinaf edilmesi üzerine, istinaf isteminin esastan reddine dair ... Bölge Adliye Mahkemesi 11. Hukuk Dairesi'nce verilen 11/04/2019 tarih ve 2018/907 E- 2019/567 K. sayılı kararın Yargıtay'ca incelenmesi davacı tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı, keşidecisi olduğu çeki Şanlıurfa’da kaybettiğini ve çekin ziya nedeniyle iptali için dava açtığını, dava devam ederken davalının çekin kendisinde bulunduğunu belirterek davaya müdahil olduğunu ve kendisi hakkında çeke dayalı olarak takip başlattığını, davalı ve çeki davalıya ciro eden cirantayla hiçbir ticari ilişkisinin bulunmadığını ve davalının iyi niyetli hamil olmadığını ileri sürerek, çekin istirdadına karar verilmesini istemiştir.
+Davalı şahısça, cevap dilekçesi sunulmamıştır.
+İlk derece mahkemesince, iddia, savunma ve tüm dosya kapsamına göre, davaya konu çekte yer alan ciro silsilesinde kopukluk bulunmadığından davalının yetkili hamil olduğu, davacının mülga TTK’nın 704. maddesine göre, davalının çeki kötü niyetle iktisap ettiğini veya çeki iktisapta ağır kusurlu olduğunu ispatlayamadığı gerekçesiyle davanın reddine karar verilmiştir.
+Karara karşı davacı tarafından istinaf kanun yoluna başvurulmuştur.
+İstinaf mahkemesince yapılan yargılama sonucunda, davacının istinaf başvurusunun esastan reddine karar verilmiştir.
+Kararı, davacı temyiz etmiştir.
+Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kuralları gözetildiğinde İlk Derece Mahkemesince verilen kararda bir isabetsizlik olmadığının anlaşılmasına göre yapılan istinaf başvurusunun HMK'nın 353/b-1 maddesi uyarınca Bölge Adliye Mahkemesince esastan reddine ilişkin kararın usul ve yasaya uygun olduğu kanısına varıldığından Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarda açıklanan nedenlerle, davacının temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının Bölge Adliye Mahkemesine gönderilmesine, aşağıda yazılı bakiye 10,00 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 01/06/2020 tarihinde kesin olarak oybirliğiyle karar verildi.
