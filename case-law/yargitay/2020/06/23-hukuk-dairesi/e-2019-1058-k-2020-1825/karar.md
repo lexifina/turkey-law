@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2019/1058 E. , 2020/1825 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki rücuen alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın usulden reddine yönelik verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili ile davalı arasında hizmet alım sözleşmesi bulunduğunu, sözleşme kapsamında davalı tarafından çalıştırılan dava dışı işçinin müvekkili aleyhine açtığı işçilik alacakları ile ilgili davanın işçi lehine sonuçlandığını ve bu kapsamda müvekkili tarafından dava dışı işçiye icra takibi sonucunda ödeme yapıldığını, sözleşme hükümlerine göre işçilik alacaklarından davalının sorumlu olduğunu ileri sürerek müvekkili tarafından ödenen 9.474,71 TL bedelin 05.11.2015 ödeme tarihinden itibaren işleyecek ticari avans faizi ile birlikte davalıdan rücuen tahsilini talep ve dava etmiştir.
+Davalı vekili, müvekkili şirketin adresi İstanbul olduğundan yetkili mahkemenin de İstanbul Asliye Hukuk Mahkemesi olduğunu savunarak görev ve yetki itirazında bulunmuştur.
+Mahkemece, HMK'nın 6. maddesine göre genel yetkili mahkemenin, davalı gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesi olduğu, davalının ikamet adresinin de İstanbul olması sebebiyle yetkili yerin İstanbul Mahkemeleri olduğu tespit edildiği gerekçesiyle davalının yetki itirazının kabulüne dava dilekçesinin yetkisizlik nedeni ile usulden reddine, talep halinde ve karar kesinleştiğinde dosyanın yetkili İstanbul Asliye Hukuk Mahkemesine gönderilmesine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava, hizmet sözleşmesinden kaynaklanan rücuen tazminat istemine ilişkindir. Taraflar arasındaki sözleşmenin 38. maddesi ile uyuşmazlıklarda Ankara mahkemeleri yetkili kılınmıştır. Kaldı ki para alacağı söz konusu olduğundan HMK 10. madde yollamasıyla TBK 89/1. maddesine göre para borçları, alacaklının ödeme zamanındaki yerleşim yerinde ifa edilir. Bu durumda, mahkemece, uyuşmazlığın esası incelenerek sonucuna göre bir karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru görülmemiş hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz edene iadesine, karar düzeltme yolu kapalı olmak üzere 01.06.2020 tarihinde oy birliğiyle karar verildi.
