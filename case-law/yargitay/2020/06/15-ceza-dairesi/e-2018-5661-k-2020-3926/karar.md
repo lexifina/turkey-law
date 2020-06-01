@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2018/5661 E. , 2020/3926 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK 157/1, 62, 52, 52/4, 53, 58 maddeleri gereği mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığa atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK.nın 253. ve 254. madde fıkraları gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaşma bürosuna tevdii edildiği ancak; uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Sanığın eşinin eczacı olduğunu ve eşine eczane açmak için iş yeri kiraladığını, bu iş yerini temizletmek istediğini söyleyerek 250 TL karşılığında temizlemesi için katılanla anlaştığı, sanığın gösterdiği işyerinin temizlendiği sırada sanığın mobilya ve ultrason cihazı alacağını, hesabına para yatacağını, üzerinde para olmadığını belirterek katılandan 250 TL para ile cep telefonu şarjının bittiğini belirterek cep telefonunu alarak ayrıldığı, sonrasında sanığın geri dönmediği bu suretle sanığın dolandırıcılık suçunu işlediği iddia edilen olayda; sanık savunması, katılan beyanı, teşhis tutanağı ile dosya kapsamından, sanığın atılı suçu işlediğinin sabit olduğu gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Sanığın tekerrüre esas alınan ...35.Asliye Ceza Mahkemesi'nin 27/09/2012 tarih, 2011/325 Esas, 2012/1667 Karar sayılı ilamına konu TCK 157/1 maddesindeki dolandırıcılık suçunun 02/12/2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nin 253. maddesine göre uzlaşma kapsamına alındığı anlaşılmakla; bu suç yönünden uyarlama yargılaması yapılıp yapılmadığı araştırılıp tekerrüre esas olmaması halinde adli sicil kaydındaki diğer ilamlar incelenerek tekerrür hükümlerinin uygulanıp uygulanmayacağı hususunun infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın bir nedene dayanmayan ve hakkında beraat kararı verilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 01/06/2020 tarihinde oybirliğiyle karar verildi.
