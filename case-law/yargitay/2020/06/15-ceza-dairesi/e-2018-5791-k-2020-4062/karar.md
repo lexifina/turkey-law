@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2018/5791 E. , 2020/4062 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK.nın 157/1 ,52/2-4, 53, 58 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dairemizin bozma ilamı doğrultusunda dosyanın uzlaştırma bürosuna gönderildiği, ancak; uzlaştırmanın sağlanamadığı belirlenerek yapılan incelemede;
+Katılan ...'ın olay günü birikmiş su paralarını ödemek üzere... Belediye Başkanlığı binasına gittiği, burada karşılaştığı sanık ...'nın katılana "Sana yardımcı olayım, sen babamın dostusun" dediği, sanık ile katılanın birlikte belediyenin su servisinde bulunan görevlinin yanına giderek katılanın 650,00 TL borcunun olduğunu öğrendikleri, birlikte belediye binasından ayrılırken sanığın katılana "Sen parayı bana ver, ben yatırayım" dediği, yaşlı olan katılanın sanığı belediye görevlisi zannederek üzerinde bulunan 2.000,00 TL yi sanığa verdiği ve beraber yürümeye başladıkları, katılanın sanığa parayı saymak istediğini söylediği, fakat sanığın parayı aldıktan sonra hızlı adımlarla katılanın yanından ayrılarak gözden kaybolduğu; bu şekilde sanığın elde ve üstte taşınan eşyayı özel beceri ile çekip almak suretiyle hırsızlık suçunu işlediği iddia edilen olayda; her ne kadar sanık savunmalarında... İlçesine hiç gitmediğini, atılı suçu işlemediğini belirtse de; katılanın aşamalardaki istikrarlı beyanları, tanık anlatımları, CD inceleme tutanağı, bilirkişi CD inceleme raporu, uzlaştırmanın sağlanamadığına dair rapor ve dosya kapsamı birlikte değerlendirildiğinde; sanığın dolandırıcılık suçunu işlediğinin sabit olduğu gerekçesine dayanan mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın fazla ceza tayin edildiği ve uzlaşma hükümlerinin uygulanması gerektiği gerekçesine ilişkin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 01/06/2020 tarihinde oybirliğiyle karar verildi.
