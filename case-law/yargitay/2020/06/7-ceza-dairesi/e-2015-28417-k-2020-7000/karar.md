@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2015/28417 E. , 2020/7000 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Gıyabi kararın sanık ... 'ya 7201 sayılı Yasanın 10. maddesi uyarınca dosya kapsamına göre bilinen en son adresi olan ".... Mah. .... Cad. No:98 İç Kapı No:1 ...." adresine 7201 sayılı Yasanın 21/1. maddesi uyarınca 31.12.2013 tarihinde tebliğ edildiği, Yargıtay Cumhuriyet Başsavcılığı'nca bu adrese yapılan tebligatta, tebliğ şerhinde “tebliğ memuru tarafından 2 nolu ihbarname kağıdının muhatabın kapısına yapıştırıldığına dair bir açıklama yer almadığından” usulsüz olduğu belirtilerek 15.06.2015 tarih, 7-2014/62321 sayılı eksiklik giderme yazısıyla gerekçeli kararın sanığa usulüne uygun olarak yapılması için dosyayı mahkemesine iade ettiği, mahkemece 7201 sayılı Yasanın 10. maddesi uyarınca gerekçeli kararın sanığa dosya kapsamına göre bilinen en son adresi olan yukarıda belirtilen aynı adrese usulüne uygun olarak tebliğ edilmesi gerekirken, doğrudan 7201 sayılı Yasanın 21/2. maddesi uyarınca MERNİS adresi olan ".... Mah. .... Cad. No:123 İç Kapı No:1...." adresine tebliğ edildiği cihetle yapılan tebligatın usulüne uygun olmadığı anlaşıldığından, gerekçeli kararın sanığa, yukarıda zikredildiği şekilde, usulüne uygun olarak tebliği ile temyiz edilmesi halinde bu hususta ek tebliğname düzenlendikten sonra iadesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 01.06.2020 tarihinde oy birliğiyle karar verildi.
