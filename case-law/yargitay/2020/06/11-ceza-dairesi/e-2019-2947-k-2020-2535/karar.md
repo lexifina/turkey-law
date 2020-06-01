@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2019/2947 E. , 2020/2535 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme, defter ve belge gizleme
+HÜKÜM : Defter ve belge gizleme suçundan: Düşme
+Sahte fatura düzenleme suçundan: Beraat
+
+1-"Defter ve belge gizleme" suçundan verilen düşme hükmüne yönelik temyiz talebinin incelenmesi:
+Mahkeme tarafından yazılan 17.06.2011 ve 25.09.2018 tarihli müzekkereler ile atılı suça ilişkin mütalaa istenmesine rağmen, verilmiş bir mütalaa bulunmadığının anlaşılması karşısında, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Bozmaya uyularak yapılan yargılamada, sanık hakkında açılan kamu davasının 5271 sayılı CMK'nin 223/8. maddesi uyarınca düşmesine karar verilmesi gerektiği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, katılan vekilinin temyiz nedenleri yerinde görülmemiş olduğundan, hükmün ONANMASINA,
+2-“2009 takvim yılında sahte fatura düzenleme” suçundan verilen beraat hükmüne yönelik temyiz talebinin incelenmesi:
+... Temizlik İth. İhr. San. Tic. Ltd. Şti.’nin yetkilisi olan sanığın, gerçek bir mal teslimi veya hizmet ifasında bulunmaksızın 2009 takvim yılında sahte fatura düzenlediğinin iddia olunması; davanın dayanağını oluşturan 27.09.2010 tarih ve VDENR-2010-2666/33 sayılı vergi tekniği raporunda, 2009 yılı KDV matrahları ilk 5 ayda 621.155,74 TL iken, bu tutarın hisse devrinin gerçekleştiği 2009/Haziran ayı ile yıl sonu arasında yaklaşık olarak 19 kat artış göstererek 11.981.464,06 TL olduğu, bunun yanında form BS ile 6.649.730 TL satış bildiriminde bulunulmasına karşın BA formları ile mal ve hizmet aldığını beyan eden mükelleflerin toplam alış tutarlarının 17.727.660 TL düzeyine ulaştığı, bu ölçekte bir ticari faaliyetin olması için gerekli araç, bina, makine-teçhizatın bulunmadığı, mal alışlarının büyük çoğunluğunu gerçekleştirdiği Ortadoğu Medikal Itriyat Ltd. Şti. hakkında sahte fatura düzenleme suçundan vergi tekniği raporu düzenlendiği, ayrıca 2009 vergilendirme döneminde muhtasar beyannamelerine rastlanmadığı ve mükellef kurumun gerçekte personel istihdam etmediği şeklinde tespitlere yer verilmesi ile Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu'nun 08.11.2018 tarihli 2018/427 Esas ve 2018/517 Karar sayılı ilamında da belirtildiği üzere, sahte fatura düzenleme ve kullanma suçlarında suça konu faturaların, 213 sayılı VUK'nin 230. maddesine göre yalnızca unsurlarının tespiti amacıyla incelenmesinde zorunluluk bulunmadığının anlaşılması karşısında; sanığın unsurları itibarıyla oluşan ve sübuta eren atılı suçtan mahkûmiyeti yerine beraatine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA,
+01.06.2020 tarihinde oy birliğiyle karar verildi.
