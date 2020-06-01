@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2020/798 E. , 2020/1566 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+Bakırköy 17. Ağır Ceza Mahkemesi 17/01/2019 tarih, 2018/393 Esas ve 2019/29 Karar sayılı ilamı ile nitelikli yağma suçundan verilen mahkumiyet hükmüne karşı, sanık ... ve savunmanının, CMK'nin 272 ve müteakip maddeleri uyarınca istinaf kanun yoluna başvurması üzerine; İstanbul Bölge Adliye Mahkemesi 8. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 21/02/2019 gün ve 2019/701 Esas, 2019/363 Karar sayılı "Sanık hakkında TCK'nin 58.maddesi uygulanırken dayanak ilamın belirtilmediği anlaşılmakla; infaz aşamasında değerlendirilebileceği" eleştirisi ile "İstinaf başvurusunun esastan reddi'' kararına karşı, sanık ve savunmanı tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde ileri sürülen hukuka aykırılıklar CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+15.04.2020 gün ve 13100 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanunun 10. maddesi ile 5237 sayılı TCK'nin 53. maddesinde yapılan değişikliğin, infaz aşamasında gözetilmesi olanaklı görülmüştür.
+Diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+Hakkında 5237 sayılı TCK’nin 58. maddesi uyarınca mükerrirlere özgü infaz rejiminin uygulanmasına karar verilen sanık hakkında adli sicilinde yer alan hangi kaydın tekerrüre esas alındığının karar yerinde gösterilmediği, yine sanığın adli sicil kaydında görünen ilamların nitelikleri itibariyle tekerrüre esas alınamayacakları gözetilmeden, sanık hakkında 5237 sayılı TCY’nin 58/6. maddesi uyarınca cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanık ...'nın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından “TCK'nin 58. maddesinin uygulanmasına” ilişkin bölüm çıkartılarak, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, CMK'nin 7165 sayılı Kanun ile değişik 304. maddesi gereğince, dosyanın Bakırköy 17. Ağır Ceza Mahkemesine gönderilmesine, 01.06.2020 tarihinde oy birliğiyle karar verildi.
