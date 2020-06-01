@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2019/512 E. , 2020/2451 K.
+
+"İçtihat Metni"Davacı ... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... arasındaki dava hakkında Adıyaman 3. Mahkemesinden verilen 14.12.2017 günlü ve 2016/573 Esas 2017/755 Karar sayılı hükmün, davalı Kurum tarafından istinaf talebi ile Gaziantep Bölge Adliye Mahkemesine gönderildiği, Mahkemece 27.04.2018 günlü ve 2018/1103 Esas 2018/925 Kararında temyize tabi olduğu gerekçesi ile ilk derece mahkemesine geri çevrildiği anlaşılmaktadır.
+Aleyhine kanun yoluna gidilen karar, Adıyaman 3. İş Mahkemesi'nin kararı olup, bu karar ile ilgili olarak Yargıtay'ın esas yönüyle herhangi bir denetimi söz konusu değildir.
+Dava dosyasının mahkemece, Dairemize gönderildiği anlaşılmış ise de, Adıyaman 3. İş Mahkemesince 14.12.2017 tarihinde verilen ve daha önce Yargıtay denetiminden geçmeyen kararın kanun yolu denetimi ''İstinaf'' olup, görevli merciinin Gaziantep Bölge Adliye Mahkemesi olduğu anlaşıldığından, dosyanın Gaziantep Bölge Adliye Mahkemesi'ne gönderilmek üzere ilk derece mahkemesine İADESİNE, 01.06.2020 gününde oybirliğiyle karar verildi.
