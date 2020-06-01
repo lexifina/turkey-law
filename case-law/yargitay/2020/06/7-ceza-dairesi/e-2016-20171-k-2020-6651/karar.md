@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2016/20171 E. , 2020/6651 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Gümrük İdaresi vekilinin temyiz talebinin incelemesinde;
+Gümrük İdaresi vekili, CMUK'nun 310/1. maddesinde öngörülen bir haftalık süre geçtikten sonra hükmü temyiz ettiğinden, temyiz inceleme talebinin 5320 sayılı Kanunun 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE,
+II) Sanık ...'ın temyiz talebinin incelemesinde;
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+Kabule göre;
+Sanıkta 600 kg çay ele geçen olayda; sanığın mahkemede usulüne uygun olarak alınan ifadesinde, çayların kaçak olmadığını beyan ile .... Ticaret firmasına ait 08.08.2012 tarih, seri numarası tam olarak okunamayan, 5.000 kg çaya ilişkin, 7.290 TL bedelli faturayı sunması karşısında; gerçeğin kuşkuya yer bırakmayacak şekilde belirlenmesi açısından, faturayı düzenleyen firma yetkilisinin dinlenip, faturanın firmasına ait olup olmadığının sorulması, suça konu çayları sattığını kabul etmesi halinde, faturanın olayda yakalanan çaylara uygunluk arz edip etmediğinin, firmanın defterinde kayıtlı olup olmadığının tespiti ile ilgili Gümrük İdaresinden gümrük giriş beyannameleri tüm ekleriyle birlikte getirtilip, dava konusu tüm belgeler konusunda uzman bilirkişiye tevdi edilerek cins, miktar, menşei ve sair özellikleri itibarıyla ayniyet tespiti yapılarak ithale kadar inilmek suretiyle zincirleme menşei araştırmasının tamamlanarak sonucuna göre bir hüküm kurulması gerekirken eksik incelemeye dayalı olarak yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 01.06.2020 tarihinde oy birliğiyle karar verildi
