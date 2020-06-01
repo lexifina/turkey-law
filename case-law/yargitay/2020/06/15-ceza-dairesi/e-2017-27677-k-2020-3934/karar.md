@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/27677 E. , 2020/3934 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+KATILANLAR : Halk Bankası, Ziraat Bankası
+SUÇ : Resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : 1-Resmi belgede sahtecilik suçundan CMK'nın 223/2-b maddesi gereği ayrı ayrı beraat
+2 -Nitelikli dolandırıcılık suçundan CMK'nın 223/2-c maddesi gereği ayrı ayrı beraat
+
+Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanığın beraatine ilişkin hükümler, katılanlar vekilleri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'nın kardeşleri olan ... ve ...'nın ...Emlak Gıda Turizm San. Tic. Ltd. Şti'nin ortağı ve yetkilisi oldukları, sanık ...'nın ...Emlak Gıda Turizm San. Tic. Ltd. Şti'nin ortağı, yetkilisi veya vekili olmadığı halde bu şirkete ait Akbank 31/10/2008 tarih ve 8.620 TL meblağlı çeki keşide ederek katılan ...'ya, Akbank 31/11/2008 tarihli ve 8.470 TL, TEB 01/01/2009 tarihli ve 12.400 TL meblağlı çekleri keşide ederek katılan ...'ye, TEB 31/03/2009 tarih ve 15.000 TL meblağlı çeki keşide ederek katılan ...'a, Garanti Bankası 31/10/2008 tarih ve 7.950 TL meblağlı çeki keşide ederek katılan ... şubesine, Garanti Bankası 31/12/2008 tarih ve 7.325 TL meblağlı çeki keşide ederek katılan ...Ş.'ye, Vakıflar Bankası 10/10/2008 tarih ve 6.750 TL meblağlı çeki keşide ederek müşteki ...'a verdiği, bu suretle sanığın yedi kez resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarını işlediği iddia edilen olayda, sanık savunması, katılan ve müşteki beyanları, tanık anlatımları ile dosya kapsamından suça konu çeklerin sanık tarafından şirket yetkilisi olan kardeşlerinin bilgisi dahilinde düzenlenmiş olduğu, daha önce de aynı şekilde düzenlenen çeklerin ödenmiş olması sebebiyle atılı suçların unsurları oluşmadığı ve sanığın suç kastıyla hareket etmediği gerekçeleriyle verilen beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suçların unsurlarının oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılanlar vekillerinin, beraat hükümlerinin kanuna aykırı olduğuna ve mahkumiyet kararı verilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 01/06/2020 tarihinde oybirliğiyle karar verildi.
