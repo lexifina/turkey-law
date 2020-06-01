@@ -1,0 +1,12 @@
+21. Hukuk Dairesi 2019/2045 E. , 2020/1774 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+TÜRK MİLLETİ ADINA
+
+Davacı, davalılardan işverene ait işyerinde geçen çalışmalarının tespitine karar verilmesini istemiştir.
+Mahkeme bozmaya uyarak ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün taraf vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+K A R A R
+1- Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere,temyiz kapsam ve nedenlerine göre davalıların tüm temyiz itirazlarının , davacı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine,
+2- Dava, davacının 01/09/2001-10/10/2004, 05/10/2005-05/10/2007 ve 01/04/2008-27/09/2009 tarihleri arasında davalı işverene ait iş yerinde geçen çalışmalarının tespiti istemine ilişkindir.
+Mahkemece davanın kısmen kabulüne karar verilmiş olup davalı işveren ve davalı Kurum yararına ayrı ayrı vekalet ücretine hükmedilmiştir. Avukatlık Asgari Ücret Tarifesinin 3/2. maddesinde “Müteselsil sorumluluk da dahil olmak üzere, birden fazla davalı aleyhine açılan davanın reddinde, ret sebebi ortak olan davalılar vekili lehine tek, ret sebebi ayrı olan davalılar vekili lehine ise her ret sebebi için ayrı ayrı avukatlık ücretine hükmolunur.” hükmü yer almaktadır.Davacının bir kısım talebinin reddine karar verildiği anlaşıldığından, reddedilen kısım yönünden ret sebebinin ortak olması sebebiyle davalılar yararına tek vekalet ücretine hükmedilmesi gerekirken ayrı ayrı vekalet ücretine hükmedilmiş olması usul ve yasaya aykırı olup bozma nedenidir.Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, HMK 370/2. maddesi uyarınca düzeltilerek onanmalıdır. SONUÇ : Yukarıda açıklanan nedenlerle hükmün vekalet ücretine ilişkin 6. bendi tamamen silinerek yerine “Davalılar kendilerini vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunan AAÜT'ye göre hesaplanan 2.180,00-TL vekalet ücretinin davacıdan alınarak davalılara verilmesine” rakam ve sözcüklerinin yazılmasına ve hükmün düzeltilmiş bu şekli ile ONANMASINA, temyiz harcının istek halinde davacıya iadesine, aşağıda yazılı temyiz harcının davalı ... İnş San Tic Ltd Şti'ye yükletilmesine, 01/06/2020 gününde oybirliğiyle karar verildi.
