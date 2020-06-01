@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2018/5660 E. , 2020/3937 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 62, 52/2, 51, 53 maddeleri gereği mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, katılan vekili ve sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığa atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK.nın 253. ve 254. madde fıkraları gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaştırma bürosuna tevdii edildiği ancak; uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Katılanın...plakalı aracını ... oto pazarında, kendisini...olarak tanıtan sanığa 10.600 TL karşılığında satmak için anlaştığı, sanığın katılana satış vekaleti çıkartıp aracı... ilçesine getirmesini, satış işlemlerini burada gerçekleştireceklerini ve parayı burada vereceğini söylemesi üzerine katılanın ... ilinden eşi ... ile birlikte ...e gittikleri ve sanık ile buluştukları, sanığın istemesi üzerine aracın ruhsatını, anahtarını ve satış vekaletini verdiği, sonrasında sanığın bir miktar altını bozduracağını ve alacağı olan birinden 2000 TL alacağını söyleyerek katılanın yanından ayrıldığı, sanığın geri dönmediği ve katılanın aramasına rağmen sanığa ulaşamadığı, bu suretle sanığın dolandırıcılık suçunu işlediği iddia edilen olayda, katılan beyanı, sanık savunması, tanık anlatımları, teşhis tutanağı ile dosya kapsamına göre sanığın atılı suçu işlediğinin sabit olduğu gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekili ve sanığın sair temyiz itirazlarının reddine, ancak;
+1136 sayılı Kanun'un 168. ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 14.maddesinin 1. fıkrası uyarınca, mahkumiyet kararı verilmesi halinde, kendisini vekille temsil ettiren katılan lehine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanun'un 8.maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, fakat, bu aykırılığın yeniden yargılama yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına "katılanın kendisini vekil ile temsil ettirdiği anlaşıldığından, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre belirlenen 2.180 TL vekalet ücretinin sanıktan alınarak katılana verilmesine" fıkrasının eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 01/06/2020 tarihinde oybirliğiyle karar verildi.
