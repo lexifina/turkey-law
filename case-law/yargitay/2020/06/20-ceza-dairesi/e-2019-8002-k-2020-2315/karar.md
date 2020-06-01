@@ -1,0 +1,21 @@
+20. Ceza Dairesi 2019/8002 E. , 2020/2315 K.
+
+"İçtihat Metni"Mahkeme : ERZURUM Bölge Adliye Mahkemesi 3. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1)Mahkûmiyet; Van 6. Ağır Ceza Mahkemesinin 13/12/2018 tarih, 2018/18 esas ve 2018/39 sayılı kararı
+2)İstinaf başvurusunun esastan reddi; Erzurum Bölge Adliye Mahkemesi 3. Ceza Dairesinin 02/04/2019 tarih, 2019/176 esas ve 2019/653 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hükümlerin sanıklar müdafileri tarafından temyiz edilmekle, temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanık ... müdafii ile sanık ... müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin istemlerinin, 696 sayılı KHK'nın 100. maddesi ve 7079 sayılı Kanun'un 94. maddesi ile değişik 5271 sayılı CMK'nın 299. maddesi uyarınca takdiren reddine karar verilerek, duruşmasız olarak inceleme yapılmıştır.
+1)Van Cumhuriyet Başsavcılığı Adli Emanet Memurluğu’nun 2020/1093, 2020/1082 ve 2020/1064 sırasında kayıtlı emanetler konusunda mahallinde karar verilmesi mümkün görülmüştür.
+2) TCK’nın 53. maddesinin uygulanması ile ilgili olarak 7242 sayılı kanunla yapılan değişikliklerin infaz aşamasında gözetilmesi mümkün görülmüştür.
+3)Suç konusu uyuşturucu maddenin miktarına bağlı olarak önem ve değeri ile oluşturduğu tehlikenin ağırlığı dikkate alınarak TCK'nın 3. maddesindeki orantılılık ilkesi ile aynı Kanunun 61. maddesindeki ölçütlere göre; temel hapis ve adli para cezasının alt sınırdan uzaklaşılarak tayini yerinde ise de, alt sınırdan daha fazla uzaklaşılması gerekirken, temel ceza miktarının 11 yıl hapis ve 1500 gün adli para cezası olarak belirlenmesi suretiyle eksik ceza tayin edilmesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak sanıklar müdafilerinin temyiz dilekçelerinin hükümlerin hukuki yönlerine ilişkin olduğu belirlenerek anılan sebeplere göre yapılan incelemede,
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile aşağıda belirtilenler dışında yaptırımların doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1) Hükmedilen gün para cezasının, adli para cezasına çevrilmesine karar verilmesi sırasında 5237 sayılı TCK’nın 52/2. maddesi yerine TCK'nın 52/2-3. maddelerinin yazılması suretiyle 5271 sayılı CMK’nın 232/6. maddesine aykırı davranılması,
+2)Sanıklara verilen adli para cezasının TCK’nın 52/4. maddesi uyarınca 24 eşit taksitte tahsiline karar verildikten sonra kararda “ödenmeyen para cezasının hapse çevrileceğinin” belirtilmeyerek TCK’nın 52/4. maddesinin son cümlesine aykırı davranılması,
+Kanuna aykırı, sanıklar müdafilerinin temyiz istemleri bu nedenlerle yerinde olduğundan CMK'nın 302. maddesi gereğince hükümlerin BOZULMASINA, ancak bu durumun yeniden duruşma yapılmaksızın aynı Kanun'un 303. maddesi gereğince düzeltilmesi mümkün bulunduğundan, ilk derece mahkemesi hükmünün;
+1) Hükümlerin gün adli para cezasının paraya çevrildiği bölümde bulunan "TCK’nın 52/2-3. maddeleri" ibaresinin çıkarılarak yerine "TCK'nın 52/2. maddesi" ibaresinin yazılması,
+2)Hüküm fıkrasının, sanıklara verilen adli para cezasının taksitlendirilmesine ilişkin paragraflarına “...geri kalan kısmın tamamının tahsil edileceğine” ibaresinden sonra gelmek üzere “ ve ödenmeyen para cezasının hapse çevrileceğinin ihtarına” ibaresinin eklenmesi,
+Suretiyle CMK'nın 303. maddesi uyarınca DÜZELTİLEREK TEMYİZ BAŞVURUSUNUN ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanıklar hakkındaki salıverilme taleplerinin reddine, 7165 sayılı Kanunun 8. maddesi ile değişik CMK'nın 304/2. fıkrası uyarınca dosyanın Van 6. Ağır Ceza Mahkemesine, kararın bir örneğinin Erzurum Bölge Adliye Mahkemesi 3. Ceza Dairesi'ne gönderilmesine, 01.06.2020 tarihinde oy birliği ile karar verildi.
