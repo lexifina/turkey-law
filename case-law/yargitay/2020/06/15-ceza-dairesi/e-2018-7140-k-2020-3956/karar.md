@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2018/7140 E. , 2020/3956 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Bedelsiz senedi kullanma
+HÜKÜM : TCK156/1,62/1,51 maddeleri gereği mahkumiyet
+
+Bedelsiz senedi kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığa atılı bedelsiz senedi kullanma suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK.nın 253. ve 254. madde fıkraları gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaşma bürosuna tevdii edildiği ancak; uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Katılan ... ile sanık ... arasında ticari ilişki bulunduğu, bu ticari ilişkileri nedeniyle yapmış oldukları alışverişler karşılığında katılanın sanığa teminat olarak çekler verdiği, bahse konu çekleri üzerleri yazılı halde veren katılanın sanığa olan borçlarını ödemesine karşın sanığın katılana çeklerini iade etmediği gibi bahse konu çekleri sanığın üçüncü kişiler ile olan ticari ilişkilerinde kullandığı, bu suretle sanığın bedelsiz senedi kullanma suçunu işlediği iddia edilen olayda; katılanın, çek koçanını imzalayarak sanığa bıraktığını, ancak daha sonra firmayla aralarında sorunlar olması nedeniyle hiçbir şekilde ürün talebi olmadığını beyanı, sanığın, katılanının kendisinden mallar aldığını ve halen borcu olduğunu beyan etmesi, buna dair cari hesap dökümleri ve faturaların sunulmuş olması karşısında geçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından sanık ve katılanın ticari defter ve kayıtlarının incelenip bilirkişi raporu alınarak suça konu çeklerin bedelsiz kalıp kalmadığının tespit edilmesi, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme ve araştırma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 01/06/2020 tarihinde oybirliğiyle karar verildi.
