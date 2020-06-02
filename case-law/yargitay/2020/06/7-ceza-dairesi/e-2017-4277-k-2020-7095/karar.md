@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2017/4277 E. , 2020/7095 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : CMK’nun 223/7. maddesi uyarınca açılmış bulunan kamu davasının reddine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Temyiz incelemesine konu bu dosyada sanığa ait iş yerinde kaçak sigara satışı yapıldığı ihbarı üzerine yapılan aramada 140 paket kaçak sigara ele geçirildiği, suç tarihinin 19/08/2014, iddianame düzenleme tarihinin ise 30/10/2014 olduğu, sanığın Dairemizin 2016/14892 Esas sırasında kayıtlı olan Kütahya 1. Asliye Ceza Mahkemesi'nin 2014/545 Esas, 2014/568 Karar sayılı dosyasında ise yine sanığa ait iş yerinde 1298 paket kaçak sigara ele geçirildiği ve suç tarihinin 04/07/2014, iddianame düzenleme tarihinin ise 27/08/2014 olduğu,
+Yargıtay Ceza Genel Kurulu'nun 08.04.2014 gün ve 2013/7-591 E. - 2014/171 Karar sayılı kararında ayrıntıları belirtildiği şekilde, suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işlendikleri yer ve işlenme tarih aralıkları, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özellikler birlikte değerlendirildiğinde; sanığın tek suç işleme kararı kapsamında kısa aralıkla iki kez sigara kaçakçılılığı suçunu işlemesi, hukuki kesintinin iddianame düzenlenmesiyle gerçekleşecek olması, işlemiş olduğu suçtan dolayı henüz hakkında iddianame düzenlenmeden, aynı suç işleme kararıyla hukuki kesinti gerçekleşmeden yeniden suç işleyen sanık hakkında anılan dosyanın celbedilerek birleştirilmesi ve zincirleme suç hükümlerinin uygulanması yerine, yasal olmayan gerekçe ile yazılı şekilde davanın reddine karar verilmesi,
+Yasaya aykırı, katılan ... idaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 02/06/2020 tarihinde oy birliğiyle karar verildi.
