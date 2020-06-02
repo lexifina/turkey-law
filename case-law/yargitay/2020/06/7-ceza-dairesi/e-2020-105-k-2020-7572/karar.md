@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2020/105 E. , 2020/7572 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : 5607 sayılı Yasaya muhalaefet
+HÜKÜM : Bakırköy 1. Asliye Ceza Mahkemesi'nin 2018/376 E., 2018/700 K. sayılı 23.10.2018 tarihli hükmünün kaldırılmasına, hükümlülük, erteleme, müsadere
+İstanbul BAM 15. Ceza Dairesi'nin 2018/5349 Esas, 2019/2791 sayılı Kararı yönünden hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Malen sorumlu .... Tic. Ltd. Şti. yetkilisi olan ....'ın aşamalarda CMK'nun 234. maddesinde düzenlenen hakları hatırlatılmadan beyanının alındığı anlaşıldığından yasal hakları kısıtlanan malen sorumlunun CMK’nun 260. maddesi uyarınca temyize hakkı olduğu gözetilerek sanık müdafii ve malen sorumlu şirket vekili olan Av. ...'nün temyiz istemine göre yapılan incelemede;
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanunun 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62.maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+Bozmayı gerektirmiş, sanık müdafii ve malen sorumlu şirket vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5271 sayılı CMK'nun 302/2. maddesi gereğince sair yönleri incelenmeksizin BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın İstanbul Bölge Adliye Mahkemesi 15. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 02/06/2020 tarihinde oybirliğiyle karar verildi.
