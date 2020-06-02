@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2017/8244 E. , 2020/2620 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri gizlemek
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık ... müdafii ve katılan vekilinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+1-Sanıklar hakkında 213 sayılı Vergi Usul Kanununun 359/a-2 maddesi uyarınca 18 ay hapis cezası verildikten sonra, TCK’nin 62. maddesi uyarınca 1/6 oranında indirim yapılırken 15 ay hapis cezası yerine 10 ay hapis cezasına hükmedilmesi suretiyle eksik ceza tayini,
+2-5271 sayılı CMK'nin 5728 sayılı Kanun ile değişik 231/5. maddesi uyarınca mahkemece hükmolunan iki yıl veya daha az süreli hapis veya adli para cezasına ilişkin hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için, sanığın daha önce kasıtlı bir suçtan mahkum olmamış bulunması, mahkemece sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak, yeniden suç işlemeyeceği hususunda kanaate varılması ve suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi gerekmektedir. İncelenen dosyada, defter ve belgeleri ibraz etmeme
+suçu neticesinde oluşan herhangi bir somut maddi zarar bulunmadığı halde, sabıkası bulunmayan ve hakkında takdiri indirim uygulanarak cezası ertelenen sanıklar hakkında, zarar giderilmediğinden bahisle yasal olmayan gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına hükmedilmesi,
+3- Uzun süreli hapis cezası ertelenen sanıklar hakkında, 5237 sayılı TCK’nin 53. maddesinin 3. fıkrası uyarınca, aynı maddenin 1. fıkrasının (c) bendinde yer alan hak yoksunluğunun, sanıkların kendi alt soyu üzerindeki yetkileri açısından uygulanamayacağının gözetilmemesi isabetsizliğinin, Anayasa Mahkemesi'nin 08.10.2015 tarihli, 2014/140 esas ve 2015/85 karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafii ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 02.06.2020 tarihinde oy birliği ile karar verildi.
