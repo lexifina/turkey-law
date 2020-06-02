@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2020/698 E. , 2020/4320 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK’nın 157/1, 62, 52, 53, 58. maddeleri gereğince mahkumiyet
+
+Sanığın dolandırıcılık suçundan mahkumiyetine ilişkin hüküm katılan ve sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığa atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK’nın 253. ve 254. madde fıkraları gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaşma bürosuna tevdii edildiği ancak; uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Sanığın şikayetçinin hasta olan on yaşındaki oğlunu Suriye'den ilaç getirterek iyileştireceğini söyleyip şikayetçiyi ikna ettiği ve şikayetçiden dört adet Cumhuriyet Altını aldığı, ancak ilaç getirmediği gibi parasını da iade etmediği, sanığın bu eylemiyle dolandırıcılık suçunu işlediğinin iddia edildiği olayda;
+Sanığın eyleminin iddianame içeriği itibariyle katılanın oğlunu Suriye’den ilaç getirip iyileştireceği söyleyerek katılanı ikna etmesinden ibaret olduğu anlaşılmakla tebliğnamedeki bozma düşüncesine iştirak edilmemiştir. Sanığa yüklenen “dolandırıcılık” suçunun, 5237 sayılı TCK’nın 157/1. maddesinde öngörülen cezasının miktarı ve üst sınırı itibarıyla tabi olduğu aynı kanunun 66/1-e ve 67/4. maddelerinde öngörülen 12 yıl olağanüstü dava zamanaşımı süresi ile 5271 sayılı CMK’nın 253/21. maddesi gereğince “şüpheli, mağdur veya suçtan zarar görenden birine ilk uzlaşma teklifinde bulunulduğu” tarih ile uzlaştırma raporunun düzenlendiği tarihe kadar duran zamanaşımı süresi de eklenerek dikkate alındığında, suç tarihi olan 06/06/2007 tarihinden inceleme tarihine kadar olağanüstü dava zamanaşımının gerçekleştiği anlaşıldığından; 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca hükmün BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak kamu davasının gerçekleşen zamanaşımı nedeniyle 5271 sayılı CMK’nın 223/8. maddesi uyarınca DÜŞMESİNE, 02/06/2020 tarihinde oybirliğiyle karar verildi.
