@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2018/5457 E. , 2020/1462 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... ve ... adına vekaleten kendi adına asaleten Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 03/07/2012 gününde verilen dilekçe ile haksız eylem nedeniyle manevi tazminat istenmesi üzerine yapılan yargılama sonunda; davacılar ... ve ... tarafından, davalılar ... ve ... aleyhine açılan manevi tazminat davasının usulden reddine, davacılar ... ve ... tarafından davalılar ... ve ... aleyhine açılan manevi tazminat davasının reddine, davacı ... tarafından davalılar ..., ..., ... ve ... aleyhine açılan manevi tazminat davasının reddine dair verilen 01/03/2016 günlü kararın Yargıtayda duruşmalı olarak incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne ve miktar itibariyle duruşma isteminin reddine karar verildikten sonra tetkik hâkimi tarafından hazırlanan rapor ile dosya içerisindeki kâğıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 02/06/2020 gününde oybirliğiyle karar verildi.
