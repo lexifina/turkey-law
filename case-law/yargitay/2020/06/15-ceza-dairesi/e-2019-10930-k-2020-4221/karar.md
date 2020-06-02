@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2019/10930 E. , 2020/4221 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : TCK 158/1-d, 62, 53, 52/2 TCK'nın 204/1, 62/1, 53 md gereği mahkumiyet ( her iki sanık hakkında)
+
+Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanıklar hakkında verilen mahkumiyet hükümleri sanık ... müdafi ve sanık ... tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanıklardan ...'nın ... Ltd. Şirketini 2007 yılı içinde arazisin...Emlak'tan teşvik alarak alıp kurduğu bu şirketi hakim hissedar ve şirket müdürü olarak yönettiği, 2009 yılında şirketin katılan ...'a devredildiği bu devir esnasında bir kısım banka borçları karşılığında 2.375.000 TL ödeme yapıldığı, yine belirtilen şirketin devredilmesinden sonra sanık ...'nın görevinin mart 2010 yılına kadar devam ettiği, şirket yönetim kurulu kararı ile şirketteki görevine son verildikten sonra tarafların aralarında husumet oluştuğu, bu tarihten sonra sanık ...'nın 5.500.000 ABD doları değerinde bir bonoyu tüm unsurlarıyla birlikte geçerli hale getirdikten sonra sanık ...’a havale ettiği, sanık ... tarafından da, şirketten bu miktarda alacağı olmadığı halde bahsi geçen emre muharrer senedi kambiyo senetlerine mahsus yolla icra takibinde bulunduğu ve ... Ltd. Şirketinin alacaklarına ve bütün şirketin mal varlığına haciz konulduğu, sanıkların iştirak halinde aslında olmayan bir borç için sahte bono tanzim edip resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarını işledikleri anlaşılmakla, mahkemenin kabul ve uygulamalarında isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık ... müdafi ve sanık ...nin temyiz itirazlarının reddi ile hükmün ONANMASINA, 02/06/2020 tarihinde oybirliğiyle karar verildi.
