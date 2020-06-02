@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2019/8295 E. , 2020/2857 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2, 58/1-6, 53/1. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre; 1.551 promil alkollü vaziyette araç kullanmaktayken yaralamalı trafik kazasına sebebiyet veren sanık hakkında;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerine görülmeyen sair temyiz itirazlarının reddine, ancak;
+Trafik güvenliğini tehlikeye sokma ve taksirle yaralama suçlarından açılan kamu davasında yapılan yargılama sonunda her iki suçtan sanığın mahkumiyetine karar verilmiş ise de, TCK'nın "Trafik güvenliğini tehlikeye sokma" başlıklı 179/3. maddesinde alkol veya uyuşturucu madde etkisiyle emniyetli bir şekilde araç sevk ve idare edemeyecek olan kişinin araç kullanma hâlinin suç olarak düzenlendiği, maddede belirtilen suçun tehlike suçu olduğu, somut olayda ise bir kişinin yaralanmış olması sebebiyle zarar suçunun oluştuğu, Dairemizin yerleşik uygulamasına göre; tehlikeli eylemin zarara yol açması ve her iki suçun birlikte işlenmesi halinde sanığın hangi suç nedeniyle cezalandırılacağı belirlenirken suçlar için Kanunda öngörülen cezaların ağırlığının değil, zarar suçu-tehlike suçu ölçütünün esas alınması suretiyle, sanığın taksirle yaralama suçundan cezalandırılmasının mümkün olduğu ahvalde sadece taksirle yaralama suçundan cezalandırılması, ancak kovuşturma şartı olan şikayetin gerçekleşmemesi, şikayetten vazgeçilmesi veya uzlaşma nedeni ile taksirle yaralama suçundan cezalandırmanın mümkün olmadığı ahvalde ise, sanığın TCK'nın 179. maddesinde düzenlenen trafik güvenliğini tehlikeye sokma suçundan cezalandırılması gerektiği, somut olayda sanığın taksirle yaralama suçundan cezalandırıldığı gözetildiğinde trafik güvenliğini tehlikeye sokma suçundan ''hüküm verilmesine yer olmadığına'' kararı verilmesi yerine bu suçtan da mahkumiyetine karar verilmesi,
+Kabul ve uygulamaya göre de;
+T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin gözetilmemesi,
+
+Kanuna aykırı olup; sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 02/06/2020 tarihinde oybirliğiyle karar verildi.
