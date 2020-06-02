@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2017/3803 E. , 2020/7071 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suçtan zarar gören ve davaya katılma hakkı bulunan TAPDK davadan haberdar edilmeksizin ve yokluğunda yargılama yapılarak hüküm kurulması nedeniyle CMK'nun 260. maddesi uyarınca hükmü temyiz etme hakkı bulunduğu belirlenerek TAPDK vekili ve sanığın temyiz istemlerinin incelenmesinde;
+Sanık hakkında açılan kamu davasının yapılan yargılaması neticesinde, 21/12/2010 tarihinde hükmün açıklanmasının geri bırakılmasına karar verildiği, suç tarihi ve suça konu eşyanın niteliği dikkate alınarak sanığa atılı eylemin 4733 sayılı Kanuna muhalefet suçunu oluşturduğu anlaşılmakla; 4733 sayılı Kanun uyarınca suçtan zarar gören ve katılma hakkı bulunan TAPDK'nun aşamalardan haberdar olmadığı, TAPDK vekiline tebliğ edilmeden 26/02/2013 tarihinde hükmün kesinleştirildiği, 21/12/2010 tarihli hükme yönelik TAPDK'nun itiraz hakkı bulunduğundan anılan kuruma tebliğ edilmeyen hükmün henüz kesinleşmediği ve zamanaşımını durdurmadığı, mahkemece hükmün açıklanmasına dair 30/05/2013 tarihli kararın hukuki değerden yoksun olduğu, zamanaşımını kesen en son işlemin sanığın mahkemece savunmasının alındığı 21/12/2010 tarihi olduğu anlaşılmakla yapılan incelemede,
+Zamanaşımını kesen son işlem olan sanığın savunmasının alındığı 21/12/2010 tarihinden sonra zamanaşımını kesen başkaca bir işlem yapılmadığından temyiz inceleme gününde 5237 sayılı TCK’nun 66/1-e maddesinde öngörülen 8 yıllık asli zamanaşımı süresi tamamlanmış olmakla sanık ... suçtan zarar gören TAPDK vekilinin temyiz itirazları yerinde görülerek hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, TCK'nun 66/1-e ve CMK’nun 223/8. maddeleri uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 02/06/2020 tarihinde oybirliğiyle karar verildi.
