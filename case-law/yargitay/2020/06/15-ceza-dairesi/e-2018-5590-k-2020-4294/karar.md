@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2018/5590 E. , 2020/4294 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : 5237 sayılı TCK’nın 155/1, 62/1, 52/2-4, 51. maddeleri gereğince mahkumiyet
+
+Sanığın güveni kötüye kullanma suçundan mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığa atılı güveni kötüye kullanma suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK’nın 253. ve 254. madde fıkraları gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaşma bürosuna tevdii edildiği ancak; uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Sanığın katılanın eşine ati çiftlikte kahya olarak çalıştığı, katılanın konutunun su ihtiyacını köyün içme suyu şebekesinden karşıladığını, olay tarihinde köy su pompasının elektrik borcu ödenmediği için trafosunun mühürlendiği, katılanın sanığa muhtara teslim etmesi için su parası olarak 300 TL verdiği, ancak sanığın bu parayı muhtara teslim etmediği gibi katılana da iade etmediği, sanığın bu şekilde üzerine atılı suçu işlediği iddia olunan somut olayda; sanık savunması, katılan beyanı, tanık anlatımı ve tüm dosya kapsamından sanığın mahkumiyetine ilişkin mahkemenin kabul bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanığa fazla ceza tayini,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükümlerin 5320 sayılı yasanın 8. maddesi uyarınca uygulanması gereken CMUK'un 321.maddesi gereğince BOZULMASINA; fakat, bu aykırılıkların yeniden yargılama yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından adli para cezasına ilişkin sırasıyla “100 gün”, ”83 gün”, ve “1660 TL” adli para cezası terimlerinin tamamen çıkartılarak yerlerine, sırasıyla “5 gün“, “4 gün”, ve “80,00 TL“ adli para cezası ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 02/06/2020 tarihinde oybirliği ile karar verildi.
