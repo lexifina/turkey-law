@@ -1,0 +1,12 @@
+13. Hukuk Dairesi 2020/459 E. , 2020/4128 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 7. Hukuk Dairesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı ilk derece mahkemesi sıfatıyla Gemlik 2. Asliye Hukuk Mahkemesince 2018/174 esas 2019/158 karar sayılı davanın kabulüne yönelik olarak verilen hükme karşı yapılan istinaf başvurusunun reddine dair ... Bölge Adliye Mahkemesi 7. Hukuk Dairesi'nin 2019/1671-2019/1211 karar sayılı kararının süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+K A R A R
+Dava, davalı tarafından davacıya vekaleten satışı yapılan taşınmazın bedelinin ödenmediğinden bahisle fazlası saklı 45.000,00 TL’nin faizi ile birlikte tahsili istemine ilişkin olup, dava değeri ıslah ile birlikte 118.963,00 TL’ye yükseltilmiştir.
+Davalı, davanın reddini dilemiştir.
+İlk Derece Mahkemesince, davanın kabulü ile 118.963,00 TL’nin 01.10.2014 tarihinden itibaren işletilecek yasal faizi ile birlikte davalıdan tahsili ile davacıya verilmesine karar verilmiş; karara karşı, davalı vekili istinaf başvurusunda bulunmuştur.
+... Bölge Adliye Mahkemesi 7. Hukuk Dairesince, ilk derece mahkemesince verilen gerekçeli kararın davalıya usulüne uygun olarak elektronik tebligat yoluyla 19.05.2019 tarihinde tebliğ edildiği, davalının 2 haftalık yasal başvuru süresinin 02.06.2019 Pazar günü sona erdiği, ... Bayramının 06.06.2019 (perşembe) tarihinde bittiği, 07.06.2019 ... günü istinaf kanun yoluna başvurma süresinin son günü olmasına rağmen davalının süre geçtikten sonra 10.06.2019 Pazartesi günü istinaf kanun yoluna başvurduğu gerekçesiyle HMK'nun 352. maddesi uyarınca, süresi içerisinde yapılmayan istinaf başvuru dilekçesinin reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 7. Hukuk Dairesinin kararı süresi içinde davalı vekili tarafından temyiz edilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+SONUÇ: Dosya kapsamının birlikte değerlendirilmesiyle yapılan inceleme sonucunda, uyuşmazlığa uygulanması gereken hukuk kurallarına göre, Bölge Adliye Mahkemesinin davalının istinaf başvurusunun süre yönünden reddine ilişkin kararında bir isabetsizlik bulunmadığından, yerinde olmayan bütün temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda dökümü yazılı 8.082,00 TL. kalan harcın temyiz edenden alınmasına, dosyanın ilk derece mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 02/06/2020 gününde oybirliğiyle karar verildi.
