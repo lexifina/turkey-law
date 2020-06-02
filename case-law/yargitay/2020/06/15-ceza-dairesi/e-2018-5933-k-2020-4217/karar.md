@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2018/5933 E. , 2020/4217 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK 157/1, 52, 58, 53 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanık hakkında verilen mahkumiyet hükmü sanık tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Müştekinin ...Otomotiv isimli rent a car işleticisi olduğu, olay tarihinde kendisini... olarak tanıtan sanık ile telefonda görüşüp ... plakalı Range Rover marka aracı 2 günlüğüne İstanbul dışına çıkarılmamak kaydı ile 2000 TL karşılığında sanığa kiraladığı, aracı teslim edip kira sözleşmesini imzalatıp ücreti alması için elemanı olan tanık Tahir Yılmaz'ı gönderdiği, tanığın kendisini ... olarak tanıtan sanık ile buluşup sözleşmeyi imzalatıp aracı teslim ettiği, sanığın ise bu aracı alıp ortadan kaybolduğu, bu suretle kendine ait olmayan kimlik bilgileri kullanıp araç kiralayarak müştekiyi dolandırdığı, tarafların uzlaşamadıkları anlaşılmakla, mahkemenin kabul ve uygulamasında isabetsizlik bulunmamıştır.
+Hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanun'u ile Bazı Kanunlar'da Değişiklik Yapılmasına Dair Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri düzenlenmiş ve sanığın tekerrüre esas alınan ... Sulh Ceza Mahkemesince verilen 13/02/2012 tarihli ve 2011/733 Esas ve 2012/85 Karar sayılı ilâmına konu tehdit suçunun uzlaşma kapsamında bulunması karşısında, öncelikle tekerrüre esas alınan ilam sebebi ile uyarlama yargılaması yapılıp yapılmadığının uyarlama yargılaması yapılmış ve tarafların uzlaşmış olmaları durumunda sanığın sabıka kaydında bulunan diğer ilamların hangisinin uygulanacağının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın temyiz itirazlarının reddi ile hükmün ONANMASINA, 02/06/2020 tarihinde oybirliğiyle karar verildi.
