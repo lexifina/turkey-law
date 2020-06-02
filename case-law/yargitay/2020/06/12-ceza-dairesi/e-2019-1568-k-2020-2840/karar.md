@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2019/1568 E. , 2020/2840 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Hüküm : Davanın reddi
+Temyiz Edenler : Davacı vekili, Davalı vekili
+
+Davanın reddine ilişkin hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5271 sayılı yasa ve CMK'nın 141. maddesinde suç soruşturması ve kovuşturması sırasında gerçekleşen koruma tedbirlerindeki hukuka aykırılıklar yönünden bu kanun hükmüne göre tazminat istenebileceği gözetildiğinde;
+Davacı hakkında Turhal Asliye Ceza Mahkemesinin 2012/118 esas sayılı dosyasında; davacının amcasının oğlu olan Recep oğlu Fadime’den olma ... ile olan isim benzerliği nedeniyle dava açıldığının anlaşılması nedeniyle tefrik kararı verildiği ve davacı hakkındaki davanın aynı mahkemenin 2012/314 esasına kaydedilerek 11.05.2012 tarih ve 2012/378 karar sayılı ilamı ile beraatine karar verildiği, davacı hakkında herhangi bir göz altı veya tutuklama tedbiri uygulanmadığı ve davacı hakkında CMK’nın 141 ve devamı maddelerinde düzenlenen hiçbir tazminat sebeplerinin oluşmadığının anlaşılması karşısında davacının tazminat talebinin reddine ilişkin hüküm sonuç itibariyle doğru olduğundan tebliğnamedeki bozma isteyen görüşe iştirak edilmemiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, davacı vekilinin davanın kabulü gerektiğine ilişkin tüm, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+Davanın tümüyle reddedilmesi karşısında, yargılama sırasında kendisini vekil ile temsil ettiren davalı kurum lehine, yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca vekalet ücreti takdir edilmesi gerekirken, dilekçe yazım ücretine hükmedilmesi,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükmün 4. paragrafının “Yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 3.600 TL vekalet ücretinin davacıdan alınarak, hazineye verilmesine” şeklinde değistirilmesi suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 02.06.2020 tarihinde oybirliğiyle karar verildi.
