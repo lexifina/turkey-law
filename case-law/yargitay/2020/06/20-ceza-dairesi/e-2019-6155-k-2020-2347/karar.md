@@ -1,0 +1,20 @@
+20. Ceza Dairesi 2019/6155 E. , 2020/2347 K.
+
+"İçtihat Metni"
+Mahkeme : ADANA 7. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+1-Sanıklar ... ve ... hakkında kurulan mahkumiyet hükümlerinin yapılan incelenmesinde:
+Tekerrüre esas sabıkası bulunan sanık ... hakkında TCK'nın 58. maddesi uyarınca tekerrür hükümlerinin uygulanmaması, karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+TCK'nın 53. maddesinin uygulanması ile ilgili olarak Anayasa Mahkemesi'nin 08.10.2015 tarih ve E.2014/140; K.2015/85 sayılı kararı ile 7242 sayılı Kanunla yapılan değişikliklerin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların eleştiri dışında doğru biçimde belirlendiği anlaşıldığından; sanıklar müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+2-Sanık ... hakkında kurulan mahkumiyet hükmünün yapılan incelenmesinde:
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmanın toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile aşağıda belirtilenler dışında yaptırımların doğru biçimde belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1-UYAP sistemi üzerinden yapılan incelemede; sanık hakkında temyiz incelemesine konu suç dışında, henüz kesinleşmediği anlaşılan Adana 3. Ağır Ceza Mahkemesinin 07/07/2014 tarih, 2014/131 esas ve 2014/379 karar sayılı dosyasında uyuşturucu madde ticareti yapma suçu nedeniyle yargılamasının yapıldığı tespit edilmekle, belirtilen dosyanın hukuki denetime elverecek şekilde getirtilerek, suç ve iddianame tarihleri göz önüne alınarak hukuki kesinti oluşup oluşmadığı değerlendirildikten sonra, hukuki kesinti oluşmaması halinde dava derdest ise aralarındaki bağlantı nedeniyle dava dosyalarının birleştirilmesi, hüküm verilmiş ve kesinleşmiş ise dosyanın aslı yada onaylı fotokopileri temyiz denetimine olanak verecek şekilde getirtilerek bu dosya içine konması; tüm deliller birlikte değerlendirilip, eylemlerinin tek suç veya ayrı ayrı suçlar ya da zincirleme suç oluşturup oluşturmadığı tartışıldıktan sonra sanığın hukukî durumunun belirlenmesi gerektiği gözetilmeden, kesinleşmeyen Adana 3. Ağır Ceza Mahkemesinin 07/07/2014 tarih, 2014/131 esas ve 2014/379 karar sayılı gerekçeli kararı esas alınarak aradaki fark kadar ek cezaya hükmolunması,
+2-5275 sayılı Yasanın 108/3. maddesinde, ikinci kez tekerrür hükümlerinin uygulanması durumunda hükümlünün koşullu salıvermeden yararlanamayacağı hususu düzenlenmiş olup, mahkemece sanık hakkında tekerrür uygulamasına esas alınan Adana 6.Asliye Ceza Mahkemesinin 10/06/2008 tarih 2008/234 esas 2008/426 karar sayılı ilamda, 5237 sayılı TCK'nın 58. maddesinin uygulandığı ve bu nedenle sanığın ikinci kez mükerrir olduğu anlaşıldığı halde, cezanın ikinci kez mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmemesi,
+3- Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 karar sayılı kararı ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve 7242 sayılı sayılı kanunla yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde olduğundan hükmün BOZULMASINA, CMUK'nun 326/son maddesi uyarınca sanığın kazanılmış hakkının saklı tutulmasına,
+02/06/2020 tarihinde oybirliğiyle karar verildi
