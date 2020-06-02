@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2020/1554 E. , 2020/3276 K.
+
+"İçtihat Metni"MAHKEMESİ : Merzifon 1. Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 02/10/2017 tarihinde verilen dilekçeyle önalım hakkına dayalı tapu iptali ve tescil talep edilmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 22/05/2019 tarihli hükmün istinaf yoluyla incelenmesi davalı vekili tarafından talep edilmiştir. Samsun Bölge Adliye Mahkemesi 1. Hukuk Dairesince istinaf talebinin esastan reddine dair verilen kararın davalı vekili tarafından temyiz edilmesi üzerine Samsun Bölge Adliye Mahkemesi 1. Hukuk Dairesi tarafından 29/01/2019 tarihli ek kararı ile temyiz talebinin reddine karar verilmiştir. Temyiz talebinin reddine dair ek kararın davalı vekili tarafından temyiz edilmesi üzerine dosya ve içeriği incelenerek gereği düşünüldü.
+KARAR
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, temyiz olunan kararda yazılı gerekçelere ve özellikle dava değeri ve hükme esas alınan miktar itibari ile geçerli olan (2019 yılı için 58.000,00TL’lik) temyiz sınırının altında kaldığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun Samsun Bölge Adliye Mahkemesi 1. Hukuk Dairesinin ek kararının ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 02/06/2020 tarihinde oy birliği ile karar verildi.
