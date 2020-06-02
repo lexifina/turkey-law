@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2020/1148 E. , 2020/1477 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... Yüntaş Tekstil San. ve Tic. AŞ aleyhine 23/09/2011 gününde verilen dilekçe ile yolsuz tescilin iptali ile haksız eylem nedeni ile maddi zarar istenmesi üzerine mahkemece yapılan yargılama sonunda; kıymet takdir bedeli ile ihale bedeli arasındaki farkın tahsili için açılan terditli davanın hukuki menfaat yokluğundan reddine dair verilen 25/04/2019 günlü kararın Yargıtayca incelenmesi davalı ... Yüntaş Tekstil San. ve Tic. AŞ vekilleri ve davalılar ..., ... vekili ve davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre tarafların yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 54,40 TL'sinin davacıya, 54,40 TL'sinin de davalılara yükletilmesine, peşin alınan harçların bundan mahsubuna 02/06/2020 gününde oy birliğiyle karar verildi.
