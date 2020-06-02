@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2020/1134 E. , 2020/1497 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... ve diğerleri vekili Avukat ... tarafından, davalılar ... ve ... aleyhine 28/04/2009 gününde verilen dilekçe ile bilinçli taksirle ölüme sebebiyet verme nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın maddi tazminat yönünden kabulüne, manevi tazminat yönünden kısmen kabulüne dair verilen 26/11/2015 günlü kararın Yargıtayca duruşmalı olarak incelenmesi davacılar vekili, duruşmasız olarak da davalılar vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne ve tebligat gideri verilmediğinden duruşma isteminin reddine karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 54'40 TL'sinin davacılara, 6.831,00 TL'sinin de davalılara yükletilmesine, peşin alınan harçların bundan mahsubuna 02/06/2020 gününde oy birliğiyle karar verildi.
