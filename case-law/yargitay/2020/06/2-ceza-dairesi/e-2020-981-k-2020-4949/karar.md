@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2020/981 E. , 2020/4949 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Kastamonu 2. Asliye Ceza Mahkemesinin 07/04/2017 tarihli, 2017/54 Esas 2017/308 Karar sayılı kararı ile sanığın hırsızlık, konut dokunulmazlığını bozma ve kamu malına zarar verme suçlarından mahkumiyetine karar verildiği, bu kararın istinaf edildiği ve Ankara Bölge Adliye Mahkemesi 15. Ceza Dairesi tarafından bir kısım hüküm hakkında istinaf başvurusunun esastan reddine, mağdur ...’e yönelik hırsızlık suçundan kurulan hükmün ise bozulmasına karar verildiği, kararın temyiz edilmesi üzerine Yargıtay 13. Ceza Dairesi’nin 26/04/2018 tarih 2018/93 Esas 2018/6505 Karar sayılı ilamı ile sanık hakkında hırsızlık, konut dokunulmazlığını bozma, mala zarar verme suçları yönünden verilen istinaf başvurusunun esastan reddine dair hükümlere yönelik temyiz istemlerinin miktar ve süre yönünden reddine karar verildiği, bu ilama Yargıtay Cumhuriyet Başsavcılığının itiraz etmesi üzerine Yargıtay 13. Ceza Dairesi’nin 05/07/2018 tarih 2018/3624 Esas 2018/10469 Karar sayılı ilamı ile dosyayı Yargıtay Ceza Genel Kuruluna gönderdiği anlaşılmakla, Ankara Bölge Adliye Mahkemesi 15. Ceza Dairesinin mağdur ...’e yönelik hırsızlık suçundan kurulan hükmü bozma kararı üzerine yeni esas alınması suretiyle incelememize konu dosyada sanık hakkında mahkumiyet hükmü kurulduğu, bu kararın da istinaf edilmesi üzerine verilen kararın temyiz edildiği dolayısıyla dosyaların bağlantılı olduğunun anlaşılması karşısında; sanık ...’ın temyiz istemlerinin de aynı Daire tarafından incelenmesi uygun görüldüğünden dairemizin GÖREVSİZLİĞİNE ve dosyanın ilgili Daireye gönderilmesine, 02.06.2020 gününde oybirliğiyle karar verildi.
