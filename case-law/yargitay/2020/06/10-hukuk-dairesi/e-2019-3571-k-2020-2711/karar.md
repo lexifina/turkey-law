@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2019/3571 E. , 2020/2711 K.
+
+"İçtihat Metni"Davacı ... adına Av. ... ile ... adına Av. ... arasındaki dava hakkında Kahramanmaraş 3. İş Mahkemesinden verilen 14.11.2017 günlü 2017/194 E. 2015/75 K. sayılı hükmün davalı Kurum tarafından istinaf talebi ile Gaziantep Bölge Adliye Mahkemesine gönderildiği, Bölge Adliye Mahkemesince 03.05.2019 günlü ve 2019/850 Esas 2019/765 Karar sayılı Kararında Temyize tabi olduğu gerekçesi ile ilk Derece Mahkemesine Geri Çevrildiği anlaşılmaktadır.
+Aleyhine kanun yoluna gidilen karar, Kahramanmaraş 3. İş Mahkemesi'nin kararı olup, bu karar ile ilgili olarak Yargıtay'ın esas yönüyle herhangi bir denetimi söz konusu değildir.
+Dava dosyasının mahkemece, Dairemize gönderildiği anlaşılmış ise de, Kahramanmaraş 3. İş Mahkemesince 14.11.2017 tarihinde verilen ve daha önce Yargıtay denetiminden geçmeyen kararın kanun yolu denetimi ''İstinaf'' olup, görevli merciinin Gaziantep Bölge Adliye Mahkemesi olduğu anlaşıldığından, dosyanın Gaziantep Bölge Adliye Mahkemesi'ne gönderilmek üzere ilk derece mahkemesine İADESİNE, 03.06.2020 gününde oybirliğiyle karar verildi.
