@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2019/29133 E. , 2020/12308 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Parada sahtecilik
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+1-)Sanık hakkında temel ceza belirlenirken hapis cezası alt sınırdan tayin olunduğu halde, aynı gerekçeyle adli para cezasına esas alınan birim gün sayısının alt sınırdan uzaklaşarak belirlenmesi suretiyle çelişkiye neden olunması,
+2-)Ceza Genel Kurulu'nun 03.04.2018 tarih ve 2017/853 Esas, 2018/135 Karar sayılı ilamı ve 09.02.2016 tarih ve 2014/71 Esas, 2016/42 Karar sayılı ilamı da gözetildiğinde, bozma öncesi verilen ve yalnızca sanık müdafii tarafından temyiz edilen Gaziantep 3. Ağır Ceza Mahkemesi'nin 2006/195-427 Esas-Karar sayılı 22.12.2006 tarihli hükümde, hükmolunan hapis cezasının ertelendiği gözetilmeden, bozma kararından sonra hakkında hükmün açıklanmasının geri bırakılmasına karar verilen ancak denetim süresi içerisinde kasıtlı suç işlemesi nedeniyle hakkındaki hüküm açıklanan sanık hakkında CMUK.nın 326/son maddesine aykırı olarak erteleme hükümleri uygulanmayarak kazanılmış hak kuralının ihlal edilmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususların, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, sanık hakkında 5237 sayılı TCK.nun 197/1. madde ve fıkrası uyarınca hapis cezası yanında hükmolunan adli para cezasına esas alınan 30 günün 5 güne, TCK.nun 62. maddesi uyarınca belirlenen 25 günün 4 güne, 5237 sayılı TCK.nun 52/2. maddesi uyarınca günlüğü 20 TL'den hükmolunan 500 TL adli para cezasının ise 80 TL'ye indirilmesi ve hükme ''1412 sayılı CMUK'nın 326/son maddesi uyarınca hükmedilen hapis cezasının, 5237 sayılı Yasanın 51. maddesi gereğince ertelenmesine, TCK'nın 51/3. maddesi uyarınca 1 yıl 8 ay denetim süresi belirlenmesine, denetim süresi içinde sosyal ve ekonomik durumu gözönüne alınarak TCK'nın 51/6. maddesi uyarınca yükümlülük altına alınmasına yer olmadığına,” ibarelerinin eklenmesi suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 03.06.2020 gününde oybirliğiyle karar verildi.
