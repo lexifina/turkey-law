@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2018/5761 E. , 2020/4455 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 62, 52/2-4 ve 53/1-2-3. maddeleri
+gereğince mahkumiyet (Sanık ... hakkında
+ayrıca TCK'nın 58/6-7. maddesi)
+
+Sanıkların dolandırıcılık suçundan mahkumiyetlerine ilişkin hükümler, sanık ... müdafii ve sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanıklara atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK’nın 253. ve 254. maddeleri gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaşma bürosuna tevdii edildiği ancak; uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Katılan ...’nin ...da oturduğu, bir tanıdığı aracılığıyla büyükbaş hayvan fiyatlarının ...’da ucuz olduğunu öğrenmesi üzerine ...’a gittiği, burada sanıklar ile temas kurduğu, sanıklardan ... ile hayvan alım-satımına ilişkin anlaşma yaptığı, sanık ...’in katılandan kaparo talep etmesi üzerine katılanın 9.000 TL’yi sanık ...’e verdiği, bunun üzerine sanık ...’in katılanı temyiz dışı .....ile birlikte hayvanlara bakması için çiftliğe gönderdiği, sanıklardan ...’ya ait çiftlikteki hayvanlara baktıkları ve katılana gösterdikleri cins hayvanlardan temin edeceklerini söyledikleri, sanık ...’in hayvanları 1-2 gün içinde temin edebileceği yönündeki beyanı üzerine katılanın bir otelde kaldığı, bu sürede hayvanların tesliminin gerçekleşmediği ve katılanın sanık ...’in talebi üzerine 3.500 TL daha ödeme yaptığı, ayrıca 2.500 TL’nin de katılanı sanıklarla tanıştıran şahıs aracılığıyla ödendiği, karşılığında sanık ...’in katılana tahsil kabiliyeti bulunmayan 15.000 TL bedelli bir senet verdiği, katılanın hayvanların kendisine gönderileceği düşüncesiyle ...ya döndüğü; ancak, sanıkların katılanı oyalayarak hayvanları teslim etmedikleri gibi, parasını da iade etmedikleri anlaşılmakla; sanıkların eyleminin TCK’nın 157/1. maddesinde düzenlenen dolandırıcılık suçunu oluşturduğunu takdir eden mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ... müdafii ve sanık ...’in, atılı suçu işlemediklerine ve lehe hükümlerin uygulanmadığına ilişkin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 03/06/2020 tarihinde oy birliğiyle karar verildi.
