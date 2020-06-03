@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/36167 E. , 2020/4529 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Dolandırıcılık suçundan sanıkların beraatlerine ilişkin hükümler o yer Cumhuriyet Savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılan ...'nın, tanık... aracılığıyla toptan sigara filtresi almak amacıyla sanıklarla irtibata geçip fiyat hususunda sözde anlaşmaya vardığı, bunun için diğer katılan ...'i işlemleri takip etmesi ve satın alacağı sigara filtrelerini bulunduğu yere getirmesi için yönlendirdiği, katılan ...'in sanıklarla iki gün görüşmesi sonrası, katılan ...'nın da anlaşma konusuna güvenerek 4.500 TL, 5.000 TL ve 20.000 TL olmak üzere toplam 29.500 TL'yi sanık ... adına PTT aracılığıyla havale ettiği, sanık ...'in yanında diğer sanık ... ve katılan ... olduğu halde parayı Hassa PTT'sinden çektiği, daha sonra sanıkların katılan ...'i "Malları getireceğiz, sen bizi bekle" diyerek belediye binasının önünde bıraktıkları, sonrasında katılanların şahıslardan haber alamadıkları, bu suretle sanıkların üzerilerine atılı dolandırıcılık suçunu işledikleri iddia edilen olayda;
+Katılanlar ve tanık ... beyanları, ile dosya kapsamından, sanıkların toptan sigara filtresi satacakları vaadiyle katılanlardan para alıp daha sonra ortadan kayboldukları, aynı gün sanık ...'in müşteki ...'i çarşıda görüp kaçtığı anlaşıldığından, sanıkların, hükümlerden sonra ve 02.12.2016 tarih ve 29906 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. maddeleri gereğince uzlaştırmaya tabi dolandırıcılık suçundan cezalandırılmaları gerekirken yazılı şekilde eylemin hukuki ihtilaf olduğu gerekçesiyle beraat hükümleri kurulması,
+Bozmayı gerektirmiş, o yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 03/06/2020 tarihinde oybirliğiyle karar verildi.
