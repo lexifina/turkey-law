@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/16423 E. , 2020/1323 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ... ve ..., kazandırıcı zamanaşımı zilyetliğine dayanarak ... Köyü çalışma alanında bulunan ve 2006 yılında yapılan kadastro sırasında yol olarak tespit harici bırakılan taşınmazın bir bölümünün 1/2'şer payla adlarına tescili istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne, 20.05.2016 tarihli rapor ve 4 nolu ekinde koordinatları gösterilen 58,28 metrekarelik bölümün yeni bir parsel numarası verilerek davacılar adına 1/2'şer hisse ile kayıt ve tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dava; 4721 sayılı TMK'nın 713/1, 3402 sayılı Kadastro Kanunu'nun 14. maddelerine dayalı olarak açılan tapusuz taşınmazın tescili isteğine ilişkindir. Kadastroca tescil harici bırakılan yerler için açılan tescil davalarında TMK’nın 713/4 ve 5. fıkraları gereğince keşif sonucu elde edilen bilirkişinin rapor ve krokisine göre gerekli ilanların yöntemine uygun bir biçimde yapılması, yasal 3 aylık sürenin dolmasının beklenilmesi ve ilanın yapıldığı gazete ile ilan tutanaklarının dosya arasına konulması gerekir. Mahkemece yasal ilanlar yapılmadan davanın esası hakkında yazılı şekilde karar verilmesi isabetsiz olup, davalı Hazine vekilinin temyiz itirazları açıklanan nedenlerle yerinde bulunduğundan kabulüyle hükmün BOZULMASINA, bozma nedenine göre sair yönlerin incelenmesine şimdilik yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 03.06.2020 gününde oybirliğiyle karar verildi.
