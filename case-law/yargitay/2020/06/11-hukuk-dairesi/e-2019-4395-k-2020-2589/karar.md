@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2019/4395 E. , 2020/2589 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı İstanbul 14. Sulh Hukuk Mahkemesince verilen 09/05/2019 gün ve 2018/598-2019/504 sayılı hükmün Yargıtayca incelenmesinin ayrı ayrı davalılar vekilleri tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Karar tarihinde yürürlükte bulunan 6100 sayılı HMK Geçici 3/2 maddesi delaletiyle 1086 sayılı HUMK’nın 427/2. maddesi hükmüne göre, miktar veya değeri 3.200,00 TL’yi geçmeyen taşınır mal ve alacak davalarına ilişkin nihai kararlar kesindir. Mahkemece, davanın kısmen kabulü ile 2.883,91 TL’nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmiştir. Kabul edilen miktar yukarıda anılan madde hükmüne göre temyiz sınırının altında kalmakta olup, kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01/06/1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay tarafından da temyiz isteminin reddine karar verilebileceğinden, davalılar vekillerinin temyiz istemlerinin miktar yönünden ayrı ayrı reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalılar vekillerinin temyiz isteminin ayrı ayrı REDDİNE, ödedikleri peşin temyiz harcının istekleri halinde temyiz edenlere iadesine, 03/06/2020 tarihinde oybirliğiyle karar verildi.
