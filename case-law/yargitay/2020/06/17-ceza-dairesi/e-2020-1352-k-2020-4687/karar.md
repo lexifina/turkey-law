@@ -1,0 +1,8 @@
+17. Ceza Dairesi 2020/1352 E. , 2020/4687 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında suç eşyasının satın alınması veya kabul edilmesi suçu açısından yargılamanın yenilenmesi talebinin reddine ilişkin verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+T.C. Antalya 7. Asliye Ceza Mahkemesinin 15/05/2014 tarih, 2014/149 Esas ve 2014/319 Karar sayılı mahkumiyet kararının sanık tarafından temyizi üzerine, Dairemizin 28/11/2017 tarih, 2015/24390 Esas ve 2017/15050 Karar sayılı ilamı ile hükmün bozulmasına karar verilmesi ile bozma ilamı sonrası, T.C. Antalya 7. Asliye Ceza Mahkemesinin 04/12/2018 tarih, 2018/64 Esas ve 2019/940 Karar sayılı mahkumiyet kararının 08/02/2019 tarihinde kesinleşmesinin ardından, sanık tarafından yargılama yenilenmesi talebinde bulunulduğu, mahkemece her ne kadar sanığın dilekçesi üzerine yargılamanın yenilenmesi talebinin kabulüne karar verilerek celse açılmışsa da 23/05/2019 tarihli ek karar ile yargılamanın yenilenmesi talebinin reddine karar verildiğinin anlaşılması karşısında, 5271 sayılı CMK'nun 319/1. ve 321/1. maddelerine göre verilen “Yargılamanın yenilenmesi talebinin reddine” ilişkin kararlara karşı aynı Kanun'un 319/3. ve 321/3. maddelerine göre itiraz yolu açık olup, temyiz olanağı bulunmadığından; CMK'nun 264. maddesine göre de kanun yolunun ve merciin belirlenmesinde yanılma başvuranın hakkını ortadan kaldırmayacağından, sanığın 29/05/2019 tarihli dilekçesinin itiraz niteliğinde olduğu belirlenerek, itirazın merciince incelenmesi için dosyanın incelenmeksizin mahalline İADESİNE, 03.06.2020 gününde oy birliğiyle karar verildi.
