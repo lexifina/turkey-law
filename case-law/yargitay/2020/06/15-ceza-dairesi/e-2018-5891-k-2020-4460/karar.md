@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2018/5891 E. , 2020/4460 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 52/2-4 ve 53/1-2-3. maddeleri
+gereğince mahkumiyet
+
+Sanığın dolandırıcılık suçundan mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığa atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK’nın 253. ve 254. maddeleri gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaşma bürosuna tevdii edildiği ancak; uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Sanığın, hayvan alım satımı ile uğraşan katılandan 4 adet erkek kuzu satın almak istediği, yaptıkları pazarlık sonucunda 1.800 TL bedel karşılığında anlaştıkları ve sanığın hayvanları ... plakalı aracın bagajına koyduğu, hayvanların parasını... İlçesi ...Mahallesinde vereceğini söyleyerek katılanı oyaladığı, sonrasında sanığın kullandığı araca katılanın da bindiği, sanığın... caddesindeki çay ocağının önünde aracı durdurduğu ve katılanla birlikte çay içtikleri, katılanın tuvalete gittiği sırada sanığın hayvanlarla birlikte oradan ayrıldığı anlaşılmakla; eylemin TCK’nın 157/1. maddesinde düzenlenen dolandırıcılık suçunu oluşturduğunu takdir eden mahkemenin kabulünde bir isabetsizlik görülmemiş; adli sicil kaydında tekerrüre esas sabıkası bulunan sanık hakkında TCK’nın 58. maddesi hükümlerinin uygulanması gerektiğinin gözetilmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sair temyiz itirazlarının reddine; ancak,
+1- Hapis cezası alt sınırdan tayin olunduğu halde, ayrıca yasal ve yeterli gerekçe gösterilmeden aynı gerekçeyle adli para cezasına esas alınması gereken tam gün sayısının alt sınırdan uzaklaşılarak tayini suretiyle çelişkiye düşülmesi,
+2- Hükümde, adli para cezasının 10 eşit taksit halinde ödenmesine karar verildiği halde, taksit aralığının açık bir şekilde gösterilmemiş olması,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılanmayı gerektirmeyen bu hususta, aynı kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasından adli para cezasına ilişkin sırasıyla "30 gün" ve “600 TL" adli para cezası terimlerinin tamamen çıkarılarak, yerlerine sırasıyla "5 gün" ve "100 TL" adli para cezası ibarelerinin eklenmesi ve hüküm fıkrasının taksitlendirmeye ilişkin bölümünden “birbirini takip eden 10 eşit taksitte ödenmesine” ibaresinin çıkarılarak yerine ''takdiren birer ay arayla 10 eşit taksitte ödenmesine'' ifadesi yazılmak suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 03/06//2020 tarihinde oy birliğiyle karar verildi.
