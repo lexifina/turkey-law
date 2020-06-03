@@ -1,0 +1,15 @@
+12. Ceza Dairesi 2019/6152 E. , 2020/2932 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 62, 51/1, 3, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın idaresindeki araçla seyir halinde iken, kavşakta soldan gelen katılanın idaresindeki araçla çarpışması neticesinde katılanın basit tıbbi müdahale ile giderilebilecek şekilde yaralandığı olayda, sanığın tali kusurlu olduğuna yönelik kaza tutanağı, oluş ve dosya kapsamına uygun olduğundan, yine TCK'nın 53/6. maddesinin uygulanması mahkemenin takdirinde olup, takdirin bu yönde kullanıldığı kabul edildiğinden, tebliğnamedeki bilirkişi incelemesi yapılması ve TCK’nın 53/6. maddesinin uygulanmaması gerektiğine ilişkin bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın katılanın asli kusurlu olmasına karşın kendisine ceza verildiği, aracının zarar gördüğüne ilişkin temyiz itirazlarının reddine, ancak;
+1-Yargıtay Ceza Genel Kurulunun 07.07.2009 tarih ve 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (g) bendinde yer alan "failin güttüğü amaç ve saiki" gerekçesine dayanılamayacağının gözetilmemesi,
+2-Sonuç olarak 2 ay 15 gün hapis cezasına mahkum edilen ve cezası ertelenen sanık hakkında, 5237 sayılı TCK'nın 51/7. maddesi uyarınca, denetim süresi içinde kasıtlı bir suç işlemesi halinde cezanın kısmen veya tamamen infazına karar verileceğinin ve TCK'nın 51/8.maddesi gereğince denetim süresini iyi halli olarak geçirdiği taktirde cezanın infaz edilmiş sayılacağının kararda belirtilmemesi suretiyle CMK'nın 232/6. ve TCK'nın 51/7-8. maddelerine aykırı davranılması,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükmün 1.fıkrasındaki "failin güttüğü amaç ve saik" ibaresinin çıkarılması, yine hükmün 4. fıkrasından sonra gelmek üzere "5237 sayılı TCK’nın 51/7. maddesi uyarınca denetim süresi içinde sanığın kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere hakimin uyarısına rağmen uymamakta ısrar etmesi
+
+halinde
+ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin, TCK'nın 51/8. maddesi gereğince denetim süresini iyi halli olarak geçirdiği taktirde cezanın infaz edilmiş sayılacağının ihtarına'' ibaresinin yeni paragraf olarak eklenmesi suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 03/06/2020 tarihinde oybirliğiyle karar verildi.
