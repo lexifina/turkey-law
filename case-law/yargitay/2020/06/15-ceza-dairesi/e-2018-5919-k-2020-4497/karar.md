@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2018/5919 E. , 2020/4497 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 1)Sanık ... hakkında TCK'nın 157/1, 53.maddeleri gereğince mahkumiyet
+2)Sanık ... hakkında TCK'nın 157/1, 53, 58. maddeleri gereğince mahkumiyet
+Dolandırıcılık suçundan sanıkların mahkumiyetlerine ilişkin hükümler sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık ...'in katılanı telefondan arayarak kendini ... olarak tanıttığı, katılanın ineği için pazarlık yapıp 3.500 TL'ye, 500 TL'sini nakit kalanını senet vermek üzere anlaştıkları, daha sonra sanıkların birlikte gelip katılana kendilerini ...'ın damadıyız diyerek tanıtıp kayınpederi ile anlaştığı ineği almaya geldiklerini söyledikleri, katılanın senedi sanıkların vermesini kabul etmeyip telefonda kendisini ... olarak tanıtan şahıstan senet almak istediğini söylemesi üzerine sanıkların bu kişinin yaşlı olduğunu söyledikleri ve birlikte gidip senedi orada verelim diye katılanı ikna ettikleri, katılanın ineğini araca yükledikten sonra şehir içinde bir fırsatını bulup izlerini kaybettirdikleri, daha sonra ise aynı gün sanık ...'in boş bir arazide ineği kestirerek kasaba sattığı, bu suretle sanıkların üzerilerine atılı dolandırıcılık suçunu işledikleri iddia edilen olayda; sanıklar savunması, katılan beyanları, tutanaklar, iletişim tespiti, uzlaşma sağlanamadığına dair rapor ile dosya kapsamından sanıkların üzerine atılı suçu işlediğine yönelik mahkemece verilen mahkumiyet hükümleri ve uygulamalarında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıkların verilen kararın usul ve yasaya aykırı olduğuna, sübuta yönelik temyiz itirazının reddiyle hükümlerin ONANMASINA, 03/06/2020 tarihinde oybirliğiyle karar verildi.
