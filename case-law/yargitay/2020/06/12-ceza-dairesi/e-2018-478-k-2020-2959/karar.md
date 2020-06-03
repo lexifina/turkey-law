@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2018/478 E. , 2020/2959 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Taksirle öldürme
+Hüküm : CMK'nın 223/2-c maddesi ile beraat hükmüne yönelik esastan reddine
+
+Samsun Bölge Adliye Mahkemesi 3. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda, Rize Ağır Ceza Mahkemesinin 08.02.2017 tarih 2015/202 esas 2017/28 sayılı karar ile sanık hakkında taksirle öldürme suçundan tayin edilen beraat hükmüne yönelik istinaf başvurusunun esastan reddine ilişkin hüküm katılanlar vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Dosya içeriğine göre; olay günü saat 21.30 sıralarında ...'ın sevk ve idaresindeki otomobil ile meskun mahal içi, tek yönlü, aydınlatmanın mevcut olduğu yolda seyir halindeyken, kaza mahali olan yolda yolun duba ve onarım yaklaşım levhaları ile işaretlenmiş alan içinde bulunan park halindeki kamyona arkadan çarpması şeklinde meydana gelen ve iki kişinin ölümü ile sonuçlanan olayda,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılanlar vekilinin bir nedene dayanmayan temyiz itirazlarının reddine, usul ve yasaya uygun bulunan Samsun Bölge Adliye Mahkemesi 3. Ceza Dairesi 17.07.2017 tarih, 2017/1151 esas, 2017/1369 karar sayılı istinaf başvurusunun esastan reddine ilişkin karara karşı yapılan temyiz isteminin isteme uygun olarak CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE; 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 8. maddesi ile değişik 304/1. maddesi uyarınca, dosyanın gereği için Rize Ağır Ceza Mahkemesine; kararın bir örneğinin de Samsun Bölge Adliye Mahkemesi 3. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE; 03/06/2020 tarihinde oybirliğiyle karar verildi.
