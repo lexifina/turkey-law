@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2020/1157 E. , 2020/4489 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Tacir veya şirket yöneticileri ile kooperatif yöneticilerinin dolandırıcılığı, hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat (her iki suçtan ayrı ayrı)
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm O yer Cumhuriyet savcısı, tacir veya şirket yöneticileri ile kooperatif yöneticilerinin dolandırıcılığı, hizmet nedeniyle güveni kötüye kullanma suçlarından sanığın beraatine ilişkin hükümler katılan şirket vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, ortaklarından ve temsilcisi olduğu katılan şirkete verilen 55.000 TL bedelli dört adet çek bedeli olan 220.000 TL’yi, şirket avukatı tarafından tahsil edilerek 01/04/2009, 07/05/2009, 03/06/2009 ve 02/07/2009 tarihli makbuz ve ibranameler ile kendisine teslim edilmesine karşın şirket kasasına teslim etmeyerek atılı suçları işlediği iddia olunan olayda; sanığın katılana yönelik eylemlerinin kül halinde hizmet nedeniyle güveni kötüye kullanma suçuna temas ettiği anlaşıldığından hükümlerden sonra ve 24/10/2019 tarih ve 30928 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun’un 26. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. maddeleri gereğince sanığın eylemlerinin uzlaştırma kapsamında kalan TCK’nın 155/2 maddesi gereğince hizmet nedeniyle güveni kötüye kullanma suçuna temas ettiği gözetilmeyerek yazılı şekilde hükümler kurulması,
+Bozmayı gerektirmiş, O yer Cumhuriyet savcısı ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 03/06/2020 tarihinde oybirliğiyle karar verildi.
