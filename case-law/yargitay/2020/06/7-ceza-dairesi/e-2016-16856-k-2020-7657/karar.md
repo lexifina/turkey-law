@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2016/16856 E. , 2020/7657 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın dava konusu eşyayı gümrük işlemlerine tabi tutmadan yurda getirdiği gerekçesiyle kamu davası açılmış olup, tüm dosya içeriğine göre sanığın belirlenen gümrük kapısından yolcu olarak yurda giriş yaptığı, ele geçen ve yolcu beraberi statüsünde getirilen eşyanın miktar olarak ticari mahiyette bulunmadığı, ithalinin yasak olmadığı, suç ve hüküm tarihinde yürürlükte bulunan 5607 sayılı Yasanın 6. maddesi gereğince Gümrük İdarelerince gümrük vergisinin alınmasını gerektirir yaptırıma tabi bulunduğu gözetilerek sanığın beraati yerine mahkumiyetine; dava konusu eşya yönünden ise, 11.04.2013 tarihli ve 28615 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6455 sayılı Yasanın 12. maddesi ile değişik 4458 sayılı Yasanın 235. maddesi uyarınca işlem yapılmak üzere Gümrük İdaresine gönderilmesine karar verilmesi gerekirken yazılı şekilde hüküm tesisi,
+Kabule göre ise;
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 03.06.2020 tarihinde oy birliğiyle karar verildi.
