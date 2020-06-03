@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2016/16184 E. , 2020/1414 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO TESPİTİNE İTİRAZ
+KANUN YOLU: TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... İlçesi'nde, daha önce tescil harici bırakılan yerlerde 3402 sayılı Kadastro Kanunu'nun Geçici 8. maddesine istinaden yapılan kadastro sırasında, .... Mahallesi çalışma alanında bulunan 2931 parsel sayılı 15.685,26 metrekare yüzölçümündeki taşınmaz, Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle tespit edilmiştir. Davacı ... tarafından, davalılar Hazine ve ... Köyü Tüzel Kişiliği aleyhine Asliye Hukuk Mahkemesinde açılan tescil davası, davaya konu olan parsel hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde, çekişmeli parsel tutanağı ile aktarılan dava dosyası birleştirilerek yapılan yargılama sırasında; davacı ... tarafından kazandırıcı zamanaşımı zilyetliği iddiasıyla çekişmeli 2931 parsel sayılı taşınmazın adına tescili istemiyle açılan dava ile eldeki aktarılan dava dosyası birleştirilmiştir. Mahkemece yapılan yargılama sonunda davacı ...’ın davasının kabulüne, dava konusu 2931 parsel sayılı taşınmazın zeytinlik niteliği ile davacı ... adına tesciline, davacı ... Sönmez tarafından açılan davanın ise reddine karar verilmiş; hüküm, davalı Hazine vekili ve davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davalı ...'ndan alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 03.06.2020 gününde oybirliği ile karar verildi.
