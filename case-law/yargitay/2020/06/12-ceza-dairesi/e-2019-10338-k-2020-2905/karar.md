@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/10338 E. , 2020/2905 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK.231/11. maddesi uyarınca açıklanan TCK'nın 179/3-2, 62, 53/1. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, Türk Ceza Kanununun 179/3-2, 62. maddeleri gereğince 1 ay 20 gün gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Bandırma 1. Asliye Ceza Mahkemesinin 18/11/2014 tarihli ve 2014/410 esas 2014/548 karar sayılı kararının 15/12/2014 tarihinde kesinleşmesini müteakip sanığın denetim süresi içerisinde 02/11/2015 tarihinde işlediği trafik güvenliğini tehlikeye sokma suçu nedeniyle Karacabey 2. Asliye Ceza Mahkemesi’nin 04.02.2016 tarihli, 2015/1058 esas 2016/149 karar sayılı ilamı ile TCK’nın 179/3-2,62,52/2 maddeleri gereğince 1500 TL adli para cezası ile mahkumiyetine karar verdiği ve hükmün 04/03/2016 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Bandırma 1. Asliye Ceza Mahkemesinin 02.06.2016 tarihli 2016/226 - 2016/421 sayılı kararını kapsayan dosya incelendi;
+Sanık, idaresindeki araç ile seyir halinde iken trafik uygulamasında yapılan alkol muayenesinde 107 promil alkollü olduğu tespit edilmiş olup;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın hükmedilen cezanın adli para cezasına çevrilmesi gerektiğine ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 03.06.2020 tarihinde oybirliğiyle karar verildi.
