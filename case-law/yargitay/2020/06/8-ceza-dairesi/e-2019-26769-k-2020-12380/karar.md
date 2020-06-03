@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2019/26769 E. , 2020/12380 K.
+
+"İçtihat Metni"İhbarname No : KYB - 2019/104782
+
+Mala zarar verme suçundan sanık ...'ün 5237 sayılı Türk Ceza Kanunu'nun 151/1, 43/1, 62 ve 52/2. maddeleri gereğince 2.500,00 Türk lirası adlî para cezası ile cezalandırılmasına dair Aydın 1. Asliye Ceza Mahkemesinin 18/06/2019 tarihli ve 2018/700 esas, 2019/795 sayılı kararını kapsayan dosyası ile ilgili olarak;
+Mala zarar verme suçunun 5237 sayılı Kanun'un 151/1. maddesinde düzenlenen şeklinin, soruşturulma ve kovuşturulmasının şikayete bağlı olduğu ve mağdur...'nın 18/06/2019 tarihli ikinci celsede vermiş olduğu beyanında sanık hakkındaki şikayetinden vazgeçtiği cihetle, 5237 sayılı Kanunun 73/6. maddesi gereğince şikayetten vazgeçmeyi kabul edip etmediği sanıktan sorulup, sonucuna göre hukuki durumunun tayin edilmesi gerektiği gözetilmeden, yazılı şekilde mahkumiyet kararı verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 16.10.2019 gün ve 14843 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 01.11.2019 gün ve KYB/2019/104782 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+TÜRK MİLLETİ ADINA
+Gereği görüşülüp düşünüldü:
+Kanun yararına bozma isteminin, mala zarar verme suçundan kurulan hükme ilişkin olması karşısında, 2797 sayılı Yargıtay Kanunu'nun 6545 sayılı Kanun'la değişik 14. ve eklenen geçici 13. maddeleri ve Yargıtay Birinci Başkanlık Kurulu'nun 23.01.2020 gün 2020/1 sayılı kararının Ceza Daireleri İşbölümüne ilişkin ortak hükümlerin 6. fıkrası uyarınca, kanun yararına bozma istemini inceleme görevi Yargıtay Yüksek (2.) Ceza Dairesine ait olmakla Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesine, 03.06.2020 gününde oybirliğiyle karar verildi.
