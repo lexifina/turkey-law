@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2018/5509 E. , 2020/4445 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 62, 52/2-4 ve 53/1-2-3. maddelerigereğince mahkumiyet
+
+Sanığın dolandırıcılık suçundan mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığa atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK’nın 253. ve 254. maddeleri gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaşma bürosuna tevdii edildiği ancak; uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Katılanın, yanında çalışan ... aracılığıyla sanık ile tanıştığı, sanığın katılana, icra müdürlüklerinin satışa çıkardığı araçlardan uygun fiyatla araç alabileceğini söylediği, bunun üzerine katılanın kendisi adına araç alması için sanığa toplam 30.000 TL tutarında parayı çeşitli tarihlerde verdiği, parayı alan sanığın katılan adına alacağını söylediği aracın yapıldığı ihaleye girmeyerek katılan ile irtibatını kestiği anlaşılmakla; eylemin TCK’nın 157/1. maddesinde düzenlenen dolandırıcılık suçunu oluşturduğunu takdir eden mahkemenin kabulünde bir isabetsizlik görülmemiş; sanığın, TCK'nın 43/1. maddesi kapsamında, aynı suç işleme kararıyla kanunun aynı hükmünü değişik zamanlarda birden fazla kez ihlal ederek haksız menfaat temin etmiş olması karşısında, zincirleme suç hükümlerinin uygulanmayarak eksik ceza tayin edilmesindeki isabetsizlik ve adli sicil kaydında tekerrüre esas sabıkası bulunan sanık hakkında TCK’nın 58. maddesi hükümlerinin uygulanması gerektiğinin gözetilmemesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, kararın usul ve yasaya aykırı olduğuna, verilen cezanın haksız ve ağır olduğuna ve hakkında lehe hükümlerin uygulanmadığına ilişkin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 03/06/2020 tarihinde oybirliğiyle karar verildi.
