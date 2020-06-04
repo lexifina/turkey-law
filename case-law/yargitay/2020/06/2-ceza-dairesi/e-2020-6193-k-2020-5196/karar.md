@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2020/6193 E. , 2020/5196 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+O yer Cumhuriyet savcısının temyiz isteminin aleyhe olduğu belirlenerek yapılan incelemede;
+Anayasa'nın 40/2, 5271 sayılı CMK'nın 34/2, 231/2 ve 232/6. maddeleri uyarınca, mahkeme kararlarında başvurulacak kanun yolu, mercii, başvuru şekli, süresi ve bu sürenin başlangıcının açıkça ve ilgiliyi yanıltmayacak biçimde gösterilmesi gerektiği halde, sanığın SEGBİS vasıtasıyla yüzüne, sanık müdafiinin yokluğunda verilen 28.05.2015 tarihli hükümde, kanun yoluna başvuru süresinin tebliğden itibaren başlayacağının belirtilmesi karşısında, yokluğunda verilen karar 03.08.2015 tarihinde kendisine tebliğ edilen sanık müdafiinin 10.08.2015 tarihli temyiz isteminin süresinde olduğu belirlenerek yapılan incelemede;
+TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 karar sayılı iptal kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1-Adli sicil kaydında Antalya 8. Asliye Ceza Mahkemesi'nin 09.02.2007 tarihli 2005/1029 E. 2007/28 K. Sayılı 19.02.2007 kesinleşen 5237 sayılı TCK’nın 86/1, 86/3-e. maddesi uyarınca verilen 9 ay hapis cezasının tekerrüre esas olmasına rağmen sanık hakkında aynı Kanun'un 58. maddesi uyarınca tekerrür hükümlerinin uygulanmaması,
+2-Sanığın üzerine atılı suç eşyasının satın alınması veya kabul edilmesi suçu için 5237 sayılı TCK'nın 165/1. maddesinde “altı aydan üç yıla kadar hapis ve onbin güne kadar adli para cezası” yaptırımının, her ikisinin de birlikte öngörüldüğü, yasada hapisle birlikte öngörülen adli para cezasının gün sayısının alt sınırının gösterilmediği hallerde aynı Yasa'nın 52/1. maddesi gereğince alt sınırın beş gün olduğu; somut olayda, hükümde sanık hakkında yüklenen suçtan dolayı hapis cezası yasa maddesinde gösterilen alt sınırdan belirlendiği halde, adli para cezasının, gün sayısının farklı bir gerekçe gösterilmeden alt sınır olan 5 gün yerine, 30 gün olarak belirlenmesi suretiyle TCK'nın 165/1 ve 52/1. maddelerine açıkça aykırı davranılması sonucu fazla adli para cezasına hükmedilmesi,
+Bozmayı gerektirmiş, sanık müdafii ve o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı isteme aykırı olarak BOZULMASINA, 04.06.2020 tarihinde oybirliğiyle karar verildi.
