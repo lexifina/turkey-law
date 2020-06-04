@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2020/811 E. , 2020/1639 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... vekili tarafından, davalı ... aleyhine 15/04/2011 gününde verilen dilekçe ile adli yardım talepli olarak maddi ve manevi tazminat istenmesi üzerine adli yardım talebi kabul edilerek mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 12/06/2019 günlü kararın Yargıtayca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Mahkemece; davalı vekilinin temyiz talebinin, temyiz harç ve masraflarının yatırılmadığı gerekçesi ile 03/01/2020 tarihli ek karar ile reddedildiği ancak davalı vekili tarafından 09/12/2019 tarihli makbuzla temyiz harç ve masraflarının yatırmış olduğu dikkate alınarak davalı vekilinin süresinde harç ve masrafları yatırmak suretiyle temyiz ettiği anlaşılmakla 03/01/2020 tarihli temyiz isteminin reddine ilişkin ek kararın kaldırılmasına karar vermek gerekmiştir.
+2- Davalı vekilinin temyiz isteminin incelenmesinde; Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 04/06/2020 gününde oy birliğiyle karar verildi.
