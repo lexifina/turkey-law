@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/30559 E. , 2020/4666 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK’nın 158/1-f-son, 52, 53. maddeleri uyarınca mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+1-) Sanığın...plakalı Renault Clio marka aracı rent a car işi yapan ...'den üç günlüğüne kiraladıktan sonra bilişim sistemlerini kullanarak internet ortamında satılığa çıkardığı ve araca alıcı olan katılan ...’ya kendisini ... olarak tanıtarak buluşup hasarı olup olmadığı konusunda servise gösterdikten sonra 21.850 TL'ye anlaştıkları ve belge karşılığı 350 TL kapora alarak hileli davranışlarla katılanı aldatıp kendisine yarar sağlamak suretiyle nitelikli dolandırıcılık suçunu işlediğinin iddia edildiği olayda; internet sitesindeki ilanının ardından, katılan ile telefonda ve yüz yüze görüştüğü, bu görüşmelerde sanığın hileyi sergileyip katılanı aldattığı şeklinde gerçekleşen eylemin sübutu halinde TCK'nın 157/1. maddesinde düzenlenen ve 02.12.2016 tarih ve 29906 sayılı Resmî Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaşma kapsamına alınan basit dolandırıcılık suçunu oluşturduğu gözetilmeden, suç vasfının tayininde yanılgıya düşülmek sureti ile TCK'nın 158/1-f maddesinde düzenlenen nitelikli dolandırıcılık suçundan hüküm kurulması,
+2-) UYAP sisteminden yapılan sorgulamaya göre, hüküm tarihinde İzmir Kapalı Cezaevi'nde hükümlü olduğu anlaşılan sanığın, karar oturumunda hazır bulundurulmayarak yokluğunda hükümlülüğüne karar verilmesi suretiyle, 5271 sayılı CMK'nın 196. maddesine aykırı davranılması, böylece savunma hakkının kısıtlanması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 04/06/2020 tarihinde oybirliğiyle karar verildi.
