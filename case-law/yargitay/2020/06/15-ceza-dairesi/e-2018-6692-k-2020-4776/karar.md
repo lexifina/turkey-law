@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2018/6692 E. , 2020/4776 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK’nın 157/1, 62, 50/1-a, 52/2-4 maddeleri gereğince mahkumiyet
+Sanığın dolandırıcılık suçundan mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığa atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK’nın 253. ve 254. madde fıkraları gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaşma bürosuna tevdii edildiği ancak; uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Sanığın, suç tarihinde katılana ait araca müşteri olduğu, noterde işlem yapıldığı sırada katılanı parayı verme konusunda oyalayarak paranın tamamını vermeksizin noter işlemini gerçekleştirdiği, katılana aracın parasının tamamını vermeden hemen ertesi günü bu aracı başka kişiye sattığı, bu suretle sanığın dolandırıcılık suçunu, işlediğinin iddia edildiği olayda; sanık savunması, katılan ve tanıklar beyanları ve tüm dosya kapsamından sanığın üzerine atılı suçu işlediğine ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak,yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmedilen hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken asgari hadden uzaklaşmak suretiyle belirlenerek sanığa fazla ceza tayini,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle, 5320 sayılı Kanun’un 8/1. maddesine istinaden uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASI, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususların aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından, adli para cezasına ilişkin sırasıyla " 360 gün ” "300 gün"ve “6.000 TL" adli para cezası terimlerinin çıkarılarak yerine, sırasıyla " 5 gün ", "4 gün",ve “ 80 TL" adli para cezası ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 04/06/2020 tarihinde oybirliğiyle karar verildi.
