@@ -1,0 +1,11 @@
+16. Hukuk Dairesi 2020/530 E. , 2020/1459 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO TESPİTİNE İTİRAZ
+KANUN YOLU : KARAR DÜZELTME
+
+Taraflar arasında görülen dava sonucunda verilen kararın onanmasına ilişkin yukarda belirtilen ilamın karar düzeltme yolu ile incelenmesi ... tarafından süresinde istenilmekle; inceleme raporu ve dosyadaki belgeler okundu GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ...Köyü çalışma alanında bulunan 190 ada 93 parsel sayılı 9.325,24 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle ölü olduğu tutanağın beyanlar hanesinde belirtilmek suretiyle ... adına tespit edilmiştir. Davacı ..., miras yoluyla gelen hakka dayanarak kadastro tespitinin iptali ile taşınmazın muris ... mirasçıları adına tescili istemiyle dava açmıştır. Yargılama sırasında müdahil ..., çekişmeli taşınmazın müşterek muristen intikal ettiği ve mirasçılar arasında terekenin taksim edilmediği iddiasına dayanarak davaya katılmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın isim ve payları belirtilmek suretiyle muris ... mirasçıları adına tesciline karar verilmiş; hüküm, davalılardan ... tarafından temyiz edilmiş, Dairemizin 20.12.2018 tarih, 2016/2236-2018/8018 Esas-Karar sayılı ilamıyla hükmün onanmasına karar verilmiş, bu kez onama ilamına karşı davalı ... tarafından karar düzeltme isteminde bulunulmuştur.
+Dosya içeriğine, kararın dayandığı delillere, yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı ...’in sair karar düzeltme talebi yerinde değildir. Ne var ki; kadastro hakimi, infazı mümkün ve doğru sicil oluşturmaya elverişli hüküm kurmakla yükümlü olup, Mahkemece çekişmeli taşınmaz toplam 197.120 pay kabul edildiği halde, hüküm yerinde 215.936 pay dağıtılmak suretiyle pay-payda eşitliği sağlanmadan 3402 sayılı Kadastro Kanunu’nun 1. maddesine aykırı şekilde hüküm verilmesi isabetsiz olup, karar düzeltme isteminin bu nedenlerle kabulü ile Dairemizin 20.12.2018 tarih, 2016/2236-2018/8018 Esas-Karar sayılı onama ilamının ortadan kaldırılmasına ve hükmün açıklanan nedenlerle BOZULMASINA, peşin yatırılan karar düzeltme harcının istek halinde karar düzeltme isteminde bulunana iadesine,
+04.06.2020 gününde oybirliği ile karar verildi.
