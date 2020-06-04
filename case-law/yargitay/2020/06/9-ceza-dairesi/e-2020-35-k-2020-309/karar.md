@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2020/35 E. , 2020/309 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : İcrai davranışla görevi kötüye kullanmak
+Hüküm : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Suç tarihinde Aydın İl Özel İdaresi Genel Sekreteri olan sanık hakkında görevi kötüye kullanma suçundan kamu davası açıldığı, 06.12.2012 tarihli 6360 sayılı Kanunun 1/5 ve 3/2. maddeleri gereğince kapatılan İl Özel idaresinin hizmet ve görevlerini devralan Aydın Büyükşehir Belediyesinin bu suçun zarar göreni olduğu, bu sıfatının gereği olarak CMK'nın 234/1-b maddesi gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için dava ve duruşmalardan haberdar edilmesi gerektiği, diğer yandan aynı Kanunun 260/1. maddesine göre de kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların müdahil olmasalar dahi kanun yollarına başvurma haklarının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği, ancak dosyada Aydın Büyükşehir Belediyesinin duruşmadan haberdar edildiğine ilişkin bilgi ve belgeye rastlanmadığının anlaşılması karşısında; evvela davanın ve hükmün adı geçen Belediyeye bildirildiğini gösteren bilgi ve belgeler var ise dosya içine konulmasından, aksi halde anılan tebligat noksanlıklarının giderilmesi ile tebellüğ belgelerinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden, hükmün temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlenmesinden sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİNE, 04.06.2020 tarihinde oy birliğiyle karar verildi.
