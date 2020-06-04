@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2020/1473 E. , 2020/3411 K.
+
+"İçtihat Metni"MAHKEMESİ : Küçükçekmece 1. Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 05/09/2016 tarihinde verilen dilekçeyle önalım hakkından kaynaklanan tapu iptali ve tescil talep edilmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 28/02/2019 tarihli hükmün İstanbul Bölge Adliye Mahkemesince istinaf yoluyla incelenmesi davacı vekili tarafından talep edilmiştir. İstanbul Bölge Adliye Mahkemesi 7. Hukuk Dairesince istinaf talebinin esastan reddine dair verilen kararın davacı vekili tarafından temyiz edilmesi üzerine İstinaf Bölge Adliye Mahkemesi 7. Hukuk Dairesi tarafından 22/01/2020 tarihli ek kararı ile temyiz talebinin reddine karar verilmiştir. Temyiz talebinin reddine dair ek kararın davacı vekili tarafından temyiz edilmesi üzerine dosya ve içeriği incelenerek gereği görüşülüp düşünüldü.
+KARAR
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, temyiz olunan kararda yazılı gerekçelere ve özellikle dava değeri ve hükme esas alınan miktar (20.000,00TL) itibari ile geçerli olan (2019 yılı için 58.000,00TL’lik) temyiz sınırının altında kaldığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun İstanbul Bölge Adliye Mahkemesi 7. Hukuk Dairesinin ek kararının ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 04/06/2020 tarihinde oybirliği ile karar verildi.
