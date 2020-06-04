@@ -1,0 +1,16 @@
+12. Hukuk Dairesi 2020/1183 E. , 2020/3808 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki taraflarca istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1-Alacaklının temyiz itirazlarının incelenmesinde;
+Tarafların iddia ve savunmalarına, dosya içeriğindeki bilgi ve belgelere ve kararın gerekçesine göre alacaklının temyiz itirazlarının REDDİNE;
+2-Borçlunun tavzih talebinin değerlendirilmesine dair ... Bölge Adliye Mahkemesi 6. Hukuk Dairesinin 16.12.2019 tarihli Ek Kararına yönelik temyiz itirazlarının incelemesinde;
+Tarafların iddia ve savunmalarına, dosya içeriğindeki bilgi ve belgelere ve kararın gerekçesine göre borçlunun temyiz itirazlarının REDDİNE;
+3-Borçlunun karara yönelik temyiz itirazlarına gelince;
+Sair temyiz itirazları yerinde değil ise de,
+Borçlu hakkında kira sözleşmesine dayalı olarak başlatılan adi kira ve hasılat kiralarına ilişkin icra takibinde, alacaklının icra mahkemesine başvurusunda; örnek 13 numaralı ödeme emrinin tebliği üzerine borçlunun yasal süresi içerisinde icra müdürlüğüne yaptığı itirazın kaldırılması ile tahliye talebinde bulunduğu, ilk derece mahkemesince davanın reddine, asıl alacağın %20’si oranında icra inkar tazminatının davacıdan alınarak davalıya verilmesine karar verildiği, alacaklının istinaf başvurusu üzerine, Bölge Adliye Mahkemesince; alacaklının tahliye istemine yönelik istinaf sebebi yerinde görülerek, istinaf başvurusunun kabulüne, ilk derece mahkemesi kararının kaldırılmasına, itirazın kaldırılması davasının reddine, tahliye davası konusuz kaldığından karar verilmesine yer olmadığına karar verildiği, icra inkar tazminatı yönünden olumlu olumsuz bir hüküm kurulmadığı, kararın taraflarca temyiz edildiği görülmektedir.
+İİK'nun 269/d fıkrasının göndermesi ile uygulanması gereken İİK'nun 68/son fıkrasının ilk cümlesine göre; "İtirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü halinde borçlu, talebin aynı nedenlerle reddi halinde ise alacaklı, diğer tarafın talebi üzerine %20' den az olmamak üzere tazminata mahkum edilir." hükmüne yer verilmiştir.
+Somut olayda, alacaklının itirazın kaldırılması talebinin esasa ilişkin nedenlerle reddine karar verildiği ve borçlunun da yargılama sırasında tazminat talebinde bulunduğu görülmektedir.
+O halde Bölge Adliye Mahkemesince, borçlu lehine asıl alacak miktarı üzerinden icra inkar tazminatına karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsiz olup, Bölge Adliye Mahkemesi kararının bu nedenle bozulması gerekmiştir.
+SONUÇ: Borçlunun temyiz itirazlarının kısmen kabulü ile, ... Bölge Adliye Mahkemesi 6. Hukuk Dairesinin 20.11.2019 tarih, 2019/1012 Esas ve 2019/1296 Karar sayılı kararının yukarıda (3) nolu bentte yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca BOZULMASINA, peşin alınan harcın istek halinde iadesine, dosyanın kararı veren Bölge Adliye Mahkemesine gönderilmesine, 04/06/2020 gününde oy birliğiyle karar verildi.
