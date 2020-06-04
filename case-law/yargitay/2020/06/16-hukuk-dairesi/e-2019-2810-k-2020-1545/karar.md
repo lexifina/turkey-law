@@ -1,0 +1,11 @@
+16. Hukuk Dairesi 2019/2810 E. , 2020/1545 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO TESPİTİNE İTİRAZ
+KANUN YOLU: TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 27.03.2019 tarih, 2016/4964 Esas, 2019/2208 Karar sayılı geri çevirme ilamı gereklerinin tam olarak yerine getirilmediği anlaşılmakla;
+1- Dairemizin geri çevirme ilamı ile gerekçeli karar tebliği yapılması istenen davalı ... (mirasçıları ..., ..., ..., ... ve Havva Tuncer), müdahil .... mirasçılarından .... ve .... ile müdahil ... mirasçılarından ..., ... ve ...’e mahkemece Tebligat Kanunu’nun 35. maddesi gereğince tebligat yapıldığı görülmektedir. Ancak, bir kimseye Tebligat Kanunu’nun 35. maddesi gereğince tebligat yapılabilmesi için, tebligat yapılacak kimsenin adres kayıt sisteminde yerleşim yeri adresinin tespit edilememesi ve daha evvel aynı adreste usulüne uygun şekilde yapılmış tebligat bulunması gerekir. Ne var ki, bu kişilerin adres kayıt sisteminde yerleşim yeri adresinin bulunup bulunmadığının araştırıldığına dair dosya kapsamında herhangi bir bilgi ve belge bulunmadığı gibi, anılan kişilere aynı adreste usulüne uygun şekilde yapılmış tebligat bulunmadığı da göz ardı edilmiştir. Bu nedenle, gerekçeli kararın adı geçenlere 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi,
+2- Dava konusu 523 ve 524 parsel sayılı taşınmazların tespit maliklerinden... kızı ... ile ... kızları ..., ... ve ...’in (dosya kapsamına göre ...’in diğer tespit maliki Kulu oğlu ...’in eşi, ...,..., ... ve ...’in annesi; ... ve ...’in diğer tespit maliki ... oğlu ...’in kızları,..., ... kardeşleri olduğuna dair bilgiden faydalanılarak) kimlik bilgileri, sağ olup olmadıkları, ölü iseler ne zaman öldükleri ve mirasçılarının kim olduğu hususunda etraflıca kolluk araştırması yapılması, elde edilecek bilgiye göre nüfus kayıtlarının temin edilmeye çalışılması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 04.06.2020 gününde oybirliğiyle karar verildi.
