@@ -1,0 +1,11 @@
+22. Hukuk Dairesi 2020/1840 E. , 2020/5860 K.
+
+"İçtihat Metni"MAHKEMESİ : 9. Hukuk Dairesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalılardan ... İşletmeleri A.Ş. vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Miktar veya değeri temyiz kesinlik sınırını geçmeyen davalara ilişkin nihai kararlar 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 362/1-(a) maddesi uyarınca temyiz edilemez. Kesinlik sınırı kamu düzeni ile ilgilidir.
+6100 Sayılı Kanun'un 363/1. maddesi gereğince; ilk derece mahkemelerinin kesin olarak verdikleri kararlar ile istinaf incelemesinden geçmeden kesinleşmiş bulunan kararlarına ve bölge adliye mahkemesi hukuk dairelerinin ilk derece mahkemesi sıfatıyla kesin olarak verdikleri kararlar ile yine bu sıfatla verdikleri ve temyiz incelemesinden geçmeden kesinleşmiş bulunan kararlarına karşı, yürürlükteki hukuka aykırı bulunduğu ileri sürülerek Adalet Bakanlığı veya Yargıtay Cumhuriyet Başsavcılığı tarafından kanun yararına temyiz yoluna başvurulur.
+Temyiz olunan karar, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 362. maddesi uyarınca, kesin nitelikte olması ve 6100 Sayılı Kanun'un 363/1. maddesi gereğince kanun yararına temyiz yoluna başvurulabilecek bir karar olmaması nedeniyle, temyiz isteminin Bölge Adliye Mahkemesince reddine ilişkindir.
+Dosya içeriğine göre, hüküm altına alınan ve temyize konu edilen toplam miktarın Bölge Adliye Mahkemesinin karar tarihi itibari ile temyiz kesinlik sınırı olan 58.800,00 TL kapsamında kaldığı ve Bölge Adliye Mahkemesince verilen kararın ilk derece mahkemesi sıfatı ile verilmemesi sebebiyle karara karşı kanun yararına temyiz yoluna başvurulmayacağı anlaşılmakla; kararın kesin olduğu gerekçesiyle temyiz isteminin reddine ilişkin bölge adliye mahkemesince verilen karar, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 362. ve 363/1. maddesine uygun olduğundan bu karara yönelik temyiz isteminin reddi ile 31.01.2020 TARİHLİ EK KARARIN ONANMASINA, 04.06.2020 tarihinde oybirliği ile karar verildi.
