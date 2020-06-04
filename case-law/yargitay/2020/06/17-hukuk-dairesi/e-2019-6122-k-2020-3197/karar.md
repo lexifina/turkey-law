@@ -1,0 +1,17 @@
+17. Hukuk Dairesi 2019/6122 E. , 2020/3197 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkında Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından verilen 31/07/2015 tarih 2015/İHK-7138 sayılı kararın, süresi içinde davalı vekilince temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili;31.08.2013 tarihinde meydana gelen trafik kazasında müvekkilinin yaralandığını, kazada kusurunun bulunmadığını, alınan Şişli Eftal Eğitim ve Araştırma Hastanesinin 04.09.2014 tarihli raporu ile maluliyet oranının %18 olarak belirlendiğini, bu nedenlerle fazlaya ilişkin hakları saklı kalmak kaydı ile 6.000,00 TL iş göremezlik zararının davalıdan temerrüt tarihinden itibaren işleyecek faizi ile tahsiline karar verilmesini talep etmiştir.
+Davalı vekili,davanın reddini savunmuştur.
+Sigorta Hakem Heyeti tarafından, iddia, savunma, yapılan yargılama ve toplanan delillere göre; başvurunun kabulüne, davacı ...'ın trafik kazasından kaynaklanan maluliyeti dolayısıyla toplam 250.000,00 TL tazminatın 24.11.201 tarihinden itibaren yasal faiziyle tahsiline karar verilmiş; bu karara karşı davalı vekili İtiraz Hakem Heyeti nezdinde itiraz etmiş, Sigorta İtiraz Hakem Heyeti tarafından, itirazın reddine karar verilmiş; hüküm, davalı vekilince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin aşağıdaki bendin dışında kalan ve yerinde görülmeyen sair temyiz itirazlarının reddi gerekmiştir.
+2-Dava, trafik kazası sonucu yaralanma nedeniyle maddi tazminat istemine ilişkindir.
+Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ve buna yönelik bir talebinin bulunması halinde, zararın kapsamının belirlenmesi açısından maluliyetin varlığı ve oranının belirlenmesi gerekmektedir. Söz konusu belirlemenin ise Adli Tıp Kurumu İhtisas Dairesi veya Üniversite Hastanelerinin Adli Tıp Anabilim Dalı bölümleri gibi kuruluşların çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikâyetler dikkate alınarak oluşturulacak uzman doktor heyetinden, haksız fiilin gerçekleştiği tarihte yürürlükte olan Sosyal Sigortalar Sağlık İşlemleri Tüzüğü veya Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümleri dikkate alınarak yapılması gerekmektedir.
+Mahkemece, davacının kaza nedeniyle meydana gelen işgücü kaybı hususunda, yukarıda belirlenen kriterlere uygun şekilde bir rapor alınmamış, 04.09.2014 tarihli Şişli Eftal Eğitim ve Araştırma Hastanesi raporu hükme esas alınmıştır.
+Kaza,31/08/2013 tarihinde gerçekleşmiş olup, maluliyet oranının tespiti açısından Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği yürürlüktedir. Bu durumda, trafik kazası nedeniyle işgücü kaybı oranının kesin olarak belirlenmesi için kaza tarihinde yürürlükte bulunan söz konusu Yönetmelik hükümlerine göre Üniversitelerin Adli Tıp Ana Bilim Dalı Başkanlığından rapor alınarak sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi doğru görülmemiştir.
+SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 04/06/2020 gününde oybirliğiyle karar verildi.
