@@ -1,0 +1,13 @@
+16. Ceza Dairesi 2020/108 E. , 2020/2353 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne yardım etme
+Hüküm : TCK'nın 314/3 ve 220/7 maddeleri delaletiyle TCK'nın 314/2, 220/7, 3713 sayılı Kanunun 5/1, TCK'nın 62, 53 maddeleri
+uyarınca mahkumiyet kararına yönelik istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince kesin olarak verilen hüküm, 24.10.2019 tarihinde Resmî Gazetede yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 29. maddesi ile 5271 sayılı CMK’nın 286. maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine anılan Kanuna eklenen geçici 5. maddesinin 1/f bendinde belirtilen süre içerisinde temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan inceleme sonunda;
+BDDK’nın 29.05.2015 tarihli kararı ile temettü hariç ortaklık hakları ile yönetim ve denetimi Tasarruf Mevduatı Sigorta Fonuna devredilen ve 22 Temmuz 2016 tarihli kararı ile de 5411 sayılı Bankacılık Kanununun 107. maddesinin son fıkrası gereğince faaliyet izni kaldırılıncaya kadar yasal bankacılık faaliyetlerine devam eden, ... silahlı terör örgütü ile iltisaklı ... Katılım Bankası AŞ'de gerçekleştirilen mutad hesap hareketlerinin örgütsel faaliyet ya da örgüte yardım etmek kapsamında değerlendirilemeyeceği gözetilip, örgüt liderinin talimatı üzerine örgütün amacına hizmet eden ve bankanın yararına yapılan ödeme ve sair işlemlerin, örgüte üye olmak suçu bakımından örgütsel faaliyet, tek başına ise örgüte yardım etmek olarak kabul edilebileceği nazara alınarak, sanık ...’ın hesabına babası ... ... tarafından 11.11.2014 tarihinde havale yapıldığının anlaşılması karşısında ... ...’ın dava dosyasının getirtilip dosya içerisinde bulunan ilgili belgelerin incelenerek gerekirse bu belgeler de dikkate alınarak yeniden bilirkişi raporu alınmak suretiyle hukuki durumunun takdir ve tayini gerekirken eksik inceleme ve yetersiz gerekçe ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık ve müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304/1. maddesi uyarınca dosyanın İzmir 15. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için İzmir Bölge Adliye Mahkemesi 18. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.06.2020 tarihinde oybirliğiyle karar verildi.
