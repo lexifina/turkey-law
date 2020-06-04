@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2018/6844 E. , 2020/4612 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : TCK’nun 155/1, 52/2, 58/6 ve 53. maddeleri uyarınca mahkumiyet
+
+Güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dairemizin bozma ilamı üzerine, dosyanın uzlaştırma bürosuna gönderildiği, usulüne uygun uzlaşma teklifine rağmen taraflar arasında uzlaşma sağlanamadığı belirlenerek yapılan incelemede;
+Sanığın, rent a car işi yapan katılandan kiraladığı aracın kira süresi sona erdiği halde, söz konusu aracı iade etmeyip uhdesinde tutarak yarar sağladığı, bu suretle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda; sanık savunması, katılan beyanı, kira sözleşmesi, yakalama ve muhafaza altına alma tutanağı, taraflar arasında uzlaşma sağlanamadığına dair uzlaştırma raporu ve tüm dosya kapsamına göre; atılı suçun sanık tarafından işlendiği sabit olmakla, bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- İddianamede sevk maddesi olarak TCK’nın 58. maddesi gösterilmediği ve ayrıca sanığın alınan savunmalarında sabıka kaydı da okunmadığı halde, sanığa usulüne uygun bir şekilde ek savunma hakkı verilmeden TCK’nın 58. maddesinde düzenlenen tekerrür hükümlerinin uygulanması suretiyle 5271 sayılı CMK’nın 226. maddesine muhalefet edilmesi,
+2- Dairemizin bozma ilamından önce verilen ...(...) Sulh Ceza Mahkemesi’nin 07/06/2013 tarihli, 2012/747 Esas ve 2013/648 Karar sayılı hükmünde sanığın 6 ay hapis ve 80 TL adli para cezası ile cezalandırılmasına karar verildiği ve bu hükmün sadece sanık tarafından temyiz edildiği dikkate alınarak, ceza miktarına ilişkin bu hususun CMUK'un 326/son maddesi uyarınca sanık açısından kazanılmış hak teşkil ettiği gözetilmeden, dairemizin bozma ilamından sonra yapılan yargılama sonunda, sanığın 6 ay hapis ve 100 TL adli para cezası ile cezalandırılmasına hükmedilerek sanık hakkında fazla adli para cezası tayini suretiyle kazanılmış hak ilkesinin ihlal edilmesi,
+Bozmayı gerektirmiş sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 04/06/2020 tarihinde oybirliğiyle karar verildi.
