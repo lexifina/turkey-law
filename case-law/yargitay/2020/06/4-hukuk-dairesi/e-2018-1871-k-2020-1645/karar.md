@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2018/1871 E. , 2020/1645 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : ... Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 29/03/2016 gününde verilen dilekçe ile asıl ve karşı davada haksız eylem sebebiyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne, karşı davanın reddine dair verilen 16/10/2017 günlü karara karşı davalı-karşı davacının istinaf başvurusu üzerine yapılan incelemede; istinaf başvurusunun esastan reddine dair verilen 25/01/2018 günlü kararın Yargıtayca incelenmesi davalı-karşı davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Asıl dava yönünden; HMK 362/1-a ve 362/2. maddeleri gereğince temyiz edenin sıfatına göre, hükmedilen ya da mahkemece kabul edilmeyen bölümünün miktar veya değeri 47.530,00 TL'yi geçmeyen davalara ilişkin bölge adliye mahkeme kararlarının temyizi kabil değildir.
+Bu nedenle, davalı-karşı davacının asıl dava bakımından temyiz dilekçesinin reddi gerekmiştir.
+2-Karşı dava yönünden ise; Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş ve verilen kararda bir isabetsizlik görülmemiş olmasına göre davalı-karşı davacının karşı davaya yönelik yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK 370/1. maddesi gereğince onanması gerekmektedir.
+SONUÇ: Yukarıda (1) no’lu bentte gösterilen nedenlerle davalı-karşı davacının, asıl dava bakımından Adana Bölge Adliye Mahkemesi 3. Hukuk Dairesi’nin 25/01/2018 tarihli kararına yönelik temyiz isteminin HMK 362/1-a maddesi gereğince REDDİNE, (2) nolu bentte gösterilen nedenlerle karşı davaya yönelik temyiz itirazlarının reddiyle usul ve kanuna
+uygun olan hükmün HMK 370/1. maddesi gereğince ONANMASINA, HMK 302/5 ve 373. maddeleri uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesi hukuk dairesine gönderilmesine ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 04/06/2020 gününde kesin olarak oy birliğiyle karar verildi.
