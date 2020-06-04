@@ -1,0 +1,15 @@
+8. Hukuk Dairesi 2016/18044 E. , 2020/2960 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu İptal Ve Tescil
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kısmen kabulüne karar verilmiş olup, hükmün davacı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+KARAR
+Davacı, davalılar ile birlikte paydaşı oldukları 1984 ada 23 parsel sayılı taşınmazda bulunan 9 numaralı bağımsız bölümü mirasbırakandan haricen satın alarak bedelini ödediğini ileri sürerek tapu kaydının iptali ile tesciline, aksi takdirde bedelin iadesine karar verilmesini istemiştir.
+Davalı ..., davanın reddini savunmuş, diğer davalı ..., davayı kabul etmiştir.
+Mahkemece, kabul beyanı gözetilerek davalı ...'ye yönelik davanın kabulüne, diğer davalıya yönelik davanın kanıtlanamadığı gerekçesiyle reddine dair verilen karar, davacı vekilince temyiz edilmiştir.
+Dava, haricen satıma dayalı tapu iptal ve tescil, olmazsa bedel isteğine ilişkindir.
+1. Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye ve özellikle delillerin takdirinde bir isabetsizlik bulunmadığına göre davacı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiştir.
+2. Bilindiği üzere, HMK'nin 297/2. maddesinde “hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir” düzenlemesi yer almaktadır.
+Ne var ki, Mahkemece verilen nihai kararda taşınmazın 1/3 payının davacı adına tescil edildikten sonra kalan 2/3 payın mirasbırakan Melek adına bırakılarak ve kalan payda davayı kabul eden davalı ...'nin hakkının bulunmadığı belirtilerek verilen karar infazda tereddüt uyandırmış ise de; anılan hususun düzeltilmesi yeniden yargılama yapılmasını zorunlu kılmadığından, Mahkeme kararının düzeltilerek onanması uygun görülmüştür (HUMK mad. 438/7, HMK 370/2).
+SONUÇ: Yukarıda (2) numaralı bentte yazılı nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile, kararın 1. paragrafının karar metninden çıkartılarak yerine "1-Davanın ... yönünden kabulü ile, 1984 ada 23 parsel sayılı taşınmazda bulunan 9 numaralı bağımsız bölümün tapu kaydının iptali ile, taşınmazın 2/3 payının davacı adına kayıt ve tesciline, kalan 1/3 payın davalı ... adına kayıt ve tesciline," ibaresinin yazılmasına, 6100 sayılı HMK'nin geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'un 438/7. maddesi uyarınca yerel Mahkeme kararının bu şekliyle DÜZELTİLEREK ONANMASINA, (1) numaralı bentte yazılı nedenlerle davacı vekilinin diğer temyiz itirazları yerinde görülmediğinden REDDİNE, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 04.06.2020 tarihinde oy birliğiyle karar verildi.
