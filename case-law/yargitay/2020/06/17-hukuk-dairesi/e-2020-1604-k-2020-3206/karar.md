@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2020/1604 E. , 2020/3206 K.
+
+"İçtihat Metni"Davacılar ..., ... ile davalılar ... Sigorta A.Ş., ..., Trans Ulus. Nak. Pet. Ltd. Şti. arasındaki dava hakkında Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nden verilen 24/01/2018 gün ve 2018/246-2018/254 sayılı hükmün Dairemizin 17/02/2020 gün ve 2018/2722-2020/1543 sayılı kararı ile kesinlik nedeniyle temyiz dilekçesinin reddine-hükmün bozulmasına karar verilmiş olup, bozma ilamının maddi hata nedeniyle düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Dairemizin 17/02/2020 gün ve 2018/2722-2020/1543 sayılı ilamında, ilk derece mahkemesinin kararına karşı yapılan istinaf başvurusunun esastan reddine karar verildiği, Dairemizce kesinlik nedeniyle temyiz dilekçesinin reddine-davacı ... hakkındaki maddi tazminat hükmünün bozulmasına karar verildiği, buna rağmen Dairemizce 6100 Sayılı HMK’nın 373/1. maddesi gereği dava dosyasının ilk derece mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesi yerine, sehven 373/2. maddesi gereği dava dosyasının Bölge Adliye Mahkemesine gönderildiği anlaşılmakla yapılan maddi hatanın düzeltilmesi gerekmiştir. Buna göre, Dairemizin 17/02/2020 gün ve 2018/2722-2020/1543 sayılı ilamının sonuç kısmının 11. ve 12. satırlarındaki “373/2. maddesi uyarınca, dosyanın” ibareleri hükümden çıkartılarak yerlerine “373/1. maddesi uyarınca, dosyanın Trabzon Asliye Ticaret Mahkemesine, kararın bir örneğinin” ibarelerinin yazılması suretiyle MADDİ HATANIN DÜZELTİLMESİNE, 04/06/2020 gününde oybirliğiyle karar verildi.
