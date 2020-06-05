@@ -1,0 +1,11 @@
+19. Hukuk Dairesi 2018/1852 E. , 2020/851 K.
+
+"İçtihat Metni"Davacı ... vekili Av. ... ile davalı ...Ş. vekili Av. ... aralarındaki banka hesabında bulunan blokenin kaldırılması ve istirdat davası hakkında ilk derece mahkemesinde yapılan yargılaması sonunda verilen kararın davacı vekilince istinaf edilmesi üzerine Antalya Bölge Adliye Mahkemesi 3. Hukuk Dairesi tarafından verilen davacı vekilinin istinaf talebinin esastan reddine ilişkin hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği görüşülüp düşünüldü.
+
+- KARAR -
+
+HMK’nın 366/1 maddesi yollamasıyla HMK'nun 346/1 maddesi gereğince Bölge Adliye Mahkemesi'nce verilen kesin bir karara karşı yapılan temyiz isteminin bu mahkeme tarafından reddine karar verilmesi gerekir.
+Antalya BAM 3. Hukuk Dairesi’nin 09.02.2017 gün, 2017/81 esas, 2017/86 karar sayılı kararı ile davacı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun reddine karar verilmiş, iş bu karar davacı vekilince temyiz edilmiştir. Bölge Adliye Mahkemesi’nce 09.02.2017 tarihinde hükme bağlanan miktar 8.111,76 TL’dir. İstinaf kararlarında temyiz kesinlik sınırı yeniden değerleme oranı da dikkate alındığında 2017 yılı için 41.530,00 TL’dir.
+Temyize konu edilen miktarın 8.111,76 TL olması nedeniyle 09.02.2017 tarihli karar kesin niteliktedir.
+HUMK döneminde oluşturulan 1.6.1990 gün ¾ sayılı İçtihadı Birleştirme Kararı uyarınca kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi Yargıtay tarafından da temyiz isteminin reddine karar verilebilecektir. Anılan içtihadı birleştirme kararının HMK döneminde de uygulanması mümkündür. Ne var ki bu içtihadı birleştirme kararı Yargıtay’a bir mecburiyet getirmemekte, bir seçenek sunmaktadır. Yeni HMK sisteminin sağlıklı bir şekilde yerleşmesi için Dairemizce bu seçeneğin kullanılmamasının uygun olacağı düşünülmüş ve dosyanın davacı vekilinin temyiz isteminin HMK’nın 366/1 ve 346/1 maddeleri uyarınca değerlendirilmesi için Antalya BAM 3. Hukuk Dairesi’ne tetkiksiz iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın gereği için Antalya BAM 3. Hukuk Dairesi’ne TETKİKSİZ İADESİNE, 05.06.2020 gününde oybirliğiyle karar verildi.
