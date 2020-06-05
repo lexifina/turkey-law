@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2018/5090 E. , 2020/4907 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanığın TCK'nın 157/1, 52/2-4, 53 ve 58 maddeleri gereğince mahkumiyetine
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın üzerine atılı dolandırıcılık suçunun uzlaştırma kapsamında olması nedeniyle, bozma sonrası dosyanın uzlaştırma bürosuna gönderildiği ancak taraflar arasında uzlaşma sağlanamadığı belirlenerek yapılan incelemede,
+Sanığın temyiz dışı sanık ... ile birlikte katılana, emeklilikle ilgili yeni hayata geçirilecek olan torba yasadan faydalanabileceğini, kendilerinin AKP milletvekili dayısı olduğunu, parti çevresinde iyi bir çevrelerinin olduğunu söyleyerek, güven teşkil edip, kendisinden yapılacak işlemler için peyder pey 15.000 TL para aldıkları, katılanın evrak ve makbuzları sorduğunda dosyasında olduğunu söyledikleri, işlemlerin akıbetini sorduğunda Ankara'dan onay beklendiği şeklinde katılanı oyaladıkları ve sanığın hileli davranışlarla katılandan 15.000 TL parasını alarak haksız menfaat temin etmek suretiyle üzerine atılı dolandırıcılık suçunu işlediği iddia olunan somut olayda; sanık savunması, katılan ve tanık beyanları ile tüm dosya kapsamına göre, sanığın üzerine atılı dolandırıcılık eyleminin sabit olduğu gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Sanığın tekerrüre esas alınan...19. Asliye Ceza Mahkemesi'nin 23/03/2010 tarih ve 2009/915 esas, ... karar sayılı ilamına konu dolandırıcılık suçunun uzlaşma kapsamında bulunması karşısında, öncelikle tekerrüre esas alınan ilam sebebi ile uyarlama yargılaması yapılarak sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın ve sanık müdafiinin eksik incelemeye, suçun sübut bulmadığına ilişkin ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükmün ONANMASINA, 05.06.2020 tarihinde oy birliğiyle karar verildi.
