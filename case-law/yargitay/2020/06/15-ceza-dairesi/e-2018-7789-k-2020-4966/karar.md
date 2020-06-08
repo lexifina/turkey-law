@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2018/7789 E. , 2020/4966 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 62/1, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dairemizin bozma ilamı doğrultusunda dosyanın uzlaştırma bürosuna gönderildiği, ancak; uzlaştırmanın sağlanamadığı belirlenerek yapılan incelemede;
+Sanığın kullandığı cep telefonundan tanık ...'yi arayarak müştekiye ait iş yerine gidip, ondan satın aldığını söylediği malzemeleri yüklemesini istediği, tanık ...'nin de müştekinin iş yerine giderek toplam 760 kg.'lık hurda malzemeyi yükleyip ayrıldığı, bu sırada sanığın şirket çalışanlarını parayı ödeyeceğini söyleyerek oyaladığı ve daha sonra olay yerinden kaçtığı, söz konusu hurda malzemenin hurdacıya satıldığı, bu şekilde sanığın dolandırıcılık suçunu işlediği iddia edilen olayda; sanık savunmaları, müştekinin aşamalardaki istikrarlı beyanları, tanıkların anlatımları, uzlaştırmanın sağlanamadığına dair rapor ve dosya kapsamı birlikte değerlendirildiğinde; sanığın dolandırıcılık suçunu işlediğinin sabit olduğu gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Adli sicil kaydına göre tekerrüre esas sabıkası bulunan sanık hakkında 5237 sayılı TCK'nın 58. maddesi uyarınca mükerrirlere özgü infaz rejiminin uygulanmaması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın sair temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulunun 2007/10-108 E....K. sayılı ilamında da belirtildiği gibi yasa koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamasına rağmen, yeterli ve yasal gerekçe gösterilmeksizin adli para cezasının alt sınırın üzerinde 100 tam gün olarak tayin edilmesi;
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından adli para cezasına ilişkin sırasıyla "100 gün", "83 gün" ve "1.660 TL" adli para cezası terimlerinin tamamen çıkartılarak yerlerine, sırasıyla “5 gün“,”4 gün” ve “80 TL“ adli para cezası ibarelerinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 08/06/2020 tarihinde oybirliğiyle karar verildi.
