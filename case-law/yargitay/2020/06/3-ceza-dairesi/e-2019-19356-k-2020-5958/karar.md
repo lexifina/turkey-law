@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2019/19356 E. , 2020/5958 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Kasten yaralama
+HÜKÜMLER : a) Sanık hakkında ...’a yönelik basit kasten yaralama suçundan, Hasan’a yönelik nitelikli kasten yaralama suçundan mahkumiyete dair; Bakırköy 8. Ağır Ceza Mahkemesinin 20/12/2018 gün 2018/439 Esas, 2018/563 Karar sayılı kararı
+b) Sanık ve müdafinin istinaf başvurusunun esastan reddine dair; İstanbul Bölge Adliye Mahkemesi 11. Ceza Dairesinin 04/02/2019 gün ve 2019/411 Esas, 2019/180 Karar sayılı kararı
+c) Sanığın temyiz isteminin reddine dair; İstanbul Bölge Adliye Mahkemesi 11.Ceza Dairesinin 14/03/2019 günlü ek kararı
+
+İstanbul Bölge Adliye Mahkemesi 11. Ceza Dairesinin 14.03.2019 tarihli, 2019/411 Esas, 2019/180 Karar sayılı hükmünün Dairemizin 02.12.2019 tarih ve 2019/12167 Esas ve 2019/21999 Karar sayılı ilamı ile; "İstanbul Bölge Adliye Mahkemesi 11. Ceza Dairesinin 14.03.2019 tarihli temyiz isteminin reddine dair ek kararının hukuka uygun olduğu anlaşıldığından; sanığın yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince, isteme uygun olarak ek karara yönelik temyiz isteminin reddi ile hükmün onanmasına, dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince dosyanın Bakırköy 8. Ağır Ceza Mahkemesine, kararın bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 11. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine" şeklinde karar verildiği halde sehven dosyanın önce Yargıtay 11. Ceza Dairesine gönderildiği, bu dairenin görevsizlik kararı üzerine tekrar Yargıtay C. Başsavcılığınca Dairemize gönderilmiş ise de; bu konuda daha önceden karar verildiğinden dosyanın temyizen incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.06.2020 gününde oy birliğiyle karar verildi.
