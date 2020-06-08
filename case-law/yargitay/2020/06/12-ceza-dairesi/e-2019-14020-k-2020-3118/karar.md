@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2019/14020 E. , 2020/3118 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 3.654,02 TL maddi ve 5.500 TL manevi tazminatın
+davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin, davanın süresinde açılıp açılmadığının tespit edilmesi gerektiğine, davacının maddi zararını ispatlayamadığına, tutuklama koruma tedbirinin usule ve yasaya uygun olduğuna, davacının tutuklanmasına kendi kusurlu davranışları ile neden olduğuna, hükmolunan manevi tazminat miktarının fazla olduğuna, eksik inceleme ve araştırma yapıldığına, tutuklama tarihinden itibaren faize hükmolunmasının yerinde olmadığına, hühmedilen vekalet ücretinin fazla olduğuna ve yerinde görülmeyen sair nedenlere ilişkin temyiz itirazlarının reddine, ancak:
+Davacının 09/05/2012 – 08/10/2012 tarihleri arasında tutuklu kaldığı süreye ilişkin olarak tazminat talebinde bulunulduğu dikkate alınarak, belirtilen tarih aralığına ilişkin olarak 16 yaşından büyükler için belirlenen net asgari ücret miktarları üzerinden hesaplama yapılarak 3.608,56 TL’nin maddi tazminat olarak davacıya ödenmesine karar verilmesi gerekirken, maddi tazminatın fazla tayini,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden maddi tazminat miktarının 3.608,56 TL'ye ve buna göre değişen toplam tazminat miktarı da dikkate alınarak vekalet ücreti miktarının da 1.093,02 TL'ye indirilmesi suretiyle sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA; 08/06/2020 tarihinde oybirliğiyle karar verildi.
