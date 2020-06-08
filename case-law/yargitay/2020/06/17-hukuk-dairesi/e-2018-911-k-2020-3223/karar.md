@@ -1,0 +1,19 @@
+17. Hukuk Dairesi 2018/911 E. , 2020/3223 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki rücuen tazminat davası üzerine yapılan yargılama sonunda, kararda yazılı nedenlerle, davanın kabulüne ilişkin verilen hüküm, davalılar ... ve ... vekili ile davalı ... tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Asıl ve birleşen davada, davacı vekili; davalıların maliki ve kiracısı oldukları taşınmazdan kaynaklanan yangının davacıya sigortalı işyerinde hasara neden olduğunu, eksper tarafından belirlenen 43.000,00 TL'lik hasar bedelini ödeyip sigortalının haklarına halef olduklarını belirterek 43.000,00 TL'nin ödeme tarihinden işleyecek yasal faiziyle birlikte davalılardan müteselsilen tahsilini talep etmiştir.
+Davalılar vekilleri, kusur ve sorumluluğa itiraz ederek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, yapılan yargılama ve toplanan delillere göre; davanın kabulü ile 43.000,00 TL'nin olay tarihinden işleyecek yasal faiziyle birlikte davalılardan müteselsilen tahsiline karar verilmiş; hüküm, davalılar ... ve ... vekili ile davalı ... tarafından temyiz edilmiştir.
+1-Dava, işyeri sigorta poliçesi gereği sigortalısına ödeme yapan davacının ödediği bedelin, zarardan sorumlu
+olduğu ileri sürülen davalılardan rücuen tahsili istemine ilişkindir.
+Davacı sigorta şirketi, bu davayı sigortalısının halefi olarak açtığına göre, görevli mahkemenin tayininde sigortalı ile davalılar arasındaki ilişkinin hukuki mahiyeti nazara alınır. Yargıtay İçtihadı Birleştirme Genel Kurulu'nun 22.03.1944 tarihli 37 Esas ve 9 Karar sayılı ilamında bu husus "sigortacının sorumlu kişi aleyhine açacağı dava, sigorta poliçesinden doğan bir dava değildir. Bu nedenle, halefiyet davası bir ticari dava sayılamaz. Bu dava, aynen sigortalı kimsenin sorumlu kişiye karşı açmış olduğu bir dava gibidir. Sigortalının muhtelif mahkemelerde dava açma hakkı varsa aynı hak, sigortacının halefiyet hakkına dayanan rücu davası için de söz konusudur" şeklinde vurgulanmaktadır.
+634 sayılı Kat Mülkiyeti Kanunu'nun 19. maddesinde, her kat malikinin anagayrimenkule ve diğer bağımsız bölümlere, kusuru ile verdiği zarardan dolayı diğer kat maliklerine karşı sorumlu olduğu hüküm altına alınmıştır. Aynı Kanun'un Ek 1. maddesinde ise, kat mülkiyetinden kaynaklanan her türlü uyuşmazlığın değerine bakılmaksızın Sulh Hukuk Mahkemesi'nde çözümleneceği öngörülmüştür.
+Somut olaya bakıldığında; davalılar Vedat ve Esat'ın kullanımında olan işyeri ile davacı sigortalısının kullanımındaki işyerinin bulunduğu anataşınmazın kat mülkiyeti kurulmuş bir taşınmaz olduğu; davacıya sigortalı işyerinde, davalıların kullanımındaki işyerinden kaynaklanan yangın çıktığı gerekçesiyle davalılara husumet yöneltildiği görülmektedir. Bu durumda, anataşınmazda kat mülkiyeti kurulmuş olması nedeniyle, davada Sulh Hukuk Mahkemesi'nin görevli olduğu açıktır.
+Görev kuralları, kamu düzenine ilişkin olup yargılamanın her aşamasında mahkemece re'sen gözetilmesi gereken hususlardandır. Bu durumda mahkemece; davada Sulh Hukuk Mahkemesi'nin görevli olduğu gözetilerek, HMK'nun 114/1-c maddesine göre, görevsizlik nedeniyle HMK'nun 115/2. maddesi gereğince dava şartı yokluğundan davanın usulden reddine karar verilmesi gerekirken, yazılı olduğu biçimde işin esasının incelenerek hüküm tesisi doğru görülmemiş ve bozmayı gerektirmiştir.
+2-Bozma neden ve şekline göre, davalılar ... ve ... vekili ile davalı ...'ün sair temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalılar ... ve ... vekili ile davalı ...'ün temyiz itirazlarının kabulü ile hükmün BOZULMASINA; (2) nolu bentte açıklanan nedenlerle, davalılar ... ve ... vekili ile davalı ...'ün sair temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan harcın istek halinde temyiz eden davalılar ..., ... ile ...'e geri verilmesine 08/06/2020 gününde oybirliğiyle karar verildi.
