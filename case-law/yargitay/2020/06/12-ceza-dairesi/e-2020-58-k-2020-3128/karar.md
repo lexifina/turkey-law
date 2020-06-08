@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2020/58 E. , 2020/3128 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : İstinaf başvurusunun ESASTAN REDDİNE
+
+Davacının tazminat talebinin reddine ilişkin hüküm, Samsun Bölge Adliye Mahkemesi 2. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 02/07/2019 tarih, 2019/1126 - 2019/1317 sayılı "istinaf başvurusunun esastan reddine" ilişkin kararı davacı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekilinin, ağır ceza mahkemesinin açılan davada görevsiz olduğuna, davanın CMK'nın 141. maddesinde belirtilen sebeplere bağlı olmadığına, hazine lehine vekalet ücreti takdir edilmemesi gerektiğine ilişkin ve sair tüm temyiz itirazlarının reddiyle, usul ve Kanuna uygun bulunan Samsun Bölge Adliye Mahkemesi 2. Ceza Dairesi'nin 02/07/2019 tarih, 2019/1126 - 2019/1317 sayılı istinaf başvurusunun esastan reddine ilişkin karara karşı yapılan temyiz isteminin isteme uygun olarak 5271 sayılı CMK.nın 302/1. maddesi uyarınca ESASTAN REDDİNE; 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 8. maddesi ile değişik 304/1. maddesi uyarınca, dosyanın gereği için Trabzon 1. Ağır Ceza Mahkemesine; kararın bir örneğinin de Samsun Bölge Adliye Mahkemesi 2. Ceza Dairesine, iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE; 08/06/2020 tarihinde oybirliğiyle karar verildi.
