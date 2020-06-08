@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/13859 E. , 2020/3114 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 607,62 TL maddi ve 1.700 TL manevi tazminatın
+davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+6100 sayılı HMK’nın geçici 3. maddesi uyarınca halen uygulanmakta olan ve 21/07/2004 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 5219 sayılı Kanunun 2. maddesi ile değişik HUMK’un 427. ve ek 4. maddelerindeki temyiz sınırı ve davacı lehine hükmolunan tazminat miktarına göre, hüküm davalı yönünden kesin nitelikte ise de, hükmün davacı tarafça süresinde temyiz edildiği, dava dilekçesinde talep edilen tazminat miktarının reddedilen bölümünün temyiz sınırının üzerinde olduğu ve davacı tarafça bu bölümün temyiz edilmesinin davalıya davacı tarafın temyiz dilekçesine Hukuk Usulü Muhakemeleri Kanunu hükümlerine göre katılma yoluyla hükmü temyiz etme hakkı vereceği, davacı vekilinin temyiz dilekçesi ile birlikte gerekçeli kararın 26/07/2019 tarihinde tebliği üzerine davalı vekilinin hükmü süresinde katılma yoluyla temyiz ettiği, bu kapsamda hükmün davalı yönünden de temyizi kabil hale geldiği belirlenerek yapılan incelemede;
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin, davanın süresinde açılmadığına, yasalara ve diğer hukuk kurallarına aykırı bir işlem yapılmadığına, devlete yüklenebilecek herhangi bir kusur bulunmadığına, faiz tarihinin hakkaniyete uygun olmadığına, davalı lehine vekalet ücretine hükmolunması gerektiğine ve sair nedenlere, davacı vekilinin, eksik inceleme yapıldığına, hükmolunan tazminat miktarlarının az olduğuna, faizin başlangıç tarihi hususunda çelişki bulunduğuna ve sair nedenlere ilişkin temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 08/06/2020 tarihinde oybirliğiyle karar verildi.
