@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2020/183 E. , 2020/1695 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 23/07/2004 gününde verilen dilekçe ile haksız eylem nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davalılardan ... aleyhine açılan davanın kabulüne, diğer davalılar aleyhine açılan davanın reddine dair verilen 26/09/2019 günlü kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1.Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2.Davacının diğer temyiz itirazlarına gelince;
+Dava, haksız eylem nedeniyle maddi tazminat istemine ilişkindir. Mahkemece, davalılardan ... aleyhine açılan davanın kabulüne, diğer davalılar aleyhine açılan davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Mahkemece, davalılardan ... yönünden dava tümden kabul edildiği halde adı geçen davalı lehine vekalet ücretine hükmedilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de anılan yanılgının giderilmesi için yeniden yargılama yapılması gerekmediğinden, 6100 sayılı HMK’nın geçici 3. madde yollaması ile halen uygulanmasına devam olunan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 438. maddesinin 7. fıkrası gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz edilen kararın yukarıda (2) nolu bentte gösterilen nedenlerle hüküm fıkrasının 9. bendinin tümden çıkarılmasına, davacının diğer temyiz itirazlarının (1) no'lu bentte gösterilen nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA 08/06/2020 gününde oy birliğiyle karar verildi.
