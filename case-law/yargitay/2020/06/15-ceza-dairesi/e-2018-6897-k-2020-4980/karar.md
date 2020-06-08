@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2018/6897 E. , 2020/4980 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 1- Sanık ... hakkında; TCK.'nın 157/1, 62, 52, 53, 58. maddeleri gereğince mahkumiyet
+2- Sanık ... hakkında; TCK.'nın 157/1, 62, 52, 53. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanıkların mahkumiyetine ilişkin hükümler, sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dairemizin bozma ilamı sonrasında dosyanın uzlaştırma bürosuna gönderildiği, ancak; uzlaştırmanın sağlanamadığı belirlenerek yapılan incelemede;
+Sanıkların, internette aracının satılık olduğu ilanı veren katılanı arayarak, satış konusunda anlaştıkları, sanık ... ile katılanın aracın devrini yapmak maksadıyla notere gittikleri, sanık ...'ın ise yapılacak ödeme sebebi ile bankaya para yatırılması için telefon görüşmeleri yaptığı, bu şekilde parasının tamamını hemen alacağı yönünde güven sağladıkları, katılanın aracı sanık ...'a devretmesi sonucunda bankaya para yatırılmamış olduğunu söyleyerek eş dosttan para toplayıp vereceklerini söyledikleri, ancak parasını alamayan katılanın şikayetçi olacağını söylemesi üzerine senet düzenleyerek verdikleri, aracı kısa bir süre içinde bir başka şahsa sattıkları, bu şekilde sanıkların dolandırıcılık suçunu işledikleri iddia edilen olayda; sanıkların tevil yollu savunmaları, katılanın aşamalardaki istikrarlı beyanları, araç satış sözleşmesi, uzlaştırmanın sağlanamadığına dair rapor ve dosya kapsamı birlikte değerlendirildiğinde; sanıkların eylemleri sonucu dolandırıcılık suçunun sübut bulduğu gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Sanık ...'ın tekerrüre esas alınan... 9. Asliye Ceza Mahkemesi'nin 2007/1774 Esas, 2010/738 Karar sayılı ilamına konu TCK 151/1 maddesindeki mala zarar verme suçunun 02/12/2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nin 253. maddesine göre uzlaşma kapsamına alındığı anlaşılmakla; bu suç yönünden uyarlama yargılaması yapılıp yapılmadığı araştırılıp tekerrür hükümlerinin uygulanıp uygulanmayacağı hususunun infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanıkların herhangi bir nedene dayanmayan temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 08/06/2020 tarihinde oybirliğiyle karar verildi.
