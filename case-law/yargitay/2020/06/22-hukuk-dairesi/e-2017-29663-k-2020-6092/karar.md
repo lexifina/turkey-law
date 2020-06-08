@@ -1,0 +1,29 @@
+22. Hukuk Dairesi 2017/29663 E. , 2020/6092 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı İsteminin Özeti:
+Davacı vekili; müvekkilinin davalı işyerinde 12/01/2011-05/03/2015 tarihine kadar aralıksız çalıştığını, iş akdini emeklilik nedeni ile haklı nedenle feshettiğini ileri sürerek, kıdem tazminatı ile yıllık izin, fazla çalışma, ulusal bayram genel tatil ve yıllık izin alacaklarının davalıdan tahsilini talep ve dava etmiştir.
+Davalı Cevabının Özeti:
+Davalı vekili; davanın reddine karar verilmesini talep etmiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan deliller ve alınan bilirkişi raporu doğrultusunda davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı davalı vekili temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bend dışındaki temyiz itirazları yerinde değildir.
+2-Taraflar arasında davacının fazla çalışma alacağının bulunup bulunmadığı konusunda uyuşmazlık bulunmaktadır.
+Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. Ücret bordrolarına ilişkin kurallar burada da geçerlidir. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp kanıtlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.
+Çalışma düzenin ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları delil niteliğindedir. Ancak, yazılı belgelerle kanıtlanamaması durumunda, tanık beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada göz önüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
+İmzalı ücret bordrolarında fazla çalışma ücreti ücretlerinin ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha çalışma yaptığının ileri sürülmesi mümkün değildir. Ancak, işçinin fazla çalışma, alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille söz konusu olabilir. Buna karşın, bordroların imzalı ve ihtirazi kayıtsız olması durumunda dahi, işçinin geçerli bir yazılı belge ile bordroda yazılı olandan daha fazla çalışmayı yazılı delille ispatlaması gerekir. Bordrolarda tahakkuk bulunmasına rağmen bordroların imzasız olması halinde ise, varsa ilgili dönem banka ve tüm ödeme kayıtları celp edilmeli ve ödendiği tespit edilen miktarlar yapılan hesaplamadan mahsup edilmelidir.
+Fazla çalışma alacaklarının yazılı delil ya da tanıkla ispatı imkan dahilindedir. İşyerinde çalışma düzenini bilmeyen ve bilmesi mümkün olmayan tanıkların anlatımlarına değer verilemez.
+Somut olayda davacı vekili dava dilekçesinde, müvekkilinin normal çalışmasının hafta içi 08:00-18:00 saatleri, hafta sonu ise 08:00-17:00 saatleri arasında olduğunu beyan etmiş olup bilirkişi tarafından ise davacının hafta içi 9 saatten 45 saat, hafta sonu ise 7 saat çalıştığı ve haftalık 7 saat fazla çalışmasının bulunduğu ancak tanık beyanları gereği ayda en fazla 5,6 gün 20:00,21:00 saatlerine kadar çalışma yapıldığının tanıklar tarafından beyan edilmesi nedeni ile ayda 5 gün ortalama 3 saatten 15 saat fazla çalışma yapıldığı kabul edilmiş, mahkemece bilirkişi raporu hükme esas alınmıştır. Ancak dosya kapsamında yapılan incelemede davacının dava dilekçesinde belirttiği çalışma saatlerinin dışında bir fazla çalışma yaptığını iddia etmemiş olmaması karşısında talep aşar mahiyette hesaplama yapan bilirkişi raporuna göre hüküm kurulması Hukuk Muhakemeleri Kanunu md. 26’ya aykırı olup, bozmayı gerektirmiştir.
+3- Taraflar arasında davacının yıllık izin alacağının hesabı konusunda uyuşmazlık bulunmaktadır.
+4857 sayılı İş Kanununun 59. maddesinde, iş sözleşmesinin herhangi bir nedenle sona ermesi halinde, işçiye kullandırılmayan yıllık izin sürelerine ait ücretlerin son ücret üzerinden ödeneceği hükme bağlanmıştır. Yıllık izin hakkının ücrete dönüşmesi için iş sözleşmesinin feshi şarttır. Bu noktada ilişkinin sona erme şeklinin ve haklı olup olmadığının önemi bulunmamaktadır.
+Yıllık izinlerin kullandırıldığı noktasında ispat yükü işverene aittir. İşveren yıllık izinlerin kullandırıldığını imzalı izin defteri veya eşdeğer bir belge ile kanıtlamalıdır. Bu konuda ispat yükü üzerinde olan işveren, işçiye yemin teklif edebilir.
+Aktin feshi halinde kullanılmayan yıllık izin sürelerine ait ücret işçinin kendisine veya hak sahiplerine ödenir. Böylece, iş sözleşmesinin feshinde kullanılmayan yıllık ücretli izin hakkı izin alacağına dönüşür. Bu nedenle zamanaşımı da, iş sözleşmesinin feshinden itibaren işlemeye başlar.
+Somut olayda, davacı dava dilekçesinde çalıştığı süre boyunca sadece 1 hafta izin kullandığını beyan etmiş ise de, dosya içinde yer alan ve imzası davacı tarafından inkar edilmemiş olan işçi izin pusulası başlıklı 14/01/2013,13/01/2014, 12/01/2015 tarihli belgelere göre davacı yıllık izinlerini kullanmıştır. Davacının işçi izin pusulası başlıklı belgeye karşı diyecekleri sorularak, belgedeki imzanın inkar edilmemesi halinde yıllık izin alacaklarının reddine karar verilmesi gerekir. Mahkemece anılan yön gözetilmeden yazılı şekilde karar verilmesi hatalı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebeplerden BOZULMASINA, peşin alınan temyiz harcının isteği halinde ilgilisine iadesine, 08/06/2020 gününde oybirliğiyle karar verildi
