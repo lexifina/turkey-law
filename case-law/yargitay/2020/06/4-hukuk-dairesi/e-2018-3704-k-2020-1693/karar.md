@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2018/3704 E. , 2020/1693 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... Kamu Hastaneleri Birliği Genel Sekreterliği aleyhine 17/12/2015 gününde adli yardım talepli olarak verilen dilekçe ile staj eğitimi nedeniyle alacak istenmesi üzerine mahkemece adli yardım talebi kabul edilerek yapılan yargılama sonunda; yargı yolu nedeniyle dava dilekçesinin reddine dair verilen 05/01/2016 günlü kararın Yargıtayca incelenmesi davacı vekili ve davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, staj ücreti alacağı istemine ilişkindir. Mahkemece, yargı yolu nedeniyle dava dilekçesinin reddine karar verilmiş; hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmiştir.
+Davacı, ... Anadolu Sağlık Meslek ve Teknik Meslek Lisesinde öğrenciyken staj yaptığını, staj ücretinin ödenmediğini belirterek staj ücreti alacağının tahsilini istemiştir.
+Mahkemece, idarenin görev kapsamında yaptığı veya yapmadığı işlem ve eylemlerden dolayı ortaya çıkan zararların tazmini için açılacak davalara İdare Mahkemelerinin bakması gerektiği gerekçesiyle, yargı yolu nedeniyle dava dilekçesinin reddine karar verilmiştir.
+2577 sayılı İdari Yargılama Usulü Kanunu'nun “İdari dava türleri ve idari yargı yetkisinin sınırı” başlıklı 2/b maddesinde “İdari eylem ve işlemlerden dolayı kişisel hakları doğrudan muhtel olanlar tarafından açılan tam yargı davasının” idari yargı yerinde görüleceği düzenlenmiştir.
+Somut olayda; davacı, 3308 sayılı Mesleki Eğitim Kanunu'nun 25. maddesine dayanarak özel hukuk hükümleri çerçevesinde hizmet karşılığı ve yasada belirtilen esaslara göre hesaplanacak staj ücreti alacağını talep etmektedir. Bu durumda, uyuşmazlığın çözümünde adli yargı yerinin görevli olması nedeniyle, işin esasına girilip esas hakkında bir karar verilmesi gerekirken, yargı yolu nedeniyle dava dilekçesinin reddine karar verilmiş olması doğru değildir. Kararın bu nedenle bozulması gerekir.
+SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenlerle BOZULMASINA, bozma nedenine göre tarafların diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına 08/06/2020 gününde oy birliğiyle karar verildi.
