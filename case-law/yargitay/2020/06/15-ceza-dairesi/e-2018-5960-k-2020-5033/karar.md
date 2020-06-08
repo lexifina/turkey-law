@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2018/5960 E. , 2020/5033 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK 157/1, 52, 53. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığa atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nın 253 ve 254. madde fıkraları gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaşma bürosuna tevdii edildiği ancak uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Sanık ile katılanın daha önceden tanıştıkları, suç tarihinde sanığın kurbanlık almak üzere hayvan pazarına giden katılana rastladığı ve kurbanı beraber almayı teklif ettiği, sonra hayvan pazarında katılanın beğendiği kurban için hayvan sahibine vermek üzere katılanın 400 TL'sini aldığı ancak satıcıya 200 TL'sini verdiği, kurbanı götürmek için araç getirmek bahanesiyle... Hastanesi yakınlarındaki iş hanına gittikleri, katılana geleceğini söylemesine rağmen gelmediği ve bu şekilde üzerine atılı suçu işlediğinin iddia edildiği olayda; sanık savunması, katılan beyanları ile tüm dosya kapsamından, sanığın mahkumiyetine ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Hapis cezası alt sınırdan tayin olunduğu halde, ayrıca yasal ve yeterli gerekçe gösterilmeden aynı gerekçeyle adli para cezasına esas alınması gereken tam gün sayısının alt sınırdan uzaklaşılarak tayini suretiyle çelişkiye düşülmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasından adli para cezasına ilişkin sırasıyla "150 gün" ve “3.000 TL" adli para cezası terimlerinin tamamen çıkarılarak, yerlerine sırasıyla "5 gün" ve "100 TL" adli para cezası ibarelerinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 08/06/2020 tarihinde oybirliğiyle karar verildi.
