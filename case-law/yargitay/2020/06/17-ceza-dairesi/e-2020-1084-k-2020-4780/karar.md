@@ -1,0 +1,14 @@
+17. Ceza Dairesi 2020/1084 E. , 2020/4780 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Hatay 1. Asliye Ceza Mahkemesinin 2018/642 Esas ve 2018/866 Karar sayılı ilamı ile hırsızlık suçundan verilen mahkumiyet hükümlerine karşı, sanıkların CMK'nin 272. ve müteakip maddeleri uyarınca istinaf kanun yoluna başvurmaları üzerine; dosya üzerinde yapılan inceleme sonucu Adana Bölge Adliye Mahkemesi 8. Ceza Dairesinin 19/03/2019 tarihli, 2019/955 Esas ve 2019/656 Karar sayılı ilamı ile verilen “Esastan Ret” kararına karşı sanıklar ... ve ... tarafından açılan temyiz davası incelenip görüşüldü:
+I-Sanık ...’nin temyiz isteminin incelenmesinde;
+Sanık Muhammed Samet Çeliktaş hakkında hırsızlık suçu açısından ise, 5271 sayılı CMK'nin 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği, sanık ...’nin temyiz dilekçesinde hükmün hukuki yönüne ilişkin herhangi bir sebep göstermediğinin anlaşılması karşısında;
+Sanık ...’nin temyiz isteminin 5271 sayılı CMK'nin 298. maddesi uyarınca REDDİNE,
+II-Sanık ... hakkında hırsızlık suçundan verilen karara yönelik temyiz isteminin incelenmesinde;
+5271 sayılı CMK'nin 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanığın temyiz isteminin hükmün hukuki yönüne ilişkin olduğu belirlenerek yapılan incelemede;
+Olay, görüntü izleme ve tespit tutanağına göre suçun 08/10/2018 tarihinde işlenmesine karşın gerekçeli karar başlığında suç tarihinin 07/10/2018 olarak gösterilmesi, mahallinde düzeltilebilir yazım hatası olarak değerlendirilmiştir.
+Dosya içeriğine göre, sanığın eyleminin kanunun öngördüğü suç tipine uyduğu ve kanun maddelerinin doğru olarak uygulandığı, sanık hakkında hırsızlık suçundan kurulan hükümde isabetsizlik bulunmadığı anlaşılmakla, Adana Bölge Adliye Mahkemesi 8. Ceza Dairesinin 19/03/2019 tarihli, 2019/955 Esas ve 2019/656 Karar sayılı “İstinaf başvurusunun esastan reddine” dair kararı hukuka uygun bulunduğundan, sanık ...’in yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı CMK'nin 302/1. maddesi uyarınca, usul ve yasaya uygun olan Bölge Adliye Mahkemesi kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİNE, 08/06/2020 günü oy birliğiyle karar verildi.
