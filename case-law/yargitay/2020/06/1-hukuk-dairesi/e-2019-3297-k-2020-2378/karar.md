@@ -1,0 +1,9 @@
+1. Hukuk Dairesi 2019/3297 E. , 2020/2378 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasındaki davadan dolayı ... Asliye Hukuk Mahkemesinden verilen 15.10.2015 gün ve 272-266 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenilmiş olmakla, dosya tetkik olunarak gereği düşünüldü.
+-KARAR-
+19.12.2018 tarihli yazımız ile dava konusu ... ada ... parsel sayılı taşınmaz üzerindeki B blok 1 nolu bağımsız bölümün satışına ilişkin, taraflarca bankadan çekildiği belirtilen kredinin tamamen ödenip ödenmediği, kredinin kim tarafından çekildiği, ödemeler mevcut ise yapılan ödemelerin kim veya kimler tarafından gerçekleştirildiği, kredi borcunun kapatılıp kapatılmadığı, davalılar tarafından yapılan ödemelerin bulunup bulunmadığına ilişkin işlemler açıklanmak suretiyle ilgili evrakların banka şubesinden temin edilerek evrakına eklenmesi ile buna ilişkin evrakın Dairemize UYAP üzerinden gönderilmesi istenilmiş ise de anılan eksikliğin halen giderilmediği anlaşılmakla;
+Çekişme konusu ... ada ... parsel sayılı taşınmaz üzerindeki B blok 1 nolu bağımsız bölümün satışına ilişkin, taraflarca bankadan çekildiği belirtilen kredinin tamamen ödenip ödenmediği, kredinin kim tarafından çekildiği, ödemeler mevcut ise yapılan ödemelerin kim veya kimler tarafından gerçekleştirildiği, kredi borcunun kapatılıp kapatılmadığı, davalılar tarafından yapılan ödemelerin bulunup bulunmadığına ilişkin işlemler açıklanmak suretiyle ilgili evrakların banka şubesinden temin edilerek evrakına eklenmesi, ile buna ilişkin evrakın Dairemize ivedi olarak gönderilmesi, geri çevirmeye konu hususların eksiksiz yerine getirilip getirilmediği mahkeme hakimince denetlendikten sonra gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 08/06/2020 tarihinde oybirliğiyle karar verildi.
