@@ -1,0 +1,18 @@
+17. Hukuk Dairesi 2019/67 E. , 2020/3240 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili; davalı ... şirketi nezdinde ZMMS poliçesi ile sigortalı bulunan, dava dışı ...’ın sevk ve idaresindeki motosikletin, müvekkilinin sevk ve idaresindeki motosiklet ile çarpışması neticesinde 10.08.2011 tarihinde meydana gelen trafik kazasında davacının yaralandığını ve malul kaldığını beyanla fazlaya ilişkin haklarını saklı tutarak ve belirsiz alacak davası olarak, şimdilik 30.000,00 TL maddi tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili; davanın reddine karar verilmesini savunmuştur.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre; davanın kısmen kabulü ile 1.482,98 TL'nin dava tarihi olan 26/09/2012 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, davacının fazlaya ilişkin taleplerinin reddine dair verilen hüküm, davacı vekili tarafından süresi içerisinde temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi tazminat istemine ilişkindir.
+Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ve buna yönelik bir talebin bulunması halinde, zararın kapsamının belirlenmesi açısından maluliyetin varlığı ve oranının belirlenmesi gerekmektedir. Söz konusu belirlemenin ise Adli Tıp Kurumu İhtisas Dairesi veya Üniversite Hastanelerinin Adli Tıp Anabilim Dalı bölümleri gibi kuruluşların çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikayetler dikkate alınarak oluşturulacak uzman doktor heyetinden, haksız fiilin gerçekleştiği tarihte yürürlükte olan mevzuat hükümleri dikkate alınarak yapılması gerekmektedir.
+Maluliyete ilişkin alınacak raporlar 11.10.2008 tarihinden önce Sosyal Sigorta Sağlık İşlemleri Tüzüğü, 11.10.2008 tarihi ile 01.09.2013 tarihleri arasında Çalışma Gücü Ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği, 01.09.2013 tarihinden sonrada Maluliyet Tespiti İşlemleri Yönetmeliğine uygun olarak düzenlenmesi gerekir.
+Somut olayda; yargılama aşamasında mahkemece, Sosyal Sigortalar Sağlık İşlemleri Tüzüğüne göre rapor düzenlenmesi talep edilmiş, Çukurova Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı Başkanlığı tarafından düzenlenen 04.09.2013 tarihli hükme esas alınan raporda, davacının yaralanmaya bağlı olarak Çalışma Gücü ve Meslekte Kazanma Gücü Tespit İşlemleri Yönetmeliğinde parantez içerisinde (Sosyal Sigortalar Sağlık İşlemleri Tüzüğünde) davacının geçirmiş olduğu kaza sonucu genel beden gücünden kayıp oluşmadığı 90 gün iş ve gücünden kaldığı bildirilmiştir.
+Kaza tarihi olan 10.08.2011 tarihinde Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği yürürlükte olup, hükme esas alınan maluliyet raporunda ilgili yönetmeliğin mi, yoksa tüzüğün mü rapora esas alındığı açık olmadığından raporun denetime elverişli olmadığı anlaşılmıştır.
+Bu durumda, mahkemece Adli Tıp Kurumu 3. İhtisas Kurulundan kaza tarihinde yürürlükte olan Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliğine uygun, davacının maluliyetini bildirir denetime elverişli rapor alınarak sonucuna göre karar verilmesi için hükmün bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 08/06/2020 gününde oybirliğiyle karar verildi.
