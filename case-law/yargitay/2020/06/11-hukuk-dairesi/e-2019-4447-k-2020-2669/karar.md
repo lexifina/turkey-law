@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2019/4447 E. , 2020/2669 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ
+
+Taraflar arasında görülen davada ...2. Asliye Ticaret Mahkemesince verilen 01/06/2018 tarih ve 2016/474 E. - 2018/481 K. sayılı kararın davalı ... vekili tarafından istinaf edilmesi üzerine, istinaf isteminin reddine-kabulüne dair Antalya Bölge Adliye Mahkemesi 11. Hukuk Dairesi’nce verilen 17/07/2019 tarih ve 2018/1833-2019/1566 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dava dosyasının incelemesinde, gerekçeli karar ve temyiz dilekçesinin, davalı şirkete 7201 sayılı TK’nın 35. maddesine göre 11.09.2019 tarihinde tebliğ edildiği, ancak davalı şirketin...1. Asliye Ticaret Mahkemesinin 2017/7 esas, 2018/105 karar sayılı 23.02.2018 tarihli ilamıyla fesih ve tasfiyesine karar verilip tasfiye memuru atandığı, anılan kararın 09.04.2018 tarihinde kesinleştiği anlaşılmakla, anılan davalıya 7201 sayılı TK’nın 35. maddesine göre gönderilen tebligatın usul ve yasaya uygun olmadığı anlaşılmaktadır.
+Bu durumda Bölge Adliye Mahkemesince, gerekçeli karar ve temyiz dilekçesinin davalı şirketin tasfiye memuruna 7201 sayılı TK hükümlerinde belirtilen usule uygun olarak tebliğinin sağlanıp temyiz süresinin beklenilmesinden sonra her halükarda davacı vekilinin temyiz itirazlarının incelenmesi bakımından Dairemize gönderilmek üzere dosyanın mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle eksik hususun tamamlanması için dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, işlem yapılmak üzere dava dosyasının Bölge Adliye Mahkemesi'ne gönderilmesine, 08/06/2020 tarihinde oybirliğiyle karar verildi.
