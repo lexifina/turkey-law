@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2020/679 E. , 2020/1182 K.
+
+"İçtihat Metni"(KANUN YARARINA BOZMA İSTEMİ)
+
+Zile M Tipi Kapalı Ceza İnfaz Kurumunda hükümlü olarak bulunan ...'ın, infaz kurumuna uyuşturucu ilaç veya madde sokmak eylemi nedeniyle 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun’un 44/3-g maddesi uyarınca 15 gün hücre hapsi cezası ile cezalandırılmasına dair anılan Ceza İnfaz Kurumu Müdürlüğü Disiplin Kurulu Başkanlığının 21/06/2019 tarihli ve 2019/391 sayılı kararına karşı yapılan şikâyetin kabulü ile disiplin cezasının iptaline ilişkin Zile İnfaz Hakimliğinin 09/07/2019 tarihli ve 2019/173 esas, 2019/169 sayılı kararına yönelik itirazın kabulüne ve Zile İnfaz Hakimliğinin anılan kararının kaldırılmasına dair Zile Ağır Ceza Mahkemesinin 01/08/2019 tarihli ve 2019/562 değişik iş sayılı kararı ile ilgili olarak;
+4675 sayılı İnfaz Hakimliği Kanununun atıfta bulunduğu ve 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 7/2. maddesi uyarınca uygulanması lazım gelen 5271 sayılı Ceza Muhakemesi Kanununun 271/2. maddesinde yer alan "(2) İtiraz yerinde görülürse merci, aynı zamanda itiraz konusu hakkında da karar verir." şeklindeki hükme aykırı olarak anılan disiplin cezasına yönelik şikâyetin reddine karar verilmesi gerekirken, itirazın kabulü ile şikâyet konusunda bir karar verilmemesinde isabet görülmediğinden bahisle 5271 Sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü’nün 22/01/2020 gün ve 94660652-105-38-14724-2019-Kyb sayılı yazılı istemlerine müsteniden Yargıtay Cumhuriyet Başsavcılığının tebliğnamesi ile Dairemize ihbar ve dava evrakı gönderilmekle, incelenerek gereği düşünüldü;
+
+TÜRK MİLLETİ ADINA
+
+Kanun yararına bozma talebine dayanılarak Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına
+göre yerinde görüldüğünden, Zile Ağır Ceza Mahkemesinin 01/08/2019 tarihli ve 2019/562 değişik iş sayılı Kararının 5271 sayılı CMK'nin 309. maddesi uyarınca KANUN YARARINA BOZULMASINA, diğer işlemlerin yapılabilmesi için dosyanın Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08/06/2020 gününde oy birliğiyle karar verildi.
