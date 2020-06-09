@@ -1,0 +1,22 @@
+5. Hukuk Dairesi 2019/12156 E. , 2020/4658 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca DÜZELTİLEREK ONANMASI hakkında Daireden çıkan kararı kapsayan 21/05/2019 gün ve 2018/10813 Esas - 2019/10186 Karar sayılı ilama karşı taraf vekillerince verilen dilekçeler ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili istemine ilişkin davada, mahkemece davanın kabulüne dair verilen karar Dairemizce düzeltilerek onanmış, taraf vekilleri tarafından karar düzeltme isteminde bulunulmuştur.
+Dosya içindeki bilgi ve belgelere Yargıtay ilamında yazılı gerekçelere göre davacı idare vekilinin tüm, davalı vekilinin sair karar düzeltme istekleri HUMK'nun 440.maddesinde yazılı nedenlerden hiçbirine uymadığından yerinde değildir. Ancak;
+Avrupa İnsan Hakları Mahkemesinin 12055/17 numaralı başvuru sonucu verilen 23.10.2018 tarihli kararı ve Anayasa Mahkemesinin 2016/9364 başvuru numaralı, 01.06.2019 gün 30791 sayılı Resmi Gazete'de yayımlanan kararı da göz önüne alındığında davacı idare lehine vekalet ücretine hükmedilmemesi gerektiği,bu defa yapılan incelemede anlaşılmakla;
+Bu nedenle, davalı vekilinin karar düzeltme isteminin kabulüne ve Dairemizin 21.05.2019 gün ve 2018/10813 Esas ve 2019/10186 Karar sayılı düzelterek onama kararının kaldırılmasına karar verildikten sonra, işin esasının incelenmesinde;
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, davalı vekilince temyiz edilmiştir.
+Mahkemece bozma ilamına uyularak yapılan inceleme sonucunda davanın kabulüne karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1- 6459 sayılı Yasanın 6. maddesi ile 2942 sayılı Kamulaştırma Kanununun 10. maddesine eklenen hüküm uyarınca dava dört ay içinde sonuçlandırılmadığından, Anayasa Mahkemesi'nin 19.12.2013 tarih ve 2013/817 başvuru numaralı 1. bölüm kararı da göz önüne alınarak tespit edilen kamulaştırma bedeline acele el koyma nedeniyle bloke ettirilen bedel mahsup edildikten sonra; bu bedele dört ayın bitimi tarihi olan 29.05.2011 tarihinden ilk karar tarihine,bozma sonrası fark bedele 29.05.2011 tarihinden son karar tarihine kadar faiz yürütülmesi gerekirken tespit edilen bedele faiz işletilmesine yer olmadığına karar verilmesi,
+Doğru olmadığı gibi;
+2-Avrupa İnsan Hakları Mahkemesinin 12055/17 numaralı başvuru sonucu verilen 23.10.2018 tarihli kararı ve Anayasa Mahkemesinin 2016/9364 başvuru numaralı, 01.06.2019 gün 30791 sayılı Resmi Gazete'de yayımlanan kararı da göz önüne alındığında davacı idare lehine vekalet ücretine hükmedilmemesi gerektiğinden,
+a)Gerekçeli kararın hüküm fıkrasının 1 numaralı bendinde yer alan (tespit edilen bedele faiz işletilmesine yer olmadığına) ibaresinin hükümden çıkartılmasına, yerine (2942 sayılı Kamulaştırma Kanununun 10. maddesine 6459 sayılı Yasanın 6. maddesi ile eklenen hüküm uyarınca, dava dört aylık süre içerisinde sonuçlandırılamadığından, bozmadan önce tespit edilen kamulaştırma bedelinden acele el koyma bedelinin mahsubundan sonra kalan 4.675,71 TL’ye 29.05.2011 tarihinden ilk karar tarihi olan 20.01.2012 tarihine, bozma sonrası fark 15.141,29 TL’ye 29.05.2011 tarihinden son karar tarihi 26.12.2013 tarihine kadar faiz işletilmesine,) ibaresinin yazılmasına,
+b)Gerekçeli kararın hüküm fıkrasının davacı idare lehine vekalet ücretine ilişkin 8. bendinin hükümden çıkartılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davalıdan peşin alınan temyiz harcı ile karar düzeltme harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, davacıdan peşin alındığından harç alınmasına yer olmadığına, H.U.M.K’nun 442. maddesi gözönünde bulundurularak takdiren 450,00-TL. para cezasının karar düzeltme isteyen davacıdan alınarak Maliye Hazinesine gelir kaydedilmesine, 09/06/2020 gününde oybirliğiyle karar verildi.
