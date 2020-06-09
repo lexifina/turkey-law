@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/15354 E. , 2020/5117 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli hırsızlık
+HÜKÜM : TCK'nın 142/2-f, 53, 58, CMUK'un 326/son maddeleri gereğince mahkumiyet
+
+Nitelikli hırsızlık suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yargıtay Kanunu’nun Değişik 14. maddesi ve Yargıtay Büyük Genel Kurulu' nun 20/01/2017 tarih ve 1 sayılı işbölümü kararının Yargıtay Ceza Daireleri işbölümünü düzenleyen II nolu bölümün, ortak hükümler başlığının 5. ve 7. bendinde, "Daireler arasındaki işbölümünün belirlenmesinde, mahkumiyet kararlarında mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda da iddianame veya iddianame yerine geçen belgedeki nitelendirme esas alınır ve çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir” hükmüne yer verildiği,
+Yine, 2797 sayılı Yargıtay Kanunu’nun 6110 sayılı Kanun ile değişik 14. maddesi uyarınca hazırlanan ve tebliğname tarihi itibariyle yürürlükte bulunan 20/01/2017 gün ve 2017/1 sayılı iş bölümünün “Yargıtay Ceza Daireleri İşbölümü-Ortak Hükümler”in 2. maddesinde; “Bu iş bölümü; işbölümünün yürürlüğe girdiği tarih dahil olmak üzere, tebliğnamesi bu tarihten sonra düzenlenen işlerin temyiz incelemesi, bu iş bölümüne göre görevli bulunan ceza dairesi tarafından yapılır” hükmü, 4. maddesinde “Bu iş bölümünün yürürlüğe girmesinden önce Yargıtay incelemesinden geçmiş ya da geri çevirme kararına konu olan dosyaların, tekrar Yargıtay’a gelmesi halinde ya da olağanüstü yasa yollarından kaynaklanan taleplerde inceleme bu iş bölümüne göre görevli daire/daireler tarafından yapılır“ hükmü getirilmiştir.
+10/01/2017 tarihli hükümde, sanığın, 5237 sayılı TCK'nın 142/2-f maddeleri gereğince nitelikli hırsızlık suçundan mahkumiyetine karar verilmiş olmakla,
+Açıklanan nedenlerle Yargıtay Kanunu'nun değişik 14. maddesi ve Yargıtay Büyük Genel Kurulu'nun 20/01/2017 gün ve 2017/1 sayılı kararı gereğince temyiz incelemesinin Yüksek (2) Ceza Dairesi'nin görevi dâhilinde olması nedeniyle Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili daireye GÖNDERİLMESİNE, 09/06/2020 tarihinde oy birliğiyle karar verildi.
