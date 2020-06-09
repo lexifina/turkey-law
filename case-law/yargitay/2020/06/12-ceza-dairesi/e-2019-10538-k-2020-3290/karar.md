@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/10538 E. , 2020/3290 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 62/1, 53/1-a-c-d-e-3. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü saat 17:05 sıralarında kolluk kuvvetleri tarafından kontrol yapılmak üzere durdurulmak istenen sanığın, durmayarak kaçtığı, yapılan takip üzerine durdurulduğunda alkolmetreyi üflemeyi reddetmesi üzerine getirildiği Tarsus Devlet Hastanesinde saat 18:29'da yapılan alkolmetre ölçümüne göre 1,75 promil alkollü olduğunun tespit edildiği; ancak ölçümü kabul etmeyen sanığın kendi imkanlarıyla aynı hastanede 21:33’te yaptırdığı kan testinde 0,37 promil alkollü olduğunun tespit edildiği, aradan geçen yaklaşık 4,5 saatlik süre ve bilimsel olarak alkol miktarının her saat 0,15 promil düştüğü de dikkate alındığında sanığın yakalandığı saat itibariyle 1,00 promilin üzerine alkollü olduğunun anlaşıldığı, kaldıki; kolluk tarafından tutulan ve duruşma sırasında da teyit edilen tutanak içeriğine göre sanığın ayakta duramayacak kadar akollü olduğunun, sorulan sorulara alakasız cevaplar verdiğinin belirtilmesi karşısında sanığın almış olduğu alkol miktarıyla güvenli sürüş yeteneğini kaybettiğinin sabit olduğunu kabulle yazılı şekilde mahkumiyetine karar verilmesinde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafinin suçun unsurlarının oluşmadığına yönelik yerinde görülmeyen temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 09/06/2020 tarihinde oybirliğiyle karar verildi.
