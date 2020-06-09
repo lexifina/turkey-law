@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2019/11706 E. , 2020/4607 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+Vek.Av....
+2-...
+Vek.Av....
+3-... (...) Vek.Av....
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 16/04/2019 gün ve 2017/32255 Esas - 2019/7399 Karar sayılı ilama karşı ... (...) vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+-K A R A R-
+Kamulaştırmasız el atmaya dayanan tazminat istemli davada Mahkemece davanın kısmen kabulüne dair kararı asıl ve birleştirilen davaların davacısı vekilince temyizi üzerine Dairemizce onanmış, bu ilama karşı davalı ... (Spor Genel Müdürlüğü) vekilince karar düzeltme isteminde bulunulmuştur.
+Davalı idare vekilince karar temyiz edilmediğinden hüküm davalı idare yönünden kesinleşmiştir. Hükmün kesinleşmesinden sonra karar düzeltme yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, peşin alınan karar düzeltme harcının istenildiğinde iadesine, 09/06/2020 gününde oybirliğiyle karar verildi.
