@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2020/201 E. , 2020/364 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki “kadastro tespitine itiraz” davasından dolayı, bozma kararı üzerine direnme yoluyla Marmaris Kadastro Mahkemesince verilen 22.06.2016 tarihli ve 2016/30 E., 2016/44 K. sayılı kararın oy çokluğu ile bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 25.06.2019 tarihli ve 2017/16-3049 E., 2019/787 K. sayılı kararın, karar düzeltme yoluyla incelenmesi müdahil davacı ... vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulunun bozma kararında yer alan açıklamalara göre 6217 sayılı Kanun'un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanun'un 442/3 ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 450TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, Harçlar Kanunu uyarınca eksik yatırılan 20.80TL harcın karar düzeltme talep edenden alınmasına, 09.06.2020 tarihinde oy çokluğu ile kesin olarak karar verildi.
