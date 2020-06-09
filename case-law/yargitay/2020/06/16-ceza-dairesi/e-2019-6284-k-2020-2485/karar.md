@@ -1,0 +1,14 @@
+16. Ceza Dairesi 2019/6284 E. , 2020/2485 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme
+Hüküm : Tüm sanıklar için ayrı ayrı olmak üzere; 5237 sayılı TCK’nın 314/3, 220/6, 314/2, 3713 sayılı Kanunun 5/1, 5237 sayılı TCK’nın
+62, 53, 58/9, 63. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanıklar hakkında kurulan hükümlerde, öncelikle temel ceza tayin edilip sonrasında TCK'nın 220/6. maddesi gereğince indirim uygulandıktan sonra 3713 sayılı Kanunun 5/1. maddesi gereğince artırım yapılması gerekirken, yazılı şekilde uygulama yapılması sonuç ceza değişmediğinden bozma nedeni yapılmamıştır.
+Bozmaya uyularak yapılan yargılama sonunda toplanan deliller karar yerinde incelenip sanığın suçlarının sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasıfları tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri dışında bir isabetsizlik görülmemiş olduğundan, sanıklar müdafilerinin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1-İlk Derece Mahkemesinin kararının hüküm kısmında sanık ...'in isminin "..." yerine "..." olarak gösterilmesi,
+2-Tayin edilen temel cezadan 3713 sayılı Terörle Mücadele Kanununun 5. maddesi uyarınca artırım yapılırken 3713 sayılı Kanunun 5. maddesinin 1. fıkrası uyarınca artırım yapıldığının belirtilmesi gerektiği gözetilmeden uygulama maddesinin yalnızca 3713 sayılı Kanunun 5. maddesi olarak gösterilmesiyle yetinilmesi,
+3-TCK'nın 53. maddesinde düzenlenen hak yoksunluklarının uygulanması bakımından, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararının gözetilmemesi,
+Bozmayı gerektirmiş, sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususların CMUK'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükümlerin ikinci fıkralarından “3713 sayılı TMK'nın 5. maddesi gereğince” ibaresinin çıkarılarak yerine "3713 sayılı Kanunun 5. maddesinin 1. fıkrası gereğince” ibaresi, sanık ... hakkında kurulan hükmün birinci fıkrasından "..." ibaresinin çıkarılarak yerine "..." ibaresi ve hükümlerin yedinci fıkralarının bütünüyle çıkarılarak yerine, "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 K. sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53. maddesinin sanık hakkında uygulanmasına" yazılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 09.06.2020 tarihinde oy birliğiyle karar verildi.
