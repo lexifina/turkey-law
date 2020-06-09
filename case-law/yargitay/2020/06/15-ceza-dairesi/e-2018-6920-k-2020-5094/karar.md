@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2018/6920 E. , 2020/5094 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nun 157/1., 62/1., 50/1-a., 52/4. maddeleri gereğince mahkumiyet (sanık ... hakkında)
+TCK'nun 157/1., 62/1., 52/2,51 maddeleri gereğince mahkumiyet (sanık ... hakkında)
+
+Sanıkların dolandırıcılık mahkumiyetine ilişkin hükümler katılan vekili ve sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıklara atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK’nın 253. ve 254. madde fıkraları gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaşma bürosuna tevdii edildiği ancak; uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Katılanların...Tarım Ürünleri isimli işyerinde şoför ve pazarlamacı olarak çalıştıkları, sanık ...’ün katılan ...’ı telefonla arayarak incir alım satımı hususunda pazarlık yapıp kilogramı 8.5 TL ve parası peşin olarak ...'da verilmek üzere 2 ton kuru incir siparişi verdiği, bu anlaşma üzerine katılanların 1.133 kg inciri 35 ZPL 99 plakalı araçlarına yükleyerek 29/03/2014 tarihinde ...’ya getirdikleri, sanıkların incirleri beğenmeleri üzerine katılanların kamyonundan indirerek sanık ...’e ait Kia marka başka bir kamyonete yükledikleri, sanık ...'ın incirlerin parasını vereceklerini belirtip katılanları ikametgahına davet ettiği, katılanların burada sanık ... tarafından oyalanarak bekletildikleri, katılanların incirlerin parasının ödememesi üzerine evin dışına çıktıklarında getirdikleri kuru incirlerin yüklü olmadığı kamyonun yerinde olmadığını gördükleri, sanıkların parayı vermedikleri gibi incirleri de iade etmeyerek üzerlerine atılı suçu işledikleri iddia olunan somut olayda; sanık savunmaları, katılan beyanları, tutanaklar ve tüm dosya kapsamından sanıklaın mahkumiyetine ilişkin mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin sanıklar hakkıhda verilen cezanını ertelenmesine ilişkin, sanık ...’ın ise bir nedene dayanmayan temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 09/06/2020 tarihinde oybirliğiyle karar verildi.
