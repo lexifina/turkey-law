@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2017/1867 E. , 2020/8498 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında 4733 sayılı Yasaya muhalefet iddiası ile açılan kamu davasının yapılan yargılaması neticesinde, 25.12.2013 tarihinde hükmün açıklanmasının geri bırakılmasına karar verildiği, karar sanığa usulüne uygun şekilde tebliğ edilmeden, Gümrük İdaresi vekilinin yapmış olduğu itiraz üzerine, Ankara 2. Ağır Ceza Mahkemesi'nin 13.02.2014 tarihli kararı ile itirazın kabulüne ve hükmün açıklanmasının geri bırakılmasına dair kararın kaldırılmasına karar verildiği, bunun üzerine yeni esasa kaydedilen dosyada sanık hakkında verilen önceki hükmün açıklanmasına karar verilerek temyize konu hükmün kurulduğu anlaşılmakla,
+Suç tarihi ve ele geçen eşyanın niteliği nazara alındığında, sanığın eyleminin 4733 sayılı Yasaya muhalefet suçunu oluşturduğu, bu suçtan doğrudan zarar görenin ise Tütün ve Alkol Piyasası Düzenleme Kurumu olduğu, bu nedenle hükmün açıklanmasının geri bırakılmasına ilişkin 25.12.2013 tarihli hükme yönelik Tütün ve Alkol Piyasası Düzenleme Kurumu’nun itiraz hakkı olup Gümrük İdaresi'nin davaya katılma hakkının bulunmadığı ve mahkemece katılma kararı verilmiş olmasının da yasa yollarını kullanma hakkını vermeyeceği gözetilerek, hükmün açıklanmasının geri bırakılmasına ilişkin karara yönelik itiraz hakkı bulunmayan Gümrük İdaresi vekilinin itirazı yönünden merciince verilen itirazın kabulü kararı üzerine, mahkemesince dosya yeniden esasa kaydedilip yargılama yapılarak yazılı şekilde hüküm tesisi,
+Yasaya aykırı, üst Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 09/06/2020 tarihinde oy birliğiyle karar verildi.
