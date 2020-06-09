@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2019/138 E. , 2020/2717 K.
+
+"İçtihat Metni"MAHKEMESİ : (KAPATILAN) 3. FİKRÎ VE SINAÎ HAKLAR
+
+Taraflar arasında görülen davada İstanbul (Kapatılan) 3. Fikrî ve Sınaî Haklar Hukuk Mahkemesi'nce verilen 25/10/2016 gün ve 2016/136 - 2016/223 sayılı kararı onayan Daire'nin 06/11/2018 gün ve 2017/1137 - 2018/6824 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin uzun yıllardan bu yana Türkiye'de kalorifer radyatörü ürettiğini, satışa arzettiği her bir radyatörü bizzat kendisinin tasarlayıp imal ettiğini, tasarımlarına uygun çeşitli markalar altında satışa sunduğunu, bu kapsamda müvekkilinin radyatör emtiası bakımından "CAPTİVA by korle" ibareli markasının TPMK nezdinde 2005/06702 sayı ile tescilli olduğunu, davalıya ait "CAPTİVA" markasının 556 sayılı KHK'nın 8/1-b maddesi gereğince tescil edilemeyeceğini, markaların karıştırılma ihtimalinin bulunduğunu ileri sürerek davalı adına 2005/43710 sayı ile tescil edilen "CAPTİVA" ibareli markanın hükümsüzlüğünü talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, uyulan Dairemiz bozma ilamı ve tüm dosya kapsamına göre, davanın kabulüne, davalı adına tescilli "CAPTİVA" ibareli 2005/43710 sayılı markanın hükümsüzlüğüne ve sicilden terkinine dair verilen kararın davalı vekilince temyizi üzerine karar Dairemizce onanmıştır.
+Davalı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 38,50 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 477,45 TL para cezasının karar düzeltilmesini isteyen davalıdan alınarak Hazine'ye gelir kaydedilmesine, 09/06/2020 tarihinde oybirliğiyle karar verildi.
