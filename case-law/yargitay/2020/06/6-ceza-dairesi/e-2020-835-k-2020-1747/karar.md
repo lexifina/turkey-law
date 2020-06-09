@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2020/835 E. , 2020/1747 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+Bakırköy 17. Ağır Ceza Mahkemesinin 2018/308 Esas, 2019/55 Karar sayılı ilamı ile yağma ve hürriyeti tahdit suçlarından kurulan mahkumiyet hükmüne karşı, sanıklar savunmanlarının CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; İstanbul Bölge Adliye Mahkemesi 7. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 04/04/2019 gün, 2019/1203-826 Karar sayılı, hürriyeti tahdit suçundan kesin, yağma suçundan temyizi kabil "esastan red" kararına karşı, sanık ... ve savunmanı ile sanıklar ... ve ... savunmanları tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+I- Sanıklar ... ve ... savunmanlarının temyiz itirazlarının incelenmesinde;
+Sanıklar savunmanlarının İstanbul Bölge Adliye Mahkemesi 7. Ceza Dairesinin "İstinaf başvurusunun esastan reddine" ilişkin hükmünü yasal süre içerisinde temyiz ettikleri, ancak sanık ...’ın sonradan göndermiş olduğu 20.04.2020, sanık ...’nın sonradan göndermiş olduğu 22.04.2020 tarihli dilekçeleri ile cezalarının onanmasına yönelik talepte bulunduklarının anlaşılması karşısında; temyizden vazgeçme iradesini taşıdığı kabul edildiğinden, dosyanın incelenmeksizin mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına İADESİNE,
+II- Sanık ... hakkında yağma suçundan kurulan hükmün incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre, sanık hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf başvurusunun esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... ve savunmanının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, İstanbul Bölge Adliye Mahkemesi 7. Ceza Dairesi'nin 04/04/2019 gün, 2019/1203-826 Karar sayılı "İstinaf Başvurusunun Esastan Reddi” hükmünün tebliğnameye uygun olarak ONANMASINA, 7165 sayılı Yasanın 8. maddesi ile değişik CMK'nin 304. maddesi gereğince dosyanın ilk derece mahkemesine gönderilmesine, 09.06.2020 tarihinde oy birliğiyle karar verildi.
