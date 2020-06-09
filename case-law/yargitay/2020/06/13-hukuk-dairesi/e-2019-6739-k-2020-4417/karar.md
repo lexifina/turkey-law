@@ -1,0 +1,10 @@
+13. Hukuk Dairesi 2019/6739 E. , 2020/4417 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 3. Hukuk Dairesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı ilk derece mahkemesi sıfatıyla ... 8. Tüketici Mahkemesince 2018/298 esas 2019/260 karar sayılı davanın kabulüne yönelik olarak verilen hükme karşı yapılan istinaf başvurusunun esastan reddine dair ... Bölge Adliye Mahkemesi 3. Hukuk Dairesi'nin 2019/1961-2019/1788 karar sayılı kararının süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+K A R A R
+Davacı, 05.10.2010 tarihinde dava konusu otomobili satın aldığını, dava konusu araçta “yağ eksiltme” problemi ortaya çıktığını ve yetkili servisçe tamiri için yapılan tüm çalışmalara rağmen dava tarihine dek giderilememiş olduğunu, bu haliyle aracın ayıplı olduğunu ileri sürerek; dava konusu otomobilin ayıpsız misli ile değişimine bunun mümkün olmamamsı halinde ise sözleşmenşn iptali ile araç için ödenen bedelin iadesine karar verilmesini talep etmiştir.
+Davalı ilk derece yargılama makamına sunmuş olduğu yanıt dilekçesi ile dava konusu aracın ayıplı olmadığını savunarak davanın reddine karar verilmesini istemiştir.
+İlk derece yargılama makamınca, davanın kabulüne karar verilmiş; davalının istinaf talebi, ... Bölge Adliye Mahkemesi 3. Hukuk Dairesince incelenerek, davalının istinaf talebinin esastan reddine karar verilmiştir. Bu karar, süresi içinde davalı tarafından temyiz edilmiş olmakla, dosya incelendi, gereği konuşulup düşünüldü.
+SONUÇ: Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle davaya konu aracın her türlü takyidattan ari olarak davalıya iadesinin gerektiğinin anlaşılmasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda dökümü yazılı 3.948,55 TL. kalan harcın temyiz edenden alınmasına, dosyanın ilk derece mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 09/06/2020 gününde oybirliğiyle karar verildi.
