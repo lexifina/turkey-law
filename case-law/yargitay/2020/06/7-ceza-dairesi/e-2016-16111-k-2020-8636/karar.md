@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2016/16111 E. , 2020/8636 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya aykırılık
+HÜKÜM : Beraat, iade
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Yol uygulamasında sanığın sevk ve idaresindeki traktörün römorkunda usulüne uygun olarak yapılan aramada 3.200 litre zeytinyağı ele geçirilmesi şeklinde gerçekleşen olayda; sanığın suça konu zeytinyağını, alacağına karşılık olarak .... adlı kişiden aldığına yönelik savunmasına ve dosyaya sunulan.... Tic. Limited Şirketi tarafından ....'ya hitaben düzenlenen 27.11.2012 tarih ve 157971 seri nolu zeytin sıkma ücretine ilişkin fatura suretine itibar edilerek sanığın beraatine karar verilmiş ise de; 24.12.2012 tarihli olay yeri tespit tutanağında suça konu zeytinyağı tenekelerinin üzerinde Arapça yazılar bulunduğunun belirtilmiş olması karşısında, sanığın savunmasında adı geçen ....'nın tanık olarak dinlenilmesi, 157971 seri nolu faturanın ....Limited Şirketi'ne ait olup olmadığı, defter ve belgelerine usulüne uygun olarak işlenip işlenmediği hususlarında gerekli araştırma yapılarak ibraz edilen faturanın suça konu zeytinyağını temsil edip etmediği hususunda bilirkişi incelemesi yaptırılarak gerektiğinde .... Limited Şirket yetkilisi de dinlenildikten sonra tüm delillerin birlikte değerlendirilmesi suretiyle sanığın hukuki durumunun tayin ve takdiri yerine, eksik araştırma sonucu yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan ... İdaresi adına Hazine vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 09.06.2020 tarihinde oy birliğiyle karar verildi.
