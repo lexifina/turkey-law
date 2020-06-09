@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2017/14886 E. , 2020/2877 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Mahkumiyet
+
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu‘nun 08.11.2018 tarihli 2018/427 Esas ve 2018/517 Karar sayılı ilamı ile sahte fatura düzenleme ve kullanma suçlarında suça konu faturaların, 213 sayılı VUK‘nin 230. maddesine göre yalnızca unsurlarının tespiti amacıyla incelenmesinde zorunluluk bulunmadığının anlaşılması karşısında, tebliğnamedeki bu yönde bozma isteyen düşünceye iştirak edilmemiştir.
+1- Sanık hakkında 2008 yılında sahte fatura düzenlediği iddiasıyla açılan kamu davasında; sanığın suça konu faturayı kendisinin düzenlemediğini, kimin düzenlediğini bilmediğini, şirkete ait defter, belge ve kayıtların şirketin diğer yetkilisi olan sanık ...’te olduğunu savunması karşısında, gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından; suça konu fatura aslının temin edilerek, üzerindeki yazı ve imzanın sanığın ve ...’ün eli ürünü olup olmadığı konusunda uzman bir kurum veya kuruluştan rapor alınması, faturayı kullanan ... Telkom Telekominikasyon …. Ltd. Şti.nin de yetkilisi olan ...’ün alınan savunmasındaki beyanlarının dava konusu faturayı düzenleyen Türksansa Telek….. Ltd. Şti.ne ilişkin olmadığı anlaşıldığından, adı geçenin yeniden dinlenerek kendisinden, suça konu faturanın düzenlenmesi ve ... Telkom Telekominikasyon Ltd. Şti adına hangi hukuki ilişkiye dayanarak alındığının sorulması, sonucuna göre tüm deliller birlikte değerlendirilerek sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile yazılı şekilde hüküm kurulması yasaya aykırı,
+2- Kabule göre de; 5237 sayılı TCK'nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafinin temyiz talepleri bu nedenlerle yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 09/06/2020 tarihinde oy birliğiyle karar verildi.
