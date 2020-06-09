@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2020/2623 E. , 2020/6267 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Basit yaralamaya teşebbüs, hakaret, tehdit
+HÜKÜMLER : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+1) Yargıtay incelemesine tabi olacak ve kesinleşmesi halinde infaza verilecek olan hükmün, açıklanmasına karar verilen yeni hüküm olduğu, bu nedenle kararın dayandığı tüm kanıtların, bu kanıtlara göre ulaşılan sonuçların, iddia, savunma, tanık anlatımları ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eyleminin ve yüklenen suçun unsurlarının nelerden ibaret olduğunun, hangi gerekçeyle hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması ve bu şekilde cezanın şahsileştirilmesi gerekirken, açıklanan ilkelere uyulmadan ve yeterli gerekçe gösterilmeden, yazılı şekilde hüküm kurulmak suretiyle Anayasa'nın 141. ve 5271 sayılı CMK'nin 34 ve 223, 230. maddelerine aykırı davranılması,
+Kabule göre de;
+2) Hükümden sonra 02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle değişik 5271 sayılı CMK'nin 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen TCK'nin 106/1-1. maddesi kapsamındaki tehdit suçunun uzlaştırma kapsamına alındığı anlaşılmakla, CMK'nin 253/3. maddesinin 2. cümlesine göre; “Uzlaştırma kapsamına giren bir suçun, bu kapsama girmeyen bir başka suçla birlikte işlenmiş olması halinde uzlaşma hükümleri uygulanmaz.” hükmü de gözetilerek, suç tarihinde TCK'nin 106/1-1. cümlesinde düzenlenen tehdit suçunun uzlaştırma kapsamında olmadığı, bu nedenle bu suçla birlikte işlenen TCK'nin 86/2. maddesinde düzenlenen kasten yaralama ve TCK'nin 125/1 maddesinde düzenlenen hakaret suçu hakkında da uzlaştırma hükümlerinin uygulanamadığı dikkate alınarak, atılı tüm suçlar açısından uzlaştırma işlemi yapılması için dosyanın uzlaştırma bürosuna gönderilmesi, uzlaştırma girişiminin başarısızlıkla sonuçlanması halinde yargılamaya devamla hüküm kurulması zorunluluğu,
+3) Gerekçeli karar başlığında mağdurun adı, soyadı ve açık kimlik bilgileri gösterilmemek suretiyle, 5271 sayılı CMK'nin 232/2-b maddesine aykırı davranılması,
+4) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle, hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ve o yer Cumhuriyet savcısının temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükümlerin bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, 09.06.2020 gününde oy birliğiyle karar verildi.
