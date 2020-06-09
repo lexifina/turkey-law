@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2017/549 E. , 2020/11301 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İhaleye fesat karıştırma
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanık ... hakkında verilen beraat hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Delilleri takdir ve gerekçesi gösterilmek suretiyle gerçek kişi sanık hakkında verilen beraat hükmü usul ve kanuna uygun olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+Tüzel kişi sanık hakkında verilen beraat hükmüne yönelik temyiz itirazlarının incelenmesinde ise;
+TCK'nın 20. maddesindeki “Ceza sorumluluğu şahsîdir. Kimse başkasının fiilinden dolayı sorumlu tutulamaz. Tüzel kişiler hakkında ceza yaptırımı uygulanamaz. Ancak, suç dolayısıyla kanunda öngörülen güvenlik tedbiri niteliğindeki yaptırımlar saklıdır.” düzenleme ve gerekçesindeki “...Suç ve ceza politikası gereği olarak ancak gerçek kişiler suç faili olabilir ve sadece gerçek kişiler hakkında ceza yaptırımına hükmedilebilir. Bu anlayış, Anayasamızda da güvence altına alınan ceza sorumluluğunun şahsîliği kuralının bir gereğidir. Ancak, işlenen suç dolayısıyla özel hukuk tüzel kişileri hakkında güvenlik tedbiri niteliğinde yaptırımlara hükmedilebilecektir...” izahatına göre suç faili olmasına ve ceza yaptırımına uğramasına yasal olanak bulunmayan ... Büro Malzemeleri İnşaat Eğitim Turizm Sanayi ve Ticaret Limited Şirketi hakkında ihaleye fesat karıştırma suçundan açılan kamu davasında güvenlik tedbiri uygulanmasına yer olmadığına karar verilmesi yerine yanılgılı değerlendirme sonucu yazılı şekilde beraat kararı verilmesi,
+Kanuna aykırı, katılan ... vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca hükmün BOZULMASINA, ancak bu husus yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, tüzel kişi sanığın atılı suçtan beraatine ilişkin kısmın hüküm fıkrasından çıkartılması ve yerine “... Büro Malzemeleri İnşaat Eğitim Turizm Sanayi ve Ticaret Limited Şirketi'nin ihaleye fesat karıştırma suçundan cezalandırılması istemiyle kamu davası açılmış ise de; gerçek kişi sanık hakkında beraat kararı verilmesi ve yasal koşulların bulunmaması nedenleriyle tüzel kişi olan sanık hakkında güvenlik tedbiri uygulanmasına yer olmadığına” ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA 09/06/2020 tarihinde oy birliğiyle karar verildi.
