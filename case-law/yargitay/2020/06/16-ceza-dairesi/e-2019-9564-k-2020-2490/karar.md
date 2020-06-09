@@ -1,0 +1,16 @@
+16. Ceza Dairesi 2019/9564 E. , 2020/2490 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : 3713 sayılı Kanunun 7/1. maddesi yollamasıyla TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62, 53, 58/9, 63 maddeleri
+uyarınca mahkumiyet kararına ilişkin istinaf başvurularının esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyizin sebebine göre dosya incelendi gereği düşünüldü;
+1- Sanık ... hakkında kurulan hükme yönelik temyiz incelemesinde;
+Konya 6. Ağır Ceza Mahkemesinin 03.11.2017 tarih ve 2017/37 – 2017/153 sayılı kararı ile sanık hakkında silahlı terör örgütü üyeliği suçundan verilen mahkumiyet kararının istinaf edilmesi üzerine Ankara Bölge Adliye Mahkemesi 4. Ceza Dairesinin 12.06.2019 tarih ve 2018/127 – 2019/425 sayılı kararı ile istinaf başvurusunun esastan reddine karar verildiği, sanık ve müdafiinin bu kararı yasal süresi içerisinde temyiz ettikleri, ancak sanığın cezaevinden gönderdiği 27.05.2020 ve 01.06.2020 tarihli dilekçeleri ile kararın onaylanmasını talep ettiği anlaşılmakla; sanığın dilekçelerinin temyizden vazgeçme iradesini taşıdığı kabul edilerek, 5271 sayılı CMK’nın 266/1. maddesi uyarınca vazgeçme nedeniyle dosyanın inceleme yapılmaksızın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına İADESİNE,
+2- Sanık ... hakkında kurulan hükme yönelik temyize gelince;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddine, ancak;
+Sanıklar hakkında ... silahlı terör örgütüne üye olma suçundan hüküm kurulurken örgütün niteliğine göre uygulama yeri bulunmayan 3713 sayılı Kanunun 7/1. maddesi delaletiyle uygulama yapılması,
+Bozmayı gerektirmiş olup, hükmün bu nedenlerle BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmeden CMK'nın 303/1. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, temel cezanın tayin edildiği hüküm B bendinin 1. fıkrasından “3713 sayılı Terörle Mücadele Kanununun 7/1 yollamasıyla” ibaresinin çıkarılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Konya 6. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Ankara Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.06.2020 tarihinde oybirliği ile karar verildi.
