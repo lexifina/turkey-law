@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2019/5147 E. , 2020/1716 K.
+
+"İçtihat Metni"Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalı Hazine tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Temyiz incelemesi yapılabilmesi için;
+1-Dava konusu.....parsel sayılı taşınmazın güneyinde bulunan 2, 3, 4 parsel sayılı taşınmazların kadastro tespit tutanaklarının sureti ile dayanak belgeleri, oluşmuş ise tapu kayıtlarının getirtilerek,
+2-En eski tarihli ve dava tarihi olan 16.12.2013 tarihinden 20-25 yıl önce iki ayrı tarihte çekilmiş stereoskopik hava fotoğrafları ve bu fotoğraflara dayanılarak üretilmiş orijinal renkli memleket haritaları bulunduğu yerlerden istenerek, bu belgeler dava konusu taşınmaz ile çevresine uygulanıp bu belgelerde dava konusu yer belirlendikten sonra, hava fotoğrafları ve dayanağı haritalar stereoskop aletiyle ve üç boyutlu olarak incelettirilip taşınmazın niteliğinin bu belgelerde ne şekilde görüldüğü, bu tarihlerde dava konusu taşınmazlarda imar-ihya ve zilyetliğin devam edip etmediği belirlenmeli, bu belgeler ile kadastro paftası, hem 1/5000 ve hem de 1/25000 ölçeklerinde eşitlenerek kadastro paftası ile düzenlenen harita, komşu ve yakın komşu taşınmazları da içine alacak şekilde birbiri üzerine aplike edilmek suretiyle çekişmeli taşınmazın konumu, toprak yapısı, bitki örtüsü, varsa üzerindeki ağaçların yaşı, cinsi, sayısı, kapalılık durumu, çevresi incelenmeli, hava fotoğrafları ile orijinal renkli memleket haritaları üzerinde gösterir biçimde keşfe katılan orman ve fen bilirkişisinden ayrıntılı ve bilimsel verileri içerir ek rapor alınması,
+3-Çekişmeli ..... parsel sayılı taşınmazın bulunduğu yerde imar uygulaması yapılıp yapılmadığı, yapıldıysa ne zaman yapıldığı, çekişmeli taşınmazın imar planı kapsamına alınıp alınmadığı, imarın kesinleştiği tarih ilgili belediyenin imar müdürlüğünden sorulup saptanarak, buna ilişkin tüm belge ve evrakların bu dosya arasına alınması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun 302/4. maddesi ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddesi uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 09/06/2020 günü oy birliğiyle karar verildi.
