@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2019/12192 E. , 2020/3325 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK’nın 89/1, 89/2-b, 62, 53/1. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay tarihinde saat 07.40 sıralarında sanığın idaresindeki otomobil ile olaydan yaklaşık 53 dakika sonra yapılan ölçüme göre 31 promil alkollü olarak, meskun mahalde iki yönlü yolda seyir halindeyken 4 yönlü kavşağa yaklaştığında aracının sağ tekerleği ile kaldırıma çarparak savrulduğu, bu sırada kavşağa sağ taraftan girmek üzere bekleyen temyiz dışı sanık ... idaresindeki motosiklete çarparak yola devam etmek istediği sırada çıkmaz sokaktan geri manevra yaparken park halindeki araca çarparak kaldırımda beklemekte olan yaya Buse Örs’ü duvara sıkıştırdığı, sanıktan şikayetçi olan motosiklet sürücüsünün ve yaya Buse’nin nitelikli şekilde yaralandığı olayda; kaza tespit tutanağı ve mahkeme keşfi ve trafik bilirkişi raporları ile sanığın tam kusurlu olduğunun tespit edildiği olayda;
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın ve mahalli Cumhuriyet savcısının sair temyiz itirazlarının reddine, ancak;
+TCK'nın 53/1-3. maddesindeki hak yoksunluklarının taksirli suçlarda uygulama olanağı bulunmadığı gözetilmeden anılan madde ile hak yoksunluğuna hükmedilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının TCK'nın 53/1-2. maddesinin uygulanmasına ilişkin bendinin hükümden çıkarılması diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 09.06.2020 tarihinde oybirliğiyle karar verildi.
