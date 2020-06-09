@@ -1,0 +1,16 @@
+3. Hukuk Dairesi 2020/1025 E. , 2020/2837 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki alacak davasının mahkemece yapılan yargılaması sonucunda, davanın reddine yönelik olarak verilen hükmün, süresi içinde davacı tarafından temyiz edilmesi üzerine; dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı; iş mahkemesi sıfatıyla ... 1. Asliye Hukuk Mahkemesi'nde açmış olduğu dava ile alacak isteminde bulunmuştur.
+Mahkemece; işin esasına girilerek, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmesi üzerine; Yargıtay 10. Hukuk Dairesi'nin 12.10.2015 tarih ve 2015/7559 E. - 2015/16542 K. Sayılı ilamı ile, " ...Uyuşmazlığın çözümünde, ne 506 sayılı Kanun, ne 1479 sayılı Kanun ne de 5510 sayılı Kanun’un uygulama yeri bulunmamakta olup, davanın yasal dayanağının 6098 sayılı Türk Borçlar Kanununun 112. maddesi (818 sayılı Borçlar Kanununun 96. maddesi) ve devamı maddeleri olduğu anlaşılmaktadır.
+Bu durumda yukarıda sözü edilen kanun maddeleri hükümlerine göre sınırlı yetki ile donatılmış iş mahkemesi görevli değildir. Bu çerçevede uyuşmazlığın çözümünde genel mahkemelerin görevli olduğu..." gerekçesiyle bozulmuştur.
+Mahkemece bozmaya uyularak yapılan yargılama neticesinde, davanın yargılaması ... 1. Asliye Hukuk Mahkemesi tarafından yürütülmüş ve 11/07/2018 tarih ve 2015/750 E. - 2018/476 K. sayılı ilamı ile; davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+6100 sayılı HMK'nun 373/4 maddesi; "Yargıtayın bozma kararı üzerine ilk derece mahkemesince bozmaya uygun olarak karar verildiği takdirde, bu karara karşı temyiz yoluna başvurulabilir." hükmünü,Geçici 3/2 maddesi; "Bölge adliye mahkemelerinin göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanunun 26/9/2004 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ilâ 454 üncü madde hükümlerinin uygulanmasına devam olunur. Bu kararlara ilişkin dosyalar bölge adliye mahkemelerine gönderilemez." hükmünü içermektedir.
+Yukarıda açıklanan yasa maddelerinin düzenleniş amacı, Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce verilen kararlara karşı Yargıtay yoluna başvurulmasını ve karar kesinleşinceye kadar kanun yolu denetiminin Yargıtay tarafından yapılmasını sağlamaktır.
+Diğer bir anlatımla, Yargıtay’ın verdiği bozma kararları üzerine verilen kararların tekrar Yargıtay denetiminden geçmesi, başka bir deyişle Yargıtay kararının istinaf yolu ile denetlenmesinin önüne geçilmesi amaçlanmıştır.
+Somut uyuşmazlıkta; ... 1. Asliye Hukuk Mahkemesinin (iş mahkemesi sıfatıyla) kararı hakkında görev yönünden bozma kararı verilmiştir. Bu aşamadan sonra, görevli ... 1. Asliye Hukuk Mahkemesi tarafından esasa ilişkin yargılama yapılıp, karar verilmiştir.
+Aleyhine kanun yoluna gidilen karar, ... 1. Asliye Hukuk Mahkemesinin kararı olup, bu karar ile ilgili olarak Yargıtay’ın bir denetimi söz konusu değildir.
+Bu itibarla,11.07.2018 tarihinde verilen ve daha önce Yargıtay denetiminden geçmeyen kararın kanun yolu denetimi “ İstinaf “ olup, görevli merciinin Sakarya Bölge Adliye Mahkemesi olduğu anlaşıldığından, dosyanın Sakarya Bölge Adliye Mahkemesine gönderilmek üzere ilk derece mahkemesine İADESİNE, 09.06.2020 tarihinde oy birliği ile karar verildi.
