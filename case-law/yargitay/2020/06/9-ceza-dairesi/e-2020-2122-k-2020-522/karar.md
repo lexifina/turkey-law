@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2020/2122 E. , 2020/522 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Görevi Kötüye Kullanmak
+Hüküm : Beraat
+
+Sanıklar hakkında yargılama konusu olayla ilgili olarak ihaleye fesat karıştırma suçundan yürütülen bu soruşturmada 20/04/2012 tarihinde ihaleye fesat karıştırma suçundan ek kovuşturmaya yer olmadığına dair kararı verilerek görevi kötüye kullanma suçundan temyize konu bu kamu davasının açıldığı, ihaleye fesat karıştırma suçundan ek kovuşturmaya yer olmadığına dair karara yapılan itirazlar sonucu sanıklar hakkında ihaleye fesat karıştırma suçundan Muğla 2 Asliye Ceza Mahkemesinde görülen 2014/379 Esas sayılı davanın açıldığının katılan vekilinin 10.05.2018 tarihli dilekçesi ve ekleri ile UYAP’ta yapılan kontrollerden anlaşıldığı, her iki dava arasında suçun sübutu ile iştirak hükümlerinin değerlendirilmesi ve eylemlerin nitelendirilmesi bakımından CMK'nın 8/1. maddesinde yer aldığı şekilde hukuki ve fiili bağlantı bulunması nedeniyle bahse konu davanın akıbetinin araştırılması ve mümkünse davaların birleştirilmesi, kesinleşmesi veya birleştirme olanağının ortadan kalkması durumunda ise, asılları veya onaylı örnekleri bu dosya arasına konularak delillerin birlikte takdir edilmesi sonrasında sonucuna göre sanıkların hukuki durumlarının tayin ve takdiri gerektiği gözetilmeden eksik araştırma ile yazılı şekilde hükümler kurulması,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 10/06/2020 tarihinde oy birliğiyle karar verildi.
