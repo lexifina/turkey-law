@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2018/5115 E. , 2020/3407 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3, 53. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ile mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, atılı suçu işlemediğine ve lehe hükümlerin uygulanmadığına, mahalli Cumhuriyet savcısının lehe hükümlerin uygulanmadığına ilişkin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+TCK'nın 179/3. maddesinde alkol ve uyuşturucu madde etkisiyle araç kullanma suç olarak düzenlenip aynı maddenin 2. fıkrasında ise yaptırımının belirlendiği gözetilmeksizin, olay günü yapılan tespitte 1.39 promil alkollü araç kullandığı anlaşılan sanık hakkında kurulan hükümde TCK'nın 179/2. maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı davranılması,
+Kanuna aykırı olup, sanık ile mahalli Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının temel cezanın belirlendiği ilk bendindeki "TCK'nın 179/3 maddesi" ibaresinden sonra gelmek üzere “yollamasıyla aynı Kanunun 179/2. maddesi” ibaresinin yazılması suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA; 10.06.2020 tarihinde oybirliğiyle karar verildi.
