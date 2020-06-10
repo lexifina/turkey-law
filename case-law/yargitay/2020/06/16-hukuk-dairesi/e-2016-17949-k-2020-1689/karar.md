@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2016/17949 E. , 2020/1689 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+KANUN YOLU: TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu,... Köyü çalışma alanında bulunan 101 ada 151 parsel sayılı 56.069,33 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle tarla vasfıyla ... adına tespit ve tescil edildikten sonra, 17.11.2008 tarihinde satış suretiyle davalı ... adına tapuda kayden intikal ettirilmiştir. Davacı ... Tüzel Kişiliği, çekişmeli taşınmazın mera olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın davalı adına olan tapu kaydının iptali ile, Hazine adına mera vasfıyla özel siciline tesciline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı vekilinin sair temyiz itirazları yerinde değildir. Ancak; HMK'nın 297. maddesi uyarınca hakim doğru, infazı kabil ve infaz sırasında tereddüt oluşturmayacak şekilde karar vermek zorundadır. Mahkemece, meraların tescile tabi olmadığı göz önüne alınmak suretiyle" çekişmeli taşınmazın 3402 sayılı Yasa'nın 16/B maddesi gereğince mera niteliği ile sınırlandırılıp özel siciline kaydına" şeklinde karar verilmesi gerekirken, Hazine adına tescil hükmü kurulması isabetsiz ise de; bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden, hükmün (A) bölümünün 1 numaralı bendinin 2 ve 3. satırlarında yer alan “Hazine adına mera vasfı ile özel siciline tesciline” ifadesinin hüküm yerinden çıkarılarak yerine “mera vasfıyla sınırlandırılarak özel siciline yazılmasına” sözlerinin eklenmesine ve hükmün DÜZELTİLMİŞ bu şekliyle ONANMASINA, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 10.06.2020 gününde oybirliğiyle karar verildi.
