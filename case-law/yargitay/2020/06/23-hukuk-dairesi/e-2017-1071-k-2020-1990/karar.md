@@ -1,0 +1,7 @@
+23. Hukuk Dairesi 2017/1071 E. , 2020/1990 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+-KARAR-
+Taraflar arasındaki dava sonucu mahkemece verilen hükmün Dairemizce bozulması üzerine mahkemece verilen direnme kararı Yargıtay Hukuk Genel Kurulu'nun 15/5/2015 gün 2015/23-754 Esas 2015/1373 Karar sayılı ilamı ile kısa kararın ve gerekçeli kararın hüküm kısmı usul ve yasaya uygun olmadığı kararın 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı H.U.M.K.'nun 429.maddesi gereğince bozulmasına karar verilmiş olup, mahkemece gerekçeli karar ve kısa karar arasındaki çelişki giderilerek verilen direnme kararına ilişkin dava dosyası 02.12.2016 tarihinde yürürlüğe giren 6763 sayılı Yasa'nın geçici 4/1. maddesi uyarınca Dairemize gönderilmiş olmakla dosyadaki kağıtlar okundu gereği görüşülüp, düşünüldü:
+Dairemizce verilen 06.06.2013 günlü ve 2013/1752 Esas 2013/3856 Karar sayılı bozma kararı usul ve yasaya uygun bulunmuş olup mahkemece verilen direnme kararının yerinde olmadığı anlaşıldığından temyiz incelemesinin yapılmak üzere dosyanın 6763 Sayılı Kanun'un 43. maddesi ile değişik 6100 Sayılı HMK’nın 373. maddesinin 5. fıkrası uyarınca yetkili ve görevli Yargıtay Hukuk Genel Kurulu'na gönderilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın Yargıtay Hukuk Genel Kuruluna GÖNDERİLMESİNE, 10.06.2020 tarihinde oy birliğiyle karar verildi.
