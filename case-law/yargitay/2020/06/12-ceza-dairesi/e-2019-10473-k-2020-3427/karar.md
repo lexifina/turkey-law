@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2019/10473 E. , 2020/3427 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 62, 53/1, 58/6. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Olay günü sanığın 2.32 promil alkollü olarak sevk ve idaresindeki motosikleti ile seyir halinde iken tanık Ali İhsan İnanıcı'nın aracıyla çarpışarak kazaya sebebiyet verdiği, sanığın tevil yollu ikrarda bulunduğu, alkolün etkisi altında, emniyetli bir şekilde araç sevk ve idare edemeyecek durumda olmasına rağmen araç kullanarak trafik güvenliğini kasten tehlikeye soktuğu anlaşılmakla, mahkemenin kabul ve takdirinde bir isabetsizlik görülmediğinden, tebliğnamede bozma içeren görüşe iştirak edilmemiştir.
+T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+5275 sayılı Kanunun 108/3. maddesi hükmü uyarınca ikinci kez tekerrür hükümlerinin uygulanması durumunda hükümlünün koşullu salıvermeden yararlanamayacağı göz önüne alınarak, trafik güvenliğini tehlikeye sokma suçundan kurulan hükümde sanığa ait tekerrüre esas alınan Isparta 1. Asliye Ceza Mahkemesinin 2011/615 E., 2011/586 K. sayılı ilamı ile verilen 2 yıl 1 ay hapis cezası ile mahkumiyetine ilişkin ilamında da TCK'nın 58. maddesinin uygulandığı anlaşılmakla, ikinci kez mükerrir olan sanık hakkında ikinci kez mükerrirlik hükümleri uygulanarak cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 10.06.2020 tarihinde oy birliğiyle karar verildi.
