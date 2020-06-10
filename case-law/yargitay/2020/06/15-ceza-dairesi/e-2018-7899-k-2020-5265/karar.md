@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2018/7899 E. , 2020/5265 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ :Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM :Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan, sanığın beraatine ilişkin hüküm, Katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan şirketin Finansal Kiralama Sözleşmesi yolu ile sanığın yetkilisi olduğu ... Parke Kereste San. Ve Tic. Ltd. Şti'ne 2 adet makine teslim ettikleri, suça konu makineleri teslim alan ... Parke Kereste San. ve Tic. Ltd. Şti'nin makinelerin teslim alındığı tarihteki yetkililerinin hakların ek takipsizlik kararı verilen ... ve...r olduğu, ... ve...r isimli şirket yetkililerinin şirketlerini yeğenleri olan sanık ...'a 18/10/2011 tarihinde sözleşme ile devrettikleri, aynı şekilde müşteki şirkete ait şikayete konu makinelerin sanık ...'ın şirketle birlikte devir aldığı, müşteki şirket tarafından şikayete konu mallara ilişkin toplam 16,310 TL’lik alacağın ödenmemesi üzerine sözleşmeyi feshetmek üzere 18/01/2012 tarihinde noter vasıtası ile ihtarname çekildiği, bu ihtarnameden sonra şirket yetkilisi olan sanık ...'ın yükümlülüklerini yerine getirmediği, bunun üzerine müşteki şirket tarafından Finansal Kiralama Sözleşmesinin feshedildiği, ancak sanığın sözleşmeye konu makineleri müşteki şirkete iade etmeyerek hizmet nedeni ile emniyeti suistimal suçunu işlediğinin iddia edildiği olayda, sanık savunması, katılan beyanı, tanık anlatımı ve tüm dosya kapsamından sanığın üzerine atılı suçun yasal unsurlarının oluşmadığı gerekçesine dayanan mahkemenin beraat hükmünde bir isabetsizlik görülmemiştir.
+Bozma üzerine yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 10/06/2020 tarihinde oybirliği ile karar verildi.
