@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/13843 E. , 2020/3342 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Trafik güvenliğini tehlikeye sokma
+Hüküm :CMK’nın 231/11. maddesi gereğince açıklanan TCK’nın 179/2-3, 62/1, 53. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, TCK'nın 179/3-2, 62. maddeleri gereğince 1 ay 20 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tabi tutulmasına dair Antalya 7. Sulh Ceza Mahkemesinin 15.12.2009 tarihli ve 2009/1 esas, 2009/7 karar sayılı kararının 25.12.2009 tarihinde kesinleşmesine müteakip sanığın denetim süresi içinde 21.06.2011 tarihinde TCK'nın 170/1-a. maddesinde tanımlanan genel güvenliğin kasten tehlikeye sokulması suçunu işlediği ve Antalya 4. Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 24.12.2014 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Antalya 24. Asliye Ceza Mahkemesinin 05.06.2015 tarihli ve 2015/223 Esas, 2015/1012 Karar sayılı kararını kapsayan dosya incelendi.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın hapis cezasının adli para cezasına çevrilmesi talebine ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 10.06.2020 tarihinde oybirliğiyle karar verildi.
