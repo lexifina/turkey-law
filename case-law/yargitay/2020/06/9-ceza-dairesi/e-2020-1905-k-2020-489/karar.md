@@ -1,0 +1,14 @@
+9. Ceza Dairesi 2020/1905 E. , 2020/489 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Görevi kötüye kullanmak
+Hüküm : Sanıklar ... ve ... hakkında CMK'nın 223/2-e madde ve fıkraları gereğince beraat,
+Sanık ... hakkında TCK'nın 257/1, 62, 50/1-a, 52/2-4 madde ve fıkraları gereğince adli para cezası
+
+Dosya incelenerek gereği düşünüldü:
+1-Sanıklar ... ve ... hakkında verilen beraat hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Sanıkların üzerine atılı görevi kötüye kullanma suçunun 5237 sayılı TCK'nın 257/1. maddesinde öngörülen cezasının üst sınırına göre aynı kanunun 66/1-e maddesine göre 8 yıllık asli dava zamanaşımı süresine tabi olduğu, zamanaşımını kesen son işlemler olan 25/04/2012 ve 29/05/2012 tarihli sorgular ile temyiz inceleme günü arasında dava zamanaşımı süresinin gerçekleştiği, zamanaşımını kesen başkaca bir sebebin de bulunmadığı anlaşıldığından hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca sanıklar hakkında açılan kamu davalarının zamanaşımı nedeniyle ayrı ayrı DÜŞMESİNE,
+2- Sanık ... hakkında görevi kötüye kullanma suçundan kurulan mahkumiyet hükmünün incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Yüklenen suçu TCK'nın 53/1-a maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği kabul edilen ve adli para cezası ile cezalandırılmasına karar verilen sanık hakkında aynı Kanunun 53/5. maddesi gereğince, ayrıca, hükümde belirtilen gün sayısının yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, katılan ... vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi de gözetilmek suretiyle CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak aynı Yasanın 322. maddesinin verdiği yetkiye dayanılarak bu hususların yeniden duruşma yapılmaksızın düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına mahkemenin sanık hakkındaki uygulama miktarına dair takdiri de gözetilerek "Sanığın yüklenen suçu 5237 sayılı TCK'nın 53/1-a maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği anlaşılmakla, aynı Yasanın 53/5. maddesi gereğince, ayrıca, cezasının infazından sonra işlemek üzere takdiren hükümde belirtilen gün sayısının yarısı olan 75 gün süre ile bu hak ve yetkileri kullanmaktan yasaklanmasına", ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 10.06.2020 tarihinde oy birliğiyle karar verildi.
