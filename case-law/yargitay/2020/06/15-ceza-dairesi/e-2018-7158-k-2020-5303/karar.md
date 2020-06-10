@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2018/7158 E. , 2020/5303 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanık hakkında; TCK’nın 157/1, 52/2, 50/1-a maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, katılan vekili ve sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Suç tarihinde tanık Astsubay ...'in sanık ile katılanı tanıştırdığı, sanığın yurtdışında kredi temin ettiğini ve bunun için projeler yaptığını bildirdiği, katılanın bu konuya ilgi duyarak sanık ile görüşmek suretiyle hayvancılık projesi yaparak kredi temin etme hususunda anlaştıkları, sanığın katılandan istediği belgeler ile birlikte Türkçe ve yabancı dilde hayvancılık projesi dökümanlarını hazırladığı, sanığın katılana 3.750.000 Euro miktarlı kredi çıkarma sözü vererek ileride katılandan alacağı komisyonlara karşılık para istediği, katılanın 28/12/2010 tarihinde 10.000 TL ve 12/11/2010 tarihinde 5.000 Euro parayı banka vasıtasıyla sanığın adına gönderdiği, sanığın katılandan paraları aldıktan sonra ortadan kaybolduğu ve bir daha ulaşılamadığı, sanığın kredi temin etme vaadiyle katılandan para almak suretiyle haksız menfaat temin ettiği, dosyanın uzlaştırma bürosuna gönderildiği, usulüne uygun uzlaşma teklifine rağmen tarafların uzlaşamadığı anlaşılmakla; sanığın eyleminin dolandırıcılık suçunu oluşturduğunu takdir eden mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafiisinin ve katılan vekilinin sair temyiz itirazlarının reddine, ancak;
+Sanığın, 5237 sayılı TCK'nın 43/1. maddesi kapsamında, aynı suç işleme kararıyla Kanun'un aynı hükmünü değişik zamanlarda birden fazla kez ihlal ederek haksız menfaat temin etmiş olması karşısında, sanık hakkında zincirleme suç hükümlerinin uygulanmayarak eksik ceza tayin edilmesi
+Kanuna aykırı olup, katılan vekili ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, hükmün BOZULMASINA, 10.06.2020 tarihinde oy birliğiyle karar verildi.
