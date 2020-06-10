@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "9. Hukuk Dairesi",
+  "chamber_as_listed": "9. Hukuk Dairesi",
+  "esas_no": "2020/964",
+  "karar_no": "2020/5218",
+  "decision_date": "2020-06-10",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=584596700",
+  "source_id": "584596700",
+  "source_sha256": "fd9a366dab15bcd8b5b9ac22c0af1400561ca3e44cec7f82ae0dc7ce7fff4ad1",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:584596700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
