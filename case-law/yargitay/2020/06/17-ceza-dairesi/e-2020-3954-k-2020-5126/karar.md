@@ -1,0 +1,14 @@
+17. Ceza Dairesi 2020/3954 E. , 2020/5126 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Muhafaza görevini kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında muhafaza görevini kötüye kullanma suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Sanığın 28.04.2011 ve 06.05.2011 tarihli iki ayrı haciz tutanağıyla teslim aldığı mallar üzerinde muhafaza görevini kötüye kullanmak suretiyle aynı mağdura yönelik birden fazla kez aynı suçu işlediğinden hakkında 5237 sayılı TCK’nun 43. maddesi gereği artırım yapılması gerektiğinin düşünülmemesi, aleyhe temyiz olmadığından bozma sebebi yapılmamış, sanığa her iki tutanakta da yedieminliğin cezai sorumluluğunun anlatıldığının anlaşılması karşısında, tebliğnamede bu yönde bozma isteyen görüşe iştirak edilmemiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığından diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-5237 sayılı TCK’nun 51. maddesi uyarınca mahkum olduğu kısa süreli hapis cezası ertelenen sanık hakkında, aynı Yasa'nın 53. maddesindeki hak yoksunluklarına karar verilmesi suretiyle, anılan Yasa'nın 53/4. maddesine aykırılık oluşacağının gözetilmemesi,
+2-Adli para cezalarının yerine getirilmemesi halinde 6545 sayılı Kanunla değişik 5275 sayılı Kanunun 106/3 maddesi uyarınca infaz aşamasında resen uygulama yapılabileceği nazara alındığında hüküm fıkrasında TCK'nın 52/4 maddesi gereğince ihtarat yapılması,
+3-Sanıkların sebep oldukları yargılama giderlerinden ayrı ayrı, suç ortağı ile birlikte ortak sebep oldukları yargılama giderlerinden ise kendi payları oranında sorumlu tutulması gerekirken eşit tahsiline karar verilmesi suretiyle 5271 sayılı CMK'nun 326/2. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye farklı sebeple uygun olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hükümden TCK'nun 53. maddesinin uygulanmasına ilişkin olan ve ödenmeyen hapis cezasının hapse çevrileceğine ilişkin bölümlerin çıkarılması, yine hüküm fıkrasından yargılama giderlerine ilişkin "Eşit şekilde alınarak'' cümlesinin çıkarılarak yerine, ''Sanıkların sebebiyet verdikleri yargılama giderleri oranında ayrı ayrı sorumlu tutulmalarına'' cümlesinin eklenmesi suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 10/06/2020 tarihinde oy birliğiyle karar verildi.
