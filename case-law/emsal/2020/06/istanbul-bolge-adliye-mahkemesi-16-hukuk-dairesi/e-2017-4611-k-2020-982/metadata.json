@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesi",
+  "esas_no": "2017/4611",
+  "karar_no": "2020/982",
+  "decision_date": "2020-06-10",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=580242800",
+  "source_id": "580242800",
+  "source_sha256": "026bd53f2a637d681e9fc726cb57fe6ad82bd61d65dd968abe3d52a584c284e3",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:580242800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
