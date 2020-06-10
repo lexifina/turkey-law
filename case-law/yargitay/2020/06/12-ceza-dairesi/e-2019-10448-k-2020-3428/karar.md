@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/10448 E. , 2020/3428 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK’nın 231/11. maddesi gereğince hükmün açıklanmasına; TCK'nın 179/3-2, 62, 50/3, 1-a maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, Türk Ceza Kanununun 179/2-3, 62, 50/3,1-a. maddeleri gereğince 500 TL adli para cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Reyhanlı (Kapatılan) Sulh Ceza Mahkemesinin 23.10.2012 tarihli ve 2012/174 esas, 2012/368 sayılı kararının 05.12.2012 tarihinde kesinleşmesini müteakip sanığın denetim süresi içerisinde 31.03.2014 tarihinde görevi kötüye kullanma suçunu işlediği ve Samandağ Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 27.02.2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Reyhanlı 3. Asliye Ceza Mahkemesinin 09.07.2015 tarihli ve 2015/177 esas, 2015/286 sayılı kararını kapsayan dosya incelendi.
+Olay günü saat 02:30 sıralarında, Antakya istikametinden Reyhanlı istikametine seyir halinde olan askeri araç ile çarpışan sanığın 203,8 mg/dl alkollü olduğunun tespit edildiği, sanığın eyleminin alkollü olduğu için başkalarının sağlığı, hayatı ve mal varlığının tehlikeye sokabilecek nitelikte olduğu anlaşılmakla,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın beraat etmesi gerektiğine ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 10.06.2020 tarihinde oy birliğiyle karar verildi.
