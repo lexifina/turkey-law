@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2020/1056 E. , 2020/5224 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Geceleyin konut dokunulmazlığının ihlali suçundan zamanışımı süresi içerisinde işlem yapılması mümkün görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığından diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+Lehe bozma sonrası yapılan yargılama giderlerinin sanığa yargılama gideri olarak yükletilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...’un temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi aracılığıyla CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak; hükümden yargılama giderine ilişkin kısım çıkartılarak yerine "Bozma kararı öncesi yapılan yargılama giderlerinin 5271 sayılı Ceza Muhakemesi Kanunu'nun 324/4 maddesinde atıfta bulunulan 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutar olan 20,00 TL'den az olduğunun belirtilmesi ve bozma kararı sonrası yapılan yargılama giderlerinin ise lehe bozma olması sebepleriyle, yapılan tüm yargılama giderlerinin Devlet Hazinesi üzerinde BIRAKILMASINA" cümlelerin eklenmesi suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 10/06/2020 tarihinde oy birliğiyle karar verildi.
