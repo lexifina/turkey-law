@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/6020 E. , 2020/3432 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/1, 62/1, 63, 50/1-a-4, 52, 52/4, 53/6, 63. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü saat 16:10 sıralarında sürücü sanık ...'ın sevk ve idaresindeki kamyoneti ile Uşak ili Merkez ilçesi Yeniköy köyü İkiztepe mevkiinde seyrettiği ve önünde bulunan sola meyilli çok hafif dönemeci içten almak için karşı şeride girdiği esnada karşı yönden gelmekte olan müteveffa sürücü ...'ın sevk ve idaresindeki motosiklete çarpması neticesinde motosiklet sürücüsü ...’ın olay yerinde vefat ettiği, arkasında bulunan eşi olan Saadet Kulaksız’ın ise, hayati tehlike teşkil edecek şekilde yaralandığı, fakat sanıktan şikayetçi olmadığı olay sebebi ile alınan bilirkişi raporlarında; sanık sürücünün idaresindeki araç ile gündüz vakti 3,5 genişliğindeki dar yolda yolun sağını takiben seyretmeyip sol şeridi ihlal eder vaziyette seyrini sürdürmüş, karşı istikametten sol şeridi takiben gelmekte olan müteveffa sürücü yönetimindeki motosikleti fark ettiğinde vasıtayı frenli bir vaziyette sağa yönlendirerek önlem almaya çalışmış ise de; karşı yönden gelen müteveffanın seyir durumunu bozarak önlem mahiyetine hatalı manevra yapması ile kazanın meydana gelmesinde asli kusurlu olduğu anlaşılmakla, mahkemenin kabul ve takdirinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin kusura ve ceza miktarına ilişkin temyiz itirazlarının reddiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak ONANMASINA; 10.06.2020 tarihinde oy birliğiyle karar verildi.
