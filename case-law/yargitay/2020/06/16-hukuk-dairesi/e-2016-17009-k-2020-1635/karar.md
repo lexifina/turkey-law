@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2016/17009 E. , 2020/1635 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+7201 sayılı Tebligat Kanunu’nun 10/1. maddesi gereğince tebligat, muhatabın bilinen en son adresinde yapılır. Aynı maddenin 2. fıkrasına göre ise, bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat bu adrese gerçekleştirilir. Dolayısıyla, muhataba önce bilinen en son adresi esas alınarak tebligat çıkartılması, bu tebligat yapılırken Tebligat Kanunu’nun 21/1. maddesi hükmünün göz önüne alınması, adres tebligata elverişli değilse ya da tebligat yapılamazsa o zaman adres kayıt sistemindeki adresine önce normal tebligat çıkartılması, tebliğ evrakının tebligat yapılamadan dönmesi durumunda aynı adrese, mernis adresi olduğuna ilişkin şerh de düşülmek suretiyle 21/2. madde uyarınca tebligat yapılması gerekir.
+Somut olayda; davalı ... ’a gerekçeli karar ile temyiz dilekçesi tebligatlarının, “Trafo Arkası, ...” adresine yetkili market sahibi/işyeri sahibi olduğu belirtilen ... imzasına yapılmış olup, davalıya yapılan tebligattaki adresin tebligata elverişli olmadığı anlaşılmaktadır. Buna göre yukarıda açıklanan ilke ve kurallara aykırı olarak ve Tebligat Kanunu’nun 10/2. maddesi hükmü de göz ardı edilmek suretiyle yapılan tebligat işleminin usulsüz olduğu açıktır. Bu nedenle, mahkemece adı geçen davalıya gerekçeli kararın 7201 sayılı Tebligat Kanunu ve Tebligat Kanunun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenilmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 10.06.2020 gününde oybirliğiyle karar verildi.
