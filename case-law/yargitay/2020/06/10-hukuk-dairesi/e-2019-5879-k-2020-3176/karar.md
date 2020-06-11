@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2019/5879 E. , 2020/3176 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+No : 2016/751-2019/317
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, bozmaya uyualarak ilâmında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyanın tetkikinde, davalılar ... İnş. San. Tic. Ltd. Şti. ve ... adlarına Avukat ... tarafından eksik temyiz karar harcı ve temyiz başvuru harcı yatırdığı anlaşılmaktadır. Kararı temyiz eden ve ortak avukatla temsil edilen davalılar arasında zorunlu dava arkadaşlığı bulunmadığından, kararı temyiz eden her bir davalı adına ayrı ayrı başvurma ve nispi temyiz harcının yatırılması gerekirken, tek bir başvurma ve nispi harç yatırılması suretiyle temyiz harcının eksik yatırıldığı anlaşılmaktadır.
+6100 sayılı Hukuk Muhakemesi Kanununun geçici 3. maddesi gereğince halen uygulanmakta olan, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 434. maddesi ile ilgili 25.01.1985 gün ve 5/1 sayılı İçtihadı Birleştirme Kararı hükmü gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin eksik ödenmiş veya hiç ödenmemiş olduğunun sonradan anlaşılmış bulunması halinde, karar veren Hakim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir.
+Davada ise, yukarıda sözü edilen yasa ve İçtihadı Birleştirme Kararı hükmüne aykırı olarak hükmü temyiz eden davalılar vekili tarafından temyiz dilekçesinin verildiği sırada ve yasal temyiz süresi içerisinde, her bir davalı adına ayrı ayrı nispi temyiz karar harcı ile başvuru harcı yatırılması gerekirken, 10.09.2019 tarihli muhtıra üzerine adı geçen davalılar vekili tarafından sadece tek temyize başvuru ve nispi harç toplamı 1.775,90 TL'nin yatırıldığı, bu haliyle davalılardan biri adına gerekli harç ve giderlerin tamamının ödenmediği, anlaşılmaktadır. Böyle olunca da;
+(a) Hukuk Usulü Muhakemeleri Kanununun anılan maddesinde öngörülen prosedür işletildikten,
+(b) Davalılardan, ... İnş. San. Tic. Ltd. Şti. ve ... adına eksik olan başvurma ve nispi temyiz harcının yatırılmaması halinde, temyiz harcının hangi davalı adına yatırıldığı tespit edildikten sonra,
+(c)Adına temyiz harcı yatırılmayan davalı yönünden temyiz dilekçesinin reddi yönüne gidilmesi ve ilgili ek kararın davalılar vekiline tebliğ edilerek temyiz süresi geçtikten, temyizin süresinde yapıldığı sonucuna varıldığı takdirde doğrudan iade edilmek üzere,
+Dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 11/06/2020 gününde oybirliğiyle karar verildi.
