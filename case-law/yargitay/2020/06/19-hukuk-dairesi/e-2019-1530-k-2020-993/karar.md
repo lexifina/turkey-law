@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2019/1530 E. , 2020/993 K.
+
+"İçtihat Metni"Asıl ve birleşen davada davacı .... Şti. vek. Av. ... ile asıl davada davalılar 1- ... A.Ş. vek. Av. ... 2- ... Tesisleri Turizm ve Seyahat İşl. İnş. Taah. San. Tic. Ltd. Şti. 3- ... Gıda Yaş Meyve Sebze İth. İhr. Turz. San. Tic. Ltd. Şti. vek. Av. ..., birleşen davada davalılar 1- ... Bank A.Ş. vek. Av. ... 2-... vek. Av. ..., asıl ve birleşen davada davalı 1- ... ve ... Mamulleri San. Tic. Ltd. Şti. vek. Av. ..., 2- ... Tel. ve ... San. A.Ş. vek. Av. ... aralarındaki görülen dava hakkında İzmir 2. Asliye Ticaret Mahkemesi'nden verilen 2013/228 esas ve 2016/239 karar sayılı ve 10.03.2016 tarihli hükmün onanmasına ilişkin Dairemizin 2018/329 esas ve 2018/6352 karar sayılı ve 05.12.2018 tarihli ilamına karşı asıl ve birleşen dosya davalılarından ... ,... San. A.Ş. vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği görüşülüp düşünüldü.
+
+- KARAR -
+
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanunu'nun 440.maddesinde sayılan hallerden hiçbirisine uymayan asıl ve birleşen dosya davalılardan ... Tel ve ... San. A.Ş. vekilinin karar düzeltme isteminin REDDİNE, 20,80 TL harç ve takdiren 450,00 TL para cezasının karar düzeltme isteyen asıl ve birleşen dosya davalısı ...,... San. A.Ş.'den alınarak Hazineye gelir kaydedilmesine, 11.06.2020 gününde oybirliğiyle karar verildi.
