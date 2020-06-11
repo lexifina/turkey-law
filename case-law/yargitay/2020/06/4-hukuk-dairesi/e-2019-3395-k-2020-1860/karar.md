@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2019/3395 E. , 2020/1860 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... ve diğerleri vekili Avukat ... tarafından, davalılar ... Yayıncılık ve İletişim Tic. AŞ ve ... aleyhine 13/01/2015 gününde verilen dilekçe ile basın yolu ile kişilik haklarına saldırıdan kaynaklanan manevi tazminat ve kararın yayınlanması istenmesi üzerine mahkemece yapılan yargılama sonunda; davacılardan ... yönünden davanın feragat nedeniyle reddine, diğer davacılar yönünden manevi tazminat talebinin kısmen kabulüne, kararın yayınlanması talebinin reddine dair verilen 24/09/2019 günlü kararın Yargıtayca incelenmesi davacılardan ..., ... ve ... vekili ile davalılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara ve mahkemece uyulan bozma gereğince karar verilmiş olmasına göre tarafların yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 54,40 TL'sinin temyiz eden davacılara, 1.536,98 TL'sinin de davalılara yükletilmesine, peşin alınan harcların bundan mahsubuna 11/06/2020 gününde oy birliğiyle karar verildi.
