@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2018/2185 E. , 2020/5431 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık (değişen suç vasfına göre nitelikli dolandırıcılığa teşebbüs)
+HÜKÜM : TCK’nın 158/1-f-son, 35/1-2, 62, 52/2, 58 ve 53. maddeleri uyarınca mahkumiyet
+
+Nitelikli dolandırıcılığa teşebbüs suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın internet üzerinden satılık cep telefonu ilanı vermesi üzerine, ilanı gören şikayetçinin sanık ile irtibata geçerek iki adet cep telefonu sipariş ettiği, sanığın cep telefonlarını göndereceği konusunda şikayetçi ile anlaştığı, akabinde şikayetçi tarafından sanığın adına kayıtlı posta çeki hesabına 300 TL tutarındaki telefon bedeli yatırılmasına rağmen, sanığın, cep telefonları yerine iki adet hoparlör göndererek haksız yarar sağladığı, bu suretle nitelikli dolandırıcılık suçunu işlediğinin iddia edildiği olayda; sanık savunması, şikayetçi beyanı, ilgili PTT Müdürlüğünden gelen cevabi yazılar ve ekleri, hoparlörlere ilişkin irsaliyeli fatura ve tüm dosya kapsamına göre; atılı suçun sanık tarafından işlendiği sabit olmakla, bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Suça konu telefon bedelinin şikayetçi tarafından sanığın adına kayıtlı posta çeki hesabına yatırılması neticesinde sanığın haksız menfaati temin etmesinden sonra, bu hesaba bloke konulması karşısında, sanığın eyleminin teşebbüs aşamasında kalmayıp atılı suçun tamamlandığı dikkate alınarak, sanık hakkında tamamlanmış suç hükümlerine göre ceza tayin edilmesi gerekirken, TKC’nın 35. maddesinin uygulanması suretiyle eksik ceza tayini, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın herhangi bir gerekçeye dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 11/06/2020 tarihinde oybirliğiyle karar verildi.
