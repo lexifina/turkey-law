@@ -1,0 +1,15 @@
+16. Ceza Dairesi 2019/9289 E. , 2020/2658 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme, Patlayıcı madde bulundurma, Kamu malına zarar verme
+Hüküm : Sanıklar hakkında ayrı ayrı:
+TCK’nın 314/3 ve 220/6. maddeleri delaletiyle TCK'nın 314/2, 220/6, 62/1, 53/1, 58/9, 63. maddeleri ve 3713 sayılı
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+1-Sanıklar hakkında Bölge Adliye Mahkemesince kesin olarak verilen kamu malına zarar verme suçundan kurulan hükümler 24.10.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 13. maddesi ile 3713 sayılı Kanunun 7. maddesinin ikinci fıkrasına eklenen düzenleme kapsamında olmadığından sanıklar müdafilerinin temyiz isteminin REDDİNE,
+2-Sanıklar hakkında silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme ve patlayıcı madde bulundurma suçlarından kurulan hükümlerin incelenmesinde;
+Sanıklar hakkında Bölge Adliye Mahkemesince kesin olarak verilen silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme suçundan kurulan hükümlerin 24.10.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 29. maddesi ile 5271 sayılı CMK'nın 286. maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine anılan Kanuna eklenen geçici 5. maddenin 1/f bendinde belirtilen süre içinde temyiz edildiği belirlenerek yapılan incelemede işin esasına geçildi,
+Sanık ... müdafıinin duruşmalı inceleme talebinin yasal şartları oluşmadığından CMK'nın 299. maddesi gereğince REDDİNE,
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler, tanık beyanları, görüntü kayıtları ve gerekçe içeriğine göre yapılan incelemede;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, eylemlerdeki çeşitlilik ve yoğunluk itibariyle yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanıklar müdafiilerinin temyiz dilekçelerinde ileri sürdükleri nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükümlerin ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın İzmir 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11.06.2020 tarihinde oybirliğiyle karar verildi.
