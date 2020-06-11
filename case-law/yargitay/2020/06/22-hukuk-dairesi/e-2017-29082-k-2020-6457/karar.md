@@ -1,0 +1,30 @@
+(Kapatılan)22. Hukuk Dairesi 2017/29082 E. , 2020/6457 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalılar vekillerince istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı İsteminin Özeti:
+Davacı vekili, iş sözleşmesine haklı bir sebep bulunmaksızın işveren tarafından son verildiğini öne sürerek kıdem ve ihbar tazminatlarının davalılardan tahsilini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalılar vekilleri, ayrı ayrı davanın reddine karar verilmesini istemişlerdir.
+Mahkeme Kararının Özeti:
+Mahkemece, yapılan yargılama sonucunda toplanan delillere ... ve bilirkişi raporu doğrultusunda yazılı gerekçe ile davanın kabulüne karar verilmiştir.
+Temyiz:
+Kararı davalılar vekilleri temyiz etmiştir.
+Gerekçe:
+I- Davalılardan ... Sosyal. Hiz. ve Özel Sağ. Hiz. ... Tic. Ltd. Şti.’nin Temyizi Yönünden;
+6100 Sayılı HMK'nun geçici 3.madde 1.fıkrasına ...; “Bölge Adliye Mahkemelerinin, 26/9/2004 tarihli ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2 nci maddesi uyarınca Resmi Gazete'de ilan edilecek göreve başlama tarihine kadar, 1086 sayılı Kanunun temyize ilişkin yürürlükteki hükümlerinin uygulanmasına devam olunur.” 2.fıkrasına ...; Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce aleyhine temyiz yoluna başvurulmuş olan kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanunun 26/09/2004 tarihli ve 5236 sayılı Kanunla değişiklikten önceki 427 ilâ 454'üncü madde hükümlerinin uygulanmasına devam olunur.
+5521 sayılı İş Mahkemeleri Kanunu'nun 5.maddesine ... iş mahkemesinden verilen kararlar tefhim ve tebliğ tarihinden itibaren 8 gün içinde temyiz olunabilir. Bu süre içinde temyiz dilekçesinin hakime havale edildikten sonra temyiz defterine kaydının yaptırılması ve harcının yatırılması gerekir. Temyiz süresi içinde temyiz dilekçesi ve temyiz defterine kaydedilmiş, ancak harç yatırılmamış ise, harç vetemyiz giderlerinin yatırılması için ilgili tarafa HUMK'nun 434/3.maddesi gereği 7 günlük kesin süre verilmesi gerekir. 8 günlük süre içinde temyiz edilmeyen (HUMK'nun 432/4), temyiz defterine kaydı yapılmayan (HUMK'nun 434/3) kararlar kesinleşmiş olur.
+Öte yandan İş Mahkemesinden verilen kararların katılma yoluyla temyizine ilişkin 5521 sayılı Yasada bir hükümde bulunmadığı gibi süre tefhimle başladığından gerekçeli kararın ayrıca sonradan tebliğ edilmiş olması tefhimle işleyen sürenin hukuksal sonuçlarını doğurmasına engel değildir. HMK'nun 103/1-4 maddesi gereğince hizmet akdi veya iş sözleşmesi sebebiyle işçilerin açtıkları davalar adli tatilde görülecek işlerden olduğundan adli ara vermede geçen günler süreye dahildir.
+Somut olayda karar davalı şirkete 30.06.2016 tarihinde usulüne uygun olarak tebliğ edilmiştir. Davalının temyiz talebinin 8 günlük temyiz süresinin son günü olan 08.07.2016 tarihi geçtikten sonra 11.07.2016 tarihinde yapıldığı anlaşıldığından, davalı bu şirketin süresinde olmayan temyiz isteminin REDDİNE,
+II- Diğer Davalıların Temyizine Gelince,
+1- Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ... davalı bakanlığın tüm davalı ... Hizmet Taahhüt Gıda Turizm Nak. ve İnş. Ltd. Şti.’nin aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddine karar vermek gerekmiştir.
+2- Taraflar arasındaki temel uyuşmazlık, değişen alt işverenler arasındaki hukukî ilişkinin tespiti ve bunun kıdem tazminatına etkisi konusunda toplanmaktadır.
+İşyeri devrinin esasları ve sonuçları 4857 sayılı İş Kanununun 6 ncı maddesinde düzenlenmiştir. Sözü edilen hükümde, işyerinin veya bir bölümünün devrinde devir tarihinde mevcut olan iş sözleşmelerinin bütün hak ve borçlarıyla devralan işverene geçeceği öngörülmüştür. Devir tarihinden önce doğmuş ve devir tarihinde ödenmesi gereken borçlar açısından, devreden işverenle devralan işverenin birlikte sorumlu oldukları aynı yasanın üçüncü fıkrasında belirtilmiş, devreden işverenin sorumluluğunun devir tarihinden itibaren iki yıl süreyle sınırlı olduğu hükme bağlanmıştır.
+Değinilen Yasanın 120 nci maddesi hükmüne ..., 1475 sayılı Yasanın 14 üncü maddesi halen yürürlükte olduğundan, işyeri devirlerinde kıdem tazminatına hak kazanma ve hesap yöntemi bakımından belirtilen madde hükmü uygulanmalıdır. Anılan maddeye ..., işyerlerinin devir veya intikali yahut herhangi bir suretle bir işverenden başka bir işverene geçmesi veya başka bir yere nakli halinde, işçinin kıdemi işyeri veya işyerlerindeki hizmet akitleri sürelerinin toplamı üzerinden hesaplanmalıdır. Bununla birlikte, işyerini devreden işverenlerin bu sorumlulukları, işçiyi çalıştırdıkları sürelerle ve devir esnasındaki işçinin aldığı ücret seviyesiyle sınırlıdır.
+İşyeri devri halinde kıdem tazminatı bakımından devreden işveren kendi dönemi ve devir tarihindeki son ücreti ile sınırlı olmak üzere sorumludur. 1475 sayılı Yasanın 14 üncü maddesinin ikinci fıkrasında, devreden işverenin sorumluluğu bakımından bir süre öngörülmediğinden, 4857 sayılı Yasanın 6 ncı maddesinde sözü edilen devreden işveren için öngörülen iki yıllık süre sınırlaması, kıdem tazminatı bakımından söz konusu olmaz. O halde kıdem tazminatı işyeri devri öncesi ve sonrasında geçen sürenin tamamı için hesaplanmalı, ancak devreden işveren veya işverenler bakımından kendi dönemleri ve devir tarihindeki ücret ile sınırlı sorumluluk belirlenmelidir.
+Somut uyuşmazlıkta; son alt işveren olmayan davalı ... ...Ltd. şirketi’nin kendi dönemi ve işyeri devri nedeniyle sorumlu olduğu kendinden önceki dönem ile sınırlı olarak kıdem tazminatından sorumlu tutulması gerekirken kendinden sonraki dönemi de kapsar şekilde tüm kıdem tazminatı miktarından sorumlu tutulması hatalı olup bozmayı gerektirmiştir.
+Sonuç:
+Temyiz olunan kararın yukarıda yazılı sebeplerden BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgililere iadesine, 11.06.2020 gününde oybirliği ile karar verildi.
