@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2020/2427 E. , 2020/6454 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+1) Güncel adli sicil kaydına göre tekerrüre esas başkaca mahkumiyeti bulunmayan sanık hakkında, tekerrüre esas alınan Bursa (Kapatılan) 2. Sulh Ceza Mahkemesine ait, 2008/1044 Esas ve 2009/110 Karar sayılı ilamına konu suçun, 5237 sayılı TCK'nin 106/1-1. cümlesi kapsamında düzenlenen “Tehdit” suçuna ilişkin olduğu, 02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle değişik 5271 sayılı CMK'nin 253. maddesi gereğince uzlaşma hükümlerinin yeniden düzenlenmesiyle bahse konu suçun uzlaşma kapsamına alındığı anlaşılmakla, TCK'nin 2. ve 7. maddeleri de gözetilerek, sanığın adli sicil kaydında bulunan ve tekerrüre esas alınan hükümde uzlaştırma işlemi uygulanıp uygulanmadığı araştırılarak sonucuna göre 5237 sayılı TCK'nin 58/3. maddesi uyarınca zorunlu olarak TCK'nin 86/2. maddesindeki seçimlik cezalardan hapis cezasına hükmolunması gerekip gerekmediğinin ve TCK'nin 58. maddesinde düzenlenen tekerrür hükümlerinin uygulanıp uygulanmayacağının değerlendirilmesi lüzumu,
+Kabule göre de;
+2) 5275 sayılı Ceza ve Güvenlik ve Tedbirlerinin İnfazı Hakkında Kanun'un 108. maddesinin 4, 5 ve 6. fıkralarına göre, denetim süresini belirleme ve gerektiğinde uzatma görevinin, hükmü veren mahkemeye değil, hükümlünün infaz aşamasındaki davranışlarını da değerlendirerek koşullu salıverme ile ilgili kararı verecek olan mahkemeye ait olduğu gözetilerek, mükerrir sanık hakkında 5237 sayılı TCK’nin 58/7. maddesi gereğince mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi ile yetinilmesi gerekirken, ayrıca “5275 sayılı Kanun'un 108/4. maddesi gereğince cezanın infazının tamamlanmasından sonra başlamak üzere "1 yıl" denetim süresi belirlenmesine” karar verilmesi,
+3) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle, hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafii ve katılan vekilinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle, 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 11.06.2020 gününde oy birliğiyle karar verildi.
