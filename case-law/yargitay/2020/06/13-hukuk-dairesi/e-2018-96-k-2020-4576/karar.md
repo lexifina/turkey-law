@@ -1,0 +1,5 @@
+13. Hukuk Dairesi 2018/96 E. , 2020/4576 K.
+
+"İçtihat Metni"... Hizmetleri ve Sistemleri Ltd. Şti. vekili avukat ... ile ... Genel Müdürlüğü vekili avukat ... aralarındaki dava hakkında ... 12. Asliye Ticaret Mahkemesinden verilen 10/12/2015 tarih ve 2014/471-2015/1005 sayılı hükmün Dairemizin 27/09/2017 tarih ve 2016/19436-2017/8671 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde taraflar avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+KARAR
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan her iki tarafın karar düzeltme isteğinin REDDİNE ve aynı kanunun 442. maddesi hükmünce 465,00 (dörtyüzaltmışbeş) TL para cezasının taraflara ayrı ayrı yükletilmesi ile aşağıda dökümü yazılı 47,90 TL. kalan harcın karar düzeltme isteyen davacıya, 47,90 TL. kalan harcın karar düzeltme isteyen davalıya yükletilmesine, 11/06/2020 gününde oybirliğiyle karar verildi.
