@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/24384 E. , 2020/5555 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ :Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜM :TCK'nun 158/1-f, 52/2-4, 53. maddeleri uyarınca mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın katılan...'in ....com isimli mail adresinin şifresi kırarak ele geçirdiği , bu mail adresi üzerinden katılan ...'in arkadaşı olan diğer katılan ...'e mesaj gönderilerek İş Bankas... Şubesi hesabından işlem yapıp yapamayacağını sorulduğu, katılan ...’in kabul edip hesap bilgilerini vermesi üzerine bu hesaptan sanık kendi hesabına 480 TL gönderdiği, bu suretle sanığın üzerine atılı suçu işlediğinin iddia edildiği somut olayda; sanık savunması, katılanları beyanı ve tüm dosya kapsamına göre sanığın üzerine atılı suçu işlediğinin sabit olduğu gerekçesine dayanan mahkemenin kabulünde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında 5237 sayılı TCK'nın 158/1-f-son maddesi uygulanırken hapis cezası alt sınırdan tayin olunduğu halde, aynı gerekçe ile para cezasının alt sınırı suçtan elde edilen menfaatin iki katından az olamayacağı, bu şekilde alt sınırın haksız menfaatin iki katı olacak şekilde belirlenmesi gerektiği gözetilmeden adli para cezasına esas alınan birim gün sayısında alt sınırdan uzaklaşılmak suretiyle fazla ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından sırasıyla “100 gün”, "2.000 TL" adli para cezası terimlerinin tamamen çıkartılarak yerine sırasıyla “ 48 gün”, "960 TL"adli para cezası ibarelerinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 11/06/2020 tarihinde oybirliğiyle karar verildi.
