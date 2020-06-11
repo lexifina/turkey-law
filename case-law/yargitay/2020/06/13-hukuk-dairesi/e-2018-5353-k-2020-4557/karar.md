@@ -1,0 +1,5 @@
+13. Hukuk Dairesi 2018/5353 E. , 2020/4557 K.
+
+"İçtihat Metni"1-..., 2-..., 3-..., 4-..., 5-..., 6-... vekili avukat ... ... ile 1-... vasi: ..., 2-Özel ... ... Tesisleri ve Eğitim Müesseseleri A.Ş vekili avukat ... , 3-... vekili avukat ... aralarındaki dava hakkında İzmir 2. Asliye Hukuk Mahkemesinden verilen 18/12/2014 tarih ve 2010/620-2014/509 sayılı hükmün Dairemizin 21/02/2018 tarih ve 2015/17149-2018/2215 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde davacılar avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+K A R A R
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve aynı kanunun 442. maddesi hükmünce 465,00 (dörtyüzaltmışbeş) TL para cezası ile aşağıda dökümü yazılı 38,50 TL. kalan harcın karar düzeltme isteyen davacılara yükletilmesine, 11/06/2020 gününde oybirliğiyle karar verildi.
