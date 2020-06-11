@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/14818 E. , 2020/5530 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Sanığın TCK'nın 158/1-k, 35, 62/1, 50/1-a, 52/1-2-4. maddeleri uyarınca mahkumiyetine
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Temyiz dışı sanık ...'ın,... plakalı çekici ile ...plakalı römorku......Karayolu üzerinde bulunan ...n Dinlenme Tesislerine geçici süre ile park ederek ...İline gittiğini, 21/08/2010 günü saat 23:30 sıralarında tekrar aracını almak üzere ...n Dinlenme Tesislerine geldiğinde, aracını park halinde bıraktığı yerde bulamadığını ve aracının çalındığını ifade ederek, olayı adli kolluk birimlerine bildirmesi üzerine, olay ile ilgili Cumhuriyet Başsavcılığınca adli soruşturma başlatıldığı, ancak hırsızlık şeklinde bildirilen bu olayla ilgili araştırmanın derinleştirilmesi sonucunda; sanıkların kendi aralarında önceden kararlaştırdıkları bir kurgu gereği kamyonun çalındığı izlenimi verilmek suretiyle, kamyonun sigorta bedelini Groupama sigorta şirketinden almaya çalışmaları biçiminde gerçekleştiği ve bu şekilde sanığın üzerine atılı sigorta bedelini almak maksadıyla dolandırıcılık suçuna teşebbüs ettiği iddia olunan somut olayda; sanık savunması, temyiz dışı sanıkların savunmaları ve tüm dosya kapsamına göre, sanığın üzerine atılı eylemin sabit olduğu gerekçesine dayanan mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın suçun sübutuna ilişkin ve yerinde görülmeyen sair temyiz itirazlarının reddiyle hükmün ONANMASINA, 11.06.2020 tarihinde oy birliğiyle karar verildi.
