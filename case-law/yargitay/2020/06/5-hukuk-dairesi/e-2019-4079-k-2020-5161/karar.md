@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2019/4079 E. , 2020/5161 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+2-... vd.
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davacı idare ile bir kısım davalılar vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 6. Hukuk Dairesince istinaf isteminin bir kısım davalılar vekili yönünden esastan reddine, davacı idare yönünden ise kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca düzeltilerek esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak terkini istemine ilişkindir.
+İlk derece mahkemesinin davanın kabulüne ilişkin karara karşı, davacı idare ile bir kısım davalılar vekili tarafından yapılan istinaf başvurusunun Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesince bir kısım davalılar vekili yönünden 353-1-b-1 uyarınca esastan reddine davacı idare vekili yönünden kabulü ile dava konusu taşınmazın belirlenen metrekare bedeline %550 yerine %450 oranında objektif değer artışı uygulanması gerektiğinden bahisle yeniden hesap yapılarak HMK'nun 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında verilen hüküm, davacı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arazi niteliğindeki Rize ili Merkez İlçesi, Zincirliköprü mahallesi 141 ada 4 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-f maddesi uyarınca gelir metodu esas alınarak değer biçilmesine ve tespit edilen bedelin hükmün kesinleşmesi beklenmeden davalılara ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+6100 sayılı HMK'nun 353/1-b-2 nolu bendinde "Yargılamada eksiklik bulunmamakla beraber, kanunun olaya uygulanmasında hata edilip de yeniden yargılama yapılmasına ihtiyaç duyulmadığı takdirde veya kararın gerekçesinde hata edilmiş ise düzelterek yeniden esas hakkında duruşma yapılmadan karar verileceği düzenlenmiştir.
+Bu itibarla; Bölge Adliye Mahkemesince ilk derece mahkemesinden verilen kararın dava konusu taşınmazın belirlenen metrekare bedeline %550 yerine %450 objektif değer artışı uygulanması gerektiğinden bahisle yeniden hesaplama yapılarak yapılan düzeltmenin yeniden esas hakkında hüküm kurulmak suretiyle yapılması gerektiği gözetilmeden, yazılı şekilde ilk derece mahkemesi kararına şerh verilmesi ile yetinilmesi,
+Doğru görülmemiştir.
+Davacı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenle HMK'nun 371. maddesi uyarınca BOZULMASINA, 11/06/2020 gününde oybirliğiyle karar verildi.
