@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/30420 E. , 2020/5447 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık (değişen suç vasfına göre nitelikli dolandırıcılığa teşebbüs)
+HÜKÜM : TCK’nın 158/1-f, 35, 62, 52/2, 58, 63 ve 53. maddeleri uyarınca mahkumiyet
+
+Nitelikli dolandırıcılığa teşebbüs suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında davaya katılmasına karar verilen ... katılan yerine, müşteki olarak gösterilmiş ise de, bu hususun mahallinde düzeltilmesi mümkün görülmüştür.
+Sanığın internet üzerinden fiyatını 200 TL olarak belirlediği satılık cep telefonu ilanı vermesi üzerine, ilanı gören katılanın sanık ile irtibata geçerek cep telefonu sipariş ettiği, sanığın cep telefonu göndereceği konusunda katılan ile anlaştığı, akabinde katılan tarafından sanığın adına kayıtlı posta çeki hesabına 200 TL tutarındaki telefon bedeli yatırılmasına rağmen, sanığın cep telefonu yerine kol saati göndererek haksız yarar sağladığı, bu suretle nitelikli dolandırıcılık suçunu işlediğinin iddia edildiği olayda; sanığın tevil yollu ikrar içeren savunması, katılan beyanı, ilgili PTT Müdürlüğünden gelen cevabi yazılar ve ekleri ile tüm dosya kapsamına göre; atılı suçun sanık tarafından işlendiği sabit olmakla, bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Suça konu telefon bedelinin katılan tarafından sanığın adına kayıtlı posta çeki hesabına yatırılması neticesinde sanığın haksız menfaati temin etmesinden sonra, savcılık yazısına istinaden bu hesaba bloke konulması karşısında, sanığın eyleminin teşebbüs aşamasında kalmayıp atılı suçun tamamlandığı dikkate alınarak, sanık hakkında tamamlanmış suç hükümlerine göre ceza tayin edilmesi gerekirken, TKC’nın 35.maddesinin uygulanması suretiyle eksik ceza tayini, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın menfaat sağlamadığına, verilen cezanın ertelenmesine ve hükmün açıklanmasının geri bırakılmasına ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 11/06/2020 tarihinde oybirliğiyle karar verildi.
