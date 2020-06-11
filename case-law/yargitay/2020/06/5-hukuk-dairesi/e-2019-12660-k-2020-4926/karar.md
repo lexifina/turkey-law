@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2019/12660 E. , 2020/4926 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Mahkemece bozma ilamına uyulmuş ise de; bozma gerekleri yerine getirilmemiştir. Şöyle ki;
+Dairemiz bozma ilamında; "Arsa Ofisi tarafından 1979 tarihinde Bakanlık oluru ile kamulaştırma işlemine başlandığı, adres araştırılmaları usulüne uygun şekilde yapılmadan kamulaştırma işlemi gazetede ilan edildiğinden ilanen tebliğatın geçersiz olduğu bu itibarla kamulaştırması kesinleşmediği anlaşılmakla işin esasına girilmesinden" bahsedildiği ve 2942 sayılı Kamulaştırma Kanununun 25. maddesinde '' hakların kullanılması ve borçların yerine getirilmesi bakımından kamulaştırma işlemi mal sahibi açısından usulüne uygun tebligatla başlar. ''hükmü yer aldığı halde işin esasına girilerek karar verilmesi gerekirken bozma ilamı öncesinde dosya kapsamında olan, dairemiz denetiminden geçen ve kamulaştırma tebligatı niteliğinde olmayan belgeler esas alınarak yazılı gerekçe ile davanın reddine dair hüküm kurulması,
+Doğru olmadığı gibi,
+2-21.12.2019 tarihinde kabul edilerek 24.12.2019 gün 30988 sayılı Resmi Gazete'de yayımlanan 7201 sayılı Kanunun 5. maddesi ile 2942 sayılı Yasaya eklenen Ek Madde: 2 uyarınca; "29/4/1969 tarihli ve 1164 sayılı Arsa Üretimi ve Değerlendirilmesi Hakkında Kanun kapsamında 8/12/2004 tarihinden önce yapılmış olan kamulaştırma ve avans karşılığı kamulaştırma iş ve işlemlerine ilişkin davalar, ... aleyhine açılır. Avans karşılığı kamulaştırmalarda rücu davalarını Bakanlık açar, takip eder ve sonuçlandırır. Bakanlık bu davalarda davalı ve davacı olabilir. "Yine aynı Kanunun 7. maddesi ile 2942 sayılı Kamulaştırma Kanununa eklenen Ek Madde: 15 uyarınca; "1164 sayılı Kanun kapsamında 08/12/2004 tarihinden önce yapılmış olan kamulaştırma ve avans karşılığı kamulaştırma iş ve işlemlerine ilişkin olarak ... leh ve aleyhine yargı mercilerine açılmış veya husumet yöneltilmiş devam eden davalar ile icra takipleri, ek 2'nci madde hükmü uygulanarak sonuçlandırılır.''
+Dava konusu taşınmaza fiilen hangi tarihte (ay, gün ve yıl olarak) el atıldığının sorularak, el atma tarihine ilişkin tüm belgelerin getirtildikten sonra yukarda zikredilen yasa hükümlerine göre işlem yapılması gerektiğinden,
+Davacı vekilinin temyiz itirazları yerinde görüldüğünden hükmün açıklanan nedenlerle BOZULMASINA, davacıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 11/06/2020 gününde oybirliğiyle karar verildi.
