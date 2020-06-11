@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+8. HUKUK DAİRESİ
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F MAHKEMESİ K A R A R I
+DOSYA NO: 2020/839
+KARAR NO : 2020/559
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL ANADOLU 10. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 11/02/2020
+NUMARASI : 2020/460 E. - 2020/51 K.
+DAVANIN KONUSU: Hakem Kararının Tebliğe Çıkarılması / Saklanması
+İSTİNAF KARAR TARİHİ: 11/06/2020
+Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına karşı, istinaf yasa yoluna başvurulması üzerine yapılan inceleme sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ:Dava, trafik kazasından kaynaklı maddi tazminat talebine ilişkin bulunmaktadır. Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince verilen karara yönelik olarak; davalı ....A. Ş. vekili tarafından istinaf isteminde bulunulmuştur. Davacılar vekili, 17/03/2020 günlü dilekçe ile, istinaf incelemesi için Dairemize gönderilen dosyanın konusunu oluşturan davadan feragat ettikleri bildirilmiş ve vekilin vekaletnamesinde de davadan feragat yetkisi bulunduğu anlaşılmıştır.Feragat; karşı tarafın muvafakatına bağlı olmadığı gibi (HMK 309/2), kesin hüküm gibi hukuki sonuç doğurur (HMK. 311). Ayrıca feragat beyanında bulunan taraf davada aleyhine hüküm verilmiş gibi yargılama giderlerine de mahkum edilir (HMK 312/1).Ne var ki; davalı ... şirketi vekili tarafından verilen dilekçe ile, davacı tarafın davadan feragat etmesi nedeniyle yargılama gideri ve vekalet ücreti talep etmediklerini açıklanmıştır.Davacının tahkim komisyonu kararından sonra ve fakat istinaf aşamasında davadan feragat ettiği, davalınında da feragat nedeniyle davanın reddi halinde yargılama giderleri ve vekalet ücreti talep etmediği anlaşılmış olmakla, HMK.m.353/1-b/2 hükmü uyarınca Sigorta Tahkim Komisyonu kararının kaldırılarak HMK'nun 307.maddesi uyarınca; davanın feragat nedeniyle reddine karar verilmesi gerekmiştir.
+HÜKÜM: Gerekçe uyarınca;1-Davacı vekilinin 17/03/2020 tarihli dilekçesi ile davadan feragat etmesi nedeniyle; Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti'nin 14/01/2020 tarih, 2019/İ.18171- 2020/İHK-1042 sayılı kararının KALDIRILMASINA,2-Davalı .... A.Ş. vekilinin istinaf isteğinin esas yönünden incelenmemesi nedeniyle, istinaf kanun yoluna başvurması sırasında peşin olarak yatırdığı istinaf karar ve ilam harcı ile, istinaf başvuru harcının talep halinde kendisine İADESİNE, 3-Davalı vekilinin istinaf esnasında yaptığı yargılama giderlerinin takdiren üzerinde bırakılmasına, 4-İncelemenin dosya üzerinden yapılmış olması nedeniyle avukatlık ücreti takdirine yer olmadığına, 5-Başvuranlar vekili tarafından açılan davadan istinaf aşamasında feragat edildiği anlaşıldığından, davacı vekili tarafından davalı .... aleyhine açılan davanın HMK'nın 307.maddesi gereğince feragat nedeniyle REDDİNE,5/1-Başvuru sahibi davacılar ve davalı ... şirketi tarafından tahkim yargılaması sırasında yapılan giderlerin beyanları doğrultusunda üzerlerinde bırakılmasına,5/2-Davalı ... A.Ş. yargılama sırasında vekille temsil edilmekte ise de; vekili tarafından vekalet ücreti istemedikleri bildirildiğinden adı geçen davalı yararına vekalet ücreti takdirine YER OLMADIĞINA,5/3-Yatırılan gider avansından kullanılmayan kısmın karar kesinleştiğinde ilgilisine iadesine,HMK. m. 353/1-b/2 hükmü uyarınca, dosya üzerinde yapılan inceleme sonucunda ve HMK. m. 361. gereğince, tebliğden itibaren 2 hafta içinde Yargıtay nezdinde temyiz yasa yolu açık olmak üzere, oy birliğiyle karar verildi. 11/06/2020
