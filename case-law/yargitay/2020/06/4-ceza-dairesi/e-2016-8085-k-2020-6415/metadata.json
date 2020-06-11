@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "4. Ceza Dairesi",
+  "chamber_as_listed": "4. Ceza Dairesi",
+  "esas_no": "2016/8085",
+  "karar_no": "2020/6415",
+  "decision_date": "2020-06-11",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=599340700",
+  "source_id": "599340700",
+  "source_sha256": "5ec28708a4671f85ed780ad2321fd12b4b21c22060b1f5b85c8e82c8cd5c4c01",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:599340700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
