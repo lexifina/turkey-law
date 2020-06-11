@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2018/7813 E. , 2020/5548 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 5237 sayılı TCK'nın 157/1, 52, 53 ve 58 maddeleri uyarınca mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın katılan firmanın distiribitörü olduğu spor ayakkabılarının sahte olarak satıldığı yerler ile ilgili katılan firmaya bilgi vereceğini söyleyerek katılan vekili ile anlaştığı, sanığa toplam 2620 TL ödenmesine rağmen sanığın her hangi bir bilgi vermeyip ortadan kaybolduğu, bu suretle üzerine atılı suçu işlediğinin iddia edildiği somut olayda; sanık savunması, katılan beyanı ve tüm dosya kapsamından sanığın üzerine atılı suçu işlediğinin sabit olduğu gerekçesine dayanan mahkemenin kabulünde isabetsizlik görülmemiştir.
+Sanığa atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK’nın 253. ve 254. madde fıkraları gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaşma bürosuna tevdii edildiği, uzlaşmanın edimin yerine getirilmesinin takside bağlanması suretiyle sağlandığı, uzlaşma raporu mahkemeye gönderilmeden son taksit tarihinin bitmesine rağmen sanığın herhangi bir ödemede bulunmadığı, bu nedenle mahkemenin son celsede uzlaşmanın sağlanamadığını tespit ederek mahkumiyet hükmü verdiğinin anlaşılması karşısında tebliğnamedeki bozma isteyen görüşe iştirak edilmemiştir.
+Hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanun'u ile Bazı Kanunlar'da Değişiklik Yapılmasına Dair Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri düzenlenmiş ve sanığın tekerrüre esas alınan...18. Asliye Ceza Mahkemesinin 2011/144 E., 2012/537 K sayılı ilamına konu dolandırıcılık suçunun uzlaşma kapsamında bulunması karşısında, öncelikle tekerrüre esas alınan ilam sebebi ile uyarlama yargılaması yapılıp yapılmadığının, uyarlama yargılaması yapılmış ve tarafların uzlaşmış olmaları durumunda sanığın sabıka kaydında bulunan diğer ilamların değerlendirilmesinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 11/06/2020 tarihinde oybirliğiyle karar verildi.
