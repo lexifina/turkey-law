@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2019/6988 E. , 2020/4426 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Ayvalık İcra Hukuk Mahkemesi'nin 04/10/2018 tarih ve 2018/103 E.-2018/161 K. sayılı kararına karşı davacı vekili tarafından istinaf yoluna başvurulduğu, ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nin 06/02/2019 tarih ve 2019/16 E.-2019/260 K. sayılı istinaf başvurusunun kabulüne, ilk derece mahkemesinin kararının kaldırılmasına ve yeniden esas hakkında verilen kararına karşı, davalı vekili tarafından temyiz yoluna başvurulduktan sonra, davacı vekilinin 08/04/2020 havale tarihli dilekçesi ile davadan feragat ettiği anlaşıldığından, davadan feragat hakkında Bölge Adliye Mahkemesince bir karar verilmek üzere hükmün bozulması gerekmiştir.
+SONUÇ : Davacı vekilinin davadan feragatı hakkında Bölge Adliye Mahkemesince bir karar verilmek üzere Bölge Adliyesi Mahkemesi kararının, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca BOZULMASINA, dosyanın ilk derece mahkemesine kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, 11/06/2020 gününde oy birliğiyle karar verildi.
