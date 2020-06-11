@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2018/6268 E. , 2020/5463 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK’nın 157/1, 52/2-4, 58/6 ve 53. maddeleri ile CMUK’un 326/son maddesi uyarınca mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığa yüklenen eylemin suç tarihi itibariyle lehe olan dolandırıcılık suçunu oluşturması ve bu suçun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK.'nın 253. ve 254. madde fıkraları gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaşma bürosuna tevdii edildiği ancak; uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Sanığın, katılanı telefonla arayıp kendisini Cumhuriyet savcısı olarak tanıtarak banka hesapları ile oynandığını, soruşturma yaptıklarını, suçluları takip ettiklerini ve vereceği banka hesap numarasına para yatırması gerektiğini söylemesi üzerine, kendisine ait banka hesabına katılan tarafından farklı zaman dilimlerinde toplam 29.000 TL yatırıldığı, sanığın aynı gün söz konusu parayı hesabından çekerek haksız yarar sağladığı, bu suretle dolandırıcılık suçunu işlediğinin iddia edildiği olayda; sanık savunması, katılan ve şikayetçi beyanları, ilgili bankadan gelen cevabi yazılar, banka dekontları, banka hesap ekstre bilgileri, iletişim kayıtları, kamera görüntülerine ilişkin CD izleme tutanağı, taraflar arasında uzlaşma sağlanamadığına dair uzlaştırma raporu ve tüm dosya kapsamına göre; atılı suçun sanık tarafından işlendiği sabit olmakla, bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Sanığın, bir suç işleme kararının icrası kapsamında değişik zamanlarda katılandan birden fazla menfaat temin etmiş olması karşısında; 5237 sayılı TCK'nun 43/1. maddesi uyarınca zincirleme suç hükümlerinin uygulanması gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın herhangi bir gerekçeye dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 11/06/2020 tarihinde oybirliğiyle karar verildi.
