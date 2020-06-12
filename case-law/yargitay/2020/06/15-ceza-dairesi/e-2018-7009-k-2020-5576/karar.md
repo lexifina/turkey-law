@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2018/7009 E. , 2020/5576 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 43, 53, 58. maddeleri uyarınca mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığa atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaşma bürosuna tevdi edildiği ancak uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Sanığın sesini kısıp değiştirerek zor durumda kalan oğluymuş gibi yaparak katılanı kandırıp para göndermesini sağlayarak ve bu paraları da çekmek suretiyle menfaat sağladığı, bu şekilde üzerine atılı suçu işlediği iddia olunan olayda; sanığın açık ikrarı, banka ve PTT kayıtları ile dosya kapsamı itibariyle sanığın katılanı aldatarak haksız menfaat sağladığı, böylece üzerine atılı dolandırıcılık suçunu işlediği gerekçesine dayanan mahkemenin mahkumiyet yönünde kabulünde bir isabetsizlik görülmemiş; 5237 sayılı TCK’nın 157/1 maddesinde hapis cezası yanında adli para cezası da öngörüldüğü halde, sanık hakkında hapis cezası yanında ayrıca adli para cezasına hükmedilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamış; sanığın tekerrüre esas alınan ilamına konu dolandırıcılık suçunun 02/12/2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı kanun ile değişik 5271 sayılı CMK'nın 253. maddesine göre uzlaşma kapsamına alındığı anlaşılmakla; tekerrüre esas alınan ilam sebebi ile uyarlama yargılaması yapılarak sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanıp uygulanmayacağı hususunun infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın uzlaşmak istediğine ve beraatini talep ettiğine yönelik temyiz itirazlarının reddiyle hükmün ONANMASINA, 12/06/2020 tarihinde oybirliğiyle karar verildi.Başkan
