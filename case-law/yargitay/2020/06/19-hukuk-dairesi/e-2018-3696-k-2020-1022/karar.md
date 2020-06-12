@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2018/3696 E. , 2020/1022 K.
+
+"İçtihat Metni"Asıl dava davacısı- birleşen dava davalısı ... Enerji Maden ve Dış Tic.A.Ş. vekilleri Av. ... ve Av. ... ile asıl dava davalısı- birleşen dava davacısı ... Fuar Mümessillik Lojistik Müh.Dan.Taah.Ltd.Şti. vekili Av. ... aralarındaki asıl itirazın iptali ve birleşen tazminat davası hakkında İstanbul Anadolu 4.Asliye Ticaret Mahkemesinden verilen 2017/211 esas 2018/272 karar sayılı ve 27/03/2018 tarihli kararın asıl dava davalısı- birleşen dava davacısı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Asıl davada davacı- birleşen davada davalı olan şirket aynı olup, davalar birleştirilmiş olmasına rağmen iki farklı vekil tarafından takip edilmektedir. Mahkemece verilen karar, tüm taraflara ve bu bağlamda asıl davada davacı ve birleşen davada davalı olan şirketin davaları ayrı ayrı takip eden vekillerine tebliğ edildiği anlaşılmış ise de asıl davada davalı- birleşen davada davacı olan şirketin vekilinin temyiz dilekçesi asıl davada davacı vekiline usulsüz tebliğ edilmiş, birleşen dosya davalısı vekiline ise hiç tebliğ edilmemiştir. Bunların katılma yoluyla temyiz haklarının korunması için asıl dava davacı vekiline usulüne uygun şekilde yeniden, birleşen dava davalısı vekiline temyiz dilekçesi suretinin tebliğ ettirilerek katılma yoluyla temyiz süresi beklendikten sonra Dairemize gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 12.06.2020 gününde oybirliğiyle karar verildi.
