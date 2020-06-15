@@ -1,0 +1,16 @@
+16. Ceza Dairesi 2020/1869 E. , 2020/2789 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Kars 2. Ağır Ceza Mahkemesinin 25.12.2017 tarih ve 2017/195 - 2017/226 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : 1- Sanık ... hakkında TCK'nın 314/2 ve 3713 sayılı Kanunun 5/1. maddesi ile TCK'nın 62/1, 53/1-2-3, 58/9 ve 63 maddeleri uyarınca verilen mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi
+2- Sanık ... hakkında TCK'nın 314/2 ve 3713 sayılı Kanunun 5/1 maddesi ile TCK'nın 221/4-son cümle, 62/1, 53/1-2-3, 58/9 ve 63 maddeleri uyarınca verilen mahkumiyet kararına ilişkin istinaf başvurusunun düzeltilerek esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Hükmolunan cezanın süresine göre şartları bulunmadığından sanık ... müdafiinin duruşmalı inceleme isteminin CMK'nın 299. maddesi uyarınca REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler, tanık beyanları ve gerekçe içeriğine göre sanık ...’nınn çocuğunu örgüte müzahir okula göndermesinin müsnet suç yönünden örgütsel faaliyet yada delil olarak değerlendirilemeyeceği belirlenerek yapılan incelemede;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanıklar müdafiilerinin temyiz dilekçelerinde ileri sürdüğü nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddine ancak;
+Tayin edilen temel cezadan 3713 sayılı Terörle Mücadele Kanununun 5. maddesi uyarınca artırım yapılırken 3713 sayılı Kanunun 5. maddesinin 1. fıkrası uyarınca artırım yapıldığının belirtilmesi gerektiği gözetilmeden, uygulama maddesinin yalnızca 3713 sayılı Kanunun 5. maddesi olarak gösterilmesi,
+Bozmayı gerektirmiş, sanıklar müdafiilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususun 5271 sayılı CMK'nın 303/1-c. maddesi uyarınca düzeltilmesi mümkün bulunduğundan hükümlerin ikinci fıkralarından “3713 sayılı Yasanın 5. maddesi gereğince” ibaresinin çıkarılarak yerine “3713 sayılı Kanunun 5. maddesinin 1. fıkrası gereğince” kısmı eklenmek suretiyle sair yönleri usul ve kanuna uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304/1. maddesi uyarınca dosyanın Kars 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Erzurum Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.06.2020 tarihinde oybirliğiyle karar verildi.
