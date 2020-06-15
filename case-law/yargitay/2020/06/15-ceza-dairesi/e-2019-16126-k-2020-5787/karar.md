@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2019/16126 E. , 2020/5787 K.
+
+"İçtihat Metni"
+
+Dolandırıcılık suçundan şüpheli ... hakkında yapılan soruşturma evresi sonunda...Cumhuriyet Başsavcılığınca verilen 28/02/2019 tarihli ve 2019/1575 soruşturma, 2019/1363 sayılı kovuşturmaya yer olmadığına dair karara yönelik itirazın kabulü ile soruşturmanın genişletilmesine ve anılan kararın kaldırılmasına ilişkin mercii...Sulh Ceza Hâkimliğinin 23/09/2019 tarihli ve 2019/1127 değişik iş sayılı kararı aleyhine, Yüksek Adalet Bakanlığınca verilen 10/12/2019 gün ve ... sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 16/12/2019 gün ve 2019/126942 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+İstanbul Anadolu 8. Sulh Ceza Hâkimliğince, soruşturmanın genişletilmesi gerektiğinden bahisle kovuşturmaya yer olmadığına dair karara karşı yapılan itirazın kabulü ile anılan kararın kaldırılmasına karar verilmiş ise de,
+5271 sayılı Ceza Muhakemesi Kanunu'nun 6545 sayılı Kanun'un 71. maddesi ile değişik 173/3. maddesinde yer alan, “Sulh ceza hâkimliği, kararını vermek için soruşturmanın genişletilmesine gerek görür ise bu hususu açıkça belirtmek suretiyle, O yer Cumhuriyet başsavcılığından talepte bulunabilir; kamu davasının açılması için yeterli nedenler bulunmazsa, istemi gerekçeli olarak reddeder...” şeklindeki düzenleme karşısında, Sulh Ceza Hâkimliğince soruşturmanın genişletilmesi kararı verilmesi ve Cumhuriyet savcılığınca söz konusu bu hususlarla ilgili eksiklikler giderildikten sonra şüpheliler hakkında itirazla ilgili bir karar verilmesi gerektiği gözetilmeden, doğrudan kovuşturmaya yer olmadığına dair kararın ortadan kaldırılmasına karar verilmesinde isabet görülmemiştir.
+5271 Sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden,...Sulh Ceza Hâkimliğinin 23/09/2019 tarihli ve 2019/1127 değişik iş sayılı kararının 5271 sayılı CMK'nın 309. maddesi gereğince BOZULMASINA, aynı maddenin 4. fıkrasının (a) bendi uyarınca müteakip işlemlerin mahallinde merciince yerine getirilmesine, 15/06/2020 tarihinde oybirliğiyle karar verildi.
