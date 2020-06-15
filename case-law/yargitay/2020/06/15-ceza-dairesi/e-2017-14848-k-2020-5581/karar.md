@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2017/14848 E. , 2020/5581 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Tüm sanıklar hakkında beraat
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıkların beraatlerine ilişkin hükümler Cumhuriyet savcısı ile katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıklar hakkında, fiili çalışmaları olmadığı halde hakkındaki evrak tefrik edilmiş olan ...... adına kurulmuş olan iş yerinden işe giriş bildirgesi düzenlendiğinin belirlendiği, bu suretle sanıkların nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediklerinin iddia edildiği olayda;
+1- Sanıklar hakkında resmi belgede sahtecilik suçundan kurulan beraat hükümlerine yönelik temyiz talebinin incelenmesinde,
+En son işe giriş bildirgesinin tanzim edildiği 2006 yılının Kasım ayı olan suç tarihinden temyiz inceleme gününe kadar 5237 sayılı TCK’ nın 66/1-e ve 66/4 maddelerinde öngörülen 12 yıllık dava zamanaşımının dolduğu anlaşıldığından; 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca hükümlerin BOZULMASINA; ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı kanunun 322. maddesinin verdiği yetkiye dayanılarak 5271 sayılı CMK’nın 223/8. maddesi gereğince sanıklar hakkında açılan kamu davalarının zamanaşımı nedeniyle DÜŞMESİNE,
+2- Sanıklar hakkında nitelikli dolandırıcılık suçundan kurulan beraat hükümlerine yönelik temyiz taleplerinin incelenmesinde,
+İş yerinin idare ve vergi mevzuatına uygun kurulmuş bir iş yeri olması, ilgili kurumun mevzuatı gereği söz konusu iş yeri üzerinde denetim yetkisinin bulunması, sanıkların kurumun denetim imkanını ortadan kaldıracak mahiyette hileli hareketlerinin bulunmaması, kişilerin sigorta primlerini katılan kuruma yatırmış olmaları halinde 5510 sayılı Kanun'un 89. maddesi gereğince primlerin irat kaydedileceği, aynı Kanun'un 96. maddesi gereğince, yapılan sağlık harcamalarının geri alınacağının düzenlenmiş olması karşısında, sanıkların üzerine atılı nitelikli dolandırıcılık suçlarını işlemek kastı ile hareket ettiklerine dair her türlü şüpheden uzak ve kesin delil bulunmadığı anlaşılmakla, sanıkların beraatlerine yönelik mahkemenin kabulünde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; Cumhuriyet savcısı ile katılan vekilinin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 15/06/2020 tarihinde oy birliğiyle karar verildi.
