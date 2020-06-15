@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2019/3444 E. , 2020/2861 K.
+
+"İçtihat Metni"MAHKEMESİ : ADLİYE MAHKEMESİ 20. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada Ankara 3. Fikrî ve Sınaî Haklar Hukuk Mahkemesince verilen 17/10/2017 tarih ve 2017/11 E.- 2017/459 K. sayılı kararın davacı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin esastan reddine dair Ankara Bölge Adliye Mahkemesi 20. Hukuk Dairesi'nce verilen 03/05/2019 tarih ve 2018/1134 E.- 2019/505 K. sayılı kararın Yargıtay'ca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, 6100 sayılı Kanunun’un 369. maddesi gereğince miktar veya değer söz konusu olmaksızın duruşmalı olarak incelenmesi gereken dava ve işlerin dışında bulunduğundan duruşma isteğinin reddiyle dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin 2016/27960 sayılı ve "BİRUNİ ÜNİVERSİTESİ MERKEZ HASTANESİ" ibareli marka tescil başvurusunun, davalı TPMK YİDK'nın 2016-M-10036 sayılı kararı ile diğer davalının 177751 numaralı "BİRUNİ" ibareli markası gerekçe gösterilerek, 556 sayılı KHK'nın 7/1-b bendi uyarınca kısmen reddedildiğini, kararın haksız olduğunu ileri sürerek, davalı TPMK YİDK kararının iptaline karar verilmesini istemiştir.
+Davalı Türk Patent ve Marka Kurumu vekili, kurum kararının usul ve yasaya uygun olduğunu savunarak davanın reddine karar verilmesini istemiştir.
+Davalı şirket vekili, davacının haksız ve kötü niyetli olduğunu savunarak davanın reddine karar verilmesini istemiştir.
+İlk derece mahkemesince, taraf markalarının 556 sayılı KHK'nın 7/1-b maddesi anlamında benzer olduğu gerekçesiyle davanın reddine karar verilmiştir.
+Bu karara karşı, davacı vekili istinaf başvurusunda bulunmuştur.
+Ankara Bölge Adliye Mahkemesi 20. Hukuk Dairesi’nce, mahkemenin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığı gerekçesiyle davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+
+Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kuralları gözetildiğinde İlk Derece Mahkemesince verilen kararda bir isabetsizlik olmadığının anlaşılmasına göre yapılan istinaf başvurusunun HMK'nın 353/b-1 maddesi uyarınca Bölge Adliye Mahkemesince esastan reddine ilişkin kararın usul ve yasaya uygun olduğu kanısına varıldığından Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının Bölge Adliye Mahkemesine gönderilmesine, aşağıda yazılı bakiye 10,00 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 15/06/2020 tarihinde kesin olarak oybirliğiyle karar verildi.
