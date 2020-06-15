@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2019/1399 E. , 2020/2063 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVALILAR :1-... Hayvan Ürünleri Gıda Mad. Day. Tük. Zirai ve Orman Ürünleri Maden Tem. Akar Taşı Acen. İth. İhr. Tic. Tur. San. Ltd. Şti. Vek Av. ... 2-... Temizlik Hizmetleri Turizm İnşaat Bilgisayar Yazılım Gıda San. ve Tic. Ltd. Şti.
+
+Taraflar arasındaki alacak davasının bozma ilamına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne yönelik verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili, müvekkili ile davalı şirketler arasında hizmet alım sözleşmesi bulunduğunu, sözleşme kapsamında davalılar tarafından çalıştırılan dava dışı işçinin müvekkili aleyhine açtığı işçilik alacakları ile ilgili davanın işçi lehine sonuçlandığını ve bu kapsamda müvekkili tarafından dava dışı işçiye icra takibi sonucunda ödeme yapıldığını, yapılan bu ödemeden sözleşme hükümlerine göre davalıların sorumlu olduğunu, müvekkili tarafından ödenen bedelin davalılardan tahsiline karar verilmesini talep etmiştir.
+Davalı... Ltd. Şti. davanın reddini savunmuş, davalı ... Grup Ltd. Şti, davaya cevap vermemiştir.
+Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm davalı ... Ltd Şti tarafından temyiz edilmiştir. Karar, davalıların ortak girişim olarak son işveren sıfatını taşıdıkları, bu itibarla ihbar tazminatının tamamından müştereken ve müteselsilen sorumlu oldukları, kıdem tazminatı da dahil olmak üzere diğer işçilik alacaklarından ise, kendi dönemine isabet eden miktarlar üzerinden sorumlu olduğu kabul edilerek, uzman bilirkişiden bu doğrultuda rapor alınarak hüküm kurulması gereğine dayanılarak bozulmuştur. Mahkemece, yargıtay bozma ilamına uyularak yapılan araştırma neticesinde, davacının davalılar ile yapılan sözleşme kapsamında SGK kayıtlarına göre davalılar bünyesinde çalışan işçiye yapılan ödemeyi aralarında imzalanan sözleşme hükümlerine göre davalılardanda talep edebileceği gerekçesiyle davalıların sorumluluklarını belirleyen bilirkişi raporu doğrultusunda davanın kısmen kabulüne karar verilmiştir.
+Karar, davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre davacı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 492 Sayılı Harçlar Kanunu'nun 13/j maddesi uyarınca davacıdan harç alınmasına yer olmadığına, karar düzeltme yolu kapalı olmak üzere 15.06.2020 tarihinde oy birliğiyle karar verildi.
