@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/6094 E. , 2020/3457 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/1, 62/1, 50/1-a-4, 52/2-4. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yüksekova’ya bağlı Dağlıca köyünde yapılacak olan Piyade Hudut Komutanlığı Kalekol inşaatının yapım işini Alfen isimli inşaat şirketinin üstlendiği, bu şirkette inşaat mühendisi olarak çalışan sanığın şantiye şefi olduğu, güvenlik nedeni ile işçilerin inşaatın birinci katında barındıkları ve yine güvenlik nedeni ile saat 21.00'den sonra tabur komutanlığı tarafından inşaatın tüm ışıklarının otomatik olarak kesilmekte olduğu, su tesisat ustası olan ölen işçinin gece 22:00 sıralarında, nedeni bilinmeyen bir sebeple inşaatın ikinci katına çıktığı ve ikinci kat merdiven boşluğundan düşerek öldüğü olayda; merdiven boşluklarına düşmeyi önleyici korkuluk yapılmaması, ışıklı uyarı ikaz ve işaretlerinin konulmaması nedeni ile sanığın asli kusurlu olduğu yönündeki soruşturma ve kovuşturma aşamasında alınan bilirkişi heyet raporlarının dosya kapsamına ve oluşa uygun olduğu, anlaşılarak yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin ölenin ışıkların kesildiğini bilmesine rağmen inşaatın ikinci katına çıkması nedeni ile tam kusurlu olduğuna, keşif yapılmadan bilirkişi raporu alındığına; katılanların ise cezanın az olduğuna ve paraya çevrildiğine, inşaatın başında şantiye şefi bulunmadığına ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 15.06.2020 tarihinde oybirliğiyle karar verildi.
