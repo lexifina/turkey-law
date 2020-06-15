@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2019/13558 E. , 2020/5774 K.
+
+"İçtihat Metni"
+Elinde bulundurduğu suç eşyasını yetkili makamlara bildirmeme suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanunu'nun 166/1, 62/1 ve 52/2. maddeleri gereğince 500,00 Türk lirası adli para cezası ile cezalandırılmasına ilişkin...46. Asliye Ceza Mahkemesinin 05/03/2019 tarihli ve...sayılı kararı aleyhine, Yüksek Adalet Bakanlığınca verilen 01/11/2019 gün ve 94660652-105-34-9844-2019 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 11/11/2019 gün ve ... sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre,...46. Asliye Ceza Mahkemesinin 05/03/2019 tarihli kararından önce 02/12/2016 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun’un 12. maddesi ile 5237 sayılı Kanun'un 75. maddesinde yapılan değişiklik sonucu bilgi vermeme suçunun önödeme kapsamına alınması nedeniyle, önödeme işlemleri yapılmadan karar verilmesinde isabet görülmemiştir.
+5271 Sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozma dosyasında yapılan yargılama sırasında suçun vasıf ve mahiyetinin değişmesiyle bir soruşturma ve kovuşturma şartı olan ön ödeme kapsamında kaldığı, ancak mahkemece ön ödeme işlemlerinin usulüne ugun şekilde yerine getirilmediği anlaşılmakla,
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, ...46. Asliye Ceza Mahkemesinin 05/03/2019 tarihli ve...sayılı kararının 5271 sayılı CMK'nın 309/4-b maddesi uyarınca BOZULMASINA, kararı veren mahkemece bozma gereği yeniden yapılacak yargılama sonucunda, sanık hakkında önceki hükümde belirlenmiş cezadan daha ağır olmamak üzere, yeniden bir hüküm verilmesine, 15/06/2020 tarihinde oybirliğiyle karar verildi.
