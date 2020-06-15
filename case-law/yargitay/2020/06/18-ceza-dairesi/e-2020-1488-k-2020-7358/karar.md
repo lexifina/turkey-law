@@ -1,0 +1,12 @@
+18. Ceza Dairesi 2020/1488 E. , 2020/7358 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Mahkemesi
+SUÇLAR : Hakaret, tehdit
+HÜKÜMLER : Beraat
+
+KARAR
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteklerinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Eylemlere ve yükletilen suçlara yönelik katılan ... ve ... vekillerinin temyiz iddiaları yerinde görülmediğinden tebliğnameye uygun olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKÜMLERİN ONANMASINA, 15/06/2020 tarihinde oy birliğiyle karar verildi.
