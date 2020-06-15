@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2020/358 E. , 2020/3552 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : İstinaf başvurusunun DÜZELTİLEREK ESASTAN REDDİNE
+Temyiz edenler : Davacı vekili ve davalı vekili
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, Ankara Bölge Adliye Mahkemesi 12. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 18/03/2019 tarih, 2019/822 - 2019/869 sayılı "istinaf başvurusunun düzeltilerek esastan reddine" ilişkin kararı davacı vekili ve davalı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+1- Davalı vekilinin temyiz isteminin incelenmesinde;
+6100 sayılı HMK’nın 24/11/2016 tarih ve 6763 sayılı Kanunun 42'nci maddesi ile değişik 362. maddesinin 1/a bendinde yer alan temyiz sınırı ve hükmolunan tazminat miktarına göre hükmün davalı yönünden kesin olması nedeniyle, davalı vekilinin temyiz istemin CMK'nın 298. maddesi gereğince isteme aykırı olarak REDDİNE,
+2-Davacı vekilinin temyiz itirazlarının incelenmesine gelince;
+Tazminat davasının dayanağını oluşturan Bursa 5. Ağır Ceza Mahkemesinin 2016/327-2017144 sayılı ceza dava dosyası kapsamında davacının kasten öldürme suçundan beraatine hükmedildiği, hükmün temyiz edilmeyerek 08/09/2017 tarihinde kesinleştiği, davacının belirtilen dosyanın konusunu oluşturan eylemden ötürü 20/08/2012-23/08/2013 tarihleri arasında tutuklu kaldığı, davanın işlem tarihi itibariyle yürürlükte bulunan 5271 sayılı Kanunun 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, dava için kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekilininin, hükmedilen maddi ve manevi tazminat miktarının yeterli olmadığına ilişkin temyiz itirazlarının reddiyle, usul ve Kanuna uygun bulunan Ankara Bölge Adliye Mahkemesi 12. Ceza Dairesinin 18/03/2019 tarih, 2019/822 Esas, 2019/869 Karar sayılı istinaf başvurusunun düzeltilerek esastan reddine ilişkin karara karşı yapılan temyiz isteminin isteme uygun olarak 5271 sayılı CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE; 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 8. maddesi ile değişik 304/1. maddesi uyarınca, dosyanın gereği için Konya 3. Ağır Ceza Mahkemesine; kararın bir örneğinin de Ankara Bölge Adliye Mahkemesi 12. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE; 15/06/2020 tarihinde oybirliğiyle karar verildi.
