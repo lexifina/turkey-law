@@ -1,0 +1,11 @@
+18. Ceza Dairesi 2019/4704 E. , 2020/7295 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : İmar kirliliğine neden olma, 4708 sayılı Kanuna muhalefet
+HÜKÜMLER : Beraat
+
+KARAR
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Sanıklar ..., ... ve ... hakkında, 4708 sayılı Kanuna muhalefet suçundan verilen beraat kararlarına ilişkin tebliğnamede bir görüş bulunmadığı,
+Anlaşıldığından, katılan ... vekilinin temyiz davası isteği hakkında şimdilik bir KARAR VERMEYE YER OLMADIĞINA, dosyanın ek tebliğname düzenlendikten sonra Dairemize yollanılmak üzere Yargıtay Cumhuriyet Başsavcılığına GERİ GÖNDERİLMESİNE, 15/06/2020 tarihinde oy birliğiyle karar verildi.
