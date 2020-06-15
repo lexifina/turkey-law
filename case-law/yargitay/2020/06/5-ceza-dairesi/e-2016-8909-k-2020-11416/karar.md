@@ -1,0 +1,14 @@
+5. Ceza Dairesi 2016/8909 E. , 2020/11416 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zincirleme basit zimmet (sanık ... hakkında), denetim görevinin ihmali (sanıklar ..., ..., ..., ... hakkında)
+HÜKÜM : Mahkumiyet (sanık ... hakkında), beraat (sanıklar ..., ..., ..., ... hakkında)
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Başvurularının kapsamına göre incelemenin; katılan vekilinin sanıklar ..., ..., ... ve ... hakkında denetim görevinin ihmali suçundan verilen beraat, sanık ...'ın ise hakkında zimmet suçundan verilen mahkumiyet hükümlerine yönelik temyiz itirazlarıyla SINIRLI OLARAK YAPILMASINA karar verildikten sonra gereği düşünüldü:
+Sanık ... hakkında ...Cumhuriyet Başsavcılığının 25/05/2011 tarihli, 2011/4737 esas sayılı iddianamesiyle zimmet suçundan mükerrer açılan dava ile ilgili olarak zamanaşımı süresi içerisinde mahallinde bir karar verilmesi mümkün görülmüştür.
+1-Sanıklar ..., ..., ... ve ... hakkında denetim görevinin ihmali suçundan kurulan beraat hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Sanıklara isnat edilen suçun 5237 sayılı TCK'nın 251/2. maddesinde öngörülen cezasının üst sınırı itibarıyla aynı Kanunun 66/1-e maddesinde belirtilen 8 yıllık asli dava zamanaşımı süresine tabi olduğu, zamanaşımını kesen son işlem olan 29/09/2011 tarihli sorgu ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilmek suretiyle CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322/1 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca sanıklar hakkında açılan kamu davalarının zamanaşımı nedeniyle ayrı ayrı DÜŞMESİNE,
+2-Sanık ... hakkında zimmet suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde ise;
+TCK'nın 53. maddesinin Anayasa Mahkemesinin 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08/10/2015 tarihli ve 2014/140 Esas, 2015/85 sayılı iptal Kararı doğrultusunda uygulanmasının infaz aşamasında nazara alınması mümkün görülmüş, yüklenen suçu TCK'nın 53/1-a maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işleyen sanık hakkında aynı Yasanın 53/5. maddesi gereğince, ayrıca, cezanın infazından sonra işlemek üzere hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi yerine "kamu görevi üstlenmesinden yasaklanmasına" şeklinde sınırlı uygulama yapılması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, yapılan yargılama göz önünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle eleştirilen husus dışında usul ve kanuna uygun olan hükmün ONANMASINA 15/06/2020 tarihinde oy birliğiyle karar verildi.
