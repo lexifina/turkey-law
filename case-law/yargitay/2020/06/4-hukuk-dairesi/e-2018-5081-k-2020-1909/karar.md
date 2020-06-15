@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2018/5081 E. , 2020/1909 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... ve ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 05/08/2009 gününde verilen dilekçe ile basın yoluyla kişilik haklarına saldırı nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 08/07/2015 günlü kararın Yargıtayca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosya kapsamından, davalılardan ...’a yapılan gerekçeli karar ve davacılar vekilinin temyiz dilekçesinin Avukat ...'a yapıldığı ve davalı ... tarafından adı geçen vekile asaleten verilen vekaletnamenin bulunmadığı ve bu haliyle tebligatın usulüne uygun olmadığı anlaşılmaktadır. Öncelikle davalı ... tarafından Avukat ...'a asaleten verilen vekaletname olup olmadığının araştırılarak mevcut ise dosya içerisine alınması, şayet mevcut değil ise gerekçeli kararın ve davacılar vekilinin temyiz dilekçesinin adı geçen davalı asıla tebliğinin yapılması ve yasal temyiz süresi beklenildikten sonra gönderilmek üzere dosyanın geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan şekilde işlem yapılıp eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere yeniden Yargıtay'a gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 15/06/2020 gününde oy birliğiyle karar verildi.
