@@ -1,0 +1,19 @@
+16. Ceza Dairesi 2019/4993 E. , 2020/2914 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 53, 58/9,62,63 maddeleri gereğince mahkumiyetlerine dair istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Sanık ... müdafiinin duruşmalı inceleme talebinin yasal şartları oluşmadığından CMK'nın 299. maddesi uyarınca REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler, tanık beyanları ve gerekçe içeriğine göre yapılan incelemede;
+I-Sanık ... yönünden yapılan temyiz incelemesinde:
+Sanığın örgütle iltisaklı olması nedeniyle kapatılan okula çocuklarını gönderme eyleminin örgütsel faaliyet olarak kabul edilemeyeceği belirlenerek; sanığın hükümden sonra dosyaya gönderdiği 02.06.2020 tarihli dilekçesi TCK'nın 221. maddesine uygun şekilde yeterli bilgi içermediğinin anlaşılması karşısında sanık hakkında etkin pişmanlık hükümlerinin uygulanmasının mümkün olmadığı değerlendirilmiştir.
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tipine uyduğu, yaptırımın kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükmün ONANMASINA,
+II-Sanık ... yönünden yapılan temyiz incelemesinde:
+Sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-Tüm dosya kapsamına göre; sanığın silahlı terör örgütüne üye olma suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, incelenen dosyaya göre silahlı terör örgütüne üyelik suçundan verilen hükümde bir isabetsizlik yok ise de; sanık ...'ın temyiz aşamasında 27.05.2020 tarihli dairemize hitaben yazmış olduğu dilekçesinde etkin pişmanlıktan yararlanmak istediğini detaylı bilgiyi avukatı huzurunda mahkemede vermek istediğini bildirerek ve bu kapsamda bilgiler verdiği dikkate alınarak; sanığın duruşmada hazır edilerek etraflıca beyanları alınıp, verdiği bilgilerin örgüt içerisinde kaldıkları süre, örgütsel faaliyet ve konumuna uygun faydalı bilgiler olup olmadığı, eldeki bilgilerle örtüşüp örtüşmediği ilgili birimlerden sorulup değerlendirilerek sonucuna göre hakkında 5237 sayılı TCK'nın 221/4-2. maddesinde düzenlenen etkin pişmanlık hükümlerinin uygulanıp uygulanmayacağının gözetilmesi lüzumu ;
+2-Sanığın örgütle iltisaklı olması nedeniyle kapatılan okula çocuklarını gönderme eyleminin örgütsel faaliyet olarak kabul edilemeyeceğinin gözetilmemesi ,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden BOZULMASINA, sanık ...'in tutuklulukta geçirdiği süre, bozma nedeni, atılı suç için kanun maddelerinde öngörülen ceza miktarı ve mevcut delil durumu gözetilerek tahliye talebinin REDDİ ile tutukluluk halinin devamına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Isparta 2. Ağır Ceza Mahkemesine, kararın bir örneğinin Antalya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.06.2020 tarihinde oybirliğiyle karar verildi.
