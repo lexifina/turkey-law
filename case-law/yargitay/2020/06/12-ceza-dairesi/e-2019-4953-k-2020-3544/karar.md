@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/4953 E. , 2020/3544 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın kısmen kabulü ile 7.678,16 TL maddi, 7.600,00 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat davasının dayanağını oluşturan Van 1. Ağır Ceza Mahkemesinin 2014/179-2015/296 sayılı ceza dava dosyası kapsamında davacının silahlı terör örgütüne üye olmak suçundan beraatine hükmedildiği, hükmün temyiz edilmeyerek 16/11/2015 tarihinde kesinleştiği, davacının belirtilen dosyanın konusunu oluşturan eylemden ötürü 26/04/2012-05/03/2013 tarihleri arasında gözaltında ve tutuklu kaldığı, davanın işlem tarihi itibariyle yürürlükte bulunan 5271 sayılı Kanunun 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı, dava için kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Davacı lehine hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve tazminat davasının kesinleşeceği tarihe kadar yasal faizi ile birlikte elde edeceği parasal değer dikkate alınıp, hak ve nesafet ilkelerine uygun makul bir miktar olarak tayin ve tespiti gerekirken, belirlenen ölçütlere uymayacak miktarda eksik manevi tazminata hükmolunması, temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin, eksik inceleme ve araştırma ile karar verildiğine, davanın süresinde olmadığına, reddedilen miktar üzerinden hazine lehine vekalet ücretine hükmedilmesi gerektiğine ilişkin tüm temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 15/06/2020 tarihinde oy birliğiyle karar verildi.
