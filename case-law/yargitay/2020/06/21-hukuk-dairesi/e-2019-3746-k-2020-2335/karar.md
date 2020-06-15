@@ -1,0 +1,7 @@
+21. Hukuk Dairesi 2019/3746 E. , 2020/2335 K.
+
+"İçtihat Metni"MAHKEMESİ: ...Bölge Adliye Mahkemesi 34. Hukuk Dairesi
+TÜRK MİLLETİ ADINA
+
+Bölge Adliye Mahkemesi Karar ilamının, davalı ...'a Tebligat Kanunu'nun 35. maddesine göre tebliğ edildiği anlaşılmaktadır. Tebligat, muhatabın bilinen en son adresine yapılır. Daha önce tebligat yapılmamış olsa bile, tüzel kişiler bakımından resmî kayıtlardaki adresleri esas alınır.
+7201 sayılı Tebligat Kanunu'nun 21. maddesi 2. fıkrası, Gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır.Dosyadaki kayıt ve belgelerden, davalıya ait Mernis adresinin yöntemince araştırılmadığı, ilgili davalının tüzel kişiliği haiz olmadığı anlaşılmaktadır.Bu kapsamda, davalı ...'ın MERNİS sisteminde kayıtlı yerleşim yeri adresi tespit edilerek, 7201 sayılı Kanun'un 10/2. maddesine göre adres kayıt sistemindeki adresine, bu adreste bulunmasa dahi anılan Kanunun 21. maddesi gereği tebligatın yapılması amacıyla,Dosyanın Bölge Adliye Mahkemesi'ne GERİ ÇEVRİLMESİNE, 15/06/2020 gününde oybirliği ile karar verildi.
