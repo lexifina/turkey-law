@@ -1,0 +1,18 @@
+14. Hukuk Dairesi 2016/16394 E. , 2020/3663 K.
+
+"İçtihat Metni"14. Hukuk Dairesi
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 06.03.2015 gününde verilen dilekçe ile tapu iptali ve tescil talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 14.06.2016 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, önalım hakkından kaynaklanan tapu iptal ve tescil istemine ilişkindir.
+Davacı vekili, müvekkilinin paydaşı olduğu 686 parsel sayılı taşınmazda davalı ...’nun dava dışı önceki paydaşlardan 10.04.2014 tarihinde pay satın aldığını, müvekkilinin şufa hakkını engellemek amacıyla satış bedelinin yüksek gösterildiğini, önalım hakkı nedeniyle dava konusu taşınmazda davalı adına kayıtlı payın iptali ile müvekkili adına tapuya kayıt ve tesciline karar verilmesini talep ve dava etmiştir.
+Davalı, bedelde muvazaa bulunmadığını belirterek davanın reddini savunmuştur.
+Mahkemece, bedelde muvazaa iddiası kabul edilip bilirkişinin saptadığı bedel depo ettirilerek davanın kabulüne karar verilmiştir.
+Hükmü, davalı vekili temyiz etmiştir.
+Dava, önalım hakkı nedeniyle tapu iptali ve tescil istemine ilişkindir.
+Önalım hakkı, paylı mülkiyet hükümlerine tabi taşınmazlarda bir paydaşın taşınmazdaki payını kısmen veya tamamen üçüncü kişiye satması halinde, diğer paydaşlara, satılan bu payı öncelikle satın alma yetkisi veren bir haktır. Bu hak, paylı mülkiyet ilişkisi kurulduğu anda doğar ve pay satışı yapılmasıyla kullanılabilir hale gelir.
+Davacı, önalım bedelinin tapuda gösterilen değerden az olduğunu ileri sürerek bedelde muvazaa iddiasında bulunması halinde bu iddiasını kanıtlamalıdır.
+Somut uyuşmazlıkta, çekişme konusu hisselerin davalıya mülkiyetinin naklini sağlayan resmi senet içeriğinden payların toplam 400.000,00 TL bedelle satışının yapıldığı anlaşılmaktadır. Davacı payın gerçekte daha düşük olduğunu önalım hakkına engel olmak için bedelin muvazaalı olarak yüksek gösterildiğini iddia etmiştir. Davacı, satış sözleşmesinin tarafı bulunmadığından bedelde muvazaa iddiasını tanık dahil her türlü delil ile kanıtlaması mümkündür. Somut olayda dinlenen davacı tanıkları, davalı ile pay satanların pay bedelinin ödenmesine ilişkin bilgi ve görgüleri bulunmaksızın sadece dava konusu taşınmazın dönüm değerinin ne kadar olabileceği konusunda fikirlerini beyan etmişlerdir. Hükme esas alınan 24.11.2015 tarihli bilirkişi raporunda çekişme konusu payın değeri dava tarihi itibariyle 191.100,00 TL olarak tespit edilmiş, bu değer önalım bedeli olarak kabul edilerek davacıya depo ettirilmiştir. Keşif ile belirlenen bedel tek başına bedelde muvazaa iddiasını kanıtlamaya yeterli olmayıp, davacının diğer kanıtlarını doğrulamak bakımından önem taşımaktadır. Davacı tanıklarının davalı ile pay satanlar arasındaki ilişkiye dair herhangi bir bilgileri olmaması nedeniyle bedelde muvazaa iddiası kanıtlanamamıştır. Bu nedenle, mahkemece TMK'nın 734. maddesi uyarınca dava konusu payın satış bedeli ile ödenmesi zorunlu harç ve masrafın toplamından oluşan önalım bedelinin hükümden önce belirlenecek uygun bir sürede depo edilmesi için davacıya süre verilerek sonucuna göre bir karar verilmesi gerekir.
+Belirtilen hususlar gözetilmeden yazılı şekilde hüküm kurulması doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 15.06.2020 tarihinde oy birliği ile karar verildi.
