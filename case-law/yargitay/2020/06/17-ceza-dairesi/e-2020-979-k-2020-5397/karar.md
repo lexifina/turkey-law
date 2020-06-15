@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2020/979 E. , 2020/5397 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+Bozma öncesi yapılan 18,00 TL yargılama giderinin 6352 sayılı Yasa'nın 100. maddesi ile CMK'nun 324. maddesinin dördüncü fıkrasına eklenen cümle gereğince, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutardan az olduğunun ve bu nedenle sanığa yargılama gideri olarak yükletilemeyeceğinin ve önceki hüküm sanık tarafından temyiz edilmiş olduğundan, lehe bozma sonrası yapılan yargılama giderlerinin sanığa yükletilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...'ın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından yargılama gideri ile ilgili olan bölümden bozma öncesi yargılamasında harcanılan 18,00 TL ile bozma sonrası yargılamasında harcanılan 1 adet davetiye gideri olan 14,00 TL ile posta gideri olan 20,25 TL olmak üzere toplamda 52,25 TL yargılama giderinin sanıktan tahsiline dair ibarenin çıkarılması ile yerine " 18.00 TL yargılama giderinin 6183 sayılı Kanun'un 106/1. maddesinde belirlenen miktardan az olması nedeniyle 6352 sayılı Kanun'un 100. maddesi ile eklenen 5271 sayılı CMK'nun 324/4. maddesi gereğince Devlet Hazinesine yüklenmesine, bozma ilamınından sonra yapılan yargılama giderlerinin de Devlet Hazinesi üzerine bırakılmasına” cümlesinin eklenmesi suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 15.06.2020 tarihinde oy birliğiyle karar verildi.
