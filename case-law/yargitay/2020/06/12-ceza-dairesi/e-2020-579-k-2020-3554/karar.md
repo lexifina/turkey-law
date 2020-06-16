@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2020/579 E. , 2020/3554 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama,Görevi kötüye kullanma
+Hüküm : 1-Sanıklardan ... ve ... hakkında TCK'nın 89/4, 62, 50/1-a, 52/2-4.
+2-Sanık ... hakkında TCK'nın 257/2, 62, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanıklar ... ve ...’ın mahkumiyetine, görevi kötüye kullanma suçundan sanık ...'in mahkumiyetine ilişkin hükümler, mahalli Cumhuriyet savcısı, sanık ... müdafii, sanık ... müdafii ve sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıklara isnat edilen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylemler, TCK'nın 89/1. maddesinde ve TCK’nın 257/2. maddesinde yaptırıma bağlanmış olup, anılan suçlar 5237 sayılı TCK'nın 66/1-e maddesi uyarınca 8 yıllık zamanaşımına tabidir. Kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de, sanıklar hakkında verilen 12.03.2015 tarihli beraat hükümlerinin temyizi üzerine Dairemizin 10.01.2018 tarihli ilamı ile sanıkların mahkumiyetlerine karar verilmesi gerektiğinden bahisle hükmün bozulduğu, bu durumda zamanaşımını kesen en son işlem sanık ... için 02.02.2010 tarihli sorgu, sanık ... için 23.06.2010 tarihli sorgu, sanık ... için tarihli sorgu olup, anılan tarihten itibaren 5237 sayılı TCK'nın 66/1-e maddesinde öngörülen 8 yıllık zamanaşımının, sanıklar için hüküm tarihinden önce dolduğu anlaşılmakla, dosya içeriği itibariyle de, 5271 sayılı CMK’nın 223/9. maddesindeki derhal beraat kararı verilmesini gerektirir şartlar bulunmadığından, hükmün gerçekleşen zamanaşımı nedeniyle 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak 5237 sayılı TCK'nın 66/1-e ve 5271 sayılı CMK'nın 223/8. maddeleri gereğince sanıklar hakkında açılan kamu davasının DÜŞMESİNE, 16.06.2020 tarihinde oybirliğiyle karar verildi.
