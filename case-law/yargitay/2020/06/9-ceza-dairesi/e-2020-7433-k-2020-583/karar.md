@@ -1,0 +1,12 @@
+9. Ceza Dairesi 2020/7433 E. , 2020/583 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suçlar : Nitelikli dolandırıcılık, tefecilik, tehdit
+Hükümler : Sanık ... hakkında tefecilik suçu bakımından TCK'nın 241/1, 43/1-2, 52, 53 madde ve fıkraları gereğince mahkumiyet, nitelikli dolandırıcılık suçu bakımından CMK'nın 223/2-a maddesi uyarınca beraat, tehdit suçu bakımından CMK'nın 223/2-e maddesi uyarınca beraat,
+Sanık ... hakkında tefecilik ve tehdit suçları bakımından CMK'nın 223/2-e maddesi uyarınca beraat, nitelikli dolandırıcılık suçu bakımından CMK'nın 223/2-a maddesi uyarınca beraat,
+Sanık ... hakkında tefecilik suçu bakımından CMK'nın 223/2-e maddesi uyarınca beraat,
+
+Dosya incelenerek gereği düşünüldü:
+İddianame içeriğine, mahkumiyet hükmünde nitelenen suç ile beraat hükümlerine ilişkin iddianame de nitelenen suçlara, beraat hükmü verilen nitelikli dolandırıcılık suçunun daha önce Yargıtay incelemesinden geçmemiş olmasına, temyizin kapsamına, 2797 sayılı Yargıtay Kanununa 6572 sayılı Kanunun 27. maddesi ile eklenen geçici 14. madde uyarınca oluşturulan Yargıtay Birinci Başkanlık Kurulu tarafından hazırlanan ve Resmi Gazete'de yayımlanarak yürürlüğe girip 01/03/2016 tarihi itibarıyla uygulanmaya başlanan 12/02/2016 tarihli ve 2016/1 sayılı iş bölümü Kararına, bu iş bölümünün ortak hükümler kısmının 4.bendinin 2.paragrafında yer alan "Bu iş bölümünün yürürlüğe girmesinden önce Yargıtay incelemesinden geçmiş ya da geri çevirme kararına konu olmuş bulunan dosyaların, tekrar Yargıtay’a gelmesi halinde yada olağanüstü yasa yollarından kaynaklanan taleplerde inceleme bu iş bölümüne göre görevli daire/daireler tarafından yapılır." şeklindeki düzenlenme, 7. bendinde yer alan “Ceza Dairelerinin görevlerinin belirlenmesinde, mahkumiyet kararlarında mahkeme hükmündeki, mahkumiyet dışındaki kararların temyiz incelemesinde ise dava açan belgedeki nitelenen suç esas alınır.” şeklindeki
+
+düzenleme ile 9.bendinin ilk cümlesindeki " Birden fazla suçun yer aldığı hükümlerin temyiz incelemesi, incelemeye konu suçlardan yaptırımı en ağır olanına bakmakla görevli dairece yapılır." şeklindeki düzenlemeye, tebliğname tarihine ve Yargıtay Kanununun 14. maddesine göre; temyiz incelemesi yapma görevinin Yüksek 15. Ceza Dairesine ait bulunduğu anlaşıldığından Dairemizin GÖREVSİZLİĞİNE, daha önceden görevsizlik kararı veren Yargıtay 15. Ceza Dairesi ile Dairemiz arasında meydana gelen olumsuz görev uyuşmazlığının giderilmesi için dosyanın Ceza Daireleri Başkanlar Kuruluna gönderilmesine 16/06/2020 tarihinde oy birliğiyle karar verildi.
