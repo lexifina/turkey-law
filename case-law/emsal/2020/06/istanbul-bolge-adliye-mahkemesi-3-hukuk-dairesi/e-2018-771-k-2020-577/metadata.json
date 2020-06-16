@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 3. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 3. Hukuk Dairesi",
+  "esas_no": "2018/771",
+  "karar_no": "2020/577",
+  "decision_date": "2020-06-16",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=581420400",
+  "source_id": "581420400",
+  "source_sha256": "550eb2d384ac8c6cace559ea275e0207d71795b7399fab2fad70c983e911c97c",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:581420400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
