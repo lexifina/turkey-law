@@ -1,0 +1,10 @@
+21. Hukuk Dairesi 2019/3637 E. , 2020/2404 K.
+
+"İçtihat Metni"MAHKEMESİ: ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+TÜRK MİLLETİ ADINA
+
+Davacı, yol ve yemek yardımı adı altında Kuruma ödenen prime esas kazanç tutarı olan 100.512,72 TL' nin yasal faiziyle birlikte iadesine karar verilmesini istemiştir.
+İlk Derece Mahkemesince davanın kısmen kabulüne karar verilmesi üzerine davalı vekilince istinaf kanun yoluna başvurulmuştur.Bölge Adliye Mahkemesince, davalı vekilinin istinaf başvurusunun kabulüne, ilk derece Mahkemesi kararının kaldırılmasına, davanın kısmen kabulüne karar verilmiştir. Bölge Adliye Mahkemesi kararının davalı vekilince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+K A R A R
+Dava, davacı şirket tarafından Kuruma yatırılan primlerin yasal faiziyle birlikte iadesi istemine istemine ilişkin olup Bölge Adliye Mahkemesince, davalı vekilinin istinaf başvurusunun kabulüne, ilk derece Mahkemesi kararının kaldırılmasına, davanın kısmen kabulüne karar verildiği, Hükmün Dairemizce 06/12/2018 gün ve 2017/3988 Esas, 2018/9019 Karar sayılı ilamı ile Bozulduğu, 05/07/2012 gün ve 6352 sayılı Yasa ile 5521 sayılı Yasaya eklenen geçici 2.maddesi uyarınca yapılan incelemeye ve Bölge Adliye Mahkemesinin direnme hükmünde dayandığı gerekçeye göre Dairemize ait anılan bozma ilamının ortadan kaldırılması gerektiği anlaşılmıştır.SONUÇ:1-Mahkemece verilen direnme hükmünün yerinde bulunduğu anlaşıldığından Dairemizin mahkemenin anılan kararının bozulmasına ilişkin 06/12/2018 gün ve 2017/3988 Esas, 2018/9019 sayılı ilamının KALDIRILMASINA,
+2-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, davalı Kurum vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 16/06/2020 gününde oybirliğiyle karar verildi.
