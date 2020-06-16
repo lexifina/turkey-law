@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2018/7721 E. , 2020/5930 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK’nın 157/1, 62, 52/2, 51, 63. maddeleri gereğince mahkumiyet (sanık ... hakkında 2 kez)
+TCK’nın 157/1, 62, 52/2, 53, 58, 63. maddeleri gereğince mahkumiyet (Sanık ... hakkında 2 kez)
+
+Sanıkların dolandırıcılık suçundan mahkumiyetine ilişkin hükümler sanıklar tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanıklara atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK’nın 253. ve 254. madde fıkraları gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaşma bürosuna tevdii edildiği ancak; uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Müştekilerin eşarp ticareti ile uğraştıkları, 29.08.2009 tarihinde sanık ...’in müşteki ...'ın işyerini telefonla arayarak telefona çıkan ortağı ...'ya 1500 TL tutarında eşarp almak istediğini, malı...'de teslim etmelerini söylediği, bunun üzerine ...'nın malı...'ye götürdüğü ve sanık ...'ın buluşma yerine gelerek malları aldığı parayı ise 100 metre ilerideki butikten alacağını söylediği, müşteki ...'nın belirtilen adreste butik olmadığını görünce dolandırıldığını anladığı 30.08.2009 tarihinde ise sanık ...’in bu kez...isimli firmayı arayarak işyeri sahibinden 1500 TL'lik mal alacağını ve malı... Anadolu Lisesi'nin yanına getirmelerini parayı burada vereceklerini söylediği, bunun üzerine...isimli işyerinde çalışan müşteki ...'ın malları alarak... Anadolu Lisesi yakınına gittiği, burada yine sanık ...'ın müşteki ...'ı karşılayarak malları teslim aldığı ve parasını... Hipermarket'in karşısındaki ...Butik'ten almasını söylediği, müştekinin malları bırakarak parayı almak amacıyla butiğe gittiğinde sanık ...'ın kendisine verilen mallar ile kaçtığı, bu sırada müşteki ...'ın belirtilen adreste butik olmadığını görünce dolandırıldığını anladığı sanıkların bu şekilde üzerine atılı suçu işlediği iddia olunan somut olayda; sanık savunmaları, katılan beyanları, tanık anlatımı, teşhis tutanağı, hts kayıtları ve tüm dosya kapsamına göre sanıkların mahkumiyetine ilişkin mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıkların suçun sübut bulmadığına yönelik temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 16/06/2020 tarihinde oybirliğiyle karar verildi.
