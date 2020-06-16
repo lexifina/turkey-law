@@ -1,0 +1,13 @@
+3. Hukuk Dairesi 2020/954 E. , 2020/3033 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki menfi tespit davasının mahkemece yapılan yargılaması sonucunda, davanın reddine yönelik olarak verilen hükmün, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içindeki kağıtlar okunup gereği düşünüldü.
+Y A R G I T A Y K A R A R I
+Davacı, ... 3. Asliye Hukuk Mahkemesi'nde açtığı dava ile menfi tespit isteminde bulunmuştur.
+Mahkemece; sözleşme ile ... Mahkemesi yetkili kılındığı gerekçesiyle yetkisizlik kararı verilmiş, Yargıtay 13. Hukuk Dairesi'nin 20/01/2014 gün 2014/857 Esas, 2014/914 Karar sayılı ilamı ile hüküm vekalet ücreti yönünden düzeltilerek onanmış, yetkisizlik kararının kesinleşmesi üzerine, davanın yargılaması ... 7. Asliye Hukuk Mahkemesi tarafından yürütülerek 02/05/2017 gün ve 2014/265 E- 2017/276 K. sayılı karar ile davanın reddine karar verilmiştir.
+İlk derece mahkemesi kararına karşı istinaf kanun yoluna başvurulmuş, ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi'nin 15/01/2018 tarih, 2018/113 Esas 2018/124 Karar sayılı kararı ile temyiz incelemesinin Yargıtay ilgili dairesince yapılması gerektiği belirtilerek görevsizlik kararı verilmiş, dosyanın Yargıtay ilgili dairesine gönderilmek üzere ilk derece mahkemesine iadesine karar verilmiştir.
+6100 sayılı HMK'nun 373/4 ve geçici 3. maddelerinin düzenleniş amacı, Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce verilen kararlara karşı Yargıtay yoluna başvurulmasını ve karar kesinleşinceye kadar kanun yolu denetiminin Yargıtay tarafından yapılmasını sağlamaktır.
+Diğer bir anlatımla, Yargıtay’ın verdiği bozma kararları üzerine verilen kararların tekrar Yargıtay denetiminden geçmesi, başka bir deyişle Yargıtay kararının istinaf yolu ile denetlenmesinin önüne geçilmesi amaçlanmıştır.
+Somut uyuşmazlıkta; ... Asliye Hukuk Mahkemesinin yetkisizlik kararı Yargıtay 13. Hukuk Dairesinin yukarıda belirtilen ilamı ile onanmış, Yargıtay dosyadan elini çekmiştir. Bu aşamadan sonra, yetkili ... 7. Asliye Hukuk Mahkemesi tarafından esasa ilişkin yargılama yapılıp karar verilmiştir. Aleyhine kanun yoluna gidilen karar, ... 7. Asliye Hukuk Mahkemesinin kararı olup, bu karar ile ilgili olarak Yargıtay’ın bir denetimi söz konusu değildir.
+Bu itibarla, 02/05/2017 tarihinde verilen ve daha önce Yargıtay denetiminden geçmeyen kararın kanun yolu denetimi “ İstinaf “ olup, görevli merciinin bölge adliye mahkemesi olduğu anlaşıldığından, dosyanın ilgili bölge adliye mahkemesine gönderilmek üzere ilk derece mahkemesine İADESİNE, 16/06/2020 tarihinde oy birliği ile karar verildi.
