@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2018/7427 E. , 2020/5828 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : TCK 155/1, 62, 52/2, 53, 58. maddeleri gereğince mahkumiyet
+
+Güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Sanığın katılandan ödünç olarak almış olduğu...plakalı aracı katılanın kendisinden müteaddit defalar istemesine rağmen, aracı geri getirmeyerek uhdesinde tutmak suretiyle güveni kötüye kullanma suçunu işlediği iddia olunan olayda;
+Katılan ve tanık beyanları, sanığın tevilli ikrarı ile sanığın eyleminin uzlaştırma kapsamında kalması nedeniyle usulüne uygun olarak yapılan uzlaştırma işleminde; uzlaştırmanın gerçekleşmediğine dair rapor da göz önünde bulundurularak dosya kapsamına göre; mahkemece sanığa atılı suçun sübut bulduğuna dair verilen mahkumiyet hükmünde bir isabetsizlik görülmemiş olup gerekçeli kararda adli para cezasının ödenmemesi halinde hapse çevrileceğinin ihtar edilmesi hususunun Ceza Genel Kurulu'nun 23/01/2018 karar tarihli 2015/962 esas ve 2018/16 karar numaralı ilamında da belirtildiği üzere; 5237 sayılı TCK'nın 52/4. maddesindeki düzenlemeye aykırı olmaması ve 5275 sayılı Kanun'un 106/3. maddesinde 18/06/2014 tarihinde yapılan değişikliğin infaz aşamasında gözetileceğinden bozma nedeni yapılmamış ve tebliğnamenin bu yöndeki düzeltilerek onama düşüncesine iştirak edilmemiştir.
+Sanığın tekerrüre esas alınan ... 1. Asliye Ceza Mahkemesinin 2007/266 E, 2009/217 K. sayılı ilamına konu TCK’nın 151/1. maddesindeki mala zarar verme suçunun 02/12/2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nin 253. maddesine göre uzlaşma kapsamına alındığı anlaşılmakla; bu suç yönünden uyarlama yargılaması yapılıp yapılmadığı araştırılıp tekerrür hükümlerinin uygulanıp uygulanmayacağı hususunun infaz aşamasında gözetilmesi mümkün görülmüştür.
+
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın sair temyiz itirazlarının reddine, ancak;
+Önceki hükmün sanık tarafından temyiz edilmesi üzerine bozmanın sanık lehine olması nedeniyle bozma sonrasında yapılan yargılama giderinin sanığa yükletilemeyeceğinin gözetilmemesi,
+Yasaya aykırı olduğundan, hükmün CMUK’nun 321. maddesi gereğince BOZULMASI, ancak bu husus yeniden yargılanmayı gerektirmediğinden, aynı yasanın 322. maddesi uyarınca, hüküm fıkrasında yer alan yargılama giderine ilişkin bölümün çıkartılarak yerine "Bozma kararı öncesi, yargılama giderlerinin sanık üzerinde bırakılmasına, bozma kararı sonrası yapılan yargılama giderleri ve uzlaştırma giderlerinin ise hazine üzerinde bırakılmasına" cümlesinin eklenmesi suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 16/06/2020 tarihinde oybirliğiyle karar verildi.
