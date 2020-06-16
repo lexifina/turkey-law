@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2018/7086 E. , 2020/5892 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK 157/1, 62, 52, 50. maddeleri gereği mahkumiyet
+
+Dolandırıcılık suçundan sanıklar hakkında verilen mahkumiyet hükümleri sanıklar tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Olay tarihinde sanık ... ve temyiz kapsamı dışındaki sanık ...’in zeytinyağı satın almak bahanesi ile katılanın yanına geldikleri ve...in kendisini .....’in ise ...olarak tanıtıp 1500kg zeytinyağının teslimi...’de olacak şekilde alımı konusunda katılanla anlaştıkları, yapılan anlaşmaya istinaden katılanın 28/12/2010 tarihinde yanında kardeşi Mehmet olduğu halde zeytinyağlarını sanıklara teslim edip parasını almak üzere ... plaka sayılı araç ile yola çıktıkları,...ilçesi çıkışında kaza yapmaları üzerine katılan ...'in sanık ...'le irtibata geçtiği ve sanık ...'in kaza yerine gelerek zeytinyağlarını kendi aracına yükleyip katılan ... ile...'ye geldikleri, burada kendisini ...olarak tanıtan sanık ... ile temyiz kapsamı dışındaki sanık ... ve kendisini Metin olarak tanıtan sanık .....r'ın karşıladığı, sanıkların katılana zeytinyağı yüklü kamyonun depoya götürüleceği kendilerinin ise bankadan katılana parayı ödeyeceklerini söyledikleri ve bir müddet katılanı araba il...ye içinde dolaştırdıktan sonra bir bahane ile yanından ayrılıp ortadan kayboldukları, bu suretle katılanı dolandırdıkları, tarafların uzlaşamadıkları anlaşılmakla, mahkemenin kabul ve uygulamasında isabetsizlik bulunmamıştır.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanıkların temyiz itirazlarının reddi ile hükmümlerin ONANMASINA, 16/06/2020 tarihinde oybirliğiyle karar verildi.
