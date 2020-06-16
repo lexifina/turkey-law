@@ -1,0 +1,9 @@
+9. Hukuk Dairesi 2020/1277 E. , 2020/5647 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL ANADOLU 2. İŞ MAHKEMESİ
+
+YARGITAY KARARI
+7036 sayılı İş Mahkemeleri Kanunu'nun geçiş hükümlerini düzenleyen Geçici 1. maddesinin dördüncü bendine göre ilk derece mahkemeleri tarafından bu Kanunun yürürlüğe girdiği 25.10.2017 tarihinden önce verilen kararlar, karar tarihindeki kanun yoluna ilişkin hükümlere tabidir.
+7036 sayılı Yasanın 8. maddesinde, diğer kanunlardaki hükümler saklı kalmak kaydıyla temyiz edilemeyen kararlar arasında 4857 sayılı Kanunun 20. maddesi uyarınca açılan fesih bildirimine itiraz davası da sayılmıştır.
+Dosya içeriğinden ilk derece mahkemesince davanın kabulüne karar verildiği, bu karara karşı davalılar vekilleri tarafından istinaf kanun yoluna başvurulduğu, Bölge Adliye Mahkemesince 7036 sayılı Kanunun 8/a maddesi uyarınca kesin olmak üzere ilk derece mahkemesi kararının kaldırılarak davanın kabulüne karar verildiği, davalı ... Motorlu Araçlar İnş. Taah. Ve Tic. Ltd. Şti. vekili tarafından Bölge Adliye Mahkemesi gerekçeli kararında “davalıdan” şeklinde tesis edilen hükmün “davalılardan” şeklinde düzeltilmesinin talep edildiği, Bölge Adliye Mahkemesince bu talebin kabul edilerek 13.01.2020 tarihli “tavzih karar evrakı” oluşturulduğu, tavzih kararına karşı diğer davalı ...’nın temyiz isteminde bulunduğu anlaşılmaktadır.
+Davalı T.C. ... tarafından temyiz isteminde bulunulan Bölge Adliye Mahkemesi tavzih kararının temyiz edilemeyen ve bu anlamda kesin olan “işe iade” kararına ilişkin olup, kesin karara ilişkin tavzih kararının da 7036 Sayılı İş Mahkemeleri Kanunu'nun 8/1-a bendine göre temyiz edilemeyen kararlardan olması sebebiyle, bu karara yönelik TEMYİZ İSTEMİNİN REDDİNE, peşin alınan temyiz harcının istek halinde ilgilisine iadesine, dosyanın İlk Derece Mahkemesi'ne, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, 16/06/2020 tarihinde oy birliğiyle karar verildi.
