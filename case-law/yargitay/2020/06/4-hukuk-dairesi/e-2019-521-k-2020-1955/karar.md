@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2019/521 E. , 2020/1955 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... ve diğerleri vekili Avukat ... tarafından, davalı ... aleyhine 29/04/2010 gününde verilen dilekçe ile kişilik haklarının ihlali nedeniyle manevi tazminat istenmesi üzerine yapılan yargılama sonunda; davanın reddine dair verilen 19/06/2018 günlü kararın Yargıtayda duruşmalı olarak incelenmesi davacılar vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 16/06/2020 duruşma günü için yapılan tebligat üzerine duruşmalı temyiz eden davacılar adına gelen olmadı. Karşı taraftan davalı asıl ... geldi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hâkimi tarafından hazırlanan rapor ile dosya içerisindeki kâğıtlar incelenerek gereği düşünüldü.
+Gerekçeli karar başlığına dava tarihi olarak 29/04/2010 yazılması gerekirken 12/09/2017 yazılmış olmasının maddi hatadan kaynaklandığı ve mahallinde düzeltilebileceği anlaşılmakla, bu husus bozma nedeni yapılmamıştır.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre davacılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 16/06/2020 gününde oy birliğiyle karar verildi.
