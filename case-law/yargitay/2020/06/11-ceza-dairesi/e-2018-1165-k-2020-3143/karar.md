@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2018/1165 E. , 2020/3143 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Kocaeli 4. Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+HÜKÜM : Mahkumiyet
+
+Katılan vekilinin temyiz talebinin, sanık hakkında kurulan mahkûmiyet hükmü nedeniyle avukatlık ücreti tayin edilmesi gerektiğine yönelik olduğu anlaşıldığından, aynı takvim yılı içinde, farklı beyanname dönemlerinde birden fazla sahte fatura kullanma eyleminin zincirleme suç oluşturduğunun ve sanık hakkında TCK'nin 43. maddesinin uygulanması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamış, 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas, 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Kocaeli Cumhuriyet Başsavcılığı'nın 27.12.2013 tarihli, 2013/9240 esas sayılı iddianamesi ile mütalaa ve vergi suçu raporuna uygun olarak sanık hakkında, “2008 takvim yılında sahte fatura kullanma” suçundan kamu davası açıldığı, sanık hakkında temyize konu kararın gerekçesinde, sadece bir bölümde ''düzenlediği'' şeklindeki maddi hata dışında esasen sanığın 2008 takvim yılında sahte fatura kullandığı ve bu şekilde vergi usul kanununa muhalefet suçunu işlediğinin kabul edildiği anlaşılmıştır.
+Yapılan yargılamaya, gerekçeli kararda gösterilen delillere, mahkemenin kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafinin yerinde görülmeyen diğer temyiz nedenlerinin reddine; ancak:
+Sanığın mahkûmiyetine karar verildiği halde, kendisini vekil ile temsil ettiren katılan lehine, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca maktu avukatlık ücretine hükmolunmaması,
+Yasaya aykırı, katılan vekilinin ve sanık müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun’un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına "katılanın kendisini vekil ile temsil ettirdiği anlaşıldığından, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir edilen 1500-TL avukatlık ücretinin sanıktan alınıp, katılana verilmesine" ibaresinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 16.06.2020 tarihinde oy birliği ile karar verildi.
