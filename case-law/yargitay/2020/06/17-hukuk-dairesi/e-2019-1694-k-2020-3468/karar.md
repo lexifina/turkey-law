@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2019/1694 E. , 2020/3468 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İzmir Bölge Adliye Mahkemesi 11. Hukuk Dairesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davalı vekilince istenmiş olmakla duruşma için tayin edilen 16/06/2020 Salı günü davacı vekili Av. ... geldi. Davalı tarafından gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davacı vekili dinlendikten sonra vaktin darlığından dolayı işin incelenerek karara bağlanması başka güne bırakılmış olup dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, 23.01.2015 tarihinde davalının trafik sigortacısı olduğu aracın dava dışı... sevk ve idaresindeyken, park halindeki araca çarpmasıyla gerçekleşen kazada sigortalı araçta yolcu olarak bulunan davacının maluliyete uğrayacak şekilde yaralandığını, davalının davacının gerçek maluliyet zararının altında ödeme yaptığını beyanla, belirsiz alacak olarak 1.000,00 TL kalıcı iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek avans faiziyle davalıdan tahsiline karar verilmesini talep ve dava etmiş, bedel artırım dilekçesiyle talebini 66.515,24 TL'ye artırmıştır.
+Davalı vekili, 02.11.2015 tarihinde davalıya ibraname karşılığı 16.964,00 TL ödendiğini, fahişlik söz konusu olmadığı için ibranamenin iptalinin söz konusu olmayacağını, müterafik kusurun bulunup bulunmadığının mahkemece tespitinin gerektiğini beyanla, davanın reddini savunmuştur.
+Mahkemece; iddia, savunma, toplanan deliller ve benimsenen bilirkişi raporuna göre; davanın kabulü ile davacının daimi iş gücü kaybı ile geçici işgöremezlik
+süresinden kaynaklı 66.515,24 TL maddi tazminatın 27/10/2015 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş; karara karşı davalı vekili tarafından istinaf kanun yoluna başvurulmuştur.
+İzmir Bölge Adliye Mahkemesi 11. Hukuk Dairesince; davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmiş; Bölge Adliye Mahkemesi kararı davalı vekili tarafından temyiz edilmiştir.
+İlk Derece Mahkemesi'nce verilen karara yönelik olarak davalı vekili tarafından yapılan istinaf başvurusu üzerine HMK'nın 355 vd. maddeleri kapsamında yöntemince yapılan inceleme sonucunda Bölge Adliye Mahkemesi'nce esastan verilen nihai kararda, dosya kapsamına göre saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kurallarına aykırı bir yön olmadığı gibi HMK'nın 369/1. ve 371. maddelerinin uygulanmasını gerektirici nedenlerin de bulunmamasına göre, usul ve yasaya uygun Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının ilk derece mahkemesine, kararın bir örneğinin ise Bölge Adliye Mahkemesi'ne gönderilmesine ve 2.540,00 TL vekalet ücretinin davalıdan alınarak duruşmada vekille temsil olunan davacıya verilmesine, aşağıda dökümü yazılı 3.407,73 TL kalan onama harcının temyiz eden davalıdan alınmasına, 16/06/2020 gününde oybirliğiyle karar verildi.
