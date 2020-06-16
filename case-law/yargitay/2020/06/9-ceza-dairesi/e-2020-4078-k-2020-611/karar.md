@@ -1,0 +1,12 @@
+9. Ceza Dairesi 2020/4078 E. , 2020/611 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Tefecilik yapmak
+Hüküm : TCK'nın 241/1, 43/1, 62/1, 52/2-4, 53/1. maddeleri gereğince mahkumiyet
+
+Sanığın POS tefeciliği suçunu işlediği iddiasıyla açılan kamu davasında, dosya incelenerek gereği düşünüldü:
+Hazinenin bu suçun mağduru olduğu, bu sıfatının gereği olarak CMK'nın 234/1-b maddesi gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için duruşmadan haberdar edilmesi gerektiği halde, iddianamenin ve duruşma gününün Hazineye tebliğ edilmemesi suretiyle CMK'nın 233 ve 234. maddelerine aykırı davranılarak davaya katılma hakkının kısıtlandığı, Hazineye yalnızca gerekçeli kararın tebliğ edildiği ve Hazinenin 26.06.2018 havale tarihli dilekçesi ile katılma talebinde bulunduğu anlaşılmakla, CMK'nın 237/2 ve 260/1. maddeleri gereğince Hazinenin davaya katılmasına karar verildikten sonra gereği düşünüldü:
+Karar başlığında hatalı olarak gösterilen suç tarihinin, ifadesine başvurulan tanıkların en son işlem tarihi olan 30.12.2008 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+5237 sayılı TCK’nın 53. maddesinin uygulanmasında, Anayasa Mahkemesi’nin 08.10.2015 gün 2014/140 Esas, 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+1136 sayılı Kanun’un 168 ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13/5.maddesi uyarınca, kendisini vekille temsil ettiren katılan Hazine lehine hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca maktu vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin ve katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA; ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına, "Katılanın kendisini vekil ile temsil ettirdiği anlaşıldığından hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 1500 TL vekalet ücretinin sanıktan alınıp katılan Hazineye verilmesine" ibaresinin eklenmesi suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 16.06.2020 tarihinde oy birliği ile karar verildi.
