@@ -1,0 +1,10 @@
+9. Hukuk Dairesi 2020/1406 E. , 2020/5675 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL ANADOLU 2. İŞ MAHKEMESİ
+
+Yerel mahkemenin yukarıda tarih, esas ve karar numarası belirtilen karar, duruşmalı olarak temyiz edilmiş, dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 03/12/2019 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmiştir. Duruşma günü davacı adına avukat ... ile karşı taraf adına avukat ... geldiler. Duruşmaya başlanarak hazır bulanan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek dosya incelendi, gereği konuşulup düşünüldü.
+YARGITAY KARARI
+Dairemizin 2017/19833 E. 2019/21504 K. ve 03/12/2019 tarihli ilamı ile dosya arasında olmayan ve incelenmesi gerekli görülen, taraflar arasındaki iş sözleşmesinin 10. ve devamı maddelerinde sözü geçen "Bilgi Güvenliği Yönetmeliği" ile taraflar arasındaki iş sözleşmesinin 2. eki olarak belirtilen "... Türkiye'nin Bilgi Güvenliği Politikası"nın temin edilmesi ve sözü edilen sözleşme eki ile Yönetmeliğin davacıya tebliğ edilip edilmediği hususunun tespiti gerektiği, belirtilerek dosyanın Bölge Adliye Mahkemesi'ne geri çevrilmesine karar verilmiştir.
+Geri Çevirme kararı üzerine, davalı vekili geri çevirmeye konu belgelerin davalıya tebliğ edilmediğini bildirmiştir. Öte yandan söz konusu belgelerin temini için İlk Derece Mahkemesince davacı adresine müzekkere gönderilmiş ise de "ayrılmıştır, kapanmıştır" şerhi ile evrakın tebliğ edilemediği ve bu hali ile dosyanın Dairemize gönderildiği görülmüştür.
+Her ne kadar davacı adresinin kapalı olduğu belirtilse de davacının vekili olup, geri çevirme kararına konu belgeler davacı vekilinden sorulmalı vekilin temin edememesi halinde ise davacı işverenin geçerli adresi vekilden sorularak karar gereği yerine getirilmelidir.
+Yukarıdaki belirtilen eksikliğin giderilmesi İlk Derece Mahkemesinden istenilip temin edilen belgeler dosyaya eklendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın Bölge Adliye Mahkemesine 2. kez GERİ ÇEVRİLMESİNE, 16/06/2020 tarihinde oybirliğiyle karar verildi.
