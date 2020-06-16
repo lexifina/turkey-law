@@ -1,0 +1,17 @@
+16. Ceza Dairesi 2019/9201 E. , 2020/2683 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 53, 58/7-9, 63, 3713 sayılı Kanunun 5. maddeleri uyarınca mahkumiyet kararına yönelik istinaf başvurusunun
+düzeltilerek esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvuruları süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Sanığın duruşmalı inceleme isteminin, İlk Derece Mahkemesinde, silahların eşitliği ve çelişmeli yargılama ilkesi doğrultusunda, savunmaya yeterli imkanın sağlanması ve bu hakkın etkin şekilde kullandırılmış olması, temyiz denetiminde sınırsız şekilde yazılı savunma imkanının kullanılabilme olanağının bulunması karşısında savunma hakkının kısıtlanması söz konusu olmadığından, 01.02.2018 tarihli ve 7079 sayılı Kanunun 94. maddesi ile değişik CMK’nın 299/1. maddesi uyarınca takdiren REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu anlaşılmakla; sanık ve müdafiinin temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden sair temyiz itirazların esastan reddine, ancak;
+1- Anayasanın 138/1. maddesi hükmü, TCK'nın 61/1. maddesinde düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerle aynı Kanunun 3/1. maddesi uyarınca; suçun işleniş biçimi, işlendiği yer ve zaman, meydana gelen tehlikenin ağırlığı göz önünde bulundurularak, hakkaniyete uygun bir ceza tayini gerektiği gözetilmeden yetersiz gerekçe ile teşdidin derecesinde yanılgıya düşülerek yazılı şekilde karar verilmesi,
+2- Aynı suçtan hakkında birden fazla kez yakalama işlemi uygulanan sanık hakkında suç tarihinin, temadinin kesildiği 2. yakalama tarihi olan "13.02.2018" tarihi yerine Bölge Adliye Mahkemesinin gerekçeli karar başlığında "17.07.2016", İlk Derece Mahkemesinin gerekçeli karar başlığında "21.07.2016" olarak gösterilmeleri,
+3- İlk Derece Mahkemesi tarafından yapılan duruşmalara ilişkin SEGBİS çözüm tutanağı düzenleyen bilirkişiye ödenen ücretin yargılama gideri olarak sanığa yükletilemeyeceğinin gözetilmemesi ve 1. celseye ilişkin iki ayrı bilirkişi raporu düzenlenip ücretinin sanığa yükletilmesi,
+Kanuna aykırı, sanık ve müdafiinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı CMK'nın 302/2. maddesi uyarınca BOZULMASINA, sanığın tutuklulukta geçirdiği süre, bozma nedeni, atılı suç için kanun maddelerinde öngörülen ceza miktarı ve mevcut delil durumu gözetilerek tahliye talebinin reddi ile tutukluluk halinin devamına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın İstanbul 23. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için İstanbul Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.06.2020 tarihinde oybirliğiyle karar verildi.
