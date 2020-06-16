@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2019/2797 E. , 2020/9712 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 5411 sayılı Bankacılık Kanununa Aykırılık
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+İncelenen dosya içeriğine göre ise; İstanbul 18. Ağır Ceza Mahkemesi'nin 24/10/2014 tarih ve 2012/197 E, 2014/283 K sayılı hükmü ile sanık hakkında verilen mahkumiyet kararının Yargıtay 5. Ceza Dairesi'nin 12/07/2018 tarih, 2016/9128 E. ve 2018/5308 K. sayılı ilamı ile bozularak mahalline gönderildiği anlaşılmıştır.
+Yargıtay Büyük Genel Kurulu'nun 23/01/2020 tarih ve 2020/1 sayılı kararının Yargıtay Ceza Daireleri İş bölümü'nü düzenleyen II no'lu bölümün, Ortak Hükümler başlığının 5. bendinde, "Ceza Daireleri, yürürlük tarihinden önce kendisine gelen ve daha önceden gelip de bozma ya da her ne suretle olursa olsun daire dışına gönderilen işleri sonuçlandırır. İşin birden fazla dairece temyiz incelemesinin yapıldığı hallerde ise temyiz incelemesi, işi daire dışına gönderen dairece yapılır. Daha önce başka dairelerde görülmekte olup da dairesi değiştirilen dava dosyaları mevcut hâlleriyle ilgili daireye/dairelere gönderilir. Bu iş bölümünün yürürlüğe girmesinden önce Yargıtay incelemesinden geçmiş ya da geri çevirme kararına konu olmuş bulunan dosyaların, tekrar Yargıtay’a gelmesi halinde yada olağanüstü yasa yollarından kaynaklanan taleplerde inceleme bu iş bölümüne göre görevli daire/daireler tarafından yapılır." hükmüne yer verilmiştir.
+Açıklanan nedenlerle Yargıtay Kanunu'nun Değişik 14. maddesi ve Yargıtay Büyük Genel Kurulu'nun 09/02/2012 tarih ve 2012/1 sayılı kararı gereğince temyiz incelemesi Yüksek (5.) Ceza Dairesi'nin görevi dahilinde olduğundan Dairemizin GÖREVSİZLİĞİNE, görev konusunda uyuşmazlığın çözümü için dosyanın Yargıtay Başkanlar Kurulu'na sunulmak üzere Yargıtay Cumhuriyet Başsavcılığı'na GÖNDERİLMESİNE, 16/06/2020 tarihinde oy birliğiyle karar verildi.
