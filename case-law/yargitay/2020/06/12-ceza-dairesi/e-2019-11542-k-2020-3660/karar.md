@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/11542 E. , 2020/3660 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesi gereğince TCK'nın 179/3. maddesi delaletiyle 179/2, 62/1, 53 maddeleri gereği mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, TCK'nın 179/3 maddesi delaletiyle 179/2, 62/1, 53 maddeleri gereğince 1 ay 20 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tabi tutulmasına dair Kapatılan Bolu 2. Sulh Ceza Mahkemesinin 08.10.2013 tarihli ve 2013/503 esas, 2013/553 karar sayılı kararının 13.11.2013 tarihinde kesinleşmesine müteakip sanığın denetim süresi içinde 07.01.2016 tarihinde TCK'nın 125/1-4. maddesinde tanımlanan alenen hakaret suçunu işlediği ve Bolu 4. Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 24.03.2016 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Kapatılan Bolu Sulh Ceza Mahkemesinin 08.10.2013 tarihli ve 2013/503 esas, 2013/553 karar sayılı kararını kapsayan dosya incelendi.
+Olay günü sanığın idaresindeki aracıyla, alkollü şekilde suç ihbarında bulunmak üzere trafik ekiplerinin bulunduğu yere intikal ettiği anlaşılmakla, yapılan ölçümde güvenli sürüş yeteneğini ortadan kaldıracak şekilde 3,30 promil alkollü olarak araç kullandığı tespit edilen sanık hakkında,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın suçun oluşmadığına ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun ONANMASINA, 16/06/2020 tarihinde oy birliği ile karar verildi.
