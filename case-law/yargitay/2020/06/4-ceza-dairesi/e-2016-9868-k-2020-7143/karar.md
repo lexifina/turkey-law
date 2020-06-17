@@ -1,0 +1,15 @@
+4. Ceza Dairesi 2016/9868 E. , 2020/7143 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralamaya teşebbüs, tehdit
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, sanık hakkında hakaret suçundan açılan kamu davası ile ilgili zamanaşımı süresi içerisinde mahkemesince bir karar verilebileceği değerlendirilerek dosya görüşüldü:
+A- Sanığa yükletilen kasten yaralamaya teşebbüs suçundan dolayı kararda öngörülen cezaların nitelik ve niceliğine göre, verildiği tarih itibariyle hükümlerin temyiz edilemez olduğu anlaşıldığından, 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK’nın 317. maddeleri uyarınca sanık ...'in TEMYİZ İSTEĞİNİN REDDİNE,
+B- Sanık hakkında tehdit suçlarından kurulan mahkumiyet hükümlerine yönelik temyize gelince,
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir,
+Ancak;
+1-Sanığın, suç tarihinde eşi olan ...'e yönelik kasten yaralama ve her iki katılana yönelik tek fiille TCK'nın 106/1-1. cümlesi kapsamındaki tehdit eylemini gerçekleştirdiğinin kabul edilmesi, tehdit eyleminin uzlaşma kapsamında bulunmayan katılan ...'ye yönelik TCK'nın 86/2-3.a maddesinde düzenlenen kasten yaralama eylemi ile birlikte gerçekleşmesi nedeniyle uzlaşma hükümlerinin uygulanamayacağı bir an için düşünülse de, 7188 sayılı Kanunun 26. maddesi ile CMK'nın 253/3. maddesinde "uzlaşma kapsamına giren bir suçun bu kapsama girmeyen bir başka suçla birlikte aynı mağdura karşı işlenmiş olması halinde uzlaşma hükümleri uygulanmaz" şeklinde düzenleme yapılması ve 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma kapsamına alınmış olması karşısında, sanığın katılan ...'e yönelik TCK'nın 86/2, 86/3-a maddesi kapsamında eşe karşı kasten yaralama ve TCK'nın 106/1-1. cümlesi kapsamındaki tehdit eylemi gerçekleştirdiğinin kabulü nedeniyle 7188 sayılı Kanunun 26. maddesi doğrultusunda sanığın katılan ...'e yönelik tehdit eylemi açısından uzlaştırma işlemlerinin yapılması ve tehdit suçundan uzlaşmanın gerçekleşmesi durumunda, diğer katılan ...'e yönelik tehdit suçunda TCK'nın 43/2. maddesinin uygulanamayacağının gözetilmesi zorunluluğu,
+2- Kabule göre de; sanığın, tehdit eylemlerini her iki katılana yönelik tek eylemle gerçekleştirmesi karşısında, cezanın TCK'nın 43/2. maddesince artırılması gerektiği gözetilmeden, sanık hakkında TCK madde 106/1-1. cümle uyarınca katılan sayısınca hükümler kurularak fazla ceza tayini,
+Kanuna aykırı ve sanık ...'in temyiz itirazları bu nedenle yerinde görülmüş olduğundan, HÜKÜMLERİN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 17/06 /2020 tarihinde oybirliğiyle karar verildi.
