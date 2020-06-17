@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2020/1729 E. , 2020/3476 K.
+
+"İçtihat Metni" ... adına Av. ... ile ... Linyitleri İşletmesi adına Av. ... 2-... adına Av. ... 3-... adına Av. ... 4-... adına Av. ... arasındaki dava hakkında İzmir Bölge Adliye Mahkemesi 10. Hukuk Dairesi’nden verilen 30.06.2017 günlü ve 2016/54 Esas, 2017/855 K. sayılı hükmün Dairemizin 18.12.2019 tarih ve 2017/5010 E. - 2019/10022 K. sayılı ilâmı ile onanmasına karar verilmiştir. Davalılardan ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+5521 sayılı İş Mahkemeleri Kanununun 8. maddesinin son fıkrasında, iş mahkemelerinden verilen hükümlerin Yargıtay tarafından incelenip karara bağlanmasından sonra bu kararlara karşı karar düzeltme yoluna başvurulamayacağı öngörülmüş olup, özellikle onama ilamında herhangi bir maddi hata da bulunmadığından, davacı vekilinin karar düzeltme istemi niteliğini taşıyan başvurusunun reddi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle karar düzeltme isteminin REDDİNE, 17/06/2020 gününde oybirliğiyle karar verildi.
