@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2017/1428 E. , 2020/4821 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, ... Üniversitesi Hukuk Fakültesi’nde öğrenim gördüğünü, davalı tarafça parasını ödediği ancak başarısız olduğu derslerin yazın açılan ders programları ile tekrar alınması nedeniyle fazladan eğitim ücreti alındığını belirterek; haksız olarak tahsil edilen yaz okulu ücretlerinin davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulü ile 19.300,00 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalından alınarak davacıya verilmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Taraflar arasındaki uyuşmazlık, davacı öğrencinin davalı vakıf üniversitesinde öğrenim gördüğü 2004-2013 yılları arasında başarısız olduğu derslerin yazın açılan eğitim programlarında tekrar alması nedeniyle yaz okulu ücreti adı altında davalı tarafından tahsil edilen bedelin haklı olup olmadığına ilişkindir. Yüksek Öğretim Kurulu Başkanlığı’nın 19.06.2012 tarihli kararı ile yıllık ve yarıyıllık sınav takvimi uygulayan tüm yüksek öğretim kurumlarında 2011-2012 akademik yılından itibaren geçerli olmak üzere tüm öğrencilere bütünleme sınav hakkı tanınmasına karar verilmiş olup, davalı üniversite tarafından 2012 yılından itibaren bütünleme sınavı uygulanmasına geçilmiştir. Davacının öğrenim gördüğü 2004-2011 yılları arasında davalı tarafından başarısız olunan derslere ilişkin bütünleme sınavı hakkı tanınacağına ilişkin yasal bir zorunluluk yoktur. Davacının öğrenimine devam ettiği 2011-2013 eğitim döneminde ise bütünleme hakkı tanınmıştır. Bu durumda davacının başarısız olduğu bu dersleri ilgili döneme karşılık gelen bir sonraki akademik dönemde dönem ücreti dışında başka ücret ödemeden alma imkanı varken kendi isteği ile isteğe bağlı ve ücretli olarak açılan yaz okulunda almayı tercih etmesi nedeniyle ödediği bedelin iadesini isteyemez. Davalı tarafından alınan ücret usulüne uygundur. O halde mahkemece, açılan davanın reddine karar verilmesi gerekirken, yazılı gerekçe ile davanın kabulüne karar verilmiş olması usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davalı yararına BOZULMASINA, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 17/06/2020 gününde oybirliğiyle karar verildi.
