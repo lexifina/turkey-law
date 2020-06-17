@@ -1,0 +1,42 @@
+T.C.
+İSTANBUL
+1.ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO: 2020/146 Esas
+KARAR NO: 2020/199 Karar
+
+DAVA:İtirazın İptali
+DAVA TARİHİ:09/12/2014
+KARAR TARİHİ:17/06/2020
+
+Mahkememizde görülmekte olan İtirazın İptali davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA/
+Davacı vekili dava dilekçesinde özetle; dava dışı kredi borçlusu .... A.Ş. nin müvekkili bankaya devrinden önce ... A Ş. ile aralarında imzalanan Genel Kredi Sözleşmelerine istinaden kredi kullandırıldığını, davalı/borçluların ise mezkur sözleşmeyi müşterek borçlu ve müteselsil kefil sıfatıyla imzaladıklarından borcun kefil olduğu meblağ ve ferilerinden ayrıca sorumlu olduklarını borçlulara gönderilen ....Noteriliğinin 07.10.1993 tarih ve ... yevmiye nolu ihtarnamesinin keşide edildiğini, ihtarname ile verilen süre içerisinde taleplerinin borçlular tarafından yerine getirilmediği gibi herhangi bir ödemenin vuku bulmadığını, alacağın tahsili amacıyla ....İcra Müdürlüğünün ... Esas sayılı dosyasıyla ilamsız icra takibi başlatıldığını, davalı/borçluların asıl alacağa faiz ve tüm ferilerine itiraz ettiklerini, itirazlarının haksız kötü niyetli ve takibi sürüncemede bırakma gayesine yönelik olduğunu, davalı borçluların haksız ve kötü niyetli itirazların iptaline, davalıların icra inkar tazminatına mahkumiyetine karar verilmesini talep ve dava etmiştir.
+SAVUNMA/
+Davalı vekili cevap dilekçesinde özetle; davaya karşı zamanaşımında bulunduklarını, müvekkilinin kesinleşmiş İflas kararlarından anlaşılacağ üzere halen müflis durumunda olduğunu, adına kayıtlı hiçbir taşınır veya taşınmaz hiçbir mal varlığının olmadığını, tüm bu nedenlerden dolayı gerçeklere, usul ve yasalara aykırı taleplere dayalı davanın öncelikle zamanaşımı yönünden olmak üzere esasen tümüyle reddine, haksız takip ve dava nedeniyle müvekkili lehine tazminata hükmedilmesine karar verilmesini talep etmiştir.
+DELİLLER VE GEREKÇE/
+Dava, İİK m.67'de düzenlenen itirazın iptali davasıdır.
+Mahkememizin 19/10/2016 tarih, ... Esas ve ... Karar sayılı kararı ile; "Tüm dosya kapsamı dikkate alınarak; Her nekadar davacı taraf mahkememizde İtirazın İptali davası açmış ise de;davacının iddiasının dava dışı ....A.Ş. İle davacı bankaya devredilen ... A.Ş. arasında Genel Kredi Sözleşmesi ile Kredi kullandığı,davalıların Sözleşmeyi Müşterek Borçlu ve Kefil sıfatıyla imzaladıkları,Borçlu ve Kefillerin borcu ödememesi üzerine davacı tarafça başlatılan icra takibine itiraz edilmesi üzerine icra takibinin durduğu;davacı tarafın davasının yasal dayanağının İ.İ.K.' nun 67.md ifadesini bulan İtirazın iptali davası olduğu ve davanın hak düşürücü süre içinde açıldığı görülmüş olmakla birlikte davalıların gerek icra dosyasına yaptıkları itiraz ile gerekse mahkememize hitaben verdikleri cevap dilekçesi ile açıkça belirtikleri üzere davalalılar hakkında Mahkememizin ... Karar sayılı ilamı ile iflaslarına karar verildiği, iflasın Mahkememizin ... Karar sayılı ilamı ile 29/09/1998 Tarihi itibariyle kapatıldığı anlaşılmakla alacaklının 2004 Sayılı Kanunun 251.md/2f uyarınca Müflis yeni mal iktisap etmediği sürece alacaklının yeni takip talebinde bulunamayacağı, davacı tarafın davalıların yeni mal iktisap ettiği yönünde bir iddiasının olmadığı bu şekilde açılmış bir takip olduğu taktirde ancak borçlunun ödeme emrine yeni mal iktisap etmediği yolunda itirazda bulunması halinde ihtilafın icra mahkemesinde genel hükümler ve basit yargılama usulüne göre karara bağlanacağı hususu gözönünde bulundurularak davacı tarafın davasının reddi yönünde aşağıda ki şekilde hüküm tesis edilmiştir. Davalı tarafça kötüniyet tazminat talebinde bulunulmuş ise de; alacağı TMSF'den devralmış olan ve böylece TMSF'nin halefi durumunda bulunan davalının 5411 sayılı Bankacılık Yasasının 138. mad. uyarınca İİK'nunda hükme bağlanan tazminatlardan sorumlu tutulamayacağı hususu sabit bulunduğundan kötüniyet tazminat talebinin reddine karar verilmiştir." şeklindeki gerekçe ile davanın reddine karar verilmiş ise de davacının iş bu karar aleyhine İstinaf kanun yoluna başvurması neticesinde İstanbul BAM 16. HD'nin 13/02/2020 tarih 2017/3987 Esas ve 2020/357 Karar sayılı kararı ile; "İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.
+Davacı vekili takibin dayanağının dava dışı müflis şirketin genel kredi sözleşmelerine istinaden nakdi ve gayrinakdi borçtan kaynaklandığını iddia etmiş olup 07.10.1993 tarihli ihtarname örneğini sunmuştur.
+Davalılar yönünden ...ATM ... Karar sayılı iflas kararı kesinleşmiş (dava dışı asıl borçlu şirket yönünden ....ATM ...K sayılı ilamı) ve iflasın kapatılmasına karar verilmiştir.
+İİK'nın 195/1. Maddesinine göre; "Borçlunun taşınmaz mallarının rehni suretiyle temin edilmiş olan alacaklar müstesna olmak üzere iflasın açılması müflisin borçlarını muaccel kılar. İflasın açıldığı güne kadar işlemiş faiz ile takip masrafları anaya zammolunur." İİK'nın 195. maddesine göre iflas masasına yazılacak alacakların iflas tarihi itibariyle hesaplanıp, belirlenmesi gerekir. İflasın açılması ile ipotekle temin edilen alacaklar hariç, diğer alacaklar muaccel hale gelir ve iflasın açıldığı tarihe kadar işleyen faizler ve takip masrafları da asıl alacağa eklenerek masaya yazılır.
+İflas kapansa dahi İİK'nın 255.maddesi gereğince tasfiye haricinde kalan bir malın tespiti halinde iflas müdürlüğünce her hangi bir merasime gerek kalmaksızın, bu mal satılıp veya hak nakde çevrilip, bedelinin iflasta eksik kalan alacaklılara sıralarına göre dağıtımı yapılacağının düzenlendiği, bu kişilere karşı icra takibi yapılamayacağı, masa haricinde hak ve mal tespit edilmesi halinde ise icra müdürlüğüne başvurulabileceği dikkate alındığında ilk derece mahkemesinin davalı ... yönünden davanın reddine karar verilmesi yerinde görülmüş ve davacı vekilinin bu husustaki istinaf isteminin reddi gerekmiştir.
+Bununla birlikte İİK'nın 251/2. maddesi “... Fakat, müflis yeni mal iktisap etmedikçe hakkında yeniden takip talebinde bulunulamaz. Müflis, bu yeni takip üzerine kendisine gönderilen ödeme emrine yeni mal iktisap etmediği yolunda itiraz ederse, ihtilaf icra mahkemesinde genel hükümler ve basit yargılama usulüne göre karar bağlanır..." hükmünü içermektedir.
+Somut uyuşmazlıkta; ilk derece mahkemesinin gerekçesinin aksine, davacı vekili dava dilekçesinde davalılardan Ahmet Kadri Balanlı'nın iflas tarihinden sonra yeni mal iktisap ettiğini iddia etmiş, davalı vekili ise miras yolu ile intikal eden çok paydaşlı taşınmaz dışında yeni bir mal iktisap iddiasının yerinde olmadığını belirtmiştir. Bu durumda mahkemece, karar tarihinde yürürlükte olan HMK'nın 114/1-c maddesi uyarınca göreve ilişkin dava şartı noksanlığı bulunduğu gerekçesiyle, davanın anılan davalı yönünden tefriki ile HMK 115/2. madde hükmü uyarınca usulden reddine karar verilmesi gerekirken (Aynı yönde Yargıtay 23.HD'nin 2014/7392, 2015/5834 Karar sayılı ilamı) davanın esastan reddine karar verilmesi doğru olmamıştır.
+Açıklanan nedenle davacı vekilinin istinaf isteminin kısmen kabulüne, HMK'nın 353/1-a-3 maddelesi gereğince ilk derece mahkemesinin kararının kaldırılmasına karar vermek gerekmiştir." şeklindeki gerekçe ile mahkememiz kararının kaldırılmasına karar verilmiştir.
+İstinaf kararı akabinde mahkememizin 2020/146 Esası üzerinden kayıt gören davada yürütülün yargılamada istinaf kararı doğrultusunda davalılardan Ahmet Kadri Balanlı yönünden davanın tefrikine karar verilmiş ve bu dosya mahkememizin 2020/276 Esas sayılı dosyası üzerinden kayıt görmüştür.
+Diğer davalı ... yönünden ise ilk karardaki ve istinaf kararındaki gerekçeler ile davanın reddine karar vermek gerekmiştir.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
+Davalı ...'in aleyhine açılan davanın REDDİNE,
+Davacı harçtan muaf olduğundan harç alınmasına yer olmadığına,
+Davalı lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince red edilen miktar üzerinden hesaplanan 3.400,00 TL maktu vekalet ücretinin davacıdan tahsili ile davalıya verilmesine,
+Davacı tarafından yapılan yargılama giderlerinin davacı üzerinde bırakılmasına,
+Taraflarca yatırılan bakiye gider avansının kararın kesinleşmesi halinde yatırana iadesine,
+Davacı vekilinin yüzüne karşı, davalının yokluğunda gerekçeli kararın tebliğ tarihinden itibaren iki hafta içinde İstanbul Bölge Adliye Mahkemesi'nde İSTİNAF yolu açık olmak üzere verilen karar açıkça okunup anlatıldı. 17/06/2020
+
+Katip ...
+e-imza
+
+Hakim ...
+e-imza
