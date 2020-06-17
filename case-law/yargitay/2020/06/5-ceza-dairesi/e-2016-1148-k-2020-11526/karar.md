@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2016/1148 E. , 2020/11526 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet, 6136 sayılı Yasaya muhalefet
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+İddianame yerine geçen görevsizlik kararıyla sanık hakkında zimmet ve 6136 sayılı Yasaya muhalefet suçlarından kamu davası açıldığı, 3628 sayılı Yasanın 17 ve 18. maddelerine göre ilgili kamu kurum veya kuruluşlarının zimmet suçunun zarar göreni oldukları, bu itibarla CMK'nın 234/1-b maddesi gereğince kovuşturma evresinde sahip oldukları davaya katılma ve öteki haklarını kullanabilmeleri için Ulaştırma ve Altyapı Bakanlığı ile Devlet Hava Meydanları İşletmesi Genel Müdürlüğünün dava ve duruşmalardan haberdar edilmeleri gerektiği, diğer yandan aynı Kanunun 260/1. maddesine göre kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği, ancak dosyada adı geçen Bakanlık ile Genel Müdürlüğün duruşmadan haberdar edildiklerine ilişkin bilgi ve belgelere rastlanmadığının anlaşılması karşısında; evvela davanın ve hükmün anılan kurumlara bildirildiğini gösteren bilgi ve belgeler var ise dosya içine konulmasından, aksi halde anılan tebligat noksanlıklarının giderilmesi ile tebellüğ belgelerinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden, hükmün temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlenmesinden sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 17/06/2020 tarihinde oy birliğiyle karar verildi.
