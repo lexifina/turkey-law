@@ -1,0 +1,31 @@
+10. Hukuk Dairesi 2019/6170 E. , 2020/3479 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : İstanbul Bölge Adliye Mahkemesi 34. Hukuk Dairesi
+No : 2019/1145-2019/1588
+İlk Derece
+Mahkemesi : Bakırköy 18. İş Mahkemesi
+No : 2017/431-2019/41
+
+Dava, hizmet tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kısmen kabulüne dair verilen karara karşı davalı ... vekilleri tarafından istinaf yoluna başvurulması üzerine, İstanbul Bölge Adliye Mahkemesi 34. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+İstanbul Bölge Adliye Mahkemesi 34. Hukuk Dairesince verilen kararın, davalılardan Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+I-İSTEM
+Davacı, davalı iş yerinde 1984, 1985 ve 1986 yıllarında kesintisiz çalıştığını belirterek tespitini talep etmiştir.
+II-CEVAP
+Davalı Kurum vekili dosyaya sunduğu cevap dilekçesinde; davanın ispatlanması gerektiğini belirterek davanın reddini talep etmiştir.
+III-MAHKEME KARARI
+A-İLK DERECE MAHKEME KARARI
+İlk derece mahkemesi, Davanın kısmen kabulü ile, davacının davalıya ait işyerinde, kuruma bildirilen süreler dışlanarak; 01.01.1984-31.12.1984, 01.01.1986-31.05.1986 asgari ücretle sigortalı olarak çalıştığının tespitine, karar verilmiştir.
+B-BAM KARARI
+İstanbul Bölge Adliye Mahkemesince, davalı Kurum vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanununun 353/1-b.1 maddesi gereğince esastan reddine karar vermiştir..
+IV-TEMYİZ KANUN YOLUNA BAŞVURU VE NEDENLERİ:
+Kurum vekili kararın bozulmasını talep etmiştir.
+V-İLGİLİ HUKUK KURALLARI VE İNCELEME:
+Davanın yasal dayanağı 506 sayılı Yasanın 79/10. maddesi olup bu tür sigortalı hizmetlerin tespitine ilişkin davaların, kamu düzeniyle ilgili olduğu ve bu nedenle de özel bir duyarlılıkla ve özenle yürütülmesinin zorunlu ve gerekli bulunduğu açıktır. Bu çerçevede, hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyip, gerek görüldüğünde resen araştırma yapılarak kanıt toplanabileceği de göz önünde bulundurulmalıdır.
+506 sayılı Kanunun 79/10. maddesi hükmüne göre; Kuruma bildirilmeyen hizmetlerin sigortalı hizmet olarak değerlendirilmesine ilişkin davanın, tespiti istenen hizmetin geçtiği yılın sonundan başlayarak 5 yıl içinde açılması gerekir. Bu yönde, anılan madde hükmünde yer alan hak düşürücü süre; yönetmelikle tespit edilen belgeleri işveren tarafından verilmeyen veya çalışmaları Kurumca tespit edilemeyen sigortalılar için geçerlidir. Bir başka anlatımla; sigortalıya ilişkin olarak işe giriş bildirgesi, dönem bordrosu gibi yönetmelikte belirtilen belgelerin Kuruma verilmesi ya da çalışmaların Kurumca tespit edilmesi halinde; Kurumca öğrenilen ve sonrasında kesintisiz biçimde devam eden çalışmalar bakımından hak düşürücü sürenin geçtiğinden söz edilemez. Ne var ki; sigortalının Kuruma bildiriminin işe giriş tarihinden sonra yapılması, bir başka ifade ile sigortalının hizmet süresinin başlangıçtaki bir bölümünün Kuruma bildirilmeyerek sonrasının bildirilmesi ve Kuruma bildirimin yapıldığı tarihten önceki çalışmaların, bildirgelerin verildiği tarihide kapsar biçimde kesintisiz devam etmiş olması halinde, Kuruma bildirilmeyen çalışma süresi yönünden hak düşürücü sürenin hesaplanmasında; bildirim dışı tutulan sürenin sonu değil, kesintisiz olarak geçen çalışmaların sona erdiği yılın sonu başlangıç alınmalıdır.
+Öte yandan, Yargıtay Hukuk Genel Kurulunun 2003/21-43 Esas, 2003/97 Karar ve 26.02.2003 tarihli kararında ayrıntıları açıklandığı üzere; kural olarak işe giriş bildirgeleri ve ücret ödeme bordroları sigortalının imzasını içermelidir. Sigortalı, anılan belgeleri hile, hata veya manevi baskı altında imzaladığını ileri sürmemiş veya imzanın kendisine ait olmadığını ya da kesintisiz çalıştığını söylememiş ise, birden fazla işe giriş bildirgesinin varlığı ve işyerinden yapılan kısmi bildirimler, sigortalının o işyerinde kesintili çalıştığına karine oluşturur. Bu karinenin, aksinin, ancak, eş değer de delillerle kanıtlanması gerekmekte olup tanık sözlerine değer verilemez. Bu halde ise hak düşürücü sürenin kesinti tarihleri dikkate alınarak her bir dönem bakımından ayrı ayrı değerlendirilmesi gerekecektir.
+Somut olayın incelenmesinde; davacının hizmet döküm cetveline bakıldığında talep konusu olan 1984 yılında herhangi bir bildiriminin olmadığı, 1985 yılında 1985/1.döneminde davalı işyerinden 88 gün, 1985/2.döneminde 52 gün, 1985/3.döneminde 96 gün olmak üzere bildirimin yapıldığı; öte yandan 1986/2.döneminde 60 gün ve 1986/3.döneminde 120 gün olmak üzere dava dışı başka bir sicilli işyerinden bildirimin yapıldığı anlaşılmakta olup, Mahkemece; dosya kapsamında yer alan tanık beyanları esas alınmak suretiyle davacının davalıya ait işyerinde 01.01.1984-31.12.1984 ve 01.01.1986-31.05.1986 tarihleri arasında işverence kuruma bildirilen hizmet süreleri dışlanmak suretiyle asgari ücretle sigortalı olarak çalıştığının tespitine yönelik kabul kararı verildiği anlaşılmaktadır.
+Mahkemece 10.03.2014 tarihinde açılan davaya göre yukarıda açıklanan ilkeler çerçevesinde hak düşürücü süre irdelenmeli,kabule konu dönemler açısından 1986 yılında tespitine karar verilen sürelerle 1986 yılında başka sicil sayılı işyerinden bildirimler de nazara alınarak talebin hak düşürücü süreye uğrayıp uğramadığı saptanarak sonucuna göre bir karar verilmesi gerekirken yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve İstanbul Bölge Adliye Mahkemesi 34. Hukuk Dairesinin istinaf başvurusunun esastan reddine ilişkin kararı kaldırılarak İlk Derece Mahkemesince verilen hüküm bozulmalıdır.
+SONUÇ: İstanbul Bölge Adliye Mahkemesi 34. Hukuk Dairesi kararının 373/1 maddesi gereğince kaldırılarak temyiz edilen ilk derece mahkemesi hükmünün yukarıda açıklanan nedenlerle BOZULMASINA, dosyanın kararı veren İlk Derece Mahkemesine gönderilmesine, bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, 17.06.2020 gününde oybirliğiyle karar verildi.
