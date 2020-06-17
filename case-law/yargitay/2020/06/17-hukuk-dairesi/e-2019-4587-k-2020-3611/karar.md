@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2019/4587 E. , 2020/3611 K.
+
+"İçtihat Metni"
+Davacılar ..., ..., ..., ... ile davalılar ..., ... San. ve Tic. A.Ş, ... Makine Montaj İmalat ve San. Tic. Ltd. Şti. arasındaki dava hakkında İstanbul 11.Asliye Hukuk Mahkemesi’nden verilen 08/11/2016 gün ve 2015/260-2016/366 sayılı kararın Dairemiz’in 20.03.2019 gün ve 2018/2073-2019/3302 sayılı kararı ile kesinlikten reddine/onanmasına karar verilmiş olup, süresi içinde davacılar vekili, davalı ... San. ve Tic. A.Ş. ve ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+6100 sayılı HMK'nun geçici 3/2. maddesi delaletiyle 1086 sayılı HUMK'nun 440/III-1 maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2019 tarihinden itibaren 19.680,00 TL olarak belirlenmiştir.
+Davacı tarafça dava dilekçesinde her bir davacı için 10.000,00 er TL manevi tazminat talep edilmiş, mahkemece her bir davacı için 7.500,00 er TL manevi tazminata ve davacı ... için 10.000,00 TL davacı ... için 220,00 TL maddi tazminata hükmedilmiştir. Dairemizin onama ilam tarihi dikkate alındığında, davacılar vekili ve davalı Evyap Sabun Yağ Gliserin San ve Tic A.Ş ve ... vekilinin karar düzeltme dilekçesinin miktar itibariyle REDDİNE, tashihi karar red harcının karar düzeltme isteyen davacılar ile davalılar ... San. ve Tic. A.Ş. ve ...'a geri verilmesine 17/06/2020 tarihinde oybirliğiyle karar verildi.
