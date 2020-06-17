@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2020/992 E. , 2020/2010 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+Silivri Ağır Ceza Mahkemesinin 2019/272, 2019/373 sayı ile sanık ... hakkında nitelikli yağma suçundan verilen mahkumiyet hükmüne karşı, sanık ... savunmanının, CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; İstanbul Bölge Adliye Mahkemesi 8. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu; 13.02.2020 gün ve 2020/613, 2020/412 sayılı "İstinaf başvurusunun esastan reddi'' kararı, sanık ... savunmanı tarafından duruşmalı olarak temyiz edilip duruşma gününden usûlen haberdar edildiği hâlde, sanık ... savunmanının duruşmaya gelmemesi ile incelemenin duruşmasıza kaldığı anlaşılmakla; sanık savunmanı tarafından temyiz dilekçelerinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular, CMK'nin 288 ve 289. maddeleri kapsamında incelenerek gereği görüşülüp düşünüldü;
+15.04.2020 gün ve 13100 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanunun 10. maddesi ile 5237 sayılı TCK'nin 53. maddesinde yapılan değişikliğin, infaz aşamasında gözetilmesi olanaklı görülmüş,
+İddianame ve Silivri Ağır Ceza Mahkemesinin gerekçeli karar başlığında suç tarihinin "29.01.2019" yerine "29.01.2018" olarak gösterilmesi mahallinde düzeltilmesi mümkün yazım hatası kabul edilmiş,
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... savunmanının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, İstanbul Bölge Adliye Mahkemesi 8. Ceza Dairesinin 13.02.2020 gün ve 2020/613, 2020/412 sayılı esastan red hükmünün tebliğnameye uygun olarak ONANMASINA, 7165 sayılı Yasanın 8. maddesi ile değişik CMK'nin 304. maddesi gereğince dosyanın ilk derece mahkemesine gönderilmesine, 17.06.2020 tarihinde oybirliğiyle karar verildi.
