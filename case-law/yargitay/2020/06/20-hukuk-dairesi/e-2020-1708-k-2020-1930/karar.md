@@ -1,0 +1,14 @@
+(Kapatılan)20. Hukuk Dairesi 2020/1708 E. , 2020/1930 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine ve davalı kişi vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... ili, ... ilçesi, ... köyü 115 ada 9 parsel sayılı 732,03 m2 yüzölçümündeki taşınmaz, bahçe vasfı ile belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tespit edilmiştir.
+Davacı Hazine vekili 09.02.2016 havale tarihli dava dilekçesinde; çekişmeli taşınmazın öncesinin orman olduğu, özel mülkiyete konu olamayacağı ve zilyetlikle mülk edinme koşullarının gerçekleşmediğini belirterek tespitin iptali ile taşınmazın Hazine adına tescilini talep ve dava etmiştir.
+Mahkemece, davanın reddine, dava konusu parselin tespit gibi tapuya kayıt ve tesciline karar verilmiş, hüküm davacı Hazine vekili tarafından esasa yönelik, davalı kişi vekili tarafından vekalet ücreti yönünden temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava kadastro tespitine itiraz niteliğindedir.
+Taşınmazın bulunduğu yörede ilk tesis kadastrosu 1973 yılında 766 sayılı Kanun hükümlerine göre yapılmıştır. 2015 yılında, 3402 sayılı Kadastro Kanununun 22/a maddesi ile yenileme çalışması ve 3402 sayılı Kadastro Kanununun Ek-5 maddesi gereği orman kadastro çalışmaları yapılmış, orman kadastro çalışmaları 03/10/2015 tarihinde kesinleşmiştir. Dava konusu taşınmaz 3402 sayılı Kadastro Kanununun Geçici 8 'inci maddesi gereği yapılan kadastro çalışmalarında davalı adına tespit edilmiş, askı süresinde dava açıldığından kesinleşmemiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen kişi yararına 3402 sayılı Kanunun 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu ve Kadastro Kanununun 31/son. maddesi gereğince kendisini vekil ile temsil ettiren davalı kişi yararına takdiren 300,00 TL vekalet ücreti belirlenenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince Hazineden ve 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanunun 16. maddesi ile 3402 sayılı Kanuna eklenen 36/A maddesi gereğince davalıdan onama harcı alınmasına yer olmadığına, temyiz harcının istek halinde iadesine 17/06/2020 gününde oy birliği ile karar verildi.
