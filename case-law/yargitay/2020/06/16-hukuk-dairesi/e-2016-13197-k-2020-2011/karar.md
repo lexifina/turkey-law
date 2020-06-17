@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2016/13197 E. , 2020/2011 K.
+
+"İçtihat Metni"
+MAHKEMESİ :SULH HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "taraflara delil gösterme imkanı tanınması ve tarafların gösterdikleri tüm delillerin toplanması, dosya ikmal edildikten sonra yeniden keşif yapılarak, mahalli bilirkişi ve taraf tanıklarından, tarafların iddia ve savunmalara göre; iddia edildiği gibi kadim bir yol bulunup bulunmadığı, yol var ise ne amaçla kullanıldığı, davalıların davacıya yolu kullanması bakımından komşuluk hukuku gereği rıza gösterip göstermedikleri hususlarında ayrıntılı ve maddi olaylara dayalı beyan alınması" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli 154 ada 12 parsel sayılı taşınmazın 20.11.2015 tarihli ek teknik bilirkişi raporunda "pembe renkli (C) harfi ile gösterilen 2,92 metrekare"lik kısmının tapusunun iptali ile kadastro haritasında/paftasında su arkı olarak gösterilmesine, bu bölüm çıkarıldıktan sonra kalan parçaların ayrı ayrı davalı ... adına tapuya kayıt ve tesciline, çekişmeli 154 ada 13 parsel sayılı taşınmazın aynı teknik raporda yeşil renkli (F) harfi ile gösterilen 3,21 metrekarelik kısmının tapusunun iptali ile kadastro haritasında/paftasında su arkı olarak gösterilmesine, bu bölüm çıkarıldıktan sonra kalan bölümlerin ayrı ayrı davalı ... adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, karar düzeltme yolu kapalı olmak üzere, 17.06.2020 gününde oybirliği ile karar verildi.
