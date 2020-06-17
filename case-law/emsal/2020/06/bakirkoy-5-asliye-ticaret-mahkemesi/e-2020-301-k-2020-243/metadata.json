@@ -1,0 +1,14 @@
+{
+  "court": "Bakırköy 5. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Bakırköy 5. Asliye Ticaret Mahkemesi",
+  "esas_no": "2020/301",
+  "karar_no": "2020/243",
+  "decision_date": "2020-06-17",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=579372500",
+  "source_id": "579372500",
+  "source_sha256": "e96c6d5353986ebafa26f23e4620c0052e7e26eff0b4616de1fc43caa336d64c",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:579372500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
