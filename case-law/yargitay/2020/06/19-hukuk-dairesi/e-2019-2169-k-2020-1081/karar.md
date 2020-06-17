@@ -1,0 +1,8 @@
+19. Hukuk Dairesi 2019/2169 E. , 2020/1081 K.
+
+"İçtihat Metni"
+Asıl davada ve birleşen davalarda davacılar 1- ... Turizm Seyahat ve Tic. A.Ş. 2- ... Petrol Ürün. Paz. San. ve Tic. Ltd. Şti. vekili Av. ... ile asıl davada davalılar 1-... vek. Av. ... 2- ... , Hız Turizm İn Taahh. Taş. Tic. Ltd. Şti. 3-Temlik eden ...,... A.Ş. 4-Temlik alan ve Temlik eden ... 5-Temlik alan ... vek. Av. ..., birleşen davada davalılar 1-... vek. Av. ... 2-... 3- ... Ocağı İşl. San. ve Tic. Ltd. Şti. 4-... vekili Av. ..., birleşen davada davalılar 1-... vekili Av. ... 2-... 3- ... Taş Ocağı İşl. San. ve Tic. Ltd. Şti. 4- ...,... Faktoring Hiz. A.Ş. vek. Av. ... birleşen davada davalılar 1-... vekili Av. ... 2-... 3- ... Ocağı İşl. San. ve Tic. Ltd. Şti. 4-... vekili Av. ... arasında görülen davalar hakkında İstanbul 14. Asliye Ticaret Mahkemesi’nden verilen 2014/302 esas, 2015/631 karar sayılı ve 29.09.2015 tarihli hükmün onanmasına ilişkin Dairemizin 2018/2186 esas, 2019/1578 karar sayılı ve 12.03.2019 tarihli ilamına karşı davacı ... Petrol Ürün. Paz. San. ve Tic. Ltd. Şti. vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan hallerden hiçbirisine uymayan davacı ...,... Ürün. Paz. San. ve Tic. Ltd. Şti. vekilinin karar düzeltme isteminin REDDİNE, 20,80 TL harç ve takdiren 450,00 TL para cezasının karar düzeltme isteyen davacı ...nden alınarak Hazineye gelir kaydedilmesine, 17.06.2020 gününde oybirliğiyle karar verildi.
