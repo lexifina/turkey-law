@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2019/4846 E. , 2020/2950 K.
+
+"İçtihat Metni"MAHKEMESİ : .FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 1.Fikrî ve Sınaî Haklar Hukuk Mahkemesince bozmaya uyularak verilen 18/06/2019 tarih ve 2017/241-2019/287 sayılı kararın Yargıtayca incelenmesinin davalı vekili tarafından istenildiği ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı idare tarafından 1993 yılında müvekkiline yaptırılan heykelin 2009 yılında davalı idare tarafından izinsiz olarak yıkıldığını, bu durumun müvekkilinin eserden doğan manevi hakkına zarar verdiğini bu nedenle açtıkları davayı kazandıklarını, davalı tarafından yıkılan eserin yerine kopyasının yapıldığını ve bu kopyanın orjinalinden farklı olduğunu ileri sürerek, eserin biçimi ve bütünlüğünü bozan ve eser sahibinin özelliklerini zedeleyerek yok eden tüm değişikliklerin ortadan kaldırılarak eserin eski hale getirilmesini talep ve dava etmiştir.
+Davalı vekili, davanın 1 yıllık süre geçtikten sonra açıldığını, davacının talebinin yerine getrilmesinin mümkün olmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, Dairemiz bozma ilamına uyularak yapılan yargılama sonucunda; davacıya ait eserin 5648 sayılı Yasa'nın 67. maddesi gözetilerek, eserin ilk alenileştiği yerden kaldırılması zorunlu olduğu anlaşılmakla birlikte davacıdan izin alınmadığından, kopyasının bulunduğu mahalde orjinalinin yeniden umuma arz edilmesi için gereken tüm gider ve harcamaların davalı tarafından karşılanması suretiyle eserin eski hale getirilmesine karar verilmiştir.
+Karar, davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 10,00 TL temyiz ilam harcının temyiz edenden alınmasına, 17/06/2020 tarihinde oybirliğiyle karar verildi.
