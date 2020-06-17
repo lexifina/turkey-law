@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2020/121 E. , 2020/3739 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK 231/11 maddesi gereğince hükmün açıklanması ile TCK'nın 179/3-2, 62, 53/1-3 maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, TCK'nın 179/3-2, 62. maddeleri gereğince 2 ay 15 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tabi tutulmasına dair Erdemli 2. Sulh Ceza Mahkemesinin 20.02.2014 tarihli ve 2013/652 esas, 2014/145 karar sayılı kararının 03.04.2014 tarihinde kesinleşmesine müteakip sanığın denetim süresi içinde 10.03.2015 tarihinde TCK'nın 179/3-2, maddesinde tanımlanan trafik güvenliğini tehlikeye sokma suçunu işlediği ve Adana 22. Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 04.09.2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Erdemli 2. Asliye Ceza Mahkemesinin 04.07.2019 tarihli ve 2019/246 Esas, 2019/338 Karar sayılı kararını kapsayan dosya incelendi.
+Olay günü sanığın aracıyla seyir halindeyken rutin yol kontrolü için durdurulduğu, alkolmetre ile yapılan ölçümde 1,91 promil alkollü olduğunun tespit edildiği olayda;
+Mahkemece bozma ilamına uyma kararı verilmeden yargılamaya devamla hüküm kurulması eylemli uyma niteliğinde olup, bozma ilamında gösterilen esaslara uyulduğu anlaşılmış olup;
+Bozma ilamına fiilen uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, sanığın lehe kanun maddelerinin uygulanmadığına ve sair nedenlere ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 17.06.2020 tarihinde oybirliği ile karar verildi.
