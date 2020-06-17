@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2017/2373 E. , 2020/2131 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya Bölge Adliye Mahkemesi 11. Hukuk Dairesi
+
+Taraflar arasındaki sıra cetveline itiraz davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın esastan reddine yönelik verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, borçluya ait iki aracın toplam 55.000 TL ye satıldığını düzenlenen sıra cetvelinde davalı alacağına 1. sırada yer verildiğini davalı alacağının muvazaalı olduğunu, ileri sürerek davalı alacağının sıradan çıkarılarak davalıya ödenen payın müvekkilinin alacaklı olduğu dosyaya ödenmesini talep ve dava etmiştir.
+Davalı vekili, dava dışı borçludan daire satın aldıklarını ve ödemenin çekle yapıldığını, dairenin teslim edilmemesi üzerine takip yapıldığını, alacağın muvazaalı olmadığını savunarak davanın reddini istemiştir.
+Mahkemece; iddia, savunma, dosya kapsamına göre; davalının takibe dayanak çekte lehtar ve ciranta olarak yer almadığı, çek bedellerinin dava dışı ...tarafından tahsil edildiği, borçlu ... ile çekler arasında her hangi bir bağlantı kurulamadığı, davalı tarafından dosyaya sunulan daire satış sözleşmesinin her zaman düzenlenebileceği, Tuzla Yapı ortağı tarafından dava dışı borçluya verilen vekaletnamenin çeklerin dava dışı ...tarafından tahsilinden yaklaşık 1 yıl sonra olduğu, davalının alacak iddiasını ispatlayamadığı anlaşıldığından davanın kabulüne dair verilen karara karşı davalı vekilince istinaf kanun yoluna başvurulması üzerine, Antalya Bölge Adliye Mahkemesi 11. Hukuk Dairesince ilk derece mahkemesinin kararında bir isabetsizlik bulunmadığından istinaf talebinin esastan reddine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin tüm temyiz sebepleri yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle Antalya Bölge Adliye Mahkemesi 11. Hukuk Dairesi kararına ilişkin davalı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, dosyanın ilk derece mahkemesine, kararın bir örneğininde Antalya Bölge Adliye Mahkemesi 11. Hukuk Dairesine gönderilmesine, 17.06.2020 tarihinde kesin olarak oy birliği ile karar verildi.
