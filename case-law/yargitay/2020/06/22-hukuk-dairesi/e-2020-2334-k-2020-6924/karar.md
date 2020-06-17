@@ -1,0 +1,11 @@
+(Kapatılan)22. Hukuk Dairesi 2020/2334 E. , 2020/6924 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi taraflar vekillerince istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+1-Dosyadaki yazılara, hükmüne uyulan bozma ilamı doğrultusunda karar verilmiş olmasına göre, davalının tüm, davacı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13. maddesinde; "Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, davanın görüldüğü mahkeme için Tarifenin ikinci kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla (7. maddenin ikinci fıkrası, 9. maddenin birinci fıkrasının son cümlesi ile 10. maddenin son fıkrası hükümleri saklı kalmak kaydıyla) Tarifenin üçüncü kısmına göre belirlenir. Ancak, hükmedilen ücret kabul veya reddedilen miktarı geçemez." düzenlemesine yer verilmiştir.
+Dosya içeriğine göre, mahkemece hükmüne uyulan bozma ilamı doğrultusunda davanın kısmen kabulüne karar verilmiş olup, davacı kendisini vekille temsil ettirdiğinden davacı lehine vekalet ücretine hükmedilmesi gerekirken hükmedilmemesi hatalı olmuştur. Bu husus bozma sebebi ise de, yanlışlığın düzeltilmesi yeniden yargılamayı gerektirmediğinden hükmün 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438/7. maddesi uyarınca aşağıda belirtilen şekilde düzeltilerek onanması uygun bulunmuştur.
+SONUÇ: Gerekçeli kararın hüküm fıkrasına yeni bir bend eklenerek “Davacı kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca hesaplanan 3.400,00 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine" cümlesinin eklenmesine hükmün bu şekilde DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istek halinde davacıya iadesine, aşağıda yazılı temyiz giderinin temyiz edenlerden davalıya yükletilmesine, 17.06.2020 gününde oybirliğiyle karar verildi.
