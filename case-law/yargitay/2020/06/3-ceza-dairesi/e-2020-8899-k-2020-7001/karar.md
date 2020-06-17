@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2020/8899 E. , 2020/7001 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Yargıtay Ceza Genel Kurulunun 15.11.2018 tarih, 2018/17-339 Esas - 2018/536 sayılı kararında da belirtildiği üzere, duruşmadan bağışık tutulma talebi olmayan ve bu konuda mahkemece verilmiş bir karar bulunmayan sanığın, karar tarihinde başka suçtan hükümlü olarak ceza infaz kurumunda bulunmasına rağmen duruşmaya getirtilmeden ya da SEGBİS sistemi aracılığıyla duruşmada hazır edilmeksizin yokluğunda yargılama yapılarak mahkumiyet hükmü kurulması suretiyle, Avrupa İnsan Hakları Mahkemesinin (Ludi/İsviçre, B. No: 12433/86, 15/06/1992 P. 49/50; Artico/İtalya, B. No: 6694/74, 13/5/1980 P. 33; Sejdovic/İtalya, B. No: 56581/00, 1/3/2006 P. 81) kararlarında belirtildiği üzere savunma hakkı kısıtlanarak, Avrupa İnsan Hakları Sözleşmesinin “Adil yargılanma hakkı” başlıklı 6. maddesine, Türkiye Cumhuriyeti Anayasası'nın “Hak arama hürriyeti” başlıklı 36. maddesi ile 5271 sayılı CMK'nin 193, 194. ve 196. maddelerine muhalefet edilmesi,
+Kabule göre de;
+2) Karşılıklı hakaret ve yaralama eylemlerinin gerçekleştiği olayda, iki tarafın da olayın çıkış sebebini ve gelişimini farklı şekilde anlattığı, ilk haksız hareketin kimden kaynaklandığının şüpheye yer bırakmayacak şekilde belirlenemediği anlaşılmakla, Yargıtay Ceza Genel Kurulunun 22.10.2002 tarih ve 2002/4-238 Esas - 367 sayılı kararı uyarınca, 5237 sayılı TCK'nin 29. maddesi gereğince asgari seviyede (1/4) oranında haksız tahrik indirimi uygulanması gerekirken, yazılı şekilde (1/2) oranında indirim yapılması suretiyle eksik ceza tayini,
+3) Sanığın adli sicil kaydında yer alan, Düziçi Asliye Ceza Mahkemesinin 21.03.2011 tarih, 2010/181 Esas - 2011/32 Karar sayılı "2 yıl 1 ay" hapis cezasına ilişkin ilamının, tekerrüre esas alınan ilamdan daha ağır ceza içerdiği gözetilmeden, daha az cezayı içeren ilamın tekerrüre esas alınması,
+4) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükümlerin bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, sonuç ceza ve tekerrüre esas alınan ceza miktarı yönünden CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınmasına, 17.06.2020 gününde oy birliğiyle karar verildi.
