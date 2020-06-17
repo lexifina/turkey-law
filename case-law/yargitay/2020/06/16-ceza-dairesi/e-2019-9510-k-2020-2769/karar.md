@@ -1,0 +1,14 @@
+16. Ceza Dairesi 2019/9510 E. , 2020/2769 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : 5237 sayılı TCK'nın 314/2, 3713 sayılı Kanunun 5/1; 5237 sayılı TCK'nın 62, 53, 58/9, 63 maddeleri uyarınca mahkumiyet kararına
+ilişkin istinaf başvurusunun esastan reddine
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle;
+Sanık hakkında tayin olunan cezanın süresi itibariyle yasal şartları oluşmadığından, sanık müdafiinin duruşma isteminin CMK'nın 299. maddesi gereğince REDDİNE,
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre yapılan temyiz incelemesi sonunda dosya incelenerek gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+5235 sayılı Kanunun 33. maddesi gereğince adli yargı ilk derece mahkemelerince verilen ve kesin olmayan hüküm ve kararlara karşı yapılacak başvuruları inceleyip karara bağlamakla görevli olan bölge adliye mahkemelerinin, adli yargı ilk derece mahkemelerine ve sulh ceza hakimliklerine nazaran yüksek görevli mahkeme olduğunda tereddüt bulunmamasına, 5320 sayılı Kanunun 11. maddesinin CMK'nın 23/2 maddesinin uygulanma alanı ile ilgili olmasına, bir karar veya hükme katılan hakimin, yüksek görevli mahkemece bu hükme ilişkin olarak verilecek karar veya hükme katılamayacağına ilişkin aynı yasanın 23/1 maddesi sarahatine ve Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 04.02.2014 tarih 1-538, 29 sayılı kararlarına nazaran; soruşturma aşamasında İzmir 4. Sulh Ceza Hakimi sıfatıyla 05.05.2017 tarih 2017/2242 değişik iş sayılı, şüphelinin (sanığın) tutukluluk halinin devamına ilişkin kararları veren 37253 sicil numaralı Hakim ...'nın bu kez mahkemenin kanuna uygun şekilde teşekkül ettirilmemesi sonucunu doğuracak biçimde (CMK. m. 289/1-a) İzmir Bölge Adliye Mahkemesi 18. Ceza Dairesinde yapılan istinaf incelemesine üye hakim sıfatıyla katılmak suretiyle 5271 sayılı CMK'nın 23/1 maddesine muhalefet edilmesi,
+Bozmayı gerektirmiş olup, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, her ne kadar 5271 sayılı CMK'nın 304/2-a maddesi gereğince dava dosyasının kararı veren ilk derece mahkemesine gönderilmesi gerekmekte ise de, hukuka aykırılığın İzmir Bölge Adliye Mahkemesi 18. Ceza Dairesi heyetinin kanuna uygun şekilde teşekkül ettirilmemesinden kaynaklanması ve bu hukuka aykırılığın ancak anılan Dairenin usulüne uygun olarak oluşturulan heyeti tarafından yeniden verilecek bir kararla mümkün bulunmasına nazaran, bozma kararının içeriği gözetilerek anılan Kanunun 304/2-b maddesi gereğince dosyanın İzmir Bölge Adliye Mahkemesi 18. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.06.2020 tarihinde oybirliğiyle karar verildi.
