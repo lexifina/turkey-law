@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2020/2130 E. , 2020/1995 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : ... Asliye Hukuk Mahkemesi
+
+Davacılar ... ve ... vekili Avukat ... tarafından, davalı ... aleyhine 03/11/2010 gününde adli yardım talepli olarak verilen dilekçe ile haksız şikâyet nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın davacı ... yönünden reddine, davacı ... yönünden kısmen kabulüne dair verilen 30/12/2016 günlü karara karşı davacı ve davalı tarafın istinaf başvuruları üzerine yapılan incelemede; istinaf başvurularının esastan reddine dair 22/12/2017 günlü Bölge Adliye Mahkemesi 4. Hukuk Dairesi kararının Yargıtayca incelenmesi davacı ve davalı tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hâ
+kimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş ve verilen kararda bir isabetsizlik görülmemiş olmasına göre tarafların yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK 370/1. maddesi gereğince ONANMASINA, HMK 302/5 ve 373. maddeleri uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesi hukuk dairesine gönderilmesine ve aşağıda yazılı onama harcının 54,40 TL'sinin davacılara, 204,93 TL'sinin de davalıya yükletilmesine, peşin alınan harcıların bundan mahsubuna 17/06/2020 gününde kesin olarak oy birliğiyle karar veridi.
