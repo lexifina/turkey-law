@@ -1,0 +1,11 @@
+16. Hukuk Dairesi 2016/17688 E. , 2020/2059 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... Köyü çalışma alanında bulunan 101 ada 7, 102 ada 57, 129 ada 161, 133 ada 32, 142 ada 12, 143 ada 85, 166 ada 14, 171 ada 1, 53, 65 ve 66 parsel sayılı sırasıyla 20.325.29, 804.64, 7.826.64, 15.267.73, 7.453.96, 3.517.68, 5.202.70, 7.058.65, 6.812.45, 3.897.79 ve 3.046,81 metrekare yüzölçümündeki taşınmazlardan, 133 ada 32, 142 ada 12, 143 ada 85 ve 171 ada 1 parsel sayılı taşınmazlar kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ...; 101 ada 7, 129 ada 161, 171 ada 53, 171 ada 65 ve 171 ada 66 parsel sayılı taşınmazlar irsen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına ve 102 ada 57 ve 166 ada 14 parsel sayılı taşınmazlar ise kazandırıcı zamanaşımı zilyetliği nedeniyle 1/2 pay oranında davalı ... adına tespit ve tescil edilmiştir. Davacılar ... ve arkadaşları, miras yoluyla gelen hakka dayanarak tapu iptali ve adlarına tescili istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 101 ada 7, 102 ada 57, 129 ada 161, 133 ada 32, 142 ada 12, 143 ada 85, 166 ada 14, 171 ada 1, 53, 65 ve 66 parsel sayılı taşınmazların davalılar adına olan tapu kayıtlarının iptali ile ... Noterliği’nin 02.05.2016 tarihli, 1165 yevmiye numaralı muris ....´in mirasçılık belgesinde yazılı miras payları oranında davacılar adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenlerden alınmasına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 17.06.2020 gününde oybirliği ile karar verildi.
