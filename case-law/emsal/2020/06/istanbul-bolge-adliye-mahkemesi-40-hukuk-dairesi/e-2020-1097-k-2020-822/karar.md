@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+40. HUKUK DAİRESİ
+TÜRK MİLLETİ ADINA
+BÖLGE ADLİYE MAHKEMESİ KARARI
+DOSYA NO: 2020/1097
+KARAR NO : 2020/822
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL ANADOLU 7. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 30/01/2020
+NUMARASI : 2020/588 Esas-2020/605 Karar
+DAVANIN KONUSU: Araç Hasar Tazminatı (Trafik Kazasından Kaynaklanan)
+KARAR TARİHİ: 17/06/2020
+Yukarıda yazılı Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına karşı istinaf yasa yoluna başvurulması üzerine Dairemiz Heyetince yapılan müzakere sonunda;
+GEREĞİ DÜŞÜNÜLDÜ :Dava ve uyuşmazlık, trafik kazasından kaynaklanan araç hasar tazminatı istemine ilişkindir.Davacı vekili, müvekkiline ait ... plakalı aracın 09/01/2019 tarihinde ... plakalı ... Şirketi tarafından karışmış olduğu kaza sonucunda hasarlandığı, sigortalı aracın %100 kusurlu olduğu, onarımına müteakip araçta meydana gelen hasar tutarının sigorta experi tarafından KDV dahil 48.702,40 TL tespit edildiği, fazlaya ilişkin haklarının saklı kalması kaydı ile 5.000,00 TL hasar tutarının temerrüt tarihinden itibaren işlyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.Davacı ıslah dilekçesi ile, talebini 48.742,41 TL'ye arttırmıştır.Uyuşmazlık Hakem Heyeti, davacının 36.000,00 TL'lik hasar bedeli talebinin kabulüne, alacağın 17/04/2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline, fazlaya ilişkin taleplerinin reddine karar vermiş, davalı vekilinin bu karara itirazetmesi üzerine İtiraz Hakem Heyeti, etmesi üzerine İtiraz Hakem Heyeti, davalı vekilinin itirazının reddine karar vermiştir.Davalı vekili, bu kararın usul ve yasaya aykırı olduğunu iddia ederek istinaf kanun yoluna başvurmuştur. 5684 sayılı Sigortacılık Kanunu'nun 30. maddesinin 12. fıkrasında beş bin TL'nin altındaki uyuşmazlıklar hakkında verilen hakem kararlarının kesin olduğu, beş bin TL ve daha üzerindeki uyuşmazlıklar hakkında verilen hakem kararlarına karşı kararın Komisyonca ilgiliye bildiriminden itibaren on gün içinde bir defaya mahsus olmak üzere Komisyon nezdinde itiraz edilebileceği, kırk bin TL'nin üzerindeki uyuşmazlıklar hakkında itiraz üzerine verilen kararlar için temyize gidilebileceği belirtilmiştir.Davacı vekilince ıslah dilekçesi ile talep edilen ve Uyuşmazlık Hakem Heyetince kabul edilen uyuşmazlık konusu miktar dikkate alındığında, verilen karar, 5684 sayılı Sigortacılık Kanunu'nun 30/12. maddesi gereğince kesin niteliktetir. Bu nedenle davalı vekilinin istinaf dilekçesinin 5684 sayılı Kanunu'nun 30/12.maddesi ile HMK'nın 352/1-b maddesi gereğince reddine karar verilmiştir.
+KARAR : Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istinaf dilekçesinin 5684 sayılı Kanunu'nun 30/12. maddesi ve HMK'nın 352/1-b maddesi uyarınca REDDİNE,2-6728 sayılı Kanun'un 36.maddesi ile değişik 492 sayılı Harçlar Kanunu'na bağlı 1 sayılı Tarifenin A) Mahkeme Harçları başlıklı bölümünün III- Karar ve ilam harcı başlıklı alt bölümünün birinci fıkrasının (a) bendi gereğince harç alınmasına yer olmadığına,3-Peşin alınan karar harcının İlk Derece Mahkemesince yatırana iadesine,4- İstinaf yargılama giderlerinin istinaf talep eden üzerinde bırakılmasına, artan gider avansının İlk Derece Mahkemesince istinaf talebinde bulunana iadesine,5-İstinaf incelemesi duruşmalı yapılmadığından, vekalet ücreti hükmedilmesine yer olmadığına, Dosya üzerinde yapılan inceleme sonucunda, HMK'nın 362/1-a maddesi uyarınca kesin olmak üzere, oy birliği ile karar verildi.17/06/2020
