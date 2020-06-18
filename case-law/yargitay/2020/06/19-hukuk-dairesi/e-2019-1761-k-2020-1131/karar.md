@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2019/1761 E. , 2020/1131 K.
+
+"İçtihat Metni"Asıl ve birleşen dosyada davacı ... Taş. San. ve Tic. A.Ş. vekili Av. ... ile asıl dosya davalıları 1-... vekili Av. ... 2- ...,... Dolum Tes. ve Pet. Ürün Hakl. Otom. İnş. Gıda. İth. İhr. San. Tic. Ltd. Şti. vekili Av. ... 3-... vekili Av. ... ve birleşen dosya davalısı ... Kuyumculuk Taş. ...,... Tic. Ltd. Şti. vek. Av. ... arasında görülen dava hakkında Uşak 2. Asliye Hukuk Mahkemesi (Tic. Mah. Sıf.)’nden verilen 2011/360 esas, 2016/785 karar sayılı ve 30.06.2016 tarihli hükmün bozulmasına ilişkin Dairemizin 2017/138 esas, 2018/5896 karar sayılı ve 19.11.2018 tarihli ilamına karşı asıl ve birleşen dosyada davacı vekili ve asıl dava davalısı ...,.... Ltd. Şti. ve birleşen dava davalısı ...Ltd. Şti. vekilleri tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği görüşülüp düşünüldü.
+
+- KARAR -
+
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan hallerden hiçbirisine uymayan asıl ve birleşen dosyada davacı vekili ve asıl dava davalısı ... Gaz. ... Ltd. Şti. ve birleşen dosya davalısı ...Ltd. Şti. vekillerinin karar düzeltme istemlerinin REDDİNE, 20,80'er TL harç ve takdiren 450.00'şer TL para cezalarının karar düzeltme isteyen asıl ve birleşen dosyada davacı ve asıl dava davalısı ..., Gaz. ... Ltd. Şti. ve birleşen dosya davalısı ...Ltd. Şti.'den alınarak Hazineye gelir kaydedilmesine, 18.06.2020 gününde oybirliğiyle karar verildi.
