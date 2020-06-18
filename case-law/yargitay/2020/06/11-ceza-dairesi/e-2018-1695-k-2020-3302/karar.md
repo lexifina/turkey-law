@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2018/1695 E. , 2020/3302 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : Mahkumiyet
+
+Sanığın kimlik kontrolü yapan görevli polis memurlarına kardeşi ...‘in orijinal kimliğini ibraz ederek, kolluk tarafından sorulan sorulara çelişkili cevaplar vermesi üzerine polis merkezine götürüldüğünde, nüfus kaydı üzerinde yapılan araştırmada gerçek kimliğinin tespit edildiği, hakkındaki bütün adli işlemlerin sanığın gerçek kimlik bilgileriyle yapıldığı, kardeşi ... adına herhangi bir tutanak vb. resmi belge düzenlenmediği anlaşılmakla TCK'nin 206/1. maddesinde tanımlanan "resmi belgenin düzenlenmesinde yalan beyan suçunun" oluşmadığı, sanığın eyleminin 5326 sayılı Kabahatler Kanunu'nun 40/1. maddesinde düzenlenen "kimliği hakkında gerçeğe aykırı beyanda bulunmak" kabahatini oluşturduğu gözetilmeden mahkûmiyetine karar verilmesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanun‘un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak sanığın lehine bulunan ve eylemine uyan 5326 sayılı Kanun‘un 40/1. maddesinde öngörülen idari para cezasının miktarına göre 5326 sayılı Kabahatler Kanunu'nun 20/2-c maddesinde yazılı zamanaşımının, 11.03.2012 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşıldığından, yeniden yargılama yapılmasını gerektirmeyen bu hususta CMUK'nin 322. ve Kabahatler Kanunu'nun 24. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün bulunduğundan, Kabahatler Kanunu'nun 20/1. maddesi uyarınca sanık hakkında İDARİ PARA CEZASI VERİLMESİNE YER OLMADIĞINA,18.06.2020 tarihinde oy birliğiyle karar verildi.
