@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2020/3198 E. , 2020/7109 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+1) Güncel adli sicil kaydına göre tekerrüre esas başkaca mahkumiyeti bulunmayan sanık hakkında tekerrüre esas alınan Akşehir(Kapatılan) Sulh Ceza Mahkemesine ait 29/05/2012 tarihli, 2012/70 Esas ve 2012/445 Karar sayılı ilamına konu suçun, 5237 sayılı TCK'nin 106/1-1. maddesinde düzenlenen “Tehdit” suçuna ilişkin olduğu, 02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle değişik 5271 sayılı CMK'nin 253. maddesi gereğince uzlaşma hükümleri yeniden düzenlenerek, bahse konu suçun uzlaşma kapsamına alındığı anlaşılmakla, TCK'nin 2. ve 7. maddeleri de gözetilerek, tekerrüre esas alınan hükümde uzlaştırma işlemi uygulanıp uygulanmadığı araştırılarak sonucuna göre 5237 sayılı TCK'nin 58/3. maddesi uyarınca zorunlu olarak TCK'nin 86/2. maddesindeki seçimlik cezalardan hapis cezasına hükmolunması gerekip gerekmediğinin ve TCK'nin 58. maddesinde düzenlenen tekerrür hükümlerinin uygulanıp uygulanmayacağının değerlendirilmesi lüzumu,
+2) Olayın başlangıcına ilişkin görgü tanığının bulunmadığı olayda, sanığın aksi ispat olunamayan savunmasına göre, mağdurun, “Seni dağa kaldırırız, seni öldürürüz, bizler dergahlıyız.” demesi üzerine yargılama konusu eylemi gerçekleştirdiğini ileri sürdüğü olayda, Yargıtay Ceza Genel Kurulunun 22.10.2002 tarihli, 2002/4-238 Esas ve 367 sayılı kararı ve bu kararla uyumlu Dairemizin yerleşmiş ve süreklilik gösteren içtihatlarında da kabul edildiği üzere, ilk haksız hareketin hangi taraftan geldiğinin şüpheye yer bırakmayacak şekilde belirlenemediği durumlarda, şüpheli kalan bu halin sanık lehine değerlendirilmesiyle 5237 sayılı TCK'nin 29. maddesinde düzenlenen haksız tahrik hükümlerinin asgari oranda (1/4) uygulanıp uygulanmayacağının, karar yerinde tartışmasız bırakılması,
+3) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, 18.06.2020 gününde oy birliğiyle karar verildi.
