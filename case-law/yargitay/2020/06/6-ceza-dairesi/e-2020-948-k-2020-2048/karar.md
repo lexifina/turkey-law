@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2020/948 E. , 2020/2048 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddi
+
+Gaziantep 4. Ağır Ceza Mahkemesinin 2017/131 Esas ve 2018/444 Karar sayılı ilamı ile nitelikli yağma suçundan verilen mahkumiyet kararına karşı, sanıklar ... ve ... savunmanlarının, CMK 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Gaziantep Bölge Adliye Mahkemesi 8. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 28.05.2019 gün, 2019/1485 Esas ve 2019/1217 Karar sayılı "İstinaf başvurusunun esastan reddi" kararına karşı sanık ... ve savunmanı ile sanık ... savunmanınca usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçelerinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+15.04.2020 gün ve 13100 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanunun 10. maddesi ile 5237 sayılı TCK’nin 53. maddesinde yapılan değişikliğin, infaz aşamasında gözetilmesi olanaklı görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanıklar Mustafa Yiğt ve ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... ve savunmanı ile sanık ... savunmanının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, Gazinatep Bölge Adliye Mahkemesi 8. Ceza Dairesinin 28.05.2019 gün, 2019/1485 Esas ve 2019/1217 Karar sayılı "İstinaf başvurusunun esastan reddi" hükmünün tebliğnameye uygun olarak ONANMASINA, dosyanın ilk derece mahkemesine gönderilmesine, 18.06.2020 tarihinde oy birliğiyle karar verildi.
