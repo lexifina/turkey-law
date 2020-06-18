@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/15460 E. , 2020/6064 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : CMK'nın 223/2-a maddesi uyarınca beraat
+
+Nitelikli dolandırıcılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Suç tarihinde...Mobilya Nakliye İnşaat Sanayi ve Ticaret Ltd. Şti yetkilisi olan sanığın 07/06/2011 tarihli daire satış sözleşmesi uyarınca ... ili ... ilçesi ...l nolu arsa üzerinde bulunan zemin kat 3 nolu daireyi katılana 90.000,00 TL bedelle sattığı, satış bedelinin 40.000,00 TL'sini peşin olarak aldığı, geri kalan miktar için banka kredisi çekilerek verileceğinin ve evde oturan kiracının yaptığı kira ödemelerinin katılan ... tarafından alınacağının sözleşmede belirtildiği halde, sanığın tapuyu katılana devretmek yerine, aynı daireyi 04/10/2012 tarihinde ... isimli kişiye satmak suretiyle bir daireyi iki kez satışını yaptığı ve ikinci satış yaptığı kişinin üzerine tapuyu devrettiği, ancak daire bedelinin bir kısmını peşin ödeyen katılana dairenin tapusunu devretmediği ve bu şekilde üzerine atılı tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin dolandırıcılığı suçunu işlediği iddia olunan somut olayda; katılan beyanı, sanık savunması ve tüm dosya kapsamından, taraflar arasındaki uyuşmazlığın hukuki ihtilaf niteliği taşıdığı ve suçun maddi unsurunun oluşmadığı gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin eksik incelemeye, suçun unsurlarının oluştuğuna, sanığın cezalandırılmasına ilişkin ve yerinde görülmeyen sair temyiz itirazlarının reddiyle hükmün ONANMASINA, 18.06.2020 tarihinde oy birliğiyle karar verildi.
