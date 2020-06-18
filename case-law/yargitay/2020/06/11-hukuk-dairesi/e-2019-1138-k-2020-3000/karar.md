@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2019/1138 E. , 2020/3000 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 4. Fikri ve Sınaî Haklar Hukuk Mahkemesi'nce verilen 30/01/2017 gün ve 2016/173 - 2017/27 sayılı kararı onayan Daire'nin 26/11/2018 gün ve 2017/1891-2018/7397 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili; müvekkilinin 2011/107925 sayılı ve "MODA ÇANTA KEMER" unsurlu marka başvurusunun TPMK YİDK'nın 2014-M-2306 sayılı kararıyla, dava dışı bir şirkete ait 2011/53879 sayılı ve "MODA" unsurlu markaya ayırt edilemeyecek derecede benzer olduğu gerekçesiyle 556 sayılı KHK'nın 7/1 (b) maddesi uyarınca reddedildiğini, oysa her iki marka arasında herhangi bir şekilde ayniyet derecesinde bir benzerlik olmadığını, müvekkil şirketin söz konusu "moda çanta kemer" markasını uzun yıllardır kullanım sonucu tanınmışlık kazanmış bir marka haline getirdiğini iddia ederek YİDK kararının iptaline karar verilmesini talep etmiştir.
+Davalı TPMK vekili; iptali istenen YİDK kararının yerinde olduğunu savunarak davanın reddine karar verilmesini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılamaya göre davanın kabulüne dair verilen karar davalı vekilinin temyizi üzerine Dairemizce onanmıştır.
+Bu kez davalı vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 20,80 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 477,45 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, 18/06/2020 tarihinde oybirliğiyle karar verildi.
