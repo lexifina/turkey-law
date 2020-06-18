@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2016/5174 E. , 2020/9802 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefe
+HÜKÜM : Hükümlülük, müsadere, tasfiye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Tüm dosya kapsamının incelenmesinde , 07/11/2013 günü saat 17:05 de Türk Hava Yollarına ait TK 2328 sefer yazılı uçağın transfer yolcularından olan sanığın Dubai’den gelmesi nedeniyle durumu riskli görülerek şahsa ait 1 adet bağaj tespit edilerek takibe alındığı, sanığın yolcu salonunda bulunan 2 numaralı banttan bağajını aldıktan sonra çıkışa yönelmeyerek o esnada Amsterdam'dan gelen uçağın yolcularının bulunduğu 1 numaralı banda girdiği, yolcuların arasına girerek beklemeye başladığı, sanığın daha sonra lavaboya girdiği, saat 18:05 de havalimanına bir başka dış hatlar uçağının indiği ve sanığın önce gümrüksüz satış mağazasına girerek alışveriş yapmaya başladığı ve akabinde bağajını oturduğu bankta bırakarak diğer yolcuların arasında salonu terk ettiğinin görülmesi üzerine görevli ekiplerce müdahele edildiği, sanığa ait bir adet bağajda yapılan kontrollerde toplam 168 adet kaçak cep telefonu ile 44 adet usb telefonu kabloları cinsi eşyaların ele geçirildiği anlaşılan olayda sanık hakkında atılı suçtan mahkumiyet kararı verildiği anlaşılmış ise de; sanığın henüz yurda girmeden gümrüklü alanda yakalanması şeklindeki eylemin teşebbüs aşamasına dahi varmayan hazırlık hareketi mahiyetinde bulunduğu, sanığa gümrük görevlilerine beyanda bulunma imkanı sağlanmadığı da gözetilerek yasal unsuru oluşmayan suçtan beraati yerine mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 18.06.2020 tarihinde oy birliğiyle karar verildi.
