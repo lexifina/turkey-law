@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2017/8256 E. , 2020/3253 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belge gizleme
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun inanç ve takdiri ile incelenen dosya içeriğine göre sanık müdafinin diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+1- Yargıtay Ceza Genel Kurulunun 03/02/2009 tarihli ve 2008/11-250 esas, 2009/13 sayılı kararında yer alan “...eski yasa döneminde işlenip, adli sicilden silinme koşulları oluşmuş olan mahkûmiyetler ile ertelenmiş ve vaki olmamış sayılmasına karar verilen mahkûmiyetlerin hükmün açıklanmasının geri bırakılmasına yasal engel oluşturmayacağı” şeklindeki açıklama karşısında, sanığın adli sicil kaydında görünen Bafra Sulh Ceza Mahkemesinin 15/11/2001 tarihli ve 2001/123 esas 2001/982 karar sayılı kararı ile hükmedilmiş olan erteli cezanın esasen vaki olmamış sayılmasına ilişkin koşulların oluşup oluşmadığı tartışılmadan ve suç tarihinden önceye ait hükmün açıklanmasının geri bırakılması kararı ile suç tarihinden sonraya ait mahkumiyet hükmünün de hükmün açıklanmasının geri bırakılmasına engel teşkil etmediği gözetilmeden “Sanığın daha önceden kasıtlı suçtan sabıkasının bulunması sebebi ile CMK'nin 231/6-a maddesi gereğince yasal koşulları oluşmadığı” şeklindeki yasal olmayan gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2-“20.11.2009” suç tarihi itibarıyla yürürlükte bulunan 03.07.2009 tarih ve 27277 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 5904 sayılı Kanun'un 23. maddesiyle değişik 213 sayılı Vergi Usul Kanunu'nun 359/a-2. maddesi gereğince temel cezanın alt sınırının “18 ay” olduğu gözetilmeden eksik ceza tayini,
+Yasaya aykırı, sanık müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, ceza miktarı itibarıyla kazanılmış hakkın saklı tutulmasına, 18.06.2020 tarihinde oy birliği ile karar verildi.
