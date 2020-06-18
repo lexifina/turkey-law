@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2020/2101 E. , 2020/2106 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... ve diğerleri vekili Avukat ... tarafından, davalı ... aleyhine 10/03/2008 gününde verilen dilekçe ile kasten öldürme nedeni ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 19/02/2020 günlü kararın Yargıtayca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik görülmemesine ve özellikle “davacılardan ölenin eşi ...’nin 28/05/2008 tarihinde evlendiği ve destekten yoksun kalma tazminat hesabında bu hususun gözetilmediği sabit ise de eldeki davada davacılardan ... için hüküm altına alınan maddi tazminat sonucuna etkili görülmemesine” göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 18/06/2020 gününde oy birliğiyle karar verildi.
