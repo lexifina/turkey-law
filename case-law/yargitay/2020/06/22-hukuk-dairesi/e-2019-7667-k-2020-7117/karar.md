@@ -1,0 +1,27 @@
+(Kapatılan)22. Hukuk Dairesi 2019/7667 E. , 2020/7117 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davacı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı İsteminin Özeti:
+Davacı, iş sözleşmesini haklı nedenle feshettiğini ileri sürerek, kıdem tazminatı ile bir kısım işçilik alacaklarını istemiştir.
+Davalı Cevabının Özeti:
+Davalı, davanın reddine karar verilmesini istemiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, davanın reddine karar verilmiş, kararın davacı tarafından temyiz edilmesi üzerine Dairemizin 30.03.2017 tarihli ilamı ile karar bozulmuş bozma ilamına uyan Mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı davacı vekili temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davacının aşağıdaki bendin kapsamı dışında kalan tüm temyiz itirazlarının reddine karar vermek gerekmiştir.
+2- Tarafların hukuki dinlenilme haklarının kısıtlanıp kısıtlanmadığı hususu taraflar arasında uyuşmazlık konusudur.
+Savunma hakkı Anayasa’mızın hak arama hürriyeti başlıklı 36. maddesinde "Herkes, meşru vasıta ve yollardan faydalanmak suretiyle yargı mercileri önünde davacı veya davalı olarak iddia ve savunma ile adil yargılanma hakkına sahiptir." düzenlemesi ile açıkça hüküm altına alınmıştır.
+İddia ve savunma hakkı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun hukuki dinlenilme haklı başlıklı 27. maddesi ile usul hukukumuza yansıtılmıştır. Anılan maddenin birinci fıkrasında davanın taraflarının kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahip oldukları belirtildikten sonra maddenin ikinci fıkrasında bu hakkın "açıklama ve ispat hakkı"nı da içerdiği vurgulanmıştır. Davanın taraflarının usul hukuku hükümlerine aykırı olarak açıklama ve ispat hakkını kullanmalarının kısıtlanması, iddia ve savunma hakkının kısıtlanması sonucunu doğurur.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 27. maddesinde yer bulan “Hukuki Dinlenilme Hakkı” gereğince davanın tarafları, müdahiller ve yargılamanın diğer ilgilileri, kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahip olup, bu hakkın yargılama ile ilgili olarak bilgi sahibi olunmasını, açıklama ve ispat hakkını, mahkemenin, açıklamaları dikkate alarak değerlendirmesini ve kararların somut ve açık olarak gerekçelendirilmesini içermektedir. Mahkeme, iki tarafa eşit şekilde hukukî dinlenilme hakkı tanıyarak hükmünü vermelidir. Anayasanın 36. maddesinde ve ...Hakları Sözleşmesinin 6. maddesinde düzenlenen adil yargılanma hakkının en önemli unsuru olan hukukî dinlenilme hakkı, adil yargılanma hakkı içinde teminat altına alınmıştır. Bu hakka, tarafın hâkime meramını anlatma hakkı ya da iddia ve savunma hakkı da denilmektedir. Ancak, hukukî dinlenilme hakkı, bu ifadeleri de kapsayan daha geniş bir anlama sahiptir. Bu hak çerçevesinde, tarafların gerek yargı organlarınca gerekse karşı tarafça yapılan işlemler konusunda bilgilendirilmeleri zorunludur. Kişinin kendisinden habersiz yargılama yapılarak karar verilmesi, kural olarak mümkün değildir.
+Bu kapsamda hukuki dinlenilme hakkı, bilgilenme/bilgilendirme, açıklama yapma, yargı organlarınca dikkate alınma ve kararların gerekçeli olması gibi hususları içerdiği açıktır.
+Kısmen ıslah, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 181'inci maddesinde;
+"(1) Kısmen ıslaha başvuran tarafa, ıslah ettiği usul işlemini yapması için bir haftalık süre verilir. Bu süre içinde ıslah edilen işlem yapılmazsa, ıslah hiç yapılmamış gibi davaya devam edilir." şeklinde düzenlenmiştir.
+Dosya kapsamına göre; Dairemizin 30.03.2017 tarihli bozma ilamından önce 02.03.2015 tarihli celse de davacı vekili tarafından , ek rapor alınması , aksi halde ıslah dilekçesi sunmak üzere kendilerine süre verilmesi talep edilmiş ise de Mahkemece talebe ilişkin herhangi bir ara karar kurulmaksızın aynı celse davanın esası hakkında karar verilmiş akabinde davacı tarafça karar temyiz edilmiş, temyiz dilekçesinde de ıslah dilekçesi sunmak üzere kendilerine süre verilmemesinin bozmayı gerektiğine dair itirazlarına yer verilmiştir. Ancak Dairemizce yapılan temyiz incelemesi esnasında bu husus gözden kaçırılarak maddi hata yapılmıştır. Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu’nun 04/02/1959 tarihli ve 1957/13 esas, 1959/5 karar ile 09/05/1960 tarihli ve 1960/21 esas, 1960/9 karar sayılı kararlarında belirtildiği üzere, Yargıtay’ca maddi hata sonucu verilen bir karara mahkemece uyulmasına karar verilmesi halinde dahi usulü kazanılmış hak oluşmaz ve Yargıtay’ın hatalı bozma kararından dönülmesi mümkündür. Anılan sebeple, davacı tarafa ıslah dilekçesini sunmak üzere süre verilmemesi hukuki dinlenilme hakkının ihlali niteliğinde olup davacı tarafa ıslah dilekçesini sunmak üzere süre verilmesi gerekirken, davacı vekiline talep etmesine karşın ıslah dilekçesini sunmak üzere süre verilmeden ve bu suretle davacının hukuki dinlenilme hakkının kısıtlanarak yazılı şekilde hüküm kurulmuş olması ve usul ve yasaya aykırı olup Dairemizce bozma nedenidir.
+Sonuç:
+Temyiz olunan kararın, yukarıda yazılı sebepten 18.06.2020 dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine tarihinde oy birliğiyle karar verildi.
