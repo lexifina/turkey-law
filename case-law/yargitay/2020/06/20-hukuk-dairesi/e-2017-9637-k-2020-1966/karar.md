@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2017/9637 E. , 2020/1966 K.
+
+"İçtihat Metni"
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalı Hazine vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için,
+1) Tazminat istemine dayanak yapılan ....ayılı taşınmazın değerlendirme tarihi olan 15.11.2014 itibariyle; hükme esas alınan bilirkişi raporunda somut emsal kabul edilen ...... 65 parsel sayılı taşınmazın ise bilirkişilerce değerlendirmeye esas alınan satış tarihi 24.02.2009 itibariyle imar planı içine alınıp alınmadığı, imar parseli olup olmadığı, belediye hizmetlerinden yararlanıp yararlanmadığı, yararlanmakta ise hangi hizmetlerden yararlandığının, etraflarının meskun alan olup olmadığı, fiili imar uygulaması sonucu oluşan imar parselleri mi, yoksa imar planına dahil olmakla birlikte olduğu gibi bırakılan kadastro parselleri mi olduklarının, DOP düşülüp düşülmediğinin ilgili belediye imar müdürlüğü ile tapu müdürlüğünden ayrı ayrı sorulduktan,
+2) Değerlendirme tarihi olan 15.11.2014 tarihinde, dava konusu taşınmaz ile hükme esas alınan bilirkişi raporunda emsal kabul edilen ..... ada 65 parsel sayılı taşınmazın, Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından re'sen belirlenen emlak vergisine esas olan m² değerlerinin, ilgili Belediye Başkanlığı Emlak Vergi Dairesinden araştırıldıktan,
+3) Bilirkişi kurulunca incelenen ve değer biçmeye esas alınan Asarağaç mahallesi 219 ada 65 parsel sayılı taşınmazın, bilirkişi raporlarında belirtilen 24.02.2009 tarihindeki satışına ilişkin alıcı, satıcı, satış tarihi, satış bedeli ve yüzölçümünü gösterir şekilde tapu kaydının, resmi satış akit tablosunun tapu müdürlüğünden getirtildikten,
+4) Şehir Haritası üzerinde dava konusu taşınmaz ile emsal kabul edilen taşınmazın birbirlerine olan mesafeleri ve bu taşınmazların ilin merkezi yerlerine (Adliye, Valilik Binası, Belediye Binası, ticari nitelikte olan yerler gibi) olan uzaklıkları fen bilirkişisine işaretlettirildikten sonra alınacak cevabî yazıların bu dosya arasına konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun 302/4. maddesi ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddesi uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 18/06/2020 günü oy birliğiyle karar verildi.
