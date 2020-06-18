@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2020/2705 E. , 2020/5134 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan takipte borçlunun imzaya itiraz ettiği, mahkemece takibin iptaline, davacı borçlu lehine vekalet ücretine hükmedildiği görülmüştür.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 330. maddesi gereğince, vekil ile takip edilen davalarda mahkemece, kanuna göre takdir olunacak vekâlet ücreti, taraf lehine hükmedilir.
+Somut olayda; borçlu itirazını vekil aracılığı ile değil bizzat yaptığı gibi, duruşma gününün de borçlu asile tebliğ edildiği, bu haliyle itirazın borçlu asil tarafından takip edildiği, dolayısıyla borçlunun vekil ile temsil edilmediği anlaşılmaktadır. Borçlunun vekili olmadığı halde mahkemece lehine vekalet ücreti takdiri isabetsiz olmakla, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından, mahkeme kararının düzeltilerek onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile ... 21. İcra Hukuk Mahkemesinin 09/01/2020 tarih ve 2019/987 E.- 2020/70 K. sayılı kararının hüküm bölümünün “4” nolu fıkrasının hükümden tamamen çıkarılmasına kararın düzeltilmiş bu şekliyle 5311 sayılı Kanun ile değişik İİK'nin 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nin 370/2. maddesi uyarınca ONANMASINA, karar düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 18/06/2020 tarihinde oybirliği ile karar verildi.
