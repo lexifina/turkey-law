@@ -1,0 +1,18 @@
+5. Ceza Dairesi 2020/396 E. , 2020/11550 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+KATILANLAR : ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ...
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma, basit zimmet
+HÜKÜM : Zincirleme olarak hizmet nedeniyle güveni kötüye kullanma ve zincirleme basit zimmet suçlarından mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanık hakkında atılı suçlardan verilen mahkumiyet hükümlerine yönelik temyiz itirazlarının incelemesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+TCK'nın 247. maddesinde düzenlenen zimmet suçunun oluşabilmesi için kamu görevlisinin görevi nedeniyle zilyetliği kendisine devredilmiş olan veya koruma ve gözetimiyle yükümlü olduğu malı kendisinin veya başkasının yararına mal edinmesi ya da kullanması gerektiği gözetildiğinde, Vakıflar Kanunundan ayrı kendi özel kuruluş yasası olan 3294 sayılı Sosyal Yardımlaşma ve Dayanışmayı
+
+Teşvik Kanununa göre kurulan Sosyal Yardımlaşma ve Dayanışma Vakfının, anılan Yasanın 1 ve 7/1. maddelerinde yer alan "Sosyal yardımlaşma ve dayanışmayı teşvik etmek, ihtiyaç sahibi vatandaşlara nakdi ve ayni yardımda bulunmak" amaçları nazara alındığında, faaliyetlerinin kamusal faaliyet niteliğinde olduğu, anılan Yasanın 4 ve 8. maddelerinde sayılan vakfın gelirleri arasında genel bütçeden ayrılan ödenek ve hasılatların da bulunduğu, keza bu Kanunun 7/2. maddesine göre de sınırlı biçimde sayılmış olan kamu görevlilerinin sıfatları gereği mütevelli heyetinde yer aldıkları, bu kişiler dışında kalan vakıf çalışanlarının ise kamu görevlisi olarak kabul edilemeyecekleri nazara alındığında, kamu görevlisi sıfatı olmayan sanığın gerçekleştirmiş olduğu eylemlerinin zincirleme biçimde hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğu gözetilmeden, yanılgılı değerlendirme sonucu zimmet suçundan da yazılı şekilde mahkumiyetine karar verilmesi,
+Hükümden sonra 24/10/2019 tarihinde 30928 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 26. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bentler arasında yer alan ve 5237 sayılı TCK'nın 155/2. maddesinde tanımı yapılan hizmet nedeniyle güveni kötüye kullanma suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesinin ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek, 6763 sayılı Kanunun 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı Kanunun 253. maddesinde belirtilen esas ve usule göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Kabule göre de;
+Sanık hakkında zimmet suçundan dolayı temel cezanın belirlenmesi sırasında hüküm fıkrasında TCK'nın 247/1. maddesi yerine 155/2. maddesine yer verilmek suretiyle CMK'nın 232/6. maddesine aykırı davranılması,
+Kanuna aykırı, sanık müdafin temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321 ve 326/son maddeleri uyarınca hükümlerin BOZULMASINA 18/06/2020 tarihinde oy birliğiyle karar verildi.
