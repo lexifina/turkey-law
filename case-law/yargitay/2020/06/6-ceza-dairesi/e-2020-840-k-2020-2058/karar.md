@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2020/840 E. , 2020/2058 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+Karabük Ağır Ceza Mahkemesinin 2016/174 Esas ve 2018/362 Karar sayılı ilamı ile yağma suçundan verilen mahkumiyet hükmüne karşı sanıklar ... ve ... ile savunmanlarının CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurmaları üzerine; Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 07/02/2019 gün ve 2019/280 Esas, 2019/261 Karar sayılı "Esastan red" kararına karşı, sanık ... savunmanı ile sanık ... ve savunmanı tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü:
+Sanıklar ... ve ... hakkında yağma suçundan kurulan mahkumiyet hükmünün incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanıklar ... ve ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf başvurularının esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... savunmanı ile sanık ... ve savunmanının temyiz itirazlarının CMK'nin 302/1.maddesi gereğince reddiyle, Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 07/02/2019 gün ve 2019/280 Esas, 2019/261Karar sayılı "İstinaf Başvurularının Esastan Reddi” hükmünün tebliğnameye uygun olarak ONANMASINA, CMK'nin 7165 sayılı Kanun ile değişik 304.maddesi gereğince, dosyanın Karabük Ağır Ceza Mahkemesine; kararın bir örneğinin Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesine gönderilmesine, 18.06.2020 tarihinde oy birliğiyle karar verildi.
