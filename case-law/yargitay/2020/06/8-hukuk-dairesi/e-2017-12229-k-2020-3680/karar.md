@@ -1,0 +1,17 @@
+8. Hukuk Dairesi 2017/12229 E. , 2020/3680 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu İptal Ve Tescil Veya Alacak
+
+Taraflar arasında görülen ve yukarıda açıklanan davada Mahkemece, bozma üzerine yapılan yargılama sonucunda davanın kısmen kabulüne kısmen reddine karar verilmiş olup hükmün davacı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+K A R A R
+
+Davacı vekili, vekil edeninin dava konusu taşınmazı ...'ın mirasçısından 1962 tarihli sözleşmeyle satın aldığını, o tarihten beridir taşınmazı kullandığını belirterek, dava konusu taşınmazın tapu kaydının iptali ile vekil edeni adına tescilini, mümkün olmaması halinde 8.000,00 TL'nin davalılardan tahsilini talep ve dava etmiştir.
+Davalılar, davanın reddini savunmuştur.
+Mahkemece, tapu iptal ve tescil talebi yönünden kadastro öncesi sebebe dayalı olduğu, 10 yıllık hak düşürücü sürenin dolduğu gerekçesiyle reddine; alacak talebi yönünden de kısmen kabulüyle 3.009,00 TL alacağın davalı ...'dan tahsiline karar verilmiştir. Hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dava; kadastro tespiti sonrası kesinleşme öncesi zilyetliğin devri sözleşmelerine dayalı tapu iptali ve tescil, mümkün olmaması halinde alacak isteğine ilişkindir.
+Tüm dosya içeriği ve toplanan delillerden, dava konusu 3903 parsel sayılı taşınmazın kadastro tespitinden önce tapuda kayıtlı olmadığı, kadastro tesptinin 21.06.1961 tarihinde yapıldığı, kadastro tutanağının 18.04.1963 tarihinde kesinleştiği, davacının 13.12.1962 tarihli sözleşme ile taşınmazı ...'dan satın aldığını iddia ettiği anlaşılmaktadır.
+Davacının satın aldığını iddia ettiği tarih kadastro tespiti sonrası, kesinleşme öncesi bir tarihe karşılık geldiğinden, bu davada 3402 sayılı Kadastro Kanunu'nun 12/3. maddesinde belirtilen hak düşürücü süre uygulanmaz. Dava konusu taşınmaz kadastro tespitinden önce tapuda kayıtlı olmadığı gibi satış tarihinde de kadastro tespiti henüz kesinleşmediğinden tapuda kayıtlı olmayan taşınmazlardandır. Tapusuz taşınmazlar yerleşmiş Yargıtay ve Daire İçtihatlarına göre menkul hükmündedir. TMK'nin 763. maddesine göre taşınır mülkiyetinin nakli için zilyetliğin devri gerekir. Yani, taraflar arasında menkul hükmünde olan taşınmazın mülkiyetinin devri için satış sözleşmesi yapıldığında ve taşınmazın zilyetliği alıcıya devredildiğinde alıcı mülkiyet hakkını kazanır. Tapusuz taşınmazlarda kadastro tespit tarihi ile tespitin kesinleşme tarihi arasında zilyetliğin devri ile ilgili yapılan anlaşmalar, diğer koşulların da varlığı halinde geçerli olacaktır (Hukuk Genel Kurulu 2009/8-405 Esas 2009/477 Karar). Satış ve devrin her türlü delille kanıtlanması mümkündür.
+Ancak, somut olayda Mahkemece, tapusuz olan dava konusu taşınmazın devrine ilişkin taraflar arasında yapılan harici satışın geçerli olup olmadığı irdelenmeden yazılı şekilde tapu iptal ve tescil talebinin hak düşürücü süreden reddine karar verilmesi hatalı olmuş, bozmayı gerektirmiştir.
+SONUÇ: Davacı vekilinin 6100 sayılı HMK'nin Geçici 3.maddesi yollamasıyla 1086 sayılı HUMK'un 428. maddesi uyarınca BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, HUMK'un 440/I. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, peşin harcın istek halinde temyiz edene iadesine, 18.06.2020 tarihinde oy birliğiyle karar verildi.
