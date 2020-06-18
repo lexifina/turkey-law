@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2019/6091 E. , 2020/3566 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+No : 2017/180-2018/715
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi gereğince halen uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 434. maddesi ile ilgili 25.01.1985 gün ve 5/l sayılı İçtihadı Birleştirme Kararı hükmü gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin eksik ödenmiş veya hiç ödenmemiş olduğunun sonradan anlaşılmış bulunması halinde, karar veren Hakim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi halde temyizden vazgeçmiş, sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir.
+Davada ise, yukarıda sözü edilen yasa ve İçtihadı Birleştirme Kararı hükmüne aykırı olarak; davalılardan ... Makine İnş. Nak. San. ve Tic. Ltd. Şti. vekilinin Av. ... olduğu, diğer davalı ...’un ise vekilinin ... olduğu dosyada mevcut vekaletnamelerden anlaşılmakla, temyiz dilekçesinin incelenmesinde davalı ... vekili ... tarafından verilen temyiz dilekçesinin her iki davalı adına verildiği görülmektedir.
+Davalı şirket ... Makine İnş. Nak. San. ve Tic. Ltd. Şti. tarafından Av. ...’a verilmiş bir vekaletnamenin bulunması halinde dosyaya eklenmesi, vekaletnamenin varlığı halinde şirket yönünden harcın ikmali sağlanmalı, harç tamamlanmaması halinde ise Mahkemece Hukuk Usulü Muhakemeleri Kanununun anılan maddesinde öngörülen prosedür işletildikten, şayet temyiz dilekçesinin reddi yönüne gidilirse davalıya tebliğ edilerek temyiz süresi geçtikten, temyizin süresinde yapıldığı sonucuna varıldığı takdirde doğrudan iade edilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 18/06/2020 gününde oybirliğiyle karar verildi.
