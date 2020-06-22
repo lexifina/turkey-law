@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2020/12720 E. , 2020/6315 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma
+HÜKÜM : Temyiz isteminin reddi
+
+Dosya incelenerek gereği düşünüldü;
+İstanbul Bölge Adliye Mahkemesi 6. Ceza Dairesinin sanıklar hakkında hırsızlık (6 yıl hapis cezası) ve konut dokunulmazılğıhı bozma (2 yıl hapis cezası) suçlarından istinaf taleplerinin esastan reddine dair verilen 12/11/2019 tarihli kararın tebliği üzerine sanıklar ve sanık ... müdafii tarafından asıl kararın temyiz edildiği(müdafiiye asıl karar tebliğ tarihi 11/12/2019 ve temyiz tarihi 16/12/2019) ve İstanbul Bölge Adliye Mahkemesi 6. Ceza Dairesince dosya üzerinden konut dokunulmazlığını bozma suçuna ilişkin olarak 12/12/2019 tarihli ek karar ile sanıklar ve sanık ... müdafii Av. ...’un temyiz taleplerinin reddine karar verildiği ancak dosya arasında ve UYAP sisteminde yapılan sorgulamada, söz konusu 12/12/2019 tarihli ek kararın sanık ... müdafii (vekaletnameli) Av. ... ile sanık ... ’a tebliğ edildiğine dair herhangi bir belgeye rastlanmadığından, İstanbul Bölge Adliye Mahkemesi 6. Ceza Dairesinin 12/12/2019 tarihli konut dokunulmazlığını bozma suçuna ilişkin temyiz talebinin reddine dair ek kararın tebliğine ilişkin varsa tebligat belgelirini ve temyiz dilekçesinin gönderilmesi aksi halde usulüne uygun olarak adı geçen avukata ve sanık ...’a tebliği ile, tebliğ belgesi ile birlikte verilmesi halinde gerekçeli temyiz dilekçesi de eklenerek incelenmek üzere dairemize gönderilmesi için dosyanın incelenmeksizin mahalline iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 22/06/2020 gününde oybirliğiyle karar verildi.
