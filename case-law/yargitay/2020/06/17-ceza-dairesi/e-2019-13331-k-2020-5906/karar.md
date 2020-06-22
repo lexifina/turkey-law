@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2019/13331 E. , 2020/5906 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Nizip 3. Asliye Ceza Mahkemesinin 2016/135 Esas ve 2017/173 Karar sayılı ilamı ile hırsızlık suçundan verilen mahkumiyet hükmüne karşı, sanık müdafii ve Cumhuriyet Savcısının CMK'nin 272. ve müteakip maddeleri uyarınca istinaf kanun yoluna başvurmaları üzerine; duruşma açılarak yapılan yargılama sonucu Gaziantep Bölge Adliye Mahkemesi 7. Ceza Dairesinin 10/04/2019 tarihli, 2017/3019 Esas ve 2019/776 Karar sayılı ilamı ile ilk derece mahkemesinin kararının kaldırılarak yerine kurulan “Mahkûmiyet” kararına karşı sanık ve müdafii tarafından usulüne uygun olarak açılan temyiz davası incelenip görüşüldü:
+5271 sayılı CMK'nin 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık ve müdafiinin temyiz istemlerinin hükmün hukuki yönüne ilişkin olduğu belirlenerek yapılan incelemede;
+Dosya içeriğine göre, sanığın eyleminin kanunun öngördüğü suç tipine uyduğu ve kanun maddelerinin doğru olarak uygulandığı, sanık hakkında hırsızlık suçundan kurulan hükümde isabetsizlik bulunmadığı anlaşılmakla, Gaziantep Bölge Adliye Mahkemesi 7. Ceza Dairesinin 10/04/2019 tarihli, 2017/3019 Esas ve 2019/776 Karar sayılı “Mahkûmiyet” kararı hukuka uygun bulunduğundan, sanık ... ve müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı CMK'nin 302/1. maddesi uyarınca, usul ve yasaya uygun olan Bölge Adliye Mahkemesi kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİNE, 22/06/2020 günü oy birliğiyle karar verildi.
