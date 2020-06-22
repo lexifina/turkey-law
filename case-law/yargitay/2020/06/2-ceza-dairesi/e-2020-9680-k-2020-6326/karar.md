@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2020/9680 E. , 2020/6326 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Mala zarar verme, görevi yaptırmamak için direnme, trafik güvenliğini tehlikeye sokma
+HÜKÜM : Esastan ret, hükmün kaldırılarak yeni bir mahkumiyet hükmü kurulması
+
+Dosya incelenerek gereği düşünüldü:
+1-Görevi yaptırmamak için direnme ve trafik güvenliğini tehlikeye sokma suçlarından kurulan hükümlere yönelik yapılan incelemede;
+Trafik güvenliğini tehlikeye sokma suçundan hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-b maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezalarını artırmayan bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, yine görevi yaptırmamak için direnme suçundan hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanığın temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca istem gibi REDDİNE,
+2-Nitelikli mala zarar verme suçundan kurulan hükkme yönelik yapılan incelemede;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanığın temyiz isteminin, “istinaf mahkemesi tarafından cezalandırılmasına rağmen devletin malına zarar verme kastı olmadığına, olayın kazara meydana geldiğine, yerel mahkemenin kararının doğru olduğuna, istinaf mahkemesinin verdiği cezayı kabul etmediğine” yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Sanık hakkında nitelikli mala zarar verme suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, düzeltilerek istinaf başvurusunun esastan reddine dair karar hukuka uygun bulunduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan İzmir Bölge Adliye Mahkemesi 5. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, 22/06//2020 gününde oybirliğiyle karar verildi.
