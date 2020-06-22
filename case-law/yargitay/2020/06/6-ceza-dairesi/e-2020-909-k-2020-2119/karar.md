@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2020/909 E. , 2020/2119 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : Mahkumiyet
+
+Nevşehir 1. Ağır Ceza Mahkemesinin 2018/378 esas, 2019/162 karar sayılı ilamı ile yağma suçundan verilen mahkumiyet hükmüne karşı, sanıklar ..., ..., ... ve savunmanlarının CMK 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurmaları üzerine; Ankara Bölge Adliye Mahkemesi 15. Ceza Dairesince duruşma açılarak yapılan inceleme sonucu verilen, 04.09.2019 günlü, 2019/1376 esas, 2019/858 karar sayılı “Yerel mahkeme kararının kaldırılarak yeniden hüküm kurulması” kararına karşı, sanıklar savunmanlarınca temyiz dilekçelerinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanıklar ..., ..., ... hakkında katılan ...’a yönelik yağma suçundan kurulan hükmün kaldırılarak yeniden verilen mahkumiyet hükmüne dair kararda hukuka aykırılık bulunmadığından, sanıklar ..., ..., ... savunmanlarının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, Ankara Bölge Adliye Mahkemesi 15. Ceza Dairesinin 2019/1376 esas, 2019/858 karar sayılı “Yerel mahkeme kararının kaldırılarak yeniden hüküm kurulması” na dair hükmünün, tebliğnameye uygun olarak ONANMASINA, CMK'nin 7165 sayılı Kanun ile değişik 304. maddesi gereğince, dosyanın Nevşehir 1. Ağır Ceza Mahkemesine; kararın bir örneğinin Ankara Bölge Adliye Mahkemesi 15. Ceza Dairesine gönderilmesine, 22.06.2020 tarihinde oy birliğiyle karar verildi.
