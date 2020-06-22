@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2018/4694 E. , 2020/13888 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç uydurma
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+TCK.nın 271. maddesinde tanımlanan suç uydurma suçunun, kişinin işlenmemiş olan bir suçu işlenmiş gibi, aynı Kanunun 270. maddesinde düzenlenen suç üstlenme suçunun ise, kişinin gerçekte hiç işlenmemiş veya başkası tarafından işlenmiş olan bir suçu kendisinin işlediğinden bahisle yetkili makamlara bildirimde bulunmasıyla oluşacağı nazara alındığında, kardeşi ... ve üvey kardeşi ... ile birlikte açık kimliklerini bilmediği ancak isim ve lakabını verdiği 3 kişiyi öldürdüklerini belirten sanığın eyleminin, kendisi yönünden TCK’nın 270. maddesinde tanımlanan "Suç üstlenme" suçunu; kardeşi ve üvey kardeşi yönünden ise TCK'nın 267. maddesindeki "İftira" suçunu oluşturacağı, ancak sanığın duruşması sırasında aynı beyanları tekrarlaması üzerine mahkeme tarafından sanığın yer gösterme işlemi yapılması için ... iline getirildiğinde, bu beyanlarından dönmesi üzerine aynı mahkemenin 2014/703 Esas sırasında görülmekte olan dava bulunduğu, iş bu dava ile aynı mahkemenin 2014/703 Esas sayılı davaya konu eylemin bir bütün olarak değerlendirilmesi gerektiği, bu nedenle birleştirilerek sanığın tek fiille gerçekleştirdiği ve iki ayrı suçu oluşturan eylemi nedeniyle TCK.nın 44. maddesinde öngörülen fikri içtima hükümleri gereğince daha ağır cezayı içeren TCK.nın 267/1, 43/2. maddeleri uyarınca cezalandırılmasına karar verilmesi gerekirken, yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nın 321. maddesi gereğince BOZULMASINA, 22.06.2020 gününde oybirliğiyle karar verildi.
