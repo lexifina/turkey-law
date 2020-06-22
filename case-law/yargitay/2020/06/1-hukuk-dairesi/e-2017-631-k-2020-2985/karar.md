@@ -1,0 +1,9 @@
+1. Hukuk Dairesi 2017/631 E. , 2020/2985 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ: TAPU İPTALİ VE TESCİL
+
+Taraflar arasındaki davadan dolayı ... 2.Asliye Hukuk Mahkemesinden verilen 18.02.2016 gün ve 354-97 sayılı kararın Yargıtayca incelenmesi davacılar vekili tarafından istenilmiş olmakla, dosya tetkik olunarak gereği düşünüldü.
+KARAR-
+Dava, hile(aldatma), ikrah (korkutma) ve ehliyetsizlik hukuksal nedenlerine dayalı tapu iptali ve tescil isteğine ilişkindir. Dosya içeriğinden, dava konusu 14830 ada 1 parsel sayılı taşınmazın maliki muris ...’ın dava tarihinden önce öldüğü, davacılar tarafından çekişme konusu taşınmazın tapu kaydının iptali ile mirasçılar adına tapuya kayıt ve tesciline karar verilmesinin talep edildiği, bunun üzerine yargılama sırasında terekeye ... 1.Sulh Hukuk Mahkemesi'nin 28.04.2015 tarih, 2015/304 Esas, 2015/915 Karar sayılı kararıyla ...’ın temsilci olarak atandığı, davanın reddine ilişkin gerekçeli kararın tereke temsilcisine 07.12.2016 tarihinde tebliğ edildiği, ancak tereke temsilcisinin kararı temyiz etmediği, kararın davacılar vekili tarafından 27.12.2016 tarihinde temyiz edildiği anlaşılmaktadır.
+Bilindiği üzere, terekeye temsilci atanması durumunda, davanın tereke temsilcisinin huzuru ile sürdürülmesi gerektiği tartışmasızdır. Nitekim, tereke temsilcisinin atanması ile tereke ortağının ya da ortaklarının terekeyi temsil ve davayı takip yetkisi ortadan kalkmaktadır. Bir başka söyleyişle, mirasçı veya mirasçıların davayı takip yetkisi sona erer ve bununla bağlantılı olarak da hükmü temyiz hakkı miras şirketini temsilen tereke temsilcisine geçer. Tüm bu açıklamalar karşısında, davayı takip yetkisi sona eren davacılar vekilinin 27.12.2016 tarihli temyiz dilekçesinin REDDİNE, 22/06/2020 tarihinde oybirliğiyle karar verildi.
