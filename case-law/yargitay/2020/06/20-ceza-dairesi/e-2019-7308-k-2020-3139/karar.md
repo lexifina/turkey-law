@@ -1,0 +1,17 @@
+20. Ceza Dairesi 2019/7308 E. , 2020/3139 K.
+
+"İçtihat Metni"
+Mahkeme : ANKARA 37. Asliye Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipinin doğru biçimde belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- Suç tarihinde yürürlükte olan 5560 sayılı Kanun ile değişik TCK'nın 191. maddesi ile hüküm tarihinden önce 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürülüğe giren 6545 sayılı Kanun'la değişik TCK'nın 191. maddesi hükümlerinin ayrı ayrı uygulanıp karşılaştırma yapılması, sonucuna göre lehe Kanun’un tespit edilerek sanığın hukuki durumunun belirlenmesi gerekirken, belirtilen nitelikte karşılaştırma yapılmadan hüküm kurulması,
+2- Ankara Denetimli Serbestlik Müdürlüğü'nün 28/05/2012 tarihli çağrı yazısının 19/06/2012 tarihinde sanığa tebliğ edilmesinden sonra sanığın 10 günlük yasal süre içerisinde ilgili müdürlüğe müracaat etmemesinin kendisine yüklenen yükümlülüklere uygun davranmakta ısrar etmesi olarak kabul edilemeyeceğinin gözetilmemesi,
+3- Sanık hakkında, bu eylemi nedeniyle tedavi ve/veya denetimli serbestlik tedbiri uygulandığı, dolayısı ile hükümden önce 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesi ve aynı Kanun'un 85. maddesi ile 5320 sayılı Kanun'a eklenen geçici 7. maddenin 2. fıkrası uyarınca, 191. madde hükümleri çerçevesinde "hükmün açıklanmasının geri bırakılması" kurumunun uygulanma koşulları bulunmadığı anlaşılmakla, sanığın bu suçu başka bir davaya konu olan suç nedeniyle verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işleyip işlemediği belirlendikten sonra, işlemiş ise 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesinin 5. fıkrasında öngörülen “Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlâl nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz” hükmü uyarınca, ikinci suçtan açılan bu davanın kovuşturma şartının ortadan kalkması nedeniyle,
+CMK'nın 223. maddesinin 8. fıkrası uyarınca “davanın düşmesine” karar verilmesi; aksi halde 6545 sayılı Kanunun 85. maddesi ile 5320 sayılı Kanuna eklenen geçici 7. maddesinin 3. fıkrası uyarınca, yargılamaya devam olunarak, hüküm kurulması gerektiği gözetilmeden, eksik araştırma ile hüküm kurulması,
+4- Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 karar sayılı kararı ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve 7242 sayılı kanunla yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+5- Sanık hakkında TCK'nın 62. maddesinde sayılan hususlar yöntemine uygun şekilde karar yerinde tartışılıp irdelenmeden takdiri indirim nedeninin uygulanmaması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA, 22.06.2020 tarihinde oy birliği ile karar verildi.
