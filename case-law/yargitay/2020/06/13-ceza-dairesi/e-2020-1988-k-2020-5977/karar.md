@@ -1,0 +1,10 @@
+13. Ceza Dairesi 2020/1988 E. , 2020/5977 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kamu görevlisine hakaret, işyeri dokunulmazlığını ihlal
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1136 sayılı Avukatlık Yasasının 1. maddesi uyarınca; bir kamu hizmeti ve serbest bir meslek olarak yerine getirilen avukatlık, yargının kurucu unsurlarından olup bağımsız savunmayı serbestçe temsil ettiği gibi Anayasanın 36. maddesinde düzenlenen hak arama özgürlüğünün güvencesini de oluşturmaktadır. Avukatlık mesleğinin bu nitelikleri gereği olarak, görev sırasındaki veya görevden doğan suçlardan dolayı soruşturma ve kovuşturma yapılıp yürütülmesi konusunda CMK'da yer alan genel düzenlemelerden ayrık biçimde 1136 sayılı Yasanın 58-61. maddelerinde özel düzenlemeler yapılmıştır.
+Somut olayda; avukat olarak görev yapan sanık vekili olduğu bir davanın görüldüğü mahkeme hakimi olan müşteki Özgür Kiremitçi’ye yönelik hakaret ve işyeri dokunulmazlığını ihlal suçlarını görev sırasında işlediği gerekçesiyle soruşturma işlemlerine başlandığı, 1136 sayılı Avukatlık Yasası’nın 58. Maddesinde “Avukatların avukatlık veya Türkiye Barolar Birliği ya da baroların organlarındaki görevlerinden doğan veya görev sırasında işledikleri suçlardan dolayı haklarında soruşturma, Adalet Bakanlığının vereceği izin üzerine, suçun işlendiği yer Cumhuriyet savcısı tarafından yapılır” hükmünü havi olduğu, ancak görev sırasında suç işlediği gerekçesiyle yargılanan sanık avukat’ın anılan Kanun maddesi gereği Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünden izin talep edilmesi gerektiği halde bu izin süreci işletilmediğinin anlaşıldığı yerel mahkemece durma kararı verilip izin prosedürünün işletilerek dosyanın Adalet Bakanlığı’na gönderilmesi ve sonucuna göre sanığın hukuki durumunun belirlenmesinin gerekmesi,
+Bozmayı gerektirmiş, sanık ...’in temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 22.06.2020 tarihinde oybirliği ile karar verildi.
