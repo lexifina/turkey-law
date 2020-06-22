@@ -1,0 +1,34 @@
+10. Hukuk Dairesi 2019/5340 E. , 2020/3595 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : İstanbul Bölge Adliye Mahkemesi 34. Hukuk Dairesi
+No : 2018/1181-2019/1347
+İlk Derece
+Mahkemesi : Bakırköy 19. İş Mahkemesi
+No : 2015/330-2018/21
+
+Dava, hizmet tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı fer'i müdahil vekilİ tarafından istinaf yoluna başvurulması üzerine, İstanbul Bölge Adliye Mahkemesi 34. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+İstanbul Bölge Adliye Mahkemesi 34. Hukuk Dairesince verilen kararın, fer'i müdahil Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi
+I-İSTEM
+Davacı vekili dava dilekçesinde; davacının 25/05/2008 - 13/08/2008 tarihleri arasındaki hizmetlerinin ve prime esas kazancının tespitini talep etmiştir.
+II-CEVAP
+Davalı işveren vekili cevap dilekçesinde; davacı tarafından dava dilekçesi ekinde sunduğu sözleşmelerin altındaki imzaların şirket yetkililerine ait olmadığını belirterek davanın reddini talep etmiştir.
+Feri müdahil Kurum vekili; davanın reddine karar verilmesini talep etmiştir.
+III-MAHKEME KARARI
+A-İLK DERECE MAHKEME KARARI
+Mahkemece, ‘davanın kabulü ile davacının, davalı ... sicil numaralı işyerinde 25/05/2008 - 30/06/2008 tarihleri arasında 35 gün günlük brüt 131,82 TL ve 01/07/2008 - 12/08/2008 tarihleri arasında 42 gün günlük brüt 132,88 TL ücretle hizmet akdine dayalı olarak sigortasız çalıştığının tespitine’ dair karar verilmiştir.
+B-BAM KARARI
+Bakırköy 19. İş Mahkemesi'nin 14/02/2018 tarihli, 2015/330 Esas - 2018/21 Karar sayılı kararı usul ve esas yönünden hukuka uygun bulunduğundan, feri müdahil Kurum vekilinin istinaf başvurusunun 6100 sayılı Yasa'nın 353/1-b-1 maddesi gereğince esastan reddine, dair karar verilmiştir.
+IV-TEMYİZ KANUN YOLUNA BAŞVURU VE NEDENLERİ:
+Feri Müdahil Kurum vekili, aynı istinaf gerekçeleriyle bölge adliye mahkemesi kararının bozulmasını istemiştir.
+1-Dosyadaki yazılara toplanan delillere göre, sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2- Prime esas kazanç tutarının tespiti davasının 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun Geçici 7. maddesi uyarınca yasal dayanağı 506 sayılı Sosyal Sigortalar Kanununun 77. maddesidir. Bu kapsamda davacı işçinin, işin ve işyerinin kapsam ve niteliği dikkate alınarak, ücretinin ve davalı ...’na davalı işveren/işverenler tarafından ödenen ve ödenmesi gereken primlerin miktarının belirlenebilmesi amacıyla, prime esas kazancın tespitinde, gerçek ücretin esas alınması koşuldur.
+Gerçek ücret; sigortalının kıdemi, yaptığı işin özelliği ve niteliğine göre ödenmesi gereken ücrettir. Hizmet akdinin tarafları görünüşte bir ücret belirlemiş olabilirler, ancak bu ücret tarafların aralarında kararlaştırdıkları gerçek ücret olmayabilir. Uygulamada bazen taraflar arasında kararlaştırılmış olan gerçek ücret (örneğin SSK primlerini daha az ödemek amacıyla) bordroya yansıtılmamakta, daha düşük (örneğin asgari ücret) gösterilmektedir. Bu gibi durumlarda yargıç tarafından gerçek ücretin saptanması yoluna gidilmelidir (Prof. Dr. S. Süzek, İş Hukuku, 2. Bası, Beta Yayınları, Sy:287).
+Davanın niteliği gereği, çalışma olgusunun her türlü delille ispatlanabilmesine karşılık ücretin ispatında bu denli bir serbestlik söz konusu değildir. Çalışma olgusunun her türlü delille kanıtlanması olanağı bulunmakla birlikte; Hukuk Genel Kurulu’nun 2005/21-409 E., 2005/413 K. sayılı kararında da belirtildiği üzere, Hukuk Muhakemeleri Kanunu’nun 288. maddesindeki yazılı sınırları aşan ücret alma iddialarının yazılı delille kanıtlanması zorunluluğu bulunmaktadır.
+Ücret miktarı HMK’nun Geçici 1. maddesinin ikinci fıkrası delaletiyle HUMK 288. maddesinde belirtilen sınırları aşıyorsa, tespiti gereken gerçek ücretin; hukuksal geçerliliğe haiz olarak düzenlenmiş bulunmaları kaydıyla, işçinin imzasının bulunduğu aylık ücreti gösteren para makbuzları, banka kayıtları, ticari defter kayıtları gibi delillerle sigortalının imzasını taşıyan ücret bordroları veya hizmet sözleşmesinde yazılı olan ücretin gerçek olmadığı kanıtlanabilir.
+Yazılı delille ispat sınırın altında kalan miktar için yine HMK’nun Geçici 1. maddesinin ikinci fıkrası delaletiyle HUMK’nun 289. maddesi gereğince tanık dinletilebilir. Tespiti istenen miktar sınırı aşıyor olsa bile varlığı iddia edilen çalışmanın öncesine ve sonrasına ait yazılı delil başlangıcı sayılabilecek belgeler bulunuyorsa tanık dinletilmesi mümkündür.
+506 sayılı Kanunun 78. maddesinde ve 5510 sayılı Kanunun 82. maddesinde prime esas günlük kazançların alt ve üst sınırlarının ne olacağı gösterilmiştir. Günlük kazancın alt sınırı HUMK’nun 288. maddesinde belirtilen sınırı aşıyorsa ücretin yazılı delille saptanması gereğinin pratikte bir önemi kalmayacaktır. Zira 506 sayılı Kanunun 78. maddesine göre, “....günlük kazançları alt sınırın altında olan sigortalılar ile ücretsiz çalışan sigortalıların günlük kazançları alt sınır üzerinden hesaplanır” 82. madde de bu düzenlemeye paralel bir hüküm içermektedir. Ücretin alt sınırla tespit edilen miktardan fazla olması halinde ise günlük kazancın hesaplanmasında asgari ücret esas alınır.
+Eldeki davada, hizmet tespitine ilişkin karar yerinde ise de; dava dilekçesi ekinde sunulan ve davalı işverenin yetkilileri tarafından imzalanan 06.10 2008 tarihli sözleşmede yapılan imza incelemesi neticesinde davalı işveren yetkililerine ait olduğunun belirlenmesine rağmen anılan sözleşmede ücrete yönelik sadece ‘prim’ kısmının düzenlenmiş olduğu, ücretin yer aldığı 01.07.2008 tarihinden itibaren geçerli 2. sözleşmenin ise, aslı olmadığı için imza incelemesinin yapılamadığı bu haliyle yukarıda belirtilen esaslar dahilinde ilgili kayıt ve belgeleri içermeyen talebe konu döneme ilişkin asgari ücretin üzerinde sigorta primine esas kazancın tespitine hükmedilmesi usul ve yasaya aykırı olup bozma sebebidir.
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun 370/2. maddesi gereğince verilen karar, düzeltilerek onanmalıdır.
+SONUÇ: İstanbul Bölge Adliye Mahkemesi 34. Hukuk Dairesi kararının HMK’nın 373/1 maddesi gereği kaldırılması ile, Bakırköy 19. İş Mahkemesinin 14.02.2018 tarihli hükmünün birinci fıkrasında yer alan ‘günlük brüt 131,82 TL’ ve ‘günlük brüt 132,88 TL’ miktarlarının silinerek yerine ‘asgari ücretle’ ” ibaresinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, dosyanın kararı veren İlk Derece Mahkemesine gönderilmesi ile kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, 22.06.2020 gününde oybirliğiyle karar verildi.
