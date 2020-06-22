@@ -1,0 +1,17 @@
+14. Hukuk Dairesi 2016/15066 E. , 2020/3910 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 01/10/2015 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 26/05/2016 günlü hükmün Yargıtayca incelenmesi davalı ... vekili ve bir kısım davalılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Dava, ortaklığın giderilmesi istemine ilişkindir.
+Davacı vekili, 110 ada 10 parsel taşınmazda bulunan ortaklığın satış yoluyla giderilmesine karar verilmesini talep ve dava etmiştir.
+Davalı ... vekili ile davalılar ..., ... ve ... vekilleri, ayrı ayrı davanın reddini savunmuşlardır.
+Mahkemece davanın kabulü ile dava konusu taşınmazdaki ortaklığın satış suretiyle giderilmesine karar verilmiştir.
+Hükmü, davalı ... vekili ile bir kısım davalılar vekili ayrı ayrı temyiz etmiştir.
+1) Yapılan yargılamaya, toplanan delillere ve tüm dosya içeriğine göre davalı ... vekili ile bir kısım davalılar vekilinin aşağıdaki (2) numaralı bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2) Davalı ... vekilinin diğer temyiz itirazlarına gelince;
+Paydaşlığın (ortaklığın) giderilmesi davaları, paylı mülkiyet veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan, iki taraflı, tarafları için benzer sonuçlar doğuran davalar olup, sonuçta kazanan ve kaybeden taraftan söz edilemeyeceğinden yargılama giderleri ve vekalet ücretinin taraflara payları oranında yükletilmesi; karar ve ilam harcının ise dava konusu taşınmazın satış bedeli üzerinden hesap edilip taraflardan payları oranında tahsiline karar verilmesi gerekir.
+Taraflar arasında Hazine'nin bulunması halinde ise; 492 sayılı Harçlar Kanununun 13/j maddesi gereğince Hazine harçtan muaf olduğundan bu hususun göz önünde bulundurulması gerekmektedir.
+Somut olaya gelince; mahkemece ortaklığın giderilmesine karar verilmesinde bir isabetsizlik bulunmamakla birlikte 110 ada 10 parsel sayılı taşınmazda hissedar Hazine'nin 492 sayılı Harçlar Kanununun 13/j maddesi gereğince harçtan muaf olduğu halde harçla yükümlü tutulması ve harcın kimlerden ve ne nispette alınacağının belirtilmemesi doğru değil ise de; bu husus kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438/7. maddesi gereğince hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ... vekili ile bir kısım davalılar vekilinin sair temyiz itirazlarının reddine, (2) numaralı bent uyarınca hüküm sonucunun (4.) bendinde yer alan “Taşınmazların satış bedeli üzerinden binde 11,38 oranında harç alınmasına,” cümlesinden sonra gelmek üzere, “Hazine harçtan muaf olduğundan, Hazinenin payına düşen harç miktarı çıkarıldıktan sonra kalan harcın Hazine dışındaki paydaşlardan tapu kaydı ve mirasçılık belgesindeki payları oranında alınmasına” kelimelerinin eklenmesine, hükmün DEĞİŞTİRİLMİŞ ve DÜZELTİLMİŞ bu şekliyle ONANMASINA, peşin yatırılan harcın yatıranlara iadesine, 22.06.2020 tarihinde oy birliği ile karar verildi.
