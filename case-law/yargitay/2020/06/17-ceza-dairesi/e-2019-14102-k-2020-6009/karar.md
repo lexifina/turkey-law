@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2019/14102 E. , 2020/6009 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlali
+HÜKÜMLER : İstinaf isteminin esastan reddi, temyiz isteminin reddi
+
+Sakarya 1. Asliye Ceza Mahkemesinin 2017/340 Esas ve 2018/620 Karar sayılı ilamı ile hırsızlık ve iş yeri dokunulmazlığının ihlali suçlarından verilen mahkumiyet hükümlerine karşı, sanığın CMK'nın 272 ve müteakip maddeleri uyarınca istinaf kanun yoluna başvurması üzerine; İstanbul Bölge Adliye Mahkemesi 6. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 30.04.2019 gün, 2019/57 Esas ve 2019/1252 Karar sayılı "Esastan Red" ve 23.05.2019 gün, 2019/57 Esas ve 2019/1252 Karar sayılı "Temyiz İsteminin Reddi" kararlarına karşı, sanık tarafından usulüne uygun olarak açılan temyiz davası incelenip görüşüldü:
+I-Sanık hakkında iş yeri dokunulmazlığının ihlali suçundan kurulan hükmün temyiz incelenmesinde;
+Sanığın, CMK’nun 291/1. maddesinde öngörülen bir haftalık süre geçtikten sonra hükmü temyiz ettiğinden, aynı Kanunun 296/2. maddesi uyarınca, temyiz isteminin CMK'nun 298. maddesi uyarınca REDDİNE,
+II-Sanık hakkında hırsızlık suçundan kurulan hükmün temyiz incelenmesine gelince;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiğide gözetilerek sanığın temyiz isteminin suçu işlemediğine yönelik olduğu belirlenerek yapılan incelemede;
+Dosya içeriğine göre, kurulan hükümde fiilin uyduğu suç ve kanun maddelerinin doğru olarak uygulandığı, sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla istinaf isteminin esastan reddine dair karar hukuka uygun bulunduğundan, sanık ...’nin yerinde görülmeyen temyiz nedenlerinin reddiyle, CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Bölge Adliye Mahkemesi kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİNE, 22.06.2020 tarihinde oy birliğiyle karar verildi.
