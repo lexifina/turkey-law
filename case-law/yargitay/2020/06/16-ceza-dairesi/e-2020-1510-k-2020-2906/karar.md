@@ -1,0 +1,18 @@
+16. Ceza Dairesi 2020/1510 E. , 2020/2906 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : Sanıklar hakkında TCK'nın 314/2, 3713 sayılı Kanunun 5, TCK'nın 62, 58/9, 58, 53, 63 uyarınca hükmedilen mahkumiyet kararına
+ilişkin istinaf başvurularının esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Hükmolunan cezanın süresine göre şartları bulunmadığından sanık ...'in duruşmalı inceleme isteminin CMK'nın 299. maddesi uyarınca REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre her iki sanık yönünden yapılan incelemede;
+Sanık ...'in Zaman Gazetesi'ne aboneliğinin bulunmasının örgütsel bir faaliyet olarak değerlendirilemeyeceği kabul olunarak yapılan değerlendirme sonucunda; tüm dosya kapsamı gözetilerek diğer delillerin atılı suçun sübutu için yeterli olduğu görülmekle, sanık ...'in ... kullanıcısı olduğunu bildiren ayrıntılı ... tespit ve değerlendirme tutanağının dosyaya gelmesi beklenilmeden karar verilmesi sonuca etkili bulunmamıştır.
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanıklar ve müdafiilerinin temyiz dilekçelerinde ileri sürdüğü sair nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddine, ancak;
+1-Gerekçeli karar başlıklarında sanıkların gözaltı tarihlerinin gösterilmemesi,
+2-Silahlı terör örgütüne üye olma suçu temadi eden suçlardan olup yakalanma ile temadi kesileceğinden gerekçeli karar başlıklarında suç tarihinin ilk yakalama tarihi olan “11.09.2016” yerine “02.09.2016” olarak yazılması,
+3-Sanıklara örgüte üyelik suçundan verilen cezanın 3713 sayılı Kanunun 5/1. maddesi artırılması sırasında artırım oranının doğru uygulanmasına karşın uygulanan kanun maddesinin aynı Kanunun 5. maddesi olarak gösterilmesi,
+Kanuna aykırı, sanıklar ve müdafiilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle BOZULMASINA, ancak bu hususlar yeniden yargılamayı gerektirmeyip CMK'nın 303/1-c maddesi uyarınca düzeltilmesi mümkün bulunduğundan, gerekçeli karar başlıklarına gözaltı tarihleri olarak sanık ... yönünden "11.09.2016-04.10.2016", sanık ... yönünden "11.09.2016-07.10.2016" ibarelerinin yazılması, gerekçeli karar başlıklarından suç tarihi kısmındaki “02.09.2016” ibaresi çıkarılarak yerine "11.09.2016" ibaresinin yazılması, hükümlerden “3713 sayılı kanunun 5. maddesi” ibarelerinin çıkartılarak yerine “3713 sayılı kanunun 5/1. maddesi” ibarelerinin yazılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın İstanbul 26. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için İstanbul Bölge Adliye Mahkemesi 27. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.06.2020 tarihinde oybirliğiyle karar verildi.
