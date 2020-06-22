@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2018/4942 E. , 2020/2144 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+.../... Cumhuriyet Başsavcılığı tarafından, davalı ... aleyhine 31/07/2013 gününde verilen davaname ile davalı Oda'nın feshinin istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 25/06/2014 günlü kararın Yargıtayca incelenmesi davalı Oda vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, 5362 sayılı Esnaf ve Sanatkarlar Meslek Kuruluşları Kanunu’nun 15/a maddesi uyarınca Gümrük ve Ticaret Bakanlığı’nın teklifi üzerine Cumhuriyet Başsavcılığı tarafından düzenlenen davaname ile açılmış, davalı Oda’nın, üye sayısının yüzün altında bulunması nedenine dayalı feshine karar verilmesi istemine ilişkindir. Mahkemece, davanın kabulü ile Oda’nın feshine karar verilmiş; hüküm, davalı Oda vekili tarafından temyiz edilmiştir.
+6100 sayılı Hukuk Muhakemeleri Kanunu’nun 70. maddesinin 1. fıkrası; “Cumhuriyet savcısı, kanunda açıkça öngörülen hâllerde, hukuk davası açar veya açılmış olan hukuk davasında taraf olarak yer alır” ve aynı maddenin 3. fıkrası “Cumhuriyet savcısının yer aldığı dava ve işler üzerinde taraflar serbestçe tasarruf edemezler” hükmünü içermektedir.
+Dava, .../... Cumhuriyet Başsavcılığı tarafından davaname ile açılmıştır.
+Mahkemece, davanın Cumhuriyet başsavcılığı tarafından düzenlenen davaname ile açıldığı dikkate alınarak, Cumhuriyet savcısına usulüne uygun duruşma günü tebliğ edilip duruşmalara katılımı sağlanmaksızın, Cumhuriyet savcısının yokluğunda yargılamaya devam edilip karar verilmiş olduğu, böylelikle eksik ve yanlış taraf teşkili ile karar verilmesinin de HMK'nın 27. maddesindeki hukuki dinlenme hakkını da ihlal edeceği kuşkusuzdur.
+Şu halde mahkemece; yukarıdaki açıklamalar ve HMK’nun 70/1. maddesindeki düzenlemeye aykırı şekilde hüküm tesisi usul ve yasaya uygun düşmediğinden, kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenlerle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 22/06/2020 gününde oy birliğiyle karar verildi.
