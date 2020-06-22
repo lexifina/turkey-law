@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2020/14758 E. , 2020/5907 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddi
+
+Gaziantep 22. Asliye Ceza Mahkemesinin 2017/704 Esas ve 2018/347 Karar sayılı ilamı ile hırsızlık suçundan verilen mahkumiyet hükmüne karşı, sanık ve müdafiinin CMK'nin 272. ve müteakip maddeleri uyarınca istinaf kanun yoluna başvurmaları üzerine; Gaziantep Bölge Adliye Mahkemesi 7. Ceza Dairesince dosya üzerinde yapılan inceleme sonucu verilen 22/03/2019 tarihli, 2018/2587 Esas ve 2019/668 Karar sayılı “Esastan Ret” kararına karşı sanık müdafii tarafından açılan temyiz davasının incelenmesinde;
+5271 sayılı CMK'nin 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin hükmün hukuki yönüne ilişkin olduğu belirlenerek yapılan incelemede;
+Dosya içeriğine göre, kurulan hükümde fiilin uyduğu suçun doğru nitelendirildiği ve kanun maddelerinin doğru olarak uygulandığı, sanık hakkında hırsızlık suçundan kurulan hükümde isabetsizlik bulunmadığı anlaşılmakla, Gaziantep Bölge Adliye Mahkemesi 7. Ceza Dairesinin 22/03/2019 tarihli, 2018/2587 Esas ve 2019/668 Karar sayılı “İstinaf başvurusunun esastan reddine” dair kararı hukuka uygun bulunduğundan, sanık ... müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı CMK'nin 302/1. maddesi uyarınca, usul ve yasaya uygun olan Bölge Adliye Mahkemesi kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİNE, 22/06/2020 günü oy birliğiyle karar verildi.
