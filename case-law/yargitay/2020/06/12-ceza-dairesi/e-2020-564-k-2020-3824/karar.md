@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2020/564 E. , 2020/3824 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 50/4, 50/1-a, 52/2,4, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ile katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın idaresindeki araçla alacakaranlıkta aydınlatmanın olmadığı yerleşim yeri dışı iki yönlü iki şeritli yolda seyir halinde iken, sağdan yola giren yaya olan ölene çarptığı olayda, kusurlu olan sanığın mahkumiyetine ilişkin yerel mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yargıtay Ceza Genel Kurulunun 23/01/2018 tarih, 2017/463 Esas, 2018/20 Karar sayılı ve 23/01/2018 tarih, 2015/962 Esas, 2018/16 Karar sayılı ilamlarında vurgulandığı üzere, sanık hakkında hükmolunan adli para cezasının ödenmemesi halinin infaz aşamasında değerlendirilmesi gerektiği dikkate alındığında, 5275 sayılı Kanunun 106/3. maddesinin uygulanması bozma nedeni yapılmamıştır.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin bozma öncesi karardan daha ağır ceza verildiği, kazanılmış hakkın engellendiğine ilişkin, katılan vekilinin ise sanığın gözündeki soruna rağmen trafiğe çıktığı, cezanın az olduğuna ilişkin temyiz itirazlarının reddine, ancak;
+Sanık hakkında TCK'nın 85/1, 62. maddeleri uyarınca tayin olunan 2 yıl 1 ay hapis cezasının adli para cezasına çevrilmesi sırasında, 760 gün karşılığı 15.200 TL adli para cezası yerine, 705 gün karşılığı 14.100 TL adli para cezasına hükmedilmek suretiyle sanık hakkında eksik ceza tayini,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün 1 nolu bendinin 5.paragrafındaki “705 tam gün” ibaresi çıkarılarak yerine “760 tam gün” ibaresinin eklenmesi, yine 1 nolu bendin 6. paragrafındaki “14.100 TL” ibaresi çıkarılarak yerine “15.200 TL” ibaresinin eklenmesi suretiyle sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA; 22.06.2020 tarihinde oybirliğiyle karar verildi.
