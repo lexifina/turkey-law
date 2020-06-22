@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2020/6188 E. , 2020/7345 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, genel güvenliğin kasten tehlikeye sokulması
+HÜKÜMLER : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanık hakkında hükmedilen ceza miktarlarına göre, sanık müdafiinin duruşmalı inceleme talebinin 5271 sayılı CMK'nin 299. maddesi gereğince REDDİNE,
+1) Yargıtay Ceza Genel Kurulunun 09.06.2015 tarih ve 2013/713 Esas, 2015/203 sayılı kararında belirtildiği üzere; sanığın silahla birden fazla ateş ederek mağduru yaraladığı olayda, TCK'nin 44. maddesinde düzenlenen fikri içtima kuralı uyarınca, sanığın yalnızca en ağır cezayı gerektiren nitelikli kasten yaralama suçundan cezalandırılmasına karar verilmesi gerekirken, ayrıca genel güvenliğin tehlikeye sokulması suçundan TCK'nin 170/1-c maddesi uyarınca cezalandırılmasına karar verilmesi suretiyle sanığa fazla ceza tayini,
+2) Sanığın denetim süresi içerisinde kasıtlı bir suç işlediğinden bahisle ihbarda bulunulması üzerine, 5271 sayılı CMK'nin 231/11. maddesi gereğince hükmün açıklanmasına karar verilmiş ise de ihbara konu Edremit 4. Asliye Ceza Mahkemesinin 22.01.2014 tarih 2014/503 Esas, 2016/61 Karar sayılı ilamında uygulanan ve 5237 sayılı TCK'nin 106/1-1. cümlesinde tanımlanan tehdit suçunun hükümden sonra 02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nin 253.maddesi ve maddeye eklenen fıkraya göre uzlaşma kapsamına alınmış olması gözetilerek, mahkemece uzlaştırma yapılıp yapılmadığı araştırılarak, uzlaştırma işleminin olumlu sonuçlanmış olması durumunda, sanığın denetim süresinde işlediği başkaca kasıtlı suçlardan mahkum olup olmadığı tespit edilip sonucuna göre, açıklanması geri bırakılan hükmün açıklanıp açıklanmayacağının değerlendirilmesinde zorunluluk bulunması,
+3) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle, hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükümlerin bu nedenlerle 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 22.06.2020 gününde oy birliğiyle karar verildi.
