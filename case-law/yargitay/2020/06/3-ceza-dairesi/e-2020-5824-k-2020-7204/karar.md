@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2020/5824 E. , 2020/7204 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+1) 5271 sayılı CMK'nin 231/8. maddesine, 28.06.2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 72. maddesi ile eklenen "Denetim süresi içinde, kişi hakkında kasıtlı bir suç nedeniyle bir daha hükmün açıklanması geri bırakılmasına karar verilemez." şeklindeki hükmün ancak yürürlük tarihinden sonra işlenen suçlar bakımından uygulanabileceği, sanığın adli sicil kaydında yer alan ve 6545 sayılı Kanun ile yapılan değişiklikten önce kesinleşen hükmün açıklanmasının geri bırakılması kararlarının yeniden hükmün açıklanmasının geri bırakılmasına engel teşkil etmeyeceği gözetilmeden, hakkında takdiri indirim maddesi uygulanan sanık hakkında hükmün açıklanmasının geri bırakılmasına engel sabıkasının bulunduğundan bahisle kanuni olmayan gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2) Oluşa, taraf anlatımları ve tüm dosya kapsamına göre, olayı gören tarafsız tanığın bulunmadığı ve sanık ile kardeşi tanığın, katılanın elindeki sopa ile vurmak istemesi üzerine sanığın, katılanı yaraladığına ilişkin aksi kanıtlanamayan savunma ve beyanları karşısında, Yargıtay Ceza Genel Kurulunun 22.10.2002 tarih ve 2002/4 - 238 Esas - 367 Karar sayılı kararı ve bu kararla uyumlu ceza dairelerinin yerleşmiş ve süreklilik gösteren kararlarında da kabul edildiği üzere, ilk haksız hareketin kimden kaynaklandığının şüpheye yer bırakmayacak şekilde belirlenemediğinde şüpheli kalan bu halin sanık lehine değerlendirilmesi gerektiğinin belirtilmesi karşısında, somut olayda sanık lehine 5237 sayılı TCK'nin 29. maddesinde düzenlenen haksız tahrik hükümlerinin asgari oranda uygulanması gerektiği gözetilmemesi,
+3) Kasti suçtan verilen hapis cezasına mahkumiyetin kanuni sonucu olan ve Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas- 2015/85 Karar sayılı kararı ile bazı ibareleri iptal edilen 5237 sayılı TCK'nin 53. maddesindeki hak yoksunluklarının, sanık hakkında kurulan hükme uygulanması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerden 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı BOZULMASINA, 22.06.2020 gününde oy birliğiyle karar verildi.
