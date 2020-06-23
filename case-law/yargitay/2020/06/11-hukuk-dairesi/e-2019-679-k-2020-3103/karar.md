@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2019/679 E. , 2020/3103 K.
+
+"İçtihat Metni"MAHKEMESİ : FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul Anadolu 2. Fikrî ve Sınaî Haklar Hukuk Mahkemesi'nce verilen 26/04/2016 gün ve 2013/2 - 2016/48 sayılı kararı onayan Daire'nin 07/11/2018 gün ve 2017/1133 - 2018/6851 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin A grubu şehir plancısı olarak "Bilgi Paftası" olarak adlandırılan belgedeki Küçükbakkalköy ... Islah İmar Planı’nı yaptığını, bu planda Türk İmar Hukuku uygulamasında ilk kez kavramsal düzeyde kişisel katkısıyla imar parsellerine ikili imar hakkı uygulamasını getirdiğini, davalıların hukuka aykırı davranarak yapıt eser niteliğindeki planını bazı işlem ve eylemlerle bütünlüğünü bozduklarını, davacıdan onay alınmaksızın gelişi güzel el atmalardan ötürü davacının büyük acılar yaşadığını ileri sürerek her el atma için 25.000.- TL'den toplam 225.000.- TL manevi tazminatın davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekilleri, ayrı ayrı davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporları ve tüm dosya kapsamına göre, davanın reddine dair verilen kararın davacı vekilince temyizi üzerine karar Dairemizce onanmıştır.
+Davacı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 38,50 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 477,45 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine'ye gelir kaydedilmesine, 23/06/2020 tarihinde oybirliğiyle karar verildi.
