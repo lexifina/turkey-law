@@ -1,0 +1,9 @@
+21. Hukuk Dairesi 2019/6430 E. , 2020/2652 K.
+
+"İçtihat Metni"MAHKEMESİ:...Bölge Adliye Mahkemesi 3. Hukuk Dairesi
+TÜRK MİLLETİ ADINA
+
+Davacılar, iş kazası sonucu maluliyetten doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.İlk Derece Mahkemesince davanın kısmen karar verilmesi üzerine davacılar ile davalılar vekillerince istinaf kanun yoluna başvurulmuştur. Bölge Adliye Mahkemesince, davalılar vekillerinin istinaf başvurusunun esastan reddine, davacılar vekilinin istinaf başvurusunun kabulüne, ilk derece Mahkemesi kararının kaldırılmasına, davanın kabulüne karar verilmiştir.
+Bölge Adliye Mahkemesi kararının, davalılar vekillerince temyiz edilmesi üzerine Dairemizin 21/05/2019 tarih ve 2018/1888 Esas, 2019/3993 Karar sayılı ilamıyla bozulmakla, Bölge Adliye Mahkemesince bozmaya uyarak yapılan yargılama sonucunda davalılardan ...Büyükşehir Belediyesi vekilinin istinaf başvurusunun esastan reddine, davacılar ile davalılardan ... İlaç Ve Mah. San Tic. A.Ş. vekillerinin istinaf başvurusunun kabulüne, ilk derece Mahkemesi kararının kaldırılmasına, davanın kısmen kabulüne karar verilmiştir.Bölge Adliye Mahkemesi kararının, davalılar vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+KARAR
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsiz bulunmamasına, temyiz edenin sıfatına, temyiz kapsam ve nedenlerine göre, davalılar vekillerinin yerinde görülmeyen bütün itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, dosyanın ilk derece Mahkemesine gönderilmesine, aşağıda yazılı temyiz harcının temyiz eden davalılara yükletilmesine, 23/06/2020 gününde oybirliğiyle karar verildi.
