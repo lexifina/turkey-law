@@ -1,0 +1,14 @@
+{
+  "court": "Bakırköy 2. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Bakırköy 2. Asliye Ticaret Mahkemesi",
+  "esas_no": "2019/1029",
+  "karar_no": "2020/332",
+  "decision_date": "2020-06-23",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=580266200",
+  "source_id": "580266200",
+  "source_sha256": "88cf0d5eb88b44d424802d61fdcd23032cbed65572ab20cd9800f65a219dcd85",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:580266200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
