@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2019/7099 E. , 2020/5302 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davalılar tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1- Temlik veren Yapı ve Kredi Bankası A.Ş’nin temyiz itirazlarının incelenmesinde;
+5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesi ile uygulanması gereken 6100 sayılı HMK'nun 361. maddesi uyarınca kural olarak istinaf yoluna başvurmayan taraf temyiz yoluna başvuramaz. Ancak hukuki yararının bulunması halinde temyiz yoluna başvurabilecektir. Yani, diğer tarafın istinaf başvurusu üzerine Bölge Adliye Mahkemesi tarafından aleyhine yeniden esas hakkında karar verilmesi halinde temyiz yoluna başvurabilecektir. Somut olayda, şikayetçi borçlunun ihalenin haczedilmezlik şikayetinin ilk derece mahkemesi tarafından kabulüne karar verildiği halde, temlik eden bankanın bu karara karşı istinaf yoluna başvurmadığı anlaşılmakla, temlik veren ......’nin temyiz başvurusunun REDDİNE,
+2- Temlik alan....’nin temyiz itirazlarının incelenmesinde;
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre borçlunun yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 370. maddeleri uyarınca (ONANMASINA), alınması gereken 54,40 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, 23/06/2020 tarihinde oybirliği ile karar verildi.
