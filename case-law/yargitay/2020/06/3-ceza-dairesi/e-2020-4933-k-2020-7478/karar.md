@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2020/4933 E. , 2020/7478 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, konut dokunulmazlığının ihlali
+HÜKÜMLER : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık hakkında mağdur ...'ye karşı kasten yaralama suçundan verilen mahkumiyet hükmüne yönelik temyiz sebeplerinin incelenmesinde;
+Hükmolunan adli para cezanın türü ve miktarı, 14.04.2011 tarihinde yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Kanun'un 26. maddesi ile 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkındaki Kanun'a eklenen geçici 2. maddesi uyarınca kesin nitelikte bulunduğundan sanığın temyiz isteminin 5320 sayılı Kanun'un 8. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi uyarınca REDDİNE,
+2) Sanık hakkında mağdur ...'a karşı konut dokunulmazlığını ihlal suçundan verilen mahkumiyet hükmüne yönelik temyiz sebeplerinin incelenmesinde;
+a) Sanık hakkında kasten yaralama, tehdit, konut dokunulmazlığını ihlal ve mala zarar verme suçlarından kamu davası açıldığı, konut dokunulmazlığının ihlali suçunun, suç tarihine göre uzlaştırma kapsamında bulunmayan TCK’nin 151/1. maddesinin ilk fıkrasında düzenlenen mala zarar verme suçu ile birlikte işlenmesi nedeniyle, tüm suçlar yönünden uzlaştırmanın mümkün olmadığı anlaşılmış ise de; sanığın üzerine atılı TCK'nin 151. maddesinde düzenlenen mala zarar verme suçunun 02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nin 253. maddesine göre uzlaşma kapsamında kaldığı, bu nedenle CMK'nın 253/3. maddesinin uygulanma koşullarının ortadan kalktığı, sanığın mahkumiyetine karar verilen ve temyiz incelemesine konu edilen konut dokunulmazlığını ihlal suçunun uzlaşmaya tabi hale geldiği anlaşılmakla; sanık ile mağdur arasında 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince uzlaştırma işlemi yapılması için dosyanın uzlaştırma bürosuna gönderilmesi, uzlaştırma girişiminin başarısızlıkla sonuçlanması halinde yargılamaya devamla hüküm kurulması lüzumu,
+b) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca istem gibi BOZULMASINA, 23.06.2020 gününde oy birliğiyle karar verildi.
