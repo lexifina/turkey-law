@@ -1,0 +1,8 @@
+4. Ceza Dairesi 2017/2953 E. , 2020/7621 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret
+HÜKÜMLER : Beraat
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+İddianamede, sanıkların, katılanın iş yerine alacaklarını istemek için kimliği tespit edilemeyen 3. bir erkek şahıs ile birlikte giderek katılanı sordukları, bulamayınca da tanıklar ...... ve ......'ye "Biz Diyarbakırlıyız, abilerimi zor tutuyorum, sen bırak biz halledelim senin için canımız feda bir kişi gitmiş çok mu, diyorlar , bu iş çözülmezse kötü olur, onun da çocukları var kaç çocuğu var, diye sorup, biz evine de biliyoruz, gerekirse evine de gideriz, biraz daha kendisine ulaşamazsak kapısında adam da bekletebiliriz" diyerek bu sözleri katılana iletmesini söylemek suretiyle gıyabında tehdit ettikleri ve ayrıca, sanık ...'ın rencide edici mesajlar göndererek katılana hakaret ettiği biçiminde açıklanan eylemlere, Yargıtay Kanunu’nun 14. maddesine, Yargıtay Büyük Genel Kurulunun kararına, sanıklar hakkında, TCK 150/1, 106/2-c., ve TCK'nın 125/1. maddelerine göre hukuki alacağın tahsili amacıyla tehdit ve hakaret suçlarından kamu dava açılmasına, Ceza Daireleri Başkanlar Kurulu'nun 27/12/2016 tarihli ve 2016/215, 19/04/2017 tarihli ve 2017/110 sayılı kararlarının içeriğine, Yargıtay Ceza Genel Kurulu'nun13/12/2018 tarihli ve 2017/402 esas, 2018/644 sayılı kararına ve temyizin kapsamına göre, işin incelenmesi Yüksek 6. Ceza Dairesinin görevine girdiğinden, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 23/06/2020 tarihinde oybirliğiyle karar verildi.
