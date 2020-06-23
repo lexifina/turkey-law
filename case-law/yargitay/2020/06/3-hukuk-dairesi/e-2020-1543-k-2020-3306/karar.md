@@ -1,0 +1,12 @@
+3. Hukuk Dairesi 2020/1543 E. , 2020/3306 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki fesih işleminin iptali davasının mahkemece yapılan yargılaması sonucunda, davanın kabulüne yönelik olarak verilen hükmün, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içindeki kağıtlar okunup gereği düşünüldü.
+Y A R G I T A Y K A R A R I
+Davacı, ... Asliye Hukuk Mahkemesi'nde (iş mahkemesi sıfatıyla) açtığı dava ile fesih işleminin iptali isteminde bulunmuştur.
+Mahkemece; davanın kabulüne karar verilmiş, Yargıtay 13. Hukuk Dairesi'nin 17/04/2019 gün 2016/17233 Esas, 2019/5018 Karar sayılı ilamı ile sözleşme hükümlerine aykırılıktan kaynaklanan davanın, Hukuk Muhakemeleri Kanunu'nun 2. maddesi gereğince Asliye Hukuk Mahkemesi sıfatıyla bakılarak sonuçlandırılması gerekirken, davaya iş mahkemesi sıfatıyla bakılıp bu şekilde işin esasına girilerek yazılı şekilde karar verilmiş olması doğru olmadığı gerekçesiyle hüküm bozulmuş, bozma doğrultusunda davanın yargılaması ... Asliye Hukuk Mahkemesi tarafından yürütülerek 03/10/2019 gün ve 2019/287 E- 2019/413 K. sayılı karar ile davanın kabulüne karar verilmiştir.
+6100 sayılı HMK'nun 373/4 ve geçici 3. maddelerinin düzenleniş amacı, Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce verilen kararlara karşı Yargıtay yoluna başvurulmasını ve karar kesinleşinceye kadar kanun yolu denetiminin Yargıtay tarafından yapılmasını sağlamaktır.
+Diğer bir anlatımla, Yargıtay’ın verdiği bozma kararları üzerine verilen kararların tekrar Yargıtay denetiminden geçmesi, başka bir deyişle Yargıtay kararının istinaf yolu ile denetlenmesinin önüne geçilmesi amaçlanmıştır.
+Somut uyuşmazlıkta; ... Asliye Hukuk Mahkemesinin (iş mahkemesi sıfatıyla) davanın kabulüne yönelik kararı Yargıtay 13. Hukuk Dairesinin yukarıda belirtilen ilamı ile bozulmuş, Yargıtay dosyadan elini çekmiştir. Bu aşamadan sonra, görevli ... Asliye Hukuk Mahkemesi tarafından esasa ilişkin yargılama yapılıp karar verilmiştir. Aleyhine kanun yoluna gidilen karar, ... Asliye Hukuk Mahkemesinin kararı olup, bu karar ile ilgili olarak Yargıtay’ın bir denetimi söz konusu değildir.
+Bu itibarla, 03/10/2019 tarihinde verilen ve daha önce Yargıtay denetiminden geçmeyen kararın kanun yolu denetimi “ İstinaf “ olup, görevli merciinin bölge adliye mahkemesi olduğu anlaşıldığından, dosyanın ilgili bölge adliye mahkemesine gönderilmek üzere ilk derece mahkemesine İADESİNE, 23/06/2020 tarihinde oy birliği ile karar verildi.
