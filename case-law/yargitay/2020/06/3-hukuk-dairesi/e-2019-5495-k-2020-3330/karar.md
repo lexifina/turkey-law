@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2019/5495 E. , 2020/3330 K.
+
+"İçtihat Metni"MAHKEMESİ : ... BÖLGE ADLİYE MAHKEMESİ 6. HUKUK DAİRESİ
+
+Taraflar arasında ilk derece mahkemesinde görülen alacak ve menfi tespit birleşen alacak ve itirazın iptali davasının kısmen kabulüne dair verilen karar hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelemesi sonucunda; davacı-k.davalı ...'in istinaf başvurusunun kısmen kabulüne yönelik olarak verilen kararın süresi içinde duruşmalı olarak incelenmesi davacı-k.davalı ... ve davalı-k.davacı vekili tarafından temyiz edilmesi üzerine; daha önceden belirlenen 23/06/2020 tarihli duruşma günü için yapılan tebligat üzerine; davalı-k.davacı vekili Av.... geldi. Başka gelen olmadı. Açık duruşmaya başlandı ve hazır bulunanın sözlü açıklamaları dinlenildikten sonra işin incelenerek karara bağlanması için saat 14.00'e bırakılması uygun görüldüğünden, belli saatte dosyadaki bütün kağıtlar okunarak, Tetkik Hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere, özellikle temyiz olunan bölge adliye mahkemesi kararında yazılı gerekçelere göre ve davalı ... yönünden istinaf sebebi yapılmayan hususlar temyiz sebebi yapılamayacağından, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan bölge adliye mahkemesi kararının 6100 sayılı HMK’nun 370/1. maddesi uyarınca ONANMASINA,
+2.390,85 TL bakiye temyiz harcının temyiz eden davalı-k.davacıya, 10,00 TL bakiye temyiz harcının temyiz eden davacı-k.davalıya yükletilmesine, dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesine gönderilmesine, 23/06/2020 tarihinde oy birliği ile karar verildi.
