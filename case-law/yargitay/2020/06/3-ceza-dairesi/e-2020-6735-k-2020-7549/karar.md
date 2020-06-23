@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2020/6735 E. , 2020/7549 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten Yaralama
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen diğer temyiz nedenlerinin reddine, ancak;
+1) Yargıtay Ceza Genel Kurulunun 25.04.2017 gün, 2015/1167 Esas ve 2017/247 sayılı Kararında belirtildiği üzere, sanığa ek savunma hakkı tanınmadan, iddianamede gösterilmeyen 5237 sayılı TCK'nin 86/3-c maddesinin uygulanması suretiyle Avrupa İnsan Hakları Mahkemesinin (Pelissier ve Sassi/Fransa, No: 25444/94, P. 67, Sadak ve diğerleri/Türkiye No: 29900/96, 29901/96, 29902/96, 29903/96, 17.07.2001) kararlarında belirtildiği üzere, Avrupa İnsan Hakları Sözleşmesinin “Adil yargılanma hakkı” başlıklı 6. maddesine, Türkiye Cumhuriyeti Anayasası'nın “Hak arama hürriyeti” başlıklı 36. maddesine ve CMK’nin 226. maddesine muhalefet edilerek sanığın savunma hakkının kısıtlanması,
+2) Sanığın, hakkındaki hükmün açıklanmasının geri bırakılmasından sonra, denetim süresi içerisinde kasıtlı bir suç işlemesi nedeniyle, 5271 sayılı CMK'nin 231/11. maddesi gereğince, sanık hakkında TCK'nin 86/1,3-c, 87/3, 62/1 maddeleri uygulanmak suretiyle hükmedilen 1 yıl 8 ay sonuç hapis cezasının aynen açıklanması ile yetinilmesi gerektiği gözetilmeden, sanık hakkında TCK'nin 87/3. maddesi uyarınca ilk hükümden farklı olarak arttırım oranı değiştirilerek tatbik edilmesi sonucunda 1 yıl 5 ay 15 gün hapis cezasına hükmedilmesine karar verilerek CMK'nin 231/11. maddesine ve CGK'nin 15.01.2019 tarih, 2015/330 Esas ve 2019/8 Karar sayılı kararına aykırı olarak açıklanması,
+3) Adli tıp kriterlerine göre yaralanmanın yüzde sabit ize neden olup olmadığının olaydan en az altı ay sonra değerlendirilmesinin gerektiği, katılanın olayın üzerinden en az altı ay geçtikten sonra, mevcut raporları ile birlikte en yakın Adli Tıp Kurumuna sevk edilerek, yüz bölgesinde tespit edilen yaralanmasının yüzde sabit ize neden olup olmadığı hususunda rapor aldırılması gerektiği gözetilmeden, olayın üzerinden 18 gün geçtikten sonra düzenlenen adli rapor hükme esas alınmak suretiyle, eksik inceleme ile hüküm kurulması,
+4) Sanık hakkında kişinin yerine getirdiği kamu görevi nedeniyle kasten yaralama suçundan hüküm kurulurken uygulama maddesi olarak TCK'nin 86/3-c maddesi yerine TCK'nin 87/3-c maddesinin gösterilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, CMUK'un 326/son maddesi gereğince kazanılmış hakkın dikkate alınmasına 23.06.2020 gününde oy birliğiyle karar verildi.
