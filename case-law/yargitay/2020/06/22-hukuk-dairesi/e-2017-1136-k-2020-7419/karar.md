@@ -1,0 +1,9 @@
+(Kapatılan)22. Hukuk Dairesi 2017/1136 E. , 2020/7419 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+31/03/2011 gününde kabul edilip 14/04/2011 günlü Resmi Gazete'de yayımlanarak yürürlüğe giren Yargı Hizmetlerinin Hızlandırılması Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 30. maddesi gereğince 6100 sayılı Kanuna eklenen geçici 3. maddenin 1. fıkrası ile "Bölge Adliye Mahkemelerinin, 26/9/2004 tarihli ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2. maddesi uyarınca Resmi Gazete'de ilan edilecek göreve başlama tarihine kadar, 1086 sayılı Kanunun temyize ilişkin yürürlükteki hükümlerinin uygulanmasına devam olunur." hükmü düzenlenmiştir.
+07/11/2015 tarihli Resmi Gazete'de ilan edildiği üzere 5235 sayılı Kanunun 24 ve 2. maddeleri uyarınca kurulan Bölge Adliye Mahkemelerinin, 20/07/2016 tarihi itibari ile tüm yurtta göreve başlaması nedeniyle bu tarih ve sonrasında verilen İlk Derece Mahkemesi kararları hakkında 1086 sayılı Kanunun temyize ilişkin hükümlerinin uygulanması olanağı kalmamıştır.
+Her ne kadar İlk Derece Mahkemesince 26/07/2016 tarihinde temyiz yolu açık olmak üzere verildiği belirtilen karar hakkında davalı vekili tarafından temyiz dilekçesi verilmiş ve incelenmek üzere dosya Dairemize gönderilmiş ise de, Bölge Adliye Mahkemelerinin göreve başladığı tarihten sonra verilen İlk Derece Mahkemesi kararının yukarıda değinilen kanun hükmü ışığında Dairemizce incelenemeyeceği anlaşılmakla; istinaf kanun yolu incelemesi için Bölge Adliye Mahkemesine gönderilmek üzere dosyanın İlk Derce Mahkemesine iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan sebeple, dava dosyasının Bölge Adliye Mahkemesine gönderilmek üzere İLK DERECE MAHKEMESİNE İADESİNE, 23.06.2020 tarihinde oybirliğiyle karar verildi.
