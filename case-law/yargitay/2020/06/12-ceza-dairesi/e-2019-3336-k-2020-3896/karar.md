@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/3336 E. , 2020/3896 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 5271 sayılı CMK'nın 231/11 maddesi uyarınca hükmün açıklanması; Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkında yapılan yargılama sonunda Konya 1. Sulh Ceza Mahkemesinin 13/04/2010 tarihli, 2009/892 Esas, 2010/483 Karar sayılı ilamı ile, 2863 sayılı Kanunun 74/2, TCK'nın 62. maddeleri gereğince sanığın neticeten 1 ay 20 gün hapis cezası ile cezalandırılmasına, 5271 sayılı CMK'nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası gereğince 5 yıllık denetim süresine tabi tutulmasına dair kararının katılan vekilinin itirazı üzerine 11/10/2013 tarihinde kesinleştiği, sanığın 09/01/2013 tarihinde hırsızlık suçunu işlediği sabit kabul edilerek, Ilgın Asliye Ceza Mahkemesinin 19/09/2013 tarihli ilamı ile mahkumiyetine hükmedildiği, anılan hükmün 12/10/2015 tarihinde kesinleştiği, ihbar üzerine dosya yeniden ele alınarak 5271 sayılı CMK’nın 231/11. maddesi gereğince hükmün açıklanmasına dair Konya 13. Asliye Ceza Mahkemesinin 26/06/2018 tarih ve 2018/190 Esas, 2018/537 Karar sayılı kararını kapsayan dosya incelendi:
+2863 sayılı Kanunun 74/2, TCK'nın 62. maddeleri gereğince neticeten 1 ay 20 gün hapis cezası ile cezalandırılan ve 5271 sayılı CMK'nın 231/5. maddesi gereğince hakkındaki hükmün açıklanmasının geri bırakılmasına karar verilen sanığın, aynı maddenin 8. fıkrası gereğince 5 yıllık denetim süresine tabi tutulduğu, denetim süresinin 11/10/2013 - 11/10/2018 tarihlerini kapsadığı, sanığın hırsızlık suçunu, henüz denetim süresi başlamadan 09/01/2013 tarihinde işlediği anlaşılmakla, hükmün açıklanamayacağının gözetilmemesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince, hükmün isteme uygun olarak BOZULMASINA, 23/06/2020 tarihinde oybirliğiyle karar verildi.
