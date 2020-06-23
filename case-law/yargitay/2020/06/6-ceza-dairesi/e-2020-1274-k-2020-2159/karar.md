@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2020/1274 E. , 2020/2159 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+Isparta 1. Ağır Ceza Mahkemesinin 2019/159 Esas, 2019/232 Karar sayılı ilamı ile nitelikli yağma suçundan verilen mahkumiyet hükmüne karşı, sanıklar Samır Rustemi ve ... savunmanlarının CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Antalya Bölge Adliye Mahkemesi 7. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 21.10.2019 gün, 2019/1797 Esas. 2019/2150 Karar sayılı "Esastan red" kararına karşı, sanıklar savunmanları tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü:
+15.04.2020 gün ve 13100 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanunun 10. maddesi ile 5237 sayılı TCK'nin 53. maddesinde yapılan değişikliğin, infaz aşamasında gözetilmesi olanaklı görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanıklar ... ve ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf başvurusunun esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanıklar ... ve ... savunmanlarının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, Antalya Bölge Adliye Mahkemesi 7. Ceza Dairesi'nin 21.10.2019 gün, 2019/1797 Esas, 2019/2150 Karar sayılı "İstinaf başvurusunun esastan reddi” hükmünün tebliğnameye aykırı olarak ONANMASINA, CMK'nin 7165 sayılı Kanun ile değişik 304. maddesi gereğince, dosyanın Isparta 1. Ağır Ceza Mahkemesine gönderilmesine, 23.06.2020 tarihinde oy birliğiyle karar verildi.
