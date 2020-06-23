@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2019/6629 E. , 2020/3862 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 89/2-b, 62/1, 51/1-3-6-7. maddeleri gereği mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre mahalli Cumhuriyet savcısının hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmama sebebinin karar yerinde tartışılması gerektiği ile sonuç cezanın paraya çevrilme hükümlerinin uygulanmaması için yasal ve yeterli gerekçe gösterilmediğine ilişkin temyiz itirazlarının reddine; ancak;
+Sanık idaresindeki otomobiliyle, meskun mahalde, gece vakti, aydınlatmanın bulunduğu, bölünmüş, asfalt kaplama caddede seyri sırasında, olay mahalline geldiğinde, yolun sağında aracını durdurup, aracından inmek için arkadan akan trafiği kontrol etmeksizin, aniden sol ön kapıyı açtığı esnada, arkadan gelen ve aynı istikamette yola devam eden katılanın idaresindeki motosikletin açılan bu kapıya çarpmasıyla, sanığın inme kurallarına uymayarak tam kusuruyla bir kişinin hayati tehlike geçirecek ve kemik kırıklarının hayat fonksiyonlarını 4. dereceden etkileyecek şekilde yaralanmasına sebebiyet verdiği olayda;
+Sanığın kusurlu eylemi sonucu katılanın yaşam tehlikesi geçirecek ve kemik kırığı oluşacak şekilde yaralanmasına rağmen, sanık hakkında TCK'nın 89/1. maddesi gereğince belirlenen temel cezanın, 89/2. maddesine göre yarı oranında artırım yapılması sırasında uygulama maddesinin 89/2-b-e yerine 89/2-b olarak gösterilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8.maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321.maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322.maddesi gereğince karar verilmesi mümkün bulunduğundan, hükmün 2. fıkrasında yer alan "89/2-b" ibaresinden sonra 89/2-e ibaresinin eklenmesi suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 23/06/2020 tarihinde oybirliğiyle karar verildi.
