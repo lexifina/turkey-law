@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2019/759 E. , 2020/3702 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+No : 2017/96-2018/47
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dairemizin 25.12.2018 tarili geri çevirme kararında davalı vekili tarafından temyiz yoluna başvururken nisbi temyiz karar harcı ve temyiz başvuru harcının yatırılmamış olması nedeniyle bu eksikliğin giderilmesi gerektiği belirtilerek, dosya temyiz incelemesi yapılmaksızın mahalline iade edilmiş olmasına rağmen temyiz harcının ikmal edilmediği, geri çevirme gereği yerine getirilmeden dosyanın Dairemize gönderildiği anlaşılmıştır. Dosya içinde mevcut harç makbuzuna göre davalı avukatı tarafından sadece maktu harç yatırıldığı ancak nisbi harcın ödenmediği anlaşılmaktadır.
+01.10.2011 tarihinde yürürlüge giren 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi uyarınca 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 434. maddesi ile ilgili 25.01.1985 gün ve 5/1 sayılı İçtihadı Birleştirme Kararı hükmü gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi veya eksik ödenmiş olduğunun sonradan anlaşılması durumunda, karar veren hakim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde ödenmesi veya eksikliğin tamamlanması, aksi halde temyizden vageçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak, temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir.
+Buna göre, yeni bir geri çevirme kararına mahal verilmeden, Hukuk Usul Muhakemeleri Kanununun anılan maddesinde öngörülen prosedür işletildikten, şayet temyiz dilekçesinin reddi yönüne gidilirse anılan ret kararının hükmü temyiz eden davalı vekiline tebliğ edilerek temyiz süresi geçtikten, temyizin süresinde yapıldığı sonucuna varıldığı takdirde doğrudan geri gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 23.06.2020 gününde oybirliğiyle karar verildi.
