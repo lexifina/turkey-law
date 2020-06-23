@@ -1,0 +1,8 @@
+21. Hukuk Dairesi 2020/480 E. , 2020/2685 K.
+
+"İçtihat Metni"MAHKEMESİ: ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+TÜRK MİLLETİ ADINA
+
+KARAR
+1– Manevi tazminata yönelik temyiz itirazlarının incelenmesinde,
+Bölge Adliye Mahkemesince verilen kararlar için kesinlik sınırı, karar tarihi itibariyle 58.800,00 TL’dir.Davacı vekili, asıl dava, birleşen dava ve ıslah dilekçesi dilekçesi ile toplamda 62.907,67 TL maddi, 80.000,00 TL manevi tazminatın davalıdan tahsilini talep etmiştir.Mahkemece 62.907,67 TL maddi, 20.000,00 TL manevi tazminatın davalıdan tahsiline karar verildiği; ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince verilen 07/11/2019 tarihli kararda 6100 sayılı HMK’nun 353/1-b-1. maddesi gereğince davalı vekilinin istinaf başvurusunun esastan reddine hükmedildiği anlaşılmaktadır.Bölge Adliye Mahkemesi kararını, davalı taraf temyize getirmiştir. Bu kapsamda; manevi tazminat miktarının, aleyhine hüküm verilen yönünden temyiz sınırının altında kaldığı açıktır. O halde Bölge Adliye Mahkemesi kararının manevi tazminat yönünden temyiz kabiliyeti olmayıp, davalı vekiline ait temyiz itirazlarının 6100 sayılı HMK.'nın 362/1-a maddesi uyarınca KESİNLİKTEN REDDİNE karar verilmiştir. 2- Maddi tazminata yönelik temyiz itirazlarının incelenmesinde ise;Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçelere, maddi deliller ile temyiz kapsam ve nedenlerine göre Bölge Adliye Mahkemesi kararında bir isabetsizlik bulunmaması gözetilerek, davalı vekilinin temyiz itirazlarının reddine, usule ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davalıya yükletilmesine, dosyanın ilk derece Mahkemesine gönderilmesine, 23/06/2020 gününde oybirliğiyle karar verildi.
