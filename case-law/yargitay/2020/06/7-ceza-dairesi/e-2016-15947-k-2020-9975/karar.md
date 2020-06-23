@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2016/15947 E. , 2020/9975 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere, aracın müsaderesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Sanık ... müdafiinin temyiz talebinin incelenmesinde;
+Suç tarihinde, sanık ...’ın sürücü, sanık ...’in yolcu olduğu .... plakalı araçta usulüne uygun arama kararı ile yapılan aramada, aracın bagajında, Vega 100 ibareli 38,600 adet mavi renkli cinsel uyarıcı hap ele geçirildiği olayda; sanık ...'in olay günü arkadaşı olan diğer sanık ...’a doktorla görüşmesi sırasında tercümanlık yaptığını, sanık ....’ın kaçak ilaçları alırken yanında bulunmadığını, bagajda ele geçen sigaralardan haberi olmadığını savunması ve bu savunmanın da diğer sanık ... tarafından doğrulanması karşısında sanık ...’in savunmasının aksine mahkumiyetine yeter, her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilememesi nedeni ile beraati yerine yetersiz gerekçe ile yazılı şekilde mahkumiyetine karar verilmesi,
+Yasaya aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA,
+II) Katılan Gümrük İdaresi vekilinin temyizinin sadece araç müsaderesine münhasıran olduğu ve sanık ... müdafiinin temyiz talebinin incelenmesinde;
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+Bozmayı gerektirmiş, katılan Gümrük İdaresi vekilinin ve sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 23/06/2020 tarihinde oy birliğiyle karar verildi.
