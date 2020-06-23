@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2018/1380 E. , 2020/2205 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+10/03/2015 günlü tutanağa göre, kolluk görevlilerinin sanığı yakaladığında, mağdurdan yağmalanan 10 TL paranın yapılan üst araması sonucu bulunup ele geçirilerek mağdura teslim edildiğinin anlaşılması karşısında, somut olayda sanığın etkin pişmanlık iradesi ile hareket etmediğinin kabulü gerekirken,“Etkin pişmanlık” müessesesine yanlış anlam verilerek 5237 sayılı TCK'nin 168/3. maddesi ile indirim yapılması; değerin azlığının, 5237 sayılı Yasaya özgü ayrı ve yeni bir kavram olduğu,Yasa koyucunun amacı ile suçun işleniş biçimi, olayın özelliği mağdur üzerindeki yansımaları ile sanığın özgülenen kastı da gözetilmek suretiyle, değer olarak da gerçekten az olan şeylerin alınması durumunda, yasal ve yeterli gerekçeleri de açıklanarak uygulanabileceği gözetilmeden, sanığın kimliği tespit edilemeyen suç arkadaşıyla birlikte mağdurun üzerini arayarak cebinde bulunan 10 TL parayı yağmaladıkları anlaşıldığından, koşulları bulunmadığı halde 150/2.maddesinin düzenleniş amacının dışında yorumlar getirilerek cezadan indirim yapılması, kanuna aykırı ise de; karşı temyiz olmadığından anılan hususlar bozma nedeni yapılmamış; 15.04.2020 gün ve 13100 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanunun 10. maddesi ile 5237 sayılı TCK'nin 53. maddesinde yapılan değişikliğin, infaz aşamasında gözetilmesi olanaklı görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... savunmanının temyiz itirazları yerinde görülmemiş olduğundan reddiyle, usul ve yasaya uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 23/06/2020 tarihinde oy birliğiyle karar verildi.
