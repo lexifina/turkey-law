@@ -1,0 +1,12 @@
+13. Hukuk Dairesi 2017/7357 E. , 2020/5040 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 3. Hukuk Dairesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı ilk derece mahkemesi sıfatıyla ... 2. Tüketici Mahkemesince 2015/138 esas 2017/172 karar sayılı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükme karşı yapılan istinaf başvurusunun esastan reddine dair ... Bölge Adliye Mahkemesi 3. Hukuk Dairesi'nin 2017/389-2017/398 karar sayılı kararının süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı, 24.11.2014 tarihinde dava konusu otomobili satın aldığını, kullanıma başlanan aracın bagaj kapağının altında ve fitillerinde küflenme oluştuğunun farkedildiğini ve aracın değişik yerlerinde boya kalınlıklarının farklı olduğunun öğrenildiğini, bu haliyle aracın ayıplı olduğunu ileri sürerek; taraflar arasındaki sözleşmenin iptali ile bedel iadesine karar verilmesini talep etmiştir.
+Davalı ilk derece yargılama makamına sunmuş olduğu yanıt dilekçesi ile dava konusu aracın üretimden kaynaklı ayıplı olmadığını savunarak, davanın reddine karar verilmesini istemiştir.
+İlk Derece Mahkemesince yapılan yargılama neticesinde davanın kısmen kabul kısmen reddine, taraflar arasında satışa konu olan ... plakalı 2014 model Toyota marka E15J Tip beyaz (inci renkli) aracın ayıplı olması nedeniyle birlikte ifa kuralı gereğince ayıplı malın aynı anda davalıya iadesi ile davacı tarafından ödenen bedel 51.400,00 TL'nin davalıdan tahsili ile davacıya verilmesine, fazlaya dair istemin reddine karar verilmiş; davalının istinaf talebi ... Bölge Adliye Mahkemesi 3. Hukuk Dairesince incelenerek; davalının istinaf talebinin esastan reddine karar verilmiştir. Bu karar süresi içinde davalı tarafından temyiz edilmiş olmakla, dosya incelendi, gereği konuşulup düşünüldü.
+SONUÇ: Dosya kapsamının birlikte değerlendirilmesiyle yapılan inceleme sonucunda, uyuşmazlığa uygulanması gereken hukuk kurallarına göre, Bölge Adliye Mahkemesi kararında bir isabetsizlik bulunmadığından, yerinde olmayan bütün temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda dökümü yazılı 1.974,95 TL. kalan harcın temyiz edenden alınmasına, dosyanın ilk derece mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 23/06/2020 gününde oybirliğiyle karar verildi.
