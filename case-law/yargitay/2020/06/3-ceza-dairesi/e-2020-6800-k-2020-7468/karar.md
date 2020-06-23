@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2020/6800 E. , 2020/7468 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜMLER : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Kasten yaralama suçundan hakkında hükmün açıklanmasının geri bırakılmasına karar verilen sanığın, denetim süresi içinde kasıtlı suç işlemesi nedeniyle 5271 sayılı CMK'nin 231/11. maddesi uyarınca hakkındaki hükmün açıklanması sırasında; Avrupa İnsan Hakları Mahkemesinin (Hadjianastassiou/Yunanistan, 16.12.1992; Van de Hurk/Hollanda, 19.04.1994; Hiro Balani/İspanya 09.12.1994; Ruiz Torija/İspanya, 09.12.1994) kararları gereğince, Türkiye Cumhuriyeti Anayasası'nın 141/3. maddesinde, 5271 sayılı CMK'nin 34, 230 ve 289. maddeleri ile Yargıtay Ceza Genel Kurulunun 05.05.2015 tarih ve 2014/145 Esas sayılı kararı uyarınca, mahkeme kararlarının Yargıtay denetimine olanak sağlayacak şekilde açık olması ve Yargıtayın bu işlevini yerine getirebilmesi için, sonuca etkili tüm argümanların, kararın dayandığı tüm kanıtların, bu kanıtlara göre mahkemenin ulaştığı sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmelerin açık olarak gerekçeye yansıtılması gerekirken bu ilkelere uyulmadan gerekçeden yoksun olarak yazılı şekilde hüküm kurulması,
+Kabule göre de;
+2) Sanığın 10 yaşındaki oğlunu yaralaması şeklinde gerçekleşen olayda, sanık hakkında hüküm kurulurken, birden fazla nitelikli halin birlikte gerçekleşmesinin temel cezanın belirlenmesi sırasında dikkate alınabileceği gözetilmeden, 5237 sayılı TCK'nin 86/3-a ve 86/3-b maddesi uyarınca ayrı ayrı artırım yapılması suretiyle sanık hakkında fazla ceza tayini,
+3) Sanığın eylemini 10 yaşındaki oğluna karşı gerçekleştirdiği olayda, 5237 sayılı TCK'nin 86/3-a ve 86/3-b maddeleri kapsamında birden fazla nitelikli hal ihlaline neden olan sanık hakkında TCK'nin 86/2 maddesince temel cezaya hükmedilirken meydana gelen zararın ağırlığı ve kastının yoğunluğu da dikkate alınarak TCK'nin 61 ve TCK'nin 3. maddesindeki cezada orantılılık ilkesi gözetilerek alt sınırdan uzaklaşılmaması,
+4) Sanığın, mağdurları TCK'nin 6/1-f.4 maddesine göre silahtan sayılan balta sapı ve sopayla yaraladığının, mağdur ... beyanı ile mağdurların yaralanmasına ilişkin adli rapordan anlaşılması karşında, sanık hakkında kurulan hükümlerde TCK'nin 86/3-e maddesinin uygulanmaması suretiyle eksik ceza tayini,
+5) Sanık hakkında hükmedilen adli para cezalarının ödenmemesi halinde hapis cezasına çevrileceğine hükmedilmesi, 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanun'un 81. maddesi ile değişik 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 106/3. maddesindeki yeni uygulamaya aykırı olması,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebeplerden 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, CMUK'un 326/son maddesi gereğince kazanılmış hakkın dikkate alınmasına, 23.06.2020 gününde oy birliğiyle karar verildi.
