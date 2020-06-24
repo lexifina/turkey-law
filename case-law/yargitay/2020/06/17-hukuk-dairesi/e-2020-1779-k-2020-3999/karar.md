@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2020/1779 E. , 2020/3999 K.
+
+"İçtihat Metni"Davacılar ..., ..., ... ile davalılar ..., ..., .... arasındaki dava hakkında Gaziantep Bölge Adliye Mahkemesi 17. Hukuk Dairesi'nden verilen 11/04/2018 gün ve 2017/1559-2018/469 sayılı hükmün Dairemiz’in 30/01/2020 gün ve 2018/3190-2020/297 sayılı kararı ile bozulmasına karar verilmiş olup, bu defa bozma ilamının maddi hata nedeniyle düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Dairemiz’in 30/01/2020 gün ve 2018/3190-2020/297 sayılı ilamı ile istinaf başvurusunun kısmen kabulüne dair verilen bölge adliye mahkemesi hükmünün kaldırılarak davacı ... hakkındaki manevi tazminat hükmünün bozulmasına karar verildiği halde, hükmün sonuç kısmında sehven 6100 sayılı HMK 373/2. maddesi uyarınca dosyanın İlk Derece mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine karar verildiği anlaşılmakla yapılan maddi hatanın düzeltilmesi gerekmiştir. Buna göre, Dairemiz’in 30/01/2020 gün ve 2018/3190-2020/297 sayılı ilamının sonuç kısmındaki “6100 sayılı HMK 373/2. maddesi uyarınca dosyanın İlk Derece mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine” ibareleri hükümden çıkartılarak yerlerine “6100 sayılı HMK'nın 373/2. maddesi uyarınca dosyanın karar veren Bölge Adliye Mahkemesine gönderilmesine” ibarelerinin yazılması suretiyle MADDİ HATANIN DÜZELTİLMESİNE, 24/06/2020 gününde oybirliğiyle karar verildi.
