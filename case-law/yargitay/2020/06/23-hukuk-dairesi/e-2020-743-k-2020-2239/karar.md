@@ -1,0 +1,8 @@
+23. Hukuk Dairesi 2020/743 E. , 2020/2239 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Ticaret Mahk.Sıfat.)
+K A R A R
+Davacı vekilince açılan alacak davası sonucunda mahkemece Türk Mahkemelerinin yargı hakkının bulunmadığı gerekçesiyle davanın 6100 Sayılı HMK'nın 114/1-a ve 115/2. maddeleri gereğince usulden reddine dair karar verilmiş, verilen karar davacı vekilince istinaf edilmiş olup İzmir Bölge Adliye Mahkemesi 17. Hukuk Dairesince davacı vekilinin istinaf başvuru sebeplerinin HMK'nın 353/1-b-1. maddesine göre esastan reddine, hüküm fıkrasında "Davanın 114/1-a ve 115/2. maddeleri gereği" ibaresine yer verilmesi doğru olmadığı ancak sonucu itibariyle doğru olan kararın, hüküm fıkrasının 1. bendindeki yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediği gerekçeleriyle HMK'nın 353/1-b-2. maddesi uyarınca hükmün "Mahkemenin milletlerarası yetkisinin bulunmadığı gerekçesiyle dava dilekçesinin yetki yönünden usulden reddine" şeklinde düzeltilerek yeniden hüküm kurulmuş olup, verilen kararın davacı vekilince temyiz edilmesi üzerine Dairemizce yerel mahkeme kararının onanmasına karar verilmiştir.
+Bu kez Dairemiz kararına karşı davacı vekilince karar düzeltme talebinde bulunulmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme isteminin REDDİNE, karar düzeltme harcı peşin ödendiğinden yeniden harç alınmasına yer olmadığına ve takdiren 450,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine 24.06.2020 tarihinde oy birliğiyle karar verildi.
