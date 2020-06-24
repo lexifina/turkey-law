@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2018/3345 E. , 2020/2242 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+Alanya 1. Ağır Ceza Mahkemesinin 2016/262 Esas, 2017/20 Karar sayılı ilamı ile nitelikli yağma, yağmaya teşebbüs ve 6136 sayılı Kanuna muhalefet suçlarından verilen mahkumiyet hükmüne karşı, sanık ... savunmanının CMK'nın 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Antalya Bölge Adliye Mahkemesi 6. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 05.04.2017 gün, 2017/603 Esas, 2017/572 Karar sayılı "Esastan red" kararına karşı, sanık savunmanı tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf başvurusunun esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... savunmanının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, Antalya Bölge Adliye Mahkemesi 6. Ceza Dairesinin 05.04.2017 gün, 2017/603 Esas. 2017/572 Karar sayılı "İstinaf Başvurusunun Esastan Reddi” hükmünün tebliğnameye uygun olarak ONANMASINA, CMK'nin 7165 sayılı Kanun ile değişik 304. maddesi gereğince, dosyanın Alanya 1. Ağır Ceza Mahkemesi’ne gönderilmesine, 24.06.2020 tarihinde oy birliğiyle karar verildi.
