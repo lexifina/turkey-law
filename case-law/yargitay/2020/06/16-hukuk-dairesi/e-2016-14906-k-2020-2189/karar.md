@@ -1,0 +1,13 @@
+16. Hukuk Dairesi 2016/14906 E. , 2020/2189 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TESCİL
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ...ve arkadaşları, ... Köyü çalışma alanında bulunan ve 2008 yılında yapılan kadastro çalışmaları sırasında yol olarak tespit harici bırakılan taşınmazın bir bölümü hakkında, kazandırıcı zamanaşımı zilyetliğine dayanarak adlarına tescili istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Mahkemece, kadastro sırasında tespit harici bırakılan taşınmaz bölümü hakkında, taşınmazın bulunduğu yörede kadastro çalışmalarının yapıldığı 2008 yılından davanın açıldığı 08.07.2014 tarihine kadar makul sürenin aşıldığı, tespit dışı bırakma tarihinden önce taşınmaz üzerinde davacının zilyetliğinin bulunmadığı, tespit dışı bırakma işleminden sonra ise, dava tarihine kadar 20 yıllık zilyetlik süresinin tamamlanmadığı gerekçesiyle davanın reddine karar verilmiş ise de, varılan sonuç dosya kapsamına ve davanın niteliğine uygun düşmemektedir. Türkiye Cumhuriyeti Anayasası'nın 36. maddesi uyarınca herkes, yargı mercileri önünde hak arama özgürlüğüne sahip olup, bu özgürlüğün en yaygın kullanılma şekli dava açma hakkıdır. Yine Anayasamızın 13. maddesi uyarınca, "Temel hak ve hürriyetler, özlerine dokunulmaksızın yalnızca Anayasanın ilgili maddelerinde belirtilen sebeplere bağlı olarak ve ancak kanunla sınırlanabilir." 3402 sayılı Kadastro Kanunu'nun 12/3. maddesinde, kadastro sırasında haklarında tutanak düzenlenen taşınmazlar yönünden, kadastrodan önceki nedenlere dayanılarak dava açma hakkı 10 yıl ile sınırlanmış ise de, kadastro sırasında haklarında kadastro tutanağı düzenlenmeyen taşınmazlar yönünden kadastrodan önceki nedenlere dayanılarak dava açma hakkını sınırlayan herhangi bir yasa hükmü bulunmamaktadır.
+Hal böyle olunca; Mahkemece, tarafların iddia ve savunmalarına göre tüm delilleri toplanarak davanın esası hakkında bir karar verilmesi gerekirken yasal dayanağı bulunmayan yazılı gerekçeyle davanın reddine karar verilmesi isabetsiz olup, davacı vekilinin temyiz itirazları açıklanan nedenlerle yerinde bulunduğundan kabulüyle hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz edenlere iadesine,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere,
+24.06.2020 gününde oybirliğiyle karar verildi.
