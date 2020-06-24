@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2020/2851 E. , 2020/6554 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/1, 43, 52, 53, 58. maddeleri uyarınca mahkumiyet
+
+Güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığa atılı güveni kötüye kullanma suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaşma bürosuna tevdi edildiği ancak uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Sanığın,... Rent a Car ünvanlı işyerinde araç kiralama faaliyeti yürüten katılandan 12/08/2008 tarihinde yedi gün süre ile kiraladığ...plakalı araç ile 14/08/2008 tarihinde bir gün süre ile kiraladığ... plakalı aracı kira süreleri bitiminde katılana teslim etmeyip hakkında kovuşturmaya yer olmadığına dair karar verilen üçüncü kişilere kiralayarak üzerine atılı suçu işlediği iddia olunan olayda; dosya kapsamından sanığın, kiralama konusu araçları sözleşmede belirtilen kullanım süreleri geçtiği halde katılana iade etmediği gibi katılanın bilgisi ve rızası olmaksızın başka şahıslara kiraladığı kabulü ile, katılan tarafın, uzlaşma aşamasında IBAN numarasını hem sanığın oğluna hem de uzlaştırmacı avukata verdiği ancak herhangi bir ödeme yapılmadığı yönündeki beyanı, sanığın eyleminin birden fazla araç ile ilgili olması nedeni ile zincirleme şekilde üzerine atılı suçu işlediğinin sabit olduğu gerekçesine dayanan mahkemenin mahkumiyet yönünde kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, dava zamanaşımının dolduğuna, tekerrür hükümlerinin yanlış uygulandığına, karşı tarafın zararını karşıladığına ve uzlaştıklarına, temyiz süresinin 7 gün olarak belirlenmesinin usul ve yasaya aykırı olduğuna yönelik temyiz itirazlarının reddiyle hükmün ONANMASINA, 24/06/2020 tarihinde oybirliğiyle karar verildi.
