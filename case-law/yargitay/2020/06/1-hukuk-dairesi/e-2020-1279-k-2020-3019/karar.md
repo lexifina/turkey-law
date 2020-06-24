@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2020/1279 E. , 2020/3019 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada;
+Davacı, mirasbırakanı ...’in maliki olduğu ... ada ..., ... ada ... ve ... ada ... parsel sayılı taşınmazlarını ara malik kullanarak davalı çocukları ... ve ...’e satış suretiyle temlik ettiğini, yapılan temliklerin mirasçılardan mal kaçırma amaçlı ve muvazaalı olduğunu ileri sürerek, çekişmeli taşınmazların tapu kayıtlarının iptali ile mirasbırakanın mirasçıları adına payları oranında tescilini, yargılama sırasında 11.11.2015 tarihli dilekçesi ile talebini daraltarak miras payı oranında adına tesciline karar verilmesini istemiştir.
+Davalılar, muvazaa iddiasının yersiz olduğunu, mirasbırakanın dava konusu taşınmazları 3. kişiye sattığını öğrendiklerinde bedeli karşılığında geri aldıklarını, baba malı olması nedeniyle başkasının kullanmasını istemediklerini, satışların gerçek olduğunu bildirip, davanın reddini savunmuşlardır.
+Mahkemece, davanın kabulüne ilişkin olarak verilen karar, Dairece; '' Hal böyle olunca, HMK'nın 184. maddesi hükmü gereğince, tahkikatın tümü hakkında açıklama yapabilmeleri için taraflara söz verilip tahkikatın bittiği tefhim edildikten sonra, taraflara sözlü yargılama için duruşmanın başka bir güne bırakılmasını isteyip istemediklerinin sorulması, talep halinde başka bir gün tayin edilmesi; başka bir duruşma gününü istememeleri halinde sözlü yargılama aşamasına geçilerek aynı Kanunun 186. maddesi gereğince taraflara sözlü yargılama yoluyla beyanda bulunma hakkı verilmesi, ondan sonra taleple bağlılık kuralı da gözönünde tutularak bir karar verilmesi gerekirken, değinilen yasal düzenlemeler gözardı edilerek yazılı şekilde karar verilmesi doğru değildir.” gerekçesiyle bozulmuş, Mahkemece bozma ilamına uyularak yapılan yargılama neticesinde ...'in açtığı davanın kabulüne, ..., ...,... ve ...’nin usulüne uygun açılmış davaları bulunmadığından bu mirasçılar yönünden karar verilmesine yer olmadığına karar verilmiştir.
+Karar, davalılar vekili tarafından süresinde temyiz edilmiş olmakla Tetkik Hâkimi ...’ın raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+-KARAR-
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davalıların yerinde bulunmayan temyiz itirazının reddiyle, usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, aşağıda yazılı 345.20 TL. bakiye onama harcının temyiz eden davalılardan alınmasına, 24/06/2020 tarihinde oybirliğiyle karar verildi.
