@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2019/11308 E. , 2020/3926 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : CMK’nın 231/11. maddesi uyarınca açıklanması ile TCK'nın 179/3-2, 62, 53. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, TCK'nın 179/3-2, 62, 53. maddeleri gereğince 1 ay 20 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tabi tutulmasına dair Kütahya 1. Asliye Ceza Mahkemesinin 12.05.2016 tarihli ve 2015/301 esas, 2015/485 karar sayılı kararının 08.07.2015 tarihinde kesinleşmesine müteakip sanığın denetim süresi içinde 01.10.2015 tarihinde TCK'nın 86/2. maddesinde tanımlanan kasten yaralama suçunu işlediği ve Kütahya 2. Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 18.02.2016 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Kütahya 1. Asliye Ceza Mahkemesinin 12.05.2016 tarihli ve 2016/236 Esas, 2016/343 Karar sayılı kararını kapsayan dosya incelendi;
+Sanığın trafik kazasına karışması sonucu trafik ekiplerince yapılan ölçümde güvenli sürüş yeteneğini ortadan kaldıracak derecede 1.60 promil alkollü olarak araç kullandığının tespit edildiği olayda,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın temyiz itirazının reddi ile hükmün isteme uygun olarak ONANMASINA, 24/06/2020 tarihinde oybirliği ile karar verildi.
