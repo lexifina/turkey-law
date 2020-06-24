@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2020/3378 E. , 2020/7632 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanığın denetim süresi içerisinde kasıtlı bir suç işlediğinden bahisle ihbarda bulunulması üzerine, 5271 sayılı CMK'nin 231/11. maddesi gereğince hükmün açıklanmasına karar verilmiş ise de ihbara konu Keban (Kapatılan) Sulh Ceza Mahkemesinin 08.12.2011 tarihli ve 2011/69 Esas - 2011/89 Karar sayılı hükmü ile TCK'nin 125/1 maddesi gereğince hakaret suçundan mahkumiyet, TCK’nin 106/1-1 maddesindeki tehdit suçundan mahkumiyet hükmü kurulduğu; TCK’nin 125/1 maddesindeki hakaret suçunun uzlaşmaya tabi olmayan TCK'nin 106/1-1. cümlesindeki tehdit suçu ile birlikte işlenmesi nedeniyle, 5271 sayılı CMK'nin 253/3. maddesi gereğince uzlaşmaya tabi olmadığı; TCK'nin 106/1-1 maddesinde düzenlenen tehdit suçunun, 02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nin 253. maddesine göre uzlaşma kapsamına alındığı ve tehdit suçu ile birlikte işlenen hakaret suçu yönünden de 5271 sayılı CMK'nin 253/3. maddesinin uygulanma koşulları ortadan kalktığından uzlaşmanın mümkün hale geldiği anlaşılmakla; TCK'nin 2. ve 7. maddeleri de gözetilerek, anılan ihbara konu ilama ilişkin uzlaştırma işlemi yapılıp yapılmadığı mahkemesinden sorularak, uzlaşmanın sağlanması halinde sanığın güncel adli sicil kaydında ihbara konu olabilecek başkaca kasıtlı suçlardan mahkumiyet ilamlarının bulunup bulunmadığı da değerlendirilmek suretiyle sonucuna göre sanık hakkındaki hükmün açıklanıp açıklanmayacağı hususunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 24.06.2020 tarihinde oy birliğiyle karar verildi.
