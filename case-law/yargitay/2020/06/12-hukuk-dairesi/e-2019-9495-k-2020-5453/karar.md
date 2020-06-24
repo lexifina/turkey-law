@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2019/9495 E. , 2020/5453 K.
+
+"İçtihat Metni"MAHKEMESİ : Samsun Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlunun icra mahkemesine başvurusunda; ilamlı icra takibinde düzenlenen icra emrinde faiz başlangıç tarihinin yanlış hesaplandığını ileri sürerek icra emrinin iptalini talep ettiği, ilk derece mahkemesince, davanın reddine karar verildiği, karara karşı borçlu tarafından istinaf yoluna başvurulduğu, Bölge Adliye Mahkemesi'nce istinaf başvurusunun HMK'nın 353/1-b-1 maddesi uyarınca esastan reddine karar verildiği görülmektedir.
+02.03.2005 tarih ve 5311 sayılı Kanunun 24. maddesi ile değişik 2004 sayılı İcra ve İflas Kanunu'nun 363/1. maddesine göre, istinaf yoluna başvuru süresi, ilk derece mahkemesi kararının tefhim veya tebliğinden itibaren on gündür.
+Somut olayda, icra mahkemesi kararı istinaf yoluna başvurana 06.07.2018 tarihinde tefhim edildiği halde, istinaf dilekçesi belirli süre geçirildikten sonra, 18.07.2018 tarihinde verilip kaydettirilmiştir.
+O halde, Bölge Adliye Mahkemesince, İİK'nun 365/1-son maddesi gereğince borçlunun istinaf isteminin süre aşımından reddine karar verilmesi gerekirken, işin esasının incelenmesi doğru değil ise de, sonuçta istinaf istemi reddedildiğinden, sonucu itibariyle doğru olan Bölge Adliye Mahkemesi kararının onanması gerekmiştir.
+SONUÇ : Borçlunun temyiz itirazlarının reddi ile sonucu doğru Bölge Adliye Mahkemesi kararının yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 370. maddesi uyarınca ONANMASINA, alınması gereken 54,40 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, 24/06/2020 gününde oy birliğiyle karar verildi.
