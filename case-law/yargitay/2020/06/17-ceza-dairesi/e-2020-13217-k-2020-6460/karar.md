@@ -1,0 +1,15 @@
+17. Ceza Dairesi 2020/13217 E. , 2020/6460 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme, konut dokunulmazlığının ihlali, başkasına ait kimlik bilgilerini kullanma
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanık hakkında verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+I)Sanık hakkında mala zarar verme suçundan kurulan hükmün temyiz incelemesinde:
+Mala zarar verme suçundan doğrudan hükmolunan adli para cezasının miktar ve türüne göre; 14.04.2011 tarihinde yürürlüğe giren 6217 sayılı Yasa'nın 26. maddesi ile 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkındaki Kanun'a eklenen geçici 2. maddesi gereğince doğrudan hükmolunan 3.000,00 TL dahil adli para cezasına mahkumiyet hükümlerinin temyizi mümkün olmadığından, sanık ...’ın temyiz isteminin 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE,
+II)Sanık hakkında hırsızlık, konut dokunulmazlığının ihlali ve başkasına ait kimlik bilgilerinin kullanılması suçlarından kurulan hükümlerin temyiz incelemesinde:
+Sanık ... tarafından kimlik bilgileri kullanılan ve hakkında beraat kararı verilen ... hakkında Adli Kontrol Altına Alınma Kararı verilmesine rağmen, sanık ... hakkında başkasına ait kimlik bilgilerinin kullanılması suçundan kurulan hükümde TCK'nun 267/3. maddesinin uygulanmaması suretiyle eksik ceza tayini, aleyhe temyiz bulunmadığından bozma sebebi yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabul ve nitelendirmede usul ve yasaya aykırılık bulunmadığından diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+5271 sayılı CMK'nun 324. maddesinin 2. ve 3. fıkralarında yargılama giderlerinin neleri kapsayacağının, kimin tarafından belirleneceğinin, kime ve nasıl yükletileceğinin düzenlendiği, buna göre iştirak halinde her bir sanığın sebebiyet verdiği yargılama giderlerinin ayrı ayrı, ortak yargılama giderlerinden ise paylarına düşen oranın belirlenerek karar verilmesi gerekirken yargılama giderleri ile ilgili infazda tereddüde yol açacak şekilde sanıklardan ne şekilde tahsil edileceği gösterilmeden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanık ...’ın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi aracılığıyla CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak; hükümlerden yargılama giderine ilişkin kısım çıkartılarak yerine "Yargılama giderlerinden sanıkların birlikte sebebiyet verdikleri yargılama giderlerinden ayrı ayrı, ortak yargılama giderlerinden ise eşit olarak sorumlu tutulmalarına" cümlesinin eklenmesi suretiyle, eleştiri dışında sair yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 24/06/2020 tarihinde oy birliğiyle karar verildi.
