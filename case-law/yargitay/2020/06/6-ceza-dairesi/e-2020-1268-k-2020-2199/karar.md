@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2020/1268 E. , 2020/2199 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+Konya 5. Ağır Ceza Mahkemesinin 23.05.2019 gün, 2019/84, 2019/233 sayılı ilamı ile yağma suçundan kurulan mahkumiyet hükmüne karşı, katılanlar vekili, sanıklar ve savunmanın CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Konya Bölge Adliye Mahkemesi 4. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 24.10.2019 gün, 2019/2292, 2019/2059 sayılı "Esastan ret" kararına karşı, katılanlar vekili ile sanıklar ... ve ... tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Sanıkların, yakınanların ellerini bağlayıp, yakınan ...'ı da tuvalete kilitlemek suretiyle kişiyi hürriyetinden yoksun kılmak suçunu işlediklerinin iddia edilmesi karşısında, anılan suçtan haklarında zamanaşımı süresince işlem yapılması olanaklı kabul edilmiştir.
+15.04.2020 gün ve 13100 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanunun 10. maddesi ile 5237 sayılı TCK'nin 53. maddesinde yapılan değişikliğin infaz aşamasında gözetilmesi mümkün görülmekle anılan hususlar bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre, istinaf başvurusunun “Esastan reddine” dair verilen kararda hukuka aykırılık bulunmadığından, sanıklar ... ve ... ile katılanlar vekilinin temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, eleştiri dışında Konya Bölge Adliye Mahkemesi 4. Ceza Dairesi'nin 24.10.2019 gün, 2019/2292, 2019/2059 sayılı "İstinaf başvurusunun esastan reddi” hükmünün tebliğnameye uygun olarak ONANMASINA, 7165 sayılı Yasanın 8. maddesi ile değişik CMK'nin 304. maddesi gereğince dosyanın ilk derece mahkemesine gönderilmesine, 24.06.2020 tarihinde oy birliğiyle karar verildi.
