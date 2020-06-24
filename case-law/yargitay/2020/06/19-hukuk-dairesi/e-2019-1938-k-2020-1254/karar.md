@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2019/1938 E. , 2020/1254 K.
+
+"İçtihat Metni"Davacı ...Ş. vekili Av. ... ile davalı ... vekili Av. ... arasındaki itirazın iptali davası hakkında İstanbul 3. Asliye Ticaret Mahkemesi’nden verilen 2014/1108 esas ve 2016/221 karar sayılı ve 06.04.2016 tarihli hükmün bozulmasına ilişkin Dairemizin 2016/20211 esas ve 2018/5831 karar sayılı ve 15.11.2018 tarihli ilamına karşı davalı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davalı vekilinin karar düzeltme isteminin REDDİNE, 20,80 TL harç ve takdiren 450,00 TL para cezasının karar düzeltme isteyen davalıdan alınarak Hazineye gelir kaydedilmesine, 24.06.2020 gününde oybirliğiyle karar verildi.
