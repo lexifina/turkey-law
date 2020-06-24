@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2020/2942 E. , 2020/6658 K.
+
+"İçtihat Metni"
+İNCELENEN KARARIN;
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Sanık hakkında; TCK’nın 155/2, 62, 52/2, 53 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan, sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, katılan şirketten finansal kiralama yoluyla 1 adet 7741.0 ZETOR Traktör - Proxıma kiraladığı, kira sözleşmesinden doğan borcunu ödememesi üzerine, sanığa sözleşmeye konu borcun 60 günlük sürede ödenmemesi halinde sözleşmesinin feshedileceği, bu sürenin bitiminden itibaren 3 gün içinde kiralanan malların iade edilmesi istenildiği halde, sanığın borcu ödemediği gibi kiraladığı malları katılan şirkete iade etmediğinin iddia edildiği somut olayda, suç tarihinde yürürlükte bulunan Mülga 3226 sayılı Finansal Kiralama Kanunu'ndaki sözleşmeden doğan davaların ticari dava niteliğinde bulunduğu yönündeki 31. madde hükmüne benzer bir düzenlemenin inceleme tarihinde yürürlükte bulunan 6361 sayılı Finansal Kiralama, Faktoring ve Finansman Şirketleri Kanunu’nda yer almaması ve finansal kiralama sözleşmesinin tarafı konumunda bulunan sanığın suça konu malı ticari bir işletmenin faaliyetleri çerçevesinde kiralamamış olduğunun anlaşılması karşısında; eylemin şikayete tabi olan ve 5237 sayılı TCK’nın 155/1. maddesinde düzenlenen güveni kötüye kullanma suçunu oluşturduğu, suç tarihinin ihtarnamenin sanığa tebliğ edildiği 07/05/2014 tarihinden itibaren kendisine verilen 63 günlük sürenin sona erdiği 10/07/2014 tarihi olup, katılan şirket vekilinin sanık hakkında suç tarihinden itibaren 6 aylık yasal şikayet süresi geçtikten sonra 15/09/2015 tarihinde şikayetçi olduğu dikkate alındığında, 5237 sayılı TCK’nın 73/1-2 ve 5271 sayılı CMK’nın 223/8 maddeleri gereğince sanık hakkında güveni kötüye kullanma suçundan süresinde şikayette bulunulmaması nedeni ile düşme kararı verilmesi gerekirken, suç vasfında hataya düşülerek yazılı şekilde hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine hükmedilmesi,
+
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca sair yönleri incelenmeyen hükmün BOZULMASINA, 24.06.2020 tarihinde oy birliğiyle karar verildi.
