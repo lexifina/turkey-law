@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2018/5616 E. , 2020/3890 K.
+
+"İçtihat Metni"MAHKEMESİ : Bölge Adliye Mahkemesi 17. Hukuk Dairesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda kararda yazılı nedenlerden dolayı istinaf başvurusunun kabulü ile düzeltilerek esas hakkında yeniden karar verilmesine dair verilen kararın Yargıtay'ca incelenmesi davalı ... vekili tarafından istenilmekle, dosyadaki kağıtlar okundu gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, müvekkilinin davalı ...’den alacaklı olduğunu, davalı aleyhine icra takibi başlatıldığını, davalı borçlunun adına kayıtlı taşınmazını kardeşi olan davalı ...’e devredildiğinin öğrenildiğini beyan ederek, davalılar arasındaki tasarrufun iptaline karar verilmesini talep ve dava etmiştir.
+Davalı ... davanın reddini talep etmiştir.
+Mahkemece toplanan deliller ve tüm dosya kapsamına göre tasarrufun bağış hükmünde olduğunu, bu itibarla iptale tabi olduğu, davalı ...'in diğer davalının kardeşi olup, tasarrufun borçlu davalı ...'in alacaklılarından mal kaçırma kastıyla yapıldığını bilebilecek durumda olduğu, ayrıca taşınmazın gerçek değeri ile satış bedeli arasında misli fark bulunduğu, bu nedenle işlemin bu sebeple de bağışlama hükmünde bulunduğu gerekçesiyle davanın kabülüne ve tasarrufun iptaline karar verilmiş, hüküm davalı ... vekili tarafından istinaf edilmiş, Gaziantep Bölge Adliye Mahkemesi’nce davalı ... vekilinin istinaf başvurusunun 6100 sayılı HMK’nun 353/1-b,2 maddesi uyarınca kabulü ile düzelterek esas hakkında yeniden karar vermek üzere yerel mahkeme kararının kaldırılmasına karar verilmiş; Bölge Adliye Mahkemesi kararı davalı ... vekili tarafından temyiz edilmiştir.
+İlk Derece Mahkemesince verilen karara yönelik olarak davalı ... vekili tarafından yapılan istinaf başvurusu üzerine HMK'nın 355 vd. maddeleri kapsamında yöntemince yapılan inceleme sonucunda Bölge Adliye Mahkemesince esastan verilen nihai kararda, dosya kapsamına göre saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kurallarına aykırı bir yön olmadığı gibi, HMK'nın 371. maddesinin uygulanmasını gerektirici nedenlerin de bulunmamasına göre usul ve yasaya uygun Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesi’ne gönderilmesine ve aşağıda dökümü yazılı 5.467,27 TL kalan onama harcının temyiz eden davalı ...'ten alınmasına, 24/06/2020 gününde oybirliğiyle karar verildi.
