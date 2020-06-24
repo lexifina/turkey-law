@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2020/4449 E. , 2020/6362 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Muhafaza görevini kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında muhafaza görevini kötüye kullanma suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1)Takip tarihi dikkate alınarak satış isteme süresi yönünden yürürlükte bulunan İcra ve İflas Kanununun 106. maddesi gereğince haczedilen menkul malların 6 ay içerisinde satışının istenmemesi halinde haciz işleminin hukuki sonuçlarının ortadan kalkacağı ve müsnet suçun da oluşmayacağı, dosya kapsamına göre; haciz tarihinin 31/07/2013 olduğu ve bu tarihte mahcuzun yediemin olarak sanığa teslim edildiği, 19/03/2014 tarihinde ise adreste mahcuzun yerinde olmadığının tespit edilmesi karşısında; hükme esas alınan icra dosyasının aslı veya onaylı örneğinin getirtilerek incelenmesi, 6 aylık yasal satış isteme süresini durduran veya kesen herhangi bir işlem yapılmadığının ve süresinde satış istenmediğinin tespit edilmesi halinde atılı suçun hukuka aykırılık öğesinin oluşmayacağı; satış isteme süresini durduran veya kesen bir işlem yapılması ve satışın süresinde istendiğinin saptanması halinde ise; sanığın savunması doğrultusunda yeni adresinde mahcuz malın bulunup bulunmadığı araştırılarak sanığın mahcuz mal üzerinde teslim amacı dışında tasarrufta bulunup bulunmadığı, dikkat ve özen yükümlülüğüne aykırı davranması nedeniyle kaybolmasına veya bozulmasına neden olup olmadığı belirlendikten sonra sanığın hukuki durumunun takdir ve tayini gerekirken eksik kovuşturma ile mahkumiyet kararı verilmesi,
+2)Sanık hakkında temel ceza belirlenirken hapis cezası alt sınırdan tayin edildiği halde, aynı gerekçelerle adli para cezasına esas birim gün sayısının alt sınırın üstünde belirlenmesi suretiyle hükümde çelişkiye neden olunması,
+Bozmayı gerektirmiş, sanık ...’nun temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 24/06/2020 tarihinde oy birliğiyle karar verildi.
