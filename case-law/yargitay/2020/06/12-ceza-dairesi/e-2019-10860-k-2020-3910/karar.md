@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2019/10860 E. , 2020/3910 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesine göre açıklanan; TCK'nın 179/3-2, 62/1, 53/1-3. maddelerine göre mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, TCK'nın 179/3-2, 62. maddeleri gereğince 5 ay hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tabi tutulmasına dair İzmir 34. Asliye Ceza Mahkemesinin 24/12/2014 tarihli ve 2014/779-2014/373 sayılı kararının, 08/01/2015 tarihinde kesinleşmesine müteakip, sanığın denetim süresi içinde 15/06/2015 tarihinde, "Trafik güvenliğini tehlikeye sokma" suçunu işlediği, İzmir 19. Asliye Ceza Mahkemesince yapılan yargılama sonunda 2015/539 esas, 2015/732 karar sayılı ilamla hakkında mahkumiyet kararı verildiği, kararın 28/10/2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair kararı kapsayan dosya incelendi.
+Olay günü, trafik ekiplerince yapılan yol kontrolünde sanığın 2,17 promil alkollü vaziyette araç kullandığının tespit edildiği olayda;
+T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın tayin edilen cezaya, kararın yersiz ve haksız olduğuna ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 24.06.2020 tarihinde oybirliğiyle karar verildi.
