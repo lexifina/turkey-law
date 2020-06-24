@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2020/2962 E. , 2020/6650 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Sanık hakkında; TCK’nın 155/2, 168/2, 62/1, 52, 51 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan yapılan yargılama sonucunda, sanığın TCK’nın 155/2, 168/2, 62/1, 52, 51 maddeleri gereğince cezalandırılmasına, CMK’nın 231/5. maddesi gereğince hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca denetim süresine tabi tutulmasına dair ... 2. Asliye Ceza Mahkemesi’nin 13/12/2013 tarih, 2012/375 E. 2013/390 K. sayılı kararının 05/03/2014 tarihinde kesinleştiği, denetim süresi içinde, sanık hakkında 01.12.2014 tarihinde yeniden işlediği ikinci suçtan dolayı mahkumiyetine hükmedildiği ve bu kararın kesinleşmesiyle yapılan ihbar üzerine CMK'nın 231/11. maddesi gereğince; hükmün açıklanmasına ilişkin ... 2. Asliye Ceza Mahkemesi’nin 15/03/2016 tarih, 2015/722 E. 2016/175 K. sayılı kararı ile sanığın atılı suçtan mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanığa yüklenen ve 5237 sayılı TCK’nın 155/2. maddesinde düzenlenen hizmet nedeniyle güveni kötüye kullanma suçu nedeniyle, 24/10/2019 tarih ve 30928 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun’un 26. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. maddeleri gereğince uzlaştırma işlemleri yapılmasından sonra sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 24.06.2020 tarihinde oy birliğiyle karar verildi.
