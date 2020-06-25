@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2020/6561 E. , 2020/6946 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Konut dokunulmazlığını bozma, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanık hakkında kurulan hükümde, erteli olmayan 1 yılın altında kalan hapis cezasına bağlı olarak TCK'nın 53. maddesinin uygulanmamasına karar verilmiş ise de; anılan madde ve fıkrada belirtilen hak yoksunluklarının uygulanması hapis cezasına mahkumiyetin kanuni sonucu olup, TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 karar sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre katılanın temyiz itirazları yerinde görülmemiştir. Ancak;
+1- Sanığın daha önce üç aydan fazla hapis cezasına mahkum edilmemiş olması karşısında, suçu işledikten sonra yargılama sürecinde pişmanlık gösterip göstermediği dikkate alınıp tekrar suç işleyip işlemeyeceği konusunda oluşan kanaat değerlendirilerek cezasının ertelenip ertelenmeyeceğine karar verilmesi gerekirken, "sanığın adli sicil kaydı dikkate alınarak hakkında ertelemeye yer olmadığı'' şeklindeki yasal ve yeterli olmayan gerekçe ile cezanın ertelenmesine yer olmadığına karar verilmesi,
+2- Suç tarihinde uzlaşma kapsamında olmayan TCK'nın 151/1. maddesinde düzenlenen mala zarar verme suçu nedeniyle uzlaşma hükümlerinin uygulanamayacağı ve soruşturma aşamasında şikâyetçiye yapılan uzlaşma teklifinin geçersiz olduğunun anlaşılması karşısında, hükümden sonra 02.12.2016 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 34. maddesi ile değişik CMK’nın 253. maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, CMK’nın 253/3. fıkrasında yer alan “etkin pişmanlık hükümlerine yer verilen suçlar” ibaresi madde metninden çıkarılmakla TCK’nın 151. maddesinde düzenlenen mala zarar verme suçunun da uzlaşma kapsamına alındığı nazara alınarak, mala zarar verme suçundan uzlaştırma işlemi yapılıp sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazı bu itibarla yerinde görüldüğünden, hükümlerin bu sebepten dolayı istem gibi BOZULMASINA, 25.06.2020 gününde oybirliğiyle karar verildi.
