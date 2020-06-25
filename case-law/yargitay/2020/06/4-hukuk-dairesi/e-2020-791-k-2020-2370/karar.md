@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2020/791 E. , 2020/2370 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Birleşen ... Asliye Hukuk Mahkemesinin .../... esas sayılı dosyasında;
+
+Taraflar arasındaki maddi tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 20/11/2019 gün ve 2019/1901-2019/5420 sayılı ilamıyla onanmasına karar verilmiştir. Süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosya kapsamından Dairemizin 20/11/2019 gün ve 2019/1901 esas - 2019/5420 karar sayılı onama ilamının davalılardan ...’e tebliğ edildiğine dair tebligat parçası dosya arasında ve UYAP’ta bulunmadığı anlaşılmıştır. Bununla birlikte davalılardan ...’a onama ilamına dair yapılan tebligat parçası aslının dosyada olmadığı ve Uyap üzerinden yapılan inceleme ile Tebligat Kanunu 21. maddeye göre tebligatın yapıldığının belirtildiği, bu haliyle tebligatın usulüne uygun yapılıp yapılmadığı hususunun denetlenemediği de anlaşılmıştır. Şu halde; davalılardan ...’e onama ilamının tebliğine ilişkin evrak varsa eklenmesi, yoksa bozma ilamı adı geçen davalıya usulüne uygun tebliğ edilmesi ve davalı ...’a yapılan tebligat parçasının dosyaya eklenmesi ile karar düzeltme süresi beklendikten sonra dosyanın gönderilmesi için geri çevirme kararı verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan şekilde işlem yapılıp, eksiklikler tamamlanıp gerekli karar düzeltme süresi beklendikten sonra, karar düzeltme incelemesi yapılmak üzere Yargıtaya yeniden gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 25/06/2020 gününde oy birliğiyle karar verildi.
