@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2016/14803 E. , 2020/3126 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : YARGILAMANIN İADESİ
+
+Taraflar arasında görülen davada;
+Davacı, davalı tarafından aleyhine ... 2. Asliye Hukuk Mahkemesi’nin 2004/887 Esas sayılı dosyası üzerinden tapu iptali ve tescil isteği ile açılan davada davalının, ... isimli kişiyi vekil tayin ettiğini, ancak; vekaletnamede ...’ın ... olan baba adının ... olarak değiştirilip vekil etmediği kişinin çekişmeli 8050 parseldeki 8 numaralı bağımsız bölümü satış suretiyle temlik ettiğini iddia ettiğini, mahkemece, vekaletnamenin sahteliğinin sabit olduğu gerekçesiyle kabul edilen davanın Yargıtay 1. Hukuk Dairesi’nin 01.05.2007 tarihli ilamıyla onanıp karar düzeltme istemi de reddedilerek 26.09.2007 tarihinde kesinleştiğini, ne var ki, davacının aynı iddiaya dayanarak 8050 parseldeki 4 numaralı bağımsız bölüme ilişkin başka bir kişi hakkında ... 2. Asliye Hukuk Mahkemesi’nin 2004/889 Esas sayılı dosyasından açtığı davada verilen kabul kararının Yargıtay 1. Hukuk Dairesi’nin 13.01.2015 tarihli ilamı ile bozulduğunu, anılan bozma ilamında ... 2. Asliye Ceza Mahkemesi’nin 2003/316 Esas sayılı ceza dosyası kapsamı ile vekaletnamede ismi geçen ... oğlu ... ve vekalete dayanarak satışı yapan ... oğlu ...’ın aynı kişi olduklarının sabit olduğunun belirtildiğini, bu itibarla, kendisi ile ilgili verilen kabul kararının hatalı olup; söz konu bozma ilamı ile çeliştiğini, ilamda belirtilen delil ve hususlar dikkate alınmadan verilen kabul kararının yargılama sırasında elinde bulunmayan ve fakat sonradan ortaya çıkmış yeni kararlar ve deliller uyarınca ortadan kalktığını ileri sürerek,yargılamanın iadesi isteğinde bulunmuştur.
+Davalı, davaya cevap vermemiş ve duruşmalara da katılmamıştır.
+Mahkemece, ... 2. Asliye Hukuk Mahkemesi’nin 2015/246-336 sayılı kararının henüz kesinleşmediği ve HMK.’nun 375. maddesindeki koşulların oluşmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Karar, davacı tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...'in raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+-KARAR-
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre; davacının yerinde bulunmayan temyiz itirazının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı 25.20. TL bakiye onama harcının temyiz eden davacıdan alınmasına, 25.06.2020 tarihinde oybirliğiyle karar verildi.
