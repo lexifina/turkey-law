@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2020/1584 E. , 2020/2117 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen davada .... Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, rücuan tazminat istemine ilişkindir.
+....e Yargıtay bozma kararına uyularak yapılan yargılama sonunda; uyuşmazlığın 5510 sayılı Kanunun uygulanmasından kaynaklandığı, görevli mahkemenin İş mahkemesi olduğu gerekçesiyle görevsizlik kararı vermiş, temyiz üzerine Yargıtay 17. Hukuk Dairesince onanmıştır.
+.....Yargıtay bozma kararına uyularak yapılan yargılama sonunda; 5434 sayılı Kanun hükümlerince ödenen tedavi giderleri sebebiyle uğranılan Kurum zararının rücuen tahsili, 5434 sayılı Kanun hükümlerine tabi olduğundan, uyuşmazlığın çözümünde ne 506 sayılı Kanun ne de 5510 sayılı Kanunun uygulama yeri bulunmamaktadır. Bu durumda sözü edilen 101. madde hükümlerine göre sınırlı yetki ile donatılmış iş mahkemesi görevli değildir. 2577 sayılı İdari Yargılama Usulü Kanununun 2. maddesine göre kimler aleyhine idari yargıda dava açılabileceği açıklanmış olup, gerçek kişiler ile özel hukuk tüzel kişileri hakkında idari yargı yerinde dava açılamayacağı ve dava konusu uyuşmazlığın çözümünde genel mahkemelerin görevli olduğu gerekçesiyle görevsizlik kararı vermiş, temyiz üzerine Yargıtay 10. Hukuk Dairesince onanmıştır.
+6100 sayılı HMK'nın 22/2. maddesinde “İki mahkemenin aynı dava hakkında göreve veya yetkiye ilişkin olarak verdikleri kararlar kanun yoluna başvurulmaksızın kesinleştiği takdirde, görevli veya yetkili mahkeme, ilgisine göre bölge adliye mahkemesince veya Yargıtayca belirlenir.”
+6100 sayılı HMK'nın 23/2. maddesinde, “Yargıtayca verilen merci tayini kararları ile temyiz incelemesi sonucu kesinleşen göreve ve yetkiye ilişkin kararlar davaya ondan sonra bakacak mahkemeyi bağlar” hükümlerine yer verilmiştir.
+Somut olayda..... Yargıtay bozma kararına uyularak yapılan yargılama sonunda; uyuşmazlığın 5510 sayılı Kanunun uygulanmasından kaynaklandığı, görevli mahkemenin iş mahkemesi olduğu gerekçesiyle görevsizlik kararı verildiği, dosyanın temyiz edilmesi üzerine Yargıtay 17. Hukuk Dairesinin onanmıştır. Bu durumda davaya bakma görevinin iş mahkemesine ait olduğu özel Dairenin kabulündedir. Özel Dairenin onama ve bozma kararının mahkemeleri bağlayıcılığı özelliği vardır.
+O halde uyuşmazlığın ..... görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 21 ve 22. maddeleri gereğince.....YARGI YERİ OLARAK BELİRLENMESİNE 25/06/2020 gününde oy birliğiyle karar verildi.
