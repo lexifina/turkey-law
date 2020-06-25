@@ -1,0 +1,37 @@
+16. Ceza Dairesi 2019/5450 E. , 2020/3082 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : 1-)Sanıklar ..., . ve ... yönünden;
+TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62, 53, 58/9, 63. maddeleri uyarınca mahkumiyetlerine dair
+istinaf başvurularının esastan reddi
+2-)Sanıklar ... ve ... yönünden;
+TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın221/4, 53, 58/9, 62, 63 maddeleri uyarınca
+mahkumiyetlerine dair istinaf başvurularının esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyizin sebebine göre dosya incelendi gereği düşünüldü;
+Hükmün yasal süresi içinde sanık ... tarafından temyiz edilmesinden
+
+sonra, sanığın göndermiş olduğu 16.03.2020 tarihli dilekçesindeki temyiz başvurusunun iptal edilmesi ile hükmün onanması talebi temyiz isteminden vazgeçme niteliğinde olduğundan sanığın temyiz itirazının REDDİNE,
+Sanık ... ile bir kısım sanıklar müdafilerinin duruşmalı inceleme talebinin yasal şartları oluşmadığından CMK'nın 299. maddesi gereğince REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Bölge Adliye Mahkemesince sanık ... ve ... hakkında silahlı terör örgütüne üye olma suçuna ilişkin kesin olarak verilen hüküm, 24.10.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 29. maddesi ile 5271 sayılı CMK'nın 286. maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine anılan kanuna eklenen geçici 5. maddenin 1/f'de belirtilen süre içinde temyiz edilmekle sanıklar ... ve ... hakkındaki hükümlere ilişkin olarak;
+I-)Sanıklar ..., ..., ... ve ... hakkındaki hükümlere yönelik temyiz taleplerinin incelenmesinde;
+Tüm dosya kapsamı gözetilerek, diğer delillerin atılı suçun sübutu için yeterli olduğu görülmekle, sanıklar ... ve ...'ün ByLock kullanıcısı olduğunu bildiren ByLock tespit ve değerlendirme tutanağının gelmesi beklenilmeden karar verilmesi ve sonuca etkili görülmemiştir.
+Sanık ... hakkında, silahlı terör örgütüne üye olmak suçundan tayin olunan “5 yıl 6 ay” hapis cezasından 3713 sayılı Kanunun 5. maddesi uyarınca 1/2 oranında artırım yapılırken, “7 yıl 15 ay” yerine hesap hatası sonucu “8 yıl 3 ay” hapis cezasına hükmedilmesi, TCK'nın 62. maddesinin uygulanması neticesinde sonuç cezayı değiştirmediğinden bozma nedeni yapılmamıştır.
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık ... müdafii, sanık ... ve müdafileri, ... müdafiileri ile sanık ...'ün temyiz dilekçelerinde ileri sürdükleri nedenler yerinde görülmediğinden CMK'nın 302/1 maddesi gereğince temyiz davasının esastan reddiyle hükümlerin ONANMASINA,
+II-)Sanık ... ile ... hakkındaki hükümlere yönelik temyiz taleplerinin incelenmesinde;
+1-)Sanık ... yönünden;
+a-)Ayrıntıları Yargıtay Ceza Genel Kurulunun 08.04.2008 tarih ve 9-18-78 sayılı kararında açıklandığı üzere; etkin pişmanlık hükümlerinin amacı, bir yandan terör ve örgütlü suçlarla mücadele bakımından stratejik önemi nedeniyle en etkili bilgi edinme ve mücadele araçlarından olan örgütün kendi mensuplarını kullanmak, diğer taraftan da suç işlemeyi önlemek, mensup olduğu yasa dışı örgütün amaçladığı suçun işlenmesine engel olanları ve işlediği suçtan pişmanlık duyanları cezalandırmayarak ya da cezalarında belli oranlarda indirim yaparak yeniden topluma kazandırmaktır.
+TCK’nın 221/4. fıkrasının 2. cümlesinden yararlanabilmek için; failin yakalandıktan sonra bilgisi ölçüsünde örgüt içerisindeki konumuyla uyumlu şekilde kendisinin ve diğer örgüt üyelerinin eylemleri, örgütün yapısı ve faaliyetleriyle ilgili yeterli ve samimi bilgi vererek suçtan pişmanlığını söz ve davranışlarıyla göstermesi gerekmektedir. Bu bilgi maddenin üçüncü fıkrasında aranan, örgütü çökertecek nitelikteki bilgi değildir. Verilen bilginin önemi cezanın belirlenmesinde dikkate alınmalıdır (Dairemizin 12.05.2015 tarih, 2015/1426 E. 2015/1292 K. 26.10.2015 tarih, 2015/1565-3464 K.).
+TCK’nın 221/4. fıkrasının 2. cümlesi kapsamında etkin pişmanlıkta bulunulduğunun kabulü halinde bu suçtan dolayı verilecek cezada 1/3’ten 3/4’e kadar bir indirim yapılacağı öngörülmektedir. Buna göre belirlenen cezadan en az 1/3, en fazla 3/4 oranında bir indirim yapılacaktır. Bu iki sınır arasında yapılacak indirim, verilen bilginin niteliği, örgütün yapısı ve faaliyetleri çerçevesinde işlenen suçlarla ya da diğer örgüt mensuplarının tespiti ile ilgili olmak üzere elverişlilik derecesi, ceza soruşturması ya da kovuşturmasının hangi aşamasında etkin pişmanlıkta bulunulduğu gibi kıstaslar nazara alınarak mahkeme tarafından takdir ve tayin edilecektir.
+Bu açıklamalar ışığında, somut olay değerlendirildiğinde;
+Silahlı terör örgütüne üye olduğu ve TCK’nın 221/4-2. cümlesinde öngörülen etkin pişmanlık şartlarını taşıdığı kabul edilen sanık ...'un incelenen dosya kapsamı ve delillere göre, aşamalarda örgütte kaldığı süre ve konumu itibarıyla, örgütün yapısı, faaliyetleri ve diğer örgüt mensupları ile ilgili verdiği bilgilerin, örgütteki konumu ve faaliyetleri de nazara alındığında, niteliği, örgütün yapısı ve faaliyetleri çerçevesinde işlenen suçlarla ya da diğer örgüt mensuplarının tespiti ile ilgili olmak üzere faydalılık derecesi ve etkin pişmanlıkta bulunulan aşama gözetildiğinde, dosya kapsamına ve hakkaniyete uygun bir indirim yapılması gerekirken yetersiz gerekçeyle asgari düzeyde indirim yapılmak suretiyle yazılı şekilde fazla cezaya hükmedilmesi,
+b-) Sanığın FETÖ ile irtibatlı ve iltisaklı BankAsya’nın TMSF’ye devrinden sonraki hesap hareketlerinin bir suç unsuru içermediğinin gözetilmemesi,
+2-)Sanık ... yönünden;
+a-)Sanık hakkında veri inceleme raporunun, veri inceleme raporuna dayanak delilin elde edilişine dair gizli tanık Garson’un daha önce hakim huzurunda alınan ifade tutanağı ve CMK’nın 134. maddesine göre alınan mahkeme kararı ve varsa ayrıntılı analiz raporunun soruşturmayı yürüten Ankara Cumhuriyet Başsavcılığından araştırılıp getirtilmesi,
+b-)Uyap’ta oluşturulan örgütlü suçlar bilgi bankasında sanık hakkında bilgi ve beyan olup olmadığının araştırılması,
+Yukarıda belirtilen belgelerin CMK’nın 217. maddesi uyarınca duruşmada sanık ve müdafiine okunup diyeceklerinin sorulması ile tüm dosya kapsamının bir bütün halinde değerlendirilmesi suretiyle sanığın hukuki durumunun takdir ve tayini gerekirken yetersiz belgelere dayanarak eksik araştırma ile yazılı şekilde karar verilmesi,
+Kanuna aykırı, sanık müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan bu sebeplerden dolayı hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın İstanbul 30. Ağır Ceza Mahkemesine, kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.06.2020 tarihinde oybirliğiyle karar verildi.
