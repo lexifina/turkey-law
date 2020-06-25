@@ -1,0 +1,19 @@
+4. Ceza Dairesi 2016/8423 E. , 2020/8104 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret
+HÜKÜMLER : Mahkumiyet, temyiz isteğinin reddi
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, Anayasanın 40/2, CMK’nın 232/6 ve 34/2 ile 1412 sayılı CMUK’nın 310. maddeleri gereğince, kararda başvurulacak kanun yolu, süresi, mercii ve şeklinin kuşkuya yer vermeyecek şekilde açıkça gösterilmesi gerektiği halde, sanık ...'nin SEGBİS sistemi ile yüzüne karşı verilen hükümde, adı geçen sanığın Kırklareli Açık Ceza İnfaz Kurumu'nda bulunması sebebiyle, sanığa cezaevi kanalıyla da temyiz dilekçesi verilebileceğinin kanun yolu açıklamasında bildirilmemesi suretiyle yanılgı oluşturulduğu, bu haliyle tefhimin yukarıda anılan Kanun maddelerinde öngörülen yöntemlere uygun olarak yapılmadığı anlaşıldığından, temyizin süresinde olduğu kabul edilip, mahkemenin verdiği ret kararı kaldırılarak dosya görüşüldü:
+1-Sanık ... hakkında hakaret eyleminden kurulan kararda öngörülen cezanın nitelik ve niceliğine göre, verildiği tarih itibariyle hükmün temyiz edilemez olduğu anlaşıldığından, 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK’nın 317. maddeleri uyarınca sanık ... ve müdafiinin tebliğnameye uygun olarak, TEMYİZ İSTEĞİNİN REDDİNE,
+2-Sanık ... hakkında tehdit eyleminden kurulan hükmün incelenmesinde;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanığa yükletilen birlikte tehdit eylemiyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemin sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tipine uyduğu,Cezanın kanuni bağlamda uygulandığı,
+Anayasa Mahkemesi’nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete’de yayımlanan 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı ile TCK’nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının, kapsam ve içerik itibariyle infaz aşamasında mahallinde gözetilebileceği,
+Anlaşıldığından,sanık ... ve müdafiinin ileri sürdüğü nedenler yerinde görülmemiş olmakla, tebliğnameye uygun olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKMÜN ONANMASINA,
+3-Sanık ... hakkında tehdit eyleminden kurulan hükmün incelenmesinde ise;
+a)Tekerrüre esas alınan kasıtlı suçun, TCK'nın 191/1. maddesi uyarınca hükmolunan kullanmak için uyuşturucu madde bulundurma olması ve 28.06.2014 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6545 sayılı Kanun'la 5237 sayılı Türk Ceza Kanunu’nun 191. maddesinin değiştirilmiş olması ve anılan Kanunun 85. maddesi ile 5320 sayılı Kanuna eklenen geçici 7. maddesindeki düzenleme karşısında; bu suç yönünden, uyarlama yargılaması yapılıp yapılmadığı araştırılarak sonucuna göre, tekerrür hükümlerinin uygulanıp uygulanmayacağının değerlendirilmesi zorunluluğu,
+b)Anayasa Mahkemesi'nin 24.11.2015 günlü Resmi Gazetede yayımlanarak yürürlüğe giren 08.10.2015 gün ve 2014/140 Esas, 2015/85 Karar sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin kararının gözetilmesi zorunluluğu,
+Bozmayı gerektirmiş ve sanık ...'nin temyiz nedenleri yerinde görüldüğünden HÜKMÜN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 25/06/2020 tarihinde oybirliğiyle karar verildi.
