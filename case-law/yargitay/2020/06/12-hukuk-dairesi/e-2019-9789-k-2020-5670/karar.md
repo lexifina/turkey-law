@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2019/9789 E. , 2020/5670 K.
+
+"İçtihat Metni"MAHKEMESİ : Gaziantep Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki taraflar vekillerince istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Gaziantep 3. İcra Hukuk Mahkemesi'nin 17/04/2018 tarih ve 2018/89 E.-2018/340 K. sayılı kararına karşı davacılar vekili tarafından istinaf yoluna başvurulduğu, Gaziantep Bölge Adliye Mahkemesi 12. Hukuk Dairesi'nin 29/03/2019 tarih ve 2018/1747 E.-2019/707 K. sayılı istinaf başvurusunun kabulüne, ilk derece mahkemesinin kararının kaldırılmasına ve yeniden esas hakkında verilen kararına karşı taraflar vekillerince temyiz yoluna başvurulduktan sonra, davacılar vekili 17/06/2020 tarihli dilekçesi ile vekaletnamedeki yetkisine dayanarak davadan feragat ettiği anlaşıldığından, davadan feragat hakkında Bölge Adliye Mahkemesince bir karar verilmek üzere hükmün bozulması gerekmiştir.
+SONUÇ : Davacılar vekilinin davadan feragatı hakkında Bölge Adliye Mahkemesince bir karar verilmek üzere Bölge Adliyesi Mahkemesi kararının, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca BOZULMASINA, 25/06/2020 gününde oy birliğiyle karar verildi.
