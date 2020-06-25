@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2019/5984 E. , 2020/6308 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ...Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusu üzerine ...Bölge Adliye Mahkemesinin 6. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte Rize 1. Asliye Hukuk Mahkemesinin 2016/92 E. - 2017/184 K. sayılı kararın Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare vekili tarafından yapılan istinaf başvurusunun ...Bölge Adliye Mahkemesi 6. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, davacı idare vekilince temyiz edilmiştir.
+Aşağıda açıklanan nedenlerle ...Bölge Adliye Mahkemesi 6. Hukuk Dairesinin esastan ret kararı kaldırıldıktan sonra Rize 1.Asliye Hukuk Mahkemesi'nin 2016/92 E. - 2017/184 K. sayılı kararının incelenmesinde;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki Derepazarı ilçesi Eriklimanı mahallesi 286 ada 12 parsel sayılı taşınmazın zeminine 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsalin üstün ve eksik yönleri belirlenip kıyaslaması yapılarak; ağaçlara ise yaş, cins ve verim durumu dikkate alınmak suretiyle değer biçilmesinde bir isabetsizlik görülmemiştir.Ancak;
+Kayyımla temsil edilen davalının payına isabet eden kamulaştırma bedelinin 3561 sayılı Mal Memurlarının Kayyım Tayin Edilmesine Dair Kanun hükümleri uyarınca değerlendirilmek üzere kayyımına ödenmesine ilişkin hüküm kurulması gerekirken, yazılı şekilde hüküm kurulması,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın (3) numaralı bendinin hüküm fıkrasında yer alan (tapu maliklerine) kelimesinden sonra gelmek üzere, (ve kayyıma) kelimelerinin yazılmasına,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin ...Bölge Adliye Mahkemesi 6.Hukuk Dairesi'ne GÖNDERİLMESİNE, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 25/06/2020 gününde oybirliğiyle karar verildi.
