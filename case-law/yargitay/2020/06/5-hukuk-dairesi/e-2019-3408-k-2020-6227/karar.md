@@ -1,0 +1,20 @@
+5. Hukuk Dairesi 2019/3408 E. , 2020/6227 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine İstanbul Bölge Adliye Mahkemesinin 5. Hukuk Dairesince istinaf isteminin kısmen kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava ve birleştirilen dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince asıl ve birleştirilen davanın kabulüne ilişkin verilen karara karşı, davalı idare vekili tarafından yapılan istinaf başvurusunun İstanbul Bölge Adliye Mahkemesi 5.Hukuk Dairesince kısmen kabulü ile taşınmazın ada numarası yönünden HMK’nun 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında hüküm kurulmasına dair verilen karar, davalı idare vekilince temyiz edilmiştir.
+4650 sayılı Yasa ile değişik 2942 sayılı Kamulaştırma Kanununun 14/3.maddesi uyarınca kamulaştırma davalarında paydaşlar arasında zorunlu dava arkadaşlığı yoktur.
+Karar tarihinde yürürlükte bulunan 6100 sayılı HMK'nun 362/1-a maddesi gereğince miktar ve değeri her paydaş için 58.800,00-TL'yi geçmeyen davalara ilişkin olarak Bölge Adliye Mahkemesi kararları kesin olup bu kararlar aleyhine temyiz yoluna başvurulamaz.
+Bu nedenle; davacılardan ..., ..., ..., ... ve ... yönünden davalı idare vekilinin temyiz dilekçesinin reddine karar verildikten sonra, adı geçenler dışında kalan davacılar yönünden yapılan incelemede;
+-Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki Kadıköy ilçesi, Göztepe mahallesi, 501 ada 41 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesine ve tespit edilen bedelin davalı tarafa ödenmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun kısmen kabulü ile taşınmazın ada numarası yönünden HMK’nun 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında hüküm kurulmasında bir isabetsizlik görülmemiştir. Ancak;
+1-Dosyada bulunan kanıt ve belgelerden, tapu maliki ...’in yargılama sırasında 06.10.2017 tarihinde öldüğü anlaşılmış olup, Kamulaştırma Kanunu'nun 14/5 maddesine göre; usulüne uygun olarak açılan davada taşınmazın gerçek malikinin öldüğü sabit olursa mirasçıları davaya dahil edilmek suretiyle devam olunacağı hüküm altına alındığından, davacının mirasçılarını gösteren veraset belgesi getirtilip, tespit edilecek mirasçılarına dava dilekçesi tebliğ edilmek suretiyle taraf teşkili sağlandıktan sonra, işin esasına girilerek sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+2-Bilirkişi raporlarında dava konusu taşınmazın yeni ada numarası olarak 2997 ada numarası belirtildiği halde yanılgıya sebebiyet verecek şekilde bu husus araştırılmadan eksik inceleme ile hüküm kurulması,
+3-Davacılardan ...’nun 13.02.2017 tarihinde öldüğü , 13 ve 14 nolu bağımsız bölümlerdeki payının davacılardan ...’na intikal ettiği ve tapu kaydında devir işlemlerinin yapıldığı anlaşıldığından, ... adının gerekçeli karar başlığından çıkartılması gerektiğinin düşünülmemesi,
+4- Dava konusu taşınmaz tek olup asıl dava ile birleştirilen dava tek bir hukuki nedene dayalı olarak açıldığından, toplam bedel üzerinden tek vekalet ücretine hükmedilmesi gerekirken, asıl ve birleştirilen dava yönünden ayrı ayrı vekalet ücreti takdir edilmesi,
+Doğru görülmemiştir.
+Davalı idare vekilinin temyiz isteminin kabulü ile HMK'nın 371.maddesi uyarınca BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 25/06/2020 gününde oybirliğiyle karar verildi.
