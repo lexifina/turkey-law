@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2019/4088 E. , 2020/6257 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalı Hazine vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 6.Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte İskenderun 1.Asliye Hukuk Mahkemesinin 2017/54 E. - 2018/69 K. sayılı kararın Yargıtay'ca incelenmesi davalı Hazine vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı Hazine vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 6. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, davalı Hazine vekilince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle ... Bölge Adliye Mahkemesi 6. Hukuk Dairesinin esastan ret kararı kaldırıldıktan sonra, İskenderun 1. Asliye Hukuk Mahkemesinin 2017/54 Esas - 2018/69 sayılı kararının incelenmesinde;
+1062 sayılı yasa gereğince tapu malikini temsilen yasal hasım olarak ... aleyhine dava açılmasında bir isabetsizlik görülmemiştir. Ancak;
+Tapu maliki Bekir oğlu Necmettin’e ait kimlik bilgileri Tapu ve Nüfus Müdürlüklerinden istendikten sonra, adı geçenin açık adresi Kamulaştırma Kanununun 7. maddesinde belirtilen tapu, vergi ve nüfus kayıtları üzerinden ve Tebligat Kanununun 21/2 maddesi uyarınca adres kayıt sistemindeki kayıtlardan belirlenip kendisi; şayet ölü oldukları tespit edilirse, sunulacak veraset belgesi veya nüfus müdürlüğünden getirtilecek aile nüfus kayıt tabloları esas alınarak mirasçıları Kamulaştırma Kanununun 14/5 maddesi uyarınca davaya dahil edildikten, mirasçılarının tespit edilememesi halinde ise 3561 sayılı Mal Memurlarının Kayyım Tayin Edilmesine Dair Kanun gereği adı geçen davalının mahallin en büyük Mal Memurunun kayyım tayini ile yargılamaya devam olunması ve sonucuna göre karar verilmesi gerektiği düşünülmeksizin, taraf teşkili sağlanmadan eksik inceleme ile hüküm kurulması,
+Doğru görülmemiştir.
+Davalı Hazine vekilinin temyiz itirazları yerinde olduğundan sair hususlar incelenmeksizin...1. Asliye Hukuk Mahkemesinin 2017/54 Esas - 2018/69 sayılı hükmünün HMK’nın 371. maddesi uyarınca BOZULMASINA, HMK’nın 373/1. maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 6. Hukuk Dairesine GÖNDERİLMESİNE, 25/06/2020 gününde oybirliğiyle karar verildi.
