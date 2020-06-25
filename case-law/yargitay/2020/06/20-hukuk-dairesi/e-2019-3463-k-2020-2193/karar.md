@@ -1,0 +1,8 @@
+20. Hukuk Dairesi 2019/3463 E. , 2020/2193 K.
+
+"İçtihat Metni"Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalılar....... ve arkadaşları vekili ve..... ve arkadaşları vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+Çekişmeli taşınmazların bulunduğu yörede 1947 yılında 3116 sayılı Kanuna göre yapıldığı anlaşılan orman tahdidine ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilan tutanakları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir orijinal tahdit haritası ile birlikte getirdikten sonra dava dosyası keşifte dinlenen ve raporları hükme dayanak yapılan bilirkişilere verilerek orijinal tahdit haritası ve 1949/47 sayılı dosyadaki hükme esas bilirkişi krokisi ile yine pafta ile çakıştırılarak, çekişmeli taşınmaz ve çevresini ilgilendiren en az 5-6 orman sınır noktası görülecek biçimde, çekişmeli parselin bu haritalara göre konumu, orman kadastro haritasındaki sınır noktaları ile kesinleşen mahkeme kararına ilişkin kroki, kadastro paftası üzerinde ayrı renkli kalemlerle çizilmek suretiyle kendilerinden müşterek imzalı krokili ek rapor alınıp bu dosya arasına konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun 302/4. maddesi ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddesi uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın yerel mahkemeye gönderilmesine 25/06/2020 günü oy birliğiyle karar verildi.
