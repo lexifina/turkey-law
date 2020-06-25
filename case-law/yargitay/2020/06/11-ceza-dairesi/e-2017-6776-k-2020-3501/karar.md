@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2017/6776 E. , 2020/3501 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri gizleme
+HÜKÜM : Mahkumiyet, beraat
+
+Sanık hakkında 2006, 2007 ve 2008 takvim yıllarına ait defter ve belgeleri gizlediği iddia edilerek üç kez cezalandırılması istemiyle açılan kamu davasında; Mahkemece sanığa isnat olunan fiilin kül hâlinde VUK'nin 359/a-2. maddesinde yer alan "defter ve belgeleri gizleme" suçunu oluşturduğu kabul edildiği hâlde, yüklenen suçtan tek hüküm kurulması gerektiği gözetilmeden, aynı fiil ikiye bölünerek sanığın hem mahkûmiyetine hem de beraatine karar verilmesi, yasaya aykırı ise de; sanığa yüklenen suçun cezasının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e maddesinde öngörülen 8 yıllık asli dava zamanaşımının, kesici son işlem olan mahkûmiyet kararının verildiği 24.05.2012 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafii ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 25/06/2020 tarihinde oy birliği ile karar verildi.
