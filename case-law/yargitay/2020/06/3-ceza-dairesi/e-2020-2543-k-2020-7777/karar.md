@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2020/2543 E. , 2020/7777 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyete dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Kasten yaralama suçundan hakkında hükmün açıklanmasının geri bırakılmasına karar verilen sanığın, denetim süresi içinde kasıtlı suç işlemesi nedeniyle 5271 sayılı CMK'nin 231/11. maddesi uyarınca hakkındaki hükmün açıklanması sırasında; Avrupa İnsan Hakları Mahkemesinin (Hadjianastassiou/Yunanistan, 16.12.1992; Van de Hurk/Hollanda, 19.04.1994; Hiro Balani/İspanya 09.12.1994; Ruiz Torija/İspanya, 09.12.1994) kararlarında, Türkiye Cumhuriyeti Anayasası'nın 141/3. maddesinde, 5271 sayılı CMK'nin 34, 230 ve 289. maddeleri ile Yargıtay Ceza Genel Kurulunun 05/05/2015 tarih ve 2014/145 Esas sayılı kararında belirtildiği üzere, mahkeme kararlarının Yargıtay denetimine olanak sağlayacak şekilde açık olması ve Yargıtay'ın bu işlevini yerine getirebilmesi için, sonuca etkili tüm argümanların, kararın dayandığı tüm kanıtların, bu kanıtlara göre mahkemenin ulaştığı sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmelerin açık olarak gerekçeye yansıtılması gerekirken bu ilkelere uyulmadan gerekçeden yoksun olarak yazılı şekilde hüküm kurulması,
+2) Soruşturma belgeleri ile hükmün açıklanmasının geri bırakılması kararının verildiği Gebze 2.Asliye Ceza Mahkemesinin 04.12.2013 tarih, 2012/1816 Esas, 2013/1181 Karar sayılı dava dosyasındaki tüm belgelerin asıllarının veya onaylı örneklerinin temyiz incelemesine imkan sağlayacak şekilde dosyada bulundurulması gerektiğinin gözetilmemesi;
+3) 5271 sayılı CMK'nin 231/11. maddesine göre denetim süresi içinde kasten yeni bir suç işleyen sanık hakkında açıklanması geri bırakılan hükmün aynen açıklanması ile yetinilmesi gerekirken, kısa süreli hapis cezasının 5237 sayılı TCK'nin 50/1-a maddesi gereğince adli para cezasına çevrilmesi,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görüldüğünden, hükmün bu nedenle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca istem gibi BOZULMASINA, sanık aleyhine temyiz bulunmadığından CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınmasına, 25.06.2020 gününde oy birliğiyle karar verildi.
