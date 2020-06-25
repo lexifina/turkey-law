@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2017/17254 E. , 2020/3535 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yüklenen suçlar için temel cezalar belirlenirken hüküm fıkrasında “teşdiden” ibaresi kullanılmasına rağmen alt sınırdan uygulama yapılması suretiyle eksik ceza tayini, aleyhe temyiz olmadığından bozma nedeni yapılmamış; gerekçeli karar başlığında “özel belgede sahtecilik” ve “22.10.2008” şeklinde yanlış gösterilen suç vasfının ve suç tarihinin Mahkemece “resmi belgede sahtecilik” ve “24.10.2008” olarak düzeltilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun inanç ve takdiri ile incelenen dosya içeriğine göre, sanığın diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+Dava konusu olmayan ve adli emanetin 2010/1581 sırasında kayıtlı bulunan ... adına alınmış 0532... ve 0532 ...nolu TURKCELL A.Ş.ne ait abonelik sözleşme asıllarına ilişkin olarak, UYAP sisteminde yapılan incelemeye göre, Ankara Batı (Sincan) 3. Asliye Ceza Mahkemesinin 08.12.2011 tarih ve 2011/503-825 sayılı ek kararı ile Ankara C.Başsavcılığının 2011/58144 nolu soruşturma dosyasına gönderilmesine karar verildiğinin anlaşılması karşısında; bu belgeler hakkında herhangi bir karar verilmemesi gerekirken dosyada delil olarak saklanmasına karar verilmesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun‟un 8/1. maddesi gereğince uygulanmakta olan 1412 sayılı CMUK’nin 321. maddesi uyarınca hükmün BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun’un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının “3-B” bölümünden “Zarf içinde 1 adet ... adına alınmış ve 0532... nolu Turkcell A.Ş. ait abonelik sözleşme aslı, 1 adet ... adına alınmış ve 0532 ...nolu TURKCELL AŞ.. ait abonelik sözleşme aslı,” ibaresinin çıkarılması suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 25/06/2020 tarihinde oy birliğiyle karar verildi.
