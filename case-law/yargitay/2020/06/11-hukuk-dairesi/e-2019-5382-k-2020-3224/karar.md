@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2019/5382 E. , 2020/3224 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Amasya 1. Asliye Hukuk Mahkemesince bozmaya uyularak verilen 21/03/2019 tarih ve 2015/1782-2019/284 sayılı kararın Yargıtayca incelenmesinin davalı vekili tarafından istenildiği ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalı Banka'dan kullandığı işyeri ve KOBİ destek kredilerini vadesinden önce kapattığını ancak davalı Banka'nın haksız olarak iş yeri kredisi için 26.685,61 TL ve KOBİ destek kredisi için 3.036,98 TL erken kapama parası tahsil ettiğini, kredinin kullandırılması sırasında davacıya en fazla % 2 erken ödeme komisyonu alınacağının söylenmesine rağmen davalı bankaca % 10 oranında erken ödeme komisyonu alındığını, davalı Banka'nın bu işlemlerinin usul ve yasaya aykırı olduğunu ileri sürerek, 29.722,59 TL'nin en yüksek banka mevduat faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama, alınan bilirkişi raporları ve tüm dosya kapsamına göre; davalı bankanın erken kapama komisyonuna dayanak aldığı %10 komisyon oranının emsal bankaların çok üzerinde olduğu, emsallere göre ana para miktarının kapatılmasında %2 komisyon alınmasının uygun olduğu, buna göre davalının kredileri kapatırken davacıdan 23.778,07 TL miktarı fazla aldığı gerekçesiyle davanın kısmen kabulüne karar verilmişir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 1.217,28 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, 25/06/2020 tarihinde oybirliğiyle karar verildi.
