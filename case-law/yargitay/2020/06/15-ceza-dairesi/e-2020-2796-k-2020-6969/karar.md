@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2020/2796 E. , 2020/6969 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK’nun 155/2, 168/1, 62/1, 52/2 ve 53. maddeleri gereğince mahkumiyet
+
+Sanık hakkında hizmet nedeniyle güveni kötüye kullanma suçundan... 2. Asliye Ceza Mahkemesi’nin 02/05/2012 tarih ve 2011/361-2012/536 sayılı kararı ile hükmün açıklanmasının geri bırakılmasına ve sanığın 5 yıl süreyle denetimli serbestlik tedbirine tabi tutulmasına karar verildiği, söz konusu kararın 04/06/2012 tarihinde kesinleştiği, denetim süresi içinde sanık hakkında 18/05/2014 tarihinde işlediği silahla basit yaralama suçundan dolayı ... Asliye Ceza Mahkemesi’nin 2014/191-2015/219 sayılı ilamı ile mahkumiyetine hükmedildiği ve bu hükmün 28/04/2015 tarihinde kesinleşmesiyle yapılan ihbar üzerine CMK'nın 231/11 maddesi gereğince; hükmün açıklanmasına ilişkin... 2. Asliye Ceza Mahkemesi'nin 28/01/2016 tarih, 2015/386-2016/40 sayılı kararı ile sanığın hizmet nedeniyle güveni kötüye kullanma suçundan mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanığa yüklenen hizmet nedeniyle güveni kötüye kullanma suçu nedeniyle, 24/10/2019 tarih ve 30928 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun'un 26. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. maddeleri gereğince uzlaştırma işlemleri yapılmasından sonra sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 25/06/2020 tarihinde oybirliğiyle karar verildi.
