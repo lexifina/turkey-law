@@ -1,0 +1,17 @@
+14. Hukuk Dairesi 2020/1028 E. , 2020/4169 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 05.05.2015 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 24.12.2015 günlü hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, ortaklığın giderilmesi istemine ilişkindir.
+Davacı vekili, dava konusu 564 ada 5 parsel sayılı taşınmaz üzerindeki ortaklığın aynen taksim, mümkün olmaması halinde satış yoluyla giderilmesine karar verilmesini talep etmiştir.
+Bir kısım davalılar, davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne dava konusu taşınmaz üzerindeki ortaklığın satış yoluyla giderilmesine karar verilmiştir.
+Hükmü, davalı ... temyiz etmiştir.
+Paydaşlığın (Ortaklığın) satış yoluyla giderilmesi halinde dava konusu taşınmaz üzerinde bina, ağaç v.s. gibi bütünleyici parçalar (Muhdesat) varsa bunların arzla birlikte satılması gerekir. Ancak muhdesatın bir kısım paydaşlara (Ortaklara) ait olduğu konusunda tapuda şerh varsa veya bu hususta bütün paydaşlar ittifak ediyorlarsa ve muhdesat arzın değerinde bir artış meydana getiriyorsa bu artışın belirlenmesi için dava tarihi itibariyle arzın ve muhdesatın değerleri ayrı ayrı tespit edilir. Belirlenen bu değerler toplanarak taşınmazın tüm değeri bulunur. Bulunan bu değerin ne kadarının arza ne kadarının muhdesata isabet ettiği yüzdelik (%...) oran kurulmak suretiyle belirlenir. Satış sonunda elde edilecek bedelin bölüştürülmesi de bu oranlar esas alınarak yapılır. Muhdesata isabet eden kısım muhdesat sahibi paydaşa, geri kalan bedel ise payları oranında paydaşlara (Ortaklara) dağıtılır.
+Bütünleyici parçanın (muhdesat) arzın paydaşlarına (Ortaklarına) değil de üçüncü şahsa ait olduğunun anlaşılması halinde bu kimseyi muhdesat sahibi olarak davaya dahil etmek ve ona satış bedelinden pay vermek mümkün değildir.
+Paydaşlığın (Ortaklığın) satış suretiyle giderilmesine ilişkin davalarda taşınmaz üzerinde bulunan bina, ağaç v.s. gibi bütünleyici parçaların (Muhdesat) kime ait olduğu konusunda uyuşmazlık olup da bunlar üzerinde bazı paydaşların (Ortaklar) hak iddia etmeleri halinde o paydaşa görevli mahkemede dava açmak üzere 6100 sayılı Hukuk Muhakemeleri Kanununun 165. maddesi uyarınca uygun bir süre verilmelidir. Mahkemece verilen süre içerisinde dava açıldığı takdirde sonucunun beklenmesi, açılmadığı takdirde o konuda uyuşmazlık yokmuş gibi davaya devam edilmesi gerekir.
+Somut olaya gelince; davalı ...'nın temyiz aşamasında dava konusu taşınmazda bulunan 3 katlı yapı için muhdesat iddiasında bulunduğu anlaşılmıştır. Mahkemece, muhdesat konusunda bütün paydaşlar ittifak etmediği takdirde, taraflara, muhdesatın aidiyeti konusunda görevli mahkemede dava açmak üzere 6100 sayılı Hukuk Muhakemeleri Kanununun 165. maddesi uyarınca uygun bir süre verilmeli; dava açıldığı takdirde bekletici mesele yapılarak sonucuna göre karar verilmeli; açılmadığı takdirde o konuda uyuşmazlık yokmuş gibi davaya devam edilmelidir.
+Mahkemece, yukarıda açıklanan ilkeler doğrultusunda inceleme ve araştırma yapılarak oluşacak sonuca göre bir karar verilmesi için hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davalı ...'nın temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın yatırana iadesine, 29.06.2020 tarihinde oy birliği ile karar verildi.
