@@ -1,0 +1,9 @@
+21. Hukuk Dairesi 2020/1149 E. , 2020/2810 K.
+
+"İçtihat Metni"MAHKEMESİ: ... Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+TÜRK MİLLETİ ADINA
+
+Davacılar, iş kazası sonucu maluliyetten doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.İlk Derece Mahkemesince davanın kısmen karar verilmesi üzerine taraf vekillerince istinaf kanun yoluna başvurulmuştur. Bölge Adliye Mahkemesince, davacılar vekilinin istinaf başvurusunun esastan reddine, davalı vekilinin istinaf başvurusunun kabulüne, ilk derece Mahkemesi kararının kaldırılmasına, davanın kısmen kabulüne karar verilmiştir.
+Bölge Adliye Mahkemesi kararının, taraf vekillerince temyiz edilmesi üzerine Dairemizin 02/04/2019 tarih ve 2018/ 2018/2528 Esas, 2019/2420 Karar sayılı ilamıyla bozulmakla, Bölge Adliye Mahkemesince bozmaya uyarak yapılan yargılama sonucunda davanın kısmen kabulüne karar verilmiştir. Bölge Adliye Mahkemesi kararının, davacı vekilince duruşmalı, davalı vekilince de duruşmasız olarak temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu ve temyiz konusu hükme ilişkin dava, Hukuk Muhakemeleri Kanununun 369. maddesinde sayılı ve sınırlı olarak gösterilen hallerden hiçbirine uymadığından Yargıtay incelemesinin duruşmalı olarak yapılmasına ilişkin isteğin reddine karar verildikten sonra işin gereği düşünüldü ve aşağıdaki karar verildi.
+K A R A R
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsiz bulunmamasına göre, taraf vekillerinin yerinde görülmeyen bütün itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, dosyanın ilk derece Mahkemesine gönderilmesine, aşağıda yazılı temyiz harcının temyiz edenlerden davalıya yükletilmesine, 29/06/2019 gününde oybirliğiyle karar verildi.
