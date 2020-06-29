@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2020/6558 E. , 2020/6955 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Konut dokunulmazlığını bozma, kasten yaralama
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın yokluğunda verilen 09/07/2013 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin kararın, sanığın son bildirdiği adresten iade gelmesi üzerine, aynı adrese bu defa 7201 sayılı Tebligat Kanunu'nun 35. maddesi uyarınca 02/09/2013 tarihinde tebliğ yapıldığı, ancak, Tebligat Kanunu'nun 35/2. maddesine göre tebliğin usulüne uygun olarak yapılabilmesi için, daha önce aynı adrese Kanun'un gösterdiği usullere uygun bir tebligat yapılmış olması ve muhatabın adres kayıt sisteminde yerleşim yeri adresinin de tespit edilememesi gerekmektedir. Aksi halde aynı Kanun'un 35. maddesine göre tebligat yapılması mümkün değildir. Bu nedenle gerekçeli kararın öncelikle sanığın son bildirdiği adresine (cezaevinde ise cezaevi adresinde bizzat kendisine) 7201 sayılı Tebligat Kanunu'nun 21/2. maddesi uyarınca tebliğ edilmesi, buradan iade dönerse MERNİS adresine 7201 sayılı Tebligat Kanunu'nun 21/2. maddesine göre usulüne uygun olarak tebliğ edilmesi gerektiği gözetilmeden koşulları oluşmadığı halde aynı Kanun'un 35. maddesine göre yapılan tebliğ işleminin geçersiz olduğu, buna dayanarak yapılan hükmün kesinleştirilmesinin de usulüne uygun olmadığı, hükmün açıklanmasının geri bırakılması kararının kesinleşmediği ve denetim süresinin işlemeye başlamadığı gözetilmeden, hukuken geçerliliği bulunmayan 07/04/2015 tarihli karar ile açıklanması koşulları oluşmayan 09/07/2013 tarihli hükmün açıklanmasına dair yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı istem gibi BOZULMASINA, 29/06/2020 tarihinde oybirliğiyle karar verildi.
