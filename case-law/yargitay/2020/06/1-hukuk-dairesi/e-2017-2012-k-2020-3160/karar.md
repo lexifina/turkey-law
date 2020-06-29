@@ -1,0 +1,9 @@
+1. Hukuk Dairesi 2017/2012 E. , 2020/3160 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ: TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada;Davacılar, mirasbırakan anneleri ...'ın maliki olduğu 1731 parseldeki, 9 numaralı bağımsız bölümü kızı olan davalıya satış suretiyle temlik ettiğini, işlemin mirasçılardan mal kaçırma amaçlı ve muvazaalı olduğunu ileri sürerek tapu iptali ve miras payları oranında tescile karar verilmesini istemişlerdir.Davalı, mirasbırakana kendisi tarafından bakıldığını, mirasbırakanın şahsi ihtiyaçlarını karşılamak ve kendisine yük olmamak için çekişme konusu taşınmazı 20.900 TL bedel karşılığında sattığını, satış bedelinin nakten ödendiğini belirterek davanın reddini savunmuştur. Mahkemece, davanın kabulüne ilişkin verilen karar Dairece; "....davalının bildirmiş olduğu tanıkların dinlenmesi, ... 1. ve 6. Asliye Hukuk Mahkemelerinde görülen dava dosyalarının değerlendirilmesi, yukarıda açıklanan ilkeler uyarınca murisin iradesinin duraksamaya yer bırakmayacak şekilde saptanması, sonucuna göre bir karar verilmesi gerekirken eksik tahkikatla yetinilerek yazılı olduğu üzere hüküm tesisi doğru değildir. ” gerekçesiyle bozulmuş, mahkemece bozma ilâmına uyularak yapılan yargılama sonunda davanın kabulüne karar verilmiştir.
+Karar, davalı vekili tarafından süresinde temyiz edilmiş olmakla, Tetkik Hakimi ...’un raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp, düşünüldü.
+-KARAR-
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davalının yerinde bulunmayan temyiz itirazının reddiyle, usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, aşağıda yazılı 310.15. TL bakiye onama harcının temyiz eden davalıdan alınmasına, 29.06.2020 tarihinde oybirliğiyle karar verildi.
