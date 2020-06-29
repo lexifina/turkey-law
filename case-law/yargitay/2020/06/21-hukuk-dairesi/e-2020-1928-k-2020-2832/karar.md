@@ -1,0 +1,9 @@
+21. Hukuk Dairesi 2020/1928 E. , 2020/2832 K.
+
+"İçtihat Metni"MAHKEMESİ: ... Bölge Adliye Mahkemesi 34. Hukuk Dairesi
+TÜRK MİLLETİ ADINA
+
+Davacı, davalı işverene ait işyerinde 01/12/1989 ile 31/10/1991 tarihleri arasında hizmet akdine dayalı olarak çalıştığının ve sigorta başlangıç tarihinin 01/12/1989 olduğunun tespitine karar verilmesini istemiştir.İlk Derece Mahkemesince davanın reddine karar verilmesi üzerine davacı vekilince istinaf kanun yoluna başvurulmuştur.
+Bölge Adliye Mahkemesince, davacı vekilinin istinaf başvurusunun kabulüne, ilk derece Mahkemesi kararının kaldırılmasına, davanın kabulüne karar verilmiştir.Bölge Adliye Mahkemesi kararının, davalı ile fer'i müdahil Kurum vekillerince temyiz edilmesi üzerine Dairemizin 16/09/2019 tarih ve 2018/4570 Esas, 2019/5144 Karar sayılı ilamıyla bozulmakla, Bölge Adliye Mahkemesince bozmaya uyarak yapılan yargılama sonucunda davanın kısmen kabulüne karar verilmiştir. Bölge Adliye Mahkemesi kararının, davalı ile Fer'i müdahil Kurum vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+KARAR
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve özellikle mahkemece kabulüne karar verilen hizmet süresine ilişkin, 506 sayılı Yasa'nın 60/G maddesi gereğine davacının 18 yaşını doldurduğu tarih öncesinin prim ödeme gün sayısına dahil edileceği hususunun Kurum tarafından hükmün infazında dikkate alınmasının mümkün bulunmasına göre, Bölge Adliye Mahkemesi kararında bir isabetsizlik bulunmadığından, feri müdahil Kurum vekili ile davalı vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, dosyanın İlk Derece Mahkemesine gönderilmesine, 29/06/2020 gününde oybirliğiyle karar verildi.
