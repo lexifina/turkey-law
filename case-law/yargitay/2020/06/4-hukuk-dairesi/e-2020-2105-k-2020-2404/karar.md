@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2020/2105 E. , 2020/2404 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... ve diğerleri vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 27/05/2013 gününde adli yardım talepli olarak verilen dilekçe ile haksız eylem nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece adli yardım talebi kabul edilerek yapılan yargılama sonunda; davalılardan ... ve ... Nakliyet Petrol İnşaat Madencilik Hazır Beton Toprak Sanayi ve Ticaret Ltd. Şti. aleyhine açılan davanın kısmen kabulüne, diğer davalılar aleyhine açılan davanın husumet yokluğu nedeniyle reddine dair verilen 16/09/2019 günlü kararın Yargıtayca incelenmesi davalılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 18.091,25 TL'sinin davalı şirket ile ...'a, 54,40 TL'sinin de diğer davalılara yükletilmesine, peşin alınan harcın bundan mahsubuna 29/06/2020 gününde oy birliğiyle karar verildi.
