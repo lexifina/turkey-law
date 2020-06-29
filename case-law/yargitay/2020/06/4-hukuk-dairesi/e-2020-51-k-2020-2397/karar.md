@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2020/51 E. , 2020/2397 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki asıl davada trafik kazası sonucu yaralanma nedeniyle manevi tazminat ve karşı davada araçta oluşan değer kaybına yönelik maddi tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 05/11/2019 gün ve 2018/1334-2019/5031 sayılı ilamıyla onanmasına karar verilmiştir. Süresi içinde davalı-karşı davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla HUMK’un 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Davalı- karşı davacının asıl davaya yönelik karar düzeltme isteminin incelenmesinde;
+Hukuk Usulü Muhakemeleri Kanunu’nun 4236 sayılı Kanun ile eklenen Ek Madde 4’e göre karar düzeltmeye konu bölümünün 19.680,00 TL den az olması durumunda karar düzeltilmesi yoluna gidilemez. Somut olayda, asıl dava yönünden karar düzeltmeye konu olan tutar bu düzeye ulaşmadığından dilekçenin reddine karar verilmesi gerekmiştir.
+2-Davalı-karşı davacının karşı davaya yönelik karar düzeltme istemine gelince;
+Temyiz ilamında bildirilen gerektirici nedenler karşısında Hukuk Usulü Muhakemeleri Kanununun değişik 440. maddesinde sayılan nedenlerden hiç birine uygun olmayan karar düzeltme isteğinin reddine karar verilmelidir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenle davalı-karşı davacının miktar yönünden asıl davaya yönelik karar düzeltme dilekçesinin REDDİNE, Hukuk Usulü Muhakemeleri Kanunu’nun değişik 440. maddesinde sayılan nedenlerden hiç birine uygun olmayan davalı-karşı davacının karşı davaya yönelik karar düzeltme isteğinin yukarıda (2) nolu bentte gösterilen nedenle REDDİNE ve aynı kanunun 442/3. ve 4421 sayılı Kanunun 2. ve 4/b-1. maddeleri gereğince takdiren 450,00 TL para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine ve aşağıda yazılı ret karar harcının karar düzeltme isteyene yükletilmesine 29/06/2020 gününde oy birliğiyle karar verildi.
