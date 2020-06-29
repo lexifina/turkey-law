@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2019/6606 E. , 2020/7130 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : CMK'nın 223/2-e maddesi gereği beraat
+
+Kamu kurum ve kuruluşlarının zararına dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın mahkumiyetine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın sahibi olduğu ... Eczanesi'nin katılan kuruma 2007-2010 yılları arasında fatura edilen 6497 adet reçetenin incelenmesi sonucunda; ... adına ölüm tarihinden sonra düzenlenen reçete ile ...,... ve ... adındaki hastaların bilgisi dışında gıyaplarında düzenlenen gerçek dışı reçetelerdeki ilaçları hastalar tarafından alınmadığı halde kuruma fatura edilerek kurumun 320,60 TL zararına sebebiyet verildiği, bu suretle sanığın kamu kurum ve kuruluşlarının zararına dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediği iddia edilen olayda, sanık savunması, tanık anlatımları, ... soruşturma ve inceleme raporu, bilirkişi raporu ile tüm dosya kapsamına göre; suça konu reçetelerin sahte olmayıp ilgili sağlık kurumları tarafından düzenlenmiş olan gerçek reçeteler oldukları, ilaçların reçetede ismi yazılı kişiler tarafından kullanılan ilaçlar olduğu ve ilaçların hastaların kendileri yada yakınları tarafından alınmadığının kanıtlanamadığı, sanığın atılı suçları işlediğine dair mahkumiyetine yeter her türlü şüpheden uzak kesin ve inandırıcı delil elde edilemediği gerekçesine dayanan beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, sanığın mahkumiyetine yeter kesin delil bulunmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, suçun sübut bulduğuna, kararın usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 29/06/2020 tarihinde oybirliğiyle karar verildi.
