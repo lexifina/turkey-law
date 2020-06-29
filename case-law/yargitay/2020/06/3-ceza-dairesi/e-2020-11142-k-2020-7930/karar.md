@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2020/11142 E. , 2020/7930 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜMLER : Hükmün açıklanması sureti ile mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık ... müdafiinin temyiz talebinin incelenmesinde;
+Sanık ... hakkında temyize tabi bir karar bulunmadığından sanık müdafiinin temyiz talebinin 1412 sayılı CMUK'un 317. maddesi gereğince isteme uygun REDDİNE,
+2) Sanık ... hakkında kasten yaralama suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz taleplerinin incelenmesinde;
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+a) Sanığın denetim süresi içerisinde kasıtlı bir suç işlediğinden bahisle ihbarda bulunulması üzerine, 5271 sayılı CMK'nin 231/11. maddesi gereğince hükmün açıklanmasına karar verilmiş ise de; ihbara konu Niğde 5. Asliye Ceza Mahkemesinin 08.12.2015 tarihli ve 2014/371 Esas - 2015/983 Karar sayılı ilamıyla TCK'nin 106/1-1, 62 maddeleri gereğince hapisten çevrilmiş 2.240 TL adli para cezası ve TCK'nin 125/2 delaletiyle 125/1, 129/1, 62 maddeleri gereğince doğrudan 1.000 TL adli para cezası ile cezalandırılmasına karar verildiği, hükümlerden hakaret suçunun 08.12.2015 tarihinde, tehdit suçunun ise 08.01.2016 tarihinde kesinleştiği, 5271 sayılı CMK'nin 253/3. maddesinin 2. cümlesine göre; “Uzlaştırma kapsamına giren bir suçun, bu kapsama girmeyen bir başka suçla birlikte işlenmiş olması halinde uzlaşma hükümleri uygulanmaz” hükmü dikkate alındığında, suç tarihinde 5237 sayılı TCK’nin 106/1-1. cümlesinde düzenlenen tehdit suçunun uzlaşma kapsamında olmadığı, bu suçla birlikte işlenen TCK'nin 125/1. maddesinde düzenlenen hakaret suçunun da bu nedenle uzlaştırma kapsamında olmadığı, 6763 sayılı Kanun değişikliği ile tehdit suçunun uzlaşma kapsamına alındığı anlaşıldığından söz konusu ihbar edilen ilamdaki her iki suç yönünden kanun değişikliği kapsamında uzlaşma hükümlerinin uygulanıp uygulanmadığı mahkemesinden sorularak anılan suçlar yönünden uzlaştırma işleminin olumlu sonuçlanmış olması durumunda, sanığın denetim süresinde işlediği başkaca kasıtlı suçlardan mahkum olup olmadığı tespit edilip sonucuna göre, açıklanması geri bırakılan hükmün açıklanıp açıklanmayacağının değerlendirilmesinde zorunluluk bulunması,
+b) Kabule göre; Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas- 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53/1. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle, hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükümlerin bu nedenlerden 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı BOZULMASINA, 29.06.2020 gününde oy birliğiyle karar verildi.
