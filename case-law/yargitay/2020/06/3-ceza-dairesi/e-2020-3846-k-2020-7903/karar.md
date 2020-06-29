@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2020/3846 E. , 2020/7903 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece bozma üzerine verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanıklar ... ve ... hakkında ...’yi yaralama eylemlerinden kurulan hükümlere yönelik temyiz talebinin incelenmesinde;
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+1) Katılan ...’in yaralanmasına ilişkin Kahramanmaraş Adli Tıp Şube Müdürlüğünce düzenlenen 12.06.2014 tarihli raporda “sağ zygomatik ve sol temporal bölgede lineer fraktür bulunduğu, yaralanmanın hayati tehlikeye neden olmayıp, ağır (4.) derece kırığı neden olduğunun” bildirildiği, dairemizin 08.11.2018 gün ve 2018/2328 Esas, 2018/17008 Karar sayılı ilamı ile “yaralanmanın yeri ve niteliği göz önüne alınarak yaralanmanın sabit ize ve hayati tehlikeye neden olup olmadığı hususlarında Adli Tıp Kurumu ilgili ihtisas dairesinden rapor alınması gerektiğinin gözetilmemesi” hususunun bozma konusu edildiği, bozma sonrası tekrar Kahramanmaraş Adli Tıp Şube Müdürlüğünden rapor aldırıldığı, söz konusu 12.06.2014 tarihli raporda “ağır (4.) derece kafatası kemik kırığı, hayati tehlikeye neden olmuş, sabit iz yoktur” şeklinde kayıt bulunması karşısında, aynı mercii tarafından verilen raporlar arasındaki çelişkinin giderilebilmesi amacıyla katılanın tüm tedavi evrakları, raporları, varsa film ve grafileri ile birlikte Adli Tıp Kurumu ilgili ihtisas kuruluna sevk edilerek yaralanmasının niteliği hususunda yeniden raporu alınıp sonucuna göre sanıkların hukuki durumunun belirlenmesi gerekirken çelişkili raporlara itibar edilerek eksik araştırma ile yazılı şekilde hüküm kurulması,
+2) Afşin Asliye Ceza Mahkemesinin bozma öncesi 16.01.2015 tarihli hükmünün sanıklar müdafi tarafından temyiz edildiği, dairemizin 08.11.2018 gün ve 2018/2328 Esas, 2018/17008 Karar sayılı ilamı ile hükümlerin CMUK’un 326/son maddesi gözetilmek kaydıyla sanıklar aleyhine bozulduğu, bozma öncesi kurulan hükümlerde sanık ... için 1 yıl 10 ay 15 gün hapis cezasının, sanık ... için 1 yıl 3 ay hapis cezasının kazanılmış hak teşkil ettiği gözetilmeden, sanıklar hakkında kazanılmış hak ihlali ile fazla ceza tayini,
+Bozmayı gerektirmiş, sanıklar müdafiinin temyiz talebi bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden 6723 sayılı Kanun’un 33.maddesiyle değişik 5320 sayılı Kanun’un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, CMUK’un 326/son maddesi gereği kazanılmış haklarının dikkate alınmasına 29.06.2020 gününde oy birliğiyle karar verildi.
