@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2016/14692 E. , 2020/2292 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+KANUN YOLU: TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında, ... Mahallesi çalışma alanında bulunan 137 ada 5 parsel sayılı 3.750,98 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı, taşınmazın 1980 yılından beri ... ve müştereklerinin fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla Hazine adına tespit edilmiştir. Davacı ... ve müşterekleri, dava konusu taşınmazın, taşınmazda lehine kullanım şerhi verilen davalılarla kök murisleri olan İsmail’den geldiğini, murisin terekesinin yöntemince taksim edilmediğini ileri sürerek, taşınmazda tüm İsmail mirasçıları lehine kullanım şerhi verilmesi istemiyle; davacı ... ise, yine diğer davacılarla aynı sebebe dayanarak dava açmışlardır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davaların ayrı ayrı kabulüne, dava konusu 137 ada 5 parsel sayılı taşınmazın, kadastro tutanağında belirtilen yüzölçümü ve niteliği ile Hazine adına tesciline, taşınmazın tapu kaydının beyanlar hanesine "taşınmazın 6831 sayılı Orman Kanun'un 2/B maddeleri gereğince Hazine adına orman sınırı dışına çıkarıldığı ve muris Yahya oğlu ...'ın mirasçılarının zilyetliğinde olduğu" şerhinin yazılmasına karar verilmiş; hüküm, davalılardan ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz eden davalı ...'dan alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 29.06.2020 gününde oybirliği ile karar verildi.
