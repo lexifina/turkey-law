@@ -1,0 +1,15 @@
+20. Ceza Dairesi 2018/1938 E. , 2020/3435 K.
+
+"İçtihat Metni"
+Mahkeme : ANKARA Bölge Adliye Mahkemesi 3. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : a) Mahkûmiyet; Kayseri 1. Ağır Ceza Mahkemesinin 11.11.2016 tarih, 2016/303 esas ve 2016/382 sayılı kararı
+b) Düzeltilerek istinaf başvurusunun esastan reddi; Ankara Bölge Adliye Mahkemesi 3. Ceza Dairesinin 01.12.2016 tarih, 2016/270 esas ve 2016/137 sayılı karar
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edenlerin sıfatı, başvurularının süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak Cumhuriyet savcısı ile sanık müdafinin temyiz isteminin CMK'nın 294/2. maddesi kapsamında olduğu ve hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere yönelik olarak yapılan incelemede;
+1-Zincirleme suça ilişkin TCK'nın 43. maddesiyle uygulama yapılabilmesi için cezalandırılabilir nitelikte birden fazla eylemin bulunması gerektiği, sanığın 06.03.2016 tarihli tanık ...’a karşı uyuşturucu madde satma eylemi ile “uyuşturucu madde ticareti yapma” suçu sabit ise de; 30.12.2015 tarihinde tanık ...’ın ev aramasında ele geçirilen uyuşturucu maddeleri sanığın sattığına dair tanığın sonradan döndüğü soyut beyanı dışında mahkûmiyetine yeterli, kesin ve inandırıcı delil bulunmadığı gözetilmeden, eylemlerin tümü sabit görülerek sanık hakkında şartları oluşmadığı halde TCK'nın 43. maddesinin uygulanması suretiyle fazla ceza tayin edilmesi,
+2-06.03.2016 tarihli fiziki takip ve olay tutanakları ile tanık ifadelerine göre sanığın uyuşturucu madde sattığı söylenen yerin mutad ulaşım yolları (yürüyerek ya da araç) ile Kayseri Lisesine olan mesafesi belirlendikten sonra uyuşturucu madde ticareti yapma suçunun okula iki yüz metreden yakın olup olmadığı kesin olarak denetlemeye imkan verecek şekilde belirlenip sonucuna göre sanık hakkında TCK’nın 188/4-b bendinin uygulanıp uygulanmayacağı tartışılıp değerlendirilmeden artırım yapılması,
+3- 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 karar sayılı kararı ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve 7242 sayılı kanunla yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Kanuna aykırı, Cumhuriyet savcısı ile sanık müdafiinin temyiz itirazları bu nedenlerle yerinde olduğundan, Ankara Bölge Adliye Mahkemesi 3 Ceza Dairesi'nin düzeltilerek istinaf başvurusunun esastan reddine dair kararı hukuka aykırı bulunduğundan, 5271 sayılı CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Kayseri 1. Ağır Ceza Mahkemesine, kararın bir örneğinin Ankara Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmesine, 29.06.2020 tarihinde oy birliği ile karar verildi.
