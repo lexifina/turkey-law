@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/3621 E. , 2020/3999 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Kişiler arasındaki konuşmaların dinlenmesi ve kayda alınması
+Hüküm : CMK’nın 223/2-a maddesi gereğince beraat
+
+Kişiler arasındaki konuşmaların dinlenmesi ve kayda alınması suçundan sanığın beraatine ilişkin hüküm, katılanlar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya incelenen dosya kapsamına göre katılanların bir nedene dayanmayan sair temyiz itirazlarının reddine, ancak;
+Sanığın görev yaptığı Meslek Yüksek Okulunun terasında bankın altına yerleştirdiği ses kayıt cihazı ile katılanların konuşmalarını kaydettiği iddia edilen olayda; dosya arasında bulunan ses kayıtlarına ilişkin CD’nin çözümünün yaptırılıp dosya arasına alınması, Ulusal Kriminal Büro tarafından düzenlenen 12.01.2016 tarihli bilirkişi raporunda belirtilen eksiklikler giderilip, dosya arasında bulunan konuşmaların katılanlara ait olup olmadığı kuşkuya yer bırakmayacak şekilde açıklığa kavuştulmadan ve söz konusu konuşmaların yapıldığı sırada konuşmacıların etrafında bulunan kişiler tarafından duyulup duyulamayacağı da belirlenip, toplanan tüm deliller birlikte değerlendirilip sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken, TCK’nın 133/1. maddesinde düzenlenen kişiler arasındaki konuşmaların dinlenmesi ve kayda alınması suçundaki aleniyet kavramının mekansal olmayıp, konuşmacıların konuşma sırasında, başkalarının bilmeyeceği ve sınırlı bir dinleyici çevresi dışına çıkmayacağı yönünde haklı bir inanç ve iradeyle hareket edip etmediklerine göre belirlenmesi gerektiğide dikkate alınmadan, kayıt yapılan yerin herkes tarafından girilebilen bir yer olduğuna ilişkin yasal ve yeterli olmayan gerekçelerle ve eksik inceleme ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, katılanların temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 29.06.2020 tarihinde oybirliğiyle karar verildi.
