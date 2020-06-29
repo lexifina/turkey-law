@@ -1,0 +1,27 @@
+(Kapatılan)22. Hukuk Dairesi 2017/36652 E. , 2020/8060 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 15. Hukuk Dairesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalılardan ... vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı İsteminin Özeti:
+Davacı vekili; müvekkilinin davalı Bakanlığa ait ... Devlet hastanesi bünyesinde ancak muhtelif alt işverenler nezdinde 01/07/1997-30/07/2014 tarihleri arasında çalıştığını, alt işverenler değişmesine rağmen hastanedeki görevinin ara vermeksizin sürdüğünü, iş akdinin haklı bir nedene dayalı olmaksızın ve bildirim süreleri tanınmaksızın feshedildiğini iddia ederek kıdem ve ihbar tazminatı ile yıllık izin ve ücret alacaklarının davalılardan tahsilini talep ve dava etmiştir.
+Davalılar Cevabının Özeti:
+Davalı ... vekili; davacının Bakanlık bünyesinde çalışan bir eleman olmayıp bakanlıktan ihale ile iş alan firmaların işçisi olduğunu, bu firmalarla bakanlık arasında alt üst işverenlik ilişkisinin bulunmadığını, dava konusu yapılan alacaklardan davacının çalıştığı yüklenici firmanın sorumlu olduğunu beyanla davanın reddini talep etmiştir.
+İlk Derece Mahkemesi Kararının Özeti:
+Mahkemece, toplanan deliller ve alınan bilirkişi raporu doğrultusunda davanın kısmen kabulüne karar verilmiştir.
+İstinaf Başvurusu:
+İlk Derece Mahkemesinin kararına karşı, davalı ... vekili istinaf başvurusunda bulunmuştur.
+Bölge Adliye Mahkemesi Kararının Özeti:
+Bölge Adliye Mahkemesince, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, hukuki ilişkinin nitelendirilmesine, vakıa mahkemesi hakiminin objektif, mantıksal ve hayatın olağan akışına uygun dosyadaki verilerle çelişmeyen tespitlerine ve uyuşmazlığa uygulanması gereken hukuk kurallarına göre, HMK'n ın 355. Maddesi uyarınca istinaf sebepleri ile sınırlı olarak ve resen kamu düzeni yönünden yapılan inceleme sonucu, ilk derece mahkemesinin vakıa ve hukuki değerlendirmesinde usul ve yasa yönünden yasaya aykırılık bulunmadığının anlaşıldığı gerekçesiyle davalı ...'nın istinaf başvurusunun esastan reddine karar verilmiştir.
+Temyiz:
+Kararı davalı ... vekili temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalı ...’nın aşağıdaki bent dışındaki temyiz itirazları yerinde değildir.
+2-Taraflar arasındaki uyuşmazlık, işçinin kullandırılmayan izin sürelerine ait alacağı bulunup bulunmadığı noktasında toplanmaktadır.
+4857 sayılı Kanun'un 59. maddesinde, iş sözleşmesinin herhangi bir nedenle sona ermesi halinde, işçiye kullandırılmayan yıllık izin sürelerine ait ücretlerin son ücret üzerinden ödeneceği hükme bağlanmıştır. Yıllık izin hakkının ücrete dönüşmesi için iş sözleşmesinin feshi şarttır. Bu noktada, sözleşmenin sona erme şeklinin ve haklı nedene dayanıp dayanmadığının önemi bulunmamaktadır.
+Yıllık izinlerin kullandırıldığı noktasında ispat yükü işverene aittir. İşveren yıllık izinlerin kullandırıldığını imzalı izin defteri veya eşdeğer bir belge ile kanıtlamalıdır.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 31. maddesinde hâkim, uyuşmazlığın aydınlatılmasının zorunlu kıldığı durumlarda, maddi veya hukuki açıdan belirsiz yahut çelişkili gördüğü hususlar hakkında, taraflara açıklama yaptırabilir, soru sorabilir, delil gösterilmesini isteyebilir şeklinde düzenleme yapılarak hakime yargılama sonunda doğruya ulaşma görevini yüklemiştir. Anayasamızın 141. maddesine göre, yargı basit, çabuk ve ucuz gerçekleşmelidir. Devlet yargının basit, ucuz ve çabuk gerçekleşmesi için gerekli düzenlemeleri yapmak durumundadır. Zira hakkın tanınması ve korunmasındaki gecikmeler, hukuk devleti ilkesi ile uyumlu değildir, adil yargılanma hakkını ihlâl eder. Bu sebeple yargılama sonucunda ulaşılacak hüküm, doğru, gecikmemiş ve kendisinden beklenen etkiyi gösteren bir niteliğe sahip olmalıdır. Bundan dolayı belirsiz vakıaların açıklattırılmasına, eksikliklerin hâkim tarafından işaret edilerek taraflarca giderilerek yargılamanın uzatılmasının önüne geçilmesine ilişkin hâkimin davayı aydınlatma yükümlülüğü bulunmaktadır. Usul hukukunda bu yükümlülüğün anlamı, doğru hüküm kurulmasıdır. Bu hususta yapılacak bir inceleme içinse, tarafların iddialarını eksiksiz ve zaman, yer gibi somut unsurlarıyla tam bir açıklık içinde yargılamaya getirmeleri gerekmektedir.
+Somut uyuşmazlıkta, davalıya ait işyerinde on altı yılın üzerinde çalışması bulunan davacının kıdemine göre hak ettiği yıllık ücretli izin süresinin 292 gün olduğu ve hiç yıllık ücretli izin kullanmadan çalıştığı kabul edilerek hesaplama yapılmıştır. Davacının işe başladığı 1997 tarihinden iş sözleşmesinin son bulduğu 2014 tarihine kadar geçen 16 yıllık çalışma süresi boyunca hiç ücretli izin kullanmamış olması hayatın olağan akışına aykırı olduğundan, hakimin 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 31. maddesinde düzenlenen davayı aydınlatma ödevi çerçevesinde; Mahkemece, davacı asilin çalışma süresi boyunca ücretli izin kullanıp kullanmadığı, kullanmış ise kaç gün yıllık ücretli izin kullandığı konusunda beyanı alınmalı bundan sonra sonucuna ve tüm dosya kapsamına göre bir karar verilmelidir. Mahkemece bu husus gözetilmeden karar verilmesi hatalı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı nedenle BOZULMASINA, 29.06.2020 tarihinde oybirliği ile karar verildi.
