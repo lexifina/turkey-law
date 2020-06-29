@@ -1,0 +1,8 @@
+23. Hukuk Dairesi 2020/529 E. , 2020/2316 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 17. Hukuk Dairesi
+K A R A R
+Davalılar vekilince talep edilen yargılamanın iadesi davasının yapılan yargılaması sonunda ilk derece mahkemesince davanın reddine dair verilen kararın davalılar vekilince istinaf edilmesi üzerine İstanbul Bölge Adliye Mahkemesince talebin reddine karar verilmiş, bu kararın davalılar vekilince temyiz edilmesi üzerine Dairemizce kararının onanmasına karar verilmiştir.
+Bu kez Dairemiz kararına karşı davaCılar vekilince karar düzeltme talebinde bulunulmuştur.
+HMK'nın geçici 3. maddesinde, "Bölge adliye mahkemelerinin, 26/09/2004 tarihli ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemeleri'nin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un Geçici 2. maddesi uyarınca Resmî Gazete’de ilan edilecek göreve başlama tarihine kadar, 1086 sayılı Kanun'un temyize ilişkin yürürlükteki hükümlerinin uygulanmasına devam olunur." hükmü yer almaktadır. Dolayısıyla, karar düzeltme yolu 1086 sayılı HUMK ile düzenlenen bir kanun yolu olup, Bölge Adliye Mahkemelerinin göreve başlaması ile yürürlükten kalkmıştır. Bölge Adliye Mahkemelerince verilmiş ve Yargıtay tarafından onanmış kararlar, şekli anlamda kesinleşmiş olduğundan karar düzeltmeye tabi değildir. Bu nedenle davalılar vekilinin karar düzeltme istemi incelenemez.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin karar düzeltme dilekçesinin REDDİNE, talep halinde karar düzeltme harcının iadesine ve takdiren 450,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine 29.06.2020 tarihinde oy birliğiyle karar verildi.
