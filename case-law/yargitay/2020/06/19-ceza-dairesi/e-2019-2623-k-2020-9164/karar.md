@@ -1,0 +1,16 @@
+19. Ceza Dairesi 2019/2623 E. , 2020/9164 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanun'un 61. maddesi ile 5607 sayılı Kanun'un 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklinde düzenlemenin sanık lehine hükümler içerdiği, yine aynı Kanun'un 62. maddesi ile değiştirilen 5607 sayılı Kanun'un 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, suça konu eşyanın suç tarihindeki gümrüklenmiş değeri tarafsız ve bağımsız bilirkişi vasıtasıyla tespit edilmek suretiyle; 5237 sayılı TCK'nin 7. maddesi ve 7242 sayılı Kanun'un 63. maddesi ile 5607 sayılı Kanun'a eklenen geçici 12. maddenin 2. fıkrası mucibince ilgili hükümlerin uygulanma koşullarının bulunup bulunmadığı araştırılarak sonucuna göre sanığın hukuki durumunun yerel mahkemece yeniden değerlendirilmesi zorunluluğu,
+2- Sanığın suça konu eşyanın naklinde kullanılan aracı malen sorumludan alacağına karşılık kullanmak amacıyla aldığını savunması ve suça konu sigaraların miktarı itibarıyla araç ile naklinde zorunluluk bulunduğu ve kaçak eşyanın değerine nazaran nakilde kullanılan aracın müsaderesinin hakkaniyete de aykırı olmayacağı anlaşılmakla, nakil aracının müsaderesine karar verilmesi yerine yazılı şekilde hüküm tesisi,
+3-Sanık hakkında suç tarihinde yürürlükte bulunan ve 28/06/2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasanın 89. maddesiyle değişik 5607 sayılı Yasanın 3/18-son cümle delaletiyle anılan Yasanın 3/5. maddesi uyarınca temel ceza belirlendikten sonra, aynı Yasanın 3/10. madde ve fıkrası gereğince uygulama yapılması gerektiği gözetilmeden, doğrudan 5607 sayılı Yasanın 3/18. madde ve fıkrasından yazılı şekilde hüküm tesisi,
+
+4-24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı ile 5237 sayılı TCK’nun 53. maddesinin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+5-Dava konusu gümrük kaçağı eşyanın 5607 sayılı Kanun'un 13/1. maddesi delâletiyle TCK’nin 54/4. maddesi uyarınca müsasderesine karar verilmekle yetinilmesi gerekirken yazılı şekilde tasfiyesine de karar verilmesi,
+Bozmayı gerektirmiş, katılan vekili ve sanığın temyiz nedenleri bu itibarla yerinde görülmüş olmakla,tebliğnameye uygun olarak HÜKMÜN, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 30/06/2020 tarihinde oy birliğiyle karar verildi.
