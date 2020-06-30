@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2020/3135 E. , 2020/8093 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, tehdit
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık hakkında tehdit suçundan kurulan mahkumiyet hükmüne yönelik temyiz sebeplerinin incelenmesinde;
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de; bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın temyiz sebeplerinin reddiyle hükmün isteme uygun olarak ONANMASINA,
+2) Sanık hakkında mağdur ...'i kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik temyiz sebeplerinin incelenmesinde;
+a) Dosya kapsamına göre, sanığın mağdura yönelik eylemi nedeniyle 5237 sayılı Türk Ceza Kanunu’nun 86/1, 87/1-d, 87/1-d-son maddeleri uyarınca ceza belirlenmiş ise de, 21.08.2015 tarihli Meram Tıp Fakültesi Hastanesi tarafından düzenlenen geçici raporda "mağdur yaralanmasının yaşamını tehlikeye sokan bir duruma neden olmadığı ve basit tıbbî müdahale ile giderilebilecek nitelikte hafif olmadığının" bildirildiği, dosya içerisinde mevcut bulunan, "mağdurun yaşamını tehlikeye sokan bir duruma neden olmadığının" belirtildiği 02.10.2015 tarihli Konya Eğitim Araştırma Hastanesinin raporunun ise davaya konu yaralama eylemine ilişkin olmadığı, bu suretle anılan raporların hükme esas alınacak ölçüde yeterli olmadığı anlaşılmakla, mağdurun tedavi evrakları, geçici ve kesin raporlarıyla birlikte en yakın Adli Tıp Kurumu Şube Müdürlüğüne sevk edilerek, özellikle söz konusu yaralanmanın basit tıbbi müdahale ile giderilip giderilemeyeceğine ve hayati tehlikeye neden olup olmadığına ilişkin hususları gösterir şekilde, 5237 sayılı TCK'nin 86. ve 87. maddelerinde belirlenen ölçütlere göre rapor alınması gerektiği gözetilmeden, yetersiz rapora dayanılarak eksik inceleme ile yazılı şekilde hüküm kurulması, b) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme uygun olarak BOZULMASINA, 30.06.2020 tarihinde oy birliğiyle karar verildi.
