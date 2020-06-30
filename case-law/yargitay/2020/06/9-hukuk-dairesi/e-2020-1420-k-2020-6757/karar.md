@@ -1,0 +1,11 @@
+9. Hukuk Dairesi 2020/1420 E. , 2020/6757 K.
+
+"İçtihat Metni"MAHKEMESİ : KÖRFEZ 1. ASLİYE HUKUK MAHKEMESİ (İŞ)
+
+DAVA : Davacı, işçilik alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın görevsizlik nedeni ile usulden reddine karar verilmiştir.
+İlk Derece Mahkemesinin kararına karşı davalı avukatı istinaf başvurusunda bulunmuştur.
+Sakarya Bölge Adliye Mahkemesi 10. Hukuk Dairesi davalı avukatının istinaf başvurusunu esastan reddetmiştir.
+Sakarya Bölge Adliye Mahkemesi 10. Hukuk Dairesi'nin kararı süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+YARGITAY KARARI
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, hukuki ilişkinin nitelendirilmesine, uyuşmazlığa uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun olan Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nun 370. maddesi uyarınca ONANMASINA, dava dosyasının İlk Derece Mahkemesi'ne, kararın bir örneğinin Bölge Adliye Mahkemesi'ne gönderilmesine, 30/06/2020 gününde oybirliği ile karar verildi.
