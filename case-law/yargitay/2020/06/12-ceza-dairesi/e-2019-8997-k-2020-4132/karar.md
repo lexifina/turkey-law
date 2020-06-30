@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2019/8997 E. , 2020/4132 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm :TCK'nın 179/3-2, 62, 50/1-a, 52, 52/4. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya kapsamına göre, olay tarihinde kazaya sebebiyet vermesi neticesinde yapılan alkol kontrolünde güvenli sürüş yeteneğini ortadan kaldıracak şekilde 1.25 promil alkollü olarak araç kullandığı tespit edilen sanık hakkında trafik güvenliğini tehlikeye sokma suçunu işlediği gerekçesi ile mahkumiyetine karar verilmesine ilişkin yerel mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre;
+1-Sanık hakkında hükmedilen 25 gün hapis cezasının adli para cezasına çevrilmesine esas uygulama maddesinin, "TCK'nın 50/3. maddesi delaletiyle 50/1-a maddesi" yerine "TCK'nın 50/1-a maddesi" olarak gösterilmesi ve bir gün karşılığı meblağın belirlenmesine dayanak olan yasa maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı davranılması;
+2-Adli para cezalarına mahkumiyet halinde TCK'nın 53/1 maddesinde düzenlenen hak yoksunluklarına hükmedilemeyeceğinin gözetilmemesi;
+Kanuna aykırı olup, mahalli Cumhuriyet savcısının temyiz itirazı bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılama gerektirmeyen bu hususta aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün 3 numaralı bendinin çıkarılarak yerine "Sanık hakkında hükmolunan 25 gün hapis cezasının TCK’nın 50/3. maddesi delaletiyle 50/1-a maddesi gereğince adli para cezasına çevrilmesine, TCK'nın 52/2. maddesine göre sanığın ekonomik durumu ve şahsi hali gözetilerek günlüğü takdiren 20 TL'den paraya çevrilerek 500 TL adli para cezası ile cezalandırılmasına" ibaresinin eklenmesi ve hükmün hak yoksunluğuna ilişkin 5 numaralı bendinin yerinden çıkarılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 30/06/2020 tarihinde oybirliği ile karar verildi.
