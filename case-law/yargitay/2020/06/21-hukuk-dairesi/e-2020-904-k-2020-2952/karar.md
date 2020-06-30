@@ -1,0 +1,8 @@
+21. Hukuk Dairesi 2020/904 E. , 2020/2952 K.
+
+"İçtihat Metni"MAHKEMESİ: ... Bölge Adliye Mahkemesi 30. Hukuk Dairesi
+TÜRK MİLLETİ ADINA
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi tazminatın ödetilmesine karar verilmesini istemiştir.İlk Derece Mahkemesince davanın kabulüne karar verilmesi üzerine davalılar vekillerince istinaf kanun yoluna başvurulmuştur. Bölge Adliye Mahkemesince, davalılar vekillerinin istinaf başvurusunun kabulüne, ilk derece Mahkemesi kararının kaldırılmasına, davanın yeniden görülmesi için dosyanın kararı veren mahkemeye gönderilmesine karar verilmiştir. Davalılardan ... İnşaat San Tic Ltd.Şti.vekili 05/11/2019 tarihli dilekçesiyle icranın geri bırakılması için sunmuş oldukları teminat mektubunun iadesini talep etmiştir.Bölge Adliye Mahkemesi, 20/11/2019 tarihli ek kararıyla teminat mektubunun iadesi talebinin reddine karar verilmiştir. Ek kararın davalılardan ... İnşaat San Tic Ltd.Şti. vekilince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+K A R A R
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine, Bölge Adliye Mahkemesi kararında bir isabetsizlik bulunmadığından, davalılardan ... İnşaat San Tic Ltd.Şti. vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan 20/11/2019 tarihli ek kararın ONANMASINA, aşağıda yazılı temyiz harcının davalılardan ...'un yükletilmesine, dosyanın ilk derece Mahkemesine gönderilmesine, 30/06/2020 gününde oybirliğiyle karar verildi.
