@@ -1,0 +1,11 @@
+16. Hukuk Dairesi 2020/1598 E. , 2020/2437 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen 04.02.2020 gün ve saatte temyiz eden taraftan gelen olmadı. Aleyhine temyiz istenilen ... ve ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirilip, süresinde yapılan inceleme sonucu verilen geri çevirme kararı ile istenilen belgeler de getirtilip dosyasına konulduktan sonra yeniden inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sonucunda, ... Mahallesi çalışma alanında bulunan dava ve temyize konu 268 ada 12 parsel sayılı 172,39 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve kullanıcısının bulunmadığı şerhi verilerek Hazine adına tespit ve tescil edildikten sonra, hükmen taşınmazın beyanlar hanesine 2007 yılından beri ... kullanımında olduğu şerh edilmiştir. Davacılar ... ve ... taşınmazın bir bölümünün kendi kullanımlarında olduğunu öne sürerek adlarına zilyetlik şerhi verilmesi istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın beyanlar hanesindeki kullanıcı şerhinin iptali ile fen bilirkişi raporunda (B) harfi ile gösterilen 37,20 metrekare yüzölçümündeki bölümünün davacılar ... ve ... kullanımında, kalan 135,19 metrekare yüzölçümündeki bölümünün davalı ... kullanımında olduğunun beyanlar hanesine şerhine karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 30.06.2020 gününde oybirliği ile karar verildi.
