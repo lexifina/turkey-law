@@ -1,0 +1,14 @@
+20. Ceza Dairesi 2018/5531 E. , 2020/3546 K.
+
+"İçtihat Metni"
+Mahkeme : İSTANBUL Bölge Adliye Mahkemesi 5. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1.Mahkûmiyet; İstanbul 8. Ağır Ceza Mahkemesinin 19/02/2018 tarih, 2017/117 esas ve 2018/34 sayılı kararı
+2.İstinaf başvurusunun esastan reddi; İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesinin 24/05/2018 tarih, 2018/926 esas ve 2018/1183 karar sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hüküm sanık müdafii tarafından temyiz edilmekle, temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık müdafiinin temyiz dilekçesinde belirttiği temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Koşullarına uygun olmayan arama kararı üzerine yapılan arama hukuka aykırıdır. Böyle bir arama sonucu bulunan deliller ya da suçun maddi konusu "hukuka aykırı yöntemlerle elde edilmiş" olacağından, Anayasa'nın 38. maddesinin 6. fıkrası ile CMK'nın 206. maddesinin 2. fıkrasının (a) bendi, 217. maddesinin 2. fıkrası, 230. maddesinin 1. fıkrasının (b) bendi ve 289. maddesinin 1. fıkrasının (i) bendi uyarınca hükme esas alınamaz.
+Somut olayla, 06/04/2017 tarihli tutanağa göre cadde üzerinde yapılan uygulama sırasında durumundan şüphelenilen sanığın ekip otosu içine alınarak yapılan kaba üst aramasında uyuşturucu maddelerin bulunduğunun belirtilmesine rağmen dosya içinde bulunan güvenlik kamerası kayıtlarında tutanaktan farklı olarak internet cafe içinde bulunan sanığın polis tarafından dışarı çıkarıldığı, cadde üzerinden yakalanarak ekip otosuna alınmadığı, 15/01/2018 tarihinde dinlenen tutanak tanıklarının da sanığı kafe içerisinden aldıklarını beyan ettikleri anlaşılmakla 2559 sayılı PVSK'nın 9. maddesine göre olay yeri ve tarihini kapsayacak nitelikte "önleme araması kararı” veya CMK’nın 116, 117 ve 119. maddelerine uygun şekilde alınmış "adli arama kararı" ya da “yazılı adli arama emri” bulunup bulunmadığı araştırılarak varsa dosya içine konulması, ilgili sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ile hüküm kurulması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde olup, İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesinin, 24/05/2018 tarih 2018/926 esas ve 2018/1183 karar sayılı kararı hukuka aykırı bulunduğundan, 5271 sayılı CMK'nın 302/2. maddesi uyarınca, BOZULMASINA, 28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik CMK'nın 304/2. fıkrası uyarınca dosyanın İstanbul 8. Ağır Ceza Mahkemesine, kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesi'ne gönderilmesine, 30/06/2020 tarihinde oy birliği ile karar verildi.
