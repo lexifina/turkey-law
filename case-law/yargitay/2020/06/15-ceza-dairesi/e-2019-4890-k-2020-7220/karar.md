@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2019/4890 E. , 2020/7220 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma, özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Sanıklar hakkında hizmet nedeniyle güveni kötüye kullanma ve özel belgede sahtecilik suçlarından verilen beraat hükümleri katılan tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanık ...'ün 17.06.2007 ilâ 25.04.2010 tarihleri arasında...Mahallesinde bulunan ... Sitesinin yöneticisi, sanık ...'ün yönetici yardımcısı olarak görev yaptığı, 25/04/2010 tarihinde yapılan genel kurul toplantısı neticesinde site yöneticiliğine katılan ... ve ...'un seçildikleri, sanıkların bulunduğu eski yönetimin ibra edilmediği, sanıkların görev yaptıkları dönem içerisinde siteye ait gelir ve harcamalarda usulsüzlük yaptıklarının, sahte gider evrakları düzenleyerek siteyi zarara uğrattıklarının, bu şekilde üzerlerine atılı suçu işledikleri iddia olunan somut olayda; sanık savunmaları, katılan beyanları, tanık anlatımı, 30/05/2014 tarihli ve 04/06/2014 tarihli bilirkişi raporları birlikte değerlendirildiğinde; sanıkların üzerlerine atılı suçu işlediklerine dair mahkumiyetlerine yeter ölçüde her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilemediği gerekçesine dayanan beraat hükümlerinde bir isabetsizlik görülmemiş; 04/06/2014 tarihli ek rapor ile ...1. Sulh Hukuk Mahkemesi tarafından aldırılan 29/04/2011 tarihli rapor, soruşturma aşamasında aldırılan 28/02/2012 tarihli rapor ile kovuşturma aşamasında alınan 30/05/2014 tarihli raporlar arasındaki çelişki giderildiğinden, tebliğnamede bozma isteyen düşünceye iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanın suçun sübut bulduğuna ilişkin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 30/06/2020 tarihinde oybirliğiyle karar verildi.
