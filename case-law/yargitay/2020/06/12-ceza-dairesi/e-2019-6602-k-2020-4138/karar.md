@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2019/6602 E. , 2020/4138 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK'nın 89/1, 89/2-b, 62/1, 52, 52/4, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yargıtay Ceza Genel Kurulunun 23/01/2018 tarih, 2017/463 Esas, 2018/20 Karar sayılı ve 23/01/2018 tarih, 2015/962 Esas, 2018/16 Karar sayılı ilamlarında vurgulandığı üzere, sanık hakkında hükmolunan adli para cezasının ödenmemesi halinin infaz aşamasında değerlendirilmesi gerektiği dikkate alındığında, 5237 sayılı TCK'nın 52/4. maddesine yönelik uygulama bozma nedeni yapılmamıştır.
+Dosya içeriğine göre, olay günü gündüz vakti iki şeritli bölünmüş asfalt Devlet karayolunda sanığın sevk ve idaresindeki kamyon ile seyri sırasında takip mesafesini korumaması nedeniyle önünde bulunan araca çarpması üzerine önde bulunan 3 aracın da birbirine çarpması neticesinde en önde bulunan minibüsteki katılanın kemik kırığı ile yaralanması ile sonuçlanan olayda, sanığın asli kusurlu olduğunun kabulü ile mahkumiyet kararı verilmesi bakımından mahkemenin takdirinde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, sanığın kusura, beraat kararı verilmesi gerektiğine ve sair nedenlere ilişkin temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmedilen adli para cezasının bir gün karşılığı meblağın belirlenmesine dayanak olan Kanun maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı hareket edilmesi;
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak; yeniden yargılamayı gerektirmeyen bu hususlarda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün 2 numaralı bendinin dördüncü bendinde yer alan "TCK 52" ibaresinin çıkarılarak yerine “TCK'nın 52/2." ibaresinin eklenmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, eleştirilen husus dışında sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 30/06/2020 tarihinde oybirliğiyle ile karar verildi.
