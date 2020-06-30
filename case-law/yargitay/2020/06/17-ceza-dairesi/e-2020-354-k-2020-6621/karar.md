@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2020/354 E. , 2020/6621 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanıklar hakkında konut dokunulmalığının ihlali suçundan verilen hükümler temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Sanık ... hakkında, tekerrüre esas alınan Aydın 3. Asliye Ceza Mahkemesinin 2008/850 Esas ve 2009/916 Karar sayılı mahkumiyetine konu suçun 5237 sayılı TCK’nun 165. maddesinde tanımlanan suç eşyasının satın alınması veya kabul edilmesi suçuna ilişkin olduğu ve hükümden sonra 24.10.2019 tarihinde 30928 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik yapılmasına dair Kanun'un 26. maddesi ile değişik 5271 sayılı CMK‘nun 253. maddesinin 1. fıkrasının b bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nun 165. maddesinde tanımı yapılan suç eşyasının satın alınması veya kabul edilmesi suçunun uzlaşma kapsamına alınmış olması karşısında tekerrüre esas alınan bu ilam sebebi ile uyarlama yargılaması yapılıp yapılmadığı araştırılarak ayrıca tekerrüre esas alınacak başka ilam olup olmadığı da değerlendirilerek sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanıp uygulanmayacağı hususunun infaz aşamasında mahallinde gözetilebileceğinden, bu husus bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanıklar ... ile sanık ...’in temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 30.06.2020 tarihinde oy birliğiyle karar verildi.
