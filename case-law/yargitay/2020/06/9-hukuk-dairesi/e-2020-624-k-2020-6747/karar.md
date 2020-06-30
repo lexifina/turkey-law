@@ -1,0 +1,24 @@
+9. Hukuk Dairesi 2020/624 E. , 2020/6747 K.
+
+"İçtihat Metni"MAHKEMESİ : BAKIRKÖY 14. İŞ MAHKEMESİ
+
+DAVA : Davacı, işçilik alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın kısmen kabulüne karar verilmiştir.
+İlk Derece Mahkemesinin kabul kararına karşı taraflar avukatları istinaf başvurusunda bulunmuşlardır.
+İstanbul Bölge Adliye Mahkemesi 30. Hukuk Dairesi taraflar avukatlarının istinaf başvurularını ayrı ayrı esastan reddetmiştir.
+İstanbul Bölge Adliye Mahkemesi 30. Hukuk Dairesi'nin kararı süresi içinde davacı avukatı tarafından temyiz edilmiştir.
+İstanbul Bölge Adliye Mahkemesi 30. Hukuk Dairesi'nin 14/01/2020 tarihli ek kararı ile davacının temyiz talebinin kesinlikten reddine karar verilmiş ise de; davacı avukatı tarafından temyiz talebinin reddi kararı temyiz edilmiş, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+YARGITAY KARARI
+7036 Sayılı İş Mahkemeleri Kanunu'nun geçiş hükümlerini düzenleyen Geçici 1. Maddesinin dördüncü bendine göre ilk derece mahkemeleri tarafından bu Kanunun yürürlüğe girdiği 25.10.2017 tarihinden önce verilen kararlar, karar tarihindeki kanun yoluna ilişkin hükümlere tabidir. 25.10.2017 tarihinden sonra verilen kararlar ise 7036 Sayılı İş Mahkemeleri Kanunu hükümlerine tabidir.
+İlk Derece Mahkemesinin karar tarihi itibari ile yürürlükte olan 5521 sayılı İş Mahkemeleri Kanunu'nun 5.maddesine göre iş mahkemesinden verilen kararlar tefhim ve tebliğ tarihinden itibaren 8 gün içinde temyiz olunabilir. Bu süre içinde temyiz dilekçesinin hakime havale edildikten sonra temyiz defterine kaydının yaptırılması ve harcının yatırılması gerekir.
+5521 Sayılı İş Mahkemeleri Kanunu'nun 8. maddesinin 3. fıkrasına göre karar tarihi itibariyle Bölge Adliye Mahkemesinin para ile değerlendirilemeyen dava ve işler hakkındaki kararları ile miktar veya değeri beş bin Türk lirasını geçen davalar hakkındaki nihaî kararlara karşı tebliğ tarihinden başlayarak sekiz gün içinde temyiz yoluna başvurulabilir.
+Kesinlik sınırı kamu düzeni ile ilgilidir. Temyiz kesinlik sınırı belirlenirken yalnız dava konusu edilen taşınır malın veya alacağın değeri dikkate alınır. Faiz, icra (inkar) tazminatı, vekalet ücreti ve yargılama giderleri hesaba katılmaz.
+Birleştirilen davalarda, temyiz sınırı her dava için ayrı ayrı belirlenir.
+İhtiyari dava arkadaşlığında, temyiz sınırı her dava arkadaşının davası için ayrı ayrı belirlenir.
+Karşılık davada, temyiz sınırı asıl dava ve karşılık dava için ayrı ayrı belirlenir.
+Tespit davalarında, temyiz sınırı tespit davasının öncüsü olduğu eda davasının miktar ve değerine göre belirlenir.
+Temyiz sınırından fazla bir alacağın tamamının dava edilmiş olması halinde, hükümde asıl istemin kabul edilmeyen bölümü temyiz sınırını geçmeyen tarafın temyiz hakkı yoktur. Kısaca temyize konu edilen miktara bakılarak kesinlik belirlenir.
+Alacağın bir kısmının dava edilmesi halinde, kısmi davada kesinlik sınırı dava edilen miktara göre değil, alacağın tamamına göre belirlenir.
+Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu’nun 06.06.1975 gün ve 1975/6-8 sayılı içtihadında, “ 5521 sayılı yasada açık düzenleme olmamakla birlikte, bu yasanın 15. maddesindeki düzenleme gereği HUMK.nun 427 maddesindeki kesinlik sınırının iş mahkemelerinde verilen kararlarda da uygulanması gerektiği, grup halinde açılan davaların salt iş mahkemelerine özgü bir dava türü olmadığı, bu nedenle seri olarak açılan davalarda her dosya için kesinlik sınırına bakılması gerektiği” açıkça belirtilmiştir.
+Dosya içeriğine göre davacı dava ve ıslah dilekçesinde, 6.907,95 TL kıdem tazminatı alacağı, 4.314,38 TL ihbar tazminatı alacağı, 2.520,00 TL yıllık izin ücreti alacağı, 24.498,21 TL fazla çalışma ücreti alacağı, 5.504,34 TL hafta tatili ücreti alacağı ve 921,08 TL genel tatil ücreti alacağı talep etmiştir.
+İlk Derece Mahkemesince davacının 6.907,95 TL kıdem tazminatı alacağı, 4.314,38 TL ihbar tazminatı alacağı, 2.097,11 TL yıllık izin ücreti alacağı, 6.017,27 TL fazla çalışma ücreti alacağı, 4.829,73 TL hafta tatili ücreti alacağı ve 744,44 TL genel tatil ücreti alacağı istemi hüküm altına alınmıştır. Davacı tarafından temyize konu edilen miktar reddedilen 422,89 TL yıllık izin ücreti alacağı, 18.480,94 TL fazla çalışma ücreti alacağı, 674,61 TL hafta tatili ücreti alacağı ve 176,64 TL genel tatil ücreti alacağı olmak üzere toplam 19.755,08 TL olup, karar tarihi itibariyle 58.800,00 TL kesinlik sınırı kapsamında kaldığından davacının temyiz isteminin HMK'nın 362/1-a ve 362/2 maddeleri uyarınca reddine dair 14.01.2020 tarihli ek karara yönelik temyiz isteminin reddi ile EK KARARIN ONANMASINA, kararın bir örneğinin Bölge Adliye Mahkemesine, dosyanın ilk derece mahkemesine gönderilmesine, 30/06/2020 tarihinde oy birliğiyle karar verildi.
