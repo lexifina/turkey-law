@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2018/5890 E. , 2020/4107 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davacılar vekili ile davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+-K A R A R-
+
+Davacılar vekili,davalıların sürücüsü, maliki ve trafik sigortacısı olduğu aracın itfaiye aracının davacıların oğlu ...’nun sürücüsü olduğu araçla karıştığı çift taraflı trafik kazasında davacıların oğlunun vefat ettiğini, kazada davalı sürücünün kusurlu olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000,00 er TL maddi, 30.000,00 er TL manevi tazminatın kaza tarihinden itibaren yasal faizi ile davalılardan müşterek ve müteselsilen tahsilini talep etmiş, ıslah dilekçesi ile birlikte maddi tazminat talebini davacı ... için 11.212,43 TL, davacı ... için 10.875,17 TL ye yükseltmiştir.
+Mahkemece, tarafların kusuru yönünden çelişkinin giderilmesi, bozma istenen ilamına uyularak yapılan yargılamada; ... aleyhine açılan davanın husumet yönünden reddine, maddi tazminat davasının kısmen kabulü ile, davalı ...Ş. poliçe limiti olan 57.500,00 TL. ve dava tarihinden itibaren faizle sorumlu olmak üzere davacı ... için 7.250,11 TL ve davacı ... için 7.474,95 TL. nın 15.8.2006 tarihinden başlayacak yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, davalı ...Ş. aleyhine açılan manevi tazminata ilişkin davanın reddine, davalılar ..., İstanbul Büyükşehir belediyesi aleyhine açılan manevi tazminata ilişkin davanın kısmen kabulü ile davacı ../...
+... için 25.000,00 TL, davacı ... için 25.000,00 TL. nın 15.8.2006 tarihinden başlayacak yasal faizi ile birlikte birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmiş; hüküm, davacılar vekili ile davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, bozmaya uygun karar verilmiş olmasına, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, bozma ile kesinleşen yönlere ilişkin inceleme yapılmasının mümkün olmamasına göre; davacılar vekili ile davalı ... vekilinin tüm temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 18,50 TL kalan onama harcının temyiz eden davacılardan alınmasına ve aşağıda dökümü yazılı 3.206,73 TL kalan onama harcının temyiz eden davalı ... Başkanlığından alınmasına 30/06/2020 gününde oybirliğiyle karar verildi.
