@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2020/11012 E. , 2020/8157 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, 6136 sayılı Kanun'a aykırılık
+HÜKÜMLER : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece bozma üzerine verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü :
+Sanık hakkında, Havran Asliye Ceza Mahkemesinin 12.03.2009 tarih ve 2009/4 Esas- 2009/61 Karar sayılı ilk kararı ile 5237 sayılı TCK'nin 86/1, 86/3-e ve 62 maddeleri gereğince verilen "7 ay 15 gün hapis" cezası ile 6136 sayılı Kanun'un 13/1. maddesine aykırılık suçundan verilen "10 ay hapis" cezasının TCK'nin 51. maddesi uyarınca ertelendiği, hükümlerin sanık müdafii tarafından temyiz edilmesi üzerine Yargıtay 8. Ceza Dairesinin 04.06.2012 tarih ve 2010/15795 Esas- 2012/19010 sayılı kararı ile sanık hakkında yasal ve yerinde olmayan gerekçe ile 5271 sayılı CMK'nin 231. maddesinin uygulanmaması nedeni ile bozulduğu, bozma sonrası yapılan yargılama sonucunda sanık hakkında TCK'nin 86/1, 86/3-e ve 62 maddeleri gereği "7 ay 15 gün hapis" ve 6136 sayılı Kanun'un 13/1. maddesine aykırılık suçundan "10 ay hapis" cezası ile cezalandırılmasına ilişkin hükümlerin açıklanmasının geri bırakılmasına dair karar verildiği, sanığın denetim süresi içinde kasıtlı bir suç işlemesi nedeniyle mahkemece açıklanması geri bırakılan hükümlerin CMK'nin 231/11. maddesi gereğince aynen açıklanmasına karar verilmiş ise de; Ceza Genel Kurulunun 09.02.2016 tarih, 2014/71 esas-2016/42 karar sayılı kararı gereğince sanığın 1412 sayılı CMUK'un 326/son maddesi gereğince kazanılmış hakkı nedeniyle hapis cezalarının ertelenmesine karar verilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükümlerin bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 30.06.2020 gününde oy birliğiyle karar verildi.
