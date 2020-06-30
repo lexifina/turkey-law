@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2020/3554 E. , 2020/8219 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1)Güncel adli sicil kaydına göre tekerrüre esas başkaca mahkumiyeti bulunmayan sanığın tekerrüre esas alınan Bor Asliye Ceza Mahkemesinin 24.02.2015 tarih, 2013/209 Esas - 2015/228 Karar sayılı ilamının 4733 sayılı Kanunu'nun 8/4. maddesi kapsamında kaldığı, ancak suç tarihinden sonra 11.04.2013 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6455 sayılı Kanun ile 4733 sayılı Kanun'un 8/4. maddesinin yürürlükten kaldırılarak atılı suça ilişkin düzenlemenin 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun 3/18. maddesi kapsamı içine alındığı ve halen yürürlükte bulunan 6545 sayılı Kanunla değişik 3/18. maddesi ile de aynı düzenlemenin korunduğu cihetle, 5237 sayılı TCK'nin 7. maddesi ve 15.04.2020 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanun'un 63. ile 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na eklenen geçici 12. maddesindeki ''(1) Haklarında hüküm verilmiş olup da dosyası infaz aşamasında olanlar, bu maddenin yürürlüğe girdiği tarihten itibaren doksan gün içinde suç konusu eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hazinesine ödedikleri takdirde Kanun'un 5 inci maddesinin ikinci fıkrasının (b) bendinde bu maddeyi ihdas eden Kanunla yapılan düzenlemeden faydalanabilir.'' düzenlemesi gereğince, öncelikle uyarlama yargılaması yapılıp yapılmadığı mahkemesinden sorulmak suretiyle tespit edilerek, sonucuna göre tekerrür hükümlerinin uygulanıp uygulanmayacağı hususunun değerlendirilmesi gerektiğinin gözetilmemesi,
+2)Gerekçeli karar başlığında şikayetinden vazgeçen ...'ın sıfatının mağdur yerine katılan olarak gösterilmesi,
+3)Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 30.06.2020 gününde oy birliğiyle karar verildi.
