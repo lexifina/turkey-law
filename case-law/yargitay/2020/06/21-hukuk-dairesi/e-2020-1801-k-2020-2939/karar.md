@@ -1,0 +1,9 @@
+21. Hukuk Dairesi 2020/1801 E. , 2020/2939 K.
+
+"İçtihat Metni"MAHKEMESİ: ... Bölge Adliye Mahkemesi 15. Hukuk Dairesi
+TÜRK MİLLETİ ADINA
+
+Davacılar, murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.İlk Derece Mahkemesince davanın kısmen karar verilmesi üzerine davacılar ile davalılardan ... Genel Müdürlüğü vekillerince istinaf kanun yoluna başvurulmuştur. Bölge Adliye Mahkemesince, davacılar vekilinin istinaf başvurusunun esastan reddine, davalılardan ... Genel Müdürlüğü vekilinin istinaf başvurusunun kabulüne, ilk derece Mahkemesi kararının kaldırılmasına, davanın kısmen kabulüne karar verilmiştir.
+Bölge Adliye Mahkemesi kararının, davacılar vekilince temyiz edilmesi üzerine Dairemizin 19/11/2019 tarih ve 2019/6319 Esas, 2019/7426 Karar sayılı ilamıyla bozulmakla, Bölge Adliye Mahkemesince bozmaya uyarak yapılan yargılama sonucunda davacılar vekilinin istinaf başvurusunun esastan reddine, davalılardan ... Genel Müdürlüğü vekilinin istinaf başvurusunun harç yönünden kabulüne, ilk derece Mahkemesi kararının kaldırılmasına, davanın kısmen kabulüne karar verilmiştir.Bölge Adliye Mahkemesi kararının, davalılardan ... Genel Müdürlüğü vekilince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+K A R A R
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsiz bulunmamasına göre, davalılardan ... Genel Müdürlüğü vekilinin yerinde görülmeyen bütün itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, dosyanın ilk derece Mahkemesine gönderilmesine, aşağıda yazılı temyiz harcının temyiz edene yükletilmesine, 30/06/2020 gününde oybirliğiyle karar verildi.
