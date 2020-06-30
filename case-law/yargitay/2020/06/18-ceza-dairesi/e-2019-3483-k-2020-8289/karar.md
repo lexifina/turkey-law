@@ -1,0 +1,14 @@
+18. Ceza Dairesi 2019/3483 E. , 2020/8289 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İmar kirliliğine neden olma
+HÜKÜMLER : Beraat
+
+KARAR
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir. Ancak,
+1- Yargıtay Ceza Genel Kurulu'nun 25/03/2014 tarih ve 2013/12-74-2014/140 E-K sayılı ilamı ile istikrarlı diğer kararlarında da vurgulandığı üzere; ceza yargılamasında sanığın sorgusu yapılmadan hüküm kurulabileceğine ilişkin kuralın, fiilin suç oluşturmaması veya yeni bir yasal düzenleme ile suç olmaktan çıkarılması gibi herhangi bir araştırmayı gerektirmeyen bir durumun varlığı halinde, başka bir deyişle derhal beraat kararı verilmesi ile sınırlı olarak uygulanabileceği, delillerin takdir ve tayini gereken durumlarda ise savunma alınmadan hüküm kurulamayacağı gözetilmeden sanık ...'in savunması alınmadan 5271 sayılı CMK'nın 193/2. maddesine yanlış anlam verilerek yazılı şekilde hüküm kurulması,
+2- Sanıkların, atılı suçu işledikleri sabit olmadığı gerekçesiyle beraat kararı verildiği, suça konu eylemleri yapan ya da yapanlar araştırılıp haklarında suç duyurusunda bulunulması, suç duyurusu üzerine eğer dava açılırsa, her iki dava dosyasının birleştirilmesi, dava açılmaması durumunda ise tespit edilen şahıs ya da şahısların ve sitede oturanların tanık olarak dinlenilmesi, dosya kapsamındaki bilgi ve belgelerin dosyaya eklenmesi, ayrıca yapı tatil zaptında belirtilen imalatların bina vasfında bir alan artışı sağlayıp sağlamadığı, binanın taşıyıcı sistemini etkileyip etkilemediği hususu ile imalatların yapım tarihinin tespiti açısından hava fotoğrafları da temin edilip, imalatdaki eskime, yıpranma, kabarma, dökülme ve korozyon durumları gibi yıpranma oranını da içeren teknik verilere göre bilirkişiden ek rapor alınması, sonucuna göre sanıkların hukuki durumlarının belirlenmesi gerektiği gözetilmeden eksik incelemeyle beraat kararları verilmesi,
+3- İkinci bozma sebebi yönünden yapılacak değerlendirme sonucunda imar kirliliğine neden olunduğunun anlaşılması halinde, hükümden sonra 18/05/2018 tarihinde 30425 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7143 sayılı Kanun'un 16. maddesi ile 3194 sayılı İmar Kanunu’na eklenen geçici 16. maddesi uyarınca sanıkların hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş ve katılan Eyüp Belediye Başkanlığı vekilinin temyiz nedenleri yerinde görülmekle, tebliğnameye aykırı olarak HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 30/06/2020 tarihinde oy birliğiyle karar verildi.
