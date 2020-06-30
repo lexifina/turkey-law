@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2020/1330 E. , 2020/6618 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Düşme
+
+Yerel mahkemece sanık hakkında hırsızlık suçundan verilen hüküm temyiz edilmekle, başvuruların süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Kumru Asliye Ceza Mahkemesinin 2013/53 Esas ve 2014/165 Karar sayılı kararının Yargıtay 17. Ceza Dairesinin 2017/1853 Esas ve 2019/161 Karar sayılı ilamı ile bozulması üzerine uzlaştırma işlemlerinin yapılması amacıyla dosyanın Kumru Cumhuriyet Başsavcılığı Uzlaşma Bürosuna gönderildiği, uzlaşma görüşmelerinin yapılamaması sebebiyle uzlaşmanın sağlanamadığına dair uzlaştırmacı tarafından rapor tanzim edildiği, tarafların 06/11/2019 tarihli hazır bulundukları celsede aralarında anlaşarak uzlaştıklarını beyan etmeleri üzerine mahkemece CMK'nın 254/1 ve 223/8. maddeleri uyarınca düşme kararı verildiği, Ceza Muhakemesinde Uzlaşma Yönetmeliğinin 26. maddesinde ''Kovuşturma evresinde uzlaştırmanın uygulanabileceği hâllerde, yapılan uzlaşma teklifinin reddedilmesine rağmen hüküm verilinceye kadar sanık ile mağdur, katılan veya suçtan zarar görenin aralarında uzlaşmaları halinde; taraflarca niteliğine uygun düştüğü ölçüde Ek-3’te yer alan Uzlaştırma Raporu Örneğine uygun bir uzlaşma belgesi düzenlenir ve mahkemeye sunulursa, hâkim bu belgeyi 25 inci maddenin dördüncü ve beşinci fıkralarında belirtilen kıstaslara göre inceler ve değerlendirir.'' şeklindeki hükme uygun uzlaşma belgesi düzenlenmeksizin ve incelenmeksizin tarafların arasında uzlaşmanın sağlandığına dair beyanları ile yetinilerek düşme kararı verilmesi,
+Bozmayı gerektirmiş, o yer ve üst Cumhuriyet Savcılarının temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 30.06.2020 gününde oy birliğiyle karar verildi.
