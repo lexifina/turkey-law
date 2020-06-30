@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2020/2619 E. , 2020/8220 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Mağdurun aşamalarda şikayetçi olmadığı halde sevgilisi olan sanığın alkol aldıktan sonra kendisini darp ettiğine ilişkin beyanı, Niğde Devlet Hastanesinin 19.05.2015 tarihli adli tıp uzmanından verilen ''Kişi hakkında düzenlenmiş tıbbi belgelerin incelenmesinde; 1-Niğde Devlet Hastanesi Acil Servisinin 12.09.2015 tarih ve 109101 sayılı raporunda; burunda şişlik ve morluk, sağ omzunda sıyrıklar, sağ ayak üstünde morluk görüldüğü kayıtlıdır. 2-Niğde Devlet Hastanesi Adli Tıp Polikliniğinde kişinin 15.09.2015 tarih ve 1813-15 protokol no ile yapılan muayenesinde; sol omuz arkasında 3 cm'lik ekimoz, burun sırtında 2 cm'lik ekimoz saptandığı, 3-Kişi hakkında düzenlenmiş olay tarihli 9 adet radyogramın incelenmesinde; burun kemiğinde parçalı kırık ve 11. kot lateralde ayrıksız kırık saptandığı cihetle; Sonuç: Kişinin 12.09.2015 tarihinde meydana gelen etkili eylem yaralanmasının; Kafa kemiklerinde kırık, kafa içi patolojik değişim, iç organ, büyük damar ve sinir yaralanması meydana getirmediğine göre; 1.Kişinin yaşamını tehlikeye sokan bir durum olmadığı 2.Basit bir tıbbi müdahale ile iyileşebilecek nitelikte hafif olmadığı 3.Burun kemiğinde parçalı kırık ve 11. Kot lateralde ayrıksız kırıkların skorlama yapıldığında kişinin yaşam fonksiyonlarını 3(üç)orta derecede etkileyeceği kanaatini bildirir rapordur.'' şeklindeki yaralanmayı ortaya koyan adli raporu ile tüm dosya içeriğine göre, sanığın mağduru yaraladığı sabit olduğu halde yasal ve yerinde olmayan gerekçeyle atılı suçtan mahkumiyeti yerine beraatine karar verilmesi,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 30.06.2020 gününde oy birliğiyle karar verildi.
