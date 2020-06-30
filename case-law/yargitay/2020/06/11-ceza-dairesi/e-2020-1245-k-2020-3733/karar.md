@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2020/1245 E. , 2020/3733 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1- Ayrıntısı Yargıtay Ceza Genel Kurulunun 30.03.1992 gün ve 80/98 sayılı kararında da belirtildiği üzere, belgede sahtecilik suçlarında önceden verilen rıza üzerine borçlu yerine onun imzasının atılmasında zarar verme bilinç ve iradesi ile hareket edilmediğinden suç kastından söz edilemeyeceği, rızanın açık veya zımni olabileceği cihetle; sanığın tüm aşamalarda yanında çalışan diğer sanık ...’nın şahsi çeklerini kullandıklarını, katılanın da bunu bildiğini, diğer çekleri ödediklerini ancak işleri bozulduktan sonra suça konu çeki ödeyemediklerini, sahtecilik kastının bulunmadığını beyan etmesi ve katılanın da sanık ...’nın Akasya Gıda şirketinin çalışanı olduğunu bilmesi karşısında gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından; sanık ... tarafından, diğer sanık ... adına daha önce imzalanıp ödenen çek veya senetler olup olmadığı ilgili bankadan araştırılıp, çeklerdeki keşideci imzaları ile suça konu çek üzerindeki imzanın aynı kişinin eli ürünü olup olmadığı hususu belirlenerek, gerektiğinde çek/çeklerin verildiği kişiler de tanık olarak dinlenip sonucuna göre sanıkların hukuki durumunun takdir ve tayini yerine eksik incelemeyle hüküm kurulması,
+2- Kabule göre de; 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar müdafiinin temyiz talepleri bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 30.06.2020 tarihinde oy birliği ile karar verildi.
