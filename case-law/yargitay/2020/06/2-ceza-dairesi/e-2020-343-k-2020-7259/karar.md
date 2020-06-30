@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2020/343 E. , 2020/7259 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+20/07/2017 tarihli ve 7035 sayılı Kanun'un 21. maddesiyle yapılan değişiklik uyarınca 5271 sayılı CMK’nın 291/1. maddesinde yedi gün olarak belirtilen temyiz süresinin on beş gün olarak değiştirildiği, ancak Bölge Adliye Mahkemelerinin faaliyete geçtiği 20/07/2016 tarihinden önce verilen ve Yargıtay'dan geçen dosyalar hakkında 5320 sayılı Kanun'un 8. maddesi uyarınca hüküm kesinleşinceye kadar 1412 sayılı CMUK'nun 305-326. maddeleri uygulanmakta olduğundan, daha önce Yargıtay incelemesinden geçmiş dosyada temyiz süresine ilişkin bir değişiklik yapılmadığı dikkate alındığında; 12/09/2019 tarihli kararda temyiz süresinin tefhim tarihinden itibaren 15 gün olduğu belirtilerek yanıltmaya neden olunduğunun anlaşılması karşısında; yüzüne karşı verilen kararı 23.09.2019 tarihli temyiz dilekçesi ile temyiz eden sanığın temyiz isteminin süresinde olduğu kabul edilerek yapılan incelemede;
+Dairemizin 2018/4041 esas, 2019/9783 karar, 28.05.2019 tarihli kararında, hükmü temyiz etmeyen sanıklar Yaşar Özaydın ve Seyrani Eyisatır’a bozma ilamının sirayetine karar verildiği halde, bu hususla ilgili bir karar verilmediği anlaşılmakla, mahkemesince zamanaşımı içerisinde bir karar alınması mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanık hakkında daha önce kurulan 09.06.2015 tarihli hükmün, sanık tarafından temyizi üzerine dairemizce bozulduğu, bu haliyle kazanılmış hak teşkil eden 09.06.2015 tarihli hükümde sanık hakkında TCK'nın 58. maddesi uygulanmadığı halde, sanık hakkında yeniden hüküm kurulurken CMUK'nın 326/son maddesindeki kazanılmış hak gözetilmeden; tekerrür hükümlerinin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 1412 sayılı CMUK’nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkralarından 5237 sayılı TCK'nın 58. maddesinin uygulanmasına ilişkin bölümlerin çıkarılmasına karar verilmek suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 30/06/2020 gününde oybirliğiyle karar verildi.
