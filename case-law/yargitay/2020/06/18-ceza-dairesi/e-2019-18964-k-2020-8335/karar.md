@@ -1,0 +1,16 @@
+18. Ceza Dairesi 2019/18964 E. , 2020/8335 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakaret
+HÜKÜM : Mahkumiyet
+
+KARAR
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede; başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1- CMK'nın 170. maddesinin 3, 4 ve 6. fıkraları uyarınca, iddianamede mağdur veya suçtan zarar görenlerin kimliği, yüklenen suç ve uygulanması gereken kanun maddeleri mevcut delillerle ilişkilendirilerek yüklenen suçu oluşturan olaylar gösterilmeli, aynı Kanunun 225. maddesine göre de, hüküm ancak iddianamede unsurları gösterilen suça ilişkin fiil ve faili hakkında verilmelidir. Ayrıntıları Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 21/02/2012 gün 4/570-51 sayılı kararında açıklandığı üzere, soruşturma evresinde elde ettiği kanıtlardan ulaştığı sonuca göre iddianameyi hazırlamakla görevli iddia makamı, CMK'nın 225/1. maddesi uyarınca kovuşturma aşamasının sınırlarını belirlemektedir. Bu bakımdan iddianamede yüklenen suçun unsurlarını oluşturan fiil/fiillerin nelerden ibaret olduğunun hiçbir duraksamaya yer bırakmayacak biçimde açıklanması zorunludur. Böylelikle sanık, iddianameden üzerine atılı suçun ne olduğunu hiçbir kuşkuya yer vermeyecek şekilde anlamalı, buna göre savunmasını yapabilmeli ve kanıtlarını sunabilmelidir. İddianame, sanığa isnat edilen ve suç sayılan maddi fiilleri açıkça göstermeli, hukuki nitelendirmesi yapılan fiilin kanunda karşılığı olan suç ve cezası hakkında bilgi içermelidir. İsnat edilen suçun dayanağı olan maddi olaylar hakkında savunmasını yapabilecek şekilde sanığın bilgilendirilmemesi, Avrupa İnsan Hakları Sözleşmesinin adil yargılanma hakkına ilişkin 6/3-a maddesinin ihlaline de yol açacaktır. Bu sebeple, bir olayın açıklanması sırasında başka bir olaydan söz edilmesi o olay hakkında dava açıldığını göstermeyecek, dava konusu yapılacak eylemin iddianamede bağımsız olarak anlatılması ve sevk maddesinin belirtilmesi gerekecektir.
+Bu açıklamalar ışığında, iddianame içeriğine göre sanık hakkında ...’ya yönelik TCK’nın 125/1. maddesinde düzenlenen hakaret suçundan dava açıldığı, jandarma görevlilerine hakaret eyleminin iddianamede anlatılmadığı, TCK’nın 125/3-a maddesinde düzenlenen kamu görevlisine hakaret suçundan CMK'nın 170. maddesine uygun olarak açılmış bir davanın bulunmadığı gözetilmeden, dava konusu edilmeyen kamu görevlisine hakaret suçundan hüküm kurularak, 5271 sayılı CMK'nın 225. maddesine aykırı davranılması,
+2- Kabule göre de; sanığın jandarma görevlilerine hakaret ettiğinin kabul edilmesi karşısında, hakaret içeren sözlerin nelerden ibaret olduğu açıklanıp tartışıldıktan sonra sanığın hukuki durumunun değerlendirilmesi gerekirken, yetersiz gerekçe ile hüküm kurulması,
+Kanuna aykırı ve sanık ...’nin temyiz nedenleri yerinde görüldüğünden, tebliğnameye uygun olarak, HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 30/06/2020 tarihinde oy birliğiyle karar verildi.
