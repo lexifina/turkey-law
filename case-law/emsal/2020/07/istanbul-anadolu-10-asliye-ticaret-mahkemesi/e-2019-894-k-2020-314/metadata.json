@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 10. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 10. Asliye Ticaret Mahkemesi",
+  "esas_no": "2019/894",
+  "karar_no": "2020/314",
+  "decision_date": "2020-07-01",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=582279100",
+  "source_id": "582279100",
+  "source_sha256": "984a8516881c565398991fab35d83ddab7bdb4643001a13c4b6f0f3b9bb15fec",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:582279100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
