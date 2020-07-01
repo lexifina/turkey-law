@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2019/443 E. , 2020/3353 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 3. Fikri ve Sınaî Haklar Hukuk Mahkemesi'nce verilen 06/06/2016 gün ve 2015/190 - 2016/118 sayılı kararı onayan Daire'nin 11/10/2018 gün ve 2017/557 - 2018/6257 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin "CEP" ibareli tanınmış markaların sahibi olduğunu, davalının, bu markalar ile karıştırma ihtimali bulunacak derecede benzer nitelikteki “CEP YAKIT” ibaresini marka olarak tescil ettirmek üzere davalı TPMK’ne başvuruda bulunduğunu, 2013/75689 kod numarasını alan başvurunun, Resmi Marka Bülteninde ilanı üzerine müvekkili tarafından Markalar Dairesi Başkanlığına itirazda bulunulduğunu, ancak itiraz yerinde görülmeyerek reddedildiğini, bu kararın yeniden incelenmesi talebinin de nihai olarak YİDK tarafından reddedildiğini, kurum kararının yerinde olmadığını, markalar arasındaki benzerlik sebebiyle iltibasın kaçınılmaz olduğunu ileri sürerek, TPMK YİDK’nın 2015-M-728 sayılı kararının iptalini, davalıya ait markanın hükümsüzlüğü ile sicilden terkinini istemiştir.
+Davalılar davanın reddini savunmuşlardır.
+Mahkemece iddia, savunma ve tüm dosya kapsamına göre davanın feragat nedeniyle reddine dair verilen karar davacı vekilinin temyizi üzerine Dairemizce onanmıştır.
+Davacı vekili, bu kez karar düzeltme talebinde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 38,50 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 477,45 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine'ye gelir kaydedilmesine, 01/07/2020 tarihinde oybirliğiyle karar verildi.
