@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2016/17237 E. , 2020/4345 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İstihkak
+
+KARAR
+Dairemizin 18.11.2019 tarihli yazısı ile, incelenmesi gerekli bulunduğundan; davacı üçüncü kişi ... tarafından yapılan istihkak iddiası ile ilgili takibin devamı veya taliki hakkında karar verilip verilmediği, verildi ise karar örneği ile birlikte kararın üçüncü kişiye tebliğ edilip edilmediği araştırılarak, tebliğ edilmiş ise tebligat parçasının okunaklı ve onaylı bir suretinin, bulunduğu yerlerden temin edilip gönderilmesi istenilmiş ise de, yazımıza bugüne kadar cevap verilmediği ve Dairemiz yazı gereğinin yerine getirilmediği anlaşılmakla,
+Davacı 3. kişi 26.10.2015 havale tarihli dava dilekçesinde, Çarşamba 2. İcra Hukuk Mahkemesinin 2015/79 Esas sayılı dosyasında takibin devamı ile taraflarına istihkak davası açmak üzere süre verildiğini belirttiğinden, söz konusu dosyada davacı üçüncü kişi ... tarafından yapılan istihkak iddiası ile ilgili takibin devamı veya taliki hakkında karar verilip verilmediği tespit edilerek, verildi ise söz konusu dosyanın aslının tüm belgeleri ile noksansız olarak temin edilip eklenmesi ve ilaveten kararın üçüncü kişiye tebliğ edilip edilmediği araştırılarak, tebliğ edilmiş ise tebligat parçasının okunaklı ve onaylı bir suretinin dosya arasında olup olmadığı da kontrol edilip bulunduğu yerlerden temin edilerek eklenmesinden ve yeni bir yazışmaya neden olunmaması için belirtilen eksikliklerin mahkeme hakiminin denetiminden geçtikten sonra temyiz incelemesi yapılmak üzere dosyanın Dairemize gönderilmesi için Yerel Mahkemeye GERİ ÇEVRİLMESİNE, 01.07.2020 tarihinde oy birliğiyle karar verildi.
