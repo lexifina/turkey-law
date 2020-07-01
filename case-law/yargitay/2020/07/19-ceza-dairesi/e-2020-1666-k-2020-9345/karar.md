@@ -1,0 +1,14 @@
+19. Ceza Dairesi 2020/1666 E. , 2020/9345 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5809 Sayılı Kanuna Aykırılık
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, katılan sıfatını alabilecek surette suçtan zarar görmüş bulunan, CMK'nın 260/1. maddesi uyarınca hükmü temyize hakkı bulunduğu belirlenen ve katılma talebinde bulunan suçtan zarar gören Bilgi Teknoloji ve İletişim Kurumu’nun temyiz dilekçesinin kapsamı da gözetilerek CMK'nın 237/2. maddesi uyarınca davaya katılmasına karar karar verilerek gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanığın, 5809 sayılı Kanun'un 56/4. maddesi kapsamında "...işletmeci veya adına iş yapan temsilcisi..." sıfatıyla, yine aynı maddede geçen "...Abonelik tesisi veya işlemi yapma, gerçeğe aykırı evrak düzenleme, değişiklik yapma ve bu evrakları kullanma..." seçimlik fiillerini işlediğinin ve sahte abonelik tesisi gerçekleştirdiğinin iddia edildiği kamu davasında, suçun sübutu bakımından, sanığın adı geçen sözleşmeyi mutlaka kendi el yazısıyla düzenleyip imzalaması şartı aranmadığı, adı geçen evrakta, değişiklik yapmak veya gerçek dışı hazırlanan evrakı kullanmak fiillerinden her hangi birini gerçekleştirmesi, abonelik sözleşmesi hazırlamak dışında herhangi bir abonelik tesisi veya işlemi yapması veya yaptırması halinde de suçun maddi unsurlarının oluştuğu kabul edilebilecektir.
+Yapılan açıklamalar ışığında; her ne kadar suça abonelik sözleşmesi ve ekindeki numara taşıma talep formu üzerinde sanığın yetkilisi olduğunu kabul ettiği Mobilcell İletişim’e ait kaşe bulunmuyor ise de, sanığın sözleşme üzerinde bulunan bayii kodunun kendisine ait olduğunu, iş yerinde çalışan personeli tarafından seyyar stantlarda satış yapıldığını ve numara taşıma işleminin kendisi tarafından yapılmış olduğunu beyan etmesi ve Turkcell İletişim A.Ş.’nin dosya arasında bulunan yazı cevabı karşısında, mahkumiyetine karar verilmesi gerekirken yazılı şekilde beraatine karar verilmesi,
+Kabule göre ise;
+Gerekçeli karar başlığında suç tarihinin suça konu abonelik sözleşmesinin düzenlendiği 17/03/2011 olması gerektiği gözetilmeyerek 17/11/2011 şeklinde hatalı yazılması suretiyle CMK’nin 232/2. maddesine aykırı davranılması,
+Kanuna aykırı ve katılan kurum vekili ile O Yer Cumhuriyet savcısının temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye uygun olarak, HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 01/07/2020 tarihinde oy birliği ile karar verildi.
