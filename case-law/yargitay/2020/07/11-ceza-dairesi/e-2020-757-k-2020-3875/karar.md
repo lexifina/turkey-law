@@ -1,0 +1,17 @@
+11. Ceza Dairesi 2020/757 E. , 2020/3875 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Beraat
+
+I-2006 ve 2007 takvim yıllarında sahte fatura düzenleme suçundan kurulan beraat hükümlerine yönelik katılan vekilinin temyiz talebinin incelenmesinde;
+Bozma kararına uyularak yapılan yargılamada, sanığa yüklenen “2006 takvim yılında sahte fatura düzenleme” suçunun Kanun'daki cezasının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden hüküm tarihine kadar gerçekleştiği gözetilmeden, davanın düşmesi yerine beraat hükmü kurulmasının yasaya aykırı olduğu, sanığa yüklenen “2007 takvim yılında sahte fatura düzenleme” suçunun Kanun'daki cezasının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun'un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında 2006 ve 2007 takvim yıllarında sahte fatura düzenleme suçundan açılan kamu davalarının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi gereğince DÜŞMESİNE,
+II-2008, 2009 ve 2010 takvim yıllarında sahte fatura düzenleme suçundan kurulan beraat hükümlerine yönelik katılan vekilinin temyiz talebinin incelenmesine gelince;
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu'nun 08.11.2018 tarihli 2018/427 Esas ve 2018/517 Karar sayılı ilamı ile sahte fatura düzenleme ve kullanma suçlarında suça konu faturaların, 213 sayılı VUK'nin 230. maddesine göre yalnızca unsurlarının tespiti amacıyla incelenmesinde zorunluluk bulunmadığının ve sanığın savunmasında, suça konu faturaların gerçek bir ticari ilişkiye dayandığını beyan ettiğinin anlaşılması karşısında;
+Maddi gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından;
+1-Faturaları kullanan mükellefler hakkında tanzim edilen vergi inceleme raporlarının ilgili vergi dairesinden getirtilmesi,
+2-Aynı mükellefler hakkında ilgili takvim yılında "sahte fatura kullanma" suçundan dava açılıp açılmadığının araştırılması; dava açılmış ise dosyaların getirtilerek incelenmesi ve ilgili belgelerin onaylı örneklerinin dosyaya alınması,
+3-Faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi için; mal ve para akışını gösteren sevk ve taşıma irsaliyelerinin, teslim ve tesellüm belgelerinin, bedelinin ödendiğine ilişkin ticari teamüle uygun ve kanıtlama yeterliliği olan banka hesaplarının ve kasa mevcuduyla uyumlu geçerli belgelerin ve satıcının kasasına ya da banka hesabına girip girmediğinin tespiti ile faturaları kullanan mükelleflerin yeterli üretimi, mal girişi ya da stoğu olup olmadığı da araştırılıp karşılaştırmalı bilirkişi incelemesi yaptırılması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA,
+01.07.2020 tarihinde oy birliği ile karar verildi.
