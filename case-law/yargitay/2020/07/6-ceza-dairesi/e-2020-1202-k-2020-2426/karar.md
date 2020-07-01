@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2020/1202 E. , 2020/2426 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm sanık ... savunmanı tarafından duruşmalı olarak temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre tayin edilen günde yapılan duruşma sonunda dosya okunarak gereği görüşülüp düşünüldü;
+
+Ankara 1. Ağır Ceza Mahkemesinin 20.11.2019 günlü ve 2019/238 Esas, 2019/514 Karar sayılı ilâmı ile yağma suçundan verilen mahkûmiyet hükmüne karşı, sanık ... savunmanının CMK 272 ve müteakip maddeleri uyarınca istinaf kanun yoluna başvurması üzerine; Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 16/01/2020 gün ve 2020/52 Esas, 2020/57 Karar sayılı "Esastan ret" kararı, sanık ... savunmanı tarafından temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre tayin edilen günde yapılan duruşma sonunda; sanık ... savunmanınca temyiz dilekçesinde ve duruşmada hukuka aykırı olduğu ileri sürülen hususlar ile re'sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenerek gereği görüşülüp düşünüldü;
+15.04.2020 gün ve 13100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile 5237 sayılı TCK’nin 53. maddesinde yapılan değişikliğin, infaz aşamasında gözetilmesi olanaklı görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hâkimler Kurulunun takdirine göre, sanık ... hakkında kurulan hükmün usûl ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin “Esastan reddine” dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... savunmanının temyiz dilekçesinde ve duruşmada ileri sürdüğü tüm itiraz ile savunmaları yerinde görülmemiş olduğundan CMK'nin 302/1. Maddesi gereğince reddiyle, sanık ...
+yönünden duruşmalı incelemesi yapılan, usûl ve kanuna uygun bulunan Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesinin 2020/52 Esas ve 2020/57 Karar sayılı "Esastan ret" hükmünün istem gibi ONANMASINA, CMK'nin 7165 sayılı Kanun ile değişik 304. maddesi gereğince dosyanın Ankara 1. Ağır Ceza Mahkemesine gönderilmesine ilişkin oy birliğiyle alınan karar, 01/07/2020 gününde Yargıtay Cumhuriyet savcısı Doğan Kaya'nın katıldığı oturumda, sanık ... savunmanı Av. ...'un yokluğunda açıkça ve yöntemince okunup anlatıldı.
