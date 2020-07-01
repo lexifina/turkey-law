@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2017/6755 E. , 2020/3798 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Ret
+
+Sanıklara yüklenen 2011 takvim yılında defterlere kaydı gereken hesap ve işlemleri vergi matrahını azaltacak şekilde tamamen veya kısmen başka defter, belge veya diğer kayıt ortamlarına kaydetmek suçunun Kanun'daki cezasının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e maddesinde öngörülen 8 yıllık asli dava zamanaşımının, kesici son işlem olan sanıkların sorgusunun yapıldığı 14.03.2012 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun'un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davasının gerçekleşen asli dava zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8. maddesi gereğince DÜŞMESİNE, 01.07.2020 tarihinde oy birliğiyle karar verildi.
