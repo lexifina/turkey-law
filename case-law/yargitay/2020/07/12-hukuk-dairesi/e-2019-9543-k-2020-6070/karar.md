@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2019/9543 E. , 2020/6070 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davalı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alanya 1. İcra Hukuk Mahkemesi'nin 17/07/2018 tarih ve 2018/17 E. 2018/357 sayılı kararına karşı davacı tarafından istinaf yoluna başvurulduğu, Alanya Bölge Adliye Mahkemesi 12. Hukuk Dairesi'nin 17/04/2019 tarih ve 2018/2890 E. 2019/1167 K. sayılı istinaf başvurusunun kabulüne, ilk derece mahkemesinin kararının kaldırılmasına ve yeniden esas hakkında verilen kararına karşı davalı tarafından temyiz yoluna başvurulduktan sonra, davacının 19/02/2020 tarihli dilekçesi ile davadan feragat ettiği anlaşıldığından, davadan feragat hakkında Bölge Adliye Mahkemesince bir karar verilmek üzere hükmün bozulması gerekmiştir.
+SONUÇ : Davacının davadan feragatı hakkında Bölge Adliye Mahkemesince bir karar verilmek üzere Bölge Adliyesi Mahkemesi kararının, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca (BOZULMASINA), dosyanın Bölge Adliye Mahkemesine gönderilmesine, 01/07/2020 gününde oybirliğiyle karar verildi.
