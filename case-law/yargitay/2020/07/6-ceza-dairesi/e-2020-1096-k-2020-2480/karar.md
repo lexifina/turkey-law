@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2020/1096 E. , 2020/2480 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+Bakırköy 17. Ağır Ceza Mahkemesinin 2018/193 Esas, 2019/447 Karar sayılı ilamı ile nitelikli yağma ve 6136 Sayılı Kanuna muhalefet suçlarından verilen mahkumiyet hükmüne karşı sanık ... ve savunmanı, sanık ... savunmanı ve sanık ... savunmanının CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; İstanbul Bölge Adliye Mahkemesi 6. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 30.12.2019 gün, 2019/3742 Esas, 2019/3505 Karar sayılı "Esastan red" kararına karşı, sanık ... tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü:
+Dosya içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+Sanık hakkında tekerrüre esas alınan hükümlülüğünün denetime olanak verecek şekilde karar yerinde gösterilmeden TCK 58/1-6-7 maddesi ile uygulama yapılması,
+Bozmayı gerektirmiş, sanık ...’ın temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollaması ile 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, 58. maddenin uygulanmasına ilişkin hüküm fıkrasına "Sanığın sabıkasında yer alan ve tekerrüre esas en ağır ilam olan Gaziantep 18. Asliye Ceza Mahkemesinin 19.01.2018 tarihinde kesinleşen 2013/258 Esas-2017/838 Karar sayılı 3 yıl 4 ay hapis cezasına ilişkin kararın mükerrirliğe esas alınmasına" cümlesinin eklenmesi suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, CMK'nin 7165 Sayılı Kanun ile değişik 304. maddesi gereğince, dosyanın Bakırköy 17. Ağır Ceza Mahkemesine; kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmesine, 01.07.2020 tarihinde oy birliğiyle karar verildi.
