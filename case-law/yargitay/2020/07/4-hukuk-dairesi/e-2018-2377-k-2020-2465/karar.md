@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2018/2377 E. , 2020/2465 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : ... 9. Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 26/10/2015 gününde verilen dilekçe ile kişilik haklarına saldırı nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 17/05/2017 günlü karara karşı davacı vekilinin istinaf başvurusu üzerine yapılan incelemede; istinaf başvurusunun kabulü ile davanın kısmen kabulüne dair verilen 08/01/2018 günlü ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi kararının Yargıtayca incelenmesi davacı vekili ve davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş olmasına, dava şartları, delillerin toplanması ve hukukun uygulanması bakımından da hükmün bozulmasını gerektirir bir neden bulunmamasına göre tarafların yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK’nun 370/1. maddesi gereğince ONANMASINA, HMK 302/5 ve 373. maddeleri uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesi hukuk dairesine gönderilmesine ve aşağıda yazılı onama harcının 54,40 TL'sinin davacıya, 204,93 TL'sinin de davalıya yükletilmesine, peşin alınan harçların bundan mahsubuna 01/07/2020 gününde kesin olarak oy birliğiyle karar verildi.
