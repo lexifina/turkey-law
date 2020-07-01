@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2016/16175 E. , 2020/2489 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dava konusu taşınmazların tapu kayıtlarının, dosya arasında bulunan evraktan anlaşılacağı üzere, ifraz işlemleri ve kesinleşen imar planı kapsamında imar parsellerinin oluşması sonucunda meydana geldikleri anlaşılmakla, dosyanın denetlenebilmesi için, taşınmazlara ait kök tapu kayıtlarının belirlenmesi suretiyle, kök tapu kayıtlarına ilişkin tesis kadastro tutanaklarının onaylı örnekleri ile; varsa dayanakları olan kayıt ve belgelerin (tapu kaydı, vergi kaydı, Mahkeme ilamı vs.) ve tesis kadastro sonucu oluşan ilk tapu kayıtlarının ve bunların tüm tedavüllerinin (imar, ifraz, satış vs.) birbirini takip edecek şekilde, ilgili yerlerden getirtilerek dosya arasına konulması; yine taşınmazların kök kaydını oluşturan kadastro parsellerinin imar planına tabi tutuldukları görülmekle; taşınmazları kapsamına alan imar planını gösterir pafta ile imar ve parselasyon plan örneklerinin getirtilerek dosya arasına konulması ve bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 01.07.2020 gününde oybirliğiyle karar verildi.
