@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2017/3056 E. , 2020/4189 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 1- Sanık ... hakkında; Beraat, 2- Sanık ... hakkında; 2863 sayılı Kanunun 74/2, 5237 sayılı TCK'nın 50/1-a, 52, 52/4. maddeleri uyarınca mahkumiyet 3- Sanıklar ... ve ... hakkında; 2863 sayılı Kanunun 74/2, 5237 sayılı TCK'nın 53/1, 5271 sayılı CMK'nın 231/5. maddeleri uyarınca hükmün açıklanmasının geri bırakılması
+
+2863 sayılı Kanuna muhalefet suçundan sanık ...’in mahkumiyetine ilişkin hüküm sanık ... tarafından, 2863 sayılı Kanuna aykırılık suçundan sanıklar hakkında tesis edilen karar ve hükümlere ilişkin temyiz isteminin reddine dair ek karar, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yargıtay Kanununun 28. ve Yargıtay İç Yönetmeliği'nin 37. maddeleri gereğince yerel mahkemelerce verilen kararların temyiz yolu ile incelenmesinde Yargıtay Cumhuriyet Başsavcılığınca o konudaki hukuki görüşün açıklandığı bir tebliğname düzenlenmesi gerekmekte olup, dairemizin 19.01.2017 tarih 2016/9459 esas 2017/489 karar sayılı tevdii kararı üzerine, gerekçeli kararın sanık ...’e tebliğinden sonra sanığın 17.03.2017 tarihli dilekçe ile Kayseri 2. Asliye Ceza Mahkemesinin 10/03/2016 tarihli ve 2014/616 Esas 2016/153 Karar sayılı ilamına karşı temyiz isteminde bulunulduğu, ancak, tebliğnamede sanık ...’un temyiz istemi ile ilgili olarak görüş belirtilmediği anlaşıldığından; sanığın temyiz istemi ile ilgili görüş bildirilmek ve düzenlenecek ek tebliğname ile birlikte gönderilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01/07/2020 tarihinde oybirliğiyle karar verildi.
