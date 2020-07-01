@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/14142 E. , 2020/2445 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, ... Köyü çalışma alanında bulunan 138 parsel sayılı 61.200 metrekare yüzölçümündeki taşınmaz, kamu orta malı mera vasfıyla sınırlandırılmıştır. İtirazı kadastro komisyonunca reddedilen davacı ..., kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece verilen önceki tarihli hüküm, Dairemizin, "duruşma günü tayin edilerek hazır bulunacak taraflara bozma ilamı okunup, bozma ilamına uyulup uyulmaması konusunda tarafların beyanları alınmadan ve yargılama sırasında öldüğü anlaşılan ... mirasçıları davaya dahil edilmeden, tensiben karar verilmesinin isabetsizliğine" değinen ilamıyla bozulmuştur. Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazın mera olarak sınırlandırılarak özel siciline yazılmasına karar verilmiş; hüküm, davacı ... mirasçılarından ... ve ... vekili ile mirasçı ... ve davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 54.40 TL temyiz karar harcının temyiz eden ... ve ...'dan alınmasına,
+aşağıda yazılı bakiye temyiz karar harcının temyiz eden ...'ten alınmasına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 01.07.2020 gününde oybirliği ile karar verildi.
