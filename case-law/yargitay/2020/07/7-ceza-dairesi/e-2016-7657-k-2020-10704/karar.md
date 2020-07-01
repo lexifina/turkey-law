@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2016/7657 E. , 2020/10704 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Kanuna muhalefet
+HÜKÜM : Sanık ... hakkında beraat, sanık ... hakkında hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Gümrük İdaresi vekilinin sanık ... hakkında verilen beraat hükmünü ve sanık ...'ın mahkumiyet hükmünü temyizi üzerine yapılan incelemede;
+Sanıklara hakkında isnat edilen eylem için öngörülen cezanın türü ve miktarı açısından 5237 sayılı TCK’nun 66/1-e ve 67/4. maddeleri gereğince eylemin 12 yıllık olağanüstü zamanaşımı süresine tabi bulunduğu, suçun 29.02.2008 tarihinde işlendiği, suç tarihinden itibaren toplam dava zamanaşımının temyiz inceleme gününde tamamlanmış bulunduğu anlaşılmış ve sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, anılan maddeler gereğince sanıklar hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE,
+II) Sanık ... ve Gümrük İdaresinin eşyanın müsaderesine yönelik temyizi üzerine yapılan incelemede ise;
+Sanık ...'ın davaya konu 25 adet play Station 2 ye ait 21 adet alış faturasının ibraz edildiği ve bu hususta S.M. Mali Müşavirin düzenlediği bilirkişi raporunda ve ek raporunda 21 adet eşya için sanığın alış faturalarını defter ve belgelere kanuni sürelerinde kaydedildiği ancak 4 adetinin ise faturasının ibraz edilmediğinin anlaşılması karşısında, düzenleyici firma yetkililerinin beyanlarının alınması, faturanın firma defterlerinde kayıtlı olup olmadığının tespiti ile ithale kadar inilmek suretiyle zincirleme menşei araştırmasının tamamlanması, ilgili gümrük idaresinden gümrük giriş beyannameleri tüm ekleriyle birlikte getirtilip, dava konusu tüm belgeler konusunda uzman bilirkişiye tevdi edilerek cins, miktar, menşei ve sair özellikleri itibariyle ayniyet tespiti yaptırılması ve sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanık ... ve katılan Gümrük İdaresi vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 01.07.2020 tarihinde oy birliğiyle karar verildi.
