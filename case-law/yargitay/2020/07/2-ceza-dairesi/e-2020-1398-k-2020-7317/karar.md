@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2020/1398 E. , 2020/7317 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dosya kapsamından sanığın 15/12/2014 tarihinde, saat 19.00 sıralarında müştekiye ait işyerinden içki çalmaya çalışırken yakalandığı, suç tarihinde kış saati uygulaması da dikkate alınarak UYAP'tan alınan çizelgeye göre güneşin saat 16.42'de battığının, gece vaktinin ise saat 17.42'de başladığının anlaşılması karşısında hüküm kurulurken 5237 sayılı TCK’nın 143. maddesinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni yapılmamış, TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya kapsamına göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığa ait adli sicil kaydında yazılı olan ve tekerrüre esas alınan Bakırköy 28. Asliye Ceza Mahkemesi’nce verilmiş 14/10/2014 karar tarihli, 2014/40 E., 2014/530 K. sayılı mahkumiyetine konu suçun 5237 sayılı TCK'nın 141/1. maddesinde yazılı hırsızlık suçuna ilişkin olduğu ve CMK'nın 253. maddesinde 6763 sayılı Kanun ile yapılan değişiklik sonrası uzlaşma kapsamına alındığı ve bu suçtan uyarlama yargılaması yapılarak 17/04/2017 tarihli ek karar ile sanık hakkında açılan davanın düşürülmesine karar verildiği, bu sebeple bu suçun tekerrüre esas alınamayacağı ve sanığa ait adli sicil kaydında tekerrüre esas alınabilecek başka bir sabıkasının olmaması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin bölümün çıkarılmasına karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 01/07/2020 tarihinde oybirliğiyle karar verildi.
