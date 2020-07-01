@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/13594 E. , 2020/4184 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Yardım veya Bildirim Yükümlülüğünün Yerine Getirilmemesi
+Hüküm : TCK'nın 98/2, 62/1, 53/1-2. maddeleri uyarınca mahkumiyet
+
+Yardım veya bildirim yükümlülüğünün yerine getirilmemesi suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Olay günü, müteveffanın sanığın evinde şüpheli şekilde “akut uyuşturucu intoksikasyonu ve kronik kullanıma bağlı gelişen komplikasyonların ortak etkisi sonucu” gerçekleşen ölüm olayında; sanık ile birlikte uyuşturucu madde kullanan müteveffa ...'un rahatsızlanması üzerine, rahatsızlığın uyuşturucu kullanımından kaynaklandığını zanneden sanığın durumun anlaşılması halinde soruşturmaya maruz kalacağı düşüncesiyle, olaydan iki saat sonra 112 yi aradığı, 112 yetkilileri geldiğinde ise ...'un ölmüş olduğu, sanığın ise alkollü olduğu, ayakta durabildiği ve bilincinin yerinde olduğunun belirtildiği, sanığın birlikte uyuşturucu kullandığı arkadaşı müteveffanın uyuşturucu kullanımı sonucu fenalaşması nedeniyle olaydan iki saat sonra ambulansı araması ve bu arada ölümün gerçekleşmesi nedeniyle mahkemece, sanığın 5237 sayılı TCK'nın 98. maddesinde tanımlanan yardım veya bildirim yükümlülüğünün yerine getirilmemesi suçundan mahkumiyetine karar verildiği anlaşılarak yapılan incelemede;
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan; katılan vekilinin tayin edilen cezaya, sanığın ihmalinin kast derecesinde olduğuna, kararın usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 01/07/2020 tarihinde oybirliğiyle karar verildi.
