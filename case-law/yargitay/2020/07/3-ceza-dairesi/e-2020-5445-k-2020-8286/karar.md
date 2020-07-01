@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2020/5445 E. , 2020/8286 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, 6136 sayılı Kanun'a muhalefet
+HÜKÜMLER : Mahkumiyetler
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanık hakkında mağdurlar ... ve...’yi kasten yaralama ve 6136 sayılı Kanun'a muhalefet suçlarından kurulan hükümler bakımından yapılan incelemede;
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+1)Sanığın mağdur ...’yi kasten yaralamasından kurulan hüküm bakımından iddianamede talep edilmediği halde, sanığa 5271 sayılı CMK'nin 226. maddesi uyarınca ek savunma hakkı verilmeden, 5237 sayılı TCK'nin 87/1-son maddesinin sanık aleyhine uygulanmasına karar verilmesi suretiyle, Avrupa İnsan Hakları Mahkemesinin (Pelissier ve Sassi/Fransa, No:25444/94, P. 67, Sadak ve diğerleri/Türkiye No:29900/96, 29901/96, 29902/96, 29903/96, 17.07.2001) kararlarında belirtildiği üzere Avrupa İnsan Hakları Sözleşmesinin “Adil yargılanma hakkı “ başlıklı 6. maddesine, Türkiye Cumhuriyeti Anayasasının “Hak arama hürriyeti” başlıklı 36. maddesine ve CMK’nin 193. maddesine muhalefet edilerek sanığın savunma hakkının kısıtlanması,
+2) Sanık hakkında mağdurlar ... ve ...’yi kasten yaralama ve 6136 sayılı kanuna muhalefet suçlarından kurulan hükümler bakımından tekerrüre esas alınan Kozluk Asliye Ceza Mahkemesinin 04.07.2013 tarihli 2012/310 Esas - 2013/197 Karar sayılı ilamı ile sanık hakkında 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun 3/5. maddesi gereğince "1 yıl 8 ay hapis 6000 TL adli para cezasına" hükmedilerek ertelendiği anlaşılmakla, 15.04.2020 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanun'un 63. maddesi ile 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na eklenen geçici 12. maddesindeki ''(1) Haklarında hüküm verilmiş olup da dosyası infaz aşamasında olanlar, bu maddenin yürürlüğe girdiği tarihten itibaren doksan gün içinde suç konusu eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hazinesine ödedikleri takdirde Kanun'un 5 inci maddesinin ikinci fıkrasının (b) bendinde bu maddeyi ihdas eden Kanun'la yapılan düzenlemeden faydalanabilir.'' düzenlemesi gereğince, öncelikle uyarlama yargılaması yapılıp yapılmadığı mahkemesinden sorulmak suretiyle tespit edilerek, sonucuna göre tekerrür hükümlerinin uygulanıp uygulanmayacağı hususunun değerlendirilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükümlerin bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 01.07.2020 gününde oy birliğiyle karar verildi.
