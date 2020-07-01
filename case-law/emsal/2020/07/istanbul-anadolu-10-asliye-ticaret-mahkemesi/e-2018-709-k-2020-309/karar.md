@@ -1,0 +1,16 @@
+T.C. İstanbul Anadolu 10. ASLİYE TİCARET MAHKEMESİ
+
+GEREKÇELİ KARAR
+ESAS NO : 2018/709 Esas
+KARAR NO : 2020/309
+
+DAVA : İtirazın İptali (Bankacılık İşlemlerinden Kaynaklanan)
+DAVA TARİHİ : 27/12/2018
+KARAR TARİHİ : 01/07/2020
+
+İş bu davanın --------- tarihinde işlemden kaldırıldığı anlaşılmakla, dosya ele alınıp, tetkik edildi.
+GEREĞİ DÜŞÜNÜLDÜ:
+1-Dosyanın ------ tarihinde işlemden kaldırıldığı, aradan üç aydan fazla zaman geçtiği halde yenilenmediği anlaşıldığından HMK.150/5.madde hükmü gereğince davanın AÇILMAMIŞ SAYILMASINA,
+2-Alınması gerekli 54,40 TL harçtan peşin yatırılan 35,90 TL harcın düşümü ile geri kalan 18,50 TL harcın davacı taraftan tahsili ile hazineye İRAD KAYDINA
+3-Davacı tarafça yapılan yargılama giderlerinin davacının üzerinde BIRAKILMASINA, artan gider avansının karar kesinleştiğinde ve talep halinde davacıya İADESİNE,
+Dair, tarafların yokluğunda gerekçeli kararın tebliğ tarihinden itibaren 2 hafta içerisinde Bölge Adliye Mahkemesine istinaf yolu açık olmak üzere verilen karar açıkça okunup anlatıldı.
