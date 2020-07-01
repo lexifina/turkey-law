@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2018/3339 E. , 2020/2414 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun düzeltilerek esastan reddine
+
+Söke 2. Ağır Ceza Mahkemesinin 2016/128 Esas, 2016/187 Karar sayılı ilamı ile nitelikli yağma suçundan verilen mahkumiyet hükmüne karşı, sanıklar ... ve ... savunmanlarının CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 11.11.2016 gün, 2016/34 Esas. 2016/36 Karar sayılı "Düzelterek esastan red" kararına karşı, sanıklar savunmanları tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanıklar ... ve ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf başvurusunun esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanıklar ... ve ... savunmanlarının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesinin 11.11.2016 gün, 2016/34 Esas. 2016/36 Karar sayılı "Düzelterek İstinaf Başvurusunun Esastan Reddi” hükmünün tebliğnameye uygun olarak ONANMASINA, CMK'nin 7165 Sayılı Kanun ile değişik 304. maddesi gereğince, dosyanın Söke 2. Ağır Ceza Mahkemesine gönderilmesine, 01.07.2020 tarihinde oy birliğiyle karar verildi.
