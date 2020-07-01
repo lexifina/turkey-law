@@ -1,0 +1,10 @@
+(Kapatılan)22. Hukuk Dairesi 2017/40537 E. , 2020/8288 K.
+
+"İçtihat Metni"BÖLGE ADLİYEMAHKEMESİ: ... 9. Hukuk Dairesi
+DAVA TÜRÜ: ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi taraf vekillerince istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davalı vekilinin tüm, davacı vekilinin aşağıda belirtilen bendin kapsamı dışında kalan tüm temyiz itirazlarının reddine,
+2-Taraflar arasındaki uyuşmazlık, işe başlatmama tazminatında faiz başlangıcına ilişkindir.
+Bölge adliye mahkemesi ve yerel mahkemece işe başlatmama tazminatı yönünden dava ve ıslah tarihinden faize hükmedilmesi gerektiği belirtilmiş ise de davacı davalıya gönderdiği 27.02.2015 tarihli ihtarnamesinde işe başlatılmasını, başlatılmadığı takdirde 4 aylık işe başlatılmama tazminatının ödenmesini talep etmiştir. Buna göre söz konusu tazminata davacı işçinin işe başlatılmayacağının açıklandığı tarihten itibaren faiz hükmedilmelidir. Somut uyuşmazlıkta, davacının işe başlatılmama tarihi 02.04.2015 olup bu tarihten itibaren faize hükmedilmesi gerekirken dava ve ıslah tarihinden faize hükmedilmesi hatalı olmuştur. Açıklanan husus bozma sebebi ise de, yeniden yargılama yapılmasına ihtiyaç duyulmadığından, temyiz olunan kararın 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/2. maddesi uyarınca aşağıda belirtilen şekilde düzeltilerek onanması uygun bulunmuştur.SONUÇ:Yukarıda yazılı sebepten, temyiz olunan kararın 3.bendinin hükümden tamamen çıkartılarak yerine “23.598,22 TL işe başlatmama tazminatının 02.04.2015 tarihinden itibaren işleyecek yasal faizi birlikte davalıdan alınarak davacıya verilmesine” rakam ve sözcüklerinin eklenmesine ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA, peşin alınan temyiz karar harcının istek halinde davacıya iadesine, aşağıda yazılı temyiz giderinin temyiz edenlerden davalıya yükletilmesine, 01.07.2020 tarihinde oybirliği ile karar verildi.
