@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2018/4131 E. , 2020/3344 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+DAVA TÜRÜ :TAPU KAYDINDA DÜZELTİM
+
+Taraflar arasında görülen davada;
+Davacı, ... ada ... parsel ve ... ada ... parsel sayılı taşınmazların kayıt malikleri olan kök murisleri ... oğlu ... ile ... oğlu ...'nün Soyadı Kanunu çıkmadan önce 1326 yılında öldükleri için tapu kayıtlarının malik hanesine soyadlarının yazılmadığını ileri sürerek ... oğlu ...'nın "...", ... oğlu ...'nün "..." olarak soyadlarının tapuya yazılmasına karar verilmesini talep etmiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, Soyadı Kanunu yürürlüğe girmeden önce ölenlerin soyadı almalarının ve tapu kaydına soyadı yazılması isteği içeren davalarının dinlenmesinin mümkün olmadığı gerekçesi ile davanın reddine ilişkin verilen karar Dairece; “ talebe konu taşınmazların maliki ile davacının mirasbırakanının aynı kişi olup olmadığının duraksamaya yer bırakmayacak şekilde saptanması, aynı kişi oldukları tespit edildiği takdirde " nüfusa kaydedilmeden ölmüş veya herhangi bir nedenle nüfusta kaydı bulunmayan kişilerin tapu kaydındaki kimlik bilgilerinin düzeltilmesi mümkün değil ise de, idari yoldan tapu kayıtlarında intikal yaptırılamadığından zorunlu olarak dava açılan bu gibi durumlarda, tapu malikinin davacıların murisi ile aynı kişi olduğunun ispatlanması halinde “çoğun içerisinde az da vardır” kuralı gereğince bu yönde bir “tespit kararı” verilmesi gerektiği gözetilerek ve hasıl olacak sonuca göre bir karar verilmesi gerekirken eksik inceleme ile yetinilerek yazılı olduğu üzere karar verilmiş olması doğru değildir.” gerekçesiyle bozulmuş, bozma ilamına uyularak yapılan yargılama sonucunda mahkemece, soy isim eklenmesine ilişkin talebin reddine, dava konusu taşınmazların kayıt malikleri ... oğlu ... ile ... oğlu ...’nün mirasçıları tespit edilebildiğinden ... oğlu ...’nın mirasçısının İbrahim ... olduğunun tespitine, ... oğlu ...'nün mirasçısının ... ... olduğunun tespitine karar verilmiştir.
+Karar, davalı vekili tarafından vekalet ücretine hasren süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...’un raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+-KARAR-
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davalının yerinde bulunmayan temyiz itirazının reddiyle, usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13. maddesinin j. Bendi gereğince davalıdan harç alınmasına yer olmadığına, 01/07/2020 tarihinde oybirliğiyle karar verildi.
