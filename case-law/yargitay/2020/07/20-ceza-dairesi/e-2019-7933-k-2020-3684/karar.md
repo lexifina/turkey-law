@@ -1,0 +1,14 @@
+20. Ceza Dairesi 2019/7933 E. , 2020/3684 K.
+
+"İçtihat Metni"
+Mahkeme : KONYA Bölge Adliye Mahkemesi 3. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Sanığın mahkûmiyetine dair Konya 1. Ağır Ceza Mahkemesi’nin: 19.02.2019 tarih 2018/165 esas ve 2019/86 karar sayılı ilamına yönelik istinaf isteminin esastan reddi
+
+Bölge Adliye Mahkemesi'nce verilen hüküm sanık ve müdafii tarafından temyiz edilmekle, temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Sanık müdafii süresinde duruşma talebinde bulunmuş ise de; dosya kapsamı dikkate alınarak 5271 sayılı CMK'nın 299. maddesinin 1. fıkrası uyarınca sanık hakkındaki inceleme takdiren duruşmasız olarak yapılmıştır.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak sanık müdafiinin temyiz dilekçesinde belirttiği temyiz sebeplerinin CMK 294/2. maddesi kapsamında olduğu ve hükmün hukuki yönüne ilişkin olduğu değerlendirilerek yapılan incelemede;
+1- Gerekçeli kararda temel cezanın belirlenmesi sırasında TCK’nın 188. maddesinin 4. fıkrasının (a) ve (b) bentlerinin birlikte ihlal edilmesi nedeniyle cezanın teşdiden tayin edildiği anlaşılmakla; sanığın yakalandığı yerin Zeliha Seymen İlköğretim Okuluna 140,35 metre mesafe içerisinde olduğunun belirtildiği 17.02.2018 tarihli basit kroki tutanağında yapılan kuş uçuşu ölçüme göre hüküm kurulması karşısında; mahallinde keşif yapılarak suçun işlendiği yerin, kroki tutanağında yer alan Zeliha Seymen İlköğretim Okuluna olan mesafesinin tespitinden sonra TCK'nın 188/4-b maddesinin uygulanıp uygulanmayacağı ve buna bağlı olarak temel cezanın artırım yapılarak belirlenip belirlenemeyeceği tartışılmadan eksik araştırma ve yetersiz rapora dayanılarak yazılı şekilde karar verilmesi,
+2- Sanığın, uyuşturucu maddeyi aldığını söylediği ... isimli şahıs hakkındaki suç duyurusunda bulunulması, akıbeti araştırılıp, anılan şahısın duruşmada tanık sıfatıyla beyanının alınmasından sonra tüm deliller birlikte değerlendirilip sonucuna göre sanık hakkında 5237 sayılı TCK'nın 192/3. maddesi gereğince etkin pişmanlık hükümlerinin uygulanıp uygulanmayacağının tartışılması gerektiği gözetilmeden, etkin pişmanlık yönünden hiç bir değerlendirme yapılmadan yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün BOZULMASINA, tutuklu kalınan süre göz önüne alınarak sanık hakkındaki salıverilme talebinin reddine, 28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Konya 1. Ağır Ceza Mahkemesi'ne, kararın bir örneğinin Konya Bölge Adliye Mahkemesi 3. Ceza Dairesi'ne gönderilmesine, 01.07.2020 tarihinde oybirliğiyle karar verildi.
