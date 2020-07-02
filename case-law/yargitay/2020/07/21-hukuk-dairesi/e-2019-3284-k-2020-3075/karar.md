@@ -1,0 +1,9 @@
+(Kapatılan)21. Hukuk Dairesi 2019/3284 E. , 2020/3075 K.
+
+"İçtihat Metni"MAHKEMESİ:... Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+TÜRK MİLLETİ ADINA
+
+Davacı, ölüm aylığının kesilmesine ilişkin kurum işleminin iptaline, kesilen ölüm aylığının tekrar bağlanmasına, borçlu olmadığının tespitine karar verilmesini istemiştir.İlk Derece Mahkemesince davanın kabulüne karar verilmesi üzerine taraf vekillerince istinaf kanun yoluna başvurulmuştur. Bölge Adliye Mahkemesince, davalı vekilinin istinaf başvurusunun esastan reddine, davacı vekilinin istinaf başvurusunun kabulüne, ilk derece Mahkemesi kararının kaldırılmasına, davanın kabulüne karar verilmiştir.Bölge Adliye Mahkemesi kararının, davalı vekilince temyiz edilmesi üzerine Dairemizin 29/03/2018 tarih ve 2018/1271 Esas 2018/3057 Karar sayılı ilamıyla bozulmakla, Bölge Adliye Mahkemesince bozmaya uyarak yapılan yargılama sonucunda, davacı vekilinin istinaf başvurusunun esastan reddine, davalı vekilinin istinaf başvurusunun kabulüne, ilk derece Mahkemesi kararının kaldırılmasına, davanın reddine karar verilmiştir.
+Bölge Adliye Mahkemesi kararının, davacı vekilince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+K A R A R
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve özellikle Dairemiz bozma kararına uyulmasına karar verildikten, usuli bir hak olan direnme yoluna gidilmeyip usulde yeri olmayacak şekilde Daire kararının eleştirilmesi doğru görülmemişse de, davacı vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle sonucu itibari ile usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davacıya yükletilmesine, 02/07/2020 gününde oy birliği ile karar verildi.
