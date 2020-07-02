@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2019/4427 E. , 2020/3446 K.
+
+"İçtihat Metni"MAHKEMESİ : 2.FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 2.Fikrî ve Sınaî Haklar Hukuk Mahkemesi'nce bozmaya uyularak verilen 28/05/2019 tarih ve 2019/85-2019/226 sayılı kararın Yargıtay'ca incelenmesinin davalı vekili tarafından istenildiği ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin 11.01.2011 tarihinde yaptığı başvuru üzerine koltuk kaplamasında kullanılan kumaş desenini 2011/00125 sayı ile adına tescil ettirdiğini, davalının aynı deseni piyasaya sürmek suretiyle müvekkilinin tasarımına tecavüz ettiğini ileri sürerek endüstriyel tasarıma tecavüzün tespitini, önlenmesini, şimdilik 20.000.- TL maddi, 5.000.- TL manevi tazminatın tahsilini talep etmiş, akabinde 07.10.2016 tarihli ıslah dilekçesiyle maddi tazminat talebini 30.026,25 TL’ye yükseltmiştir.
+Davalı vekili, davaya konu ürünün müvekkilince üretilmeyip Çin'den ithal edildiğini, tasarımının da Çin'de yapıldığını, davacı tasarımının yenilik vasfının bulunmadığını savunarak davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama ve tüm dosya kapsamına göre; davanın kısmen kabulüne, davalı tarafın satışını yaptığını kumaş modellerinin davacının tasarım hakkına tecavüz oluşturduğunun tespitine, tecavüzünün durdurulmasına, devamının önlenmesine, dava konusu kumaşlara el konulmasına, toplatılmasına, 20.000,00 TL maddi ve 2.500,00 TL manevi tazminatın davalıdan tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 1.146,98 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, 02/07/2020 tarihinde oybirliğiyle karar verildi.
