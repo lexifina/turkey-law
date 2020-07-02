@@ -1,0 +1,9 @@
+(Kapatılan)21. Hukuk Dairesi 2019/6583 E. , 2020/3028 K.
+
+"İçtihat Metni"MAHKEMESİ: ...Bölge Adliye Mahkemesi 24. Hukuk Dairesi
+TÜRK MİLLETİ ADINA
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.İlk Derece Mahkemesince davanın kısmen kabulüne karar verilmesi üzerine davacı ile davalılar ... İnşaat San. Turz. Ve Tic. A.Ş. vekillerince istinaf kanun yoluna başvurulmuştur. Bölge Adliye Mahkemesince, davacı vekilinin istinaf başvuru talebinin, manevi tazminata yönelik istinaf gerekçesi ile davalı ... vekilinin vekalet ücretine yönelik istinaf başvurusunun kabulüne, diğer tüm istinaf sebeplerinin esastan reddine, ilk derece Mahkemesi kararının kaldırılmasına, davanın kısmen kabulüne karar verilmiştir. Bölge Adliye Mahkemesi kararının, davalılardan ... İnşaat Sanayi Turizm Tic.A.Ş. vekilince temyiz edilmesi üzerine Dairemizin 16/05/2019 tarih ve 2018/6365 Esas, 2019/3856 Karar sayılı ilamıyla bozulmakla, Bölge Adliye Mahkemesince bozmaya uyarak yapılan yargılama sonucunda davanın kısmen kabulüne karar verilmiştir.Bölge Adliye Mahkemesi kararının, davalılar vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+K A R A R
+Dosyadaki yazılara, hükmün uyulan önceki Yargıtay bozma ilamına uygun biçimde verilmiş olmasına, bozma ile kesinleşen ve karşı taraf yararına kazanılmış hak durumunu oluşturan yönlerin yeniden incelenmesine hukukça ve yasaca cevaz bulunmamasına göre,
+davalılar vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, dosyanın ilk derece Mahkemesine gönderilmesine, aşağıda yazılı temyiz harcının davalılara yükletilmesine, 02/07/2020 gününde oybirliğiyle karar verildi.
