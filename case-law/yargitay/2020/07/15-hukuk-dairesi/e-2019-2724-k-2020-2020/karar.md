@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/2724 E. , 2020/2020 K.
+
+"İçtihat Metni"Davacı ... İnş. Taah. San. ve Tic. Ltd. Şti. ile davalı ... Genel Müdürlüğü, birleşen 2004/742 Esas sayılı davada davacı ... Genel Müdürlüğü ile davalı ... İnş. Taah. San. ve Tic. Ltd. Şti. arasındaki davadan dolayı ... 8. Asliye Ticaret Mahkemesince verilen 30.09.2015 gün ve 2014/701 E.-2015/604 K. sayılı hükmü onayan Dairemizin 09.05.2019 gün ve 2018/3586 E.-2019/2207 K. sayılı ilamı aleyhinde davalı-birleşen dosya davacısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezası ile bakiye 20,80 TL red harcının karar düzeltme isteyen davalı-birleşen dosya davacısına yükletilmesine, 02.07.2020 gününde oybirliğiyle karar verildi.
