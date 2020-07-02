@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2018/1198 E. , 2020/3375 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada;
+Davacı, maliki olduğu ... ada ... parsel sayılı taşınmazın ½ payını, okuma yazma bilmemesinden faydalanan davalının ''Daire tapusu alacaksın'' telkiniyle kandırarak satış suretiyle temellük ettiğini, aldığı payı satışa çıkarması üzerine durumu öğrendiğini ileri sürerek, tapunun iptali ile adına teslicini istemiştir.
+Davalı, iddiaların doğru olmadığını, davacının damadı olduğunu, davacı ve eşinin isteği ile taşınmazdaki binanın üzerine daire yaptığını, parselde kat irtifakı veya kat mülkiyeti kurularak dairesinin tapusunun verileceği kararlaştırıldığı halde davacının kızı Leyla ve damadının etkisi ile buna yanaşmadığını, daha sonra da onlarla aralarının bozulması üzerine evine karşılık taşınmazın yarı payını kendisine aktardığını belirterek davanın reddini savunmuştur.
+Mahkemece, davacının çekişme konusu payı rızası ile davalıya devrettiği, hileye düşürüldüğünü ispatlayamadığı gerekçesi ile davanın reddine ilişkin verilen karar Dairece ‘… Hâl böyle olunca, öncelikle hak düşürücü süre üzerinde durulması, bu konuda tarafların gösterecekleri delillerin eksiksiz toplanması, davacının dayandığı ... Sulh Ceza Mahkemesi'nin 2012/304 Esas sayılı dosyasının onaylı bir suretinin evrak arasına alınarak değerlendirilmesi, davanın, öğrenmeden itibaren 1 yıllık hak düşürücü süre içerisinde açıldığının belirlenmesi halinde işin esasına girilerek, ispat külfeti kendisinde olan davacının, dava dilekçesinin deliller bölümünde açıkça yemin deliline dayanmış olduğu da gözetilerek, yemin delili de hatırlatılarak sonucuna göre bir karar verilmesi gerekirken eksik inceleme ile yetinilerek yazılı olduğu üzere karar verilmiş olması doğru değildir.’ gerekçesiyle bozulmuş, bozma ilamına uyularak yapılan yargılamanın sonucunda davacının iddiasını usulünce kanıtlanamadığı gerekçesiyle davanın reddine karar verilmiştir.
+Karar, davacı tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...'un raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+-KARAR-
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davacının yerinde bulunmayan temyiz itirazının reddiyle, usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, aşağıda yazılı 18.50 TL. bakiye onama harcının temyiz eden davacıdan alınmasına, 02/07/2020 tarihinde oybirliğiyle karar verildi.
