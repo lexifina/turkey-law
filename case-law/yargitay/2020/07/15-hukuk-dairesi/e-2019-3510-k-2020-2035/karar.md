@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/3510 E. , 2020/2035 K.
+
+"İçtihat Metni"Davacı-karşı davalı ... 2.Asliye Hukuk Hakimliğince (Tic. ... verilen 29.06.2010 gün ve 2008/380 E.-2016/3138 K. sayılı hükmü onayan Dairemizin 04.07.2019 gün ve 2019/1533 E.-2019/3157 K. sayılı ilamı aleyhinde davalı-karşı davacı-birleşen dosyalar davacısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre davalı-birleşen dosyalar davacısı... San. ve Tic. Ltd. Şti.'nin HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezası ile bakiye 20,80 TL red harcının karar düzeltme isteyen davalı-karşı davacı-birleşen dosyalar davacısına yükletilmesine, 02.07.2020 gününde oybirliğiyle karar verildi.
