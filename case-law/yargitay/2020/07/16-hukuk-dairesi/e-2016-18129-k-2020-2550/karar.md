@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2016/18129 E. , 2020/2550 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Her ne kadar Hukuk İş Bölümü İnceleme Kurulu’nun 20.12.2016 tarihli kararı ile uyuşmazlığın, kadastro harici bırakılan taşınmazın 4721 sayılı TMK'nın 713. maddesi uyarınca tescili istemine ilişkin olduğundan bahisle Dairemizin görevli olduğu belirtilmiş ise de; dava tescil istemine ilişkin olmakla beraber dosya içerisinde bulunan ve hükme esas alınan fen ve orman bilirkişi raporlarında dava konusu taşınmazın temyiz dışı bölümünün orman sayılan yer olduğu belirtildiğine göre, buraya bitişik temyize konu bölüm yönünden yapılan orman araştırmasının denetlenmesi yönünden temyiz inceleme görevi Yargıtay Büyük Genel Kurulu‘nun 23.01.2020 tarih, 2020/1 sayılı kararı ile kabul edilen Hukuk Dairelerine ilişkin iş bölümü uyarınca Yargıtay 20. Hukuk Dairesine ait olduğu halde bu husus maddi hata sonucu göz ardı edilerek dosyanın Dairemize gönderilmiş olduğu anlaşılmış olmakla dosyanın görevli Daireye gönderilmek üzere Hukuk İş Bölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 02.07.2020 gününde oybirliğiyle karar verildi.
