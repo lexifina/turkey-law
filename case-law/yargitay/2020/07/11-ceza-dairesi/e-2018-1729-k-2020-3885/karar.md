@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2018/1729 E. , 2020/3885 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+HÜKÜM : Mahkumiyet
+
+1- Resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmüne yönelik sanığın temyiz taleplerinin incelenmesinde;
+5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarih 2014/140 Esas, 2015/85 Karar sayılı iptal kararının infaz aşamasında yeniden değerlendirilmesi mümkün görülmüştür.
+Toplanan deliller gerekçeli kararda gösterilip tartışılarak; sanığa yüklenen suçun sübutu kabul, oluşa uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş dosyaya göre kurulan hükümde bir isabetsizlik bulunmadığı anlaşılmış, sanığın temyiz nedenleri yerinde görülmemiş olduğundan, hükmün ONANMASINA,
+2- Başkasına ait kimlik veya kimlik bilgilerinin kulllanılması suçundan kurulan mahkumiyet hükmüne yönelik sanığın temyiz taleplerinin incelenmesinde;
+A-TCK'nin 268. maddesinde tanımlanan başkasına ait kimlik bilgilerinin kullanılması suçunun oluşması için; failin işlediği suç nedeniyle kendisi hakkında soruşturma ve kovuşturma yapılmasını engellemek amacıyla, başkasına ait kimlik bilgilerini kullanması; TCK'nin 267/1. maddesinde tanımlanan “iftira” suçunun oluşması için ise, yetkili makamlara ihbar veya şikayette bulunmak suretiyle işlemediğini bildiği halde hakkında soruşturma ve kovuşturma başlatılmasını ya da idari yaptırım uygulanmasını sağlamak için bir kimseye hukuka aykırı bir fiil isnat etmesi gerekir. Somut olayda; hakkında değişik suçlardan yakalama kararı bulunan sanığın bulunduğu adrese kolluk görevlilerince gidildiğinde üzerinde kendisine ait fotoğraf bulunan müşteki ... adına düzenlenmiş nüfus cüzdanını ibraz ettiği, ancak sanık hakkındaki bütün adli işlemlerin gerçek kimlik bilgileriyle yapıldığı, başkasının kimliğini ya da kimlik bilgilerini kullanarak kendisini suçsuz, diğer kişiyi ise işlemediği bir suçun faili olarak göstermediği anlaşılmakla 5237 sayılı TCK'nin 268. maddesinde düzenlenen suçun unsurlarının oluşmadığı gözetilmeden sanığın başkalarına ait kimlik veya kimlik bilgilerinin kullanılması suçundan beraati yerine mahkûmiyetine hükmolunması,
+B-Kabule göre de;
+a)Sanığın eyleminden kendiliğinden dönmediği, gerçek kimliği kolluk görevlilerinin araştırmasıyla ortaya çıkarıldığından, sanık hakkında TCK'nin 269/2. maddesi uygulanmak suretiyle eksik ceza tayini,
+b)5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanun‘un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 02/07/2020 tarihinde oy birliği ile karar verildi.
