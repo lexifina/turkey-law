@@ -1,0 +1,11 @@
+23. Hukuk Dairesi 2019/1303 E. , 2020/2453 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki itirazın iptali davasının bozma ilamına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne yönelik verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili; müvekkili ile davalı şirket arasında hizmet alım sözleşmesi bulunduğunu, sözleşme kapsamında davalı tarafından çalıştırılan dava dışı işçinin müvekkili aleyhine açtığı işçilik alacakları ile ilgili davanın işçi lehine sonuçlandığını ve bu kapsamda müvekkili tarafından dava dışı işçiye icra takibi sonucunda ödeme yapıldığını, yapılan bu ödemeden sözleşme hükümlerine göre davalının sorumlu olduğunu, başlatılan takibe haksız olarak itiraz ettiğini ileri sürerek itirazın iptaline, takibin devamına ve %20’den aşağı olmamak üzere icra inkâr tazminatına hükmedilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, davanın kısmen kabulüne dair verilen kararın, Yargıtay 13. Hukuk Dairesinin 17.05.2018 tarihli ve 2016/22130 E. 2018/5956 K sayılı ilamıyla, dava dışı işçi tarafından açılan işçilik alacağı davasının, davacı tarafından davalıya ihbar edilmiş olduğu için, davalının temerrüde düşürüldüğü, asıl alacak miktarı üzerinden ödeme tarihinden takip tarihine kadar işleyen faizin belirlenerek işleyen faiz yönünden yapılan itirazın da belirlenen miktar kadar kısmı için iptaline karar verilmesi gerektiği gerekçesiyle bozulması üzerine mahkemece bozma ilamına uyularak yapılan yargılama sonucunda, davanın kısmen kabulüne karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre davacı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 492 Sayılı Harçlar Yasası'nın 13/j maddesi gereğince davacıdan harç alınmasına yer olmadığına, karar düzeltme yolu kapalı olmak üzere 02.07.2020 tarihinde oy birliğiyle karar verildi.
