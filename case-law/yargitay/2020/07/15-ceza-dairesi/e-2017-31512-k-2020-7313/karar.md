@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/31512 E. , 2020/7313 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanıkların beraatine ilişkin hükümler O yer Cumhuriyet savcısı tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Suçtan zarar gören ... Jeneratör adlı firmanın bir adet 400 kVA (stand-by) AKSA marka CUMMINS NTA ... motor seri numaralı jeneratörü katılan ... İnşaat Sos. Hiz. Tur. Gıda Tic. Ltd.Şti. Şirketine kiraladığı, ... İnşaat şirketinin ... Enerji A.Ş.den taşeron olarak iş aldığı, bu firmayla yaptığı sözleşme uyarınca bahsedilen jeneratörü ... bölgesinde...Mevkiine yerleştirdiği, tünel açma işinin yüklenicisi olarak burada bir müddet çalıştıkları, kış mevsimi itibariyle buradaki işlerini bırakıp ...'dan gittikleri, yeniden çalışmak için geldiklerinde ... Enerjinin ... İnşaatın sözleşmesini fesh edip aynı işin devamı için ... Enerji A.Ş. İle anlaştığı, ... İnşaatın ... firmasından kiraladığı jeneratörü yeni sözleşme yaptığı ... Enerji firmasına kullandırdığı, ... Enerji A.Ş. yetkilisi sanık ...'ın bu durumu bilerek jeneratörü kullanmaya devam ettiği, böylece sanıkların hizmet nedeniyle güveni kötüye kullanma suçunu işlediklerinin iddia edildiği olayda; sanıkların savunması, katılan, tanık beyanları, sözleşme ve alınan bilirkişi raporu ile tüm dosya kapsamından sanıkların suçunun sabit olmadığına ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, O yer Cumhuriyet savcısının yerinde görülmeyen sair temyiz itirazlarının reddiyle hükmün ONANMASINA, 02/07/2020 tarihinde oy birliği ile karar verildi.
