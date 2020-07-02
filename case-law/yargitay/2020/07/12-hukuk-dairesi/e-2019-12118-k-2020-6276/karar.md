@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2019/12118 E. , 2020/6276 K.
+
+"İçtihat Metni"MAHKEMESİ : Gaziantep Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın dosyası Dairemize gönderilmiş olup, dava dosyası için düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Borçlu vekili Avukat ...’nin 28.03.2018 tarihinde azledildiği, buna dair azil belgesini UYAP aracılığı ile 21.5.2018 tarihinde ibraz ettiği, Av. ...’ın da; 02.04.2018 tarihinde UYAP aracılığı ile 28.3.2018 tarihli borçluya ait vekaletnamesini sunarak dosyaya eklediği, buna rağmen ilk derece mahkemesinin, 15.5.2019 tarihli harç ikmal muhtırasının ve sonrasındaki tüm tebligatların, azledilen vekile tebliğ edildiği, borçlu tarafından harcın tamamlanmaması üzerine, ilk derece mahkemesi tarafından 30.05.2019 tarihli ek karar ile borçlunun istinaf itirazının reddine karar verildiği anlaşılmakla;
+Dosyada eksik istinaf harç ve masraflarının yatırılması için borçlunun yeni vekiline, HUMK'nun 434/3. maddesi uyarınca, yöntemine uygun kesin süre içeren meşruhatlı muhtıra gönderilerek, muhtırada belirtilecek süre beklendikten sonra, anılan madde uyarınca işlem yapılması, harç ve masraflarının süresi içinde yatırılması halinde, tebligat mazbatası ile birlikte Dairemize gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 02/07/2020 gününde oybirliğiyle karar verildi.
