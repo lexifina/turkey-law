@@ -1,0 +1,9 @@
+20. Hukuk Dairesi 2020/960 E. , 2020/2353 K.
+
+"İçtihat Metni"
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm dahili davalı Orman Yönetimi ve davacılar ......... tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Dairemizin 24/09/2019 gün 2016/14347-2019/5119 E.-K. sayılı iade kararımızın gerekleri tam olarak yerine getirilmemiştir.
+Temyiz incelemesi yapılabilmesi için;
+Çekişmeli taşınmazların bulunduğu yöreye ait en eski memleket haritası ve memleket haritasının dayanağı hava fotoğrafı ile 1970 yılından öncesine ait memleket haritası ve memleket haritasının dayanağı hava fotoğrafı dosyaya getirtildikten sonra; dava dosyasının, mahkemece yapılan keşifte yer alan fen ve orman bilirkişisine verilerek orijinal-renkli (renkli fotokopi) memleket haritasının ölçeğini kadastro paftası ölçeğine, kadastro paftası ölçeğinin de memleket haritası ve hava fotoğrafı ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazın konumunun çevre parsellerle birlikte memleket haritaları ve hava fotoğrafları üzerinde gösterilmesi, hava fotoğraflarının stereoskop vasıtasıyla üç boyutlu incelemesi yapılarak, taşınmaz üzerindeki bitki örtüsünü oluşturan unsurların tek tek sayı olarak tarif edildiği, ağaçların cinsi, ortalama yaşı, kapalılık oranı, hâkim ağaç türü ve kullanım şeklinin detaylı olarak açıklandığı ek rapor alınarak, dosya içine konulması, Ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.'nun 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksikliklerin giderilmesi için, dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 02/07/2020 günü oy birliği ile karar verildi.
