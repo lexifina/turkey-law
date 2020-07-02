@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2017/350 E. , 2020/11798 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanığın hükümden sonra 09/12/2016 tarihinde öldüğü UYAP sisteminden temin edilen nüfus kaydından anlaşıldığından, bu husus mahallinde araştırılarak sonucuna göre 5237 sayılı TCK'nın 64 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca bir karar verilmesi lüzumu,
+Bozmayı gerektirmiş, O yer Cumhuriyet savcısının ve katılanlar vekillerinin temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca hükmün BOZULMASINA 02/07/2020 tarihinde oy birliğiyle karar verildi.
