@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2018/4011 E. , 2020/3903 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkumiyet
+
+5271 sayılı CMK’nin 231/8-son cümlesi hükmü uyarınca, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 02/04/2009 tarihinden itibaren denetim süresi içinde işlenen ikinci suçun işlendiği 25/08/2009 tarihine kadar dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 18.11.2014 tarih ve 2013/830-2014/502 sayılı kararında belirtildiği üzere; 5271 CMK'nin 231/11. maddesine göre hükmün açıklanmasına dair kararda, Türkiye Cumhuriyeti Anayasası'nın 141/3, CMK'nin 34 ve 230. maddeleri uyarınca gerekçe bölümünde iddia ve savunmada ileri sürülen görüşlerin belirtilmesi, mevcut delillerin tartışılması ve değerlendirilmesi, hükme esas alınan ve reddedilen delillerin açıkça gösterilmesi, bu delillere göre ulaşılan sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın fiilinin ve yüklenen suçun unsurlarının nelerden ibaret olduğunun, hangi gerekçeyle hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması, delillerle sonuç arasında bağ kurulması gerektiği dikkate alınarak; sanığın sabit kabul edilen fiilinin ne olduğunun belirtilmesi ve buna dayanak olan delillerin gösterilip tartışılması gerektiği gözetilmeden, önceki karara atıf yapılmak suretiyle, Anayasa'nın 141. ve 5271 sayılı CMK'nin 34 ve 230. maddelerine aykırı davranılarak gerekçeden yoksun hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca diğer yönleri incelenmeyen hükmün BOZULMASINA, 02/07/2020 tarihinde oy birliği karar verildi.
