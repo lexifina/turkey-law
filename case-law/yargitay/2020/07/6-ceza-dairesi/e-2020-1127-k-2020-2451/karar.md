@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2020/1127 E. , 2020/2451 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : Düzeltilerek istinaf başvurusunun esastan reddine
+
+İstanbul 21. Ağır Ceza Mahkemesi’nin 16.10.2019 gün ve 2019/100 esas, 2019/388 sayılı kararı ile sanıklar ... ve ... hakkında nitelikli yağma suçundan verilen mahkumiyet hükmüne karşı, sanıklar savunmanları tarafından 5271 sayılı CMK'nin 272 ve müteakip maddeleri uyarınca istinaf kanun yoluna başvurulması üzerine, dosya üzerinden inceleme yapan İstanbul Bölge Adliye Mahkemesi 7. Ceza Dairesinin 24.02.2020 gün ve 2020/418 esas, 2020/574 sayılı kararı ile temyiz yasa yolu açık olmak üzere "Düzeltilerek istinaf başvurusunun esastan reddine" karar verildiği; bu karara karşı, sanıklar ... ve ... savunmanları tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular 5271 sayılı CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+15.04.2020 gün ve 13100 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanunun 10. maddesi ile 5237 sayılı TCK’nin 53. maddesinde yapılan değişikliğin, infaz aşamasında gözetilmesi olanaklı görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanıklar ... ve ... hakkında verilen kararda, eleştiri dışında hukuka aykırılık bulunmadığından, sanıklar ... ve ... savunmanlarının temyiz itirazlarının 5271 sayılı CMK'nin 302/1. maddesi gereğince reddiyle, İstanbul Bölge Adliye Mahkemesi 7. Ceza Dairesi’nin 24.02.2020 gün ve 2020/418 esas, 2020/574 sayılı kararının tebliğnameye uygun olarak ONANMASINA, dosyanın ilk derece mahkemesine gönderilmesine, 02.07.2020 tarihinde oy birliğiyle karar verildi.
