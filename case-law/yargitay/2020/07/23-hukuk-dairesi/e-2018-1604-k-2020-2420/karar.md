@@ -1,0 +1,11 @@
+23. Hukuk Dairesi 2018/1604 E. , 2020/2420 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik verilen hükmün davalılar vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde duruşmalı temyiz talebinde bulunan davalılar vekili Avukat ... ile davacı şirket vekili avukat ...'ın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- KARAR -
+Davacı vekili, taraflar arasında arsa payı karşılığı inşaat sözleşmesi olduğunu, davacıların fesih hakkını kötüye kullandığını, daha önceki yüklenici ile de yaptıkları sözleşmeyi kötü niyetli olarak feshetiiklerini, ekonomik kriz nedeni ile inşaatın tamamlanmasının geciktiğini, davacının bu güne kadar yaptığı imalatın keşfen belirlenerek bedelinin davalı arsa sahiplerinden tahsilini talep ve dava etmiştir.
+Davalılar vekili davanın reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, taraflar arasındaki sözleşmenin mahkeme kararı ile feshedildiğini, yüklenicinin yasal ve kulalnılır durumda olan imalat bedelini talep edebileceği, imalat bedelinin fesih tarihindeki rayiç değere göre belirlenmesi gerekse de taleple bağlı kalınarak 2009 yılı serbest piyasa rayicine göre belirlenen bedelin davacıya ödenmesi gerektiği gerekçesi ile davanın kabulüne karar verilmiştir.
+Karar, davalılar vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davalılar vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalılar vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlerden alınmasına, Yargıtay duruşmasında vekille temsil olunan davacı yararına takdir olunan 1.480,00 TL duruşma vekalet ücretinin davalılardan alınarak, davacıya verilmesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere 02.07.2020 tarihinde oy birliğiyle karar verildi.
