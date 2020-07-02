@@ -1,0 +1,10 @@
+(Kapatılan)21. Hukuk Dairesi 2020/513 E. , 2020/3086 K.
+
+"İçtihat Metni"MAHKEMESİ:... Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+TÜRK MİLLETİ ADINA
+
+Davacı, Kuruma müracat ettiği 11/11/2013 tarihinden itibaren malul olduğunun ve maluliyet aylığına hak kazandığının tespitine, bu talepleri kabul edilmez ise Kurumun red kararı aldığı son müracaat tarihi olan 03/05/2017 tarihinden itibaren malul olduğunun ve maluliyet aylığına hak kazandığının tespitine karar verilmesini istemiştir.İlk Derece Mahkemesince davanın reddine karar verilmesi üzerine davacı vekilince istinaf kanun yoluna başvurulmuştur. Bölge Adliye Mahkemesince, davacı vekilinin istinaf başvurusunun esastan reddine reddine karar verilmiştir.
+Bölge Adliye Mahkemesi kararının davacı vekilince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+KARAR
+1-Bölge Adliye Mahkemesince davacının temyiz başvurusunun temyiz harçlarının tamamlanması için yazılan 13/12/2019 tarihli muhtıranın 18/12/2019 tarihinde tebliğ edildiği ve tebliğden itibaren bir haftalık kesin süre içerisinde temyiz harçları tamamlanmadığı'' gerekçesiyle temyiz talebinin reddine karar verildiği anlaşılmıştır.İlk Derece Mahkemesinin 19.02.2018 tarih 2017-571 Esas sayılı kararı ile Davacının adli yardım talebinin kabulüne karar verildiği anlaşıldığından davacının temyiz talebinin, kabulüne karar verilerek Bölge Adliye Mahkemesinin 03.01.2020 tarihli temyiz talebinin reddine dair ek kararının kaldırılmasına, temyiz başvurusunun incelenmesine karar verilmiştir.
+2- Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine, Bölge Adliye Mahkemesi kararında bir isabetsizlik bulunmadığından, davacı vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, dosyanın ilk derece Mahkemesine gönderilmesine, aşağıda yazılı temyiz harcının davacıya yükletilmesine, 02/07/2020 tarihinde oybirliğiyle karar verildi.
