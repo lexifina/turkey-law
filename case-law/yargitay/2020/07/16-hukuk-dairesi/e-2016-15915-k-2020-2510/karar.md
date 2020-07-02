@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/15915 E. , 2020/2510 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... İli ... Mahallesi çalışma alanında bulunan 2116 ada 1ve 2127 ada 7 parsel sayılı 395,00 ve 290,00 metrekare yüzölçümündeki taşınmazlar, 1964 yılında yapılan kadastro çalışmaları sırasında tescil harici bırakıldıktan sonra, 2116 ada 1 parsel sayılı taşınmaz 01.12.2012 tarihinde, 2127 ada 7 parsel sayılı taşınmaz ise 20.07.2004 tarihinde ihdasen Hazine adına tescil edilmiştir. Davacı ..., satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak, tapu iptali ve adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 2116 ada 1 ve 2127 ada 7 parsel sayılı taşınmazların Hazine adına olan tapu kayıtlarının iptali ile davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 02.07.2020 gününde oybirliği ile karar verildi.
