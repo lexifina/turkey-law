@@ -1,0 +1,11 @@
+19. Hukuk Dairesi 2020/916 E. , 2020/1314 K.
+
+"İçtihat Metni"
+
+Davacı ... Kafeterya Gıda Tur. Ltd. Şti. vekili Av. ... ile davalı .... vekili Av. ... arasındaki menfi tespit davası hakkında ... Bölge Adliye Mahkemesi 23. Hukuk Dairesi’nden verilen 2019/2288 esas 2019/1997 karar sayılı ve 11.12.2019 tarihli hükmün davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği görüşüldü.
+- K A R A R -
+
+(1) Heyetçe incelenmesine gerek görülen ... İcra Müdürlüğü’nün 2015/20420 esas sayılı takip dosyasının onaylı bir suretinin gönderilmesi,
+(2) Dosyanın heyetçe yapılan incelenmesi sonucunda ... Bölge Adliye Mahkemesi 23. Hukuk Dairesi kararının tarihinin 11.12.2019 olduğu, daha önce ... Bölge Adliye Mahkemesi 22. Hukuk Dairesi tarafından verilen görevsizlik kararının tarihinin 04.10.2019 olduğu, dosya içinde ve UYAP’ta bulunan ... Bölge Adliye Mahkemesi 23. Hukuk Dairesi tarafından çıkarılan e-tebligat mazbatasına göre 18.01.2020 tarihinde karar ilamının taraflara tebliğ edildiği, ancak tebligat evrakında “Karar İlamı-09.10.2019” ibaresinin bulunduğu anlaşılmıştır. Temyiz eden davalı vekiline çıkarılan e-tebliğ mazbatasında “4003719927916” numarası yer almakta olup, UYAP ortamında kapalı tebligat evrakları arasında bulunan 13.01.2020 evrak oluşturma tarihli tebligat parçasında da 11.12.2019 Tarih ve 2019/1997 Sayılı mahkeme kararı vardır” açıklaması yer almakta olup bu tebliğ evrakında da “4003719927916” numarası yer almaktadır. Buna göre taraflara tebliğe çıkarılan kararın 11.12.2019 tarihli karar mı, 04.10.2019 tarihli görevsizlik kararı mı olduğu tespit edilememiştir.
+Bölge Adliye Mahkemesi’nin 11.12.2019 tarihli kararının taraflara tebliğine ilişkin dosya içindeki e-tebligat mazbatasından anılan kararın tebliğ edilip edilmediği anlaşılamamaktadır. UYAP’ta görünen 13.01.2020 evrak oluşturma tarihli kapalı tebligat örneğinden de tebliğ tarihi tespit edilemediğinden temyize konu Ankara Bölge Adliye Mahkemesi 23. Hukuk Dairesi kararının taraflara tebliğ edilip edilmediği hususunun araştırılması için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ : Yukarıda (1) ve (2) nolu bentte açıklanan nedenlerle dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 03.07.2020 gününde oybirliğiyle karar verildi.
