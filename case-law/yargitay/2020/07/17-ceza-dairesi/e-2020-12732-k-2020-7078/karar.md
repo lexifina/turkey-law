@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2020/12732 E. , 2020/7078 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Karataş Asliye Ceza Mahkemesinin 2016/374 Esas ve 2017/420 Karar sayılı ilamı ile hırsızlık suçundan verilen beraat kararına karşı, Cumhuriyet Savcısının CMK'nin 272. ve müteakip maddeleri uyarınca istinaf kanun yoluna başvurması üzerine; duruşma açılarak yapılan yargılama sonucu Adana Bölge Adliye Mahkemesi 8. Ceza Dairesinin 06/03/2019 tarihli, 2018/627 Esas ve 2019/540 Karar sayılı ilamı ile ilk derece mahkemesinin beraat kararı kaldırılarak yerine kurulan “Mahkûmiyet” kararına karşı sanık müdafii tarafından usulüne uygun olarak açılan temyiz davası incelenip görüşüldü:
+5271 sayılı CMK'nin 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanun'un 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin hükmün hukuki yönüne ilişkin olduğu belirlenerek yapılan incelemede;
+Dosya içeriğine göre, sanığın eyleminin kanunun öngördüğü suç tipine uyduğu ve kanun maddelerinin doğru olarak uygulandığı, sanık hakkında hırsızlık suçundan kurulan hükümde isabetsizlik bulunmadığı anlaşılmakla, Adana Bölge Adliye Mahkemesi 8. Ceza Dairesinin 06/03/2019 tarihli, 2018/627 Esas ve 2019/540 Karar sayılı “Mahkûmiyet” kararı hukuka uygun bulunduğundan, sanık ... müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı CMK'nin 302/1. maddesi uyarınca, usul ve yasaya uygun olan Bölge Adliye Mahkemesi kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİNE, 06/07/2020 günü oy birliğiyle karar verildi.
