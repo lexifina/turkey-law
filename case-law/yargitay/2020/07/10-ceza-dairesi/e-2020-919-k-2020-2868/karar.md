@@ -1,0 +1,4 @@
+10. Ceza Dairesi 2020/919 E. , 2020/2868 K.
+
+"İçtihat Metni"Adalet Bakanlığının, 12/03/2020 tarihli yazısı ile sanık ... hakkındaki kamu davasının düşürülmesine ilişkin İstanbul Anadolu 1. Sulh Ceza Mahkemesinin 02/05/2014 tarihli ve 2008/535 esas, 2009/1689 sayılı ek kararının kanun yararına bozulmasının istenmesi üzerine, Yargıtay Cumhuriyet Başsavcılığınca 19/03/2020 tarihli yazı ekinde dosyanın Dairemize gönderildiği anlaşılmış ise de,
+UYAP sisteminde “kasten yaralama” suçundan sanık “...” hakkındaki “İstanbul 1. Sulh Ceza Mahkemesinin 03/12/2009 tarihli ve 2008/535 esas, 2009/941 sayılı kararı”nı kapsayan dosyanın bulunduğu anlaşıldığından, kanun yararına bozulması istenilen “İstanbul Anadolu 1. Sulh Ceza Mahkemesinin 02/05/2014 tarihli ve 2008/535 esas, 2009/1689 sayılı ek kararı”nı kapsayan dosyanın UYAP üzerinden gönderilmesi için, dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 06.07.2020 tarihinde oybirliğiyle karar verildi.
