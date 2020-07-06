@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2018/6794 E. , 2020/7470 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : 1- Sanık ... yönünden; nitelikli dolandırıcılık, resmi belgede sahtecilik suçlarından; beraat
+2- Sanık ... yönünden; TCK’nın 158/1-d, 62/1, 52/2-4, 53. maddeleri gereğince mahkumiyet
+3- Sanık ... yönünden; TCK’nın 204/1, 62/1, 53/1 maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ...’in beraatine sanık ...’in mahkumiyetine ilişkin hükümler, sanık ... müdafii ve katılan ... defterdarlığı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık ...'in, katılan ...'in arkadaşı olduğu, katılan ...'in, diğer katılanlar ... ve ...'ya ait hisseli taşınmazı satın alacağını söyleyerek emlakçılık yapan sanık ...'dan işlemlerin yürütülmesi için yardım istediği, sanık ...'ın da katılanı, işin karışık olmasından dolayı işlemleri yürütmesi için diğer sanık ...'e yönlendirdiği, böylece sanık ... ile katılanlar arasında söz konusu taşınmazın satışı konusunda takip işini yürütmek üzere anlaşma sağlandığı, sanık ...’in işlemler sırasında 38 adet sahte vergi dairesi alındısı düzenleyerek bunları katılanlara verdiği ve karşılığında iş sahiplerinden değişik tarihlerde 8.100 TL aldıkları, suça konu sahte vergi dairesi alındılarının bir kısmının gerçekte olması gereken tahakkuk miktarlarından fazla olduğu, bir kısmındaki veznedar imzalarının ise gerçeği yansıtmadığı, sanıkların bu şekilde atılı suçları işledikleri iddia edilen olayda; sanıkların savunması, katılan, tanık beyanları ve alınan bilirkişi raporu ile tüm dosya kapsamından sanık ...’in üzerine atılı suçları işlediğinin sabit olduğuna ilişkin ve sanık ...’in sanık ...'in eylemine iştirak ettiğine dair her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı anlaşılmakla sanık ...'ın üzerine atılı resmi evrakta sahtecilik ve nitelikli dolandırıcılık suçlarını işlediğine ilişkin her türlü şüpheden uzak, somut ve yeterli delil bulunmadığından sanığın beraatine ilişkin mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekili ve sanık ... müdafiinin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 06/07/2020 tarihinde oybirliğiyle karar verildi.
