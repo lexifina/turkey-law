@@ -1,0 +1,6 @@
+20. Hukuk Dairesi 2020/1846 E. , 2020/2464 K.
+
+"İçtihat Metni"Taraflar arasındaki davadan dolayı yerel mahkemece verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 03/02/2020 gün ve 2017/6493 E. - 2020/400 K. sayılı ilâmıyla temyiz dilekçesinin miktar yönünden reddine karar verilmiş, davalı Hazine tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içindeki tüm belgeler incelenip gereği düşünüldü:
+K A R A R
+İlk derece mahkemesince verilen karara karşı istinaf yoluna başvurulması üzerine bölge adliye mahkemesince davacının istinaf başvurusunun kabulüne karar verilmiştir. Bölge Adliye Mahkemesi kararının temyizi üzerine Dairemizin 03/02/2020 gün ve 2017/6493 E. - 2020/400 K. sayılı ilamı ile temyiz dilekçesinin miktar yönünden reddine karar verilmiştir. Davalı Hazine tarafından Dairemizin onama ilamına karşı karar düzeltme talebinde bulunulmuştur. Bölge Adliye Mahkemesince verilen kararın temyizi üzerine Yargıtayca verilen karara karşı karar düzeltme yolu veya olağan kanun yolu bulunmamaktadır. Açıklanan sebeple davalı Hazinenin karar düzeltme dilekçesinin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davalı Hazinenin KARAR DÜZELTME DİLEKÇESİNİN REDDİNE 06/07/2020 günü oy birliğiyle karar verildi.
