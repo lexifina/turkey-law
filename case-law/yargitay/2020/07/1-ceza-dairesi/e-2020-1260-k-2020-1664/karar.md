@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2020/1260 E. , 2020/1664 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme
+HÜKÜM : TCK'nin 81, 62, 53. maddeleri uyarınca 25 yıl hapis cezasına yönelik istinaf isteminin esastan reddine.
+
+TÜRK MİLLETİ ADINA
+
+Sanık ... hakkında; maktul ...'ı kasten öldürme suçundan yapılan yargılama sonunda; sanık ...'nin mahkumiyetine dair İstanbul Bölge Adliye Mahkemesi 1. Ceza Dairesinin 10/10/2018 tarih ve 2018/1078 esas 2018/1256 karar sayılı hükmünün, sanık müdafiince temyizi üzerine Dairemizin, 21/10/2019 gün ve 2019/2575 esas ve 2019/4461 karar sayılı ilamıyla esastan reddine ilişkin karar verildiği, Yargıtay Cumhuriyet Başsavcılığınca 13/03/2020 tarihinde "sanığın oğlu olan ...’nin de yaralandığı olayda, maktul ...'ın oğluna yönelik haksız fiili işlediği konusunda hataya düşerek fiilin meydana getirdiği hiddet ve şiddetli elemin etkisi ile eylemi gerçekleştirmiş olduğu, TCK.nin 30. maddesine göre bu hata nedeniyle tahrik hükmünden yararlanması gerektiği" şeklindeki gerekçe ile itirazda bulunulduğu, Yargıtay Ceza Genel Kurulunun 10.07.2012 gün ve 2012/280-2012/928 sayılı kararı ile 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı "Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında" Kanunun 99. maddesiyle, 5271 sayılı CMK'nin 308. maddesinde yapılan değişiklik ve 101. maddesiyle 5320 sayılı Kanuna eklenen geçici 5. madde uyarınca itiraz hakkında karar verilmek üzere dosyanın Dairemize gönderildiği anlaşılmakla;
+5271 sayılı CMK.nin 308. maddesinin 6352 sayılı Kanunun 99. maddesi ile eklenen 3. fıkrası uyarınca yapılan incelemede; Dairemizce verilen 24/09/2019 gün ve 2018/1786 esas ve 2019/3911 karar numaralı karar usul ve kanuna uygun olup, Yargıtay Cumhuriyet Başsavcılığının itiraz gerekçeleri yerinde görülmediğinden İTİRAZIN REDDİNE, dosyanın itiraz konusunda karar verilmek üzere Ceza Genel Kuruluna gönderilmesi amacıyla Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06/07/2020 gününde oy birliği ile karar verildi.
