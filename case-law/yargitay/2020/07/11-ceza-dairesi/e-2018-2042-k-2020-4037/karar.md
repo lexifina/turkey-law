@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2018/2042 E. , 2020/4037 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1-Erciş Cumhuriyet Başsavcılığı'nın 2014/147 esas sayılı iddianamesi ile sanıkların fikir ve eylem birliği içerisinde özel belgede sahtecilik ve resmi belgenin düzenlenmesinde yalan beyan suçlarını işledikleri iddiasıyla açılan kamu davasında; sanık ...'in daha önceden kendisini ... olarak tanıtarak mahkum olduğu hapis cezasının infazının ertelenmesi için Cumhuriyet Başsavcılığı'na müracaat ettiği, sanık ...'in erteleme talebinin reddedildiği, bilahare ...'in cezanın infazı talebiyle savcılığa sözlü müracaatta bulunduğu, bunun üzerine ... adına 18/10/2013 tarihli müddetname düzenlenerek Erciş Açık Ceza İnfaz Kurumu Müdürlüğü'ne hitaben yazı yazılması şeklinde gerçekleşen eylemde; sanık ...'in savcılığa ilk müracaat ederken kullandığı dilekçeden ...'ın bilgisinin bulunması nedeni ile özel belgede sahtecilik suçunun yasal unsurlarının oluşmayacağı, sanık ...'ün sözlü müracaatı üzerine düzenlenen müddetname ve açık ceza infaz kurumu müdürlüğüne yazılan yazının ise aynı anda yazılmış oldukları kabul edilerek tek bir eylem ve resmi belgenin düzenlenmesinde yalan beyan suçunu oluşturacağı, bu eylemlerin sanık ...'ın bilgisi dahilinde gerçekleşmesi sebebiyle sanıkların bu eylemi TCK'nin 37. maddesi kapsamında birlikte işlediklerinin kabulü ile her iki sanığın 206/1. maddesi kapsamında ayrı ayrı cezalandırılması gerekirken suç vasfında yanılgı ile yazılı şekilde hüküm kurulması,
+2-Kabule göre de,
+5237 sayılı TCK'nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08/10/2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı kararı ile birlikte yeniden değerlendirilmesine zorunluluk bulunması,
+Bozmayı gerektirmiş, Cumhuriyet savcısı, sanıklar müdafii, sanık ..., sanık ...'ün temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, 06/07/2020 tarihinde oy birliği ile karar verildi.
