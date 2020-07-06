@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/2728 E. , 2020/2107 K.
+
+"İçtihat Metni"Davacı ..., asli müdahil ... ile davalı ... arasındaki davadan dolayı ... 2. Asliye Hukuk Hakimliğince verilen 12.12.2017 gün ve 2016/353 E.-2017/498 K. sayılı hükmü onayan Dairemizin 08.05.2019 gün ve 2018/5144 E.-2019/2155 K. sayılı ilamı aleyhinde davacı ile asli müdahil vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında davacı ile asli müdahil ...'ın HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezası ile bakiye 20,80 TL red harcının karar düzeltme isteyen davacıya, 384,00 TL para cezası ile bakiye 20,80 TL red harcının karar düzeltme isteyen asli müdahil ...'a yükletilmesine, 06.07.2020 gününde oybirliğiyle karar verildi.
