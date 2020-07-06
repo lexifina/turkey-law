@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/2723 E. , 2020/2103 K.
+
+"İçtihat Metni"Davacılar ... Mirasçıları 1-Mübeser ... 2-Aslı ... ile davalılar 1-... Tatil Sitesi Kalkındırma Güzelleştirme Derneği 2-... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 29.03.2017 gün ve 2016/184 E.-2017/90 K. sayılı hükmü onayan Dairemizin 03.12.2018 gün ve 2018/4224 E.-2018/4807 K. sayılı ilamı aleyhinde davacılar ile davalı ... vekillerince karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada 12.750,00 TL'nin tahsili talep edilmiş, 12.620,00 TL'ye hükmedilmiştir. 14.07.2004 gün ve 5219 sayılı Yasa'nın 2 A-e maddesiyle değiştirilen HUMK'nın 440. maddesi uyarınca 01.01.2018 tarihinden itibaren miktar ve değeri 15.910,00 TL'den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “karar düzeltme” yoluna başvurulamayacağından davacılar ile davalı ...'nın karar düzeltme dilekçelerinin REDDİNE, ödedikleri karar düzeltme peşin harçlarının istek halinde karar düzeltme isteyen davacılar ile davalı ...'ya geri verilmesine, 06.07.2020 gününde oybirliğiyle karar verildi.
