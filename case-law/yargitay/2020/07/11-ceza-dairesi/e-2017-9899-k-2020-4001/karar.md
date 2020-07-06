@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2017/9899 E. , 2020/4001 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Mahkumiyet
+
+Sanıklara yüklenen "2007 takvim yılında sahte fatura düzenleme" suçunun suç tarihinde yürürlükte bulunan 213 sayılı VUK'nin 359/b-1. maddesinde öngörülen cezasının üst sınırı itibariyle tabi olduğu 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının en aleyhe kabûlle 31.12.2007 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği, “2008-2009-2010 takvim yıllarında sahte fatura düzenleme” suçlarının yasa maddesinde öngörülen cezasının türü ve üst sınırı itibarıyla, 5237 sayılı TCK'nin 66/1-e maddesinde öngörülen 8 yıllık asli dava zamanaşımının, kesici son işlem olan sanıklar hakkında mahkumiyet hükmünün verildiği 19.04.2012 tarihinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanıklar müdafilerinin temyiz nedenleri bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkında açılan kamu davalarının gerçekleşen zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8. maddesi uyarınca DÜŞMESİNE, 06.07.2020 tarihinde oy birliği ile karar verildi.
