@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2020/1281 E. , 2020/2530 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf isteminin esastan reddi
+
+İstanbul 31. Ağır Ceza Mahkemesinin 2019/42 Esas, 2019/232 Karar sayılı ilamı ile yağma suçundan verilen mahkumiyet hükmüne karşı, o yer Cumhuriyet Savcısı, katılan ... vekili ile sanık ... ve savunmanının CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurmaları üzerine; İstanbul Bölge Adliye Mahkemesi 7. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 27.09.2019 günlü, 2019/3048 Esas ve 2019/1850 Karar sayılı "Esastan red" kararına karşı, sanık ... tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+15.04.2020 gün ve 13100 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile 5237 sayılı TCK’nin 53. maddesinde yapılan değişikliğin, infaz aşamasında gözetilmesi olanaklı görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ...’ün temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, İstanbul Bölge Adliye Mahkemesi 7. Ceza Dairesinin 2019/3048 Esas ve 2019/1850 Karar sayılı “Esastan red” hükmünün tebliğnameye uygun olarak ONANMASINA, CMK'nin 7165 Sayılı Kanun ile değişik 304. maddesi gereğince, dosyanın İstanbul 31. Ağır Ceza Mahkemesine gönderilmesine, 06.07.2020 tarihinde oy birliğiyle karar verildi.
