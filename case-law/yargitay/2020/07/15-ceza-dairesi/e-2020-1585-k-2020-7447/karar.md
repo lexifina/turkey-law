@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2020/1585 E. , 2020/7447 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : ...4. Asliye Ceza Mahkemesi'nin 11/10/2018 tarih, 2018/428 Esas, 2018/754 Karar sayılı hükmü ile TCK'nın 155/2, 43, 52, 53. maddeleri gereği mahkumiyete ilişkin kararın istinaf başvurusunun esastan reddi
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanıkların mahkumiyetine ilişkin ...4. Asliye Ceza Mahkemesi'nin 11/10/2018 tarih, 2018/428 Esas, 2018/754 Karar sayılı hükmüne yönelik sanıklar müdafii tarafından istinaf yoluna gidilmesi üzerine... Bölge Adliye Mahkemesi 10. Ceza Dairesi'nin istinaf başvurusunun esastan reddine ilişkin hüküm, sanıklar müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanıklara yüklenen ve 5237 sayılı TCK’nın 155/2. maddesinde düzenlenen hizmet nedeniyle güveni kötüye kullanma suçu nedeniyle, 24/10/2019 tarih ve 30928 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun’un 26. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. maddeleri gereğince uzlaştırma işlemleri yapılmasından sonra sonucuna göre sanıkların hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar müdafiilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan Bölge Adliye Mahkemesi hükmünün bu sebepten dolayı 5271 sayılı CMK'nın 302/2-5. maddeleri uyarınca sair hususlar incelenmeksizin BOZULMASINA, bozma kararı doğrultusunda işlem yapılmak üzere 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 8. maddesi ile değişik 304/2. maddesi uyarınca, dosyanın gereği için ...4. Asliye Ceza Mahkemesi'ne; kararın bir örneğinin de... Bölge Adliye Mahkemesi 10. Ceza Dairesi'ne iletilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 06/07/2020 tarihinde oybirliğiyle karar verildi.
