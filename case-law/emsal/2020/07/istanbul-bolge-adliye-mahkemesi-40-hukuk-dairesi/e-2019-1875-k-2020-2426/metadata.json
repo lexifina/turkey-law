@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesi",
+  "esas_no": "2019/1875",
+  "karar_no": "2020/2426",
+  "decision_date": "2020-07-06",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=583062100",
+  "source_id": "583062100",
+  "source_sha256": "45cd2d04a8c1f46c18169fccbaf043bb6601794129b8bafe045c7d49aeedb8bc",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:583062100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
