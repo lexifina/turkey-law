@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2017/3174 E. , 2020/2693 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ... ve arkadaşları, ... İlçesi ... (...) Mahallesi sınırları içinde olan, 1982 yılında yapılan kadastro sırasında tespit harici bırakılan sınırlarını belirttikleri taşınmazın irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayalı olarak adlarına tescili istemiyle dava açmıştır. Yargılama sırasında davalı ..., çekişmeli taşınmazın TMK'nın 713/6. maddesi uyarınca adına tescilini talep etmiştir. Mahkemece yapılan yargılama sonunda davanın reddine, fenni bilirkişi ... keşfi izlemeye yarar 20.10.2015 tarihli rapor krokisinde (A) harfi ile gösterilen 7.203,53 metrekare yüzölçümündeki taşınmazın davalı ... adına tesciline karar verilmiş; hüküm, davacılar ... ve arkadaşları tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 06.07.2020 gününde oybirliği ile karar verildi.
