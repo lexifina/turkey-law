@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2016/8445 E. , 2020/11816 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği, suçluyu kayırma, görevi kötüye kullanma (sanık Haydır Yıldız hakkında), 2313 sayılı Kanuna aykırılık (sanıklar ... ve ... hakkında)
+HÜKÜM : Beraat (sanık ... hakkında suçluyu kayırma, sanıklar ... ve ... hakkında 2313 sayılı Kanuna aykırılık suçlarından), mahkumiyet (sanık ... hakkında kamu görevlisinin resmi belgede sahteciliği suçundan ve görevi kötüye kullanma suçuna ilişkin eyleminin icbar suretiyle irtikap suçunu oluşturduğu kabulüyle bu suçtan)
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Sanık ... hakkında tayin olunan cezaların ayrı ayrı miktarına göre müdafin duruşmalı inceleme isteminin 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK'nın 318. maddesi uyarınca reddine, 2313 sayılı Kanuna aykırılık, resmi belgede sahtecilik ve suçluyu kayırma suçlarından doğrudan zarar görmesi söz konusu olmayan, bu nedenle hükümleri temyiz etme hakkı bulunmadığı anlaşılan Hazinenin bu suçlardan kurulan hükümlere ilişkin temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek 1412 sayılı CMUK'nın 317. maddesi uyarınca REDDİNE, CMK'nın 260/1. maddesine göre irtikap suçundan katılan sıfatını
+alabilecek surette zarar görmüş olan Hazinenin kanun yoluna başvurma hakkının bulunması ve hükmün vekili tarafından temyiz edilmesi karşısında, 3628 sayılı Kanunun 18. maddesinin verdiği yetkiye dayanılarak sadece bu suç yönünden katılma talebinin KABULÜNE, incelemenin temyiz dilekçelerinin kapsamına göre katılan Hazine vekilinin ve müdafin sanık ... hakkında irtikap suçu yönünden kurulan mahkumiyet hükmüne yönelik temyiz itirazlarıyla sınırlı ve duruşmasız yapılmasına karar verildikten sonra gereği düşünüldü:
+UYAP sisteminden temin edilen nüfus kayıt örneğinde sanığın hükümden sonra 25/09/2014 tarihinde öldüğüne dair bilgi yer aldığından, bu husus mahallinde araştırılarak sonucuna göre TCK'nın 64/1 ve CMK'nın 223/8. maddeleri uyarınca mahkemesince karar verilmesi lüzumu,
+Bozmayı gerektirmiş, katılan Hazine vekili ile sanık müdafin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA 06/07/2020 tarihinde oy birliğiyle karar verildi.
