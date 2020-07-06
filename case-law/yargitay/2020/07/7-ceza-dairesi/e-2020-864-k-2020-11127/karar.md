@@ -1,0 +1,21 @@
+7. Ceza Dairesi 2020/864 E. , 2020/11127 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Gümrük İdaresi vekilinin temyiz isteminin incelenmesinde;
+Suçtan doğrudan zarar görmeyen Gümrük İdaresi’nin davaya katılma ve hükmü temyize yetkisi bulunmadığı gibi katılmasına karar verilmesi de hükmü temyiz yetkisi vermeyeceğinden, Gümrük İdaresi adına Hazine vekilinin vaki temyiz talebinin 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 317. maddesi gereğince REDDİNE,
+II) 5271 sayılı CMK'nun 260. maddesi gereğince, katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için yasa yollarının açık olduğu gözetilip, şikayetçi ...'nın suçtan zarar görme olasılığına göre kurulan hükmü temyize hakkı bulunduğu kabul edilerek yapılan incelemede;
+Suç tarihi ve ele geçen eşyanın niteliğine göre sanığın eyleminin 4733 sayılı Yasanın 8/4. maddesi kapsamında kaldığı, ancak suç tarihinden sonra 11/04/2013 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren 6455 sayılı Yasa ile 4733 sayılı Yasanın 8/4. maddesinin yürürlükten kaldırılarak atılı suça ilişkin düzenlemenin 5607 sayılı Yasanın 3/18. maddesi kapsamı içine alındığı ve halen yürürlükte bulunan 6545 sayılı Yasa ile değişik 3/18. maddesi ile de aynı düzenlemenin korunduğu cihetle,
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine 7242 sayılı Yasanın 62.maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla,
+Suç tarihinde yürürlükte olan 4733 sayılı Yasa ile 6545 ve 7242 sayılı Yasalar ile değiştirilen 5607 sayılı Yasanın ilgili hükümlerinin (5607 sayılı Yasanın 3/18. maddesinin yollamasıyla 3/5, 3/10, 3/22 ve 5/2. maddeleri) somut olaya uygulanarak belirlenen sonuç cezalar karşılaştırılmak suretiyle sanığın/sanıkların hukuki durumunun tayin ve takdiri ile 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+Kabule göre ise;
+1. Dairemizin 07.05.2018 tarihli, 2017/10966 Esas, 2018/4833 Karar sayılı ilamına 12.02.2019 tarihli celsede uyma kararı verildiği halde bozma ilamına konu dosyada suç yeri, suçun konusu, suçun işleniş biçimi ve suç tarihleri arasında hukuki kesinti bulunmadığı da dikkate alınarak sanığın eylemlerinin aynı suç işleme kararı icrası kapsamında kaldığı ve TCK'nun 43/1. maddesinin uygulanarak karar verilmesi gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+2. Sanığın eylemi 5752 sayılı yasa ile değişik 4733 sayılı Yasa kapsamında olup, 5271 sayılı CMK'nın 237 ve 238. maddeleri uyarınca yargılamaya katılma hakkı bulunan ... vekilinin davaya katılmasına ve lehine vekalet ücreti tayin edilmesine karar verilmesi gerektiğinin gözetilmemesi,
+3. Gerekçeli karar başlığında suç tarihinin 31.01.2013 yerine "09.12.2012-22.01.2013" tarihi olarak gösterilmesi,
+4. Hapis cezası ertelenen sanığa TCK 51/8 maddesi gereğince denetim süresinin iyi halli olarak geçirilmesi halinde cezanın infaz edilmiş sayılacağı ihtarının yapılmaması,
+5. Dava konusu kaçak sigaraların 5607 sayılı Yasanın 13/1. maddesi yollamasıyla 5237 sayılı TCK'nun 54/4. maddesi uyarınca müsaderesi gerekirken yazılı şekilde karar verilmesi,
+6. Açılan davanın niteliğine göre, suçtan zarar görmeyen ve davaya katılma hakkı olmayan Gümrük İdaresi lehine vekalet ücretine hükmedilmesi,
+Bozmayı gerektirmiş, suçtan zarar gören ... vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 06.07.2020 tarihinde oy birliğiyle karar verildi.
