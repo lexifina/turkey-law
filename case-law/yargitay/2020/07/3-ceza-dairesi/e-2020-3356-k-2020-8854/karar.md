@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2020/3356 E. , 2020/8854 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama
+HÜKÜMLER : Hükmün açıklanmasının geri bırakılmasına, mahkumiyete dair
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1)Sanık hakkında müşteki ...’ı yaralama suçundan verilen hükmün açıklanmasının geri bırakılması kararına yönelik temyiz talebinin incelenmesinde;
+Sanık hakkında verilen hükmün açıklanmasının geri bırakılmasına dair karara karşı 5271 sayılı CMK'nin 231/12. maddesi gereğince itiraz kanun yoluna gidilebilecek olup, CMK'nin 264. maddesine göre de, kanun yolunun ve merciin belirlenmesinde yanılma başvuranların haklarını ortadan kaldırmayacağından, sanığın temyiz talebi itiraz niteliğinde kabul edilerek, itiraz merciince karar verilmek üzere, dosyanın incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+2) Sanık hakkında müşteki ...’ı kasten yaralama suçundan verilen mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde;
+a)Sanığın üzerine atılı 5237 sayılı TCK'nin 86/1, 86/3-e ve 87/1-d,son maddelerinde öngörülen cezanın alt sınırının 5 yıl hapis cezası olması nedeniyle, savunmasının ve savunmasının yargılamayı yapan mahkemece bizzat alınması, bunun mümkün olmaması durumunda ise SEGBİS sistemi aracılığıyla savunmasının alınması gerektiği gözetilmeden; savunmasının istinabe yoluyla başka mahkemede aldırılması suretiyle Avrupa İnsan Hakları Mahkemesinin (F.C.B. v İtalya, No: 12151/86, 28 Ağustos 1991) kararında belirtildiği üzere, Avrupa İnsan Hakları Sözleşmesinin “Adil yargılanma hakkı” başlıklı 6. maddesine, Türkiye Cumhuriyeti Anayasası'nın “Hak arama hürriyeti” başlıklı 36. maddesine ve 5271 sayılı CMK'nin 196/2. maddesine muhalefet edilerek sanığın savunma hakkının kısıtlanması,
+b) Yargıtay Ceza Genel Kurulunun 25.04.2017 tarih ve 2015/1167 Esas ve 2017/247 Karar sayılı kararında da belirtildiği üzere, sanığa ek savunma hakkı tanınmadan, iddianamede gösterilmeyen 5237 sayılı TCK'nin 87/1-son maddesinin uygulanması suretiyle, Avrupa İnsan Hakları Mahkemesinin (Pelissier ve Sassi/Fransa, No: 25444/94, P. 67, Sadak ve diğerleri/Türkiye No: 29900/96, 29901/96, 29902/96, 29903/96, 17.07.2001) sayılı kararları ile, Avrupa İnsan Hakları Sözleşmesinin “Adil yargılanma hakkı” başlıklı 6. maddesine, Türkiye Cumhuriyeti Anayasası'nın “Hak arama hürriyeti” başlıklı 36. maddesine ve yine 5271 sayılı CMK’nin 226. maddesine muhalefet edilerek sanığın savunma hakkının kısıtlanması,
+c) Kabule göre, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+d)Adli emanetin 2014/1190 sırasında kayıtlı bir adet bıçağın TCK’nin 54. maddesi uyarınca müsaderesi ya da sahibine iadesi yönünde bir karar verilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle, 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun’un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, 07.07.2020 gününde oy birliğiyle karar verildi.
