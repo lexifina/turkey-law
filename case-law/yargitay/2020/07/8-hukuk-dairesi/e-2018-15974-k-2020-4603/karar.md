@@ -1,0 +1,19 @@
+8. Hukuk Dairesi 2018/15974 E. , 2020/4603 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Elatmanın Önlenmesi, Ecrimisil
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup hükmün davacı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+KARAR
+Davacı vekili, vekil edeninin kayden paydaşı olduğu 181 ada 51 parsel sayılı taşınmazı davalının uzun bir süreden beri değirmen kurmak ve işletmek sureti ile kullandığını belirterek, dava konusu taşınmaza davalı tarafından yapılan müdahalenin men'ine ve dava tarihinden geriye doğru hesaplanacak olan 10 yıllık ecrimisil tazminatının davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, dava konusu taşınmazın tapuda davacı adına kayıtlı olmasına rağmen aslında davalı ve kardeşleri adına alındığını, söz konusu yerin işletmesini oğlu ...'in yaptığını, ecrimisil tazminatında 5 yıllık zamanaşımı süresinin olduğunu belirterek davanın reddini savunmuştur.
+Mahkemece, taraflar arasında daha önceden kurulmuş adi ortaklığın bulunduğu işletilen değirmenin başlangıçtan itibaren tarafların birlikte rızası ile faaliyetlerine devam ettiği ve herhangi bir hukuksuz elatma olmadığı gerekçesi ile davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dava, çaplı taşınmaza elatmanın önlenmesi ve ecrimisil isteklerine ilişkindir.
+1.Davacı vekilinin ecrimisil talebinin reddine ilişkin temyiz isteklerinin incelenmesinde,
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, mevcut deliller mahkemece takdir edilerek karar verildiğine ve takdirde bir isabetsizlik bulunmadığına, davalının dava konusu yeri kullanmasının aradan geçen süre gözönüne alındığında rızaya dayalı olmasına, bu nedenle de davalının kötüniyetinden bahsedilemeyeceğine göre, davacı vekilinin ecrimisil talebinin reddine yönelik temyiz itirazları yerinde görülmemiştir.
+2. Davacı vekilinin elatmanın önlenmesi talebinin reddine ilişkin temyiz isteklerinin incelenmesinde;
+Tüm dosya içeriği ve toplanan delillerden, dava konusu 181 ada 51 parsel sayılı taşınmazın dörtte bir hissesinin davacı adına tapuda kayıtlı olduğu, davalının kayıttan ve mülkiyetten kaynaklanan bir hakkının olmadığı anlaşılmaktadır.
+Mahkemece her ne kadar yazılı gerekçe ile davanın reddine karar verilmiş ise de, Mahkemenin bu gerekçesine katılma imkanı bulunmamaktadır.
+Şöyle ki; 4721 sayılı Türk Medeni Kanunu’nun (TMK) 683. maddesinde; malikin hukuk düzeninin sınırları içerisinde o şey üzerinde dilediği gibi kullanma, tasarrufta bulunma, yararlanma yetkilerine sahip olduğu, malını haksız olarak elinde bulunduran kişiye karşı her türlü elatmanın önlenmesi davası açabileceği öngörülmüştür.
+Somut olaya gelince; dosyaya yansıyan belge ve beyanlardan, çekişme konusu taşınmazın kayden davacıya ait olduğu, davalının kayıttan ve mülkiyetten kaynaklanan bir hakkının bulunmadığı, davalının taşınmazı muvafakata dayalı olarak tasarruf ettiği dosya kapsamı ile sabittir. Ancak, dava açılmış olmakla muvafakatin geri alındığının kabulü gerekir. Hal böyle olunca, davacının mülkiyet hakkına üstünlük tanınmak suretiyle, dava konusu taşınmaza davalının müdahalesinin önlenmesine karar verilmesi gerekirken, yazılı ve yerinde olmayan gerekçelerle reddine karar verilmesi doğru olmamıştır.
+SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan kararın (2) sayılı bentte açıklanan nedenle 6100 sayılı HMK'nin Geçici 3. maddesi yollaması ile HUMK’un 428. maddesi uyarınca BOZULMASINA, sair temyiz itirazlarının (1) nolu bentte açıklanan nedenlerle reddine, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine ve peşin harcın istek halinde temyiz edene iadesine 07.07.2020 tarihinde oy birliğiyle karar verildi.
