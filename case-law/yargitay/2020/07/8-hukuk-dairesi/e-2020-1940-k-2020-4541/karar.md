@@ -1,0 +1,14 @@
+8. Hukuk Dairesi 2020/1940 E. , 2020/4541 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Ecrimisil
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün bir kısım davalılar ... ve ... vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+K A R A R
+Davacılar vekili, tarafların dava konusu taşınmazda müşterek malik olduklarını, davalıların anılan taşınmazın mahsulünü topladığını ve üzerindeki evi kullandığını, davacıların kullanımına ise engel olduklarını ileri sürerek ecrimisile karar verilmesini talep etmiştir.
+Davalılar vekili, davanın reddini savunmuştur.
+Mahkemece, 19.07.2016 tarihli 4 nolu celsede; davanın kısmen kabul kısmen reddi ile davalılardan ecrimisil tahsiline şeklinde hüküm fıkrası kurulmuş; ancak gerekçeli kararda, kısa karardan farklı olarak tapu iptali ve tescile hükmedilmiştir.
+Dava, ecrimisil istemine ilişkindir.
+10.04.1992 tarihli ve 7/4 sayılı İçtihadı Birleştirme Kararı, hakimin tefhim etmiş olduğu kısa kararla gerekçeli kararın uyum içinde olmasını öngörmektedir. Kısa kararda hükmedilen yükümlülük ile gerekçeli kararda hüküm altına alınmış yükümlüğünün farklı olması çelişki teşkil etmektedir. Yargı erkinin görev ve yetkisi, Anayasa ile yasaları amaçlarına uygun olarak yorumlayıp uygulamak, keza İBK'nin bağlayıcılığını gözetmekten ibarettir. Kısa kararla gerekçeli karar arasındaki çelişkiye cevaz verilmemesinin amacı, kamunun mahkemelere olan güveninin sarsılmamasına yöneliktir. Tefhim edilen hüküm başka, gerekçeli karardaki hüküm başka ise, bu durumun mahkemelere olan güveni sarsacağı tartışmasızdır. Öyle ki; İBK ile bu konuya çok büyük bir önem verilmiş, çelişkinin varlığı tespit edildiği takdirde başka bir incelemeye gerek görülmeksizin ve tarafların bu konuyu temyiz sebebi yapıp yapmadıklarına bakılmaksızın kararın salt bu nedenle bozulması gerektiğine işaret edilmiştir.
+Açıklanan bu sebeple; hüküm, Hukuk Muhakemeleri Kanunu'nun 294/3. maddesine aykırılık teşkil ettiğinden 10.04.1992 tarihli ve 1991/7 Esas, 1992/4 Karar sayılı Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu Kararı uyarınca, kısa karar ile gerekçeli karar arasındaki çelişkinin giderilmek ve önceki hüküm ile bağlı kalınmaksızın yeni bir hüküm kurulmak üzere kararın bozulmasına karar vermek gerekmiştir.
+SONUÇ : Hükmün 6100 sayılı HMK'nin Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'un 428. maddesi uyarınca BOZULMASINA, bozma nedenine göre, sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, peşin harcın istek halinde temyiz edene iadesine, 07.07.2020 tarihinde oy birliğiyle karar verildi.
