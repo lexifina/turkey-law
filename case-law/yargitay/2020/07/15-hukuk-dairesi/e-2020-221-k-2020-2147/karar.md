@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2020/221 E. , 2020/2147 K.
+
+"İçtihat Metni"Davacı . Şti. ile davalılar 1-... 2-... 3-... 4-... 5-... 6-... arasındaki davadan dolayı ... 6. Asliye Hukuk Hakimliğince verilen 18.10.2017 gün ve 2014/501 E.-2017/236 K. sayılı hükmü onayan Dairemizin 07.01.2018 gün ve 2018/1543 E.-2019/9 K. sayılı ilamı aleyhinde davalılar ... ve ..., ..., ..., ... vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış, eksiklik nedeniyle mahalline iade edilen dosya ikmâl edilerek gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre davalılar ... ve ..., ..., ..., ...'ın HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezası ile bakiye 20,80 TL red harcının karar düzeltme isteyen davalı ...'a, 384,00 TL para cezası ile bakiye 20,80 TL red harcının karar düzeltme isteyen davalılar ..., ..., ..., ...'a yükletilmesine, 07.07.2020 gününde oybirliğiyle karar verildi.
