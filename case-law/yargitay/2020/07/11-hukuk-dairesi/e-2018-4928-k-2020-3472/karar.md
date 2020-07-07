@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2018/4928 E. , 2020/3472 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 14. Asliye Ticaret Mahkemesi'nce verilen 10/05/2016 gün ve 2016/143 - 2016/300 sayılı kararı onayan Daire'nin 22/05/2018 gün ve 2016/12029 - 2018/3825 sayılı kararı aleyhinde davacı ... tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacılar, Şerefoğlu İnş. Tic. Ltd. Şti. ortakları olduklarını, Ankara 5. Asliye Ticaret Mahkemesinin 05/01/2016 tarihli kararı ile şirketin genel kurulunun toplantıya çağrılması için ...'na yetki verdiğini, alınan yetkiye istinaden 26/01/2016 tarihinde yapılan genel kurulda alınan karar gereğince, ...'nun hissedarlığının reddi ile adı hisselerinin davacı ... tarafından bedel karşılığı alınması ve 10 yıl süre ile müdür seçilmesine ilişkin kararın tescil ve ilanını Ticaret Sicil Memurluğundan talep ettiğini, davalı ... Memurluğu'nun taleplerini reddettiğini ileri sürerek, şirketin 26.01.2016 tarihli genel kurulunda alınan şirket ortağı ...'na ait %25,50 hissesinin davacı ... adına alınmasının ve davacı ...'nun 10 yıl süre ile şirket müdürü seçilmesinin kesin tesciline karar verilmesini talep ve dava etmiştir.
+Davalı, davanın reddini savunmuşlardır.
+Mahkemece iddia, savunma ve tüm dosya kapsamına göre davanın reddine dair verilen karar davacı ...’nun temyizi üzerine Dairemizce onanmıştır.
+Davacı ... bu kez karar düzeltme talebinde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı ...'nun HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı ...'nun karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 38,50 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 477,45 TL para cezasının karar düzeltilmesini isteyen davacı ...'ndan alınarak Hazine'ye gelir kaydedilmesine, 07/07/2020 tarihinde oybirliğiyle karar verildi.
