@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2020/1297 E. , 2020/2551 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+Sanıklar ..., ..., ... hakkında mağdurlar ..., ..., ..., ..., ..., ..., ..., ..., ...’ye karşı; sanık ... hakkında mağdurlar ..., ..., ..., ...’a karşı; nitelikli yağma suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Sakarya 3. Ağır Ceza Mahkemesinin 09.07.2019 günlü, 2019/115 esas ve 2019/305 karar sayılı kararı ile nitelikli yağma suçlarından verilen mahkumiyet hükümlerine karşı, sanıklar ..., ..., ..., ... ve savunmanlarının CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Sakarya Bölge Adliye Mahkemesi 4. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 26.09.2019 gün, 2019/2225 esas ve 2019/1647 karar sayılı "İstinaf başvurularının esastan reddi" kararına karşı, sanıklar ..., ..., ..., ... ve savunmanları tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçelerinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+15.04.2020 gün ve 13100 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanunun 10. maddesi ile 5237 sayılı TCK'nin 53. maddesinde yapılan değişikliğin, infaz aşamasında gözetilmesi olanaklı görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanıklar ..., ..., ..., ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanıklar ..., ..., ..., ... ve savunmanlarının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle,Sakarya Bölge Adliye Mahkemesi 4. Ceza Dairesinin 26.09.2019 gün, 2019/2225 esas ve 2019/1647 karar sayılı esastan red hükmünün tebliğnameye uygun olarak ONANMASINA, dosyanın ilk derece mahkemesine gönderilmesine, 07/07/2020 tarihinde oy birliğiyle karar verildi.
