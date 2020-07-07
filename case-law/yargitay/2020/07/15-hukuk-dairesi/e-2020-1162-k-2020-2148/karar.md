@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2020/1162 E. , 2020/2148 K.
+
+"İçtihat Metni"Davacı ...A.Ş.'ye izafeten... A.Ş. ile davalılar ... İnş. ve Tic. Ltd. Şti. vs. arasındaki davadan dolayı... 3. Asliye Ticaret Mahkemesince verilen 06.10.2015 gün ve 2006/479 E.-2015/724 K. sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmiş, eksiklik nedeniyle mahalline iade edilen dosya gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosya temyiz incelemesi yapılmak üzere Dairemize gönderilmiş ise de;
+Dairemizin 09.09.2019 tarih ve 2018/117 Esas, 2019/3402 Karar sayılı geri çevirme kararından önceki, 21.12.2017 tarihli temyiz formunda dosya içeriğinin, 2006/479 Esas sayılı dosya (eki olarak 2 klasör, 2 dosya) ... 7. Asliye Ceza Mahkemesi’nin 2006/332 sayılı dosyasının (2 klasör ve 1 dosyadan ibaret) gönderilmesine rağmen geri çevirme kararı sonrasında sadece 2006/479 Esas sayılı dava dosyasının gönderildiği anlaşıldığından, eksik olarak gönderildiği anlaşılan 2006/479 sayılı dosyasının eki olan 2 klasör 2 dosyanın ve ... 7. Asliye Ceza Mahkemesi’nin 2006/332 sayılı dosyasının eki olan 2 klasör ve 1 dosyanın gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 07.07.2020 gününde oybirliğiyle karar verildi.
