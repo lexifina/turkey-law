@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2020/1624 E. , 2020/6587 K.
+
+"İçtihat Metni"MAHKEMESİ : Kayseri Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın dosyası Dairemize gönderilmiş olup, dava dosyası için düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1-Dairemizin 03.03.2020 tarihli eksiklik talep yazısında Kayseri 7. İcra Müdürlüğünün 2019/4223 E. sayılı takip dosyasına sunulduğu anlaşılan 04291 yevmiye numaralı vekaletnamenin takip dosyasına uyaptan kaydedildiği tarih ve takip dosyasına sunulan vekalet harcı tarihinin tespit edilerek bildirilmesi istenilmiş olup mahkemesince verilen 04.03.2020 tarihli cevapta söz konusu vekaletnamenin mahkemenizin 2019/725 E. sayılı dosyasına uyaptan keydedildiği tarihin bildirildiği anlaşılmıştır. 04291 yevmiye numaralı vekaletnamenin Kayseri 7. İcra Müdürlüğü'nün 2019/4223 E. sayılı takip dosyasına uyaptan kayıt tarihi ve varsa takip dosyasına sunulan vekalet harcı tarihinin tespiti ile uyapa kaydedilmemiş ise buna ilişkin bilginin eklenerek birlikte gönderilmesi,2-17.04.2019 tarih itibari ile davacı şirketlerin ticaret siciline kayıtlı adreslerinin tespit edilerek bildirilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 07/07/2020 gününde oybirliğiyle karar verildi.
