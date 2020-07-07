@@ -1,0 +1,51 @@
+T.C.
+ANTALYA
+4. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2019/573 Esas
+KARAR NO : 2020/324
+
+DAVA : İtirazın İptali
+DAVA TARİHİ : 20/11/2019
+KARAR TARİHİ : 07/07/2020
+
+Mahkememizde görülmekte olan itirazın iptali davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ :
+TALEP :
+Davacı vekili dava dilekçesinde özetle; taraflar arasında yapılan ... tarihli sözleşme gereğince davacının davalıya iş güvenliği uzmanlığı hizmeti ve işyeri hekimliği uzmanlığı hizmeti verildiğini, buna ilişkin faturalar düzenlendiğini, davalının bakiye ... TL hizmet bedeli borcunun kaldığını, alacağın tahsili için Antalya ... İcra Müdürlüğü'nün .../... E. Sayılı takip dosyası ile icra takibi yapıldığını itirazla takibin durdurulmasına karar verildiğini, itirazın iptaline ve icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
+CEVAP :
+Davalı vekili cevap dilekçesinde özetle; davacının sözleşme şartlarını yerine getirmediğini, ispat yükünün davacıda olduğunu, icra inkar tazminatı talebi şartlarının oluşmadığını belirterek davanın reddine karar verilmesini talep etmiştir.
+DAVA :
+Dava, 2004 sayılı İcra ve İflas Kanunun 67. maddesine dayanan itirazın iptali istemli davadır.
+DELİLLERİN DEĞERLENDİRMESİ:
+Dava, 2004 sayılı İcra ve İflas Kanunun 67. maddesinde belirtilen 1 yıllık süre içerisinde, 6102 sayılı Türk Ticaret Kanunun 4. ve 5. maddeleri gereğince görev kurallarına; 6100 sayılı Hukuk Muhakemeleri Kanunun 5 vd. maddelerinde belirtilen yetki kurallarına uygun olarak görevli ve yetkili Antalya Asliye Ticaret Mahkemesinde açılmıştır.
+Antalya ... İcra Müdürlüğü'nün .../... E. sayılı takip dosyasının incelenmesinde; alacaklının davacı, borçlunun davalı olduğu, ... TL için takip başlatıldığı, davalı borçlunun takibe itiraz ettiği görülmüştür.
+Tarafların ticari defter ve belgeleri üzerinde inceleme yapılmasına karar verilmiş, davacının ticari defterlerini sunması üzerine davacının ticari defter ve belgeleri üzerinde mali müşavir bilirkişi tarafından yapılan inceleme sonucunda bilirkişi ...'ın ... tarihli raporunda özetle; "...Davacının ve davalının ibraz edilen ilgili dönem ticari defterlerinin usulüne uygun tutulduğunu, davacı tarafından düzenlenmiş olan faturaların ... TL olarak birbiriyle eşit olduğunu, davacının kayıtlarına göre davalının yapmış olduğu ödemelerin ... TL olduğu, davalıdan ... TL alacaklı olduğu, davalının yasal kayıtlarına göre ... TL ödeme kaydının bulunduğunu buna göre; ... TL borcu olduğu, bu durumda davacının iddiasına konu defter kayıtlarının lehine delil vasfında olmadığını, dava konusu faturaların VUK'ta belirtilen bildirim hadlerini aşmaması nedeniyle BA ve Bs formlarında beyan edilmediği, faturaların tümünün açık fatura olarak düzenlendiğini..." şeklinde rapor ve tespit edilmiştir.
+İtirazın iptali davası 2004 sayılı İcra İflas Kanunun 67. maddesinde “(Değişik birinci fıkra: 17/7/2003-4949/15 md.) Takip talebine itiraz edilen alacaklı, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının varlığını ispat suretiyle itirazın iptalini dava edebilir. (Değişik: 9/11/1988 - 3494/1 md.) Bu davada borçlunun itirazının haksızlığına karar verilirse borçlu; takibinde haksız ve kötü niyetli görülürse alacaklı; diğer tarafın talebi üzerine iki tarafın durumuna, davanın ve hükmolunan şeyin tahammülüne göre, red veya hükmolunan meblağın yüzde yirmisinden aşağı olmamak üzere, uygun bir tazminatla mahkum edilir. İtiraz eden veli, vasi veya mirasçı ise, borçlu hakkında tazminat hükmolunması kötü niyetin sübutuna bağlıdır. (Mülga dördüncü fıkra: 17/7/2003-4949/103 md.) Birinci fıkrada yazılı itirazın iptali süresini geçiren alacaklının umumi hükümler dairesinde alacağını dava etmek hakkı saklıdır. (Ek fıkra: 2/7/2012-6352/11 md.) Bu Kanunda öngörülen icra inkar tazminatı, kötü niyet tazminatı ve benzeri tazminatların tespitinde, takip talebi veya davadaki talep esas alınır.” şeklinde düzenlenmiştir.
+Borçlunun itirazı üzerine takibin durması ile birlikte alacaklı açtığı itirazın iptali davasında takip talebinde talep ettiği alacağının bulunduğunu ispat külfeti bizzat kendisindedir. Ancak davalı borçlunun icra dairesinde vermiş olduğu itiraz dilekçesinin içeriği yada cevap dilekçesinin içeriğine göre ispat külfeti yer değiştirebilecektir.
+İtirazın iptali davasında icra inkar tazminatına karar verilebilmesi için; geçerli bir ilamsız icra takibinin bulunması, borçlunun süresi içinde ödeme emrine itiraz etmiş olması, süresi içinde açılmış bir itirazın iptali davası olması, icra inkar tazminatı talep edilmiş olması ve alacağın likit olması gerekir. Alacak belgeye ise alacak likit (muayyen, belirlenebilir) nitelikte bulunduğundan 2004 sayılı İcra ve İflas Kanunun 67/2. maddesi uyarınca davacı lehine icra inkar tazminatına hükmedilmesi gerekir (Yargıtay 19. Hukuk Dairesi'nin 24/11/2016 tarih 2016/4405E. 2016/15076K. sayılı kararı). Fatura alacağı likit, bir başka ifade ile bilinebilir, belirlenebilir alacaktır (Yargıtay 19. Hukuk Dairesi'nin 20/06/2016 tarih 2016/2941E. 2016/10949K. sayılı kararı).
+Taraflar arasında yazılı bir cari hesap sözleşmesi bulunmadığında, aradaki ilişkinin açık hesap ilişkisi olarak değerlendirilebilecektir ve yalnızca takibe konu faturaların ve faturalara ilişkin ödemelerin taraf defterlerinde kayıtlı olup olmadığı hususunda bilirkişi incelemesi yaptırılması gerekir (Yargıtay Hukuk Genel Kurulu'nun 25/04/2018 tarih 2017/19-903E. 2018/974K. sayılı kararı).
+6102 sayılı Türk Ticaret Kanun' da ticari defterlerle ispata ilişkin hükümlere yer verilmemiştir. 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 222. maddesi “Ticari Defterlerin İbrazı ve Delil olması” başlığı altında ticari defterlerle ispata ilişkin hükümler getirmiştir.
+Yargıtay uygulanmasına göre; 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 222. maddesi gereğince; ticari davalarda, yani iki tarafın tacir olduğu ve dava konusunun ticari işletmeleri ile ilgili olduğu davalarda, ticari defterler ile sözleşme ilişkisinin veya alacak miktarının ispatı mümkündür. Ticari defterler kesin delillerdendir. Yasa'da delil vasfı taşıdığı takdirde aksinin yazılı veya kesin delillerle ispatı gerektiği düzenlenmiş olduğundan, yasanın ticari defterleri kesin delildir (Yargıtay 15. Hukuk Dairesi'nin 26/09/2018 tarih 2018/2696E. 2018/3431K. sayılı kararı).
+Ticari defterler, kanunda öngörülen şartlara uygun tutulmuş olsun ya da olmasın, sahibi aleyhine her zaman delil olurlar (Ceyhun, Deniz; Ticari Defterlerin Delil Olma Niteliği, Ankara 2017, s. 117 vd.; Yargıtay 19. Hukuk Dairesi'nin 07/02/2019 tarih 2018/748E. 2019/762K. sayılı kararı).
+Davamıza gelince; davacı cari hesap alacağına istinaden ilamsız takiplere mahsus icra takibi yapmış, borçlunun itirazı üzerine itirazın iptali istemi ile dava açmıştır. Taraflar arasında yazılı bir cari hesap sözleşmesi bulunmadığından, aradaki ilişkinin açık hesap ilişkisi olarak değerlendirilebilecektir. Tarafların ticari defterini inceleyen Mali Müşavir ...'ın ... tarihli raporuna göre, davacı tarafından düzenlenen faturalar her iki tarafın ticari defterinde eşit olarak ... TL olarak yer almakla birlikte ödeme tutarlarına ilişkin farklılıklar bulunmaktadır. Davacı tarafın kayıtlarına göre; davalı ... TL ödeme yapmış ise de, davalı kayıtlarına göre; yapılan ödeme miktarı ... TL'dir. Bu bakımdan, davacının defterlerine göre; davacı davalıdan ... TL, davalının defterlerine göre; ... TL alacaklıdır. Borçlunun itirazı üzerine takibin durması ile birlikte alacaklı açtığı itirazın iptali davasında takip talebinde talep ettiği alacağının bulunduğunu ispat külfeti bizzat kendisindedir. Ticari defterler, kanunda öngörülen şartlara uygun tutulmuş olsun ya da olmasın, sahibi aleyhine her zaman delil olurlar. İspat yükü üzerinde bulunan davacı tarafın daha az alacak içeren ticari defterine göre, davacı davalıdan ... TL alacaklı olduğu sonucuna varılmıştır. Geçerli bir ilamsız icra takibinin bulunmuş, borçlunun ise süresi içinde ödeme emrine itiraz etmiş olması, süresi içinde açılmış bir itirazın iptali davası olması, icra inkar tazminatı talep edilmiş olması ve alacağın likit olması nedeniyle icra inkar tazminatının davalıdan alınarak davacıya verilmesi yönününde karar verilerek aşağıdaki gibi hüküm kurulmuştur.
+HÜKÜM : Yukarıda açıklanan nedenlerle;
+1. Davacının davasının kısmen KABUL kısmen REDDİNE,
+2. Davalının Antalya ... İcra Müdürlüğü'nün .../... esas sayılı takip dosyasına yaptığı itirazın ... TL yönünden İPTALİNE, takibin bu miktar üzerinden DEVAMINA,
+3. 2004 Sayılı İİK nun 67. maddesi uyarınca alacağın % 20 si oranında tespit edilen ... TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine,
+4. Fazlaya ilişkin taleplerin REDDİNE,
+5. 492 sayılı Harçlar Kanunu gereğince hesaplanan ... TL karar ve ilam harcından peşin alınan ... TL harcın mahsubu ile bakiye ...TL'nin davalıdan alınarak hazineye gelir kaydına,
+6. Arabulucuk başvuru dosyasında arabulucuya Bakanlık Bütçesinden karşılanarak ödenen ... TL'nin kabul ve ret oranları nazara alınarak takdiren ... TL'sinin davalıdan alınarak hazineye gelir kaydına, ... TL'nin ise davacıdan alınarak hazineye gelir kaydına,
+7. Davacı tarafından yatırılan ... TL'nin davalıdan alınarak davacıya verilmesine.
+Davacı tarafından yapılan ... TL posta ve bilirkişi masrafının kabul ve ret oranları nazara alınarak takdiren ... TL'nin davalıdan alınarak davacıya verilmesine, bakiye kısmın davacı üzerinde bırakılmasına,
+8. Davalı yargılama gideri yapmadığından bu konuda karar verilmesine yer olmadığına,
+9. Davacı kendisini vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunan AAÜT gereğince hesap ve takdir olunan ... TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+10. Davalı kendisini vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunan AAÜT gereğince hesap ve takdir olunan ... TL vekalet ücretinin davacıdan alınarak davalıya verilmesine,
+11. Kararın kesinleşmesine müteakip davacının ve davalının yatırdığı yargılama giderinin artması durumunda giderleri yatıran davacıya ve davalıya iadesine,
+Dair; davacı vekilin yüzüne karşı davalının yokluğunda kararın tebliğinden itibaren 2 hafta içerisinde Antalya Bölge Adliye Mahkemesi nezdinde istinaf kanun yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı. 07/07/2020
+
+Katip ...
+¸e-imzalıdır
+
+Hakim ...
+¸e-imzalıdır
