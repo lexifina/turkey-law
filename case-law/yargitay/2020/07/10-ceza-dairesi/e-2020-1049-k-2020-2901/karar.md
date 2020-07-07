@@ -1,0 +1,10 @@
+10. Ceza Dairesi 2020/1049 E. , 2020/2901 K.
+
+"İçtihat Metni"Mahkeme : ADANA Bölge Adliye Mahkemesi 5. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : İstinaf başvurusunun düzeltilerek esastan reddi
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Dairemizin 31/10/2018 tarihli 2018/3947 esas ve 2018/7544 sayılı kararı ile verilen iade kararı sonrası Adana Bölge Adliye Mahkemesi 5. Ceza Dairesinin 13/11/2018 tarihli 2018/977 esas ve 2018/988 karar sayılı ek kararı ile verilen istinaf başvurusunun düzeltilerek esastan reddi kararının sanık müdafiine usulüne uygun olarak tebliğ edilmesine rağmen dosya kapsamında herhangi bir temyiz talebi bulunmadığından sanık ... hakkındaki hüküm temyiz incelemesi dışında tutulmuştur,
+Dairemizin 31/10/2018 tarihli 2018/3947 esas ve 2018/7544 sayılı kararı ile verilen iade kararı sonrası Adana Bölge Adliye Mahkemesi 5. Ceza Dairesinin 13/11/2018 tarihli 2018/977 esas ve 2018/988 karar sayılı ek kararı ile verilen istinaf başvurusunun düzeltilerek esastan reddi kararının 30/11/2018 tarihinde usulüne uygun olarak sanık ... müdafiine tebliğ edilmesine rağmen sanık müdafiinin herhangi bir temyiz talebinde bulunmadığı, Dairemizce 06/11/2019 tarihli 2019/841 esas ve 2019/7058 sayılı kararı ile sanık ... müdafiinin temyiz dilekçesinin dosyada bulunmadığı mevcut ise dosyaya eklenmesinin sağlanması için verilen iade kararı üzerine ise mahkemece daha önce tebliğ edilmiş olmasına rağmen sehven yeniden sanık müdafiine 12/12/2019 tarihinde tebliğ edilen hükmün sanık müdafii tarafından 20/12/2019 tarihinde temyiz edildiği anlaşılmış ise de mahkemece sehven yeniden yapılan tebliğin temyiz süresini yeniden başlatmayacağından, 30/11/2018 tarihinde usulüne uygun olarak tebliğ edilen hükme yönelik 15 günlük yasal temyiz süresinden sonra 20/12/2019 tarihinde yapılan temyiz isteğinin 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİNE, dosyanın Mersin 5. Ağır Ceza Mahkemesine, kararın bir örneğinin ise Adana Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına verilmesine, 07/07/2020 tarihinde oybirliğiyle karar verildi.
