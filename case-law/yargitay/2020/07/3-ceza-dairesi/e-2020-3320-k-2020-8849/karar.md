@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2020/3320 E. , 2020/8849 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama
+HÜKÜMLER : Mahkumiyetlere dair
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Oluşa ve dosya kapsamına göre; mağdur ... ile müşteki ...'ın arkadaş oldukları, suç tarihinde birlikte alkol aldıktan sonra ...'ın kullandığı araçla...Minare Cami civarında bulunan kahvede çay içmek için durdukları, aracı park ettikleri sırada arkalarından gelen araçtan inen aralarında sanık ...'ın da bulunduğu 4-5 şahsın müşteki ve mağdura bıçakla saldırdıkları, bir kısım sanıkların tespit edilemediği ve müşteki ile mağdurun bıçakla yaralandıkları, her ne kadar müşteki ...alınan ifadesinde; “sanık ...'i olay anında görmediğini ve daha önceden de tanımadığını” beyan etmiş ise de, mağdur ... aşamalarda alınan istikrarlı ifadelerinde, “kendilerine saldıranlar arasında sanık ...'in bulunduğunu, ancak bıçağı onun vurup vurmadığını bilmediğini” beyan ettiği gibi, 05.03.2011 tarihli Teşhis Tutanağı’nda; “sanık ... isimli şahsın olayda bulunan şahıs olduğunu kesin ve net olarak teşhis ettiği”, bu haliyle sanık ...’in kimliği tespit edilemeyen diğer sanıklarla birlikte fiil üzerinde ortak hakimiyet kurup iştirak iradesi içinde müşteki ve mağduru yaraladığı olayda, sanık ...’in 5237 sayılı TCK’nin 37/1. maddesi uyarınca mağdur ve müştekinin bıçakla yaralanması eyleminden cezalandırılmasına ilişkin mahkemenin kabul, gerekçe ve uygulamasında bir isabetsizlik görülmediğinden, tebliğnamenin bozma düşüncesine iştirak edilmemiştir.
+Kasıtlı suçtan verilen hapis cezalarının kanuni sonucu olarak, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre o yer Cumhuriyet savcısının temyiz sebeplerinin reddiyle hükümlerin isteme aykırı ONANMASINA, 07.07.2020 gününde oy birliğiyle karar verildi.
