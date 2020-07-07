@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2020/273 E. , 2020/1689 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürme, kasten yaralama
+HÜKÜM : ... 1. Ağır Ceza Mahkemesinin 19/12/2018 tarih ve 2017/144 esas, 2018/920 karar sayılı ilamı ile sanıklar hakkında ayrı ayrı kasten öldürme suçundan TCK'nin 37. maddesi delaletiyle TCK'nin 81/1, 29, 62, 53. maddeleri uyarınca 14 yıl 2 ay hapis cezası; sanık ... hakkında katılan ...'a yönelik kasten yaralama suçundan TCK'nin 86/2, 3-e, 29,62, 53, 54/1. maddeleri uyarınca 5 ay hapis cezası, hak yoksunluğu, müsadere ve katılanlar lehine vekalet ücretine ilişkin hükmün sanıklar müdafileri ve katılanlar vekili tarafından istinafı üzerine istinaf başvurularının esastan reddine.
+
+TÜRK MİLLETİ ADINA
+
+Sanıklar ... ve ... müdafilerinin yerinde görülmeyen duruşmalı inceleme talebinin hüküm tarihinde yürürlükte olan 5271 sayılı CMK’nin 299. maddesi uyarınca reddine karar verilmiştir.
+Sanık ... hakkındaki katılan ...'ye yönelik kasten yaralama suçu suçu nedeniyle verilen hükmün sanık ... müdafii ve katılanlar vekili tarafından tarafından temyizi üzerine incelenmesinde, yerel mahkemece hükmolunan cezanın miktarı gözetildiğinde istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararının 5271 sayılı CMK'nin 286/2-a maddesi uyarınca temyizi mümkün olmadığından, ayrıca suçtan doğrudan doğruya zarar görmeyen, katılanlar ... ve ...'ın davaya katılma ve hükmü temyiz hakkı bulunmadığından, 5271 sayılı CMK'nin 298. maddesi gereğince temyiz istemlerinin REDDİNE karar verilmiştir.
+Sanıklar ... ve ... hakkında maktul ...'yi kasten öldürme suçlarından kurulan hükümlerin katılanlar vekili ve sanıklar müdafilerinin temyizi üzerine yapılan incelemede;
+İzmir Bölge Adliye Mahkemesi 1. Ceza Dairesinin 21/03/2019 gün ve 2019/745 esas, 2019/664 sayılı kararında isabetsizlik görülmemiş olduğundan, sanık ... ve müdafiinin, sübuta, sanığın olay yerinde olmadığına, otopsi raporunun dikkate alınması gerektiğine; sanık ... müdafiinin, eksik incelemeye, meşru müdafaaya, haksız tahrikte indirim oranına; katılanlar vekillerinin, olayda haksız tahrik olmadığına ilişkin ve yerinde görülmeyen temyiz itirazlarının tebliğnamedeki düşünce gibi ESASTAN REDDİNE, aynı Kanunun 304/1.maddesi uyarınca dosyanın ... 1. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin İzmir Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Bassavcılığına TEVDİİNE, 07/07/2020 gününde oy birliği ile karar verildi.
