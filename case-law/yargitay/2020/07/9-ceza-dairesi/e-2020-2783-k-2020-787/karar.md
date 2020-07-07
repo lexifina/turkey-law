@@ -1,0 +1,11 @@
+9. Ceza Dairesi 2020/2783 E. , 2020/787 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Görevi kötüye kullanmak
+Hüküm : TCK'nın 257/2, 62/1, 50/1-a, 52/2 maddeleri uyarınca 1500 TL adli para cezası
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre katılan ve sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+5271 sayılı CMK'nın 5728 sayılı Kanun ile değişik 231/5. maddesi uyarınca 2 yıl veya daha az süreli hapis veya adli para cezasına ilişkin mahkûmiyet hükmünün açıklanmasının geri bırakılmasına karar verilebilmesi için, sanığın daha önce kasıt bir suçtan mahkûm olmamış bulunması, mahkemece sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması, sanığın kabul etmesi ve suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi gerekmektedir. İncelenen dosyada sanığa yüklenen "görevi kötüye kullanma" suçu nedeniyle sanığın hukuksal durumunun belirtilen yasal ölçütlere göre değerlendirilerek hakkında verilecek hükmün açıklanmasının geri bırakılmasını kabul edip etmediğinin sorulması gerektiği gözetilmeden, ''Sanığın yargılamanın sonuna kadar açık bir kabul beyanı olmadığından" şeklinde yasal olmayan gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+5237 sayılı TCK'nın 53/1-e maddesindeki hak ve yetkileri kötüye kullanmak suretiyle atılı suçu işlediği kabul edilen sanık hakkında aynı Kanunun 53/5. madde ve fıkrası gereğince, ayrıca, cezanın infazından sonra başlamak üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanık ve katılanın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 07/07/2020 tarihinde oy birliğiyle karar verildi.
