@@ -1,0 +1,14 @@
+{
+  "court": "Konya Bölge Adliye Mahkemesi 6. Hukuk Dairesi",
+  "chamber_as_listed": "Konya Bölge Adliye Mahkemesi 6. Hukuk Dairesi",
+  "esas_no": "2019/1106",
+  "karar_no": "2020/665",
+  "decision_date": "2020-07-08",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=718973200",
+  "source_id": "718973200",
+  "source_sha256": "5d4aa533d1f68e2a47de9a5b4e7c9da305fec0d14960bd3d9884807a62a810e7",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:718973200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
