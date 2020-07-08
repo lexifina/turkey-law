@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/16694 E. , 2020/2758 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... İlçesi ... Köyü çalışma alanında bulunan 204 ada 151 parsel sayılı 58,34 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği ve hibe nedeniyle eşit paylarla ... ve ... adına; 204 ada 150 parsel sayılı 409,07 metrekare yüzölçümündeki taşınmaz ise eşit paylarla ..., ... ve ... adına tespit ve tescil edildikten sonra 204 ada 150 parsel sayılı taşınmaz satın alma nedeniyle ... adına tescil edilmiştir. Davacı ..., kazandırıcı zamanaşımı zilyetliğine dayanarak, 204 ada 151 parsel sayılı taşınmazın tamamının tapu kaydının iptali ve adına tescili istemiyle dava açmış; yargılama sırasında davasını ıslah ederek, 204 ada 150 parsel sayılı taşınmazın bir bölümünün de adına tescilini talep etmiştir. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 08.07.2020 gününde oybirliği ile karar verildi.
