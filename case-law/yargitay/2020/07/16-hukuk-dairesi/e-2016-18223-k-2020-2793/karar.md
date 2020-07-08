@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2016/18223 E. , 2020/2793 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Dava, kadastro sırasında "miktar fazlalığının Hazineye ait olduğu" yönünde tutanağın beyanlar hanesine yazılan şerhin paya dönüştürülmesi istemi ile açıldığına, tespitin kesinleşmiş olması nedeniyle tapunun beyanlar hanesinde yer alan şerhin paya (mülkiyete) dönüştürülmesine yönelik olduğuna bu haliyle de davanın tespitten sonraki sebebe dayalı olarak açılmış olduğu anlaşılmış olduğuna göre, Yargıtay Büyük Genel Kurulu’nun 23.01.2020 tarih ve 1 sayılı kararı ile 14. Hukuk Dairesi'nin görev alanına girmesi nedeniyle Yargıtay Hukuk İş Bölümü İnceleme Kurulu'nun 20.12.2016 tarih ve 2016/47644-48880 Esas, Karar sayılı kararı ile dosyanın temyiz incelemesi yapmakla görevli Yargıtay 14. Hukuk Dairesi Başkanlığı'na gönderilmesi gerekirken maddi hata sonucu Dairemize gönderildiği ve esas defterine kayedildiği anlaşılmakla, dosyanın Yargıtay 14. Hukuk Dairesi Başkanlığı'na gönderilmek üzere Yargıtay Hukuk İş Bölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 08.07.2020 gününde oybirliğiyle karar verildi.
