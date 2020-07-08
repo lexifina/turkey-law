@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2020/1683 E. , 2020/4160 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, nitelikli hırsızlık, kamu malına zarar verme, işyeri dokunulmazlığını ihlal
+HÜKÜM : Mahkumiyet, hüküm kurulmasına yer olmadığına
+
+2797 sayılı Yargıtay Yasası'nın 6545 sayılı Yasa ile değişik 14. maddesindeki ‘'Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır. Çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir” şeklindeki düzenleme ile 28.01.2020 tarih ve 31022 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren Yargıtay Büyük Genel Kurulu'nun işbölümüne ilişkin 23.01.2020 tarih ve 2020/1 sayılı kararının Yargıtay Ceza Daireleri İş Bölümü ortak hükümlerin 7. maddesindeki “Temyiz incelemesine konu olan suçların ceza miktarlarında sonradan değişiklik olması halinde tebliğname tarihindeki suçun temel şekline göre ceza miktarları göz önünde bulundurularak görevli ceza dairesi belirlenir” şeklindeki düzenleme ve 6545 sayılı Kanun ile hırsızlık suçunun ceza miktarının artırılmış olması karşısında; hükümlerin konusuna, temyizin kapsamına, tebliğname tarihindeki hırsızlık suçunun ceza miktarına göre temyiz inceleme görevi Yüksek 17. Ceza Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesine, 08.07.2020 tarihinde oy birliği ile karar verildi.
