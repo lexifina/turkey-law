@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 14. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 14. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/288",
+  "karar_no": "2020/400",
+  "decision_date": "2020-07-08",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=586677800",
+  "source_id": "586677800",
+  "source_sha256": "f8d8164871e20bfc427e41845081b6b64fc0bff28db71ae967aa1518bead3f03",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:586677800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
