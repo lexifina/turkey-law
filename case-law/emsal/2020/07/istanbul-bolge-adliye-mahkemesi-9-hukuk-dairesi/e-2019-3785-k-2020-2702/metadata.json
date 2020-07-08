@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 9. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 9. Hukuk Dairesi",
+  "esas_no": "2019/3785",
+  "karar_no": "2020/2702",
+  "decision_date": "2020-07-08",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=585004600",
+  "source_id": "585004600",
+  "source_sha256": "54e8268009fb37d637b97c6acf4a7920ccd0cf196951951f93c35ee944929984",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:585004600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
