@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2018/4114 E. , 2020/3569 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU KAYDINDA DÜZELTİM
+
+Taraflar arasında görülen davada;
+Davacı; ... İlçesi ..., ..., ... ve ... parsel sayılı taşınmazlarda mirasbırakanı ...’in kayıt maliki olduğunu ancak nüfus kaydında baba adı “... ” olduğu halde tapulama tutanağına “... eşi kızı” yazıldığını ileri sürerek tapu kaydının nüfus kaydındaki bilgilere göre düzeltilmesini istemiş, aşamada ölümü üzerine mirasçıları davaya dahil olmuştur.
+Davalı davanın usulüne uygun araştırılmasını savunmuştur.
+Mahkemece; davanın reddine dair verilen karar Dairece ‘’...davanın tapu kaydında isim düzeltilmesi niteliğinde bulunduğundan ve bu tür davalarda mülkiyet nakline sebebiyet verilmemesi ve doğru sicil oluşturma ilkelerinin gözetilmesi gerektiğinden HMK hükümleri gereğince, dilekçeler aşaması tamamlandıktan sonra, ilk olarak dosya üzerinden dava şartları ve ilk itirazların incelenmesi; bu konularda olumlu veya olumsuz bir karar verilmesi, dosya üzerinden karar verilemeyen dava şartları ile ilk itirazlar hakkında karar vermek ve diğer ön inceleme işlemlerini yapmak üzere tarafların ön inceleme duruşmasına davet edilmesi, HMK'nin 320 ve devamı maddelerine göre ön inceleme duruşmasında yapılması gereken usul işlemleri tamamlandıktan sonra, tahkikat duruşmasına geçilmesi ve bu aşamada iddianın esasının irdelenmesi, tarafların iddia ve savunmaları doğrultusunda gerekli araştırma yapılarak, tanıkların dinlenmesiyle hasıl olacak sonuca göre bir karar verilmesi gerektiği kuşkusuzdur. Hâl böyle olunca; tapu kayıt düzeltme davalarının niteliği gereği resen araştırma yapılması ve doğru sicil oluşturulması ilkelerinin uygulanması gerektiğinden,, ön inceleme aşaması duruşmalı yapılmadan doğrudan tahkikat aşamasına geçilerek karar verilmiş olması doğru değildir. ’’ gerekçesi ile bozulmuş, bozmaya uyularak yapılan yargılama sonucunda davanın Tapu Müdürlüğü'ne idari yoldan müracaat etme şartı gerçekleştirilmediğinden reddine karar verilmiştir.
+Karar, davacı vekili tarafından süresinde temyiz edilmiş olmakla Tetkik Hâkimi ...’nun raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+-K A R A R-
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davacının yerinde bulunmayan temyiz itirazının reddiyle, usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, aşağıda yazılı 18.50 TL. bakiye onama harcının temyiz eden davacıdan alınmasına, 08/07/2020 tarihinde oybirliğiyle karar verildi.
