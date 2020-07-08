@@ -1,0 +1,15 @@
+19. Ceza Dairesi 2019/21232 E. , 2020/10103 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet, Beraat
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre, 5271 sayılı CMK'nin 260. maddesi gereğince, katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için yasa yollarının açık olduğu ve sanık hakkında kurulan hükmü temyize hakkı bulunduğu belirlenerek suçtan zarar gören Gümrük Müdürlüğü vekili ile sanık ...'ın temyiz talebine yönelik yapılan incelemede;
+Suçtan zarar gören Gümrük İdaresi’nin duruşmadan haberdar edilip iddia ve delillerini sunma ve davaya katılma olanağı sağlanarak sanıkların hukuki durumunun değerlendirilmesi gerektiği gözetilmeden, iddia hakkı kısıtlanmak suretiyle karar verilerek CMK'nin 233 ve 234. maddelerine aykırı davranılması,
+Kabule göre ise,
+1) Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanun'un 61. maddesi ile 5607 sayılı Kanun'un 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklinde düzenlemenin sanık lehine hükümler içerdiği, yine aynı Kanun'un 62. maddesi ile değiştirilen 5607 sayılı Kanun'un 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nin 7. maddesi ve 7242 sayılı Kanun'un 63. maddesi ile 5607 sayılı Kanun'a eklenen geçici 12. maddenin 2. fıkrası mucibince ilgili hükümlerin uygulanma koşullarının bulunup bulunmadığı araştırılarak sonucuna göre sanık ...'ın hukuki durumunun yerel mahkemece yeniden değerlendirilmesi zorunluluğu,
+2) Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık ... hakkında 5237 sayılı TCK'nin 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+3) Suç tarihi itibarıyla uygulanması gereken 6455 Sayılı Kanun ile değişik 5607 Sayılı Kanun kapsamında TAPDK’nin davaya katılma hakkı bulunmadığı gözetilmeksizin davaya katılmasına karar verilerek lehine vekalet ücretine hükmedilmesi,
+Bozmayı gerektirmiş ve sanık ... ile katılan Gümrük İdaresi vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, HÜKÜMLERİN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 08/07/2020 tarihinde oy birliğiyle karar verildi
