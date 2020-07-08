@@ -1,0 +1,17 @@
+11. Ceza Dairesi 2017/1738 E. , 2020/4223 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Beraat
+
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu‘nun 08.11.2018 tarihli 2018/427 Esas ve 2018/517 Karar sayılı ilamı ile sahte fatura düzenleme ve kullanma suçlarında suça konu faturaların, 213 sayılı VUK'nin 230. maddesine göre yalnızca unsurlarının tespiti amacıyla incelenmesinde zorunluluk bulunmadığının anlaşılması karşısında, tebliğnamedeki bu hususa ilişen bozma düşüncesine iştirak edilmemiştir.
+Sanık hakkında 2008-2009-2010-2011 yıllarında Kordon Vergi Dairesinin 3790334735 vergi kimlik numalaralı mükellefi ... Kırtasiye Gıda Tem. Ür. Tic. Ltd. Şirketine ait faturaları taklit edip sahte fatura düzenlediğinden bahisle açılan kamu davasında; sanığın savunmasında, sahte fatura düzenlemediğini beyan etmesi, karşısında, maddi gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından;
+1- Vergi Denetim Kurulu İzmir Küçük ve Orta Ölçekli mükellefler grup başkanlığının ...... sayılı vergi tekniği raporunda belirtildiği üzere çeşitli suçlar kapsamında yakalanan sanığın ve başkaca şüpheli şahısların evinde ve iş yerinde yapılan aramalar neticesinde ele geçirilen faturalar arasında ... Kırtasiye Gıda Tem. Ür. Tic. Ltd. Şirketine ait belgelerin de bulunduğu anlaşılmakla, bahse konu aramaların dayanağı olan arama kararının ve arama tutanaklarının dosyaya getirtilerek, suça konu belgelerin sanığın konutunda yada işyerinde ele geçip geçmediğinin tespit edilmesi suça konu olan yeteri kadar fatura asıllarının temin edilerek ve sanığa gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması, faturalardaki yazı ve imzaların kendisine ait olmadığını söylemesi halinde sanığa ait olup olmadığı hususunda bilirkişi incelemesi yaptırılması,
+2- Faturalardaki yazı ve imzaların sanığa ait olmadığının anlaşılması halinde ise;
+a) Faturaları kullandığı belirlenen mükellefler hakkında karşıt inceleme raporu düzenlenip düzenlenmediğinin ilgili vergi dairesinden sorulması, düzenlenmiş ise onaylı örneklerinin getirtilmesi,
+b) Aynı mükellefler hakkında dava açılıp açılmadığının araştırılması, dava açılmış ise dosyalarının getirtilip incelenerek ilgili belgelerin onaylı örneklerinin dosyaya alınması,
+c) Faturaları kullanan şirket yetkilileri veya kişilerin tanık sıfatıyla duruşmaya çağrılarak CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatıldıktan sonra sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıkları, sanığı tanıyıp tanımadıkları ve faturaların düzenlenmesi konusunda sanığın bir iştiraki bulunup bulunmadığının sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile mahkûmiyet hükmü kurulması,
+3-Kabule göre de;
+Sanık hakkında 2008, 2009, 2010 ve 2011 takvim yıllarında sahte fatura düzenleme suçlarından açılan davada, her takvim yılında işlenen suçun ayrı ve bağımsız suçları oluşturduğu gözetilerek her bir takvim yılı için ayrı ayrı hüküm kurulması yerine tek suç olarak kabulüyle yazılı şekilde hangi takvim yılından kurulduğu da belirtilmeksizin sanık hakkında tek beraat hükmü kurulması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun‟un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 08.07.2020 tarihinde oy birliğiyle karar verildi.
