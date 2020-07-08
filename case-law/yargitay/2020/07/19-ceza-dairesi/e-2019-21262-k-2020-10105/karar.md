@@ -1,0 +1,16 @@
+19. Ceza Dairesi 2019/21262 E. , 2020/10105 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet, Nakil Aracın İadesi
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1) Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanun'un 61. maddesi ile 5607 sayılı Kanun'un 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklinde düzenlemenin sanıklar lehine hükümler içerdiği, yine aynı Kanun'un 62. maddesi ile değiştirilen 5607 sayılı Kanun'un 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, dosyanın tarafsız ve bağımsız bilirkişiye tevdi edilip suça konu eşyanın gümrüklenmiş değerinin tespit edilmesi suretiyle; 5237 sayılı TCK'nin 7. maddesi ve 7242 sayılı Kanun'un 63. maddesi ile 5607 sayılı Kanun'a eklenen geçici 12. maddenin 2. fıkrası mucibince ilgili hükümlerin uygulanma koşullarının bulunup bulunmadığı araştırılarak sonucuna göre sanıkların hukuki durumunun yerel mahkemece yeniden değerlendirilmesi zorunluluğu,
+2) Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanıklar hakkında 5237 sayılı TCK'nin 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+3) Suçta kullanılan aracın ... adına kayıtlı olduğu, dava konusu eşyanın, taşıma aracının yüküne göre miktar ve hacim bakımından ağırlıklı bölümünü oluşturduğu, kaçak eşyanın değerine nazaran nakilde kullanılan aracın müsaderesi hakkaniyete aykırı olmayacağı ve aynı aracın suç tarihinden önce de kaçakçılık suçunda kullanıldığı dikkate alındığında, malen sorumlunun iyiniyetli üçüncü kişi konumunda olmadığı ve nakil aracının müsaderesi gerektiği halde yazılı şekilde nakil aracının iadesine karar verilmesi,
+
+4) İddianamede sadece numune sigaraların müsaderesi talep edildiği halde talep dışına çıkılmak suretiyle suça konu ve imha edilenler de dahil olmak üzere tüm sigaraların müsaderesine karar verilmesi,
+5) Kendisini vekille temsil ettiren katılan ... İdaresi lehine AAÜT. gereğince maktu vekalet ücretine hükmedilmesi gerektiği gözetilmeden yazılı şekilde dilekçe yazım ücretine hükmolunması,
+Bozmayı gerektirmiş ve katılan ... İdaresi vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, HÜKÜMLERİN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 08/07/2020 tarihinde oy birliğiyle karar verildi.
