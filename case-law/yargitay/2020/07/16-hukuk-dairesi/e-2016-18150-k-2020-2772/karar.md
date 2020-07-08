@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/18150 E. , 2020/2772 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı Hazine, kadastro sırasında ... Mahallesi çalışma alanında bulunan 154 ada 30 parsel sayılı 1.465,76 metrekare yüzölçümündeki taşınmazın çalılık vasfı ile Hazine adına tespit edildiğini, komisyona yapılan itirazların da reddedilmesi nedeniyle Hazine adına tescil edilmesi gerekirken, haklı bir neden olmaksızın ... , ... ve ... adlarına tapu kaydı oluşturulduğunu ileri sürerek, tapu kaydının iptali ile adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 154 ada 30 parselde kain taşınmazın tapusunun iptali ile davacı Hazine adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalılar ... ve arkadaşları vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 08.07.2020 gününde oybirliği ile karar verildi.
