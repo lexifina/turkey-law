@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/15676 E. , 2020/2749 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... İli Merkez ... Köyü çalışma alanında bulunan 106 ada 109 parsel sayılı 1.601,03 metrekare yüzölçümündeki taşınmaz, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle arsa vasfıyla ... adına tespit ve tescil edildikten sonra, 07.06.2012 tarihinde satış suretiyle davalı ... adına tapuda kayden intikal ettirilmiştir. Davacı ... Köyü Tüzel Kişiliği temsilcisi, çekişmeli taşınmazın mera olduğu iddiasına dayanarak dava açmış, Hazine aynı nedenle davaya katılmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın tapu kaydının iptali ile, mera vasfıyla sınırlandırılarak özel siciline yazılmasına karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 08.07.2020 gününde oybirliği ile karar verildi.
