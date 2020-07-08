@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2019/2203 E. , 2020/4548 K.
+
+"İçtihat Metni"
+Davacı ... A.Ş.(Temlik Alan Hedef Varlık Yönetim AŞ) ile davalılar ..., ... , Tunç Grup İnş. Tur. En. Hayv. San. Tic. A.Ş. aralarındaki dava hakkında Ankara 22. Asliye Hukuk Mahkemesi’nden verilen 28/04/2015 gün ve 2013/275 - 2015/180 sayılı kararın Dairenin 17.12.2018 gün ve 2015/18679-2018/12270 sayılı kararı ile düzeltilerek onanmasına karar verilmiş olup, süresi içinde davalı ... İnş. Tur. En. Hay. San. ve Tic. A.Ş. vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.'nin geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK.'nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00'er TL para cezasının davalılar ... İnş. Tur. En. Hayv. San. Tic. A.Ş. ve ...'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 71,70 TL fazla alınan red harcının karar düzeltme isteyen davalılar ... İnş. Tur. En. Hayv. San. Tic. A.Ş. ve ...'e geri verilmesine 08/07/2020 tarihinde oybirliğiyle karar verildi.
