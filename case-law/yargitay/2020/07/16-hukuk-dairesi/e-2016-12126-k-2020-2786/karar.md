@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/12126 E. , 2020/2786 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Dava konusu taşınmaza komşu olan 429 ada 1 parsel sayılı taşınmazın kadastro tutanağının onaylı suretleri ile varsa kadastro tespitlerinin dayanağını oluşturan kayıtların (varsa toprak tevzii tapusu, haritası ve ilgili tüm belgelerin), kadastro tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, başka davanın konusu iseler bu hususta düzenlenecek dosya inceleme tutanağının, hükmen kesinleşenlere ait mahkeme kararları ile Yargıtay ilamlarının onaylı suretlerinin,
+2- Davalı ...'ın dayandığı 13.06.1949 tarih 18 ve 16.12.1949 tarih 29 sıra numaralı tapu kayıtları ile davacı Hazine'nin dayandığı 21.12.1951 tarih 14 nolu Toprak Tevzi Komisyonunca oluşturulan 14 ada 1 sıra nolu tapu kaydının tesisinden itibaren tüm geldi kayıtlarının ve tesisinden itibaren oluşum belgeleri eklenmek suretiyle tüm tedavüllerinin (geldi-gitti kayıtlarının) ve bu tapu kaydının kadastro çalışmaları sırasında revizyon görüp görmediğinin sorularak, revizyon görmüş ise revizyon gördüğü taşınmazların kadastro sonucu oluşan tapu kayıtları ile tespite dayanak belgelerin onaylı örneklerinin getirtilerek dosya arasına konulması ve bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 08.07.2020 gününde oybirliğiyle karar verildi.
