@@ -1,0 +1,25 @@
+17. Hukuk Dairesi 2018/6414 E. , 2020/4591 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili; davalıya zorunlu mali sorumluluk sigortalı araç sürücüsünün kusurlu hareketi ile gerçekleşen kazada müvekkilinin yaralandığını ve malul kaldığını açıklayıp 48.140,00 TL'nin tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, bozma ilamı, toplanan deliller ve benimsenen bilirkişi raporuna göre meydana gelen kazada davacının tam kusurlu olduğu, davalıya atfedilecek kusur bulunmadığı gerekçesi ile davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan cismani zarara dayalı maddi tazminat istemine ilişkindir.
+Davacı vekili, davalıya sigortalı araç sürücüsünün meydana gelen kazada tam kusurlu olduğunu açıklayıp maddi tazminat talebinde bulunmuştur.
+Mahkemece kusur konusunda alınan raporda; davacının, kavşağa geldiği sırada trafiğin sıkışık olduğu ve arkasından gelen aracın (davalıya sigortalı) kendisinin sol ayağına çarptığını beyan etse de; davacı motosiklet sürücüsünün oğlunu da motosikletin önüne alarak seyrettiği meskun mahal, orta refüjle bölünmüş, aydınlatmanın bulunduğu yolda alacakaranlık vakitte, görgü tespit tutanağında kaza yeri
+olarak işaretlenen yere ve davalıya sigortalı aracın hasarlı kısımlarına göre davacının beyanının kazanın oluşumuna uygun düşmediği görüşüne varılarak, davacının seyir halinde olduğu sağ şeritten sol şeride yönelmeden evvel sol yakın gerisinden sol şeridi takiben doğru seyretmekte olan davalıya sigortalı aracı hızı ve konumuyla kendi yönetimindeki motosikletin arasındaki mesafeyi iyice kontrol etmeden geçmenin yasak olduğu yaya geçidinde şerit ihlali yaparak çarpması ile gerçekleşen kazada davacının %100 kusurlu olduğu, davalının sürücüsünün sol şerit üzerinde düz seyrederken sağ arka kapı kısmında çarpıldığı kazada kusursuz olduğu belirtilmiş, mahkemece rapor esas alınarak karar verilmiştir.
+BK.53.(TBK.74) maddesinde haksız eylemin “kusur” öğesi konusunda hukuk hakimine tanınan yetkiler iki bölüm olup, birincisi “kusur bulunup bulunmadığına”, öteki “kusurun derecesini ve zararın tutarını belirlemeye” ilişkindir. Maddenin ilk cümlesine göre “kusurun varlığını” araştırmada yetkileri sınırlı olan hukuk hakimi, maddenin ikinci cümlesine göre “kusurun derecesini ve zarar tutarını belirlemede” tam bağımsız kılınmıştır.
+HMK 266 madde (HUMK 275 md.) hükmüne göre kusur oranlarının belirlenmesi teknik değil hukuki bir konudur. Elde edilen teknik bulgulara göre hakim bu oranı belirlemede ihlal edilen kuralları gözönüne almalıdır.
+Haksız fiilden dolayı sorumlu olabilmek için kusurun bulunması şarttır.
+Davalıya sigortalı aracın sürücüsü kollukta alınan ifadesinde; önü sıra gitmekte olan motosikletin(davacının) araçları sollayarak geçtiğini gördüğünü, motosikletin arkasında ayrıca bir çocuk olduğunu, kavşağa geldikleri sırada sol şeritten giderken yolun sağında bir halk otobüsünün yolcu almış ve hareket haline geçmiş olduğunu, kendisinin de otobüse yaklaşmadan önce motosikletliyi(davacıyı) geçtiğini, bu sırada tahminince motosiklet sürücüsünün otobüsün hareket etmesi ile otobüse çarpmamak için sola kırmış olacak ki kendisinin kullandığı aracın arka tekerine çarpmasını dikiz aynasından gördüğünü beyan etmiştir.
+Davalının bu beyanları dikkate alındığında kazanın ani ve birden gelişen bir olay neticesinde gerçekleşmediği, davalıya sigortalı aracın sürücüsünün trafik akışı içerisindeki olayları gözlemleyebilme ve görebilme imkanı olduğu, trafiğin sıkıştığını ve davacının trafik akışı
+içindeki seyrini görme imkanı olduğu, ani ve birden gelişen bir olay olmaması karşısında davalının da kazanın gerçekleşmemesi için alabileceği önlemler olduğu anlaşılmaktadır.
+Buna göre davalının da meskun mahal içinde ön ilerisinde görüş alanı içinde sağ şerit üzerinde sıkışan trafik sebebi ile daha dikkatli ve tedbirli davranması, gerektiğinde trafik sıkışıklığının düzelmesi için daha yavaşlaması, ön ilerisinde sıkışan trafik içindeki davacı motosikletliyi geçmek yerine yolun daha genişlediği uygun zamanı beklemesi, trafik emniyeti açısından kontrollü takiple seyretmesi gerekirken gerekli tedbirleri almayarak seyrine devam etmesi nedeni ile meydana gelen kazada kusurlu olduğu kanaati hasıl olmuştur.
+Buna göre mahkemece kusur konusunda rapor aldırılmasına gerek bulunmayıp dosya kapsamında bulunan delillere göre, davalıya sigortalı araç sürücüsünün de kusurlu olduğu kabul edilerek davalının kusurunun derecesi mahkemece belirlenerek hasıl olacak sonuca göre işin esasına girilerek karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 09/07/2020 gününde oybirliğiyle karar verildi.
