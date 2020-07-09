@@ -1,0 +1,16 @@
+19. Ceza Dairesi 2019/4066 E. , 2020/10224 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5015 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Suç tarihi ve ele geçen eşyanın niteliğine göre sanığın eyleminin 5015 sayılı Kanun'un Ek 5/1. maddesi kapsamında kaldığı, ancak suç tarihinden sonra 11/04/2013 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6455 Sayılı Kanun ile 5015 sayılı Kanun'un Ek 5/1. maddesinin yürürlükten kaldırılarak atılı suça ilişkin düzenlemenin 5607 Sayılı Kanun'un 3/11 ve 3/12. maddeleri kapsamı içine alındığı ve halen yürürlükte bulunan 6545 sayılı Kanun ile değişik 3/11 ve 3/12. maddeleri ile de aynı düzenlemenin korunduğu cihetle,
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanun'un 61. maddesi ile 5607 sayılı Kanun'un 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Kanun'un 62.maddesi ile değiştirilen 5607 sayılı Kanun'un 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, suç tarihinde yürürlükte olan 5015 sayılı Kanun ile 6545 ve 7242 sayılı Kanunlar ile değiştirilen 5607 sayılı Kanun'un ilgili hükümleri (5607 sayılı Kanun'un 3/11. maddesinin yollamasıyla 3/1 ya da 3/5, 3/10-son cümle, 3/22, 5/2 veya aynı Kanun'un 3/12. maddesi) somut olaya uygulanarak belirlenen sonuç cezalar karşılaştırılmak suretiyle sanığın hukuki durumunun tayin ve takdiri ile 5237 sayılı TCK'nin 7. maddesi ve 7242 sayılı Kanun'un 63. maddesi ile 5607 sayılı Kanun'a eklenen geçici 12. maddenin 2. fıkrası mucibince ilgili hükümlerin sanığın mükerrir olup olmadığı gözetilerek yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+
+Kabule göre de,
+1-Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanıklar hakkında 5237 sayılı TCK'nın 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+2-5237 sayılı TCK'nin 52/4. maddesi gereğince sanıklara verilen adli para cezasının 24 eşit taksitle ödenmesine karar verilmesine karşın hükümde infazda duraksamaya neden olacak biçimde taksit aralığının gösterilmemesi,-
+Bozmayı gerektirmiş, Sanık ..., Sanık ... müdafii, Sanık ... temyiz nedenleri bu itibarla yerinde görülmüş olmakla, HÜKÜMLERİN, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 09.07.2020 tarihinde oy birliğiyle karar verildi.
