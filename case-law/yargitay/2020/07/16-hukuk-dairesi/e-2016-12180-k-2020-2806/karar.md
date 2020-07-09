@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2016/12180 E. , 2020/2806 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Çekişmeli taşınmaza komşu 290, 818, 819, 820, 822 ve 824 parsel sayılı taşınmazların kadastro tespit tutanakları ile varsa tespitlerine esas tapu kayıtlarının tüm tedavüllerinin, taşınmazların tespitlerinin kesinleştiğinin anlaşılması halinde kadastro sonucu oluşan tapu kayıtlarının, taşınmazların tespitlerinin henüz kesinleşmediğinin anlaşılması halinde dava konusu oldukları dava dosyaları ile tespitleri hükmen kesinleşen taşınmazların hükmen tescillerine esas dava dosyalarının (özellikle 818 ve 820 parsel sayılı taşınmazların aynı mahkemenin 1991/257 Esas sayılı, 819 parsel sayılı taşınmazın 2000/16 Esas sayılı, 822 parsel sayılı taşınmazların 1991/422 Esas sayılı ve 824 parsel sayılı taşınmazın ise 1991/436 Esas sayılı dosyalarda dava konusu olduklarının anlaşılmasına göre bu dosyaların) eksiksiz olarak getirtilerek dosyasına konulmasına, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 09.07.2020 gününde oybirliğiyle karar verildi.
