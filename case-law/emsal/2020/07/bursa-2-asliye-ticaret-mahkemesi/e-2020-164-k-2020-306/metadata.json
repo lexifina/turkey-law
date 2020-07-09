@@ -1,0 +1,14 @@
+{
+  "court": "Bursa 2. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Bursa 2. Asliye Ticaret Mahkemesi",
+  "esas_no": "2020/164",
+  "karar_no": "2020/306",
+  "decision_date": "2020-07-09",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=750604000",
+  "source_id": "750604000",
+  "source_sha256": "389ef8c35bd7e0b36ba1514741b69f030b1f8bf89182f949e35f625242cd0568",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:750604000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
