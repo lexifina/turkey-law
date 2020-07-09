@@ -1,0 +1,9 @@
+17. Hukuk Dairesi 2020/1986 E. , 2020/4690 K.
+
+"İçtihat Metni" Davacılar ..., ..., ... ile davalı ...Ş. aralarındaki dava hakkında Gaziantep Bölge Adliye Mahkemesi 17. Hukuk Dairesi’nden verilen 10/04/2018 gün ve 2017/1652-2018/458 sayılı kararın Dairemiz’in 27/01/2020 gün ve 2018/3039-2020/103 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davacılar vekili tarafından karar düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+6100 sayılı Hukuk Muhakemeleri Kanunu 1.10.2011 tarihinde yürürlüğe girmiş ise de, bu Kanuna 6217 sayılı Kanunla ilave edilen geçici 3. maddenin (1.) bendinde, Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanunun 26.09.2014 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ila 454. madde hükümlerinin uygulanmasına devam olunacağı hükme bağlandığından, karar düzeltme talebinin incelenmesi gerekmiştir.
+İlk derece mahkemesince davanın reddine karar verilmiş, bu karara karşı istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verilmiştir. Bölge Adliye Mahkemesi kararı temyiz edilmiş, Dairemizce hükmün onanmasına karar verilmiştir. Davacılar vekili tarafından Dairemiz’in onama ilamına karşı karar düzeltme talebinde bulunulmuştur. Bölge Adliye Mahkemesince verilen kararın temyizi üzerine Yargıtayca verilen karara karşı karar düzeltme yolu veya olağan kanun yolu bulunmamaktadır. Açıklanan sebeple davacılar vekilinin karar düzeltme dilekçesinin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin karar düzeltme dilekçesinin REDDİNE, tashihi karar peşin harcının karar düzeltme isteyen davacılara geri verilmesine 09/07/2020 tarihinde oybirliğiyle karar verildi.
