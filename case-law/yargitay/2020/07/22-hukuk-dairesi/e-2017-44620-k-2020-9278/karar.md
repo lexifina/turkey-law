@@ -1,0 +1,22 @@
+22. Hukuk Dairesi 2017/44620 E. , 2020/9278 K.
+
+"İçtihat Metni"BÖLGE ADLİY EMAHKEMESİ: ... 9. Hukuk Dairesi
+DAVA TÜRÜ: ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalılar vekillerince istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı İsteminin Özeti:
+Davacı, kıdem tazminatının ve bir kısım işçilik alacağının tahsiline karar verilmesini talep etmiştir. Davalıların Cevabının Özeti:
+Davalılar, davanın reddini talep etmiştir.
+İlk Derece Mahkemesi Kararının Özeti:
+Mahkemece, yapılan yargılama sonucunda yazılı gerekçeyle davanın kısmen kabulüne karar verilmiştir.
+İstinaf Başvurusu:
+İlk Derece Mahkemesinin kararına karşı, davacı ve davalılar istinaf başvurusunda bulunmuştur.
+Bölge Adliye Mahkemesi Kararının Özeti:
+Bölge Adliye Mahkemesince, Mahkeme kararındaki hüküm kısmındaki kıdem tazminatına ilişkin " fesih tarihi olan 15/07/2014 tarihinden" kısmının çıkartılarak yerine "dava tarihi olan 04/09/2014 tarihinden" itibaren şeklinde düzeltilmek suretiyle istinaf başvurularının esastan reddine karar verilmiştir.
+Temyiz:
+Karar, davalılar tarafından temyiz edilmiştir.
+Gerekçe:
+Davanın ihbarının düzenlediği 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 61. maddesinde “Taraflardan biri davayı kaybettiği takdirde, üçüncü kişiye veya üçüncü kişinin kendisine rücu edeceğini düşünüyorsa, tahkikat sonuçlanıncaya kadar davayı üçüncü kişiye ihbar edebilir.” hükmü getirilmiştir.6100 sayılı Hukuk Muhakemeleri Kanunu'nun 61 vd maddelerinde düzenlenen davanın ihbarı ile taraflardan biri davayı kaybettiği taktirde, 3. kişiye veya 3. kişinin kendisine rücu edeceğini düşünüyorsa, tahkikat sonuçlanıncaya kadar davayı 3.kişiye ihbar edebilir.İhbar yazılı olarak yapılır. İhbar sebebinin gerekçeleriyle birlikte açıklanması ve yargılamanın hangi aşamada bulunduğunun belirtilmesi gerekir.Davanın ihbarı sebebiyle yargılama bir başka güne bırakılamaz ve ihbarın tevali etmesi gibi zorunlu olan durumlar dışında süre verilemez.Dava kendisine ihbar edilen kişi, davayı kazanmasında hukuki yararı olan taraf yanında davaya katılabilir.Müdahale talebinde bulunan 3. kişi, yanında katılmak istediği tarafı, müdahale sebebi ve bunun dayanaklarını belirten bir dilekçeyle mahkemeye başvurur. Müdahale dilekçesi, davanın taraflarına tebliğ edilir. Mahkeme, gerekirse taraflarla birlikte 3. kişiyi de dinlenmek üzere davet eder, gelmeseler dahi müdahale talebi hakkında karar verir.İş davalarında özellikle işçinin aynı asıl işverene ait işyerinde aralıksız şekilde birden çok alt işveren nezdinde çalışması durumunda, davalı asıl veya alt işverenlerin dava sonunda ödemek durumunda kalacakları dava konusu alacakları diğer alt işverenlere rücu etme hakkı bulunduğundan ve özellikle uzun bir çalışma dönemine ilişkin davalarda birden çok alt işveren nezdinde çalışmalar mevcut olduğundan, bu çalışmalara ilişkin ödeme yapılmış olması ve bu ödemelere ilişkin evrakların bu alt işverenlerde bulunması ihtimaline karşı davanın ihbarı ayrıca önem kazanmaktadır.
+Somut uyuşmazlıkta; davalı ... tarafından davanın ihbarına yönelik olarak 30.09.2014 tarihli ihbar dilekçesi sunulmasına ve aynı tarihte gider avansı yatırılmasına rağmen ilk derece mahkemesince bir işlem yapılmadığı anlaşılmakla, gerekirse bu talebe ilişkin delil avansı da ikmal edilerek davanın ihbarı talep edilen şirketlere usulüne uygun tebligat yapılması ve davanın ihbar edilmesi gerekirken, bu talebin dikkate alınmaması hatalı olup bozmayı gerektirmiştir.Yukarıda yazılı sebeple, İlk Derece Mahkemesi kararının hukuka aykırı olmasına rağmen, davalı Belediyenin istinaf başvurusunun yazılı gerekçeyle esastan reddine karar verilmesi hatalı olup, Bölge Adliye Mahkemesi kararının bozulmak suretiyle ortadan kaldırılmasına, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 373/1. maddesi gereğince dosyanın kararı veren İlk Derece Mahkemesine gönderilmesine karar verilmesi gerekmiştir.
+SONUÇ: Temyiz olunan Bölge Adliye Mahkemesi kararının yukarıda yazılı sebepten BOZULARAK ORTADAN KALDIRILMASINA, bozma sebebine göre davalıların sair temyiz itirazlarının incelenmesine şimdilik yer olmadığına, dosyanın kararı veren İlk Derece Mahkemesine gönderilmesine, bozma kararının bir örneğinin kararı veren Bölge Adliye Mahkemesine gönderilmesine, peşin alınan temyiz harcının istek halinde davalılara iadesine, 09.07.2020 gününde oybirliğiyle karar verildi.
