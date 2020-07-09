@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2020/953 E. , 2020/2626 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : Hükmün kaldırılması ve mahkumiyet
+
+Diyarbakır 1. Ağır Ceza Mahkemesinin 28/05/2019 gün ve 2018/441 Esas, 2019/348 Karar sayılı ilâmı ile sanıklar hakkında nitelikli yağma suçundan verilen mahkûmiyet hükümlerine karşı, sanıklar ..., ..., ... savunmanları ile sanıklar ... ve ... ile savunmanlarının CMK 272 ve müteakip maddeleri uyarınca istinaf kanun yoluna başvurmaları üzerine; Gaziantep Bölge Adliye Mahkemesi 6.Ceza Dairesince duruşma açılarak yapılan inceleme sonucu verilen 23/10/2019 gün ve 2019/2889 Esas, 2019/1967 Karar sayılı "Hükmün Kaldırılması ve Mahkumiyet" kararına karşı, sanık ... ve savunmanı ile sanıklar ..., ..., ..., ... savunmanlarının açtıkları temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Hükmedilen cezaların tür ve süresi itibarıyla koşulları bulunmadığından sanıklar ..., ..., ..., ... ve ... savunmanlarının duruşmalı inceleme isteminin 5271 sayılı CMK'nin 299. maddesi uyarınca REDDİNE,
+15.04.2020 gün ve 13100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanunun 10. maddesi ile 5237 sayılı TCK’nin 53. maddesinde yapılan değişikliğin, infaz aşamasında gözetilmesi olanaklı görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hâkimler Kurulunun takdirine göre, sanıklar ..., ..., ..., ... ve ... hakkında kurulan hükmün usûl ve mevzuata uygun olduğu gerekçesiyle, Gaziantep Bölge Adliye Mahkemesi 6. Ceza Dairesince duruşma açılarak incelemesi yapılan ve yeniden kurulan 23/10/2019 gün ve 2019/2889 Esas, 2019/1967 Karar sayılı mahkumiyet hükmünün tebliğnameye uygun olarak ONANMASINA, 5271 sayılı CMK'nin 7165 sayılı Kanun ile değişik 304. maddesi gereğince, dosyanın ilk derece mahkemesine gönderilmesine, 09.07.2020 tarihinde oy birliğiyle karar verildi.
