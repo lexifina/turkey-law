@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2020/1278 E. , 2020/2622 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İlk derece Ankara 12. Ağır Ceza Mahkemesinin 2015/51 Esas ve 2018/584 Karar sayılı mahkumiyet kararının kaldırılarak,
+Sanık hakkında TCK'nin 149/1-b, 62, 53/1, 58. maddeleri gereğince 8 yıl 4 ay hapis ve mükerrirliğe yönelik temyiz istemi
+
+Ankara 12. Ağır Ceza Mahkemesinin 18.12.2018 gün, 2015/51 Esas ve 2018/584 Karar sayılı ilamı ile nitelikli yağma suçundan verilen mahkumiyet hükmüne karşı, sanık ... savunmanının, CMK 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Ankara Bölge Adliye Mahkemesi 13.Ceza Dairesince duruşma açılarak yapılan inceleme sonucu verilen 26.03.2019 gün, 2019/455 Esas ve 2019/593 sayılı kararına karşı, sanık savunmanı tarafından usulüne uygun olarak açılan temyiz davası üzerine,Yargıtay 6.Ceza Dairesinin 26.09.2019 gün ve 2019/1914-4504 sayılı kararıyla istinaf mahkemesi hükmünün bozulduğu, Ankara Bölge Adliye Mahkemesi 13.Ceza Dairesince bozmaya uyularak yapılan inceleme sonucu verilen 24.12.2019 gün, 2019/2955-2063 sayılı kararına karşı sanık ... savunmanı tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+15.04.2020 gün ve 13100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanunun 10. maddesi ile 5237 sayılı TCK’nin 53. maddesinde yapılan değişikliğin, infaz aşamasında gözetilmesi olanaklı görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hâkimler Kurulunun
+takdirine göre, sanık ... hakkında kurulan hükmün usûl ve mevzuata uygun olduğu gerekçesiyle, yeniden kurulan hükümde hukuka aykırılık bulunmadığından, sanık ... savunmanının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, Ankara Bölge Adliye Mahkemesi 13. Ceza Dairesinin 2019/2955-2063 sayılı hükmünün, tebliğnameye uygun olarak ONANMASINA, 5271 sayılı CMK'nin 7165 sayılı Kanun ile değişik 304. maddesi gereğince, dosyanın ilk derece mahkemesine gönderilmesine, 09.07.2020 tarihinde oy birliğiyle karar verildi.
