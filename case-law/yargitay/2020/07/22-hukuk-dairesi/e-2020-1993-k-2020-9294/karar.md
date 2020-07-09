@@ -1,0 +1,7 @@
+(Kapatılan)22. Hukuk Dairesi 2020/1993 E. , 2020/9294 K.
+
+"İçtihat Metni"BÖLGE ADLİYE MAHKEMESİ: ... 7. Hukuk Dairesi
+DAVA TÜRÜ: YETKİ TESPİTİNE İTİRAZ
+
+Y A R G I T A Y K A R A R I
+Dosyanın temyizen tetkiki neticesinde İlk Derece Mahkemesi gerekçeli kararı ile Bölge Adliye Mahkemesi kararının davalı ...’na vekaleten tebliğ edildiği Av. ...’nin dosyada vekaletnamesi yahut yetki belgesi mevcut olmadığından, anılan avukata muhtıra çıkartılarak vekaletname yahut yetki belgesi sunması için Dairemizce müzekkere yazılmış ise de; ibraz edilen yetki belgesinin ... 9. Noterliğinin 15.12.2017 tarih ve 17276 yevmiye nolu vekaletname” de belirtilen yetkilerin tamamının kullanılması için düzenlendiğinin belirtilmesine karşın dosyadaki vekaletnamenin 21/10/2010 tarih ve 23054 yevmiye numaralı olduğu anlaşıldığından eksiklik ikmal edilememiştir.Bu itibarla;Bölge Adliye Mahkemesince, İlk Derece Mahkemesi gerekçeli kararı ile Bölge Adliye Mahkemesi kararının dosyada vekaletnamesi bulunan Av. ... yahut Av. ...’ye 7201 sayılı Kanun’un 7/a maddesi gereğince elektronik yolla yöntemince tebliğ edilerek temyiz süresinin beklenilmesi, kararın temyiz edilmesi durumunda temyiz dilekçesinin yöntemince karşı tarafa tebliği ile cevap süresinin beklenilmesi,Anılan eksiklikler ivedi şekilde giderildikten sonra gönderilmesi için dosyanın Bölge Adliye Mahkemesine GERİ ÇEVRİLMESİNE, 09/07/2020 tarihinde oybirliği ile karar verildi.
