@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/15580 E. , 2020/2827 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... İlçesi ... Köyü çalışma alanında bulunan 102 ada 82 parsel sayılı 12.689,58 metrekare yüzölçümündeki taşınmaz, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit ve tescil edildikten sonra, vefatı nedeniyle ... ve müşterekleri adına kayden intikal ettirilmiştir. Davacı Hazine, çekişmeli taşınmazın Hazine’nin özel mülkiyetinde bulunduğunu ve davalı taraf lehine zilyetlikle iktisap koşullarının gerçekleşmediğini ileri sürerek, tapu iptali ve adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 09.07.2020 gününde oybirliği ile karar verildi.
