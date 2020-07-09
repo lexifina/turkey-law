@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/16433 E. , 2020/2843 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... llçesi ... Köyü çalışma alanında bulunan 175 ada 41, 207 ada 126 ve 237 ada 30 parsel sayılı sırasıyla 1.670.544.16, 1.522.730,69 ve 1.981.272,92 metrekare yüzölçümündeki taşınmazlar, devletin hüküm ve tasarrufu altında bulunan yerlerden oldukları belirtilerek, ham toprak vasfıyla Hazine adına tespit ve tescil edilmişlerdir. Davacı ..., irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak, tapu iptali ve adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve taşınmazların niteliği itibariyle zilyetlikle iktisap koşullarının gerçekleşmediği belirlendiğine göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 09.07.2020 gününde oybirliği ile karar verildi.
