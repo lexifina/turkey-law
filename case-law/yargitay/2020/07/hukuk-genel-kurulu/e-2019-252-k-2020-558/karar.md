@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2019/252 E. , 2020/558 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki “manevi tazminat” davasından dolayı, bozma kararı üzerine direnme yoluyla İnegöl 2. Asliye Hukuk Mahkemesince verilen 12.05.2016 tarihli ve 2016/106 E., 2016/225 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 27.11.2018 tarihli ve 2017/4-1478 E., 2018/1786 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davacı vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu bozma kararında yer alan açıklamalara göre 6217 sayılı Kanun'un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen "geçici madde 3" atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 450,00TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, Harçlar Kanunu uyarınca eksik kalan 20,80TL harcın karar düzeltme talep edenden alınmasına, 09.07.2020 tarihinde oy birliği ile kesin olarak karar verildi.
