@@ -1,0 +1,8 @@
+19. Hukuk Dairesi 2020/1117 E. , 2020/1420 K.
+
+"İçtihat Metni"
+Asıl davada davacı-birleşen davada davalı ...Gelişmiş Endüstriyel Çözümler AŞ vekili Av.... ile davalı-birleşen davada davacı ... Kauçuk ve Kimya San. Tic. Ltd. Şti. vekili Av. ... aralarındaki asıl menfi tespit-birleşen itirazın iptali davaları hakkında ... Asliye Ticaret Mahkemesi'nden verilen 2014/21 esas ve 2016/895 karar sayılı ve 22.11.2016 tarihli asıl davanın kabulüne, birleşen davanın reddine dair verilen hükmün istinaf edilmesi üzerine ... Bölge Adliye Mahkemesi 16. Hukuk Dairesi'nin 2017/433 esas ve 2017/2196 karar sayılı ve 22.06.2017 tarihli hüküm ile davalı-birleşen davada davacı vekilinin istinaf talebinin esastan reddine dair kararın davalı-birleşen davada davacı vekili tarafından temyiz edilmesi üzerine Dairemizin 2017/4470 esas ve 2020 /584 karar sayılı ve 25.02.2020 tarihli onama ilamına karşı davalı-birleşen davada davacı vekili tarafından karar düzeltme yoluna başvurmuş olmakla dosya incelendi, gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Temyiz incelemesine konu ... Bölge Adliye Mahkemesi 16. Hukuk Dairesi'nin 2017/433 esas ve 2017/2196 karar sayılı ve 22.06.2017 tarihli hükmünün Dairemizin 2017/4470 esas ve 2020 /584 karar sayılı ve 25/02/2020 tarihli ilamı ile onandığı, davalı-birleşen davada davalı vekili tarafından Dairemizin onama ilamına karşı karar düzeltme yoluna başvurduğu ancak istinaf mahkemesinin esası üzerinden dosyanın Yargıtaya gönderilmesi gerekirken doğrudan ilk derece mahkemesi tarafından Dairemize gönderildiği anlaşılmış olup, dosyanın ilk derece mahkemesi tarafından istinaf mahkemesi aracılığı ile Dairemize gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 10.07.2020 gününde oybirliğiyle karar verildi.
