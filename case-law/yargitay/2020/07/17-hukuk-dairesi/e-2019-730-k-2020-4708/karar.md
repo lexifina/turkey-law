@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2019/730 E. , 2020/4708 K.
+
+"İçtihat Metni"
+Davacılar ...'ye vesayeten kendi adlarına asaleten ... ve ... ile davalılar ..., ... Sigorta A.Ş., ... Proje Uygulama İnş. Taah. Turizm Tic. Ltd. Şti. arasındaki dava hakkında Antalya 3. Asliye Hukuk Mahkemesi’nden verilen 06/05/2014 gün ve 2010/22-2014/277 sayılı kararın Dairemiz’in 23/10/2018 gün ve 2015/17693-2018/9393 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davalı ... Proje Uygulama İnş. Taah. Turizm Tic. Ltd. Şti. vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK'nın geçici 3. maddesinin 2. fıkrası delaletiyle 1086 sayılı HUMK'nın 440. maddesinde sayılan nedenlerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00 TL para cezasının davalı ... Alçıpan Proje Uygulama İnş. Taah. Turizm Tic. Ltd. Şti.'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 38,50 TL kalan red harcının karar düzeltme isteyen davalı ... Alçıpan Proje Uygulama İnş. Taah. Turizm Tic. Ltd. Şti.'den alınmasına 10/07/2020 tarihinde oybirliğiyle karar verildi.
