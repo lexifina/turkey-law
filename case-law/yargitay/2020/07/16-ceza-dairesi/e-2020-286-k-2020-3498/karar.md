@@ -1,0 +1,17 @@
+16. Ceza Dairesi 2020/286 E. , 2020/3498 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 53, 58/9 ve 63. maddeleri uyarınca hükmedilen
+mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Sanık müdafiinin duruşmalı inceleme talebinin, İlk Derece Mahkemesinde silahların eşitliği ve çelişmeli yargılama ilkesi doğrultusunda savunmaya yeterli imkânın sağlanması ve bu hakkın etkin şekilde kullandırılmış olması, istinaf aşaması ve temyiz denetiminde sınırsız şekilde yazılı savunma imkânının kullanılabilme olanağının bulunması karşısında savunma hakkının kısıtlanması söz konusu olmadığından, 01.02.2018 tarihli ve 7079 sayılı Kanunun 94. maddesi ile değişik CMK’nın 299/1. maddesi uyarınca takdiren REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından, işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında silahlı terör örgütüne üye olma suçundan ceza hükmü tesis edilirken, hesap hatası sonucu netice hapis cezasının 10 yıl 15 ay yerine yazılı şekilde fazla tayini,
+2-Örgüt mensubu olduğu kabul edilen sanık hakkında verilen cezanın, mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilirken, uygulama maddesi olarak karar yerinde sadece TCK’nın 58/9. maddesinin gösterilmesi gerekirken, anılan maddenin atıf maddesi olarak kabulü ile uygulama yeri bulunmayan TCK’nın 58/6. maddesi gereğince tekerrür uygulanmasına karar verilmesi,
+3-İlk Derece Mahkemesi tarafından yapılan duruşmalara ilişkin SEGBİS çözüm tutanağı düzenleyen bilirkişilere ödenen ücretin yargılama gideri olarak sanığa yükletilemeyeceğinin gözetilmemesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde görüldüğünden, hükmün bu sebeplerden dolayı BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususların CMK’nın 303/1-c maddesi uyarınca düzeltilmesi mümkün bulunduğundan, sanık hakkında tayin olunan “7 yıl 6 ay” hapis cezasından 3713 sayılı Kanunun 5/1. maddesi uyarınca 1/2 oranında artırım yapılırken, hesap hatası sonucu “11 yıl 3 ay” fazla hapis cezası olarak hükmedilen ibarenin hükmün ikinci fıkrasından çıkartılarak ''10 yıl 15 ay'' hapis cezası olarak düzeltilmesi ve hükmün yedinci fıkrasından “TCK'nın 58/9. maddesi delaletiyle TCK’nın 58/6. maddesi” ibaresinin çıkarılarak yerine “TCK’nın 58/9. maddesi” ibaresinin yazılması ile hükmün yargılama giderlerine ilişkin onbirinci fıkrasından ''566,50 TL'' ibaresinin çıkartılarak yerine ''64,00 TL'' yazılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Ankara 25. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Ankara Bölge Adliye Mahkemesi 21. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.07.2020 tarihinde oybirliğiyle karar verildi.
