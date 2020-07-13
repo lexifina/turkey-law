@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2020/5412 E. , 2020/9451 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, tehdit, hakaret, 6136 sayılı Kanun'a aykırılık
+HÜKÜMLER : Mahkumiyet, beraat, ceza verilmesine yer olmadığına dair karar ve hükmün açıklanmasının geri bırakılması
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanık ... hakkında 6136 sayılı Kanun'a aykırılık suçundan verilen karara ilişkin yapılan temyiz incelemesinde;
+Yargıtay Ceza Genel Kurulu'nun 03.02.2009 gün 2009/13 Esas -12 Karar sayılı kararı uyarınca, sanık hakkında verilen 5271 sayılı CMK'nin 231. maddesi gereğince hükmün açıklanmasının geri bırakılması kararının, 5271 sayılı CMK'nin 231/12. maddesi uyarınca itirazı kabil olup, temyizi mümkün bulunmadığından, itiraz mercii tarafından tetkik edilmek üzere, dosyanın temyizen incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+2) Sanık ... hakkında kasten yaralama suçundan kurulan beraat, sanıklar ... ve ... hakkında tehdit suçundan kurulan beraat ile sanıklar ... ve ... hakkında hakaret suçundan verilen ceza verilmesine yer olmadığına dair kararlara ilişkin yapılan temyiz incelemesinde;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre katılan sanıklar müdafiilerinin yerinde görülmeyen temyiz sebeplerinin reddiyle hükümlerin istem gibi ONANMASINA,
+3) Sanık ... hakkında kasten yaralama suçundan kurulan mahkumiyet hükmüne ilişkin yapılan temyiz incelemesinde;
+Katılan ... hakkında ... Adlî Tıp Şube Müdürlüğü tarafından düzenlenen 29/09/2015 tarihli raporda şahısta ateşli silah mermi çekirdeği yaralanmasına bağlı gelişen sol ayak bileğindeki hareket kısıtlılığı arızasının organlardan birinin işlevinde sürekli zayıflama niteliğinde olduğunun bildirildiği,... Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı tarafından düzenlenen 19.02.2019 tarihli raporda ise katılandaki yaralanmanın duyu veya organlardan birinin işlevinin sürekli zayıflaması ya da yitirilmesi niteliğinde olmadığının belirtildiği, bu haliyle raporlar arasında çelişki bulunduğundan katılan ...'ın tüm tedavi evrakları, raporları, epikriz, film ve grafilerinin Adli Tıp Kurumu ilgili ihtisas kuruluna gönderilerek, özellikle katılanın yaralanmasının duyu veya organlardan birinin işlevinin sürekli zayıflaması ya da yitirilmesi niteliğinde olup olmadığı hususunda olmak üzere 5237 sayılı TCK’nin 86. ve 87. maddelerindeki tüm ölçütlere göre yaralanmasının niteliği hususunda duraksamaya yer vermeyecek şekilde kesin raporu alınarak sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken çelişkili raporlara dayanılarak eksik araştırma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafiinin ve katılan vekilinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 6723 sayılı Kanun’un 33. maddesi ile değişik 5320 sayılı Kanun’un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 13.07.2020 gününde oy birliğiyle karar verildi.
