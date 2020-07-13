@@ -1,0 +1,8 @@
+16. Ceza Dairesi 2019/12155 E. , 2020/3563 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : Sanıklar hakkında TCK’nın 314/2, 3713 sayılı Kanunun 5/1, TCK’nın 221/4, 62/1, 53/1, 58/9 ve 63. maddeleri gereğince mahkumiyete dair istinaf başvurularının esastan reddi
+
+Bölge Adliye Mahkemesince sanıklar hakkında silahlı terör örgütüne üye olmak suçuna ilişkin kesin olarak verilen hükmün, 24.10.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 29. maddesi ile 5271 sayılı CMK'nın 286. maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine anılan Kanuna eklenen geçici 5. maddenin 1/f bendinde belirtilen süre içinde temyiz edilmekle;
+Gaziantep Bölge Adliye Mahkemesi 18. Ceza Dairesinin 18.02.2019 tarih ve 2019/197 E. - 2019/287 K. sayılı kararına karşı sanıklar müdafiinin yasal süresi içerisinde temyiz başvurusunda bulunduğu, ancak sanıklar ile müdafilerinin 06.02.2020 ve 02.03.2020 tarihli dilekçeleri ile temyiz talebinden feragat ettiklerini bildirerek dosyanın kesinleştirilmesini talep ettikleri anlaşılmakla; sanıklar ve müdafilerinin dilekçelerinin temyizden vazgeçme iradesini taşıdığı kabul edildiğinden, 5271 sayılı CMK’nın 266/1. ve 289/1. maddeleri uyarınca, sanıklar müdafiinin temyiz isteminin CMK'nın 298/1 maddesi gereğince REDDİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Şanlıurfa 6. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Gaziantep Bölge Adliye Mahkemesi 18. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.07.2020 tarihinde oybirliğiyle karar verildi.
