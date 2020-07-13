@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2018/8537 E. , 2020/7551 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK’nın 158/1-d, 52, 53, 58. maddeleri uyarınca mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanıkların mahkumiyetine ilişkin hükümler, sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+UYAP sisteminden gönderilen 09/05/2019 - 06/09/2019 - 06/01/2020 - 18/03/2020 - 07/07/2020 tarihli dilekçeleriyle sanık ...’in; 27/05/2020 - 23/06/2020 tarihli dilekçeleriyle sanık ...’ın haklarında nitelikli dolandırıcılık suçundan kurulan mahkumiyet hükümlerini temyiz etmiş olduklarının anlaşılması karşısında da; sanıklar ... ve ...’in temyiz istemleriyle ilgili ek tebliğname düzenlenmesi amacıyla dosyanın Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, Dairemizde temyiz incelemesi devam eden, nitelikli dolandırıcılık suçundan dolayı, 21/05/2015 tarihli kararla mahkumiyetine karar verilen sanık ... ile sanık ... hakkında 15/04/2020 günlü Resmi Gazete’de yayımlanarak yürürlüğe giren 7242 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun’un 48. ve 52. maddeleri ile 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkındaki Kanun’un 107/2. ve geçici 6. maddelerinde yapılan Kanun değişikliği gözetilerek nitelikli dolandırıcılık suçundan hükmolunan ceza miktarına göre hak kaybına sebebiyet verilmemesi için dosyanın esastan incelenmesi beklenmeksizin, sanıkların tutuklu bulundukları nitelikli dolandırıcılık suçundan SALIVERİLMELERİNE, başka suçtan hükümlü veya tutuklu değilse derhal TAHLİYELERİNE, 13/07/2020 tarihinde oybirliğiyle karar verildi.
