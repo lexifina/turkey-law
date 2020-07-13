@@ -1,0 +1,18 @@
+16. Ceza Dairesi 2020/235 E. , 2020/3577 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : 3713 sayılı Kanunun 7. maddesi yollaması ile TCK'nın 314/2, 3713 sayılı Kanunun 3-5/1, TCK'nın 53/1-2-3, 58/9-6, 62, 63. maddeleri uyarınca mahkumiyet kararına yönelik istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Sanık müdafiinin duruşmalı inceleme talebinin yasal şartları oluşmadığından CMK'nın 299. maddesi gereğince REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Bölge Adliye Mahkemesi karar başlığında İlk Derece Mahkemesi karar tarihinin “12.06.2019” yerine “12.06.2018” olarak yazılması mahallinde düzeltilebilir yazım hatası olarak kabul edilmiştir.
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin,
+tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçesinde ileri sürdüğü sair nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddine, ancak;
+1-Hüküm fıkrasında atıf maddesi olarak silahlı terör örgütlerine uygulama imkanı bulunmayan 3713 sayılı Kanunun 7/1. maddesinin gösterilmesi,
+2-İlk Derece Mahkemesi tarafından yapılan duruşmada sanığın SEGBİS vasıtasıyla kaydedilen savunmasına ilişkin SEGBİS çözüm tutanağı düzenleyen bilirkişiye ödenen toplam 150,00 TL'nin yargılama gideri olarak sanığa yükletilemeyeceğinin gözetilmemesi,
+3-Örgüt mensubu olduğu kabul edilen sanık hakkında verilen cezanın, mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilirken uygulama maddesi olarak karar yerinde sadece TCK’nın 58/9. maddesinin gösterilmesi gerekirken, anılan maddenin atıf maddesi olarak kabulü ile uygulama yeri bulunmayan TCK’nın 58/6. maddesi gereğince tekerrür uygulanmasına karar verilmesi,
+Kanuna aykırı, temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerle BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususun 5271 sayılı CMK'nın 303/1-c maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hükmün birinci fıkrasından "3713 sayılı yasanın 7/1 maddesi yollamasıyla" kısmının, hükmün tekerrür uygulamasına dair kısmından “yollamasıyla aynı yasanın 58/6 maddesine" ve "5237 sayılı TCK'nın 58/6. maddesi gereğince" ibarelerinin çıkarılmasına, hükmün yargılama giderlerine ilişkin kısmından "2 SEGBİS çözüm ücreti=150,00 TL” ve "Toplam=266,55 TL" ibaresinin çıkarılması ve yargılama gideri toplamının 116,55 TL olarak yazılması suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Ankara 22. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Ankara Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.07.2020 tarihinde oybirliğiyle karar verildi.
