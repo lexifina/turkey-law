@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2020/1106 E. , 2020/2244 K.
+
+"İçtihat Metni"Davacılar 1-.. San. A.Ş. 2-... San. ve Tic. A.Ş. 3-... San. A.Ş. ile davalı ...Hatları ile ...A.Ş., fer'i müdahil ... İnş. Tur. ... Tur. ... Ür. San. ve Tic. A.Ş. arasındaki davadan dolayı ... 4. Asliye Ticaret Mahkemesince verilen 24.04.2019 gün ve 2017/864 E.-2019/311 K. sayılı hükmü onayan Dairemizin 21.11.2019 gün ve 2019/2177 E.-2019/4762 K. sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezası ile bakiye 20,80 TL red harcının karar düzeltme isteyen davalıya yükletilmesine, 13.07.2020 gününde oybirliğiyle karar verildi.
