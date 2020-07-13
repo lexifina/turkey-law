@@ -1,0 +1,15 @@
+16. Ceza Dairesi 2019/9539 E. , 2020/3548 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62, 53, 58/9 maddeleri delaletiyle 58/6-7 ve 63. maddeleri gereğince mahkumiyete ilişkin hükme yönelik istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Sanık müdafiinin, ceza miktarı itibariyle yasal şartları taşımayan duruşma talebinin CMK'nın 299. maddesi uyarınca REDDİNE;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre, sanığın örgüte müzahir özgür düşünce ve aksiyon dergileri ile Zaman ve Meydan gazetelerine abone olmasının örgütsel faaliyet olarak değerlendirilemeyeceği belirlenerek yapılan incelemede;
+Yargılama sürecindeki usulü işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımın kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddine, ancak;
+1-)Silahlı terör örgütüne üye olma suçu temadi eden suçlardan olup yakalanma ile temadi kesileceğinden, suç tarihinin Bölge Adliye Mahkemesi karar başlığında sanığın yakalandığı tarih olan "26.04.2017" yerine “16.04.2017" olarak yazılması,
+2-)Örgüt mensubu olduğuna karar verilen sanık hakkında doğrudan TCK’nın 58/9. maddesi uyarınca tekerrür uygulanması gerektiği gözetilmeksizin, anılan maddenin atıf maddesi olarak belirtilmesiyle yazılı şekilde TCK'nın 58/6-7. maddesi gereğince hüküm tesisi,
+Kanuna aykırı olup, hükmün bu nedenlerle BOZULMASINA, ancak bu hususlar yeniden yargılamayı gerektirmeyip CMK'nın 303/1. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, Bölge Adliye Mahkemesi karar başlığının suç tarihi kısmındaki “16.04.2017” ibaresi çıkarılarak yerine "26.04.2017" ibaresinin yazılması, ayrıca hükmün yedinci bendinin birinci cümlesindeki “maddesi delaletiyle TCK'nın 58/6,7 maddesi” ve ikinci cümlesindeki "TCK'nın 58/6,7. maddesi ve” ibarelerinin çıkarılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Eskişehir 4. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Ankara Bölge Adliye Mahkemesi 20. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.07.2020 tarihinde oybirliğiyle karar verildi.
