@@ -1,0 +1,12 @@
+15. Hukuk Dairesi 2019/3669 E. , 2020/2265 K.
+
+"İçtihat Metni"
+Arsa sahibi ile yüklenici arasında görülen fer'i müdahil ile asli müdahillerin de katıldıkları davadan dolayı ... Anadolu 12. Asliye Hukuk Mahkemesi'nin 2017/19 Esas 2018/55 Karar sayılı dosyasının temyizi üzerine Yargıtay 15. Hukuk Dairesi'nce verilen 13.06.2019 gün 2019/1750 Esas, 2019/2769 Karar sayılı onama ilamına karşı yüklenici ve bir kısım fer'i müdahiller tarafından karar düzeltme talebinde bulunulmuş olmakla dosyadaKİ kağıtlar ile karar düzeltme talepli dilekçelerin verilmesinden sonra yüklenici ve fer'i müdahil ... tarafından verilen karara katılan heyetin çekilmesini isteyen dilekçeler okundu, gereği konuluşup düşünüldü.
+
+- K A R A R -
+
+Taraflar arasında ... Anadolu 12. Asliye Hukuk Mahkemesi'nin bozmadan sonra 2017/19 Esas numarasını alan dava dosyasında asıl ve birleşen davanın yapılan yargılama sonucunda verilen kararın yüklenici ve bir kısım fer'i müdahiller vekilince temyizi üzerine Dairemizin 13.06.2019 gün 2019/1750 Esas 2019/2769 Karar sayılı ilamı ile yerel mahkeme hükmünün onanmasına karar verilmiştir.
+Yüklenici şirket vekili ile bir kısım fer'i müdahiller vekili tarafından yasal süresi içerisinde yapılan karar düzeltme taleplerinden sonra yüklenici şirket yetkilisi ve fer'i müdahil ... karara katılan heyetle ilgili Yargıtay 4. Hukuk Dairesi'nde sorumluluk davası açtıklarını belirterek heyet üyelerinin çekilmesini talep etmişlerdir.
+Çekilmeye davet edilen ve onama kararı verilmesine katılan Daire Başkanı ... ile Daire Üyeleri .... verdikleri 13.07.2020 tarihli dilekçeleri ile red ve çekilme talepleri yerinde olmamakla birlikte kararın her türlü şüpheden uzak verilmesi ve talepte bulunanların güvensizliklerini açık olarak ileri sürmüş olmaları sebebiyle davaya bakmaktan çekildiklerini bildirmişlerdir.
+Bu halde bu davada Dairemiz heyetini oluşturan başkan ve 2 üyenin çekilme kararı almış bulunması ve Dairemizde görevli olan diğer üyelerle heyet oluşturulup çekilme talebi ve karar düzeltme talebinin incelemesinin yapılması mümkün olmadığından karar düzeltme talebi ile çekilme talebini inceleyecek Yargıtay dairesinin tayin ve tespiti için dosyanın Yargıtay Yüksek Birinci Başkanlığı'na gönderilmesi gerekmiştir (Yargıtay 15. Hukuk Dairesi'nin 24.01.2011 gün 2010/4278 Esas, 2011/233 Karar sayılı emsal kararı).
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın Yargıtay Yüksek Birinci Başkanlığı'na GÖNDERİLMESİNE, 14.07.2020 gününde oybirliğiyle karar verildi.
