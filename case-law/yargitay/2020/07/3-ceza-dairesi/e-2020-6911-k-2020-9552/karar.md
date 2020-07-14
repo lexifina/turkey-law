@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2020/6911 E. , 2020/9552 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Basit yaralama
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1)Yargıtay incelemesine tabi olacak ve kesinleşmesi halinde infaza verilecek olan hükmün, açıklanmasına karar verilen yeni hüküm olduğu, bu nedenle kararın dayandığı tüm kanıtların, bu kanıtlara göre ulaşılan sonuçların, iddia, savunma, tanık anlatımları ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eyleminin ve yüklenen suçun unsurlarının nelerden ibaret olduğunun, hangi gerekçeyle hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması ve bu şekilde cezanın şahsileştirilmesi gerekirken, açıklanan ilkelere uyulmadan ve yeterli gerekçe gösterilmeden, yazılı şekilde hüküm kurulmak suretiyle Anayasa'nın 141. ve 5271 sayılı CMK'nin 34 ve 223, 230. maddelerine aykırı davranılması,
+Kabule göre de;
+2)Mağdur hakkında ... Devlet Hastanesi tarafından düzenlenen 25.12.2011 tarihli geçici raporda "sağ el bilek grafisinde radius başında subluksasyon, sağ 9. Arka kotta fraktür" tespit edildiği, 04.01.2012 tarihli Ortopedi ve Travmatoloji uzmanınca düzenlenen raporda mağdurun yaralanmasının basit tıbbi müdahale ile giderilebileceğinin belirtildiği, kırık ve çıkık ile ilgili tespite yer verilmediği ve bu haliyle mağdurun yaralanması hakkında düzenlenen raporların hüküm kurmaya elverişli olmadığı anlaşılmakla, mağdurun tüm tedavi evrakları, raporları ve grafileriyle birlikte en yakın Adli Tıp Şube Müdürlüğüne sevkinin yapılarak 5237 sayılı TCK’nin 86 ve 87. maddelerindeki ölçütlere göre yaralanmasının niteliği konusunda duraksamaya yer vermeyecek şekilde kesin raporu alınarak, sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken, eksik inceleme ile yazılı şekilde karar verilmesi,
+3)Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle, hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, CMUK'un 326/son maddesi uyarınca sanığın kazanılmış hakkının dikkate alınmasına, 14.07.2020 gününde oy birliğiyle karar verildi.
