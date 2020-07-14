@@ -1,0 +1,9 @@
+22. Hukuk Dairesi 2017/45850 E. , 2020/9506 K.
+
+"İçtihat Metni"BÖLGE ADLİYE MAHKEMESİ : ... 7. Hukuk Dairesi
+DAVA TÜRÜ: ALACAK
+
+Y A R G I T A Y K A R A R I
+1- Vekil ile takip edilen davalarda vekaletnamenin ibrazını düzenleyen 6100 sayılı HMK’nun 76., vekaletnamesiz dava açılması ve işlem yapılması halini düzenleyen HMK’nun 77. ve dava şartlarını düzenleyen HMK’nun 114/f maddeleri uyarınca usulüne uygun düzenlenmiş vekaletnamenin dosya içerisinde bulunması zorunludur.Dosya içerisinde ve Uyap kayıtlarında yapılan incelemede davacı ... vekili olarak kabul edilen vekillerin usulüne uygun düzenlenmiş vekaletnamelerinin veya davacının sendika üyesi olarak ilgili vekillere verdiği yetki belgesinin dosya arasında bulunmadığı anlaşılmaktadır. Bu durumda; yukarıda sayılan Hukuk Muhakemeleri Kanununun ilgili maddeleri gereğince; usulüne uygun şekilde düzenlenmiş geçerli vekaletnamenin veya yetki belgesinin sunulmasının istenilmesine; davacı vekilince vekaletname ve/veya yetki belgesi sunulmaması halinde ise gerekçeli kararın yöntemince davacı asile tebliğ edilerek temyiz süresinin beklenilmesinden
+2- Sosyal Güvenlik Kurumu’nun ilgili birimine yazı yazılarak, işçinin hizmet döküm cetvelinin getirtilmesine ve uyuşmzlık konusu dönemdeki çalışmalarının kayıtlı olduğu işyerlerinin ayrıntılı tescil bilgilerinin (varsa ihale makamı veya asıl işveren-alt işveren bilgileriyle birlikte) gönderilmesinin istenilmesine, davalı ...’ne yazı yazılarak, davacı işçinin, hangi tarih aralığında ...’ne bağlı işyerinde, hizmet alım sözleşmesi yüklenicilerinin işçisi olarak çalıştığının sorulması ve çalışmasına dayanak hizmet alım sözleşmelerinin birer suretlerinin gönderilmesinin istenilmesiyle,
+Alınacak cevabi yazı ve evrakların dosyaya eklendikten sonra dosyanın tekrar Dairemize gönderilmesi için Mahkemesine GERİ ÇEVRİLMESİNE, 17.07.2020 tarihinde oybirliği ile karar verildi.
