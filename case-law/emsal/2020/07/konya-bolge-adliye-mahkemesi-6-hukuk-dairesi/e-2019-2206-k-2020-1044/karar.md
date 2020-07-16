@@ -1,0 +1,79 @@
+T.C. KONYA BAM 6. HUKUK DAİRESİ
+T.C.
+KONYA
+BÖLGE ADLİYE MAHKEMESİ
+6. HUKUK DAİRESİ
+
+DOSYA NO : .../...
+KARAR NO : .../...
+
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+
+BAŞKAN : ... (...)
+ÜYE : ... (...)
+ÜYE : ... (...)
+KATİP : ... (...)
+
+İNCELENEN KARARIN
+MAHKEMESİ : KONYA ASLİYE ... TİCARET MAHKEMESİ
+TARİHİ : 12/07/2019
+NUMARASI : .../... Esas - .../... Karar
+
+DAVACI : ... - (T.C. Kimlik No: ...)
+VEKİLİ : Av. ...
+
+İSTİNAF EDEN DAVALI : ...
+VEKİLİ : Av. ... - ...
+DAVA : Alacak
+
+İSTİNAF KARARININ
+KARAR TARİHİ : 16/07/2020
+YAZIM TARİHİ : 14/08/2020
+Davacı tarafından davalı aleyhine Konya Asliye ... Ticaret Mahkemesi'nin .../... Esas sayılı dosyasında açılan ve bu dosyadan tefrik edilerek .../... esasına kaydedilen alacak davasında 12/07/2019 tarihinde tesis edilen davanın kabulüne ilişkin karara karşı davalının istinaf kanun yoluna başvurması üzerine dava dosyasının dairemize geldiği anlaşılmakla üye hakimin görüşleri alındıktan sonra, dosya incelendiğinde;
+DAVA: Davacı vekili dava dilekçesinde özetle; müvekkilinin Belçika'da ikamet ettiğini, davalı şirketin uzun yıllardır yurt dışında yasa dışı olarak izinsiz para topladığını, davalı şirketin müvekkilinin parasını ödemediğini beyan ederek müvekkili için 5.000,00 TL alacağın 1995, 1996, 1997, 1998 tarihinden itibaren işleyecek ticari faizi ile birlikte davalı şirketten alınarak davacıya verilmesine karar verilmesini talep etmiştir.
+CEVAP: Davalı şirket vekili cevap dilekçesinde özetle; davacının diğer davalılarla ortaklık ilişkisinin bulunmadığını, davacı vekilinin dava dilekçesindeki tüm taleplerinin reddi gerektiğini, davacı ile davalı şirketler arasında iddia edildiği gibi davalıları borç altına sokacak herhangi bir hukuki işlem bulunmadığını, davalılarca davacıdan herhangi bir para tahsil edilmediğini, taraflar arasında ödünç yada borç ilişkisinin bulunmadığı gibi geçersiz kabul edilebilecek bir ilişkinin de bulunmadığını, davacının öncelikle davalı şirketlere yaptığını iddia ettiği ödemeye ispatlamak zorunda olduğunu, davacı ile davalı şirket tek ilişkinin ortaklık ilişkisi olduğunu, diğer davalı şirket ile davalı gerçek kişiler arasında iddia edildiği gibi herhangi bir hukuk ilişkisi bulunmadığını, kaldı ki davacının edindiği hisse senetlerinin TTK 329 maddesi uyarınca davalı şirketler tarafından geri alınması ve TTK 405 maddesi gereğince de hisse bedellerinin davacıya iadesinin mümkün olmadığını, davanın hak düşürücü süre ve zamanaşımı nedeni ile de reddi gerektiği, davacının tüm taleplerinin zamanaşımına uğradığını, belirtilen tüm nedenlerle davalılar aleyhine ikame edilen davanın esastan, hak düşürücü süre ve zamanaşımı yönünden reddine karar verilmesini talep ve beyan etmiştir.
+İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk derece mahkemesince yapılan yargılama sonucunda; "...davanın kabulü ile; 5.000,00 TL'nin dava tarihi olan 25/12/2017 tarihinden itibaren işletilecek avans faizi ile birlikte davalıdan alınarak davacıya verilmesine..." karar verilmiştir.
+İSTİNAF SEBEPLERİ: Davalı vekili istinaf dilekçesinde özetle; yerel mahkemenin davacının ödeme ve hile iddiasını ispat ettiğine yönelik kabulünün yasaya aykırı olduğunu, zamanaşımı definin dürüstlük kuralına aykırı bulunduğu gerekçesiyle reddedilmesinin usul ve yasa aykırı olduğunu, davalı tarafından SPK'ya sunulan CD ve üst yazı içeriklerinin yanlış değerlendirildiğini, zamanaşımına uğrayan dava hakkında kabul kararı verilmesinin hukuki izahının bulunmadığını, davacının taleplerini hak düşürücü süre ve zamanaşımı yönünden reddetmemesinin usul ve yasaya aykırı olduğunu, davacının elinde bulunan hisse senetlerinin iadesine karar verilmemesinin, bir kısım ödeme belgelerindeki miktarın düşülmemesinin hukuka aykırı olduğunu, dava tarihindeki yabancı paranın değeri üzerinden zarar hesabı yapılmasının ve yasal faiz yerine avans faizine hükmedilmesinin hukuka aykırı olduğunu, yerel mahkemenin yemin delilini kullanma haklarını engellediğini ve isticvap isteminin de usul ve yasaya aykırı bir şekilde reddedildiğini beyan ederek yerel mahkeme kararının kaldırılarak davanın reddine karar verilmesini talep etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava; davalı şirkete kar payı alınması maksadıyla verilen paranın iadesi istemine ilişkindir.
+İstinaf incelemesi; Kamu düzenini ilgilendiren konularda resen, diğer yönlerden HMK'nın 355. maddesi gereğince istinaf sebepleriyle sınırlı olarak yapılmıştır.
+Davaya konu ... İnşaat Tarım ve Sanayi İşletmeleri Ticaret A.Ş'nin ünvanının ... Sanayi Ticaret ve Yatırım Holding A.Ş. olarak değiştirildiği, bilahare ... Holding A.Ş.'ye devredilmesi suretiyle birleştirilmesine ve tasfiyesiz infisahına karar verildiği ve unvanının ... Holding A.Ş. olarak değiştiği dosya kapsamından anlaşıldığı,
+İlk derece mahkemesince delillerin esastan değerlendirilmesi ve davalının istinaf kanun yoluna başvurmasından sonra dairemizce henüz istinaf sebepleri esastan incelenmeden; 7194 sayılı yasanın 41. Maddesiyle; 3332 sayılı yasaya "31/12/2014 tarihine kadar, pay sahibi sayısı nedeniyle payları halka arz olunmuş sayılan ve payları borsada işlem gören anonim ortaklıklar tarafından doğrudan veya dolaylı olarak nominal ya da primli değer üzerinden pay veya pay adı altında satışı yapılmış olan her türlü araç, 6/12/2012 tarihli ve 6362 sayılı Sermaye Piyasası Kanununun kaydileştirmeye ilişkin şartlarına tabi olmaksızın 29/6/1956 tarihli ve 6762 sayılı mülga Türk Ticaret Kanunu ile 13/1/2011 tarihli ve 6102 sayılı Türk Ticaret Kanunu kapsamında pay addolunur, bu ortaklıklara yapılan ödemeler pay karşılığı yapılmış kabul edilir ve ortaklık ilişkisi kurulmuş sayılır. Bu payların kaydileştirilmemiş olması ortaklık haklarına halel getirmeyeceği gibi ortaklık ilişkisinin kurulmadığı da iddia edilemez.
+Birinci fıkra kapsamında kurulmuş olan ortaklık ilişkileri hakkında; geçerli bir ortaklık ilişkisi bulunmadığı veya primli pay satışı yapıldığı ileri sürülerek sebepsiz zenginleşme, haksız fiil, sözleşme öncesi görüşmelere aykırılık veya sözleşmeye aykırılık nedenlerine dayalı olarak açılan ve kanun yolu incelemesindekiler dahil görülmekte olan menfi tespit, tazminat veya alacak davalarında, karar verilmesine yer olmadığına dair karar verilir ve yargılama gideri ile maktu vekalet ücreti ortaklık üzerinde bırakılır." şeklinde Geçici 4. madde eklenmiştir.
+Sermaye Piyasası Kanunu
+Madde 16 "(1) (Değişik birinci cümle: 28/11/2017-7061/109 md.) Payları borsada işlem gören ortaklıklar ile kitle fonlaması suretiyle halktan para toplayan ortaklıklar hariç olmak üzere pay sahibi sayısı beş yüzü aşan anonim ortaklıkların payları halka arz olunmuş sayılır. Bu ortaklıklar halka açık ortaklık hükümlerine de tabi olurlar. (2) Payları borsada işlem görmeyen anonim ortaklıklar, halka açık ortaklık statüsünü kazandıktan sonra en geç iki yıl içinde paylarının işlem görmesi için borsaya başvurmak zorundadırlar. Aksi durumda, Kurul, bu payların borsada işlem görmesi veya ortaklığın halka açık ortaklık statüsünden çıkarılması için, ortaklığın talebini aramaksızın gerekli kararları alır. (3)(Ek: 28/11/2017-7061/109 md.) (Değişik Cümle: 27/12/2018-7159/8 md.)...."
+Öncelikle; yasal düzenlemenin taraflar arasındaki hukuki ilişkiyi kapsayıp kapsamadığı ve davalı şirketin yasal düzenlemede belirtilen şirketlerden olup olmadığı yönünden delillerin değerlendirilmesi gerekmektedir.
+Davalı şirketin yasal düzenlemede verilen 31/12/2014 tarihinden önce, BIST (İMKB) yönetim kurulunun 23/10/2012 tarihli toplantısında ortaklığın paylarının halka arz edilmeksizin 2.ulusal pazarda 23/11/2012 tarihinden itibaren işlem görmesine karar verildiği ve 23/11/2012 tarihinden itibaren işlem görmeye başladığı mevcut delillerden anlaşılmaktadır.
+Somut olayda; davacının yatırım maksadı ile davalı şirkete para verdiğini, verilen para karşılığında kendisine "ortaklık durum belgesi" ve hisse senetleri verildiğini istenmesine rağmen parasının iade edilmediğini verdiği paranın faizi ile tahsilini, davalı tarafın ise; davacı tarafından davalı şirkete para verilmişse; şirkete ortak olmak maksadıyla verildiğini, kendisine verdiği para karşılığında nominal bedelli hisse senedi verildiğini , davacının şirket pay sahibi olarak şirket kayıtlarına kaydedildiğini Anonim şirket olan davalının 6762 sayılı TK'nın 329 ve 405. maddelerindeki düzenleme gereğince kendi hisselerini temellük etmesinin ve bunun sonucu olarak yatırılan paranın iadesinin mümkün olmadığını aksinin kabulü durumunda ise; davanın süresinde açılmadığını, alacağın zamanaşımına uğradığını belirterek davanın reddini talep etmiştir.
+Yukarıda yapılan açıklama ve tespitler nazara alındığında; taraflar arasında görülmekte olan davanın 05/12/2019 tarihinde 3332 sayılı yasaya eklenen geçici 4. madde kapsamında olduğu kabul edilmiştir. Bu nedenle; tarafların iddia ve savunmaları ile ilgili bildirdiği deliller esastan değerlendirilmeden, 7194 sayılı yasanın 41. Maddesiyle 3332 sayılı yasaya eklenen geçici 4. maddesi gereğince ilk derece mahkemesi kararının kaldırılarak HMK'nın 353/1.b.2 maddesi gereğince açılan dava ile ilgili karar verilmesine yer olmadığına, yargılama giderlerinin davalı şirket üzerinde bırakılmasına, davacı lehine davalı şirket aleyhine karar tarihi itibariyle yürürlükte bulunan asgari ücret tarifesi gereğince maktu ücret-i vekalet taktirine ilişkin aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;
+A) Yasal düzenleme gereğince davalının istinaf talebinin KABULÜNE; Konya Asliye .. Ticaret Mahkemesi'nin 12/07/2019 tarih .../... Esas - .../... Karar sayılı KARARININ KALDIRILMASINA,
+1- İstinaf talebinde bulunan davalı tarafından yatırılan 85,39 TL nispi istinaf karar harcının karar kesinleştiğinde ve talep halinde davalıya iadesine,
+2- İstinaf kanun yoluna başvuru sırasında davalı tarafından yapılan yargılama giderlerinin üzerinde bırakılmasına,
+3- İstinaf incelemesi sırasında duruşma açılmadığından ücret-i vekalet ile ilgili hüküm kurulmasına yer olmadığına,
+B) Hukuk Muhakemeleri Kanunu'nun 353/1.b.2 maddesi gereğince davacı talebi ile ilgili YENİDEN HÜKÜM KURULMASINA,
+1-Açılan dava ile ilgili karar verilmesine yer olmadığına,
+2- Davacı tarafından dava açılırken yatırılan (İlk derece mahkemesinin .../... Esas sayılı dosyasından tefrik sonucu alınan harcın mahsubundan geriye kalan) 85,39 TL peşin harçtan alınması gereken 54,40 TL harcın mahsubu ile fazla yatırıldığı anlaşılan 30,99 TL'nin karar kesinleştiğinde ve talep halinde davacıya iadesine,
+3- Davacı tarafından yapılan 44,40 TL başvurma harcı, 54,40 maktu karar harcı 48,20 TL posta ve tebligat gideri olmak üzere toplam 147,00 TL yargılama giderinin davalı şirketten alınarak davacıya verilmesine,
+4- Davacı davada kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte olan A.A.Ü.T gereğince 3.400,00 TL maktu ücreti vekaletin davalı şirketten alınarak davacıya verilmesine,
+5- Hukuk Muhakemeleri Kanunu'nun 333 ve HMKGAT'nin 5/1. maddeleri gereğince yatırılan gider avansının kullanılmayan kısmının karar kesinleştiğinde ve talep halinde gider avansını yatıran tarafa iadesine,
+C) ... İcra Dairesinin .../... Esas sayılı icra dosyası üzerinden tehiri icra talebi ile ilgili İİK'nın 36/5 maddesi gereğince yatırılan teminatın yatırana iadesine,
+D) İlk derece mahkemesince davalıdan tahsiline karar verilen tamamlama harcı ile ilgili harç tahsil müzekkeresi düzenlenmiş ise; müzekkerenin bila infaz iadesinin istenmesine, iade işleminin İlk derece mahkemesince yapılmasına,
+E) Hukuk Muhakemeleri Kanunu’nun 359/3.maddesi gereğince; kararın tebliği işlemlerinin dairemiz tarafından yapılmasına,
+F) Kararın temyiz edilmeden kesinleşmesi halinde; dava dosyasının ilk derece mahkemesine gönderilmesine,
+Dair; dosya üzerinde yapılan inceleme sonucunda verilen kararın HMK'nın 361/1 maddesi gereğince; taraflara tebliğinden itibaren iki hafta içerisinde dairemize, temyiz edenin bulunduğu yer Bölge Adliye Mahkemesi Hukuk Dairesi'ne veya ilk derece mahkemesine verilecek dilekçe ile temyiz kanun yoluna başvurma talebinde bulunulabileceğine 16/07/2020 tarihinde oy birliği ile karar verildi.
+
+Başkan ...
+e-imzalıdır
+
+Üye ...
+e-imzalıdır
+
+Üye ...
+e-imzalıdır
+
+Katip ...
+e-imzalıdır
+
+A.G.
