@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/3343 E. , 2020/11945 K.
+
+"İçtihat Metni"Devletin birliğini ve ülke bütünlüğünü bozma, kasten öldürme, kasten öldürmeye teşebbüs ve kasten yaralama suçlarından sanık ... hakkında yapılan yargılama sırasında; Şırnak 3. Ağır Ceza Mahkemesiyle Bitlis 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Şırnak 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bitlis 2. Ağır Ceza Mahkemesinin 11/03/2020 gün ve 2020/102 E. 2020/122 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/07/2020 tarihinde oy birliğiyle karar verildi.
