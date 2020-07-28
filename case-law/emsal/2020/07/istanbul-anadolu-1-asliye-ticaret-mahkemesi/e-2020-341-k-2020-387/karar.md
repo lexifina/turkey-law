@@ -1,0 +1,29 @@
+T.C. İstanbul Anadolu 1. ASLİYE TİCARET MAHKEMES
+
+GEREKÇELİ KARAR
+ESAS NO : 2020/341 Esas
+KARAR NO : 2020/387
+
+DAVA : Alacak (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ : 21/07/2016
+KARAR TARİHİ : 28/07/2020
+
+Mahkememizde görülmekte olan Alacak (Ticari Satımdan Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ :
+İDDİA : Davacı vekili dava dilekçesinde; Davalı ile müvekkili şirket arasında 13/08/2010 tarihinde------ imzalandığını, sözleşme kapsamında müvekkili şirkete unlu mamul üretim ve satışı amacıyla alan tahsisi yapıldığını, müvekkili şirketin kendine alan tahsis edilen yerde unlu mamul satışı yapacağını, karşılığında % 40, günlük periyotlarda davalı şirketçe ödeme yapılacağını, bununla beraber imzalanan ek protokollerde kararlaştırıldığı üzere müvekkili şirketten her bir protokol için 20.000,00-TL değerinde 7 adet teminat bonosu temin edildiğini, sözleşmenin feshedildiği tarih olan 21/07/2016 tarihine kadar müvekkili şirketin sözleşme hükümlerine uygun faaliyetini sürdürdüğünü, fakat davalı tarafın müvekkili şirkete hak edişlerinden 75.050,00-TL meblağın ödemesinin yapılmadığını, sözleşmenin sona ermesi ile birlikte iadesi gereken teminat bonolarının da müvekkili şirkete iade edilmediğini, borcun ödenmesi ve bonoların iadesi amacıyla davalı tarafa Ankara ---. Noterliğinin ---- yevmiye nolu ihtarnamesi keşide edildiğini, davalı şirketin 18/10/2011 tarihli ----- yevmiye nolu cevabında ---- karşı herhangi bir borcunun olmadığına ilişkin ilişkisizlik belgesi sunulduğunda, söz konusu teminat bonolarının muhataba iade edilecektir dendiğini, müvekkilinin --- nezdinde herhangi bir borcunun bulunmadığını, davanın kabulüne, fazlaya dair hakları saklı kalmak kaydıyla şimdilik ihtarnamenin keşide edildiği tarihten itibaren avans faizi ile birlikte 10.000,00-TL alacağının davalıdan tahsiline, karar verilmesini talep etmiştir.
+SAVUNMA :Davalı vekilinin cevap dilekçesinde, özetle, Taraflar arasında akdedilmiş sözleşmenin 21/07/2011 tarihinde feshedildiğini, borcu kabul anlamına gelmemekle birlikte davacının iddia ettiği alacağın bu tarihte muaccel olduğunu, davacının davayı 26/07/2016 tarihinde açtığını, davacının 5 yıldan sonra açtığı bu dava ile alacağın zamanaşımına uğradığını, davanın reddinin gerektiğini, davacının 75.000,00-TL alacaklı olduğunu iddia ettiğini fakat davanın 10.000,00-TL yönünden açıldığını, davanın belirsiz alacak davası olarak açılmasının mümkün olmadığını, bonoların ibraz süresininde 60 ayın geçmesiyle dolduğunu, herhangi bir teminat niteliğininde kalmadığını, ticari defter ve kayıtlar üzerinde yapılan incelemede davacı cari hesap bakiyesinin "0" olduğunu, davacının herhangi bir alacağının bulunmadığını, davanın reddine karar verilmesini talep etmiştir.
+İNCELEME ve GEREKÇE :
+Mahkememiz --------- karar sayılı ilamı davacı vekili tarafından 09/03/2020 tarihinde istinaf edilmiştir.
+İstanbul Bölge Adliye Mahkemesi ---. Hukuk Dairesi'nin ---- Karar nolu ilamında "Dosyanın incelenmesinde; 13/08/2010 tarihli ------ akdedildiği hususunda bir ihtilaf bulunmamaktadır.
+Kira sözleşmesi; taşınır veya taşınmaz bir malın yahut bir hakkın belli bir bedel karşılığında geçici bir süre için kullanılmasını sağlayan anlaşmadır.
+Tarafların kabulünde olan sözleşme içeriğinden, taraflar arasındaki sözleşmenin kira sözleşmesi olduğu açıktır.
+6100 sayılı HMK'nın 4/1-a maddesi gereğince kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalara bakmak görevi Sulh Hukuk Mahkemelerine aittir.
+H.M.K'nun 353/1-a-3 maddesinde ilk derece mahkemesinin görevli ve yetkili olmasına rağmen görevsizlik veya yetkisizlik kararı vermiş olması veya görevli ya da yetkili olmamasına rağmen davaya bakmış olması hallerinde Bölge Adliye Mahkemesinin esası incelemeden kararın kaldırılmasına ve davanın yeniden görülmesi için dosyanın kararı veren mahkemeye veya kendi yargı çevresinde uygun göreceği başka bir yer mahkemesine ya da görevli ve yetkili mahkemeye gönderilmesine duruşma yapmadan kesin olarak karar vereceği hüküm altına alınmıştır.
+İncelenen dosyada, taraflar arasındaki uyuşmazlık kira ilişkisinden kaynaklanmasına rağmen dava Asliye Ticaret Mahkemesinde açılmış ve sonuçlandırılmıştır. Mahkemece görevsizlik kararı verilerek dosyanın görevli Sulh Hukuk Mahkemesine gönderilmesine karar verilmesi gerekirken, işin esasının incelenerek yazılı şekilde karar verilmesi hatalı olmuştur.
+Görev hususu kamu düzenine ilişkin olup, yargı organlarınca yargılamanın her aşamasında dikkate alınması gerektiğinden, davacı vekilinin istinaf başvurusunun HMK nın 355. Maddesi delaletiyle görev nedeniyle kabulüne, HMK.353/1-a-3 maddesi gereğince ilk derece mahkemesi kararının kaldırılmasına ve dosyanın görevli mahkemeye gönderilmek üzere mahkemesine gönderilmesine karar vermek gerekmiştir." şeklinde kesin karar vermiştir. Taşınmaz kira sözleşmesinden kaynaklandığı ve uyuşmazlığın çözümünde kira sözleşmesinin uygulanacağı anlaşılan somut uyuşmazlığın sulh hukuk mahkemesinde görülüp sonuçlandırılması gerektiğinden mahkememizin görevsizliğine karar verilerek aşağıdaki şekilde hüküm kurulmuştur.
+H Ü K Ü M : Gerekçesi yukarıda açıklandığı üzere:
+1-Davacının dava dilekçesinin görev yönünden reddi ile karar kesinleştiğinde dosyanın görevli İstanbul Anadolu Nöbetçi Sulh Hukuk Mahkemesine gönderilmesine,
+2-HMK.'nun 20.maddesi uyarınca, iş bu kararın kesinleştiği tarihten itibaren iki haftalık süre içinde başvuru halinde, dava dosyasının görevli İstanbul Anadolu Nöbetçi Sulh Hukuk Mahkemesine gönderilmesine,
+3-HMK.'nun 331/2 maddesi uyarınca yargılama giderlerinin görevli mahkemece değerlendirilmesine,
+4-Süresinde dosyanın görevli mahkemeye gönderilmesinin talep edilmemesi halinde dosyanın ele alınarak davanın açılmamış sayılmasına,
+Dair tarafların yokluğunda kararın tebliğinden itibaren 2 haftalık süre içinde İstanbul Bölge Adliye Mahkemesinde istinaf yolu açık olmak üzere dosya üzerinden karar verildi.
