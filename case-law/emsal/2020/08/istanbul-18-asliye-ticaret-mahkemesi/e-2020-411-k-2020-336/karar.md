@@ -1,0 +1,43 @@
+T.C.
+İSTANBUL
+18. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO:2020/411 Esas
+KARAR NO:2020/336
+
+DAVA:Alacak (Bankacılık İşlemlerinden Kaynaklanan)
+DAVA TARİHİ:12/08/2020
+KARAR TARİHİ:13/08/2020
+
+Taraflar arasında görülen davanın mahkememizde yapılan açık yargılaması sonunda:
+GEREĞİ DÜŞÜNÜLDÜ:
+İDDİA VE TALEP : Davacı vekili dava dilekçesinde özetle; müvekkilinin aleyhinde .... Asliye Hukuk Mahkemesi ... E. ... K. Sayılı dava dosyasında tazminat davası açtığını, söz konusu davanın kısmı kabul kısmi ret olması sebebiyle müvekkili lehine 15.754 TL vekil ücreti takdir edildiğini, söz konusu davanın davacısı olan...' un vekalet ücretini ... ... Şubesinde bulunan hesabına yatırdığını, müvekkilin davalı bankaya borcu olması nedeniyle bahsi geçen vekalet ücretine davalı banka tarafından bloke konularak mahsup işlemi uygulandığını, 15.754 TL karşı vekalet ücretinin ihtarname tarihi olan 07.06.2018 tarihinden işleyecek yasal faizi ile davalı bankadan tahsili ile yargılama gideri ve vekalet ücretinin karşı yan üzerine bırakılmasına karar verilmesini talep etmiştir.
+SAVUNMA VE KARŞI TALEP :Davalı taraflara dava dilekçesi tebliğ edilmediğinden cevap dilekçesi alınmamıştır.
+DELİLLER VE GEREKÇE:
+Tüm dosya kapsamı birlikte değerlendirildiğinde; Yargıtay Hukuk Genel Kurulu'nun 2017/15-2141 Esas, 2019/442 Karar sayılı ilamında; " Dava şartları ve ilk itirazların karara bağlanması için, tarafların açıklamaları yeterli ise hâkim, dosya üzerinden karar verebilir. Verilen karar (görevsizlik veya yetkisizlik kararı gibi) davayı (o mahkemede) sona erdirici nitelikte ise, hâkim tarafları ön inceleme duruşmasına davet etmeden (dosya üzerinden) gerekli kararı verebilir. Bu hâlde ön inceleme duruşması yapılmasına, tarafların ön inceleme duruşmasına davet edilmesine ve tahkikat aşamasına geçilmesine gerek kalmaz (Kuru B., s 286).
+Nitekim 6100 sayılı HMK’nın 138. madde gerekçesinde de, usule ilişkin hususların, şekli nitelik taşıdıklarından yargılamanın başında dosya üzerinden de incelenerek karara bağlanabileceği ancak mahkemenin kararını vermek için tarafların dinlenmesine ihtiyaç duyması hâlinde bunu tahkikat aşamasında değil, ön inceleme oturumunda yapacağı, böylece dava şartları ve ilk itirazlarla ilgili sorunların, en geç tahkikat başlamadan ön inceleme duruşması sonunda karara bağlanmasının amaçlandığı belirtilmiştir.
+Tüm bu açıklamalar ışığında somut olaya gelindiğinde, mahkemece dava dilekçesi davalıya tebliğ edilmeden dosya üzerinden görevsizlik nedeniyle davanın usulden reddine karar verilmesi, 6100 sayılı HMK’nın 115/1. ve 138. maddeleri ve usul ekonomisi uyarınca mümkündür." denilmiştir.
+6102 sayılı TTK'nın 5/1. maddesine göre, aksine hüküm bulunmadıkça, dava olunan şeyin değerine veya tutarına bakılmaksızın asliye ticaret mahkemesi tüm ticari davalar ile ticari nitelikteki çekişmesiz yargı işlerine bakmakla görevlidir. Bu hükme göre ticaret mahkemelerinin görev alanı ticari davalar ile ticari nitelikteki çekişmesiz yargı işleridir. Ancak ticari faaliyetleri ilgilendiren bütün davalar ticari dava değildir. Ticaret mahkemeleri ayrı bir yargı kolu oluşturmayıp, asliye hukuk mahkemelerine göre ihtisas mahkemeleridir. Bu nedenle ticari işlerle ilgili bütün davalar ticaret mahkemelerinin görev alanına sokulmamış, yalnızca uzmanlık gerektiren hususların ticaret mahkemelerince karara bağlanması esası getirilmiştir.
+Ticari davaları, mutlak ticari davalar, nisbi ticari davalar, yalnızca bir ticari işletmeyle ilgili olmasına rağmen ticari nitelikte kabul edilen davalar olmak üzere üç grubta toplamak mümkündür.
+Mutlak ticari davalar, tarafların tacir olup olmadığına ve işin bir ticari işletmeyi ilgilendirip ilgilendirmediğine bakılmaksızın ticari sayılan davalardır. Mutlak ticari davalar,
+6102 sayılı TTK'nın 4/1. maddesinde bentler halinde sayılmıştır. Bunların yanında Kooperatifler Kanunu (m.99), İcra İflas Kanunu (m.154), Finansal Kiralama Kanunu (m.31), Ticari İşletme Rehni Kanunu (m.22) gibi bazı özel kanunlarda belirlenmiş ticari davalar da bulunmaktadır. Bu guruptaki davaların ticari dava sayılabilmesi için taraflarının tacir olması veya ticari işletmeleriyle ilgili olması gibi şartlar aranmaz. TTK'nın 4/1. bendinde sınırlı olarak sayılan davalar arasında yer alması veya özel kanunlarda ticari dava olarak nitelendirilmesi yeterlidir. Bu davalar kanun gereği ticari dava sayılan davalardır.
+Nispi ticari davalar, her iki tarafın ticari işletmesiyle ilgili olması halinde ticari nitelikte sayılan davalardır. 6102 sayılı TTK'nın 4/1. maddesine göre, her iki tarafın ticari işletmesiyle ilgili hususlardan doğan ve iki tarafı da tacir olan hukuk davaları ticari dava sayılır. Bu hükme göre bir davanın ticari dava sayılabilmesi için, hem iki tarafın ticari işletmesini ilgilendirmesi, hem de iki tarafın tacir olması gereklidir. Bu şartlar birlikte bulunmadıkça, uyuşmazlık konusunun ticari iş niteliğinde olması veya ticari iş karinesi sebebiyle diğer taraf için de ticari iş sayılması davanın ticari dava olması için yeterli değildir. 6102 sayılı Türk Ticaret Kanunu'nun 19/2. maddesi uyarınca, taraflardan biri için ticari iş sayılan bir işin diğeri için de ticari iş sayılması, davanın niteliğini ticari hale getirmeyecektir. Zira; Türk Ticaret Kanunu, kanun gereği ticari dava sayılan davalar haricinde, ticari davayı ticari iş esasına göre değil, ticari işletme esasına göre belirlemiştir. Hâl böyle olunca, işin ticari nitelikte olması davayı ticari dava haline getirmez.
+Üçüncü grup ticari davalar, yalnızca bir tarafın ticari işletmesini ilgilendiren havale, vedia ve fikri haklara ilişkin davalardır. Yukarıda açıklandığı üzere bir davanın ticari dava sayılması için kural olarak ya mutlak ticari davalar arasında yer alması ya da her iki tarafın ticari işletmesiyle ilgili bulunması gerekirken havale, vedia ve fikri haklara ilişkin davaların ticari nitelikte sayılması için yalnızca bir yanın ticari işletmesiyle ilgili olması TTK'da yeterli görülmüştür.
+6335 sayılı Kanun'un 2. maddesi ile değişik 6102 sayılı Türk Ticaret Kanunu'nun 5. maddesi uyarınca ticari davalar asliye ticaret mahkemelerince görülerek karara bağlanır. Diğer taraftan aynı düzenleme gereğince, asliye ticaret mahkemeleri ile diğer hukuk mahkemeleri arasındaki ilişki, 6762 sayılı Türk Ticaret Kanunu’ndan ve 6102 sayılı Türk
+Ticaret Kanunu’nun 6335 sayılı Kanunla yapılan değişiklikten önceki halinden farklı olarak iş bölümü ilişkisi değil, görev ilişkisidir. Göreve ilişkin düzenlemeler, 6100 sayılı Hukuk Muhakemesi Kanunu'nun 1. maddesi uyarınca kamu düzenine ilişkin olduğundan mahkemelerce ve temyiz incelemesi aşamasında Yargıtay’ca re'sen incelenir. Bu kuralın tek istisnası, 6335 sayılı Kanun'un 2. maddesi ile değişik 6102 sayılı Türk Ticaret Kanunu’nun 5/4 maddesinde düzenlenmiş olup, buna göre, yargı çevresinde ayrı bir asliye ticaret mahkemesi bulunmayan yerlerde Asliye Hukuk Mahkemelerine açılan ticari davalarda görev kuralına dayanılmamış olması, Asliye Ticaret Mahkemesine görevsizlik kararı verilmesini gerektirmeyecektir. Başka bir anlatımla, yargı çevresinde asliye ticaret mahkemesi bulunmayan yerlerde bir ticari uyuşmazlığın çözümü için asliye hukuk mahkemesine genel mahkeme sıfatıyla dava açılması halinde, mahkemece görevsizlik kararı verilmeksizin işin esasının görülmesi gerekir.
+Dava, avukatlık ücretinin tahsiline ilişkin alacak davasıdır.
+1136 Sayılı Avukatlık Kanunu'nun 1. Maddesinde "Avukatlık, kamu hizmeti ve serbest bir meslektir." tanımlamasına yer verilmiştir.
+Davalı taraf, TTK'nun 18. maddesinin 1. fıkrası gereği tacir statüsündedir.
+Taraflar arasındaki uyuşmazlık, Tüketicinin Korunması Hakkındaki Kanun kapsamı dışında kaldığına ve dava da mutlak ticari dava niteliğinde bulunmadığına göre davaya bakma hususunda Asliye Hukuk Mahkemesi görevlidir, bu nedenle görevsizlik kararı verilmiş ve aşağıdaki gibi hüküm kurulmuştur. (Nitekim Yargıtay 13. Hukuk Dairesi'nin 2016/13184 Esas ve 2016/17822 Karar sayılı ilamı da bu doğrultudadır.)
+HÜKÜM:Gerekçesi Yukarıda Açıklandığı Üzere;
+1-HMK 6100 Sayılı 114/1-c ve 115/2 maddeleri uyarınca dava şartı noksanlığından davanın USULDEN REDDİNE
+2-... Asliye Hukuk Mahkemelerinin görevli olduğu tespitine,
+3-6100 sayılı HMK nın 20. Maddesi uyarınca görevsizlik kararının kesinleşmesinden itibaren iki hafta içerisinde davacı tarafın müracatı halinde dosyanın görevli -İstanbul Asliye Hukuk Mahkemesine gönderilmesine,
+4-6100 sayılı HMK nın 20. Maddesi uyarınca görevsizlik kararı kesinleşmesinden itibaren iki haftalık süre içerisinde davacı tarafın müracat etmemesi halinde davanın açılmamış sayılacağına,
+5-Yargılama giderleri ve vekalet ücretinin görevli mahkemece hüküm altına alınmasına, 13/08/2020
+
+Katip ...
+¸e-imzalıdır
+
+Hakim ...
+¸e-imzalıdır
