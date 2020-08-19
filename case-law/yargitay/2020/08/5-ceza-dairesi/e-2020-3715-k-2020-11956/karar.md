@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/3715 E. , 2020/11956 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; Kars 2. Ağır Ceza Mahkemesiyle Balıkesir 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kars 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Balıkesir 3. Ağır Ceza Mahkemesinin 11/05/2020 gün ve 2020/186 E. 2020/185 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, sanık müdafin tahliye isteminin mahkemesince değerlendirilmesine, karardan bir suretin istemde bulunana tebliğine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 19/08/2020 tarihinde oy birliğiyle karar verildi.
