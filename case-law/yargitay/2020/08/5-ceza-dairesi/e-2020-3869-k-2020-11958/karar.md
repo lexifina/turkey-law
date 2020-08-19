@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/3869 E. , 2020/11958 K.
+
+"İçtihat Metni"Silahlı terör örgütüne bilerek ve isteyerek yardım etme suçundan sanık ... Güney hakkında yapılan yargılama sırasında; Van 7. Ağır Ceza Mahkemesiyle Şırnak 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şırnak 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Van 7. Ağır Ceza Mahkemesinin 06/04/2020 gün ve 2020/102 E. 2020/106 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 19/08/2020 tarihinde oy birliğiyle karar verildi.
