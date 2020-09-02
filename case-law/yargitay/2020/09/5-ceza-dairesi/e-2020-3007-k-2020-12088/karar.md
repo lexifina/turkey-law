@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/3007 E. , 2020/12088 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık suçundan sanık ... ... hakkında yapılan yargılama sırasında; Zonguldak 1. Ağır Ceza Mahkemesiyle İstanbul Anadolu 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Dairemizin 19/11/2019 tarihli 2019/8203 E. 2019/10802 sayılı tevdi kararı üzerine Zonguldak 1. Ağır Ceza Mahkemesinin dava dosyasını önceki kararında belirttiği Adana Nöbetçi Ağır Ceza Mahkemesine göndermesi gerekirken el çektiği dosyayı esasa kaydedip yeni bir yetkisizlik kararı vererek İstanbul Anadolu 2. Ağır Ceza Mahkemesine, adı geçen mahkemenin de karşı yetkisizlik kararı vererek dosyayı Dairemize gönderdiği anlaşılmış ise de, yetki ihtilafının doğumuna neden olan ve sonradan verilen Zonguldak 1. Ağır Ceza Mahkemesinin 06/12/2019 tarihli 2019/669 E. 2019/465 sayılı ve İstanbul Anadolu 2. Ağır Ceza Mahkemesinin 29/04/2020 tarihli 2020/211 E. 2020/183 sayılı kararlarının yok hükmünde olduğu gözetilerek, dosyanın Dairemizin tevdi kararının gereğini yerine getirilmesi amacıyla Zonguldak 1. Ağır Ceza Mahkemesine gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 02/09/2020 tarihinde oy birliğiyle karar verildi.
