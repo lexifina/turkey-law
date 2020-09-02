@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2020/2520 E. , 2020/2869 K.
+
+"İçtihat Metni"MAHKEMESİ : İZMİR BÖLGE ADLİYE MAHKEMESİ 16. HUKUK DAİRESİ
+
+Dava, kadastro sırasında “miktar fazlalığının Hazineye ait olduğu” yönünde tutanağın beyanlar hanesine yazılan şerhin paya dönüştürülmesi istemi ile açıldığına, tespitin kesinleşmiş olması nedeniyle, tapunun beyanlar hanesinde yer alan şerhin paya (mülkiyete) dönüştürülmesine yönelik olduğuna, bu haliyle de davanın tespitten sonraki sebebe dayalı olarak açılmış olduğu anlaşılmış olduğuna göre Yargıtay Büyük Genel Kurulu'nun 23.01.2020 tarih ve 1 sayılı kararı ile kabul edilen Hukuk Dairelerine ilişkin iş bölümü uyarınca temyiz inceleme görevi Yargıtay 14. Hukuk Dairesi'ne ait olmakla beraber anılan Dairenin görevsizlik kararı ile Dairemize gönderilmiş olması nedeniyle dosyanın görevli Dairenin belirlenmesi bakımından, 6723 sayılı Kanunla değişik 2797 sayılı Yargıtay Kanunu'nun 60/2. maddesi uyarınca Hukuk İş Bölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 02.09.2020 gününde oybirliğiyle karar verildi.
