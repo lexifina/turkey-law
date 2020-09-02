@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/3002 E. , 2020/12084 K.
+
+"İçtihat Metni"
+
+5607 sayılı Yasaya muhalefet suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; ... Asliye Ceza Mahkemesiyle Erzurum 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine, Erzurum 1. Asliye Ceza Mahkemesinin suç tarihinin, ... Asliye Ceza Mahkemesinde birleşen Bitlis 1. Asliye Ceza Mahkemesinin iddianame tarihinden sonra olmasına göre; her iki mahkemenin dava dosyaları arasında olayları ve suç tarihleri ile fiili irtibat bulunmadığı anlaşılmakla; davaların birlikte yürütülmesinde yarar görülmediğinden Erzurum 1. Asliye Ceza Mahkemesinin 2015/279 E. sayılı davası ile ... Asliye Ceza Mahkemesinin 2016/12 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, ... Asliye Ceza Mahkemesinin 29/01/2020 gün ve 2016/12 E. 2020/23 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 02/09/2020 tarihinde oy birliğiyle karar verildi.
