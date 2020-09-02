@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/3133 E. , 2020/11969 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma, 2911 sayılı Yasaya muhalefet, konut dokunulmazlığının ihlali, mala zarar verme, direnme ve silahlı terör örgütünün propagandasını yapma suçlarından sanık ... hakkında yapılan yargılama sırasında; Diyarbakır 5. Ağır Ceza Mahkemesi ile İstanbul 15. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Diyarbakır 5. Ağır Ceza Mahkemesinin 2020/155 E. sayılı davası ile İstanbul 15. Ağır Ceza Mahkemesinin 2014/65 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın İstanbul 15. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 02/09/2020 tarihinde oy birliğiyle karar verildi.
