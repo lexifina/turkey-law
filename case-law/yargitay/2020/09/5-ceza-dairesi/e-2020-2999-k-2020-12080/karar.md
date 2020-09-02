@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/2999 E. , 2020/12080 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma ve silahlı terör örgütü adına suç işleme, 2911 sayılı Yasaya muhalefet, mala zarar verme, kamu görevlisine hakaret ve direnme suçlarından sanık ... ... hakkında yapılan yargılama sırasında; Şanlıurfa 2. Ağır Ceza Mahkemesiyle Bingöl 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Şanlıurfa 2. Ağır Ceza Mahkemesinin 2019/172 E. sayılı davası ile Bingöl 2. Ağır Ceza Mahkemesinin 2016/76 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın Bingöl 2. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 02/09/2020 tarihinde oy birliğiyle karar verildi.
