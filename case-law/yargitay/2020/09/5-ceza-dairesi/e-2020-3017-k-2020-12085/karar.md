@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/3017 E. , 2020/12085 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul 16. Ağır Ceza Mahkemesi, Bakırköy 5. Ağır Ceza Mahkemesi ve Antalya 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve daha önce Bakırköy 5. Ağır Ceza Mahkemesiyle İstanbul 16. Ağır Ceza Mahkemesi arasında doğan görev uyuşmazlığının çözümüne ilişkin İstanbul Bölge Adliye Mahkemesi 13. Ceza Dairesinin 08/04/2020 tarihli, 2020/655-647 Esas ve Karar sayılı merci tayini kararının, halen geçerliliğini sürdüren 10/06/1942 gün ve 26-16 sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı uyarınca kesin ve uyulmasının zorunlu bulunmasına göre bu husus tekrar değerlendirme konusu yapılamayacağından istemin REDDİYLE, Bakırköy 5. Ağır Ceza Mahkemesinin 15/05/2020 tarihli, 2020/110 Esas 2020/204 Karar sayılı kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 02/09/2020 tarihinde oy birliğiyle karar verildi.
