@@ -1,0 +1,4 @@
+(Kapatılan)21. Hukuk Dairesi 2019/6239 E. , 2020/4502 K.
+
+"İçtihat Metni" 02/09/2020 tarihinden geçerli olmak üzere KAPATILMASINA, 28.01.2020 tarih ve 31022 sayılı Resmi Gazetede yayınlanan Yargıtay Büyük Genel Kurulu'nun 23.01.2020 tarih ve 2020/1 sayılı işbölümü kararı ile 21. Hukuk Dairesi'ne verilen ve bu Dairenin arşivinde bulunan işlerin 10. Hukuk Dairesi'ne UYAP bilişim sistemi üzerinden devrine karar verilmiştir.
+Bu nedenle iş bu dosya 10. Hukuk Dairesi'ne DEVRİNE ve esasının bu şekilde kapatılmasına karar verildi. 02/09/2020
