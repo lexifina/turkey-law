@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/2964 E. , 2020/12083 K.
+
+"İçtihat Metni"
+
+Banka veya kredi kartlarının kötüye kullanılması suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Isparta 5. Asliye Ceza Mahkemesiyle Çorum 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıklar ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Isparta 5. Asliye Ceza Mahkemesinin 2019/187 E. sayılı davası ile Çorum 4. Asliye Ceza Mahkemesinin 2018/188 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın Isparta 5. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, Isparta 5. Asliye Ceza Mahkemesinin 09/01/2020 gün ve 2019/187 E. 2020/20 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 02/09/2020 tarihinde oy birliğiyle karar verildi.
