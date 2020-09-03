@@ -1,0 +1,14 @@
+{
+  "court": "Gaziantep 1. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Gaziantep 1. Asliye Ticaret Mahkemesi",
+  "esas_no": "2020/416",
+  "karar_no": "2020/463",
+  "decision_date": "2020-09-03",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=712626000",
+  "source_id": "712626000",
+  "source_sha256": "1e4c12d0988d1d387a3b3da3d20cbccc2f13d5d21b111c670b24e035ae70e5fa",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:712626000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
