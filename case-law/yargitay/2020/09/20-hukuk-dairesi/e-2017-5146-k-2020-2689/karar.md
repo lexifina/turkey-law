@@ -1,0 +1,15 @@
+(Kapatılan)20. Hukuk Dairesi 2017/5146 E. , 2020/2689 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+KARAR
+
+Temyiz incelemesi yapılabilmesi için,
+1) Dosya arasında bulunan Marmaris Asliye Hukuk Mahkemesinin 1997/793 E. - 1998/515 K. sayılı kararının tapuda infaz edilip edilmediği araştırıldıktan sonra Eylül 336 tarih, Cilt no:89 Sıra No: 29, 30, 32, 34 ve 35'de kayıtlı tapu kayıtlarının ilk tesisinden itibaren bütün tedavüllerinin, plan, harita ve krokilerinin, ifraz görmüşler ise ifraz haritalarının ilk tesisi mahkeme ilamına dayanıyorsa ilam örneği ile haritasının, kadastro sırasında revizyon görmüş iseler revizyon gördükleri taşınmazlara ait kadastro tutanak örnekleri, tedavüller sırasında kayıtların yüzölçümü ve sınırlarında değişiklik olmuşsa sebebinin açıklanarak buna ilişkin belgelerin onaylı örnekleri okunaklı ve tapu geldi gittileri sıralı şekilde bilgisayar çıktılı olmak şartıyla denetime elverişli olacak şekilde,
+2) Tapu kayıtlarında adı geçen ...'in çocukları ... ve ...'in mirasçılarını gösterir nüfus kayıt örneklerinin ayrı ayrı,
+3) Çekişmeli taşınmazların bulunduğu bölgede yapılan orman kadastro çalışmalarına ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilan tutanakları ile taşınmazların bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı orman tahdit harita örnekleri dosya içine alındıktan sonra dava dosyası raporları hükme dayanak yapılan orman ve fen bilirkişilerine verilerek; kesinleşmiş orman kadastrosu, aplikasyon ve 2/B madde haritaları ile tapulama paftası ölçekleri ve Marmaris Asliye Hukuk Mahkemesinin 1983/41-1985/4 karar sayılı dosyasındaki haritaları denkleştirilip birbiri üzerine aplike edilerek değişik açı ve uzaklıklarda olan en az 4 ya da 5 orman tahdit sınır (OTS) noktası görülecek biçimde, dava konusu taşınmaz ile komşu taşınmazların orman kadastrosu ve aplikasyon ve 2/B madde uygulaması çalışmalarına göre konumu, orman kadastro haritasındaki sınır noktaları ile aplikasyon ve 2/B madde uygulaması ve mahkeme kararındaki haritasındaki sınır noktaları kadastro paftası üzerinde ayrı renkli kalemlerle çizilmek suretiyle gösterilerek dava konusu
+taşınmazın hangi çalışma sırasında hangi işleme tabi tutulduğunun ve Marmaris Asliye Hukuk Mahkemesinin 1983/41 E. - 1985/4 K. sayılı dava dosyasında taşınmazların nereye denk geldiğinin açıklandığı müşterek imzalı krokili ek rapor alınması, alınacak tüm cevabî yazıların bu dosya arasına konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksikliklerin giderilmesi için, dosyanın yerel mahkemeye gönderilmesine 07/09/2020 günü oy birliğiyle karar verildi.
