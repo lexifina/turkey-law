@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2020/2290 E. , 2020/11762 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dava konusu eşyanın, gümrük kapısında veya sınırdan yurda sokulmak istenirken ya da hemen sonrasında veya bu eylemlerin kesintiye uğramadan devamı sırasında yakalanması halinde, eylemin 5607 sayılı Yasa kapsamında kalacağı, sanığın aşamalardaki savunmalarında kaçak sigaraları Gürcistan'dan aldığını beyanı ve yakalandığı yer birlikte değerlendirildiğinde, sigaraları yurt dışından getirdiğinin anlaşılması karşısında; sanığa atılı eylemin 5607 sayılı Yasanın 3/1. maddesinde düzenlenen suçu oluşturacağı gözetilerek katılan ... İdaresi vekilinin temyiz istemine göre yapılan incelemede;
+Suç tarihinde yürürlükte bulunan 5237 sayılı TCK'nun 66. maddesinin 1. fıkrasının (e) bendine göre asli dava zamanaşımı süresinin 8 yıl olduğu, zamanaşımını kesen en son işlem olan sanığın mahkumiyetine ilişkin 17.01.2012 karar tarihi itibarıyla öngörülen 8 yıllık asli dava zamanaşımının temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 5271 sayılı CMK’nun 223/8. maddeleri uyarınca sanık Yusuf Kaçmaz hakkındaki kamu davasının zamanaşımı nedeniyle DÜRÜŞÜLMESİNE, kaçak olduğu anlaşılan dava konusu sigaraların 5607 sayılı Yasanın 13/1. maddesi yollaması ile 5237 sayılı TCK’nun 54/4. maddesi uyarınca MÜSADERESİNE, 07.09.2020 tarihinde oy birliği ile karar verildi.
