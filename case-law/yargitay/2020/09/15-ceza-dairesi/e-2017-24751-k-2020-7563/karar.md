@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/24751 E. , 2020/7563 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : 1-Sanık ... hakkında; TCK.nın 64/1 ve 5271 sayılı CMK'nın 223/8. maddeleri gereğince ölüm nedeniyle düşme,
+2-Sanıklar ... ve ... hakkında atılı suçlardan; CMK'nın 223/2-c maddesi uyarınca ayrı ayrı beraat
+
+Sanıklar ... ve ... hakkında resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından beraatlerine, sanık ....hakkında resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından ölüm nedeniyle düşme hükmünün incelenmesinde:
+Sanık ...'ün Meriç ilçesi .... köyündeki 638, 137, 915, 570 parsel numaralı taşınmazlara 2008 yılında çeltik ektiğini belirtip, köy muhtarı olan ... ile aza olan ...'un onayladığı 10/09/2008 tarihli beyannameyi ilçe tarım müdürlüğüne verdiği ve 2008 yılı için 735,87 TL destekleme primi aldığı, ancak yapılan araştırmada söz konusu parsellerin çeltik ekimine uygun olmadığının anlaşıldığı, bu suretle sanıkların iştirak halinde resmi belgede sahtecilik ve kamu kurum ve kuruluşlarının zararına dolandırıcılık suçlarını işledikleri iddia edilen olayda, katılan beyanı, sanıkların savunmaları, tutanaklar ile dosya kapsamına göre; basit bir araştırma ile taşınmazlarda tarımsal faaliyetin tespit edilebileceği, sanıkların katılanın denetim imkanını ortadan kaldıracak nitelikte hileli eylemi bulunmadığı, sanıkların resmi belgede sahtecilik ve dolandırıcılık kastıyla hareket etmedikleri gerekçeleriyle sanıklar ... ve ... hakkında verilen beraat hükümlerinde ve UYAP'tan alınan nüfus kayıt örneğine göre sanık ....'ün hüküm tarihinden önce 09/01/2014 tarihinde öldüğü anlaşılmakla mahkemenin 5237 sayılı TCK'nın 64. maddesi uyarınca verdiği düşme hükmünde herhangi bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin suçun yasal unsurlarının oluştuğuna ilişkin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 07/09/2020 tarihinde oybirliğiyle karar verildi.
