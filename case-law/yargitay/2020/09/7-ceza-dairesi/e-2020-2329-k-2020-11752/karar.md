@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2020/2329 E. , 2020/11752 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük, erteleme
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dairemizin 07.10.2019 tarih ve 2015/23913 E-2019/35358 K sayılı ilamı ile "...sanığın savunmasında bildirdiği "..." adresine kararın tebliğ edilmesi, bu adrese çıkartılacak tebligatın iade edilmesi halinde ise, 7201 sayılı Yasanın 21/2. maddesi uyarınca MERNİS adresine tebligat yapılması gerekirken, kararın sanığın savunmasında bildirdiği adresi yerine doğrudan MERNİS adresine tebliği usulsüz olduğundan, kararın sanığa 6099 sayılı Yasa ile değişik 7201 sayılı Yasa hükümlerine göre usulüne uygun olarak tebliği ile temyiz edilmesi halinde, temyiz dilekçesi eklendikten ve bu temyize ilişkin ek tebliğname de düzenlendikten sonra iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE" karar verildiği halde, sanığa gıyabi kararın bilinen adresine yapılan tebligatın bila tebliğ olması üzerine MERNİS adresine gerekçeli kararın usulüne uygun olarak tebliğ edilmediği anlaşıldığından; sanığa gerekçeli kararın 7201 sayılı Yasanın 21/2. maddesi uyarınca MERNİS adresi olan "..." adresine usulüne uygun olarak tebliği ile temyiz edilmesi halinde, temyiz dilekçesi eklendikten ve bu temyize ilişkin ek tebliğname de düzenlendikten sonra iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.09.2020 tarihinde oy birliği ile karar verildi.
