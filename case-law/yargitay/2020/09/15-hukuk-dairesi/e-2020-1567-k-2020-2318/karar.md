@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2020/1567 E. , 2020/2318 K.
+
+"İçtihat Metni"Mahkemesi:... Bölge Adliye Mahkemesi 15. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı olan Bölge Adliye Mahkemesi Hukuk Dairesi’nce verilen kararın temyizen tetkiki davalı vekili tarafından istenmiş dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dava, eser sözleşmesinden kaynaklanan iş bedeli alacağının tahsili için girişilen icra takibine itirazın iptâli, takibin devamı ve icra inkâr tazminatının tahsili istemine ilişkin olup, mahkemece davanın kısmen kabulüne dair verilen karara karşı, davalı vekilince istinaf talebinde bulunulmuş, ... Bölge Adliye Mahkemesince davalının istinaf talebinin esastan reddine dair verilen karar davalı vekilince temyiz edilmiştir.Davalı ... Yapı Sanayi ve Ticaret Anonim Şirketi vekili Avukat ... ve Avukat ... adına ... 34. Noterliği'nin 31.12.2013 gün, 25689 yevmiye nosu ile düzenlenen vekâletnamenin süreli olduğu ve sürenin 31.12.2014 tarihi mesai bitimi ile sona erdiği belirtildiğinden, temyiz tarihi itibari ile de sürenin sona erdiği anlaşıldığından varsa yeniden düzenlenen vekâletname örneğinin ibraz ettirilmesi, aksi takdirde mahkeme kararının davalı asıla tebliği ile temyiz süresi de beklendikten, temyiz isteminde bulunulduğunda gerekli işlemler ikmâl edildikten sonra gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 07.09.2020 gününde oybirliğiyle karar verildi.
