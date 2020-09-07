@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2018/4973 E. , 2020/3789 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada;
+Davacı, mirasbırakan babası ...’nin 183 ada 118 parsel sayılı taşınmazını ölünceye kadar bakma akdiyle, 183 ada 117 parsel sayılı taşınmazda kayıtlı 1, 3 ve 5 nolu bağımsız bölümlerini de satış suretiyle davalı kızına temlik ettiğini, yapılan işlemlerin mirasçılardan mal kaçırmak amaçlı ve muvazaalı olduğunu ileri sürerek tapu kaydının iptali ile miras payı oranında adına tescilini istemiştir.
+Davalı, bakım borcunu yerine getirdiğini belirterek davanın reddini savunmuştur.
+Mahkemece, 118 parsel sayılı taşınmaz yönünden, taşınmazın ölünceye kadar bakım akdi ile davalıya temlik edildiği ve davalı tarafından akdin yükümlülüklerinin yerine getirildiği gerekçesiyle davanın reddine, diğer taşınmazlar yönünden ise muvazaa iddiasının sabit olduğu gerekçesiyle davanın kabulüne ilişkin olarak verilen karar, Dairece “...Hemen belirtilmelidir ki, mirasbırakan ..in ölünceye kadar bakma akdi ile davalıya devrettiği dava konusu 183 ada 118 parsel sayılı taşınmaz yönünden mal kaçırma kastının olmadığı, davalının da bakım borcunu yerine getirdiği saptanarak davanın reddine karar verilmiş olmasında bir isabetsizlik yoktur. Davacı vekilinin yerinde görülmeyen temyiz itirazının reddine...Somut olayda, davacı iki tanık bildirmiş, dinlenen tanıklar davacının iddiasını doğrular biçimde beyanda bulunmamışlardır. Dolayısıyla mirasbırakan tarafından davalıya satış suretiyle yapılan temliklerin muvazaalı yapıldığı iddiası kanıtlanmış değildir. Hal böyle olunca, çekişme konusu 183 ada 117 parsel sayılı taşınmazda kayıtlı 1, 3 ve 5 numaralı bağımsız bölümler yönünden de davanın reddine karar vermek gerekirken yanılgılı değerlendirme ile yazılı şekilde hüküm tesisi doğru değildir.” gerekçesiyle davalı lehine bozulmuş, bozmaya uyularak yapılan yargılama sonucunda davanın reddine karar verilmiştir.
+Karar, davacı vekili tarafından yasal süre içerisinde temyiz edilmiş olmakla; Tetkik Hakimi ... tarafından düzenlenen rapor okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü:
+-KARAR-
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davacının yerinde bulunmayan temyiz itirazının reddiyle, usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, aşağıda yazılı 18.50.TL bakiye onama harcının temyiz eden davacıdan alınmasına, 07.09.2020 tarihinde oybirliğiyle karar verildi.
