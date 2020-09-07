@@ -1,0 +1,19 @@
+16. Ceza Dairesi 2020/1264 E. , 2020/3692 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütü içindeki hiyerarşik yapıya dahil olmamakla birlikte örgüte bilerek ve isteyerek yardım etme
+Hüküm : Sanık ... yönünden TCK'nın 314/3 ve 220/7 maddeleri yollamasıyla 314/2, 3713 sayılı Kanunun 5, TCK'nın 62, 53, 63 maddeleri gereğince mahkumiyetine, sanıklar ..., ..., ..., ..., ..., ... yönünden TCK'nın 314/3 ve 220/7 maddeleri yollamasıyla 314/2, 3713 sayılı Kanunun 5, TCK'nın 62, 53, 63 maddelerinden beraatlerine dair hükümlere yönelik istinaf başvurularının esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurularının süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz taleplerinin reddi nedenleri bulunmadığından, işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+I-Sanık ... yönünden;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı
+ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafilerinin temyiz dilekçelerinde ileri sürdükleri yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Tayin edilen temel cezadan 3713 sayılı Terörle Mücadele Kanununun 5. maddesi uyarınca artırım yapılırken 3713 sayılı Kanunun 5. maddesinin 1. fıkrası uyarınca artırım yapıldığının belirtilmesi gerektiği gözetilmeden, uygulama maddesinin yalnızca 3713 sayılı Kanunun 5. maddesi olarak gösterilmesiyle yetinilmesi,
+Kanuna aykırı, sanık müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeple BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususun 5271 sayılı CMK'nın 303/1-c. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün üçüncü fıkrasından “3713 sayılı Yasanın 5. maddesi gereğince” ibaresinin çıkarılarak yerine "3713 sayılı Kanunun 5. maddesinin 1. fıkrası gereğince” ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA,
+II-Sanıklar ..., ..., ..., ..., ... ve Naif Işım yönünden;
+Sanıklar müdafiinin temyiz talebinin kapsamına göre vekalet ücreti ile sınırlı olarak yapılan incelemede,
+1136 sayılı Kanunun 168 ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13. maddesinin 5. fıkrası uyarınca, beraat kararı verilmesi halinde kendisini vekille temsil ettiren sanık lehine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun 5271 sayılı CMK'nın 303/1-c. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına "Sanıklar ..., ..., ..., ..., ... ve ... kendisini vekille temsil ettirdiğinden, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre belirlenen 4.360,00 TL maktu vekalet ücretinin hazineden alınarak sanıklara verilmesine" ibaresinin yazılması suretiyle diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASI, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Şırnak 1. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Gaziantep Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.09.2020 tarihinde oybirliğiyle karar verildi.
