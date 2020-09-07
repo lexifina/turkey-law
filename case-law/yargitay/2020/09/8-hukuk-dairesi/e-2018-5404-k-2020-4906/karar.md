@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2018/5404 E. , 2020/4906 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Elatmanın Önlenmesi Ve Yıkım
+
+KARAR
+
+Davanın kabulüne dair hüküm, davalı tarafından temyiz edilmiştir.
+6100 sayılı HMK'nin Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'un 434/2. maddesine göre, temyiz isteği harca tabi ise harcın yatırıldığı tarihte hükmün temyiz edildiği kabul edilir. Temyiz harcının kaynağı HUMK'un 434/2. maddesi ile 07.07.1965 tarihli ve 1965/1 Esas, 1965/1 Karar sayılı Yargıtay İçtihatı Birleştirme Kurulu Kararıdır. Bu İçtihatı Birleştirme Kararına göre, temyiz yoluna başvurmada maktu ilam harcının tamamının ya da nispi ilam harcının dörtte birinin peşin olarak alınması gerekir.
+Davalı vekili, hükmü temyiz isteğinde bulunmuş; dosya arasında bulunan 24.02.2016 tarihli makbuz içeriğine göre yalnız 143,50 TL temyiz yoluna başvurma harcı ve 27.01.2016 tarihli makbuz içeriğine göre 29,20 TL nisbi karar harcı yatırılmış, yatırılması gerekli nispi temyiz karar harcı eksik yatırılmıştır. HUMK'un 434/3. maddesi gereğince davalıya, yatırılmayan nisbi temyiz karar harcını yedi gün içinde yatırılması için muhtıra çıkarılması, verilecek yedi günlük kesin süre içerisinde gerekli harçların yatırılması, aksi halde temyizden vazgeçmiş sayılacağı hususunun muhtırada belirtilmesi, verilen kesin süre içinde istenen temyiz karar ve başvuru harcı tamamlanmadığı taktirde mahkemece başvurunun yapılmamış sayılmasına karar verileceği konusunda aynı biçimde uyarı yapılması, tebliğ tarihinden itibaren 7 günlük kesin sürenin dolmasının beklenilmesi verilen kesin süre içinde harcın tamamlanması halinde, dosyanın temyiz incelemesi için gönderilmesi, tamamlanmaması halinde Mahkemece, kararın temyiz edilmemiş sayılmasına karar verilerek, yedi günlük temyiz süresinin beklenmesi, bu konuda 25.01.1985 tarihli ve 5/1 sayılı Yargıtay İçtihatları Birleştirme Kararı'nın kapsamının gözönünde bulundurulması, anılan kararın temyizi halinde temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın Yerel Mahkemesine GERİ ÇEVRİLMESİNE, 07.09.2020 tarihinde oy birliğiyle karar verildi.
