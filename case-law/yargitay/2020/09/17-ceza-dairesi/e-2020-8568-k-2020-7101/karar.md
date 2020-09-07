@@ -1,0 +1,14 @@
+(Kapatılan)17. Ceza Dairesi 2020/8568 E. , 2020/7101 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanıklar hakkında hırsızlık suçlarından verilen hükümler temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+I-Sanık ... hakkında hırsızlık suçundan kurulan hükme yönelik temyiz talebinin incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ... ’nın temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+II-Sanık ... hakkında hırsızlık suçundan kurulan hükme yönelik temyiz talebinin incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+Sanık ... hakkında, 5377 sayılı Kanun'un 2. maddesi ile TCK 7. maddesine eklenen 3. fıkra karşısında ikinci defa tekerrür hükümlerinin uygulanması için her iki suçun da suç tarihlerinin, 08.07.2005'ten sonra olması gerektiği, mahkeme tarafından tekerrüre esas alınan Manavgat 1. Asliye Ceza Mahkemesinin 2004/839 Esas, 2004/1048 Karar sayılı ilamında suç tarihinin 20/10/2003 olduğu, bu ilamda tekerrüre esas alınan Adana Sulh Ceza Mahkemesinin 2000/897 esas ve 2001/304 Karar sayılı ilamındaki mahkumiyete konu suç tarihinin ise 27/04/2000 olduğu bu nedenle sanık hakkında ikinci defa tekerrür hükümlerinin uygulanamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...’ün temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında kurulan hükümden ikinci defa tekerrür uygulanmasına ilişkin olan kısımların çıkartılması ile yerine “Sanığın adli sicil kaydında yer alan 14/12/2004 tarihinde kesinleşen, 19/02/2009 tarihinde infaz edilen Manavgat 1. Asliye Ceza Mahkemesinin 2004/839 Esas, 2004/1048 Karar sayılı ilamındaki 5 Yıl 4 ay 1 günlük hapis cezası ile mahkumiyet nedeniyle 5237 sayılı TCK'nun 58/2-b. maddesi uyarınca birinci kez mükerrir olduğu anlaşıldığından, 5237 sayılı TCK'nun 58/6. maddesi gereğince hapis cezalarının mükerrirlere göre infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirine tabi tutulmasına,” cümlesi eklenmek suretiyle, diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 07/09/2020 günü oy birliğiyle karar verildi.
