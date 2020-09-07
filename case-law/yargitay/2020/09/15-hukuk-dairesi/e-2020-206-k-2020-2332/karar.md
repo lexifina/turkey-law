@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2020/206 E. , 2020/2332 K.
+
+"İçtihat Metni"Davacı ... Doğalgaz Tel. Dem. Çel. Loj. Tur. Yapı San. Tic. Ltd. Şti. ile davalı ..., birleşen 2011/85 Esas sayılı davada davacı ... ile davalı ... Doğalgaz Tel. Dem. Çel. Loj. Tur. Yapı San. Tic. Ltd. Şti. arasındaki davadan dolayı ... 1. Asliye Ticaret Mahkemesince verilen 27.03.2018 gün ve 2014/917 E.-2018/194 K. sayılı hükmü onayan Dairemizin 16.10.2019 gün ve 2018/5302 E.-2019/3963 K. sayılı ilamı aleyhinde davacı-birleşen dosya davalısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezası ile bakiye 20,80 TL red harcının karar düzeltme isteyen davacı-birleşen dosya davalısına yükletilmesine, 07.09.2020 gününde oybirliğiyle karar verildi.
