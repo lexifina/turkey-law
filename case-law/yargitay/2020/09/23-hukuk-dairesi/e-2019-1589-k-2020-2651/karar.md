@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2019/1589 E. , 2020/2651 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının bozma ilamına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik verilen hükmün süresi içinde davalı ... Temizlik ve İlaçlama Hizm. Org. Tur. İnş. Bilgisayar Ve Danış. Tic. Ltd. Şti.vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Dava, hizmet sözleşmesinden kaynaklanan rücuen tazminata ilişkindir.
+Davacı vekili; müvekkili ile davalılar arasında hizmet alım sözleşmesi bulunduğunu, sözleşme kapsamında davalılar tarafından çalıştırılan dava dışı işçinin müvekkili aleyhine açtığı işçilik alacakları ile ilgili davanın işçi lehine sonuçlandığını ve bu kapsamda müvekkili tarafından dava dışı işçiye icra takibi sonucunda ödeme yapıldığını, yapılan bu ödemeden sözleşme hükümlerine göre davalıların sorumlu olduğunu, müvekkili tarafından ödenen bedelin davalılardan tahsiline karar verilmesini talep etmiştir.
+Davalı ... Ltd. Şti. vekili, ... Ltd. Şti. vekili, Müflis ... Ltd. Şti. vekili, müvekkilinin işçilik alacaklarından hiçbir sorumluluğunun olmadığını savunarak davanın reddini talep etmiştir.
+Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre; davacının davalılar ile yapılan sözleşme kapsamında SGK kayıtlarına göre davalılar bünyesinde çalışan işçiye yapılan ödemeyi aralarında imzalanan sözleşme hükümlerine göre davalılardan talep edebileceği gerekçesiyle davalıların sorumluluğunu belirleyen bilirkişi raporu doğrultusunda davanın kısmen kabulüne karar verilmiştir. Hüküm davacı vekili, davalı ... Ltd. Şti. vekili, davalı ... Ltd. Şti. vekili tarafından temyiz edilmiştir. Kararın temyiz incelemesini yapan Yargıtay 13. HD tarafından 2.092.30 TL’nin ... Ltd. Şti.’den rücu
+edilmesi, faizin ödeme değil temerrüt tarihinden başlatılması gereğine dayanılarak hüküm bozulmuş, mahkemece bozmaya uyularak yapılan inceleme neticesinde davanın kabulüne, davanın davalılara ihbar olunmuş olması gerekçesiyle faizin ödeme tarihinden itibaren işletilmesine karar verilmiştir.
+Kararı davalı ... Ltd. Şti. vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre davalı ... Temizlik ve İlaçlama Hizm. Org. Tur. İnş. Bilgisayar Ve Danış. Tic. Ltd. Şti vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı ... Ltd. Şti. vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren karar düzeltme yolu kapalı olmak üzere 07.09.2020 tarihinde oy birliğiyle karar verildi.
