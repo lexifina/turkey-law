@@ -1,0 +1,18 @@
+8. Hukuk Dairesi 2018/2794 E. , 2020/4860 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Ecrimisil
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup, hükmün davacı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+Davacı vekili, davacının murisinin hissedar olduğu 858 parselde davalı ...’ye ait 5 adet işyeri bulunduğunu, bu işyerlerinin davalı ... tarafından kiraya verildiğini açıklayarak, dava tarihinden geriye doğru 5 yıllık dönem için 3.500 TL ecrimisil talep etmiştir.
+Davalı cevap dilekçesi vermemiştir.
+Mahkemece, davaya konu taşınmazda davacının değil, davacının murisinin hissesi olduğu, terekeyi temsilen dava açma halinde davanın tüm mirasçılar tarafından açılması veya muvafakatinin alınması gerektiği, somut olayda davacı terekeyi temsilen değil kendi payına hasren dava açtığından taraf teşkili cihetine gidilemeyeceği gerekçesiyle davanın reddine karar verilmiş, hüküm süresi içinde davacı vekili tarafından temyiz edilmiştir.
+Dava, ecrimisil isteğine ilişkindir.
+Bilindiği üzere, gerek öğretide ve gerekse yargısal uygulamalarda ifade edildiği üzere ecrimisil, diğer bir deyişle haksız işgal tazminatı, zilyet olmayan hak sahibinin, hak sahibi olmayan kötüniyetli zilyetten isteyebileceği bir tazminat olup, 08.03.1950 tarihli ve 22/4 sayılı İçtihadı Birleştirme Kararında; fuzuli işgalin tarafların karşılıklı birbirine uygun iradeleri ile kurduğu kira sözleşmesine benzetilemeyeceği, niteliği itibarı ile haksız bir eylem sayılması gerektiği, haksız işgal nedeniyle oluşan zararın tazmin edilmesi gerekeceği vurgulanmıştır.
+Dosya kapsamı ve toplanan delillerden davaya konu taşınmazın 3/40 hissesinin davacının murisi ... adına kayıtlı olduğu, murisin 13.05.2002 tarihinde vefat ettiği, geriye mirasçı olarak, davacı ile beraber ...,.... ve ...isimli dava dışı kişilerin kaldığı anlaşılmaktadır.
+Kural olarak elbirliği mülkiyetine konu olan hallerde tüm mirasçıların birlikte dava açması veya birinin açtığı davaya diğerlerinin muvafakat etmesi gerekir. Çünkü bu gibi hallerde 11.10.1982 tarihli ve 3/2 sayılı İçtihadı Birleştirme Kararı uyarınca davanın tereke adına açıldığının kabulü gerekir. Muvafakat duruşmaya gelip bu konuda beyanda bulunmakla veya imzası noterce onaylı muvafakat belgesi ibraz edilmesi suretiyle yahut davacılar adına davayı takip eden avukata vekalet verilmesi ile sağlanabilir. Bu yolda ortakların tümünün muvafakati sağlanamazsa Türk Medeni Kanunu'nun 640. maddesi hükmü uyarınca miras bırakanın terekesine görevli mahkemece temsilci atanması için davacıya süre verilir. Dava hakkına ilişkin olan bu hususun hakim tarafından kendiliğinden öncelikle nazara alınması gerekir. Ancak ne var ki, ecrimisil alacağı bölünebilir hak niteliğinde olup, her bir mirasçı kendi hissesine düşen alacağı isteyebilir.
+Mahkemece, ecrimisilin bölünebilir hak olduğu ve elbirliği mülkiyetinde ortaklardan herhangi birisinin kendi payına hasren talepte bulunabileceği de gözetilmek suretiyle işin esası yönünden bir karar verilmesi gerekirken, yanılgılı değerlendirmeyle davanın reddine karar verilmesi yönünde hüküm tesisi doğru görülmemiştir .
+SONUÇ : Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazları yerinde görüldüğünden kabulü ile hükmün 6100 sayılı HMK'nin Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'un 428. maddesi uyarınca BOZULMASINA, taraflarca HUMK’un 440/I. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 07.09.2020 tarihinde oy birliğiyle karar verildi.
