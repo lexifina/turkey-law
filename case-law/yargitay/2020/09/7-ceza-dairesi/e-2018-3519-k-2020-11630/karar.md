@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2018/3519 E. , 2020/11630 K.
+
+"İçtihat Metni"MAHKEMESİ : Hatay 1. Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihinde kolluk tarafından yapılan önleme aramasında durdurulan sürücülüğünü sanığın yaptığı aracın deposunda 370 lt kaçak akaryakatın ele geçirildiği olayda, sanığın aşamalardaki savunmasında üzerine atılı suçlamayı kabul etmeyip, suça konu kaçak motorini Irak' tan muafiyet kapsamında getirdiğini, 550 lt üzerinde kalan kısım için ise gümrük vergisini yatırdığını beyan etmesi ve dosyada mevcut Habur Gümrük Müdürlüğünün 22.12.2014 tarihli yazısı ile de sanık savunmasının doğrulandığının anlaşılması karşısında;
+Mahkemelerin her türlü kararının gerekçeli olması hususunun Anayasa'nın 141/3 ve 5271 sayılı Yasanın 34, 230 ve 289/g madde ve fıkralarının amir hükmü olduğu dikkate alınarak, sanık ... hakkında savunmasına neden itibar edilmediği hususu tartışılmadan yazılı şekilde gerekçesiz hüküm kurulması,
+Kabule göre ise;
+1. Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62.maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+2. Sanık hakkında suç tarihinde yürürlükte bulunan ve 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasanın 89. maddesiyle değişik 5607 sayılı Yasanın 3/11-son cümle delaletiyle anılan Yasanın 3/5. maddesi uyarınca temel ceza belirlendikten sonra aynı Yasanın 3/10. madde ve fıkrası gereğince uygulama yapılması gerektiği gözetilmeden yazılı şekilde hüküm tesisi,
+Bozmayı gerektirmiş, sanık müdafiinin ve katılan Gümrük İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 07.09.2020 tarihinde oy birliğiyle karar verildi.
