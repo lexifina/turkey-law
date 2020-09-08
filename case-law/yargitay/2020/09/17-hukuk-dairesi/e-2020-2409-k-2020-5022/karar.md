@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2020/2409 E. , 2020/5022 K.
+
+"İçtihat Metni"
+Davacılar ..., ..., ..., ... ile davalılar... Otomotiv Pet. Nak. San. ve Tic. Ltd. Şti., ... Sigorta A.Ş., ... aralarındaki dava hakkında ...Asliye Hukuk Mahkemesi’nden verilen 10/02/2016 gün ve 2013/12-2016/39 sayılı kararın Dairemiz’in 26/02/2020 gün ve 2019/5119-2020/2145 sayılı kararı ile temyiz dilekçesinin süreden reddine-düzeltilerek onanmasına karar verilmiş olup, süresi içinde davalı Ekol Otomotiv Pet. Nak. San. ve Tic. Ltd. Şti. vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+6100 sayılı HMK'nun geçici 3/2. maddesi delaletiyle 1086 sayılı HUMK'nun 440/III-1 maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2020 tarihinden itibaren 24.120,00 TL olarak belirlenmiştir.
+Mahkemece davacı ... için 6.042,84 TL maddi, 10.000,00 TL manevi, davacılar Nevin, Vedat, Furkan için ayrı ayrı 5.000,00’er TL manevi tazminata hükmedilmiştir. Dairemizin temyiz dilekçesinin süreden reddi-düzeltilerek onama ilam tarihi dikkate alındığında, davalı... Otomotiv Pet. Nak. San. ve Tic. Ltd. Şti. vekilinin karar düzeltme dilekçesinin her bir davacı için maddi ve manevi tazminat yönünden ayrı ayrı miktar itibariyle REDDİNE, tashihi karar peşin harcın karar düzeltme isteyen davalı Ekol Otomotiv Pet. Nak. San. ve Tic. Ltd. Şti.'ne geri verilmesine 08/09/2020 tarihinde oybirliğiyle karar verildi.
