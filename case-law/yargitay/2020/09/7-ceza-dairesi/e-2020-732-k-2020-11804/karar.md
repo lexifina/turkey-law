@@ -1,0 +1,19 @@
+7. Ceza Dairesi 2020/732 E. , 2020/11804 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5809 sayılı Yasaya Muhalefet, Kaçakçılık
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Sanık hakkında 5607 sayılı Yasaya muhalefet suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+1- Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+2- Sanık hakkında takdiri indirim uygulanırken uygulama maddesi olarak TCK'nun 62/1. madde ve fıkrası yerine TCK'nun 62. maddesinin gösterilmesi suretiyle CMK'nun 232/6. maddesine muhalefet edilmesi,
+3- Doğrudan tayin olunan adli para cezasının 1 gününün 20 TL'den hesabı sırasında uygulama maddesi olan TCK 52/2 maddesinin gösterilmemesi suretiyle CMK'nun 232/6 madde ve fıkrasına aykırı davranılması,
+4- Hapis cezasından çevrili adli para cezasının 1 gününün 20 TL'den hesabı sırasında uygulama maddesinin 5237 sayılı TCK.nun 52/2 maddesi yerine TCK'nun 52. maddesinin yazılması suretiyle CMK'nun 232/6. maddesine aykırı davranılması,
+5- Gerekçeli karar başlığında suç tarihinin ''04/07/2013'' yerine ''2013'' olarak yazılması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA,
+II- Sanık hakkında 5809 sayılı Yasaya muhalefet suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+5809 sayılı Yasaya muhalefet suçu yönüyle suçtan zarar gören ve davaya katılma hakkı bulunan BTK davadan haberdar edilmeksizin ve yokluğunda yargılama yapılarak hüküm kurulması nedeniyle CMK.nun 260. maddesi uyarınca hükmü temyiz etme hakkı bulunduğu belirlenerek yapılan incelemede;
+1- 5809 sayılı Yasaya muhalefet suçu yönüyle açılan kamu davasına katılma ve hükmü temyize hakkı bulunan BTK'na duruşma gününü bildirir davetiye tebliğ edilip, katılma imkanı tanınmadan, yokluğunda yargılamaya devamla yazılı şekilde hüküm kurulması,
+2- Mahkeme sanığın işlediği tek fiil ile hem 5607 sayılı Kanunun 3/5. maddesini hem de 5809 sayılı Kanunun 63/9. maddesini ihlal ettiği, bu nedenle TCK'nun 44. maddesinde yer alan fikri içtima kuralları gereğince yalnızca daha ağır cezayı gerektiren 5607 sayılı Kanunun 3/5. maddesi gereğince cezalandırılması ve 5809 sayılı Kanunun 63/9. maddesine göre ise ayrıca ceza verilmesine yer olmadığına karar vermiş ise de; ortada 5607 sayılı Kanun çerçevesinde kaçakçılık fiili ve 5809 sayılı Kanun çerçevesinde ise cihazın teşhisine yarayan elektronik kimlik bilgileri kopyalama fiili şeklinde iki ayrı eylemin bulunduğu bu nedenle TCK'nun 44. maddesinin uygulanmasının mümkün olmadığı ve sanık hakkında 5809 sayılı Kanuna muhalefet suçundan da hüküm kurulması gerektiğinin gözetilmemesi,
+Yasaya aykırı, suçtan zarar gören BTK vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 08/09/2020 tarihinde oy birliğiyle karar verildi.
