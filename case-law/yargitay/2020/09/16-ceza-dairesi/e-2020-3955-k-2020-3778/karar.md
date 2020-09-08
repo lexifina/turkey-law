@@ -1,0 +1,12 @@
+16. Ceza Dairesi 2020/3955 E. , 2020/3778 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olma, Kamu kurum ve kuruluşları zararına dolandırıcılık, Resmi belgede sahtecilik
+Hüküm : 1-TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62/1, 63/1, 53, 58/9 maddeleri gereğince mahkumiyet,
+2-TCK'nın 158/1-e-son, 43/1, 62/1, 52/2-4, 53 maddeleri gereğince mahkumiyet,
+3-Resmi belgede sahtecilik suçundan CMK'nın 223/2-a maddesi gereğince beraat
+
+İlk derece mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Aralarındaki irtibat (5271 sayılı CMK. madde 8) nedeniyle birlikte görülen her suça ilişkin hükümlerin bağımsızlığını koruduğunda kuşku bulunmamasına, İlk Derece Mahkemesince verilen hükümlerin kanun yolunun, kural olarak temyiz değil istinaf olarak belirlenmesine (5271 sayılı CMK. madde 272/1), Yargıtaydan verilen bozma kararına uyulması hâlinde ilk derece mahkemesi tarafından verilen karara karşı sadece temyiz yoluna başvurulabileceğine ilişkin hükmün (20.02.2019 tarihinde yürürlüğe giren 7165 sayılı Kanunun 9. maddesiyle getirilen 5271 sayılı CMK'nın 307/3. fıkrası) birlikte görülseler dahi temyiz incelemesinden geçmeyen sanık .../veya suçlara ilişkin davalara tesirinin bulunmamasına nazaran, kararı hem maddi hem de hukuki yönden denetlemekle görevli bölge adliye mahkemesine etkin başvuru hakkının temini bakımından, İlk Derece Mahkemesince verilen her hükmün öncelikle Bölge Adliye Mahkemesince denetlenmesi gerektiği gözetilerek;
+Sanığın silahlı terör örgütüne üye olmak suçundan mahkumiyetine dair İstanbul 28. Ağır Ceza Mahkemesinin 26.12.2017 tarih ve 2017/108 esas 2017/116 sayılı kararının bozulması üzerine, iş bu dava dosyası ile birleştirilmesine karar verilen Ankara 29. Ağır Ceza Mahkemesinin 2018/77 esas sayılı dava dosyasına konu, kamu kurum ve kuruluşları zararına dolandırıcılık ve resmi belgede sahtecilik suçlarından verilen ve sanık müdafii ile katılan vekillerince kanun yoluna başvurulan hükümlerin de öncelikle CMK'nın 272/1 maddesi kapsamında bölge adliye mahkemesince değerlendirilip bir karar verilmesi akabinde istemde bulunulması halinde temyiz isteminin değerlendirilmesi gerektiğinden dosyanın iadesi için mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.09.2020 tarihinde oybirliğiyle karar verildi.
