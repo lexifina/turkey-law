@@ -1,0 +1,10 @@
+9. Ceza Dairesi 2020/540 E. , 2020/942 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Hüküm : 1) Sanıklar ... hakkında; CMK 223/2-e maddesi uyarınca delil yetersizliğine dayalı beraat.
+2) Sanık ... hakkında TCK m.241/1, 43/1, 62, 52/2-3, 53 uyarınca 2 yıl 1 ay hapis ve 100 TL adli para cezası, hak yoksunluğu
+
+Dosya incelenerek gereği düşünüldü:
+TCK'nın 241. maddesinde tanımlanan tefecilik suçunun oluşabilmesi için kazanç elde etmek amacıyla başkasına ödünç para verilmesinin yeterli oluşu, ayrıca birden fazla kişiye sistemli olarak faiz karşılığı ödünç para verilmesinin suçun unsuru olarak aranmaması karşısında; dava konusu olaya ilişkin maddi gerçeğin hiçbir kuşkuya yer vermeyecek şekilde ortaya çıkarılması açısından, sanık ... hakkındaki 2013/1299 Esas sayılı iddianame ile tüm sanıklar hakkındaki 2012/1337 Esas sayılı iddianameler içeriğine göre; iddianamelerde zikredilen icra takip dosyaları borçluları ile, sanık ...'ın savunmalarında geçen ve kendilerine borç para verdiğini savunduğu kiracılarının tanık olarak celbedilip, sanıklara yönelik suçlamalara ilişkin bilgi ve görgülerinin tespit edilmesi, ayrıca sanıkların tefecilik faaliyetiyle iştigal edip etmediklerine yönelik, iş ve ikamet çevrelerinden etkin ve yeterli bir kolluk araştırması yaptırılması ile hangi beyan ve delillere neden üstünlük tanındığının karar yerinde tartışılması sonrasında, tüm dosya kapsamı birlikte değerlendirilip sonucuna göre sanıkların hukuki durumlarının takdir ve tayini gerekirken, eksik araştırma ve yetersiz gerekçelerle yazılı şekilde hükümler kurulması,
+Kabule göre de;
+Anayasa Mahkemesinin 08/10/2015 tarihli ve 2014/140 Esas, 2015/85 sayılı iptal Kararının 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe girmiş olması nedeniyle TCK'nın 53/1. maddesiyle ilgili olarak yeniden değerlendirme yapılmasında zorunluluk bulunması,Kanuna aykırı, Hazine vekili ve sanık ...'in temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 08.09.2020 tarihinde oy birliğiyle karar verildi.
