@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2017/37994 E. , 2020/7875 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ :Dolandırıcılık , tehdit
+HÜKÜM : Dolandırıcılık suçundan sanıkların CMK'nun 223/2-e maddesi uyarınca beraatlerine, Tehdit suçundan sanık ...’nın CMK'nun 223/2-e maddesi uyarınca beraatine
+
+Dolandırıcılık suçundan sanıkların, tehdit suçundan sanık ...’nın beraatine ilişkin hükümler, katılan vekili ve o yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanıklara isnat olunan, 5237 sayılı TCK’nın 157/1 maddesinde düzenlenen “dolandırıcılık” ve sanık ...’ya isnat olunan 5237 sayılı TCK’nın 106/1 maddesinde düzenlenen “tehdit” yasada öngörülen cezalarının miktarı ve üst sınırı itibariyle tabi olduğu, aynı Kanunun 66/1-e, 67/2-a ve 67/3 maddeleri uyarınca, olağan zamanaşımı süresinin 8 yıl olduğu ve zamanaşımını kesen en son işleminde sanık ... için 18/07/2011, sanık ... için 26/09/2011, sanık ... için 30/11/2011 tarihlerinde yapılan sorgu işlemleri olduğunun tespit edildiği, bu bilgiler ışığında, 8 yıl olağan dava zamanaşımı süresinin, en son zamanaşımını kesen işlemler olan sorgu tarihlerinden, inceleme tarihine kadar gerçekleştiği anlaşıldığından 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca hükümlerin BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak kamu davasının gerçekleşen zamanaşımı nedeniyle 5271 sayılı CMK’nın 223/8. maddesi uyarınca DÜŞMESİNE, 08/09/2020 tarihinde oybirliğiyle karar verildi.
