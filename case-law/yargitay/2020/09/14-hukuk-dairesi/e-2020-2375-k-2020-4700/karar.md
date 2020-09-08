@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2020/2375 E. , 2020/4700 K.
+
+"İçtihat Metni"LK DERECE MAHKEMESİ : Ferizli Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 02.01.2019 tarihinde verilen dilekçeyle önalım hakkı nedeniyle tapu iptali ve tescil talep edilmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 24.09.2019 tarihli hükmün istinaf yoluyla incelenmesi davalı vekili tarafından talep edilmiştir. Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesi'nce istinaf talebinin kabulüne, yerel mahkeme hükmünün kaldırılmasına, davanın reddine dair verilen kararı davacı vekilince temyiz edilmiştir. Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesi'nce 13.04.2020 tarihli ek karar ile temyiz dilekçesinin reddine karar verilmiş olup bu ek kararın davacı vekili tarafından temyiz edilmesi üzerine süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içeriğindeki tüm kağıtlar incelenerek gereği düşünüldü.
+-K A R A R-
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, temyiz olunan kararda yazılı gerekçelere ve özellikle dava değeri ve hükme esas alınan 2020 yılı için miktar itibariyle geçerli olan 72.070,00 TL temyiz sınırının altında kaldığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun Sakarya Bölge Adliye Mahkemesi 4. Hukuk Dairesinin ek kararının ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 08.09.2020 tarihinde oy birliği ile karar verildi.
