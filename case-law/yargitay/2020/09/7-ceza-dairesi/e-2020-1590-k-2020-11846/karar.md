@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2020/1590 E. , 2020/11846 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında 4926 sayılı Yasaya muhalefet iddiası ile açılan kamu davasının yapılan yargılaması neticesinde, 23.07.2010 tarihinde hükmün açıklanmasının geri bırakılmasına karar verildiği, kararın Gümrük İdaresine tebliğ edilmeden 28.09.2010 tarihinde kesinleştirildiği, akabinde sanığın 20.09.2013 tarihinde yeniden suç işlemesi nedeniyle sanık hakkında verilen önceki hükmün açıklanmasına karar verilerek temyize konu hükmün kurulduğu,
+Suç tarihi ve olay tutanağı nazara alındığında, sanığın eyleminin 4926 sayılı Yasaya muhalefet suçunu oluşturduğu, bu suçtan doğrudan zarar görenin ise Gümrük İdaresi olduğu, bu nedenle hükmün açıklanmasının geri bırakılmasına ilişkin 23.07.2010 tarihli hükme yönelik Gümrük İdaresinin itiraz hakkının bulunduğu, ancak söz konusu karar anılan kuruma tebliğ edilmediği için henüz kesinleşmediği ve sanık hakkındaki denetim süresi başlamadığı halde, denetim süresinde suç işlendiğinden bahisle yeni esasa kaydedilen dosyada sanık hakkında verilen önceki hükmün açıklanmasına karar verilerek yazılı şekilde hüküm tesisi mümkün değil ise de, hükmün inceleme tarihi itibariyle zamanaşımına uğradığı anlaşılmakla,
+Sanık hakkında suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2 maddelerinde öngörülen zamanaşımı süresi temyiz inceleme tarihine kadar tamamlanmış bulunduğundan, sanık ile müşteki Gümrük İdaresi vekilinin temyiz itirazları yerinde görülerek hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, anılan maddeler gereğince sanık hakkında kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 08.09.2020 tarihinde oy birliği ile karar verildi.
