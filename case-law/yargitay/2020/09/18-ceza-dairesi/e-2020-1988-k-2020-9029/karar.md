@@ -1,0 +1,13 @@
+(Kapatılan)18. Ceza Dairesi 2020/1988 E. , 2020/9029 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Göçmen kaçakçılığı
+HÜKÜM : Mahkumiyet
+
+KARAR
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle; temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ile temyiz sebebine göre, dosya görüşüldü:
+1-Sanığın, temyiz isteminden feragat ettiği anlaşıldığından, sanık ... müdafisinin tebliğnameye uygun olarak, temyiz davası isteği hakkında KARAR VERMEYE YER OLMADIĞINA,
+2-Bölge Adliye Mahkemesi Cumhuriyet Savcısının temyizinde;
+Temyiz isteğinin reddi nedenleri bulunmadığından CMK'nın 288 ve 294. maddeleri kapsamında Bölge Adliye Mahkemesi Cumhuriyet Savcısının belirttiği hukuka aykırılık nedenleri ile CMK’nın 289. maddesinde sayılan kesin hukuka aykırılık halleri de gözetilerek yapılan incelemede:
+İstinaf isteminin esastan reddine dair verilen Bölge Adliye Mahkemesi kararına yönelik Bölge Adliye Mahkemesi Cumhuriyet Savcısının; sanığın yaklaşık 4,5 m2 alana sahip kapalı kasa kamyonetiyle 31 kaçak göçmeni taşıması biçimindeki eyleminde, göçmen kaçakçılığı suçunun nitelikli hali olan “hayatı bakımından bir tehlike oluşturması ya da onur kırıcı bir muameleye maruz bırakılarak işlenmesi” halinin söz konusu olmadığı, bilirkişinin aracın teknik özelliklerini belirten raporu dışında hayati tehlikenin varlığına dair göçmenler ile kolluk görevlilerinin bir ifadelerinin bulunmadığı, olay yeri tespit tutanağında hayati tehlikenin varlığına dair bir anlatıma yer verilmediği, göçmenlerin hayati tehlike atlattıklarına dair herhangi bir iddia veya tespitin olmadığı, kapasitenin üzerinde yolcu taşınmasının başlı başına unsur olmadığı, ancak cezanın belirlenmesi ve bireyselleştirilmesi kapsamında değerlendirilebileceği, nitekim ilk derece mahkemesinin bu yönde takdir ve teşdidi yerinde kullandığı, ayrıca eylemin birden fazla mağdura yönelik olması nedeniyle TCK’nın 43/2. maddesinin uygulanması gerektiğine yönelik olduğu, ancak kurulan hükümde bozmayı gerektirecek bir hukuka aykırılık bulunmadığından, istinaf isteminin esastan reddine dair karar hukuka uygun bulunmakla, Bölge Adliye Mahkemesi Cumhuriyet Savcısının temyiz istemi yerinde görülmediğinden, İstanbul Bölge Adliye Mahkemesi 24. Ceza Dairesi’nin kararına yönelik temyiz isteminin, tebliğnameye uygun olarak CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE,
+28/02/2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik CMK'nın 304/1. maddesi gereğince "dosyanın Edirne 4. Asliye Ceza Mahkemesine, kararın bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 24. Ceza Dairesine gönderilmek üzere" Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09/09/2020 tarihinde oy birliğiyle karar verildi.
