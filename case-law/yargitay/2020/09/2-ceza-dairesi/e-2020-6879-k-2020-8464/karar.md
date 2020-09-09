@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2020/6879 E. , 2020/8464 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama, hakaret, konut dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Katılanlar ... ve ...’ın yokluğunda verilen hükümlerin, katılan ...’in 11/06/2014 tarihli duruşmada alınan ifadesinde bildirdiği son bilinen adresleri olan “2. No’lu ... Mah. ... Cad. No: ... Apt. Kat: .../Trabzon” adresi ve “... Mah. ... Sokak No: .../Iğdır” adresine tebligat yapılmayıp, diğer katılan ...’in ifadesinde bildirdiği Azerbaycan ülkesinde bulunan adrese yurtdışı tebligat işlemi yapıldığı ve tebligatın bila dönmesi üzerine bu sefer, katılan ...’nın güncel MERNİS adresi olan “... Köyü No:... , Sivas” adresi yerine eski MERNİS adresine 7201 sayılı Tebligat Kanunu’nun 21/2. maddesine göre yapılan tebliğ işleminin geçersiz olduğu; yine, diğer katılan ... adına MERNİS şerhiyle çıkarılan ve 7201 sayılı Tebligat Kanunu’nun 21/2. maddesine göre 12/12/2014 tarihinde yapılan gerekçeli karar tebliği işleminin ise katılanın tebligat tarihindeki MERNİS adresinden farklı adrese yapıldığının (apartman kapı numarası farklı) anlaşılması karşısında; yurt içi adresi bulunan katılan ...’ın güncel MERNİS adresine ve katılan ...’in öncelikle ifadesinde bildirdiği son bilinen adreslerine tebliğ yapılması, bu adreslere tebligat yapılamaması halinde ise güncel MERNİS adresine tebliğ yapılmak suretiyle gerekçeli kararın her iki katılana tebliğ edilmesi, tebligat belgeleri ile birlikte verilmesi halinde temyiz dilekçeleri de eklenerek ve ek tebliğname de düzenlenerek incelenmek üzere iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 09/09/2020 gününde oy birliğiyle karar verildi.
