@@ -1,0 +1,14 @@
+(Kapatılan)17. Ceza Dairesi 2019/14052 E. , 2020/7359 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Dosya kapsamına göre, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-Olay günü sanık ile müştekinin eğlenmek amacı ile aynı evde oldukları, müştekinin uyuduğu esnada sanığın müştekinin cebinden anahtarı alarak arabasını çaldığı anlaşılmakla; eylemin haksız yere elde bulundurulan anahtar ile işlenmiş olduğunun kabulü ile sanığın TCK’nun 142/2-d maddesi uyarınca cezlandırılması gerekirken hatalı değerlendirme ile TCK’nun 141/1 maddesi ile uygulama yapılarak sanık hakkında eksik ceza tayini,
+Kabul ve uygulamaya göre de;
+2-Hükümden sonra 24.10.2019 tarihinde 30928 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Ceza Muhakamesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun ile TCK'nun 26. maddesi ile değişik 5271 sayılı CMK'nun 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nun 141. maddesinde tanımı yapılan hırsızlık suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında, 5237 sayılı TCK'nun 7/2. maddesi uyarınca "Suçun işlendiği zaman yürürlükte bulunan kanun ile yürürlüğe giren kanunların hükümleri farklı ise failin lehine olan kanun uygulanır ve infaz olunur. Hükmü de gözetilerek 6763 sayılı Kanun'un 35. maddesi ile değişik CMK’nun 254. maddesi uyarınca aynı Kanun'un 253. maddesinde belirtilen esas ve usule uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+3-Kullanma hırsızlığı suçunun oluşabilmesi için geçici yararlanma amacıyla alınan malın, kısa bir süre kullanıldıktan sonra sahibine geri verilmesi veya kolaylıkla bulunabileceği bir yere bırakılması, henüz bırakılmamış ise geri verilmek üzere alındığının açıkça anlaşılması ve iade amacının malın alınırken mevcut olması gerektiği, bu amacın da somut olaya ilişkin özelliklerin değerlendirilmesiyle anlaşılabileceği, tüm dosya içeriğine göre; müştekiye ait aracın çalınma sonrası müştekinin şikayeti üzerine polisler tarafından yakalandığının anlaşılması karşısında; olayda, kısa bir süre kullanıldıktan sonra sahibine geri verilmesi veya kolaylıkla bulunabileceği bir yere bırakılması yani 5237 sayılı TCK'nun 146/1. maddesinin uygulanma koşullarının gerçekleşmediği halde, sanık hakkında TCK’nun 146. maddesi uygulanarak eksik ceza tayini,
+Bozmayı gerektirmiş, sanık ...’ın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 326/son maddesi uyarınca sanığın kazanılmış hakkının gözetilmesine, 09.09.2020 tarihinde oy birliğiyle karar verildi.
