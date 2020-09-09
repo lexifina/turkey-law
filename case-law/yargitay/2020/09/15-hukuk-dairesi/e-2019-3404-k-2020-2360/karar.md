@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2019/3404 E. , 2020/2360 K.
+
+"İçtihat Metni"Mahkemesi:Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı bozmaya uyularak verilen hüküm taraf vekillerince temyiz edilmiş, davacı vekili tarafından duruşma istenmiş olmakla duruşma için tayin edilen günde davalı vekili Avukat ... geldi. Davacı vekili gelmedi. Temyiz dilekçelerinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davalı avukatı dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve bozmanın şümulü dışında kalarak kesinleşmiş olan cihetlere ait temyiz itirazlarının incelenmesinin artık mümkün bulunmamasına göre tarafların yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 2.540,00 TL duruşma vekâlet ücretinin asıl ve birleşen dosya davacısı iş sahibinden alınarak Yargıtay'daki duruşmada vekille temsil olunan asıl ve birleşen dosya davalısı yükleniciye verilmesine, Yargıtay duruşmasında vekille temsil edilmediğinden davacı iş sahibi yararına vekâlet ücreti takdirine yer olmadığına, aşağıda yazılı bakiye 20,00 TL temyiz ilam harcının temyiz eden davacıdan, bakiye 4.054,20 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 09.09.2020 gününde oybirliğiyle karar verildi.
