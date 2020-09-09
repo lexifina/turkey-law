@@ -1,0 +1,10 @@
+(Kapatılan)17. Ceza Dairesi 2020/13058 E. , 2020/7370 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1-Oluş ve dosya içeriğine göre, müştekinin iş yerinin, tek yönlü her iki yanı kaldırım olan caddenin üzerinde bulunduğu, sanığın, müştekinin iş yerinin önünde kaldırım üzerinde duran kıyafet dolu poşeti aldığı, eylemin bu haliyle 5237 sayılı TCK'nun 141/1. maddesine uyduğu gözetilmeden, aynı Yasa'nın 142/1-e maddesi ile uygulama yapılması,
+2-Sanığın eyleminin 141/1. maddesinde tanımlanan suçu oluşturduğunun kabul edilmesi halinde, hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanun'u ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nun 253. maddesinin 3. fıkrasında yer alan "Etkin pişmanlık hükümlerine yer verilen suçlar ile" ibaresinin madde metninden çıkarılması sebebiyle soruşturma ve kovuşturulması şikayete bağlı olan 5237 sayılı TCK'nun 141. maddesinde düzenlenen hırsızlık suçunun uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nun 7/2. maddesi uyarınca; "Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur." hükmü de gözetilerek 6763 sayılı Kanun'un 35. maddesi ile değişik CMK'nun 254. maddesi uyarınca aynı Kanun'un 253. maddesinde belirtilen esas ve usule göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeninin hükmü temyiz etmeyen sanık ...’e teşmiline, 09.09.2020 tarihinde oy birliğiyle karar verildi.
