@@ -1,0 +1,19 @@
+16. Ceza Dairesi 2020/1202 E. , 2020/3814 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Şanlıurfa 6. Ağır Ceza Mahkemesinin 20.12.2018 tarih ve 2018/171 - 2018/758 sayılı kararı
+Suç : Silahlı terör örgütüne yardım etme
+Hüküm : TCK’nın 220/7, 314/3, 314/2, 220/7, 3713 sayılı Kanunun 3 ve 5/1, TCK’nın 62, 53 ve 63. maddeleri
+uyarınca mahkumiyet hükümlerine yönelik istinaf başvurularının esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatları, başvuruların süresi, kararların niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Hükmedilen cezaların süresine göre koşulları bulunmadığından sanık Mütalip Erbil’in müdafisinin duruşmalı inceleme isteminin CMK'nın 299. maddesi uyarınca REDDİNE,
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+I-Sanık ... hakkında kurulan mahkumiyet hükmüne yönelik temyiz incelemesinde;
+Yargılama sürecindeki usulü işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, toplanan delillerin suçun sübuta erdiği hususunda vicdani kanaatin oluşması için yeterli olup, şüpheye yer bırakmamış olması karşısında; istihbari nitelikteki bilgilerin ve PVSK’nın ek 6. maddesine aykırı olarak yapılan teşhislerin hükme esas alınmış olması, diğer delillerin suçun sübutu için yeterli olması nedeniyle sonuca etkili görülmediğinden bozma nedeni yapılmamış, sanığın eylemlerinin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımın kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden CMK'nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükmün ONANMASINA,
+II-Sanık ... hakkında kurulan mahkumiyet hükmüne yönelik temyiz incelemesinde;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımın kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafilerinin sair temyiz itirazlarının reddine, ancak;
+Takdiri indirim nedeni olarak; failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failinin geleceği üzerindeki olası etkileri gibi hususların göz önünde bulundurulması gerektiği gözetilmeden dosyaya yansıyan olumsuz bir davranışı tespit edilemeyen ve soruşturma aşamasındaki savunması hükme esas alınan bu şekilde suçun ve falillerin ortaya çıkmasına katkı sağlayan sanık hakkında takdiri indirim nedeni koşulları oluştuğu halde yazılı şekilde yeterli olmayan gerekçe ile TCK’nın 62. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, bu sebeplerden dolayı hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Şanlıurfa 6. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Gaziantep Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09.09.2020 tarihinde oybirliğiyle karar verildi.
