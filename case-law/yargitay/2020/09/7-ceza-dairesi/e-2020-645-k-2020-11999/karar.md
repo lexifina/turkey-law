@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2020/645 E. , 2020/11999 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna Muhalefet
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dairemizin 21.02.2018 tarih 2015/21492 E., 2018/1919 K. sayılı bozma ilamına uyma ya da direnme kararı verilmeden, yeni delil toplanmak suretiyle yeniden beraat kararı verilmiş ise de;
+Sanıkların eşyayı Gümrük İdaresine sunmadan otomasyon sistemiyle 08.09.2011 tarihli ihracat beyannamesini düzenledikleri, beyannamenin tescil edilerek bilgisayar sistemi tarafından eşyanın kontrol türünün kırmızı hat olarak belirlendiği, dolayısıyla da idarece eşyanın fiziki olarak muayene zorunluluğunun doğmuş olduğu,
+Bu muayenenin yapılması için eşyanın sanıklar tarafından Gümrük İdaresine sunulması gerektiği, sanıkların yaptıkları iş gereği bu hususu bilecek durumda oldukları, buna karşılık sanıkların, eşyanın kırmızı hatta düştüğünü bildikleri halde yeniden ihracat beyannamesi sunarak eşyayı sarı hat kriteri üzerinden fiziki muayenesi yapılmaksızın ihracat gerçekleştirmiş gibi gösterdikleri, bu işlemden sonra ise yasal olarak mümkün olmadığı halde 08.09.2011 tarihli beyannamenin iptali talebinde bulundukları, bu suretle sanıkların, eşyanın fiziki muayenesine engel oldukları,
+Bu durumda sanıkların, 08.09.2011 tarihli gümrük beyannamesi ile ihraç edilmemiş bir eşyayı ihraç edilmiş gibi göstererek haksız çıkar sağlama kastıyla hareket ettiklerinin kabulü gerekmektedir. Olayda sanıkların beyanname düzenleyerek idareye vermeleri ile beyannamenin tescili atılı suçun icra hareketini oluşturmaktadır. 5607 sayılı Kanunun suç tarihinde yürürlükte bulunan 3. maddenin (18). fıkrasına göre: "Yukarıdaki fıkralarda tanımlanan fiiller, teşebbüs aşamasında kalmış olsa bile, tamamlanmış suç gibi cezalandırılır." hükmü gereğince sanıkların eylemleri tamamlanmış olduğundan, cezalandırılmaları gerekirken dosya kapsamıyla örtüşmeyen gerekçeyle, bozma ilamı gereği yerine getirilmeden yazılı şekilde hüküm tesisi,
+Yasaya aykırı, katılan Gümrük İdaresi vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 09.09.2020 tarihinde oy birliğiyle karar verildi.
