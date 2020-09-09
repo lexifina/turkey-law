@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2020/2576 E. , 2020/2787 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 36. Hukuk Dairesi
+
+Taraflar arasındaki projeye aykırılıkların giderilmesi davasından dolayı yerel mahkemece verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 25/02/2020 gün ve 2019/4891 E. - 2020/977 K. sayılı ilâmıyla onanmasına karar verilmiş, süresi içinde davalılar vekilleri tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içindeki tüm belgeler incelenip gereği düşünüldü:
+
+K A R A R
+
+6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesinde yer alan (Ek: 31/3/2011-6217/30 md.) “(1) Bölge adliye mahkemelerinin, 26/9/2004 tarihli ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2'nci maddesi uyarınca Resmî Gazete’de ilan edilecek göreve başlama tarihine kadar, 1086 sayılı Kanunun temyize ilişkin yürürlükteki hükümlerinin uygulanmasına devam olunur.
+(2) Bölge adliye mahkemelerinin göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanunun 26/9/2004 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ilâ 454 üncü madde hükümlerinin uygulanmasına devam olunur. (Ek cümle: 1/7/2016-6723/34 md.) Bu kararlara ilişkin dosyalar bölge adliye mahkemelerine gönderilemez” düzenlemelerine göre, bölge adliye mahkemelerinin göreve başladığı 20/07/2016 tarihinden sonra verilen kararlar hakkında, 1086 sayılı HUMK’un karar düzeltme yoluna ilişkin hükümleri uygulanamaz.
+İstanbul Bölge Adliye Mahkemesi 36. Hukuk Dairesinin 20/03/2019 gün ve 2017/2792 E- 2019/566 K. sayılı kararının temyizi üzerine Dairemizce verilen 25/02/2020 gün ve 2019/4891 E.- 2020/977 K. sayılı onama kararına karşı davalılar vekili tarafından kararın düzeltilmesi isteminde bulunulmuş ise de, bölge adliye mahkemesi kararlarına karşı temyiz incelemesi sonucunda verilen Yargıtay onama veya bozma kararları hakkında 6100 sayılı Hukuk Muhakemeleri Kanununda kararın düzeltilmesi yoluna başvurulabileceğine ilişkin bir hüküm bulunmadığından, kararın düzeltilmesi dilekçesinin REDDİNE, dava dosyasının ilk derece İstanbul Anadolu 6. Sulh Hukuk Mahkemesine iadesine, karar düzeltme harcının istek halinde iadesine 09/09/2020 günü oy birliğiyle karar verildi.
