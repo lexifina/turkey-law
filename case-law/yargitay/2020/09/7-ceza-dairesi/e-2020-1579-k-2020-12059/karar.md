@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2020/1579 E. , 2020/12059 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna Muhalefet
+HÜKÜM : Sanıklar ..., ... hakkında beraat, sanık ... hakkında hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-Katılan Gümrük İdaresi vekilinin sanıklar ... ve ... hakkındaki temyiz istemine yönelik yapılan incelemede;
+Suç tarihinde yürürlükte bulunan 5237 sayılı TCK'nun 66. maddesinin 1. fıkrasının (e) bendine göre suç için asli dava zamanaşımı süresinin 8 yıl olduğu, zamanaşımını kesen en son işlem olan sanıkların savunmasının alındığı 17.03.2009 ve 29.09.2009 tarihinden itibaren 8 yıllık asli dava zamanaşımının temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla katılan Gümrük İdaresi vekilinin sanıklara yönelik temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca hükmün BOZULMASINA, anılan maddeler uyarınca sanıklar hakkındaki davanın zamanaşımı nedeniyle 5271 sayılı CMK'nun 223/8. maddesine göre DÜŞÜRÜLMESİNE, sanıklardan ele geçirilen elektronik eşyaların yabancı menşeili faturasız olması sebebiyle 5607 sayılı Yasanın 13/1. maddesi delaletiyle TCK'nun 54/4. maddesi uyarınca MÜSADERESİNE,
+II-Sanık ... ve katılan Gümrük İdaresi vekilinin bu sanık hakkındaki temyiz istemine yönelik yapılan incelemede;
+Sanık hakkında isnat edilen eylem için öngörülen cezanın türü ve miktarı açısından 5237 sayılı TCK’nun 66/1-e ve 67/4. maddeleri gereğince eylemin 12 yıllık olağanüstü zamanaşımı süresine tabi bulunduğu, suçun 11/04/2008 tarihinde işlendiği, suç tarihinden itibaren toplam dava zamanaşımının temyiz inceleme gününde tamamlanmış bulunduğu anlaşılmış sanığın ve katılan Gümrük İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, anılan maddeler gereğince sanık hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, suça konu eşyanın 5607 sayılı Yasanın 13/1 madde delaletiyle TCK'nun 54. maddesi gereğince MÜSADERESİNE, 09.09.2020 tarihinde oy birliğiyle karar verildi.
