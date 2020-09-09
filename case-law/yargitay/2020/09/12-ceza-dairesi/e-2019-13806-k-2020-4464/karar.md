@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2019/13806 E. , 2020/4464 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK' nın 179/3-2, 53/1-3, 58. maddelerine göre mahkumiyet, istinaf başvurusunun esastan reddine dair karara karşı yapılan temyiz isteminin reddine ilişkin ek karar
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin Elazığ 2. Asliye Ceza Mahkemesinin 18/10/2018 tarihli, 2018/706-2018/1341 sayılı hükmüne yönelik istinaf başvurusunun esastan reddine dair Gaziantep Bölge Adliye Mahkemesi 16. Ceza Dairesinin 13.02.2019 tarih, 2018/3635-2019/633 sayılı kararına karşı yapılan temyiz isteminin reddine ilişkin 11/11/2019 tarihli ek karar, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın trafik güvenliğini tehlikeye sokma suçundan mahkumiyetine ilişkin Elazığ 2. Asliye Ceza Mahkemesinin 18/10/2018 tarihli, 2018/706-2018/1341 sayılı hükmün tarihi ve ceza miktarı itibariyle temyize tabi olmayıp, istinafa tabi olması nedeniyle Gaziantep Bölge Adliye Mahkemesi 16. Ceza Dairesinin 2018/3635-2019/633 sayılı ve 13.02.2019 tarihli Kararı ile istinaf başvurusunun esastan reddedildiği, sanığın kesin olan bu kararı da temyiz etmek için dilekçe verdiği, Elazığ 2. Asliye Ceza Mahkemesince, temyiz başvuru dilekçesinin Gaziantep Bölge Adliye Mahkemesi 16. Ceza Dairesine gönderilmesi gerekirken, sehven temyiz incelemesi için temyize gönderildiğinin anlaşılması karşısında, TEMYİZ İNCELEMESİ YAPILMASINA YER OLMADIĞINA, dosyanın incelenmeksizin mahalline iade edilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 09/09/2020 tarihinde oybirliğiyle karar verildi.
