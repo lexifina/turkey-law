@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2020/14815 E. , 2020/8488 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+I) Sanık ... hakkında hırsızlık, konut dokunulmazlığını bozma ve mala zarar verme suçlarından kurulan hükümlere yönelik temyiz isteminin incelenmesinde;
+TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının hırsızlık ve konut dokunulmazlığını bozma suçları bakımından uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA,
+II) Sanık ... hakkında hırsızlık, konut dokunulmazlığını bozma ve mala zarar verme suçlarından kurulan hükümlere yönelik temyiz isteminin incelenmesinde;
+TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanık hakkında tekerrüre esas alınan Konya 8. Asliye Ceza Mahkemesi'nin 25/09/2014 tarih ve 2014/549 Esas – 2014/556 Karar sayılı ilamı ile müşteki Tahsin Kaya’ya yönelik hırsızlık suçundan verilen 5 yıl 15 ay hapis cezasının yargılamaya konu suç tarihi itibariyle kesinleşmemiş olması nedeniyle tekerrüre esas alınamayacağı, ancak sanığın aynı ilamında yer alan ve 14/04/2015 tarihinde kesinleşen müşteki ...’ya yönelik hırsızlık suçuna ilişkin 2 yıl 1 ay hapis cezasının tekerrüre esas alınması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322.maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin bölüm çıkartılarak yerine, “Konya 8. Asliye Ceza Mahkemesi'nin 25/09/2014 tarih ve 2014/549 Esas – 2014/556 Karar sayılı ilamındaki müşteki ...’ya yönelik hırsızlık suçundan verilmiş 2 yıl 1 ay hapis cezasının tekerrüre esas olduğu anlaşıldığından, 5237 sayılı TCK'nın 58/6. maddesi gereğince sanığa hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına” karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 09/09/2020 tarihinde oybirliğiyle karar verildi.
