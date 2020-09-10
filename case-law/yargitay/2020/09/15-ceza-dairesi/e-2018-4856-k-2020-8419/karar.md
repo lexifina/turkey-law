@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2018/4856 E. , 2020/8419 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157, 62/1, 52/2, 53 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafiii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dairemizin bozma ilamı doğrultusunda dosyanın uzlaştırma bürosuna gönderildiği, ancak; uzlaştırmanın sağlanamadığı belirlenerek yapılan incelemede;
+Katılanın küçükbaş hayvan almak için Aksaray hayvan pazarına gittiği, burada sanık ile hakkında mahkumiyet hükmü kesinleşen ... ile 50 adet kuzuyu, tanesi 225,00 TL den satın almak konusunda anlaştığı, kuzuları sayan katılanın, kuzulardan 1 tanesinin olmadığını farkettiği, sanığın ...’ya "Sen git, ben hesabı görürüm“ şeklinde seslenmesi üzerine ...’nın kuzuyu bulmak için katılan ile sanığın yanlarından ayrıldığı, akabinde sanığın katılandan kuzuların satış bedeline istinaden 5,500,00 TL parayı aldığı, arabasının yanına kadar gidip geleceğini söyleyerek ayrıldığı, daha sonra ...’nın, katılanın yanına geldiği, katılanın sanığa para verdiğini söylediğinde sanığı tanımadığını belirttiği, katılanın durumu polise bildirip, şikayetçi olduktan sonra tekrar olay yerine geldiğinde anlaşma konusu kuzuların yerinde olmadığını gördüğü, bu şekilde sanığın dolandırıcılık suçunu işlediği iddia edilen olayda; her ne kadar sanık savunmalarında atılı suçu işlemediğini belritmişse de; katılanın aşamalardaki samimi beyanları, tanıkların anlatımları, teşhis tutanakları, HTS raporları, uzlaştırmanın sağlanamadığına dair rapor ve dosya kapsamı birlikte değerlendirildiğinde; sanığın eylemi sonucu dolandırıcılık suçunun oluştuğu gerekçesine dayanan mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafiinin suçun sanık tarafından işlenmediği gerekçesine ilişkin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 10/09/2020 tarihinde oybirliğiyle karar verildi.
