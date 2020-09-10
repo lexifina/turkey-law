@@ -1,0 +1,15 @@
+19. Ceza Dairesi 2020/1748 E. , 2020/10695 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet, Beraat
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+I- Sanıklar ..., ... ve ... hakkında kurulan beraat hükümlerine yönelik temyiz isteminin incelenmesinde;
+Katılan vekilinin 26.10.2015 tarihinde tebliğ edilen kararı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 310/1. maddesinde öngörülen bir haftalık süreden sonra 05.11.2015 tarihinde temyiz etmesi nedeniyle temyiz isteminin 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 317. maddesi uyarınca tebliğnameye uygun olarak REDDİNE,
+II- a)Sanık ... hakkında kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde;
+UYAP aracılığıyla elektronik ortamda MERNİS sisteminden alınan nüfus kayıt örneğine göre, sanığın hükümden sonra 12.11.2017 tarihinde vefat ettiği anlaşıldığından, sanığın hukuki durumunun mahkemesince yeniden değerlendirilmesinde zorunluluk bulunması,
+II- b) Sanıklar ..., ..., ..., ..., ..., ..., ..., ..., hakkında kurulan mahkumiyet hükümlerine yönelik temyiz isteminin incelenmesinde;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanun'un 61. maddesi ile 5607 sayılı Kanun'un 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklinde düzenlemenin sanıklar lehine hükümler içerdiği, yine aynı Kanun'un 62. maddesi ile değiştirilen 5607 sayılı Kanun'un 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, suça konu eşyanın suç tarihindeki gümrüklenmiş değeri dosyanın tarafsız ve bağımsız bilirkişiye tevdi ile dosya üzerinden tespit edilmek ve sanıkların sorumlu oldukları değerler ayrı ayrı belirlenmek suretiyle; 5237 sayılı TCK'nin 7. maddesi ve 7242 sayılı Kanun'un 63. maddesi ile 5607 sayılı Kanun'a eklenen geçici 12. maddenin 2. fıkrası mucibince ilgili hükümlerin uygulanma koşullarının bulunup bulunmadığı araştırılarak sonucuna göre sanıkların hukuki durumunun yerel mahkemece yeniden değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş ve sanıklar ..., ..., ..., ... ve ... müdafii, sanıklar ... ve ... müdafii, sanıklar ..., ... ve.... müdafii, Sanık ... müdafii, Sanık ... müdafii, Sanık ..., Sanık ... ve Sanık ...'ın temyiz nedenleri bu itibarla yerinde görüldüğünden, sair yönleri incelenmeyen HÜKÜMLERİN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, bozmanın hükmü temyiz etmeyen sanık ...'e CMUK'nin 325. maddesi gereğince sirayetine, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 10/09/2020 tarihinde oy birliğiyle karar verildi.
