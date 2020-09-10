@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2020/1936 E. , 2020/2908 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın onanmasına ilişkin yukarda belirtilen ilamın karar düzeltme yolu ile incelenmesi ... ve ... tarafından süresinde istenilmekle; inceleme raporu ve dosyadaki belgeler okundu GEREĞİ GÖRÜŞÜLDÜ:
+1-Davacı ...’ın temyiz başvurusu üzerine Dairemizin 04.12.2019 tarih 2016/549-2019/8139 Esas-Karar sayılı ilamıyla hükmün onanmasına karar verilmiş ve davacı tarafından süresi içinde karar düzeltme talebinde bulunulmuş ise de, davacının 29.06.2020 tarihli kimlik tespiti yapılmış dilekçesi ile davadan feragat ettiği anlaşılmıştır. 6100 sayılı HMK'nın 310. maddesinde feragatin hüküm kesinleşinceye kadar her zaman yapılabileceği belirtilmiş olup, aynı Kanun'un 311. maddesinde de feragatin kesin hükmün sonuçlarını doğuracağı ifade edilmiştir. Buna göre, hükmün kesinleşmesinden önceki herhangi bir aşamada davadan feragat hukuken mümkündür. Ancak hükümden sonra ortaya çıkan ve karar düzeltme incelemesine usulen engel oluşturan feragat hakkında karar verme yetkisi hükmü veren mahkemeye ait olup 7251 sayılı Yasa'nın 29. maddesi ile 6100 sayılı HMK’nın 310. maddesine eklenen 3. fıkra uyarınca feragat hususunda Mahkemece ek karar verilmesi,
+2- Mahkemece, feragat hususunda ek karar aşaması tamamlandıktan sonra davalı ...’ın karar düzeltme istemi hakkında Dairemizce karar düzeltme incelemesi yapılması için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 10.09.2020 gününde oybirliği ile karar verildi.
