@@ -1,0 +1,14 @@
+5. Ceza Dairesi 2017/2176 E. , 2020/12173 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Edimin ifasına fesat karıştırma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanık ... hakkında verilen hükme yönelik temyiz itirazlarının incelenmesinde;
+TCK'nın 53. maddesinin uygulanması ile ilgili olarak Anayasa Mahkemesinin 08/10/2015 tarihli ve 2014/140 Esas, 2015/85 sayılı iptal Kararının infaz aşamasında gözetilmesi mümkün bulunduğundan bozma nedeni yapılmamıştır.
+Bozmaya uyularak gereği yerine getirilmiş, delillerle iddia ve savunma, yapılan yargılama göz önünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık müdafin temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA,
+Sanık ... hakkında verilen hükme yönelik temyiz itirazlarının incelenmesinde ise;
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+5237 sayılı TCK'nın 236. maddesinde edimin ifasına fesat karıştırma halleri yasa koyucu tarafından tahdidi olarak sayılmış olup, maddede sayılan seçimlik hareketlerin ya da faillik durumunun genişletilmesinin anılan Yasanın 2. maddesindeki kanunilik ilkesine aykırılık teşkil edeceğinde bir kuşku bulunmadığı, her ne kadar bir kısım öğretide özgü suç olarak kabul edilmese de madde metni gerekçesiyle birlikte incelendiğinde; 2. fıkranın “a” ve “b” bentlerinde yüklenici konumundaki kişiler ve temsilcileri ile edimin ifası sürecinde görev alan ilgili kamu görevlilerinin, “c”, “d” ve “e” bentlerinde ise edimin ifası sürecinde görev alan ilgili kamu görevlilerinin suçun faili olabileceği, dolayısıyla söz konusu suçun özel faillik niteliği taşıyan kimselerce işlenebileceğinde bir tereddüt bulunmadığının kabulü gerektiği, bu itibarla 5237 sayılı TCK'nın 40/2. maddesine göre özgü suç niteliğinde olan ve TCK'nın 236/2-a maddesi uyarınca yüklenici konumundaki kişiler ve temsilcileri tarafından işlenen edimin ifasına fesat karıştırma suçuna iştirak eden diğer kişilerin azmettiren veya yardım eden olarak sorumlu tutulabilecekleri dikkate alınarak, sözleşmenin tarafı olan şirkette tanker şoförü olarak çalışan sanık ...’in eyleminin TCK'nın 39. maddesi kapsamında yardım eden olarak değerlendirilmesi gerektiği gözetilmeden, müşterek fail olarak cezalandırılmasına karar verilmesi,
+Kanuna aykırı, sanık müdafin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA 10/09/2020 tarihinde oy birliğiyle karar verildi.
