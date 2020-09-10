@@ -1,0 +1,19 @@
+14. Hukuk Dairesi 2020/1511 E. , 2020/4809 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 03.01.2013 gününde verilen dilekçe ile ortaklığı giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 20.03.2015 günlü hükmün Yargıtayca incelenmesi bir kısım davalılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün evrak incelenerek gereği düşünüldü:
+K A R A R
+Dava, ortaklığın giderilmesi istemine ilişkindir.
+Davacı, dava konusu altı adet taşınmaz üzerindeki ortaklığın satış yoluyla giderilmesini talep ve dava etmiştir.
+Bir kısım davalılar vekili, muhdesat iddiasında bulunmuştur.
+Mahkemece, davanın kabulü ile dava konusu taşınmazlar üzerindeki ortaklığın satış yoluyla giderilmesine karar verilmiştir.
+Hükmü, bir kısım davalılar vekili temyiz etmiştir.
+1-Yapılan yargılamaya, toplanan delillere ve tüm dosya içeriğine göre bir kısım davalılar vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2- Bir kısım davalılar vekilinin diğer temyiz itirazlarına gelince,
+Ortaklığın giderilmesi davaları, paylı mülkiyet veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan, iki taraflı, tarafları için benzer sonuçlar doğuran davalardır.
+Mahkemece paydaşlığın satış suretiyle giderilmesine karar verilmesi halinde satışın nasıl yapılacağının, satış bedeli, harç ve yargılama giderlerinin ne şekilde dağıtılacağının hüküm sonucunda gösterilmesi gerekir.
+6100 sayılı Hukuk Muhakemeleri Kanununun 332/1 ve 2. maddesi gereği yargılama giderlerine mahkemece re’sen hükmedilir. Yargılama gideri tutarı, hangi tarafa ve hangi oranda yükletildiği ve dökümü hüküm altında gösterilir. Bu yargılama giderleri, hem davayı kazanan tarafça daha önce peşin olarak ödenen hem de dava sonunda ödenmesi gereken harç ve masraflar ile yargılama gideri olan vekalet ücretidir. Davada haklı çıkan taraf kendisini vekille temsil ettirmiş ise vekalet ücreti diğer yargılama giderleri gibi haksız çıkan taraftan alınarak haklı çıkan “Tarafa” verilir. Ancak paydaşlığın (ortaklığın) giderilmesi davaları iki taraflı, taraflar için benzer sonuçlar doğuran davalar olup, sonuçta kazanan ve kaybeden taraftan söz edilemeyeceğinden yargılama giderleri ve vekalet ücretinin “Taraflara” payları oranında yükletilmesi gerekir.
+Somut olayda; mahkemece, vekil ile temsil olunan bir kısım davalılar yararına Avukatlık Asgari Ücret Tarifesi uyarınca vekalet ücreti takdir olunmaması ve dava konusu bir kısım taşınmazlar için satış bedelinin ne şekilde dağıtılacağının hükümde gösterilmemiş olması doğru görülmemiş ise de; belirtilen hususlar kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438/7. maddesi gereğince hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle bir kısım davalılar vekilinin sair temyiz itirazlarının reddine; (2) numaralı bent uyarınca hüküm sonucunun A. bendine ‘’165 ada 1 parsel dışındaki taşınmazların satış bedelinin tapu kaydındaki ve mirasçılık belgesindeki payları oranında paydaşlara dağıtılmasına’’ ibaresinin eklenmesine, hüküm sonucuna H bendi olarak ''Bir kısım davalılar kendisini vekille temsil ettirdiğinden yürürlükte bulunan AAÜT'ye göre 1.500,00 TL vekalet ücretinin paydaşlardan payları oranında tahsili ile bir kısım davalılara verilmesine," ibaresinin eklenmesine, hükmün DEĞİŞTİRİLMİŞ ve DÜZELTİLMİŞ bu şekliyle ONANMASINA, peşin yatırılan harcın yatırana iadesine,
+10.09.2020 tarihinde oy birliği ile karar verildi.
