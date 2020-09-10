@@ -1,0 +1,16 @@
+16. Ceza Dairesi 2020/995 E. , 2020/3861 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62, 53/1-2-3, 58/6-7-9, 63. maddeleri uyarınca mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Ceza süresi yönünden yasal şartları oluşmadığından; sanık müdafiinin duruşmalı inceleme isteminin CMK'nın 299. maddesi uyarınca REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Tanık ...'un beyanında geçmeyen hususların kabule alınması mevcut diğer deliller karşısında sonuca etkili görülmemiş ve bozma nedeni yapılmamıştır.
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddine, ancak;
+1-Örgüt mensubu olduğuna karar verilen sanık hakkında sadece TCK'nın 58/9 maddesi gereğince tekerrür hükümleri uygulanması gerektiğinin gözetilmemesi,
+2-Silahlı terör örgütüne üye olma suçu temadi eden suçlardan olup yakalanma ile temadi kesileceğinden, gerekçeli karar başlığında suç tarihinin "11.12.2018" yerine “13.12.2018” olarak yazılması,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle BOZULMASINA, ancak bu hususların yeniden yargılamayı gerektirmeden CMK'nın 303/1-c maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükümdeki tekerrür uygulamasına dair kısmınların bütünüyle çıkarılarak yerine “Sanığın örgüt mensubu olmak suçundan mahkumiyetine karar verilmiş olmakla, sanığa verilen hapis cezasının 5237 sayılı TCK’nın 58/9 maddesi gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine ve ayrıca sanık hakkında cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına," ibaresi eklenmek suretiyle ve gerekçeli karar başlığında suç tarihi olarak yer alan “13.12.2018” ibaresinin çıkartılarak yerine "11.12.2018" ibaresinin yazılması suretiyle diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Eskişehir 4. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Ankara Bölge Adliye Mahkemesi 19. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.09.2020 tarihinde oybirliğiyle karar verildi.
