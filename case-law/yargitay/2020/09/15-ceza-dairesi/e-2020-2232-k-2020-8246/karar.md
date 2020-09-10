@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2020/2232 E. , 2020/8246 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm, müşteki vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Müşteki vekiline 12.02.2016 tarihinde usule uygun olarak tebliğ edilen hükme ilişkin, CMUK’nın 310/1. maddesinde belirtilen yasal temyiz süresi geçtikten sonra 22.02.2016 tarihinde temyiz inceleme başvurusunda bulunulduğu anlaşılmakla; müşteki vekilinin temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 317. maddesi uyarınca REDDİNE, 10.09.2020 tarihinde oy birliğiyle karar verildi.
