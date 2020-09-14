@@ -1,0 +1,10 @@
+10. Ceza Dairesi 2020/5434 E. , 2020/3377 K.
+
+"İçtihat Metni"Mahkeme : MANAVGAT 2. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet; değişen suç niteliğine göre "kullanmak için uyuşturucu madde bulundurma" suçundan, (CMK'nın 231/11.maddesi uyarınca hükmün açıklanması suretiyle)
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Dosya kapsamından, sanık hakkında "uyuşturucu madde ticareti yapma" suçundan açılan kamu davasında, Manavgat 2. Ağır Ceza Mahkemesi'nin 12/11/2015 tarih, 2015/96 -254 sayılı kararı ile değişen suç niteliğine göre 'kullanmak için uyuşturucu madde bulundurma' suçundan kurulan hükmün, açıklanmasının geri bırakıldığı, söz konusu kararın Cumhuriyet savcısı tarafından temyiz edilmesi üzerine, Yargıtay 20. Ceza Dairesi'nin 20/10/2016 tarihli, 2016/451-5202 sayılı ilamı ile "kararın itiraz kanun yoluna tabi olduğu, görevli ve yetkili itiraz merciince değerlendirilmek üzere incelenmeksizin iadesine," karar verildiği, merciince verilen "itirazın reddi" kararı ile sanık hakkındaki "hükmün açıklanmasının geri bırakılması" kararının 11/11/2016 tarihinde kesinleştiği, "sanığın, denetim süresi içerisinde tedavi ve denetimli serbestlik tedbirinin gereklerine uymamakta ısrar ettiği" gerekçesiyle, hükmün açıklanması suretiyle kurulan mahkûmiyet hükmünün, sanık tarafından süresinde temyiz edildiği anlaşılmakla;
+Bölge Adliye Mahkemelerinin faaliyete geçmesinden önce veya sonra, dava konusu olayla ilgili olarak sanık hakkında "temyiz incelemesi" yapılmadığı gibi, 5235 sayılı Kanun'un 25. ve geçici 2. maddeleri uyarınca kurulan Bölge Adliye Mahkemelerinin, 07.11.2015 tarih ve 29525 sayılı Resmi Gazete'de yayımlanan karar uyarınca tüm yurtta 20.07.2016 tarihinde göreve başlaması, ilk derece mahkemesi hükmünün de 13/04/2017 tarihinde açıklanması karşısında, anılan hüküm CMK'nın 272. ve devamı maddeleri uyarınca istinaf kanun yoluna tabi olup, gerekli kararı verme görevi, yetkili ve görevli Bölge Adliye Mahkemesi ceza dairesine ait olduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 14/09/2020 tarihinde oy birliği ile karar verildi.
