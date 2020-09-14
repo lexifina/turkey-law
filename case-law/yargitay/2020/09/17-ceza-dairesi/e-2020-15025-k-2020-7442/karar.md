@@ -1,0 +1,10 @@
+(Kapatılan)17. Ceza Dairesi 2020/15025 E. , 2020/7442 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanıklar hakkında hırsızlık ve konut dokunulmazlığının ihlali suçlarından verilen hükümler temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+1-UYAP'tan alınan nüfus kayıt örneğine göre, sanık ...’ın hükümlerin verildiği tarihten sonra 27/01/2016 tarihinde öldüğü ve ölüm bilgisinin nüfus kayıtlarına işlendiğinin anlaşılması karşısında, 5237 sayılı TCK'nun 64. ve 5271 sayılı CMK'nun 223/8. maddeleri gereğince sanık hakkında açılan kamu davasının düşürülmesine karar verilmesinde zorunluluk bulunması,
+2-Yargıtay Ceza Genel Kurulunun 03/04/2018 tarihli, 2014/851 Esas ve 2018/144 Karar sayılı ilamı uyarınca aynı yargı çevresindeki ceza infaz kurumunda başka bir suçtan hükümlü olarak bulunan ve Yargıtay Ceza Genel Kurulunun 15/11/2018 tarihli, 2018/339 Esas ve 2018/536 Karar sayılı ilamı uyarınca farklı yargı çevresindeki ceza infaz kurumunda başka bir suçtan hükümlü olarak bulunan, asıl mahkemesince yapılan sorgusu sırasında duruşmadan bağışık tutulma isteğinde bulunmayan sanığın, Cumhuriyet Savcısının esas hakkındaki görüşünü bildirdiği ve hükmün açıklandığı son oturumda hazır bulundurulmayıp yokluğunda yargılama yapılarak mahkumiyetine karar verilmesinin savunma hakkının sınırlandırılması niteliğinde olduğu şeklindeki kararları uyarınca başka suçtan Reyhanlı (Kapatılan) B Tipi Kapalı Ceza İnfaz Kurumunda tutuklu olan ve duruşmalardan vareste tutulmaya dair bir talebi de bulunmayan sanık ...’nın, kısa kararın okunduğu oturuma getirtilmeyerek savunma hakkının kısıtlanması suretiyle 5271 sayılı CMK'nin 196. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanık ... müdafii ile sanık ...’nın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 14/09/2020 günü oy birliğiyle karar verildi.
