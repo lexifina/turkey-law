@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2019/11940 E. , 2020/4380 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+5271 sayılı CMK’nin 231/8-son cümlesi hükmü uyarınca, 20/10/2005 olan suç tarihinden hükmün açıklanmasının geri bırakılması kararının kesinleştiği 13/02/2014 tarihine kadar bazı kesintilerle, her seferinde yeniden başlayan dava zamanaşımı süresinin işlediği, bu tarihten sonra denetim süresi içinde işlenen kasıtlı suçtan dolayı verilen ve kesinleşen mahkûmiyet hükmü nedeniyle ihbar üzerine dosyanın yeniden ele alındığı, böylelikle hükmün açıklanmasının geri bırakılması kararının kesinleştiği tarihten itibaren deneme süresi içinde işlenen ikinci suç için kabul edilen en aleyhe suç tarihi olan 31/12/2014 tarihine kadar dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+Bozmaya uyularak yapılan yargılamada, sanığa yüklenen "resmi belgede sahtecilik" suçunun 5237 sayılı TCK'nin 204/1. maddesinde öngörülen cezasının türü ve üst sınırına göre, aynı Kanun'un 66/1-e, 67/4. maddelerinde öngörülen 12 yıllık olağanüstü dava zamanaşımı süresinin, durma süresi de dikkate alınarak, 20/10/2005 olan suç tarihinden hüküm tarihine kadar gerçekleştiği ve kamu davasının düşürülmesine karar verilmesi gerektiği gözetilmeden, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Kanun'un 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi gereğince DÜŞMESİNE, 14/09/2020 tarihinde oy birliğiyle karar verildi.
