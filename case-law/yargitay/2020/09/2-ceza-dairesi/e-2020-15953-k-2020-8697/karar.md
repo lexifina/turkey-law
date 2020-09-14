@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2020/15953 E. , 2020/8697 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+1. Dosya içerisindeki bir kısım soruşturma evrakının eksik olduğu, müştekinin ifade tutanağının dosya içerisinde bulunmadığı ve UYAP'ta da kayıtlı olmadığı, ayrıca Sapanca Cumhuriyet Başsavcılığı tarafından tefrik edilerek soruşturma defterinin 2015/1459 numarasına kayıt edilen soruşturma dosyasının aslı veya onaylı suretinin de dosya arasında bulunmadığı anlaşıldığından; müştekiye ait ifade tutanağı ile müştekiye yönelik hırsızlık olayına ilişkin anılan soruşturma dosyasının ve hırsızlık suçundan açılmış bir dava var ise dava dosyasının da aslının veya okunaklı onaylı suretinin denetime olanak verecek şekilde dosya içerisine konulduktan sonra incelenmek üzere iadesinin mahallince sağlanması,
+2. Katılan sıfatını alabilecek şekilde suçtan zarar gören, davaya katılma hakkı bulunan müşteki ...’in, 5271 sayılı CMK'nın 260/1. maddesi uyarınca yasa yollarına başvurma hakkının bulunduğu, müştekiye kovuşturma evresinde yöntemine uygun şekilde 5271 sayılı CMK'nın 234/1-b-1. maddesi uyarınca duruşma gününü bildiren tebligatın yapılmadığı, bu nedenle müştekinin açılan davadan usulüne uygun olarak haberdar edilmediği ve davaya katılabilmesi için olanak tanınmadığının anlaşılması karşısında, yasa yollarına başvurma hakkı bulunan ve yokluğunda hüküm verilen müştekiye hükmün tebliğinin gerektiği gözetilerek, gerekçeli kararın müştekiye usulüne uygun olarak tebliğ edilmesi, tebligat belgesi ve sunması halinde temyiz dilekçesi eklenerek, bu hususta ek tebliğname de düzenlendikten sonra incelenmek üzere iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 14.09.2020 tarihinde oybirliğiyle karar verildi.
