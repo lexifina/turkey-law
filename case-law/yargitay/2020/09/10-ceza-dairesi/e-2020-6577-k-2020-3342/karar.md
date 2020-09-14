@@ -1,0 +1,18 @@
+10. Ceza Dairesi 2020/6577 E. , 2020/3342 K.
+
+"İçtihat Metni"Mahkeme : İSTANBUL Bölge Adliye Mahkemesi 5. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1.Mahkûmiyet; İstanbul Anadolu 11. Ağır Ceza Mahkemesi'nin 27/09/2018 gün-2018/197 esas ve 2018/384 sayılı kararı
+2.İstinaf başvurusunun düzeltilerek esastan reddi; İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesi'nin 11/02/2019 gün, 2018/3256 esas ve 2019/297 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hüküm sanıklar müdafileri tarafından temyiz edilmekle, temyiz edenin sıfatı, başvurusunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Sanık ... müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteminin, 696 sayılı KHK'nın 100. maddesi ve 7079 sayılı Kanun'un 94. maddesi ile değişik 5271 sayılı CMK'nın 299. maddesi uyarınca takdiren reddine karar verilerek, duruşmasız olarak inceleme yapılmıştır.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanıklar müdafilerinin temyiz dilekçesinde belirttiği temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1-Sanıklara verilen adli para cezasının TCK’nın 52/4. maddesi uyarınca 24 eşit taksitte tahsiline karar verildikten sonra kararda “ödenmeyen para cezasının hapse çevrileceğinin” belirtilmeyerek TCK’nın 52/4. maddesinin son cümlesine aykırı davranılması,
+2-Hükümden sonra TCK'nın 53. maddesinin uygulanması ile ilgili olarak 7242 sayılı Kanun'la yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanıkların durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde görüldüğünden İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesi hükmünün 5271 sayılı CMK'nın 302/2-4. maddesi gereğince BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın aynı Kanunu'n 303. maddesinin verdiği yetki uyarınca düzeltilmesi mümkün bulunduğundan,
+1-Hüküm fıkrasının, sanıklara verilen adli para cezasının taksitlendirilmesine ilişkin paragraflarına “... tamamının bir defada alınacağı ” ibaresinden sonra gelmek üzere “ve ödenmeyen para cezasının hapse çevrileceği” ibarelerinin eklenmesi,
+2-TCK'nın 53. maddesinin uygulanması ile ilgili bölümlerde “… 1. cümlesinin ” ibaresinden sonra gelmek üzere “ ve 7242 sayılı Kanun'la yapılan değişikliklerin” ibaresinin yazılması,
+Suretiyle diğer yönleri usul ve kanuna uygun olan ilk derece mahkemesi hükmünün düzeltilerek, Bölge Adliye Mahkemesi hükmüne yönelik yapılan temyiz istemlerinin ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre dikkate alınarak sanık ... hakkındaki tahliye talebinin reddine,28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın İstanbul Anadolu 11. Ağır Ceza Mahkemesine, kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesi'ne gönderilmesine 14.09.2020 tarihinde oy birliği ile karar verildi.
