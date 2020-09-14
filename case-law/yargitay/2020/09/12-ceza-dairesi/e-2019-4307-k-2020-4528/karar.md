@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/4307 E. , 2020/4528 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabülü ile 3.446,60 TL maddi, 4.500 TL manevi tazminatın tutuklama tarihi olan 22.05.2014 tarihinden itibaren işletilecek yasal faizi ile birlikte davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Uyuşturucu veya uyarıcı madde imal ve ticareti suçundan 22.05.2014 - 16.09.2014 tarihleri arasında 117 gün tutuklu kalıp beraat eden davacının 20.000 TL maddi, 50.000 TL manevi tazminatın tutuklama tarihinden işleyecek yasal faizi ile talebine ilişkin davada yerel mahkemece asgari ücret üzerinden hsaplanan 3.446,60 TL maddi 4.500 TL manevi tazminatın tutuklama tarihinden işleyecek yasal faizi ile birlikte davalı Hazineden alınarak davacıya ödenmesine hükmedilmesinde;
+Nesnel bir ölçüt olmamakla birlikte, davacı lehine hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, hükümlü kaldığı süre ve tazminat davasının kesinleşeceği tarihe kadar elde edeceği parasal değer dikkate alınıp, hak ve nesafet ilkelerine uygun makul bir miktar olarak tayin ve tespiti gerekirken, belirlenen ölçütlere uymayacak miktarda eksik manevi tazminata hükmolunması temiz edenin sıfatına göre bozma nedeni yapılmamış, hüküm duruşmasında hazır bulunduğu anlaşılan Cumhuriyet savcısının isim ve sicil bilgilerinin gerekçeli karar başlığına yazılmaması mahallinde ilavesi mümkün yazım eksikliği olarak kabul edilmiştir.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin davanın reddi gerektiğine, kararın usul ve yasaya aykırı olduğuna ilişkin tüm temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 14.09.2020 tarihinde oy birliğiyle karar verildi.
