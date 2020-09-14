@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/11318 E. , 2020/2929 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Davacılardan ...’ın dayandığı 27.10.1980 tarih, 5 sıra numaralı tapu kaydının tesisinden itibaren tüm tedavüllerini gösterir şekilde ayrıntılı kayıtlar (köy, mahalle, mevki, cins, sınırlar, yüzölçümü, malik, hisse, geldi, gitti ve revizyona ilişkin tüm bilgileri içerir ve okunaklı şekilde) ile varsa tesis ve ifraz haritalarının Mahalli Tapu Müdürlüğünden, (eski yazı tapu kayıtları varsa Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından) ayrı ayrı sorulup getirtilerek dosyasına konulması,
+2- Dava konusu taşınmazlara komşu 156 ada 1; 159 ada 10, 13; 168 ada 17, 23, 26, 31; 190 ada 3, 5 ve 191 ada 1 ve 2 parsel sayılı taşınmazlara ait kadastro tutanaklarının onaylı örnekleri ile varsa bu taşınmazlara ait revizyon gören tapu kayıtlarının veya vergi kayıtlarının oluşumuna esas belgeler ile tesisinden itibaren tüm tedavüllerinin onaylı örneklerinin, bu taşınmazların kadastro tespitleri kesinleşmiş ise tapu kayıtlarının, tapu kayıtları hükmen oluşmuşsa ilgili mahkeme kararları ile varsa Yargıtay ilamı onaylı örneklerinin getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 14.09.2020 gününde oybirliğiyle karar verildi.
