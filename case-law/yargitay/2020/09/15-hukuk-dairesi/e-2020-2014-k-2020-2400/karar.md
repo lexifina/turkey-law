@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2020/2014 E. , 2020/2400 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... vs. arasındaki davadan dolayı Şarköy Asliye Hukuk Mahkemesince verilen 06.11.2019 gün ve 2019/62 E.-2019/326 K. sayılı hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Taraflar arasındaki uyuşmazlık, İcra-İflas Kanunu'nun 277 ve devamı maddelerinden kaynaklanan tasarrufun iptâli istemine ilişkin olup Yargıtay 17. Hukuk Dairesi'nin bozma ilamına uyularak karar verilmiştir. Kararın temyizen incelenmesi görevi Yargıtay Yüksek 17. Hukuk Dairesi'ne ait olup, 6723 sayılı Danıştay Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 21/2. maddesi ile değişik 2797 sayılı Kanun'un 60/3. maddesi gereğince dosyanın anılan Yüksek Daireye gönderilmesi gerekmiştir.SONUÇ: Yukarıda açıklanan nedenlerle dosyanın görevli Yargıtay Yüksek 17. Hukuk Dairesi Başkanlığı'na GÖNDERİLMESİNE, 14.09.2020 gününde oybirliğiyle karar verildi.
