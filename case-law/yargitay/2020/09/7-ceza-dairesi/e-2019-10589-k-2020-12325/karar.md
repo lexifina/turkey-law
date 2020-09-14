@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2019/10589 E. , 2020/12325 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya aykırılık
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+05.08.2017 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7035 sayılı Yasanın 21. maddesi ile 5271 sayılı CMK'nun 291. maddesinin 1. fıkrasında düzenlenen ve bölge adliye mahkemelerinin kararlarına karşı yedi gün olarak öngörülen temyiz süresinin on beş gün olarak değiştirildiği; ancak bölge adliye mahkemelerinin faaliyete geçtiği 20.07.2016 tarihinden önce verilen ve Yargıtay'dan geçen dosyalar hakkında 5320 sayılı Yasanın 8. maddesi uyarınca hüküm kesinleşinceye kadar 1412 sayılı CMUK'nun 310. maddesi uyarınca da temyiz süresinin bir hafta olduğu gözetilmeden temyiz süresinin 15 gün olduğu belirtilmek suretiyle katılan ... Bakanlığının yanıltıldığı cihetle; katılanın temyiz talebinin süresinde olduğu kabul edilerek katılan ... vekilinin temyiz talebine ilişkin yapılan incelemede;
+Zamanaşımını kesen son işlem olan sanık ...'in 19.06.2012, ...'in 30.06.2012 olan savunma tarihlerinden sonra zamanaşımını kesen başkaca bir işlem yapılmadığından temyiz inceleme gününde 5237 sayılı TCK'nun 66/1-e maddesinde öngörülen 8 yıllık asli zamanaşımı süresi tamamlanmış olmakla katılan ... vekilinin temyiz itirazları yerinde görülerek hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 5271 sayılı CMK'nun 223/8. maddesi uyarınca sanıklar hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, dava konusu kaçak sigaraların 5607 sayılı Yasanın 13/1. maddesi yollaması ile TCK'nun 54/4. maddesi gereğince MÜSADERESİNE, 14.09.2020 tarihinde oy birliğiyle karar verildi.
