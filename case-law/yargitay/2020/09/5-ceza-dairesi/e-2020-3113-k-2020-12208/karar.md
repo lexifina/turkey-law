@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2020/3113 E. , 2020/12208 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Rüşvet verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+5237 sayılı TCK'nın rüşveti tanımlayan ve 05/07/2012 tarihinde yürürlüğe giren 6352 sayılı Kanun ile değişiklik yapılıncaya kadar yürürlükte kalan 252/3. maddesinde "Rüşvet, bir kamu görevlisinin, görevinin gereklerine aykırı olarak bir işi yapması veya yapmaması için kişiyle vardığı anlaşma çerçevesinde bir yarar sağlamasıdır." denilerek sadece nitelikli rüşvete yer verildiği, kamu görevlisinin yapması gereken bir işi yapması ya da yapmaması gereken işi yapmaması için yarar sağlanmasının (05/07/2012 tarihine kadar) rüşvet suçu kapsamından çıkarıldığı, bu eylemlerin TCK'nın 257/3. maddesine uyan görevinin gereklerine uygun davranmak için çıkar sağlama suçu kapsamında değerlendirildiği, rüşvet suçuna konu kaçakçılık fiiline ilişkin olarak Reyhanlı Cumhuriyet Başsavcılığının sanık hakkında dava açılmadığına dair cevabi yazısına istinaden atılı suçun unsurları itibarıyla oluşmayacağı nazara alındığında, sanığın eyleminin suç tarihinde yürürlükte bulunan TCK'nın 257/3. maddesinde düzenlenen görevinin gereklerine uygun davranmak için çıkar sağlamaya azmettirme suçunu oluşturacağı, anılan suçun kanunda öngörülen cezasının üst sınırı itibarıyla TCK'nın 66/1-e ve 67/4. maddelerinde belirlenen 12 yıllık ilaveli dava zamanaşımı süresine tabi olduğu, son suç tarihi olan Mayıs 2007 ile
+inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından hükmün 5237 sayılı TCK'nın 7/2 ile 5320 sayılı Kanunun 8/1. maddeleri de gözetilmek suretiyle CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322/1 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE 14/09/2020 tarihinde oy birliğiyle karar verildi.
