@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2019/6601 E. , 2020/4563 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : a) Sanık ... hakkında CMK'nın 223/2-c maddesi uyarınca beraat
+b) Sanık ... hakkında TCK'nın 89/1, 62, 52/2-4. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanık ...'ın beraatine, sanık ...'ın ise mahkumiyetine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+A) Sanık ... hakkında kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Anayasa Mahkemesinin 07.10.2009 gün ve 27369 sayılı Resmi Gazete'de yayımlanıp, yayımından itibaren bir yıl sonra 07.10.2010 tarihinde yürürlüğe giren, 23.07.2009 gün ve 2006/65 Esas, 2009/114 karar sayılı iptal hükmünün yürürlüğe girdiği tarihe kadar 5237 sayılı TCK'nın 50 ve 52. maddeleri ve 765 sayılı TCK hükümleri uyarınca doğrudan hükmedilip, başkaca hak mahrumiyeti içermeyen 2000 TL'ye kadar (2000 TL dahil) adli para cezalarına ilişkin mahkumiyet hükümleri 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı Kanunun 305. maddesi gereğince kesin nitelikte olup, 07.10.2010 ila 6217 sayılı Kanunun yürürlüğe girdiği 14.04.2011 tarihine kadar ise mahkumiyet hükümlerinin hiçbir istisna öngörülmeksizin temyizinin mümkün olduğu, 14.04.2011 ve sonrasında ise, doğrudan hükmedilen 3000 TL’ye kadar (3000 TL dahil) adli para cezalarının 5320 sayılı Kanunun Geçici 2. maddesi uyarınca kesin nitelikte olduğu anlaşılmakla; sanık hakkında taksirle yaralama suçundan 14.06.2016 tarihinde doğrudan hükmedilen 1500 TL'den ibaret mahkumiyet hükmüne yönelik suç vasfına ilişkin herhangi bir temyiz istemi de bulunmadığından, katılan vekilinin müdafinin temyiz isteminin 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 317. maddesi uyarınca isteme uygun olarak REDDİNE,
+B) Sanık ... hakkında kurulan beraat hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Olay günü sanık ...'ın sahibi, diğer dosya sanığı ...'ın kasap reyonu sorumlusu olduğu alışveriş merkezinin kasap reyonunda çalışan katılanın, burada bulunan kıyma makinasına sağ el parmağını kaptırarak basit tıbbi müdahale ile giderilemeyecek şekilde yaralanmasıyla neticelenen olaya ilişkin;
+Yapılan yargılama sonunda, yüklenen suç açısından sanığın taksirinin bulunmadığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin eksik incelemeye, bilirkişi raporlarının yeterli olmadığına ve sair nedenlere ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA, 14/09/2020 tarihinde oy birliğiyle karar verildi.
