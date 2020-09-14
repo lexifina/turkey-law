@@ -1,0 +1,14 @@
+1. Hukuk Dairesi 2019/2964 E. , 2020/4047 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada;
+Davacı, maliki olduğu 387 ada 3 parsel sayılı taşınmazını ölünceye kadar bakılacağı vaadi ile kandırılarak satış suretiyle davalı kızına temlik ettiğini, devirden sonra davalının kendisi ile ilgilenmediğini ileri sürerek, tapu kaydının iptali adına tescilini istemiş, davacının yargılama sırasında ölümü üzerine, atanan tereke temsilcisi ile yargılamaya devam edilmiştir.
+Davalı, iddiaların doğru olmadığını, satışın gerçek olduğunu, davacıya kendisinin baktığını ve davacıya tahsis ettiği evde kira ödemeden oturduğunu belirterek, davanın reddini savunmuştur.
+Mahkemece, hile iddiasının kanıtlandığı gerekçesiyle davanın kabulüne ilişkin dair verilen karar Dairece, "…Hemen belirtilmelidir ki; yasal açıdan bir akdin korunması için asıl olan, aktin yapılması sırasında iradeyi ifsat eden bir nedenin bulunmamasıdır. Yok eğer akdin inikadı sırasında akit hata, hile, ikrah, gabin gibi iradeyi bozucu bir sebeple gerçekleştirilmiş ise yapılan temliki tasarrufun geçersiz olacağında kuşku yoktur. Akit sırasında olmayıp, sonradan zuhur eden olayların aktin geçerliliğine etkisi olamaz. Bir başka ifade ile akti geçersiz kılmaz. Somut olayda; davalının, taşınmazın temlikinden sonra taşınmazda bulunan eski yapıyı yıktırıp yeni bir bina yaptırdığı ve bu binadan bir daireyi davacıya tahsis ettiği, davacının 2010 yılında rahatsızlanmasına kadar bu dairede oturduğu, bu sırada hastanede olduğu dönemde davalının kendisi ile ilgilenmemesi üzerine eldeki davanın açıldığı, öte yandan davacı tanığı ...’ın, davacının iradi olarak taşınmazı temlik ettiğini beyan ettiği, davalı tanığı Ali Şahin’in de satışın gerçek satış olduğunu bildirdiği görülmektedir. Bu ilke ve olgular çerçevesinde; davacının, temliki işlemin yan edimlerinde eksiklik olduğunu iddia ettiği, ancak davacının serbest iradesiyle yapmış olduğu temlikten sonra gerçekleşen, iradeyi bozan olayların aktin sıhhatini etkilemeyeceği gözetilerek, davanın reddine karar verilmesi gerekirken, delillerin takdirinde yanılgıya düşülerek yazılı olduğu üzere hüküm kurulması doğru değildir." gerekçesiyle bozulmuş, mahkemece bozmaya uyularak yapılan yargılama sonucunda, davanın reddine karar verilmiştir.
+
+Karar, davacı ve tereke temsilcisi vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...’ün raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü.
+
+-KARAR-
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davacı ve tereke temsilcisi vekilinin yerinde bulunmayan temyiz itirazının reddiyle, usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, aşağıda yazılı 10.00 TL. bakiye onama harcının temyiz eden davacıdan alınmasına, 14/09/2020 tarihinde oybirliğiyle karar verildi.
