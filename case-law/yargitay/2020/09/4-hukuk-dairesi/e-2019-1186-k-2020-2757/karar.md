@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2019/1186 E. , 2020/2757 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : ... Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 03/10/2017 gününde verilen dilekçe ile haksız eylemden kaynaklanan manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen reddine dair verilen 07/11/2017günlü karara karşı davacı vekili ve davalı vekilinin istinaf başvurusu üzerine yapılan incelemede; davacı vekilinin istinaf başvurusunun esastan reddine, davalı vekilinin istinaf başvurusunun kabulüne, ... Asliye Hukuk Mahkemesi 2017/195 esas, 2017/217 sayılı kararının HMK'nın 353/1-b.2 maddesi uyarınca kaldırılarak; davanın reddine dair verilen 24/01/2019 günlü kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş olmasına, dava şartları, delillerin toplanması ve hukukun uygulanması bakımından da hükmün bozulmasını gerektirir bir neden bulunmamasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK’nun 370/1. maddesi gereğince ONANMASINA, HMK 302/5 ve 373. maddeleri uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesi hukuk dairesine gönderilmesine ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 14/09/2020 gününde kesin olarak oy birliğiyle karar verildi.
