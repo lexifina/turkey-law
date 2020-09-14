@@ -1,0 +1,13 @@
+10. Ceza Dairesi 2020/5640 E. , 2020/3359 K.
+
+"İçtihat Metni"Mahkeme : İSTANBUL Bölge Adliye Mahkemesi 4. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler:1)Mahkûmiyet:İstanbul Anadolu 2. Ağır Ceza Mahkemesinin 28/05/2019 tarih ve 2019/55 esas ve 2019/283 karar sayılı kararı
+2)Düzeltilerek istinaf başvurusunun esastan reddi:İstanbul Bölge Adliye Mahkemesi 4. Ceza Dairesinin 07/11/2019 tarih, 2019/3264 esas ve 2019/2419 karar sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hüküm sanık müdafii tarafından temyiz edilmekle temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak sanık müdafiinin temyiz dilekçesindeki temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere bağlı olarak yapılan incelemede,
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Dosya içerisinde resmi makamlara beyan ettiği kimlik bilgilerini içeren herhangi bir belge bulunmayan yabancı uyruklu sanığa ait nüfus ve adli sicil kayıtlarının, sanığın vatandaşı olduğu ülke ve gerektiğinde uluslararası kurum ve kuruluşlardan genelgeler doğrultusunda temin edilip, duruşmada okunmadan ve kuşkuya yer bırakmayacak şekilde kimlik bilgileri belirlenmeden, sanığın beyanına dayalı olarak kimliğinin tespiti ve hakkında mahkûmiyet hükmü kurulması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde olduğundan, İstanbul Bölge Adliye Mahkemesi 4. Ceza Dairesi'nin kararı hukuka aykırı bulunduğundan, 5271 sayılı CMK'nın 302/2. maddesi uyarınca BOZULMASINA, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanık hakkındaki salıverilme talebinin reddine, 28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın İstanbul Anadolu 2. Ağır Ceza Mahkemesine; kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmesine, 14/09/2020 tarihinde oy birliği ile karar verildi.
