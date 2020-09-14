@@ -1,0 +1,18 @@
+16. Ceza Dairesi 2020/2610 E. , 2020/3913 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : İzmir 15. Ağır Ceza Mahkemesinin 26.06.2019 tarih ve 2019/25 - 2019/326 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma, Silahlı terör örgütüne üye olmamakla birlikte örgüte bilerek ve isteyerek yardım etmek
+Hüküm : 1-Sanık ... bakımından; 5237 sayılı TCK'nın 314/2, 62/1, 53, 58/9, 63 maddeleri ve 3713 sayılı Kanunun 5/1.maddesi uyarınca hükmedilen mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi
+2-Sanık ... bakımından; 5237 sayılı TCK'nın 314/3 ve 220/7. maddeleri delaletiyle TCK'nın 314/2, 220/7, 62/1, 53, 63 maddeleri ve 3713 sayılı Kanunun 5/1. maddesi uyarınca hükmedilen mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi
+
+Sanık ... bakımından Bölge Adliye Mahkemesince verilen hüküm ve sanık ... bakımından Bölge Adliye Mahkemesince kesin olarak verilen hüküm, 24.10.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 29. maddesi ile 5271 sayılı CMK'nın 286. maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine anılan kanuna eklenen geçici 5. maddenin 1/f bendinde belirtilen süre içinde temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Sanık ... bakımından yapılan incelemede;
+Suç tarihinin temadinin kesildiği yakalanma tarihi olan “12.03.2019” tarihi olarak yazılmaması mahallinde düzeltilebilir yazım hatası kabul edilmiştir.
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden CMK'nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükmün ONANMASINA,
+2-Sanık ... bakımından yapılan incelemede;
+Örgütün hiyerarşik yapısına dahil olduğuna ve örgüt ile organik bağ kurduğuna dair mahkumiyetini gerektirir her türlü şüpheden uzak yeterli delil bulunmayan, örgüt talimatı sonrası Bank Asya'ya para yatırma tarihleri itibariyle ev hanımı olan sanığın, banka hesap açma ve hareketleri örgüt üyeliğinden mahkum eşinin talebi doğrultusunda yatırıldığı savunmasının aksinin dosya kapsamına göre ispat edilemediği gözetilerek atılı suçtan beraati yerine delillerin değerlendirilmesinde düşülen yanılgı sonucu yazılı şekilde silahlı terör örgütüne üye olmamakla birlikte örgüte bilerek ve isteyerek yardım etmek suçundan mahkumiyetine karar verilmesi,
+Kanuna aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, bu sebepten dolayı hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın İzmir 15. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için İzmir Bölge Adliye Mahkemesi 18. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.09.2020 tarihinde oybirliğiyle karar verildi.
