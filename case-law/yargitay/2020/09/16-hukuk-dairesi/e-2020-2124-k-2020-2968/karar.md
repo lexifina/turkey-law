@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2020/2124 E. , 2020/2968 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; “Dosya kapsamından dava konusu 1368 parsel sayılı taşınmazın, 1977 yılında orman sınırları dışına çıkarılan alanda kaldığı anlaşılmakla birlikte taşınmazda 3402 sayılı Kanun'un Ek-4. maddesi çerçevesinde kullanım veya güncelleme kadastrosu çalışması yapılmadığının anlaşıldığı, 2/B alanlarında kullanım kadastrosu yapılması işleminin idari bir tasarruf olup, kullanım kadastrosu bulunmayan yerde zilyetlik şerhi verilmesine ilişkin talebin dinlenme olanağı bulunmadığı belirtilerek, davanın reddine karar verilmesi” gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece hükmüne uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, 54,40 TL temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 14.09.2020 gününde oybirliği ile karar verildi.
