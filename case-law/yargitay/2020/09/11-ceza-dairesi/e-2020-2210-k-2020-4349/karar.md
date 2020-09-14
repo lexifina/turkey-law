@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2020/2210 E. , 2020/4349 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Vergi Usul Kanununa Muhalefet, tefecilik
+HÜKÜM : İstinaf başvurusunun esastan reddi
+
+2797 sayılı Yargıtay Yasası'nın 6545 sayılı Yasa ile değişik 14. maddesindeki “Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır. Çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir” hükmü, 28.01.2020 tarih ve 31022 sayılı Resmi Gazete’de yayımlanarak 01.02.2020 tarihinde yürürlüğe giren Yargıtay Büyük Genel Kurulu'nun işbölümüne ilişkin 23.01.2020 tarih ve 2020/1 sayılı kararının Yargıtay Ceza Daireleri İş Bölümü Ortak Hükümlerin 7. maddesindeki “Temyiz incelemesine konu olan suçların ceza miktarlarında sonradan değişiklik olması halinde tebliğname tarihindeki suçun temel şekline göre ceza miktarları göz önünde bulundurularak görevli ceza dairesi belirlenir.” şeklindeki düzenleme ve 15.04.2020 tarihinde Resmi Gazete’de yayımlanarak yürürlüğe giren 7242 sayılı Kanunun 14. maddesiyle tefecilik suçunun ceza miktarının (2-6 yıl) artırılması karşısında; iddianamedeki nitelemeye, hükümlerin konusuna, temyizin kapsamına ve tebliğname tarihindeki tefecilik suçunun ceza miktarına göre temyiz inceleme görevi Yüksek 9. Ceza Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili daireye gönderilmesine, 14.09.2020 tarihinde oy birliği ile karar verildi.
