@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2020/2316 E. , 2020/6943 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 23. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davalı vekili tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İstanbul 25. İcra Hukuk Mahkemesi'nin 04/09/2019 tarih ve 2019/205 E. 2019/493 K. sayılı kararına karşı davalı vekili tarafından istinaf yoluna başvurulduğu İstanbul Bölge Adliye Mahkemesi 23. Hukuk Dairesi'nin 31/12/2019 tarih ve 2019/2880 E. 2019/2751 K. sayılı istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1. Maddesi uyarınca esastan reddi kararına karşı davalı vekili tarafından temyiz yoluna başvurulduktan sonra, davacı şirket yetkilisinin 11/08/2020 havale tarihli dilekçesi ile davadan feragat ettiği anlaşıldığından, davadan feragat hakkından ilk derece mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ : Davacı şirket yetkilisinin davadan feragat hakkında ilk derece mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nun 310/3. Maddesi uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, 15/09/2020 gününde oybirliğiyle karar verildi.
