@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2020/4036 E. , 2020/6941 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davacı vekili tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Isparta İcra Hukuk Mahkemesi'nin 05/08/2019 tarih ve 2019/375 E. 2019/357 K. sayılı kararına karşı davacı vekili tarafından istinaf yoluna başvurulduğu Antalya Bölge Adliye Mahkemesi 12. Hukuk Dairesi'nin18/03/2020 tarih ve 2019/2717 E. 2020/663 K. sayılı istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1. Maddesi uyarınca esastan reddi kararına karşı davacı vekili tarafından temyiz yoluna başvurulduktan sonra, aynı vekilin 16/07/2020 havale tarihli dilekçesi ile vekaletnamedeki yetkisine dayanarak davadan feragat ettiği anlaşıldığından, davadan feragat hakkında ilk derece mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ : Davacı vekilinin davadan feragat hakkında ilk derece mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nun 310/3. Maddesi uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, 15/09/2020 gününde oybirliğiyle karar verildi.
