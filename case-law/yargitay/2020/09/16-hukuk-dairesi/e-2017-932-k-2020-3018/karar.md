@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2017/932 E. , 2020/3018 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen 15.09.2020 gün ve saatte temyiz eden ... vekili Avukat ... ve ... ve diğerleri vekili Avukat ... ile aleyhine temyiz istenilen Hazine vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ...’a hükmün tebliği için çıkartılan tebligatın ölü olduğundan bahisle iade edildiği ve UYAP ortamından çıkartılan nüfus kayıtlarından da adı geçen davacının vefat ettiği ve mirasçılarının bulunduğu anlaşılmaktadır. Hal böyle olunca; mahkeme hükmünün vefat ettiği anlaşılan davacı ...’ın tüm mirasçılarına 7201 sayılı Tebligat Kanunu ile Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 15.09.2020 gününde oybirliğiyle karar verildi.
