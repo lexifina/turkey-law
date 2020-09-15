@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2017/1212 E. , 2020/2804 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili, davalı kooperatif üyeliğinden istifası nedeniyle çıkma alacağının tahsili amacıyla alacak davası ikame etmiş, yargılama sırasında davalı kooperatifin iflasına karar verildiğinden davalı olarak iflas idare memurluğunca dava takip edilerek dava kayıt kabul davasına dönüşmüş, 20/10/2015 tarihinde davacı tarafından dava ıslah edilmiştir.
+Davalı vekili, davaya cevap vermemiş, yargılama sırasında davanın reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davacının kooperatif üyeliğinin 30/12/2008 tarihinde sona erdiği, 2008 yılı bilançosunun kabul edildiği 28/06/2009 tarihli genel kurulun kesinleştiği tarihten 1 ay sonraki tarih olan 28/07/2009 tarihinde alacağın muaccel olduğu, davacı tarafından yapılan 230.800,00 TL bedelli ödemeden ortağın istifa ettiği yıl bilançosunda yer alan cari giderlerden payına düşen tutar düşürüldükten sonra davacı alacağının 226.841,49 TL'nin muaceliyet tarihi ile dava tarihi arasında işlemiş 20.415,73 TL yasal faiz ile birlikte toplam alacağın 247.257,02 TL olduğu gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava, çıkma payı alacağının tahsiline ilişkindir. 1163 Sayılı Kooperatifler Kanunu'nun 17/1. ve ana sözleşmenin 15/1. maddesi gereğince, ayrıldığı yıl sonu bilançosuna göre hesaplanacak olan masraf hissesi düşüldükten sonra bakiyesinin iadesini talep hakkına haiz olup, ayrıldığı yıl sonu bilançosunun genel kurulca kabulü suretiyle kesinleşmesinden itibaren bir ayın sonunda bu alacak temerrüt ihtarına gerek kalmaksızın muaccel olur ve talep edilebilir.
+Somut olayda, davacının 30.12.2008 tarihinde kooperatif ortaklığından istifa ettiği, istifasının 2009 yılı itibariyle hüküm ifade edeceği, 2009 yılı bilançosuna ilişkin genel kurul toplantısının 13.06.2010 tarihinde yapıldığı ve toplantı tarihinden 1 ay sonra çıkma payının muaccel olacağı göz önünde bulundurularak kooperatif üyesi davacının ödediği tutardan genel giderler düşüldükten sonra kalan tutarın tahsiline karar verilmesi gerekirken eksik incelemeyle oluşturulan bilirkişi raporu nazara alınarak karar verilmesi doğru görülmemiş, hükmün bu nedenle bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA, peşin alınan harcın istek halinde temyiz edene iadesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere 15.09.2020 tarihinde oy birliğiyle karar verildi.
