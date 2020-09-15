@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2020/2781 E. , 2020/2972 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 11/03/2020 gün ve 2020/977 - 1309 E.K. sayılı ilâmıyla onanmasına karar verilmiş, süresi içinde davalı tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içindeki tüm belgeler incelenip gereği düşünüldü:
+
+K A R A R
+
+Dairemizin kararı karar düzeltme dilekçesinde değinilen hususlara cevap teşkil edecek nitelikte olduğu gibi usul ve kanuna uygun bulunduğundan davalı ...ve Liman İşletmeleri A.Ş. vekilinin esasa ilişkin karar düzeltme isteminin reddi gerekmiştir. Ancak; 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanunun 16. maddesiyle 3402 sayılı Kanuna eklenen "Kadastro işlemi ile oluşan tespit ve kayıtların iptali için Devlet veya diğer kamu kurum ve kuruluşları tarafından kayıt lehtarına karşı kadastro mahkemeleri ile genel mahkemelerde açılan davalarda davalı aleyhine vekâlet ücreti dahil, yargılama giderine hükmolunmaz.” şeklindeki 36/A maddesi ve 17. maddesi ile eklenen "Bu Kanunun 36/A maddesi hükmü, henüz infaz edilmemiş yargı kararlarındaki vekâlet ücreti dâhil yargılama giderleri için de uygulanır.” şeklindeki geçici 11. maddesi hükümleri uyarınca davalı aleyhine yargılama giderlerine hükmolunması doğru değilse de bu husus yeniden yargılamayı gerektirmediğinden maddi hata ile verilen Daire onama kararının kaldırılmasına ve yerel mahkeme kararının düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle ve HUMK'nın 440. maddesinde yazılı hallerden hiçbirine uymayan esasa ilişkin karar düzeltme isteğinin REDDİNE, Dairenin 11/03/2020 gün ve 2020/977 - 1309 E.K. sayılı onama kararının KALDIRILMASINA, Gebze 5 Asliye Hukuk Mahkemesinin 18.04.2016 tarih ve 2014/741 – 2016/119 E.K. sayılı kararının hüküm kısmının ''3'' numaralı bendi çıkartılarak hükmün düzeltilmesine ve hükmün 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK'nın 438/7. maddesine göre düzeltilmiş bu şekliyle ONANMASINA, temyiz harcının istek halinde iadesine 15/09/2020 günü oy birliğiyle karar verildi.
