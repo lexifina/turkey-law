@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2020/583 E. , 2020/6953 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 20. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davalı vekili tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İstanbul Anadolu 8. İcra Hukuk Mahkemesi'nin 05/07/2018 tarih ve 2017/394 E. 2018/622 K. sayılı kararına karşı davacı vekili tarafından istinaf yoluna başvurulduğu İstanbul Bölge Adliye Mahkemesi 20. Hukuk Dairesi'nin 27/11/2019 tarih ve 2019/352 E. 2019/2041 K. sayılı istinaf başvurusunun kabulüne, ilk derece mahkemesinin kararının kaldırılmasına ve yeniden esas hakkında verilen kararına karşı davalı vekili tarafından temyiz yoluna başvurulduktan sonra davacı vekili 19/08/2020 havale tarihli dilekçesi ile davadan feragat ettiği anlaşıldığından, davadan feragat hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ : Davacı vekilinin davadan feragatı hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nun 310/3. maddesi uyarınca dosyanın Bölge Adliye Mahkemesine gönderilmesine, 15/09/2020 gününde oybirliğiyle karar verildi.
