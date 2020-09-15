@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2019/197 E. , 2020/586 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki "manevi tazminat" davasından dolayı, bozma kararı üzerine direnme yoluyla İstanbul 6. Asliye Hukuk Mahkemesince verilen 15.07.2014 tarihli ve 2014/221 E., 2014/327 K. sayılı kararın onanmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 25.09.2018 tarihli ve 2017/4-1484 E., 2018/1347 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davacı vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu kararında yer alan açıklamalara göre 6217 sayılı Kanun'un 30. Maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen "Geçici madde 3" atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanun’un 442/3. ve 4421 sayılı Kanun’un 4/b-1 maddeleri gereğince takdiren 450TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine; Harçlar Kanunu uyarınca eksik yatırılan 20.80TL harcın karar düzeltme talep edenden alınmasına, 15.09.2020 tarihinde oy çokluğu ile kesin olarak karar verildi.
