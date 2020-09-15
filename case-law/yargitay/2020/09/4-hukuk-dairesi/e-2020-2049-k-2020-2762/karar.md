@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2020/2049 E. , 2020/2762 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : ... 1. Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve ... aleyhine 23/08/2010 gününde verilen dilekçe ile kasten öldürmeye teşebbüs nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın maddi tazminat yönünden kabulüne, manevi tazminat yönünden kısmen kabulüne dair verilen 24/09/2019 günlü karara karşı davacı vekili ve davalılar vekilininin istinaf başvuruları üzerine yapılan incelemede; davacının istinaf başvurusunun esastan reddine, davalıların istinaf başvurusunun kısmen kabulüne dair verilen 20/01/2020 günlü kararın Yargıtayca incelenmesi davacı vekili ile davalı ... vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş olmasına, dava şartları, delillerin toplanması ve hukukun uygulanması bakımından da hükmün bozulmasını gerektirir bir neden bulunmamasına göre tarafların yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK’nun 370/1. maddesi gereğince ONANMASINA, HMK 302/5 ve 373. maddeleri uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesi hukuk dairesine gönderilmesine ve aşağıda yazılı onama harcının 54,40 TL'sinin davacıya, 5.473,00 TL'sinin de davalılara yükletilmesine, peşin alınan harçların bundan mahsubuna 15/09/2020 gününde kesin olarak oy birliğiyle karar verildi.
