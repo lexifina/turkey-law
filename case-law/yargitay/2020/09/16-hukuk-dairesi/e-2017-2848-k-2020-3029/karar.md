@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2017/2848 E. , 2020/3029 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen 15.09.2020 gün ve saatte temyiz eden ... vekili Avukat ... ile aleyhine temyiz istenilen Hazine vekili Avukat ... ve Orman İdaresi vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ..., ... İlçesi, ... ve ... Tepe Mahallesi çalışma alanında bulunan ve kadastro sırasında tescil harici bırakılan sınırlarını belirttiği taşınmazın imar-ihya ve kazandırıcı zamanaşımı zilyetliğine dayalı olarak adına tapuya tescili istemiyle dava açmıştır. Yargılama sırasında davalı Hazine, taşınmazın kendi adına tescilini talep etmiştir. Mahkemece yapılan yargılama sonunda davanın reddine, Hazine lehine tescil şartları oluşmadığından Hazinenin tescil talebinin reddine karar verilmiş; hüküm, davacı vekili ile davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA,
+Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 15.09.2020 gününde oybirliği ile karar verildi.
