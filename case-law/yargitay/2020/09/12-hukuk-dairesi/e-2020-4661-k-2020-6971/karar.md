@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2020/4661 E. , 2020/6971 K.
+
+"İçtihat Metni"
+
+Borçlunun ödeme şartını ihlâl suçundan sanık ...'ın beraatine dair İstanbul 1. İcra Ceza Mahkemesinin 12/09/2019 tarihli ve 2019/474 esas, 2019/428 sayılı kararına karşı yapılan itirazın kabulüne, beraat kararın kaldırılmasına ve sanığın 2004 sayılı İcra ve İflas Kanunu’nun 340. maddesi gereğince 3 aya kadar tazyik hapsi ile cezalandırılmasına ilişkin İstanbul 2. Ceza Mahkemesinin bila tarihli ve 2019/54 değişik iş sayılı kararı aleyhine ... Bakanlığının 16/06/2020 gün ve 94660652-105-34-4044-2020- Kyb sayılı kanun yararına bozma istemini içeren yazısı ekindeki dava dosyası Yargıtay Cumhuriyet Başsavcılığının 19/06/2020 gün ve KYB.2020/52872 sayılı ihbarnamesi ile dairemize gönderilmekle okundu.
+Anılan ihbarnamede;
+Sanığın yokluğunda beraat kararı verildiği, bu karara müşteki vekili tarafından yapılan itirazın evrak üzerinden incelenip karara bağlanarak mahkumiyet hükmü kurulduğu cihetle, sanığın savunmasının tespiti için usulüne uygun şekilde tebligat yapılmaksızın yargılamaya devamla savunma hakkı kısıtlanmak suretiyle yazılı şekilde karar verilmesinde isabet görülmediği gerekçesiyle 5271 Sayılı Ceza Muhakemesi Kanunu’nun 309.maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, İstanbul 2. Ceza Mahkemesinin bila tarihli ve 2019/54 değişik iş sayılı kararının CMK’nın 309/4. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yapılmasına; 15/09/2020 tarihinde oy birliğiyle karar verildi.
