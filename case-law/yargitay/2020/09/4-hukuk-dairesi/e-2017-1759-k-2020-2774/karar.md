@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2017/1759 E. , 2020/2774 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 24/01/2002 gününde verilen dilekçe ile haksız eylem nedeniyle maddi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davalılar ... ve ... yönünden davanın reddine, davalı ... hakkındaki davanın kabulüne; diğer davalılar ..., ... ve ... hakkındaki davanın kısmen kabulüne dair verilen 17/12/2015 günlü kararın Yargıtayda duruşmalı olarak incelenmesi davalı ... vekili, duruşmasız olarak incelenmesi de davalılar ..., ... ve ... vekili ile davacı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 15/09/2020 duruşma günü için yapılan tebligat üzerine duruşmalı temyiz eden davalı adına gelen olmadı, karşı taraftan davacı vekili... geldi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hâkimi tarafından hazırlanan rapor ile dosya içerisindeki kâğıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve davacı yararına takdir olunan 2.540,00 TL duruşma avukatlık ücretinin davalı ...'e ve aşağıda yazılı onama harcının da temyiz eden davalılara sorumlulukları oranında yükletilmesine, peşin alınan harçların bundan mahsubuna 15/09/2020 gününde oy birliğiyle karar verildi.
