@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2016/18460 E. , 2020/4986 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 29.05.2015 ve 10.06.2015 gününde verilen dilekçe ile tazminat, ikinci kademede tapu iptali ve tescil talebi üzerine yapılan muhakeme sonunda; davanın reddine dair verilen 14.07.2016 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacılar vekili, duruşmasız olarak incelenmesini davalı ... ve davalı ... Müh. İnş. Ltd. Şti. vekili tarafından istenilmekle, tayin olunan 15.09.2020 günü için yapılan tebligat üzerine temyiz eden davacılar vekili Av. ... ile karşı taraftan birleştirilen davada davalı ... Müh. İnş. Ltd. Şti. vekili Av. ... geldiler. Duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlenildi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+KA R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 2.540,00 TL Yargıtay duruşma vekalet ücretinin davacılardan alınarak davalı ... Müh. İnş. Ltd. Şti.'ne verilmesine, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 15.09.2020 tarihinde oy birliği ile karar verildi
