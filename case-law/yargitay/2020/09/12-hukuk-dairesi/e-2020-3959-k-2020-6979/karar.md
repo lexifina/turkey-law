@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2020/3959 E. , 2020/6979 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davacı vekili tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+... 18. İcra Hukuk Mahkemesi'nin 01.06.2018 tarih ve 2018/250 E.-2018/632 K. sayılı kararına karşı taraflarca istinaf yoluna başvurulduğu, ... Bölge Adliye Mahkemesi 36. Hukuk Dairesi'nin 05.02.2020 tarih ve 2018/3504 E.-2020/233 K. sayılı istinaf başvurusunun kabulüne, ilk derece mahkemesinin kararının kaldırılmasına ve yeniden esas hakkında verilen kararına karşı davacı vekili tarafından temyiz yoluna başvurulduktan sonra, davacı vekilinin 20/08/2020 tarihli dilekçesi ile vekaletnamedeki yetkisine dayanarak davadan ve temyiz isteminden feragat ettiği tespit edilmiştir.
+HGK'nun 20.09.1995 tarih ve 1995/12-661 E.-1995/763 K. sayılı kararında da benimsendiği üzere davadan ve temyiz isteminden feragat edilen durumlarda öncelikle davadan feragat hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere dosyanın temyiz incelenmesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ: Davacı vekilinin 20/08/2020 tarihli davadan feragatı hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere 6100 saylı HMK’nun 310.maddesi uyarınca dosyanın Bölge Adliye Mahkemesine gönderilmesine, 15/09/2020 gününde oybirliğiyle karar verildi.
