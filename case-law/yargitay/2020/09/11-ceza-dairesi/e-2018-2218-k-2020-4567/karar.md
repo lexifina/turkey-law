@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2018/2218 E. , 2020/4567 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1- Kuveyt Türk Katılım Bankası A.Ş. ... Şubesi müşterilerinden şikayetçi ...'in hesap ve çek bilgileri kullanılmak suretiyle tamamen sahte olarak düzenlenmiş suça konu... seri numaralı çekin suç tarihinde sanık ... tarafından bankaya ibraz edilmesi nedeniyle hakkında açılan kamu davasında; sanığın, suça konu çeki .... isimli soyadını bilmediği bir kişiden aldığını beyan etmesi, ancak bu savunmasını delillendiremediği için hakkında mahkumiyet kararı verilmiş ise de; hükmü temyiz eden sanık müdafinin temyiz dilekçesi ekinde, sanığın savunmasında adı geçen ...'in açık kimlik ve adres bilgilerini bildirmesi ve sanık tarafından düzenlenen başka bir senet daha olduğunu bildirip bunu da dosyaya ibraz etmesi karşısında, gerçeğin kuşkuya yer vermeyecek şekilde tespit edilmesi bakımından; öncelikle temyiz dilekçesinde ismi geçen ... kimlik numaralı ...'in olaya ilişkin beyanına başvurulup inkara yönelik ifadede bulunması halinde suça konu çek ve temyiz dilekçesi ekindeki senette yer alan imzaların ...'e ait olup olmadığı hususunda bilirkişi incelemesi yaptırılıp sonucuna göre sanığın hukuki durumunun tayin ve takdirinin gerektiği gözetilmeden eksik incelemeyle hüküm kurulması,
+2- Kabule göre de; 5237 sayılı TCK'nin 53. maddesine ilişkin uygulamanın, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafilerinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 16/09/2020 tarihinde oy birliğiyle karar verildi.
