@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2017/14099 E. , 2020/12783 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Beraat, kaçak eşyanın müsaderesine yer olmadığına, iade
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+27/04/2017 tarihinde Irak'tan Türkiye'ye giriş yapmak üzere Habur Gümrük sahasına gelen 73 SA 553 plaka sayılı aracın taşımış olduğu yükün, ..... Şti adına ... Gümrük Müdürlüğüne tescillli ... ve ... nolu ihracat beyannameleri kapsamında Irak ülkesine ihraç edilen ve ticari anlaşmazlık kapsamında geri gönderilen eşya olduğundan bahisle, söz konusu eşya hakkında Habur Gümrük Müdürlüğünden İpekyolu Gümrük Müdürlüğüne sevk edilmek üzere ... sayılı beyannamenin tescil edildiği, İpekyolu Gümrük Müdürlüğünde yabancı menşeiili tekstil eşyalarının ithalinin yapılamadığı, Habur Gümrük Müdürlüğünce ihraç edilen eşya ile geri getirilen eşya arasında yapılan aynıyet karşılaştırılması sonucunda, ihracaatçı tarafından Türk Menşeiili olarak gönderilen eşyaların arasında, 5475 adet üzerinde made in İndia ibaresi bulunan boncuklu bayan elbisesi, 870 adet üzerinde made in China yazan pantolon cinsi tekstil eşyasının bulunduğu olayda, sanığın dava konusu eşyaları ihraç etmediği halde ''geri getirilen eşya'' mevzuatı çerçevesinde işlem yapmak suretiyle, eşyanın ithalinde öngörülen gümrük vergisi ödenmeyen eşyayı ülkemize sokmaya çalıştığı, baştan itibaren kaçakçılık kastı ile hareket ettiği cihetle üzerine atılı müsnet suçtan 5607 sayılı Yasanın 3/1. maddesi gereğince mahkumiyetine ve suça konu eşyanın müsaderesine karar verilmesi gerekirken yazılı şekilde hüküm kurulması,
+Kabule göre ise,
+Dava konusu eşyanın yurt dışına geri gönderilmesi için gümrük mevzuatı çerçevesinde işlem yapılmasına karar verilmesi gerekirken yazılı şekilde sanığa iadesine karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 16/09/2020 tarihinde oy birliğiyle karar verildi.
