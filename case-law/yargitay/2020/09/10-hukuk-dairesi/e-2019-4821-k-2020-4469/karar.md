@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2019/4821 E. , 2020/4469 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davalı Sosyal Güvenlik Kurumu Başkanlığı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Eldeki davada davalı konumunda olan limited şirket vekili tarafından 2018 tarihli bilirkişi raporunun teblğinin istemine dair dilekçede davalı şirketin tasfiye halinde olduğu ibaresi kullanılmış olduğu anlaşılmakla davalı şirket ... Taş. Dağ. Org. Hizmetleri Ltd. Şti.’nin yetkili ticaret sicilinden faaliyet durumu sorulmalı, faaliyet durumu devam etmekte ise herhangi bir işlem yapılmadan dosyanın iadesi yapılarak; tasfiye halinde ise ilgili tasfiye memuruna, şayet yetkili bir tasfiye memurunun da bulunmaması halinde, tasfiye memuru atanmasının sağlanarak atanacak tasfiye memuruna usûlüne uygun olarak dava dilekçesinin ve gıyabi hükmün tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi gereğince, Hukuk Usûlü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere; şirket kaydının karar tarihinden sonra terkin edildiğinin anlaşılması halinde, ihya edilmesi için yasal prosedür işletilmek suretiyle, şirketin ihyasına dair karar alındıktan sonra, gönderilmek üzere; dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 16.09.2020 gününde oybirliğiyle karar verildi.
