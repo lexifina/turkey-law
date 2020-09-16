@@ -1,0 +1,10 @@
+3. Hukuk Dairesi 2020/2824 E. , 2020/4224 K.
+
+"İçtihat Metni"MAHKEMESİ : ANTALYA BÖLGE ADLİYE MAHKEMESİ 1. HUKUK DAİRESİ
+
+Taraflar arasında ilk derece mahkemesinde görülen vasiyetnamenin iptali davasının reddine dair verilen hükmün davacı tarafından istinaf edilmesi üzerine ek karar ile davacının istinaf isteminden vazgeçmiş sayılmasına karar verildiği, bu ek karara karşı davacının istinaf istemde bulunması üzerine bölge adliye mahkemesi tarafından yapılan istinaf incelemesi sonucunda; davacının istinaf başvurusunun esastan reddine yönelik olarak verilen hüküm, süresi içinde davacı tarafından adli yardım talepli olarak temyiz edilmiş olmakla; dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Nispi harca tabi davalarda verilen esasa ilişkin hükümlerin temyizi sırasında, mahkeme kararında gösterilen nispi karar ve ilam harcının dörtte biri, temyiz harcı olarak peşin alınır. Yargıtay Daireleri ve Hukuk Genel Kurulu, yasa uyarınca alınması gereken miktarda temyiz harcının temyiz edenden alınmış olup olmadığını re'sen inceler. Harçlar Kanununun 32.maddesine göre, yargı işlemlerinden alınacak harçlar ödenmedikçe müteakip işlemler yapılamaz.
+Somut olayda; hükmün davacı tarafından adli yardım talepli olarak temyiz edildiği, Dairemizin, 10/02/2020 tarihli kararı ile davacının adli yardım talebinin reddine karar verildiği, davalının adli yardım talebinin reddine ilişkin karara itiraz etmesi üzerine, itirazı inceleyen Yargıtay 4. Hukuk Dairesinin 2020/2 D.İş sayılı kararı ile itirazın reddine karar verildiği anlaşılmaktadır. Bu durumda, mahkemece; davacıya, nispi temyiz karar harcını yatırması için muhtıra çıkarılması, verilen kesin süre içinde temyiz harcı tamamlanmadığı takdirde HUMK.'nun 434. maddesi (HMK.'nun 344. maddesi) gereğince bir karar verilmesi ve verilen kararın temyiz edilmesi halinde buna ilişkin belgelerin evraka eklenmesi ve ondan sonra gönderilmesi için dosyanın ilgili Bölge Adliye Mahkemesine, GERİ ÇEVRİLMESİNE, 16/09/2020 tarihinde oy birliği ile karar verildi.
