@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2020/3220 E. , 2020/12263 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi yaptırmamak için direnme, kamu görevlisine görevinden dolayı hakaret
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+02/12/2016 tarihli ve 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemeleri Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 36. maddesiyle, 5271 sayılı CMK'nın 307. maddesinin üçüncü fıkrasının ikinci cümlesi değiştirilerek;
+"Direnme kararları, kararına direnilen daireye gönderilir. Daire, mümkün olan en kısa sürede direnme kararını inceler ve yerinde görürse kararını düzeltir, görmezse dosyayı Yargıtay Ceza Genel Kuruluna gönderir." şeklindeki düzenleme karşısında, yerel mahkemece verilen kısmi direnme kararı Yargıtay C.Başsavcılığının 16/02/2016 tarihli tebliğnamesiyle temyiz incelemesini yapmakla görevli olan Dairemize gönderilmiş olmakla;
+Dairemizin 16/05/2013 tarihli ve 2012/3946 Esas, 2013/5224 Karar sayılı bozma ilamında yer alan “5271 sayılı CMK'nın 234 ve 237. maddeleri uyarınca kamu davasına katılma hakkının mağdur ile suçtan zarar gören gerçek ve tüzel kişilere ait olması karşısında, suçtan zarar gören sıfatı bulunmayan İstanbul Barosunun kamu davasına katılan sıfatıyla kabulüne karar verilmesi,” şeklindeki kısmında usul ve yasaya aykırı bir yön bulunmaması nedeniyle anılan bozma kararının bahse konu kısmına ilişkin İstanbul Anadolu 15. Asliye Ceza Mahkemesinin 14/11/2013 tarihli ve 2013/464 Esas, 2013/805 sayılı kısmi direnme Kararının yerinde olmadığına, CMK'nın 307/3. madde hükmü uyarınca direnme kararı konusunda karar verildikten sonra yerel mahkeme hükmünün direnme dışında kalan bölümleri hakkında temyiz incelemesi yapılmak üzere dosyanın görevli Yüksek 18. Ceza Dairesine gönderilmesi için Yüksek Ceza Genel Kurulu Başkanlığına sunulması hususunda Yargıtay C.Başsavcılığına TEVDİNE 16/09/2020 tarihinde oy birliğiyle karar verildi.
