@@ -1,0 +1,20 @@
+16. Ceza Dairesi 2019/11866 E. , 2020/4088 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Hatay 2. Ağır Ceza Mahkemesinin 07.04.2017 tarih ve 2016/368 - 2017/89 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 221/4-5, 62/1, 58/9, 53/1, 63/1 maddeleri uyarınca mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince sanık hakkında silahlı terör örgütüne üye olma suçuna ilişkin kesin olarak verilen hüküm, 24.10.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 29. maddesi ile 5271 sayılı CMK’nın 286. maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine anılan Kanuna eklenen 5. maddenin 1/f bendinde belirtilen süre içinde temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine
+göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yerinde görülmeyen sair temyiz itirazların reddine, ancak;
+1-Suç işlemek amacıyla örgüt kurma, yönetme, örgüte üye olma, üye olmamakla birlikte örgüt adına suç işleme veya örgüte bilerek isteyerek yardım etme suçlarında etkin pişmanlık, şahsi cezasızlık veya cezadan indirim yapılması gereken haller olarak kabul edilmiştir.
+Amaç suçun işlenişine iştirak etmeksizin, hakkında bir soruşturma başlamadan önce örgütten gönüllü olarak ayrıldığını ilgili makamlara bildirmesi halinde (221/2 m.), hakkında soruşturma başladıktan sonra, gönüllü olarak teslim olup, örgütün yapısı ve faaliyetleri çerçevesinde işlenen suçlarla ilgili bilgi vermesi (221/4 m. ilk cümle), verilen bilgilerin samimi ve örgütlü suçlarla mücadelede yararlı olması halinde, sanık yakalandıktan sonra pişmanlık duyarak örgütün dağılmasını veya mensuplarının önemli ölçüde yakalanmasını sağlamaya elverişli bilgi vermesi halinde (221/3 m.), sanık hakkında şahsi cezasızlık nedeni uygulanacaktır.
+Amaç suça elverişli vahim nitelikte sayılan eylemler gerçekleştirilmeden yakalanan, örgüt kuran, yöneten, örgüte üye olan, üye olmamakla birlikte örgüt adına suç işleyen veya örgüte bilerek isteyerek yardım edenlerin örgütün yapısı ve faaliyetleri hakkında bilgi vermesi halinde cezadan indirim yapılacaktır (221/4. fıkra 2. cümle).
+Sanık savunması ve tüm dosya kapsamına göre; sanığın silahlı terör örgütüne üye olma suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, incelenen dosyaya göre üyelik suçundan verilen hükümde bir isabetsizlik bulunmamakta ise de; sınırdan yurda girerken yakalanan sanığın verdiği bilgilerin ilgili birimlerden sorulup örgüt yapılanmasına ilişkin faydalı bilgiler olup olmadığı değerlendirilerek, tespiti halinde verdiği bilgilerin miktarı ve safahatı dikkate alınarak TCK'nın 314/2 ve 3713 sayılı Kanunun 5. maddesi uyarınca tayin olunan cezada TCK'nın 221/4-2 cümlesinde yazılı etkin pişmanlık hükümleri uygulanırken daha makul oranda bir indirim yapılması gerekirken, dosya kapsamına uygun olmayacak şekilde en alt düzeyde indirim yapılarak fazla ceza tayin edilmesi,
+2-Suç tarihinin ilk yakalama tarihi olan "22/09/2016" yerine ilk derece mahkemesinin ve Bölge Adliye Mahkemesinin karar başlıklarında “22/06/2016” olarak yazılması,
+3-Sanığın gözaltında ve tutuklulukta geçirdiği sürelerin TCK'nın 63. maddesi uyarınca cezasından mahsubuna karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Hatay 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Gaziantep Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE 16.09.2020 tarihinde oybirliğiyle karar verildi.
