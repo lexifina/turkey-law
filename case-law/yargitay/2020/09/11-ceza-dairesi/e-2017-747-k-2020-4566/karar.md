@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2017/747 E. , 2020/4566 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte belge düzenleme
+HÜKÜM : Mahkumiyet
+
+1- 5271 sayılı CMK'nin 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamede açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı; Bakırköy Cumhuriyet Başsavcılığı’nın 24/12/2012 tarihli iddianamesi ile 213 sayılı VUK'nin 367. maddesine göre dava şartı olan mütalaa ve vergi suçu raporuna uygun olarak sanık hakkında, "sahte fatura düzenleme" suçundan kamu davası açıldığı, “sahte fatura kullanma” suçundan açılmış bir dava bulunmadığı gibi birbirinden ayrı ve bağımsız suçlar olan "sahte fatura düzenleme" ve “sahte fatura kullanma” suçlarının birbirine dönüşemeyeceği gözetilmeden, 10/05/2013 havale tarihli sahte fatura kullanma suçuna ilişkin düzenlenen bilirkişi raporu da hükme esas alınarak sahte fatura kullanma suçundan hüküm kurulması,
+2- Kabule göre ise;
+a) Sahte fatura kullanma suçunda her takvim yılında işlenen suçların birbirinden ayrı ve bağımsız suçları oluşturduğu, ancak aynı takvim yılı içerisinde farklı beyannamelerde sahte fatura kullanma eylemlerinin bir bütün halinde zincirleme sahte fatura kullanma suçunu oluşturacağı anlaşılmakla, her takvim yılındaki eylemlerin ayrı ayrı zincirleme biçimde işlenmiş suçları oluşturacağı gözetilmeden ve hangi takvim yılından hüküm kurulduğu da belirtilmeksizin sanık hakkında tek hüküm kurulması suretiyle eksik ceza tayini,
+b) 213 sayılı Vergi Usul Kanunu’nun 4369 sayılı Kanun'la değişik 359/b-1. maddesinde onsekiz aydan üç yıla kadar hapis cezası öngörülmüş iken 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Kanun'un 276. maddesi ile değişik 213 sayılı Vergi Usul Kanunu’nun 359/b maddesinde üç yıldan beş yıla kadar hapis cezası öngörüldüğü gözetilmeden, temel cezanın 18 ay hapis cezası olarak belirlenmesi suretiyle eksik cezaya hükmedilmesi,
+c) Kendisini vekili ile temsil ettiren katılan lehine Avukatlık Ücret Tarifesi gereğince 1.500 TL vekalet ücretine hükmedilmesi gerekirken eksik vekalet ücreti verilmesi,
+d) Uzun süreli hapis cezası ertelenen sanık hakkında hapis cezasına mahkûmiyetin kanuni sonucu olan ve kazanılmış hakka konu edilemeyen 5237 sayılı TCK’nin 53. maddesinde düzenlenen hak yoksunluklarına hükmedilmemesi,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 16/09/2020 tarihinde oy birliği ile karar verildi.
