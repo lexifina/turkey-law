@@ -1,0 +1,25 @@
+4. Ceza Dairesi 2016/13908 E. , 2020/10316 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret, kasten yaralama
+HÜKÜMLER : Mahkumiyet, hükmün açıklanmasının geri bırakılması
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+A-Sanık ... hakkında kasten yaralama suçundan dolayı verilen hükmün açıklanmasının geri bırakılmasına ilişkin karara karşı yalnızca itiraz yolu açık ve dolayısıyla yapılan başvurunun bu doğrultuda değerlendirilmesinin gerekli bulunduğu,
+Anlaşıldığından, tebliğnameye uygun olarak, katılan ...'in temyiz davası isteği hakkında bir KARAR VERMEYE YER OLMADIĞINA,
+B-Sanık ... hakkında hakkında kasten yaralama, tehdit ve hakaret suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz incelemesine gelince;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre, 24.10.2019 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun'un 26. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesine eklenen fıkraya göre uzlaşma hükümlerinin yeniden düzenlenmiş olduğu ve sanığa isnat edilen tehdit ve hakaret suçları ile silahla kasten yaralama suçunun mağdurlarının farklı olması nedeniyle tehdit ve hakaret suçlarının uzlaştırma kapsamında olduğu belirlenerek yapılan incelemede;
+1-Sanık hakkında tehdit ve hakaret suçlarından kurulan hükümler yönünden ;
+02/12/2016 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 34. maddesiyle değişik 5271 sayılı CMK’nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaştırma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen TCK’nın 106/1-1. cümle maddesi kapsamındaki tehdit suçunun uzlaştırma kapsamında bulunduğu, hakaret suçu yönünden ise, uzlaşma önerisinin yapıldığı tarihte 5271 sayılı CMK’nın 253/3. maddesinde engel bulunduğu gözetilerek, yeni düzenleme karşısında bu suç yönünden de uzlaşma önerisinde bulunulması gerektiği anlaşılmış olmakla, 5237 sayılı Türk Ceza Kanunu’nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması;
+2-Sanık hakkında kasten yaralama suçundan kurulan hüküm yönünden;
+Başkaca nedenler yerinde görülmemiştir.
+Ancak;
+Sanığın aşamalarda katılan ... tarafından kendisine hakaret edildiğini savunması ve taraflar arasında önceye dayalı husumet bulunduğunun iddia ve kabul edilmesi karşısında; haksız tahrik hükümlerinin uygulanması açısından, olayın çıkış sebebi üzerinde durularak, ilk haksız eylemin kimden kaynaklandığının araştırılması, tespit edilemediği takdirde şüpheden sanık yararlanır ilkesi gereği haksız tahrik hükümlerinin uygulanması gerektiğinin gözetilmemesi,
+3-(1) numaralı bozma sonucu taraflar arasında uzlaşmanın sağlanamaması halinde tehdit ve hakaret suçları ile kasten yaralama suçu yönünden;
+17.10.2019 gün ve 7188 sayılı Yasa'nın 24. maddesi ile 5271 sayılı CMK'nın 251. maddesinde "Basit Yargılama Usulü"ne ilişkin düzenleme getirilmiş ve 252. maddesinde de verilecek kararla ilgili özel yasa yolu (itiraz) getirilmiştir.
+Ancak bu düzenlemenin uygulanmasıyla ilgili olarak, 7188 sayılı Yasa'nın 31. maddesiyle, 5271 sayılı CMK'na geçici madde 5'in (d) bendinde; "01.01.2020 tarihi itibariyle kovuşturma evresine geçilmiş, hükme bağlanmış veya kesinleşmiş dosyalarla seri muhakeme usulü ile basit yargılama usulü uygulanmaz" düzenlemesi getirilmiştir.
+Konuyu somut norm denetimi yoluyla inceleyen AYM, (25.06.2020, 2020/16, 2020/33; R.G. 19.08.2020, Sayı:31218), sözü geçen geçici madde 5/d' deki düzenlemedeki, "kovuşturma evresine geçilmiş" ibaresinin aynı bentte yer alan, "basit yargılama usulü" yönünden Anayasa'nın 38 nci maddesine aykırı görerek iptaline karar vermiştir.
+AYM kararında, hükme bağlanmış dosyalarla ilgili iptale karar verilmemiş ise de; hükme bağlanmış dosyalarla ilgili olarak kovuşturma evresi kesinleşmeye kadar devam ettiği için (5271, m.2/1-f), temyiz incelemesi devam eden dosyalar bakımından da lehe düzenleme getirilmesi ve mahkumiyet hükmü verildiği takdirde sonuç cezadan dörtte bir indirim öngörülmesi nedeniyle (5271, m.251/3), yeniden değerlendirme yapılması gerekir.
+AYM'nin bu iptal kararında; sanık lehine getirilen, yeni düzenlemenin, geçici maddesiyle "kovuşturma evresine geçilmiş" dosyalar bakımından uygulanması gerektiğine işaret edildiğinden, temyiz incelemesi yapılan ve 5271 sayılı CMK'nın 251/1 maddesi kapsamına giren suçlar yönünden; Anayasa'nın 38. Maddesi ile 5237 sayılı TCK'nın 7 ve 5271 sayılı CMK'nın 251 vd. maddesi gereğince yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş, sanık ... yönünden tehdit, hakaret ve kasten yaralama suçlarıyla ilgili HÜKÜMLERİN, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayıp sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 16/09/2020 tarihinde oybirliğiyle karar verildi.
