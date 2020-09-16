@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2020/807 E. , 2020/4691 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 1-Sanık ... hakkında; 2863 sayılı Kanunun 74/1-1.cümle, TCK’nın 62, 53. maddeleri gereğince mahkumiyet
+2-Sanık ... hakkında; 2863 sayılı Kanunun 74/1-1. cümle, TCK’nın 62, 51/1-3-6-7-8, 53. maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların mahkumiyetlerine ilişkin hükümler, katılan vekili, sanık ... müdafii ve sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ... müdafinin eksik inceleme ile hüküm tesis edildiğine, sanık ...’in delillerin takdirinde hata yapıldığına ilişkin temyiz itirazlarının reddine, ancak;
+1- TCK'nın 51/3. maddesinde yer alan, “cezası ertelenen hükümlü hakkında, bir yıldan az, üç yıldan fazla olmamak üzere, bir denetim süresi belirlenir. Bu sürenin alt sınırı, mahkûm olunan ceza süresinden az olamaz'” şeklindeki düzenleme karşısında, sanık ... hakkında hükmedilen denetim süresinin, ceza süresi olan 1 yıl 8 aydan az olamayacağının,
+2- Kendisini vekil ile temsil ettiren katılan kurum lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, katılan vekilinin, sanık ... müdafinin ve sanık ...’in temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükmün (5-f) nolu bendinde yer alan “1 yıl” ibaresi çıkarılarak yerine “1 yıl 8 ay” ibaresi ile yargılama giderlerinden önce gelmek üzere, “Kendisini vekil ile temsil ettiren katılan kurum lehine karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi uyarınca 1.980 TL vekalet ücretinin sanıklardan alınarak katılana verilmesine” cümlesinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA; 16/09/2020 tarihinde oybirliğiyle karar verildi.
