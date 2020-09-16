@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2020/2833 E. , 2020/4460 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davalı ... vekili ile davalı ... Sig.A.Ş.(Devredilmekle ... Sig.A.Ş.) vekili tarafından temyiz edilmesi üzerine temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı ... Hesabının tüm, davalı ... Sig. A.Ş. (Devredilmekle ... Sig. A.Ş.) vekilinin sair temyiz itirazlarının reddi gerekir.
+2-Dava, 19.11.2004 tarihli trafik kazası sonucu yaşamını yitiren sigortalının hak sahiplerine bağlanan ölüm aylığının ilk peşin değeri gelirler ve cenaze gideri nedeniyle uğranılan Kurum zararının davalılardan teselsül hükümleri gereğince rücuan tahsili istemine ilişkin olup, davanın yasal dayanağı 1479 sayılı Kanunun 63. maddesidir.
+Sigorta şirketleri, sigortaladığı aracın sürücüsü ile şayet tespit edilmişse araç malikinin kusurlarıyla ve poliçe limitleriyle sınırlı biçimde zarardan sorumlu tutulabilirler. Sigorta şirketlerinin 2918 sayılı Kanun kapsamında poliçeye dayalı akdi sorumluluğu nedeniyle poliçe limitini teşkil eden miktar, Kurumun rücu davasından önce sigortalı ya da hak sahiplerine ödediğinin geçerli belgelerle kanıtlanması durumunda; sigorta şirketlerinin mükerrer ödeme ile karşı karşıya bırakılmaması bakımından ödediği miktar kadar sorumlu tutulmaması ve yargılama giderleriyle vekalet ücretinden sorumluluğun da, poliçe limiti kapsamındaki ödeme yükümlülüğüyle orantılı olarak belirlenmesi gerekir.
+Davalı ... Sig. A.Ş. zorunlu mali mesuliyet sigorta poliçesi kapsamında, hak sahiplerine 99.022,54 TL’yi 30.09.2016 tarihinde ödediğini savunmuştur.
+Eldeki davada, poliçe limitinin, 40.000,00 TL olduğu, hak sahiplerine bağlanan ölüm aylıklarının ilk peşin sermaye değerli gelirinin 52.274,11 TL olduğu, davalı ... şirketinin, 99.022,54 TL’yi hak sahiplerine ödediği iddiasında bulunduğu anlaşılmakta olup, mahkemece; yukarıda açıklanan ilkeler gözetilmek suretiyle ödeme iddiası üzerinde durularak, ödeme yapılıp yapılmadığı, yapılmışsa tarih ve miktarı dayanağı belgeler, özellikle imzalı ve onaylı dekont örnekleri getirtilerek, yöntemince araştırıldıktan sonra, bahsi geçen ödemenin yapıldığının anlaşılması halinde bakiye Kurum alacağı olup olmadığı belirlenerek sonuca karar verilmesi gerekirken yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalı ... Sig.A.Ş.(Devredilmekle ... Sig.A.Ş.)vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 16.09.2020 gününde oybirliği ile karar verildi.
