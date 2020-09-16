@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2020/898 E. , 2020/2447 K.
+
+"İçtihat Metni"Davacı ... İnş. Taah. Yapı Malz. Nak. Hafr. San. ve Tic. Ltd. Şti. ile davalı Milli Savunma Bakanlığı ... İnş. Emlak Bölge Başkanlığı arasındaki davadan dolayı ... 2. Asliye Hukuk Hakimliğince verilen 21.05.2019 gün ve 2018/557 E.-2019/146 K. Sayılı bozmaya uyularak verilen hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davalı hazine vekilinin 03.09.2019 tarihini taşıyan dilekçesi üzerinde tebligat çıktığı tarih olarak 25.09.2019 tarihi yazılı olup, hakim havalesi bulunmadığı, hazinenin harca tabi olmaması sebebiyle harç makbuzuna göre de dilekçenin verildiği tarihin tespitinde tereddüt hasıl olduğundan;Mahkemece temyiz defteri ve uyap kayıtları araştırılarak, davalı Milli Savunma Bakanlığı'na vekâleten hazine vekilinin 03.09.2019 tarihli dilekçesinin hangi tarihte UYAP ya da temyiz defterine kaydının yapıldığı tespit edilip, buna ilişkin kayıtlar çıkartıldıktan sonra dosyanın Dairemize gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 16.09.2020 gününde oybirliğiyle karar verildi.
