@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2020/372 E. , 2020/619 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki “alacak” davasından dolayı, bozma kararı üzerine direnme yoluyla Gaziantep 3. Asliye Hukuk Mahkemesince verilen 18.11.2014 tarihli ve 2014/1040 E., 2014/1059 K. sayılı kararın değişik gerekçe ile bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 16.01.2020 tarihli ve 2017/3-1019 E., 2020/25 K. sayılı kararın karar düzeltme yoluyla incelenmesi davalı vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu kararında yer alan açıklamalara göre 6217 sayılı Kanun'un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanun’un 442/3. ve 4421 sayılı Kanun’un 4/b-1 maddeleri gereğince takdiren 450TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine; gerekli karar düzeltme harcı peşin alındığından başka harç alınmasına yer olmadığına, 16.09.2020 tarihinde oy birliği ile kesin olarak karar verildi.
