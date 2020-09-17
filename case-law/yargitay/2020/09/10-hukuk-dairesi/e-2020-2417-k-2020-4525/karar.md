@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2020/2417 E. , 2020/4525 K.
+
+"İçtihat Metni"Mahkemesi : Başkale Asliye Hukuk (İş) Mahkemesi
+
+Dava, 1479 sayılı Yasa kapsamında Bağ-Kur sigortalılığının tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalı Kurum vekili tarafından istinaf yoluna başvurulması üzerine, Van Bölge Adliye Mahkemesi 3. Hukuk Dairesince istinaf başvurusunun kabulü ile İlk Derece Mahkemesi Kararının kaldırılmasına ve davanın reddine karar verilmiştir.
+Van Bölge Adliye Mahkemesi 3. Hukuk Dairesince verilen kararın, davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, dosyanın kararı veren İlk Derece Mahkemesine gönderilmesine, 17/09/2020 gününde oybirliğiyle karar verildi.
