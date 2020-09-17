@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2018/3481 E. , 2020/2826 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : İskenderun Ağır Ceza Mahkemesi'nin 2007/343 esas, 2009/420 karar sayılı 08/10/2009 tarihli 16/10/2009 tarihinde kesinleşen kararı ile açıklanması geri bırakılan hükmün açıklanmasına 5237 sayılı TCK'nin 106/2-a-c, 62/1, 53/1. maddeleri gereğince 1 yıl 8 ay hapis cezası ve hak yoksunluğu
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Hükmün açıklanmasına neden olan İskenderun 1. Sulh Ceza Mahkemesinin 2012/854 esas, 2012/1199 karar sayılı 19/12/2012 tarihli 23/01/2013 tarihinde kesinleşen ilamı ile, sanık hakkında TCK'nin 191/1. maddesi gereğince kullanmak için uyuşturucu madde bulundurma suçundan hükmedilen 10 ay hapis cezasının ertelenmesine karar verilmiş olup, 28.06.2014 tarihinde yürürlüğe giren 6545 sayılı Kanun ile değişik TCK'nin 191. maddesinin 5. fıkrasında, "Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlal nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz" şeklinde düzenleme getirilmesi ayrıca aynı Kanunla 5320 sayılı Kanuna eklenen geçici 7/2. maddesi uyarınca koşulları oluştuğu takdirde "Davanın düşmesi" ve "Hükmün açıklanmasının geri bırakılması" seçeneklerine de yer verilmesi nedeniyle lehe olan bu düzenleme ve TCKnın 7/2. maddesi nazara alındığında, ihbara konu suça ilişkin belirtilen işlemlerin akibetinin mahkemesinden sorulup sonucuna göre açıklanması geri bırakılan hükmün açıklanıp açıklanmayacağının değerlendirilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ... savunmanının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme uygun olarak BOZULMASINA, 17/09/2020 tarihinde oy birliğiyle karar verildi.
