@@ -1,0 +1,14 @@
+4. Ceza Dairesi 2016/12003 E. , 2020/10452 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Yaralama, tehdit
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1-Sanık ... hakkında yaralama eyleminden kurulan kararda öngörülen cezanın nitelik ve niceliğine göre, verildiği tarih itibariyle hükmün temyiz edilemez olduğu anlaşıldığından, 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK’nın 317. maddeleri uyarınca sanık ...'nun tebliğnameye uygun olarak, TEMYİZ İSTEĞİNİN REDDİNE,
+2- Sanık ... hakkında tehdit ve yaralama, sanık ... hakkında kurulan mahkumiyet hükümlerine yönelik temyize gelince,
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+a-Katılan ...'nın soruşturmada, her iki sanığın kendisini "sen buradan çıkıp nereye gideceksin bu gece sana soracağız" şeklinde tehdit ettiğini, kovuşturmada ise sadece sanık ...'nun "dışarı çık görüşelim" diyerek tehdit ettiğini, tanık ...'ın ise soruşturmada her iki sanığın "sen buradan çıkıp nereye gideceksin bu gece sana soracağız" diyerek tehdit ettiklerini, kovuşturmada ise sanıkların tehdit etmediğini, itişme olduğunu, sanıkların sadece "sen buradan çıkıp nereye gideceksin" dediklerini belirtmesi karşısında, beyanlar arasında çelişkinin giderilmesi, giderilemediği takdirde yöntemince irdelenerek, hangi anlatımın hangi nedenle üstün tutulduğu kararda gösterilip ve sanıkların hangi sözlerle tehdit ettiği net olarak belirlendikten sonra sonucuna göre sanıkların hukuki durumunun belirlenmesi gerekirken, eksik inceleme ve yetersiz gerekçe ile hükümler kurulması,
+b-Tekerrüre esas alınan ilama konu TCK'nın 151/1. maddesine uyan mala zarar verme suçunun 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkrayla uzlaştırma hükümlerinin yeniden düzenlenmesi, üçüncü fıkrada yer alan "etkin pişmanlık hükümlerine yer verilen suçlar ile" ibaresinin madde metninden çıkarılması nedeniyle uzlaştırma kapsamına alınması karşısında, anılan ilam ile ilgili uyarlama yargılaması yapılıp yapılmadığı araştırılarak sonucuna göre sanık ... hakkında tekerrür hükümlerinin uygulanıp uygulanmayacağının yeniden değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanıklar ... ve ...'nun temyiz itirazları bu nedenle yerinde görülmüş olduğundan, HÜKÜMLERİN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 17/09/2020 tarihinde oybirliğiyle karar verildi.
