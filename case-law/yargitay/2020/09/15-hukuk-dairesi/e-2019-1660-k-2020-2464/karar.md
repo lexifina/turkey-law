@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2019/1660 E. , 2020/2464 K.
+
+"İçtihat Metni"Davacı ... İnş. San. Turz. İşl. A.Ş., temlik alan davacı ... ile davalı ...Ş. arasındaki davadan dolayı ... 8. Asliye Ticaret Mahkemesince verilen 14.11.2018 tarih ve 2014/447 E.-2018/831 K. sayılı hüküm davacı temlik alan vekili ile davalı vekilince temyiz edilmiş, davalı vekili tarafından duruşma istenmiş olmakla duruşma için tayin edilen günde davacı vekili Avukat ... ile davalı vekili Avukat ... geldi. Hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+- K A R A R -
+Dava dosyası temyiz incelemesinin yapılması için Dairemize 2 klasör halinde gönderilmiş olup, davalı ... vekilinin 14.02.2014 tarihli dilekçesine ek olarak sunduğu ve dilekçenin son sayfasında "Ekler" olarak gösterilen toplam 20 adet klasörün dosya ekleri arasında bulunmadığı anlaşıldığından incelenmesine gerek görülen 20 adet klasörün eklenerek birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 17.09.2020 gününde oybirliğiyle karar verildi.
