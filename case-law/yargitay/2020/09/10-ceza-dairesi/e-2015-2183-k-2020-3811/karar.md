@@ -1,0 +1,16 @@
+10. Ceza Dairesi 2015/2183 E. , 2020/3811 K.
+
+"İçtihat Metni"Mahkeme : MANAVGAT 2. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1-Mahkûmiyet (tüm sanıklar hakkında asıl karar ile)
+2-Eski hale getirme ve temyiz hakkının geri verilmesi talebinin reddi (sanık ... hakkında ek karar ile)
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+A) Sanık ... hakkındaki hükmün incelenmesi:
+Sanık ...'ın mahkûmiyet hükmüne yönelik temyiz istemiyle birlikte eski hale getirme talebinde bulunduğu anlaşılmakla, 5271 sayılı CMK'nın 42/1. maddesi uyarınca "Süresi içinde usul işlemi yapılsaydı, esasa hangi mahkeme hükmedecek idiyse, eski hâle getirme dilekçesi hakkında da o mahkeme karar verir." kuralı gereğince eski hale getirme talebi ile birlikte temyiz isteminde bulunulmuş olması halinde bu talebi inceleme merciinin Yargıtay'ın ilgili dairesi olması karşısında, mahkemenin temyiz talebinin reddine ilişkin verdiği 23/06/2020 tarihli ek kararının hukuki değerden yoksun bulunduğu kabul edilerek ve bu karar kaldırılmak suretiyle sanık ... hakkında kurulan hükme ilişkin yapılan incelemede;
+7201 sayılı Tebligat Kanunu'nun 10/2. maddesinde; “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” düzenlemesi ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntem benimsendiği dikkate alındığında; somut olayda sanığın yokluğunda verilen hükmün öncelikle bilinen en son adrese, MERNİS adresi olduğu belirtilmeksizin, 7201 sayılı Tebligat Kanunu'nun 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanun'un 21/2. maddesi uyarınca adres kayıt sistemindeki adresin bilinen en son adres olduğu kabul edilerek tebliğ edilmesi gerektiği halde; MERNİS adresine doğrudan Tebligat Kanunu'nun 21/2. maddesi gereğince 16/01/2015 tarihinde yapılan tebliğin usulsüz olduğu anlaşılmakla, sanık ...'ın temyizinin öğrenme üzerine ve süresinde olduğu kabul edilerek tebliğnamedeki temyiz isteğinin süre yönünden reddi yönündeki düşünceye iştirak edilmemiştir.
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+B) Sanıklar ... ve ... hakkındaki hükümlerin incelenmesi:
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından, sanıkların yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA,
+17/09/2020 tarihinde oy birliği ile karar verildi.
