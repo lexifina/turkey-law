@@ -1,0 +1,19 @@
+4. Ceza Dairesi 2016/10545 E. , 2020/10378 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Silahla tehdit, konut dokunulmazlığının ihlali, mala zarar verme, 6136 sayılı Yasaya aykırılık
+HÜKÜMLER : Mahkumiyet
+
+Bozma üzerine; yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+A-Sanığa yükletilen silahla tehdit eylemiyle ulaşılan çözümü haklı kılıcı zorunlu ögelerinin ve bu eylemin sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tipine uyduğu,
+Cezanın yasal bağlamda uygulandığı,
+Anayasa Mahkemesi’nin karar tarihinden sonra 24/11/2015 günlü Resmi Gazete’de yayımlanan 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı, TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin kararın ve TCK'nın 53/1-c maddesinde düzenlenen hak yoksunluğunun uygulanma süresi ve şeklinin Kanunda öngörülen biçimde infaz aşamasında gözetilebileceği,
+Anlaşıldığından, sanık ...'ın ileri sürdüğü nedenler yerinde görülmemiş olmakla, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKMÜN ONANMASINA,
+B-Sanık hakkında konut dokunulmazlığının ihlali, mala zarar verme ve 6136 sayılı Yasaya aykırılık suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz incelemesine gelince,
+1-Sanığın adli sicil kaydında üç adet hükmün açıklanmasının geri bırakılmasına dair kayıtlarının bulunması, CMK’nın 231/8. maddesine, 28.06.2014 tarihli ve 6545 sayılı Yasanın 72. maddesiyle “denetim süresi içinde, kişi hakkında kasıtlı bir suç nedeniyle bir daha hükmün açıklanmasının geri bırakılmasına karar verilemez.” cümlesi eklenmiş ise de, daha önce verilen hükmün açıklanmasının geri bırakılmasına dair kararların kesinleşme tarihi itibariyle engel oluşturmaması karşısında, yargılama sürecindeki davranışları olumlu bulunarak takdiri indirim uygulanan ve bir daha suç işlemeyeceği kanaatine varılarak hapis cezaları ertelenen sanığın, açıkça hükmün açıklanmasının geri bırakılmasını talep etmesi karşısında, "daha önceden sanık hakkında hükmün açıklanmasının geri bırakılması kararı verilmesi ve sanığın buna rağmen yeniden suç işlemesi'' şeklindeki yasal olmayan gerekçeyle, ertelemeden daha lehe olan hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2-Sanığa yükletilen konut dokunulmazlığının ihlali ve 6136 sayılı Yasaya aykırılık suçlarından temel cezaların alt sınırdan belirlenmesine karşın, erteleme nedeniyle TCK'nın 51/3. maddesi gereğince, denetim süresinin gerekçe gösterilmeksizin alt sınırdan uzaklaşılarak konut dokunulmazlığının ihlali suçundan 1yıl 6 ay, 6136 sayılı Yasaya aykırılık suçundan ise 2 yıl olarak uygulanması,
+3-Anayasa Mahkemesi’nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete’de yayımlanan 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı ile TCK’nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının uygulanması zorunluluğu,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, HÜKÜMLERİN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 17/09/2020 tarihinde oybirliğiyle karar verildi.
