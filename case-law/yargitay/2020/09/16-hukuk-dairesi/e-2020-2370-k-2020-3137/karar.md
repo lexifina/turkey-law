@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2020/2370 E. , 2020/3137 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 03.03.2020 tarih, 2016/9634 Esas, 2020/883 Karar sayılı geri çevirme ilamı ile, dava konusu 101 ada 52 parsel sayılı taşınmaza komşu 101 ada 5, 6 ve 53 parsel sayılı taşınmazlar ile dava konusu 140 ada 12 parsel sayılı taşınmaza komşu 140 ada 10, 11, 13, 14 ve 15 parsel sayılı taşınmazların hükmen tesciline esas mahkeme ilamlarının kesinleşme şerhli onaylı örneklerinin getirtilerek dosya içerisine konulması istendiği halde, sadece 101 ada 6 parsel sayılı taşınmaza ilişkin mahkeme ilamının dosya içerisine konulduğu, diğer komşu taşınmazlara ilişkin ilamların temin edilmediği, başka bir ifade ile geri çevirme kararının gereğinin yerine getirilmediği ve yerine getirilmeyiş nedeninin de açıklanmadığı anlaşılmakla;
+Dava konusu 101 ada 52 parsel sayılı taşınmaza komşu 101 ada 5 ve 53 parsel sayılı taşınmazlar ile dava konusu 140 ada 12 parsel sayılı taşınmaza komşu 140 ada 10, 11, 13, 14 ve 15 parsel sayılı taşınmazların hükmen tesciline esas mahkeme ilamlarının kesinleşme şerhli onaylı örneklerinin getirtilerek dosya içerisine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 17.09.2020 gününde oybirliğiyle karar verildi.
