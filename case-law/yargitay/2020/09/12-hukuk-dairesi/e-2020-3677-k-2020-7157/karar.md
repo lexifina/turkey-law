@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2020/3677 E. , 2020/7157 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki dava sonucu Bölge Adliye Mahkemesi’nin esastan ret kararına esas İlk Derece Mahkemesi’nce verilen hükmün Dairemizce bozulması üzerine, verilen direnme kararına ilişkin mahkeme dosyası 02.12.2016 tarihinde yürürlüğe giren 6763 sayılı Kanun’un 45. maddesi ile 6100 sayılı HMK'na eklenen geçici 4/1. maddesi uyarınca Dairemize gönderilmiş olmakla, dosyadaki belgeler okundu, gereği görüşülüp, düşünüldü:
+02.12.2016 tarihinde yayımlanarak yürürlüğe giren 6763 sayılı Kanun’un 43. maddesi ile değişik 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 373. maddesinin 5. fıkrası “İlk derece mahkemesi veya bölge adliye mahkemesi kararında direnirse, bu kararın temyiz edilmesi durumunda inceleme, kararına direnilen dairece yapılır. Direnme kararı öncelikle incelenir. Daire, direnme kararını yerinde görürse kararını düzeltir; görmezse dosyayı Yargıtay Hukuk Genel Kurulu’na gönderir” hükmünü içermektedir.
+Dairemizce verilen 19.6.2019 gün ve 2018/3253 E. - 2019/10660 K. sayılı bozma kararı usul ve yasaya uygun bulunmuş olup İlk Derece Mahkemesi’nce verilen direnme kararının yerinde olmadığı anlaşıldığından, temyiz incelemesi yapılmak üzere dosyanın 6763 sayılı Kanun’un 43. maddesi ile değişik 6100 sayılı HMK'nun 373. maddesinin 5. fıkrası uyarınca yetkili ve görevli Yargıtay Hukuk Genel Kurulu'na gönderilmesine, 17/09/2020 tarihinde oybirliği ile karar verildi.
