@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/15951 E. , 2020/3089 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ..., ... İlçesi ... Köyü çalışma alanında bulunan ve kadastro sırasında tespit harici bırakılan taşınmazın bir bölümü hakkında, irsen intikal ve kazandırıcı zamanaşımı zilyetliği iddiasına dayanarak, adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili ve davalı ... vekili tarafından temyiz edilmiştir.
+1- Gerekçeli kararın, hükmü temyiz eden davacı vekili Av. ...’a 03.02.2016 tarihinde tebliğ edildiği ve davacı vekilinin 14.03.2016 tarihli dilekçesi ile temyiz talebinde bulunduğu, bu haliyle gerekçeli kararın tebliğ edildiği tarih ile temyiz tarihi arasında 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesi uyarınca yürürlükte bulunan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 432/1. maddesinde öngörülen 15 günlük yasal temyiz süresinin geçtiği anlaşılmakla; Yargıtay İçtihatları Birleştirme Büyük Genel Kurulu'nun 01.06.1990 tarih ve l989/3-l990/4 Esas, Karar sayılı kararı ve 6100 sayılı HMK'nın Geçici 3. maddesi uyarınca yürürlükte bulunan 1086 sayılı HUMK'nın 432/4. maddesi gereğince davacı ... vekilinin temyiz isteminin süre yönünden REDDİNE,
+2- Davalı ... vekilinin hükme yönelik temyiz itirazlarının incelenmesinde; dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere,
+17.09.2020 gününde oybirliğiyle karar verildi.
