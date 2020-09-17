@@ -1,0 +1,16 @@
+16. Ceza Dairesi 2020/1028 E. , 2020/4231 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Adana 11. Ağır Ceza Mahkemesinin 25.06.2019 tarih ve 2019/97 – 2019/232 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : Sanık ... yönünden TCK'nın 314/2, 3713 sayılı Kanunun 5/1 maddesi, TCK’nın 53, 58/9, 63. maddeleri uyarınca mahkûmiyet, sanık ... yönünden silahlı terör örgütüne üye olma suçundan CMK'nın 223/2-e maddesi uyarınca verilen beraat kararına ilişkin istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+... vekilinin temyiz dilekçesi içeriğine göre, sanık ... hakkında silahlı terör örgütüne üye olma suçundan kurulan hüküm nedeniyle vekalet ücreti yönünden ve sanık ... hakkında da ceza verilmesi gerektiğine yönelik temyiz istemi üzerine yapılan inceleme neticesinde;
+Silahlı terör örgütüne üye olma suçunun niteliğine göre doğrudan zarar görmeyen Maliye Hazinesinin hükümleri temyiz etme hak ve yetkisinin bulunmaması nedeniyle müdahil vekilinin temyiz istemlerinin CMK'nın 298. maddesi gereğince REDDİNE,
+Sanık ... ve müdafiinin ceza miktarı itibariyle yasal şartları taşımayan duruşmalı inceleme taleplerinin CMK'nın 299. maddesi uyarınca REDDİNE,
+Sanık ... ve müdafii ile Cumhuriyet savcısının temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre sanık ...’ın Asya Katılım Bankası AŞ'de rutin hesabının bulunmasının örgütsel faaliyet olarak kabul edilemeyeceği belirlenerek yapılan incelemede;
+2002 yılından beri Asya Katılım Bankası AŞ'de hesabı bulunan sanık ...’ın savunması nazara alınarak mahkemenin takdir ve değerlendirmesinde bir isabetsizlik görülmemekle tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı; sanık ... ile ilgili olarak silahlı terör örgütüne üye olma suçunu işlediğinin sabit olmaması gerekçe gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosya kapsamına göre verilen hükümde bir isabetsizlik görülmemiş olduğu anlaşılmakla; sanık ve müdafii ile Adana Bölge Adliye Mahkemesi Cumhuriyet savcısının temyiz dilekçelerinde ileri sürdüğü nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle beraat ve mahkumiyet hükümlerinin ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Adana 11. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Adana Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.09.2020 tarihinde oybirliğiyle karar verildi.
