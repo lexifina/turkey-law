@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2019/4258 E. , 2020/4647 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Mahkumiyet
+
+2008 takvim yılında sahte fatura düzenlediği iddia edilen ... Nakliyat ... Ltd. Şti., Supet Akaryakıt ... Ltd. Şti. ve ... Gıda ... Ltd. Şti. hakkında 2008 takvim yılına ilişkin düzenlenen vergi tekniği raporlarının dosya arasında bulunması, sanık tarafından fatura bedellerinin ödendiğine dair ticari teamüle uygun tevsik edici herhangi bir belgenin ibraz edilmemesi karşısında, 5271 sayılı CMK’nin 217. maddesi uyarınca duruşmadan edindiği kanaate göre delilleri değerlendirip, sahte fatura kullanma suçundan mahkumiyet kararı veren Mahkemenin takdir ve kabulünde bir isabetsizlik görülmediğinden, tebliğnamedeki bozma düşüncesine iştirak edilmemiş; gerekçeli karar başlığında “2008” şeklinde yanlış yazılan suç tarihinin Mahkemece “26.04.2009” olarak düzetilmesi, 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışılarak değerlendirildiği, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı, incelenen dosyaya göre kurulan hükümde bir isabetsizlik bulunmadığı anlaşılmış, sanık müdafiinin temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA, 17.09.2020 tarihinde oy birliğiyle karar verildi.
