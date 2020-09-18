@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2018/3626 E. , 2020/3172 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, ... İlçesi ... Köyü çalışma alanında bulunan çekişmeli 126 ada 1, 24, 25, 28, 29, 30, 31, 32, 33, 34, 35, 127 ada 15, 16, 18, 142 ada 14 ve 15 parsel sayılı muhtelif yüzölçümlü taşınmazlar, tapu kaydı, taksim, harici satış ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar adına tespit edilmiştir. Davacı ... ve müşterekleri, tapu kaydına dayanarak, kadastro tespitlerinin iptali ile hisseleri oranında davacılar adına tescili istemiyle dava açmışlardır. Yargılama sırasında müdahil ... miras yoluyla gelen hakka dayanarak davaya katılmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazların tespit gibi tescillerine karar verilmiş; hüküm, davacılar ve katılan ... mirasçıları vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden ayrı ayrı alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 18.09.2020 gününde oybirliği ile karar verildi.
