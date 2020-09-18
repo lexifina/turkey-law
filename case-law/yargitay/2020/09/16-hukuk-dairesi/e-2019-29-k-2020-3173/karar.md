@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2019/29 E. , 2020/3173 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dava konusu 630, 640, 101 ada 31, 152, 103 ada 159, 105 ada 26, 41, 107 ada 29, 81, 112 ada 99, 100, 160, 214, 239, 114 ada 49, 154, 117 ada 12, 22, 118 ada 16, 124 ada 38, 40, 127 ada 69, 128 ada 30, 251, 253, 130 ada 12, 132 ada 23, 134 ada 28, 135 ada 19, 27, 30, 138 ada 43, 147 ada 20, 153 ada 169, 233, 154 ada 73, 159 ada 8, 160 ada 21 ve 162 ada 36 parsel sayılı taşınmazlar ile bir kısım taşınmazların kök parseli olan 128 ada 103, 132 ada 4 ve 153 ada 126 parsel sayılı taşınmazların tapu kayıtlarının tesisinden itibaren tüm intikallerini gösterir kütük sayfası suretlerinin getirtilerek dosya içine konulması, geri çevirme kararı gereğinin bir daha geri çevirmeye meydan vermeyecek şekilde titizlikle yerine getirilerek, eksikliğin ikmal edildiğinin yetkili hakim tarafından denetlenmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 18.09.2020 gününde oybirliğiyle karar verildi.
