@@ -1,0 +1,43 @@
+DANIŞTAY İDARİ DAVA DAİRELERİ KURULU 2020/1828 E. , 2020/1524 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+İDARİ DAVA DAİRELERİ KURULU
+Esas No : 2020/1828
+Karar No : 2020/1524
+
+KARAR DÜZELTME
+İSTEMİNDE BULUNAN
+(DAVALI YANINDA MÜDAHİL) : … İnşaat Yatırım Dış Ticaret A.Ş
+VEKİLİ : Av. …
+
+DAVALI : … Belediye Başkanlığı
+VEKİLİ : Av….
+
+KARŞI TARAF (DAVACI) : …
+VEKİLİ : Av. …
+
+İSTEMİN ÖZETİ : Danıştay İdari Dava Daireleri Kurulunca verilen, ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı ısrar kararının bozulmasına dair … tarih ve E:…, K:… sayılı karara karşı, davalı yanında müdahil tarafından karar düzeltme isteminde bulunulmaktadır.
+
+DANIŞTAY TETKİK HAKİMİ : …
+DÜŞÜNCESİ : İstemin incelenmeksizin reddi gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay İdari Dava Daireleri Kurulunca, Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra, gereği görüşüldü:
+Demokratik ve hukuk devleti ilkesini benimsemiş olan toplumlarda, herkesin davacı ve davalı sıfatıyla hak ve iddialarını mahkemeye taşıma imkanı mevcuttur. Bununla birlikte, davalarda taraf sıfatını haiz olmayan ama bu davaların sonucunda menfaati etkilenen kişilerin de bu yargılama sürecinden haberdar edilmesi, mahkeme önünde iddia ve savunmalarını dile getirme imkanına sahip olması gerekmekte olup, bu gereklilik, adil yargılanma hakkının bir parçasıdır.
+Hukuk sisteminde, bu amaçla "feri müdahillik" sistemi getirilmiş olup; 6100 sayılı Hukuk Muhakemeleri Kanunu'nda, üçüncü kişinin, davayı kazanmasında hukuki yararı bulunan taraf yanında ve ona yardımcı olmak amacıyla tahkikat sona erinceye kadar "feri müdahil" sıfatıyla davada yer alabileceği hüküm altına alınmıştır.
+İdari yargılama sisteminde görülmekte olan davalar yönünden de, adil yargılama hakkının güvence altına alınabilmesi için, feri müdahillik mekanizmasının sadece şeklen değil, etkili bir şekilde uygulanması gerekmektedir.
+Üçüncü kişilerin davaya katılması hususunda, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 31. maddesi, 6100 sayılı Hukuk Muhakemeleri Kanunu'na gönderme yapmakta olup, 6100 sayılı Kanun'un 66. maddesinde, üçüncü kişilerin, davayı kazanmasında hukuki yararı bulunan taraf yanında ve ona yardımcı olmak amacıyla müdahil olarak davada yer alabilecekleri; 68. maddesinde, müdahale talebinin kabulü hâlinde müdahilin, yanında katıldığı tarafın yararına olan iddia veya savunma vasıtalarını ileri sürebileceği, onun işlem ve açıklamalarına aykırı olmayan her türlü usul işlemlerini yapabileceği; 69. maddesinde, müdahilin de yer aldığı asıl davada hükmün taraflar hakkında verileceği kurallarına yer verilmiştir.
+Öte yandan, davanın doğrudan tarafı olmayan feri müdahilin asıl tarafa sağlanan tüm imkân ve haklara sahip olduğu, adil yargılanma hakkının buna imkan tanıdığı da söylenemez. Dolayısıyla, asilin yargılamayı devam ettirmeme yönündeki iradesine rağmen feri müdahilin davayı sürdürebilmesine hukuken imkan bulunmamaktadır. Bu itibarla, davanın taraflarından olmayan, dava sonucunda hakkında hüküm kurulmayan ve ancak yanında katıldığı tarafa yardımcı olabilen müdahilin, yanında davaya katıldığı tarafın kanun yollarına başvurmaması durumunda, tek başına kanun yollarına başvurması da hukuken kabul edilemez niteliktedir.
+Nitekim, Anayasa Mahkemesinin 19/07/2018 tarih ve B. No: 2015/2909 sayılı "… İnşaat ve Eğitim Hizmetleri A.Ş" kararında; "... 52. Hukuk sisteminde bireye doğrudan taraf olmadığı ancak hak ve menfaatlerini etkileyen bir davada iddia ve savunmalarını öne sürebilmesine imkân sağlayacak nitelikte bir mekanizmanın bulunması ve bu mekanizmanın etkin bir şekilde işlemesi adil yargılanma hakkının güvencelerinden biri olarak kabul edilmelidir. Nitekim Türk hukuk sisteminde de bu amaçla ferî müdahillik sistemi getirilmiş, üçüncü kişinin davayı kazanmasında hukuki yararı bulunan taraf yanında ve ona yardımcı olmak amacıyla tahkikat sona erinceye kadar ferî müdahil olarak davada yer alabileceği kurala bağlanmıştır. İdarenin işlem ve eylemlerinin hukuka uygunluk denetiminin yapıldığı idari yargıda görülmekte olan davalar yönünden de uyuşmazlık konusu üzerinde hak iddia eden ya da davanın taraflarından birinin davayı kazanmasında hukuki yararı bulunan üçüncü kişilerin davaya sadece şeklen değil etkili bir şekilde katılımının sağlanması, adil yargılanma hakkının güvencelerinin sağlanabilmesi için önemli bir müessesedir.
+53.Bununla birlikte adil yargılanma hakkının davanın doğrudan tarafı olmayan ferî müdahile asıl tarafa sağlanan tüm imkân ve hakların mutlak ve koşulsuz olarak tanınmasını zorunlu kılacak nitelikte bir güvenceyi bünyesinde barındırdığı söylenemez. Bu bağlamda adil yargılanma hakkının ferî müdahilin yanında davaya katıldığı tarafın iradesiyle uyuşmayan usul işlemlerini yapabilmesini garanti altına almadığı ifade edilmelidir. Dolayısıyla asilin yargılamayı devam ettirmeme yönündeki iradesine rağmen ferî müdahilin davayı sürdürebilmesine imkân tanınması biçiminde adil yargılanma hakkından doğan anayasal bir zorunluluğun bulunmadığı vurgulanmalıdır.
+.....
+63.Yukarıda ifade edildiği gibi adil yargılanma hakkı müdahilin yanında davaya katıldığı tarafın yargılamayı sürdürmeme yolundaki iradesine rağmen yargılamaya devam edebilmesini güvence altına almamaktadır (bkz. § 53). Dolayısıyla müdahile, asıl tarafın iradesinden bağımsız olarak hükmü temyiz edebilme hakkı tanınması biçiminde bir anayasal zorunluluk bulunmamaktadır. Bu açıdan somut olayda, ilk derece mahkemesinde görülen davanın asıl tarafının (idarenin) aleyhine kurulan hükmü temyiz etmeyerek yargılamaya devam edilmesi yolunda bir iradesinin bulunmadığı gözetildiğinde ferî müdahil olan başvurucunun tek başına yaptığı temyiz isteminin incelenmeksizin reddedilmesinin mahkemeye erişim hakkına ilişkin anayasal güvencelere müdahale teşkil eden bir yönü bulunmamaktadır." gerekçesine yer verilerek, feri müdahilin yargılama sistemindeki önemine değinilmiş fakat adil yargılanma hakkının, davanın doğrudan tarafı olmayan feri müdahile asıl tarafa sağlanan tüm imkan ve hakların mutlak ve koşulsuz olarak tanınmasını zorunlu kılacak nitelikte olmadığı da vurgulanarak, "feri müdahilin temyiz isteminin incelenmeksizin reddine" dair kararın Anayasa'nın 36. maddesinde hüküm altına alınan adil yargılanma hakkını ihlal etmediği sonucuna varılmıştır.
+Dosyanın incelenmesinden; ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı ısrar kararının bozulmasına dair Danıştay İdari Dava Daireleri Kurulunun 03/10/2019 tarih ve E:2016/3541, K:2019/4023 sayılı kararına karşı, davalı yanında müdahil … İnşaat Yatırım ve Dış Ticaret A.Ş tarafından tek başına karar düzeltme yoluna başvurulduğu anlaşılmaktadır.
+Bu durumda; müdahilin yanında davaya katıldığı tarafın karar düzeltme isteminde bulunmamış olması nedeniyle, davalı yanında müdahil olan … İnşaat Yatırım ve Dış Ticaret A.Ş'nin karar düzeltme isteminin incelenmesine hukuken olanak bulunmamaktadır.
+Açıklanan nedenle, müdahil … İnşaat Yatırım ve Dış Ticaret A.Ş'nin kararın düzeltilmesi isteminin İNCELENMEKSİZİN REDDİNE, 21/09/2020 tarihinde oyçokluğu ile karar verildi.
+
+KARŞI OY
+X- Davaya müdahale, görülmekte olan davada, hakkı davanın sonucuna bağlı olan kişinin kendi hukuki yararını korumak için, davanın tarafı olmadan, davayı kazanmasında yararı bulunan tarafın yanında ve ona yardımcı olarak davaya müdahalesine imkan veren bir hukuki kurumdur. Dolayısıyla, kişisel menfaati davanın sonucundan etkilenecek olması nedeniyle davaya müdahalesi kabul edilen kişinin, yanında yer aldığı taraf karar düzeltme isteminde bulunmasa bile, yanında yer aldığı tarafın aleyhine sonuç doğurmayacak şekilde, dava sonunda verilen kararın tek başına düzeltilmesini isteyebileceğinin kabul edilmesi gerekmektedir. Aksi durum, Anayasa'nın "Hak Arama Hürriyeti" başlıklı 36. maddesine ve Avrupa İnsan Hakları Sözleşmesi'nin (AİHS) "Adil Yargılanma" başlıklı 6. maddesine aykırı olacağı gibi, idari yargılama usul hukuku yönünden, davaya müdahalenin etkin işletilerek hukuka uygunluğun incelenmesi ve tesis edilmesi amacı ile bağdaşmıyor olacaktır.
+Nitekim, Avrupa İnsan Hakları Mahkemesi, Menemen Minibüsçüler Odası/Türkiye kararında, yargıya erişim hakkı veya diğer bir deyimle hukuk davası açma hakkının, AİHS'nin 6. maddesinin "yargılanma hakkı" ile ilgili birinci fıkrasının yalnızca bir yönünü oluşturduğuna, erişim hakkının etkin olabilmesi için, haklarına müdahale edilen bir kimsenin açık ve kesin bir şekilde bu işleme itiraz edebilmesi ve bu itirazının mahkemece tartışılabilmesi ve incelenmesi gerektiğine, İdari Yargılama Usulü Kanunu'nun 31. maddesinin mahkemeye erişim hakkını doğrudan etkilediğine işaret etmiştir.
+Bu nedenle, müdahilin karar düzeltme isteminin esasının incelenmesi gerektiği oyuyla, isteminin incelenmeksizin reddi yolundaki karara katılmıyoruz.
