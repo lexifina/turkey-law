@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/13927 E. , 2020/3221 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, ... İlçesi ... Mahallesi çalışma alanında bulunan temyize konu 383 ada 1 parsel sayılı ve 4.180,87 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar ... ve ... adına eşit paylarla tespit edilmiştir. Davacı ..., miras yoluyla gelen hakka ve tapu kaydına dayanarak dava açmıştır. Mahkemece, usule ilişkin bozma ilamına uyularak yapılan yargılama sonunda, çekişmeli 383 ada 1 parsel sayılı taşınmaza yönelik davanın kabulü ile 383 ada 1 parsele ilişkin 17.12.2007 tarihli kadastro komisyon kararının iptaline ve kadastro tutanağındaki vasıf ve yüzölçümü aynı kalarak 3686400 hisse kabul edilerek, Mehmet oğlu İdris Tan mirasçıları adına tapuya tesciline karar verilmiş; hüküm, davalı ... ve ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 21.09.2020 gününde oybirliği ile karar verildi.
