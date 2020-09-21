@@ -1,0 +1,23 @@
+14. Hukuk Dairesi 2020/2408 E. , 2020/5213 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 20.12.2014 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 21.04.2016 günlü hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, ortaklığın giderilmesi istemine ilişkindir.
+Davacı vekili, ... Mah. 890 parsel sayılı taşınmaz üzerindeki ortaklığın satış suretiyle giderilmesini istemiştir.
+Davalılar, davaya cevap vermemişlerdir.
+Mahkemece, davanın kabulü ile; ... Mah. 890 parsel sayılı taşınmaz üzerindeki ortaklığın satış suretiyle giderilmesine karar verilmiştir.
+Hükmü, davalı ... temyiz etmiştir.
+Paydaşlığın (ortaklığın) satış yoluyla giderilmesi halinde dava konusu taşınmaz üzerinde bina, ağaç v.s. gibi bütünleyici parçalar (muhdesat) varsa bunların arzla birlikte satılması gerekir. Ancak muhdesatın bir kısım paydaşlara (ortaklara) ait olduğu konusunda tapuda şerh varsa veya bu hususta bütün paydaşlar ittifak ediyorlarsa ve muhdesat arzın değerinde bir artış meydana getiriyorsa bu artışın belirlenmesi için dava tarihi itibariyle arzın ve muhdesatın değerleri ayrı ayrı tespit edilir. Belirlenen bu değerler toplanarak taşınmazın tüm değeri bulunur. Bulunan bu değerin ne kadarının arza ne kadarının muhdesata isabet ettiği yüzdelik (%...) oran kurulmak suretiyle belirlenir. Satış sonunda elde edilecek bedelin bölüştürülmesi de bu oranlar esas alınarak yapılır. Muhdesata isabet eden kısım muhdesat sahibi paydaşa, geri kalan bedel ise payları oranında paydaşlara (ortaklara) dağıtılır.
+Bütünleyici parçanın (muhdesat) arzın paydaşlarına (ortaklarına) değil de üçüncü şahsa ait olduğunun anlaşılması halinde bu kimseyi muhdesat sahibi olarak davaya dahil etmek ve ona satış bedelinden pay vermek mümkün değildir.
+6100 sayılı HMK’nun 90.maddesi gereğince; süreler, kanunda belirtilir veya hâkim tarafından tespit edilir. Kanunda belirtilen istisnai durumlar dışında, hâkim kanundaki süreleri artıramaz veya eksiltemez. Hâkim, kendisinin tespit ettiği süreleri, haklı sebeplerle artırabilir veya eksiltebilir; gerekli gördüğü takdirde, bu konudaki kararından önce tarafları da dinler.
+Aynı yasanın 94.maddesi gereğince; kanunun belirlediği süreler kesindir. Hâkim, tayin ettiği sürenin kesin olduğuna karar verebilir. Aksi hâlde, belirlenen süreyi geçirmiş olan taraf yeniden süre isteyebilir. Bu şekilde verilecek ikinci süre kesindir ve yeniden süre verilemez. Kesin süre içinde yapılması gereken işlemi, süresinde yapmayan tarafın, o işlemi yapma hakkı ortadan kalkar.
+Kanun ya da hakim tarafından tayin edilmiş olan kesin süre içerisinde yerine getirilmeyen bir işlemin bu süre geçtikten sonra yerine getirilmesine yasal olanak bulunmamaktadır. Kesin süre içerisinde yerine getirilmeyen işlem bazen davanın kaybedilmesi sonuçlarını da doğurmaktadır. Davaların uzamasını veya uzatılmak istenmesini engellemek üzere konan kesin süre kuralı, kanunun amacına uygun olarak kullanılmalı, davanın reddi için bir araç sayılmamalıdır.
+Bu nedenle de hakim tarafından kesin süre verilirken;
+1-Kesin süreye konu işlemin gerekli ve tarafların yerine getirebileceği bir işlem olması,
+2-Verilen sürenin işlemin yapılması için yeterli ve makul bir süre olması, duruşma gününe kadar kesin süre nedeniyle yapılacak işlem sonrası başka bir işleme gerek yok ise bu sürenin takip eden duruşma gününe kadar verilmesi,
+3-Yapılması gereken iş veya işlemler birer birer, varsa masraflarının da miktarıyla birlikte açıkça gösterilmesi,
+4-Sürenin kesin olduğu ve sonuçlarının tarafa açıklanması zorunludur.
+Somut olaya gelince; mahkemece 26.11.2015 tarihli 3 nolu celsede "Davalı ...'a muhdesatın aidiyeti iddiasıyla ilgili olarak diğer tüm paydaşların rızalarını sağlamak, olmadığı takdirde bu konuda Asliye Hukuk Mahkemesinde dava açmak üzere gelecek celseye kadar süre verilmesine" şeklinde ara karar tesis edilmiş ise de; verilen sürenin kesin süre olup olmadığı belirtilmeden, sonuçları hatırlatılmadan verilmiş olmasına göre davalı ...'in bu süre içerisinde hiçbir işlem yapmadığı gerekçesiyle muhdesat iddiasına ilişkin talebi nazara alınmadan hüküm kurulması doğru görülmemiş, kararın bu nedenle bozulmasına karar verilmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davalı ...'ın temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın yatırana iadesine, 21.09.2020 tarihinde oy birliği ile karar verildi.
