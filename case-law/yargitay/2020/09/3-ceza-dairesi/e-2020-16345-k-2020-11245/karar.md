@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2020/16345 E. , 2020/11245 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Kasten yaralama, kasten öldürmeye teşebbüs
+HÜKÜMLER : 1)Sanıklar...ve ... hakkında M...’ı kasten yaralama suçundan mahkumiyet, sanık ... hakkında ...’i kasten yaralama suçundan mahkumiyet, sanık ... hakkında...ve Zeki’ye yönelik basit kasten yaralama suçundan mahkumiyet, sanık ... hakkında M...’a yönelik öldürmeye teşebbüs suçundan beraat hükümlerine dair... 12.Ağır Ceza Mahkemesinin 21/03/2017 gün ve 2014/150 Esas, 2017/69 Karar sayılı kararı
+2)İstinaf başvurularının esastan reddine dair; ...ölge Adliye Mahkemesi 1. Ceza Dairesinin 20/09/2017 tarih ve 2017/704 Esas, 2017/713 Karar sayılı kararı ...ölge Adliye Mahkemesi 1. Ceza Dairesinin 20.09.2017 gün ve 2017/704 Esas, 2017/713 Karar sayılı kararının katılan sanık ... müdafi ile sanık ... tarafından CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+Sanıklar...ve ... hakkında M...’a yönelik kasten yaralama, M... hakkında ...’e yönelik kasten yaralama eylemlerinden kurulan hükümlerin 5271 sayılı CMK’nin 286/2-a, sanık ... hakkında Muhmmed Yasin ve Zeki’ye yönelik basit yaralama eylemlerinden kurulan hükümlerin 5271 sayılı CMK’nin 286/2-d maddesi gereğince kesin olduğu, temyizen incelenebilecek tek hükmün sanık ... hakkında ...’na yönelik kasten öldürmeye teşebbüs suçundan verilen beraat hükmü olduğu belirlenerek yapılan incelemede;
+Dava konusu kasten öldürme (TCK'nin 81. maddesi) eylemi için mahkeme kararındaki yasal nitelendirmeye ve uygulanan yasa maddelerine göre; hükme yönelik temyiz sebeplerinin incelenmesi, 28.06.2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 31. maddesi ile değişik 2797 sayılı Yargıtay Kanunu'nun 14. maddesi ve Yargıtay Büyük Genel Kurulunun 28.01.2020 tarih ve 31022 sayılı Resmi Gazete'de yayımlanarak 01.02.2020 tarihinde yürürlüğe giren 23.01.2020 tarih ve 2020/1 sayılı kararı uyarınca Yüksek Yargıtay 1. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE ve dosyanın ilgili Daireye GÖNDERİLMESİNE, 21.09.2020 gününde oy birliğiyle karar verildi.
