@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/37866 E. , 2020/8559 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : CMK 223/2-e maddesi gereğince beraat (ayrı ayrı)
+
+Dolandırıcılık ve özel belgede sahtecilik suçlarından sanığın beraatine ilişkin hükümler katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Gerekçeli karar başlığında suç adının “Dolandırıcılık, 5809 sayılı Yasaya muhalefet” şeklinde yazılması yerine “Özel belgede sahtecilik, dolandırıcılık“ olarak yazılması mahallinde düzeltilmesi mümkün hata olarak görülmüştür.
+Sanığın, .... İletişim isimli iş yerinin yetkilisi olduğu, katılanın .... numaralı hattın bilgisi dışında açıldığını ve Turkcellden kendisine borcu olduğuna ilişkin mesaj geldiği beyan ederek şikayetçi olduğu, bunun üzerine sanık tarafından düzenlenen 10.09.2011 tarihli Turkcell Abone Sözleşmesi aslı üzerinde yapılan incelemede sözleşmedeki katılan adına atılı imzanın katılan ve sanığın eli ürünü olmadığının tespit edildiği, ancak sahte özel belgenin sanık tarafından kullanıldığı, hattın faturalı olduğu ve 07.10.2011-06.06.2012 tarihleri arasındaki kullanım bedeli olan 384,50 TL’nin ödenmediği, bu şekilde sanığın sahte olarak düzenlenen özel belgeyi kullanıp bu belge ile açılan hattın kullanımını sağlayarak görüşme bedellerini ödemeyip yarar sağladığı ve böylece atılı suçları işlediğinin iddia edildiği olayda, sanık savunması, müşteki, katılan ve tanık beyanları, abonelik sözleşmesi, ekspertiz raporu ile tüm dosya kapsamına göre; sanığın, üzerine atılı suçları işlediğine dair mahkumiyetine yeterli, her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, sanığın mahkumiyetine yeterli, her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılanın, müsnet suçların sübut bulduğuna, delillerin takdirinde hata edildiğine, eksik araştırma ve inceleme ile hüküm kurulduğuna yönelik temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 21/09/2020 tarihinde oybirliğiyle karar verildi.
