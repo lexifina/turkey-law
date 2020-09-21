@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2020/3382 E. , 2020/7275 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+
+Yerel Mahkemece bozma üzerine verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Sanıkların üzerine atılı 2004 sayılı İİK’nın 331. maddesine aykırılık suçunun soruşturma ve kovuşturmasının şikayet şartına bağlı olduğu, İİK’nın Onaltıncı Bab’ında düzenlenen bir kısım suçlar bakımından şikayet hakkının doğması için bu suçların niteliği gereği icra takibinin kesinleşmesi gerektiği, icra takibi kesinleşmeden yapılacak olan şikayetin henüz doğmamış bir hakkın kullanımı niteliğinde olacağı ve usulüne uygun bir şikayet konumuna getirmeyeceği,
+Somut uyuşmazlıkta, ... 1. İcra Müdürlüğü'nün 28.03.2016 tarihli ve 16.07.2020 tarihli yazısına göre 2008/17511 Esas sayılı dosya içerisinde ödeme emri parçasının bulunmadığı bildirildiğinden, şikayete dayanak olan icra takip dosyasında ödeme emri borçluya tebliğ edilip henüz takip kesinleşmeden şikayette bulunulduğu ve buna göre kovuşturma şartının gerçekleşmeyeceğinin anlaşılması karşısında, sanıklar hakkında açılan davanın CMK’nın 223/8. maddesi gereğince “düşmesine” karar verilmesi gerekirken yazılı şekilde hüküm kurulması,
+Kanuna aykırı ve müşteki Mega Varlık Yönetim A.Ş. vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKMÜNLERİN 5320 sayılı Kanun'un 8/1. maddesi uyarınca 1412 sayılı CMUK’nun 321. maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, aynı kanunun 322.maddesi uyarınca, sanık hakkındaki kamu davasının DÜŞÜRÜLMESİNE 21/09/2020 tarihinde oy birliğiyle karar verildi
