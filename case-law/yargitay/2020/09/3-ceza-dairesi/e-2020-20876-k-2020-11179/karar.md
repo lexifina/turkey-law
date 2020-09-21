@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2020/20876 E. , 2020/11179 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+HÜKÜMLER : 1) Sanığın, kürekle kemik kırığı oluşacak şekilde kasten yaralama suçundan mahkumiyetine dair; Tavas Asliye Ceza Mahkemesinin 20.03.2018 gün ve 2017/468 Esas, 2018/182 Karar sayılı kararı
+b)Sanığın ve o yer Cumhuriyet savcısının istinaf başvurusunun kabul edilerek yeniden hüküm kurulması suretiyle sanığın mahkumiyetine dair; ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 20.02.2019 gün ve 2018/3218 Esas, 2019/465 Karar sayılı kararı
+
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 20.02.2019 gün ve 2018/3218 Esas, 2019/465 Karar sayılı kararının, BAM Cumhuriyet savcısı tarafından 5271 sayılı CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+İlk derece mahkemesinin verdiği 6.740 TL adli para cezasına dair hükmün bölge adliye mahkemesince kaldırılarak, sanığın 1 yıl 6 ay 22 gün hapis cezasına mahkum edilmiş olması nedeniyle 5271 sayılı CMK’nin 286/2-b maddesi gereğince hükmün temyizi kabil kararlardan olduğu belirlenerek yapılan incelemede
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 20.02.2019 gün ve 2018/3218 Esas, 2019/465 Karar sayılı "istinaf başvurusunun kabul edilerek yeniden hüküm kurulması suretiyle sanığın mahkumiyetine dair" hükmünün tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından; BAM Cumhuriyet savcısının yerinde görülmeyen temyiz taleplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince, isteme uygun olarak TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “dosyanın Tavas Asliye Ceza Mahkemesine, kararın bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.09.2020 gününde oy birliğiyle karar verildi.
