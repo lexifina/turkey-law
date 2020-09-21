@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2016/16690 E. , 2020/3232 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Dava konusu taşınmazlar tesis kadastro çalışmaları sırasında kadastro harici bırakılmış 03.05.2010 tarihinde yapılan imar sonucunda tam ve paylı olarak Hazine adına tapu kaydı oluşmuştur. İmar uygulaması 03.05.2010 tarihinde yapılmış dava ise 28.02.2014 tarihinde açılmıştır. Davaya konu taşınmazların imar uygulaması sonucunda oluşmuş olup sehven tapusuz taşınmaza ilişkin tescil davası olarak açılmış ise de davacı tarafından 03.05.2015 tarihinde ıslah edilmiş olduğuna göre; taraflar arasındaki uyuşmazlığın imar mevzuatından kaynaklandığı anlaşılmakta olup, temyiz inceleme görevi Yargıtay 14. Hukuk Dairesi'ne ait olmakla beraber anılan daire tarafından dosya dairemize gönderilmiş olmakla Yargıtay Birinci Başkanlık Kurulu'nun 23.01.2020 tarih ve 2020/1 sayılı kararı ile kabul edilen Hukuk Dairelerine ilişkin iş bölümü uyarınca görevli Dairenin belirlenmesi bakımından dosyanın, 6644 sayılı Kanunla değişik 2797 sayılı Yargıtay Kanunu'nun 60/2 maddesi uyarınca Hukuk İş Bölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 21.09.2020 gününde oybirliğiyle karar verildi.
