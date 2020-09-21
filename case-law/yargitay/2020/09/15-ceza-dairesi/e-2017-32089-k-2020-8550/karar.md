@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/32089 E. , 2020/8550 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit, hakaret ve hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm O yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın suç tarihinde telefon alım satımı, tamiri ve elektronik işleri yapan bir işletmeyi işlettiği, katılanın kullanmakta olduğu Iphone 4S marka cep telefonunu arızalandığı için yaptırmak amacıyla sanığa verdiği, aradan üç ay geçmesine rağmen sanığın telefonu katılana iade etmediği gibi, katılanın cep telefonu ile sanığı aradığı ve sanık tarafından katılana yönelik hakaret ve tehditte bulunulduğunun iddia edildiği olayda;
+Katılan ve sanığın kollukta alınan ifadelerinde birbirlerini tanıdıklarını ifade ettikleri, katılanın sanığı tanımasından dolayı teslim fişi almadığını beyan ettiği, ayrıca tanık olarak ifadesi alınan ...’in alınan beyanlarında, sanığın, katılana yönelik hakaret ve tehdit ettiğini duyduğu yönündeki beyanı, tanık ...’nin de cep telefonunu teslim etme olayını doğruladığı, ayrıca tanık ...’un 07/01/2014 tarihli beyanında “ ...’ı tanıdığını, daha evvel kendisine eski adı Esra iletişim şimdiki adı Özhat telefonculuk olan yerden ıphone 4S aldığını, daha sonra bu telefonun çalıntı olduğunu öğrendiği ve aldığı yere geri iade ettiğini” beyan etmesi karşısında eylemlerin sabit olduğundan sanığın TCK'nun 155/2., 125/1-2 ve 106/1. maddesi gereğince uzlaştırma kapsamında kalan hizmet nedeniyle güveni kötüye kullanma, hakaret ve tehdit suçlarından cezalandırılması gerekirken sanığın kendisini suçtan kurtarmaya yönelen savunmasına itibar edilerek yazılı şekilde beraatine karar verilmesi,
+Bozmayı gerektirmiş, O yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 21/09/2020 tarihinde oybirliğiyle karar verildi.
