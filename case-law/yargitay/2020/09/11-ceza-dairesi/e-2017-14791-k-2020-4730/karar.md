@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/14791 E. , 2020/4730 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : Beraat
+
+5271 sayılı CMK'nin 225. maddesi uyarınca hükmün konusu, duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamede açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı, 213 sayılı Kanunun 367. maddesi uyarınca dava şartı olan mütalaanın ve dayanağı olan vergi suçu raporu ile eklerinin, sanık hakkında "2008 takvim yılında sahte fatura kullanma" suçuna ilişkin olduğu, Mersin Cumhuriyet Başsavcılığı'nın 24/07/2014 tarih ve 2014/10027 Esas sayılı iddianamesinde, mütalaa ve vergi suçu raporuna aykırı olarak "2008 takvim yılında sahte fatura düzenleme" suçundan kamu davası açıldığı, “2008 takvim yılında sahte fatura kullanma” suçundan açılmış bir dava bulunmadığı gibi birbirinden ayrı ve bağımsız suçlar olan "sahte fatura düzenleme" ve “sahte fatura kullanma” suçlarının birbirlerine dönüşmeyeceği gözetilmeksizin, "2008 takvim yılında sahte fatura düzenleme" suçundan mütalaa verilip verilmeyeceği sorularak sonucuna göre karar verilmesi gerekirken; iddianame dışına çıkılarak sanık hakkında “2008 takvim yılında sahte fatura kullanma” suçundan hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 21/09/2020 tarihinde oy birliğiyle karar verildi.
