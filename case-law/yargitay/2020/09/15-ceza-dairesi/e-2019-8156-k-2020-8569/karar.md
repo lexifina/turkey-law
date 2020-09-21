@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2019/8156 E. , 2020/8569 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : CMK 223/2-c maddesi gereğince beraat (ayrı ayrı)
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın beraatine ilişkin hükümler O yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, müsnet suçlardan beraat eden temyiz dışı sanık ... ile aynı suç işleme iradesi kapsamında hareket etmek suretiyle, suça konu Denizbank .... Şubesine ait, keşidecisi .... Tic. Ltd. Şti, lehtarı.... Lojistic olan, 19/09/2009 keşide tarihli, 5.115 USD bedelli, D0861584 seri numaralı sahte çeki, müştekinin alacağına mahsuben kendilerine ait Küçükbakkalköy'deki ....Taşımacılık ofisinde müşteki .... ve onun çalışanı tanık ....'a verdikleri, akabinde temyiz dışı sanık ...’in suça konu çekin ödenmemesi ya da işlemsiz kalmasına yönelik olarak imza inkarında bulunduğu, müştekinin alacağını bu şekilde tahsil edemediği, bu şekilde nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediğinin iddia edildiği olayda, sanık savunması, müşteki ve tanık beyanları, bilirkişi raporu, vekaletname ile tüm dosya kapsamına göre; sanığın, dava konusu edilen ve temyiz dışı sanık ...’e ait olan suça konu çeki onun sözlü talimatı üzerine imzaladığı, bu sanığın kenidisine vekaletname de verdiği göz önüne alındığında atılı suçları işleme kastının bulunmadığı gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, sanığın suç işleme kastının bulunmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, O yer Cumhuriyet savcısının, sanığa atılı suçların sübut bulduğuna yönelik temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 21/09/2020 tarihinde oybirliğiyle karar verildi.
