@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2019/1472 E. , 2020/4714 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Beraat
+
+Sanık ... hakkında 30.10.2008 tarihli mühür bozma tutanağıyla mühür bozarak elektrik kullanmaya devam ettiği gerekçesiyle açılan davada, sanık ...’in mühür bozduğu söylenen adreste hiç oturmadığını, kardeşleri ve annesinin oturduğunu beyan etmesi üzerine, kardeşi ... hakkında da iddianame düzenlenip dava açılarak davaların birleştirildiği, dosyadaki 21.10.2010 tarihli kolluk tutanağında, ...’ın 20 yılı aşkın süredir belirtilen adreste ikamet ettiği 30.10.2008 tarihinde de belirtilen adreste ikamet ettiği, daha sonra borçlarından dolayı köydeki mal varlığını satıp Adana iline kaçtığının tespit edildiği ve 24.05.2011 tarihli kolluk tutanağında ise, ...’ın 5 yıl önce Gaziantep ili Nizip ilçesine taşındığı, 30.10.2008 tarihinde bahse konu meskeni ...’ın kardeşi ...’ın kullandığının tespit edildiği; araştırma tutanaklarında belirtilen adreste sanık ...’in ve sanık ...’in mühür bozma tarihinde oturup oturmadığına yönelik çelişkili ifadelerin bulunduğu gözetildiğinde her iki kolluk tutanağı da gönderilerek yeniden araştırma yaptırılmak suretiyle suç tarihi itibarıyla adreste kimin oturduğu belirlenerek çelişki giderildikten sonra sonucuna göre sanıkların hukuki durumunun takdir ve tayini gerekirken, eksik araştırma ile beraat hükmü kurulması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 21.09.2020 tarihinde oy birliğiyle karar verildi.
