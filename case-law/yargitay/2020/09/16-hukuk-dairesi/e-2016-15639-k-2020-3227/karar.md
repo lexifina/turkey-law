@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2016/15639 E. , 2020/3227 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Müdahil davacı ..., 08.04.1993 tarihli taahhütname ile tespitten sonraki, ancak kesinleşmeden önceki sebebe dayanarak tespitin iptalini ve taşınmazın adına tescilini talep etmiş olup, önceki hükmün Yargıtay 8. Hukuk Dairesi'nin 2013/14611 Esas, 2013/18109 Karar sayılı ilamıyla bozulmuş olması karşısında 2797 sayılı Yargıtay Kanunu'nun Geçici 14. maddesi ve Yargıtay Büyük Genel Kurulu'nun 2020/1 sayılı iş bölümü kararı uyarınca temyiz inceleme görevi Yargıtay 8. Hukuk Dairesi'ne ait olmakla beraber, dosyanın Yargıtay Hukuk İş Bölümü İnceleme Kurulu'nun 26.04.2016 tarih ve 2016/25013 Esas ve 2016/22599 Karar sayılı kararı ile temyiz incelemesi yapmakla görevli Yargıtay 8. Hukuk Dairesi Başkanlığı'na gönderilmesi gerekirken "maddi hata" sonucu Dairemize gönderildiği ve esas defterine kaydedildiği anlaşılmakla, dava dosyasının Yargıtay 8. Hukuk Dairesi Başkanlığı'na gönderilmek üzere Yargıtay Hukuk İş Bölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 21.09.2020 gününde oybirliğiyle karar verildi.
