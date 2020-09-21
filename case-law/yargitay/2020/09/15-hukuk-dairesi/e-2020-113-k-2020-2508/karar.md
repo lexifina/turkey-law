@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2020/113 E. , 2020/2508 K.
+
+"İçtihat Metni"Davacı ...Konut İmar Plan Tur. Ul. San. ve Tic. A.Ş. ile davalılar 1-... Peyzaj İnş. San. ve Tic. Ltd. Şti. (Eski Ünvanı ... Peyzaj İnş. San. ve Tic. Ltd. Şti.) 2-... İnş. Taah. San. Tic. Ltd. Şti. arasındaki davadan dolayı ...15. Asliye Ticaret Mahkemesince verilen 05.02.2019 gün ve 2018/1046 E.-2019/100 K. sayılı hükmü onayan Dairemizin 24.10.2019 gün ve 2019/1657 E.-2019/4138 K. sayılı ilamı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezası ile bakiye 20,80 TL red harcının karar düzeltme isteyen davacıya yükletilmesine, 21.09.2020 gününde oybirliğiyle karar verildi.
