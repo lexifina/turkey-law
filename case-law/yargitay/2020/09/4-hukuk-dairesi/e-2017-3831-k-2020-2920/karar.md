@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2017/3831 E. , 2020/2920 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 18/12/2013 gününde verilen dilekçe ile haksız eylem nedeniyle maddi ve manevi tazminat istenmesi üzerine yapılan mahkemece yapılan yargılama sonunda; maddi tazminat isteminin reddine, manevi tazminat isteminin kısmen kabulüne dair verilen 26/05/2016 günlü kararın Yargıtayda duruşmalı olarak incelenmesi davacı vekili, duruşmasız olarak incelenmesi de davalı vekili vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 22/09/2020 duruşma günü için yapılan tebligat üzerine duruşmalı temyiz eden davacı vekili Avukat ... geldi, karşı taraftan davalı adına gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hâkimi tarafından hazırlanan rapor ile dosya içerisindeki kâğıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 54,40 TL'sinin davacıya 1.366,20 TL'sinin de davalıya yükletilmesine, peşin alınan harçların bundan mahsubuna 22/09/2020 gününde oy birliğiyle karar verildi.
