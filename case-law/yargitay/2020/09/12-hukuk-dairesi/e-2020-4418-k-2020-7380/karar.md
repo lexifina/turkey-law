@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2020/4418 E. , 2020/7380 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen karar dairemize gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Dairemize gönderilen ... Bölge Adliye Mahkemesi... Hukuk Dairesi’nin 2018/1684 E. 2018/1838 K. sayılı dosyası incelendiğinde; alacaklı tarafından kambiyo senetlerine özgü haciz yolu ile başlatılan icra takibinde, şikayetçi borçluların takibin iptali istemi ile icra mahkemesine başvurduğu, ilk derece mahkemesince; şikayetin reddedildiği, borçluların istinaf istemi üzerine bölge adliye mahkemesince istinaf isteminin esastan reddine karar verildiği, borçlu şirket vekilinin davadan ve temyizden feragat etmesi üzerine bölge adliye mahkemesince 11.02.2019 tarihinde ek karar ile ilk derece mahkemesi kararının kaldırılmasına, borçlu şirket yönünden davadan feragat nedeniyle davanın reddine, takibin diğer borçlusu yönünden şikayetin aktif husumet yokluğu nedeniyle reddine karar verildiği anlaşılmaktadır.
+Ek kararın taraflara usulüne uygun tebliğ edilmesine rağmen taraflarca bu karara karşı herhangi bir temyiz başvurusu bulunmadığı anlaşıldığından, Dairemizce yapılacak bir işlem olmadığından dosyanın ilk derece mahkemesine İADESİNE, 22.09.2020 gününde oy birliğiyle karar verildi.
