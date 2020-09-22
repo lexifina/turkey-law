@@ -1,0 +1,20 @@
+5. Hukuk Dairesi 2020/752 E. , 2020/6762 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki imar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığın arttırılması davasının kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca DÜZELTİLEREK ONANMASI hakkında Daireden çıkan kararı kapsayan 22/10/2019 gün ve 2019/5551 Esas - 2019/16851 Karar sayılı ilama karşı taraf vekillerince verilen dilekçeler ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+- K A R A R -
+İmar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığın artırılması istemine ilişkin davanın kabulüne dair mahkemece verilen karar, taraf vekillerinin temyizi üzerine düzeltilerek onanmış; bu karara taraf vekillerince karar düzeltme isteminde bulunulmuştur.
+Dosya içindeki bilgi ve belgelere, Yargıtay ilamında yazılı gerekçelere göre, davalı idare vekilinin tüm davacılar vekilinin sair karar düzeltme nedenleri HUMK'nun 440.maddesinde yazılı nedenlerden hiçbirisine uymadığından yerinde değildir. Şöyle ki;
+20.08.2016 tarihinde kabul edilerek 07.09.2016 gün 29824 sayılı Resmi Gazete'de yayımlanan 6745 sayılı Kanunun 35. maddesi ile 2942 sayılı Yasaya eklenen geçici 12. maddesinin 2. fıkrası ile getirilen; yasa düzenlemesi nedeniyle bedel düştüğünden reddedilen kısım üzerinden davalı idare lehine vekalet ücreti takdir edilmemesi gerektiği, bu kez yapılan incelemede anlaşıldığından,
+Davacı vekilinin karar düzeltme isteminin kabulüne, Dairemizin 22.10.2019 gün ve 2019/5551 Esas - 2019/16851 Karar sayılı düzeltilerek onama ilamının kaldırılmasına karar verildikten sonra yapılan incelemede;
+Dava, imar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığın arttırılması istemine ilişkindir.
+Mahkemece uyulan bozma ilamı uyarınca inceleme ve işlem yapılarak karar verilmiş hüküm; taraf vekillerince temyiz edilmiştir.
+Arsa niteliğindeki taşınmaza 6745 sayılı Kanunun 35. maddesi ile 2942 sayılı Yasaya eklenen geçici 12. maddesi uyarınca uygulamanın tapuda tescil edildiği tarih değerlendirme tarihi olarak esas alınıp, emsal karşılaştırması sonucu tespit edilen bedelin, Türkiye İstatistik Kurumu tarafından açıklanan Yurt İçi Üretici Fiyat Endeksi tablosuna göre dava tarihine güncellenmesi suretiyle değer biçilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1-20.08.2016 tarihinde kabul edilerek 07.09.2016 gün 29824 sayılı Resmi Gazete'de yayımlanan 6745 sayılı Kanunun 35. maddesi ile 2942 sayılı Yasaya eklenen geçici 12. maddesinin 2. fıkrası ile getirilen;
+Bu Kanunun geçici 6. maddesinin üçüncü, yedinci, sekizinci ve onbirinci fıkra hükümleri, bu madde kapsamındaki davalar ve icra takipleri için de uygulanır. Devam eden dava ve icra takipleri ise, bu madde hükümlerine göre sonuçlandırılır.” hükmü uyarınca harç ve vekalet ücretinin maktu olarak hesaplanması,
+2-Yukarıda sözü edilen yasa uyarınca yapılan değerlendirme nedeniyle bedelin düştüğü gözetildiğinde davalı idare lehine avukatlık ücretinin takdir edilmemesi,
+Gerektiğinden,
+a-Gerekçeli kararın hüküm fıkrasının harca ilişkin 2. nolu bendinin tümüyle çıkartılmasına, yerine (Alınması gerekli 44,40-TL harcın peşin ve ıslah harcı toplamı 43.427,500 TL harçtan mahsubu ile Hazineye gelir kaydına, bakiye kalan harcın talep halinde yatırana iadesine, 44) cümlesinin yazılmasına ve 5 nolu bendinin çıkartılmasına,
+b-Gerekçeli kararın 4 nolu bendinde yer alan (13.750,00) rakamlarının çıkartılmasına, yerine (2.725,00) rakamlarının yazılmasına ve 5 nolu bendinin çıkarılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, taraflardan peşin alınan temyiz harçları ile karar düzeltme harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, davalı idareden peşin alındığından harç alınmasına yer olmadığına, H.U.M.K’nun 442 maddesi gözönünde bulundurularak takdiren 450,00-TL. para cezasının karar düzeltme isteyen davalı idareden alınarak Maliye Hazinesine gelir kaydedilmesine, 22/09/2020 gününde oybirliğiyle karar verildi.
