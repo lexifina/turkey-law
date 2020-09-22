@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2018/2929 E. , 2020/4824 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : Beraat
+
+Sanığın kullandığı motosiklete takılı plakanın sanığa ait traktöre tahsisli gerçek plaka olduğunun anlaşılması karşısında; suç tarihi itibariyle Karayolları Trafik Kanunu'nun 03.10.2016 tarih, 676 sayılı KHK ile değiştirilen 23. maddesinin son fıkrasındaki “başka bir araca tescilli veya sahte plakayı takan veya kullananlar TCK’nin 204. maddesine göre cezalandırılır” hükmünün yürürlüğe girmediği, sanığın eyleminin suç tarihi itibarıyla yürürlükte bulunan 2918 sayılı Karayolları Trafik Kanunu'nun 21. maddesine uygun bulunduğu gözetilmeden, sanık hakkında resmi belgenin düzenlenmesinde yalan beyan suçundan beraat hükmü kurulması,
+Yasaya aykırı, Cumhuriyet savcısının temyiz talepleri bu itibarla yerinde görüldüğünden hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak sanık lehine bulunan ve eylemine uyan 2918 sayılı Karayolları Trafik Kanunu'nun 21. maddesinde öngörülen idari para cezasının miktarına göre 5326 sayılı Kabahatler Kanunu'nun 20/2-c maddesinde yazılı soruşturma zamanaşımının eylemin gerçekleştiği 24.04.2014 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşıldığından ve yeniden yargılama yapılmasını gerektirmeyen bu hususta CMUK'nin 322 ve Kabahatler Kanunu’nun 24. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün bulunduğundan Kabahatler Kanunu’nun 20/1. maddesi uyarınca sanık hakkında İDARİ PARA CEZASI VERİLMESİNE YER OLMADIĞINA, 22.09.2020 tarihinde oy birliği ile karar verildi.
