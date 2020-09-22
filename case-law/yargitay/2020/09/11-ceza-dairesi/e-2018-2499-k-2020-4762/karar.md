@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2018/2499 E. , 2020/4762 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik ve bedelsiz senedi kullanma
+HÜKÜM : Mahkumiyet
+
+1-Sanığın katılana sattığı 21 adet küçükbaş hayvan karşılığında katılanın verdiği 9.200 TL bedelli ve 01/09/2013 vade tarihli senedin vade tarihini 01/08/2013 olarak değiştirdikten sonra senet bedelinin 4.100 TL'sini kendisine ödeyen katılan aleyhine senet bedelinin tamamı üzerinden icra takibinde bulunmak suretiyle resmi belgede sahtecilik ve bedelsiz kalan senedi kullanma suçlarını işlediğinin iddia olunduğu olayda; Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu’nun 24.03.1989 gün ve 1998/1 Esas, 1989/2 Karar sayılı içtihadında açıklandığı üzere senedin bedelsiz kaldığının ya da anlaşmaya aykırı kullanıldığının yazılı delille ispatı zorunlu olup tanık anlatımlarına dayanılmasının mümkün olmadığı ve somut olayda sanığın eylemlerinin kül halinde resmi belgede sahtecilik suçunu oluşturacağı dikkate alındığında; dosyada sureti bulunan suça konu bono üzerinde heyetimizce yapılan gözlemde, vade tarihindeki "09" yazan ay hanesinin "08" şeklinde değiştirilmesi suretiyle gerçekleştirilen tahrifatın ilk bakışta kolaylıkla anlaşılması karşısında yapılan sahteciliğin aldatma niteliğinin bulunmadığı anlaşılmakla, suçun yasal unsurlarının oluşmadığı ve sanığın beraatine karar verilmesi gerektiği gözetilmeden tek olan fiil ikiye bölünerek hükümler kurulması,
+2-Kabule göre de; 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, 22/09/2020 tarihinde oy birliğiyle karar verildi.
