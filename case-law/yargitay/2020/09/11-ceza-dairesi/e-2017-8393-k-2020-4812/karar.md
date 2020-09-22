@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2017/8393 E. , 2020/4812 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri gizleme, sahte fatura basmak
+HÜKÜM : Mahkumiyet
+
+1-Sanık hakkında defter ve belge gizleme suçundan verilen mahkumiyet hükmüne yönelik sanık ve müdafii ile katılan vekilinin temyiz taleplerinin incelenmesinde;
+5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesi’nin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık ve müdafinin yerinde görülmeyen temyiz nedenlerinin reddine, ancak;
+Kendisini vekille temsil ettiren katılan idare lehine hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca maktu vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı; katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Kanun‘un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına "Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesiyle uyarınca 1.200,00 TL maktu vekalet ücretinin sanıktan alınarak katılana verilmesine" cümlesinin eklenmesi suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+2-Sanık hakkında 2006-2007 takvim yıllarında sahte fatura basmak suçlarından verilen mahkumiyet hükmüne yönelik sanık ve müdafii ile katılan vekilinin temyiz taleplerinin incelenmesinde,
+Sanığa yüklenen "2006-2007 takvim yılları sahte fatura basmak" suçlarının yasada gerektirdiği cezalarının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık ve müdafii ile katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun‘un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun‘un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davalarının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8. maddesi gereğince DÜŞMESİNE, 22.09.2020 tarihinde oy birliği ile karar verildi.
