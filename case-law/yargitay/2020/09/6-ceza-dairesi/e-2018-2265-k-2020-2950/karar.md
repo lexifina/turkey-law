@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2018/2265 E. , 2020/2950 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma, kasten yaralama, kişiyi hürriyetinden yoksun kılma
+HÜKÜM : İstinaf başvurularının esastan reddine, düzeltilerek esastan red
+
+Niğde 1. Ağır Ceza Mahkemesinin 2016/81 Esas, ve 2017/175 Karar sayılı ilamı ile yağma ve kişiyi hürriyetinden yoksun kılma suçlarından verilen beraat; kasten yaralama suçundan verilen mahkumiyet kararlarına karşı, sanıklar savunmanları ile katılan vekilinin CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Adana Bölge Adliye Mahkemesi 7. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 26/02/2018 gün, 2018/431-426 Karar sayılı "esastan red- düzeltilerek esastan red" kararlarına karşı, sanık ..., sanık ... savunmanı, sanık ... ve katılan ... vekili tarafından açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+I- Kasten yaralama suçundan kurulan hükmün niteliği, tayin olunan cezanın miktarı itibariyle kesin ve temyiz edilemez olduğundan, ayrıca sanık ...’in temyiz başvurusu da yasal süresinden sonra yapıldığından, sanıklar ... ve ..., sanık ... savunmanı ve katılan vekilinin temyiz itirazlarının 5271 sayılı CMK’nin 286/2-a-b ve 298/1. ve CMUK'un 317. maddeleri uyarınca; REDDİNE,
+II- Yağma ve kişiyi hürriyetinden yoksun kılma suçlarından kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Dosya içeriğine, kararın dayandığı gerekçeye göre, sanıklar hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf başvurusunun esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, katılan ... vekilinin temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, Adana Bölge Adliye Mahkemesi 7. Ceza Dairesi'nin 26/02/2018 gün, 2018/431-426 Karar sayılı "İstinaf Başvurusunun Esastan Reddi” hükmünün tebliğnameye uygun olarak ONANMASINA, dosyanın ilk derece mahkemesine gönderilmesine, 22.09.2020 tarihinde oy birliğiyle karar verildi.
