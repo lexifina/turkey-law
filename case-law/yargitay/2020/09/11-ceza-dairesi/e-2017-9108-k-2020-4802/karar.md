@@ -1,0 +1,21 @@
+11. Ceza Dairesi 2017/9108 E. , 2020/4802 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Beraat, mahkumiyet
+
+I-Sanıklar ..., ... ve ..., ..., ... ve ... hakkında 2008 takvim yılında sahte fatura düzenleme suçundan kurulan beraat hükümlerine yönelik sanık ... müdafii ve katılan vekilinin, sanıklar ... ve ... hakkında 2008 takvim yılı sahte fatura düzenleme suçundan kurulan mahkumiyet hükümlerine yönelik sanık ... ve sanık ... müdafinin temyiz taleplerinin incelenmesinde;
+1)Sanıklar ..., ..., ... ve ... hakkında 2008 takvim yılında sahte fatura düzenleme suçundan kurulan beraat hükümlerine yönelik,
+Mersin Cumhuriyet Başsavcılığı’nın 30.11.2010 tarih ve 2010/17278 esas sayılı iddianamesi ile sanıklar ..., ..., ... ve ... hakkında 2008 takvim yılında sahte fatura düzenleme suçundan kamu davası açılmış ise de; adı geçen sanıklar hakkında 2008 takvim yılında sahte fatura düzenleme suçundan verilmiş bir mütalaa bulunmadığı anlaşılmakla; 213 sayılı VUK'nin 367. maddesi gereğince kovuşturma şartı olan mütalaanın verilip verilmeyeceği Vergi Dairesi Başkanlığından sorulduktan sonra, sonucuna göre sanıkların hukuki durumlarının takdir ve tayini gerekirken, yargılamaya devamla beraat hükümleri kurulması,
+2)Sanık ... ve sanık ... hakkında 2008 takvim yılında sahte fatura düzenleme suçundan kurulan mahkumiyet hükümleri, sanıklar ..., ... ve ... hakkında aynı takvim yılında sahte fatura düzenleme suçundan kurulan beraat hükümlerine yönelik;
+a)Sanıklar hakkında 2008 takvim yılında sahte fatura düzenleme suçundan açılan kamu davasında, maddi gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından;
+aa)Sahte olarak düzenlendiği iddia olunan fatura asıllarından kanaat oluşturacak sayıda temin edilerek, üzerlerinde bulunan yazı ve imzaların sanıklara ait olup olmadığının sanıklardan sorulması, kendilerine ait olmadığını söylemeleri halinde konusunda uzman bir kurum veya kuruluştan rapor alınması,
+bb)Sanıklardan ilgili yılda fatura aldığı tespit edilerek haklarında karşıt inceleme raporu bulunan şirket yetkilileri hakkında dava açılıp açılmadığının araştırılması; dava açılmış ise, dosyalarının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin çıkartılarak dosya içine konulması,
+cc)Faturaları kullanan şirket yetkilileri veya kişilerin, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmeleri; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının, sanıkları tanıyıp tanımadıklarının ve faturaların alınması konusunda sanıkların bir iştirakinin bulunup bulunmadığının sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanıkların hukuki durumlarının belirlenmesi gerekirken, eksik araştırma ve inceleme ile mahkumiyet ve beraat hükümleri kurulması,
+b)Kabule göre;
+aa)Sanık ... yönünden,1136 sayılı Kanun'un 168. ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13. maddesinin 5. fıkrası uyarınca, beraat eden ve kendisini vekil ile temsil ettiren sanık lehine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi yasaya aykırı,
+bb)Sanık ... ve ... yönünden, 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+II-Sanık ... hakkında 2008 takvim yılında sahte fatura düzenleme suçundan kurulan beraat hükmüne yönelik katılan vekilinin temyiz talebinin incelenmesinde;
+Sanığın UYAP aracılığı ile MERNİS üzerinden temin edilen nüfus kaydına göre hükümden önce 15.02.2012 tarihinde vefat ettiği belirlendiğinden ve bu durumun kesin olarak tespiti halinde 5237 sayılı TCK'nin 64/1 ve 5271 sayılı CMK’nin 223/8 maddeleri uyarınca kamu davasının düşürülmesine karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ..., sanık ... müdafii, sanık ... müdafii ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, sanık ... yönünden diğer yönleri incelenmeksizin hükümlerin 5320 sayılı Kanun‘un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 22.09.2020 tarihinde oy birliği ile karar verildi.
