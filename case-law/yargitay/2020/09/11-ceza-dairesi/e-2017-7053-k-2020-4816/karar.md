@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/7053 E. , 2020/4816 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belge gizleme
+HÜKÜM : Beraat
+
+Şişli Vergi Dairesi’nin 5280203176 vergi numaralı mükellefi sanık hakkında 2006 takvim yılına ait defter ve belgelerini yasal süresi içerisinde ibraz etmediğinden bahisle cezalandırılması talebiyle açılan kamu davasında; sanığın savunmalarında, ... ve ... Makinaları Limited Şirketinde bulunan hisselerini 26.07.2005 tarihinde devrettiği, bu tarih itibariyle şirketle ilişkisi kesildiğinden suçlamaları kabul etmediğini beyan ettiği ancak 09.02.2012 tarihli Vergi Suçu Raporu, bu rapora ilişkin olarak düzenlenen 14.02.2012 tarihli mütalaa ve İstanbul Cumhuriyet Başsavcılığı 12.09.2012 tarih 2012/50264 Esas sayılı iddianamenin sanığın Şişli Vergi Dairesi’nin 5280203176 vergi numaralı mükellefiyetine ilişkin olduğu ve 30.01.2012 tarihli tutanak içeriğine göre; sanığın alış-satış faturalarının kaybolduğunu ve ibraz edemeyeceğini beyan ettiği anlaşılmakla, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından sanığın savunmasında belirttiği ... ve ... Makinaları Limited Şirketi ile dava konusu 5280203176 vergi numaralı mükellefiyetinin aynı olup olmadığı araştırıldıktan sonra toplanan deliller bir bütün halinde değerlendirilerek sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma sonucu beraat hükmü kurulması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca hükmün BOZULMASINA, 22.09.2020 tarihinde oy birliği ile karar verildi.
