@@ -1,0 +1,8 @@
+9. Hukuk Dairesi 2016/20787 E. , 2020/8693 K.
+
+"İçtihat Metni"MAHKEMESİ :... Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Y A R G I T A Y K A R A R I
+5521 sayılı ... Mahkemeleri Kanunu'nun 5. maddesine göre ... mahkemesinden verilen kararlar tefhim ve tebliğ tarihinden itibaren sekiz gün içinde temyiz olunabilir. Bu süre içinde temyiz dilekçesinin hakime havale edildikten sonra temyiz defterine kaydının yaptırılması ve harcının yatırılması gerekir. Temyiz süresi içinde temyiz dilekçesi temyiz defterine kaydedilmiş, ancak harç yatırılmamış ise, harç ve temyiz giderlerinin yatırılması için ilgili tarafa 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 434. maddesi gereğince işlem yapılması ve yedi günlük kesin süre verilmesi gerekir. Sekiz günlük süre içinde temyiz edilmeyen temyiz defterine kaydı yapılmayan veya verilen kesin süre içinde temyiz harç ve gideri yatırılmayan kararlar kesinleşmiş olur.
+Davacının temyiz istemi yönünden yapılan değerlendirmede, gerekçeli kararın davacı tarafa 26.04.2016 tarihinde tebliğ edildiği, davacı vekili tarafından 8 günlük temyiz süresi geçtikten sonra ....05.2016 tarihinde kararın temyiz edildiği anlaşıldığından; 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesi gereğince, süre aşımı sebebiyle davacı vekilinin temyiz isteminin REDDİNE, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 22.09.2020 gününde oy birliği ile karar verildi.
