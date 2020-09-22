@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2020/2062 E. , 2020/8682 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nin 155/2, 52/2, 62, 39/2-c, 53 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanıkların mahkumiyetine ilişkin hükümler, İstanbul Bölge Adliye Mahkemesi 21. Ceza Dairesi tarafından bozulduğu, bozma üzerine İstanbul 48. Asliye Ceza Mahkemesinin sanıkların mahkûmiyetine ilişkin verdiği hükümler, sanıklar müdafileri tarafından temyiz edilmekle, dosya incelenerek gereği düşüldü;
+Sanıklar hakkındaki İstanbul 48. Asliye Ceza Mahkemesinin hizmet nedeniyle güveni kötüye kullanma suçundan mahkûmiyetlerine ilişkin 02/05/2017 tarihli kararın sanıklar müdafileri tarafından istinaf edildiği, İstanbul Bölge Adliye Mahkemesi 21. Ceza Dairesi’nin 26/09/2017 tarihli kararıyla eksik inceleme nedeniyle hükmün "Bozulması"na karar verildiği, mahkemece bozma kararına uyulduğu, sanıkların hizmet nedeniyle güveni kötüye kullanma suçundan 08/04/2019 tarihli karar ile mahkûmiyetine hükmedildiği, bu kararın 5271 sayılı CMK'nın 272. maddesi gereğince istinaf kanun yoluna tabi olduğu anlaşılmakla aynı yasanın 264.maddesi uyarınca kabul edilebilir bir başvuruda kanun yolunda merciin belirlenmesinde yanılma, başvuran sanıkların haklarını ortadan kaldırmayacağından temyiz dilekçelerinin istinaf dilekçesi olarak kabulü ile görevli ve yetkili Bölge Adliye Mahkemesince istinaf başvurusu konusunda inceleme yapılması için, dosyanın incelenmeksizin iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22/09/2020 tarihinde oybirliği ile karar verildi.
