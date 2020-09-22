@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2020/18599 E. , 2020/9111 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık, mala zarar verme, iş yeri dokunulmazlığını bozma, suç işlemek amacıyla örgüt kurma
+HÜKÜM : İsninaf buşvurusunun esastan reddi
+
+Dosya incelenerek gereği düşünüldü;
+Bursa Bölge Adliye Mahkemesi 4. Ceza Dairesinin 07/11/2018 tarih ve 2018/3579 Esas, 2018/2370 Karar sayılı ilamı ile katılan ... vekilinin 25/05/2018 tarihinde yüzüne karşı verilen hükme yönelik sunduğu 04/07/2018 tarihli gerekçeli istinaf dilekçesinin süresinde olmadığından bahisle istinaf başvurusunun reddine karar verildiği ve katılan ... vekilinin itiraz talebinde bulunması üzerine mahkemece UYAP sistemi üzerinden 31/05/2018 tarihinde süre tutum dilekçesinin gönderildiğinin ve istinaf isteminin süresinde yapıldığının tespiti nedeniyle itirazın yerinde olduğu kabul edildiği ve incelememize konu 2019/2029 numaralı ayrı esasa kayıt yapılmak suretiyle 07/11/2018 tarih 2018/3579 Esas 2018/2370 Karar sayılı ilamındaki katılan ... vekilinin istinaf başvurusunun süreden reddine dair kararın kaldırılmasına karar verilerek istinaf başvurusunun esastan reddine karar verildiği; Bursa Bölge Adliye Mahkemesi 4. Ceza Dairesinin 2018/3579 Esas sayılı ilamı ile ilgili sanıklar müdafiilerinin temyiz istemi üzerine ise söz konusu ilamın Dairemizin 2020/5015 Esas numarasına kaydının yapıldığı anlaşılmakla; her iki dosyanın bağlantılı ve birlikte incelenmesinin zorunlu olması nedeniyle aynı esas üzerinden incelenmesi uygun olacağından, incelememize konu bu dosyanın Dairemizin 2020/5015 Esas sayılı dosyası ile BİRLEŞTİRİLMESİNE, 22.09.2020 gününde oybirliğiyle karar verildi.
