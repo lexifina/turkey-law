@@ -1,0 +1,11 @@
+3. Hukuk Dairesi 2020/4278 E. , 2020/4592 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı ilk derece mahkemesi sıfatıyla Gebze 2. Tüketici Mahkemesince 2016/715 esas 2017/808 karar sayılı davanın kabulüne yönelik olarak verilen hükme karşı yapılan istinaf başvurusunun esastan reddine dair İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nin 2018/528-2018/884 karar sayılı kararının süresi içinde davalılar avukatınca duruşmalı olarak temyiz edilmiş ise de, dava miktar itibariyle duruşmaya tabi olmadığından bu isteğin reddiyle incelemenin evrak üzerinde yapılmasına karar verildikten sonra dosya incelendi gereği konuşulup düşünüldü.
+K A R A R
+
+Davacı, 15.01.2016 tarihinde dava konusu otomobili satın aldığını, kullanılmaya başlanan aracın sunroof perdesinde arızalar ortaya çıktığını ve üst camın komple değiştirildiğini, yapılan tamiratlar nedeniyle aracın iç donanımının bozulduğunu, bu haliyle aracın ayıplı olduğunu ileri sürerek aracın ayıpsız misli ile değiştirilmesine karar verilmesini talep etmiştir.
+Davalılar ilk derece yargılama makamına sunmuş oldukları yanıt dilekçeleri ile dava konusu aracın üretimden kaynaklı ayıplı olmadığını savunarak davanın reddine karar verilmesini istemişlerdir.
+İlk derece mahkemesince yapılan yargılama neticesinde davanın kabulüne karar verilmiş; davalıların istinaf talebi İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesince incelenerek; davalıların istinaf başvurusunun esastan reddine karar verilmiştir. Bu karar süresi içinde davalılar tarafından temyiz edilmiş olmakla, dosya incelendi, gereği konuşulup düşünüldü.
+Dosya kapsamının birlikte değerlendirilmesiyle yapılan inceleme sonucunda, uyuşmazlığa uygulanması gereken hukuk kurallarına göre, Bölge Adliye Mahkemesi kararında bir isabetsizlik bulunmadığından, yerinde olmayan bütün temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda dökümü yazılı 3.363,91 TL. kalan harcın temyiz eden ... Oto. A.Ş.'den, 3,363,91 TL kalan harcın ... Oto. Mamül San. ve Tic. A.Ş. 'den alınmasına, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 22/09/2020 gününde oybirliğiyle karar verildi.
