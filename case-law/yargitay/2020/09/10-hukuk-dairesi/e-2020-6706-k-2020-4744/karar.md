@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2020/6706 E. , 2020/4744 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+K A R A R
+Dava, 02/10/1991-30/04/1995 ve 29/12/1999-05/04/2002 tarihleri arasında Bağ-Kur sigortalılığının tespitine ilişkindir.
+Mahkemece 21/11/2016 tarihli kararda, davanın kısmen kabulüne, davacının 02/10/1991-30/04/1995 tarihleri arasında Bağ-Kur'lu olduğunun tespitine, fazla talebin reddine hükmedilmiş; Bölge Adliye Mahkemesi tarafından davalı istinafının esastan reddine karar verilmiş; Yargıtay 21. Hukuk Dairesi'nin (Kapatılan) 06/12/2018 tarih 2017/3839Esas 2018/9006Karar sayılı ilamı ile bozmaya karar verilmiş ve 5521 sayılı İş Mahkemeleri Kanunu 7/3 maddesinin yürürlük tarihinden sonra açılan davada davacının Kuruma başvuru şartını yerine getirip getirmediğinin araştırılması ve bu şartın yerine getirilmemesi halinde dava şartı yokluğu ile davanın reddine karar verilmesi gerektiğine işaret edilmiş; Bozmaya uyan Mahkemece 13/05/2019 tarihli karar ile dava şartı yerine getirilmediğinden davanın reddine karar verilmiş; davalı SGK Başkanlığı vekili 25/06/2019 tarihli temyiz dilekçesi ile Kurum lehine vekalet ücreti verilmesini talep etmiş; Mahkemenin 12/07/2019 tarihli Tavzih kararı ile Kurum lehine vekalet ücreti verilmiştir.
+Davalı vekilinin temyiz dilekçesinden sonra mahkemenin tavzih kararı ile temyiz dilekçesindeki talebin karşılaması, tavzih kararının taraflara tebliğ edilmesi ve tavzihe karşı tarafların herhangi bir itirazlarının bulunmaması nedeniyle temyizde hukuki menfaati kalmayan davalı SGK Başkanlığına ait temyiz talebinin REDDİNE, 22/09/2020 gününde oybirliğiyle karar verildi.
