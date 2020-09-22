@@ -1,0 +1,14 @@
+9. Ceza Dairesi 2020/4609 E. , 2020/1133 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Bedelsiz senedi kullanma, Tefecilik
+Hüküm : CMK'nın 223/2-e maddeleri gereğince beraat (Her iki suç yönünden)
+
+Dosya incelenerek gereği düşünüldü:
+1-Sanık hakkında tefecilik suçundan verilen beraat hükmüne yönelik müşteki ... vekilinin temyiz itirazlarının incelenmesinde,
+TCK'nın 241. maddesinde düzenlenen tefecilik suçu kanunun "Topluma Karşı Suçlar" başlıklı üçüncü kısmının dokuzuncu bölümünde düzenlenmiş olup suçun mağduru tüm toplumdur. Tefecilik ilişkisinde faiz karşılığı ödünç para alan kişi, iradi olarak faiz ilişkisinin tarafı olmakta olup gerçek anlamda suçun pasif failidir. Ancak kanun koyucu izlediği suç siyaseti gereği tefecilik fiilinin aktif failinin kolayca tespitini sağlamak amacıyla ödünç para alan kişiyi cezalandırmamıştır. Bu halde tefecilik fiilinin pasif faili konumunda bulunan faiz karşılığı ödünç para alan kişinin suçun mağduru olarak kabulüne olanak yoktur. Bu kişilerin fail hakkında şikayetçi olmaları halinde açılan bir kamu davasındaki konumları ihbar eden niteliğindedir ve suçun doğrudan mağduru olmadıklarından davaya katılma hak ve yetkileri bulunmamaktadır. Bu nedenle sanık hakkında tefecilik suçundan açılan kamu davasına CMK'nın 237. maddesine göre suçtan doğrudan zarar görmeyen müşteki ...'nin tefecilik suçuna ilişkin katılma hakkı olmadığı, yine mahkemece bu buçtan usulsüz olarak verilen katılma kararının da hükmü temyiz hakkı vermeyeceği, bu itibarla tefecilik suçu yönünden hükmü temyiz yetkisi bulunmadığından ... vekilinin tefecilik suçu yönünden temyiz talebinin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 317. maddesi gereğince REDDİNE,
+2- Sanık hakkında bedelsiz senedi kullanma suçundan verilen beraat hükmüne yönelik katılan ... vekilinin temyiz itirazlarının incelenmesinde,
+Yapılan yargılama sonunda yüklenen suçun sanık tarafından işlendiğinin sabit olmaması gerekçeleri gösterilerek, mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazının reddiyle beraate ilişkin hükmün ONANMASINA,
+3- Sanık hakkında tefecilik suçundan verilen beraat hükmüne yönelik hazine vekilinin temyiz itirazlarının incelenmesine gelince;
+Hazinenin tefecilik suçunun mağduru olduğu, bu sıfatının gereği olarak CMK'nın 233 ve 234. maddeleri uyarınca kovuşturma evresinde sahip olduğu davaya katılma ve diğer haklarını kullanabilmesi için duruşmadan haberdar edilmesi gerektiği halde, usulen dava ve duruşmalar bildirilmeden, davaya katılma ve Ceza Muhakemesi Kanununun mağdur ve katılanlar için öngördüğü haklardan yararlanma olanağı sağlanmadan yargılamaya devam edilerek yazılı şekilde hüküm kurulması,
+Kanuna aykırı, hazine vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan esası incelenmeyen hükmün 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 22.09.2020 tarihinde oy birliği ile karar verildi.
