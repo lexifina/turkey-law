@@ -1,0 +1,18 @@
+3. Ceza Dairesi 2020/5655 E. , 2020/11427 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten Yaralama, basit yaralama
+HÜKÜMLER : Hükmün açıklanmasının geri bırakılması, mahkumiyet
+TEMYİZ EDENLER : Sanık müdafii ve katılan sanık müdafii
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1)Sanık ... ve katılan sanık ... hakkında verilen hükmün açıklanmasının geri bırakılmasına dair kararlara ilişkin temyiz isteminin incelenmesinde;
+Yargıtay Ceza Genel Kurulunun 03.02.2009 gün 2009/13-12 sayılı kararı uyarınca, sanıklar hakkında 5271 sayılı CMK'nin 231. maddesi gereğince verilen hükmün açıklanmasının geri bırakılması kararlarının, aynı Kanun'un 231/12. maddesi uyarınca itirazı kabil olup temyizi mümkün bulunmadığından, itiraz mercii tarafından tetkik edilmek üzere, temyizen incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+2) Sanık ... hakkında kasten yaralama suçundan kurulan hükme ilişkin sanık müdafiin ve katılan sanık ... müdafiin katılan vekili sıfatıyla temyiz isteminin incelenmesinde;
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+a) Katılan ...'ın bir sitede özel güvenlik görevlisi olarak çalıştığı anlaşılmakla; özel güvenlik görevlisi olarak çalışabilmek için 5188 sayılı Kanun'un 10. maddesi uyarınca özel güvenlik eğitimini başarıyla tamamlamış olmak ve 11. maddesi uyarınca da Valilikten çalışma izni almak zorunlu olup, anılan Kanun'un 23. maddesi de dikkate alınarak katılanın yukarıda açıklanan koşulları taşıyıp taşımadığı araştırılarak sonucuna göre sanık hakkında TCK'nin 86/3-d maddesinin uygulanıp uygulanmayacağının değerlendirilmesinde zorunluluk bulunması,
+b)Adli tıp kriterleri açısından kemik kırıklarının hayat fonksiyonlarına etkisinin hafif (1) ila ağır (6) derece şeklinde sınıflandırılması ve 5237 sayılı TCK'nin 87/3. maddesinde kemik kırığının hayat fonksiyonlarına etkisine göre cezanın en fazla (1/2) oranında artırılmasının öngörülmüş olması karşısında, mağdur hakkında düzenlenen adli raporda vücudundaki kemik kırığının hayat fonksiyonlarına etkisinin hafif (1) derece olduğunun belirtilmesine rağmen, TCK'nin 3. maddesine göre orantılılık ilkesine aykırı olarak sanığın cezasında (1/3) oranında artırım yapılması suretiyle fazla ceza tayini.
+c) Karşılıklı kavga şeklinde gerçekleşen olayda, sanığın da yaralandığının anlaşılması karşısında, Yargıtay Ceza Genel Kurulunun 22.10.2002 tarih ve 2002/4-238 Esas - 367 Karar sayılı kararı uyarınca ve bu kararla uyumlu ceza dairelerinin yerleşmiş ve sürelilik gösteren kararlarında kabul edildiği üzere, ilk haksız hareketin kimden kaynaklandığı şüpheye yer bırakmayacak şekilde belirlenemediğinde şüpheli kalan bu halin sanık lehine 5237 sayılı TCK'nin 29. maddesinde düzenlenen haksız tahrik hükümlerinin uygulanmasını gerektirdiği halde bu hususun karar yerinde tartışmasız bırakılması,
+ç) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas- 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafii ve katılan vekilinin temyiz sebepleri bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme uygun olarak BOZULMASINA, 22.09.2020 tarihinde oy birliğiyle karar verildi.
