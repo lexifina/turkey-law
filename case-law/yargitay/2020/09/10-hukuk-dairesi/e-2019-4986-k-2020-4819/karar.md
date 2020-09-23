@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2019/4986 E. , 2020/4819 K.
+
+"İçtihat Metni"Mahkemesi : Karşıyaka 2. İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kısmen kabulüne dair verilen karara karşı fer’i müdahil Kurum vekili tarafından istinaf yoluna başvurulması üzerine, İzmir Bölge Adliye Mahkemesi 10. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+İzmir Bölge Adliye Mahkemesi 10. Hukuk Dairesince verilen kararın, fer’i müdahil Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+7201 sayılı Tebligat Kanunu'nun 35. maddesinde; "Kendisine veya adresine kanunun gösterdiği usullere göre tebliğ yapılmış olan kimse, adresini değiştirirse, yenisini hemen tebliği yaptırmış olan kaza merciine bildirmeye mecburdur. Bu takdirde bundan sonraki tebliğler bildirilen yeni adrese yapılır.
+(Değişik fıkra: 11/1/2011-6099/9 md.) Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır.
+(Değişik: 19/3/2003-4829/11 md.) Bundan sonra eski adrese çıkarılan tebliğler muhataba yapılmış sayılır.
+(Ek: 6/6/1985 - 3220/12 md.; Değişik fıkra: 11/1/2011-6099/9 md.) Daha önce tebligat yapılmamış olsa bile, tüzel kişiler bakımından resmî kayıtlardaki adresleri esas alınır ve bu madde hükümleri uygulanır...." hükmü öngörülmüştür.
+... İnş. ve Tic. Ltd Şti. unvanlı işveren şirket hakkında verilen kararın Tebligat Kanunu 35. maddeye göre tebliğ edildiği, işyeri sicillerine bakıldığında ... İnş. ve Tic. Ltd. Şti. unvanlı “...” ve “...” sicilli iki ayrı işyerinin olduğu, eldeki dosyada tespite konu çalışmaların ... sicilli işyerinde geçtiğinden bahisle husumetin yönlendirildiği anlaşılmakla; “...” sicilli işyerine ait adresi araştırılarak, gerekçeli kararın tebliğ edildiği adresle aynı ise işlemsiz iadesi, başka bir adres olduğunun anlaşılması halinde, bu adrese yöntemince tebliği sağlanarak, temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra, GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 23.09.2020 gününde oybirliğiyle karar verildi.
