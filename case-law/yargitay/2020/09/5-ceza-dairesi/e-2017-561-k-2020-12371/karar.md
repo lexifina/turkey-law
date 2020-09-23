@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2017/561 E. , 2020/12371 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma ve icbar suretiyle irtikap (her iki sanık için de ikişer kez)
+HÜKÜM : Sanıklardan ... hakkında icbar suretiyle irtikaba teşebbüs suçundan mahkumiyet, ... hakkında kişiyi hürriyetinden yoksun kılma suçu ile sanık ... hakkında üzerine atılı suçlardan beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Sanıklar haklarında kişiyi hürriyetinden yoksun kılma suçundan açılan kamu davasında katılan sıfatını alabilecek surette doğrudan zarar görmesi söz konusu olmayan, bu nedenle bahse konu suçtan kurulan hükümleri temyiz etme hakkı bulunmadığı anlaşılan Emniyet Genel Müdürlüğünün vekili aracılığı ile yapmış olduğu temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 317. maddesi uyarınca REDDİNE, temyiz dilekçelerinin içeriklerine göre incelemenin suçtan zarar gören vekilinin irtikap suçundan verilen beraat, sanık ... müdafi ile O yer Cumhuriyet savcısının anılan suçtan verilen mahkumiyet hükümlerine yönelik temyiz itirazlarıyla sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+İrtikap suçundan CMK'nın 260/1. maddesine göre katılan sıfatını alabilecek surette zarar görmüş olan İçişleri Bakanlığının bu sıfatının gereği olarak CMK'nın 233 ve 234. maddeleri gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için duruşmadan haberdar edilmesi gerektiği halde, usulen dava ve duruşmalar bildirilmeden, davaya katılma ve Ceza Muhakemesi Kanununun mağdur ve katılanlar için öngördüğü haklardan yararlanma olanağı sağlanmadan yargılamaya devam edilerek yazılı şekilde hükümler kurulması,
+Kanuna aykırı, O yer C.Savcısı, suçtan zarar gören vekili ile sanık ... müdafin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sanıkların suçları arasındaki bağlantı ve iştirak ilişkisi de gözetilerek sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA 23/09/2020 tarihinde oy birliğiyle karar verildi.
