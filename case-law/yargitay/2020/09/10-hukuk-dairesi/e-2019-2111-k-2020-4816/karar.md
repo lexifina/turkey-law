@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2019/2111 E. , 2020/4816 K.
+
+"İçtihat Metni"Mahkemesi : İzmir 1. İş Mahkemesi
+
+Dava, 2926 sayılı Yasa kapsamında sigortalı olduğunun tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kısmen kabulüne dair verilen karara karşı davalı Kurum vekili tarafından istinaf yoluna başvurulması üzerine, İzmir Bölge Adliye Mahkemesi 10. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+İzmir Bölge Adliye Mahkemesi 10. Hukuk Dairesince verilen kararın, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Eldeki dosyada, davacı 01.06.1986 ile 31.08.1994 tarihleri arasında 2926 sayılı Yasa kapsamında sigortalılığının tespitini istemiş olup Kurumca 31.03.1986 tarihli intikal eden giriş bildirgesine istinaden 01.01.1986 tarihinin tescil tarihi olarak kabul edildiği, 31.12.2007 tarihli Bağ-Kur kaydının silinmesi istemli dilekçeye binaen 01.06.1986 itibari ile kaydının sona erdiği, davacının 30.06.1986, 30.12.1986, 28.12.1988, 28.06.1990, 25.12.1990, 03.01.1992, 08.12.1992, 31.08.1994 tarihlerinde prim ödemelerinin olduğu dosya kapsamından anlaşılmaktadır.
+Yukarıda belirtildiği üzere, 30.06.1986 ile 31.08.1994 tarihleri itibari ile yapılan prim ödemelerinin 01.01.1986 - 01.06.1986 arası zorunlu sigortalılık sürelerine ilişkin olup olmadığı, ilişkin ise tam olarak karşılayıp karşılamadığı, karşıladığı taktirde geriye kalan fazlaya ilişkin prim ödemesi var ise bunların hangi tarih itibari ile ve hangi tutarlarda olduğu hususu Kurum’dan sorularak alınacak cevabi yazılar dosyaya eklenerek gönderilmek üzere GERİ ÇEVRİLMESİNE, bu eksiklik giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 23/09/2020 gününde oybirliğiyle karar verildi.
