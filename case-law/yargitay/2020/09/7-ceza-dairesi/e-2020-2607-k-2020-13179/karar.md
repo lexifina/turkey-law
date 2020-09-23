@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2020/2607 E. , 2020/13179 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Beraat, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Katılan Gümrük İdaresi vekilinin temyiz isteminin incelenmesinde;
+Suç tarihi ve ele geçen eşyanın niteliğine göre, suçtan doğrudan zarar görmeyen Gümrük İdaresi'nin davaya katılma ve hükmü temyize yetkisi bulunmadığı gibi katılmasına karar verilmesi de hükmü temyiz yetkisi vermeyeceğinden, Gümrük İdaresi vekilinin vaki temyiz talebinin 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi gereğince REDDİNE,
+II) 5271 sayılı CMK'nun 260. maddesi gereğince, katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için yasa yollarının açık olduğu ve davadan haberdar edilmeyen müşteki Tarım ve Orman Bakanlığı vekilinin hükmü temyize hakkı bulunduğu belirlenerek yapılan incelemede;
+Temyiz süresi 7035 sayılı Yasanın 21. maddesi ile 15 gün olarak değiştirilmiş ise de Geçici 1. maddeye göre, bu Kanunun yürürlüğe girdiği tarihte ve sonrasında verilen kararlar hakkında uygulanacağı düzenlemesi de nazara alınarak; müşteki Tarım ve Orman Bakanlığı vekilinin, 31/12/2019 tarihinde usulüne uygun olarak tebliğ edilen hükmü CMUK'nun 310/1. maddesinde öngörülen bir haftalık yasal süresinden sonra 08/01/2020 tarihinde temyiz ettiği gözetilerek, Tarım ve Orman Bakanlığı vekilinin temyiz talebinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE,
+III) O Yer Cumhuriyet Savcısının temyiz isteminin incelenmesinde;
+Suç tarihinde yürürlükte bulunan 5237 sayılı TCK'nun 66. maddesinin 1. fıkrasının (e) bendine göre suç için asli dava zamanaşımı süresinin 8 yıl olduğu, zamanaşımını kesen en son işlem olan sanıkların savunmalarının alındığı 13.06.2011 ve 16.09.2011 tarihlerinden itibaren 8 yıllık asli dava zamanaşımının temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla O yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca hükmün BOZULMASINA, anılan maddeler uyarınca sanıklar hakkındaki davanın zamanaşımı nedeniyle 5271 sayılı CMK'nun 223/8. maddesine göre DÜŞÜRÜLMESİNE, dava konusu kaçak sigaraların 5607 sayılı Yasanın 13/1. maddesi delaletiyle TCK’nun 54/4. maddesi gereğince MÜSADERESİNE, 23/09/2020 tarihinde oy birliğiyle karar verildi.
