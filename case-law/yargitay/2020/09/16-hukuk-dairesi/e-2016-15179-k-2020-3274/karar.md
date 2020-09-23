@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/15179 E. , 2020/3274 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, ... İlçesi ... Köyü çalışma alanında bulunan 877 parsel sayılı taşınmaz, ifraz, taksim, tapu kaydı, vergi kaydı, harici satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle, ... oğlu ... adına tesbit edilmiştir. Davacı ... kızı ..., taşınmazın dayısı ...'e ait olduğunu ve satılmadığını ileri sürerek, tespite itirazda bulunmuştur. Mahkemece, usule ilişkin bozma ilamına uyulmak suretiyle yapılan yargılama sonunda davanın reddine, çekişmeli 877 parsel sayılı taşınmazın miras payları oranında davalı ... mirasçıları adlarına tapuya tesciline karar verilmiş; hüküm, davacı ... mirasçıları ... ve arkadaşları tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 23.09.2020 gününde oybirliği ile karar verildi.
