@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2018/3075 E. , 2020/2973 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf isteminin esastan reddi
+
+Karşıyaka 2. Ağır Ceza Mahkemesinin 01/02/2018 tarih, 2017/470 Esas 2018/32 Karar sayılı ilâmı ile nitelikli yağma suçundan verilen mahkûmiyet hükmüne karşı, sanıklar ... ve ... savunmanlarının, CMK'nin 272 ve müteakip maddeleri uyarınca istinaf kanun yoluna başvurmaları üzerine; İzmir Bölge Adliye Mahkemesi 8. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 17/05/2018 tarihli, 2018/692 Esas, 2018/937 Karar sayılı "İstinaf başvurularının ayrı ayrı esastan reddi'' kararına karşı, sanıklar ... ve ... savunmanları tarafından usûlüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçelerinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hâkimler Kurulunun takdirine göre; sanıklar ... ve ... hakkında kurulan hükmün usûl ve mevzuata uygun olduğu gerekçesiyle, “İstinaf başvurularının ayrı ayrı esastan reddine dair verilen karar”da hukuka aykırılık bulunmadığından, sanıklar ... ve ... savunmanlarının, temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, İzmir Bölge Adliye Mahkemesi 8. Ceza Dairesi'nin 17/05/2018 tarihli, 2018/692 Esas, 2018/937 Karar sayılı mahkûmiyet hükmünün istem gibi ONANMASINA, CMK'nin 7165 sayılı Kanun ile değişik 304. maddesi gereğince, dosyanın Karşıyaka 2. Ağır Ceza Mahkemesine; kararın bir örneğinin İzmir Bölge Adliye Mahkemesi 8. Ceza Dairesine gönderilmesine, 23.09.2020 tarihinde oy birliğiyle karar verildi.
