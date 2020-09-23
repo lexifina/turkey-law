@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2020/1069 E. , 2020/6968 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca Dairemizin kararına karşı kısmen DÜZELTİLEREK ONANMASI hakkında Daireden çıkan kararı kapsayan 10/12/2019 gün ve 2019/7599 Esas - 2019/20094 Karar sayılı ilama karşı davalı vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+- K A R A R -
+2942 sayılı Kamulaştırma Kanununun l4/3. maddesi gereğince, kamulaştırma davalarında paydaşlar arasında zorunlu dava arkadaşlığı yoktur.
+Davalılardan her biri için hükmedilen miktar 19.680,00-TL'den azdır. Dairemiz karar tarihinde yürürlükte bulunan HUMK'nun 5219 sayılı Yasa ile değişik 440.maddesi uyarınca, miktar ve değeri 19.680,00-TL'den az olan davalara ait hükümlerin onanmasına veya bozulmasına ilişkin Yargıtay kararlarına karşı karar düzeltme yoluna gidilemez.
+Yukarıda açıklanan nedenle karar düzeltme dilekçesinin REDDİNE, 23/09/2020 gününde oybirliğiyle karar verildi.
