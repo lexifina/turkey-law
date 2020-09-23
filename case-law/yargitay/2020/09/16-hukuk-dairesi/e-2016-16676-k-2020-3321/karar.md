@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/16676 E. , 2020/3321 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Davacının dayandığı Eylül 1999 tarih ve 3 sıra numaralı tapu kaydının geldi kayıtlarından olan 18.12.1940 tarih ve 15 sıra numaralı tapu kaydının tesisinden itibaren tüm tedavüllerini gösterir şekilde ayrıntılı kayıtlar (eksiksiz ve tedavülleri birbiriyle bağlantılı olacak ve bilgisayar ya da daktilo ile yazılı şekilde) ile varsa kroki ve haritasının onaylı örneklerinin mahalli Tapu Müdürlüğünden (eski yazı tapu kayıtlarının Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından) ayrı ayrı sorulup getirtilmesi,
+2- Davacının dayandığı ... Asliye Hukuk Mahkemesinin 1971/119-1978/372 Esas, Karar sayılı dava dosyası ile, davalı tarafın dayandığı aynı mahkemenin 1973/205-1977/44 Esas, Karar sayılı dava dosyasının,
+3- Davacının dayandığı Eylül 1999 tarih ve 3 sıra numaralı tapu kaydının kadastro sırasında revizyon gördüğü anlaşılan 160 ada 27 ve 177 ada 1 parsel sayılı taşınmazların kadastro tutanaklarının onaylı örnekleri ile, bu parseller hakkında görülen ... Kadastro Mahkemesinin 2009/29 Esas sayılı dava dosyasının,
+4- Dava konusu taşınmaza komşu olan 101 ada 1, 107 ada 1, 157 ada 5 ve 6 parsel sayılı taşınmazların kadastro tutanaklarının onaylı suretleri ile varsa dayanağını oluşturan kayıtların ve kadastro sonucu oluşan tapu kayıtlarının, tespitleri hükmen kesinleşmiş ise ilgili dosyaların mahkeme ilamları ile Yargıtay ilamlarının onaylı örneklerinin getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 23.09.2020 gününde oybirliğiyle karar verildi.
