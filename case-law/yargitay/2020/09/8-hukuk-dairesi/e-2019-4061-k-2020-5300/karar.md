@@ -1,0 +1,16 @@
+8. Hukuk Dairesi 2019/4061 E. , 2020/5300 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Alacak
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kısmen kabulüne karar verilmiş olup hükmün davacılar vekili ve davalı ... vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+KARAR
+Davacılar vekili, taraflar arasında yapılan protokol ile müşterek malik oldukları işhanlarına ait kiraların taraflar arasında eşit olarak paylaştırılacağını kararlaştırdıklarını, işhanını davalılardan Fahrettin’in kiraya verdiğini ve kiraları topladığını ancak 1992 yılından dava tarihine kadar müvekkillerine ödeme yapmadığını belirterek, ödenmeyen kira gelirlerinin payları oranında tahsilini talep etmiştir.
+Davalılar vekili, dava konusu taşınmazların bulunduğu Tarlabaşı bölgesinin çok suç işlenen bir bölge olduğunu ve binanın uzun süre boş kalması nedeniyle işgal edildiğini, binanın işgal edilmesini engellemek için bekçi tutulduğunu ve bazı bölümlerin kiraya verildiğini, davacıların kullanabileceği bağımsız bölümler de bulunduğunu ancak davacıların taşınmazlarla hiç ilgilenmediklerini belirterek davanın reddini savunmuştur.
+Mahkemece, davanın kısmen kabulüne karar verilmesi üzerine; hüküm, davacılar vekili ve davalılardan ... vekili tarafından temyiz edilmiştir.
+Dava, alacak isteğine ilişkindir.
+1.Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve ilâmda belirlenip dayanılan gerektirici sebeplere göre, davacı vekilinin temyiz itirazları yerinde değildir.
+2.Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve ilâmda belirlenip dayanılan gerektirici sebeplere göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazları yerinde görülmemiştir.
+3. Davalı vekilinin yargılama giderleri ve vekalet ücretine ilişkin temyiz itirazlarına gelince; mahkemece davanın kısmen kabul kısmen reddine karar verildiği halde, yargılama giderlerinin tamamının davalılardan ...’ya yükletilmesi ve reddedilen bölüm yönünden davalı taraf lehine nispi vekalet ücretine hükmedilmemiş olması doğru olmamıştır. Ne var ki, bu husus yeniden yargılamayı gerektirmediğinden HMUK'un 438/7. maddesi uyarınca kararın düzeltilerek onanması uygun görülmüştür.
+
+SONUÇ: Yukarıda 3. bentte açıklanan sebeple hüküm fıkrasının 5. bendinde “2.301,70 TL’nin” bölümünden sonra gelmek üzere, “davanın kabul/ret oranına göre hesaplanan 394,75 TL yargılama giderinin” bölümünün eklenmesine, 7. bentte “1.800 TL maktu” bölümünün kaldırılarak yerine “4.336,62 TL nispi” yazılmasına, hükmün 6100 sayılı HMK'nin Geçici 3. maddesi yollaması ile 1086 sayılı HUMK'un 438/7. fıkrası gereğince düzeltilmiş bu şekli ile ONANMASINA, davacılar vekilinin tüm, davalı vekilinin sair temyiz itirazlarının 1. ve 2. bentte gösterilen nedenlerle reddine, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 44,40 TL peşin harcın onama harcına mahsubu ile kalan 10,00 TL harcın davacılardan alınmasına, davalılardan alınan peşin harcın istek halinde iadesine 23.09.2020 tarihinde oy birliğiyle karar verildi.
