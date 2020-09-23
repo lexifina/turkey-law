@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/3316 E. , 2020/12368 K.
+
+"İçtihat Metni"
+
+Çocukların kullanıldığı müstehcen yayınları ülkeye sokmak, çoğaltmak satmak, nakletmek, ihraç etmek vs. suçundan sanık ... hakkında yapılan yargılama sırasında; Denizli 9. Asliye Ceza Mahkemesiyle Ankara 45. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Denizli 9. Asliye Ceza Mahkemesinin yetkisizlik kararı ile dosyanın Ankara 45. Asliye Ceza Mahkemesine gönderildiği, Ankara 45. Asliye Ceza Mahkemesinin karşı yetkisizlik kararı verdiği, Ankara 45. Asliye Ceza Mahkemesinin mahkemenin yetkisizliğine dair 18/03/2020 gün ve 2020/454 E. 2020/629 K. sayılı kararına karşı sanık müdafii tarafından itiraz edilmiş olduğu, bu itirazın, itiraz mercii olan Ankara Nöbetçi Ağır Ceza Mahkemesince usulünce incelenerek kararın kesinleşmesi sağlanmadan ve karar verilmeden dosyanın Dairemize gönderildiği, bu itibarla ortada çözümü gereken yetki uyuşmazlığının oluşmadığı anlaşıldığından, incelenmeyen dosyanın gereği için mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 23/09/2020 tarihinde oy birliğiyle karar verildi.
