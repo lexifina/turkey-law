@@ -1,0 +1,17 @@
+5. Hukuk Dairesi 2019/10183 E. , 2020/7006 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine Samsun Bölge Adliye Mahkemesinin 6. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte... 3. Asliye Hukuk Mahkemesinin 2018/74 E. - 2019/198 K. sayılı kararın Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun... Bölge Adliye Mahkemesi 6. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, taraf vekillerince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle... Bölge Adliye Mahkemesi 6. Hukuk Dairesinin istinaf başvurusunun esastan ret kararı kaldırıldıktan sonra... 3. Asliye Hukuk Mahkemesinin kararının incelenmesinde;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçeler göre; arazi niteliğindeki... İli, Bafra İlçesi, Şeyhulaş Mahallesi, 156 ada 4 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanunu'nun 11/1-f maddesi uyarınca gelir metodu esas alınarak değer biçilmesine ve tespit edilen bedelin davacı idarenin kıymet takdir komisyonu raporunda belirlenen kısmının hükmün kesinleşmesi beklenmeden, kalan kısmının ise Kamulaştırma Kanununun 7139 sayılı Kanun ile değişik 10. maddesi uyarınca karar kesinleştiğinde davalı tarafa ödenmek üzere bloke edilmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1-3'er aylık vadeli mevduatta nemalandırılmasına karar verilen fark bedel 165.070,79 TL davalıya karar tarihi itibariyle ödenemeyeceğinden, 2942 sayılı Kamulaştırma Kanununun 10/9.fıkrası uyarınca işletilecek yasal faizin bitiş tarihinin kararın kesinleşme tarihi olması gerektiği düşünülmeden tespit edilen kamulaştırma bedelinin tamamına karar tarihine kadar yasal faiz işletilmesine karar verilmesi,
+2-Avrupa İnsan Hakları Mahkemesinin 12055/17 numaralı başvuru sonucu verilen 23.10.2018 tarihli kararı ve Anayasa Mahkemesinin 2016/9364 başvuru numaralı, 01.06.2019 gün 30791 sayılı Resmi Gazete'de yayımlanan kararı da göz önüne alınarak davacı idare lehine vekalet ücretine hükmedilmesi
+Doğru değilse de; bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+a-Gerekçeli kararın 3 nolu bendindeki( karar tarihi arasında geçen süre için) ibaresinin çıkarılmasına yerine ( karar kesinleşinceye kadar) kelimelerinin yazılmasına,
+b-Gerekçeli kararın hüküm fıkrasının 10. bendinin hükümden çıkarılmasına
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin... Bölge Adliye Mahkemesi 6. Hukuk Dairesi'ne GÖNDERİLMESİNE, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 23/09/2020 gününde oybirliğiyle karar verildi.
