@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2020/2359 E. , 2020/13337 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında 4733 ve 5607 sayılı Yasalara muhalefet iddiası ile açılan kamu davasının yapılan yargılaması neticesinde, 27.02.2014 tarihinde 4733 sayılı Yasaya muhalefetten hükmün açıklanmasının geri bırakılmasına karar verildiği, bu karara karşı Gümrük İdaresi vekilinin yapmış olduğu itiraz üzerine Nevşehir Ağır Ceza Mahkemesi'nin 24.06.2014 tarihli ve 2014/607 Değişik İş sayılı kararı ile kamu zararı giderilmediğinden bahisle hükmün açıklanmasının geri bırakılması kararının kaldırıldığı ve Mahkemesince duruşma açılarak yeniden yapılan yargılama sonucunda da temyize konu 24.12.2015 tarihli hükmün kurulduğu anlaşılmakla,
+Suç tarihi ve ele geçen eşyanın niteliği nazara alındığında, sanığın eyleminin 4733 sayılı Yasaya muhalefet suçu kapsamında kaldığı, bu suçtan doğrudan zarar görenin ise Tütün ve Alkol Piyasası Düzenleme Kurumu olduğu, Gümrük İdaresi'nin davaya katılma hakkının olmadığı ve mahkemece katılmasına karar verilmesinin de yasa yollarını kullanma hakkını vermeyeceği, bu anlamda hükmün açıklanmasının geri bırakılmasına ilişkin 27.02.2014 tarihli hükme yönelik Gümrük İdaresi'nin değil, Tütün ve Alkol Piyasası Düzenleme Kurumu'nun itiraz hakkının bulunduğu, itiraz hakkı bulunmayan Gümrük idaresinin itirazı üzerine itiraz merciinin yazılı şekilde karar vermesinin mümkün olmadığı gözetilmeden, itiraz üzerine verilen karara dayanılarak yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden hükmün sair yönleri incelenmeksizin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 23.09.2020 tarihinde oy birliği ile karar verildi.
