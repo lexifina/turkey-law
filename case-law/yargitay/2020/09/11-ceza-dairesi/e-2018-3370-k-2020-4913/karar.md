@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2018/3370 E. , 2020/4913 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+a) TCK'nin 204/1. maddesi uyarınca hükmolunan temel cezadan, 62. madde uyarınca 1/6 oranında indirim yapılması sırasında sonuç cezanın 1 yıl 8 ay hapis yerine hesap hatası yapılarak 1 yıl 4 ay hapis olarak belirlenmesi suretiyle eksik ceza tayini,
+b) Suç tarihi itibarıyla engel mahkûmiyeti bulunmayan, yargılama sürecindeki davranışları ile geçmişi lehine takdiri indirim nedenleri sayılan, hakkındaki mahkûmiyet hükmü ertelenen sanık hakkında, hüküm tarihinden önce 08.02.2008 günlü 26781 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Kanun'un 562. maddesiyle değişik 5271 sayılı CMK'nin 231. maddesi gereğince ertelemeye göre daha lehe bulunan ve öncelikli değerlendirilmesi gereken “hükmün açıklanmasının geri bırakılması”na karar verilip verilmeyeceği hususunun kararda tartışmasız bırakılması,
+c) 5237 sayılı TCK'nin 54. maddesi uyarınca iyi niyetli üçüncü kişilere ait olmamak koşuluyla, kasıtlı bir suçun işlenmesinde kullanılan veya suçun işlenmesine tahsis edilen ya da suçtan meydana gelen eşyanın müsadere edilebileceği, müsadereye konu ... plakalı aracın özellikleri yönünden tespiti yaptırılarak sahibi araştırılıp aracın iyi niyetli üçüncü kişiye ait veya çalıntı olup olmadığı belirlenip sahibine iadesi; sahibinin belirlenememesi halinde 2918 sayılı Kanun gereğince idari yönden gereği yapılmak üzere idari birimlere teslimi gerekip gerekmediği değerlendirilerek hukuki durumun takdir ve tayini gerekirken eksik araştırma sonucu aracın müsaderesine hükmolunması,
+d)Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olan ve kazanılmış hak kapsamına girmeyen 5237 sayılı TCK'nin 53. maddesinde düzenlenen hak yoksunluklarına hükmedilmemesi,
+Yasaya aykırı, sanık müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi gereğince BOZULMASINA, sonuç ceza miktarı itibarı ile sanığın kazanılmış hakkının saklı tutulmasına, 24.09.2020 tarihinde oy birliğiyle karar verildi.
