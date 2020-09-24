@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2020/2902 E. , 2020/7182 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 5. Hukuk Dairesinin istinaf isteminin esastan ret; kararına karşı davacı idare vekilince verilen temyiz dilekçesinin süresinde olmadığı gerekçesiyle Dairemizce reddine karar verilmiş olup bu kararına karşı davacı idare vekilince verilen dilekçe ile maddi hatanın düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkin davanın kabulüne dair karar davacı idare vekilince istinaf edilmiş, ... Bölge Adliye Mahkemesi 5. Hukuk Dairesinin esastan ret kararına karşı davacı idare vekilince verilen temyiz dilekçesinin süresinde olmadığı gerekçesiyle Dairemizce reddine karar verilmiş olup, bu karara karşı davacı idare vekilince maddi hatanın düzeltilmesi isteminde bulunulmuştur.
+Dosya kapsamındaki bilgi ve belgelere göre; ... Bölge Adliye Mahkemesi 5. Hukuk Dairesinin esastan ret kararının davacı idare vekiline 13.04.2018 tarihinde tebliğ edildiği, davacı idare vekilince UYAP sistemi üzerinden gönderilen dilekçe ile 19.04.2018 tarihinde kararın temyiz edildiği ve temyiz isteminin süresinde olduğu bu kez yapılan incelemede anlaşıldığından;
+Davacı idare vekilinin maddi hatanın düzeltilmesi isteminin kabulü ile, Dairemizin 08.10.2019 tarihli 2018/6936 esas ve 2019/15824 karar sayılı dilekçenin reddi kararının kaldırılmasına karar verildikten sonra yeniden yapılan incelemede; Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı davacı idare vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, davacı idare vekilince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle ... Bölge Adliye Mahkemesi 5. Hukuk Dairesinin esastan ret kararı kaldırıldıktan sonra, Baykan Asliye Hukuk Mahkemesinin 2015/335 Esas - 2017/23 Karar sayılı kararının incelenmesinde;
+Arsa niteliğindeki Siirt İli, Baykan İlçesi, Gümüşkaş Köyü 653 parsel sayılı taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine, dava konusu taşınmazın davalı adına olan tapu kaydının iptali ile yol olarak terkinine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Tespit edilen kamulaştırma bedeline 04.03.2016 tarihinden itibaren faiz işletilmesi gerekirken, faiz başlangıç tarihinin 14.02.2016 olarak hükümde belirtilmesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının (4) numaralı bendinde yer alan (14.02.2016) tarihinin hükümden çıkartılmasına, yerine (04.03.2016) tarihinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, HMK’nın 373/1. maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 5. Hukuk Dairesine GÖNDERİLMESİNE, 24/09/2020 gününde oybirliğiyle karar verildi.
