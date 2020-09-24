@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2020/5713 E. , 2020/11691 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+7201 sayılı Tebligat Kanunu’nun 10/2. maddesinin “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” hükmü ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntem benimsenmiş olması karşısında, önce bilinen en son adresi (bilinen bir adres yoksa ya da bilinen en son adres ile adres kayıt sistemindeki adres aynı ise MERNİS adresi olduğu belirtilmeksizin adres kayıt sistemindeki adresi) esas alınarak, Tebligat Kanunu’nun 21/1. maddesine göre tebliği yoluna gidilmesi, bu surette çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanun'un 21/2. maddesi uyarınca adres kayıt sistemindeki adresi bilinen en son adres olarak kabul edilmek ve tebligata, Tebligat Kanunu’nun 23/1-8 ve Tebligat Kanunu’nun Uygulanmasına Dair Yönetmeliğin 16/2. maddesi hükümlerine gereği, “Tebligat çıkarılan adres muhatabın adres kayıt sistemindeki adresi olduğundan, tebliğ imkansızlığı durumunda, tebligatın, Tebligat Kanunu'nun 21/2. maddesine göre bu adrese yapılması” gerektiği şerhi düşülmek suretiyle tebliğ işlemlerinin tamamlanması gerektiği gözetilmeksizin, sanığın yokluğunda verilen kararın tebliği için sanığın adresine doğrudan “MERNİS adresi” ibaresi düşülmek suretiyle çıkarılan ve Tebligat Kanunu’nun 21/2. maddesi gereğince yapılan gerekçeli karar tebliği işleminin usule aykırı olduğu anlaşılmakla, eski hale getirme talebinin kabulü ile temyiz inceleme isteminin süresinde olduğunun tespiti ile yapılan incelemede;
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de; bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık müdafinin yerinde görülmeyen temyiz sebeplerinin reddiyle hükmün ONANMASINA, 24.09.2020 gününde oy birliğiyle karar verildi.
