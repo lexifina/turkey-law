@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2020/6647 E. , 2020/9052 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM :İlk dereceli İstanbul Anadolu 7. Ağır Ceza Mahkemesi'nin 06/03/2018 tarih ve 2017/186 esas 2018/103 karar sayılı dosyası ile TCK’nın 158/1-h, 62, 53, 52/2-4 maddeleri uyarınca mahkumiyet hükmünün kaldırılması suretiyle, TCK’nın 158/1-h, 168/2, 62, 53, 52/2-4 maddeleri uyarınca mahkumiyet ile hükmün temyizi üzerine ek karar ile CMK 296/1 md uyarınca reddine ilişkin 21/06/2019 tarihli kararı
+
+Nitelikli dolandırıcılık suçundan İstanbul Anadolu 7. Ağır Ceza Mahkemesi'nin 06/03/2018 tarih ve 2017/186 esas 2018/103 karar ilamı ile sanığın mahkumiyetine ilişkin hükme yönelik yapılan sanık ve sanık müdafiinın istinaf başvurusu üzerine İstanbul Bölge Adliye Mahkemesi 21. Ceza Dairesi‘nce hükmün kaldırılarak sanık hakkında verilen 15/05/2019 tarih ve 2018/1474 esas, 2019/555 karar sayılı hükmün sanık tarafından temyiz edilmesi üzerine, İstanbul Bölge Adliye Mahkemesi 21. Ceza Dairesi’nin temyiz talebinin reddine dair verdiği ek karar sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-b. maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezalarını arttırmayan Bölge Adliye Mahkemesi kararlarının temyizi mümkün olmadığından, temyiz isteminin reddine dair 21/06/2019 tarih ve 2018/1474 esas, 2019/555 karar sayılı ek kararda bir isabetsizlik görülmediğinden, bu karara yönelik sanığın temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİNE, 24/09/2020 tarihinde oybirliğiyle karar verildi.
