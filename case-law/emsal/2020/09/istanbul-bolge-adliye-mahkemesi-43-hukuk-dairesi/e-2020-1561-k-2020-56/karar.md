@@ -1,0 +1,21 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+43. HUKUK DAİRESİ
+DOSYA NO: 2020/1561
+KARAR NO: 2020/56
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ:İSTANBUL ANADOLU 12. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 03/03/2020
+NUMARASI: 2019/555 Esas 2020/169 Karar
+DAVANIN KONUSU: Zayi Nedeniyle Çek İptali
+İSTİNAF KARAR TARİHİ: 24/09/2020
+Taraflar arasında görülen dava neticesinde ilk derece mahkemesince verilen hükmün davacı vekilince istinaf edilmesi üzerine düzenlenen rapor ve dosya kapsamı incelenip gereği görüşülüp düşünüldü;
+TARAFLARIN İDDİA VE SAVUNMALARININ ÖZETİ:
+DAVA: Davacı vekili dava dilekçesinde özetle; Müvekkilinin hamili olduğu, ... Ltd. Şti. Tarafından keşide edilen ... A.Ş'ye ait 2015 yılı -...-...-...-... numaralı 2016 yılına ait olan -...-...-...-..., 2017 yılına ilişkin ...-... ve 2018 yılına ait ... nolu çeklerin ayrıca ... ait 2016 yılına ait ... nolu ve 2018 yılına ait ...-...-... nolu çeklerin kaybolduğunu belirterek zayi nedeniyle iptaline karar verilmesini talep etmiştir.
+İLK DERECE MAHKEMESİ KARARI ÖZETİ: İlk Derece Mahkemesince; TTK 818/1-s maddesi, 757 ila 763. Maddeler ile 764/1. Maddesi uyarınca ancak kıymetli evrakların zayi olması durumunda iptale tabi olduğunun hüküm altına alındığı, henüz kıymetli evrak vasfını kazanmayan boş çek yapraklarının zayi nedeniyle iptale konu edilemeyeceği davacının talebe konu boş çek yapraklarıyla ilgili dava açmakta hukuki yararı bulunmadığı gerekçesiyle HMK 114/1-h ve 115/1. Maddesi uyarınca davanın dava şartı yokluğundan reddine karar verilmiştir. Bu karara karşı davacı vekilince istinaf başvurusunda bulunulmuştur.
+İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ: Davacı vekili istinaf başvurusu dilekçesinde; Dava konusu çeklerin müvekkili tarafından değil, ...Ltd. Şt. Tarafından keşide edildiğini, çek yapraklarında keşideci imzasının bulunduğunu, müvekkilinin bu çeklerin hamili olduğunu ve dava açmakta hukuki yararı bulunduğunu belirterek davanın reddine ilişkin kararın kaldırılmasını talep etmiştir.
+GEREKÇE: Dava, zayi nedeniyle çek iptali istemine ilişkindir. Dava konusu çeklerin, dava dışı ...Ltd. Şti. Tarafından keşide edildiği, keşidecinin imzasını taşıdığı ve bu çeklerin hamilinin de davacı olduğu ileri sürülmüştür. TTK 818/s maddesi yollamasıyla çekler hakkında da, TTK 757.maddesi ila 763.maddesi ve 764/1 maddesinde düzenlenen poliçe iptaline ilişkin hükümler uygulanacaktır. TTK 759/2. maddesinde, zayi davası açanın, çek elindeyken ziyaa uğradığını inandırıcı bir şekilde gösteren delilleri mahkemeye sağlamak ve senedin bir suretini ibraz etmek yahut senedin esas içeriği hakkında bilgi vermekle yükümlü olduğu ifade edilmiştir. Davacı vekilince çeklerin keşideci imzasını taşıyıp diğer unsurlarının boş olduğu bildirilmiştir. TTK 818/1-c maddesi yollamasıyla aynı yasanın 680. Maddesine göre, bir çekin kısmen doldurulması ya da sadece imzalanmış olması nedeniyle tedavüle çıkarılmasının mümkün ve geçerli olduğu kabul edilmelidir. Dava konusu çeklerin dava dışı keşideci imzasını taşıdığı ve davacının, çeklerin hamili olduğu anlaşıldığından davayı açanın keşideci olduğu ve çeklerin boş olduğu gerekçesiyle davanın hukuki yarar yokluğundan reddedilmesi yerinde görülmemiştir. Çeklerin hamili olan davacının bu davayı açmakta hukuki yararı bulunmaktadır. Açıklanan nedenlerle, HMK'nın 353(1) a-6 maddesi uyarınca ilk derece mahkemesinin kararının kaldırılmasına ve davanın yeniden görülmesi için dosyanın mahkemesine gönderilmesine dair aşağıdaki hüküm kurulmuştur.
+HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurususun KABULUNE,İstanbul Anadolu 12. Asliye Ticaret Mahkemesinin 03/03/2020 tarihli 2019/555 Esas- 2020/169 Karar Sayılı hükmünün HMK 353(1)a-6 gereği KALDIRILMASINA; 2-Davanın yeniden görülmesi için dosyanın kararı veren mahkemesine GÖNDERİLMESİNE, 3-Davacı tarafından yatırılan istinaf başvuru harcının hazineye gelir kaydına,istinaf karar harcının talep halinde ilk derece mahkemesince İADESİNE, 4-Davacı tarafça yapılan istinaf kanun yolu giderlerinin ilk derece mahkemesince esas hükümle birlikte yargılama giderleri içinde değerlendirilmesine, Dosya üzerinde yapılan inceleme sonunda HMK.353(1)a maddesi uyarınca KESİN olmak üzere oy birliği ile karar verildi. 24/09/2020
