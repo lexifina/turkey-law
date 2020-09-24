@@ -1,0 +1,13 @@
+10. Ceza Dairesi 2020/5742 E. , 2020/4259 K.
+
+"İçtihat Metni"Mahkeme : ERZURUM Bölge Adliye Mahkemesi 3. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1- Doğubayazıt Ağır Ceza Mahkemesinin 08/01/2019 tarih 2018/207 esas ve 2019/9 karar sayılı mahkûmiyet hükmü
+2- İstinaf talebinin düzeltilerek esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edenin sıfatı, başvurusunun süresi, kararın niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınıp, sanık müdafiinin temyiz dilekçesinde belirttiği temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdani kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, 13/05/2018 tarihli eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenin dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Olay tutanağına göre üzerinde kullanma sınırları içerisindeki metamfetamin maddesi ve bu maddeyi kullanmaya yarar aparat ele geçirilen sanığın, yanında bulunan tanık ...’nin yere atmış olduğı metamfetamini kendisinin temin ettiğini beyan etmek suretiyle tanığın soyut beyanı dışında aleyhinde yeterli ve kesin delil bulunmadığı aşamada, ikrarıyla kendi suçunun ortaya çıkmasına hizmet ve yardım ettiğinin anlaşılması karşısında, hakkında TCK'nın 192/3. maddesi uyarınca etkin pişmanlık hükümlerinin uygulanması gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde olup, Erzurum Bölge Adliye Mahkemesi 3. Ceza Dairesinin, 23/05/2019 - 2019/718 esas ve 2019/867 sayılı kararı hukuka aykırı bulunduğundan, 5271 sayılı CMK'nın 302/2. maddesi uyarınca, BOZULMASINA, suçun niteliğine, tutuklu kalınan süreye, bozma sebebine ve tutuklama koşullarında bir değişiklik bulunmamasına göre sanık hakkındaki tahliye talebinin/taleplerinin reddine, 28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Doğubayazıt Ağır Ceza Mahkemesine, kararın bir örneğinin Erzurum Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmesine, 24/09/2020 tarihinde oybirliğiyle karar verildi.
