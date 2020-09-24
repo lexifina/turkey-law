@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2017/885 E. , 2020/3396 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... İlçesi ... Mahallesi çalışma alanında bulunan 104 ada 102 parsel sayılı 5.074,72 metrekare yüzölçümündeki taşınmaz, ham toprak vasfıyla tespit ve tescil edilmiş, aynı çalışma alanında yer alan 104 ada 111 parsel sayılı 616,71 metrekare yüzölçümündeki taşınmaz ise, mera vasfıyla sınırlandırılarak özel siciline kaydedilmiştir. Davacı ..., irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak, tapu iptali ve taşınmazların muris babası Musa Şencan adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı fazla yatırılan bakiye temyiz karar harcının temyiz edene iadesine, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 24.09.2020 gününde oybirliği ile karar verildi.
