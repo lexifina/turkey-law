@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/15536 E. , 2020/3418 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro Müdürlüğü'nce talep üzerine 3402 sayılı Kadastro Kanunu'nun 41. maddesi uyarınca yapılan düzeltme işlemi sırasında, ... İlçesi ... Köyü çalışma alanında bulunan ve tapuda ... ve müşterekleri adına kayıtlı olan 1929 ada 10 parsel sayılı 162,26 metrekare yüzölçümündeki taşınmaz, 166.85 metrekare yüzölçümlü olarak; tapuda davacının hissedarı olduğu 1929 ada 52 parsel sayılı 481,66 metrekare yüzölçümündeki taşınmaz ise 477,07 metrekare yüzölçümlü olarak belirlenerek tapu kaydında düzeltme yapılmasına karar verilmiştir. Davacı ..., düzeltme işlemi sırasında kendisine ait taşınmazın yüzölçümünün eksildiği ve eksikliğin davalılara ait 1929 ada 10 parsel sayılı taşınmazdan kaynaklandığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, karar düzeltme yolu kapalı olmak üzere, 24.09.2020 gününde oybirliği ile karar verildi.
