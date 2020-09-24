@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2020/7868 E. , 2020/9076 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Dolandırıcılık suçundan sanığın beraatine ilişkin hüküm, O yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dairemizin bozma ilamı doğrultusunda dosyanın uzlaştırma bürosuna gönderildiği, ancak; uzlaştırmanın sağlanamadığı belirlenerek yapılan incelemede;
+Sanığın ailesinin trafik kazası geçirdiğini ve taksi ücretini Yeşilova ilçesinde vereceğini belirterek taksicilik yapan katılana kendisini Yeşilova Devlet Hastanesi’ne götürmesini istediği, katılanın sanığı Yeşilova Devlet Hastanesi’ne getirdiği, sanığın beklemesini söyleyerek hastane binasına girdiği, aradan yaklaşık on dakika geçmesine rağmen sanığın dışarı çıkmaması üzerine katılanın hastaneye Yeşilova ilçesinde ağır bir trafik kazası olayı olup olmadığını sormasıyla böyle bir kazanın meydana gelmediğini öğrendiği, olayda daha sonra sanığın başka bir taksiye binerek olay yerinden uzaklaşmak istediği sırada, katılanın sanık hakkında ihbarda bulunarak yakalattığı, bu şekilde sanığın dolandırıcılık suçunu işlediği iddia edilen olayda; sanığın tevil yollu savunmaları, katılanın aşamalardaki istikrarlı beyanları, tanık anlatımları, uzlaştırmanın sağlanamadığına dair rapor ve dosya kapsamı birlikte değerlendirildiğinde; sanığın ailesinin trafik kazası geçirdiği ve taksi bedelini hastanede ödeyeceğini söylemek suretiyle baştan beri dolandırıcılık kastıyla hareket ederek, 210 TL. taksi bedeli kadar haksız menfaat temin ettiği, böylece atılı suçun sübut bulduğu anlaşılmakla; tebliğnamedeki onama yönündeki görüşe iştirak edilmeksizin, dolandırıcılık suçundan sanığın mahkumiyeti yerine yazılı şekilde beraat hükmünün tesisi,
+Bozmayı gerektirmiş, O yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 24/09/2020 tarihinde oybirliğiyle karar verildi.
