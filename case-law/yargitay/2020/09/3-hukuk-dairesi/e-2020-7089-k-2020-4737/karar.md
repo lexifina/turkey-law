@@ -1,0 +1,14 @@
+3. Hukuk Dairesi 2020/7089 E. , 2020/4737 K.
+
+"İçtihat Metni"MAHKEMESİ :TÜKETİCİ MAHKEMESİ
+
+Taraflar arasındaki tazminat davasının mahkemece yapılan yargılaması sonucunda, davanın reddine yönelik olarak verilen hükmün, süresi içinde davacı tarafından temyiz edilmesi üzerine; dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dava, konut satış sözleşmesinden kaynaklanan bağımsız bölüm ve ortak alanlardaki eksik iş ve ayıplı ifaya dayalı tazminat istemine ilişkin olup, Ankara Batı Ankara 2. Tüketici Mahkemesi’nin 24.3.2015 tarih, 2014/971 E.-2015/968 K. sayılı ilamı ile Ticaret Mahkemeleri’ne verilen görevsizlik kararı taraflarca temyiz edilmeksizin kesinleşmiş, dosya kendisine gelen Ankara 10. Asliye Ticaret Mahkemesince, 07.03.2018 tarih, 2018/157 E.-2018/184 K. sayılı ilam ile, davalı TOKİ yönünden Tüketici Mahkemelerinin görevi devam ettiği halde bu davalı yönünden de görevsizlik kararı verilmesinin hatalı olduğu gerekçesiyle TOKİ yönünden dosya tefrik edilerek Tüketici Mahkelerinin görevli olduğu gerekçesiyle karşı görevsizlik kararı verilmiştir.
+Yargı yerinin belirlenmesi amacıyla dosyanın gönderildiği Ankara Bölge Adliye Mahkemesi 13. Hukuk Dairesince 31.5.2018 tarih, 2018/761 E.-2018/715 K. sayılı ilam ile; davalı TOKİ yönünden Ankara Batı 2. Tüketici Mahkemesi’nin yargı yeri olarak belirlenmesine karar verilmiştir.
+Merce tayini kararı sonrası dosya kendisine gönderilen Ankara Batı 2. Tüketici Mahkemesince, esasa ilişkin yargılama yapılarak, davanın aktif husumetten reddine karar verilmiş; karar, davacı tarafından temyiz edilmiştir.
+5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 25 ve Geçici 2.maddeleri uyarınca kurulan Bölge Adliye Mahkemeleri, 07.11.2015 tarih ve 29525 sayılı Resmi Gazete'de yayımlanan karar ile 20.07.2016 tarihinden itibaren tüm yurtta göreve başlamıştır. 6100 sayılı HMK'nun Geçici 3.maddesinin 2.fıkrası uyarınca; Bölge Adliye Mahkemelerinin göreve başlama tarihinden sonra verilen kararlar hakkında, istinaf yoluna başvurulabilir.
+Dairemize gönderilen dava dosyasının Bölge Adliye Mahkemelerinin göreve başlama tarihinden sonra 10.12.2019 tarihinde karara bağlanmış olmasına ve öncesinde verilen görevsizlik kararları hakkında Ankara Bölge Adliye Mahkemesi 13. Hukuk Dairesi’nin 31.5.2018 tarih, 2018/761 E.-2018/715 K. sayılı ilamı ile Ankara Batı 2. Tüketici Mahkemesi’nin yargı yeri olarak belinlenmesine yönelik verilen karar bulunduğunun anlaşılmasına göre, kararın kanun yolu denetimi “İstinaf“ olup, görevli mercinin Bölge Adliye Mahkemesi olduğu anlaşıldığından, dosyanın ilgili Bölge Adliye Mahkemesine gönderilmek üzere işlemsiz olarak mahkemesine iadesine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle dosyanın ilgili Bölge Adliye Mahkemesine gönderilmek üzere mahkemesine İADESİNE, 24/09/2020 tarihinde oy birliğiyle karar verildi.
