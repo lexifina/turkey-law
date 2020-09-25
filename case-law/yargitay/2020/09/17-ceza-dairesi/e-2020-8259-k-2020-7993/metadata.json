@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "17. Ceza Dairesi",
+  "chamber_as_listed": "17. Ceza Dairesi",
+  "esas_no": "2020/8259",
+  "karar_no": "2020/7993",
+  "decision_date": "2020-09-25",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=608983300",
+  "source_id": "608983300",
+  "source_sha256": "f5a08b4fd47b84235749919c0b7c4bde0d6eba0088112bdd4d99cb8a21037fbd",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:608983300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
