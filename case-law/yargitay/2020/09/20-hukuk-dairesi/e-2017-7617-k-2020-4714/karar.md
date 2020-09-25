@@ -1,0 +1,6 @@
+(Kapatılan)20. Hukuk Dairesi 2017/7617 E. , 2020/4714 K.
+
+"İçtihat Metni"20.UKUKAİRESİ
+
+Yargıtayirinciaşkanlıkurulunun7/07/2020arihlie020/173ayılıararının1/4addesiereğince0.Hukukairesinin6.09.2020arihindeneçerlilmakzereAPATILMASINA,8.01.2020arihe1022ayılıesmiazetedeayınlananargıtayüyükenelurulunun3.01.2020arihe020/1ayılışbölümüararıle0.ukukairesineerileneuaireninrşivindeulunanuosyayıncelemeörevinin6.09.2020arihitibariyle6.HukukairesineYAPilişimistemizerindenevrineararerilmiştir.
+Buedenleşbuosyanın6.ukukairesineEVRİNEesasınınuekildeapatılmasınaararerildi.
