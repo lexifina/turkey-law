@@ -1,0 +1,6 @@
+(Kapatılan)17. Ceza Dairesi 2020/3060 E. , 2020/12221 K.
+
+"İçtihat Metni"
+
+Yargıtayirinciaşkanlıkurulu'nun7.07.2020arihlie020/173ayılıararının/4addesiereğince7.ezaairesi'nin6.09.2020arihindeneçerlilmakzereAPATILMASINA,8.01.2020arihe1022ayılıesmiazetedeayımlananargıtayüyükenelurulu'nun3.01.2020arihe020/1ayılışbölümüararıle7.ezaairesi'neerileneuaireninrşivindeulunanşlerin6.09.2020arihitibariyle.ezaairesi'neYAPilişimistemizerindenevrineararerilmiştir.
+uedenleşuosyanın6.09.2020arihitibariyle.ezaairesi'neEVRİNEesasınınuekildeapatılmasınaararerildi.
