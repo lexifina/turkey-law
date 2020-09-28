@@ -1,0 +1,17 @@
+16. Ceza Dairesi 2019/3051 E. , 2020/4472 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Ankara 18. Ağır Ceza Mahkemesinin 03.04.2018 tarih ve 2017/39 - 2018/121sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : Sanıklar hakkında ayrı ayrı 5237 sayılı TCK'nın 314/2, 53/1-2-3, 58/9, 63 maddeleri ve 3713 sayılı Kanunun 5/1. maddesi uyarınca hükmedilen mahkumiyet kararlarına ilişkin istinaf başvurularının esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanık ... ... ve sanık ... müdafiinin temyiz dilekçelerinde ileri sürdükleri nedenler yerinde görülmediğinden sair temyiz itirazlarının esastan reddine, ancak;
+1- Sanıkların ilk derece mahkemesi kabulüne göre örgüt içindeki konumu göz önünde bulundurulduğunda; temel cezanın alt sınırdan uzaklaşılmak suretiyle hukuka, vicdana, dosya kapsamına uygun bir cezaya hükmedilmesi gerekirken, asgari hadden cezalandırılarak eksik ceza tayin edilmesi,
+2- TCK'nın 62/2. maddesinde takdiri indirim nedeni olarak; failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failinin geleceği üzerindeki olası etkileri gibi hususlar göz önünde bulundurulması gerektiği belirtilmiş olup; dosya kapsamına göre geçmişte suç işlediği tespit edilemeyen ve duruşma tutanaklarına olumsuz hali yansıtılamayan, soruşturma aşamasında kısmen de olsa suçun açığa çıkmasına yardımcı olacak şekilde ifade veren, ancak kovuşturma aşamasında önceki ifadelerinden dönen sanıklar hakkında etkin pişmanlık hükümlerinin uygulanmasına yasal olanak yok ise de; dosya kapsamına uygun bulunmayan yasal ve yerinde olmayan gerekçelerle TCK’nın 62. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+3- Sanık ...'in istinaf aşamasında 12.07.2018 tarihli dilekçesinde etkin pişmanlık hükümlerinden yararlanmak istediğini bildirmesi karşısında, duruşmada hazır edilerek etraflıca beyanları alınıp, verdiği bilgilerin örgüt içerisindeki kaldığı süre, örgütsel faaliyet ve konumuna uygun faydalı bilgiler olup olmadığı, eldeki bilgilerle örtüşüp örtüşmediği ilgili birimlerden sorulup değerlendirilerek sonucuna göre hakkında 5237 sayılı TCK'nın 221/4-2. maddesinde düzenlenen etkin pişmanlık hükümlerinin uygulanıp uygulanmayacağının tartışılmasında zorunluluk bulunması,
+4- Suç tarihinin temadinin kesildiği yakalanma tarihi olan “10.01.2017, 15.01.2017” tarihleri olarak yazılmaması,
+Bozmayı gerektirmiş, sanık ... ... ve sanık ... müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, bu sebeplerden dolayı CMK'nın 302/2. maddesi uyarınca hükümlerin BOZULMASINA, CMK’nın 307/5. maddesi uyarınca ceza süresi yönünden sanıkların kazanılmış haklarının saklı tutulmasına, sanıkların tutuklulukta geçirdiği süre, mevcut delil durumu, atılı suç için kanun maddelerinde ön görülen ceza miktarı gözetilerek tutukluluk hallerinin devamına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Ankara 18. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Ankara Bölge Adliye Mahkemesi 21. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.09.2020 tarihinde oybirliğiyle karar verildi.
