@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2020/18174 E. , 2020/9433 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli konut dokunulmazlığını bozma, kasten yaralama
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın yokluğunda verilen karar sanığın en son bildirdiği adrese muhatabın geciçi olarak dışarıya gittiğini beyan eden aynı adreste birlikte ikamet eden tebellüğe ehil ablası ...’a 20.04.2015 tarihinde tebliğ edildiği ve sanık ...’ın annesi tarafından imzalanarak sunulan ve ekinde sanığın annesine ait nüfus cüzdanı fotokopisi bulunan 21/04/2015 havale tarihli temyiz dilekçesi ile kararın temyiz edilmesi üzerine; 02/03/2020 tarihinde Dairemizce yapılan inceleme sonucu; sanığın, kararın tebliğ tarihinde yurt dışında olup olmadığı araştırılarak, yurt dışında olması halinde; yokluğunda verilen hükmün sanığa usulüne uygun olarak tebliğ edilmesi için mahalline iade edildiği, mahkemece yapılan araştırma ile sanığın, kararın tebliğ tarihinde yurt dışında olduğunun tespit edilmesi üzerine gerekçeli hükmün Berlin Başkonsolosluğu aracığıyla sanığa 18/06/2020 tarihinde usulüne uygun şekilde tebliğ edildiği ve sanık ...’ın hakkında nitelikli konut dokunulmazlığını bozma ve kasten yaralama suçlarından kurulan mahkumiyet hükümlerini 18/06/2020 tarihinde temyiz ettiğinin anlaşılması karşısında; sanık ...’ın hakkında nitelikli konut dokunulmazlığını bozma ve kasten yaralama suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz istemi ile ilgili ek tebliğname düzenlenerek Dairemize gönderilmesi için dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığı'na GÖNDERİLMESİNE, 28/09/2020 gününde oybirliğiyle karar verildi.
