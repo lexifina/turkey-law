@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2020/3289 E. , 2020/7305 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Arazi niteliğindeki... ilçesi, ... köyü , 131 ada 15 parsel sayılı taşınmaza gelir metodu esas alınarak değer biçilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine karar verilmesinde yöntem itibari ile bir isabetsizlik görülmemiştir.Ancak ;
+1-Dava konusu taşınmaza ilişkin daha önce aynı nedenle ... Asliye Hukuk Mahkemesinin 2010/82E, 2011/81K sayılı dosyası ile açılan davada, "..7.270,91m2’lik kısmın tapudan terkinine‘’ karar verilmiş, bu karar da Dairemizin denetiminden geçerek onandığı anlaşılmakla, eldeki davanın ... Asliye Hukuk Mahkemesinin 2010/82E, 2011/81K sayılı dosyası da dikkate alınarak karar verilmesi gerektiğinin gözetilmemesi,
+2-Bilirkişi kurulunca değerlendirmeye esas alınan münavebe ürünlerinin 2011 yılı itibarıyla ortalama verim miktarı ve ayrıntılı üretim giderini (harcama kalemlerini tek tek) gösteren veri cetveli İlçe Tarım ve Orman Müdürlüğünden getirtilip sermaye faizi, genel idarecilik giderleri, tarla kirası ve bilinmeyen masraflar kalemlerinin üretim masraflarına dahil edilmeyeceği dikkate alınarak ve Dairemizin denetiminden geçen ... Asliye Hukuk Mahkemesinin 2010/82E, 2011/81K sayılı dosyası ile birlikte hükme esas alınan bilirkişi kurulu raporu denetlenmeden eksik inceleme ile hüküm kurulması,
+3-Dava konusu taşınmazın kamulaştırmadan arta kalan kısmında değer azalış bedeline hükmedilmesi gerekip gerekmediği denetlenmeden eksik inceleme ile yazılı şekilde karar verilmesi,
+Doğru olmadığı gibi;
+4)7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince, bozma sonrası bankaya hak sahibi adına yatırılacak bedelde artış olması halinde bu kısım için; 7139 sayılı Kanun ile yapılan değişiklik hükümlerine göre işlem yapılması gerektiğinden,
+Hükmün açıklanan nedenlerle taraf vekillerinin temyiz isteminin kabulü ile BOZULMASINA, davacıdan peşin alınan harçların iadesine, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 28/09/2020 gününde oybirliğiyle karar verildi.
