@@ -1,0 +1,18 @@
+10. Ceza Dairesi 2020/5971 E. , 2020/4406 K.
+
+"İçtihat Metni"Mahkeme : İZMİR Bölge Adliye Mahkemesi 17. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1) Mahkûmiyet; İzmir 1. Ağır Ceza Mahkemesinin 13.09.2018 tarih – 2018/40 esas ve 2018/297 karar
+2) İstinaf Başvurularının Düzeltilerek Esastan Reddi; İzmir Bölge Adliye Mahkemesi 17. Ceza Dairesi’nin 05.04.2019 tarih 2018/2575 esas ve 2019/692 karar sayılı ilam
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanıklar Eşref ve ... müdafileri süresinde duruşma talebinde bulunmuş iseler de; dosya kapsamı dikkate alınarak 5271 sayılı CMK'nın 299. maddesinin 1. fıkrası uyarınca sanıklar Eşref ve ... hakkındaki inceleme takdiren duruşmasız olarak yapılmıştır.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık ... müdafileri ve sanık ... müdafiinin temyiz dilekçelerindeki temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek yapılan incelemede,
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilen dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1) Sanıklara verilen adli para cezasının TCK’nın 52/4. maddesi uyarınca 20 eşit taksit halinde ve birbirini izleyen birer ay ara ile tahsiline, taksitlerden birisinin zamanında ödenmemesi halinde geri kalan kısmının tamamının bir defada tahsil edilmesine karar verildikten sonra, kararda "ödenmeyen adli para cezasının hapse çevrileceği ihtarına" yer verilmeyerek TCK’nın 52/4. maddesinin son cümlesine aykırı davranılması,
+2) TCK'nın 53. maddesinin uygulanması açısından, 7242 sayılı kanunla yapılan değişiklikler nedeniyle sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafileri ve sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden CMK'nın 302. maddesi gereğince hükümlerin BOZULMASINA, ancak bu durumun yeniden duruşma yapılmaksızın aynı Kanun'un 303. maddesi gereğince düzeltilmesi mümkün bulunduğundan, ilk derece mahkemesi hükmünün;
+1) Hüküm fıkralarında, ‘adli para cezasının taksitlendirilmesine ilişkin kısmında “ bir defada tahsil edilmesine” ibaresinden sonra gelmek üzere “ ve ödenmeyen adli para cezasının hapse çevrileceğinin ihtarına,” ibaresinin eklenmesi,
+2) TCK’nın 53. maddesi uyarınca hak yoksunluklarının uygulanmasına ilişkin kısım hüküm fıkrasından çıkarılarak, yerine “Anayasa Mahkemesi'nin 08.10.2015 tarihli iptal kararı ve 7242 sayılı Kanun'la yapılan değişiklikler sonrası oluşan duruma göre, sanıklar hakkında TCK'nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına,” ibarelerinin yazılması,
+Suretiyle diğer yönleri usul ve kanuna uygun olan Bölge Adliye Mahkemesi hükmüne yönelik TEMYİZ İSTEMİNİN DÜZELTİLEREK ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanıklar hakkındaki salıverilme taleplerinin reddine, 28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın İzmir 1. Ağır Ceza Mahkemesine; kararın bir örneğinin İzmir Bölge Adliye Mahkemesi 17. Ceza Dairesine gönderilmesine, 28/09/2020 tarihinde oy birliği ile karar verildi.
