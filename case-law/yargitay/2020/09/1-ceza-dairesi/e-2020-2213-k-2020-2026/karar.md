@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2020/2213 E. , 2020/2026 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Ölüme sebebiyet verecek şekilde kasten yaralamak
+HÜKÜM : İlk dereceli... 1. Ağır Ceza Mahkemesinin 26/10/2017 tarih 2017/77 esas, 2019/193 karar sayılı kararıyla sanık ... hakkında, kasten yaralama sonucu öldürme suçundan, TCK'nin 87/4-1. cümle, 53. maddeleri uyarınca 10 yıl hapis cezası cezalandırılmasına ilişkin mahkumiyet hükmünü inceleyen ... Bölge Adliye Mahkemesi 4. Ceza Dairesinin istinaf talebini esastan reddi üzerine yapılan temyiz incelemesi sonucu verilen bozma kararına uyarak bu defa istinaf talebini kabul ile sanığın TCK'nin 87/4-2. cümle, 62/1, 53. maddeleri uyarınca 10 yıl 10 ay hapis cezası ile cezalandırılmasına dair kararı.(Bozma sonrası)
+TEMYİZ EDENLER : Sanık ... müdafii, katılanlar ... ve ... vekili
+
+TÜRK MİLLETİ ADINA
+
+5271 sayılı Kanunun 299. maddesinin birinci fıkrasının birinci cümlesinde yer alan ''sanığın veya katılanın temyiz başvurusundaki istemi üzerine veya re'sen duruşma yoluyla yapar'' ibaresi 20.11.2017 tarih 696 sayılı Kanun Hükmünde Kararnamenin 100. maddesi ile ''uygun görmesi halinde duruşma yoluyla yapabilir'' şeklinde değiştirildiğinden, sanık müdafiinin, duruşmalı inceleme talebinin takdiren reddine karar verilmiştir.
+Sanık ...’in maktul ...’a yönelik kasten yaralama sonucu ölüme sebep olma suçundan TCK’nin 87/4 ve 62. maddeleri uyarınca 10 yıl 10 ay hapis cezası ile cezalandırılmasına ilişkin ... Bölge Adliye Mahkemesi 4. Ceza Dairesinin, bozma üzerine kurulan, 28.11.2019 gün ve 2019/1007 esas, 2019/3669 sayılı kararında isabetsizlik görülmemiş olduğundan; sanık müdafii, beraat kararı verilmesi gerektiğine, haksız tahrik bulunduğuna, katılanlar vekilinin, takdiri indirim maddesinin uygulanmaması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının, tebliğnamedeki düşünceye uygun olarak, 5271 sayılı CMK'nin 302/1. maddesi uyarınca ESASTAN REDDİNE, sanık hakkında tayin olunan ceza miktarı ile tutuklu kaldığı süre dikkate alınarak sanık müdafiinin tahliye talebinin reddine, aynı Kanunun 304/1. maddesi uyarınca dosyanın... 1. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ... Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28/09/2020 gününde oy birliği ile karar verildi.
