@@ -1,0 +1,6 @@
+3. Ceza Dairesi 2020/17431 E. , 2020/11981 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten Öldürmeye Teşebbüs
+HÜKÜMLER :1)Sanık hakkında kasten yaralama suçundan mahkumiyete dair; ... 1. Ağır Ceza Mahkemesinin 22.02.2017 gün ve 2016/90 Esas, 2017/49 Karar sayılı kararı
+2) İstinaf başvurusunun kabulü ile yeniden hüküm kurulmak suretiyle sanığın kasten öldürmeye teşebbüs suçundan mahkumiyetine dair; ...Bölge Adliye Mahkemesi 1. Ceza Dairesinin 27.10.2017 gün ve 2017/1032 Esas, 2017/1730 Karar sayılı kararı Dava konusu kasten öldürmeye teşebbüs (TCK'nin 81, 35/2. maddeleri) eylemi için mahkeme kararındaki kanuni nitelendirmeye ve uygulanan kanun maddelerine göre; hükme yönelik temyiz sebeplerinin incelenmesi, 28.06.2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 31. maddesi ile değişik 2797 sayılı Yargıtay Kanunu'nun 14. maddesi ve Yargıtay Büyük Genel Kurulunun 28.01.2020 tarih ve 31022 sayılı Resmi Gazete'de yayımlanarak 01.02.2020 tarihinde yürürlüğe giren 23.01.2020 tarih ve 2020/1 sayılı kararı uyarınca Yüksek Yargıtay 1. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE ve dosyanın ilgili Daireye GÖNDERİLMESİNE, 28.09.2020 gününde oy birliğiyle karar verildi.
