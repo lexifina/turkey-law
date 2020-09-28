@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2020/4975 E. , 2020/7431 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın dava şartı yokluğu nedeniyle usulden reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak fark bedelin bloke edilmesi için davacı idareye süre verilmiş, süresi içinde bedel bloke edilmediğinden davanın reddine karar verilmiş, hüküm, taraf vekillerince temyiz edilmiştir.
+Dava konusu taşınmazın bozma sonrası tespit edilen kamulaştırma bedeli ile bozma öncesi hüküm altına alınmış olan kamulaştırma bedeli arasındaki fark bedelin depo edilmesi için davacı idareye Kamulaştırma Kanununun 10/8. maddesi uyarınca usulüne uygun süreler verildiği halde, davacı idarece fark bedelin bloke edilmediğinden bahisle davanın reddine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1-) Mahkemece tescil hükmü yönünden kesin olmak üzere verilen ilk karar gereğince dava konusu taşınmazın davacı idare adına tescil edildiği gözetilmeksizin, davanın reddedildiği dikkate alınarak davacı idare adına kayıtlı dava konusu taşınmazın tapu kaydının iptali ile önceki maliki olan davalı adına tesciline karar verilmesi gerektiğinin düşünülmemesi,
+2-) Davacı idare tarafından ilk kararla depo edilen bedelin, davalı tarafça bankadan çekilmesine kadar varsa işlemiş olan mevduat faiziyle birlikte davacı idareye ödenmesine karar verilmesi gerekirken, bu hususta olumlu veya olumsuz bir hüküm kurulmaması,
+Doğru değil ise de; bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+a-) Gerekçeli kararın hüküm fıkrasına ayrı bir bent olarak (Dava konusu ... ili, ... ilçesi, ... Mahallesinde bulunan 11588 parsel sayılı 3.027,85 m² yüzölçümlü taşınmazın ... adına olan tapu kaydının iptali ile önceki malikleri olan davalılar adına tapuya tesciline) cümlesinin eklenmesine,
+b-) Gerekçeli kararın hüküm fıkrasına ayrı bir bent olarak (Bozma öncesi ve bozma sonrası depo edilen kamulaştırma bedellerinin davalı tarafından bankadan çekilmemiş ise davacı idareye iadesine, çekilmiş ise bankadan çekilmesine kadar varsa işlemiş mevduat faizi ile birlikte davalıdan alınarak davacı idareye verilmesine,) cümlesinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davalılardan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 28/09/2020 gününde oybirliğiyle karar verildi.
