@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2020/7469 E. , 2020/11862 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, kişilerin huzur ve sükununu bozma
+HÜKÜMLER : Mahkumiyetlere dair
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık hakkında kişilerin huzur ve sükununu bozma suçundan kurulan hükme yönelik sanığın temyiz talebinin incelenmesinde;
+Kişilerin huzur ve sükununu bozma suçunun oluşabilmesi için, kanun metninde yazılı bulunan telefon etme, gürültü yapma ya da aynı maksatla, hukuka aykırı bir davranışta bulunması bir kez yapmasının yeterli olmadığı, eylemin ısrarla tekrarlanması süreklilik arz etmesi ve sırf kişilerin huzur ve sükununu bozma saiki ile işlenmiş olmasının gerekeceği, somut olayda, sanığın alkollü bir şekilde müştekilerin evine giderek kapı ziline bastığı, müştekilerin polise haber verdiği, polis geldikten sonra, müşteki ... dışarı çıktığında da dava konusu olayın meydana geldiği anlaşılmakla, iddianame kapsamı ve mahkemenin kabulüne göre, suçun, ısrarla tekrarlanma, süreklilik arz etme ve sırf kişilerin huzurunu bozma saiki öğelerinin gerçekleşmediği görüldüğünden, unsurları oluşmayan suçtan, sanığın beraati yerine, yazılı biçimde mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA,.
+2) Sanık hakkında kasten yaralama suçundan kurulan hükme yönelik sanığın temyiz talebinin incelenmesinde;
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+a) Adli tıp kriterleri açısından kemik kırıklarının hayat fonksiyonlarına etkisinin hafif (1), orta (2-3), ağır (4-5-6) derece şeklinde sınıflandırılması ve 5237 sayılı TCK'nin 87/3. maddesinde kemik kırığının hayat fonksiyonlarına etkisine göre cezanın en fazla (1/2)'ye kadar artırımının öngörülmüş olması karşısında, sanığın eylemi neticesinde müştekinin vücudunda meydana gelen kemik kırığına ilişkin olarak düzenlenen ve hükme esas alındığı anlaşılan raporda, bahse konu kemik kırığının hayat fonksiyonlarına etkisinin Esas No: 2020/7469“hafif (1)” derece olduğunun belirtilmesi karşısında, sanık hakkında TCK'nin 3. maddesindeki cezada orantılılık ilkesine aykırı olarak sanığın cezasında (1/3) oranında artırım yapılması suretiyle fazla ceza tayini,
+b) İlk haksız hareket sanıktan gelmiş olmasına karşın, somut olayda koşulları oluşmadığı halde sanık hakkında TCK’nin 29. maddesinin uygulanması suretiyle eksik ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, sanık aleyhine temyiz bulunmadığından CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınmasına, 28.09.2020 gününde oy birliğiyle karar verildi.
