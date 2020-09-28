@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2020/2950 E. , 2020/5498 K.
+
+"İçtihat Metni"MAHKEMESİ : Kırıkhan 1. Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 03/08/2018 tarihinde verilen dilekçeyle tapu iptali ve tescil talep edilmesi üzerine yapılan duruşma sonunda davanın reddine dair verilen 03/12/2019 tarihli hükmün Adana Bölge Adliye Mahkemesince istinaf yoluyla incelenmesi davacı vekili tarafından talep edilmiştir. Adana Bölge Adliye Mahkemesi 4. Hukuk Dairesince istinaf talebinin usulden reddine dair verilen kararın davacı vekili tarafından temyiz edilmesi üzerine Adana Bölge Adliye Mahkemesi 4. Hukuk Dairesi tarafından 16/07/2020 tarihli ek kararı ile temyiz talebinin reddine karar verilmiştir. Temyiz talebinin reddine dair ek kararın davacı vekili tarafından temyiz edilmesi üzerine dosya ve içeriği incelenerek gereği görüşülüp düşünüldü.
+KARAR
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, temyiz olunan kararda yazılı gerekçelere ve özellikle dava değeri ve hükme esas alınan miktar 3.366,00TL itibari ile geçerli olan 2020 yılı için 72.070,00 TL’lik temyiz sınırının altında kaldığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun Adana Bölge Adliye Mahkemesi 4. Hukuk Dairesinin ek kararının ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 28/09/2020 tarihinde oy birliği ile karar verildi.Başkan
