@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2017/183 E. , 2020/3483 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Uygulama kadastrosu sırasında, ... İlçesi ... Mahallesi çalışma alanında ve tapuda ... adına kayıtlı bulunan eski 253 parsel sayılı 94.250,00 metrekare yüzölçümündeki taşınmaz, 2263 ada 4 parsel numarasıyla ve 80.790,52 metrekare yüzölçümlü olarak tespit edilmiştir. Davacı ..., uygulama kadastrosu sırasında adına kayıtlı bulunan 2263 ada 4 parsel sayılı taşınmazın yüzölçümünün azaldığını ileri sürerek, Kadastro Müdürlüğünü hasım göstermek suretiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, dava konusu taşınmazın uygulama tespiti gibi tesciline karar verilmiş; hüküm, davacı vekili ile davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Kadastro Müdürlüğü harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 28.09.2020 gününde oybirliği ile karar verildi.
