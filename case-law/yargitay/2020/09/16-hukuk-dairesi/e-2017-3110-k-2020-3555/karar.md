@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2017/3110 E. , 2020/3555 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen 29.09.2020 gün ve saatte temyiz eden ... mirasçıları vekili Avukat ... ile aleyhine temyiz istenilen ... vs. vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Temyiz incelemesi sırasında dosya içerisinde bulunmadığı anlaşılan,
+1- Gerekçeli karar, temyiz eden davacı ... ve ...’a tebliğ edilmiş ise, tebliğ belgesinin eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması; tebligat yapılmamışsa, durumun bildirilmesi; tebligat yapılmış ve temyiz süresi geçirilmişse, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi uyarınca yürürlükte bulunan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 432/4-5. maddeleri hükmü uyarınca işlem yapılması,
+2- Gerekçeli karar, davacı ..., ölü olduğu anlaşılan davacı ... mirasçıları ve ... mirasçılarından ..., ..., ... ve ...’a tebliğ edilmiş ise tebliğ belgesinin eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması; tebliğ edilmemiş ise, kararın adı geçenlere 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi; temyiz süresi geçtikten sonra, inceleme yapılmak üzere gönderilmesi,
+3- Müdahiller ... ve ... tarafından dava vekili ...’a, davalı ... mirasçıları tarafından Av. ...’ya vekalet verilmiş ise vekaletnamelerin aslı ya da onaylı örneğinin dosya içine konulması, vekalet verilmemiş ise durumun belgelendirilerek bildirilmesi,
+4- İş bu dosyanın tefrik edildiği ... Kadastro Mahkemesi’nin 1981/368 Esas sayılı dava dosyasının bu dosya içerisine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 29.09.2020 gününde oybirliğiyle karar verildi.
