@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2019/1041 E. , 2020/7567 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalılar vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince ilk derece mahkemesinin kararı kaldırılmak suretiyle yeniden hüküm kurulmasına ilişkin yukarıda gün ve sayıları yazılı kararının Yargıtayca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş; davalılar vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 29/09/2020 günü temyiz eden taraf vekillerinin yüzlerine karşı duruşmaya başlanarak, sözlü açıklamaları da dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince kabulü ile kapitalizasyon faizinin % 5 alınması gerektiğinden HMK'nun 353/1-b-3 maddesi uyarınca düzeltilerek yeniden esas hakkında hüküm kurulmasına dair verilen karar taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arazi niteliğindeki... ili ...,... Mahallesi 1283 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-f maddesi uyarınca gelir metodu esas alınarak değer biçilmesine ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine ilişkin ilk derece mahkemesince verilen karara karşı yapılan istinaf başvurusunun kapitalizasyon faizi yönünden düzeltilerek 6100 sayılı HMK'nun 353/1-b-3 maddesi uyarınca yeniden esas hakkında hüküm kurulmasında bir isabetsizlik görülmemiştir.
+Taraf vekillerinin aşağıdaki bent kapsamı dışındaki temyiz itirazları yerinde değildir. Şöyle ki;
+1-Kamulaştırılan dava konusu taşınmazın Hazine yerine idare adına tesciline karar verilmesi,
+2-Kamulaştırma Kanununun 7139 sayılı Kanun ile değişik 10. maddesi uyarınca fark bedelin davalıya karar tarihi itibariyle ödenemeyeceği gözönünde bulundurulduğunda, bu kısım için aynı yasanın 10/9. fıkrası uyarınca işletilecek yasal faizin bitiş tarihinin kararın kesinleşme tarihi olması gerektiği düşünülmeden yazılı şekilde karar tarihine kadar yasal faiz işletilmesine karar verilmesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Bölge Adliye Mahkemesi 5. Hukuk Dairesinin 2018/47-921 karar sayılı kararının
+a)5 nolu bendinde yazılı (davacı kurum) kelimelerinin çıkarılmasına, yerine (Hazine) kelimesinin yazılmasına,
+b)4. bendinde yazılı (Dairemiz karar tarihi olan 24/09/2018) kelime ve rakamlarının çıkarılmasına, yerine (kararın kesinleşme) kelimelerinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davalılardan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, Avukatlık Asgari Ücret Tarifesi gereğince 2.540,00-TL vekalet ücretinin davalıdan alınarak davacıya, 2.540,00-TL vekalet ücretinin de davacıdan alınarak davalıya verilmesine, 29/09/2020 gününde oybirliğiyle karar verildi.
