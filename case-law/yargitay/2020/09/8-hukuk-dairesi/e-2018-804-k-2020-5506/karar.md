@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2018/804 E. , 2020/5506 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapusuz Taşınmaz Tescili
+
+KARAR
+
+Hüküm davalı Hazine vekili tarafından temyiz edilmiş olup; davacılar vekili, 23.01.2018 tarihli gönderdiği temyize cevap dilekçesinde davanın kısmen kabulüne ilişkin kararın bozulmasını istemiştir.
+Davacılar vekilinin bahsi geçen dilekçesi katılma yoluyla temyiz dilekçesi niteliğindedir. Ancak temyiz karar harcı ile temyiz başvuru harcının yatırıldığına ilişkin herhangi bir tahsilat ya da para makbuzu dosya arasında bulunmamaktadır. Temyiz harcının kaynağı, 6100 sayılı HMK'nin geçici 3. maddesi yollamasıyla uygulanması gereken HUMK'un 434/2 maddesi ile 10.05.1965 tarihli ve 1965/1-1 sayılı Yargıtay İçtihadı Birleştirme Kurulu kararıdır. Bu nedenle, hükmü katılma yoluyla temyiz eden davacılar vekili temyiz karar harcı ile temyiz başvuru harcını yatırmışsa; buna ait tahsilat, saymanlık ya da para makbuzunun bulunarak dosya arasına konulması, temyiz karar harcı yatırılmamışsa; HUMK'un 434/3. maddesi gereğince temyiz karar harcını yatırması için muhtıra çıkarılması, verilecek 7 günlük kesin süre içerisinde temyiz karar harcının yatırılması, aksi halde temyizden vazgeçmiş sayılacağı hususunun muhtırada belirtilmesi; verilen kesin süre içinde istenen temyiz harcı tamamlanmadığı taktirde, Mahkemece başvurunun yapılmamış sayılmasına karar verileceği konusunda aynı biçimde muhtırada uyarı yapılması, tebliğ tarihinden itibaren 7 günlük kesin sürenin dolmasının beklenmesi; verilen kesin süre içinde harcın yatırılması halinde, dosyanın temyiz incelemesi için gönderilmesi; harcın yatırılmaması halinde Mahkemece, kararın temyiz edilmemiş sayılmasına karar verilerek 7 günlük temyiz süresinin beklenilmesi ve bu kararın temyiz edilmesi halinde temyiz incelemesi için Dairemize gönderilmek üzere dosyanın Mahal Mahkemesine GERİ ÇEVRİLMESİNE, 29.09.2020 tarihinde oy birliğiyle karar verildi.
