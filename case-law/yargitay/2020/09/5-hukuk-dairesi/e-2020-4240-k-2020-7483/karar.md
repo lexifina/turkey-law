@@ -1,0 +1,20 @@
+5. Hukuk Dairesi 2020/4240 E. , 2020/7483 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 04/02/2020 gün ve 2019/9377 Esas - 2020/1402 Karar sayılı ilama karşı davalı vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+- K A R A R -
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın terkini istemine ilişkin davada, mahkemece uyulan bozma kararı üzerine davanın kabulüne dair verilen hüküm taraf vekillerinin temyizi üzerine onanmış, bu karara karşı davalı vekilince karar düzeltme isteminde bulunulmuştur.
+Dosya içindeki bilgi ve belgelere Yargıtay ilamında yazılı gerekçelere göre davalı vekilinin sair karar düzeltme istekleri HUMK'nun 440.maddesinde yazılı nedenlerden hiçbirine uymadığından yerinde değildir. Ancak;
+1-7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince, bozma öncesi hüküm altına alınan bedele ilk karar tarihine kadar, bozma sonrası tespit edilen ve karar kesinleştiğinde hak sahibine ödenmesine karar verilen fark bedele kararın kesinleşme tarihine kadar faiz işletilmesi,
+2-Dava konusu taşınmazın tapu kaydında yeralan ipotek şerhinin hükmedilen bedele yansıtılması ve bu hususun resen gözetilmesi gerektiği, bu defa yapılan incelemede anlaşıldığından;
+Davalı vekilinin karar düzeltme isteminin bu yönden kabulü ile 04.02.2020 gün 2019/9377 E. 2020/1402 K. sayılı onama ilamının kaldırılmasına karar verildikten sonra yapılan incelemede;
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, taraf vekillerince temyiz edilmiştir.
+Dosyadaki bilgi ve belgelere göre; bozma ilamına uyularak yapılan inceleme sonucunda davanın kabulüne karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1-Dava konusu taşınmazın tapu kaydında yeralan ipotek şerhinin hükmedilen bedele yansıtılması gerektiğinin düşünülmemesi,
+2-7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince, bozma öncesi hüküm altına alınan bedele ilk karar tarihine kadar, bozma sonrası tespit edilen ve karar kesinleştiğinde hak sahibine ödenmesine karar verilen fark bedele kararın kesinleşme tarihine kadar faiz işletilmesi gerekirken yazılı şekilde bozma öncesi tespit edilmiş olan bedele yönelik faiz hükmü kurulmaması ve fark bedele son karar tarihine kadar yasal faiz işletilmesi
+Doğru değil ise de; bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+a) Gerekçeli kararın hüküm fıkrasın ayrı bir bent olarak (Dava konusu taşınmazın tapu kaydında yeralan ipotek şerhinin hükmedilen bedele yansıtılmasına,) cümlesinin yazılmasına,
+b)Gerekçeli kararın hüküm fıkrasının faize ilişkin 4. bendinin çıkartılmasına, yerine kamulaştırma davasının 4 ay içerisinde tamamlanmamış olması nedeniyle ilk kararda hüküm altına alınmış olan 22.391.586,83 TL kamulaştırma bedeline 12/10/2014 tarihinden ilk karar tarihi olan 16.09.2015 tarihine kadar, bozma sonrası fark bedel olarak hüküm altına alınıp karar kesinleştiğinde hak sahibine ödenmesine karar verilmiş olan 4.549.312,29 TL kamulaştırma bedeline ise 12/10/2014 tarihinden kesinleşme tarihine kadar yasal faiz işletilmesine.) paragrafının yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davalıdan peşin alınan karar düzeltme ve temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 29/09/2020 gününde oybirliğiyle karar verildi.
