@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2018/8014 E. , 2020/12427 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu görevinin usulsüz olarak üstlenilmesi
+HÜKÜM : Hükmün açıklanması suretiyle atılı suçtan mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanık hakkında kamu görevinin usulsüz olarak üstlenilmesi suçundan kamu davası açıldığı, yapılan yargılama neticesinde Bursa 9. Asliye Ceza Mahkemesince verilen 08/05/2012 tarihli ve 2011/580 Esas, 2012/892 sayılı Kararı ile hükmün açıklanmasının geri bırakılmasına karar verildiği, Bursa (Kapatılan) 6. Sulh Ceza Mahkemesi tarafından yapılan ihbar sonrasında mahkemece 18/12/2014 tarihli ve 2014/230 Esas, 2014/626 sayılı Karar ile hükmün açıklandığı, açıklanan kararın sanık tarafından temyiz edilmesi üzerine Dairemizin 18/02/2020 tarihli ve 2018/243 Esas, 2020/6245 Karar sayılı ilamıyla hükmün bozulmasına karar verildiği ancak hükmün açıklanmasının geri bırakılmasına ilişkin 08/05/2012 tarihli kararın, Bursa 1. Asliye Ceza Mahkemesi tarafından yapılan 16/09/2015 havale tarihli ihbar üzerine mahkemece bu kez 24/11/2015 tarihli ve 2015/692 Esas, 2015/994 sayılı Karar ile ikinci kez açıklandığı anlaşılmakla, ihbar üzerine açıklanan hükmün ikinci kez açıklanmasına yasal olanak bulunmadığından, Dairemizin 18/02/2020 tarihli ve 2018/243 Esas, 2020/6245 Karar sayılı ilamıyla bozulmasına karar verilmesi sonrasında 2020/248 Esas numarası ile yürütülen yargılamanın kesinleşip kesinleşmediğinin araştırılarak, kesinleşmişse sanık hakkında hüküm kurulmasına yer olmadığına karar verilmesi, kesinleşmemişse sonucuna göre değerlendirme yapılması gerektiği gözetilmeden, hükmün açıklanarak sanığın aynı eyleminden dolayı ikinci kez mahkumiyetine hükmolunması,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA 29/09/2020 tarihinde oy birliğiyle karar verildi.
