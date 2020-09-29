@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+40. HUKUK DAİRESİ
+TÜRK MİLLETİ ADINA
+BÖLGE ADLİYE MAHKEMESİ KARARI
+DOSYA NO: 2020/2068
+KARAR NO: 2020/3892
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL ANADOLU 7. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 21/01/2019
+NUMARASI: 2018/1515 Esas - 2019/51 Karar
+DAVANIN KONUSU: Trafik kazasından kaynaklanan hasar tazminatı
+KARAR TARİHİ: 29/09/2020
+Yukarıda yazılı İlk Derece Mahkemesi kararına karşı istinaf yasa yoluna başvurulması üzerine Dairemiz Heyetince yapılan müzakere sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ: Davacı vekili dava dilekçesinde özetle; müvekkilinin araç kiralama işiyle iştigal ettiğini, davalıların araç maliki, sürücüsü ve sigortalısı oldukları ... plaka sayılı aracın, müvekkili şirkete ait seyir halindeki ... plaka sayılı araca %100 kusurlu olarak çarpmak suretiyle hasara uğrattığını, değer kaybı ve kazanç kaybı bedelleri olmak üzere toplam 2.098,64 TL'nin ödememesi üzerine İstanbul Anadolu ... İcra Müdürlüğünün ... Esas sayılı dosyasıyla başlatılan icra takibine itiraz edildiğini belirterek itirazının iptaline karar verilmesini talep ve dava etmiştir. İlk Derece Mahkemesince yapılan yargılama sonucunda; "Davanın feragat nedeniyle reddine" karar verilmiştir. Bu karara karşı davacı vekili tarafından istinaf yasa yoluna başvurulmuştur. HMK'nın 341/2.fıkrasına göre miktar veya değeri Üçbin Türk Lirasını geçmeyen malvarlığı davalarına ilişkin kararlar kesindir. HMK'nın 341/4.fıkrasına göre ise alacağın tamamının dava edilmiş olması durumunda, kararda asıl talebinin kabul edilmeyen bölümü üç bin Türk Lirasını geçmeyen taraf, istinaf yoluna başvuramaz. Ayrıca HMK'nın ek 1. maddesinin 1. fıkrasında;" HMK'nın 341. maddesindeki parasal sınırın her takvim yılı başından geçerli olmak üzere, önceki yılda uygulanan parasal sınırların; o yıl için 04/01/1961 tarihli ve 213 sayılı Vergi Usul Kanunu'nun mükerrer 298. maddesi hükümleri uyarınca Maliye Bakanlığınca her yıl tespit ve ilan edilen yeniden değerleme oranında artırılması suretiyle uygulanır. Yeniden değerleme oranındaki artış sonucu yerel mahkeme hükmünün verildiği 2019 yılı için HMK'nın 341/2. maddesindeki kesinlik sınırı 4.400,00 TL olacaktır. Davacı vekili tarafından dosyaya ibraz edilen 02/01/2019 tarihli dilekçe ile dava açıldıktan sonra davalı tarafından taraflar arasındaki anlaşmaya istinaden 2.098,00 TL ödenmiş olduğunu ve davadan feragat ettiğini bildirmiştir. Bu halde davanın kabul ve ret edilen kısımlarının kararın verildiği tarih itibarıyla 2019 yılı için öngörülen kesinlik sınırının altında kalması nedeniyle, davacı vekilinin İlk Derece Mahkemesince verilen karar için HMK'nın 341/4.maddesi gereğince istinaf hakkı yoktur. Yerel mahkemece, karara karşı kanun yolunun açık olduğunun belirtilmesi de sonuca etkili değildir. Bu nedenle davacı vekilinin istinaf başvurusunun 352/1-b maddeleri gereğince reddine karar verilmiştir.
+KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin İlk Derece Mahkemesi kararına yönelik istinaf dilekçesinin, HMK'nın 352/1-b maddesi gereğince REDDİNE, 2-İstinaf incelemesi esastan yapılmadığından, istinaf başvurusu sırasında yatırılan istinaf karar harcının istek halinde mahkemesince yatırana iadesine, 3-İstinaf aşamasında yapılan masrafların istinaf eden üzerinde bırakılmasına, artan gider avansının İlk Derece Mahkemesince istinaf talebinde bulunana iadesine, 4-İstinaf incelemesi duruşmalı yapılmadığından, vekâlet ücreti hükmedilmesine yer olmadığına, Dosya üzerinde yapılan inceleme sonucunda, HMK'nın 362/1-a maddesi gereğince kesin olmak üzere oy birliği ile karar verildi. 29/09/2020
