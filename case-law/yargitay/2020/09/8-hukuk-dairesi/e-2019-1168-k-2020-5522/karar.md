@@ -1,0 +1,13 @@
+8. Hukuk Dairesi 2019/1168 E. , 2020/5522 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 19. Hukuk Dairesi
+DAVA TÜRÜ : İstihkak
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Eskişehir 1. İcra Hukuk Mahkemesinin 21.12.2017 tarihli ve 2017/541 Esas, 2017/756 Karar sayılı kararıyla davanın kabulüne karar verilmiş olup, Mahkeme hükmüne karşı davalı üçüncü kişi vekili ile davalı borçlu tarafından istinaf yoluna başvurulması üzerine Ankara Bölge Adliye Mahkemesi 19. Hukuk Dairesince istinaf başvurusunun reddine karar verilmiş, bu kez davalı üçüncü kişi vekili ile davalı borçlu vekili tarafından Bölge Adliye Mahkemesi kararının temyizi üzerine Dairece dosya incelendi, gereği düşünüldü;
+
+K A R A R
+
+26.09.2004 tarihli ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanuna paralel olarak, 2004 sayılı İcra ve İflas Kanunu'nun temyiz ve karar düzeltmeye ilişkin hükümlerinde değişiklik yaparak istinaf ve temyiz ile ilgili hükümlerini yeniden düzenleyen 18.03.2005 tarihli ve 5311 sayılı Kanun ile İcra İflas Kanunu'na eklenen Geçici 7. maddeye göre, 5311 sayılı Kanun hükümleri bölge adliye mahkemelerinin göreve başladığı 20.07.2016 tarihinden sonra verilen kararlar hakkında uygulanır.
+02.03.2005 tarihli ve 5311 sayılı Kanun'un 25.maddesi ile değişik 2004 sayılı İcra ve İflas Kanunu'nun 364/1.maddesine göre bölge adliye mahkemesi hukuk dairesince verilen ve miktar ve değeri on bin Türk Lirası’nı geçen nihai kararlara karşı temyiz yoluna başvurulabilir. Bu hükümde öngörülen kesinlik sınırı, 24.11.2016 tarihli ve 6763 sayılı Kanun'un 4. maddesi ile kırk bin Türk Lirası’na, 20.02.2019 tarihli ve 7165 Sayılı Kanun'un 1. maddesi ile de 28.02.2019 tarihinden itibaren elli sekiz bin sekiz yüz Türk Lirası’na çıkarılmıştır.
+İİK'nin 363/1. maddesinin (7) nolu bendinde temyiz edilebilecek kararlar arasında sayılan istihkak davalarında ve istihkak davalarına ilişkin takibin taliki kararlarında temyiz incelemesi yapılabilmesi için aynı fıkranın son cümlesinde yer verilen özel düzenlemeye göre icra mahkemesi kararının taalluk ettiği malın veya hakkın değerinin belirlenen bu miktarı geçmesi şarttır. Somut olayda, Bölge Adliye Mahkemesinin karar tarihine göre uyuşmazlık konusu değerin yukarıda belirtilen kesinlik sınırını geçmediği anlaşıldığından, mahkeme kararının temyiz kabiliyeti yoktur.
+SONUÇ: 5311 sayılı Kanunla değişik İİK’nin 364.maddesinin ikinci fıkrası ve 6100 sayılı HMK'nin 447 ve 366. maddelerinin göndermesi ile uygulanması gereken HMK'nin 352. maddesi uyarınca temyiz başvuru talebinin REDDİNE, peşin harcın istek halinde temyiz edenlere ayrı ayrı iadesine, 29.09.2020 tarihinde oy birliğiyle karar verildi.
