@@ -1,0 +1,48 @@
+T.C. Ankara Batı ASLİYE TİCARET MAHKEMESİ Esas-Karar No: 2019/741 Esas - 2020/455
+T.C.
+Ankara Batı
+ASLİYE TİCARET MAHKEMESİ KARAR
+TÜRK MİLLETİ ADINA
+
+ESAS NO : 2019/741 Esas
+KARAR NO : 2020/455
+
+HAKİM :
+KATİP :
+DAVACI :
+VEKİLİ :
+DAVALI : 1-
+VEKİLİ :
+DAVALI : 2-
+VEKİLİ :
+DAVALI : 3-
+VEKİLLERİ :
+DAVALI : 4-
+İHBAR OLUNAN:
+VEKİLİ :
+
+DAVA : Tazminat
+DAVA TARİHİ: 30/12/2019
+KARAR TARİHİ: 29/09/2020
+K. YAZIM TARİHİ: 27/10/2020
+
+Yukarıda tarafları yazılı davanın Mahkememizce yapılan açık yargılaması sonunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA :Davacı vekili dava dilekçesinde özetle; müvekkilinin 29/12/2017 tarihinde yolcu olarak bulunduğu, davalı ...A.Ş. firmasına ait ... plakalı otobüste, otobüs şoförü davalı ...'ın kusuru sebebiyle ölümlü ve yaralamalı trafik kazası meydana geldiğini, müvekkilinin de bu kazada ağır şekilde yaralandığını ve iş gücü kaybına uğradığını, müvekkilinin emekli öğretmen olduğunu ayrıca Osmanlıca ve Flemenkçe dilinde tercüman bilirkişilik yaptığını ancak tedavisi süresince çalışamadığını, davalı ...A.Ş.'nin müvekkilin içinde kazaya maruz kaldığı otobüsün maliki, davalı ...'ın otobüsün şoförü, davalı ...Sigorta A.Ş.(... A.Ş.)'nin otobüsün Zorunlu Trafik Sigortacısı, davalı ... Sigorta Şti'nin de ferdi kaza koltuk sigorta poliçesi kapsamında müteselsil olarak kazadan doğan zararlardan sorumlu olduklarını, davalı sigorta şirketlerine yapılan başvuru sonucunda davalı ...Sigorta A.Ş. tarafından müvekkili için %11 maluliyet oranı takdir edilerek kısmi ödeme yapıldığını, bu ödemenin 35.220,00 TL'sinin davacı ...'a, 7.714,00 TL'sinin vekiline ödendiğini ancak bu bedellerin müvekkilinin gerçek zararını karşılamadığını beyan ederek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik, işgücü kaybı için 10.000,00 TL, geçici ve sürekli işgücü kaybı tazminatı için 10.000,00 TL, efor kaybı tazminatı için 10.000,00T L, tedavi giderleri için 10.000,00 TL, bakım giderleri için 10.000,00 TL olmak üzere toplam 50.000,00 TL maddi tazminat ile, müvekkilinin yaşadığı üzüntü ve psikolojik travma nedeniyle 50.000,00 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsiline, davalılar araç maliki ve sürücü yönünden alacağa kaza tarihinden itibaren yasal faiz, davacı sigorta şirketleri yönünden ise temmerrüt faizi yürütülmesine karar verilmesini talep ve dava etmiştir.
+CEVAP :Davalı... A.Ş. vekili cevap dilekçesinde özetle; müvekkil şirketin merkez adresinin "... / Bursa" olması karşısında yetkili mahkemenin Bursa Mahkemeleri olması nedeniyle öncelikle yetkisizlik ve zamanaşımı yönünden davanın reddine karar verilmesi gerektiğini, esasa ilişkin olarak ise, öncelikle kazanın meydana geldiği koşulların ve kusur durumunun tespiti gerektiğini, kaza saatinde havanın alacakaranlık olması, meydana gelen kaza bakımından yolda aydınlatmanın, ışıklı sesli işaretin, trafik işaret levhasının bulunmaması, kazanın otobüsün teknik özelliklerinden ya da arızasından kaynaklanmaması gibi hususlar dikkate alındığında müvekkili şirketin kazanın meydana gelmesinde herhangi bir kusurunun bulunmadığını, davacı ...'ın seyahat esnasında emniyet kemeri takmayarak kaza nedeniyle meydana gelen neticeyi ağırlaştırması sebebiyle müterafik kusurlu olduğunu, davayı kabul anlamına gelmemek kaydıyla davacının uğradığını iddia ettiği maddi zararlarını ve miktarlarını kanıtlaması gerektiğini, ayrıca davacıya SGK tarafından geçici iş göremezlik ödeneği ya da başka herhangi bir gelir bağlanıp bağlanmadığının da sorgulanarak, talep edilen tazminat miktarından mahsup edilmesi gerektiğini, talep edilen manevi tazminat isteminin de hukuki dayanaktan yoksun ve fahiş olduğunu, işbu davanın akıbetinin müvekkili şirket ile SGK arasında rücu ilişkisi doğurabileceğinden; davanın SGK’ya ihbar edilmesi gerektiğini beyan ederek, davanın öncelikle esasa girilmeksizin yetki ve zamanaşımı itirazları doğrultusunda reddine, aksi halde davanın esastan reddine karar verilmesini talep etmiştir.
+Davalı ...Sigorta A.Ş. vekili cevap dilekçesinde özetle; sorumluluğu kabul anlamına gelmemek şartıyla ... plaka sayılı aracın müvekkil şirket nezdinde, ... poliçe numaralı, 23/02/2017-2018 vade tarihleri olmak üzere Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk (Trafik) Sigorta Poliçesi ile sigortalı olduğunu, Müvekkili şirketin ancak sigortalısının kazadaki kusuru oranında ve maddi zararın varlığı ispat edildiği takdirde, poliçe azami teminat limitiyle sınırlı olarak sorumlu olduğunu, bu nedenle öncelikle kusur ve maluliyet yönünden bilirkişi incelemesi yaptırılması gerektiğini, söz konusu kaza nedeniyle 21/03/2019 tarihinde 35.220,00 TL'si davacı ...'a, 7.214,00 TL'si vekiline olmak üzere toplam 42.434.00-TL tazminat ödemesi yapıldığını, dolayısıyla müvekkili şirketin söz konusu kaza ile ilgili sorumluluklarını yerine getirdiğini, davacının manevi tazminat taleplerinin ise sigorta kapsamı dışında olduğunu beyan ederek, davanın reddine karar verilmesini talep etmiştir.
+Davalı Anadolu Anonim Türk Sigorta Şirketi vekili cevap dilekçesinde özetle; ... plakalı aracın müvekkili şirket nezdinde ... no.lu 28.02.2017-05.02.2018 vadeli Birleşik Kasko (İhtiyari Mali Mesuliyet Klozu içeren) Sigorta Poliçesi ile sigortalı olduğunu, söz konusu poliçenin kombine - tek limit içermesi nedeniyle; davaya konu kazaya ilişkin olarak yapılan önceki ödemelerin toplam limiti tükettiğini, davayı kabul anlamına gelmemekle birlikte müvekkili şirketin sorumluluğunun sigorta poliçesindeki limitler ve sigortalıların kusuru ile sınırlı olduğunu, bu nedenle öncelikle kusur ve maluliyet yönünden bilirkişi incelemesi yaptırılması gerektiğini, maddi tazminat talepleri yönünden, sıralı sorumluluk gereği Zorunlu Mali Mesuliyet Sigorta poliçesinin teminatı tükenmeden Birleşik Kasko Sigorta Poliçesine başvurulamayacağından cihetle zararın öncelikle ...Sigorta (...Sigorta) A.Ş.'den karşılanması gerektiğini, bu nedenle müvekkili şirketin maddi tazminata ilişkin sorumluluğu bulunmadığını, talep edilen tazminatların olayın meydana geliş şekli, sigortalı aracın kusur durumu ve tarafların sosyal ekonomik durumu gözetildiğinde fahiş olduğunu, sigortalı araca atfı kabil bir kusur bulunmadığını, kazanın meydana geliş şekline göre davacının asli kusurlu olduğunu, sigortalı araca atfedilen kusuru kabul etmemekle beraber, bir an için iddia edildiği üzere sigortalı aracın kusurlu olduğu kabul edilse dahi, davacının iddia olunan zararın meydana gelmesinde ve artmasında müterafik kusurunun dikkate alınması gerektiğini, talep edilen manevi tazminat tutarının da fahiş olduğunu beyan ederek davanın reddine karar verilmesini talep etmiştir.
+GEREKÇE :Dava; trafik kazasından kaynaklanan maddi ve manevi tazminat talebine ilişkindir.
+Davalı... A.Ş. vekilince süresi içerisinde yetki itirazında bulunulmuş, yetkili mahkemenin davalı şirketin adresinin bulunduğu Bursa Mahkemeleri olduğu ifade edilmiştir.
+6100 sayılı HMK'nun 6. maddesinde "Genel yetkili mahkeme, davalı gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesidir." düzenlemesi, 7. maddesinde de "Davalı birden fazla ise dava, bunlardan birinin yerleşim yeri mahkemesinde açılabilir. Ancak, dava sebebine göre kanunda, davalıların tamamı hakkında ortak yetkiyi taşıyan bir mahkeme belirtilmişse, davaya o yer mahkemesinde bakılır." düzenlemesi yer almaktadır. Aynı Kanunun 16. Maddesinde ise, haksız fiilden doğan davalarda, haksız fiilin işlendiği veya zararın meydana geldiği yahut gelme ihtimalinin bulunduğu yer ya da zarar görenin yerleşim yeri mahkemesinin de yetkili olduğu öngörülmüştür.
+Bu durumda davaya bakmaya yetkili mahkeme genel yetki kuralı gereği davalı tüzel kişinin yerleşim yeri mahkemesi olan Bursa Mahkemeleri veya haksız fiilin işlendiği yer olan Kızılcahamam Mahkemeleri ya da zarar göreninin yerleşim yeri mahkemesi olan Alanya Mahkemeleridir. Davalı vekili yetki ilk itirazında bulunurken seçtiği mahkemeyi Bursa Mahkemeleri olarak bildirmiştir.
+Davalı... A.Ş. tarafından cevap dilekçesinde ve süresinde yetki ilk itirazında bulunulmuş olması, birden fazla yetkili mahkeme bulunduğundan seçtiği mahkemeyi Bursa Mahkemeleri olarak bildirmesi, dosya kapsamından davalının adresinin "... / Bursa" olduğunun anlaşılması, yukarıda zikredilen mevzuat hükmü gereği Mahkememizin davalıların tamamı hakkında ortak yetkiyi taşıyan bir mahkeme de olmamasına göre eldeki davada yetkili mahkeme davalı tüzel kişinin (...A.Ş.) yerleşim yeri olan Bursa Asliye Ticaret Mahkemesidir. Bu nedenle mahkememizin yetkisizliğine, karar kesinleştiğinde ve talep halinde dosyanın yetkili olduğu belirlenen Bursa Nöbetçi Asliye Ticaret Mahkemesine gönderilmesine karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;
+1-Yetki itirazının kabulü ile DAVANIN USULDEN REDDİNE,
+2-Karar kesinleştiğinde ve yasal sürede başvurulması halinde dosyanın yetkili olduğu belirlenen Bursa Nöbetçi Asliye Ticaret Mahkemesine gönderilmesine,
+3-HMK'nun 331/2 madde gereğince süresi içerisinde müracaat yapıldığı takdirde yargılama giderlerine gönderilen mahkemece dikkate alınmasına,
+4-Kararın kesinleşmesinden itibaren HMK'nun 20/1-son cümle gereği dosyanın iki haftalık süre içerisinde görevli ve yetkili mahkemeye gönderilmesinin istenilmemesi halinde DAVANIN AÇILMAMIŞ SAYILMASINA karar verilmesi için dosyanın yeniden ele alınmasına,
+Dair, davacı ile davalı... Aş vekili ve ihbar olunan SGK vekilinin yüzüne karşı, kararın tebliğinden itibaren iki hafta içerisinde mahkememize sunulacak, yahut mahkememize gönderilmek üzere bir başka mahkemeye ibraz edilecek bir dilekçeyle başvuru yapılmak suretiyle, Ankara Bölge Adliye Mahkemeleri ilgili Hukuk Dairesi nezdinde istinaf kanun yolu açık olmak üzere karar verildi. 29/09/2020
+
+Katip Hakim
+e-imza e-imza
