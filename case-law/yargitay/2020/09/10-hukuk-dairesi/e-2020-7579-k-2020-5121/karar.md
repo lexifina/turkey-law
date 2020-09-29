@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2020/7579 E. , 2020/5121 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacılar murisinin, iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; bozmaya uyarak ilamda yazılı nedenlerle, davanın kısmen kabulüne ilişkin hükmün süresi içinde temyizen incelenmesi davacılar ile davalılardan ... vekillerince duruşmasız, davalılardan .... vekilince de duruşmalı olarak istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 22/09/2020 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davacılar vekili vukat ... geldi. Davalılar adına gelen olmadı. Davalılardan .... vekili Avukat ... duruşmaya katılamayacağına dair marezer dilekçesi sundu. Duruşmaya başlanarak hazır bulunan Avukatın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek bırakılan gün de düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü ve aşağıdaki karar verildi.
+K A R A R
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına temyiz edenin sıfatına, temyiz kapsam ve nedenlerine göre, davacılar, davalılardan ... ve .... vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz edenlerden davacılar ile davalı ...'ye yükletilmesine, 29/09/2020 gününde oybirliğiyle karar verildi.
