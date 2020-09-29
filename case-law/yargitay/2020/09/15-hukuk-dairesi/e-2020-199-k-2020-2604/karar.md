@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2020/199 E. , 2020/2604 K.
+
+"İçtihat Metni"Davacı ... Gıda Tarım Ürün. Sin. ve Tic. Ltd. Şti. ile davalı ... Makine San. ve Tic. Ltd. Şti. arasındaki davadan dolayı ...4. Asliye Ticaret Mahkemesince verilen 19.01.2018 gün ve 2015/1103 E.-2018/23 K. sayılı hükmü onayan Dairemizin 20.11.2019 gün ve 2019/2459 E.-2019/4714 K. sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında ve özellikle vergi kaydı terkin edilmiş olsa dahi araştırılan ticaret sicil kayıtlarına göre halen ticaret sicilinde kayıtlı olup, terkin edilmediğinden tüzel kişiliğin devam ettiğinin anlaşılmasına göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezası ile bakiye 20,80 TL red harcının karar düzeltme isteyen davalıya yükletilmesine, 29.09.2020 gününde oybirliğiyle karar verildi.
