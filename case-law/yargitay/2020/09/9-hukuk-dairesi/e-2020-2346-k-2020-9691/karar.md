@@ -1,0 +1,11 @@
+9. Hukuk Dairesi 2020/2346 E. , 2020/9691 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi taraflar vekillerince istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+1-Davacının temyiz talebinin incelenmesinde;
+5521 sayılı İş Mahkemeleri Kanunu'nun 5. maddesine göre iş mahkemesinden verilen kararlar tefhim ve tebliğ tarihinden itibaren sekiz gün içinde temyiz olunabilir. Bu süre içinde temyiz dilekçesinin hakime havale edildikten sonra temyiz defterine kaydının yaptırılması ve harcının yatırılması gerekir. Temyiz süresi içinde temyiz dilekçesi temyiz defterine kaydedilmiş, ancak harç yatırılmamış ise, harç ve temyiz giderlerinin yatırılması için ilgili tarafa 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 432. madde yollaması ile aynı Kanun'un 434. maddesi gereğince işlem yapılması ve yedi günlük kesin süre verilmesi gerekir. Sekiz günlük süre içinde temyiz edilmeyen, temyiz defterine kaydı yapılmayan veya verilen kesin süre içinde temyiz harç ve gideri yatırılmayan kararlar kesinleşmiş olur.
+Dairenin 23.06.2020 tarihli geri çevirme kararına istinaden,mahkemenin 11.09.2019 tarihli muhtırası ile davacıya temyiz harçlarının bir hafta içinde yatırılması için kesin süre verildiği,davacının 24.07.2020 tarihli dilekçesinde temyiz harçlarını yatırmayacağını ve kararı temyiz etmeyeceğini belirttiği anlaşıldığından mülga 1086 sayılı Kanun'un 432. maddesi gereğince temyiz isteminin REDDİNE, peşin alınan temyiz harcının istek halinde ilgiliye iadesine,
+2-Davalılar İETT İşletmeleri Genel Müdürlüğü ve Kiptaş İst.Konut İmar Planı Ulaşım Turizm San ve Tic.A.Ş’nin temyiz talebinin incelenmesinde;
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz giderinin davalılara yükletilmesine, 29.09.2020 tarihinde oybirliği ile karar verildi.
