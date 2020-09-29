@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2020/7578 E. , 2020/5120 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Asıl ve birleşen dava bakımından; Davacılar, murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; bozmaya uyarak ilamda yazılı nedenlerle, asıl ve birleşen davanın kısmen kabulüne ilişkin hükmün süresi içinde temyizen incelenmesi davacılar ile davalılardan ... İnşaat Taah. San. Tic. Ltd.Şti. vekillerince duruşmasız, .... vekilince de duruşmalı olarak istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 22/09/2020 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalılardan .... vekili Avukat ... , ... İnşaat Taah.San.Tic.Ltd.Şti. vekili Avukat ... ile davacılar vekili Avukat ... geldiler. Diğer davalılar adına gelen olmadı. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek bırakılan gün de düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü ve aşağıdaki karar verildi.
+K A R A R
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına temyiz kapsam ve nedenlerine göre, davacılar, davalı ... İnşaat Nak.San Ve Tic. Ltd. Şti. ve davalı ... Taah. San. Tic. Ltd. Şti vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz edenlere yükletilmesine, 29/09/2020 gününde oybirliğiyle karar verildi.
