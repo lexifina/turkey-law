@@ -1,0 +1,18 @@
+(Kapatılan)13. Ceza Dairesi 2020/3290 E. , 2020/8123 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Mala zarar verme, işyeri dokunulmazlığını ihlal
+HÜKÜMLER : Hükmün açıklanmasının geri bırakılması, mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık ... hakkında işyeri dokunulmazlığını ihlal suçundan kurulan hükmün incelenmesinde;
+Sanık hakkında işyeri dokunulmazlığını ihlal suçundan 5271 sayılı CMK.'nın 231/5. maddesi uyarınca verilen ''hükmün açıklanmasının geri bırakılmasına'' ilişkin karara karşı, 5271 sayılı CMK'nın 231/12. maddesine 06.12.2006 tarih ve 5560 sayılı Yasa ile ek fıkrası uyarınca itiraz yolu açık olup, temyiz olanağı bulunmadığından, 5271 sayılı CMK'nın 264/1. maddesi uyarınca sanık müdafiinin yasa yolu ile merciinde yanılması, haklarını ortadan kaldırmayacağından, aynı maddenin 2. fıkrasına göre itirazı incelemeye yetkili ve görevli mahkemeye iletilmek üzere, dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE,
+II-Sanık ... hakkında işyeri dokunulmazlığını ihlal suçundan kurulan hükmün incelenmesinde;
+Uygulama maddesinin TCK’nın 116/2-4 maddesi yerine yazılı şekilde belirtilmiş olması suçun doğru nitelendirilmiş olması karşısıda mahalinde giderilebilir yazım hatası kabul edilmiş, 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede, usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+Sanığın tekerrüre esas alınan Eskişehir 2. Sulh Ceza Mahkemesi'nin 2004/265 esas 2004/285 sayılı kararıyla hükmolunan 445.615.000 TL adli para cezasının ceza kararnamesi ile verilen hükümlülük olması nedeniyle tekerrüre esas alınamayacağı gözetilmeksizin tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanık ...’un temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından TCK'nın 58. maddesinin uygulanmasına ilişkin bölümün çıkarılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+III-Sanıklar ... ve ... hakkında mala zarar verme suçundan kurulan hükümlerin incelenmesinde;
+Sanıkların eylemine uyan 5237 sayılı TCK.'nın 151/1. maddesinde tanımlanan mala zarar verme suçunun gerektirdiği cezanın türü ve üst sınırına göre, aynı Yasanın 66/1e ve 67/4 maddelerinde öngörülen 12 yıllık uzamış zamanaşımının, suç tarihi olan 22.07.2005 gününden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanık ... müdafii ile sanık ...’un temyiz talebi bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle isteme uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, sanıklar hakkında açılan kamu davalarının 5271 sayılı CMK'nın 223/8. maddesi uyarınca zamanaşımı nedeniyle DÜŞMESİNE, 29/09/2020 tarihinde oybirliği ile karar verildi.
