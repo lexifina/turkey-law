@@ -1,0 +1,14 @@
+10. Ceza Dairesi 2020/6015 E. , 2020/4586 K.
+
+"İçtihat Metni"Mahkeme : İSTANBUL Bölge Adliye Mahkemesi 5. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1- Mahkûmiyet; Bakırköy 17. Ağır Ceza Mahkemesi 15/01/2019 tarihli 2018/309 esas ve 2019/18 karar
+2- İstinaf başvurusunun esastan reddi; İstanbul Bölge AdliyeMahkemesi 5. Ceza Dairesinin 19.09.2019 tarihli 2019/822 esas ve 2019/2166 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hüküm sanıklar müdafii tarafından temyiz edilmekle, temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+Sanık ... müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin istemlerinin, 696 sayılı KHK'nın 100. maddesi ve 7079 sayılı Kanunun 94. maddesi ile değişik 5271 sayılı CMK'nın 299. maddesi uyarınca takdiren reddine karar verilerek, duruşmasız olarak inceleme yapılmıştır.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Ele geçirilen uyuşturucu madde miktarı ile oluşturduğu tehlikenin ağırlığı dikkate alındığında, TCK'nın 3/1. maddesindeki orantılılık ilkesi ile TCK'nın 61. maddesi gereğince temel cezanın alt sınırdan uzaklaştırılarak belirlenmesi gerektiğinin gözetilmemesi suretiyle eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamış,
+TCK'nın 53. maddesinin uygulanması ile ilgili olarak hükümden sonra, 7242 sayılı Kanunla yapılan değişikliklerin, infaz aşamasında gözetilebileceği değerlendirilmiştir.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık ... müdafiinin temyiz dilekçesinde belirttiği, arama kararının hukuka aykırı olduğuna, mahkûmiyete yeterli delilin bulunmadığına sanık ... müdafiinin temyiz dilekçesinde belirttiği delillerin takdirinde hataya düşüldüğüne, delillerin mahkûmiyete yeterli olmadığına, eksik araştırma ile hüküm kurulduğuna ilişkin temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere bağlı olarak yapılan incelemede,
+Sanıklar hakkında uyuşturucu madde ticareti yapma suçundan kurulan hükme ilişkin yapılan eleştirili istinaf başvurusunun esastan reddine dair İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesinin kararı hukuka uygun bulunduğundan, sanıklar müdafilerinin yerinde görülmeyen temyiz isteğinin CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanıklar hakkındaki salıverilme talebinin reddine, 28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Bakırköy 17. Ağır Ceza Mahkemesine, kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmesine, 30.09.2020 tarihinde oy birliği ile karar verildi.
