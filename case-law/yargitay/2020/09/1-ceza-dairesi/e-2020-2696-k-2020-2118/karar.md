@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2020/2696 E. , 2020/2118 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürme
+HÜKÜM : Sanığın TCK'nin 81/1, 29, 62, 53, 63; 6136 sayılı Kanunun 13/1, TCK'nin 62/1, 52/4, 53. maddeleri uyarınca 16 yıl 8 ay ve 1 yıl 8 ay hapis, 1.000,00 TL adli para cezası ile cezalandırılmasına dair ... 9. Ağır Ceza Mahkemesinin 25/12/2018 tarih ve 2018/212 esas, 2018/502 sayılı kararına yönelik istinaf başvurusunun 6136 sayılı Kanuna muhalefet suçu yönünden reddi ve kasten öldürme suçu yönünden kabulu ile anılan mahkeme kararının kaldırılarak sanığın TCK'nin 81/1, 29, 62, 58/6, 53, 63. maddeleri uyarınca 14 yıl 2 ay hapis cezası ile cezalandırılmasına dair ... Bölge Adliye Mahkemesi 2. Ceza Dairesinin 31/01/2020 tarih ve 2019/1435 esas, 2020/205 sayılı hükmü.
+TEMYİZ EDENLER : Katılan ... vekili, katılan ... vekili, sanık ... müdafii
+
+TÜRK MİLLETİ ADINA
+Sanık ... hakkında; 6136 sayılı Yasaya muhalefet suçundan verilen esastan red kararı, CMK'nin 286. maddesi uyarınca kesin nitelikte olup, temyizi kabil olmadığından bu hükme yönelen temyiz isteminin aynı Kanunun 298/1. maddesi uyarınca REDDİNE,
+Sanık ... hakkında verilen ... Bölge Adliye Mahkemesi 2. Ceza Dairesinin 31/01/2020 tarih 2019/1435 Esas- 2020/205 Karar sayılı kararını, sanık müdafiinin 31.01.2020 tarihinde temyiz etmesinden sonra, sanığın 13.04.2020 tarihli dilekçesi ile cezasının onanmasını isteyerek temyiz talebinden vazgeçtiği anlaşılmakla; sanık müdafiinin temyiz talebinin feragat nedeniyle CMK'nin 298. maddesi gereğince REDDİNE,
+Sanık ... hakkında, maktul ...'a yönelik kasten öldürme suçundan verilen ... Bölge Adliye Mahkemesi 2. Ceza Dairesinin 31/01/2020 tarih 2019/1435 esas- 2020/205 karar sayılı kararında bir isabetsizlik görülmemiş olduğundan, katılanlar... ve ... ... vekillerinin, sanık hakkında haksız tahrik ve takdiri indirim hükümlerinin uygulanmaması gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının ESASTAN REDDİNE, aynı Kanunun 304/1. maddesi uyarınca dosyanın ... 9. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ... Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30/09/2020 gününde tebliğnamadeki düşünceye uygun olarak oy birliği ile karar verildi.
