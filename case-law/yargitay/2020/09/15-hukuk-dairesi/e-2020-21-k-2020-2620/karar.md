@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2020/21 E. , 2020/2620 K.
+
+"İçtihat Metni"Davacı ... İnş. Haf. Nak. Turz. San. ve Tic. Ltd. Şti. ile davalı ... İnş. Taah. Haz. Beton Turz. San. ve Tic. A.Ş., birleşen 2012/26 Esas sayılı davada davacı ... İnş. Taah. Haz. Beton Turz. San. ve Tic. A.Ş. ile davalı ... İnş. Haf. Nak. Turz. San. ve Tic. Ltd. Şti. arasındaki davadan dolayı ... 8. Asliye Ticaret Mahkemesince verilen 11.07.2018 gün ve 2017/59 E.-2018/523 K. sayılı hükmü bozan Dairemizin 12.09.2019 gün ve 2018/5589 E.-2019/3467 K. sayılı ilamı aleyhinde davalı-birleşen dosya davacısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. Maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezası ile bakiye 20,80 TL red harcının karar düzeltme isteyen davalı-birleşen dosya davacısına yükletilmesine, 30.09.2020 gününde oybirliğiyle karar verildi.
