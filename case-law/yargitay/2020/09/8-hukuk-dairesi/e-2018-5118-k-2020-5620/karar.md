@@ -1,0 +1,22 @@
+8. Hukuk Dairesi 2018/5118 E. , 2020/5620 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Ecrimisil
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kısmen kabulüne karar verilmiş olup hükmün davalı ve davacı vekilleri tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+K A R A R
+
+Davacı vekili; vekil edeninin dava konusu taşınmazın gaip olan malikine kayyım olarak atandığını, davalı tarafın ise taşınmazda bina yapmak suretiyle haksız işgalde bulunduğunu belirterek, ecrimisile karar verilmesini talep ve dava etmiştir.
+Davalı vekili; davanın reddini savunmuştur.
+Mahkemece davanın kısmen kabulüne karar verilmiş olup; hüküm, davacı ve davalı vekillerince temyiz edilmiştir.
+Dava; ecrimisil istemine ilişkindir.
+Ecrimisil, haksız işgal nedeniyle tazminat olarak nitelendirilen özel bir zarar giderim biçimi olması nedeniyle, en azı kira geliri karşılığı zarardır. Bu nedenle, haksız işgalden doğan normal kullanma sonucu eskime şeklinde oluşan ve kullanmadan kaynaklanan olumlu zarar ile malik ya da zilyedin yoksun kaldığı fayda (olumsuz zarar) ecrimisilin kapsamını belirler. Haksız işgal, haksız eylem niteliğindedir (Yargıtay Hukuk Genel Kurulu'nun 25.02.2004 tarihli ve 2004/1-120-96 sayılı kararı).
+25.05.1938 tarihli ve 29/10 sayılı Yargıtay İçtihadı Birleştirme Kararı ve Yargıtayın aynı yoldaki yerleşmiş içtihatları uyarınca ecrimisil davaları beş yıllık zamanaşımına tabi olup bu beş yıllık süre dava tarihinden geriye doğru işlemeye başlar.
+Hemen belirtelim ki, ecrimisil hesabı uzmanlık gerektiren bir husus olup, taşınmazın niteliğine uygun bilirkişi marifetiyle keşif ve inceleme yapılarak ve taleple bağlı kalınarak haksız işgal tazminatı miktarı belirlenmelidir. Alınan bilirkişi raporu, somut bilgi ve belgeye dayanmalı, tarafların ve hakimin denetimine açık değerlendirmenin gerekçelerinin bilimsel verilere ve 6100 sayılı HMK'nin 266. vd. maddelerine uygun olmalıdır.
+Bu nedenle, özellikle tarım arazilerinin haksız kullanımı nedeniyle ürün esasına göre talep varsa, bu konudaki resmi veriler, taşınmazın bulunduğu bölgede ekilen tarım ürünlerinin neler olduğu tarım il veya ilçe müdürlüğünden sorulmalı, ekildiği bildirilen ürünlerin ecrimisil talep edilen yıllara göre birim fiyatları ve dekara verim değerleri, hal müdürlüğünden ilgili dönem için getirtilmeli, bölgede münavebeli ekim yapılıp yapılmadığı, taşınmazın nadasa bırakılıp bırakılmadığı tespit edilmelidir.
+Eğer, özellikle arsa ve binalarda kira esasına göre talep varsa, taraflardan emsal kira sözleşmeleri istenmeli, gerekirse benzer nitelikli yerlerin işgal tarihindeki kira bedelleri araştırılıp, varsa emsal kira sözleşmeleri de getirtilmeli, dava konusu taşınmaz ile emsalin somut karşılaştırması yapılmalı, üstün veya eksik tarafları belirlenmelidir.
+İlke olarak, kira geliri üzerinden ecrimisil belirlenmesinde, taşınmazın dava konusu ilk dönemde mevcut haliyle serbest şartlarda getirebileceği kira parası, emsal kira sözleşmeleri ile karşılaştırılarak, taşınmazın büyüklüğü, niteliği ve çevre özellikleri de nazara alınarak yöredeki rayiçe göre belirlenir. Sonraki dönemler için ecrimisil değeri ise ilk dönem için belirlenen miktara ÜFE artış oranının tamamının yansıtılması suretiyle bulunacak miktardan az olmamak üzere takdir edilir.
+Tüm dosya kapsamı incelendiğinde; dava konusu edilen taşınmaz üzerinde bulunan binanın davalı tarafından dava dışı müteahhide kat karşılığı inşaat sözleşmesi ile yaptırıldığı, binada kat mülkiyeti kurulmayıp on adet daire bulunduğu; davalının bu dairelerden ikisinde tasarrufunun olduğu, diğer dairelerin dava dışı kişilerce kullanıldığı belirlenmiş; belirlenen bu sonuca göre, arsa üzerinden ecrimisil hesaplamasında; davalı aleyhine, hesaplanan tüm miktara değil, kullandığı dairelerin arsa payına karşılık bulunan miktara hükmedilmesi gerekirken, yazılı olduğu şekilde hüküm kurulması doğru görülmemiş, bozmayı gerektirmiştir.
+Kabule göre de; dosya kapsamındaki bilirkişi raporunun yukarıda açıklanan ilkelerimize uygun olmadığı görülmüştür.
+SONUÇ : Davacı ve davalı vekilinin temyiz itirazlarının kabulüyle hükmün 6100 sayılı HMK'nin Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'un 428. maddesi uyarınca BOZULMASINA, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, peşin harcın istek halinde temyiz edenlere ayrı ayrı iadesine, 30.09.2020 tarihinde oy birliğiyle karar verildi.
