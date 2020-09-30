@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2020/68 E. , 2020/2618 K.
+
+"İçtihat Metni"Davacılar ... Mirasçıları a)... b)... c)... d)... ile davalı ... İnş. Taah. Tur. Gıda Teks. San. ve Tic. Ltd. Şti., birleşen 2010/1131 Esas sayılı davada davacılar ... Mirasçıları a)... b)... c)... d)... ile davalı ... İnş. Taah. Tur. Gıda Teks. San. ve Tic. Ltd. Şti. arasındaki davadan dolayı ... 6. Asliye Ticaret Mahkemesince verilen 25.10.2017 gün ve 2015/507 E.-2017/968 K. sayılı hükmü düzelterek onayan Dairemizin 23.10.2019 gün ve 2018/5079 E.-2019/4107 K. sayılı ilamı aleyhinde davacılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezası ile bakiye 20,80 TL red harcının karar düzeltme isteyen davacılara yükletilmesine, 30.09.2020 gününde oybirliğiyle karar verildi.
