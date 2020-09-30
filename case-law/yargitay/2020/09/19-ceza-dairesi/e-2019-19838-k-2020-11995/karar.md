@@ -1,0 +1,19 @@
+19. Ceza Dairesi 2019/19838 E. , 2020/11995 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet, Nakil Aracının Müsaderesi
+
+Yerel Mahkemece verilen hüküm/ler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanun'un 62. maddesi ile değişik 5607 sayılı Kanun'un 5. maddesi uyarınca, kovuşturma aşamasında ''etkin pişmanlık'' hükümlerinin uygulamasının olanaklı hale geldiği anlaşılmakla, yerel mahkemece ilgili hükümlerin uygulanma koşullarının oluşup oluşmadığı araştırılarak sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesi zorunluluğu,n hukuki durumunun yerel mahkemece yeniden değerlendirilmesi zorunluluğu,
+Kabule göre de;
+1-Gümrük kaçakçılığı suçlarında korunan hukuki yarar; Devletin egemenlik hakkının bir kısmı olarak ortaya çıkan kendi milli sınırları dahilindeki her türlü eşya giriş ve çıkışını kontrol etme ve düzenleme yetkisidir. Anılan fiiller ile devletin söz edilen egemenlik hakkının ihlali ile birlikte devletin vergilendirme hakkı ve mali yararlarını da ihlal ettiği kuşkusuzdur. Verginin ise devletin kamu hizmetlerini finanse etmek için toplumu oluşturan kişilerden zorunlu olarak alınan ekonomik değerler olduğu nazara alındığında gümrük kaçakçılığı suçlarının vergi kaybına sebep olması sonucu, kamu hizmetlerinin finansmanında güçlükler doğuracağı muhakkaktır. Bu itibarla, gümrük kaçakçılığı suçlarının mağdurunun da devletin yürüttüğü kamu hizmetlerinden yararlanan bireylerden oluşan toplum olduğu cihetle;
+UYAP ortamında yapılan araştırmada, sanık hakkında; 01/12/2013 tarihinde tarihinde işlediği aynı suç nedeniyle açılan kamu davası üzerine Uşak 1. Asliye Ceza Mahkemesince verilen 18/03/2015 tarih ve 2014/24 Esas 2015/369 Karar sayılı mahkumiyet hükmünün Yargıtay 19. Ceza Dairesinin 2019/25735 Esas sayılı dosyasında kayıtlı bulunduğunun anlaşılması karşısında;
+Anılan davanın akibeti araştırılıp, mümkünse iş bu dava ile birleştirilerek, suç ve iddianame tarihleri dikkate alınıp hukuki kesintinin iddianamenin düzenlenmesiyle gerçekleşeceği gözetilmek sureti ile sanığın bir suç işleme kararının icrası kapsamında, değişik zamanlarda aynı mağdura karşı aynı suçu birden fazla işleyip işlemediğinin ve hakkında TCK'nin 43/1. maddesinin uygulanması gerekip gerekmediğinin tartışılması zorunluluğu,
+2-Sanıktan ele geçirilen gümrük kaçağı sigaranın miktarına göre, temel hapis cezada teşdit uygulanarak alt sınırdan uzaklaşılması suretiyle hüküm kurulması gerektiğinin gözetilmemesi,
+3-TCK'nın 52/2.madde uyarınca günlüğü 20 TL den 1166 gün adli para cezasının 23.320TL olarak hesaplanması gerekirken yazılı şekilde 2.320 TL olarak belirlenmesi,
+4-Adli emanetin 2013/1452 sırasına kayıtlı eşyalar hakkında karar verilmemesi,
+5-Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nin 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş ve sanık müdafii ile malen sorumlu vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan HÜKMÜN, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 30/09/2020 tarihinde oy birliğiyle karar verildi.
