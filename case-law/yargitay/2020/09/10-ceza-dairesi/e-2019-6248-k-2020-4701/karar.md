@@ -1,0 +1,13 @@
+10. Ceza Dairesi 2019/6248 E. , 2020/4701 K.
+
+"İçtihat Metni"Mahkeme : ESKİŞEHİR 6. Asliye Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipinin doğru biçimde belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında, suça konu 02/12/2014 tarihli eylemi nedeniyle, ilk olarak 6545 sayılı Kanunun 68. maddesi ile değişik 5237 sayılı TCK'nın 191. maddesinin 2 ve 3. fıkraları uyarınca 06/01/2015 tarihinde kamu davasının açılmasının ertelenmesi kararı ile birlikte tedavi ve denetimli serbestlik tedbiri kararı verildiği, Denetimli Serbestlik Müdürlüğünce 13/01/2015 tarihinde infazına başlandığı, sanığın erteleme süresi içinde 12/02/2015 tarihinde muayene ve tetkik için gönderildiği hastanede idrar tahlilinde uyuşturucu çıkması sonucu ikinci uyarılı çağrı kağıdı gönderilmeden, infaz dosyasının kapatılıp kamu davasının açılmasının ertelenmesi kararının 27/03/2015 tarihinde kaldırılarak, açılan kamu davası üzerine yargılamaya devam edilerek sanığın mahkûmiyetine karar verilmiş ise de;
+Sanık hakkında, 6545 sayılı Kanunun 68. maddesi ile değişik TCK'nın 191. maddesinin 2 ve 3. fıkraları uyarınca, kamu davasının açılmasının ertelenmesi kararı ile birlikte verilen tedavi ve denetimli serbestlik tedbiri kararının içeriğinde, sanığın bu karara itiraz hakkı bulunduğuna ilişkin, itiraz süresi ve merciinin de gösterilmesi suretiyle usulüne uygun bir yasa yolu bildirimi yapılmadığı için 06/01/2015 tarihli kamu davasının açılmasının ertelenmesi kararının kesinleşmediği ve kovuşturma şartlarının oluşmadığı dikkate alınarak, sanığa kamu davasının açılmasının ertelenmesi kararına karşı 15 gün içinde Sulh Ceza Hakimliğine itiraz hakkı bulunduğu ihtarı ile birlikte kararın tebliğ edilmesi gerektiğinden, kovuşturma şartının gerçekleşmesini beklemek üzere kamu davasının durmasına ve gerekli tebligat işlemlerinin tamamlanarak kararın infazına devam edilmesi için dosyanın Cumhuriyet Başsavcılığına gönderilmesine karar verilmesi yerine, yargılamaya devamla sanık hakkında mahkûmiyet hükmü kurulması,
+Gerekirken eksik araştırma ile hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün BOZULMASINA, 30/09/2020 tarihinde oy birliği ile karar verildi.
