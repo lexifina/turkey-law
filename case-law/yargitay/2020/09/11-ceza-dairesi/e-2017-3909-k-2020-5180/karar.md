@@ -1,0 +1,16 @@
+11. Ceza Dairesi 2017/3909 E. , 2020/5180 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Mahkumiyet
+
+1-5271 sayılı CMK'nin 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamade açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı; Bursa Cumhuriyet Başsavcılığı'nın 03.12.2013 tarih ve 2013/76576 Esas sayılı iddianamesi sanık hakkında, "2008, 2009 ve 2010 takvim yıllarında sahte fatura düzenleme" suçlarından kamu davası açıldığı, "sahte fatura kullanma" suçundan açılmış bir dava bulunmadığı gibi birbirinden ayrı ve bağımsız suçlar olan "sahte fatura düzenleme" ve "sahte fatura kullanma" suçlarının birbirine dönüşmeyeceği gözetilmeden iddianame dışına çıkılarak "sahte fatura kullanma” suçundan hüküm kurulması,
+2-Sanık hakkında 2008, 2009 ve 2010 “takvim yıllarında sahte fatura düzenleme“ suçundan açılan kamu davasında; sanığın savunmasında, suça konu faturaları düzenleyen şirketin müdürü olduğunu, ancak faturalardaki yazı ve imzaların kendisine ait olmadığını, 2007 yılı sonunda cezaevine girdiğini, yaklaşık yirmi ay cezaevinde kaldığını, kendisi cezaevinde iken sahte fatura düzenlediklerini ancak kimin yaptığını bilmediğini beyan eden savunması karşısında, maddi gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından:
+a)Dosyada mevcut olmayan suça onu takvim yıllarına ait fatura asıllarının temin edilerek sanığa gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması, kendisine ait olmadığını söylemesi halinde faturalardaki yazı ve imzaların sanığa ait olup olmadığı konusunda bilirkişi incelemesi yaptırılması,
+b)Faturalardaki yazı ve imzaların sanığa ait olmadığının anlaşılması halinde ise;
+aa)Faturaları kullandığı belirlenen mükellefler hakkında karşıt inceleme raporu düzenlenip düzenlenmediği ilgili vergi dairesinden sorularak, düzenlenmiş ise onaylı örneklerinin getirtilmesi,
+bb)Aynı mükellefler hakkında dava açılıp açılmadığının araştırılması, açıldığının tespiti halinde, getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin dosyaya eklenmesi,
+cc)Faturaları kullanan şirket yetkilileri veya kişilerin CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının, sanığı tanıyıp tanımadıklarının ve faturaların düzenlenmesi konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile mahkûmiyet hükmü kurulması,
+3-Kabule göre de; 5237 sayılı TCK'nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 30.09.2020 tarihinde oy birliğiyle karar verildi.
