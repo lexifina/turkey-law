@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2020/2480 E. , 2020/3106 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... Federasyonu aleyhine 05/11/2010 gününde adli yardım talepli olarak verilen dilekçe ile haksız fiilden kaynaklanan maddi ve manevi tazminat istenmesi üzerine mahkemece adli yardım talebinin kabulüne karar verilerek, yapılan yargılama sonunda; davanın reddine dair verilen 04/02/2020 günlü kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1)Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2)Davacının diğer temyiz itirazlarına gelince;
+Dava, haksız fiilden kaynaklanan maddi ve manevi tazminat istemine ilişkindir. Mahkemece davanın reddine karar verilmiş; hüküm davacı vekili tarafından temyiz edilmiştir.
+Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 10. maddesinin (3) numaralı fıkrasında manevi tazminat davalarında istemin tamamının reddi durumunda avukatlık ücretinin tarifenin ikinci kısmının ikinci bölümüne göre hükmolunacağı düzenlenmiştir. Bu durumda, açılan manevi tazminat davası tümden reddedildiğine göre davalı lehine maktu vekalet ücreti takdir edilmesi gerekir.
+Yerel mahkemece, açıklanan bu düzenlemeye aykırı olarak, 3.400,00 TL maktu vekalet ücreti yerine, reddedilen talep üzerinden nispi vekalet ücretine hükmedilmesine dair verilen karar usul ve yasaya uygun düşmediğinden bozulması gerekirse de belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden 6217 sayılı Kanun'un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen geçici 3. madde yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 438. maddesinin 7. fıkrası gereğince kararın bu sebeple düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz edilen kararın yukarıda (2) numaralı bentte açıklanan nedenlerle hüküm fıkrasının avukatlık ücreti takdirine ilişkin 5. bendinde yer alan "14.400,00 TL" rakam ve harflerinin çıkarılarak yerine "3.400,00 TL maktu” ifadelerinin yazılmasına, davacının diğer temyiz itirazlarının ilk bentte gösterilen nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA 30/09/2020 gününde oy birliğiyle karar verildi.
