@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2020/749 E. , 2020/3592 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... İlçesi ... Köyü çalışma alanında bulunan 101 ada 137, 122 ada 72, 132 ada 12, 139 ada 10, 153 ada 1, 153 ada 114 ve 169 ada 16 parsel sayılı sırasıyla, 1.100.00, 800.00, 1.895.57, 3.100.00, 2.669.41, 2.300.00 ve 2.249,89 metrekare yüzölçümündeki taşınmazlar, kazandırıcı zamanaşımı zilyetliği nedeniyle Veli Yazar adına tespit ve tescil edildikten sonra, satış suretiyle 11.08.2014 tarihinde tapuda kayden ... adına intikal ettirilmiştir. Davacı ..., miras yoluyla gelen hakka dayalı olarak, taşınmazların davalı adına olan tapu kayıtlarının iptali ile murisi ... mirasçıları adına tapuya tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 30.09.2020 gününde oybirliği ile karar verildi.
