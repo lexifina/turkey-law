@@ -1,0 +1,22 @@
+11. Ceza Dairesi 2020/1354 E. , 2020/5170 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Mahkumiyet
+
+I-Sanık hakkında 2007 takvim yılında ‘‘Sahte fatura düzenleme” suçundan kurulan mahkumiyet hükmüne yönelik sanığın temyiz taleplerinin incelenmesinde;
+Sanığa yüklenen 2007 takvim yılında sahte fatura düzenleme suçunun Kanun’daki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, en aleyhe kabulle 31.12.2007 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden diğer yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanunun 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi gereğince DÜŞMESİNE,
+II-Sanık hakkında 2008 takvim yılında ‘‘Sahte fatura düzenleme” suçundan kurulan mahkumiyet hükmüne yönelik sanığın temyiz taleplerinin incelenmesinde;
+Dairemizin 24.05.2018 tarihli 2017/15497 esas ve 2018/4997 karar sayılı bozma kararında açıklandığı üzere; ‘‘ sanığın, iddianamede yazılı olduğu üzere nakliye komisyonculuğu ve demir ticareti faaliyetinde bulunmak üzere işyerini açtığını, tüm yasal zorunluluklarını yerine getirdiğini, Haziran 2008 yılında cezaevine girdiği tarihe kadar faaliyetlerine devam ettiğini, kestiği bütün faturaların yaptığı iş karşılığı olduğunu, sahte fatura düzenlemediğini, savunması nedeniyle, suçların unsurlarının ve maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti için;
+1-Sanığın 2008 takvim yıllarında düzenlendiği iddia olunan faturalardan, her takvim yılına ait kanaat oluşturacak sayıdaki asıllarının veya onaylı örneklerinin getirtilerek incelenmesi,
+a) Faturaların sanığa gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması,
+b) Faturalardaki yazı ve imzaların sanığa ait olup olmadığı konusunda uzman bir kurum veya kuruluştan rapor alınması,
+c) Faturalardaki yazı ve imzaların sanığa ait olmadığının anlaşılması halinde ise;
+aa) Faturaları kullandığı belirlenen mükellefler hakkında karşıt inceleme raporu düzenlenip düzenlenmediğinin ilgili vergi dairesinden sorularak, düzenlenmiş ise onaylı örneklerinin getirtilmesi,
+bb) Aynı mükellefler hakkında dava açılıp açılmadığını araştırılması; dava açılmış ise, dosyalarının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin çıkartılarak dosya içine konulması,
+cc) Faturaları kullanan şirket yetkilileri veya kişilerin, CMK'nın 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının, sanığı tanıyıp tanımadıklarının ve faturaların alınması konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması,
+d) Gerektiğinde, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi için;
+aa) Faturayı düzenleyen şirkete ait mal ve para akışını gösteren sevk ve taşıma irsaliyelerinin, teslim ve tesellüm belgelerinin, bedelinin ödendiğine ilişkin ticari teamüle uygun ve kanıtlama yeterliliği olan banka hesaplarının ve kasa mevcuduyla uyumlu geçerli belgelerin olup olmadığının araştırılması,
+bb) Daha sonra, faturaları düzenleyen şirket ile kullanan şirket ve kişilerin ticari defterleri ve belgeleri üzerinde karşılıklı bilirkişi incelemesi yaptırılması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerektiği’’ belirtilmesine rağmen, suça konu faturaların sadece vergi dairesinden sorulması ile yetinilerek, sahte olarak düzenlendiği iddia olunan faturaların, bu faturaları kullanan şirketlerden veya bu mükelleflerin bağlı bulunduğu vergi dairesinden sorulmadan ve uyulmasına karar verilen bozma kararında belirtilen diğer hususlar araştırılmadan eksik araştırma ve inceleme ile sanık hakkında mahkumiyet kararı verilmesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 30.09.2020 tarihinde oy birliğiyle karar verildi.
