@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "3. Ceza Dairesi",
+  "chamber_as_listed": "3. Ceza Dairesi",
+  "esas_no": "2020/20272",
+  "karar_no": "2020/12334",
+  "decision_date": "2020-10-01",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=620109700",
+  "source_id": "620109700",
+  "source_sha256": "36ae910464e1e6d1dfa6ae798d290773d3827e051e78ede29bce4699f0aa5dbb",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:620109700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
