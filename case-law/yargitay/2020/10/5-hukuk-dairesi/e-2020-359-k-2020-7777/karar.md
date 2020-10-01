@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2020/359 E. , 2020/7777 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında Daireden çıkan kararı kapsayan 29/05/2019 gün ve 2018/9194 Esas - 2019/10985 Karar sayılı ilama karşı ihbar olunan vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+-K A R A R-
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkin davada; davanın kabulüne dair verilen karar, davacı idare, davalılardan ... vd ile ihbar olunan ... vekilleri tarafından temyiz edilmiş olup, Dairemizce yapılan incelemede; davacı idare ile davalılardan ... ve ihbar olunan ... vekilerinin temyiz itirazları yerinde olduğundan hükmün bozulmasına karar verilmiş, bu karara karşı ihbar edilen ... vekilince karar düzeltme isteminde bulunulmuş ise de; ... ihbar edilen sıfatı ile yargılamaya katılmış olduğundan yanlız başına karar düzeltme isteyemez. Bu nedenle, ihbar edilen ... vekilinin karar düzeltme dilekçesinin REDDİNE, 01/10/2020 gününde oybirliğiyle karar verildi.
