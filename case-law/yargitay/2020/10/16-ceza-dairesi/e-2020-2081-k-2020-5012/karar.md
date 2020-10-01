@@ -1,0 +1,15 @@
+16. Ceza Dairesi 2020/2081 E. , 2020/5012 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Isparta 3. Ağır Ceza Mahkemesinin 10.10.2019 tarih ve 2018/520 - 2019/323 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK’nın 62, 53, 58/9, 63 maddeleri uyarınca mahkumiyetine dair istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Sanık ve müdafiinin duruşmalı inceleme taleplerinin yasal şartları oluşmadığından CMK'nın 299. maddesi gereğince REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1)Genel kural, tanıkların mahkeme huzurunda bizzat dinlenilmesi olup bunun gerçekleşememesi halinde SEGBİS yolu ile dinlenebileceği, bu teknik imkanın bulunmaması halinde de hastalık veya malullük veya giderilmesi olanağı bulunmayan başka bir nedenle bir tanık veya bilirkişinin uzun ve önceden bilinmeyen bir zaman için duruşmada hazır bulunmasının olanaklı bulunmayacağı anlaşılırsa, mahkemece istinabe yolu ile dinlenilmesine karar verilmesi mümkündür (CMK 180/1) ancak; tanık veya bilirkişilerin dinlenmesi için belirlenen gün, Cumhuriyet savcısına, suçtan zarar görene, vekiline, sanığa ve müdafiine bildirilmelidir. (CMK 181/1) Dosya kapsamında beyanı hükme esas alınan tüm tanıkların talimat yolu ile dinlenilmesi, tanıkların dinlenilmesi için belirlenen günlerin sanık ve müdafiine bildirilmemesi, tanıkların sorgulanması hakkının engellenmesi suretiyle CMK 180/1 ve 181/1 maddelerindeki emredici hükümlere riayet edilmeyerek savunma hakkının kısıtlanması,
+2) UYAP'ta oluşturulan örgütlü suçlar bilgi bankasında sanık hakkında bilgi ve beyan olup olmadığı, varsa aşama beyanlarının aslı veya onaylı suretleri getirtilerek, CMK'nın 217. madddesi uyarınca duruşmada sanık ve müdafiine okunup diyecekleri sorulduktan sonra, gerekirse tanık olarak ifadelerine başvurulması ve sanığın örgütsel faaliyetlerinin 2014'den sonra devam edip etmediği hususunda araştırma yapılması ile sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan bu sebeplerden dolayı hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, atılı suçun vasıf ve mahiyeti, verilen ceza miktarı ve tutuklulukta geçirilen süre dikkate alındığında, sanık ve müdafiinin tahliye taleplerinin reddi ile tutukluluk halinin devamına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Isparta 3. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Antalya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01.10.2020 tarihinde oybirliğiyle karar verildi.
