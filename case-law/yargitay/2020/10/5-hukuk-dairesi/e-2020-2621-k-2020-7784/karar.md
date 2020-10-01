@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2020/2621 E. , 2020/7784 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir. Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, davacı idare vekilince temyiz edilmiştir. Tarım arazisi niteliğindeki ... ili, ... ilçesi, ... köyü 205 ada 17 parsel sayılı taşınmaza net geliri esas alınarak değer biçilmesinde yöntem itibari ile bir isabetsizlik görülmemiştir. Ancak;
+Dava konusu taşınmazın konumu, bilirkişi raporunda belirlenen özellikleri dikkate alınarak tespit edilen metrekare birim fiyatına % 100 oranında objektif değer arttırıcı unsurun ilave edilmesi gerekirken yazılı şekilde objektif değer arttırıcı unsurun % 140 kabulü ile sonuç itibariyle fazla bedele hükmedilmesi,Doğru görülmemiştir.Davacı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 01/10/2020 gününde oybirliğiyle karar verildi.
