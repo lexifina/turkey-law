@@ -1,0 +1,17 @@
+3. Ceza Dairesi 2020/5518 E. , 2020/12371 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, tehdit, hakaret
+HÜKÜMLER : Mahkumiyet, beraatlerine dair
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık hakkında katılan ...'ye karşı tehdit ve hakaret suçlarından kurulan beraat hükümlerine yönelik katılan ... vekilinin temyiz sebeplerinin incelenmesinde;
+Sanık hakkında katılan ...'ye karşı tehdit ve hakaret suçlarından verilen beraat hükümlerini katılan ... vekilinin temyize hak ve yetkisi bulunmadığından, katılan vekilinin temyiz talebinin 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi gereğince istem gibi REDDİNE,
+2) Sanık hakkında katılan ...'ye karşı kasten yaralama ve hakaret suçlarından kurulan beraat hükümlerine yönelik temyiz sebeplerinin incelenmesinde;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre katılan vekilinin yerinde görülmeyen temyiz sebeplerinin reddiyle hükümlerin istem gibi ONANMASINA,
+3) Sanık hakkında katılan ...'ye karşı kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik temyiz sebeplerinin incelenmesinde;
+Yerinde görülmeyen diğer temyiz nedenlerinin reddine, ancak;
+a) Sanık hakkında tekerrüre esas alınan Afyonkarahisar 2. Asliye Ceza Mahkemesinin 20.10.2011 tarih ve 2011/100 Esas, 2011/311 Karar sayılı ilâmın 5237 sayılı TCK’nin (mülga) 142/1-f hükmünde düzenlenen “Elektrik Enerjisi Hakkında Hırsızlık” suçuna ilişkin olduğu anlaşılmakla; 05.07.2012 tarih ve 28344 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yayın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanun'un 82. maddesi ile adli sicil kaydına konu eylemi düzenleyen TCK'nin 142/1-f maddesinin yürürlükten kaldırılıp, TCK'nin 163/3. maddesinin yeniden düzenlenmesi ve 6352 sayılı Kanun'un geçici 2/2. maddesinin elektrik enerjisi hakkında hırsızlık suçundan mahkûmiyeti bulunan kişinin 6352 sayılı Kanun'un yürürlüğe girdiği tarihten itibaren 6 ay içinde zararı tamamen tazmin etmesi hâlinde verilen cezanın tüm sonuçlarıyla ortadan kaldırılacağının hükme bağlanması karşısında, tekerrüre esas alınan kararda uyarlama yargılaması yapılıp yapılmadığı ve sanık tarafından ödeme yapılıp yapılmadığı hususları belirlenip, sonucuna göre 5237 sayılı TCK'nin 58, 51. maddeleri ile 5271 sayılı CMK'nin 231/5. maddesinin uygulanıp uygulanmayacağının değerlendirilmesinde zorunluluk bulunması,
+b) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 Sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas- 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle, hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, 01.10.2020 gününde oy birliğiyle karar verildi.
