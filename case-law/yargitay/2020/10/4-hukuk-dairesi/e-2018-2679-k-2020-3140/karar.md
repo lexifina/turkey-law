@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2018/2679 E. , 2020/3140 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 07/11/2012 gününde verilen dilekçe ile yersiz ödemenin iadesi istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 18/04/2013 günlü kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik görülmemesine, özellikle sosyal devlet ilkesi ve 2022 sayılı Kanun'a 12/07/2013 tarihinde 6495 S.K./73. Md. ile eklenen Geçici 3. Madde ile; "Bu maddenin yürürlüğe girdiği tarihe kadar bu Kanun kapsamında yersiz veya fazla ödenmiş aylıklar sebebiyle ilgililer adına çıkarılmış olan borç ve para cezaları ile bunlara ilişkin faizler terkin edilmiş sayılır ve haklarında herhangi bir adli, idari ve icrai takibat yapılmaz” şeklinde yeni bir düzenleme yapılmış ve söz konusu düzenlemenin karar tarihinden sonra yürürlüğe girmiş olduğunun anlaşılmasına ve dolayısıyla dava konusu yersiz ödemenin davalıdan tahsiline yönelik davanın reddine dair kararın sonucu itibariyle doğru bulunmasına göre davacının yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA 01/10/2020
+gününde oy birliğiyle karar verildi.
