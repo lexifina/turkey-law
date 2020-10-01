@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2020/2234 E. , 2020/5315 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5816 sayılı Kanun'a muhalefet, Hakaret
+HÜKÜM : Mahkumiyet
+
+5271 sayılı CMK’nin 231/8-son cümlesi hükmü uyarınca suç tarihinden hükmün açıklanmasının geri bırakılması kararının kesinleştiği 05/05/2011 tarihine kadar bazı kesintilerle her seferinde yeniden başlayan dava zamanaşımı süresinin işlediği, bu tarihten sonra denetim süresi içinde işlenen kasıtlı suçtan dolayı verilen ve kesinleşen mahkumiyet hükmü nedeniyle ihbar üzerine dosyanın yeniden ele alındığı, böylelikle hükmün açıklanmasının geri bırakılması kararının kesinleştiği 05/05/2011 tarihinden itibaren deneme süresi içinde işlenen ikinci suçun suç tarihi olan 15/06/2012 tarihine kadar dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+Sanığa yüklenen "5816 sayılı Kanun'a muhalefet ve hakaret" suçlarının kanunlarda öngörülen cezalarının türü ve üst sınırına göre, suç tarihinde yürürlükte bulunan 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü zamanaşımının, durma süresi de dikkate alındığında, suç tarihi olan 27.07.2006 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarıca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Kanun'un 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi gereğince DÜŞMESİNE, 01.10.2020 tarihinde oy birliğiyle karar verildi.
