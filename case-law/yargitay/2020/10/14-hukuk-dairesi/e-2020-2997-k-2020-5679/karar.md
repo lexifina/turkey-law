@@ -1,0 +1,14 @@
+14. Hukuk Dairesi 2020/2997 E. , 2020/5679 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 16.03.2015 gününde verilen dilekçe ile mirasın hükmen reddi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 04.02.2016 günlü hükmün Yargıtayca incelenmesi davalılar vekilleri tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün evrak incelenerek gereği düşünüldü:
+K A R A R
+Davacılar vekilleri, 10/03/2013 tarihinde ölen mirasbırakan ...'ın terekesinin borca batık olması nedeni ile mirası hükmen reddin tespitini istemiştir.
+Davalılar vekilleri, davanın reddini savunmuşlardır.
+Mahkeme, davanın kabulüne karar vermiştir.
+Hükmü, davalılar vekilleri temyiz etmişlerdir.
+1-Yapılan yargılamaya, toplanan delillere ve dosya kapsamına göre davalılar vekillerinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Dava, TMK'nun 605/2. maddesi gereğince açılan mirasın hükmen reddi istemine ilişkindir. Ölüm tarihinde miras bırakanın ödemeden aczi açıkça belli veya resmen tespit edilmiş ise, miras reddedilmiş sayılır (TMK m. 605/2). Mirasçılar Türk Medeni Kanunu'nun 610. maddesinde yazılı aykırılık da bulunmadıkça yani zımnen mirası kabul etmiş duruma düşmüş olmadıkça her zaman murisin ödemeden aczinin tespitini isteyebilir.
+Mahkemece davanın niteliği gereği davalı-alacaklıların, murisin terekesinin borca batık olduğunu bilmediği, bilmesinin mümkün olmadığı, yapılan yargılama sonrasında terekenin borca batık olup olmadığına karar verildiği göz önünde bulundurularak yargılama gideri ve harçtan davalıların değil davacının sorumlu tutulması, davacı lehine vekalet ücretine hükmedilmemesi gerekirken yazılı şekilde karar verilmesi doğru görülmemiş ise de bu husus kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden HUMK’nın 438/7 maddesi gereğince hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalılar vekillerinin diğer temyiz itirazlarının reddine, 2. bent uyarınca hüküm fıkrasında yer alan “Davalılar harçtan muaf olduğundan davacı tarafça başlangıçta yatırılan başvuru ve peşin harcın toplamı olan 55,40 TL harcın karar kesinleştiğinde davacılara İADESİNE, davacılar vekili lehine takdir olunan 1.800,00 TL ücreti vekaletin davalılardan alınarak davacılara VERİLMESİNE, Davacı tarafça yapılan 363,10 TL muhakeme masrafının davalılardan alınarak davacılara VERİLMESİNE,” ibarelerinin hüküm fıkrasından çıkarılarak yerine “Yargılama giderlerinin davacılar üzerinde bırakılmasına,” ibarelerinin eklenmesi suretiyle düzeltilmesine, hükmün DÜZELTİLMİŞ ve değiştirilmiş bu şekli ile ONANMASINA, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 01.10.2020 tarihinde oy birliği ile karar verildi.
