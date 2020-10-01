@@ -1,0 +1,6 @@
+11. Hukuk Dairesi 2020/2704 E. , 2020/3714 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 16. Asliye Ticaret Mahkemesi'nce verilen 03.11.2015 gün ve 2014/812 - 2015/838 sayılı kararı onayan Daire'nin 25.09.2018 gün ve 2017/2708-2018/4495 sayılı kararı aleyhinde asıl ve birleşen davalarda davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan hallerden hiçbirisine uymayan asıl ve birleşen dosyalar davalısı vekilinin karar düzeltme isteminin REDDİNE, aşağıda yazılı bakiye 247,40 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 477,45*3=1432,35 TL para cezasının karar düzeltilmesini isteyen asıl ve birleşen dosyalar davalısından alınarak Hazine'ye gelir kaydedilmesine, 01.10.2020 tarihinde oybirliğiyle karar verildi.
