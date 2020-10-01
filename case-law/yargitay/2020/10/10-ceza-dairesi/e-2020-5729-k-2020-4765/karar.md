@@ -1,0 +1,15 @@
+10. Ceza Dairesi 2020/5729 E. , 2020/4765 K.
+
+"İçtihat Metni"Mahkeme : Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1- Balıkesir 1. Ağır Ceza Mahkemesinin 16/05/2019 - 2019/65 esas ve 2019/233 karar sayılı mahkûmiyet hükümleri
+2- İstinaf taleplerinin düzeltilerek esastan reddi
+
+Sanıklar müdafilerinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin istemlerinin, 696 sayılı KHK'nın 100. maddesi ve 7079 sayılı Kanunun 94. maddesi ile değişik 5271 sayılı CMK'nın 299. maddesi uyarınca takdiren reddine karar verilerek, duruşmasız olarak inceleme yapılmıştır.
+Bölge Adliye Mahkemesince verilen hükümler temyiz edenlerin sıfatları, başvurularının süreleri, kararların nitelikleri ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınıp, sanıklar müdafiileri ile sanık ...‘in temyiz dilekçelerinde belirttikleri temyiz sebeplerinin hükümlerin hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Üretimi, bulundurulması, kullanılması, taşınması, alım ve satımı suç oluşturan, suça konu uyuşturucu madde ile Bursa Kriminal Polis Labratuvarı tarafından şahit numune olarak alıkonulan uyuşturucu maddelerin 5237 sayılı TCK'nın 54/4. maddesi yerine, TCK'nın 54. maddesi uyarınca müsaderesine karar verilmesi,
+Kanuna aykırı, sanıklar ile sanıklar müdafiileri ile sanık ...‘in temyiz itirazları bu itibarla yerinde görüldüğünden Bursa Bölge Adliye Mahkemesi 3. Ceza Dairesi'nin 17/07/2019 - 2019/2956 esas ve 2019/1344 karar sayılı hükmünün 5271 sayılı CMK'nın 302/2-4. maddesi gereğince BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın aynı Kanunun 303. maddesinin verdiği yetki uyarınca düzeltilmesi mümkün bulunduğundan,
+İlk derece mahkemesi hüküm fıkrasının müsadereye ilişkin kısmında ''... TCK.nın 54. maddesi uyarınca müsaderesine,'' ibaresinin çıkartılarak yerine 5237 sayılı TCK'nın 54/4. maddesi uyarınca müsaderesine ibarelerinin eklenmesi suretiyle diğer yönleri usul ve kanuna uygun olan Bölge Adliye Mahkemesi hükümlerine yönelik TEMYİZ İSTEMLERİNİN DÜZELTİLEREK ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre dikkate alınarak sanıklar hakkındaki tahliye taleplerinin reddine, 28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. uyarınca dosyanın Balıkesir 1. Ağır Ceza Mahkemesine, kararın bir örneğinin Bursa Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmesine, 01/10/2020 tarihinde oy birliği ile karar verildi.
