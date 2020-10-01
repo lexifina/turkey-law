@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2020/30 E. , 2020/2636 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... Mim. İnş. ve Tic. Ltd. Şti. arasındaki davadan dolayı ... 1. Tüketici Mahkemesince verilen 25.10.2018 gün ve 2017/822 E.-2018/988 K. sayılı hükmü bozan Dairemizin 07.10.2019 gün ve 2019/934 E.-2019/3773 K. sayılı ilamı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezasının karar düzeltme isteyen davacıya yükletilmesine, 6502 sayılı Kanun'un 73. maddesi gereğince tüketici mahkemeleri nezdinde tüketiciler, tüketici örgütleri ve Bakanlıkça açılacak davalar her türlü harçtan muaf olduğundan davacıdan harç alınmasına yer olmadığına, ödediği karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davacıya geri verilmesine, 01.10.2020 gününde oybirliğiyle karar verildi.
