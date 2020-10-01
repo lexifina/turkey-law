@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2020/3478 E. , 2020/7886 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+... 5. İcra Hukuk Mahkemesi'nin 01.8.2019 tarih ve 2019/192 E. - 2019/495 K. sayılı şikayetin reddi kararına karşı borçlu vekili tarafından istinaf yoluna başvurulduğu, ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi'nin 25.02.2020 tarih ve 2019/2699 E. - 2020/462 K. sayılı istinaf başvurusunun esastan reddi hakkında verilen kararı hakkında borçlu vekilince temyiz yoluna başvurulduktan sonra, aynı zamanda ihale alıcısı olan alacaklının vekilinin 21.9.2020 tarihli dilekçe ile davayı kabul ettiği anlaşıldığından, 7251 sayılı Kanun’un 29. maddesi ile 6100 sayılı HMK’nun 310. maddesine eklenen 3. fıkra gereğince, davanın kabulü hakkında İlk Derece Mahkemesi’nce ek karar verilmek üzere dosyanın temyiz incelemesi yapılmaksızın iade edilmesi gerekmiştir.
+SONUÇ : Alacaklı vekilinin davayı kabulü hakkında İlk Derece Mahkemesi’nce ek karar verilmek üzere HMK'nun 310/3. maddesi uyarınca dosyanın İlk Derece Mahkemesi’ne gönderilmesine, 01/10/2020 tarihinde oybirliği ile karar verildi.
