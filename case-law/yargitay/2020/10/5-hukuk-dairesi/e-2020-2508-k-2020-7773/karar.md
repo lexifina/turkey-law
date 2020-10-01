@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2020/2508 E. , 2020/7773 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın konusuz kalması nedeniyle karar verilmesine yer olmadığına dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece, kamulaştırmasız el koyma nedeniyle tazminat talebi yönünden davanın konusuz kalması nedeniyle karar verilmesine yer olmadığına, kararı verilmiş; hüküm, davalı idare vekilince temyiz edilmiştir.Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; tazminat talebinin konusuz kalması nedeniyle karar verilmesine yer olmadığına karar verilmesinde bir isabetsizlik görülmemiştir. Ancak; Dava konusuz kaldığından karar verilmesine yer olmadığına karar verildiğinden davalı idare aleyhine maktu karar ve ilam harcına hükmedilmesi gerekirken nisbi harca hükmedilmesi,Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+a-Gerekçeli kararın hüküm fıkrasının 2. bendinden tümüyle çıkartılmasına, yerine (Harçlar Kanunu gereğince alınması gerekli 54,40-TL harcın peşin ve ıslah harcı toplamı 451,78-TL harçtan mahsubu ile bakiye 397,38-TL harcın karar kesinleştiğinde talep halinde davacı tarafa iadesine) cümlesinin yazılmasına,
+b-Gerekçeli kararın hüküm fıkrasının 4.bendinden tümüyle çıkartılmasına, yerine (Dava nedeniyle yapılan 27,70-TL başvurma harcı, 54,40-TL maktu harç, 195,40-TL ikinci keşif harcı ve gider avansından sarfedilen 2.564,50-TL masrafın davalıdan alınarak davacıya verilmesine,) cümlesinin yazılmasına, Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 01/10/2020 gününde oybirliğiyle karar verildi.
