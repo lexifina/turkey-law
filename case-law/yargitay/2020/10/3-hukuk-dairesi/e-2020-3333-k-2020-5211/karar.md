@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2020/3333 E. , 2020/5211 K.
+
+"İçtihat Metni"MAHKEMESİ : ... BÖLGE ADLİYE MAHKEMESİ 6. HUKUK DAİRESİ
+
+Taraflar arasında ilk derece mahkemesinde görülen itirazın iptali davasında ihtiyat tedbir isteminin reddine dair verilen karar hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelenmesi sonucunda; davacı tarafın istinaf başvurusunun esastan reddine yönelik olarak verilen karar, süresi içinde davacı tarafından temyiz edilmiş, bölge adliye mahkemesince ek kararla temyiz isteminin reddedilmesi üzerine, davacı vekili bu defa 02/01/2020 tarihli ek kararı temyiz etmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki bilgi ve belgelere, istemin niteliğine, yapılan yargılamaya ve özellikle HMK'nın 361. maddesi uyarınca Bölge Adliye Mahkemesi'nce kesin olarak verilen kararların temyizinin kabil olmadığı gibi HMK'nın 362/1-f maddesi gereğince geçici hukuki korumalar hakkında verilen kararlarına karşı temyiz kanun yolunun kapalı tutulmuş olmasına göre, bu karara karşı HMK' nun 362/1-f Maddesi uyarınca temyiz yoluna başvurulamayacağı Bölge Adliye Mahkemesince doğru olarak saptanmış ve davacının temyiz başvurusunun HMK'nın 346/1. maddesi gereğince reddine karar verilmiştir.
+Yukarıda açıklanan nedenlerle, davacı tarafın temyiz isteminin reddi ile yasaya uygun bulunan red kararının 6100 sayılı HMK'nun 370/1. maddesi uyarınca ONANMASINA, 10,00 TL bakiye temyiz harcının temyiz edene yükletilmesine, dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesine gönderilmesine, 01.10.2020 tarihinde oy birliğiyle karar verildi.
