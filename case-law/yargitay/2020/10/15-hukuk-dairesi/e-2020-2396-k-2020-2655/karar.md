@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2020/2396 E. , 2020/2655 K.
+
+"İçtihat Metni"Davacı ... A.Ş. ile davalı ... arasındaki davadan dolayı ... 3. Asliye Hukuk Mahkemesince verilen 16.01.2020 gün ve 2019/558 E.-2020/49 K. sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dairemizin 08.06.2018 tarih, 2017/872 Esas ve 2020/2452 Karar sayılı ilâmına yerel mahkemece direnilmesi üzerine, direnme kararı davalı ... vekili tarafından yasal süresi içerisinde temyiz edilmiş olup, 24.11.2016 tarih ve 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 45. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen geçici 4. maddenin 2. fıkrası hükmü gereğince Dairemize gönderilmekle, Dairemizce yapılan incelemede yukarıda tarih ve numarası yazılı bozma kararının doğru olduğu ve direnme kararının yerinde olmadığı düşünüldüğünden temyiz incelemesi yapılmak üzere dosyanın Yargıtay Hukuk Genel Kurulu'na gönderilmesine, aynı maddenin 4. fıkrası gereğince karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın Yargıtay Hukuk Genel Kurulu'na GÖNDERİLMESİNE, 02.10.2020 gününde oybirliğiyle karar verildi.
