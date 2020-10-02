@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2020/2492 E. , 2020/2654 K.
+
+"İçtihat Metni"Davacı ... Ltd. Şti. ile davalı ... Ltd. Şti. arasındaki davadan dolayı ... 2. Asliye Ticaret Mahkemesince verilen 10.10.2019 gün ve 2019/298 E.-2019/878 K. sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dairemizin 02.04.2018 tarih, 2018/71 Esas ve 2018/1297 Karar sayılı ilâmına yerel mahkemece direnilmesi üzerine, direnme kararı davacı vekili tarafından yasal süresi içerisinde temyiz edilmiş olup, dava dosyası 24.11.2016 tarih ve 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 45. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen geçici 4. maddenin 2. fıkrası hükmü gereğince Dairemize gönderilmekle, Dairemizce yapılan incelemede yukarıda tarih ve numarası yazılı bozma kararının doğru olduğu ve direnme kararının yerinde olmadığı düşünüldüğünden temyiz incelemesi yapılmak üzere dosyanın Yargıtay Hukuk Genel Kurulu'na gönderilmesine, aynı maddenin 4. fıkrası gereğince karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın Yargıtay Yüksek Hukuk Genel Kurulu'na GÖNDERİLMESİNE, 02.10.2020 gününde oybirliğiyle karar verildi.
