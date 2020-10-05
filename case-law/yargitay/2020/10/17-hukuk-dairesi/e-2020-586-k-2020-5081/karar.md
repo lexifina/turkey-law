@@ -1,0 +1,9 @@
+17. Hukuk Dairesi 2020/586 E. , 2020/5081 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+-K A R A R-
+Dairemizin 29/05/2019 tarih, 2016/18667 Esas, 2019/6995 Karar sayılı kararı ile davalı ... vekilinin iddia ettiği, ... plakalı motosikletin kaza tarihini kapsayan ... Sigorta A.Ş. tarafından düzenlenmiş Zorunlu Mali Mesuliyet Sigorta poliçesi bulunup bulunmadığının, varsa iptal edilip edilmediğinin ilgili sigorta şirketinden sorulması ve (başvuru belgesi, hasar dosyasının açılış tarihi, ödemeye ilişkin hesap raporları ve ödemenin kime hangi miktarda yapıldığını gösterir ayrıntılı ödeme dekontları ile varsa davacının imzaladığı ibranameler vs) içerisinde yer aldığı hasar dosyası aslının ilgili Sigorta şirketinden istenilerek eksiksiz olarak eklendikten sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosya mahkemesine geri çevrilmiştir.
+Mahkemece, geri çevirmeden sonra davalılardan ... plakalı aracın Zorunlu Mali Sorumluluk Sigortasını düzenleyen ... Sigorta A.Ş.'den geri çevirme kararında belirtilen hususlar sorulmuş ise de ilgili sigorta şirketi tarafından sigortalısı olduğu ... plakalı aracın Zorunlu Mali Mesuliyet Sigortası kapsamında davacıya ödemeye ilişkin cevap verilmiştir.
+Mahkemece yapılan araştırma yeterli değildir. ... plakalı motosikletin kaza tarihini kapsayan ... Sigorta A.Ş. tarafından düzenlenmiş Zorunlu Mali Mesuliyet Sigorta poliçesi bulunup bulunmadığının, varsa iptal edilip edilmediğinin ... Sigorta A.Ş.'den sorulması ve (başvuru
+belgesi, hasar dosyasının açılış tarihi, ödemeye ilişkin hesap raporları ve ödemenin kime hangi miktarda yapıldığını gösterir ayrıntılı ödeme dekontları ile varsa davacının imzaladığı ibranameler vs) içerisinde yer aldığı hasar dosyası aslının ... Sigorta A.Ş.'den istenilerek geri çevirme kararımızın gereği eksiksiz olarak yerine getirildikten sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE 05/10/2020 gününde oybirliğiyle karar verildi.
