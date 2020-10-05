@@ -1,0 +1,6 @@
+11. Hukuk Dairesi 2020/4684 E. , 2020/3825 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı İstanbul 2. Asliye Ticaret Mahkemesince verilen 21.12.2017 gün ve 2017/630-2017/1498 sayılı hükmün Yargıtayca incelenmesinin davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Heyetçe incelenmesine gerek görülen Bakırköy 9. Asliye Ticaret Mahkemesi'nin 2012/720 esas sayılı dosyasının aslının dosya arasına alınarak birlikte gönderilmesi için (Kapatılan) Yargıtay 19. Hukuk Dairesi’nin 17.02.2020 tarihli 2020/342 Esas 2020/504 Karar sayılı kararı ile geri çevrilmiş, söz konusu Bakırköy 9. Asliye Ticaret Mahkemesinin 2012/720 Esas sayılı dosyasının aslının Bakırköy 3. Asliye Ticaret Mahkemesinin 2014/1252 Esas sayılı dosyası ile birlikte (Kapatılan) Yargıtay 19. Hukuk Dairesi’nin 2019/3693 sayılı esasında olduğu bildirilmiştir. (Kapatılan) Yargıtay 19. Hukuk Dairesi’nin bildirilen dosya numarası ile Uyap kaydı bulunmamaktadır. Geri çevirme gereklerinin titizlikle yerine getirilmemesinin ilgililerin sorumluluğunu doğuracağı kuşkusuzdur. Bakırköy 9. Asliye Ticaret Mahkemesinin 2012/720 esas sayılı dosyasının aslının gecikmeye mahal vermeden gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 05.10.2020 tarihinde oybirliğiyle karar verildi.
