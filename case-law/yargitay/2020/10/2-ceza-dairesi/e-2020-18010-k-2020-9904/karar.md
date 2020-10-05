@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2020/18010 E. , 2020/9904 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, iş yeri dokunulmazlığını bozma, konut dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet, beraat
+
+Dosya incelenerek gereği düşünüldü;
+Sanık ... hakkında şikayetçi ...'e yönelik hırsızlık ve iş yeri dokunulmazlığını bozma suçundan kurulan beraat hükümlerine yönelik o yer Cumhuriyet savcısının temyiz isteminin sanık ... hakkında beraat hükümleri yerine mahkumiyet hükümleri kurulmasına yönelik aleyhe olduğu ve ayrıca sanık ...'in hakkında şikayetçi ...'a yönelik hırsızlık ve konut dokunulmazlığını bozma suçundan kurulan mahkumiyet hükümlerini temyiz ettiği belirlenerek yapılan incelemede;
+Sanık ...’un her ne kadar parmak izi müşteki ...'in iş yerinin havalandırma penceresi iç yüzey cam üzerinden çıkmış olsa da; sanığın olaydan bir gün önce müştekinin iş yerine gittiğini ve sigara içtikleri için camları açtığını ve bu nedenle parmak izinin çıkmış olabileceğini belirterek atılı suçu işlemediğini savunduğunun ve yine müşteki ile tanık ...’un da sanığın iş yerine olaydan bir gün önce geldiği ve bir süre işyerinde zaman geçirdiklerini belirttiklerinin anlaşılması karşısında; sanığın savunması ile müşteki ve tanık Remazan'ın beyanlarına göre de sanığın hırsızlıktan bir gün önce müştekinin iş yerine gelmesi ve iş yerinde vakit geçirmeleri nedeniyle sanığın cama dokunma ihtimali bulunduğu, işyerinin küçük olması nedeniyle havalandırma camına da dokunmuş olabileceği ve parmak izinin iş yerinin havalandırma penceresi iç yüzey cam üzerinden çıkmış olması da düşünüldüğünde parmak izinin sanığın müştekinin iş yerine ziyarete gittiği zaman dilimi içinde çıkma ihtimali bulunması nedeniyle sanığın atılı suçlardan beraat etmesine yönelik mahkemenin kabulünde bir isabetsizlik görülmediğinden sanığın atılı suçlardan hakkında mahkumiyet hükümleri kurulması yönündeki tebliğnamenin bozma düşüncesine iştirak edilmemiştir.
+Bozma üzerine yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin kısmen istem gibi ONANMASINA, 05/10/2020 gününde oybirliği ile karar verildi.
