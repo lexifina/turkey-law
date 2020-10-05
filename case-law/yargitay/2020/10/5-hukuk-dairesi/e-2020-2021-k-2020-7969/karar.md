@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2020/2021 E. , 2020/7969 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece uyulan bozma ilamı uyarınca inceleme ve işlem yapılarak hüküm kurulmuş, karar davalı idare vekilince temyiz edilmiştir.Davalı idare vekilinin sair temyiz itirazları bozma ile kesinleşen yönlere ilişkin olduğundan yerinde değildir. Ancak;Davacının bozma öncesi dava değerini ıslah ettiği dikkate alındığında, bozma sonrası kamulaştırmasız el atma bedeli yönünden kabul edilen miktar, bu bedelden düşük olduğundan, davanın ''kısmen kabulü ile kısmen reddine'' karar verildiği halde reddedilen kısım yönünden davalı idare lehine nispi vekalet ücretine hükmedilmesi gerektiğinin düşünülmemesi,Doğru değil ise de, bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,Gerekçeli kararın hüküm fıkrasına ayrı bir bent olarak (Davalı idare kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 25.088,44TL nisbi vekalet ücretinin davacılardan alınarak davalı idareye verilmesine) cümlesinin yazılmasına, Hükmün böylece DÜZELTİLEREK ONANMASINA, 05/10/2020 gününde oybirliğiyle karar verildi.
