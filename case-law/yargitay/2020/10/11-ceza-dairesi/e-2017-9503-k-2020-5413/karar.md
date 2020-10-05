@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2017/9503 E. , 2020/5413 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+HÜKÜM : Mahkumiyet
+
+1-5271 sayılı CMK'nin 225. maddesi uyarınca hükmün konusu, duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamede açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı; 213 sayılı VUK’nin 367. maddesi uyarınca kovuşturma şartı olan vergi dairesi başkanlığı mütalaasının "2008 ve 2009 takvim yıllarında sahte fatura kullanmak” suçuna ilişkin olduğu,...Cumhuriyet Başsavcılığı’nın, 09.04.2013 tarih ve 2013/245 esas sayılı iddianamesi ile mütalaaya aykırı olarak “2008 ve 2009 yıllarında sahte fatura düzenleme” suçundan kamu davası açıldığı, ancak bu suçla ilgili verilen mütalaa bulunmadığı, sahte belge düzenleme ve sahte belge kullanma eylemlerinin birbirinden bağımsız ve ayrı suçları oluşturduğu ve birbirine dönüşmeyeceği dikkate alınarak; “2008 ve 2009 takvim yıllarında sahte fatura düzenleme" suçundan 213 sayılı Kanun’un 367. maddesi uyarınca dava şartı olan mütalaanın verilip verilmeyeceğinin ilgili kurumdan sorulması ve sonucuna göre sanıkların hukuki durumlarının takdir ve tayini gerektiği gözetilmeden yargılamaya devamla yazılı şekilde hükümler kurulması,
+2-Her takvim yılında işlenen suçun ayrı ve bağımsız suçları oluşturduğu gözetilerek her bir takvim yılı için ayrı ayrı hüküm kurulması yerine tek suç olarak kabulüyle yazılı şekilde hangi takvim yılından kurulduğu da belirtilmeksizin tek hüküm kurulması,
+3-5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin, bu sebeplerden dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 05.10.2020 tarihinde oy birliğiyle karar verildi.
