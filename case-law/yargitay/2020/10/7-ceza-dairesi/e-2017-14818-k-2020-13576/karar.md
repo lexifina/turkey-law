@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2017/14818 E. , 2020/13576 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1. Sanık hakkında verilen hükmün açıklanmasının geri bırakılması kararının açıklanması için ihbarda bulunan Isparta 4. Asliye Ceza Mahkemesi'nin 2014/432 Esas sayılı dosyasından verilen ilama konu kasıtlı suçun, TCK'nun 106/1. maddesinde düzenlenen tehdit suçu olup, 02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Yasa ile değişik 5271 sayılı CMK'nun 253. maddesine göre uzlaştırma kapsamına alınması karşısında, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi bakımından uyarlama yargılaması yapılıp yapılmadığı araştırılarak, uzlaştırma işleminin olumlu sonuçlanmış olması halinde, ayrıca sanığın denetim süresi içinde işlediği başkaca kasıtlı suçlardan mahkumiyeti olup olmadığı da tespit edilip sonucuna göre açıklanması geri bırakılan hükmün açıklanıp açıklanmayacağının değerlendirilmesinde zorunluluk bulunması,
+2. Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+Kabule göre ise;
+Davaya konu eşyanın 5607 sayılı Yasanın 13/1. maddesi yollaması ile TCK'nun 54/4. maddesi uyarınca müsaderesi yerine yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 05.10.2020 tarihinde oy birliğiyle karar verildi.
