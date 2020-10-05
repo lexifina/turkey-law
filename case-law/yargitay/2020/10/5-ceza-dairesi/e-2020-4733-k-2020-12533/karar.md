@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/4733 E. , 2020/12533 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılanması sırasında;... 1. Ağır Ceza Mahkemesiyle ... 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçu yönünden hukuki ve fiili irtibat bulunmakla birlikte, suç ve iddianame tarihlerine nazaran davaların birlikte yürütülmesinde yarar görülmediğinden, dosyaların onaylı örneklerinin de temininin mümkün bulunmasına göre... 1. Ağır Ceza Mahkemesinin 2020/129 Esas sayılı davası ile ... 2. Ağır Ceza Mahkemesinin 2017/11 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine,... 1. Ağır Ceza Mahkemesinin 14/05/2020 gün ve 2020/129 E, 2020/158 K. sayılı BİRLEŞTİRME KARARLARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/10/2020 tarihinde oy birliğiyle karar verildi.
