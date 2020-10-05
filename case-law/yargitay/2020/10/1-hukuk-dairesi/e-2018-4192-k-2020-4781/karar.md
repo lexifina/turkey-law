@@ -1,0 +1,8 @@
+1. Hukuk Dairesi 2018/4192 E. , 2020/4781 K.
+
+"İçtihat Metni"MAHKEMESİ: İSTANBUL BÖLGE ADLİYE MAHKEMESİ 1. HUKUK DAİRESİ
+DAVA TÜRÜ: TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada;Davacı, mirasbırakan annesi ... ’in 2001 ada 5 parselde yer alan 3 nolu bağımsız bölümdeki ¼ payının tamamını davalı kızına satış suretiyle temlik ettiğini, ancak asıl amacın bağış olduğunu, temlikin mirastan mal kaçırma amaçlı ve muvazaalı olduğunu ileri sürerek tapu kaydının iptali ile miras payı oranında adına tescilini, olmazsa tenkisini istemiştir.Davalı, iddiaların doğru olmadığını, dava konusu taşınmazın babasından mirasen intikal ettiğini, mirasbırakan annesinin payını bedelini ödeyerek satın aldığını, ayrıca parkinson hastası olan mirasbırakana ölünceye kadar baktığını, muvazaalı temlik bulunmadığını belirterek davanın reddini savunmuştur.İlk derece Mahkemesince, iddianın kanıtlandığı gerekçesiyle davanın kabulüne karar verilmiş; davalının istinafı üzerine ... Bölge Adliye Mahkemesi 1. Hukuk Dairesince, temlikin mal kaçırma amaçlı ve muvazaalı olmadığı gerekçesiyle, davalının istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararının kaldırılmasına ve davanın reddine karar verilmiştir.Karar, davacı vekili tarafından süresinde temyiz edilmiş olmakla, Tetkik Hakimi ...’ün raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+KARAR-
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre; davacının yerinde bulunmayan temyiz itirazının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı 18.50. TL bakiye onama harcının temyiz eden davacıdan alınmasına, 05.10.2020 arihinde oybirliğiyle karar verildi.
