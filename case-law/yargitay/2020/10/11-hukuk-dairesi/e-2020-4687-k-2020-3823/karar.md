@@ -1,0 +1,6 @@
+11. Hukuk Dairesi 2020/4687 E. , 2020/3823 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı İskenderun Asliye Ticaret Mahkemesi'nce verilen 14.01.2016 gün ve 2015/317-2016/105 sayılı hükmün Yargıtay'ca incelenmesinin taraf vekilleri tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Heyetçe incelenmesine gerek görülen dava konusu İskenderun 1. İcra Müdürlüğü'nün 2010/4516 sayılı icra dosyasının dosya arasına alınarak birlikte gönderilmesi için Dairemizin 27.09.2018 tarih, 2016/19105 esas ve 2018/4560 karar sayılı kararı ve 10.02.2020 tarih 2020/349 esas 2020/377 karar sayılı kararı ile geri çevrilmesine rağmen gereğinin yerine getirilmeden takip dosyası içerisinde takip talebi, ödeme emri, ödeme emrinin tebliğine dair tebligat parçaları, itiraz dilekçesi, takip konusu fatura örneği ve dava konusu takibe esas belgelerin bulunmadığı görülmüştür. Geri çevirme gereklerinin titizlikle yerine getirilmemesinin ilgililerin sorumluluğunu doğuracağı kuşkusuzdur. İskenderun 1. İcra Müdürlüğü'nün 2010/4516 esas sayılı dosyasının aslı ya da onaylı örneğinin gecikmeye mahal vermeden gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 05.10.2020 tarihinde oybirliğiyle karar verildi.
