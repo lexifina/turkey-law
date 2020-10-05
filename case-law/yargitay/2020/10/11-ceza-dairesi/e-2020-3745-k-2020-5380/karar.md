@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2020/3745 E. , 2020/5380 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür Bozma
+HÜKÜM : Davanın reddi
+
+Sanığın UYAP üzerinden temin edilen nüfus kayıt örneğine göre hükümden sonra 24.08.2016 tarihinde vefat ettiği analşılmış ise de;
+Sanığın...1. Asliye Ceza Mahkemesinin 16.09.2013 tarihli, 2013/136 esas ve 2013/257 karar sayılı ilamı ile mühür bozma suçundan TCK'nin 203/1, 62, 52/2, 52/4. maddeleri uyarınca 3000 TL adli para cezası ile cezalandırılmasına müteakip Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 03.11.2014 tarih ve 2014/65133 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığınca düzenlenen 21.11.2014 tarih ve KYB-2014/374584 sayılı ihbarnamesi üzerine 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca kanun yararına bozma isteminde bulunulduğu, Yargıtay 21. Ceza Dairesinin 05.05.2015 tarih ve... sayılı kararıyla "...kanun yararına bozma istemine atfen düzenlenen ihbarnamedeki istem yerinde görüldüğünden...1. Asliye Ceza Mahkemesinin 16.09.2013 gün ve 2013/136 esas, 2013/257 sayılı kararının CMK'nun 309. maddesi uyarınca BOZULMASINA, bozma nedenine göre aynı maddenin 4. fıkrasının (d) bendi uyarınca karar verilmesi mümkün görüldüğünden, yüklenen suç unsurları itibariyle oluşmadığından sanığın beraatine, cezanın çektirilmemesine…..." karar verildiği ve Yargıtay Cumhuriyet Başsavcılığınca itiraz edilmeksizin kesinleştiği halde mahkeme tarafından yeniden duruşma açılıp 12.11.2015 tarih ve 2015/354-420 sayılı karar ile verilen hükmün yok hükmünde olduğu ve temyizen incelenecek hüküm bulunmadığı cihetle, dosyanın incelenmeksizin mahalline İADESİNE, 05.10.2020 tarihinde oy birliği ile karar verildi.
