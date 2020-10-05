@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2020/123 E. , 2020/2698 K.
+
+"İçtihat Metni"Davacı ... Ltd. Şti.'ni Temsilen ... ile davalı .... Ltd. Şti., fer'i müdahil ..., birleşen 2014/198 Esas sayılı davada davacı ... Ltd. Şti.'ni Temsilen ... ile davalılar 1-... 2-... Ltd. Şti. arasındaki davadan dolayı... 1. Asliye Ticaret Mahkemesince verilen 22.12.2017 gün ve 2014/782 E.-2017/904 K. sayılı hükmü düzelterek onayan Dairemizin 09.10.2019 gün ve 2018/3542 E.-2019/3854 K. sayılı ilamı aleyhinde davalı ... Tic. Ltd. Şti. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında davalı ... Ltd. Şti.'nin HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezası ile bakiye 20,80 TL red harcının karar düzeltme isteyen davalı Elyapı Beton Elemanları İnş. Tur. Nak. San. ve Tic. Ltd. Şti.'ne yükletilmesine, 05.10.2020 gününde oybirliğiyle karar verildi.
