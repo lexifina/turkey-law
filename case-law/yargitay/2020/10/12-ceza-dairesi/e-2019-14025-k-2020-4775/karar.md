@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2019/14025 E. , 2020/4775 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi 9
+Suç : Taksirle yaralama
+Hüküm : Yargılamanın yenilenmesi suretiyle TCK’nın 89/1, 62/1,
+51/1-3. maddeleri uyarınca mahkumiyet hükmü kaldırılarak;
+CMK'nın 223/2-b-c maddeleri uyarınca beraat hükmüne
+ilişkin ek karar
+
+Taksirle yaralama suçundan sanık hakkında kurulan mahkumiyet hükmünün Dairemizin 15.05.2018 tarihli ve ... karar sayılı ilamıyla onanmasından sonra, yargılamanın yenilenmesi talebinin kabul edilmesi üzerine, yapılan yargılama sonucunda verilen beraat hükmünün incelenmesinde;
+CMK'nın 311/1-e maddesi uyarınca kesinleşen bir hükümle sonuçlanan davanın yargılamanın yenilenmesi yoluyla hükümlü lehine yeniden görülebilmesi için ortaya konulan yeni olaylar veya yeni delillerin, tek başına ya da diğer delillerle birlikte göz önüne alındığında sanığın beraati veya daha hafif cezayı içeren kanun hükmü ile mahkumiyetine karar verilmesini gerektirecek nitelikte olması gerekmektedir. Yeni delil veya yeni olay, kesinleşen hükmün verildiği tarihte hakimin bilmediği delil veya olay olması gerektiği, yeni bilirkişi raporunun yeni delil sayılabilmesi için yeni bilimsel bilgilerin ortaya çıkmış olması gerektiği, ilk yargılama dosyasında var olan bilgi ve belgelerin esas alınarak, yeni bilirkişi raporu alınmasının, yeni bilirkişinin sadece aynı bağlantı olaylardan çıkarak, yeni sonuçlara varmasının yeni delil olarak kabul edilemeyeceği, bu nedenlerle hükümlü müdafinin yargılamanın yenilenmesi talebinde ileri sürdüğü, ... Tüketici Mahkemesi tarafından ...Üniversitesi... Tıp Fakültesi Çocuk Cerrahisi Anabilim Dalı öğretim üyesi ile Ortopedi ve Travmatoloji Anabilim Dalında öğretim üyesi olan iki uzman doktordan alınan 16.01.2018 tarihli bilirkişi kurulu heyet raporunun yeni delil niteliğinde olmadığı, ilk yargılamada sanığın kusur durumunun Adli Tıp 2. İhtisas Kurulu raporu ile belirlendiği, sanığın kusur durumunun temyiz incelemesi sırasında değerlendirilerek temyiz itirazlarının reddine karar verildiği de gözetildiğinde, bu nedenle yargılamanın yenilenmesine karar verilemeyeceği gözetilmeden, tekrar hüküm kurmak suretiyle sanığın kusursuz olduğu gerekçesiyle hakkında beraat kararı verilmesi,
+Kanuna aykırı olup, katılanlar vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca, isteme aykırı olarak BOZULMASINA, 05.10.2020 tarihinde oybirliği ile karar verildi.
