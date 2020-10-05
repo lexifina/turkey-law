@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2020/2161 E. , 2020/2687 K.
+
+"İçtihat Metni"Davacı... Ltd. Şti. ile davalı ... A.Ş. arasındaki davadan dolayı...2. Asliye Ticaret Mahkemesince verilen 22.11.2018 gün ve 2016/306 E.-2018/1201 K. sayılı hükmün Yargıtayca incelenmesi taraf vekillerince istenilmiş eksiklik nedeniyle mahalline iade edilen dosya gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dairemizin 09.12.2019 tarihli geri çevirme kararında istenilen icra dosyaları getirtilmesine rağmen, dava dışı iş sahibinden getirtilmesi istenen evrakın tamamının gönderilmediği anlaşıldığından; davacı yüklenici ... Ltd. Şti. ile dava dışı iş sahibi ... A.Ş. arasında imzalanan... tesislerinde sulu ve kuru filtreli kabin boya sistemleri tedarikine ilişkin 24.08.2014 tarihli sözleşme ile bu sözleşmenin düzenlenmesine ilişkin ihale işlem dosyası, yazışmalar ve faturaların suretlerinin dava dışı iş sahibi Roketsan San. ve Tic. A.Ş.'den temin edilerek birlikte gönderilmesi için dosyanın 2. kez mahalline GERİ ÇEVRİLMESİNE, 05.10.2020 gününde oybirliğiyle karar verildi.
