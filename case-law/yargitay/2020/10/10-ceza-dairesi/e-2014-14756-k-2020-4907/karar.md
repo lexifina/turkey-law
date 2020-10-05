@@ -1,0 +1,40 @@
+10. Ceza Dairesi 2014/14756 E. , 2020/4907 K.
+
+"İçtihat Metni"Mahkeme : Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+1) Sanık ... hakkında uyuşturucu madde ticareti yapma suçundan verilen mahkûmiyet hükmünün incelenmesinde:
+24.11.2015 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 esas, 2015/85 karar sayılı hükmü gözetilerek, sanık Haydar hakkında 5237 sayılı TCK'nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının 1. cümlesinin uygulanmasının infaz aşamasında dikkate alınması mümkün görülmüştür.
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemlerin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemlere uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+2) Sanık ... hakkında uyuşturucu madde ticareti yapma suçundan verilen mahkûmiyet hükmünün incelenmesinde:
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipinin doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- 14.08.2011 tarihli eyleme ilişkin kendisinde herhangi bir uyuşturucu ya da uyarıcı madde ele geçmeyen sanığın savunmasının aksine, uyuşturucu madde ticareti yaptığına dair, soyut ve değişik anlamlara gelebilecek iletişimin tespiti tutanakları dışında şüpheden uzak, somut delil bulunmadığı bu nedenle sanık hakkında zincirleme suç hükümlerinin uygulanma şartları oluşmadığı halde, TCK'nın 43. maddesi uyarınca cezasında artırım yapılması ,
+2- a-)10.08.2011 tarihli olay tutanağı tanıklarının duruşmaya usulüne uygun olarak çağrılıp yöntemince bilgi ve görgülerine başvurulması ve sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden eksik araştırma ile hüküm kurulması,
+b-)Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün BOZULMASINA,
+3) Sanık ... hakkında uyuşturucu madde ticareti yapma suçundan verilen mahkûmiyet hükmünün incelenmesinde:
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipinin doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1-18.09.2011 tarihinde tanık ...‘de ele geçen maddeye ilişkin ekspertiz raporunun aslı veya onaylı fotokopisinin dosyada bulunmadığı anlaşıldığından, bu belgelerin aslı veya onaylı örneğinin getirtilerek denetime imkan verecek şekilde bu dosya içerisinde bulundurulması gerekirken eksik araştırma ile hüküm kurulması,
+2- Kabule göre de;
+a)18.09.2011 tarihli olay tutanağı tanıklarının duruşmaya usulüne uygun olarak çağrılıp motosikletle gelen şahıslardan birinin sanık ... olup olmadığına ilişkin yöntemince bilgi ve görgülerine başvurulması ve sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden eksik araştırma ile hüküm kurulması,
+b) Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün BOZULMASINA,
+4-) Sanık ... hakkında uyuşturucu madde ticareti yapma suçundan verilen mahkûmiyet hükmünün incelenmesinde:
+18.09.2011 tarihinde tanık ...‘de ele geçen maddeye ilişkin ekspertiz raporunun aslı veya onaylı fotokopisinin dosyada bulunmadığı anlaşıldığından, bu belgelerin aslı veya onaylı örneğinin getirtilerek denetime imkan verecek şekilde bu dosya içerisinde bulundurulması gerekirken eksik araştırma ile hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde olduğundan hükmün BOZULMASINA,
+5-) Sanık ... hakkında uyuşturucu madde ticareti yapma suçundan verilen mahkûmiyet hükmünün incelenmesinde:
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipinin doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- Olay tutanağı içeriği, tüm dosya kapsamına göre aleyhinde başkaca delil bulunmadığı aşamada ikrarı ile kendi suçunun ortaya çıkmasına hizmet ve yardım ettiği anlaşılan sanık hakkında TCK'nın 192/3. maddesindeki etkin pişmanlık hükmünün uygulanması gerektiğinin gözetilmemesi,
+2- Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün BOZULMASINA,
+6-) Sanık ... hakkında uyuşturucu madde ticareti yapma suçundan verilen mahkûmiyet hükmünün incelenmesinde:
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipinin doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1-Olay tutanağı içeriği, tüm dosya kapsamına göre aleyhinde başkaca delil bulunmadığı aşamada ikrarı ile kendi suçunun ortaya çıkmasına hizmet ve yardım ettiği anlaşılan sanık hakkında TCK'nın 192/3. maddesindeki etkin pişmanlık hükmünün uygulanması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA,
+7-) Sanık ... hakkında uyuşturucu madde ticareti yapma suçundan verilen mahkûmiyet hükmünün incelenmesinde:
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipinin doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Dosyadaki bilgi ve belgelere göre, 23/07/2011 tarihli her iki eylemi ve 26/07/2011 tarihli eylemleri sabit olan sanık hakkında TCK'nın 43. maddesi ile artırım yapılırken alt sınırdan fazlaca uzaklaşılmak suretiyle fazla cezaya hükmolunması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde olduğundan hükmün BOZULMASINA, 05/10/2020 tarihinde oy birliği ile karar verildi.
