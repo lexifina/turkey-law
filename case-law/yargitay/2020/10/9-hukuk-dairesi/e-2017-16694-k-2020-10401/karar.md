@@ -1,0 +1,10 @@
+9. Hukuk Dairesi 2017/16694 E. , 2020/10401 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı ... vekili ile davalı ...İnş. Taah. Nakliye Peyzaj Temizlik Asfalt Mad. Taş Ocağı İşletmeciliği San. ve Tic. A.Ş tarafından istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle; davacı işçinin iş akdinin sona erdirildiğini belirtmiş olduğu 07.08.2012 tarihininde dava dışı ...Tem. İnş. Taah. Nak. Peyzaj Pet. Dan. Hiz. San. ve Tic. Ltd. Şirketinde çalışmakta olduğu, böylelikle iş akdinin dava dışı ...Tem. İnş. Taah. Nak. Peyzaj Pet. Dan. Hiz. San. ve Tic. Ltd. Şirketinde çalışırken sona erdiği anlaşılmakla davacının işten çıkış tarihinde dava dışı .... Hiz. Ltd.Şti olduğunun kabul edilmiş olması hatalı olmakla beraber, Dava dışı ...Tem. İnş. Taah. Nak. Peyzaj Pet. Dan. Hiz. San. ve Tic. Ltd. Şirketi ile davalı ...İnş. Taah. Nak. Peyz. Tem. Pet. Asfalt Mad. Taş Ocağı İşlet. San. ve Tic.A.Ş. arasında organik bağ bulunduğu özellikle davalı ...İnş. Taah. Nak. Peyz. Tem. Pet. Asfalt Mad. Taş Ocağı İşlet. San. ve Tic.A.Ş tarafından sunulmuş olan bir kısım bordrolardan ve Dairemizin 2017/7789 esas -2017/21136 karar sayılı dosyasının incelemesinden anlaşılmış olmasına nazaran organik bağ gözetildiğinde davalı ...İnş. Taah. Nak. Peyz. Tem. Pet. Asfalt Mad. Taş Ocağı İşlet. San. ve Tic.A.Ş’nin son alt işveren kabul edilerek ihbar tazminatından da sorumlu tutulması gerekirken son alt işveren olmadığı gerekçesi ile sorumlu tutulmaması temyiz edenin sıfatına göre sonuca etkili görülmemesi nedeniyle sonucu itibariyle doğru olan kararın bu ilâve gerekçe ile ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edenlere yükletilmesine, 05.10.2020 gününde oybirliği ile karar verildi.
