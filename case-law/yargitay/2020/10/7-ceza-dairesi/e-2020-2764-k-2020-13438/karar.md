@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2020/2764 E. , 2020/13438 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihinin 10.05.2004 olduğu, sanığın eyleminin suç tarihinde yürürlükte bulunan ve lehe olan 4926 sayılı Yasanın 3/a-2-4. maddesi yollamasıyla 4/a-2. ve 5/3. maddesi kapsamında toplu kaçakçılık suçunu oluşturduğu, lehe olan 765 sayılı TCK'nun 102/4, 104/2. maddelerine göre asli zamanaşımının 5 yıl, olağanüstü zamanaşımının 7 yıl 6 ay olduğu, 5271 sayılı CMK'nun 231/8-c maddesi uyarınca hükmün açıklanmasının geri bırakılması kararının kesinleştiği 16.07.2012 tarihinden itibaren denetim süresi içinde işlenen 26.12.2014 tarihli suça kadar zamanaşımı süresinin durduğu, 26.12.2014 tarihli suçun işlenmesiyle zamanaşımı süresinin işlemeye devam ettiği gözetildiğinde denetim süresinin başladığı tarihle 2. suçun işlendiği tarih arasında geçen süre de dikkate alınarak dava zamanaşımını kesen son sebep olan mahkumiyet hükmünün kurulduğu 04.04.2006 tarihi itibarı ile hükmün açıklandığı 04.04.2019 tarihine kadar, 765 sayılı TCK'nun 102/4, 104/2. maddelerinde öngörülen 7 yıl 6 aylık olağanüstü zamanaşımı süresinin tamamlanmış olduğu gözetilmeden düşme kararı verilmesi yerine yargılamaya devamla yazılı şekilde hüküm tesisi,
+Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden sanık hakkındaki kamu davasının zamanaşımı nedeniyle 5271 sayılı CMK'nun 223/8. maddesine göre DÜŞÜRÜLMESİNE, 05.10.2020 tarihinde oy birliğiyle karar verildi.
