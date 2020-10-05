@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/4329 E. , 2020/12521 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık suçundan sanık Okay Ayhan ve diğer sanıklar hakkında yapılan yargılama sırasında... 9. Ağır Ceza Mahkemesiyle ...13. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü :
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ...13. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ...9. Ağır Ceza Mahkemesinin 06/07/2020 gün ve 2020/181 E. 2020/138 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, 5271 sayılı CMK'nın 102. maddesinde öngörülen tutuklama sürelerindeki sınırların aşılmadığı, sürdürülen tutuklama tedbirinin orantılı olduğu, tutuklama koşullarında bir değişiklik bulunmadığı, esasa ilişkin inceleme sırasında tutuklama koşullarının mahkemesince değerlendirilme imkanı mevcut olduğunun anlaşılmasına göre bu aşamada sanık ...'ın isteminin REDDİNE, karardan bir suretin istemde bulunana tebliğine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE 05/10/2020 tarihinde oy birliğiyle karar verildi.
