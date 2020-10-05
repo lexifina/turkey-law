@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2019/8082 E. , 2020/8029 K.
+
+"İçtihat Metni"MAHKEMESİ: ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki Kamulaştırma Kanunun 17.maddesine dayalı tescili davasından dolayı yapılan yargılama sonunda: Davanın reddine ilişkin ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusu üzerine İzmir Bölge Adliye Mahkemesinin 5. Hukuk Dairesinin istinaf isteminin kabulü ile HMK nun 353/1-b-3 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalılar vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R -
+Dava, Kamulaştırma Kanunun 17.maddesine dayalı tescil istemine ilişkindir.
+İlk derece mahkemesince davanın reddine ilişkin olarak verilen karara karşı, davacı idare vekili tarafından yapılan istinaf başvurusunun ...Bölge Adliye Mahkemesi 5 Hukuk Dairesince kabulü ile HMK'nun 353/1-b-3 maddesi uyarınca yeniden esas hakkında karar verilmiş; hüküm, davalılar vekilince temyiz edilmiştir.Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre, dava konusu taşınmazlar hakkındaki kamulaştırma işleminin adli ve idari yönden kesinleştiği gözetilerek ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun kabul ile 6100 sayılı HMK'nun 353/1-b-3 maddesi uyarınca yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.Davalılar vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 05/10/2020 gününde oybirliğiyle karar verildi.
