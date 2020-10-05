@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2020/4923 E. , 2020/7933 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.Mahkemece, uyulan bozma ilamı uyarınca inceleme ve işlem yapılarak hüküm verilmiş; karar, davacı idare vekilince temyiz edilmiştir.Davacı idare vekilinin aşağıdaki bent kapsamı dışında kalan sair temyiz itirazları bozma ile kesinleşen yönlere ilişkin olduğundan yerinde değildir. Ancak; Bozma öncesi tespit edilen bedele 29.03.2015 tarihinden ilk karar tarihine kadar faize hükmedilmesi gerektiğinin düşünülmemesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,Gerekçeli kararın hüküm fıkrasının; 1 numaralı bendindeki (tespitine,) kelimesinden sonra gelmek üzere, (bozma öncesi tespit edilen 10.889,96 TL bedele 29.03.2015 tarihinden ilk karar tarihi 16.04.2014 tarihine kadar yasal faiz işletilmesine,) kelimelerinin yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, 05/10/2020 gününde oybirliğiyle karar verildi.
