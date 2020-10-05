@@ -1,0 +1,16 @@
+12. Ceza Dairesi 2020/833 E. , 2020/4759 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Dava tarihi : 10/02/2015
+Hüküm : 25.677,855 TL maddi ve 130.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+Temyiz edenler : Davalı vekili ve davacı vekili
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat talebinin dayanağı olan ...7. Ağır Ceza Mahkemesinin 2014/118 Esas – 2014/428 Karar sayılı ceza dosyası kapsamında, davacının uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan 22/04/2009 - 13/09/2012 tarihleri arasında gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda beraatine karar verildiği, beraat kararının 19/12/2014 tarihinde kesinleştiği, davanın gözaltı ve tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK’nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı ve dava için kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin davanın reddine karar verilmesi gerektiğine, gözaltı ve tutuklama koruma tedbirinin yetkili makamların kusurundan ya da keyfi işleminden kaynaklanmadığına, davacının kendi kusurlu davranışları ile olaya sebebiyet verdiğine ve yerinde görülmeyen sair nedenlere, davacı vekilinin hükmolunan maddi tazminat miktarının az olduğuna ve yerinde görülmeyen sair nedenlere ilişkin temyiz itirazlarının reddine, ancak;
+1- Davacının gözaltında ve tutuklu kaldığı sürelere ilişkin olarak 16 yaşından büyükler için belirlenen net asgari ücret miktarları üzerinden hesaplama yapılarak 25.261,14 TL’nin maddi tazminat olarak davacıya ödenmesine karar verilmesi gerekirken, bilirkişi raporunda hatalı hesaplama yapılarak belirlenen miktarın hükme esas alınması suretiyle maddi tazminatın fazla tayini,
+2- Nesnel bir ölçüt olmamakla birlikte, davacı lehine hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar faizi ile birlikte elde edeceği parasal değer dikkate alınıp, hak ve nesafet ilkelerine uygun, makul bir miktar olarak tayin ve tespiti gerekirken, belirlenen ölçütlere uymayacak miktarda fazla manevi tazminata hükmolunması,
+3- Talep gereğince hükmolunan maddi ve manevi tazminat miktarlarına tutuklama tarihi olan 26/04/2009 tarihinden itibaren faize hükmedilmesi gerekirken, yazılı şekilde karar verilmesi,
+4- Gerekçeli karar başlığında ''Koruma tedbirleri nedeniyle tazminat'' olan dava türünün ''Tazminat'', ''10/02/2015'' olan dava tarihinin ''27/05/2015'', ''24/03/2016'' olan karar tarihinin ise ''25/03/2016'' olarak yazılması,
+Kanuna aykırı olup, davalı vekilinin ve davacı vekilinin temyiz itirazları bu nedenlerle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca, hükmün isteme uygun olarak BOZULMASINA; 05/10/2020 tarihinde oybirliğiyle karar verildi.
