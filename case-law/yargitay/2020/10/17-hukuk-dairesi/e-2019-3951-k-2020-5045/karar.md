@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2019/3951 E. , 2020/5045 K.
+
+"İçtihat Metni"MAHKEMESİ : Adana 1. Asliye Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının kabulüne ilişkin ilk derece mahkemesi kararına karşı, davalı vekili tarafından yapılan istinaf başvurusunun esastan reddine dair kararın Yargıtay'ca incelenmesi, davalı vekili tarafından istenilmekle, dosyadaki kağıtlar okundu gereği düşünüldü:
+- K A R A R -
+Davacı vekili, davalının trafik sigortacısı olduğu aracın davacının idaresindeki araca çarpmasıyla oluşan kaza sonucu davacının yaralanıp işgöremez hale geldiğini belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 200,00 TL. maddi tazminatın kaza tarihinden işleyecek ticari faiziyle birlikte davalıdan tahsilini talep etmiş; 26.06.2018 tarihli ıslah dilekçesiyle, taleplerini 94.152,39 TL'ye yükseltmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+İlk derece mahkemesince yapılan yargılama ve toplanan delillere göre; davanın kabulü ile 91.524,37 TL. sürekli ve 2.828,02 TL. geçici işgöremezlik olmak üzere toplam 94.352,39 TL. tazminatın dava tarihinden işleyecek yasal faiziyle birlikte davalıdan tahsiline dair verilen hükme karşı, davalı vekili tarafından istinaf kanun yoluna başvurulmuştur.
+Adana Bölge Adliye Mahkemesi 3. Hukuk Dairesi tarafından; ilk derece mahkemesi kararının usul ve yasaya uygun bulunduğu gerekçesiyle, davalı vekilinin istinaf başvurusunun esastan reddine karar verilmiş; karar, davalı vekili tarafından temyiz edilmiştir.
+İlk derece mahkemesince verilen karara yönelik olarak davalı vekili tarafından yapılan istinaf başvurusu üzerine, HMK'nın 355 vd. maddeleri kapsamında yöntemince yapılan inceleme sonucunda Bölge Adliye Mahkemesi'nce esastan verilen nihai kararda, dosya kapsamına göre saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kurallarına aykırı bir yön olmadığı gibi, HMK'nın 369/1. ve 371. maddelerinin uygulanmasını gerektirici nedenlerin de bulunmamasına göre; usul ve yasaya uygun Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesi'nce verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA; HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının Adana 1. Asliye Ticaret Mahkemesi'ne, Dairemiz karar örneğinin ise Adana Bölge Adliye Mahkemesi 3. Hukuk Dairesi'ne gönderilmesine ve aşağıda dökümü yazılı 4.878,31 TL kalan onama harcının temyiz eden davalıdan alınmasına 05/10/2020 gününde oybirliğiyle karar verildi.
