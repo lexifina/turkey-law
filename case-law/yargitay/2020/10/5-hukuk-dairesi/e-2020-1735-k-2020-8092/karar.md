@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2020/1735 E. , 2020/8092 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılarak enerji nakil hattı geçirilen taşınmazın, irtifak hakkı karşılığının tahsili davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, kamulaştırmasız el atılarak enerji nakil hattı geçirilen taşınmazın, irtifak hakkı karşılığının tahsili istemine ilişkindir. Mahkemece, uyulan bozma kararı gereğince hüküm kurulmuş, karar, davacı vekilince temyiz edilmiştir. Davacı vekilinin aşağıdaki bent dışında kalan sair temyiz itirazları bozma ile kesinleşen yönlere ilişkin olduğundan yerinde değildir. Ancak; Reddedilen miktar yönünden hükmedilecek vekalet ücretinin asıl alacağı geçemeyeceğinin gözetilmemesi,Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, Gerekçeli kararın hüküm fıkrasının 4-b nolu bendindeki (7.770,91) rakamının hükümden çıkartılmasına, yerine (1.720,62) rakamının yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 05/10/2020 gününde oybirliğiyle karar verildi.
