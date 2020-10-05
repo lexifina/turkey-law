@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2019/8039 E. , 2020/5333 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Beraat
+
+1- Sanık ... hakkında 2008 takvim yılında sahte fatura düzenleme suçundan kamu davası açılmış ise de, sanık hakkında verilmiş bir mütalaa bulunmadığı dikkate alınarak; 213 sayılı VUK'nin 367. maddesi gereğince dava şartı olan mütalaanın verilip verilmeyeceğinin Vergi Dairesi Başkanlığından sorulması, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, yargılamaya devamla hüküm kurulması,
+2- Sanıklar hakkında “2008 takvim yılında sahte fatura düzenleme” suçundan açılan kamu davasında; sanıklar ... ve ...’ün savunmalarında, suça konu faturaları düzenleyen şirketin ortağı olduklarını, ancak şirketin yetkilisinin ... olduğunu ve bütün işlemleri ...’ün yaptığını, sanık ...’ün de savunmasında şirketin yetkilisinin kendisinin olduğunu ancak sahte fatura düzenlemediğini, faturalardaki yazı ve imzaların kendisine ait olmadığını beyan etmesi karşısında, maddi gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından;
+a) Sahte olarak düzenlendiği iddia olunan faturaların asıllarının, bu faturaları kullanan mükelleflerden veya bu mükelleflerin ve sanıkların bağlı bulunduğu vergi dairesinden sorulmak suretiyle, getirtilip dosya içine konulması, faturaların sanıklara gösterilerek yazı ve imzaların kendilerine ait olup olmadığının sorulması, kendilerine ait olmadığını söylemeleri halinde; faturalardaki yazı ve imzaların sanıklara ait olup olmadığı hususunda bilirkişi incelemesi yaptırılması,
+b) Faturalardaki yazı ve imzaların sanıklara ait olmadığının anlaşılması halinde ise; faturaları kullanan şirket yetkilileri veya kişilerin tanık sıfatıyla duruşmaya çağrılarak CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatıldıktan sonra sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıkları, sanıkları tanıyıp tanımadıkları ve faturaların düzenlenmesi konusunda sanıkların bir iştiraki bulunup bulunmadığının sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanıkların hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile beraat hükümleri kurulması,
+Bozmayı gerektirmiş, Cumhuriyet savcısının ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, 05.10.2020 tarihinde oy birliği ile karar verildi.
