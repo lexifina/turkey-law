@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2019/1827 E. , 2020/8248 K.
+
+"İçtihat Metni" MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş; davalı idare vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 06/10/2020 günü temyiz eden davacılar vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davalı idare vekilinin yokluğunda duruşmaya başlanarak davacılar vekilinin sözlü açıklamaları dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Mahkeme hükmü davacılar vekili tarafından katılma yoluyla temyiz edilmiş ise de; dilekçenin temyiz defterine kaydedilip kaydedilmediği ve harç alınıp alınmadığı dosya kapsamından anlaşılmamaktadır.Temyiz harcı alınmış ise; buna ait belgenin dosyasına konulması, dilekçenin temyiz defterine kayıt tarihine göre süresi geçmemiş ve harç da alınmamış ise HUMK'nun 434/3. maddesine göre işlem yapılarak harcı ödemeye imkan tanınması aksi halde veya yazılı bildirime rağmen harcın yatırılmaması durumunda 432/4. veya 434/3. maddeleri uyarınca işlem yapıldıktan sonra,Birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 06/10/2020 gününde oybirliğiyle karar verildi.
