@@ -1,0 +1,6 @@
+3. Hukuk Dairesi 2020/3377 E. , 2020/5409 K.
+
+"İçtihat Metni"Davacı ... 2 Konut Yapı Kooperatifi ile davalı İSKİ Genel Müdürlüğü arasındaki alacak davasına dair ... 15. Asliye Ticaret Mahkemesinden verilen 26/09/2019 tarihli ve 2018/361 Esas 2019/854 Karar sayılı kararın onanması hakkında Dairece verilen 10/03/2020 tarihli ve 2020/108 Esas 2020/2174 Karar sayılı kararın düzeltilmesi davalı vekili tarafından istenilmiştir.
+Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kâğıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Temyiz ilamında belirtilen gerektirici nedenler karşısında ve özellikle uyuşmazlığa konu atıksu tesisinin davacı kooperatif tarafından yaptırılmış olmasına, diğer bir anlatımla 2464 sayılı Belediye Gelirleri Kanunu’nun 87 nci maddesi gereğince davalı tarafından yapılmış veya ıslah edilmiş bir atıksu tesisinin bulunmaması nedeniyle tahsil edilen kanal katılım bedellerinin davacı kooperatife iadesine dair verilen kararda bir isabetsizlik bulunmamasına göre, HUMK’nın 440 ıncı maddesindeki yazılı hallerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, 450.00 TL para cezasının düzeltme isteyenden alınarak hazineye gelir kaydettirilmesine, 06/10/2020 tarihinde oy birliğiyle karar verildi.
