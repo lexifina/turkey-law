@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2020/4812 E. , 2020/8233 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.Mahkemece, uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, taraf vekillerince temyiz edilmiştir.Arazi niteliğindeki ... Mahallesi, 408 ada 161 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-f maddesi uyarınca gelir metodu esas alınarak değer biçilmesine ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir. Bu nedenle taraf vekillerinin sair temyiz itirazları yerinde değildir. Ancak;
+1-Bozma sonrası oluşan fark bedelin kesinleşen karara göre davalıya ödenmek üzere 3'er aylık vadeli hesapta nemalandırılmasına karar verildiği ve fark bedelin davalıya karar tarihi itibariyle ödenemeyeceği göz önünde bulundurulduğunda, bu kısım için aynı Yasanın 10/9. fıkrası uyarınca işletilecek yasal faizin bitiş tarihinin kararın kesinleşme tarihi olması gerektiği düşünülmeden yazılı şekilde karar tarihine kadar yasal faiz işletilmesine karar verilmesi,
+2-Dava konusu taşınmazın yenileme kadastrosuna tabi tutulduğu, tapusunun oluştuğu ve 1095,03 metre karelik bölümünün bedelinin hesaplanarak mahkemece bloke ettirilmesine rağmen 1062,57 metre karelik bölümün tapusunun iptali ile idare adına tesciline karar verilmesi,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının;
+a-2 numaralı bendinde geçen (son karar tarihi olan 11/02/2020) ibaresinin hükümden çıkartılmasına, yerine (kararın kesinleşme) ibaresinin yazılmasına,
+b-1 numaralı bendinde geçen (1062,57) rakamlarının hükümden çıkartılmasına, yerine (1095,03) rakamlarının yazılmasına, Hükmün böylece DÜZELTİLEREK ONANMASINA, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 06/10/2020 gününde oybirliğiyle karar verildi.
