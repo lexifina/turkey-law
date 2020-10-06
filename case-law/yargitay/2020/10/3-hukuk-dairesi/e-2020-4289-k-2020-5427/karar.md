@@ -1,0 +1,5 @@
+3. Hukuk Dairesi 2020/4289 E. , 2020/5427 K.
+
+"İçtihat Metni"... vekili avukat ... ile ... İnşaat Temizlik Turizm Gıda Tic. ve San. Ltd. Şti., İbrahim Kaan Temizlik İnş. Taah. Turz. Gıda Teks. Tic. San. Ltd. Şti. vekili avukat ..., ... vekili avukat ... İnş. Peyz. Tem. Oto. Kir. Hizm. Taah. Tic. Ltd. Şti vekili avukat ... aralarındaki dava hakkında ... 1. Asliye Hukuk Mahkemesinden verilen 21/12/2015 tarih ve 2014/63-2015/397 sayılı hükmün Yargıtay 13.Hukuk Dairesinin 24/05/2018 tarih ve 2016/16840-2018/6222 sayılı ilamıyla bozulmasına karar verilmişti. Süresi içinde davacı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+K A R A R
+Temyiz ilamında belirtilen gerektirici nedenler karşısında usulün 440.maddesinde sayılan nedenlerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE ve aynı kanunun 442.maddesi hükmünce 450,00 TL para cezası ile aşağıda dökümü yazılı 38,50 TL kalan harcın karar düzeltme isteyene yükletilmesine, 06/10/2020 gününde oybirliğiyle karar verildi.
