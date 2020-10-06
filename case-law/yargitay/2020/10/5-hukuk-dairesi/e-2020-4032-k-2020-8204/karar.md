@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2020/4032 E. , 2020/8204 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılarak enerji nakil hattı geçirilen taşınmazın irtifak hakkı karşılığının tahsili davasından dolayı yapılan yargılama sonunda: Davanın konusuz kalması nedeniyle esas hakkında karar verilmesine yer olmadığına dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, davalı idare vekilince temyiz edilmiştir.Enerji nakil hattının yer altına alınması nedeniyle karar verilmesine yer olmadığına karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;Dairemiz bozma ilamına uyularak yapılan hesap üzerinden vekalet ücreti takdir edilmesi gerektiğinin düşünülmemesi,Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,Gerekçeli kararın hüküm fıkrasının; 4 nolu bendinde yer alan (8.689,96) rakamlarının çıkartılarak yerine (6.249,04) rakamlarının yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 06/10/2020 gününde oybirliğiyle karar verildi.
