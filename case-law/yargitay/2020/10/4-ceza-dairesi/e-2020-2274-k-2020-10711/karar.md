@@ -1,0 +1,21 @@
+4. Ceza Dairesi 2020/2274 E. , 2020/10711 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1-5271 sayılı CMK'nın 253/4. maddesinde; uzlaştırma bürosu tarafından görevlendirilen uzlaştırmacının, şüpheli ile mağdur veya suçtan zarar görene uzlaşma teklifinde bulunacağı, uzlaştırmacının, uzlaşma teklifini açıklamalı tebligat veya istinabe yoluyla da yapabileceği düzenlenmiş, şüpheli, mağdur veya suçtan zarar görenin, kendisine uzlaşma teklifinde bulunulduktan itibaren üç gün içinde kararını bildirmediği takdirde teklifi reddetmiş sayılacağı belirtilmiştir.
+Uzlaştırmacı tarafından düzenlenen 15/01/2019 tarihli uzlaştırma raporu incelendiğinde, uzlaştırmacının yalnızca katılanlardan ...'e uzlaştırma teklifinde bulunduğu, diğer katılan ...'e uzlaştırma teklifi yapılmadan uzlaştırmanın gerçekleşmediğine ilişkin rapor düzenlenmesi karşısında, uzlaştırma işleminin usul ve yasaya uygun olmadığı gözetilmeksizin uzlaştırmanın gerçeklemediği kabul edilerek yargılamaya devamla sanığın mahkumiyetine karar verilmesi,
+2-17.10.2019 gün ve 7188 sayılı Yasa'nın 24. maddesi ile 5271 sayılı CMK'nın 251. maddesinde "Basit Yargılama Usulü"ne ilişkin düzenleme getirilmiş ve 252. maddesinde de verilecek kararla ilgili özel yasa yolu (itiraz) getirilmiştir.
+Ancak bu düzenlemenin uygulanmasıyla ilgili olarak, 7188 sayılı Yasa'nın 31. maddesiyle, 5271 sayılı CMK'ya geçici madde 5'in (d) bendinde; "01.01.2020 tarihi itibariyle kovuşturma evresine geçilmiş, hükme bağlanmış veya kesinleşmiş dosyalarla seri muhakeme usulü ile basit yargılama usulü uygulanmaz" düzenlemesi getirilmiştir.
+Konuyu somut norm denetimi yoluyla inceleyen AYM, (25.06.2020, 2020/16, 2020/33; R.G. 19.08.2020, sayı: 31218), sözü geçen geçici madde 5/d'deki düzenlemedeki, "kovuşturma evresine geçilmiş" ibaresinin aynı bentte yer alan, "basit yargılama usulü" yönünden Anayasa'nın 38. maddesine aykırı görerek iptaline karar vermiştir.
+AYM kararında, hükme bağlanmış dosyalarla ilgili iptale karar verilmemiş ise de; hükme bağlanmış dosyalarla ilgili olarak kovuşturma evresi kesinleşmeye kadar devam ettiği için (5271, m.2/1-f), temyiz incelemesi devam eden dosyalar bakımından da lehe düzenleme getirilmesi ve mahkumiyet hükmü verildiği takdirde sonuç cezadan dörtte bir indirim öngörülmesi nedeniyle (5271, m.251/3), yeniden değerlendirme yapılması gerekir.
+AYM'nin bu iptal kararında; sanık lehine getirilen, yeni düzenlemenin, geçici maddesiyle "kovuşturma evresine geçilmiş" dosyalar bakımından uygulanması gerektiğine işaret edildiğinden, temyiz incelemesi yapılan ve 5271 sayılı CMK'nın 251/1. maddesi kapsamına giren suçlar yönünden; Anayasa'nın 38. maddesi ile 5237 sayılı TCK'nın 7 ve 5271 sayılı CMK'nın 251 vd. maddesi gereğince yeniden değerlendirme yapılması zorunluluğu,
+3-Kabule göre;
+a)Sanık hakkında hükmolunan hapis cezalarının kanuni sonucu olarak, TCK'nın 53/1. maddesindeki hak yoksunluklarına karar verilmesi gerektiğinin gözetilmemesi,
+b)Mahkemenin hükmün gerekçe kısmında sanığın, suç tarihinde katılan ...'in kullandığı telefonu arayarak ... ve diğer katılan ...'e yönelik hakaret ve tehditte bulunduğu ve bu konuşmayı katılan ...'nun da duyduğu şeklindeki kabulüne karşın, hükümde sanığın söz konusu tehdit ve hakaret suçunu müşteki ...'i kast ederek "müştekiye yönelik birden fazla gerçekleştirdiği" biçiminde belirtilmek suretiyle zincirleme suç hükümlerinin uygulanması açısından gerekçe ile hüküm arası çelişki meydana getirilmesi,
+Bozmayı gerektirmiş ve sanık ...'in temyiz itirazları bu nedenlerle yerinde görüldüğünden, HÜKÜMLERİN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 06/10/2020 tarihinde oy birliğiyle karar verildi.
