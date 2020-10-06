@@ -1,0 +1,6 @@
+11. Hukuk Dairesi 2020/2695 E. , 2020/3865 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 12. Asliye Ticaret Mahkemesi'nce verilen 09/05/2016 gün ve 2010/166 - 2016/314 sayılı kararı onayan Daire'nin 20/12/2018 gün ve 2018/2660 - 2018/6782 sayılı kararı aleyhinde asıl davada davacı/birleşen davada davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440. maddesinde sayılan hallerden hiçbirisine uymayan asıl davada davacı-birleşen davada davalı vekilinin karar düzeltme isteminin REDDİNE, aşağıda yazılı bakiye 134,10 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 954,90 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, 06.10.2020 tarihinde oybirliğiyle karar verildi.
