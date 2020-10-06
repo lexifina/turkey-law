@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2019/1047 E. , 2020/8156 K.
+
+"İçtihat Metni"MAHKEMESİ: ...Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 14. Hukuk Dairesince istinaf isteminin kabulü ile HMK’nun 353/1-b-2 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş; davalılar vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 06/10/2020 günü temyiz eden davacı idare vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden davalılar vekilinin yokluğunda duruşmaya başlanarak sözlü açıklamalar da dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R-
+Karar tarihinde yürürlükte bulunan 6100 sayılı Hukuk Muhakemeleri Kanununun 362/1-a maddesi gereğince, miktarı veya her paydaş için değeri 47.530-TL'yi geçmeyen davalara ilişkin olarak Bölge Adliye Mahkemesi kararları kesin olup bu kararlar aleyhine temyiz yoluna başvurulamaz.Bu nedenle taraf vekilerinin temyiz dilekçesinin REDDİNE,
+peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 06/10/2020 gününde oybirliğiyle karar verildi.
