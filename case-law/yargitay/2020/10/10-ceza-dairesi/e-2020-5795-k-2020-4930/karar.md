@@ -1,0 +1,14 @@
+10. Ceza Dairesi 2020/5795 E. , 2020/4930 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : a) Mahkûmiyet; Diyarbakır 6. Ağır Ceza Mahkemesi'nin 19/09/2018 tarihli 2017/373 esas ve 2018/443 karar sayılı kararı
+b) İstinaf Başvurusunun Esastan Reddi; Gaziantep Bölge Adliye Mahkemesi 5. Ceza Dairesi'nin 14/03/2019 tarih, 2019/75 esas ve 2019/401 karar sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hükümler sanıklar müdafileri tarafından temyiz edilmekle temyiz edenlerin sıfatı, başvuru süreleri, kararların niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanık ... müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin istemlerinin, 08/03/2018 tarihli Resmi Gazete'de yayınlanarak yürürlüğe giren 7079 sayılı Kanun'un 94. maddesi ile 5271 sayılı Kanun'un 299/1-1. cümlesine getirilen değişiklik uyarınca; takdiren reddine karar verilerek duruşmasız inceleme yapılmıştır.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak sanılark müdafiilerinin temyiz isteminin CMK'nın 294/2. maddesi kapsamında olduğu ve hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere yönelik olarak yapılan incelemede;
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile aşağıda belirtilenler dışında yaptırımların doğru biçimde tespit edildiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+TCK'nın 188/5. maddesinin uygulanabilmesi için TCK'nın 188/3. maddesinde öngörülen seçimlik hareketlerden birinin üç veya daha fazla kişi tarafından asli fail olarak birlikte gerçekleştirilmesi gerektiği, somut olayda sanıklar Bayram ve Ali’nin ele geçen uyuşturucu maddeleri birlikte naklettikleri; hakkında tefrik kararı verilen Nurullah isimli açık kimlik bilgileri tespit edilemeyen kişinin ise eyleminin sabit olmadığı; dolayısı ile “üç veya daha fazla kişi tarafından birlikte gerçekleştirme” koşulunun oluşmadığı gözetilmeden, sanıklar Bayram ve Ali hakkında TCK’nın 188/3. ve 4(a) maddeleri uyarınca belirlenen ceza üzerinden, TCK'nın 188/5. maddesi uyarınca arttırım yapılarak fazla cezaya hükmedilmesi,
+Kanuna aykırı, sanıklar müdafilerinin temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA, 28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Diyarbakır 6. Ağır Ceza Mahkemesine; kararın bir örneğinin Gaziantep Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmesine, 06/10/2020 tarihinde oybirliğiyle karar verildi.
