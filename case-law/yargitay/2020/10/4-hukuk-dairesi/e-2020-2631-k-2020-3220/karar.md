@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2020/2631 E. , 2020/3220 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi .... Hukuk Dairesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... Birliği aleyhine 14/11/2018 gününde verilen dilekçe ile menfi tespit istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 11/06/2019 günlü karara karşı davalı vekilinin istinaf başvurusu üzerine yapılan incelemede; davalı vekilinin istinaf başvurusunun miktar itibariyle kesin olarak esastan reddine dair verilen 05/12/2019 günlü kararın ve 03/04/2020 günlü temyiz isteminin miktar itibariyle reddine dair ek kararın Yargıtayca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Hükmü temyiz eden tarafın temyiz istemi miktar itibariyle kesin olduğu gerekçesiyle reddedilmiştir. Bölge Adliye Mahkemesince bu yön belirlenmek suretiyle verilen temyiz başvuru dilekçesinin reddine ilişkin ek kararda isabetsizlik bulunmamaktadır. Bu nedenle yerinde olmayan temyiz itirazlarının reddi ile temyiz isteminin reddine ilişkin ek kararın 6100 sayılı HMK'nın 370/1. maddesi uyarınca ONANMASINA 06/10/2020 gününde oy birliğiyle karar verildi.
