@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2020/7728 E. , 2020/9466 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kamu kurum ve kuruluşları, vb.tüzel kişiliklerin araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜM : İzmir Bölge Adliye Mahkemesi 13. Ceza Dairesinin temyiz talebinin CMK 296/1. maddesi gereğince reddine dair 03/07/2019 tarihli ek kararı
+
+Nitelikli dolandırıcılık suçundan verilen mahkumiyet hükmü hakkında sanık müdafi tarafından istinaf başvurusunda bulunulmasından sonra, İzmir Bölge Adliye Mahkemesi 13. Ceza Dairesi tarafından başvurunun esastan reddine dair kurulan hükmün sanık müdafi tarafından temyiz edilmesi üzerine, İzmir Bölge Adliye Mahkemesi 13. Ceza Dairesi’nin temyiz talebinin reddine dair verdiği ek karar sanık müdafi tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi gereğince, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmaması ve dava konusu suçun 24/10/2019 tarihinde yürürlüğe giren 17/10/2019 tarihli ve 7118 sayılı Kanunun 29.maddesi ile CMK.nun 286.maddesine eklenen 3. fıkra kapsamında bulunmaması nedeniyle Bölge Adliye Mahkemesi kararları kesin olup temyizi mümkün olmadığından, sanık müdafinin CMK’nın 286/2-a bendi kapsamında kalan hükme ilişkin temyiz isteminin reddine dair 03/07/2019 tarihli İzmir Bölge Adliye Mahkemesi 13. Ceza Dairesi’nin ek kararında bir isabetsizlik görülmediğinden; ek karara yönelik sanık müdafinin temyiz isteminin CMK 298. maddesi gereğince REDDİNE, 06/10/2020 tarihinde oy birliğiyle karar verildi.
