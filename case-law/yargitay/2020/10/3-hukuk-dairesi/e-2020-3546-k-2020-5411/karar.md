@@ -1,0 +1,6 @@
+3. Hukuk Dairesi 2020/3546 E. , 2020/5411 K.
+
+"İçtihat Metni"Davacı ... Otelcilik ve Turizm Ticaret AŞ ile davalı ... Elektrik Enerjisi İthalat İhracat ve Toptan Ticaret AŞ arasındaki istirdat davasına dair ... 14. Asliye Ticaret Mahkemesinden verilen 17/04/2019 tarihli ve 2017/985 Esas 2019/379 Karar sayılı kararın bozulması hakkında Dairece verilen 03/03/2020 tarihli ve 2019/4306 Esas 2020/1940 Karar sayılı kararın düzeltilmesi davacı vekili tarafından istenilmiştir.
+Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kâğıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Temyiz ilamında belirtilen gerektirici nedenler karşısında ve özellikle mahkemenin kabul şekli bakımından da; EPDK tarafından davacı şirketin aboneliklerinin bulunduğu bölgeler için belirlenmiş olan tarifeler yerine, yine aynı kurum tarafından belirlenen hedef kayıp-kaçak oranlarını hesaplamaya esas alan bilirkişi tarafından hazırlanan raporunun hükme esas alınmasının da doğru olmamasına göre, HUMK’nın 440 ıncı maddesindeki yazılı hallerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, 450.00 TL para cezasının düzeltme isteyenden alınarak hazineye gelir kaydettirilmesine, 06/10/2020 tarihinde oy birliğiyle karar verildi.
