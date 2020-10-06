@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2016/2033 E. , 2020/12541 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Edimin ifasına fesat karıştırma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanıkların...Devlet Hastanesine teslim ettikleri kalorifer yakıtından alınan numuneler üzerinde yapılan analiz sonucunda EPDK'nın belirlediği standartlara uygun olmadığı tespit edildiği için sözleşmede evsafı belirtilen maldan başka bir malı teslim ederek edimin ifasına fesat karıştırma suçunu işlediklerinden bahisle açılan kamu davasında; yüklenilen edimin ifası sırasında kuruma sunulan irsaliyeli faturanın gerek tarih gerekse muhteviyatı itibarıyla idarenin aldığı edime konu yakıta ilişkin olduğunun kabul edilemeyeceği, bu itibarla sanıkların dağıtıcısı oldukları bayiden verilmiş suça konu yakıtla uyumlu fatura sunmadıkları sürece sözleşmeye uygun olarak edimi yerine getirdiklerinin kabul edilemeyeceği nazara alındığında, bu hususun araştırılması, yine UYAP sisteminden yapılan sorgulamada; sanıklar hakkında benzer eylemleri nedeniyle edimin ifasına fesat karıştırma suçundan kamu davası açıldığı tespit edilmiş olmakla, mevcut dosyalar araştırılarak derdest ise birleştirilmesinden, karara çıkmış ve kesinleşmiş ise onaylı ve okunaklı birer suretlerinin dosya arasına alınmasından sonra suç ve iddianame tarihlerine göre eylemler arasında hukuki kesinti oluşup oluşmadığı ile zincirleme suç hükümlerinin uygulanıp uygulanmayacağının, zincirleme suç hükümlerinin uygulanması gerektiğinin belirlenmesi halinde, TCK'nın 3 ve 61. maddeleri de gözetilerek, sanıklara TCK'nın 236. maddesi gereğince verilecek cezadan TCK'nın 43. maddesi uyarınca artırım yapıldıktan sonra varsa kesinleşen dava dosyalarından verilen cezanın mahsubu ile oluşur ise aradaki fark kadar cezaya hükmedilmesi, hukuki kesintinin gerçekleşmesi halinde ise ayrı ayrı ceza verilmesi gerektiği gözetilmeden, eksik araştırma sonucu yazılı şekilde hükümler kurulması,
+
+Kabule göre de;
+Anayasa Mahkemesinin 08/10/2015 tarihli ve 2014/140 Esas, 2015/85 sayılı iptal Kararının 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle TCK'nın 53/1. maddesiyle ilgili olarak yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Kanuna aykırı, sanıklar müdafin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA 06/10/2020 tarihinde oy birliğiyle karar verildi.
