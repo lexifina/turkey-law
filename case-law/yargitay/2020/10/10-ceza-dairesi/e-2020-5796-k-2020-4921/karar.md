@@ -1,0 +1,13 @@
+10. Ceza Dairesi 2020/5796 E. , 2020/4921 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : a) Mahkûmiyet; Diyarbakır 2. Ağır Ceza Mahkemesi'nin 12/02/2018 tarihli 2018/725 esas ve 2019/109 karar sayılı kararı
+b) İstinaf Başvurusunun Esastan Reddi; Gaziantep Bölge Adliye Mahkemesi 5. Ceza Dairesi'nin 18/03/2019 tarih, 2019/627 esas ve 2018/420 karar sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hükümler sanıklar müdafileri tarafından temyiz edilmekle temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak sanıklar müdafiilerinin temyiz isteminin CMK'nın 294/2. maddesi kapsamında olduğu ve hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere yönelik olarak yapılan incelemede;
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile aşağıda belirtilenler dışında yaptırımların doğru biçimde tespit edildiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+TCK'nın 188/5. maddesinin uygulanabilmesi için TCK'nın 188/3. maddesinde öngörülen seçimlik hareketlerden birinin üç veya daha fazla kişi tarafından asli fail olarak birlikte gerçekleştirilmesi gerektiği, somut olayda sanıklar Mustafa ve Ömer’in ele geçen uyuşturucu maddeleri birlikte naklettikleri; hakkında tefrik kararı verilen ... ve “X bay” olarak nitelendirilen kimliği tespit edilemeyen kişinin ise eyleminin sabit olmadığı; dolayısı ile “üç veya daha fazla kişi tarafından birlikte gerçekleştirme” koşulunun oluşmadığı gözetilmeden, sanıklar .... ve .... hakkında TCK’nın 188/3. ve 4 (a) maddeleri uyarınca belirlenen ceza üzerinden, TCK'nın 188/5. maddesi uyarınca arttırım yapılarak fazla cezaya hükmedilmesi,
+Kanuna aykırı, sanıklar müdafilerinin temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanık hakkındaki tahliye talebinin reddine, 28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Diyarbakır 2. Ağır Ceza Mahkemesi'ne; kararın bir örneğinin Gaziantep Bölge Adliye Mahkemesi 5. Ceza Dairesi'ne gönderilmesine, 06/10/2020 tarihinde oy birliği ile karar verildi.
