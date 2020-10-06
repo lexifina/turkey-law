@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2020/3129 E. , 2020/8121 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare ve davalı ... vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş, karar davacı idare ve davalı ... vekillerince temyiz edilmiştir.Dosyadaki bilgi ve belgelere göre; bozma ilamına uyularak yapılan inceleme sonucunda davanın kabulüne karar verilmesinde bir isabetsizlik görülmemiştir. Bu nedenle davacı idare vekilinin tüm, davalı vekilinin ise aşağıdaki bent haricindeki sair temyiz itirazları yerinde değildir. Şöyle ki; Hüküm altına alınan 4.305.665,59 TL bedele 22.02.2016 tarihinden ilk karar tarihi olan 08.09.2016 tarihine kadar yasal faiz uygulanması gerektiğıinin düşünülmemesi,Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,Gerekçeli kararın hüküm fıkrasının 1-a bendinin sonuna (bu bedele 22.02.2016 tarihinden ilk karar tarihi olan 08.09.2016 tarihine kadar yasal faiz uygulanmasına) cümlesinin eklenmesine,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davacı idare harçtan muaf olduğundan harç alınmamasına, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 06/10/2020 gününde oybirliğiyle karar verildi.
