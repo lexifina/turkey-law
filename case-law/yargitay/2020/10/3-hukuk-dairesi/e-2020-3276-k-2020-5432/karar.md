@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2020/3276 E. , 2020/5432 K.
+
+"İçtihat Metni"MAHKEMESİ : ... BÖLGE ADLİYE MAHKEMESİ 3. HUKUK DAİRESİ
+
+Taraflar arasında ilk derece mahkemesinde görülen tazminat davasının reddine dair verilen karar hakkında Bölge Adliye Mahkemesi tarafından yapılan istinaf incelemesi sonucunda; davacı tarafın istinaf başvurusunun esastan reddine yönelik olarak verilen kararın duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle daha önceden belirlenen 22/09/2020 duruşma günü için yapılan tebligat üzerine temyiz eden davacı vekili Av. ...geldi. Karşı taraf davalı vekili Av. ... gelmiş olmalarıyla Açık duruşmaya başlandı ve hazır bulunan avukatları sözlü açıklamaları dinlenildikten sonra kararın açıklanması başka güne bırakıldı. Yapılan incelemede temyiz dilekçesinin süresinde verildiğinin anlaşılması üzerine, gereği konuşulup düşünüldü.
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere, özellikle temyiz olunan bölge adliye mahkemesi kararında yazılı gerekçelere göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan bölge adliye mahkemesi kararının 6100 sayılı HMK’nın 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA, 2.540,00 TL avukatlık ücretinin davacıdan alınıp davalıya verilmesine, peşin alınan 40,00 TL temyiz harcının temyiz edene iadesine, dosyanın ilk derece mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine GÖNDERİLMESİNE, kesin olmak üzere 06/10/2020 tarihinde oy birliği ile karar verildi.
