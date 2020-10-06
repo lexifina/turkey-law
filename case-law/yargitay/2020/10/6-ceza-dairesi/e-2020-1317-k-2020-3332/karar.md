@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2020/1317 E. , 2020/3332 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf talebinin eleştirilerek esastan reddine
+
+Bakırköy 12. Ağır Ceza Mahkemesi'nin 10/12/2019 gün, 2019/318 Esas, 2019/500 Karar sayılı ilamı ile nitelikli yağma suçundan verilen mahkumiyet hükümlerine karşı, sanık ... ve savunmanının, CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; İstanbul Bölge Adliye Mahkemesi 8. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 01.04.2020 gün, 2020/1117 Esas, 2020/820 Karar sayılı eleştirilerek"İstinaf talebinin esastan reddi'' kararına karşı sanık ... savunmanı tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde ileri sürülen hukuka aykırılıklar CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen kararında hukuka aykırılık bulunmadığından, sanık ... savunmanının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, İstanbul Bölge Adliye Mahkemesi 8. Ceza Dairesinin 01.04.2020 gün, 2020/1117 Esas, 2020/820 Karar sayılı eleştirilerek istinaf isteminin esastan reddi hükmünün tebliğnameye uygun olarak ONANMASINA, CMK'nin 7165 sayılı Kanun ile değişik 304.maddesi gereğince, dosyanın Bakırköy 12. Ağır Ceza Mahkemesine, 06/10/2020 tarihinde oy birliğiyle karar verildi.
