@@ -1,0 +1,16 @@
+12. Ceza Dairesi 2018/4031 E. , 2020/4822 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : 1-Sanık ... hakkında CMK'nın 223. maddesi gereğince beraat
+2-Sanık ... hakkında TCK'nın 89/1, 62, 52/2-4.
+maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanık ...’nin mahkumiyetine, sanık ...’nin beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1- Sanık ...’nin mahkumiyetine ilişkin hükme yönelik temyiz taleplerinin incelenmesinde,
+Anayasa Mahkemesinin 07.10.2009 gün ve 27369 sayılı Resmi Gazete'de yayınlanıp, yayımından itibaren bir yıl sonra 07.10.2010 tarihinde yürürlüğe giren, 23.07.2009 gün ve 2006/65 Esas, 2009/114 karar sayılı iptal hükmünün yürürlüğe girdiği tarihe kadar 5237 sayılı TCK'nın 50 ve 52. maddeleri ve 765 sayılı TCK hükümleri uyarınca doğrudan hükmedilip, başkaca hak mahrumiyeti içermeyen 2000 TL'ye kadar (2000 TL. dahil) adli para cezalarına ilişkin mahkumiyet hükümleri 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı Kanunun 305. maddesi gereğince kesin nitelikte olup, 07.10.2010 ila 6217 sayılı Kanunun yürürlüğe girdiği 14.04.2011 tarihine kadar ise mahkumiyet hükümlerinin hiçbir istisna öngörülmeksizin temyizinin mümkün olduğu, 14.04.2011 ve sonrasında ise, doğrudan hükmedilen 3000 TL’ye kadar (3000 TL. dahil) para cezalarının 5320 sayılı Kanunun Geçici 2. maddesi uyarınca kesin nitelikte olduğu, sanık hakkında 28.05.2014 tarihinde verilen 1.500 TL'den ibaret mahkumiyet hükmüne karşı suç niteliğine ilişkin de herhangi bir temyiz istemi bulunmadığından sanığın temyiz isteminin 1412 sayılı CMUK'un 317. maddesi uyarınca isteme aykırı olarak REDDİNE,
+2- Sanık ...’nin beraatine ilişkin hükme yönelik temyiz taleplerinin incelenmesine gelince;
+Suç tarihinde 15 yaşında olan mağdur ...'ın boş inşaat arazisinde bisikleti ile gezerken inşaat çukuruna düşerek basit tıbbi müdahale ile giderilebilecek şekilde yaralandığı, düştüğü çukurun ... Grup inşaat adlı şirket tarafından yürütülen inşaata ait olduğunun tespit edildiği olayda; sanık ...'ün yetkilisi olduğu şirketi, ticaret sicil gazetesine göre 15.05.2013 tarihinde sanıklar ... ve ...'e devrettiğinin tescil edilmiş olduğu olayda;
+Yapılan yargılama sonunda, yüklenen fiilin kanunda suç olarak tanımlanmamış olduğu gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin sair temyiz itirazlarının reddine, ancak,
+Sanığa yüklenen suçun yasal unsurlarının oluşmadığı gerekçesi ile sanık hakkında beraat hükmü kurulurken, uygulanan kanun maddesinin fıkra ve bendinin gösterilmemesi suretiyle CMK'nın 223/2-a ve 232/6. maddelerine muhalefet edilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılama gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının ilk paragrafındaki, “CMK'nın 223. maddesi” ibaresinin, “CMK'nın 223/2-a maddesi” olarak değiştirilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 06.10.2020 tarihinde oybirliğiyle karar verildi.
