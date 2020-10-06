@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2020/6506 E. , 2020/3882 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 12. Asliye Ticaret Mahkemesi'nce verilen 18.06.2019 gün ve 2018/610 - 2019/581 sayılı kararı onayan Daire'nin 15.06.2020 gün ve 2019/4502 - 2020/2891 sayılı kararı aleyhinde davalı Smart Lojistik Uluslararası Taşımacılık Ltd. Şti. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu'nun 5219 sayılı Kanun ile değişik 440/III-1'inci maddesi uyarınca 01.01.2019 tarihinden itibaren karar düzeltme sınırının 19.680,00 TL'ye yükseltilmesine ve somut olayda mahkemece davanın kısmen kabulü ile 4.911,81 TL asıl alacak üzerinden takibin devamına dair verilen kararın davalı Smart Lojistik Ulus. Taşımacılık Ltd. Şti. vekilinin temyizi üzerine Dairemizce onanmış olmasına, kabul edilen miktarın yukarıda anılan Kanun hükmü uyarınca karar düzeltme sınırının altında kalmasına göre, Dairemizin 15.06.2020 tarihli kararına yönelik davalı Smart Lojistik Ulus. Taşımacılık Ltd. Şti. vekilinin karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı Smart Lojistik Ulus. Taşımacılık Ltd. Şti. vekilinin karar düzeltme talebinin REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davalı Smart Lojistik Ulus. Taş. Ltd. Şti.'ye iadesine, 06.10.2020 tarihinde oybirliğiyle karar verildi.
