@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2020/8462 E. , 2020/12868 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, mala zarar verme, hakaret, tehdit
+HÜKÜMLER : Mahkumiyet, beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık ... hakkında katılan ...'e karşı kasten yaralama, hakaret, tehdit suçlarından verilen beraat hükümlerine yönelik temyiz sebeplerinin incelenmesinde;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre katılan ...'in yerinde görülmeyen temyiz sebeplerinin reddiyle hükümlerin istem gibi ONANMASINA,
+2) Sanık ... hakkında katılan ...'e karşı kasten yaralama suçundan verilen mahkumiyet hükmüne yönelik temyiz sebeplerinin incelenmesinde;
+Mahkemece, ilk haksız hareket hareketin kimden geldiğinin belirlenemediğinden bahisle sanık lehine haksız tahrik indirimi yapıldığının belirtilmesi karşısında, Yargıtay Ceza Genel Kurulunun 22.10.2002 tarih ve 2002/4-238 Esas - 367 Karar sayılı kararı ve bu kararla uyumlu Ceza Dairelerinin yerleşmiş ve süreklilik gösteren içtihatlarında benimsendiği üzere, ilk haksız hareketin kimden kaynaklandığının şüpheye yer bırakmayacak şekilde belirlenemediği hallerde, sanık lehine 5237 sayılı TCK'nin 29. maddesinde düzenlenen haksız tahrik indirimi uygulanırken, TCK'nin 3. maddesinde belirtilen orantılılık ilkesi gereğince asgari hadden indirim yapılması gerekirken; (1/2) oranında indirim yapılmak suretiyle sanık hakkında eksik ceza tayini aleyhe temyiz bulunmadığından ve kasti suçtan verilen hapis cezasına mahkumiyetin kanuni sonucu olarak, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas- 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de; bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık ...'ın yerinde görülmeyen temyiz sebeplerinin reddiyle hükmün istem gibi ONANMASINA,
+3)Sanık ... hakkında katılan ...'a karşı kasten yaralama ve mala zarar verme, katılan ...'ya karşı kasten yaralama suçlarından verilen mahkumiyet hükümlerine yönelik temyiz sebeplerinin incelenmesinde;
+UYAP sisteminden alınan güncel nüfus kayıt örneğine göre, sanık Mesut ve Semra oğlu, 09.06.1985 doğumlu, Kayseri İli Melikgazi İlçesi Gülük köy/mahallesi, cilt no:20, hane no:351, BSN no:88'de kayıtlı olan [TCKN] TC kimlik numaralı ...'in mahkemenin hüküm tarihinden sonra, temyiz inceleme tarihinden önce 22.12.2017 tarihinde vefat ettiğinin anlaşılması karşısında, sanık hakkında açılan kamu davalarının 5237 sayılı TCK’nin 64/1. maddesi gereğince düşürülmesine karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebepten 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 06.10.2020 gününde oy birliğiyle karar verildi.
