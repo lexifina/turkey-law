@@ -1,0 +1,16 @@
+(Kapatılan)13. Ceza Dairesi 2020/4296 E. , 2020/8600 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Mala zarar verme, tehdit
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık hakkında tehdit suçundan kurulan hükmün incelenmesinde;
+Katılan ... Çimen’in aşamalarda alınan beyanlarında çelişkinin bulunmaması, katılan ... Özpamuk’un ise doğrudan görgüye dayalı beyanı bulunmaması karşısında mahkemenin kabul ve nitelendirmesinde bir isabetsizlik bulunmadığından tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiş, Tehdit suçunun aynı mağdura yönelik ve uzlaştırma hükümlerine tabi olmayan TCK’nın 142/2-b maddesinde düzenlenen hırsızlık suçu ile birlikte işlenmiş olması karşısında uzlaştırma hükümlerinin uygulanamayacağı belirlenerek yapılan incelemede;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ...’ın temyiz itirazı yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükmün tebliğnameye aykırı olarak ONANMASINA,
+II-Sanık hakkında mala zarar verme suçundan kurulan hükmün incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından, işlendiğini kabulde, usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Katılan ... Çimen’in soruşturma aşamasındaki beyanında özetle, sanık ile evvelce arkadaş olup sonrasında ayrıldıklarını, olay günü sanığın yolunu kestiğini, kendisine hitaben arkadaşlık etmez ise onu döveceğini söylediğini bunun üzerine sanığa arkadaşlık etmek istemediğini, rahatsız etmeye devam ederse polise şikayette bulunacağını söylediğinde ise sanığın bu kez pantolonunun arka cebinde bulunan telefonunu, elini cebine sokarak aldığını ve gidersen telefonun bende kalır dediğini, bunun üzerine sanığa kalırsa kalsın dediğinde sanığın sinirlenerek bahsedilen telefonu yere atmak suretiyle kırmış olduğunu belirtmiş olması karşısında sanığın eyleminin TCK’nın 142/2-b maddesinde düzenlenen tamamlanmış hırsızlık suçunu oluşturacağı böylelikle ayrıca mala zarar verme suçunun oluşmayacağı buna karşılık iddianamede sanığın telefonu almasına yönelik eyleminden bahsedilmemiş olmakla açılmış bir dava olmadığı gözetilerek belirtilen eyleme yönelik suç duyurusunda bulunulduktan sonra sonucuna göre şayet davanın açılması halinde aralarındaki bağlantı nedeniyle davaların birleştirilmesi de sağlanmak suretiyle sanığın hukuki durumunun tartışılması gerektiği gözetilmeksizin hatalı vasıflandırma ile yazılı şekilde mala zarar verme suçundan mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanık ...’ın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 06/10/2020 tarihinde oybirliği ile karar verildi.
