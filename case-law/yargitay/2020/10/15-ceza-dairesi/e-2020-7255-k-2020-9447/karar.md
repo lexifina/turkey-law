@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2020/7255 E. , 2020/9447 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nin 155/2, 52, 53. maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanığın .... Kuyumculuk isimli iş yerini çalıştırdığı, katılanın aldığı 100 gram altını sanığa emaneten bıraktığı, katılanın ihtiyaç sebebiyle altınları almak üzere gittiği ancak sanığın iş yerini kapatarak ortadan kaybolmak suretiyle üzerine atılı hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia olunan somut olayda; sanık ile katılan arasındaki ilişkinin kuyumcu kasasında emaneten değerli eşya saklamaktan ibaret olduğu, TCK'nin 155/2. maddesi kapsamında hizmet ve ücret ilişkisinin bulunmadığı, bu nedenle de sanığın eyleminin TCK'nin 155/1. maddesinde düzenlenen güveni kötüye kullanma suçunu oluşturduğu, bu suçun soruşturulması ve kovuşturulmasının şikâyete tabi olduğu ve hüküm kesinleşinceye kadar şikayetten vazgeçme olanaklı olduğu anlaşılmakla, katılanın 02/08/2016 tarihli dilekçesi ile şikâyetinden vazgeçtiğini beyan etmesi karşısında; 5237 sayılı TCK'nin 73/4. ve 5271 sayılı CMK'nin 223/8. maddeleri gereğince sanık hakkında güveni kötüye kullanma suçundan şikâyetten vazgeçme nedeni ile düşme kararı verilmesi gerekirken, suç vasfında hataya düşülerek yazılı şekilde hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine hükmedilmesi;
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 06/10/2020 tarihinde oybirliğiyle karar verildi.
