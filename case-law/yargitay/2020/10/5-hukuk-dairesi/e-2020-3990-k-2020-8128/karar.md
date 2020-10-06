@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2020/3990 E. , 2020/8128 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılarak enerji nakil hattı geçirilen taşınmazın, irtifak hakkı karşılığının tahsili davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R –
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş, karar taraf vekillerince temyiz edilmiştir. Mahkemece bozma ilamına uyulmuşsa da bozma gerekleri tam olarak yerine getirilmemiştir. Şöyle ki; Dosyadaki bilgi ve belgelere göre yapılan incelemede; taşınmaz arsa niteliğindedir. Bu nedenle, davalı idare vekilinin temyiz itirazları yerinde değildir. Davacı vekilinin temyizine gelince;Taşınmaz arsa niteliğinde olduğundan 17.01.2019 tarihli bilirkişi kurulu raporuna göre hüküm kurulması gerekirken, yerinde olmayan gerekçelerle yazılı şekilde hüküm kurulması,Doğru görülmemiştir.Davacı vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, aşağıda yazılı kalan harcın alınmasına, davacıdan peşin alınan temyiz harcının istenildiğine iadesine ve taraflardan peşin alınan temyize başvurma harçlarının Hazineye irad kaydedilmesine, 06/10/2020 gününde oybirliğiyle karar verildi.
