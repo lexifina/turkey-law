@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2019/3558 E. , 2020/9624 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 5237 sayılı TCK'nun 157/1, 52/2, 51, 53/1 maddeleri uyarınca mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii ve katılan vekilleri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Dairemizin 20.12.2017 tarihli bozma ilamı üzerine dosyanın uzlaşma bürosuna tekrar gönderildiği ancak usulüne uygun uzlaşma teklifine rağmen tarafların uzlaşamadıkları belirlenerek yapılan incelemede;
+Türkiye Köy ve Mahalle Muhtarları Sendikası başkanı olan sanığın, İnegöl'e gidip katılandan fidan almak istediği, sendika olarak köylere fidan dikme konusunda yardım edeceklerini söyleyip 120.000,00 TL değerinde fidan aldığı, karşılığında da sendikanın kaşesinin basılı olduğu 25/04/2009 ödeme tarihli, 54.900 TL bedelli, 25/05/2009 ödeme tarihli, 14.000 TL bedelli ve 05/05/2009 ödeme tarihli, 50.500 TL bedelli senetleri imzalayıp verdiği, ancak senet bedellerini ödemediği ve ortadan kaybolduğu, bu suretle sanığın dolandırıcılık suçunu işlediğinin iddia edildiği olayda; sanık savunması, katılan beyanı, uzlaştırma sağlanamadığına ilişkin rapor ve tüm dosya kapsamından; sanığın suçu işlediğinin sabit olduğu gerekçesine dayanan, sanığın mahkumiyetine ilişkin mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanık müdafiinin eksik incelemeye, sübuta ve lehe hükümlerin uygulanmadığına, katılan vekillerinin ise sanığa yetersiz ceza verilip lehe uygulamalar yapıldığına ilişkin ve yerinde görülmeyen temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 07.10.2020 tarihinde oybirliğiyle karar verildi.
