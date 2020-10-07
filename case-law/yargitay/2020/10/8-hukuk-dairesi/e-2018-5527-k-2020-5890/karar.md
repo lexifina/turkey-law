@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2018/5527 E. , 2020/5890 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Elatmanın Önlenmesi Ve Ecrimisil
+
+K A R A R
+Davalı-karşı davacı vekili Av. ..., davacı-karşı davalı vekilinin temyiz dilekçesine karşı verdiği 13.06.2016 tarihli temyize cevap dilekçesi ile kararın lehlerine bozulmasını talep etmiş olmakla, anılan dilekçenin katılma yolu ile temyiz dilekçesi mahiyetinde olduğu anlaşılmaktadır. Ancak temyiz talebini içeren bu dilekçenin temyiz defterine kayıt tarihi ile temyizle ilgili temyiz karar harcı ve temyiz başvuru harcının alınıp alınmadığı net olarak anlaşılamamaktadır.
+1. Açıklanan nedenle, davalı-karşı davacı vekili Av....'ın temyiz dilekçesinin temyiz defterine kayıt tarihinin tespit edilerek bildirilmesi,
+2. Davalı-karşı davacı vekilinin temyizine ilişkin harçların yatırılıp yatırılmadığının araştırılması, yatırılmış ise buna ait tahsilat, saymanlık ya da para makbuzunun bulunarak dosya arasına konulması, yatırılmadığının belirlenmesi halinde HUMK'un mad. 434/3. fıkrası ile 25.01.1985 tarihli ve 5/1 sayılı Yargıtay İçtihadı Birleştirme Kararı da gözetilerek; "Temyiz karar harcını" ve "Temyiz başvuru harcını" diğer temyiz giderleriyle birlikte yatırması için davalı-karşı davacı vekili Av. ... adına muhtıra çıkarılması, verilecek 7 günlük kesin süre içerisinde "Temyiz karar harcını", "Temyiz başvuru harcını" ve diğer temyiz giderlerini tamamlaması, aksi halde temyiz isteğinden vazgeçmiş sayılacağı hususunun muhtırada belirtilmesi, verilen kesin süre içinde istenen harç ve giderlerin tamamlanmadığı taktirde Mahkemece başvurunun yapılmamış sayılmasına karar verileceği konusunda aynı biçimde muhtırada uyarı yapılması, tebliğ tarihinden itibaren 7 günlük kesin sürenin dolmasının beklenilmesi, temyiz harcının tamamlanmaması halinde, Mahkemece temyiz başvurusunun yapılmamış sayılmasına karar verilerek anılan kararın ilgililerine tebliği ile temyiz süresinin beklenilmesi,
+Daha sonra temyiz incelemesi yapılmak üzere dosyanın Dairemize gönderilmesi için Yerel Mahkemeye GERİ ÇEVRİLMESİNE, 07.10.2020 tarihinde oy birliğiyle karar verildi.
