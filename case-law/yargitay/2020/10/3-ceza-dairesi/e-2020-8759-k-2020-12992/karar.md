@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2020/8759 E. , 2020/12992 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, 6136 sayılı Kanun'a aykırılık
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanıklar ..., ... ve ... hakkında 6136 sayılı Kanun'a aykırılık suçundan, sanık ... hakkında katılan ... 'e yönelik kasten yaralama suçundan kurulan mahkumiyet hükmüne ilişkin yapılan temyiz incelemesinde;
+Sanık ... hakkında tekerrüre esas alınan Kayseri 2 Asliye Ceza Mahkemesine ait 18.06.2013 tarih, 2011/805 Esas ve 2013/351 Karar sayılı ilamda yer alan TCK'nin 106/1-1. cümlesine ilişkin "tehdit" suçu 02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle değişik 5271 sayılı CMK'nin 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma kapsamına alınmış olduğu anlaşılsa da güncel adli sicil kaydına göre tekerrüre esas Kayseri 1. Sulh Ceza Mahkemesinin 07.09.2007 tarih, 2006/1008 Esas ve 2007/853 karar sayılı başkaca ilamı bulunan sanık hakkında, bu husus infaz aşamasında dikkate alınabileceğinden tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Sanıklar hakkında verilen hapis cezalarına yönelik olarak; Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden, bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanıklar müdafiinin ve katılan vekilinin yerinde görülmeyen temyiz sebeplerinin reddiyle hükümlerin ONANMASINA,
+2) Sanık ... hakkında katılan ... 'ye yönelik kasten yaralama suçundan kurulan mahkumiyet hükmüne ilişkin yapılan temyiz incelemesinde;
+a) Adli tıp kriterleri açısından kemik kırıklarının hayat fonksiyonlarına etkisinin hafif (1.derece), orta (2. ve 3. derece) ve ağır (4., 5. ve 6. derece) olarak sınıflandırılması ve 5237 sayılı TCK'nin 87/3. maddesinde kemik kırığının hayat fonksiyonlarına etkisine göre cezanın en fazla (1/2) oranında artırılması öngörülmüş olması karşısında, mağdurun adli raporunda vücudundaki kemik kırığının hayat fonksiyonlarına etkisinin orta (3.) derece olduğunun belirtilmesine rağmen, sanığın cezasından TCK'nin 3. maddesine göre orantılılık ilkesine aykırı olarak (1/2) oranında artırım yapılması,
+b) Anayasa Mahkemesinin 24.11.2015 tarihli ve 29542 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 08.10.2015 tarihli ve 2014/140 Esas - 2015/85 Karar sayılı ilamı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 6723 sayılı Kanun’un 33. maddesi ile değişik 5320 sayılı Kanun’un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, 07.10.2020 gününde oy birliğiyle karar verildi.
