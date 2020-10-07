@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2020/2350 E. , 2020/3248 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Ticaret Mahkemesi Sıfatıyla)
+
+Davacı ... vekili Avukat ... tarafından, davalı .... aleyhine 21/06/2012 gününde verilen dilekçe ile haksız eylem nedeniyle uğradığı maddi zararın tazmininin istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 28/03/2019 günlü kararın Yargıtayca incelenmesi davacı vekili ve davalı vekili ile ihbar olunan vekili tarafından süresi içinde istenilmekle davacı ve davalının temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-İhbar olunan ... vekilinin temyiz isteminin incelenmesinde;
+Hükmü temyiz etme hakkı, davada taraf olan kişilere aittir. Kural olarak, kendisine dava ihbar olunanın, davaya katılmadıkça kanun yollarına başvurma hakkı yoktur. Ancak mahkemece usul ve yasaya aykırı olarak taraf sıfatını almayan davanın ihbar olunduğu kişi hakkında hüküm kurulmuşsa, ihbar olunan hükmün kendisiyle ilgili bölümünü temyiz edebilir. ... nedenlerle; Karayolları Genel Müdürlüğünün ihbar olunan sıfatı dışında başkaca bir sıfatı bulunmayıp, aleyhine hüküm de oluşturulmadığı ve bu nedenle hükmü temyiz etmekte hukuki yararı bulunmadığı anlaşılmakla, temyiz hakkı bulunmayan ihbar olunanın temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+2-Tarafların temyiz itirazlarına gelince;
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre tarafların yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün onanması gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte ... nedenlerle ihbar olunanın temyiz dilekçesinin REDDİNE, tarafların temyiz itirazlarının yukarıda (2) numaralı bentte gösterilen nedenlerle reddiyle kararın ONANMASINA ve aşağıda yazılı onama harcının 54,40 TL'sinin davacıya, 717.00 TL'sinin de davalıya yükletilmesine, peşin alınan harçların bundan mahsubuna 07/10/2020 gününde oy birliğiyle karar verildi.
