@@ -1,0 +1,16 @@
+12. Ceza Dairesi 2020/1527 E. , 2020/4938 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Öldürme
+Hüküm : Beraat
+Temyiz Edenler : Mahalli Cumhuriyet Savcısı, katılan vekili, sanık
+
+Taksirle öldürme suçundan sanığın beraatine ilişkin hüküm, sanık, katılan vekili ve mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+I- Sanık müdafinin temyiz isteminin incelenmesinde;
+Sanık müdafinin yüzüne karşı 09/10/2014 tarihinde verilen hükmü, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 310/1. maddesinde öngörülen yasal bir haftalık süre geçtikten sonra 30.11.2014 tarihinde temyiz ettiğinin anlaşılması karşısında; aynı Kanunun 317. maddesi gereğince temyiz isteminin isteme uygun olarak REDDİNE;
+II-Mahalli Cumhuriyet Savcısının ve katılan vekilinin temyiz istemlerinin incelenmesine gelince;
+Yapılan yargılamaya incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Olay günü saat 15:00 sularında, meskun mahalde, bölünmüş, tek yönlü, 10 metre genişliğindeki yüzeyi kuru, asfalt kaplama yolda sevk ve idaresindeki halk otobüsü ile seyir halinde bulunan sanığın, ışık kontrollü yaya geçidini kullanarak, seyir istikametine göre yolun sağından sol tarafına kendisine hitap eden kırmızı ışıkta geçmek isteyen 1925 doğumlu yaya ...'a yol ortasına yakın bir noktada, aracının ön tampon kısmı ile fren izi bırakmaksızın çarpması şeklinde gelişen ve yayanın aynı gün hastanede gördüğü tedavi esnasında trafik kazasına bağlı beyin kanaması ve beyin doku harabiyeti nedeniyle yaşamını kaybetmesiyle sonuçlanan olayda; otobüs içerisinde yolcu olarak bulunan tanıklar ...,... ve ...'un beyanlarına göre, sanığın yaya geçidinde geçiş yapmaya çalışan yayayı gördüğünde olayı önlemek için korna ile ikaz yaptığı, ancak yayanın durmadığını gördüğü halde zamanında etkin fren ve direksiyon tedbirine başvurmadığı, aracını her an güvenli bir şekilde durdurabileceği hızla kullanmadığı, aracını mevcut hızı ile kullanmaya devam ettiği, yayaya çarptıktan sonra ancak durabildiği anlaşıldığından ve bu husus, sanığın soruşturma aşamasındaki tevilli ikrarıyla da sabit olduğundan her ne kadar ölen, yayalara kırmızı ışık yandığı halde karşıdan karşıya geçmek suretiyle can güvenliğini tehlikeye atmış ise de, yaya geçidine yaklaşırken, daha önce yol üzerinde gördüğü yayaya rağmen hızını azaltmayan ve hızını kullandığı aracın yük ve teknik özelliğine, görüş, yol, hava ve trafik durumunun gerektirdiği şartlara uydurmayan sanığın olayda tali kusurlu olduğu, bu hususun kaza tespit tutanağı ve asliye hukuk mahkemesinde görülen tazminat davasında alınan 14.02.2011 tarihli bilirkişi raporu ve dosya kapsamındaki delillerden anlaşılmakla, atılı suçtan mahkumiyeti yerine, yazılı şekilde beraatine hükmedilmesi,
+Kabul ve uygulamaya göre de;
+Hükümde uygulama maddesi gösterilmeyerek CMK'nın 232/6. maddesine aykırı davranılması,
+Kanuna aykırı olup, mahalli Cumhuriyet savcısı ve katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 07.10.2020 tarihinde oybirliğiyle karar verildi.
