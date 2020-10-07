@@ -1,0 +1,6 @@
+11. Hukuk Dairesi 2020/4630 E. , 2020/3935 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 2. Asliye Ticaret Mahkemesi'nce bozmaya uyularak verilen 27/09/2018 tarih ve 2018/373-2018/962 sayılı kararın Yargıtay'ca incelenmesinin asıl davada davalı-birleşen davalarda davacı vekili tarafından istenildiği ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, bazı noksanlıkların ikmali için mahalline gönderilen dosyanın eksikliklerin giderilmesinden sonra gönderildiği anlaşılmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, asıl davada davalı, birleşen davalarda davacı şirket vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 10.116,29 TL temyiz ilam harcının temyiz eden asıl davada davalı-birleşen davalarda davacıdan alınmasına, 07/10/2020 tarihinde oybirliğiyle karar verildi.
