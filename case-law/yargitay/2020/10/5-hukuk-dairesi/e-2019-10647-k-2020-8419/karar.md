@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2019/10647 E. , 2020/8419 K.
+
+"İçtihat Metni"MAHKEMESİ: ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmazlar bedelinin tahsili ile ecrimisil davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 4. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte ... Asliye Hukuk Mahkemesinin 2016/202 E. - 2018/256 K. sayılı kararının Yargıtay'ca incelenmesi davacı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R -
+Dava kamulaştırmasız el atılan taşınmazlar bedelinin tahsili ile ecrimisil istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekillerince yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 4. Hukuk Dairesince esastan reddine karar verilmiş olup, hüküm, davacı vekilince temyiz edilmiştir.Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arazi niteliğindeki ... ilçesi, ... köyü 150 ada 41 ve 48 parsel sayılı taşınmazlara net geliri esas alınarak değer tespit edilmesinde ve taraf vekilleri tarafından yapılan istinaf başvurusunun esastan reddine karar verilmesinde isabetsizlik görülmemiştir.Davacı vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, davacı harçtan muaf olduğundan harç alınmamasına, 07/10/2020 gününde oybirliğiyle karar verildi.
