@@ -1,0 +1,6 @@
+11. Hukuk Dairesi 2020/4590 E. , 2020/3931 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 9. Asliye Ticaret Mahkemesi'nce verilen 01.12.2015 gün ve 2014/427-2015/746 sayılı kararı onayan Daire'nin 15.11.2016 gün ve 2016/6774-2016/14778 sayılı kararı aleyhinde asıl davada davacı/birleşen davada davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, bazı noksanlıkların ikmali için mahalline gönderilen dosyanın eksikliklerin giderilmesinden sonra gönderildiği anlaşılmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan asıl davada davacı, birleşen davada davalı vekilinin karar düzeltme isteminin REDDİNE, aşağıda yazılı bakiye 161,20 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 954,90 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, 07.10.2020 tarihinde oybirliğiyle karar verildi.
