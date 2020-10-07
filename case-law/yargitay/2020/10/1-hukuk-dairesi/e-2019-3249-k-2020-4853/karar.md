@@ -1,0 +1,8 @@
+1. Hukuk Dairesi 2019/3249 E. , 2020/4853 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ: ALACAK-TENKİS
+
+Taraflar arasında görülen davada; Davacılar, miras bırakanlarına ait 101 ada 64 parsel sayılı taşınmazın kadastro çalışmaları sırasında davalının beyanı doğrultusunda muvazaalı olarak davalı adına tespit ve tescil edildiğini, taşınmazın EPDK tarafından kamulaştırılması üzerine, kamulaştırma bedelinin davalıya ödendiğini, aynı iddialar ile tespit istemli açtıkları davada muvazaa olgusunun kesinleştiğini ileri sürerek, miras paylarına isabet eden 48.070,08 TL’nin faiziyle birlikte davalıdan tahsilini istemiş, yargılama sırasında ıslah dilekçeleri ile davalarını muris muvazaası nedeniyle alacak ve tenkis davası olarak açıklamışlardır. Davalı, davacıların aynı iddialar ile açtıkları davanın reddedildiğini ve davacıların taşınmazda bir hakları olmadığını belirterek davanın reddini savunmuştur. Mahkemece, tapusuz taşınmazlarla ilgili 01.04.1974 tarih ½ sayılı İBK’nın uygulama yeri bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.Karar, davacılar tarafından süresinde temyiz edilmiş olmakla Tetkik Hakimi ...'un raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+KARAR-
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre; davacıların yerinde bulunmayan temyiz itirazının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı 25.20. TL bakiye onama harcının temyiz eden davacılardan alınmasına, 07.10.2020 tarihinde oybirliğiyle karar verildi.
