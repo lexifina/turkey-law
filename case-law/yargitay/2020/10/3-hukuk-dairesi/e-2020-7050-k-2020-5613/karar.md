@@ -1,0 +1,5 @@
+3. Hukuk Dairesi 2020/7050 E. , 2020/5613 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-... Pazarlama ve Dış Tic. Ltd. Şti., 2-... Otel İşletmeleri Turizim İnşaat Tic. A.Ş. ve 3-İdeal Termal Tatil Hizmetleri Turizm İnşaat Tic. Ltd. Şti. aralarındaki dava hakkında İzmir 6.Tüketici Mahkemesinden verilen 15/12/2015 tarih ve 2015/318 E.-2015/2445 K. sayılı hükmün Yargıtay 13.Hukuk Dairesinin 21/06/2018 tarih ve 2016/9640 E.-2018/6998 K. sayılı ilamıyla bozulmasına karar verilmiştir. Süresi içinde davacı vekili ve davalılardan ... Pazarlama ve Dış Tic.Ltd.Şti. vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+Y A R G I T A Y K A R A R I
+Temyiz ilamında belirtilen gerektirici nedenler karşısında usulün 440.maddesinde sayılan nedenlerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE ve aynı kanunun 442.maddesi hükmünce 450,00 TL para cezası ile aşağıda dökümü yazılı 38,50 TL kalan harcın karar düzeltme isteyen davalı ... Pazarlama ve Dış Tic.Ltd.Şti.'ne yükletilmesine, peşin alınan karar düzeltme harcının düzeltme isteyen davacı tarafa iadesine, 07/10/2020 gününde oy birliği ile karar verildi.
