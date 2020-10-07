@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 3. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 3. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/1156",
+  "karar_no": "2020/432",
+  "decision_date": "2020-10-07",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=607308300",
+  "source_id": "607308300",
+  "source_sha256": "f511d8e3676562c2936ef4d9df4d2d68908ad123833a6320476cc469990f569c",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:607308300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
