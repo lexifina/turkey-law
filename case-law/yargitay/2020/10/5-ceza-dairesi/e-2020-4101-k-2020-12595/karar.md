@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/4101 E. , 2020/12595 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıklar... ve ... hakkında yapılan yargılama sırasında; ...12. Ağır Ceza Mahkemesiyle... 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve... 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ...12. Ağır Ceza Mahkemesinin 03/04/2020 gün ve 2020/193 E. 2020/141 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, 5271 sayılı CMK'nın 102. maddesinde öngörülen tutuklama sürelerindeki sınırların aşılmadığı, sürdürülen tutuklama tedbirinin orantılı olduğu ve tutuklama koşullarında bir değişiklik bulunmadığı, esasa ilişkin inceleme sırasında tutuklama koşullarının mahkemesince değerlendirilme imkanı mevcut olduğunun anlaşılmasına göre bu aşamada sanıklar müdafinin tahliye isteminin REDDİNE, karardan bir suretin sanıklar müdafine tebliğine dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/10/2020 tarihinde oy birliğiyle karar verildi.
