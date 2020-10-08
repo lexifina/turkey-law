@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 12. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 12. Hukuk Dairesi",
+  "esas_no": "2020/1083",
+  "karar_no": "2020/957",
+  "decision_date": "2020-10-08",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=599768900",
+  "source_id": "599768900",
+  "source_sha256": "ecc5b83cf12dfa7a4d065d05a045b963deec668c5e0f76144c830f457c0b3dfe",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:599768900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
