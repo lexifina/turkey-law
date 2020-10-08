@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2019/8791 E. , 2020/9892 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın beraatine ilişkin hükümler, katılanların vekilleri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, Naturel Yapı Malzemeleri Pazarlama ve Sanayi Ticaret Limited Şirketi ile arasındaki ticari ilişki sırasında Yapı ve Kredi Bankası Bolu Şubesi hesabına bağlı, keşidecisi ... olarak görünen, 30.09.2009 keşide tarihli ve 8000 TL bedelli, tamamen sahte olarak üretilmiş çeki ciro edip vererek nitelikli dolandırıcılık ve resmi belgede sahteclik suçlarını, yine aynı ticari ilişki kapsamında daha önceden keşideci ...’den boş olarak çalınan çeki, 10/09/2009 keşide tarihli ve 8.250 TL bedelli olarak doldurulmuş vaziyette ciro edip vererek nitelikli dolandırıcılık suçunu işlediğinin iddia edildiği somut olayda, bahse konu 30.09.2009 keşide tarihli ve 8000 TL bedelli çekin tamamen sahte olarak üretilmiş olması nedeniyle ....nin maddi varlığı olmadığı, bu nedenle çekin kullanılması eyleminden adı geçen bankanın doğrudan zarar görmediği için davaya katılma hakkının bulunmadığı, ayrıca ...’den boş olarak çalınan çekin, 10/09/2009 keşide tarihli ve 8.250 TL bedelli olarak doldurulup Naturel Yapı Malzemeleri Pazarlama ve Sanayi Ticaret Limited Şirketi'ne verilmesi eyleminde sanığa yüklenen nitelikli dolandırıcılık suçundan doğrudan zarar görmeyen ...'ün de davaya katılma hakkı bulunmadığı anlaşılmakla; vaki temyiz istemlerinin 5320 sayılı Kanun'un 8/1. maddesine istinaden uygulanması gereken 1412 sayılı CMUK'un 317. maddesi gereğince REDDİNE, 08/10/2020 tarihinde oybirliğiyle karar verildi.
