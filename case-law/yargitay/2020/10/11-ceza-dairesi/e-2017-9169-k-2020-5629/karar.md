@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/9169 E. , 2020/5629 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+HÜKÜM : Beraat
+
+213 sayılı VUK’nin 367. maddesi uyarınca kovuşturma şartı olan Vergi Dairesi Başkanlığı mütalaası ve dayanağı olan vergi suçu raporu ile eklerinin "2007 ve 2008 takvim yıllarında sahte fatura kullanma" suçuna ilişkin olduğu, Diyarbakır Cumhuriyet Başsavcılığı’nın, 10.01.2013 tarih ve 2013/413 Esas sayılı iddianamesi ile mütalaaya aykırı olarak “sahte fatura düzenleme” suçundan kamu davası açıldığı, ancak bu suçla ilgili verilen mütalaa bulunmadığı, sahte belge düzenleme ve sahte belge kullanma eylemlerinin birbirinden bağımsız ve ayrı suçları oluşturduğu ve birbirine dönüşmeyeceği dikkate alınarak; iddianameye konu olan sahte fatura düzenleme suçu yönünden 213 sayılı VUK'nin 367. maddesi gereğince dava şartı olan mütalaanın verilip verilmeyeceğinin Vergi Dairesi Başkanlığından sorulması, verilmeyeceğinin anlaşılması durumunda davanın düşmesine karar verilmesi gerekeceği gözetilmeden yargılamaya devamla, 2007 ve 2008 takvim yıllarında sahte fatura düzenleme suçlarından kamu davası açıldığı halde hangi yıldan verildiği de belirtilmeksizin tek hüküm kurulması ve hükmün gerekçesinde sanığın eylemleri sahte fatura kullanma olarak kabul edilip, hüküm fıkrasında ise sahte fatura düzenleme suçundan beraat hükmü kurmak suretiyle gerekçe ve hüküm fıkrası arasında çelişki oluşturacak şekilde hüküm verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz talepleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 08.10.2020 tarihinde oy birliğiyle karar verildi.
