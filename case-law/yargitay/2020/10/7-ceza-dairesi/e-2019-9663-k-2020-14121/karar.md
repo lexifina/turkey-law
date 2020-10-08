@@ -1,0 +1,21 @@
+7. Ceza Dairesi 2019/9663 E. , 2020/14121 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Sanıklar hakkında hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I. Katılan ... İdaresi vekilinin temyizinin nakil aracının müsaderesinin gerektiği ile sınırlı olduğu gözetilerek yapılan incelemede;
+Nakil vasıtasıyla ilgili olarak herhangi bir dava açılmadığı gibi, mahkeme tarafından da herhangi bir karar verilmediği anlaşıldığından, bu konuyla ilgili temyiz talebinin incelenmeksizin mahalline İADESİNE,
+II. Sanık ...'ın eşinin temyiz istemi yönünden yapılan incelemede;
+Her ne kadar iletişimin dinlenmesine ilişkin mahkeme kararına istinaden yapılan dinlemelerde ele geçirilen kaçak eşyaların sanık ...'a iletileceğinden bahisle 5607 sayılı Yasaya muhalefet suçundan cezalandırılması talebiyle hakkında kamu davası açılmış ise de;
+Sanık ...'ın aşamalardaki savunmasında dava konusu kaçak eşyaların kendisine ait olmadığını ve bunlarla bir ilgisinin bulunmadığını belirtmesi ve yeterli olmayan telefon dinleme kayıtlarının sanığın mahkumiyetine yeterli, inandırıcı delil niteliğinde bulunmadığı, bu nedenle beraatine karar verilmesi gerektiği gözetilmeden yazılı şekilde mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanık ...'ın eşinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA,
+III. Sanık ...'in temyiz istemi yönünden yapılan incelemede;
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62.maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+Kabule göre de;
+Dairemizce de kabul gören Yargıtay Ceza Genel Kurulu'nun 08/04/2014 tarihli ve 2013/7-591 Esas, 2014/171 Karar sayılı kararında ayrıntıları belirtildiği gibi; Suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işleniş yer ve zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özellikler birlikte değerlendirilip sanığın eylemlerini bir suç işleme kararının icrası kapsamında gerçekleştirip gerçekleştirmediği ve hakkında TCK'nun 43. maddesinin uygulanıp uygulanmayacağı hususlarının tartışılarak belirlenmesi bakımından;
+Temyiz incelemesine konu bu dosyaya ilişkin suç tarihinin 12/11/2012, iddianame düzenleme tarihinin ise 06/04/2014 olduğu,
+Sanık ... hakkında Mardin 1. Asliye Ceza Mahkemesinde aynı tür suçtan açılan ve halen derdest olan mahkemenin 2017/414 Esas sayılı dosyasında suç tarihinin 20/11/2012, iddianame düzenleme tarihinin ise 20/12/2012 olduğu, anlaşılmakla;
+Bu dosyalardaki eylemlerin benzer suç vasfına yönelik olduğu gözetilerek suç tarihlerine ve işlenen suçun niteliğine göre adı geçen sanığın eylemlerinin TCK'nun 43. maddesi kapsamında zincirleme biçimde kaçakçılık suçunu oluşturup oluşturmadığının takdir ve değerlendirilmesi bakımından dosyaların incelenmesi gerektiğinde birleştirilmesi ve sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde hüküm tesisi,
+Bozmayı gerektirmiş, sanık ...'in temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 08/10/2020 tarihinde oy birliğiyle karar verildi.
