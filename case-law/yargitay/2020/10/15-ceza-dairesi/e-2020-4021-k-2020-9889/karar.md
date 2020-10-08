@@ -1,0 +1,16 @@
+15. Ceza Dairesi 2020/4021 E. , 2020/9889 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : a-Resmi belgede sahtecilik suçundan TCK'nin 204/1, 62/1, 53. maddeleri gereğince mahkumiyet (3 defa)
+b- Nitelikli dolandırıcılık suçundan TCK'nin 158/1-d 62, 52/2-4, 53. maddeleri gereğince mahkumiyet (3 defa)
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ...'ın mahkumiyetine ilişkin hükümler, katılan vekili ve sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay tarihlerinde trafik takip işleri ile uğraşan sanık ...’ın, ..., ... ve ...’ya ait araçların muayene işlemlerini yapmak amacıyla adı geçenlerden paralar alıp, muayenelerini yaptırmadığı halde, araçların ruhsatlarına muayene yaptırıldığına dair sahte bandroller yapıştırıp mühürler basarak adı geçenlere verdiğinin iddia edildiği somut olayda,
+A) Sanık hakkında nitelikli dolandırıcılık suçundan kurulan mahkumiyet hükümlerinin incelenmesinde:
+Dosya kapsamında toplanan delillere göre sanığın üzerine atılı suçu işlediğinin sabit olduğuna ilişkin mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+B) Sanık hakkında resmi belgede sahtecilik suçundan kurulan mahkumiyet hükümlerinin incelenmesinde:
+1-Yargıtay Ceza Genel Kurulu’nun 22/04/2014 gün, 2013/11-397 E., 2014/202 K. sayılı kararında da belirtildiği üzere, 765 sayılı TCK ile 5237 sayılı TCK'nın “Kamu güvenine karşı suçlar” bölümünde düzenlenen ve belgenin gerçeğe aykırı olarak düzenlenmesi ile kamu güveninin sarsıldığı kabul edilerek suç sayılıp yaptırıma bağlanan “resmi belgede sahtecilik” suçunun hukuki konusunun kamu güveni olduğu, suçun işlenmesi ile kamu güveninin sarsılması dışında, bir veya birden fazla kişinin haksızlığa uğrayıp, suçtan zarar görmesi halinde dahi, suçun mağdurunun kamu olduğuna dair kabulün etkilenmeyeceği, eylemin belirli bir kişinin zararına olarak işlenmesi halinde bu kişinin mağdur değil, suçtan zarar gören olacağının kabulü gerekeceği ve bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla ya da aynı suçun birden fazla kişiye karşı tek bir fiille işlenmesi durumunda zincirleme suç hükümlerinin uygulanması mümkün olduğu cihetle, sanığın fiillerinin bir suç işleme kararının icrası kapsamında işlenen zincirleme tek suç oluşturduğu gözetilmeden, eylem uyarınca suç oluştuğunun kabulü ile sanığın resmi belgede sahtecilik suçundan hakkında üç kez mahkumiyetine hükmedilmesi,
+2- 1136 sayılı Kanun'un 168. ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 13.maddesinin 5. fıkrası uyarınca, kendisini vekille temsil ettiren katılan kurum lehine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, katılan vekili ile sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin bu nedenlerle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 08/10/2020 tarihinde oybirliğiyle karar verildi.
