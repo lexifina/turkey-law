@@ -1,0 +1,15 @@
+19. Ceza Dairesi 2020/719 E. , 2020/12481 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5015 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece bozma üzerine verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+1-Suç tarihi ve ele geçen eşyanın niteliğine göre sanıkların eyleminin 5015 sayılı Kanun'un Ek 5/1. maddesi kapsamında kaldığı, ancak suç tarihinden sonra 11/04/2013 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6455 Sayılı Kanun ile 5015 sayılı Kanun'un Ek 5/1. maddesinin yürürlükten kaldırılarak atılı suça ilişkin düzenlemenin 5607 sayılı Kanun'un 3/11 ve 3/12. maddeleri kapsamı içine alındığı ve halen yürürlükte bulunan 6545 sayılı Kanun ile değişik 3/11 ve 3/12. maddeleri ile de aynı düzenlemenin korunduğu cihetle,
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanunun 62. maddesi ile değiştirilen 5607 sayılı Kanun'un 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla,
+Suç tarihinde yürürlükte olan 5015 sayılı Kanunile 6545 ve 7242 sayılı Kanunlar ile değiştirilen 5607 sayılı Kanun'un ilgili hükümleri (5607 sayılı Kanun'un 3/11. maddesinin yollamasıyla 3/1 ya da 3/5, 3/10-son cümle, 3/22, 5/2 veyahut aynı Kanun'un 3/12. maddesi) somut olaya uygulanarak belirlenen sonuç cezalar karşılaştırılmak suretiyle sanıkların hukuki durumunun tayin ve takdiri ile 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Kanun'un 63. maddesi ile 5607 sayılı Kanun'un eklenen geçici 12. maddenin 2. fıkrası gözetilerek sonucuna göre yerel mahkemece uygulama yapılması zorunluluğu,
+2-UYAP ortamında yapılan araştırmada, sanık ... hakkında temyiz davasına konu olan (aynı) suçtan açılan başka bir kamu davasında Elmadağ Asliye Ceza Mahkemesince 2013/104 E. 2015/430 K. sayılı “mahkumiyet” hükmünün Yargıtay 7. Ceza Dairesince onanarak kesinleşmesi karşısında;
+Yerel mahkemece; UYAP kayıtları taranarak, sanık hakkında aynı suçtan açılmış başkaca ceza davası dosyalarının bulunup bulunmadığı da tespit edilip hukuki kesintinin iddianamenin düzenlenmesiyle gerçekleşeceği gözetilmek suretiyle bu dosyalar arasında TCK'nin 43/1. maddesinin uygulanması gerekip gerekmediğinin tartışılması ve ulaşılacak sonuca göre yargılama süreçlerinin akıbeti ile sanığın hukuki durumunun tayin ve takdir edilmesi zorunluluğu,
+3- Müsaderesi talep edilen 06 MUP 34 plakalı nakil aracının iadesi ya da müsaderesi hususunda bir karar verilmemesi,
+Bozmayı gerektirmiş ve sanıklar müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden, sair yönleri incelenmeyen HÜKÜMLERİN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 08/10/2020 tarihinde oy birliğiyle karar verildi.
