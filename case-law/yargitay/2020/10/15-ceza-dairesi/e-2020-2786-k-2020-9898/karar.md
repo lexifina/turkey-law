@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2020/2786 E. , 2020/9898 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma, muhafaza görevini kötüye kullanma, resmi belgeyi bozma, yok etme veya gizleme
+HÜKÜM : Temyiz isteminin reddi
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine, muhafaza görevini kötüye kullanma, resmi belgeyi bozma, yok etme veya gizleme suçlarından beraatine ilişkin Salihli 5. Asliye Ceza Mahkemesinin 16/11/2017 tarih ve 2015/541 esas, 2017/642 karar sayılı hükümlerine yönelik istinaf yoluna gidilmesi üzerine, İzmir Bölge Adliye Mahkemesi 13. Ceza Dairesi tarafından temyiz istemlerinin esastan reddedilmesine ilişkin hükme yönelik sanık müdafinin temyiz isteminin reddine ilişkin ek karar, sanık müdafi tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Hükmolunan hükümlerin niteliği ve cezalarnın miktarı gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları ile aynı Kanun'un 286/2-g maddesi gereğince on yıl veya daha az hapis cezasını veya adlî para cezasını gerektiren suçlardan, ilk derece mahkemesince verilen beraat kararları ile ilgili olarak istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizleri mümkün olmadığından, sanık müdafinin 25/05/2018 tarihli hükme yönelik temyiz isteminin 5271 sayılı CMK'nın 296. maddesi gereğince REDDİNE, 08/10/2020 tarihinde oybirliğiyle karar verildi.
