@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2020/3286 E. , 2020/8539 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının davalı ... yönünden kabulüne, davalı ... yönünden ise reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca DÜZELTİLEREK ONANMASI hakkında Daireden çıkan kararı kapsayan 22/03/2016 gün ve 2015/19396 Esas - 2016/5898 Karar sayılı ilama karşı davalı idare vekilinin karar düzeltme isteğinde bulunması üzerine Dairemizin 08.06.2017 gün ve 2016/12904 E.- 2017/15635 K. sayılı ilamı ile talebin kabulü ile ilamın DÜZELTİLEREK ONANMASINA karar verilmiş ve bu karara karşı davalı ... vekilince verilen dilekçe ile maddi hatanın düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+-K A R A R-
+Dava; kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkin olup, mahkemece davanın kabulüne dair verilip, düzeltilerek onanan karara karşı, davalı idare vekilinin karar düzeltme isteğinde bulunması üzerine, Dairemizin 08.06.2017 gün ve 2016/12904-2017/15635 E/K sayılı ilamı ile talebin kabulü ile ilamın düzeltilerek onanmasına karar verilmiş, davalı idare vekili tarafından bu karara karşı tekrar maddi hataya dayalı düzeltim talebinde bulunulmuştur. Yapılan incelemede Dairemizin 08.06.2017 gün ve 2016/12904-2017/15635 E/K sayılı kararında herhangi bir maddi hata yapılmadığı anlaşıldığından, davalı idare vekilinin talebinin REDDİNE, 08/10/2020 gününde oybirliğiyle karar verildi.
