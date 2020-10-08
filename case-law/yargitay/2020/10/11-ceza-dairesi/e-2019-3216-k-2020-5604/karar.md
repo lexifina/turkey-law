@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2019/3216 E. , 2020/5604 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Mahkumiyet
+
+1) Sanık hakkında 2009 takvim yılın da “sahte fatura düzenleme” suçundan açılan kamu davasında; sanığın, iş yerini 2009 yılının Ocak ayında açtığını, trafik kazası geçirdiği için bir ay sonra kapatmak zorunda kaldığını, kaza geçirdiği dönemde matbaaya faturaları basmasını söylediğini ancak henüz faturalarının dahi basılmadığını, iş yerinin anahtarlarını akrabası ...’a teslim ettiğini, çalışamayacak durumda olduğu için ...’in faaliyette bulunmuş olduğunu, kendisinin fatura düzenlemediğini savunması karşında; maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından;
+a- Suça konu fatura asıllarının, bu faturaları kullanan mükelleflerden veya bu mükelleflerin ve sanığın bağlı bulunduğu vergi dairesinden sorulmak suretiyle, getirtilip dosya içine konulması, sanığa gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması, kendisine ait olmadığını söylemesi halinde, ...'un CMK'nin 48. maddesi uyarınca çekinme hakkı hatırlatılarak tanık sıfatıyla dinlenmesi ve faturalar kendisine gösterilerek faturalardaki yazı ve imzaların kendisine ait olup olmadığının sorulması,
+b- ... de faturalardaki yazı ve imzaların kendisine ait olmadığını söylediği takdirde; yazı ve imza örnekleri temin edilerek, faturalardaki yazı ve imzaların sanığa veya ...’e ait olup olmadığı konusunda uzman bir kurum veya kuruluştan rapor alınması,
+c- Faturalardaki yazı ve imzaların sanığa ve ...’e ait olmadığının anlaşılması halinde ise; faturaları kullanan kişi yada şirket yetkilileri dinlenip, sanığı tanıyıp tanımadıkları, faturaları kimden, hangi ticari ilişkiye dayanarak aldıkları ve faturaların verilmesinde sanığın iştirakinin olup olmadığı konusunda beyanlarının alınması,
+d- 12.02.2009 tarihinde...’a ait matbaada bastırılan faturaların kimin tarafından teslim alındığının araştırılıp, teslim alma formu imzasının sanığa ait olup olmadığı yönünde rapor alınması,
+Sonucuna göre sanığın hukuki durumunun takdir ve tayin edilmesi gerektiği gözetilmeden, eksik araştırma ile mahkûmiyetine hükmedilmesi,
+2) Kabule göre de; hükümden sonra 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08/10/2015 tarihli 2014/140 esas ve 2015/85 karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, Cumhuriyet savcısının temyiz sebepleri bu nedenlerle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 08/10/2020 tarihinde oy birliğiyle karar verildi.
