@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2020/6529 E. , 2020/9667 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2,52/2-4,53 ve 58 maddeleri uyarınca mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, olay tarihinde müştekiden 320.000.TL değerince inşaat iskelesi kiraladığı ve aralarındaki sözleşme gereği kira konusu mallar karşılığında bir teminat çeki, 55.000.TL değerinde iki adet çek ve 5.000.TL nakit parayı aynı gün çalışanı ... ile müştekiye ödediği, kiralanan inşaat iskelelerini sanığın bir kamyon ve bir tır vasıtasıyla çalışanlarına müştekinin deposundan aldırdığı, durumdan şüphelenen müştekinin daha sonradan yaptığı araştırmada kiralanan iskelelerin sanığın belirttiği yere indirilmediği, bu iskelelerin Kocaeli ve Sakarya illerinde başkalarına satıldığını tespit ettiği, bu surette sanığın hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia edildiği olayda;
+Suça konu inşaat iskelelerinin, TCK'nın 155/2. maddesinde tanımlanan mahiyette bir hizmet veya meslek dolayısıyla sanığa tevdii ve teslim edilmemiş olması sebebiyle, sanığın müştekiden kiralayıp teslim aldığı suça konu iskeleleri iade etmemesi şeklinde sübut bulan eyleminin, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaştırma kapsamında kalan ve TCK'nın 155/1 maddesinde düzenlenen güveni kötüye kullanma suçunu oluşturduğu gözetilmeden, suç vasfında yanılgıya düşülerek sanık hakkında hizmet nedeniyle güveni kötüye kullanma suçundan yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 08/10/2020 tarihinde oybirliğiyle karar verildi.
