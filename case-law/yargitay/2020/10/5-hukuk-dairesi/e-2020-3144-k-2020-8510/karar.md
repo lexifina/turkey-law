@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2020/3144 E. , 2020/8510 K.
+
+"İçtihat Metni"MAHKEMESİ: ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davacı idare ile davalı ... Kulaksız vd. vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 5. Hukuk Dairesi tarafından verilen düzeltme kararının Dairemizce bozulması üzerine uyulan bozma kararı gereğince inceleme ve işlem yapılarak ... Bölge Adliye Mahkemesinin 5. Hukuk Dairesince esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacı idare ile davalı ... vd. vekillerince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+... Bölge Adliye Mahkemesi 5. Hukuk Dairesince uyulan bozma kararı gereğince inceleme ve işlem yapılarak karar verilmiş olup, hüküm davacı idare ile davalı ... vd. vekillerince temyiz edilmiştir.Davacı idare ile davalı ... vd. vekillerinin temyiz itirazları bozma ile kesinleşen yönlere ilişkin olduğundan usul ve yasaya uygun olan hükmün HMK 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, davacı idare harçtan muaf olduğundan harç alınmamasına 08/10/2020 gününde oybirliğiyle karar verildi.
