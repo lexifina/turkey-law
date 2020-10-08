@@ -1,0 +1,16 @@
+8. Ceza Dairesi 2020/1930 E. , 2020/16728 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hakkı olmayan yere tecavüz etme
+HÜKÜMLER : Mahkumiyet, beraat
+
+Gereği görüşülüp düşünüldü:
+Duruşmadan usulüne uygun haberdar edilmeyen şikayetçi Maliye Hazinesi'nin gerekçeli kararın tebliği üzerine hükmü temyiz ettiği anlaşıldığından, şikayetçi Kurumun 5271 sayılı CMK.nın 260/1. madde ve fıkrası uyarınca yasa yollarına başvurma hakkı bulunduğu belirlenerek yapılan incelemede;
+1- Sanıklar ..., ... ..., ..., ..., ..., ..., ..., ..., ... hakkında kurulan hükme yönelik yapılan temyiz incelemesinde ise;
+UYAP ortamından alınan nüfus kaydına göre, sanık ...’un 18.05.2016, sanık ... ...’in 14.03.2018, sanık ...’in 05.02.2016, sanık ...’ün 21.07.2019, sanık ...’nın 24.12.2019, sanık ...’nın 22.08.2020, sanık ...’nin 08.07.2016, sanık ...’in 22.09.2016, sanık ...’un 12.09.2019 tarihlerinde, hükümden sonra öldüklerinin anlaşılması karşısında, bu husus araştırılarak 5237 sayılı TCK.nın 64. maddesi gereğince hukuki durumlarının yeniden değerlendirilmesinde yasal zorunluluk bulunması,
+Bozmayı gerektirmiş, Maliye Hazinesi vekili ve sanıklar ... ile ...’nın temyiz itirazları bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA,
+2- Sanık ... hakkında kurulan hükme yönelik yapılan temyiz incelemesinde ise;
+Sanık ...’ye yüklenen suçun yasa maddesinde öngörülen cezanın türü ve üst sınırı itibariyle tabi olduğu 5237 sayılı TCK.nın 66/1-e maddesinde belirlenen 8 yıllık olağan dava zamanaşımı süresinin, zamanaşımını kesen son işlem olan ilk savunma tarihi 03.11.2009 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, şikayetçi Maliye Hazinesi vekilinin temyiz itirazları bu nedenle yerinde görülmekle sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davalarının gerçekleşen dava zamanaşımı nedeniyle 5237 sayılı TCK.nın 66/1-e ve CMK.nın 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE,
+3- Sanıklar ..., ..., ..., ..., ...,..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... hakkında kurulan hükümlere yönelik yapılan temyiz incelemesinde ise;
+Şikayetçi Maliye Hazinesi davadan haberdar edilip delillerini sunma ve davaya katılma olanağı sağlanarak sanıkların hukuki durumlarını değerlendirilmesi gerektiği gözetilmeden, yargılamaya devamla hüküm kurulması suretiyle CMK.nın 233/1. ve 234. maddelerine aykırı davranılması,
+Yasaya aykırı, şikayetçi Maliye Hazinesi vekili ve sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ...’ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 08.10.2020 gününde oybirliğiyle karar verildi.
