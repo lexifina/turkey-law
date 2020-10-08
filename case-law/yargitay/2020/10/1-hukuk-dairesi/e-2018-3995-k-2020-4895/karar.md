@@ -1,0 +1,11 @@
+1. Hukuk Dairesi 2018/3995 E. , 2020/4895 K.
+
+"İçtihat Metni"MAHKEMESİ : ... BÖLGE ADLİYE MAHKEMESİ 1. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada;
+Davacı, mirasbırakanı Cevdet’in... ada 11 parsel sayılı taşınmazdaki payını davalı kızına devrettiğini, işlemin diğer mirasçılardan mal kaçırma amacıyla ve muvazaalı olarak yapıldığını ileri sürerek, davalı adına olan tapu kaydının iptali ile miras payı oranında adına tesciline karar verilmesini istemiştir.
+Davalı, taşınmazın mirasbırakanı adına tescil edilirken esasen bedelinin o dönem kendisi tarafından ödendiğini, ancak tescil işleminin mirasbırakan Cevdet adına oluşturulduğunu, daha sonra çekişme konusu taşınmaz üzerine yine bedeli kendisi tarafından karşılanmak suretiyle üç katlı yapının inşaa edildiğini, daha sonra mirasbırakan Cevdet tarafından taşınmazın kendisine devredildiğini, muvazaanın olmadığını belirterek davanın reddini savunmuştur.
+Mahkemece, muvazaa iddiasının ispatlandığı gerekçesi ile davanın kabulüne karar verilmiş, verilen karara karşı davalı vekilinin istinaf talebinde bulunması üzerine,.... Bölge Adliye Mahkemesi 1.Hukuk Dairesince, istinaf talebinin kabulüyle 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 353/(1)-b-2 maddesi gereğince ilk derece mahkemesinin kararı kaldırılarak, muvazaa iddiasının ispatlanamadığı gerekçesiyle davanın reddine karar verilmiş, karara karşı davacı vekilinin temyiz talebinde bulunması üzerine bu kez 19.04.2018 tarihli gerekçeli kararın davacı vekili Av.... Şahin’e 13.06.2018 tarihinde tebliğ edildiği, temyiz dilekçesinin ise 06.07.2018 tarihinde süresi geçtikten sonra verildiği gerekçesiyle 10.07.2018 tarihli ek karar ile temyiz dilekçesinin reddine karar verilmiştir.
+Ek karar, davacı vekili tarafından süresinde temyiz edilmiş olmakla Tetkik Hâkimi ...’un raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+-KARAR-
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye, delillerin takdirinde bir isabetsizlik bulunmamasına göre; davacı vekilinin yerinde bulunmayan temyiz itirazının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı 18,50-TL. bakiye onama harcının temyiz edenden alınmasına, 08.10.2020 tarihinde oybirliğiyle karar verildi.
