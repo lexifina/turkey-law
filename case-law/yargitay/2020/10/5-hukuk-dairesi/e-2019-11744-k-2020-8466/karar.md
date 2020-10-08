@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2019/11744 E. , 2020/8466 K.
+
+"İçtihat Metni"MAHKEMESİ: ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 5. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte ...1. Asliye Hukuk Mahkemesinin 2017/647 E. - 2018/367 K. sayılı kararının Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R -
+... Bölge Adliye Mahkemesi 6. Hukuk Dairesinin 2019/2794 E. -2019/2941 K. sayılı hükmü davalılar vekili Av. ... tarafından temyiz edilmiş ise de; harç alınıp alınmadığı dosya kapsamından anlaşılamamaktadır.Temyiz harcı alınmış ise, buna ait belgenin dosyasına konulması, harç alınmamış ise HMK'nın 366. maddesi yollaması ile 344. maddesi gereğince temyiz harcının yatırılması için adı geçen vekile muhtıra tebliğ edilip harcın yatırılmaması durumunda 344. maddesi uyarınca işlem yapıldıktan sonra,Birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 08/10/2020 gününde oybirliğiyle karar verildi.
