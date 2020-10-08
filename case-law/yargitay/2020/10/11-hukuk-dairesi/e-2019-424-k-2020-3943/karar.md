@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2019/424 E. , 2020/3943 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Büyükçekmece 2. Asliye Hukuk Mahkemesi'nce verilen 12.05.2016 gün ve 2016/181 - 2016/278 sayılı kararı bozan Daire'nin 27.09.2018 gün ve 2016/12291 - 2018/5760 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, davalının müvekkiline olan borcuna karşılık yasal hamili bulunduğu keşidecisi ve borçlusu dava dışı kardeşi ... olan 15.02.2008 vadeli 150.000 USD bedelli senedi ciro ederek davacıya verdiğini, gününde ödenmeyen senedin protesto edilmeden takibe konulduğunu, davalının itirazı üzerine takibin iptal edildiğini, borcu doğuran senedin geçerliliğini koruduğunu ve borcun ortadan kalkmadığını ileri sürerek, senet bedeli olan 150.000 USD'nin vade tarihinden itibaren işleyecek yasal faizi ile birlikte tahsilini talep ve dava etmiş, ıslah dilekçesi ile de davaya konu bononun düzenlenmesine neden olan taraflar arasındaki temel ilişkinin davalının müvekkili adına vekaleten üçüncü kişilere yaptığı taşınmaz satış işlemi olduğunu iddia etmiştir.
+Davalı vekili, davanın reddini istemiş, ıslah dilekçesine karşı zamanaşımı defiinde bulunmuştur.
+Mahkemece, uyulan bozma ilamı ve tüm dosya kapsamına göre; davanın zamanaşımı nedeni ile usulden reddine dair verilen kararın davacı vekilince temyizi üzerine karar Dairemizce bozulmuştur.
+Davalı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK'nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 20,80 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 477,45 TL para cezasının karar düzeltilmesini isteyen davalıdan alınarak Hazine'ye gelir kaydedilmesine, 08.10.2020 tarihinde oybirliğiyle karar verildi.
