@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2020/6106 E. , 2020/9920 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 62/1, 52/2, 53/1-2-3 maddeleri gereğince mahkûmiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığa isnat olunan, 5237 sayılı TCK’nın 157/1 maddesinde düzenlenen “dolandırıcılık” suçunun yasada öngörülen cezasının miktarı ve üst sınırı itibariyle tabi olduğu, aynı Kanunun 66/1-e, 67/2-a ve 67/3 maddeleri uyarınca, olağan zamanaşımı süresinin 8 yıl olduğu ve zamanaşımını kesen en son işleminde sanığın 10/01/2011 tarihinde yapılan sorgu işlemleri olduğunun tespit edildiği,bu bilgiler ışığında, 8 yıl olağan dava zamanaşımı süresinin, 5271 sayılı CMK’nın 253/21. maddesi gereğince “şüpheli, mağdur veya suçtan zarar görenden birine ilk uzlaşma teklifinde bulunulduğu” tarih ile uzlaştırma raporunun düzenlendiği tarihe kadar duran zamanaşımı süresi de eklenerek dikkate alındığında, en son zamanaşımını kesen işlem olan sorgu tarihinden, inceleme tarihine kadar olağan dava zamanaşımının gerçekleştiği, dolayısıyla hüküm tarihi itibariyle 5237 sayılı TCK'nın 66/1-e maddesine göre belirlenen sekiz yıllık asli zamanaşımı süresinin dolduğu anlaşıldığından; 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca hükmün BOZULMASINA; ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı kanunun 322. maddesinin verdiği yetkiye dayanılarak 5271 sayılı CMK’nın 223/8. maddesi gereğince sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 08/10/2020 tarihinde oy birliğiyle karar verildi.
