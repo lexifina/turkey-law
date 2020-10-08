@@ -1,0 +1,12 @@
+9. Hukuk Dairesi 2020/3140 E. , 2020/11313 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Y A R G I T A Y K A R A R I
+
+Dava, işçilik alacakları istemine ilişkin olup, mahkemece davanın kısmen kabulüne ilişkin verilen hükmün Yargıtay (Kapatılan) 22. Hukuk Dairesi 26.12.2019 tarihli, 2016/25691 Esas ve 2019/24552 karar sayılı ilamı ile bozulduğu anlaşılmıştır.
+Yargıtay Birinci Başkanlık Kurulu'nun 07.07.2020 tarih ve 2020/173 sayılı kararının I/1. maddesi ile: 02.09.2020 tarihi itibariyle, 22. Hukuk Dairesinin kapatılmasına ve aynı 28.01.2020 tarih ve 31022 sayılı Resmi Gazete yayınlanan Yargıtay Büyük Genel Kurulunun 23.01.2020 tarih ve 2020/1 sayılı işbölümü kararı ile 22. Hukuk Dairesine verilen ve bu dairenin arşivinde bulunan işlerin 02.09.2020 tarihi itibariyle 9. Hukuk Dairesine UYAP bilişim sistemi üzerinden devrine karar verilmiştir.
+Anılan karar uyarınca işbu dosyanın 02.09.2020 tarihi itibariyle 9. Hukuk Dairesine devrine ve esasının kapatılmasına karar verilmekle Yargıtay 9. Hukuk Dairesi 2020/3140 Esasına kaydı yapılmıştır.
+02.07.2012 gününde kabul edilip 05.07.2012 günlü Resmi Gazete'de yayımlanarak yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yayın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanun'un 40. maddesi gereğince 5521 sayılı Kanun'a eklenen geçici 2. maddesi ile "Bölge adliye mahkemelerinin 5235 sayılı Kanun'un geçici 2. maddesi uyarınca Resmi Gazete'de ilan edilecek göreve başlama tarihine kadar, Yargıtay'ın bozma kararlarına karşı verilen direnme kararının temyizi halinde dava dosyası, önce kararı veren daireye gönderilir. Direnme kararları daireler tarafından öncelikle incelenir. Kararı veren daire, direnmeyi yerinde görürse kararı düzeltir; yerinde görmezse talebi on gün içinde Yargıtay Hukuk Genel Kurulu'na iletir." şeklinde düzenleme getirilmiştir.
+Yargıtay (Kapatılan) 22. Hukuk Dairesi 26.12.2019 tarihli, 2016/25691 Esas ve 2019/24552 karar sayılı bozma ilamına mahkemece direnilmesi üzerine karar taraf vekillerince süresi içinde temyiz edilmekle 5521 sayılı Kanun'a 6352 sayılı Kanun'un 40. maddesi ile eklenen Ek 2. maddesi gereğince Dairemizce yapılan incelemede bozma kararının usul ve kanuna uygun olduğu anlaşıldığından, dosyanın temyiz incelemesi için Yargıtay Hukuk Genel Kuruluna gönderilmesine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan sebeple dosyanın YARGITAY HUKUK GENEL KURULUNA GÖNDERİLMESİNE, 08/10/2020 tarihinde oybirliği ile karar verildi.
