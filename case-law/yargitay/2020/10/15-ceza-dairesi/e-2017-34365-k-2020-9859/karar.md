@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/34365 E. , 2020/9859 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Sanığın her iki suçtan CMK’nın 223/2-e maddesi uyarınca ayrı ayrı beraatine
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın suça konu çekte keşideci olarak görünen ..... Tic. Ltd. Şti.’nin üç yetkilisinden biri olduğu, Yapı ve Kredi Bankası A.Ş. .... şubesinin, 20.000 TL bedelli, 28/07/2008 keşide tarihli suça konu çeki, .... İnşaat isimli firmanın o tarihteki yetkilisi olan ...'a mal karşılığında keşide ederek verdiği, çekin karşılıksız çıkması üzerine icra takibi aşamasında imza itirazında bulunulduğu ve imzanın yetkili kişiler tarafından atılmayıp, çekin sahte olarak düzenlendiğinin anlaşıldığı; bu şekilde sanığın banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık ile resmi belgede sahtecilik suçlarını işlediği iddia olunan somut olayda; katılan beyanı, sanık savunması, tanıklar beyanı ve tüm dosya kapsamından, sanığın üzerine atılı suçları işlediğine dair mahkumiyetine yeterli, kuşkudan uzak, somut ve inandırıcı delillerin bulunmadığı, sanığın savunmasının aksinin kanıtlanamadığı gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin, eksik incelemeyle hüküm kurulduğuna, sanık hakkında kurulan hükümlerin bozulması gerektiğine ilişkin ve yerinde görülmeyen sair temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 08.10.2020 tarihinde oy birliğiyle karar verildi.
