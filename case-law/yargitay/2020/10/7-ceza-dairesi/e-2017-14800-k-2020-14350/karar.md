@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2017/14800 E. , 2020/14350 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dosya kapsamından sanık ...'ın sevk ve idaresindeki ... plakalı aracın uygulama noktasında durdurularak yapılan aramasında aracın kasasında koliler içerisinde toplam 3800 kg etin tespit edildiği, sanığın aşamalarda söz konusu etleri ... Kasap isimli işyerinden ...'den aldığını beyan ettiği, daha sonra dosyaya 27/12/2012 tarihli fatura sunduğu, dosyanın diğer sanığı ...'in ise aşamalarda söz konusu etleri çevre köylerden toplamış olduğu hayvanları Yüksekova Belediyesine ait mezbahanede kestirip dükkanında sattığını, sanık ...'a da dava konusu etleri fatura karşılığında kendisinin sattığını, Gıda Tarım ve Hayvancılık Bakanlığı Van Gıda Kontrol Laboratuvarı tarafından yapılan analiz raporunda etlerin Türk Gıda Kodeksine uygun olduğunun belirtildiği, yapılan incelemelerde de etin sığır eti olduğunun tespit edilmesi karşısında, dava konusu eşyanın yabancı menşeili olduğuna ve sanıkların inkara yönelik savunmalarının aksine atılı suçu işlediklerine dair cezalandırılmalarına yeterli, her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilemediği gözetilerek sanıkların beraatleri yerine yazılı şekilde mahkumiyetlerine karar verilmesi,
+Yasaya aykırı, sanıklar müdafiinin ve katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 08/10/2020 tarihinde oy birliğiyle karar verildi.
