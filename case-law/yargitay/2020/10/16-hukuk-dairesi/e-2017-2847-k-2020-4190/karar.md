@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2017/2847 E. , 2020/4190 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+KANUN YOLU: TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Mahkemece davalı yararına zilyetlikle taşınmaz edinme koşullarının gerçekleştiği kabul edilerek hüküm verilmiş ise de varılan sonucun usul ve yasaya uygun düşmediği, tek mahalli bilirkişinin kısmen zirai bilirkişi raporuna aykırı düşen beyanlarının hükme esas alınmasının isabetsiz olduğu belirtilerek, fen bilirkişisi ve 3 kişilik ziraat mühendisinden oluşacak bilirkişi kurulunun katılımıyla yeniden keşif yapılmak suretiyle davada yararı bulunmayan mahalli bilirkişiler ile taraf tanıklarından taşınmazın öncesinin ne olduğu, taşınmaz üzerinde zilyetliğin bulunup bulunmadığı, varsa hangi tarihte başladığı, zilyetliğin sürdürülüş biçimi, varsa intikali, taşınmazın tarım arazisi niteliğinde kullanılıp kullanılmadığı hususlarının yöntemince araştırılması; keşfe götürülecek fotoğrafçı aracılığıyla taşınmaz çevresinin yakın plan ve panoramik fotoğrafları çektirilip mahkemece onaylandıktan sonra dosyasına konulması ve sonucuna göre karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonucunda davanın reddine karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 09.10.2020 gününde oybirliği ile karar verildi.
