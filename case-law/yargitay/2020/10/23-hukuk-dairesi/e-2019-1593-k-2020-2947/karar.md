@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2019/1593 E. , 2020/2947 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki rücuen tazminat davasının bozma ilamına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı asıl davanın kısmen kabulüne, birleşen davanın reddine yönelik verilen hükmün süresi içinde asıl ve birleşen davada davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+-K A R A R-
+
+Asıl ve birleşen davada davacı vekili; müvekkili ile davalı şirket arasında hizmet alım sözleşmesi bulunduğunu, sözleşme kapsamında davalı tarafından çalıştırılan dava dışı işçinin müvekkili aleyhine açtığı işçilik alacakları ile ilgili davanın işçi lehine sonuçlandığını ve bu kapsamda müvekkili tarafından dava dışı işçiye icra takibi sonucunda ödeme yapıldığını, yapılan bu ödemeden sözleşme hükümlerine göre davalının sorumlu olduğunu ileri sürerek, müvekkili tarafından ödenen bedelin davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Asıl ve birleşen davada davalı vekili işçinin ücretlerinden davacının sorumlu olduğunu savunarak davanın reddini istemiştir.
+Mahkemece davanın kısmen kabulüne dair verilen kararın, Yargıtay 13.Hukuk Dairesi'nin 15/09/2015 tarih 2014/22609 esas 2015/26969 karar sayılı ilamıyla uyuşmazlığın taraflar arasındaki sözleşme hükümlerine göre çözümlenmesi gerektiği, son işveren olan davalının, ihbar tazminatının tamamından, kıdem tazminatı da dahil olmak üzere diğer işçilik alacaklarından ise, kendi dönemine isabet eden miktarlar üzerinden sorumlu olduğunu, ancak bu sorumluluğunda sözleşmenin eki niteliğindeki teknik şartnamenin 9.6 maddesi gereğince yarı oranda değil kendi dönemi itibari ile tam bir sorumluluk olduğunun kabul edilerek, bu konuda uzman bilirkişlerden bu doğrultuda bir rapor alınması gerektiği gerekçesi ile bozulması üzerine mahkemece bozma ilamına uyularak yapılan yargılama sonucunda, davacının davalı ile yapılan sözleşme kapsamında SGK kayıtlarına göre davalı bünyesinde çalışan işçiye yapılan ödemeyi aralarında imzalanan sözleşme hükümlerine göre davalıdan talep edebileceği gerekçesiyle davalının sorumluluğunu belirleyen bilirkişi raporu doğrultusunda asıl davanın kısmen kabulüne, birleşen davanın reddine karar verilmiştir.
+Kararı, asıl ve birleşen davada davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre asıl ve birleşen davada davacı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle asıl ve birleşen davada davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, karar düzeltme yolu kapalı olmak üzere, 12.10.2020 tarihinde oy birliğiyle karar verildi.
