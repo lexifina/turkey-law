@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/3458 E. , 2020/12659 K.
+
+"İçtihat Metni"
+
+6114 sayılı Yasaya muhalefet suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında;...1. Asliye Ceza Mahkemesiyle ...5. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sadece ... yönünden şahsi, hukuki ve fiili irtibat bulunmakla beraber, diğer sanık yönünden irtibat bulunmadığı, her iki dosyada sanık ... hakkındaki mevcut delillerin onaylı örneklerinin getirtilmesi ve davaların tefrikinin mümkün bulunması hususlarına nazaran, davaların birlikte yürütülmesinde yarar görülmediğinden...1. Asliye Ceza Mahkemesinin 2019/488 Esas sayılı davası ile ...5. Asliye Ceza Mahkemesinin 2020/153 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine,...1. Asliye Ceza Mahkemesinin 2019/488 Esas, 2019/1187 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 12/10/2020 tarihinde oy birliğiyle karar verildi.
