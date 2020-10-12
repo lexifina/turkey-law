@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2019/8693 E. , 2020/8598 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+2- ... Vek.Av....
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalılardan ... vekilinin istinaf başvurusu üzerine... Bölge Adliye Mahkemesinin 14. Hukuk Dairesinin istinaf isteminin kabulü ile HMK nun 353/1-b-3. Maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalılardan ... vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kısmen kabulüne ilişkin olarak verilen karara karşı, davalı ... Belediyesi vekili tarafından yapılan istinaf başvurusunun kabulü ile... Bölge Adliye Mahkemesi 14. Hukuk Dairesince HMK’nun 353/1-b/3 maddesi gereğince ilk derece mahkemesinin kararı kaldırılmak suretiyle yeniden esas hakkında hüküm kurulmuş, bu karar davalı ... vekillince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki Kocasinan ilçesi, Talatpaşa mahallesi, 3328 ada 57 parsel sayılı taşınmaza emsal karşılaştırması yapılarak değer biçilmesi doğru olduğu gibi; ilk derece mahkemesince verilen karara karşı davalı ... Belediyesi vekilince yapılan istinaf başvurusunun kabulü ile... 4. Asliye Hukuk Mahkemesinin 2017/335 E. 2018/288 K. sayılı kararı kaldırılmak suretiyle, fen bilirkişi raporunda taşınmazın fiilen elatılan bölümleri ile proje bütünlüğü de gözetilmek suretiyle fen bilirkişisi raporunda Y1,Y2,Y3,P1,P2,P3 ile gösterilen bölümlerinin bedelinin davalı Kocasinin Belediye Başkanlığından tahsiline, davalı ... yönünden ise pasif dava ehliyeti yokluğundan usulden reddine dair HMK'nun 353/1-b-3 maddesi gereğince taleple bağlı kalınarak yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı ... vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, aşağıda yazılı kalan harcın alınmasına ve peşin alınan temyize başvurma harcının Hazineye irad kaydedilmesine, 12/10/2020 gününde oybirliğiyle karar verildi.
