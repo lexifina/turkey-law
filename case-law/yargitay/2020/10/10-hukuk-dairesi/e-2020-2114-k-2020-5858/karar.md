@@ -1,0 +1,28 @@
+10. Hukuk Dairesi 2020/2114 E. , 2020/5858 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi 33. Hukuk Dairesi
+
+Dava, sigorta başlangıç tarihinin tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalı Kurum vekili tarafından istinaf yoluna başvurulması üzerine,... Bölge Adliye Mahkemesi 33. Hukuk Dairesince istinaf isteminin reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 33. Hukuk Dairesince verilen kararın, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+I-İSTEM:
+Davacı vekili dava dilekçesinde özetle, müvekkilinin dava dışı ...Halıcılık San. Tic. A.Ş.’nin... Köyü 20700.39 sicil numaralı işyerinde, 11.02.1989 tarihli işe ilk giriş bildirgesi verilerek çalışmaya başladığını, müvekkilinin tespit ve tescil için Kuruma başvuru yaptığını; ancak Kurumun müvekkilinin talebini reddettiğini belirterek, müvekkilinin 11.02.1989 tarihinde en az bir gün sigortalı olarak çalıştığının tespiti ile tüm iş kollarında bu tarihin sigortalılık başlangıcı sayılmasına karar verilmesini talep etmiştir.
+II-CEVAP:
+Davalı Kurum vekili cevap dilekçesinde özetle, Kurum kayıtlarının incelenmesi sonucunda davacının iddia ettiği döneme ait çalışmasının mevcut olmadığını, ayrıca 506 sayılı Kanun'un 3. maddesinin (D) fıkrasının ''El halıcılığı dokuma işlerinde çalışanlar hakkında yalnız iş kazaları ile meslek hastalıkları, analık ve hastalık sigorta kolları uygulanır, ancak bunlar istekleri halinde malullük, yaşlılık ve ölüm sigorta kolları bakımından 85. madde hükmüne göre isteğe bağlı sigortalı olabilirler.'' hükmünü içerdiğini, bu nedenle davacının iddia ettiği dönemde çalışması mevcut olsa bile anılan hükme göre uzun vade primi yatırılmadığından (malullük, yaşlılık, ölüm) emeklilik şartları açısından işe giriş tarihi olarak kabul edilemediğini belirterek, davanın reddini talep etmiştir.
+III-MAHKEME KARARI
+A-İLK DERECE MAHKEME KARARI:
+İlk Derece Mahkemesi tarafından,
+“1-Davanın kabulü ile; davacı ... (...)'in işveren ... Halıcılık San. Tic. A.Ş.'ye ait işyerinde (13759899) sigorta sicil numarası ile 11.02.1989 tarihinde en az bir gün sigortalı olarak çalıştığının ve ayrıca tüm sigorta kollarında sigortalılık başlangıcının 11.02.1989 tarihi olduğunun tespitine,” şeklinde karar verilmiştir.
+B-BÖLGE ADLİYE MAHKEMESİ KARARI:
+Bölge Adliye Mahkemesi tarafından,
+“1-Davalı Kurumun istinaf isteminin reddine,” şeklinde karar verilmiştir.
+IV-TEMYİZ KANUN YOLUNA BAŞVURU VE NEDENLERİ:
+Davalı Kurum vekili, temyiz dilekçesinde belirtilen nedenlerle kararın bozulmasını istemiştir.
+V-İLGİLİ HUKUK KURALLARI VE İNCELEME:
+506 sayılı Kanun'un 108. maddesi gereğince sigortalılık başlangıç tarihinin belirlenmesine ilişkin açılan her dava, sigortalılığın saptanması istemini de içerdiğinden, aynı Kanunun 79/10. maddesi kapsamında bir günlük çalışmanın belirlenmesi davasıdır.
+Davacı bakımından halı dokuma işyerinde 11.02.1989 günü çalışmaya başladığı yönünde hakkında düzenlenen işe giriş bildirgesi davalı Kuruma verilmesine karşın herhangi bir sigortalılık bildirimi ve adına prim ödemesi gerçekleştirilmeyen davacının istemi, sigortalılık başlangıç tarihinin tespitine ilişkin olup Mahkemece yapılan yargılamada davanın kabulüne karar verilmiş, davalı Kurum vekilinin istinaf başvurusu İstanbul Bölge Adliye Mahkemesi 33. Hukuk Dairesi tarafından reddedilmiştir.
+Davanın yasal dayanağı olan 506 sayılı Kanun'un 3. maddesinin II numaralı fıkrasına, 09.07.1987 tarihinde yürürlüğe giren 3395 sayılı Kanun'un 1. maddesiyle eklenen (D) bendinde “El halıcılığı dokuma işlerinde çalışanlar hakkında yalnız iş kazaları ile meslek hastalıkları, analık ve hastalık sigorta kolları uygulanır. Ancak bunlar istekleri halinde malullük, yaşlılık ve ölüm sigorta kolları bakımından 85'inci madde hükmüne göre isteğe bağlı sigortalı olabilirler.” düzenlemesine yer verilmiş, sonrasında 06.08.2003 günü yürürlüğe giren 4958 sayılı Kanun'un 57. maddesiyle söz konusu bent ilga edilmiş olup yürürlükten kaldırmaya yönelik yasama işleminin geriye yürütüleceğine ilişkin herhangi bir yasal düzenleme bulunmadığından, şu durumda 09.07.1987 – 05.08.2003 (dahil) dönemi bakımından bentte yazılı nitelikteki hizmetin 506 sayılı Kanun hükümleri gereğince uzun vadeli sigorta kollarına tabi zorunlu sigortalılık olarak değerlendirilemeyeceği belirgindir.
+Yukarıdaki yasal düzenleme ve açıklamalar ışığında dava irdelendiğinde, anılan Kanun kapsamında malûllük, yaşlılık ve ölüm sigorta kolları bakımından 85. madde gereğince isteğe bağlı sigortalılık başvurusu bulunmayan davacının sunduğu yazılı belgeler karşısında uyuşmazlık konusu dönemde davacının, işverene bağlı olarak yerine getirdiği faaliyetin “el halıcılığı dokuma işi” niteliğinde olup olmadığı belirlendikten sonra, yapılan işin el halıcılığı kapsamında olduğunun anlaşılması halinde davanın reddine, aksi halde elde edilecek sonuca göre karar verilmelidir.
+O hâlde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve... Bölge Adliye Mahkemesi 33. Hukuk Dairesinin istinaf başvurusunun esastan reddine ilişkin kararı kaldırılarak, İlk Derece Mahkemesince verilen hüküm bozulmalıdır.
+SONUÇ: ... Bölge Adliye Mahkemesi 33. Hukuk Dairesi kararının HMK'nın 373/1 maddesi gereği kaldırılarak temyiz edilen ilk derece mahkemesi hükmünün yukarıda açıklanan nedenlerle BOZULMASINA, kararın bir örneğinin Bölge Adliye Mahkemesine, dosyanın kararı veren İlk Derece Mahkemesine gönderilmesine, 12.10.2020 gününde oybirliğiyle karar verildi.
