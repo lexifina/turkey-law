@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2020/1412 E. , 2020/2258 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürmeye teşebbüs, kasten yaralamaya teşebbüs, alenen hakaret
+HÜKÜM : 1-Mersin 1. Ağır Ceza Mahkemesinin 2018/568 (E) ve 2019/105 (K) sayılı kararı ile sanığın kasten öldürmeye teşebbüs suçundan TCK'nin 81/1, 35, 62/1, 53/1-2-3, 58. maddeleri uyarınca 10 yıl hapis cezasına, sanığa verilen hapis cezasının mükerrirlere özgü infaz rejimine göre çektirilmesi, cezanın infazından sonra denetimli serbestlik tedbirinin uygulanması ilişkin verilen hükme yönelik istinaf başvurusunun esastan reddi.
+2-Mersin 1. Ağır Ceza Mahkemesinin 2018/568 (E) ve 2019/105 (K) sayılı kararı ile sanığın silahla kasten yaralamaya teşebbüs suçundan TCK'nin 86/2, 86/3-e, 35, 62/1, 53/1-2-3, 58. maddeleri uyarınca 3 ay 22 gün hapis cezasına, sanığa verilen hapis cezasının mükerrirlere özgü infaz rejimine göre çektirilmesi, cezanın infazından sonra denetimli serbestlik tedbirinin uygulanması ilişkin verilen hükme yönelik istinaf başvurusunun kesin olarak esastan reddi,
+3-Mersin 1. Ağır Ceza Mahkemesinin 2018/568 (E) ve 2019/105 (K) sayılı kararı ile sanığın alenen hakaret suçundan TCK'nin 125/1, 125/4, 62/1, 53/1-2-3, 58. maddeleri uyarınca 3 ay 19 gün hapis cezasına, sanığa verilen hapis cezasının mükerrirlere özgü infaz rejimine göre çektirilmesi, cezanın infazından sonra denetimli serbestlik tedbirinin uygulanması ilişkin verilen hükme yönelik istinaf başvurusunun düzeltilerek kesin olarak esastan reddi,
+
+TÜRK MİLLETİ ADINA
+
+Sanık ... hakkında katılan ...’a yönelik kasten öldürmeye teşebbüs suçundan kurulan mahkumiyet hükmüne ilişkin istinaf başvurusunda bulunulması üzerine, Adana Bölge Adliye Mahkemesi 1. Ceza Dairesi tarafından istinaf talebinin esastan reddine karar verildiği, anılan karara karşı süresi içerisinde sanık müdafii tarafından temyiz talebinde bulunulmuş ise de; sanığın 28.09.2020 tarihinde ceza infaz kurumu aracılığı ile vermiş olduğu dilekçesinde temyiz talebinden vazgeçtiğini ve hükmün onanmasını talep etmesi karşısında, temyiz talebinin 5271 sayılı CMK'nin 298. maddesi uyarınca REDDİNE, dosyanın incelenmeksizin mahalline iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12/10/2020 gününde oy birliği ile karar verildi.
