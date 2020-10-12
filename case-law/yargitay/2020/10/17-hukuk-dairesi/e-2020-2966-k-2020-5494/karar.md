@@ -1,0 +1,8 @@
+17. Hukuk Dairesi 2020/2966 E. , 2020/5494 K.
+
+"İçtihat Metni"
+Davacı ... ile davalı ... aralarındaki dava hakkında İzmir Bölge Adliye Mahkemesi 11. Hukuk Dairesi’nden verilen 05/11/2018 gün ve 2017/931-2018/1284 sayılı kararın Dairemiz’in 08.06.2020 gün ve 2019/387-2020/3241 sayılı kararı ile bozulmasına karar verilmiş olup, davalı vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+6100 sayılı Hukuk Muhakemeleri Kanunu 1.10.2011 tarihinde yürürlüğe girmiş ise de, bu Kanuna 6217 sayılı Kanunla ilave edilen geçici 3. maddenin (1.) bendinde, Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanunun 26.09.2014 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ila 454. madde hükümlerinin uygulanmasına devam olunacağı hükme bağlandığından, karar düzeltme talebinin incelenmesi gerekmiştir.
+İlk derece mahkemesince davanın kabulüne karar verilmiş, bu karara karşı istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesince istinaf başvurusunun kabulüne karar verilmiştir. Bölge Adliye Mahkemesi kararı temyiz edilmiş, Dairemizce hükmün bozulmasına karar verilmiştir. Davalı vekili tarafından Dairemiz’in bozma ilamına karşı karar düzeltme talebinde bulunulmuştur. Bölge Adliye Mahkemesince verilen kararın temyizi üzerine Yargıtayca verilen karara karşı karar düzeltme yolu veya olağan kanun yolu bulunmamaktadır. Açıklanan sebeple davalı vekilinin karar düzeltme dilekçesinin reddine karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davalı vekilinin karar düzeltme dilekçesinin REDDİNE, 12/10/2020 tarihinde oybirliğiyle karar verildi.
