@@ -1,0 +1,6 @@
+11. Hukuk Dairesi 2020/4623 E. , 2020/4045 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 16. Asliye Ticaret Mahkemesi'nce verilen 24/02/2015 gün ve 2014/375 - 2015/108 sayılı kararı onayan Daire'nin 07/02/2019 gün ve 2018/544 -2019/760 sayılı kararı aleyhinde davacılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, bazı noksanlıkların ikmali için mahalline gönderilen dosyanın eksikliklerin giderilmesinden sonra gönderildiği anlaşılmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan hallerden hiçbirisine uymayan davacılar vekilinin karar düzeltme isteminin REDDİNE, istek halinde aşağıda yazılı 71,70 TL harcın karar düzeltilmesini isteyenlere iadesine ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 477,45 TL para cezasının karar düzeltilmesini isteyenlerden alınarak Hazine'ye gelir kaydedilmesine, 13.10.2020 tarihinde oybirliğiyle karar verildi.
