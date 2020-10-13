@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2019/9187 E. , 2020/8696 K.
+
+"İçtihat Metni"MAHKEMESİ: ...Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atmanın önlenmesi davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine ...Bölge Adliye Mahkemesinin 14. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte ...2. Asliye Hukuk Mahkemesinin 2016/108 E. - 2018/262 K. sayılı kararının Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atmanın önlenmesi istemine ilişkindir.Ilk derece mahkemesince davanın kısmen kabulüne ilişkin olarak verilen karara karşı, davalı vekilince yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 14. hukuk Dairesince HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine dair verilen karar davalı idare vekilince temyiz edilmiştir. Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, davalı idareden aşağıda yazılı kalan harcın alınmasına ve peşin alınan temyize başvurma harcının Hazineye irad kaydedilmesine, 13/10/2020 gününde oybirliğiyle karar verildi.
