@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2020/2665 E. , 2020/14477 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın mahal mahkemesindeki savunmasında bildirdiği adres, UYAP sisteminden yapılan incelemeye göre aynı zamanda MERNİS adresi olduğundan 11/04/2019 tarihinde bu adrese çıkarılan tebligatın, Tebligat Kanunu'nun 21. maddesine göre muhtara tebliğ edilip, 2 no'lu haber kağıdının kapıya yapıştırılıp, en yakın komşusuna da haber verilerek sanığa 7201 sayılı Tebligat Kanunu'nun 21. maddesi gereğince tebliğ edildiği anlaşılmakta ise de, anılan Kanunun 21. maddesi ile Tebligat Tüzüğünün 28. maddesinde belirtilen esaslara uyulmadığı, tebligatta muhatabın adreste bulunmama sebebinin gösterilmemesi ve ''komşusu ... Nolu haberdar edildi'' denilerek kime hangi Nolu daireye haber verildiğinin, imzadan imtina edip etmediğinin açıkça belirtilmemesi karşısında yapılan tebligatın usulsüz olduğu anlaşılmakla, öğrenme üzerine sanığın temyiz isteği yasal süresinde kabul edilerek yapılan incelemede;
+Sanık hakkında 5237 sayılı TCK'nun 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü zamanaşımının 12 yıl olduğu, suçun 15/08/2008 tarihinde işlendiği, suç tarihinden itibaren olağanüstü dava zamanaşımının temyiz inceleme gününde tamamlanmış bulunduğu anlaşılmakla, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 5271 sayılı CMK'nun 223/8. maddeleri uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, ele geçirilen kaçak eşyaların 5607 sayılı Yasanın 13/1. maddesi yollamasıyla TCK'nun 54/4. maddesi gereğince müsaderesine, 13/10/2020 tarihinde oy birliğiyle karar verildi.
