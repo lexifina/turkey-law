@@ -1,0 +1,9 @@
+17. Hukuk Dairesi 2018/5498 E. , 2020/5510 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalı borçlu ... aleyhine takip yapıldığını, takibin semeresiz kaldığını, borçlunun alacaklılarından mal kaçırmak amacıyla adına kayıtlı taşınmazını davalı ...'e devrettiğini belirterek davalılar arasındaki tasarrufun iptalini talep etmiştir.
+Mahkemenin, davanın reddine ilişkin kararı, Dairemizin 22.11.2016 tarih 2014/20934 Esas 2016/10741 Karar sayılı ilamı ile dava konusu taşınmazın öncesinde 21.09.2000 tarihinde davalı borçlu, üçüncü kişi ve dava dışı ... adına tapuya tescilli iken 19.08.2011 tarihinde anılan şahıs hisselerini davalı borçlu ve üçüncü kişiye sattığı, 08.09.2011 tarihinde ise birlikte çekilen kredi karşılığında İş Bankası tarafından her iki davalının hisseleri üzerinde ipotek tesis edildiği, buna göre üçüncü kişinin İİK'nun 280. maddesi gereğince üçüncü kişinin borçlunun mali durumunu ve alacaklılarını ızrar kastını bildiği veya bilmesi gereken kişilerden olduğu sabit olduğundan davanın kabulüne karar verilmesi gerekirken hatalı değerlendirme ile yazılı şekilde karar verildiğinden bahisle bozulmuş, bozmadan sonra mahkemece, davanın kabulüne karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, bozmaya uygun olarak karar verilmiş bulunmasına, borçlu tarafından açılan menfi tesbit davalarının red edilmiş olmasına göre davalılar vekilinin tüm temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 1.434,28 TL kalan onama harcının temyiz eden davalılardan alınmasına 13/10/2020 gününde oybirliğiyle karar verildi.
