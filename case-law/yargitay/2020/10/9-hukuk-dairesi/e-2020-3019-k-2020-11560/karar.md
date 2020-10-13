@@ -1,0 +1,32 @@
+9. Hukuk Dairesi 2020/3019 E. , 2020/11560 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+
+Dava, bir kısım işçilik alacağının davalıdan tahsili istemine ilişkindir.
+Mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı tarafça temyiz edilmiştir.
+Davacı ile davalı arasındaki dava hakkında Tatvan 1. Asliye Hukuk Mahkemesinden (İş Mahkemesi Sıfatıyla) verilen 10.06.2016 tarihli ve 2014/975 esas- 2016/327 karar sayılı kararı hakkında davalının temyizi üzerine Yargıtay (kapatılan) 22. Hukuk Dairesinin 25.02.2020 tarihli ve 2016/30420 esas, 2020/3346 karar sayılı ilamı ile hükmün ONANMASINA karar verilmiş, davacı vekili tarafından kararın maddi hataya dayandığı gerekçesiyle ortadan kaldırılması isteğinde bulunulmuştur.
+Maddi hatanın giderilmesi isteğini içeren dilekçe ve ekleri incelendi.
+Yargıtay Hukuk Genel Kurulunun 10.02.1988 gün ve 1987/2-520 esas, 1988/89 sayılı kararında belirtildiği üzere Yargıtay'ca temyiz incelemesinin yapıldığı sırada dosyada bulunan bir belgenin gözden kaçırılması, maddi hata sebebi olarak açıklanmıştır. Ayrıca belirtmek gerekir ki, Yargıtay İçtihatları Birleştirme Büyük Genel Kurulunun 04.02.1959 gün ve 1957/13 esas, 1959/5 karar, ve 09.05.1960 gün ve 1960/21 esas, 1960/9 sayılı kararlarında açıklandığı üzere Yargıtay’ca maddi hata sonucu verilen bir karara mahkemece uyulmasına karar verilmesi halinde dahi usulü kazanılmış hak oluşmaz ve Yargıtay’ın hatalı bozma kararından dönülmesi mümkündür.
+Dairemizce yapılan yeniden incelemede davalı şirketin kapatılan kurumlar arasında olduğu anlaşıldığından Yargıtay (kapatılan) 22. Hukuk Dairesinin yukarıda tarih ve sayısı belirtilen kararın maddi hataya dayanması sebebiyle ortadan kaldırılmasına karar verildi.
+Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin davalı işverene ait dersanede temizlik işçisi olarak 07/02/2009-30/09/2014 tarihleri arasında çalışmakta iken iş akdinin haksız feshedildiğini belirterek kıdem ve ihbar tazminatı ile bir kısım işçilik alacaklarının davalıdan tahsilini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı vekili, kısmi dava veya belirsiz alacak davası açılamayacağını, davacının kendi isteği ile istifa ederek işten ayrıldığını, fazla mesai yapmadığını yıllık izinlerini fazlasıyla kullandığını bu nedenle taleplerinin reddi gerektiğini beyan etmiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan delillere ve bilirkişi raporuna göre, davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Karar süresi içinde davalı vekili tarafından temyiz edilmiştir.
+Gerekçe:
+Somut uyuşmazlıkta, davalı şirketi 23.07.2016 tarihinde yayımlanan 667 sayılı Olağanüstü Hal Kapsamında Alınması Gereken Tedbirler ile Bazı Kurum ve Kuruluşlara Dair Düzenleme Yapılması Hakkında Kanun Hükmünde Kararname’nin 2. maddesi uyarınca kapatılmıştır.
+675 sayılı Olağanüstü Hal Kapsamında Bazı Tedbirler Alınması Hakkında Kanun Hükmünde Kararname’nin, dava ve takip usulü başlıklı 16. maddesinde:
+“(1) 20.07.2016 tarihli ve 2016/9064 sayılı Bakanlar Kurulu Kararıyla ülke genelinde ilan edilen olağanüstü hal kapsamında yürürlüğe konulan kanun hükmünde kararnameler gereğince kapatılan kurum, kuruluş, özel radyo ve televizyonlar, gazete, dergi, yayınevi ve dağıtım kanalları ile bunların sahibi gerçek veya tüzel kişiler aleyhine 17.08.2016 tarihinden önce açılan davalar ile bu kapsamda Hazine ile Vakıflar Genel Müdürlüğüne husumet yöneltilen davalarda mahkemelerce, 15.08.2016 tarihli ve 670 sayılı Olağanüstü Hal Kapsamında Alınması Gereken Tedbirler Hakkında Kanun Hükmünde Kararnamenin 5. maddesi uyarınca dava şartı yokluğu sebebiyle red kararı verilir. Bu kararlar duruşma günü beklenmeksizin dosya üzerinden kesin olarak verilir ve davacılara resen tebliğ edilir. Tarafların yaptığı yargılama giderleri kendi üzerlerinde bırakılır.
+(2) 20.07.2016 tarihli ve 2016/9064 sayılı Bakanlar Kurulu Kararıyla ülke genelinde ilan edilen olağanüstü hal kapsamında yürürlüğe konulan kanun hükmünde kararnameler gereğince kapatılan kurum, kuruluş, özel radyo ve televizyonlar, gazete, dergi, yayınevi ve dağıtım kanalları ile bunların sahibi gerçek veya tüzel kişiler aleyhine 17.08.2016 tarihinden önce başlatılan icra ve iflas takipleri ile bu kapsamda Hazine ile Vakıflar Genel Müdürlüğüne husumet yöneltilen takipler hakkında icra müdürlüklerince, 670 sayılı Kanun Hükmünde Kararnamenin 5. maddesi uyarınca düşme kararı verilir. Bu kararlar dosya üzerinden kesin olarak verilir ve takip alacaklısına resen tebliğ edilir. Tarafların yaptığı takip giderleri kendi üzerlerinde bırakılır.
+(3) 20.07.2016 tarihli ve 2016/9064 sayılı Bakanlar Kurulu Kararıyla ülke genelinde ilan edilen olağanüstü hal kapsamında yürürlüğe konulan kanun hükmünde kararnameler gereğince kapatılan kurum, kuruluş, özel radyo ve televizyonlar, gazete, dergi, yayınevi ve dağıtım kanalları ile bunların sahibi gerçek veya tüzel kişiler veya kapatılma ya da resen terkin üzerine Maliye Bakanlığı ile Vakıflar Genel Müdürlüğü aleyhine 17.08.2016 tarihi dahil bu tarihten sonra açılan davalar ile icra ve iflas takipleri hakkında 670 sayılı Kanun Hükmünde Kararnamenin 5. maddesi gereğince dava veya takip şartının bulunmaması sebebiyle davanın reddine veya takibin düşmesine karar verilir.
+(4) Birinci ve ikinci fıkralar uyarınca verilen kararlarda davacı veya alacaklının 670 sayılı Kanun Hükmünde Kararnamenin 5. maddesinde belirtilen usule uygun olarak ilgili idari makama, tebliğ tarihinden itibaren otuz günlük hak düşürücü süre içinde başvurabileceği belirtilir. İdari başvuru üzerine idari merci tarafından verilecek karar aleyhine idari yargıda dava açılabilir. İdari yargının verdiği karar kesin olup, uyuşmazlık adli yargıda hiçbir şekilde dava konusu yapılamaz.” hükmü düzenlenmiştir.
+Davalı şirketin 23.07.2016 tarihinde yayımlanan 667 sayılı Olağanüstü Hal Kapsamında Alınması Gereken Tedbirler ile Bazı Kurum ve Kuruluşlara Dair Düzenleme Yapılması Hakkında Kanun Hükmünde Kararname’nin 2. maddesi uyarınca kapatılan kurumlardan olması karşısında, davalı yönünden 675 sayılı Kanun Hükmünde Kararname’nin 16. maddesi uyarınca dava şartının değerlendirilerek, sonuca göre hüküm tesis edilmek üzere, davacı vekilinin maddi hata talebinin kabulü ile kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan hükmün yukarıda açıklanan sebepten BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 13.10.2020 gününde oybirliğiyle karar verildi.
