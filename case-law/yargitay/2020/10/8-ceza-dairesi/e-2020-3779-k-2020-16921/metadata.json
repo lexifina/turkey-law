@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "8. Ceza Dairesi",
+  "chamber_as_listed": "8. Ceza Dairesi",
+  "esas_no": "2020/3779",
+  "karar_no": "2020/16921",
+  "decision_date": "2020-10-13",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=625607800",
+  "source_id": "625607800",
+  "source_sha256": "3fffdd7ac731a85e7ba4df47e8364f818a4d0f9a4917fe58665bc007bd7c6870",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:625607800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
