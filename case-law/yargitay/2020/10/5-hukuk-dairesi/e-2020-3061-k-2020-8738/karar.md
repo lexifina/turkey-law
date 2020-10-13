@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2020/3061 E. , 2020/8738 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+2-...
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davacı idare ile davalılardan ... vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 8. Hukuk Dairesinin istinaf isteminin davalı vekili yönünden istinaf başvurusu süresinde olmadığından usulden reddine, davacı idare vekili yönünden ise esastan reddine dair kararı ile birlikte ... Asliye Hukuk Mahkemesinin 2017/863 E. - 2018/821 K. sayılı kararın Yargıtay'ca incelenmesi davacı idare ile davalılardan ... vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Aşağıda açıklanan gerekçelerle ... Bölge Adliye Mahkemesi 8. Hukuk Dairesinin 2018/3043 E., 2019/1511 K. Sayılı kararı kaldırıldıktan sonra;
+6100 sayılı HMK'nın 345. maddesi uyarınca ilk derece mahkemesince verilen nihai kararlara karşı istinaf süresi ve HMK'nun 348.maddesi uyarınca katılma yolu ile istinaf süresi iki haftadır. Davalı ... vekiline, ... Asliye Hukuk Mahkemesi 2017/863 E - 2018/821 K sayılı kararının 14.08.2018 tarihinde, davacı idare vekilinin istinaf dilekçesinin ise 04.09.2018 tarihinde tebliğ edildiği, karara karşı, davalı ... vekilince 31.08.2018 tarihinde istinaf talebinde bulunulduğu anlaşıldığından, katılma yolu ile kararın istinaf edildiğinin kabulü ile istinaf dilekçesinin süresinde olduğu anlaşılmakla, davalı ... vekilinin istinaf istemi incelendikten sonra,
+Birlikte gönderilmek üzere dosyanın ... Bölge Adliye Mahkemesi 8. Hukuk Dairesine GERİ ÇEVRİLMESİNE, 13/10/2020 gününde oybirliğiyle karar verildi.
