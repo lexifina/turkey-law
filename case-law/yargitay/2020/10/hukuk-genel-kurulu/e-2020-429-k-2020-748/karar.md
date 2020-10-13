@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2020/429 E. , 2020/748 K.
+
+"İçtihat Metni"MAHKEMESİ :Aile Mahkemesi
+
+Taraflar arasındaki "alacak" davasından dolayı, bozma kararı üzerine direnme yoluyla verilen Ankara 2. Aile Mahkemesinin 13.11.2014 tarihli ve 2014/863 E., 2014/1419 K. sayılı kararının değişik gerekçe ile bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 03.12.2019 tarihli 2017/3-958 E., 2019/1285 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davalı vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu bozma kararında yer alan açıklamalara göre 6217 sayılı Kanun'un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen "geçici madde 3" atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan sebeplerden hiçbirine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanun’un 442/3. ve 4421 sayılı Kanun’un 4/b-1 maddeleri gereğince takdiren 450TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, karar düzeltme harcı peşin alındığından harç alınmasına yer olmadığına, 13.10.2020 tarihinde oy birliği ile ve kesin olarak karar verildi.
