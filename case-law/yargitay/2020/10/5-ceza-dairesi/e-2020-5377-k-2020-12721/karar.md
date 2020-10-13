@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/5377 E. , 2020/12721 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma ve nitelikli dolandırıcılık suçlarından sanık ... hakkında yapılan yargılama sırasında; ...30. Ağır Ceza Mahkemesiyle... 14. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçlar yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla; davaların birlikte yürütülmesinde yarar görüldüğünden, ...30. Ağır Ceza Mahkemesinin 2020/137 Esas sayılı davası ile... 14. Ağır Ceza Mahkemesinin 2017/474 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın... 14. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine,... 14. Ağır Ceza Mahkemesinin 26/08/2020 gün ve 2017/474 Esas 2020/166 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/10/2020 tarihinde oy birliğiyle karar verildi.
