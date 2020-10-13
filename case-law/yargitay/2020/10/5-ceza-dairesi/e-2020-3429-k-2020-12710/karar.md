@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2020/3429 E. , 2020/12710 K.
+
+"İçtihat Metni"
+
+5607 sayılı Yasaya muhalefet suçundan sanık ... ve diğer sanıklar hakkında hakkında yapılan yargılama sırasında; ... 1. Asliye Ceza Mahkemesiyle ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... 1. Asliye Ceza Mahkemesinin 16.05.2019 tarih 2019/265 Esas, 2019/397 Karar sayılı yetkisizlik kararının gerekçesine göre birleştirmeye yer olmadığına dair karar niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında olayları ve suç tarihleri yönünden hukuki ve fiili irtibat bulunmadığı anlaşılmakla; davaların birlikte yürütülmesinde yarar görülmediğinden ... 1. Asliye Ceza Mahkemesinin 2019/1431 Esas sayılı davası ile ... 1. Asliye Ceza Mahkemesinin 2015/279 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, ... 1. Asliye Ceza Mahkemesinin 24/01/2020 gün ve 2019/1431 Esas, 2020/184 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/10/2020 tarihinde oy birliğiyle karar verildi.
