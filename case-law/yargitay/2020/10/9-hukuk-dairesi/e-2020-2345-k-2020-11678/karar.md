@@ -1,0 +1,24 @@
+9. Hukuk Dairesi 2020/2345 E. , 2020/11678 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :İş Mahkemesi
+
+Davasının yapılan yargılama sonunda: ilamda yazılı nedenlerde gerçekleşen miktarın faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hüküm süresi içinde temyizen incelenmesi taraf vekilince istenilmesi ve davalı avukatınca duruşma talep edilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 13/10/2020 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Yapılan tebligata rağmen duruşma günü taraflar adına kimse gelmediğinden incelemenin evrak üzerinden yapılmasına karar verildikten sonra duruşmaya son verilerek Tetkik Hakimi ... tarafından düzenlenen rapor sunuldu, dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı İsteminin Özeti:
+Davacı vekili, 01/04/2003-14/08/2013 tarihleri arasında davalı işyerinde otopark sorumlusu ve şoför olarak çalıştığını, iş akdinin davalı işverenlikçe haksız olarak feshedildiğini, bir kısım işçilik alacaklarının ödenmediğini ileri sürerek kıdem tazminatı, ihbar tazminatı, yıllık izin ücreti, fazla mesai ücreti, hafta tatili ücreti, ulusal bayram genel tatil ücreti alacaklarını istemiştir.
+Davalı Cevabının Özeti:
+Davalı vekili, davacının şirket çalışanı olmadığını, şirkete ait restaurantın otoparkında 2003 yılından beri kendi nam ve hesabına bağımsız olarak çalıştığını, otoparkı kullanan müşterilerden bahşiş dışında ücret almaması konusunda taraflar arasında sözlü bir anlaşma bulunduğunu, bahşişlerden elde ettiği gelirin bir kısmını şirkete verdiğini, taraflar arasında işçi işveren ilişkisi bulunmadığını, iddia ve taleplerin yersiz olduğunu savunarak davanın reddini istemiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, bozmaya uyulmakla toplanan delillere ve bilirkişi raporuna göre, yazılı gerekçe ile davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Karar, taraflarca temyiz edilmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davacının tüm davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp ispatlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.
+Fazla çalışmanın ispatı konusunda iş yeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, iş yeri iç yazışmaları, delil niteliğindedir. Ancak, fazla çalışmanın bu tür yazılı belgelerle ispatlanamaması durumunda tarafların dinletmiş oldukları şahit beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada gözönüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
+İmzalı ücret bordrolarında fazla çalışma ücreti ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha fazla çalışma yaptığının ileri sürülmesi mümkün değildir. Ancak, işçinin fazla çalışma alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille söz konusu olabilir. Buna karşın, bordroların imzalı ve ihtirazi kayıtsız olması durumunda dahi, işçinin geçerli bir yazılı belge ile bordroda yazılı olandan daha fazla çalışmayı yazılı delille ispatlaması gerekir. Bordrolarda tahakkuk bulunmasına rağmen bordroların imzasız olması halinde ise, varsa ilgili dönem banka ve tüm ödeme kayıtları celp edilmeli ve ödendiği tespit edilen miktarlar yapılan hesaplamadan mahsup edilmelidir.
+Fazla çalışmanın yazılı delil ya da tanıkla ispatı imkan dahilindedir. İşyerinde çalışma düzenini bilmeyen ve bilmesi mümkün olmayan tanıkların anlatımlarına değer verilemez.
+Somut olayda, hükme esas alınan rapora göre hizmet tespiti dosyasında dinlenen tanık beyanları gözetilmek suretiyle, davacının haftanın 6 günü 11.00-24.00 saatleri arası 1,5 saat ara dinlenme ile haftalık 24 saat fazla çalıştığı kabul edilmiş ise de hizmet tespiti dosyasında dinlenen tanıklardan Altan A. ile Servet G. dışındaki tanıkların davacının çalışma düzenine dair hesaplamaya yarar bilgilerinin olmadığı, tanık Altan A.’nın ise görgüye dayalı bilgisinin saat 20.30’dan sonrasına ilişkin olduğunun anlaşılmasına göre davacının tanık Servet G.’nin beyanları ile ispatlanan çalışma düzeni değerlendirilerek, haftanın 6 günü 17.00-02.00 saatleri arası 1 saat ara dinlenme ile haftalık 3 saat fazla çalışma yaptığı kabulü gerekirken yanılgılı değerlendirme ile yazılı şekilde fazla çalışma alacağı kabulü hatalıdır.
+SONUÇ: Temyiz olunan hükmün yukarıda açıklanan sebeplerden BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 13/10/2020 tarihinde oybirliği ile karar verildi.
