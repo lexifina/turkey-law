@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2018/13897 E. , 2020/6088 K.
+
+"İçtihat Metni"DAVA TÜRÜ : Tapu İptali Ve Tescil
+MAHKEMESİ : Antalya 6. Aile Mahkemesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Antalya 6. Aile Mahkemesi hükmüne karşı, davalı vekili tarafından istinaf yoluna başvurulması sonunda Antalya Bölge Adliye Mahkemesi 2. Hukuk Dairesince istinaf başvurusunun kabulü ile ilk dedece mahkemesinin kaldırılmasına karar verilmiş, bu kez Bölge Adliye Mahkemesi kararının Yargıtayca incelenmesi duruşmalı olarak davacı vekili tarafından istenilmiştir. Dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 13.10.2020 günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü temyiz eden gelmedi. Karşı taraftan Davalı vekili Av. ... geldi. Duruşmaya başlanarak temyiz isteğinin süresi içinde olduğu anlaşıldıktan ve hazır bulunanın sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek dosya incelendi, gereği düşünüldü.
+K A R A R
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, yapılan yargılama ve uyuşmazlık bakımından uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere, hukuki ilişkinin nitelendirmesine göre temyiz itirazları yerinde görülmediğinden, temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, Yargıtay duruşmasının yapıldığı tarihte yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümleri uyarınca 2.540,00 TL avukatlık ücretinin davacıdan alınarak Yargıtay duruşmasında avukat marifetiyle temsil olunan davalıya verilmesine,
+35,90 TL peşin harcın onama harcına mahsubu ile kalan 18,50 TL'nin temyiz eden davacıdan alınmasına, 13.10.2020 tarihinde oy birliğiyle karar verildi
