@@ -1,0 +1,21 @@
+4. Ceza Dairesi 2016/14927 E. , 2020/11470 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, yaralama
+HÜKÜMLER : Beraat, mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir. Ancak;
+1-Katılan sanık ... hakkında kurulan hükümler;
+a-Katılan sanık ...'nun aşamalarda, olay günü kahvehanede çay içtiğini, çay içtiği sırada orada bulunan sanık ...'nın yere tükürdüğünü, uyarmasına rağmen sanık ...'nın yere tükürmeye devam ettiğini, midesinin bulandığını bu nedenle tartışmanın başladığını savunması ve bu beyanın tanıklar..., ... tarafından doğrulanması karşısında, olayın çıkış nedeni ve gelişmesi değerlendirilerek sonucuna göre sanık ... hakkında TCK’nın 29. maddesinde düzenlenen haksız tahrik hükümlerinin uygulanıp uygulanmayacağının tartışılmaması,
+b-Anayasa Mahkemesi’nin karar tarihinden sonra 24/11/2015 günlü Resmi Gazete’de yayımlanan 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı, TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin kararın uygulanması zorunluluğu,
+2-Sanık ... hakkında yaralama suçundan kurulan hüküm yönünden;
+Sanık ...'nın uyarılara rağmen devamlı yere tükürmesi nedeniyle çıkan tartışmada, sanık ... ile katılan sanık ... 'nun karşılıklı olarak birbirlerine hakaret ettikleri, katılan sanık ... 'nun sanık ...'nın tahriki altında eline bıçak aldığı, kavga esnasında bıçağı sadece gösterdiği, sanık ...'nın yaralanmasının da bıçakla olmayarak "sağ dizde çizik, sol göğüste hassasiyet" olarak basit şekilde gerçekleştiği, sanık ...'nın da sert bir cisimle katılan sanık ... 'nun kafasına vurmak suretiyle 4-5 cm cilt altı kesisi oluşacak şekilde yaraladığının anlaşılması karşısında, sanık ... hakkında meşru savunma şartları bulunmadığı gözetilerek haksız tahrik altında yaralama suçundan mahkumiyeti yerine beraatine karar verilmesi,
+3)Sanık ... hakkında bozmaya uyulması ve sanığa yükletilen yaralama suçunun oluştuğunun kabulü halinde ise;
+17.10.2019 gün ve 7188 sayılı Kanun'un 24. maddesi ile 5271 sayılı CMK'nın 251. maddesinde Basit Yargılama Usulü düzenlenmiştir.
+Ancak bu düzenlemenin uygulanmasıyla ilgili olarak, 7188 sayılı Kanun'un 31. maddesiyle, 5271 sayılı CMK'ya eklenen geçici 5. maddenin (d) bendi ile; "01.01.2020 tarihi itibariyle kovuşturma evresine geçilmiş, hükme bağlanmış veya kesinleşmiş dosyalarda seri muhakeme usulü ile basit yargılama usulü uygulanmaz" hükmü getirilmiştir.
+Konuyu somut norm denetimi yoluyla inceleyen Anayasa Mahkemesi (25.06.2020,2020/16,2020/33; R.G. 19.08.2020, sayı: 31218), sözü geçen geçici 5/d maddesindeki hükmün, "kovuşturma evresine geçilmiş" ibaresinin aynı bentte yer alan, "basit yargılama usulü" yönünden Anayasa'nın 38. maddesine aykırı görerek iptaline karar vermiştir.
+Anayasa Mahkemesi kararında, hükme bağlanmış dosyalarla ilgili iptale karar verilmemiş ise de, 5271 sayılı Kanun'un 2/1-(f) maddesince hükme bağlanmış dosyalarla ilgili olarak kovuşturma evresinin kesinleşmeye kadar devam etmesi ve aynı Yasanın 251/3. maddesi gereği mahkumiyet hükmü verildiği takdirde sonuç cezadan dörtte bir indirim öngörülmesi, bu durumunda temyiz incelemesi devam eden dosyalar bakımından lehe düzenleme getirmesi karşısında,
+Anayasa Mahkemesinin iptal kararında; sanık lehine getirilen, yeni düzenlemenin, 7188 sayılı Kanun’un 31. maddesi gereğince, 5271 sayılı sayılı CMK’ya eklenen geçici 5. maddesiyle "kovuşturma evresine geçilmiş" dosyalar bakımından uygulanması gerektiğine işaret edildiğinden, temyiz incelemesi yapılan ve 5271 sayılı CMK'nın 251/1. maddesi kapsamına giren suçlar yönünden; Anayasa'nın 38. maddesi ile 5237 sayılı TCK'nın 7 ve 5271 sayılı CMK'nın 251 vd. maddeleri gereğince yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş, katılan sanık ... 'nun, temyiz itirazları bu nedenle yerinde görülmüş olduğundan, HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 13/10/2020 tarihinde oy birliğiyle karar verildi.
