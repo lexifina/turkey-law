@@ -1,0 +1,15 @@
+4. Ceza Dairesi 2016/14235 E. , 2020/11589 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, hakaret, tehdit
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi, kararın niteliği ile suç tarihine göre ve sanığın yokluğunda verilen hükümlerin, tebliğ tarihinde cezaevinde hükümlü bulunan sanık ...'a bizzat tebliğ edilmesi gerekirken, Tebligat Kanununun 21. maddesine göre adresine tebligat yapılmasının geçersiz olması karşısında; sanığın öğrenme üzerine yapılan temyizinin süresinde olduğu kabul edilerek dosya görüşüldü;
+1)Hakaret ve üç kez silahla kasten yaralamaya teşebbüs eylemlerine ilişkin kararlarda öngörülen cezaların nitelik ve niceliğine göre, karar tarihi itibariyle hükümlerin temyiz edilemez olduğu anlaşıldığından, 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK’nın 317. maddeleri uyarınca sanık ...'ın, TEMYİZ İSTEĞİNİN REDDİNE,
+2)Tehdit suçundan kurulan hükme yönelik temyize gelince;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre, tehdit suçunun silahla kasten yaralamaya teşebbüs suçuyla birlikte işlenmesi nedeniyle sanık hakkında uzlaştırma hükümlerinin uygulanamayacağı belirlenerek yapılan incelemede;
+a)Yargıtay Ceza Genel Kurulu'nun 03/04/2018 tarih, 2014/851 Esas ve 2018/144 Karar sayılı kararı uyarınca, "Aynı yargı çevresindeki ceza infaz kurumunda başka bir suçtan hükümlü olarak bulunan ve Yargıtay Ceza Genel Kurulu'nun 15/11/2018 tarih, 2018/339 Esas ve 2018/536 Karar sayılı kararı uyarınca farklı yargı çevresindeki ceza infaz kurumunda başka bir suçtan hükümlü olarak bulunan, asıl mahkemesince yapılan sorgusu sırasında duruşmadan bağışık tutulma isteğinde bulunmayan sanığın Cumhuriyet savcısının esas hakkındaki görüşünü bildirdiği ve hükmün açıklandığı son oturumda hazır bulundurulmayıp yokluğunda yargılama yapılarak mâhkumiyetine karar verilmesi savunma hakkının sınırlandırılması niteliğinde olduğu” şeklindeki kararları uyarınca başka suçtan Bolu T Tipi Kapalı Cezaevi'nde hükümlü olan ve duruşmalardan vareste tutulmaya dair bir talebi de bulunmayan sanığın kısa kararın okunduğu oturuma getirtilmeyerek savunma hakkının kısıtlanması suretiyle 5271 sayılı CMK'nun 196. maddesine aykırı davranılması,
+b)Kabule göre de;
+CMK'nın 231/8. maddesinde değişiklik getiren ve hükmün açıklanmasının geri bırakılmasına bir kez karar verileceğine ilişkin düzenlemenin 28/06/2014'de yürürlüğe girmesi, sanığın adli sicil kaydında hükmün açıklanmasının geri bırakılmasına dair kararların yer alması ve suç tarihi itibariyle engel oluşturmaması karşısında; sanığın duruşmadaki tutum ve davranışlarıyla kişiliği değerlendirilerek bir karar verilmesi gerektiği gözetilmeden yasal olmayan gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığı kararı verilmesi,
+Bozmayı gerektirdiğinden, sanık ...'ın temyiz nedenleri yerinde görülmekle HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayıp sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 13/10/2020 tarihinde oy birliğiyle karar verildi.
