@@ -1,0 +1,56 @@
+T.C.
+İSTANBUL
+18. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2020/338 Esas
+KARAR NO : 2020/468
+
+DAVA : İstirdat (Ticari Satıma Konu Malın İadesi)
+DAVA TARİHİ : 09/07/2020
+KARAR TARİHİ : 13/10/2020
+
+Taraflar arasında görülen davanın mahkememizde yapılan açık yargılaması sonunda:
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; davalı kiracı ile müvekkili şirket arasında 6361 sayılı Finansal Kiralama Kanunu çerçevesinde, 06/02/2017 tarihli ... tescil numaralı... nolu Finansal Kiralama Sözleşmesi akdedildiğini, iş bu sözleşme Beyoğlu... Noterliğinin 25/03/2019 tarih ... yevmiye sayılı ihtarnamesi ile keşide edildiği ve borçların 60 gün içinde ödenmesi aksi takdirde sözleşmenin fesh edileceğinin ihtar edildiğini, ihtarnamenin usulüne uygun şekilde tebliğ edildiğini, verilen kanuni süre içinde ihtarnamede belirtilen borcun ödenmediğini ve kiralama konusu malın da kendilerine teslim edilmediği, Finansal Kiralama Sözleşmesine konu mülkiyeti müvekkili şirkete ait malların aynen iadesine, karar verilmesini talep ve dava etmiştir.
+Davalının tarafa usulüne uygun şekilde tebligat yapılmış ancak, davaya cevap vermemiştir.
+Dava, Finansal Kiralama Sözleşmesine konu emtianın, edimini yerine getirmeyen davalıdan istirdadı istemine ilişkindir.
+Deliller: Finansal kiralama sözleşmesi, ihtarnameler, fatura, teslim tesellüm belgesi.
+12/12/2012 tarihinde 6361 Sayılı Finansal Kiralama, Faktoring ve Finansman Şirketleri Kanunu yürürlüğe girmiştir.
+Finansal Kiralama Konusu mallar, 6361 Sayılı Finansal Kiralama Kanunu'nun 23. maddesi gereğince kiralayan şirketin mülkiyetindedir. Kanunun 24.maddesi hükmü gereğince de kiracı sözleşme süresinde finansal kiralama konusu malların zilyedi olup, malları sözleşmede öngörülen şart ve hükümlere göre özenle kullanmak zorundadır.
+6361 Sayılı Kanunun , Sözleşmenin sona ermesi başlıklı 30. maddesinde; "sözleşmede aksi kararlaştırılmadıkça , sözleşme süresinin dolması , kiracının iflası , ölümü veya fiil ehliyetinin kaybetmesi hallerinde kendiliğinden sona erer . Kiracının tasfiye sürecine girmesi veya tasfiyeye girmeksizin finansal kiralama konusu malın tahsis edildiği işletmesinin tasfiye etmesi halinde kiracının talebi üzerine sözleşmede aksine hüküm yoksa sözleşme, süresinden önce feshedilebilir. Sözleşmenin taraflarından her biri sürenin bitiminden en az üç ay önce bildirmek kaydı ile , mevcut veya yeri şartlar ile sözleşmenin uzatılmasını talep edebilir. Sözleşmenin uzatılması tarafların anlaşmasına bağlıdır. "
+6361 Sayılı Kanunun , Sözleşmenin ihlali başlıklı 31 maddesinde ; " Kiralayan , Finansal Kiralama bedelini ödemede temerrüte düşen kiracıya verdiği 30 günlük süre içinde de bu bedelin ödenmemesi halinde , sözleşmeyi feshedebilir. Ancak, sözleşmede süre sonunda mülkiyetin kiracıya geçeceği kararlaştırılmış ise, bu süre 60 günden az olamaz. Bir yıl içinde sözleşmede yer alan kira bedellerinden üçünü veya üst üste ikisini zamanında ödememesi nedeniyle ihtara muhatap olan kiracılarla yapılan sözleşmeler kiralayan tarafından feshedilebilir. Taraflardan birinin sözleşmeye aykırı harekette bulunduğu hallerde , bu aykırılık nedeniyle diğer tarafın sözleşmeyi devam ettirmesinin beklenemeyeceği durumlarda sözleşme feshedilebilir. " denilmektedir.
+İstanbul ... Asliye Ticaret Mahkemesinin... D.iş sayılı dosyasından ihtiyati tedbir kararının verildiği görülmüştür.
+Taraflar arasında 6361 sayılı Finansal Kiralama Kanunu çerçevesinde, 06/02/2017 tarihli ... tescil numaralı ... nolu Finansal Kiralama Sözleşmesi, Finansal Kurumlar Birliğince tescili yapılan ve proforma faturada belirtilen malların davalı tarafa teslim edildiği anlaşılmıştır.
+Davacı şirket ile davalı arasında akdedilen 6361 sayılı Finansal Kiralama Kanunu çerçevesinde, 106/02/2017 tarihli ... tescil numaralı ... nolu Finansal Kiralama Sözleşmesine konu olan malların davalıya teslim edildiği, sözleşme kapsamında düzenlenen finansal kiralama ödeme planının kesinleştiği ve kira bedellerinin vadesinde ödenmemesi nedeniyle Finansal Kiralama Kanununun 23 ve 24.maddesi ve sözleşme şartı gereğince, yasal 60 günlük verilen süre içerisinde, kira bedellerinin ödenmesi, aksi halde sözleşmenin fesih edilmiş sayılacağına dair Beyoğlu ... Noterliğinin 25/03/2019 tarih ve ...yevmiye numaralı ihtarname gönderildiği, ihtarnamenin 28/03/2019 tarihinde davalıya tebliğ edildiği, davacı kiralayanın akti feshetme hakkının doğduğu kanaatine varılmış; MK'nun 6. ve HMK' nun 199 ve izleyen maddeleri hükümleri uyarınca yasal delilleri dosyaya ibraz olunmuş, dava sabit olmakla kabulüne dair aşağıdaki hüküm kurulmuştur.
+HÜKÜM :Gerekçesi Yukarıda Açıklandığı Üzere;
+1-Davacının Davasının KABULÜ İLE,
+02/02/2017 tarihli, ... sözleşme numaralı, ...tescil numaralı Finansal kiralama sözleşmesine konu
+1 ADET ALP PLATİN SERİSİ 07, 2017 MODEL, 2228 SERİ NOLU TRAKTÖR ÖN YÜKLEYİCİ
+
+1 ADET 60'LIK EZME MAKİNASI 2017 MODEL, 022 SERİ NOLU (60'LIK ARPA EZME MAKİNASI İKİ ADET 60CM, EZİCİ SİLİNDİR, 80x100x60 EBATINDA KONİK ÜST BURKENLİ 15 KW MOTOR)
+
+1 ADET 500 KG'LIK, 120x100x140 EBAT, 3 LOAD CELL li, 024 SERİ NOLU, 2017 MODEL ENDÜSTRİYEL HAM MADDE KANTARI
+
+1 ADET EZME ALTI BURKER (80x80x120 EBAT, 500 KG'LIK 022 SERİ NOLU 2017 MODEL)
+
+4 ADET TAŞIMA HELEZONU 160'LIK (10MT-6MT-7MT-2 MT), 23-24-25-26 SERİ NOLU
+
+4 ADET HAYVAN KAŞIMA KAŞAĞI (0,25 KW MOTORLU 40x75 PLASTİK FIRÇALI DOKUNMATİK 030,031,032,033 SERİ NUMARALI, 2017 MODEL)
+
+1 ADET ÇUVALLAMA (100x100x200 EBAT, 160'LIK HELEZONLU, TEK ...MANUEL 50 KG'LIK, 025 SERİ NOLU, 2017 MODEL) Malların davalıdan alınarak davacıya aynen iadesine,
+Aynen teslimde fiili imkansızlık olduğu takdirde İİK 24. Maddenin uygulanmasına,
+2-Alınması gerekli olan 2.049,30-TL karar ilam harcından, peşin alınan 512,33-TL nin mahsubu ile noksan kalan 1.536,97-TL bakiye ilam harcının davalıdan alınarak hazineye irat kaydına
+3- Davacı tarafından yapılan dava açılış gideri: 574,53-TL, davetiye gideri: 24,50-TL olmak üzere toplam: 599,03-TL. yargılama giderinin davalıdan alınarak davacıya verilmesine
+4- Davacı kendisini vekil ile temsil ettirdiğinden AAÜT uyarınca hesap ve takdir olunan 4.500,00-TL vekalet ücretinin davalıdan alınarak davacıya verilmesine
+5- Davacı tarafından yatırılan gider avansından bakiye kalan kısmın karar kesinleştiğinde davacıya iadesine,
+
+Dair davacı vekilinin yüzüne karşı ve davalının yokluğunda kararın tebliğden itibaren iki hafta içerisinde mahkememize yada mahkememize gönderilmek üzere başka yer Asliye Ticaret Mahkemesine verilecek dilekçe ile istinaf yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı.
+13/10/2020
+
+Katip ...
+¸e-imzalıdır
+
+Hakim ...
+¸e-imzalıdır
+
+¸e-imzalıdır ¸e-imzalıdır
