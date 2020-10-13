@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2019/7757 E. , 2020/8681 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kısmen kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş; davalı idare vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 13/10/2020 günü temyiz eden davalı idare vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davacılar vekilinin yokluğunda duruşmaya başlanarak davalı idare vekilinin sözlü açıklamaları dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş, karar taraf vekillerince temyiz edilmiştir.Arsa niteliğindeki ... ilçesi, ... Mahallesi 669 ada 5 parsel sayılı taşınmazın dava tarihindeki değerinin biçilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1-Dosyadaki bilgi ve belgelere göre park yapılmak suretiyle el atılan taşınmazın bakım ve onarım sorumluluğunun halihazırda dava dışı ihbar olunan ... Belediye Başkanlığına ait olması nedeniyle husumet yokluğundan davanın reddi yerine yazılı şekilde hüküm kurulması,
+2-Hüküm fıkrasında taşınmazın bulunduğu mahallenin yazılmaması,Doğru görülmemiştir.Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle HMK'nun 371. maddesi uyarınca BOZULMASINA, peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, temyiz eden davalı idare yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 2.540,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 13/10/2020 gününde oybirliğiyle karar verildi.
