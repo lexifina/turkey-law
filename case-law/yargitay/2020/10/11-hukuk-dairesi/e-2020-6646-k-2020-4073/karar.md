@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2020/6646 E. , 2020/4073 K.
+
+"İçtihat Metni"MAHKEMESİ :BÖLGE ADLİYE MAHKEMESİ
+
+Taraflar arasında görülen davada Kahramanmaraş 3. Asliye Hukuk Mahkemesi'nce verilen 10.03.2017 gün ve 2015/774 -2017/158 sayılı kararın taraflarca istinaf edilmesi, Gaziantep Bölge Adliye Mahkemesi 11. Hukuk Dairesi'nin 30.11.2017 tarih 2017/1448-1294 sayılı kararı ile davacının istinaf başvurusunun reddi ve davalı istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılarak davanın reddine ilişkin kararın davacı tarafca temyizi üzerine istinaf kararını onayan Daire'nin 07.07.2020 gün ve 2018/1653 - 2020/1339 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+6100 sayılı Hukuk Muhakemeleri Kanunu'nda, 1086 sayılı HUMK'dan farklı olarak kanun yolları arasında karar düzeltme müessesesine yer verilmemiş olup somut dava bakımından 6100 sayılı HMK'nın geçici 3/2. maddesi uyarınca 1086 sayılı Kanun'un 5236 sayılı Kanun ile değiştirilen 440. Maddesi hükmünün uygulanmasını gerektirir bir hal de söz konusu değildir. Bu itibarla, davacı vekilinin karar düzeltme dilekçesinin reddine karar vermek gerekmiştir.
+SONUÇ: Açıklanan nedenlerle, davacı vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyene iadesine, dosyanın İlk Derece Mahkemesine gönderilmesine, 13.10.2020 tarihinde oybirliğiyle karar verildi.
