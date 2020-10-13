@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2020/2435 E. , 2020/14527 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 5411 sayılı Bankacılık Kanununa muhalefet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Adli para cezasının tayini yönünden; 5411 sayılı Yasanın 160/2. maddesinde yer alan "hükmolunacak adli para cezası miktarının bankanın uğradığı zararın üç katından az olamayacağına" ilişkin düzenleme uyarınca, üç katı uygulamasında nitelikli zimmet kapsamında değerlendirilen eylemler nedeniyle oluşan ve tazmin edilmeyen zarar miktarının dikkate alınacağı, zararın bulunmaması halinde ise sadece gün adli para cezası tayin edilerek anılan maddedeki üç kat uygulamasının yapılamayacağı cihetle sanığın 120.615,00 TL olan banka zararının tamamını ödemesi karşısında; TCK’nun 3. maddesinde yer alan “Suç işleyen kişi hakkında işlenen fiilin ağırlığıyla orantılı ceza ve güvenlik tedbirine hükmolunur.” düzenlemesi karşısında, suç konusunun önem ve değerine göre, cezaların şahsiliği ve uygulamada birliğin sağlanması bakımından, benzer olaylarla mukayese edildiğinde, zimmet tutarı daha çok olan olaylarla daha az olan olaylar arasında hakkaniyete uygun, adil bir ceza tayin edebilmek bakımından, sanık hakkında eylem ile ceza arasında orantısızlık yaratacak şekilde ve hakkaniyet ölçüleri ile bağdaşmayacak biçimde adli para cezası yönünden alt sınırdan çok fazla uzaklaşılarak ceza tayini,
+Yasaya aykırı, sanık müdafiinin ve katılan BDDK vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 13.10.2020 tarihinde oy birliğiyle karar verildi.
