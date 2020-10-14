@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2019/5885 E. , 2020/6076 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk(İş) Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davacı Kurum ve davalı .... avukatları tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1) Davalılardan ... Elektrik Hizmetleri A.Ş. vekili tarafından, Yasal süresinde ibraz edilen temyiz dilekçesi harcının nisbi harç yerine maktu harç yatırılmak suretiyle eksik yatırıldığı anlaşılmıştır.
+“Hukuk Usulü Muhakemeleri Kanununun 434. maddesi (6100 sayılı Hukuk Muhakemeleri Kanunu 368. maddesi) ile ilgili 25.01.1985 gün ve 5/1 sayılı İçtihadı Birleştirme Kararı hükmü gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin eksik ödenmiş veya hiç ödenmemiş olduğunun sonradan anlaşılmış bulunması halinde, karar veren Hakim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir.
+Davada ise, yukarıda sözü edilen Yasa ve İçtihadı Birleştirme Kararı hükmüne aykırı olarak hükmü temyiz eden davalı vekili tarafından temyiz dilekçesinin verildiği sırada ve Yasal temyiz süresi içerisinde gerekli harç ve giderler ödenmemiş bulunduğundan, Hukuk Muhakemeleri Kanununun anılan maddesinde öngörülen prosedür işletildikten, şayet temyiz dilekçesinin reddi yönüne gidilirse ilgili vekile tebliği ile temyiz süresi geçtikten, temyizin süresinde yapıldığı sonucuna varıldığı takdirde doğrudan iade edilmek üzere,
+2) Davalılardan... Müessese Müdürlüğü vekili tarafından kararın temyizi için nispi harç yatırıldığı, dosya gönderme formuna 28.06.2019 tarihinde kararı temyiz ettiğinin yazıldığı ancak dosya kapsamında ve Uyap’ta temyiz dilekçesine rastlanılmadığı anlaşılmakla; gerekli incelemelerin yapılıp eksikler giderildikten sonra dosyaya eklenmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine 14/10/2020 gününde oybirliğiyle karar verildi.
