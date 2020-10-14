@@ -1,0 +1,13 @@
+10. Ceza Dairesi 2020/5565 E. , 2020/5519 K.
+
+"İçtihat Metni"Mahkeme : Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : 1- Mahkûmiyet; Silifke Ağır Ceza Mahkemesinin 26/02/2019 tarih, 2018/107 esas ve 2019/117 sayılı kararı
+2- İstinaf başvurusunun düzeltilerek esastan reddi; Adana Bölge Adliye Mahkemesi 5. Ceza Dairesinin 23/05/2019 tarih 2019/1244 esas ve 2019/1003 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hüküm sanıklar müdafileri tarafından temyiz edilmekle, temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Sanıklar müdafilerinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin istemlerinin, 08/03/2018 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7079 sayılı Kanunun 94. maddesi ile 5271 sayılı Kanunun 299/1-1. cümlesine getirilen değişiklik uyarınca; takdiren reddine karar verilerek duruşmasız inceleme yapılmıştır.
+1- Dosya kapsamına göre; suç tarihinde Silifke Sulh Ceza Hakimliğinin 2017/2918 değişik iş numaralı önleme arama kararı gereğince oluşturulan uygulama noktasında sanıkların birlikte içerisinde bulunduğu 34 TN 8044 plakalı araca dedektör köpeğin tepki vermesi üzerine nöbetçi Cumhuriyet savcısından yazılı arama emri alınarak yapılan arama sonucunda aracın paspas altlarına gizlenmiş şekilde hükme esas alınan uyuşturucuların ele geçirildiğinin ve dosya içerisinde, önleme arama kararı bulunmadığı gibi araca yönelik Cumhuriyet Savcılığından alınan arama emrinin bulunmadığının anlaşılması karşısında; 2559 sayılı PVSK'nın 9. maddesine göre olay yeri ve tarihini kapsayacak nitelikte "önleme araması kararı" veya CMK'nın 116, 117 ve 119. maddelerine uygun şekilde alınmış "adli arama kararı" ya da "yazılı arama emri" bulunup bulunmadığı araştırılarak varsa aslı veya onaylı bir örneğinin getirilmesinden sonra sonucuna göre sanıkların hukuki durumunun belirlenmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanıklar müdafilerinin temyiz itirazları bu nedenle yerinde olduğundan Adana Bölge Adliye Mahkemesi 5. Ceza Dairesinin 23/05/2019 tarih 2019/1244 esas ve 2019/1003 karar sayılı istinaf başvurusunun düzeltilerek esastan reddine ilişkin kararının 5271 sayılı CMK’nın 302/2. maddesi uyarınca BOZULMASINA, tutuklama koşullarında değişiklik olmaması ve tutuklu kalınan süre göz önüne alınarak sanıklar hakkındaki salıverilme talebinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik CMK'nın 304/2. fıkrası uyarınca dosyanın Silifke Ağır Ceza Mahkemesine, kararın bir örneğinin Adana Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmesine, 14/10/2020 tarihinde oy birliği ile karar verildi.
