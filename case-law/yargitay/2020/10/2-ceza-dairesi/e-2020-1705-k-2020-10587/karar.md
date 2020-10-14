@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2020/1705 E. , 2020/10587 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanık hakkında konut dokunulmazlığını bozma suçundan hüküm kurulurken, 5237 sayılı TCK'nın 116/4 maddesi gereğince doğrudan 1 yıl hapis cezası yerine, önce 116/1 maddesi uygulanarak 6 ay hapis cezası belirlendikten sonra 116/4. maddesinin uygulanması sonuca etkili olmadığından bozma nedeni yapılmamış, TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya kapsamına göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanık hakkında hırsızlık ve konut dokunulmazlığını bozma suçlarından kurulan hükümlerde tekerrüre esas alınan Elazığ 2. Asliye Ceza Mahkemesinin 2009/754 E., 2009/776 K. sayılı ilamında birden fazla suçtan verilmiş cezalar olduğu gözetilerek, bu cezalardan en ağırının tekerrüre esas alınması gerektiği gözetilmeden, ilamın tamamının tekerrüre esas alınması suretiyle yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları, bu itibarla yerinde görüldüğünden hükümlerin 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA; ancak bu aykırılıkların aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkralarından TCK'nın 58. maddesinin uygulanmasına ilişkin bölümün çıkarılmasına ve yerine “Elazığ 2. Asliye Ceza Mahkemesinin 2009/754 E., 2009/776 K. sayılı ilamındaki, 5237 sayılı TCK'nın 142/1-b maddesi uyarınca verilmiş 1 yıl 11 ay 10 gün hapis cezasının tekerrüre esas alınarak sanık hakkında mükerrirlere özgü infaz rejiminin ve infazdan sonra denetimli serbestlik tedbirinin uygulanmasına” karar verilmek suretiyle diğer yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 14/10/2020 tarihinde oybirliğiyle karar verildi.
