@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2020/1846 E. , 2020/5198 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma ve 2911 sayılı Yasaya muhalefet
+Hüküm : Sanıklar hakkında ayrı ayrı Beraat
+
+Trafik güvenliğini tehlikeye sokma ve 2911 sayılı yasaya muhalefet suçlarından sanıkların beraatlerine ilişkin hükümler, sanıklar müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıklar müdafii tarafından temyiz incelemesine konu edilen eylemlere ilişkin mahkeme kararındaki nitelendirmeye, 28.06.2014 tarihli ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 31. maddesi ile değişik Yargıtay Kanununun 14. maddesindeki; “Ceza dairelerinde: a) Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır. b) Çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir.” hükmüne göre tebliğname tarihi dikkate alındığında; 2911 sayılı yasaya muhalefet suçunun daha ağır olmasına göre, 6572 sayılı Kanunun 27. maddesi ile 2797 sayılı Yargıtay Kanununa eklenen geçici 14. madde uyarınca yeniden oluşturulan Yargıtay Birinci Başkanlık Kurulu tarafından 10.01.2020 tarihinde kabul edilen ve 13.07.2020 olan tebliğname tarihine nazaran uygulanması gereken 23.01.2020 gün ve 2020/1 sayılı iş bölümü kararı gereğince, temyize konu hükümlerin incelenmesi görevi Yargıtay 16. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye GÖNDERİLMESİNE; 14.10.2020 tarihinde oybirliğiyle karar verildi.
