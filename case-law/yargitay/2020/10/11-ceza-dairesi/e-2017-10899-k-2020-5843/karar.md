@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2017/10899 E. , 2020/5843 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Mahkumiyet
+
+Sanık ... hakkında verilen mahkûmiyet hükmüne yönelik sanık müdafinin temyiz taleplerinin incelenmesinde:
+5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 311. maddesi hükmüne göre, eski hale getirme istemiyle birlikte temyiz talebinde de bulunulması halinde inceleme merciinin Yargıtay'ın ilgili dairesi olduğundan, Mahkemenin hukuken geçersiz olan 04.03.2013 gün ve 2010/358 E. 2012/301 K. Sayılı eski hale getirme talebinin kabulune ilişkin ek kararın yok hükmünde olduğu, sanık müdafinin temyiz süresinin son gününde ve ertesi gününde raporlu olduğuna dair belge sunması ve raporun bitimindeki ilk mesai günü temyiz dilekçesi vermesi karşısında temyizin süresinde olduğunun kabulü ile yapılan incelemede;
+2005, 2006, 2007, 2008 ve 2009 takvim yıllarında sahte fatura düzenlemek suçlarından açılan kamu davasında, her bir takvim yılında işlenen sahte fatura düzenlemek suçlarının birbirinden ayrı ve bağımsız suçları oluşturduğu, her takvim yılı için ayrı ayrı hüküm kurulması, ayrıca aynı takvim yılına ait birden fazla fatura düzenlenmesi hâlinde zincirleme suç hükümlerinin uygulanması gerektiği gözetilmeden ve hangi takvim yılından hüküm kurulduğu da belirtilmeksizin, sanığın eylemi tek suç kabul edilerek ve zincirleme suç hükümleri de uygulanmayarak eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni sayılmamıştır.
+Yargılama sürecindeki işlemlerin hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen görüşler ile delillerin gerekçeli kararda gösterilip tartışılarak değerlendirildiği, vicdanî kanının deliller ve dosyadaki bilgilerle uyumlu olarak kesin verilere dayandırıldığı, fiillerin sanık tarafından gerçekleştirildiğinin saptandığı, fiillere uyan suç tipi ile yaptırımların doğru biçimde belirlenip uygulandığı, kurulan hükümlerde eleştiriler dışında bir aykırılık bulunmadığı anlaşılmış; sanık müdafinin temyiz nedenleri yerinde görülmemiş olduğundan, hükümlerin ONANMASINA, 14.10.2020 tarihinde oy birliğiyle karar verildi.
