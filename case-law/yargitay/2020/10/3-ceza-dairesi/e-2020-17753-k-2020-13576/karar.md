@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2020/17753 E. , 2020/13576 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık hakkında kurulan hükmün açıklanmasının geri bırakılmasına dair kesinleşen karar, denetim süresi içinde işlenen yeni suça ilişkin verilen mahkumiyet hükmünün kesinleşmesi üzerine ihbarda bulunulması ile açıklanmış ve yeniden hüküm kurulmuş ise de temyize, Yargıtay incelemesine tabi olacak ve kesinleşmesi halinde infaza verilecek hükmün, açıklanmasına karar verilecek yeni hüküm olduğu, bu nedenle kararın dayandığı tüm kanıtların, bu kanıtlara göre ulaşılan sonuçların, iddia, savunma, tanık anlatımları ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eyleminin ve yüklenen suçun unsurlarının nelerden ibaret olduğunun, hangi gerekçeyle hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması ve bu şekilde cezanın şahsileştirilmesi gerektiği dikkate alınmadan, yazılı şekilde önceki hükme atıf yapılarak hüküm kurulmak suretiyle Anayasa'nın 141. ve 5271 sayılı CMK'nin 34 ve 223, 230. maddelerine aykırı davranılması,
+2) UYAP ortamında yapılan incelemede kayıtlı olmadığı anlaşılan adli raporlar, ifade tutanakları, vb gibi soruşturma evrakının denetime imkan sağlayacak okunaklı birer örneğinin elektronik ortama aktarılmasında zorunluluk bulunması,
+Kabul ve uygulamaya göre;
+3) Mahkemece 5237 sayılı TCK'nin 29. maddesinde düzenlenen haksız tahrik hükümlerinin “tahrikin ilk kimden kaynaklandığı hususunun kati ve şüphe götürmeyecek deliller ile net bir şekilde belirlenememiş olması” gerekçesiyle uygulanması karşısında, Yargıtay Ceza Genel Kurulunun 22.10.2002 tarih ve 2002/4-238 Esas, 2002-367 sayılı Kararı uyarınca ve bu kararla uyumlu Ceza Dairelerinin yerleşmiş ve süreklilik gösteren kararlarında kabul edildiği üzere, sanık lehine haksız tahrik hükümlerinin, asgari oranda (¼) uygulanması gerektiği halde, aynı Kanun'un 3. maddesindeki orantılılık ilkesini ihlal edecek şekilde üst sınırdan (¾) oranında uygulanmak suretiyle sanık hakkında eksik ceza tayini,
+4) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, CMUK'un 326/son maddesi gereğince sonuç ceza miktarı açısından sanığın kazanılmış hakkının dikkate alınmasına, 14/10/2020 gününde oy birliğiyle karar verildi.
