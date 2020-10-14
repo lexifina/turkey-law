@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2019/9821 E. , 2020/8863 K.
+
+"İçtihat Metni"MAHKEMESİ: ... Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın davalı ... yönünden pasif husumet yokluğundan reddine, davalı ... Belediye Başkanlığı yönünden kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalı ... Belediye Başkanlığı vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 14. Hukuk Dairesinin istinaf isteminin usulden reddine dair kararı ile birlikte ... 2.Asliye Hukuk Mahkemesinin 2018/82 E. - 2019/238 K. sayılı kararının Yargıtay'ca incelenmesi davalı ... Belediye Başkanlığı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince kamulaştırmasız el atma nedeniyle tazminat davasının kabulüne ilişkin olarak verilen karara karşı, davalı ... Belediye Başkanlığı vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 14. Hukuk Dairesince kesinlik sınırı altında kalması nedeniyle 6100 sayılı HMK'nun 352.maddesi gereğince usulen reddine karar verilmiş olup; hüküm, davalı ... Belediye Başkanlığı vekilince süresi içerisinde temyiz edilmiştir.
+Karar tarihinde yürürlükte bulunan 6100 sayılı HMK'nun 341/2 maddesi gereğince, miktarı veya her paydaş için değeri 4.400,00-TL'yi geçmeyen davalara ilişkin olarak ilk derece mahkemesi kararları kesin olup, bu kararlar aleyhine istinaf yoluna başvurulamaz.
+Bu nedenle davalı ... Belediye Başkanlığı vekilinin istinaf talebinin reddine karar verilmesinde bir isabetsizlik görülmemiştir.Davalı ... Belediye Başkanlığı vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, aşağıda yazılı kalan harcın alınmasına peşin alınan temyize başvurma harcının Hazineye irad kaydedilmesine, 14/10/2020 gününde oybirliğiyle karar verildi.
