@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2019/1071 E. , 2020/4125 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı Malatya 3. Asliye Hukuk Mahkemesince (Fikri ve Sınai Haklar Hukuk Mahkemesi Sıfatıyla) verilen 17.05.2018 gün ve 2015/1418-2018/370 sayılı hükmün Yargıtayca duruşmalı olarak incelenmesinin davalı SRC Makine İmalat San. Tic. Ltd. Şti. vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+6100 sayılı HMK'nın 341. maddesinde istinaf yoluna başvurulabilen kararlar, 361 ve 362. maddelerinde de temyiz edilebilen ve temyiz edilmeyen kararlar belirlenmiştir.
+Bölge Adliye Mahkemesinin geri çevirme kararı üzerine temyiz incelemesi için Dairemize gönderilen dosyada, davanın ilk açıldığı İstanbul 3. Fikri ve Sınai Haklar Hukuk Mahkemesince 06.07.2015 tarihinde yetkisizlik kararı verildiği ve bu kararın temyiz edilmeksizin kesinleştiği, dosyanın esasına ilişkin karar vermek üzere Malatya 3. Asliye Hukuk Mahkemesine gönderildiği, anılan mahkeme tarafından da 31.05.2018 tarihinde esas hakkında karar verildiği anlaşılmıştır.
+Yetkili mahkemenin esas hakkında karar verdiği tarihte dava, 6100 sayılı HMK'nın 341. maddesinde düzenlenen istinaf kanun yoluna tabi olup, İstanbul 3. Fikri ve Sınai Haklar Hukuk Mahkemesinin verdiği yetkisizlik kararı temyiz edilmeksizin kesinleşmiş bulunduğundan, yetkili Malatya 3. Asliye Hukuk Mahkemesinin esas hakkında verdiği kararın kanun yolu incelemesi açısından herhangi bir etkiye sahip değildir. HMK'nın geçici 3. maddesinin 2. fıkrasında sözü edilen kararlar esasa ilişkin verilen kararlar ile temyiz yoluna başvurulup Yargıtay incelemesinden geçen kararlar ile ilgili olduğundan temyiz yoluna başvurulmadan kesinleşen kararların, esasa ilişkin kararlar açısından sadece temyiz yoluna gidilebileceği sonucuna götürmez.
+O halde; eldeki esasa ilişkin mahkeme kararı verildiği tarihte istinaf kanun yoluna tabi olduğundan dosyanın kanun yolu değerlendirmesi yapmak üzere yerel mahkemesine iadesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle kanun yolu değerlendirmesi yapılmak üzere dosyanın mahalli mahkemeye İADESİNE, 14.10.2020 tarihinde oybirliğiyle karar verildi.
