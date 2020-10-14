@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2020/18611 E. , 2020/10644 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanık hakkında tekerrüre esas alınan Gaziantep 14. Asliye Ceza Mahkemesinin 19/10/2010 gün ve 2009/1673 Esas, 2010/1213 Karar sayılı mahkumiyetine konu suçun 5237 sayılı TCK'nın 157/1. maddesinde yazılı ''dolandırıcılık'' suçuna ait olduğu ve CMK'nın 253. maddesinde 6763 sayılı Kanun ile yapılan değişiklik sonrası uzlaşma kapsamına alındığının, yapılacak uyarlama yargılaması sonucunda uzlaşmanın sağlanması halinde bu suçun tekerrüre esas alınamayacağı, ancak sanığa ait adli sicil kaydındaki aynı Kanun’un 86/2. maddesi uyarınca verilmiş erteli 3 ay 10 gün hapis cezasını içeren Gaziantep 7. Sulh Ceza Mahkemesinin 17/02/2011 gün ve 2010/185 Esas, 2011/188 Karar sayılı ilamın tekerrüre esas olduğu ve bu mahkumiyet hükmünün tekerrüre esas alınmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK’nun 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından 5237 sayılı TCK'nın 58. maddesinin uygulanmasına ilişkin bölümün çıkarılmasına ve yerine '' Gaziantep 7. Sulh Ceza Mahkemesinin 17/02/2011 gün ve 2010/185 Esas, 2011/188 Karar sayılı ilamın tekerrüre esas alınarak sanık hakkında mükerrirlere özgü infaz rejiminin ve buna bağlı olarak denetimli serbestlik tedbirinin uygulanmasına karar verilmek suretiyle, diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 14/10/2020 gününde oybirliğiyle karar verildi.
