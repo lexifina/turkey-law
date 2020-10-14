@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2019/3027 E. , 2020/5620 K.
+
+"İçtihat Metni"
+Asıl ve birleşen davada davacı ... ile asıl ve birleşen davada davalılar ..., ..., ..., asıl davada davalı ..., birleşen davada davalılar ..., ... aralarındaki dava hakkında İzmir 3. Asliye Ticaret Mahkemesinden verilen 10.03.2015 gün ve 2014/413–2015/120 sayılı hükmün Dairenin 10.10.2018 gün ve 2015/9534-2018/8891 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde asıl ve birleşen davada davacı vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere özellikle HMK'nın 376. maddesi ve tasarrufun iptali davasının kesinleşmiş olmasına göre 6100 sayılı HMK.nın geçici 3. maddesinin 2. fıkrası delaletiyle 1086 sayılı HUMK.nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00 TL para cezasının asıl ve birleşen davada davacıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 20,80 TL kalan red harcının karar düzeltme isteyen asıl ve birleşen davada davacıdan alınmasına 14/10/2020 tarihinde oybirliğiyle karar verildi.
