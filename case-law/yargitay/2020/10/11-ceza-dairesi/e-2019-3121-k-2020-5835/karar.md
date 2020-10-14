@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2019/3121 E. , 2020/5835 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Katılanın park halindeki aracınından çalınan suça konu Türkiye İş Bankası... Şubesi'ne ait 15/10/2012 keşide tarihli, 25.000,00 TL bedelli ... nolu çekin, sanık tarafından ikinci sıraya ciro yapılarak hakkında beraat hükmü kesinleşen sanık ...e verildiğinin iddia edildiği olayda; sanığın, suça konu çeki tarla alım-satımı konusunda anlaştıkları ...’tan aldığını savunması, önceki bozma ilamında beyanına başvurulması belirtilen ...’ın vefat etmesi nedeniyle ifadesinin alınamaması, dava konusu çekle birlikte verilen diğer çekler nedeniyle sanık ve ... hakkında kamu davalarının bulunduğunun anlaşılması karşısında; gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından, ... 2. Asliye Ceza Mahkemesi’nin 2015/213 esas, 2016/251 karar sayılı dosyası ile... Ağır Ceza Mahkemesi’nin 2016/180 esas, 2016/146 karar sayılı dosyası getirtilip incelenerek bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi, vefat eden ...’ın suça konu çeki düzenleme tarihine en yakın tarihlerde atılmış bol miktarda samimi imza ve yazı örneklerinin içerir belgelerin çeşitli kurum ve kuruluşlardan araştırılarak temini ile...cirosu ile çekin ön yüzündeki yazı ve imzaların bu kişiye ait olup olmadığı hususunda bilirkişi incelemesi yaptırılmasından sonra sonucuna göre sanığın hukuki durumunun takdir ve tayini yerine eksik araştırma ile beraatine hükmedilmesi,
+
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 14.10.2020 tarihinde oy birliğiyle karar verildi.
