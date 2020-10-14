@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2018/12487 E. , 2020/8880 K.
+
+"İçtihat Metni"MAHKEMESİ: ... Bölge Adliye Mahkemesi 6.Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 6. Hukuk Dairesince istinaf isteminin kabulü ile HMK’nun 353/1-b-2 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacı idare ve davalı ... ... vekillerince verilen dilekçelerle istenilmiş; davalı ... ... vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 13/10/2020 günü kayyım vekili ile temyiz eden davalı ... ... vekilinin yüzlerine karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediklerinden diğer tarafların yokluklarında duruşmaya başlanarak, sözlü açıklamalar da dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Duruşma sırasında haricen davalı ... ...’ın vefat ettiği belirtildiğinden, veraset ilamı alınarak mirasçılarına mahkemenin gerekçeli kararının tebliğ edilerek temyiz süresi de beklendikten sonra,Birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 14/10/2020 gününde oybirliğiyle karar verildi.
