@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2019/5026 E. , 2020/6208 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Ecrimisil
+
+K A R A R
+Davalılardan ... vekili ile ... davacı vekilinin temyiz dilekçesine karşı verdikleri ayrı ayrı temyize cevap dilekçesi ile kararın lehlerine bozulmasını talep etmiş olmakla, anılan dilekçelerin katılma yolu ile temyiz dilekçesi mahiyetinde olduğu anlaşılmaktadır. Ancak temyiz talebini içeren bu dilekçelerin temyiz defterine kayıt tarihi ile temyizle ilgili temyiz karar harcı ve temyiz başvuru harcının alınıp alınmadığı net olarak anlaşılamamaktadır.
+1. Açıklanan nedenle, davalı ... ile diğer bir kısım davalılar vekili Av. ...'ın temyiz dilekçelerinin temyiz defterine kayıt tarihinin tespit edilerek bildirilmesi,
+2. Davalı ... ile bir kısım davalılar vekili Av. ...'ın temyizine ilişkin harçların yatırılıp yatırılmadığının araştırılması, yatırılmış ise buna ait tahsilat, saymanlık ya da para makbuzunun bulunarak dosya arasına konulması, yatırılmadığının belirlenmesi halinde HUMK'un mad. 434/3. fıkrası ile 25.01.1985 tarihli ve 5/1 sayılı Yargıtay İçtihadı Birleştirme Kararı da gözetilerek; "Temyiz karar harcını" ve "Temyiz başvuru harcını" diğer temyiz giderleriyle birlikte yatırması için davalı ... ile bir kısım davalılar vekili Av. ... adına ayrı ayrı muhtıra çıkarılması, verilecek 7 günlük kesin süre içerisinde "Temyiz karar harcını", "Temyiz başvuru harcını" ve diğer temyiz giderlerini tamamlaması, aksi halde temyiz isteğinden vazgeçmiş sayılacakları hususunun muhtırada belirtilmesi, verilen kesin süre içinde istenen harç ve giderlerin tamamlanmadığı taktirde Mahkemece başvurunun yapılmamış sayılmasına karar verileceği konusunda aynı biçimde muhtırada uyarı yapılması, tebliğ tarihinden itibaren 7 günlük kesin sürenin dolmasının beklenilmesi, temyiz harcının tamamlanmaması halinde, Mahkemece temyiz başvurusunun yapılmamış sayılmasına karar verilerek anılan kararın ilgililerine tebliği ile temyiz süresinin beklenilmesi,
+Daha sonra temyiz incelemesi yapılmak üzere dosyanın Dairemize gönderilmesi için Yerel Mahkemeye GERİ ÇEVRİLMESİNE, 14.10.2020 tarihinde oy birliğiyle karar verildi.
