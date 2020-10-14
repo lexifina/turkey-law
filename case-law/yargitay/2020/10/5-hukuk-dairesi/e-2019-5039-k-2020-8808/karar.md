@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2019/5039 E. , 2020/8808 K.
+
+"İçtihat Metni"MAHKEMESİ: ...Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davacılar ile davalı idare ... vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 5. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte ... 23. Asliye Hukuk Mahkemesinin 2013/553 E. - 2017/253 K. sayılı kararının Yargıtay'ca incelenmesi davacılar ile davalı idare ... vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R -
+1-Değerlendirme tarihi olan 2012 ve 2013 yılında, dava konusu taşınmaz ile hükme esas alınan bilirkişi raporunda emsal kabul edilen taşınmazların, Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından resen belirlenen emlak vergisine esas olan m² değerlerinin, ilgili Belediye Başkanlığı Emlak Vergi Dairesinden istenildikten,
+2-Dava konusu taşınmazın değerlendirme tarihi olan 2012 ve 2013, hükme esas alınan bilirkişi raporunda somut emsal kabul edilen taşınmazın bilirkişilerce değerlendirmeye esas alınan satış tarihi (30.11.2000)itibariyle fiili imar uygulaması sonucu oluşan imar parseli mi, yoksa imar planına dahil olmakla birlikte olduğu gibi bırakılan kadastro parseli mi olduğunun ilgili Belediye İmar Müdürlüğü ile Tapu Müdürlüğünden ayrı ayrı sorulduktan,
+3-Dava konusu taşınmaz ile emsallerin şehir halihazır haritasında konumları, birbirlerine olan uzaklıkları ve kaymakamlık, belediye binası, adliye, ticari nitelikte olan yerlere olan mesafeleri fen bilirkişisi tarafından işaretlettirildikten,Sonra, alınacak cevaplarla birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 14/10/2020 gününde oybirliğiyle karar verildi.
