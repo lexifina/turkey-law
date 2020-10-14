@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2020/1452 E. , 2020/8784 K.
+
+"İçtihat Metni" MAHKEMESİ: ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 5. Hukuk Dairesince kısmen kabulü ile ilk derece mahkemesinin kararı kaldırılmak suretiyle yeniden hüküm kurulmasına dair verilen yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+-K A R A R-
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare vekili tarafından yapılan istinaf başvurusunun ipoteğin bedele yansıtılması yönünden ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince kabulü ile düzeltilerek yeniden karar verilmiş olup; hüküm, davalı tarafından temyiz edilmiştir.
+İlk derece mahkemesi kararını istinaf etmeyen tarafın, aleyhine durum oluşmadıkça kararı temyiz hakkı bulunmadığından, davalının TEMYİZ DİLEKÇESİNİN REDDİNE, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 14/10/2020 gününde oybirliğiyle karar verildi.
