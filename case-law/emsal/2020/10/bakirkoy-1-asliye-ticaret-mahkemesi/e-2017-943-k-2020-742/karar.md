@@ -1,0 +1,39 @@
+T.C. BAKIRKÖY 1. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2017/943
+KARAR NO : 2020/742
+
+DAVA : İtirazın İptali (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ : 13/10/2017
+KARAR TARİHİ : 14/10/2020
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 21/10/2020
+
+Mahkememizde görülmekte olan İtirazın İptali (Ticari Satımdan Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; müvekkilinin matbaacılık işi ile iştigal ettiğini, davalıya 8 adet faturadan kaynaklı olarak 6.352,83 TL tutarında matbaa işi yapıp teslim ettiğini, fatura muhteviyatlarının teslim edildiğine ilişkin ambar tesellüm fişlerini ibraz ettiklerini, davalının bu faturalara mahsuben 217,51 TL ödeme yaptığını, kalan 6.135,32 TL'yi ödemediğini, alacağın tahsili için davalı aleyhine icra takibi başlatıldığını, davalının itiraz ettiğini, takibin durduğunu ileri sürerek, davanın kabulüne, davalının itirazının iptaline, takibin devamına, davalı aleyhine %20'den aşağı olmamak üzere icra inkar tazminatına hükmedilmesine, yargılama giderleri ve vekalet ücretinin davalı yana yükletilmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili cevap dilekçesinde özetle; müvekkilinin davacıya herhangi bir borcunun olmadığını, ticari defter incelemeleri ile müvekkilinin borcunun olmadığının ortaya çıkacağını, davacının müvekkiline faturalara konu malları teslim ettiğini ispatlaması gerektiğini, müvekkilinin temel savunmasının malın teslim alınmadığı olduğunu, faturaların her iki tarafın ticari defterlerinde yer almasının tek başına malın teslim edildiğini ispat etmediğini ileri sürerek, davanın reddine, davacı aleyhine %20'den aşağı olmamak üzere kötü niyet tazminatına hükmedilmesine, yargılama giderleri ve vekalet ücretinin davacı yana yükletilmesine karar verilmesini talep etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava, cari hesap sözleşmesinden kaynaklanan fatura alacağının tahsili için girişilen icra takibine vaki itirazın İİK'nun 67.maddesi gereğince iptali ile takibin devamına ve icra inkar tazminatı istemine ilişkindir.
+Usulüne uygun duruşma açılmış, ön inceleme aşamasında uyuşmazlık konuları re'sen belirlenerek taraflarca gösterilen deliller toplanmış ve konunun incelenmesinde uzmanlık gerektiren yönler olduğundan bilirkişi incelemesi yaptırılmak suretiyle dava sonuçlandırılmıştır. takibe konu icra dosyası, faturalar ve ticari defter kayıtları dosyamız içerisine alınmıştır.
+Bakırköy ... İcra Müdürlüğünün .... esas sayılı takip dosyası incelendiğinde; davacı şirketin davalı aleyhine 6.135,32 TL alacak ile asıl alacak takip tarihinden itibaren avans faizi ile birlikte tahsili için faturaya dayalı olarak ilamsız icra takibine geçildiği, borçluya ödeme emrinin tebliği üzerine borçlu vekilinin süresinde, borca itiraz ettiğini belirterek takibin durmasına sebebiyet verdiği, İcra Müdürlüğünce takibin durdurulmasına karar verildiği, bu kararın alacaklıya tebliğ edilmediği, davanın yasal bir yıllık süre içerisinde açıldığı anlaşılmıştır.
+Taraflar tacir olup delil olarak ticari defterlere dayanıldığından TTK'nun 83 ile 85 ve HMK'nun 222 maddeleri uyarınca tarafların ticari defter ve belgeleri üzerinde de talimat yoluyla bilirkişi incelemesi yaptırılmıştır.
+Mahkememizce tarafların ticari defter ve belgeleri üzerinde bilirkişi incelemesi yapılmasına karar verilmiş, davalının ticari defter ve belgeleri yönünden Sakarya Nöbetçi Asliye Ticaret Mahkemesine talimat yazılmıştır. Talimat yoluyla alınan bilirkişi raporunda özetle; davalının ticari defterlerinin usulüne uygun tutulduğu, dava konusu 8 adet faturanın kayıtlı olduğu, davalının davacıya 6.135.32 TL borcu olduğu belirtilmiştir.
+Davacının davalıya hizmet verip vermediği, takibe konu faturalardan dolayı alacağı olup olmadığına ve alacak miktarının belirlenmesi için davacı defterlerine HMK 222 maddesi uyarınca bilirkişi incelemesi yaptırılmış, bilirkişi ... tarafından düzenlenen bilirkişi raporunda; davacının 2017 yılı ticari defterlerinin usulüne uygun tutulduğu, takip takip tarihi itibariyle davacını defterlerine göre 6.135,32 TL alacağı davalının defterlerine göre 6.135,32 TL alacağı bulunmaktadır. Taraf defterlerinde ödemeler ve miktar örtüşmektedir.
+Ticari defter ve belgelerin sahibi lehine delil teşkil etmesi, tacirin tutmakla yükümlü olduğu ticari defterlerin kendisi lehine kanıt teşkil etmesi, her iki tarafın da defter tutma yükümlüsü olmasına, uyuşmazlığın her iki tarafından defterlerine kaydetmesi gereken ticari bir işle ilgili olmasına, tutulması gereken tüm defterlerin tutulmuş olmasına, defterlerin usulüne uygun tutulmasına ve onaya tabii defterlerin onaylatılmış olmasına, defterlerdeki kayıtların birbirini teyit etmesine, defterlere dayanarak ispat edilmek istenen iddianın da karşı taraf delillerince çürütülememiş olmasına, defterlerine dayanan tarafın yemin etmiş olmasına bağlıdır.
+Tüm dosya kapsamında davalının aksine bir delilinin bulunmadığı, neticeten davacının faturadan kaynaklı alacaktan dolayı takip tarihi itibariyle davalıdan olan asıl alacağının 6.135,32 -TL olduğu anlaşılmakla, davanın kabulü ile takibin 16.135,32 TL açısından iptaline, takibin 6.135.32 TL asıl alacağa takip tarihinden itibaren alacaklının talebi aşılmamak koşuluyla değişen oranlarda işleyecek avans faizi ile devamına, dava İİK'nun 67.maddesi uyarınca açılan itirazın iptali davası olup, icra takibi faturadan kaynaklanan alacağın tahsiline yönelik olduğu, bu durumda açılan itirazın iptali davasında hüküm altına alınan alacak belirlenebilir, bir başka deyişle likit olduğundan hükmedilen toplam alacağın %20'si oranında İİK'nun 67.maddesi uyarınca davacı yararına tazminata hükmedilmesi gerektiği sonucuna varılarak aşağıdaki gibi hüküm fıkrası oluşturulmuştur.
+HÜKÜM: Yukarıda açıklanan nedenlerle;
+1-Davanın KABULÜNE,
+2-Bakırköy .... İcra Dairesinin .... esas sayılı takip dosyasında davalının yapmış olduğu itirazın 6.135.32 TL asıl alacağı takip tarihinden itibaren alacaklının talebi aşılmamak koşuluyla değişik oranlarda avans faizi uygulanmak suretiyle takibin devamına,
+3-Asıl alacağın %20'si üzerinden hesap edilen 1.227.00 TL icra inkar tazminatının davalıdan alınarak davacıya VERİLMESİNE,
+3-Karar tarihinde yürürlükte bulunan Harçlar Tarifesi uyarınca alınması gerekli 419,10 TL karar ve ilam harcından peşin alınan 104,78 TL peşin harç, 30,68 icra dosyasından alınan peşin harcın mahsubu ile bakiye 283,64 TL harcın davalıdan alınarak hazineye İRAD KAYDINA,
+4-Davacının kendisini bir vekil ile temsil ettirdiği anlaşıldığından karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca tayin ve takdir olunan 3.400.00 TL ücreti vekaletin davalıdan tahsili ile davacıya VERİLMESİNE,
+5-Davacı tarafından ödenen 104, 78 TL peşin harç, 30,68 TL icra dosyasından alınan peşin harç, 31,40 TL başvurma harcı, 180.00 TL posta gideri, 1.300, 00 TL bilirkişi ücreti olmak üzere toplam 1.646.86 TL yargılama giderinin davalıdan alınarak davacıya VERİLMESİNE,
+6- Gider avansından artan olur ise karar kesinleştiğinde davacıya İADESİNE,
+5235 sayılı Kanunun geçici 2'nci maddesine göre ,Bölge Adliye Mahkemeleri'nin kurulmasına ve 20 Temmuz 2016 tarihinde göreve başlamalarına dair kararların 07/11/2015 tarih ve 29525 sayılı Resmî Gazete'de ilan edildiği anlaşılmakla;6100 sayılı Hukuk Muhakemeleri Kanununun 341 ilâ 360'ncı madde hükümleri uyarınca,mahkememize veya aynı sıfattaki başka bir mahkemeye verilecek dilekçe ile kararın tebliğinden itibaren iki hafta içerisinde veya istinaf dilekçesi kendisine tebliğ edilen taraf,başvuru hakkı bulunmasa veya başvuru süresini geçirmiş olsa bile, mahkememize veya aynı sıfattaki başka bir mahkemeye vereceği cevap dilekçesi ile iki hafta içerisinde İSTİNAF yolu açık olmak üzere davacı vekilinin yüzüne karşı,davalının yokluğunda verilen karar açıkça okunup,usulen anlatıldı. 14/10/2020
+
+Katip ...
+¸e-imza
+
+Hakim ...
+¸e-imza
