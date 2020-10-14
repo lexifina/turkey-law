@@ -1,0 +1,11 @@
+9. Ceza Dairesi 2020/3156 E. , 2020/1498 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Tefecilik yapma
+Hüküm : TCK'nın 241/1, 52, 52/4. madde ve fıkraları gereğince mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanığın tanık ... ... kazanç elde etmek amacıyla borç para vererek tefecilik suçunu işlediği iddia ve kabul edilen olunan somut olayda; aralarında yakın akrabalık bağı veya iş ilişkisi bulunmayan kişiler arasında günün ekonomik koşulları nazara alındığında yüksek sayılabilecek miktarda paranın karşılıksız verilmesinin hayatın olağan akışına uygun olmaması, bu bağlamda, sanığın tanık ...'den faiz almadığını savunması ile tanığın sanığın faiz karşılığı borç para verdiği yönündeki beyanları karşısında, maddi gerçeğin kuşkuya yer vermeyecek şekilde ortaya çıkarılması açısından, iddianamede adı geçen ...'ın tanık sıfatıyla beyanlarına başvurulması, sanığın tefecilik yapıp yapmadığı hususunda kolluk araştırması yaptırılması, sanığın vergi kaydının bulunup bulunmadığı tespit edilerek gerektiğinde hakkında vergi incelemesi yaptırılması, alacaklı sıfatının olduğu icra takip dosyalarının araştırılarak mevcut olması halinde borçlu gözüken kişilerin sanıktan faiz karşılığında ödünç para alıp almadıkları hususunda tanık olarak beyanlarına başvurulması sonrasında hasıl olacak sonuca göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik incelemeyle yazılı şekilde karar verilmesi,
+Kabule göre de;
+Anayasa Mahkemesinin 08.10.2015 tarihli ve Esas 2014/140, Karar 2015/85 sayılı Kararının 24.11.2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe girmiş olması nedeniyle TCK'nın 53/1. maddesiyle ilgili olarak yeniden değerlendirme yapılmasında zorunluluk bulunması,
+28/06/2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 81. maddesiyle değişik 5275 sayılı Yasanın 106/3. maddesi hükmüne aykırı olarak infaz yetkisini kısıtlayacak şekilde ödenmeyen adli para cezasının hapse çevrileceğiğinin ihtarına karar verilmesi, Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. ve 326/son maddeleri uyarınca hükmün BOZULMASINA 14/10/2020 tarihinde oy birliğiyle karar verildi.
