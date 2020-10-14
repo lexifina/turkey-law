@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2016/19328 E. , 2020/14549 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Sanık ... hakkında hükümlülük, müsadere, nakil aracının müsaderesine yer olmadığına sanık ... hakkında beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Katılan ... İdaresi vekilinin temyizinin araç müsaderesi ve sanık ... hakkında kurulan hükme yönelik olduğu kabul edilerek yapılan incelemede;
+1.Olay tutanağına göre sanık ...'in sevk ve idaresindeki diğer sanık ...'un yolcusu bulunduğu ... plaka sayılı otomobilde yapılan aramada meyve kasalarının altına gizlenmiş vaziyette 1350 karton kaçak sigara ele geçirildiği, sanık ...'un aşamalardaki savunmalarında; diğer sanıkla birlikte Şırnak iline gittiğini, yolda aracı tanımadığı bir şahsın durdurduğunu ve 400,00 TL karşılığında sigaraları ...'a bırakmalarını istediğini, suçlamaları kabul etmediğini belirttiği, sanık ...'in de aşamalarda aynı doğrultuda savunmada bulunduğu olayda; ele geçen sigara miktarı, sanığın sigaralardan haberdar olduğunun sabit olması karşısında , sanıkların fikir ve eylem birliği içerisinde atılı suçu birlikte işledikleri gözetilmeksizin sanık ...'un mahkumiyeti yerine savunmasına itibar edilerek yazılı şekilde beraatine karar verilmesi,
+2. Ele geçen kaçak eşyanın tür ve miktarı ile dava konusu nakil vasıtasının niteliği dikkate alındığında dava konusu eşyanın, hacim ve miktar itibari ile aracın ağırlıklı bölümünü oluşturduğu ayrıca dava konusu eşya ve nakil vasıtasının değerleri dikkate alındığında nakil vasıtasının müsaderesinin işlenen suça nazaran daha ağır sonuçlar doğurmayacağı ve bu nedenle TCK'nun 54/3. maddesi uyarınca hakkaniyete de aykırı bir yanın bulunmadığı dikkate alınarak dava konusu nakil vasıtasının müsaderesi yerine, yazılı şekilde iadesine karar verilmesi,
+Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün, 5320 sayılı Yasanın 8/1 maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 14.10.2020 tarihinde oy birliğiyle karar verildi.
