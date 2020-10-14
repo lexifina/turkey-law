@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2018/5541 E. , 2020/6204 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Elatmanın Önlenmesi Ve Ecrimisil
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup hükmün davacı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+KARAR
+Dava, ... tereke temsilcisi tarafından açılan mülkiyet hakkına dayalı el atmanın önlenmesi ile ecrimisil istemine ilişkindir.
+Davalı, kira sözleşmesine istinaden taşınmazı kullandığını ileri sürerek davanın reddini savunmuştur.
+Davanın kabulüne dair Mahkeme kararı Yargıtay 1. Hukuk Dairesince, taraflar arasında kira ilişkisi bulunup bulunmadığının tespiti açısından talimat dosyasına sunulan dekontların yazılı delil başlangıcı olup olamayacağının değerlendirilmesi ve sonucuna göre karar verilmesi gerekçesi ile bozulması üzerine, mahkemece bozma ilamına uyularak taraflar arasında kira ilişkisi bulunduğu, dolayısı ile haksız el atma olmadığı gerekçesi ile davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Davalı vekilinin 15.10.2012 tarihli cevap dilekçesinde davalının dava konusu taşınmazı sözlü kira sözleşmesine istinaden kullandığı beyanı karşısında, yargılama aşamasında ileri sürülmeyip temyiz aşamasında sunulan yazılı kira sözleşmesinin hükme esas alınması doğru değil ise de; davalı tarafından talimat dosyasına sunulan vergi dairesine yatırılan kira stopajı ile dava dosyasına sunulan banka aracılığı ile malik ... hesabına kira parası olarak havale edilen dekontlar ve kira ilişkisini doğrulayan davacı tanıklarının beyanlarına, dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve uyulan bozma ilâmında açıklandığı üzere işlem yapılıp sonucu dairesinde hüküm tesis edildiğine göre yerinde olmayan temyiz itirazlarının reddi ile Usul, Kanun ve bozma gereklerine uygun bulunan hükmün ONANMASINA, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 29,20 TL peşin harcın onama harcına mahsubu ile kalan 25,20 TL'nin temyiz edenden alınmasına 14.10.2020 gününde oy birliğiyle karar verildi.
