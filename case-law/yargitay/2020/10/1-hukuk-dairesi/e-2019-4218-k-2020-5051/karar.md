@@ -1,0 +1,11 @@
+1. Hukuk Dairesi 2019/4218 E. , 2020/5051 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+Taraflar arasında görülen davada:
+Davacılar, mirasbırakan babaları...’nun, 2700 ada 37 parsel sayılı taşınmazdaki 5 numaralı bağımsız bölümü dava dışı mirasçı...’nin yakın arkadaşı olan davalıya satış suretiyle temlik ettiğini, işlem sırasında mirasbırakan hakkında sağlık kurulu raporu alınmadığını, temlikin mirasçılardan mal kaçırma amaçlı ve muvazaalı olduğunu ileri sürerek miras payları oranında tapu iptali ve tescile karar verilmesini istemişler, aşamada ehliyetsizlik iddialarından vazgeçmişlerdir.
+Davalı, taşınmazı bedelini ödeyerek satın aldığını belirtip davanın reddini savunmuştur.
+Mahkemece, mirasbırakanın tüm mirasçılarının davada taraf olmadığı gerekçesiyle taraf teşkili yokluğundan davanın usulden reddine ilişkin olarak verilen karar Dairece, "… muris muvazaası hukuksal nedenine dayalı davaların dayanağını 01.04.1974 tarih, 1/2 sayılı İçtihadı Birleştirme Kararı oluşturmaktadır. Anılan kararda kabul edilen ilke ve varılan sonuç şudur: miras hukuku çiğnenen tüm mirasçılar görünürdeki satış akdinin muvazaalı, gizli bağış sözleşmesinin ise yasada öngörülen biçim koşulunu taşımadığını ileri sürerek dava açabilirler. Hal böyle olunca, davacıların talebinin terekeye döndürme olmayıp, miras payları oranında tapu iptal tescil olduğu da gözetilerek işin esasının incelenmesi gerekirken yanılgılı değerlendirmeyle davanın reddi doğru değildir...." gerekçesiyle bozulmuş, mahkemece bozmaya uyularak yapılan yargılama sonucunda, temlikin muvazaalı olduğu gerekçesi ile davanın kabulüne karar verilmiştir.
+Karar, davalı tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...’in raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+-KARAR-
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre; davalının yerinde bulunmayan temyiz itirazının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı 3.073,60 TL. bakiye onama harcının temyiz eden davalıdan alınmasına,14/10/2020 tarihinde oybirliğiyle karar verildi.
