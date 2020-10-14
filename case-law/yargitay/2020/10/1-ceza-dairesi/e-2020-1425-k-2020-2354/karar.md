@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2020/1425 E. , 2020/2354 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürme
+HÜKÜM : Giresun 1. Ağır Ceza Mahkemesinin 29/11/2018 tarihli, 2018/180-321 E.K. sayılı, TCK'nin 81, 29, 62 ve 53. maddeleri uyarınca 12 yıl 6 ay hapis cezasına ilişkin hükmünün kaldırılarak, TCK'nin 81/1, 29 ve 53. maddeleri uyarınca 18 yıl hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Samsun Bölge Adliye Mahkemesi 1. Ceza Dairesinin 12/06/2019 tarihli, 2019/468 esa, 2019/1853 sayılı kararının, katılanlar ..., ..., ... vekili Av. ...'un süresinde süre tutum dilekçesi verdiği, ancak gerekçeli kararın kendisine tebliğinden itibaren 7 günlük yasal süre içinde gerekçeli temyiz dilekçesini sunmadığı, süre tutum dilekçesinde temyiz nedenlerini de belirtmediği anlaşıldığından, katılanlar ..., ..., ... vekili Av. ...'un temyiz isteminin 5271 sayılı CMK.nin 298. maddesi uyarınca REDDİNE karar verilerek, hüküm katılan ... vekili Av. ... ve sanık ... müdafii Av. ...'in temyiz talepleri ile sınırlı olarak incelenmiştir.
+Sanık ... hakkında; maktul ...'ı kasten öldürme suçundan kurulan mahkumiyet hükmünün, katılan ... vekili Av. ... ve sanık ... müdafii Av. ... tarafından temyiz edilmesi üzerine yapılan incelemede; Samsun Bölge Adliye Mahkemesi 1. Ceza Dairesinin 12/06/2019 tarihli, 2019/468 esas, 2019/1853 sayılı kararında bir isabetsizlik görülmemiş olduğundan, sanık ... müdafii Av. ...'in meşru müdafaa halinin bulunduğuna, TCK'nin 27/2. maddesi kapsamında ceza verilmesine yer olmadığı kararı verilmesi gerektiğine, haksız tahrik hükümlerinde azami hadden indirim yapılması ve takdiri indirim hükümlerinin uygulanması gerektiğine, katılan ... vekili Av. ... 'in; haksız tahrik hükümlerinin uygulanmaması gerektiğine yönelen ve sair yerinde görülmeyen temyiz itirazlarının 5271 sayılı CMK'nin 302/1. maddesi uyarınca ESASTAN REDDİNE, aynı Kanunun 304/1. maddesi uyarınca dosyanın Giresun 1. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin Samsun Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14/10/2020 gününde oy birliği ile karar verildi.
