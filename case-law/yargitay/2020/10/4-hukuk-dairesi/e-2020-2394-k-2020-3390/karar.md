@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2020/2394 E. , 2020/3390 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat... tarafından, davalı ... aleyhine 10/07/2009 gününde verilen dilekçe ile haksız ihtiyati tedbirden kaynaklanan maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 26/06/2018 günlü kararın ve davacının temyiz başvurusunun yapılmamış sayılmasına dair verilen 26/02/2020 tarihli ek kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Hükmü temyiz eden tarafın temyiz istemi hakkında, temyiz harç ve giderlerinin muhtıra gönderilmesine rağmen süresi içerisinde yatırmaması nedeniyle temyiz başvurusunun yapılmamış sayılmasına karar verilmiştir. Mahkemece bu yön belirlenmek suretiyle verilen temyiz başvurusunun yapılmamış sayılmasına ilişkin kararda isabetsizlik bulunmamaktadır. Bu nedenle yerinde olmayan temyiz itirazlarının reddi ile temyiz başvurusunun yapılmamış sayılmasına ilişkin ek kararın ONANMASINA 14/10/2020 gününde oy birliğiyle karar verildi.
