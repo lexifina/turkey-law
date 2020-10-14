@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2016/9691 E. , 2020/14690 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere, erteleme
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Olay tutanağı ve dosya kapsamına göre, sanığın Münih'ten Atatürk Havalimanı'na gelerek Türkiye'ye giriş yapmak üzere pasaport işlemlerini yaptığı esnada başka bir olay nedeniyle hakkında yakalama emri bulunduğundan pasaport kontuar görevlisi tarafından polislere bilgi verilmesi, bir polisin gelerek sanığı pasaport noktasından alıp havalimanının karakoluna götürmesi ve sanığın burada yapılan üst aramasında havalimanında bulunan bir eczanede yapılan hassas tartımda toplam 4153 grama tekabül eden altın ele geçirilmesi şeklinde gerçekleşen olayda;
+Sanığın aşamalarda değişmeyen savunmasında Avusturya'dan getirdiği altınları pasaport kontrolünden sonra Gümrüğe beyan edip öyle dışarı çıkacağını, ancak pasaport kontrolünde polisler tarafından tutulunca böyle bir imkan bulamadığını, arama kaydı nedeniyle polisler tarafından derhal gözaltına alınınca gümrüklü sahaya giremediğini, kaçakçılık yapma kastının olmadığını beyan ettiği, dosya kapsamında bulunan kamera kayıtları incelendiğinde sanığın savunmasını destekler biçimde sanığın bir polis tarafından pasaport kontrol noktasından alınıp götürüldüğünün tespit edilmesi karşısında sanığın henüz gümrüklü sahaya giremeden karakola götürülmesi nedeniyle yanındaki eşyalar için beyanda bulunma fırsatı bulamadığından gümrüklü sahayı geçip beyanda bulunmadan Türkiye'ye girmeye çalıştığının söylenemeyeceği, bu itibarla suçun yasal unsurları itibariyle oluşmadığı gözetilmeksizin beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 14.10.2020 tarihinde oy birliğiyle karar verildi.
