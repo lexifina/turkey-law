@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2020/1988 E. , 2020/5890 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Mahkumiyet
+
+1-2007 ve 2008 takvim yıllarında sahte fatura düzenleme suçlarından verilen mahkumiyet hükümlerine yönelik sanığın temyiz talebinin incelenmesinde;
+Gerekçeli karar başlığında “2007,2008” şeklinde eksik yazılan suç tarihlerinin “31.12.2007” ve 2008 takvim yılında en son matrahlı KDV beyannamesinin Haziran ayında verilmesi nedeniyle “30.06.2008” olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Sanığa yüklenen 2007 ve 2008 takvim yıllarında sahte fatura düzenleme suçlarının Kanun’daki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanunun 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davalarının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi gereğince DÜŞMESİNE,
+2-2009 ve 2010 takvim yıllarında sahte fatura düzenleme suçlarından verilen mahkumiyet hükümlerine yönelik sanığın temyiz talebinin incelenmesine gelince;
+Mahkemenin 26/12/2013 tarihli mahkumiyet hükmünün, Dairemizin 03.10.2018 tarih, 2016/6556 Esas ve 2018/7560 Karar no.lu ilamı ile “... VUK’nin142. maddesindeki özel hükümlere uygun bir arama yapılıp yapılmadığı dosya kapsamından tespit edilemediğinden, öncelikle arama kararına dayanak teşkil eden dosya içeriğine ilişkin bilgi ve belgeler ile arama karar ve tutanakları temin edilip, aramanın usulüne uygun yapılıp yapılmadığının tespit edilmesi, usulüne uygun olarak yapılmadığının belirlenmesi halinde hukuka aykırı yöntemlerle elde edilen delillerin tek başına hükme esas alınamayacağı gözetilmeden, eksik araştırma ve inceleme ile yazılı şekilde karar verilmesi,” gerekçesiyle bozularak iade edilmesi üzerine, bozmaya uyulduğu halde sadece Sulh Ceza mahkemesinin arama kararının dosya içersine konulmasıyla yetinilerek arama karar ve tutanakları temin edilip, aramanın usulüne uygun yapılıp yapılmadığı tespit edilmeden eksik araştırma ve inceleme ile mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA,
+15.10.2020 tarihinde oy birliği ile karar verildi.
