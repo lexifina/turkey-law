@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 1. Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 1. Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "esas_no": "2017/128",
+  "karar_no": "2020/171",
+  "decision_date": "2020-10-15",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=604977800",
+  "source_id": "604977800",
+  "source_sha256": "af888428fb1c1d09b8c13a6105cab84e7e76781c773af1a813882b0e034e62d3",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:604977800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
