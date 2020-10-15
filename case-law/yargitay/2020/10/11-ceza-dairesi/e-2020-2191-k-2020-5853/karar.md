@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2020/2191 E. , 2020/5853 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında "2011 ve 2012 yıllarında sahte fatura düzenleme" suçlarından açılan kamu davasında; sanığın, şirketin kuruluşundan haberinin olmadığını, sahte fatura düzenlemediğini, kandırıldığını, şirketi kuranların ortadan kaybolduklarını, mükellefiyette faaliyete iştirakinin olmadığını savunması ve suçlamaları inkar etmesi karşısında; sahte fatura düzenleme suçunda suçun failinin herkes olabileceği, suçta ve cezada şahsilik prensibi gereği esas amacın suçun şeklî sorumlusu olan kanuni temsilcilerin değil, suçun ayrıntılarını bilen ve oluşumunda rolü olan failleri cezalandırmak olması nedeniyle bu suça iştirak edilmesinin mümkün olması da dikkate alınarak, sanığın sahte fatura düzenleme suçuna iştiraki ve maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından;
+1-Suça konu faturalar, işyeri yoklama fişleri, mükellefiyetin kuruluş aşamasındaki belgeler ve fatura teslim alma tutanağı asılları getirtilip sanığa gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması, kendisine ait olmadığını söylediği takdirde; yazı ve imza örnekleri temin edilerek, faturalardaki yazı ve imzaların sanığa ait olup olmadığı konusunda uzman bir kurum veya kuruluştan rapor alınması,
+2- Faturalardaki yazı ve imzaların sanığa ait olmadığının anlaşılması halinde ise; faturaları kullandığı belirlenen mükelleflerin, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının, sanığı tanıyıp tanımadıklarının ve faturaların alınması konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile mahkûmiyet hükümleri kurulması,
+Yasaya aykırı, sanığın temyiz talepleri bu nedenlerle yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, 15.10.2020 tarihinde oy birliğiyle karar verildi.
