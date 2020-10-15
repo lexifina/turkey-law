@@ -1,0 +1,17 @@
+10. Ceza Dairesi 2019/8590 E. , 2020/5611 K.
+
+"İçtihat Metni"Mahkeme : Asliye Ceza Mahkemesi
+Suçlar : 1- Kenevir ekme
+2- 6136 sayılı Yasaya aykırılık
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Sanığın yokluğunda verilen mahkûmiyetine ilişkin gerekçeli kararın ilk olarak tebliğ mazbatası üzerine doğrudan mernis adresi yazılarak tebligat yapıldığı anlaşılmış olup; 7201 sayılı Tebligat Kanununun 10/2. madde ve fıkrasının, “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” hükmü ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntem benimsenmiş olması karşısında, öncelikle bilinen en son adres (bilinen bir adres yoksa ya da bilinen en son adres ile adres kayıt sistemindeki adres aynı ise mernis adresi olduğu belirtilmeksizin adres kayıt sistemindeki adres) esas alınarak, 7201 sayılı Tebligat Kanununun 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanunun 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, merci tarafından tebligata 7201 sayılı Tebligat Kanununun 23/1-8 ve Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin 16/2. maddesi hükümlerine göre, “Tebligat çıkarılan adres muhatabın adres kayıt sistemindeki adresi olduğundan, tebliğ imkansızlığı durumunda, tebligatın, Tebligat Kanununun 21/2. maddesine göre bu adrese yapılması” gerektiğine dair şerh düşülerek tebliğ işlemlerinin tamamlanması gerektiği gözetilmeksizin, gerekçeli kararın tebliğinin usulsüz olduğu anlaşıldığından, temyiz talebinin süresinde yapıldığı kabul edilerek yapılan incelemede;
+1-6136 sayılı Yasaya aykırılık suçundan verilen mahkûmiyet hükmünün incelenmesinde:
+24.11.2015 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 esas, 2015/85 karar sayılı hükmü gözetilerek, sanık hakkında 5237 sayılı TCK'nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının 1. cümlesinin uygulanmasının infaz aşamasında dikkate alınması mümkün görülmüştür.
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+2- Kenevir ekme suçundan verilen mahkûmiyet hükmünün incelenmesinde:
+Sanığın, olayda ele geçirilen esrarın annesine ait olduğuna ilişkin beyanının, “suçla ilgili kişi veya kişileri gizleme” ya da “ daha az ceza alacağını sanma” gibi bir amaca dayanmış olabileceği; esrarın elde edildiği kenevirin nereden söküldüğüne ilişkin herhangi bir araştırma ve inceleme yapılmadığı, kenevir kökü veya hasat artığı gibi maddi bulgu elde edilmediği ve aradan geçen zaman nedeniyle elde edilmesinin de mümkün olmayacağı; bu durumlar karşısında atılı suçu işlediğine ilişkin kuşku sınırlarını aşan yeterli ve kesin delil bulunmadığı gözetilmeden sanık hakkında beraat yerine mahkûmiyet hükmü kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA,
+15.10.2020 tarihinde oy birliği ile karar verildi.
