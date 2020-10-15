@@ -1,0 +1,14 @@
+16. Ceza Dairesi 2020/3263 E. , 2020/5021 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : Sanığın TCK'nın 314/2, 3713 sayılı Kanunun 5/1 TCK'nın 62/1, 53/1-2-3, 58/9, 63 maddeleri gereğince mahkumiyetine ilişkin yapılan istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, anlaşılmakla sair temyiz itirazların reddine, ancak;
+Sanığın 02.09.2020 tarihli dilekçesinde etkin pişmanlık hakkından faydalanmak istediğini belirtmesi üzerine Dairemizin 23.09.2020 tarihi itibariyle sanığın tutuklu bulunduğu cezaevine yazılan müzekkere uyarınca dosyaya gönderdiği
+01.10.2020 tarihli dilekçesinde örgütte kaldığı süre ve konumuna uygun bilgiler vermemiş ise de, etkin pişmanlık hakkından yararlanmak istediğini yineleyerek, duruşmaya çağrılması halinde örgütsel olaylar ile örgütle irtibatlı kişiler hakkında faydalı olabilecek ek bilgiler verebileceğini belirtmiş olması karşısında; öncelikle duruşmada hazır edilerek etraflıca beyanları alınıp, vereceği bilgilerin örgüt içerisindeki kaldığı süre, örgütsel faaliyet ve konumuna uygun faydalı bilgiler olup olmadığı, eldeki bilgilerle örtüşüp örtüşmediği ilgili birimlerden sorulup değerlendirilerek sonucuna göre hakkında 5237 sayılı TCK'nın 221/4-2. maddesinde düzenlenen etkin pişmanlık hükümlerinin uygulanıp uygulanmayacağının tartışılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, bu sebeplerden dolayı CMK'nın 302/2. maddesi uyarınca hükmün BOZULMASINA, sanığın tutuklulukta geçirdiği süre, bozma nedeni, atılı suç için kanun maddelerinde öngörülen ceza miktarı ve mevcut delil durumu gözetilerek tahliye taleplerinin REDDİ ile tutukluluk halinin devamına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın İstanbul 24. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için İstanbul Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.10.2020 tarihinde oybirliğiyle karar verildi.
