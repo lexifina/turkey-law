@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2019/2298 E. , 2020/5732 K.
+
+"İçtihat Metni"MAHKEMESİ :İstanbul 2. Asliye Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı, davacı vekilinin istinaf başvurusunun esastan reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacı vekili; davalı ... nezdinde zorunlu trafik sigortalı ... plaka sayılı aracın sürücüsü olan ve vekil edeninin eşi bulunan ... tam kusuru neticesinde 10/08/2015 tarihinde meydana gelen trafik kazasında hayatını kaybettiğini, davalı ... şirketine yapılan başvurudan ise sonuç alınamadığını ileri sürerek, fazlaya ilişkin haklar saklı kalmak kaydıyla 10.000,00 TL destekten yoksun kalma tazminatının temerrüt tarihinden işletilecek yasal faizi ile birlikte davalı ... şirketinden tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+İlk Derece Mahkemesinin ilamında, toplanan deliller ve tüm dosya kapsamına göre; davanın reddine karar verilmiş; karara karşı davacı vekili tarafından istinaf yoluna başvurulmuş, İstanbul Bölge Adliye Mahkemesi’nce istinaf başvurusunun esastan reddine karar verilmiş; Bölge Adliye Mahkemesi kararı davacı vekili tarafından temyiz edilmiştir.
+İlk Derece Mahkemesince verilen karara yönelik olarak davacı vekili tarafından yapılan istinaf başvurusu üzerine HMK'nın 355 vd. maddeleri kapsamında yöntemince yapılan inceleme sonucunda Bölge Adliye Mahkemesince esastan verilen kararda, dosya kapsamına göre saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kurallarına aykırı bir yön olmadığı gibi, HMK'nın 371. maddesinin uygulanmasını gerektirici nedenlerin de bulunmamasına göre, usul ve yasaya uygun Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin tüm temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesi’ne gönderilmesine, aşağıda dökümü yazılı 116,60 TL fazla alınan harcın istek halinde temyiz eden davacıya geri verilmesine 15/10/2020 gününde oybirliğiyle karar verildi.
