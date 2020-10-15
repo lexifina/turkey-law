@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2019/979 E. , 2020/4172 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 1. Asliye Ticaret Mahkemesi'nce verilen 17.10.2016 gün ve 2016/684 - 2016/728 sayılı kararı onayan Daire'nin 06.11.2018 gün ve 2017/1392 - 2018/6814 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu'nun 5219 sayılı Kanun ile değişik 440/III-1'inci maddesi uyarınca 01.01.2018 tarihinden itibaren karar düzeltme sınırı 15.910,00 TL'ye yükseltilmiştir.
+Dava, sehven yapıldığı iddia edilen EFT dolayısıyla gönderilen paranın istirdadı istemine ilişkin olup mahkemece, davacı tarafından davalı Kundalini Plastik Kağıt San. Tic. Ltd. Şti.'ye karşı açılan davada mahkemece verilen ilk karar kesinleşmiş olduğundan bu davalı bakımından yeniden karar verilmesine yer olmadığına, davalı bankaya karşı açılan davanın reddine dair verilen kararın davacı vekilince temyiz edilmesi üzerine Dairemizin 06.11.2018 günlü ilamıyla onanması kararına yönelik davacı vekili tarafından karar düzeltme isteminde bulunulmuş ise de, davada talep edilen meblağın yukarıda anılan Kanun hükmü uyarınca karar düzeltme sınırının altında kaldığı anlaşıldığından karar düzeltme dilekçesinin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme dilekçesinin miktar yönünden REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davacıya iadesine, 15.10.2020 tarihinde oybirliğiyle karar verildi.
