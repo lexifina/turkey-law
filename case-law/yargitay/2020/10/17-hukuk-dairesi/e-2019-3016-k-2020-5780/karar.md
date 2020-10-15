@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2019/3016 E. , 2020/5780 K.
+
+"İçtihat Metni"MAHKEMESİ : Elazığ 1. Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan istinaf incelemesi sonunda; kararda yazılı nedenlerden dolayı istinaf başvurusunun esastan reddine dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili; 22.06.2015 günü sürücü ... ’in sevk ve idaresindeki ... plaka sayılı aracın tek taraflı yaptığı trafik kazası neticesinde ... vefat ettiğini, 2918 sayılı Karayolları Trafik Kanunu ve Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarına göre davalı ... şirketinin işletenin 3. kişilere verdiği zararı teminat altına aldığını, davanın kabulü ile fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000,00 TL maddi tazminatın kaza tarihi olan 22.06.2015 tarihinden itibaren işleyecek yasal faizi ile davalıdan alınmasını talep ve dava etmiş, yargılama aşamasında talebini 206.719,99 TL olarak arttırmıştır.
+Davalı vekili, davanın reddine karar verilmesini savunmuştur.
+Elazığ 1. Asliye Hukuk Mahkemesi ilamında, davanın ıslah dilekçesi dikkate alınarak kabulüne, davacı ... için 91.596,10 TL, davacı ... için 115.123,89
+TL destekten yoksun kalma tazminatının dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacılara verilmesine, karar verilmiş; hükme karşı davalı vekili tarafından istinaf kanun yoluna başvurulmuştur.
+Gaziantep Bölge Adliye Mahkemesi 17.Hukuk Dairesince incelenen kararın usul ve esas yönünden hukuka uygun olduğu anlaşıldığından davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b,1. maddesi gereğince esastan reddine karar verilmiş, Bölge Adliye Mahkemesi kararı davalı vekili tarafından temyiz edilmiştir.
+İlk Derece Mahkemesince verilen karara yönelik olarak davalı vekili tarafından yapılan istinaf başvurusu üzerine HMK'nın 355 vd. maddeleri kapsamında yöntemince yapılan inceleme sonucunda Bölge Adliye Mahkemesince esastan verilen nihai kararda, dosya kapsamına göre saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kurallarına aykırı bir yön olmadığı gibi, HMK'nın 371. maddesinin uygulanmasını gerektirici nedenlerin de bulunmamasına göre, usul ve yasaya uygun Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davalı vekilinin tüm temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının İlk Derece Mahkemesine, Dairemiz karar örneğinin ise Bölge Adliye Mahkemesine gönderilmesine,
+aşağıda dökümü yazılı 10.635,21 TL kalan onama harcının temyiz eden davalıdan alınmasına, 15/10/2020 gününde oybirliğiyle karar verildi.
