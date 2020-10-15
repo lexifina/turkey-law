@@ -1,0 +1,18 @@
+19. Ceza Dairesi 2019/11991 E. , 2020/12951 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+20 karton gümrük kaçağı sigaranın ele geçirildiği olayda, sanığın kollukta alınan ifadesinde ve mahkemedeki savunmasında suça konu sigaraları içmek amacıyla bulundurduğunu, ticari amacının olmadığını beyan etmesi, ele geçen eşyanın da miktar itibariyle kişisel kullanım kapsamında kalması karşısında tüm dosya kapsamından sanığın gümrük kaçağı sigaraları ticari maksatla bulundurduğuna ilişkin mahkumiyetine yeter, her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilemediği gözetilerek beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Kabule göre de;
+1-Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanun'un 61. maddesi ile 5607 sayılı Kanun'un 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Kanun'un 62.maddesi ile değiştirilen 5607 sayılı Kanun'un 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nin 7. maddesi ve 7242 sayılı Kanun'un 63. maddesi ile 5607 sayılı Kanun'a eklenen geçici 12. maddenin 2. fıkrası mucibince ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+2-Sanık hakkında hükmolunan gün para cezasının bir gün karşılığının hesaplanması sırasında uygulama maddesi olan TCK'nun 52/2. maddesi yerine TCK'nun 50/1. maddesinin gösterilmesi,
+3-Lehe olan Kanun hükümlerinin uygulanmasını talep eden sanık hakkında bulunduğu hükmedilen 500,00 TL adli para cezasının ödenmesinde taksit yapılıp yapılmayacağının kararda tartışılmaması,
+4-Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanıklar hakkında 5237 sayılı TCK'nun 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+5-Açılan davanın niteliğine göre, suçtan zarar görmeyen ve davaya katılma hakkı olmayan TAPDK katılan olarak kabul edilip lehine vekalet ücretine hükmedilmesi,
+6-Davaya konu gümrük kaçağı 20 karton sigara hakkında Adana 1. Asliye Ceza Mahkemesinin 28/03/2014 tarih ve 2013/2027 esas sayılı kararına istinaden tasfiye kararı verildiğinin anlaşılması karşısında, eşya tasfiye edilmiş ise tasfiye bedelinin Hazine adına irad kaydına, tasfiye edilmemiş ise 5607 sayılı Kanun'un 13. maddesi delaletiyle TCK'nin 54/4. maddesi uyarınca müsaderesine karar verilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 15/10/2020 tarihinde oy birliğiyle karar verildi.
