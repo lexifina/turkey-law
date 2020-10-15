@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2020/875 E. , 2020/5783 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki rücuen tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde dahili davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkili şirkete kasko sigortalı aracın seyir halinde iken, davalının bakım, onarım ve denetim sorumluluğunda bulunan rögar kapağının üzerinden geçtiği sırada kapağın açılarak lastiğe çarpması suretiyle meydana gelen trafik kazasında hasarlandığını, hasar bedelinin sigortalıya ödendiğini ileri sürerek, 4.776,00 TL'nin ödeme tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili ile dahili davalı vekili davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlar ve benimsenen bilirkişi raporuna göre "davanın kısmen kabulü ile 4.700,00 TL alacağın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile davacıya ödenmesine, fazlaya ilişkin istemin reddine" karar verilmiş; hüküm dahili davalı ... vekili tarafından temyiz edilmiştir.
+Dava, kasko sigorta sözleşmesinden kaynaklanan rücuen tazminat istemine ilişkin olup, davalı ... aleyhine açılmıştır. Davacı vekili dahili dava dilekçesi ile ... İdaresi Genel Müdürlüğünün davaya dahil edilmesini talep etmiştir.
+HMK'nın 124/3. maddesinde yer alan “maddi hatadan kaynaklanan ve dürüstlük kuralına aykırı olmayan taraf değişikliği talebi, karşı tarafın rızası aranmaksızın hakim tarafından kabul edilir.” düzenlemesi dışında dahili dava yolu ile taraf değişikliğine gidilmesi mümkün değildir. Usul hukukumuzda dahili dava müessesesi bulunmayıp, HUMK'un 49-52 maddeleri (6100 S.HMK.md.61 vd.) uyarınca, dava dilekçesinde davalı olarak gösterilmeyen kişi, dava açıldıktan sonra ihbar ya da dahili dava dilekçesi ile davada taraf sıfatını kazanamayacağı gibi, ıslah yoluyla dahi davada taraf değişikliğinin olanaklı bulunmadığı ve husumetin mahkemece res'en dikkate alınması gerektiği açıktır.
+Somut olayda; dahili dava dilekçesiyle davaya dahil edilen ... hakkında usulüne uygun olarak açılmış bir dava bulunmadığından, dolayısıyla davada taraf sıfatı taşımadığından, dahili davalı konumundaki ... hakkında hüküm kurulması doğru görülmemiştir.
+2-Bozma neden ve şekline göre dahili davalı ... vekilinin sair temyiz itirazlarının incelenmesine yer olmadığına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle dahili davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, (2) nolu bentte açıklanan nedenlerle, dahili davalı İSKİ vekilinin sair temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde temyiz eden dahili davalıya geri verilmesine 15/10/2020 gününde oybirliğiyle karar verildi.
