@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2020/3297 E. , 2020/5806 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ..., ... ve ... aralarındaki dava hakkında ...15. Asliye Hukuk Mahkemesinden verilen 15.03.2016 gün ve 2013/381-2016/64 sayılı hükmün Dairenin 17/02/2020 gün ve 2019/3810-2020/1561 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davalı ... vekili ve davalı ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nın geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK.nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00'şer TL para cezalarının davalılar ... ve ...'dan ayrı ayrı alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 113,30 TL fazla alınan tashihi karar peşin harcın istek halinde davalılar ... ve ...'a geri verilmesine, 19/10/2020 tarihinde oybirliğiyle karar verildi.
