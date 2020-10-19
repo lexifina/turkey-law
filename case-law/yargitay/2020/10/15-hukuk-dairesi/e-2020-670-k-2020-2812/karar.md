@@ -1,0 +1,8 @@
+15. Hukuk Dairesi 2020/670 E. , 2020/2812 K.
+
+"İçtihat Metni"
+Davacı ... ile davalılar ....Yapı İnş. Hafr. Tur. Petrol San. ve Dış. Tic. Ltd. Şti. vs. arasındaki davadan dolayı Diyarbakır 1. Tüketici Mahkemesi'nce verilen 28.03.2019 tarih ve 2018/99 E.-2019/307 K. sayılı hükmün duruşmalı olarak temyizen tetkiki davalı ....Yapı İnş. Hafr. Tur. Petrol San. ve Dış. Tic. Ltd. Şti. vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili Avukat ... geldi. Davalılar vekili gelmedi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davacı avukatı dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Yargıtay 14. Hukuk Dairesi'nin bozma ilamında dayanak olarak gösterdiği keşif sırasında dosyaya sunulan 19.07.2012 tarihli davacı tarafından davalı...Yapı İnş. Hafr. Tur. Petrol San. ve Dış. Tic. Ltd. Şti. toplam 90.000,00 TL'nin ödendiğine dair tahsilat makbuzunda sahtecilik yapıldığına dair davalı ... Yapı İnş. Hafr. Tur. Petrol San. ve Dış. Tic. Ltd. Şti.'nin şikayeti üzerine Diyarbakır Cumhuriyet Başsavcılığı'nın 2019/70732 soruşturma (Hazırlık) sayılı soruşturma evrakında hazırlık soruşturması yapıldığı anlaşıldığından söz konusu soruşturmanın akibetinin araştırılıp dava açılmış ise iddianamenin sureti, kovuşturmaya yer olmadığına karar verilmiş ise bu karar suretinin Diyarbakır Cumhuriyet Başsavcılığı'ndan temin edilip, dava açılmış ise davanın açıldığı mahkeme ve dosya esas numarasının da araştırılıp tespit edildikten sonra dosyanın Dairemize gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 19.10.2020 gününde oybirliğiyle karar verildi.
