@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2020/3273 E. , 2020/3504 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 11/02/2015 gününde verilen dilekçe ile haksız eylem sebebiyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 21/10/2015 günlü karara karşı davacı tarafın temyiz başvurusu üzerine yapılan incelemede; kesin karar niteliğinde olması nedeni ile HMK 341. maddesine göre temyiz isteminin miktar yönünden reddine dair verilen 15/01/2020 tarihli ek kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Hükmü temyiz eden tarafın temyiz istemi miktar itibariyle kesin olduğu gerekçesiyle reddedilmiştir. Mahkemece bu yön belirlenmek suretiyle verilen temyiz isteminin reddine ilişkin ek kararda isabetsizlik bulunmamaktadır. Bu nedenle yerinde olmayan temyiz itirazlarının reddi ile temyiz isteminin reddine ilişkin ek kararın 6100 sayılı HMK'nın 370/1. maddesi uyarınca ONANMASINA 19/10/2020 gününde oy birliğiyle karar verildi.
