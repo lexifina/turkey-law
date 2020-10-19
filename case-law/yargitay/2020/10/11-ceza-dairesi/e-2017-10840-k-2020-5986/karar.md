@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2017/10840 E. , 2020/5986 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte belge düzenleme
+HÜKÜM : Mahkumiyet
+
+Hükmün ve sanık müdafinin temyizinin 2009 takvim yılında sahte belge düzenleme suçundan kurulan mahkumiyet hükmüne yönelik olduğu belirlenerek yapılan incelemede;
+Sanık hakkında 2009 takvim yılında sahte belge düzenleme suçunu işlediği iddiasıyla açılan kamu davasında; UYAP üzerinde yapılan kontrolde, sanığın aynı mükellefiyeti nedeniyle 2008 ve 2009 takvim yıllarında sahte fatura düzenleme suçlarından...6. Asliye Ceza Mahkemesi’nin 2013/180 Esas ve 2014/234 Karar sayılı dosyası ile yargılamasının yapılarak mahkumiyetine karar verildiği, dosyanın Yargıtay 11. Ceza Dairesi ... esas sırasında kayıtlı olduğu anlaşılmakla, sanığın aynı mükellefiyeti ile aynı takvim yılında sahte belge düzenlediğine ilişkin tespitin yeni bir suçu oluşturmayıp, zincirleme suç içinde değerlendirilmesi gerekeceği cihetle; 2009 yılına ilişkin mükerrer yargılama yapılmaması ve eylemlerin zincirleme suç içinde kalıp kalmadığının değerlendirilmesi açısından, söz konusu dosya ile varsa aynı mükellefiyeti ve aynı yıllara ilişkin diğer dava dosyalarının da duruşmaya getirtilip incelenmesi, mümkün olması halinde davaların birleştirilmesi, aksi durumda davayı ilgilendiren delillerin onaylı örneklerinin dosya arasına alınmasından sonra sanığın eylemlerinin zincirleme suç niteliğinde olup olmadığı veya mükerrer dava açılıp açılmadığının belirlenmesi ile sonucuna göre sanığın hukuki durumunun takdir ve tayininde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 19.10.2020 tarihinde oy birliği ile karar verildi.
