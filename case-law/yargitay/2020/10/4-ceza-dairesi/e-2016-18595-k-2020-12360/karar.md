@@ -1,0 +1,9 @@
+4. Ceza Dairesi 2016/18595 E. , 2020/12360 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, kasten yaralama
+HÜKÜMLER : Mahkumiyet, temyiz isteğinin reddi
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Mahkemece gerekçeli kararın, katılan ... ’in duruşmada bildirdiği adresine gerekçeli kararın tebliğine ilişkin tebliğ evrakında bulunan açıklamalardan; adrese gidildiği muhattabın Y.Y. ve adresin MERNİS sisteminde kayıtlı adres olduğu belirtildiği ve tebligatın mahalle muhtarına teslim edilerek 2 nolu haber kağıdının muhatabın kapısına yapıştırıldığı anlaşılmış olup, Tebligat Kanunu’nun 21/1. maddesinde; “Kendisine tebligat yapılacak kimse veya yukarıdaki maddeler mucibince tebligat yapılabilecek kimselerden hiçbiri gösterilen adreste bulunmaz veya tebellüğden imtina ederse, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir ve memurlarına imza mukabilinde teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber, adreste bulunmama halinde tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine, varsa yönetici veya kapıcıya da bildirilir. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır” hükmü yer almaktadır. Somut olayda komşuya haber verilmeden doğrudan 02/04/2015 tarihinde muhtara yapılan tebligatın usulsüz olduğu,
+Anlaşıldığından, sanık ... müdafiinin, temyiz davası isteği hakkında şimdilik bir KARAR VERMEYE YER OLMADIĞINA ve dosyanın, tebliğ işlemi gerçekleştirildikten ve verilmesi halinde temyiz dilekçesi eklendikten, gerekirse EK TEBLİĞNAME DÜZENLENDİKTEN sonra Dairemize yollanılmak üzere, incelenmeksizin karar mahkemesine GERİ GÖNDERİLMESİNE, 19/10/2020 tarihinde oy birliğiyle karar verildi.
