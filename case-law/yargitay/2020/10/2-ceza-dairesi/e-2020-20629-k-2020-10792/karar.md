@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2020/20629 E. , 2020/10792 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : İstinaf isteminin esastan reddi
+
+Dosya incelenerek gereği düşünüldü;
+I-Sanık ... hakkında konut dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan hükümlerin temyiz incelenmesinde;
+Hükmolunan cezaların miktarı ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından sanık ve müdafiinin temyiz istemlerinin 5271 sayılı CMK'nın 298. maddesi uyarınca istem gibi REDDİNE,
+II-Sanık ... ve ... hakkında hırsızlık suçundan kurulan hükümlerin temyiz incelenmesine gelince;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık ... ve müdafiinin temyiz istemlerinin, eylemin teşebbüs aşamasında kaldığına, suçun gündüz vakti işlendiğine ve lehe hükümlerin uygulanması gerektiğine, sanık ... müdafiinin temyiz isteminin ise, sanığın suçu işlediğine dair her türlü şüpheden uzak kesin ve inandırıcı delil olmadığına ve suçun gündüz vakti işlendiğine yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede; Sanıklar hakkında hırsızlık suçundan kurulan hükümlerde herhangi bir isabetsizlik bulunmadığı anlaşılmakla istinaf isteminin esastan reddine dair karar hukuka uygun bulunduğundan, sanık ... ve müdafiinin ile sanık ... müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan İzmir Bölge Adliye Mahkemesi 8. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKÜMLERİN ONANMASINA, 19.10.2020 tarihinde oybirliğiyle karar verildi.
