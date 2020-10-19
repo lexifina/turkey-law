@@ -1,0 +1,12 @@
+4. Ceza Dairesi 2020/2607 E. , 2020/12500 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Birden fazla kişi ile birlikte tehdit
+HÜKÜMLER : 1) Sanıklar hakkında birden fazla kişi ile birlikte tehdit suçlarından beraate dair; Erdemli 3. Asliye Ceza Mahkemesi'nin 22/02/2018 gün ve 2018/52 esas, 2018/146 sayılı kararı
+2) İstinaf başvurusunun kabulü ile ile yeniden hükümler kurulmak suretiyle sanıkların birden fazla kişi ile birlikte tehdit suçlarından mahkumiyetlerine dair; Adana Bölge Adliye Mahkemesi 4. Ceza Dairesi'nin 22/05/2019 gün ve 2018/2946 esas, 2019/1428 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle; temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ile temyiz sebebine göre ve temyiz incelemesinin duruşmalı olarak yapılmasını gerektirir bir neden görülmediğinden sanıklar müdafiinin duruşmalı inceleme isteğinin, CMK'nın 299. maddesi uyarınca takdiren reddine karar verilerek, dosya görüşüldü:
+Temyiz isteklerinin reddi nedenleri bulunmadığından CMK'nın 288 ve 294. maddeleri kapsamında sanıklar müdafisinin belirttiği hukuka aykırılık nedenleri ile CMK’nın 289. maddesinde sayılan kesin hukuka aykırılık halleri de gözetilerek yapılan incelemede:
+Adana Bölge Adliye Mahkemesi 4. Ceza Dairesi kararına yönelik sanıklar müdafiinin temyizinin; kararın eksik inceleme sonucu verildiği ve hukuka aykırı olduğu, müşteki beyanı dışında delil bulunmadığı, tanıkların müştekinin yakını oldukları, mahkemenin yanlış yönlendirildiğini belirtilerek hükümlerin bozulmasına yönelik olduğu belirlenerek,
+Kurulan hükümlerde bozmayı gerektirecek bir hukuka aykırılık bulunmadığı anlaşılmakla, İstinaf isteminin kabulü ile sanıklar hakkında Yerel Mahkemece verilen beraat kararlarının kaldırılarak sanıkların birden fazla kişi ile birlikte tehdit suçlarından mahkumiyetlerinde dair karar hukuka uygun bulunmakla, sanıklar ... ve ... müdafisinin temyiz istemi yerinde görülmediğinden, Adana Bölge Adliye Mahkemesi 4. Ceza Dairesi'nin kararına yönelik temyiz isteminin, tebliğnameye uygun olarak, CMK’nın 302/1. maddesi uyarınca ESASTAN REDDİYLE HÜKÜMLERİN ONANMASINA,
+28/02/2019 tarihinde yürürlüğe giren 7165 sayılı Kanun’un 8. maddesi ile değişik 5271 sayılı CMK’nın 304/1. maddesi gereğince dosyanın Erdemli Asliye Ceza Mahkemesine, kararın bir örneğinin ise Adana Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19/10/2020 tarihinde oy birliğiyle karar verildi.
