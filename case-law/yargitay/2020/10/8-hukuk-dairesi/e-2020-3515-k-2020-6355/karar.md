@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2020/3515 E. , 2020/6355 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu İptal Ve Tescil
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup, hükmün bir kısım davalılar vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+KARAR
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, mevcut deliller Mahkemece takdir edilerek karar verildiğine ve takdirde bir isabetsizlik bulunmadığına, davacının davaya konu taşınmazları haricen satın aldığı 12.12.1973 tarihinde taşınmazların tapulu olması nedeniyle haricen satımın geçersiz olduğu, satın alma tarihinde davacının yakın murisi babasının (kök murisin oğlu) sağ olması nedeniyle davacının mirasçılık sıfatı bulunmadığından TMK’nin 677. maddesinin de uygulanamayacağı, fakat TMK’nin 713/2 maddesindeki ölüm nedenine dayalı tapu iptali ve tescil istemi yönünden, harici satım sözleşmesinin imzalandığı 12.12.1973 tarihi itibariyle davacının üçüncü kişi konumunda olduğu, davacının yakın murisi olan kök murisin mirasçısı olan babasının ölüm tarihi olan 05.04.1999 tarihine kadar olan süre içinde zilyetlikle kazanma koşullarının oluştuğu anlaşıldığına göre, bir kısım davalılar vekilinin yerinde olmayan temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 904,50 TL peşin harcın onama harcına mahsubu ile kalan 2.713,80 TL'nin temyiz edenlerden alınmasına, 19.10.2020 tarihinde oy birliğiyle karar verildi.
