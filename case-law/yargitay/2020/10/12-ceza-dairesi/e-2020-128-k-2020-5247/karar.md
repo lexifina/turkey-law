@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2020/128 E. , 2020/5247 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Dava Tarihi : 15/10/2018
+Hüküm : Davanın reddi
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, ...Bölge Adliye Mahkemesi 2. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 09.09.2019 tarih, 2019/429 Esas, 2019/1047 sayılı "... Ağır Ceza Mahkemesinin 10.01.2019 tarih, 2018/227 Esas, 2019/21 sayılı kararının kaldırılarak, davanın reddine" ilişkin kararı davacı tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Silahlı terör örgütü üyeliği suçundan hakkında yürütülen soruşturma ve kovuşturma nedeniyle CMK’nın 141/1-a-g-i-j-k maddeleri gereğince 1.000.000 TL maddi, 750.000 TL manevi tazminat talebine ilişkin davada yerel mahkemece CMK’nın 141/1-h maddesi gereğince 3.000 TL manevi tazminatın davalı Hazineden alınarak davacıya ödenmesine hükmedilmesine ilişkin hükme yönelik yapılan istinaf başvurusu üzerine istinaf dairesince yerel mahkemenin kararının kaldırılarak davanın reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacının davanın kabulü gerektiğine ilişkin tüm temyiz itirazlarının reddiyle, usul ve Kanuna uygun bulunan ...Bölge Adliye Mahkemesi 2. Ceza Dairesinin 09.09.2019 tarih, 2019/429 Esas, 2019/1047 Karar sayılı davanın reddine ilişkin karara karşı yapılan temyiz isteminin isteme uygun olarak 5271 sayılı CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE; 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 8. maddesi ile değişik 304/1. maddesi uyarınca, dosyanın gereği için... Ağır Ceza Mahkemesi'ne; kararın bir örneğinin de ...Bölge Adliye Mahkemesi 2.Ceza Dairesi'ne iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE; 19.10.2020 tarihinde oybirliğiyle karar verildi.
