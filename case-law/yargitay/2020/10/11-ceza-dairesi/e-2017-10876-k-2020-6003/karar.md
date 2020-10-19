@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2017/10876 E. , 2020/6003 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma, Defter ve belge gizleme
+HÜKÜM : Mahkumiyet
+
+1- Sanık hakkında “2007 takvim yılında sahte fatura kullanma” suçundan verilen mahkumiyet kararına yönelik sanığın temyiz taleplerinin incelenmesi;
+Sanığa yüklenen “2007 takvim yılında sahte fatura kullanma” suçunun yasada gerektirdiği cezasının üst sınırına göre 5237 sayılı Kanun'un 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanığın temyiz talepleri bu nedenle yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu konuda aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının gerçekleşen olağanüstü zamanaşımı nedeniyle 5237 sayılı TCK'nin 66/1-e, 67/4 ve 5271 sayılı CMK'nin 223/8. maddeleri uyarınca DÜŞMESİNE,
+2- Sanık hakkında “2008 takvim yılında sahte fatura kullanma” ve “defter ve belge gizleme” suçlarından verilen mahkumiyet kararlarına yönelik sanığın temyiz taleplerinin incelenmesi;
+a) 5271 sayılı CMK'nin 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamade açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı; Sakarya Cumhuriyet
+
+Başsavcılığı'nın 28.09.2012 tarih ve 2012/5440 Esas sayılı iddianamesi ile 213 sayılı VUK’nin 367. maddesine göre dava şartı olan mütalaa ve vergi suçu raporuna atıf yapılarak sanık hakkında, “sahte fatura düzenleme” suçundan kamu davası açıldığı, "sahte fatura kullanma" suçundan açılmış bir dava bulunmadığı gibi birbirinden ayrı ve bağımsız suçlar olan "sahte fatura düzenleme" ve "sahte fatura kullanma" suçlarının birbirine dönüşmeyeceği gözetilmeden iddianame dışına çıkılarak "sahte fatura kullanma” suçundan hüküm kurulması,
+b) Defter ve belgeleri gizleme suçunun oluşabilmesi için defter ve belgelerin vergi incelemesi amacıyla istenmesi gerektiği dikkate alınarak, “defter ve belge isteme yazısı” temin edilip defter ve belgelerin hangi amaçla istendiğinin tespit edilmesi, sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken eksik araştırma ve inceleme ile hüküm kurulması,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca diğer yönleri incelenmeyen hükümlerin bu sebeplerle BOZULMASINA, 19.10.2020 tarihinde oy birliği ile karar verildi.
