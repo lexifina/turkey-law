@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2018/3259 E. , 2020/3524 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; Yargıtay Ceza Daireleri Başkanlar Kurulunun 13/09/2018 gün ve 2018/Bşk-181 Esas, 2018/243 sayılı Kararı ile Daireye gönderilerek başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Dosya içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak,
+Uşak 1. Ağır Ceza Mahkemesinin 21.11.2014 gün ve 2014/143-333 sayılı önceki hükmü ile sanık hakkında konut dokunulmazlığını ihlal, hırsızlık ve tehdit suçlarından toplamda 4 yıl 15 ay hapis cezasına hükmedildiği ve bu hükme yönelik olarak aleyhe temyiz bulunmadığı halde, 5320 sayılı Kanunun 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 326/son maddesi kapsamında sanığın kazanılmış hakkı hesaplandığı sırada 5 yıl 15 ay olarak hatalı toplam yapılması sonucunda CMUK'un 326/son maddesi kapsamında uygulama yapmaya yer olmadığına karar verilmek suretiyle, yazılı şekilde fazla cezaya hükmolunması,
+Bozmayı gerektirmiş, sanık ... savunmanının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanunun 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak; hüküm fıkrasından “Kazanılmış haklara ilişkin 1412 sayılı CMUK'un 326/son (5271 sayılı CMK'nin 307/4) hükmü uyarınca uygulama yapmaya yer olmadığına” ilişkin kısmın çıkartılarak, “5320 sayılı Kanunun 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 326/son maddesinde düzenlenen kazanılmış hak kuralı uyarınca; sanık hakkında 5 yıl 6 ay olarak belirlenen sonuç cezanın, 4 yıl 15 ay hapis cezasına indirilmesine, infazın bu ceza üzerinden yapılmasına” cümlesinin eklenmesi suretiyle, diğer yönleri usul ve kanuna uygun bulunan hükmün tebliğnameye kısmen uygun olarak DÜZELTİLEREK ONANMASINA, 20/10/2020 tarihinde oy birliğiyle karar verildi.
