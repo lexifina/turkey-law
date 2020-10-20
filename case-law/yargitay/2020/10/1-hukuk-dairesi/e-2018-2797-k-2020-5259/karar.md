@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2018/2797 E. , 2020/5259 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada;
+Davacı, mirasbırakan babası ...’un maliki olduğu 2789 parsel sayılı taşınmazdaki ½ payı davalı ikinci eşine evlenmeden 9 gün önce satış suretiyle devrettiğini, temlikin mirasçıdan mal kaçırma amaçlı, bedelsiz ve muvazaalı olduğunu ileri sürerek tapu kaydının iptali ile miras payı oranında adına tescile karar verilmesini istemiştir.
+Davalı, miras bırakanın mal kaçırma kastı ile hareket etmediğini, dava dışı taşınmazlarının da olduğunu belirterek, davanın reddini savunmuştur.
+Mahkemece, muvazaa olgusunun sabit olduğu gerekçesi ile davanın kabulüne ilişkin verilen karar, Dairece ‘…Somut olayda, toplanan deliller ve tanık anlatımlarından, davalı ... ile miras bırakan ...’un 12.06.2009 tarihinde evlendikleri, çekişmeli taşınmazın ½ payının ise davalıya 03.06.2009 tarihinde temlik edildiği, dinlenen tanıkların, taşınmazın davalıya evlilik hediyesi olarak verildiğini bildirdikleri, nitekim bu yönün mahkemenin de kabulünde olduğu anlaşılmaktadır. Öyle ise, 01.04.1974 tarih 1/2 sayılı İçtihadı Birleştirme Kararının miras bırakanın diğer mirasçılardan mal kaçırmayı amaçladığı durumlarda uygulanacağı, oysa somut olayda taşınmazın davalıya evlilik hediyesi olarak verildiği görülmektedir. Hâl böyle olunca, davanın reddine karar verilmesi gerekirken yanılgılı değerlendirme ile kabulüne karar verilmesi doğru değildir.’ gerekçesiyle bozulmuş, bozma ilamına uyularak yapılan yargılama sonucunda mirasbırakanın mal kaçırma kastı ile hareket etmediği gerekçesiyle davanın reddine karar verilmiştir.
+Karar, davacı tarafından süresinde duruşma istekli temyiz edilmiş olmakla duruşma günü olarak saptanan 20.10.2020 Salı günü saat 10.00' da daireye gelmeleri için taraf vekillerine tebligat yapıldığı halde gelmedikleri anlaşıldı, incelemenin dosya üzerinde yapılmasına, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra Tetkik Hakimi ...'un raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü: -KARAR-
+
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davacının yerinde bulunmayan temyiz itirazının reddi ile usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, aşağıda yazılı 18.50. TL bakiye onama harcının temyiz eden davacıdan alınmasına, 20.10.2020 tarihinde oybirliğiyle karar verildi.
