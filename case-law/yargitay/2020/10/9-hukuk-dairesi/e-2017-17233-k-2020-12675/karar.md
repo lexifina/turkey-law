@@ -1,0 +1,6 @@
+9. Hukuk Dairesi 2017/17233 E. , 2020/12675 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Miktar ve değeri temyiz kesinlik sınırını aşmayan taşınır mal ve alacak davalarına ilişkin nihai kararlar 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 427. maddesi uyarınca temyiz edilemez. Kesinlik sınırı kamu düzeni ile ilgilidir. Temyiz kesinlik sınırı belirlenirken yalnız dava konusu edilen taşınır malın veya alacağın değeri dikkate alınır. Faiz, icra (inkar) tazminatı, vekalet ücreti ve yargılama giderleri hesaba katılmaz.
+Dosya içeriğine göre; davalı aleyhine 994,61 TL ihbar tazminatı, 338,58 TL genel tatil ücreti ve 301,79 TL fazla çalışma ücreti olmak üzere hüküm altına alınan toplam alacak tutarı 1.634,98 TL olup, karar tarihi itibari ile geçerli 2.080,00 TL temyiz kesinlik sınırı kapsamında kaldığından davalı vekilinin temyiz isteminin 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 427, 432. maddeleri uyarınca REDDİNE, peşin alınan temyiz karar harcının talep halinde ilgililere iadesine, 20/10/2020 tarihinde oybirliği ile karar verildi.
