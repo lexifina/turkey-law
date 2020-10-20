@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2016/20727 E. , 2020/15048 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Sanık ... hakkında beraat, sanık ... hakkında hükümlülük, müsadere, aracın müsaderesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1) Sanık ...'ın mahkumiyet hükmünü temyizi üzerine yapılan incelemede,
+Yargıtay Ceza Genel Kurulunun 31.10.2012 tarih, 2011/777 Esas ve 2012/1819 Karar sayılı ilamında da açıklandığı üzere; bozmanın sirayetinin, hükmü temyiz etmeyenlerin veya temyiz isteği reddedilenlerin, temyiz edenlerden daha ağır bir ceza ile cezalandırılmaları adaletsizliğini gidermek amacıyla 5320 sayılı Kanunun 8. maddesi uyarınca halen yürürlükte bulunan 1412 sayılı CMUK'nun 325 ve 5271 sayılı CMK'nun 306. maddelerinde düzenlendiği, bu suretle hükmü temyiz edenler lehine oluşacak durumdan temyiz etmeyenlerin de yararlandırıldığı, ancak bozmanın sirayetinde yerel mahkeme hükmünün, temyiz yetmeyen sanık yönünden bozulmadığı, anılan maddeler uyarınca sanığın bozma kararının sonucundan yararlandırıldığı ve lehe bozmadan yararlanan sanığın, bozmadan sonra yeniden kurulan hükmü temyize yetkisi bulunmadığı gözetilerek; Kilis 1. Asliye Ceza Mahkemesi'nin 2011/390 Esas ve 2011/795 Karar sayılı ilamı ile verilen mahkumiyet hükmünü temyiz etmeyen ancak Dairemizin 05.12.2013 tarihli, 2013/191 Esas ve 2013/23751 Karar sayılı ilamı ile diğer sanık ... hakkındaki bozmadan CMUK'nun 325. maddesi uyarınca yararlandırılan sanık hakkında, Mahkemenin Dairemizin bozma kararına uyarak verdiği 17.06.2014 tarihli hükmü sanığın yetkisi bulunmadığından, CMUK'nun 317. maddesi gereğince temyiz isteğinin REDDİNE,
+2) Katılan ... İdaresi vekilinin sanık ... hakkında verilen beraat kararı ile birlikte nakil aracının müsaderesine yer olmadığı kararı ile sınırlı temyiz talebinin yapılan incelemesinde;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan kurum vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 20.10.2020 tarihinde oy birliğiyle karar verildi,
