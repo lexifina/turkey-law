@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2018/2111 E. , 2020/3510 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli yağma, yağma
+HÜKÜM : Beraat, Esastan red
+
+İstanbul 14. Ağır Ceza Mahkemesi'nin 25/10/2017 gün, 2015/101 Esas, 2017/159 Karar sayılı kararı ile nitelikli yağma suçundan verilen mahkumiyet hükümlerine karşı, sanıklar ... ve ... savunmanının CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; İstanbul Bölge Adliye Mahkemesi 14. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 06.02.2018 gün, 2018/52 Esas, 2018/156 Karar sayılı "Esastan red'' ile ''Beraat'' kararlarına karşı, sanıklar savunmanı tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçelerinde hukuka aykırı olduğu ileri sürülen hususlar ile re'sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Sanık ... hakkında nitelikli yağma suçundan kurulan hükme yönelik; sanık ... hakkında ise yağma suçundan verilen beraat hükmüne yönelik hükmün gerekçesine yönelmeyen vekalet ücreti ile sınırlı olan; sanıklar savunmanının temyiz taleplerinin incelenmesinde;
+15.04.2020 gün ve 13100 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanunun 10. maddesi ile 5237 sayılı TCK'nin 53. maddesinde yapılan değişikliğin, sanık ... yönünden infaz aşamasında gözetilmesi olanaklı görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle “istinaf isteminin esastan reddine”; sanık ... hakkında “mahkumiyet hükmünün kaldırılarak beraatine"; dair verilen kararlarda hukuka aykırılık bulunmadığından, sanıklar ... ve ... savunmanının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, İstanbul Bölge Adliye Mahkemesi 14.Ceza Dairesinin 06.02.2018 gün, 2018/52 Esas, 2018/156 Karar sayılı hükmünün tebliğnameye kısmen uygun olarak ONANMASINA, CMK'nin 7165 sayılı Kanun ile değişik 304. maddesi gereğince dosyanın ilk derece gönderilmesine, 20/10/2020 tarihinde oy birliğiyle karar verildi.
