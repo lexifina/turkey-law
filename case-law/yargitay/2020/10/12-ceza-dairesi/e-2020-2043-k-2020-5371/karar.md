@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2020/2043 E. , 2020/5371 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : CMK'nın 231/11. maddesi gereğince hükmün açıklanması ile TCK'nın 85/1, 62/1, 53/6. maddeleri gereğince mahkumiyet.
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taksirle öldürme suçundan sanık hakkında yapılan yargılama sonucunda, TCK'nın 85/1, 62, 53/6. maddeleri gereğince 1 yıl 8 ay hapis cezası ve 3 ay süreyle ehliyetin geri alınması ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tabi tutulmasına dair... Asliye Ceza Mahkemesinin 17.09.2009 tarihli ve 2009/63 esas, 2009/284 karar sayılı kararının 17.11.2009 tarihinde kesinleşmesine müteakip sanığın denetim süresi içinde 12.02.2014 tarihinde TCK'nın 86/2 ve 125/1. maddelerinde tanımlanan kasten yaralama ve hakaret suçlarını işlediği ve Konya 17. Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 26.03.2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair... 1. Asliye Ceza Mahkemesinin 05.06.2015 tarihli ve 2015/191 Esas, 2019/379 Karar sayılı kararını kapsayan dosya incelendi.
+Dosya içeriğine göre; olay günü saat 08.00 sıralarında sanık ...'in sevk ve idaresindeki çekici ile seyir helindeyken, kaza mahalli olan kavşağa kontrolsüzce giren sürücü Mehmet Topal'ın idaresindeki otomobile çarpması şeklinde meydana gelen olayda,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin sair nedenlere ilişkin temyiz itirazlarının reddi ile hükmün isteme aykırı olarak ONANMASINA, 20.10.2020 tarihinde oybirliğiyle karar verildi.
