@@ -1,0 +1,7 @@
+2. Ceza Dairesi 2020/18716 E. , 2020/10954 K.
+
+"İçtihat Metni"
+
+Sanıklar ... ve ...(...) hakkında hırsızlık ve konut dokunulmazlığını bozma suçlarından verilen beraat kararlarının, o yer Cumhuriyet savcısı tarafından temyiz edilmesi üzerine Dairemiz tarafından yapılan temyiz incelemesi sonunda, 16/06/2020 tarihli, 2020/3592 E. ve 2020/5913 K. sayılı karar ile onama ve bozma kararları verilmiştir.
+Yargıtay Cumhuriyet Başsavcılığı tarafından, 16/09/2020 tarihli ve KD-2020/71777 sayılı yazı ile, sanık ... (Kaya) hakkında beraat kararı verildiği ancak mahkumiyet kararı kararı verilmediği halde, “yazılı şekilde mahkumiyet hükmü kurulması” denilmek suretiyle çelişkiye neden olunduğu gerekçesiyle ilamımızın düzeltilmesinin Dairemizden talep edildiği anlaşılmakla, 5320 sayılı Kanun'un 8/1. maddesi uyarınca yapılan incelemede;
+Dairemizin 16/06/2020 tarihli, 2020/3592 Esas ve 2020/5913 Karar sayılı ilamının 2. Numaralı kısmında sanık ...(Kaya) hakkında beraat kararı verildiği halde sehven “yazılı şekilde mahkumiyet hükmü kurulması” şeklinde maddi hata yapıldığı anlaşılmakla, 5560 Sayılı Kanunun 29.maddesi ile değişik 5320 Sayılı Kanunun 8/1.maddesi gereğince düzeltilmesi mümkün görüldüğünden, ilamın 2. Numaralı kısmında yer alan “yazılı şekilde mahkumiyet hükmü kurulması” ibaresinin “yazılı şekilde hüküm kurulması” şeklinde DÜZELTİLMESİNE, kararın diğer yönlerden aynen korunmasına, dosyanın mahkemesine iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na GÖNDERİLMESİNE, 20.10.2020 gününde oybirliğiyle karar verildi.
