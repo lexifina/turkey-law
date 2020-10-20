@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2020/15564 E. , 2020/11053 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme, hakaret, görevi yaptırmamak için direnme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Duruşmadan usulüne uygun haberdar edilmeyen kamu malına zarar verme suçundan zarar gören İçişleri Bakanlığının gerekçeli kararın tebliği üzerine hükümleri temyiz ettiği anlaşıldığından, şikayetçi kurumun 5271 sayılı CMK.nun 260/1. madde ve fıkrası uyarınca yasa yollarına başvurma hakkı bulunduğu ve temyiz isteminin kamu malına zarar verme suçundan verilen hükme yönelik olduğu belirlenerek yapılan incelemede;
+1. Sanık hakkında görevi yaptırmamak için direnme ve hakaret suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz isteminin incelenmesinde,
+Sanığın görevi yaptırmamak için direnme suçunu birden fazla memura karşı işlediği gözetilmeden hükmolunan cezada TCK’nın 43/2. maddesi gereğince artırım yapılmaması aleyhe temyiz olmadığından bozma nedeni yapılmamış; sanığın adli sicil kaydında yer alan ve tekerrüre esas alınan Bodrum (Kapatılan) 3. Sulh Ceza Mahkemesince verilmiş 14/01/2014 karar tarihli, 2010/17 esas, 2013/787 karar sayılı ilamı uyarınca verilen 3.600,00 TL adli para cezasının TCK'nın 155/1 maddesi uyarınca verilmiş olduğu, bahse konu suçun 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi uyarınca uzlaştırma kapsamına alındığı nazara alındığında ve sanığın başkaca tekerrüre esas alınabilecek sabıkası olmadığının anlaşılması karşısında, tekerrüre esas alınan bu ilam sebebi ile uyarlama yargılaması yapılarak sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanmasının ve 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye hâkimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA,
+2. Sanık hakkında kamu malına zarar verme suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelenmesine gelince,
+Kamu malına zarar verme suçu yönünden şikayetçi kurumun duruşmadan haberdar edilip iddia ve delillerini sunma ve davaya katılma olanağı sağlanarak, sanığın hukuki durumunun değerlendirilmesi gerektiği gözetilmeden, iddia hakkı kısıtlanmak suretiyle CMK.nun 233 ve 234. maddelerine aykırı davranılması,
+Bozmayı gerektirmiş, sanık ve suçtan zarar gören kurum vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı istem gibi BOZULMASINA, 20.10.2020 gününde oybirliğiyle karar verildi.
