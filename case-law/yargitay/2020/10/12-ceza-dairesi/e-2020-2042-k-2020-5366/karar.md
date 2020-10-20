@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2020/2042 E. , 2020/5366 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : CMK'nın 231/11. maddesi gereği hükmün açıklanması ile TCK'nın 85/1, 62/1. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taksirle öldürme suçundan sanık hakkında yapılan yargılama sonucunda, TCK'nın 85/1, 62. maddeleri gereğince 1 yıl 8 ay hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tabi tutulmasına dair ... Asliye Ceza Mahkemesinin 07.05.2010 tarihli ve 2007/538 esas, 2010/362 karar sayılı kararının 27.07.2010 tarihinde kesinleşmesine müteakip sanığın denetim süresi içinde 08.12.2013 tarihinde TCK'nın 179/3-2. maddesinde tanımlanan trafik güvenliğini tehlikeye sokma suçunu işlediği ve ... 1. Sulh Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 15.04.2014 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair ... ... 1. Asliye Ceza Mahkemesinin 02.03.2020 tarihli ve 2020/3 Esas,2020/379 Karar sayılı kararını kapsayan dosya incelendi.
+Dosya içeriğine göre; olay günü ... Madencilik Ltd. Şti'ye ait Keseralı Maden Ocağında çalışan ...'nın su pompasında meydana gelen arızayı gidermeye çalışırken, elektrik çarpmasına maruz kalarak ve elektrik çarpmasına bağlı kalp durması sonucu oluşan beyin anoksisi sebebiyle öldüğü olayda,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın nedenlere ilişkin temyiz itirazlarının reddi ile hükmün isteme aykırı olarak ONANMASINA, 20.10.2020 tarihinde oybirliğiyle karar verildi
