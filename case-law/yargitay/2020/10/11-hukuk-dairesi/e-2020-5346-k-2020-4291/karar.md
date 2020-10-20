@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2020/5346 E. , 2020/4291 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 1. Asliye Ticaret Mahkemesi'nce verilen 29.11.2017 tarih ve 2014/1395 E- 2017/1018 K. sayılı kararın davacı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin kısmen kabulüne dair İstanbul Bölge Adliye Mahkemesi 12. Hukuk Dairesi’nce verilen 16.01.2020 tarih ve 2018/744-2020/29 sayılı kararın Yargıtayca incelenmesi davalı ... vekili tarafından istenmiş ise de UYAP sistemi üzerinden 22.09.2020 tarihinde davalı vekili tarafından verilen temyizden vazgeçme dilekçesi de dikkate alınarak, dosyanın incelemesinin evrak üzerinde yapılmasına karar verildikten sonra dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Feragat, HMK’nın 307. maddesi uyarınca istemde bulunanın talep sonucundan vazgeçmesidir. Hükmü temyiz eden davalı vekili 22.09.2020 tarihli dilekçesi ile temyizden feragat ettiğini bildirdiğinden ve davalı vekilinin vekâletnamesinde temyizden feragat yetkisi olduğu anlaşıldığından temyiz isteminin feragat nedeniyle reddi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz isteminin feragat nedeniyle REDDİNE, dosyanın İlk Derece Mahkemesine, karardan bir örneğinin Bölge Adliye Mahkemesi’ne gönderilmesine, ödediği peşin temyiz harcının isteği halinde temyiz eden davalıya iadesine, 20.10.2020 tarihinde oybirliğiyle karar verildi.
