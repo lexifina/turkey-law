@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2020/3795 E. , 2020/8927 K.
+
+"İçtihat Metni"MAHKEMESİ : Samsun Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davalı vekili tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Trabzon İcra Hukuk Mahkemesi'nin 18/06/2019 tarih ve 2019/197 E. 2019/426 K. sayılı kararına karşı davalı vekili tarafından istinaf yoluna başvurulduğu, Samsun Bölge Adliye Mahkemesi 4. Hukuk Dairesi'nin 27/12/2019 tarih ve 2019/2781 E. 2019/3876 K. sayılı istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1. maddesi uyarınca esastan reddi kararına karşı davalı vekili tarafından temyiz yoluna başvurulduktan sonra, davacı vekilinin 09/10/2020 tarihli dilekçesi ile vekaletnamedeki yetkisine dayanarak davadan feragat ettiği anlaşıldığından, davadan feragat hakkında ilk derece mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapmaksızın iade edilmesi gerekmiştir.
+SONUÇ : Davacı vekilinin davadan feragatı hakkında ilk derece mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nun 310/3. maddesi uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, 20/10/2020 gününde oybirliğiyle karar verildi.
