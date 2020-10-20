@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2019/1203 E. , 2020/4280 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 8. Asliye Ticaret Mahkemesi'nce verilen 02.02.2016 gün ve 2014/1078-2016/41 sayılı kararı onayan Daire'nin 24.10.2018 gün ve 2017/980 - 2018/6641 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu'nun 5219 sayılı Kanun ile değişik 440/III-1 nci maddesi uyarınca 01.01.2018 tarihinden itibaren karar düzeltme sınırının 15.910,00 TL'ne yükseltilmiş olmasına ve somut olayda ise, davacı tarafça asıl dosyada 1.796,26 TL, birleşen İstanbul 9. Asliye Ticaret Mahkemesi 2014-183 E., 2015-80 K. sayılı dosyada 3.942,22 TL, birleşen İstanbul 13. Asliye Ticaret Mahkemesi 2014-1241 E., 2015-64 K. sayılı dosyada 2.665,81 TL alacak istemi ile açılan davalar yönünden mahkemece davanın reddine dair verilen kararın davacı vekilinin temyizi üzerine Dairemizce onanmış olmasına, bu miktarın yukarıda anılan Kanun hükmü uyarınca karar düzeltme sınırının altında kalmasına göre, Dairemizin 24.10.2018 tarihli kararına yönelik karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davacıya iadesine,20.10.2020 tarihinde oybirliğiyle karar verildi.
