@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2020/3273 E. , 2020/6009 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı yasaya aykırılık
+HÜKÜM : Mahkumiyet
+
+1-'2008 takvim yılında sahte fatura kullanmak' suçundan kurulan hükme yönelik temyiz talebinin incelenmesinde;
+5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafinin yerinde görülmeyen sair temyiz taleplerinin reddine, ancak;
+Dairemizin 12.09.2018 tarih ve...Karar sayılı ilamı ile bozulmasına karar verilen, yerel mahkemenin 04.04.2013 tarih ve 2012/536 Esas-2013/334 Karar sayılı hükmünün, yalnızca sanık tarafından temyiz edildiği, sanığın aleyhine temyiz talebi bulunmadığı ve 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 326/son maddesi uyarınca sanığın, ceza miktarı itibarıyla kazanılmış hakları bulunduğu gözetilmeden fazla ceza tayini,
+Yasaya aykırı, sanık müdafinin temyiz talepleri bu nedenle yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususların aynı Yasa'nın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına 5320 sayılı Kanunun 8. maddesi uyarınca uygulanmakta olan 1412 sayılı CMUK'nin 326/son maddesi uyarınca, ''sonuç cezanın bozma öncesi ceza miktarı olan 2 yıl 6 ay hapis cezasına indirilmesine'' ibaresi eklenmek suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA,
+2-'2007 takvim yılında sahte fatura kullanmak' suçundan kurulan hükme yönelik temyiz talebinin incelenmesinde;
+Sanığa yüklenen '2007 takvim yılında sahte fatura kullanmak' suçunun Kanun'daki cezasının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden diğer yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanunun 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8. maddesi gereğince DÜŞMESİNE,
+20/10/2020 tarihinde oy birliğiyle karar verildi.
