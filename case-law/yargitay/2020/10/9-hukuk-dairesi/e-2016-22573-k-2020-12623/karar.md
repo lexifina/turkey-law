@@ -1,0 +1,27 @@
+9. Hukuk Dairesi 2016/22573 E. , 2020/12623 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin davalı asıl işveren ... Belediye Başkanlığı bünyesinde alt işverenler nezdinde temizlik işçisi olarak kesintisiz çalıştığını, kayden işvereni görünen şirketin kurumla yapılan ihale ile hizmet verdiğini ve ihale süresinin bitmesi üzerine iş akdinin ihale yüklenicisi alt işveren tarafından bildirim süresine uyulmaksızın haksız olarak feshedildiğini, ancak haksız fesih nedeniyle hak etmiş olduğu tazminat ve alacakların kendisine ödenmediğini ileri sürerek kıdem tazminatı, ihbar tazminatı, yıllık izin ücreti alacağı, fazla mesai ücreti alacağı, genel tatil ücreti alacağı ile asgari geçim indirimi alacaklarının tahsiline karar verilmesini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı ... vekili, 4734 sayılı Kamu İhale Kanunu gereğince belediye sınırları içerisinde çöp toplama ve nakli, kent temizliği işinin gerçekleştirilmesi için hizmet alımı ihalesinin yapıldığı ve ihale yüklenicisi şirket ile geçerli hizmet alımı sözleşmeleri imzalandığını, davacının ... Belediye Başkanlığı’nın taraf olduğu hizmet sözleşmeleri gereğince farklı yükleniciler bünyesinde çalışmış olduğundan işe alınması ve işten çıkartılması ile ilgili olarak ... Belediyesi tarafından alınmış veya uygulanmış herhangi bir karar bulunmadığını, 6360 sayılı Kanunun 2. maddesinin 24. bendinde ... İlinde ... Belediyesi’nin mahalleleri merkez olmak üzere ... merkez ilçe sınırları içerisindeki köyler ile belediyelerden oluşan ... ilçesi ve aynı adla belediye kurulmuştur şeklinde olduğunu, ilgili Kanunun 1. maddesi gereği ... kurulduğu il belediyesi olan ... Belediye Başkanlığı'nın 30.03.2014 tarihli yerel seçimler ile Büyükşehir Belediye Başkanlığına dönüştüğünü ve bu tarihine kadar ... Belediye Başkanlığı kurulmadığını, bu nedenle ... Belediye Başkanlığı zamanında gerçekleşen çalışma ve buna bağlı alacakların 6360 sayılı yasa ile ... Büyükşehir Belediyesine devrolduğunu beyanla davanın reddini savunmuştur.
+Davalı ... vekili, davacının yüklenici firmalar bünyesinde çalıştığını, davacının tüm işçilik alacaklarında ve her türlü sosyal ve özlük haklarından ve giderlerinden yüklenici firmaların sorumlu olduğu, müvekkili idarenin, hizmet binalarında görev yapan taşeron işçilerin işe alınmasında ve de işten çıkartılmasında hiçbir yetki ve sorumluluğu bulunmadığını, dava konusu tüm talepler bakımından idarenin herhangibir sorumluluğunun bulunmadığını belirterek davanın reddini alep etmiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, davacı vekilinin 20.02.2015 havale tarihli dilekçesi ile 6360 sayılı Kanun gereği ... Belediye Başkanlığının tüzel kişiliğinin ortadan kalkması sebebiyle davanın ... Büyükşehir Belediye Başkanlığına yöneltilmesini talep etmesi üzerine 11.03.2015 tarihli ara karar ile HMK'nın 124. maddesi gereğince davacı tarafın taraf değişikliği talebi kabul edilerek ...'nın davalı olarak kabulü ve ... Belediye Başkanlığı'nın davalı taraf olmaktan çıkartılmasına karar verilmiş ve yapılan yargılama sonucunda toplanan deliller ve bilirkişi raporuna dayanılarak yazılı gerekçeyle davanın kısmen kabulüne dair karar verilmiştir.
+Temyiz :
+Karar davalı vekili tarafından yasal süresi içerisinde temyiz edilmiştir
+Gerekçe:
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Taraflar arasında, davacının asgari geçim indirimi alacağının doğru hesaplanıp hesaplanmadığı konusunda uyuşmazlık bulunmaktadır.
+Dava konusu asgari geçim indirimi alacağının hesabına ilişkin olarak mahkemece hükme esas alınan bilirkişi raporunda, davacının evli olup olmadığı, çocuğu olup olmadığı ve varsa kaç çocuğu olduğunun araştırılmadan varsayıma dayalı eksik araştırma ve inceleme ile hüküm kurulması isabetsizdir.
+Ayrıca, dosyadaki bir kısım ücret bordrolarında asgari geçim indirimi tahakkuklarının yer aldığı, davacıya yapılan maaş ödemelerini içerir banka hesap kayıtlarının da celp edilmesine rağmen değerlendirilmedikleri anlaşılmaktadır. Dosya içeriğinde yer alan söz konusu belgeler değerlendirilmeden sonuca gidilmesi doğru olmamıştır.
+Bu durumda Mahkemece yapılması gereken, dosyada yer alan bordrolarda asgari geçim indirimine ilişkin tahakkukların değerlendirilip, banka kayıtları ile davacıya asgari geçim indiriminin ödenip ödenmediği yönünde tespit yapılarak sonucuna göre davacının bordro sunulmayan ve ödeme yapıldığı ispat edilemeyen çalışma süresine göre asgari geçim indirim alacağı hakkında bir karar verilmesidir. Eksik araştırma ve inceleme ile yazılı şekilde karar verilmesi bozma sebebidir.
+3-Öte yandan, Mahkemece hüküm altına alınan alacakların net mi yoksa brüt tutarlar mı olduğunun hüküm yerinde açıkça belirtilmemesi de infazda tereddüt yaratır mahiyette bulunduğundan doğru görülmemiştir.
+Sonuç:
+Temyiz olunan kararın yukarıda yazılı sebeplerden dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 20/10/2020 tarihinde oybirliğiyle karar verildi.
