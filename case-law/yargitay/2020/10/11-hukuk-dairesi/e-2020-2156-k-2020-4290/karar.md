@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2020/2156 E. , 2020/4290 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 10. Asliye Ticaret Mahkemesi'nce verilen 25.01.2017 gün ve 2014/1072 - 2017/78 sayılı kararı bozan Daire'nin 17.12.2019 gün ve 2018/2321 - 2019/8254 sayılı kararı aleyhinde taraf vekilleri tarafından karar düzeltilmesi istenmiş ise de UYAP sistemi üzerinden 08.07.2020 tarihinde davacılar vekili tarafından verilen davadan vazgeçme dilekçesi de dikkate alınarak, dosyanın incelemesinin evrak üzerinde yapılmasına karar verildikten sonra tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Uyuşmazlık tarafların üzerinde serbestçe tasarruf edebilecekleri nitelikte olup, davadan feragat hüküm kesinleşinceye değin yapılabilir ve karşı tarafın kabulüne bağlı olmadığı gibi yapıldığı anda kesin hükmün sonuçlarını doğurur. Davacılar vekilinin davadan feragatine ilişkin beyanı davaya son veren taraf işlemi niteliğinde olup, HMK’nın 310/3. maddesi uyarınca dosyanın karar düzeltme incelemesi yapılmaksızın feragata ilişkin ek karar verilmek üzere yerel mahkemesine tetkiksiz iade edilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dava dosyasının davadan feragate ilişkin ek karar verilmek üzere HMK’nın 310/3. maddesi uyarınca yerel mahkemesine TETKİKSİZ İADESİNE, ödedikleri karar düzeltme harcının istekleri halinde karar düzeltme isteyen taraflara iadesine, 20.10.2020 tarihinde oybirliğiyle karar verildi.
