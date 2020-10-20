@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2020/897 E. , 2020/4285 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı Ankara 3. Fikri ve Sınaî Haklar Hukuk Mahkemesince verilen 07/11/2019 gün ve 2019/282-2019/487 sayılı hükmün Yargıtayca incelenmesinin davalılar vekili tarafından istenmiş ise de 29/07/2020 tarihinde davacılar vekili tarafından verilen davadan vazgeçme dilekçesi de dikkate alınarak, dosyanın incelemesinin evrak üzerinde yapılmasına karar verildikten sonra dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Mahkemece davanın kısmen kabulüne dair verilen kararın davalılar vekili tarafından temyiz edilmesi üzerine dosya Dairemize gönderilmiş olup, bu aşamada davacılar vekili Av. ...’nin UYAP sistemi üzerinden gönderilen 29.07.2020 tarihli e-imzalı dilekçesiyle davadan feragat ettiğini, yargılama gideri ve vekalet ücreti talebi bulunmadığına yönelik beyanda bulunduğu gözlenmiş olmakla, gereği görüşülüp düşünüldü.
+Uyuşmazlık, tarafların üzerinde serbestçe tasarruf edebilecekleri nitelikte olup, davadan feragat hüküm kesinleşinceye değin yapılabilir ve karşı tarafın kabulüne bağlı olmadığı gibi yapıldığı anda kesin hükmün sonuçlarını doğurur. Davacıların vekilleri marifetiyle davadan feragatine ilişkin beyanı davaya son veren taraf işlemi niteliğinde olup, HMK’nın 310/3. maddesi uyarınca dosyanın temyiz incelemesi yapılmaksızın feragata ilişkin ek karar verilmek üzere ilk derece mahkemesine tetkiksiz iade edilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dava dosyasının davadan feragate ilişkin ek karar verilmek üzere HMK’nın 310/3. maddesi uyarınca Ankara 3. Fikri ve Sınai Haklar Hukuk Mahkemesi'ne TETKİKSİZ İADESİNE, 20.10.2020 tarihinde oybirliğiyle karar verildi.
