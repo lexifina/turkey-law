@@ -1,0 +1,14 @@
+10. Ceza Dairesi 2020/5327 E. , 2020/5873 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : a) Mahkûmiyet; Mersin 3. Ağır Ceza Mahkemesi'nin 28/01/2020 tarih, 2019/101 esas ve 2020/65 karar sayılı kararı
+b) İstinaf Başvurusunun Esastan Reddi; Adana Bölge Adliye Mahkemesi 5. Ceza Dairesi'nin 05/06/2020 tarih, 2020/1022 esas ve 2020/700 karar sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hüküm sanık ve müdafii tarafından temyiz edilmekle temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanık müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteminin, 08/03/2018 tarihli Resmi Gazete'de yayınlanarak yürürlüğe giren 7079 sayılı Kanun'un 94. maddesi ile 5271 sayılı Kanun'un 299/1-1. cümlesine getirilen değişiklik uyarınca; takdiren reddine karar verilerek duruşmasız inceleme yapılmıştır.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak sanık ve müdafiinin temyiz isteminin CMK'nın 294/2. maddesi kapsamında olduğu ve hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere yönelik olarak yapılan incelemede;
+Adana Kriminal Polis Laboratuvarı Müdürlüğü’nün 28/01/2019 tarihli uzmanlık raporu ve Adli Tıp İhtisas Kurulu'nun 18/11/2019 tarihli raporu ve ekindeki tutanaklardan, tanık ...’dan ele geçirilen suça konu net 0,05 gram ağırlığındaki maddenin eroin, acetaminophen ve cafein içerdiğinin, ancak söz konusu maddenin miktarı az olduğundan miktarsal analiz yapılamadığı ve tümünün deneyde kullanıldığı belirtilmiş olduğundan; Ankara Kriminal Laboratuvarı'nın 28/01/2019 tarihli raporunun Adlî Tıp Kurumu Kimya İhtisas Dairesi'ne gönderilerek, madde içeriğinde eroin miktarının belirlenmesi halinde, bu miktarın toplam madde içindeki oranının 2313 sayılı Uyuşturucu Maddelerin Murakabesi Hakkında Kanun'un 1. maddesinde “morfin ve milhleri” (morfin ve tuzları) için belirlenen binde 2 oranından fazla olup olmadığının hesaplanması, hesaplanamıyor ise ele geçen eroinin kullanıma elverişli olup olmadığı belirlendikten sonra sonucuna göre, sanığın hukukî durumunun belirlenmesi gerekirken, yetersiz rapora dayanılarak ve eksik araştırma ile hüküm kurulması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde olduğundan, hükmün BOZULMASINA, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanık hakkındaki tahliye talebinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Mersin 3. Ağır Ceza Mahkemesi'ne; kararın bir örneğinin Adana Bölge Adliye Mahkemesi 5. Ceza Dairesi'ne gönderilmesine, 20/10/2020 tarihinde oy birliği ile karar verildi.
