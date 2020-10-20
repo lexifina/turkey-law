@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/8157 E. , 2020/5361 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : CMK'nın 231/11. maddesi gereğince hükmün açıklanması ile TCK'nın 89/5, 73/4 ve CMK'nın 223/8. maddeleri ile düşme
+
+Taksirle yaralama suçundan sanık hakkında açılan kamu davasının düşürülmesine ilişkin karar, mahalli Cumhuriyet savcısı tarafından tarafından temyiz edilmekle, dosya incelenerek, gereği düşünüldü;
+Taksirle yaralama suçundan sanık hakkında yapılan yargılama sonucunda, TCK'nın 89/4, 62/1, 53/6. maddeleri gereğince 10 ay 25 gün hapis ve 6 ay süreyle ehliyetin geri alınması ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tabi tutulmasına dair ...1. Asliye Ceza Mahkemesinin 15/04/2014 tarihli ve 2013/410 esas, 2014/194 karar sayılı kararının 04.06.2014 tarihinde kesinleşmesine müteakip sanığın denetim süresi içinde 16.07.2015 tarihinde TCK'nın 86/2-3a maddesinde tanımlanan kasten yaralama suçunu işlediği ve ...2. Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 29.01.2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanması ve şikayetten vazgeçme nedeniyle davanın düşürülmesine ilişkin karar incelendi.
+Dosya içeriğine göre; olay günü saat 12.00 sıralarında sanığın sevk ve idaresindeki otomobil ile meskun mahal içi, yedi metre genişliğindeki yolda seyir halindeyken, seyir istikametine göre sol tarafında bulunan akaryakıt istasyonuna girmek amacıyla kontrolsüzce sola dönüş yaptığı esnada, karşı yönden gelmekte olan mağdur ...'nun sevk ve idaresindeki otomobile çarpması şeklinde meydana gelen olayda,
+Yapılan yargılamaya, toplanıp yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, mahalli Cumhuriyet savcısının temyiz itirazının reddi ile hükmün isteme uygun olarak ONANMASINA, 20.10.2020 tarihinde oybirliğiyle karar verildi.
