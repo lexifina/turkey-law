@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2020/8160 E. , 2020/10360 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık
+HÜKÜM : Hükmün açıklanması ile;
+1. Sanık hakkında 2003 tarihli eylemi nedeniyle; 765 sayılı TCK'nın 504/7, 522, 59/2 maddeleri uyarınca mahkumiyet
+2. Sanık hakkında 2004 tarihli eylemi nedeniyle; 765 sayılı TCK'nın 504/7, 522, 59/2 maddeleri uyarınca mahkumiyet
+
+Sanık hakkında dolandırıcılık suçlarından Seydişehir Ağır Ceza Mahkemesi’nin 20/04/2011 tarih ve 2011/8 E. 2011/60 K. sayılı ilamı ile verilen hükmün açıklanmasının geri bırakılması kararlarının kesinleşmesinden sonra beş yıllık denetim süresi içerisinde işlediği TCK’nın 204/1 maddesinde düzenlenen “resmi belgede sahtecilik” suçundan dolayı Beyşehir 1. Asliye Ceza Mahkemesi’nin 06/10/2015 tarih ve 2015/502 E. 2015/535 K. sayılı dosyasından verilen hükmün kesinleşmesi nedeniyle yeniden duruşma açılarak Seydişehir Ağır Ceza Mahkemesi’nin 16/12/2015 tarih ve 2015/174 E. 2015/198 K. sayılı kararı ile açıklanan atılı suçlardan sanığın mahkumiyetine ilişkin hükümler, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Hükmün açıklanmasının geri bırakılmasına ilişkin kararlarının kesinleştiği 24/05/2011 tarihi ile ikinci suçun işlendiği tarih olan 25/06/2015 tarihine kadar duran zamanaşımı süresi de dikkate alınarak, 2003 ve 2004 olan suç tarihlerinden inceleme tarihine kadar suç tarihinde yürürlükte olan ve sanığın lehine bulunan 765 sayılı TCK’nın 504/7, 102/4 ve 104/2 maddelerinde öngörülen 7 yıl 6 aylık dava zamanaşımı süresinin gerçekleştiği anlaşıldığından; 5320 sayılı Kanun’un 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca hükümlerin BOZULMASI; ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Kanun’un 322. maddesinin verdiği yetkiye dayanılarak 5271 sayılı CMK’nın 223/8 maddesi gereğince sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 21/10/2020 tarihinde oybirliğiyle karar verildi.
