@@ -1,0 +1,32 @@
+T.C.
+İZMİR
+6. ASLİYE TİCARET MAHKEMESİ
+ESAS NO 2019/329 Esas
+KARAR NO : 2020/514
+DAVA : İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 18/06/2018
+KARAR TARİHİ : 21/10/2020
+Mahkememizde görülmekte olan İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; müvekkilinin davalıdan olan alacağının tahsili için Karşıyaka ... İcra Müdürlüğü'nün ... Esas sayılı dosyası ile icra takibine başlanıldığını, davalının yetki itirazında bulunması nedeni ile dosyanın Kemalpaşa İcra Müdürlüğü'nde ... Esas sayılı sırasına kaydedildiğini, örnek 7 ödeme emrinin davalıya tebliğ edildiğini davalının da süresinde icra takibine haksız ve yersiz olarak itirazda bulunarak takibi durdurduğunu, borçlu firmaya müvekkilinin firma tarafından iş güvenliği hizmeti verildiğinin sabit olduğunu, borçlunun icra takibine kötü niyetli olarak itirazda bulunduğunu ve icra takibini durdurduğunu, bu nedenlerle davalının haksız ve yersiz olarak yaptığı itirazın iptaline ve takibin devamına, davalının %40'tan aşağı olmamak üzere inkar tazminatına mahkum edilmesine, yargılama giderleri ile vekalet ücretinin davalı üzerine yükletilmesine karar verilmesini talep ve dava etmiştir.
+Kemalpaşa ... Asliye Hukuk Mahkemesi'nin 14/11/2018 tarih ve ... esas, ... karar sayılı görevsizlik kararı üzerine mahkememize gönderilen dosya mahkememizin ... E. Sırasına kaydı yapılmıştır.
+Davalıya usulüne uygun tebligat yapılmış davalı vekilinin 09/03/2020 tarihli celseye katıldığı, diğer celselerde davalı vekilinin mesleki mazeret dilekçesi ibraz ettiği, mahkememizin 14/10/2020 tarihli celsesinde davalı vekilinin mazeretinin son kez kabulüne karar verildiği, bu nedenle mahkememizin 21/10/2020 tarihli celsesinde dosyanın karar aşamasında olduğu anlaşılmakla davalı vekilinin mazeretinin REDDİNE karar verildiği anlaşılmıştır.
+Alacaklı davacı tarafından borçlu davalı aleyhine Karşıyaka ... İcra Dairesi'nin ... E. Sayılı dosyası ile icra takibi başlatıldığı ancak borçlu vekilinin yetki itirazında bulunduğu, yetki itirazının kabulü ile icra dairesinin 11/04/2018 tarihli karar tensip tutanağı ile yetkisizlik kararı verildiği, dosya kaydının kapatıldığı ve dosyanın Kemalpaşa İcra Dairelerine gönderildiği, Kemalpaşa İcra Dairesi'nin ... E. Sayılı dosyası ile davacı davalı aleyhine toplam 10.109,47 TL alacak için, icra takibi yapıldığı, ödeme emrinin 07/05/2018 tarihinde borçluya tebliği ile süresi içinde alacak ve fer'ilerine yapılan itiraz üzerine takibin durduğu görülmüştür.
+Dosya uyuşmazlık konuları ve alacak miktarı bakımından inceleme yapılmak üzere SMMM bilirkişiye tevdii edilmiş, bilirkişi ...'in ayrıntılı ve gerekçeli raporunda; davacı ile davalının ticaret siciline kayıtlı tacir oldukları, davacı yanın yasal defterlerinin açılış ve kapanış onaylarının yasal süreler içerisinde yapıldığı, davacı tarafın yasal defter kayıtlarında 27/04/2018 takip tarih itibari ile davalı tarafın 11.340,00 TL borç bakiyesinin göründüğü, bu bakiyenin 9.720,00 TL'sinin asıl alacak olarak takibe konu edildiği, takibe konu edilen tutar ile dayanak gösterilen faturaların defter kayıtları ile uyumlu olduğu ve defter kayıtlarında yer aldığının tespit edildiği belirtilmiştir.
+Dava; İİK nun 67. maddesi uyarınca itirazın iptaline ilişkindir.
+Tüm dosya kapsamı birlikte incelendiğinde; taraflar arasındaki uyuşmazlığın davalının davacıya borcu olup olmadığının tespiti ile davacının davalı aleyhine icra takibi yapmakta haklı olup olmadığı noktalarında toplandığı anlaşılmakla, mahkememizce yapılan yargılama, toplanan deliller ve bilirkişi raporuna göre ; ddavacı ile davalının ticaret siciline kayıtlı tacir oldukları, davacı yanın yasal defterlerinin açılış ve kapanış onaylarının yasal süreler içerisinde yapıldığı, davacı tarafın yasal defter kayıtlarında 27/04/2018 takip tarih itibari ile davalı tarafın 11.340,00 TL borç bakiyesinin göründüğü, bu bakiyenin 9.720,00 TL'sinin asıl alacak olarak takibe konu edildiği, takibe konu edilen tutar ile dayanak gösterilen faturaların defter kayıtları ile uyumlu olduğu ve defter kayıtlarında yer aldığı, netice olarak davacı şirketin davalı şirketten Kemalpaşa İcra Dairesi'nin ... E. Sayılı dosyasında asıl alacak miktarı olan 9.720,00 TL alacaklı olduğu anlaşılmakla davanın kısmen kabulü ile Kemalpaşa İcra Müdürlüğü'nün ... E sayılı dosyasındaki itirazın kısmen iptali ile takibin asıl alacak 9.720 tl üzerinden devamına, fazlaya ilişkin istemin reddine, asıl alacağa takip tarihinden itibaren %9,75 oranında faiz uygulanmasına, asıl alacak likit olduğundan asıl alacağın %20 si oranında davacı lehine icra inkar tazminatına hükmedilmesine, karar verilmiş olup aşağıdaki hüküm kurulmuştur.
+HÜKÜM :
+Yukarıda yazılı bulunan gerekçeye göre;
+1-Açılan davanın KISMEN KABULÜ İLE; Kemalpaşa İcra Müdürlüğü'nün ... E sayılı dosyasındaki İTİRAZIN KISMEN İPTALİ İLE TAKİBİN asıl alacak 9.720 TL üzerinden DEVAMINA, fazlaya ilişkin istemin REDDİNE
+Asıl alacağa takip tarihinden itibaren %9,75 oranında faiz uygulanmasına,
+Asıl alacak likit olduğundan asıl alacağın %20 si oranında davacı lehine icra inkar tazminatına hükmedilmesine,
+2-Alınması gereken 663,97 TL nispi ilam harcından, peşin alınan 172,65 TL nispi harcın mahsubu ile kalan 491,32 TL harcın davalıdan tahsili ile, Hazineye irat kaydına,
+3-Davacı tarafından iş bu davada sarf edilen harç, bilirkişi ücreti ve posta masrafları olmak üzere toplam 1.143,25 TL yargılama giderinin davanın kabul-red oranına göre 1.099,20 TL sinin davalıdan alınarak, davacıya verilmesine, bakiye giderin davacı üzerinde bırakılmasına,
+4-Davacının kendisini duruşmalarda vekil ile temsil ettirdiği anlaşıldığından, karar tarihinde yürürlükte bulunan AAÜT'ye göre davanın kabul oranına göre takdir ve tayin edilen 3.400,00 TL vekalet ücretinin davalıdan alınarak davacı tarafa verilmesine,
+5-Davalının kendisini duruşmalarda vekil ile temsil ettirdiği anlaşıldığından, karar tarihinde yürürlükte bulunan AAÜT'ye göre davanın red miktarına göre takdir ve tayin edilen 389,47 TL vekalet ücretinin davacıdan alınarak davalı tarafa verilmesine,
+6-Tarafların yatırdığı gider avansından kullanılmayan kısmının, karar kesinleştiğinde resen iadesine,
+Dair karar HMK 341 vd maddeleri gereğince tebliğ tarihinden itibaren iki hafta içerisinde mahkememize veya aynı nitelikteki başka yer mahkemeye verilecek dilekçe ile istinaf yoluna başvurabileceği belirtilerek davacı vekilinin yüzüne karşı açıkça okunup usulden anlatıldı.21/10/2020
+Katip ...
+e-imzalı
+Hakim ...
+e-imzalı
