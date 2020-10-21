@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2016/17900 E. , 2020/15191 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Petrol kaçakçılığı, Ulusal Marker Kaçakçılığı
+HÜKÜM : Her iki suç yönünden sanıklar ..., ..., haklarında beraat, 5015 sayılı Yasanın Ek 5/2. maddesine muhalefet suçundan sanıklar ..., ...,haklarında beraat, 5015 sayılı Yasanın Ek 5/1 maddesi ve TCK'nun 53/1 maddeleri uyarınca sanıklar ..., haklarında hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Katılan EPDK vekilinin temyiz isteminin tüm sanıklar hakkında kurulan beraat hükümlerine yönelik olduğu ve malen sorumlu vekilinin yargılama sırasında davaya konu eşya hakkında iade kararı verilmesini istemesinin davaya katılma istemi niteliğinde bulunduğu ve bu hususta bir karar verilmemesi nedeniyle CMK'nun 260. maddesi uyarınca hükmü temyiz etme hakkı bulunduğu gözetilerek;
+Hükmolunan cezanın nev'i ve miktarına göre sanık ... müdafiinin duruşmalı inceleme isteğinin reddine karar verilerek yapılan incelemede;
+Müsaderesi talep edilen suça konu akaryakıt hakkında mahallinde her zaman bir karar verilmesi mümkün görülmüştür.
+Suç tarihinde yürürlükte bulunan 5237 sayılı TCK'nun 66. maddesinin 1. fıkrasının (e) bendine göre suç için asli dava zamanaşımı süresinin 8 yıl olduğu, zamanaşımını kesen en son işlem olan sanıklar ..., ..., ..., ..., ... ve ... hakkında kurulan 09/05/2012 tarihli mahkumiyet hükmünden itibaren 8 yıllık asli dava zamanaşımının temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla, katılan EPDK vekili, katılan malen sorumlu vekili, sanıklar ... ve ... müdafiileri ile sanıklar ..., ..., ... ve ...'in temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca hükmün BOZULMASINA, anılan maddeler uyarınca tüm sanıklar hakkındaki davanın zamanaşımı nedeniyle 5271 sayılı CMK'nun 223/8. maddesine göre DÜŞÜRÜLMESİNE, suçta kullanılan el aparatı, tekne motoru ve pompa motorunun sahibine iadesine, ... isimli tanker ile denizden çıkarılıp Haydarpaşa Gümrük Müdürlüğüne teslim edilen teknenin varsa üzerindeki şerh kaldırılarak sahiplerine iadesine, 21/10/2020 tarihinde oy birliğiyle karar verildi.
