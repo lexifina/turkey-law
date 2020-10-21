@@ -1,0 +1,13 @@
+3. Hukuk Dairesi 2020/3771 E. , 2020/5946 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Y A R G I T A Y K A R A R I
+Davacı, asıl davada; davalının vekili olduğunu davalı yanca haklı sebep olmaksızın azledildiğini, davalının vekalet ücretini ödemediğini ileri sürerek şimdilik 10.000 TL alacağın davalıdan tahsiline karar verilmesini istemiştir. Birleşen davada; bilirkişi raporu ile alacağın 63.504.87 TL olduğunun tespit edildiği, bu nedenle bakiye 53.504.87 TL alacağın davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddine karar verilmesini istemiştir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1-HMK'nin 297/2. maddesi gereğince, hüküm sonucu kısmında gerekçeye ait herhangi bir söz tekrar edilmeksizin, istek sonuçlarından her biri hakkında verilen hükümle taraflara yüklenilen borç ve tanınan hakların, mümkünse sıra numarası altında birer birer açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir. Yine aynı Kanun'un 389 maddesinde de, hüküm kısmında iki tarafa yükletilen hak ve borçların tereddüde yer vermeyecek şekilde belirtilmesi zorunluluğu tekrarlanmıştır. Öte yandan davaların birleştirilmesi durumunda da, asıl ve birleşen davaların birbirinden bağımsız, müstakil davalar olması nedeniyle, birleştirilen dava dosyasının tarafları, iddia, savunma özeti, delilleri kararda belirtilip, değerlendirilip, asıl ve birleşen her bir dava için kararda ayrı ayrı hüküm kurulması gerekir. Somut olayda, asıl ve birleştirilen davalar hakkında ayrı ayrı hüküm kurulmamıştır. Bu hali ile verilen karar HMK'nin 297/2.maddesine uygun değildir.
+Mahkemece asıl ve birleşen davalar bakımından az yukarıda açıklandığı şekilde ayrı ayrı HMK'nin 297/2. maddesine uygun olarak hüküm kurulmamış olması usul ve yasaya aykırı olup,bozmayı gerektirir.
+2-Bozma nedenine göre davalının temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle temyiz olunan kararın BOZULMASINA, (2) numaralı bentte açıklanan nedenle davalının temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nın Geçici Madde 3 atfıyla 1086 sayılı HUMK'nın 440. maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içinde karar düzeltme yolu açık olmak üzere, 21/10/2020 gününde oybirliğiyle karar verildi.
