@@ -1,0 +1,15 @@
+10. Ceza Dairesi 2017/7212 E. , 2020/5987 K.
+
+"İçtihat Metni"Mahkeme : Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen temyiz itirazlarının reddiyle, ancak;
+1- Kullanıcı sanık ...’dan ele geçen madde ile ilgili ekspertiz raporunun fotokopisinin dosyada bulunmadığı anlaşıldığından; bahse konu uzmanlık raporunun aslı ya da onaylı fotokopisinin, denetime olanak sağlamak üzere dosyada bulundurulması gerektiğinin gözetilmemesi,
+Kabule göre de;
+2- UYAP sistemi üzerinden yapılan incelemede; sanık hakkında; Bursa 4. Ağır Ceza Mahkemesinin 2020/25 esas sayılı dosyasında, suç tarihi 08.10.2013 ve iddianame tarihi 04.04.2014 olan uyuşturucu madde ticareti yapma suçu nedeniyle yargılamasının yapıldığı, temyize konu dosyada ise sanığın 29.09.2013 tarihli eylemi nedeniyle 21.11.2013 tarihli iddianamesi ile kamu davası açıldığı belirlenmekle, belirtilen dosya hukuki denetime elverecek şekilde getirtilerek, suç ve iddianame tarihleri gözönüne alınarak hukuki kesinti oluşup oluşmadığı değerlendirildikten sonra, hukuki kesinti oluşmadığı anlaşılan dava derdest ise aralarındaki bağlantı nedeniyle dava dosyalarının birleştirilmesi, hüküm verilmiş ve kesinleşmiş ise dosyanın aslı ya da onaylı fotokopisinin temyiz denetimine olanak verecek şekilde getirtilerek bu dosya içine konması; tüm deliller birlikte değerlendirilip, eylemlerinin tek suç veya iki ayrı suç ya da zincirleme suç oluşturup oluşturmadığı tartışılıp değerlendirildikten sonra, zincirleme suç oluşturduğunun kabul edilmesi durumunda; ağır sonuç doğuran suç esas alınarak belirlenecek cezanın, zincirleme suç nedeniyle TCK'nın 43. maddesi gereğince artırılması ve böylece bulunacak sonuç cezanın, kesinleşen hükümdeki sonuç cezadan “fazla olması halinde” aradaki fark kadar “ek cezaya hükmolunması", aksi halde “ek ceza verilmesine yer olmadığına" karar verilmesi gerektiği gözetilmeden, eksik araştırma ile hüküm kurulması,
+3- Bursa Kriminal Polis Laboratuvarı Müdürlüğünce suç konusu maddelerden alınan şahit numunenin de müsaderesine karar verilmesi gerektiğinin gözetilmemesi,
+4- Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve 7242 sayılı Kanunla yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün BOZULMASINA, 21.10.2020 tarihinde oy birliği ile karar verildi.
