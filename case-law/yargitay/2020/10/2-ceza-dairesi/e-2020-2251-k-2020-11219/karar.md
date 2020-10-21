@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2020/2251 E. , 2020/11219 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, mühür bozma
+HÜKÜM : Beraat, ret
+
+Dosya incelenerek gereği düşünüldü:
+Sanık hakkında 05/03/2013 tarihli iddianame ile 04/09/2010 ve 27/01/2011 tarihlerinde işlediği karşılıksız yararlanma ve mühür bozma suçlarından ikişer kez cezalandırılması istemiyle dava açıldığı, mahkemenin 04/07/2013 tarihli, 2013/182 E., 2013/503 K. sayılı kararı ile atılı suçlardan bir kez hüküm kurulduğu, kararın sanık tarafından temyiz edilmesi üzerine Yargıtay 11. Ceza Dairesinin 17/02/2014 tarihli, 2013/24826 E., 2014/2693 K. sayılı kararı ile “Hakkında hüküm kurulmayan 04/09/2010 tarihli mühür bozma ve karşılıksız yararlanma suçlarından açılan kamu davası hakkında mahallinde her zaman bir karar verilmesi mümkün görülmesi” üzerine yapılan yargılama sonucunda sanığın 04/09/2010 tarihli eylemi ile ilgili olarak ilk defa hüküm kurulduğunun anlaşılması karşısında, 5235 sayılı Kanun'un 25 ve Geçici 2. maddeleri uyarınca kurulan bölge adliye mahkemelerinin, 07/11/2015 tarih ve 29525 sayılı Resmi Gazete'de yayımlanan karar uyarınca tüm yurtta 20/07/2016 tarihinde göreve başlaması, ilk derece mahkemesi hükmünün de 25/10/2019 tarihinde verilmesi karşısında, anılan hükmün CMK'nın 272. maddesi uyarınca istinaf kanun yoluna tabi olduğu, istinaf talebinin görevli ve yetkili bölge adliye mahkemesi tarafından incelenmesi gerektiğinden, sanık hakkında istinaf talebi ile ilgili karar verilmek üzere görevli ve yetkili bölge adliye mahkemesine gönderilmesi için, dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 21/10/2020 tarihinde oybirliğiyle karar verildi.
