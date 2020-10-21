@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2020/1567 E. , 2020/3582 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Davacılar ... ve diğerleri vekili Avukat ... tarafından, davalılar ... İnş. Taah. Nak. San. Tic. Ltd. Şti. ve ... aleyhine 29/09/2016 gününde verilen dilekçe ile trafik kazasına dayalı maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonucunda; davanın kısmen kabulüne dair verilen 21/02/2019 günlü kararın Yargıtay’ca incelenmesi taraflarca süresi içinde istenilmekle tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Karar, davacılar ile davalılar tarafından temyiz edildikten sonra davacılar vekili 07/02/2020 havale tarihli dilekçesi ile davadan feragat etmiştir. Feragat, 6100 sayılı HMK'nun 311'nci madde hükmü uyarınca, kesin hüküm sonuçlarını doğurduğu gibi aynı Kanun'un 309/2. maddesi uyarınca karşı tarafın kabulüne de bağlı bulunmamaktadır. Öte yandan, aynı Kanun'un 310. maddesi uyarınca davadan feragat, karar kesinleşinceye kadar her aşamada mümkündür.
+28/07/2020 tarihinde yürürlüğe giren 7251 sayılı Kanun’un 29. maddesi ile HMK’nın 310. maddesine eklenen 3. fıkraya göre ‘‘Feragat veya kabul, dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı feragat veya kabul hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir'' hükmünü içermektedir.
+Bu itibarla, davacıların davadan feragat iradesi ile ilgili ek karar verilebilmesi için dosyanın yerel mahkemesine gönderilmesine karar vermek gerekmiştir. SONUÇ: Yukarıda açıklanan nedenlerle, dava dosyasının gösterilen şekilde işlem yapılmak üzere yerel mahkemesine GÖNDERİLMESİNE 21/10/2020 gününde oy birliğiyle karar verildi.
