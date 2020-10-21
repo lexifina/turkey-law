@@ -1,0 +1,16 @@
+11. Ceza Dairesi 2017/9749 E. , 2020/6140 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Mahkumiyet
+
+1-Sanık ... hakkında 2008-2009 takvim yıllarında sahte fatura düzenleme suçundan verilen mahkumiyet hükümlerine yönelik sanık müdafinin temyiz nedenlerinin incelenmesinde;
+5237 sayılı TCK'nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışılarak değerlendirildiği, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı, incelenen dosyaya göre kurulan hükümlerde bir isabetsizlik bulunmadığı anlaşılmış, sanık müdafinin temyiz nedenleri yerinde görülmediğinden hükümlerin ONANMASINA,
+2)Sanık ... hakkında “2007 takvim yılında sahte fatura düzenleme” suçundan verilen mahkumiyet hükmüne yönelik sanık müdafinin temyiz nedenlerinin incelenmesinde:
+Sanığa yüklenen 2007 takvim yılında sahte fatura düzenleme suçunun Kanun‘daki cezasının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, en aleyhe kabulle 31.12.2007 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden diğer yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanunun 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8. maddesi gereğince DÜŞMESİNE,
+3) Sanık ... hakkında 2009 takvim yılında sahte fatura düzenleme suçundan verilen mahkumiyet hükmüne yönelik sanığın temyiz nedenlerinin incelenmesinde;
+...Cumhuriyet Başsavcılığının 15/09/2011 tarihli ve 2011/11654 esas sayılı iddianamesi ile sanık ... hakkında “2007, 2008 takvim yıllarında sahte fatura düzenleme” suçlarından açılan dava ile ilgili olarak mahallinde hüküm kurulması mümkün görülmüştür.
+Hüküm tarihinde, davanın görüldüğü yer mahkemesinin yargı çevresi dışında ... K1 Tipi Kapalı Ceza İnfaz Kurumunda başka suçtan hükümlü olduğu anlaşılan sanık ...'in, duruşmadan bağışık tutulmak isteyip istemediği sorulmadan ve bu hususta bir karar alınmadan, hükmün tefhim olunduğu oturumda hazır bulundurulması veya SEGBİS yolu ile duruşmaya katılması sağlanıp, yüzüne karşı hüküm verilmesi gerektiği gözetilmeden, yokluğunda yargılamaya devam edilip karar verilmek suretiyle 5271 sayılı CMK'nin 193 ve 196. maddelerine aykırı davranılarak savunma hakkının kısıtlanması,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA,
+21.10.2020 tarihinde oy birliğiyle karar verildi.
