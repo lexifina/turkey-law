@@ -1,0 +1,16 @@
+7. Ceza Dairesi 2017/2380 E. , 2020/15196 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Sanık ... hakkında beraat, sanık ... hakkında hükümlülük, müsadere, tasfiye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Katılan ... İdaresi vekilinin sanık ... hakkında verilen karara yönelik temyiz isteminin incelenmesinde,
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan ... İdaresi vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+II) Sanık ...'nın temyiz isteminin incelenmesinde;
+1)06.03.2014 tarihli eylem yönünden; kargo şubesinden çıkan sanık ... yönünden elinde bulunan kargo paketinde 77 adet cep telefonu ele geçirilmesi şeklinde gerçekleşen olayda, 5271 sayılı CMK'nun 116-119. maddelerinde arama kararının hangi hallerde ve ne şekilde alınacağı kanun koyucu tarafından açıkça düzenlenmiş olup, sanık ve dava konusu kaçak eşya hakkında mahkemece verilmiş bir arama kararı olmadığı gibi, gecikmesinde sakınca olduğu gerekçesiyle Cumhuriyet Savcısı tarafından da verilmiş bir yazılı arama izni ya da Cumhuriyet Savcısına ulaşılamaması nedeniyle kolluk amirince verilmiş yazılı arama emri de bulunmaması karşısında, hukuka aykırı arama sonucu ele geçen eşyanın yasak delil niteliğinde olduğu, eşyanın kaçak olmasının durumu değiştirmeyeceği nazara alındığında, Anayasa'nın 38/2, 5271 sayılı CMK'nun 206/2-a, 217/2, 230/1. madde ve fıkralarına göre, hukuka aykırı surette elde edilen delillere dayanılarak mahkumiyet hükmü kurulamayacağı gözetilerek sanığın beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Kabule göre;
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra
+uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+2) 06/03/2014 suç tarihli eylemle ilgili olarak 14/04/2014 tarihinde iddianame ile dava açılması nedeniyle hukuki kesinti gerçekleştiğinden, 16/05/2014 tarihli eylemin TCK'nun 43. maddesi kapsamında kalmadığı anlaşılmakla sanığın ayrı ayrı cezalandırılması yerine yazılı şekilde TCK'nın 43. maddesinin uygulanması suretiyle eksik ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 21.10.2020 tarihinde oy birliğiyle karar verildi.
