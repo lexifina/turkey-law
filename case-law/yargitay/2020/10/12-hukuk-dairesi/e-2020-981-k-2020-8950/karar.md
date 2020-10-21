@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2020/981 E. , 2020/8950 K.
+
+"İçtihat Metni"MAHKEMESİ : Bursa Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Kambiyo senetleri illetten mücerret olup, borca itirazda itfa itirazı İİK.'nun 169/a maddesinde belirtilen belgelerle ispatı mümkün ise de; alacaklı vekili tarafından dosyaya sunulan 11/03/2019 tarihli bilirkişi raporuna beyan dilekçesinde borcun raporda belirtilen miktarda olduğunu beyan edip istinaf ve temyiz aşamalarında da bu hususu belirttiğinin anlaşılmasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nin 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nin 370. maddeleri uyarınca ONANMASINA, harç alınmasına yer olmadığına, 21/10/2020 gününde oy birliğiyle karar verildi.
