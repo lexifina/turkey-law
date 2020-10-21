@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/25574 E. , 2020/10296 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : TCK'nın 210/1, 204/1, 62, 53, 51 ve 158/1-f, 62, 52/2, 53 maddeleri gereğince mahkumiyet
+
+Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın müşteki ...’dan aldığı mallar karşılığında suça konu 7.380 TL bedelli çalıntı çeki verdiği, müştekinin çeki cirolayarak bankaya ibraz ettiğinde çalıntı olduğunun anlaşıldığı bu suretle sanığın üzerine atılı suçları işlediğinin iddia edildiği olayda; sanığın savunması, müşteki beyanları, bilirkişi raporu ile dosya kapsamından sanığın üzerine atılı suçları işlediğine yönelik mahkeme kabulünde bir isabetsizlik görülmemiş, 5237 sayılı TCK’nın 158. maddesinin 1. fıkrasının (e), (f) (j) ve (k) bentlerinde sayılan hallerde, adli para cezası belirlenirken, tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde asgari bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı kanunun 52. maddesi uyarınca, 20-100 TL arasında takdir olunacak miktarın çarpılması suretiyle tespit edilmesi gerektiği gözetilmeden, adli para cezasına esas alınması gereken tam gün sayısının eksik belirlenmesi suretiyle, sanık hakkında eksik adli para cezası tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 21/10/2020 tarihinde oybirliği ile karar verildi.
