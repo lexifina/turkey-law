@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2019/250 E. , 2020/10409 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 52/2, 53. maddeleri gereğince mahkûmiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın üzerine atılı TCK 157/1. maddesinde düzenlenen basit dolandırıcılık suçunun uzlaştırmaya tabi olduğu, dosyanın uzlaşma bürosuna gönderildiği ancak usulüne uygun uzlaşma teklifine rağmen tarafların uzlaşamadıkları belirlenerek yapılan incelemede;
+Müşteki ...’nun .... Kuyumculuk isimli işyerini işlettiği, sanığın suç tarihinde müştekinin işyerine geldiği ve 22 ayar görünümlü dört adet bileziği satmak istediği, katılanın 22 ayar üzerinden bilezikleri gider pusulası düzenleyerek satın aldığı, müştekinin bilezikleri satın aldıktan sonra altın değerinden anlayan kişilere incelettiğinde bileziklerin düşük ayarlı olarak imal edilip üzerlerine 22 ayar damgası vurulduğunu öğrendiği, bu şekilde sanığın müştekiye düşük ayar altın satarak müştekiyi dolandırdığı iddia edilen olayda; sanığın suçlamayı kabul etmeyen beyanlarının aksine, müştekinin ve tanıkların beyanları, müşteki tarafça düzenlenmiş sanık tarafından imzalı 17/05/2011 tarihli gider pusulası, dört adet bileziğin gövdelerinde 22 ayar altın olduğuna dair patent olmasına rağmen ayar taşıyla yapılan inceme neticesinde 18 ayar altından imal edildiğini tespit eden 13/06/2011 tarihli bilirkişi raporu, kolluk tutanakları, uzlaştırma raporu, tüm deliller gözetilerek; sanığın üzerine atılı dolandırıcılık suçunun sanık tarafından işlendiği sabit olmakla hileli davranışlarla aldatarak katılanın zararına kendi yararına haksız menfaat sağladığı anlaşılan sanığın mahkumiyetine yönelik mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın temyiz itirazlarının reddiyle; hükmün ONANMASINA, 21/10/2020 tarihinde oy birliğiyle karar verildi.
