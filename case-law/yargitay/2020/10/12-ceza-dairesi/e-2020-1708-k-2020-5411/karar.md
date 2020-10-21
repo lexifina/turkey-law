@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2020/1708 E. , 2020/5411 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Uygulama : TCK’nın 73, CMK’nın 223/8. maddesi gereğince düşme
+
+Taksirle yaralama suçundan sanıklar hakkında açılan kamu davanın düşürülmesine ilişkin hüküm katılan vekili temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanık ...'ün... Devlet Hastanesinde kadın hastalıkları ve doğum uzmanı hekimi olarak, sanık ...'in doğumhanede görevli ameliyat hemşiresi, sanık ...'nın da ameliyat ebesi olarak görev yaptıkları, katılan ...'ın 13/04/2010 tarihinde... Devlet Hastanesinde miadında gebe ve ağrılı myom endikasyonu ile sezaryen ameliyata alındığı, ... 10 olan canlı bir bebek doğurtulduğu, aynı zamanda kişinin myomlarına yönelik operasyon uygulandığı, 16/04/2010 tarihinde kişide ani kusma ve mide ağrısı nedeniyle cerrahi konsültasyon istendiği, akut sigmoid torsiyonu düşünülerek ... Hastanesine sevk edildiği, sevk edildiği merkezde akut batin ön tanısı ile 18.04.2010 tarihinde ameliyata alındığı, ameliyat gözleminde sol üst kadranda yabancı cisim (pet) tespit edildiğinin anlaşıldığı, ilk ameliyat sebebiyle katılanın basit tıbbi müdahale ile giderilemez, hayati tehlike geçirecek şekilde yaralandığı, katılanın ameliyat sonrası 21.04.2010 tarihine kadar tedavisinin ... hastanesinde devam ettiği, 22.04.2010 tarihinde tedavisinin sona ermesi nedeniyle...‘ye döndüğü, 18.04.2010 tarihinde yabancı cisim unutulduğunu öğrendiğinin anlaşılması karşısında;
+Taksirle yaralama suçunun TCK'nın 89/5. maddesi uyarınca takibinin şikayete tabi olduğu ve dosya içeriğine göre şikayetin TCK'nın 73/1. madde ve fıkrasında öngörülen 6 aylık süre geçtikten sonra 31.03.2011 tarihinde şikayet ettiği anlaşılmakla;
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin bilinçli taksir koşullarının oluştuğuna yönelik temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 21/10/2020 tarihinde oybirliğiyle karar verildi.
