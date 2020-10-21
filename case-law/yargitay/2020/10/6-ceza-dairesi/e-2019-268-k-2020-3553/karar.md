@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2019/268 E. , 2020/3553 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+Bakırköy 1. Çocuk Ağır Ceza Mahkemesinin 2017/11 Esas, 2018/235 Karar sayılı ilâmı ile yağma suçundan verilen mahkûmiyet hükmüne karşı, sanıklar ... ve ... savunmanlarının CMK'nin 272 ve müteakip maddeleri uyarınca istinaf kanun yoluna başvurmaları üzerine; İstanbul Bölge Adliye Mahkemesi 6. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 02.10.2018 gün, 2018/2122 Esas, 2018/2192 Karar sayılı "Esastan ret (eleştiri ile)" kararına karşı, sanıklar ... ve ... savunmanları tarafından usûlüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçelerinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hâkimler Kurulunun takdirine göre; sanıklar ... ve ... hakkında kurulan hükmün usûl ve mevzuata uygun olduğu gerekçesiyle, “İstinaf isteminin esastan reddine (eleştiri ile)” dair verilen kararda hukuka aykırılık bulunmadığından, sanıklar ... ve ... savunmanlarının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, İstanbul Bölge Adliye Mahkemesi 6. Ceza Dairesinin 2018/2122 Esas, 2018/2192 Karar sayılı "İstinaf Başvurusunun Esastan Reddi'' hükmünün istem gibi ONANMASINA, 5271 sayılı CMK'nin 7165 Sayılı Kanun ile değişik 304. maddesi gereğince, dosyanın Bakırköy 1. Çocuk Ağır Ceza Mahkemesine gönderilmesine, 21.10.2020 tarihinde oy birliğiyle karar verildi.
