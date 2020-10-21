@@ -1,0 +1,15 @@
+10. Ceza Dairesi 2016/1618 E. , 2020/5990 K.
+
+"İçtihat Metni"Mahkeme : Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Aralarında bağlantı bulunması nedeniyle, Dairemizin 2017/6077 esas sırasında kayıtlı bulunan Bursa 1. Ağır Ceza Mahkemesinin 25/03/2014 tarih, 2014/65 esas ve 2014/107 karar sayılı dosyası ile birlikte incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+A- Sanık ... hakkında uyuşturucu madde ticareti yapma suçundan kurulan mahkûmiyet hükmünün incelenmesinde:
+Hükümden sonra UYAP aracılığı ile MERNİS'ten çıkartılan dosyaya konulan nüfus kaydında sanığın 09.10.2020 tarihinde öldüğü belirtildiğinden, bu hususun mahkemece araştırılarak, ölmüş olduğunun tespiti halinde hakkındaki kamu davasının 5237 sayılı TCK'nın 64/1. maddesi uyarınca düşmesine karar verilmesinde zorunluluk bulunması, bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin, CMUK'nın 321. maddeleri uyarınca hükmün BOZULMASINA,
+B- Sanık ... hakkında uyuşturucu madde ticareti yapma suçundan kurulan mahkûmiyet hükmünün incelenmesinde:
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- UYAP sistemi üzerinden yapılan incelemede; sanık ... hakkında; Dairemizin 2017/6077 esas sırasında kayıtlı bulunan; Bursa 1. Ağır Ceza Mahkemesinin 25/03/2014 tarih, 2014/65 esas ve 2014/107 karar sayılı dosyasında, suç tarihi 13.10.2013 ve iddianame tarihi 03.02.2014 olan uyuşturucu madde ticareti yapma suçu nedeniyle yargılamanın yapıldığı belirlenmekle, suç tarihleri ve iddianame tarihlerine göre hukuki kesinti oluşmadığı anlaşılmakla, aralarındaki bağlantı nedeniyle dava dosyalarının birleştirilmesi, tüm deliller birlikte değerlendirilip, eylemlerinin tek suç veya iki ayrı suç ya da zincirleme suç oluşturup oluşturmadığı tartışılıp değerlendirildikten sonra, zincirleme suç oluşturduğunun kabul edilmesi durumunda; ağır sonuç doğuran suç esas alınarak belirlenecek cezanın, zincirleme suç nedeniyle TCK'nın 43. maddesi gereğince artırılarak karar verilmesi gerektiği gözetilmeden, eksik araştırma ile hüküm kurulması,
+2- Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve 7242 sayılı Kanunla yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün BOZULMASINA, 21.10.2020 tarihinde oy birliği ile karar verildi.
