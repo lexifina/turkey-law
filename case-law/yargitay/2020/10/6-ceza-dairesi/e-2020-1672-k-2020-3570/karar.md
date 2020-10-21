@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2020/1672 E. , 2020/3570 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf isteminin esastan reddi
+
+Kocaeli 3. Ağır Ceza Mahkemesinin 2019/189 Esas, 2020/46 Karar sayılı ilamı ile nitelikli yağma ve kasten yaralama suçlarından verilen mahkumiyet hükmüne karşı, sanık ... ve savunmanının CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Sakarya Bölge Adliye Mahkemesi 4. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 02.03.2020 gün, 2020/465 Esas, 2020/512 Karar sayılı "Esastan red" kararına karşı, sanık ... savunmanı tarafından usulüne uygun olarak açılan temyiz davası üzerine,temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf başvurusunun esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... savunmanının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, Sakarya Bölge Adliye Mahkemesi 4. Ceza Dairesinin 02.03.2020 gün, 2020/465 Esas, 2020/512 Karar sayılı "İstinaf Başvurusunun Esastan Reddi” hükmünün tebliğnameye uygun olarak ONANMASINA, CMK'nin 7165 sayılı Kanun ile değişik 304. maddesi gereğince, dosyanın Kocaeli 3. Ağır Ceza Mahkemesine gönderilmesine, 21.10.2020 tarihinde oy birliğiyle karar verildi.
