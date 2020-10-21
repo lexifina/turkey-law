@@ -1,0 +1,12 @@
+16. Hukuk Dairesi 2017/184 E. , 2020/4486 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO TESPİTİNE İTİRAZ
+KANUN YOLU: TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- 7201 sayılı Tebligat Kanunu’nun 10/1. maddesi gereğince tebligat, muhatabın bilinen en son adresinde yapılır. Aynı maddenin 2. fıkrasına göre ise, bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat bu adrese yapılır. Dolayısıyla, muhataba önce bilinen en son adresi esas alınarak tebligat çıkartılmalı, bu tebligat yapılırken Tebligat Kanunu’nun 21/1. maddesi hükmü göz önüne alınmalı, adres tebligata elverişli değilse ya da tebligat yapılamazsa o zaman adres kayıt sistemindeki adresine önce mernis şerhi düşülmeksizin tebligat çıkartılmalı, bila ikmal dönmesi durumunda aynı adrese mernis adresi olduğuna ilişkin şerh düşülmek suretiyle 7201 sayılı Yasa'nın 21/2. maddesi uyarınca tebligat yapılmalıdır.
+Somut olayda; davalı ... mirasçılarından ..., ..., ... ve ...’a gerekçeli kararın tebliği tebligat adresinin mernis adresi olduğu şerhi konularak doğrudan Tebligat Kanunu’nun 21/2. maddesi uyarınca yapılmış olup, söz konusu tebligatın, yukarıda açıklanan ilke ve kurallara aykırı şekilde yapılmış olması nedeniyle usulsüz olduğu açıktır. Bu nedenle, gerekçeli kararın adı geçen kişilere 7201 sayılı Tebligat Kanunu ve Tebligat Kanunun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenilmesi,
+2- Dava konusu taşınmazların kadastro tutanaklarının edinme sebeplerinde sözü edilen Havza Asliye Hukuk Mahkemesi’nin 1966/276 Esas sayılı dava dosyasının aslının,
+3- Dosya arasında bulunan mera sicil defterinin incelenmesinde; eldeki dosyada dava konusu olan taşınmazların, mera siciline 20.10.1987 tarihinde kaydedildikleri anlaşıldığından, taşınmazların mera siciline kaydedilme nedeni ile buna ilişkin tüm bilgi ve belgelerin (hükmen tescil edilmiş iseler, hükmen tescile esas dava dosyasının aslının) Tapu ve Kadastro Müdürlüklerinden getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 21.10.2020 gününde oybirliğiyle karar verildi.
