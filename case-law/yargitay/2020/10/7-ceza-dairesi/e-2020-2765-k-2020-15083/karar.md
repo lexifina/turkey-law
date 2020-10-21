@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2020/2765 E. , 2020/15083 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Beraat, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) ... vekilinin temyiz talebi üzerine yapılan incelemede;
+Suç tarihi ve ele geçen eşyanın niteliğine göre suçtan doğrudan zarar görmeyen, davaya katılma ve hükmü temyize yetkisi bulunmayan ... vekilinin vaki temyiz inceleme isteğinin 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi gereğince REDDİNE,
+II)Katılan ... İdaresi adına Hazine vekilinin ve o yer Cumhuriyet Savcısının temyiz talebi üzerine yapılan incelemede ise;
+10.01.2014 tarihli olay tutanağına göre, ... Büfe isimli işyerinde kaçak sigara satışı yapıldığı bilgisi edinilmesi üzerine söz konusu büfeye gidildiği, içeride bulunan sanık ...'e işyeri içerisinde kaçak sigara olup olmadığı sorulduğunda tezgah altındaki siyah poşet içerisinde bulunan toplam 88 paket gümrük kaçağı sigarayı rızası ile teslim ettiği, sanık ...'in 09/06/2014 tarihinde mahkemede alınan savunmasında işyerinin arkadaşına ait olduğunu, buraya çay içmek için gittiğini ve kendi kullanımı için aldığı poşet içerisinde bulunan sigaraları da tezgahın altına koyduğunu savunduğu olayda; sanığın arama sırasında işyerinde tek başına bulunması, mahkemede dinlenen tutanak tanıklarının aynı büfeye birçok kez kaçak sigara satışı yapıldığı ihbarı üzerine gidildiği ve ele geçirilen sigaralardan dolayı sanık hakkında işlem yapıldığını beyan etmeleri, sanığın yapılan UYAP sorgusunda da sanık hakkında aynı büfede kaçak sigara satmaktan dolayı açılan birçok dosya olduğunun görüldüğü, mahkemede dinlenen ... isimli kişinin de o tarihte işyeri sahibinin kendisi olduğunu fakat sanığın emaneten sigara bırakıp bırakmadığını hatırlamadığı yönündeki beyanı karşısında, sanığın ... Büfe isimli işyerinin çalışanı olduğunun ve ele geçirilen sigaraları ticari mahiyette bulundurduğunun kabulü ile mahkumiyeti yerine dosya kapsamına ve oluşa uymayan gerekçelerle sanığın beraatına karar verilmesi,
+Yasaya aykırı olup, katılan ... İdaresi adına Hazine vekilinin ve o yer Cumhuriyet Savcısının temyiz itirazları bu itibarlarla yerinde görüldüğünden 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 21.10.2020 tarihinde oy birliğiyle karar verildi.
