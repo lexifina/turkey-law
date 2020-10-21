@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2020/1409 E. , 2020/2467 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs etmek
+HÜKÜM : TCK'nin 81, 35, 62, 53, 58, 54. maddeleri uyarınca; 8 yıl 4 ay hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Oluşa ve dosya kapsamına göre, sanık ...’in önce iple boğmaya çalıştığı, ardından mağdurun bayılmasını fırsat bilerek cam bardak alıp kırdığı ve kırık cam parçalarıyla boynundan vokal kort ödemi ve kesici alet ile meydana gelen boyundaki kas kesisine, ayrıca yüzde sabit ize neden olacak şekilde mağdur ...’yi yaraladığı olayda; teşebbüs nedeniyle 9 yıldan 15 yıla kadar hapis cezası öngören 5237 sayılı TCK'nin 35. maddesi ile yapılan uygulama sırasında, meydana gelen zarar ve tehlikenin ağırlığı birlikte gözetilerek daha makul oranda teşdide gidilmesi yerine yazılı şekilde 10 yıl hapis cezasına hükmolunması suretiyle eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanık ... hakkında mağdur ...’ye yönelik kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilmiş ve reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri ve düzeltme nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin; hükmün usul ve yasaya aykırı olduğuna ilişkin ve yerinde görülmeyen sair temyiz itirazlarının reddiyle,
+Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 E. ve 2015/85 K. sayılı kararı ile TCK'nin 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu madde ile yaptığı uygulama kanuna aykırı ise de, bu husus yeniden yargılama yapılmasını gerektirmediğinden, CMUK'un 322. maddesinin tanıdığı yetkiye dayanılarak hüküm fıkrasının mahsus bölümünde yer alan TCK'nin 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek TCK'nin 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN, hükmün kısmen tebliğnamedeki düşünceye uygun olarak ONANMASINA, 21/10/2020 gününde oybirliği ile karar verildi.
