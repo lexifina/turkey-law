@@ -1,0 +1,17 @@
+16. Ceza Dairesi 2020/637 E. , 2020/5210 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Aksaray 2. Ağır Ceza Mahkemesinin 30.07.2019 tarih ve 2018/265 - 2019/267 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 53, 58/9,63 maddeleri uyarınca mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı,başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Sanığın duruşmalı inceleme talebinin yasal şartları oluşmadığından CMK'nın 299. maddesi gereğince REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler, gerekçe içeriği ve sanığın gazete aboneliğinin örgütsel faaliyet olarak değerlendirilemeyeceği kabul edilerek yapılan incelemede;
+1-)Mahkeme kararlarının Yargıtay denetimine olanak verecek biçimde, sanıkları, mağdurları, Cumhuriyet savcısı ve herkesi inandıracak şekilde olması, Yargıtayın tutarlılık denetimini yapabilmesi için kararın dayandığı tüm verilerin, bu verilere mahkeme tarafından ulaşılan sonuçların; iddia, savunma ve tanık anlatımlarına ilişkin değerlendirmelerin açık olarak gerekçeye yansıtılması, bu suretle dava konusu eylemin oluşup oluşmadığı, oluşmuş ise suç olarak tanımlanıp tanımlanmayacağı konusundaki mahkeme kabulünün duraksamaya yol açmayacak biçimde karar yerinde gösterilmesi gerekirken; İlk Derece Mahkemesinin gerekçeli kararında anılan ilkelere de uymayarak, hangi delillere dayandığını da açıklamadan özellikle ''sanığın örgütün faaliyetlerine aktif şekilde katıldığı'' şeklindeki soyut kabulü ile Avrupa İnsan Hakları Sözleşmesinin 6/1, T.C. Anayasasının 141/2, CMK'nın 34/1 ve 230/1-c maddelerine de aykırılık oluşturacak biçimde gerekçesiz hüküm kurulması,
+2)Yargılamaya esas teşkil eden dosyanın, Aksaray 2. Ağır Ceza Mahkemesinin 2017/208 Esas sayılı dosyasında tefrik edildiği, iddianameye esas teşkil eden ve gerekçeli kararda isimleri belirtilen bir kısım tanıkların beyanlarının dosya içerisine alınmadığı anlaşılmakla, öncelikle adı geçen tanık ifadelerinin onaylı örneklerinin dosya içerisine getirtilmesi, gerekirse tanık sıfatıyla dinlenmeleri, tüm bu bilgi ve belgelerin duruşmada sanık ve müdafiine okunarak sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma sonucunda yazılı şekilde hüküm kurulması,
+3)Kabul ve Uygulamaya göre;
+Dosya arasında bulunup 5070 sayılı Elektronik İmza Kanununun 5 ve 22. maddeleri gereğince elektronik imza ile imzalandığı belirtildiği halde karar tutanağının 42107 sicil nolu Konya Bölge Adliye Mahkemesi 2. Ceza Dairesi Başkanı tarafından elektronik olarak imzalanmaması,
+Kanuna aykırı, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeksizin hükmün öncelikle bu sebepten dolayı CMK'nın 302/2. maddesi uyarınca BOZULMASINA, sanığın tutuklulukta geçirdiği süre, atılı suç için kanun maddelerinde öngörülen ceza miktarı ve bozma nedeni gözetilerek tutukluluk halinin devamına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Aksaray 2. Ağır Ceza Mahkemesine, kararın bir örneğinin Konya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.10.2020 tarihinde oybirliğiyle karar verildi.
