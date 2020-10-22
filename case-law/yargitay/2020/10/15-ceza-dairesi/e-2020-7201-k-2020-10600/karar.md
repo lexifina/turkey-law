@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2020/7201 E. , 2020/10600 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Yargıtay 15. Ceza Dairesi'nin 04/02/2019 tarih, 2018/2578 Esas - 2019/324 Karar sayılı bozma ilamına direnilmesine, sanığın her iki suçtan CMK’nın 223/2-e maddesi uyarınca ayrı ayrı beraatine
+
+Nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından sanığın beratine ilişkin hükümler katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+02/12/2016 gün ve 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 38. maddesi ile 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanuna; (1) Bölge adliye mahkemelerinin göreve başlama tarihinden önce verilen kararlarla ilgili Yargıtay Ceza Daireleri tarafından verilen bozma kararları üzerine mahkemelerce verilen direnme kararları, kararına direnilen daireye gönderilir. (2) Bu Kanunun yürürlüğe girdiği tarih itibarıyla Yargıtay Ceza Genel Kurulunda bulunan dosyalar kararına direnilen daireye gönderilir. (3) Daire, mümkün olan en kısa sürede direnme kararını inceler ve yerinde görürse kararını düzeltir; görmezse dosyayı Yargıtay Ceza Genel Kuruluna gönderir" biçiminde geçici 10. madde eklenerek direnme üzerine gelen, dosya yeniden okunarak gereği görüşülüp düşünüldü;
+Dosya içeriği ve Yargıtay 15. Ceza Dairesi'nin kararındaki gerekçeye göre İstanbul 12. Ağır Ceza Mahkemesinin 11/06/2019 tarih ve 2019/122 Esas - 2019/299 Karar sayılı direnme hükmü yerinde görülmediğinden, 6763 sayılı Kanunun 38. maddesi ile eklenen 5320 sayılı Kanunun geçici 10. maddesi ile Yargıtay Kanununun 15/1. maddesi gereğince direnme konusunda karar verilmek üzere dosyanın Yargıtay Ceza Genel Kuruluna gönderilmek üzere Cumhuriyet Başsavcılığına TEVDİİNE, 22.10.2020 tarihinde oy birliği ile karar verildi.
