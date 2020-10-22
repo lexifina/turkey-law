@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2019/89 E. , 2020/10420 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nun 157/1, 62, 52, 52/4, 53. maddeleri uyarınca ayrı ayrı mahkumiyet
+
+Dolandırıcılık suçundan sanıkların mahkumiyetine ilişkin hükümler sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Dairemizin 07/03/2017 tarihli bozma ilamı üzerine dosyanın uzlaşma bürosuna gönderildiği ancak usulüne uygun uzlaşma teklifine rağmen tarafların uzlaşamadıkları belirlenerek yapılan incelemede;
+Yurt dışına çıkma yasağı bulunan katılanın, yurt dışına gitmek için, sanıklarla görüştüğü, sanıkların kısa sürede yurt dışına gönderebileceklerini söylemeleri üzerine katılanın sanıklara farklı tarihlerde 4.900 USD ve 500 Euro verdiği, sanıkların vaadini yerine getirmediği iddia olunan olayda; sanıkların savunmaları, katılan beyanları ve dosyadaki tüm deliller gözetilerek atılı suçun sanıklar tarafından işlendiği sabit olmakla, bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik görülmemiş, tebliğnamede belirtilen bozma düşüncelerine iştirak edilmemiştir.
+Sanıkların katılandan farklı tarihlerde zincirleme şekilde para almış olması karşısında TCK 43. madde hükümlerinin uygulanması gerekirken uygulanmamış olması ayrıca tekerrüre esas sabıkası bulunan sanık ... hakkında TCK 58 madde gereği tekerrür hükümlerinin uygulanmamış olması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıkların sair temyiz itirazlarının reddine; ancak,
+Hapis cezası alt sınırdan tayin olunduğu halde ayrıca yasal ve yeterli gerekçe gösterilmeden aynı gerekçeyle adli para cezasına esas alınması gereken tam gün sayısının alt sınırdan uzaklaşılarak belirlenmesi suretiyle, sanıklar hakkında fazla adli para cezası tayini,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 6723 sayılı Kanun’un 33. maddesi ile değişik 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasına ilişkin sırasıyla “500 gün”, “416 gün” ve “8320 TL” adli para cezası ibarelerinin tamamen çıkartılarak yerlerine, sırasıyla “5 gün”, “4 gün” ve “80 TL“ adli para cezası ibarelerinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 22/10/2020 tarihinde oy birliğiyle karar verildi.
