@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2018/3369 E. , 2020/6176 K.
+
+"İçtihat Metni"
+
+İNCELENEN KARARIN;
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Beraat
+
+1-Sanığın yetkilisi olduğu...isimli iş yerinde katılan adına sahte abonelik sözleşmeleri ile hat çıkartmak suretiyle özel belgede sahtecilik suçunu işlediği iddiası ile açılan kamu davasında; abonelik sözleşmelerinin sanığın iş yerinde düzenlendiği, bilirkişi raporuna göre imzaların katılana ait olmadığının tespit edildiği ve suçtan elde edilecek menfaatin GSM bayii işleten sanığa ait olduğu gözetildiğinde suçun sübut bulduğu; hükümden önce 19.02.2014 tarih ve 28918 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5809 sayılı Elektronik Haberleşme Kanunu’nun 104 ve 105. maddeleri ile değişik 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan 56. maddesinin 4. fıkrasındaki "Kişinin bilgisi ve rızası dışında işletmeci veya adına iş yapan temsilci tarafından abonelik tesisi, işlemi veya elektronik kimlik bilgisini haiz cihazların kayıt işlemi yapılamaz ve yaptırılamaz ve bunlar kullanılamaz" ve 5. fıkrasındaki "Gerçeğe aykırı evrak düzenlemek veya değiştirmek suretiyle kişinin bilgi ve rızası dışında tesis edilmiş olan abonelikler kullanılamaz" hükmü karşısında; usulüne uygun ön ödeme önerisine uymayan sanığın özel hüküm niteliğinde bulunan 5809 sayılı Elektronik Haberleşme Kanunu'nun 56. maddesi kapsamında cezalandırılması gerekirken beraatine karar verilmesi yasaya aykırı,
+2-Sanığa isnat edilen ve adli para cezasını gerektiren 5809 sayılı Elektronik Haberleşme Kanunu'nun 56. maddesinde düzenlenen suç bakımından dolayı hükümden sonra, 19.08.2020 tarihinde 31218 sayılı Resmi Gazete’de yayımlanan Anayasa Mahkemesi’nin 25.06.2020 tarih ve 2020/16 esas ve 2020/33 sayılı kararı ile 5271 sayılı Ceza Muhakemesi Kanunu’na 17.10.2019 tarihli 7188 sayılı Kanunu’nun 31. maddesiyle eklenen geçici 5. maddesinin (d) bendinde yer alan “kovuşturma evresine geçilmiş” ibaresinin, aynı bentte yer alan “basit yargılama usulü” ibaresi bakımından Anayasa’ya aykırı bulunarak iptal edilmiş olması nedeniyle, sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılanın temyiz talebi bu nedenlerle yerinde görülmüş olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 22.10.2020 tarihinde oy birliğiyle karar verildi.
