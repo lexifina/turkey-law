@@ -1,0 +1,31 @@
+T.C.
+İSTANBUL
+2. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO:2020/586 Esas
+KARAR NO:2020/442
+
+DAVA: Menfi Tespit (Kıymetli Evraktan Kaynaklanan)
+DAVA TARİHİ: 21/10/2020
+KARAR TARİHİ: 22/10/2020
+
+Mahkememizde görülmekte olan Menfi Tespit (Kıymetli Evraktan Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; Müvekkillerinden davacı ...' nin, davalılardan ... tarafından işletilen ''...'' unvanlı şahıs işletmesinden 04/10/2018 tarihinde 3 ay kullanmak üzere ... plakalı aracı kiraladığını, müvekkilinden araç kiralarken 5.000,00 TL kapora alındığını ve ayrıca müvekkiline sözleşme belgeleri arasında kendisinin kefil olarak yer aldığı müvekkilinin sahibi ve yetkilisi olduğu şirketi olan diğer davacı ....Ltd. Şti' nin borçlu olarak yer aldığı vade, tutar, senet lehtarı ve diğer kısımları boş olan bono imzalatıldığını, müvekkilinin kira sözleşmesi ve diğer evraklar arasında bu bonoyu da imzaladığını, davalı ... tarafından müvekkilleri adına araç kiralama süresine ilişkin kesilen toplam fatura tutarının 12.061,49 TL olup bu bedelin araç kiralama bedelinin toplam tutarı olduğunu, müvekkillerinin başta ödenen 5.000,00 TL kapora ve banka yoluyla ödenen 8.000,00 TL olmak üzere toplamda 13.000,00 TL araç kiralama bedeline ilişkin olarak davalı ...' a ödeme yaptıklarını ve 3 aylık kira süresi bitiminde aracın davalı ...' a hasarsız bir şekilde teslim edildiğini, davalı ... tarafından ekstra borca ilişkin müvekkiline resmi olmayan 14/01/2019 tarihli proforma keşide ederek verdiğini, aracın aylık kiralama bedeli günlük kiralama birim fiyatı tutarı 113,60 TL olup aylık kira bedelinin bu şekilde KDV dahil 4.021,44 TL iken ve davacı tarafından bu birim fiyat üzerinden toplam 90 günlük resmi fatura kesilmişken, davalının bir anda kendiliğinden araç kiralama bedelini KDV hariç 6.000,00 TL' ye yükselttiğini ayrıca yine aracın herhangi bir hasarı olmadığı halde müvekkiline 5.000,00 TL hasar bedeli, 5.000,00 TL değer kaybı ve 5.000,00 TL sözleşme ihlal bedeli ve sair kalemler eklenmek suretiyle haksız ve hukuktan yoksun şekilde müvekkilinin ödediği 13.000,00 TL dışında fazladan 29.060,30 TL borç çıkardığını, müvekkilleri hakkında ....İcra Müdürlüğü'nün ... Esas sayılı dosyası üzerinden icra takibi açıldığını, bu şekilde davalıların müvekkilinden aldıkları açık senedi kötü niyetli şekilde ve müvekkilinin iradesi hilafına doldurmak suretiyle müvekkilini ve sahibi olduğu şirketi borçlandırdıklarını, bu nedenlerle davanın kabulü ile, davacı müvekkillerinin davalılara ....İcra Müdürlüğü'nün ... Esas sayılı dosyası ve takip dayanağı senede ilişkin borçlu olmadıklarının tespitine, davalıların takip konusu alacağın %20' sinden aşağı olmamak kaydıyla kötü niyet tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
+Dava, taraflar arasındaki araç kiralama sözleşmesine konu kambiyo evrakına dayalı takip sonrası menfi tespit talebine ilişkindir.
+Davacı kiracıların kiraya veren davalılara açtığı davada, 04/10/2018 başlangıç tarihli ve 3 ay süreli araç kiralama sözleşmesinin bulunduğu; takibe konu senedin kira sözleşmesi sebebiyle düzenlendiği, böylelikle taraflar arasındaki temel hukuki ilişkinin kira sözleşmesi olduğu dosya kapsamından anlaşılmaktadır. (İstanbul Bölge Adliye Mahkemesi. 36. H.D. 2019/797 Esas, 2019/947 Karar, Yargıtay 3. H.D. 2018/4680 Esas, 2019/5260 Karar, Yargıtay 3. H.D. 2017/7961 Esas, 2019/4260 Karar.)
+6100 sayılı HMK'nın "Sulh hukuk mahkemelerinin görevi" başlığı altındaki 4. Maddesinde "Sulh hukuk mahkemeleri, dava konusunun değer veya tutarına bakılmaksızın ... kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davaları.... görürler" hükmüne yer verilmiştir.
+6100 sayılı HMK'nın 115. Maddesinde, "Mahkeme, dava şartlarının mevcut olup olmadığını, davanın her aşamasında kendiliğinden araştırır.. Mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir" hükümlerine yer verilmiştir.
+Sonuç olarak, yukarıda açıklandığı üzere davacılar (kiracılar) ile davalılar (kiralayanlar) arasındaki ilişkinin hukuki dayanağının kira sözleşmesi olması karşısında, davaya bakmakla görevli mahkemenin Sulh Hukuk Mahkemesi olduğu anlaşılmakla ( hızlı yargılama ilkesi ve Yargıda Hedef Süre kriterleri gereğince dava dilekçesi tebliğ edilmeksizin görevsizlik kararı verilebileceğine ilişkin Yargıtay Hukuk Genel Kurulunun 2013/4-2247 esas 2013/1667 karar sayılı emsal içtihadı , HMK'nın 30. Maddesindeki usul ekonomisi ilkesi ve İstanbul Bölge Adliye Mahkemesi 3. Hukuk Dairesi'nin 2017/1435 esas 2018/87 karar sayılı kararı da göz önünde bulundurularak) mahkememizin görevsizliğine karar verilmiştir.
+H Ü K Ü M : Gerekçesi Yukarıda Açıklandığı Üzere;
+1-HMK.'nın 114/1-c, 115/2. Maddeleri uyarınca dava şartı yokluğundan mahkememizin görevsizliği ile davanın USULDEN REDDİNE, Görevli mahkemenin SULH HUKUK MAHKEMESİ olduğuna,
+2-HMK.nın 20. Maddesi uyarınca taraflardan birinin , bu karar verildiği anda kesin ise bu tarihten , süresi içinde kanun yoluna başvurulmayarak kesinleşmiş ise kararın kesinleştiği tarihten; kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliğ tarihinden itibaren iki hafta içinde kararı veren mahkemeye başvurarak talep etmesi halinde dava dosyasının görevli ... NÖBETÇİ SULH HUKUK MAHKEMESİNE tevzi edilmek üzere hukuk mahkemeleri tevzi bürosuna GÖNDERİLMESİNE,
+3-HMK'nın 20 maddesine göre kararın kesinleşme tarihinden itibaren iki hafta içinde Mahkememize başvurarak dava dosyasının görevli ya da yetkili Mahkemeye gönderilmesi talep edilmediği takdirde Mahkememizce davanın açılmamış sayılmasına karar verileceği,
+4-Yargılama gideri konusunda HMK'nın 331/2 maddesi gereğince görevli Mahkemece karar verilmesine, davaya bir başka Mahkemede devam edilmediği takdirde talep halinde Mahkememizce yargılama giderleri hakkında karar verilmesine,
+5-Harç ve masrafların yetkili ve görevli mahkemece değerlendirilmesine,
+6-Tedbir talebinin görevli mahkeme tarafından değerlendirilmesine,
+Dair, tarafların yokluğunda, kararın tebliğinden itibaren 2 hafta süre içerisinde Bölge Adliye Mahkemelerinde istinaf yasa yolu açık olmak üzere karar verildi. 22/10/2020
+
+Katip ...
+
+Hakim ...
