@@ -1,0 +1,32 @@
+Danıştay 12. Daire Başkanlığı 2019/3324 E. , 2020/3360 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+ONİKİNCİ DAİRE
+Esas No : 2019/3324
+Karar No : 2020/3360
+
+TEMYİZ EDEN (DAVALI) : … Anonim Şirketi Genel Müdürlüğü
+VEKİLLERİ : Av. …, Av. …
+KARŞI TARAF (DAVACI) : …
+VEKİLİ : Av. …
+
+İSTEMİN KONUSU : Posta ve Telgraf Teşkilatı A.Ş.'de, 399 sayılı Kamu İktisadi Teşebbüslerinin Personel Rejiminin Düzenlenmesi ve 233 Sayılı Kanun Hükmünde Kararnamenin Bazı Maddelerinin Yürürlükten Kaldırılmasına Dair Kanun Hükmünde Kararname'ye tabi sözleşmeli personel statüsünde dağıtıcı olarak görev yapmakta iken hizmet sözleşmesi feshedilen davacı tarafından, kendisine emekli ikramiyesi ödenmesi talebiyle yaptığı başvurunun reddine ilişkin işlemin iptali istemiyle açılan davada; davanın reddi yolunda verilen … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusu sonucu istinaf başvurusunun kabulü ile dava konusu işlemin iptali yolunda verilen … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının davalı idare tarafından temyizen incelenerek bozulması istenilmektedir.
+
+DANIŞTAY TETKİK HÂKİMİ : …
+
+DÜŞÜNCESİ : Temyiz isteminin reddi gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onikinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun "İstinaf" başlıklı 45. maddesinin 1. fıkrasında; idare ve vergi mahkemelerinin kararlarına karşı, başka kanunlarda aksine hüküm bulunsa dahi, mahkemenin bulunduğu yargı çevresindeki bölge idare mahkemesine, kararın tebliğinden itibaren otuz gün içinde istinaf yoluna başvurulabileceği, 6. fıkrasında; bölge idare mahkemelerinin 46. maddeye göre temyize açık olmayan kararlarının kesin olduğu düzenlenmiş; "Temyiz" başlıklı 46. maddesinde ise danıştay dava dairelerinin nihai kararları ile bölge idare mahkemelerinin aşağıda sayılan davalar hakkında verdikleri kararlar, başka kanunlarda aksine hüküm bulunsa dahi Danıştayda, kararın tebliğinden itibaren otuz gün içinde temyiz edilebilir:
+"a) Düzenleyici işlemlere karşı açılan iptal davaları.
+b) Konusu yüz bin Türk lirasını aşan vergi davaları, tam yargı davaları ve idari işlemler hakkında açılan davalar
+c) Belli bir meslekten, kamu görevinden veya öğrencilik statüsünden çıkarılma sonucunu doğuran işlemlere karşı açılan iptal davaları
+d) Belli bir ticari faaliyetin icrasını süresiz veya otuz gün yahut daha uzun süreyle engelleyen işlemlere karşı açılan iptal davaları.
+e) Müşterek kararnameyle yapılan atama, naklen atama ve görevden alma işlemleri ile daire başkanı ve daha üst düzey kamu görevlilerinin atama, naklen atama ve görevden alma işlemleri hakkında açılan iptal davaları ......." şeklinde sayılmıştır.
+Anılan Kanun'un 48. maddesinin ikinci fıkrasında; "Temyiz dilekçelerinin 3 üncü madde esaslarına göre düzenlenmesi gereklidir, düzenlenmemiş ise eksikliklerin onbeş gün içinde tamamlatılması hususu, kararı veren Danıştay veya bölge idare mahkemesince ilgiliye tebliğ olunur. Bu sürede eksiklikler tamamlanmazsa temyiz isteminde bulunulmamış sayılmasına Danıştay veya bölge idare mahkemesince karar verilir.", altıncı fıkrasında; "Temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamının ödenmemiş olması halinde kararı veren; merci tarafından verilecek yedi günlük süre içerisinde tamamlanması, aksi halde temyizden vazgeçilmiş sayılacağı hususu temyiz edene yazılı olarak bildirilir. Verilen süre içinde harç ve giderler tamamlanmadığı takdirde, ilgili merci, kararın temyiz edilmemiş sayılmasına karar verir. Temyizin kanuni süre geçtikten sonra yapılması veya kesin bir karar hakkında olması halinde de kararı veren merci, temyiz isteminin reddine karar verir. İlgili merciin bu kararları ile bu maddenin 2 nci fıkrasında belirtilen temyiz isteminde bulunulmamış sayılmasına ilişkin kararlarına karşı, tebliğ tarihini izleyen günden itibaren yedi gün içinde temyiz yoluna başvurulabilir.", yedinci fıkrasında ise; "Temyiz dilekçesi verilirken gerekli harç ve giderlerin ödenmemiş olduğu, dilekçenin 3 üncü madde esaslarına göre düzenlenmediği, temyizin kanuni süre içinde yapılmadığı veya kesin bir karar hakkında olduğunun anlaşıldığı hâllerde, 2 ve 6 ncı fıkralarda sözü edilen kararlar, dosyanın gönderildiği Danıştayın ilgili dairesi ve kurulunca, kesin olarak verilir." düzenlemelerine yer verilmiştir.
+Dosyanın incelenmesinden, Yalova PTT Müdürlüğünde 399 sayılı Kanun Hükmünde Kararname kapsamında sözleşmeli personel statüsünde dağıtıcı olarak görev yapmakta iken, 399 sayılı KHK'nın 44. ve 657 sayılı Devlet Memurları Kanunu'nun 125/E-g maddeleri uyarınca hizmet sözleşmesi feshedilen davacı tarafından, emekli ikramiyesi ödenmesi talebiyle yapılan başvurunun reddine ilişkin işlemin iptali istemiyle bakılmakta olan davanın açıldığı, davanın reddi yolunda verilen ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı dava konusu işlemin iptali yolundaki kararına karşı yapılan istinaf başvurusu sonucunda, istinaf başvurusunun kabulü ile dava konusu işlemin iptaline, 2577 sayılı İdari Yargılama Usulü Kanunu 46. madde uyarınca kararın tebliğini izleyen günden itibaren 30 (otuz) gün içerisinde Danıştay nezdinde temyiz yolu açık olmak üzere verilen … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının, davalı idare tarafından temyizen incelenerek bozulmasının istenilmesi üzerine dosyanın Dairemiz esas kaydına alındığı anlaşılmaktadır.
+2577 sayılı Kanun'un yukarıda sözü edilen 46. maddesine göre bölge idare mahkemelerinin anılan maddede tahdidi olarak sayılan davalar hakkında verdikleri kararların temyiz edilebileceği; bakılan uyuşmazlığın konusunun ise bu kapsamda bulunmadığı anlaşıldığından; 2577 sayılı Kanunun 45. maddesinin 6. fıkrası uyarınca istinaf incelemesi üzerine kesinleşen karar hakkında temyiz isteminde bulunulması hukuken mümkün değildir.
+
+Açıklanan nedenlerle, ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusunun kabulü ile dava konusu işlemin iptali yolunda verilen … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararına karşı yapılan temyiz başvurusunun reddine, yargılama giderlerinin istemde bulunan üzerinde bırakılmasına, kararın bir örneğinin … Bölge İdare Mahkemesi ... İdari Dava Dairesine gönderilmesini teminen dosyanın ... İdare Mahkemesinine gönderilmesine, 22/10/2020 tarihinde oybirliğiyle kesin olarak karar verildi.
