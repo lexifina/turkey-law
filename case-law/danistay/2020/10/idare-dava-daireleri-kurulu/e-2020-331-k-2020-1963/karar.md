@@ -1,0 +1,34 @@
+DANIŞTAY İDARİ DAVA DAİRELERİ KURULU 2020/331 E. , 2020/1963 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+İDARİ DAVA DAİRELERİ KURULU
+Esas No : 2020/331
+Karar No : 2020/1963
+
+KARAR DÜZELTME İSTEMİNDE BULUNAN (DAVALI) : … Bakanlığı
+VEKİLİ: Av. …
+
+KARŞI TARAF (DAVACI) : … Jeoloji Mühendisleri Odası
+VEKİLİ : Av. …
+
+İSTEMİN ÖZETİ : Danıştay İdari Dava Daireleri Kurulunca verilen, Danıştay Beşinci Dairesinin 15/06/2016 tarih ve E:2016/1484, K:2016/3908 sayılı kararının onanmasına ilişkin 20/06/2019 tarih ve E:2017/579, K:2019/3156 sayılı karara karşı, davalı idare karar düzeltme isteminde bulunmaktadır.
+
+SAVUNMANIN ÖZETİ : Savunma verilmemiştir.
+
+DANIŞTAY TETKİK HAKİMİ : …
+DÜŞÜNCESİ : İstemin reddi gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+
+Karar veren Danıştay İdari Dava Daireleri Kurulunca, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+Danıştay dava daireleri ve İdari veya Vergi Dava Daireleri Kurullarının temyiz üzerine verdikleri kararlar hakkında ancak 2577 sayılı İdari Yargılama Usulü Kanunu'nun 54. maddesinde yazılı nedenlerle kararın düzeltilmesi istenebilir. Kararın düzeltilmesi dilekçesinde öne sürülen hususlar ise adı geçen Kanun maddesinde yazılı nedenlerden hiçbirisine uymamaktadır.
+Bu nedenle kararın düzeltilmesi isteminin REDDİNE, 22/10/2020 tarihinde oyçokluğu ile karar verildi.
+
+KARŞI OY
+
+X- Danıştay İdari Dava Daireleri Kurulunun kararın düzeltilmesi istemine konu edilen 20/06/2019 tarih ve E:2017/579, K:2019/3156 sayılı kararındaki "X-Karşı oy" gerekçesi doğrultusunda kararın düzeltilmesi isteminin kabulü ile Daire kararının bozulması gerektiği oyuyla karara katılmıyoruz.
+
+KARŞI OY
+
+XX- Danıştay İdari Dava Daireleri Kurulunun kararın düzeltilmesi istemine konu edilen 20/06/2019 tarih ve E:2017/579, K:2019/3156 sayılı kararındaki "XX-Karşı oy" gerekçesi doğrultusunda kararın düzeltilmesi isteminin kabulü ile Daire kararının bozulması gerektiği oyuyla karara katılmıyoruz.
