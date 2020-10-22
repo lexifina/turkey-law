@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 43. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 43. Hukuk Dairesi",
+  "esas_no": "2020/1717",
+  "karar_no": "2020/210",
+  "decision_date": "2020-10-22",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=600926200",
+  "source_id": "600926200",
+  "source_sha256": "433da66a1411bac1484e2602a5989632bcd3323b0c67b088fa4dc1b936299385",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:600926200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
