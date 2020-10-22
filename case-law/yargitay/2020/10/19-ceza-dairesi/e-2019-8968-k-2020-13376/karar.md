@@ -1,0 +1,8 @@
+19. Ceza Dairesi 2019/8968 E. , 2020/13376 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Dosya kapsamına göre, suçtan zarar gören Gümrük İdaresinin dava ve duruşmadan haberdar edildiği, kurumun davaya katılma talebinde bulunduğu, gerekçeli kararın anılan idareye tebliğ edilmediği anlaşılmakla; suç tarihi ve eşyanın niteliğine göre kamu davasına katılma hakkı bulunan Gümrük İdaresine gerekçeli kararın usulüne uygun olarak tebliği ile temyiz edilmesi halinde bu hususta ek tebliğname düzenlendikten sonra iadesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 22/10/2020 tarihinde oy birliğiyle karar verildi.
