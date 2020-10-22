@@ -1,0 +1,10 @@
+9. Hukuk Dairesi 2020/6410 E. , 2020/13126 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+Y A R G I T A Y K A R A R I
+Yargıtay Büyük Genel Kurulunun dairelerin iş bölümüne ilişkin 23.01.2020 tarihli ve 2020/1 sayılı kararı, 28.01.2020 tarihli ve 31022 sayılı Resmi Gazete'de yayımlanarak 01.02.2020 tarihinde yürürlüğe girmiştir. Danıştay Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair 6723 sayılı Kanun 23.07.2016 tarih ve 29779 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe girmiştir.
+Her ne kadar dosya içerisinde Yargıtay ( Kapatılan) 22. Hukuk Dairesinin bozma kararı var ise de işbölümü kararının ortak hükümlerinin 2. maddesi gereğince ilk derece mahkemelerinden temyiz incelemesi için gönderilen dava dosyalarından eksiklik, bozma ve sair nedenlerle mahalline geri çevrilmiş olanların temyiz incelemesi bu işbölümü kararına göre görevli hale gelen daire tarafından tamamlanır.
+Taraflar arasındaki uyuşmazlığın niteliğine ve Yargıtay Büyük Genel Kurulunun anılan kararına göre 3417, 4853 ve 5568 sayılı Kanunlar uyarınca işçi tarafından tasarrufu teşvik ve nema alacağı ile ilgili işveren, Sosyal Güvenlik Kurumu ve Hazine aleyhine açılan davalar sonucunda verilen hüküm ve kararların temyiz incelemesi Yargıtay 21. Hukuk Dairesinin görev alanı içerisine girmektedir. Yargıtay 1. Başkanlık Kurulunun 07.07.2020 tarihli ve 173 sayılı kararı ile 21. Hukuk Dairesi'nin 02.09.2020 tarihinden itibaren geçerli olmak üzere kapatılmasına ve işlerinin 10. Hukuk Dairesi'ne devredilmesine karar verilmiştir.
+SONUÇ: Taraflar arasındaki uyuşmazlığın niteliğine,Yargıtay Büyük Genel Kurulunun anılan kararı ve Danıştay Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair 6723 sayılı Kanun'un 21. maddesi ile Yargıtay 1. Başkanlık Kurulunun 07.07.2020 tarihli ve 173 sayılı kararına göre inceleme görevinin Yargıtay 10. Hukuk Dairesine ait olduğu düşünüldüğünden, bu hususta karar verilmek üzere dosyanın HUKUK İŞBÖLÜMÜ İNCELEME KURULUNA GÖNDERİLMESİNE , 22.10.2020 tarihinde oybirliği ile karar verildi.
