@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2020/663 E. , 2020/3610 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... ve diğerleri vekili Avukat ... tarafından, davalılar ... Üretim Pazarlama Tic. Ltd. Şti. ve ... aleyhine 05/01/2006 gününde verilen dilekçe ile trafik kazası soncu ölümden kaynaklanan maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın tüm davalılar yönünden manevi tazminat talebi bakımından hüküm tesisine yer olmadığına davalı ... yönünden maddi ve manevi tazminat talepleri bakımından hüküm tesisine yer olmadığına, maddi tazminatın kısmen kabulüne dair verilen 05/04/2018 günlü kararın Yargıtayca incelenmesi davacılar vekili ile davalı... Üretim Pazarlama Tic. Ltd. Şti. vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre tarafların yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 54,40 TL'sinin davacılara, 2.904,55 TL'sinin de temyiz eden davalıya yükletilmesine, peşin alınan harçların bundan mahsubuna 22/10/2020 gününde oy birliğiyle karar verildi.
