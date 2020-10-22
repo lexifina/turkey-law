@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+13. HUKUK DAİRESİ
+DOSYA NO: 2020/1358 Esas
+KARAR NO: 2020/1179 Karar
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL 12. ASLİYE TİCARET MAHKEMESİ
+NUMARASI: 2018/259 Esas - 2019/899 Karar
+TARİH: 07/10/2019
+DAVA: Alacak (Taşınmaz Alım-Satımı Kaynaklı)
+KARAR TARİHİ: 22/10/2020
+İstanbul 12. Asliye Ticaret Mahkemesi' nin 07/10/2019 tarih ve 2018/259 Esas - 2019/899 Karar sayılı kararına karşı, davacı ... A.Ş. vekili tarafından istinaf kanun yoluna başvurulduğu anlaşılmış olmakla; HMK 352 madesi uyarınca dosya incelendi.
+GEREĞİ DÜŞÜNÜLDÜ: 1-6100 Sayılı HMK' nın 301/1. maddesi " Hüküm yazılıp imza edildikten ve mahkeme mührü ile mühürlendikten sonra, nüshaları yazı işleri müdürü tarafından taraflardan her birine imza karşılığında verilir ve bir nüshası da gecikmeksizin diğer tarafa tebliğ edilir." hükmünü içermektedir. HMK' nın 301/1. maddesindeki düzenleme dikkate alındığında istinaf incelemesinin yapılabilmesi için ilk derece mahkemesinin kararının taraflara tebliği zorunludur. İstinafa konu dosya içerisinde ve UYAP sistemi üzerinde yapılan incelemede; ek kararın davalılara tebliğe gönderildiğine ilişkin dosyada herhangi bir belge bulunmadığı görülmekle; İstinafa konu ilk derece mahkemesi ek kararının dosyanın tüm taraflarına tebliği zorunlu olmakla; davalılara ek kararın tebliği yapılmış ise tebligat parçasının dosya içerisine konması, tebligat yapılmamış ise istinafa konu ilk derece mahkemesi ek kararının ilgili davalılara usulüne uygun olarak tebliğ edilerek ve HMK' nın 345. ve 347. maddesindeki süreler de dolduktan sonra yeniden gönderilmesi için ve 2-İlk derece mahkemesince istinafa konu kararın tebliğ edildiği davacı vekilleri Av. ... ve Av. ...'a davacı tarafından verilen ve Beyoğlu ... Noterliği tarafından düzenlenen ... yevmiye nolu ve 10/01/2018 tarihli vekaletnamenin süreli olduğu, vekaletname süresinin 11/01/2019 günü mesai bitimine kadar geçerli olduğu, İstinafa konu kararın ve istinaf dilekçesinin tebliğ tarihini kapsayacak şekilde Av. ... ve Av. ...' a davacı tarafından verilmiş yeni bir vekaletname var ise vekaletnamenin dosyaya sunulması hususunda vekile muhtıra çıkartılması, vekaletname sunulamazsa ilk derece mahkemesi kararının ve istinaf dilekçesinin davacı şirkete usulüne uygun olarak tebliğ edilerek ve çıkarılacak tebligata " HMK 77/1 maddesi uyarınca davacının Av. ... ve Av. ...'a vekillik görevlerinin sona erdiği anlaşılan 11/01/2019 tarihinden sonra işbu davada yapılan işlemlere muvafakatleri olup olmadığını bildirmeleri, yapılan işlemleri kabul ettiklerini dilekçeyle bildirmedikleri takdirde Av. ... ve Av. ...' ın vekillik görevlerinin sona erdiği anlaşılan 11/01/2019 tarihinden sonra gerçekleştirilen işlemlerin yapılmamış sayılacağına karar verilebileceğinin" ihtar olarak eklenmesi - tebliğden sonra yasal süreler de dolduktan sonra yeniden dairemize gönderilmesi için, dosyanın ilk derece mahkemesine geri çevrilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.
+HÜKÜM: Yukarıda açıklanan nedenlerle; 1-İlk derece mahkemesi dosyasının MAHKEMESİNE GERİ ÇEVRİLMESİNE, 2-İstinaf sebeplerinin bu aşamada incelenmesine YER OLMADIĞINA, 3-Verilen kararın niteliğine göre harç ve yargılama giderleri yönünden bu aşamada bir karar verilmesine yer olmadığına, Dosya üzerinde yapılan ön inceleme sonucunda 22/10/2020 tarihinde oy birliği ile HMK' nın 352. maddesi uyarınca karar verildi.
