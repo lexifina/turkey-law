@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+18. HUKUK DAİRESİ
+DOSYA NO: 2020/2146
+KARAR NO: 2020/1544
+TÜRK MİLLETİ ADINA
+BÖLGE ADLİYE MAHKEMESİ KARARI
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL 19. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 16/03/2020
+NUMARASI: 2018/746 Esas, 2020/244 Karar
+DAVANIN KONUSU: Adi Ortaklıktan Kaynaklı Alacak
+KARAR TARİHİ: 22/10/2020
+Taraflar arasındaki alacak davasında; kararda yazılı nedenlerden dolayı davanın görevsizlik nedeniyle usulden reddine yönelik verilen karara karşı davalı vekili tarafından süresinde istinaf yoluna başvurulduğundan, dosyanın tevdi edildiği Dairemiz Başkanı tarafından düzenlenen rapor dinlendikten sonra, dosya üzerinden heyetçe yapılan inceleme ve değerlendirme sonunda;
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ: Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı aralarında akdetmiş oldukları 01/07/2011 tarihli protokol uyarınca ...Ltd.Şti bünyesinde vize ve tercüme departmanı kurduğunu ve bu işte %50 oranında ortak olduklarını, bu iş için Suudi Arabistan İstanbul Başkonsolosluğundan yetki alındığını, müvekkilinin ...A.Ş ... A.Ş gibi şirketlerin vize işlerini ortaklığa kazandırdığını, bu şirketlerin gerek Suudi Arabistan 'a gönderdikleri işçi, mühendis vs.ile şirket yöneticilerinin vize işlemleri ortaklık tarafından yapıldığını, ... adlı kişinin hac ve umre organizasyonlarının vize işlemlerinin de ortaklık tarafından yapıldığını, bunların dışında gerek pek çok şahıs gerekse şirketlerin vize işlemleri ile Suudi Arabistan Konsolosluğundan yönlendirilen kişilerin vize işlemlerinin de söz konusu şirket tarafından yapıldığını, vize işlemleri için kişilerden geçmiş yıllarda kişi başı 25 ila 40 ABD doları arası para alındığını, davalı ile yapılan protokolde kar ve zararın her ay hesaplanıp ortaklar arasında paylşılacağı yazılı olduğu halde 01/07/2011 tarihinden bu güne kadar müvekkilinin ortaklığın iş ve işlemleri, gelir ve giderleri hakkındaki bilgi isteme taleplerini yerine getirmediği gibi bu ana kadar davacı müvekkiline hiçbir ödeme yapmadığını belirtilerek fazlaya ilişkin haklar saklı kalmak kaydı ile şimdilik 10.000,00.-USD doları 'nın davalıdan alınarak davacıya verilmesini 03/02/2018 tarihinden itibaren alacağına ABD dolarına bankalarca verilen en yüksek mevduat faiz oranın belirlenmesine karar verilmesini talep ve dava etmiştir. Dava, adi ortaklıktan kaynaklı alacağın tahsili talebine ilişkin olup, Hakimler ve Savcılar Kurulunun İstanbul Bölge Adliye Mahkemesi Hukuk Daireleri İş Bölümü ile ilgili 01.09.2020 tarihinden itibaren geçerli İş Bölümü Kararı uyarınca, 18.Hukuk Dairesinin görevine giren dava ve uyuşmazlıkların 6502 s. Tüketicinin Korunması Hakkındaki Kanun ile 6098 s.TBK'nın 2.Kısmında düzenlenen ve diğer dairelerin görev alanında kalmayan dava ve işlere bakmakla görevli olması nedeniyle, dava konusu uyuşmazlıkta HSK'nın İş Bölümü Kararı hükümleri uyarınca, istinaf inceleme görevi İstanbul Bölge Adliye Mahkemesi 3. Hukuk Dairesine aittir. Bu itibarla, HMK. m. 352 uyarınca Dairemizin görevsizliğine ve dosyanın İstanbul Bölge Adliye Mahkemesi 3.Hukuk Dairesi'ne gönderilmesine karar vermek gerektiği kanaatine oybirliğiyle varılmakla aşağıdaki hüküm kurulmuştur.
+H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere; 1.Dairemizin GÖREVSİZLİĞİNE, 2.Dosyanın görevli olan İstanbul Bölge Adliye Mahkemesi 3.Hukuk Dairesine gönderilmesine, Dair, HMK’nın 352 maddesi uyarınca dosya üzerinden yapılan inceleme sonunda, 22/10/2020 günü, kesin olarak, oy birliğiyle karar verildi.
