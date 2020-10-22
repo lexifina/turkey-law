@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2020/8625 E. , 2020/4605 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO TESPİTİNE İTİRAZ
+KANUN YOLU: TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, ... Mahallesi çalışma alanında bulunan 540 ada 5 parsel sayılı, 2.888,47 metrekare yüzölçümündeki taşınmaz, edinme sebebinde dava dışı 540 ada 3, 4 ve 6 sayılı parsellerle birlikte Nisan 1966 tarih 18 sıra numaları tapu kaydınının kapsamında kaldığı ve tapu malikleri arasında yapılan taksim sonucu 5 sayılı parselin ...’e isabet ettiği ve halen onun zilyetliğinde olduğu, ancak; kadastro mahkemesinde dava konusu parsel için Orman Yönetimince dava açıldığı belirtilmek sureti ile malik hanesi boş bırakılarak çay bahçesi vasfıyla tespit edilmiştir. Davacı ... İdaresi, dava dilekçesine ekli krokide gösterilen 502 ada 1 nolu orman parselinin kuzey kısmı ile 503 ada 1 nolu orman parselinin kuzey ve doğu kısımlarının orman vafında olduğunu, buna rağmen 3402 sayılı Kanun'un 5304 sayılı Kanunla değişik 4. maddesi gereğince yapılan çalışmalarda bu alanların orman sınırları dışına çıkarıldığını belirterek, yapılan kadastro tespitinin iptali ile bu alanların orman vasfıyla Hazine adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli 540 ada 5 parsel sayılı taşınmazın tespit maliki ...’ün mirasçıları olan dahili davalılar adına miras payları oranında tapuya tesciline karar verilmiş; hüküm, davacı ... İdaresi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Orman İdaresi harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 22.10.2020 gününde oybirliğiyle karar verildi.
