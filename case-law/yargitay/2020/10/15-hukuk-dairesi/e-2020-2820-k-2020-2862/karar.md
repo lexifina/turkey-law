@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2020/2820 E. , 2020/2862 K.
+
+"İçtihat Metni"Davacı .... ile davalı ... Tur. Teks. İnş. Tic. Yat. A.Ş. arasındaki davadan dolayı ...Bölge Adliye Mahkemesi 16. Hukuk Dairesi'nce verilen 05.02.2020 gün ve 2017/3925 E.-2020/267 K. sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Taraflar arasındaki uyuşmazlık, ticari alım satım sözleşmesinden kaynaklanmaktadır. Kararın temyizen incelenmesi görevi Yargıtay 11. Hukuk Dairesi'ne aittir. Ne var ki dosya 11. H.D.'nin görevsizlik kararı üzerine Dairemize Hukuk İşbölümü İnceleme Kurulu tarafından incelenmeksizin gönderildiğinden 6723 sayılı Danıştay Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 21/2. maddesi ile değişik 2797 sayılı Kanun'un 60/3. maddesi gereğince dosyanın Hukuk İşbölümü İnceleme Kurulu'na gönderilmesi gerekmiştir. SONUÇ: Yukarıda açıklanan nedenlerle dosyanın Yargıtay Hukuk İşbölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 23.10.2020 gününde oybirliğiyle karar verildi.
