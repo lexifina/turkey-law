@@ -1,0 +1,11 @@
+14. Hukuk Dairesi 2019/4760 E. , 2020/6631 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil, olmadığı takdirde tazminat davasından dolayı mahal mahkemesinden verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 18/09/2019 gün ve 2018/5184 Esas, 2019/5410 Karar sayılı ilamı ile onanmasına karar verilmişti. Süresi içinde davalı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içerisindeki bütün evrak incelenerek gereği düşünüldü:
+_ K A R A R _
+Dava, yüklenicinin temliki nedeniyle kazanılan şahsi hakka ve muvazaa iddiasına dayalı tapu iptali ve tescil, mümkün olmadığı takdir tazminat istemine ilişkindir.
+Mahkemece davanın kabulüne dair verilen karar Dairemizin 18/09/2019 tarihli ilamı ile onanmıştır.
+Davalı vekili karar düzeltme isteminde bulunmuştur.
+İstanbul 2. Tüketici Mahkemesine ait 2013/2071 esas sayılı dava dosyası 27/11/2013 tarihinde verilen karar ile bu dava dosyası birleştirilmiş ise de; mahkemece 19/11/2015 tarihli duruşmada bu dosyadan ayrılmasına karar verilmiştir. Ayırma kararına rağmen gerekçeli karar başlığında birleştirilen dava dosyasının gösterilmesi ve hükümde vekalet ücreti ile yargılama giderinin birleştirilen davadaki davalılardan birlikte alınmasına karar verilmesi doğru görülmemiş ise de; bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden mahkeme kararının belirtilen nedenlerle düzeltilerek onanması gerekirken bu yön gözardı edilerek onanması maddi hataya dayalı olduğundan davalı vekilinin karar düzeltme isteminin kabulü ile hükmün yukarıda açıklanan nedenlerle düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 18/09/2019 gün ve 2018/5184 Esas, 2019/5410 Karar sayılı onama ilamının KALDIRILMASINA, karar başlığından "Birleştirilen İstanbul 2. Tüketici Mahkemesinin 2013/2071 Esas sayılı dosyası" yazılı bölümün çıkarılmasına, hüküm kısmının 2. 3. ve 4. bentlerinde "Asıl dava ve birleştirilen dava davalılarından müşterek ve müteselsilen" sözlerinin çıkarılmasına, yerine "Davalıdan" kelimesinin yazılmasına, kararın DEĞİŞTİRİLMİŞ bu şekli ile DÜZELTİLEREK ONANMASINA, karar düzeltme harcının yatırana iadesine, 23/10/2020 tarihinde oy birliği ile karar verildi.
