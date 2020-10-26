@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2020/10718 E. , 2020/14606 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyete dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) İnegöl 2. Asliye Ceza Mahkemesinin 26.06.2014 tarih ve 2012/1345 Esas- 2014/478 sayılı kararı ile sanık hakkında kasten yaralama suçundan hükmün açıklanmasının geri bırakılmasına karar verildiği, kararın 09.09.2014 tarihinde kesinleşmesinden sonra denetim süresi içinde 15.02.2015 tarihinde tehdit suçunu işlemesi nedeni ile yargılanarak İnegöl 4. Asliye Ceza Mahkemesince 11.12.2015 tarihinde tehdit suçundan TCK’nin 106/1. (1.cümle), 62. maddeleri uyarınca 5 ay hapis cezası ile cezalandırılmasına karar verildiği, kararın 12.01.2016 tarihinde kesinleşmesi üzerine ihbarda bulunulması nedeniyle önceki hükmün açıklandığı anlaşılmakla; sanığın denetim süresi içinde işlediği 5237 sayılı TCK'nin 106/1-1. cümle ile tanımlanan tehdit suçunun, 02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nin 253. maddesi ile yeniden düzenlenen uzlaştırma hükümleri kapsamına alındığından dolayı söz konusu ihbar edilen ilamdaki suç yönünden kanun değişikliği kapsamında uzlaşma hükümlerinin uygulanıp uygulanmadığı mahkemesinden sorularak anılan suç yönünden uzlaştırma işleminin olumlu sonuçlanmış olması durumunda, sanığın denetim süresinde işlediği başkaca kasıtlı suçlardan mahkum olup olmadığı tespit edilip sonucuna göre, açıklanması geri bırakılan hükmün açıklanıp açıklanmayacağının değerlendirilmesinde zorunluluk bulunması,
+2) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 26.10.2020 gününde oy birliğiyle karar verildi.
