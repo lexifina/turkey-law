@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/3716 E. , 2020/12973 K.
+
+"İçtihat Metni"
+
+Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; ... 3. Asliye Ceza Mahkemesiyle... 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+...3. Asliye Ceza Mahkemesi tarafından verilen 29/06/2020 gün ve 2020/244 E. 2020/189 K. sayılı yetkisizlik kararına karşı o yer Cumhuriyet savcısı tarafından temyiz talebinde bulunulduğu, CMK.nun 18/3. maddesine göre adli yargı içerisindeki mahkemeler bakımından verilen yetkisizlik kararlarının itirazı kabil kararlardan olması göz önünde bulundurulduğunda bu talebin itiraz mahiyetinde değerlendirilmesi gerektiği ve itiraz konusunda merciince bir karar verilmemiş olması nedeniyle... 3. Asliye Ceza Mahkemesinin yetkisizlik kararının kesinleşmediği, bu nedenle ortada çözümü gereken yetki uyuşmazlığı henüz oluşmadığından, vaki itiraz konusunda merciince karar verilmek üzere dosyanın incelenmeksizin mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/10/2020 tarihinde oy birliğiyle karar verildi.
