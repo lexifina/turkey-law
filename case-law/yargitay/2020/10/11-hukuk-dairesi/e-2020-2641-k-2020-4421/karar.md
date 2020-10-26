@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2020/2641 E. , 2020/4421 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 11. HUKUK
+
+Taraflar arasında görülen davada Antalya 2. Asliye Ticaret Mahkemesince verilen 05.01.2018 tarih ve 2016/878 E- 2018/10 K. sayılı kararın davacı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin esastan reddine dair Antalya Bölge Adliye Mahkemesi 11. Hukuk Dairesi’nce verilen 31.12.2018 tarih ve 2018/538 E- 2018/2181 K. sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+1- Hükmü temyiz eden davacı vekili Av....'in vekaletnamesi süreli olup, 31.01.2017 tarihine kadar geçerlidir. Bu tarihten sonrası için vekaletin devam ettiğine dair dosyada bilgi bulunmadığı anlaşılmaktadır. Davacıyı temsil eden avukata yeni vekaletname verilmiş ise temin edilerek gönderilmesi, verilmemiş ise gereği yapıldıktan sonra gönderilmesi,
+2-Dairemize gönderilen dava konusu Antalya 4. İcra Müdürlüğü'nün 2016/11983 esas sayılı UYAP çıktısı şeklindeki takip dosyasının incelemesinde, bir kısım ödeme emirleri ile itiraz dilekçelerinin bulunmadığı görülmekle; söz konusu icra dosyasının takip talebi, ödeme emirleri, ödeme emirlerinin borçlulara tebliğ şerhini içeren okunaklı tebligat belgeleri ile borçluların ödeme emirlerine itiraz dilekçelerini içeren belgelerin onaylı örnekleri eklenerek birlikte gönderilmesi,
+3-Meytek Tesisleri...Ltd. Şti. ve Meytek İnşaat ...Ltd. Şti. ile imzalanan genel kredi sözleşmesinin tamamının okunaklı ve tasdikli bir suretinin eklenerek gönderilmesi,
+SONUÇ: Yukarıdaki (1), (2) ve (3) nolu bentlerde belirtilen eksik hususların ikmalinden sonra gönderilmek üzere dosyanın Antalya Bölge Adliye Mahkemesi 11. Hukuk Dairesi’ne GERİ ÇEVRİLMESİNE, 26.10.2020 tarihinde oybirliğiyle karar verildi.
