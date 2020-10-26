@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2020/1028 E. , 2020/2506 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs, yaralama
+HÜKÜM : 1- Sanık ... hakkında; TCK'nin 81/1, 35/2, 53. maddeleri uyarınca 12 yıl hapis cezası, TCK'nin 86/1, 86/3-e, 87/1-d maddeleri uyarınca 6 yıl hapis cezası, TCK'nin 86/1, 86/3-e, 53. maddeleri uyarınca 6 ay hapis cezası,
+2- Sanık ... hakkında; TCK'nin 86/2, 52/2-4. maddeleri uyarınca 2400 TL adli para cezası.
+
+TÜRK MİLLETİ ADINA
+
+Sanık ... müdafiinin yasal süresinden sonra olan duruşmalı inceleme isteminin CMUK’un 318. maddesi uyarınca reddine karar verilmiştir.
+Sanık ... hakkında mağdur ...’e yönelik basit yaralama suçundan verilen ve doğrudan adli para cezası ile cezalandırılmasına dair mahkumiyet hükmü, hüküm tarihinde yürürlükte bulunan CMUK'un 305/1. maddesi gereğince miktar itibariyle kesin nitelikte olup temyiz kabiliyeti bulunmadığından, temyiz isteminin suçun vasfına da yönelik olmadığı anlaşıldığından, sanık ... müdafiinin bu suça yönelen temyiz talebinin CMUK'un 317. maddesi uyarınca REDDİNE karar verilmiştir.
+Toplanan deliller karar yerinde incelenip, sanık ... hakkında mağdur ...’e karşı kasten öldürmeye teşebbüs, mağdur ...’e karşı nitelikli kasten yaralama, mağdur ...’a karşı basit yaralama suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin ve takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin eksik soruşturmaya, savunma hakkının kısıtlandığına, sübuta, beraat etmesi gerektiğine,
+haksız tahrik ve takdiri indirim maddelerinin uygulanması gerektiğine vesaireye yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, sanık ... hakkında mağdur ...’a karşı TCK'nin 86/2. maddesi ile ilgili uygulama yapılırken maddi yazım hatası yapılmak suretiyle TCK 86/1 yazılması ve 24.11.2015 günlü Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nin 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu madde ile yaptığı uygulamalar kanuna aykırı ise de bu hususlar yeniden yargılama yapılmasını gerektirmediğinden, CMUK'un 322. maddesindeki yetkiye dayanılarak; hüküm fıkrasının mahsus bölümünde yer alan TCK'nin 86/1 kısmının “TCK 86/2” şeklinde değiştirilmesine, hüküm fıkrasında yer alan 5237 sayılı TCK'nin 53. maddesinin uygulanmasına ilişkin bölümlerin "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nin 53/1-2-3. maddelerinin tatbikine" şeklinde, DÜZELTİLEN hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 26/10/2020 gününde oy birliği ile karar verildi.
