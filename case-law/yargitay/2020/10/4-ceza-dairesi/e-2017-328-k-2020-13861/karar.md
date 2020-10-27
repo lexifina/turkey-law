@@ -1,0 +1,9 @@
+4. Ceza Dairesi 2017/328 E. , 2020/13861 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 10.06.2014 tarihli ve 2013/834 esas, 2014/321 sayılı kararında belirtildiği üzere, 6217 sayılı Kanun’un 26. maddesi ile 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun’a eklenen geçici 3. madde uyarınca mahalli Cumhuriyet savcılarının, duruşmalarına iştirak etmedikleri Asliye Ceza Mahkemesi kararlarına karşı, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte olan 1412 sayılı CMUK'un 310. maddesinin 3. fıkrası kıyasen uygulanmak suretiyle tefhim tarihinden itibaren bir ay içinde temyiz kanun yoluna başvurabilecekleri, temyiz süresinin görüldü ile değil, tefhimle başlayacağı, 5320 sayılı Kanun’a 12.12.2014 tarihinde yürürlüğe giren 6572 sayılı Kanun’un 45. maddesi ile eklenen geçici 9. maddesine göre 31.12.2019 tarihine kadar, Asliye Ceza Mahkemelerinde yapılan duruşmalarda Cumhuriyet savcısı bulunmayacağının, ancak, verilen hükümlere karşı Cumhuriyet savcısının kanun yoluna başvurabilmesi amacıyla dosyanın Cumhuriyet başsavcılığına gönderileceğinin belirtildiği, 12.12.2014 ve sonrasında duruşmalara Cumhuriyet savcısı katılamayacağından, mahalli Cumhuriyet savcıları yönünden temyiz süresinin tefhimden itibaren 1 ay, 01.01.2014 ve 12.12.2014 tarihleri arasındaki hükümlerde ise temyiz süresinin tefhimden itibaren 1 hafta olduğu, incelenen dosyada hüküm duruşmasına katılmayan mahalli Cumhuriyet savcısı tarafından 18.12.2014 tarihinde verilen hükme karşı 11.02.2015 tarihinde yapılan temyiz isteminin süresinde olmadığı ,
+Anlaşıldığından, 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK’nın 317. maddeleri uyarınca o yer Cumhuriyet savcısının, TEMYİZ İSTEĞİNİN REDDİNE, 27/10/2020 tarihinde oy birliğiyle karar verildi.
