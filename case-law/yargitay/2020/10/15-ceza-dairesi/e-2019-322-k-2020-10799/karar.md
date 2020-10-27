@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2019/322 E. , 2020/10799 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 52/2-4, 53, 58 maddeleri uyarınca mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Dairemizin 29/11/2017 tarihli bozma ilamı üzerine dosyanın uzlaşma bürosuna gönderildiği ancak usulüne uygun uzlaşma teklifine rağmen tarafların uzlaşamadıkları belirlenerek yapılan incelemede;
+Sanık ... ve temyiz dışı sanık ...'nün kardeş oldukları, papağan satın almak istediğine dair internete ilan veren katılanı arayarak papağan göndereceklerini söyleyip kargo ve kafes parası vermeye ikna ettikleri, temyiz dışı sanık adına gönderilen parayı birlikte çektikleri, bir müddet katılanı oyalayıp kuşu ve parasını göndermedikleri, bu suretle sanığın dolandırıcılık suçunu işlediğinin iddia edildiği olayda; sanık savunması, katılan beyanı, uzlaştırma sağlanamadığına ilişkin rapor, TİB (HTS) kayıtları, kamera görüntüleri ve tüm dosya kapsamına göre, sanığın suçu işlediğinin sabit olduğu gerekçesine dayanan, sanığın mahkumiyetine ilişkin mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Sanığın tekerrüre esas alınan ilamına konu basit dolandırıcılık suçunun hükümden sonra uzlaşma kapsamına alınması karşısında tekerrüre esas alınan ilam sebebi ile uyarlama yargılaması yapılarak sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanıp uygulanmayacağı ve Ceza Genel Kurulu'nun 2015/8-962 esas, 2018/16 karar numaralı 23/01/2018 tarihli ilamında da belirtildiği üzere hükmedilen adli para cezasının ödenmemesi durumunda hapse çevrileceği ihtarının infaz yetkisini kısıtlayıcı nitelikte olmaması hususlarının infaz aşamasında gözetilmesi mümkün görüldüğünden tebliğnamedeki görüşe iştirak edilmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın katılanın zararını gidermek istediğine yönelik ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanık hakkındaki hükmün ONANMASINA, 27.10.2020 tarihinde oybirliğiyle karar verildi.
