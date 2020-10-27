@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2017/5592 E. , 2020/4811 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen 27.10.2020 gün ve saatte temyiz eden ... ve müşterekleri vekili Avukat ... geldi. Aleyhine temyiz istenilen taraftan gelen olmadı. Gelenin yüzüne karşı duruşmaya başlandı. Sözlü açıklaması dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; hükme esas alınan teknik bilirkişi raporuna göre, 158 ada 49 parsel sayılı taşınmaz içinde (C) harfiyle gösterilen bölümün 158 ada 50 sayılı parsele dahil edilmesine karar verilmiş ise de, 158 ada 50 parsel sayılı taşınmaz ...ve ... adlarına eşit hisseyle tapuda kayıtlı olup, kayıt maliki ...adına açılmış bir dava olmadığına göre davanın davacı ... payı ile sınırlı olarak kabulüne karar vermek gerekirken, ...lehine de hüküm doğuracak şekilde karar verilmesinin isabetsizliğine" değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda 158 ada 49 parsel sayılı taşınmazın (A) ve (B) harfleri ile gösterilen bölümleri yönünden yeniden karar verilmesine yer olmadığına, 158 ada 49 parsel sayılı taşınmazın 18.09.2013 havale tarihli teknik bilirkişi raporunun ekinde yer alan kroki 2'de (C) harfi ile gösterilen 55,62 metrekarelik kısmının tapu kaydının iptaline, taşınmaza son parsel numarası verilmek suretiyle 1/2 payının davacı ..., 1/10’ar payının ise davalılar ..., ..., ..., ... ve ... adlarına tesciline karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenlerden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 27.10.2020 gününde oybirliği ile karar verildi.
