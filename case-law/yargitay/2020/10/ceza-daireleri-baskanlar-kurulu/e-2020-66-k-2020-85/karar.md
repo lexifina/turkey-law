@@ -1,0 +1,30 @@
+Ceza Daireleri Başkanlar Kurulu 2020/66 E. , 2020/85 K.
+
+"İçtihat Metni"Görevsizlik Kararı Veren
+Yargıtay Daireleri : 15 ve 13. Ceza
+Mahkemesi :Asliye Ceza
+Sayısı : 429-100
+
+Sanıklar ..., ... ve ... hakkında nitelikli hırsızlık suçundan açılan kamu davasında yapılan yargılama sonucunda Üsküdar (Kapatılan) 2. Asliye Ceza Mahkemesince 13.11.2008 tarih ve 90-565 sayı ile sanıkların aynı suçtan mahkûmiyetlerine karar verilmiştir.
+Hükümlerin sanık ... müdafisi ile sanıklar ... ve ... tarafından temyiz edilmesi üzerine dosyayı inceleyen Yargıtay 13. Ceza Dairesince 08.05.2013 tarih ve 2334-13573 sayı ile eksik inceleme ile hüküm kurulması isabetsizliğinden bozulmasına karar verilmiştir.
+Bozmaya uyan İstanbul Anadolu 12. Asliye Ceza Mahkemesince 06.03.2014 tarih ve 429-100 sayı ile, sanıkların hizmet nedeniyle güveni kötüye kullanma suçundan mahkûmiyetlerine karar verilmiştir.
+Bu hükümlerin de sanık ... müdafisi ile sanıklar ... ve ... tarafından temyiz edilmesi üzerine Yargıtay Cumhuriyet Başsavcılığının 12.09.2017 tarihli tebliğnamesiyle dosyanın gönderildiği Yargıtay 15. Ceza Dairesince 27.11.2019 tarih ve 33848-13128 sayı ile;
+"Hizmet nedeniyle güveni kötüye kullanma suçundan sanıkların mahkûmiyetine ilişkin hükümler, sanık ..., sanık ... ve sanık ... müdafisi tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yargıtay Büyük Genel Kurulunun 20.01.2017 tarihli ve 2017/1 sayılı kararının Yargıtay Ceza Daireleri İş bölümünü düzenleyen II no'lu bölümünün, ortak hükümler başlığının 4. bendinde, 'Ceza Daireleri, yürürlük tarihinden önce kendisine gelen ve daha önceden gelip de bozma ya da her ne suretle olursa olsun daire dışına gönderilen işleri sonuçlandırır.' hükmüne yer verilmiştir.
+İncelenen dosya içeriğine göre; İstanbul Anadolu 12. Asliye Ceza Mahkemesinin 13.11.2008 tarih, 2007/90 esas, 2008/565 karar sayılı kararı ile sanıklar hakkında verilen hükümler, Yargıtay 13. Ceza Dairesinin 08.05.2013 tarih, 2012/2334 esas, 2013/13573 karar sayılı kararı ile bozularak mahalline gönderilmiştir.
+Açıklanan nedenlerle Yargıtay Kanununun değişik 14. maddesi ve Yargıtay Büyük Genel Kurulunun 20.01.2017 gün ve 2017/1 sayılı kararı gereğince temyiz incelemesinin Yüksek 13. Ceza Dairesinin görevi dahilinde olduğu",
+Dosyanın gönderildiği Yargıtay 13. Ceza Dairesince de 13.01.2020 tarih ve 13145-575 sayı ile;
+"Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında güveni kötüye kullanma suçundan verilen hükmün temyiz edilmesi üzerine dosya Dairemize gönderilmişse de, uygulama maddesine ve temyizin kapsamına göre tebliğnamenin düzenlendiği tarih itibarıyla atılı suça bakmaya yetkili dairenin Yargıtay 15. Ceza Dairesi olduğu,"
+Gerekçesiyle karşılıklı görevsizlik kararları verilmiştir.
+Ceza Daireleri Başkanlar Kurulu yerine sehven Özel Daireye gönderilen dosya, Yargıtay 15. Ceza Dairesince 05.03.2020 tarih ve 929-3403 sayı ile; oluşan olumsuz görev uyuşmazlığının çözümlenmesi için Yargıtay Birinci Başkanlığına gönderilmekle, Ceza Daireleri Başkanlar Kurulunca değerlendirilmiş ve açıklanan gerekçe ile karara bağlanmıştır.
+CEZA DAİRELERİ BAŞKANLAR KURULU KARARI
+Yargıtay 15 ve 13. Ceza Daireleri arasında oluşan ve çözümlenmesi gereken uyuşmazlık, temyiz incelemesinin hangi Özel Dairece yapılması gerektiğinin belirlenmesine ilişkindir.
+2797 sayılı Yargıtay Kanunu'nun 6110 sayılı Kanun'la değişik 14. maddesi uyarınca hazırlanıp 01.02.2017 tarihinde yürürlüğe giren ve tebliğname tarihi itibarıyla uygulanması gereken 20.01.2017 tarihli ve 2017/1 sayılı iş bölümünün; "Yargıtay Ceza Daireleri iş bölümü Ortak Hükümler" kısmının 2. maddesinde; "Bu işbölümündeki düzenlemeler, yürürlüğe girdiği tarih dahil olmak üzere tebliğnamesi bu tarihten sonra tanzim olunan işler için geçerli olup, temyiz incelemesi bu işbölümüne göre görevli bulunan ceza dairesi tarafından yapılır." denildikten sonra, 4. maddesinde; "Ceza Daireleri, yürürlük tarihinden önce kendisine gelen ve daha önceden gelip de bozma ya da her ne suretle olursa olsun daire dışına gönderilen işleri sonuçlandırır. İşin birden fazla dairece temyiz incelemesinin yapıldığı hallerde ise temyiz incelemesi, işi daire dışına gönderen dairece yapılır. Daha önce başka dairelerde görülmekte olup da dairesi değiştirilen dava dosyaları mevcut hâlleriyle ilgili daireye/dairelere gönderilir. Bu iş bölümünün yürürlüğe girmesinden önce Yargıtay incelemesinden geçmiş ya da geri çevirme kararına konu olan dosyaların, tekrar Yargıtay’a gelmesi halinde ya da olağanüstü yasa yollarından kaynaklanan taleplerde inceleme bu iş bölümüne göre görevli daire/daireler tarafından yapılır" hükmü getirilmiştir.
+2017/1 sayılı iş bölümüne göre bir dairenin bozma ya da her ne suretle olursa olsun daire dışına gönderdiği ve kendi görev alanına girmeyen bir suça yeniden bakma zorunluluğu, bu suçun dairenin temyizen inceleme görevine giren suç ile birlikte geri gelmesi durumunda söz konusu olacaktır.
+İncelemeye konu dosyada, Yerel Mahkemece kurulan ilk hükmün, Yargıtay 13. Ceza Dairesince incelenerek 08.05.2013 tarih ve 2334-13573 sayı ile bozulmasına karar verilmiş ise de bozma sonrası yapılan yargılama sonucunda sanıklar hakkında hizmet nedeniyle güveni kötüye kullanma suçudan mahkûmiyet hükümleri kurulmuş olup 12.09.2017 olan tebliğname tarihi itibarıyla uygulanması gereken 20.01.2017 tarihli ve 2017/1 sayılı iş bölümü kararı uyarınca bu hükümlere yönelik temyiz incelemesinin anılan suça ilişkin temyiz davalarına bakmakla yetkili ve görevli olan Yargıtay 15. Ceza Dairesince yapılması gerekmektedir.
+Bu itibarla, Yargıtay 13. Ceza Dairesinin görevsizlik kararı isabetli bulunduğundan, Yargıtay 15. Ceza Dairesinin görevsizlik kararının kaldırılmasına ve dosyanın anılan Daireye gönderilmesine karar verilmelidir.
+SONUÇ:
+Açıklanan nedenlerle;
+1- Yargıtay 15. Ceza Dairesinin 27.11.2019 tarihli ve 33848-13128 sayılı görevsizlik kararının KALDIRILMASINA,
+2- Dosyanın temyiz incelemesi yapılması için Yargıtay 15. Ceza Dairesine GÖNDERİLMESİNE, 27.10.2020 tarihinde oy birliğiyle karar verildi.
