@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2020/6979 E. , 2020/4485 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 15. Asliye Ticaret Mahkemesi'nce verilen 20/05/2019 gün ve 2019/67 - 2019/517 sayılı kararı bozan Daire'nin 08/06/2020 gün ve 2019/3891 - 2020/2687 sayılı kararı aleyhinde davacı vekili ve fer'i müdahil ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu'nun 5219 sayılı Kanun ile değişik 440/III-1'inci maddesi uyarınca 01.01.2019 tarihinden itibaren karar düzeltme sınırının 19.680,00 TL'ye yükseltilmiş olmasına ve somut olayda ise, davacı tarafça asıl ve birleşen davada alacak istemi ile açılan işbu davada mahkemece asıl davada 1.000,00 TL, birleşen davada ise 16.650,50 TL alacak miktarı yönünden davanın kabulüne dair verilen kararın taraf vekillerinin temyizi üzerine Dairemizce bozulmuş olmasına, bu miktarın yukarıda anılan Kanun hükmü uyarınca karar düzeltme sınırının altında kalmasına göre, Dairemizin 08.06.2020 tarihli kararına yönelik karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekili ve fer'i müdahil ... vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davacıya iadesine, 27.10.2020 tarihinde oybirliğiyle karar verildi.
