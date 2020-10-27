@@ -1,0 +1,28 @@
+Ceza Daireleri Başkanlar Kurulu 2020/72 E. , 2020/90 K.
+
+"İçtihat Metni"2020/Bşk-72 2020/90 2014/47494
+
+Yargıtay Daireleri : 18 ve 4. Ceza
+Mahkemesi :Asliye Ceza
+Sayısı : 792-802
+
+Mağdur-sanık ... hakkında mağdur-sanıklar... ve ...'e yönelik silahla tehdit, mağdur-sanık ... ... hakkında mağdur-sanık ...'e yönelik tehdit, mağdur-sanık ... hakkında hakaret, trafik güvenliğini tehlikeye sokmak ve 6136 sayılı Kanun'a aykırılık suçlarından açılan kamu davalarında yapılan yargılama sonucunda; Sivas 2. Asliye Ceza Mahkemesince 20.12.2013 tarih ve 792-802 sayı ile; mağdur-sanık ...'in tehdit suçundan mahkûmiyetine ilişkin hükmün CMK'nın 231. maddesi uyarınca açıklanmasının geri bırakılmasına, mağdur-sanık ...'in hakaret, trafik güvenliğini tehlikeye sokmak ve 6136 sayılı Kanun'a aykırılık suçlarından, mağdur-sanık ... ...'ın ise hakaret suçundan cezalandırılmalarına karar verilmiştir.
+Hükümlerin Cumhuriyet savcısı ve mağdur-sanık ... tarafından temyiz edilmesi üzerine dosyayı inceleyen Yargıtay 18. Ceza Dairesince 11.04.2016 tarih ve 28740-7291 sayı ile;
+"...Tehdit suçundan sanık ... hakkında verilen hükme yönelik temyiz istemi hakkında, tebliğnamede görüş bulunmadığı,
+Anlaşıldığından, sanık ... ve O Yer Cumhuriyet Savcısının temyiz davası isteği hakkında bir karar vermeye yer olmadığına ve dosyanın, eksikliğin giderilmesi için Yargıtay Cumhuriyet Başsavcılığına geri gönderilmesine," karar verilmiş,
+Bahse konu tevdi kararı üzerine 17.05.2016 tarihli ek tebliğname düzenlendikten sonra dosyanın gönderildiği Yargıtay 18. Ceza Dairesince 30.11.2016 tarih ve 12674-18414 sayı ile;
+"...İddianamede açıklanan eyleme, Yargıtay Kanunu'nun 14. maddesine, Yargıtay Büyük Genel Kurulunun kararına, tebliğname tarihine ve temyizin kapsamına göre, işin incelenmesi Yüksek 4. Ceza dairesinin görevine girdiği,",
+Dosyanın gönderildiği Yargıtay 4. Ceza Dairesince de 16.06.2020 tarih ve 18892-6834 sayı ile;
+"...Yargıtay Yüksek 18. Ceza Dairesinin 03.11.2016 tarihli ve 2016/18414 sayılı kararı ile dosya görev yönünden Dairemize gönderilmiş ise de; Yargıtay Büyük Genel Kurulunun 09.02.2018 tarih ve 2018/1 sayılı kararının, Yargıtay Ceza Dairelerinin iş bölümünü düzenleyen ortak hükümlerin 4. maddesinde; 'Ceza Daireleri, yürürlük tarihinden önce kendisine gelen ve daha önceden gelip de bozma ya da her ne suretle olursa olsun daire dışına gönderilen işleri sonuçlandırır.' şeklinde düzenleme olması ve Yargıtay Yüksek 18. Ceza Dairesinin 11.04.2016 tarihli ve 2018/7291 karar sayılı kararıyla dosyanın, ek tebliğname düzenlenmesi için Yargıtay Cumhuriyet Başsavcılığına gönderilmiş olduğunun anlaşılması karşısında, temyiz incelemesinin Yüksek 18. Ceza Dairesinin görevine girdiği,",
+Gerekçesiyle karşılıklı görevsizlik kararları verilmiştir.
+Oluşan olumsuz görev uyuşmazlığının çözümlenmesi için Yargıtay Birinci Başkanlığına gönderilen dosya, Ceza Daireleri Başkanlar Kurulunca değerlendirilmiş ve açıklanan gerekçe ile karara bağlanmıştır.
+CEZA DAİRELERİ BAŞKANLAR KURULU KARARI
+Yargıtay 18 ve 4. Ceza Daireleri arasında oluşan ve çözümlenmesi gereken uyuşmazlık; temyiz incelemesinin hangi Özel Dairece yapılması gerektiğinin belirlenmesine ilişkindir.
+6572 sayılı Kanun'un 27. maddesi ile 2797 sayılı Yargıtay Kanunu'na eklenen geçici 14. madde uyarınca yeniden oluşturulan Yargıtay Birinci Başkanlık Kurulu tarafından kabul edilerek 01.03.2016 tarihinde yürürlüğe giren ve ek tebliğname tarihi itibarıyla uygulanması gereken 12.02.2016 tarih ve 2016/1 sayılı iş bölümünün; "Yargıtay Ceza Daireleri iş bölümü Ortak Hükümler" kısmının ikinci maddesinde de; "Bu iş bölümündeki düzenlemeler, yürürlüğe girdiği tarih dahil olmak üzere tebliğnamesi bu tarihten sonra tanzim olunan işler için geçerli olup, temyiz incelemesi bu iş bölümüne göre görevli bulunan ceza dairesi tarafından yapılır." denildikten sonra, dördüncü maddesinde; "Ceza Daireleri, yürürlük tarihinden önce kendisine gelen ve daha önceden gelip de bozma ya da her ne suretle olursa olsun daire dışına gönderilen işleri sonuçlandırır. İşin birden fazla dairece temyiz incelemesinin yapıldığı hallerde ise temyiz incelemesi, işi daire dışına gönderen dairece yapılır. Daha önce başka dairelerde görülmekte olup da dairesi değiştirilen dava dosyaları mevcut hâlleriyle ilgili daireye/dairelere gönderilir. Bu iş bölümünün yürürlüğe girmesinden önce Yargıtay incelemesinden geçmiş ya da geri çevirme kararına konu olmuş bulunan dosyaların, tekrar Yargıtaya gelmesi halinde ya da olağanüstü yasa yollarından kaynaklanan taleplerde inceleme bu iş bölümüne göre görevli daire/daireler tarafından yapılır." hükmü getirilmiştir.
+İncelemeye konu dosyada, temyiz talebinin önce Yargıtay 18. Ceza Dairesince incelenerek 11.04.2016 tarih ve 28740-7291 sayı ile ek tebliğname düzenlenmek üzere tevdi kararı verildiği anlaşıldığından, tevdi kararı doğrultusunda yapılacak yeniden inceleme görevi Yargıtay 18. Ceza Dairesine ait ise de;
+23.07.2016 tarihli ve 29779-2 mükerrer sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 6723 sayılı Kanun'la 2797 sayılı Yargıtay Kanunu'na eklenen geçici 15. maddenin 12. fıkrasına dayanılarak, 08.07.2020 tarihli ve 31179 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren Yargıtay Birinci Başkanlık Kurulunun 07.07.2020 tarihli ve 173 sayılı kararı ile Yargıtay 18. Ceza Dairesinin 01.10.2020 tarihinden geçerli olmak üzere kapatılmasına ve tüm işlerin Yargıtay 4. Ceza Dairesine devrine karar verilmiştir.
+Bu itibarla, dosyanın Yargıtay 4. Ceza Dairesine gönderilmesine karar verilmelidir.
+SONUÇ:
+Açıklanan nedenlerle;
+1- Yargıtay 4. Ceza Dairesinin 16.06.2020 tarihli ve 18892-6834 sayılı görevsizlik kararının KALDIRILMASINA,
+2- Dosyanın Yargıtay 4. Ceza Dairesine GÖNDERİLMESİNE, 27.10.2020 tarihinde oy birliğiyle karar verildi.
