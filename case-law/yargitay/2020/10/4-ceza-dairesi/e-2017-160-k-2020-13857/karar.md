@@ -1,0 +1,17 @@
+4. Ceza Dairesi 2017/160 E. , 2020/13857 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, yaralama, hakaret
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+A-Hakaret ve yaralama suçlarına ilişkin kararda öngörülen cezaların nitelik ve niceliğine göre, verildiği tarih itibariyle hükümlerin temyiz edilemez olduğu anlaşıldığından, 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK’nın 317. maddeleri uyarınca sanık ...'in tebliğnameye uygun olarak, TEMYİZ İSTEĞİNİN REDDİNE,
+B-Silahla tehdit suçundan kurulan hükmün temyizine gelince;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre, 5271 sayılı CMK'nın 210. maddesinin birinci fıkrasında “Olayın delili, bir tanığın açıklamalarından ibaret ise, bu tanık duruşmada mutlaka dinlenir. Daha önce yapılan dinleme sırasında düzenlenmiş tutanağın veya yazılı bir açıklamanın okunması dinleme yerine geçemez” şeklindeki düzenlemeden de anlaşılacağı üzere olayın delilinin bir tanığın açıklamalarından ibaret olması gerektiği, temyize konu dosyada ise katılanın beyanını destekleyen adli rapor, CD inceleme tutanağı, soruşturma aşamasında dinlenen tanık ...'ün beyanı, sanığın aşamalardaki tevil içeren savunması karşında; kendisine duruşma günü tebliğ edilen ve üç kez çıkarılan zorla getirme emrine rağmen adresi, telefonu kapalı olduğundan ve iş gereği Ankara'da bulunduğundan hazır edilemediği için dinlenemeyen, ara karar ile dinlenilmesinden vazgeçilerek soruşturma aşamasındaki beyanı okunan tanık ...'ün dinlenilmesi yönündeki tebliğinameki görüşe iştirak edilmeyerek ve adli sicil kaydında tekerrüre esas sabıkası bulunan sanık hakkında tekerrür hükümleri uygulanmış ise de, aleyhe temyiz olmadığından bu hususun bozma nedeni olarak kabul edilmeyerek yapılan incelemede;
+Sanığa yükletilen silahla tehdit eylemiyle ulaşılan çözümü haklı kılıcı zorunlu öğelerin ve bu eylemin sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tipine uyduğu,
+Anlaşılmış ve ileri sürülen başkaca temyiz nedenleri yerinde görülmediği gibi hukuka aykırılığa da rastlanmamıştır.
+Ancak;
+Anayasa Mahkemesi’nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete’de yayımlanan 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı ile TCK’nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının uygulanması zorunluluğu,
+Bozmayı gerektirmiş, sanık ...'in temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, açıklanan nedenlerle tebliğnameye aykırı olarak hükmün BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nın 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından “TCK’nın 53/1-b maddesinin uygulanmasına ilişkin kısım” çıkarılmak suretiyle diğer yönleri usul ve yasaya uygun bulunan HÜKMÜN DÜZELTİLEREK ONANMASINA, 27/10/2020 tarihinde oy birliğiyle karar verildi.
