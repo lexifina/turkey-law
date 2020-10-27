@@ -1,0 +1,37 @@
+T.C. BAKIRKÖY 6. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2020/726 Esas
+KARAR NO : 2020/602
+
+DAVA : Tazminat (Sigorta Ödemesine Dayanan Rücuen)
+DAVA TARİHİ : 19/10/2020
+KARAR TARİHİ : 27/10/2020
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 5/11/2020
+Mahkememizde görülmekte olan Tazminat (Sigorta Ödemesine Dayanan Rücuen) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili tarafından sunulan dava dilekçesinde ÖZETLE; Müvekkili ...sigorta A.Ş. İle ... arasında ... plakalı araç için Karayolları Zorunlu Mali Sorumluluk Sigorta Sözleşmesi aktedildiğini, akdedilen bu sözleşmede ... sayılı sigorta poliçesine bağlandığını, bu sigorta hukuku ilişkisinde ...'nin sigortacı davalı ...'in sigortalı ve 2918 sayılı yasa yönünden ise işleten sıfatına sahip olduğunu, 09/11/2018 günü ..., ... Caddesi, ... önünde dava dışı ... plakalı araç ile sigortalı ... plakalı aracın çarpıştıklarını, bu çarpışma sırasında sigortalı aracın TC ehliyetnamesi bulunmayan ... tarafından kullanıldığını ve meydana gelen kazada %75 oranında kusurlu bulunduğunun anlaşıldığını belirterek meydana gelen zarardan davalı ...'in Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları b 4 bendi vd. Gereğince sorumlu olduğunun tespitini, sigorta tazminatı olarak ödenen 19.036,38 TL'nin davalı ...'den tahsili lie davacı tarafa ödenmesini asıl alacağa ödeme tarihi olan 15/02/2019 gününden itibaren avans oranında faiz işletilmesini, yargılama giderleri ve vekalet ücretinin karşı tarafa yüklenilmesini talep ve dava etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE
+Dava, davacı sigorta şirketinin davalı sigortalısına karşı açtığı itirazın iptali istemine ilişkindir.
+Bir davanın Ticaret Mahkemelerinde görülebilmesi için açılan davanın mutlak veya nispi ticari davalardan olması gerekmektedir. Mutlak ticari davalar 6102 sayılı TTK'nun 4. Maddesi uyarınca TTK'nda düzenlenmiş olan bütün hususlardan doğan davalar ile TTK'nun 4. Maddesinde belirtilen özel kanunlardaki davalardır. Nispi ticari davalar ise her iki tarafın tacir olduğu ve dava konusu uyuşmazlığın her iki tarafın ticari işletmesi ile ilgili olduğu davalardır. 6335 Sayılı Yasanın 2. Maddesi ile 6102 Sayılı TTK'nun 5. Maddesinin 3 ve 4 nolu fıkraları değiştirilerek Ticaret Mahkemeleri ile Asliye Hukuk Mahkemeleri arasındaki iş bölümü ilişkisi görev ilişkisine dönüştürülmüştür ve görev hususu HMK'nun 114/c maddesi uyarınca dava şartlarından olup yargılamanın her aşamasında re'sen dikkate alınır. HMK 138. Maddesi uyarınca mahkeme, öncelikle dava şartları ve ilk itirazlar hakkında dosya üzerinden karar verir.
+13.01.2011 tarihinde kabul edilen ancak 01.07.2012 tarihinde yürürlüğe giren 6102 sayılı Türk Ticaret Kanununun 4/1 maddesinde ticari davaların genel tanımı yapılarak "her iki tarafın da ticari işletmesiyle ilgili hususlardan kaynaklanan" davaların ticari dava olduğu belirtilirken, devam eden fıkrasında, tarafların tacir olup olmadığına bakılmaksızın ticari dava sayılacak işler arasında "Bankalara, diğer kredi kuruluşlarına, finansal kurumlara ve diğer ödünç para verme işlerine ilişkin düzenlemelerde" öngörülen hususlardan kaynaklanan ticaret mahkemeleri olduğu hükmünü amirdir. Kanun yürürlüğe girmeden, 6335 sayılı Kanun ile 5. maddede değişiklik yapılmış ve asliye ticaret mahkemesi ile asliye hukuk (ve diğer hukuk mahkemeleri) arasındaki ilişki, "işbölümü" ilişkisi olmaktan çıkarılıp, "görev" ilişkisine dönüştürülmüştür. Bilindiği üzere, mahkemelerin görevi, kamu düzenine ilişkin olup yargılamanın her aşamasında re'sen gözetilmesi gerekir. Ancak, 6335 sayılı Kanunla 6102 sayılı TTK'na eklenen Geçici-10. madde, görev düzenlemesinin derdest davaları etkilemeyeceğini hükme bağlamıştır. (İstanbul B.A.M 37.H.D 2018/1080 Esas-2018/1492 Karar sayılı ilamı)
+Y. 17. Hukuk Dairesi
+ESAS NO : 2016/11414
+KARAR NO : 2019/4762 emsal sayılı kararında;
+"Dava, zorunlu mali mesuliyet sigorta sözleşmesinden kaynaklanan rücuen tazminat istemine ilişkindir.
+1-Dava tarihinden önce, 28.05.2014 tarihinde yürürlüğe giren 6502 Sayılı Yasa'nın 73/1. maddesi; "Tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğabilecek uyuşmazlıklara ilişkin davalarda tüketici mahkemeleri görevlidir" şeklinde düzenlenmiştir. Aynı Yasa'nın 3. maddesinin 1. fıkrasının (l) bendinde, "Tüketici işlemi, mal veya hizmet piyasalarında kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan eser, taşıma, simsarlık, sigorta, vekalet, bankacılık ve benzer sözleşmeler de dahil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder" şeklinde düzenleme getirilmiştir.
+Somut olayda, davacıya zorunlu mali mesuliyet sigortası ile sigortalı bulunan davalıya ait aracın karıştığı kaza sebebi ile dava dışı 3. kişiye ödenen maluliyet tazminatının davalının sürücüsünün olay yerini terk etmesi sebebi ile ZMMS yan şartları uyarınca rücuen davalıdan tahsiline karar verilmesi talep edilmektedir. Davalıya sigortalı aracın kullanım amacı hususidir. Dava, sözü edilen Yasa'nın yürürlüğünden sonra açılmıştır. Yukarıda açıklanan yasa maddeleri ve düzenlemeler ışığında, davacı sigorta şirketi ile davalı sigortalı arasında akdedilen sigorta sözleşmesi bir tüketici işlemidir. O halde, tüketici işleminden kaynaklanan bu uyuşmazlığın Tüketici Mahkemesi tarafından görülmesi gerekir. Bu durumda mahkemece, Tüketici Mahkemesi'nin görevli olduğuna ilişkin görevsizlik kararı verilmesi gerekirken, davanın esası hakkında yazılı şekilde hüküm kurulması doğru görülmemiştir." şeklindedir.
+Dosyanın yapılan incelemesi sonucunda; davacının zorunlu mali mesuliyet sigortası ile sigortalı bulunan davalıya ait aracın karıştığı kaza sebebi ile dava dışı 3. Kişiye karşı ödemiş olduğu zararın davalının sahibi olduğu aracın ehliyetnamesi bulunmayan dava dışı kişi tarafından kullanılması ve meydana gelen kazadan %75 oranında kusurlu olması iddiasına dayanarak açtığı rücuen tazminat davasının dosya üzerinden incelenmesinde, davacı ile davalı arasında sigorta sözleşmesinin bulunduğu, buna ilişkin poliçenin dosyamız arasında yer aldığı, davalıya adına sigortalı aracın kullanım amacının hususi olduğu, akdedilen sigorta sözleşmesinin bir tüketici işlemi olduğu, tüketici işleminden kaynaklanan bu uyuşmazlığın Tüketici Mahkemesi tarafından görülmesi gerekeceği değerlendirilerek aşağıdaki şekilde hüküm kuruldu.
+HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;
+1-Yargılama yapma yetki ve görevinin Tüketici Mahkemesi'ne ait olduğundan HMK 114/1-ç maddesi delaletiyle HMK 115/2 maddesi gereğince davacının davasının USULDEN REDDİNE,
+2-HMK nun 20. maddesi gereğince gerekçeli kararın tüm taraflara tebliği ile kararın kesinleşmesinden itibaren yasal iki haftalık süre içinde talep edilmesi halinde dava dosyasının görevli BAKIRKÖY NÖBETÇİ TÜKETİCİ MAHKEMESİNE GÖNDERİLMESİNE.
+3-Belirtilen iki haftalık süre içinde talepte bulunulmaması veya süresinden sonra talepte bulunulması halinde mahkememizce davanın açılmamış sayılmasına karar (ek karar) verileceğinin taraflarca bilinmesine.
+4-HMK nun 331. maddesi gereğince harç, vekâlet ücreti ve yargılama giderlerinin görevli mahkemece bir karara bağlanmasına.
+5-Artan gider avansının dosyasına aktarılmasına.
+Dair, dosya üzerinde yapılan inceleme sonucunda verilen görevsizlik kararının taraflara tebliğinden itibaren 2 haftalık süre içinde İSTİNAF kanun yolu açık olmak üzere evrak üzerinde yapılan inceleme sonunda karar verildi. 30/09/2020
+
+Katip ...
+¸e-imzalıdır
+
+Hakim ...
+¸e-imzalıdır
