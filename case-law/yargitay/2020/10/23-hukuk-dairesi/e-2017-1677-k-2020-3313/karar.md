@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2017/1677 E. , 2020/3313 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetveline şikayetin yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı şikayetin reddine yönelik verilen hükmün süresi içinde şikayetçi vekili ve şikayet olunanlardan ... vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Şikayetçi vekili, şikayet dışı borçluya ait taşınmazın cebri icra ile satışı sonrası şikayet olunan ... Bankası A.Ş.'nin alacağının ipoteğe bağlı olduğu gerekçesi ile şikayet olunanın dosyasına ödeme yapıldığını, oysa şikayet olunanın alacağının ipoteğe bağlı olmadığını, ipoteğe bağlı olduğu kabul edilmesi halinde davalının genel haciz yolu ile takip yapması nedeniyle takibinin geçersiz olduğunu, diğer şikayet olunanların ilk haczi koyan şikayet dışı alacaklı ile garameye sokulduğunu, oysa garame şartlarının oluşmadığı gibi sıra cetvelinde pay ayrılmayan alacaklıların icra dosya bilgilerinin yazılmadığını ileri sürerek, şikayet olunan ... Bankası A.Ş'nin takibinin ve sıra cetvelinin iptaline karar verilmesini talep ve dava etmiştir.
+Şikayet olunanlar vekilleri, şikayetin reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, şikayet olunan ... Bankasının ipoteğe dayalı olarak ilamsız takip yapmış olmasının alacağının niteliğini ve rüçhanlı vasfını etkilemediği, diğer şikayet olunanların alacağının kamu alacağı olduğu, hacze iştirak edeceğinden garemeye tabi tutulmasının 6183 sayılı Yasa'nın 21. maddesi gereği olduğu, sıra cetvelinin usul ve yasaya uygun olduğu gerekçesiyle, şikayetin reddine karar verilmiştir.
+Kararı, şikayetçi vekili ve şikayet olunanlardan ... vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, şikayetçi vekili ve şikayet olunanlardan ... vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekili ve şikayet olunanlardan ... vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan İcra Mahkemesi kararının İİK’nun 366. maddesi uyarınca ONANMASINA, aşağıda yazılı onama harcının temyiz eden şikayetçiden alınmasına, 492 Sayılı Harçlar Kanunu'nun 13/j maddesi uyarınca şikayet olunan ...'dan harç alınmasına yer olmadığına, kararın tebliğinden itibaren 10 gün içerisinde karar düzeltme yolu açık olmak üzere 27.10.2020 tarihinde oy birliğiyle karar verildi.
