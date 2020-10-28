@@ -1,0 +1,11 @@
+16. Hukuk Dairesi 2016/12925 E. , 2020/4877 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ, EL ATMANIN ÖNLENMESİ
+KANUN YOLU: TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, ...Köyü çalışma alanında bulunan 130 ada 2, 27; 185 ada 6; 203 ada 3, 19, 35, 68, 97 ve 207 ada 13 parsel sayılı sırasıyla 150.000, 115.460.88, 58.719.19, 49.506.06, 174.386.02, 114.105.26, 42.238.26, 3.434,60 ve 37.735,20 metrekare yüzölçümündeki taşınmazlar, Asliye Hukuk Mahkemesinde dava konusu olduklarından söz edilerek, malik haneleri açık bırakılmak suretiyle tespit edilmiştir. Asliye Hukuk Mahkemesinde davacı Hazine tarafından, davalı ... aleyhine, "hasımsız tescil ilamları ile elde edilen tapu kayıtları kapsamında kalan yerlerin mera olduğu" iddiasıyla açılan tapu iptali ve el atmanın önlenmesi davası, davaya konu olan parseller hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesince çekişmeli parsel tutanakları ile aktarılan dava dosyası birleştirilerek yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli 203 ada 68 parsel sayılı taşınmazın 22.04.2016 tarihli bilirkişi raporunda (A) harfi ile gösterilen 1738,26 metrekarelik kısmının mera niteliği ile sınırlandırılarak özel siciline yazılmasına, bu parselin kalan 40500 metrekarelik kısmı ile çekişmeli 130 ada 2, 130 ada 27, 185 ada 6, 207 ada 13, 203 ada 97, 203 ada 19, 203 ada 35 ve 203 ada 3 parsel sayılı taşınmazlar hakkındaki davanın reddine, bu taşınmazların hükümde gösterilen paylarla ... mirasçıları adına tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 28.10.2020 gününde oybirliği ile karar verildi.
