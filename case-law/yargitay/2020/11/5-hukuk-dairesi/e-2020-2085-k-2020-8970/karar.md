@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2020/2085 E. , 2020/8970 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil davasından dolayı yapılan yargılama sonunda: Davanın reddine ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 6. Hukuk Dairesince istinaf isteminin HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine, gerekçe yönünden HMK'nun 353/1-b-2 maddesi uyarınca düzeltilerek esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacılar vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil istemine ilişkindir.
+İlk derece mahkemesince davanın reddine ilişkin olarak verilen karara karşı, taraf vekillerince yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 6. Hukuk Dairesince HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine, gerekçe yönünden HMK'nun 353/1-b-2 maddesi uyarınca düzeltilmesi amacıyla kaldırılmasına ilişkin hüküm davacılar vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; 3402 sayılı Kadastro Kanununun 12/3. maddesinde öngörülen 10 yıllık hak düşürücü süre geçtikten sonra eldeki davanın açıldığı anlaşıldığından ve bu hususun kamu düzenine ilişkin olduğu gözetilerek, davanın reddine karar verilmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine, gerekçe yönünden kararın HMK'nun 353/1-b-2 maddesi uyarınca düzeltilmesi amacıyla kaldırılmasına karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacılar vekilinin vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, davacılardan peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 02/11/2020 gününde oybirliğiyle karar verildi.
