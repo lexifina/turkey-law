@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2018/4287 E. , 2020/5030 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ..., ... İlçesi ... Mahallesi çalışma alanında bulunan ve kadastro sırasında tespit harici bırakılan taşınmaz hakkında, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak, adına tescili istemiyle dava açmıştır. Mahkemece verilen önceki tarihli hüküm, Dairemizin 22.12.2017 tarih ve 2015/21375 Esas, 2017/6312 Karar sayılı ilamı ile "....tescil davasının Hazine yanında taşınmazın bulunduğu Kahramanmaraş Büyükşehir Belediye Başkanlığına da yöneltilmesi " gereğine değinilerek bozulmuştur. Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, fen bilirkişisinin 28.01.2014 tarihli rapor ve krokisinde sarı renk ile belirttiği 844,14 metrekarelik yerin hükmen davacı adına kayıt ve tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 02.11.2020 gününde oybirliğiyle karar verildi.
