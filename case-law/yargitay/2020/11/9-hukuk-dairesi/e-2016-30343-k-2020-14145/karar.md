@@ -1,0 +1,37 @@
+9. Hukuk Dairesi 2016/30343 E. , 2020/14145 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi taraf vekillerince istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili vermiş olduğu dava dilekçesinde özetle; müvekkilinin davalı işyerinde 28.08.2012-14.11.2013 tarihleri arasında kurumsal müşteri danışmanı olarak çalıştığını, müvekkilinin iş akdinin, iş arkadaşı ile gerçekleşen kavga olayı nedeni ile İş Kanunu’nun 25. maddesine göre işveren tarafından feshedildiğini ancak feshin haksız olduğunu, davacının net maaşının 1.000,00 TL olduğunu, günlük 9,00 TL yemek ücreti aldığını iddia ederek bir kısım işçilik alacaklarının davalıdan tahsilini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, davacının iş akdinin çalışma arkadaşı ...’a yumrukla saldırıda bulunması ve tarafların fiilen birbirlerine zarar vermesi nedeniyle feshedildiğini, davacıdan savunmasının alındığını, davacının son ücretinin net 1.000,00 TL olduğunu, hiçbir alacağının bulunmadığını savunarak davanın reddini talep etmiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Karar süresi içerisinde taraf vekilleri tarafından temyiz edilmiştir.
+Gerekçe:
+Davalı Temyizi Yönünden;
+Miktar ve değeri temyiz kesinlik sınırını aşmayan taşınır mal ve alacak davalarına ilişkin nihai kararlar 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 427. maddesi uyarınca temyiz edilemez. Kesinlik sınırı kamu düzeni ile ilgilidir. Temyiz kesinlik sınırı belirlenirken yalnız dava konusu edilen taşınır malın veya alacağın değeri dikkate alınır. Faiz, icra (inkar) tazminatı, vekalet ücreti ve yargılama giderleri hesaba katılmaz.
+Dosya içeriğine göre hüküm altına alınan ve davalı tarafça temyize konu edilen miktar 1.018,17 TL fazla çalışma ücreti alacağı ve 238,88 TL ulusal bayram ile genel tatil ücreti alacağı olmak üzere toplam 1.257,05 TL olup, karar tarihi itibari ile 2.190,00 TL kesinlik sınırı kapsamında kaldığından davalı vekilinin temyiz isteminin 6100 sayılı Kanun'un geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Kanun'un 427. ve 432. maddeleri uyarınca REDDİNE,
+Davacı Temyizi Yönünden;
+1- Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre; davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2- Davacı, davalı işyerinde müşteri danışmanı olarak çalıştığını, fazla çalışma ücreti alacağı olduğunu iddia ederken, davalı işveren, davacının haftalık çalışma süresinin 45 saati aşmadığını, fazla çalışma yapılan dönemlerde ücret bordrolarına fazla çalışma ücretinin yansıtıldığını savunmuştur.
+Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp ispatlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.
+Fazla çalışmanın ispatı konusunda iş yeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, iş yeri iç yazışmaları, delil niteliğindedir. Ancak, fazla çalışmanın bu tür yazılı belgelerle ispatlanamaması durumunda tarafların dinletmiş oldukları şahit beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada gözönüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
+İmzalı ücret bordrolarında fazla çalışma ücreti ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha fazla çalışma yaptığının ileri sürülmesi mümkün değildir. Ancak, işçinin fazla çalışma alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille söz konusu olabilir. Buna karşın, bordroların imzalı ve ihtirazi kayıtsız olması durumunda dahi, işçinin geçerli bir yazılı belge ile bordroda yazılı olandan daha fazla çalışmayı yazılı delille ispatlaması gerekir. Bordrolarda tahakkuk bulunmasına rağmen bordroların imzasız olması halinde ise, varsa ilgili dönem banka ve tüm ödeme kayıtları celp edilmeli ve ödendiği tespit edilen miktarlar yapılan hesaplamadan mahsup edilmelidir.
+Fazla çalışmanın yazılı delil ya da tanıkla ispatı imkan dahilindedir. İşyerinde çalışma düzenini bilmeyen ve bilmesi mümkün olmayan tanıkların anlatımlarına değer verilemez.
+Fazla çalışmanın belirlenmesinde 4857 sayılı İş Kanunu'nun 68. maddesi uyarınca ara dinlenme sürelerinin dikkate alınması gerekir.
+Fazla çalışma saat ücreti, normal çalışma saat ücretinin yüzde elli fazlasıyla ödenir (İş K. m.41/2). İşçiye fazla çalışma yaptığı saatler için normal çalışma ücreti ödenmişse, bu halde sadece kalan yüzde elli zamlı kısmı ödenir.
+Kanunda öngörülen yüzde elli fazlasıyla ödeme kuralı, nispi emredici bir nitelik taşır. Tarafların bunun altında bir oran belirlemeleri mümkün değilse de, sözleşmelerle daha yüksek bir oran tespiti olanaklıdır.
+Belirtmek gerekir ki, fazla çalışma ile prim uygulaması arasında çalışma süreleri ile doğru orantılı olması sebebiyle bir bağ olsa da, esasen fazla çalışma ile prim ödemesi birbirinden bağımsızdır. Haftalık 45 saati aşmayan dönem içindeki çalışmalar için de prim elde edilebilmesi mümkün olup, sözü edilen primlerin fazla çalışma ücretinden mahsubu doğru olmaz. Kaldı ki prim, ücretin eki hatta bazen kendisi olabildiği halde, fazla çalışma ücreti genel anlamda ücretten farklıdır. Bu iki ödemenin farklı nitelikte olduğu göz önüne alınmadan, işçiye ödenen prim miktarının fazla çalışma ücreti ile karşılaştırılması suretiyle sonuca gidilmesi yerinde değildir. Diğer taraftan işçiye yapılan prim ödemesinin niteliği, fazla çalışma ücretinin hesabında önem taşımaktadır.
+İşçiye, garanti ücrete ilaveten, bahşiş, parça başına, satışa, sefer başına ya da kilometreye bağlı olarak prim ödemesi usulünün öngörüldüğü çalışma biçimlerinde, fazla çalışma ücretinin hesaplamasında, temel ücretin, garanti ücret kısmı ile prim kısmı birbirinden ayrılarak; prim üzerinden hesaplanacak fazla çalışma ücretinde sadece zam nispeti üzerinden (0,5 çarpanıyla); garanti ücret üzerinden hesaplanacak fazla çalışma ücreti kısmında ise (1,5 çarpanıyla) hesaplama yapılarak sonuca gidilmelidir.
+Mahkemece davacının fazla çalışma ücreti alacağı, işyerinde sabit ücret + prim uygulaması ile çalıştığı gerekçesiyle 0,5 çarpanıyla yapılan hesaplamaya göre hüküm altına alınmıştır.
+Somut uyuşmazlıkta taraflar arasında davacının fesih tarihindeki net maaşının 1.000,00 TL olduğu noktasında ihtilaf bulunmamaktadır. Davacının garanti ücretinin 1.000,00 TL olduğu tarafların beyanlarından ve dosyaya sunulmuş imzalı ücret bordrolarından anlaşıldığından, fazla çalışma ücreti alacağı talebinin, 29.04.2016 tarihli ek bilirkişi raporundaki 1,5 çarpanıyla yapılan hesaplamaya göre hüküm altına alınması gerektiğinin düşünülmemesi hatalı olup bozmayı gerektirmiştir.
+SONUÇ:
+Temyiz olunan kararın, yukarıda yazılı sebeplerle BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgililere iadesine, 02.11.2020 tarihinde oybirliğiyle karar verildi.
