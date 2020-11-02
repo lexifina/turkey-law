@@ -1,0 +1,27 @@
+10. Ceza Dairesi 2014/3615 E. , 2020/6264 K.
+
+"İçtihat Metni"Mahkeme : İSTANBUL 10. Ağır Ceza Mahkemesi
+Suçlar : Sanıklar ..., ..., ... ve ... hakkında suç işlemek amacıyla örgüt kurma ve yönetme
+Hüküm : 1- Sanıklar ..., ..., ... ve ... hakkında suç işlemek amacıyla örgüt kurma ve yönetme, Sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ...
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+A) Sanık ... hakkında “uyuşturucu madde ticareti yapma” suçundan verilen hükme yönelik temyiz isteminin reddine dair kararın incelenmesinde:
+07.08.2012 tarihinde usulüne uygun şekilde sanığa tebliğ edilen mahkûmiyet hükmünün, bir haftalık yasal süre geçtikten sonra 18.01.2013 tarihinde sanık tarafından temyiz edildiği anlaşıldığından, yasaya uygun olarak verilen 05.02.2013 tarihli temyiz isteğinin reddine dair kararın ONANMASINA,
+B) Sanıklar ..., ..., ... ve ... hakkında suç işlemek amacı ile örgüt kurma, sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ..., ..., ..., ..., ..., ... ve ... hakkında suç işlemek amacıyla kurulan örgüte üye olma suçundan verilen mahkûmiyet hükümlerinin incelenmesinde:
+Yapılan duruşmaya, mahkemenin kovuşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, Cumhuriyet savcısının yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA,
+C) Sanık ... hakkında uyuşturucu madde ticareti yapma suçundan verilen beraat hükmünün incelenmesinde:
+Yapılan duruşmaya, mahkemenin kovuşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, Cumhuriyet savcısının yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+D) Sanıklar ..., ..., ..., ..., ..., ... ve ... ... hakkında uyuşturucu madde ticareti yapma suçundan verilen mahkûmiyet hükümlerinin incelenmesinde:
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemlerin sanıklar tarafından gerçekleştirildiğinin saptandığı, eylemlere uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından; Cumhuriyet savcısı ile sanıklar ... ... müdafileri ile sanıklar ..., ..., ..., ... ve ... ...'nın yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA,
+E) Sanıklar ..., ... ve ... hakkında uyuşturucu madde ticareti yapma suçundan verilen mahkûmiyet hükümlerinin incelenmesinde:
+Diğer sanıkların eylemleri ile ilgileri olduğuna ilişkin soyut ve değişik anlamlara gelebilecek iletişimin tespiti tutanakları dışında, sanıklarda ele geçirilen ve kişisel kullanım sınırında olan uyuşturucu maddeleri kullanma dışında bir amaç için bulundurduklarına ilişkin savunmalarının aksine, kuşku sınırlarını aşan kesin ve yeterli delil bulunmadığı sabit olan fiillerinin kullanmak için uyuşturucu madde bulundurma suçunu oluşturduğu; ancak; Hüküm tarihinden itibaren, temyiz incelemesinin yapıldığı tarihe kadar 5237 sayılı TCK’nın 66. maddesinin 1. fıkrasının (e) bendinde öngörülen 8 yıllık dava zamanaşımı süresinin dolduğu anlaşıldığından; diğer yönleri incelenmeksizin hükümlerin BOZULMASINA; 5320 sayılı Kanunun 8. maddesinin 1. fıkrası ve 1412 sayılı CMUK’nın 322. maddesinin verdiği yetkiye dayanılarak, 5271 sayılı CMK’nın 223. maddesinin 8. fıkrası gereğince sanıklar hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞMESİNE,
+E) Sanık ... hakkında uyuşturucu madde ticareti yapma suçundan verilen mahkûmiyet hükmünün incelenmesinde:
+Sanığın savunmalarında 19.08.2008 tarihli suçu kabul etmemesi karşısında, kollukta beyanı alınan Gökhan Atak'ın mahkemede tanık olarak dinlenip tüm deliller birlikte değerlendirilip sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ile hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA,
+F) Sanıklar ..., ..., ..., ..., ..., ..., ... ve ... hakkında uyuşturucu madde ticareti yapma suçundan verilen mahkûmiyet hükümlerinin incelenmesinde:
+İletişim tespit tutanakları ve tüm dosya kapsamı nazara alınarak; kendilerinde herhangi bir uyuşturucu madde ele geçmeyen sanıkların savunmalarının aksine, diğer sanıklarda ele geçirilen uyuşturucu maddeler ve diğer sanıkların eylemleri ile ilgileri olduğuna ilişkin soyut ve değişik anlamlara gelebilecek iletişimin tespiti tutanakları dışında, kuşkuyu aşan yeterli ve kesin delil bulunmadığı gözetilmeden, beraatleri yerine mahkûmiyetlerine karar verilmesi,
+Yasaya aykırı, sanıklar ... ve ... müdafileri ile sanıklar ..., ..., ..., ..., ... ve ...'ın temyiz itirazları bu nedenle yerinde olduğundan, hükümlerin BOZULMASINA,
+G) Sanık ... Karaman hakkında uyuşturucu madde ticareti yapma suçundan kurulan mahkûmiyet hükmünün incelenmesinde:
+Hükümden sonra UYAP sistemi üzerinden MERNİS'ten alınarak dosyasına konulan nüfus kayıt örneğinde; sanığın 16/08/2018 tarihinde öldüğünün belirtilmesi karşısında, bu hususun Mahkemece araştırılarak, ölmüş olduğunun tespiti halinde hakkındaki kamu davasının 5237 sayılı TCK’nın 64. maddesinin 1. fıkrası uyarınca düşmesine karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin, CMUK'nın 321. maddesi uyarınca hükmün BOZULMASINA,
+02.11.2020 tarihinde oy birliği ile karar verildi.
