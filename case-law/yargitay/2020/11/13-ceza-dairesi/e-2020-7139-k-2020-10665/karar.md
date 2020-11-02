@@ -1,0 +1,8 @@
+(Kapatılan)13. Ceza Dairesi 2020/7139 E. , 2020/10665 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Hükümde kabul edilen eyleme, Yargıtay Kanununun 14. maddesi ile Yargıtay Birinci Başkanlık Kurulunun 07/07/2020 tarihli ve 173 sayılı, 31179 sayılı Resmî Gazete yayımlanarak, 28.01.2020 tarih ve 31022 sayılı yayımı izleyen ay başından itibaren yürürlüğe giren 23/01/2020 tarih ve 2020/1 sayılı iş bölümü kararının Yargıtay Ceza Daireleri İş Bölümü ortak hükümler kısmında yer alan "Daha önce başka dairelerde görülmekte olup da dairesi değiştirilen dava dosyaları mevcut hâlleriyle ilgili daireye/dairelere gönderilir. Bu iş bölümünün yürürlüğe girmesinden önce Yargıtay incelemesinden geçmiş ya da geri çevirme kararına konu olan dosyaların, tekrar Yargıtay’a gelmesi halinde ya da olağanüstü yasa yollarından kaynaklanan taleplerde inceleme bu iş bölümüne göre görevli daire/daireler tarafından yapılır." şeklindeki düzenlemeye göre, Bakırköy 21. Asliye Ceza Mahkemesi’nin 14/05/2015 tarihli ve 2014/290 esas, 2015/254 sayılı kararının, diğer sanık ... tarafından temyizi üzerine Yargıtay 17. Ceza Dairesinin 15/04/2019 gün, 2019/3843 Esas – 2019/5305 Karar sayılı ilamı ile incelendiği anlaşılmakla, sanık ...’nun temyiz istemininde aynı daire tarafından incelenmesi uygun görüldüğünden işin incelenmesi Yargıtay 2. Ceza Dairesinin görevine girdiğinden Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 02/11/2020 tarihinde oy birliğiyle karar verildi.
