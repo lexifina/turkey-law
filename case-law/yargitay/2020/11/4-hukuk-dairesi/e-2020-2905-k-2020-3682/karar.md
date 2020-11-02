@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2020/2905 E. , 2020/3682 K.
+
+"İçtihat Metni"MAHKEMESİ:...Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 13/05/2019 gününde verilen dilekçe ile menfi tespit istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 08/11/2019 günlü karara karşı davacı tarafın istinaf başvurusu üzerine yapılan incelemede; istinaf başvurusunun esastan reddine dair verilen 08/06/2020 günlü karar ile 08/07/2020 günlü temyiz isteminin reddine dair ek kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Hükmü temyiz eden tarafın temyiz istemi miktar itibariyle kesin olduğu gerekçesiyle reddedilmiştir. Bölge Adliye Mahkemesince bu yön belirlenmek suretiyle verilen temyiz isteminin reddine ilişkin ek kararda isabetsizlik bulunmamaktadır. Bu nedenle yerinde olmayan temyiz itirazlarının reddi ile temyiz isteminin reddine ilişkin ek kararın 6100 sayılı HMK'nın 370/1. maddesi uyarınca ONANMASINA, dosyanın ilk derece mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine 02/11/2020 gününde kesin olarak oy birliğiyle karar verildi.
