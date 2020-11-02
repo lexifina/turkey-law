@@ -1,0 +1,19 @@
+11. Ceza Dairesi 2017/9499 E. , 2020/6262 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+HÜKÜM : Mahkumiyet
+
+I- 2009, 2010 takvim yıllarında sahte fatura kullanma suçlarından sanık ... hakkında verilen mahkumiyet hükümlerine ilişkin, sanık müdafinin temyiz taleplerinin incelenmesi;
+Sanık ...’ın UYAP aracılığı ile MERNİS üzerinden temin edilen nüfus kaydına göre hükümden sonra 05.05.2017 tarihinde vefat ettiği belirlendiğinden ve bu durumun kesin olarak tespiti halinde 5237 sayılı TCK‟nin 64/1 ve 5271 sayılı CMK'nin 223/8. maddeleri uyarınca kamu davasının düşmesine karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK‟nin 321. maddesi uyarınca BOZULMASINA,
+II- 2008, 2009 takvim yıllarında sahte fatura kullanma suçların sanık ... hakkında verilen mahkumiyet hükümlerine ilişkin, sanığın temyiz taleplerinin incelenmesi;
+1- 5271 sayılı CMK'nin 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamade açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı; Ankara Cumhuriyet Başsavcılığı'nın 05.03.2013 tarih ve 2013/9345 esas sayılı iddianamesi sanık hakkında, "2008, 2009 takvim yıllarında sahte fatura kullanma" suçlarından kamu davası açıldığı, "sahte fatura düzenleme" suçundan açılmış bir
+dava bulunmadığı gibi birbirinden ayrı ve bağımsız suçlar olan "sahte fatura düzenleme" ve "sahte fatura kullanma" suçlarının birbirine dönüşmeyeceği gözetilmeden gerekçede belirtilen ve sahteliği kabul edilen faturalar, kullanılan faturalar olmasına rağmen düzenlenen faturalar olduğundan bahisle iddianame dışına çıkılarak "sahte fatura düzenleme” suçundan hüküm kurulmak suretiyle hükmün karıştırılması,
+2- Sanık hakkında “2008, 2009 takvim yıllarında sahte fatura kullanma” suçların açılan kamu davasında; sanığın savunmasında, şirketin asıl sahibinin Haydar Aslaner olduğunu ve sahte fatura kullanmadığını beyan etmesi karşısında; maddi gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından;
+a- Faturaları düzenleyen mükellefler hakkında tanzim edilen vergi inceleme raporlarının ilgili vergi dairesinden getirtilmesi,
+b- Aynı mükellefler hakkında ilgili takvim yılında “sahte fatura düzenleme suçundan” dava açılıp açılmadığının araştırılması; dava açılmış ise dosyaların getirtilerek incelenmesi ve ilgili belgelerin onaylı örneklerinin dosyaya alınması,
+c- Gerektiğinde, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi için; faturaları düzenleyen mükellefe ait mal ve para akışını gösteren sevk ve taşıma irsaliyelerinin, teslim ve tesellüm belgelerinin, bedelinin ödendiğine ilişkin ticari teamüle uygun ve kanıtlama yeterliliği olan banka hesaplarının ve kasa mevcuduyla uyumlu geçerli belgeler ile faturaları düzenleyen mükellefin yeterli mal girişi veya üretimi olup olmadığına ilişkin belgelerin getirtilmesi, faturaları düzenleyen mükellef ile kullanan mükellefin ticari defter ve belgeleri üzerinde karşılıklı bilirkişi incelemesi yaptırılması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile mahkûmiyet hükmü kurulması,
+3- Kabule göre de; 5237 sayılı TCK‟nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun‟un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, 02.11.2020 tarihinde oy birliğiyle karar verildi.
