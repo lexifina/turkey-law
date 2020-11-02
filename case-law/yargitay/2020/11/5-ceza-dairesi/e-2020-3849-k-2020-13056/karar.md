@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/3849 E. , 2020/13056 K.
+
+"İçtihat Metni"Örgüte bilerek ve isteyerek yardım etme suçundan sanık ... hakkında yapılan yargılama sırasında; Bursa 2. Ağır Ceza Mahkemesiyle Samsun 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Samsun 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 2. Ağır Ceza Mahkemesinin 27/02/2020 gün ve 2020/99 E. 2020/78 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 02/11/2020 tarihinde oy birliğiyle karar verildi.
