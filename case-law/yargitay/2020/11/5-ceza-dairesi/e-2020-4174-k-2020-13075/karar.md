@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/4174 E. , 2020/13075 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Burdur Ağır Ceza Mahkemesiyle Kocaeli 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, görevsizlik kararında olayın anlatılış biçimine ve CMK'nın 18/2. maddesi hükmüne göre, yerinde görülmeyen Kocaeli 1. Ağır Ceza Mahkemesinin 05/02/2020 gün ve 2020/16 E. 2020/30 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 02/11/2020 tarihinde oy birliğiyle karar verildi.
