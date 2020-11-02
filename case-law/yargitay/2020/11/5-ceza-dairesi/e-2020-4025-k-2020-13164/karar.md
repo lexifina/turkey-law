@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/4025 E. , 2020/13164 K.
+
+"İçtihat Metni"
+
+Suç eşyasının satın alınması veya kabul edilmesi suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Diyarbakır 9. Asliye Ceza Mahkemesiyle Gebze 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıklar ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmadığı, suç tarihleri ve olayların farklı olduğu gibi her iki dosyada mevcut delillerin onaylı örneklerinin getirilmesi olanağı nazara alındığında, davaların birlikte yürütülmesinde yarar görülmediğinden, Diyarbakır 9. Asliye Ceza Mahkemesinin 2019/336 Esas sayılı davası ile Gebze 4. Asliye Ceza Mahkemesinin 2017/507 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Diyarbakır 9. Asliye Ceza Mahkemesinin 2019/336 E. 2019/386 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 02/11/2020 tarihinde oy birliğiyle karar verildi.
