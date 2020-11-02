@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2019/4116 E. , 2020/6222 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davalı .... Harfiyat Nakliyat Taahhüt ve Ticaret Ltd. Şti. vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Eldeki dosyada, davalı ... Grup İnşaat Turizm Tic. A.Ş. adına çıkartılan gıyabi hükmün, “....Cad. ... 3 Sitesi A Blok No: 7 .... ” adresine Tebligat Kanununun 35. maddesine göre tebliğ edildiği anlaşılmaktadır.
+Şirketlerin adresi, Ticaret Sicil Memurluğunda kayıtlı bulunan adresidir. Tebligat Kanununun 12. maddesine göre, hükmi şahıslara tebliğin selahiyetli mümessillerine, bunlar birden ziyade ise yalnız birine yapılır. Aynı Kanunun 13. maddesine göre de; tebliğ yapılacak bu kişiler herhangi sebeple mutad iş saatlerinde işyerinde bulunmadıkları veya o sırada evrakı bizzat alamayacakları bir halde oldukları takdirde tebliğ, orada hazır bulunan memur veya müstahdemlerinden birine yapılır. Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin 20. ve 21. maddelerinde de tüzel kişilere yapılacak tebligat usulü belirlenmiştir.
+Ayrıca, Tebligat Kanununun 7/a maddesinde, “Birinci fıkra kapsamı dışında kalan gerçek ve tüzel kişilere, talepleri hâlinde elektronik tebligat adresi verilir. Bu durumda bu kişilere tebligatın elektronik yolla yapılması zorunludur.
+Birinci ve ikinci fıkra hükümlerine göre elektronik yolla tebligatın zorunlu bir sebeple yapılamaması hâlinde bu Kanunda belirtilen diğer usullerle tebligat yapılır.” denilmiş, elektronik ortamda yapılacak tebligatlara ilişkin usul ve esasları düzenleyen “Elektronik Tebligat Yönetmeliği” çıkarılmıştır (06.12.2018 tarih, 30617 sayılı R.G.).
+Dosya kapsamından, ...Ticaret Sicil Müdürlüğünün 27.09.2015 tarihli yazısında, davalı ... Grup İnşaat Turizm Ticaret A.Ş.’nin şirket merkezinin 09.01.2014 tarihinde 901636 sicil numarası ile...’a nakledildiği ve şirketin ...Ticaret Sicil Müdürlüğündeki kaydının 23.01.2014 tarihinde kapatıldığı belirtilmiştir. Bu durum karşısında Mahkemece, davalı ... Grup İnşaat Turizm Ticaret A.Ş.’nin kayıtlı güncel adresi... Ticaret Sicil Müdürlüğünden celp edilerek, adı geçen davalı şirkete açıklandığı gibi yöntemince gerekçeli kararın tebliği sağlanarak, bunun mümkün olmaması halinde Tebligat Kanununun 35. maddesinde gösterilen yol izlendikten ve temyiz süresi geçtikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 02.11.2020 gününde oybirliğiyle karar verildi.
