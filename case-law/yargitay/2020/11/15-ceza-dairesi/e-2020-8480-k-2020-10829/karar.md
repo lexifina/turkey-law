@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2020/8480 E. , 2020/10829 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : CMK 223/2-e maddesi gereğince beraat (ayrı ayrı)
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıkların beraatine ilişkin hükümler katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık ...'ın suç tarihinde İslahiye İlçe Devlet Hastanesinde göz doktoru olarak görev yaptığı, sanık ...'in İslahiye ilçesinde bulunan Baki Optik isimli iş yerinin sahibi ve diğer sanık ...'ın da bu iş yerinin mesul müdürü oldukları, katılan kurum tarafından yapılan incelemede bazı sigortalılarına gözlük cam ve çerçevesi verilmeden verilmiş gibi gösterilip buna ilişkin reçete faturaları karşılığı tahsil edilmek üzere katılan kuruma ibraz edilerek bedelinin tahsil edildiğinin tespit edildiği, sanıkların iştirak iradesiyle hareket ederek usulsüz reçete ve fatura düzenlenmesini sağladıkları ve fatura ödemesi için katılan kuruma ibraz ederek menfaat temin ettikleri ve bu şekilde atılı suçları zincirleme olarak işlediklerinin iddia edildiği olayda, sanıkların savunmaları, katılan ve tanık beyanları, polis kriminal raporları ile tüm dosya kapsamına göre; sanıkların üzerlerine atılı suçları işlediklerine dair mahkumiyetlerine yeterli, her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, sanıkların mahkumiyetlerine yeterli, her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, beraat kararlarının hukuka aykırı olduğuna, delillerin takdirinde hata edildiğine, atılı suçların sabit olduğuna ve sanıkların cezalandırılmaları gerektiğine yönelik temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 02/11/2020 tarihinde oybirliğiyle karar verildi.
