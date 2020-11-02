@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2017/8788 E. , 2020/6261 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma, Defter ve belge gizleme
+HÜKÜM : Mahkumiyet
+
+1- Sanık hakkında defter ve belge gizleme suçundan verilen mahkumiyet kararına karşı sanık müdafinin temyiz taleplerinin incelenmesi;
+5237 sayılı TCK‟nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışılarak değerlendirildiği, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı, incelenen dosyaya göre kurulan hükümde bir isabetsizlik bulunmadığı anlaşılmış, sanık müdafinin temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA,
+2- Sanık hakkında 2008, 2009 ve 2010 yıllarında sahte fatura düzenleme suçlarından verilen mahkumiyet kararlarına karşı sanık müdafinin temyiz taleplerinin incelenmesi;
+Dosya arasında bulunan vergi suçu raporu ile eklerinin "2008, 2009 ve 2010 takvim yıllarında sahte fatura düzenleme” suçuna ilişkin olduğu, Kayseri Cumhuriyet Başsavcılığı’nın, 23.10.2013 tarih ve 2013/12399 Esas sayılı iddianamesi ile “sahte fatura kullanma” suçundan kamu davası açıldığı, ancak bu suçla ilgili verilen bir mütalaanın dosya arasında bulunmadığı, sahte belge düzenleme ve sahte belge kullanma eylemlerinin birbirinden bağımsız ve ayrı suçları oluşturduğu ve birbirine dönüşmeyeceği dikkate alınarak; iddianameye konu olan sahte fatura kullanma suçu yönünden dava şartı olan mütalaa düzenlenip düzenlenmediğinin ilgili Vergi Dairesi başkanlığından araştırılması, daha önceden mütalaa düzenlenmediğinin anlaşılması halinde ise 213 sayılı VUK'nin 367. maddesi gereğince dava şartı olan mütalaanın verilip verilmeyeceğinin Vergi Dairesi Başkanlığından sorulması, verilmeyeceğinin anlaşılması durumunda davanın düşmesine karar verilmesi gerekeceği gözetilmeden yargılamaya devamla iddianame dışına çıkılarak sanık hakkında “sahte fatura düzenleme” suçundan mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanık müdafinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca diğer yönleri incelenmeyen hükümlerin BOZULMASINA, 02.11.2020 tarihinde oy birliğiyle karar verildi.
