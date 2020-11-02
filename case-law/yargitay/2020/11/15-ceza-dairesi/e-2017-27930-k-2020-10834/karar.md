@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/27930 E. , 2020/10834 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : CMK 223/2-a-c maddesi gereğince beraat
+
+Nitelikli dolandırıcılık suçundan sanığın beraatine ilişkin hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, kendisinden aldığı kalorifer tesisatı döşenmesi hizmeti karşılığında katılana suça konu 1.500 TL bedelli çeki keşide ederek verdiği, çekin tahsil için bankaya ibrazında karşılıksız çıkması üzerine katılan tarafından sanık hakkında icra takibine başlanıldığı, bunun üzerine sanığın icra hukuk mahkemesine müracaat ederek çekteki keşide yerinin "K. Paşa" yazılması nedeniyle takibi iptal ettirdiği, sanığın bu eylemi kötü niyetli bir şekilde borçtan kurtulma amacıyla gerçekleştirdiği, belgeyi çek olduğuna inanarak alan katılanın mağduriyetine sebebiyet verdiği ve bu şekilde nitelikli dolandırıcılık suçunu işlediğinin iddia edildiği olayda, sanık savunması, katılan beyanı ile tüm dosya kapsamına göre; katılan, kendisine sunduğu hizmet karşılığında ve bunun akabinde sanıktan suça konu çeki almış olup bu halde önceden doğan borçtan bahsetmek mümkün olmadığı gibi sanığın benzer şekilde, piyasaya sürdüğü başkaca çeklerle ilgili keşide yerinin geçersiz olduğunu iddia ederek mahkeme kararlarıyla icra takiplerini iptal ettirdiğinin anlaşılması karşısında, başlangıçtan itibaren dolandırıcılık kastıyla hareket eden sanığın sübut bulan eylemi nedeniyle müsnet suçtan mahkumiyetine karar verilmesi gerekirken eksik ve yetersiz gerekçeyle yazılı şekilde beraatine hükmedilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün BOZULMASINA, 02/11/2020 tarihinde oybirliğiyle karar verildi.
