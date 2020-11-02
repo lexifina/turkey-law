@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2019/1836 E. , 2020/17776 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkasına ait kimlik veya kimlik bilgilerini kullanma
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen sair itirazların reddine, ancak;
+1- Başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçunun oluşabilmesi için, failin işlemiş olduğu bir suç nedeniyle kendisi hakkında soruşturma veya kovuşturma yapılmasını engellemek amacıyla hareket etmesi gerektiği, sürücüsü olduğu araç yol uygulaması sırasında polis ekiplerince durdurulduğunda alkollü olduğu tespit edilen sanığın kendisini mağdur ... olarak tanıtarak bu isimle idari para cezası tutanağı düzenlenmesini sağladığı şeklinde gelişen olayın, 11.06.2013 tarihinde yürürlüğe giren 6487 sayılı Kanunun 19. maddesi ile değişik 2918 sayılı Karayolları Trafik Kanunu'nun 48/6. maddesindeki “1.00 promilin üzerinde alkollü olduğu tespit edilen sürücüler hakkında ayrıca Türk Ceza Kanunu'nun 179. maddesinin üçüncü fıkrası hükümleri uygulanır.” şeklindeki değişiklikten önce gerçekleştiği dikkate alındığında, sanık hakkında TCK.nın 179. maddesi kapsamında trafik güvenliğini tehlikeye sokma suçundan herhangi bir soruşturma yapılıp yapılmadığı, yapılmışsa neticesi araştırılıp denetime olanak sağlayacak şekilde evraklarının temin edilmesi, sanık hakkında trafik güvenliğini tehlikeye sokma suçundan soruşturma yapılmış olduğunun tespiti halinde TCK.nın 268/1. maddesinde yazılı suçun oluşacağı, anılan suçtan soruşturma yapılmadığının tespiti halinde ise TCK.nun 206/1. maddesinde yazılı suçun oluşacağı cihetle, mahkemece belirtilen araştırma yapıldıktan sonra sanığın hukuki durumunun tayin ve takdiri gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMK.nın 321. maddesi gereğince BOZULMASINA, 02.11.2020 gününde oy birliğiyle karar verildi.
