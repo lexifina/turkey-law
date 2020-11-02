@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2020/4802 E. , 2020/6269 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5809 sayılı Kanuna muhalefet
+HÜKÜM : Beraat
+
+2797 sayılı Yargıtay Yasası'nın 6545 sayılı Yasa ile değişik 14. maddesindeki “Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır. Çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir” şeklindeki, 28.01.2020 tarih ve 31022 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren Yargıtay Büyük Genel Kurulu'nun işbölümüne ilişkin 23.01.2020 tarih ve 2020/1 sayılı kararı Yargıtay Ceza Daireleri İş Bölümü ortak hükümler 6. maddesindeki “Ceza Dairelerinin görevlerinin belirlenmesinde, mahkûmiyet kararlarında mahkeme hükmündeki, mahkûmiyet dışındaki kararların temyiz incelemesinde ise iddianame, varsa görevsizlik kararı ya da diğer dava açan belgedeki nitelenen suç esas alınır.” şeklindeki ve aynı kararın ortak hükümlerin 4. maddesindeki “Ceza Daireleri, yürürlük tarihinden önce kendisine gelen ve daha önce gelip de bozma ya da her ne suretle olursa olsun daire dışına gönderilen işleri sonuçlandırır.” şeklindeki düzenlemelere ve davaya daha önce Yüksek 19. Ceza Dairesince bakılarak 01.07.2020 tarih ve 2020/1730 esas, 2020/9338 karar sayılı tevdii kararı verilmiş olmasına göre Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesine, 02.11.2020 tarihinde oy birliği ile karar verildi.
