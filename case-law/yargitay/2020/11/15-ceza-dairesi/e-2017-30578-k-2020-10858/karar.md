@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/30578 E. , 2020/10858 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : CMK'nın 223/2-e maddesi gereği beraat
+
+Güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm, O yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılanın evinde bulunduğu sırada mahalleden tanıdığı sanık ...'ın mevlit okutacağını ve mevlitten sonra getireceğini söyleyerek katılandan kazan ve leğen istediği, katılanın bakır kazan ile alüminyum leğeni sanığa verdiği, ancak sanığın leğen ve kazanı geri getirmediği, katılanın kazan ve leğeni istediğinde sanığın kendisinde olmadığını söylediği, katılanın yaptığı araştırmada sanığın kazanı ve leğeni sattığını öğrendiği, bu suretle sanığın güveni kötüye kullanma suçunu işlediği iddia edilen olayda; sanığın katılandan kazan ve leğen almadığına ilişkin inkara yönelik savunması, katılanın aşamalarda sanığa emanet olarak bakır kazan ve aliminyum leğen verdiği beyanı, katılanın beyanını doğrulayan tanık ...'un aşamalarda suç tarihinde sanığın elinde bakır kazan ve aliminyum leğen gördüğü anlatımı ile tüm dosya içeriğine göre sanığa atılı TCK'nın 155/1 maddesinde düzenlenen ve hükümden sonra 02/12/2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaştırma kapsamında kalan güveni kötüye kullanma suçu sübut bulduğu halde, delillerin takdirinde yanılgıya düşülerek sanığın mahkumiyeti yerine yazılı gerekçe ile beraatine hükmedilmesi,
+Bozmayı gerektirmiş, O yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 02/11/2020 tarihinde oybirliğiyle karar verildi.
