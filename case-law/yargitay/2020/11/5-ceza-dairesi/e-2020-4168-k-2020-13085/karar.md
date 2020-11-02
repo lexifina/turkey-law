@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/4168 E. , 2020/13085 K.
+
+"İçtihat Metni"
+
+4733 sayılı Kanuna muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Gaziosmanpaşa 1. Asliye Ceza Mahkemesiyle Gaziantep 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ... suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Gaziosmanpaşa 1. Asliye Ceza Mahkemesinin 2019/288 Esas sayılı davası ile Gaziantep 1. Asliye Ceza Mahkemesinin 2018/85 Esas sayılı davasının BİRLEŞTİRİLMESİNE, Gaziosmanpaşa 1. Asliye Ceza Mahkemesinin 31/10/2019 tarihli 2019/288 E. ve 2019/1207 K. sayılı birleştirme kararının KALDIRILMASINA, davanın Gaziosmanpaşa 1. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 02/11/2020 tarihinde oy birliğiyle karar verildi.
