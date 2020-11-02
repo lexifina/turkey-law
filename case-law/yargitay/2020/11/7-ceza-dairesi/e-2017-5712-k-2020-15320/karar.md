@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2017/5712 E. , 2020/15320 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Sanık ... hakkında; beraat, sanık ... hakkında; hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-Sanık ... hakkında kurulan beraat hükmünün incelenmesinde;
+09.08.2014 tarihinde kolluk görevlilerince şüphe üzerine durdurulan sanık ...’ın elindeki poşetlerde ne olduğu sorulduğunda faturasız cep telefonu ve bataryaları olduğunu beyan ederek poşetleri rızasıyla açtığı ve kaçak cep telefonları ile bataryaların ele geçirildiği olayda; sanık kargonun arkadaşı ...’e ait olduğunu, şehir dışında olduğu için kargonun kendi adına geldiğini ve teslim aldığını savunmuş ise de; kargonun sanık adına gelmesi, sanığın faturasız cep telefonları ve bataryaları olduğunu bilerek kargoyu teslim alması, suça konu cep telefonu ve bataryaların sanığın uhdesinde ele geçirilmesi hususları birlikte değerlendirildiğinde, sanığın suça konu eyleme iştirak ettiğinin kabulü ile atılı suçtan mahkumiyeti yerine yazılı şekilde beraatine karar verilmesi,
+Bozmayı gerektirmiş, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA,
+II-Sanık ... hakkında kurulan mahkumiyet hükmünün incelenmesinde;
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62.maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+Bozmayı gerektirmiş, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 02.11.2020 tarihinde oy birliğiyle karar verildi.
