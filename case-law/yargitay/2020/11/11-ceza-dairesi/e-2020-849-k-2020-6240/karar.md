@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2020/849 E. , 2020/6240 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Rüşvet almak ve vermek, Suç işlemek amacıyla örgüt kurmak veya yönetmek, Suç işlemek amacıyla kurulmuş örgüte üye olmak, Suç işlemek amacıyla kurulmuş örgüte bilerek ve isteyerek yardımcı olmak, Kamu görevlisinin resmi belgede sahteciliği, Resmi belgede sahtecilik, 6136 sayılı Kanuna muhalefet, Resmi belgenin düzenlenmesinde yalan beyan, Kamu görevlisini resmi belgede sahtecilik suçuna azmettirme
+HÜKÜM : Düşme, Beraat, Mahkûmiyet
+
+Sanık ... hakkında “rüşvet vermek” ve “kamu görevlisini resmi belgede sahtecilik suçuna azmettirme” suçlarından verilen beraat kararlarına yönelik sanık müdafinin temyiz istemi, sanık ... hakkında “kamu görevlisini resmi belgede sahtecilik suçuna azmettirme” suçundan verilen beraat kararına yönelik sanık müdafinin temyiz istemi, sanık ... hakkında “rüşvet” suçundan verilen beraat kararına yönelik sanık müdafinin vekalet ücretine yönelik temyiz istemi ve sanık ... hakkında “resmi belgede sahtecilik” suçundan verilen zamanaşımı nedeniyle düşme kararına yönelik sanık müdafinin temyiz istemi ile sanığın 26/08/2019 tarihli temyizden vazgeçme beyanını içerir dilekçesi hakkında tebliğname içeriğinde görüş belirtilmediği anlaşıldığından, belirtilen hususlarda ek tebliğname düzenlenerek iadesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02/11/2020 tarihinde oy birliğiyle karar verildi.
