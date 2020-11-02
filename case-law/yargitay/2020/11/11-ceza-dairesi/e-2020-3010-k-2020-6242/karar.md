@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2020/3010 E. , 2020/6242 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Düşme
+
+1-Sanık hakkında “2005, 2006 ve 2007 takvim yıllarında sahte fatura düzenleme“ suçlarından verilen zamanaşımı nedeniyle düşme kararlarına yönelik temyiz isteminin incelenmesinde:
+Bozmaya uyularak yapılan yargılamada, sanığa yüklenen “2005, 2006 ve 2007 takvim yıllarında sahte fatura düzenleme“ suçlarının Kanun‘daki cezasının türü ve üst sınırına göre 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihlerinden hüküm tarihine kadar gerçekleştiği ve sanık hakkındaki kamu davalarının düşmesine karar verilmesi gerektiği gerekçeleri gösterilerek kabul ve takdir kılınmış; katılan vekilinin temyiz nedenleri yerinde görülmemiş olduğundan hükümlerin ONANMASINA,
+2-Sanık hakkında “2008 takvim yılında sahte fatura düzenleme“ suçundan verilen zamanaşımı nedeniyle düşme kararına yönelik temyiz isteminin incelenmesinde:
+Bozmaya uyularak yapılan yargılamada, sanığa yüklenen “2008 takvim yılında sahte fatura düzenleme” suçunun Kanun’daki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, dosya kapsamına göre düzenlenen en son faturanın faturayı kullanan mükellefin Şubat/2008 Ba bildiriminde yer aldığının belirlenmesi karşısında, en aleyhe kabulle 29/02/2008 olan suç tarihinden hüküm tarihine kadar gerçekleşmediği gözetilmeden, yazılı şekilde kamu davasının zamanaşımı nedeniyle düşmesine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca diğer yönleri incelenmeyen hükmün BOZULMASINA; sanığa yüklenen suçun Kanun’daki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşıldığından ve bu husus yeniden yargılama yapılmasını gerektirmediğinden, 1412 sayılı CMUK’nin 322. maddesindeki yetkiye dayanılarak, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 02/11/2020 tarihinde oy birliğiyle karar verildi.
