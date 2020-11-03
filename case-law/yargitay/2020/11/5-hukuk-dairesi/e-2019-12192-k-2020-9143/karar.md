@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2019/12192 E. , 2020/9143 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10.maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili davasının kısmen kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş, davalı vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 03/11/2020 günü usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediklerinden taraf vekillerinin yokluklarında incelemenin evrak üzerinden yapılmasına karar verilerek, dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10.maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili istemine ilişkindir.
+Mahkemece davanın kısmen kabul, kısmen reddine karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Mahkemece bozma konusu yapılmayan Yenmiş Köyü... ve... parsel sayılı taşınmazlar yönünden bozmadan önceki miktara göre davanın kabulüne,... ve ...parsel sayılı taşınmazlar yönünden ise uyulan bozma kararı uyarınca inceleme ve işlem yapılarak taşınmazın değeri yeniden belirlenip, tespit edilen kamulaştırma bedelinin depo edilmesi için davacı idareye Kamulaştırma Kanununun 10/8. maddesi uyarınca iki kez süre verildiği halde, davacı idarece fark bedelin bloke edilmediğinden bahisle davanın reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olmadığından bozmanın niteliğine göre sair yönler incelenmeksizin usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, davacı idare harçtan muaf olduğundan harç alınmamasına, davalıdan peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 03/11/2020 gününde oybirliğiyle karar verildi.
