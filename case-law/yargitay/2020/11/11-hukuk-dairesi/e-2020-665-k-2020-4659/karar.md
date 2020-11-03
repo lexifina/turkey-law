@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2020/665 E. , 2020/4659 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada bozmaya uyularak İstanbul 7.Asliye Ticaret Mahkemesince verilen 07.11.2019 tarih ve 2019/552 E. - 2019/1289 K. sayılı kararın Yargıtay'ca incelenmesi davalı vekili tarafından istenmiş ise de 23/10/2020 tarihinde davacı vekili tarafından verilen davadan feragat dilekçesi de dikkate alınarak, temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Dava, tarafların üzerinde serbestçe tasarruf edebilecekleri nitelikte olduğundan davadan feragat hüküm kesinleşinceye değin yapılabilir ve karşı tarafın kabulüne bağlı olmadığı gibi yapıldığı anda kesin hükmün sonuçlarını doğurur. Davacı tarafın vekili marifetiyle davadan feragatine ilişkin beyanı davaya son veren taraf işlemi niteliğinde olup HMK’nın 310/3. maddesi uyarınca dosyanın temyiz incelemesi yapılmaksızın feragata ilişkin ek karar verilmek üzere ilk derece mahkemesine tetkiksiz iade edilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dava dosyasının davadan feragate ilişkin ek karar verilmek üzere HMK’nun 310/3. maddesi uyarınca İstanbul 7. Asliye Ticaret Mahkemesi'ne TETKİKSİZ İADESİNE, ödediği peşin temyiz harcının isteği halinde temyiz eden davacıya iadesine, 03.11.2020 tarihinde oybirliğiyle karar verildi.
