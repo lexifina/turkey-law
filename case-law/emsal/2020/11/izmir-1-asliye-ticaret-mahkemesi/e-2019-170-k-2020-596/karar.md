@@ -1,0 +1,30 @@
+T.C.
+İZMİR
+1. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2019/170
+KARAR NO : 2020/596
+DAVA : Tazminat (Haksız Fiilden Kaynaklanan)
+DAVA TARİHİ : 13/05/2019
+KARAR TARİHİ : 06/11/2020
+Davacı tarafından davalı aleyhine açılan Tazminat (Haksız Fiilden Kaynaklanan) davasının mahkememizde yapılan açık yargılaması sonunda, tüm dosya incelendi.
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA: Davacı vekili aracılığı ile sunduğu dava dilekçesinde özetle; 05/09/2018 tarihinde... plaka sayılı davaya ait...Maxi tip ticari aracın depo çıkışına giderken sürücü...'nın sevk ve idaresindeki ...plakalı aracın sol taraftan dikkatsiz ve yolu kontrol etmeksizin davacıya ait araca çarpması sonucu maddi hasarlı trafik kazası meydana geldiğini, kaza sonrasında davacının aracının hasar gördüğünü, haracın hareket kabiliyetinin tamamen ortadan kalktığını, bu nedenle aracın onarım esnasında kullanılamadığını, ve aracın tamiri için 5.487,00-TL fatura çıkartıldığını, kaza tespit tutanağı doğrultusunda tanzim edilen kusur raporunda ...plaka sayılı aracın kusurlu bulunduğunu, kazada kusuru bulunan aracın davalı sigorta şirketi tarafından sigortalı olduğunu, ancak sigorta şirketine yapılan başvurular sonucunda herhangi bir ödeme yapılmadığını, davacının aracında oluşan hasar sonrasında araçta değer kaybı meydana geldiğini belirterek şimdilik 500,00-TL değer kaybı ve 5.487,00-TL hasar bedelinin davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+CEVAP: Davalı vekili aracılığı ile sunduğu cevap dilekçesinde özetle; davanın yetkili mahkemede açılmadığını, yetki itirazında bulunduklarını, dava dilekçesinin eklerinin kendilerine tebliğ edilmediğini, dava konusu trafik kazasının karayolunda meydana gelmediğinden davalı şirketin sorumluluğunun bulunmadığını, davalı şirketin sorumluluğunun sigortalısının kusuru ve poliçe limiti ile sınırlı olduğunu, davalı şirketin gerçek zararı ödemekle yükümlü olduğunu, davacının belirsiz alacak davası açmakta hukuki menfaati bulunmadığını belirterek davanın reddini talep etmiştir.
+DELİLLER VE GEREKÇE : Dava, trafik kazası nedeinyle araçta meydana gelen hasar bedeli ile değer kaybının tazmini istemiyle açılan maddi tazminat davasıdır.
+05.09.2018 tarihinde... plaka sayılı araç ile davalının zorunlu mali mesuliyet sigortacısı (ZMMS) bulunduğu ...plaka sayılı aracın karıştığı trafik kazası ile ilgili olarak mahkememizce alınan 17.12.2019 tarihli bilirkişi raporuna göre; ...plaka sayılı aracın sürücüsü dava dışı...'nın kazanın oluşumunda %75 oranında... plaka sayılı aracın sürücüsü ...'nın ise %25 oranında kusurunun bulunduğu, belge eksikliği sebebiyle hasar miktarının ve değer kayıbının tespitinin dosya kapsamından yapılamadığı bildirilmiştir.
+Belgeler tamamlanmak suretiyle ve ayrıca bilirkişi raoruna yapılan itirazlar değerlendilmek suretiyle alınan 06.06.2020 tarihli bilirkişi ek raporuna göre; ...plaka sayılı aracın sürücüsü dava dışı...'nın kazanın oluşumunda %100 oranında asli ve tam kusurlu olduğunun bildirildiği,... plaka sayılı aracın sürücüsü ...'nın isekusurunun bulunmadığı, davaya konu araçta toplam 5.487,00-TL tutarında hasarın meydana geldiği, kaza sebebiyle ZMMS Genel Şartları kapsamında formülasyona göre yapılan hesaplamada değer kaybının oluşmayacağı ancak Yargıtay uygulamalarına aracın hasarsız ikinci el piyasa değeri ile hasarlı halinin ikinci el piyasa değeri arasında 5.500,00-TL değer kaybının bulunduğu bildirilmiştir.
+Söz konusu bilirkişi raporu taraflara tebliğ edilmiş, davacı vekili tarafından dava dilekçesi ile 500,00-TL olarak talep etmiş oldukları değer kaybı bedelinin 5.000,00-TL artırım ile toplam 5.500,00-TL olarak talep ettiği ve buna ilişkin harcın yatırıldığı görülmüştür.
+Tüm dosya kapsamına göre; taraflarca itiraza uğramaksızın kesinleşen ek bilirkişi raporuna göre; 05.09.2018 tarihinde meydava gelen trafik kazasında davalının ZMMS poliçesi kapsamında yer alan ...plaka sayılı aracın sürücüsü dava dışı...'nın asli ve %100 oranında tam kusuru ile kazanın meydana geldiği, kaza neticesinde davacının... plaka sayılı aracında 5.487,00-TL hasarın oluştuğu ve bu hasardan kaynaklanan gerçek değer kaybının 5.550,00-TL olduğu anlaşılmakla davanın kabulüne karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Yukarıda açıklanan nedenlerle:
+Davanın KABULÜ ile;
+... plaka sayılı araçta 05/09/2018 tarihinde meydana gelen trafik kazası neticesinde 5.487,00-TL hasar bedeli ile 5.500,00-TL değer kaybı olmak üzere toplam 10.987,00-TL maddi tazminatın davalının temerrüt tarihi olan 18/01/2019 tarihinden işleyecek yasal faizi ile birlikte ve poliçe limitleri ile sınırlı olmak üzere davalıdan tahsili ile davacıya verilmesine,
+Davacı davayı vekil ile takip ettiğinden Avukatlık Asgari Ücret Tarifesi'ne göre hesaplanan 3.400,00- TL vekalet ücretinin davalı taraftan alınarak davacı tarafa verilmesine,
+Alınması gerekli 750,52-TL harçtan peşin alınan 102,25-TL harç ile 86,00-TL ıslah harcının mahsubu ile bakiye 562,27-TL'nin davalı taraftan tahsili ile hazineye gelir kaydına,
+Davacı tarafça peşin ve ıslah harcı olarak yatırılan toplam 188,25-TL'nin davalı taraftan tahsili ile davacı tarafa verilmesine,
+1.320,00 TL arabuluculuk ücretinin, Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu Yönetmeliği'nin 25/9 ve 26.maddesi gereğince 6183 Sayılı Yasa kapsamında davalıdan alınarak hazineye irat kaydına,
+Davacı tarafça yapılan ilk masraf 44,40-TL, posta giderleri 87,70-TL, bilirkişi ücreti 500,00-TL olmak üzere toplam 632,10-TL yargılama giderinin davalı taraftan alınarak davacı tarafa verilmesine,
+Taraflarca yatırılan avansın artan kısmının karar kesinleştiğinde talep halinde yatıran tarafa iadesine,
+Dair, davacı... vekili Av. ...'in yüzüne karşı, davalı tarafın yokluğunda gerekçeli kararın tebliğinden itibaren iki hafa içerisinde mahkememize verilecek dilekçe ile veya mahkememize gönderilmek üzere başka yer Asliye Ticaret Mahkemesine, yokluğunda Asliye Hukuk Mahkemesine verilecek dilekçe ile İzmir Bölge Adliye Mahkemesi istinaf yasa yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı.03/11/2020
+
+Katip ... Hakim...
+E-imza E-imza
