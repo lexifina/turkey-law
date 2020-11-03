@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2020/1712 E. , 2020/3689 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+Kahramanmaraş 1. Ağır Ceza Mahkemesinin 07.11.2019 gün, 2019/265 Esas ve 2019/425 Karar sayılı kararı ile nitelikli yağma suçlarından verilen mahkumiyet hükümlerine karşı, sanık ... ve savunmanının, CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurmaları üzerine; Gaziantep Bölge Adliye Mahkemesi 8. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 14.01.2020 gün, 2019/3811 Esas ve 2020/88 Karar sayılı "Esastan red (25.07.2019 günlü eylem hakkında kurulan hüküm yönünden eleştiri ile)" kararına karşı, sanık tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+5237 sayılı TCK'nin 53. maddesinin uygulaması yönünden, 15.04.2020 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7242 sayılı Yasanın 10. maddesinin infaz aşamasında gözetilmesi olanaklı görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında kurulan hükmün eleştiri dışında usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ...’ın temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, Gaziantep Bölge Adliye Mahkemesi 8. Ceza Dairesinin 14.01.2020 gün, 2019/3811 Esas ve 2020/88 Karar sayılı esastan red hükmünün tebliğnameye uygun olarak ONANMASINA, 7165 sayılı Yasanın 8. maddesi ile değişik CMK'nin 304. maddesi gereğince dosyanın ilk derece mahkemesine gönderilmesine, 03.11.2020 tarihinde oy birliğiyle karar verildi.
