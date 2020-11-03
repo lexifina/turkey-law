@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2020/11365 E. , 2020/15360 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Yargıtay Ceza Genel Kurulunun 25.04.2017 gün, 2015/1167 Esas ve 2017/247 sayılı Kararında belirtildiği üzere, sanığa ek savunma hakkı tanınmadan, iddianamede gösterilmeyen 5237 sayılı TCK'nin 87/1-son maddesinin uygulanması suretiyle Avrupa İnsan Hakları Mahkemesinin (Pelissier ve Sassi/Fransa, No: 25444/94, P. 67, Sadak ve diğerleri/Türkiye No: 29900/96, 29901/96, 29902/96, 29903/96, 17.07.2001) kararlarında belirtildiği üzere, Avrupa İnsan Hakları Sözleşmesinin “Adil yargılanma hakkı” başlıklı 6. Maddesine, Türkiye Cumhuriyeti Anayasasının “Hak arama hürriyeti” başlıklı 36. Maddesine ve CMK’nin 226. maddesine muhalefet edilerek sanığın savunma hakkının kısıtlanması,
+2) Mağdurun yaralanmasına ilişkin İstanbul Adli Tıp Şube Müdürlüğünün 06.06.2013 tarihli raporunda ''...alın orta hatta 2 cm üzerinde frontal bölgede düzensiz kenarlı 2 adet ve sol kaş üzerinde 3x1cm'lik derin kesi olduğu, sütüre edildiği, arızasının kişinin yaşamını tehlikeye sokmadığı, basit bir tıbbi müdahaleyle giderilebilecek ölçüde hafif nitelikte olmadığı, sabit iz yönünden değerlendirilmek üzere kişinin 2 (iki) ay sonra şubemize muayene için gönderilmesi gerektiği...'' belirtildiği ancak meydana gelen yaralanmanın niteliği ile yüzde sabit iz yönünden rapor alınmadığı anlaşılmakla, mağdurun, tüm tedavi evrakları, film ve grafileri, geçici ve kesin raporları ile birlikte en yakın Adli Tıp Kurumu ilgili şube müdürlüğüne sevki sağlanarak, yüz bölgesinde meydana gelen yaralanmanın niteliğine ilişkin rapor temininden sonra sanığın hukuki durumunun tespit ve tayini gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması,
+
+3) Sanığa TCK'nin 86/1 ve 86/3-e maddesi uygulanarak verilen 1 yıl 15 ay hapis cezasının TCK'nin uyarınca 87/1-c maddesi gereğince bir kat artırılması ile 2 yıl 30 ay hapis cezasına çıkartılması gerekirken, artırım sonucu gösterilmeksizin sanığın doğrudan 5 yıl hapis cezası ile cezalandırılmasına karar verilmesi,
+4) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 03.11.2020 gününde oy birliğiyle karar verildi.
