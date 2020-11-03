@@ -1,0 +1,12 @@
+10. Ceza Dairesi 2020/5677 E. , 2020/6487 K.
+
+"İçtihat Metni"Mahkeme : ADANA Bölge Adliye Mahkemesi 5. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1-Mahkûmiyet: Niğde 2. Ağır Ceza Mahkemesi'nin 14/02/2019 tarih, 2019/19 esas ve 2019/44 sayılı kararı
+2- Düzeltilerek istinaf başvurularının ayrı ayrı esastan reddine: Adana Bölge Adliye Mahkemesi 5. Ceza Dairesi'nin 28/06/2019 tarih, 2019/1669 esas ve 2019/1180 sayılı kararı
+
+Bölge Adliye Mahkemesin'ce verilen hükümler, sanıklar müdafileri tarafından temyiz edilmekle, temyiz edenlerin sıfatı, başvuru süreleri, kararların niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Hükmün sanık ... ve müdafiine usulüne uygun şekilde tebliğ edilmesinden ve sanık ... müdafiinin 11/07/2019 tarihinde temyiz isteminde bulunmasından sonra, sanığın tutuklu bulunduğu Niğde E Tipi Kapalı Ceza İnfaz Kurumu Müdürlüğü aracılığı ile gönderdiği 16/07/2019 tarihli dilekçesiyle cezasının onanmasını talep etmesi üzerine, temyizden vazgeçme iradesinin tutuklu bulunduğu cezaevi aracılığıyla sanıktan sorulduğu, sanığın Niğde E Tipi Kapalı Ceza İnfaz Kurumu Müdürlüğü aracılığı ile gönderilen, iradesinin açıklandığı 13/10/2020 tarihli ifade tutanağında “ ...Temyiz isteğimden vazgeçmiyor, kararın incelenmesini istiyorum” şeklindeki beyanı ile temyiz talebinde bulunduğu anlaşıldığından, tebliğnamedeki hükmün Sanık ... yönünden incelenmeden iadesi düşüncesine iştirak edilmemiştir.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile, aynı kanunun 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanıklar müdafilerinin temyiz istemlerinin hükümlerin hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere bağlı olarak yapılan incelemede,
+Sanıkların mahkumiyetine ilişkin Niğde 2. Ağır Ceza Mahkemesi'nin 14/02/2019 tarihli 2019/19 esas ve 2019/44 sayılı kararının düzeltilerek istinaf başvurularının ayrı ayrı esastan reddine dair Adana Bölge Adliye Mahkemesi 5. Ceza Dairesi'nin kararı hukuka uygun bulunduğundan, sanıklar müdafilerinin temyiz istemlerinin ayrı ayrı ESASTAN REDDİNE, hükmolunan ceza miktarları ile tutuklu kalınan süreler dikkate alınarak sanıklar hakkındaki tahliye taleplerinin reddine, 28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Niğde 2. Ağır Ceza Mahkemesi'ne, kararın bir örneğinin Adana Bölge Adliye Mahkemesi 5. Ceza Dairesi'ne gönderilmesine, 03/11/2020 tarihinde oy birliği ile karar verildi.
