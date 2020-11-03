@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "12. Ceza Dairesi",
+  "chamber_as_listed": "12. Ceza Dairesi",
+  "esas_no": "2020/1406",
+  "karar_no": "2020/5600",
+  "decision_date": "2020-11-03",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=633420800",
+  "source_id": "633420800",
+  "source_sha256": "358cf3894bd0ae60626e110def0319d70fd446def848811f74d542bdd19c0dea",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:633420800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
