@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2020/5356 E. , 2020/4679 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Yozgat 2. Asliye Hukuk Mahkemesi'nce verilen 02.05.2019 gün ve 2018/215 - 2019/248 sayılı kararı bozan Daire'nin 17.02.2020 gün ve 2019/4554 - 2020/1431 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin davalı şirketin içinde bulunduğu Yimpaş Grubu'nun 1990 yılından itibaren Almanya başta olmak üzere birçok ülkede garanti verilerek binlerce insandan mevduat toplandığını, müvekkilinin 18.07.2000 tarihinde 30.000 DM (15.338.75 Euro) karşılığı 26.569.78 YTL karşılığında hisse senedi ile ortak olduğunu, parasını her istediği anda alabileceği garantisinin verildiğini, müvekkiline herhangi bir faiz ve para ödemesi yapılmadığını, bu nedenlerle geçerli bir ortak ilişkisi bulunmadığının tespiti ile müvekkili tarafından yatırılan 15.338.75 Euro (30.000 DM) karşılığı 26.569.78 TL'nın talep tarihinden itibaren işleyecek yasal faizi ile birlikte müvekkiline ödenmesini talep etmiştir.
+Davalılar, davanın reddini savunmuştur.
+Mahkemece uyulan bozma ilamı sonrasında iddia, savunma ve tüm dosya kapsamına davanın kabulüne dair verilen karar davalılar vekilinin temyizi üzerine Dairemizce bozulmuştur.
+Bu kez davacı vekili karar düzeltme talebinde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, alınması gereken 113,30 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca, takdiren 477,45 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine’ye gelir kaydedilmesine, 03.11.2020 tarihinde oybirliğiyle karar verildi.
