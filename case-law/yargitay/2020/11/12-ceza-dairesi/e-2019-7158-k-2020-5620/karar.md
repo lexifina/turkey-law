@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/7158 E. , 2020/5620 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 22/3. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık sair nedenlere ilişkin temyiz itirazlarının reddine, ancak
+Dosya içeriğine göre; olay günü saat 20.50 sıralarında sanığın sevk ve idaresindeki kamyonet ile meskun mahal içi, tek yönlü, üç şeritli, 11 metre genişliğindeki yolda seyir halindeyken, kaza mahali olan kontrollü kavşağa geldiğinde kırmızı ışık ihlali yaparak, yeşil ışıkta geçmekte olan katılan ...'ın sevk ve idaresindeki motosiklete çarpması şeklinde sonuçlanan olayda, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle aynı Kanunun 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekmekte olup, dava konusu olayda sanık tam kusurlu olmakla birlikte iki kişinin basit tıbbi müdahale ile iyileşebilecek şekilde yaralanması, yaralanmanın niteliği, maddede öngörülen cezanın alt sınırı nazara alınmak suretiyle, cezada orantılılık ilkesi ile adalet ve hakkaniyet kurallarına uygun bir cezaya hükmedilmesi gerektiği gözetilmeden, alt sınırdan uzaklaşılarak teşdidin derecesinde yanılgıya düşülmek suretiyle sanık hakkında fazla ceza tayini,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenlerle yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 03.11.2020 tarihinde oybirliği ile karar verildi.
