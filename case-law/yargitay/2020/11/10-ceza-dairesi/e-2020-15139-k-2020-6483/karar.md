@@ -1,0 +1,14 @@
+10. Ceza Dairesi 2020/15139 E. , 2020/6483 K.
+
+"İçtihat Metni"Mahkeme : GAZİANTEP 3. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+A-) Sanık ... hakkındaki hükmün incelenmesinde;
+Hükmün sanık ve müdafii tarafından temyiz edilmesinden sonra, sanığın Şırnak T Tipi Kapalı Ceza İnfaz Kurumu Müdürlüğü aracılığıyla gönderdiği 20/05/2020 ve 18/06/2020 tarihli dilekçelerinde özetle dosyasının onaylanmasına ilişkin taleplerinin, temyiz isteğinden vazgeçme niteliğinde olduğu anlaşıldığından, temyizden vazgeçme nedeniyle hükmün İNCELENMESİNE YER OLMADIĞINA,
+B-) Sanık ... hakkında verilen mahkûmiyet hükmünün incelenmesinde:
+Hükümden önce 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 karar sayılı hükmü ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve hükümden sonra yürürlüğe giren 7242 sayılı Kanun'un 10. maddesinde yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesinde zorunluluk bulunduğu anlaşıldığından, bu hususun infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların, eleştiri dışında, doğru biçimde belirlendiği anlaşıldığından; sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+03/11/2020 tarihinde oy birliği ile karar verildi.
