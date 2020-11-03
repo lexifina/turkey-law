@@ -1,0 +1,6 @@
+11. Hukuk Dairesi 2020/7176 E. , 2020/4663 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı İstanbul Anadolu 4. Asliye Ticaret Mahkemesi'nce verilen 27.03.2018 gün ve 2017/211E.-2018/272 K. sayılı hükmün Yargıtay'ca incelenmesinin asıl davada davalı-birleşen davada davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Yargıtay (Kapatılan) 19. Hukuk Dairesi’nin 12.06.2020 tarih 2018/3696 E-2020/1022 K. sayılı geri çevirme ilamı ile mahkeme kararının asıl davada davalı-birleşen davada davacı olan şirketin vekilince temyiz edildiği bildirilerek temyiz dilekçesinin birleşen dosya davalısı vekili Av. ...’ye tebliğ edilmediği, katılma yoluyla temyiz haklarının korunması için temyiz dilekçesinin birleşen dava davalısı vekiline tebliğ ettirilerek katılma yoluyla temyiz süresi beklendikten sonra Dairemize gönderilmek üzere dosyanın yerel mahkemesine geri çevrilmesine karar verilmesine rağmen, geri çevirme ilamı ile ilgili bu konudaki eksikliğin giderilmeden dosyanın Dairemize gönderildiği anlaşılmış olmakla, geri çevirme ilamının titizlikle yerine getirilmesi ve dosyanın yeniden Dairemize gönderilmek üzere mahalline GERİ ÇEVRİLMESİNE, 03.11.2020 tarihinde oybirliğiyle karar verildi.
