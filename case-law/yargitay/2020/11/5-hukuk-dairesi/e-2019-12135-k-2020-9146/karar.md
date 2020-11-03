@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2019/12135 E. , 2020/9146 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+2-...
+Vek.Av....
+2-...
+Vek.Av....
+3-DSİ Genel Müdürlüğü Vek.Av....
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün duruşmalı olarak Yargıtayca incelenmesi davalı ... Genel Müdürlüğü vekili tarafından verilen dilekçe ile istenilmiş olmakla, duruşma için belirlenen 03/11/2020 günü temyiz eden davalı ... Genel Müdürlüğü ile aleyhine temyiz olunan davacı ... vd. vekillerinin yüzlerine karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediklerinden diğer tarafların yokluklarında duruşmaya başlanarak sözlü açıklamalar da dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Avukat ... İnan ve Avukat ...'ın dahili davacı ...'dan alınmış vekaletnamesi dosyada bulunmamaktadır.
+Var ise vekaletname eklendikten, yok ise dahili davacı asile gerekçeli karar ve davalı idare DSİ Genel Müdürlüğünün temyiz dilekçesi tebliğ edilip temyiz süreside beklendikten sonra,
+Birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 03/11/2020 gününde oybirliğiyle karar verildi.
