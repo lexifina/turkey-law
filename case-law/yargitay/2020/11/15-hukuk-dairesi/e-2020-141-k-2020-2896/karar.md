@@ -1,0 +1,9 @@
+15. Hukuk Dairesi 2020/141 E. , 2020/2896 K.
+
+"İçtihat Metni"Mahkemesi : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+İlk Derece Mahkemesi : ... Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı olan Bölge Adliye Mahkemesi Hukuk Dairesi’nce verilen kararın temyizen tetkiki davacılar vekili tarafından duruşmalı olarak istenmiş, duruşma talebi kabul edilerek 20.10.2020 tarihinde yapılan duruşmaya davacılar vekili Avukat ... ile davalı ... vekili Avukat ... geldi. Diğer davalılar gelmedi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle HMK 355. maddedeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp bir isabetsizlik bulunmaksızın karar verilmiş olmasına, dava şartları, delillerin toplanması ve hukukun uygulanması bakımından da hükmün bozulmasını gerektirir bir neden bulunmamasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 2.540,00 TL duruşma vekâlet ücretinin davacılardan alınarak Yargıtay'daki duruşmada vekille temsil
+olunan davalı ...'a verilmesine, fazla alınan temyiz peşin harcının istek halinde temyiz eden davacılara geri verilmesine, 6100 sayılı HMK 373. madde hükümleri gözetilerek dosyanın ilk derece mahkemesine, karardan bir örneğin ise Bölge Adliye Mahkemesi Hukuk Dairesi’ne gönderilmesine, 04.11.2020 gününde oybirliğiyle karar verildi.
