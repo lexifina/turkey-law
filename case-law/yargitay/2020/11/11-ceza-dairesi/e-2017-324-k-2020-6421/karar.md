@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2017/324 E. , 2020/6421 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belge gizleme
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre katılan vekili ile sanığın diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+1- 08.02.2008 gün ve 26781 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Kanunun 276. maddesi ile değişik 213 sayılı Vergi Usul Kanununun 359/a-2. maddesindeki 1 yıldan 3 yıla kadar olan hapis cezasının alt sınırının, 03.07.2009 tarih ve 27277 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 5904 sayılı Kanunun 23. maddesiyle "18 ay" olarak değiştirildiği gözetilmeyerek, sanık hakkında temel cezanın "1 yıl hapis" olarak hükmedilmesi suretiyle eksik ceza tayini,
+2- Sanığın mahkûmiyetine karar verildiği halde, kendisini vekil ile temsil ettiren katılan lehine, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca maktu avukatlık ücretine hükmolunmaması,
+3- Suç tarihi itibarıyla engel mahkûmiyeti bulunmayan, suçunu samimi ikrarı, geçmişi, sosyal ilişkileri ve yargılama sürecindeki davranışları ile geçmişi lehine takdiri indirim nedenleri olarak sayılan, hakkındaki mahkûmiyet hükmü ertelenen sanık hakkında, hüküm tarihinden önce 08.02.2008 günlü 26781 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Kanun'un 562. maddesiyle değişik 5271 sayılı CMK'nin 231. maddesi gereğince ertelemeye göre daha lehe bulunan ve öncelikli değerlendirilmesi gereken “hükmün açıklanmasının geri bırakılması”na karar verilip verilmeyeceği hususunun kararda tartışmasız bırakılması,
+4- 5237 sayılı TCK'nin 51/7. maddesinde "hükümlünün deneme süresi içinde kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere hakimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin” belirtilmesi karşısında; mahkemece “bu süre içerisinde kasıtlı bir suç işlemesi halinde cezasının bir infaz kurumunda çektirilmesine karar verileceğinin ihtarına” denilerek infazı kısıtlayacak şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekili ile sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 04.11.2020 tarihinde oy birliğiyle karar verildi.
