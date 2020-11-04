@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2017/2493 E. , 2020/15881 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Katılan ... İdaresi vekilinin temyiz talebi üzerine yapılan incelemede;
+Suç tarihi ve ele geçen eşyanın niteliğine göre suçtan doğrudan zarar görmeyen Gümrük İdaresi'nin davaya katılma ve hükmü temyiz yetkisi bulunmadığı gibi katılmasına karar verilmesi de hükmü temyiz etme hakkı vermeyeceğinden, Gümrük İdaresi vekilinin vaki temyiz talebinin 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi gereğince REDDİNE,
+II) 5271 sayılı CMK 260/1. maddesi gereğince katılan sıfatını alabilecek surette suçtan zarar görmüş bulunan Tütün ve Alkol Piyasası Düzenleme Kurumu’nun hükmü temyize hakkı bulunduğu gözetilerek yapılan incelemede ise;
+1. TAPDK’na iddianame ve duruşma günü tebliğ edilmeden duruşmaya devam edilmesi,
+2. Suç tarihi ve ele geçen eşyanın niteliği nazara alındığında, suçtan doğrudan zarar görenin Tütün ve Alkol Piyasası Düzenleme Kurumu olduğu, bu nedenle kovuşturmaya yer olmadığı kararına karşı yasa yoluna başvurma hakkının Tütün ve Alkol Piyasası Düzenleme Kurumuna ait bulunduğu gözetilmeden bu suçtan doğrudan zarar görmemesi nedeniyle kovuşturmaya yer olmadığı kararına karşı yasa yollarına başvuru hakkı olmayan Gümrük İdaresi adına vekilinin sanıklar hakkında Kurtalan Cumhuriyet Başsavcılığı tarafından verilen 03.01.2012 tarih ve 2011-1160 soruşturma nolu kovuşturmaya yer olmadığı kararına yönelik itirazının, Batman Ağır Ceza Mahkemesince 04.06.2012 tarih ve 2012-537 değişik iş sayılı kararı ile kabul edilerek kovuşturmaya yer olmadığı kararının kaldırıldığı ve bu karara istinaden Kurtalan Cumhuriyet Başsavcılığınca düzenlenen iddianame üzerine incelemeye konu davada yargılama yapılarak sanıklar hakkında beraat kararı verilmiş ise de suçtan zarar görme ihtimali ve dolayısıyla kovuşturmaya yer olmadığı kararına yönelik itiraz hakkı bulunmayan Gümrük İdaresinin itirazı üzerine açılan kamu davasına devam edilerek ve Tütün ve Alkol Piyasası Düzenleme Kurumuna kovuşturmaya yer olmadığı kararı tebliğ edilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı olup, TAPDK vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 04.11.2020 tarihinde oy birliğiyle karar verildi.
