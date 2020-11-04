@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2020/2060 E. , 2020/15825 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 5411 sayılı Yasaya muhalefet
+HÜKÜM : Sanık ... hakkında beraat, diğer sanıklar hakkında hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+O yer Cumhuriyet Savcısının sanık ... hakkında kurulan beraat hükmüne yönelik temyiz istemi ile sanıklar ... ve ... müdafiilerinin sanıklar hakkındaki mahkumiyet hükümlerine yönelik temyiz istemlerine ilişkin olarak yapılan incelemede;
+Sanık ...'in katılan banka çalışanı olduğu, sanıklar ... ile ...'nın bir otomobil firmasının bayiliğini yapmakta oldukları, ...'nın firmadan araç almak ve bunun için kredi kullanmak isteyen müşterilerin kredi işlemlerini takip ettiği ve katılan banka nezdinde kendi müşterilerinin kredi kullanmalarını sağladığı, ancak davaya konu 16 kişiye tahsis edilen taşıt kredilerinin başlangıçta araç almak isteyip kredi talep formunu dolduran fakat sonradan araç almaktan vazgeçen bir kısım müşterilerin doldurdukları bu formlara istinaden sahte evraklarla, sanık ...'in imzasının bulunduğu ve fakat iğfal kabiliyeti bulunmayan imza ile ya da hiçbir talep ve rıza olmadan oluşturulan evraklarla tahsis edilerek bu otomobil firmasının hesabına aktarıldığı, kredi ödemelerinin düzenli olarak yapıldığı, kredi borçlarını katılan bankadan devralan Gelecek Varlık Yönetimi A.Ş.'nin 17.05.2019 tarihli yazısında davaya konu olayla ilgili olarak şirketin herhangi bir zararının bulunmadığının belirtildiği, eylemin basit zimmet suçunu oluşturduğu kabul edilerek yapılan incelemede;
+Son işlem tarihi olan 31/08/2004 günü itibarıyla temyiz inceleme gününde, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/3. ve 104/2. maddelerinde öngörülen uzatılmış 15 yıllık zamanaşımı tahakkuk ettiğinden o yer Cumhuriyet Savcısı ile sanıklar ... ve ... müdafiilerinin temyiz talepleri bu nedenle yerinde görüldüğünden,
+Hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, anılan maddeler ve 5271 sayılı CMK’nun 223/8. maddesi uyarınca sanıklar hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 04.11.2020 tarihinde oy birliğiyle karar verildi.
