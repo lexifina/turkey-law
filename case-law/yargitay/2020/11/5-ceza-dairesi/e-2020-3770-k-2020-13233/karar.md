@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/3770 E. , 2020/13233 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... hakkında yapılan yargılama sırasında; Diyarbakır 1. Ağır Ceza Mahkemesiyle Bakırköy 14. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden hukuki ve fiili irtibat bulunmadığı, varsa ortak delillerin onaylı örneklerinin temininin de mümkün bulunmasına göre bu aşamada davaların birlikte yürütülmesinde yarar görülmediğinden Bakırköy 14. Ağır Ceza Mahkemesinin 2015/351 Esas sayılı davası ile Diyarbakır 1. Ağır Ceza Mahkemesinin 2020/124 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Diyarbakır 1. Ağır Ceza Mahkemesinin 23/06/2020 gün ve 2020/124 E. 2020/112 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 04/11/2020 tarihinde oy birliğiyle karar verildi.
