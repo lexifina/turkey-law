@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2020/8432 E. , 2020/5121 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu,
+GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Mahkemece, eski tarihli memleket haritası, hava fotoğrafları ve varsa amenajman planı ilgili yerlerden getirtildikten sonra, mahallinde yeniden yapılacak keşifte taşınmaz yönünden orman araştırması yapılması, ayrıca, "orman ve orman toprak muhafaza karakteri, üzerindeki bitki formasyonu ile taşkınları, şiddetli yağış sonrası oluşan zararlı akışları, toprak erozyonu, toprağın strüktür ve tekstürünün bozulmasını önleyici, su verimini artırıcı etkisi bulunan ve eğimi yüzde onikiden fazla olan yerlerdir" şeklindeki düzenleme göz önünde bulundurularak, bir yerin toprak muhafaza karakteri taşıması nedeniyle orman sayılabilmesi için o yerin eğim, erozyonun ve taşkınların önlenmesi ve su veriminin arttırılması yönlerinden bir bütün olarak orman bilirkişi raporunda tartışılması ve bütün bu şartların birlikte değerlendirilerek sonucuna göre karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, ... İli ... İlçesi ... Mahallesi Hayrat Mevkii 102 ada 728 parsel sayılı taşınmazın davalı adına kayıtlı olan tapusunun iptali ile davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 54,40 TL temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 04.11.2020 gününde oybirliği ile karar verildi.
