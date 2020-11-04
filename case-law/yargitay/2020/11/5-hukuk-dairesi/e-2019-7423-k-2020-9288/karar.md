@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2019/7423 E. , 2020/9288 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 8. Hukuk Dairesinin istinaf isteminin kısmen kabulü ile HMK'nun 356. maddesi uyarınca duruşma yapılarak esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararın Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idare vekili tarafından yapılan istinaf başvurusunun kısmen kabulü ile ... Bölge Adliye Mahkemesi 8. Hukuk Dairesince HMK'nun 356. maddesi uyarınca duruşma yapılarak ilk derece mahkemesinin kararı kaldırılmak suretiyle yeniden hüküm kurulmuş; bu karar, taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; davalı idare vekilince süresinde yapılan istinaf başvurusunun kabulü ile ... 3. Asliye Hukuk Mahkemesinin 2017/328 Esas - 2018/136 Karar sayılı kararı ortadan kaldırılıp duruşma yapılarak, arsa niteliğindeki ... İli, ... İlçesi, .... Mahallesi ... ada ... parsel (eski ... ada ... parsel) sayılı taşınmazın zeminine 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesinde ve bilirkişi heyetince belirlenen bedel üzerinden ve dava konusu taşınmazın tapu kaydındaki eski irtifak hakkı nedeniyle meydana gelecek değer düşüklüğü oranına göre belirlenen miktarın tazminat bedelinden indirilerek karar verilmek suretiyle esas hakkında yeniden hüküm kurulmasında bir isabetsizlik görülmemiştir. Ancak;
+Dava konusu taşınmazın tapu kaydında davacı hissesi üzerinde yer alan haczin bedele yansıtılmaması,
+Doğru değil ise de, bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden;
+... Bölge Adliye Mahkemesi 8. Hukuk Dairesinin 2018/1837 E. - 2019/608 K. sayılı ilamının;
+Hüküm fıkrasının 1 nolu bendinin 1. paragrafındaki (davacıya verilmesine) kelimelerinden sonra gelmek üzere (dava konusu taşınmazın tapu kaydında davacı hissesi üzerinde yer alan haczin bedele yansıtılmasına,) cümlesinin eklenmesine
+Hükmün böylece HMK'nın 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nın 373/1. maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 8. Hukuk Dairesi'ne GÖNDERİLMESİNE, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 04/11/2020 gününde oybirliğiyle karar verildi.
