@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2018/5786 E. , 2020/11072 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik, hırsızlık
+HÜKÜM : Sanık ... hakkında nitelikli dolandırıcılık suçundan CMK’nın 223/2-a maddesi gereğince beraat, hırsızlık suçundan CMK’nın 223/2-a maddesi gereğince beraat, Resmi belgede sahtecilik suçundan TCK’nın 204/1, 53 maddeleri gereğince mahkumiyetine,
+Sanık ... hakkında Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından CMK’nın 223/2-e maddesi gereğince beraatine
+
+Sanık ... hakkında nitelikli dolandırıcılık, resmi belgede sahtecilik suçlarından verilen beraat hükümleri ve sanık ... hakkında nitelikli dolandırıcılık ile hırsızlık suçlarından verilen beraat hükümleri ve resmi belgede sahtecilik suçundan verilen mahkumiyet hükmü katılan tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanık ...’in katılanın rızası olmadan Yapı Kredi Bankası ... Şubesine ait çek yapraklarını hırsızlık yaparak ele geçirdiği, akrabası olan diğer sanık ... ile anlaşarak 2 adet çek yaprağını 7500,00 meblağlı olarak düzenleyip katılan adına keşideci sıfatıyla imzaladıktan sonra arkasını cirolayarak sanık ...'a verdiği, sanık ...'ın da çekleri ... Finans A.Ş yetkilisi mağdur ...’a vererek karşılığında para aldığı, bu suretle sanıkların haksız menfaat temin ederek üzerilerine atılı suçları işledikleri iddia edilen olayda;
+Sanıklar savunması, katılan beyanları ile tüm dosya kapsamından, katılanın çek bedellerini mağdur ...’a ödediğini iddia etmesi karşısında; maddi gerçeğin hiçbir kuşkuya yer vermeksizin ortaya çıkarılması bakımından, katılanın mağdur ...’a suç konusu çeklere ilişkin ödeme yapıp yapmadığı sorularak ödeme belgelerinin ve mağdur ...’ın suç konusu çeklere ilişkin sanıklara ödeme yapıp yapmadığına ilişkin belgelerin de araştırılarak dosya arasına alınıp incelenmesinden sonra sanıkların hukuki durumlarının tayin ve takdiri yerine eksik incelemeyle karar verilmesi,
+Bozmayı gerektirmiş, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 04/11/2020 tarihinde oy birliğiyle karar verildi.
