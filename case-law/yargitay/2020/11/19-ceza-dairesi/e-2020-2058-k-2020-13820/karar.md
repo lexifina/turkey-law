@@ -1,0 +1,18 @@
+19. Ceza Dairesi 2020/2058 E. , 2020/13820 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 1163 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeri ile suçtan zarar gören Çevre ve Şehircilik Bakanlığı vekilinin 25.03.2020 tarihli dilekçesi ile katılma ve temyiz talebinden vazgeçtiği anlaşılmakla, sanık müdafinin temyiz talebine hasren yapılan incelemede;
+1- Anayasanın 141, CMK’nın 34 ve 230. maddeleri uyarınca mahkeme kararlarının sanıkları, mağdurları, Cumhuriyet Savcısını ve herkesi inandıracak ve Yargıtay denetimine imkan verecek biçimde olması gerekir. Yargıtay’ın gerekçelerde tutarlılık denetimini yapabilmesi için; kararın dayandığı tüm verilerin, bu veriler konusunda mahkemenin ulaştığı sonuçların, iddia, savunma ile mağdur ... tanık anlatımlarına ilişkin değerlendirmelerin, hangi anlatımın ne gerekçeyle diğerine üstün tutulduğunun açık olarak hükmün gerekçesine yansıtılması ve mahkemece ulaşılan vicdani kanı sonucunda sanığın hangi fiillerinin suç sayıldığı açıklandıktan sonra kabul edilen bu fiillerin hukuki nitelendirilmesinin yapılması, cezada artırım ve indirim gerektiren nedenlerin kanuni bağlamda tartışılması gerekirken, açıklanan bu hususlara uyulmadan gerekçesiz hüküm kurulması,
+2-02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanunun 12. maddesi ile TCK'nin 75. maddesinde yapılan değişiklik sonucu 1163 Sayılı Kanunun Ek 2/2. maddesinde öngörülen suçun önödeme kapsamına alınması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+
+3-Dairemizin 28.09.2020 tarihli 2020/1515 E. 2020/11589 K. sayılı kararında gerekçeleri belirtildiği üzere;
+Basit yargılama usulüne dair esasları düzenleyen CMK'nin 251/3. maddesinin sadece bir usul hükmü olmadığı, aynı zamanda maddi ceza hukukuna dair bir hüküm olduğu, bu nedenle basit yargılama usulünün yürürlük tarihini gösteren Geçici 5/(1)-d. maddesinde yazılı "hükme bağlanmış veya kesinleşmiş dosyalar yönünden" kısmının Anayasa ve uluslararası sözleşme metinlerinde düzenlenen "suç ve cezaların kanuniliği" ve "lehe kanun" ilkelerine aykırı olduğu, Anayasa'ya ve tarafı olduğumuz temel haklara dair uluslararası sözleşmelere (ve özellikle AİHS'ye) aykırı bu durumun Yüksek Yargıtay tarafından dikkate alınması gerektiği anlaşılmakla,
+Mahkemece sanık lehine sonuç doğurabilecek nitelikteki "basit yargılama usulünün" uygulanma şartları yönünden sanığın hukuki durumunun yeniden değerlendirilmesi zorunluluğu,
+4-İddianame anlatımında, 3 farklı döneme ilişkin olağan genel kurul toplantısının yapılmadığının belirtilmesine karşın, hükümde, sanık hakkında TCK' nin 43. maddesi uyarınca zincirleme suç hükümleri uygulanmaması sureti ile eksik ceza tayin edilmesi,
+5- Kamu davasının niteliğine göre, suçtan doğrudan zarar görmeyen ve bu nedenle davaya katılma hakkı bulunmayan şikayetçilerin, dava ve duruşmalara katılmasına karar verilerek lehlerine vekalet ücretine hükmedilmesi,
+Bozmayı gerektirmiş ve sanık müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca, tebliğnameye uygun olarak, BOZULMASINA, CMUK'nin 326/son maddesi uyarınca sanığın kazanılmış hakkının saklı tutulmasına, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 04/11/2020 tarihinde oy birliğiyle karar verildi.
