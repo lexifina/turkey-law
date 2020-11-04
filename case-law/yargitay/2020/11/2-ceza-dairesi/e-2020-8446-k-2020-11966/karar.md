@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2020/8446 E. , 2020/11966 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, basit yaralama
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın temyiz isteminin mala zarar verme ve basit yaralama suçlarından kurulan mahkumiyet hükümlerine ilişkin olduğu belirlenerek yapılan incelemede;
+5237 sayılı TCK’nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi’nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1- Katılan ......’nın şikayetten vazgeçtiğine dair 09/03/2015 tarihli dilekçenin, katılanın oğlu temyiz dışı sanık ... tarafından karardan sonra dosyaya sunulduğu anlaşılmakla, sanığa yüklenen mala zarar verme ve basit yaralama suçlarının soruşturulması ve kovuşturulmasının şikayete bağlı olduğu gözetilerek, katılan ...’dan belirtilen şikayetten vazgeçme dilekçesinin kendisi tarafından verilip verilmediğinin ve sanık ...’den de 5237 sayılı TCK’nın 73/6. maddesi gereğince şikayetten vazgeçmeyi kabul edip etmediği hususunun sorulup sonucuna göre, sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+2- Suç tarihinde uzlaşma kapsamında olmayan TCK'nın 151/1. maddesinde düzenlenen mala zarar verme suçu ve bu suç ile uzlaşma kapsamında olan basit yaralama suçunun birlikte işlenmesi nedeniyle uzlaşma hükümlerinin uygulanamayacağından soruşturma ve kovuşturma aşamasında katılan ...’ya yapılan uzlaşma teklifinin geçersiz olduğunun anlaşılması karşısında, hükümden sonra 02/12/2016 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 34. maddesi ile değişik CMK’nın 253. maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, CMK’nın 253/3. fıkrasında yer alan “etkin pişmanlık hükümlerine yer verilen suçlar” ibaresi madde metninden çıkarılmakla TCK’nın 151. maddesinde düzenlenen mala zarar verme suçunun da uzlaşma kapsamına alındığı ve aynı fıkranın ikinci cümlesinin uygulanma imkanının ortadan kalktığı nazara alınarak, mala zarar verme ve basit yaralama suçlarından uzlaştırma işlemi yapılıp sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı istem gibi BOZULMASINA, 04/11/2020 gününde oy birliğiyle karar verildi.
