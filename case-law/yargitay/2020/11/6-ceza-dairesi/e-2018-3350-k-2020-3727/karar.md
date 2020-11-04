@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2018/3350 E. , 2020/3727 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+Konya 1. Ağır Ceza Mahkemesinin 2016/261 Esas, 2016/373 Karar sayılı kararı ile nitelikli yağma suçundan verilen mahkumiyet hükmüne karşı, sanık ... savunmanının CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Ankara Bölge Adliye Mahkemesi 13.Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 02.11.2016 gün, 2016/50 Esas, 2016/44 Karar sayılı "esastan red" kararına karşı, sanık savunmanı tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü:
+Sanık ...’ın, 12.07.2016 tarihli savunmasının alındığı oturumda 18 yaşını doldurmadığı halde, 5271 sayılı CMK’nin 185. maddesine aykırı olarak duruşmanın kapalı yerine açık yapılması, giderilmesi olanaklı görülmediğinden; anılan husus bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf başvurusunun esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... savunmanının temyiz itirazlarının CMK'nin 302/1.maddesi gereğince reddiyle, eleştiri dışında Ankara Bölge Adliye Mahkemesi 13.Ceza Dairesinin 02.11.2016 gün, 2016/50 E.-2016/44 K. sayılı "İstinaf Başvurusunun Esastan Reddi” hükmünün tebliğnameye uygun olarak ONANMASINA, CMK‘nin 7165 sayılı Kanun ile değişik 304.maddesi gereğince, dosyanın Konya 1.Ağır Ceza Mahkemesine gönderilmesine, 04.11.2020 tarihinde oy birliğiyle karar verildi.
