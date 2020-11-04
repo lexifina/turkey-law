@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2017/2924 E. , 2020/3414 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Bölge Adliye Mahkemesi 23. Hukuk Dairesi
+
+Taraflar arasındaki iflasın kapatılması davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın esastan reddine yönelik verilen hükmün süresi içinde alacaklı SGK vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+21. İcra (İflas) Müdürlüğü iflasına karar verilen .... İnş. Ltd. Şti.’nin iflasının İİK 166. maddesi uyarınca ilan edildiğini, iflasın 27.02.2016 tarihinde kesinleştiğini, tapu sicil müdürlükleri, icra müdürlükleri ve banka şubelerinde müflis şirketin malvarlığının bulunamadığını, tasfiyenin İİK’nın 217. maddesi uyarınca tatiline karar verildiğini, tatil kararının ilanlarının yapıldığını, 30 günlük süre içerisinde alacaklılarca müflis şirketin malvarlığı bildirilerek tasfiyenin devamının talep edilmediğini, alacakların aciz belgesine bağlandığını belirterek ... Taahhüt İnş. Ltd. Şti. hakkında iflasın İİK 254. maddesi uyarınca borçlu olarak kapatılmasına karar verilmesini istemiştir.
+İlk derece mahkemesince iflas tasfiyesinin İİK 'nın 254/3 maddesi gereğince kanun hükümlerine uygun olarak yapılıp bitirildiğinden bahisle ... Taahhüt İnşaat Limited Şirketi hakkında verilen iflasın İİK 'nın 254. maddesi uyarınca borçlu olarak kapanmasına dair verilen karara karşı alacaklı SGK vekilince istinaf başvurusunda bulunulması üzerine Bölge Adliye Mahkemesi 23. Hukuk Dairesi tarafından, İİK 'nın 254. maddesi hükmü gereğince müflis şirketin malvarlığının tespit edilemediğinden tasfiyenin tatiline karar verilerek ilan edildiği, iflas tasfiyesinin usulüne uygun olarak yapıldığı gerekçesiyle istinaf başvurusunun esastan reddine karar verilmiştir.
+Bu karara karşı süresinde alacaklı SGK vekilince süresinde temyiz yoluna başvurulması üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosyadaki yazılara, kararın dayandığı gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, alacaklı SGK vekilinin tüm temyiz sebepleri yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle Bölge Adliye Mahkemesi 23.Hukuk Dairesi kararına ilişkin alacaklı SGK vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 492 Sayılı Harçlar Kanunu'nun 13/j maddesi gereğince davacıdan harç alınmasına yer olmadığına, dosyanın ilk derece mahkemesine, kararın bir örneğininde Bölge Adliye Mahkemesi 23.Hukuk Dairesine gönderilmesine, 04.11.2020 tarihinde kesin olarak oybirliği ile karar verildi
