@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2020/2738 E. , 2020/15823 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Beraat, suça konu eşyanın ve nakil araçlarının müsaderesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanıklar hakkında ... Tekstil Gıda İnşaat Turizm Hayvancılık Tarım Petrol Oto Taşımacılık Maden Kimya San.Ürünleri İç ve Dış Tic. Ltd. Şti'ne ait ... plaka sayılı araç ile ... Feınkost GMBH ve Avrupa ... Gıda San.Tic Lit. ait taşıdığı mallarla Kapıkule Gümrük Müdürlüğüne geldiğinde, araçta yapılan kontrollerde, TIR karne ekindeki faturalarda bulunan bazı eşyaların olmadığı, bazı eşyalarının ise beyana göre fazla ve bazılarında beyan harici olarak farklı malların yükün içerisinde bulunduğu iddiasıyla 5607 sayılı Yasanın 3/14.maddesi uyarınca cezalandırılması istemiyle kamu davası açılmış olup, olay tutanağı ve tüm dosya kapsamına göre sanıkların eyleminin suç tarihinde yürürlükte bulunan 5607 sayılı Yasanın 3/9. maddesi kapsamında kaldığı ve eylemin bireysel kaçakçılık suçunu oluşturduğu gözetilerek,
+Suç tarihi olan 12.05.2008 tarihi itibarıyla temyiz inceleme gününde 5237 sayılı TCK'nun 66. ve 67. maddelerinde öngörülen 12 yıllık uzatılmış zamanaşımı süresi tamamlanmış olduğundan, katılan ... İdaresi vekilinin temyiz istemi bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca kaçakçılık suçuna ilişkin olarak kurulan hükmün BOZULMASINA, 5237 sayılı TCK'nun 66, 67 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca sanıklar ... ve ... hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, dava konusu eşyaların 5607 sayılı Yasanın 13/1. maddesi yollamasıyla TCK'nun 54/4. maddesi gereğince MÜSADERESİNE, 04.11.2020 tarihinde oy birliği ile karar verildi.
