@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2019/7802 E. , 2020/9300 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 5. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte ... 1. Asliye Hukuk Mahkemesinin 2016/799 E. - 2018/33 K. sayılı kararının Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+1-Değerlendirme tarihi olan 2016 yılında, dava konusu ... İli ... İlçesi ... Mahallesi ... parsel sayılı taşınmaz ile hükme esas alınan bilirkişi raporunda emsal kabul edilen taşınmazların, Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından resen belirlenen emlak vergisine esas olan m² değerleri, ilgili Belediye Başkanlığı Emlak Vergi Dairesinden araştırılarak,
+2- Dava konusu taşınmazın değerlendirme tarihi itibariyle; hükme esas alınan bilirkişi raporunda somut emsal kabul edilen taşınmazın ise bilirkişilerce değerlendirmeye esas alınan satış tarihi itibariyle fiili imar uygulaması sonucu oluşan imar parselleri mi, yoksa imar planına dahil olmakla birlikte olduğu gibi bırakılan kadastro parselleri mi oldukları ilgili Belediye İmar Müdürlüğü ile Tapu Müdürlüğünden ayrı ayrı sorularak,
+3-Bilirkişi kurullarınca incelenen ve değer biçmeye esas alınan taşınmazların, bilirkişi raporlarında belirtilen tarihteki satışına ilişkin alıcı, satıcı, satış tarihi, satış bedeli ve yüzölçümünü gösterir şekilde tapu kaydı Tapu Sicil Müdürlüğü’nden getirtilerek,
+4-Şehir Hali Hazır Haritası üzerinde dava konusu taşınmaz ile emsal kabul edilen taşınmazın birbirlerine olan mesafeleri ve bu taşınmazların ilçenin merkezi yerlerine (Adliye, Hükümet Konağı, Belediye Binası, ticari nitelikte olan yerler gibi) olan uzaklıkları fen bilirkişiye işaretlettirildikten,
+Sonra, alınacak cevapla birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 04/11/2020 gününde oybirliğiyle karar verildi.
