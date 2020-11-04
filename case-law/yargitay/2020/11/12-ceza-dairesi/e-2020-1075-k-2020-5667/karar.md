@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2020/1075 E. , 2020/5667 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : CMK'nın 231/11. maddesi uyarınca açıklanan TCK'nın 85/1, 62. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taksirle öldürme suçundan yapılan yargılama sonucunda, sanığın TCK’nın 85/1, 62. maddeleri gereğince 1 yıl 8 ay hapis cezası ile cezalandırılmasına, CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca sanığın 5 yıllık denetim süresine tabi tutulmasına dair Alanya 5. Asliye Ceza Mahkemesinin 24.06.2008 tarih, 2007/505 esas, 2008/596 karar sayılı kararının 02.07.2008 tarihinde kesinleşmesini müteakip sanığın, deneme süresi içerisinde 11.04.2011 tarihinde işlediği imar kirliliğine neden olmak suçu nedeniyle, Kemer 1. Asliye Ceza Mahkemesinin 07/04/2015 tarihli ve 2014/339 E.- 2015/268 K. sayılı, 10 ay erteli hapis cezası mahkumiyet hükmünün kesinleşmesi üzerine denetim süresi içerisinde kasıtlı bir suç işlemesi nedeniyle ihbarda bulunulmasını müteakip, duruşma açılarak, 24.06.2008 tarihli hükmün CMK'nın 231/11. maddesi gereğince açıklanmasına ilişkin Alanya 5. Asliye Ceza Mahkemesinin 14.01.2016 tarihli, 2015/300 esas, 2016/28 sayılı kararını kapsayan dosya incelendi:
+Gerekçeli kararın, yokluğunda karar verilen suçtan zarar gören katılanlar ..., ..., .. ve .. vekiline tebliğ edildiğine dair belgeye dosya içerisinde rastlanmadığından, gerekçeli kararın katılan vekiline tebliğ edilip edilmediğinin araştırılarak edilmişse buna ilişkin belgenin, edilmemiş ise tebliği sağlanarak verilmesi halinde temyiz dilekçesi de eklenerek ve temyiz istemine ilişkin düzenlenecek ek tebliğnamenin temini için mahalline gönderilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.11.2020 tarihinde oybirliğiyle karar verildi.
