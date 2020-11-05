@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/35558 E. , 2020/11100 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dini inanç ve duygularının istismarı suretiyle dolandırıcılık
+HÜKÜM : 1) Sanık ... hakkında TCK.nın 158/1.a, 168/2, 53, 58. maddeleri gereğince mahkumiyet
+2) Sanık ... hakkında TCK.nın 158/1.a, 168/2, 53. maddeleri gereğince mahkumiyet
+
+Dini inanç ve duyguların istismar edilmesi suretiyle dolandırıcılık suçundan sanıkların mahkumiyetlerine ilişkin hükümler sanıklar müdafi tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık ...'un olay tarihinde yolda yürüyen katılanın yanına gelerek "Babalığım öldü, mevlit okutuyorum, köyünde yoksul birileri varsa 3-5 milyar yardım yapacağız" diyerek mevlit okuttuğunu belirttiği yere doğru katılanı götürdüğü, bir binanın önüne geldikleri, o sırada diğer sanık ...'de oraya gelerek birlikte, "Bu binada mevlit okutuluyor hoca para devri yapacak, bunun için paraya ihtiyaç var" diyerek para istedikleri, katılan "300 TL param var" diye söyleyince, sanıkların "o yetmez" deyince katılanın oradan ayrılıp tanık Harun'dan 4.000 TL alarak tekrar geldiği, sanıkların "ne kadar çok verirsen bizde o kadar çok hayır yaparız" deyince katılanın halk arasında para devri olarak bilinen inanışı yerine getirmek amacıyla sanıklara bu parayı verdiği, sanıkların bahaneyle oradan uzaklaştıkları, bu suretle sanıkların üzerilerine atılı dolandırıcılık suçunu işledikleri iddia edilen olayda; sanıklar savunması, katılan ve tanık beyanları, teşhis tutanakları ile dosya kapsamından sanıkların nitelikli dolandırıcılık suçunu işlediklerine yönelik mahkemece verilen mahkumiyet hükümleri ve uygulamalarında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıklar müdafiinin verilen kararın usul ve yasaya aykırı olduğuna, delillerin takdirine, sübuta yönelik temyiz itirazının reddiyle hükümlerin ONANMASINA, 05/11/2020 tarihinde oybirliğiyle karar verildi.
