@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2020/244 E. , 2020/2911 K.
+
+"İçtihat Metni"Mahkemesi : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi (İlk Derece)
+
+Yukarıda tarih ve numarası yazılı olan Bölge Adliye Mahkemesi Hukuk Dairesi’nce bozmaya uyularak verilen kararın temyizen tetkiki davacı vekili tarafından duruşmalı olarak istenmiş, duruşma talebi kabul edilerek 13.10.2020 tarihinde yapılan duruşmaya davacı vekili Avukat ... ile davalı vekili Avukat ... geldi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, bölge adliye mahkemesince uyulan bozma kararı gereğince hüküm verilmiş olmasına, HMK 439. maddedeki düzenlemeler gözetilmek suretiyle hakem kararının iptâli talebi, HMK 439. maddesinde yer alan iptâl sebepleri ile sınırlı yapılan incelemede; dava şartları ve hukukun uygulanması bakımından da hükmün bozulmasını gerektirir bir neden bulunmamasına göre ONANMASINA, 2.540,00 TL duruşma vekâlet ücretinin davacıdan alınarak Yargıtay'daki duruşmada vekille temsil olunan davalıya verilmesine, aşağıda yazılı bakiye 10,00 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 6100 sayılı HMK 372. madde hükümleri gözetilerek dosyanın Bölge Adliye Mahkemesi Hukuk Dairesi’ne gönderilmesine, 05.11.2020 gününde oybirliğiyle karar verildi.
