@@ -1,0 +1,6 @@
+11. Hukuk Dairesi 2020/7204 E. , 2020/4763 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ
+
+Adana Bölge Adliye Mahkemesi 9. Hukuk Dairesi'nce verilen 2018/1703 Esas ve 2019/801 Karar sayılı ve 17.07.2019 tarihli hükmün davalı ... vekili tarafından adli yardım talepli olarak temyiz edilmesi üzerine Yargıtay 19. Hukuk Dairesi'nin 2020/110 Esas ve 2020/204 Karar sayılı ve 03.02.2020 tarihli ilamı ile adli yardım talebinin reddine karar verilerek itiraz mercinin Yargıtay 20. Hukuk Dairesi olarak gösterildiği, Yargıtay 20. Hukuk Dairesi'nin kapanması nedeniyle ilk derece mahkemesince adli yardım talebinin reddine dair itiraz dilekçesinin Yargıtay 23. Hukuk Dairesine gönderildiği, Yargıtay 23. Hukuk Dairesi'nce uyuşmazlığın Bankacılık Hukukundan kaynaklı olması nedeniyle Dairemize gönderildiği, Yargıtay 19. Hukuk Dairesi ile Yargıtay 11. Hukuk Dairesi'nin birleşmesi dolayısıyla itiraz isteminin adli yardım talebinini reddine ilişkin olmasından dolayı itiraz mercinin Yargıtay 12. Hukuk Dairesi olduğu nazara alınarak itiraz istemini değerlendirmek üzere dosyanın Yargıtay 12. Hukuk Dairesi'ne gönderilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenler dolayısıyla dosyanın görevli Yargıtay 12. Hukuk Dairesi'ne gönderilmesine, 05.11.2020 tarihinde oybirliğiyle karar verildi.
