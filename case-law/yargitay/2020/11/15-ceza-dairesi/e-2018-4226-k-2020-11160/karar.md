@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2018/4226 E. , 2020/11160 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik, nitelikli hırsızlık
+HÜKÜM : Nitelikli dolandırıcılık suçundan; sanıklar ..., ..., ..., ..., ..., ..., ..., ... hakkında; TCK’nın 158/1-d, 62/1, 50/1-a, 52, 52/4, 53 ve 63. maddeleri uyarınca mahkumiyet,
+Resmi belgede sahtecilik suçundan; sanıklar ..., ..., ..., ..., ..., ..., ..., ... hakkında;TCK’nın 204/1-3, 62/1, 53 ve 63. maddeleri uyarınca mahkumiyet,
+Nitelikli hırsızlık suçundan; sanıklar ..., ..., ... hakkında; TCK’nın 142/1-e, 62/1, 53 ve 63. maddeleri uyarınca mahkumiyet
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıklar ..., ..., ..., ..., ..., ..., ..., ...’un mahkumiyetine ilişkin hükümler, sanık ..., sanıklar.... ve ... müdafii, sanık ... müdafii, sanık ... müdafi, sanık ... müdafi ile sanık ... ve müdafii tarafından, nitelikli hırsızlık suçundan ise, sanıklar ..., ... ve ...’ın mahkumiyetine ilişkin hükümler, sanık ..., sanık ... müdafii ile sanık ... ve müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+2797 sayılı Yargıtay Kanunu’nun 14. maddesine ve Yargıtay Büyük Genel Kurulu'nun 24.01.2014 tarihli ve 2014/1 sayılı kararına, 04/12/2012 tarihli mahkumiyet kararındaki nitelendirmeye, temyiz isteminin içeriğine göre, sanıklara yüklenen temyize konu suçlardan en ağır cezayı içeren ve 5237 sayılı TCK'nın 142/1-e maddesinde düzenlenen nitelikli hırsızlık suçunun temyiz incelemesinin Yargıtay 2. Ceza Dairesinin görevine dahil olduğu belirtilerek, Dairemizin 18/02/2015 gün, 2015/1805 E. - 2015/20942 K. sayılı "görevsizlik kararı" ile dosyanın Yargıtay Yüksek 2. Ceza Dairesine gönderildiği, 2. Ceza Dairesi’nin de 25.06.2018 gün ve 2015/5319 E. - 2018/7931 K. sayılı "görevsizlik kararı" ile dosyayı yeniden Dairemize gönderdiği anlaşılmakla, Dairemiz ile Yüksek 2. Ceza Dairesi’nin karşılıklı görevsizlik kararları nedeniyle "olumsuz görev uyuşmazlığı" oluştuğundan; uyuşmazlığın görüşülüp giderilmesi amacına yönelik olarak dosyanın Yargıtay Başkanlar Kurulu'na GÖNDERİLMESİNE, 05.11.2020 tarihinde oy birliğiyle karar verildi.
