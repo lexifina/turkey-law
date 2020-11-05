@@ -1,0 +1,6 @@
+11. Hukuk Dairesi 2020/4667 E. , 2020/4772 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 4. Asliye Ticaret Mahkemesi'nce verilen 24/06/2015 gün ve 2014/808 - 2015/392 sayılı kararı bozan Daire'nin 12.12.2016 gün ve 2016/8770 - 2016/15665 sayılı kararı aleyhinde asıl davada davacılar-birleşen davada davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, bazı noksanlıkların ikmali için mahalline gönderilen dosyanın eksikliklerin giderilmesinden sonra gönderildiği anlaşılmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440. maddesinde sayılan hallerden hiçbirisine uymayan asıl dosyada davacılar, birleşen dosyada davalı vekilinin karar düzeltme isteminin REDDİNE, aşağıda yazılı bakiye 47,90 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 477,45 TL para cezasının karar düzeltilmesini isteyen asıl davada davacılar-birleşen davada davalıdan alınarak Hazine'ye gelir kaydedilmesine, 05/11/2020 tarihinde oybirliğiyle karar verildi.
