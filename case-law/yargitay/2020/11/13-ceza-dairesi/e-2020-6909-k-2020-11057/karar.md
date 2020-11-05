@@ -1,0 +1,15 @@
+(Kapatılan)13. Ceza Dairesi 2020/6909 E. , 2020/11057 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Hükümlü hakkında, atılı suçtan yapılan yargılama sonucunda verilen hükmün Yargıtay 13. Ceza Dairesinin 19.01.2015 gün ve 2014/19631 Esas 2015/889 sayılı kararıyla kesinleşmesinden sonra, hükümlü ... vekilinin yargılamanın yenilenmesi talebi üzerine yazılı şekilde karar verildiği, yapılan yargılamanın "yargılamanın yenilenmesi" niteliğinde olduğu anlaşılmakla;
+İncelenen dosyada çözümlenmesi gereken uyuşmazlık; yerel mahkemece hükümlü hakkında hırsızlık suçundan verilen 18.04.2013 tarihli mahkûmiyet hükmünün temyiz incelemesi sonucu Yargıtay 13. Ceza Dairesinin 19.01.2015 tarihinde kesinleşmesinden sonra hükümlünün yargılamanın yenilenmesi talebi üzerine yerel mahkemece yeniden yapılan duruşma sonunda 06/12/2019 tarihinde verilen kararın istinaf yasa yoluna mı temyiz yasa yoluna mı tabii olduğudur.
+5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 8/1. maddesi, “Bölge adliye mahkemelerinin, 26.9.2004 tarihli ve 5235 sayılı Adlî Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin kuruluş, görev ve yetkileri hakkında Kanunun geçici 2'nci maddesi uyarınca Resmî Gazetede ilân edilecek göreve başlama tarihinden önce aleyhine temyiz yoluna başvurulmuş olan kararlar hakkında, kesinleşinceye kadar Ceza Muhakemeleri Usulü Kanununun 322'nci maddesinin dördüncü, beşinci ve altıncı fıkraları hariç olmak üzere, 305 ilâ 326'ncı maddeleri uygulanır.” şeklinde düzenlenmiştir. 7 Kasım 2015 tarihli ve 29525 sayılı Resmi gazetede Bölge Adliye Mahkemelerinin 20/07/2016 tarihinde tüm yurtta göreve başlayacağı ilan edilmiş ve aynı tarihte Bölge Adliye Mahkemeleri faaliyete başlamıştır.
+Görüldüğü üzere, Bölge Adliye Mahkemelerinin faaliyete başlama tarihi olan 20/07/2016 tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar Ceza Muhakemeleri Usulü Kanununun 322'nci maddesinin dördüncü, beşinci ve altıncı fıkraları hariç olmak üzere, 305 ilâ 326'ncı maddelerinin uygulanacağı, 20/07/2016 tarihinden sonra verilen kararlar hakkında ise 5271 sayılı Ceza Muhakemesi Kanunu hükümlerinin uygulanacağı anlaşılmaktadır.
+Bu açıklamalar ışığında uyuşmazlık konusu değerlendirildiğinde;
+Hükümlü hakkında hırsızlık suçundan verilen mahkûmiyet hükmünün Yargıtay 13. Ceza Dairesinin 19.01.2015 gün ve 2014/19631 Esas 2015/889 sayılı kararı ile suretiyle kesinleştiği, dosyanın yeniden ele alınması sonrasında yazılı şekilde hüküm kurulduğu, anılan hükmün de hükümlü tarafından temyiz edildiğinin anlaşılması karşısında; hükümlü hakkında Arhavi Asliye Ceza Mahkemesi 06/12/2019 tarih, 2018/246 Esas, 2019/247 sayılı kararın Bölge Adliye Mahkemelerinin göreve başladığı 20/07/2016 tarihinden sonra verilmiş bulunması nedeniyle kanun
+
+yolu incelemesinin istinaf olduğu anlaşılmakla, istinaf talebinin itiraz mercii tarafından incelenmesi için dosyanın incelenmeksizin mahalline İADESİNE, 05/11/2020 gününde oy birliğiyle karar verildi.
