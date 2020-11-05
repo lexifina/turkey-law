@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2020/1736 E. , 2020/6498 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Gerekçeli karar başlığında yanlış yazılan suç tarihlerinin, "13/03/2009, 24/04/2009, 30/10/2009,24/11/2009 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Bozmaya uyularak yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun inanç ve takdirine, incelenen dosya içeriğine göre, sanığın diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+Zincirleme suça konu olan ve kesinleşmiş olması nedeniyle mahsup edilen “Kayseri 1. Asliye Ceza Mahkemesinin 19/02/2013 tarih, 2012/651 esas 2013/107 karar sayılı” ilamının hükmün gerekçesinde doğru olarak belirtilmesine rağmen, hüküm fıkrasında “ Kayseri 4.Asliye Ceza Mahkemesinin 10 Şubat 2015 günlü 2013/735 esas 2015/107 karar sayılı kararıyla resmi belgede sahtecilik suçundan verilen ve 27 Mart 2015 tarihinde kesinleşen 1 yıl 8 ay hapis cezasının” denilmek suretiyle gerekçe ve hüküm arasında çelişkiye neden olunması,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanmakta olan 1412 sayılı CMUK’nin 321. maddesi uyarınca hükmün BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun’un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından “... Kayseri 4. Asliye Ceza Mahkemesinin 10 Şubat 2015 günlü 2013/735 esas 2015/107 karar sayılı kararıyla resmi belgede sahtecilik suçundan verilen ve 27 Mart 2015 tarihinde kesinleşen 1 yıl 8 ay hapis cezasının...” ibaresinin çıkartılarak yerine “ Kayseri 1. Asliye Ceza Mahkemesinin 19/02/2013 tarih 2012/651 esas 2013/107 karar sayılı kararıyla resmi belgede sahtecilik suçundan verilen ve 08/03/2013 tarihinde kesinleşen 1 yıl 8 ay hapis cezasının” denilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 05.11.2020 tarihinde oy birliği ile karar verildi.
