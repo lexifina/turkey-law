@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2019/13201 E. , 2020/18040 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İnfaz kurumuna veya tutukevine yasak eşya sokma
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+1- Başka suçtan tutuklanarak Antalya E Tipi Kapalı Ceza İnfaz Kurumu'na alınması sırasında sanığın üzerinde yapılan aramada esrar maddesi ele geçmesi, savunmasında üzerine atılı suçlamayı kabul etmemesi karşısında; hiç kimsenin kendisini suçlayan bir beyanda bulunmaya veya bu yolla delil göstermeye zorlanamayacağına ilişkin Anayasa'nın 38/5. maddesine göre sanıktan üzerinde uyuşturucu madde bulunduğunu bilse dahi bu durumu anlatarak suçunu ikrar etmesinin beklenemeyeceği dikkate alındığında cezaevine rızası haricinde ve görevlilerin gözetim ve denetiminde alınan sanığın üzerinde bulunan uyuşturucu maddeyi bilinçli olarak ve cezaevine sokma saikiyle görevlilere teslim etmediği şeklinde bir sonuca varılamayacağı; ceza hukukunun temel prensiplerinden olan şüpheden sanık yararlanır ilkesi de nazara alındığında eyleminin TCK.nın 191. maddesinde tanımlanan, kullanmak amacıyla uyuşturucu madde bulundurmak suçunu oluşturacağı gözetilmeden yazılı şekilde hüküm kurulması,
+Kabule göre de:
+2- TCK.nın 297. maddesinin 1. fıkrasının ikinci cümlesinde infaz kurumuna yasak eşya sokma suçunu oluşturan eşyanın temin edilmesi veya bulundurulmasının ayrı bir suç oluşturması halinde, fikri içtima hükümlerine göre belirlenecek cezanın yarı oranında artırılacağının öngörüldüğü gözetilerek; sanık hakkında infaz kurumuna veya tutukevine sokulan eşyanın uyuşturucu madde olduğu dikkate alınarak bu suçtan tayin olunan temel cezanın TCK.nın 297/1-son cümle uyarınca artırılması gerektiğinin gözetilmemesi,
+3- Sanık hakkında kurulan hükümde, tekerrüre esas alınan ilamda yer alan TCK.nın 106/1-1. cümlesinde düzenlenen tehdit suçunun, hükümden sonra yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle değişik 5271 sayılı CMK.nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaştırma kapsamına alındığının anlaşılması karşısında, anılan hükme ilişkin, uyarlama yargılaması yapılıp yapılmadığı araştırılarak sonucuna göre tekerrür hükümlerinin uygulanıp uygulanmayacağının yeniden değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş, Cumhuriyet Savcısının temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. madesi gereğince BOZULMASINA, 05.11.2020 gününde oybirliğiyle karar verildi.
