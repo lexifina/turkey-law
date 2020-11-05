@@ -1,0 +1,14 @@
+{
+  "court": "Konya Bölge Adliye Mahkemesi 3. Hukuk Dairesi",
+  "chamber_as_listed": "Konya Bölge Adliye Mahkemesi 3. Hukuk Dairesi",
+  "esas_no": "2020/600",
+  "karar_no": "2020/1009",
+  "decision_date": "2020-11-05",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=716726800",
+  "source_id": "716726800",
+  "source_sha256": "54103e2ad7dcc6a40d82c9c59f52c83e7342fbd00af1546965f273b8ff927d21",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:716726800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
