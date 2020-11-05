@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/4370 E. , 2020/13294 K.
+
+"İçtihat Metni"
+
+5607 sayılı Yasaya muhalefet suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Ankara 1. Asliye Ceza Mahkemesiyle Horasan Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıklar ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Horasan Asliye Ceza Mahkemesinin 2019/122 Esas sayılı davası ile Ankara 1. Asliye Ceza Mahkemesinin 2015/456 Esas sayılı davasının BİRLEŞTİRİLMESİNE, Horasan Asliye Ceza Mahkemesinin 31/01/2020 gün ve 2019/122 E. 2020/36 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Horasan Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/11/2020 tarihinde oybirliğiyle karar verildi.
