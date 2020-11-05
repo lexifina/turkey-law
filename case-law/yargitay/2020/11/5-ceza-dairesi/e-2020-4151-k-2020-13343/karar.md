@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2020/4151 E. , 2020/13343 K.
+
+"İçtihat Metni"
+5607 sayılı Kanuna muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Horasan Asliye Ceza Mahkemesiyle Yüksekova 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine ve iddianamelerde olayların anlatılış biçimlerine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunmadığı anlaşılmakla; davaların birlikte yürütülmesinde yarar görülmediğinden Horasan Asliye Ceza Mahkemesinin 2017/149 Esas sayılı davası ile Yüksekova 1. Asliye Ceza Mahkemesinin 2018/655 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Horasan Asliye Ceza Mahkemesinin BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 05/11/2020 tarihinde oy birliğiyle karar verildi.
