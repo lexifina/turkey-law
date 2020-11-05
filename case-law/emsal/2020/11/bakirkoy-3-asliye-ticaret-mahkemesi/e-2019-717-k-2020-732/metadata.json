@@ -1,0 +1,14 @@
+{
+  "court": "Bakırköy 3. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Bakırköy 3. Asliye Ticaret Mahkemesi",
+  "esas_no": "2019/717",
+  "karar_no": "2020/732",
+  "decision_date": "2020-11-05",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=620657200",
+  "source_id": "620657200",
+  "source_sha256": "2e664091c87ee2cbf327e0f5b5f229bc5b99bcb0b539737e97b4b5e179f87ea4",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:620657200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
