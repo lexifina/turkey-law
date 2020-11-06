@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2018/838 E. , 2020/5198 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... İlçesi ... Mahallesi çalışma alanında bulunan 106 parsel sayılı 47.200,00 metrekare yüzölçümündeki taşınmaz, devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu belirtilerek, tarla vasfıyla Hazine adına tespit edildikten sonra, Kozluk Kadastro Mahkemesi’nin 25.06.2002 gün ve 2002/1 Esas, 2002/24 Karar sayılı ilamı ile davalı ... adına tapuya kayıt ve tesciline karar verilmiş, bu ilam Yargıtay 17. Hukuk Dairesi’nin 01.10.2002 gün ve 10285-8848 sayılı kararı ile onanmış ve karar düzeltme yoluna başvurulmaksızın 28.11.2002 tarihinde kesinleşmekle ve 07.04.2003 tarihinde tapuda infaz edilmiştir. Davacı ... ve arkadaşları, irsen intikale, vergi kaydına ve kazandırıcı zamanaşımı zilyetliğine dayanarak, tapu iptali ve adlarına tescili istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın hak düşürücü süre nedeniyle reddine karar verilmiş; hüküm, davacı ... ve arkadaşları vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 06.11.2020 gününde oybirliğiyle karar verildi.
