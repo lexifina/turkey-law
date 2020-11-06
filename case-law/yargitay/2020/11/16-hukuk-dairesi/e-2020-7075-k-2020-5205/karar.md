@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2020/7075 E. , 2020/5205 K.
+
+"İçtihat Metni"MAHKEMESİ : BURSA BÖLGE ADLİYE MAHKEMESİ 10. HUKUK DAİRESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucunda ... İlçesi ... Mahallesi çalışma alanında bulunan 2974 parsel sayılı 25.000,00 metrekare yüzölçümündeki taşınmaz, tarla vasfıyla ... adına tespit ve tescil edilmiş, bilahare taşınmaz dava tarihinden önce kayden satılarak davalı ... adına tescil edilmiştir. Davacı ... İdaresi, dava konusu taşınmazın orman tahdit hattı içerisinde kaldığını ileri sürerek, taşınmazın orman vasfıyla Hazine adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, dava konusu taşınmazın tapu kaydının iptali ile orman vasfıyla Hazine adına tesciline karar verilmiş; hükme karşı davalı vekili tarafından istinaf başvurusunda bulunulmuş, Bursa Bölge Adliye Mahkemesi 10. Hukuk Dairesi’nce dosya üzerinden yapılan inceleme sonucunda, istinaf başvurusunun reddine karar verilmiş; karar, davalı vekili tarafından temyiz edilmiştir.
+Kararı temyiz eden davalı ... vekilinin 12.10.2020 havale tarihli dilekçesiyle temyizden feragat ettiği anlaşılmakla temyiz inceleme isteminin feragat nedeniyle REDDİNE, Dosyanın ilk derece mahkemesine, karardan bir örneğin Bursa Bölge Adliye Mahkemesi 10. Hukuk Dairesine gönderilmesine, 06.11.2020 gününde oybirliğiyle karar verildi.
