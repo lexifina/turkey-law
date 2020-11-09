@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2020/3053 E. , 2020/5800 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU KAYDINDA DÜZELTİM
+
+Davacılar, mirasbırakanları ...'ın maliki olduğu 1371 parsel, 1425 ada 2, 3 ve 4 parsel ile 1419 ada 4 ve 5 parsel sayılı taşınmazların tapu kaydında ''...'' ve ''...'' olan baba adının nüfus kayıtlarına uygun ''...'' olarak düzeltilmesine karar verilmesini istemişlerdir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, iddianın ispatlandığı gerekçesiyle davanın kabulüne ilişkin olarak verilen karar Dairece; '' ... temyiz incelemesi için mahallinden gönderilen dosya içerisinde bu belgelere rastlanamamış, bir kısım belgenin ise celp edilmediği anlaşılmıştır. Hal böyle olunca; dava konusu taşınmazların güncel çap kayıtları ile birlikte ilk tesisinden itibaren tüm tedavül kayıtlarının ( resmi akit, imar dağıtım cetvelleri, mahkeme kararı, tüm dayanak kayıtları vs.) ilgili tapu müdürlüğünden eksiksiz olarak temin edilmesi, bir kısım taşınmazın geldisi olan 77 ada 10 parsel sayılı taşınmazın satış işlemine esas ... 14. Noterliğinin 15.07.1997 tarih 8042 yevmiye nolu vekaletnamenin merciinden getirtilmesi ve bu vekaletname ile 1371 parsel sayılı taşınmazın temlikinde kullanılan ... 14. Noterliğinin 31.03.1998 tarih 16967 yevmiye nolu vekaletnamede fotoğrafı bulunan ...’ın davacıların mirasbırakanı olup olmadığının tanıklara sorulması, vekaletnamelerdeki nüfus kayıtlarının davacıların mirasbırkanın nüfus kayıtları ile karşılaştırılması, tespit ve tescile esas alınan tüm dayanak belgelerin incelenmesi, toplanan ve toplanacak deliller birlikte değerlendirilip sonucuna göre bir karar verilmesi gerekirken eksik inceleme ile yetinilerek yazılı şekilde karar verilmesi doğru değildir. ' gerekçesiyle bozulmuş, bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne karar verilmiştir.
+Karar, davalı vekili tarafından süresinde temyiz edilmiş olmakla, Tetkik Hakimi ...’un raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp, düşünüldü.
+-KARAR-
+Hükmüne uyulan bozma kararında gösterildiği şekilde işlem yapıldığına özellikle 1371 parsel sayılı taşınmaza ilişkin hükümde tapu kaydındaki baba adının maddi hata sonucu "..." yazıldığı ancak doğru şekilde "..." olarak düzeltilmesi doğru olduğuna göre; davalının yerinde bulunmayan temyiz itirazının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13. maddesinin j. Bendi gereğince davalıdan harç alınmasına yer olmadığına
+09.11.2020 tarihinde oybirliğiyle karar verildi.
