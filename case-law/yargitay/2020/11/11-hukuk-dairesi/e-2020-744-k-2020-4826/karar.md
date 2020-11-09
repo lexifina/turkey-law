@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2020/744 E. , 2020/4826 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 3. Fikri ve Sınaî Haklar Hukuk Mahkemesince verilen 19.04.2018 tarih ve 2017/340 E. - 2018/151 K. sayılı kararın davacı vekili tarafından istinaf edilmesi üzerine , istinaf isteminin esastan reddine dair Ankara Bölge Adliye Mahkemesi 20. Hukuk Dairesi'nce verilen 15.11.2019 tarih ve 2018/1652 E. - 2019/1152 K. sayılı kararın Yargıtay'ca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı şirketin 2016/77690 sayılı "torku taze meyve bahçem" ibareli marka başvurusuna, müvekkilinin başvuru konusu ibarenin 556 sayılı KHK’nın 7/1-c ve 7/1-f maddelerine aykırı olduğundan bahisle itiraz ettiğini, itirazın nihai olarak YİDK tarafından reddedildiğini ileri sürerek, davaya konu YİDK kararının iptaline ve başvuruya konu markanın hükümsüz kılınmasına karar verilmesini istemiştir.
+Davalı Kurum vekili, kurum kararının usul ve yasaya uygun olduğunu savunarak, davanın reddini istemiştir.
+Davalı şirket vekili, davanın reddini istemiştir.
+İlk derece mahkemesince, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, dava konusu başvurunun 556 sayılı KHK'nın 7/1-c maddesi kapsamında reddi koşullarının oluşmadığı, aynı KHK'nın 7/1-f maddesi kapsamında da başvurunun reddi koşullarının bulunmadığı, davalı başvurusunun kötü niyetle yapıldığının ispatlanamadığı gerekçesiyle davanın reddine karar verilmiştir.
+Karara karşı davacı vekilince istinaf kanun yoluna başvurulmuştur.
+İstinaf mahkemesince yapılan yargılama sonucunda, davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kuralları gözetildiğinde İlk Derece Mahkemesince verilen kararda bir isabetsizlik olmadığının anlaşılmasına göre yapılan istinaf başvurusunun HMK'nın 353/b-1 maddesi uyarınca Bölge Adliye Mahkemesince esastan reddine ilişkin kararın usul ve yasaya uygun olduğu kanısına varıldığından Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,aşağıda yazılı bakiye 10,00 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 09.11.2020 tarihinde kesin olarak oybirliğiyle karar verildi.
