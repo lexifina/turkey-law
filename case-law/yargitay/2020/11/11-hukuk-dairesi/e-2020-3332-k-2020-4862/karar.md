@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2020/3332 E. , 2020/4862 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 8. Asliye Ticaret Mahkemesince bozmaya uyularak verilen 29/05/2018 tarih ve 2017/306-2018/374 sayılı kararın Yargıtayca incelenmesinin taraf vekilleri tarafından istenildiği ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+1- 5219 sayılı Kanun ile yapılan değişiklik sonucu Hukuk Usulü Muhakemeleri Kanununun (HUMK) 427. maddesinde öngörülen kesinlik sınırı, 5236 sayılı Kanunun 19'uncu maddesiyle HUMK’a eklenen Ek-Madde 4’te öngörülen yeniden değerleme oranı da dikkate alındığında 2018 yılı için 2.590,00 TL’dir.
+Davalılar tarafından temyize konu edilen miktarın 1.500,00 TL olması nedeniyle 29.05.2018 tarihli karar kesin niteliktedir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün ¾ sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay tarafından da temyiz isteminin reddine karar verilebilir.
+2- Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddi gerekmiştir.
+SONUÇ:Yukarıda (1) numaralı bentte belirtilen sebeplerle davalılar vekillerinin temyiz isteminin miktardan REDDİNE, (2) numaralı bentte belirtilen sebeplerle davacı vekilinin temyiz itirazlarının reddi ile hükmün ONANMASINA, aşağıda yazılı bakiye 18,50 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, ödedikleri peşin temyiz harcının istekleri halinde temyiz eden davalılara iadesine, 09/11/2020 tarihinde oybirliğiyle karar verildi.
