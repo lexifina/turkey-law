@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2018/12981 E. , 2020/15928 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı Kanuna muhalefet
+HÜKÜM : Sanıklar ..., ..., ... hakkında beraat, sanık ... hakkında hükümlülük, erteleme, müsadere, aracın müsaderesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+O yer Cumhuriyet Savcısının 18.11.2014 tarihli süre tutum dilekçesinde, mütalaaya aykırı olarak verilen kararın temyiz edileceği belirtilmiş olması karşısında, 09.07.2014 tarihli duruşmada sunulan esas hakkında mütalaaya göre temyizinin kapsamı belirlenerek o yer Cumhuriyet Savcısının ve katılan ... vekilinin temyiz talebinin incelenmesinde;
+Sanıklar hakkında isnat edilen eylem için öngörülen cezanın türü ve miktarı açısından 5237 sayılı TCK'nun 66/l-e ve 67/4. maddelerinde öngörülen olağanüstü zamanaşımının 12 yıl olduğu, suçun 23.05.2007 tarihinde işlendiği, suç tarihinden itibaren olağanüstü dava zamanaşımının temyiz inceleme gününde tamamlanmış bulunduğu anlaşıldığından, sanıklar hakkındaki hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi gereğince BOZULMASINA, anılan maddeler ve 5271 sayılı CMK'nun 223/8. maddesi gereğince kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, dava konusu kaçak eşyanın 23.10.2007 tarihinde tasfiyesine karar verildiğinin anlaşılması karşısında, tasfiye edilmiş ise tasfiye bedelinin hazine adına irad kaydına, tasfiye edilmemiş ise 5607 sayılı Yasanın 13/1. maddesi yollamasıyla 5237 sayılı TCK’nun 54/4. maddesi uyarınca MÜSADERESİNE, suçta kullanılan nakil araçlarının müsaderesine yer olmadığına, hak sahiplerine iadesine, araçlar üzerindeki şerhin kaldırılmasına, 09.11.2020 tarihinde oy birliğiyle karar verildi.
