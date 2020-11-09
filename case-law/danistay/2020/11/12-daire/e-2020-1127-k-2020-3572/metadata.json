@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "12. Daire",
+  "chamber_as_listed": "12. Daire",
+  "esas_no": "2020/1127",
+  "karar_no": "2020/3572",
+  "decision_date": "2020-11-09",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=643391100",
+  "source_id": "643391100",
+  "source_sha256": "e97b74de75b52e45920f1fede038e41e3ddfd68bf3ee713e8d9519bb7e9cfefd",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:643391100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
