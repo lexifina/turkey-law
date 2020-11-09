@@ -1,0 +1,15 @@
+14. Hukuk Dairesi 2018/2688 E. , 2020/7002 K.
+
+"İçtihat Metni" 14. Hukuk Dairesi
+
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki ortaklığın giderilmesi davasından dolayı mahal mahkemesinden verilen hüküm bir kısım davalılar vekilleri tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+_ K A R A R _
+7201 sayılı Tebligat Kanununun 25. maddesinde yabancı memlekette tebligat usulü düzenlenmiştir. Anılan madde hükmüne göre “Yabancı memlekette tebliğ o memleketin salahiyetli makamı vasıtasıyla yapılır. Bunun için anlaşma veya o memleket kanunları müsait ise, o yerdeki Türkiye siyasi memuru veya konsolosu tebligat yapılmasını salahiyetli makamdan ister. Kendisine tebliğ yapılacak kimse Türk vatandaşı olduğu takdirde tebliğ o yerdeki Türkiye siyasi memuru veya konsolosu vasıtasıyla da yapılabilir. Yabancı memleketlerde bulunan kimselere tebliğ olunacak evrak, tebligatı çıkaran merciin bağlı bulunduğu vekâlet vasıtasıyla Dışişleri Bakanlığına, oradan da memuriyet havzası nazarı itibare alınarak ilgili Türkiye Elçiliğine veya Konsolosluğuna gönderilir. Şu kadar ki, Dışişleri Bakanlığının aracılığına lüzum görülmeyen hallerde tebligat evrakı, ilgili Bakanlıkça doğrudan doğruya o yerdeki Türkiye Büyükelçiliğine veya Başkonsolosluğuna gönderilebilir.”
+Öte yandan, 7201 sayılı Tebligat Kanununun "İlanen tebligat" kenar başlıklı 28. maddesinde, "Adresi meçhul olanlara tebligat ilanen yapılır.
+Yukarıdaki maddeler mucibinde tebligat yapılamayan ve ikametgahı, meskeni veya işyeri de bulunmayan kimsenin adresi meçhul sayılır.
+Adresin meçhul olması halinde keyfiyet tebliğ memuru tarafından mahalle veya köy muhtarına şerh verdirilmek suretiyle tesbit edilir. (Değişik ikinci cümle: 19/3/2003-4829/9 md.) Bununla beraber tebliği çıkaran merci, muhatabın adresini resmî veya hususi müessese ve dairelerden gerekli gördüklerine sorar ve zabıta vasıtasıyla tahkik ve tespit ettirir.
+Yabancı memleketlerde oturanlara ilanen tebligat yapılmasını icabettiren ahvalde tebliği çıkaran merci, tebliğ olunacak evrak ile ilan suretlerini yabancı memlekette bulunan kimsenin malüm adresine ayrıca iadeli taahhütlü mektupla gönderir ve posta makbuzunu dosyasına koyar" hükmüne yer verilmiştir.
+Yapılan bu genel açıklamalardan sonra somut olaya gelince; gerekçeli karar tebliğ edilirken mahkemece yurt dışında ikamet eden davalılar ...ile ...’un tebliğ evrakları birbirine karıştırılarak gönderilmiş, bu hususun anlaşılmasının ardından bu defa sehven Yusuf’a hiç tebligat yapılmamış, Nuri’ye ise belirtilen adreste oturmadığından tebligat yapılamamıştır. Yine yurt dışında ikamet eden davalı ...’un tebliğ evrakını teslim almadığından gerekçeli kararın kendisine tebliğ edilemediği anlaşılmıştır.
+Bu nedenlerle, anılan davalılara yapılan bu tebligatlar usulsüz olup gerekçeli kararın, davalıların öncelikle bilinen yurtdışı adreslerine 7201 sayılı Tebligat Kanunu hükümlerine uygun şekilde tebliğinin sağlanması, olmadığı takdirde ilanen tebligat usulünün işletilmesi ve temyiz süresinin dolması da beklendikten sonra Dairemize gönderilmesi için dosyanın MAHKEMESİNE İADESİNE, 09.11.2020 tarihinde oy birliğiyle karar verildi.
