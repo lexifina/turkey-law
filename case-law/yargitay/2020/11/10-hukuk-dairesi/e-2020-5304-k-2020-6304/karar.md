@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2020/5304 E. , 2020/6304 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, bozmaya uyularak ilâmında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davalılardan Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Eldeki davada mahkemece ilk kez verilen 15.06.2016 tarihli karar, Dairemizin 22.03.2018 günlü ve 2016/17355 - 2018/2630 E. - K. sayılı bozma ilamı ile “Mahkemece yapılacak iş; ilgili Ticaret Sicilinden davalı işyerine ait tüm kayıtlar celbedilip, davacının ... Caddesinde bulunan ... Giyim Mağazasında geçen çalışmalarına yönelik bu işyerinin kime ait olduğu tespit edilip, bu işyeri ile davalı işyeri arasında bağlantı olup olmadığı araştırılmalı, bağlantı olması durumunda bu işyerine ait işyeri kayıtları ve bordrolar getirtilerek kayıtlara geçen tanıklar dinlenilmeli ve giderek nizalı dönemin tamamında çalışması bulunan kayıtlı ve tarafsız tanıklar saptanarak bunların bilgilerine başvurmak, tanık olarak ifadesine başvurulanların hizmet cetvellerini Kurumdan istemek, bordolarda adı geçen kişilerin adreslerinin tespit edilememesi veya beyanları ile yetinilmediği takdirde, ..., zabıta, maliye, meslek odası aracılığı ve muhtarlık marifetiyle işyerine o tarihte komşu olan diğer işyerlerinde uyuşmazlık konusu dönemde çalıştığı tespit edilen kayıtlı komşu işyeri çalışanları; yoksa işyeri sahipleri araştırılıp tespit edilerek çalışmanın niteliği ile gerçek bir çalışma olup olmadığı yönünde yöntemince beyanlarını almak ve gerçek çalışma olgusunu somut ve inandırıcı bilgilere dayalı şekilde ortaya koyduktan sonra sonucuna göre karar vermekten ibarettir.” şeklindeki gerekçeyle bozulmuştur.
+Bozmaya uyulduğu halde, bozma gerekleri yerine getirilmemiştir. 09.05.1960 gün ve 21/9 sayılı İçtihadı Birleştirme Kararı uyarınca bozma kararına uyan mahkeme artık bozma kararı gereğince işlem yapmak ve hüküm vermek zorundadır.
+Mahkemece, Dairemizin 22.03.2018 günlü ve 2016/17355-2018/2630 E. - K. sayılı bozma ilamında belirtildiği şekilde araştırma yapılarak sonucuna göre bir karar verilmesi gerekirken, eksik araştırma ve inceleme ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalılardan Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 09/11/2020 gününde oybirliğiyle karar verildi.
