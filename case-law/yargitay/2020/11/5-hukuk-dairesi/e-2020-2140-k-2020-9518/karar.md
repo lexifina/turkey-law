@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2020/2140 E. , 2020/9518 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusunun reddine, davalılar vekilinin kabulü üzerine ... Bölge Adliye Mahkemesi 6. Hukuk Dairesince istinaf isteminin kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare vekilinin istinaf başvurusunun reddine, davalılar vekilinin istinaf başvurusunun ise kabulü ile ... Bölge Adliye Mahkemesi 6. Hukuk Dairesince HMK'nun 353/1-b-2 maddesi uyarınca ilk derece mahkemesinin kararı kaldırılmak suretiyle yeniden hüküm kurulmuş, bu karar taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; taraf vekillerince süresinde yapılan istinaf başvurusunun kabulü ile... Asliye Hukuk Mahkemesinin 18/04/2019 gün ve 2018/365- 2019/130 sayılı kararı ortadan kaldırılıp arazi niteliğindeki Çorum ili... ilçesi Kırankışla köyü ... ada ...,... ve ... parsel sayılı taşınmazlara Kamulaştırma Kanununun 11/1-f maddesi uyarınca gelir metodu esas alınarak değer biçilmesine ve tespit edilen bedelin davacı idarenin kıymet takdir komisyonu raporunda belirlenen kısmının hükmün kesinleşmesi beklenmeden, kalan kısmının ise Kamulaştırma Kanununun 7139 sayılı Kanun ile değişik 10. maddesi uyarınca karar kesinleştiğinde davalı tarafa ödenmek üzere bloke edilmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı
+HMK'nun 353/1-b-1 maddesi uyarınca esastan reddi ile gerekçeli kararın hüküm fıkrasının tescil ve vekalet bendinin 6100 sayılı HMK'nun 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Bu nedenle davacı idare vekilinin temyiz itirazları yerinde değildir.
+Davalı vekilinin temyizine gelince;
+Kıymet takdirinde belirlenen ve davalılara ödenmesine karar verilen bedele 30.01.2018 tarihinden karar tarihine, fark bedele ise karar kesinleşinceye kadar yasal faiz işletilmesi gerektiğinin düşünülmemesi,
+Doğru değilse de bu yanılgının giderilmesi yeniden yargılama yapmayı gerektirmediğinden;
+... Bölge Adliye Mahkemesi 6. Hukuk Dairesinin 2019/3510 E. 2019/3555 K. sayılı kararının hüküm fıkrasınına ayrı bir bent olarak (İdarenin kıymet takdirinde belirlediği bedel olan 162.627,65 TL’ye 30.01.2018 tarihinden karar tarihi olan 18.04.2019’a, fark bedel 202.165,33 TL’ye ise 30.01.2018 tarihinden karar kesinleşinceye kadar faiz işletilmesine) yazılmasına,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca bu şekli ile DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi'ne GÖNDERİLMESİNE, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, davacı idare harçtan muaf olduğundan harç alınmamasına 09/11/2020 gününde oybirliğiyle karar verildi.
