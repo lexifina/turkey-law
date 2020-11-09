@@ -1,0 +1,17 @@
+14. Hukuk Dairesi 2016/17860 E. , 2020/6981 K.
+
+"İçtihat Metni" 14. Hukuk Dairesi
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 11.10.2012 gününde verilen dilekçe ile tapu iptali ve tescil talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 31.03.2016 günlü hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün evrak incelenerek gereği düşünüldü:
+K A R A R
+Dava, gayrimenkul satış vaadi sözleşmesinden kaynaklanan tapu iptali ve tescil istemine ilişkindir.
+Davacı vekili, davacının bir kısım davalılardan ve bir kısım davalıların murisinden dava konusu ... ili, ... ilçesi 7909 ada 11 parsel sayılı taşınmazdaki miras hak ve hisselerinin tamamını düzenleme şeklindeki 08.03.1996 ve 07.08.1997 tarihli taşınmaz satış vaadi sözleşmeleri ile satın aldığını belirterek, tapu iptali ve tescil istemiştir.
+Bir kısım davalılar, davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne, ... ili, ... ilçesi, ... Mahallesi, 7909 ada, 11 parseldeki tapu kaydı maliklerinin iptali ile Hüseyin ve Fatma'dan olma 16.07.1954 doğumlu ... adına tesciline karar verilmiştir.
+Hükmü, davalı ... temyiz etmiştir.
+Kaynağını Türk Borçlar Kanununun 29. maddesinden alan taşınmaz satış vaadi sözleşmeleri, Türk Borçlar Kanununun 237. maddesi ile Türk Medeni Kanununun 706. ve Noterlik Kanununun 89. maddesi hükümleri uyarınca noter önünde re’sen düzenlenmesi gereken, bir başka anlatımla geçerliliği resmi şekil şartına bağlı kılınan, tam iki tarafa borç yükleyen ve kişisel hak sağlayan sözleşme türüdür. Vaat alacaklısı, taşınmaz satış vaadi sözleşmesi ile mülkiyet devir borcu yüklenen satıcıdan edim yerine getirilmediğinde Türk Medeni Kanununun 716. maddesi uyarınca açacağı tapu iptali ve tescil davasında borcun hükmen yerine getirilmesini isteyebilir.
+Satış vaadi sözleşmesinden kaynaklanan tapu iptal ve tescil davalarının kabulü için aranacak ilk husus, sözleşmenin ifa olanağının bulunup bulunmadığıdır. Elbirliği ortaklığına (iştirak halinde mülkiyete) konu bir taşınmazda elbirliği ortaklarından birinin, miras payını, ortaklık dışı bir kişiye satmayı vaat etmesi halinde sözleşme bir taahhüt muamelesi olarak geçerlidir. Ancak elbirliği ortaklığı çözülünceye kadar sözleşmenin ifa olanağının varlığından söz edilemez. Fakat elbirliği ortaklığına dahil paydaşlar arasında gayrimenkul satış vaadi sözleşmesi yapılmışsa iştirak bozulmamak kaydıyla satıcı elbirliği ortağının payının alıcı elbirliği ortağının payına ilave edilmek suretiyle satış vaadi sözleşmesinin ifa olanağı vardır.
+Somut olaya gelince; dava konusu taşınmazın 76/1464 hissesi davalıların murisi İsmail oğlu Adil, 76/1464 payı ise bir kısım davalıların murisi .... adına halen tapuda elbirliği mülkiyeti rejimine tabidir. Davacının taşınmazdaki elbirliği ortaklarından olmadığı, başka bir deyişle davacının tereke dışında üçüncü bir kişi olduğu anlaşılmaktadır. Dava konusu taşınmaz elbirliği mülkiyeti rejimine tabi olup sözleşmenin ifa olanağı bulunmamaktadır. İfa olanağı bulunmayan tapu kaydı esas alınarak tescil hükmü kurulması doğru görülmemiş, hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı ...'nin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere 09.11.2020 tarihinde oy birliği ile karar verildi.
