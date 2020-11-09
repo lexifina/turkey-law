@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2018/6922 E. , 2020/6894 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Elatmanın Önlenmesi, Ecrimisil
+
+KARAR
+
+Kabul ile sonuçlanan davada, davalılar vekili Yerel Mahkeme hükmünü temyiz etmiş ise de; sadece maktu harç yatırmakla yetinmiştir.
+Temyiz harcının kaynağı, 6100 sayılı HMK'nin Geçici 3. maddesi yollamasıyla uygulanması gereken HUMK'un 434/2 maddesi ile 10.05.1965 tarihli ve 1965/1-1 sayılı Yargıtay İçtihadı Birleştirme Kurulu kararıdır. Bu İçtihadı Birleştirme Kurulu kararına göre, temyiz yoluna başvurmada maktu ilam harcının tamamının ya da nispi ilam harcının dörtte birinin peşin olarak alınması gerekir. Davanın kabulüne ilişkin hükmü temyiz eden davalılar vekilinin nispi temyiz harcı yerine maktu temyiz harcı yatırdığı anlaşıldığından, nispi harca tabi davalarda hükmü temyiz eden tarafın, Mahkemece, hüküm altına alman karar ve ilam harcının dörtte birini peşin olarak yatırması gerektiğinden 25.01.1985 tarihli ve 5/1 sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı ve 6100 sayılı HMK'nin Geçici 3. maddesi yollamasıyla uygulanması gereken HUMK'un 434/3.maddesi gereğince, nispi ilam harcını yatırması için adına muhtıra çıkarılması, verilecek 7 günlük kesin süre içerisinde nispi ilam harcının yatırılması aksi halde temyizden vazgeçmiş sayılacağı hususunun muhtırada belirtilmesi, verilen kesin süre içinde nispi ilam harcının yatırılmaması halinde Mahkemece başvurunun yapılmamış sayılmasına karar verileceği konusunda aynı biçimde muhtırada uyarı yapılması, tebliğ tarihinden itibaren 7 günlük kesin sürenin dolmasının beklenmesi, verilen kesin süre içinde harcın yatırılmaması halinde ise, Mahkemece, kararın temyiz edilmemiş sayılmasına karar verilmesi, yatırılması halinde dosyanın temyiz incelemesi için Dairemize gönderilmek üzere dosyanın Mahal Mahkemesine GERİ ÇEVRİLMESİNE, 09.11.2020 tarihinde oy birliğiyle karar verildi.
