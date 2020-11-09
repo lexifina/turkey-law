@@ -1,0 +1,22 @@
+8. Hukuk Dairesi 2018/6515 E. , 2020/6897 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Hakem Sıfatı İle)
+DAVA TÜRÜ : Elatmanın Önlenmesi Ve Yıkım
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün davalı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+K A R A R
+
+Davacı vekili, dava konusu 30 ada 113 parsel sayılı taşınmazın Hazineye ait olup davalı ... tarafından beton duvar örmek ve yol çalışması yapılmak suretiyle işgal edildiğini belirterek elatmanın önlenmesi ve kal isteminde bulunmuştur.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece; 3533 sayılı Yasa’nın 1. maddesi uyarınca hakem sıfatıyla yargılama yapılıp davanın kabulüne karar verilmiştir. Hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dava, elatmanın önlenmesi ve kal isteğine ilişkindir.
+Dosya içeriğinden ve toplanan delillerden; ecrimisile konu 30 ada 113 parsel sayılı taşınmazın “ Arsa” cinsi ile “ Maliye Hazinesi” adına kayıtlı olduğu, davalının kayıttan ve mülkiyetten kaynaklanan bir hakkının bulunmadığı görülmektedir.
+Bir hak üzerinde uyuşmazlığa düşmüş olan iki tarafın anlaşarak, bu uyuşmazlığın çözümlenmesini özel kişi veya kişilere bırakmalarına ve uyuşmazlığın bu özel kişi veya kişiler tarafından incelenip karara bağlanmasına tahkim denir.
+Kural olarak taraflar bir uyuşmazlığın çözümlenmesi için hakeme başvurmaya mecbur değildirler. Ancak, bazı hallerde bir uyuşmazlığın çözümlenmesi için hakeme başvurmak zorunludur ki; buna zorunlu tahkim denir.
+Tahkimin hangi hallerde zorunlu olduğu, özel bir kanun hükmü ile belirlenir.
+Mecburi tahkim hallerinden birinin düzenlendiği; 3533 Sayılı Umumi Mülhak ve Hususi Bütçelerle İdare Edilen Daireler ve Belediyelerle Sermayesinin Tamamı Devlete veya Belediye veya Hususi İdarelere Ait Daire ve Müesseseler Arasındaki İhtilafların Tahkim Yol ile Halli Hakkında Kanun'un 1. maddesi hükmünde açıkça; “Umumi, mülhak ve hususi bütçelerle idare edilen daireler ve belediyelerle sermayesinin tamamı devlete veya belediyeye veya umumi idarelere ait olan daire ve müesseseler arasında çıkan ihtilaflardan adliye mahkemelerinin vazifesi dahilinde bulunanları, bu kanunda yazılı tahkim usulüne göre halledilir." düzenlemesine yer verilmiştir.
+03.07.2003 tarihli 4916 sayılı Kanun'un 24. maddesi ile değişik aynı Kanun'un 4. maddesi ise de; “ Katma bütçe ile idare edilen daireler, belediyeler, özel bütçe ile idare olunan veya sermayesinin tamamı Devlet, belediye veya özel idarelere ait olan daire ve müesseselerin veya bu daire ve müesseselerden biriyle ikinci maddede yazılı dairelerden biri arasında çıkan uyuşmazlıklar, bulunduğu yerin ve taşınmaza ilişkin uyuşmazlıklarda, taşınmazın aynına yönelik olanlar hariç olmak üzere o taşınmazın bulunduğu yerin ve taraflar değişik yerlerde bulunuyorlarsa davalı durumunda olan daire veya müessesenin ve davalılar birden çok olduğu takdirde bunlardan birinin bulunduğu yerin yüksek dereceli hukuk mahkemesi başkanı veya hakimi tarafından hakem sıfatıyla çözümlenir.” hükmünü içerir.
+Somut olayda uyuşmazlığın taşınmazın aynına yönelik olduğu tartışmasızdır. Öte yandan görev kuralları kamu düzeni ile ilgili olup, re’sen (kendiliğinden) dikkate alınması zorunludur. Tarafların görevli mahkemeyi belirlemek gibi hukuken korunur bir haklarının bulunmayacağı, başka bir ifadeyle kamu düzenine ilişkin görev kaidesinin taraflarca belirlenemeyeceği ve bu belirlemeye itibar edilemeyeceği kuşkusuzdur.
+Hal böyle olunca, Mahkemece, 3533 sayılı Kanun'un 4. maddesi dikkate alınarak uyuşmazlığın (genel yargı yeri) Asliye Hukuk Mahkemesinde çözümlenmesi gerektiği gerekçesi ile görevsizlik kararı verilmesi gerekirken, hakem sıfatı ile incelenerek sonuca gidilmiş olması doğru değildir.
+SONUÇ: Davalı vekilinin temyiz itirazları yukarıda belirtilen nedenlerle yerinde olduğundan kabulü ile Yerel Mahkeme hükmünün açıklanan nedenlere hasren 6100 sayılı HMK'nin Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'un 428. maddesi uyarınca BOZULMASINA, Bozma nedenine göre davalı vekilinin diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, taraflarca HUMK'un 440/1 maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, peşin harcın istek halinde temyiz edene iadesine, 09.11.2020 tarihinde oy birliğiyle karar verildi.
