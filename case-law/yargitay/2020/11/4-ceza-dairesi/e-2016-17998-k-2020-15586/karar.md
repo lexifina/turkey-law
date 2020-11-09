@@ -1,0 +1,14 @@
+4. Ceza Dairesi 2016/17998 E. , 2020/15586 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret, yaralama
+HÜKÜMLER : Beraat, ceza verilmesine yer olmadığı, mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre sanık ... hakkında müşteki ...'i kasten yaralama suçundan verilen hükmün açıklanmasının geri bırakılmasına dair karara yönelik itirazda bulunulduğu, itirazın ise mahallinde merciince değerlendirildiği belirlenerek dosya görüşüldü;
+A-Sanık ... hakkında müşteki ...'e yönelik yaralama; sanık ... hakkında müştekiler ..., ... ve ...'e yönelik yaralama suçlarına ilişkin kararlarda öngörülen cezaların nitelik ve niceliklerine göre, verildikleri tarih itibariyle hükümlerin temyiz edilemez olduğu anlaşıldığından, 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK’nın 317. maddeleri uyarınca sanıklar ... ve ...'nın tebliğnameye uygun olarak, TEMYİZ İSTEKLERİNİN REDDİNE,
+B-Sanık ... hakkında katılanlar ...'ya yönelik tehdit ve ...'ya yönelik tehdit ve yaralama suçlarından kurulan beraat kararları ile sanıklar ... ve ... hakkında katılan ...'ya yönelik hakaret suçlarından verilen ceza verilmesine yer olmadığı kararlarının temyiz incelemesinde;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Eylemlere, yükletilen suçlara ve ceza verilmesine yer olmadığı kararlarına yönelik, katılanlar ... ve ... ile katılan ... vekilinin temyiz iddiaları yerinde görülmediğinden, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKÜMLERİN ONANMASINA,
+C-Sanık ... hakkında katılanlar ... ve ...'ya yönelik hakaret suçundan verilen ceza verilmesine yer olmadığına dair kararlara yönelik temyize gelince;
+02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanık ...'a isnat edilip, hakkında beraat kararı verilen TCK'nın 106/1. maddesi kapsamındaki tehdit suçunun uzlaştırma kapsamında bulunduğu, hakaret suçu yönünden ise CMK'nın 253/3. maddesinde engel bulunduğu gözetilerek yeni düzenleme karşısında, hakaret suçu yönünden uzlaşma önerisinde bulunulması gerektiği anlaşılmış olmakla, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre, sanık ...'ın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan ... ile ... vekilinin ileri sürdüğü nedenler yerinde görülmekle, tebliğnameye aykırı olarak, başkaca yönleri incelenmeksizin, HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 09/11/2020 tarihinde oy birliğiyle karar verildi.
