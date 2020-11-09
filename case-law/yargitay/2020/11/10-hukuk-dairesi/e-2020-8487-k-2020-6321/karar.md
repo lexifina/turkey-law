@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2020/8487 E. , 2020/6321 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, istinaf mahkemesinin gönderme kararına uyularak yapılan yargılama sonucunda davanın reddine karar verilmiştir.
+Hükmün, davacı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+6100 sayılı HMK'nun 373/4 maddesi; "Yargıtayın bozma kararı üzerine İlk Derece Mahkemesince bozmaya uygun olarak karar verildiği takdirde, bu karara karşı temyiz yoluna başvurulabilir." hükmünü, geçici 3/2 maddesi ise; "Bölge adliye mahkemelerinin göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanunun 26.09.2004 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ilâ 454 üncü madde hükümlerinin uygulanmasına devam olunur. Bu kararlara ilişkin dosyalar Bölge Adliye Mahkemelerine gönderilemez." hükmünü içermektedir.
+Yukarıda açıklanan Yasa maddelerinin düzenleniş amacı, Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce verilen kararlara karşı Yargıtay yoluna başvurulmasını ve karar kesinleşinceye kadar kanun yolu denetiminin Yargıtay tarafından yapılmasını sağlamaktır. Diğer bir anlatımla, Yargıtay’ın verdiği bozma kararları üzerine verilen kararların tekrar Yargıtay denetiminden geçmesi, eş söyleyişle Yargıtay kararının istinaf yolu ile denetlenmesinin önüne geçilmesi amaçlanmıştır.
+5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 25 ve Geçici 2. maddeleri uyarınca kurulan Bölge Adliye Mahkemeleri, 07.11.2015 tarih ve 29525 sayılı Resmi Gazete'de yayımlanan karar ile 20.07.2016 tarihinden itibaren tüm yurtta göreve başlamıştır.
+Somut uyuşmazlıkta; Mahkemece verilen 01.01.2017 tarihli ilk karara ilişkin istinaf talebi Bölge Adliye Mahkemesince kabul edilerek, kaldırılmış ve davanın yeniden görülmesi için mahkemesine iade edilmiş olup, mahkemece verilen 26.12.2019 tarihli ikinci kararda "yargıtay temyiz yolu açık olmak üzere" hüküm tesis edilmiştir. Ancak, 01.01.2017 tarihli karar, Batman 1.İş Mahkemesinin kararı olup, yukarıda yer alan mevzuat uyarınca bu karar ile ilgili olarak Yargıtay’ın bir denetimi söz konusu değildir.
+Bu itibarla, 26.12.2019 tarihinde verilen ve daha önce Yargıtay denetiminden geçmeyen kararın kanun yolu denetimi ''İstinaf'' olup, görevli merciinin Bölge Adliye Mahkemesi olduğu anlaşıldığından, dosyanın Bölge Adliye Mahkemesi'ne gönderilmek üzere ilk derece mahkemesine İADESİNE, 09.11.2020 gününde oybirliğiyle karar verildi.
