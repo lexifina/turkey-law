@@ -1,0 +1,19 @@
+11. Ceza Dairesi 2017/3087 E. , 2020/6642 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Mahkumiyet
+
+Sanıklar ... ve ... hakkında 2009-2010 takvim yıllarına ilişkin sahte fatura düzenleme suçlarından, ... ve ... hakkında 2010 ve 2011 takvim yıllarına ilişkin sahte fatura düzenleme suçlarından verilen mahkumiyet kararlarına yönelik temyiz taleplerinin incelenmesinde;
+Sanıklar hakkında "2009-2010-2011" takvim yıllarında sahte fatura düzenleme suçlarından açılan kamu davalarında; sanıklardan ...'nin suça konu faturaları düzenleyen şirketin ortağı ve yetkilisi olduğunu, ancak şirketten 2009 yılı bitmeden ayrıldığını; ...'nin şirketin yalnızca ortağı olduğunu ve 2009 yılı sonlarında ortaklıktan ayrıldığını; ...'nin şirkette 5-6 ay çalıştığını kendisini notere götürüp mahiyetini bilmeden pek çok belgeye imza attırdıklarını, şirket yetkilisi olduğunu bilmediğini; ...'nın ise ...isimli şahsın kendilerini sigortalı yapacağını söyleyerek notere götürdüğünü orada okumadan bazı evraklar imzaladığını şirket yetkilisi ve ortağı olduğunu bilmediğini savunarak suçlamaları reddetmeleri karşısında; maddi gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından;
+1-Sanıklar tarafından düzenlendiği iddia olunan kanaat oluşturacak sayıdaki fatura asıllarının, kullanan şirketlerden ve vergi dairesinden de sorulmak suretiyle temin edilerek dosyaya getirtilip faturaların sanıklara gösterilerek yazı ve imzaların kendilerine ait olup olmadığının sorulması, kendilerine ait olmadığını söylemeleri halinde; sanık ... tarafından ismi bildirilen ...isimli kişinin açık kimlik ve adres bilgilerinin tespiti ile tanık olarak çağrılması, duruşmada çekinme hakkı hatırlatıldıktan sonra faturalar gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması,
+2- Adem İnci'nin de faturalardaki yazı ve imzaların kendisine ait olmadığını söylemesi halinde sanıklar ve bu kişinin temin edilecek yazı ve imza örnekleri ile faturalardaki yazı ve imzaların kime ait olduğu hususunda bilirkişi incelemesi yaptırılması,
+3-Faturalardaki yazı ve imzaların sanıklara ya da ....ye ait olmadığının anlaşılması halinde ise;
+a)Faturaları kullandığı belirlenen mükellefler hakkında karşıt inceleme raporu düzenlenip düzenlenmediğinin ilgili vergi dairesinden sorulması, düzenlenmiş ise onaylı örneklerinin getirtilmesi,
+b)Aynı mükellefler hakkında dava açılıp açılmadığının araştırılması, dava açılmış ise dosyalarının getirtilip incelenerek ilgili belgelerin onaylı örneklerinin dosyaya alınması,
+c)Faturaları kullanan şirket yetkilileri veya kişilerin tanık sıfatıyla duruşmaya çağrılarak CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatıldıktan sonra sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıkları, sanıkları tanıyıp tanımadıkları ve faturaların düzenlenmesi konusunda sanıkların bir iştiraki bulunup bulunmadığının sorulması,
+4-Şirketi gerçekte idare eden kişinin kim olduğu, defter ve belgelerin kim tarafından muhafaza edildiği hususlarının gerektiğinde şirketin muhasebecisinin de araştırılıp çekinme hakları hatırlatılarak tanık sıfatıyla beyanlarının alınması ve şirketin beyannamelerinin kim tarafından verildiğinin de belirlenmesi,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile mahkûmiyet hükmü kurulması yasaya aykırı,
+5- Kabule göre de;
+a)5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıkların temyiz talepleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, 09/11/2020 tarihinde oy birliğiyle karar verildi.
