@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2018/418 E. , 2020/6692 K.
+
+"İçtihat Metni"MAHKEMESİ :Samsun Bölge Adliye Mahkemesi 6.Hukuk Dairesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davacılar vekilince istenmiş olmakla duruşma için tayin edilen 04.11.2020 Çarşamba günü taraflardan gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan sonra vaktin darlığından dolayı işin incelenerek karara bağlanması başka güne bırakılmış olup dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacılar vekili, davalının trafik sigortacısı olduğu aracı sevk ve idare eden davacıların eşi/babası ... 'ın yaptığı tek taraflı kazada öldüğünü, davacıların ölenin desteğinden yoksun kaldığını belirterek belirsiz alacak davası olarak açtıkları davada şimdilik 10.000,00 TL. maddi tazminatın kaza tarihinden işleyecek yasal faiziyle birlikte davalıdan tahsilini talep etmiş; 24.05.2017 tarihli artırım dilekçesiyle, toplam taleplerini 203.811,64 TL'ye yükseltmiştir.
+Davalı vekili, zararın teminat dışı olduğunu belirterek davanın reddini savunmuştur.
+İlk derece mahkemesince yapılan yargılama ve toplanan delillere göre; davanın kabulü ile davacı ... için 161.868,38 TL. ve ... için 41.943,26 TL olmak üzere toplam 203.811,64 TL tazminatın dava tarihinden işleyecek
+yasal faiziyle birlikte davalıdan tahsiline dair verilen hükme karşı, davalı vekili tarafından istinaf kanun yoluna başvurulmuştur.
+Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesi tarafından; desteğin idaresindeki araç için ZMSS poliçesinin ... döneminde düzenlendiği, yeni genel şartlar gereği davacıların zararının teminat dışı olduğu gözetilerek davanın reddine karar verilmesi gerekirken kabulüne karar verilmesinin hatalı olduğu gerekçesiyle, davalı vekilinin istinaf başvurusunun kabulüne, ilk derece mahkemesi kararının kaldırılması ve yeniden hüküm tesisi suretiyle, davanın reddine karar verilmiş; karar davacılar vekili tarafından temyiz edilmiştir.
+İlk derece mahkemesince verilen karara yönelik olarak davalı vekili tarafından yapılan istinaf başvurusu üzerine, HMK'nın 355 vd. maddeleri kapsamında yöntemince yapılan inceleme sonucunda Bölge Adliye Mahkemesi'nce esastan verilen nihai kararda, dosya kapsamına göre saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kurallarına aykırı bir yön olmadığı gibi, HMK'nın 369/1. ve 371. maddelerinin uygulanmasını gerektirici nedenlerin de bulunmamasına göre; usul ve yasaya uygun Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesi'nce verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA; dava dosyasının Bulancak Asliye Hukuk Mahkemesi'ne, Dairemiz karar örneğinin ise Samsun Bölge Adliye Mahkemesi 6. Hukuk Dairesi'ne gönderilmesine, duruşmada vekille temsil olunmayan davalı yararına vekalet ücreti takdirine yer olmadığına, aşağıda dökümü yazılı 23,00 TL kalan onama harcının temyiz eden davacılardan alınmasına 09/11/2020 gününde oybirliğiyle karar verildi.
