@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2020/7795 E. , 2020/9677 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtay'ca incelenmesi, davalı vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi gereği düşünüldü.
+- K A R A R -
+Dava dilekçesinde, ... İli, ... İlçesi, ... Mahallesi ... Sokak ... parsele kayıtlı ...-... nolu binalar arasında ki merdiven üzerine davalılarca inşa edilen asansörün taşınmaz ve ortak alanlar üzerinde yapı ruhsatnamesine ve imar mevzuatına, mimari projeye ve yönetim planına aykırı şekilde yaptığı ortak alana tecavüz niteliğindeki her türlü müdahalenin tespiti ile davalıların ortak alana müdahale ve yönetim planına aykırı nitelikteki her türlü davranışının kaldırılarak projeye uygun hale getirilmesi istenilmiştir.
+Mahkemece Açılan davanın kabulü ile, davacılar ve davalının ... İlçesi ... Mahallesi ... Tatil Sitesi ... parselde bulunan ... ve ... parsel sayılı taşınmazların bina çıkışından çıkan ortak alanda betonarme merdiven üzerine sonradan davalı tarafça yapılan engelli asansörünün 03/11/2017 tarihli bilirkişi raporunda belirtilen projeye aykırılığın kaldırılarak projesine uygun hale getirilmesine, KMK'nun 33. maddesi gereğince davalıya projeye aykırılıkları gidermesi için kararın kesinleşmesinden itibaren 30 gün süre verilmesine, karar verilmiş,hükmün davalı tarafça istinaf edilmesi üzerine ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi 2018/1706 esas, 2019/2392 karar sayılı ilamı ile davalının istinaf başvurusunun esastan reddine karar vermiş, hüküm davalılar vekili tarafından temyiz edilmiştir.
+Dava eski hale getirme istemine ilişkindir.
+Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere ve HMK 355. maddesindeki kamu düzenine aykırılık halleri resen
+gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş ve verilen kararda bir isabetsizlik görülmemiş olmasına göre yerinde olmayan bütün temyiz itirazlarının reddi ile usul ve yasaya uygun hükmün HMK 370/1. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 10/11/2020 gününde oybirliğiyle karar verildi.
