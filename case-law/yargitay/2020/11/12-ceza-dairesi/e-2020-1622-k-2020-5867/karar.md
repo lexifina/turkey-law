@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2020/1622 E. , 2020/5867 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 50/1-a, 52/2-3-4. maddeleri gereği mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre sanık müdafiinin kusur durumuna, ceza miktarına ve erteleme hükümlerinin uygulanması gerektiğine ilişkin temyiz itirazlarının reddine; ancak;
+...'ın çocuklarıyla birlikte komşusuna misafirliğe gittiği esnada, evin bahçesinde oyun oynamakta olan ...'ın 2 yaşındaki oğlu ...'nin, bahçeye 15 metre uzaklıkta sanığa ait 1,50 metre boyunda içi su dolu sulama havuzuna düşmesiyle, sanığın sulama havuzuna girişi önleyecek herhangi bir tedbir almayarak asli kusuruyla bir kişinin ölümüne sebebiyet verdiği olayda;
+1-) Sanık hakkında hükmedilen uzun süreli hapis cezasının adli para cezasına çevrilmesi sırasında uygulama maddesi olan TCK'nın 50/4. maddesi atfıyla 50/1-a maddesinin gösterilmemesi,
+2-) Sanık hakkında hükmedilen taksitli adli para cezasında, taksitlerinden birinin zamanında ödenmemesi halinde, geri kalan kısmın tamamının tahsiline karar verileceğinin ve ödenmeyen adli para cezasının hapis cezasına çevrileceğinin ihtarına yer verilmeyerek TCK'nın 52/4. maddesine aykırı davranılması,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususun aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün 5. fıkrasında bulunan ''50/1-a'' ibaresinin önüne ''TCK'nın 50/4. maddesi atfıyla'' ibaresinin eklenmesi ve yine aynı fıkrada ''24 Eşit taksit taksitte kendisinden tahsiline'' ibaresinden sonra taksitlerinden birinin zamanında ödenmemesi halinde, geri kalan kısmın tamamının tahsiline karar verileceğinin ve ödenmeyen adli para cezasının hapis cezasına çevrileceğinin ihtarına'' ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 10/11/2020 tarihinde oybirliğiyle karar verildi.
