@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/4057 E. , 2020/13548 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında hakkında yapılan yargılama sırasında; Ankara 5. Ağır Ceza Mahkemesiyle İstanbul Anadolu 13. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları, olayları ve suç tarihleri yönünden hukuki ve fiili irtibat bulunmadığı anlaşılmakla; davaların birlikte yürütülmesinde yarar görülmediğinden Ankara 5. Ağır Ceza Mahkemesinin 2019/247 Esas sayılı davası ile İstanbul Anadolu 13. Ağır Ceza Mahkemesinin 2018/955 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Ankara 5. Ağır Ceza Mahkemesinin 24/06/2020 gün ve 2019/247 Esas, 2020/128 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 10/11/2020 tarihinde oy birliğiyle karar verildi.
