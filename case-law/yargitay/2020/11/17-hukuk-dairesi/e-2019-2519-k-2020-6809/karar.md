@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2019/2519 E. , 2020/6809 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+-K A R A R-
+
+Davacılar vekili, davacıların murisi olan ... 'ın 04.11.2012 tarihinde trafik kazası sonucu vefat ettiğini, adı geçenin ortağı olduğu, Tüm Orman Ürünleri Mobilya San.Tic.Ltd.Şti ile davalı arasında 18.10.2012 tarihinde iş yeri ekstra sigorta poliçeleri düzenlendiğini, müvekkillerinin sigorta poliçesinde yer alan ölüm teminatı olan bedelin ödenmesi için davalıya başvurduklarını ancak ödeme yapılmadığını, bu nedenle alacağı tahsil etmek üzere İstanbul Anadolu 25. İcra Müdürlüğü'nün 2013/13200 ve 2013/13296 sayılı dosyalarından takip yapıldığını, davalının her hangi bir ödeme yapmayıp itiraz ettiğini, bu nedenle haksız itirazın iptali ile takibin devamı, %20 icra inkar tazminatı, masraf ve ücreti vekalete hükmedilmesi istemi ile iki ayrı takip dosyası yönünden ayrı ayrı dava açmış davalar arasında irtibat bulunduğundan mahkemece birleştirilmiştir.
+Davalı ... vekili, sigorta teminatının sigorta işyerinin mesai saatleri içinde geçerli olduğunu, miras bırakının 04/11/2012 tarihinde vefat edip bu tarihin pazar gününe denk geldiğini, pazar gününün işyeri mesai saati içinde olmadığını, bu nedenle itiraz edildiğini, haksız davanın reddine karar verilmesi talep edilmiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılamada; iddia, savunma ve toplanan delillere göre, hükmüne uyulan bozma ilamı uyarınca davacıların murisinin ölümüne neden olan olayın poliçe şartlarına göre riziko adresinde ve mesai saatleri içerisinde gerçekleşmediğinden davalı sigortacı şirketin sorumluluğunun buulnmadığı gerekçesiyel asıl ve birleşen davaların reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, bozmaya uygun karar verilmiş olmasına, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davacılar vekilinin tüm temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 34,30 TL fazla alınan harcın temyiz eden asıl ve birleşen davacılara geri verilmesine, 10/11/2020 gününde oybirliğiyle karar verildi.
