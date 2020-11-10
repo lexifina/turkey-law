@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2020/3634 E. , 2020/6770 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+5684 sayılı Sigortacılık Kanunu’nun 30/12. maddesinde “… Beş bin Türk Lirasının altındaki uyuşmazlıklar hakkında verilen hakem kararları kesindir. Beş bin Türk Lirası ve daha üzerindeki uyuşmazlıklar hakkında verilen hakem kararlarına karşı kararın Komisyonca ilgiliye bildiriminden itibaren on gün içinde bir defaya mahsus olmak üzere Komisyon nezdinde itiraz edilebilir… İtiraz talebi münhasıran bu talepleri incelemek üzere Komisyon tarafından teşkil edilen hakem heyetlerince incelenir… Bu uyuşmazlıklar hakkında bu madde uyarınca yapılan itiraz üzerine verilen karar kesindir. Kırk bin Türk Lirasının üzerindeki uyuşmazlıklar hakkında itiraz üzerine verilen kararlar için temyize gidilebilir. Ancak, tahkim süresinin sona ermesinden sonra karar verilmiş olması, talep edilmemiş bir şey hakkında karar verilmiş olması, hakemlerin yetkileri dahilinde olmayan konularda karar vermesi ve hakemlerin, tarafların iddiaları hakkında karar vermemesi durumlarında her hâlükarda temyiz yolu açıktır…” hükmü düzenlenmiştir.
+Somut olayda, talep edenin fazlaya ilişkin haklarını saklı tutarak açtığı davada Sigorta Tahkim Komisyonu tarafından başvuru sahibinin 2.167,07 TL talebinin kabulüne kesin olmak üzere karar verilmiştir. Anılan karar davalı vekili tarafından temyiz edilmiştir.
+Hakem heyeti kararlarına karşı itiraz taleplerinin Komisyon tarafından teşkil edilen itiraz hakem heyetince incelenmesi gerekli olup dosyada itiraz hakem heyeti kararı bulunmamaktadır. Temyiz incelemesi yapılabilmesi için öncelikle Tahkim Komisyonu İtiraz Hakem Heyetince bir karar verilmesi gerektiğinden, Hakem Heyetince verilen karara yönelik olarak Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince davalı vekilinin itirazı hakkında bir karar verilmesi, kararın temyiz edilmesi halinde temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 10.11.2020 tarihinde oybirliği ile karar verildi.
