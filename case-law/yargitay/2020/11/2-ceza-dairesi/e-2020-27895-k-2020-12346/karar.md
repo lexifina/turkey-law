@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2020/27895 E. , 2020/12346 K.
+
+"İçtihat Metni"
+Konut dokunulmazlığının ihlali suçundan sanık ...'in 5237 sayılı Türk Ceza Kanunu'nun 116/1 ve 39/1. maddeleri uyarınca 6 ay hapis cezası ile cezaladırılmalarına ilişkin ... 3. Asliye Ceza Mahkemesinin 20/01/2015 tarihli ve 2014/152 esas, 2015/35 sayılı kararını aleyhine Yüksek Adalet Bakanlığınca verilen 19/12/2019 gün ve 12268-2019 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 02/01/2020 gün ve 2019/135865 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Konut dokunulmazlığını ihlal etme suçundan sanık ...'in 5237 sayılı Türk Ceza Kanunu'nun 116/1 ve 39/1. maddeleri uyarınca 6 ay hapis cezası ile cezaladırılmalarına ilişkin ... 3. Asliye Ceza Mahkemesinin 20/01/2015 tarihli ve 2014/152 esas, 2015/35 sayılı kararını kapsayan dosya incelendi.
+Sanık hakkında verilen mahkûmiyet hükmü tekrar ele alınarak ... 3. Asliye Ceza Mahkemesinin 20/01/2015 tarihli ilamı ile kurulan mahkûmiyetin bütün neticeleriyle ortadan kaldırılmasına dair anılan Mahkemenin 27/01/2015 tarihli ve 2014/152 esas, 2015/35 sayılı ek kararının yok hükmünde olduğu değerlendirilerek yapılan incelemede,
+Dosya kapsamına göre, sanık hakkında ... 3. Asliye Ceza Mahkemesinin 20/01/2015 tarihli ve 2014/152 esas, 2015/35 sayılı kararı ile konut dokunulmazlığını ihlal etme suçundan mahkûmiyetine karar verildiği, ancak ... Cumhuriyet Başsavcılığınca düzenlenen 01/07/2014 tarihli ve 2013/2251 soruşturma, 2014/941 esas, 2014/489 sayılı iddianame ile sanık hakkında konut dokunulmazlığını ihlal etme suçundan dava açılmadığı gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediğinden 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+
+GEREĞİ DÜŞÜNÜLDÜ:
+Sanık ... hakkında aynı eylemin hırsızlık suçundan verilen 20/01/2015 tarihli ve 2014/152 E.- 2015/35 K. sayılı mahkûmiyet hükmü ile ilgili olarak daha önceden temyiz incelemesi yapan Yüksek Yargıtay 13. Ceza Dairesince, 08.05.2019 tarihli ve ... K. sayılı ilam ile kurulan mahkûmiyet hükmüne yönelik onama kararı verdiği anlaşılmakla; Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 10/11/2020 tarihinde oybirliğiyle karar verildi.
