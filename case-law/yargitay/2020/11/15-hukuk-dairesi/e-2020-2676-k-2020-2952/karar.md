@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2020/2676 E. , 2020/2952 K.
+
+"İçtihat Metni"Davacı ... Müh. İnş. Mad. Taah. Nak. Med. San. ve Tic. Ltd. Şti. ile davalılar ... Müh. İnş. San. ve Tic. Ltd. Şti. vs. arasındaki davadan dolayı ... 2. Asliye Ticaret Mahkemesi'nce verilen 11.03.2020 gün ve 2019/688 E.-2020/188 K. sayılı hükmün Yargıtayca incelenmesi taraf vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dairemizin 17.09.2018 tarih, 2017/2637 Esas ve 2018/3215 Karar sayılı ilâmına yerel mahkemece direnilmesi üzerine, direnme kararı taraflar vekili tarafından yasal süresi içerisinde temyiz edilmiş olup, 24.11.2016 tarih ve 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'la 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 373/5. fıkrası hükmü gereğince Dairemize gönderilmekle, Dairemizce yapılan incelemede yukarıda tarih ve numarası yazılı bozma kararının doğru olduğu ve direnme kararının yerinde olmadığı düşünüldüğünden temyiz incelemesi yapılmak üzere dosyanın Yargıtay Hukuk Genel Kurulu'na gönderilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın Yargıtay Hukuk Genel Kurulu'na GÖNDERİLMESİNE, 10.11.2020 gününde oybirliğiyle karar verildi.
