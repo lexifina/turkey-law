@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2020/3980 E. , 2020/16137 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+...'nın 696 sayılı KHK'nın 78. maddesi ile 4733 sayılı Yasaya eklenen 4/B madde uyarınca suçtan zarar gördüğü ve temyize hakkı bulunduğu, 7226 sayılı Kanunun geçici 1. maddesi kapsamında duran ve uzayan süreler gözetilerek ... vekilinin temyizinin süresinde olduğu belirlenerek yapılan incelemede;
+Sanık hakkında 5607 sayılı Yasaya muhalefet iddiası ile açılan kamu davasının yapılan yargılaması neticesinde, 09/01/2013 tarihinde hükmün açıklanmasının geri bırakılmasına karar verildiği, kararın Tütün ve Alkol Piyasası Kurumu'na tebliğ edilmeden 05/02/2013 tarihinde kesinleştirildiği, sonrasında sanığın 03/12/2013 tarihinde işlediği mühür bozma suçu nedeniyle hakkında verilen 5 ay erteli hapis cezasının 22/04/2015 tarihinde kesinleşmesi nedeniyle hükmün açıklanmasının geri bırakılmasına dair kararın açıklanması için mahkemesine bildirimde bulunulduğu, bunun üzerine sanık hakkında verilen önceki hükmün açıklanmasına karar verilerek temyize konu hükmün kurulduğu anlaşılmakla,
+Suç tarihi ve ele geçen eşyanın niteliği nazara alındığında, sanığın eyleminin 4733 sayılı Yasaya muhalefet suçunu oluşturduğu, bu suçtan doğrudan zarar görenin ise Tütün ve Alkol Piyasası Düzenleme Kurumu olduğu, bu nedenle hükmün açıklanmasının geri bırakılmasına ilişkin 09/01/2013 tarihli hükme yönelik Tütün ve Alkol Piyasası Düzenleme Kurumu'nun itiraz hakkının bulunduğu, ancak söz konusu karar anılan kuruma tebliğ edilmediği için henüz kesinleşmediği, dolayısıyla sanığın denetim süresi içerisinde yeniden suç işlediğine ilişkin bildirim sonucunda sanık hakkında açıklanması geri bırakılan hükmün açıklanamayacağı gözetilmeden yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanık ... ve suçtan zarar gören ... vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 10/11/2020 tarihinde oy birliğiyle karar verildi.
