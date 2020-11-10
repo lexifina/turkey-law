@@ -1,0 +1,10 @@
+9. Ceza Dairesi 2020/7591 E. , 2020/1823 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Katılanlar : 1-Hazine, 2-..., 3-...
+Suç : Nitelikli yağma, suç işlemek amacıyla örgüt kurma, tefecilik
+Hüküm : 1-Sanık ... hakkında tefecilik suçundan beraat, 2-Sanıklar ... ve ... hakkında tefecilik suçundan hükmün açıklanmasının geri bırakılmasına, 3-Sanık ... hakkında tefecilik suçundan beraat ve mahkumiyet, 4-Sanık ... hakkında suç işlemek amacıyla kurulmuş örgüte üye olma, tefecilik ve nitelikli tehdit suçlarından mahkumiyet, tefecilik suçundan beraat 5-Sanık ... hakkında suç işlemek amacıyla kurulmuş örgüte üye olma, tefecilik ve nitelikli tehdit suçlarından mahkumiyet, 6-Sanık ... hakkında nitelikli yağma, suç işlemek amacıyla kurulmuş örgüte üye olma, tefecilik ve nitelikli tehdit (iki kez) suçlarından mahkumiyet, tefecilik suçundan beraat, 7-Sanık ... hakkında nitelikli yağma (iki kez), suç işlemek amacıyla örgüt kurma, tefecilik, nitelikli tehdit (altı kez) suçlarından mahkumiyet, tefecilik ve tehdit suçlarından beraat, 8-Sanık ...'ın örgüt yöneticisi olarak örgüt faaliyeti çerçevesinde nitelikli tehdit suçundan mahkumiyet, tefecilik, yağma ve tehdit suçlarından ceza verilmesine yer olmadığına
+
+Dosya incelenerek gereği düşünüldü:
+İddianame içeriğine, sevklere, temyizin kapsamına, yaptırımı en ağır suçun nitelikli yağma
+olmasına, tebliğname tarihine, 2797 sayılı Yargıtay Kanununa 6572 sayılı Kanunun 27. maddesi ile eklenen geçici 14. madde uyarınca oluşturulan Yargıtay Birinci Başkanlık Kurulu tarafından hazırlanan ve Resmi Gazete'de yayımlanarak yürürlüğe girip 28/01/2020 tarihi itibarıyla uygulanmaya başlanan 23/01/2020 tarihli ve 2020/1 sayılı iş bölümü kararına ve tebliğnamenin düzenlendiği tarihte yürürlükte bulunan Yargıtay Kanununun 14. maddesine göre; temyiz incelemesi yapma görevinin Yüksek 6. Ceza Dairesine ait bulunduğu anlaşıldığından Dairemizin GÖREVSİZLİĞİNE, esası incelenmeyen dosyanın ilgili Daireye GÖNDERİLMESİNE 10/11/2020 tarihinde oy birliğiyle karar verildi.
