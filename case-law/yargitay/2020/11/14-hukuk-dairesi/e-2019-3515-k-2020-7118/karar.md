@@ -1,0 +1,8 @@
+14. Hukuk Dairesi 2019/3515 E. , 2020/7118 K.
+
+"İçtihat Metni" 14. Hukuk Dairesi
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Asıl davada davacı vekili tarafından, davalılar aleyhine 31/05/1988 gününde verilen dilekçe ile mülkiyet hakkına dayalı elatmanın önlenmesi, birleştirilen davada davacı vekili tarafından davalı aleyhine 09/04/1992 tarihinde verilen dilekçeyle kadastro tespitinin iptali, 30/04/2015 tarihinde verilen ıslah dilekçesiyle ise TMK'nın 724. maddesine dayalı tapu iptali ve tescil talebi üzerine yapılan muhakeme sonunda; asıl davanın kabulüne, birleştirilen davanın reddine dair verilen 26/01/2016 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi asıl davada davalı- birleştirilen davada davacılar vekili tarafından istenilmekle, tayin olunan 13/10/2020 günü için yapılan tebligat üzerine temyiz eden asıl davada davalı- birleştirilen davada davacılar vekili Av. ... geldi. Başka gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen tarafın sözlü açıklamaları dinlenildi. Açık duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+KA R A R
+Mahkemece, Dairemizin bozma ilamı doğrultusunda araştırma ve inceleme yapılarak verilmiş olan karar usul ve yasaya uygun bulunduğundan yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 10/11/2020 tarihinde oy birliğiyle karar verildi.Başkan
