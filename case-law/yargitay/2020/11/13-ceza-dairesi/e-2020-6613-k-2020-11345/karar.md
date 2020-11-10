@@ -1,0 +1,10 @@
+(Kapatılan)13. Ceza Dairesi 2020/6613 E. , 2020/11345 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Diğer temyiz itirazlarının reddi ile;
+Sanık ...’nin 09.02.2015 havale tarihli Gevaş Jandarma Komutanlığı'nda ve 22.02.206 tarihli temyiz dilekçesinde, Mehmet Nuri Kaplan isimli sanık tarafından kimlik bilgilerinin ele geçirildiğini ve sanığın, kendi kimliğine fotoğraf yapıştırdığını, bu suretle adına kayıtlı 40-50 adet hat çıkarttığını, bu hususta resmi belgede sahtecilik suçundan düzenlenen iddianame örneğini temyiz dilekçesine eklediğini, dava konusu olay ile bir ilgisinin olmadığını ve hiçbir zaman mahkemede bu hususta savunma vermediğini, suçsuz olduğunu beyan etmesi karşısında; sanığın gerçek kimliği konusunda tereddüt meydana geldiğinden,13.10.2015 tarihli üst arama ve gözaltına alma tutanaklarında müştekiyi tanıdığına ve rızası ile telefonu verdiğine dair savunmada bulunan sanığın Tunce Bilge ismiyle imzasının bulunduğu anlaşıldığından bu imzalar ile, yine olay tarihi olan 06.12.2014 tarihinde Marmara Otelde konakladığının anlaşılması nedeniyle, otel kaydına dair var ise imza örneği bulunan belge aslının celbi, suç tarihine yakın tarihli sanığın mukayeseye esas samimi imza örneklerinin ilgili kurumlardan temini ile sanıktan alıcak imzaların kuşkuya yer bırakmayacak şekilde sanığın eli ürünü olup olmadığının tespiti, yine dilekçesine eklediği Bakırköy Cumhuriyet Başsavcılığı‘nın 2016/4902 esas numarası ile açılan soruşturma dosyasının akıbetinin araştırılarak incelenmesi, onaylı bir örneğinin dosya içine alınması, yine olanaklı ise sanığın canlı, aksi takdirde fotoğrafları çektirilip usulüne uygun teşhis işlemi yaptırıldıktan sonra sanığın hukuki durumunun değerlendirilmesi gerektiği gözetilmeden eksik inceleme ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanık ...’nin'ın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğname gerekçesine aykırı olarak BOZULMASINA,10.11.2020 tarihinde oy birliğiyle karar verildi.
