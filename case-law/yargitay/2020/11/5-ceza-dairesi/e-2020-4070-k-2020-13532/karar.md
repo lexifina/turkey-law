@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/4070 E. , 2020/13532 K.
+
+"İçtihat Metni"
+
+6114 sayılı Yasaya muhalefet suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Mardin 1. Asliye Ceza Mahkemesiyle Adana 33. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamelerde olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıklar ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, iddianame ve suç tarihleri de gözetilerek Mardin 1. Asliye Ceza Mahkemesinin 2019/1172 Esas sayılı dava dosyası ile Adana 33. Asliye Ceza Mahkemesinin 2019/453 Esas sayılı davasının BİRLEŞTİRİLMESİNE, Mardin 1. Asliye Ceza Mahkemesinin 16/03/2020 gün ve 2019/1172 Esas 2020/460 Karar sayılı kararının aynı gerekçelerle KALDIRILMASINA, davanın Mardin 1. Asliye Ceza Mahkemesinin 2019/1172 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 10/11/2020 tarihinde oy birliğiyle karar verildi.
