@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/14533 E. , 2020/6661 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Gümrük müşaviri olan sanığın, katılanlar ... ve ...’nin yetkilisi olduğu şirketler ile aralarında vekalet ilişkisi kurduktan sonra Türkiye Makine Mühendisleri Odasına ait belgeleri ( yazı ve eki ekpertiz raporu) ve ithali gerçekleştirilecek araçların özelliklerine ilişkin faturaları sahte düzenleyip, ithalat izni almak amacıyla Ekonomi Bakanlığı İthalat Genel Müdürlüğü’ne ibraz etmek suretiyle resmi belgede sahtecilik suçunu işlediği iddia edilen kamu davasında, suç tarihinde yürürlükte bulunan 4458 sayılı Gümrük Kanunu'nun geçici 6. maddesinin 6.fıkrasına göre, "Gümrük müşavirleri ve gümrük müşavir yardımcıları, görevleri sırasında veya görevleri sebebiyle işledikleri suçlardan dolayı fiillerinin niteliğine göre Türk Ceza Kanunu'nun devlet memurlarına ait hükümleri uyarınca cezalandırılır" hükmü karşısında; sanığın fiilinin sabit olması halinde, 5237 sayılı TCK'nin 204/2. maddesinde yaptırıma bağlanan "kamu görevlisinin resmi belgede sahteciliği" suçunu oluşturup oluşturmayacağına ilişkin delilleri takdir ve değerlendirme yetkisinin üst dereceli ağır ceza mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanık müdafii ve katılan Ekonomi Bakanlığı vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, sanığın kazanılmış hakkının saklı tutulmasına, 10.11.2020 tarihinde oy birliğiyle karar verildi.
