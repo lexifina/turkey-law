@@ -1,0 +1,17 @@
+10. Ceza Dairesi 2020/9533 E. , 2020/7099 K.
+
+"İçtihat Metni"Mahkeme : BANDIRMA Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+A- Sanık ... hakkındaki hükmün incelenmesinde:
+TCK'nın 53. maddesinin uygulanması ile ilgili olarak; hükümden sonra Anayasa Mahkemesinin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas 2015/85 sayılı kararı ve 7242 sayılı Kanunun 10. maddesinde yapılan değişikliklerin, infaz aşamasında gözetilebileceği değerlendirilmiştir.
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+B- Sanık ... hakkındaki hükmün incelenmesinde:
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların, aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- Sanığın 19/09/2013 tarihinde işlediği ileri sürülen "uyuşturucu madde ticareti yapma" suçu nedeniyle 22/04/2014 tarihinde düzenlenen iddianame ile açılan kamu davası üzerine Bandırma Ağır Ceza Mahkemesinin 2014/136 esas ve 2015/116 karar sayılı dosyasında yargılama yapıldığı ve mahkûmiyet kararı verildiği ayrıca sanık hakkında 23/09/2015 tarihli eylemi nedeniyle Çanakkale Cumhuriyet Başsavcılığı'nın 2015/728 soruşturma sayılı evrakı ile “uyuşturucu madde ticareti yapma” suçundan 28/01/2015 tarihinde kamu davası açıldığı, her iki eylem yönünden hukuki kesintinin gerçekleşmediği ve Çanakkale Ağır Ceza Mahkemesince 14/04/2015 tarihinde, Bandırma Ağır Ceza Mahkemesinin 01/04/2015 tarihli mahkûmiyet kararından sonra “birleştirme” kararı verdiği anlaşıldığından; Çanakkale Ağır Ceza Mahkemesinin ilgili dava dosyasının hukuki denetime elverecek şekilde getirtilerek derdest ise birleştirilmesi, hüküm verilmiş ve kesinleşmiş ise dosyanın aslı ya da onaylı fotokopileri temyiz denetimine olanak verecek şekilde getirtilerek bu dosya içine konulması; tüm deliller birlikte değerlendirilip, eylemlerinin tek suç, iki ayrı suç ya da zincirleme suç oluşturup oluşturmadığı tartışılıp değerlendirildikten sonra sanığın hukukî durumunun belirlenmesinde zorunluluk bulunması,
+2- Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve hükümden sonra yürürlüğe giren 7242 sayılı Yasa ile yapılan değişiklik nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA,
+10/11/2020 tarihinde oy birliği ile karar verildi
