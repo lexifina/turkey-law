@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2019/7304 E. , 2020/5837 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK'nın 89/4, 22/3, 62/1, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre, olay günü gece vakti aydınlatmalı üç şeritli bölünmüş asfalt yolda sanığın sevk ve idaresindeki otomobil ile 2.39 promil alkollü olarak seyri sırasında, kavşak başında kırmızı ışıkta bekleyen araca arkadan çarpması neticesinde, bir katılanın, iki mağdurun ve bir müştekinin basit tıbbi müdahale ile giderilebilir şekilde, bir katılanın ise 3. derece kemik kırığı ile yaralanması ile sonuçlanan olayda, sanığın tam kusurlu olduğunun kabulü ile mahkumiyet kararı verilmesi bakımından mahkemenin takdirinde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın ceza miktarına, lehe hükümlerin uygulanması gerektiğine, yaralananların maddi zararlarını giderdiğine ve sair nedenlere ilişkin temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulunun 05.03.2020 tarihli ve 2018/12-399 Esas-2020/154 Karar sayılı ilamında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (g) bendinde yer alan "failin güttüğü amaç ve saiki" ve (f) bendinde yer alan ''failin kasta dayalı kusurunun ağırlığı'' gerekçesine dayanılamayacağının gözetilmemesi;
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün birinci paragrafında yer alan "sanığın kastının yoğunluğu ile güttüğü amaç" ibaresinin hükümden çıkartılması suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 10/11/2020 tarihinde oybirliğiyle ile karar verildi.
