@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2019/16345 E. , 2020/18266 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Başkasına ait kimlik veya kimlik bilgilerinin kullanılması, resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜMLER : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+1)Sanık hakkında resmi belgenin düzenlenmesinde yalan beyan suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde,
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın bir nedene dayanmayan temyiz itirazının reddiyle hükmün ONANMASINA,
+2)Sanık hakkında başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde ise,
+5237 sayılı TCK.nın 268/1. maddesinde düzenlenen başkalarına ait kimlik veya kimlik bilgilerini kullanma suçunun oluşabilmesi için işlediği suç nedeniyle kendisi hakkında soruşturma ve kovuşturma yapılmasını engellemek amacıyla, başkasına ait kimlik veya kimlik bilgilerinin kullanılarak soruşturma ve kovuşturma işlemlerinin kimlik bilgileri verilen mağdur hakkında yapılmasına neden olunması gerekir. Bir adli soruşturma ya da kovuşturma işlemi olmaksızın kimlik bilgilerinin gizlenmesi amacıyla başkalarına ait kimlik bilgilerinin kullanılması ve verilen kimlik bilgilerine göre resmi belge düzenlenmesi halinde TCK.nın 206. maddesinde düzenlenen resmi belgenin düzenlenmesinde yalan beyanda bulunma suçu, bir resmi belge düzenlenmemiş olması halinde 5326 sayılı Kabahatler Kanunu'nun 40/1. maddesinde düzenlenen kimliği bildirmeme kabahati oluşur. Sanığın olay günü ehliyetsiz araç kullanırken yakalanması üzerine, hakkında yakalama kararları bulunması sebebiyle kendisini mağdur ... olarak tanıttığı, mağdur hakkında herhangi bir suç soruşturması yapılmadığı, yalnızca mağdur adına idari para cezası tutanağı tanzim edildiğinin anlaşılması karşısında, sanığın eyleminin bütün olarak TCK.nın 206. maddesinde tanımlanan "Resmi belgenin düzenlenmesinde yalan beyan" suçunu oluşturacağı gözetilmeden, ayrıca başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçundan da yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nın 321. maddesi gereğince BOZULMASINA, 10.11.2020 gününde oybirliğiyle karar verildi.
