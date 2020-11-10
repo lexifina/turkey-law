@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/26746 E. , 2020/11298 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlileri ile ilişkisi olduğundan bahisle bir işin gördürüleceği vaadiyle dolandırıcılık
+HÜKÜM : TCK'nın 158/2, 62, 52, 53, CMUK'nun 326/son maddeleri uyarınca mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, bir kamu kurumunda işe yerleştireceğini söyleyerek katılandan 10.000 TL para istediği, bu paranın 5.000 TL'sini peşin, kalan kısmını da işe girdikten sonra alacağını söyleyerek katılandan 5.000 TL aldığı, daha sonra katılanı sürekli oyaladığı ve parasını geri vermediği, bu şekilde üzerine atılı suçu işlediğinin iddia edildiği olayda; sanığın, katılanın annesi olan ...'in huzurunda, katılana serbest bölgede iş ayarlayacağını, olmadığı takdirde fizik öğretmenliğine atamasını yaptıracağını, dönemin Devlet Bakanı... ve Mersin Milletvekili ...'i tanıdığını, bu iş karşılığında 10.000 TL alacağını, 5.000 TL'yi peşin kalanını da işe başladıktan sonra alacağını söylediği, sanığın, katılana vermiş olduğu 5.000 TL’lik senedin sebebini açıklayamadığı, katılan ve tanık beyanları ile sanığın aşamalardaki çelişkili savunmaları ile dosya kapsamına göre, sanığın mahkumiyetine yönelik mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Anayasa Mahkemesi'nin 08/10/2015 tarihli, 2014/140 Esas, 2015/85 Karar sayılı, 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayınlanan kısmi iptal kararı uyarınca, 5237 sayılı TCK’nın 53. maddesinin 1. fıkrasının (b) bendinde düzenlenen "seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan yoksun bırakılmasına" hükmünün iptal edilmesi karşısında, bu hususun infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın, üzerine atılı suçu işlemediğine, kararın usul ve yasaya aykırı olduğuna yönelik temyiz itirazlarının reddiyle hükmün ONANMASINA, 10/11/2020 tarihinde oybirliğiyle karar verildi.
