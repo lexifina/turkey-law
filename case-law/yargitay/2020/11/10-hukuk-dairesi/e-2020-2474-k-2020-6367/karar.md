@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2020/2474 E. , 2020/6367 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : .... Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+
+Ödeme emrinin iptali davasının yapılan yargılaması sonunda; İlk Derece Mahkemesince ilâmda yazılı nedenlerle davanın reddine dair verilen karara karşı davacı vekili tarafından istinaf yoluna başvurulması üzerine .... Bölge Adliye Mahkemesi 10. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 10. Hukuk Dairesince verilen kararın davacı vekilinin temyiz ve duruşma talep etmesi üzerine, dosya incelenerek, işin duruşmaya tâbi olduğu anlaşılmış ve duruşma için 03/11/2020 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davacı adına Av. ... ile davalı Kurum adına Av. Özge Karlık geldiler. Duruşmaya başlanarak, hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı günde Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, davalı Kurum avukatı yararına takdir edilen 2.500,40 TL duruşma avukatlık parasının davacıya yükletilmesine, dosyanın kararı veren İlk Derece Mahkemesine gönderilmesine, aşağıda yazılı temyiz harcının davacıdan alınması, 10/11/2020 gününde oybirliğiyle karar verildi.
