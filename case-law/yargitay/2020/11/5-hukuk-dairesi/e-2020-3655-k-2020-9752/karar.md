@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2020/3655 E. , 2020/9752 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atma bedelinin tahsili ile ecrimisil davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 5. Hukuk Dairesinin istinaf isteminin kabulü ile HMK nun 353/1-b-3. maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararına Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atma bedelinin tahsili ile ecrimisil istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idare vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince kabulü ile HMK'nun 353/1-a-6 maddesi uyarınca kararın kaldırılarak mahkemesine gönderilmesi sonucu verilen karar ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince usuli kazanılmış hak gözetilerek HMK'nun 353/1-b-3 maddesi uyarınca düzeltilerek yeniden esas hakkında hüküm kurulmasına dair verilen karar davalı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arazi niteliğindeki ... ili, ... ilçesi, ... (...) mahallesi ... ada ... parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-f maddesi uyarınca gelir metodu esas alınarak, değer biçilmesine ve tespit edilen bedelin davalı tarafa ödenmesine ilişkin ilk derece mahkemesince verilen karara karşı yapılan istinaf başvurusunun usuli kazanılmış hak gözetilerek düzeltilerek 6100 sayılı HMK'nun 353/1-b-3 maddesi uyarınca yeniden esas hakkında hüküm kurulmasında bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, davalı idare harçtan muaf olduğundan harç alınmamasına, 11/11/2020 gününde oybirliğiyle karar verildi.
