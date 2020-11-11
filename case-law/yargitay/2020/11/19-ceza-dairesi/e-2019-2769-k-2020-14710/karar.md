@@ -1,0 +1,22 @@
+19. Ceza Dairesi 2019/2769 E. , 2020/14710 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yerel Mahkemece mahkumiyet hükmüyle birlikte nakilde kullanılan aracın, 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun 13. ve TCK'nin 54. maddesindeki şartların gerçekleşmemesi sebebiyle iadesine karar verildiği, iade kararının araç hakkında açılmış müsadere davasının konusu olması bakımından, 2 nolu bozma kararıyla birlikte aracın iadesi hükmünün de ortadan kalkacağı, bu durumda yeniden yapılacak yargılama sonucunda tekrar iade kararı verilmesi hâlinde, yasa yollarının tüketilmesi de dahil bu kararın kesinleşmesinin uzun bir süre geçtikten sonra mümkün olacağı, yasa yolu denetiminde aracın iadesi kararının hukuka uygun bulunması hâlinde, bu süre zarfında şahsın aracı üzerindeki hukuki tasarruf hakkından mahrum kalacağı, bu durumun ise AİHS Ek 1 Protokol 1. maddesi ve Anayasanın 35. maddesiyle güvence altına alınan mülkiyet hakkına haksız müdahale oluşturacağı, Yargıtay'ca bu aşamada yapılacak denetimin söz konusu sakıncaları ortadan kaldıracağı gibi, yargılamanın makul sürede bitirilmesi ilkesinin yerine getirilmesi bakımından da gerekli olduğu değerlendirilerek temyize konu mahkeme hükmü, ceza ve müsadere bakımından iki ayrı başlıkta incelenmekle;
+1-Suçta kullanılan nakil vasıtasının iadesine ilişkin hükme yönelik incelemede;
+Suçta kullanılan nakil vasıtasının iadesine yönelik katılan vekilinin temyiz nedenleri yerinde görülmediğinden, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKMÜN ONANMASINA,
+2-Sanıklar hakkında kurulan mahkumiyet hükümlerine yönelik incelemede;
+6455 sayılı Kanunla değişik 5607 sayılı Kanunun 3/18. maddesi ile 6545 sayılı Kanunla değişik 5607 sayılı Kanunun 3/18. maddesi delaleti ile aynı kanunun 3/5, 3/10 ve 3/22. maddeleri arasında lehe aleyhe kanun değerlendirmesinde; suça konu gümrük kaçağı sigaraların gümrüklenmiş değerinin fahiş olması halinde 6455 sayılı Kanunla değişik 5607 sayılı Kanun'un 3/18. maddesinin lehe sonuç doğurduğu ve sanığın hukuki durumunun yerel mahkemece yeniden değerlendirilmesi zorunluluğu,
+Kabule göre de;
+1-UYAP ortamında yapılan araştırmada, sanık hakkında temyiz davasına konu olan (aynı) suçtan açılan başka kamu davasında Konya 1. Asliye Ceza Mahkemesinin 2020/2007 Esas sayılı davasının derdest olduğunun tespit edilmesi karşısında;
+Yerel mahkemece; UYAP kayıtları taranarak, sanık hakkında aynı suçtan açılmış başkaca ceza davası dosyalarının bulunup bulunmadığı da tespit edilip hukuki kesintinin iddianamenin düzenlenmesiyle gerçekleşeceği gözetilmek suretiyle bu dosyalar arasında TCK'nin 43/1. maddesinin uygulanması gerekip gerekmediğinin tartışılması ve ulaşılacak sonuca göre yargılama süreçlerinin akıbeti ile sanığın hukuki durumunun tayin ve takdir edilmesi zorunluluğu,
+2-Sanık hakkında verilen hapis cezasının adli para cezasına çevrilmesi sırasında adli para cezasının bir gün karşılığı belirlenirken 5237 sayılı TCK'nın 52/2. maddesi yerine 50/1-a. maddesinin yazılması suretiyle CMK'nin 232/6. maddesine aykırı davranılması,
+3-Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nin 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+4-Suçtan doğrudan zarar görmeyen ve katılma hakkı bulunmayan Tütün Alkol Piyasası Denetleme Kurulu'nun davaya katılan olarak kabul edilip lehine vekalet ücretine hükmolunması,
+5-İddianamede müsadere talep edildiği halde, suça konu aracın müsaderesi konusunda olumlu yada olumsuz bir karar verilmemesi,
+Bozmayı gerektirmiş ve sanık müdafii ile katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye uygun olarak HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 11/11/2020 tarihinde oy birliğiyle karar verildi.
