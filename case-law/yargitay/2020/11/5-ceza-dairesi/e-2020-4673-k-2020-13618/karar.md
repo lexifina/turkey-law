@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/4673 E. , 2020/13618 K.
+
+"İçtihat Metni"
+
+5607 sayılı Kanuna muhalefet ve 6769 sayılı Kanuna muhalefet suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; Erzincan 1. Asliye Ceza Mahkemesiyle Bolu 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanığı ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla; davaların birlikte yürütülmesinde yarar görüldüğünden, Erzincan 1. Asliye Ceza Mahkemesinin 2018/298 Esas sayılı dava dosyası ile Bolu 1. Asliye Ceza Mahkemesinin 2018/635 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Erzincan 1. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, Erzincan 1. Asliye Ceza Mahkemesinin 10/02/2020 gün 2018/298 E. 2020/144 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 11/11/2020 tarihinde oy birliğiyle karar verildi.
