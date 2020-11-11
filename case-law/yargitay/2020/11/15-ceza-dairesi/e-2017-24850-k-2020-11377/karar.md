@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/24850 E. , 2020/11377 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ :Nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Sanığın nitelikli dolandırıcılık suçundan beraatına ilişkin hüküm, O yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, internet ortamında Samsungozel.com isimli siteden Samsung Galaxy S3 marka cep telefonu satışı yapacağına dair ilan verdiği, Denizli'de ikamet eden katılanın ilanda yazılı cep telefonundan sanığa ulaştığı ve cep telefonunun 150 TL’ye satışı konusunda sanıkla anlaşmaya vardığı, sanığın vermiş olduğu hesaba anlaştıkları ücreti yatırdığı, sanığın göndermiş olduğu sipariş kolisini açtığında ise, içerisinde piyasada oldukça düşük fiyata satılan veya promosyon olarak verilen sigara bırakma cihazının çıktığı, sanığın bu şekilde atılı nitelikli dolandırıcılık suçunu işlediği iddia edilen olayda;
+Sanık tarafından katılana gönderilen kargo içerisinden cep telefonuyla karıştırılması hayatın olağan akışına uygun olmayan ve piyasa değeri düşük olan sigara bırakma cihazının çıkması, katılanın cep telefonuyla durumu bildirmesine rağmen sanığın katılana dönüş yapmaması, hakkında kamu davası açılmasından sonra zararı gidermesi ve UYAP üzerinden yapılan incelemede, sanık hakkında farklı mağdurlara yönelik benzer eylemler nedeniyle açılmış bir çok davanın bulunduğunun anlaşılması karşısında; sanığın baştan itibaren dolandırıcılık kastıyla hareket ettiği ve cep telefonu yerine piyasa değeri çok ucuz olan sigara bırakma cihazı göndermek suretiyle TCK’nın 158/1-f maddesinde düzenlenen bilişim sistemlerinin araç olarak kullanılması suretiyle dolandırıcılık suçunu işlediği gözetilmeden, sanığın mahkumiyeti yerine dosya kapsamına uygun olmayan yetersiz gerekçe ile beraatına hükmolunması,
+Kanuna aykırı olup, O yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 11/11/2020 tarihinde oy birliğiyle karar verildi.
