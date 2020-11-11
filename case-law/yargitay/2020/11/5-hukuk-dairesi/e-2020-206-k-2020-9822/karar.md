@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2020/206 E. , 2020/9822 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 39. Hukuk Dairesinin istinaf isteminin davalı yönünden reddine, davacı idare vekili yönünden ise kabulü ile HMK nun 353/1-b-3 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 39. Hukuk Dairesince davalı yönünden reddine, davacı idare vekili yönünden ise kabulü ile HMK'nun 353/1-b-3 maddesi uyarınca yeniden esas hakkında karar verilmesine ilişkin olarak verilen hüküm, taraflarca temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; davacı idare vekili tarfından yapılan istinaf başvurusunun kabulü ile ... 2. Asliye Hukuk Mahkemesinin 2017/147 Esas 2017/294 Karar sayılı kararı ortadan kaldırılarak, arsa niteliğindeki ... İli, ... İlçesi, ... Mahallesi ... parsel parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesine ve kalan alanda değer azalışının davalının 543/960 hissesi oranında uygulanması gerektiğinin kabulü suretiyle 6100 sayılı HMK'nun 353/1-b-2 maddesi uyarınca yeniden esas hakkında hüküm kurulmasında bir isabetsizlik görülmemiştir.
+Bu nedenle davacı idare vekilinin temyiz itirazları yerinde değildir.
+Davalının temyiz itirazları yönünden yapılan incelemede;
+Avrupa İnsan Hakları Mahkemesinin 12055/17 numaralı başvuru sonucu verilen 23.10.2018 tarihli kararı ve Anayasa Mahkemesinin 2016/9364 başvuru numaralı, 01.06.2019 gün 30791 sayılı Resmi Gazete'de yayımlanan kararı da göz önüne alındığında davacı idare lehine vekalet ücretine hükmedilmemesi gerektiğinin gözetilmemesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+... Bölge Adliye Mahkemesi 39. Hukuk Dairesinin 22/11/2019 tarih ve 2019/301 Esas ve 2019/423 Karar sayılı ilamının hüküm fıkrasının;
+İdare lehine hükmedilen vekalet ücretine ilişkin 7 nolu bendinin hüküm fıkrasından çıkartılmasına,
+Hükmün böylece HMK 370/2. maddesi gereğince DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 39.Hukuk Dairesi'ne GÖNDERİLMESİNE, davacı idare harçtan muaf olduğundan harç alınmamasına, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 11/11/2020 gününde oybirliğiyle karar verildi.
