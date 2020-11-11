@@ -1,0 +1,19 @@
+17. Hukuk Dairesi 2020/6013 E. , 2020/6878 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki sigorta tahkim davası hakkında Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti tarafından verilen 17/02/2020 gün, 2019/E.81285 Esas, 2020/15148 Karar sayılı karar ve itiraz hakem heyetinin 25/04/2020 tarih ve 2020/İ.5419 Esas, 2020/İHK-9243 Karar sayılı kararının süresi içinde davalı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü;
+
+- K A R A R -
+
+Davacı vekili, 12.09.2019 tarihli Sigorta Tahkim Komisyonuna başvurusunda; 24.10.2014 tarihinde davacının yolcu olarak bulunduğu sigortasız aracın karıştığı kaza sonucu davacının yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak üzere şimdilik 500,00 TL maddi tazminatının 28.06.2019 başvuru tarihinden itibaren yasal faizi ile davalıdan tahsiline karar verilmesini talep etmiştir.
+Davacı vekili; 07.01.2020 tarihinde talep miktarını 39.990,00 TL olarak ıslah etmiştir.
+Davalı vekili, başvuru sahibinin talebinin reddine karar verilmesini talep etmiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, davacının talebinin kabulü ile taleple bağlılık ilkesi gereği 39.990,00 TL sürekli işgöremezlik kaynaklı tazminat talebinin 21.08.2019 tarihinden itibaren yasal faizi ile tahsiline karar verilmiş; Uyuşmazlık Hakem Heyeti kararına karşı davalı vekilince itiraz edilmesi üzerine itirazın reddine karar verilmiş; İtiraz Hakem Heyeti kararı, davalı vekili tarafından temyiz edilmiştir.
+1-Davacının zararının hesaplanması amacıyla yapılan bilirkişi incelemesinde zararının 223.026,24 TL olduğunun tespit edilmiş olmasına göre davalının temyiz itirazları incelenmekle;
+Dosya içerisindeki bilgi ve belgelere, İtiraz Hakem Heyeti kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Dava, cismani zarardan kaynaklanan maddi tazminat talebine ilişkindir.
+Somut olayda, Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından, davacı için 39.990,00 TL tazminatın davalıdan tahsiline ve kendisini vekille temsil ettiren davacı yararına toplam 5.998,00 TL vekalet ücretine hükmedilmiştir.
+Sigortacılık Yasası 30/17 md. ve 19.01.2016 tarihli ve 29598 Resmi Gazetede yayımlanarak Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16. maddesinin 13. fıkrasına "(13) (Ek:RG-19/1/2016-29598) tarafların avukat ile temsil edildiği hallerde, taraflar aleyhine hükmedilecek vekâlet ücreti, her iki taraf için de Avukatlık Asgarî Ücret Tarifesinde yer alan asliye mahkemelerinde görülen işler için hesaplanan vekâlet ücretinin beşte biridir." hükmü eklenmiştir.
+Hakem Heyetince verilen 17/02/2020 tarihli kararda davacı lehine hükmedilecek vekalet ücreti için Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16.13 maddesinin uygulanması gerektiği gözönüne alınarak AAÜT'nin 13. maddesi gereğince hesaplanan vekalet ücretinin 1/5'i oranında vekalet ücretine hükmedilmesi gerekirken yazılı şekilde vekalet ücretine hükmedilmesi doğru değil bozma sebebi ise de; bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden, hükmün 6100 sayılı HMK.nun 370/2. maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının REDDİNE, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile 17/02/2020 tarihli hakem heyeti kararının 3 nolu bendindeki "5.998,00 TL" ibaresinin çıkarılarak yerine "3.400,00 TL" ibresinin yazılmasına ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 11/11/2020 gününde oybirliğiyle karar verildi.
