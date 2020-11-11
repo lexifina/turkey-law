@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2018/13271 E. , 2020/16304 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında 4733 sayılı Yasaya muhalefet iddiası ile açılan kamu davasının yapılan yargılaması neticesinde, 16.06.2011 tarihinde hükmün açıklanmasının geri bırakılmasına karar verildiği, kararın TAPDK'a tebliğ edilmeden 29.06.2011 tarihinde kesinleştirildiği, akabinde sanığın 21.09.2011 tarihinde işlediği hırsızlık suçu nedeniyle sanık hakkında verilen önceki hükmün açıklanmasına karar verilerek temyize konu hükmün kurulduğu,
+Suç tarihi ve ele geçen eşyanın niteliği nazara alındığında, sanığın eyleminin 4733 sayılı Yasaya muhalefet suçunu oluşturduğu, bu suçtan doğrudan zarar görenin ise TAPDK olduğu, bu nedenle hükmün açıklanmasının geri bırakılmasına ilişkin 16.06.2011 tarihli hükme yönelik TAPDK'nun itiraz hakkının bulunduğu, ancak söz konusu karar anılan kuruma tebliğ edilmediği için henüz kesinleşmediği ve sanık hakkındaki denetim süresi başlamadığından kesinleşmemiş karara dayanarak Bursa 1. Asliye Ceza Mahkemesi'nce sanık hakkında açıklanması geri bırakılan hükmün açıklanmasına karar verilerek yazılı şekilde hüküm tesisi yasaya aykırı ise de ,
+Suç tarihinde yürürlükte bulunan 5237 sayılı TCK'nun 66. maddesinin 1. fıkrasının (e) bendine göre suç için asli dava zamanaşımı süresinin 8 yıl olduğu, zamanaşımını kesen en son işlem olan sanığın savunmasının alındığı 16.06.2011 tarihinden itibaren 8 yıllık asli dava zamanaşımının temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarıncahükmün BOZULMASINA, anılan maddeler uyarınca sanık hakkındaki davanın zamanaşımı nedeniyle 5271 sayılı CMK'nun 223/8. maddesine göre DÜŞÜRÜLMESİNE, 11.11.2020 tarihinde oy birliğiyle karar verildi.
