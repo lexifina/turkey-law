@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2020/4621 E. , 2020/5007 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Kocaeli 1.Asliye Ticaret Mahkemesi'nce verilen 16.04.2015 gün ve 2009/277-2015/331 sayılı kararı onayan Daire'nin 10.10.2017 gün ve 2016/11315-2017/6795 sayılı kararı aleyhinde Davalı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, bazı noksanlıkların ikmali için mahalline gönderilen dosyanın eksikliklerin giderilmesinden sonra gönderildiği anlaşılmakla,
+dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere ve özellikle davacı şirket yetkilisi hakkında yapılan ceza yargılaması sonucunda mahkumiyet kararı verilmesi halinde davalının haksız fiil sorumluluğuna dayalı olarak şirket yetkilisine başvurabilecek olmasına göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davalı ... vekilinin karar düzeltme isteminin REDDİNE, aşağıda yazılı bakiye 47,90 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 477,45 TL para cezasının karar düzeltilmesini isteyen davalı ...'den alınarak Hazine'ye gelir kaydedilmesine, 12/11/2020 tarihinde oybirliğiyle karar verildi.
