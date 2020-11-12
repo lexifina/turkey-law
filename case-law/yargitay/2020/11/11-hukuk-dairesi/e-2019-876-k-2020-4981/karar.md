@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2019/876 E. , 2020/4981 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 8. Asliye Ticaret Mahkemesi'nce verilen 14.04.2016 gün ve 2015/605 E. - 2016/251 K. sayılı kararı onayan Daire'nin 11.09.2018 gün ve 2016/11709 E. - 2018/5182 K. sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, asıl davada, müvekkili şirketin anteti bulunan kağıtlar kullanılmak suretiyle şirket adına davalı bankaya hitaben talimat düzenlendiği, bu talimatlara dayalı olarak ve sahte imza ile davalı banka şubesi tarafından ... isimli kişiye müvekkili şirket hesabından ödeme yapıldığı, gerekli özen ve dikkati göstermeyen davalı bankanın meydana gelen zarardan sorumlu bulunduğunu ileri sürerek 57.600 TL'nin davalı bankadan tahsiline karar verilmesini talep ve dava etmiş, birleşen davada ise aynı nedenle söz konusu meblağın davalı ...'dan tahsilini istemiştir.
+Davalı banka vekili ve davalı ... vekili, davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama, iddia, savunma ve tüm dosya kapsamına göre, asıl ve birleşen davada davanın reddine dair verilen kararın davacı vekilince temyizi üzerine karar Dairemizce onanmıştır.
+Davacı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 38,50 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 477,45 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine'ye gelir kaydedilmesine, 12.11.2020 tarihinde oybirliğiyle karar verildi.
