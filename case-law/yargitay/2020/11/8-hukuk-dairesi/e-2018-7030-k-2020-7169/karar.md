@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2018/7030 E. , 2020/7169 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Elatmanın Önlenmesi, Eski Hale Getirme, Ecrimisil
+
+KARAR
+
+1.Dosyanın heyetçe yapılan incelemesinde; gerekçeli kararın davalılardan ..., ... ve ...’e doğrudan doğruya MERNİS adreslerine TK'nun 21/2 hükmüne göre tebliğ edildiği, dosyanın bu şekilde temyiz incelemesi yapılmak üzere Daireye gönderildiği anlaşılmıştır.
+Tebligat Kanunu'nun 10. maddesi gereği tebligat ilk olarak şahsın bilinen en son adresinde yapılır, bilinen son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi bilinen en son adresi kabul edilir ve tebligat buraya yapılır. Davalılardan ..., ... ve ...’e yapılan karar tebliği, doğrudan doğruya MERNİS adreslerine TK'nin 21/2. maddesi hükmüne göre yapılmış olup yerleşik Yargıtay kararları ve uygulama doğrultusunda bilinen son adresi MERNİS adresi dahi olsa MERNİS şerhi konulmaksızın bu adrese önce normal tebligat yapılması, tebligatın yapılamaması halinde ise MERNİS adresi olan bu yere TK'nin 21/2. maddesi hükmü gereği tebligat yapılması gerekmektedir. O halde; davalılara gerekçeli karar tebliğinin 7201 sayılı Tebligat Kanunu hükümlerine uygun olarak yapılmadığı anlaşıldığından, gerekçeli kararın, 7201 sayılı Tebligat Kanunu'nun ilgili hükümleri uyarınca anılan davalılara usulüne uygun şekilde tebliği ile tebliğ evrakları dosya içine alınarak temyiz süresinin beklenilmesi,anılan davalıların da kararı temyiz etmesi halinde temyiz dilekçesinin hukuki dinlenilme hakkının sağlanması açısından karşı tarafa tebliğ edilmesi ve bu şekilde temyiz ve tebliğe ilişkin usuli işlemlerin tamamlanması,
+2.İncelenmesi gerekli görüldüğünden, dava konusu 623 ve 630 parsel sayılı taşınmazların ilk tesis tarihinden itibaren tüm maliklerini ve el değiştirmelerini gösterir güncel tapu kayıtlarının ve dayanağı tüm belgelerin (tapu kütük sayfası, tapulama tutanağı, tescil istem belgesi, hükmen tescil kararı vb belgelerin) bütün geldi ve gittileri ile birlikte (birbirini takip edecek, denetlenecek şekilde) bulunduğu yerden temin edilip dosyaya eklenmesi,
+3.Muris ...’in tüm mirasçılarını gösterir mirasçılık belgesinin temin edilip gönderilmesi için dosyanın Yerel Mahkemesine GERİ ÇEVRİLMESİNE, 12.11.2020 gününde oy birliğiyle karar verildi.
