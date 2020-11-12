@@ -1,0 +1,17 @@
+10. Hukuk Dairesi 2020/6439 E. , 2020/6439 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, davacının davalı işyerinde 01/08/2000-05/11/2000 ve 2010 yılına kadar her yıl 15 Nisan ile 5 Kasım ayları arasında restorant şefi olarak 2.500,00 TL ücretle çalıştığının tespiti istemine ilişkindir.
+Mahkemece, bozma üzerine ilamında belirtildiği şekilde davanın kısmen kabülüne karar verilmiştir.
+Hükmün, davalılar vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği görüşülüp düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı ... Tic. Ltd. Şti. vekili ile davalı Kurum vekilinin sair temyiz itirazlarının reddi gerekir.
+2-Mahkemenin, Yargıtay Dairesince verilen bozma kararına uyması sonunda, kendisi için o kararda gösterilen şekilde inceleme ve araştırma yaparak, yine, o kararda belirtilen hukuki esaslar gereğince hüküm verme yükümlülüğü doğar. “Usuli kazanılmış hak” olarak tanımlayacağımız bu olgu; mahkemeye, hükmüne uyduğu Yargıtay bozma kararında belirtilen çerçevede işlem yapma ve hüküm kurma zorunluluğu getirdiği gibi, mahkemenin kararını bozmuş olan Yargıtay Hukuk Dairesince; sonradan, ilk bozma kararı ile benimsemiş olduğu esaslara usuli kazanılmış hakka aykırı bir şekilde, ikinci bir bozma kararı verilememektedir (09.05.1960 gün ve 21/9 sayılı Yargıtay İçtihadı Birleştirme Kararı, Hukuk Genel Kurulu’nun 12.07.2006 gün, 2006/9-508 E. - 2006/521 sayılı Kararı).
+Mahkemenin, Yargıtay’ın bozma kararına uyması ile bozma kararı lehine olan taraf yararına bir usuli kazanılmış hak doğabileceği gibi, bazı konuların bozma kararı kapsamı dışında kalması yolu ile de usuli kazanılmış hak gerçekleşebilir. (Prof. Dr. Baki Kuru, Usuli Müktesep Hak (Usule İlişkin Kazanılmış Hak) Dr. A. Recai Seçkin’e Armağan, Ankara Üniversitesi Hukuk Fakültesi Yayınları No. 351 Ankara, 1974, sayfa 395 vd.)
+
+Yargıtay tarafından bozulan bir hükmün bozma kararının kapsamı dışında kalmış olan kısımları kesinleşir. Bozma kararına uymuş olan mahkeme kesinleşen bu kısımlar hakkında yeniden inceleme yaparak karar veremez. Bir başka anlatımla, kesinleşmiş bu kısımlar, lehine olan taraf yararına usuli kazanılmış hak oluşturur. (04.02.1959 gün ve 13/5 sayılı YİBK).
+Mahkemece, bozma kararına uyulmuş ise de, bozma gereğinin tam olarak yerine getirildiğinden bahsedilmesi mümkün değildir. Zira ... Hukuk Dairesi’ nin 30/05/2017 tarihli, 2016/18638 E. - 2017/4632 K. sayılı bozma ilamı öncesinde verilen yerel mahkeme kararında davacının 2006 yılına kadar asgari ücretle çalıştığı, 2006 yılından itibaren hükümde belirtilen ücretlerle çalıştığının tespitine karar verilmiş ve davacı da temyiz etmemiştir. O halde, 2006 yılı öncesine ilişkin ücret tespiti kararı yönünden hükmü temyiz eden davalılar lehine oluşan usuli kazanılmış hak gözetilerek karar verilmesi gerektiği halde mahkemece bu husus gözardı edilerek yazılı şekilde karar verilmesi hatalı olmuştur.
+Bu maddi ve hukuki olgular göz önünde bulundurulmaksızın, mahkemece yazılı şekilde karar verilmesi, usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davalılar vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan ... Turizm Tic. Ltd. Şti.'ye iadesine, 10/11/2020 gününde oybirliğiyle karar verildi.
