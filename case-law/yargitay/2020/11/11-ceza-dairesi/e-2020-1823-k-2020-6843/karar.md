@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2020/1823 E. , 2020/6843 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Muhteviyatı itibarıyla yanıltıcı belge düzenleme
+HÜKÜM : Beraat
+
+Maddi gerçeğin tespitinin ve suç kastının belirlenmesinin önem arz ettiği ceza hukuku yargılaması usulü ile vergi mahkemelerinde uygulanan idari yargılaması usulleri birbirinden farklı olup, 213 sayılı Vergi Usul Kanunu’nun 367. maddesinin 5728 sayılı Kanun ile değişik son fıkrası uyarınca vergi mahkemesi ve ceza mahkemesi kararlarının birbirleri bakımından etkileyici ve bağlayıcı olmadığı; fiilen uyulan bozma ilamında da belirtildiği üzere, sanığın Halkalı Gümrük Müdürlüğüne gümrük beyannamesi ekinde ibraz ettiği, 08.12.2010 tarihli fatura içeriği ve transit beyanname ekinde bildirilen malların Hopa Gümrük Müdürlüğünce yapılan kontrolünde büyük miktarda eksik çıktığının, faturada belirtilen mallar ile ihraç edilen malların miktar itibariyle farklı olduğunun tespit edilmesi, sanığın bu faturayı defter ve belgelerine işleyerek KDV ve kurumlar vergisi beyannamelerine konu ederek vergi indiriminde kullanması karşısında; sanığın üzerine atılı muhteviyatı itibariyle yanıltıcı fatura düzenlemek suçunun tüm unsurları itibarıyla sübut bulduğu, vergi mahkemeleri ile Danıştay kararlarının delilleri serbestçe araştırmak ve takdir etmek ilkesini uygulayan ceza hakimini bağlamayacağı gözetilmeden mahkumiyeti yerine beraatine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz talepleri bu nedenlerle yerinde görülmüş olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 12. 11.2020 tarihinde oy birliğiyle karar verildi.
