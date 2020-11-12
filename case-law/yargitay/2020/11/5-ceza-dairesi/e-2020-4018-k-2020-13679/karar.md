@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/4018 E. , 2020/13679 K.
+
+"İçtihat Metni"
+
+Terör örgütü propagandası yapmak suçundan sanık ... hakkında yapılan yargılama sırasında; Ankara 14. Ağır Ceza Mahkemesiyle İstanbul 27. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden hukuki ve fiili irtibat bulunmadığı, suç tarihleri ve olayların farklı olduğu gibi her iki dosyada mevcut delillerin onaylı örneklerinin getirilmesi olanağı nazara alındığında, davaların birlikte yürütülmesinde yarar görülmediğinden, Ankara 14. Ağır Ceza Mahkemesinin 2019/452 Esas sayılı davası ile İstanbul 27. Ağır Ceza Mahkemesinin 2019/53 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Ankara 14. Ağır Ceza Mahkemesinin 03/03/2020 gün ve 2019/452 E. 2020/117 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 12/11/2020 tarihinde oy birliğiyle karar verildi.
