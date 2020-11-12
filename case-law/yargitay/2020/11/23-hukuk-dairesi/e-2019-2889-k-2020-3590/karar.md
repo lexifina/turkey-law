@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2019/2889 E. , 2020/3590 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının bozma ilamına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne yönelik verilen hükmün süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili, davalının sözleşmeyi haksız olarak fesh ettiğini ileri sürerek, sözleşme gereği depozito bedeli 100.000,00 TL ve 100.000,00 TL ceza-i şart tazminatı ile davalı uhdesinde olan mazot bedeli olarak da şimdilik 1.000,00 TL olmak üzere toplam 201.000,00 TL'nin sözleşmenin feshedildiği 15.07.2005 tarihinden itibaren ticari faizi ile tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece davanın reddine dair verilen kararın davacı vekilince temyiz edilmesi üzerine Dairemizin 16.11.2015 tarih ve 2014/10589 E.- 2015/7310 K. sayılı ilamıyla özetle; ''sair temyiz itirazlarının reddi ile davacı vekilinin depozito bedeli ve ceza-i şarta yönelik temyiz itirazlarına yönelik, mahkemece, davacının parasal yükümlülüklerini yerine getirmemesi nedenine dayalı olarak davalının ihtarsız fesih hakkının bulunmadığı, 7. maddedeki yükümlülüklere aykırılıkla ilgili dayandığı fesih nedeninin gerçekleştiği yönündeki savunmasını kanıtlayamadığı gerekçesiyle, davalının feshinin haksız olduğunun kabulü ile davacının ceza-i şarta yönelik isteminin değerlendirilmesi ve sonucuna göre bir karar verilmesi gerekirken, yanılgılı gerekçeye dayalı olarak ceza-i şarta yönelik istemin reddi doğru olmadığı, yine mahkemece, davacının otobüs başına ödenecek borç miktarının mahsubundan sonra kalan depozito tutarının istirdadına karar verilmesi gerekirken, salt anılan 9. maddenin lafzından yola çıkılarak bu istemin reddine karar verilmesi doğru olmadığı gerekçesiyle bozulması üzerine mahkemece bozma ilamına uyularak yapılan yargılama sonucunda davanın kısmen kabulüne; 100.000,00 TL ceza-i şart bedeli ile davacının depozito bedelinden ücret alacağının mahsubu ile 94.267,50 TL depozito bedelinin 16/02/2006 tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline, fazlaya ilişkin talebin reddine karar verilmiştir.
+Kararı, taraf vekilleri temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre taraf vekillerinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle taraf vekillerinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harçlarının temyiz edenden alınmasına, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere 12.11.2020 tarihinde oy birliğiyle karar verildi.
