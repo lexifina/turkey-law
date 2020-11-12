@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2019/1305 E. , 2020/6991 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davacılar vekili ve davalı ... Anonim Türk Sigorta A.Ş. tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Davacı vekili; davalı ...tarafından zorunlu trafik poliçesi düzenlenen ve davacıların desteği olduğu söylenen ...'in kullandığı ... plaka sayılı otomobil ile davalı ... tarafından kullanılıp diğer davalı Ergo Sigorta A.Ş tarafından zorunlu trafik sigorta poliçesi düzenlenen ... plaka sayılı kamyonetin şerit ihlali yaparak çarpışması sonucu kaza meydana geldiğini, bu kaza sonucu davacıların desteği Yaşar'ın öldüğünü, davacıların ölen kişiye göre üçüncü kişi durumunda olduklarını, bu nedenle davacılar ...,... ve ...yönünden 100,00'er TL destekten yoksun kalma tazminatının her üç davalıdan, davacı ... için 25.000,00 TL, diğer her bir davacı için 15.000,00 TL olmak üzere 70.000,00 TL manevi tazminatın davalı ...'den alınıp davacılara ödenmesine karar verilmesini istemiştir.
+Davalılar, davanın reddine karar verilmesini savunmuşlardır.
+Mahkemece, iddia, savunma, yapılan yargılama ve toplanan deliller ile alınan bilirkişi raporuna göre; gerçek kişi davalı ... hakkındaki manevi tazminat talebinin feragat nedeni ile reddine, davalı ... hakkındaki maddi tazminat talebinin HMK. 150. maddesi uyarınca yenileninceye kadar işlemden kaldırılmasına, her iki
+davalı ... şirketinden talep edilen maddi tazminat yönünden; davacı ... için 73.216,26 TL, davacı ... için 7.177,15 TL, davacı ... için 1.602,00 TL olmak üzere toplam 81.995,41 TL 'nin dava tarihi olan 09/06/2014 tarihinden itibaren hesaplanacak değişen oranlı yasal faizi ile birlikte her iki davalı ... şirketinden müteselsilen alınıp davacılara ödenmesine, davacı ...'in fazlaya ilişkin 4.900,00 TL talebinin reddine, hüküm, davacılar vekili ve davalı ... Anonim Türk Sigorta A.Ş. tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere,bilirkişi raporu ile mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacılar vekilinin ve davalı ... Anonim Türk Sigorta A.Ş.'nin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 26,70 TL kalan onama harcının temyiz eden davacılardan alınmasına, aşağıda dökümü yazılı 4.228,31 TL kalan onama harcının temyiz eden davalı ... Anonim Türk Sigorta A.Ş.'nden alınmasına 12/11/2020 gününde oybirliğiyle karar verildi
