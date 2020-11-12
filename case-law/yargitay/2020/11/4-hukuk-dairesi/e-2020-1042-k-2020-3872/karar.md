@@ -1,0 +1,5 @@
+4. Hukuk Dairesi 2020/1042 E. , 2020/3872 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Asıl ve birleşen davalarda, davacılar ... ve diğerleri tarafından, asıl ve birleşen davalarda davalılar ... ve ... aleyhine 01/11/2010, 09/08/2011 ve 02/08/2011 günlerinde verilen dilekçeler ile trafik kazasından kaynaklanan ölüm sebebiyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl ve birleşen davaların kısmen kabulüne dair verilen 03/03/2014 günlü kararın Yargıtayca incelenmesi birleşen dosya davacısı ... vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü. Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 12/11/2020 gününde oy birliğiyle karar verildi.
