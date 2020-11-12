@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2020/2780 E. , 2020/2984 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... arasındaki davadan dolayı ... 2. Asliye Hukuk Hakimliğince verilen 25.04.2019 gün ve 2019/24 E.-2019/138 K. sayılı hükmü onayan Dairemizin 05.02.2020 gün ve 2019/2695 E.-2020/290 K. sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dairemizin 05.02.2020 tarihli onama ilamı davacı vekiline e-tebligat yoluyla 26.02.2020 tarihi itibariyle okundu sayılmış olup, sürenin işlemeye başladığı 27.02.2020 tarihinden itibaren 15 gün karar düzeltme süresi 12.03.2020 günü sonu itibariyle bittiği, sürenin bitim tarihi Covid-19 salgını nedeniyle işlemesi durdurulan süreden önce sona ermiş olup, bu haliyle 29.06.2020 tarihinde verilen karar düzeltme dilekçesi süresinden sonra verilmiş olduğundan, davalının karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davalıya geri verilmesine, 12.11.2020 gününde oybirliğiyle karar verildi.
