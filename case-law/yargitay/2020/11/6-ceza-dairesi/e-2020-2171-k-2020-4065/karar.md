@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2020/2171 E. , 2020/4065 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+Yalova 1. Ağır Ceza Mahkemesinin 2019/278 Esas ve 2019/727 Karar sayılı kararı ile yağma suçundan verilen mahkumiyet hükmüne karşı sanık ... savunmanının CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Bursa Bölge Adliye Mahkemesi 9. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 25/02/2020 gün, 2020/508 Esas ve 2020/515 Karar sayılı "Esastan red" kararına karşı, sanık ... savunmanı tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf başvurusunun esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... savunmanının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, Bursa Bölge Adliye Mahkemesi 9. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 25/02/2020 gün, 2020/508 Esas ve 2020/515 Karar sayılı "İstinaf Başvurusunun Esastan Reddi” hükmünün tebliğnameye uygun olarak ONANMASINA, CMK'nin 7165 sayılı Kanun ile değişik 304. maddesi gereğince, dosyanın Yalova 1. Ağır Ceza Mahkemesine; kararın bir örneğinin Bursa Bölge Adliye Mahkemesi 9. Ceza Dairesine gönderilmesine, 12.11.2020 tarihinde oy birliğiyle karar verildi.
