@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2020/733 E. , 2020/6811 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Düşme
+
+Sanığın, eşinin adına sahte vakaletname düzenlettirmek ve bu vekaletnameye istinaden tapuda satış işlemi gerçekleştirmek suretiyle sahtacilik suçunu işlediği iddia ve kabul edilerek, resmi belgede sahtecilik suçundan 5237 sayılı TCK'nin 204/1 ve 43. maddeleri gereğince cezalandırılmasına ilişkin Yerel Mahkeme kararının, suça konu vekaletnamenin ''kanun hükmü gereği sahteliği sabit oluncaya kadar geçerli belgelerden olduğu ve sanık hakkında TCK'nin 204/3. maddesinin de uygulanması gerektiği belirtilerek bozulmasına karar verildiği, bozma üzerine yapılan yargılamada, bozmaya karşı sanığın savunmasının alınması için yurtdışına talimat yazıldığı, talimat cevabı beklenmeden değişik gerekçe ile TCK'nin 66/1-e ve 67/4. maddeleri uyarınca kamu davasının düşmesine karar vermesi direnme kararı olmayıp bozmaya ''eylemli uyma'' sonucu verilen yeni bir karar olduğu kabul edilerek yapılan incelemede:
+Sanığa yüklenen "kanun hükmü gereğince sahteliği sabit oluncaya kadar geçerli olan belgede sahtecilik" suçunun suç tarihinde yürürlükte bulunan 5237 sayılı TCK'nin 204/1-3. maddelerinde düzenlenen suçu oluşturduğu, bu suçun yasada gerektirdiği cezasının türü ve üst sınırına göre, TCK'nin 66/1-d ve 67/4. maddelerinde öngörülen 15 yıllık asli, 22,5 yıl olağan üstü dava zamanaşımının, suç tarihten hüküm tarihine kadar gerçekleşmediği gözetilmeden, kamu davasının düşürülmesine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün bu nedenden dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 12.11.2020 tarihinde oy birliğiyle karar verildi.
