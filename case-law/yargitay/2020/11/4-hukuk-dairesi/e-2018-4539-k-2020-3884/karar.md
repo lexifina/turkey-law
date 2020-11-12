@@ -1,0 +1,5 @@
+4. Hukuk Dairesi 2018/4539 E. , 2020/3884 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat Hüseyin Yılmaz ve Avukat ... tarafından, davalı ... aleyhine 13/07/2015 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne, icra inkar tazminatı talebinin reddine dair verilen 20/03/2018 günlü kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.Mahkeme gerekçeli karar başlığında, dava tarihinin 13/07/2015 tarihi olarak yazılması gerekirken, 01/11/2017 tarihi olarak yazılması mahallinde düzeltilebilir maddi hata olarak görülmekle bozma sebebi yapılmamıştır.Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA 12/11/2020 gününde oy birliğiyle karar verildi.
