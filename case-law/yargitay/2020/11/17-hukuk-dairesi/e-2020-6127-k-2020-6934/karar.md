@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2020/6127 E. , 2020/6934 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+-K A R A R-
+
+1-Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulunun 19/06/2020 tarih ve 2019/4 Esas - 2020/1 Karar sayılı kararı gereğince, Sigortacılık Kanununu 30. maddesi ile kurulan Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararlarına karşı yasa yolu olarak Bölge Adliye Mahkemelerine gidilemeyeceği, doğrudan Yargıtay'a temyiz kanun yoluna başvurulması gerektiğine içtihadı birleştirme yoluyla karar verilmiştir.
+Bu durumda söz konusu Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu Kararı gereğince; Bölge Adliye Mahkemelerince istinaf incelemesi yapılamayacağından ve yasa yolu incelemesi bakımından temyize ilişkin hükümlerin uygulanması gerektiği anlaşıldığından İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesi 11.06.2020 gün ve 2020/886 Esas 2020/505 Karar sayılı kararının kaldırılmasına karar vermek gerekmiştir.
+2-5684 sayılı Sigortacılık Kanunu’nun 30/12 maddesinde “Beş bin Türk Lirasının altındaki uyuşmazlıklar hakkında verilen hakem kararları kesindir. Beş bin Türk Lirası ve daha üzerindeki uyuşmazlıklar hakkında verilen hakem kararlarına karşı karara Komisyon nezdinde itiraz edilebilir. İtiraz talebi münhasıran bu talepleri incelemek üzere Komisyon tarafından teşkil edilen hakem heyetlerince incelenir.….” hükmü düzenlenmiştir. Somut olayda, Sigorta Tahkim Komisyonu tarafından başvuru sahibinin talebinin kabulüne kesin olmak üzere karar verilmiştir. Anılan karar davalı vekili tarafından temyiz edilmiştir.
+5684 sayılı Sigortacılık Kanunu’nun 30/12 maddesinde belirtildiği gibi hakem heyeti kararlarına karşı itiraz taleplerinin Komisyon tarafından teşkil edilen itiraz hakem heyetince incelenmesi gereklidir. Ancak, dosyada itiraz hakem heyeti kararı bulunmamaktadır.
+Temyiz incelemesinin yapılabilmesi için yukarıda açıklanan nedenlerle Tahkim Komisyonu İtiraz Hakem Heyetince bir karar verilmesi gerektiğinden, Hakem Heyetince verilen kararın öncelikle, Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince başvuru sahibinin itirazı hakkında bir karar verilmesi, kararın temyiz edilmesi halinde dosyanın temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 12/11/2020 tarihinde oybirliğiyle karar verildi.
