@@ -1,0 +1,5 @@
+4. Hukuk Dairesi 2020/2833 E. , 2020/3883 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... ve ... tarafından, davalılar Destek Yapım Prodüksiyon Dış Ticaret AŞ ve diğerleri aleyhine 20/01/2015 gününde verilen dilekçe ile yayın yoluyla kişilik haklarının ihlali nedeniyle manevi tazminat ve yayın istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 16/01/2019 günlü kararın Yargıtayca incelenmesi davacı vekili ve davalılar ... Prodüksiyon Dış Ticaret AŞ ve ... vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü. Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre tarafların yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 54,40 TL'sinin davacıya, 54,40 TL'sinin de temyiz eden davalılara yükletilmesine, peşin alınan harçların bundan mahsubuna 12/11/2020 gününde oy birliğiyle karar verildi.
