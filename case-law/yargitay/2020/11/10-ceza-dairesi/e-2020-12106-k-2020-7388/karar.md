@@ -1,0 +1,15 @@
+10. Ceza Dairesi 2020/12106 E. , 2020/7388 K.
+
+"İçtihat Metni"Mahkeme : ANTALYA Bölge Adliye Mahkemesi 5. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1- Mahkûmiyet: Antalya 3. Ağır Ceza Mahkemesi'nin 07/06/2018 tarih, 2018/127 esas ve 2018/275 sayılı kararı
+2- İstinaf başvurusunun esastan reddi: Antalya Bölge Adliye Mahkemesi 5. Ceza Dairesi'nin 06/03/2019 tarih, 2018/1487 esas ve 2019/427 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanık müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteminin, 08/03/2018 tarihli Resmi Gazete'de yayınlanarak yürürlüğe giren 7079 sayılı Kanunun 94. maddesi ile 5271 sayılı Kanun'un 299/1-1. cümlesine getirilen değişiklik uyarınca; takdiren reddine karar verilerek duruşmasız inceleme yapılmıştır.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile, CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık müdafiinin temyiz isteminin hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere bağlı olarak yapılan incelemede,
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilen dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer itirazların reddine, ancak;
+Sanığa verilen adli para cezasının TCK’nın 52/4. maddesi uyarınca birer ay ara ile 20 eşit taksitte ödenmesine, taksitlerden birinin zamanında ödenmemesi halinde tamamının tahsil edileceğine karar verildikten sonra kararda “ödenmeyen adli para cezasının hapse çevrileceği” belirtilmeyerek TCK’nın 52/4. maddesinin son cümlesine aykırı davranılması,
+Kanuna aykırı, sanık müdafiinin temyiz istemleri bu nedenlerle yerinde olduğundan CMK'nın 302. maddesi gereğince hükmün BOZULMASINA, ancak bu durumun yeniden duruşma yapılmaksızın aynı Kanun'un 303. maddesi gereğince düzeltilmesi mümkün bulunduğundan, ilk derece mahkemesi hükmünün;
+Hüküm fıkrasının, sanığa verilen adli para cezasının taksitlendirilmesine ilişkin paragrafında yer alan ''taksitlerden birinin süresinde ödenmemesi halinde tamamının sanıktan tahsili'' ibaresinden sonra gelmek üzere ''ve ödenmeyen para cezasının hapse çevrileceği” ibaresinin eklenmesi suretiyle CMK'nın 303. maddesi uyarınca DÜZELTİLEREK TEMYİZ BAŞVURUSUNUN ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanık hakkındaki salıverilme talebinin reddine, 28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Antalya 3. Ağır Ceza Mahkemesi'ne, kararın bir örneğinin ise Antalya Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmesine, 12/11/2020 tarihinde oy birliğiyle karar verildi.
