@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2020/3450 E. , 2020/9953 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı bir kısım davalılar vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 5. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte ... 8. Asliye Hukuk Mahkemesinin 2015/177 E. - 2016/564 K. sayılı kararının Yargıtay'ca incelenmesi bir kısım davalılar vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava ve birleştirilen dava 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince, asıl ve birleştirilen davanın kabulüne ilişkin verilen karara karşı bir kısım davalılar vekili ile davalı ... mirasçısı ... tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince HMK’nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmiş olup, hüküm bir kısım davalılar vekilince temyiz edilmiştir.
+Karar tarihinde yürürlükte bulunan 6100 sayılı Hukuk Muhakemeleri Kanununun 362/1-a maddesi gereğince, miktarı veya her paydaş için değeri 47.530,00-TL'yi geçmeyen davalara ilişkin olarak Bölge Adliye Mahkemesi kararları kesin olup bu kararlar aleyhine temyiz yoluna başvurulamaz.
+Bu nedenle davalılardan ..., ..., ... ve ... mirasçılarından ..., ..., ..., ... yönünden temyiz dilekçesinin reddine karar verildikten sonra;diğer davalılar yönünden yapılan incelemede;
+Aşağıda açıklanan gerekçelerle ... Bölge Adliye Mahkemesi 5. Hukuk Dairesinin istinaf başvurusunun esastan ret kararı kaldırıldıktan sonra ... 8. Asliye Hukuk Mahkemesinin 2015/177 E 2016/564 K sayılı kararının incelenmesinde;
+Arsa niteliğindeki ... ili ... ilçesi ... mahallesi ... parsel sayılı taşınmaz ile emsalin üstün ve eksik yönleri belirlenip kıyaslaması yapılarak zeminine; resmi birim fiyatları esas alınıp, yıpranma payı da düşülerek yapılara değer biçilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1- Davalı ... 'in 26.10.2008 tarihinde vefat ettiği anlaşılmakla, gerekçeli karar başlığında muris yerine mirasçıların adlarının yazılması gerektiğinin düşünülmemesi,
+Doğru olmadığı gibi;
+2-Avrupa İnsan Hakları Mahkemesinin 12055/17 numaralı başvuru sonucu verilen 23.10.2018 tarihli kararı ve Anayasa Mahkemesinin 2016/9364 başvuru numaralı, 01.06.2019 gün 30791 sayılı Resmi Gazete'de yayımlanan kararı da göz önüne alınarak davacı idare lehine vekalet ücretine hükmedilmemesi gerektiğinden,
+a)Gerekçeli karar başlığından ...’in ad ve soyadının çıkarılmasına, yerine (..., ..., ..., ... ve ...)in ad ve soyadlarının yazılmasına,
+b) Gerekçeli kararın hüküm fıkrasının 5.bendinde gösterilen davacı idare lehine taktir edilen vekalet ücretine ilişkin bölümün hükümden çıkartılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 5.Hukuk Dairesi'ne GÖNDERİLMESİNE, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 11/11/2020 gününde oybirliğiyle karar verildi.
