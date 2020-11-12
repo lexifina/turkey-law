@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2020/2671 E. , 2020/6858 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte belge düzenleme
+HÜKÜM : Mahkumiyet
+
+Sanığın yokluğunda verilen hükmün aynı zamanda MERNİS adresi de olan sorgusu esnasında bildirdiği adresine, öncelikle 7201 sayılı Tebligat Kanunu'nun 21/1. maddesine göre tebligat yapılması gerekirken, doğrudan Tebligat Kanunu'nun 21/2. maddesi gereğince tebliği usulsüz olup sanığın öğrenme üzerine verdiği temyiz dilekçesi süresinde kabul edilerek yapılan incelemede;
+1) Sanık hakkında “2010 ve 2011 takvim yıllarında sahte fatura düzenleme” suçlarından açılan kamu davasında; sanığın, sahte fatura düzenlemediğini savunması karşında; maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından;
+a-Suça konu fatura asıllarının, bu faturaları kullanan mükelleflerden veya bu mükelleflerin ve sanığın bağlı bulunduğu vergi dairesinden sorulmak suretiyle, getirtilip dosya içine konulması, sanığa gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması, faturalardaki yazı ve imzaların kendisine ait olmadığını söylediği takdirde; yazı ve imza örnekleri temin edilerek, faturalardaki yazı ve imzaların sanığa ait olup olmadığı konusunda uzman bir kurum veya kuruluştan rapor alınması,
+b- Faturaları kullandığı belirlenen mükellefler hakkında karşıt inceleme raporu düzenlenip düzenlenmediğinin ilgili vergi dairesinden sorularak, düzenlenmiş ise onaylı örneklerinin getirtilmesi,
+c- Aynı mükellefler hakkında dava açılıp açılmadığını araştırılması; dava açılmış ise, dosyalarının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin çıkartılarak dosya içine konulması,
+d- Faturaları kullanan şirket yetkilileri veya kişilerin, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının, sanığı tanıyıp tanımadıklarının ve faturaların alınması konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ile mahkumiyetine hükmedilmesi,
+2) Kabule göre de; sanık hakkında sahte fatura düzenleme suçundan mahkumiyet hükmü kurulurken 213 sayılı VUK'nin 359/b maddesi uyarınca tayin edilen 3 yıl hapis cezasından, aynı kasıt altında birden çok sahte fatura düzenlediğinden bahisle TCK'nin 43. maddesi gereğince ¼ oranında artırım yapılacağı belirtilmesine rağmen hesap hatası yapılarak hapis cezasının 3 yıl 9 ay hapis yerine 4 yıl hapis olarak belirlenmesi ve bu oran üzerinden takdiri indirim uygulanarak fazla ceza tayin edilmesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanmakta olan 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 12/11/2020 tarihinde oy birliğiyle karar verildi.
