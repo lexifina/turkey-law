@@ -1,0 +1,15 @@
+14. Hukuk Dairesi 2017/794 E. , 2020/7210 K.
+
+"İçtihat Metni" 14. Hukuk Dairesi
+
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 16/01/2015 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 15/06/2016 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, İcra ve İflas Kanununun 121.maddesi uyarınca açılan ortaklığın giderilmesi isteğine ilişkindir.
+Mahkemece, davanın kabulü ile ortaklığın satış yoluyla giderilmesine karar verilmiştir.
+Hükmü, davacı vekili temyiz etmiştir.
+1-Yapılan yargılamaya, toplanan delillere ve tüm dosya içeriğine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2- HMK’nın 332 /1 ve 2 maddesi gereği yargılama giderlerine mahkemece re’sen hükmedilir. Yargılama gideri tutarı, hangi tarafa ve hangi oranda yükletildiği ve dökümü hüküm altında gösterilir. Bu yargılama giderleri, hem davayı kazanan tarafça daha önce peşin olarak ödenen hem de dava sonunda ödenmesi gereken harç ve masraflar ile yargılama gideri olan vekalet ücretidir. Davada haklı çıkan taraf kendisini vekille temsil ettirmiş ise vekalet ücreti diğer yargılama giderleri gibi haksız çıkan taraftan alınarak haklı çıkan “tarafa” verilir. Ancak paydaşlığın (ortaklığın) giderilmesi davaları iki taraflı, taraflar için benzer sonuçlar doğuran davalar olup, sonuçta kazanan ve kaybeden taraftan söz edilemeyeceğinden yargılama giderleri ve vekalet ücretinin “taraflara” payları oranında yükletilmesi gerekir. İİK'nın 121. maddesi uyarınca yetki belgesine dayalı olarak açılan ortaklığın giderilmesi isteğine ilişkin davalarda, davacı alacaklının taşınmazda payı bulunmadığından ve alacağını tahsile yönelik olarak dava açıldığından mahkemece alacaklı davacı yönünden yargılama giderlerine HMK’nin 332. maddesi gereğince hükmedilmelidir
+Somut olaya gelince; mahkemece, yargılama giderleri ile vekalet ücretinin paydaşlardan satış bedelinin dağıtılmasındaki oranlarda tahsiline karar verilmesi gerekirken davacı aleyhine yargılama gideri ve vekalet ücretine hükmedilmesi doğru görülmemiş ise de belirtilen hususlar kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden HUMK'nin 438/7. maddesi gereğince hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle sair temyiz itirazlarının reddine; (2) numaralı bent uyarınca hüküm sonucunun 6. bendinde yer alan "ve davacıdan", hüküm sonucunun 7. bendinde yer alan “davacı hissesine isabet eden miktarın ise davacı uhdesinde bırakılmasına” ibarelerinin hüküm sonucundan çıkarılmasına, hükmün DEĞİŞTİRİLMİŞ ve DÜZELTİLMİŞ bu şekliyle ONANMASINA, peşin yatırılan harcın yatırana iadesine, 12.11.2020 tarihinde oy birliğiyle karar verildi.
