@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2020/8401 E. , 2020/6540 K.
+
+"İçtihat Metni"
+Taraflar arasındaki alacak davasına dair Balıkesir 1. Asliye Hukuk Mahkemesinden verilen 13.04.2016 günlü ve 2009/395 E.-2016/455 K. Sayılı hükmün bozulması hakkında 13. Hukuk Dairesince verilen 13/06/2019 günlü ve 2018/4716 E. - 2019/7205 K. Sayılı ilama karşı, davacı ve davalı ... vekili tarafından kararın düzeltilmesi istenilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki mevcut belgelere göre, Yargıtay 13. Hukuk Dairesinin 13.06.2019 tarihli 2018/4716 Esas, 2019/7205 Karar sayılı kararı ile davacı kurumun karar düzeltme başvuru dilekçesinin davalılardan ...’a Tebligat Kanunu'nun 35. maddesine göre tebliğ edildiği anlaşılmaktadır. 7201 sayılı Kanunun 35. maddesinin ikinci fıkrasında “Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır.” düzenlemelerine yer verilmiştir. Dosya içerisinden davalı ...’a öncesinde Tebligat Kanunu’nun 21/1. maddesi kapsamında usulüne uygun şekilde tebligat yapıldığı anlaşılmakla birlikte, Tebligat Kanunu’nun 35. maddesine göre yapılan tebligatların ise öncesinde davalıya usulüne uygun şekilde tebligat yapılan adresten başka bir adrese çıkarıldığı anlaşılmaktadır. Bu durumda mahkemece; davalı ...’a Tebligat Kanunu hükümlerine uygun şekilde Yargıtay ilamının ve davacının karar düzeltme dilekçesinin tebliğ edilerek karar düzeltme süresi beklendikten sonra, karar düzeltme incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 12.11.2020 tarihinde oy birliğiyle karar verildi.
