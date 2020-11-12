@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2019/352 E. , 2020/11431 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK 57/1, 62, 52/2, 52/4, 53. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Dairemizin 20/06/2017 tarihli bozma ilamı üzerine dosyanın uzlaşma bürosuna gönderildiği ancak usulüne uygun uzlaşma teklifine rağmen tarafların uzlaşamadıkları belirlenerek yapılan yargılamada sanığın yokluğunda verilip tebliğ olunan mahkumiyet hükmünde temyiz süresinin CMUK'un 310. maddesi uyarınca 1 hafta olduğu gözetilmeksizin hatalı şekilde 15 gün olarak belirtilmek suretiyle yasa yoluna başvuru süresi konusunda tereddüt meydana getirilmesi karşısında, sanığın temyiz istediğinin süresinde olduğu kabul edilerek yapılan incelemede;
+Sanığın, katılana kendisini asker arkadaşının dayısı ... olarak tanıtarak Şanlıurfa'da buluştukları, sanığın katılana ''define bulduğunu, bunları İsviçre'ye götürüp satacağını ve katılana 600.000 TL değerinde araba alacağını'' anlattığını bir süre geçtikten sonra sanığın tekrar katılanı telefonla arayarak ''aracı aldığını ancak gümrük vergilerini yatıramadığını'' belirtip para istediğini, katılanında farklı zamanlarda 4 kez bu kişiye para gönderdiğini, iddia olunan olayda; sanık savunmaları, katılan beyanları ile dosya kapsamına göre; sanığın hileli hareketlerle haksız menfaat elde ettiği anlaşıldığından dolandırıcılık suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Sanığın katılandan farklı tarihlerde zincirleme şekilde para almış olması karşısında TCK 43. madde hükümlerinin uygulanması gerekirken uygulanmamış olması ayrıca tekerrüre esas sabıkası bulunan sanık hakkında TCK 58. madde gereği tekerrür hükümlerinin uygulanmamış olması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün ONANMASINA, 12/11/2020 tarihinde oy birliğiyle karar verildi.
