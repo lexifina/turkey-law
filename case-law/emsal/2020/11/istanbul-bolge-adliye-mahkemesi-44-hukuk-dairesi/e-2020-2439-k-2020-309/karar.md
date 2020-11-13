@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+44. HUKUK DAİRESİ
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+DOSYA NO: 2020/2439 Esas
+KARAR NO : 2020/309 Karar
+İNCELENEN KARARIN
+MAHKEMESİ: BAKIRKÖY 2. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 06/02/2020
+NUMARASI : 2019/761 E. - 2020/136 K.
+DAVANIN KONUSU: Menfi Tespit (Kıymetli Evraktan Kaynaklanan)
+KARAR TARİHİ: 13/11/2020
+6100 sayılı HMK'nın 352.maddesi uyarınca dosya incelendi.
+GEREĞİ DÜŞÜNÜLDÜ:Her ne kadar Bakırköy 2. Asliye Ticaret Mahkemesi tarafından verilen 06.02.2020 tarih ve 2019/761 esas 2020/136 karar sayılı karara karşı yapılan istinaf başvurusu üzerine dosya Dairemize gönderilmiş ise de;Taraflar arasındaki uyuşmazlığın, Hakimler ve Savcılar Kurulu Genel Sekreterliğinin 03/07/2020 tarih ve 635 sayılı kararı ile, Dairemiz ile 16. Hukuk Dairesi arasında 01/09/2020 tarihinde düzenlenen protokolün 2. maddesi gereğince, istinaf inceleme görevinin İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairelerine ait bulunduğu anlaşılmakla, dava dosyasının görevli daireye gönderilmesine karar verilmesi gerektiği kanaatindeyim.
+KARAR:Gerekçesi yukarıda açıklandığı üzere;01/09/2020 tarihli protokol gereğince Dairemizin GÖREVSİZLİĞİNE,Dosyanın istinaf incelemesi bakımından görevli İSTANBUL BÖLGE ADLİYE MAHKEMESİ 16. HUKUK DAİRESİ'NE GÖNDERİLMESİNE,6100 sayılı HMK'nın 352/1 maddesi gereğince, dosya üzerinden yapılan ön inceleme sonucu 13/11/2020 tarihinde oybirliği ile kesin olarak karar verildi.
