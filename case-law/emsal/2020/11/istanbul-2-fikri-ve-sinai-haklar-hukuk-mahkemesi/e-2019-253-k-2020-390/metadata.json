@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 2.Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "İstanbul 2.Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "esas_no": "2019/253",
+  "karar_no": "2020/390",
+  "decision_date": "2020-11-13",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=615695300",
+  "source_id": "615695300",
+  "source_sha256": "02f363c8c72102590627b21f343a8687fc567b67903acd0dd8b68366116411e3",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:615695300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
