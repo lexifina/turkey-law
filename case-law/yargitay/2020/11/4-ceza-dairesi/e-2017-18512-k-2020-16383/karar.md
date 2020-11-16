@@ -1,0 +1,11 @@
+4. Ceza Dairesi 2017/18512 E. , 2020/16383 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, kasten yaralama, 6136 sayılı Yasaya muhalefet
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+7201 sayılı Tebligat Kanunu'nun 10. maddesine göre tebligatın, öncelikle muhatabın beyan ettiği, en son adrese yapılması, bu adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilip, bu adrese tebligatın yapılması, bilinen en son adres ile adres kayıt sistemindeki adres aynı ise MERNİS adresi olduğu belirtilmeksizin adres kayıt sistemindeki adres esas alınarak, Tebligat Kanununun 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanunun 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, merci tarafından, tebligata, Tebligat Kanununun 23/1-8 ve Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin 16/2. maddesi hükümlerine göre, (Tebligat çıkarılan adres muhatabın adres kayıt sistemindeki adresi olduğundan, tebliğ imkansızlığı durumunda, tebligatın, Tebligat Kanununun 21/2. maddesine göre bu adrese yapılması) gerektiğine dair şerh düşülerek ve cezavinde de 5271 sayılı CMK'nın 35/3. maddesine göre tebliğ işlemlerinin tamamlanması gerekmektedir.
+İncelemeye konu dosyada, gerekçeli kararın katılan sanık ...’ya 5271 sayılı CMK'nın 35/3. maddesine uygun olmayan tebliğin ve sanık ... ’nin doğrudan MERNİS adresine MERNİS şerhiyle çıkarılan tebligatın muhtara tebliğnin usulsüz olduğu,
+Anlaşıldığından, sanık ... müdafii ile katılan sanıklar ... ile ...’un temyiz davası istekleri hakkında şimdilik bir KARAR VERMEYE YER OLMADIĞINA ve dosyanın, tebliğ işlemi gerçekleştirildikten ve verilmesi halinde temyiz dilekçesi eklendikten, gerekirse EK TEBLİĞNAME DÜZENLENDİKTEN sonra Dairemize yollanılmak üzere, incelenmeksizin karar mahkemesine GERİ GÖNDERİLMESİNE, 16/11/2020 tarihinde oy birliğiyle karar verildi.
+Hükme iştirak eden üye ...'un, 26.12.2020 tarihinde vefat etmesi nedeniyle imza eksikliğinin giderilemediğine dair 5271 sayılı CMK'nın 232/5. maddesine istinaden düşülen iş bu şerhin altı imzalanmıştır.
