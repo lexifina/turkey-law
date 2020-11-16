@@ -1,0 +1,13 @@
+1. Hukuk Dairesi 2018/5493 E. , 2020/6035 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 1. HUKUK DAİRESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL-TAZMİNAT
+
+Taraflar arasındaki davadan dolayı ... Bölge Adliye Mahkemesi 1.Hukuk Dairesi Hakimliğinden verilen 18.09.2018 gün ve 60- 1097 sayılı kararın Yargıtayca incelenmesi davalı ... vekili tarafından istenilmiş olmakla, dosya tetkik olunarak gereği düşünüldü.
+-KARAR-
+Dava, muris muvazaası hukuksal nedenine dayalı miras payı oranında tazminat isteğine ilişkindir.
+Mahkemece, mirasbırakan tarafından yapılan temlikin muvazaalı olduğunun ispat edilemediği gerekçesi ile davanın reddine karar verilmiş, davacılar vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 1. Hukuk Dairesince 6100 sayılı HMK’nin 353/1-b-2 maddesi gereğince istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına, mirasbırakanın yaptığı temlikin mirastan mal kaçırma amaçlı ve muvazaalı olduğu gerekçesi ile her bir davacı için 38.327,00’şer TL tazminatın davalı ...'den tahsiline karar verilmiştir.
+Bilindiği üzere, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 362/1-a maddesi uyarınca, 2018 yılı itibariyle dava değeri 47.530,00 TL'den az olan davalara ait bölge adliye mahkemesi kararlarına karşı temyiz yoluna gidilemeyeceği öngörülmüştür.
+Muris muvazaası nedeniyle payı oranında açılan davalarda, davacılar arasında zorunlu dava arkadaşlığı yoktur. Bu durumda dava değeri, her bir davacının dava ettiği miras payının dava tarihindeki değeri olacaktır. Somut olayda, 17.09.2013 tarihinde 5.000,00 TL dava değeri gösterilmek suretiyle ve nispi peşin harç yatırılarak eldeki davanın açıldığı ve yargılama sırasında dava konusu taşınmazın tamamının değerinin 153.309,00 TL, davacıların her birinin 1/4’er miras payına isabet eden değerin ise 38.327,00’şer TL olarak saptandığı, davacıların yargılama sırasında keşfen saptanan değer üzerinden harcı ikmal ettikleri, davacılar arasında ihtiyari dava arkadaşlığı bulunmakla dava değerinin her bir davacı açısından ayrı ayrı 38.327,00’şer TL olduğu görülmektedir. Bu durumda, hükmü temyiz eden davalının her bir davacı açısından sorumlu olduğu dava değerinin 2018 yılı itibarıyla temyiz kesinlik sınırı olan 47.530,00 TL’nin altında kaldığı anlaşılmaktadır.
+Öte yandan, temyiz kesinlik sınırı içinde kalması nedeniyle temyiz kabiliyeti olmayan kararlara karşı temyiz isteği yönünden mahkemece bir karar verilebileceği gibi 01.06.1990 gün ve 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay tarafından da bir karar verilebilir.
+Yukarıda açıklanan nedenlerle, eldeki dava bakımından davalı ... vekilinin temyiz isteğinin değerden REDDİNE, alınan peşin harcın davalı ...'a geri verilmesine, 16/11/2020 tarihinde oybirliğiyle karar verildi.
