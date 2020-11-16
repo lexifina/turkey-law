@@ -1,0 +1,9 @@
+17. Hukuk Dairesi 2020/9010 E. , 2020/7110 K.
+
+"İçtihat Metni" Davacı ... ile davalı Anadolu Anonim Türk Sigorta A.Ş. aralarındaki dava hakkında İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesi’nden verilen 17/01/2019 gün ve 2017/1608-2019/58 sayılı kararın Dairemiz’in 01/07/2020 gün ve 2019/1792-2020/4253 sayılı kararı ile onanmasına karar verilmiş olup, davalı vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+6100 sayılı Hukuk Muhakemeleri Kanunu 1.10.2011 tarihinde yürürlüğe girmiş ise de, bu Kanuna 6217 sayılı Kanunla ilave edilen geçici 3. maddenin (1.) bendinde, Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanunun 26.09.2014 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ila 454. madde hükümlerinin uygulanmasına devam olunacağı hükme bağlandığından, karar düzeltme talebinin incelenmesi gerekmiştir.
+İlk derece mahkemesince davanın kısmen kabulüne karar verilmiş, bu karara karşı istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verilmiştir. Bölge Adliye Mahkemesi kararı temyiz edilmiş, Dairemizce hükmün onanmasına karar verilmiştir. Davalı vekili tarafından Dairemiz’in onama ilamına karşı karar düzeltme talebinde bulunulmuştur. Bölge Adliye Mahkemesince verilen kararın temyizi üzerine Yargıtayca verilen karara karşı karar düzeltme yolu veya olağan kanun yolu bulunmamaktadır. Açıklanan sebeple davalı vekilinin karar düzeltme dilekçesinin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin KARAR DÜZELTME DİLEKÇESİNİN REDDİNE, tashihi karar peşin harcının karar düzeltme isteyen davalıya geri verilmesine 16/11/2020 gününde oybirliğiyle karar verildi.
