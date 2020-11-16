@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2019/1750 E. , 2020/6000 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabulü ile 2.542 TL maddi ve 4.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat talebinin dayanağı olan Niğde Ağır Ceza Mahkemesinin 2014/290 Esas – 2015/53 Karar sayılı ceza dosyası kapsamında, davacının uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan 07/07/2014 – 24/09/2014 tarihleri arasında gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 05/03/2015 tarihinde kesinleştiği, davanın tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı ve dava için kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Karar tarihinde yürürlükte bulunan düzenleme dikkate alındığında, davacı lehine hükmolunan vekalet ücreti miktarında herhangi bir isabetsizlik bulunmadığı anlaşıldığından, tebliğnamedeki bu hususa ilişkin düzeltilerek onama isteyen görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin, tazminat şartlarının gerçekleşmediğine, davanın reddine karar verilmesi gerektiğine ve yerinde görülmeyen sair nedenlere ilişkin temyiz itirazlarının reddine, ancak;
+Cezaevi harcamalarının 5271 sayılı CMK'nın 141 ve devamı maddelerine göre belirlenmesi gereken maddi zarar kapsamına dahil edilemeyeceğinin dikkate alınmaması,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden maddi tazminat miktarının 2.112 TL'ye indirilmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 16/11/2020 tarihinde oybirliğiyle karar verildi.
