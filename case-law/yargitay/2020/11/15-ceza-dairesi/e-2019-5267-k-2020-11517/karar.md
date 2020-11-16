@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2019/5267 E. , 2020/11517 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK’nın 158/1-e, 35/1, 53, 52/2. maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm katılan vekili ve sanık müdafi tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Sanığın, ...’ın kimlik bilgilerini kullanarak Bolu İzzet Baysal Eğitim ve Araştırma Hastanesinde görevli doktor ...’ye ibraz etmek suretiyle reçete tanzim ettirdiği, bu şekilde içerik olarak sahte olan reçeteyi eczaneye ibraz ettiği ve ilaçlar ile eczaneden çıkarken yakalandığı iddia edilen olayda;
+Zonguldak 2. Ağır Ceza Mahkemesinin 2015/39 E. 2015/91 K. 02/06/2015 tarihli kararı ile Mahkeme dosyasının, Bolu 1. Ağır Ceza Mahkemesinin 2015/2 Esas sayılı dosyası ile birleştirilmesine, birleştirme uyuşmazlığının çözümü için dosyanın Yargıtay ilgili Ceza Dairesine gönderilmesine karar verilmiş, Yargıtay 5. Ceza Dairesinin 09/11/2015 tarih 2015/9650 Esas 2015/16017 Karar sayılı ilamı ile dosyanın Bolu 1. Ağır Ceza Mahkemesinin 2015/2 Esas sayılı dosyası ile birleştirilmesine, davanın Bolu 1. Ağır Ceza Mahkemesinin dosyası üzerinden yürütülmesine karar verildiği Zonguldak 2. Ağır Ceza Mahkemesinin 07/12/2015 tarihli müzekkeresinden anlaşılmış olmakla, Zonguldak 2. Ağır Ceza Mahkemesinin 2015/39 E. sayılı dosyanın akıbetinin araştırılması, her iki dava dosyasının birleştirilmesi, birleştirme imkanı olmaz ise esasa etkili belgelerin onaylı birer örneğinin dosya arasına alınması ve zincirleme suç hükümlerinin uygulanıp uygulanmayacağı değerlendirilerek Yargıtay Ceza Genel Kurulu'nun 15/03/2016 tarih 2014/847 Esas, 2016/128 sayılı kararı da gözetilerek hüküm kurulması gerekirken eksik inceleme ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafii ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca sair hususlar incelenmeksizin hükmün BOZULMASINA, 16/11/2020 tarihinde oybirliğiyle karar verildi.
