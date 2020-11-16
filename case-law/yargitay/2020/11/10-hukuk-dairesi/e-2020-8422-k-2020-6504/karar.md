@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2020/8422 E. , 2020/6504 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, 1479 sayılı Yasa kapsamında ölüm aylığının kesilmesine ilişkin Kurum işleminin iptali ile kesilen aylığın kesildiği tarihten itibaren devam etmesi gerektiğinin tespiti ile ödenmeyen aylıkların yasal faizi ile Kurumdan tahsili istemine ilişkindir.
+İlk Derece Mahkemesince davanın reddine karar verilmesi üzerine davacı vekilince istinaf kanun yoluna başvurulmuştur.
+Bölge Adliye Mahkemesince, davacı vekilinin istinaf talebinin esastan reddine dair karar verilmiştir.
+Bölge Adliye Mahkemesi kararının, davacı vekilince temyiz edilmesi üzerine Dairemizin 11.11.2019 tarih ve 2017/3380 Esas ve 2019/8356 Karar sayılı ilamıyla bozulmakla, Kocaeli 1. İş Mahkemesince bozmaya uyarak yapılan yargılama sonucunda davanın kabulüne karar verilmiştir.
+... İş Mahkemesince verilen kararın temyizen incelenmesi davalı kurum vekili tarafından istenmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Somut olayda, davacının 5434 sayılı Yasa kapsamında sigortalı olan eşinin 20.10.1984 tarihinde vefat ettiği, 01.11.1984 tarihinden itibaren davacıya eşinden dolayı ölüm aylığı tahsis edildiği, davacının 1479 sayılı Yasa kapsamında sigortalı olan annesinin 01.06.1997 tarihinde vefat ettiği, davacıya 12.06.2009 tarihli talebi üzerine annesinden 01.07.2009 tarihinden itibaren ölüm aylığı tahsis edildiği, davalı Kurumca davacının hak sahibi sıfatı ile annesinden aldığı ölüm aylığının iptal edilip ödenen 27.654,90 TL için borç tahakkukuna dair Kurum işlemi yapıldığı, davacı tarafından iptali istenen Kurum işleminin 01.07.2009 tarihinden itibaren aldığı ölüm aylığının kesilmesine ilişkin işlem olduğu, taraflar arasında 01.09.2003 tarihi itibariyle bir uyuşmazlık olmadığı anlaşılmakla, mahkemece davacının vefat eden annesinden dolayı 01.09.2003 tarihi itibari ile aylığa hak kazandığının tespiti ile 01.04.2004 tarihinden itibaren ölüm aylığının kesilmesine ilişkin kurum işleminin iptaline dair verdiği karar isabetsizdir.
+Mahkemece, bu maddi ve hukuki olgular gözetilmeksizin yanılgılı değerlendirme sonucu yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle, hüküm fıkrasının 1. ve 2. bendinin silinerek yerine; ''1-Davanın kabulü ile davacının 01.07.2009 tarihi itibari ile annesi üzerinden ölüm aylığı almaya hak kazandığının tespiti ile kesilen aylıkların yeniden bağlaması gerektiğinin tespitine,
+2-Davacının 01.07.2009 tariihnden itibaren 1479 sayılı Yasa kapsamında ölüm aylığının kesilmesine dair Kurum işleminin iptaline'' ibaresi yazılarak, kararın bu şekliyle DÜZELTEREK ONANMASINA, 16.11.2020 gününde oybirliğiyle karar verildi.
