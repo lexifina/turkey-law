@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2020/7394 E. , 2020/7091 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+-K A R A R-
+
+Başvuru sahibi vekili; 30.10.2017 tarihli trafik kazasında ... plakalı araçta değer kaybı meydana geldiğini, davalı ... ile uzlaşma sağlanamadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 100,00 TL değer kaybı tazminatı talebinde bulunmuş, Sigorta Tahkim Komisyonu Hakem Heyetince, başvurunun kabulü ile 3.676,00 TL değer kaybının 01/06/2018 tarihinden işleyecek yasal faizi ile davalı ... şirketinden tahsili ile başvuru sahibine ödenmesine, dair kesin olarak karar verilmiş; anılan karar davalı vekili tarafından temyiz edilmiştir.
+5684 sayılı Sigortacılık Kanunu’nun 30/12 maddesinde “Beş bin Türk Lirasının altındaki uyuşmazlıklar hakkında verilen hakem kararları kesindir. Beş bin Türk Lirası ve daha üzerindeki uyuşmazlıklar hakkında verilen hakem kararlarına karşı karara Komisyon nezdinde itiraz edilebilir. İtiraz talebi münhasıran bu talepleri incelemek üzere Komisyon tarafından teşkil edilen hakem heyetlerince incelenir. Beşbin Türk Lirası ve daha üzerindeki uyuşmazlıklar hakkında verilen hakem kararları bu madde uyarınca süresinde itiraz başvurusunda bulunulmaması hâlinde kesinleşir (Ek cümle: 3/4/2013-6456/45 md.). Bu uyuşmazlıklar hakkında bu madde uyarınca yapılan itiraz üzerine verilen karar kesindir 3/4/2013-6456/45 md.). Kırk bin Türk Lirasının üzerindeki uyuşmazlıklar hakkında itiraz üzerine verilen kararlar için temyize gidilebilir”.
+Somut olayda, hakem heyetinde talebin kabulüne dair karar verilmesi üzerine davalı vekili hakem heyeti kararını temyiz etmişse de yukarıda anılan madde uyarınca temyiz
+incelemesinin yapılabilmesi için öncelikle Tahkim Komisyonu İtiraz Hakem Heyetince bir karar verilmesi gerektiğinden, Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince davalı vekilinin itirazı hakkında verilen kararın temyiz edilmesi halinde dosyanın temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 16/11/2020 tarihinde oybirliğiyle karar verildi.
