@@ -1,0 +1,17 @@
+10. Ceza Dairesi 2019/5663 E. , 2020/7577 K.
+
+"İçtihat Metni"Mahkeme : İSKENDERUN 1. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+7201 sayılı Tebligat Kanun'unun 10/2. maddesinde; “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” düzenlemesi ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntem benimsendiği dikkate alındığında; somut olayda sanığın yokluğunda verilen hükmün öncelikle bilinen en son adrese, MERNİS adresi olduğu belirtilmeksizin, 7201 sayılı Tebligat Kanun'unun 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı kanunun 21/2. maddesi uyarınca adres kayıt sistemindeki adresin bilinen en son adres olduğu kabul edilerek tebliğ edilmesi gerektiği halde; MERNİS adresine doğrudan Tebligat Kanun'unun 21/2. maddesi gereğince 27.03.2012 tarihinde yapılan tebliğin usulsüz olduğu anlaşılmakla, sanık ...’ın temyizinin öğrenme üzerine ve süresinde olduğu kabul edilerek eski hale getirme talebinin kabulü ile temyiz isteği süresi içinde görülerek yapılan incelemede;
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile aşağıda belirtilenin dışında yaptırımların doğru biçimde belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1) Karar başlığında suç tarihinden sonra gelmek üzere sanık hakkında gözaltı tarihi:20.10.2010-21.10.2010 olarak yazılmasına,
+2)Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 karar sayılı hükmü ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve 7242 sayılı Kanun'un 10. maddesinde yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+3) Adli Tıp Kurumu Adana Grup Başkanlığı tarafından alınan şahit numunelerin müsaderesine karar verilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün BOZULMASINA; ancak bu durumun yeniden yargılama yapılmaksızın CMUK'nın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan,
+1) TCK'nın 53. maddesinin uygulanması ile ilgili bölümün hüküm fıkrasından çıkarılması ve yerine “Anayasa Mahkemesi'nin 08.10.2015 tarihli iptal kararından ve 7242 sayılı Kanun'un 10. maddesinde yapılan değişiklikten sonra oluşan durumuna göre, sanık hakkında, TCK'nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına” ibaresinin eklenmesi,
+2) Hüküm fıkrasının müsadereye ilişkin bölümünde yer alan "...uyuşturucu maddenin" ibaresinden sonra gelmek üzere "ve Adli Tıp Kurumu Adana Grup Başkanlığı’nca suç konusu maddeden alınan şahit numunenin" ibaresinin eklenmesi,
+Suretiyle hükmün DÜZELTİLEREK ONANMASINA, 16/11/2020 tarihinde oy birliği ile karar verildi.
