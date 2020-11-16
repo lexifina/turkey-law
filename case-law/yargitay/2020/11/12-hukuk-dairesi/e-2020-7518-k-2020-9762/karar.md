@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2020/7518 E. , 2020/9762 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+7251 sayılı Hukuk Muhakemeleri Kanunu ile Bazı Kanunlarda Değişiklik yapılması Hakkında Kanunun 29. maddesinde; “ 6100 Sayılı Kanununu 310 uncu maddesine aşağıdaki fıkralar ekenmiştir.
+(2) Feragat veya kabul, hükmün verilmesinden sonra yapılmışsa, taraflarca kanun yoluna başvurulmuş olsa dahi, dosya kanun yolu incelemesine gönderilmez ve ilk derece mahkemesi veya bölge adliye mahkemesince feragat veya kabul doğrultusunda ek karar verilir.
+(3) Feragat veya kabul, dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı feragat veya kabul hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir.” düzenlemesine yer verilmiştir.
+... 1. İcra Hukuk Mahkemesi'nin 28.03.2019 tarih ve 2019/159 E. - 2019/392 K. sayılı şikayetin reddi kararına karşı borçlu vekili tarafından istinaf yoluna başvurulduğu, ... Bölge Adliye Mahkemesi 12. Hukuk Dairesi'nin 16.07.2020 tarih ve 2019/1646 E. - 2020/1065 K. sayılı istinaf başvurusunun esastan reddine karar verildiği, aynı zamanda ihale alıcısı olan alacaklı banka yetkililerinin 28.7.2020 havale tarihli dilekçe ile davayı kabul ettiği ve borçlu tarafından 30.07.2020 tarihinde temyiz yoluna başvurulduğu anlaşıldığından, 7251 sayılı Kanun’un 29. maddesi ile 6100 sayılı HMK’nun 310. maddesine eklenen 2. fıkra gereğince, davanın kabulü hakkında İlk Derece Mahkemesi’nce ek karar verilmek üzere dosyanın temyiz incelemesi yapılmaksızın iade edilmesi gerekmiştir.
+SONUÇ : Alacaklı ihale alıcısının davayı kabulü hakkında İlk Derece Mahkemesi’nce ek karar verilmek üzere HMK'nun 310/2. maddesi uyarınca dosyanın İlk Derece Mahkemesi’ne İADESİNE, 16/11/2020 tarihinde oybirliği ile karar verildi.
