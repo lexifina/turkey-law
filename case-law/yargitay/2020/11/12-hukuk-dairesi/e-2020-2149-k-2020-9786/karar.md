@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2020/2149 E. , 2020/9786 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının dosyası dairemize gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+1-6100 sayılı HMK’nın 334/1. maddesi; “Kendisi ve ailesinin geçimini önemli ölçüde zor duruma düşürmeksizin, gereken yargılama veya takip giderlerini kısmen veya tamamen ödeme gücünden yoksun olan kimseler, iddia ve savunmalarında, geçici hukuki korunma taleplerinde ve icra takibinde, taleplerinin açıkça dayanaktan yoksun olmaması kaydıyla adli yardımdan yararlanabilirler”, aynı Kanunun 336/2. maddesi ise; “Talepte bulunan kişi, iddiasının özeti ile birlikte, iddiasını dayandıracağı delilleri ve yargılama giderlerini karşılayabilecek durumda olmadığını gösteren mali durumuna ilişkin belgeleri mahkemeye sunmak zorundadır” şeklinde düzenlenmiştir.
+Yukarıda anılan yasal düzenlemelere göre, şikayetçi, adli yardım talebini mali durumunu göstermeye yeterli somut bir belgeye dayandırmadığından, temyiz yasa yoluna başvurusu nedeniyle adli yardım talebinin REDDİNE,
+2-Bu red kararının, adli yardım talebinde bulunana mahkemesince tebliğine, süresi içinde itiraz etmesi halinde, itirazın incelenmesi için dosyanın mahkemesince Yargıtay 14. Hukuk Dairesine gönderilmesine, itirazın reddi ya da itiraz edilmemesi halinde temyiz harcının tamamlanması için mahal mahkemesince;
+Temyiz harç ve masraflarının yatırılması için şikayetçi tarafa İİK'nın 366. maddesine istinaden HMK'nın 366. maddesi atfıyla HMK'nın 344. maddesi uyarınca, yöntemine uygun bir hafta kesin süre içeren muhtıra gönderilerek, muhtıranın tebliğinden itibaren belirtilen yasal süre beklendikten sonra, anılan madde uyarınca işlem yapılması, temyiz harç ve masraflarının süresi içinde yatırılması halinde, tebligat mazbatası ile birlikte Dairemize gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 16/11/2020 gününde oy birliğiyle karar verildi.
