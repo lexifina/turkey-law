@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/1966 E. , 2020/6011 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabulü ile 2.087,13 TL maddi, 3000,00 TL manevi tazminatın tutuklama tarihi olan 23/02/2013 tarihinden işletilecek yasal faiz ile birlikte davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Uyuşturucu ve uyarıcı madde ticareti yapma ve sağlama suçundan 23/02/2013 – 15/05/2013 tarihleri arasında tutuklu kalıp hakkında KYOK verilen davacının 10.000,00 TL maddi, 30.000,00 TL manevi tazminat talebine ilişkin davada yerel mahkemece asgari ücret üzerinden hesaplanan 2.087,13 TL maddi, 3.000,00 TL manevi tazminatın davalı Hazineden alınarak davacıya ödenmesine hükmedilmesinde;
+Nesnel bir ölçüt olmamakla birlikte, davacı lehine hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, hükümlü kaldığı süre ve tazminat davasının kesinleşeceği tarihe kadar elde edeceği parasal değer dikkate alınıp, hak ve nesafet ilkelerine uygun makul bir miktar olarak tayin ve tespiti gerekirken, belirlenen ölçütlere uymayacak miktarda eksik manevi tazminata hükmolunması temyiz edenin sıfatına göre bozma nedeni yapılmamış, gerekçeli karar başlığında, dava türü olarak, "Koruma tedbirleri nedeniyle tazminat'' yerine, ''Yakalama veya Tutuklama Sonrası KYO veya Beraat Kararı Verilmesi Halinde Tazminat'' ibaresine yer verilmesi, mahallinde düzeltilmesi mümkün yazım yanlışlığı olarak kabul edilmiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin tazminat miktarının fazla olduğuna, vekalet ücreti istemine, usul ve yasaya aykırı karar verildiğine ilişkin tüm temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 16.11.2020 tarihinde oybirliğiyle karar verildi.
