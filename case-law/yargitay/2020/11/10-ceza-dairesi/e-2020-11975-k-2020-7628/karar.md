@@ -1,0 +1,18 @@
+10. Ceza Dairesi 2020/11975 E. , 2020/7628 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : Mahkûmiyet; Antalya 1. Ağır Ceza Mahkemesi'nin 08/10/2018 tarihli 2018/130 esas ve 2018/492 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hükümler sanıklar ve müdafileri ile Antalya Bölge Adliye Mahkemesi Cumhuriyet savcısı tarafından temyiz edilmekle temyiz edenlerin sıfatı, başvurusu süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanıklar ..., ..., ..., ..., ... ve ... müdafilerinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin istemlerinin, 08/03/2018 tarihli Resmi Gazete'de yayınlanarak yürürlüğe giren 7079 sayılı Kanun'un 94. maddesi ile 5271 sayılı Kanun'un 299/1-1. cümlesine getirilen değişiklik uyarınca; takdiren reddine karar verilerek duruşmasız inceleme yapılmıştır.
+1) Sanık ... hakkında verilen hükme yönelik yapılan temyiz incelemesinde:
+Sanık ...'un kendisine 02/10/2019, müdafiine 09/10/2019 tarihinde tebliğ edilen hükmün, CMK'nın 291/1. maddesinde belirtilen on beş günlük kanunî temyiz süresinden sonra sanık tarafından 28/11/2019 tarihinde eski hale getirme ve temyiz isteminde bulunulduğu anlaşıldığından, sanığın eski hale getirme talebi yerinde görülmediğinden usul ve yasaya uygun bulunan 18/09/2020 tarihli temyiz isteminin reddine ilişkin ek karara yönelik temyiz isteminin CMK'nın 302/1. maddesi gereğince ESASTAN REDDİNE,
+2) Sanıklar ..., ..., ..., ..., ..., ..., ..., ... ve ... hakkında verilen hükümlere yönelik yapılan temyiz incelemesinde:
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile aynı kanunun 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak sanıklar ve müdafilerinin temyiz isteminin CMK'nın 294/2. maddesi kapsamında hükümlerin hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere yönelik olarak yapılan incelemede;
+Sanıklar hakkında uyuşturucu madde ticareti yapma suçundan kurulan hükme ilişkin istinaf isteğinin esastan reddine dair Antalya Bölge Adliye Mahkemesi 12. Ceza Dairesi'nin kararı hukuka uygun bulunduğundan, sanıklar ve müdafilerinin yerinde görülmeyen temyiz istemlerinin CMK'nın 302/1 maddesi uyarınca ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanıklar hakkındaki tahliye talebinin reddine,
+3) Sanık ... hakkında verilen hükme yönelik yapılan temyiz incelemesinde:
+5271 sayılı CMK.nın 288. ve 294. maddelerinde yer alan düzenlemeler ile aynı kanunun 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak Cumhuriyet savcısının delillerin hatalı değerlendirilerek sanığın mahkumiyeti yerine beraatine karar verildiğine dair temyiz isteminin CMK’nın 294/2. maddesi kapsamında ve hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere yönelik olarak yapılan incelemede;
+Dosya kapsamına göre mahkemenin kabul ve uygulamasında isabetsizlik görülmediğinden tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Sanık hakkında uyuşturucu madde ticareti yapma suçundan kurulan beraat hükmüne ilişkin istinaf isteğinin esastan reddine dair Antalya Bölge Adliye Mahkemesi 12. Ceza Dairesi'nin kararı hukuka uygun bulunduğundan, Antalya Bölge Adliye Mahkemesi Cumhuriyet savcısının yerinde görülmeyen temyiz isteminin CMK'nın 302/1 maddesi uyarınca ESASTAN REDDİNE, 28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Antalya 1. Ağır Ceza Mahkemesine; kararın bir örneğinin Antalya Bölge Adliye Mahkemesi 12. Ceza Dairesine gönderilmesine, 17/11/2020 tarihinde oy birliği ile karar verildi.
