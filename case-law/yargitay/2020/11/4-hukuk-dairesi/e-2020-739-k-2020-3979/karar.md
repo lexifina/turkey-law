@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2020/739 E. , 2020/3979 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Asıl davada davacılar ... ve diğerleri vekili Avukat ... tarafından davalılar ... ve ... aleyhine 15/11/1999 gününde, karşı davada; davacı ... vekili tarafından davalılar ..., ... ve ... aleyhinde 03/12/1999 gününde verilen dilekçe ile trafik kazası nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davalı ... yönünden reddine, mahkememizin (kapatılan ... Asliye Hukuk Mahkemesi) 22/01/2004 tarih 1999/40 esas, 2004/4 karar sayılı ilamı ile kesinleşmiş olan, diğer hususların bozma yapılmamış ve bozma ilamına konu yapılmamış, kesinleşmiş olması sebebiyle bu hususlarda yeniden karar verilmesine yer olmadığına dair verilen 03/10/2017 günlü kararın Yargıtayca incelenmesi davalı asil ... tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 17/11/2020 gününde oy birliğiyle karar verildi.
