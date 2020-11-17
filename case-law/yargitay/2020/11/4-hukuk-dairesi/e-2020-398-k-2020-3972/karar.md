@@ -1,0 +1,5 @@
+4. Hukuk Dairesi 2020/398 E. , 2020/3972 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Davacılar ... ve diğerleri vekili Avukat ... tarafından, davalı ... aleyhine 23/02/2016 gününde verilen dilekçe ile trafik kazası nedeni ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın destekten yoksun kalma niteliğinde tazminat talebinin feragat nedeniyle reddine, manevi tazminat talebine ilişkin karar bozma dışı bırakıldığından bu konuda yeniden hüküm kurulmasına yer olmadığına, dair verilen 19/04/2016 günlü kararın Yargıtayca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü. Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 17/11/2020 gününde oy birliğiyle karar verildi.
