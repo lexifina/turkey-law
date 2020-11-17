@@ -1,0 +1,34 @@
+T.C.
+İSTANBUL
+2.FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+ESAS NO : 2018/225
+KARAR NO : 2020/393
+
+DAVA : İtirazın İptali (Fikir Ve Sanat Eseri Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 25/04/2018
+KARAR TARİHİ : 17/11/2020
+
+Mahkememizde görülmekte bulunan İtirazın İptali (Fikir Ve Sanat Eseri Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılamasının sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekilinin dava dilekçesinde özetle; müvekkili ile davalı arasında imzalanan 16.04.2015 tarihli "Yayın İzin Sözleşmesi" ile tarafların karşılıklı edimlerinin hüküm altına alındığını, bu sözleşmeye göre davalı şirketin, sözleşmenin Mali Şartlar başlıklı 4. Maddesinde mali hak bedeli ödemeyi, akdedilen sözleşme gereği ödemeler için kesilen faturalara KDV ekleneceği, damga vergisi de dahil olmak üzere sözleşmeden doğan her türlü vergi, resim ve harçlardan sorumlu olduğunun açıkça hükme bağlandığını, bu madde ile damga vergi ve ödemeler için kesilen faturalara KDV ödemeyi ayrıca aynı maddenin 6. bendinde ödemelerin gecikmesi halinde gecikme faizi ödemeyi kabul ve taahhüt ettiğini, sözleşmenin 6.maddesinde sözleşmenin süresinin "...Taraflardan bir, sözleşmenin sona erme tarihinden en az bir ay öncesinde, sözleşmeyi sona erdirmek istediğini ifade eden bildirimi yazılı olarak karşı tarafa bildirmediği taktirde sözleşmenin aynı şartlarda yıldan yıla yenilerek devam eder..." şeklinde düzenlendiğin, sözleşmeye istinaden davalının müvekkiline hangi oranda borcu olduğunu bildiği halde ödemesini yapmadığını, bakiye borcunu ödemediğini, alacağın tahsiline yönelik davalı şirkete karşı ... 30.İcra Müdürlüğü'nün ... esas sayılı dosyası ile ilamsız takip başlatıldığını, davalının haksız ve kötü niyetli olarak takibe itiraz ettiğinden bahisle, davalı tarafından icra dosyasına yapılan itirazın iptaline, takibin devamına, takip konusu alacağın %20'sinden az olmamak üzere davalı aleyhine icra inkar tazminatına hükmedilmesini talep ve dava ettiği anlaşılmıştır.
+Davalıya dava dilekçesinin usulüne uygun olarak tebliğ edildiği ancak davaya herhangi bir cevap vermediği anlaşılmıştır.
+Dosyaya sunulan 29.08.2019 kayıt tarihli bilirkişi raporunda;"...Davacı şirketin 2015-2016-2017-2018-2019 yılına ait ibraz ettiği ticari defterlerinin açılış tasdiklerinin zamanında ve usulüne uygun olarak yaptırılmış olduğu, defterlerin birbirini teyit eder şekilde tutulduğu, kayıtların düzenli ve yasalara uygun tutulduğu, ticari defterlerin HMK 222 maddesi uyarınca sahibi lehine delil vasfına haiz olduğu, taraflar arasındaki uyuşmazlık konusunun tespiti yönünden, taraflar arasındaki sözleşme hükümleri dikkate alınmak sureti ile düzenlenen faturaların sözleşmeye uygun olarak tanzim edildiği, davacının asıl alacak yönünden KDV dahil 43.366,83 TL alacaklı olduğu ancak icra takibine bağlı kalmak şartı ile 43.161,85 TL alacaklı olduğu..." sonuç ve kanaatinin bildirildiği anlaşılmıştır.
+Dava taraflar arasında akdedilen lisans sözleşmesine dayalı yapılan takibe vaki itirazın İİK.'nın 67. Maddesine dayalı iptali istemine ilişkindir.
+Anılan maddede "Takip talebine itiraz edilen alacaklı, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının varlığını ispat suretiyle itirazın iptalini dava edebilir. (Değişik fıkra: 09/11/1988 - 3494/1 mad.) Bu davada borçlunun itirazının haksızlığına karar verilirse borçlu; takibin de haksız ve kötü niyetli görülürse alacaklı; diğer tarafın talebi üzerine iki tarafın durumuna, davanın ve hükmolunan şeyin tahammülüne göre, red veya hükmolunan meblağın (Değişik ibare: 02/07/2012-6352 S.K./11.md.) yüzde yirmisinden aşağı olmamak üzere, uygun bir tazminatla mahkum edilir. "hükümlerine amirdir.
+Celp olunan ... 30.İcra Müdürlüğü'nün ... takip sayılı dosyasına ilişkin takip talebinde, alacaklı ... tarafından, borçlu ... A.Ş (...) aleyhine asıl alacak ve işlemiş faiz toplamı olarak 43.161,85 TL tutarında icra takibi başlatıldığı, borçlunun itirazını 7 günlük yasal süre içinde yaptığı, davanın süresi içerisinde açıldığı anlaşılmıştır.
+Yapılan yargılama, davacı tarafın iddiaları, tanzim olunan bilirkişi raporu ve tüm dosya kapsamı birlikte değerlendirildiğinde; taraflar arasında 16.04.2015 tarihli Yayın İzin Sözleşmesi imzalandığı, sözleşmeye istinaden davacı tarafça düzenlenen faturaların ödenmemesi üzerine ... 30.İcra Müdürlüğü'nün ... takip sayılı dosyası ile davalı hakkında icra takibinin başlatıldığı, davalıya çıkartılan ödeme emrinin tebliği üzerine davalı tarafından süresi içerisinde itiraz edildiği, davacı/alacaklı tarafından itiraz üzerine süresi içerisinde itirazın iptali davasının açıldığı, dosyaya sunulan denetime elverişli bilirkişi raporuna göre sözleşme hükümleri kapsamında yapılan hesaplamaya göre davacının asıl alacak yönünden KDV dahil 43.366,83 TL alacaklı olduğu, talebe bağlı kalınarak 43.161,85 TL alacaklı olduğu anlaşılmakla, davacının davasının kabulü ile, davalı tarafından ... 30. İcra Müdürlüğünün ... Esas sayılı takip dosyasında davalı tarafından yapılan itirazın iptaline, takibin 43.161,85 TL asıl alacak üzerinden devamına, alacak likit olduğundan İcra İflas Kanun'unun 67/2. maddesi uyarınca asıl alacak miktarının %20.'si oranında (8.632,37 TL) icra inkar tazminatının davalıdan alınarak davacıya ödenmesine dair, aşağıdaki şekilde hüküm tesis olunmuştur.
+HÜKÜM :Yukarıda gerekçesi açıklandığı üzere,
+1-Davacının davasının KABULÜ ile, davalı tarafından ... 30. İcra Müdürlüğünün ... Esas sayılı takip dosyasında davalı tarafından yapılan İTİRAZIN İPTALİNE, takibin 43.161,85 TL asıl alacak üzerinden DEVAMINA,
+2-İcra İflas Kanun'unun 67/2. maddesi uyarınca asıl alacak miktarının %20.'si oranında (8.632,37 TL) icra inkar tazminatının davalıdan alınarak davacıya ödenmesine,
+3-Alınması gerekli 2.948,39 TL karar harcından, peşin yatırılan 521,29 TL'nin mahsubu ile bakiye kalan 2.427,10 TL karar harcının davalıdan tahsili ile Hazine'ye irat kaydına,
+4-Davacı tarafından yapılan:750,00 TL bilirkişi ücreti, 138,00 TL posta gideri olmak üzere toplam 888,00TL yargılama gideri ile 557,19 TL harç (peşin+başvuru) olmak üzere toplam 1.445,19 TL yargılama giderinin davalıdan alınarak davacıya verilmesine,
+5-Davacı yargılamada kendini vekil ile temsil ettirdiğinden AAÜT'sine göre tespit olunan 6.411,04 TL'nin davalıdan alınarak davacıya ödenmesine,
+6-Yatırılan gider avanslarından kullanılmayan kısmının talep halinde ve karar kesinleştiğinde yatıran tarafa iadesine,
+Dair davacı vekilinin yüzüne karşı, (HMK 345/1 md. gereğince) gerekçeli kararın tebliğinden itibaren 2 hafta içerisinde Mahkememize veya başka bir yer mahkemesine dilekçe ile başvurmak ve istinaf harcı ile gerekli giderlerin tamamı ödenmek suretiyle , İstanbul Bölge Adliye Mahkemesine istinaf yolu açık olmak üzere verilen karar, açıkça okunup usulen anlatıldı. 17/11/2020
+
+Katip ...
+
+Hakim ...
+
+Bu belge 5070 sayılı Elektronik İmza Kanunu kapsamında E-İmza ile imzalanmıştır.
