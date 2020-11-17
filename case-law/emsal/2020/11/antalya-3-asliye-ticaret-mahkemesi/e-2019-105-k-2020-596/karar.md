@@ -1,0 +1,55 @@
+T.C.
+ANTALYA
+3. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2019/105 Esas
+KARAR NO : 2020/596
+DAVA : İtirazın İptali (Bankacılık İşlemlerinden Kaynaklanan)
+DAVA TARİHİ : 21/03/2019
+KARAR TARİHİ : 17/11/2020
+
+Mahkememizde görülmekte olan İtirazın İptali (Bankacılık İşlemlerinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ :
+TALEP :
+Davacı vekili dava dilekçesinde özetle; davacı bankanın ... şubesi nezdinde ... ... ... Limited Şirketi lehine ... ... nın müşterek ve müteselsil kefaletiyle genel kredi ve teminat sözleşmesine dayalı olarak kredi hesapları açıldığını ve kullandırıldığını, kredi borçların ödenmemesi, normal seyrini kaybetmesi üzerine kredi hesapları ... tarihinde kapatılarak kredi hesaplarının ödenmesi için ihtarname gönderildiğini, borcun ödenmemesi üzerine alacağın tahsili için Antalya ... . İcra Müdürlüğü'nün ... /... E. Sayılı takip dosyası ile icra takibi başlatıldığını, takibe davalıların itiraz ettiğini, takibin durdurulmasına karar verildiğini, itirazın yerinde olmadığını, faize de itirazlarının yerinde olmadığını, gider vergisi talebinin sözleşme ve yasaya uygun olduğunu, takipte talep olunan masrafın hesap kat ihtarnamesi masrafı olduğunu, belirterek itirazın iptaline ve icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
+CEVAP :
+Davalılar vekili cevap dilekçesinde özetle, davalıların davacıya borcu bulunmadığını belirterek davanın reddine karar verilmesini talep etmiştir.
+DAVA :
+Dava, 2004 sayılı İcra ve İflas Kanunun 67. maddesine dayanan itirazın iptali istemli davadır.
+DELİLLERİN DEĞERLENDİRMESİ:
+Dava, 2004 sayılı İcra ve İflas Kanunun 67. maddesinde belirtilen 1 yıllık süre içerisinde, 6102 sayılı Türk Ticaret Kanunun 4. ve 5. maddeleri gereğince görev kurallarına; 6100 sayılı Hukuk Muhakemeleri Kanunun 6. vd. maddesinde belirtilen yetki kurallarına uygun olarak görevli ve yetkili Antalya Asliye Ticaret Mahkemesinde açılmıştır.
+Dosya içerisine taraflar arasında düzenlenen sözleşme, ödemelere ilişkin evraklar, hesap kat ihtarnamesi, hesap ekstresi alınmıştır.
+Antalya ... . İcra Müdürlüğü'nün ... /... E. sayılı takip dosyası incelendiğinde; alacaklının davacı, borçluların davalılar olduğu, ... asıl alacak, ... TL işlemiş faiz, ... TL faiz gider vergisi, ... TL masraf olmak üzere ... TL nakti alacak toplamı, ... TL gayrinakit toplamı olmak üzere toplam ... TL alacak için icra takibinin yapıldığı davalıların itirazı ile takibin durdurulmasına karar verildiği görülmüştür.
+Bilirkişi ... ... 'nün ... tarihli bilirkişi raporunda özetle; davacının talep edebileceği nakdi krediler taksitli kredi esnek hesap ve ticari kart kredisinden doğan banka alacağının ... TL asıl alacak, ... TL işlemiş akdi ve temerrüt faizi, ... TL gider vergisi, ... TL ihtar masrafı olmak üzere toplam ... TL olduğunu, asıl alacağın ... TL'lik kısmı için %19,344; ... TL'lik kısım için %33 temerrüt faizine ve sözleşme faiz üzerinden %5 gider vergisine tabi olduğuna, ... TL'nin depo edilmesinin yerinde olacağı belirtmiştir.
+İtirazın iptali davası 2004 sayılı İcra İflas Kanunun 67. maddesinde “(Değişik birinci fıkra: 17/7/2003-4949/15 md.) Takip talebine itiraz edilen alacaklı, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının varlığını ispat suretiyle itirazın iptalini dava edebilir. (Değişik: 9/11/1988 - 3494/1 md.) Bu davada borçlunun itirazının haksızlığına karar verilirse borçlu; takibinde haksız ve kötü niyetli görülürse alacaklı; diğer tarafın talebi üzerine iki tarafın durumuna, davanın ve hükmolunan şeyin tahammülüne göre, red veya hükmolunan meblağın yüzde yirmisinden aşağı olmamak üzere, uygun bir tazminatla mahkum edilir. İtiraz eden veli, vasi veya mirasçı ise, borçlu hakkında tazminat hükmolunması kötü niyetin sübutuna bağlıdır. (Mülga dördüncü fıkra: 17/7/2003-4949/103 md.) Birinci fıkrada yazılı itirazın iptali süresini geçiren alacaklının umumi hükümler dairesinde alacağını dava etmek hakkı saklıdır. (Ek fıkra: 2/7/2012-6352/11 md.) Bu Kanunda öngörülen icra inkar tazminatı, kötü niyet tazminatı ve benzeri tazminatların tespitinde, takip talebi veya davadaki talep esas alınır.” şeklinde düzenlenmiştir.
+Borçlunun itirazı üzerine takibin durması ile birlikte alacaklı açtığı itirazın iptali davasında takip talebinde talep ettiği alacağının bulunduğunu ispat külfeti bizzat kendisindedir. Ancak davalı borçlunun icra dairesinde vermiş olduğu itiraz dilekçesinin içeriği yada cevap dilekçesinin içeriğine göre ispat külfeti yer değiştirebilecektir.
+Hesabın kat'ı ile birlikte kredi kartı borcu muaccel hale gelmiştir. İhtarnamenin tebliği ise borçlunun temerrüdü ile ilgili olup temerrüt faizinin başlangıcı yönünden önem arz eder. Muacceliyet ile temerrüt, nitelikleri ve sonuçları itibariyle birbirinden farklı kavramlardır. 5464 sayılı yasada muacceliyet için ihtarla belli bir süre verilmesine ilişkin herhangi bir şart öngörülmemiştir (Antalya Bölge Adliye Mahkemesi 3. Hukuk Dairesinin 06/07/2017 tarih 2017/230 E. 2017/635 K. Sayılı kararı).
+İtirazın iptali davasında icra inkar tazminatına karar verilebilmesi için; geçerli bir ilamsız icra takibinin bulunması, borçlunun süresi içinde ödeme emrine itiraz etmiş olması, süresi içinde açılmış bir itirazın iptali davası olması, icra inkar tazminatı talep edilmiş olması ve alacağın likit olması gerekir. Alacak belgeye ise alacak likit (muayyen, belirlenebilir) nitelikte bulunduğundan 2004 sayılı İcra ve İflas Kanunun 67/2. maddesi uyarınca davacı lehine icra inkar tazminatına hükmedilmesi gerekir (Yargıtay 19. Hukuk Dairesinin 24/11/2016 tarih 2016/4405E. 2016/15076K. sayılı kararı).
+Yargıtay 19. Hukuk Dairesinin 04/04/2018 tarih 2017/4575E. 2018/1823K. sayılı kararında; "...gayrinakdi kredinin deposu yönünden maktu harç ve maktu vekalet ücreti hükmedilmesi gerektiği halde nakdi alacakla birlikte nispi harç ve nispi vekalet ücretine hükmedilmesi doğru görülmemiştir..." denilmiştir.
+Davamıza gelince; davacı genel kredinin ödenmemesi nedeniyle cari hesap kredisi, tazmin edilen çek yapraklarından doğan alacak, ticari kredi kartı ve esnek kredi alacağı ile banka riskini oluşturan çek yaprakları için depo istemi ile ilamsız takiplere mahsus icra takibi yapmış, borçlunun itirazı üzerine itirazın iptali istemi ile dava açmıştır. Taraflar arasında düzenlenen sözleşmede bankaya hesabı kat etme ve bunun sonucu olarak sözleşmeyi fesih yetkisi tanınmış, alacaklı banka tarafından bu yetkiye dayanılarak kat edilerek borçlulara ihtarname gönderilmiştir. Tarafların tutunmuş oldukları deliller getirtilerek dosya hesap bilirkişinin tevdi edilmiştir. Bilirkişi ... ...'nün ... tarihli bilirkişi raporuna göre,davacının talep edebileceği nakdi krediler taksitli kredi esnek hesap ve ticari kart kredisinden doğan banka alacağının ... TL asıl alacak, ... TL işlemiş akdi ve temerrüt faizi, ... TL gider vergisi, ... TL ihtar masrafı olmak üzere toplam ... TL olduğunu, asıl alacağın .... T L'lik kısmı için %... ; ... TL'lik kısım için %33 temerrüt faizine ve sözleşme faiz üzerinden %5 gider vergisine tabi olduğuna, ... TL'nin depo edilmesinin yerinde olacağını belirtmiştir. Davacının davalıya vermiş olduğu çeklerden 5941 sayılı Kanunun 3/9. maddesi gereğince davacı bankanın ödeme yükümlülüğünün ... tarihinde son bulacak olması davalıda bulunan 24 adet çek için davacının ... TL yükümlülüğünün bulunması nedeniyle bu miktar üzerinden depo kararı verilmesi gerekmektedir. 6098 sayılı Türk Borçlar Kanunun 88. ve 120. maddeleri hükümlerinin ticari işlerde uygulanamayacağının kabulü gerekmesi, denetime ve hüküm kurmaya uygun bilirkişi raporu doğrultusunda davanın kısmen kabulüne karar vermek gerekmiştir. Geçerli bir ilamsız icra takibinin bulunmuş, borçluların ise süresi içinde ödeme emrine itiraz etmiş olması, süresi içinde açılmış bir itirazın iptali davası olması, icra inkar tazminatı talep edilmiş olması ve alacağın likit olması nedeniyle icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilerek aşağıdaki gibi hüküm kurulmuştur.
+HÜKÜM : Yukarıda açıklanan nedenlerle;
+1. Davacının davasının kısmen KABUL kısmen REDDİNE,
+2. Davalıların Antalya ... . İcra Müdürlüğü'nün ... /... E. sayılı takip dosyasına yapmış olduğu itirazın;
+... TL asıl alacak, ... TL işlemiş akdi ve temerrüt faizi, ... TL gider vergisi, ... TL ihtar masrafı olmak üzere toplam ... TL alacak üzerinden İPTALİNE, takibin bu miktar üzerinden DEVAMINA,
+Asıl alacağın ... TL'lik kısmı için takip tarihinden itibaren %19,344 temerrüt faizi; ... TL'lik kısım için takip tarihinden itibaren %33 temerrüt faizi ve faiz üzerinden %5 gider vergisi uygulanmasına,
+3. 2004 Sayılı İİK nun 67. maddesi uyarınca hükmolunan asıl alacağın %20'si oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine,
+4. Davacının gayri nakit alacak (depo talebinin) KABULÜNE, .... TL gayri nakit alacağın (depo talebi) davacı banka nezdinde açılacak faiz getirmeyecek bir hesapta depo edilmesine,
+5. Fazlaya ilişkin taleplerin REDDİNE,
+6. 492 sayılı Harçlar Kanunu gereğince hesaplanan .. TL karar ve ilam harcından peşin alınan ... .TL mahsubu ile bakiye ... TL'nin davalılardan müşterek ve müteselsilen alınarak hazineye gelir kaydına,
+7. Arabulucuk başvuru dosyasında arabulucuya Bakanlık Bütçesinden karşılanarak ödenen ... TL'nin kabul ve ret oranları nazara alınarak takdiren ... TL'sinin davalılardan müşterek ve müteselsilen alınarak, bakiye ... TL'sinin davacıdan alınarak hazineye gelir kaydına,
+8. Davacı tarafından yatırılan ... TL başvuru harcı ile .. TL peşin harç toplamı olan ... TL'nin davalılardan müşterek ve müteselsilen alınarak davacıya verilmesine, davacı tarafından yapılan ... TL posta, tebligat ve bilirkişi ücretinin kabul ve ret oranları nazara alınarak takdiren ... TL'sinin davalılardan müşterek ve müteselsilen alınarak davacıya verilmesine, bakiye giderlerinin davacı üzerinde bırakılmasına,
+9. Davalılar yargılama gideri yapılmadığından bu hususta karar verilmesine yer olmadığına,
+10. Davacı kendisini vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunan A.A.Ü.T gereğince nakti alacaklar yönünden hesap ve taktir olunan ... TL vekalet ücreti ile gayri nakti alacak yönünden hesaplanan ... TL vekalet ücretinin davalılardan müşterek ve müteselsilen alınarak davacıya verilmesine,
+11. Davalılar kendilerini vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunan A.A.Ü.T gereğince hesap ve taktir olunan .. TL vekalet ücretinin davacıdan alınarak davacılılara verilmesine,
+12. Karar kesinleştiğinde Antalya ... . İcra Müdürlüğü'nün ... /... E. sayılı takip dosyasının müdürlüğüne iadesine,
+13. Kararın kesinleşmesine müteakip davacının ve davalının yatırdığı yargılama giderinin artması durumunda giderleri yatıran davacıya ve davalıya iadesine,
+Dair, davacı vekilinin yüzüne karşı, davalı tarafın yokluğunda, HMK 345. Maddesi uyarınca kararın tebliğ tarihinden itibaren 2 haftalık süre içinde Antalya Bölge Adliye Mahkemesine istinaf yolu açık olmak üzere oybirliği ile verilen karar açıkça okunup anlatıldı 17/11/2020
+
+Başkan ...
+¸e-imzalıdır
+Üye ...
+¸e-imzalıdır
+Üye ...
+¸e-imzalıdır
+Katip ...
+¸e-imzalıdır
