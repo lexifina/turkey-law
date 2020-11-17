@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2020/1506 E. , 2020/2903 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Tasarlayarak öldürme
+HÜKÜM : Katılan vekilinin istinaf talebinin kabulü ile; CMK.nin 280/2. maddesi gereğince ... 12. Ağır Mahkemesinin 06/12/2018 tarih, 2017/243 esas, 2018/522 karar sayılı ilamıyla; sanık hakkında öldürme suçundan kurulan hükmün kaldırılmasına; eylemin tasarlayarak öldürmek suçunu oluşturduğundan TCK'nin 82/1-a, 62/1, 53/1-2-3, 54/1. maddeleri uyarınca müebbet hapis cezasıyla cezalandırılmasına.
+
+TÜRK MİLLETİ ADINA
+
+Sanık ... hakkında; maktul ...’e yönelik kasten öldürme suçundan TCK'nin 81. maddesi uyarınca 25 yıl hapis cezası ile cezalandırılmasına dair ... 12. Ağır Ceza Mahkemesince kurulan hükme yönelik olarak sanık müdafii ile katılan vekili tarafından istinaf başvurusunda bulunulması üzerine, istinaf başvurularının kabulüne ve yeniden kurulan hükümle sanık ... hakkında; maktul ...’e yönelik nitelikli kasten öldürme suçundan TCK'nin 82/1-a maddesi uyarınca müebbet hapis cezası ile cezalandırılmasına dair... Bölge Adliye Mahkemesi 1. Ceza Dairesinin duruşma açarak verdiği 04/11/2019 gün ve 2019/433 esas, 2019/1800 sayılı kararının, yapılan yargılamaya, dosya kapsamına, usul ve yasaya uygun olduğu, suçun sübutuna ve vasfına ilişkin belirlemeler ile uygulanan kanun maddelerinde bir isabetsizlik bulunmadığı anlaşılmakla; anılan karara karşı süresi içerisinde temyiz talebinde bulunan sanık müdafiinin tasarlamanın bulunmadığına, haksız tahrik hükümlerinin uygulanması gerektiğine yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, CMK'nin 302/1. maddesi uyarınca ESASTAN REDDİNE, aynı Kanunun 304/1. maddesi uyarınca dosyanın ... 12. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17/11/2020 gününde oy birliği ile karar verildi.
