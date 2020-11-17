@@ -1,0 +1,38 @@
+T.C.
+İSTANBUL
+11. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO:2018/1172 Esas
+KARAR NO:2020/744
+
+DAVA:Alacak (Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ:10/06/2016
+KARAR TARİHİ:17/11/2020
+
+Mahkememizde görülmekte olan Alacak (Hizmet Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA DİLEKÇESİ:
+Davacı vekili dava dilekçesinde; dilekçede açıklanan sebeplerle fazlaya ilişkin talep ve dava hakları saklı kalmak kaydıyla Temmuz 2009 - Aralık 2010 tarihleri ( dahil ) arasındaki toplam 17 fatura dönemine ilişkin faturalarda müvekkilinden tahsil edilen fazlaya ilişkin talep ve dava hakları saklı kalmak kaydıyla şimdilik 10.000-TL ( HMK madde 107'ye göre ) kayıp kaçak bedellerinin her bir fatura için fatura ödeme tarihlerinden itibaren işleyecek reeskont faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+CEVAP DİLEKÇESİ:
+Davalı vekili cevap dilekçesinde; davanın öncelikle zaman aşımı, husumet ve görev yönünden reddi gerektiğini ayrıca dava değeri belli olduğundan HMK 107. Maddesi gereğince belirsiz alacak davasının açılabilme koşullarının belirtildiğinden davanın belirsiz alacak davası olarak açılmış olmasını kabul etmediklerini, davanın 6719 sayılı Yasa gereğince reddi gerektiğini, kayıp kaçak bedellerinin bir maliyet unsuru olmasının mevzuat gereği olduğunu, lisans sahibi şirketlerin tarifeleri uygulayıp uygulamama ve kayıp kaçak bedelini tahsil edip etmeme gibi bir insiyatifi bulunmadığını, müvekkilinin abonelerle yapmış olduğu sözleşmelerde kararlaştırılan edimlerin kapsamı dışında talepleri olmadığını, davacının davaya konu faturaları ihtirazi kayıtsız kabul etmesi, süresinde itiraz etmemesi, bedellerin iadesi için davalılara müracaatta bulunmaması sebebiyle, faiz talebinin de yerinde olmadığını, mahkeme faiz konusunda aksi kanaatte ise kabul anlamına gelmemekle birlikte ancak dava ve ıslah tarihinden itibaren yasal faiz talep edilebileceğini beyanla davanın reddine karar verilmesini talep etmiştir.
+HUKUKİ NİTELENDİRME DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE;
+Dava davalı tarafından kesilen faturalar ile tahsil edilen kayıp kaçak bedelinin iadesi istemine ilişkindir.
+6446 sayılı Elektrik Piyasası Kanunu’nun muhtelif maddelerinde değişiklik ve bu Kanuna eklemeler getiren 6719 sayılı Elektrik Piyasası Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun, 17.06.2016 tarihli Resmi Gazete’de yayımlanarak yürürlüğe girmiştir. 6719 sayılı Kanunun 21. maddesine göre 6446 sayılı Kanunun 17 . maddesinin birinci fıkrasının a,ç,d ve f bentleri değiştirilmiş ve aynı maddeye fıkralar eklenmiştir. Bu itibarla, 6719 sayılı Kanunun 21. maddesinin ç bendi;” Dağıtım tarifeleri; dağıtım şirketleri tarafından hazırlanacak olan dağıtım tarifeleri, elektrik enerjisinin dağıtım sistemi üzerinden naklinden yararlanan tüm gerçek ve tüzel kişilere eşit taraflar arasında ayrım gözetmeksizin uygulanacak hizmetlere ilişkin fiyatları, hükümleri ve şartları içerir. Dağıtım tarifeleri; dağıtım sistemi yatırım harcamaları, sistem işletim maliyeti, teknik ve teknik olmayan kayıp maliyeti, kesme-bağlama hizmet maliyeti, sayaç okuma maliyeti, reaktif enerji maliyeti gibi dağıtım faaliyetinin yürütülmesi kapsamındaki tüm maliyet ve hizmetleri karşılayacak bedellerden oluşur. Dağıtım şirketlerinin tarifelerine esas alınacak teknik ve teknik olmayan kayıplara ilişkin hedef oranlar bu kayıpları düşürmeyi teşvik edecek şekilde kurul tarafından belirlenir. Kurulca belirlenen hedef oranlarını geçmemek kaydı ile teknik ve teknik olmayan kayıplara ilişkin maliyetler dağıtım tarifelerinde yer alır ve tüketicilere yansıtılır. Teknik ve teknik olmayan kayıplara ilişkin hedef oranlarının tespiti ve değiştirilmesi ile oluşacak maliyetin tarifelerde yer alması ve tüketicilere yansıtılmasına ilişkin usul ve esaslar kurul tarafından düzenlenir.” hükmü ile, 6719 sayılı Kanunun 26. maddesi ile 6446 sayılı Elektrik Piyasası Kanunu'na eklenen; 6719 sayılı Kanunun 26. maddesi ile 6446 sayılı Elektrik Piyasası Kanunu'na eklenen; geçici madde 19; "Bu maddeyi ihdas eden Kanunla öngörülen düzenlemeler yürürlüğe konuluncaya kadar, kurul tarafından yürürlüğe konulan mevcut yönetmelik, tebliğ ve kurul kararlarının bu Kanuna aykırı olmayan hükümlerinin uygulanmasına devam olunur." hükmünü, geçici madde 20; "Kurul kararlarına uygun şekilde tahakkuk ettirilmiş dağıtım, sayaç okuma, perakende satış hizmeti, iletim ve kayıp-kaçak bedelleri ile ilgili olarak açılmış olan her türlü ilamsız icra takibi, dava ve başvurular hakkında 17. madde hükümleri uygulanır," hükmünü içermektedir.
+Hal böyle olunca, dava tarihinden sonra yürürlüğe girmiş bulunan bu yasa değişiklikleri, yürürlük tarihi öncesi dönemde geçerli olan EPDK kararlarına dayanılarak alınmış olan ve dava konusu yapılan kayıp-kaçak, dağıtım, sayaç okuma, perakende satış hizmeti ve iletim bedelleri ile ilgili olarak açılan ve halen devam eden davalarda da geçmişe etkili olacak şekilde (bu yasa değişikliği öncesinde açılan ve halen görülmekte olan davalarda) uygulanması gereken hükümler içerdiğinden 6446 sayılı Elektrik Piyasası Kanunu'nun 17. geçici 19. ile 20. maddeleri, iptal edilmedikleri veya yürürlükten kaldırılmadıkları sürece uygulanacaktır. O halde, davalı şirketin, mevcut yasal düzenleme ile dava konusu bedelleri abonelerinden tahsil edebileceği anlaşılmaktadır. ( Emsal Yargıtay 3. HD'nin 24/09/2020 tarih ve 2019/2118 E- 2020/4695 K sayılı ilamı )
+Yukarıda açıklanan bu yasa değişiklikleri ve emsal Yargıtay 3. Hukuk Dairesi' nin 2016/20106 E. 2017/9319 K. Sayılı kararı birlikte değerlendirildiğinde; Enerji Piyasası Düzenleme Kurumu kararlarına dayanılarak alınmış olan ve dava konusu yapılan bedeller ile ilgili olarak açılan (ve halen derdest olan) davalar, (açıklanan yasa değişikliklerinin yürürlüğe girmesiyle birlikte) konusuz kalmıştır.
+Davada, geriye dönük uygulanabilir yeni yasa değişiklik öncesi, davacı tarafın dava açıldığı tarihteki mevzuat, Yargıtay Hukuk Genel Kurulunun 21.05.2014 tarih ve 2013/7-2454 E. 2014/679 K. sayılı kararı ve Yargıtay 3. Hukuk Dairesinin kararları gereği içtihat durumuna göre, dava açmakta haklı olduğu, bu kapsamda kayıp kaçak ve diğer bedellerin tahsilini talep edebileceği dikkate alındığında, davacı yargılama giderlerinden sorumlu tutulamayacaktır.
+Yukarıda yapılan açıklamalar dikkate alınarak konusuz kalan dava hakkında karar verilmesine yer olmadığı kararı verilerek, dava açmakta haklı olan davacı lehine yargılama gideri ve vekalet ücretine hükmedilerek aşağıdaki şekilde hüküm kurma yoluna gidilmiştir.
+KARAR : Gerekçede açıklandığı üzere;
+1-)Konusuz kalan dava hakkında KARAR VERİLMESİNE YER OLMADIĞINA
+2-)Alınması gereken 54.40 TL karar ve ilam harcının davacı tarafından peşim ödenen 170,77 TL harçtan mahsubu ile bakiye 116,37 TL harcın karar kesinleştiğinde ve talep halinde davacı yana ödenmesine, davacı tarafından ödenen 54,40 TL harcın davalıdan alınarak davacı yana ödenmesine
+3-)Davacı tarafından bu yargılama nedeni ile yapılan 29,20 TL başvuru harcı ile 194,75 TL yargılama giderinin davalıdan alınarak davacı yana ödenmesine
+4-Davacı kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan AAÜT gereği hesap olunan 3.400,00 TL vekalet ücretinin davalıdan alınarak davacı yana ödenmesine
+5-)Davalı taraflarça yapılan yargılama giderlerinin kendi üzerinde bırakılmasına
+6-)Gider avansının harcanmayan kısmının karar kesinleştiğinde ve istek halinde ilgili tarafa iadesine,
+Dair taraf vekillerinin yokluklarında gerekçeli kararın taraflara tebliğinden itibaren iki haftalık yasal süre içerisinde İstanbul Bölge Adliye Mahkemesi nezdinde istinaf kanun yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı. 17/11/2020
+
+Katip ...
+¸e-imzalıdır
+
+Hakim ...
+¸e-imzalıdır
