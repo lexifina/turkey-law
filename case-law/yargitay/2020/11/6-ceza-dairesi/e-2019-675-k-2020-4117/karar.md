@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2019/675 E. , 2020/4117 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf isteminin esastan reddi
+
+Eskişehir 1. Ağır Ceza Mahkemesinin 15/03/2018 gün ve 2017/369 Esas, 2018/121 sayılı kararı ile, sanık ... hakkında, mağdur ... ve katılan ...’ya yönelik nitelikli yağma suçundan, verilen mahkumiyet hükmüne karşı sanık ... ve savunmanının, CMK'nin 272 ve müteakip maddeleri uyarınca istinaf kanun yoluna başvurması üzerine; Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesince dosya üzerinden yapılan inceleme sonucunda, 14/11/2018 gün ve 2018/1635 esas, 2018/2138 sayılı karar ile; mağdur ...’ye yönelik eylem yönünden KESİN nitelikte; katılan ...’ya yönelik eylem yönünden ise TEMYİZ YOLU AÇIK olmak üzere “İstinaf başvurusunun esastan reddine” karar verildiği; anılan karara karşı, sanık savunmanı tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; verilen kararda hukuka aykırılık bulunmadığından, sanık ... savunmanının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesinin 14/11/2018 gün ve 2018/1635 Esas, 2018/2138 sayılı kararının tebliğnameye uygun olarak ONANMASINA, 7165 sayılı Yasanın 8. maddesi ile değişik CMK'nin 304. maddesi gereğince dosyanın ilk derece mahkemesine gönderilmesine, 17/11/2020 tarihinde oy birliğiyle karar verildi.
