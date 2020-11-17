@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2019/1678 E. , 2020/7118 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+Taraflar arasındaki sigorta tahkim davasının yapılan istinaf incelemesi sonunda; kararda yazılı nedenlerden dolayı istinaf başvurusunun esastan reddine dair verilen kararın süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacılar vekili Sigorta Tahkim Komisyonu başvurusunda, 07.09.2015 tarihinde, müvekkillerinin eş/babası ... 'un, davalıya zorunlu mali mesuliyet sigortalı araçla karıştığı çift taraflı trafik kazasında vefat ettiğini belirterek belirsiz alacak davası olarak 40.100,00 TL destekten yoksun kalma tazminatının temerrüt tarihinden işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı ... Şirketi vekili, cevap vermemiştir.
+Uyuşmazlık Hakem Heyetince, davanın reddine karar verilmiş, karara karşı davacılar vekili tarafından itiraz edilmiş; İtiraz Hakem Heyetince, itirazın reddine karar verilmiş, karara karşı davacılar vekili tarafından istinaf kanun yoluna başvurulmuştur. İstanbul Bölge Adliye Mahkemesince, Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 02.03.2017 tarih ve 2017/İHK-717 sayılı kararına yönelik olarak davacılar vekili tarafından yapılan istinaf başvurusunun HMK.353/1-b/1 madde gereğince esastan reddine karar verilmiş; Bölge Adliye Mahkemesi kararı, davacılar vekili tarafından temyiz edilmiştir.
+1- Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu’nun 19.06.2020 tarih, 2019/4-2019/1 sayılı kararı ile 5684 Sayılı Sigortacılık Kanunu’nun 30. maddesi ile kurulan sigorta tahkim komisyonu itiraz hakem heyetinin Bölge Adliye Mahkemelerinin faaliyete başladığı 20.07.2016 tarihinden sonra itiraz üzerine verilen kararlarının temyiz kanun yoluna tabi olduğu kararlaştırıldığından, İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nin 02.03.2017 tarih ve 2017/İHK-717 sayılı kararının kaldırılarak davacılar vekilinin Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına yönelik temyiz isteminin incelenmesi gerekmiştir.
+2-Dava, trafik kazası sonucu ölüm nedeniyle, ölenin yakınının, 6098 sayılı TBK'nun 53/3. (818 sayılı Borçlar Kanunu'nun 45/2.) maddesi gereği, destekten yoksun kalma tazminatı istemine ilişkindir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, davacılar vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün onanması gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nin 29.11.2018 tarih, 2017/1162-2018/1401 sayılı ilamının KALDIRILMASINA, (2) numaralı bentte açıklanan nedenlerle davacılar vekilinin tüm temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, Dosyanın İlk Derece Mahkemesine, ilam örneğinin Bölge Adliye Mahkemesine gönderilmesine, aşağıda dökümü yazılı 10,00 TL kalan onana harcının temyiz eden davacılardan alınmasına, 17/11/2020 gününde oybirliğiyle karar verildi.
