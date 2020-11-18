@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2019/8113 E. , 2020/10137 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 6. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte ... 4. Asliye Hukuk Mahkemesinin 2018/115 E. - 2018/315 K. sayılı kararın Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin verilen karara karşı davacı idare vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 6. Hukuk Dairesince HMK’nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmiş olup, hüküm davacı idare vekilince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle ... Bölge Adliye Mahkemesi 6. Hukuk Dairesinin istinaf başvurusunun esastan ret kararı kaldırıldıktan sonra ... 4. Asliye Hukuk Mahkemesinin 2018/115 E.- 2018/315 K. sayılı kararının incelenmesinde;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki ... ilçesi, ... mahallesi, ... ada ... parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesine ve aynı kanunun 11/son maddesi uyarınca taşınmaz malın niteliği, tamamının yüzölçümü, geometrik durumu ve enerji nakil hattı güzergahı dikkate alınarak değer düşüklüğü oranı belirtilmek suretiyle irtifak hakkı karşılığının tespit edilmesine ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1-Dava konusu taşınmazda kamulaştırma konusu irtifak hakkının davacı idare adına tesciline dair hüküm kurulması gerekirken bu hususta daha önce karar verildiğinden bahisle yeniden karar verilmesine yer olmadığına ilişkin hüküm kurulması,
+2-Tespit edilen kamulaştırma bedelinden acele el koyma bedelinin mahsubu ile kalan kısmına 30.08.2016 tarihinden 06.09.2017 tarihine kadar işlemiş faizi olan 6.108,81 TL bloke edildiği halde maddi hata sonucu hükümde 6.10,81 TL olarak belirtilmesi,
+Doğru değilse de; bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının;
+a- 1 nolu bendinin tescile ilişkin birinci paragrafındaki (Yönelik daha önce karar verildiğinden yeniden karar verilmesine yer olmadığına,) kelimelerinin hüküm fıkrasından çıkartılmasına,
+b- 1 nolu bendinin son paragrafının hükümden çıkartılmasına, yerine ( Tescil kararı kesin olduğundan bu hususta işlem yapılması için ilgili tapu müdürlüğüne müzekkere yazılmasına, ) cümlesinin yazılmasına,
+c- 1 nolu bendinin ödeme hükmüne ilişkin üçüncü paragrafındaki (6.10,81) rakamının hükümden çıkartılmasına, yerine (6.108,81) rakamının yazılmasına,
+Hükmün böylece HMK'nun 370/2.maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nın 373/1 maddesi uyarınca kararın bir örneğinin .. Bölge Adliye Mahkemesi 6. Hukuk Dairesine GÖNDERİLMESİNE, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 18/11/2020 gününde oybirliğiyle karar verildi.
