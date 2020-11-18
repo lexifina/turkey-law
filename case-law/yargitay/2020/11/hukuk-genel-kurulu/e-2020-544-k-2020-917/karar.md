@@ -1,0 +1,8 @@
+Hukuk Genel Kurulu 2020/544 E. , 2020/917 K.
+
+"İçtihat Metni"MAHKEMESİ :Fikri ve Sınaî Haklar Hukuk Mahkemesi
+
+Taraflar arasındaki "tecavüzün refi ve manevi tazminat" davasından dolayı, bozma kararı üzerine direnme yoluyla Ankara 3. Fikrî ve Sınaî Haklar Hukuk Mahkemesince verilen 11.03.2015 tarihli ve 2015/2 E., 2015/81 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 20.02.2020 tarihli ve 2017/11-7 E., 2020/185 K. sayılı kararın karar düzeltme yoluyla incelenmesi davacı vekili tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulunun bozma kararında yer alan açıklamalara göre 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteminin REDDİNE,
+Aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 450TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine,
+Gerekli karar düzeltme harcı peşin alındığından başka harç alınmasına yer olmadığına, 18.11.2020 tarihinde oy çokluğu ile kesin olarak karar verildi.
