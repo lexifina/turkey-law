@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 15. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 15. Asliye Ticaret Mahkemesi",
+  "esas_no": "2020/238",
+  "karar_no": "2020/733",
+  "decision_date": "2020-11-18",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=617727400",
+  "source_id": "617727400",
+  "source_sha256": "9fa447ac0da5645afd161408675c2a6891c2c302a04f1ec4b9ee3f0281b2d3a2",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:617727400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
