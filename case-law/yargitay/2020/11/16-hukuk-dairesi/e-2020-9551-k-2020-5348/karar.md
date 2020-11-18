@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2020/9551 E. , 2020/5348 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... İli Merkez İlçesi ... Köyü çalışma alanında bulunan 114 ada 1 parsel sayılı 1.084,70 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle, davalı ... adına tespit ve tescil edilmiştir. Davacılar, ..., ... ve ... tapu kaydı, irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptali ve adlarına tescili istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacılar vekili ile vekalet ücreti yönünden Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve temyize konu taşınmazın kayıt maliki olmayan Hazine’nin re’sen davaya dahil edilmesinin, davanın gerçek tarafı olmayan ve esas itibariyle hakkında verilmiş bir hükümde bulunmayan Hazine’ye taraf sıfatı kazandırmayacağından, Mahkemece, Hazine lehine vekalet ücreti takdir edilmemesinde bir isabetsizlik bulunmadığının anlaşılmasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacılardan alınmasına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 18.11.2020 gününde oybirliği ile karar verildi.
