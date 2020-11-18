@@ -1,0 +1,38 @@
+T.C.
+ANTALYA
+1. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2016/452 Esas
+KARAR NO : 2020/568
+DAVA : İtirazın İptali (Bankacılık İşlemlerinden Kaynaklanan)
+DAVA TARİHİ : 08/06/2016
+KARAR TARİHİ : 18/11/2020
+
+Mahkememizde görülmekte olan İtirazın İptali (Bankacılık İşlemlerinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; Müvekkil bankakın ... Şubesi ile dava dışı ... Şti arasında imzalanan kredi sözleşmesi ile kredi kullandırıldığını , davalılar ile dava dışı ... ise kredi sözleşmesini müşterek ve müteselsil kefil olarak imzalayıp kredi borcundan sorumlu olduklarını, kredi borcunun ödenmemesi üzerine banka tarafından borçluların kredi hesabının kat edilip Isparta noterliğince ihtarname keşide edilerek borçluların kredi sözleşmelerinde bildirilen adresine tebliğ gönderildiğini, ihtarnameye rağmen ödenmeyen borç üzerine icra takibine geçildiğini, davalılardan ... Şti yetkisi ... tarafından yetki itirazında bulunduğunu, diğer davalının da itiraz ettiğini, davalılar ile müvekkil banka arasında yetki sözleşmesi imzalandığını davalı şirketin yetki itirazının yerinde olmadığını,haksız ve dayanaksız borca itiraz edildiğini takibin durmasını sağlamakla dava değerinin %20'sinden az olmamak üzere tazminata hükmedilmesi gerektiğini beyanta itirazın iptali ile icra takibinin devamına yargılama gideri ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep ve dava etmiştir.
+Davalılara dava dilekçesinin tebliğine rağmen cevap dilekçesi ibraz etmemişlerdir.
+Davalı ... vekilinin ... tarihli beyan dilekçesinde özetle; davalı olan müvekkili ile davacı arasındaki kredi ilişkini kabul etmedikleri, kredi sözleşmelerindeki imzala itiraz edildiği, ihtarnamenin davalının eski adresine gönderilmesi nedeniyle tebliğ edilemediği, ihtarname incelendiğinde borcun hangi tarihli krediden kaynaklı olduğu ve ne kadar borcun kaldığının ayrıntılı olarak belirtilmediği, ayrıca davalılara kredi sözleşmesinin sadece ilk ve son sayfasının imzalattırıldığı, sözleşmedeki tüm imzaların ... Şirketi yetkilisi ... tarafından imzalandığı, ... adına ... yazılarak imza atıldığı, bu şekilde alman kefaletin geçerli olmasının mümkün olmadığı, kredi sözleşmesinde kefillerin kefalet miktarının belirtilmediği, ... TL. bedelli daha sonra imzalanan sözleşmede müvekkilinin imzasının olmadığı, borçtan sorumlu tutulamayacağı belirtilerek, davanın reddine, takibin müvekkili yönüyle iptaline ve tazminata karar verilmesi talep edilmiştir.
+Antalya ... İcra Müdürlüğünün ... Eas sayılı dosyası celp edilmiş dosya arasına alınmıştır. İncelenmesinde; İhtarnameyi takiben davacı bankaca davalılar ve dava dışı kredi muhatapları aleyhine ... TL asıl alacak, ... TL. işlemiş ticari kredi alacağı(%35), ... TL. gider vergisi toplamı ... TL toplamı, teminat mektubu tutarı ... TL'nin depo edilmesi ve takip tarihinden itibaren asıl alacak tutarına %35 oranında temerrüt faizi ve gider vergisi işletilmesi talebiyle takibe geçildiği, davalı şirketin ... tarihli dilekçesiyle yetkiye, borca ve ferilerine itiraz edildiği, davalı ... vekilinin ... tarihli dilekçesinde müvekkilinin borçlu şirket hisselerini ... tarihinde ...'ya devrettiği ileri sürülerek, borca ve ferilerine itiraz edildiği, İcra Müdürlüğünce takibin davalı yönünden durdurulmasına karar verildiği anlaşılmıştır.
+Bankacı bilirkişiden alınan 07/09/2017 tarihli raporunda sonuç olarak; Dava dışı şirketin kredi borcunun davalı ... şirketinin kefalet sözleşmesi kapsamında olduğu, davalı şirketin ... TL asıl alacak ... TL işlemiş faiz ve ... TL gider vergisi olmak üzere toplam ... TL üzerinden sorumlu olduğu, ... TL'lik gayri nakdi teminat mektubu kapsamında depo edilmesini gerektirir ispata yarar bir belgenin ibraz edilmediği; diğer davalı ... yönünden ise yetki ile imza atıldığı ancak davalı şirket yetkilisinin bu işlem için yetkili olduğuna dair bir belgenin mevcut olmadığını bu kapsamda davalı ...'ın sorumluluğunun olmadığı bildirilmiştir.
+Bankacı bilirkişiden alınan birinci ve ikinci ek raporunda sonuç olarak; birinci ve ikinci ek raporda sunulan belgelerin incelenmesi sonucu kök raporda değişiklik yapılmasını gerektirir bir durumun mevcut olmadığı bildirilmiştir.
+Delillerin Değerlendirilmesi ve Gerekçe
+Eldeki dava kredi sözleşmesi kapsamında ödenmeyen borcun kefillerden tahsili yönünde başlatılan icra takibine vaki itirazın iptali davasıdır. Davacı borcun ödenmediğini savunmuş davalı ... ise kefaletinin geçerli olmadığını öne sürmüştür.
+Bilindiği üzere ticari krediler için yapılan kefalet sözleşmesi gereğince kefiller asıl borçlu gibi sorumlu olup onlara başvurulması için önce asıl borçluya gidilmesine gerek yoktur. Diğer yandan her sözleşmede olduğu gibi kefalet sözleşmesi gereğince sorumluluğun doğabilmesi için geçerli bir kefalet sözleşmesinin varlığı gerekir. Bu kapsamda kefalet sözleşmesi incelendiğinde davalı ... yönünden kefalet sözleşmesine itiraz edildiği görülmektedir. Gerçekten de sözleşmenin davalı ... adına davalı şirket yetkilisi tarafından imzalandığı anlaşılmaktadır. Bu işlem yetki sözleşmesi ile de yapılabilecek bir işlem olmakla beraber davacı böyle bir yetkinin verildiğini ispatlayamamıştır. Bu halde davalı ...'ın bu kefalet sözleşmesinden sorumluluğu yoktur. Diğer davalı ... şirketi ise ancak imzaladığı sözleşme hükümleri kapsamında sorumlu olacaktır. Bu kapsamda alınan bilirkişi raporuna göre alacağın varlığı kabul edilmiş; yine rapora göre gayri nakdi kredi nedeniyle risk şartlarının oluşmadığı anlaşılmakla davanın kısmen kabulüne; belirli ve bilinebilir alacak nedeniyle icra inkar tazminatı talebinin de kabulüne karar verilmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Yukarıda açıklandığı üzere;
+1-Davanın davalı ... Şti yönünden ... TL asıl alacak, ... TL faiz, ... TL gider vergisi olmak üzere toplam ... TL üzerinden KISMEN KABULÜ ile; Antalya ... İcra Müdürlüğünün ... Esas sayılı takibine bu davalı tarafından yapılan itirazın kabul edilen tutar üzerinden iptaline, bu davalı aleyhine kabul edilen tutarın %20 si oranında icra inkar tazminatına hükmedilmesine, takipte temerrüt faizinin yıllık %35 olarak uygulanmasına,
+2-Davanın diğer davalı ... yönünden REDDİNE,
+3-Harçlar kanunu gereğince kabul edilen değer üzerinden alınması gereken toplam ...-TL harçtan daha önceden ödenen toplam ...-TL harç düşüldükten sonra eksik kalan ...-TL harcın davalı ... Şti' den alınarak hazineye irad kaydına,
+4-Davacı tarafından yatırılan ... TL başvuru, ...-TL Peşin olmak üzere toplam ...TL harcın davalı ... Şti' den alınarak davacıya verilmesine, ,
+5-Avukatlık Asgari Ücret Tarifesi uyarınca hesaplanan ...-TL nisbi vekalet ücretinin davalı ... Şti' den alınarak davacıya verilmesine,
+6- Avukatlık Asgari Ücret Tarifesi uyarınca hesaplanan vekalet ücreti red edilen miktarı geçemeyeceğinden ...-TL vekalet ücretinin davacıdan alınarak davalı ... Şti' ye verilmesine,
+8- Avukatlık Asgari Ücret Tarifesi uyarınca hesaplanan ... TL vekalet ücretinin davacıdan alınarak bu davalı ...' a verilmesine
+7-Davacı tarafından yapılan; ...-TL Bilirkişi ücreti, ...-TL Tebligat, Posta ve diğer masraflar, olmak üzere toplam ...-TL yargılama giderinin kabul red oranı dikkate alınarak ...-TL sini davalı ... Şti' den alınarak davacıya verilmesine, ... TL sinin davacı üzerinde bırakılmasına,
+7-Sarf edilmeyen gider avansın kararın kesinleşmesinden sonra iadesine,
+Dair, davacı vekili ile davalı ... vekilinin yüzüne karşı, diğer davalıların/vekillerinin yokluğunda , gerekçeli kararın tebliğinden itibaren 2 hafta içerisinde İstinaf yasa yolu açık olmak üzere verilen karar açıkça okundu. Anlatıldı. 18/11/2020
+
+Katip ...
+¸e-imzalıdır
+
+Hakim ...
+¸e-imzalıdır
