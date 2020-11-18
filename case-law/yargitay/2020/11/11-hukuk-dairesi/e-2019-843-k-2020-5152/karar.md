@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2019/843 E. , 2020/5152 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı Gürpınar Asliye Hukuk Mahkemesince verilen 23.05.2018 gün ve 2018/28- 2018/107 sayılı hükmün Yargıtayca incelenmesinin davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Karar tarihinde yürürlükte bulunan HUMK’un 21.07.2004 tarihinde yürürlüğe giren 5219 sayılı Kanun ile değişik 427/2. maddesi hükmüne göre, miktar veya değeri 1.000,00 TL'yi geçmeyen taşınır mal ve alacak davalarına ilişkin nihai kararlar kesindir. Bu miktar, karar tarihi olan 23/05/2018 tarihi itibariyle 2.590,00 TL'dir. Davacı vekili, 3.400,01 TL’nin davalıdan tahsiline karar verilmesini istemiştir. Mahkemece, yapılan yargılama sonunda davanın kısmen kabulü ile 1.494,96 TL'nin davalıdan tahsiline, 1.905,05 TL bakımından davanın reddine karar verilmiştir. Bu durumda, reddedilen dava değeri, yukarıda anılan madde hükmüne göre davacı yönünden temyiz sınırının altında kalmaktadır. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün, 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay tarafından da temyiz isteminin reddine karar verilebileceğinden, davacı vekilinin temyiz isteminin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıdaki bentte açıklanan nedenlerle davacı vekilinin temyiz isteminin REDDİNE, ödediği peşin temyiz harcının isteği halinde temyiz eden davacıya iadesine, 18/11/2020 tarihinde oybirliğiyle karar verildi.
