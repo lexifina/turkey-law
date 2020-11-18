@@ -1,0 +1,6 @@
+11. Hukuk Dairesi 2020/3428 E. , 2020/5174 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Aydın 2. Asliye Hukuk Mahkemesi'nce bozmaya uyularak verilen 03.04.2018 tarih ve 2016/137 E. - 2018/252 K. sayılı kararın Yargıtayca incelenmesinin davacı vekili tarafından istenildiği ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, taraf vekillerinin yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, istek halinde aşağıda yazılı 1.130,40 TL harcın temyiz eden davacıya iadesine, alınmadığı anlaşılan 4.739,23 TL temyiz ilam harcı ile 267,80 TL temyiz başvuru harcının temyiz eden davalıdan alınmasına, 18.11.2020 tarihinde oybirliğiyle karar verildi.
