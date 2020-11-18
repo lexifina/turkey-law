@@ -1,0 +1,18 @@
+10. Ceza Dairesi 2020/3275 E. , 2020/7759 K.
+
+"İçtihat Metni"Mahkeme : ADANA Bölge Adliye Mahkemesi 5. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1- Her iki sanık hakkında mahkûmiyet; Adana 4. Ağır Ceza Mahkemesinin 10/01/2020 tarih, 2019/112 esas ve 2020/5 sayılı kararı
+2- Sanık ... hakkında istinaf başvurusunun esastan reddi ve sanık ... hakkında ilk derece mahkemesi hükmünün kaldırılarak beraat; Adana Bölge Adliye Mahkemesi 5. Ceza Dairesinin 10/02/2020 tarih 2020/415 esas ve 2020/294 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hükümler sanık ... ve müdafii ile Cumhuriyet savcısı tarafından temyiz edilmekle, temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Sanık ... müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin istemlerinin, 08/03/2018 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7079 sayılı Kanunun 94. maddesi ile 5271 sayılı Kanunun 299/1-1. cümlesine getirilen değişiklik uyarınca; takdiren reddine karar verilerek duruşmasız inceleme yapılmıştır.
+1- Sanık ... hakkındaki hükmün icelenmesinde:
+5271 sayılı CMK'nın 294/1. maddesinde yer alan “Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır.” şeklindeki düzenleme karşısında, sanık müdafiinin 12/02/2020 havale tarihli süre tutum dilekçesinde hükmün hukuki yönüne ilişkin herhangi bir temyiz nedeni göstermediği gibi gerekçeli kararın kendisine tebliğ edildiği 23/02/2020 tarihinden itibaren CMK’nın 295/1. maddesinde belirtilen süre içerisinde temyiz nedenlerini içeren ek dilekçe de sunmadığı anlaşıldığından, sanık müdafiinin temyiz talebinin 5271 sayılı CMK’nın 298/1. maddesi uyarınca reddine karar verilerek sanığın temyiz talebine hasren yapılan incelemede,
+TCK’nın 53. maddesinin uygulanması ile ilgili olarak 7242 sayılı Kanunla yapılan değişikliklerin infaz aşamasında gözetilmesi mümkün görülmüştür.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanığın temyiz dilekçesinde belirttiği temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Sanık hakkında uyuşturucu madde ticareti yapma suçundan kurulan mahkûmiyet hükmüne yönelik istinaf talebinin esastan reddine dair Adana Bölge Adliye Mahkemesi 5. Ceza Dairesinin kararı hukuka uygun bulunduğundan, sanığın yerinde görülmeyen temyiz istemlerinin CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE,
+2- Sanık ... hakkındaki ilk derece mahkemesince verilen mahkumiyet hükmü kaldırılarak sanığın beraatine ilişkin hükmün incelenmesinde:
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, Cumhuriyet savcısının temyiz isteminin CMK’nın 294/2. maddesi kapsamında olduğu ve hükmün hukuki yönüne ilişkin olduğu, anılan sebeplere yönelik olarak yapılan incelemede, eylemin sanık tarafından işlendiğinin sabit olmadığına ilişkin vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı anlaşıldığından; sanığın beraatına dair Adana Bölge Adliye Mahkemesi 5. Ceza Dairesinin kararı hukuka uygun bulunduğundan, Cumhuriyet savcısının yerinde görülmeyen temyiz isteklerinin CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8.maddesi ile değişik CMK'nın 304/2. fıkrası uyarınca dosyanın Adana 4. Ağır Ceza Mahkemesine, kararın bir örneğinin Adana Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmesine, 18/11/2020 tarihinde oy birliği ile karar verildi.
