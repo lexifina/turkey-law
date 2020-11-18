@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2020/3115 E. , 2020/13122 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Adli sicil kaydına göre tekerrüre esas mahkumiyeti bulunan sanık ... hakkında TCK'nın 58. maddesinin uygulanmaması, aleyhe temyiz olmadığından bozma nedeni yapılmamış; TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1- 5237 sayılı TCK'nın 142/2-a maddesinin kişinin malını koruyamayacak durumda olmasından yararlanılarak hırsızlık suçunun işlenmesi halini düzenlediği, bu durumun akli, bedensel veya ruhsal durumdan ileri gelmesi halinde uygulanabileceği, kendi isteğiyle alkol alarak sarhoş olan müştekinin cebinde bulunan cep telefonunu çalan sanıkların eylemlerinin TCK'nın 142/2-b maddesindeki suçu oluşturduğu gözetilmeden, suç vasfında yanılgıya düşülerek aynı Kanun'un 142/2-a maddesi gereğince hüküm kurulması,
+2- Kolluk görevlilerince düzenlenen 22/01/2015 tarihinde düzenlenen tutanak içeriğine göre; müştekiye ait cep telefonunu çalan sanıkların aldıkları cep telefonunu henüz hakimiyet alanlarına geçiremedikleri, kolluk görevlilerinden kaçarken olay yerinin yakınına attıkları ve kesintisiz takip sonucu yakalandıkları somut olayda, eylemin teşebbüs aşamasında kaldığı gözetilerek sanıklar hakkında 5237 sayılı TCK'nın 35/2. maddesinin uygulanması gerektiği gözetilmeden, atılı suçun tamamlandığı kabul edilerek yazılı şekilde hüküm kurulması,
+3- 22/01/2015 tarihli tutanak içeriği ile müştekinin beyanına göre; hırsızlık olayının saat 05:00 sıralarında gerçekleştiği, UYAP'tan alınan güneşin doğuş ve batış çizelgesine göre, suç tarihinde gece vaktinin saat 06:20’ye kadar devam ettiği ve bu suretle hırsızlık suçunun gece vakti işlenmeye teşebbüs edildiğinin anlaşılması karşısında, sanıklar hakkında TCK'nın 143. maddesinin uygulanması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı isteme aykırı olarak BOZULMASINA, bozma sonrası kurulacak hükümde 1412 sayılı CMUK'nın 326/son maddesinin gözetilmesine, 18/11/2020 tarihinde oybirliğiyle karar verildi.
