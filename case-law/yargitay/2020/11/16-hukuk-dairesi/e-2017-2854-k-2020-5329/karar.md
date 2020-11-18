@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2017/2854 E. , 2020/5329 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Davacı Hazinenin dayandığı 1951 tarih, 50 ve 51 sıra numaralı tapu kayıtlarının geldi kayıtlarından olan T.Evvel 288 tarih, 96 ve 97 sıra numaralı tapu kayıtları ile, çekişmeli taşınmazların tespitine esas 1965 tarih, 52 ve 53 sıra numaralı tapu kayıtlarının geldi kayıtlarından olan T. Evvel 302 tarih, 21 ve 22 sıra numaralı tapu kayıtlarının tesisinden itibaren tüm tedavüllerini gösterir şekilde ayrıntılı kayıtları (eksiksiz ve tedavülleri birbiriyle bağlantılı olacak ve bilgisayar ya da daktilo ile yazılı şekilde) ile varsa kroki ve haritasının onaylı örneklerinin mahalli Tapu Müdürlüğünden (eski yazı tapu kayıtlarının Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından) ayrı ayrı sorulup getirtilmesi,
+2- Dava konusu taşınmazlara komşu olan 115 ada 174, 191 ve 199 parsel sayılı taşınmazların kadastro tutanaklarının onaylı suretleri ile varsa dayanağını oluşturan kayıtların ve kadastro sonucu oluşan tapu kayıtlarının, tespitleri hükmen kesinleşmiş ise ilgili dosyaların mahkeme ilamları ile Yargıtay ilamlarının onaylı örneklerinin getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 18.11.2020 gününde oybirliğiyle karar verildi.
