@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2019/2516 E. , 2020/6083 K.
+
+"İçtihat Metni"MAHKEMESİ : ... BÖLGE ADLİYE MAHKEMESİ 1. HUKUK DAİRESİ
+
+Taraflar arasında görülen tapu iptali ve tescil davası sonunda, yerel mahkemece davanın ek karar ile reddedilmiş olmasına ilişkin olarak verilen karar davacı tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi ...'un ' raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+-KARAR-
+Dava, muris muvazaası hukuksal nedenine dayalı pay oranında tapu iptali ve tescil isteğine ilişkin olup, ilk derece mahkemesince davanın kabulüne ve davacının payı oranında tapu iptali-tescile karar verilmiş; karara karşı davalının yaptığı istinaf başvurusu Bölge Adliye Mahkemesi tarafından kabul edilerek, ilk derece mahkemesi kararının kaldırılarak davanın reddine karar verilmiş, davacının temyiz başvurusu da, dava değeri itibariyle karar kesin olduğundan bahisle Bölge Adliye Mahkemesi tarafından ek karar ile reddedilmiş, bu kez anılan ek karar davacı tarafından temyiz edilmiştir.
+Bilindiği üzere; 6100 sayılı HMK.'nın 362.maddesinde bölge adliye mahkemelerinin temyiz olunamayan kararları düzenlenmiş, 1/a bendinde de miktar veya değeri kırk bin Türk lirasını (bu tutar dahil) geçmeyen davalara ilişkin kararlar" hükmüne yer verilmiş, 2019 yılı itibarıyla HMK'nın 362/1-a bendinde belirtilen 40.000.00 TL’lik kesinlik sınırı 58.800.00 TL olarak uygulanmaya başlamıştır.
+Hemen belirtilmelidir ki, pay oranında açılan muris muvazaası hukuksal nedenine dayalı davalarda dava değeri davayı açan mirasçı veya mirasçıların her birinin payına isabet eden değerdir.
+Somut olayda, çekişme konusu taşınmazların dava tarihi itibariyla keşfen saptanan toplam değeri 239.040,00 TL olup, davacının 1/5 miras payına isabet eden 47.808,00 TL’nin 2019 yılı itibarıyla temyiz kesinlik sınırı olan 58.800 TL’nin altında kaldığı anlaşılmaktadır.
+Diğer taraftan, temyiz kesinlik sınırı içinde kalması nedeniyle temyiz kabiliyeti bulunmayan kararlar hakkında 01.06.1990 gün ve 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtayca da bir karar verilebileceği açıktır.
+Hal böyle olunca, açıklanan nedenlerle temyiz kesinlik sınırı içinde kaldığı anlaşılan eldeki dava yönünden temyiz isteğinin reddine karar verilmesinde bir isabetsizlik bulunmadığından, davacının temyiz dilekçesinin reddiyle, usul ve yasaya uygun olan ek kararın ONANMASINA, fazla yatırılan 252,90 TL. harcın temyiz eden davacıya iadesine 18/11/2020 tarihinde oybirliğiyle karar verildi.
