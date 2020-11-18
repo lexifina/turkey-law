@@ -1,0 +1,13 @@
+(Kapatılan)3. Ceza Dairesi 2020/13490 E. , 2020/16645 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Adli tıp kriterleri açısından kemik kırıklarının hayat fonksiyonlarına etkisinin hafif (1) ila ağır (6) derece şeklinde sınıflandırıldığı ve 5237 sayılı TCK'nin 87/3. maddesinde kemik kırığının hayat fonksiyonlarına etkisine göre cezanın en fazla (½) oranında arttırılmasının öngörülmüş olduğu, müştekinin adli raporunda vücudundaki kemik kırığının hayat fonksiyonlarına etkisinin orta (2) derece olduğunun belirtildiği, dairemizin yerleşik kararlarına uygun şekilde, mahkeme tarafından sanığa TCK’nin 86/1. maddesine göre verilen cezadan kırığın derecesine uygun şekilde artırım yapıldığı anlaşılmakla tebliğnamenin bozma istemli görüşüne iştirak edilmemiştir.
+1) Müşteki ... hakkında İstanbul Anadolu Adli Tıp Şube Müdürlüğünce düzenlenen 10/03/2015 tarih ve 6341 sayılı adli raporda “hafif düşme ve yukarı bakışta çift görme şikayetinin halen devam ettiği, ayrıca sol üst diş etlerinde ve damağında uyuşma şikayetinin olduğu” şeklindeki müşteki iddialarına yer verildiği, ancak duyu veya organlarından birinin işlevinin sürekli zayıflamasına ya da yitirilmesine neden olup olmadığı hususunda bir değerlendirme yapılmadığı anlaşılmakla; müştekiye ait tüm tedavi evrakları, hasta müşahede kağıtları, geçici ve kesin raporlar, varsa film ve grafilerin celp edilip kül halinde Adli Tıp Kurumu İlgili İhtisas Dairesine gönderilerek meydana gelen yaralanmanın özellikle duyu veya organlarından birinin işlevinin sürekli zayıflamasına ya da yitirilmesine neden olup olmadığı hususlarında 5237 sayılı TCK'nin 86. ve 87. maddelerinde belirlenen ölçütlere göre ayrıntılı rapor aldırıldıktan sonra, sanığın hukuki durumunun değerlendirilmesi yerine eksik kovuşturma ile yazılı şekilde hüküm kurulması,
+
+2) Kasti suçtan verilen hapis cezasına mahkumiyetin kanuni sonucu olarak, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınmasına, 18/11/2020 tarihinde oy birliğiyle karar verildi.
