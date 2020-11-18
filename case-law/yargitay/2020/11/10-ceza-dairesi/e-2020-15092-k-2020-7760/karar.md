@@ -1,0 +1,25 @@
+10. Ceza Dairesi 2020/15092 E. , 2020/7760 K.
+
+"İçtihat Metni"Mahkeme : ANKARA Bölge Adliye Mahkemesi 18. Ceza Dairesi
+Suç : 1- Uyuşturucu madde ticareti yapma
+2- Uyuşturucu madde kullanımını kolaylaştırma
+
+Hükümler : 1- Uyuşturucu madde ticareti suçundan mahkûmiyet ve uyuşturucu madde kullanımını kolaylaştırma suçundan beraat; Konya 5. Ağır Ceza Mahkemesinin 26/06/2018 tarih, 2018/263 esas ve 2018/231 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hüküm sanık ... ve sanıklar müdafileri tarafından temyiz edilmekle, temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+1- Sanık ... hakkındaki uyuşturucu madde ticareti yapma suçundan kurulan hükme yönelik temyiz talebinin incelenmesinde:
+TCK’nın 53. maddesinin uygulanması ile ilgili olarak 7242 sayılı Kanunla yapılan değişikliklerin infaz aşamasında gözetilmesi mümkün görülmüştür.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık ... ve müdafiinin temyiz dilekçesinde belirttiği temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Sanık hakkında uyuşturucu madde ticareti yapma suçundan kurulan mahkûmiyet hükmüne yönelik istinaf talebinin esastan reddine dair Ankara Bölge Adliye Mahkemesi 18. Ceza Dairesinin kararı hukuka uygun bulunduğundan, sanık ve müdafiinin yerinde görülmeyen temyiz istemlerinin CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanık hakkındaki salıverilme talebinin reddine,
+2- Sanık ... hakkındaki uyuşturucu madde ticareti yapma suçundan kurulan hükme yönelik temyiz talebinin incelenmesinde:
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık müdafiinin temyiz dilekçesinde belirttiği temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile aşağıda belirtilenler dışında yaptırımların doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- Sanığın kovuşturma aşamasında suça konu uyuşturucu maddeyi satın aldığını ve fotoğrafını gösterdiğini beyan ettiği şahıs hakkında soruşturma bulunup bulunmadığı var ise soruşturmanın akıbeti araştırılıp sonucuna göre sanık hakkında TCK’nın 192/3. maddesindeki etkin pişmanlık hükümlerinin uygulanıp uygulanmayacağı tartışılmadan eksik araştırmaya dayalı olarak hüküm kurulması,
+2- Hükümden sonra TCK'nın 53. maddesinin uygulanması ile ilgili olarak 7242 sayılı Kanunla yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanıkların durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde olup, Ankara Bölge Adliye Mahkemesi 18. Ceza Dairesinin, 18/06/2020 tarih 2018/2024 esas ve 2020/320 sayılı kararı hukuka aykırı bulunduğundan, 5271 sayılı CMK'nın 302/2. maddesi uyarınca BOZULMASINA, tutukluluk süresi ve tutuklama koşullarında değişiklik bulunmadığından sanık hakkındaki salıverilme talebinin reddine,
+3- Sanıklar hakkındaki uyuşturucu madde kullanımını kolaylaştırma suçundan kurulan hükümlere yönelik temyiz talebinin incelenmesinde:
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık ... ve sanıklar müdafilerinin temyiz dilekçesinde belirttiği temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Sanıkların uyuşturucu madde kullanılmasını kolaylaştırmak için özel yer, donanım ve malzeme sağladığına, kullananların yakalanmalarını zorlaştıracak önlemler aldıklarına ve kullanma yöntemleri konusunda başkalarına bilgi verdiklerine ilişkin mahkûmiyetlerine yeterli ve kesin delil bulunmadığı gözetilmeden haklarında beraat yerine mahkûmiyet hükmü kurulması,
+Kanuna aykırı, Sanık ... ve sanıklar müdafilerinin temyiz itirazları bu nedenlerle yerinde olup, Ankara Bölge Adliye Mahkemesi 18. Ceza Dairesinin, 18/06/2020 tarih 2018/2024 esas ve 2020/320 sayılı kararı hukuka aykırı bulunduğundan, 5271 sayılı CMK'nın 302/2. maddesi uyarınca, BOZULMASINA,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın takdiren Ankara Bölge Adliye Mahkemesi 18. Ceza Dairesine, kararın bir örneğinin Konya 5. Ağır Ceza Mahkemesine gönderilmesine, 18/11/2020 tarihinde oy birliği ile karar verildi.
