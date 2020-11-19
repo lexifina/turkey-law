@@ -1,0 +1,11 @@
+16. Ceza Dairesi 2020/4223 E. , 2020/5724 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : Temyiz talebinin reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Sanık müdafileri tarafından yapılan istinaf talebinin reddine ilişkin İlk Derece Mahkemesi ek kararının istinaf incelemesinde Bölge Adliye Mahkemesince verilen esastan red kararının CMK'nın 286/2-a-f maddesi gereğince kesin olup, temyizi kabil kararlardan olmadığı anlaşılmakla 04.10.2019 tarihli karara ilişkin sanığın 01.11.2019 tarihli temyiz isteminin REDDİNE,
+Sanık ve müdafiine 21.05.2019 tarihinde usulüne uygun olarak tefhim edilen karara karşı yasal süresinden sonra 10.07.2019 tarihinde sanık müdafileri Av. ... ve Av. ... adına UYAP üzerinden Av. ... imzalı istinaf dilekçesi ile yine aynı tarihte Av. ... tarafından süre tutum dilekçesi ve ayrıca sanık müdafi Av. ... tarafından da UYAP üzerinden 17.07.2019 tarihinde istinaf dilekçesi gönderildiği, sanık tarafından ise kararın 26.07.2019 tarihinde istinaf yoluna başvurulduğu, mahkemenin 19.07.2019 tarihli ek kararı ile sanık müdafiinin istinaf talebinin CMK'nın 296. maddesi gereğince reddine karar verdiği, verilen kararın sanık müdafiileri tarafından istinaf edilmesi üzerine İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesince istinaf başvurusunun ek kararın yerinde olduğu gerekçesiyle 04.10.2019 tarihinde esastan reddine karar verildiği, bu karara karşı sanık ve müdafilerinin temyiz talebinde bulunması üzerine İzmir Bölge Adliye
+Mahkemesi 2. Ceza Dairesi tarafından 27.11.2019 tarihli ek karar ile temyiz talebinin CMK’nın 296/1 maddesi gereğince reddine karar verildiği, sanık ve müdafinin bu kararı da 28.11.2019 ve 09.12.2019 tarihlerinde temyiz ettiği anlaşılmakla, temyiz isteminin CMK'nın 296. maddesi gereğince reddine dair 27.11.2019 tarihli ek kararın ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın İzmir 14. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.11.2020 tarihinde oybirliğiyle karar verildi.
