@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2020/20533 E. , 2020/13308 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanık hakkında Yargıtay (Kapatılan) 17. Ceza Dairesinin ilamında belirtildiği şekilde ... 2. Asliye Ceza Mahkemesinin 11.10.2013 tarih, 2013/564 E. ve 2013/684 K. sayılı 10 ay hapis cezasından ibaret mahkumiyet kararı tekerrüre esas alınarak sanık hakkında tekerrür hükümlerinin uygulanmasına karar verilmesine karşın; bozma sonrası kurulacak hükümde gözetilmesi gereken 1412 sayılı CMUK'nın 326/son maddesine göre, infaz aşamasında koşullu salıverilme süresine eklenecek miktar bakımından bozma öncesi verilen kararda uygulanan ... 11. Asliye Ceza mahkemesince verilen 2013/508 E. ve 2014/229 K. sayılı kararında belirlenen 3 ay 10 gün hapis cezasının esas alınması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından sanık hakkında 5237 sayılı TCK'nın 58. maddesinin uygulanmasına ilişkin bölümün çıkarılıp yerine “Sanığın ... 2.Asliye Ceza Mahkemesinin 11.10.2013 tarih, 2013/564 E. ve 2013/684 K. sayılı kararı ile mükerrir olduğu anlaşılmakla, hükmolunan cezanın 5237 sayılı TCK'nın 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine, ayrıca cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına, sanığın kazanılmış hakkı gözetilerek 5275 sayılı Kanun'un 108/2. maddesi uyarınca tekerrür nedeniyle koşullu salıverme süresine eklenecek miktarın 1412 sayılı CMUK'nın 326/son maddesi gözetilerek 3 ay 10 gün hapis cezası esas alınarak belirlenmesi” ibaresinin eklenmesi suretiyle, sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 19.11.2020 tarihinde oybirliğiyle karar verildi.
