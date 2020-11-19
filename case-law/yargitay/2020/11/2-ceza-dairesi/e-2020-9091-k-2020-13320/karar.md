@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2020/9091 E. , 2020/13320 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme, görevi yaptırmamak için direnme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydında bulunan ve tekerrüre esas alınan ... 5. Asliye Ceza Mahkemesinin 15.01.2013 tarih ve 2012/641 Esas – 2013/22 Karar sayılı ilamının suç tarihinden sonra kesinleştiği ve tekerrüre esas alınamayacağı; ancak sanığın adli sicil kaydında bulunan ... 20. Asliye Ceza Mahkemesinin 29.11.2011 tarih, 2009/791 E.-2011/861 K. sayılı ilamına konu 24.01.2012 tarihinde kesinleşen hırsızlık (TCK'nın 142/1-a maddesi) suçundan verilen 1 yıl 8 ay hapis cezasının tekerrüre esas alınması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebepten dolayı isteme aykırı olarak BOZULMASINA, ancak bu aykırılığın 1412 sayılı CMUK'nın 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin bölümün çıkartılarak “... 20. Asliye Ceza Mahkemesinin 29.11.2011 tarih, 2009/791 E.- 2011/861 K. sayılı mahkumiyet kararının tekerrüre esas alınmasına, ancak aleyhe temyiz bulunmaması nedeniyle 1412 sayılı CMUK’nın 326/son maddesi uyarınca sanığın kazanılmış hakkı korunarak, 5275 sayılı Kanun’un 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek sürenin ... 5. Asliye Ceza Mahkemesinin 15.01.2013 tarih ve 2012/641 Esas – 2013/22 Karar sayılı ilamındaki ceza süresine göre belirlenmesine,” karar verilmek suretiyle ,diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 19.11.2020 tarihinde oybirliğiyle karar verildi.
