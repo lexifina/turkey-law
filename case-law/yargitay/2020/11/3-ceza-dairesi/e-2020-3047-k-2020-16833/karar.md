@@ -1,0 +1,30 @@
+(Kapatılan)3. Ceza Dairesi 2020/3047 E. , 2020/16833 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, hakaret, tehdit
+HÜKÜMLER : Mahkumiyet, beraat, ceza verilmesine yer olmadığı
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Katılan sanık ... hakkında, katılan sanık ...’ye karşı “Hakaret” ve katılan sanıklar ... ile ...’ye karşı “Tehdit” suçlarından verilen “beraat” kararları ile ...’ye karşı “Hakaret” suçundan verilen “ceza verilmesine yer olmadığı” kararına yönelik temyiz sebeplerinin incelenmesinde;
+Katılan sanık müdafiinin temyiz talebinin, hükümlerin gerekçesine yönelik olmadığı gibi hükümleri temyiz etmede hukuki yararının da bulunmadığı anlaşıldığından, 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi gereğince katılan sanık ... müdafiinin temyiz talebinin REDDİNE,
+2) Katılan sanık ... hakkında, katılan sanık ...’ye karşı “Hakaret” suçundan verilen “ceza verilmesine yer olmadığı” kararına yönelik katılan sanık ... müdafiinin temyiz sebeplerinin incelenmesinde;
+Katılan sanık müdafiinin temyiz talebinin, hükmün gerekçesine yönelik olmadığı gibi hükmü temyiz etmede hukuki yararının da bulunmadığı anlaşıldığından, 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi gereğince katılan sanık ... müdafiinin temyiz talebinin REDDİNE,
+3) Katılan sanık ... hakkında, katılan sanık ...’ye karşı “Hakaret” ve katılan sanık ... hakkında, katılan sanık ...’ye karşı “Tehdit” suçlarından kurulan hükümlere yönelik temyiz sebeplerinin incelenmesinde;
+Hükmolunan adli para cezalarının tür ve miktarları itibariyle, 14.04.2011 tarihinde yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Kanun'un 26. maddesi ile 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkındaki Kanun'a eklenen geçici 2. maddesi uyarınca kesin hüküm
+
+niteliğinde bulundukları anlaşılmakla, katılan sanıklar müdafiilerinin temyiz istemlerinin 5320 sayılı Kanun'un 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi uyarınca istem gibi REDDİNE,
+4) Katılan sanık ... hakkında, katılan sanık ...’ye karşı “Hakaret” ve katılan sanıklar ... ile ...’ye karşı “Tehdit” suçlarından verilen “beraat” kararları ile ...’ye karşı “Hakaret” suçundan verilen “ceza verilmesine yer olmadığı” kararına yönelik katılan sanıklar Mehmet ve Hatice müdafiinin temyiz sebeplerinin incelenmesinde;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre katılan sanıklar Mehmet ve Hatice müdafiinin yerinde görülmeyen temyiz sebeplerinin reddiyle hükümlerin istem gibi ONANMASINA,
+5) Katılan sanık ... hakkında, katılan sanık ...’ye karşı “Hakaret” suçundan verilen “ceza verilmesine yer olmadığı” kararına yönelik katılan sanık ... müdafiinin temyiz sebeplerinin incelenmesinde;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre katılan sanık ... müdafiinin yerinde görülmeyen temyiz sebeplerinin reddiyle hükmün istem gibi ONANMASINA,
+6) Katılan sanık ... hakkında, katılan sanık ...’ye karşı “Kasten Yaralama” suçundan kurulan hükme yönelik temyiz sebeplerinin incelenmesinde;
+Sanık hakkında kasti suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak uygulanmasına karar verilen hak yoksunlukları yönünden, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre katılan sanıklar Mehmet ve Bayram müdafiilerinin yerinde görülmeyen temyiz sebeplerinin reddiyle hükmün istem gibi ONANMASINA,
+7) Katılan sanık ... hakkında, katılan sanıklar ... ve ...’ye karşı “Kasten Yaralama” suçlarından kurulan hükümlere yönelik temyiz sebeplerinin incelenmesinde;
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+a) Güncel adli sicil kaydına göre tekerrüre esas başkaca mahkumiyeti bulunmayan sanık hakkında tekerrüre esas alınan, Antalya 16. Asliye Ceza Mahkemesinin 25.09.2014 tarihli, 2014/377 Esas ve 2014/810 Karar sayılı ilamının 5237 sayılı TCK'nin 151/1. maddesinde düzenlenen “Mala Zarar Verme” suçuna ilişkin olduğu, bahse konu suçun
+
+02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi uyarınca uzlaşma kapsamına alındığı anlaşılmakla, TCK'nin 2. ve 7. maddeleri de gözetilerek, tekerrüre esas alınan hükümde uzlaştırma işlemi uygulanıp uygulanmadığı mahkemesinden araştırılarak sonucuna göre sanık hakkında 5237 sayılı TCK'nin 58. maddesinde düzenlenen tekerrür hükümlerinin uygulanıp uygulanmayacağının değerlendirilmesinde zorunluluk bulunması,
+b) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı ipta kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan sanıklar müdafiilerinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükümlerin bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 19/11/2020 gününde oy birliğiyle karar verildi.
