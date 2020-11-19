@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2019/438 E. , 2020/7319 K.
+
+"İçtihat Metni"MAHKEMESİ :İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+Taraflar arasındaki tahkim davası hakkında Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından verilen 10.04.2017 tarihli ve 2017/İHK-1191 sayılı kararına karşı davacı vekilinin istinaf başvurusunun esastan reddine dair İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesince verilen kararının Yargıtayca incelenmesi süresi içinde davalı vekili tarafından istenmiş olmakla dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacılar vekili, 25/08/2014 olay tarihinde davalı ... şirketi nezdinde Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigorta poliçesi ile sigortalı bulunan ... plaka sayılı aracın bir diğer araçla çarpışması sonucunda meydana gelen trafik kazasında sigortalı araç içinde yolcu olarak bulunan vekil edeninin ağır biçimde yaralanarak %100 oranında malul kaldığını, bakıma muhtaç hale geldiğini, fazlaya ilişen haklar saklı kalmak kaydıyla, 40.500,00-TL bakıcı gideri tazminatının kaza tarihinden işletilecek avans faizi ile birlikte davalı ... şirketinden tahsiline karar verilmesini istemiş, Davacı vekili 16/01/2017 günlü bedel arttırım dilekçesi ile talebini 268.000,00-TL'ye yükseltmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Sigorta Hakem Heyeti tarafından, iddia, savunma ve toplanan delillere göre; Davalı ... şirketinin tüm diğer sigorta kollarından önce zararı ödemekle sorumlu olduğu görüşünden
+hareketle, davanın kabulü ile 268.000,00-TL bakıcı gideri tazminatının 05/12/2016 tarihinden işletilecek yasal faizi ile birlikte davalıdan tahsiline karar vermiş, verilen karara karşı, davalı vekili tarafından İtiraz Hakem Heyeti nezdinde itiraz edilmiş; Sigorta İtiraz Hakem Heyeti tarafından itirazların reddine karar verilmiş; bu karara karşı, davalı vekili tarafından istinaf kanun yoluna başvurulmuştur.
+1- Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu’nun 19.06.2020 tarih, 2019/4-2019/1 sayılı kararı ile 5684 Sayılı Sigortacılık Kanunu’nun 30. maddesi ile kurulan sigorta tahkim komisyonu itiraz hakem heyetinin bölge adliye mahkemelerinin faaliyete başladığı 20.07.2016 tarihinden sonra itiraz üzerine verilen kararlarının temyiz kanun yoluna tabi olduğu kararlaştırıldığından, İstanbul Bölge Adliye Mahkemesi 8.Hukuk Dairesi'nin 19.11.2018 tarih ve 2017/1225 Esas-2018/1312 sayılı kararının kaldırılarak davalı vekilinin Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına yönelik temyiz isteminin incelenmesi gerekmiştir.
+(3)Dava, trafik kazasından kaynaklanan ölüm nedeniyle maddi tazminat istemine ilişkindir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, davalı vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün onanması gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, İstanbul Bölge Adliye Mahkemesi 8.Hukuk Dairesi'nin 19.11.2018 tarih ve 2017/1225 Esas-2018/1312 sayılı ilamının KALDIRILMASINA, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin tüm temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 18.271,18 TL kalan onama harcının temyiz eden davalıdan alınmasına, 19/11/2020 gününde oybirliğiyle karar verildi.
