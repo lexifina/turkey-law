@@ -1,0 +1,13 @@
+16. Ceza Dairesi 2018/3947 E. , 2020/5674 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne bilerek ve isteyerek yardım etme
+Hüküm : Sanığın TCK'nın 314/3 ve 220/7 maddesi delaletiyle 314/2, 220/7-son, 3713 sayılı Kanunun 5. maddesi,
+TCK'nın 62, 53, 58/9 maddeleri gereğince mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın silahlı terör örgütüne bilerek ve isteyerek yardım etme suçunu işlediğine dair mahkeme kabulünde bir isabetsizlik bulunmamakla sanık müdafiinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1-Silahlı terör örgütüne bilerek ve isteyerek yardım etme suçunu işlediği kabul edilen sanığın örgüt mensubu gibi cezalandırılacağı hükmü karşısında; suç tarihinin, temadinin kesildiği yakalanma tarihi olan “04.02.2014” yerine gerekçeli karar başlığında “2011-2013 yılları arasında” olarak gösterilmesi,
+2-Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile TCK'nın 53/1. maddesindeki bazı düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulmasında zorunluluk bulunması,
+3-Silahlı terör örgütüne yardım etme suçundan hüküm tesis edilirken koşulları oluşmayan TCK'nın 58/9. maddesinin uygulanamayacağının gözetilmemesi,
+Kanuna aykırı olup hükmün bu nedenlerle BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın CMK'nın 303/1. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, gerekçeli karar başlığında suç tarihi kısmından "2011-2013 yılları arasında” ibaresinin çıkarılarak yerine "04.02.2014" ibaresinin eklenmesi, hükümden TCK'nın 53. maddesinin uygulanmasına ilişkin 5. bendin bütünüyle çıkarılarak yerine "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53. maddesinin sanık hakkında uygulanmasına" ibaresinin eklenmesi ile hükümdeki TCK'nın 58/9. maddesinin uygulanmasına ilişkin 6. bendin çıkartılması suretiyle diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304/1. maddesi uyarınca dosyanın Diyarbakır 5. Ağır Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.11.2020 tarihinde oybirliğiyle karar verildi.
