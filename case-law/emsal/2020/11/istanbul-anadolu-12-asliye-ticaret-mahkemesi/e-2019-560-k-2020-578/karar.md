@@ -1,0 +1,31 @@
+T.C. İstanbul Anadolu 12. ASLİYE TİCARET MAHKEMESİ
+ESAS NO: 2019/602 Esas
+KARAR NO: 2020/580
+DAVA : İtirazın İptali (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ : 06/11/2019
+KARAR TARİHİ : 19/11/2020
+Mahkememizde görülmekte olan İtirazın İptali (Ticari Satımdan Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+DAVA:
+Davacı vekili dava dilekçesinde özetle; taraflar arasındaki süregelen ticari ilişki kapsamında müvekkili firmanın davalı firmaya iştigal konusu galvaniz işi yaptığını ve davanı firmanın cari hesaptan, faturalardan bakiye borcunun kaldığını, cari dönemde yapılan tüm işlere ilişkin olarak sevk irsaliyeleri düzenlendiğini, faturaların kesilerek borçlu tarafa teslim edildiğini ve kesilen faturalara ilişin olarak aylık --------- mutabakat formlarının taraflarca imzalandığını, ödeme yapılmaması üzerine davalı aleyhine ----------------- sayılı dosyası üzerinden takip başlatıldığını, davalı borçlunun itirazı üzerine takibin durduğunu bildirdiğinden bahisle itirazın iptali ile takibin aynen devamına karar verilmesini talep ve dava etmiştir.
+CEVAP:
+Davalı vekili cevap dilekçesinde özetle; müvekkili şirketin davacı tarafa herhangi bir borcu bulunmadığını, taraflar arasında cari hesap mukavelesinin mevcut olmadığını, zamanaşımı itirazlarının bulunduğunu, müvekkili şirket tarafından kabul edilen ve kesinleşen bir cari hesap kaydı veya faturanın mevcut olmadığını beyanla davanın reddini talep etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ
+Celp ve tetkik edilen ------------sayılı dosyasında; davacı takip alacaklısı tarafından --------- tarihli takip talebi ile davalı takip borçlusu hakkında ilamsız takip başlatıldığı, ödeme emrinin davalı takip borçlusuna tebliği üzerine davalı takip borçlusunun ------- tarihinde borca ve ferilerine karşı itiraz ettiği ve bunun üzerine takibin durduğu, itiraz dilekçesinin ve takibin durdurulmasına ilişkin kararın davacı takip alacaklısına tebliğ edilmediği, eldeki davanın 1(bir) yıllık hak düşürücü süre içerisinde açıldığı anlaşılmıştır.
+Tarafların ticari defterlerinin incelenmesine karar verilmiş, inceleme gününde Mahkememize ibraz edilen ticari defterler üzerinde bilirkişi incelemesi yaptırılmıştır.
+İnceleme gün ve saatini bildirir davetiye usulüne uygun olarak davalı tarafa tebliğ edilmiş olup, inceleme gününde davalı tarafça defter ibraz edilmemiştir.
+Mali Müşavir bilirkişi mahkememize sunduğu ------- havale tarihli raporunda özetle; davacı ve davalı tarafın --------yılı ticari defterlerinin usulüne uygun olarak tutulduğunu, açılış ve kapanış tasdiklerinin usulüne uygun olarak yaptırıldığını, takip tarihi itibariyle davacının davalıdan----------- tutarında alacaklı olduğunu beyan ve rapor etmiştir.
+Bilirkişi raporu usulüne uygun olarak tebliğ edilmiş olup davalı tarafından rapora karşı itiraz dilekçesi sunulduğu görüldü.
+HUKUKİ NİTELENDİRME ve GEREKÇE:
+Tüm dosya mündericatı incelenip hep birlikte değerlendirildiğinde; davacı/takip alacaklısının davalı/takip borçlusu hakkında faturaya/cari hesap ilişkisine dayalı olarak takip başlattığı, davalı/takip borçlusunun tebliğ edilen ödeme emri üzerine takibe borca ve fer'ileri yönünden süresinde itiraz ettiği ve takibin durduğu, eldeki itirazın iptali davasının süresinde açıldığı, taraflar arasındaki ihtilafın takip dayanağı belgeye konu mal ve/veya hizmetin teslim edilip edilmediği ve/veya sunulup sunulmadığı hususundan kaynaklandığı, uyuşmazlığın halli ve taraflar arasındaki ticari ilişkinin tespiti için defter incelemesine karar verildiği, tarafların ticari defterlerinin bilirkişi incelemesine sunulmak üzere ibraz ettiği, tarafların defterlerinin usulüne uygun tutulduğu, -------- tarafından hazırlanan raporda davacının ve davalının defterlerine göre davacının, davalı taraftan ------ alacaklı olduğu, davalının ticari defterlerinin davacı defterleri ile uyumlu olduğu, bir tacirin almadığı bir hizmet/mal için düzenlenen faturayı ticari defterlerine kaydetmesinin hayatın olağan akışına ve ticari teamüllere uygun olmadığı, diğer yandan da davalının davacıdan aldığı faturaları ilgili dönemde vergi dairesine bildirdiği sabit olduğuna göre dava konusu faturaların davalıya tebliğ edildiği, davalının faturaya itiraz etmediği gibi, faturayı ve içeriğini oluşturan emtiayı iade ettiğini TTK'nın 21/2.maddesine uygun şekilde kanıtlayamadığı, bu nedenle davalı takip borçlusunun icra takibine itirazının haksız ve yersiz olduğu kanaatinin hasıl olduğu, ve davanın kabulüne karar veridliği, alacağın likit olması nedeni ile kabulle sonuçlanan kısım üzerinden davacı lehine icra inkar tazminatına hükmedilmesi şartlarının oluştuğu(İİK m. 67/2) sonuç ve vicdani kanaatine(Ay. m.138) varılarak davanın kabulüne dair aşağıdaki şekilde hüküm kurulmuştur.
+H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere;
+1-Davanın KABULÜNE,
+2-Davalı/takip borçlusunun,----------sayılı dosyasına vaki itirazının İPTALİNE,
+3-Kabulüne karar verilen alacak miktarı olan-------- %20 'si olan 14.845,96 TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine,
+4-Alınması gerekli karar ve ilam harcı olan 5.070,64 TL'den dava açılırken mahsup ettirilen 1.267,66 TL harcın mahsubu ile bakiye kalan 3.802,98 TL karar ve ilam harcının davalıdan tahsili ile hazineye irat kaydına,
+5-Davacı tarafça yatırılan 1.267,66 TL peşin harç, 44,40 başvurma harcı, 6,40 TL vekaletname harcı olmak üzere toplam 1.318,46 TL harcın davalılardan tahsili ile davacıya verilmesine,
+6-Davacı tarafından yapılan 800,00 TL bilirkişi ücreti, 41,50 TL posta gideri olmak üzere toplam 841,50 TL yargılama giderinin davalılardan tahsili ile davacıya verilmesine,
+7-Davalı tarafından yapılan yargılama gideri bulunmadığından bu hususta karar verilmesine yer olmadığına,
+8-Davacı kendisini vekil ile temsil ettirdiğinden, karar tarihinde yürürlükte bulunan AAÜT'ye göre belirlenecek 10.449,87 TL vekalet ücretinin davalılardan tahsili ile davacıya ödenmesine,
+9-Suçüstü ödeneğinden karşılanan 1.320,00 TL arabuluculuk ücretinin davalıdan alınarak hazineye gelir kaydına,
+10-Kararın kesinleşmesi ve talep halinde kullanılmayan gider avansının ilgili tarafa iadesine,
+Dair taraf vekillerinin yüzüne karşı, kararın tebliğinden itibaren 2 haftalık süre içinde ------------ Adliye Mahkemesinde istinaf yolu açık olmak üzere verilen karar, açıkça okunup, usulen anlatıldı.19/11/2020
