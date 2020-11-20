@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2017/2471 E. , 2020/5567 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... İlçesi ... Köyü çalışma alanında bulunan 121 ada 12, 192 ada 122, 147, 149, 151 ve 160 ada 6 parsel sayılı sırasıyla 1.434.39, 866.58, 1.172.77, 1.350.51, 2.730,53 ve 914,73 metrekare yüzölçümündeki taşınmazlar, irsen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalıların muris... adına tespit ve tescil edilmiştir. Davacı ..., satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak, çekişmeli taşınmazların tapu kayıtlarının iptali ile adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, dava konusu 142 ada 122, 147, 151, 149, 121 ada 12, 160 ada 6 parsel sayılı taşınmazların tarafların murisi ... adına olan tapu kayıtlarının 1/2 payının iptaline ve davacı adına tapuya kayıt ve tesciline, kalan payların muris ... üzerinde bırakılmasına karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 20.11.2020 gününde oybirliği ile karar verildi.
