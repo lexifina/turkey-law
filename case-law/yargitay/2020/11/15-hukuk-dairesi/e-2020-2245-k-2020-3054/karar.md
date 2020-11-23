@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2020/2245 E. , 2020/3054 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... ... Alüminyum Panjur San. ve Tic. Ltd. Şti., birleşen 2014/505 Esas sayılı davada davacı ... ... Alüminyum Panjur San. ve Tic. Ltd. Şti. ile davalı ... arasındaki davadan dolayı ... 25. Asliye Hukuk Hakimliğince verilen 07.02.2017 gün ve 2014/461 E.-2017/12 K. sayılı hükmü onayan Dairemizin 06.05.2020 gün ve 2020/342 E.-2020/1074 K. sayılı ilamı aleyhinde davalı-birleşen dosya davacısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 450,00 TL para cezasının karar düzeltme isteyen davalı-birleşen dosya davacısına yükletilmesine, 23.11.2020 gününde oybirliğiyle karar verildi.
