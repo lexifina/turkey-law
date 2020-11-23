@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2019/1741 E. , 2020/6219 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabulü ile 7.549,50 TL maddi ve 10.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+1- Davacı vekilinin temyiz isteminin incelenmesinde;
+Davacının yüzüne karşı 25/02/2016 tarihinde verilen hükmü, davacı vekilinin CMUK’un 310. maddesinde öngörülen yasal bir haftalık süre geçtikten sonra 12/04/2016 tarihinde temyiz ettiğinin anlaşılması karşısında; 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 317. maddesi gereğince temyiz isteminin isteme aykırı olarak REDDİNE;
+2- Davalı vekilinin temyiz isteminin incelenmesine gelince;
+Tazminat talebinin dayanağı olan Malatya (Kapatılan) 4. Ağır Ceza Mahkemesinin 2012/23 Esas – 2013/27 Karar sayılı ceza dosyası kapsamında, davacının silahlı terör örgütüne üye olma suçundan 19/06/2012 - 16/04/2013 tarihleri arasında gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 05/12/2014 tarihinde kesinleştiği, davanın tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı ve dava için kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Davacı lehine hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince maktu vekalet ücretine hükmedilmesi gerekirken, yazılı gerekçe ile dilekçe yazım ücretine hükmolunması, yalnızca davalı vekilinin temyiz istemi ile sınırlı olarak inceleme yapılması sebebiyle bozma nedeni yapılmamış, gerekçeli karar başlığında, ''Koruma tedbirleri nedeniyle tazminat'' olan dava türü yerine ''Yakalama veya Tutuklama Sonrası KYO veya Beraat Kararı Verilmesi Halinde Tazminat'' yazılması ile ''Davacı: K.H.'' ibaresine yer verilmesi, mahallinde düzeltilebilir yazım yanlışlıkları, dava tarihinin yazılmaması ise mahallinde ilavesi mümkün yazım eksikliği olarak kabul edilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin, davanın reddine karar verilmesi gerektiğine, manevi tazminat miktarının fazla olduğuna, davalı lehine vekalet ücretine hükmolunması gerektiğine ve sair nedenlere ilişkin tüm temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 23/11/2020 tarihinde oybirliğiyle karar verildi.
