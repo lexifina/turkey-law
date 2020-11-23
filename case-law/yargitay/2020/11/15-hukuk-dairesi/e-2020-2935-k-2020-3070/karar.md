@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2020/2935 E. , 2020/3070 K.
+
+"İçtihat Metni"Davacı ... Elektrik Proje Müh. İnş. Taş. Tarım Hayv. San. ve Tic. Ltd. Şti. ile davalı ... İnş. Tic. Ltd. Şti. arasındaki davadan dolayı ... 3. Asliye Ticaret Mahkemesince verilen 26.02.2018 gün ve 2014/102 E.-2018/206 K. sayılı ... Bölge Adliye Mahkemesi 7. Hukuk Dairesince 03.10.2019 gün ve 2018/820 E.-2019/770 K. sayılı hükmü onayan Dairemizin 29.06.2020 gün ve 2019/3917 E.-2020/1927 K. sayılı ilamı aleyhinde davalı vekili tarafından maddi hatanın düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+6100 sayılı HMK'da Bölge Adliye Mahkemesi kararının temyizi istemine Yargıtay'ca verilen onama ya da bozma kararlarına karşı karar düzeltme kanun yolu düzenlenmemiş olup, Yargıtay ilamında maddi hata bulunması halinde bunun düzeltilmesinin talep edilmesi mümkün ise de; 29.06.2020 gün 2019/3917 Esas 2020/1927 Karar sayılı onama ilamında herhangi bir maddi hatanın bulunmadığı, talebin karar düzeltme niteliğinde olduğu anlaşıldığından davalının dilekçesinin REDDİNE, 6100 sayılı HMK 373. madde hükümleri gözetilerek dosyanın Bölge Adliye Mahkemesi Hukuk Dairesi'ne, karardan bir örneğinin ise ilk derece mahkemesine gönderilmesine,
+23.11.2020 gününde oybirliğiyle karar verildi.
