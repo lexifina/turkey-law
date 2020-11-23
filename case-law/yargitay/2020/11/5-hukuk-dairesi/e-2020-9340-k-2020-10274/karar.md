@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2020/9340 E. , 2020/10274 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davada ... 1. Tüketici ile ... 3. Asliye Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belli edilmesi için gönderilen dosya içindeki tüm belgeler incelendi gereği düşünüldü:
+
+K A R A R
+
+Dava, hisseli gayrimenkul (devremülk) satış sözleşmenin feshi nedeniyle borçlu olmadığının tespiti istemine ilişkindir.
+... 1. Tüketici Mahkemesi tarafından; devre mülk sözleşmesinin noterden satış şeklinde olması gerektiği gerekçesiyle görevsizlik kararı verilmiştir.
+... 3. Asliye Hukuk Mahkemesi tarafından; davacı ile davalı şirket arasında 21/02/2012 tarihinde ... İli ... İlçesi hudutları içerisinde ... ada ... parsel üzerinde yapılmakta olan ... Tatil Köyünden dönerli sistemde kullanılabilecek mesken niteliğindeki hisseli devremülkün devrine ilişkin sözleşme imzalandığı, ödemenin 10/04/2012 tarihinde peşin olarak 7.600,00.-TL olarak belirlendiği, davalı şirketin işbu sözleşmeye dayanarak davacı aleyhine ... 6. İcra Müdürlüğünün 2012/3279 Esas sayılı dosyası ile icra takibine geçtiği, davacının sözleşmeden caydığını belirterek icra takibi nedeniyle borçlu olmadığının tespiti isteminde bulunulduğu, 4077 Sayılı Tüketicinin Korunması Hakkındaki Kanunun 2.maddesi gereğince bu Kanunun 1.maddesinde belirtilen amaçlarla mal veya hizmet piyasalarında tüketicinin taraflardan birinin oluşturduğu her türlü tüketici işlemini kapsadığı, aynı Kanunun tanımlar başlıklı 3.maddesinin c fıkrasında mal tanımlaması yapılırken tatil amaçlı taşınmaz malların da mal kapsamı içinde yer aldığı gerekçesiyle görevsizlik kararı verilmiştir.
+4077 sayılı Tüketicinin Korunması Hakkında Kanunda değişiklik yapan 4822 sayılı Kanununn 3/c maddesinde “konut ve tatil amaçlı taşınmaz malların” da tüketicinin korunması hakkındaki kanun kapsamına alındığı anlaşılmakta olup, aynı Kanunun 23. maddesine göre de bu Kanunun uygulanması ile ilgili olarak çıkacak her türlü uyuşmazlıkların tüketici mahkemesinde görüleceği hüküm altına alınmıştır.
+Somut olayda; davanın taraflar arasında düzenlenen devre mülk satış sözleşmenin feshi nedeniyle borçlu olmadığının tespiti istenmektedir. Devre mülk hakkı kat mülkiyeti kanununda düzenlenen taşınmazın müşterek mülkiyet payına bağlı bir haktır. Mevcut uyuşmazlığın tüketici mahkemelerinde görülmesi için davaya konu sözleşmenin resmi şekilde düzenlenmesi gerekli olmayıp, şekil şartına uyulup uyulmadığı hususunun tüketici mahkemesince tartışılarak bir karara varılması gerektiğinden, 4077 sayılı Kanun kapsamındaki uyuşmazlığın tüketici mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
+Yukarıda açıklanan nedenlerle; 6100 Sayılı HMK.’nun 21. ve 22. maddeleri gereğince ... 1. Tüketici Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 23/11/2020 gününde oybirliğiyle karar verildi.
