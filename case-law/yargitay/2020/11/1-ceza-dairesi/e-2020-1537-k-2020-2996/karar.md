@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2020/1537 E. , 2020/2996 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürme, bu suça iştirak ve azmettirme
+HÜKÜM : 1)... 3. Ağır Ceza Mahkemesi 2016/427 (E) ve 2018/315 (K) sayılı kararı ile sanıklar ..., Naciye Çetin (Barka) hakkında kasten insan öldürmeye azmettirme suçundan ayrı ayrı TCK'nin 38. maddesi delaletiyle TCK'nin 82/1-a, 53, 63 maddeleri; sanık ... hakkında kasten insan öldürme suçundan TCK'nin 37. maddesi delaletiyle TCK'nin 82/1-a, 53,63 maddeleri gereğince cezalandırılmaları istemiyle açılan kamu davalarından delil yetersizliğinden ayrı ayrı CMK'nin 223/2-e maddesi gereğince beraatlerine ilişkin verilen hükme yönelik istinaf başvurusunun esastan reddi,
+2)... 3. Ağır Ceza Mahkemesi 2016/427 (E) ve 2018/315 (K) sayılı kararı ile sanığın kasten öldürme suçundan TCK'nin 81/1, 53/1-2-3, 63. maddeleri uyarınca müebbet hapis cezasına, mahsuba ilişkin verilen hükme yönelik istinaf başvurusunun esastan reddi
+TEMYİZ EDENLER : Sanık ... ve müdafii, katılan ... vekili
+
+TÜRK MİLLETİ ADINA
+Sanık ... hakkında maktul ...’e karşı kasten öldürme suçundan kurulan mahkumiyet, sanıklar Naciye ve ... haklarında maktule karşı kasten öldürmeye azmettirme, sanık ... hakkında maktule karşı kasten öldürme suçlarından kurulan beraat hükümlerinin sanık ... müdafii ve katılan ... vekili tarafından temyiz edilmesi üzerine yapılan incelemede; ... Bölge Adliye Mahkemesi 2. Ceza Dairesinin 06.02.2019 tarih ve 2019/179 E, 2019/311 K. sayılı kararında isabetsizlik görülmemiş olduğundan, sanık müdafiinin haksız tahrik ve takdiri indirim hükümlerinin uygulanması gerektiğine, katılan vekilinin tüm sanıkların sevk maddelerine göre cezalandırılmaları gerektiğine yönelen ve yerinde görülmeyen sair temyiz itirazlarının 5271 sayılı CMK'nin 302/1. maddesi uyarınca ESASTAN REDDİNE, aynı Kanunun 304/1. maddesi uyarınca dosyanın ... 3. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ... Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23/11/2020 gününde oy birliği ile karar verildi.
