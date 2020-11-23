@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 17. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 17. Asliye Ticaret Mahkemesi",
+  "esas_no": "2020/395",
+  "karar_no": "2020/313",
+  "decision_date": "2020-11-23",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=609642100",
+  "source_id": "609642100",
+  "source_sha256": "d7ddaafe808d0842caa3a615544b70d7a9572f38fadca81d04dff5da7d9a84f1",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:609642100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
