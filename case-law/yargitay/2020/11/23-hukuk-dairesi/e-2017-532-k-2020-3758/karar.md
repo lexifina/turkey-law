@@ -1,0 +1,10 @@
+23. Hukuk Dairesi 2017/532 E. , 2020/3758 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+-KARAR-
+Yerel mahkemece, Dairemizin geri çevirme kararı gereklerinin yerine getirilmediği anlaşılmakla;
+Dava, kooperatif yönetim kurulu önceki üyelerine karşı açılan sorumluluk esaslarına dayalı tazminat istemine ilişkindir.1163 sayılı Kooperatifler Kanunu'nun 98. maddesinin yollamasıyla TTK'nın 341. maddesi uyarınca sorumluluk davasının denetçiler tarafından ya da denetçilerin tümü tarafından verilen vekaletname ile vekil tarafından açılması ve takip edilmesi gerekir. Yargılama aşamasında davalı kooperatif denetçileri tarafından vekil tayin edilen Av. ...'in davayı takip etmemesi üzerine, bu kez davacı kooperatif adına verilen vekaletnamenin ... tarafından verildiği, gerekçeli karar ve davalı ...'ın temyiz dilekçesinin bu vekaletname ile atanan Av. ...'e tebliğ edildiği anlaşılmış olup, vekaletname ekinde müstenidatı eklenmediğinden vekaletnamenin davacı kooperatif denetçileri tarafından verilip verilmediği denetlenememiştir.
+Mahkemece, davacı kooperatifin en son denetim kurulu üyelerinin Ticaret Sicil Memurluğu'ndan sorularak tespitinden sonra, bu denetçilerin tamamı tarafından Av. ...'e denetçi sıfatıyla verilmiş vekaletname var ise sunulmasının temini, sunulamaz ise belirlenen denetçilere gerekçeli kararın ve davalı ...'ın temyiz dilekçesinin denetçi sıfatları belirtilerek tebliği ile işlemeye başlayan temyiz ve temyize cevap süresinin beklenmesi ve hükmün denetim kurulu üyelerinin tamamı tarafından süresinde kaleme alınması ve harcı yatırılması gereken temyiz dilekçesinin sunulması halinde temyiz dilekçesinin eklenmesi, temyiz dilekçesinin kararı temyiz etmeyen diğer davalılar ... ve ... vekili Av. ...'e tebliğ edilmesi ve temyize cevap süresinin beklenmesi, temyiz etmesi halinde temyiz dilekçesinin eklenmesi ve temyiz incelemesi yapılmak üzere Dairemiz'e gönderilmesi için dosyanın yerel mahkemesine tekrar geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın yerel mahkemesine İKİNCİ KEZ GERİ ÇEVRİLMESİNE, 23.11.2020 tarihinde oy birliğiyle karar verildi.
