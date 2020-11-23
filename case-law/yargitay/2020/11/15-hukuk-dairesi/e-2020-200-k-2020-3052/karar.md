@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2020/200 E. , 2020/3052 K.
+
+"İçtihat Metni"Davacılar 1-... 2-... 3-... ile davalılar 1- ... 2 Emlak İnş. San. ve Tic. A.Ş. 2- ... İnş. San. Tic. Ltd. Şti. 3- ... Demir İnş. Nak. Eml. ve Mad. San. Tic. Ltd. Şti. arasındaki davadan dolayı ... 3. Asliye Hukuk Hakimliğince verilen 16.11.2017 gün ve 2016/730 E.-2017/803 K. sayılı hükmü bozan Dairemizin 19.02.2019 gün ve 2018/3930 E.-2019/685 K. sayılı ilamı aleyhinde davalı ... 2 Emlak İnş. San. ve Tic. A.Ş. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezası ile bakiye 20,80 TL red harcının karar düzeltme isteyen davalı ... 2 Emlak İnş. San. ve Tic. A.Ş.'ye yükletilmesine, 23.11.2020 gününde oybirliğiyle karar verildi.
