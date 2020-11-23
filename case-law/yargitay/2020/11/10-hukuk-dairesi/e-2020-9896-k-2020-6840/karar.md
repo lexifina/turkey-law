@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2020/9896 E. , 2020/6840 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : .... Bölge Adliye Mahkemesi 11. Hukuk Dairesi
+
+Dava, meskeniyet sebebiyle haczin kaldırılması istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davacı ve davalı Kurum vekilleri tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 11. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 11. Hukuk Dairesince verilen kararın, davacı ve davalı Kurum vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dairemizin geri çevirme kararında “davaya konu borca ilişkin ödeme emirleri ile haczin dayanağı olan bilgi ve belgeler kurumdan istenerek, gelen yazı cevapları dosya arasına alındıktan sonra” dosyanın temyiz incelemesi için gönderilmesine karar verilmiş, geri çevirme kararı gereği kurumdan borca ilişkin ödeme emirleri ile haczin dayanağı belgeler istenmiş, ancak kurumca davacının taşınmazına ilişkin 2010/10388-10389-10390-10391 sayılı takiplere istinaden haciz konulmasına rağmen, borç dayanağı belge olarak sadece 2010/10388 sayılı takibe ait ödeme emri ve tebliğ zarfı gönderilmiştir. Gönderilen ödeme emrinin ise ... Doğalgaz Müh. San. Tic. Ltd. Şti.’ne ait olduğu anlaşılmış, davacının şirkette yetkili mi, ortak mı veya başka bir sıfatla mı yer aldığı dosya kapsamından anlaşılamamıştır.
+Davaya konu borca ilişkin ödeme emirleri ile haczin dayanağı olan bilgi ve belgelerin kurumdan eksiksiz bir biçimde gönderilmesinin istenmesi, davacının ödeme emrinde muhatap olarak yazılan ...Doğalgaz Müh. San. Tic. Ltd. Şti.’ndeki sıfatı da ticaret sicilden istenerek, gelen yazı cevapları dosya arasına alındıktan sonra temyiz incelemesi için gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 23.11.2020 gününde oybirliğiyle karar verildi.
