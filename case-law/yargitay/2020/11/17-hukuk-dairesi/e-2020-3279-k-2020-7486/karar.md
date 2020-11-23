@@ -1,0 +1,9 @@
+17. Hukuk Dairesi 2020/3279 E. , 2020/7486 K.
+
+"İçtihat Metni" Davacı ...Ş. ile davalı ... aralarındaki dava hakkında Ankara Bölge Adliye Mahkemesi 22. Hukuk Dairesi’nden verilen 01/02/2019 gün ve 2017/2088-2019/123 sayılı kararın Dairemiz’in 07/07/2020 gün ve 2019/2630-2020/4448 sayılı kararı ile düzeltilerek onanmasına karar verilmiş olup, süresi içinde davalı vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+6100 sayılı Hukuk Muhakemeleri Kanunu 1.10.2011 tarihinde yürürlüğe girmiş ise de, bu Kanuna 6217 sayılı Kanunla ilave edilen geçici 3. maddenin (1.) bendinde, Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanunun 26.09.2014 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ila 454. madde hükümlerinin uygulanmasına devam olunacağı hükme bağlandığından, karar düzeltme talebinin incelenmesi gerekmiştir.
+İlk derece mahkemesince davanın kabulüne karar verilmiş, bu karara karşı istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesince istinaf başvurusunun kabulü ile davanın reddine karar verilmiştir. Bölge Adliye Mahkemesi kararı temyiz edilmiş, Dairemizce hükmün düzeltilerek onanmasına karar verilmiştir. Davalı vekili tarafından Dairemiz’in düzelterek onama ilamına karşı karar düzeltme talebinde bulunulmuştur. Bölge Adliye Mahkemesince verilen kararın temyizi üzerine Yargıtayca verilen karara karşı karar düzeltme yolu veya olağan kanun yolu bulunmamaktadır. Açıklanan sebeple davalı vekilinin karar düzeltme dilekçesinin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin karar düzeltme dilekçesinin REDDİNE, tashihi karar peşin harcın karar düzeltme isteyen davalıya geri verilmesine 23/11/2020 tarihinde oybirliğiyle karar verildi.
