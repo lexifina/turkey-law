@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2020/9341 E. , 2020/10284 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Tereke teslimi istemine ilişkin olarak açılan davada ... Sulh Hukuk ve ... 3. Sulh Hukuk Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile dosyada son karar bölge adliye mahkemelerinin faaliyete geçmesinden sonra verilmiş ise de iki farklı bölge adliye mahkemesinin yargı çevresinde kalan mahkemelerce karşılıklı olarak yetkisizlik kararı verilmiş olması ve 5235 sayılı Kanunun 36/3. maddesi gereğince bölge adliye mahkemeleri hukuk dairelerinin görevinin yargı çevresi içerisinde bulunan adlî yargı ilk derece hukuk mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, terekenin teslimi talebine ilişkindir.
+... Sulh Hukuk Mahkemesince, müteveffanın 28/04/2020 tarihinde hayatını kaybettiği, MERNİS adresinin ve ölmeden önceki son ikamet adresinin de "... Mah. ... Sk. No: ... İç Kapı No: ... .../... " olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+... 3. Sulh Hukuk Mahkemesince ise ... 1... Huzurevi Yaşlı Bakım ve Rehabilitasyon Merkezi Müdürlüğünün 07/05/2020 havale tarihli yazısının incelenmesinde murisin kuruluşlarında bakım altında iken 28/04/2020 tarihinde hastanede vefat ettiğini bildirdiği, tereke işlemlerini yürütme ve ilgili davalara bakmak yetkisinin miras bırakanın yerleşim yerindeki mahkemeye ait olduğu gerekçesiyle yetkisizlik yönünde hüküm kurulmuştur.
+Türk Medenî Kanununun 589. maddesinde "miras bırakanın yerleşim yeri sulh hâkimi, istem üzerine veya re’sen tereke mallarının korunması ve hak sahiplerine geçmesini sağlamak üzere gerekli olan bütün önlemleri alır." denilmektedir. TMK'nın 19/1. maddesinde de "Yerleşim yeri, bir kimsenin sürekli kalma niyetiyle oturduğu yerdir." hükmüne yer verilmiştir.
+Türk Medenî Kanununun 22. maddesi uyarınca bakım ve sağlık kurumuna konulmanın yeni yerleşim yeri edinme sonucunu doğurmayacağı hüküm altına alınmıştır.
+Dosya kapsamından müteveffanın ... ... Huzurevi Yaşlı Bakım ve rehabilitasyon Merkezi Müdürlüğünde ne kadar zamandır kaldığı, aynı zamanda müteveffanın ilgili müdürlükte kalmadan önceki son ikametgah adresinin neresi olduğuna dair yeterli araştırma ve inceleme yapılmadığı tespit edilmiştir. Hal böyle olunca yukarıda izah edilen konularda gerekli incelemelerin yapılarak tutanak altına alınarak dosya arasına konulması , bundan sonra yargı yeri belirlenmesi amacıyla dosyanın gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE
+, 23/11/2020 gününde oybirliğiyle karar verildi.
