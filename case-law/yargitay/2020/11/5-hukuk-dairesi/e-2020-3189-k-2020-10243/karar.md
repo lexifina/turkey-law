@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2020/3189 E. , 2020/10243 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 6. Hukuk Dairesince istinaf isteminin kabulü ile HMK'nun 353/1-b-3 maddesi uyarınca düzeltilerek esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesinin 6. Hukuk Dairesince esastan reddine karar verilerek re'sen inceleme sonucu yeniden hüküm kurulmuş; hüküm, davacı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; dava konusu ... ili, ... ilçesi, ... köyü ... ve ... parsel sayılı kapama nar bahçesi niteliğindeki taşınmazlara 2942 sayılı Kamulaştırma Kanunu’nun 11/1-f maddesi uyarınca gelir metodu esas alınarak değer biçilmesine ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa derhal ödenmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusu esastan reddedilerek, re'sen yapılan inceleme ile hükmün; taşınmaz bilgileri, fazla depo edilen bedelin iadesi, gerekçeli karar başlığında vasinin gösterilmesi yönlerinden düzeltilerek yeniden hüküm kurulmasında bir isabetsizlik görülmemiştir. Ancak;
+Tespit edilen kamulaştırma bedelinin, davalı ... vasisine ödenmesi yerine, yazılı şekilde hüküm kurulması,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden;
+Bölge Adliye Mahkemesinin kararın hüküm fıkrasının 5. bendinden (ödenmesine) kelimesinden önce gelmek üzere, (ve davalılardan ... vasisine) kelimelerinin yazılmasına,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi'ne GÖNDERİLMESİNE, 23/11/2020 gününde oybirliğiyle karar verildi.
