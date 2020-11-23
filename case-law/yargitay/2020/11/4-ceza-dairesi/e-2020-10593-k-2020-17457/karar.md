@@ -1,0 +1,22 @@
+4. Ceza Dairesi 2020/10593 E. , 2020/17457 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hakaret, tehdit
+HÜKÜMLER : Mahkumiyet
+
+KARAR
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1- Sanık hakkında tehdit suçundan hüküm kurulurken, kanun maddesinin, TCK’nın 106/1. maddesinin hangi cümlesinden hüküm kurulduğunu gösterir şekilde belirtilmemesi,
+2- Sanığın aşamalardaki, katılanın kendisini sürekli olarak tehdit etmesi üzerine mesaj tespit tutanağında belirtilen mesajları gönderdiğini savunması ve mesaj içeriklerinin de sanığın savunmasını desteklemesi karşısında; sanık hakkında, olayın çıkış sebebi araştırılarak tehdit suçu yönünden TCK’nın 29, hakaret suçu yönünden ise TCK’nın 129. maddesinde düzenlenen haksız tahrik hükümlerinin uygulanıp uygulanmayacağının karar yerinde tartışılmaması,
+3- Tekerrüre esas alınan Malatya 2. Asliye Ceza Mahkemesi'nin 2007/89 esas, 2010/20 sayılı karardaki suçun “elektrik enerjisi hakkındaki hırsızlık” olduğu anlaşılmakla, 05/07/2012 günlü Resmi Gazete'de yayınlanarak yürürlüğe giren 6352 Sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yayın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunu’nun Geçici 2/2. maddesindeki: “Abonelik esasına göre yararlanılabilen elektrik enerjisinin, suyun ve doğal gazın sahibinin rızası olmaksızın ve tüketim miktarının belirlenmesini engelleyecek şekilde tüketilmesi dolayısıyla bu Kanunun yürürlüğe girdiği tarih itibarıyla hakkında hırsızlık suçundan dolayı kovuşturma yapılan veya kesinleşmiş olup olmadığına bakılmaksızın hakkında hüküm verilen kişinin, bu Kanun yürürlüğe girdiği tarihten itibaren altı ay içinde, zararı tamamen tazmin etmesi hâlinde, hakkında cezaya hükmolunmaz, verilen ceza tüm sonuçlarıyla ortadan kalkar.” düzenlemesi karşısında, bu konuda uyarlama kararları verilip verilmediği hususu araştırılarak, sonucuna göre sanık hakkında hükmedilen cezaların mükerrirlere özgü infaz rejimine göre çektirilmesinin gerekip gerekmediğinin değerlendirilmesi zorunluluğu,
+4- Kabule göre de;
+17/10/2019 gün ve 7188 sayılı Kanun'un 24. maddesi ile 5271 sayılı CMK'nın 251. maddesinde Basit Yargılama Usulü düzenlenmiştir.
+Ancak bu düzenlemenin uygulanmasıyla ilgili olarak, 7188 sayılı Kanun'un 31. maddesiyle, 5271 sayılı CMK'ya eklenen geçici 5. maddenin (d) bendi ile: "01/01/2020 tarihi itibariyle kovuşturma evresine geçilmiş, hükme bağlanmış veya kesinleşmiş dosyalarda seri muhakeme usulü ile basit yargılama usulü uygulanmaz." hükmü getirilmiştir.
+Konuyu somut norm denetimi yoluyla inceleyen Anayasa Mahkemesi (25/06/2020, 2020/16, 2020/33; R.G. 19/08/2020, Sayı:31218), sözü geçen geçici 5/d maddesindeki hükmün, "kovuşturma evresine geçilmiş" ibaresinin aynı bentte yer alan, "basit yargılama usulü" yönünden Anayasa'nın 38. maddesine aykırı görerek iptaline karar vermiştir.
+Anayasa Mahkemesi kararında, hükme bağlanmış dosyalarla ilgili iptale karar verilmemiş ise de, 5271 sayılı Kanun'un 2/1-(f) maddesince hükme bağlanmış dosyalarla ilgili olarak kovuşturma evresinin kesinleşmeye kadar devam etmesi ve aynı Kanun’un 251/3. maddesi gereği mahkumiyet hükmü verildiği takdirde sonuç cezadan dörtte bir indirim öngörülmesi, bu durumun da temyiz incelemesi devam eden dosyalar bakımından lehe düzenleme getirmesi karşısında,
+Anayasa Mahkemesinin iptal kararında; sanık lehine getirilen yeni düzenlemenin, 7188 sayılı Kanun’un 31. maddesi gereğince, 5271 sayılı CMK’ya eklenen geçici 5. maddesi ile “kovuşturma evresine geçilmiş” dosyalar bakımından uygulanması gerektiğine işaret edildiğinden, temyiz incelemesi yapılan ve 5271 sayılı CMK'nın 251/1 maddesi kapsamına giren suçlar yönünden; Anayasa'nın 38. maddesi ile 5237 sayılı TCK'nın 7 ve 5271 sayılı CMK'nın 251 vd. maddeleri gereğince yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirdiğinden, sanık ...’nun temyiz nedenleri yerinde görülmekle, tebliğnameye uygun olarak HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 23/11/2020 tarihinde oybirliğiyle karar verildi.
