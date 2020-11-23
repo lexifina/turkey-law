@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2020/3350 E. , 2020/6206 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : CMK’nın 223/2.e. maddesi uyarınca beraat
+
+Taksirle yaralama suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Olay günü saat 13:10 sıralarında D-130 yolu üzerinde Yalova istikametinden Kocaeli istikametine seyretmekte iken gidiş istikametine göre sol tarafına Halıdere Sahil istikametine dönüş yapan sanığın sevk ve idaresindeki çekiciye bağlı yarı römorkun arka sağ kısmının Kocaeli istikametinden Yalova istikametine seyreden katılan ... sevk ve idaresindeki kamyonetin ön kısmıyla kavşak içerisinde çarpıştığı olayda; katılanın kendisine yeşil ışık yanarken kavşaktan geçtiğini, bu sırada sanığın aracının önüne çıktığını, hızlı olması nedeniyle duramadığını beyan ettiği, sanığın ise kendisine yeşil ışık yanarken kavşağa girdiği, katılanın çok hızlı olması nedeniyle duramayarak aracına çarptığını beyan ettiği, olayla ilgili olarak tutulan kaza tespit tutanağında hangi tarafın kırmızı ışık ihlali yaptığının tespit edilemediğinin belirtildiği, katılanın kazada basit tıbbi müdahale ile giderilebilir şekilde yaralandığı; hangi aracın kırmızı ışıkta geçtiğinin dosya kapsamından tespit edilememiş olması karşısında, kavşağın kontrolsüz kavşak olarak nitelendirilmesi gerektiği ve bu nedenle şüpheden sanık yararlanır ilkesi gereğince sanık hakkında beraat kararı verildiği anlaşılmakla, mahkemenin kabul ve takdirinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin eksik inceleme yapıldığına ilişkin temyiz itirazlarının reddiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak ONANMASINA; 23.11.2020 tarihinde oy birliğiyle karar verildi.
