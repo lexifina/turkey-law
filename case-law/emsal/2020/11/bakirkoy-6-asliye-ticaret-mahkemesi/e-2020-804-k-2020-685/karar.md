@@ -1,0 +1,40 @@
+T.C. BAKIRKÖY 6. ASLİYE TİCARET MAHKEMESİ
+T.C.
+
+ESAS NO : 2020/804 Esas
+KARAR NO : 2020/685
+
+DAVA : Alacak (Ticari Nitelikteki Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 25/01/2020
+KARAR TARİHİ : 23/11/2020
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 23/11/2020
+
+Mahkememizde görülmekte olan Alacak (Ticari Nitelikteki Hizmet Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde ÖZETLE; müvekkili ile davalı şirket arasında ... Konut sözleşmesi akdedilerek ... Blok 20. Kat 316 nolu bağımsız bölümün müvekkiline devri konusunda anlaştıklarını, usulüne uygun olarak yapılan sözleşmeye istinaden devir ve temlik sözleşmesi ile devraldığını, teslim alınmış , sözleşme konusu konuta ait satış bedelinin tamamen ödendiği ayrıca satış bedeline dahil olmayan ve harçlarında ayrıta tahdil edildiğine ilişkin evrakı aldıklarını, , müvekkilinin ifade edilen bedelleri ödemesinden sonra taşınmazların zilyetlerini devraldığını, müvekkilinin taşınmaz üzerinde davalı lehine ipotek tesis edildiğini öğrendiğini, davalının ipoteğin kaldırılacağını gerek ihtarname gerekse sözlü olarak müvekkiline bildirimde bulunduğunu, ancak ipoteğin kaldırmadığını, dava konusu taşınmazın 3. Kişilere devredilerek müvekkilinin haklarına halel getirilebileceğini, davalının ipoteği kaldırmayıp müvekkilinin mağduriyetine sebep olduğunu, bunlara istinaden tedbiren davalıdır şerhinin tapu kaydına işlenmesini, müvekkilinin zarara uğramaması için teminatsız olarak tedbir kararının verilmesini, ayrıca tapu kaydına davalıdır şerhinin konulmasını, belirtilen bağımsız bölüm üzerindeki taşınmazın müvekkiline satışından sonra davalının borçları sebebiyle konulan ipoteğin fekkine karar verilmesini arz ve talep etmiştir.
+DELİLLER:
+Esenyurt Kaymakamlığı Tapu Müdürlüğü yazı cevabı, Bakırköy .... Tüketici Mahkemesinin ... Esas, ... Karar sayılı ilamı ve tüm dosya kapsamı.
+Bakırköy .... Tüketici Mahkemesinin ... Esas ve ... sayılı ilamı ile; "...davacı ile davalılar .... Bank A.Ş. Ve ....bank AŞ. , arasında her hangi bir sözleşmenin mevcut olmadığı , uyuşmazlığa konu ipoteğin davalı ... Şirketinin davalı ... Bank ve ...bank AŞ. , ile yapmış oldukları kredi sözleşmesinden kaynaklı tesis edildiği , söz konusu ipoteğin haksız olduğu , kaldırılması taleplerinin yargılamayı gerektiği , ancak ipotek alacaklısının ... Bank A.Ş ve ..bank AŞ. , ipotek borçlusunun ise bir diğer davalı ... İnşaat AŞ. olduğu , ipoteğin tüketici kredisi teminatını teşkil etmediği göz önünde bulundurulduğunda ihtilafın şirketler arasında bir ihtilaf olduğu bu itibarla somut uyuşmazlığın Tüketici mahkemeleri eliyle görülemeyeceği Yargıtay ve İstinaf mahkemeleri emsal kararlarının bu doğrultuda olduğu ( Yargıtay 19. HD. 16/01/2017 tarih 2016/6413 esas 2017/133 karar - 14/02/2017 tarih 2016/12348 esas 2017/1116 karar - İstanbul BAM 14. HD. 30/03/2019 tarih 2019/514 esas 2019/414 karar ) anlaşıldığından 6100 sayılı HMK'nın 114/1-c ve 115/2 maddesine göre dava dilekçesinin görev yönünden usulden reddine ve mahkememizin görevsizliğine, dosyanın görevli Bakırköy Asliye Ticaret Mahkemesine gönderilmesine karar verilmesi gerektiği'"nden bahisle görevsizlik kararı verilerek dosyanın mahkememize geldiği anlaşılmıştır.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Davada istem, davacı ile davalı ... İnşaat Sanayi ve Ticaret Anonim Şirketi arasında imzalanan gayrimenkul satış vaadi ve borçlanma sözleşmesi gereğince mülkiyeti tapuda davacıya geçen taşınmazlar üzerindeki iddiaya göre hukuka aykırı tesis edilen ipoteklerin fekki, yani ayıbın giderilmesi istemine ilişkindir.
+Dava dosyası içerisinde mevcut dava konusu taşınmazlara ait tapu kaydının incelenmesinde; dava konusu taşınmazların davacı adına tapuda kayıtlı olduğu, taşınmazların tapu kaydında dava dışı ..bank ve ... Finansal şirketleri lehine ipotek şerhleri bulunduğu sabittir. Bu haliyle davalı yüklenici vaad ettiği şekilde hukuki ayıpsız bir taşınmaz devir etmemiş, ayıpsız teslim ve devir yükümlülüğünü yerine getirmemiştir.
+Bu durumda iddianın ileri sürülüş biçimi itibari ile dava, davacı adına satış vaadi sözleşmesine göre tescili yapılan taşınmazlardaki hukuki ayıp niteliğinde bulunan ipoteklerin fekki, tapunun sınırlandırma olmaksızın davacıya verilmesi yani ayıbın giderilmesi istemine ilişkindir. Davacının sözleşme kapsamına göre tapu iptal ve tescil talebi yoktur.
+Dolayısıyla Bakırköy ... Tüketici Mahkemesinin taşınmaz satış sözleşmesindeki edimlerin yerine getirilmesi suretiyle başkaca tüketici işlemi kalmadığı, uyuşmazlığın bankacılık sözleşmesi kapsamında tesis edilen ipoteğin fekki talebini kapsadığı yönündeki tespitlere dayanarak görevsizlik kararı vermesi hatalıdır. Somut olayda, davacı taraf kredi sözleşmesinin tarafı olmadığından, Bankacılık Kanuna göre çözümü gereken uyuşmazlık bulunmamaktadır. Yukarıda da bahsedildiği üzere uyuşmazlık davacı ile davalı ... arasında imzalanan satış vaadi sözleşmesi kapsamında ayıbın giderimine ilişkindir.
+Somut olayda, davacı tarafın beyanları, sözleşme içerikleri, satın alınan taşınmazın niteliği gözönünde bulundurulduğunda davacı taraf söz konusu taşınmazları mesleki veya ticari amaçlarla satın almadığı, kullanım amaçlı aldığı dolayısıyla gerek sözleşmenin yapıldığı tarihte yürürlükte bulunan 4077 sayılı Tüketicinin Korunması Hakkında Kanuna göre ve gerekse de 28.05.2014 tarihinde yürürlüğe giren 6502 sayılı yasanın 3. Maddesi uyarınca tüketici sıfatına sahiptir.
+6502 sayılı kanunun 8. maddesinde ayıplı mal tanımlanmış olup 11. maddesinde ayıplı mal halinde tüketicinin hakları ve ayıplı maldan sorumluluk düzenlenmiştir. Buna göre tüketici aldığı malın ayıplı olduğu iddiasında ise ayıbın giderilmesini ve giderilmemesi halinde de sözleşmeden dönme hakkını kullanabilir. Eldeki davada da aynen bu şekilde tüketici olan davacı, davayı sözleşmenin tarafı olan satıcıya da yöneltmiş ve aldığı konutun tapu kaydındaki sınırlandırmalar nedeni ile ayıplı bulunduğunu ifade ederek bu ayıbın giderilmesini istemiştir. Bu ayıp niteliği gereği sınırlandırma alacaklılarını etkilediğinden zorunlu olarak dava bu kişilere de yöneltilmiştir.
+Özetle bu dava tüketicinin yaptığı sözleşme ile aldığı maldaki hukuki ayıbın giderilmesi istemine ilişkin olup, 28.05.2014 tarihinde yürürlüğe giren 6502 Sayılı Tüketicinin Korunması Hakkında Kanun hükümleri uygulanacaktır. 6502 sayılı Tüketicinin Korunması Hakkındaki Kanunun 73. maddesinin (1) bendi gereğince de bu kanun uygulaması ile ilgili çıkacak her türlü ihtilaflara tüketici mahkemelerinde bakılması gerekir.
+Açıklanan nedenlerle Bakırköy .... Tüketici Mahkemesince görevsizlik kararı verilmesi usul ve yasaya aykırı olup, davacının davasının HMK 114/1-c maddesi kapsamında mahkememizin görevli olmaması sebebiyle HMK 115/2 maddesi gereğince usulden reddine karar verilerek, yargılama yapma yetki ve görevinin Türketici Mahkemesi olması sebebiyle dosyanın HMK 20. Maddesi kapsamında daha önce görevsizlik kararı veren Bakırköy .... Tüketici Mahkemesi'ne gönderilmesine, mahkememiz ile Bakırköy .... Tüketici Mahkemesi arasında görev uyuşmazlığı oluşması sebebiyle görev uyuşmazlığı sebebiyle dosyanın ilgili İstinaf Dairesi'ne gönderilmesine dair aşağıdaki şekilde hüküm tesis edilmiştir.
+
+HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;
+Davacının davasının HMK 114/1-c maddesi kapsamında mahkememizin görevli olmaması sebebiyle HMK 115/2 maddesi gereğince USULDEN REDDİNE,
+Yargılama yapma yetki ve görevinin Türketici Mahkemesi olması sebebiyle dosyanın HMK 20. Maddesi kapsamında daha önce görevsizlik kararı veren Bakırköy .... Tüketici Mahkemesi'ne gönderilmesine,
+Mahkememiz ile Bakırköy .... Tüketici Mahkemesi arasında görev uyuşmazlığı oluşması sebebiyle görev uyuşmazlığı sebebiyle dosyanın ilgili İstinaf Dairesi'ne gönderilmesine,
+Harç, yargılama gideri ve vekalet ücreti hususlarının görevli ve yetkili mahkemece değerlendirilmesine,
+Dair, dosya üzerinden tarafların yokluğunda gerekçeli kararın taraflara tebliğ tarihinden itibaren 2 haftalık yasal sürede İstinaf Yoluna başvuru hakları olduğu hatırlatılarak dosya üzerinde yapılan inceleme sonucu karar verildi.23/11/2020
+
+Katip ...
+¸e-imzalıdır
+
+Hakim ...
+¸e-imzalıdır
