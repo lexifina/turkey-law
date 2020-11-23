@@ -1,0 +1,5 @@
+4. Hukuk Dairesi 2020/1010 E. , 2020/4083 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 12/11/2013 gününde verilen dilekçe ile trafik kazası sonucu yaralanma nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 13/10/2015 günlü kararın Yargıtayca incelenmesi davalı vekili tarafından süresi içinde istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.İlam ve temyiz harcının tamamlanması hakkında muhtıra, temyiz eden davalı tarafa 21/01/2016 gününde tebliğ edilmiş, temyiz için son gün olan 05/02/2016 tarihinden sonra temyiz dilekçesi 08/02/2016‘da verilmiş, temyiz harcı da 08/02/2016’da tamamlanmıştır. HUMK’nun 432/1. maddesi uyarınca temyiz süresi onbeş gündür. Kararın tebliğ tarihi ile temyiz edildiği gün gözetildiğinde onbeş günlük yasal süresinin geçtiği anlaşılmaktadır. Bu nedenle temyiz dilekçesinin REDDİNE ve peşin alınan harcın istek halinde geri verilmesine 23/11/2020 gününde oy birliğiyle karar verildi.
