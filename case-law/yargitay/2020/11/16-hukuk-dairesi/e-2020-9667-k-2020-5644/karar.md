@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2020/9667 E. , 2020/5644 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Asıl dava taşınmazın tapu kaydında bulunan orman şerhinin kaldırılması; olmadığı takdirde tapu sicilinin yanlış tutulmasından kaynaklanan (TMK.1007 md. ) tazminat talebine; birleştirilen dava ise kesinleşen orman kadastrosuna dayalı tapu iptali istemine ilişkin olmakla birlikte Mahkemece verilen önceki tarihli hüküm, yalnızca davalı Hazine tarafından TMK’nın 1007. maddesine dayalı olarak hükmedilen tazminat yönüyle temyiz edilmiş ve sadece bu yöne ilişkin olarak Yargıtay 20. Hukuk Dairesi’nce bozulmuş olmakla; temyiz inceleme görevi Yargıtay Birinci Başkanlık Kurulu'nun 23.01.2020 tarih ve 1 sayılı kararı ile kabul edilen Hukuk Dairelerine ilişkin iş bölümü ve 07.07.2020 tarih ve 2020/173 sayılı Yargıtay Birinci Başkanlar Kurulu kararının 3. maddesinin B/b bendi uyarınca temyiz inceleme görevi Yargıtay 5. Hukuk Dairesi'ne ait bulunmaktadır. Bu nedenle dosyanın, anılan Daire Başkanlığına GÖNDERİLMESİNE, 24.11.2020 gününde oybirliği ile karar verildi.
