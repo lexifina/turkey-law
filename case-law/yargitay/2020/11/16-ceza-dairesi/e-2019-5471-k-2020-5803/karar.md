@@ -1,0 +1,18 @@
+16. Ceza Dairesi 2019/5471 E. , 2020/5803 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Antalya 9. Ağır Ceza Mahkemesinin 06.04.2018 tarih ve 2017/131 - 2018/102 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma 24.07.2016 sanıklar Bahadır ve Osman hakkında
+Hüküm : TCK'nın 314/2, 62, 53, 58/9, 63, 3713 sayılı Kanunun 51/1. maddeleri uyarınca mahkumiyet kararlarına yönelik istinaf başvurularının esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvuruların süresi, kararların niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre sanıkların Bank Asya nezdindeki rutin bankacılık faaliyetlerinin müsnet suç yönünden delil veya örgütsel faaliyet olarak kabul edilemeyeceği belirlenerek;
+A-Sanıklar ... ve Bahadır Dalkıran hakkında yapılan incelemede;
+Sanık ... yönünden suç tarihinin ilk yakalama tarihi olan "23.07.2016" yerine İlk Derece Mahkemesinin ve Bölge Adliye Mahkemesinin karar başlıklarında “24.07.2016” olarak yazılması mahallinde düzeltilmesi mümkün maddi hata olarak kabul edilmiştir.
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık ... ve sanıklar müdafilerinin temyiz dilekçelerinde ileri sürdüğü nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davalarının esastan reddiyle hükümlerin ONANMASINA,
+B- Sanık ... hakkında yapılan incelemede;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu anlaşılmakla sair temyiz itirazların esastan reddine ancak;
+Anayasanın 138/1. maddesi hükmü, TCK'nın 61/1. maddesinde düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerle aynı Kanunun 3/1. maddesi uyarınca; suçun işleniş biçimi, işlendiği yer ve zaman, meydana gelen tehlikenin ağırlığı göz önünde bulundurularak, hakkaniyete uygun ceza tayini gerektiği gözetilmeden, yetersiz gerekçeler ile teşdidin derecesinde yanılgıya düşülerek yazılı şekilde fazla ceza tayini,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan hükmün bu sebepten dolayı CMK'nın 302/2. maddesi uyarınca BOZULMASINA, sanığın tutuklulukta geçirdiği süre, bozma nedeni, atılı suç için kanun maddelerinde öngörülen ceza miktarı ve mevcut delil durumu gözetilerek tahliye talebinin reddi ile tutukluluk halinin devamına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Antalya 9. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Antalya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.11.2020 tarihinde oybirliğiyle karar verildi.
