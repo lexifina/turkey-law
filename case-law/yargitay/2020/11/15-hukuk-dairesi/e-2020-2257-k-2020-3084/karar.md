@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2020/2257 E. , 2020/3084 K.
+
+"İçtihat Metni"Davacılar 1-... Mirasçıları a-... b-... c-... 2-... 3-... 4-... ile davalı ..., birleşen 2013/89 Esas sayılı davada davacılar 1-... 2-... 3-... 4-..., temsilci ... Terekesini temsilen ... ile davalı ... arasındaki davadan dolayı ... 7. Asliye Hukuk Hakimliğince verilen 05.03.2019 (Ek karar 23.12.2019) gün ve 2016/25 E.-2019/97 K. sayılı hükmü onayan Dairemizin 25.02.2020 gün ve 2020/944 E.-2020/767 K. sayılı ilamı aleyhinde asıl ve birleşen dosya davalısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 450,00 TL para cezasının karar düzeltme isteyen asıl ve birleşen dosya davalısına yükletilmesine, 24.11.2020 gününde oybirliğiyle karar verildi.
