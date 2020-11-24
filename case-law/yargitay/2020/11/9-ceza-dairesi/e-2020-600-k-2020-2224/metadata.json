@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "9. Ceza Dairesi",
+  "chamber_as_listed": "9. Ceza Dairesi",
+  "esas_no": "2020/600",
+  "karar_no": "2020/2224",
+  "decision_date": "2020-11-24",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=634909700",
+  "source_id": "634909700",
+  "source_sha256": "7618085e86fa8201c8a3786d1007cfb8c3ce04744ab23b02a96fe37c67f78561",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:634909700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
