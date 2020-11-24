@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2020/2652 E. , 2020/2246 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Görevi Kötüye Kullanma
+Hüküm : Her bir sanık hakkında ayrı ayrı TCK'nın 257/2,62,51 maddeleri gereğince ayrı ayrı 2 ay 15 gün hapis cezası(erteli)
+
+Dosya incelenerek, gereği düşünüldü:
+Sanıklar hakkında görevi kötüye kullanma suçlarından kamu davası açıldığı, CMK'nın 234/1-b maddesi gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için S.S. ... Konut Yapı Kooperatifinin dava ve duruşmalardan haberdar edilmesi gerektiği, diğer yandan aynı Kanunun 260/1. maddesine göre de kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği, ancak dosyada S.S. ... Konut Yapı Kooperatifinin duruşmadan haberdar edildiğine ilişkin bilgi ve belgeye rastlanmadığının anlaşılması karşısında; evvela davanın ve hükmün adı geçen kooperatife bildirildiğini gösteren bilgi ve belgeler var ise dosya içine konulması, aksi halde anılan tebligat noksanlığının giderilmesi , verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesi ile yönetim kurulunun halen yargılanan sanıklardan oluşması halinde adı geçen kooperatife kayyım tayin edilip gerekçeli kararın tebliğ edilerek hükmün temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlenmesi gerektiği nazara alınarak sonrasında iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 24/11/2020 tarihinde oy birliğiyle karar verildi.
