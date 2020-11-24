@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2020/5206 E. , 2020/18659 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Genel güvenliği tehlikeye sokacak şekilde kasten silahla ateş etme, 6136 sayılı Yasaya aykırılık
+HÜKÜMLER : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, mahkemenin soruşturma sonucunda oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Ceza Genel Kurulu'nun 03.04.2018 tarih ve 2017/853 Esas, 2018/135 Karar sayılı ilamı ve 09.02.2016 tarih ve 2014/71 Esas, 2016/42 Karar sayılı ilamı da gözetildiğinde, bozmadan önce verilen ve yalnızca sanık tarafından temyiz edilen 18/04/2012 tarihli kararı ile hükmedilen hapis cezalarının adli para cezalarına çevrildiği ve aleyhe temyiz olmaması nedeniyle 1412 sayılı CMUK’nın 326/son madde ve fıkrası uyarınca sanık lehine kazanılmış hak oluşturduğu gözetilmeksizin yazılı şekilde hüküm kurulması,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükmün genel güvenliğin kasten tehlikeye sokulması suçundan hükmedilen sonuç cezanın belirlendiği 1. fıkrasının b bendinden sonra gelmek üzere "1412 sayılı CMUK.nın 326/son maddesi uyarınca sanığın cezasının 3.000 TL adli para cezası üzerinden infazı ve birbirini takip edecek şekilde aydan aya 10 eşit taksitte tahsiline", 6136 sayılı Kanuna aykırılık suçundan verilen sonuç cezanın belirlendiği 2. fıkrasının b bendinden sonra gelmek üzere "1412 sayılı CMUK.nın 326/son maddesi gereğince sanığın cezasının 6.000 TL ve 500 TL adli para cezaları üzerinden infazı ve birbirini takip edecek şekilde aydan aya 20 eşit taksitte tahsiline" ibarelerinin eklenmesi suretiyle diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 24.11.2020 gününde oybirliğiyle karar verildi.
