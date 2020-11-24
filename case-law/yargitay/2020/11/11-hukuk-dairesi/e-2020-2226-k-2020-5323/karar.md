@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2020/2226 E. , 2020/5323 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Yozgat 2. Asliye Hukuk Mahkemesi'nce verilen 14.03.2019 gün ve 2018/187 E.- 2019/116 K. sayılı kararı bozan Daire'nin 12.02.2020 gün ve 2019/3372 E.- 2020/1293 K. sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin davalı şirket temsilcileri tarafından parasını istediği an geri alabileceği ve yüksek oranda kâr verileceği vaadiyle davalılara 22.000 DM verdiğini, davalıların yasalara aykırı şekilde müvekkilinden para tahsil ettiklerini, müvekkilinin ortak olma iradesinin bulunmadığını ileri sürerek, müvekkilinin ortak olmadığının tespiti ile fazlaya ilişkin hakları saklı kalmak kaydıyla 25.195,33 TL’nin faiziyle birlikte davalılardan tahsilini talep ve dava etmiştir.
+Davalılar vekili, davacının davalı şirketlerin ortağı olduğunu, ortağın sermaye olarak koyduğu parayı istemesinin mümkün bulunmadığını savunarak, davanın reddine karar verilmesini istemiştir.
+Mahkemece, davalılar Yimpaş Holding A.Ş, Yimpaş İhtiyaç Mad. Paz. ve Tic. A.Ş. ve ... yönünden davanın kısmen kabulüyle davacıyla aralarında geçerli bir ortaklık ilişkisi bulunmadığı ve kurulan yatırım ilişkisinin hükümsüzlüğünün tespitine, 22.000 DM karşılığı 24.929,87 TL'nin davalılar Yimpaş Holding A.Ş, Yimpaş Yozgat İhtiyaç Mad. Paz. ve Tic. A.Ş. ve ...'dan dava tarihinden itibaren işleyecek avans faiziyle birlikte müştereken ve müteselsilen tahsiline, fazlaya ilişkin talebin reddine, davalı ... Gıda San. ve Tic. A.Ş. yönünden ise açılan davanın husumetten reddine dair verilen kararın davalılar vekilince temyizi üzerine karar Dairemizce davalılar vekilinin temyiz istemlerinin incelenmesine şimdilik gerek görülmeyerek re’sen bozulmuştur.
+Davacı vekili bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, alınması gereken 113,30 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca, takdiren 477,45 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 24.11.2020 tarihinde oyçokluğuyla karar verildi.
+
+KARŞI OY
+
+Dairemizin 12.02.2019 tarih ve 2019/3372 Esas, 2020/1293 karar sayılı ilamına ekli karşıoy yazısında belirtilen ve halen geçerli ve haklı bulduğum nedenlere atıfla, davacı yan vekilinin karar düzeltme isteminin kabulüyle Dairemizin bozma kararının kaldırılması gerektiğini düşündüğümden, Dairemiz çoğunluğunun karar düzeltme isteminin reddine ilişkin kararına katılamıyorum.
