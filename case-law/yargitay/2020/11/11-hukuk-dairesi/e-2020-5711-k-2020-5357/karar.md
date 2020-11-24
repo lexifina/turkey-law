@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2020/5711 E. , 2020/5357 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Yozgat 2.Asliye Hukuk Mahkemesi'nce verilen 11.04.2019 gün ve 2018/218-2019/164 sayılı kararı bozan Daire'nin 19.02.2020 gün ve 2019/4124-2020/1761 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, Yimpaş Grubu yöneticileri tarafından yatırılan paranın istendiği an geri ödeneceği ve yüksek oranlarda faiz verileceği vaadinde bulunulması üzerine müvekkilinden 20.000 DM para tahsil edildiğini ve tahsil edilen bu para karşılığında müvekkiline “.... Hisse Senedi Devir ve Kabul Sözleşmesi” ibareli bir belge verildiğini, müvekkilinin ödediği parayı geri almak istediğinde ise ödeneceği sözü verilmesine rağmen paranın ödenmediğini, davalıların yasalara aykırı şekilde müvekkilinden para tahsil ettiklerini ve bu faaliyetlerini geçerli bir hisse senedi satımı yapılmış gibi göstermeye çalıştıklarını, müvekkilinin şirket ortağı yapılmasının hukuken mümkün olmadığını, müvekkiline hisse senedi teslim edilmediğini, şirket defterlerinin usulüne uygun tutulmadığını ve gerçeği yansıtmadığını, davalı ...’ın diğer davalı şirketler ile birlikte müvekkilinin uğradığı zarardan sorumlu olduğunu, müvekkilinin yatırdığı para karşılığı kendisine verilen vaatlerin yerine getirilmemesi nedeniyle davalıların sebepsiz olarak zenginleştiklerini ileri sürerek, müvekkilinin davalı şirketlerle kurulmuş geçerli bir ortaklık ilişkisinin bulunmadığının tespiti ile kurulan yatırım ilişkisinin hükümsüzlüğüne ve müvekkilinden tahsil edilen 20.000 DM karşılığı 18.629,43 TL’nin fazlaya ilişkin hakları saklı kalmak kaydıyla ve faiziyle birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini istemiştir.
+Mahkemece davanın kısmen kabulüne dair verilen kararın davalılar ... ve Yimpaş Gıda AŞ. vekilince temyizi üzerine karar Dairemizce bozulmuştur.
+Bu kez davacı vekili karar düzeltme talebinde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, alınması gereken 113,30 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca, takdiren 477,45 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 24.11.2020tarihinde oyçokluğuyla karar verildi.
+
+KARŞI OY
+
+Dairemizin 2019/4124 Esas 2020/1761 Karar sayılı ilamına ekli karşı oy gerekçelerinde belirtilen nedenlerle davacının karar düzeltme isteminin kabulü gerekliğinden aksi yöndeki çoğunluk görüşüne katılmıyorum.
