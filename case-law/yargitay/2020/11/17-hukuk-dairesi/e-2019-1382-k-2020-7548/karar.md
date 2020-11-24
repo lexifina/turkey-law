@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2019/1382 E. , 2020/7548 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 9. Hukuk Dairesi
+
+Taraflar arasındaki sigorta tahkim yargılaması sonunda; kararda yazılı nedenlerden dolayı istinaf başvurusunun esastan reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili; davalı nezdinde trafik sigortalı olan aracın 09.05.2016 tarihinde tek taraflı trafik kazası yapması neticesinde davacının desteği olan araç sürücüsünün vefat etmesi nedeniyle destekten yoksun kaldığını ileri sürerek fazlaya ilişkin hakları saklı kalmak üzere 5.000,00 TL destekten yoksun kalma tazminatının kaza tarihinden itibaren avans faizi ile davalıdan tahsilini talep etmiştir.
+Davalı ...; Trafik sigortası genel şartları uyarınca desteğin kusurundan doğan zararının teminat dışı olduğunu, olayda avans faizi talep edilemeyeceğini, bu nedenle talebin reddini istemiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince başvurunun kabulüne, taleple bağlı olarak 5.000,00 TL. destekten yoksunluk tazminatının 25/08/2017 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile başvurana verilmesine karar verilmiştir. Karara karşı davalı vekili tarafından yapılan itiraz üzerine Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları kapsamında talebin teminat dışı olduğu gerekçesiyle itirazın
+kabulü ile hakem kararının kaldırılmasına, başvuru sahibinin başvurusunun reddine karar verilmiş, hüküm, davacı vekili tarafından istinaf edilmiştir.
+İstanbul Bölge Adliye Mahkemesince, istinaf başvurusunun esastan reddine karar verilmiş, Bölge Adliye Mahkemesi kararı, davacı vekili tarafından temyiz edilmiştir.
+1-Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu’nun 19.06.2020 tarih, 2019/4-2019/1 sayılı kararı ile 5684 Sayılı Sigortacılık Kanunu’nun 30. maddesi ile kurulan sigorta tahkim komisyonu itiraz hakem heyetinin Bölge Adliye Mahkemelerinin faaliyete başladığı 20.07.2016 tarihinden sonra itiraz üzerine verilen kararlarının temyiz kanun yoluna tabi olduğu kararlaştırıldığından, İstanbul Bölge Adliye Mahkemesi 9. Hukuk Dairesi'nin 24/10/2018 tarihli 2018/3361-2018/1407 sayılı kararının kaldırılarak davacı vekilinin Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına yönelik temyiz isteminin incelenmesi gerekmiştir.
+2-Dosya içerisindeki bilgi ve belgelere, kararının gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddine karar verilmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, İstanbul Bölge Adliye Mahkemesi 9. Hukuk Dairesi'nin 24/10/2018 tarihli 2018/3361-2018/1407 ilamının KALDIRILMASINA, (2) nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun İtiraz Hakem Heyetinin 19.12.2016 tarihli ve 2016/İ.3233 - 2016/İHK-3297 sayılı kararının ONANMASINA, dosyanın İstanbul Anadolu 8. Asliye Ticaret Mahkemesi gönderilmesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, aşağıda dökümü yazılı 18,50 TL kalan onama harcının temyiz eden davacıdan alınmasına, 24/11/2020 gününde oybirliğiyle karar verildi.
