@@ -1,0 +1,8 @@
+17. Hukuk Dairesi 2019/367 E. , 2020/7518 K.
+
+"İçtihat Metni"Davacı ...,... Tarım Hayv. Yem Veter. Hiz. Gıda İnş. San. ve Tic. Ltd. Şti ile davalılar ... ve ... arasındaki dava hakkında İzmir 10. Asliye Hukuk Mahkemesinden verilen 20.06.2014 gün ve 2012/258-2014/305 sayılı hüküm, Dairemizin 28.12.2017 gün ve 2014/18802-2017/2121 sayılı kararı ile onanmış, süresi içinde davalı ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+6100 sayılı HMK m. 310 “(1)Feragat ve kabul, hüküm kesinleşinceye kadar her zaman yapılabilir. (2)(Ek:22/7/2020-7251/29 md.) Feragat veya kabul, hükmün verilmesinden sonra yapılmışsa, taraflarca kanun yoluna başvurulmuş olsa dahi, dosya kanun yolu incelemesine gönderilmez ve ilk derece mahkemesi veya bölge adliye mahkemesince feragat veya kabul doğrultusunda ek karar verilir. (3)(Ek:22/7/2020-7251/29 md.) Feragat veya kabul, dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı feragat veya kabul hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir.” düzenlemesini içermektedir.
+Karardan sonra davacı vekili, 21.09.2017 tarihli dilekçe ile davalı ... hakkındaki davadan, vekaletnamesinde mevcut özel yetkisine istinaden feragat etmiştir. Davalı ... ile ... arasında mecburi dava arkadaşlığı olduğu, bu hali ile tek davalıdan feragatın sonuç doğurmayacağıda dikkate alınarak, bu hususun davacı vekiline açıklatırılması, her iki davalı hakkında feragatin söz konusu olması halinde davadan feragat hususunda ek karar verilmesi için dosyanın ilk derece mahkemesine GERİ ÇEVRİLMESİNE, 24.11.2020 tarihinde oybirliğiyle karar verildi.
