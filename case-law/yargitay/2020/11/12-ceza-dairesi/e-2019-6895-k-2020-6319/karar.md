@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2019/6895 E. , 2020/6319 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : Sanık ... hakkında; CMK'nın 223/2. maddesi gereğince beraat
+Sanık ... hakkında; CMK'nın 223/2. maddesi gereğince beraat
+
+Taksirle yaralama suçundan sanıklar ... ve ...'nun beraatlerine ilişkin hüküm katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre:
+Dosya içeriğine göre; olay günü saat 06.20 sıralarında sanık ...'nun sevk ve idaresindeki minibüs ile meskun mahal içi, aydınlatmanın mevcut yolda seyir halindeyken, kaza mahali olan kontrollü dört yönlü kavşaktan geçiş yapmak istediği esnada minibüsün sol kısmıyla, aynı kavşağa giren sanık ... 'ın sevk ve idaresindeki ticari taksinin sağ yan kısmına çarpması şeklinde meydana gelen ve sanık ...'ın aracında bulunan, katılan ...'nin basit tıbbi müdahale ile iyileşemez ve kemik kırığı oluşacak şekilde, katılan ...'nin basit tıbbi müdahale ile iyileşemeyecek ve hayati tehlike geçirecek şekilde, katılan ...'nin ise basit tıbbi müdahale ile iyileşebilecek şekilde yaralandıkları olayda; her iki sanıkta yeşil ışıkta geçtiklerini beyan etmeleri, olay anını gösteren kamera görüntüsünün ve olayı gören herhangi bir tanığın bulunmaması karşısında, maddi gerçeğin ortaya çıkarılması amacıyla olay gün ve saati itibarıyla, sinyalizyon sisteminin çalışma şekli ile ışıkların yanma süresi araştırılıp, tespit edildiği takdirde kaza anına göre, tespit edilmediği takdirde kontrolsüz kavşak kabul edilerek kusur durumunun tayini için Adli Tıp Kurumu Trafik İhtisas Dairesinden ya da Karayolları Trafik Heyeti veya Üniversitelerin konu ile ilgili bölümlerinde uzman öğretim görevlilerinden oluşturulacak bilirkişi kurulundan rapor alınarak, olayın meydana geliş şekli ve ışık ihlali yapan kuşkuya yer bırakmayacak biçimde belirlendikten, tarafların kusur durumu ve derecesi saptandıktan sonra sanıkların hukuki durumunun takdir ve tayini gerekirken, eksik araştırma ile yazılı şekilde beraat kararı verilmesi,
+Kabule göre de;
+Hükmün esasını teşkil eden kısa kararda ve gerekçeli kararın hüküm fıkrasında, sanıklar hakkında beraat hükmü kurulurken, uygulanan Kanun bendinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, katılanlar vekillerinin, temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca, hükmün isteme uygun olarak BOZULMASINA, 24.11.2020 tarihinde oybirliğiyle karar verildi.
