@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2020/737 E. , 2020/3081 K.
+
+"İçtihat Metni"Davacı-karşı davalılar 1-... 2-... ile davalı-karşı davacı ... İnş. Taah. Proje Müh. Mak. Eml. Tur. Tic. Mob. San. İth. İhr. Ltd. Şti. arasındaki davadan dolayı ... 6. Asliye Hukuk Mahkemesince verilen 30.03.2018 gün ve 2014/157 E.-2018/74 K. sayılı hükmü bozan Dairemizin 06.11.2019 gün ve 2018/5421 E.-2019/4393 K. sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezasının karar düzeltme isteyen davacı-karşı davalılara, 450,00 TL para cezasının karar düzeltme isteyen davalı-karış davacıya yükletilmesine, fazla alınan karar düzeltme harçlarının istek halinde karar düzeltme isteyen taraflara geri verilmesine, 24.11.2020 gününde oybirliğiyle karar verildi.
