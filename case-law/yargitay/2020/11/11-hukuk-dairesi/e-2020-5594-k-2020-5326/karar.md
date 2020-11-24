@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2020/5594 E. , 2020/5326 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Konya 1. Asliye Ticaret Mahkemesi'nce verilen 09.05.2017 gün ve 2014/1013 - 2017/353 sayılı kararı onayan Daire'nin 21.11.2019 gün ve 2019/4567 - 2019/7398 sayılı kararı aleyhinde davalı şirket vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Dosyanın tetkikinde, Mahkemece verilen kararın temyiz edilmesi üzerine Dairemizin 21.11.2019 tarih 2019/4567 E., 2019/7396 K. sayılı kararıyla onandığı, anılan onama kararına karşı davalı şirket vekilinin Konya Adliyesi Ön Büroları aracığıyla 12.02.2020 tarihinde ıslak imzalı karar düzeltme istemli dilekçesini ibraz ettiği, ancak Dairemize gönderilen mezkur dilekçenin beşinci sayfasından sonra Dairemizin 21.11.2019 tarih 2019/4568 E., 2019/7399 K. sayılı kararına karşı sunulmuş olan karar düzeltme dilekçesinin ilk sayfasından itibaren yer aldığı, eldeki dosyada da karar düzeltme istendiğinin sunulmuş olan ilk beş sayfasından anlaşılan karar düzeltme dilekçesinin devamının Dairemize gönderilmemiş olduğu anlaşılmakla, anılan eksiklik giderildikten sonra dosyanın karar düzeltme incelemesi yapılmak üzere yeniden Dairemize gönderilmek üzere mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle dosyanın mahalline GERİ ÇEVRİLMESİNE, 24.11.2020 tarihinde oybirliğiyle karar verildi.
