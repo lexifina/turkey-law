@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/12039 E. , 2020/6322 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma, suç üstlenme
+Hüküm : 1-Trafik güvenliğini tehlikeye sokma suçundan sanık ... hakkında; CMK'nın 223/2-e maddesi gereğince Beraat
+2-Suç üstlenme suçundan sanık ... hakkında; CMK'nın 223/2-e maddesi gereğince Beraat
+
+Trafik güvenliğini tehlikeye sokma suçundan sanık ...'ın, suç üstlenme suçundan sanık ...'ın beraatlerine ilişkin hükümler, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre; olay günü saat 01.10 sıralarında meydana gelen çift taraflı trafik kazası ile ilgili olarak, sanık ...'ın aşamalardaki tutarlı savunmalarında, kaza sırasında aracın kendi sevk ve idaresinde olduğu, sanık ...'ın da ifadesinde; aracın sağ ön koltuğunda oturduğu ve aracı kullanan kişinin eşi olan ... olduğunu beyan ettiği, kazaya karışan ...'ın 18.04.2015 tarihli saat 03.20'de verdiği ifade de; aracı ...'ın kullandığı, eşi ...'ın olay yerine sonradan geldiğini beyan etmesine rağmen, savcılığa sunduğu 27.04.2015 tarihli dilekçede ve kovuşturma aşamasında verdiği ifadelerde; kazanın şokuyla aracın şoförünü ... olarak gördüğünü ancak kazanın şoku geçtikten sonra aracı eşinin kullandığın fark ettiğini beyan etmesi karşısında, sanık ...'ın üzerine atılı suç üstlenme, sanık ...'ın üzerine atılı trafik güvenliğini tehlikeye sokma suçunu işlediklerine dair, dosyada kazaya karışan ...'ın 18.04.2015 tarihli soruşturma aşamasında verdiği beyanı dışında mahkumiyetine yeterli delil mevcut olmadığından, mahkemece sanıklar hakkında verilen beraat kararında bir isabetsizlik görülmediğinden, tebliğnamedeki görüşe iştirak edilmemiştir.
+Yapılan yargılama sonunda, yüklenen suçların sanıklar tarafından işlendiğinin sabit olmadığı, gerekçesi gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, mahalli Cumhuriyet savcısının temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme aykırı olarak ONANMASINA, 24.11.2020 tarihinde oybirliğiyle karar verildi.
