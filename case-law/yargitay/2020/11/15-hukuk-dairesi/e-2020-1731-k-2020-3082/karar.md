@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2020/1731 E. , 2020/3082 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-... Unlu Mamulleri İnş. Tur. San. ve Tic. Ltd. Şti. 2-... arasındaki davadan dolayı ... Tüketici Mahkemesince verilen 12.04.2018 gün ve 2017/429 E.-2018/603 K. sayılı hükmü onayan Dairemizin 09.03.2020 gün ve 2020/561 E.-2020/932 K. sayılı ilamı aleyhinde davalı ... Unlu Mamülleri İnş. Tur. San. ve Tic. Ltd. Şti. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 450,00 TL para cezasının karar düzeltme isteyen davalı Oğuzlar Unlu Mamulleri İnş. Tur. San. ve Tic. Ltd. Şti.'ye yükletilmesine, 24.11.2020 gününde oybirliğiyle karar verildi.
