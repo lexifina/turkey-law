@@ -1,0 +1,13 @@
+(Kapatılan)23. Hukuk Dairesi 2018/472 E. , 2020/3796 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki rücuen alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davalı ... yönünden davanın reddine, diğer davalılar yönünden davanın kısmen kabulüne yönelik verilen hükmün süresi içinde davacı vekili ile davalı ... Sağ. Hiz. Med. Ürün. İnş. Tem. Yem. Üret. Taş. Güv. Hiz. San. ve Tic. Ltd. Şti. vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili; müvekkili ile davalı şirketler arasında hizmet alım sözleşmesi bulunduğunu, sözleşme kapsamında davalı tarafından çalıştırılan dava dışı işçinin müvekkili aleyhine açtığı işçilik alacakları ile ilgili davanın işçi lehine sonuçlandığını ve bu kapsamda müvekkili tarafından dava dışı işçiye icra takibi sonucunda ödeme yapıldığını, yapılan bu ödemeden sözleşme hükümlerine göre davalıların sorumlu olduğunu, müvekkili tarafından ödenen bedelin davalılardan tahsiline karar verilmesini talep etmiştir.
+Bir kısım davalılar vekilleri, işçinin ücretlerinden davacının sorumlu olduğunu savunarak, davanın reddini talep etmiştir.
+Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre; davacının davalılar ile yapılan sözleşme kapsamında SGK kayıtlarına göre davalılar bünyesinde çalışan işçiye yapılan ödemeyi aralarında imzalanan sözleşme hükümlerine göre davalılardan talep edebileceği gerekçesiyle davalıların sorumluluklarını belirleyen bilirkişi raporu doğrultusunda davanın kısmen kabulüne karar verilmiştir.
+Kararı davalı ... Sağ. Hiz. Med. Ürün. İnş. Tem. Yem. Üret. Taş. Güv. Hiz. San ve Tic. Ltd. Şti. vekili ile davacı vekili temyiz etmiştir.
+5219 Sayılı Kanun ile yapılan değişiklik sonucu karar tarihinde yürürlükte bulunan HUMK'nın 427. maddesinde öngörülen kesinlik sınırı, 5236 Sayılı Kanun'un 19. maddesiyle HUMK'a eklenen Ek-Madde 4'te öngörülen yeniden değerleme oranı da dikkate alındığında, 2015 yılı için 2.080,00 TL'dir. Davacı vekilince temyize konu yapılan reddedilen kısım ve davalı ... Hiz.Med.Ürün İnş. Tem. Yem Üret. Taş. Güv. Hiz. San. ve Tic Ltd. Şti vekilince temyize konu yapılan kısım yukarıda anılan madde hükmüne göre temyiz sınırının altında kaldığından davacı vekili ile davalı ... Hiz.Med.Ürün İnş. Tem. Yem Üret.Taş.Güv.Hiz.San ve Tic Ltd.Şti vekilinin temyiz isteminin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekili ile davalı ... Hiz. Med. Ürün İnş. Tem. Yem Üret. Taş. Güv. Hiz. San ve Tic. Ltd. Şti. vekilinin temyiz istemlerinin REDDİNE, peşin alınan temyiz harcın talep halinde temyiz edenlere iadesine, karar düzeltme yolu kapalı olmak üzere 25.11.2020 tarihinde oy birliğiyle karar verildi.
