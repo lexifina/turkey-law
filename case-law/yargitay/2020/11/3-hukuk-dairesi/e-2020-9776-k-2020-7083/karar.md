@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2020/9776 E. , 2020/7083 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA 1. SULH HUKUK MAHKEMESİ
+
+Taraflar arasında ilk derece mahkemesinde görülen kira sözleşmesinden kaynaklanan alacak davasının kısmen kabulüne dair verilen karar hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelemesi sonucunda; davalı tarafın istinaf başvurusunun kabulüne ve ilk derece mahkemesi kararının kaldırılmasına yönelik olarak verilen kararın, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, temyiz olunan bölge adliye mahkemesi kararında yazılı gerekçelere ve özellikle bozmanın kapsamı dışında kalarak kesinleşmiş olan yönlere ilişkin temyiz itirazlarının incelenmesinin artık mümkün olmamasına göre ve yine 19/09/2018 tarihli bölge adliye mahkemesi kararında davalı lehine hükmedilen 990,00 TL vekalet ücretinin hükmün kesinleşen kısmında yer aldığı anlaşıldığına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan bölge adliye mahkemesi kararının 6100 sayılı HMK’nın 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA, 15.713,00 TL bakiye temyiz harcının temyiz edene yükletilmesine, dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesine gönderilmesine, kesin olmak üzere 25/11/2020 tarihinde oy birliği ile karar verildi.
