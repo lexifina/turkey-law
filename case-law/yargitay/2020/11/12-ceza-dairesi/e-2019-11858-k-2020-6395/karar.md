@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/11858 E. , 2020/6395 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama, Sağlık için tehlikeli madde temini
+Hüküm : 1-Taksirle yaralama suçundan sanıklar hakkında CMK'nın 223/2-a maddesi gereğince beraat
+2-Sağlık için tehlikeli madde temini suçundan sanık ...hakkında TCK’nın 194/1, 62, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanıkların beraatine, sağlık için tehlikeli madde temini suçundan ise sanık ...’ın mahkumiyetine ilişkin hükümler, katılanlar vekili ve sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılanlar vekili ve sanık tarafından temyiz incelemesine konu edilen eylemlere ilişkin mahkeme kararındaki nitelendirmeye, 28.06.2014 tarihli ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 31. maddesi ile değişik Yargıtay Kanununun 14. maddesindeki; “Ceza Dairelerinde: a) Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır. b) Çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir.” hükmüne göre, tebliğname tarihi dikkate alındığında; altı aydan bir yıla kadar hapis cezası yaptırımı öngören TCK'nın 194. maddesindeki sağlık için tehlikeli madde temini suçunun cezasının, TCK'nın 89/1-2-3. madde ve fıkrasındaki üç aydan 1 yıla kadar hapis veya adli para cezası yaptırımı öngören taksirle yaralama suçunun cezasından daha ağır olmasına ve tebliğname tarihi itibariyle esas alınması gereken ve Yargıtay Kanununun 14. maddesi uyarınca hazırlanan 30.01.2019 gün ve 2019/1 sayılı Yargıtay Büyük Genel Kurul kararı gereğince temyize konu hükümlerin incelenmesi Yargıtay 10. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye GÖNDERİLMESİNE; 25.11.2020 tarihinde oybirliğiyle karar verildi.
