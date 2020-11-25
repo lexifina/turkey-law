@@ -1,0 +1,16 @@
+16. Ceza Dairesi 2019/6987 E. , 2020/5859 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm :TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 53, 58/7-9, 62 ve 63 maddeleri gereğince mahkumiyetine dair istinaf başvurusunun esastan reddi
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Yargıtay Ceza Genel Kurulunun 26.09.2017 tarih, 2017/16-956 Esas ve 2017/370 sayılı kararı ile onanarak kesinleşen, Dairemizin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 esas, 2017/3 sayılı kararında; "Bylock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bir suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının her türlü şüpheden uzak kesin kanaate ulaştıracak teknik verilerle tespiti halinde kişinin örgütle bağlantısını gösteren delil olacağı"nın kabul edildiği gözetilmekle, Bylock kullanıcısı olduğunu kabul etmeyen sanığın ilgili birimlerden ayrıntılı Bylock tespit ve değerlendirme raporunun bulunup bulunmadığı araştırılarak varsa getirtilerek duruşmada CMK 217. maddesi uyarınca sanık ve müdafiine okunup diyecekleri sorulduktan sonra bir karar verilmesi,
+
+2-Sanık ... hakkında temyiz aşamasında dosya içerisine geldiği anlaşılan ...'e ait beyanların CMK 217. maddesi uyarınca duruşmada sanık ve müdafiine okunarak ve gerektiğinde ilgili şahsın tanık sıfatıyla dinlenerek diyeceklerinin sorulması,
+3-Sanık hakkında temyiz aşamasında dosyaya gelen 19/08/2020 tarihli dijital materyal imaj export kontrol tutanağına göre sanığın, Gediz FETÖ/PDY imamı Yemen Deli ile birlikte olduğuna dair video kaydı ekran görüntüsünün sanık ve müdafine okunarak diyeceklerinin sorulması,
+4-Dosya içerisinde bulunan 17.01.2017 tarihli araştırma tutanağına göre sanığın yöneticisi olduğu Dayınlar Mahallesi 181. sokak No:8 apartmanının üçüncü katında bulunan bir daireyi kiralayarak örgüte bağlı kız öğrencilere tahsis ettiği iddiasıyla ilgili olarak söz konusu evin sahibi Halil Tülüoğlu'nun mahkemece tanık sıfatıyla beyanlarının alınarak diyeceklerinin sorulması,
+5-Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı iptal kararının TCK 53 maddesinin uygulanması yönünden gözetilmemesi,
+Kanuna aykırı olup sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Kütahya 3. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Bursa Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE 25.11.2020 tarihinde oybirliğiyle karar verildi.
