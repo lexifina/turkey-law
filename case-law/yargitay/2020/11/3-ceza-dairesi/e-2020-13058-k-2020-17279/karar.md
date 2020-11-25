@@ -1,0 +1,17 @@
+(Kapatılan)3. Ceza Dairesi 2020/13058 E. , 2020/17279 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık ... hakkında “Katen yaralama” suçundan kurulan mahkumiyet hükmüne yönelik temyiz sebeplerinin incelenmesinde;
+Sanık hakkında kasti suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak uygulanmasına karar verilen hak yoksunlukları yönünden, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık müdafiinin ve katılan vekilinin temyiz sebeplerinin reddiyle hükmün isteme uygun olarak ONANMASINA,
+2) Sanık ... hakkında “Katen yaralama” suçundan kurulan mahkumiyet hükmüne yönelik temyiz sebeplerinin incelenmesinde;
+a) Katılan ...’ın yaralanmasına ilişkin olarak Hatay Adli Tıp Şube Müdürlüğünce düzenlenen 09/09/2011 tarih ve 2797 ve 12/09/2013 sayılı tarih ve 2713 sayılı adli raporlarda “boyunda 4 cmlik, göğüste sağ lateralde, karın sol üst kadranda, sol suprapubik bölgede, sağ dirsek ve sağ uylukta kesiler tespit edilerek ameliyata alındığı, ameliyatta peritonal ve preperitonal bölgede multipl hemorajiler görülerk debride edilip kanayan damarların bulunup ligatüre edildiği, bilateral perisplenik ve perihepatik dren konduğu, boyundaki kesi için GKDC'nın çağrıldığı boyunda kesiden kanayan juguler ven dallarının ligatüre edildiği, gene
+sağ dirsek ve sağ uyluktaki kesiler genişletilip kanayan damarların bulunup ligatüre edildiği, göğüsteki kesinin sütüre edildiği,” şeklinde bildirilen yaralanmaların katılanın yaşamını tehlikeye sokan bir duruma neden olduğunun bildirildiği ancak tespit edilen yaralanmaların hangisinin yaşamsal tehlikeye neden olduğu belirtilmediği anlaşılmakla, katılana ait tüm tedavi evrakları, hasta müşahede kağıtları, geçici ve kesin raporlar, varsa film ve grafilerin celp edilip kül halinde Adli Tıp Kurumu ilgili İhtisas Dairesine gönderilerek tespit edilen bulguların hangisinin ya da hangilerinin ayrı ayrı hayati tehlikeye neden olduğu hususunda ayrıntılı rapor aldırıldıktan sonra, sanığın hukuki durumunun değerlendirilmesi yerine eksik kovuşturma ile yazılı şekilde kasten yaralama suçundan hüküm kurulması,
+Kabul ve uygulamaya göre;
+b) Kasti suçtan verilen hapis cezasına mahkumiyetin kanuni sonucu olarak, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının, sanık müdafiinin ve katılan vekilinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 25/11/2020 tarihinde oy birliğiyle karar verildi.
