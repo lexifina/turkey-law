@@ -1,0 +1,6 @@
+11. Hukuk Dairesi 2020/3410 E. , 2020/5402 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Ortaca 1. Asliye Hukuk Mahkemesince bozmaya uyularak verilen 19.10.2018 tarih ve 2016/193 E. - 2018/489 K. sayılı kararın Yargıtayca incelenmesinin davacılar vekili tarafından istenildiği ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve özellikle dava tarihi itibariyle gayrinakdi çek kredi sözleşmesi kapsamında kalan çek yaprakları ile ilgili davalı bankanın 5941 sayılı Çek Kanunu'nun 3. maddesinin 3. fıkrasına göre asgari ödeme sorumluluğu riskinin devam etmesine ve 30/06/2018 tarihi itibariyle banka sorumluluğunun sona ermesinin yeni bir davada ileri sürülebilecek olmasına göre, davacılar vekilinin yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 10,00 TL temyiz ilam harcının temyiz eden davacılardan alınmasına, 25/11/2020 tarihinde oybirliğiyle karar verildi.
