@@ -1,0 +1,14 @@
+9. Ceza Dairesi 2020/3034 E. , 2020/2291 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Tefecilik yapma
+Hüküm : Mahkumiyet (...) Diğerleri için Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Sanıklar hakkında tefecilik suçundan kamu davası açıldığı, Hazinenin bu suçun mağduru olduğu, bu sıfatının gereği olarak CMK'nın 234/1-b maddesi gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için duruşmadan haberdar edilmesi gerektiği halde, iddianamenin ve duruşma gününün Hazineye tebliğ edilmemesi suretiyle CMK'nın 233 ve 234. maddelerine aykırı davranılarak davaya katılma hakkının kısıtlandığı, Hazineye yalnızca gerekçeli kararın tebliğ edildiği, karar tebliğ üzerine hazinenin dosyaya temyiz dilekçesi sunduğu anlaşılmakla, CMK'nın 237/2 ve 260/1. maddeleri gereğince Hazinenin davaya katılmasına karar verildikten sonra gereği düşünüldü:
+A) Sanık ... hakkında tefecilik suçundan kurulan mahkumiyet hükmüne yönelik olarak sanığın temyiz itirazlarının incelenmesinde:
+Sanık ...’nın UYAP aracılığı ile MERNİS üzerinden temin edilen nüfus kaydında, hükümden sonra 26/02/2018 tarihinde öldüğü belirtildiğinden, bu durumun kesin olarak tespiti halinde 5237 sayılı TCK'nin 64. maddesi uyarınca kamu davasının düşürülmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA,
+B) Sanıklar ... ve ... hakkında tefecilik suçundan kurulan beraat hükümlerine yönelik olarak katılan Hazine vekilinin temyiz itirazlarının incelenmesinde:
+Sanıklar hakkında tefecilik suçunu işlediği gerekçesiyle beraat hükümleri kurulmuş ise de; dosyadaki mevcut delillerin hüküm kurmaya yeterli olmadığı nazara alınarak, maddi gerçeğin kuşkuya yer vermeyecek şekilde ortaya çıkarılması bakımından sanıkların tefecilik yapıp yapmadığı hususunda kolluk araştırması yaptırılmasından, ilgili icra dairelerinden sanıkların alacaklı olduğu açık veya kapalı icra dosyalarının araştırılması ve borçlu gözüken kişilerin faiz karşılığı sanıklardan ödünç para alıp almadıkları konusunda tanıklıklarına başvurulmasından ve sanıkların vergi mükellefi olduğunun tespiti halinde gerektiğinde hakkında Vergi Tekniği Raporu düzenlettirilmesinden sonra hasıl olacak sonuca göre hukuki durumunun tayin ve takdir edilmesi gerektiği gözetilmeden eksik inceleme ve yetersiz gerekçeyle yazılı şekilde hükümler kurulması,
+Yasaya aykırı, katılan Hazine vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 25/11/2020 tarihinde oy birliği ile karar verildi.
