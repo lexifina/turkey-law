@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2019/1671 E. , 2020/7624 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+(Eski Ünvanı Teb Sigorta A.Ş.)
+
+Taraflar arasındaki rücuen tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı ... Uzay Sis. Kons. San. ve Tic. A.Ş. vekili tarafından temyiz edilmesi üzerine miktar itibariyle duruşma sınırı dışında olduğundan dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili; sigortalı kiracının faaliyette bulunduğu fabrikanın, davalılar tarafından üretilen ve monte edilen uzay kafes niteliğindeki çatısının 19.12.2008 günü çökmesi sonucu, çöken çatı altında kalan makine ve techizat ile bir kısım mamul malzemenin hasara uğradığını, meydana gelen çökmenin çatıdaki imalat hatasından kaynaklandığını, makine kırılması sigorta poliçesi kapsamında tespit edilen hasar bedelinin 04/06/2009 tarihinde sigortalıya ödendiğini ileri sürerek 23.775,38 TL hasar bedelinin ödeme tarihinden itibaren işleyecek T.C. Merkez Bankası tarafından kısa vadeli kredilere uygulanan en yüksek avans faizi ile birlikte müştereken ve müteselsilen davalılardan tahsiline karar verilmesini talep etmiştir
+Davalı ... Uzay Sis. Kons. San. ve Tic. A.Ş. vekili; husumetin kendilerine yöneltilemeyeceğini ve hasar olayıyla herhangi bir ilgileri olmadığından haksız ve mesnetsiz açılan davanın reddine karar verilmesini talep etmiştir.
+Davalı ... Mühen. Paz. Ltd. Şti. vekili; davalı şirkete atfedilebilecek bir kusur bulunmadığını belirterek davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, davanın kabulü ile 23.775,00 TL bedelin 04/06/2009 tarihinden itibaren en yüksek avans faizi ile birlikte davalılardan müteselsilen tahsili ile davacıya verilmesine karar verilmiş; hükmün, davalı ... Uzay Sis. Kon. San. ve Tic. A.Ş. vekili ve davalı ... Mühen. Paz. Ltd. Şti. vekili tarafından temyiz edilmesi üzerine Dairemizin 30/01/2017 gün ve 2014/10394 Esas 2017/701 karar sayılı ilamı ile "hasarın değerlendirilmesi için konusunda uzman bilirkişilerden dosyadaki eksper raporu ve tüm deliller birlikte değerlendirilmek suretiyle gerçek zarar miktarının tespiti için ayrıntılı, denetime elverişli ve gerekçeli rapor alınıp sonucuna göre karar verilmesi gerektiği" gerekçesiyle karar bozulmuş ve mahkemece bozma ilamına uyulmuştur.
+Bozma sonrası yapılan yargılama sonrasında mahkemece 23.775,00 TL bedelin 04/06/2009 tarihinden itibaren en yüksek avans faiziyle birlikte davalılardan müteselsilen tahsili ile davacıya verilmesine karar verilmiş; hüküm, davalı ... Uzay Sis. Kons. San. ve Tic. A.Ş. vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve kararda yazılan diğer gerekçelere göre davalı ... Uzay Sis. Kons. San. ve Tic. A.Ş. vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun hükmün ONANMASINA ve aşağıda dökümü yazılı 1.218,06 TL kalan onama harcının temyiz eden davalı ... Uzay Sis. Kons. San. ve Tic. A.Ş.'den alınmasına 25/11/2020 gününde oybirliğiyle karar verildi.
