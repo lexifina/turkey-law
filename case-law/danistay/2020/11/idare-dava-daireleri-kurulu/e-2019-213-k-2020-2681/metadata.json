@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "İdare Dava Daireleri Kurulu",
+  "chamber_as_listed": "İdare Dava Daireleri Kurulu",
+  "esas_no": "2019/213",
+  "karar_no": "2020/2681",
+  "decision_date": "2020-11-25",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=669627000",
+  "source_id": "669627000",
+  "source_sha256": "c2265dd3a01a3b81d1478ccd9f43bbf73c3ef326a05e0cfb1a2467ff76d4b35b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:669627000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
