@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2020/1006 E. , 2020/6480 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : CMK’nın 231/11. maddesi gereğince hükmün açıklanması ile; 2863 sayılı Kanunun 74/2, TCK’nın 62/1, 53/1. maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+2863 sayılı Kanuna aykırılık suçundan sanık hakkında yapılan yargılama sonucunda, 2863 sayılı Kanunun 74/2, TCK’nın 62/1. maddeleri gereğince 2 ay 15 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tabi tutulmasına dair Reyhanlı 2. Asliye Ceza Mahkemesinin 03/04/2008 tarihli ve 2006/433 esas, 2008/196 karar sayılı kararının 05/05/2008 tarihinde kesinleşmesine müteakip sanığın denetim süresi içinde 21/06/2011 tarihinde TCK’nın 86/1, 86/3-2, 87/1-c-son maddesindeki kasten yaralama suçunu işlediği ve Reyhanlı 1. Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 29/06/2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Reyhanlı 2. Asliye Ceza Mahkemesinin 22/12/2015 tarihli ve 2015/382 Esas, 2015/499 Karar sayılı kararını kapsayan dosya incelendi.
+T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 26/11/2020 tarihinde oybirliğiyle karar verildi.
