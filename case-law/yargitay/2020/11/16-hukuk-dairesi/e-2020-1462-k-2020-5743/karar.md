@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2020/1462 E. , 2020/5743 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin önceki tarihli geri çevirme kararı ile çekişmeli taşınmazın kesinleşme tarihini de gösterir kadastro tespit tutanağı ile birbirini takip eder ve tüm intikallerini gösterir şekilde tapu kaydının ve yenileme tutanak örneklerinin gönderilmesi istenildiği halde, geri çevirme kararımız sonrasında dosyasına getirtilen kadastro tutanakları ve tapu kayıtlarının okunabilir ve birbirini takip eder nitelikte olmadığı anlaşıldığından; çekişmeli taşınmazın kesinleşme tarihini de gösterir kadastro tespit tutanağı ile birbirini takip eder ve tüm intikallerini gösterir şekilde tapu kaydının ve çekişmeli taşınmazın yenileme tutanak örneğinin getirtilerek dosyasına alınması, geri çevirme gereklerinin tam olarak yerine getirilip getirilmediğinin bizzat Mahkeme hakimince kontrol edilmesi bundan sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 26.11.2020 gününde oybirliğiyle karar verildi.
