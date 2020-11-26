@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2020/9409 E. , 2020/5746 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin önceki tarihli geri çevirme kararı ile temyize konu dava dosyası bulunamadığından dosyanın ihya edilerek temyiz incelemesi yapılmak üzere dairemize gönderilmesi istenildiği halde, geri çevirme kararımız sonrasında dava dosyasının ihyası için işlemlere başlandığı, dosyasının ihyası için ilgili ilanların yaptırıldığı ancak dosyanın ihyasına yönelik başkaca işlem yapılmadan ve dava konusu taşınmaza ait kadastro tutanağı, tespit dayanağı belgeler, tapu kaydı, keşif ve duruşma tutanakları, bilirkişi raporları gibi dava dosyasının içeriğinde bulunan evrak araştırılıp temin edilmeden dosyanın tekrar dairemize gönderildiği anlaşılmakla; temyize konu dava dosyasının ihya edilmesi ve geri çevirme kararı gereğinin tam olarak yerine getirilip getirilmediğinin bizzat Mahkeme hakimince kontrol edildikten sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 26.11.2020 gününde oybirliğiyle karar verildi.
