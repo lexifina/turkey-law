@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2020/1380 E. , 2020/6486 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Zamanaşımı nedeniyle düşme
+
+2863 sayılı Kanuna aykırılık suçundan sanık hakkında açılan kamu davasının zamanaşımı nedeniyle düşmesine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Denizli 1. Asliye Ceza Mahkemesinin 18/09/2014 tarih, 2013/332 Esas, 2014/408 Karar sayılı kararının temyiz edildiği ve Dairemizin 05/10/2017 tarih, 2015/14391 Esas, 2017/7160 Karar nolu ilamı ile hükmün bozulmasına karar verildiği, mahkemece bozma ilamına uyulduğu, ancak sanık hakkında açılan kamu davasının zamanaşımı nedeniyle düşmesine karar verildiği anlaşılan dosya kapsamında;
+Sanığa isnat edilen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylem, 2863 sayılı Kanunun 67. maddesinde yaptırıma bağlanmış olup, anılan suç 5237 sayılı TCK'nın 66/1-e maddesi uyarınca 8 yıllık zamanaşımına tabidir. Dava zamanaşımını kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de, bu süre 67/4. maddesi uyarınca en fazla yarı oranında uzayacağından, suç tarihi olan 06/10/2007 yılından tarihinden itibaren, zamanaşımı durma süreleri de hesaba katıldığında, 5237 sayılı TCK'nın 66/1-e ve 67/4. maddelerinde öngörülen 12 yıllık zamanaşımı süresinin dolmadığı, mahkemenin gerekçesinde yer verilen, sanığın savunmasından itibaren 8 yıllık zamanaşımı süresinin de; mahkumiyet kararı ile kesilmiş olması nedeniyle dolmadığı anlaşılmakla; mahkemece, Dairemizin 05/10/2017 tarih, 2015/14391 Esas, 2017/7160 Karar nolu bozma ilamı doğrultusunda, tüm dosya kapsamı bir bütün halinde değerlendirilmek suretiyle işlem yapılması gerekirken, hatalı nitelendirme ile kamu davasının zamanaşımı nedeniyle düşmesi yönünde hüküm tesisi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince hükmün isteme uygun olarak BOZULMASINA, 26/11/2020 tarihinde oybirliğiyle karar verildi.
