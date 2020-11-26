@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2020/8866 E. , 2020/5719 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... İlçesi ... Köyü çalışma alanında bulunan 325 ve 347 parsel sayılı 46.100,00 ve 139.000,00 metrekare yüzölçümündeki taşınmazlar, üzerinde zilyetlik bulunmakla birlikte öncesi mera olup, meraların zilyetlikle iktisabının mümkün bulunmadığı belirtilerek, kamu orta malı mera niteliği ile sınırlandırılarak özel siciline kaydedilmiştir. Davacı ..., irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak, taşınmazların mera kayıtlarının iptali ile adına tescili istemiyle dava açmıştır. Yargılama sırasında müdahiller ..., ... ve ..., miras yoluyla gelen hakka dayanarak, miras payları yönünden davaya katılmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... ile müdahil davacı ... vekilleri ile müdahil davacılar ... ve ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve hak düşürücü sürenin geçtiğinin anlaşılmasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 26.11.2020 gününde oybirliği ile karar verildi.
