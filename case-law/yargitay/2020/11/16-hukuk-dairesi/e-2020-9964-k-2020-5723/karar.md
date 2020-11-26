@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2020/9964 E. , 2020/5723 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Hükmü temyiz eden davacı ... ve arkadaşları vekili tarafından, adli yardım talepli olarak temyiz isteminde bulunulmuş ise de, davacıların temyiz harç ve giderlerini karşılayabilecek durumda olmadıklarını gösteren mali ve sosyal durumlarına ilişkin belgeleri dilekçesi ekinde ibraz etmemiş olması nedeniyle, 6100 sayılı HMK'nın 336/2. maddesi gereğince adli yardım isteminin reddine;
+Hükmü temyiz eden davacılar vekilinden temyiz harç ve giderlerinin alınmadığı anlaşıldığından, temyiz harç ve giderlerinin ikmali yönünden HUMK’nın 437/son maddesi gereğince temyiz eden davacılar vekiline (7) günlük kesin süre içinde temyiz harcını yatırması aksi takdirde temyizden vazgeçmiş sayılacağı hususunun yazılı olarak bildirilmesi, verilen kesin süre içinde temyiz harcı ödenmediği takdirde kararın temyiz edilmemiş sayılmasına karar verilmesi, bu kararın da temyiz edilmesi halinde 432/son fıkrasının kıyasen uygulanması, bundan sonra eldeki davanın tefrik edildiği aynı mahkemenin 2014/68 Esas sayılı dava dosyasının aslı da eklenmek suretiyle temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 26.11.2020 gününde oybirliğiyle karar verildi.
