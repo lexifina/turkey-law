@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2019/656 E. , 2020/5444 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 3. Asliye Ticaret Mahkemesi'nce verilen 11.05.2016 gün ve 2014/1944 E. - 2016/323 K. sayılı kararı onayan Daire'nin 13.11.2018 gün ve 2016/13742 E. - 2018/6986 K. sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, taraflar arasında işletme hakkı devir sözleşmesi akdedildiğini, dava dışı ...’nin elektrik akımına kapılarak ağır yaralanması nedeniyle maddi ve manevi tazminat davası açıldığını, mahkemece hüküm altına alınan bedelin tahsili için başlatılan icra takibi nedeniyle müvekkilinin 187.373,17 TL ödeme yaptığını, ödenen bu bedelden sözleşme hükümleri gereği davalının sorumlu olduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, 187.373,17 TL’nin ödeme tarihinden itibaren avans faiziyle davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davanın kısmen kabulü ile, 184.125,76 TL'nin dava tarihinden itibaren işleyecek avans faiziyle davalıdan tahsiline dair verilen kararın davalı vekilince temyizi üzerine karar Dairemizce onanmıştır.
+Davalı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 20,80 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 477,45 TL para cezasının karar düzeltilmesini isteyen davalıdan alınarak Hazine'ye gelir kaydedilmesine, 26.11.2020 tarihinde oybirliğiyle karar verildi.
