@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 11. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 11. Asliye Ticaret Mahkemesi",
+  "esas_no": "2020/473",
+  "karar_no": "2020/483",
+  "decision_date": "2020-11-26",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=617802500",
+  "source_id": "617802500",
+  "source_sha256": "fb8f48d3c76eaebef0fa943e0cc2573de91fc6b34735aca219ef7ffe78f2f864",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:617802500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
