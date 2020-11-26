@@ -1,0 +1,8 @@
+19. Ceza Dairesi 2019/26880 E. , 2020/17183 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+7201 sayılı Tebligat Kanunu'nun 21/1. maddesinde; "...Kendisine tebligat yapılacak kimse veya yukarıdaki maddeler mucibince tebligat yapılabilecek kimselerden hiçbiri gösterilen adreste bulunmaz veya tebellüğden imtina ederse, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza mukabilinde teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber, adreste bulunmama halinde, tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine, varsa yönetici veya kapıcıya da bildirilir. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır..." şeklindeki düzenleme karşısında; somut olayda, sanık ...'ün "Çarşıda olduğu" şerhiyle tebligat muhtara teslim edilmiş ise de; anılan Kanunun 21/1. maddesinde belirtilen esaslara uyulmadığı, tebligatın keyfiyet bildirilen komşunun kimliği belirlenmeden yapıldığı, bu itibarla sanığa yapılan tebligatın denetimi mümkün olmadığından usulsüz olduğu anlaşılmakla, kararın usulüne uygun tebliği sağlanarak temyiz edilmesi halinde temyiz dilekçesi eklendikten ve bu temyize ilişkin ek tebliğname de düzenlendikten sonra Dairemize iade edilmesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26/11/2020 tarihinde oy birliğiyle karar verildi.
