@@ -1,0 +1,16 @@
+10. Ceza Dairesi 2020/6308 E. , 2020/8281 K.
+
+"İçtihat Metni"Mahkeme : GAZİANTEP Bölge Adliye Mahkemesi 5. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1.Mahkûmiyet; Siverek Ağır Ceza Mahkemesinin 30/10/2018 tarih, 2018/74 esas ve 2018/286 sayılı kararı
+2.Sanık ... hakkında istinaf başvurularının esastan reddi ile sanıklar ... ve ... hakkından düzeltilerek istinaf başvurularının esastan reddi; Gaziantep Bölge Adliye Mahkemesi 5. Ceza Dairesinin 07/11/2019 tarih, 2019/985 esas ve 2019/1181 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edenlerin sıfatları, başvurularının süreleri, kararların nitelikleri ve temyiz sebeplerine göre incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Sanık ... müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteminin, 696 sayılı KHK'nın 100. maddesi ve 7079 sayılı Kanun'un 94. maddesi ile değişik 5271 sayılı CMK'nın 299. maddesi uyarınca takdiren reddine karar verilerek, duruşmasız olarak inceleme yapılmıştır.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık ... ve müdafii, sanık ... müdafii ve sanık ...'in temyiz dilekçelerinde belirttikleri temyiz sebeplerinin hükümlerin hukuki yönlerine ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, eylemlerin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemlere uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1-TCK'nın 188/5 maddesinin uygulanması için müşterek faillerin "aynı yönde" hareket etmeleri ve bir olay üzerinde aynı amaç doğrultusunda üç sanığın da iradelerinin birleşmesi gerektiği, somut olayda ise her üç sanığın birlikte, iştirak iradesi ile hareket ettiğine dair kuşku sınırlarını aşan yeterli delil bulunmadığı anlaşıldığından, sanıklar hakkında hükmolunan cezanın TCK'nın 188/5 maddesi uyarınca arttırılması suretiyle fazla ceza tayin edilmesi usul ve yasaya aykırı olup, bozmayı gerektirmiş,
+2-TCK'nın 53. maddesi maddesinin uygulanması açısından, 7242 sayılı Kanun'la yapılan değişiklikler nedeniyle sanıkların durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Kanuna aykırı, sanık ... ve müdafii, sanık ... müdafii ve sanık ...'in temyiz itirazları bu nedenlerle yerinde olup, Gaziantep Bölge Adliye Mahkemesi 5. Ceza Dairesinin 07/11/2019 tarihli 2019/985 esas 2019/1181 sayılı kararı hukuka aykırı bulunduğundan, 5271 sayılı CMK'nın 302/2. maddesi uyarınca hükümlerin BOZULMASINA, bozma nedenine, tutuklama koşullarında değişiklik olmaması ve tutuklu kalınan süre göz önüne alınarak sanıklar Cuma ve ... hakkındaki tahliye taleplerinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Siverek Ağır Ceza Mahkemesine, kararın bir örneğinin Gaiantep Bölge Adliye Mahkemesi 5. Ceza Dairesi'ne gönderilmesine 27/11/2020 tarihinde oy birliği ile karar verildi.
