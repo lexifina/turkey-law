@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2020/3917 E. , 2020/5850 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Kullanım kadastrosuna itiraza ilişkin davada; orman tahdidinin ve 2/B madde uygulamasının iptali ile taşınmazın orman sınırları içine alınmasına karar verilmesinin yerinde olmadığı belirtilerek, kullanıcı tespiti hakkında bir karar verilmesi" gereğine değinilmiştir. Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli taşınmazın (C) harfi ile gösterilen 4.623,94 metrekarelik kısmına ilişkin tespitin ve üzerindeki şerhlerin iptali ile orman vasfıyla Hazine adına tapuya tesciline, kalan 9.343,64 metrekarelik kısmın tespit gibi tesciline karar verilmiş; hüküm, davacı ... İdaresi ve davalı ... vekili tarafından reddedilen kısma yönelik olarak temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine ve Orman İdaresi harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 27.11.2020 gününde oybirliği ile karar verildi.
