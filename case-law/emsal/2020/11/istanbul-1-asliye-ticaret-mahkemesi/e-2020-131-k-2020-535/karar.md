@@ -1,0 +1,44 @@
+T.C.
+İSTANBUL
+1.ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2020/131 Esas
+KARAR NO : 2020/535 Karar
+
+DAVA : Çek İptali
+DAVA TARİHİ : 20/02/2020
+KARAR TARİHİ : 25/11/2020
+
+Mahkememizde görülmekte olan Çek İptali davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; ... Bankası ... Şubesi'ne ait, keşidecisi ... ve lehtarı ... olan, ... çek numaralı, 31/08/2020 vade tarihli, 25.000,00 TL bedelli bir adet çekin müvekkilinin elindeyken kaybolduğunu, kaybolan çekin kötü niyetli üçüncü kişiler tarafından ele geçirilmesi ve icra takibine konulması ihtimaline karşı çek bedelinin ödenmemesi için tedbir kararı verilmesini ve iptal edilmesini talep ve dava etmiştir.
+DELİLLER VE GEREKÇE/
+Dava TTK 818/s yollaması ile TTK m.757 v.d. gereğince zayi nedeniyle çek iptali istemine ilişkindir.
+TTK m.760 ve m.761 gereğince gerekli ilanlar yaptırılmıştır.
+İlan sürelerinin dolduğu, usulüne uygun olarak yapılan ilanlara 3 aylık yasal süre içerisinde itiraz edilmediği, dava konusu bir adet çekin de davacı tarafça bulunamadığı anlaşılmıştır.
+Dava konusu; ... Bankası ... Şubesi'ne ait, keşidecisi ...ve lehtarı ...olan, ... çek numaralı, 31/08/2020 vade tarihli, 25.000,00 TL bir adet çekin TTK m.764 gereğince zayi nedeniyle iptaline karar vermek gerekmiştir.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
+Davanın KABULÜ İLE;
+... Bankası ... Şubesi'ne ait, keşidecisi ... ve Lehtarı ... olan, ... çek numaralı, 31/08/2020 vade tarihli, 25.000,00 TL bedelli bir adet çekin İPTALİNE,
+Harç peşin alındığından yeniden harç alınmasına yer olmadığına,
+Davacı tarafından yapılan yargılama giderlerinin davacı üzerinde bırakılmasına,
+Davacı tarafından yatırılan bakiye gider avansının ve teminatın karar kesinleştiğinde davacıya iadesine,
+Davacı vekilinin yüzüne karşı gerekçeli kararın tebliğ tarihinden itibaren iki haftalık süre içerisinde İstanbul Bölge Adliye Mahkemesi'nde İSTİNAF yasa yolu açık olmak üzere verilen karar açıkça okunup anlatıldı. 25/11/2020
+
+Katip ...
+e-imza
+
+Hakim ...
+e-imza
+
+Harç/ Masraf Dökümü
+Peşin Harç : 54,40 TL
+Karar Harcı : 54,40 TL
+Bakiye Harç : 0,00 TL
+
+Davacı Gider Avansı
+Yatırılan Avans : 155,00 TL
+Teminat : 3.750,00
+
+Yargılama Gideri Detayları
+Posta Giderleri : 16,25 TL
