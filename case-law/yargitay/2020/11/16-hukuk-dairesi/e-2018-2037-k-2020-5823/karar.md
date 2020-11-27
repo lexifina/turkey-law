@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2018/2037 E. , 2020/5823 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; “Mahkemece verilen kabul hükmünün dosya kapsamına uygun olmadığı belirtilerek, davaya konu edilen 188 parsel sayılı taşınmazın kadastro tespitinin 15.12.1981 tarihinde kesinleşerek Hazine adına tescil edildiği, davacı tarafından davanın 14.11.2013 tarihinde açıldığı, 3402 sayılı Kadastro Kanunu'nun 12/3. maddesi uyarınca kadastro tespitinden önceki hukuki sebeplere dayanılarak tespit tutanaklarının kesinleşmesinden itibaren 10 yıl içinde dava açılabileceği belirtilerek, dava konusu 188 parsel sayılı taşınmazın kesinleşme tarihi ile dava tarihi arasında kanunda öngörülen hak düşürücü sürenin geçtiği, davacı adına kayıtlıyken hükümle davalı Hazine adına tesciline karar verilen 190 parsel sayılı taşınmaza yönelik ise davalı Hazine tarafından tapu iptali ve tescil talebi ile usulüne uygun açılmış bir dava bulunmadığı belirlendiğinden, davanın reddine karar verilmesi” gereğine değinilmiştir. Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda; davanın reddine, karar verilmiş; hüküm davacı ... vekili ve davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 27.11.2020 gününde oybirliği ile karar verildi.
