@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2020/10644 E. , 2020/10461 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Trafik kazasından kaynaklanan tazminat istemine ilişkin olarak açılan davada ... 1. Asliye Ticaret ile ... 2. Asliye Ticaret Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile dosyada son karar bölge adliye mahkemelerinin faaliyete geçmesinden sonra verilmiş ise de iki farklı bölge adliye mahkemesinin yargı çevresinde kalan mahkemelerce karşılıklı olarak yetkisizlik kararı verilmiş olması ve 5235 sayılı Kanunun 36/3. maddesi gereğince bölge adliye mahkemeleri hukuk dairelerinin görevinin yargı çevresi içerisinde bulunan adlî yargı ilk derece hukuk mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+- K A R A R -
+Dava, trafik kazası sonucu oluşan yaralanmadan kaynaklanan tazminat istemine ilişkindir.
+... 1. Asliye Ticaret Mahkemesince, davalı ...Ş.’nin merkezinin İstanbul olduğu, davaya konu trafik kazasının ise .../...'da meydana geldiği, davacının yerleşm yeri adresinin de .../...'da olduğu, davalının yetki itirazında bulunduğu bu nedenle ... Asliye Ticaret Mahkemesinin yetkili olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+... 2. Asliye Ticaret Mahkemesince ise, kazanın ...'da meydana geldiği, davacının yerleşim yerinin de ... olduğu, davalı ... şirketinin ... Bölge Müdürlüğü'nün "... Bey Mah. ... Cad. ... İş Merkezi No:... K:... ... Blk. .../..." adresinde bulunduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+Somut olayda, kaza ... ilinde meydana gelmiş olup, davacının yerleşim yeri de ...'dır. Ancak, ... 2. Asliye Ticaret Mahkemesince yapılan araştırma ile davalı ... şirketinin ... ilinde bölge müdürlüğünün olduğu anlaşılmıştır. Dolayısı ile, davacının birden çok mahkemenin yetkili olduğu ve kesin yetki kuralının bulunmadığı bu davada, davayı davalının bölge müdürlüğünün bulunduğu ... ilinde açarak yetkili mahkemeyi seçmiş olduğu anlaşıldığına göre, davanın ... 1. Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 21 ve 22. maddeleri ve 5235 sayılı Kanunun 36/3. maddesi gereğince; ... 1. Asliye Ticaret Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 30/11/2020 gününde oybirliğiyle karar verildi.
