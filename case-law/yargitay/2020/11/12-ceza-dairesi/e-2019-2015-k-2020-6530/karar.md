@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/2015 E. , 2020/6530 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabulü ile 3.208,41 TL maddi ve 4.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat talebinin dayanağı olan Ankara 12. Ağır Ceza Mahkemesinin 2011/72 Esas - 2013/13 Karar sayılı ceza dosyası kapsamında, davacının silahlı terör örgütüne üye olma suçundan 29/12/2010 - 31/05/2011 tarihleri arasında gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün temyiz incelemesinden geçerek 30/06/2015 tarihinde kesinleştiği, davanın tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye açıldığı ve dava için kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Nesnel bir ölçüt olmamakla birlikte, davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar faizi ile birlikte elde edeceği parasal değer dikkate alınıp değerlendirildiğinde, hükmedilen manevi tazminatın hak ve nesafet ilkelerine uygun, makul bir miktar olduğu anlaşıldığından, tebliğnamedeki bozma öneren düşünceye iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin, davanın süresinde açılmadığına, davacı lehine tazminata hükmolunmasının hukuka aykırı olduğuna, hükmedilen tazminat miktarlarının fazla olduğuna, davalı lehine vekalet ücretine hükmolunması gerektiğine ve sair nedenlere, davacı vekilinin, hükmolunan tazminat miktarlarının az olduğuna ilişkin tüm temyiz itirazlarının reddiyle hükmün, isteme aykırı olarak ONANMASINA, 30/11/2020 tarihinde oybirliğiyle karar verildi.
