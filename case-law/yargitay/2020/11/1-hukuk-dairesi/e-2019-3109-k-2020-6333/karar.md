@@ -1,0 +1,10 @@
+1. Hukuk Dairesi 2019/3109 E. , 2020/6333 K.
+
+"İçtihat Metni"MAHKEMESİ : ... BÖLGE ADLİYE MAHKEMESİ .... HUKUK DAİRESİ
+
+Davacılar, mirasbırakan babaları ...'in 2423 ve 2424 parsel sayılı taşınmazlarını davalı torunu ...'a satış suretiyle temlik ettiğini, işlemin mirasçılardan mal kaçırma amaçlı ve muvazaalı olarak yapıldığını,...'in temlik tarihinde öğrenci olduğunu, taşınmazları alabilecek maddi gücü olmadığını, değerin düşük olduğunu, mirasbırakanın taşınmazlarını satması için bir nedeni olmadığını, davalının taşınmazı satıp bedelini kendileri dışındaki mirasçılara paylaştırma niyetinde olduğunu ileri sürerek tapu kayıtlarının iptali ile miras payları oranında adlarına tesciline karar verilmesini istemişlerdir.
+Davalı, taşınmazların mirasbırakan dedesi tarafından Hazine’den satın alındığını, taşınmazları almak için mirasbırakanın borçlandığını, mirasbırakanın 65 yaş aylığı dışında bir geliri olmadığını, bunun da murisin sigara parasını dahi karşılamadığını, askerliğini asteğmen olarak yaptığını, askerlikte biriktirdiği 7.000 TL ile dedesinden taşınmazları satın aldığını, işlemin terhisten sonra ... ay geçmeden olduğunu, kendisinin ve babasının memur olması nedeniyle taşınmazları bizzat kullanamadıklarından dayısına icara verdiklerini belirterek davanın reddini savunmuştur.
+Mahkemece, temlikin muvazaalı olduğu gerekçesiyle davanın kabulüne karar verilmiş, davalı vekilinin istinafı üzerine ... Bölge Adliye Mahkemesi .... Hukuk Dairesi tarafından istinaf talebinin kabulü ile hükmün kaldırılmasına ve davanın reddine karar verilmiştir.
+Karar, davacılar vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...’un raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+-KARAR-
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre; davacıların yerinde bulunmayan temyiz itirazının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı 10,00- TL. bakiye onama harcının temyiz eden davacılardan alınmasına, 30/11/2020 tarihinde oybirliğiyle karar verildi.
