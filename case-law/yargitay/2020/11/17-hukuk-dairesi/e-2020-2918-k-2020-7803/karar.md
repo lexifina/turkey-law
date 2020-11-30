@@ -1,0 +1,21 @@
+17. Hukuk Dairesi 2020/2918 E. , 2020/7803 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+(Ticaret Mahkemesi Sıfatıyla)
+...,...
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı vekili; davalıların murisi ... 'un sevk ve idaresindeki, motorsiklet ile tek taraflı tamamen kendi kusuru ile 12/09/2013 tarihinde meydana gelen trafik kazasında ... ’un vefat ettiğini, kazaya karışan motosikletin geçerli bir trafik sigortası bulunmadığından vefat eden sürücünün annesi ve babası olan davalılar lehine Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetinin kararı ile toplam 52.882,24 TL destekten yoksun kalma tazminatına hükmedildiği, Denizli 9.icra Müdürlüğü dosyasına müvekkili kurum tarafından, davalılara toplam 76.616,57 TL ödeme yapıldığı, murisin neden olduğu zarardan mirasçıları olarak davalıların kişisel olarak sorumu olduklarını, Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigorta poliçesi olmaması sebebiyle müvekkili kurum tarafından ödenmesinin gerçekleştirildiğini, aracın kusurlu sürücüsüne, işletenine, ve diğer sorumlularına müvekkilinin rücu hakkının bulunduğunu bu sebeple ödeme yapılan bedelin davalılardan tahsili için aleyhlerinde Çivril İcra Müdürlüğü'nün 2015/274 sayılı dosyası üzerinden icra takibi başlatıldığını, ödeme emri tebliğine rağmen, borç ödenmediği gibi borca itiraz edildiğinden takibin durdurulduğunu, itirazın haksız olup,
+iptalinin gerektiğini ileri sürerek borçluların icra dosyasına yapmış olduğu itirazın iptali ile takibin devamına ve % 20 den az olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
+Davalılar vekili; müvekkillerinin tazminat talep eden üçüncü kişi konumunda olduklarını, ... tarafından tazmin edilen zararın destekten yoksun kalanların zararı olduğunu, beyanla davanın reddine, davacının %20 oranında kötüniyet tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
+Mahkemece, ölüm nedeni ile doğrudan davalılar üzerinde doğan destekten yoksunluk zararının oluşumundaki kusurun davalılara yansıtılamayacağı, ... tarafından ödenen destek zarar miktarının rücu için yeniden davalı-mirasçılara başvuruda bulunulmasının mümkün olamayacağı gerekçesiyle davanın reddine, dair verilen karar davacı vekili tarafından süresi içerisinde temyiz edilmiştir.
+1-Dava trafik kazası nedeniyle ödenen maddi tazminatın rücuen tahsiline ilişkindir.
+6100 Sayılı Hukuk Muhakemeleri Kanunu ilk derece yargılamasını aşamalara ayırmıştır.
+Bunlar; 1) Davanın açılması ve dilekçeler aşaması, (madde 118,126-136) 2) Ön inceleme, (madde 137-142) 3) Tahkikat, (madde 143-293) 4) Sözlü Yargılama (madde 184-186) ve 5) Hüküm'dür (madde 294.).İlgili maddeler gereğince dilekçeler aşaması, ön inceleme aşaması ve tahkikat aşaması tamamlandıktan sonra mahkeme, sözlü yargılama ve hüküm için tayin olacak gün ve saatte mahkemede hazır bulunmalarını sağlamak amacıyla tarafları davet eder. Taraflara çıkartılacak olan davetiyede, belirlenen gün ve saatte mahkemede hazır bulunmadıkları takdirde yokluklarında hüküm verileceği hususu bildirilir. Sözlü yargılamada mahkeme, taraflara son sözlerini sorar ve hükmünü verir (madde 186).
+Somut olayda, mahkemece ön inceleme duruşması usulüne uygun olarak yapılmadan ve tahkikat aşamasına geçildiği bildirilmeden, 13/04/2016 tarihinde yapılan duruşmada karar verilmiştir.
+O halde, 6100 sayılı HMK ile öngörülen yargılama aşamalarına uyulmadan, usulüne uygun sözlü yargılama yapılmadan savunma hakkını kısıtlayacak ve adil yargılanma hakkını etkileyecek şekilde yargılamaya devamla yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+2-Bozma sebep ve şekline göre, davacı vekilinin sair temyiz itirazlarının bu aşamada incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, (2) no’lu bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 30/11/2020 tarihinde oybirliği ile karar verildi.
