@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2020/16092 E. , 2020/13813 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir.Ancak;
+Sanık hakkında bozma ilamımızda belirtildiği şekilde...1.Ağır Ceza Mahkemesinin 20.04.1993 tarih ve 1993/189 E.-2000/73 K. sayılı kararının tekerrüre esas alınarak sanık hakkında tekerrür hükümlerinin uygulanmasına karar verilmesine karşın; bozma sonrası kurulacak hükümde gözetilmesi gereken 1412 sayılı CMUK'un 326/son maddesine göre, infaz aşamasında koşullu salıverilme süresine eklenecek miktar bakımından bozma öncesi kararda tekerrüre esas alınan ...3.Ağır Ceza Mahkemesinin 29.10.2002 karar tarihli, 2005/233 esas, 2005/183 karar sayılı ilamı ile TCK'nın 157/1. maddesi uyarınca verilen 10 ay hapis cezasının esas alınması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından sanık hakkında 5237 sayılı TCK'nın 58. maddesinin uygulanmasına ilişkin bölümün çıkarılıp yerine “sanığın...1.Ağır Ceza Mahkemesinin 20.04.1993 tarih ve 1993/189 E.-2000/73 K sayılı kararı ile mükerrir olduğu anlaşılmakla, hükmolunan cezanın 5237 sayılı TCK'nın 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine, ayrıca cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına, ancak aleyhe temyiz bulunmaması nedeniyle 1412 sayılı CMUK'nın 326/son maddesi uyarınca sanığın kazanılmış hakkı korunarak, 5275 sayılı Kanun'un 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın,...3.Ağır Ceza Mahkemesin 29.10.2002 karar tarih, 2005/233 esas ve 2005/183 karar sayılı kararına konu 10 ay hapis cezası esas alınarak belirlenmesi” ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 30/11/2020 gününde oy birliğiyle karar verildi.
