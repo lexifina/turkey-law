@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2017/2198 E. , 2020/5883 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında, Enez İlçesi Sultanice Köyü çalışma alanında bulunan temyize konu 2886 parsel sayılı 1.609,64 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve taşınmazın ...’ın kullanımında olduğu şerhi yazılarak bağ vasfıyla Hazine adına tespit edilmiştir. Davacı ..., dava konusu taşınmazın bir bölümünün kendi fiili kullanımında olduğunu ileri sürerek, taşınmazda lehine kullanım şerhi verilmesi istemiyle dava açmıştır. Mahkemece usule ilişkin bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, temyize konu 2886 parsel sayılı taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 30.11.2020 gününde oybirliği ile karar verildi.
