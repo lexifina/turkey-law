@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2018/7866 E. , 2020/17355 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Gümrük İdaresi vekilinin temyiz istemine yönelik yapılan incelemede;
+Suç tarihi ve ele geçen eşyanın niteliğine göre suçtan doğrudan zarar görmeyen Gümrük İdaresi'nin davaya katılma ve hükmü temyize yetkisi bulunmadığı gibi katılmasına karar verilmesi de hükmü temyiz yetkisi vermeyeceğinden, Gümrük İdaresi vekilinin temyiz inceleme isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan CMUK'nun 317. maddesi uyarınca REDDİNE,
+II) Katılan Tütün ve Alkol Piyasası Düzenleme Kurumu vekilinin temyiz istemine yönelik yapılan incelemede ise;
+Sanık hakkında isnat edilen eylem için öngörülen cezanın türü ve miktarı açısından 5237 sayılı TCK’nun 66/1-e ve 67/4. maddeleri gereğince eylemin 8 yıllık olağan zamanaşımı süresine tabi bulunduğu, suçun 25.07.2008 tarihinde işlendiği, sanık hakkında 24.06.2011 tarihinde mahkumiyet hükmü kurulduğu; bu tarih itibarıyla zamanaşımını kesen herhangi bir işlem bulunmadığından, dava zamanaşımının temyiz inceleme gününde tamamlanmış bulunduğu anlaşılmış ve katılan Tütün ve Alkol Piyasası Düzenleme Kurumu vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, anılan maddeler gereğince sanık ... hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, davaya konu kaçak eşyanın 5607 sayılı Yasanın 13/1. maddesi yollaması ile 5237 sayılı TCK’nun 54/4. maddesi uyarınca MÜSADERESİNE, 01.12.2020 tarihinde oy birliğiyle karar verildi.
