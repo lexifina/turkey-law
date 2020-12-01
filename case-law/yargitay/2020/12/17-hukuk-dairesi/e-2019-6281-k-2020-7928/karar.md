@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2019/6281 E. , 2020/7928 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacı vekili, müvekkili şirketin 18.04.204 tarihinde bayiiden sıfır olarak aldığı ve davalı tarafından kasko sigortalı aracın kullanılmaya başlandıktan 19 gün sonra arızalanması sebebi ile eksper rapor ile motor arızası tespit edildiğini, söz konusu motor hasarının oluşmasında müvekkilinin kullanıma dayalı hiçbir kusuru veya kasti bir davranışının bulunmadığını, araçla herhangi bir kaza da yapılmadığını, aracı 31.188,00 TL'ye satın alan müvekkilinin aracın tamiri için gerekli bedeli karşılayamadığından aracı arızalı haliyle 13.500,00 TL'ye satmak zorunda kaldığını, müvekkilinin 14.800,00 TL daha zararı bulunduğunu beyanla fazlaya ilişkin talep ve dava hakları saklı kalmak kaydıyla müvekkilinin 14.800,00 TL zararının 16/06/2014 tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan alınarak müvekkiline ödenmesine karar verilmesini talep ve dava etmiştir.
+Davalı; davanın reddini savunmuştur.
+Mahkemece; iddia, savunma ve toplanan delillere göre; davanın kabulü ile 14.800,00 TL'nin taleple bağlı kalınarak 16/06/2014 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınıp davacıya verilmesine, karar verilmiş; davalı ... vekili tarafından temyiz edilen karar, Dairemizin 22/11/2017 tarih 2016/19337-2017/10866 sayılı kararı ile bozulmuştur.
+Mahkemece, bozmaya uyularak yapılan yargılama, toplanan deliller ve tüm dosya kapsamına göre; Davanın kabulü ile 14.800,00 TL'nin taleple bağlı kalınarak 16/06/2014 tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece, uyulan bozma kararı gereğince hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre; davalı vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 758,20 TL onama harcının temyiz eden davalıdan alınmasına, 01/12/2020 gününde oybirliğiyle karar verildi.
