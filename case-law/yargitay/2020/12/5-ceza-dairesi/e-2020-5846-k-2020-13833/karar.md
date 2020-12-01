@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/5846 E. , 2020/13833 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma ve terör örgütü propagandası yapmak suçlarından sanık ... hakkında yapılan yargılama sırasında; ... 5. Ağır Ceza Mahkemesiyle ... 20. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 20. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 5. Ağır Ceza Mahkemesinin 17/07/2020 gün ve 2020/326 E. 2020/261 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/12/2020 tarihinde oy birliğiyle karar verildi.
