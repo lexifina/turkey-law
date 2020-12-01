@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2019/2749 E. , 2020/6921 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Mahkumiyet
+
+I. Sanıklar hakkında 2006 ve 2007 takvim yıllarında sahte fatura düzenleme suçlarından verilen mahkumiyet hükümlerine yönelik katılan vekili ile sanık ... müdafinin temyiz talebinin incelenmesi:
+Sanıklara yüklenen 2006 ve 2007 takvim yıllarında sahte fatura düzenleme suçlarının, yasada gerektirdiği cezasının türü ve üst sınırı itibarıyla 5237 sayılı TCK'nin 66/1-e ve 67/4 maddelerinde öngörülen dava zamanaşımının, suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekili ile sanık ... müdafinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin, 5320 Sayılı Kanun’un 8/1 maddesi gereğince uygulanması gereken 1412 Sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkında açılan kamu davalarının, gerçekleşen zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8 maddesi uyarınca DÜŞMESİNE,
+II. Sanıklar hakkında 2008 ve 2009 takvim yıllarında sahte fatura düzenleme suçlarından verilen mahkumiyet hükümlerine yönelik katılan vekili ile sanık ... müdafinin temyiz talebinin incelenmesi:
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun inanç ve takdirine, incelenen dosya içeriğine göre katılan vekili ile sanık ... müdafinin yerinde görülmeyen diğer temyiz nedenlerinin reddine, ancak;
+1- İddianamede, sanıklar hakkında, 213 sayılı VUK’nin 359/b maddesinin bir kez uygulanması talep edilmiş olmasına rağmen, sanıklara haklarında, 213 sayılı VUK’nin 359/b maddesi ile TCK’nin 43. maddesinin her takvim yılı için ayrı ayrı dört kez uygulanması için 5271 sayılı CMK'nin 226. maddesi uyarınca ek savunma hakkı tanınmadan, her takvim yılı için zincirleme şekilde sahte fatura düzenleme suçundan hüküm kurulması suretiyle savunma haklarının kısıtlanması,
+2- 213 sayılı VUK’nin 359/b-1, 5237 sayılı TCK’nin 43/1. maddeleri uyarınca hükmolunan 3 yıl 9 ay hapis cezasından, TCK’nin 62. maddesi gereğince 1/6 oranında indirim yapılması sırasında, 3 yıl 1 ay 15 gün yerine, 2 yıl 13 ay 15 gün hapis cezasına hükmedilmek suretiyle eksik ceza tayini,
+3- 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafii ile katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 01.12.2020 tarihinde oy birliğiyle karar verildi.
