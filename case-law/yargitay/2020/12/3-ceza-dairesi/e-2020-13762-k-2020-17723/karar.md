@@ -1,0 +1,15 @@
+(Kapatılan)3. Ceza Dairesi 2020/13762 E. , 2020/17723 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1)Sanık ... hakkında kasten yaralama suçundan verilen mahkumiyet hükmüne yönelik temyiz sebeplerinin incelenmesinde;
+
+Kasti suçtan verilen hapis cezasına mahkumiyetin kanuni sonucu olarak, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de; bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık müdafiinin yerinde görülmeyen temyiz sebeplerinin reddiyle hükmün istem gibi ONANMASINA,
+2)Sanık ... hakkında kasten yaralama suçlarından verilen mahkumiyet hükümlerine yönelik temyiz sebeplerinin incelenmesinde;
+Sanığın tekerrüre esas alınan Karacabey Asliye Ceza Mahkemesinin 20.12.2012 tarih 2012/445 Esas 2012/1254 Karar sayılı ilamının 5015 sayılı Petrol Piyasası Kanunu’nun ek 5/1 maddesi kapsamında kaldığı, 11/04/2013 tarihinde yürürlüğe giren 6455 sayılı Kanun ile değişik 5607 sayılı Kaçakçılıkla Mücadele Kanunu’nun 3/12. fıkrası kapsamında kaldığı ve halen yürürlükte bulunan 6545 sayılı Kanunla değişik 3/12. maddesi ile de aynı düzenlemenin korunduğundan cihetle, 5237 sayılı TCK'nin 7. maddesi ve 15.04.2020 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanun'un 63. ile 5607 sayılı
+Kaçakçılıkla Mücadele Kanunu'na eklenen geçici 12. maddesindeki ''(1) Haklarında hüküm verilmiş olup da dosyası infaz aşamasında olanlar, bu maddenin yürürlüğe girdiği tarihten itibaren doksan gün içinde suç konusu eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hazinesine ödedikleri takdirde Kanun'un 5 inci maddesinin ikinci fıkrasının (b) bendinde bu maddeyi ihdas eden Kanunla yapılan düzenlemeden faydalanabilir.'' düzenlemesi mevcut ise de; adli sicil kaydına göre tekerrüre esas başka ilamı bulunan sanık hakkında, Yargıtay Ceza Genel Kurulunun 13.12.2011 tarih, 2011/10-214 Esas - 2011/270 sayılı kararı gereğince bu hususun infaz aşamasında değerlendirilmesi mümkün görüldüğünden,
+Kasti suçtan verilen hapis cezasına mahkumiyetin kanuni sonucu olarak, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas- 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de; infaz aşamasında dikkate alınabileceğinden, bu hususlar bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık müdafiinin yerinde görülmeyen temyiz sebeplerinin reddiyle hükümlerin istem gibi ONANMASINA, 01.12.2020 gününde oy birliğiyle karar verildi.
