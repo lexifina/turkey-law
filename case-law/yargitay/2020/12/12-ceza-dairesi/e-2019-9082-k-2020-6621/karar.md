@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2019/9082 E. , 2020/6621 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 53/1-2-3, 53/6, 63. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre, olay günü gündüz vakti, meskun mahal içi, iki şeritli bölünmüş asfalt yolda sanığın sevk ve idaresindeki minibüs ile 3 yönlü "T" kavşağa geldiğinde, karşı istikametten gelerek düz seyredecek olan motosiklet sürücüsüne geçiş önceliğini tanımayarak sola dönüş yapması üzerine motosiklet sürücüsünün sanığın minibüsüne sağ yan orta kısımdan çarparak minibüsün altında kalması şeklinde meydana gelen ve motosiklet sürücüsünün hayatını kaybetmesi ile sonuçlanan olayda, sanığın asli kusurlu olduğunun kabulü ile mahkumiyet kararı verilmesi bakımından mahkemenin takdirinde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin eksik incelemeye, kusura ve sair nedenlere ilişkin temyiz itirazlarının reddine, ancak;
+1-Yargıtay Ceza Genel Kurulunun 05.03.2020 tarihli ve 2018/12-399 Esas-2020/154 Karar sayılı ilamında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (g) bendinde yer alan "failin güttüğü amaç ve saiki" gerekçesine dayanılamayacağının gözetilmemesi;
+2-5237 sayılı TCK'nın 53/1. maddesindeki hak yoksunluklarının taksirli suçlarda uygulanma olanağı bulunmadığı gözetilmeden, taksirle öldürme suçundan hüküm kurulurken anılan madde ile sanık hakkında hak yoksunluğuna hükmedilmesi;
+Kanuna aykırı olup, sanık müdafinin ve mahalli Cumhuriyet savcısının temyiz itirazları yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün birinci paragrafındaki "failin güttüğü amaç ve saiki" ibaresinin ve hak yoksunluğuna ilişkin dördüncü paragrafının çıkarılması ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 01/12/2020 tarihinde oybirliğiyle ile karar verildi.
