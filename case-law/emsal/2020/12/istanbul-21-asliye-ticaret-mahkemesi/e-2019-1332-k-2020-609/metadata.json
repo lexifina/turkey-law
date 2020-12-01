@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 21. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 21. Asliye Ticaret Mahkemesi",
+  "esas_no": "2019/1332",
+  "karar_no": "2020/609",
+  "decision_date": "2020-12-01",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=617477100",
+  "source_id": "617477100",
+  "source_sha256": "3aad7a87b8ce1bd45120c964493e08595b1c44959fe1a02b45b6782bd3902a7b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:617477100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
