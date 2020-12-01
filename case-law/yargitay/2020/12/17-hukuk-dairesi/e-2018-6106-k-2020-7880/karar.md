@@ -1,0 +1,9 @@
+17. Hukuk Dairesi 2018/6106 E. , 2020/7880 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R-
+Davacı vekili, davalı borçlu ... aleyhine takip yapıldığını, takibin semeresiz kaldığını, borçlunun alacaklılarından mal kaçırmak amacıyla adına kayıtlı taşınmazını diğer davalı ...’ya devrettiğini belirterek davalılar arasındaki tasarrufun iptalini talep etmiştir.
+Mahkemenin, davanın reddine ilişkin kararı, Dairemizin 24.05.2016 tarih 2014/10582 Esas 2016/6278 Karar sayılı ilamında özetle takip dayanağı senetle ilgili olarak borçlunun kendisi tarafından doldurulmadığı ve resmi belgede sahtecilikten dolayı alacaklı ve dava dışı Gökmen Süslü'yü şikayet ettiği ... 1.Ağır Ceza Mahkemesi'nin 2011/169 Esas 2013/312 Karar sayılı dosyası ile sanıkların cezalandırılmalarına karar verildiği ancak kararın henüz kesinleşmediği anlaşıldığı, bu senedin sahtecilikle düzenlendiği kesin olarak sabit olduğu takdirde dava dayanağı takiple ilgili borcun gerçek olmadığı anlaşılacağından belirtilen Ağır Ceza dosyasının kesinleşen sonucunun bekletici mesele yapılarak sonucuna göre karar verilmesi gereğine değinilmiş, mahkemece bozmaya uyulduktan ve yargılama sonunda davanın reddine karar verilmiş; hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, bozmaya uygun olarak karar verilmiş bulunmasına ve ceza dosyasının kesinleşen sonucu davacının alacağının gerçek olmadığının sabit olmasına göre davacı vekilinin tüm temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 18,50 TL kalan onama harcının temyiz eden davacıdan alınmasına, 01/12/2020 gününde oybirliğiyle karar verildi.
