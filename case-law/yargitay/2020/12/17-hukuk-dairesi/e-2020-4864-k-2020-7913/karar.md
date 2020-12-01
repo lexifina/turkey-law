@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2020/4864 E. , 2020/7913 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+-K A R A R-
+1-Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu’nun 19.06.2020 tarih, 2019/4-2019/1 sayılı kararı ile 5684 Sayılı Sigortacılık Kanunu’nun 30. maddesi ile sigorta tahkim komisyonu itiraz hakem heyetinin bölge adliye mahkemelerinin faaliyete başladığı 20.07.2016 tarihinden sonra itiraz üzerine verilen kararlarının temyiz kanun yoluna tabi olduğu kararlaştırıldığından,İstanbul Bölge Adliye Mahkemesi 9.Hukuk Dairesi'nin 07.02.2020 tarih, 2020/267-2020/290 sayılı kararının kaldırılarak davacı vekilinin Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına yönelik temyiz isteminin incelenmesi gerekmiştir.
+2-6100 sayılı HMK m. 310/3 “(Ek:22/7/2020-7251/29 md.) Feragat veya kabul, dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı feragat veya kabul hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir.” düzenlemesini içermektedir.Davacı vekili dosya istinaf incelemesine gönderildikten sonra 11.02.2020 tarihli dilekçe ile davalı tarafla sulh olduklarını bu dava dosyasına konu başvurularından feragat ettiğini bildirdiğinden davacı vekilinin vekaletnamesinde davadan feragat yetkisi bulunup bulunmadığı da denetlenmek suretiyle davadan feragat hususunda ek karar verilmesi için dosyanın İtiraz Hakem Heyetine GERİ ÇEVRİLMESİNE 01/12/2020 tarihinde oybirliğiyle karar verildi.
