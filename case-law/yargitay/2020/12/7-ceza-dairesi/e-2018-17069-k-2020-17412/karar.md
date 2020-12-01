@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2018/17069 E. , 2020/17412 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Gümrük İdaresi vekilinin temyiz istemine yönelik yapılan incelemede;
+Suç tarihi ve ele geçen eşyanın niteliğine göre suçtan doğrudan zarar görmeyen Gümrük İdaresi'nin davaya katılma ve hükmü temyize yetkisi bulunmadığı gibi katılmasına karar verilmesi de hükmü temyiz yetkisi vermeyeceğinden, Gümrük İdaresi vekilinin temyiz inceleme isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan CMUK'nun 317. maddesi uyarınca REDDİNE,
+II) Katılan ... vekilinin temyiz istemine yönelik yapılan incelemede ise;
+Sanıklar ... ile ... tarafından suça konu eşyanın taşınmasına ilişkin sunulan 16.04.2012 tarihli 43162 nolu fatura ile 31076 numaralı taşıma irsaliyesi ibraz edilmesi karşısında; gerçeğin kuşkuya yer bırakmayacak şekilde belirlenmesi açısından, taşınan suça konu eşyanın sahibi görünen ... Madeni Yağ Pet. Ltd. Şirketi’nin yetkilisine el konulan eşyanın kendilerine ait olup olmadığı sorularak, sunulacak faturaların ilgili firma defterlerinde kayıtlı olup olmadığının, olayda yakalanan madeni yağ ile uygunluk arz edip etmediğinin tespiti ile ithale kadar inilmek suretiyle zincirleme menşei araştırmasının tamamlanması, ilgili Gümrük İdaresi'nden gümrük giriş beyannameleri tüm ekleriyle birlikte getirtilip, dava konusu tüm belgeler konusunda uzman bilirkişiye tevdi edilerek cins, miktar, menşei ve sair özellikleri itibariyle ayniyet tespiti yaptırılması ve sonucuna göre sanıkların hukuki durumunun tayin ve takdiri gerektiği gözetilmeden eksik inceleme ile yazılı şekilde hüküm tesisi,
+Yasaya aykırı, katılan ... vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 01.12.2020 tarihinde oy birliğiyle karar verildi.
