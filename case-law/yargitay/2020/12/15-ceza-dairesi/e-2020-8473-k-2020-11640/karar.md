@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2020/8473 E. , 2020/11640 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat ( her iki suç yönünden)
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık hakkında verilen beraat hükümleri katılan ... Üniversitesi Rektörlüğü vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanığın 2008-2009 yıllarında Turgutlu Belediyesinde inşaat mühendisi açığı olduğunu öğrendiği, iki yıllık meslek yüksek okulu okuduğu Dumlupınar Üniversitesine ait, dört yıllık inşaat mühendisliği fakültesi geçici mezuniyet belgesini sahte olarak tanzim edip, ele geçirilemeyen bu sahte belgenin fotokopisi ile Turgutlu Belediyesine başvurduğu, iş başvurusunun kabul edildiği ve bu tarihten itibaren kurum bünyesinde 2013 yılına kadar sözleşmeli personel olarak çalıştığı, 2013 yılında devlet memuru kadrosuna geçiş yaparken önceden hazırlamış olduğu sahte geçici mezuniyet belgesi fotokopisini noterde onaylatıp, bunun da fotokopisini çekerek kuruma ibraz ettiği, bu suretle kurumdan 306.113,44 TL maaş alarak menfaat temin ettiği iddia olunan olayda;
+1- Dolandırıcılık suçundan kurulan beraat hükmüne dair katılan ... Üniversitesi Rektörlüğü vekili tarafından yapılan itirazların incelenmesinde;
+Sanığa yüklenen dolandırıcılık suçunun doğrudan zarar göreninin ... olduğu, bu suçtan doğrudan doğruya zarar görmeyen Dumlupınar Üniversitesi Rektörlüğü’nün kamu davasına katılma hakkı bulunmadığı ve usulsüz verilmesinden dolayı hukuken geçersiz olan katılma kararının hükmü temyiz etme yetkisi vermeyeceğinden bu suç yönünden mevcut temyiz isteminin gibi 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 317. maddesi uyarınca REDDİNE,
+2- Resmi belgede sahtecilik suçundan kurulan beraat hükmünün incelenmesinde;
+Sanığın sahte olarak oluşturduğu mezuniyet belgesi fotokopisinin Turgutlu 3. Noterliğinde onaylandığı ve her ne kadar belediyeye noter onaylı suretinin de fotokopisinin verilmiş olmasına karşın ilgili noterlikten noter belgesi aslının temin edildiği ve mahkemede incelenerek iğfal kabiliyetinin mevcut olduğu tespit edildiği, bu kapsamda sahte olarak ilgili kuruma verilen mezuniyet belgesinin aslının değil ama noter onay aslının dosyada bulunması karşısında, resmi belgede sahtecilik suçunun yasal unsurlarının oluşmasına rağmen mahkumiyeti yerine beraatine hükmedilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 01/12/2020 tarihinde oybirliğiyle karar verildi.
