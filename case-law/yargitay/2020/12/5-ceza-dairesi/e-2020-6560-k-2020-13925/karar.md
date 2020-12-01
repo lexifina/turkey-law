@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2020/6560 E. , 2020/13925 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma ve terör örgütü propagandası yapmak suçlarından sanık ... hakkında yapılan yargılama sırasında; ... 2. Ağır Ceza Mahkemesiyle ... Çocuk Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Her iki mahkemece verilen görevsizlik kararlarının niteliği itibariyle yetkisizlik kararları olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Çocuk Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Ağır Ceza Mahkemesinin 23/09/2020 gün ve 2020/224 E. 2020/250 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/12/2020 tarihinde oy birliğiyle karar verildi.
