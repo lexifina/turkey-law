@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/4203 E. , 2020/13911 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında;...7. Ağır Ceza Mahkemesi,...27. Asliye Ceza Mahkemesi ve ... Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki ve görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 18/06/2019 gün ve 2019/234 E. 2019/239 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/12/2020 tarihinde oy birliğiyle karar verildi.
