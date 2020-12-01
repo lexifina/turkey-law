@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2019/665 E. , 2020/7902 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki rücuen tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkili şirket tarafından iş yeri sigorta poliçesi ile sigorta edilen iş yerinin 28/05/2012 tarihinde davalıların maliki bulunduğu binaya ait çatıdan sızan sular nedeniyle su hasarına maruz kaldığını, yaptırılan ekspertiz incelemesi neticesinde, 72 nolu kısım dükkan çatısının yağmur suyu oluklarının tıkanması nedeniyle yağan yağmurdan dolayı çatıda biriken suların sızması sonucu iş yerinin muhtelif yerlerinde bulunan emtiaların hasar gördüğü ve 16.609,90 TL miktarında hasar oluştuğu, bu hasar bedelinin 22/11/2012 tarihinde sigortalıya ödendiğini belirterek ödenen zararın rücuen bina maliki davalılardan tahsilini talep etmiştir.
+Davalılar vekili, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, toplanan deliller ve benisenen bilirkişi raporuna göre dava konusu binanın davacının sigortalısı şirkete kiraya verildiği, yağmur oluklarının bakımının ve birikmiş olan yaprak ile pisliklerin temizlenmesinin kiracı tarafından günlük veya kısa sürelerde kontrol edilerek temizlenmesi ile kiralananın olağan kullanımı için gerekli temizlik ve bakım giderlerinin kiracı tarafından karşılanması gerektiği gerekçesi ile davanın reddine karar verilmiş; hüküm, davacı vekilince temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde, oluşa uygun olarak düzenlenen uzman bilirkişi raporunun hükme esas alınmasında bir usulsüzlük bulunmamasına göre, davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 18,50 TL kalan onama harcının temyiz eden davacıdan alınmasına 01/12/2020 gününde oybirliğiyle karar verildi.
