@@ -1,0 +1,17 @@
+7. Ceza Dairesi 2018/7161 E. , 2020/17824 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Katılan EPDK vekilinin temyizinin sanık ... hakkında kurulan beraat hükmü ile sınırlı olduğu gözetilerek, sanıklar ... ve ... müdafiileri ile EPDK vekilinin bu yöndeki temyizine hasren yapılan incelemede;
+I- Sanık ... hakkında kurulan beraat hükmüne yönelik temyiz isteminin incelenmesinde;
+UYAP'tan alınan güncellenmiş nüfus kayıt örneğinden sanığın hükümden sonra 08/07/2020 tarihinde öldüğü anlaşıldığından, 5237 sayılı TCK'nun 64. maddesi uyarınca kamu davasının düşürülmesi hususunun mahallince değerlendirilmesinin gerekmesi,
+Bozmayı gerektirmiş, katılan EPDK vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA,
+II- Sanıklar ... ve ... hakkında kurulan mahkumiyet hükmüne yönelik temyiz istemlerinin incelenmesinde;
+Suç tarihi ve ele geçen eşyanın niteliğine göre sanıkların eyleminin 5015 sayılı Yasanın Ek 5/1. maddesi kapsamında kaldığı, ancak suç tarihinden sonra 11/04/2013 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6455 sayılı Yasa ile 5015 sayılı Yasanın Ek 5/1. maddesinin yürürlükten kaldırılarak atılı suça ilişkin düzenlemenin 5607 sayılı Yasanın 3/11 ve 3/12. maddeleri kapsamı içine alındığı ve halen
+yürürlükte bulunan 6545 sayılı Yasa ile değişik 3/11 ve 3/12. maddeleri ile de aynı düzenlemenin korunduğu cihetle,
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanıklar lehine hükümler içermesi, yine 7242 sayılı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla,
+Suç tarihinde yürürlükte olan 5015 sayılı Yasa ile 6545 ve 7242 sayılı Yasalar ile değiştirilen 5607 sayılı Yasanın ilgili hükümleri (5607 sayılı Yasanın 3/11. maddesinin yollamasıyla 3/5, 3/10, 3/2, 4/8, 5/2 maddeleri) somut olaya uygulanarak belirlenen sonuç cezalar karşılaştırılmak suretiyle sanıkların hukuki durumunun tayin ve takdiri ile 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+Kabule göre de;
+Dairemizin 13/04/2016 tarihli bozma ilamına konu mahkemenin 2011/342 Esas- 2013/282 Karar sayılı kararının sanıklar müdafileri tarafından temyiz edildiği ve daha önceki hükümde verilen hapis ve adli para cezası miktarı yönüyle sanıkların CMUK'nun 326/son maddesi uyarınca kazanılmış hakkı olduğu gözetilmeden sanıklar hakkında fazla hapis ve adli para cezasına hükmolunması,
+Bozmayı gerektirmiş, sanıklar ... ve ... müdafiilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 01/12/2020 tarihinde oy birliğiyle karar verildi.
