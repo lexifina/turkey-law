@@ -1,0 +1,9 @@
+(Kapatılan)3. Ceza Dairesi 2020/13987 E. , 2020/17698 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+1) Katılanın yaralanmasına ilişkin Akhisar Devlet Hastanesinin 15.01.2014 tarihli geçici raporunda ''Burun sırtında deformasyon mevcut, krepitasyon mevcut ödem mevcuttur, osnazalde fraktür mevcuttur, bu fraktür vücut fonksiyonlarını etkileme açısından 1. Derece fraktürdür, basit tıbbü müdahale ile giderilemez'' rapor edildiği, alınan raporun Adli Tıp kriterlerine uygun olmadığı ve rapor içeriğinin yetersiz olduğu anlaşılmakla, katılana ait tüm film, grafi, hastane evrakları ve tüm tedavi evraklarının en yakın Adli Tıp Şube Müdürlüğüne sevki ile yaralanmasına ilişkin 5237 sayılı TCK'nin 86. ve 87. maddelerinde belirlenen ölçütlere göre kesin raporun alınarak sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması,
+2) Kasti suçtan verilen hapis cezasına mahkumiyetin kanuni sonucu olarak, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme uygun olarak BOZULMASINA, CMUK'un 326/ son maddesi gereğince sanığın kazanılmış hakkının dikkate alınmasına, 01.12.2020 gününde oy birliğiyle karar verildi.
