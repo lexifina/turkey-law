@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2020/534 E. , 2020/6627 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 53/1-2-3, 58/6. maddeleri uyarınca 1 yıl 8 ay mahkumiyetine yönelik istinaf başvurusunun esastan reddine dair İzmir Bölge Adliye Mahkemesi 19. Ceza Dairesi kararının temyiz istemi üzerine, temyiz talebi konusunda karar verilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına tevdiine dair ek karar
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hükmün istinaf başvurusunun esastan reddine dair kararın sanık müdafii tarafından temyiz istemi üzerine, temyiz talebi hususunda karar verilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına tevdiine dair ek karar incelenerek gereği düşünüldü:
+Sanık hakkında trafik güvenliğini tehlikeye sokma suçu yönünden hükmolunan cezanın türü ve miktarı gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adlî para cezalarına karşı istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanık müdafiinin temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİNE; 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 8. maddesi ile değişik 304/2-a. maddesi uyarınca, dosyanın gereği için İzmir 9. Asliye Ceza Mahkemesine; kararın bir örneğinin de İzmir Bölge Adliye Mahkemesi 19. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 01.12.2020 tarihinde oybirliğiyle karar verildi.
