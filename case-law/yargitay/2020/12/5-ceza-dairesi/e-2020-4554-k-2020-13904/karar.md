@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/4554 E. , 2020/13904 K.
+
+"İçtihat Metni"Banka veya kredi kartlarının kötüye kullanılması suçundan sanık ... hakkında yapılan yargılama sırasında; ... 6. Asliye Ceza Mahkemesiyle ... 14. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; ... 41. Asliye Ceza Mahkemesinin yetkisizlik kararı üzerine dosyayı ele alan ... 6. Asliye Ceza Mahkemesince verilen yetkisizlik kararı ile dosyanın ... Nöbetçi Asliye Ceza Mahkemesine gönderildiği, dosyayı ele alan ... 14. Asliye Ceza Mahkemesince usulüne uygun verilmiş yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki uyuşmazlığı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 01/12/2020 tarihinde oy birliğiyle karar verildi.
