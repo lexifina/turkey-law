@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/4557 E. , 2020/13901 K.
+
+"İçtihat Metni"Karşılıksız çek düzenleme suçundan sanık ... hakkında yapılan yargılama sırasında; ... 20. İcra Ceza Mahkemesiyle ... 3. İcra Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. İcra Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 20. İcra Ceza Mahkemesinin 08/11/2019 gün ve 2019/28 E. 2019/26 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 01/12/2020 tarihinde oy birliğiyle karar verildi.
