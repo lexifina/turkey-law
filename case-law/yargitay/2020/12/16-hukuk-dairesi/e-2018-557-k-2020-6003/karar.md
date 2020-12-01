@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2018/557 E. , 2020/6003 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Yargıtay bozma ilamında özetle; "Sair temyiz itirazlarının yerinde olmadığı belirtildikten sonra, tarafların müşterek murisin mirasçıları oldukları, dosya kapsamından kendilerinden başka mirasçıların da olduğunun anlaşıldığı belirtilerek, mahkemece müşterek murisin veraset ilamının getirtilerek davacıların davasının miras payları oranında kabulüne, kalan payların davalı üzerinde bırakılmasına karar verilmesi" gereğine değinilmiştir. Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, çekişmeli 149 ada 2 parsel sayılı taşınmazla ilgili tespitin iptali ile davacılar tarafından ibraz edilen veraset ilamı doğrultusunda ... 'un mirası 70 pay kabul edilerek 10'ar payının davacılar adına, geriye kalan payların ise davalı adına kayıt ve tesciline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı fazla yatırılan bakiye temyiz karar harcının temyiz edene iadesine, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 01.12.2020 gününde oybirliği ile karar verildi.
