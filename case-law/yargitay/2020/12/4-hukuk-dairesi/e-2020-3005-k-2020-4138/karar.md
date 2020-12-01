@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2020/3005 E. , 2020/4138 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 12/12/2011 gününde verilen dilekçe ile el konulan paraya faiz istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın mahkememizin 2016/343-2017/227 karar sayılı 11/05/2017 tarihli kararında direnilmesine, dosyanın Yargıtay Hukuk Genel Kuruluna gönderilmesine dair verilen 20/02/2020 günlü kararın Yargıtayca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava; faiz alacağı istemine ilişkindir. Mahkemece kurulan hükmün, Dairemizce bozulması üzerine, ilk derece mahkemesinin kararında direnmesi nedeniyle dava dosyası 02/12/2016 tarihinde yürürlüğe giren 6763 sayılı Kanunun 45. maddesi ile 6100 sayılı HMK'na eklenen geçici 4/1. maddesi uyarınca yerel mahkeme tarafından Dairemize gönderilmiştir.
+Dairemizin 14/12/2017 gün, 2017/4260 esas ve 2017/8313 karar sayılı bozma ilamında düzeltilecek bir husus bulunmadığı ve ilk derece mahkemesi direnme kararının yerinde olmadığı anlaşıldığından, 6763 sayılı Kanunun 45. maddesi ile 6100 sayılı HMK'ya eklenen geçici 4/4 madde ve fıkrası gereğince dosyanın temyiz incelemesi yapılmak üzere Yargıtay Hukuk Genel Kuruluna gönderilmesine 01/12/2020 gününde oy birliğiyle karar verildi.
