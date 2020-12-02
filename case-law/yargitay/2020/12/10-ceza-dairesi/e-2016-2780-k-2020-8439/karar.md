@@ -1,0 +1,25 @@
+10. Ceza Dairesi 2016/2780 E. , 2020/8439 K.
+
+"İçtihat Metni"Mahkeme : CEYHAN 1. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+
+1- Sanıklar; ...,...,... hakkında uyuşturucu madde ticareti yapma suçundan kurulan mahkûmiyet hükümlerinin temyiz incelenmesinde:
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; sanıklar müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle, ancak;
+1-) Üretimi, bulundurulması, kullanılması, taşınması, alım ve satımı suç oluşturan uyuşturucu maddenin TCK'nın 54/4. maddesi gereğince müsaderesi yerine TCK'nın 54/1. maddesi gereğince müsaderesine karar verilmesi,
+2-) Hükmedilen gün para cezalarının, adli para cezasına çevrilmesine karar verilmesi sırasında 5237 sayılı TCK’nın 52/2. maddesi yerine TCK'nın 52/1 maddesinin yazılması suretiyle 5271 sayılı CMK’nın 232/6. maddesine aykırı davranılması,
+3-) Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve 7242 sayılı Kanunla yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Kanuna aykırı, sanıklar müdafilerinin temyiz itirazları bu nedenle yerinde olduğundan, hükümlerin BOZULMASINA, ancak bu durumların yeniden duruşma yapılmaksızın düzeltilmesi mümkün bulunduğundan;
+1-) Hüküm fıkrasının müsadereye ilişkin bölümünden "TCK'nın 54/1 maddesi" ibaresinin çıkarılarak, yerine "TCK'nın 54/4. maddesi" ibaresinin eklenmesi,
+2-) Hükmün gün adli para cezasının paraya çevrildiği bölümde bulunan "TCK’nun 52/1. maddesi" ibaresinin çıkarılarak yerine "TCK'nın 52/2. maddesi" ibaresinin yazılması,
+3- TCK'nın 53. maddesinin uygulanması ile ilgili bölümün hüküm fıkrasından çıkarılması ve yerine “Anayasa Mahkemesinin 08.10.2015 tarihli iptal kararı ile 7242 sayılı Kanunla yapılan değişiklikler sonrası oluşan durumuna göre, sanıklar hakkında TCK'nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına” ibaresinin yazılması,
+Suretiyle hükmün DÜZELTİLEREK ONANMASINA,
+2-) Sanık ... hakkında uyuşturucu madde ticareti yapma suçundan kurulan mahkûmiyet hükmünün temyiz incelenmesinde:
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdani kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenin dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1-) Olay tutanağı içeriği, tutanak mümzinin beyanı ve sanıkların savunmalarına göre olay tarihinde kolluk görevlileri rutin devriye görevlerini ifa ettikleri sırada Tem Otoyolu üzerinde faaliyet gösteren ... Dinlenme Tesislerinde ... plakalı aracın park halinde olduğunun görülmesi üzerine aracın yanına gittikleri araç içinde sadece sanık ...’in bulunduğu arka koltukta şüpheli paketlerin görülmesi üzerine önleme arama kararına istinaden araçta yapılan aramada net 5 kilo 130 gram esrarın ele geçtiği sanık ... ile yapılan ön mülakatta suça konu uyuşturucu maddeyi yine aynı tesis içinde lastikçinin önünde oturan sanık ... ile birlikte Diyarbakır’dan Ankara'ya sevk ettiklerini beyan ettiği kolluk görevlilerini gören ...’un ise Otabana doğru koşarak diğer sanıklar ...,...’in içinde bulunduğu ... plakalı araca binip ile olay yerinden kaçmaya çalışırken yakalandıkları somut olayda; araçta yapılan arama sırasında olay yerinde bulunmayan ve aleyhinde yeterli delil bulunmadığı aşamada diğer sanık ...’un suçla ilgisini açıklayıp, suçunun ortaya çıkmasına yardım ve hizmet etmesi nedeniyle sanık hakkında, TCK'nın 192/3. maddesinde düzenlenen etkin pişmanlık hükümlerinin uygulanması gerektiğinin gözetilmemesi,
+2-) Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün BOZULMASINA,
+02.12.2020 tarihinde oy birliği ile karar verildi.
