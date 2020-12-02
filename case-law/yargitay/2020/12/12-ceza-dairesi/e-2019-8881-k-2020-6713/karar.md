@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2019/8881 E. , 2020/6713 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/1, 53/1, 53/6, 63. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre; sanık müdafinin alt sınırdan ceza verilmesi gerektiğine ilişkin temyiz itirazlarının reddine, ancak;
+1-Sanığın idaresindeki kamyonet ile gece vakti, meskun mahalde, saat 20:30 sıralarında, aydınlatma olmayan 5.50 metre genişliğindeki iki yönlü yolda seyir halinde iken, yolun toprak banket kısmında araç ile aynı yönde yürüyen yayaya fren izi olmadan çarptığı, çarpmadan sonra 26 metre lastik izi ile yolun sol tarafına yönelerek yol dışında kaldığı olayda; sanığın olaydan 2 saat 12 dakika sonra, saat 22:42'de alınan raporda, 85,62 promil alkollü olduğunun tespit edildiği, Adli Tıp Kurumu 5. İhtisas Dairesi uygulamalarına göre her saat başı alkol miktarının 0,15 promil düştüğü dikkate alındığında, kaza saatinde yaklaşık 118, 62 promil alkollü araç kullandığı tespit edilen sanık hakkında bilinçli taksirin koşullarının oluştuğu ve bu nedenle cezasında TCK'nın 22/3. maddesi gereğince arttırım yapılması gerektiğinin gözetilmemesi;
+2-5237 sayılı TCK'nın 53/6. maddesinde, belli bir meslek veya sanatın ya da trafik düzeninin gerektirdiği dikkat ve özen yükümlülüğüne aykırılık dolayısıyla işlenen taksirli suçtan mahkûmiyet hâlinde, üç aydan az ve üç yıldan fazla olmamak üzere, bu meslek veya sanatın icrasının yasaklanmasına ya da sürücü belgesinin geri alınmasına karar verilebileceği düzenlenmiş olup, aynı Kanunun 3/1. maddesi uyarınca tayin olunacak güvenlik tedbirinin süresinin, fiilin ağırlığı ile orantılı, adalet ve hakkaniyet kurallarına uygun olacak şekilde belirlenmesi gerektiği gözetilmeden, sürücü belgesinin asgari hadden çok fazla uzaklaşmak suretiyle 3 yıl süre ile geri alınmasına karar verilmesi;
+3-5237 sayılı TCK'nın 53/1. maddesindeki hak yoksunluklarının taksirli suçlarda uygulama olanağı bulunmadığı gözetilmeden, sanık hakkında anılan madde ile hak yoksunluğuna hükmedilmesi,
+Kanuna aykırı olup, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, ceza miktarı yönünden CMUK'un 326/son maddesi gereğince kazanılmış hakkının saklı tutulmasına 02.12.2020 tarihinde oybirliğiyle karar verildi.
