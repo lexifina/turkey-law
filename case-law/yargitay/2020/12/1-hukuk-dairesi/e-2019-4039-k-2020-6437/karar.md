@@ -1,0 +1,8 @@
+1. Hukuk Dairesi 2019/4039 E. , 2020/6437 K.
+
+"İçtihat Metni"MAHKEMESİ:... BÖLGE ADLİYE MAHKEMESİ 1. HUKUK DAİRESİ
+DAVA TÜRÜ: TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada;Davacı, miras bırakanı babası ...’ın 2204 ada 4 parsel sayılı taşınmazını mirastan mal kaçırma amacıyla davalı oğluna satış suretiyle devrettiğini, temlikin muvazaalı olduğunu ileri sürerek davalı adına olan tapu kaydının iptali ile miras payı oranında adına tescilini istemiştir.Davalı, miras bırakanın mal kaçırma kastı ile hareket etmediğini, denkleştirme kastı ile diğer mirasçılara da kazandırımlarda bulunduğunu, çocukluğundan beri miras bırakanla birlikte çalıştığını, miras bırakanın tüm bakımı ile ilgilendiği için temlikin minnet borcu ile yapıldığını belirterek davanın reddini savunmuştur.Mahkemece, miras bırakanın denkleştirme kastı ile hareket ettiği, mal kaçırma kastının bulunmadığı gerekçesiyle davanın reddine ilişkin verilen karara karşı davacının yaptığı istinaf başvurusu ... Bölge Adliye Mahkemesi 1.Hukuk Dairesi tarafından esastan reddedilmiştir. Karar, davacı tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...'un raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+KARAR-
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre; davacının yerinde bulunmayan temyiz itirazının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı 545.60. TL fazla yatırılan peşin harcın temyiz eden davacıya iadesine, 02.12.2020 tarihinde oybirliğiyle karar verildi.
