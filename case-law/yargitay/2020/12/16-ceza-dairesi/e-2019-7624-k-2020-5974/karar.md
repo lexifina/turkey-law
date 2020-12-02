@@ -1,0 +1,17 @@
+16. Ceza Dairesi 2019/7624 E. , 2020/5974 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : 3713 sayılı Kanunun 7/1 maddesi delaletiyle TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62, 53, 58/9, 63 maddeleri gereğince mahkumiyetine dair istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1- Yargıtay Ceza Genel Kurulu tarafından onanarak kesinleşen Dairemizin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 Esas, 2017/3 sayılı kararında "Bylock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle; örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının, her türlü şüpheden uzak, kesin kanaate ulaştıracak teknik verilerle tespiti halinde, kişinin örgütle bağlantısını gösteren delil olduğu"nun kabul edildiği dikkate alınarak, somut olayda sanığın ByLock kullanıcısı olup olmadığının suç vasfının tayini açısından belirleyici nitelikte olması karşısında, ayrıntılı ByLock tespit ve değerlendirme tutanağının dosyaya getirtilmesi, tespit ve değerlendirme raporunun temin
+edilememesi halinde sanığın teknik olarak bu programı kullanıp kullanmadığının tespiti açısından HIS (CGNAT) ve HTS kayıtları üzerinde uzman bilirkişiye inceleme yaptırılarak rapor aldırılması, temyiz aşamasında dosya kapsamına alınan başka dosya şüphelisi Muhammed Yağız’ın ifade tutanağı ile UYAP’ta oluşturulan örgütlü suçlar bilgi bankasında sanık hakkında bilgi ve beyan olup olmadığı araştırılarak varsa beyanların aslı veya onaylı suretlerinin getirtilmesi, gerekirse tanık olarak dinlenmeleri sağlanması, tüm bu delillerin CMK’nın 217. maddesi uyarınca duruşmada sanık ve müdafiine okunup diyecekleri sorulduktan sonra sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken yetersiz belgelere dayanarak eksik araştırma ile yazılı şekilde hüküm kurulması,
+2- Kabul ve uygulamaya göre;
+a. Suç ve cezaların şahsiliği ilkesi uyarınca, sanığın eşinin bylock kullanıcısı olmasının sanık yönünden örgütle bağını gösterir husus olarak kabul edilemeyeceğinin gözetilmemesi,
+b. Dairemizin 24.04.2017 tarih 2015/3 esas, 2017/3 karar sayılı ilk derece kararında ve 14.07.2017 tarih 2017/1443 - 4758 sayılı ilamında açıklandığı üzere, silahlı terör örgütü olduğuna karar verilen FETÖ/PDY yapılanmasına üyelikten hüküm verilirken, hükümde silahlı terör örgütlerine uygulama imkanı bulunmayan 3713 sayılı Kanunun 7/1 maddesinin atıf maddesi olarak gösterilmesi,
+c. TCK’nın 53/1. maddesinin b bendindeki hak yoksunluğuna karar verilmediğinin gözetilmemesi,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Manisa 3. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.12.2020 tarihinde oybirliğiyle karar verildi.
