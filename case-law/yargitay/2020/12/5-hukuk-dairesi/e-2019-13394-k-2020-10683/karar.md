@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2019/13394 E. , 2020/10683 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 5. Hukuk Dairesince istinaf isteminin kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca düzeltilerek esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekillerince yapılan istinaf başvurusu sonucunda ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince HMK'nun 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı kaldırılarak yeniden esas hakkında karar verilmiş olup; hüküm davacı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; kapama zeytin bahçesi niteliğindeki ... ili, ... ilçesi, ... mahallesi, ... parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-f maddesi uyarınca gelir metodu esas alınarak değer biçilmesinde isabetsizlik görülmemiştir. Ancak;
+İlk derece mahkemesince hüküm altına alınan 182.754,00 TL fark bedelin ilk derece mahkemesi kararı ile davalılara ödendiği anlaşıldığından, infazı mümkün olmayacak şekilde işletilecek yasal faizin davacı idareden tahsili ile kararın kesinleşmesine kadar üçer aylık vadeli hesapta nemalandırılmasına ve bedelin kararın kesinleşmesinden sonra davalıya ödenmesine karar verilmesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+... Bölge Adliye Mahkemesi 5. Hukuk Dairesinin 2019/2095E-4273K sayılı ilamının B-1 nolu bendinin ikinci paragrafındaki (işletilecek faizin davacı idareden tahsili ile kararın kesinleşmesine kadar üçer aylık vadeli hesapta nemalandırılmasına ve kararın kesinleşmesinden sonra) kelimelerinin hüküm fıkrasından çıkartılmasına,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi'ne GÖNDERİLMESİNE, 02/12/2020 gününde oybirliğiyle karar verildi.
