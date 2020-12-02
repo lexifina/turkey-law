@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/32380 E. , 2020/11681 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık, resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : Sanıklar hakkında atılı suçlardan ayrı ayrı;
+CMK 223/2-e maddesi uyarınca Beraat
+
+Nitelikli dolandırıcılık ve resmi belgenin düzenlenmesinde yalan beyan suçlarından sanık ...'ün, nitelikli dolandırıcılık suçundan ise sanıklar ... ve ... 'ün beraatlerine ilişkin hükümler katılan kurum vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Otobüs işletmesi faaliyeti yürüten sanık ...'ün, diğer sanıklar ... ve ...'ın söz konusu işletmede çalışmadıkları halde çalışıyorlarmış gibi sigortalı işe giriş bildirgesi düzenleyerek katılan kuruma ibraz ettiği, bu suretle sanıkların atılı suçları işlediklerinin iddia edildiği olayda;
+Suça konu iş yerinin gerçek bir iş yeri olması, sanığın Sosyal Güvenlik Kurumunun denetim imkanını ortadan kaldıracak mahiyette hileli bir hareketinin bulunmaması, kurumun kendisine bildirilen işyerlerini ve işe giriş bildirgelerini, belirtilen iş yerlerinde sigortalı çalışan olarak gösterilen kişilerin gerçekte bu iş yerlerinde çalışıp çalışmadığını, işyeri sahibinin bilgisi dahilinde olup olmadığını denetleme yetkisinin her zaman bulunması ve ayrıca oluşan kurum zararının sanıktan tahsilinin mümkün olması karşısında, sanıklara atılı suçların unsurları bakımından oluşmadıkları nazara alınarak, CMK 223/2-a maddesi uyarınca sanıkların ayrı ayrı beraatlerine karar verilmesi gerekirken, sanıkların üzerlerine atılı suçları işlediklerinin sabit olmadığı gerekçesiyle CMK'nun 223/2-e maddesi gereğince ayrı ayrı beraatlerine karar verilmesi,
+Kanuna aykırı olup, hükümlerin bu nedenle 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olap 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılanmayı gerektirmeyen bu hususta, aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasının 1. bendinin çıkartılarak yerine CMK'nın 223/2-a maddesi uyarınca “yasal unsurları oluşmadığından sanıkların atılı suçlardan beraatine” ibaresinin eklenmesi suretiyle hükümlerin DÜZELTİLEREK ONANMASINA, 02/12/2020 tarihinde oybirliğiyle karar verildi.
