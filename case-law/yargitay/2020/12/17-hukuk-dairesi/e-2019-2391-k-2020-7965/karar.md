@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2019/2391 E. , 2020/7965 K.
+
+"İçtihat Metni"Davacılar ..., ..., ... ile davalılar ..., ..., ... Sigorta A.Ş. aralarındaki dava hakkında ... 2. Asliye Ticaret Mahkemesinden verilen 22/12/2015 gün ve 2014/1017 E.- 2015/814 K. sayılı hükmün Dairenin 24/12/2018 gün ve 2016/3970 E. - 2018/12632 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davalı ... Sigorta A.Ş. tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00 TL para cezasının davalı ... Sigorta A.Ş.'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 20,80 TL kalan red harcının karar düzeltme isteyen davalı ... Sigorta A.Ş.'den alınmasına 02/12/2020 tarihinde oybirliğiyle karar verildi.
