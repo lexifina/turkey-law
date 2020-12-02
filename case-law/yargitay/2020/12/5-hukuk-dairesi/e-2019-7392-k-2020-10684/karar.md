@@ -1,0 +1,17 @@
+5. Hukuk Dairesi 2019/7392 E. , 2020/10684 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 6. Hukuk Dairesince istinaf isteminin davalı yönünden esastan reddine, davacı idare yönünden ise kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca düzeltilerek esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusu sonucunda ... Bölge Adliye Mahkemesi 6. Hukuk Dairesince HMK'nun 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında karar verilmiş, hüküm davacı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki ... ili, ... ilçesi, ... mahallesi, ... ada ... parsel sayılı taşınmazın zeminine 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsalin üstün ve eksik yönleri belirlenip kıyaslaması yapılarak; üzerindeki yapıya ise aynı kanunun 11/1-h maddesi uyarınca resmi birim fiyatları esas alınıp yıpranma payı düşülerek değer biçilmesine ve tespit edilen bedelin acele el koyma dosyasında ödenmesine hükmedilen kısmının hükmün kesinleşmesi beklenmeden, kalan kısmının ise Kamulaştırma Kanununun 7139 sayılı Kanun ile değişik 10. maddesi uyarınca karar kesinleştiğinde davalı tarafa ödenmek üzere bloke edilmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Dava konusu taşınmaz üzerindeki yapının değeri tespit edilirken, değerlendirme yılına ait Çevre ve Şehircilik Bakanlığı Yapı Yaklaşık Birim Maliyet Fiyatları uygulanması ile yetinilmesi gerekirken, yapı sınıfına ait değerlendirme yılındaki m² bedeline ayrıca endeks ilavesi suretiyle fazla bedele hükmedilmesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden;
+... Bölge Adliye Mahkemesi 6. Hukuk Dairesinin 2019/2038E-2019/2159K sayılı ilamının (A) bendinin;
+a- 2. ve 3. paragraflarındaki (76.283,83) rakamlarının hüküm fıkrasından çıkartılmasına, yerlerine (74.324,38) rakamının yazılmasına,
+b- 5. paragrafındaki (7.955,28) rakamının çıkartılmasına, yerine (5.995,83) rakamının yazılmasına,
+c- 7. paragrafındaki (7.928,58) rakamının çıkartılmasına, yerine (5.995,83) rakamının yazılmasına,
+ç- Ayrı bir bendi olarak (Davacı idare tarafından fazla depo edilen 1.959,45 TL'nin idareye iadesine,) cümlesinin yazılmasına,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi'ne GÖNDERİLMESİNE, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 02/12/2020 gününde oybirliğiyle karar verildi.
