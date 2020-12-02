@@ -1,0 +1,17 @@
+16. Ceza Dairesi 2020/2906 E. , 2020/5963 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Kamu kurum ve kuruluşlarının zararına dolandırıcılık, Resmi belgede sahtecilik, Silahlı terör örgütüne üye olma
+Hüküm : 1- Kamu kurum ve kuruluşlarının zararına dolandırıcılık ile resmi belgede sahtecilik suçlarından; CMK'nın 223/2-a gereğince ayrı ayrı beraati,
+2- TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62, 53, 58/9, 63 maddeleri gereğince mahkumiyet Kamu kurum ve kuruluşlarının zararına dolandırıcılık, resmi belgede sahtecilik ve silahlı terör örgütüne üye olma suçlarına ilişkin katılan ... vekilinin istinaf başvurusunun reddi,
+Silahlı terör örgütüne üye olma suçuna ilişkin sanık müdafiinin istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Sanık müdafiinin silahlı terör örgütüne üye olma suçuna ilişkin duruşmalı inceleme isteminin, İlk Derece Mahkemesinde, silahların eşitliği ve çelişmeli yargılama ilkesi doğrultusunda, savunmaya yeterli imkanın sağlanması ve bu hakkın etkin şekilde kullandırılmış olması, Bölge Adliye Mahkemesi ve temyiz denetiminde sınırsız şekilde yazılı savunma imkanının kullanılabilme olanağının bulunması
+karşısında savunma hakkının kısıtlanması söz konusu olmadığından, 01.02.2018 tarihli ve 7079 sayılı Kanunun 94. maddesi ile değişik CMK’nın 299/1. maddesi uyarınca takdiren REDDİNE,
+1- Kamu kurum ve kuruluşlarının zararına dolandırıcılık, resmi belgede sahtecilik ve silahlı terör örgütüne üye olma suçlarına ilişkin katılan ... vekilinin temyiz talebinin incelenmesinde;
+Resmi belgede sahtecilik suçuna yönelik katılan ... vekilinin istinaf başvurusunun reddine ilişkin Bölge Adliye Mahkemesi kararının CMK'nın 286/2-g maddesi gereğince kesin olup, temyizi kabil kararlardan olmadığı; kamu kurum ve kuruluşlarının zararına dolandırıcılık ve silahlı terör örgütüne üye olma suçlarının niteliği itibariyle suçtan doğrudan doğruya zarar görmeyen ve bu nedenle de davaya katılma hakkı bulunmayan ...’nın davaya katılmasına ilişkin verilen karar hukuki değerden yoksun olup hükmü temyiz yetkisi vermeyeceğinden CMK 296/1. maddesi gereğince temyiz talebinin REDDİNE,
+2- Silahlı terör örgütüne üye olma suçuna ilişkin sanık müdafiinin temyiz talebinin incelenmesinde;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu anlaşılmakla; sanık müdafiinin temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükmün ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Malatya 1. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Gaziantep Bölge Adliye Mahkemesi 18. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.12.2020 tarihinde oybirliğiyle karar verildi.
