@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2020/4930 E. , 2020/2451 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Görevi kötüye kullanma
+Hüküm : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanıklar hakkında görevi kötüye kullanma suçundan kamu davası açıldığı, 1163 sayılı Kooperatifler Kanununun Ek 2/son maddesi gereğince de ilgili Bakanlığın kooperatifler ve üst kuruluşlarının yönetim ve denetim kurulu üyeleri ile memurları hakkında görevlerine ilişkin olarak işledikleri suçlardan dolayı açılan kamu davalarına katılma hakkına sahip olduğu, bu itibarla CMK'nın 234/1-b maddesi gereğince kovuşturma evresinde sahip oldukları davaya katılma ve öteki haklarını kullanabilmeleri için Ulaştırma Bakanlığı ile S.S. ...Minibüs ve Otobüs Motorlu Taşıtlar Kooperatifinin dava ve duruşmalardan haberdar edilmeleri gerektiği, diğer yandan aynı Kanunun 260/1. maddesine göre kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği, ancak dosyada adı geçen Bakanlığın ve ilgili Kooperatifin duruşmadan haberdar edildiklerine ilişkin bilgi ve belgelere rastlanmadığının anlaşılması karşısında; evvela davanın ve hükmün ilgili Bakanlık ve Kooperatife bildirildiğini gösteren bilgi ve belgeler var ise dosya içine konulmasından, aksi halde anılan tebligat noksanlıklarının giderilmesi ile tebellüğ belgelerinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden, hükümlerin temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlenmesinden sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.12.2020 tarihinde oy birliğiyle karar verildi.
