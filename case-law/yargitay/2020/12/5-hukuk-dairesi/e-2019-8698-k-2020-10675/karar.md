@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2019/8698 E. , 2020/10675 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Taraflar arasındaki imar uygulamasına tabi tutulan taşınmaz ile uygulama sonucu verilen taşınmaz arasındaki bedel farkının tahsili davasından dolayı yapılan yargılama sonunda: Davanın yargı yolu nedeniyle dava şartı yokluğundan usulden reddine ilişkin ilk derece mahkemesinin kararına karşı davacı vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 14. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte ... 2. Asliye Hukuk Mahkemesinin 2018/327 E. - 2018/238 K. sayılı kararının Yargıtay'ca incelenmesi davacı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava; imar uygulamasına tabi tutulan taşınmaz ile uygulama sonucu verilen taşınmaz arasındaki bedel farkının tahsili istemlerine ilişkindir.
+İlk derece mahkemesince yargı yolu nedeniyle dava şartı yokluğundan usulden reddine ilişkin olarak verilen karara karşı, davacı vekilince yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 14. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, davacı vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; imar uygulamasına tabi tutulan taşınmaz ile uygulama sonucu tahsis edilen taşınmaz arasındaki değer farkı istemine dair uyuşmazlık idarenin işleminden kaynaklandığından, 11.02.1959 gün ve 17/15 sayılı Yargıtay İçtihadı Birleştirme Kararı uyarınca bu hususta açılan davanın idari yargıda görülmesi gerektiği gözetilerek davanın yargı yolu nedeniyle usulden reddine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince, ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 02/12/2020 gününde oybirliğiyle karar verildi.
