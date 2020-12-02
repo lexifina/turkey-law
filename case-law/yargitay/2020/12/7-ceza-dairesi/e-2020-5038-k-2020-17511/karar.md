@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2020/5038 E. , 2020/17511 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I. Katılan ... İdaresi vekilinin temyiz talebinin incelemesinde;
+Katılan vekilinin 11.11.2014 tarihinde usulüne uygun tebliğ edilen hükmü CMUK'nun 310/1. maddesinde öngörülen 1 haftalık yasal süresinden sonra 10.04.2018 tarihinde temyiz ettiği anlaşılmakla, katılan ... İdaresi vekilinin temyiz talebinin 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE,
+II. Sanık hakkındaki mahkumiyet kararına yönelik sanık ile müdafiinin ve nakil aracının müsaderesi kararına yönelik malen sorumlu vekilinin temyiz talebinin incelenmesinde;
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasa'ya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+Bozmayı gerektirmiş, sanık ile müdafiinin ve malen sorumlu vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 02.12.2020 tarihinde oy birliğiyle karar verildi.
