@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2020/5140 E. , 2020/19012 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Sanığa yüklenen 6136 sayılı Kanuna muhalefet suçu için yasa maddesinde öngörülen cezaların türü ve üst sınırı itibariyle tabi olduğu 765 sayılı TCK.nın 102/4 ve 104/2. maddelerinde belirlenen 7.5 yıllık olağanüstü dava zamanaşımının, hükmün açıklanmasının geri bırakılması nedeniyle durduğu süre de hesap edilerek, suç tarihi olan 30.11.2002 tarihinden son hüküm tarihine kadar gerçekleştiği anlaşılmakla; Cumhuriyet Savcısının temyiz itirazları bu nedenle yerinde görülmekle sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle TCK.nın 102/4, 104/2 ve CMK.nın 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE, emanetin 2002/66 sırasında kayıtlı muştanın 765 sayılı TCK.nın 36. maddesi uyarınca müsaderesine, 03.12.2020 gününde oybirliğiyle karar verildi.
