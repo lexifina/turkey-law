@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "10. Daire",
+  "chamber_as_listed": "10. Daire",
+  "esas_no": "2015/433",
+  "karar_no": "2020/5762",
+  "decision_date": "2020-12-03",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=653849100",
+  "source_id": "653849100",
+  "source_sha256": "533fb5e9ff4844d398dce765f77867ea106573b08bc75ea98c512d1d6ffd5677",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:653849100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
