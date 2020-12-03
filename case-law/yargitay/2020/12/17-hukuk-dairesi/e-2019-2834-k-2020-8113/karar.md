@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2019/2834 E. , 2020/8113 K.
+
+"İçtihat Metni"Davacılar ..., ..., ... ile davalılar ..., ... Sigorta A.Ş. (devredilen ... Sigorta A.Ş.), ... Tekstil San. ve Tic. A.Ş. arasındaki dava hakkında ... Asliye Ticaret Mahkemesinden verilen 06/05/2015 gün ve 2014/214-2015/381 sayılı hükmün Dairenin 02/10/2018 gün 2015/14356 2018/8457 E-K sayılı kararı ile bozulmasına karar verilmiş olup, davalılar ... vekili ve ... Tekstil San. ve Tic. ...vekili tarafından süresi içinde kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK'nın geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK'un 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00'er TL para cezasının davalılar ... ve ... Tekstil San. ve Tic. A.Ş.'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda yazılı 71,70 TL tashihi karar peşin harcının karar düzeltme isteyen davalılar ... ve ... Tekstil San. ve Tic. A.Ş.'e geri verilmesine 03/12/2020 tarihinde oybirliğiyle karar verildi.
