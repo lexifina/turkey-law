@@ -1,0 +1,16 @@
+Danıştay 5. Daire Başkanlığı 2020/5626 E. , 2020/5563 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2020/5626
+Karar No : 2020/5563
+
+GÖNDERME KARARI
+
+İstanbul İli, … İlçe Emniyet Müdürlüğü Önleyici Hizmetler Büro Amirliği'nde polis memuru olarak görev yapan davacı … tarafından, Emniyet Teşkilatı Disiplin Tüzüğü'nün 13. maddesi uyarınca "6 ay kısa süreli durdurma" cezası ile cezalandırılmasına ilişkin İstanbul İl Polis Disiplin Kurulu'nun … tarih ve … sayılı kararının iptali istemiyle … Valiliğine karşı açılan davada dava konusu işlemin iptali yolunda verilen … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının onanmasına dair Danıştay Beşinci Dairesinin 28/01/2020 tarih ve E:2016/17601, K:2020/345 sayılı kararının düzeltilmesinin istenilmesi üzerine dava dosyası incelenerek gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun, tarafların kişilik veya niteliğinde değişiklik olması halinde yapılması gereken usuli işlemleri düzenleyen 26. maddesinin birinci fıkrasında; dava esnasında ölüm veya herhangi bir sebeple tarafların kişilik veya niteliğinde değişiklik olursa, davayı takip hakkı kendisine geçenin başvurmasına kadar; gerçek kişilerden olan tarafın ölümü halinde, idarenin mirasçılar aleyhine takibi yenilemesine kadar dosyanın işlemden kaldırılmasına ilgili mahkemece karar verileceği kuralına yer verilmiştir.
+Dosyanın incelenmesinden; temyize konu ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla dava konusu işlemin iptaline karar verildiği, Danıştay Beşinci Dairesinin 28/01/2020 tarih ve E:2016/17601, K:2020/345 sayılı kararıyla İdare Mahkemesi kararının onandığı, anılan kararın davalı idare tarafından 10/06/2020 tarihinde düzeltilmesinin istenildiği, buna ek olarak UYAP kayıtlarına göre davacının 13/09/2020 tarihinde vefat ettiği anlaşılmıştır.
+Davanın konusunu, İstanbul İli, … İlçe Emniyet Müdürlüğü Önleyici Hizmetler Büro Amirliği'nde polis memuru olarak görev yapan davacının, Emniyet Teşkilatı Disiplin Tüzüğü'nün 13. maddesi uyarınca "6 ay kısa süreli durdurma" cezası ile cezalandırılmasına ilişkin İstanbul İl Polis Disiplin Kurulu'nun … tarih ve … sayılı kararının iptali istemi oluşturmakta olup, davanın sonuçları bakımından davacının mirasçılarının davayı takip hakkının bulunması nedeniyle, İdare Mahkemesince, yukarıda anılan 2577 sayılı Kanun'un 26. maddesi hükmü çerçevesinde gerekli usul işlemleri yapılarak bir karar verilmesi gerekmektedir.
+Diğer bir anlatımla, Mahkemece, davalının mirasçılar aleyhine takibi yenilemesine kadar kararın düzeltilmesi istemine ilişkin dosyanın işlemden kaldırılmasına karar verilmelidir. Bunun için dosyanın yeniden esas defterine kaydedilmesine de gerek bulunmamakta olup, karar düzeltme defterine kayıt düşüldükten sonra verilecek karara dosyanın önceki esas ve karar numaralarının yazılması yeterli sayılmalıdır. Davalı idareye tebliğ edilecek bu karardan sonra, davalı idarenin, vefat eden davacının mirasçıları aleyhine takibi yenilemesi halinde, dosyanın tekemmül ettirilerek karar düzeltme incelemesi için Danıştay'a gönderileceği; aksi halde makul bir sürenin dolmasından sonra dosyanın kesinleşmiş dosyalarla birlikte arşive kaldırılacağı tabiidir.
+Açıklanan nedenlerle; dosyanın 2577 sayılı Kanunun 26/1. maddesi uyarınca işlem yapılmak üzere … İdare Mahkemesine gönderilmesine, 03/12/2020 tarihinde oybirliğiyle karar verildi.
