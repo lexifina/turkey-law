@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2020/5156 E. , 2020/8049 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı itirazın kısmen kabulüne dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalının trafik sigortacısı olduğu araç ile müvekkili ...’nın içinde yolcu olarak bulunduğu aracın karıştığı trafik kazası neticesinde yaralandığını belirterek, fazlaya ilişkin hakkı saklı kalmak kaydıyla şimdilik 10.000,00 TL talep etmiş, talebini 65.687,15 TL’ye yükseltmiştir.
+Davalı vekili, başvurunun reddini savunmuştur.
+Sigorta Hakem Heyeti tarafından, iddia, savunma, yapılan yargılama ve toplanan delillere göre; başvurunun kabulüne karar verilmiş; karara davalı vekilin tarafından itiraz edilmiştir.
+Sigorta İtiraz Hakem Heyeti tarafından itirazın itirazın kısmen kabulü ile 43.740,43 TL bakiye sürekli iş göremezlik taz 13.12.2017 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... şirketinden alınarak başvurana ödenmesine, fazlaya ilişkin 21.946,72 TL istemin reddine dair karar, davalı vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi tazminat istemine ilişkindir.
+Somut olayda, Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından, 43.740,43 TL tazminatın davalıdan tahsiline ve kendisini vekille temsil ettiren davacı yararına toplam 5.161,45 TL vekalet ücretine hükmedilmiştir.
+Sigortacılık Yasası 30/17 md. ve 19.01.2016 tarihli ve 29598 Resmi Gazetede yayımlanarak Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16. maddesinin 13. fıkrasına "(13) (Ek:RG-19/1/2016-29598) tarafların avukat ile temsil edildiği hallerde, taraflar aleyhine hükmedilecek vekâlet ücreti, her iki taraf için de Avukatlık Asgarî Ücret Tarifesinde yer alan asliye mahkemelerinde görülen işler için hesaplanan vekâlet ücretinin beşte biridir." hükmü eklenmiştir.
+İtiraz Hakem Heyetince verilen 18/09/2018 tarihli kararda davacı lehine hükmedilecek vekalet ücreti için Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16.13 maddesinin uygulanması gerektiği gözönüne alınarak AAÜT'nin 17. maddesi gereğince hesaplanan vekalet ücretinin 1/5'i oranında vekalet ücretine hükmedilmesi,ancak hesaplanan miktarın maktu ücretin altında kalması halinde maktu ücrete hükmesi gerekirken yazılı şekilde vekalet ücretine hükmedilmesi doğru değil bozma sebebi ise de; bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden, hükmün 6100 sayılı HMK.nun geçici 3/2. maddesi delaletiyle 1086 sayılı HUMK.nun 370/2 maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıdaki bentte açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile 18/09/2018 tarihli itiraz hakem heyeti kararının (4) nolu bendindeki "5.161,45 TL" ibaresinin çıkarılarak yerine "2.180,00 TL" ibresinin yazılmasına ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 2020 gününde oybirliğiyle karar verildi.
