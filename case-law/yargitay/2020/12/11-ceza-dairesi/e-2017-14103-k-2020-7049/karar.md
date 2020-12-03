@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2017/14103 E. , 2020/7049 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belge gizleme, sahte fatura düzenleme
+HÜKÜM : Mahkumiyet
+
+1-Sanık ... hakkında “defter ve belge gizleme” suçundan verilen hükmün açıklanmasının geri bırakılmasına dair karara yönelik sanık müdafinin temyiz talebinin incelenmesinde;
+Sanıklar müdafinin süre tutum dilekçesi ile sanık ...’in 27/03/2017 tarihli dilekçesi içeriği itibarıyla ... hakkındaki hükmün açıklanmasının geri bırakılması kararına yönelik de temyiz istemi bulunduğu kabul edilmiş olup;
+Hükmün açıklanmasının geri bırakılmasına ilişkin kararlar, 5560 sayılı Kanun ile değişik 5271 sayılı CMK’nin 231/12. maddesi uyarınca temyizi mümkün olmayıp itiraz kanun yoluna tabi olduğundan; sanık müdafiinin temyiz isteminin itiraz dilekçesi olarak kabulü ile merciinde incelenmek üzere dosyanın incelenmeksizin mahalline İADESİNE,
+2-Sanıklar hakkında “2008 ve 2009 takvim yıllarında sahte fatura düzenleme” suçlarından kurulan mahkûmiyet hükümlerine yönelik sanıklar müdafinin temyiz talebinin incelenmesine gelince;
+...Akaryakıt ve Taşımacılık Tic.Ltd.Şti.'nin ortağı ve müdürü olan sanık ... ile ortağı olan sanık ... hakkında 2008 ve 2009 takvim yıllarında sahte fatura düzenleme suçunu işledikleri iddiasıyla açılan kamu davasında; sanıkların yüklenen suçu kabul etmemeleri, cezanın şahsiliği ilkesi gereği, şekli sorumlu olan yasal temsilciler değil suçun ayrıntılarını bilen ve oluşumunda rolü olan şahısların cezalandırılması gerekliliği karşısında, maddi gerçeğin kuşkuya yer vermeyecek bir biçimde belirlenebilmesi bakımından;
+1-Sahte olarak düzenlendiği iddia olunan faturaların asıllarının, bu faturaları kullanan mükelleflerden veya bu mükelleflerin ve sanıkların bağlı bulunduğu vergi dairesinden sorulmak suretiyle, getirtilip dosya içine konulması,
+2-Suça konu faturaların sanıklara gösterilerek yazı ve imzaların kendilerine ait olup olmadığının sorulması, kendilerine ait olmadığını beyan etmeleri halinde, suç tarihi öncesi ve sonrasına ait resmi kurumlardan temin edilecek yazı ve imza örnekleri getirtilip, huzurda alınacak el yazısı örnekleri ile birlikte suça konu faturalardaki yazı ve imzaların kime ait olduğu hususunda bilirkişi incelemesi yaptırılması,
+3-Faturalardaki yazı ve imzaların sanıklara ait olmadığının anlaşılması halinde ise; faturaları kullanan şirket yetkilileri veya kişilerin tanık sıfatıyla duruşmaya çağrılarak CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatıldıktan sonra sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıkları, sanıkları tanıyıp tanımadıklarının sorulması, sonucuna göre tüm deliller birlikte tartışılarak, suçun iştirak halinde işlenip işlenmediğine dair deliller de tartışılıp sanıkların hukuki durumlarının belirlenmesi gerekirken, eksik araştırma ve inceleme ile hüküm kurulması,
+Yasaya aykırı, sanıklar müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, 03.12.2020 tarihinde oy birliği ile karar verildi.
