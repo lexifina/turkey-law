@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2018/129 E. , 2020/4042 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının bozma ilamına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne yönelik verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili, kooperatif üyesi olan davalının, B blok 41 numaralı taşınmazın tapu kaydını devraldıktan sonra aidat borcunu ödemediğini, davalıya ait taşınmazın ince işlerinin, ortak alanlardaki imalatın kooperatif tarafından yapıldığını ileri sürerek, davacının kooperatif üyeliğinden doğan 44.325,00 TL'nin tahsiline karar verilmesini talep ve dava etmiş, 09.10.2012 tarihli celsede davayı ıslah ettiğini belirterek vekaletsiz iş görme hükümlerinin dikkate alınmasını istemiştir.
+Davalı vekili, müvekkilinin kooperatif üyesi olmadığını, taşınmazı ... adındaki kişiden satın aldığını, dava dilekçesinde belirtilen imalatın müvekkili tarafından yapıldığını savunarak, davanın reddini istemiştir.
+Mahkemece, davanın reddine dair verilen kararın davacı vekilince temyiz edilmesi üzerine Dairemizin 09.04.2013 tarih 2013/423 Esas 2013/2268 Karar sayılı ilamıyla davalının dairesine yapılan masrafların tümü ile bunun yanında davalının da yararlanacağı ortak alanların inşaatı için yapılan harcamalardan davalının hissesine düşen kısmından vekaletsiz iş görme hükümleri çerçevesinde davalının sorumluluğu bulunduğu gerekçesiyle bozulması üzerine mahkemece bozma ilamına uyularak yapılan yargılama sonucunda davalı, kooperatif üyesi olmasa da davacı kooperatifin yapmış olduğu çevre düzenlemesi ve ortak alanlar ile ilgili masraflardan payı nispetinde sorumlu olacağı anlaşıldığı, bilirkişilerce de davalının sorumlu olacağı miktarın 2.929,53 TL olduğu gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre davacı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere 03.12.2020 tarihinde oy birliğiyle karar verildi.
