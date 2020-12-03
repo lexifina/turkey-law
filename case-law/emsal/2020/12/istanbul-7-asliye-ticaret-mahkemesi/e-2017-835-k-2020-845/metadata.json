@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 7. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 7. Asliye Ticaret Mahkemesi",
+  "esas_no": "2017/835",
+  "karar_no": "2020/845",
+  "decision_date": "2020-12-03",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=624795200",
+  "source_id": "624795200",
+  "source_sha256": "98095ec849d786882b29a2b373151ca78c8c49e496c1956da3ec7a8bba1ad928",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:624795200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
