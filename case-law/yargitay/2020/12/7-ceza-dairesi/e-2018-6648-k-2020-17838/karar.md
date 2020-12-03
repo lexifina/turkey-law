@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2018/6648 E. , 2020/17838 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihi ve ele geçen eşyanın niteliği nazara alındığında, sanığın eyleminin 4733 sayılı Yasaya muhalefet suçunu oluşturup, bu suçtan doğrudan zarar gören kurumun ise Tütün ve Alkol Piyasası Düzenleme Kurumu olduğu, bu anlamda hükmün açıklanmasının geri bırakılmasına ilişkin 29.12.2010 tarih, 2010/113 Esas ve 2010/818 Karar sayılı hükme yönelik anılan kurumun itiraz hakkının bulunduğu, itiraz hakkı olmayan Gümrük İdaresi vekilinin itirazı üzerine açıklanması geri bırakılan hükmün açıklanarak kurulan mahkemenin 22/12/2011 tarih, 2011/894 Esas ve 2011/790 Karar sayılı kararının Dairemizin 15.04.2015 tarihli ilamıyla itiraz hakkı olmayan Gümrük İdaresi vekilinin itirazı üzerine hükmün açıklanamayacağından bahisle bozulmasına karar verildiği ve bozmaya uyulduğu belirtildiği halde mahkemenin temyize konu 13.10.2015 tarihli kararıyla hükmün açıklanmasına yer olmadığına dair karar verilmesi gerekirken yazılı biçimde sanık hakkında 4733 sayılı Yasaya muhalefet suçu nedeniyle mahkumiyet hükmü kurulması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 03/12/2020 tarihinde oy birliğiyle karar verildi.
