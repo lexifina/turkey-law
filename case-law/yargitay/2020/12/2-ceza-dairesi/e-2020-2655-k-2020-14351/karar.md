@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2020/2655 E. , 2020/14351 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 karar sayılı iptal kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanık hakkında, tekerrüre esas alınan .... Asliye Ceza Mahkemesi'nin 2013/718 – 2014/400 sayılı mahkumiyetine konu suçun 5237 sayılı TCK'nın 141/1. maddesinde yazılı ''hırsızlık'' suçuna ait olduğu ve CMK'nın 253. maddesinde 6763 sayılı Kanun ile yapılan değişiklik sonrası uzlaşma kapsamına alındığının anlaşılması karşısında bu suçtan uyarlama yargılaması yapılarak sanık hakkında tekerrür hükümlerinin uygulanması gerekeceği ancak sanığın adli sicil kaydında yer alan,...Asliye Ceza Mahkemesinin 21/05/2014 tarihinde kesinleşen 2011/271 esas ve 2011/603 sayılı kararında TCK’nın 142/1-b maddesi gereğince verilen 2 yıl 6 ay hapis cezasının tekerrüre esas olduğu belirlenerek bu mahkumiyetin tekerrüre esas alınması lüzumu,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından sanık hakkında .... Asliye Ceza Mahkemesi'nin 09.04.2014 tarih ve 2013/718 – 2014/400 sayılı kararının tekerrüre esas alınmasına ilişkin bölümün çıkartılarak yerine .... Asliye Ceza Mahkemesinin 21/05/2014 tarihinde kesinleşen 11.10.2011 tarih ve 2011/271 esas ve 2011/603 sayılı kararına konu 2 yıl 6 ay hapis cezasına ilişkin kararın mükerrerliğe esas alınmasına karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 03.12.2020 tarihinde oybirliğiyle karar verildi.
