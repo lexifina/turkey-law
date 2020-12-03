@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2019/3000 E. , 2020/8118 K.
+
+"İçtihat Metni"Davacılar ..., ..., ... ile davalılar ... Sigorta A.Ş., ..., ..., ... arasındaki dava hakkında ... 1. Asliye Hukuk Mahkemesinden verilen 16/12/2015 gün ve 2012/528-2015/582 sayılı hükmün Dairenin 7/2/2019 gün 2016/3559-2019/1109 sayılı kararı ile bozulmasına karar verilmiş olup, davalılar ... Sigorta A.Ş. ve ... vekilleri tarafından süresi içinde kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.'nın geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK.'nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00'er TL para cezasının davalılar ... Sigorta A.Ş. ve ...'ndan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 71,70 TL fazla alınan tashihi karar peşin harcının karar düzeltme isteyen davalılar ... Sigorta A.Ş. ve ...'na geri verilmesine 03/12/2020 tarihinde oybirliğiyle karar verildi.
