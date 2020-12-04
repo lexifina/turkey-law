@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/16047 E. , 2020/7118 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Mahkumiyet
+
+... Vergi Dairesi Müdürlüğü’nün 608 047 0971 vergi kimlik numaralı mükellefi olan ... Oto. Nak. Pet. Ür. San. ve Tic. Ltd. Şti.’nin yetkilisi olan sanığın, “2009 takvim yılında sahte fatura düzenleme” suçunu işlediğinin iddia ve kabul olunduğu olayda; sanık hakkında, aynı mükellefiyeti nezdinde düzenlediği iddia olunan aynı faturalar nedeniyle, ... Cumhuriyet Başsavcılığı’nın 13/12/2012 tarihli 2010/34205 Soruşturma ve 2012/18479 Esas sayılı iddianamesi ile açılan başka bir davada, ... 6. Asliye Ceza Mahkemesi’nin 30/10/2013 tarihli 2012/1521 Esas ve 2013/538 Karar sayılı ilamıyla verilen mahkûmiyet hükmünün, Dairemizin 30/11/2020 tarihli ve 2017/8858 Esas sayılı kararı ile bozulmasına karar verildiğinin anlaşılması karşısında; 5271 sayılı CMK’nin 223/7. maddesinde yer alan “Aynı fiil nedeniyle, aynı sanık için önceden verilmiş bir hüküm veya açılmış bir dava varsa, davanın reddine karar verilir.” hükmü gereğince, sanık hakkında ... Cumhuriyet Başsavcılığı’nın 25/02/2013 tarihli 2012/32410 Soruşturma ve 2013/3220 Esas sayılı iddianamesi ile açılan ve mükerrer dava niteliği taşıyan iş bu davanın reddine karar verilmesi gerekirken, yazılı şekilde sanık hakkında mahkûmiyet hükmü kurulması,
+Yasaya aykırı, sanık müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca diğer yönleri incelenmeyen hükmün BOZULMASINA, 04/12/2020 tarihinde oy birliğiyle karar verildi.
