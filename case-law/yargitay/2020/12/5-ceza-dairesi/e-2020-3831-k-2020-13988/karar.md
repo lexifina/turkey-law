@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/3831 E. , 2020/13988 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; ... 13. Ağır Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, ... 1. Ağır Ceza Mahkemesinin 08/10/2019 gün ve 2019/287 E. 2019/279 K. sayılı yetkisizlik kararını itirazen inceleyip kaldıran ... 2. Ağır Ceza Mahkemesinin 31/12/2019 tarihli ve 2019/566 D.İş sayılı kararı kesin nitelikte olmasına rağmen dosyanın Dairemize gönderildiği, bu aşamada ortada çözümü gereken bir uyuşmazlık olmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/12/2020 tarihinde oy birliğiyle karar verildi.
