@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2020/4171 E. , 2020/10925 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil davasından dolayı yapılan yargılama sonunda: Davanın kamulaştırmasız el atma nedeniyle tazminat yönünden kabulüne, ecrimisil yönünden reddine ilişkin ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 4. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte ... Asliye Hukuk Mahkemesinin 2016/172 E. - 2018/102 K. sayılı kararın Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil istemine ilişkindir.
+İlk derece mahkemesince kamulaştırmasız el atma nedeniyle tazminat talebi davalı idare yönünden kabulüne, ecrimisil talebi yönünden reddine ilişkin olarak verilen karara karşı, davalı idare tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 4. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm taraf vekilleri tarafından temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle ... Bölge Adliye Mahkemesi 4. Hukuk Dairesinin istinaf başvurusunun esastan ret kararı kaldırıldıktan sonra ... Asliye Hukuk Mahkemesinin 2016/172 E- 2018/102 K. sayılı kararının incelenmesinde,
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arazi niteliğindeki ... Köyü, ... ada ... parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-f maddesi uyarınca gelir metodu esas alınarak değer biçilmesine ve alınan rapor uyarınca dava tarihindeki taşınmazın bedeli bedelinin davalı idareden tahsiline karar verilmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Bu nedenle davalı idare vekilinin temyiz itirazları yerinde değildir.
+Davacı vekilinin temyizi yönünden yapılan incelemede;
+Taşınmaza davalı idare tarafından haksız olarak fiilen el atıldığı anlaşılmakla; dava tarihinden geriye doğru taşınmazlara yıllık ekilebilecek ürünler belirlendikten sonra tespit edilecek dekara net gelirine göre ve talep edilen her dönem için ayrı ayrı hesap yapılmak suretiyle ecrimisil bedelinin tespit edilmesi gerektiğinin düşünülmemesi,
+Doğru görülmemiştir.
+Davacı vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle, HMK'nun 478. maddesi uyarınca BOZULMASINA, HMK’nun 373/1. maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi'ne GÖNDERİLMESİNE, davacıdan peşin alınan temyiz harcının istenildiğinde iadesine, davalı idareden aşağıda yazılı kalan onama harcının alınmasına ve tarafların temyize başvurma harçlarının Hazineye irad kaydedilmesine, 07/12/2020 gününde oybirliğiyle karar verildi.
