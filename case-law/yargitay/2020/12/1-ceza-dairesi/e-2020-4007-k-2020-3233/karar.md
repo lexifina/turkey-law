@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2020/4007 E. , 2020/3233 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+TÜRK MİLLETİ ADINA
+
+696 sayılı Kanun Hükmünde Kararnamenin 100. maddesi ile değişik 5271 sayılı CMK’nin 299. maddesi uyarınca sanık ... müdafiinin duruşmalı inceleme talebinin takdiren REDDİNE karar verilmiştir.
+Sanık ... hakkında; maktul ...’ya karşı kasten öldürme suçundan kurulan mahkumiyet hükmünün, sanık müdafii ve katılan Bakanlık vekili tarafından temyiz edilmesi üzerine yapılan incelemede; ... Bölge
+Adliye Mahkemesi 14. Ceza Dairesinin 12.06.2020 tarih ve 2020/1037 esas, 2020/1251sayılı kararında isabetsizlik görülmemiş olduğundan, sanık müdafiinin; sübuta, suçun unsurlarının oluşmadığına, beraat etmesi gerektiğine, katılan Bakanlık vekilinin; vasfa, takdiri indirim hükümlerinin uygulanmaması gerektiğine yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle; kendisini vekil ile temsil ettiren katılan ..., Çalışma ve Sosyal Hizmetler Bakanlığı vekili lehine vekalet ücretine hükmedilmemesi usul ve yasaya aykırı görülmüş ise de; bu husus yeniden yargılama yapılmasını gerektirmediğinden, CMK'nin 303. maddesinin tanıdığı yetkiye dayanılarak; "Avukatlık Asgari Ücret Tarifesi gereğince 3.400,00.TL maktu vekalet ücretinin sanıktan alınarak kendisini vekille temsil ettiren Aile, Çalışma ve Sosyal Hizmetler Bakanlığına ödenmesine" ibaresinin hüküm fıkrasının ilgili bölümüne eklenmesi suretiyle DÜZELTİLEN hükme yönelik temyiz isteminin 5271 sayılı CMK'nin 302/1. maddesi uyarınca ESASTAN REDDİNE, aynı Kanunun 304/1. maddesi uyarınca dosyanın Burhaniye 1. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ... Bölge Adliye Mahkemesi 14. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, sanık ... hakkında tayin olunan ceza miktarı ile tutuklu kaldığı süre dikkate alınarak sanık müdafiinin tahliye talebinin REDDİNE, 07/12/2020 gününde oy birliği ile karar verildi.
