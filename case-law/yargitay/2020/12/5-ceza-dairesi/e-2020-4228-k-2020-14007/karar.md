@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/4228 E. , 2020/14007 K.
+
+"İçtihat Metni"Cumhurbaşkanına hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; ... 7. Asliye Ceza Mahkemesiyle ... 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 7. Asliye Ceza Mahkemesinin 27/03/2020 gün ve 2020/153 E. 2020/169 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/12/2020 tarihinde oy birliğiyle karar verildi.
