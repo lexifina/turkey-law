@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2020/19924 E. , 2020/14575 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1-Tüm dosya içeriğine göre, sanık ...'ın olay tarihinde mağdur ...'ın çalıştığı iş yerinin önüne kapıları ve camının bir kısmı açık şekilde park ettiği 07 KC 533 plakalı aracının yanına geldiği, aracın kilitli olmayan kapısını açarak içinde bulunan Samsung Note marka cep telefonunu alarak olay yerinden ayrıldığı, yapılan soruşturma kapsamında yakalanan sanığın suçu ikar ederek telefonu sattığı yeri göstererek iadesini sağladığı, mağdurun alınan beyanında telefonunun kendisine iade edildiğini fakat içinde SIM kartı ve kılıfının bulunmadığını bunlara ilişkin zararının 70 TL. olduğunu ve karşılanmadığını bildirdiği, mağdura kısmi iade nedeniyle sanık hakkında etkin pişmanlık hükümlerinin uygulanmasına rızasının bulunup bulunmadığının sorulmadığı, ayrıca telefonu satın alan tanık Mehmet Sıdık Türk'ün soruşturma aşamasında alınan beyanında 500 TL. zararının bulunduğunu beyan ettiği ve tanığın zararının karşılandığına ilişkin dosyada herhangi bir delilin bulunmadığının anlaşılması karşısında; mağdura kısmi iade nedeniyle sanık hakkında etkin pişmanlık hükümlerinin uygulanmasına rızasının bulunup bulunmadığının sorulmaması ve iyiniyetli 3. şahıs olan tanık Mehmet Sıdık Türk'ün zararının karşılanmaması nedeniyle tam bir iade söz konusu olmayacağı gözetilmeksizin sanık hakkında etkin pişmanlık hükümlerinin uygulanması suretiyle eksik ceza tayini,
+2-02.12.2016 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, sanığın eylemine uyan TCK'nın 141/1. maddesinde düzenlenen suçun uzlaşma kapsamına alındığı nazara alınarak, uzlaştırma işlemi yapılıp sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı istem gibi BOZULMASINA, bozma sonrası kurulacak hükümde 1412 sayılı CMUK'nın 326/son maddesinin gözetilmesine, 07/12/2020 gününde oy birliğiyle karar verildi.
