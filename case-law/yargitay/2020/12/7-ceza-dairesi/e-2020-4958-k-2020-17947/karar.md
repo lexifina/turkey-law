@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2020/4958 E. , 2020/17947 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Müşteki ... vekilinin temyiz isteminin incelenmesinde;
+Suç tarihi ve ele geçen eşyanın niteliğine göre sanığın eyleminin 5607 sayılı Yasaya muhalefet suçunu oluşturduğu cihetle, suçtan doğrudan zarar görmeyen ...'nın davaya katılma ve hükmü temyize yetkisi bulunmadığından, müşteki ... vekilinin vaki temyiz talebinin 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi gereğince REDDİNE,
+II) Sanığın temyiz isteminin incelenmesinde ise;
+1. 5237 sayılı TCK'nun 61 ve 3/1. maddeleri uyarınca alt ve üst sınırlar arasında temel ceza belirlenirken, suçun işleniş biçimi, suçun işlenmesinde kullanılan araçlar, suçun işlendiği zaman ve yer, suçun konusunun önem ve değeri, meydana gelen zarar veya tehlikenin ağırlığı, failin kastı ve işlenen suçun ağırlığıyla orantılı ceza tayini gerekirken dosya kapsamına göre sanığın benzer olaylarla karşılaştırıldığında vehamet arz etmeyen fiili ile ceza arasındaki dengeyi bozacak şekilde teşdidi gerektirmediği halde alt sınırdan ceza tayini yerine, hakkaniyet ölçüleri ile bağdaşmayacak biçimde alt sınırdan uzaklaşılarak hüküm kurulması suretiyle sanık hakkında fazla ceza tayini,
+2. Mahkemenin 07.07.2015 tarihli hükmünün sanığın temyizi üzerine Dairemizce bozulduğu ve aleyhe temyiz bulunmadığından bozma ilamının sanık için kazanılmış hak oluşturduğu gözetilmeden, sonuç adli para cezası yönünden 5271 sayılı CMK’nun 326-son maddesine aykırı şekilde hüküm tesisi,
+3. Dava konusu eşyanın gümrüklenmiş değeri, suç tarihindeki ekonomik koşullar ve paranın satın alma gücü dikkate alındığında pek hafif olduğu halde, mahkemece sanık hakkında 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenleme uyarınca verilen cezada indirim uygulanmadan yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 07.12.2020 tarihinde oy birliğiyle karar verildi.
