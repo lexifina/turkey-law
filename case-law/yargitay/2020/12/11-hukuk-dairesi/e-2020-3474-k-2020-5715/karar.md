@@ -1,0 +1,6 @@
+11. Hukuk Dairesi 2020/3474 E. , 2020/5715 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Antalya 2. Asliye Ticaret Mahkemesince bozmaya uyularak verilen 26.11.2018 tarih ve 2014/416-2018/745 sayılı kararın Yargıtayca incelenmesinin birleşen 2005/496 Esas sayılı davada davacı ... vekili tarafından istenildiği ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, asıl dosya davalısı-birleşen menfi tespit dosyası davacısı ... vekilinin yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 10,00 TL temyiz ilam harcının temyiz eden birleşen 2005/496 Esas sayılı davada davacıdan alınmasına, 07.12.2020 tarihinde oybirliğiyle karar verildi.
