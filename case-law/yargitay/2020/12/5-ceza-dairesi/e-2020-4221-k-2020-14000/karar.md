@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/4221 E. , 2020/14000 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; ... 3. Ağır Ceza Mahkemesiyle ... 12. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 12. Ağır Ceza Mahkemesinin 29/01/2020 gün ve 2020/32 E. 2020/19 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 07/12/2020 tarihinde oy birliğiyle karar verildi.
