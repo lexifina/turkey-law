@@ -1,0 +1,15 @@
+12. Ceza Dairesi 2019/2062 E. , 2020/6794 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabulü ile 5.761,00 TL maddi, 8.000,00 TL manevi tazminatın gözaltı tarihi olan 06/12/2011 tarihinden işletilecek yasal faiz ile birlikte davalı Hazineden alınarak davacıya verilmesine
+Temyiz Edenler: Davacı vekili, Davalı vekili
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan ... Ağır Ceza Mahkemesinin 2009/213 Esas – 2013/137 Karar sayılı ceza dosyası kapsamında, davacının silahlı terör örgütüne üye olma suçundan 06/12/2011 – 08/08/2012 tarihleri arasında tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 22/12/2014 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu,
+Davacının 20.000 TL maddi, 50.000 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 5.761,00 TL maddi, 8.000,00 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedildiği anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin ve davacı vekilinin, ilişkin sair temyiz itirazlarının reddine, ancak;
+1-Maddi tazminatın, davacının gözaltında ve tutuklu kaldığı döneme ilişkin net asgari ücret üzerinden hesaplanan "5.690,14" TL yerine, fazla hesaplama ile bu miktarın üstünde kalacak şekilde "5.761,00" TL olarak tayin edilmesi suretiyle, davacı lehine fazla maddi tazminata hükmolunması,
+2-Nesnel bir ölçüt olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar davacının elde edeceği parasal değer dikkate alınıp, hak ve nesafet ilkelerine uygun makul bir miktar olarak tayin ve tespiti gerekirken, davacı lehine belirlenen ölçütlere uymayacak miktarda eksik manevi tazminata hükmolunması,
+3-Gerekçeli karar başlığında, dava türü olarak, "Koruma tedbirleri nedeniyle tazminat'' yerine, "Yaklama veya Tutuklma Sonrası KYO veya Beraat Kararı Verilmesi Halinde Tazminat" olarak yazılması,
+Kanuna aykırı olup, davalı vekilinin ve davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 07.12.2020 tarihinde oybirliğiyle karar verildi.
