@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2020/1428 E. , 2020/3231 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+TÜRK MİLLETİ ADINA
+
+Suç tarihinin 17/05/2017 olmasına rağmen, gerekçeli karar başlığında suç tarihinin 18/05/2017 olarak gösterilmiş olması, mahallinde giderilmesi gereken bir yanlışlık olarak kabul edilmiştir.
+Sanık ... hakkında; maktul ...’a yönelik kasten öldürme suçundan kurulan mahkumiyet hükmü sanık müdafii tarafından temyiz edilmiş ise de, 5271 sayılı CMK’nin 294/1 ve 295/1. maddeleri uyarınca temyiz dilekçesi temyiz sebepleri
+içermediğinden, sanık müdafiinin temyiz isteminin 5271 sayılı CMK'nin 298. maddesi gereğince REDDİNE karar verilmiştir.
+Sanık ... ve ... müdafilerinin ve katılanlar vekilinin yerinde görülmeyen duruşmalı inceleme talebinin hüküm tarihinde yürürlükte olan 5271 sayılı CMK’nin 299. maddesi uyarınca takdiren REDDİNE karar verilmiştir.
+Sanık ... hakkında 6136 sayılı Yasaya muhalefet suçu nedeniyle verilen hükmün incelenmesinde; yerel mahkemece hükmolunan cezanın miktarı gözetildiğinde istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararının 5271 sayılı CMK'nin 286/2-a maddesi uyarınca temyizi mümkün olmadığından, 5271 sayılı CMK'nin 298. maddesi gereğince sanık ... müdafiinin bu suç yönünden yaptığı temyiz isteminin REDDİNE karar verilmiştir.
+Sanıklar ..., ... ve ... hakkında; maktul ...’ı kasten öldürme suçundan kurulan mahkumiyet hükümlerinin, sanık ... ve ... müdafileri ve katılanlar vekili tarafından temyiz edilmesi üzerine yapılan incelemede; ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 10/07/2019 gün ve 2019/1098 esas, 2019/1773 sayılı kararında isabetsizlik görülmemiş olduğundan, sanıklar ... ve Fatih Mehmet müdafilerinin; eksik inceleme ve hatalı değerlendirmeye, sanıkların suça iştiraklerinin olmadığına ve takdiri indirim hükümlerinin uygulanması gerektiğine, katılanlar vekilinin; haksız tahrik hükümlerinin uygulanmaması gerektiğine, kararın gerekçesiz olduğuna ve suç vasfına yönelen ve yerinde görülmeyen sair temyiz itirazlarının 5271 sayılı CMK'nin 302/1. maddesi uyarınca ESASTAN REDDİNE, aynı Kanunun 304/1. maddesi uyarınca dosyanın ... Batı 3. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, sanıklar hakkında tayin olunan ceza miktarı ile tutuklu kaldıkları süreler dikkate alınarak, sanık ... ve Fatih Mehmet müdafilerinin tahliye taleplerinin REDDİNE, 07/12/2020 gününde oy birliği ile karar verildi.
