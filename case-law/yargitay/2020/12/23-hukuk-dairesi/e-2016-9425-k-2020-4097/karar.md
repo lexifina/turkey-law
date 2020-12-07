@@ -1,0 +1,7 @@
+23. Hukuk Dairesi 2016/9425 E. , 2020/4097 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+- K A R A R -
+Dairemizin 18.02.2020 tarihli dosya eksiklik talebi yazısı ile Büyükçekmece 5. Asliye Hukuk Mahkemesinin 2013/386 Esas sayılı dosyası ile Bakırköy 5. Asliye Ticaret Mahkemesinin 2013/439 Esas sayılı dosyalarının dosya kapsamına alınmadığı anlaşılmakla, davaya konu uyuşmazlığın çözümü belirtilen dosyaların dizi pusulasına bağlanmış aslı veya onaylı suretlerinin temyiz incelemesindeki dosyaya eklenmek üzere Dairemize fiziki olarak gönderilmesi istenmiş ise de mahkemece Bakırköy 5. Asliye Ticaret Mahkemesinin 2013/439 Esas sayılı dosya aslının gönderildiği, 2013/386 Esas sayılı dosyanın temyiz incelemesinde Yargıtay 15. Hukuk Dairesi Başkanlığının kararı ile bozularak 2020/346 esasına kaydının yapıldığı, 2020/346 sayılı sayılı dosyanın onaylı suretinin gönderilmesi için davacı vekiline gider avansının yatırılması amacıyla muhtıra çıkartıldığı ve henüz davacı vekilince dosyaya gider avansı yatırılmadığından gereğinin yerine getirilemediği anlaşılmıştır.
+Dosya eksiklik taleplerinin gereklerinin yerine getirilmemesi, dosyanın sürüncemede kalmasına ve adaletin gecikmesine neden olduğundan daha dikkatli ve itinalı davranılması, aksi halin sorumluluk doğuracağının bilinmesi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 07.12.2020 tarihinde oy birliğiyle karar verildi.
