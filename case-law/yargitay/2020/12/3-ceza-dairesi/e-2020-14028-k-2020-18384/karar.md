@@ -1,0 +1,10 @@
+(Kapatılan)3. Ceza Dairesi 2020/14028 E. , 2020/18384 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Mahkemece, orta (2.) derecede kemik kırığı için, 5237 sayılı TCK'nin 87/3. maddesi gereğince uygulanan (1/4) artırım oranının, kemik kırığının niteliği ve hayat fonksiyonlarına etkisine göre, Dairemizin süreklilik arz eden uygulamaları ve TCK'nin 3. maddesinde yer alan orantılılık ilkesine uygun olduğu görülmekle, tebliğnamenin 1. nolu bozma görüşüne iştirak edilmemiştir.
+1) Mağdurun yaralanması hakkında düzenlenen ... Adli Tıp Şube Müdürlüğünün 13.02.2014 tarihli raporunda ''...burun kökü sol tarafta 0,5 cm dikey seyirli skar dokusu olduğu ve burunda sağa doğru hafif deviasyon tespit edildiği...'' rapor edildiği, düzenlenen raporda yüz bölgesinde tarif edilen yaralanma ile ilgili olarak yüzde sabit iz konusunda bir değerlendirme yapılmadığı anlaşılmakla; mahkemece, mağdurun tüm tedavi belgeleri ve raporları varsa grafileri ile birlikte en yakın Adli Tıp Kurumu Şube Müdürlüğüne gönderilerek tarif edilen yaranın yüzünde sabit iz niteliğinde veya yüzde sürekli değişiklik bulunup bulunmadığına ilişkin denetime elverişli rapor alınarak neticesine göre sanığın hukuki durumunun tayini gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+2) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, CMUK'un 326/son maddesi gereğince kazanılmış hakkın dikkate alınmasına, 08.12.2020 gününde oy birliğiyle karar verildi.
