@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2020/29867 E. , 2020/14680 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanık ...’ın 03/03/2014 tarihli temyiz dilekçesi ile 17/12/2013 tarihli hükmü temyiz etmesine karşılık mahkemenin 07/03/2014 tarihli ek kararı ile temyiz isteminin reddine dair karar vermesi üzerine, söz konusu ek kararın ilk olarak sanığın en son bildirdiği adrese gönderilmesi gerekirken usule aykırı şekilde doğrudan MERNİS adresine tebliğinin sağlandığı gözetilerek, Dairemizin 11/02/2020 tarihli tebliğ işlemlerinin usulüne uygun şekilde yapılmasına yönelik gönderme kararı üzerine mahkemece sanığın önce son bildirdiği adresine (.... Mah. 1003 Sk. No:31 İç Kapı No:3 ...l) tebliğ yapılmadan, son bildirdiği adresten farklı olan ( .... Mevkii No:184 ....) adresine yapılan tebligatın iade gelmesi üzerine ardından muhatabın adres kayıt sistemindeki adresine 7201 sayılı Tebligat Kanunu'nun 21/2. maddesi uyarınca yapılan karar tebliği işleminin geçersiz olması karşısında; sanık ...’a 07/03/2014 tarihli ek kararın usulüne uygun şekilde (sanığın cezaevinde olması halinde okunup/anlatılmak suretiyle cezaevinde tebliği, aksi halde sanığın bildirdiği son adresi olan ... Mah. 1003 Sk. No:31 İç Kapı No:3 Gaziosmanpaşa/İstanbul adresine tebliği, bu adrese de tebliğ yapılamaması halinde güncel MERNİS adresine tebliğ yapılmak suretiyle) tebliği ile buna ilişkin belge ve sunarsa temyiz dilekçesi de eklendikten ve bu konuda ek tebliğname düzenlendikten sonra incelenmek üzere İADESİNİN mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 08.12.2020 gününde oybirliğiyle karar verildi.
