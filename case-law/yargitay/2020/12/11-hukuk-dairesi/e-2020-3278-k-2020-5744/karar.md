@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2020/3278 E. , 2020/5744 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Bursa 3. Asliye Ticaret Mahkemesi'nce bozmaya uyularak verilen 15.07.2014 tarih ve 2014/15 E. - 2014/227 K. sayılı kararın Yargıtay'ca incelenmesinin davalı ve katılma yoluyla davacı vekili tarafından istenildiği ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+1-5219 sayılı Kanun ile yapılan değişiklik sonucu Hukuk Usulü Muhakemeleri Kanunu'nun (HUMK) 427. maddesinde öngörülen kesinlik sınırı, 5236 sayılı Kanunun 19. maddesiyle HUMK’a eklenen Ek-Madde 4’te öngörülen yeniden değerleme oranı da dikkate alındığında 2014 yılı için 1.890,00 TL’dir.
+Davacı vekilinin temyize konu ettiği miktarın 252,16 TL olması nedeniyle 15.07.2014 tarihli karar davacı yönünden kesin niteliktedir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 1.6.1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay tarafından da temyiz isteminin reddine karar verilebilir. Açıklanan nedenlerle davacı vekilinin temyiz isteminin kesinlik nedeniyle reddine karar verilmiştir.
+2-Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalının yerinde olmayan bütün temyiz itirazlarının reddi gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin temyiz isteminin miktardan reddine, (2) nolu bentte açıklanan nedenlerle davalının temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 709,52 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, 08.12.2020 tarihinde oybirliğiyle karar verildi.
