@@ -1,0 +1,14 @@
+19. Ceza Dairesi 2019/28966 E. , 2020/18221 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Katılan vekilinin temyizinin nakil aracının iadesine yönelik olduğu görülmekle,
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanun'un 61. maddesi ile 5607 sayılı Kanun'un 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklinde düzenlemenin sanık lehine hükümler içerdiği, yine aynı Kanun'un 62. maddesi ile değiştirilen 5607 sayılı Kanun'un 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, suça konu eşyanın suç tarihindeki gümrüklenmiş değeri dosyanın tarafsız ve bağımsız bilirkişiye tevdi ile dosya üzerinden tespit edilmek suretiyle; 5237 sayılı TCK'nin 7. maddesi ve 7242 sayılı Kanun'un 63. maddesi ile 5607 sayılı Kanun'a eklenen geçici 12. maddenin 2. fıkrası mucibince ilgili hükümlerin uygulanma koşullarının bulunup bulunmadığı araştırılarak sonucuna göre sanığın hukuki durumunun yerel mahkemece yeniden değerlendirilmesi zorunluluğu,
+2- Suçta kullanılan 21 DN 234 plakalı nakil aracının, Diyarbakır 1. Asliye Ceza Mahkemesinin 2014/63 E. Sayılı dava dosyasında da 25.000 paket kaçak sigaranın taşınması suretiyle aynı nevi suçta kullanıldığının tespit edilmesi karşısında, hakkında aynı nevi suçla ilgili 13 adet suç kaydı bulunan malen sorumlunun iyiniyetli olduğundan söz edilemeyeceği, davaya konu kaçak eşyanın nakil vasıtasının taşıma yüküne göre hacim bakımından ağırlıklı bölümünü oluşturması, dava konusu eşyanın değeri ve nakil vasıtasının değeri dikkate alındığında müsaderesinin işlenen suça nazaran daha ağır sonuçlar doğurmayacağı gözetilmeden müsaderesi yerine yazılı şekilde iadesine karar verilmesi,
+3-Lehe olan Kanun hükümlerinin uygulanmasını talep eden sanık hakkında hükmedilen 6.000 TL Adli para cezasının ödenmesinde taksit yapılıp yapılmayacağının kararda tartışılmaması,
+Bozmayı gerektirmiş ve katılan vekili ile sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye aykırı olarak HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 08/12/2020 tarihinde oy birliğiyle karar verildi.
