@@ -1,0 +1,7 @@
+6. Ceza Dairesi 2019/748 E. , 2020/4400 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Konya 5. Ağır Ceza Mahkemesinin 2018/204 Esas ve 2018/347 Karar sayılı ilamı ile nitelikli yağma suçundan verilen mahkumiyet hükmüne karşı, sanık ... ve müdafinin CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Konya Bölge Adliye Mahkemesi 4. Ceza Mahkemesince dosya üzerinden yapılan inceleme sonucu verilen 07/12/2018 günlü ve 2018/280 Esas, 2018/275 Karar sayılı "İstinaf başvurularının eleştirili ve düzeltilerek esastan reddi” kararına karşı sanık ... ve müdafince usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde ileri sürülen hukuka aykırılıklar CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre, sanık ... ve müdafinin temyiz itirazlarının CMK'nin 302/1. maddesi gereğince esastan reddiyle, usul ve kanuna uygun bulunan Konya Bölge Adliye Mahkemesi 4. Ceza Dairesinin 2018/280 Esas, 2018/275 karar sayılı hükmünün tebliğnameye uygun olarak ONANMASINA, CMK'nin 7165 sayılı Kanun ile değişik 304. maddesi gereğince dosyanın Konya 5. Ağır Ceza Mahkemesine gönderilmesine, 08.12.2020 tarihinde oy birliğiyle karar verildi.
