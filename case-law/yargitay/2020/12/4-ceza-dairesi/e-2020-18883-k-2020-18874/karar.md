@@ -1,0 +1,17 @@
+4. Ceza Dairesi 2020/18883 E. , 2020/18874 K.
+
+"İçtihat Metni"
+KARAR
+
+Hakaret suçundan sanık ...’nün, 5237 sayılı Türk Ceza Kanunu'nun 125/1, 125/4, 62 ve 52/2. maddeleri gereğince 1.740,00 Türk lirası adlî para cezası ile cezalandırılmasına dair Avanos Asliye Ceza Mahkemesinin 01/02/2019 tarihli ve 2017/234 esas, 2019/116 sayılı kararının Adalet Bakanlığı tarafından kanun yararına bozulmasının istenilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığının 14/05/2020 tarih ve 2020/44065 istem yazısıyla dava dosyası Dairemize gönderilmekle incelendi:
+İstem yazısında; "Dosya kapsamına göre, mahkemesince, sanığın mağdura hitaben söylediği “terbiyesizlik yapma, terbiyesiz” şeklindeki sözü nedeniyle sanık hakkında hakaret suçundan mahkûmiyet kararı verildiğinin anlaşılması karşısında; benzer bir olay sebebiyle Yargıtay 18. Ceza Dairesinin 08/01/2019 tarihli ve 2018/3600 esas, 2019/586 karar sayılı ilâmında yer alan "...İncelenen somut olayda; olay günü sanığın, katılan l...'e hitaben söylediği “terbiyesiz” şeklinde ve kaba hitap tarzı niteliğindeki sözlerin, katılanın onur, şeref ve saygınlığı rencide edici boyutta olmaması nedeniyle hakaret suçunun unsurlarının oluşmadığı gözetilmeden, mahkumiyet kararı verilmesi, hukuka aykırı görülmüştür..." şeklindeki açıklamalar nazara alındığında, kaba söz ve ağır eleştiri niteliğindeki sözlerin, mağdurların onur, şeref ve saygınlığını rencide edici boyutta olmaması nedeniyle hakaret suçunun unsurlarının oluşmadığı anlaşıldığından, sanığın hakaret suçundan beraatine karar verilmesi gerektiği gözetilmeksizin, yazılı şekilde mahkûmiyetine karar verilmesinde, isabet görülmemiştir. " denilmektedir.
+Hukuksal Değerlendirme:
+Hakaret fiillerinin cezalandırılmasıyla korunan hukuki değer, kişilerin onur, şeref ve saygınlığı olup, bu suçun oluşabilmesi için, davranışın kişiyi küçük düşürmeye matuf olarak gerçekleşmesi gerekmektedir. Bir hareketin tahkir edici olup olmadığı bazı durumlarda nispi olup, zamana, yere ve duruma göre değişebilmektedir. Kişilere yönelik her türlü ağır eleştiri veya rahatsız edici sözlerin hakaret suçu bağlamında değerlendirilmemesi, sözlerin açıkça, onur, şeref, ve saygınlığı rencide edebilecek nitelikte somut bir fiil veya olgu isnadını veya sövme fiilini oluşturması gerekmektedir.
+İncelenen somut olayda; sanığın katılana hitaben söylediği iddianamede tanımlanıp, mahkemenin de kabul ettiği kaba hitap tarzındaki "terbiyesizlik yapma, terbiyesiz" sözünün, mağdurun onur, şeref ve saygınlığını rencide edici boyutta olmaması nedeniyle hakaret suçunun unsurlarının oluşmadığından, sanık hakkında beraat kararı verilmesi gerekirken, mahkumiyetine karar verilmesi hukuka aykırıdır.
+Sonuç ve Karar:
+Yukarıda açıklanan nedenlerle;
+Yargıtay Cumhuriyet Başsavcılığı’nın, kanun yararına bozma isteği doğrultusunda düzenlediği tebliğnamedeki düşünce yerinde görüldüğünden,
+1- Hakaret suçundan sanık ... hakkında kurulan Avanos Asliye Ceza Mahkemesinin 01/02/2019 tarihli ve 2017/234 esas, 2019/116 sayılı kararının, 5271 sayılı CMK’nın 309. maddesi uyarınca BOZULMASINA,
+2- Hükümdeki hukuka aykırılık sanığa verilen cezanın kaldırılmasını gerektirmekle, 5271 sayılı CMK’nın 309. maddesinin 4-d fıkrası gereğince, sanığın hakaret suçundan BERAATİNE,
+3- Sanığın beraat etmesi nedeni ile bu suç için yapılan yargılama giderinin Hazine üzerinde bırakılmasına,
+4- Hükmolunan cezanın çektirilmemesine, dosyanın Yüksek Adalet Bakanlığı'na sunulmak üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 08/12/2020 tarihinde oy birliğiyle karar verildi.
