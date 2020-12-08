@@ -1,0 +1,6 @@
+7. Ceza Dairesi 2018/8903 E. , 2020/18083 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Gerekçeli kararın, Silivri 3 Nolu L Tipi Kapalı Ceza İnfaz Kurumu'nda bulunan ve hükmü temyiz etmeyen sanık ...'a 14.12.2015 tarihinde “Silopi 1. Asliye Ceza Mahkemesi'nin 24/11/2015 tarih 2015/308 sayılı gerekçeli kararı okumak/almak suretiyle tebellüğ ettim." şeklinde düzenlenen Tebliğ-Tebellüğ Belgesi ile tebliğ edildiği ancak, 5271 sayılı CMK'nun 35/3. maddesindeki “ilgili taraf serbest olmayan bir kişi veya tutuklu ise tebliğ edilen karar kendisine okunup anlatılır” şeklindeki düzenleme karşısında, tebligatın usülüne aykırı olduğu anlaşılmakla, gerekçeli kararın sanığın halen cezaevinde bulunması halinde CMK'nun 35/3. maddesine göre, cezaevinde bulunmaması durumunda ise 7201 sayılı Tebligat Kanunu'na göre yeniden tebliği ile kararı temyiz etmesi halinde, temyiz dilekçesi eklendikten ve bu temyize ilişkin ek tebliğname de düzenlendikten sonra Dairemize iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 08/12/2020 tarihinde oy birliğiyle karar verildi.
