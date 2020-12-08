@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2020/167 E. , 2020/6828 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 62, 50/4, 52/2, 4. maddeleri uyarınca mahkumiyet
+Temyiz Edenler: Sanık müdafii, katılan vekili
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın idaresindeki kamyonla gündüz vakti, tek yönlü iki şeritli yolda seyir halinde iken, yerleşim içi dört yönlü kavşakta sağdaki tali yoldan kendisine hitap eden "DUR" levhasına rağmen kontrolsüzce kavşağa giren ölen ...'nin idaresindeki öğrenci servis otobüsü ile çarpışması neticesinde, Zekayi ile aracındaki öğrencilerden Günay'ın hayatını kaybettiği, araçtaki on bir öğrencinin ise çeşitli şekillerde yaralandığı olayda, tali kusurlu olan sanığın mahkumiyetine ilişkin yerel mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafinin sanığının kusurunun bulunmadığına ilişkin ve sair, katılan vekilinin ise sanığın asli kusurlu olduğuna ilişkin ve sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmedilen hapis cezasının adli para cezasına çevrilmesine karar verilirken uygulanan Kanun maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine ve adli para cezasının belirlenmesine esas alınan tam gün sayısının gösterilmemesi suretiyle TCK'nın 52/3. maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün 3 nolu bendi çıkarılarak yerine "Sanığa verilen 2 yıl 6 ay hapis cezasının sanığın kişiliği, sosyal ve ekonomik durumu ve suçun işlenmesindeki özellikler nazara alınarak TCK'nın 50/4. maddesi yollamasıyla 50/1-a. maddesi gereğince adli para cezasına çevrilmesine;
+TCK'nın 52/3. maddesi gereğince adli para cezasının belirlenmesine esas tam gün sayısının 910 tam gün olarak belirlenmesine, TCK'nın 52/2. maddesi gereğince sanığın ekonomik ve diğer şahsi halleri göz önünde bulundurularak bir gün karşılığı adli para cezasının takdiren 20 TL hesabıyla 18.200 TL adli para cezası ile cezalandırılmasına" ibarelerinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 08/12/2020 tarihinde oybirliğiyle karar verildi.
