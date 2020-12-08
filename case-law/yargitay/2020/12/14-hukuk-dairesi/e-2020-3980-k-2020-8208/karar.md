@@ -1,0 +1,17 @@
+14. Hukuk Dairesi 2020/3980 E. , 2020/8208 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 22/04/2014 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 01/06/2016 günlü hükmün Yargıtayca incelenmesi davacı ve davalı tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, ortaklığın giderilmesi istemine ilişkindir.
+Davacı vekili, müvekkilinin paydaşı olduğu 2426 ada 2 parsel sayılı taşınmaz üzerindeki ortaklığın satış yoluyla giderilmesini, talep ve dava etmiştir.
+Davalı vekili, taşınmazda davacıya ait fabrika bulunduğunu beyanla davanın reddini savunmuştur.
+Mahkemece, davanın kabulü ile 2426 ada 2 parsel sayılı taşınmaz üzerindeki ortaklığın satış yoluyla giderilmesine karar verilmiştir.
+Hükmü, davacı ve davalı temyiz etmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları iki taraflı, taraflar için benzer sonuçlar doğuran davalardır. Bu davalarda davalı da davacı gibi aynı haklara sahiptir.
+Paydaşlığın (ortaklığın) satış suretiyle giderilmesine ilişkin davalarda taşınmaz üzerinde bulunan bina, ağaç v.s. gibi bütünleyici parçaların (muhdesat) kime ait olduğu konusunda uyuşmazlık olup da bunlar üzerinde bazı paydaşların (ortaklar) hak iddia etmeleri ve öncelikle bu uyuşmazlığın giderilmesini istemeleri halinde o paydaşa görevli mahkemede dava açmak üzere HMK'nın 165. maddesi uyarınca uygun bir süre verilmelidir. Mahkemece verilen süre içerisinde dava açıldığı takdirde sonucunun beklenmesi, açılmadığı takdirde o konuda uyuşmazlık yokmuş gibi davaya devam edilmesi gerekir.
+Paydaşlığın (ortaklığın) satış yoluyla giderilmesi halinde dava konusu taşınmaz üzerinde bina, ağaç v.s. gibi bütünleyici parçalar (muhdesat) varsa bunların arzla birlikte satılması gerekir. Ancak muhdesatın bir kısım paydaşlara (ortaklara) ait olduğu konusunda tapuda şerh varsa veya bu hususta bütün paydaşlar ittifak ediyorlarsa ve muhdesat arzın değerinde bir artış meydana getiriyorsa bu artışın belirlenmesi için dava tarihi itibariyle arzın ve muhdesatın değerleri ayrı ayrı tespit edilir. Belirlenen bu değerler toplanarak taşınmazın tüm değeri bulunur. Bulunan bu değerin ne kadarının arza ne kadarının muhdesata isabet ettiği yüzdelik (%...) oran kurulmak suretiyle belirlenir. Satış sonunda elde edilecek bedelin bölüştürülmesi de bu oranlar esas alınarak yapılır. Muhdesata isabet eden kısım muhdesat sahibi paydaşa, geri kalan bedel ise payları oranında paydaşlara (ortaklara) dağıtılır.
+Bütünleyici parçanın (muhdesat) arzın paydaşlarına (ortaklarına) değil de üçüncü şahsa ait olduğunun anlaşılması halinde bu kimseyi muhdesat sahibi olarak davaya dahil etmek ve ona satış bedelinden pay vermek mümkün değildir.
+Somut olaya gelince; ortaklığın giderilmesine karar verilen dava konusu 2426 ada 2 parsel sayılı taşınmaz imar uygulaması sonucu 2426 ada 3 ve 2426 ada 4 parsel sayılı taşınmazlara ayrılmış olup sicil kaydı kapatılan, üzerinde işlem yapma olanağı bulunmayan taşınmaz yönünden ortaklığın giderilmesine karar verilmesi ve tarafların muhdesat beyanı yönünden yukarıda açıklandığı gibi inceleme yapılmadan karar verilmiş olması doğru görülmemiş, bu sebeple hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; tarafların temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın yatıranlara iadesine, 08/12/2020 tarihinde oy birliğiyle karar verildi.
