@@ -1,0 +1,14 @@
+1. Ceza Dairesi 2020/1525 E. , 2020/3249 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+SUÇ : Kasten öldürme, kasten öldürmeye azmettirme, kasten yaralama, kasten yaralamaya azmettirme
+HÜKÜM : ... Bölge Adliye Mahkemesi 2. Ceza Dairesi tarafından 11/07/2019 tarihli ve 2018/2255 Esas- 2019/1491 Karar numaralı karar ile Kayseri 3. Ağır Ceza Mahkemesinin 24/05/2018 tarihli ve 2018/85 Esas-2018/337 Karar numaralı kararıyla ilgili olarak;
+1- Sanık ... hakkında ...'ı kasten yaralama suçundan kurulan hüküm yönünden, ... vekilinin CMK'nin 279/1-b maddesi uyarınca istinaf başvurusunun reddi,
+2- Sanık ... hakkında maktul ...'ya yönelik azmettirme,... ve ...'ya yönelik kasten yaralamaya azmettirme, sanık ... hakkında maktul ...'yı kasten öldürme, ... ve ...'yı kasten yaralama, sanık ... hakkında maktul ...'yı kasten öldürme ve ...'yı kasten yaralama suçlarından dolayı verilen hükümlerle ilgili olarak, sanık ... müdafii, sanık ... müdafii, sanık ... müdafii, sanık ... müdafii, ..., ... ve ... müdafiilerinin CMK'nin 280/1-a maddesi uyarınca istinaf taleplerinin reddi, ... ve ...'ın tutukluluk hallerinin devamı,
+3- Sanık ... hakkında ...'ı kasten yaralama suçundan kurulan hükümle ilgili olarak sanık müdafii ve ... vekilinin CMK'nin 280/2. maddesi uyarınca istinaf talebinin reddi,
+4- Kayseri 3. Ağır Ceza Mahkemesinin 24/05/2018 tarih, 2018/85 esas, 2018/337 karar sayılı hükmünün sanık ... hakkında maktul ...'yı kasten öldürme suçundan kurulan hüküm yönünden Ceza Muhakemesi Kanununun 280. maddesinin 2. fıkrası uyarınca kaldırılarak, sanık ...'ın maktul ...'yı kasten öldürme suçuna "fail" veya yardım eden olarak katıldığına, iştirak iradesi bulunduğuna dair hertürlü kuşkudan uzak, yeterli ve kesin kanıt elde edilemediğinden suçu işlediğinin sabit olmaması nedeniyle CMK'nin 223/2-e maddesi uyarınca beraati.
+Sanık ...'ın bihakkın tahliyesi.
+TEMYİZ EDENLER : ... BAM Cumhuriyet Başsavcılığı, katılan ..., katılan sanıklar ..., ..., ..., ... müdafileri.
+TÜRK MİLLETİ ADINA
+Dairemizcede benimsenen Yargıtay Ceza Genel Kurulunun 06/03/2007 gün ve 31/56 sayılı kararı gereğince Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğnamede görüş bildirilmeyen hükümlerle ilgili olarak özel dairece temyiz incelemesi yapılıp karar verilemeyeceği, sanık ...’in mağdur ...’e karşı nitelikli kasten yaralama suçundan kurulan mahkumiyet hükmüne ilişkin olarak, ... Bölge Adliye Mahkemesi 2. Ceza Dairesi tarafından esastan reddine dair karar verildiği, Cumhuriyet Savcısı tarafından, sanık ...’in mağdur ...’e karşı eyleminin kasten öldürmeye teşebbüs suçunu oluşturacağı gerekçesiyle hükmün temyiz edildiği, suç vasfına yönelik bu temyize karşı bu hükme yönelik tebliğnamede görüşe yer verilmediği dikkate alınarak, bu yönde ek tebliğname düzenlenmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08/12/2020 gününde oy birliği ile karar verildi.
