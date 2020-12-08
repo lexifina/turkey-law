@@ -1,0 +1,49 @@
+Danıştay 4. Daire Başkanlığı 2016/12308 E. , 2020/5319 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+DÖRDÜNCÜ DAİRE
+Esas No : 2016/12308
+Karar No : 2020/5319
+
+TEMYİZ EDEN TARAFLAR : 1- ... Lastik Sanayi Pazarlama Turizm Taşımacılık ve İnşaat Ticaret Limited Şirketi
+VEKİLİ : Av. ...
+2- ... Vergi Dairesi Başkanlığı
+(... Vergi Dairesi Müdürlüğü)
+
+VEKİLİ : Av. ...
+İSTEMİN KONUSU : ... Vergi Mahkemesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenerek taraflarca aleyhlerine olan hüküm fıkralarının bozulması istenilmektedir.
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacı şirket adına, sahte fatura kullandığından bahisle tarh edilen 2010/12 ve 2011/3,4,10 dönemleri vergi ziyaı cezalı katma değer vergileri ile kesilen özel usulsüzlük cezalarının kaldırılması istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: Vergi Mahkemesince verilen kararda; davacının ilgili dönemde fatura aldığı ... Vergi Dairesi mükellefi ... Yedek Parça Otomotiv İnşaat Nakliyat San. ve Tic. Ltd. Şti. hakkındaki tespitlerden anılan mükellef tarafından düzenlenen faturaların gerçek muameleye dayanmayan sahte faturalar olduğu sonucuna varıldığından yapılan cezalı tarhiyatların buna ilişkin kısmında hukuka aykırılık bulunmadığı, ... Vergi Dairesi mükellefi ... İnşaat ve İnşaat Malz. San. Tic. Ltd. Şti. hakkındaki tespitler ise anılan mükellefin sahte fatura düzenlediği hususunu ortaya koymaya yeterli olmadığından tarhiyatın bu kısmında ise isabet bulunmadığı, kesilen özel usulsüzlük cezalarında da hukuka uyarlık bulunmadığı sonucuna varılmıştır. Belirtilen gerekçelerle davanın kısmen kabul, kısmen reddine karar verilmiştir.
+TEMYİZ EDEN DAVACININ İDDİALARI : Davacı şirket tarafından, ... Yedek Parça Otomotiv İnşaat Nakliyat San. ve Tic. Ltd. Şti.'den alınan faturaların sahte olduğundan bahisle yapılan cezalı tarhiyatlarda hukuka uyarlık bulunmadığı, temyiz isteminin kabulü ile Mahkeme kararının davanın reddine ilişkin kısmının bozulması gerektiği ileri sürülmektedir.
+TEMYİZ EDEN DAVALININ İDDİALARI : Davalı idare tarafından, davacı adına yapılan cezalı tarhiyatlarda ve kesilen özel usulsüzlük cezalarında hukuka aykırılık bulunmadığı, temyiz isteminin kabulü ve Mahkeme kararının aleyhe kısmının bozulması gerektiği ileri sürülmektedir.
+DAVACININ SAVUNMASI : Temyiz isteminin reddi gerektiği savunulmuştur.
+DAVALININ SAVUNMASI : Cevap verilmemiştir.
+TETKİK HÂKİMİ : ...
+DÜŞÜNCESİ : Temyiz istemlerinin reddi ile usul ve yasaya uygun olan Vergi Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+
+Karar veren Danıştay Dördüncü Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE :
+Davacının ve davalı idarenin temyiz dilekçesinde ileri sürdüğü iddialar, temyize konu edinilen Mahkeme kararının ... Yedek Parça Otomotiv İnşaat Nakliyat San. ve Tic. Ltd. Şti.'den alınan faturalar nedeniyle yapılan vergi ziyaı cezalı tarhiyata ve kesilen özel usulsüzlük cezalarına ilişkin kısmının bozulmasını sağlayacak nitelikte görülmemiştir.
+Davalı idarenin, kararın ... İnşaat ve İnşaat Malz. San. Tic. Ltd. Şti.'den alınan faturalar nedeniyle yapılan cezalı tarhiyata dair kısmına ilişkin temyiz istemine gelince;
+213 sayılı Vergi Usul Kanunu'nun 3/B maddesinde, vergilendirmede vergiyi doğuran olay ve bu olaya ilişkin muamelelerin gerçek mahiyetinin esas olduğu, 134. maddesinin 1. fıkrasında, vergi incelemesinden maksadın, ödenmesi gereken vergilerin doğruluğunu araştırmak, tespit etmek ve sağlamak olduğu kurala bağlanmış, 359. maddesinin (b) bendinde ise gerçek bir muamele veya durum olmadığı halde bunlar varmış gibi düzenlenen belgeler, sahte belge olarak tanımlanmıştır.
+3065 sayılı Katma Değer Vergisi Kanunu'nun 29. maddesinin 1. fıkrasının (a) bendinde; mükelleflerin, yaptıkları vergiye tabi işlemler üzerinden hesaplanan katma değer vergisinden, bu Kanunda aksine hüküm olmadıkça faaliyetlerine ilişkin olarak, kendilerine yapılan teslim ve hizmetler dolayısıyla hesaplanarak düzenlenen fatura ve benzeri vesikalarda gösterilen katma değer vergisinin indirilebileceği hükme bağlanmıştır.
+Katma değer vergisi, bünyesinde yer alan indirim müessesesiyle yansıtılabilir bir vergidir. Katma değer vergisi sisteminde mükellef ve sorumlu; üretim ve dağıtım kademeleri içinde, verginin tahsiline, indirimlerin yapılmasına, beyan edilip ödenmesine aracılık eder. Bu bakımdan indirim, mükellefiyete bağlı bir görev olduğu kadar aynı zamanda bir haktır. Katma değer vergisinde genel prensip, vergiye tabi teslimler üzerinden hesaplanan vergiden, alış faturalarında gösterilen verginin indirilmesidir. Katma değer vergisi indirimi hakkından yararlanabilmek için Kanun bazı şartların varlığını öngörmüştür. Bu şartların bir kısmı esasa, bir kısmı ise şekle ilişkindir. Katma değer vergisi, vergiyi doğuran olayın gerçekleşmesi halinde, zincirleme olarak kendi içinde otokontrol sistemi taşımaktadır.
+Kayıt ve belge nizamına uyulması ve faturaların gerçek bir mal teslimi veya hizmet ifasına dayanması halinde, mal teslimi veya hizmet ifasına bağlı olarak tahsil edilen katma değer vergisinden, mükelleflerin kendilerine yapılan teslim ve ifaya ilişkin olarak ödedikleri katma değer vergisini indirmeleri mümkün olup, aksi durumda, faturaların gerçek bir mal teslimi veya hizmet ifasına dayanmadığının tespiti halinde, bu faturalarda yer alan katma değer vergisinin indirimi mümkün bulunmamaktadır.
+Buna göre, alış belgelerinde yer alan katma değer vergisinin indirim konusu yapılabilmesi için, alış faturası ya da benzeri vesikalarda ayrıca gösterilmesi ve bu vesikaların kanuni defterlere kaydedildiğinin tevsik edilmesinin yanında, söz konusu belgelerin gerçeği yansıtması da gerekmektedir.
+Yukarıda aktarılan mevzuat hükümlerine göre, uyuşmazlığın esasını, davacıya anılan faturaları düzenleyen firmanın düzenlediği faturaların, gerçek bir mal ve hizmet satışını içerip içermediği, dolayısıyla sahte olup olmadığı hususlarının tespiti oluşturmakta olup, uyuşmazlığın çözümü için söz konusu belgelerin hukuki mahiyetinin anlaşılabilmesi bakımından, bu belgeleri tanzim eden mükellef hakkında yapılan incelemeler sonucunda tespit edilen hususların irdelenmesi gerekmektedir.
+Davacının fatura aldığı ... Vergi Dairesi mükellefi ... İnşaat ve İnşaat Malz. San. Tic. Ltd. Şti. hakkında düzenlenen 03/11/2011 tarih ve 2011/52 sayılı Vergi Tekniği Raporu'nda; şirketin tuğla, kiremit, briket, kaldırım taşı vb. inşaat malzemeleri toptan ticareti faaliyetiyle iştigal etmek üzere mükellefiyet kaydı bulunduğu, defter ve belge isteme yazısının şirket müdürüne tebliğ edilmesine rağmen defter ve belgelerin incelemeye ibraz edilmediği, dolayısıyla şirketin defter tasdik bilgisine ulaşılamadığı, merkez iş yeri adresinde yapılan 12/10/2011 tarihli yoklamada, iş yerinin kapalı olduğu, şirket müdürüne telefon ile ulaşıldığı ve yeni irtibat bürosu adresinin tespit edildiği, yine merkez adresinde yapılan 26/10/2011 tarihli yoklamada, söz konusu adresin kapalı ve kilitli olduğu ve adreste kimsenin bulunmadığı, irtibat bürosu olarak tespit edilen adreste yapılan 26/10/2011 tarihli yoklamada ise, adresite ticari faaliyetin olmadığı, demirbaşın ve çalışan ücretli işçinin bulunmadığı hususlarının tespit edildiği, şirketin 2009 yılına ilişkin kurumlar vergisi beyannamesinin ve 2006/1-12, 2007/1-12 ve 2008/1-10 dönemine ilişkin katma değer vergisi beyannamelerinin verilmediği, 2008/10 ila 2011/8 dönemine ait katma değer vergisi beyannamelerinde ise yüksek tutarlı matrahlar beyan edildiği, şirketin 2006 ila 2011 takvim yıllarında düzenlediği faturalar nedeniyle sahte ve muhteviyatıcı itibariyle yanıltıcı belge düzenleyenler listesine alınması ve 2004/13 sayılı Uygulama İç Genelgesi uyarınca mükellefiyetinin re'sen terkin edilmesi gerektiği tespitlerine yer verilmiştir.
+Yukarıda yer verilen tespitlerin birlikte değerlendirilmesinden, yapılan yoklamalarda şirketin yeterli fiziki kapasiteye, emtiaya ve ticari organizasyona sahip olmadığının tespit edilmesine rağmen yüksek tutarlı katma değer vergisi matrahları beyan edildiği, defter ve belge isteme yazısının şirket müdürüne tebliğ edilmesine rağmen şirketi defter ve belgelerinin incelemeye ibraz edilmediği, kaldı ki şirketin faaliyet konusunun tuğla, kiremit, briket, kaldırım taşı vb. inşaat malzemeleri toptan ticareti olmasına rağmen davacı adına düzenlenen iki adet fatura muhteviyatının lastik satışına ilişkin olduğu hususları göz önünde bulundurulduğunda, mükellefin uyuşmazlık konusu dönemde davacıya düzenlediği faturaların sahte belge niteliğinde olduğu sonucuna ulaşıldığından, bu faturalar nedeniyle yapılan cezalı tarhiyatta hukuka aykırılık, Vergi mahkemesi kararının buna ilişkin kısmında ise hukuki isabet görülmemiştir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Davacının temyiz isteminin reddine, davalı idarenin temyiz isteminin kısmen kabulüne, kısmen reddine,
+2. Temyize konu ... Vergi Mahkemesinin ... tarih ve E:..., K:... sayılı kararının ... Yedek Parça Otomotiv İnşaat Nakliyat San. ve Tic. Ltd. Şti.'den alınan faturalar nedeniyle yapılan cezalı tarhiyata ve kesilen özel usulsüzlük cezalarına ilişkin kısmının ONANMASINA,
+3. Mahkeme kararının ... İnşaat ve İnşaat Malz. San. Tic. Ltd. Şti.'den alınan faturalar nedeniyle yapılan cezalı tarhiyata ilişkin kısmının BOZULMASINA,
+4. 492 sayılı Harçlar Kanunu'na bağlı (3) sayılı Tarife uyarınca, davacı aleyhine onanan tutar üzerinden binde 9,10 oranında ve ... TL den az olmamak üzere hesaplanacak nispi karar harcından, varsa evvelce ödenen harcın mahsubundan sonra kalan harç tutarının temyiz eden davacıdan alınmasına,
+5. Yeniden bir karar verilmek üzere dosyanın anılan Mahkemeye gönderilmesine,
+6. 2577 sayılı İdari Yargılama Usulü Kanunu'nun (Geçici 8. maddesi uyarınca uygulanmasına devam edilen) 54. maddesinin 1. fıkrası uyarınca bu kararın tebliğ tarihini izleyen onbeş (15) gün içinde kararın düzeltilmesi yolu açık olmak üzere, 08/12/2020 tarihinde oybirliğiyle karar verildi.
