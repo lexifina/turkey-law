@@ -1,0 +1,18 @@
+4. Ceza Dairesi 2020/18882 E. , 2020/18873 K.
+
+"İçtihat Metni"
+
+KARAR
+
+Hakaret suçundan sanık ...'in, 5237 sayılı Türk Ceza Kanunu’nun 125/1, 125/4, 62 ve 52/2. maddeleri uyarınca 1.740,00 Türk lirası adlî para cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılmasına dair Kadirli 1. Asliye Ceza Mahkemesinin 10/03/2016 tarihli ve 2015/564 esas, 2016/161 sayılı kararının 01/06/2016 tarihinde kesinleşmesini müteakip, sanığın denetim süresi içerisinde 13/08/2017 tarihinde işlediği kasıtlı suçtan mahkum edildiğinin ihbar edilmesi üzerine hükmün açıklanmasına, sanığın 5237 sayılı Kanun'un 125/1, 125/4, 62 ve 52/2. maddeleri uyarınca 1.740,00 Türk lirası adlî para cezası cezalandırılmasına dair Kadirli 1. Asliye Ceza Mahkemesinin 21/11/2019 tarihli ve 2019/366 esas, 2019/522 sayılı kararının Adalet Bakanlığı tarafından kanun yararına bozulmasının istenilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığının 20/05/2020 tarih ve 2020/44389 istem yazısıyla dava dosyası Dairemize gönderilmekle incelendi:
+İstem yazısında; "Dosya kapsamına göre, mahkemesince, sanığın katılan hitaben söylediği “sen haddini aşıyorsun, sen kim oluyorsun lan, arkanda kim var oğlum, dayın kim, kavgamı istiyorsun, döğüş mü istiyorsun"” şeklindeki sözleri nedeniyle sanık hakkında hakaret suçundan mahkûmiyet kararı verildiğinin anlaşılması karşısında, kaba hitap tarzı niteliğindeki sözlerin, katılanın onur, şeref ve saygınlığını rencide edici boyutta olmaması nedeniyle hakaret suçunun unsurlarının oluşmadığı anlaşıldığından, sanığın hakaret suçundan beraatine karar verilmesi gerektiği gözetilmeksizin, yazılı şekilde mahkûmiyetine karar verilmesinde isabet görülmemiştir." denilmektedir.
+Hukuksal Değerlendirme:
+Hakaret fiillerinin cezalandırılmasıyla korunan hukuki değer, kişilerin onur, şeref ve saygınlığı olup, bu suçun oluşabilmesi için, davranışın kişiyi küçük düşürmeye matuf olarak gerçekleşmesi gerekmektedir. Bir hareketin tahkir edici olup olmadığı bazı durumlarda nispi olup, zamana, yere ve duruma göre değişebilmektedir. Kişilere yönelik her türlü ağır eleştiri veya rahatsız edici sözlerin hakaret suçu bağlamında değerlendirilmemesi, sözlerin açıkça, onur, şeref, ve saygınlığı rencide edebilecek nitelikte somut bir fiil veya olgu isnadını veya sövme fiilini oluşturması gerekmektedir.
+İncelenen somut olayda; sanığın katılana hitaben söylediği iddianamede tanımlanıp, mahkemenin de kabul ettiği kaba hitap tarzındaki "sen haddini aşıyorsun, sen kim oluyorsun lan, arkanda kim var oğlum, dayın kim, kavgamı istiyorsun, döğüş mü istiyorsun"sözünün, mağdurun onur, şeref ve saygınlığını rencide edici boyutta olmaması nedeniyle hakaret suçunun unsurlarının oluşmadığından, sanık hakkında beraat kararı verilmesi gerekirken, mahkumiyetine karar verilmesi hukuka aykırıdır.
+Sonuç ve Karar:
+Yukarıda açıklanan nedenlerle;
+Yargıtay Cumhuriyet Başsavcılığı’nın, kanun yararına bozma isteği doğrultusunda düzenlediği tebliğnamedeki düşünce yerinde görüldüğünden,
+1- Hakaret suçundan sanık ... hakkında kurulan Kadirli 1. Asliye Ceza Mahkemesinin 21/11/2019 tarihli ve 2019/366 esas, 2019/522 sayılı kararının, 5271 sayılı CMK’nın 309. maddesi uyarınca BOZULMASINA,
+2- Hükümdeki hukuka aykırılık sanığa verilen cezanın kaldırılmasını gerektirmekle, 5271 sayılı CMK’nın 309. maddesinin 4-d fıkrası gereğince, sanığın hakaret suçundan BERAATİNE,
+3- Sanığın beraat etmesi nedeni ile bu suç için yapılan yargılama giderinin Hazine üzerinde bırakılmasına,
+4- Hükmolunan cezanın çektirilmemesine, dosyanın Yüksek Adalet Bakanlığı'na sunulmak üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 08/12/2020 tarihinde oy birliğiyle karar verildi.
