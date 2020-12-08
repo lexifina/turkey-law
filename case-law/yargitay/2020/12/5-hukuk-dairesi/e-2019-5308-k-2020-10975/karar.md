@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2019/5308 E. , 2020/10975 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 4. Hukuk Dairesince istinaf isteminin kabulü ile HMK’nun 353/1-b-2 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş; davalılar vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 08/12/2020 günü temyiz eden taraf vekillerinin yüzlerine karşı duruşmaya başlanarak sözlü açıklamaları dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava konusu ... ili ... İlçesi, ... Mahallesi ... parsel sayılı taşınmazdan ifrazen oluşan ... parsel sayılı taşınmazın sayılı taşınmazın fiili imar uygulaması sonucu oluşan imar parseli mi, yoksa imar planına dahil olmakla birlikte olduğu gibi bırakılan kadastro parseli mi olduğu,dava konusu taşınmazdan İmar Kanunu 15 ve 16.maddeleri uyarınca kamuya terk edilen bir kısım olup olmadığının ilgili Belediye İmar Müdürlüğü ile Tapu Müdürlüğünden ayrı ayrı sorulmasından,
+Sonra, alınacak cevaplarla birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 08/12/2020 gününde oybirliğiyle karar verildi.
