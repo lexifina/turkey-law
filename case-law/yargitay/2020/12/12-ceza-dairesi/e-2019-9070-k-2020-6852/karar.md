@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/9070 E. , 2020/6852 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62/1, 50/1-a, 52/2-4. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre, olay günü gündüz vakti, meskun mahal içi, iki şertili iki yönlü asfalt yolda sanığın sevk ve idaresindeki otomobil ile dört yönlü kontrolsüz kavşağa geldiği esnada, kavşağın sağ kolundan gelen katılanların bulunduğu otomobile geçiş önceliğini vermemesi nedeniyle kavşak içerisinde çarpışmaları şeklinde meydana gelen ve katılanların basit tıbbi müdahale ile giderilebilir şekilde yaralanması ile sonuçlanan olayda, taksirli suçlar açısından temel cezanın belirlenmesinde; TCK'nın 61/1. ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle, aynı Kanunun 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, asli kusurlu olarak meydana getirdiği kaza sonucu iki kişinin yaralanmasına neden olan sanık hakkında, adalet ve hakkaniyet kuralları uyarınca cezada orantılılık ilkesi gözetilerek alt sınırdan uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde hüküm kurularak sanık hakkında eksik cezaya hükmolunması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın ceza miktarına ve sair nedenlere ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 08/12/2020 tarihinde oybirliğiyle ile karar verildi.
