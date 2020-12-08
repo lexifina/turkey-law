@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2020/3417 E. , 2020/14644 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mahkumiyetine karar verilen temyiz dışı sanık ...’ün yokluğunda verilen 17/12/2015 tarihli kararın tebliği için adı geçenin bilinen en son adresi esas alınarak çıkarılan tebligatın adresten tanınmadığı gerekçesiyle bila tebliğ iade edilmesi üzerine, Tebligat Kanunu’nun 35. maddesi uyarınca tebligat yapıldığı anlaşılmakta ise de; Tebligat Kanunu'nun 35. maddesine göre tebliğin usulüne uygun olarak yapılabilmesi için daha önce aynı adrese kanunun gösterdiği usullere göre bir tebligat yapılmış olması ve sanığın adres kayıt sisteminde adresinin de bulunmaması gerekmektedir. Aksi halde 35. maddeye göre tebligat yapılması mümkün değildir. Mahkemeye bildirilen adrese daha önce yapılmış herhangi bir tebligat bulunmadığından ve sanığın MERNİS adresi de tespit edilmeden kendisine 35. maddeye göre yapılan tebligat işleminin usulsüz olduğunun anlaşılması karşısında; adı geçen sanığa gerekçeli kararın usulüne uygun olarak (sanığın cezaevinde olması halinde cezaevinde tebliği, aksi halde sanığın ifadesinde bildirdiği son bilinen adresine kararın tebliği, bu adrese de tebliğ yapılamaması halinde güncel MERNİS adresine tebliğ yapılmak suretiyle) tebliğ edilerek, tebliğ belgesi ile birlikte verilmesi halinde temyiz dilekçesi de eklendikten ve ek tebliğname de düzenlendikten sonra incelenmek üzere iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 08.12.2020 gününde oybirliğiyle karar verildi.
