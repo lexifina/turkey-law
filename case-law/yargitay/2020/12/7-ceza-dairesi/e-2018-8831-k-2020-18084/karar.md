@@ -1,0 +1,6 @@
+7. Ceza Dairesi 2018/8831 E. , 2020/18084 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Gerekçeli kararın, Van M Tipi Kapalı Ceza İnfaz Kurumu'nda bulunan ve hükmü temyiz etmeyen sanık ...'a 14.06.2016 tarihinde “ Muradiye Asliye Ceza Mahkemesi'nin 25/05/2016 tarih 2015/141 Esas- 2016/187 Karar sayılı gerekçeli kararı okumak almak suretiyle tebliğ/tebellüğ ettim." şeklinde düzenlenen Tebliğ-Tebellüğ Belgesi ile tebliğ edildiği ancak, 5271 sayılı CMK'nun 35/3. maddesindeki “ilgili taraf serbest olmayan bir kişi veya tutuklu ise tebliğ edilen karar kendisine okunup anlatılır” şeklindeki düzenleme karşısında, tebligatın usülüne aykırı olduğu anlaşılmakla, gerekçeli kararın sanığın halen cezaevinde bulunması halinde CMK'nun 35/3. maddesine göre, cezaevinde bulunmaması durumunda ise 7201 sayılı Tebligat Kanunu'na göre yeniden tebliği ile kararı temyiz etmesi halinde, temyiz dilekçesi eklendikten ve bu temyize ilişkin ek tebliğname de düzenlendikten sonra Dairemize iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 08/12/2020 tarihinde oy birliğiyle karar verildi.
