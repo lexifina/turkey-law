@@ -1,0 +1,23 @@
+10. Ceza Dairesi 2015/3773 E. , 2020/8704 K.
+
+"İçtihat Metni"Mahkeme : İSTANBUL(Kapatılan) 9. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : 1-Mahkûmiyet (sanıklar Ahmet, Cemil Mustafa hakkında)
+2-Beraat (sanık ... hakkında)
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+A-Sanıklar ... ve ... hakkında uyuşturucu madde ticareti yapma suçundan kurulan mahkumiyet hükümlerinin incelenmesinde:
+TCK'nın 53. maddesinin uygulanması ile ilgili olarak Anayasa Mahkemesi'nin 08.10.2015 tarih ve E.2014/140; K.2015/85 sayılı kararı ve 7242 sayılı Kanunla yapılan değişikliklerin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Sanık ... hakkındaki bozmaya uyulduğu, yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdani kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların doğru olarak belirlendiği anlaşıldığından, sanıklar müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA,
+B-Sanık ... hakkında uyuşturucu madde ticareti yapma suçundan kurulan beraat hükmünün incelenmesinde:
+Hüküm tarihinde yürürlükte bulunan 1136 sayılı Avukatlık Kanunu'nun 168.maddesi ile Avukatlık Asgari Ücret Tarifesinin 13.maddesinin 5.fıkrası uyarınca, beraat eden ve kendisini bir vekil ile temsil ettiren sanık lehine maktu vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde olduğundan, hükmün CMUK’nun 321. maddesi gereğince BOZULMASINA, ancak bu durumların yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan;
+Hüküm fıkrasına, "Hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre 2.640,00 TL maktu vekalet ücretinin Hazineden alınarak sanık ...’a ödenmesine” cümlesinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA,
+C-Sanık ... hakkında uyuşturucu madde ticareti yapma suçundan kurulan mahkumiyet hükmünün incelenmesinde:
+Bozmaya uyulduğu, yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilen dışında doğru biçimde belirlendiği anlaşıldığından; sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1-UYAP sistemi üzerinden yapılan incelemede; sanık ... hakkında; İstanbul 9. Ağır Ceza Mahkemesinin 10.12.2013 tarih, 2013/20 esas ve 2013/194 karar sayılı dosyasında, suç tarihi 04.12.2007 ve iddianame tarihi 30.06.2009 olan uyuşturucu madde ticareti yapma suçu nedeniyle, yargılama yapılarak cezalandırılmasına karar verildiği ve bu kararın Dairemizin 11.03.2016 tarih, 2015/5401 esas ve 2016/764 sayılı kararı ile düzeltilerek onanarak kesinleştiği, temyize konu dosyada ise sanığın 28.05.2007 tarihli eylemi nedeniyle 03.06.2009 tarihli iddianame ile kamu davası açıldığı, suç tarihleri ve iddianame tarihlerine göre hukuki kesintinin bulunmadığı anlaşılmakla, belirtilen dosyanın aslı veya tamamının onaylı örneği bu dosya içine konularak incelenip, sonucuna göre tüm deliller birlikte değerlendirilip, eylemlerin tek suç, iki ayrı suç ya da zincirleme suç oluşturup oluşturmadığı tartışılıp değerlendirildikten sonra, zincirleme suç oluşturduğunun kabul edilmesi durumunda; ağır sonuç doğuran suç esas alınarak belirlenecek cezanın, zincirleme suç nedeniyle TCK'nın 43. maddesi gereğince artırılması ve böylece bulunacak sonuç cezanın, kesinleşen hükümdeki sonuç cezadan “fazla olması halinde” aradaki fark kadar “ek cezaya hükmolunması", aksi halde “ek ceza verilmesine yer olmadığına" karar verilmesi gerektiği gözetilmeden, eksik araştırma ile hüküm kurulması,
+2-İstanbul Kriminal Polis Laboratuvarı Müdürlüğü'nce suç konusu maddelerden alınan şahit numunenin de müsaderesine karar verilmesi gerektiğinin gözetilmemesi,
+3-Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 karar sayılı kararı ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve 7242 sayılı Kanunla yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazı bu nedenlerle yerinde görülmüş olduğundan, hükmün BOZULMASINA,
+08.12.2020 tarihinde oy birliği ile karar verildi.
