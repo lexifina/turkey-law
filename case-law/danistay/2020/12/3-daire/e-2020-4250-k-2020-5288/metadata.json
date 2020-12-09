@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "3. Daire",
+  "chamber_as_listed": "3. Daire",
+  "esas_no": "2020/4250",
+  "karar_no": "2020/5288",
+  "decision_date": "2020-12-09",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=704171000",
+  "source_id": "704171000",
+  "source_sha256": "441aa31219cc92e651db81bce08d4ddc3fff16eef38df6f6c8a906e69b67d796",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:704171000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
