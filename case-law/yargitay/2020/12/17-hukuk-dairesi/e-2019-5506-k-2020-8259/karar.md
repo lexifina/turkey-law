@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2019/5506 E. , 2020/8259 K.
+
+"İçtihat Metni"Asıl ve birleşen davada davacı ... ile asıl davada davalılar ..., ..., ... ve birleşen dava davalıları ..., ..., ... aralarındaki dava hakkında ... 10. Asliye Hukuk Mahkemesinden verilen 10.09.2015 gün ve 2015/249 – 2015/339 sayılı hükmün Dairenin 28.02.2019 gün ve 2016/12078 - 2019/2292 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde birleşen dava davalıları ..., ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.'nın geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK.'nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00 TL para cezasının birleşen dava davalıları ..., ...'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 20,80 TL kalan red harcının karar düzeltme isteyen birleşen dava davalıları ..., ...'den alınmasına 09/12/2020 tarihinde oybirliğiyle karar verildi.
