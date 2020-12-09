@@ -1,0 +1,13 @@
+(Kapatılan)3. Ceza Dairesi 2020/5281 E. , 2020/18489 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Mağdur sanıklar ... ve ...'ın temyiz dilekçelerinin incelenmesinde, sadece "sanık sıfatı" ile kendileri hakkında kurulan mahkumiyet hükümlerini temyiz ettikleri anlaşılmakla yapılan incelemede;
+1) Sanık ... hakkında mağdur ...'a karşı kasten yaralama suçundan kurulan mahkumiyet hükmü ile sanık ... hakkında 6136 sayılı Kanun'a muhalefet suçundan kurulan mahkumiyet hükümlerine yönelik sanıkların temyiz sebeplerinin incelenmesinde;
+Hükmolunan hapis cezaları yönünden, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de; bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanıkların yerinde görülmeyen temyiz sebeplerinin reddiyle hükümlerin istem gibi ONANMASINA,
+2) Sanık ... hakkında mağdur ...'a karşı kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik sanığın temyiz sebeplerinin incelenmesinde;
+Mağdur ... hakkında ... Hastanesinde görevli adli tıp uzmanı tarafından düzenlenen 08.05.2015 tarihli rapora göre, sanığın eylemi nedeniyle mağdurun "sol meme alt kısmında 1 cm., sağ ön kolda 1.5 cm., sol diz üst kısmında 1.5 cm., sağ bacak ve ayakta 0.5x1 cm., sağ gluteal bölgede 1 cm. kesi" meydana gelecek ve göğsündeki kesi pnömotoraks ve perikardiyal effüzyona neden olup hayati tehlike yaratacak şekilde yaralandığı olayda, sanığın üzerine atılı suçu öldürücü etkiye sahip bıçakla işlemesi, birden fazla darbenin bulunması, kalbe nafiz kesinin yeri ve niteliği de dikkate alınarak, sanığın mağdura yönelik eyleminin "kasten öldürmeye teşebbüs" suçunu oluşturup oluşturmayacağına ilişkin delillerin takdir ve değerlendirmesinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün bu nedenle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, ceza miktarı açısından CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınmasına, 09.12.2020 gününde oy birliğiyle karar verildi.
