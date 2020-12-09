@@ -1,0 +1,14 @@
+8. Ceza Dairesi 2020/5839 E. , 2020/19221 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+I-Sanık ... hakkında kurulan hüküm bakımından yapılan incelemede;
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, bir sebebe dayanmayan temyiz itirazının reddiyle hükmün ONANMASINA,
+II-Sanık ... hakkında kurulan hüküm bakımından yapılan incelemede ise;
+25.06.2019 tarih ve 2019/8-249 Esas ve 2019/499 Karar sayılı Ceza Genel Kurul kararında belirtildiği üzere; TCK.nın 268. maddedeki suçun oluşması için öncelikle, fail tarafından işlenen bir suçun bulunması gerekmektedir. Başka deyişle iftira suçunun aksine, bu madde bakımından gerçek bir suçun işlenmesi ve bu suçun faili ile 268. maddedeki eylemin failinin aynı kişi olması zorunludur.
+İşlenmiş olması gereken suçun kasıtla veya taksirli suç olması arasında bir fark bulunmamaktadır. Fakat, maddede yalnızca suçtan söz edilmekle, kabahatler veya disiplin eylemleri madde kapsamında değerlendirilmektedir.
+Maddedeki ifade biçiminin hatalı olduğu söylenebilir ise de, mevcut düzenleme karşısında, failin gerçekte o suçu işlememiş bulunduğunun anlaşılması halinde, başkasının kimlik bilgilerini kullanma eyleminin 268. maddedeki suçu oluşturmadığını kabul etmek, kanunilik ilkesi bakımından zorunlu görülmektedir. Bu tür eylemlerde 206. maddesinin uygulanması gereklidir.
+Hırsızlık suçundan verilen ve kesinleşen beraat kararı karşısında hukuken sanığın işlediği bir suç bulunmadığının kabulünde zorunluluk bulunduğu halde kolluk görevlisine (düzenlenecek bir belgeye esas olarak) beyanda bulunurken, başkasına ait kimliği veya bilgileri kullanma eylemi 268. maddeyi değil 206. maddedeki suçu oluşturmaktadır.
+Bu açıklamalar ışığında hırsızlık suçunun şüphelisi olarak yakalanması üzerine hakkında soruşturmaya başlandığı sırada kimliğini kardeşi ... olarak beyan eden sanık hakkında hırsızlık suçundan dava açıldığı, bu suçtan beraat ettiği ve bu kararın da temyiz edilmeden kesinleştiği anlaşılmakla; kesinleşen beraat kararı karşısında sanığın "işlediği bir suçtan" söz edilemeyeceği cihetle TCK.nın 268. maddesinde tanımlanan suçun unsurları oluşmayıp sanığın TCK.nın 206. maddesi uyarınca cezalandırılması gerektiği halde yazılı gerekçe ile başkasına ait kimlik veya kimlik bilgilerini kullanma suçundan hüküm tesis edilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nın 321. maddesi uyarınca BOZULMASINA, 09.12.2020 gününde oybirliğiyle karar verildi.
