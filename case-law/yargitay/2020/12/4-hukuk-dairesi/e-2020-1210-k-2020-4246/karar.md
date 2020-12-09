@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2020/1210 E. , 2020/4246 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı Maliye Bakanlığı-Gelir İdaresi Başkanlığı ... Vergi Dairesi Başkanlığı vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 11/03/2015 gününde verilen dilekçe ile 6183 sayılı Kanun'a dayalı tapu iptal ve tescil istenmesi üzerine mahkemece yapılan yargılama sonunda; taşınmazın davalı ... adına olan tapusunun iptali ile davalı ... oğlu ... adına tapuya tesciline, Muris ...'ün mirasçıları açısından mirası reddettiklerinden dolayı husumet yönünden davanın reddine, davalı belediyenin husumet ehliyeti olmaması nedeniyle davalı ... yönünden reddine dair verilen 10/05/2016 günlü kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA 09/12/2020 gününde oy birliğiyle karar verildi.
