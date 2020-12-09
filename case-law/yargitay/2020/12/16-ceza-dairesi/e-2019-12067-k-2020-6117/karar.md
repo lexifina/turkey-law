@@ -1,0 +1,11 @@
+16. Ceza Dairesi 2019/12067 E. , 2020/6117 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, TMK 5/1, TCK'nın 62, 53, 58/9, 63 maddeleri uyarınca mahkumiyet kararına ilişkin istinaf başvurusunun süre yönünden reddine
+07.11.2019 tarihli ek karar: Sanık müdafiinin temyiz
+talebinin reddine
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre yapılan temyiz incelemesi sonunda dosya incelenerek gereği düşünüldü;
+24.10.2019 tarih ve 30928 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 29. maddesi ile 5271 sayılı Ceza Muhakemesi Kanununun 286. maddesine eklenen 3. fıkrada Terörle Mücadele Kanununun 7. maddesinin 2. fıkrası kapsamında kurulan beş yıl veya daha az hapis cezasını gerektiren mahkumiyet hükümleri temyiz kapsamına dahil olduğu, aynı Kanunun 31. maddesi ile Ceza Muhakemesi Kanununa eklenen 5. maddesine göre 286. maddenin üçüncü fıkrasında yapılan düzenlemenin, bu maddenin yayımlandığı tarihten itibaren on beş gün içinde talep etmek koşuluyla aynı suçlarla ilgili olarak Bölge Adliye Mahkemelerince verilmiş kesin nitelikteki kararlar hakkında da uygulanacağı belirtilmiş ise de, sanık hakkında İlk Derece Mahkemesince 20.11.2017 tarihinde sanık ve müdafiinin yüzüne karşı verilen hükmün, istinaf edilmeksizin kesinleştiği, sanık ve müdafii tarafından yasal süresinden sonra bulundukları istinaf istemlerinin mahkemesince reddine karar verildiği, bu ret kararlarına karşı da süresi içinde istinaf isteminde bulunulmadığı, hükmün kesinleştirilerek infazına başlandıktan sonra sanık müdafii tarafından 24.10.2019 tarihinde yayımlanarak yürürlüğe giren 7188 sayılı Kanun uyarınca temyiz isteminde bulunduğu, mahkemece 07.11.2019 tarihli ek karar ile temyiz talebinin reddine dair temyiz yolu açık olmak üzere karar verildiği, sanık müdafii tarafından bu karara karşı temyiz isteminde bulunduğu anlaşılmış ise de İlk Derece Mahkemesince verilen 12.11.2019 tarihli ek kararın denetiminin istinaf mahkemesi tarafından yapılması gerektiği cihetle dosyanın incelenmeksizin mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 09.12.2020 tarihinde oybirliğiyle karar verildi.
