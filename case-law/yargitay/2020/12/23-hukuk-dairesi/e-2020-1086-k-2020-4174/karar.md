@@ -1,0 +1,8 @@
+23. Hukuk Dairesi 2020/1086 E. , 2020/4174 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+- K A R A R -
+Davacı vekilince açılan sıra cetveline itiraz davası sonucunda mahkemece davanın kabulüne karar verilmiş olup, verilen kararın davalı vekilince temyiz edilmesi üzerine Dairemizce yerel mahkeme kararının bozulmasına karar verilmiştir.
+Bu kez Dairemiz kararına karşı, davacı vekili karar düzeltme talebinde bulunmuştur.
+Dava, muvazaa nedenine dayalı iptal istemine ilişkindir. Dosya kapsamına göre, davalı borçlu ...'ın maaşının üzerine konulan muhtelif hacizler, işveren kurum tarafından sıraya konulmuş olup, davacı tarafça bu sıralamada 1. sırada yer verilen davalı ...'ın alacağının muvazaalı olduğu iddiasıyla işbu davanın açıldığı anlaşılmıştır. Davacının iddialarının dosyadaki delillerle sabit hale geldiği, mahkemece davalıya iddiasını ispat için herhangi bir yükümlülük yüklenmediği ve kararın gerekçesinde bu hususta bir tespite yer verilmediği, gerekçedeki iddialar ve dosyadaki deliller ele alındığında davacının iddiasını ispat ettiği bu nedenle kararın onanması gerekirken Dairemizce sehven bozulduğu anlaşıldığından, davacı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 05.02.2020 tarihli ve 2016/6275 E., 2020/712 K. sayılı, bozma kararının kaldırılarak, hükmün onanmasına karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 05.02.2020 tarihli ve 2016/6275 E., 2020/712 K. sayılı bozma kararı ortadan kaldırılarak, yerel mahkeme kararının ONANMASINA, aşağıda yazılı harcın davalı ... Uysal'dan alınarak hazineye gelir kaydına, peşin alınan karar düzeltme harcının talep halinde davacıya iadesine, 09.12.2020 tarihinde oy birliğiyle karar verildi.
