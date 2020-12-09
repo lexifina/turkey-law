@@ -1,0 +1,9 @@
+1. Hukuk Dairesi 2019/4011 E. , 2020/6562 K.
+
+"İçtihat Metni"MAHKEMESİ: ADANA BÖLGE ADLİYE MAHKEMESİ 1. HUKUK DAİRESİ
+DAVA TÜRÜ: TAPU İPTALİ VE TESCİL
+
+Taraflar arasındaki davadan dolayı ... Bölge Adliye Hukuk Mahkemesi 1.Hukuk Dairesince verilen 25.06.2019 gün ve 651-737 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenilmiş olmakla, dosya tetkik olunarak gereği düşünüldü.
+KARAR-
+Dava, muris muvazaası hukuksal nedenine dayalı pay oranında tapu iptali ve tescil olmazsa tenkis isteğine ilişkindir. İlk derece mahkemesince, davanın reddine karar verilmiş; Bölge Adliye Mahkemesince davacının istinaf başvurusunu esastan reddine karar verilmiştir. Bilindiği üzere, 6100 sayılı Hukuk Muhakemeleri Kanununun(HMK) 362/1-a maddesi uyarınca, 2019 yılı itibariyle dava değeri 58.800,00 TL'den az olan davalara ait bölge adliye mahkemesi kararlarına karşı temyiz yoluna gidilemeyeceği öngörülmüştür.Diğer yandan; muris muvazaası hukuksal sebebine dayalı davalarda dava değerinin, taşınmaz ya da taşınmazların tümünün değeri üzerinden davayı açan mirasçı ya da mirasçıların miras payına isabet eden değer olduğu da kuşkusuzdur.
+Somut olayda, taşınmazdaki temlike konu payın keşfen belirlenen değerinden (220.998,27TL) davacının miras payına(1/7) isabet eden kısmın 31.571,18TL olduğu gözetildiğinde, bu miktarın temyiz kesinlik sınırı altında kaldığı anlaşılmaktadır. Öte yandan, temyiz kesinlik sınırı içinde kalması nedeniyle temyiz kabiliyeti olmayan kararlara karşı temyiz isteği yönünden mahkemece bir karar verilebileceği gibi 01.06.1990 gün ve 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay tarafından da bir karar verilebilir.Yukarıda açıklanan nedenlerle, eldeki dava bakımından davacının temyiz dilekçesinin değerden REDDİNE, peşin alınan harcın istek halinde yatırana iadesine, 09/12/2020 tarihinde oybirliğiyle karar verildi.
