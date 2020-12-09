@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2019/3334 E. , 2020/8261 K.
+
+"İçtihat Metni" Davacı ... Hiz. A.Ş. ile davalılar ... Mağazacılık Tekstil San. ve Tic. Ltd. Şti., ... ... A.Ş. ... Şubesi, ... Tekstil Ürünleri Sanayi ve Ticaret A.Ş. aralarındaki dava hakkında ... Asliye Ticaret Mahkemesinden verilen 08.09.2015 gün ve 2012/277 – 2015/497 sayılı hükmün Dairenin 25.12.2018 gün ve 2015/16283 - 2018/12713 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.'nın geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK.'nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00 TL para cezasının davacıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 20,80 TL kalan red harcının karar düzeltme isteyen davacıdan alınmasına 09/12/2020 tarihinde oybirliğiyle karar verildi.
