@@ -1,0 +1,15 @@
+19. Ceza Dairesi 2019/32997 E. , 2020/18552 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yerel Mahkemece kumlan mahkumiyet hükmüyle birlikte, 5607 sayılı Kanun'un 13. maddesi ve 5237 sayılı Kanun'un 54. maddesindeki şartların gerçekleşmemesi sebebiyle, naküde kullanılan aracm iadesine de karar verildiği, iade kararının, araç hakkında açılmış müsadare davasının konusu olması bakımından, bozma kararıyla birlikte aracm iadesi hükmünün de ortadan kalkacağı, bu durumda yeniden yapılacak yargılama sonucunda tekrar iade karan verilmesi halinde, kanun yollarının tüketilmesi de dahil, bu kararın kesinleşmesinin uzun bir süre geçtikten sonra mümkün olacağı, kanun yolu denetiminde aracm iadesi kararının hukuka uygun bulunması halinde, bu süre zarfında şahsın, aracı üzerindeki hukuki tasarruf hakkından mahrum kalacağı, aksi durumun ise AÎHS ek 1 protokolün 1. maddesi ve Anayasa'nm 35. maddesiyle güvence altına alman mülkiyet hakkına haksız müdahale oluşturacağı, Yargıtayca bu aşamada yapılacak denetimin söz konusu sakıncaları ortadan kaldıracağı gibi, yargılamalım makul sürede bitirilmesi ilkesinin yerine getirilmesi bakımından da gerekli olduğu değerlendirilerek, temyize konu mahkeme hükmü ceza ve müsadere bakımından ayn başlıklarda İncelenmekle;
+1- ) Nakil aracının iadesi kararının incelenmesinde;
+Nakilde kullanılan aracm iadesine ilişkin mahkeme gerekçesi yerinde olmakla, İADE KARARININ ONANMASINA,
+2- ) Mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde ise;
+Hükümden soma 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanunun 61. maddesi ile 5607 sâyılı Kanün'nun 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarışma kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine 7242 sayılı Kanun’nun 62. maddesi ile değiştirilen 5607 sayılı Kanun'nun 5/2. maddesine eklenen fikra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nin 7. maddesi ve 7242 sayılı Kanun'un 63. maddesi ile 5607 sayılı Kanun'a eklenen geçici 12. maddenin 2. fikrası gözetilerek sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması,
+Bozmayı gerektirmiş ve samğm temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen HÜKMÜN, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. Maddesi uyarınca, tebliğnameye aykırı olarak BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 09/12/2020 tarihinde oy birliğiyle karar verildi.
