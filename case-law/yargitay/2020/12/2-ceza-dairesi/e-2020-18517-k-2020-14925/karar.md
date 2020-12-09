@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2020/18517 E. , 2020/14925 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+5271 sayılı CMK’nın 231. maddesinin 8. fıkrasında, hükmün açıklanmasının geri bırakılması halinde, denetim süresi içinde dava zamanaşımının duracağı ve maddenin 11. fıkrasında, denetim süresi içinde kasten yeni bir suç işlenmesi halinde mahkemece hükmün açıklanacağı düzenlenmiş olup, duran zamanaşımının, denetim süresi içinde işlenen suçtan dolayı verilen hükümlülük kararının kesinleşmesi koşuluyla suçun işlendiği tarihte yeniden işlemeye başlayacağı, dosya kapsamına göre hükmün açıklanmasının geri bırakılması kararının kesinleştiği 29/04/2010 tarihi itibariyle duran zamanaşımının kesinleşen sonraki mahkûmiyete konu suçun işlendiği 10/11/2014 günü yeniden işlemeye başladığı belirlenerek yapılan incelemede;
+Sanığın 15/01/2004 tarihinde, tedavi için geldiği Devlet Hastanesi’nin camlarını kırması biçimindeki eyleminin 765 sayılı TCK'nın 516/3 ve 5237 sayılı TCK'nın 152/1-a maddesindeki suça uyduğunun anlaşılması karşısında, 5237 sayılı TCK'nın 7. ve 5252 sayılı Kanun'un 9. maddeleri uyarınca yapılan değerlendirmede, dava zamanaşımı bakımından, 5237 sayılı TCK'nın 152/1-a maddesindeki kamu malına zarar verme suçu için öngörülen cezanın üst sınırına göre, aynı Kanun'un 66/1-e ve 67/4. maddeleri uyarınca hesaplanan 12 yıllık dava zamanaşımının, 765 sayılı TCK'nın 102/3, 104/2. maddelerine göre belirlenen dava zamanaşımına göre lehe olduğu belirlenerek yapılan incelemede;
+Sanığa yüklenen 5237 sayılı TCK'nın 152/1-a maddesindeki kamu malına zarar verme suçu için öngörülen cezanın üst sınırına göre, aynı Kanun'un 66/1-e ve 67/4. maddeleri uyarınca hesaplanan 12 yıllık dava zamanaşımının, suç tarihi olan 15/01/2004 tarihinden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının 5271 sayılı CMK'nın 223/8. maddesi gereğince zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 09/12/2020 gününde oybirliğiyle karar verildi.
