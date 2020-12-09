@@ -1,0 +1,11 @@
+(Kapatılan)3. Ceza Dairesi 2020/13322 E. , 2020/18584 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+1) Müştekinin yaralanmasına ilişkin, ... Adli Tıp Kurumu tarafından düzenlenen adli rapora göre; sanıkların eylemi nedeniyle müştekinin hayati tehlike geçirecek, yüzde sabit iz bırakacak ve kemik kırığına neden olacak şekilde yaralandığı olayda, birden fazla nitelikli halin ihlali (TCK'nin 87/3, 87/1-c ve 87/1-d maddeleri) ile atılı suçu işleyen sanıklar hakkında, meydana gelen zararın ağırlığı dikkate alınarak, 5237 sayılı TCK'nin 86/1. maddesi gereğince temel cezaya hükmedilirken, TCK'nin 3. maddesindeki cezada orantılılık ilkesi de gözetilerek hakkaniyete uygun ve sonuca etkili şekilde alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi,
+2) Olayda ilk haksız hareketin hangi taraftan geldiği hususunda tarafların farklı beyanlarda bulunduğu, aynı olayda müştekinin de sanıklardan Hanife'ye karşı basit yaralama eyleminden dolayı hakkında hükmün açıklanmasının geri bırakılması kararı verildiği, mahkemece ilk haksız hareketin kimden kaynaklandığının şüpheye yer bırakmayacak şekilde tespit edilmeye çalışılması, tespit edilemez ise CGK'nin 22.10.2002 tarih, 2002/4-238 Esas ve 2002/367 sayılı kararı gereğince şüpheli kalan bu husus nedeniyle sanıklar lehine 5237 sayılı TCK'nin 29. maddesinde düzenlenen haksız tahrik hükümlerinin asgari (1/4) oranda uygulanması gerekip gerekmediğinin tartışmasız bırakılması,,
+3) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas- 2015/85 Karar sayılı iptal kararı da gözetilerek sanıkların hak yoksunlukları yönünden hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıkların temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükümlerin bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ceza miktarı açısından CMUK'un 326/son maddesi gereğince sanıkların kazanılmış hakkının dikkate alınmasına 09/12/2020 gününde oy birliğiyle karar verildi.
