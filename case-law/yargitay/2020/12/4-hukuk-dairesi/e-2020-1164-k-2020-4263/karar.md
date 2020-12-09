@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2020/1164 E. , 2020/4263 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : ... Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı ... aleyhine 23/05/2018 gününde verilen dilekçe ile haksız eylem nedeniyle sadakat yükümlülüğüne uymayan eşin eylemine iştirak ve hakaret iddialarına dayalı manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; manevi tazminatın kısmen kabulüne dair verilen 09/07/2019 günlü karara karşı davacı ve davalı tarafın istinaf başvurusu üzerine yapılan incelemede; davacının istinaf başvurusunun esastan reddine, davalının istinaf başvurusunun kabulüne dair verilen 12/12/2019 günlü kararın Yargıtayca incelenmesi davacı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş olmasına, dava şartları, delillerin toplanması ve hukukun uygulanması bakımından da hükmün bozulmasını gerektirir bir neden bulunmamasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK’nun 370/1. maddesi gereğince ONANMASINA, HMK 302/5 ve 373. maddeleri uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesi hukuk dairesine gönderilmesine 09/12/2020 gününde kesin olarak oy birliğiyle karar verildi.
