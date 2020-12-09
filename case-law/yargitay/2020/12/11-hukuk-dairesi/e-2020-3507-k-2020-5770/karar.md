@@ -1,0 +1,6 @@
+11. Hukuk Dairesi 2020/3507 E. , 2020/5770 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı Adana 1. Asliye Ticaret Mahkemesi'nce verilen 22.06.2017 gün ve 2015/1512- 2017/947 sayılı hükmün Yargıtayca incelenmesinin davacı ... vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Davacılar vekillerinin karardan sonra davadan ve temyize feragate ilişkin dosyaya yazılı beyanda bulundukları, davacılardan ... vekili tarafından 17.08.2017 tarihinde temyiz dilekçesi verildiği ancak o tarihte sağ olan ...’nin vekil aracılığıyla diğer davacılar vekilleri gibi 18.07.2017 tarihinde temyizden feragat edildiğini beyan ettiği, ne var ki ...’yi vekaleten feragatte bulunan vekili Av. ...’nin vekaletinde temyizden feragat yetkisinin bulunmadığı, bu arada ...’nin de vefat ettiği anlaşılmakla, mirasçılarına usulüne uygun davetiye çıkarılarak davadan veya temyizden feragat edip etmedikleri sorularak, feragat ettikleri taktirde buna ilişkin yazılı beyanlarının alınması, tüm davacıların feragat etmesi halinde yerel mahkemece karar verilmesi ancak temyiz iradesinin ortaya konulması halinde ise inceleme yapılmaksızın Dairemize gönderilmek üzere GERİ ÇEVRİLMESİNE, 09.12.2020 tarihinde oybirliğiyle karar verildi.
