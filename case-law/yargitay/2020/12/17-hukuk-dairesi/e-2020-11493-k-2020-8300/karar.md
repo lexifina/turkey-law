@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2020/11493 E. , 2020/8300 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı itirazın kısmen kabulüne dair verilen kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+5684 sayılı Sigortacılık Yasasının 30/12.maddesi gereği sigorta tahkim komisyonlarının 40.000,00 TL'yi geçmeyen kararları kesindir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 1.6.1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay’ca da temyiz isteminin reddine karar verilebilir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince iddia, savunma ve toplanan kanıtlara göre; davacının başvurusunun kabulü ile 5.630,93 TL geçici iş göremezlik ve 45.581,30TL sürekli iş göremezlik tazminatı toplam 51.212,23 TL maddi tazminatın 12.2.2018 tarihinden itibaren işleyecek yasal faizi ile birlikte sigorta şirketinden alınarak başvuru sahibine verilmesine karar verilmiş, karara davalı vekili tarafından İtiraz Hakem Heyeti nezdinde itiraz edilmesi üzerine, itirazların kısmen kabulü ile Hakem Heyeti Kararının kaldırılarak aşağıdaki şekilde hüküm kurulmasına, başvuru talebinin kısmen kabulü ile 5.744,60 TL geçici iş göremezlik, 34.242,20 TL sürekli iş göremezlik tazminatı olmak üzere 39.986,80 TL tazminatın 12.2.2018 tarihinden itibaren işleyecek yasal faizi ile birlikte ...’den tahsili ile başvuru sahibine ödenmesine, fazlaya ilişkin talebin reddine karar verilmiş, karar davalı vekili tarafından temyiz edilmiştir.
+İtiraz Hakem Heyeti; itirazların kısmen kabulü ile Hakem Heyeti Kararının kaldırılarak, 39.986,80 TL tazminata karar verildiğine göre 40.000,00 TL'lik kesinlik sınırı olduğundan, davalı vekilinin temyiz isteminin miktar yönünden reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz isteminin (dilekçesinin) kesinlik nedeniyle REDDİNE, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 10/12/2020 gününde oybirliğiyle karar verildi.
