@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/5151 E. , 2020/14096 K.
+
+"İçtihat Metni"Alacaklıyı zarara uğratmak için mevcudu eksiltme suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; ... 6. İcra Ceza Mahkemesiyle ... 1. İcra Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine CMK'nın 18. maddesi hükmüne ve ... 6. İcra Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. İcra Ceza Mahkemesinin 23/01/2018 gün ve 2017/742 E. 2018/23 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 10/12/2020 tarihinde oy birliğiyle karar verildi.
