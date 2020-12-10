@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2019/5696 E. , 2020/8347 K.
+
+"İçtihat Metni"Davacı ... A.Ş. ile davalılar ..., ... Gıda Maddeleri İmalat ve Tic. Ltd Şti, ..., ..., ... aralarındaki dava hakkında ... 1. Asliye Hukuk Mahkemesinden verilen 07.06.2016 gün ve 2015/203 – 2016/350 sayılı hükmün Dairenin 08.05.2019 gün ve 2016/18945 - 2019/5471 sayılı kararı ile düzeltilerek onanmasına karar verilmiş olup, süresi içinde davalı ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.'nın geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK.'nın 440. maddesinde sayılan nedenlerden özellikle davalının hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00 TL para cezasının davalı ...'dan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 20,80 TL kalan red harcının karar düzeltme isteyen davalı ...'dan alınmasına 10/12/2020 tarihinde oybirliğiyle karar verildi.
