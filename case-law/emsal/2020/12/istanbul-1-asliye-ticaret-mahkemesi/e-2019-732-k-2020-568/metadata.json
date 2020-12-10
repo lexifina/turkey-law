@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 1. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 1. Asliye Ticaret Mahkemesi",
+  "esas_no": "2019/732",
+  "karar_no": "2020/568",
+  "decision_date": "2020-12-10",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=620902800",
+  "source_id": "620902800",
+  "source_sha256": "8d97ce18b4566a43463d96a0409b435214d0716c657ca00bf15fe6d768bc3617",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:620902800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
