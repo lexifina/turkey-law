@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2019/2477 E. , 2020/8338 K.
+
+"İçtihat Metni"Asıl ve birleşen davada davacılar (Kendisine asaleten ...’ya ve ...’a vesayeten) ..., ... ile davalılar ..., ..., ... Türk Sigorta A.Ş. aralarındaki dava hakkında ... 2. Asliye Hukuk Mahkemesi’nden verilen 30/06/2015 gün ve 2007/365-2015/293 sayılı kararın Dairemiz’in 17.9.2018 gün ve 2015/15054-2018/7802 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davacılar vekilli tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararınde belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.'nın geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK.'nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00 TL para cezasının davacılardan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 20,80 TL kalan red harcının karar düzeltme isteyen davacılardan alınmasına 10/12/2020 tarihinde oybirliğiyle karar verildi.
