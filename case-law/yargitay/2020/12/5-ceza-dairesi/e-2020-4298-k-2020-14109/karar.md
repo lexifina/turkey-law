@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2020/4298 E. , 2020/14109 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İhaleye fesat karıştırma
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelendi;
+CMK'nın 260/1. maddesine göre katılan sıfatını alabilecek surette ihaleye fesat karıştırma suçundan zarar görmüş olan Hazinenin kanun yoluna başvurma hakkının bulunması ve hükmün 27/03/2020 havale tarihli dilekçe ile vekili tarafından temyiz edilmesi karşısında, 3628 sayılı Kanunun 18. maddesindeki "...... avukatının yazılı başvuruda bulunması halinde Maliye Bakanlığı, başvuru tarihinde müdahil sıfatını kazanır." düzenlemesinin verdiği yetkiye ve CMK'nın 237/2. maddesine dayanılarak Hazinenin sanık hakkında açılan kamu davasına katılan olarak KABULÜNE, incelemenin katılanlar vekillerinin sanık hakkında kurulan beraat hükmüne yönelik temyiz itirazlarıyla sınırlı yapılmasına karar verildikten sonra gereği düşünüldü:
+Dava konusu ihale nedeniyle kurum zararı oluşmadığı nazara alındığında; sanığa isnat edilen suçun sübutu halinde 5237 sayılı TCK'nın 6459 sayılı Yasanın 12. maddesiyle değişik 235/3-b maddesi kapsamında düzenlenen ihaleye fesat karıştırma suçunu oluşturabileceği, bu suçun cezasının üst sınırına göre aynı Kanunun 66/1-e maddesinde yazılı 8 yıllık asli dava zamanaşımı süresine tabi olduğu, zamanaşımını en son kesen 14/04/2009 tarihli mahkumiyet hükmü ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından hükmün 5237 sayılı TCK'nın 7/2 ve 5320 sayılı Kanunun 8/1. maddeleri de gözetilmek suretiyle CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE 10/12/2020 tarihinde oy birliğiyle karar verildi.
