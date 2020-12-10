@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2019/12220 E. , 2020/11092 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 5. Hukuk Dairesinin istinaf isteminin esastan reddi ile HMK'nun 353/1-b-2 maddesi uyarınca düzeltilerek esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare vekili tarafından yapılan istinaf başvurusunun reddi ile yeniden esas hakkında karar verilmesine ilişkin ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince verilen hüküm, davacı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arazi niteliğindeki ... ili, ... ilçesi, ... mahallesi ... ada ... parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-f maddesi uyarınca gelir metodu esas alınarak değer biçilmesine ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine, dava konusu taşınmazın davalı adına olan tapu kaydının iptali ile yol olarak terkinine karar verilmesine ilişkin ilk derece mahkemesinden verilen karara karşı davacı idare vekili tarafından yapılan istinaf başvurusunun reddi ile gerekçeli kararın hüküm fıkrasının ödemeye ilişkin bendinin düzeltilerek yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1-) Davalı tapu maliki ... yargılama sırasında vefat ettiği ve mirasçıları davaya dahil edildiği halde, gerekçeli karar başlığında müteveffanın davalı olarak yer alması ve mirasçıların gerekçeli karar başlığında isimlerinin gösterilmemesi,
+2-) Dava konusu taşınmaz tapu kaydında (...) mahallesi olarak kayıtlı olduğu halde, maddi hata sonucu mahalle adının (...) olarak yazılması,
+Doğru değil ise de, bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden;
+... Bölge Adliye Mahkemesi 5. Hukuk Dairesinin 2019/2009 E. - 2019/4148 K. sayılı ilamının;
+a-) Gerekçeli karar başlığının (Davalı) bölümünde yer alan isim ve kimlik numarasının başlıktan çıkartılmasına, yerine (...), (...) ve (...) isimlerinin eklenmesine,
+b-) Hüküm kısmının (1) numaralı bendinde yer alan (...) kelimesinin hükümden çıkartılmasına, yerine (...) kelimesinin yazılmasına,
+Hükmün böylece HMK'nın 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nın 373/1. maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 5. Hukuk Dairesine GÖNDERİLMESİNE, 10/12/2020 gününde oybirliğiyle karar verildi.
