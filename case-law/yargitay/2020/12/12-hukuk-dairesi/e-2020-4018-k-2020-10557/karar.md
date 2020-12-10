@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2020/4018 E. , 2020/10557 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin alacaklı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+... İcra Hukuk Mahkemesinin 20.06.2019 tarih ve 2019/144 E - 2019/277 K. sayılı kararına karşı taraflarca istinaf yoluna başvurulduğu, ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi’nin 17.02.2020 tarih ve 2019/2383 E - 2020/360 K. sayılı kararı ile alacaklının istinaf başvurusunun reddine karar verildiği, borçlunun istinaf başvurusunun ise kabulü ile ilk derece mahkemesi kararının kaldırılmasına karar verilerek yeniden esas hakkında karar verildiği, iş bu karara karşı davalı vekili tarafından temyiz yoluna başvurulduktan sonra borçlu şirket yetkilisi ...'un 12.03.2020 tarihli dilekçesi ile davadan feragat ettiği anlaşıldığından davadan feragat hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapılmaksızın iade edilmesi gerekmiştir.
+SONUÇ: Borçlu şirket yetkilisi ...'un davadan feragatı hakkında Bölge Adliye Mahkemesince ek karar verilmek üzere 6100 sayılı HMK’nun 310/3. maddesi uyarınca dosyanın Bölge Adliye Mahkemesine gönderilmesine, 10/12/2020 gününde oybirliğiyle karar verildi.
