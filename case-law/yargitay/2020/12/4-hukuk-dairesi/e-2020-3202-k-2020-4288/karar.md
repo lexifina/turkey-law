@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2020/3202 E. , 2020/4288 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 10/03/2009 gününde verilen dilekçe ile dava konusu aracın davalı adına olan trafik kaydının iptal edilerek davacı adına tescili istenmesi üzerine mahkemece yapılan yargılama sonunda; dava konusu aracın davalıya satışına ilişkin işlemin iptali ile dava konusu aracın davacıya ait olduğunun tespitine, birlikte ifa kuralı gereği araç bedeli olan 9.200,00 TL'nin bankada işleyecek nemaları ile birlikte karar kesinleştiğinde davalıya verilmesine, davacının tescil talebi idari bir işlem olduğundan bu konuda hüküm kurulmasına yer olmadığına dair verilen 10/07/2020 günlü kararın Yargıtayca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA 10/12/2020 gününde oy birliğiyle karar verildi.
