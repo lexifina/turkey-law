@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2020/1645 E. , 2020/4286 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Birleşen ... Asliye Hukuk Mahkemesinin .../... esas sayılı dosyasında;
+
+Asıl davada davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 05/11/2012 gününde verilen dilekçe ile birleşen davada davacı ... vekili Avukat ... tarafından davalı ... ... Bediyesi Şehirlerarası Otobüs Terminali Ulaştırma Hizmetleri Makine San. Soğukhava Deposu ve Mebahane Hizmetleri Tic. AŞ vekili Avukat ... aleyhine 03/04/2019 gününde verilen dilekçe ile trafik kazasından kaynaklanan cismani zarar nedeni ile maddi tazminat ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl ve birleşen davanın kısmen kabulüne, asıl davada davalı ... aleyhine açılan davanın husumet nedeniyle reddine dair verilen 19/06/2019 günlü kararın Yargıtayca incelenmesi asıl davada davalı ... vekili, birleşen davada davalı ... AŞ vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davalılar yükletilmesine, peşin alınan harcın bundan mahsubuna 10/12/2020 gününde oy birliğiyle karar verildi.
