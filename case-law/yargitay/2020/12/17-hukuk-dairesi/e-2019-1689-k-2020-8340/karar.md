@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2019/1689 E. , 2020/8340 K.
+
+"İçtihat Metni"Davacı ... Sigorta A.Ş. ile davalılar ..., ..., ..., ...Tekstil Konf. İnş. Tur. Gıda İth. İhr. San. Tic. Ltd. Şti. aralarındaki dava hakkında ... 2. Asliye Ticaret Mahkemesi’nden verilen 13/04/2015 gün ve 2013/303-2015/263 sayılı kararın Dairemiz’in 26/11/2018 gün ve 2015/17438-2018/11219 sayılı kararı ile temyiz isteminin reddine karar verilmiş olup, süresi içinde davalılar ..., ..., ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.'nın geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK.'nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00 TL para cezasının davalılar ..., ..., ...'dan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 20,80 TL kalan red harcının karar düzeltme isteyen davalılar ..., ..., ...'dan alınmasına 10/12/2020 tarihinde oybirliğiyle karar verildi.
