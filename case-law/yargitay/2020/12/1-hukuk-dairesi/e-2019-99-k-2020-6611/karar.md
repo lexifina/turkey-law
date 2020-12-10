@@ -1,0 +1,8 @@
+1. Hukuk Dairesi 2019/99 E. , 2020/6611 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ: TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada:Davacı vekili, dava konusu 183 ada 1 nolu parseldeki 4 ve 13 nolu bağımsız bölümlerin alım bedellerinin tamamının vekil edeni tarafından karşılanıp güvene dayanarak davalı eş adına tescil edildiğini, bunun gizli bağış niteliğinde olduğunu ancak sonradan davalının evi terk etmesi nedeniyle bağıştan rücu koşullarının gerçekleştiğini ileri sürerek tapu kayıtlarının iptali ile vekil edeni adına tesciline, aksi takdirde tazminata karar verilmesini istemiştir. Davalı vekili, davanın reddini karar savunmuştur. Mahkemece, bağış işleminin resmi şekilde yapılmadığı, satış akdinde davacının taraf olmadığı, bağıştan rücu koşullarının gerçekleşmediği gerekçeleriyle davanın reddine karar verilmiştir.Karar, davacı tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...'in raporu okundu, açıklamaları dinlendi. Dosya incelendi, gereği görüşülüp düşünüldü.
+KARAR-
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye, delillerin takdirinde bir isabetsizlik bulunmamasına ve özellikle çekişmeli bağımsız bölümlerin üçüncü kişiden satın alma suretiyle davalı adına tescil edildiği, satın alma bedellerinin davacı tarafından ödendiğine yönelik gizli bağış iddiasının usulüne uygun ve hukuken geçerli delillerle kanıtlanamadığı anlaşıldığına göre; davacının yerinde bulunmayan temyiz itirazının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı 25,20 TL. bakiye onama harcının temyiz edenden alınmasına, 10/12/2020 tarihinde oybirliğiyle karar verildi.
