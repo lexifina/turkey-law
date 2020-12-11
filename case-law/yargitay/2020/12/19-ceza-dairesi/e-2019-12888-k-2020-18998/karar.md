@@ -1,0 +1,16 @@
+19. Ceza Dairesi 2019/12888 E. , 2020/18998 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanun'un 62. maddesi ile değişik 5607 sayılı Kanun'un 5.maddesi uyarınca, kovuşturma aşamasında "etkin pişmanlık" hükümlerinin uygulanmasının olanaklı hale geldiği anlaşılmakla ilgili hükümlerin uygulanma koşullarının bulunup bulunmadığı araştırılarak sonucuna göre sanığın hukuki durumunun yerel mahkemece yeniden değerlendirilmesi zorunluluğu,
+2-Suça konu gümrük kaçağı sigaraların miktarı (10000 paket) miktarı göz önünde bulundurularak sanık hakkında alt sınırdan uzaklaşılarak mahkumiyet hükmü kurulması gerektiğinin gözetilmemesi,
+3- Uyap ortamında yapılan araştırmada, sanık hakkında temyiz davasına konu olan (aynı) suçtan açılan kamu davasının tespit edilmesi karşısında;
+Yerel mahkemece; UYAP kayıtları taranarak, sanık hakkında aynı suçtan değişik zamanlarda açılmış başka ceza davası dosyalarının bulunup bulunmadığı da tespit edilip hukuki kesintinin iddianamenin düzenlenmesiyle gerçekleşeceği gözetilerek TCK'nin 43/1. maddesinin uygulanması gerekip gerekmediğinin tartışılmadan eksik araştırma ve inceleme ile hüküm kurulması,
+4-Malen sorumlu ...'nun alınan beyanında, suçta kullanılan nakil aracının kendisine ait olduğunu, otomobil kiralama şirketine kiraya verdiğini belirttiği, sanığın ise aracı kiralama şirketinden kiraladığını beyan ettiği dosya kapsamından tespit edilmiş ise de; nakil aracının sanığa kiralandığına dair sözleşmenin dosya içeriğinde bulunmaması karşısında, suça konu eşyaların naklinde kullanılan aracın iyi niyetli üçüncü kişiye ait olup olmadığının ve bu bağlamda gerçek bir kiralama sözleşmesi bulunup bulunmadığının belirlenmesi bakımından; aracın sanığa kiraya verilip verilmediğinin tespiti için buna dair fatura, ödeme belgesi ve sözleşmelerin getirtilip açıklanan hususlar kuşkuya yer bırakmayacak şekilde tespit edilerek sonucuna göre karar verilmesi gerekirken eksik kovuşturma sonucu yazılı şekilde karar verilmesi,
+5-Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nin 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş ve sanık ile katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye aykırı olarak, HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 11/12/2020 tarihinde oy birliğiyle karar verildi.
