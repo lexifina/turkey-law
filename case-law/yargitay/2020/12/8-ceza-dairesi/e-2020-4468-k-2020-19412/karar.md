@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2020/4468 E. , 2020/19412 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+TCK.nın 110. maddesinde düzenlenen etkin pişmanlık hükümlerinin uygulanabilmesi için mağdurun soruşturmaya başlanmadan önce şahsına zararı dokunmaksızın güvenli bir yerde serbest bırakılması gerektiği, Yargıtay Ceza Genel Kurulunun 07.11.2019 tarih, 2019/481 Esas, 2019/652 Karar sayılı ilamına göre kolluk makamlarına yapılan ihbar ile soruşturma evresinin başladığı, somut olayda 14.05.2009 tarihinde, mağdurenin ailesinin şikayeti ile soruşturmanın başlatıldığı, mağdurenin soruşturma başladıktan sonra 16.05.2009 tarihinde ailesine teslim edildiğinin anlaşılması karşısında, sanık hakkında şartları oluşmadığı halde 5237 sayılı TCK.nın 110. maddesinde düzenlenen etkin pişmanlık hükmü uygulanması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafinin, katılanın rızasının bulunduğuna, sanığın cinsel amaçla hareket etmediğine, etkin pişmanlık hükümlerinin uygulanması gerektiğine yönelik ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 14.12.2020 gününde oy birliğiyle karar verildi.
