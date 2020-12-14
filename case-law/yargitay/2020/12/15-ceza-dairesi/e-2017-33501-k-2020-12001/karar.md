@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/33501 E. , 2020/12001 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : CMK 223/2-e maddesi gereğince beraat (ayrı ayrı)
+
+Dolandırıcılık suçundan sanıkların beraatine ilişkin hükümler katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık ...'in katılanın adına kayıtlı olacak şekilde tekstil firması kurduğu, sanık ...'i önceden tanıyan ve muhasebeci olan diğer sanık ...'nin de sanık ...'in bu eylemine yardım ettiği, İstanbul Vergi Dairesi Başkanlığı tarafından katılan adına kayıtlı şirketin vergi yönünden denetlenmesi ve duyulan şüphe üzerine mali şube tarafından soruşturmaya alınması sonucunda katılan hakkında vergi kaçakçılığı suçundan kamu davası açıldığı, katılanın söz konusu şirketi kendisinin kurmadığını, evinin yanması ve fakir olması sebebiyle kendisine maddi yardım yapan sanık ...'in iş yeri açma, sigorta yaptırma ve maaş verme gibi vaatlerde bulunup kendisinden aldığı belgeler ile yaptırdığı işlemler sonucunda adına şirket kurduğunu beyan ettiği, bu şekilde sanıkların dolandırıcılık suçunu işlediklerinin iddia edildiği olayda, sanıkların savunmaları, katılan beyanı, Bakırköy 19. Asliye Ceza Mahkemesinin 2013/368-2013/718 E-K sayılı dosyasının örneği, Bakırköy 36. Noterliğinin 29/01/2010 tarih ve 22758 yevmiye numaralı makine kira sözleşmesi ile tüm dosya kapsamına göre; sanıkların üzerlerine atılı suçu işlediklerine dair mahkumiyetlerine yeterli, her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, sanıkların mahkumiyetlerine yeterli, her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılanın bir nedene dayanmayan temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 14/12/2020 tarihinde oybirliğiyle karar verildi.
