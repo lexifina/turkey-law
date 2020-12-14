@@ -1,0 +1,6 @@
+11. Hukuk Dairesi 2020/3462 E. , 2020/5853 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Denizli Asliye Ticaret Mahkemesince bozmaya uyularak verilen 13.09.2018 tarih ve 2017/243-2018/1161 sayılı kararın Yargıtayca incelenmesinin davacı vekili ve davalı Özel Pamukkale Güvenlik Okulu San. ve Tic. Ltd. Şti. vekili tarafından istenildiği ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, taraf vekillerinin yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 10,00 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, aşağıda yazılı bakiye 3.365,76 TL temyiz ilam harcının temyiz eden davalı Özel Pamukkale Güvenlik Okulu San. ve Tic. Ltd. Şti.'den alınmasına, 14.12.2020 tarihinde oybirliğiyle karar verildi.
