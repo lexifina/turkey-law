@@ -1,0 +1,16 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+14. HUKUK DAİRESİ
+DOSYA NO: 2020/1965
+KARAR NO: 2020/1418
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL ANADOLU 9. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 05/06/2018
+NUMARASI: 2018/212 Esas - 2018/701 Karar
+DAVANIN KONUSU: Menfi Tespit (Taşınır Kira Sözleşmesinden Kaynaklanan)
+Davacının menfi tespit talebi bononun kira sözleşmesinin teminat olarak verdiği iddiasından kaynaklanmaktadır. Dava dosyası başlangıçta, istinaf incelemesi için 16. HD'ne gelmiş, bu Dairece, davacının menfi tespit talebinin kira sözleşmesinden kaynaklandığı gerekçesiyle dosyanın 36 HD'ne gönderilmesine karar verilmiştir. Dosya kendisine gönderilen 36. HD tarafından dava dosyası, yeni açılan 49. HD'ne aktarılmıştır. 49 HD ise; davanın açıldığı sulh hukuk mahkemesince, kira ilişkisinin kanıtlanmadığı gerekçesiyle görevsizlik kararı verilerek dosyanın asliye ticaret mahkemesine gönderildiği, istinafa konu kararının asliye ticaret mahkemesince verildiği, uyuşmazlığın kıymetli evraktan kaynaklandığı gerekçesiyle, dava dosyasının Dairemize gönderilmesine karar verilmiştir. Davacının iş bu davadaki menfi tespit talebi, talebe tespite konu bononun araç kiralama sözleşmesinin teminatı olarak verildiği, daha sonra davalının bu teminat senedini anlaşmaya aykırı olarak doldurup takibe koyduğu iddiasına dayanmaktadır. Öncelikle davacının menfi tespit talebi senedin metnine veya geçersizliğine ilişkin olmayıp temel ilişkiye dayalıdır. Davacının iddiasına konu temel ilişki ise kira sözleşmesidir. Kira sözleşmesinin ispat edilmediği hususu esasa ilişkin bir konu olup iddianın ispatı ayrı bir konudur. Daha önce sulh hukuk mahkemesinin kira ilişkisinin kanıtlanmadığı gerekçesiyle görevsizlik kararı vermesi de sonuca etkili değildir. Zira istinaf dairelerinin görevi, ilk derece mahkemesinin sıfatına göre değil, uyuşmazlığın hukuki niteliğine göre belirlenir. Davacı açıkça davasını, kira sözleşmesine dayandırmış olup uyuşmazlık da kira sözleşmesinden kaynaklanmaktadır. Bu nedenle istinaf incelemesini yapma görevi 49. Hukuk Dairesine aittir. Kaldı ki bir an için temel ilişkiye bakılmayacak olsa bile; o durumda da bonoya karşı açılan menfi tespit davaları, niteliği itibariyle ticari dava niteliğinde menfi tespit davası olup bu tür davalar da Dairemizin değil, 16. HD'nin görev alanındadır. 49. HD'nin gönderme kararı bu yönden de isabetli değildir. Açıklanan bu gerekçelerle; Hakimler ve Savcılar Kurulunun 25.06.2020 gün ve 564-586 sayılı iş bölümü kararına göre istinaf talebini inceleme görevi İstanbul Bölge Adliye Mahkemesi 49. Hukuk Dairesine ait olduğundan ve daireler arasında olumsuz görev uyuşmazlığı çıktığından, görevli dairenin belirlenmesi için dosyanın Hukuk Daireleri Başkanlar Kuruluna gönderilmesi gerekmiştir.
+KARAR: Gerekçesi yukarıda açıklandığı üzere;1-Dosyanın istinaf incelemesi bakımından görevli dairenin İstanbul BAM 49. HD olduğuna,2-Ancak iki daire arasında olumsuz görev uyuşmazlığı doğduğundan, görevli dairenin belirlenmesi için dosyanın İSTANBUL BÖLGE ADLİYE MAHKEMESİ HUKUK DAİRELERİ BAŞKANLAR KURULUNA GÖNDERİLMESİNE,6100 sayılı HMK'nın 352/1 maddesi gereğince, dosya üzerinden yapılan ön inceleme sonucu 14/12/2020 tarihinde oybirliği ile kesin olarak karar verildi.
+KANUN YOLU: Kesin olmak üzere
