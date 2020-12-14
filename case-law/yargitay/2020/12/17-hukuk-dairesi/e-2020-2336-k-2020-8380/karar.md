@@ -1,0 +1,8 @@
+17. Hukuk Dairesi 2020/2336 E. , 2020/8380 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+-K A R A R-
+Dairemizin 25.11.2019 tarihli 2017/5594 E.– 2019/11037 K. sayılı geri çevirme kararında; “gerekçeli kararın ve temyiz dilekçesinin usulüne uygun olarak davalıya tebliğ edilip edilmediği, hususları araştırılarak, tebliğ edilmedi ise davalı ... şirketinin ve vekilininin adresleri ilgili yerlerden araştırılarak usulüne uygun olarak tebliğ edilerek, temyiz süresinin beklenmesi, tebliğ edildi ise buna ilişkin belgeler de temin edilmek suretiyle edinilen ve düzenlenecek olan evrakın dosyaya eklenerek, gönderilmesi için dosyanın mahalline geri çevrilmesine” karar verilmiştir.
+Mahkemece, geri çevirme kararımızda belirtilen tebligat çıkartılmış ancak davalı tarafa tebliğ edildiğine dair belge dosyaya konulmamış, UYAP sistemi üzerinde yapılan araştırmada da tebliğ mazbatasına rastlanılmamış böylece geri çevirme kararının gereği yerine getirilmemiştir.
+Mahkemelerin birincil görevinin yargılamanın en kısa sürede sonuçlandırılması olduğu dikkate alınarak, aksi durumda ilgililer hakkında suç duyurusunda bulunulacağı ihtar olunarak, zaman kaybetmeksizin, 25.11.2019 tarihli geri çevirme kararında da belirtildiği üzere; gerekçeli kararın ve temyiz dilekçesinin usulüne uygun olarak davalıya tebliğ edilip edilmediği, hususları araştırılarak, tebliğ edilmedi ise davalı ... şirketinin ve vekilininin adresleri ilgili yerlerden araştırılarak usulüne uygun olarak tebliğ edilerek, temyiz süresinin beklenmesi, tebliğ edildi ise buna ilişkin belgeler de temin edilmek suretiyle edinilen ve düzenlenecek olan evrakın dosyaya eklenerek, gönderilmesi için dosyanın mahalline İKİNCİ KEZ GERİ ÇEVRİLMESİNE, 14/12/2020 tarihinde oybirliğiyle karar verildi.
