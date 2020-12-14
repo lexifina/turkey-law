@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2020/2571 E. , 2020/4361 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : ... Asliye Ticaret Mahkemesi
+
+Davacı ... tarafından, davalı .... aleyhine 17/03/2017 gününde verilen dilekçe ile haksız haciz nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın maddi tazminat yönünden reddine, manevi tazminat yönünden kısmen kabulüne dair verilen 07/05/2019 günlü karara karşı taraf vekillerinin istinaf başvurusu üzerine yapılan incelemede; istinaf başvurusunun esastan reddine dair verilen 01/06/2020 günlü kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde davalı vekili tarafından katılma yoluyla istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş ve verilen kararda bir isabetsizlik görülmemiş olmasına göre tarafların yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK 370/1. maddesi gereğince ONANMASINA, HMK 302/5 ve 373. maddeleri uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesi hukuk dairesine gönderilmesine ve aşağıda yazılı onama harcının 54,40 TL'sinin davacıya, 341,55 TL'sinin de davalıya yükletilmesine, peşin alınan harçların bundan mahsubuna 14/12/2020 gününde kesin olarak oybirliğiyle karar verildi.
