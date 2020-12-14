@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2020/7500 E. , 2020/19398 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+1- Sanıklar ..., ... ve ... hakkında kurulan mahkumiyet hükümlerine yönelik temyiz incelemesinde;
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre katılan vekilinin bir sebebe dayanmayan, sanık ... müdafinin, müvekkilinin beraat etmesi gerektiğine, sanık ...’ün masum olduğuna, sanık ...’in beraatine karar verilmesi gerektiğine yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükümlerin ONANMASINA,
+2- Sanık ... hakkında verilen beraat kararına yönelik katılan vekilinin temyiz talebinin incelenmesinde;
+Sanık ...’in, katılanın kredi kartlarını diğer sanıkların hukuka aykırı olarak kullanma eylemlerine katıldığına dair kesin ve inandırıcı delil elde edilmemiş olsa da; sanığın, sahibi ve müdürü olduğu işyerine ait pos cihazını diğer sanıklara teslim ederek, gerçekte kendisi ile katılan ve diğer müşteriler arasında bir hukuki ilişki bulunmadığı halde kullandırması eyleminin 5464 sayılı Banka Kartları ve Kredi Kartları Kanunu’nun 36. maddesinde düzenlenen gerçeğe aykırı olarak harcama belgesi düzenleme suçunu oluşturduğu ancak;
+Sanığa yüklenen suçun yasa maddesinde öngörülen cezalarının türü ve üst sınırı itibariyle tabi olduğu 5237 sayılı TCK.nın 66/1-e maddesinde belirlenen 12 yıllık olağanüstü dava zamanaşımı süresinin, suç tarihinden temyiz inceleme tarihine kadar
+gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazı bu nedenle yerinde görülmekle hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 5237 sayılı TCK.nın 66/1-e, 67/4. ve CMK.nın 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE, 14.12.2020 gününde oybirliğiyle karar verildi.
