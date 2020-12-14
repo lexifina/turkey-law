@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/32290 E. , 2020/12072 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : CMK'nın 223/2-a maddesi gereği beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın yıllardan beri... ilçesinde zahirecilik işiyle uğraştığı, katılanın ise büyükbaş hayvan besiciliği yaptığı, katılanın daha önce de hayvanlarına yedirecek arpasını sanığa emanet bıraktığı ve kışın geri aldığı, katılanın sanığın emin ve güvenilir bir kişi olduğuna inandığı için yine kışın geri almak şartıyla 140 ton arpasını sanığa adli emanetin 2014/4 sırasına kayıtlı 11/07/2013 tarihli anlaşma ile emaneten bıraktığı, ancak sanığın kendisine bırakılan arpayı ve karşılığını ödemeden işyerini kapatıp ilçeden kaçıp gittiği, bu suretle sanığın hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia edilen olayda, sanık savunması, katılan beyanı, tanık anlatımları, taraflar arasındaki sözleşme, hukuk dava dosyası ile tüm dosya kapsamına göre; sanığın kendisine emanet olarak bırakılan arpayı mal edinmesi şeklinde sübut bulan eyleminin, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaştırma kapsamında kalan ve TCK'nın 155/1 maddesinde düzenlenen güveni kötüye kullanma suçunu oluşturduğu gözetilmeden, sanığın mahkumiyeti yerine delillerin takdirinde hataya düşülmek suretiyle yazılı şekilde beraatine hükmedilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu nedenle 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 14/12/2020 tarihinde oybirliğiyle karar verildi.
