@@ -1,0 +1,17 @@
+11. Ceza Dairesi 2017/13287 E. , 2020/7212 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Beraat
+
+A) 2007 takvim yılında sahte fatura düzenleme suçundan kurulan beraat hükmüne yönelik temyiz talebinin incelenmesinde;
+Sanığa yüklenen 2007 takvim yılında sahte fatura düzenleme suçunun Kanun’daki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, en aleyhe kabulle 31.12.2007 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden diğer yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun'un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi gereğince DÜŞMESİNE,
+B) 2011 takvim yılında sahte fatura düzenleme suçundan kurulan beraat hükmüne yönelik temyiz talebinin incelenmesinde;
+Sanık hakkında “2011 takvim yılında sahte fatura düzenleme” suçundan açılan kamu davasında; sanığın savunmasında, kendisi adına ... isimli şahsın şirket kurduğunu, sahte fatura düzenlenmesi konusunda bilgisinin bulunmadığını beyan etmesi karşısında, maddi gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından;
+1- Sahte olduğu iddia olunan mükellef ... adına düzenlenen faturaların asıllarının, bu faturaları kullanan mükellefden veya bu mükellefin ve sanığın bağlı bulunduğu Vergi Dairesi Başkanlıklarından sorulmak suretiyle, getirtilip sanığa gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması, kendisine ait olmadığını ve ...’ya ait olduğunu söylemesi halinde; ismi bildirilen kişinin açık kimlik ve adres bilgilerinin tespiti ile tanık olarak çağrılması, duruşmada çekinme hakkı hatırlatıldıktan sonra faturalar gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması,
+2- ...’da faturalardaki yazı ve imzaların kendisine ait olmadığını söylemesi halinde sanık ile bu kişinin temin edilecek yazı ve imza örnekleri ile faturalardaki yazı ve imzaların kime ait olduğu hususunda bilirkişi incelemesi yaptırılması,
+3- Faturalardaki yazı ve imzaların sanığa ya da ...’ya ait olmadığının anlaşılması halinde ise;
+a) Faturaları kullandığı belirlenen mükellef hakkında dava açılıp açılmadığının araştırılması, dava açılmış ise dosyalarının getirtilip incelenerek ilgili belgelerin onaylı örneklerinin dosyaya alınması,
+b) Faturaları kullanan şirket yetkilileri veya kişilerin tanık sıfatıyla duruşmaya çağrılarak CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatıldıktan sonra sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıkları, sanığı tanıyıp tanımadıkları ve faturaların düzenlenmesi konusunda sanığın bir iştiraki bulunup bulunmadığının sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile beraat hükmü kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 14.12.2020 tarihinde oy birliği ile karar verildi.
