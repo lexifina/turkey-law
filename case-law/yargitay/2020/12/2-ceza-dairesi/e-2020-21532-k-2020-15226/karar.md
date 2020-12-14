@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2020/21532 E. , 2020/15226 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık, işyeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : İstinaf isteminin düzeltilerek esastan reddi, temyiz isteminin reddi
+
+Dosya incelenerek gereği düşünüldü;
+I-Sanık hakkında müşteki ...’a yönelik iş yeri dokunulmazlığının ihlali ve mala zarar verme, müştekiler ... ve ...’ye yönelik hırsızlık, iş yeri dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan hükümlerin temyiz incelenmesinde;
+Hükmolunan cezaların miktarı ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmaması karşısında; temyiz isteminin reddine dair, 08.04.2019 tarihli ek kararda bir isabetsizlik görülmediğinden, bu karara yönelik temyiz itirazlarının reddiyle, temyiz isteminin reddine dair ek kararın istem gibi ONANMASINA,
+II-Sanık hakkında müşteki ...’a yönelik hırsızlık suçundan kurulan hükmün temyiz incelenmesine gelince;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin, yeterli delil olmadan karar verildiğine ilişkin olduğu belirlenerek anılan sebebe yönelik yapılan incelemede;
+Müştekinin zararı karşılanma talebini kabul etmediğini bildirmesi karşısında, sanığın, şikayetçinin zararını karşılamak istemesi durumunda şikayetçinin kabul etmemesi üzerine, tevdi mahalli tayin ettirilerek şikayetçinin zararını karşılayacak bedeli tespit edilen yere yatırması durumunda ancak etkin pişmanlık hükümlerinin sanık lehine uygulanması gerektiği gözetilmeden, şartları oluşmadığı halde 5237 sayılı TCK'nın 168/2. maddesinde yer alan etkin pişmanlık hükümlerinin uygulanması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla istinaf isteminin düzeltilerek esastan reddine dair karar hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Bursa Bölge Adliye Mahkemesi 4. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, 14.12.2020 tarihinde oybirliğiyle karar verildi.
