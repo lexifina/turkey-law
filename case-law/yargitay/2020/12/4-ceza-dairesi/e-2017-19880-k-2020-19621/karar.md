@@ -1,0 +1,8 @@
+4. Ceza Dairesi 2017/19880 E. , 2020/19621 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göredosya görüşüldü:
+7201 sayılı Tebligat Kanunu'nun 10. maddesine göre tebligatın, öncelikle muhatabın beyan ettiği, en son adrese yapılması, bu adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilip, bu adrese tebligatın yapılması, Tebligat Kanununun 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, merci tarafından, tebligata, Tebligat Kanununun 23/1-8 ve Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin 16/2. maddesi hükümlerine göre, (Tebligat çıkarılan adres muhatabın adres kayıt sistemindeki adresi olduğundan, tebliğ imkansızlığı durumunda, tebligatın, Tebligat Kanununun 21/2. maddesine göre bu adrese yapılması) gerektiğine dair şerh düşülerek tebliğ işlemlerinin tamamlanması gerekmektedir.
+İncelemeye konu dosyada, gerekçeli kararın katılan ... ve katılma talebinde bulunan müşteki ...’in en son bildirdikleri adres yerine başka adreslerde muhtara tebliğinin usulsüz olduğu,
+Anlaşıldığından, katılan ... vekilinin temyiz davası isteği hakkında şimdilik bir KARAR VERMEYE YER OLMADIĞINA ve dosyanın, tebliğ işlemi gerçekleştirildikten ve verilmesi halinde temyiz dilekçesi eklendikten, gerekirse EK TEBLİĞNAME DÜZENLENDİKTEN sonra Dairemize yollanılmak üzere, incelenmeksizin karar mahkemesine GERİ GÖNDERİLMESİNE, 14/12/2020 tarihinde oy birliğiyle karar verildi.
