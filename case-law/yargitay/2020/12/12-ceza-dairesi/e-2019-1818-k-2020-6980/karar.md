@@ -1,0 +1,15 @@
+12. Ceza Dairesi 2019/1818 E. , 2020/6980 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabulü ile 5.202,96 TL maddi, 7.500 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+Temyiz Edenler: Davacı vekili ve davalı vekili
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan .... Ağır Ceza Mahkemesinin 2014/398 Esas – 2016/7 Karar sayılı ceza dosyası kapsamında, davacının silahlı terör örgütüne üye olma suçundan 26.11.2012 – 04.06.2013 tarihleri arasında 6 ay 9 gün gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 18.01.2016 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu,
+Davacının 25.000 TL maddi, 35.000 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 5.202,96 TL maddi, 7.500 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedildiği anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekilinin, tazminat miktarının az olduğuna ilişkin tüm , davalı vekilinin, davanın reddi gerektiğine ilişkin sair temyiz itirazlarının reddine, ancak;
+Dosya içeriğine göre; davacının gözaltında ve tutuklu kaldığı sürelerin tamamının ...Ağır Ceza Mahkemesinin 11.06.2015 tarihli ek kararıyla aynı mahkemenin 2012/107 Esas – 2013/74 Karar sayılı ceza dava dosyasındaki mahkumiyetinden mahsubuna karar verildiğinin anlaşılması karşısında, CMK'nın 144/1-a maddesinin yürürlükten kaldırılması nedeniyle mahsup durumu tazminata engel oluşturmayacak ise de, haklarında mahsup işlemi yapılmayan kişilerle tutukluluğu başka mahkumiyetinden mahsup edilenler arasındaki dengenin, hak ve nesafetin sağlanması gerektiği göz önünde bulundurularak davacı lehine makul bir miktar maddi ve manevi tazminata hükmolunması gerektiği gözetilmeden, eksik inceleme ve araştırma ile yazılı şekilde karar verilmesi,
+Kabul ve uygulamaya göre de;
+Maddi tazminatın, davacının gözaltında ve tutuklu kaldığı döneme ilişkin net asgari ücret üzerinden hesaplanan "4.806,53" TL yerine, hatalı bilirkişi raporuna dayanılarak bu miktarın üstünde kalacak şekilde "5.202,96" TL olarak tayin edilmesi suretiyle, davacı lehine fazla maddi tazminata hükmolunması,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 14.12.2020 tarihinde oybirliğiyle karar verildi.
