@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2020/4658 E. , 2020/7188 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+HÜKÜM : Beraat
+
+Sanık hakkında “2008 takvim yılında sahte fatura kullanma” suçundan açılan kamu davasında; Dairemizin 16.12.2019 tarihli 2019/2774 Esas- 2019/9433 Karar sayılı ilamında sahte olduğu iddia olunan faturaları düzenleyen şirket yetkilisi hakkında sahte fatura düzenlemek suçundan dava açılmış olup olmadığının araştırılması ve karşılaştırmalı bilirkişi incelemesi yaptırılması gerektiği gerekçesiyle 25.06.2015 tarihli beraat hükmünün bozulmasına karar verildiği, mahkemece bozmaya uyularak sahte fatura düzenlediği iddia edilen şirket yetkilileri hakkında açılan dava dosyasının getirtilmesine, dosya kapsamında sanıklar hakkında sahte fatura düzenleme suçundan dava açıldığı ancak eksik inceleme nedeniyle bozma kararı verildiğinin anlaşılmasına karşın, mahkemesince zamanaşımı yakın olduğu gerekçesiyle bilirkişi incelemesi yaptırılmadan beraat hükmü verilmişse de;
+Maddi gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından; faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi için; faturaları düzenleyen mükellefe ait mal ve para akışını gösteren sevk ve taşıma irsaliyelerinin, teslim ve tesellüm belgelerinin, bedelinin ödendiğine ilişkin ticari teamüle uygun ve kanıtlama yeterliliği olan banka hesaplarının ve kasa mevcuduyla uyumlu geçerli belgeler ile faturaları düzenleyen mükellefin yeterli mal girişi veya üretimi olup olmadığına ilişkin belgelerin getirtilmesi, faturaları düzenleyen mükellef ile kullanan mükellefin ticari defter ve belgeleri üzerinde karşılıklı bilirkişi incelemesi yaptırılması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile beraat hükmü kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 14.12.2020 tarihinde oy birliği ile karar verildi.
