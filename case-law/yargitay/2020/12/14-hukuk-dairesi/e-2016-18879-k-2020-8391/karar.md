@@ -1,0 +1,15 @@
+14. Hukuk Dairesi 2016/18879 E. , 2020/8391 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 20/09/2010 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 15/07/2016 günlü hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Dava, İİK'nun 121. maddesi uyarınca alınan yetki belgesine dayalı olarak alacaklı tarafından açılan ortaklığın giderilmesi istemine ilişkindir.
+Davacı vekili, davalılardan ...'in davacıya olan borcundan dolayı ... 2. İcra Müdürlüğünün 2007/14584 Esas sayılı dosyası ile takip başlatıldığını, borçlunun elbirliği halinde paydaşı olduğu ... İli, Merkez İlçesi, 1425 ada 3 parsel, 1426 ada 5 ve 7 parsel, 1427 ada 13 parsel, 1429 ada 5 parsel sayılı taşınmazlarda borçlunun hissesine alacak nedeniyle haciz konulduğunu ve icra mahkemesinden iş bu davayı açmak üzere yetki verildiğini belirterek dava konusu 5 adet taşınmazda ortaklığın satış yoluyla giderilmesine karar verilmesini talep etmiştir.
+Davalı ... vekili, davanın reddini savunmuştur.
+Mahkemece, davanın kabulü ile dava konusu taşınmazlar üzerindeki ortaklığın satış yoluyla giderilmesine karar verilmiştir.
+Hükmü, davalı ... vekili temyiz etmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları, paylı mülkiyet veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan davalardır.
+Paydaşlığın giderilmesi davasını paydaşlardan biri veya birkaçı diğer paydaşlara karşı açar. Hukuk Muhakemeleri Kanununun 27. maddesi uyarınca davada bütün paydaşların yer alması zorunludur. Paydaşlardan veya ortaklardan birinin ölümü halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Somut olaya gelince; dosya içerisinde bulunan kayıt maliki ... kızı ...'in mirasçılarını gösterir İstanbul 17. Sulh Hukuk Mahkemesinin 2012/105 Esas, 2012/609 Karar sayılı mirasçılık belgesi ile İstanbul 18. Sulh Hukuk Mahkemesinin 2014/456 Esas, 2014/669 Karar sayılı mirasçılık belgesinin birbirinden farklı ve çelişkili olduğu görülmüştür. Mahkemece davacı vekiline anılan iki mirasçılık belgesi arasındaki çelişkinin giderilmesi için süre verilip bu çelişki giderilip taraf teşkili sağlandıktan sonra işin esasına girilerek karar verilmesi gerekirken, iki mirasçılık belgesi arasındaki çelişki giderilmeden eksik incelemeyle davanın kabulüne karar verilmesi doğru görülmemiş, hükmün bu nedenle bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan temyiz harcının temyiz edene iadesine, 14.12.2020 tarihinde oy birliği ile karar verildi.
