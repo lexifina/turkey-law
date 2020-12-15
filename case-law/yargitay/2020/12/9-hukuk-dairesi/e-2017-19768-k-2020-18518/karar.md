@@ -1,0 +1,32 @@
+9. Hukuk Dairesi 2017/19768 E. , 2020/18518 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalılardan ... vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili, davacının asıl işveren ... tarafından taşeron firma ...Koruma Güvenlik Ltd Şti ne ihale edilen özel güvenlik elemanı olarak 01.09.2008 ile 04/10/2012 tarihleri arasında 4 yıl 1 ay 1 gün çalıştığını, belediyenin asıl işveren olduğunu çalışmanın tamamının belediyede geçtiğini, maaş ve diğer ücret alacaklarının zamanında ödenmediğini, bunun üzerine noter kanalıyla ihtarname çekerek iş akdini haklı nedenle feshettiğini ileri sürerek, kıdem tazminatı, fazla çalışma ücreti, genel tatil ücreti ve hafta tatili ücreti alacaklarının davalılardan tahsilini istemiştir.
+Davalı Cevabının Özeti:
+Davalı ... vekili, davacının belediyeden ihaleyi alan davalı firma ve diğer firmalar nezdinde çalıştığını, davasını davalı idare aleyhine değil davalı ile diğer yükleniciler aleyhine ikame etmesinin hukuka uygun olacağını, davacı ile belediye arasında hizmet sözleşmesi olmadığını, dolayısı ile işvereni olmadığını işçinin haklarının ihale bedeli içinde ilgili firmaya ödendiğini savunarak, davanın reddini istemiştir.
+Davalı ... vekili, açılan davanın haksız ve mesnetsiz olduğunu, davacının iş akdinin fesih gerekçesi 2012 yılı güvenlik ihalesinin 539 kişi üzerinden yürütülüyorken 2013 yılında bu sayının 500'e düşürülmüş olduğunu, davacının tüm maaşlarının banka hesabına yatırıldığını, maaş alacağı olmadığını savunarak, davanın reddini istemiştir.
+Yerel Mahkeme Kararının Özeti:
+Mahkemece, toplanan delillere ve bilirkişi raporuna dayanılarak, iş akdinin kıdem tazminatı ödenmesini gerektirmeyecek şekilde sona erdirildiğinin ispatının davalı işverene ait olup, iş akdinin ücret alacaklarının zamanında ödenmemesi sebebiyle davacının iş akdini feshettiği bu hususun aksinin davalı işverence ispat olunamadığı gerekçesiyle, davalı ... yönünden davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı davalı ... vekili temyiz etmiştir.
+Gerekçe:
+İşyeri devrinin esasları ve sonuçları 4857 sayılı İş Kanununun 6 ncı maddesinde düzenlenmiştir. Sözü edilen hükümde, işyerinin veya bir bölümünün devrinde devir tarihinde mevcut olan iş sözleşmelerinin bütün hak ve borçlarıyla devralan işverene geçeceği öngörülmüştür. Devir tarihinden önce doğmuş ve devir tarihinde ödenmesi gereken borçlar açısından, devreden işverenle devralan işverenin birlikte sorumlu oldukları aynı yasanın üçüncü fıkrasında belirtilmiş, devreden işverenin sorumluluğunun devir tarihinden itibaren iki yıl süreyle sınırlı olduğu hükme bağlanmıştır.
+Değinilen Yasanın 120 nci maddesi hükmüne göre, 1475 sayılı Yasanın 14 üncü maddesi halen yürürlükte olduğundan, işyeri devirlerinde kıdem tazminatına hak kazanma ve hesap yöntemi bakımından belirtilen madde hükmü uygulanmalıdır. Anılan maddeye göre, işyerlerinin devir veya intikali yahut herhangi bir suretle bir işverenden başka bir işverene geçmesi veya başka bir yere nakli halinde, işçinin kıdemi işyeri veya işyerlerindeki hizmet akitleri sürelerinin toplamı üzerinden hesaplanmalıdır. Bununla birlikte, işyerini devreden işverenlerin bu sorumlulukları, işçiyi çalıştırdıkları sürelerle ve devir esnasındaki işçinin aldığı ücret seviyesiyle sınırlıdır.
+İşyeri devri fesih niteliğinde olmadığından, devir sebebiyle feshe bağlı hakların istenmesi mümkün olmaz. Aynı şekilde işyeri devri kural olarak işçiye haklı fesih imkânı vermez.
+İşyerinin devri işverenin yönetim hakkının son aşaması olup, işyeri devri çalışma koşullarında değişiklik anlamına da gelmez. Dairemizin kökleşmiş kararlarına göre işyeri devri işçiye haklı nedenle fesih hakkı tanımaz. İşyeri devrinin çalışma koşullarını ağırlaştıran bir yönü olup olmadığı belirlenmelidir (Yargıtay 9.HD. 27.10.2008 gün 2008/ 29715 E, 2008/28944 K.).
+Bu açıklamalar ışığında, iş hukukunda işyeri devrinin işçilik alacaklarına etkileri üzerinde ayrıca durulmalıdır. İşyeri devri halinde kıdem tazminatı bakımından devreden işveren kendi dönemi ve devir tarihindeki son ücreti ile sınırlı olmak üzere sorumludur. 1475 sayılı Yasanın 14 üncü maddesinin ikinci fıkrasında, devreden işverenin sorumluluğu bakımından bir süre öngörülmediğinden, 4857 sayılı Yasanın 6 ncı maddesinde sözü edilen devreden işveren için öngörülen iki yıllık süre sınırlaması, kıdem tazminatı bakımından söz konusu olmaz. O halde kıdem tazminatı işyeri devri öncesi ve sonrasında geçen sürenin tamamı için hesaplanmalı, ancak devreden işveren veya işverenler bakımından kendi dönemleri ve devir tarihindeki ücret ile sınırlı sorumluluk belirlenmelidir.
+Feshe bağlı diğer haklar olan ihbar tazminatı ve kullanılmayan izin ücretlerinden son işveren sorumlu olup, devreden işverenin bu işçilik alacaklarından herhangi bir sorumluluğu bulunmamaktadır.
+İşyerinin devredildiği tarihe kadar doğmuş bulunan ücret, fazla çalışma, hafta tatili çalışması, bayram ve genel tatil ücretlerinden 4857 sayılı Kanunun 6 ncı maddesi uyarınca devreden işveren ile devralan işveren müştereken müteselsilen sorumlu olup, devreden açısından bu süre devir tarihinden itibaren iki yıl süreyle sınırlıdır. Devir tarihinden sonraki çalışmalar sebebiyle doğan sözü edilen işçilik alacakları sebebiyle devreden işverenin sorumluluğunun olmadığı açıktır. Bu bakımdan devirden sonraya ait ücret, fazla çalışma, hafta tatili çalışması, bayram ve genel tatil ücreti gibi işçilik alacaklarından devralan işveren tek başına sorumlu olacaktır.
+Somut uyuşmazlıkta, dosya içeriğine göre davacı işçinin davalı asıl işveren ...'na bağlı olarak değişen alt işverenler nezdinde çalıştığı, fesih tarihi itibariyle son alt işverenin davalı ... olduğu anlaşılmaktadır.
+Yukarıda açıklanan maddi ve hukuki olgulara göre, davacının hüküm altına alınan kıdem tazminatından davalı ...'nin diğer davalı ... ile birlikte müşteren ve müteselsilen sorumluluğuna karar verilmesi gerekirken, gerekçesi de açıklanmaksızın davalı .... yönünden davanın reddine karar verilmesi hatalı olup, bozmayı gerektirmiştir.
+SONUÇ:
+Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 15.12.2020 tarihinde oybirliğiyle karar verildi.
