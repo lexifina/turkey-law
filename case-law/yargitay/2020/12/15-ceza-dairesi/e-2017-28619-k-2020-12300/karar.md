@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2017/28619 E. , 2020/12300 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+MÜŞTEKİ : Sosyal Güvenlik Kurumu Başkanlığı
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık ve özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından sanıkların beraatine ilişkin hükümler, müşteki vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Kovuşturma evresinde duruşmadan yöntemine uygun şekilde haberdar edilmeyen ve katılan sıfatını alabilecek surette suçtan zarar gören müşteki Sosyal Güvenlik Kurumu vekilinin temyiz dilekçesi ile katılma iradesini açıkça ortaya koyduğunun anlaşılması karşısında; Ceza Genel Kurulu'nun 19/10/2010 tarih 2010/9-149 Esas ve 2010/205 Karar sayılı kararı ışığı altında, CMK'nın 237/2 maddesi hükmü nazara alınarak, müşteki Sosyal Güvenlik Kurumu'nun doğrudan doğruya suçtan zarar görmesi nedeniyle davaya katılan olarak kabulüne karar verilerek yapılan incelemede;
+Sanık ...'in medikal üzerine faliyet gösteren işyeri sahibi, sanık ...'ın da muhasebecisi olduğu, diğer tüm sanıkların fiilen işyerinde çalışmamalarına rağmen bu sanıklar işyerinde çalışmışlar gibi işyeri giriş bildirgesi düzenleyerek haksız menfaat elde ettikleri, bu surette tüm sanıkların nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarını işledikleri iddia olunan somut olayda,
+Yargıtay Ceza Genel Kurulu'nun 25.03.2014 tarih ve 2013/12-74-2014/140 E-K sayılı ilamı ile istikrarlı diğer kararlarında da vurgulandığı üzere; ceza yargılanmasında sanığın sorgusu yapılmadan hüküm kurulabileceğine ilişkin kuralın, fiilin suç oluşturmaması veya yeni bir yasal düzenleme ile suç olmaktan çıkarılması gibi herhangi bir araştırmayı gerektirmeyen bir durumun varlığı halinde, başka bir deyişle derhal beraat kararı verilmesi ile sınırlı olarak uygulanabileceği, delillerin takdir ve tayini gereken durumlarda ise sanıkların savunması alınmadan hüküm kurulamayacağı gözetilmeden, 5271 sayılı CMK'nın 193. maddesine yanlış anlam verilerek sanıkların sorgusu yapılmadan eksik kovuşturma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan kurum vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 15/12/2020 tarihinde oybirliğiyle karar verildi.
