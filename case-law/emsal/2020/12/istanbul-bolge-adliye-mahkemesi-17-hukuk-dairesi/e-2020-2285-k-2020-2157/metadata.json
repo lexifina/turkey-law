@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 17. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 17. Hukuk Dairesi",
+  "esas_no": "2020/2285",
+  "karar_no": "2020/2157",
+  "decision_date": "2020-12-15",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=615001100",
+  "source_id": "615001100",
+  "source_sha256": "ce5240d80400b4a742b4b1b6d292d502f38b6cba2d09815fbb47ca3aa58969cf",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:615001100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
