@@ -1,0 +1,17 @@
+5. Hukuk Dairesi 2020/3848 E. , 2020/11267 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki imar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığın arttırılması davasının kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 02/03/2020 gün ve 2019/11871 Esas – 2020/3630 Karar sayılı ilama karşı taraf vekillerince verilen dilekçeler ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü.
+- K A R A R -
+İmar uygulamasında bedele dönüşen davacı payına takdir edilen bedelin arttırılması istemli davada, mahkemece bozma ilamına uyularak verilen karar; taraf vekillerinin temyizi üzerine Dairemizce onanmış, bu karara taraf vekillerince karar düzeltme isteminde bulunulmuştur.
+Dosya içindeki bilgi ve belgelere Yargıtay ilamında yazılı gerekçelere göre davalı idare vekilinin tüm, davacı vekilinin ise sair karar düzeltme istekleri H.U.M.K.'un 440. maddesinde yazılı nedenlerden hiçbirisine uymadığından yerinde değildir. Şöyle ki;
+Dava açıldıktan sonra yürürlüğe giren yasa düzenlemesi nedeniyle bedel düştüğünden reddedilen kısım üzerinden davalı idare lehine vekalet ücreti takdir edilmemesi gerekirken yazılı şekilde hüküm kurulduğu bu defa yapılan incelemede anlaşıldığından,
+Davacı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 02.03.2020 gün ve 2019/11871 Esas - 2020/3630 Karar sayılı onama ilamının kaldırılmasına karar verildikten sonra yapılan incelemede;
+Dava, imar uygulaması sırasında bedele dönüştürülen davacı payı nedeniyle davacı lehine tesis edilen ipotek karşılığının arttırılması istemine ilişkindir.
+Mahkemece uyulan bozma ilamı gereğince inceleme ve işlem yapılarak davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Mahkemece bilirkişi incelemeleri yaptırılmıştır. Alınan raporlar Yasa hükümlerine uygundur. Arsa niteliğindeki ... ilçesi, ... Mahallesi, ... parsel sayılı taşınmaza 6745 sayılı Kanunun 35. maddesi ile 2942 sayılı Yasaya eklenen geçici 12. maddesi uyarınca uygulamanın tapuda tescil edildiği tarih değerlendirme tarihi olarak esas alınıp, emsal karşılaştırması sonucu tespit edilen bedelin, Türkiye İstatistik Kurumu tarafından açıklanan Yurt İçi Üretici Fiyat Endeksi tablosuna göre dava tarihine güncellenmesi suretiyle değer biçilmesinde bir isabetsizlik görülmemiştir. Bu nedenle davalı idare vekilinin tüm, davacı vekilinin ise sair temyiz itirazları yerinde değildir. Şöyle ki;
+Dava açıldıktan sonra yürürlüğe giren yasa düzenlemesi nedeniyle bedel düştüğünden reddedilen kısım üzerinden davalı idare lehine vekalet ücreti takdir edilmemesi gerekirken yazılı şekilde hüküm kurulması,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının vekalet ücretine ilişkin 4. bendinin hükümden çıkartılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davacıdan peşin alınan karar düzeltme ve temyiz harçlarının istenildiğinde iadesine, davalı idareden peşin alınan temyiz ve taraflardan peşin alınan temyize başvurma haçlarının Hazineye irad kaydedilmesine ve davalı idareden peşin alındığından harç alınmasına yer olmadığına, H.U.M.K’nun 442. maddesi göz önünde bulundurularak takdiren 450,00-TL. para cezasının davalı idareden alınarak Maliye Hazinesine gelir kaydedilmesine, 15/12/2020 gününde oybirliğiyle karar verildi.
