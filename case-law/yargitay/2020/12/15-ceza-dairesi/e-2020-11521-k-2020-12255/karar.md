@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2020/11521 E. , 2020/12255 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın beraatine ilişkin hükümler, O yer Cumhuriyet savcısının 25/08/2020 tarihli dilekçe ile temyizden vazgeçtiği anlaşıldığından, katılan şirket vekilinin temyizine hasren incelenerek gereği düşünüldü;
+Sanık ...'ın, 16/12/2008 keşide tarihli, 5.825 TL bedelli ve keşide tarihinde evli olduğu eşi müşteki ...'nun yetkili olduğu...Gıda Pazarlama ve Lojistik Sanayi Ticaret Limited Şirketi'ne ait suça konu çeki, müşteki ...'nun bilgisi ve rızası dışında, sanığın, kendi adına keşide ederek ciroladığı ve katılan şirkete verdiği ve bu suretle üzerine atılı suçları işlediği iddia edilen olayda; sanığın savunması, katılan ve müşteki beyanları ve tüm dosya kapsamına göre, sanığın, eşinin hamile olduğu dönemde, eşinin rızası kapsamında suça konu çeki keşide ettiği, suça konu çek dışında da o döneme ilişkin sanık tarafından keşide edilmiş başka çeklerin bulunduğu ve alınan mal karşılığında katılan şirkete verilen suça konu çekin yasal unsurlarını taşıyan gerçek bir çek olduğunun anlaşılması karşısında; sanığa isnat olunan resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarının unsurlarının oluşmadığı gerekçelerine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin suçun sübutuna ve eksik incelemeye ilişkin temyiz itirazlarının reddiyle hükmün ONANMASINA, 15/12/2020 tarihinde oybirliğiyle karar verildi.
