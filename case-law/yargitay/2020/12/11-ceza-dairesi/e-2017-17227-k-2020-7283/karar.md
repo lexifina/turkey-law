@@ -1,0 +1,18 @@
+11. Ceza Dairesi 2017/17227 E. , 2020/7283 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Mahkumiyet
+
+A) Sanık hakkında 2007 takvim yılında sahte fatura düzenlemek suçundan verilen mahkumiyet hükmüne yönelik sanığın ve katılan vekilinin temyiz nedenlerinin incelenmesinde:
+Sanığa yüklenen "2007 yılında sahte fatura düzenlemek" suçunun, 213 sayılı VUK’nin 359/b-1. maddesindeki cezasının üst sınırına göre 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, en aleyhe kabulle 31/12/2007 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun'un 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Kanun'un 322. maddesinde öngörülen yetkiye dayanılarak, sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK'nin 66/1-e, 67/4 ve 5271 sayılı CMK'nin 223/8. maddeleri uyarınca DÜŞMESİNE,
+B) Sanık hakkında 2008, 2009, 2010, 2011 takvim yıllarında sahte fatura düzenlemek suçundan verilen mahkumiyet hükümlerine yönelik sanığın temyiz nedenlerinin incelenmesinde:
+Sanık hakkında 2008, 2009, 2010, 2011 takvim yıllarında sahte fatura düzenleme suçundan açılan kamu davasında, sanığın, faturaların gerçek alım satım karşılığında düzenlendiğini belirterek atılı suçlamaları kabul etmemesi karşısında, maddi gerçeğin kuşkuya yer bırakmayacak şekilde tespiti için;
+1- Sanıktan ilgili yıllarda fatura aldığı tespit edilen mükellefler hakkında düzenlenen vergi tekniği raporları ile karşıt inceleme raporlarının onaylı örneklerinin ilgili vergi dairelerinden getirtilmesi, aynı şirket yetkilileri hakkında dava açılıp açılmadığının araştırılması; dava açılmış ise, dosyalarının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin çıkartılarak dosya içine konulması,
+2- Faturaları kullanan şirket yetkilileri veya kişilerin, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının, sanığı tanıyıp tanımadıklarının ve faturaların alınması konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması,
+3- Gerektiğinde, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi için;
+a) Mal ve para akışını gösteren sevk ve taşıma irsaliyelerinin, teslim ve tesellüm belgelerinin, bedelinin ödendiğine ilişkin ticari teamüle uygun ve kanıtlama yeterliliği olan banka hesaplarının ve kasa mevcuduyla uyumlu geçerli belgelerin; faturaları kullananlara ait yeterli mal girişi veya üretimi olup olmadığına ilişkin belgelerin getirtilmesi,
+b) Daha sonra, faturaları düzenleyen şirket ile kullanan şirket ve kişilerin ticari defterleri ve belgeleri üzerinde karşılıklı bilirkişi incelemesi yaptırılması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile hükümler kurulması,
+4- 5237 sayılı TCK’nun 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 15/12/2020 tarihinde oy birliği ile karar verildi.
