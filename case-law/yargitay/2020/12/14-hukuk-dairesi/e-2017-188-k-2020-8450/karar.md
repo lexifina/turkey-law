@@ -1,0 +1,13 @@
+14. Hukuk Dairesi 2017/188 E. , 2020/8450 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 31/01/2014 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 19/11/2015 günlü hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, İcra İflas Kanununun 121. maddesi uyarınca alınan yetki belgesine dayalı olarak alacaklı tarafından açılan ortaklığın giderilmesi istemine ilişkindir.
+Davacı vekili, İzmir ve Karşıyaka icra hukuk mahkemelerinden aldıkları yetkiye dayanarak, borçlu davalılar ..., ..., ... ve diğer davalıların iştirak halinde maliki oldukları 24 ada 10 parsel, 429 ada 8 parsel, 426 ada 10 parsel, 434 ada 1 parsel, 433 ada 2 parsel, 425 ada 3 parsel ve 428 ada 2 parsel sayılı taşınmazların satılarak ortaklığının giderilmesine karar verilmesini talep ve dava etmiştir.
+Mahkemece, davanın kabulüne, ortaklığın satış sureti ile giderilmesine karar verilmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları, paylı mülkiyet veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan, iki taraflı, tarafları için benzer sonuçlar doğuran davalardır.
+Paydaşlığın giderilmesi davasını paydaşlardan biri veya birkaçı diğer paydaşlara karşı açar. HMK'nın 27. maddesi uyarınca davada bütün paydaşların yer alması zorunludur. Paydaşlardan veya ortaklardan birinin ölümü halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Somut olaya gelince; tapu kayıt maliklerinden... Sulh Hukuk Mahkemesi’nin 2014/692-755 E. K. sayılı mirasçılık belgesine göre mirasçıları olan...ın davada taraf olmadığı anlaşılmaktadır. Bu durumda mahkemece, dava konusu taşınmazların güncel tapu kayıtlarının dosya arasına alınması ve tüm paydaşların veya mirasçılarının davada taraf kılınması sağlanarak, savunma ve delilleri toplandıktan sonra işin esası hakkında bir karar verilmesi gerekirken taraf teşkili sağlanmaksızın ve 6100 sayılı HMK'nin 27. maddesi uyarınca hukuki dinlenme hakkı ihlal edilerek yazılı şekilde hüküm kurulması doğru görülmemiş, açıklanan nedenler ile hükmün bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, peşin yatırılan harcın yatırana iadesine, 15.12.2020 tarihinde oy birliği ile karar verildi.Başkan
