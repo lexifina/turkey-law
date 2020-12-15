@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2020/1350 E. , 2020/19600 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Adli Emanet Müdürlüğü'nün 2012/607 numaralı sırasında kayıtlı bulunan beş adet boş kovanın müsaderesi konusunda mahallinde karar alınması mümkün görülmüştür.
+1-Sanık hakkında hakaret ve kişiyi hürriyetinden yoksun kılma suçlarından kurulan hükümlere yönelik temyiz incelemesinde;
+Mahkemece kanıtlar değerlendirilip gerektirici nedenleri açıklanmak suretiyle verilen beraat ve düşme kararları usul ve yasaya uygun bulunduğundan, Cumhuriyet savcısının hakaret suçunun şikayete tabi olmadığına, kişiyi hürriyetinden yoksun kılma suçunun ise, unsurlarının oluştuğuna yönelik temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+2-Sanık hakkında silahlı tehdit, kasten yaralama ve 6136 sayılı Yasaya muhalefet suçlarından kurulan hükümlere yönelik temyiz incelemesinde ise;
+Sanığın şikayetçiyi telefonla arayarak yanına gelmesini istediği, şikayetçinin de evinden çıkarak 100 metre kadar ilerleyip durduğunda, sanığın şikayetçinin yanına gelerek "bizim bacının durumunu nasıl bilirsin" dediği, şikayetçinin de cevaben "bacın 4 tane hat kullanıyor, benlik bir durum yok, bana neden bu soruları soruyorsun" dediği, bunun üzerine sanığın şikayetçiye silah çekerek ... Çayı istikametine doğru yürümesini söylediği, burada elinde bulunan tabancanın kabzasıyla şikayetçinin ağzına ve yüzüne vurarak iki dişini kırdığı, silahla havaya 5 el ateş açtığı, müteakiben de şikayetçiye ana avrat küfür edip silahı şikayetçinin başına dayayarak "seni vururum, öldürürüm" diye tehdit ettiği anlaşılmakla, sanığın, silahla havaya ateş açtıktan sonra silahı şikayetçinin başına dayayarak "seni vururum, öldürürüm" diye tehdit etmesi şeklindeki eylemlerinin, TCK'nın 106/2-a , 86/1, 87/3 madde ve fıkrasında tanımlanan suçlar ile 6136 sayılı Yasaya Muhalefet suçu oluşturduğu gözetilmeden atılı suçlardan mahkumiyetleri yerine yazılı şekilde beraat kararları verilmesi,
+Yasaya aykırı, Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 15.12.2020 gününde oybirliğiyle karar verildi.
