@@ -1,0 +1,12 @@
+19. Ceza Dairesi 2019/12869 E. , 2020/19691 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet, Nakil Vasıtasının İadesi
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre, 6455 sayılı Kanunla değişik 5607 sayılı Kanunun 3/18. maddesi ile 6545 sayılı Kanunla değişik 5607 sayılı Kanunun 3/18. Maddesi delaletiyle aynı kanunun 3/5, 3/10 ve 3/22 maddeleri arasında lehe aleyhe kanun değerlendirmesinde; suça konu gümrük kaçağı sigaraların gümrüklenmiş değerinin fahiş olması halinde 6455 sayılı Kanunla değişik 5607 sayılı Kanunun 3/18. maddesinin lehe sonuç doğurduğu ve buna göre hüküm kurulması gerektiği kabul edilerek yapılan incelemede;
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanun'un 62. maddesi ile değişik 5607 sayılı Kanun'un 5.maddesi uyarınca, kovuşturma aşamasında "etkin pişmanlık" hükümlerinin uygulanmasının olanaklı hale geldiği anlaşılmakla, ilgili hükümlerin uygulanma koşullarının bulunup bulunmadığı araştırılarak sonucuna göre sanığın hukuki durumunun yerel mahkemece yeniden değerlendirilmesi zorunluluğu,
+Abdulkadir Çiftçi'nin 63 VD 689 plakalı nakil aracının kayden maliki olması nedeniyle... dinlenilerek iyi niyetli olup olmadığının tespiti ile bilirkişiden alınacak raporla suçta kullanılan araçta ele geçen gümrük kaçağı sigaranın, nakil aracının taşıma kapasitesine göre miktar veya hacim bakımından ağırlıklı bölümünü oluşturup oluşturmadığı, suç tarihinde aracın tespit edilecek değeri ile eşyanın tespit edilen değeri göz önüne alınarak nakil aracının müsaderesi hususunda bir karar verilmesi gerektiği gözetilmeyerek eksik araştırma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, bozmanın kararı temyiz etmeyen sanık ...'ya sirayet ettirilmesine, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 15/12/2020 tarihinde oy birliğiyle karar verildi.
