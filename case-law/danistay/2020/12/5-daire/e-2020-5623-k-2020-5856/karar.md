@@ -1,0 +1,14 @@
+Danıştay 5. Daire Başkanlığı 2020/5623 E. , 2020/5856 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BEŞİNCİ DAİRE
+Esas No : 2020/5623
+Karar No : 2020/5856
+
+KARAR
+… ili, … İlçesi …. Jandarma Komando Eğitim Alay Komutanlığı emrinde astsubay olarak görev yapan davacı … tarafından 2018 yılı sicil puanının 89,64 olarak belirlenmesine ilişkin işlemin iptali istemiyle Jandarma Genel Komutanlığı'na karşı açılan davada, dava konusu işlemi iptal eden ... İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararına karşı yapılan istinaf başvurusu üzerine … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve E:…, K:… sayılı kararı ile davalı idarenin istinaf başvurusunun kabulüne, istinafa konu … İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararının kaldırılmasına ve davanın reddine kesin olarak karar verilmiştir.
+Anılan kesin karara karşı davacının sicil belgesinin incelenerek hatalı işlemin kaldırılmasını, Bölge İdare Mahkemesi kararına karşı yargılamanın yenilenmesi veya bir üst mahkemeye dosyanın gönderilmesi talebini içeren 28/11/2019 tarihli dilekçesi üzerine … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve E:… sayılı ara kararıyla davacıdan istemin konusunu açık ve net olarak belirttiği bir dilekçenin istenilmesi üzerine davacı tarafından … Bölge İdare Mahkemesi ... İdare Dava Dairesinin kesin kararının temyiz edilmek üzere Danıştay'a gönderilmesi isteminde bulunulduğunun belirtilmesi üzerine … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve E:…, K:…, Temyiz No:… sayılı kararı ile temyiz isteminin reddine karar verilmiştir.
+Bu kez de … Bölge İdare Mahkemesi ... İdare Dava Dairesince verilen temyiz isteminin reddine dair kararının temyizi istemiyle Dairemize gönderilen dilekçenin incelenmesi üzerine Danıştay Beşinci Dairesinin 03/06/2020 tarih ve E:2020/2066, K:2020/2234 sayılı kararı ile temyiz isteminin incelenmeksizin reddine karar verilmiş olup, bu karara karşı da davacı tarafından yeniden temyiz isteminde bulunulduğu anlaşılmaktadır.
+2577 sayılı İdari Yargılama Usulü Kanunu'nun 6545 sayılı Kanunun 20. maddesiyle değiştirilen "Temyiz" başlıklı 46. maddesinde, "Danıştay dava dairelerinin nihai kararları ile bölge idare mahkemelerinin aşağıda sayılan davalar hakkında verdikleri kararlar, başka kanunlarda aksine hüküm bulunsa dahi Danıştayda, kararın tebliğinden itibaren otuz gün içinde temyiz edilebilir." hükmüne yer verilmiş, devamında Bölge İdare Mahkemelerinin temyiz edilebilecek nihai kararları sayma suretiyle belirtilmiştir.
+Bu durumda, Danıştay Beşinci Dairesi tarafından verilen 03/06/2020 tarih ve E:2020/2066, K:2020/2234 sayılı temyiz isteminin incelenmeksizin reddine ilişkin kararın, 2577 sayılı İdari Yargılama Usulü Kanunu'nun "Temyiz" başlıklı 46. maddesinde belirtilen ve temyiz edilebilecek nitelikte bir karar olmadığı anlaşıldığından davacının bu isteminin reddine, 15/12/2020 tarihinde oybirliğiyle karar verildi.
