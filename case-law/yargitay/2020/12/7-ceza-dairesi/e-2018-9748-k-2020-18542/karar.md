@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2018/9748 E. , 2020/18542 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Katılan ... İdaresi vekilinin temyizine göre yapılan incelemede;
+Suç tarihi ve ele geçen eşyanın niteliğine göre, suçtan doğrudan zarar görmeyen Gümrük İdaresi’nin davaya katılma ve hükmü temyize yetkisi bulunmadığı gibi katılmasına karar verilmesi de hükmü temyiz yetkisi vermeyeceğinden, Gümrük İdaresi vekilinin vaki temyiz talebinin 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi gereğince REDDİNE,
+II) Katılan Enerji Piyasası Düzenleme Kurumu vekilinin temyiz isteminin incelenmesinde;
+Suç tarihinde Çağrı Lojistik ve Gümrükleme isimli firmaya ait baraka benzeri yerin önünde park halinde bulunan sanık ...'nin sürücülüğünü yaptığı tırın yakıt deposundan, olay yerinde bulunan tanka akaryakıt aktarıldığının ihbarı üzerine güvenlik güçlerince yapılan incelemede, tırın akaryakıt deposunda motorin bulunmadığının, tankta ise 1800 litre marker seviyesi geçersiz motorin bulunduğunun ve söz konusu tırın akaryakıt deposundan tank deposuna pompa ile bağlantı kurulduğunun tespit edildiği cihetle,
+Dairemizin 06.04.2015 tarihli ve 2014/14429 Esas, 2015/15980 Karar sayılı bozma ilamına uyularak yapılan yargılama sonucunda, dosyada mevcut sanığın yurda giriş-çıkış tarihlerini gösterir pasaport suretleri ile Gümrük İdaresinin 09.12.2015 havale tarihli yazısı, ele geçirilen kaçak akaryakıt miktarı ve sanığın KKTC'den dönüşte tır aracına alınan motorini boşalttığını savunması dikkate alındığında, sanığın şoförlüğünü yaptığı tır ile muafiyet hakkını kullanarak, yurtdışından satın aldığı akaryakıtı depolamak suretiyle muafen yurda giren markersiz motorinin amaç dışında tanka boşaltıldığı anlaşıldığından, sanığın atılı suçtan mahkumiyeti yerine yerinde olmayan gerekçe ile yazılı şekilde beraatine karar verilmesi,
+Yasaya aykırı, katılan EPDK vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 15.12.2020 tarihinde oy birliğiyle karar verildi.
