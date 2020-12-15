@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2019/15517 E. , 2020/19566 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+I- Sanık h
+nın 268/1. maddesinde düzenlenen başkalarına ait kimlik veya kimlik bilgilerini kullanma suçunun oluşabilmesi için işlediği suç nedeniyle kendisi hakkında soruşturma ve kovuşturma yapılmasını engellemek amacıyla, başkasına ait kimlik veya kimlik bilgilerinin kullanılarak soruşturma ve kovuşturma işlemlerinin kimlik bilgileri verilen mağdur hakkında yapılmasına neden olunması gerekir. Bir adli soruşturma ya da kovuşturma işlemi olmaksızın kimlik bilgilerinin gizlenmesi amacıyla başkalarına ait kimlik bilgilerinin kullanılması ve verilen kimlik bilgilerine göre resmi belge düzenlenmesi halinde TCK.nın 206. maddesinde düzenlenen resmi belgenin düzenlenmesinde yalan beyanda bulunma suçu, bir resmi belge düzenlenmemiş olması halinde 5326 sayılı Kabahatler Kanunu'nun 40/1. maddesinde düzenlenen kimliği bildirmeme kabahati oluşur.
+Somut olayda; ... isimli işyerinde yapılan aramada işyerinde müşteri olarak bulunan sanığın kimlik kontrolü esnasında müşteki olan abisine ait kimlik bilgilerini kolluk görevlilerine bildirmesi, sanık üzerinde yapılan kaba üst aramasında kemere takılı vaziyette bir bıçak ele geçmesine göre, sanık hakkında 6136 sayılı Kanuna muhalefet suçundan bir soruşturma veya kovuşturma olup olmadığı araştırılarak varsa ilgili dosya getirilip onaylı fotokopisi denetime olanak verecek biçimde dosya arasına konulduktan sonra sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ile hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nın 321. maddesi uyarınca BOZULMASINA, 15.12.2020 gününde oybirliğiyle karar verildi.
