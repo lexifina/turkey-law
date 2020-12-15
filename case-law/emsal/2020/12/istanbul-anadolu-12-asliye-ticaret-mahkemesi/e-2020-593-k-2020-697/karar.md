@@ -1,0 +1,34 @@
+T.C. İstanbul Anadolu 12. ASLİYE TİCARET MAHKEMESİ
+
+GEREKÇELİ KARAR
+ESAS NO : 2019/996 Esas
+KARAR NO : 2020/686
+
+DAVA : İtirazın İptali (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ : 13/12/2019
+KARAR TARİHİ : 10/12/2020
+
+Mahkememizde görülmekte olan İtirazın İptali (Ticari Satımdan Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+DAVA:
+Davacı vekili dava dilekçesinde özetle; davacının-----iştigal ettiğini, taraflar arasındaki alım satıma istinaden satış ve sevk irsaliyesi düzenlendiğini, davalının, müvekkiline satımdan kaynaklı ödemeyi yapmadığını bunun üzerine İstanbul Anadolu ----. İcra Müdürlüğünün ----Esas sayılı dosyası ile takibe geçtiklerini, davalının itirazı üzerine takibin durduğunu bildirdiğinden bahisle itirazın iptali ile takibin aynen devamına karar verilmesini talep ve dava etmiştir.
+Davalı taraf, davaya herhangi bir cevap vermemiş, HMK 128. madde hükmü uyarınca davacının, dava dilekçesinde ileri sürdüğü vakıaların tamamını inkar etmiş sayılmıştır.
+DELİLLERİN DEĞERLENDİRİLMESİ:
+Celp ve tetkik edilen İstanbul Anadolu ---. İcra Müdürlüğü'nün --------- Esas sayılı dosyasında; davacı takip alacaklısı tarafından 18/10/2019 tarihli takip talebi ile davalı takip borçlusu hakkında ilamsız takip başlatıldığı, ödeme emrinin davalı takip borçlusuna tebliği üzerine davalı takip borçlusunun 30/10/2019 tarihinde borca ve ferilerine karşı itiraz ettiği ve bunun üzerine takibin durduğu, itiraz dilekçesinin ve takibin durdurulmasına ilişkin kararın davacı takip alacaklısına tebliğ edilmediği, eldeki davanın 1(bir) yıllık hak düşürücü süre içerisinde açıldığı anlaşılmıştır.
+Tarafların ticari defterlerinin incelenmesine karar verilmiş, inceleme gününde Mahkememize ibraz edilen davacı tarafın ticari defterleri üzerinde bilirkişi incelemesi yaptırılmıştır.
+İnceleme gün ve saatini bildirir davetiye usulüne uygun olarak davalı tarafa tebliğ edilmiş olup, inceleme gününde davalı tarafça defter ibraz edilmemiştir.
+Mali Müşavir bilirkişi mahkememize sunduğu 19/10/2020 havale tarihli raporunda özetle; davacı tarafın 2019 yılı ticari defterlerinin usulüne uygun olarak tutulduğunu, açılış ve kapanış tasdiklerinin usulüne uygun olarak yaptırıldığını, takip tarihi itibariyle davacının davalıdan 11.474,43 TL tutarında alacaklı olduğunu beyan ve rapor etmiştir.
+Bilirkişi raporu usulüne uygun olarak tebliğ edilmiştir.
+HUKUKİ NİTELENDİRME ve GEREKÇE :
+Dava itirazın iptali davası olup tüm dosya mündericatı incelenip hep birlikte değerlendirildiğinde; davacı/takip alacaklısının davalı/takip borçlusu hakkında 02/07/2019 tarihli faturaya dayalı olarak takip başlattığı, davalı/takip borçlusunun tebliğ edilen ödeme emri üzerine takibe borca ve fer'ileri yönünden süresinde itiraz ettiği ve takibin durduğu, eldeki itirazın iptali davasının süresinde açıldığı, taraflar arasındaki ihtilafın takip dayanağı belgeye konu mal ve/veya hizmetin teslim edilip edilmediği ve/veya sunulup sunulmadığı hususundan kaynaklandığı, uyuşmazlığın halli ve taraflar arasındaki ticari ilişkinin tespiti için defter incelemesine karar verildiği, davalıya usulüne uygun tebligat yapılmasına rağmen ticari defterlerini kabul edilebilir bir mazeret bildirmeksizin bilirkişi incelemesine sunulmak üzere ibraz etmediği, davacının ise kendi ticari defterlerine göre davalı taraftan 11.474,43 TL alacaklı olduğu, davacının ticari defterlere delil olarak dayandığı ve tarafların ellerinde bulunan belgeleri -ticari defterler dahil- ibraz zorunluluğu bulunduğu, bu zorunluluğa ve verilen kesin süreye rağmen davalının ticari defterlerini ibraz etmediği, HMK'nun 220' inci maddesinde, bir tarafın ticari defterlerini ibraz etmemesinin sonuçlarının düzenlendiği, karşı taraf ticari defterlerini sunmadığı takdirde bu davranışı ile kendi ticari defterlerinin davacı defterleri ile uyumlu olup olmadığının incelenmesine engel olduğundan, engel olduğu sonucun varlığını kabul etmiş sayılması gerektiği, diğer yandan da davacı vekili tarafından dosyaya sunulan sevk irsaliyesinde teslim alan ----------- isimli kişinin mahkememizce alınan --- kayıtlarına göre davalı çalışanı olduğu ve ayrıca davalının davacıdan aldığı faturaları ilgili dönemde vergi dairesine bildirdiği sabit olduğuna göre dava konusu faturaların davalıya tebliğ edildiği, ispat yükünün BA formuyla bildirimde bulunan davalıya geçtiği, BA formuyla vergi dairesine bildirilen faturaları alan davalının faturayı ve içeriğini oluşturan emtiayı almadığını veya iade ettiğini kanıtlaması gerektiği, davalının faturaya itiraz etmediği gibi, faturayı ve içeriğini oluşturan emtiayı iade ettiğini TTK'nın 21/2.maddesine uygun şekilde kanıtlayamadığı, bu haliyle taraflar arasında ticari ilişki bulunduğunun sabit olduğu, bu nedenle davalı takip borçlusunun icra takibine itirazının haksız ve yersiz olduğu, davacının tacir olması ve taraflar arasında ticari ilişki bulunması nedeniyle alacağa takip tarihinden itibaren ticari faiz uygulanması gerektiği, alacağın likit olması nedeni ile kabulle sonuçlanan kısım üzerinden davacı lehine icra inkar tazminatına hükmedilmesi şartlarının oluştuğu sonuç ve vicdani kanaatine varılarak davanın kabulüne karar vermek gerekmiş ve aşağıdaki şekilde hüküm tesis edilmiştir.
+H Ü K Ü M : Gerekçesi yukarıda açıklandığı üzere;
+1-Davanın KABULÜNE,
+2-Davalı/takip borçlusunun, İstanbul Anadolu ----. İcra Müdürlüğü'nün ---- Esas sayılı dosyasına vaki itirazının İPTALİNE ve asıl alacağa takip tarihinden itibaren ticari faiz işletilmesine,
+3-Kabulüne karar verilen alacağın %20 'si olan 2.294,88 TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine,
+4-Alınması gerekli karar ve ilam harcı olan 783,82 TL'den dava açılırken yatırılan 195,96 TL harcın mahsubu ile bakiye kalan 587,86 TL karar ve ilam harcının davalıdan tahsili ile hazineye irat kaydına,
+5-Davacı tarafça yatırılan 195,96 TL peşin harç, 44,40 başvurma harcı, 6,40 TL vekaletname harcı olmak üzere toplam 246,76 TL harcın davalıdan tahsili ile davacıya verilmesine,
+6-Davacı tarafından yapılan 800,00 TL bilirkişi ücreti, 92,50 TL posta gideri olmak üzere toplam 892,50 TL yargılama giderinin davalıdan tahsili ile davacıya verilmesine,
+7-Davalı tarafından yapılan yargılama gideri bulunmadığından bu hususta karar verilmesine yer olmadığına,
+8-Davacı kendisini vekil ile temsil ettirdiğinden, karar tarihinde yürürlükte bulunan --- göre belirlenecek 4.080,00 TL vekalet ücretinin davalıdan tahsili ile davacıya ödenmesine,
+9-Suçüstü ödeneğinden karşılanan 1.320,00 TL arabuluculuk ücretinin davalıdan alınarak hazineye gelir kaydına,
+10-Kararın kesinleşmesi ve talep halinde kullanılmayan gider avansının ilgili tarafa iadesine,
+Dair davacı vekilinin yüzüne karşı davalının yokluğunda, kararın tebliğinden itibaren 2 haftalık süre içinde İstanbul Bölge Adliye Mahkemesinde istinaf yolu açık olmak üzere verilen karar, açıkça okunup, usulen anlatıldı.
