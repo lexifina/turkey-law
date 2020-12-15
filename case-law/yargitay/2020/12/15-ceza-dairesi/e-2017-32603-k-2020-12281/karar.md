@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/32603 E. , 2020/12281 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm, O yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+... Lojistik Uluslararası Taşımacılık Petrolcülük Depolama Dağıtım ve Ticaret Anonim Şirketine ait olan ve Adana İncirlik Gümrük Müdürlüğü tarafından 17.05.2010 tarihinde yapılan tartımına göre de, 15.680 Kg ağırlığında olduğu tespit edilen JP-8 marka yakıtın, ülke dışına nakledilmesi amacıyla ... plakalı araca yüklenerek sanığa teslim edildiği, sanığın sevk ve idaresindeki aracın, 20.05.2010 tarihinde Türkiye'den Irak sınırlarına geçmek üzere Habur sınır kapısına geldiğinde, Gümrük Muhafaza Müdürlüğü, Habur Gümrük Müdürlüğü ve Merkez Muhafaza Müdürlüğü görevlileri tarafından yapılan tartımında, araçta yüklü bulunan söz konusu yakıtın 430 kg eksik olduğunun tespit edildiği, bu şekilde sanığın, ülke dışına nakledilmek üzere hizmet ilişkisi gereği kendisine teslim edilen 15.680 kg ağırlığındaki yakıtın 430 kilogramlık kısmını uhdesinde bulundurmak suretiyle hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda; sanık savunması, katılan beyanı ve tüm dosya kapsamına göre; sanığın üzerine atılı suçu işlediğine dair mahkumiyete yeter kesin ve inandırıcı delil bulunmadığı gerekçesine dayanan mahkemenin beraat hükmünde isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılama sonunda, yüklenen suçun sabit olmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, O yer Cumhuriyet savcısının suçun sübut bulduğuna ilişkin temyiz itirazlarının reddiyle, sanığın beraatine ilişkin hükmün ONANMASINA, 15/12/2020 tarihinde oybirliğiyle karar verildi.
