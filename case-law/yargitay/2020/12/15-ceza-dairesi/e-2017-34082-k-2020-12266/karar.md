@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/34082 E. , 2020/12266 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm, katılanlar vekilleri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın yetkilisi olduğu şirket ile katılan finansal kiralama şirketi arasında finansal kiralama sözleşmesi düzenlendiği, sözleşme gereği kiralama konusu malların sanığa teslim edildiği, sözleşme şartlarını yerine getirmemesi nedeni ile şüpheliye edimini yerine getirmesi yada kiralama konusu malları iade etmesi için ihtar yapıldığı halde sanığın sözleşme şartlarını yerine getirmediği gibi kendisine teslim edilen ve iade ile yükümlü olduğu malları iade etmeyerek üzerine atılı hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia edilen olayda; sanık savunması, katılanlar beyanı, finansal kiralama sözleşmesi, icra takip dosyaları ve tüm dosya kapsamına göre sanığın suça konu makineleri ihtarnameye rağmen süresi içerisinde katılan şirketlere iade etmediği, bunun için yasal bir gerekçe gösteremediği ve kiralanan malların tesliminden hukuka aykırı olarak kaçındığının anlaşılması karşısında, sanığın eylemi nedeniyle hükümden sonra 24/10/2019 tarih ve 30928 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun’un 26. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. maddeleri gereğince uzlaştırma kapsamında kalan hizmet nedeniyle güveni kötüye kullanma suçu sübut bulduğu halde, delillerin takdirinde yanılgıya düşülerek mahkumiyeti yerine yazılı şekilde beraatine hükmedilmesi,
+Bozmayı gerektirmiş, katılanlar vekillerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 15/12/2020 tarihinde oybirliğiyle karar verildi.
