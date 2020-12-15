@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/33807 E. , 2020/12219 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Sanıkların dolandırıcılık suçundan beraatine ilişkin hükümler katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Katılan ...'ın 03.12.2013 tarihli noter sözleşmesiyle sanıklardan ...'den ...plakalı 2010 model araç satın aldığı, araç satın alırken kilometresinin 92.288 olduğu, ancak katılanın aracı satın aldıktan sonra yaptığı araştırmada 12.01.2013 tarihinde 169.559 km ile vizeye girdiğini öğrendiği, sanıklardan Ömer'in 12.01.2013 tarihinde 169.559 kilometrede bulunan ancak daha sonra kilometresi 92.288'e düşürülen bu nedenle de fiyatı yükselen ...plakalı aracı bu özelliğini gizleyerek katılana satmak suretiyle, sanık ...'ın ise bu satım işlemine aracılık ederek üzerine atılı suçu işlediği iddia edilen olayda; suça konu aracın kilometre saatindeki değişikliğin sanık ...'in araca malik olduğu dönemde yapılıp yapılmadığının tespiti amacıyla; suça konu aracın geçmişe yönelik tüm tescil ve satış bilgilerinin ilgili Trafik-Tescil Dairesi'nden celp edilmesi, bu kişilerin tanık sıfatıyla dinlenilmesi, varsa önceki servis kayıtlarının ve muayenesine ilişkin belgelerin Tüvtürk Genel Müdürlüğünden getirtilerek aracın kilometresinin kimin mülkiyetindeyken düşürüldüğünün tespit edilmesi, araçtaki kilometre düşürülmesinin ne şekilde ve nasıl gerçekleştiğinin ve basit bir kontrol ile anlaşılıp anlaşılmayacağının belirlenmesine yönelik teknik bilirkişiden rapor alınması, sonucuna göre sanıkların hukuki durumunun taktir ve tayini gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 Sayılı Kanun'un 8. maddesi uyarınca uygulanması gereken CMUK'un 321. maddesi gereğince hükümlerin BOZULMASINA, 15/12/2020 tarihinde oybirliğiyle karar verildi.
