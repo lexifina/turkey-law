@@ -1,0 +1,6 @@
+8. Hukuk Dairesi 2020/3873 E. , 2020/8262 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Ecrimisil
+K A R A R
+Dairenin 24.12.2019 tarihli kararı ile, vekil olarak Karar Düzeltme talebinde bulunan Avukat ...’in dosyaya ibraz edilen vekaletnamesinin süreli olduğu ve bu sürenin 01.06.2017 tarihinde sona erdiği, onama ilamının tebliği tarihinde vekaletname süresinin dolmuş olduğu gerekçesi ile onama ilamının Avukat ...'e değil asillere 7201 sayılı Tebligat Kanunu ve Tebligat Kanunu’nun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliği sağlanarak ve yasal karar düzeltme süresinin beklenilmesi, ondan sonra karar düzeltme incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın Yerel Mahkemeye geri çevrilmesine karar verilmiş ise de, dosyanın incelenmesinden, onama ilamının tebliğ edildiği ve kararın düzeltilmesi talepli dilekçeyi veren Avukat ... dışında dosyada başkaca vekillere ait vekaletnameler bulunduğu anlaşıldığından, onama ilamının görevi devam eden (vekaletnameleri halen geçerli olan) vekillere tebliği ile karar düzeltme süresinin beklenilmesi, karar düzeltme talebinde bulunması halinde dosyanın incelenmek üzere Daire’mize gönderilmesi için dosyanın Yerel Mahkemeye GERİ ÇEVRİLMESİNE, 15.12.2020 tarihinde oy birliğiyle karar verildi.
