@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/28249 E. , 2020/12339 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK'nın 158/1-a, 62, 51, 53/1-3, 52. maddeleri ile 158/1-a, 39/2-c, 62, 51, 53/1-3, 52 maddeleri gereğince ayrı ayrı mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanıkların mahkumiyetine ilişkin hükümler sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık ...'in kuaför işlettiği, iş yerine gelen müştekinin ailevi sorunlarından kendisine bahsetmesi üzerine fal bakıp muska yaptığını belirttiği sanık ...'ı müştekiye önerdiği, sanık ...'in kendisine ait iş yerinin bir bölümünde sanık ... ile müştekinin görüşmelerini sağladığı, sanık ...'ın müştekiye muska ihtiyacı olduğunu ve 2.000,00-TL karşılığında verilebileceğini söylediği, müştekinin durumunun olmadığını söylemesi üzerine kendisinden 800,00-TL alındığı, hileli hareketlerle müştekiden haksız menfaat temin edildiği iddia edilen somut olayda; sanık savunmaları, müşteki beyanı ile diğer deliller ve tüm dosya kapsamına göre, sanık ...'ın nitelikli dolandırıcılık, sanık ...'in nitelikli dolandırıcılık suçuna yardım suçlarına ilişkin eylemlerini sabit gören mahkeme kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanıkların atılı suçları işlemedikleri ve delilsiz ceza verildiğine yönelik yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK’nın 53/4. maddesi gereğince, kısa süreli hapis cezası ertelenen sanık ... hakkında, aynı Kanunun 53/1. maddesinde gösterilen hak yoksunluklarına hükmedilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun'un 8. maddesi uyarınca uygulanması gereken CMUK'nın 321. maddesi gereğince BOZULMASINA; fakat, bu aykırılığın yeniden yargılama yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasının sanık ...'e ilişkin bölümünden ‘’sanık hakkında TCK 53/1, 2, 3. maddelerininin uygulanmasına" kısımlarının çıkarılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 15/12/2020 tarihinde oybirliğiyle karar verildi.
