@@ -1,0 +1,21 @@
+11. Ceza Dairesi 2017/16912 E. , 2020/7300 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Mahkumiyet, beraat
+
+I- 2008, 2009 ve 2012 takvim yıllarında sahte fatura düzenleme suçundan verilen beraat hükümlerine yönelik katılan vekilinin temyiz nedenlerinin incelenmesinde;
+Yüklenen suçların sanık tarafından işlendiğinin sabit olmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek Mahkemece kabul ve takdir kılınmış; katılan vekilinin temyiz nedenleri yerinde görülmemiş olduğundan hükümlerin ONANMASINA,
+II- 2007 takvim yılında sahte fatura düzenleme suçundan verilen beraat hükmüne yönelik katılan vekilinin temyiz nedenlerinin incelenmesinde;
+Sanığa yüklenen "sahte fatura düzenleme" suçunun yasada gerektirdiği cezasının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, en aleyhe kabulle 31.12.2007 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun‘un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun‘un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8. maddesi gereğince DÜŞMESİNE,
+III- 2010 ve 2011 takvim yıllarında sahte fatura düzenleme suçlarından verilen mahkumiyet hükümlerine yönelik sanığın temyiz nedenlerinin incelenmesine gelince;
+Sanığın savunmasında, kendisinin işsiz olduğu bir dönem ... hanım olarak tanıdığı bir şahsın seni bizim şirkete müdür yapalım dediğini ve 2010 yılında resmi kayıtlara şirket müdürü olarak geçtiğini ancak şirketin işleyişi ile ilgili bilgisi olmadığını, kendisine aylık bir miktar para verdiklerini, kendisinin hiç fatura kesmediğini beyan etmesi,karşısında, maddi gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından:
+1-2010 ve 2011 takvim yıllarına ait kanaat oluşturacak sayıda fatura temin edilip sanığa gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması, kendisine ait olmadığını halinde; Sanığın savunmasında geçen “...” isimli şahsın açık kimlik ve adres bilgilerinin tespit edilmesi, bu kişinin çekinme hakkı hatırlatılarak tanık sıfatıyla dinlenilmesi, faturaların gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması,
+2-Faturalardaki yazı ve imzaların kendisine ait olmadığını söylediği takdirde; yazı ve imza örnekleri temin edilerek, faturalardaki yazı ve imzaların sanığa veya bu kişiye ait olup olmadığı konusunda bilirkişi incelemesi yaptırılması,
+3-Faturalardaki yazı ve imzaların sanığa ya da bu şahsa ait olmadığının anlaşılması halinde ise;
+a)Faturaları kullandığı belirlenen mükellefler hakkında karşıt inceleme raporu düzenlenip düzenlenmediği ilgili vergi dairesinden sorularak, düzenlenmiş ise onaylı örneklerinin getirtilmesi,
+b)Aynı mükellefler hakkında dava açılıp açılmadığının araştırılması; dava açıldığının tespiti halinde, dosyalarının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin dosyaya eklenmesi,
+c)Faturaları kullanan şirket yetkilileri veya kişilerin, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının, sanığı tanıyıp tanımadıklarının ve faturaların düzenlenmesi konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile mahkûmiyet hükmü kurulması,
+4-Kabule göre de; 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, 15.12.2020 tarihinde oy birliğiyle karar verildi.
