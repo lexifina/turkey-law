@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/32878 E. , 2020/12249 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın yetkili olduğu Alfa Elektronik Yapı Donanımları Elektrik İnşaat Turizm İth. İhr. San. Ve Tic Ltd. Şti ile katılan Fleetcorp Operasyonel Taşıt Kiralama Ve Turizm A.Ş. arasında araç kiralama sözleşmesi yapıldığı, katılan şirket tarafından, sanığın sözleşmeden kaynaklanan borçlarını ifa etmediği ve kiralanan araçların yasa dışı faaliyetlerde kullanıldığını yönündeki bilgi üzerine Beşiktaş 3.Noterliğinin 02/07/2013 tarih ve 22142 yevmiye numaralı ihtarnamesi ile sanığa 01/07/2013 tarihi itibariyle vadesi geçmiş toplam 33.336 TL kira bedelinin 30 gün içinde ödenmesi, aksi durumda sözleşmenin fesh olacağı ve iş bu 30 gün süreyi takip eden 4 gün içinde kiralamaya konu araçları şirketin merkezde hazır bulundurularak teslim etmesi gerektiği hususlarının ihtar edildiği, bu ihtarnamenin 08/07/2013 tarihinde sanığa tebliğ edildiği halde sanığın araçları iade etmeyerek üzerine atılı suçu işlediği iddia olunan somut olayda; sanığın araçları iade ettiği yönündeki savunması, katılan beyanı ve tüm dosya kapsamı birlikte değerlendirildiğinde sanıkla katılan arasındaki ilişkinin hukuki ihtilaf mahiyetinde kaldığı anlaşılmakla mahkemenin beraat hükmünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin suçun sübut bulduğuna yönelik yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 15/12/2020 tarihinde oy birliğiyle karar verildi.
