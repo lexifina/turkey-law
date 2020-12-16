@@ -1,0 +1,13 @@
+(Kapatılan)3. Ceza Dairesi 2020/14868 E. , 2020/19169 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık hakkında, 5271 sayılı CMK’nin 231/5. maddesi gereği açıklanması geri bırakılan hükmün, sanığın denetim süresi içinde yeniden kasıtlı bir suç işlemesi nedeniyle CMK’nin 231/11. maddesi uyarınca açıklanması sırasında hüküm kurulurken, Avrupa İnsan Hakları Mahkemesinin (Hadjianastassiou/Yunanistan, 16.12.1992; Van de Hurk/Hollanda, 19.04.1994; Hiro Balani/İspanya 09.12.1994; Ruiz Torija/İspanya, 09.12.1994) kararlarında, Türkiye Cumhuriyeti Anayasası'nın 141/3. maddesinde, 5271 sayılı CMK'nin 34, 230 ve 289. maddeleri ile Yargıtay Ceza Genel Kurulunun 05/05/2015 tarih ve 2014/145 Esas sayılı kararında belirtildiği üzere, mahkeme kararlarının Yargıtay denetimine olanak sağlayacak şekilde açık olması ve Yargıtayın bu işlevini yerine getirebilmesi için, sonuca etkili tüm argumanların, kararın dayandığı tüm kanıtların, bu kanıtlara göre mahkemenin ulaştığı sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmelerin açık olarak gerekçeye yansıtılması gerekirken bu ilkelere uyulmadan gerekçeden yoksun olarak yazılı şekilde hüküm kurulması,
+2) Soruşturma aşamasında kolluk tarafından alınan sanık savunmaları, mağdur ve tanık beyanları ile adli rapor ve soruşturma aşamasına ait diğer evrakların dosya arasında bulundurulmadığı anlaşılmakla, sanık hakkında yapılan yargılamaya ait ve mahkemece ulaşılan vicdani kanının dayanağı olan, olayın başlangıç aşamasına ilişkin kolluk tarafından düzenlenen soruşturma evrakının aslı veya onaylı örneklerinin eksiksiz ve Yargıtay denetimine elverişli olacak şekilde dosya arasına alınması gerekliliğinin gözardı edilmesi,
+Kabul ve uygulamaya göre;
+3) Kasti suçtan verilen hapis cezasına mahkumiyetin kanuni sonucu olarak, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 16/12/2020 tarihinde oy birliğiyle karar verildi.
