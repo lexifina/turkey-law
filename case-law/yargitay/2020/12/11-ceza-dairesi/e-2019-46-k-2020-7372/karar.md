@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2019/46 E. , 2020/7372 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1-Yargıtay Ceza Genel Kurulu'nun 18/06/2013 tarihli, 2012/15-1351 esas ve 2013/328 karar sayılı kararında da vurgulandığı üzere, kanun koyucu, cezanın kişiselleştirilmesinin sağlanması bakımından hâkime somut olayın özellikleri ve işlenen fiilin ağırlığıyla orantılı bir şekilde gerekçesini de göstererek alt ve üst sınır arasında temel cezayı belirleme yetki ve görevini yüklemiştir. Ancak, hâkimin temel cezayı belirlerken dayandığı gerekçe, bu düzenlemelere uygun olarak; suçun işleniş biçimi, suçun işlenmesinde kullanılan araçlar, suçun işlendiği zaman ve yer, suç konusunun önem ve değeri, meydana gelen zarar veya tehlikenin ağırlığı, failin kast veya taksire dayalı kusurunun ağırlığı, güttüğü amaç ve saik ile dosya içeriğine yansıyan bilgi ve belgelerin isabetli biçimde değerlendirildiğini gösterir biçimde yasal ve yeterli olmalıdır. Sanığın atılı suçu işlediği iddiasına göre; somut olayın özellikleri gözetilerek TCK'nin 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde alt ve üst sınırlar arasında uygun bir belirleme yapılması gerekirken, TCK'nin 61. maddesinde sayılan cezanın bireyselleştirilmesindeki ölçütler somutlaştırılmadan hak ve nesafet kuralları ile orantılılık ilkesine aykırı olacak şekilde kanuni ibarelerin tekrarı suretiyle temel cezanın belirlenmiş olması yasaya aykırı,
+2-5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08/10/2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 16.12.2020 tarihinde oy birliğiyle karar verildi.
