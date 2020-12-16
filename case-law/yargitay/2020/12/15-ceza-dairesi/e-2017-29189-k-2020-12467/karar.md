@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/29189 E. , 2020/12467 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : CMK’nın 223/2-a maddesi gereğince beraat
+
+Nitelikli dolandırıcılık suçundan sanığın beraatine ilişkin hüküm O yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın katılana ait 0..... numaralı cep telefonuna .... numaralı cep telefonundan Pepsi yaşatır kampanyasından 100.000 TL ve 20.000 TL para ödülü kazandığını, belirtilen numarayı arayarak kampanyadan faydalanabileceğini belirtir mesaj gönderdiği, katılanın mesaj gönderen telefonu aradığında sanığın yönlendirmesi ile Akbank İstanbul Maltepe Şubesi bankamatiğinden toplam 1550,00 TL havale yaptığı, yapılan havalenin sanık tarafından bankamatikten çekildiği, bu suretle sanığın hileli hareketlerle katılanı aldatarak üzerine atılı suçu işlediğinin iddia edildiği somut olayda; sanık savunması, görüntü kayıtları ve tüm dosya kapsamından; sanığın, firmaların satışlarını ve tanınırlıklarını artırmak için yaptıkları reklam ve promosyon kampanyalarının insanlar üzerinde yarattığı etki ve güvenirliklerinden faydalanarak, katılanın kullandığı cep telefonuna suç konusu mesajı gönderdiği, daha sonra katılanın sanığın yönlendirdiği hesap numarasına 1550,00 TL para yatırdığı, sanığın da parayı ATM'den çektiği anlaşılmakla; sanığın üzerine atılı eylemin uzlaşma kapsamındaki TCK'nın 157/1 maddesinde düzenlenen suçu oluşturduğu gözetilmeden, yazılı şekilde atılı suçtan beraatine karar verilmesi,
+Kanuna aykırı olup, O yer Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görüldüğünden 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün BOZULMASINA, 16/12/2020 tarihinde oy birliğiyle karar verildi.
