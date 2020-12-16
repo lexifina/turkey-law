@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2019/5322 E. , 2020/8537 K.
+
+"İçtihat Metni"Davacı ... Türk Katılım A.Ş. ve davalılar ..., ... inş. Tes. Müh. San. ve Tic. Ltd. Şti., ...Asansör San. ve Tic. A.Ş.,... Elek. San. ve Tic. Ltd. Şti., ..., ... Mak. İth. İhr. İnş. Nak. San. A.Ş. aralarındaki dava hakkında ... 26. Asliye Hukuk Mahkemesinden verilen 29.12.2015 gün ve 2013/610-2015/549 sayılı hükmün Dairenin 15.04.2019 gün ve 2016/5143-2019/4724 sayılı kararı ile düzeltilerek onanmasına karar verilmiş olup, süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.'nın geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK.'nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00 TL para cezasının davacıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 20,80 TL kalan red harcının karar düzeltme isteyen davacıdan alınmasına 16/12/2020 tarihinde oybirliğiyle karar verildi.
