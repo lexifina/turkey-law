@@ -1,0 +1,10 @@
+9. Ceza Dairesi 2020/3953 E. , 2020/2718 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Tefecilik
+Hüküm : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Sanıklar hakkında tefecilik suçundan açılan kamu davasına CMK'nın 237. maddesine göre suçtan doğrudan zarar görmeyen müştekinin katılma hakkı olmadığı, bu itibarla hükmü temyiz yetkisi bulunmadığından müşteki ... vekilinin temyiz talebinin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 317. maddesi gereğince REDDİNE, incelemenin Cumhuriyet Savcısı ve katılan Hazine vekilinin tefecilik suçundan kurulan beraat hükmüne yönelik temyiz itirazlarıyla sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+TCK'nın 241. maddesinde tanımlanan tefecilik suçunun oluşabilmesi için kazanç elde etmek amacıyla başkasına ödünç para verilmesinin yeterli olması, ayrıca birden fazla kişiye sistemli şekilde faiz karşılığı ödünç para verilmesinin suçun unsuru olarak aranmaması, kişiler arasında doğmuş bir alacak borç ilişkisine dayanmayan kazanç elde etme amaçlı ödünç para verme eylemlerinin tefecilik suçu kapsamında bulunması ve aralarında yakın akrabalık bağı veya iş ilişkisi bulunmayan kişiler arasında günün ekonomik koşulları nazara alındığında yüksek sayılabilecek miktarda paranın karşılıksız verilmesinin hayatın olağan akışına uygun olmaması karşısında maddi gerçeğin kuşkuya yer vermeyecek şekilde ortaya çıkarılması açısından, hazırlık aşamasında dinlenen ..., ... ve ... ile sanık ... müdafiinin savunma dilekçesinde adlarını bildirdiği ... ve ...'in tanık sıfatıyla dinlenilmesi, sonrasında hasıl olacak sonuca göre sanıkların hukuki durumunun takdir ve tayini gerektiği gözetilmeden eksik inceleme ve yetersiz gerekçeyle yazılı şekilde hüküm kurulması,
+Kanuna aykırı, Cumhuriyet Savcısı ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca hükmün BOZULMASINA, 16/12/2020 tarihinde oy birliğiyle karar verildi.
