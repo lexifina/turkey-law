@@ -1,0 +1,7 @@
+6. Ceza Dairesi 2019/1951 E. , 2020/5050 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel Mahkemece sanık ... hakkında silahla tehdit ve hakaret suçlarından verilen hüküm temyiz edilmekle; Yargıtay 4.Ceza Dairesinin 20/05/2019 tarihli görevsizlik kararı ile Dairemize gönderilmekle, başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Olay günü "... Pide-Pizza" isimli işyerini çalıştıran ... ile bu işyerinde bir süre çalışan ...'in arkadaşı olduğunu beyan eden ... arasında, ...'in ücretinin ödenip ödenmediği konusunda çıkan tartışma sırasında, sanık ...'ın ele geçirilemeyen bir silah ile "Ben bilmem, eşimin 750 TL'sini alırım, sizi de kefene sararım, ben adamı sinkaf ederim, dağıtırım burayı, işyerinizi sinkaf ederim" şeklindeki sözlerle silahla tehditte ve hakarette bulunduğu, aynı gün müştekiyi telefonla tekrar arayarak tehditlerini devam ettirdiği iddiasıyla açılan davada; alacağın hukuki bir ilişkiye dayanan haklı bir alacak olup olmadığı, bu bağlamda eylemin yağma suçunu oluşturup oluşturmadığına ilişkin kanıtları takdir ve tartışma görevinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken duruşmaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, o yer Cumhuriyet Savcısının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye kısmen uygun olarak BOZULMASINA, 16.12.2020 tarihinde oy birliğiyle karar verildi.
