@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2019/3357 E. , 2020/8472 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ..., ... Büyükşehir Belediyesi ... Genel Müdürlüğü, ... arasındaki dava hakkında ... 3. Asliye Ticaret Mahkemesi'nden verilen 26.01.2016 gün ve 2014/1060-2016/57 sayılı hükmün Dairenin 12.02.2019 gün ve 2016/6182 - 2019/1315 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davalı ... Büyükşehir Belediyesi ... Genel Müdürlüğü vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.'nın geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK.'nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00 TL para cezasının davalı ... Büyükşehir Belediyesi ... Genel Müdürlüğü'nden alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 20,80 TL kalan red harcının karar düzeltme isteyen davalı ... Büyükşehir Belediyesi ... Genel Müdürlüğü'nden alınmasına 16/12/2020 tarihinde oybirliğiyle karar verildi.
