@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2019/3375 E. , 2020/8470 K.
+
+"İçtihat Metni" Davacılar ..., ..., ..., ..., ... ile davalılar ... Sigorta A.Ş., ..., ...Gıda San. ve Tic. A.Ş. arasındaki dava hakkında ... 3. Asliye Hukuk Mahkemesi’nden verilen 10/07/2015 gün ve 2012/675-2015/547 sayılı kararın Dairemiz’in 19/02/2019 gün ve 2016/12355-2019/1763 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davalı ...Gıda San. ve Tic. A.Ş. vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+1-6100 sayılı HMK'nun geçici 3/2. maddesi delaletiyle 1086 sayılı HUMK'nun 440/III-1 maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2019 tarihinden itibaren 19.680,00 TL olarak belirlenmiştir.
+Mahkemece her bir davacı yönünden 5.000,00'er TL manevi tazminata hükmedilmiştir. Dairemizin onama ilam tarihi dikkate alındığında, davalı ...Gıda San. ve Tic. A.Ş. vekilinin karar düzeltme dilekçesinin miktar itibariyle REDDİNE,
+2-Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.'nın geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK.'nın 440. maddesinde sayılan nedenlerden hiçbirisine uygun olmayan davalı vekilinin karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00 TL para cezasının davalı ...Gıda San. ve Tic. A.Ş.'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 20,80 TL kalan red harcının karar düzeltme isteyen davalı ...Gıda San. ve Tic. A.Ş.'den alınmasına 16/12/2020 tarihinde oybirliğiyle karar verildi.
