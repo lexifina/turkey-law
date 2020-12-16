@@ -1,0 +1,8 @@
+1. Hukuk Dairesi 2019/1951 E. , 2020/6802 K.
+
+"İçtihat Metni"MAHKEMESİ: ...BÖLGE ADLİYE MAHKEMESİ 1. HUKUK DAİRESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında birleştirilerek görülen davada;Asıl ve birleştirilen davalarda davacılar, mirasbırakanları ...'ın 6328, 3826 ve 3898 parsel sayılı taşınmazları ile 3825, 3892 ve 4072 parsel sayılı taşınmazlardaki paylarını gelini davalı ...’a satış suretiyle devrettiğini, yapılan işlemin mirasçıdan mal kaçırma amaçlı, bedelsiz ve muvazaalı olduğunu ileri sürerek, çekişmeli taşınmazların tapu kaydının miras payları oranında iptali ile adlarına tesciline karar verilmesini istemiştir.Davalı, yöredeki adet gereği gelinlere verilen mehir bedeli karşılığında temlikin yapıldığını belirterek davanın reddini savunmuştur.Mahkemece, temlikin muvazaalı olduğu gerekçesiyle davanın kabulüne ilişkin verilen kararın davalı vekilince istinafı üzerine, ...Bölge Adliye Mahkemesi 1. Hukuk Dairesince istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmiştir. Karar, davalı vekili tarafından süresinde temyiz edilmiş olmakla, Tetkik Hakimi ...’in raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp, düşünüldü.
+KARAR-
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre; davalının yerinde bulunmayan temyiz itirazının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı 52.056.81. TL bakiye onama harcının temyiz eden asıl ve birleştirilen davada davalıdan alınmasına, 16.12.2020 tarihinde oybirliğiyle karar verildi.
