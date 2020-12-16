@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2017/33889 E. , 2020/12465 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : CMK’nın 223/2-e maddesi gereğince beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan, sanık hakkında verilen beraat hükmü, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Suç tarihinin gerekçeli karar başlığında "06/02/2013" olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Sanığın katılana ait... Pastanesinde servis elamanı ve tezgahtar olarak çalıştığı, suç tarihinde servis aracına benzin almak için kasadan 100,00 TL para aldığı, iş yerine döndüğünde araca 50,00 TL değerinde benzin aldığını beyan ettiği ancak paranın üstünü geri getirmediği gibi yaptığı harcama ile ilgili de herhangi bir fatura,fiş vb. ibraz etmediği, iş yerinde görevli tanık Satı'nın durumu katılana anlatması üzerine katılanın iş yerinde bulunan kamera kayıtlarını incelendiğinde sanığın kasadan parayı aldığı ancak para üstü olan 50,00 TL parayı iade etmediğinin anlaşıldığı, bu suretle sanığın üzerine atılı hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia olunan somut olayda; sanık savunması, tanıkların çelişkili anlatımları, uzun süre iş yerinde çalışan sanık ile anlaşmazlığa düştükten ve iş mahkemesinde dava açılmasından kısa bir süre sonra katılan tarafından şikayette bulunulması birlikte değerlendirildiğinde, sanığın üzerine atılı suçu işlediğinin sabit olmadığı gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında beraat hükmü verilirken uygulanan Kanun maddesi gösterilmemek suretiyle CMK’nın 232/6 maddesine aykırı davranılması,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına “CMK 223/2-e maddesi gereğince” ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 16/12/2020 tarihinde oy birliğiyle karar verildi.
