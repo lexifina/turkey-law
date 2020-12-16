@@ -1,0 +1,11 @@
+14. Hukuk Dairesi 2017/201 E. , 2020/8537 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacılar tarafından, 28/03/2014 gününde verilen dilekçe ile mirasın gerçek reddi talebi üzerine yapılan duruşma sonunda; davanın açılmamış sayılmasına dair verilen 14/09/2015 günlü hükmün Yargıtayca incelenmesi davacı ... ve davacı ...'nun kayyumu ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davacılar, ortak murisleri ...’nun 24.01.2014 tarihinde öldüğünü, murisin mirasını kayıtsız ve şartsız olarak reddettiklerini açıklayarak mirasın reddi isteminin tespit ve tescilini talep etmiştir.
+Mahkemece, talep edenler 30.04.2015 tarihli oturuma duruşma gün ve saatinden haberdar oldukları halde mazeretsiz olarak katılmadığından dosyanın işlemden kaldırılmasına ve 3 aylık yasal süre içerisinde de yenilenmediğinden davanın açılmamış sayılmasına karar verilmiştir.
+Hüküm, davacı ... ve ... kayyumu ... tarafından süresinde temyiz edilmiştir.
+Dava, Türk Medeni Kanununun 605/1. maddesi uyarınca hasımsız olarak açılan mirasın gerçek reddine ilişkindir. Mirasın gerçek reddinde, mirasçıların, mirası kayıtsız şartsız reddettiğine ilişkin sözlü veya yazılı beyanı, bozucu yenilik doğurucu hak niteliğinde olup, sulh hakimi tarafından tutanakla tespit edilmekle hukuki sonuç doğurur. Böyle bir davada sulh hakiminin görevi, reddin süresinde olup olmadığı ve reddedenin mirasçılık sıfatı bulunup bulunmadığını incelemek, süre koşulu ile mirasçılık sıfatının gerçekleşmesi halinde ise, Türk Medeni Kanununun 609. maddesi uyarınca red beyanını tespit ve tescil etmekten ibarettir. Bu nedenle, mirasın kayıtsız şartsız reddine ilişkin dilekçe sulh hakimine ulaştıktan sonra, davacının ayrıca duruşmaya gelmesine ilişkin yasal bir zorunluluk bulunmadığı halde; Hukuk Muhakemeleri Kanununun 150. maddesi gereğince "davanın açılmamış sayılmasına" karar verilmesi usul ve yasaya aykırıdır. Hükmün bu nedenle bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı ... ve ... kayyumu ...’nun temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın yatıranlara iadesine, 16.12.2020 tarihinde oy birliği ile karar verildi.
