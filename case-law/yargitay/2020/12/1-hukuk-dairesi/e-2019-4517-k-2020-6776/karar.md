@@ -1,0 +1,9 @@
+1. Hukuk Dairesi 2019/4517 E. , 2020/6776 K.
+
+"İçtihat Metni"MAHKEMESİ: ... BÖLGE ADLİYE MAHKEMESİ 1. HUKUK DAİRESİ
+DAVA TÜRÜ: GAİPLİK- HAZİNEYE İNTİKAL
+
+Taraflar arasında görülen davada;Davacı, 2828 ada 9 parsel sayılı taşınmazla ilgili açılan ortaklığın giderilmesi davasında tapu kayıt malikleri ..., ... kızı ... ve ... kızı ...'yi temsil etmek ve mal varlığını idare etmek üzere ... Defterdarının kayyım olarak atandığını, ortaklığın giderilmesi davasının sonuçlanıp taşınmazın satıldığını ve satış bedelinin kayyım atanan malikler adına açılan ... Vakıfbank Şubesindeki hesaba yatırıldığını, 10 yıldır resen yönetilen malların TMK'nun 588. maddesi gereğince nemaları ile birlikte hazineye intikali ile maliklerin gaipliklerine karar verilmesini istemiştir.Mahkemece, husumetin kayyıma yöneltilmediği, yargılamanın görülebilirlik koşulu olan taraf teşkilinin sağlanmadığı gerekçesiyle dava şartı yokluğundan davanın usulden reddine karar verilmiş, verilen karara karşı istinaf talebinde bulunulması üzerine, ...Bölge Bölge Adliye Mahkemesi 1. Hukuk dairesi 07.04.2017 tarihli ilamı ile, İlk Derece Mahkemesince verilen usulden red kararının usul yönünden hukuka uygun olduğu gerekçesi ile davacı tarafın istinaf başvurusunun esastan reddine karar verilmiştir.
+Karar, davacı vekili tarafından süresinde temyiz edilmiş olmakla, Tetkik Hâkimi ...’ın raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+KARAR-
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre; davacının yerinde bulunmayan temyiz itirazının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13. maddesinin j. Bendi gereğince Hazineden harç alınmasına yer olmadığına,16/12/2020 tarihinde oybirliğiyle karar verildi.
