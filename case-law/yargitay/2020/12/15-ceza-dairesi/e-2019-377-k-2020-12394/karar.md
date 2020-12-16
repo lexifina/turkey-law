@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2019/377 E. , 2020/12394 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK 157/1, 52/2-4, 53, 58, 63. maddeleri uyarınca mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Dairemizin 22/06/2017 tarihli bozma ilamı ile üst dereceli Ağır Ceza Mahkemesi'ne görevsizlik kararı verilmesi gerekçesiyle bozma kararı verildiği, bozma üzerine Malatya 6. Asliye Ceza Mahkemesi'nin 11/02/2015 tarih ve 2017/338 Esas, 2017/721 Karar sayılı ilamı ile görevsizlik kararı verildiği; Malatya 3. Ağır Ceza Mahkemesince kanunun önceki halinin sanığın lehine oluşu ve TCK'nın 157. Maddesinde düzenlenen suçun 6763 sayılı kanun değişikliği ile uzlaştırmaya tabi hale gelmesi sebebiyle dosyanın uzlaştırma bürosuna gönderildiği, ancak usulüne uygun uzlaşma teklifine rağmen tarafların uzlaşamadıkları belirlenerek yapılan incelemede;
+Sanığın, katılanı arayıp kendisini hakim olarak tanıtarak acil 10.000 dolara ihtiyacı olduğunu söyleyip katılanın elemanı ile gönderdiği dövizi alarak ortadan kaybolduğu, bu suretle sanığın dolandırıcılık suçunu işlediğinin iddia edildiği olayda; sanık savunması, katılan beyanı, teşhis tutanağı, uzlaştırma sağlanamadığına ilişkin rapor ve tüm dosya kapsamına göre, sanığın suçu işlediğinin sabit olduğu gerekçesine dayanan ve suç tarihinde 6763 sayılı Kanun'un 14. maddesi ile değişik 5237 sayılı TCK'nın 158/1/-L bendi bulunmaması nedeniyle, sanığın eyleminin sanığın lehine olan 5237 sayılı TCK'nın 157/1. maddesinde düzenlenen basit dolandırıcılık suçunu oluşturduğunu takdir eden mahkemenin sanığın mahkumiyetine ilişkin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın suçu işlemediğine ilişkin ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanık hakkındaki hükmün ONANMASINA, 16/12/2020 tarihinde oybirliğiyle karar verildi.
