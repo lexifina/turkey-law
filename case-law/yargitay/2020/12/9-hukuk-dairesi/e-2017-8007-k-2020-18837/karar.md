@@ -1,0 +1,24 @@
+9. Hukuk Dairesi 2017/8007 E. , 2020/18837 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+1- Dosyadaki bilgi ve belgelere, delillerin taktirinde bir isabetsizlik görülmemesine göre, davalı vekilinin aşağıdaki sebebin dışındaki temyiz itirazları yerinde görülmemiştir.
+2- Mahkemece gerekçeli kararda davalı Meski’nin harçtan muaf olduğu belirtilerek Meski karar-ilam harcından muaf tutulmuştur.
+Yargılama harçları (temyiz harçları da dahil) 492 sayılı Harçlar Kanunu'nda ve çeşitli özel yasalarda düzenlenmiştir.
+2560 sayılı İstanbul Su ve Kanalizasyon İdaresi Genel Müdürlüğü Kuruluş ve Görevleri Hakkında Kanun'un 21 inci maddesinin " a) " fıkrasında, İSKİ'nin görevleri için kullandığı taşınmaz malları, tesisleri, işlemleri ve faaliyetlerinin her türlü vergi resim ve harçtan muaf olacağı belirtilmiştir. Yasanın ek 5 inci maddesinde Kanun'un diğer büyükşehir belediyelerinde de uygulanacağı hüküm altına alınmıştır.
+Yargılama harçları (temyiz harçları da dahil) 492 sayılı Harçlar Kanunu'nda ve çeşitli özel yasalarda düzenlenmiş olup mahkemelerce verilen kararların temyizi esnasında yine mahkemelerce kararı temyiz edenden alınması gereken temyiz harçları ve bu harçların ne şekilde alınacağı yukarıda açıklanmıştır.
+Vergi ve harçlar yalnızca yasa ile konulur (ihdas edilir). Yine bir kişi ya da kurumun harçtan muaf olup olmayacağı, kişi ya da kurumlarca yapılan bir işlemin harçtan müstesna olup olmayacağı yalnız yasa ile düzenlenir. Harçlardan muafiyeti ya da istisnaları düzenleyen kanun, genel nitelikteki Harçlar Kanunu olabileceği gibi başkaca her hangi bir kanun da olabilir. Örneğin, bazı kamu kurumlarının kuruluş ve görevlerini düzenleyen özel kanunlarda, o kurumun yargılama harçlarından muaf olduğu, yine kurumun bazı işlemlerinin yargılama harçlarından müstesna olduğu yönünde düzenlemelere yer verildiği görülmektedir. Yukarıda da belirtildiği üzere, bir kişi ya da kurumun harçtan muaf olup olmayacağı, kişi ya da kurumlarca yapılan bir işlemin harçtan müstesna olup olmayacağı yalnız yasa ile tespit edilebilir. Bir kişi ya da kurumun yargılama harçlarından muaf olabilmesi için muafiyeti düzenleyen yasada o kurumun "yargılama harçlarından muaf olduğu" açık ve net bir şekilde hüküm altına alınmalıdır. Vergi ve harçların yasallığı ilkesi bunu gerektirir. Her hangi bir yasada bir kurum ya da kişi yargılama harçları dışında çeşitli vergilerden ve harçlardan muaf tutulmuş olabilir, bu o kişi ya da kurumun yargılama harçlarından da muaf tutulduğu anlamına gelmez.
+2560 sayılı İstanbul Su ve Kanalizasyon İdaresi Genel Müdürlüğü Kuruluş ve Görevleri Hakkında Kanun'un 21 inci maddesinin " a) " fıkrasında, İSKİ'nin görevleri için kullandığı taşınmaz malları, tesisleri, işlemleri ve faaliyetlerinin her türlü vergi resim ve harçtan muaf olacağı belirtilmiş ancak kurumun yargılama harçlarından bu kapsamda temyiz harçlarından muaf olduğu yönünde bir düzenlemeye yasada ve ilgili maddede yer verilmemiştir.
+Bakanlıklar tarafından çıkarılan düzenleyici işlemlerle (Yönetmelik, yönerge, genelge vb.) bir kişi ya da kurumun vergi ve harçlardan muaf tutulması mümkün değildir. Yargı harcına karar verecek olan Mahkemelerdir. Yasama organının kanuni düzenlemeleri dışında Sayıştay dahil her hangi bir kurumun yargılama harçlarından (ve temyiz harçlarından) muaf olduğu yönündeki görüşleri o kişi ya da kurumun yargılama harçlarından (ve temyiz harçlarından) muaf olduğunu göstermeyeceği gibi mahkemeleri de bağlamaz.
+Bu nedenle, İSU, MESKİ, SASKİ, İSKİ, ASKİ gibi büyükşehir belediyelerinin bünyelerinde bulunan, tüzel kişiliği haiz, su ve kanalizasyon işlerini yürüten idareler (Kurumlar) yargılama harçlarından ve bu kapsamda karar ilam harcından muaf değildir.
+Somut uyuşmazlık açısından yapılan tespit ve değerlendirmede, mahkemece davalı Meski’nin karar-ilam harcından muaf tutulması ve davacının yatırdığı harçtan sorumlu tutulmaması hatalı olup, bozma sebebi ise de, bu yanlışlığın düzeltilmesi yeniden yargılamayı gerektirmediğinden hükmün Hukuk Muhakemeleri Kanunu'nun geçici 3/2. maddesi yollaması ile Hukuk Usulü Muhakemeleri Kanunu'nun 438/7. maddesi uyarınca düzeltilerek onanmasına karar verilmiştir.
+Sonuç:
+Hüküm fıkrasının 3 numaralı bendinin çıkartılarak, yerine;
+“ 3- Davacının yatırdığı toplam 268.37 TL harçtan , iadesine karar verilen 236,57 TL’ nin mahsubu ile 31.80 TL. harcın davalıdan tahsili ile davacıya verilmesine,” bendinin yazılmasına, hükmün bu şekilde DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 16.12.2020 tarihinde oy birliği ile karar verildi.
