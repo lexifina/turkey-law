@@ -1,0 +1,20 @@
+10. Ceza Dairesi 2020/5514 E. , 2020/9089 K.
+
+"İçtihat Metni"Mahkeme : İZMİR Bölge Adliye Mahkemesi 3. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1-) Manisa 1. Ağır Ceza Mahkemesinin 09.08.2018 tarih,2017/487 esas ve 2018/342 karar sayılı mahkûmiyet hükmü
+2-) İstinaf başvurularının esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+A-) Sanık ... hakkında uyuşturucu madde ticareti yapma suçundan verilen mahkumiyet hükmünün incelenmesinde;
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık ve müdafiinin temyiz dilekçelerinde belirttikleri sebeplerin hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere bağlı olarak yapılan incelemede;
+Sanık hakkında uyuşturucu madde ticareti yapma suçundan kurulan mahkumiyet hükmüne yönelik istinaf isteminin esastan reddine dair İzmir Bölge Adliye Mahkemesi 3. Ceza Dairesi'nin kararı hukuka uygun bulunduğundan, sanık ve müdafiinin temyiz istemleri yerinde görülmediğinden CMK'nın 302/1. maddesi uyarınca temyiz istemlerinin ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanık hakkındaki tahliye talebinin reddine,
+B-) Sanık ... hakkında uyuşturucu madde ticareti yapma suçundan verilen mahkumiyet hükmünün incelenmesinde;
+Sanık müdafii süresinde duruşma talebinde bulunmuş ise de; dosya kapsamı dikkate alınarak 5271 sayılı CMK'nın 299. maddesinin 1. fıkrası uyarınca sanık hakkındaki inceleme takdiren duruşmasız olarak yapılmıştır.
+CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık müdafinin temyiz dilekçesinde belirttiği temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu değerlendirilerek, anılan sebeplere bağlı olarak yapılan incelemede,
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Uyuşturucu madde ticareti yapma suçunu düzenleyen ve “beş günden yirmi bin güne kadar” adli para cezası öngören 6545 sayılı Kanun'la değişik TCK’nın 188/3. maddesinde, 25/08/2017 tarihinde yürürlüğe giren 694 sayılı Kanun Hükmünde Kararname’nin 137. maddesi ile yapılan değişiklikle (08/03/2018 tarihinde yürürlüğe giren 7078 sayılı Kanun’un 132. maddesi ile kanunlaşan), adli para cezasının alt sınırının “bin gün” olarak belirlendiği dikkate alındığında, somut olayda suç tarihinin, 694 sayılı KHK’nın yürürlük tarihinden önce 07.08.2017 olması nedeniyle temel adli para cezasının alt sınırının “5 gün” olması karşısında 1000 gün adli para cezası verilmek suretiyle fazla ceza tayin edilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden İzmir Bölge Adliye Mahkemesi 3. Ceza Dairesi'nin 17/09/2019 tarihli 2018/4483 esas ve 2019/1347 sayılı hükmünün CMK'nın 302/2-4. maddesi gereğince BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın aynı Kanunun 303. maddesinin verdiği yetki uyarınca düzeltilmesi mümkün bulunduğundan,
+İlk derece mahkemesi hükmünün B-1, B-2, B-4 ve B-7 fıkralarında yer alan sırasıyla 1000, 1500, 1250 ve 25.000,00 ibarelerinin çıkarılarak yerlerine sırasıyla 5, 7, 5 ve 100 ibarelerinin yazılması suretiyle diğer yönleri usul ve kanuna uygun olan Bölge Adliye Mahkemesi hükmüne yönelik TEMYİZ İSTEMİNİN DÜZELTİLEREK ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanık hakkındaki tahliye talebinin reddine,
+Dosyanın Manisa 1. Ağır Ceza Mahkemesi'ne; kararın bir örneğinin İzmir Bölge Adliye Mahkemesi 3. Ceza Dairesi'ne gönderilmesine 16.12.2020 tarihinde oy birliği ile karar verildi.
