@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/33922 E. , 2020/12478 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet Nedeniyle Güveni Kötüye Kullanma
+HÜKÜM : CMK’nın 223/2-a maddesi gereğince beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan, sanık hakkında verilen beraat hükmü, katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, katılana ait Portakalya isimli pansiyonu işletebileceği, kazancın %40’ını alacağı konusunda katılanla anlaştığı, 2013 yılı Mayıs ayından itibaren yaklaşık 2,5 ay kadar bu pansiyonu işlettiği, bu sırada pansiyonun hesaplarının kontrol edilebilmesi için katılan tarafından internet bankacılığında kullanılmak üzere sanığa ek bir kullanıcı şifresinin verildiği, ancak daha sonra çıkan anlaşmazlık üzerine sanığın işletmeyi bıraktığı, işten ayrıldıktan kısa bir süre sonra çalışırken kendi kullanımına verilen internet bankacılığını kullanarak 3.600 TL parayı eski eşi... adına, 1.400 TL parayı ise kendi adına havale ettiği, bu şekilde kendisinin ve başkasının hesabına toplam 5.000 TL parayı havale ederek menfaat temin ettiği, bu suretle üzerine atılı hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia olunan somut olayda; sanık savunması, katılan beyanları ile tüm dosya kapsamından, taraflar arasındaki uyuşmazlığın hukuki ihtilaf mahiyetinde kaldığı, sanığın üzerine atılı suçun unsurları itibariyle oluşmadığı gerekçelerine dayanan mahkemenin beraat yönünde kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılanın verilen kararın usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 16/12/2020 tarihinde oy birliğiyle karar verildi.
