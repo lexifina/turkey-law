@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/4476 E. , 2020/14188 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sırasında; ... Asliye Ceza Mahkemesiyle ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Asliye Ceza Mahkemesinin 05/06/2020 gün ve 2020/202 E. 2020/145 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 16/12/2020 tarihinde oy birliğiyle karar verildi.
