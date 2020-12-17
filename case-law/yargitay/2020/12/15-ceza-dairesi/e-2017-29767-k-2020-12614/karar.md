@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/29767 E. , 2020/12614 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılığa teşebbüs ve resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılığa teşebbüs ve resmi belgede sahtecilik suçlarından sanığın beraatine ilişkin hükümler katılanlar vekilleri tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanığın Okmeydanı Eğitim ve Araştırma Hastanesinden 30.06.2010 tarihinde özürlü olmadığına, tüm vücut kaybının olmadığına dair rapor verilmesine rağmen tüm vücut fonksiyon kaybının oranının yazı ile kırk olduğu şeklinde tahrifat yapıp sahte olarak oluşturduğu sağlık kurul raporu örneğinin İstanbul Büyükşehir Belediyesi Başkanlığı İETT Genel Müdürlüğüne sunarak ücretsiz geçiş kartı aldığı bu şekilde nitelikli dolandırıcılığa teşebbüs ve resmi belgede sahtecilik suçunu işlediği iddia edilen olayda; suça konu rapor üzerinde mahkemece iğfal kabiliyeti hususunda yapılan incelemede rakamla 4, yazı ile kırk şeklinde olup söz konusu belge onaysız fotokopiden ibaret olduğu raporda özürlülük oranının 4-kırk şeklinde farklı gösterilmiş olması ilk görüşte anlaşıldığı ve aldatma kabiliyetinin olmadığı ayrıca ortada kamu zararı bulunmaması hususları birlikte değerlendirildiğide sanığın üzerine atılı nitelikli dolandırıcığa teşebbüs ve resmi belgede sahtecilik suçlarının kanuni unsurları oluşmadığı anlaşılmakla, sanığın beraatlerine yönelik mahkemenin kabulünde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılanlar vekillerinin suçun subut bulduğuna ve eksik inceleme yapıldığına ilişkin temyiz itirazlarının reddi ile hükümlerin ONANMASINA, 17/12/2020 tarihinde oybirliğiyle karar verildi.
