@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2019/3276 E. , 2020/8721 K.
+
+"İçtihat Metni"Davacılar ..., ..., ... ile davalılar ..., ..., ... arasındaki dava hakkında ... 1. Asliye Hukuk Mahkemesinden verilen 07/07/2015 gün ve 2008/402-2015/166 sayılı hükmün Dairenin 18/03/2019 gün 2016/6909 2019/3148 E-K sayılı kararı ile onanmasına karar verilmiş olup, davalılar ..., ... vekili tarafından süresi içinde kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK'nın geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK'un 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00 TL para cezasının davalılar ..., ...'dan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 113,30 TL kalan red harcının karar düzeltme isteyen davalılar ..., ...'dan alınmasına 17/12/2020 tarihinde oybirliğiyle karar verildi.
