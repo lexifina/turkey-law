@@ -1,0 +1,14 @@
+8. Ceza Dairesi 2019/15984 E. , 2020/19832 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Sanık müdafiinin hükmolunan cezanın süresi itibariyle kabulünde yasal olanak bulunmayan duruşma talebinin CMUK.nın 318. maddesi uyarınca reddiyle dosya üzerinden yapılan incelemede;
+TCK.nın 268. maddesindeki suçun oluşması için öncelikle, fail tarafından işlenen bir suçun bulunması gerekmektedir. Başka deyişle iftira suçunun aksine, bu madde bakımından gerçek bir suçun işlenmesi ve bu suçun faili ile 268. maddedeki eylemin failinin aynı kişi olması zorunludur.
+İşlenmiş olması gereken suçun kasıtla veya taksirli suç olması arasında bir fark bulunmamaktadır. Fakat, maddede yalnızca suçtan söz edilmekle, kabahatler veya disiplin eylemleri madde kapsamında değerlendirilmemektedir.
+Maddedeki ifade biçiminin hatalı olduğu söylenebilir ise de, mevcut düzenleme karşısında, failin gerçekte o suçu işlememiş bulunduğunun anlaşılması halinde, başkasının kimlik bilgilerini kullanma eyleminin 268. maddedeki suçu oluşturmadığını kabul etmek, kanunilik ilkesi bakımından zorunlu görülmektedir. Bu tür eylemlerde 206. maddenin uygulanması gereklidir.
+1) Bu açıklamalar ışığında; sanığın uyuşturucu veya uyarıcı madde imal ve ticareti suçundan hakkında başlatılan soruşturmada, mağdur ...'un kimlik bilgilerini emniyet görevlilerine beyan etmesi sonrasında, 12.12.2014 tarihinde polis merkezine giderek gerçek kimlik bilgilerini açıkladığı olayda; sanık hakkında UYAP sisteminden yapılan inceleme ve dosya kapsamından uyuşturucu veya uyarıcı madde imal ve ticareti suçundan yürütülen adli soruşturma veya kovuşturmanın akıbetine dair bilgi veya belge bulunmadığı, bu suça ilişkin soruşturma sonucunda kovuşturmaya yer
+olmadığına dair karar verilmesi veya kamu davası açılmışsa yargılama sonucunda beraat kararı verilmesi ve bu kararların kesinleşmesi halinde sanığın "işlediği bir suçtan" söz edilemeyeceği cihetle TCK.nın 268. maddesinde tanımlanan suçun unsurları oluşmayıp sanığın TCK.nın 206. maddesinde düzenlenen resmi belgenin düzenlenmesinde yalan beyan suçundan cezalandırılması gerektiğinin anlaşılması karşısında; soruşturma veya kovuşturmanın akıbeti araştırılıp tüm delillerin birlikte değerlendirilmesinden sonra sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik araştırmayla yazılı şekilde hüküm kurulması,
+2) Kabule göre de;
+Sanık hakkında hükmedilen hürriyeti bağlayıcı ceza adli para cezasına çevrildiği halde TCK.nın 58. maddesi uyarınca tekerrür hükümlerinin uygulanamayacağının gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nın 321. maddesi uyarınca BOZULMASINA, 17.12.2020 gününde oybirliğiyle karar verildi.
