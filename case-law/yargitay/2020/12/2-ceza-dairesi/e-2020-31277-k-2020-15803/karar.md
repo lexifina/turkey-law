@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2020/31277 E. , 2020/15803 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜM : İstinaf isteminin esastan reddi
+
+Dosya incelenerek gereği düşünüldü;
+1-Sanıklar hakkında her iki şikayetçiye karşı konut dokunulmazlığını bozma suçundan; katılan müşteki ...’a yönelik hırsızlık suçundan verilen temyiz isteminin esastan reddine dair karara yönelik sanıkların temyiz istemlerinin incelenmesinde;
+Hükmolunan cezaların miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanıkların temyiz istemlerinin 5271 sayılı CMK'nın 298. maddesi uyarınca istem gibi REDDİNE,
+2-Sanıklar hakkında katılan ...’e yönelik hırsızlık suçundan verilen temyiz isteminin esastan reddine dair karara yönelik sanıkların temyiz istemlerinin incelenmesinde;
+Yargıtay Ceza Genel Kurulu’nun 22.11.2016 gün ve 2016/950 Esas, 2016/436 Karar sayılı kararı ile 5237 sayılı TCK'nın 142. maddesinde 6545 sayılı Kanun'un 62. maddesi ile yapılan ve 28.06.2014 tarihinde yürürlüğe giren değişiklik uyarınca, TCK'nın 142/2-h, 143. maddeleri gereğince cezalandırılması istemiyle yargılanan sanıklara, 5271 sayılı CMK'nın 150/3. maddesi uyarınca zorunlu müdafii atanmasına gerek olmadığına karar verildiği de gözetilerek, tebliğnamede bu husustaki bozma düşüncesine iştirak edilmemiştir.
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanunun 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanık ...’ın temyiz isteminin dosya kapsamındaki deliller itibariyle suçun sübut bulmadığına; sanık ...’in temyiz isteminin kendisine haksız bir şekilde ceza verildiğine yönelik olduğu belirlenerek anılan sebeplerle sınırlı olarak yapılan incelemede;
+Sanıklar hakkında katılan ...’e yönelik hırsızlık suçundan kurulan hükümlerde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, istinaf isteminin esastan reddine dair karar hukuka uygun bulunduğundan, sanıkların yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan İstanbul Bölge Adliye Mahkemesi 9. Ceza Dairesi'nin kararına yönelik TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKÜMLERİN ONANMASINA, 17/12/2020 gününde oy birliğiyle karar verildi.
