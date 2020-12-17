@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2019/12002 E. , 2020/11476 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 6. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte ... 1. Asliye Hukuk Mahkemesinin 2018/503 Esas - 2019/524 Karar sayılı kararının Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+1-Dava konusu taşınmazın değerlendirme tarihi olan 25.04.2018 tarihi itibariyle imar planı içerisinde olup olmadığı, imar planı içerisinde ise tarihi, ölçeği ve türlü (1/1000, 1/5000, 1/25000, Uygulama, nazım...) araştırılarak 1/1000 ölçekli imar planı içerisinde olmadığının tespiti durumunda belediye veya mücavir alan sınırları dahilinde bulunup bulunmadığı, belediye hizmetlerinden yararlanıp yararlanmadığı ve etrafının meskun olup olmadığı diğer ölçekli plan dahilinde ise plandaki konumu, plan kapsamında alınma amacı, yerleşim yerine uzaklığı, şehrin gelişme istikametinde olup olmadığı hususları ilgili Belediye Başkanlığından sorulduktan,
+2) Dava konusu taşınmaz ile hükme esas alınan bilirkişi raporunda somut emsal kabul edilen ... Mahallesi ... ada ..., ... ada ... ve ... ada ... parsel sayılı taşınmazların bilirkişilerce değerlendirmeye esas alınan satış tarihi itibariyle fiili imar uygulaması sonucu oluşan imar parseli mi, yoksa imar planına dahil olmakla birlikte olduğu gibi bırakılan kadastro parseli mi olduğu ilgili Belediye İmar Müdürlüğü ile Tapu Müdürlüğünden ayrı ayrı araştırıldıktan,
+3)Dava tarihi itibariyle dava konusu taşınmaz ile emsal taşınmazların, Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından resen belirlenen emlak vergisine esas olan m2 değerleri, ilgili Belediye Başkanlığı Emlak Vergi Dairesinden getirtildikten,
+4)Bilirkişi kurulunca incelenen ve değer biçmeye esas alınan emsal taşınmazların, bilirkişi raporunda belirtilen tarihteki satışına ilişkin akit tablosunun, Tapu Müdürlüğünden istenildikten,
+5)Zilyet ...'un davacı ile arasında hukuki ilişkiyi sağlayacak veraset ilamının taraflardan temini ile dosya içine konulduktan,
+Sonra Alınacak cevaplarla birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 17/12/2020 gününde oybirliğiyle karar verildi.
