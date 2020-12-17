@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2020/7090 E. , 2020/19894 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Hükümlü hakkında Şebinkarahisar Sulh Ceza Mahkemesi'nin 2013/67 Esas, 2014/7 Karar sayılı dosyasında 6136 sayılı Yasa'nın 13/1 maddesine aykırılık suçundan verilen 5 ay hapis cezasının 5237 sayılı TCK'nın 50/1-f maddesi gereğince kamuya yararlı bir işte çalıştırma tedbirine çevrildiği, bu kararın 15.06.2015 tarihinde kesinleştiği, hükümlünün tedbirinin gereğinin yerine getirilmesi için yapılan tebliğe rağmen Trabzon Denetimli Serbestlik Müdürlüğü'ne başvuruda bulunmadığı ve seçenek yaptırımın gereğinin yerine getirilmemesi nedeniyle TCK'nın 50/6 maddesi gereğince hükmün aynen infazına karar verildiği anlaşılmakla; seçenek tedbirin gereğinin yerine getirilmemesi nedeniyle hükmün aynen infazına ilişkin verilen karar 5275 sayılı Yasanın 98, 101. maddeleri uyarınca itiraza tabi olup temyiz olanağı bulunmadığından, hükümlünün temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nın 317. maddesi uyarınca REDDİNE, CMK.nın 264. maddesine göre kanun yolunun belirlenmesinde yanılma, başvuranın hakkını ortadan kaldırmayacağından gereğinin mahallinde takdir ve ifasına,17.12.2020 gününde oybirliğiyle karar verildi.
