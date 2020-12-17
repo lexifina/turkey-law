@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2020/3395 E. , 2020/6091 K.
+
+"İçtihat Metni"MAHKEMESİ : ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın bozulmasına ilişkin yukarıda belirtilen ilamın karar düzeltme yolu ile incelenmesi ... mirasçıları ... ve diğerleri tarafından süresinde istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+
+Çekişmeli taşınmazın bulunduğu ... İlçesi ...Köyü'nde, Dairemizin temyiz incelemesinden geçen bir kısım dosyalar nedeniyle 3402 sayılı Kadastro Kanunun geçici 8. maddesine dayalı olarak kadastro çalışmasının yapıldığı anlaşılmakla;
+Hükme esas alınan fen bilirkişi raporunun bir örneği eklenmek suretiyle, tescil istemine konu taşınmaz hakkında kadastro tespit tutanağının düzenlenip düzenlenmediğinin Kadastro Müdürlüğünden sorularak, düzenlenmiş ise tespit tutanağının bir örneği ile taşınmazı çevresindeki taşınmazlarla birlikte gösterir şekilde geniş haritasının ve komşu taşınmazların tespit tutanaklarının birer örneği ile kadastro sonucu oluşmuş tapu kayıtlarının ve varsa tespitlerine esas alınan tapu kayıtlarının dosya arasına getirtilmesi, çekişmeli taşınmaz hakkında Kadastro Mahkemesinde açılan dava bulunduğunun anlaşılması halinde ilgili dava dosyası aslının (suretinin değil) mahkemesinden getirtilerek dosya arasına konulması, yeniden geri çevirmeye sebebiyet verilmemesi için gelen yazı cevaplarının mahkeme hakimi tarafından kontrol edilmesi suretiyle geri çevirme kararının gereklerinin eksiksiz olarak yerine getirilmesi ve bu işlemler tamamlandıktan sonra karar düzeltme incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 17.12.2020 gününde oybirliğiyle karar verildi.
