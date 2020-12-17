@@ -1,0 +1,16 @@
+11. Ceza Dairesi 2017/1769 E. , 2020/7451 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme, defter ve belgeleri gizleme
+HÜKÜM : Mahkumiyet
+
+1) Sanıklar hakkında “2008 ve 2009 takvim yıllarında sahte fatura düzenleme” suçlarından açılan kamu davasında; sanıkların savunmaları da dikkate alınarak, maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından;
+a) Suçlara konu faturaların asıllarının, faturaları kullanan mükelleflerden veya bu mükelleflerin ve ... İnşaat Harfiyat ... Ltd. Şti.'nin bağlı bulunduğu vergi dairesinden sorulmak suretiyle getirtilip sanıklara gösterilerek yazı ve imzaların kendilerine ait olup olmadığının sorulması, faturalardaki yazı ve imzaların kendilerine ait olmadığını söylemeleri halinde; yazı ve imza örnekleri temin edilerek, faturalardaki yazı ve imzaların sanıklara ait olup olmadığı konusunda uzman bir kurum veya kuruluştan rapor alınması,
+b) Faturaları kullandığı belirlenen mükellefler hakkında dava açılıp açılmadığının araştırılması; dava açılmış ise, dosyalarının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin çıkartılarak dosya içine konulması,
+c) Faturaları kullanan şirket yetkilileri veya kişilerin CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının, sanıkları tanıyıp tanımadıklarının ve faturaların alınması konusunda sanıkların bir iştirakinin bulunup bulunmadığının sorulması,
+d) ... İnşaat Harfiyat ... Ltd. Şti. adına düzenlenen ilgili dönem beyannameleri ile Bs-Ba bildirim formlarının kim tarafından verildiğinin araştırılması, bu kişinin muhasebeci veya mali müşavir olduğunun anlaşılması hâlinde açık kimlik ve adres bilgilerinin tespiti ile, CMK’nin 46. maddesi uyarınca çekinme hakkı hatırlatılarak tanık sıfatıyla dinlenmesi, kendisine, sanıkları tanıyıp tanımadığı, şirketin faaliyeti ile kimin ilgilendiği, beyannameleri ve formları kimin talimatı ile düzenlediğinin sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanıkların hukuki durumlarının belirlenmesi gerekirken, eksik araştırma ve inceleme ile mahkumiyet hükümleri kurulması,
+2) Sanık ... hakkında “defter ve belgeleri gizleme” suçundan açılan kamu davasında; defter ve belgeleri gizleme suçunun oluşabilmesi için, bunların vergi incelemesi amacıyla ibrazının istenmesi gerektiğinden, varlığı anlaşılan ve bizzat sanığa tebliğ edildiği belirtilen 28.05.2012 tarihli ve AGB-A-2795/29-25 sayılı, 17.09.2012 tarihli ve AGB-A-2795/89-57 sayılı istem yazılarının asılları veya onaylı örneklerinin temin edilip defter ve belgelerin hangi amaçla istendiğinin tespit edilmesi, sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile mahkumiyet hükmü kurulması,
+Yasaya aykırı,
+3- Kabule göre; TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08/10/2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar müdafilerinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, 17.12.2020 tarihinde oy birliği ile karar verildi.
