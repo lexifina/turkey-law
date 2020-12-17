@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "esas_no": "2018/2407",
+  "karar_no": "2020/1360",
+  "decision_date": "2020-12-17",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=617462100",
+  "source_id": "617462100",
+  "source_sha256": "37e6467deeef3f7f02d38a5ce9978f5ea056ffcac89fc0d2bebb616f025f575a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:617462100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
