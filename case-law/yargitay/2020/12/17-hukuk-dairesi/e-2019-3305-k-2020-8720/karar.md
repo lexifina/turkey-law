@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2019/3305 E. , 2020/8720 K.
+
+"İçtihat Metni"Asıl ve birleşen davada davacı ...Ş. ile asıl ve birleşen davada davalılar ... Metal İnş. Tur. San. Tic. A.Ş., ... Petrol Ofisi A.Ş arasındaki dava hakkında ... 3. Asliye Hukuk Mahkemesinden verilen 11/05/2016 gün ve 2015/491-2016/506 sayılı hükmün Dairenin 04/12/2018 gün ve 2016/15201-2018/11729 sayılı kararı ile onanmasına karar verilmiş olup, davalı ... Petrol Ofisi A.Ş vekili tarafından süresi içinde kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK'nın geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK'un 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00 TL para cezasının davalı ... Petrol Ofisi A.Ş.'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 20,80 TL kalan red harcının karar düzeltme isteyen davalı ... Petrol Ofisi A.Ş'den alınmasına 17/12/2020 tarihinde oybirliğiyle karar verildi.
