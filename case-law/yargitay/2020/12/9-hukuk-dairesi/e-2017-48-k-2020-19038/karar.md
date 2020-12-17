@@ -1,0 +1,38 @@
+9. Hukuk Dairesi 2017/48 E. , 2020/19038 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : İstanbul 28. Hukuk Dairesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili, davacının yangın işçisi olarak yangın sezonunda her hafta 5,5 gün boyunca ve 24 saat esasına dayalı olarak çalışmasına karşın alacaklarının tam olarak ödenmediğini ileri sürerek fazla çalışma, hafta tatili ve ulusal bayram ve genel tatil ücreti alacağının davalıdan tahsilini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı vekili, yangın söndürme işinde işin niteliği gereği günlük mesaiye tabi olmadan çalışıldığını ve bu çalışma karşılığı kanuna ve toplu iş sözleşmelerine uygun olarak davacının yasal haklarının ödendiğini savunarak davanın reddine karar verilmesini istemiştir.
+İlk Derece Mahkemesi Kararının Özeti:
+İlk Derece Mahkemesince, dosyaya sunulan puantaj kayıtları ve ücret bordrolarına göre, davacıya 24 saatlik çalışması için günlük 3 saat fazla çalışma ücretinin ödendiği, ancak davacının 5,5 gün çalıştığı haftalar 29,5 saat; 6 gün çalıştığı haftalar 38 saat, 4 gün çalıştığı haftalar ise 20 saat fazla çalışma yaptığı buna göre eksik ödenen miktarın hüküm altına alınması gerektiği, hafta tatili ve ulusal bayram ve genel tatil ücreti alacağının ise bulunmadığı gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+İstinaf Başvurusu:
+İlk Derece Mahkemesinin kararına karşı, davalı vekili istinaf başvurusunda bulunmuştur.
+Bölge Adliye Mahkemesi Kararının Özeti:
+Bölge Adliye Mahkemesince, İlk Derece Mahkemesi kararının usul ve esas yönünden hukuka uygun olduğu gerekçesiyle, istinaf başvurusunun esastan reddine karar verilmiştir.
+Temyiz:
+Kararı, davalı vekili temyiz etmiştir.
+Gerekçe:
+1-Dosya kapsamının birlikte değerlendirilmesiyle yapılan inceleme sonucunda, uyuşmazlığa uygulanması gereken hukuk kurallarına göre, bölge adliye mahkemesi kararının aşağıdaki bendin kapsamı dışında kalan yönleri usul ve kanuna uygun görülmüştür.
+2-Davacı işçinin fazla çalışma yapıp yapmadığı hususu taraflar arasında uyuşmazlık konusudur.
+Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. Ücret bordrolarına ilişkin kurallar burada da geçerlidir. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp kanıtlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.
+Fazla çalışmanın ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları delil niteliğindedir. Ancak, fazla çalışmanın yazılı belgelerle kanıtlanamaması durumunda tarafların, tanık beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada göz önüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
+İmzalı ücret bordrolarında fazla çalışma ücreti ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha fazla çalışma yaptığının ileri sürülmesi mümkün değildir. Ancak, işçinin fazla çalışma alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille yapılabilir. Bordroların imzalı ve ihtirazi kayıtsız olması durumunda, işçinin bordroda belirtilenden daha fazla çalışmayı yazılı belge ile kanıtlaması gerekir.
+İşçiye bordro imzalatılmadığı halde, fazla çalışma ücreti tahakkuklarını da içeren her ay değişik miktarlarda ücret ödemelerinin banka kanalıyla yapılması durumunda ise işçinin ihtirazi kayıt ileri sürmesi beklenemeyeceğinden, ödenenin üzerinde fazla çalışma yapıldığının her türlü delil ile ispatı mümkündür.
+Dairemizin görüşüne göre; orman yangın işçileri ile gözetleme kulelerinde görev yapan işçilerin görevleri itibariyle yangın döneminde bütün günü mesaiye hasretmesi mümkün olmayıp yapılan işin niteliği gereği ara dinlenmeleri normal mesai sistemine göre daha fazladır. Nitekim, orman yangın işçileri ile gözetleme kulelerinde görev yapan işçilere toplu iş sözleşmesi gereği fazla çalışma yapılsın veya yapılmasın günde üç saatlik fazla çalışma ücreti ödenmektedir. İşçinin günde üç saatten daha fazla çalıştığının yazılı delille (görev emirleri, çizelgeler, puantaj kaydı vs) ispatı halinde fazlasının ödenmesi gerekir. Aksi halde salt tanık beyanlarına göre fazla çalışma yapıldığının ispatı kabul edilemez.
+Nitekim, 6831 sayılı Orman Kanunu’nun, 19.04.2018 tarih ve 7139 sayılı Kanun’un 15. maddesi ile değişik, 72. maddesi ile de; orman yangınlarını önleme ve söndürme işlerinde görevlendirilen işçilerin, orman yangın ekip bina ve yangın gözetleme kulelerinde bulunan sosyal tesisler ve lojmanlarda çalışma saatleri dışında geçirdiği sürelerin, 22.05.2003 tarih ve 4857 sayılı İş Kanununun 63. maddesinde düzenlenen çalışma süresinden sayılmayacağı açıkça düzenlenmiştir.
+Dosya içeriğine göre davacı; yangın sezonunda orman yangın işçisi olarak çalışmıştır. Davacının üyesi olduğu sendika ile davalı arasında imzalan Toplu İş Sözleşmesinin 22/a maddesinde; haftada 45 saatten fazla yapılan her türlü çalışmaların fazla çalışma sayılacağı, fazla çalışma ücretlerinin saat ücretlerinin %75 fazlası üzerinden ödeneceği, fazla çalışmanın hesabında yarım saatten az sürelerin yarım saat, yarım saati aşan sürelerin bir saat olarak değerlendirileceği” kabul edildikten başka (f) fıkrasında aynen "1 Haziran-31 Ekim tarihleri arasında günlük mesaiye tabi olmadan yangın gözetleme kulelerinde ve ilk müdahale ekiplerinde çalışan işçilerden idareye ait veya kiralık binalarda hizmete hazır halde bekletilenlere bu şekilde bekletilen her gün için günde üç saat fazla mesai ödeneceği, bunun dışındaki uygulanacak fazla çalışmalarda işverenin gerekli tedbirleri alacağı” kuralına yer verilmiştir.
+Dosya kapsamı, davacı asilin celsedeki beyanı ve Mahkemece hükme esas alınan bilirkişi raporuna göre, davacıya 1 Haziran-31 Ekim tarihleri arasında puantaj kayıtlarına göre günlük mesaiye tabi olmadan çalıştığı dönem için TİS’lerde kararlaştırılan fazla çalışma ödemesi yapılmıştır.
+Dosyada davalı tarafından ödenen günde 3 saatten fazla çalışmayı ispata yarar mahiyette bir kayıt da bulunmamaktadır.
+Dolayısıyla eldeki dava dosyası bakımından; görevi itibariyle davacının yangın döneminde bütün gününü mesaiye hasretmesi mümkün olmayıp yapılan işin niteliği gereği ara dinlenmelerin normal mesai sistemine göre daha fazla olduğu, davacıya puantaj kayıtlarına göre günlük mesaiye tabi olmadan çalıştığı dönem için TİS’lerde belirlenen fazla çalışma ödemesinin yapıldığı, davacının ödemesi yapılan süreden daha fazla çalıştığını yazılı bir delil ile ispatlayamadığı, daha fazla çalışmanın salt tanık beyanlarına göre de ispatının mümkün olmadığı anlaşıldığından davacının fazla çalışma talebinin reddine karar verilmesi gerekirken yanılgılı değerlendirme ile kabul edilmesi hatalı olup bozmayı gerektirmiştir.
+SONUÇ:
+Temyiz olunan İlk Derece Mahkemesi kararının ve bu karara karşı istinaf başvurusunu esastan reddeden Bölge Adliye Mahkemesi kararının, yukarıda yazılı sebepten dolayı BOZULARAK ORTADAN KALDIRILMASINA, dosyanın kararı veren İlk Derece Mahkemesine gönderilmesine, bozma kararının bir örneğinin kararı veren Bölge Adliye Mahkemesine gönderilmesine, peşin alınan temyiz karar harcının istek halinde ilgiliye iadesine, 17.12.2020 tarihinde oybirliğiyle karar verildi.
