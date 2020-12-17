@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2020/3469 E. , 2020/19039 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın ortağı ve müdürü olduğu Tarık Gıda Pazarlama Sanayi ve Ticaret Limited Şirketi tarafından Ukrayna'dan ceviz ithali gerçekleştirildiği, bu ithalata ilişkin 21/05/2009 günlü gümrük beyannamesi ekinde yer alan iki adet faturada 40.000 kg cevizin 40.000 dolar karşılığında ithal edildiğinin anlaşılmasına karşın, tır karnesi ekinde yer alan 2 faturada 40.000 kg cevizin 109.960 dolar bedele tekabül ettiğinin görüldüğü, dosya arasına alınan emsal beyannamelerin menşei ülkelerinin ithalatın gerçekleştirildiği Ukrayna'dan farklı olduğu ve hükme esas alınan bilirkişi raporunun da bu beyannameler de değerlendirilmek suretiyle düzenlendiğinden cihetle;
+Suça konu ithalata benzer ithalatların yapıldığı ve menşei ülkeleri Ukrayna olan emsal beyannamelerin Gümrük İdarelerinden sorulmak suretiyle suç tarihi itibarıyla yeterli derecede ve konuya ışık tutacak nitelikte fiyat listeleri ve bu konuda yapılan ithallerle ilgili orjinal fatura örnekleri ve sair ithal belgelerine ait örnekler istenilerek gerektiğinde uzman bilirkişilere yeniden inceleme yaptırılmak suretiyle suç konusu eşyanın emsal ithalatlara kıyasla gerçek değerinin tespit ettirilmesi ve sonucuna göre delillerin takdiri ile ortaya konulmasının ardından sanığın hukuki durumunun tayini gerekirken, yetersiz bilirkişi raporuna dayalı olarak yazılı şekilde hüküm tesisi,
+Kabule göre de;
+Beraat eden ve kendisini vekille temsil ettiren sanık lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca maktu vekalet ücreti tayin edilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin ve katılan Gümrük İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 17.12.2020 tarihinde oy birliğiyle karar verildi.
