@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2020/270 E. , 2020/7209 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dairemizin 06/04/2017 tarih ve 2015/11888 Esas, 2017/2848 Karar sayılı ilamı ile, Trabzon Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulunun 04/12/1998 tarih ve 3332 sayılı kararı ile tescilli 3. derece doğal sit alanında kalan taşınmazın 01/01/2013 tarihinden başlamak üzere 5 yıllığına sanık ... tarafından ...'a kiraya verildiğinin, sanığın savunmasında davaya konu taşınmazı eniştesi olan ...'a kiraya verdiğinin, tadilatların onun tarafından yapıldığını beyan ettiğinin, tanık olarak dinlenen ...'ın da aynı mahiyette beyanda bulunduğunun ve hükmün üçüncü paragrafında ... hakkında kamu davası açıldığından hakkında tekrar suç duyurusunda bulunulmasına yer olmadığına dair karar verildiği anlaşıldığından, tanık Mehmet hakkındaki dava dosyası karara bağlanmamış ise her iki dosyanın birleştirilerek delillerin birlikte değerlendirilmesinin, dava sonuçlanmış ise dosyanın onaylı bir örneğinin incelemeye esas dosya arasına alınarak, sanık ...'ın hukuki durumunun buna göre takdir ve tayin edilmesi gerektiğinin gözetilmediği belirtilerek hükmün bozulduğu, mahkemece, bozma ilamına uyularak ... hakkındaki dava dosyasının incelemeye esas dosya arasına alındığı ve anılan dosyada ...’ın mahkumiyetine dair hüküm tesis edildiği anlaşılmakla,
+Bozma ilamına uyularak yapılan yargılama sonunda, atılı suçun sanık tarafından işlendiğinin sabit olmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, eksik araştırma ile beraat kararı verildiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA; 17/12/2020 tarihinde oybirliğiyle karar verildi.
