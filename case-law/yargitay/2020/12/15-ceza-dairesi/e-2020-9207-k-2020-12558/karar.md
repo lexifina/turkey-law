@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2020/9207 E. , 2020/12558 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Dolandırıcılık ve özel belgede sahtecilik suçlarından sanığın beraatine ilişkin hükümler, O yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılanın, bilgisi ve rızası dışında kimlik bilgileri kullanılmak suretiyle 0543.... nolu telefon hattının kendisi adına alınıp borç yapıldığından bahisle şikayetçi olduğu, söz konusu numaranın 0543 .....numaralı telefondan bu numaraya taşıma yapıldığı ve ilk hattında rızası dışında açıldığı, söz konusu hattın Sarıkamış ilçesinde faaliyet gösteren ... Express İletişim isimli satış noktasından VP70279 kodunu kullanan sanık tarafından düzenlenmiş olduğu, bu suretle sanığın dolandırıcılık ve özel belgede sahtecilik suçlarını işlediğinin iddia edildiği olayda; telefon abonelik sözleşmesinin tanzimi sırasında, kamu kurumu niteliğindeki Nüfus Müdürlüğü’nün maddi varlıklarından olan katılanın bilgilerini içerir nüfus cüzdanı fotokopisinin kullanıldığının ilgili sözleşmeden anlaşılması karşısında, eylemin 5237 sayılı TCK'nın 158/1-d maddesinde düzenlenen nitelikli dolandırıcılık ve 5809 sayılı Elektronik Haberleşme ve Kanunu'nun 56/2. delaletiyle 63/10. madde 2. cümleye muhalefet suçlarını oluşturup oluşturmayacağına ilişkin delilleri takdir ve değerlendirme yetki ve görevinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik karar verilmesi gerekirken yargılamaya devamla yazılı şekilde hükümler kurulması,
+Bozmayı gerektirmiş olup, O yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 17/12/2020 tarihinde oybirliğiyle karar verildi.
