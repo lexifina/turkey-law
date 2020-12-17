@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2020/3227 E. , 2020/7238 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : CMK’nın 223/2-c maddesi gereğince beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Mahkemenin 22/09/2014 tarih, 2012/739 Esas, 2014/532 Karar sayılı kararında, sanık hakkında imar kirliliğine neden olma suçundan açılan kamu davasının düşürülmesine, 2863 sayılı Kanuna aykırılık suçu yönünden sanığın beraatine karar verildiği, Dairemizce hükmün 2863 sayılı Kanuna aykırılık suçu yönünden incelenerek bozulmasına karar verildiği, her ne kadar mahkemece temyize konu kararda, sanık hakkında imar kirliliğine neden olma suçu açısından açılan kamu davasının düşürülmesine ilişkin yeniden kısa karar tesis edilmiş ise de; gerekçeli kararda bu suç açısından verilen hükmün kesinleştiği ve sehven yeniden hüküm kurulduğunun belirtildiği anlaşılmakla; imar kirliliğine neden olma suçundan kurulan hüküm temyiz incelemesi dışında bırakılarak yapılan incelemede;
+Mahkemece bozma ilamına uyularak devam edilen yargılamada, Menteşe Belediye Başkanlığının 25.06.2019 tarihli yazısı ile; 25/06/2019 tarihinde yerinde ve dosyası üzerinde yapılan incelemede; 30/10/2012 tarihinde yapı tatil zaptı düzenlenerek mühürlenen dava konusu yapı için, yapı ruhsatı ve yapı kullanma izin belgesi düzenlendiği, yapının 01/04/2014 tarihli mimari projesine uygun olarak yapıldığı ve söz konusu imara aykırılıkların giderildiği hususlarının bildirildiği anlaşılan dosya kapsamında;
+Bozma ilamına uyularak yapılan yargılama sonunda, yüklenen suç açısından failin kastının bulunmadığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, kararın usul ve yasaya aykırı olduğuna, suçun unsurlarının oluştuğuna ilişkin temyiz itirazlarının reddiyle, sanığın beraatine ilişkin hükmün isteme aykırı olarak ONANMASINA, 17/12/2020 tarihinde oybirliğiyle karar verildi.
