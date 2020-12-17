@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2020/3600 E. , 2020/15804 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, iftira
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın 06/11/2015 tarihli dilekçesindeki anlatımından temyiz başvurusu ile birlikte eski hale getirme isteminde de bulunduğunun anlaşılmasına, eski hale getirme isteği hakkındaki karar verme yetkisinin, 5271 sayılı CMK'nın 42/1. maddesi uyarınca Yargıtay'ın ilgili dairesine ait olmasına göre, mahkemenin 10/11/2015 tarihli, 2014/88 Esas, 2014/210 Karar sayılı ek kararının yok hükmünde olduğu ve yokluğunda verilen hükmün, sanığın kovuşturma aşamasında alınan ifadesinde bildirdiği son bilinen adresine 7201 sayılı Tebligat Kanunu'nun bilinen adreste tebligatı düzenleyen 10/1. maddesi ve aynı Kanun’un 21/1. maddesine göre tebliği yerine, başka bir adrese 27/11/2014 tarihinde yapılan tebliğ işlemi geçersiz olduğundan, sanığın öğrenme üzerine sunduğu 06/11/2015 tarihli temyiz isteminin süresinde olduğu belirlenerek yapılan incelemede;
+I) Sanık hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA,
+II) Sanık hakkında iftira suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir.Ancak;
+İftira suçunun oluşabilmesi için; yetkili makamlara ihbar veya şikayette bulunarak işlemediğini bildiği halde, hakkında soruşturma ve kovuşturma başlatılmasını ya da idari bir yaptırım uygulanmasını sağlamak için bir kimseye hukuka aykırı bir fiil isnat edilmesinin gerektiği; somut olayda hırsızlık suçundan yapılan soruşturma sırasında şüpheli sıfatı ile verdiği ifadede; katılan ...’ye ait olup çalınan suça konu telefonu hakkında ek kovuşturmaya yer olmadığına dair karar verilen ...’den satın aldığını savunan sanığın bu beyanının, ... hakkında soruşturma yapılmasını sağlamaya yönelik olmayıp, kendisini suçtan kurtarmaya matuf olması nedeniyle savunma hakkı kapsamında değerlendirilmesi gerektiği ve bu nedenle iftira suçunun unsurları itibariyle oluşmadığı gözetilmeden sanığın yüklenen suçtan beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı isteme aykırı olarak BOZULMASINA, 17/12/2020 tarihinde oybirliğiyle karar verildi.
