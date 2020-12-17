@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2020/2969 E. , 2020/14231 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zincirleme ihmali davranışla görevi kötüye kullanma, zimmet
+HÜKÜM :Tüm sanıklar hakkında zimmet suçundan beraat,
+zincirleme ihmali davranışla görevi kötüye kullanma suçundan mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Zimmet suçundan katılan sıfatını alabilecek surette zarar görmüş olan Hazinenin kanun yoluna başvurma hakkının bulunması ve hükümlerin vekili tarafından temyiz edilmesi karşısında, CMK'nın 260/1 ve 3628 sayılı Yasanın 18. maddelerinin verdiği yetkiye dayanılarak sanıklar hakkında zimmet suçundan açılan kamu davasına CMK'nın 237/2. maddesi hükmü uyarınca katılmasına, Hazinenin sanıklara isnat edilen ihmali davranışla görevi kötüye kullanma suçundan doğrudan zarar görmediği, bu itibarla bahse konu suçtan verilen mahkumiyet hükümlerini temyiz hakkının bulunmadığı gözetilerek, vekilinin bu suça ilişkin katılma ve temyiz isteminin CMUK'nın 317. maddesi gereğince REDDİNE, incelemenin katılan Hazine vekilinin zimmet suçundan kurulan beraat, sanıklar müdafin ise sanıklar hakkında zincirleme ihmali davranışla görevi kötüye kullanma suçundan kurulan mahkumiyet hükümlerine yönelik temyiz itirazları ile sınırlı yapılmasına karar verildikten sonra gereği düşünüldü:
+Yüklenen ihmali davranışla görevi kötüye kullanma suçunu TCK'nın 53/1-d maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği kabul edilen ve adli para cezası ile cezalandırılmasına karar verilen sanıklar hakkında, 53/5. maddesi gereğince, ayrıca, hükümde belirtilen gün sayısının yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, yapılan yargılama göz önünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan kurulan mahkumiyet hükümleri ile delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükümleri eleştirilen husus dışında usul ve kanuna uygun olduğundan yerinde görülmeyen sanıklar müdafin ve katılan Hazine vekilinin temyiz itirazlarının reddiyle hükümlerin ONANMASINA 17/12/2020 tarihinde oy birliğiyle karar verildi.
