@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2019/2362 E. , 2020/8642 K.
+
+"İçtihat Metni"Asıl ve birleşen davada davacılar ..., ..., ..., ..., ..., ..., ... ile asıl ve birleşen davada davalılar ...Türk Sigorta A.Ş, ... Turizm Taşıma Seyahat Ltd. Şti., ... arasındaki dava hakkında ... 6. Asliye Hukuk Mahkemesince verilen 14/05/2015 gün ve 2015/78-2015/211 sayılı hükmün, Dairemizin 27/09/2018 gün ve 2015/15396-2018/8325 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davalı ... Turizm Taşıma Seyahat Ltd. Şti. vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+6100 sayılı HMK'nın geçici 3/2. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 440/III-1 maddesinde öngörülen karar düzeltme parasal sınırı 2018 yılı için 15.910,00 TL'dir.
+Mahkemece davalı ... Turizm Taşıma Seyahat Ltd. Şti., aleyhine asıl davada davacılar lehine 5.000,00’er TL manevi tazminata, birleşen davada davacılar lehine 3.000,00’er TL manevi tazminata hükmedilmiştir. Dairemizin bozma ilam tarihi dikkate alındığında, davalı ... Turizm Taşıma Seyahat Ltd. Şti. vekilinin manevi tazminat yönünden karar düzeltme dilekçesinin miktar itibariyle REDDİNE, tashihi karar peşin harcının karar düzeltme isteyen davalı ... Turizm Taşıma Seyahat Ltd. Şti.'ye geri verilmesine 17/12/2020 tarihinde oybirliğiyle karar verildi.
