@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2020/6822 E. , 2020/6135 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Davacı, 6831 sayılı Kanun'un 2/B maddesi gereğince Hazine adına orman sınırları dışına çıkartılan taşınmazda yapılan kullanım kadastrosu ile oluşan tapu kaydında davalılar lehine konulan kullanım şerhinin iptali, taşınmaz davalılar adına tapuya tescil edilmişse davacıların hissesi oranında tapusunun iptali, taşınmaz davalılar adına tapuya tescil edilmişse davacıların hissesi oranında tapusunun iptalini, 3. kişilere devredilmiş olması halinde ise, davacıların hissesine karşılık gelen tazminatın kendilerine ödenmesine karar verilmesini istemiştir. Temyiz inceleme görevinin Yargıtay Birinci Başkanlık Kurulu'nun 23.01.2020 tarih ve 1 sayılı kararı ve 07.07.2020 tarih ve 2020/173 sayılı Yargıtay Başkanlar Kurulunun 3. maddesinin B/ğ bendi uyarınca temyiz inceleme görevi Yargıtay 5. Hukuk Dairesi Başkanlığına gönderilmek üzere Yargıtay Hukuk İş Bölümü İnceleme kuruluna GÖNDERİLMESİNE, 18.12.2020 gününde oybirliğiyle karar verildi.
