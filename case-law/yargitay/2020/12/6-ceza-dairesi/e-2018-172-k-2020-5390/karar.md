@@ -1,0 +1,15 @@
+6. Ceza Dairesi 2018/172 E. , 2020/5390 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I- Katılan ...'a yönelik sanık ... hakkında yağmaya teşebbüs ve kişiyi hürriyetinden yoksun bırakma; sanık ... hakkında yağmaya teşebbüs; sanık ... hakkında kişiyi hürriyetinden yoksun bırakma suçlarından kurulan mahkumiyet hükümlerinin incelenmesinde;
+Sanık ...'nın tekerrüre esas sabıka kaydının bulunduğunun anlaşılması karşısında, 5237 sayılı TCK'nin 58/6-7. maddesi uyarınca mükerrirlere özgü infaz sisteminin ve denetimli serbestlik tedbirinin uygulanmaması, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+15.04.2020 gün ve 13100 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanun’un 10. maddesi ile 5237 sayılı TCK'nin 53. maddesinde yapılan değişikliğin, infaz aşamasında gözetilmesi olanaklı görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre, sanık ... ve müdafii ile sanıklar ..., ... müdafiilerinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle, eleştiri dışında, usul ve yasaya uygun bulunan hükümlerin isteme uygun olarak ONANMASINA,
+II- Katılan ...'a yönelik sanık ... hakkında yağmaya teşebbüs ve kişiyi hürriyetinden yoksun bırakma suçlarından kurulan mahkumiyet hükümlerinin incelenmesinde;
+15.04.2020 gün ve 13100 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanunun 10. maddesi ile 5237 sayılı TCK'nin 53. maddesinde yapılan değişikliğin, infaz aşamasında gözetilmesi olanaklı görülmüştür.
+Dosya içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hâkimler Kurulunun takdirine göre, suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+Sanık hakkında tekerrüre esas alınan Konya 7. Sulh Ceza Mahkemesi'nin 2014/254 Esas, 2014/666 Karar sayılı hükmünün, kasten yaralama suçundan hükmedilen doğrudan 3.000,00 TL adli para cezasına ilişkin ve kesin nitelikte olması nedeniyle tekerrüre esas alınamayacağı, sanığın adli sicil kaydında tekerrüre esas alınabilecek başkaca ilamın da bulunmadığı gözetilmeden, sanık hakkında koşulları bulunmadığı halde tekerrür hükümlerinin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılamaya yapılmasını gerektirmediğinden 5320 sayılı yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkrasından sanık ... hakkında TCK'nin 58. maddenin uygulanmasına ilişkin bölümün çıkartılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 21/12/2020 tarihinde oy birliğiyle karar verildi.
