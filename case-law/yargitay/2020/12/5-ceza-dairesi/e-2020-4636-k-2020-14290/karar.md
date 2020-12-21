@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/4636 E. , 2020/14290 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde kullanılmasını özendirme suçundan sanık ... hakkında yapılan yargılama sırasında; ... 4. Asliye Ceza Mahkemesiyle...2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 4. Asliye Ceza Mahkemesinin 16/01/2020 gün ve 2020/46 E. 2020/46 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 21/12/2020 tarihinde oy birliğiyle karar verildi.
