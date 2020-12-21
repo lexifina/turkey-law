@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2020/3871 E. , 2020/7254 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabulü ile 85.117,04 TL maddi, 20.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+Temyiz Edenler: Davacı vekili ve Davalı vekili
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan .... Ağır Ceza Mahkemesinin 2012/2 Esas – 2012/143 Karar sayılı ceza dosyası kapsamında, davacının kasten öldürme suçundan 31.12.2005 – 29.03.2010 tarihleri arasında 4 yıl 2 ay 29 gün tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 19.06.2013 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142/2. maddesinde belirlenen yetkili ve görevli mahkemeye davanın açıldığı;
+Davacının 133.387,04 TL maddi, 266.612,05 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 85.117,04 TL maddi, 20.000 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedildiği anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, davacı vekilinin hükmedilen tazminat miktarının az olduğuna ilişkin tüm, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+5271 sayılı Ceza Muhakemesi Kanununun 142/1. maddesine göre, koruma tedbirleri nedeniyle tazminat taleplerinin kararın kesinleştiğinin ilgilisine tebliğinden itibaren üç ay ve her halde karar veya hükümlerin kesinleşme tarihini izleyen bir yıl içinde dava konusu edilebileceği, bu kapsamda dava dosyası incelendiğinde, tazminat talebinin dayanağı olan 5. Ağır Ceza Mahkemesinin 16.05.2012 tarih, 2012/2 Esas – 2012/143 Karar sayılı ceza dava dosyasında davacının (sanık) yokluğunda verilen beraat hükmünün temyizde 19.06.2013 tarihinde kesinleştiği, buna karşın tazminat davasının bir yıllık hak düşürücü süreden sonra 22.01.2015 tarihinde açılmış olduğunun anlaşılması karşısında, süresinde açılmayan davanın reddi yerine, yargılamaya devamla davacı lehine tazminata hükmedilmesi,
+Kanuna aykırı olup, davalı vekilinin ve davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 21.12.2020 tarihinde oybirliğiyle karar verildi.
