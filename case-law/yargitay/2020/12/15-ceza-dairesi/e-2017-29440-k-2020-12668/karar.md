@@ -1,0 +1,15 @@
+15. Ceza Dairesi 2017/29440 E. , 2020/12668 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik, hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : 1- Hizmet nedeniyle güveni kötüye kullanma suçu yönünden; TCK’nın 155/2, 43, 62, 52 maddeleri gereğince mahkumiyet
+2- Özel belgede sahtecilik suçu yönünden; TCK’nın 207/1, 43, 62 maddeleri gereğince mahkumiyet
+
+Özel belgede sahtecilik ve hizmet nedeniyle güveni kötüye kullanma suçlarından sanığın mahkumiyetine ilişkin hükümler katılan vekili ve sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık ...'nun Gebze Elektrik Mühendisleri Odası'nda elektrik mühendisi olarak kadrolu çalıştığı, oda üyesi olan mühendislerin özel kurumlar, bina ya da fabrikadaki elektriklerin topraklama ölçümlerinin yapılması için müracaatı halinde, oda tarafından görevlendirildikleri, iş bitiminden sonra işverenin yatırdığı ücret karşılığında, gider makbuzu tanzim edildiği, sanığın odanın üyesi olan mühendisler adına gider makbuzlarına imza atarak makbuz ücretlerini uhdesine geçirdiğinin iddia ediliği olayda;
+1- Özel belgede sahtecilik suçundan sanığın mahkumiyetine ilişkin hükmün temyiz incelenmesinde;
+Suça konu makbuzlarda yapılan sahteciliğin iğfal kabiliyetini haiz olup olmadığının tespit edilmemiş olması ve sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdir ve tayininin hakime ait olduğu da dikkate alınarak, suçun unsurlarının oluşup oluşmadığının tespiti amacıyla, suça konu makbuz ve fotokopili suret asıllarının duruşmaya getirtilerek mahkeme heyeti tarafından incelenip, özellikleri zapta geçirilerek, iğfal kabiliyeti bulunup bulunmadığının tespit edilmesi, gerekirse bu hususta bilirkişi incelemesi yaptırılması ve toplanan tüm deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken yazılı şekilde eksik araştırma ve inceleme sonucu sanığın mahkumiyetine hükmedilmesi,
+2- Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hükmün temyiz incelenmesinde;
+Sanık hakkında özel belgede sahtecilik suçundan açılan kamu davasında mahkumiyet hükmü verilmiş ise de, özel belgede sahtecilik suçu ve hizmet nedeniyle güveni kötüye kullanma suçunun mağdurlarının farklı olması nedeniyle sanığın hizmet nedeniyle güveni kötüye kullanma suçu yönünden eyleminin uzlaşma kapsamında olduğu belirlenerek yapılan incelemede;
+Sanığa yüklenen ve 5237 sayılı TCK'nun 155/2.maddesinde düzenlenen hizmet nedeniyle güveni kötüye kullanma suçu nedeniyle, hükümden sonra 24.10.2019 tarih ve 30928 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 26. maddesi ile değişik 5271 sayılı CMK'nun 253 ve 254 maddeleri gereğince uzlaştırma işlemleri yapılmasından sonra sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Kanuna aykırı olup, katılan vekilinin ve sanık müdafinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, hükümlerin BOZULMASINA, 21/12/2020 tarihinde oybirliğiyle karar verildi.
