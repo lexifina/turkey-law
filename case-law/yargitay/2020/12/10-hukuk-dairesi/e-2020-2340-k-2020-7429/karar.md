@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2020/2340 E. , 2020/7429 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Asıl dava menfi tespit, birleşen dava ödeme emrinin iptali istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde asıl ve birleşen davaların kısmen kabul kısmen reddine karar verilmiştir.
+Hükmün, taraf vekilleri ve ihbar olunan vekili tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1- Kendisine dava ihbar edilen ... İnş. Taah. San. ve Tic. Ltd. Şti.’nin davada taraf sıfatının bulunmadığı, aleyhine bir hüküm de kurulmadığı, bu nedenle hükmü temyiz etme hakkı olmadığından, temyiz talebinin reddine,
+2- Asıl davada davacı şirket, 23.01.2012 tarihli olup kendilerine 08.02.2012 tarihinde tebliğ edilen 176.041,61 TL tutarındaki eksik işçilik bildiriminden kaynaklı borç bildirim yazısındaki miktardan sorumlu olmadıkları gerekçesiyle menfi tespit isteminde bulunmuş, birleşen dava davacısı ise aynı borç sebebiyle düzenlenen ve 09.01.2013 tarihinde kendisine tebliğ edilen ödeme emrinin iptalini talep etmiştir.
+Mahkemece “Dava ve birleşen davanın kısmen kabul kısmen reddine, 1-Davalı Kurumun eksik işçilik bildiriminden kaynaklı davacı şirket ile birleşen dosyada davacıya 176.041,61 TL asıl, 305.828,43 TL (26/12/2012 tarihi itibarı ile) gecikme zammı olmak üzere ve eksik işçilik bildiriminden kaynaklı kurum alacağına ilişkin ödeme emrinin iptali ile, davacı şirket ile birleşen dosyada davacının eksik işçilik bildiriminden kaynaklı davalı kuruma borcunun 21.510,85 TL prim asıl alacağı ve 37.369,74 TL (26/12/2012 tarihi itibarı ile) gecikme cezası olduğunun tespitine, 2-Davacı şirket ile birleşen dosyada davacının fazlaya ilişkin talebinin reddine” karar verilmiştir.
+Hukuk Muhakemeleri Kanunu’nun 297. maddesinin (2). fıkrasında “hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, mümkünse sıra numarası altında açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir”, hükmü öngörülmüş olup eldeki davada, her bir davanın istiklalini muhafaza ettiği gözetilerek, asıl ve birleşen dava için kabul ve ret edilen tutarlar ile yargılama giderleri yönünden infaza elverişli ayrı ayrı karar verilmesi gerekirken, infazda tereddüt oluşturacak şekilde hüküm kurulması, usul ve yasaya aykırı olup bozma nedenidir.
+O halde, taraf vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacılar ... ve ... San. ve Tic. A.Ş. ile ihbar olunana iadesine 21.12.2020 gününde oybirliğiyle karar verildi.
