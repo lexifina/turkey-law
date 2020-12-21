@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2020/8489 E. , 2020/11059 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 30.09.2020 tarih, 2020/3826-7872 sayılı daire ilamının müddeti içinde tashihen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair karar düzeltme istemleri yerinde değil ise de;
+Alacaklı tarafından başlatılan genel haciz yolu ile ilamsız icra takibinde, borçlunun takibin kesinleşmesinden sonra yapılan ödemeler ve taşınmaz satışlarından elde edilen satış bedeli ile borcun itfa edildiğini ileri sürerek takibin iptaline veya talikine karar verilmesini talep ettiği, mahkemece, istemin reddine karar verildiği anlaşılmaktadır.
+Borçlunun talebi; İİK'nun 71. maddesi gereğince takibin kesinleşmesinden sonraki döneme ilişkin itfa itirazına ilişkindir.
+İİK'nun 71/1. maddesine göre, borçlu, takibin kesinleşmesinden sonraki devrede borcun ve fer'ilerinin itfa edildiğini yahut alacaklının kendisine bir mühlet verdiğini noterden tasdikli veya imzası ikrar edilmiş bir belge ile ispat ederse, takibin iptal veya talikini her zaman icra mahkemesinden isteyebilir.
+Somut olayda, mahkemece hükme esas alınan 25.04.2020 tarihli bilirkişi raporunda; dosya borcuna mahsuben farklı tarihlerde toplamda 124.386,53 TL ödeme yapıldığı tespit edilmiş ve buna göre; borçlunun, nakdi krediler yönünden itfa itirazında bulunduğu 09.12.2011 tarihi itibariyle 926.173,74 TL borcu olduğunun ve ayrıca gayri nakdi krediler yönünden 18.02.2014 tarihi itibariyle sorumluluk tutarının 120.725,64 TL olduğunun belirlendiği görülmektedir.
+O halde, mahkemece, hükme esas alınan bilirkişi raporu doğrultusunda itfa itirazının kısmen kabulüne karar verilmesi gerekirken tümden reddi isabetsiz olup kararın bu nedenle bozulması gerekirken, Dairemizce maddi hataya müsteniden onandığı anlaşılmakla karar düzeltme isteminin kabulüne karar vermek gerekmiştir.
+SONUÇ : Borçlunun karar düzeltme isteminin kısmen kabulü ile Dairemizin 30.09.2020 tarih, 2020/3826-7872 sayılı onama ilamının kaldırılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 21/12/2020 gününde oybirliğiyle karar verildi.
