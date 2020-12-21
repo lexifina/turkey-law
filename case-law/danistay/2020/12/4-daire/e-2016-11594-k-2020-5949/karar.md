@@ -1,0 +1,41 @@
+Danıştay 4. Daire Başkanlığı 2016/11594 E. , 2020/5949 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+DÖRDÜNCÜ DAİRE
+Esas No : 2016/11594
+Karar No : 2020/5949
+
+TEMYİZ EDEN (DAVALI) : … Vergi Dairesi Başkanlığı
+(…Vergi Dairesi Müdürlüğü)
+VEKİLİ : Av. …
+
+KARŞI TARAF (DAVACI) : …Akü Sanayi ve Ticaret Limited Şirketi
+
+İSTEMİN KONUSU : …Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacının defter ve belgeleri üzerinde yapılan kaydi envanter çalışması sonucunda adına vergi ziyaı cezalı olarak yapılan 2011 yılı kurumlar vergisi ile 2011/10-12 dönemi geçici vergi tarhiyatlarının kaldırılması istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: Vergi Mahkemesince verilen kararda; davacı şirketin … Kurumu … Kapsül Fabrikası Müdürlüğü ile yapmış olduğu sözleşme ve idari şartname incelendiğinde, davacının 670 ton saçma kurşun üretimi yapacağı, idare tarafından yüklenici davacıya verilecek olan kurşun hurdasından %75 oranında, akü ve akü cürufu hurdasından ise %37 oranında saçma kurşun üretimi yapılacağı anlaşılmakta olup, davacının hurda akü ve hurda kurşundan külçe kurşun ürettiği, inceleme elemanı tarafından ise söz konusu üretimin ve üretim sırasında oluşan fire ile …Kurumu'na yapılan teslimlerin kaydi envanter yapılarken dikkate alınmadığı, … Kurumundan alınan hurda kurşun ile hurda akünün külçe kurşun üretimine sevki suretiyle külçe kurşun miktarının belirlenmediği, dolayısıyla incelemenin eksik yapıldığı anlaşıldığından kaydi envanter sonucu yapılan cezalı kurumlar vergisi ve geçici vergi tarhiyatlarında hukuku uyarlık bulunmadığı sonucuna varılmıştır. Belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Yapılan ihtilaf konusu cezalı tarhiyatların usul ve yasalara uygun olduğu ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI: Cevap verilmemiştir.
+
+TETKİK HÂKİMİ : …
+DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan Vergi Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Dördüncü Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE :
+İdare ve vergi mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1.Temyiz isteminin reddine,
+2.Temyize konu … Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kararının ONANMASINA,
+3.Temyiz giderlerinin istemde bulunan üzerinde bırakılmasına,
+4.Dosyanın anılan Vergi Mahkemesine gönderilmesine,
+5.2577 sayılı İdari Yargılama Usulü Kanunu'nun (Geçici 8. maddesi uyarınca uygulanmasına devam edilen) 54. maddesinin 1. fıkrası uyarınca bu kararın tebliğ tarihini izleyen günden itibaren onbeş (15) gün içinde karar düzeltme yolu açık olmak üzere, 21/12/2020 tarihinde oybirliğiyle karar verildi.
