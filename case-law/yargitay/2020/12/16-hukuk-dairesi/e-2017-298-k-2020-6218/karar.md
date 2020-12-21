@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2017/298 E. , 2020/6218 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Dosyanın incelenmesinde; Bursa 1.Asliye Hukuk Mahkemesi'nin 08.09.2015 tarih ve 1984/41 Esas, 1984/709 Karar sayılı yazısı ile Bursa 5. Asliye Hukuk Mahkemesi'nin 1984/9 Esas sayılı dosyası arasına gönderilen temyiz incelemesine konu Bursa 1. Asliye Hukuk Mahkemesi'nin 1984/41 Esas, 1984/709 Karar sayılı dosyasının akıbetinin sorulması üzerine, Bursa 5. Asliye Hukuk Mahkemesince verilen 14.03.2016 tarihli cevabı yazıda, akıbeti sorulan Bursa 1. Asliye Hukuk Mahkemesinin 1984/41 Esas, 1984/709 Karar sayılı dosyasının kendi Mahkemelerinin 1984/9 Esas dosyası içerisinde iken iade edilmeden içinde bulunduğu (Bursa 5. Asliye Hukuk Mahkemesi'nin 1984/9 Esas sayılı) dosyası ile birlikte imha edildiğinin bildirildiği ve temyiz incelemesine konu Bursa 1. Asliye Hukuk Mahkemesi'nin 1984/41 Esas, 1984/709 Karar sayılı dosyasında verilen kararın kesinleşip kesinleşmediğine ilişkin başkaca bir araştırmanın yapılmadığı anlaşılmakla;
+Mahkemenin esas ve karar defterleri ile karar kartonlarının titizlikle incelenmesi suretiyle, Bursa 1.Asliye Hukuk Mahkemesi'nin 01.11.1984 tarih ve 1984/41Esas 1984/709 Karar sayılı kararının kesinleşip kesinleşmediği belirlenerek, buna ilişkin düzenlenecek tutanağın ve bulunması halinde esas ve karar defterinin ilgili sayfalarının onaylı örneğinin bu dosya arasına konulup temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 21.12.2020 gününde oybirliğiyle karar verildi.
