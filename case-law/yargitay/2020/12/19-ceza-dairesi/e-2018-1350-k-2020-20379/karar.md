@@ -1,0 +1,13 @@
+19. Ceza Dairesi 2018/1350 E. , 2020/20379 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tasarım Hakkına Tecavüz
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanık hakkında 554 sayılı Endüstriyel Tasarımların Korunması Hakkında KHK’nın 48/A-c maddesi uyarınca cezalandırılması için kamu davası açılmıştır. Bu maddenin atıf yaptığı 48. maddede ise kararname hükmüyle suç tanımları düzenlenmiştir. 5252 sayılı Kanunun geçici 1. maddesinde "Diğer kanunların, 5237 sayılı Türk Ceza Kanununun Birinci Kitabında yer alan düzenlemelere aykırı hükümleri, ilgili kanunlarda gerekli değişiklikler yapılıncaya ve en geç 31 Aralık 2008 tarihine kadar uygulanır.", 5237 sayılı TCK'nın 01.01.2009 tarihinde yürürlüğe giren 5/1. maddesinde "Bu Kanunun genel hükümleri, özel ceza kanunları ve ceza içeren kanunlardaki suçlar hakkında da uygulanır" ve aynı Kanunun genel hükümleri arasında bulunan 2. maddesinin 1. fıkrasında ise "Kanunun açıkça suç saymadığı bir fiil için kimseye ceza verilemez ve güvenlik tedbiri uygulanmaz ... " hükümleri yer almaktadır.
+Olayımızda sanığa atılı eylem, ceza içeren özel bir hukuk düzenlemesi olup 5. maddede sözü edilen özel ceza kanunları ya da ceza içeren kanunlar kapsamında bulunmaktadır. O halde atılı eylem, TCK'nın 2. maddesi hükmü kapsamında değerlendirilmelidir. Bu duruma göre, KHK hükmüyle getirilen bu düzenleme TCK'nın 2. maddesinde öngörülen kanunilik ilkesine uygun bulunmamaktadır. Nitekim Anayasa Mahkemesi 05.02.2009 gün ve 2005/57 E, 2009/19 K. sayılı iptal kararı gerekçesinde Kanunsuz suç ve ceza konulamayacağını, Kanun Hükmünde Kararname hükmüyle suç ve ceza getirilemeyeceğini açıkça vurgulamıştır. Bu durum karşısında, 5252 Sayılı Kanunun geçici 1. maddesi ile TCK'nın 2. maddesi ve 01.01.2009 tarihinde yürürlüğe giren 5. maddesi birlikte değerlendirildiğinde; 554 Sayılı KHK'nın suç tanımlayan hükümlerinin tümüyle zımni olarak ilga edildiğinin (örtülü olarak yürürlükten kaldırıldığının) kabulü gerekmektedir. Bu hukuki değerlendirmeye göre atılı eylem 554 Sayılı KHK hükümleri kapsamında suç oluşturmayacaktır.
+Açıklanan nedenlerle;
+Eyleme ve yükletilen suça yönelik katılan vekilinin temyiz nedenleri yerinde görülmediğinden tebliğnameye aykırı olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE SONUCU İTİBARİYLE DOĞRU OLAN HÜKMÜN ONANMASINA, 21.12.2020 tarihinde oy birliğiyle karar verildi.
