@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2019/1927 E. , 2020/7260 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabulü ile 2.912 TL maddi, 6.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+Temyiz Edenler: Davacı vekili ve davalı vekili
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan ...Ağır Ceza Mahkemesinin 2015/411 Esas – 2016/191 Karar sayılı ceza dosyası kapsamında, davacının silahlı terör örgütü üyeliği suçundan 24.07.2015 – 05.11.2015 tarihleri arasında 3 ay 12 gün gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 06.05.2016 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Davacının 10.000 TL maddi, 25.000 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 2.912 TL maddi, 6.000 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedilmiş olup,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin, davanın reddi gerektiği, hükmedilen tazminat miktarının fazla olduğuna ilişkin tüm, davacı vekilinin, sair temyiz itirazlarının reddine, ancak;
+Maddi tazminatın, davacının tutuklu kaldığı döneme ilişkin net asgari ücret üzerinden hesaplanan ‘’3.394,29’’ TL yerine, hatalı bilirkişi raporuna dayanılarak bu miktarın altında kalacak şekilde ‘’2.912’’ TL olarak tayin edilmesi suretiyle, davacı lehine eksik maddi tazminata hükmolunması,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının (1) numaralı bendinde yer alan maddi tazminat miktarının “3.394,29” TL’ yükseltilmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 21.12.2020 tarihinde oybirliğiyle karar verildi.
