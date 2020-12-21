@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2020/4334 E. , 2020/8675 K.
+
+"İçtihat Metni"Sarayönü Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, 10/06/2019 tarihinde verilen dilekçeyle temliken tescil olmadığı takdirde irtifak hakkı tesisi talep edilmesi üzerine yapılan duruşma sonunda davanın reddine dair verilen 10.09.2020 tarihli hükmün Konya Bölge Adliye Mahkemesince istinaf yoluyla incelenmesi davacı vekili tarafından talep edilmiştir. Konya Bölge Adliye Mahkemesi 1. Hukuk Dairesince istinaf talebinin usulden reddine dair verilen kararın davacı vekili tarafından temyiz edilmesi üzerine Konya Bölge Adliye Mahkemesi 1. Hukuk Dairesi tarafından 26.11.2020 tarihli ek kararı ile temyiz talebinin reddine karar verilmiştir. Temyiz talebinin reddine dair ek kararın davacı vekili tarafından temyiz edilmesi üzerine dosya ve içeriği incelenerek gereği görüşülüp düşünüldü.
+KARAR
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, temyiz olunan kararda yazılı gerekçelere ve özellikle dava değeri ve hükme esas alman miktar itibari ile geçerli olan 2020 yılı için 72.070 TL'lik temyiz sınırının altında kaldığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun Konya Bölge Adliye Mahkemesi 1. Hukuk Dairesinin ek kararının ONANMASINA, onama harcı peşin alındığından yeniden alınmasına yer olmadığına, dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 21.12.2020 tarihinde oy birliği ile karar verildi.
