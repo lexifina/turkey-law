@@ -1,0 +1,14 @@
+3. Hukuk Dairesi 2020/7348 E. , 2020/8028 K.
+
+"İçtihat Metni"MAHKEMESİ : ANTALYA BÖLGE ADLİYE MAHKEMESİ 3. HUKUK DAİRESİ
+
+Taraflar arasında ilk derece mahkemesinde görülen alacak davasının kısmen kabulüne dair verilen karar hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelenmesi sonucunda; davalı ...'ın istinaf başvurusunun esastan reddine, davacı ... Bakanlığının istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılarak yeniden esas hakkında verdiği kararın süresi içinde davalı ... vekili tarafından adli yardım talepli olarak ve davacı ... vekili tarafından temyiz edilmesi üzerine; dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+1-Adli yardıma ilişkin usul ve esaslar 6100 Sayılı HMK’nun 334 ila 340. maddelerinde düzenlenmiştir. Davalı adli yardım talebini temyiz yoluna başvuru sırasında istediğinden adli yardım talebini inceleme görevi Yargıtay'a aittir (madde 336/3) ve talep hakkında duruşma yapılmaksızın karar verilebilir. Adli yardım isteğinde bulunan kimsenin, kendisi ve ailesinin geçimini önemli ölçüde zor duruma düşürmeksizin gereken yargılama giderlerinin kısmen veya tamamen ödeme gücünden yoksun olması (madde 334/1), yargılama giderlerini karşılayabilecek durumda olmadığını gösteren mali durumuna ilişkin belgeleri de mahkemeye ibraz etmesi (madde 336/2) gereklidir.
+Adli yardım talebini içeren dilekçe ile dosya kapsamındaki belge ve bilgiler birlikte değerlendirildiğinde; adli yardım talebinde bulunan tarafın, kendisi ve ailesinin geçimini önemli ölçüde zor duruma düşürmeksizin gereken kanun yoluna başvuru giderlerini kısmen veya tamamen ödeme gücünden yoksun olduğu yönünde kanaat oluşmadığından, adli yardım talebinin itiraz yolu açık olmak üzere reddine karar verilmesi gerekmiştir.
+2-Bu red kararının, adli yardım talebinde bulunana tebliğine, süresi içinde itiraz edilmesi halinde, itirazın incelenmesi için dosyanın Yargıtay 4. Hukuk Dairesine
+gönderilmesine, itiraz edilmemesi veya itirazın reddi halinde, temyiz harçlarının ikmali için HMK.'nın 366. maddesinin atfı ile aynı kanunun 344. maddesi uyarınca mehil verilmesi, harç süresi içinde ikmal edildiği takdirde dosyanın temyiz incelemesi yapılmak üzere geri gönderilmesi, süresi içinde harç yatırılmadığı takdirde kararın temyiz edilmemiş sayılmasına karar verilmesi için dosyanın mahalline geri çevrilmesine karar verilmesi gerekmiştir.
+3-Davalının ve davacının temyiz itirazlarının bu aşamada incelenmesine yer olmadığına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalının adli yardım talebinin HMK.’nun 337. maddesine göre itiraz yolu açık olmak üzere REDDİNE, (2) nolu bentte açıklanan nedenle işlem yapılmak üzere dosyanın Bölge Adliye Mahkemesine GERİ ÇEVRİLMESİNE, (3) nolu bentte açıklanan nedenle davalının ve davacının temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, 21/12/2020 gününde oybirliğiyle karar verildi.
