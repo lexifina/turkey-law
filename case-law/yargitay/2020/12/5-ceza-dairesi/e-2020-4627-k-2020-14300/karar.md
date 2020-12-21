@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/4627 E. , 2020/14300 K.
+
+"İçtihat Metni"5607 sayılı Yasaya muhalefet suçundan ... ve diğer sanıklar hakkında yapılan yargılama sırasında; ... 11. Asliye Ceza Mahkemesiyle ... Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; ... Asliye Ceza Mahkemesince ... 11. Asliye Ceza Mahkemesine birleştirme önerisinde bulunulduğu, birleştirme önerisinin kabul edilmemesi üzerine ... Asliye Ceza Mahkemesince ara kararı ile birleştirme kararı verilmeden dosyanın Dairemize gönderildiği, gerekçeli olarak bir karar verilmemiş olması nedeniyle henüz ortada çözümü gereken bir birleştirme ihtilafı doğmadığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 21/12/2020 tarihinde oy birliğiyle karar verildi.
