@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2020/9520 E. , 2020/6207 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Yargıtay bozma ilamında özetle; "Mahkemece bozma kararına uyularak yapılan araştırma sonucu ... Mahallesi'nde kesinleşmiş bir orman sınırlaması bulunmadığı anlaşıldığına göre, taşınmazın orman sayılan yerlerden olup olmadığının eski tarihli resmi belgelere göre belirlenmesi gerektiği belirtilerek; bu amaçla, yöreye ait en esli tarihli memleket haritası, bu haritanın yapımında esas alınan hava fotoğrafları ve varsa amenajman planı ilgili yerlerden getirtilip seçilecek yeni bilirkişi heyeti ile keşif yapılması, dava konusu yerin orman olup olmadığının tespiti ile oluşacak sonuç çerçevesinde bir karar verilmesi" gereğine değinilmiştir. Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... İdaresi vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 7139 sayılı Kanun'un 33. maddesi uyarınca Orman İdaresi'nden harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 21.12.2020 gününde oybirliği ile karar verildi.
