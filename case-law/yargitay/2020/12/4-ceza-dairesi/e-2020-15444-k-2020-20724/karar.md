@@ -1,0 +1,13 @@
+4. Ceza Dairesi 2020/15444 E. , 2020/20724 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+KARAR
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre ve sanık ...’ın yokluğunda verilen kararın, aynı zamanda bilinen en son adresi olan MERNİS adresine, öncelikle Tebligat Kanunu’nun 21/1. maddesine göre tebliği, mümkün olmaması durumunda aynı maddenin 2. fıkrası uyarınca tebliğ edilmesi gerektiğinden, doğrudan Tebligat Kanunu’nun 21/2. maddesi gereğince yapılan tebligatın usulsüz olduğu, sanık ... ’in yokluğunda verilen kararın ise, 7201 sayılı Tebligat Kanunu'nun 10. maddesine 6099 sayılı Kanun'un 3. maddesi ile eklenen 2. fıkrasına göre bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilerek aynı Kanun'un tebliğ imkansızlığı ve tebellüğden imtina başlıklı 21. maddesine 6099 sayılı Kanun'un 5. maddesi ile eklenen 2. fıkrasına uygun olarak adres kayıt sistemindeki adresine tebligat yapılması gerektiği gözetilmeden, doğrudan Tebligat Kanunu'nun 21/2. maddesi gereğince yapılan tebligatın usulsüz olduğu anlaşılmakla, öğrenme üzerine gerçekleştirilen temyiz isteklerinin süresinde olduğu kabul edilerek, Yerel Mahkemenin temyiz isteğinin reddine ilişkin kararlarına karşı yapılan itirazların bu nedenle yerinde olduğu değerlendirilmekle, red kararları kaldırılarak dosya görüşüldü:
+Temyiz isteklerinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanıklara yükletilen göçmen kaçakçılığı eylemleriyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemlerin sanıklar tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemlerin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tipine uyduğu,
+Suçun işleniş biçimi, sanıkların kasta dayalı kusurunun yoğunluğu, olayın meydana geliş şekliyle göçmen sayısı dikkate alınarak temel ceza belirlenirken alt sınırdan uzaklaşılması gerekirken ceza alt hadden tayin edilmiş ise de, aleyhe temyiz olmadığından bozma yapılamayacağı,
+Anlaşıldığından, sanıklar ... ve ... müdafiinin ileri sürdüğü nedenler yerinde görülmediğinden tebliğnameye uygun olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKÜMLERİN ONANMASINA, 21/12/2020 tarihinde oy birliğiyle karar verildi.
