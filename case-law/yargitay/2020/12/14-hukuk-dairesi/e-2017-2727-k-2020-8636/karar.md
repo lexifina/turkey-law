@@ -1,0 +1,16 @@
+14. Hukuk Dairesi 2017/2727 E. , 2020/8636 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 16.06.2010 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 09.12.2013 günlü hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, İİK'nun 121. maddesi uyarınca alınan yetki belgesine dayalı olarak alacaklı tarafından açılan ortaklığın giderilmesi istemine ilişkindir.
+Davacı vekili, davalılardan ...'nün davacıya olan borcundan dolayı ... İcra Müdürlüğünün 2008/491 Esas sayılı dosyası ile takip başlatıldığını, borçlunun murisi ...'nün maliki olduğu ... ili, ... ilçesi, 167 ada 1 parsel ve 87 ada 21 parsel sayılı taşınmazlarda borçlunun hissesine alacak nedeniyle haciz konulduğunu ve icra mahkemesinden iş bu davayı açmak üzere yetki verildiğini belirterek dava konusu 2 adet taşınmazda ortaklığın satış yoluyla giderilmesine karar verilmesini talep etmiştir.
+Davalılar, davaya cevap vermemiştir.
+Mahkemece, davanın kabulü ile dava konusu 2 adet taşınmazda ortaklığın satış suretiyle giderilmesine karar verilmiştir.
+Hükmü, davalılardan ... vekili 87 ada 21 parsel sayılı taşınmaz yönünden temyiz etmiştir.
+Borçlunun elbirliği halinde ortak olduğu taşınmazlarda borçlu ortağın alacaklısı İcra Hakimliğinden İcra İflas Kanununun 121. maddesine göre alacağı yetki belgesine dayanarak borçlunun ortağı olduğu taşınmaz için ortaklığın giderilmesi davası açabilir. Bunun için icra hakiminden yetki belgesi alınması zorunludur. İcra hakiminden yetki belgesi almadan doğrudan doğruya veya yetkisi olmayan icra müdürünün verdiği yetki belgesine dayanılarak dava açılması halinde dava hemen reddedilmeyip davacı tarafa icra hakiminden yetki belgesi almak üzere süre verilmelidir.
+Elbirliği mülkiyetinde borçlu ortağın alacaklısı yetki belgesine dayanarak borçlunun ortağı olduğu taşınmaz için ortaklığın giderilmesi davası açabilir. Paylı mülkiyette ise, borçlu paydaşın alacaklısı, borçlunun bağımsız payının haczini ve satışını isteyebileceğinden yetki belgesine dayanarak taşınmazın paydaşlığının giderilmesini istemesi yasa koyucunun amacına uygun değildir.
+Somut olaya gelince; dava konusu 87 ada 21 parsel sayılı taşınmazda davalı borçlu ... elbirliği halinde paydaş iken payını karar tarihinden önce elbirliği paydaşlarından ...'ye sattığı ve paydaş sıfatının kalmadığı anlaşılmaktadır.
+Bu durumda mahkemece; borçlu...'nün dava konusu taşınmazda payı kalmadığından İcra İflas Kanununun 121. maddesine dayanan ortaklığın giderilmesine karar verilemeyeceği için 87 ada 21 parsel sayılı taşınmaz yönünden davanın reddine karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiş bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davalı ... vekilinin 87 ada 21 parsel sayılı taşınmaza yönelik temyiz itirazının kabulü ile hükmün anılan bu taşınmaz yönünden BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin harcın yatırana iadesine, 21.12.2020 tarihinde oy birliği ile karar verildi.Başkan
