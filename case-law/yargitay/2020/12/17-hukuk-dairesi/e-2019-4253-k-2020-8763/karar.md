@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2019/4253 E. , 2020/8763 K.
+
+"İçtihat Metni"Davacı ... Tur. Tic. Sey. Ac. A.Ş. ile davalı ... arasındaki dava hakkında ... 8.Asliye Hukuk Mahkemesinden verilen 16/12/2015 tarih, 2014/103 E ve 2015/448 K sayılı hüküm Dairemizin 01/04/2019 gün, 2016/17239 Esas ve 2019/3892 sayılı Kararı ile düzeltilerek onanmasına karar verilmiş olup bu kez süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.'nın geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK.'nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00 TL para cezasının davacıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 20,80 TL kalan red harcının karar düzeltme isteyen davacıdan alınmasına 21/12/2020 tarihinde oybirliğiyle karar verildi.
