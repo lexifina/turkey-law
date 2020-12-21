@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/27804 E. , 2020/12699 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecili
+Hüküm : CMK'nun 223/2-e maddesi uyarınca ayrı ayrı beraat
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık hakkında verilen beraat hükümleri, katılan vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Mahkeme hükmünün tür ve miktar itibariyle duruşma sınırı dışında kalması nedeniyle katılan vekilinin duruşma talebinin 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.'nun 318. maddesi uyarınca reddine karar verilerek yapılan temyiz incelenmesinde;
+Sanığın, suç tarihi itibari ile "Mikrofil Filtre Otomotiv....Ltd. Şti.'nin" yetkilisi olduğu ve filtre ile yedek parça imalatı yaptığı, katılanın ise av bayisi olduğu ve av tüfeği imalatçılığı yaptığı, sanığın yetkilisi olduğu şirket adına katılan aleyhine suça konu 25/10/2011 düzenleme 30/12/2011 ödeme tarihli 6.000 TL bedelli borçlusu katılan alacaklı sanığın yetkili olduğu şirket gözüken bonoya dayalı olarak Sultanbeyli 1. İcra Müdürlüğü'nün 2012/83 E. sayılı dosyası ile icra takibi başlattığı, bunun üzerine katılanın borca ve imzaya itiraz ettiği, ancak davanın süreaşımı nedeniyle reddedildiği, bu kez şikayet üzerine başlatılan soruşturmada alınan bilirkişi raporunda suça konu senetteki borçlu imzasının katılan ...'in eli ürünü olmadığının tespit edildiği, bu surette sanığın nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediği iddia olunan somut olayda,
+Sanığın aşamalarda değişmeyen istikrarlı savunmaları, katılan beyanları, dosyada mevcut sevk irsaliyesi ile kargo fişleri ve tüm dosya kapsamına göre, sanığın cezalandırılabilmesi için her türlü şüpheden uzak, kesin ve inandırıcı deliller elde edilemediğinden verilen beraat hükmünde bir isabetsizlik görülmemiş olup, sonuca etkili görülmediğinden tebliğnamede eksik incelemeden bozma isteyen görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin kararın usul ve yasaya aykırı olduğuna yönelik temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 21/12/2020 tarihinde oybirliğiyle karar verildi.
