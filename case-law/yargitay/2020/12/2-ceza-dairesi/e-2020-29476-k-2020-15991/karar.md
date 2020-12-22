@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2020/29476 E. , 2020/15991 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1-Sanık ... hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+30.09.2010 tarihinde yokluğunda verilen gerekçeli kararın 24.11.2010 tarihinde sanığa bizzat tebliğ edildiği, sanığın C.M.U.K. nun 310/1 maddesindeki bir haftalık temyiz süresini geçirdikten sonra, 04.03.2011 tarihinde okuma yazması olmaması nedeniyle temyiz isteminde bulunamadığını beyan ederek eski hale getirme ve temyiz isteminde bulunduğu anlaşılmakla; koşulları taşımayan eski hale getirme ve süresinde yapılmayan temyiz isteminin 5320 sayılı Yasa'nın 8/1 maddesi yollamasıyla, 1412 sayılı CMUK'nun 317. maddesi gereğince REDDİNE,
+2-Sanık ... hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+5237 sayılı TCK'nin 53/1. maddesine göre, anılan madde ve fıkrada belirtilen hakları kullanmaktan yoksun bırakılmanın, kasten işlenmiş bir suçtan dolayı verilen hapis cezasına mahkumiyetin kanuni sonucu olması karşısında, 5237 sayılı TCK'nin 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak,
+Sanık hakkında tekerrüre esas alınan ...Asliye Ceza Mahkemesinin 2007/30-2007/65 nolu 18/04/2007 tarihli 883,00TL tutarlı adli para cezası mahkumiyet ilamının CMUK'un 305'inci maddesinde belirtilen 2.000 TL'lik kesinlik sınırın altında kalması nedeniyle aynı madde hükmü gereğince tekerrüre esas alınamayacağı halde tekerrür hükümlerinin sanık aleyhine uygulanması,
+Bozmayı gerektirmiş, üst Cumhuriyet Savcısının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında TCK'nın 58. maddesinin uygulanmasına ilişkin bölümün hüküm fıkrasından çıkartılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+3-Sanık ... hakkında mala zarar verme suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Sanığın eylemine uyan 5237 sayılı TCK’nın 151/1 maddesinin gerektirdiği cezanın üst sınırına göre aynı Kanun’un 66/1-e maddesinde öngörülen 8 yıllık zamanaşımının 30/09/2010 olan karar tarihinden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, üst Cumhuriyet Savcısının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının, CMK'nın 223/8. maddesi gereğince zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 22/12/2020 tarihinde oy birliğiyle karar verildi.
