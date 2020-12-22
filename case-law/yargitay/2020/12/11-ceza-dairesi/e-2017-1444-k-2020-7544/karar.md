@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/1444 E. , 2020/7544 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri gizleme
+HÜKÜM : Beraat
+
+Defter ve belgeleri gizleme suçunun, varlığı noter tasdik kayıtları veya sair suretlerle sabit ve saklama mecburiyeti bulunan defter ve belgelerin vergi incelemesine yetkili kimselere ibraz edilmemesi ile oluştuğu, defter ve belgeleri saklama sorumluluğunun mükellef sanığa ait olduğu, 213 sayılı VUK’nin 253. maddesi uyarınca defter ve belgelerin ait olduğu yılı takip eden takvim yılından başlamak üzere 5 yıl saklama ve istendiğinde ibraz edilme zorunluluğu bulunduğu, somut olayda da; varlığı sabit olan 2008 yılına ait, defter ve belgelerin 11.12.2013 tarihli yazı ile istenildiği, mükellefiyetin 31.12.2012 tarihinde terkin edilmesi nedeniyle yazının ev adresine gönderildiği, sanığın eşi olan..., tebligat parçasındaki imzanın kendisine ait olmadığını beyan etmiş ve 12.01.2015 tarihli bilirkişi raporunda, tebligatta... adına atılı imzanın... eli ürünü olmadığı belirtilmiş ise de, sanığın savunmasında kendisinden 2008 yılına ait defter ve belgelerin istendiğinden haberdar olduğunu ancak belgeleri bulamadığı için sunamadığını söyleyerek, ibrazından kaçındığının anlaşılması karşısında, yüklenen suçun unsurları itibarıyla oluştuğu dikkate alınarak, sanığın mahkumiyetine karar verilmesi yerine, beraatine hükmolunması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 22/12/2020 tarihinde oy birliği ile karar verildi.
