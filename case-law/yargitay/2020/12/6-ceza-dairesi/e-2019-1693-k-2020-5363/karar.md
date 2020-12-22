@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2019/1693 E. , 2020/5363 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Mahalli Mahkemece verilen hüküm temyiz edilmekle; dosya incelenerek gereği düşünüldü:
+Dosya içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hâkimler Kurulunun takdirine göre, suçun sanık tarafından işlendiğini kabulde usul ve Yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+1- Sanık ile müşteki arasındaki alacak borç ilişkisinin sabit olduğu, sanığın da olay günü alacağının tamamının ödenmesini talep ederek, silahını doğrulttuğunın kabul edildiği olayda eylemin alacağın tahsili amacıyla tehdit suçunu oluşturduğu ve hakkında TCK’nin 150/1 delaletiyle 106/2-a maddesinin tatbiki gerekirken yazılı şekilde hüküm kurulması,
+2-Sanık hakkında tekerrüre esas alınan hükmün konusunun elektrik enerjisi hakkında hırsızlık (karşılıksız yararlanma) suçuna ilişkin olduğunun anlaşılması karşısında; 6352 sayılı Yasanın 82. maddesi ile 5237 sayılı TCK'nin 142/1-f maddesinin yürürlükten kaldırılıp 6352 sayılı Yasanın 83. maddesi ile karşılıksız yararlanma suçu kapsamında yeniden suç olarak düzenlenmesi, aynı yasanın 84. maddesinde karşılıksız yararlanma suçu yönünden etkin pişmanlık hükümlerinin yeniden düzenlenmesi ve Kanunun geçici 2/2. maddesinde de kesinleşen hükümler yönünden zararın yasada belirlenen koşul ve sürede karşılanması durumunda verilen cezanın tüm sonuçlarıyla ortadan kalkacağının öngörülmesi nedeniyle tekerrüre esas alınan söz konusu hüküm yönünden yapılacak uyarlama yargılamasının sonucuna göre sanık hakkında 5237 sayılı TCK'nın 58. maddesinde öngörülen tekerrür hükümlerinin uygulanma olanağının tartışılması gerektiğinin gözetilmemesi,
+3-Hüküm tarihinden sonra TCK'nin 53. maddesine ilişkin Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 gün ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararının gözetilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle isteme aykırı olarak 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'un 326. maddesi ve fıkrası uyarınca BOZULMASINA, 22.12.2020 tarihinde oy birliği ile karar verildi.
