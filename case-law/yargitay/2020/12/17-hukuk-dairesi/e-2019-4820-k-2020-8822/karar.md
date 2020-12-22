@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2019/4820 E. , 2020/8822 K.
+
+"İçtihat Metni"Asıl davada davacılar ..., ... birleşen davada davacı ... ile asıl ve birleşen davada davalılar...Sigorta A.Ş., ... aralarındaki dava hakkında ... 1. Asliye Ticaret Mahkemesinden verilen 04/02/2016 gün ve 2014/52-2016/79 sayılı hükmün Dairenin 2019/02/2019 gün ve 2016/6069-2019/1723 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davacılar ... ve ..., ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.'nın geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK.'nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00 TL para cezasının davacılar ... ve ..., ...'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 20,80 TL kalan red harcının karar düzeltme isteyen davacılar ... ve ..., ...'den alınmasına 22/12/2020 tarihinde oybirliğiyle karar verildi.
