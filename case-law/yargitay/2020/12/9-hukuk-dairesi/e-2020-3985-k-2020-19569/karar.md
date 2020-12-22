@@ -1,0 +1,32 @@
+9. Hukuk Dairesi 2020/3985 E. , 2020/19569 K.
+
+"İçtihat Metni"
+
+BÖLGE ADLİYE MAHKEMESİ : ... Hukuk Dairesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi asıl davada davalılardan ... Mühendislik Tic. Ltd. Şti. vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı/Karşı Davalı İsteminin Özeti:
+Davacı/karşı davalı vekili, müvekkilinin kurucuları aynı olan ve aynı yerde faaliyet gösteren davalılar bünyesinde çalışmakta iken ücretinin ödenmemesi gerekçesiyle iş sözleşmesini haklı nedenle fesh ettiğini beyanla kıdem tazminatı ile bir kısım işçilik alacaklarının davalılardan tahsilini talep etmiştir.
+
+Davalılar/Karşı Davacılar Cevabının Özeti:
+Davalılar/karşı davacılar vekili, davacının iş sözleşmesini haksız olarak fesh ettiğini beyanla asıl davanın reddini, davacının haksız fesih ile işi bırakması nedeniyle ihbar tazminatı ile sadakat yükümlülüğüne aykırı davranan davacıdan tazminat istemine ilişkin karşı davanın kabulüne karar verilmesini talep etmiştir.
+İlk Derece Mahkeme Kararının Özeti:
+Mahkeme, toplanan kanıtlar ve bilirkişi raporuna dayanarak asıl davanın kısmen kabulüne, karşı davanın reddine karar vermiştir.
+İstinaf:
+Kararı taraf vekilleri istinaf etmiştir.
+Bölge Adliye Mahkemesi Kararının Özeti:
+Bölge adliye mahkemesince, davalı/karşı davacılar vekilinin istinaf başvurusunun esastan reddine karar verilmiş, davacı/karşı davalının istinaf başvurusu yönünden davalı tarafından açılan ve eldeki dosya ile birleştirilen dosyadaki talepler yönünden red kararı verilmesine rağmen davacı/birleştirilen dosya davalısı lehine vekalet ücreti takdir edilmemesinin hatalı olduğu gerekçesi ilk derece mahkemesi kararı ortadan kaldırılmasına karar verilmiştir.
+Temyiz:
+Kararı davalı/karşı davacı ... Müh. Tic. Ltd. Şti. vekili temyiz etmiştir.
+Gerekçe:
+1-Davada hukuki dinlenilme haklarının kısıtlanıp kısıtlanmadığı hususu uyuşmazlık konusudur.
+Savunma hakkı Anayasa’mızın hak arama hürriyeti başlıklı 36. maddesinde "Herkes, meşru vasıta ve yollardan faydalanmak suretiyle yargı mercileri önünde davacı veya davalı olarak iddia ve savunma ile adil yargılanma hakkına sahiptir." düzenlemesi ile açıkça hüküm altına alınmıştır.
+İddia ve savunma hakkı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun hukuki dinlenilme haklı başlıklı 27. maddesi ile usul hukukumuza yansıtılmıştır. Anılan maddenin birinci fıkrasında davanın taraflarının kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahip oldukları belirtildikten sonra maddenin ikinci fıkrasında bu hakkın "açıklama ve ispat hakkı"nı da içerdiği vurgulanmıştır. Davanın taraflarının usul hukuku hükümlerine aykırı olarak açıklama ve ispat hakkını kullanmalarının kısıtlanması, iddia ve savunma hakkının kısıtlanması sonucunu doğurur.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 27. maddesinde yer bulan “Hukuki Dinlenilme Hakkı” gereğince davanın tarafları, müdahiller ve yargılamanın diğer ilgilileri, kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahip olup, bu hakkın yargılama ile ilgili olarak bilgi sahibi olunmasını, açıklama ve ispat hakkını, mahkemenin, açıklamaları dikkate alarak değerlendirmesini ve kararların somut ve açık olarak gerekçelendirilmesini içermektedir. Mahkeme, iki tarafa eşit şekilde hukukî dinlenilme hakkı tanıyarak hükmünü vermelidir. Anayasanın 36. maddesinde ve Avrupa İnsan Hakları Sözleşmesinin 6. maddesinde düzenlenen adil yargılanma hakkının en önemli unsuru olan hukukî dinlenilme hakkı, adil yargılanma hakkı içinde teminat altına alınmıştır. Bu hakka, tarafın hâkime meramını anlatma hakkı ya da iddia ve savunma hakkı da denilmektedir. Ancak, hukukî dinlenilme hakkı, bu ifadeleri de kapsayan daha geniş bir anlama sahiptir. Bu hak çerçevesinde, tarafların gerek yargı organlarınca gerekse karşı tarafça yapılan işlemler konusunda bilgilendirilmeleri zorunludur. Kişinin kendisinden habersiz yargılama yapılarak karar verilmesi, kural olarak mümkün değildir.
+Bu kapsamda hukuki dinlenilme hakkı, bilgilenme/bilgilendirme, açıklama yapma, yargı organlarınca dikkate alınma ve kararların gerekçeli olması gibi hususları içerdiği açıktır. Bilgilenme hakkı, yargılamanın içeriğine dair tam bir bilgi sahibi olmanın yanında gerek karşı tarafın gerekse de yargı organlarının dosya içeriğine yapmış oldukları işlemleri öğrenmelerini kapsar. Bilgilenme/bilgilendirme hakkının etkin biçimde kullanılabilmesi için gönderilecek tebligat ve davetiyelerde kanunda öngörülmüş şekil şartlarına sıkı sıkıya uyulması gerekmektedir. Ayrıca bu hak sadece davanın başındaki iddia ve savunmalar açısından değil yargılamanın her aşamasında dikkate alınmalıdır. Bu kapsamda devam eden bir yargılamada, tarafların açıklamaları için bilgilendirme yeterli olmayıp yargılamada yer alan diğer kişilerin (tanık, bilirkişi gibi) açıklamaları açısından da önemlidir. Bilgilenme hakkının usulüne uygun kullanımı ile tarafların haklarında öğrendikleri isnat ve iddialara karşı beyanda bulunabilme, davaya yönelik bilgi ve belge verebilme yani açıklama yapma hakkı da hukuki güvenceye bağlanmaktadır. Böylece davanın her iki tarafına eşit şekilde açıklama yapma hakkı tanınması ile adaletin görünür kılınması sağlanacaktır. Açıklamada bulunma hakkı, tarafların, yazılı veya sözlü şekilde iddia ve savunmalara karşı itirazda bulunabilme, davaya ilişkin beyanda bulunmalarını sağlar.
+Somut olayda; davalı/karşı davacı ... Müh. Tic. Ltd. Şti. vekiline 20.10.2016 tarihli bilirkişi raporunun tebliğ edilmediği anlaşılmaktadır. Mahkemece, davalı vekiline bilirkişi raporunun tebliği sağlanarak kanunen davalıya tanınan süre geçtikten sonra ve varsa davalının bilirkişi raporuna karşı itirazları değerlendirildikten sonra oluşacak sonuca göre karar verilmesi gerekirken, davalı vekiline bilirkişi raporu tebliğ edilmeden ve bu itibarla davalının hukuki dinlenilme hakkı kısıtlanarak yazılı şekilde hüküm kurulmuş olması usul ve yasaya aykırı olup bozma nedenidir.
+SONUÇ: Temyiz olunan bölge adliye mahkemesi kararının, yukarıda yazılı sebepten BOZULMASINA, bozma sebebine göre sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, dosyanın kararı veren bölge adliye mahkemesine gönderilmesine, peşin alınan temyiz karar harcının istek halinde ilgiliye iadesine, 22.12.2020 tarihinde oybirliğiyle karar verildi
