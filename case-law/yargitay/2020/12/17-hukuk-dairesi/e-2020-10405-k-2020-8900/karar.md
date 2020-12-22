@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2020/10405 E. , 2020/8900 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 22. Hukuk Dairesi
+
+-K A R A R-
+6100 sayılı HMK’nın 310.maddesi “ (1) Feragat ve kabul, hüküm kesinleşinceye kadar her zaman yapılabilir. (2)(Ek:22/7/2020-7251/29 md.) Feragat veya kabul, hükmün verilmesinden sonra yapılmışsa, taraflarca kanun yoluna başvurulmuş olsa dahi, dosya kanun yolu incelemesine gönderilmez ve ilk derece mahkemesi veya bölge adliye mahkemesince feragat veya kabul doğrultusunda ek karar verilir. (3)(Ek:22/7/2020-7251/29 md.) Feragat veya kabul, dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı feragat veya kabul hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir.” şeklinde düzenlenlenmiştir.
+Dosyanın incelemesinde; Bölge Adliye Mahkemesi kararından sonra davacılar vekili Av. ... tarafından UYAP üzerinden gönderilen 11.03.2019 tarihli dilekçe ile davalı ile sulh olduklarından asıl alacak, vekalet ücreti ve yargılama gideri alacağı kalmadığından davadan feragat ettiklerini bildirmiştir. Davacılar vekillerine 12.03.2019 tarihinde tebliğ edilen Kozluk Noterliği 04.03.2019 tarihli 540 yevmiye nolu azilname ile de Av. ... dahil tüm davacı vekillerinin vekillikten azledildiği anlaşılmaktadır. Bu durumda davacıların feragati değerlendirilerek feragat hususunda ek karar verilmesi için dosyanın mahaline GERİ ÇEVRİLMESİNE, 22/12/2020 gününde oybirliğiyle karar verildi.
