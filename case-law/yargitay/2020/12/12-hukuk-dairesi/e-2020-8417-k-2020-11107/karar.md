@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2020/8417 E. , 2020/11107 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+... İcra Hukuk Mahkemesi'nin 19/12/2019 tarih ve 2019/219 E. - 2019/349 K. sayılı kararına karşı şikayetçi vekili tarafından istinaf yoluna başvurulduğu, ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nin 10/09/2020 tarih ve 2020/1212 E. - 2020/652 K. sayılı istinaf başvurusunun esastan reddi kararına karşı şikayetçi vekili tarafından temyiz yoluna başvurulduktan sonra şikayetçinin kimlik tespiti yapılarak 11/12/2020 havale tarihli dilekçesi ile dosyadan feragat ettiği, dosyadan feragat davadan feragat olarak anlaşıldığından, davadan feragat hakkında İlk Derece Mahkemesince ek karar verilmek üzere dosyanın temyiz incelemesi yapılmaksızın iade edilmesi gerekmiştir.
+SONUÇ: Şikayetçinin davadan feragatı hakkında ilk derece mahkemesince ek karar verilmek üzere 6100 sayılı HMK'nun 310/3. Maddesi uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine, 22/12/2020 gününde oy birliğiyle karar verildi.
