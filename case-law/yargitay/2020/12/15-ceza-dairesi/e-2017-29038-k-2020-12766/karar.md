@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/29038 E. , 2020/12766 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Beraat (ayrı ayrı)
+
+Nitelikli dolandırıcılık suçundan sanıkların beraatine ilişkin hükümler, katılan ... vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'ın Cebeci Mahallesi ...Sultangazi adresinde kayıtlı olan Askot Tekstil San. Dış Tic. Ltd. Şirketi unvanlı işyerinin yetkilisi olduğu, diğer sanık ...'in de aynı işyerinin mali müşavirliğini yaptığı, şirket kayıtlarında gösterilen adreste Askot Tekstil San. Dış Tic. Ltd. Şirketi adı altında bir işyerinin faaliyette bulunmadığı ve başka şahısların faaliyet gösterdiği tespit edildiği ve sanıkların gerçekte bu işyerinde çalışmayan ve aralarında hizmet akdi bulunmayan kişiler hakkında SGK'ya sigorta bildiriminde bulunmak suretiyle sanıkların kamu kurumu zararına dolandırıcılık suçunu işledikleri iddia edilen olayda; sanıkların savunmaları, tanık ifadeleri, tutanaklar, işe giriş bildirgeleri, aylık prim hizmet belgeleri, işyeri kira kontratı ve tüm dosya kapsamına göre; Askot Tekstil San. ve Dış Tic. Ltd. Şti'nin 29/06/2010 tarihinde tescil edildiği, söz konusu şirkette zaman zaman 60-70 kişinin çalıştığı ve şirketin 01/06/2012 tarihinde faaliyetine son verildiğini, bu durumun küçükköy vergi dairesine bildirildiği ve toplanan tüm kanıtların birlikte değerlendirilmesiyle, sanıkların savunmalarının aksine her türlü kuşkudan uzak kesin ve inandırıcı delil elde edilemediği ve atılı suçun sanıklar tarafından işlendiğinin sabit olmadığı gerekçesine dayanan beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan kurum vekilinin suçun sübutuna ilişkin temyiz itirazlarının reddiyle beraat hükümlerinin ONANMASINA, 22/12/2020 tarihinde oy birliğiyle karar verildi.
