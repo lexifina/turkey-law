@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/33316 E. , 2020/12739 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Güveni kötüye kullanma suçundan sanık hakkında verilen beraat hükmü katılan vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanığın yetkilisi olduğu... İç ve Dış Tic. Ltd. Şti ile katılan ... Finans Kiralama A.Ş. arasında 10/08/2007 tarihinde finansal kiralama sözleşmesi akdedildiği ve 5 adet baskı makinesinin katılana teslim edildiği, ilerleyen dönemde sanığın sözleşme gereğince ödemesi gereken kira borçlarını vadesinde ödememesi nedeni ile katılan şirket tarafından borçların 60 gün içerisinde ödenmesi ödenmediği taktirde takip eden 3 gün içinde makinelerin iadesi gerektiği hususunda 29.07.2009 tarihli noter ihtarnamesi gönderildiği, buna karşın sanığın borçları ödemediği gibi makineleri de teslim etmediği, bu suretle güveni kötüye kullanma suçunu işlediği iddia olunan olayda; Beşiktaş 3.noterliği 29.07.2009 tarihli ihtarnamenin... Şirketi ve müşterek müteselsil kefiller olan şirket yetkilisi sanık ... ... ve ...adına tebliğe çıkarıldığı ancak adreslerden ayrılmış olduğu ve yeni adresinin bilinmediği şerh düşülerek tebligatın çıkış mahalline iade edilmiş olması karşısında; ihtarnamenin adı geçen şirket yetkilisi olan sanığa usulüne uygun tebliğinin gerçekleşmediği, sanığın finansal kiralama sözleşmesi ile ilgili borç ödeme veya iade ihtarından haberdar edilmediği, bu kapsamda cezai sorumluluğunun başlamamış olduğu anlaşılmakla, tebliğnamede bozma talep eden düşünceye iştirak edilmemiş, atılı suçun yasal unsurlarının oluşmadığı gerekçesine dayanan mahkemenin kabulünde isabetsizlik bulunmamıştır.
+Yapılan yargılama sonunda, yüklenen suçun yasal unsurları oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin temyiz itirazlarının reddiyle, sanığın beraatine ilişkin hükmün ONANMASINA, 22/12/2020 tarihinde oybirliğiyle karar verildi.
