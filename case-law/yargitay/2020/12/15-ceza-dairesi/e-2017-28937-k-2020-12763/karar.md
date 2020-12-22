@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/28937 E. , 2020/12763 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık,kamu görevlisinin resmi belgede sahteciliği
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve kamu görevlisinin resmi belgede sahteciliği suçlarından sanığın beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Sanığın, Adana Orman Bölge Müdürlüğü’nde oluşturulan seyyar tamir ekibinde makine mühendisi olarak görev yaptığı süreçte düzenlemiş olduğu geçici görev yolluğu bildirimlerinde usulsüz beyanlarda bulunduğu, yaptığı bildirimler ile araç takip sistemi kayıtlarının birbirini tutmadığı, bu şekilde sanığın katılan kurumu 3.397,13 TL zarara uğratmak suretiyle atılı suçları işlediği iddia edilen olayda;
+Sanığın geçici görev yolluğu bildirimlerinin araç takip sistemi kayıtlarına ve devamlı izlenim cetvellerindeki bilgilere uygun olmadığını birçok kez gitmediği yerlere gitmiş gibi ya da gitmiş olduğu yerlere sürenin çok üzerinde kayıt yapmak suretiyle gerçeğe aykırı beyanda bulunduğu belirtilmiş olması karşısında gerçeğin kuşkuya yer vermeyecek şekilde ortaya çıkartılması açısından sanığın suç tarihinde görev yaptığı seyyar tamir ekibinde bulunan kişilerin açık kimlik ve adres bilgileri tespit edilerek olayla ilgili olarak beyanlarına başvurulması, sanığın savunmasında belirtmiş olduğu iş makinelerinin ne şekilde tamir edildiğinin, tamirin iş makinesinin bulunduğu yerde mi yoksa merkezde mi yapıldığının araştırılması yine olayla ilgili olarak 2011 ve 2012 yıllarındaki geçici görev yolluğu bildirimleri ile araç takip sistemi kayıtlarının karşılaştırılması da yapılacak şekilde konusunda uzman olan bilirkişiden rapor aldırılarak toplanan delillerin sonucuna göre sanığın hukuki durumunun takdir ve tayin edilmesi gerekirken eksik araştırma ile yazılı şekilde hükümler kurulması
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca hükümlerin BOZULMASINA, 22/12/2020 tarihinde oy birliğiyle karar verildi.
