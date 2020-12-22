@@ -1,0 +1,9 @@
+1. Hukuk Dairesi 2018/4495 E. , 2020/6894 K.
+
+"İçtihat Metni"MAHKEMESİ: ... BÖLGE ADLİYE MAHKEMESİ 1. HUKUK DAİRESİ
+DAVA TÜRÜ: TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada;avacı, mirasbırakanı ...'ın 2154 parseldeki 1/4 payının tamamını mirasçılardan mal kaçırmak amacıyla muvazaalı olarak fiilen birlikte yaşadığı davalıya devrettiğini, davalının taşınmazı alabilecek maddi gücünün bulunmadığını ileri sürerek dava konusu taşınmazın davalı adına olan tapu kaydının miras payı oranında iptali ile adına tesciline karar verilmesini istemiştir.Davalı, dava konusu taşınmazı tapu kaydına güvenerek ve bedelini ödeyerek satın aldığını belirterek davanın reddini savunmuştur.
+Mahkemece, temlikin mal kaçırmak amaçlı ve muvazaalı olduğu gerekçesi ile davanın kabulüne dair verilen kararın istinaf edilmesi üzerine ... Bölge Adliye Mahkemesi 1. Hukuk Dairesi davalının istinaf isteminin HMK'nın 353/1-b-1 bendi uyarınca esastan reddine karar vermiştir. Karar, davalı vekili tarafından süresinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 22.12.2020 Salı günü saat 10.30 da daireye gelmeleri için taraf vekillerine tebligat yapıldığı halde gelmedikleri anlaşıldı, incelemenin dosya üzerinde yapılmasına, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra Tetkik Hakimi ...'nun raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü:
+-KARAR-
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının yerinde bulunmayan temyiz itirazının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı 27.387.24 TL. bakiye onama harcının davalıdan alınmasına, 22/12/2020 tarihinde oybirliğiyle karar verildi.
