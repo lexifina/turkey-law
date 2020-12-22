@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2018/5684 E. , 2020/12785 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşları, vb.tüzel kişiliklerin araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜM : Sanığın TCK'nun 158/1-d, 52/2, 53 maddeleri gereğince 4 kez mahkumiyetine
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hükümler, sanık müdafi tarafından temyiz edilmekle, dosya incelenerek gereği düşüldü;
+... Ticaret Odasında görev yapan sanığın, yaptığı görev gereği edindiği bilgileri kötüye kullanarak, katılanların kullanılmadığını öğrendiği K-1 isimli yük nakli yetki belgeleri için katılanlara ulaştığı, bu belgelerin devrini yapmaları konusunda görevi nedeniyle kendisine güvenen katılanları ikna ettiği , yetki belgelerinin devri konusunda bilgisi olmayan katılanlara düşük fiyatlarla yetki belgelerini devredebileceğini söylediği, katılanlardan vekaletname ile yetki alıp bu yük nakli belgelerinin satışını yüksek fiyatlarla yaptığı, aradaki farkı mal edildiğinin iddia edildiği olayda;
+Dolandırıcılık suçunun oluşabilmesi için; failin bir kimseyi, kandırabilecek nitelikte hileli davranışlarla hataya düşürüp, onun veya başkasının zararına, kendisine veya başkasına yarar sağlaması gerekmektedir.
+Hile nitelikli bir yalandır. Fail tarafından yapılan hileli davranış belli oranda ağır, yoğun ve ustaca olmalı, sergileniş açısından mağdurun inceleme olanağını ortadan kaldıracak nitelikte bir takım hareketler olmalıdır. Kullanılan hileli davranışlarla mağdur yanılgıya düşürülmeli ve bu yanıltma sonucu yalanlara inanan mağdur tarafından sanık veya bir başkasına haksız çıkar sağlanmalıdır.
+Hilenin kandırıcı nitekilte olup olmadığı olaysal olarak değerlendirilmeli, olayın özelliği, fiille olan ilişkisi, mağdurun durumu, kullanılmışsa gizlenen veya değiştirilen belgenin nitelikleri ayrı ayrı nazara alınmalıdır.
+Sanığın katılanlara söylediği iddia edilen sözlerin hile boyutuna ulaşmayan basit yalan niteliğinde olduğu, katılanların basit bir araştırma ile bu yük nakli belgesinin piyasa değerini ve devir şartlarını öğrenebileceği, bu husustaki denetim imkanının ortadan kaldırılmadığı, sanığın soyut yalan boyutunu aşmayan eyleminin dolandırıcılık suçunun yasal unsurlarını oluşturmadığı gözetilmeden, atılı suçtan sanığın beraati yerine, yazılı şekilde mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş olup sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu nedenle, 5320 sayılı Kanunun 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321.maddesi uyarınca BOZULMASINA, 22/12/2020 tarihinde oybirliğiyle karar verildi.
