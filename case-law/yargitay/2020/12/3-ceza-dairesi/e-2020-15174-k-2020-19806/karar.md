@@ -1,0 +1,15 @@
+(Kapatılan)3. Ceza Dairesi 2020/15174 E. , 2020/19806 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+O yer Cumhuriyet savcısının sanık hakkında kurulan mahkumiyet hükmünü aleyhe temyiz ettiği belirlenerek yapılan incelemede;
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+1) Sanık hakkında Yargıtay Ceza Genel Kurulunun 25.04.2017 gün, 2015/1167 Esas - 2017/247 Karar sayılı kararında da belirtildiği üzere, sanığa 5271 sayılı CMK’nin 226. maddesi hükmü gereğince ek savunma hakkı tanınmadan, iddianamede gösterilmeyen TCK’nin 87/1-son maddesinin uygulanması,
+Kabule ve uygulamaya göre de;
+2) Kurulan hükümde 5237 sayılı TCK'nin 86/1 ve 86/3-e maddesi uygulanarak verilen "1 yıl 15 ay" hapis cezasının TCK'nin 87/1-c maddesi gereğince bir kat artırılması ile "2 yıl 30 ay" hapis cezasına çıkartılması ardından TCK'nin 87/1-son maddesi gereğince "5 yıl" hapis cezasına hükmedilmesi gerekirken, "TCK'nin 87/1-c maddesi gereğince cezası 5 yıldan az olamayacağından" denilmek suretiyle sanığın doğrudan "5 yıl" hapis cezası ile cezalandırılmalarına karar verilmesi,
+3) Sanık hakkında tekerrüre esas alınan Gölhisar Sulh Ceza Mahkemesinin 20.02.2014 tarihli 2013/212 Esas - 2014/11 Karar sayılı ilamında da sanık hakkında TCK'nin 58. maddesinin uygulandığı ve sanığın adli sicil kaydına göre de sanığın ikinci kez mükerrir olduğu anlaşıldığı halde, sanık hakkında 5275 sayılı Kanun'un 108/3. maddesine göre ikinci kez mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi gerektiği ancak; 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle değişik 5271 sayılı CMK'nin 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanık hakkında tekerrüre esas alınan ve ikinci kez mükerrirliğe esas olan ilamda yer alan 5237 sayılı TCK’nin 106/1-1. cümle maddesinde düzenlenen
+tehdit suçunun uzlaşma kapsamına alındığı anlaşılmış olmakla, TCK'nin 2. ve 7. maddeleri de gözetilerek, sanığın adli sicil kaydında bulunan tekerrüre esas alınan ve ikinci kez mükerrirliğe esas olan hükümde uzlaştırma işlemi uygulanıp uygulanmadığı veya sanığın tekerrüre esas başkaca sabıka kaydı olup olmadığı da araştırılarak sonucuna göre hüküm kurulmasında zorunluluk bulunması,
+4) Anayasa Mahkemesinin 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08/10/2015 tarihli ve E.2014/140 - K.2015/85 sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın ve o yer Cumhuriyet savcısının temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerle 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, 22.12.2020 gününde oy birliğiyle karar verildi.
