@@ -1,0 +1,11 @@
+(Kapatılan)3. Ceza Dairesi 2020/13939 E. , 2020/19831 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Mağdurun hem yaşamını tehlikeye sokan duruma hem de vücudunda kemik kırığına neden olacak nitelikte yaralandığı olayda, birden fazla nitelikli hal ihlaline neden olan sanık hakkında 5237 sayılı TCK'nin 86/1. maddesi gereğince temel cezaya hükmedilirken TCK'nin 61. maddesindeki ölçütler ve TCK'nin 3. maddesindeki cezada orantılılık ilkesi gözetilerek sonuç cezaya etkili olacak şekilde alt sınırdan uzaklaşılması gerektiğinin gözetilememesi,
+2) Mağdurun hem yaşamını tehlikeye sokan duruma hem de vücudunda kemik kırığına neden olacak nitelikte yaralandığı olayda, birden fazla nitelikli hal ihlaline neden olan sanık hakkında yanlızca daha ağır netice olan yaşamını tehlikeye sokan duruma neden olacak nitelikte yaralamadan dolayı ceza tayini gerekirken, yaralanma sırasında kemik kırığı da meydana geldiğinden ayrıca TCK'nin 87/3. maddesi uyarınca cezanın artırılması,
+3) Sanığın, silah kullanmadan yumruklarla mağduru darp ederek hem yaşamını tehlikeye sokan duruma hem de vücudunda kemik kırığına neden olacak nitelikte yaraladığı olayda; sanık hakkında hüküm kurulurken TCK'nin 86/1. ve 87/1-d maddeleri uyarınca belirlenen cezanın 3 yıldan az olması halinde, TCK’nin 87/1-son maddesi uyarınca 3 yıla çıkartılması gerekirken 5 yıla çıkartılması,
+4) Anayasa Mahkemesinin 24.11.2015 tarihli ve 29542 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 08.10.2015 tarihli ve 2014/140 Esas - 2015/85 Karar sayılı ilamı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 6723 sayılı Kanun’un 33. maddesi ile değişik 5320 sayılı Kanun’un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, 1412 sayılı CMUK'un 326/son maddesi uyarınca sanığın kazanılmış hakkının dikkate alınmasına, 22.12.2020 gününde oy birliğiyle karar verildi.
