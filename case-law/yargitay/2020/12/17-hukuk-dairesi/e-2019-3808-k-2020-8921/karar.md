@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2019/3808 E. , 2020/8921 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... Sigorta A.Ş, Axa Sigorta A.Ş. aralarındaki dava hakkında ... 8. Asliye Ticaret Mahkemesinden verilen 04.03.2015 gün ve 2014/566-2015/150 sayılı hükmün Dairenin 11/02/2019 gün ve 2018/5648-2019/1182 sayılı kararı ile düzeltilerek onanmasına karar verilmiş olup, süresi içinde davalı ...Ş vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.'nın geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK.'nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00 TL para cezasının davalı ... Sigora A.Ş.'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 20,80 TL kalan red harcının karar düzeltme isteyen davalı ... Sigora A.Ş.'den alınmasına 22/12/2020 tarihinde oybirliğiyle karar verildi.
