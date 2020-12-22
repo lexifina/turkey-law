@@ -1,0 +1,20 @@
+16. Ceza Dairesi 2019/7260 E. , 2020/6694 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Diyarbakır 5. Ağır Ceza Mahkemesinin 24.10.2017 tarih ve 2017/57-2017/585 sayılı kararı
+Suç : Silahlı terör örgütüne üye olmak
+Hüküm : Sanık hakkında TCK’nın 314/2, 3713 sayılı Kanunun
+3, 5/1. md., TCK’nın 62, 53, 58/9, 63. maddeleri
+gereğince mahkumiyete dair istinaf başvurusunun
+düzeltilerek esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Duruşma istemi içermeyen temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Silahlı terör örgütü üyeliği suçundan yargılaması yapılan sanığın, yargılama aşamasında kendisinin seçtiği bir müdafii bulunmadığı gibi CMK'nın 156. maddesi gereğince de re'sen bir müdafii görevlendirilmediği, sanığa isnat edilen “silahlı terör örgütü üyeliği” suçunun niteliği ve Dairemizin 16.01.2018 tarih ve 2017/3415 E. – 2018/495 K. sayılı ilamında “temyiz edilebilirlik sınırı belirlenirken suçun temel şeklinde belirlenen cezanın değil nitelik hal ve ağırlaştırıcı nedenlerde gözönünde bulundurularak istenilen sonuç cezanın esas alınması” gerektiğine yönelik gerekçesi dikkate alındığında, CMK'nın 150. maddesinin 2 ve 3. fıkraları uyarınca hakkında müdafii görevlendirilmesinin zorunlu olduğunun gözetilmeyerek yargılamaya devamla yazılı şekilde karar verilmesi suretiyle savunma hakkının kısıtlanması,
+2-Yargıtay Ceza Genel Kurulunun 26.09.2017 tarih, 2017/16.MD-956 E. 2017/370 sayılı kararı ile onanarak kesinleşen Dairemizin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 Esas 2017/3 sayılı kararında; “Bylock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının her türlü şüpheden uzak, kesin kanaate ulaştıracak teknik verilerle tespiti halinde kişinin örgütle bağlantısını gösteren bir delil” olacağının kabul edildiği gözetilerek;
+Bylock kullanıcısı olduğunu kabul etmeyen sanığın, bylock uygulamasını kullandığının kuşkuya yer vermeyecek şekilde teknik verilerle tespiti halinde, bylock kullanıcısı olduğuna dair delilin atılı suçun vasfının tayini açısından belirleyici nitelikte olması karşısında, ilgili birimlerden getirtilecek ayrıntılı Bylock tespit ve değerlendirme raporunun CMK 217. maddesi uyarınca sanık ve müdafiine okunup diyecekleri sorulduktan sonra bir karar verilmesi; değerlendirme ve tespit tutanağının temin edilememesi halinde, operatör kayıtları ile eşleştirmesi yapılmak üzere Bilgi Teknolojileri ve İletişim Kurumundan getirtilen CGNAT kayıtları ve dosya içerisindeki HTS sonuçları karşılaştırılıp belirtilen hat üzerinden Bylock kullanan kişinin sanık olup olmadığı doğrultusunda bilirkişiden teknik rapor alınması,
+3-Uyap’ta oluşturulan örgütlü suçlar bilgi bankasında sanık hakkında bilgi ve beyan olup olmadığının araştırılması,
+Yukarıda belirtilen belgelerin CMK’nın 217. maddesi uyarınca duruşmada sanık ve müdafiine okunup diyeceklerinin sorulması ile tüm dosya kapsamının bir bütün halinde değerlendirilmesi suretiyle sanığın hukuki durumunun takdir ve tayini gerekirken yetersiz belgelere dayanarak eksik araştırma ile yazılı şekilde karar verilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Diyarbakır 5. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Gaziantep Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.12.2020 tarihinde oybirliğiyle karar verildi.
