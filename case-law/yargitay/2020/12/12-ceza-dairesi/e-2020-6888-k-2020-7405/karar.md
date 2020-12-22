@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2020/6888 E. , 2020/7405 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : CMK’nın 231/11. maddesi gereğince hükmün açıklanması ile TCK'nın 85/1, 62/1, 53/6, maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Taksirle öldürme suçundan sanık hakkında yapılan yargılama sonucunda, Türk Ceza Kanununun 85/1, 62, 53/6. maddeleri gereğince 1 yıl 8 ay hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Van 3. Asliye Ceza Mahkemesinin 08.11.2010 tarihli ve 2009/663 esas, 2010/297 sayılı kararının 25.01.2011 tarihinde kesinleşmesine müteakip sanığın denetim süresi içerisinde 31.03.2011 tarihinde 4733 sayılı yasaya muhalfet suçunu işlediği ve Muş 1. Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 03.11.2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Van 6. Asliye Ceza Mahkemesinin 09.02.2016 tarihli ve 2015/472 esas 2016/61 sayılı kararını kapsayan dosya incelendi.
+Olay günü saat 11.10 sıralarında, sanığın sevk ve idaresindeki kamyonet ile meskun mahalde, tek yönlü, 10.5 metre genişliğinde, asfalt kaplama, kuru, düz, eğimsiz yolda seyrederken istikametine göre yolun solundaki orta refüjden karşıya geçmek için yola giren yaya ...’e kamyonetinin sol ön köşesiyle çarptığı, kaza nedeniyle ...’ün öldüğü, kazanın meydana gelmesinde sanığın tali kusurlu olduğunun tespit edildiği olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusura, eksik incelemeye ve sair nedenlere ilişkin temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 22.12.2020 tarihinde oy birliği ile karar verildi.
