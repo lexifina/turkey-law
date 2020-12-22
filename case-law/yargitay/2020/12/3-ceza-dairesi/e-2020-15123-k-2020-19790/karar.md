@@ -1,0 +1,10 @@
+(Kapatılan)3. Ceza Dairesi 2020/15123 E. , 2020/19790 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanığın alkollü olduğunu, yaşananları hatırlamadığını, neden böyle bir şey yaptığını anlamadığını savunduğu, katılan ve tanık beyanları ile sanık savunmasından, katılandan kaynaklanan haksız bir eylemin bulunmadığı anlaşılmakla, sanık hakkında 5237 sayılı TCK'nin 29. maddesi uyarınca haksız tahrik hükümlerinin uygulanmamasında yerel mahkemenin delilleri tahlil ve takdirinde bir isabetsizlik görülmediğinden tebliğnamenin bu husustaki bozma düşüncesine iştirak edilmemiştir.
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+Neticeten "1 yıl 3 ay" hapis cezası ile cezalandırılan sanık hakkında, hükmolunan uzun süreli hapis cezasının ertelenmesi nedeniyle, 5237 sayılı TCK'nin 53/1. maddesindeki hak yoksunluklarının uygulanması gerektiği gözetilmeden, kısa süreli hapis cezasının ertelendiğinden bahisle, yasal olmayan gerekçe ile sanık hakkında TCK'nin 53/1. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden hak yoksunluğu kasıtlı suçtan verilen hapis cezasının kanuni sonucu olduğundan TCK'nin 53/1. maddesinin uygulanmasına yer olmadığına ilişkin fıkra hükümden çıkartılarak yerine "Hükmolunan uzun süreli hapis cezası ertelenen sanık hakkında, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı iptal kararı da gözetilerek TCK'nin 53/1. maddesindeki hak yoksunluklarının uygulanmasına," fıkrasının eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 22.12.2020 gününde oy birliğiyle karar verildi.
