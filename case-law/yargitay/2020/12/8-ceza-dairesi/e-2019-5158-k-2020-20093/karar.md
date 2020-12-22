@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2019/5158 E. , 2020/20093 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Sanığın üzerine atılı suçu öz kızına karşı, silah olduğu değerlendirilen sopa ile işlemesi karşısında, TCK'nın 3 ve 61. maddeleri gereğince temel ceza belirlenirken, aynı Kanunun 109/3-a-e maddesindeki birden fazla nitelikli halin gerçekleştiği gözetilerek, temel hapis cezasının alt sınırdan uzaklaşmak suretiyle tayin edilmesi gerektiğinin gözetilmemesi ve olay yeri görgü tespit tutanağına göre ihbar üzerine katılanların evine gidildiğinde jandarma ekibinin sanığı araması ve sanığın telefonda karakola geleceğini belirttikten sonra kızı mağdureyi serbest bıraktığı gözetilerek sanık hakkında aynı Kanunun 110. maddesinde düzenlenen etkin pişmanlık hükümlerinin uygulanmaması gerekirken yazılı şekilde hüküm kurulması suretiyle eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın mahkumiyete yeterli delil bulunmadığına ve lehe hükümlerin uygulanmadığına ilişkin temyiz itirazları yerinde görülmediğinden reddiyle hükümlerin ONANMASINA, 22.12.2020 gününde oybirliğiyle karar verildi.
