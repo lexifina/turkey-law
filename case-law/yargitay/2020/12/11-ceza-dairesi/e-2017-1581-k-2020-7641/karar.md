@@ -1,0 +1,17 @@
+11. Ceza Dairesi 2017/1581 E. , 2020/7641 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında, 2008, 2009, 2010 ve 2011 takvim yıllarında sahte fatura düzenleme suçundan açılan kamu davasında, sanığın suçlamaları kabul etmediğini, sahte fatura düzenlemediğini savunması ve sanık müdafii tarafından verilen dilekçelerde, sanığın kardeşini kaybetmesi nedeniyle şirketin idaresini ... isimli kişiye bıraktığını, söz konusu faturaların bu kişi tarafından düzenlendiğini, sanığın haberinin olmadığını beyan etmesi karşısında, gerçeğin kuşkuya yer vermeyecek şekilde tespit edilmesi bakımından,
+1- Sahte olduğu iddia edilen faturaların sanığa gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması, kendisine ait olmadığını söylemesi halinde ... isimli kişinin CMK’nin 48. maddesi uyarınca çekilme hakkı hatırlatılarak beyanına başvurulması ve faturaların bu şahsa da gösterilerek imza ve yazıların kendisine ait olup olmadığının sorulması,
+2- Tanığın da faturalardaki yazı ve imzaların kendisine ait olmadığını söylemesi halinde sanık ve tanığın temin edilecek yazı ve imza örnekleri ile faturalardaki yazı ve imzaların kime ait olduğu hususunda bilirkişi incelemesi yaptırılması,
+3- Faturalardaki yazı ve imzaların sanığa ya da tanığa ait olmadığının anlaşılması halinde ise;
+a) Faturaları kullandığı belirlenen mükellefler hakkında karşıt inceleme raporu düzenlenip düzenlenmediğinin ilgili vergi dairesinden sorulması, düzenlenmiş ise onaylı örneklerinin getirtilmesi,
+b) Aynı mükellefler hakkında dava açılıp açılmadığının araştırılması, dava açılmış ise dosyalarının getirtilip incelenerek ilgili belgelerin onaylı örneklerinin dosyaya alınması,
+c) Faturaları kullanan şirket yetkilileri veya kişilerin tanık sıfatıyla duruşmaya çağrılarak CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatıldıktan sonra sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıkları, sanığı tanıyıp tanımadıkları ve faturaların düzenlenmesi konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması,
+d) Faturaların gerçek alım satım karşılığı olup olmadığının belirlenmesi için; faturaları düzenleyen şirkete ait mal ve para akışını gösteren sevk ve taşıma irsaliyelerinin, teslim ve tesellüm belgelerinin, bedelinin ödendiğine ilişkin ticari teamüle uygun ve kanıtlama yeterliliği olan banka hesaplarının ve kasa mevcuduyla uyumlu geçerli belgelerin; faturaları kullananlara ait yeterli mal girişi veya üretimi olup olmadığına, faturalara konu ürünleri kullanabilecek kapasitede işletme hacmine ilişkin belgelerin getirtilmesi, daha sonra, sanık ile faturaları kullanan şirket ve mükelleflerin ticari defterleri ve belgeleri üzerinde karşılıklı bilirkişi incelemesi yaptırılması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile hükümler kurulması,
+4- Kabule göre de; 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafilerinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, 23/12/2020 tarihinde oy birliğiyle karar verildi.
