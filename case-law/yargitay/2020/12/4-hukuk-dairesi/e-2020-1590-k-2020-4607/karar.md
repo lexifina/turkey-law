@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2020/1590 E. , 2020/4607 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... ve diğerleri vekili Avukat ... tarafından, davalı ... aleyhine 04/02/2014 gününde verilen dilekçe ile trafik kazası sonucu ölüm nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 16/01/2018 günlü kararın Yargıtayca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyanın incelenmesinde; davanın, davacılar ... ve ... adına ... tarafından vesayeten düzenlenen vekaletnameye istinaden Avukat ... tarafından açıldığı, anılan davacıların gerekçeli kararın tebliği tarihi ve davacılar vekilinin temyiz tarihi itibarıyla on sekiz yaşını doldurarak reşit olduğu, ancak kararın tebliğinin yapıldığı aynı zamanda temyiz dilekçesi de veren Avukat ...’a asaleten verilmiş vekaletnamelerinin bulunmadığı anlaşılmaktadır.
+Şu durumda; gerekçeli kararın tebliğ edildiği ve temyiz dilekçesi veren Avukat ...’a davacılar ... ve ... tarafından asaleten verilen vekaletname olup olmadığının araştırılarak mevcut ise dosya içerisine alınması, şayet mevcut değil ise gerekçeli kararın davacı asıllara tebliğinin yapılması ve yasal temyiz süresi beklenildikten sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için dosyanın geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklandığı şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için, dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE 23/12/2020 gününde oy birliğiyle karar verildi.
