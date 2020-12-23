@@ -1,0 +1,21 @@
+9. Hukuk Dairesi 2017/18022 E. , 2020/19836 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi taraflar vekillerince istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+A-Davacı temyizi yönünden;
+5521 sayılı İş Mahkemeleri Kanunu'nun 5. maddesine göre iş mahkemesinden verilen kararlar tefhim ve tebliğ tarihinden itibaren 8 gün içinde temyiz olunabilir. Bu süre içinde temyiz dilekçesinin hakime havale edildikten sonra temyiz defterine kaydının yaptırılması ve harcının yatırılması gerekir. 6100 sayılı Hukuk Muhakemeleri Kanunu geçici 3. Madde 1. Fıkrasına göre; “Bölge adliye mahkemelerinin, 26/9/2004 tarihli ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2 nci maddesi uyarınca Resmî Gazete’de ilan edilecek göreve başlama tarihine kadar, mülga 1086 sayılı Kanunun temyize ilişkin yürürlükteki hükümlerinin uygulanmasına devam olunur.” 2. Fıkrasına göre; Bölge adliye mahkemelerinin göreve başlama tarihinden önce aleyhine temyiz yoluna başvurulmuş olan kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanunun 26/09/2004 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ilâ 454 üncü madde hükümlerinin uygulanmasına devam olunur.
+5521 sayılı İş Mahkemeleri Kanunu'nun 5.maddesine göre iş mahkemesinden verilen kararlar tefhim ve tebliğ tarihinden itibaren 8 gün içinde temyiz olunabilir. Bu süre içinde temyiz dilekçesinin hakime havale edildikten sonra temyiz defterine kaydının yaptırılması ve harcının yatırılması gerekir. Temyiz süresi içinde temyiz dilekçesi temyiz defterine kaydedilmiş, ancak harç yatırılmamış ise, harç ve temyiz giderlerinin yatırılması için ilgili tarafa Hukuk Usulü Muhakemeleri Kanunu’nun 434/3. Maddesi gereği 7 günlük kesin süre verilmesi gerekir. 8 günlük süre içinde temyiz edilmeyen(HUMK.432/4), temyiz defterine kaydı yapılmayan(HUMK. 434/2) veya verilen kesin süre içinde temyiz harç ve gideri yatırılmayan(HUMK. 434/3) kararlar kesinleşmiş olur.
+Somut uyuşmazlıkta, gerekçeli kararın davacı vekiline 30.06.2016 tarihinde tebliğ edildiği, davacı vekilinin kararı 11.07.2016 tarihli dilekçesi ile temyiz ettiği ve harcını da aynı tarihte yatırdığı, 5521 sayılı Yasanın 8. maddesindeki 8 günlük temyiz süresinin geçirildiği anlaşıldığından, davacı vekilinin temyiz talebinin süreden REDDİNE,
+B-Davalı temyizi yönünden;
+1-Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 13. maddesine göre, “(1) Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, davanın görüldüğü mahkeme için Tarifenin İkinci Kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla (yedinci maddenin ikinci fıkrası, dokuzuncu maddenin birinci fıkrasının son cümlesi ile onuncu maddenin son fıkrası hükümleri saklı kalmak kaydıyla,) Tarifenin üçüncü kısmına göre belirlenir. (2) Ancak hükmedilen ücret kabul veya reddedilen miktarı geçemez. ” hükmüne yer verilmiştir.
+Somut olayda, davanın red ile sonuçlanmasına rağmen davalı lehine vekalet ücreti takdir edilmesi gerekirken bu hususa dikkat edilmemesi hatalı olup, bozma sebebi ise de bu durum yeniden yargılamayı gerektirmediğinden hükmün 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438/7. maddesi uyarınca aşağıda belirtilen şekilde düzeltilerek onanması uygun bulunmuştur.
+Sonuç:
+Yukarıda açıklanan nedenlerle hüküm kısmına yeni bir bent eklenerek;
+“Davalı kendisini vekil ile temsil ettirdiğinden, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince belirlenen 1.800,00 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine,” bendinin yazılmasına, hükmün bu şekilde DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istek halinde ilgililere iadesine, 23.12.2020 gününde oybirliği ile karar verildi.
