@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2017/3841 E. , 2020/6261 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kadastro sonucu, ...,... Köyü çalışma alanında bulunan 105 ada 266 parsel sayılı 1.794.466,00 metrekare yüzölçümündeki taşınmaz hükmen; ...,... Mahallesi çalışma alanında bulunan 309 ada 308 parsel sayılı 2.117.850,00 metrekare yüzölçümündeki taşınmaz ise devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu belirtilerek ham toprak vasfıyla davalı ... adına tespit ve tescil edilmiştir. Davacı ..., irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak, çekişmeli taşınmazların bazı bölümlerinin tapu kayıtlarının iptali ve adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda 105 ada 266 parsel sayılı taşınmazın çekişmeli bölümleri hakkındaki davanın feragat nedeniyle; çekişmeli 309 ada 308 parsel sayılı taşınmazın çekişmeli bölümleri hakkındaki davanın ise esastan reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 23.12.2020 gününde oybirliği ile karar verildi.
