@@ -1,0 +1,22 @@
+11. Ceza Dairesi 2018/1554 E. , 2020/7675 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Beraat, mahkumiyet
+
+A-Sanık hakkında "2007 yılında sahte fatura düzenleme" suçundan kurulan beraat hükmüne yönelik katılan vekilinin temyiz nedenlerinin incelenmesi:
+Sanığa yüklenen suçun Kanun’daki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, en aleyhe kabulle 31.12.2007 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun’un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi gereğince DÜŞMESİNE,
+B-Sanık hakkında "2008 ve 2009 takvim yıllarında sahte fatura düzenleme" suçlarından kurulan mahkumiyet hükümlerine yönelik sanık müdafii ve katılan vekilinin temyiz nedenlerinin incelenmesi:
+Sanık hakkında 2008 ve 2009 yıllarında sahte fatura düzenleme suçunu işlediği iddiasıyla açılan kamu davasında; sanığın savunmasında, tır şoförü olarak çalıştığını, düzenlediği faturaların sahte olmadığını, bir kısım evraklarının ... isimli muhasebecisinde kaybolduğunu, bu şahıs tarafından sahte olarak düzenlenmiş olabileceğini, düzenlenen sahte belgelerle ilgisinin bulunmadığını beyan etmesi karşısında, maddi gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından;
+1- Sahte olarak düzenlendiği iddia olunan faturaların asıllarının, bu faturaları kullanan mükelleflerden veya bu mükelleflerin ve sanığın bağlı bulunduğu vergi dairesinden sorulmak suretiyle getirtilip sanığa gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması, kendisine ait olmadığını söylemesi halinde; ... isimli kişinin açık adres ve kimlik bilgilerinin tespitine çalışılarak, tespiti halinde CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi ve faturalar gösterilerek faturalardaki yazı ve imzaların kendisine ait olup olmadığının sorulması,
+2- ...'ün de faturalardaki yazı ve imzaların kendilesine ait olmadığını söylediği takdirde; yazı ve imza örnekleri temin edilerek, faturalardaki yazı ve imzaların sanığa veya bu kişiye ait olup olmadığı konusunda uzman bir kurum veya kuruluştan rapor alınması,
+3- Faturalardaki yazı ve imzaların sanığa veya ...'e ait olmadığının anlaşılması ya da ... isimli kişinin bulunamaması halinde ise;
+a) Ba-Bs formlarında tespit edilen faturaları kullanan mükellefler hakkında vergi inceleme raporu düzenlenip düzenlenmediğinin ilgili vergi dairesinden sorularak, düzenlenmiş ise onaylı örneklerinin getirtilmesi,
+b) Aynı mükellefler hakkında dava açılıp açılmadığının araştırılması; dava açılmış ise, dosyalarının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin çıkartılarak dosya içine konulması,
+c) Faturaları kullanan mükelleflerin, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının, sanığı tanıyıp tanımadıklarının ve faturaların alınması konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile mahkumiyet hükümleri kurulması,
+4- Kabule göre;
+a) Aynı takvim yılına ait birden fazla fatura düzenlenmesi hâlinde zincirleme suç hükümlerinin uygulanması gerektiği dikkate alınarak, sanık hakkında her bir yıl için TCK'nin 43. maddesinin 1. fıkrasının uygulanması gerektiğinin gözetilmemesi, yasaya aykırı,
+b) 5237 sayılı TCK’nin 53. maddesinin Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafii ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA,
+23.12.2020 tarihinde oy birliği ile karar verildi.
