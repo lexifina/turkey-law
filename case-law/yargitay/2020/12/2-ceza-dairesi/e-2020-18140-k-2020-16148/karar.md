@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2020/18140 E. , 2020/16148 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanığın temyiz isteminin, tarafına müdafii atanmaması nedeniyle savunma hakkının kısıtlandığı, masumiyet karinesi ve şüpheden sanık yararlanır ilkesi göz ardı edilerek kesin ve inandırıcı delil olmadan ceza verildiğine ilişkin olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Yargıtay Ceza Genel Kurulu’nun 22/11/2016 tarihli ve 2016/950 Esas, 2016/436 Karar sayılı kararı ile 5237 sayılı TCK'nın 142. maddesinde 6545 sayılı Kanun'un 62. maddesi ile yapılan ve 28/06/2014 tarihinde yürürlüğe giren değişiklik uyarınca, TCK'nın 142/2-h, 143. maddeleri gereğince cezalandırılması istemiyle yargılanan sanığa, 5271 sayılı CMK'nın 150/3. maddesi uyarınca zorunlu müdafii atanmasına gerek olmadığına karar verildiği de gözetildiğinde tebliğnamedeki bozma düşüncesine iştirak edilmemiş; sanık hakkında katılana yönelik eylemi sebebiyle hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, istinaf isteminin esastan reddine dair karar hukuka uygun bulunduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan İstanbul Bölge Adliye Mahkemesi 6. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, 23/12/2020 gününde oy birliğiyle karar verildi.
