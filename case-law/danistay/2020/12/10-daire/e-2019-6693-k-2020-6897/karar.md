@@ -1,0 +1,39 @@
+Danıştay 10. Daire Başkanlığı 2019/6693 E. , 2020/6897 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+ONUNCU DAİRE
+Esas No : 2019/6693
+Karar No : 2020/6897
+
+TEMYİZ EDEN (DAVALI) : … Valiliği /…
+
+KARŞI TARAF (DAVACI) : …
+VEKİLİ : Av. …
+
+İSTEMİN_KONUSU : … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ :
+Dava konusu istem: Manisa ilinde özel güvenlik görevlisi olarak görev yapan davacının, FETÖ/PDY terör örgütüne iltisaklı ve irtibatlı olduğunun tespit edildiğinden bahisle, özel güvenlik çalışma izni ve özel güvenlik kimlik kartının iptal edilmesine ilişkin … tarih ve …sayılı Manisa Valiliği İl Özel Güvenlik Komisyonu kararının iptali istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; davacının FETÖ/PDY terör örgütü ile iltisaklı olduğuna ilişkin bilgide yer alan, bir şirkette SGK kaydının olmasının, terör örgütleriyle veya Milli Güvenlik Kurulu'nca devletin milli güvenliğine karşı faaliyette bulunduğuna karar verilen yapı, oluşum veya gruplarla bağlantısı olduğunu ortaya koymadığı, bu yönde somut bir tespitin olmadığı ve davacı hakkında adli soruşturmanın bulunmadığı dikkate alındığında, mevcut durum itibariyle davacı hakkında herhangi bir olumsuz tespit olmadığı anlaşıldığından, davacının özel güvenlik çalışma izni ve özel güvenlik kimlik kartının iptal edilmesine ilişkin dava konusu işlemde hukuka uygunluk bulunmadığı gerekçesiyle iptaline karar verilmiştir.
+Bölge İdare Mahkemesi kararının özeti: … Bölge İdare Mahkemesi … İdari Dava Dairesince; istinaf başvurusuna konu … İdare Mahkemesi kararının hukuka ve usule uygun olduğu ve davalı tarafından ileri sürülen iddiaların söz konusu kararın kaldırılmasını sağlayacak nitelikte görülmediği belirtilerek 2577 sayılı İdari Yargılama Usulü Kanunu'nun 45. maddesinin 3. fıkrası uyarınca istinaf başvurusunun reddine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI: Davalı idare tarafından, özel güvenliğin kamu görevinin tamamlayıcısı niteliğinde olması nedeniyle, bu sektördeki FETÖ/PDY terör örgütü ile mücadele doğrultusunda, İl Emniyet Müdürlükleri tarafından gerekli araştırma ve incelemenin yapılması, araştırma neticesinde terör örgütüne bağlantısı tespit edilenler hakkında gerekli işlemleri başlatılması, kimlik kartlarının ve çalışma izinlerinin iptal edilmesi istendiği, güvenlik hizmetlerinin önem ve özelliği göz önüne alındığında kimlik kartlarının iptalinde hukuka aykırılık bulunmadığı ileri sürülmektedir.
+
+KARŞI_TARAFIN_SAVUNMASI: Davacı tarafından, savunma verilmemiştir.
+
+DANIŞTAY TETKİK HAKİMİ : …
+DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan Bölge İdare Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onuncu Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+HUKUKİ DEĞERLENDİRME :
+Bölge idare mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Davalı idarenin temyiz isteminin reddine,
+2. Dava konusu işlemin iptaline ilişkin … İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının ONANMASINA,
+3. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 50. maddesi uyarınca, bu onama kararının taraflara tebliğini ve bir örneğinin de … Bölge İdare Mahkemesi … İdari Dava Dairesine gönderilmesini teminen dosyanın … İdare Mahkemesine gönderilmesine, artan posta ücretinin istemi halinde davalıya iadesine, 23/12/2020 tarihinde kesin olarak oy birliğiyle karar verildi.
