@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2018/5 E. , 2020/4503 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki iflas davasının bozma ilamına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik verilen hükmün süresi içinde müdahiller Türkiye ... ile Yapı ve Kredi Bankası vekilince ayrı ayrı temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili, davalı şirket aleyhine kambiyo senetlerine mahsus iflas yolu ile takibe geçildiğini, iflas ödeme emrinin tebliğ edildiğini, takibe itiraz edilmediği gibi ödemede yapılmadığını ileri sürerek, davalı şirketin iflasına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemenin 14.11.2014 tarihli ve 2014/252E., 2014/481K. sayılı ilamı ile davanın kabulü ile davalı şirketin iflasına dair kararının bir kısım müdahiller vekillerince temyiz edilmesi üzerine Dairemizin 17.11.2016 tarihli ve 2016/4827 E., 2016/5095 K. sayılı ilamı ile iflas talebinin ilanına ilişkin metin içeriğinde duruşma gün ve saatine yer verilmemiş ve yargılama bu doğrultuda sürdürülerek hüküm kurulmuş olup, bu husus müdahillerin anılan düzenlemelerin öngördüğü adil yargılanma hakkının ihlâli ve hukuki dinlenme hakkının kısıtlanması sonucunu doğurduğu gerekçesiyle bozulmuştur. Mahkemece bozma ilamına uyularak yapılan yargılama sonucu davalı aleyhine iflas yoluyla icra takibi yapıldığı, ödeme emrinin davalı borçlu şirkete usulen tebliğ edilmesine rağmen borca itiraz edilmediği gibi borcun da ödenmediği, davalı şirket yetkilisinin davalı şirketin borca batık olması nedeniyle borcunu ödeyemeyeceğini ve bu nedenle depo emrine gerek olmadığı beyanı ettiği, bu nedenle depo emri çıkarılmayarak davalının iflasına karar verilmiştir;
+Kararı müdahiller .... vekili ve T. ... A.Ş. vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre müdahiller .... vekili ve T. ... A.Ş. vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle müdahiller .... vekili ve T. ... A.Ş. vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz eden müdahillerlerden alınmasına, kararın tebliğinden itibaren 10 gün içerisinde karar düzeltme yolu açık olmak üzere 23.12.2020 tarihinde oy birliğiyle karar verildi.
