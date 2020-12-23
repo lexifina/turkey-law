@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2020/6008 E. , 2020/5464 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık hakkında mala zarar verme suçu yönünden yapılan temyiz isteminin incelenmesinde;
+Hükmolunan cezanın miktarı ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizleri mümkün olmadığından, Bölge Adliye mahkemesince verilen temyiz isteminin reddine ilişkin 28.01.2020 tarihli, 2019/1038 E. 2019/2991 K. sayılı ek kararda bir isabetsizlik görülmediğinden, bu karara yönelik sanık müdafiinin temyiz itirazının reddiyle, temyiz isteminin reddine dair ek kararın ONANMASINA,
+II-Sanık hakkında konut dokunulmazlığını ihlal suçu yönünden yapılan temyiz isteminin incelenmesinde;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek Yargıtay Ceza Genel Kurulunun 2018/11-38 Esas ve 2018/113 Karar sayılı kararı gereğince de beraat kararının temyize tabi olduğu anlaşılmakla;sanık müdafiinin temyiz isteminin, beraat eden sanık lehine vekalet ücretine hükmedilmesi gerektiğine yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 13. maddesinin 5. fıkrası uyarınca, beraat eden ve kendisini vekil ile temsil ettiren sanık yararına hazine aleyhine maktu vekalet ücreti tayin olunması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5271 sayılı CMK'nın 302/2. maddesi gereğince istem gibi BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 303. maddesine göre düzeltilmesi mümkün olduğundan, hüküm tarihine göre 2.725.00 TL maktu vekalet ücretinin hazineden alınarak sanığa
+verilmesine karar verilmek suretiyle diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 23/12/2020 tarihinde oybirliği ile karar verildi.
