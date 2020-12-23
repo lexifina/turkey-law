@@ -1,0 +1,13 @@
+(Kapatılan)3. Ceza Dairesi 2020/11068 E. , 2020/20000 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanığa verilen cezanın türüne ve miktarına göre, sanık müdafiin duruşmalı inceleme talebinin 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 318. maddesine göre reddine karar verilerek yapılan incelemede;
+1) Sanık ... hakkında 6136 sayılı Kanun'a muhalefet suçundan kurulan hükmün açıklanmasının geri bırakılması kararına ilişkin sanık müdafiin temyiz sebeplerinin incelenmesinde;
+Yargıtay Ceza Genel Kurulunun 03.02.2009 gün 2009/13-12 sayılı kararı uyarınca, sanık hakkında 5271 sayılı CMK'nin 231. maddesi gereğince verilen hükmün açıklanmasının geri bırakılması kararının, aynı Kanun'un 231/12. maddesi uyarınca itirazı kabil olup temyizi mümkün bulunmadığından, itiraz mercii tarafından tetkik edilmek üzere, temyizen incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+2) Sanık ... hakkında katılan ...'e karşı kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafiin temyiz sebeplerinin incelenmesinde;
+Katılan hakkında düzenlenen adli raporlara göre, sanığın eylemi nedeniyle katılanın yaşamını tehlikeye sokan bir duruma, duyularından veya organlarından birinin işlevinin yitirilmesine, iyileşmesi olanağı bulunmayan bir hastalığa ve hayat fonksiyonlarını müştereken ağır 6. derecede etkileyen birden fazla kemik kırığına neden olacak şekilde yaralandığı olayda, birden fazla nitelikli halin ihlali ile atılı suçu işleyen sanık hakkında, suçun işleniş şekli, kastının yoğunluğu ve meydana gelen zararın ağırlığı dikkate alınarak, 5237 sayılı TCK'nin 61. maddesindeki ölçütler gereğince temel cezaya hükmedilirken, TCK'nin 3. maddesindeki cezada orantılılık ilkesi gereği, hakkaniyete uygun ve üst sınıra yakın şekilde ceza tayin edilmesi gerektiğinin gözetilmemesi suretiyle eksik ceza tayini, aleyhe temyiz olmadığından,
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de; infaz aşamasında dikkate alınabileceğinden, bu hususlar bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık müdafiin yerinde görülmeyen temyiz sebeplerinin reddiyle hükmün istem gibi ONANMASINA, 23.12.2020 gününde oy birliğiyle karar verildi.
