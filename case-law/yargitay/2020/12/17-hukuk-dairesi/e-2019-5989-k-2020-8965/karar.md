@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2019/5989 E. , 2020/8965 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki rücuen tazminat davası üzerine yapılan yargılama sonunda, kararda yazılı nedenlerle, davanın kabulüne ilişkin verilen hüküm, yasal süresi içerisinde davalı vekili tarafından temyiz edilmekle dosya incelendi, gereği düşünüldü;
+-K A R A R-
+Davacı vekili;dava dışı ...'a ait Dairenin 13/10/2012/2013 vade tarihleri arasında müvekkili şirketi nezdinde Konutlar İçin ... Güvence sigorta poliçesi ile sigortalandığını, 04/09/2012 tarihinde, apartman merdiven sahanlığından giren sular neticesinde sigortalı dairenin parkelerinde ve duvar boyalarında hasar meydana geldiğini, mevcut hasar neticesinde 14.866,82 TL hasar oluştuğunu ve hasar bedelinin sigortalıya ödendiğini, sigortalı ile müvekkil şirket arasında bir delil anlaşması mahiyetinde olan sigorta poliçesi umumi şartları ve TTK mad. 1481 amir hükümlerine göre müvekkil şirket hasar bedelini ödedikten sonra sigortalısının haklarına halef olduğunu,davalı şirketin sigortalı dairenin bulunduğu apartmanın sitenin maliki olması dolayısıyla meydana gelen hasardan sorumlu olduğunu beyanla, her türlü fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 14.866,82 TL tazminatın ödeme tarihi olan 10/10/2012 tarihinden itibaren yasal faizi ile davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili husumet itirazında bulunarak, davanın reddini savunmuştur.
+Mahkemece toplanan deliller ve tüm dosya kapsamına göre davanın kabulü ile 14.866,82 TL tazminatın,dava tarihinden itibaren işletilecek yasal faizi ile davalıdan tahsili ile davacıya ödenmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle, usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 760,55 TL kalan onama harcının temyiz eden davalıdan alınmasına 23/12/2020 gününde oybirliğiyle karar verildi.
