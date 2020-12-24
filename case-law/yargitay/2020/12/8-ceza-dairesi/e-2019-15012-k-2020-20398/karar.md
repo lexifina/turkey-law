@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2019/15012 E. , 2020/20398 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Tekerrüre esas adli sicil kaydı bulunan sanık hakkında TCK.nın 58. maddesinin uygulanmaması, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+İftira suçunun özel bir halini düzenleyen 5237 sayılı TCK.nın 268/1. maddesinde düzenlenen başkalarına ait kimlik veya kimlik bilgilerini kullanma suçunun oluşabilmesi için işlediği suç nedeniyle kendisi hakkında soruşturma ve kovuşturma yapılmasını engellemek amacıyla, başkasına ait kimlik veya kimlik bilgilerinin kullanılarak soruşturma ve kovuşturma işlemlerinin kimlik bilgileri verilen mağdur hakkında yapılmasına neden olunması gerektiği, bir adli soruşturma ya da kovuşturma işlemi olmaksızın kimlik bilgilerinin gizlenmesi amacıyla başkalarına ait kimlik bilgilerinin kullanılması ve verilen kimlik bilgilerine göre resmi belge düzenlenmesi halinde TCK.nın 206. maddesinde düzenlenen resmi belgenin düzenlenmesinde yalan beyan suçunu oluşturacağı; somut olayda sanığın trafik kuralı ihlali yaptığı için trafik polisleri tarafından durdurulduğu sırada Cumhuriyet Savcısı olan katılana ait kimliği kullanarak onun adına tutanak düzenlenmesine sebebiyet vermesi şeklindeki eyleminin TCK.nın 206. maddesinde tanımlanan "Resmi belgenin düzenlenmesinde yalan beyan" suçunu oluşturacağı, hukuki durumunun buna göre tayin ve takdiri gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nın 321. maddesi uyarınca BOZULMASINA, 24.12.2020 gününde oybirliğiyle karar verildi.
