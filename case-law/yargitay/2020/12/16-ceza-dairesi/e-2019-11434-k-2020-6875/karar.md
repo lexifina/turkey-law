@@ -1,0 +1,20 @@
+16. Ceza Dairesi 2019/11434 E. , 2020/6875 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Kırıkkale 1. Ağır Ceza Mahkemesinin 04.07.2018 tarih ve 2016/333 - 2018/183 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : 1-Sanıklar ...,. hakkında: TCK’nın 314/2, 53/1, 58/9, 62/1, 63 ve 3713 sayılı
+Kanunun 5/1 maddeleri gereğince verilen mahkumiyet kararlarına yönelik istinaf başvurularının esastan reddi,
+2-Sanık ..., .... hakkında: Kırıkkale 1. Ağır Ceza Mahkemesinin 04.07.2018 tarih ve 2016/333 esas, 2018/183 karar sayılı hükmünün
+kaldırılarak; TCK’nın 314/2, 221/4-2.cümle, 221/5,62/1, 53/1, 58/9, 63 ve 3713 sayılı Kanunun 5/1 maddeleri gereğince ayrı ayrı mahkumiyet
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre yapılan temyiz incelemesi sonunda dosya incelenerek gereği düşünüldü;
+Hükmedilen cezanın süresine göre, koşulları bulunmadığından sanıklar müdafilerinin duruşmalı inceleme istemlerinin CMK'nın 299. maddesi uyarınca REDDİNE,
+İlk Derece Mahkemesince Kale Feza Eğitim Hizmetleri AŞ ile Kale Maltepe Eğitim Hizmetleri AŞ’nin malvarlıkları ve alacaklarının müsaderesine yönelik karara konu dosyada yapılan yargılamadan şirket ortaklarının ve pay sahiplerinin haberdar edilmediği gibi verilen kararın ilgililerine de tebliğ edilmediği bu sebeple kararın istinafa konu edilmediği ve dolayısıyla temyiz incelemesi de yapılamayacağı cihetle; İlk Derece Mahkemesince müsadereye ilişkin kararın ilgililere tebliği ile gereğine tevessül edilmesi mahallinde mümkün görülmüş, belirtilen sebeplerle de hükümde yer alan müsadereye ilişkin karar inceleme dışı tutularak, sanıklar hakkında silahlı terör örgütüne üye olma suçundan kurulan hükümlere hasren yapılan incelemede;
+Sanıklardan ... hakkında silahlı terör örgütü üyeliği suçundan verilen 3 yıl 5 ay 7 gün hapis cezasına yönelik olarak ceza miktarı bakımından yapılan değerlendirmede, 24.10.2019 tarihinde yürürlüğe giren 7188 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Yapılan Değişiklik Yapılmasına Dair Kanun ile 5271 sayılı Ceza Muhakemesi Kanunun 286'ncı maddesine eklenen 3'üncü fıkrada, TCK'nın 314'üncü maddede düzenlenen "silahlı örgüt suçu" kapsamında kurulan "beş yıl veya daha az hapis cezasını gerektiren mahkumiyet hükümlerinin" temyiz kapsamına dahil olduğu anlaşılmakla, söz konusu yasal düzenlemeden önce 04.09.2019 tarihinde Ankara Bölge Adliye Mahkemesi 4. Ceza Dairesi tarafından verilen 2018/3207 - 2019/458 sayılı temyiz isteminin reddine dair ek karar kaldırılarak yapılan incelemede;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Dairemizin birleşen 2020/833 Eas sayılı dosyası ile 2019/11508 Esas sayılı dosya ile birlikte yapılan temyiz incelemesi sonucunda;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanıklar ... ve ... ile sanıklar müdafilerinin temyiz dilekçelerinde ileri sürdükleri nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükümlerin ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun
+304. maddesi uyarınca dosyanın Kırıkkale 1. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Ankara Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.12.2020 tarihinde oybirliğiyle karar verildi.
