@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/5168 E. , 2020/14355 K.
+
+"İçtihat Metni"Tehdit ve hakaret suçlarından sanık ... hakkında yapılan yargılama sırasında; ... 13. Asliye Ceza Mahkemesiyle ... 27. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 13. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 27. Asliye Ceza Mahkemesinin 14/10/2019 gün ve 2019/95 E. 2019/326 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 24/12/2020 tarihinde oy birliğiyle karar verildi.
