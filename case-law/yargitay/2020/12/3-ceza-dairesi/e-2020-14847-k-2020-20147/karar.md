@@ -1,0 +1,13 @@
+(Kapatılan)3. Ceza Dairesi 2020/14847 E. , 2020/20147 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanıklar hakkında katılan ...'a karşı kasten yaralama ve mala zarar verme suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz sebeplerinin incelenmesinde;
+Sanıklar hakkında kasten yaralama suçundan hüküm kurulurken uygulama maddesi olan TCK'nin 87/3 maddesinin gösterilmemesi, mahallinde düzeltilmesi mümkün yazım eksiliği olduğundan bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanıkların yerinde görülmeyen temyiz sebeplerinin reddiyle hükümlerin istem gibi ONANMASINA,
+2) Sanıklar hakkında katılan ...'a karşı kasten yaralama suçundan kurulan mahkumiyet hükümlerine yönelik temyiz sebeplerinin incelenmesinde;
+a) Sanıklar hakkında katılan ...'a karşı 5237 sayılı TCK'nin 86/2 maddesi gereğince basit kasten yaralama suçu ile katılan ...'a karşı 5237 sayılı TCK’nin 86/1,87/3 maddeleri gereğince nitelikli yaralama ve 151/1. maddesi gereğince mala zarar verme suçlarından kamu davaları açıldığı, suç tarihinde atılı suçların uzlaşma kapsamında bulunmadığı anlaşılmış ise de, 5271 sayılı CMK'nin 253/3. maddesinin 2. cümlesinin 24.10.2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanun ile yapılan değişiklik ile uzlaştırma kapsamına giren bir suçun, bu kapsama girmeyen bir başka suçla aynı mağdura karşı işlenmiş olması hâlinde uzlaşma hükümlerinin uygulanamayacağı farklı mağdura karşı işlenmiş olması halinde uzlaşmanın mümkün olabileceği hükmünün de getirilmiş olması karşısında, sanıklar ile katılan ... arasında 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince yeniden uzlaştırma işlemi yapılması için dosyanın uzlaştırma bürosuna gönderilmesi, uzlaştırma girişiminin başarısızlıkla sonuçlanması halinde yargılamaya devamla hüküm kurulması lüzumu,
+b) Sultandağı İlçe Devlet Hastanesi ve Afyonkarahisar Adli Tıp Şube Müdürlüğünün raporları doğrultusunda katılan ...'ın kesin raporu alınmadan eksik inceleme ile yazılı şekilde hükümler kurulması,
+Bozmayı gerektirmiş, sanıkların temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükümlerin bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, CMUK'un 326/son maddesi gereğince sanıkların kazanılmış hakkının dikkate alınmasına, 24.12.2020 gününde oy birliğiyle karar verildi.
