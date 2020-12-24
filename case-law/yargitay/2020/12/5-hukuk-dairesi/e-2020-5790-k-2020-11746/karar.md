@@ -1,0 +1,17 @@
+5. Hukuk Dairesi 2020/5790 E. , 2020/11746 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 02/03/2020 gün ve 2019/11214 Esas - 2020/3619 Karar sayılı ilama karşı taraf vekillerince verilen dilekçeler ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+- K A R A R -
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkin davanın, verilen süreler içinde fark kamulaştırma bedelinin davacı idare tarafından depo edilmemesi nedeniyle reddine dair karar, taraf vekillerinin temyizi üzerine onanmış; bu karara karşı, taraf vekillerince karar düzeltme isteminde bulunulmuştur.
+Dosyada bulunan kanıt ve belgelere, Yargıtay ilamında yazılı gerekçelere göre davalı vekilinin tüm, davacı idare vekilinin ise aşağıdaki bendin kapsamı dışında kalan sair karar düzeltme istekleri HUMK’un 440.maddesinde yazılı nedenlerden hiçbirisine uymadığından yerinde değildir. Ancak;
+Davacı idare tarafından ilk kararla depo edilen bedelin, davalı tarafça bankadan çekilmesine kadar varsa işlemiş olan mevduat faiziyle birlikte davacı idareye ödenmesine karar verilmesi gerekirken, yazılı şekilde hüküm kurulduğu bu kez yapılan incelemede anlaşıldığından;
+Davacı idare vekilinin bu yöne ilişkin karar düzeltme isteminin kabulü ile Dairemizin 02/03/2020 tarihli ve 2019/11214 Esas - 2020/3619 Karar sayılı onama kararının kaldırılmasına karar verildikten sonra yapılan incelemede;
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, uyulan bozma ilamı uyarınca inceleme ve işlem yapılarak belirlenen fark kamulaştırma bedelinin verilen süreler içinde davacı idare tarafından depo edilmemesi nedeniyle davanın reddine karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Davalı vekilinin tüm, davacı idare vekilinin sair temyiz itirazları bozma ile kesinleşen yönlere ilişkin olduğundan yerinde değildir. Ancak;
+Davacı idare tarafından ilk kararla depo edilen bedelin, davalı tarafça bankadan çekilmesine kadar varsa işlemiş olan mevduat faiziyle birlikte davacı idareye ödenmesine karar verilmesi gerekirken, yazılı şekilde hüküm kurulması,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının 4. paragrafında yer alan (davalıdan alınarak davacıya iadesine) ibaresinin hükümden çıkartılmasına, yerine (davalı tarafından bankadan çekilmesine kadar varsa işlemiş mevduat faizi ile birlikte davalıdan alınarak davacı idareye verilmesine) cümlesinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davacı idare harçtan muaf olduğundan harç alınmamasına, davalıdan peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, peşin alındığından harç alınmasına yer olmadığına, H.U.M.K’nun 442. maddesi gözönünde bulundurularak takdiren 450,00-TL. para cezasının karar düzeltme isteyen davalıdan alınarak Maliye Hazinesine gelir kaydedilmesine, 24/12/2020 gününde oybirliğiyle karar verildi.
