@@ -1,0 +1,6 @@
+4. Ceza Dairesi 2020/19374 E. , 2020/21465 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Tebliğname tarihine, temyizin kapsamına, 6572 sayılı Kanun’un 27. maddesi ile değişik Yargıtay Kanunu’nun geçici 14. maddesi uyarınca Yargıtay Büyük Genel Kurulu’nca kabul edilen 2019/1 sayılı işbölümü kararının ceza daireleri iş bölümüne ilişkin ortak hükümlerinin 8. fıkrasının ikinci paragrafında yer alan “Temyiz kanun yoluna tabi olmaması nedeniyle ilk bakışta reddedilecek temyiz talepleri görevli dairenin belirlenmesinde göz önünde bulundurulmaz.” hükmü uyarınca, suç işlemek amacıyla örgüt kurma suçundan verilen beraat kararlarına yönelik temyiz talebinde bulunan katılan ... Bakanlığı vekilinin suçtan doğrudan doğruya zarar görmemesi nedeniyle suç işlemek amacıyla örgüt kurma suçu yönünden davaya katılma hakkı bulunmadığı ve Kanun yoluna başvurmak hak ve yetkisinin bulunmadığı anlaşıldığından, incelenen dosya içeriğine göre, işin incelenmesi Yüksek (12.) Ceza Dairesi’nin görevine girdiğinden Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine 24/12/2020 tarihinde oy birliğiyle karar verildi.
