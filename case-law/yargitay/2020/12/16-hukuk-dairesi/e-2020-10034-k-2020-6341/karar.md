@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2020/10034 E. , 2020/6341 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kadastro sonucu, ... İlçesi ... Köyü çalışma alanında bulunan temyize konu 126 ada 5 ve 184 ada 7 parsel sayılı 1.559,35; 18.225,48 metrekare yüzölçümündeki taşınmazlar, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... ve müşterekleri adına tespit ve tescil edilmiştir. Davacı ..., çekişmeli taşınmazların müşterek muristen intikal ettiği ve mirasçılar arasında terekenin taksim edilmediği iddiasına dayanarak, miras payı oranında tapu kayıtlarının iptali ile bu payın adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, 126 ada, 5 ve 184 ada 7 parsel sayılı taşınmazların tapu kayıtlarının iptali ile; taşınmazların her biri ayrı ayrı 600 pay kabul edilerek, 60/600 payın davacı ..., 540/600 payın ise tapu kayıt malikleri adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı ... ve ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenlerden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 24.12.2020 gününde oybirliği ile karar verildi.
