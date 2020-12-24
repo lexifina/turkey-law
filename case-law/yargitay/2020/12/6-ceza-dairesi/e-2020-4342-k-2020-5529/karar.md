@@ -1,0 +1,6 @@
+6. Ceza Dairesi 2020/4342 E. , 2020/5529 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık ..., ..., ..., ... hakkında, suç tarihinde aynı yerde müşteki ...’e karşı gerçekleştirdikleri eylemler nedeniyle Saruhanlı Asliye Ceza Mahkemesinin 01.10.2015 tarih, 2015/602 Esas ve 2015/724 Karar sayılı kararı ile mahkumiyetine karar verildiği, temyiz istemi üzerine dosyanın Yargıtay'a gönderildiği ve UYAP üzerinden yapılan incelemede Yüksek 2. Ceza Dairesi’nin 12.02.2020 gün ve 2019/13956, 2020/2464 E.K. sayılı ilamı ile incelenip karar verildiği, sanıkların incelemeye konu açılan dava ile müşteki ...’e karşı aynı gün ve bölgede gerçekleştirdikleri eylemler nedeniyle açılan dava davanın tanıklarının ve delillerinin aynı olması nedeniyle aralarında hukuki ve fiili bağlantı bulunduğunun anlaşılması karşısında, içtihat birliğinin sağlanması amacıyla, sanıklar hakkındaki Saruhanlı Asliye Ceza Mahkemesi'nin 12.01.2016 tarih, 2015/600 Esas ve 2016/3 Karar sayılı ilamının da temyiz incelemesinin Yargıtay 2. Ceza Dairesi'nce yapılması gerekmesine göre, işin incelemesi Yüksek 2. Ceza Dairesi'nin görevine girdiğinden Dairemizin GÖREVSİZLİĞİNE, dosyanın adı geçen Daireye gönderilmesine, 24.12.2020 gününde oy birliğiyle karar verildi.
