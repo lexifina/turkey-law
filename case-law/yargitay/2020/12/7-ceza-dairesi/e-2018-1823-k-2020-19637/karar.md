@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2018/1823 E. , 2020/19637 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1. 5809 sayılı Yasaya muhalefet suçundan kurulan mahkumiyet hükmünün incelenmesinde;
+a) Sanık hakkında 5809 sayılı Yasaya muhalefet suçundan açılmış bir dava olmadığı halde yazılı şekilde hüküm kurulması,
+Kabule göre;
+Sanıkta ele geçen 17 adet cep telefonunun imei numaralarının klonlu olması nedeniyle ayrıca 5809 sayılı Yasaya muhalefet suçundan cezalandırılmasına karar verilmiş ise de , sanığın aşamalardaki savunmalarında; suça konu cep telefonlarını mevcut halleriyle başka şahıslardan satın aldığını, kaçak olduklarını bildiğini ancak klonlu olduklarını bilmediğini belirtmesi karşısında, sanığın savunmalarının aksine ele geçen cep telefonlarının elektronik kimlik bilgilerini yeniden oluşturduğuna, değiştirdiğine, kopyalayıp çoğalttığına veya dağıtımını yaptığına, bu amaçla oluşturulmuş yazılım, araç ve gereçleri ithal edip dağıtımını, tanıtımını yaptığına, bu araç ve gereçler ile yazılımını bulundurduğuna ve bu suretle atılı 5809 sayılı Yasaya muhalefet suçunu işlediğine dair her türlü şüpheden uzak kesin ve inandırıcı delil bulunmadığı dikkate alınarak, beraati yerine yazılı şekilde mahkûmiyetine karar verilmesi,
+Yasaya aykırı, sanığın ve o yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA,
+2. 5607 sayılı Yasaya muhalefet suçundan kurulan mahkumiyet hükmünün incelenmesinde;
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine
+aynı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+Bozmayı gerektirmiş, sanığın ve o yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 24/12/2020 tarihinde oy birliğiyle karar verildi.
