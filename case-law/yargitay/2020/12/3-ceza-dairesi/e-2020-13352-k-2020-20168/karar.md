@@ -1,0 +1,10 @@
+(Kapatılan)3. Ceza Dairesi 2020/13352 E. , 2020/20168 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+1) Sanığın adli sicil kaydında tekerrüre esas olabilecek başka sabıkasının bulunmadığı da gözetildiğinde, tekerrüre esas alınan Erzurum 1. Asliye Ceza Mahkemesinin 25.09.2014 tarihli, 2014/155 Esas - 2014/498 Karar sayılı ilamı ile sanık hakkında 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun 3/18. maddesi gereğince ''2 ay 6 ay hapis ve 80 TL adli para cezasına'' hükmedildiği anlaşılmakla, 15.04.2020 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanunu'nun 63. maddesi ile 5607 sayılı Kaçakçılıkla Mücadele Kanunu'na eklenen geçici 12. maddesindeki ''(1) Haklarında hüküm verilmiş olup da dosyası infaz aşamasında olanlar, bu maddenin yürürlüğe girdiği tarihten itibaren doksan gün içinde suç konusu eşyanın gümrüklenmiş değerinin iki katı kadar parayı Devlet Hazinesine ödedikleri takdirde Kanun'un 5 inci maddesinin ikinci fıkrasının (b) bendinde bu maddeyi ihdas eden Kanun'la yapılan düzenlemeden faydalanabilir.'' düzenlemesi gereğince, öncelikle uyarlama yargılaması yapılıp yapılmadığı mahkemesinden araştırılarak sonucuna göre sanık hakkında 5237 sayılı TCK'nin 58. maddesinde düzenlenen tekerrür hükümlerinin uygulanıp uygulanmayacağının değerlendirilmesi lüzumu,
+2) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas- 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafii ve katılan vekilinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 24.12.2020 gününde oy birliğiyle karar verildi.
