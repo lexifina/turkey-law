@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2020/595 E. , 2020/4620 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... ve diğerleri vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 05/06/2007 gününde verilen dilekçe ile muvazaa nedeniyle tapu iptal ve tescili istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 26/09/2013 günlü kararın Yargıtayca incelenmesi davalı ... vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik görülmemesine, özellikle tarafların murislerinin 21/03/1996 tarihinde vefat ettiği; vasiyetname 1996 tarihinde açıldığı, 743 sayılı Medeni Kanunun uygulanacağı ve vasiyetnamenin iptali istenmediğinden vasiyet geçerliliğini koruduğundan 2006 tarihinde yapılan satış işlemi vasiyete aykırı yapıldığı anlaşılmakla yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 24/12/2020 gününde oy birliğiyle karar verildi.
