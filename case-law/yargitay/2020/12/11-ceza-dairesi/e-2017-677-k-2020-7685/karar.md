@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/677 E. , 2020/7685 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belge gizleme
+HÜKÜM : Beraat
+
+Defter, kayıt ve belgeleri gizleme suçunun, varlığı noter tasdik kayıtları veya sair suretlerle sabit ve saklama mecburiyeti bulunan defter ve belgelerin vergi incelemesine yetkili kimselere ibraz edilmemesi ile oluştuğu, defter ve belgeleri saklama sorumluluğunun mükellef sanığa ait olduğu, 213 sayılı VUK’nin 253. maddesi uyarınca defter ve belgelerin ait olduğu yılı takip eden takvim yılından başlamak üzere 5 yıl saklama ve istendiğinde ibraz edilme zorunluluğu bulunduğu, somut olayda da; 2009 yılına ait defter ve belgelerin istendiği yazının ikamet adresinde 22/05/2013 tarihinde sanığın eşi ...’a usulüne uygun olarak tebliğ edildiği halde, sanığın defter ve belgelerini ibraz etmediği, sanık eşinin tebligattan kendisini haberdar etmediğini, bu nedenle defter ve belgeleri ibraz edemediğini savunmuş, tanık sıfatıyla beyanına başvurulan ve yeminsiz dinlenen eşi ...’ da savunmayı destekler nitelikte beyanda bulunmuş ise de savunmanın yasanın aradığı anlamda kastı kaldıran mücbir sebep oluşturmadığı gözetilmeden, sanığın tüm unsurları itibarıyla oluşan "defter, kayıt ve belgeleri gizleme" suçundan mahkumiyeti yerine, savunma ile sanığın eşi olan tanık anlatımına itibar etmek suretiyle beraat hükmü kurulması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 24.12.2020 tarihinde oy birliği ile karar verildi.
