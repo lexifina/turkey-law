@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2020/2411 E. , 2020/7835 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Düşme
+
+Bozmaya uyularak yapılan yargılamada, 213 sayılı Kanun'un 367. maddesine göre dava şartı olan mütalaa yokluğu nedeniyle düşme kararı verilmişse de; zamanaşımının olumsuz bir muhakeme şartı olarak kovuşturmaya engel olduğu gözetilerek, sanığa yüklenen 2005, 2006 takvim yıllarında sahte fatura düzenleme suçlarının kanunda gerektirdiği cezasının üst sınırına göre 5237 sayılı TCK'nin 66/1-e, 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımı süresinin suç tarihlerinden hüküm tarihine kadar gerçekleşmesi nedeniyle sanık hakkında açılan kamu davalarının düşmesine karar verilmesi gerektiği gözetilmeden, yargılamaya devam olunarak hüküm kurulmasının yasaya aykırı olduğu; 2007 takvim yılı açısından ise dava zamanaşımı süresinin suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin, 5320 sayılı Kanun’un 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davalarının, gerçekleşen zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8 maddesi uyarınca DÜŞMESİNE, 24.12.2020 tarihinde oy birliği ile karar verildi.
