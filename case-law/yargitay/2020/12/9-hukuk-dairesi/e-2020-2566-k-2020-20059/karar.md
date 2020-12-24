@@ -1,0 +1,10 @@
+9. Hukuk Dairesi 2020/2566 E. , 2020/20059 K.
+
+"İçtihat Metni"BÖLGE ADLİYE MAHKEMESİ : ... Hukuk Dairesi
+DAVA TÜRÜ : TAZMİNAT
+
+Taraflar arasında görülen dava sonucunda verilen kararın, süresi içinde davacı vekilince duruşmalı olarak istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 06/10/2020 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davacı adına vekili Avukat... ile karşı taraf adına vekili Avukat ... geldiler. Duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek Tetkik Hakimi tarafından düzenlenen rapor sunuldu, dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Yukarıda Mahkemesi, tarihi, esas ve karar numarası yazılı kararın temyiz incelemesine ilişkin olarak, tetkikine ihtiyaç duyulduğundan; “... Ağır Ceza Mahkemesi 2009/24 esas 2009/127 karar numaralı dosyasının veya onaylı örneğinin, davacı tarafından dosyaya ibraz edilen, ... A.Ş. Teftiş Kurulu Başkanlığının 21/07/2008 tarih ve 2008/211 sayılı Soruşturma Raporunun kapsamında alınan ve raporun ilişiğinde bulunduğu belirtilen ancak dosyada bulunmayan, a-)davalı ...'ın ifadesi, ek ifadesi (İlişik: 20-20/9), b-)Yüzleştirme tutanağı (İlişik: 21-21/8), c-) Şube müdürü ...'ın ifadesi (ilişik: 22-22/2) ile davalının görev ve yetkilerini gösterir görev tanımı ve ilgili tüm belgelerin” temin edilerek Dairemize gönderilmesi, talep edilmiştir.Dairemizin 12/10/2020 tarihli dosyada eksikliğin giderilmesi müzekkeresi üzerine mahkemece 2009/24 esas sayılı dosyanın onaylı örneği gönderildiği belirtilerek Uyap üzerinden bir kısım belgeler gönderilmiş ise de anılan dosyanın fiziken gönderilmediği ve 12/10/2020 tarihli müzekkerede belirtilen diğer eksikliklerin ikmal edilmediği anlaşılmış olup ... Ağır Ceza Mahkemesi 2009/24 esas 2009/127 karar numaralı dosyasının veya onaylı örneğinin, fiziken celbi ile belirtilen diğer eksikliklerin tamamlanarak Dairemize gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 24/12/2020 gününde oybirliği ile karar verildi.
