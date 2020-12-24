@@ -1,0 +1,6 @@
+(Kapatılan)17. Hukuk Dairesi 2019/4830 E. , 2020/9141 K.
+
+"İçtihat Metni"
+Asıl ve Birleşen davacı ... ile Asıl ve Birleşen davalılar ..., ..., İhbar olunan Türkiye Genel Sigorta A.Ş. aralarındaki dava hakkında ... 3. Asliye Hukuk Mahkemesinden verilen 8/4/2016 gün ve 2011/108-2016/402 sayılı hükmün Dairenin 29/04/2019 gün ve 2016/10727-2019/5194 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde asıl ve birleşen davacı ve davalılar vekilleri tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.'nın geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK.'nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 465,00'er TL para cezasının asıl ve birleşen davacı ve davalılardan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 20,80 TL kalan red harcının karar düzeltme isteyen davacıdan alınmasına, ve aşağıda yazılı 71,70 TL fazla alınan tashihi karar peşin harcının karar düzeltme isteyen davalılara geri verilmesine, 24/12/2020 tarihinde oybirliğiyle karar verildi.
