@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2020/4846 E. , 2020/20391 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Gereği görüşülüp düşünüldü:
+Sanık hakkında “kumar oynanması içir yer ve imkan sağlama” suçundan yapılan yargılama sonunda; 5237 sayılı TCK.nın 228/1, 62. maddeleri uyarınca 25 gün hapis ve 4 gün adli para cezası ile cezalandırılmasına karar verilmiş, TCK’nın 50/1-a ve 52/2. maddeleri uyarınca 750,00-TL ve120-TL adli para cezası ile mahkumiyetine dair İstanbul (Kapatılan) 74. Asliye Ceza Mahkemesince verilen 05.02.2015 gün ve 2014/592 Esas 2015/264 Karar sayılı hükmün sanık tarafından temyizi üzerine, Dairemizin 18.06.2020 gün ve 2018/1603 Esas, 2020/13805 Karar sayılı bozma ilamına karşı, Yargıtay Cumhuriyet Başsavcılığının 22.07.2020 gün ve KD-8-2015/206180 sayılı itiraznamesi ile itiraz edilmesi üzerine dosya Daireye gönderilmekle, itirazın kabulu ile gereği düşünüldü;
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, kararın usul ve yasaya aykırı olduğuna, işyeri sahibi olmadığına, kumar oynandığından haberi olmadığına ilişkin ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 24.12.2020 gününde oybirliğiyle karar verildi.
