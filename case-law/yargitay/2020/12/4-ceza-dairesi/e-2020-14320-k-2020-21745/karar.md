@@ -1,0 +1,23 @@
+4. Ceza Dairesi 2020/14320 E. , 2020/21745 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İş ve çalışma hürriyetinin ihlali
+HÜKÜM : Mahkumiyet
+
+KARAR
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi, kararın niteliği ve suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak,
+1- İş ve çalışma hürriyeti, bireyin gelir elde etmek amacıyla, mal ve hizmet üreterek, serbestçe çalışma, sözleşme yapma ve teşebbüs kurma hakkı olarak tanımlanmaktadır. TCK'nın 117/1. maddesinde düzenlenen iş ve çalışma hürriyetini ihlali suçu ile korunan hukuki yarar, bireyin her türlü baskıdan uzak, üçüncü kişilerin olumsuz müdahalelerine uğramadan serbestçe çalışabilmesidir. İş ve çalışma hürriyetini ihlali suçunun oluşabilmesi için, mağdura karşı cebir, tehdit kullanılması ya da bir başka hukuka aykırı bir davranışla, çalışma hürriyetinin ihlal edilmesi gerekir. Ayrıca çalışma özgürlüğünün korunabilmesi için, özgürlüğün meşru, yasal bir faaliyet ile ilgili olması gereklidir.
+Mezarlık Yerlerinin İnşaası ile Cenaze Nakil ve Defin İşlemleri Hakkında Yönetmelik’in “cenaze nakil araçlarının temini” başlıklı 29. maddesinde, “cenazelerin kolayca ve usulü dairesinde belediye sınırları içinde nakline nezaret ve bu hususta gerekli cenaze nakil aracı, tabut ve benzeri donanımın temini belediyelerin görevidir. Belediyeler, bu görevlerini kendileri veya izin verecekleri özel şirketler vasıtasıyla yerine getirirler. Genel araçların cenaze nakli veya cenaze nakline mahsus araçların diğer amaçlarla kullanılması yasaktır.” şeklinde düzenleme mevcuttur. Bu düzenleme ve dosyadaki bilgiler ışığında, katılan tarafından yerine getirilen cenaze nakil işleminin yasal olup olmadığının araştırılmasından sonra sonucuna göre sanığın eyleminin kasten yaralama suçunu oluşturup oluşturmadığı değerlendirilmeden iş ve çalışma hürriyetinin ihlali suçundan hüküm kurulması,
+2- Kabule göre de,
+a) Sanığın iş ve çalışma hürriyetinini ihlali eylemini silahtan sayılan silikon tabancasıyla işlemesine karşın TCK’nın 119/1-a maddesi uyarınca artırım yapılmaması,
+b) Soruşturma aşamasında kasten yaralama suçundan uzlaşma teklif formu düzenlendiği ancak iş ve çalışma hürriyetinin ihlali suçundan uzlaşmanın sorulmadığı anlaşıldığından; CMK’nın 253 ve 254. maddeleri uyarınca, uzlaştırma hükümlerinin uygulanması ve sonucuna göre sanığın hukuksal durumunun belirlenmesi gerektiğinin gözetilmemesi,
+c) 17/10/2019 gün ve 7188 sayılı Kanun'un 24. maddesi ile 5271 sayılı CMK'nın 251. maddesinde Basit Yargılama Usulü düzenlenmiştir.
+Ancak bu düzenlemenin uygulanmasıyla ilgili olarak, 7188 sayılı Kanun'un 31. maddesiyle, 5271 sayılı CMK'ya eklenen geçici 5. maddenin (d) bendi ile; "01/01/2020 tarihi itibariyle kovuşturma evresine geçilmiş, hükme bağlanmış veya kesinleşmiş dosyalarda seri muhakeme usulü ile basit yargılama usulü uygulanmaz" hükmü getirilmiştir.
+Konuyu somut norm denetimi yoluyla inceleyen Anayasa Mahkemesi (25/06/2020, 2020/16, 2020/33; R.G. 19/08/2020, Sayı: 31218), sözü geçen geçici 5/d maddesindeki hükmün, "kovuşturma evresine geçilmiş" ibaresinin aynı bentte yer alan, "basit yargılama usulü" yönünden Anayasa'nın 38. maddesine aykırı görerek iptaline karar vermiştir.
+Anayasa Mahkemesi kararında, hükme bağlanmış dosyalarla ilgili iptale karar verilmemiş ise de, 5271 sayılı Kanun'un 2/1-(f) maddesince hükme bağlanmış dosyalarla ilgili olarak kovuşturma evresinin kesinleşmeye kadar devam etmesi ve aynı Yasanın 251/3. maddesi gereği mahkumiyet hükmü verildiği takdirde sonuç cezadan dörtte bir indirim öngörülmesi, bu durumunda temyiz incelemesi devam eden dosyalar bakımından lehe düzenleme getirmesi karşısında,
+Anayasa Mahkemesinin iptal kararında; sanık lehine getirilen yeni düzenlemenin, 7188 sayılı Kanunun 31. maddesi gereğince 5271 sayılı CMK'ya eklenen geçici 5. maddesiyle "kovuşturma evresine geçilmiş" dosyalar bakımından uygulanması gerektiğine işaret edildiğinden, temyiz incelemesi yapılan ve 5271 sayılı CMK'nın 251/1. maddesi kapsamına giren suçlar yönünden; Anayasa'nın 38. maddesi ile 5237 sayılı TCK'nın 7 ve 5271 sayılı CMK'nın 251 vd. maddeleri gereğince yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş ve sanık ...’ün temyiz nedenleri yerinde görüldüğünden tebliğnameye uygun olarak, HÜKMÜN BOZULMASINA, yeniden hüküm kurulurken 1412 sayılı CMUK'nın 326/son maddesinin gözetilmesine, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 25/12/2020 tarihinde oy birliğiyle karar verildi.
