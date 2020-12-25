@@ -1,0 +1,16 @@
+T.C. İstanbul Anadolu 4. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2016/375 Esas
+KARAR NO : 2020/775
+DAVA : Tazminat (Ölüm Ve Cismani Zarar Sebebiyle Açılan Tazminat)
+DAVA TARİHİ : 14/03/2016
+KARAR TARİHİ : 25/12/2020
+İş bu davanın 22/10/2019 tarihinde işlemden kaldırıldığı anlaşılmakla, dosya ele alınıp, tetkik edildi.
+GEREĞİ DÜŞÜNÜLDÜ:
+Dosyanın 22/10/2019 tarihinde işlemden kaldırıldığı, aradan üç aydan fazla zaman geçtiği halde yenilenmediği anlaşıldığından HMK.150/5.Madde hükmü gereğince davanın açılmamış sayılmasına karar vermek gerekmiş olup aşağıdaki hüküm tesis edilmiştir.
+H Ü K Ü M : Yukarıda Açıklanan Nedenlerle;
+1-HMK 150/5 maddesine göre; DAVANIN AÇILMAMIŞ SAYILMASINA,
+2-Alınması gerekli 54,40 TL karar harcından 29,20 TL'si peşin olarak yatırılmış olduğundan, bakiye 25,20 TL harcın davacıdan tahsili ile HAZİNEYE GELİR KAYDINA,
+3-Yapılan yargılama giderlerinin davacı üzerinde BIRAKILMASINA,
+4-Davalı taraf kendisini vekil ile temsil ettirdiğinden AAÜT uyarınca 200,00 TL vekalet ücretinin davacıdan alınarak davalı tarafa VERİLMESİNE,
+5-Dosyada bulunan gider avansının karar kesinleştiğinde yatıran tarafa İADESİNE,
+Dair, kararın tebliğinden itibaren iki hafta içinde istinaf yolu açık olmak üzere dosya üzerinde yapılan inceleme sonucunda karar verildi. 25/12/2020
