@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2020/772 E. , 2020/7960 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Düşme
+
+A)Sanık hakkında “2005 ve 2006 takvim yıllarında sahte fatura düzenleme” suçlarından kurulan hükümlere ilişkin temyiz incelemesinde:
+Sanığa yüklenen “2005 ve 2006 takvim yıllarında sahte fatura düzenleme” suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihlerinde yürürlükte bulunan 5237 sayılı TCK'nin 66/1-e, 67/4. maddelerinde öngörülen dava zamanaşımı süresinin, suç tarihinden hüküm tarihine kadar gerçekleştiğinden kamu davasının düşürülmesi gerektiği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz nedenlerinin reddiyle hükümlerin ONANMASINA,
+B) Sanık hakkında “2004 takvim yılında sahte fatura düzenleme” suçundan kurulan hükme ilişkin temyiz incelemesinde:
+Sanığa yüklenen “2004 takvim yılında sahte fatura düzenleme” suçunun yasada gerektirdiği cezasının türü ve üst sınırına göre, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nin 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımı süresinin hüküm tarihine kadar gerçekleştiğinden kamu davasının bu nedenle düşürülmesi yerine, 5237 sayılı TCK'nin 66/1-e, 67/4. maddeleri gereğince düşmesine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz talepleri bu nedenle yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılanmayı gerektirmediğinden, aynı yasanın 322. maddesi uyarınca, hüküm fıkrasından 1. bendindeki ''2004'' ibaresinin çıkartılarak, hükmün ilgili kısmına ''2004 takvim yılında sahte fatura düzenleme suçundan açılan kamu davasının, 765 sayılı sayılı TCK'nin 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımı süresi, suç tarihinden hüküm tarihine kadar gerçekleştiğinden kamu davasının olağanüstü zamanaşımı nedeniyle 765 sayılı TCK'nin 102/4, 104/2 ve 5271 sayılı CMK'nin 223/8. maddeleri uyarınca DÜŞMESİNE” cümlesinin yazılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 25.12.2020 tarihinde oy birliğiyle karar verildi.
