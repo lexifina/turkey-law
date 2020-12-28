@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2020/1232 E. , 2020/6470 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kullanım kadastrosu sırasında, ... İlçesi ... Mahallesi çalışma alanında bulunan ... ada 7 parsel sayılı 2.165,29 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı, taşınmazın tamamının kullanımsız olduğu şerhi yazılarak tarla vasfıyla Hazine adına tespit edilmiştir. Davacılar ... ile ..., dava konusu taşınmazın kendi fiili kullanımlarında olduğunu ileri sürerek ayrı ayrı dava açmışlardır. Mahkemece, dava dosyaları birleştirilerek yapılan yargılama sonunda, davacı ...’ın davasının reddine, davacı ...’ün davasının kabulüne, dava konusu 28281 ada 7 parsel sayılı taşınmazın kadastro tespitinin iptaline, taşınmazın tapu kaydının beyanlar hanesine “Taşınmaz ...'ün kullanımındadır” şerhinin yazılarak tarla vasfıyla Hazine adına tesciline karar verilmiş; hüküm, davacı ... vekili ile davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, temyiz karar harcı peşin yatırıldığından davacıdan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 28.12.2020 gününde oybirliği ile karar verildi.
