@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2017/89 E. , 2020/19833 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-Müşteki Maliye Bakanlığı adına hazine vekilinin temyiz talebinin incelenmesinde;
+Atılı kaçakçılık ve özel belgede sahtecilik suçlarından doğrudan zarar görmeyen Maliye Bakanlığı’nın hükmü temyize hakkı bulunmadığı dikkate alınarak, Maliye Bakanlığı adına Hazine vekilinin temyiz isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE,
+II-Katılan ... İdaresi vekilinin temyiz talebinin incelenmesinde;
+Olay tutanağı ve dosya kapsamına göre sanık ...’un sevk ve idaresindeki araçta ele geçirilen, üzerinde ... Şeker .../... ibareleri bulunan 50 kg çuvallar içerisinde toplam 9.500 kg şeker ele geçirilen olayda; söz konusu şekerlerin ... Şeker Farikasına ait olup olmadığı tespit edilerek, ele geçen şeker çuvallarının boyut, baskı dikiş ipliği malzemesi ve dikiş kalitesi bakımından orjinal olup olmadığının, şekerin neden elde edildiğinin uzman bilirkişi tarafından incelenerek, Türkiye'de üretilip üretilmediği ile yerli olup olmadığı yönünde ... Kurumu'ndan rapor alınarak şekerin menşeinin kesin olarak belirlenmesi ve gerekirse dava konusu şekerlere dayanak olan tüm faturalar için zincirleme menşei araştırması tamamlanıp temin edilecek tüm belgeler ve dava konusu eşyalar ile birlikte konusunda uzman bilirkişiye tevdi edilip miktar, cins ve sair özellikleri itibariyla ayniyet tespiti yapılması ve sonucuna göre bir karar verilmesi gerekirken, zincirleme fatura araştırması tamamlanmadan ve şekerlerin menşei konusunda yeterince tespit yapılmadan yazılı şekilde eksik inceleme ile hüküm kurulması,
+Bozmayı gerektirmiş, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 28.12.2020 tarihinde oy birliğiyle karar verildi.
