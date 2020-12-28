@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2019/5852 E. , 2020/9172 K.
+
+"İçtihat Metni" Davacı ... Bankası A.Ş. ile davalılar ..., ..., ..., ... aralarındaki dava hakkında ... 1.Asliye Hukuk Mahkemesinden verilen 07/06/2016 gün ve 2015/333-2016/280 sayılı hükmün Dairenin 25/06/2019 gün ve 2016/15617-2019/7849 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davalı ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Karar düzeltme dilekçesinin incelemesi sonunda Dairemizin 25/06/2019 gün ve 2016/15617-2019/7849 sayılı bozma ilamımızın davalı ... vekiline 24.09.2019 tarihinde tebliğ edildiği, ancak 6100 sayılı HMK.nın geçici 3.maddesi delaletiyle mülga 1086 sayılı HUMK.nın 440/1. maddesinde öngörülen 15 günlük yasal süre geçirildikten sonra 11.10.2019 tarihinde karar düzeltme talebinde bulunulduğu, işbu nedenle davalı ... vekilinin karar düzeltme isteminin REDDİNE, tashihi karar peşin harcının karar düzeltme isteyen davalı ...'a geri verilmesine 28/12/2020 tarihinde oybirliğiyle karar verildi.
