@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2018/4788 E. , 2020/6464 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+...
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Yargıtay bozma ilamında özetle; “Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı ...’ın temyiz itirazlarının yerinde olmadığı ancak, davacı kendisine ait taşınmazın yüzölçümünde meydana gelen eksikliğin 173 ada 54 ve 57 parsellerden kaynaklandığını belirterek bu taşınmazların maliklerini davalı göstermek suretiyle dava açtığına göre, Kadastro Müdürlüğüne de husumet yöneltilmiş olmasının doğru olmadığı belirtilerek, Mahkemece, davalı ... yönünden pasif husumet yokluğundan ret kararı verilmesi ve buna göre kendisini vekille temsil ettiren davalı ... lehine karar tarihinde yürürlükte bulunan AAÜT gereğince vekalet ücretine hükmedilmesi” gereğine değinilmiştir. Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda davalılar ... ve ... aleyhine açılan davanın reddine ilişkin önceki karar kesinleştiğinden, bu davalılar yönünden yeniden hüküm kurulmasına yer olmadığına, davalı ... aleyhine açılan davanın pasif husumet yokluğu nedeniyle reddine, davalı ... kendisini vekil ile temsil ettirdiğinden, karar tarihinde yürürlükte bulunan AAÜT gereğince 2.180,00 TL vekalet ücretinin davacıdan alınarak davalı ...'ne verilmesine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 28.12.2020 gününde oybirliği ile karar verildi.
