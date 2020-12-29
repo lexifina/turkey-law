@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2020/10988 E. , 2020/13031 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Bedelsiz senedi kullanma
+HÜKÜM : TCK’nın 156/1, 52/2-4, 58/6 ve 53. maddeleri uyarınca mahkumiyet
+
+Bedelsiz senedi kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Sanığın, katılana kiraladığı araç karşılığında kendisinden olası trafik cezaları ve hasarlar nedeniyle teminat olarak katılanın borçlu, arkadaşı olan ...'in ise kefil olduğu imzalı ve boş senet aldığı, akabinde kiralanan araç kendisine teslim edilmesine rağmen, kiralık aracın arkasından gelebilecek cezalar nedeniyle senedi kendisinde tuttuğunu söyleyerek söz konusu senedi katılana iade etmeyip, 15/09/2012 vade ve tanzim tarihli, 1.400 TL bedelli olarak doldurarak katılan ile arkadaşı İlker aleyhine icraya koyduğu şeklinde iddia olunan eyleminin, suça konu senedin imzalı ve boş olarak verilmesi, verilme nedeninden farklı bir şekilde doldurulduğunun iddia edilmesi ve hukuka aykırı olarak ele geçirilmemiş olması karşısında, TCK'nın 209/1. maddesinde düzenlenen açığa imzanın kötüye kullanılması suçu kapsamında kaldığı dikkate alınarak, hükümden sonra 02/12/2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile 5271 sayılı CMK'nın 253. ve 254. maddelerinde düzenleme yapıldığı gözetilerek, yeni düzenlemeye göre dosyanın öncelikle bu madde hükmü doğrultusunda uzlaştırma işlemleri yapılmak üzere uzlaşma bürosuna gönderilerek, alınacak uzlaştırma raporu sonucuna göre sanığın hukuki durumunun takdir ve tayini zorunluluğu,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 29/12/2020 tarihinde oybirliğiyle karar verildi.
