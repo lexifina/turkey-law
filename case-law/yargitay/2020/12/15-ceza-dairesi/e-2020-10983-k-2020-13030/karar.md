@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2020/10983 E. , 2020/13030 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Bedelsiz senedi kullanma
+HÜKÜM : TCK’nın 156/1, 62/1, 52/1-2-4 ve 50/1-a maddeleri uyarınca mahkumiyet
+
+Bedelsiz senedi kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Sanığın kendisine ait ...Oto Kiralama isimli işyerinden araç kiralayan katılandan tarih ve miktar kısmı boş olan teminat senedi aldığı, sonrasında gerekli ödeme ve iadenin yapılması nedeniyle taraflar arasında herhangi bir alacak veya borç kalmamasına rağmen sanığın, söz konusu senedi gelebilecek olan trafik cezaları için kendisinde tuttuğunu söyleyerek iade etmeyip, 30.000 TL bedelli olarak doldurmak suretiyle katılan aleyhine icra takibi başlattığı şeklinde iddia olunan eyleminin, suça konu senedin imzalı ve boş olarak verilmesi, verilme nedeninden farklı bir şekilde doldurulduğunun iddia edilmesi ve hukuka aykırı olarak ele geçirilmemiş olması karşısında, TCK'nun 209/1.maddesinde düzenlenen açığa imzanın kötüye kullanılması suçu kapsamında kaldığı dikkate alınarak, hükümden sonra 02/12/2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaştırma işlemleri için yeniden kanuni düzenleme yapılması nedeniyle gereği yapılarak sonucuna göre sanığın hukuki durumunun takdir ve tayini zorunluluğu,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 29/12/2020 tarihinde oybirliğiyle karar verildi.
