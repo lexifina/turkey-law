@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2017/5489 E. , 2020/6570 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kadastro sırasında, ... İlçesi ... Kasabası ... Mahallesi çalışma alanında bulunan 203 ada 47, 48 ve 49 parsel sayılı 15.651,10, 17.075,95 ve 14.789,70 metrekare yüzölçümündeki taşınmazlar, 4753 sayılı Yasa uyarınca toprak tevzi komisyonu tarafından oluşturulan tapu kaydı nedeniyle, beyanlar hanesinde "Bedirhan oğlu ... işgalindedir" şerhi verilerek, davalı Hazine adına tespit edilmiştir. Davacı ..., irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak, kadastro tespitinin iptali ile taşınmazın adına tescili istemiyle dava açmıştır. Mahkemece, usule ilişkin bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, çekişmeli 203 ada 47, 48 ve 49 parsel sayılı taşınmazların kadastro tespitlerinin iptali ile taşınmazların davacı adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 29.12.2020 gününde oybirliği ile karar verildi.
