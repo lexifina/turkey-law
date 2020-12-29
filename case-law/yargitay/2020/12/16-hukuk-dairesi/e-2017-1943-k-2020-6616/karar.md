@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2017/1943 E. , 2020/6616 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kadastro sonucu, ... İlçesi ... Köyü çalışma alanında bulunan 149 ada 59 parsel sayılı 13.149,42 metrekare yüzölçümündeki taşınmaz, irsen intikal, hibe ve kazandırıcı zamanaşımı zilyetliği nedeniyle, davalı ... adına tespit ve tescil edilmiştir. Davacı Hazine, çekişmeli taşınmazın devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu iddiasına dayanarak, tapu kaydının iptali ve adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli taşınmazın 26.12.2014 tarihli fen bilirkişi raporunda (A) ve (C) harfi ile gösterilen 2.009.00 ve 1.914.58 metrekarelik kısmının tapu kaydının iptali ile davacı Hazine adına ham toprak vasfıyla tapuya tesciline, aynı raporda (B) harfi ile gösterilen 9.225.84 metrekarelik kısma yönelik açılan davanın reddine karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 29.12.2020 gününde oybirliği ile karar verildi.
