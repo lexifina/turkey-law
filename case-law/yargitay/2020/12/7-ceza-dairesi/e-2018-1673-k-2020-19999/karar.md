@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2018/1673 E. , 2020/19999 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık ...'in yargılama sırasında bildirdiği en son adresi yerine başka bir adres olan mernis adresine 03/02/2014 tarihinde doğrudan yapılan gıyabi karar tebliğinin 7201 sayılı Tebligat Yasasına aykırı olduğu, gerekçeli kararın bildirdiği en son adresine 06/05/2014 tarihinde yapılan tebliği üzerine yasal süresi içerisinde temyiz isteminde bulunduğu anlaşılmakla yapılan incelemede;
+Dosya kapsamına göre; olay tarihinde hakkında hükmün açıklanmasının geri bırakılması kararı verilen sanık ...'in sürücülüğünü yaptığı ... plakalı araçta önleme araması kararına istinaden yapılan aramada 2500 karton sigara ele geçirilmesi şeklinde gerçekleşen olayda, haklarında temyiz incelemesi yapılmayan diğer sanıklar tarafından da doğrulanan, sanıklar ... ve ...'nun aşamalarda değişmeyen ifadelerinde suça konu sigaraları ücreti karşılığında araçtan indirdiklerini söylemeleri ve sanıkların bu savunmalarının aksine dosyada delil bulunmaması birlikte değerlendirildiğinde, sanıklar ... ve ... haklarında temyiz incelemesi yapılmayan diğer sanıkların eylemine suç işleme kastıyla iştirak ettiklerine ilişkin, kesin, inandırıcı ve şüpheden uzak delil elde edilememesi nedeniyle beraatleri yerine mahkumiyetlerine karar verilmesi,
+Bozmayı gerektirmiş, sanıklar ... ve ...'nun temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 29/12/2020 tarihinde oy birliğiyle karar verildi.
