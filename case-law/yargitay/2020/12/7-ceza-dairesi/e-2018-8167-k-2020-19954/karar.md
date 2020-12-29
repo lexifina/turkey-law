@@ -1,0 +1,6 @@
+7. Ceza Dairesi 2018/8167 E. , 2020/19954 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında isnat edilen eylem için öngörülen cezanın türü ve miktarı açısından 5237 sayılı TCK'nun 66/1-e ve 67/4. maddeleri gereğince eylemin 12 yıllık olağanüstü zamanaşımı süresine tabi bulunduğu, suçun 16/07/2006 tarihinde işlendiği, suç tarihinden itibaren toplam dava zamanaşımının temyiz inceleme gününde tamamlanmış bulunduğu anlaşılmış, katılan Gümrük İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, anılan maddeler ve CMK'nun 223/8. maddesi gereğince sanık hakkında kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, dava konusu kaçak eşyanın 5607 sayılı Yasanın 13. maddesi yollamasıyla TCK'nun 54/4. maddesi gereğince müsaderesine, masrafı sanıktan alınmak suretiyle zulalı bölme sökülerek nakil aracının sahibine iadesine, şerh konulmuş ise araç üzerindeki şerhin kaldırılmasına, teminat alınmış ise teminatın iadesine, 29/12/2020 tarihinde oy birliğiyle karar verildi.
