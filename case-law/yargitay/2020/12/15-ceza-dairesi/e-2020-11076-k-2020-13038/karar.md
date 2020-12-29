@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2020/11076 E. , 2020/13038 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Bedelsiz senedi kullanma
+HÜKÜM : TCK’nın 156/1, 62, 52/2-4 ve 53. maddeleri uyarınca mahkumiyet
+
+Sanık hakkında bedelsiz senedi kullanma suçundan Konya(Kapatılan) 9. Sulh Ceza Mahkemesi’nin 25/04/2013 tarih ve 2010/119-2013/352 sayılı kararı ile hükmün açıklanmasının geri bırakılmasına ve sanığın 5 yıl süreyle denetimli serbestlik tedbirine tabi tutulmasına karar verildiği, söz konusu kararın 07/06/2013 tarihinde kesinleştiği, denetim süresi içinde sanık hakkında 12/04/2014 tarihinde işlediği özel hayatın gizliliğini ihlal ve konut dokunulmazlığının ihlali suçlarından dolayı Konya 17. Asliye Ceza Mahkemesi’nin 2014/958-2016/9 sayılı ilamı ile mahkumiyetine hükmedildiği ve bu hükümlerin 17/02/2016 tarihinde kesinleşmesiyle yapılan ihbar üzerine CMK'nın 231/11 maddesi gereğince; hükmün açıklanmasına ilişkin Konya 16. Asliye Ceza Mahkemesi'nin 17/05/2016 tarih, 2016/211-2016/557 sayılı kararı ile bedelsiz senedi kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Hükmün açıklanmasının geri bırakılması kararının kesinleştiği 07/06/2013 tarihinden itibaren denetim süresi içinde işlenen ikinci suç tarihi olan 12/04/2014 tarihine kadar dava zamanaşımı süresinin durduğu belirlenerek yapılan incelemede;
+Sanığın hükümden sonra 29/10/2020 tarihinde öldüğünün UYAP sistemi aracılığıyla MERNİS'ten temin edilen nüfus kaydından anlaşılması karşısında, hakkında açılan kamu davasının 5237 sayılı TCK'nın 64/1. maddesi uyarınca düşürülmesine karar verilip verilmeyeceğinin mahkemesince değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 29/12/2020 tarihinde oybirliğiyle karar verildi.
