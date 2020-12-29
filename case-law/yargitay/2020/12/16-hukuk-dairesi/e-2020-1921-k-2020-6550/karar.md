@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2020/1921 E. , 2020/6550 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Yargıtay bozma ilamında özetle; "çekişmeli taşınmazın tüm mirasçıların katılımı ile usulüne uygun şekilde taksim edilip edilmediği, taksime tabi tutulmuş ise kime isabet ettiği, davalı tarafa isabet etmiş ise diğer mirasçılara ne verildiği, taşınmaz verilmiş ise nereden verildiği ve diğer mirasçılara verilen taşınmazların akıbetlerinin ne olduğu, tüm mirasçıların, katılımı olmaksızın bir taksim yapılması durumunda taksime katılmayan mirasçıların, taksime icazet verip vermediği, taşınmazın kim tarafından neye istinaden ve ne kadar süre ile kullanıldığının saptanması, muristen intikal eden tüm taşınmazların onaylı tutanak suretleri getirtilip incelendikten sonra sonucuna göre bir karar verilmesi” gereğine değinilmiştir. Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne dava konusu 215 ada 31 parsel sayılı taşınmazın tapu kaydının iptali ile davacı (...) adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 29.12.2020 gününde oybirliği ile karar verildi.
