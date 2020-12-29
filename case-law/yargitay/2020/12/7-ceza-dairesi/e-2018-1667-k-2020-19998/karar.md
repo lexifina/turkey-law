@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2018/1667 E. , 2020/19998 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dosya kapsamına göre, 11.01.2012 tarihinde alınan ihbar üzerine kolluk görevlilerinin ihbara konu adrese gittiklerinde kapı önünde bulunan buzdolabını açarak kontrol etmeleri neticesinde 37 paket kaçak sigara ele geçirilmesi şeklinde gerçekleşen olayda, sanık ... kaçak eşya konusunda mahkemece verilmiş usulüne uygun bir arama kararı olmadığı gibi gecikmesinde sakınca olduğu gerekçesiyle Cumhuriyet Savcısı tarafından da verilmiş bir yazılı arama izni ya da Cumhuriyet Savcısına ulaşılamaması nedeniyle kolluk amirince verilmiş yazılı arama emri de bulunmaması karşısında, hukuka aykırı arama sonucu ele geçen eşyanın yasak delil niteliğinde olduğu, bu eşyanın kaçak olmasının durumu değiştirmeyeceği sanığın da aşamalarda suçlamayı kabul etmemesi nazara alındığında sanığın beraatine karar verilmesi gerekirken Anayasanın 38/2, 5271 sayılı CMK'nun 206/2-a, 217/2, 230/1. madde ve fıkralarına göre hukuka aykırı surette elde edilen delillere dayanılarak yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ...'in temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 29/12/2020 tarihinde oy birliğiyle karar verildi.
