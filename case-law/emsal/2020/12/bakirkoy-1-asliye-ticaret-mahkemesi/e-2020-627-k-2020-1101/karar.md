@@ -1,0 +1,33 @@
+T.C. BAKIRKÖY 1. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2020/627 Esas
+KARAR NO : 2020/1101
+
+DAVA : Tazminat (Sözleşmeden Kaynaklanan)
+DAVA TARİHİ : 25/09/2020
+KARAR TARİHİ : 30/12/2020
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 07.01.2021
+
+Mahkememizde görülmekte olan Tazminat (Sözleşmeden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; müvekkil şirketin ülkemizde ve uluslararası paket, kargo taşımacılığı, kargo operasyonu her türlü evrak taşımacılığı ve dağıtımı alanında faaliyet gösteren öncü firmalardan olduğunu, davalı ...'in istifa ederek görevinden ayrıldığını, görevi süresince şube sorumlusu olarak çalıştığını, istifa etmeden önceki son 1 yılda elde ettiği brüt ücret toplamının 51.902,88 TL olduğunu, daha sonra davalının imzaladığı personeli sorumlulukları sözleşmesindeki rekabet yasağına aykırı davrandığını , aykırı davrandığı taktirde son 1 yılda elde ettiği brüt yıllık geliri kadar cezai şart bedelini ödemeyi kabul ettiğini, davalının şirketin ticari sırlarına, yaptığı işlere ve tüm bunlar hakkında bilgi edinme konumuna sahip olduğunu, davalının çıkış ögrüşöesi formunda müvekkilin rakibi olan ...'da iş bulması nedeniyle ayrıldığını beyan ettiğini, arabuluculuğa gidildiğini fakat anlaşma sağlanamadığını, bu sebeplerle davanın kabulü ile davalının müvekkil şirket ile imzaladığı sözleşmesindeki rekabet yasağı hükmüne aykırı olarak başka bir şirkette çalışmaya başlaması nedeniyle 51.902,88 TL nin dava tarihinden itibaren işleyecek faizi ile birlikte davalıdan tahsiline, yargılama giderleri ve vekalet ücretinin davalı tarafa yükletilmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili cevap dilekçesinde özetle; 7306 sayılı iş mahkemeleri kanununa göre iş ilişkisi nedeniyle sözleşmeden veya kanundan doğan her türlü hukuk uyuşmazlıklarına iş mahkemelerinde bakılır hükmünün olduğunu, İş mahkemeleri kanunu gereğince Türk Borçlar Kanunu'nun İkinci Kısmının Altıncı Bölümünde düzenlenen hizmet sözleşmelerine tabi işçiler ile işveren arasında, iş ilişkisi nedeniyle sözleşmeden veya kanundan doğan her türlü hukuki uyuşmazlığın İş Mahkemesinde görülüp sonlandırılması gerektiğini, müvekkilin iş sözleşmesinin şubat 2020 tarihinde sona erdiğini, müvekkilin davacı bünyesinde şubeye gelen gönderilerin dağıtım organizasyonu, teslimat, alım satım ve toplama işi gibi operasyonel işlerde görev yaptığını, davacının dayanak olarak ileri sürdüğü sözleşmenin hükmünün geçersiz olduğunu, davacının ileri sürdüğü sözleşme hükmüne göre müvekkilin yaklaşık 2 bucuk yıl çalıştığı iş yerinden ayrılması ile davacı şirket ile dolaylı bile olsa bir ilişki kurulabilecek yerde bulunamaz hükmünün anayasal hak ve özgürlüklere aykırı nitelikte olduğunu, kelepçeleme sözleşmesi niteliğinde olduğunu, müvekkilin davacının satış gününe ya da ürünlerini pazarlamasına katkı sunan ve bu hususta bilgi ya da taktiri olabilecek bir iş ifa etmediğini, bu sebeplerle haksız ve mesnetsiz davanın reddine, yargılama giderleri ve vekalet ücretinin karşı taraf üzerinde bırakılmasına karar verilmesini talep etmiştir.
+Dava iş akdinden kaynaklanan haksız rekabet nedeniyle cezai şart alacağının tahsili istemine ilişkindir.
+Taraf delilleri toplanılmış öncelikle mahkememizin görevinin değerlendirilmesi gerekmiştir.
+Davanın yasal dayanağı 6098 sayılı TBK'nın 444-447.maddeleri arasında yer almaktadır. 25/10/2017 tarihli Resmi Gazetede yayınlanarak yürürlüğe giren 7036 sayılı İş Mahkemeleri Kanununun 5/1-a maddesine göre: " 6098 sayılı Türk Borçlar Kanununun İkinci Kısmının Altıncı Bölümünde düzenlenen hizmet sözleşmelerine tabi işçiler ile işveren veya işveren vekilleri arasında, iş ilişkisi nedeniyle sözleşmeden veya kanundan doğan her türlü hukuk uyuşmazlıklarına iş mahkemelerinde bakılır.
+7036 sayılı yasa, 6102 sayılı TTK' dan sonra yürürlüğe girmiş ve TTK'nın 4/1-c maddesindeki düzenlemeyi değiştirmiştir. Özel nitelikte olan ve daha sonra yürürlüğe giren 7036 sayılı yasada, iş sözleşmesinin devamı veya sona ermesinden sonra açılan davalar ayırımı yapılmamış, aksine iş ilişkisi nedeniyle sözleşmeden doğan her türlü uyuşmazlığın iş mahkemelerinde görüleceği belirtilmiştir.
+Eldeki davada davalının davacı şirketin işçisi olduğu ve iş sözleşmesine aykırı olarak işten ayrılıp aynı konu da şirket kurup faaliyette bulundukları bu nedenle sözleşme kapsamında ön görülen cezai şartın tahsili istemiyle dava açılmış söz konusu talebin işçi işveren arasında iş sözleşmesinden kaynaklandığı öncelikli bu davaya bakma görevinin iş mahkemesinin görevi kapsamında kaldığı tespit olunarak mahkememizin görevsizliğine karar vermek gerekmiştir.
+HÜKÜM:Gerekçesi ve ayrıntısı ekli kararda yazıldığı üzere;
+1-Davacının açtığı davada,mahkememizin görevli olmadığı anlaşılmakla;açılan davanın, HMK'nun 115/2.maddasi uyarınca aynı kanunun 114/1-(c) maddesinde belirtilen dava şartı noksanlığı nedeniyle usulden REDDİNE,mahkememizin GÖREVSİZLİĞİNE,
+2-6100 Sayılı HMK'nun 20. maddesi gereğince taraflardan birinin görevsizlik kararı süresi içinde kanun yoluna başvurulmayarak kesinleşmiş ise kararın kesinleştiği tarihten, kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliğ tarihinden itibaren 2 hafta içerisinde mahkememize başvurarak dava dosyasının görevli mahkemeye gönderilmesini talep etmelerinin gerektiğin, aksi taktirde mahkememizce davanın açılmamış sayılmasına karar verileceğinin İHTARATINA,
+3-HMK'nun 20 maddesi uyarınca kararın kesinleşmesini müteakip yasal iki haftalık sürede talepte bulunulduğunda dosyanın görevli Bakırköy İŞ Mahkemesi'ne tevzi edilmek üzere Bakırköy Hukuk Mahkemeleri Tevzi Müdürlüğü’ne GÖNDERİLMESİNE,
+4-Mahkememizce verilen görevsizlik kararının kesinleşmesinden sonra dava yetkili ve görevli mahkemede devam edilmemesi ve talep halinde yargılama giderlerinin değerlendirilerek HMK' nun 331/2. maddesi gereğince bir karar verileceğinin İHTARATINA,
+5-Harç ve masrafların görevli mahkemede nazara ALINMASINA,
+5235 sayılı Kanunun geçici 2'nci maddesine göre ,Bölge Adliye Mahkemeleri'nin kurulmasına ve 20 Temmuz 2016 tarihinde göreve başlamalarına dair kararların 07/11/2015 tarih ve 29525 sayılı Resmî Gazete'de ilan edildiği anlaşılmakla;6100 sayılı Hukuk Muhakemeleri Kanununun 341 ilâ 360'ncı madde hükümleri uyarınca,mahkememize veya aynı sıfattaki başka bir mahkemeye verilecek dilekçe ile kararın tebliğinden itibaren iki hafta içerisinde veya istinaf dilekçesi kendisine tebliğ edilen taraf,başvuru hakkı bulunmasa veya başvuru süresini geçirmiş olsa bile, mahkememize veya aynı sıfattaki başka bir mahkemeye vereceği cevap dilekçesi ile iki hafta içerisinde İSTİNAF yolu açık olmak üzere taraf vekillerinin yüzlerine karşı verilen karar açıkça okunup,usulen anlatıldı. 30/12/2020 11:01:17
+
+Katip ...
+¸e-imza
+
+Hakim ...
+¸e-imza
