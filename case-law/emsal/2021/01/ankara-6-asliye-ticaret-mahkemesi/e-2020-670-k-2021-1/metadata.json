@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 6. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 6. Asliye Ticaret Mahkemesi",
+  "esas_no": "2020/670",
+  "karar_no": "2021/1",
+  "decision_date": "2021-01-04",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=654014200",
+  "source_id": "654014200",
+  "source_sha256": "be162ecd8da2b30c64e82528b4a0e1bf5a97e516584df81bd1d05dee4432a68f",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:654014200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
