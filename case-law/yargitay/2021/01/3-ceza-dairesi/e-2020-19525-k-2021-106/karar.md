@@ -1,0 +1,13 @@
+(Kapatılan)3. Ceza Dairesi 2020/19525 E. , 2021/106 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten yaralama
+HÜKÜM : 1) Sanığın hükmün açıklanması suretiyle basit yaralama suçundan mahkumiyetine dair; Bursa 4. Ağır Ceza Mahkemesinin 21/11/2017 gün ve 2017/211 Esas, 2017/341 Karar sayılı kararı
+2) İstinaf başvurusu kabul edilerek ilk derece mahkemesinin kararının kaldırılarak yeniden hüküm kurulması suretiyle sanığın mahkumiyetine dair; Bursa Bölge Adliye Mahkemesi 1. Ceza Dairesinin 30/09/2019 gün ve 2018/476 Esas, 2019/279 Karar sayılı kararı
+
+Bursa Bölge Adliye Mahkemesi 1. Ceza Dairesinin 30.09.2019 gün ve 2018/476 Esas, 2019/279 Karar sayılı kararının sanık müdafii ve BAM Cumhuriyet savcısı tarafından 5271 sayılı CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+Kasten yaralama suçundan yapılan yargılama sonucunda sanığın 5237 TCK'nin 86/2, 86/3-e, 62. maddeleri gereğince "5 ay" hapis cezası ile cezalandırılmasına dair kararın sanık tarafından istinaf edilmesi üzerine Bursa Bölge Adliye Mahkemesi 1. Ceza Dairesinin 30.09.2019 gün ve 2018/476 Esas, 2019/279 Karar sayılı kararı ile sanığın eylemine uyan 5237 sayılı TCK'nin 86/1, 86/3-e, 87/2-b, 87/2-son, 29, 62. maddeleri gereğince "5 yıl" hapis cezası ile cezalandırılmasına ancak; aleyhe istinaf istemi bulunmaması nedeniyle 5271 sayılı CMK'nin 283/1. maddesi gereğince sanığın kazanılmış hakkı gözetilerek "5 ay" hapis cezası olarak infazına karar verildiği, verilen kararın 5271 sayılı CMK'nin 286/2. maddesinde gösterilen istisnalar içerisinde yer almadığı, 5271 sayılı CMK'nin 283. maddesi uyarınca verilen ve infaz edilecek olan "5 ay" hapis cezasının da bu durumu etkilemeyeceği belirlenmekle, hükmün temyize tabi olduğunun kabulüyle yapılan incelemede;
+Bursa Bölge Adliye Mahkemesi 1. Ceza Dairesinin 30.09.2019 gün ve 2018/476 Esas, 2019/279 Karar sayılı “istinaf başvurusunun kabul edilerek ilk derece mahkemesinin mahkumiyet kararının kaldırılması suretiyle sanığın yeniden hüküm kurularak mahkumiyetine dair” hükmünün tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından; sanık müdafiinin ve BAM Cumhuriyet savcısının yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince, isteme uygun olarak TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “Bursa 4. Ağır Ceza Mahkemesine, kararın bir örneğinin ise Bursa Bölge Adliye Mahkemesi 1. Ceza Dairesi'ne gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.01.2021 gününde oy birliğiyle karar verildi.
