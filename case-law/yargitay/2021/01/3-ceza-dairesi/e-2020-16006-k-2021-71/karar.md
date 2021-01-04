@@ -1,0 +1,10 @@
+(Kapatılan)3. Ceza Dairesi 2020/16006 E. , 2021/71 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Kamu davasının düşürülmesine dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Oluşa, tüm dosya kapsamı ile, pasta ustası olarak çalışan tarafların arasında çay demleme meselesinden çıkan tartışma sonrasında mağdur ...’un sanık ...’e yumruk vurarak hamurların yapıldığı tezgahın üzerine düşürdüğü buradan itiş kakış yaşayarak beraber yere düştükleri, sonrasında, mağdurun aşamalarda alınan sanığın kendisine bıçak fırlattığını, ancak bıçağın kendisine isabet etmediğine dair beyanı, sanığın da mağdurun kendisine odun ile vurması üzerine tezgahtaki bıçağı alıp ona attığına, ancak değmediğine ilişkin savunmaları ve 18.06.2015 tarihli CD İnceleme Tutanağı karşısında, olay günü tarafların karşılıklı birbirlerini darp ettikten sonra sanığın ayrıca mağdura tezgahın üzerindeki bıçağı da fırlattığının anlaşıldığı olayda, sanığın mağduru kasten yaralamaya yönelik birden çok eyleminin aynı suç işleme kastıyla çok kısa zaman aralığı içerisinde gerçekleştirilmesi nedeniyle, olay bir bütün olarak değerlendirilerek ve Yargıtay Ceza Genel Kurulunun 2015/3-1206 Esas- 2020/31 Karar sayılı kararı da göz önüne alınarak, sanığın mağdura yönelik eyleminin silahla kasten yaralamaya teşebbüs olarak değerlendirilmesi ve sanık hakkında - ek savunma da verilmesi suretiyle - TCK'nin 86/2, 86/3-e ve 35. maddeleri uyarınca uygulama yapılırken tamamlanmış basit yaralama suçu için öngörülen cezanın altına düşmeyecek şekilde bir ceza belirlenmesi gerektiği gözetilmeden, sanık hakkında TCK'nin 86/2. maddesi gereğince şikayetten vazgeçme nedeniyle kamu davasının düşürülmesine karar verilmesi,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle, 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, 04.01.2021 gününde oy birliğiyle karar verildi.
