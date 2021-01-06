@@ -1,0 +1,14 @@
+{
+  "court": "Konya Bölge Adliye Mahkemesi 5. Hukuk Dairesi",
+  "chamber_as_listed": "Konya Bölge Adliye Mahkemesi 5. Hukuk Dairesi",
+  "esas_no": "2020/1016",
+  "karar_no": "2021/18",
+  "decision_date": "2021-01-06",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=681622600",
+  "source_id": "681622600",
+  "source_sha256": "b8173491ef0001f2359cdb326e3d3cf2b9f7378f907499e9d4c560811ed28812",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:681622600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
