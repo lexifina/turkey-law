@@ -1,0 +1,28 @@
+T.C. BAKIRKÖY 5. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2020/618 Esas
+KARAR NO : 2021/8
+
+DAVA : İtirazın İptali (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ : 16/09/2020
+KARAR TARİHİ : 06/01/2021
+KARAR YAZIM TARİHİ : 13/01/2021
+Mahkememizde görülmekte olan İtirazın İptali (Ticari Satımdan Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; Borçlu şirket tarafından Bakırköy ....... İcra ...... esas sayılı dosyasına yapılan itirazın borç, faiz ve diğer sair hususlara ilişkin itirazların iptaline, takibin devamına, borçlu şirket tarafından haksız mesnetsiz ve kötü niyetli olarak yapılmış bulunan itirazın iptaline, takip bedelinin %20 sinden az olmamak kaydıyla icra inkar tazminatına mahkum edilmesine yargılama gideri ve avukatlık ücretinin karşı tarafa yükletilmesini talep ve dava etmiştir.
+Davalı taraf cevap dilekçesi sunmamıştır.
+Davacı vekilinin UYAP sisteminden sunmuş olduğu 31/12/2020 havale tarihli beyanında; Davalı ile davacının kendi aralarında anlaştığını, davadan feragat ettiğini beyan etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ ve GEREKÇE:Dava, itirazın iptali istemine ilişkindir. Davacı tarafın davadan feragat ettiği, vekilin vekaletinde feragat özel yetkisinin bulunduğu, feragatin karşı tarafın kabulüne bağlı olmayan, kesin hüküm sonucunu doğuran davaya son veren bir taraf işlemi olması nedeni ile davanın feragat nedeni ile reddine karar verilmiştir.
+HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;
+1-Davanın feragat nedeniyle REDDİNE,
+2-Alınması gereken 59,30TL harcın peşin alınan 865,81TL harçtan mahsubu ile bakiye 806,51TL harcın karar kesinleştikten sonra talep halinde davacıya iadesine,
+3-Yargılama giderinin davacı üzerinde bırakılmasına,
+4-Sarf edilmeyen gider avanslarının karar kesinleştiğinde ve talep halinde taraflara iadesine,
+Dair tarafların yokluğunda verilen gerekçeli kararın tebliğinden itibaren 2 hafta içerisinde İstanbul Bölge Adliye Mahkemesi nezdinde İstinaf yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı. 06/01/2021
+Katip ...
+¸e-imzalıdır
+
+Hakim ...
+¸e-imzalıdır
+
+*Bu belge 5070 sayılı Elektronik İmza Kanunu kapsamında e-imza ile imzalanmıştır.
