@@ -1,0 +1,14 @@
+(Kapatılan)3. Ceza Dairesi 2020/15050 E. , 2021/604 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanığın denetim süresi içerisinde kasıtlı bir suç işlediğinden bahisle ihbarda bulunulması üzerine, 5271 sayılı CMK'nin 231/11. maddesi gereğince hükmün açıklanmasına karar verilmiş ise de; ihbara konu Ankara 8. Asliye Ceza Mahkemesinin 12.01.2016 tarih, 2014/186 Esas ve 2016/28 Karar sayılı ilamına konu suçun, 5237 sayılı TCK'nin 165/1. maddesinde düzenlenen “Suç Eşyasının Satın Alınması veya Kabul Edilmesi” suçuna ilişkin olduğu, denetim süresi içerisinde işlendiği anlaşılan söz konusu suçun, 24.10.2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanun'un 26. maddesi ile ile değişik 5271 sayılı CMK'nin 253. maddesi ile uzlaşma kapsamına alındığı anlaşılmakla; TCK'nin 2. ve 7. maddeleri de gözetilerek, söz konusu ilama ilişkin uzlaştırma işlemi yapılıp yapılmadığı mahkemesinden sorularak, uzlaşmanın sağlanması halinde sanığın denetim süresi içinde başka bir suç işleyip işlemediği de araştırılarak sonucuna göre kararın açıklanma koşullarının oluşup oluşmadığının değerlendirilmesinde zorunluluk bulunması,
+Kabul ve uygulamaya göre de;
+2) Adli tıp kriterlerine göre kemik kırıklarının hayat fonksiyonlarını etkileme derecelerinin hafif (1. derece), orta (2 ve 3. derece) ve ağır (4, 5 ve 6. derece) olarak sınıflandırılması, mağdur hakkında Kayseri Eğitim ve Araştırma Hastanesince tanzim olunan 23/11/2009 tarihli adli muayene raporunda, mağdurda meydana gelen kırığın hayat fonksiyonlarına etkisinin skorlama yapılmaksızın mağdurda "nazal fraktür" olduğunun belirtilmesi karşısında; söz konusu raporun adli tıp kriterlerine uygun olmadığı ve hüküm kurmaya elverişli bulunmadığı gözetilerek, mağdurun vücudunda meydana gelen kemik kırığının hayat fonksiyonlarına etki derecesinin tespitine yönelik en yakın Adli Tıp Kurumu Şube Müdürlüğünden alınacak yeni rapor ile kırığın derecesinin belirlenmesi ve raporun sonucuna göre orantılı şekilde cezanın belirlenmesi gerektiğinin gözetilmemesi,
+
+3) Anayasa Mahkemesinin 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08/10/2015 tarihli ve Esas 2014/140 - Karar 2015/85 sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle, hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA,ceza miktarı açısından CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınmasına, 07.01.2021 gününde oy birliğiyle karar verildi.
