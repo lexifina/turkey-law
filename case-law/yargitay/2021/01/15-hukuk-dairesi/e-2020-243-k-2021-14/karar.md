@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2020/243 E. , 2021/14 K.
+
+"İçtihat Metni"Davacı ... Taah. Tur... Ltd. Şti. ile davalı ... Ür. ve Tic. A.Ş. Genel Müdürlüğü, birleşen 2013/1001 Esas sayılı davada davacı ... ... San. ve Tic. Ltd. Şti. ile davalı ... Ür. ve Tic. A.Ş. Genel Müdürlüğü arasındaki davadan dolayı .... 2. Asliye Hukuk Hakimliğince verilen 09.12.2014 gün ve 2013/942 E.-2014/704 K. sayılı hükmü onayan Dairemizin 14.10.2019 gün ve 2018/5287 E.-2019/3900 K. sayılı ilamı aleyhinde asıl ve birleşen dosya davacısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezası ile bakiye 31,10 TL red harcının karar düzeltme isteyen asıl ve birleşen dosya davacısına yükletilmesine, 11.01.2021 gününde oybirliğiyle karar verildi.
