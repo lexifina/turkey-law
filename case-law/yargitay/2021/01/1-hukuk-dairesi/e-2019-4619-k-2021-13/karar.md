@@ -1,0 +1,13 @@
+1. Hukuk Dairesi 2019/4619 E. , 2021/13 K.
+
+"İçtihat Metni"MAHKEMESİ : ... BÖLGE ADLİYE MAHKEMESİ 1. HUKUK DAİRESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasındaki davadan dolayı ... Bölge Adliye Mahkemesi 1.Hukuk Dairesince verilen 10.10.2019 gün ve 1301-11428 sayılı kararın Yargıtayca incelenmesi davacılar vekili tarafından istenilmiş olmakla, dosya tetkik olunarak gereği düşünüldü.
+-KARAR-
+Dava, muris muvazaası hukuksal nedenine dayalı pay oranında tapu iptal ve tescil isteğine ilişkindir.
+İlk derece mahkemesince, davanın reddine karar verilmiş; davacılar vekilinin istinafı üzerine ... Bölge Adliye Mahkemesi 1.Hukuk Dairesince, istinaf başvurusunun esastan reddine ilişkin olarak verilen karar davacılar vekilince temyiz edilmiştir.
+Bilindiği üzere; 6100 sayılı HMK'nun 362. maddesinde bölge adliye mahkemelerinin temyiz olunamayan kararları düzenlenmiş, aynı maddenin 1/a bendinde de miktar veya değeri kırkbin Türk Lirasını (bu tutar dahil) geçmeyen davalara ilişkin kararlar" hükmüne yer verilmiş, 2019 yılı itibarıyla HMK.'nun 362/1-a bendinde belirtilen 40.000.00 TL’lik kesinlik sınırı 58.800,00 TL olarak uygulanmaya başlamıştır.
+Somut olayda, davacılar arasında zorunlu dava arkadaşlığı yoktur. Bu durumda her bir davacının dava ettiği miras payının dava tarihindeki değerinin, dava değeri olarak kabul edilmesi gerektiği açıktır. Hal böyle olunca, 21.02.2018 tarihinde 10.000,00 TL dava değeri gösterilmek suretiyle ve nispi peşin harç yatırılarak eldeki davanın açıldığı ve yargılama sırasında dava konusu taşınmazın tamamının değerinin dava tarihi itibariyle 191.764,00-TL olduğunun saptandığı, davacıların yargılama sırasında keşfen saptanan değere göre davacıların payı üzerinden harcı ikmal ettikleri, davacılar arasında ihtiyari dava arkadaşlığı bulunmakla dava değerinin davacılar ..., ..., ... ve ... için (4/20'şerden miras payı karşılığı) 38.352,80-TL olduğu görülmektedir. Bu durumda, hükmü temyiz eden davacıların her bir davacı açısından sorumlu olduğu dava değerinin 2019 yılı itibarıyla temyiz kesinlik sınırı olan 58.800,00 TL’nin altında kaldığı anlaşılmaktadır. Öte yandan, temyiz kesinlik sınırı içinde kalması nedeniyle temyiz kabiliyeti olmayan kararlara karşı temyiz isteği yönünden mahkemece bir karar verilebileceği gibi 01.06.1990 gün ve 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay tarafından da bir karar verilebilir.
+Yukarıda açıklanan nedenlerle, eldeki dava bakımından tarafların temyiz isteğinin değerden REDDİNE, peşin alınan harcın istek halinde yatırana iadesine, 11/01/2021 tarihinde oybirliğiyle karar verildi.
+Okundu.21.01.2021.HA.
