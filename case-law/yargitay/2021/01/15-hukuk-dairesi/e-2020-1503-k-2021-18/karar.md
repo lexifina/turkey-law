@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2020/1503 E. , 2021/18 K.
+
+"İçtihat Metni"Davac....Ltd. Şti. ile davalı T.C. Çevre ve Şehircilik Bakanlığı, fer'i müdahil T.C. Sağlık Bakanlığı arasındaki davadan dolayı ... 11. Asliye Ticaret Mahkemesince verilen 09.05.2019 gün ve 2017/570 E.-2019/402 K. sayılı hükmü onayan Dairemizin 11.02.2020 gün ve 2019/2909 E.-2020/378 K. sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 450,00 TL para cezasının karar düzeltme isteyen davalıya yükletilmesine, 492 sayılı Harçlar Kanunu'nun 13/j maddesi gereğince davalıdan harç alınmasına yer olmadığına, 11.01.2021 gününde oybirliğiyle karar verildi.
