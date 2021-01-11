@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2020/927 E. , 2021/10 K.
+
+"İçtihat Metni"Davacı ... 4 Sitesi Yönetimi ile davalılar 1-... 2-..., birleşen 2012/580 Esas sayılı davada davacı ... 4 Sitesi Yönetimi ile davalı ..., birleşen 2018/176 Esas sayılı davada davacı ... ... ... Ltd. Şti. ile davalı ... 4 Sitesi Yönetimi arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince verilen 01.03.2019 gün ve 2018/233 E.-2019/58 K. sayılı hükmü onayan Dairemizin 12.12.2019 gün ve 2019/2022 E.-2019/5142 K. sayılı ilamı aleyhinde davacı-birleşen dosya davalısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 450,00 TL para cezası ile bakiye 10,30 TL red harcının karar düzeltme isteyen davacı-birleşen dosya davalısına yükletilmesine, 11.01.2021 gününde oybirliğiyle karar verildi.
