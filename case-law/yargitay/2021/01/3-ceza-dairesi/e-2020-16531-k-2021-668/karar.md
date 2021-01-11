@@ -1,0 +1,12 @@
+(Kapatılan)3. Ceza Dairesi 2020/16531 E. , 2021/668 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+Mahalli mahkemece bozma üzerine verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen temyiz sebeplerinin reddine, ancak;
+1) Hükmün açıklanmasına neden olan kasıtlı suçun, 5237 sayılı TCK'nin 106/1-1. maddesinde tanımlanan “tehdit” suçu olduğu, 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle değişik 5271 sayılı CMK'nin 253. maddesi ve maddeye eklenen fıkraya göre tehdit suçunun uzlaşma kapsamına alındığı nazara alınarak, İstanbul Anadolu 58. Asliye Ceza Mahkemesinin 03.12.2015 tarih ve 2015/385 Esas - 2015/822 Karar sayılı ilamına konu suç yönünden uzlaştırma usulünün uygulanıp uygulanmadığının araştırılması, uzlaştırma işleminin olumlu sonuçlanmış olması durumunda, sanığın denetim süresi içinde başkaca kasıtlı suçtan mahkum olup olmadığının tespiti ile sonucuna göre sanık hakkında açıklanması geri bırakılan hükmün açıklanıp açıklanmayacağının değerlendirilmesinde zorunluluk bulunması,
+Kabule ve uygulamaya göre de;
+2) Sanık hakkında, 08.12.2011 tarih ve 2011/196 Esas ve 2011/939 Karar sayılı karar ile 5237 sayılı TCK'nin 86/1, 86/3-e, 87/3, 62, 50/1-a, 52/2. maddeleri uyarınca 6.500,00 TL adli para cezasına hükmedildiği, hükmün sanık tarafından temyizi üzerine CMK'nin 231. maddesi yönünden değerlendirilmesi gerekçesi ile bozulduğu, bozma sonrası yapılan yargılama sonucunda sanık hakkında TCK'nin 86/1, 86/3-e, 87/3, 62. maddeleri uyarınca 10 ay 25 gün hapis cezasına hükmolunduğu ve hükmün açıklanmasının geri bırakılmasına dair karar verildiği, sanığın denetim süresi içinde kasıtlı bir suç işlemesi nedeniyle mahkemece açıklanması geri bırakılan hükmün aynen açıklanmasına karar verilmiş ise de; Ceza Genel Kurulunun 09.02.2016 tarih, 2014/71 Esas - 2016/42 Karar sayılı kararı uyarınca 1412 sayılı CMUK'un 326/son maddesi gereğince kazanılmış hakkı nedeniyle, sanık hakkında bozma öncesi hükmedilen adli para cezasına ve taksitlendirilmesine karar verilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görüldüğünden, hükmün bu sebeplerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 11.01.2021 gününde oy birliğiyle karar verildi.
