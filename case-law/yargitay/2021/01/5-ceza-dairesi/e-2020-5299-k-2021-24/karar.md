@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/5299 E. , 2021/24 K.
+
+"İçtihat Metni"Nitelikli hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; Bakırköy 16. Asliye Ceza Mahkemesiyle Sinop 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Sinop 1. Asliye Ceza Mahkemesinin yetkisizlik kararı üzerine dosyayı ele alan Bakırköy 16. Asliye Ceza Mahkemesince Uşak Asliye Ceza Mahkemesine yönelik yetkisizlik kararı verildiği, dosyanın bu mahkeme yerine Dairemize gönderildiği, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 11/01/2021 tarihinde oy birliğiyle karar verildi.
