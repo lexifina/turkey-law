@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2020/1431 E. , 2021/6 K.
+
+"İçtihat Metni"Davacı ... San. ve Tic. Ltd. Şti. ile davalı ..., birleşen 2014/110 Esas sayılı davada davacı ... ile davalılar 1-... .... .... Gıda San. ve Tic. Ltd. Şti. 2-... 3-... 4-... 5-... 6-... 7-..., birleşen 2015/388 Esas sayılı davada davacılar 1-... 2-... 3-...ile davalı ....Gıda San. ve Tic. Ltd. Şti. arasındaki davadan dolayı ... 23. Asliye Hukuk Hakimliğince verilen 23.02.2016 gün ve 2013/922 E.-2016/52 K. sayılı hükmü bozan Dairemizin 18.12.2019 gün ve 2019/3337 E.-2019/5243 K. sayılı ilamı aleyhinde davacı-birleşen dosya davalısı ... Gıda San. ve Tic. Ltd. Şti. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosya karar düzeltme incelemesi için Dairemize gönderilmiş ise de;
+Dosyanın incelenmesinde, Dairemizin 18.12.2019 tarih ve 2019/3337 Esas, 2019/5243 Karar sayılı bozma ilamı ve asıl dava davacısının karar düzeltme talepli dilekçesinin davalı ...’ya tebliğ edilmediği anlaşıldığından, bozma ilamı ve karar düzeltme talebinin davalı ...'ya tebliği ile 15 günlük yasal karar düzeltme süresinin beklenilmesinden sonra karar düzeltme talebinde bulunulması halinde müteakip işlemler tamamlanarak gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 11.01.2021 gününde oybirliğiyle karar verildi.
