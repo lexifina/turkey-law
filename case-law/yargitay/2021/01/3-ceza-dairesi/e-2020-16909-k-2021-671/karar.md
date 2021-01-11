@@ -1,0 +1,15 @@
+(Kapatılan)3. Ceza Dairesi 2020/16909 E. , 2021/671 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+1) Sanığın eylemi neticesinde katılanda meydana gelen yaralanmaya ilişkin olarak, Adli Tıp Kurumu Bakırköy Şube Müdürlüğünce katılanın muayene inceleme neticesinde tanzim olunan 25.08.2015 tarihli raporda, ''...Burun kemiğinde ve sol maksillada anterior duvarında fraktürlere neden olan yaralanmasının...” bulunduğunun belirtildiği ve fakat bahse konu yaralanmanın “yüzde sabit iz” niteliğinde olup olmadığı yönünde herhangi bir görüşe yer verilmediği anlaşılmakla, katılanın, tüm tedavi evrakları, film ve grafileri ile geçici ve kesin raporları ile birlikte en yakın Adli Tıp Kurumu ilgili Şube Müdürlüğüne sevki sağlanarak, yüz bölgesinde meydana gelen kemik kırıklarının, yüzde sabit ize neden olup olmadığının da tespiti ile 5237 sayılı TCK'nin 86 ve 87. maddelerinde belirtilen ölçütlere uygun adli muayene raporunun temini ile sanığın hukuki durumunun tespit ve tayini gerektiği gözetilmeksizin, eksik inceleme ile yazılı şekilde hüküm kurulması,
+2) 5271 sayılı CMK'nin 231/8. maddesine, 28.06.2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 72. maddesi ile eklenen "Denetim süresi içinde, kişi hakkında kasıtlı bir suç nedeniyle bir daha hükmün açıklanmasının geri bırakılmasına karar verilemez." şeklindeki hükmün ancak yürürlük tarihinden sonra işlenen suçlar bakımından uygulanabileceği, sanığın adli sicil kaydında yer alan ve 6545 sayılı Kanun ile yapılan değişiklikten önce 21.01.2010 tarihinde kesinleşen hükmün açıklanmasının geri bırakılması kararının yeniden hükmün açıklanmasının geri bırakılmasına engel teşkil etmeyeceği gözetilmeden, adli sicil kaydına göre engel mahkumiyeti bulunmayıp, hakkında takdiri indirim maddesi uygulanan ve yeniden suç işlemeyeceği yönündeki olumlu kanaat sonucunda cezası ertelenen sanık hakkında daha önce verilmiş hükmün açıklanmasının geri bırakılması kararı bulunduğundan bahisle, yasal olmayan gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+
+3) Kasıtlı suçtan hapis cezasına mahkûm edilen ve uzun süreli hapis cezası ertelenen sanık hakkında, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, CMUK'un 326/son maddesi uyarınca sanığın kazanılmış hakkının saklı tutulmasına, 11.01.2021 gününde oy birliğiyle karar verildi.
