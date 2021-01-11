@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2020/495 E. , 2021/36 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabulü ile 1.663,80 TL
+maddi ve 3.000 TL manevi tazminatın davalıdan alınarak
+davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekilii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan Adana 9. Ağır Ceza Mahkemesinin 2014/71 Esas - 2014/368 Karar sayılı ceza dosyası kapsamında, davacının yağma suçundan 11/02/2014 - 11/04/2014 tarihleri arasında 59 gün tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 09/07/2014 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Davacının 2.000 TL maddi, 3.000 TL manevi tazminat ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece davanın reddine karar verilmesi üzerine Dairemizce yapılan incelemede davanın süresinde açıldığı gerekçesi ile hükmün bozulması üzerine yerel mahkemece duruşma açılıp, 1.663,80 TL maddi, 3.000 TL manevi tazminatın davalıdan alınarak davacıya ödenmesine hükmedilmesinde bir isabetsizlik görülmemiş, ''Koruma tedbirleri nedeniyle tazminat'' olan dava türünün gerekçeli karar başlığında, ''Yakalama veya Tutuklama Sonrası KYO veya Beraat Kararı Verilmesi Halinde Tazminat'' olarak yazılması, mahallinde düzeltilebilir yazım yanlışlığı kabul edilmiştir.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin, eksik araştırma ve inceleme yapıldığına, delillerin takdirinde isabetsizlik bulunduğuna, cevap dilekçesinde ileri sürdükleri hususların dikkate alınmadığına, dava dilekçesinin reddine karar verilmesi gerektiğine, davanın husumet nedeniyle reddedilmesi gerektiğine, dava dilekçesinde herhangi bir miktar belirtilmemesine karşın tazminata hükmedildiğine, hükmolunan tazminat miktarlarının fazla olduğuna, davalı lehine vekalet ücretine hükmedilmesi gerektiğine ve sair nedenlere ilişkin tüm temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 11/01/2021 tarihinde oybirliğiyle karar verildi.
