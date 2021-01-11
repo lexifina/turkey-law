@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2019/10178 E. , 2021/50 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacıların tazminat talebinin kısmen kabulü ile 2.154,61’er TL maddi, 3.600,00’er TL manevi tazminatın gözaltı tarihi olan 08/06/2008 tarihinden işletilecek yasal faiz ile birlikte davalı Hazineden alınarak davacılara verilmesine,
+
+Davacıların tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacılar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında, dava türü olarak, "koruma tedbirleri nedeniyle tazminat'' yerine, ''Yakalama veya Tutuklama Sonrası KYO veya Beraat Kararı Verilmesi Halinde Tazminat'' ibaresine yer verilmesi mahallinde düzeltilmesi mümkün yazım yanlışlığı olarak kabul edilmiştir.
+Tazminat talebinin dayanağı olan Hakkari 1. Ağır Ceza Mahkemesinin 2008/246 Esas – 2013/521 Karar sayılı ceza dosyası kapsamında, davacıların yaralama, ölüme sebebiyet verecek şekilde yaralama, kasten öldürme suçlarından 08/06/2008 – 15/10/2008 tarihleri arasında gözaltında ve tutuklu kaldıkları, yapılan yargılama sonunda beraatlerine hükmedildiği, beraat hükmünün 03/01/2014 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Davacıların 10.000,00’er TL maddi, 10.000,00’er TL manevi tazminatın gözaltı tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 2.154,61’er TL maddi, 3600’er TL manevi gözaltı tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacılara ödenmesine hükmedilmesinde bir isabetsizlik görülmemiştir.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin faize hükmedilmesine, karşı vekalet istemine, tazminat miktarına, vekalet ücretine ve sair nedenlere davacılar vekilinin, tazminat miktarlarına, usul ve yasaya aykırı karar verildiğine ve sair tüm temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 11.01.2021 tarihinde oybirliğiyle karar verildi.
