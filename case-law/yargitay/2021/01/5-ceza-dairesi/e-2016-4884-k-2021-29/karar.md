@@ -1,0 +1,15 @@
+5. Ceza Dairesi 2016/4884 E. , 2021/29 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet
+HÜKÜM : Zincirleme basit zimmet suçundan mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre tebliğnamedeki eksik inceleme nedeniyle bozma isteyen düşünceye iştirak edilmediği gibi yerinde görülmeyen sair temyiz itirazlarının da reddine,
+Ancak;
+Suç tarihinde S.S. Eskişehir İli Motorlu Taşıyıcılar Kooperatifi yönetim kurulu başkanı olan sanığın kooperatif kasasındaki 1.000.000 TL'yi çekip yerine vadeli çekler koyduğu, bahse konu parayı belirli bir süre kullanarak geri ödediği ve koyduğu vadeli çekleri geri almak suretiyle zimmet suçunu işlediği iddia ve kabul edilen somut olayda; 14/01/2009 tarihli denetmen görevlendirilmesine ilişkin karar öncesinde sanığın herhangi bir uyarı, ihbar, şikayet, denetim veya soruşturma olmaksızın kendiliğinden kasadan çekip iade ettiği paradan elde ettiği nemanın kullanma, bu tarihten sonra çekip iade ettiği miktarın ise temellük zimmeti vasfında olduğu nazara alınarak “nema miktarı” da hesaplatılmak suretiyle tespit edilen sonuç zimmet miktarının belirlenmesinden sonra tüm eylemlerin kül halinde zincirleme temellük zimmeti suçunu oluşturacağı gözetilmeden, suç vasfında hataya düşülerek yazılı şekilde hüküm kurulması,
+Kabule göre de;
+UYAP sisteminden yapılan sorgulamada; sanık hakkında Eskişehir 2. Ağır Ceza Mahkemesinin 2013/40 Esas sayılı dosyası kapsamında zimmet suçundan iddianame yerine geçen görevsizlik kararı ile kamu davası açıldığı anlaşılmakla,mümkünse davaların birleştirilmesi, aksi halde dosyanın onaylı ve okunaklı bir suretinin bu dosya arasına alınması, eylemler arasında suç ve iddianame tarihlerine göre hukuki kesinti oluşup oluşmadığının ve zincirleme suç hükümlerinin uygulanıp uygulanmayacağının saptanması sonrasında, zincirleme suç hükümlerinin uygulanması gerektiğinin belirlenmesi halinde sanığa verilecek cezada 5237 sayılı TCK'nın 43. maddesi uyarınca artırım yapıldıktan sonra kesinleşen dava dosyasında verilen cezanın bu cezadan mahsubu ile oluşur ise aradaki fark kadar cezaya hükmedilmesi gerektiğinin gözetilmemesi,
+Anayasa Mahkemesinin 08/10/2015 tarihli ve 2014/140 Esas, 2015/85 sayılı Kararının 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe girmiş olması nedeniyle TCK'nın 53/1. maddesiyle ilgili olarak yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Suçu 5237 sayılı Yasanın 53/1-d maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği kabul edilen sanık hakkında aynı Yasanın 53/5. maddesi uyarınca hak yoksunluğuna hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanık müdafin temyiz itirazları bu itibarla yerinde görüldüğünden, 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321 ve 326/son maddeleri uyarınca hükmün BOZULMASINA 11/01/2021 tarihinde oy birliğiyle karar verildi.
