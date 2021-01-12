@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/5196 E. , 2021/40 K.
+
+"İçtihat Metni"Kumar oynanması için yer ve imkan sağlama ile 7258 sayılı Yasaya muhalefet suçlarından sanık ... hakkında yapılan yargılama sırasında; Bodrum 4. Asliye Ceza Mahkemesiyle Tarsus 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bodrum 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tarsus 4. Asliye Ceza Mahkemesinin 24/05/2019 gün ve 2019/480 E. 2019/580 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 12/01/2021 tarihinde oy birliğiyle karar verildi.
