@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/16922 E. , 2021/100 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+HÜKÜM : Mahkumiyet
+
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu'nun 08.11.2018 tarihli 2018/427 Esas ve 2018/517 Karar sayılı ilamı ile sahte fatura düzenleme ve kullanma suçlarında suça konu belge ve faturaların, 213 sayılı VUK'nin 230. maddesine göre yalnızca unsurlarının tespiti amacıyla incelenmesinde zorunluluk bulunmadığından ve CMK'nin 217. maddesi uyarınca duruşmadan edindiği kanaate göre delilleri değerlendiren mahkemenin takdir ve uygulamasında bir isabetsizlik görülmemiş olduğundan tebliğnamedeki bozma düşüncesine iştirak edilmemiş; sanığın eylemleri 2010 ve 2011 takvim yıllarında sahte fatura düzenlemek olduğu, her takvim yılının ayrı suçları oluşturduğu ve ayrı ayrı hüküm kurulması gerektiği gözetilmeden tek hüküm kurulması ve aynı takvim yılında birden fazla sahte fatura kullandığı kabul edilen sanık hakkında 5237 sayılı TCK'nin 43/1. maddesindeki zincirleme suç hükümlerinin uygulanması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışılarak değerlendirildiği, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı, incelenen dosyaya göre kurulan hükümde eleştiriler dışında bir isabetsizlik bulunmadığı anlaşılmış, sanık müdafinin temyiz nedenleri yerinde görülmemiş olduğundan, hükmün ONANMASINA, 12.01.2021 tarihinde oy birliğiyle karar verildi.
