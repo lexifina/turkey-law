@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2017/1908 E. , 2021/87 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Beraat
+
+Sanık hakkında “2011 ve 2012 takvim yılında sahte fatura düzenleme“ suçundan açılan kamu davasında; sanığın savunmasında, kendisini sigortalı olarak işe alacağını beyan eden İsmail Kemendi isimli şahsın kendisine belgeler imzalattığını, adına şirket açıldığından haberinin olmadığını beyan ettiği anlaşılmakla gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından,
+1-Dosyada mevcut faturaların sanığa gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması, kendisine ait olmadığını söylemesi halinde; İsmail Kemendi’nin açık kimlik ve adres bilgilerinin tespit edilmesi, bu kişinin çekinme hakkı hatırlatılarak tanık sıfatıyla dinlenilmesi, faturaların gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması,
+2- İsmail Kemendi faturalardaki yazı ve imzaların kendisine ait olmadığını söylediği takdirde; yazı ve imza örnekleri temin edilerek, faturalardaki yazı ve imzaların sanığa veya bu kişiye ait olup olmadığı konusunda bilirkişi incelemesi yaptırılması,
+3-Faturalardaki yazı ve imzaların sanığa ya da ...’ye ait olmadığının anlaşılması halinde ise;
+a)Faturaları kullandığı belirlenen mükellefler hakkında karşıt inceleme raporu düzenlenip düzenlenmediği ilgili vergi dairesinden sorularak, düzenlenmiş ise onaylı örneklerinin getirtilmesi,
+b)Aynı mükellefler hakkında dava açılıp açılmadığının araştırılması; dava açıldığının tespiti halinde, dosyalarının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin dosyaya eklenmesi, gerekli görülmesi halinde faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi için; faturaları düzenleyen mükellefe ait mal ve para akışını gösteren sevk ve taşıma irsaliyelerinin, teslim ve tesellüm belgelerinin, bedelinin ödendiğine ilişkin ticari teamüle uygun ve kanıtlama yeterliliği olan banka hesaplarının ve kasa mevcuduyla uyumlu geçerli belgeler ile faturaları düzenleyen mükellefin yeterli mal girişi veya üretimi olup olmadığına ilişkin belgelerin getirtilmesi; faturaları düzenleyen mükellef ile kullanan mükellefin ticari defter ve belgeleri üzerinde karşılıklı bilirkişi incelemesi yaptırılması,
+c)Faturaları kullanan şirket yetkilileri veya kişilerin, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının, sanığı tanıyıp tanımadıklarının ve faturaların düzenlenmesi konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile beraat hükmü kurulması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 12.01.2021 tarihinde oy birliğiyle karar verildi.
