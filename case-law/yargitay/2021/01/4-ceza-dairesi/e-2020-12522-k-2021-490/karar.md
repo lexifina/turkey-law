@@ -1,0 +1,10 @@
+4. Ceza Dairesi 2020/12522 E. , 2021/490 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İşyeri dokunulmazlığının ihlali
+HÜKÜM : Düşme
+
+KARAR
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle dosya görüşüldü:
+Tebliğname tarihine, temyizin kapsamına, 6572 sayılı Kanun’un 27. maddesi ile değişik Yargıtay Kanunu’nun geçici 14. maddesi uyarınca Yargıtay Büyük Genel Kurulu’nca kabul edilen işbölümü kararına göre işin incelenmesi Yüksek 2. Ceza Dairesi’nin görevine girdiğinden Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine 12/01/2021 tarihinde oy birliğiyle karar verildi.
