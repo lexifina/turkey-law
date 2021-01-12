@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/5315 E. , 2021/52 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Adana 18. Asliye Ceza Mahkemesiyle İslahiye 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İslahiye 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 18. Asliye Ceza Mahkemesinin 31/01/2020 gün ve 2020/70 E. 2020/216 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 12/01/2021 tarihinde oy birliğiyle karar verildi.
