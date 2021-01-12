@@ -1,0 +1,18 @@
+(Kapatılan)3. Ceza Dairesi 2020/15261 E. , 2021/961 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık hakkında mağdur ...'a karşı kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik temyiz sebeplerinin incelenmesinde;
+a) Mağdur ... hakkında Darıca Farabi Devlet Hastanesi tarafından düzenlenen raporların hükme esas alınacak yeterlilikte bulunmadığı, plastik cerrahi uzmanınca düzenlenen raporda yüzde sabit iz yönüden olay tarihinden en erken 6 ay sonra karar verileceğinin belirtildiği anlaşılmakla, mağdurun tüm tedavi evrakları, raporları, varsa film ve grafileri birlikte en yakın Adli Tıp Şube Müdürlüğüne sevk edilerek, yaralanmasının niteliği hususunda 5237 sayılı TCK'nin 86. ve 87. maddelerinde belirlenen ölçütlere göre rapor alınması gerekirken, yetersiz raporlara dayanılarak eksik araştırma ile yazılı şekilde hüküm kurulması,
+b) Sanık hakkında 5237 sayılı TCK'nin 86/1. maddesi uyarınca temel ceza belirlenirken suçun işleniş biçimi, meydana gelen zararın ağırlığı nazara alınarak, TCK'nin 61. maddesindeki ölçütler ve TCK'nin 3. maddesindeki cezada orantılılık ilkesi gözetilerek alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi suretiyle eksik ceza verilmesi,
+c) Mağdurdan sanığa yönelen ve haksız tahrik teşkil eden herhangi bir söz veya davranış bulunmadığı halde yazılı şekilde sanık hakkında TCK’nin 29. maddesi uyarınca haksız tahrik hükümlerinin uygulanması,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 6723 sayılı Kanun’un 33. maddesi ile değişik 5320 sayılı Kanun’un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 1412 sayılı CMUK'un 326/son maddesi uyarınca sanığın kazanılmış hakkının dikkate alınmasına,
+2) Sanık hakkında mağdur ...'ye karşı kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik temyiz sebeplerinin incelenmesinde;
+a) Mağdur ... hakkında Darıca Farabi Devlet Hastanesi tarafından düzenlenen raporlar arasında çelişki bulunduğu, yaralanmanın basit tıbbi müdahale ile giderilebilip giderilmeyeceği hususunda tereddüt oluştuğu ve raporların hükme esas alınacak yeterlilikte bulunmadığı anlaşılmakla, mağdurun tüm tedavi evrakları, raporları, varsa film ve grafileri birlikte en yakın Adli Tıp Şube Müdürlüğüne sevk edilerek, yaralanmasının niteliği hususunda 5237 sayılı TCK'nin 86. ve 87. maddelerinde belirlenen ölçütlere göre rapor alınması gerekirken, yetersiz raporlara dayanılarak eksik araştırma ile yazılı şekilde hüküm kurulması,
+b) Sanık hakkında 5237 sayılı TCK'nin 86/1. maddesi uyarınca temel ceza belirlenirken suçun işleniş biçimi, meydana gelen zararın ağırlığı nazara alınarak, TCK'nin 61. maddesindeki ölçütler ve TCK'nin 3. maddesindeki cezada orantılılık ilkesi gözetilerek alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi suretiyle eksik ceza verilmesi,
+c) Mağdurdan sanığa yönelen ve haksız tahrik teşkil eden herhangi bir söz veya davranış bulunmadığı halde yazılı şekilde sanık hakkında TCK’nin 29. maddesi uyarınca haksız tahrik hükümlerinin uygulanması,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 6723 sayılı Kanun’un 33. maddesi ile değişik 5320 sayılı Kanun’un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 1412 sayılı CMUK'un 326/son maddesi uyarınca sanığın kazanılmış hakkının dikkate alınmasına, 12.01.2021 gününde oy birliği ile karar verildi.
