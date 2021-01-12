@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2020/3961 E. , 2021/155 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının, kamu meslek kuruluşlarının, siyasi parti, vakıf veya dernek tüzel kişiliklerinin araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜM : Sanıkların TCK'nın 158/1-d, 62/1, CMUK'un 326/son, TCK'nın 53/1-2-3 ve 58/6-7-8. maddeleri uyarınca 2 kez mahkumiyetlerine
+
+Nitelikli dolandırıcılık suçundan sanıkların mahkumiyetine ilişkin hükümler, sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanıkların nakliyeci olduklarını ve İstanbul'da yük aradıklarını söyleyerek müşteki ...'a müracaat ettikleri, müştekinin de daha önceden iş yaptığı diğer müşteki ... ve katılan ... 'ün Konya'ya sevk edecekleri züccaciye malzemeleri için sanıkları gönderdiği, sanıkların katılan ...’dan 40.000 TL, müşteki ....’dan 80.000 TL değerindeki malzemeleri alıp bir gün sonra Konya istikameti yerine tam tersi yönde, Beylikdüzü'nde kolluk tarafından yapılan kontrolde araçlarının üzerinde takılı bulunan .... sayılı plaka ve bu plakaya ait trafik sigorta poliçesi ile sevk irsaliyelerinin sahte olduğunun tespit edildiği, bu suretle sanıkların haksız menfaat temin edip üzerlerine atılı nitelikli dolandırıcılık suçunu işlediklerinin iddia edildiği olayda; sanıkların savunması, katılan ve müşteki beyanları, kolluk tutanakları, bilirkişi raporu ve tüm dosya kapsamına göre sanıkların üzerine atılı suçları işlediklerinin sabit olduğu gerekçesinde dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanıkların yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 12/01/2021 tarihinde oy birliğiyle karar verildi.
