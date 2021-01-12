@@ -1,0 +1,14 @@
+10. Ceza Dairesi 2020/1107 E. , 2021/183 K.
+
+"İçtihat Metni"Mahkeme: SAKARYA Bölge Adliye Mahkemesi 3. Ceza Dairesi
+Suç: Uyuşturucu madde ticareti yapma
+Hüküm: 1- Mahkûmiyet; Zonguldak 1. Ağır Ceza Mahkemesinin 28/12/2018 tarih, 2018/113 esas ve 2018/554 sayılı kararı
+2- İstinaf talebinin esastan reddi; Sakarya Bölge Adliye Mahkemesi 3. Ceza Dairesinin 28.05.2019 tarih, 2019/1351 esas ve 2019/1391 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hüküm sanık ve müdafii tarafından temyiz edilmekle, temyiz edenlerin sıfatı, başvurunun süresi, kararın niteliği, ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Dosya kapsamına göre; temyiz incelemesinin duruşmalı olarak yapılmasını gerektirir bir neden görülmediğinden, sanık müdafiinin duruşmalı inceleme isteğinin 696 sayılı KHK'nın 100. maddesi ve 7079 sayılı Kanunun 94. maddesi ile değişik 5271 sayılı CMK'nın 299. maddesi uyarınca takdiren reddine karar verilerek duruşmasız inceleme yapılmıştır.
+Sanığın tekerrüre esas alınan Zonguldak 4. Asliye Ceza Mahkemesinin 2015/303 esas, 2016/134 karar sayılı mahkûmiyetine konu suçun TCK'nın 234/3. maddesi kapsamında olduğu, 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bentler arasında yer alan ve 5237 sayılı TCK'nın 234/3. maddesinde tanımı yapılan evi terk eden çocuğun ailesini veya yetkili makamları durumdan haberdar etmeksizin yanında tutma suçunun da uzlaşma kapsamına alındığı anlaşılmış olup, tekerrüre esas alınan bu ilam sebebiyle uyarlama yargılaması yapılarak sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık ve müdafiinin temyiz dilekçelerinde belirttiği temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere bağlı olarak yapılan incelemede;
+Sanık hakkında uyuşturucu madde ticareti yapma suçundan kurulan mahkûmiyet hükmüne yönelik istinaf talebinin esastan reddine dair Sakarya Bölge Adliye Mahkemesi 3. Ceza Dairesinin kararı hukuka uygun bulunduğundan, sanık ve müdafiinin yerinde görülmeyen temyiz istemlerinin CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre dikkate alınarak sanık hakkındaki tahliye talebinin reddine,
+28/02/2019 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nın 304/1. maddesi uyarınca dosyanın Zonguldak 1. Ağır Ceza Mahkemesine, kararın bir örneğinin Sakarya Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmesine, 12/01/2021 tarihinde oy birliği ile karar verildi.
