@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/5312 E. , 2021/49 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Van 6. Ağır Ceza Mahkemesiyle ... arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Van 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sungurlu Ağır Ceza Mahkemesinin 21/02/2020 gün ve 2020/17 E. 2020/10 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 12/01/2021 tarihinde oy birliğiyle karar verildi.
