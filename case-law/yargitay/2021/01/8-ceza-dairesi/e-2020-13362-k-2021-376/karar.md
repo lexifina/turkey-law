@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2020/13362 E. , 2021/376 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkalarına ait kimlik veya kimlik bilgilerinin kullanılması
+HÜKÜM : Mahkumiyet
+TEMYİZ EDENLER : Cumhuriyet Savcısı, sanık
+
+Gereği görüşülüp düşünüldü:
+Hakkında başkasına ait kimlik veya kimlik bilgilerini kullanma suçundan ... 5. Asliye Ceza Mahkemesi'nin 2015/353 Esas, 2015/1053 Karar sayılı dosyasında; hırsızlık suçundan yürütülen soruşturma sırasında emniyet görevlilerine halasının oğlu ...'ın kimlik bilgilerini söylediği gerekçesiyle sanık hakkında kovuşturma yürütüldüğü, UYAP sisteminde yapılan sorgulamada, sanığın benzer eylemleri nedeni ile, ... 7. Asliye Ceza Mahkemesi'nin 2015/174 Esas 2016/261 Karar, ... 10. Asliye Ceza Mahkemesi'nin 2015/212 Esas, 2015/262 Karar, dosyasında da aynı mağdura karşı yargılamanın yapıldığının tespit edilmesi ve soruşturma dosyalarının taraf ve akıbetlerine ilişkin belgelerin tamamının denetime elverişli olacak şekilde aslı veya onaylı suretlerinin dosya içeriğinde bulunmaması karşısında, başkalarına ait kimlik veya kimlik bilgilerinin kullanılması suretiyle iftira suçu bakımından mükerrer cezalandırmanın önlenmesi bakımından, sanık hakkındaki diğer dosyaların getirtilerek dosya içine konulması, derdest olmaları halinde birleştirilip; suç ve iddianame tarihleri nazara alınarak aynı mağdura karşı olan eylemleri arasında hukuki ve fiili kesinti bulunup bulunmadığı belirlendikten sonra ayrı suç mu oluşturduğu, yoksa zincirleme suç nedeniyle TCK.nın 43. maddesinin uygulanmasının gerekip gerekmeyeceğinin tespiti ve kesinleşen dava dosyaları olması halinde ise hukuki ve fiili kesintinin olmaması halinde bulunacak sonuç ceza ile kesinleşen hükümdeki sonuç ceza arasındaki fark kadar ek cezaya hükmolunması gerektiği gözetilmeksizin yazılı şekilde hüküm kurulması,
+Yasaya aykırı, Cumhuriyet Savcısı ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK'nın 321. maddesi uyarınca BOZULMASINA, 13.01.2021 gününde oybirliğiyle karar verildi.
