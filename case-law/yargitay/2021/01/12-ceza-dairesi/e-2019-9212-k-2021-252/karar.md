@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/9212 E. , 2021/252 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm :TCK’nın 89/4, 62, 53/6, 63. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+01.10.2014 günü saat 05:45 sıralarında bariyerlerle bölünmüş üç şeritli kenarında 1,5 metre genişliğinde banket bulunan yol platform genişliği 12 metre olan aydınlatması bulunan kuru asfalt yolda sanık sevk ve idaresindeki kamyonu ile Pendik istikametinden Maltepe istikametine bölünmüş yolda seyir halinde iken en sol şeride geçmek istediği esnada kamyonun sol yan kısımlarına aynı istikamette yolun sol şeridinde seyir halinde olan katılan ...‘ın sevk ve idaresindeki otobüsün sağ ön kısımları ile çarpması sonucu kamyonun bariyerleri aşarak geçtiği karşı yönde sağ şeritte seyreden katılan ...'ın sevk ve idaresindeki kamyonetin sol yan kısımlarına çarpması neticesinde sanığın asli kusurlu olarak ...‘ın basit tıbbi müdahale ile giderilebilir şekilde, ...'ın basit tıbbi müdahale ile giderilebilir ve ...‘ın aracında yolcu olarak bulunan ...'ın basit tıbbi müdahale ile giderilemez, vücudundaki kemik kırığının hayat fonksiyonlarına ağır 4. derece etkisi oluşacak şekilde yaralanmalarına neden olduğu olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin eksik inceleme ile karar verildiğine, sanığın aracında bira şişelerinin olması nedeniyle alkollü olarak değerlendirildiğine, verilen kararın usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 13.01.2021 tarihinde oybirliğiyle karar verildi.
