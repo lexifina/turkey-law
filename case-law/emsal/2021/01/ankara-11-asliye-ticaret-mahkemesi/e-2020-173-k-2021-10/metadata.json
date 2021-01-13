@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 11. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 11. Asliye Ticaret Mahkemesi",
+  "esas_no": "2020/173",
+  "karar_no": "2021/10",
+  "decision_date": "2021-01-13",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=636106100",
+  "source_id": "636106100",
+  "source_sha256": "3c67a177b8f45a8344e5f346bdb5dc5856f5bc77c06f83db1661c25d99639866",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:636106100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
