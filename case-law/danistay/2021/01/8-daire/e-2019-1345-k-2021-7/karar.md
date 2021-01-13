@@ -1,0 +1,23 @@
+Danıştay 8. Daire Başkanlığı 2019/1345 E. , 2021/7 K.
+
+"İçtihat Metni"
+T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2019/1345
+Karar No : 2021/7
+
+Kararın Düzeltilmesi İsteminde Bulunan (Davalı) : … Belediye Başkanlığı - …
+Vekili : Av. …
+Karşı Taraf (Davacılar) : 1- …
+2- …
+3- …
+Vekili : Av. …
+İstemin Özeti : Danıştay Onbeşinci Dairesinin 17/10/2018 tarih ve E:2018/2939, K:2018/6976 sayılı kararının hukuka aykırı olduğu öne sürülerek, 2577 sayılı İdari Yargılama Usulü Kanununun 54. maddesi uyarınca düzeltilmesi istenilmektedir.
+Savunmanın Özeti : Savunma verilmemiştir. Danıştay Tetkik Hakimi : …
+Düşüncesi : İstemin kabulü ile kararın onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Hüküm veren Danıştay Sekizinci Dairesince karar düzeltme dilekçesinde öne sürülen düzeltme nedenleri, 2577 sayılı İdari Yargılama Usulü Kanununun 54 üncü maddesine uygun bulunduğundan, düzeltme istemi kabul edilerek Danıştay Onbeşinci Dairesinin 17/10/2018 tarih ve E:2018/2939, K:2018/6976 sayılı kararı kaldırıldıktan sonra işin gereği görüşüldü.
+İdare ve vergi mahkemeleri tarafından verilen kararların temyiz yolu ile incelenip bozulabilmeleri 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinin 1. fıkrasında yazılı nedenlerin bulunmasına bağlıdır.
+Ankara ... İdare Mahkemesince verilen … tarih, E:…, K:… sayılı kararın dayandığı gerekçe usul ve yasaya uygun olup, bozulmasını gerektiren bir neden bulunmadığından, anılan kararın onanmasına ve yargılama giderlerinin temyiz aşamasında istemde bulunan davalı idarenin üzerinde bırakılmasına, 13/01/2021 tarihinde oybirliğiyle karar verildi.
