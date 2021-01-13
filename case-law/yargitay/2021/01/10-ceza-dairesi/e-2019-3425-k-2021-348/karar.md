@@ -1,0 +1,16 @@
+10. Ceza Dairesi 2019/3425 E. , 2021/348 K.
+
+"İçtihat Metni"Mahkeme : Bursa 5. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet (her iki sanık hakkında)
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+A) Sanık ... hakkında verilen mahkûmiyet hükmünün incelenmesinde;
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilen dışında doğru biçimde belirlendiği anlaşıldığından; sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 28/04/2015 tarih, 2014/462 esas, 2015/135 karar ve 2014/848 esas, 2015/136 sayılı kararlarında da bahsedildiği üzere; gizli soruşturmacılar tarafından sanıktan birden fazla kez uyuşturucu madde alınmasının, ayrıca suç oluşturmayacağı ve gerçek anlamda bir "alım-satım" söz konusu olmadığı gözetilmeden atılı suçun zincirleme olarak işlendiği kabul edilerek, sanığın cezasının TCK'nın 43. maddesi ile artırılması suretiyle fazla ceza tayin edilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazı bu nedenlerle yerinde görülmüş olduğundan, hükmün BOZULMASINA,
+B) Sanık ... hakkında verilen mahkumiyet hükmünün incelenmesinde;
+1-Gizli soruşturmacı görevlendirilmesine ilişkin kararın verildiği tarihte yürürlükte bulunan CMK'nın 139. maddesine göre gizli soruşturmacı görevlendirilebilmesi için işlenen suçun kanunda sayılan ve gizli soruşturmacı kullanılabilecek suçlardan olması, suçun işlendiği konusunda somut delillere dayanan kuvvetli şüphe sebeplerinin bulunması, başka yolla delil elde etme imkanının bulunmaması, suçun örgüt faaliyeti çerçevesinde işlenmiş bir suç olması ve yetkili ve görevli mahkemece bir karar verilmesi gerekir. Suçun sübutunun tespiti için sanıktan uyuşturucu madde alma - temin etme eylemini gerçekleştiren gizli soruşturmacılar kolluk görevlisi ise "suçu ve faili belirleme, suçla ilgili delilleri toplama" konusunda faaliyette bulunabileceklerinden, öncelikle gizli soruşturmacıların adli kolluk görevlisi olup olmadığının araştırılması, adli kolluk görevlisi ise sanık Gelinciğin de atılan suçu kabul etmemesi karşısında da, CMK'nın 139/3. maddesi hükmü de gözetilerek tanık olarak dinlenilip sonucuna göre karar verilmesi gerekirken eksik araştırma ile hüküm kurulması,
+2- Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 28/04/2015 tarih, 2014/462 esas, 2015/135 karar ve 2014/848 esas, 2015/136 sayılı kararlarında da bahsedildiği üzere; gizli soruşturmacı tarafından sanıktan birden fazla kez esrar satın alınmasının, ayrıca suç oluşturmayacağı ve gerçek anlamda bir "alım-satım" söz konusu olmadığı gözetilmeden atılı suçun zincirleme olarak işlendiği kabul edilerek, sanığın cezasının TCK'nın 43. maddesi ile artırılması suretiyle fazla ceza tayin edilmesi,
+Bozmayı gerektirmiş, sanık müdafinin temyiz itirazları bu nedenlerle yerinde olduğundan, CMUK’nın 321. maddesi gereğince hükmün BOZULMASINA, 13.01.2021 tarihinde oy birliği ile karar verildi.
