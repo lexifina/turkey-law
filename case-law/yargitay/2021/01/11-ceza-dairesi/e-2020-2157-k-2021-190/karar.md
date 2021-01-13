@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2020/2157 E. , 2021/190 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik, hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+1- Sanık ...’nin 16.04.2019 tarihli ek karar ile hakkında verilen mahkumiyet hükümlerine yönelik temyiz taleplerinin incelenmesinde;
+Ayrıntıları Yargıtay Genel Kurulu’nun 05.11.2019 tarih, 2019/11-218 esas ve 2019/636 karar sayılı ilamında belirtildiği üzere, ilk hükmü temyiz etmeyen ve lehe bozmadan sirayet nedeniyle yararlanan sanığın bozma sonrası kurulan mahkûmiyet hükümlerini temyiz etme hakkı bulunmadığından bu hükme yönelik temyiz isteminin REDDİNE,
+2- Sanık ... müdafinin özel belgede sahtecilik suçundan kurulan mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde;
+Sanığa yüklenen özel belgede sahtecilik suçunun Kanun’daki cezasının türü ve üst sınırına göre 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden diğer yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanunun 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi gereğince DÜŞMESİNE,
+3- Sanık ... müdafinin, hizmet nedeniyle güveni kötüye kullanma suçundan kurulan mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde;
+Hükümden sonra 24.10.2019 tarihinde 30928 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 7188 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 26. maddesi ile değişik 5271 sayılı CMK'nin 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nin 155/2. maddesinde tanımı yapılan suçun da uzlaşma kapsamına alındığının anlaşılması karşısında; 6763 sayılı Kanun'un 34. maddesiyle, 5271 sayılı CMK'nin 253. maddesinin 24 ve 25. fıkralarındaki uzlaştırma bürosuna ilişkin düzenleme dikkate alınıp, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesi gerekliliği,
+Bozmayı gerektirmiş, sanık müdafinin temyiz nedenleri bu sebeple yerinde görülmüş olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca sair yönleri incelenmeyen hükmün BOZULMASINA, 13.01.2021 tarihinde oy birliği ile karar verildi.
