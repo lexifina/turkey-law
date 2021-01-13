@@ -1,0 +1,11 @@
+1. Hukuk Dairesi 2019/3437 E. , 2021/96 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ :TAPU İPTALİ VE TESCİL
+
+Taraflar arasındaki davadan dolayı ... 4.Asliye Hukuk Mahkemesinden verilen 16.04.2019 gün ve 104-354 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenilmiş olmakla, dosya tetkik olunarak gereği düşünüldü.
+-KARAR-
+Temyiz incelemesine esas olmak üzere;
+Dairece Uyap üzerinden gönderilen 14.10.2020 tarihli dosya eksiklik talebi konulu yazısında; çekişme konusu ... İli ... İlçesi ... Mahallesi, 231 ada 7 parsel sayılı taşınmazın tüm imar evraklarının ilgili merciden temini ile evrakına eklenmesi, Dairemize UYAP üzerinden gönderilmesi istenilmiş olmasına rağmen, mahkemece taşınmaz üzerinde bulunan binaya ait mimari proje, sıhhi tesisat, elekrik, statik plan ve projeleri, zemin etüt raporu ile evrak dosyasının gönderildiği, taşınmaza ait imar cetvellerinin gönderilmediği, geri çevirme gereğinin yerine getirilmediği anlaşılmakla;
+... Belediye Başkanlığı İmar ve Şehircilik Müdürlüğünün 01.12.2020 tarihli, E–40125412–804.01–20070 sayılı yazısı ekinde gönderilen dava konusu taşınmaz üzerindeki binaya ait mimari proje, sıhhi tesisat, elekrik, statik plan ve projeleri, zemin etüt raporu ile evrak dosyasının ilgili merciine iadesine.
+Tamamı mirasbırakan tarafından 18.08.2018 tarihinde davalıya satış suretiyle temlik edilen birleştirilen davaya konu 266 ada 1 parsel (1851,57m2 - arsa) sayılı taşınmazın 15.03.2010 tarihli 757 yevmiye numaralı imar işlemi neticesinde kaydının kapatılıp, 231 ada 7 parsel (2895m2 – bahçe) sayılı taşınmaz olduğu, yeni oluşan 231 ada 7 parsel parsel sayılı taşınmazın 2364/2895 payının davalı adına, 442/2895 payının mirasbırakan adına, 89/2895 payının ise dava dışı kişi adına tescil edildiği görülmekle, 15.03.2010 tarihli 757 yevmiye numaralı imar işlemine dayanak tüm kayıtların (imar cetvelleri vs.) ilgili merciiden temini ile evrakına eklenmesi, geri çevirme kararında belirtilen hususların eksiksiz olarak yerine getirilmesi, aksi halde dosyanın sürüncemede kalması nedeniyle bunun sorumluluk doğuracağının gözetilmesi, geri çevirme kararında belirtilen hususların eksiksiz yerine getirildiğinin mahkeme hakimince denetlendikten sonra gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 13/01/2021 tarihinde oybirliğiyle karar verildi.
