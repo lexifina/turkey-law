@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/5188 E. , 2021/85 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Kocaeli 2. Asliye Ceza Mahkemesiyle Torbalı 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Torbalı 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kocaeli 2. Asliye Ceza Mahkemesinin 05/11/2019 gün ve 2019/992 E. 2019/828 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 13/01/2021 tarihinde oy birliğiyle karar verildi.
