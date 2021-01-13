@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2018/5038 E. , 2021/141 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgenin sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanığın sahte nüfus cüzdanı talep belgesi düzenletip, bununla nüfus cüzdanı aldığının anlaşılması karşısında, sahtecilik suçunun zincirleme olarak işlendiği dikkate alınarak sanık hakkında 5237 sayılı TCK'nin 43. maddesinin uygulanması gerektiğinin gözetilmemesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamış ve TCK’nin 53. maddesinin uygulanmasında Anayasa Mahkemesi’nin 08.10.2015 tarih, 2014/140 esas ve 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Başka bir suçtan hükümlü bulunan sanık ...’in hüküm yüzüne karşı verilmiş ise de, yasa yolu bildiriminde CMK'nın 263. maddesine göre bulunduğu cezaevi aracılığıyla kararı temyiz edebileceğinin belirtilmemesi suretiyle yanıltılması nedeniyle sanığın temyiz isteminin süresinde olduğu kabul edilerek yapılan incelemede; Bozmaya uyularak yapılan duruşmaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanığın yerinde görülmeyen diğer temyiz nedenlerinin reddine, ancak;
+Adli emanetti kayıtlı suça konu nüfus cüzdanının dosyada delil olarak saklanması yerine imhası amacıyla Fatsa Nüfus Müdürlüğü’ne gönderilmesine karar verilmesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından müsadere ile ilgili bölüm çıkarılarak yerine "Adli emanetin 2011/7 sırasında kayıtlı suça konu nüfus cüzdanının dosyada delil olarak saklanmasına" ibaresinin yazılması suretiyle, eleştiri dışındaki diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 13.01.2021 tarihinde oy birliğiyle karar verildi.
