@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2020/251 E. , 2021/23 K.
+
+"İçtihat Metni"Davacı A. ... Ür. Taah. Tic. Ltd. Şti. ile davalılar 1-... 2-... 3-... Mirasçıları a-... (...) b-... c-... d-... (....) e-... arasındaki davadan dolayı ... 18. Asliye Hukuk Hakimliğince verilen 06.11.2018 gün ve 2016/263 E.-2018/629 K. sayılı hükmü onayan Dairemizin 21.10.2019 gün ve 2019/1084 E.-2019/4005 K. sayılı ilamı aleyhinde davalılar ... ve ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada 120.000,00 TL'nin tahsili talep edilmiş, 15.134,98 TL'ye hükmedilmiştir. 14.7.2004 gün ve 5219 sayılı Yasa'nın 2 A-e maddesiyle değiştirilen HUMK'nın 440. maddesi uyarınca 01.01.2019 tarihinden itibaren miktar ve değeri 19.680,00 TL'den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, ödedikleri karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davalılar ... ve ...'ya geri verilmesine, 13.01.2021 gününde oybirliğiyle karar verildi.
