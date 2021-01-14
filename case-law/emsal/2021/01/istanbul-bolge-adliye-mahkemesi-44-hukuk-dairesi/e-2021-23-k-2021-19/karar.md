@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+44. HUKUK DAİRESİ
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F M A H K E M E S İ K A R A R I
+DOSYA NO: 2021/23 Esas
+KARAR NO: 2021/19 Karar
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL 19. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 02/11/2020
+NUMARASI: 2018/374 E. 2020/637 K.
+DAVANIN KONUSU: Menfi Tespit (Ticari Nitelikteki Hizmet Sözleşmesinden Kaynaklanan)
+İSTİNAF KARAR TARİHİ: 14/01/2021
+6100 sayılı HMK'nın 352.maddesi uyarınca dosya incelendi.
+GEREĞİ DÜŞÜNÜLDÜ: Taraflar arasındaki uyuşmazlığın, davacının, davalı şirkete elektrik borcu olmadığına yönelik menfi tespit isteminden kaynaklandığı, buna göre istinaf inceleme görevinin dairemize ait olmayıp, Hâkimler ve Savcılar Kurulu Birinci Dairesi'nce 1 Eylül 2020 tarihi itibari ile uygulanmasına karar verilen 25/06/2020 gün ve 564-586 sayılı iş bölümü kararı uyarınca, İstanbul Bölge Adliye Mahkemesi 3. Hukuk Dairesine ait olduğu anlaşılmakla, görevsizliğe ilişkin aşağıdaki şekilde karar verilmesi gerekmiştir.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; Dosyanın, görevli İstanbul Bölge Adliye Mahkemesi 3. Hukuk Dairesi Başkanlığı'na GÖNDERİLMESİNE, 6100 sayılı HMK 352 maddesi uyarınca dosya üzerinden yapılan ön inceleme sonunda oy birliği ile karar verildi. 14/01/2021
