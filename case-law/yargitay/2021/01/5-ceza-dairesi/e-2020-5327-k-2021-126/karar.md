@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/5327 E. , 2021/126 K.
+
+"İçtihat Metni"Banka veya kredi kartlarının kötüye kullanılması suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Beykoz 2. Asliye Ceza Mahkemesiyle İmamoğlu Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Beykoz 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İmamoğlu Asliye Ceza Mahkemesinin 31/07/2018 gün ve 2018/218 E. 2018/228 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 14/01/2021 tarihinde oy birliğiyle karar verildi.
