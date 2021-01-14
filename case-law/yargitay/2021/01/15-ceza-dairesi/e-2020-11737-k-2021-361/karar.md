@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2020/11737 E. , 2021/361 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Dolandırıcılık ve özel belgede sahtecilik suçlarından sanıkların beraatine ilişkin hükümler, sanıklar müdafii tarafından vekalet ücreti talebiyle sınırlı olarak temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanıkların, katılandan habersiz olarak onun adına .... numaralı telefon hattını çıkartmak suretiyle dolandırıcılık ve özel belgede sahtecilik suçlarını işlediklerinin iddia edildiği olayda; yüklenen suçtan zarar görme ihtimali bulunan ve duruşmadan da haberdar edilmeyen AVEA İletişim Hizmetleri AŞ'nin, CMK'nın 234/b maddesi gereğince kovuşturma evresinde sahip olduğu davaya katılma ve diğer haklarını kullanabilmesi için iddianame ve yerine geçen belgelerin gönderilerek duruşmadan haberdar edilmesi gerektiği, diğer yandan aynı Kanunun 260/1. maddesine göre "kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanların müdahil olmasalar dahi kanun yollarına bavurma haklarının bulunduğu" yönündeki düzenleme gereği dosyada AVEA İletişim Hizmetleri AŞ'nin duruşmadan haberdar edildiğine veya temyiz hakkını kullanabilmesi için hükmün tebliğ edildiğine ilişkin bilgi ve belgeye rastlanmadığının anlaşılması karşısında; davadan AVEA İletişim Hizmetleri AŞ'ye
+haber verildiği veya hükmün tebliğ edildiğini gösteren bilgi ve belgeler var ise belgesinin eklenmesi aksi halde, gerekçeli kararın usulüne uygun olarak tebliğ edilmesi, buna ilişkin belge ile sunarlarsa temyiz dilekçeleri de eklendikten ve bu konuda ek tebliğname düzenlendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 14/01/2021 tarihinde oybirliğiyle karar verildi.
