@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 6. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 6. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/239",
+  "karar_no": "2021/21",
+  "decision_date": "2021-01-14",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=660538100",
+  "source_id": "660538100",
+  "source_sha256": "fc5be45e3940aff06576171bbdb43d172b785356e5a2416496344335e9f11a6e",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:660538100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
