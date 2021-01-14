@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/5339 E. , 2021/137 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; İskenderun 1. Ağır Ceza Mahkemesiyle Ankara 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İskenderun 1. Ağır Ceza Mahkemesinin 17/03/2020 gün ve 2020/104 E. 2020/118 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 14/01/2021 tarihinde oy birliğiyle karar verildi.
