@@ -1,0 +1,24 @@
+T.C.
+İZMİR
+1. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2021/25
+KARAR NO : 2021/45
+DAVA : Tazminat (Haksız Fiilden Kaynaklanan)
+DAVA TARİHİ : 13/01/2021
+KARAR TARİHİ : 15/01/2021
+Davacı tarafından davalı aleyhine açılan Tazminat (Haksız Fiilden Kaynaklanan) davasının mahkememizde yapılan açık yargılaması sonunda, tüm dosya incelendi.
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA: Davacı vekili aracılığı ile sunduğudava dilekçesinde özetle; kaza tarihinde maliki ... ve kaza anındaki sürücüsü ... sevk ve idaresindeki...plakalı aracın İzmir ili Narlıdere İlçesi Ali Özütemiz Sokak ile Pir Sultan Abdal Sokak kesişiminden seyir halindeyken, maliki davacı şirket ve kaza anındaki sürücüsü Adem Temirağa sevk ve idaresindeki ... plakalı araca çarptığını, bu kaza konucunda davacının maliki olduğu araçta yüksek maddi hasar meydana geldiğini, kazanın oluşumunda ... plakalı aracın kusurlu olduğunu, bu aracın kaza tarihinde dava dışı ... Sigorta Anonim Şirketi tarafından ZMMS sigortası bulunduğunu, meydana gelen kaza neticesinde davacı aracında oluşan hasarın tazmini için dava dışı sigorta şirketine hasar bedeli için başvuruda bulunulduğunu, hasar dosyası kapsamında 39.000,00 TL hasar bedelinin davacıya ödendiğini, ancak davacının gerçek zararının teminat limitini aştığı için karşılanmadığını belirterek fazlaya ilişkin haklar saklı kalmak kaydı ile şimdilik 10,00 TL ZMMS teminat limitini aşan bakiye hasara yönelik tazminatın kaza tarihi olan 04/12/2019 tarihinden itibaren işleyecek ticari temerrüt faizi ile birlikte müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+01.07.2012 tarihinde yürürlüğe giren 6102 sayılı Türk Ticaret Kanunu'nun (TTK) 6335 sayılı Kanun ile değişik 4. maddesinde ticari davalar tanımlanmıştır. Buna göre, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ile maddenin devamı fıkralarında belirtilen davalar ticari dava olarak nitelendirilmiştir. Yine aynı Kanunu'un 5/3. maddesinde “Asliye ticaret mahkemesi ile asliye hukuk mahkemesi ve diğer hukuk mahkemeleri arasındaki ilişki görev ilişkisi olup, bu durumda göreve ilişkin usul hükümleri uygulanır” hükmüne yer verilmiştir.
+Anılan yasal düzenlemeler karşısında, Asliye Ticaret Mahkemelerinin özel mahkeme niteliğinde bulunduğu, bu niteliği gereği görev alanının 6102 sayılı Türk Ticaret Kanunu hükümlerine göre belirleneceği ve genel mahkemeler ile arasındaki ilişkinin önceki kanunun aksine görev ilişkisi olduğu açıktır. Asliye Ticaret Mahkemelerinin çekişmeli yargıdaki görev alanının TTK’de ve diğer özel kanunlarda ticari dava olduğu belirtilen davalarla sınırlı olduğu kuşkusuzdur.
+Öte yandan, 6102 sayılı Türk Ticaret Kanunu'nun 6335 sayılı Kanun ile değişik 4. maddesinde ticari davaların; mutlak ticari davalar ve nispi ticari davalar olarak iki gruba ayrıldığı anlaşılmaktadır. Mutlak ticari davalar, tarafların sıfatına veya bir ticari işletme ile ilgili olup olmamasına bakılmaksızın kanun gereği ticari sayılan davalar olup TTK’nin 4/1. maddesinin b, c, d, e, f fıkralarında ve özel kanunlarda düzenlenmiştir. Nispi ticari davalar ise, tarafların tacir sıfatına haiz olduğu ve her iki tarafın da ticari işletmesiyle ilgili uyuşmazlıklardan doğan davalardır. Bir başka ifade ile bu davalar ya bir ticari işletmeyi ilgilendirmeli ya da iki taraf için de ticari sayılan hususlardan doğmaları halinde ticari dava olarak nitelendirilebilirler.
+Dava; trafik kazasından kaynaklanan tazminat davası olup, davalılar arasında sigorta şirketi bulunmamaktadır. Dolayısıyla davalı olarak sigorta şirketinin taraf bulunmadığı tazminat davalarında mahkememiz görevli olmayıp görevli mahkemenin Asliye Hukuk Mahkemesi olması sebebi ile davanın görevsizlik nedeni ile usulden reddine karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Gerekçesi yukarıda açıklanan nedenlerle;
+1. 6100 Sayılı Hukuk Muhakemeleri Kanununun 114/1-c maddesinde "mahkemenin görevli olması" dava şartının noksan olduğu ve noksanlığın giderilmesinin mümkün bulunmadığından aynı kanunun 115/2 maddesi gereğince davanın dava şartı yokluğu sebebiyle USULDEN REDDİNE,
+2. 6100 Sayılı Hukuk Muhakemeleri Kanununun 20. maddesi gereğince mahkememiz kararının kesinleştiği tarihten itibaren 2 hafta içinde mahkememize başvurulduğunda dosyanın görevli İzmir Nöbetçi Asliye Hukuk Mahkemesi'ne gönderilmesine,
+3. 6100 Sayılı Hukuk Muhakemeleri Kanununun 331/2. maddesi gereğince yargılama giderlerinin görevli ve yetkili mahkemece nazara alınacağından bu aşamada yargılama giderleri konusunda karar verilmesine yer olmadığına,
+Dair tarafların yokluklarında verilen kararın tebliğinden itibaren iki hafta içerisinde mahkememize verilecek bir dilekçe ile ya da tarafların bulundukları yer Asliye Ticaret Mahkemesi vasıtasıyla mahkememize gönderilecek bir dilekçe ile İzmir Bölge Adliye Mahkemesine istinaf yasa yolu açık olmak üzere karar verildi.
+
+Katip ... Hakim ...
+E-imza E-imza
