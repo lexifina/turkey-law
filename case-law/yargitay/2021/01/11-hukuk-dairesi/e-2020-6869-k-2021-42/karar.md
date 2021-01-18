@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2020/6869 E. , 2021/42 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Konya 4. Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 24.06.2020 tarih ve 2020/146-2020/505 sayılı kararın Yargıtayca incelenmesinin davacı vekili ve davalılar Bera Holding A.Ş, ... ve ... vekili tarafından istenildiği ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı şirketin yurt dışında birçok ülkede yatırılan paraların istenildiği her an geri çekilebileceği ve karşılığında yüksek oranda faiz verileceği garantisi ile müvekkilinin davalı tarafa para verdiğini, ancak ödenen paranın bir türlü geri alamadığını ileri sürerek davacının davalı şirkette geçerli bir ortaklığı bulunmadığının tespitine ve 34.260,00 Euro’nun davalılardan tahsiline karar verilmesini istemiştir.
+Davalılar, davanın reddini savunmuşlardır.
+Mahkemece, Dairemiz bozma ilamına uyularak yapılan yargılama sonucunda, davanın 7194 sayılı Kanunun 41. maddesi kapsamında olduğu gerekçesiyle dava hakkında karar verilmesine yer olmadığına karar verilmiştir.
+Kararı, davacı vekili ve davalılar Bera Holding A.Ş, ... ve ... vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve 7194 sayılı Yasa'nın 41. maddesiyle 3332 sayılı Yasa'ya eklenen geçici 4. maddesi gereğince dava hakkında karar verilmesine yer olmadığına dair karar vermekle yetinilmesi gerekirken davalı tarafın ileri sürdüğü zamanaşımı def’inin ve hak düşürücü süre itirazının incelenmesinin sonuca etkili olmamasına göre, davacı vekilinin ve davalı ...Ş, ... ve ... vekilinin tüm temyiz itirazlarının reddiyle kararın onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin ve davalı ...Ş, ... ve ... vekilinin tüm temyiz itirazlarının reddiyle kararın ONANMASINA, aşağıda yazılı bakiye 4,90 TL temyiz ilam harcının temyiz eden davalılardan Bera Hoding A.Ş, ..., ... ve davacıdan ayrı ayrı alınmasına, 18.01.2021 tarihinde oybirliğiyle karar verildi.
