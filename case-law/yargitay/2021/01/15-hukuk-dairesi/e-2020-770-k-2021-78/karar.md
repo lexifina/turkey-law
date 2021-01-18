@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2020/770 E. , 2021/78 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-... Turz. San. ve Tic. Ltd. Şti. 2-... 3-... arasındaki davadan dolayı ... Asliye Hukuk Mahkemesince verilen 17.12.2015 gün ve 2014/378 E.-2015/432 K. sayılı hükmü bozan .... Hukuk Dairesi'nin 12.09.2019 gün ve 2016/5605 E.-2019/3546 K. sayılı ilamı aleyhinde davacı ile davalı ... vekillerince karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay .... Hukuk Dairesi'nin karar düzeltme talep edilen 12.09.2018 gün 2016/5605 Esas 2019/3546 Karar sayılı bozma ilamı ile davacı ...'in karar düzeltme dilekçesinin davalı ... ile ... İnş. Nak. Turz. San. ve Tic. Ltd. Şti.'ne tebliğ edilmediği anlaşıldığından bozma ilamı ve davacının karar düzeltme dilekçelerinin adı geçen davalılara tebliğ edilip, karar düzeltme süresinin geçmesi beklendikten ve talepte bulunulması halinde gerekli işlemler tamamlandıktan sonra dosyanın Dairemize gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 18.01.2021 gününde oybirliğiyle karar verildi.
