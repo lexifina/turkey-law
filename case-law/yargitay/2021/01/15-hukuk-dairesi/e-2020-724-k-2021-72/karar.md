@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2020/724 E. , 2021/72 K.
+
+"İçtihat Metni"Davacı... Taah. Tur. Gıda San. Tic. İth. İhr. Ltd. Şti. ile davalı ... (... İnşaat) arasındaki davadan dolayı ... 3. Asliye Hukuk Hakimliğince (.... Sıf.) verilen 08.03.2019 gün ve 2018/32 E.-2019/121 K. sayılı hükmü bozan Dairemizin 04.11.2019 gün ve 2019/2226 E.-2019/4327 K. sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada 7.500,00 TL'nin tahsili talep edilmiş, dava reddedilmiştir. 14.07.2004 gün ve 5219 sayılı Yasa'nın 2 A-e maddesiyle değiştirilen HUMK'nın 440. maddesi uyarınca 01.01.2019 tarihinden itibaren miktar ve değeri 19.680,00 TL'den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, ödedikleri temyiz peşin ve Yargıtay başvurma harçlarının istek halinde temyiz eden taraflara geri verilmesine, 18.01.2021 gününde oybirliğiyle karar verildi.
