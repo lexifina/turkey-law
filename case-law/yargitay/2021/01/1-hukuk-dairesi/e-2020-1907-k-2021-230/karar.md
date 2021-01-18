@@ -1,0 +1,10 @@
+1. Hukuk Dairesi 2020/1907 E. , 2021/230 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasındaki davadan dolayı ... 1.Asliye Hukuk Mahkemesinden verilen 26.11.2015 gün ve 14-522 sayılı karar davalılar karşı davacılar ... ve ... ... vekili tarafından süresinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 02.07.2019 Salı günü için yapılan tebligat üzerine temyiz eden davalılardan (karşı davacılar) ... ... ve vekili Avukat ... ile temyiz edilen davacı (karşı davalı) ... ve vekili Avukat ... geldiler. Davetiye tebliğine rağmen temyiz eden davalı ... gelmedi. Yokluğunda duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekillerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Bilahare Tetkik Hakimi tarafından düzenlenen rapor okundu, düşüncesi alındı. Dosya incelenerek gereği görüşülüp düşünüldü:
+-KARAR-
+Temyiz incelemesine esas olmak üzere;
+Dairenin 05.02.2020 tarihli geri çevrime kararında, “... 6. Asliye Ceza Mahkemesinin 2013/202 Esas, 2014/366 Karar sayılı ve ... 7. Asliye Ceza Mahkemesinin 2014/514 Esas, 2015/330 Karar sayılı kararlarının kesinleşmesinin beklenmesi, kesinleştikten sonra kesinleşme şerhi içeren karar örnekleriyle birlikte dava dosyalarının gönderilmesi” istenildiği halde, yerel mahkeme tarafından geri çevirme kararının gerekleri tam olarak yerine getirilmemiş olup, ... 7. Asliye Ceza Mahkemesinin 2014/514 Esas, 2015/330 Karar sayılı kararı kesinleşmeden dosyanın gönderildiği anlaşılmıştır.
+Bu nedenle, ... 7. Asliye Ceza Mahkemesinin 2014/514 Esas, 2015/330 Karar sayılı kararının kesinleşmesinin beklenmesi, kesinleştikten sonra kesinleşme şerhi içeren karar örnekleriyle birlikte dava dosyasının aslının evraka eklenmesi, geri çevirmeye konu hususun eksiksiz yerine getirilip getirilmediği mahkeme hakimince bizzat titizlikle denetlenerek gereksiz yazışmalara sebebiyet verilmemesi, ondan sonra gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 18.01.2021 tarihinde oybirliğiyle karar verildi.
