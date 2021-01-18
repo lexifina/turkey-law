@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2020/877 E. , 2021/70 K.
+
+"İçtihat Metni"Davacı ... İnş. San. Tic. Ltd. Şti. ile davalı ..., fer'i müdahiller 1-... 2-..., birleşen 2015/28 Esas sayılı davada davacı ... Kaymakamlığı Köyleri Hizmet Götürme Birliği Başkanlığı ile davalı ... İnş. San. Tic. Ltd. Şti. arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince (Tic. Mah. Sıf.) verilen 13.04.2016 gün ve 2014/141 E.-2016/54 K. sayılı hükmü onayan Dairemizin 31.10.2019 gün ve 2019/3068 E.-2019/4261 K. sayılı ilamı aleyhinde davacı-birleşen dosya davalısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezası ile bakiye 31,10 TL red harcının karar düzeltme isteyen davacı-birleşen dosya davalısına yükletilmesine, 18.01.2021 gününde oybirliğiyle karar verildi.
