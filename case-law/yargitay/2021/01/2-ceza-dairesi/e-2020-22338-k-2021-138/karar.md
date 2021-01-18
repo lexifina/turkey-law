@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2020/22338 E. , 2021/138 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜMLER : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Olay günü saat 13.00 sıralarında, sanık ...'nun sohbet bahanesi ile müştekinin yanına gelerek birlikte yürüdükleri sırada Amerikan doları bulunan kabarık bir bez bulduğu, bunun sahibi vardır, sahibini bulalım, diye araştırdıkları sırada sanık ...'nun önceden anlaştıkları gibi fikir ve eylem birliği içerisinde yanlarına gelerek parasını çaldırdığını koşarak geçen birisini görüp görmediklerini sorduğu, ...'nun benim cebimdeki para bu kadar, diyerek gösterip, müştekiyi işaret ederek arkadaş da bankadan çıktı, o da para çekti göstersin demesi üzerine müştekinin cebinde bulunan bankadan çekmiş olduğu ve cebindeki tüm parayı sanık ...'na gösterdiği sanık ...'nun parayı alarak sanık ...'na parayı kağıt içine sararak, böyle mi sarılı diye sorduğu, onun da evet demesi üzerine sanık ...'nun müştekiye bulduğumuz para bu adamın olabilir ama biraz araştıralım dediği ve bakmak için aldığı müştekinin parası yerine müştekinin cebine gazete sarılı bez koyup sanıkların parayı hırsızlaması şeklinde gerçekleşen eylemin 5237 sayılı TCK’nın 141/1. maddesinde tanımlanan hırsızlık suçunu oluşturduğunun kabulü ile;
+Suç tarihi itibarıyla sanıkların eylemlerine uyan 5237 sayılı TCK'nın 141/1 maddesinde tanımlanan hırsızlık suçunun gerektirdiği cezanın türü ve üst sınırına göre, aynı Yasa'nın 66/1-e, 66/2 ve 67/4. maddelerinde öngörülen 12 yıl olağanüstü zamanaşımının suç tarihi olan 23/03/2007 gününden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanık ...,sanık ... müdafinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak sanıklar hakkındaki kamu davasının 5271 sayılı CMK'nın 223/8. maddesi uyarınca zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 18/01/2021 tarihinde oy birliğiyle karar verildi.
