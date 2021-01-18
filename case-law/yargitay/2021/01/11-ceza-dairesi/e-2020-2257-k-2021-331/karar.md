@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2020/2257 E. , 2021/331 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+5271 sayılı CMK’nin 231/8-son cümlesi hükmü uyarınca, 02/05/2007 tarihli mahkûmiyet hükmünden, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 17/04/2015 tarihine kadar asli zamanaşımı süresinin işlediği, bu tarihten sonra denetim süresi içinde işlenen kasıtlı suçtan dolayı verilen ve 13/05/2019 tarihinde kesinleşen mahkûmiyet hükmü nedeniyle ihbar üzerine dosyanın yeniden ele alındığı, böylelikle hükmün açıklanmasının geri bırakılması kararının kesinleştiği 17/04/2015 tarihinden itibaren deneme süresi içinde işlenen ikinci suçun suç tarihi olan 07/06/2016 tarihine kadar zamanaşımının durduğu gözetilerek yapılan incelemede;
+Sanığa yüklenen ve 04/05/2006 tarihinde işlenen "resmi belgede sahtecilik" suçunun Kanun’daki cezasının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e maddesinde öngörülen 8 yıllık asli dava zamanaşımının, kesici son işlem olan sanık hakkında ilk mahkûmiyet hükmünün kurulduğu 02/05/2007 tarihinden, hükmün açıklandığı 22/11/2019 tarihine kadar gerçekleştiği ve kamu davasının zamanaşımı nedeniyle düşmesine karar verilmesi gerektiği gözetilmeden, yargılamaya devamla mahkûmiyet hükmü kurulması,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen asli dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 18/01/2021 tarihinde oy birliğiyle karar verildi.
