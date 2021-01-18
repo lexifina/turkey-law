@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/37965 E. , 2021/411 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 62, 52, 53, 58. maddeleri uyarınca mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Dairemizce, uzlaştırma hükümlerinin uygulanması gerektiğinden bahisle hükmün bozulması üzerine, taraflar arasında uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Sanığın, katılanın çalıştırdığı spot mağazaya giderek laptop bilgisayar beğendiği ve 400 TL'ye anlaştıkları akabinde sanığın katılana "araçla Çankaya'ya gidelim oradan iş yerinden para getirip vereceğim" dediği, birlikte bir ayakkabı mağazasının önünde durdukları, sanığın laptopu alarak araçtan indiği, katılanın yaklaşık 1,5 saat beklediği ve sanığın gelmemesi üzerine araç içerisinde bulunan ruhsattan aracın sahibine ulaştığı ve aracın kiralık olduğunu öğrendiği, araç kiralarken verdiği ehliyetten sanığın ... olduğunun tespit edildiği ve bu şekilde katılana karşı dolandırıcılık suçunu işlediğinin iddia edildiği olayda, sanık savunması ve katılan beyanı ile tüm dosya kapsamından atılı suçun sanık tarafından işlendiğine ilişkin mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Hükümden sonra 24/10/2019 tarih ve 30928 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri düzenlenmiş ve sanığın tekerrüre esas alınan Balıkesir 2. Asliye Ceza Mahkemesinin 2003/898 E 2005/509 K sayılı ilamına konu hizmet nedeniyle emniyeti suistimal suçunun uzlaşma kapsamına alınması karşısında, bu suç yönünden uyarlama yargılaması yapılıp yapılmadığı araştırılıp tekerrüre esas olmaması halinde adli sicil kaydındaki diğer ilamlar incelenerek tekerrür hükümlerinin uygulanıp uygulanmayacağı hususunun infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozma üzerine yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün ONANMASINA, 18/01/2021 tarihinde oybirliğiyle karar verildi.
