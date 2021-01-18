@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2020/879 E. , 2021/83 K.
+
+"İçtihat Metni"Davacı ...Taşıma A.Ş. ile davalılar 1-... İnş. Müh. San. Tic. Ltd. Şti. 2-... ...San. Tekn. A.Ş. arasındaki davadan dolayı ... 3. Asliye Ticaret Mahkemesince verilen 18.06.2018 gün ve 2017/669 E.-2018/441 K. sayılı hükmü bozan Dairemizin 20.06.2019 gün ve 2018/5543 E.-2019/2891 K. sayılı ilamı aleyhinde davalı ... İnş. Müh. San. Tic. Ltd. Şti. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında davalı ... İnş. Müh. San. Tic. Ltd. Şti.'nin HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 384,00 TL para cezası ile bakiye 31,10 TL red harcının karar düzeltme isteyen davalı ... İnş. Müh. San. Tic. Ltd. Şti.'ye yükletilmesine, 18.01.2021 gününde oybirliğiyle karar verildi.
