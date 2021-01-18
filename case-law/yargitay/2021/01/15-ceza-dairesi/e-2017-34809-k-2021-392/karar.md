@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/34809 E. , 2021/392 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, temyiz dışı sanık Mustafa’ya ait işyerinde çalışmadığı halde 02/12/2009 - 05/01/2007 tarihleri arasında sigortalı olarak gösterip gerçeğe aykırı olarak “Sosyal Sigortalar Kurumu İş Yeri Bildirgesi” tanzim edip katılan kuruma vermek suretiyle kurumu zarara uğrattığı ve nitelikli dolandırıcılık suçunu işlediği iddia edilen olayda; suça konu iş yerinin gerçek bir iş yeri olması, işe giriş bildiriminde bulunulan kişilerin isim ve adres bilgilerinin Sosyal Güvenlik Kurumu'na bildirilmiş olması, ilgili kurumun mevzuatı gereği söz konusu işyeri üzerinde denetim yetkisinin bulunması, sanıkların kurumun denetim imkanını ortadan kaldıracak mahiyette hileli bir hareketinin bulunmaması, sanığın işyerinde belli bir dönem çalıştığının anlaşılması, sigorta primlerinin muntazaman ödenmiş bulunması, primlerin yatırılmamış olması halinde ise katılan kurumun alacaklarını her zaman tahsil etme imkanının bulunması, 5510 sayılı Kanun’un 96. maddesince yapılan sağlık harcamalarının da geri alınacağının düzenlenmiş olması karşısında; sanığın üzerine atılı nitelikli dolandırıcılık suçunun yasal unsurları itibariyle oluşmadığı gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılama sonunda, yüklenen suçun unsurlarının oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, beraat hükmünün kanuna aykırı olduğuna ve eylemin suç teşkil ettiğine ilişkin temyiz itirazlarının reddiyle hükmün ONANMASINA, 18/01/2021 tarihinde oybirliğiyle karar verildi.
