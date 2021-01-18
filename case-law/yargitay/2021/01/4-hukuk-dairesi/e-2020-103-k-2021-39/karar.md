@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2020/103 E. , 2021/39 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Sakarya Bölge Adliye Mahkemesi 3. Hukuk Dairesi
+
+Davacılar ... ve diğerleri vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 12/08/2014 gününde verilen dilekçe ile trafik kazası sonucu ölüm nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 17/10/2018 günlü karara karşı davalıların istinaf başvurusu üzerine yapılan incelemede; istinaf başvurusunun kabulüne, Kandıra Asliye Hukuk Mahkemesinin 2014/373-2018/593 sayılı kararının HMK'nın 353/1-b.2 maddesi uyarınca kaldırılarak; davanın kısmen kabulüne dair verilen 13/11/2019 günlü kararın Yargıtayca incelenmesi davalılar vekili tarafından süresi içinde istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+6100 sayılı Hukuk Muhakemeleri Kanunu’nun 362/1-a maddesinde öngörülen kesinlik sınırı, 6763 sayılı Kanunun 44. maddesiyle HMK’ya eklenen Ek-Madde 1’de öngörülen yeniden değerleme oranı dikkate alındığında 2019 yılı için 58.800,00 TL’dir.
+HMK 362/1-a ve 362/2. maddeleri gereğince temyiz edenin sıfatına göre hükmedilen ya da mahkemece kabul edilmeyen bölümünün miktar veya değeri 58.800,00 TL’yi geçmeyen davalara ilişkin bölge adliye mahkeme kararlarının temyizi kabil değildir.
+İhtiyari dava arkadaşı olan davacılar bakımından temyiz sınırı davalıların her bir davacıya yönelik temyizi bakımından ayrı ayrı belirlenecektir. Temyize konu edilen miktarlar, yukarıda belirtilen temyiz kesinlik sınırının altında kalmaktadır. O halde Bölge Adliye Mahkemesi kararının temyiz kabiliyeti olmayıp davalıların temyiz dilekçesinin HMK’nın 362/1-a maddesi gereğince reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalıların temyiz dilekçesinin HMK 362/1-a maddesi gereğince REDDİNE, dosyanın ilk derece mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesi hukuk dairesine gönderilmesine ve peşin alınan harcın istek halinde geri verilmesine 18/01/2021 gününde kesin olarak oy birliğiyle karar verildi.
