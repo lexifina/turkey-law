@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2020/1850 E. , 2021/60 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 9. Hukuk Dairesi
+İLK DERECE MAHKEMESİ : ... Anadolu 24. Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve ...aleyhine 27/11/2015 gününde verilen dilekçe ile yaralamalı trafik kazası nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 26/10/2017 günlü karara karşı davacı vekilinin istinaf başvurusu üzerine yapılan incelemede; istinaf başvurusunun esastan reddine dair verilen 07/02/2019 günlü kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmiş bölge adliye mahkemesinin ilgili kararı HMK 362/1-a maddesi gereğince kesin olduğundan davacı vekilinin temyiz talebinin reddine dair verilen 03/05/2019 günlü ek kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Hükmü temyiz eden tarafın temyiz istemi miktar itibariyle kesin olduğu gerekçesiyle reddedilmiştir. Bölge Adliye Mahkemesince bu yön belirlenmek suretiyle verilen temyiz isteminin reddine ilişkin kararda isabetsizlik bulunmamaktadır. Bu nedenle yerinde olmayan temyiz itirazlarının reddi ile temyiz isteminin reddine ilişkin ek kararın 6100 sayılı HMK'nın 370/1. maddesi uyarınca ONANMASINA, dosyanın ilk derece mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 19/01/2021 gününde oy birliğiyle karar verildi.
