@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2020/6890 E. , 2021/437 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ :Kamu kurum ve kuruluşları zararına dolandırıcılık,özel belgede sahtecilik
+HÜKÜM :TCK nun 158/1 e son , 207/1, 62,53,52 ,maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık müdafi ve O yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığa yüklenen suçlardan zarar görme ihtimali bulunan ve duruşmadan da haberdar edilmeyen Milli Eğitim Bakanlığı’nın, CMK’nın 234/b maddesi gereğince kovuşturma evresinde sahip olduğu davaya katılma ve diğer haklarını kullanabilmesi için iddianame ve yerine geçen belgelerin gönderilerek duruşmadan haberdar edilmesi gerektiği, diğer yandan aynı Kanunun 260/1. maddesine göre ‘kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanların müdahil olmasalar dahi kanun yollarına başvurma haklarının bulunduğu’ yönündeki düzenleme gereği dosyada adı geçenin duruşmadan haberdar edildiğine veya temyiz hakkını kullanabilmesi için hükmün tebliğ edildiğine ilişkin bilgi ve belgeye rastlanmadığının anlaşılması karşısında; davadan haber verildiği veya hükmün tebliğ edildiğini gösteren bilgi ve belgeler var ise belgesinin eklenmesi aksi halde, gerekçeli kararın usulüne uygun olarak tebliğ edilmesi, buna ilişkin belge ile sunarlarsa temyiz dilekçesi de eklendikten ve bu konuda ek tebliğname düzenlendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 19/01/2021 tarihinde oybirliğiyle karar verildi.
