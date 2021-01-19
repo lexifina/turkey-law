@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2020/6733 E. , 2021/145 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Alanya 2. Asliye Hukuk Mahkemesi’nce verilen 15.01.2020 tarih ve 2017/360-2020/35 sayılı kararın Yargıtayca incelenmesinin davalı tarafından istenmiş ise de 29.12.2020 tarihinde davacı tarafından verilen davadan vazgeçme dilekçesi de dikkate alınarak, dosyanın incelemesinin evrak üzerinde yapılmasına karar verildikten sonra temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Dava,tarafların üzerinde serbestçe tasarruf edebilecekleri nitelikte olduğundan davadan feragat hüküm kesinleşinceye değin yapılabilir ve karşı tarafın kabulüne bağlı olmadığı gibi yapıldığı anda kesin hükmün sonuçlarını doğurur. Davacının davadan feragatine ilişkin beyanı davaya son veren taraf işlemi niteliğinde olup HMK’nın 310/3. maddesi uyarınca dosyanın temyiz incelemesi yapılmaksızın feragata ilişkin ek karar verilmek üzere ilk derece mahkemesine tetkiksiz iade edilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dava dosyasının davadan feragate ilişkin ek karar verilmek üzere HMK’nın 310/3. maddesi uyarınca Alanya 2. Asliye Hukuk Mahkemesi'ne TETKİKSİZ İADESİNE, ödediği peşin temyiz harcının isteği halinde temyiz eden davacıya iadesine, 19.01.2021 tarihinde oybirliğiyle karar verildi.
