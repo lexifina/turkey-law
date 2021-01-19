@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2020/8061 E. , 2021/505 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede,
+Sanığın alacaklısını zarara uğratmak maksadıyla şikayete konu .... plakalı aracı 3. şahsa devrettiğinin iddia edilmesi karşısında; araca ilişkin satım sözleşmesi örnekleri getirtilip, sanık ile satın alan arasında akrabalık veya arkadaşlık ilişkisi olup olmadığı araştırıldıktan ve aracın gerçek değeri ile satış değeri arasında fahiş bir fark olup olmadığı belirlenerek, devir işlemine konu aracın değerinin ne kadar olduğu, devir bedelinin ne şekilde tahsil edildiği, sanık aleyhindeki icra takip dosyalarına ya da başka bir borç için ödeme yapılıp yapılmadığı, muvazaalı olduğu iddia edilen araç devrinden elde edilen paranın akıbeti araştırılarak devirden elde edilen paranın herhangi bir borç ödemesinde kullanıp kullanmadığı, borç ödenmiş ise ilgili takip dosyaları getirtilerek , bu borçların muvazaalı ya da hayali olup olmadıklarının tespit edilmesi, araç devrinden elde edilen paraların herhangi bir banka veya sosyal güvenlik kurumlarına olan borcun ödenmesine sarf edilmiş ise bu durumun ilgili yerlere sorularak sonuca göre şikayete konu araç devrinin alacaklıyı zarara sokmak kastıyla yapılıp yapılmadığı hususunda sanığın hukuki durumunun tayini gerekirken eksik inceleme ile beraatine dair kararı verilmesi,
+Kanuna aykırı ve şikayetçi vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye uygun olarak HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 19/01/2021 tarihinde oy birliğiyle karar verildi.
