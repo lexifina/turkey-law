@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/5230 E. , 2021/209 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve .... hakkında yapılan yargılama sırasında; Adana 5. Ağır Ceza Mahkemesiyle Kastamonu Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kastamonu Ağır Ceza Mahkemesinin 13/07/2020 gün ve 2020/187 E. 2020/211 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 19/01/2021 tarihinde oy birliğiyle karar verildi.
