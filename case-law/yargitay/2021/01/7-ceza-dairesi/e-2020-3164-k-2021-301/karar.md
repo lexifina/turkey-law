@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2020/3164 E. , 2021/301 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Sanık ... hakkında beraat, sanık ... hakkında hükümlülük, müsadere, nakil aracının müsaderesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Hükmü temyiz etmeyen sanık ...'un gıyabında verilen kararın, dosya kapsamına göre sanığın bilinen en son adresi olan ve yargılama aşamasında bildirilen ".... Cad. No:13 ..../SAKARYA" adresine tebligat yapılması, tebligatın bila-tebliğ iade olması halinde 6099 sayılı Yasa ile değişik 7201 sayılı Yasanın 21/2. maddesi uyarınca MERNİS adresine tebligat yapılması gerekirken, bu hususa uyulmadan ".... Mah. .... Cad. No:20 İç kapı no:1 ....SAKARYA" adresine yapılan tebligatlar usulsüz olduğundan, her ne kadar adı geçen sanığa gerekçeli kararın bilinen en son adresi olan ve yargılama aşamasında bildirilen adresine usulüne uygun olarak tebliği gerekmekte ise de, usulsüz tebligattan sonra sanık ... müdafii olarak Av. ... tarafından 04/03/2020 tarih ve 06238 yevmiye numaralı vekaletname sunulduğu anlaşıldığından 7201 sayılı Yasa'nın 11.maddesinde yer alan "Vekil vasıtasıyla takip edilen işlerde tebligat vekile yapılır." hükmü gereği kendisini vekille temsil ettiren sanık ... müdafii Av. ...'a gerekçeli kararın usulüne uygun olarak tebliğ edilmesi, hükmü temyiz etmesi halinde temyiz dilekçesi eklendikten ve bu temyize ilişkin ek tebliğname de düzenlendikten sonra Dairemize iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 19/01/2020 tarihinde oy birliğiyle karar verildi.
