@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/5228 E. , 2021/207 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; İskenderun 1. Ağır Ceza Mahkemesiyle Denizli 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Denizli 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İskenderun 1. Ağır Ceza Mahkemesinin 24/02/2020 gün ve 2020/68 E. 2020/80 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 19/01/2021 tarihinde oy birliğiyle karar verildi.
