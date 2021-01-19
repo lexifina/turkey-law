@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2020/3241 E. , 2021/153 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 3. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada Vakfıkebir Asliye Ticaret Mahkemesi’nce (Asliye Ticaret Mahkemesi sıfatıyla) verilen 06.11.2018 tarih ve 2018/85 E.- 2018/1151 K. sayılı kararın davalılar vekili tarafından istinaf edilmesi üzerine, istinaf isteminin reddine dair Samsun Bölge Adliye Mahkemesi 3. Hukuk Dairesi’nce verilen 20.09.2019 tarih ve 2019/609-2019/1149 E.K. sayılı kararın Yargıtayca incelenmesi davalılar vekili tarafından istenilmiş olup, davacı vekili davadan feragat ettiğini UYAP üzerinden 07.01.2021 tarihli havale dilekçesi ile Dairemize bildirmesi üzerine, dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Uyuşmazlık tarafların üzerinde serbestçe tasarruf edebilecekleri nitelikte olup, davadan feragat hüküm kesinleşinceye değin yapılabilir ve karşı tarafın kabulüne bağlı olmadığı gibi yapıldığı anda kesin hükmün sonuçlarını doğurur. Davacı vekilinin davadan feragatine ilişkin beyanı davaya son veren taraf işlemi niteliğinde olup, HMK’nun 310/3. maddesi uyarınca dosyanın temyiz incelemesi yapılmaksızın feragate ilişkin ek karar verilmek üzere Bölge Adliye Mahkemesine tetkiksiz iade edilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dava dosyasının davadan feragate ilişkin ek karar verilmek üzere HMK’nun 310/3. maddesi uyarınca İlk Derece Mahkemesine TETKİKSİZ İADESİNE, ödediği peşin temyiz harcının isteği halinde temyiz eden davalılara iadesine, 19.01.2021 tarihinde oybirliğiyle karar verildi.
