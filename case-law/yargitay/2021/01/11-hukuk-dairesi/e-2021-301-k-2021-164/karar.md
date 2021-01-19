@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2021/301 E. , 2021/164 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 2. Asliye Ticaret Mahkemesi'nce verilen 27.09.2018 gün ve 2018/373 E. - 2018/962 K. sayılı kararı onayan Daire'nin 07.10.2020 gün ve 2020/4630 E. - 2020/3935 K. sayılı kararı aleyhinde asıl davada davalı birleşen davalarda davacı OMV Petrol Ofisi A .Ş. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Dosyanın incelenmesinde, asıl davada davalı birleşen davalarda davacı OMV Petrol Ofisi A.Ş. vekilinin asıl ve birleşen davada verilen kararların Dairemizce onanması üzerine sunduğu karar düzeltme dilekçesinin, birleşen davalarda davalı olan ... vekili ile davalı ...’a tebliğ edildikten sonra karar düzeltme isteminin incelenmesi için dosyanın Dairemize gönderilmesi gerekirken anılan tebligatların yapılmadığı anlaşılmakla, tebligat konusunda yapılan bu eksiklik giderilmeden dosyanın Dairemize gönderilmesi yerinde görülmediğinden, karar düzeltme dilekçesinin birleşen davalarda davalı olan ... vekili ile davalı ...’a usulüne uygun şekilde tebliğ edilerek cevap verme süresinin geçmesi de beklendikten sonra her halükarda karar düzeltme incelemesinin yapılması için dosyanın mahal mahkemesine geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle eksik hususun ikmali için dosyanın mahalline GERİ ÇEVRİLMESİNE, 19.01.2021 tarihinde oybirliğiyle karar verildi.
