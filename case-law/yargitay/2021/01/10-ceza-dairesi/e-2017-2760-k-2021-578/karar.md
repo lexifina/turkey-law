@@ -1,0 +1,12 @@
+10. Ceza Dairesi 2017/2760 E. , 2021/578 K.
+
+"İçtihat Metni"Mahkeme : İSTANBUL 7. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu ve uyarıcı madde ticareti yapma
+Hükümler : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ
+1-İstanbul Kriminal Polis Labarotuvarı Müdürlüğü'nün 09.06.2010 tarihli ekspertiz raporunda sanıklardan ele geçen "maddenin uyuşturucu ve uyarıcı maddeler arasında değerlendirilmeyen JWH-018 etken maddesini içerdiğinin" belirtildiği, yine dosya içerisinde yer alan Adli Tıp Kurumu'nca tanzim olunan 15.11.2013 tarihli raporda, ele geçirilen maddenin JWH-018 olduğu ve 13.02.2011 tarih ve 27845 sayılı Resmi Gazete'de yayımlanan 07.01.2011 tarih ve 2011/1310 sayılı Bakanlar Kurulu kararı ile 2313 sayılı Uyuşturucu Maddelerin Murakabesi Hakkındaki Kanun kapsamına alındığının bildirildiği, maddenin suç tarihinde 5237 sayılı TCK'nın 188. maddesinde, 2313 sayılı Uyuşturucu Maddelerin Murakabesi Hakkındaki Kanun ve 3298 sayılı Kanun ile Uyuşturucu Maddelere Dair 1961 TEK sözleşmesi'nin 1 ve 2 numaralı cetvellerinde yer almadığı; 2313 sayılı Kanun'un 19. maddesinin verdiği yetki uyarınca Resmi Gazete'de yayımlanan 07.11.2011 tarih ve 2011/1310 sayılı bakanlar kurulu kararı ile Uyuşturucu Maddelerin Murakabesi Hakkındaki Kanun kapsamına alındığı anlaşılmış olmakla; Raporlarda belirtilen "JWH-018 isimli maddenin" uyuşturucu ve uyarıcı madde etkisi doğuran bir madde olup olmadığı Adli Tıp Kurumu 5. İhtisas Kurulu'ndan; üretiminin resmi makamların iznine veya satışının yetkili tabip tarafından düzenlenen reçeteye bağlı olup olmadığının Sağlık Bakanlığı İlaç ve Eczacılık Genel Müdürlüğünden sorulması, sonucuna göre eylemin TCK'nın 188. maddesinin 6. fıkrasında düzenlenen uyuşturucu veya uyarıcı madde etkisi doğuran madde ticaretini yapma suçunu oluşturup oluşturmadığı tartışılarak, sanıkların hukuki durumlarının takdir ve tayini gerekirken eksik araştırmaya dayalı olarak hüküm kurulması,
+Kabule göre de;
+2- Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve 7242 sayılı Kanun'la yapılan değişiklikler nedeniyle bu maddenin uygulanması açısından sanıkların durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş sanıklar müdafilerinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan hükümlerin BOZULMASINA 19.01.2021 tarihinde oy birliği ile karar verilmiştir.
