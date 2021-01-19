@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2020/4020 E. , 2021/143 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı Aksaray 2. Asliye Hukuk Mahkemesince verilen 08.10.2019 gün ve 2016/248 E.-2019/307 K. sayılı hükmün Yargıtayca incelenmesinin taraf vekilleri tarafından istenmiş ise de 29.12.2020 tarihinde davacı vekili tarafından verilen davadan feragat dilekçesi de dikkate alınarak, dosyanın incelemesinin evrak üzerinde yapılmasına karar verildikten sonra temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar,duruşma tutanakları,ve tüm belgeleri okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Dava, tarafların üzerinde serbestçe tasarruf edebilecekleri nitelikte olduğundan davadan feragat hüküm kesinleşinceye değin yapılabilir ve karşı tarafın kabulüne bağlı olmadığı gibi yapıldığı anda kesin hükmün sonuçlarını doğurur. Davacının davadan feragatine ilişkin beyanı davaya son veren taraf işlemi niteliğinde olup HMK’nın 310/3. maddesi uyarınca dosyanın temyiz incelemesi yapılmaksızın feragata ilişkin ek karar verilmek üzere ilk derece mahkemesine tetkiksiz iade edilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dava dosyasının davadan feragate ilişkin ek karar verilmek üzere HMK’nun 310/3. maddesi uyarınca Aksaray 2.Asliye Hukuk Mahkemesi'ne TETKİKSİZ İADESİNE, ödedikleri peşin temyiz harcının istekleri halinde temyiz edenlere iadesine, 19.01.2021 tarihinde oybirliğiyle karar verildi.
