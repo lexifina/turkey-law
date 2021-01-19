@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 3. Fikri ve Sınaî Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "Ankara 3. Fikri ve Sınaî Haklar Hukuk Mahkemesi",
+  "esas_no": "2020/157",
+  "karar_no": "2021/15",
+  "decision_date": "2021-01-19",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=681586400",
+  "source_id": "681586400",
+  "source_sha256": "c87c48f686e9ac05268badad73232b755ab9b02e3ca9981c73bf946193aeed56",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:681586400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
