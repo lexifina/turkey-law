@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2017/8547 E. , 2021/471 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri gizleme
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin kovuşturma neticesinde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanığın ve katılan vekilinin yerinde görülmeyen diğer temyiz nedenlerinin reddine, ancak;
+1- Sanığın vergi incelemesine esas olmak üzere kendisinden istenilen 2006 takvim yılına ait defter ve belgeleri yasal süresi içerisinde ibraz etmeyerek defter ve belge ibraz etmeme suçunu işlediği iddiasıyla açılan kamu davasında; sanığın aşamalarda alınan savunmalarında, aynı suç nedeniyle daha önce yargılandığını ve hakkında mahkûmiyet hükümleri kurulduğunu bildirmesi ve dosyada mevcut Bakırköy Asliye Ceza Mahkemesi’nin 29.11.2011 tarihli, 2011/53Esas ve 2011/550 Karar sayılı kararında sanık hakkında defter ve belgeleri gizleme suçundan sanığın mahkümiyetine karar verildiği ancak bu dava dosyasına ait vergi inceleme raporları ile istem yazısının dosyada bulunmadığının anlaşılması karşısında; mükerrer yargılama olup olmadığının tespiti açısından belirtilen dava dosyası getirtilip incelenerek bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesinden sonra, aynı takvim yılı/yıllarına ait defter ve belgelerin birden fazla kez ibrazının istenilmesi halinde yapılan ilk tebliğ ile suçun oluşacağı, ikinci kez istenmesi üzerine ibraz edilmemesinin ikinci bir suç oluşturmayacağı hususu da gözetilerek sanığın hukuki durumunun takdir ve tayini gerekirken hüküm kurulması,
+2- Kendisini vekille temsil ettiren katılan kurum lehine vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 20.01.2021 tarihinde karar verildi.
