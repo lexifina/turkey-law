@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2017/11405 E. , 2021/461 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+Sanığın 2009 takvim yılında birden fazla sahte fatura düzenleme şeklinde gerçekleşen eylemine ilişkin olarak, TCK‘nin 43. maddesi uyarınca zincirleme suç hükümleri uygulanmayarak eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamış, 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, gerekçeli kararda gösterilen delillere, Mahkemenin kovuşturma neticelerine uygun şekilde olaşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafinin yerinde görülmeyen diğer temyiz nedenlerinin reddine; ancak:
+Sanık hakkında, “ 2009 takvim yılında sahte fatura düzenleme” suçundan kamu davası açıldığı, temyize konu kararın gerekçesinde de sanığın 2009 takvim yılında sahte fatura düzenlediği ve bu şekilde vergi usul kanununa muhalefet suçunu işlediği kabul edilmesine karşın, hüküm bölümünde ''sahte fatura kullanma" denilmek suretiyle gerekçe ve hüküm arasında çelişkiye neden olunması,Yasaya aykırı, sanık müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususların aynı Kanun’un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından “sahte fatura kullanmak” ibarelerinin çıkartılarak yerlerine “sahte fatura düzenlemek” ibarelerinin eklenmesi suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 20/01/2021 tarihinde oy birliğiyle karar verildi.
