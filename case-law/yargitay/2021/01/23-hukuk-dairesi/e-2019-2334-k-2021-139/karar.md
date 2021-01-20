@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2019/2334 E. , 2021/139 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne yönelik verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili; müvekkili ile davalı arasında hizmet alım sözleşmesi bulunduğunu, sözleşme kapsamında davalı tarafından çalıştırılan dava dışı işçinin müvekkili aleyhine açtığı işçilik alacakları ile ilgili davanın işçi lehine sonuçlandığını ve bu kapsamda müvekkili tarafından dava dışı işçiye icra takibi sonucunda ödeme yapıldığını, yapılan bu ödemeden sözleşme hükümlerine göre davalının sorumlu olduğunu, müvekkili tarafından ödenen bedelin davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili işçinin ücretlerinden davacının sorumlu olduğunu savunarak davanın reddini talep etmiştir.
+Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre; davacının davalı ile yapılan sözleşme kapsamında SGK kayıtlarına göre davalı bünyesinde çalışan işçiye yapılan ödemeyi aralarında imzalanan sözleşme hükümlerine göre davalıdan talep edebileceği gerekçesiyle davalının sorumluluğunu belirleyen bilirkişi raporu doğrultusunda davanın kısmen kabulüne karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+5219 Sayılı Kanun ile yapılan değişiklik sonucu Hukuk Muhakemeleri Usulü Kanunu'nun (HUMK) 427.maddesinde öngörülen kesinlik sınırı, 5236 sayılı Kanunun 19 uncu maddesiyle HUMK’na eklenen Ek-Madde 4’te öngörülen yeniden değerleme oranı da dikkate alındığında 2016 yılı için 2.190 TL’dir.
+HUMK.nun, 21.07.2004 tarihinde yürürlüğe giren 5219 sayılı Kanun ile değişik 427/4 ncü madde hükmüne göre alacağın tamamının dava edilmiş olması halinde, asıl istemin kabul edilmeyen bölümü, anılan kesinlik sınırını geçmeyen davacı tarafın, temyiz hakkı bulunmamakta ise de, davalı tarafça, kesinlik sınırı üzerinde kalan miktara yönelik temyiz yoluna başvurulması halinde, davacı tarafın, katılma yolu ile temyiz hakkı saklıdır. Somut olayda,dava dilekçesinde, 10.228,99 TL.nın tahsili istenilmiş olup, mahkemece, 9,821,78 TL’nin tahsiline dair verilen karar, reddedilen miktar yönünden davacı vekilince temyiz edilmiştir.İstemin reddedilen kısmı, yukarıda anılan madde hükmüne göre temyiz sınırının altında kaldığı gibi, temyizin katılma yolu ile temyiz de olmamasına göre, davacı vekilinin temyiz isteminin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin mahkeme hükmünün kesin olması nedeniyle REDDİNE, 20.01.2021 tarihinde oy birliğiyle karar verildi.
