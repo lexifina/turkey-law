@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2020/6181 E. , 2021/202 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 5. Hukuk Dairesince istinaf isteminin davacı idare yönünden esastan reddine, davalı yönünden kabulü ile HMK'nun 353/1-b-3 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı yapılan istinaf başvurusu ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince davacı idare yönünden reddi, davalı yönünden kabulüne karar verilerek ilk derece mahkemesinin kararı kaldırılmak suretiyle HMK'nun 353/1-b-3 maddesi uyarınca yeniden hüküm kurulmuş, bu karar taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; taraf vekilleri tarafından yapılan istinaf başvurusunun davacı idare yönünden reddi, davalı yönünden kabulü ile ... 2. Asliye Hukuk Mahkemesinin 2019/187 Esas - 2019/386 Karar sayılı kararı ortadan kaldırılarak,kapama fındıklık niteliğindeki ... ilçesi, ... köyü ... parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-f maddesi uyarınca gelir metodu esas alınarak esas alınarak değer biçilmesine ve kalan kısımda uygulanan değer azalışı yönünden hesaplama hatası düzeltilmek suretiyle
+6100 sayılı HMK'nun 353/l-b-3 maddesi uyarınca yeniden esas hakkında hüküm kurulmasında bir isabetsizlik görülmemiştir. Ancak,
+3'er aylık vadeli mevduatta nemalandırılmasına karar verilen fark bedel davalıya karar tarihi itibariyle ödenemeyeceğinden, 2942 sayılı Kamulaştırma Kanununun 10/9. fıkrası uyarınca işletilecek yasal faizin bitiş tarihinin kararın kesinleşme tarihi olması gerektiği düşünülmeden fark bedele karar tarihine kadar yasal faiz işletilmesine karar verilmesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden;
+... Bölge Adliye Mahkemesi 5. Hukuk Dairesinin 2020/391 ve 2020/1041 karar sayılı ilamının,
+a- 3 nolu bendinde yer alan (karar tarihi olan 04.12.2019) ibaresinin çıkarılmasına yerine (kararın kesinleşme) ibaresinin yazılmasına,
+b- 3 nolu bendinde yer alan (karar tarihi olan 13.07.2020) ibaresinin çıkarılmasına yerine ( kararın kesinleşme) ibaresinin yazılmasına,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi'ne GÖNDERİLMESİNE, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 20/01/2021 gününde oybirliğiyle karar verildi.
