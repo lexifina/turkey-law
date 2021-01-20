@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2018/1244 E. , 2021/487 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Nitelikli yağmaya teşebbüs, görevi yaptırmamak için direnme
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık ...hakkında, tekerrüre esas alınan Balıkesir 1. Asliye Ceza Mahkemesinin 20/03/2012 tarihli 2011/332 Esas ve 2012/226 Karar sayılı mahkumiyetine konu suçun 5237 sayılı TCK’nın 151/1. madde ve fıkrasında tanımlanan mala zarar verme suçuna ilişkin olduğu ve hükümden sonra 24.10.2019 tarihinde 30928 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik yapılmasına dair Kanun'un 26. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının b bendine eklenen alt bentler arasında yer alan ve 5237 sayılı TCK'nın 151/1. madde ve fıkrasında tanımı yapılan mala zarar verme suçunun uzlaşma kapsamına alınmış olması karşısında tekerrüre esas alınan bu ilam sebebi ile uyarlama yargılaması yapılıp yapılmadığı araştırılarak ayrıca tekerrüre esas alınacak başka ilam olup olmadığı da değerlendirilerek sonucuna göre sanık ... hakkında tekerrür hükümlerinin uygulanıp uygulanmayacağı hususu ile sanıklar ..., ... ve ... hakkında 15.04.2020 gün ve 13100 sayılı Resmî Gazete’de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanunun 10. maddesi ile 5237 sayılı TCK’nın 53. maddesinde yapılan değişikliğin, infaz aşamasında mahallinde gözetilmesi olanaklı görülmekle yapılan incelemede:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre. sanık ..., sanıklar ... ve ... müdafiilerinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 20/01/2021 tarihinde oy birliğiyle karar verildi.
