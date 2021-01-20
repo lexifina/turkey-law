@@ -1,0 +1,16 @@
+11. Ceza Dairesi 2020/4831 E. , 2021/443 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte belge düzenleme ve tefecilik
+HÜKÜM : Mahkumiyet
+
+I- 2009 takvim yılında sahte belge düzenleme suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafinin temyiz talebinin incelenmesinde;
+5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışılarak değerlendirildiği, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı, incelenen dosyaya göre kurulan hükümde bir isabetsizlik bulunmadığı anlaşılmış, sanık müdafinin temyiz nedenleri yerinde görülmemiş olduğundan, hükmün ONANMASINA,
+II- 2008 takvim yılında sahte belge düzenleme suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafinin temyiz talebinin incelenmesinde;
+Sanığa yüklenen "2008 takvim yılında sahte belge düzenleme" suçunun yasada gerektirdiği cezasının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun‘un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun‘un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8. maddesi gereğince DÜŞMESİNE,
+III- Tefecilik suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafinin temyiz talebinin incelenmesinde;
+1- Sanığın, POS cihazlarını kullanım amaçları ve sözleşme koşulları dışında, kredi kartı sahiplerinin nakit ihtiyaçlarının karşılanması amacıyla kullanmaktan ibaret fiilinin, hem TCK’nin 241. maddesinde düzenlenen "tefecilik" suçunu hem de 5464 sayılı Banka Kartları ve Kredi Kartları Kanunu'nun 36. maddesinde düzenlenen "gerçeğe aykırı olarak harcama belgesi düzenleme" suçunu oluşturması; TCK'nin 241. maddesinin genel ve 5464 sayılı Kanun'un 36. maddesinin özel norm niteliğinde olması karşısında; “özel normun önceliği” kuralı gereğince, sanık hakkında zincirleme olarak 5464 sayılı Banka Kartları ve Kredi Kartları Kanunu'nun 36. maddesinde düzenlenen zincirleme şekilde "gerçeğe aykırı olarak harcama belgesi düzenleme" suçundan hüküm kurulması gerektiğinin gözetilmemesi yasaya aykırı,
+2- Kabule göre ;5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA,
+20.01.2021 tarihinde oy birliği ile karar verildi.
