@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2020/10614 E. , 2021/77 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen 03.11.2020 gün ve saatte taraflardan gelen olmadığı görülerek evrak üzerinde inceleme yapılmasına karar verildi. İnceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin önceki geri çevirme kararı ile çekişmeli 218 ada 7 parsel sayılı taşınmazın kadastro tespit tutanağının dosyaya getirtilmesi istenildiği halde dosyaya okul arsası vasfıyla tespit gören 228 ada 7 parsele ait kadastro tespit tutanağı eklenilmiş ve çekişmeli taşınmazın kadastro sonucunda oluşmuş tapu kaydının tüm tedavülleriyle birlikte dosya arasına alınması istenilmesine rağmen satış yoluyla ... adına oluşan ve devamında yine satış yoluyla ... adına tescil edilen tapu kayıtları gönderilmiş olup, bu haliyle geri çevirme kararının gereklerinin yerine getirilmediği anlaşılmaktadır.
+Bu nedenle, çekişmeli 218 ada 7 parsel sayılı taşınmazın kadastro tespit tutanağı ile kadastro sonucunda oluşmuş tapu kaydının tüm tedavülleriyle birlikte gösterir şekilde Tapu Müdürlüğünden getirtilerek dosya arasına konulması, gelen cevapların ilgili hakim tarafından kontrol edilerek yeniden geri çevirmeye sebebiyet verilmemesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 20.01.2021 günü oybirliğiyle karar verildi.
