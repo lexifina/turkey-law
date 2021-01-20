@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2018/3116 E. , 2021/343 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya aykırılık
+HÜKÜM : Beraat, müsadere, tasfiye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- .... Mahallesi .... Caddesi No:86/B .... adresindeki .... Tütüncülük adlı işyerinde kaçak sigara satıldığı ihbarı üzerine belirtilen adrese giden kolluk güçlerince ....'ün bulunduğu işyerinde tezgah altında 40 karton kaçak sigaranın ele geçirilmesi şeklinde gerçekleşen olayda; sanık ...'un tespitin yapılması sırasında işyerine gelerek sigaraların kendisine ait olduğunu beyan ettiği, ancak son celsede, eski beyanlarından dönerek işyeri ile herhangi bir ilgisinin bulunmadığını, olay günü ...'ün kendisini dükkana çağırması üzerine oraya gelerek suçu üstlendiğini beyan ettiği, soruşturma aşamasında bilgi sahibi olarak beyanına başvurulan ...'ün işyerinin abisi ...'e ait olduğunu, kendisinin geçici olarak işyerinde bulunduğunu söylediği, Mahkemece, ... ve ... hakkında suç duyurusunda bulunulmasına karar verildiğinin anlaşılması karşısında, bu şahıslar hakkındaki soruşturmanın sonucu beklenerek, dava açılması halinde dosyaların birleştirilmesi, dava açılmaması halinde ise soruşturma evrakının getirtilip incelenmesi, ilgili belge örneklerinin onaylı suretlerinin dosya içerisine alınması ve delillerin hep birlikte değerlendirilerek sonucuna göre sanıkların hukuki durumunun takdir ve tayini gerekirken eksik inceleme ile karar verilmesi,
+2-Dava konusu kaçak eşyanın 5607 sayılı Yasanın 13/1. maddesi yollamasıyla TCK 54/4. maddesi uyarınca müsaderesi ile yetinilmesi gerekirken tasfiyesine de hükmedilmesi,
+Bozmayı gerektirmiş, katılan Gümrük İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 20.01.2021 tarihinde oy birliğiyle karar verildi.
