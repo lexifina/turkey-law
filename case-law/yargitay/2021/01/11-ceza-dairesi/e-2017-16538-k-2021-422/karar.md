@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2017/16538 E. , 2021/422 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin inanç ve takdirine, incelenen dosya içeriğine göre sanık ve katılan vekilinin yerinde görülmeyen diğer temyiz taleplerinin reddine, ancak;
+1-Sahte fatura düzenleme suçlarında her takvim yılında işlenen suçların birbirinden ayrı ve bağımsız suçları oluşturduğu, ancak aynı takvim yılı içerisinde farklı zamanlarda sahte fatura düzenleme eylemlerinin bir bütün halinde zincirleme şekilde sahte fatura düzenleme suçunu oluşturacağı anlaşılmakla, her takvim yılındaki eylemlerin ayrı ayrı zincirleme biçimde işlenmiş suçları oluşturacağı gözetilmeden sanık hakkında tek hüküm kurulması suretiyle eksik ceza tayini,
+2-Kendini vekille temsil ettiren katılan lehine hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca maktu vekalet ücretine hükmedilmesi gerekirken dilekçe yazım ücretine hükmolunması,
+3-Kabule göre de;
+a)Tekerrüre esas alınan Bakırköy 28. Asliye Ceza Mahkemesinin 2007/281 Esas ve 2008/274 Karar sayılı ilamının TCK'nin 155/2. maddesinde düzenlenen hizmet nedeniyle güveni kötüye kullanma suçuna ilişkin olması ve hükümden sonra 24.10.2019 tarih ve 30928 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun’un 26. maddesi ile değişik 5271 sayılı CMK'nin 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bentler arasında yer alan hizmet nedeniyle güveni kötüye kullanma suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nin 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek, 6763 sayılı Kanun’un 35. maddesi ile değişik CMK'nin 254. maddesi uyarınca aynı Kanun’un 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre söz konusu ilam ya da adli sicil kaydında yer alan sair ilamlar esas alınarak TCK'nin 58. maddesinin uygulanıp uygulanmayacağının değerlendirilmesi gerekliliği,
+b)5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 20.01.2021 tarihinde oy birliğiyle karar verildi.
