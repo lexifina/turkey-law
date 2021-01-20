@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2020/3909 E. , 2021/236 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İhaleye fesat karıştırma (her iki sanık hakkında üçer kez), özel belgede sahtecilik (sanık ... hakkında üç kez)
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Başvurularının kapsamına göre incelemenin; katılan ... vekilinin sanıklar hakkında ihaleye fesat karıştırma suçlarından kurulan beraat hükümlerine, sanıklar müdafin ise beraat hükümleri yönünden vekalet ücretine hasren vaki temyiz itirazlarıyla SINIRLI OLARAK YAPILMASINA karar verildikten sonra gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sanık ... bakımından yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Sanık ... hakkında beraat hükümleri yanında hükmün açıklanmasının geri bırakılması kararlarının da verilmiş olması nedeniyle lehine vekalet ücretine hükmedilmemesinde bir isabetsizlik yok ise de; Avukatlık Asgari Ücret Tarifesinin 13/5. maddesinde yer alan "Beraat eden ve kendisini vekil ile temsil ettiren sanık yararına Hazine aleyhine maktu avukatlık ücretine hükmedilir" biçimindeki düzenleme nazara alınarak, kendisini vekille temsil ettiren ve beraatine karar verilen sanık ... yararına maktu vekalet ücreti takdir edilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanık ... müdafin ve katılan ... vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 1 numaralı bendine "Kendisini vekille temsil ettiren sanık ... için karar tarihindeki Avukatlık Asgari Ücret Tarifesinin 13/5. maddesi uyarınca takdir edilen 2.640 TL maktu vekalet ücretinin Hazineden alınarak adı geçen sanığa verilmesine," ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun olan sanık ... hakkındaki hükümlerin DÜZELTİLEREK, delilleri takdir ve gerekçesi gösterilmek suretiyle sanık ... hakkında ihaleye fesat karıştırma suçundan verilen beraat hükümleri usul ve kanuna uygun olduğundan yerinde görülmeyen katılan vekilinin ve sanık müdafin temyiz itirazlarının reddiyle hükümlerin DOĞRUDAN ONANMASINA 20/01/2021 tarihinde oy birliğiyle karar verildi.
