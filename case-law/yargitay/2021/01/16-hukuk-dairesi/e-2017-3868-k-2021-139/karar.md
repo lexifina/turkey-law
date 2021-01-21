@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2017/3868 E. , 2021/139 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... İlçesi ... Köyü çalışma alanında bulunan 2125 parsel sayılı 223,00 metrekare yüzölçümündeki taşınmaz, tapu kaydı nedeniyle davalıların murisi ... adına tespit ve tescil edilmiştir. Davacı ..., satın alma ve tapu kaydına dayanarak, terditli olarak tapu kaydının iptali ve adına tescili, olmadığı taktirde tazminat istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 2125 parsel sayılı taşınmazın ... adına olan tapu kaydının iptali ile davacı ... adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dava, kadastrodan önceki haklara dayanan tapu iptali ve tescil istemine ilişkindir. Bu tür davalarda husumetin, tapu kayıt malikine yöneltilmesi gerekir. Somut olayda çekişmeli 2125 parsel sayılı taşınmaz, davalıların murisi ... adına tapuya tescil edilmiş olup, davalı ... taşınmazın tapu kayıt maliki değildir.
+Hal böyle olunca; Mahkemece, davalı ... aleyhindeki davanın, pasif husumet ehliyeti yokluğundan reddine karar verilmesi gerekirken, bu hususun göz ardı edilmesi isabetsiz olup, temyiz edenin sıfatına göre temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulüyle hükmün BOZULMASINA, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 21.01.2021 gününde oybirliğiyle karar verildi.
