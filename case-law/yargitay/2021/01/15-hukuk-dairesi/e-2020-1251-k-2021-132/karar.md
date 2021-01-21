@@ -1,0 +1,8 @@
+15. Hukuk Dairesi 2020/1251 E. , 2021/132 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı bozmaya uyularak verilen hüküm taraf vekillerince temyiz edilmiş, davalı ... vekili tarafından duruşma istenmiş olmakla duruşma için tayin edilen günde asıl ve birleşen dosya davalısı ... vekili Avukat ... geldi. Asıl ve birleşen dosya davacıları vekili ve diğer asıl ve birleşen dosya davalılar vekili ve asiller gelmedi. Temyiz dilekçelerinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davalı ... avukatı dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara ve mahkemece uyulan bozma kararı gereğince inceleme yapılarak hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve bozmanın şümulü dışında kalarak kesinleşen cihetlere ait temyiz itirazlarının incelenmesinin artık mümkün olmamasına göre tarafların yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşmasında vekille temsil
+edilmediğinden davacı yararına vekâlet ücreti takdirine yer olmadığına, aşağıda yazılı bakiye 238,50 TL temyiz ilam harcının temyiz eden asıl ve birleşen dosya davacılarından alınmasına, fazla alınan temyiz peşin harcının istek halinde temyiz eden asıl ve birleşen dosya davalılarına geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 21.01.2021 gününde oybirliğiyle karar verildi.
