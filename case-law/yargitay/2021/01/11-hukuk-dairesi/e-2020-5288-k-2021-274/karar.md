@@ -1,0 +1,6 @@
+11. Hukuk Dairesi 2020/5288 E. , 2021/274 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 8. Asliye Ticaret Mahkemesi'nce verilen 29.03.2018 gün ve 2016/786 E. - 2018/238 K. sayılı kararı bozan Daire'nin 15.05.2019 gün ve 2018/3560 E. - 2019/3195 K. sayılı kararı aleyhinde asıl ve birleşen davada davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, bazı noksanlıkların ikmali için mahalline gönderilen dosyanın eksikliklerin giderilmesinden sonra gönderildiği anlaşılmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan hallerden hiçbirisine uymayan asıl ve birleşen davada davacı vekilinin karar düzeltme isteminin REDDİNE, aşağıda yazılı bakiye 154,70 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 1041,90 TL para cezasının karar düzeltilmesini isteyen asıl ve birleşen davada davacıdan alınarak Hazine'ye gelir kaydedilmesine, 21.01.2021 tarihinde oybirliğiyle karar verildi.
