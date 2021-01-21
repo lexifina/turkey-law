@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2020/5266 E. , 2021/266 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Hatay 8. Asliye Ceza Mahkemesiyle Bakırköy 22. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev ve yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Bakırköy 22. Ağır Ceza Mahkemesi tarafından Hatay 8. Asliye Ceza Mahkemesine yetkisizlik ve görevsizlik kararı verildiği, ancak Bakırköy 22. Ağır Ceza Mahkemesi ile Hatay 8. Asliye Ceza Mahkemesi arasında görev uyuşmazlığı çıkmayacağı gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Hatay 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 22. Ağır Ceza Mahkemesinin 30/12/2019 gün ve 2019/442 E. 2019/122 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 21/01/2021 tarihinde oy birliğiyle karar verildi.
