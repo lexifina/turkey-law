@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2017/2065 E. , 2021/508 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Beraat
+
+Sanık hakkında 2011 takvim yılında sahte fatura düzenlediği iddiasıyla açılan kamu davasında; sanığın, satışlarının gerçek olduğunu, komisyon karşılığı POS cihazı aracılığı ile kredi kartından işlem yaptığı iddialarını kabul etmediğini savunması, vergi tekniği raporunda, sanığın yasal defter ve belgelerinin tetkikinden ve alınan ifadelerden POS cihazı aracılığıyla nakit ihtiyacı olan kişilere komisyon karşılığı para kullandırdığı ve birçok farklı kişiye ait kredi kartlarından çekim yapılmış olmasına karşın beş mükellefe sahte faturalar düzenlediğinin belirtilmesi karşısında, suçun unsurlarının ve maddi gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından;
+1-Sanık hakkında ilgili takvim yılında tefecilik suçu yönünden soruşturma ve kovuşturma yapılıp yapılmadığın araştırılması, var ise dava dosyasının getirtilerek incelenmesi, bu davayı ilgilendirebilecek ve delil olabilecek belgelerin örneklerinin çıkartılarak dosya içine konulması,
+2- İlgili vergi dairesinden sanığın adlarına fatura düzenlediği ve mükellefiyeti olan kişiler hakkında sahte fatura kullanma suçuna ilişkin karşıt inceleme yapılıp yapılmadığının sorulması, yapılmış ise raporlarının onaylı örneklerinin istenmesi,
+3- Kanaat oluşturacak sayıda POS cihazı ile çekim yapılan kredi kartı sahiplerinin ve adlarına fatura düzenlenen mükeleflerin tespit edilerek CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, kredi kartlarından yapılan çekimlerin hangi hukuki ilişkiye dayanarak yapıldığının ve sanıktan gerçekten faturalarda yazılı malı alıp almadıklarının sorulması, ticari ilişki sırasında kiminle muhatap olduklarının, sanığı tanıyıp tanımadıklarının sorulması,
+4- Vergi tekniği raporunda sanığın alışlarının yüzde kırk üçünü gerçekleştirdiği ... hakkında düzenlediği tüm faturaların sahte olduğu yönünde vergi tekniği raporu bulunduğunun belirtilmesi karşısında, gerektiğinde faturaların, gerçek kontör satımına ilişkin olup olmadığının belirlenmesi yönünden, sanığın satımını yaptığını söylediği kontörlerle ilgili kayıtları getirtilerek, yeterli kontör girişi olup olmadığı, alım ve satım miktarlarının uygunluğu yönünden bilirkişi incelemesi yaptırılması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile beraat hükmü kurulması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 21.01.2021 tarihinde oy birliği ile karar verildi.
