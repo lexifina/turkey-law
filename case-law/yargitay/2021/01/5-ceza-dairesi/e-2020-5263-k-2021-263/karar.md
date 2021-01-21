@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/5263 E. , 2021/263 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Karabük Ağır Ceza Mahkemesi ve Çankırı Ağır Ceza Mahkemesiyle Bakırköy 20. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, Karabük ve Çankırı Ağır Ceza Mahkemesi kararlarındaki gerekçeye göre, yerinde görülmeyen Bakırköy 20. Ağır Ceza Mahkemesinin 30/10/2019 gün ve 2019/343 E. 2019/27 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 21/01/2021 tarihinde oy birliğiyle karar verildi.
