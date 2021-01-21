@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2020/5114 E. , 2021/532 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahtecilik, Dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+Sanığın yokluğunda verilen kararın, aynı zamanda bilinen en son adresi olan MERNİS adresine öncelikle Tebligat Kanunu’nun 21/1. maddesine göre tebliği gerekirken, doğrudan Tebligat Kanunu'nun 21/2. maddesi gereğince yapılan 23/06/2014 tarihli tebliğ işlemi usulsüz olduğu gibi temyiz dilekçesi ekinde sunulan belgeden sanığın 22/06/2014-02/07/2014 tarihleri arasında raporlu olduğu, geçerli bir mazeretinin de bulunduğu anlaşılmakla, 01/07/2014 tarihli temyizinin süresinde olduğu belirlenip temyiz isteminin reddine dair 09/07/2014 tarihli ek karar kaldırılarak yapılan incelemede:
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık ve müdafiinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+1- Ankara Cumhuriyet Başsavcılığı’nın 12/04/2013 tarih, 2013/15657 esas numaralı iddianamesi ile sanık hakkında TCK’nin 157/1, 204/1 ve 53/1 maddelerinin tatbiki istenerek kamu davası açıldığı, tekerrür hükmü sevk maddesinde yer almadığı halde, 5271 sayılı Ceza Muhakemesi Kanunu’nun 226. maddesi uyarınca sanığa ek savunma hakkı verilmeden ve adli sicil kaydı da okunmadan TCK’nin 58.maddesi uygulanmak suretiyle savunma hakkının kısıtlanması, yasaya aykırı,
+2- Sanığa yüklenen 5237 sayılı TCK’nin 157/1. maddesinde düzenlenen dolandırıcılık suçu nedeniyle, hükümden sonra 24/10/2019 tarih ve 30928 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun’un 26. maddesi ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince uzlaştırma işlemleri yapılmasından sonra sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+3- Kabule göre de; 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ve müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, 21.01.2021 tarihinde Üye ...’ın Dolandırıcılık suçu yönünden Uzlaşma hükümlerinin uyarlanmayacağına dair değişik gerekçesi ile sair yönlerinde ise oy birliği ile karar verildi.
+
+DEĞİŞİK GEREKÇE
+Sanık ...'nun kefil Abdülkadir Köroğlu adına sahte imza atarak düzenlediği bonoyu yaptığı alış veriş sırasında katılan ...'e verdiği iddia ve kabul edilen olayda; Uzlaşma kapsamında kalan basit dolandırıcılık suçu ile Uzlaşma kapsamında kalmayan resmi evrakta sahtecilik suçunun birlikte ve aynı kişiye karşı işlenmiş olması nedeni ile CMK'nin 253. maddesi uyarınca uzlaşma hükümlerinin uygulanamayacağı düşüncesi ile sayın çoğunluğun basit dolandırıcılık suçu yönünden uzlaşma hükümlerinin uygulanması gerektiğine ilişkin bozma düşüncesine katılmıyorum.
