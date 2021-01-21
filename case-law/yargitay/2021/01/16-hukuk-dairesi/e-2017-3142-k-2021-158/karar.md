@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2017/3142 E. , 2021/158 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; “yapılan araştırma ve incelemenin yetersiz olduğu belirtilerek, mahallinde yaşlı, tarafsız ve yöreyi iyi bilen üç kişilik yerel bilirkişi kurulu ve taraf tanıklarının katılımı ile yeniden keşif icra edilmesi, yerel bilirkişiler ve taraf tanıklarının ayrı ayrı dinlenilip bu şahıslardan, çekişme konusu taşınmazların taraflar arasında yapılan taksim ve ifraz sonucu belirlenen ve fiilen kullanılagelen sınırının neresi olduğu ve taksim tarihinden sonra taraflar arasında sınır hususunda ihtilaf bulunup bulunmadığı sorularak, fen bilirkişisi raporunda denetime olanak verecek şekilde işaretlettirilmesi, bundan sonra toplanan ve toplanacak deliller birlikte değerlendirilip sonucuna göre karar verilmesi” gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, temyize konu 108 ada 102 parsel sayılı taşınmazın 20.06.2016 tarihli fen bilirkişi raporunda (A) harfi ile gösterilen bölümün tapu kaydının iptali ile davacıya ait 108 ada 101 parsel sayılı taşınmaza eklenmek suretiyle tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davalıdan alınmasına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 21.01.2021 gününde oybirliği ile karar verildi.
