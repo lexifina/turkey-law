@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 7. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 7. Hukuk Dairesi",
+  "esas_no": "2019/1955",
+  "karar_no": "2021/94",
+  "decision_date": "2021-01-21",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=628941800",
+  "source_id": "628941800",
+  "source_sha256": "b4b41856cbc4f080ee01f4ec2dcbf03994992099a3b1af42c96d7dec23827dab",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:628941800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
