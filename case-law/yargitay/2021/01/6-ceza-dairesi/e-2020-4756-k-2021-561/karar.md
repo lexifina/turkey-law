@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2020/4756 E. , 2021/561 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Görevi yaptırmamak için direnme, hakaret, kamu malına zarar verme
+HÜKÜMLER : Mahkumiyet, beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Kamu malına zarar verme suçu yönünden suçtan zarar gören İçişleri Bakanlığının kovuşturma aşamasından haberdar edilmediği, 5271 sayılı CMK'nın 260/1.maddesine göre katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için kanun yolunun açık olduğu, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu'nun 19.10.2010 tarih, 2010/9- 149 Esas ve 2010/205 Karar sayılı ilamında da belirtildiği üzere müştekinin katılan sıfatını alabilecek surette suçtan zarar gördüğü konusunda araştırma yapmayı gerektirecek bir tereddüt bulunmadığı görüldüğünden, CMK'nın 237/2. maddesi uyarınca 26.12.2018 tarihli dilekçe ile yapmış oldukları katılma talebinin kabul edilerek suçtan zarar gören İçişleri Bakanlığının davaya katılan sıfatıyla kabulüne karar verilmekle yapılan incelemede;
+Sanıkların eylemine uyan 5237 sayılı TCK'nin 152/1-a, 265/1-3, 125/1-3-a. maddelerindeki suçlar için öngörülen cezanın türü ve üst sınırına göre, sanık ... hakkında kamu malına zarar verme suçundan verilen beraat ile diğer sanıklar hakkında kurulan mahkumiyet kararının verildiği 20/01/2012 tarihi ile inceleme tarihi arasında aynı Kanun'un 66/1-e maddesinde öngörülen 8 yıllık sürenin zamanaşımını kesen bir neden olmaksızın geçmiş bulunması,
+Bozmayı gerektirmiş, sanıklar ..., ...., ... ve sanık ... vasisi ... ile katılan İçişleri Bakanlığı vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8/1. maddesi aracılığıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak sanıklar hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 21.01.2021 tarihinde oy birliğiyle karar verildi.
