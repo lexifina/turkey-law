@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2017/5939 E. , 2021/151 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Davacı ...'in dayandığı Toprak Tevzi Komisyonunca oluşturulan 26 ada 2 parsel sayılı 51 sıra nolu tapu kaydının tesisinden itibaren iktisap sebeplerini de gösterecek şekilde tüm geldi kayıtlarının ve tesisinden itibaren oluşum belgeleri eklenmek suretiyle tüm tedavüllerinin (geldi-gitti kayıtlarının) ve bu tapu kaydının kadastro çalışmaları sırasında revizyon görüp görmediği araştırılarak, varsa revizyon gördüğü taşınmazların kadastro tutanakları ile kadastro sonucu oluşan tapu kayıtları ile tespite dayanak belgelerinin onaylı örneklerinin, ve kaydın revizyon gördüğü tüm taşınmazları komşuları ile birlikte gösterir pafta örneğinin getirtilerek dosya arasına konulması,
+2- Toprak Tevzi Komisyonunca oluşturulan 26 ada 2 parsel sayılı 51 sıra nolu taşınmazı çevresi ile gösterecek şekilde toprak tevzi haritasının ve çekişmeli taşınmaza komşu taşınmazların kadastro tespit tutanakları ile varsa dayanak kayıtlarının tesislerinden itibaren tüm tedavülleri ile kadastro sonucu oluşan tapu kayıtlarının getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 21.01.2021 gününde oybirliğiyle karar verildi.
