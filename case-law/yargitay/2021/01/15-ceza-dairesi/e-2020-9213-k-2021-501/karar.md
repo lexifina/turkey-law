@@ -1,0 +1,7 @@
+15. Ceza Dairesi 2020/9213 E. , 2021/501 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Temyiz isteminin reddi
+
+Yerel Mahkemece sanığın istinaf talebinin süresinde olmaması nedeniyle istinaf başvurusunun reddine dair 20/06/2017 tarihli ek karar verildiği, bu karara yönelik sanık tarafından 23/06/2017 tarihli dilekçe ile istinaf talebinde bulunulduğu, İstanbul Bölge Adliye Mahkemesi 22. Ceza Dairesince 12/09/2017 tarih, 2017/1658, 2017/1660 sayılı kararı ile istinaf talebinin reddine kesin olarak karar verildiği, bu kez sanık tarafından anılan kararın bozulması istemiyle temyiz yoluna başvurulduğu, İstanbul Bölge Adliye Mahkemesi 22. Ceza Dairesince 02/03/2020 tarih, 2017/1658 esas, 2017/1660 karar sayılı ek kararı ile sanığın temyiz talebinin reddine karar verildiği, sanığın ise bu kararı temyiz ettiği anlaşılmakla, Bölge Adliye Mahkemesi'nce verilen temyiz isteminin reddine ilişkin 02/03/2020 tarih, 2017/1658 esas, 2017/1660 sayılı ek kararda bir isabetsizlik görülmediğinden, bu karara yönelik sanığın temyiz itirazlarının 5271 sayılı CMK'nın 298. maddesi gereğince REDDİNE, 28/02/2019 tarihinde yürürlüğe giren 7165 Sayılı Kanun’un 8. maddesi ile değişik 5271 sayılı CMK’nın 304/1. maddesi gereğince dosyanın Sakarya 3. Ağır Ceza Mahkemesine, kararın bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 22. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21/01/2021 tarihinde oybirliğiyle karar verildi.
