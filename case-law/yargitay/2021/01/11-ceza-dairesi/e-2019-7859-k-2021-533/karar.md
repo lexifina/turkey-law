@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2019/7859 E. , 2021/533 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+5271 sayılı CMK’nin 231/8-son cümlesi uyarınca, 10/02/2009 olan suç tarihinden hükmün açıklanmasının geri bırakılması kararının kesinleştiği 15/02/2011 tarihine kadar bazı kesintilerle dava zamanaşımı süresinin işlediği, bu tarihten sonra denetim süresi içinde işlenen kasıtlı suçtan dolayı verilen ve 02/06/2014 tarihinde kesinleşen mahkûmiyet hükmü nedeniyle ihbar üzerine dosyanın yeniden ele alındığı, böylelikle hükmün açıklanmasının geri bırakılması kararının kesinleştiği 15/02/2011 tarihinden itibaren, deneme süresi içinde işlenen ikinci suçun suç tarihi olan 22/04/2011 tarihine kadar dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık müdafiinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+1-Yargıtay İçtihadı Birleştirme Kurulu'nun 14.12.1992 tarih ve 1/5 ve Ceza Genel Kurulu'nun 24.03.1998 gün ve 51/106 sayılı kararlarında açıklandığı üzere; kambiyo senetlerinde yapılan sahteciliğin resmi belgede yapılmış sayılabilmesi için, ilgili kambiyo senedinin Türk Ticaret Kanunu'nda öngörülen bütün unsurları taşıması gerekir. Aksi takdirde yasal unsurları taşımayan bir kambiyo senedinde sahtecilik yapılması halinde fiil, özel belgede sahtecilik suçunu oluşturacaktır. 6102 sayılı Kanunun 776. maddesi uyarınca senet metninde bulunması gerekli zorunlu unsurlardan olan "keşide yeri" bulunmaması halinde senedin özel belge niteliğinde olacağı, dosya içerisinde bulunan suça konu belge aslı üzerinde heyetimizce yapılan gözlemde keşide yerinin belirtilmediği, çek vasfında bulunmadığı anlaşıldığından, sanığın eyleminin TCK'nin 207. maddesi uyarınca özel belgede sahtecilik suçunu oluşturacağı gözetilmeden yazılı şekilde resmi belgede sahtecilik suçundan mahkumiyet hükmü kurulması yasaya aykırı,
+2- Kabûle görede;
+5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 21.01.2021 tarihinde oy birliği ile karar verildi.
