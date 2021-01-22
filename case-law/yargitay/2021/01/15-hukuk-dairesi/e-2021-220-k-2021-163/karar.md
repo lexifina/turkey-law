@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2021/220 E. , 2021/163 K.
+
+"İçtihat Metni" Davacı ... ile davalılar ... vs. arasındaki davadan dolayı ... 2. Asliye Hukuk Hakimliğince verilen 10.03.2020 gün ve 2019/47 E.-2020/122 K. sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay Büyük Genel Kurulu’nun 23.01.2020 tarih ve 1 sayılı kararı gereğince Dairemizin görevi 30.09.1988 tarihli 1987/2 Esas, 1988/2 Karar sayılı Yargıtay İçtihadı Birleştirme Kurulu kararı kapsamında kat karşılığı inşaat sözleşmesine göre yükleniciden haricen satın alınan bağımsız bölüme ilişkin uyuşmazlıklarla ilgilidir.
+Taraflar arasındaki uyuşmazlık, kat karşılığı inşaat sözleşmesine göre inşaat yapan yükleniciden haricen satın alınan taşınmazla ilgili olmayıp, taraflar arasında, davalının kendisine ait gayrimenkulde yaptığı inşaattan yapılan harici satış sözleşmesi bulunduğundan, temyiz incelemesini yapma görevi Yargıtay 14. Hukuk Dairesi’ne aittir. Ne var ki; uyuşmazlık ile ilgili Yargıtay 14. Hukuk Dairesi’nin görevsizlik kararı üzerine Dairemize Hukuk İşbölümü İnceleme Kurulu tarafından incelenmeksizin gönderildiğinden 6728 sayılı Danıştay Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 21/2. maddesi ile değişik 2797 sayılı Kanun'un 60/3. maddesi gereğince Hukuk İşbölümü İnceleme Kurulu'na gönderilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın Yargıtay Hukuk İşbölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 22.01.2021 gününde oybirliğiyle karar verildi.
