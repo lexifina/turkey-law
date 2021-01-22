@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2020/4152 E. , 2021/204 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Davacı, kullanım kadastrosu sırasında 6831 sayılı Kanun'un 2/B maddesi gereğince Hazine adına orman sınırları dışına çıkartıldığı belirtilerek Hazine adına tescil edilen taşınmazın tapu kaydına davalılar lehine konulan kullanım şerhinin kısmen iptali ve kendi adına da şerh verilmesi istemi ile dava açmış; taşınmazın yargılama sırasında ise, taşınmazın dava devam ederken 6292 sayılı Kanun uyarınca davalılara satıldığını belirterek davasını tapu iptal ve tescil istemli olarak ıslah etmiş olduğuna göre bu nitelikteki davalar hakkında verilen kararların temyiz inceleme görevinin Yargıtay Birinci Başkanlık Kurulu'nun 23.01.2020 tarih ve 1 sayılı kararı ve 07.07.2020 tarih ve 2020/173 sayılı Yargıtay Birinci Başkanlar Kurulu kararının 3. maddesinin B/ğ bendi uyarınca Yargıtay 5. Hukuk Dairesi'ne ait olması nedeniyle dosyanın, Yargıtay 5. Hukuk Dairesi Başkanlığı'na gönderilmek üzere Yargıtay Hukuk İş Bölümü İnceleme Kurulu’na GÖNDERİLMESİNE, 22.01.2021 gününde oybirliğiyle karar verildi.
