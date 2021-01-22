@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2021/153 E. , 2021/175 K.
+
+"İçtihat Metni"Davacı-karşı davalı ..., temlik alan davacı ... ile davalı-karşı davacı ... arasındaki davadan dolayı ... 11. Asliye Hukuk Mahkemesince verilen 04.10.2020 gün ve 2020/32 E.-2020/426 K. sayılı hükmün Yargıtayca incelenmesi davalı-karşı davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Daha önce davanın esası hakkında verilen karar Yargıtay'ca bozulmuş olsa dahi, bozmadan sonra yapılan yargılama sırasında ilk derece mahkemesince verilen ihtiyati tedbir, ihtiyati haciz kararlarının kabulü veya reddi halinde istinaf yoluna başvurulabileceği, davalı-karşı davacı ... tarafından 23.09.2020 tarihli ihtiyati tedbirinin kaldırılması talebinin reddine dair verilen karara karşı kanun yoluna başvurulduğundan inceleme mercii Bölge Adliye Mahkemeleri olması nedeniyle dosyanın ait olduğu Bölge Adliye Mahkemesi'ne gönderilmek üzere ilk derece mahkemesine iadesine, 22.01.2021 gününde oybirliğiyle karar verildi.
