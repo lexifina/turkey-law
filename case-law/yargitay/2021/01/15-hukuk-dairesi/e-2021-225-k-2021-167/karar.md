@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2021/225 E. , 2021/167 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... Türk Katılım ... A.Ş., İhbar Olunan .... arasındaki davadan dolayı ... Bölge Adliye Mahkemesi 4. Hukuk Dairesince verilen 06.11.2020 gün ve 2020/1515 E.-2020/1348 K. sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay Büyük Genel Kurulu’nun 23.01.2020 tarih ve 1 sayılı kararı gereğince Dairemizin görevi 30.09.1988 tarihli 1987/2 Esas, 1988/2 Karar sayılı Yargıtay İçtihadı Birleştirme Kurulu kararı kapsamında kat karşılığı inşaat sözleşmesine göre yükleniciden haricen satın alınan bağımsız bölüme ilişkin uyuşmazlıklarla ilgilidir.
+Taraflar arasındaki uyuşmazlık, yüklenicinin temlikine dayalı tapu iptâli tescili değil, taşınmaz kaydındaki davalı yararına olan ipoteğin kaldırılması isteminden kaynaklanmadığından temyiz incelemesini yapma görevi Yargıtay 14. Hukuk Dairesi’ne aittir. Ne var ki; uyuşmazlık ile ilgili Yargıtay 14. Hukuk Dairesi’nce görevsizlik kararı üzerine Dairemize HİİK tarafından incelenmeksizin gönderildiğinden 6728 sayılı Danıştay Kanunun ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 21/2. maddesi ile değişik 2797 Sayılı Kanun'un 60/3. maddesi gereğince dosyanın Hukuk İşbölümü Kuruluna gönderilmesi gereklidir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın görevli Yargıtay Hukuk İşbölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 22.01.2021 gününde oybirliğiyle karar verildi.
