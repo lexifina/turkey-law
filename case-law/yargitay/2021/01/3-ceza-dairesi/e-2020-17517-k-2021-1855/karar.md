@@ -1,0 +1,13 @@
+(Kapatılan)3. Ceza Dairesi 2020/17517 E. , 2021/1855 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, 6136 sayılı Kanun'a muhalefet
+HÜKÜMLER : Hükmün açıklanması suretiyle mahkumiyetler
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+1)Sanığın denetim süresinde kasten yeni bir suç işlemesi nedeniyle hükümlerin açıklanmasına karar verilirken açıklanan hükümde, Avrupa İnsan Hakları Mahkemesinin (Hadjianastassiou/Yunanistan, 16.12.1992; Van de Hurk/Hollanda, 19.04.1994; Hiro Balani/İspanya 09.12.1994; Ruiz Torija/İspanya, 09.12.1994) kararlarında, Türkiye Cumhuriyeti Anayasası'nın 141/3, 5271 sayılı CMK'nin 34. ve 230. maddeleri ile Yargıtay Ceza Genel Kurulunun 05.05.2015 tarih ve 2014/145 Esas, 2015/145 Karar sayılı kararı gereğince mahkemenin gerekçeli kararında iddia, savunma, tanık beyanları ve diğer deliller somut olarak açıklanarak suçun öğeleri, kanıtlandığı kabul edilen olaylar denetime elverişli şekilde gösterilerek ve deliller tartışılarak mahkemenin ulaştığı sonuç sanık, mağdur, Cumhuriyet savcısı ve diğer okuyan herkesi tatmin edici olması gerekirken, yazılı şekilde eksik ve yetersiz gerekçe ile karar verilerek 5271 sayılı CMK'nin 34. ve 230. maddelerine aykırı karar verilmesi,
+2)Sanık hakkında, Mahkemenin 13.04.2010 tarih ve 2009/961 Esas-2010/295 Karar sayılı ilamı ile TCK'nin 86/1, 86/3-e, 29, 62. maddeleri gereğince verilen “11 ay 7 gün” hapis cezası ile 6136 sayılı Kanun'un 13/1,62. maddeleri gereği verilen “10 ay hapis 500 TL adli para cezasının” TCK'nin 51. maddesi gereğince ertelendiği, hükümlerin sanık müdafii tarafından temyizi üzerine 5271 sayılı CMK'nin 231. maddesi yönünden değerlendirilmesi gerekçesi ile Dairemizin 31.10.2013 tarih ve 2012/30286 Esas-2013/25947 Karar sayılı ilamı ile bozulduğu, bozma sonrası yapılan yargılama sonucunda sanık hakkında hükümlerin açıklanmasının geri bırakılmasına
+dair karar verildiği, sanığın denetim süresi içinde kasıtlı bir suç işlemesi nedeniyle mahkemece açıklanması geri bırakılan hükmün açıklanmasına karar verilmiş ise de; Ceza Genel Kurulunun 09.02.2016 tarih, 2014/71 Esas, 2016/42 Karar sayılı ilamı gereğince sanığın 1412 sayılı CMUK'un 326/son maddesi gereğince kazanılmış hakkı nedeniyle hapis cezalarının ertelenmesine karar verilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükümlerin bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 25.01.2021 gününde oy birliğiyle karar verildi.
