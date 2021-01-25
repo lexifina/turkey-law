@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2018/1214 E. , 2021/280 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Gerekçeli karar başlığında davacı ... vekili olarak gösterilen Avukat ...’ya adı geçen davacı tarafından verilmiş bir vekaletname dosya içerisinde bulunmadığından, anılan davacı tarafından adı geçen avukata verilmiş vekaletname varsa aslının ya da harçlandırılmış ve baro pulu yapıştırılmış onaylı örneğinin dosyaya konulması, vekalet verilmemiş ise gerekçeli kararın ve temyiz dilekçesinin 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde adı geçen davacıya tebliğ edilerek temyiz süresinin beklenilmesi,
+2- Gerekçeli karar başlığında davalılar ..., ... ve ... vekili olarak gösterilen Avukat ...’e anılan davalılar tarafından verilmiş bir vekaletname dosya içerisinde bulunmadığından, davalılar tarafından adı geçen avukata verilmiş vekaletname varsa aslının ya da harçlandırılmış ve baro pulu yapıştırılmış onaylı örneğinin dosyaya konulması, vekalet verilmemiş ise gerekçeli kararın ve temyiz dilekçesinin 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde adı geçen davalılara tebliğ edilerek temyiz süresinin beklenilmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 25.01.2021 gününde oybirliğiyle karar verildi.
