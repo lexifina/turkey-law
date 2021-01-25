@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2020/9394 E. , 2021/484 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü;
+- K A R A R -
+Dava dosyasında uyuşmazlık konusu anataşınmaza ait (... İli, Merkez ... Köyü 1550 ada 12 parsel) tüm malikleri gösteren dava tarihi itibariyle ve ayrıca son tapu kaydının dosya arasına alınmadığı anlaşılmakla anataşınmazın üzerinde kurulu olduğu tüm parsel ya da parsellerde kat mülkiyeti veya kat irtifakı kurulup kurulmadığı, birden fazla parselde kurulu ise 5711 sayılı Yasa ile değişik 634 sayılı Kat Mülkiyeti Yasası hükümlerine göre toplu yapı yönetimine geçilip geçilmediği, geçilmiş ise tarihi, 5711 sayılı Yasa ile değişik Kat Mülkiyeti Yasası'nın 66. ve 67. maddeleri gereğince toplu yapıyı oluşturan imar parselleri ve ortak yerlerin tapuda birbirleriyle bağlantıları sağlanmak suretiyle irtibatlandırılıp irtibatlandırılmadığı sorularak buna ilişkin tapu kayıtlarının ve toplu yapı yönetim planı örneğinin, toplu yapı kurulmamış ise ilgili ada ve parsellere ait tapu kayıtları ile taşınmaza ait yürürlükteki yönetim planları örneklerinin Tapu Müdürlüğünden,
+Sorularak alınacak cevap yazılarının dosya içerisine konulmasından ve istenilen hususların yerine getirildiğinin mahkeme hakimince bizzat denetlenmesinden sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Bölge Adliye Mahkemesine yeniden GERİ ÇEVRİLMESİNE, 25/01/2021 gününde oybirliğiyle karar verildi.
