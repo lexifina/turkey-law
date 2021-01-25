@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2020/1441 E. , 2021/324 K.
+
+"İçtihat Metni"MAHKEMESİ :BÖLGE ADLİYE MAHKEMESİ 20. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada Ankara 2. Fikri ve Sınaî Haklar Hukuk Mahkemesi'nce verilen 08.06.2018 tarih ve 2018/213 E. - 2018/245 K. sayılı kararın davacı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin esastan reddine dair Ankara Bölge Adliye Mahkemesi 20. Hukuk Dairesi'nce verilen 24.01.2020 tarih ve 2018/1951 E. - 2020/77 K. sayılı kararın Yargıtay'ca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı şirketin "SEBAGO" markasının tescil tarihinden itibaren ekonomik bir değer oluşturacak şekilde kullanmadığını ileri sürerek dava konusu edilen 157087 sayılı markanın kullanmama nedeni ile iptaline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddine karar verilmesini talep etmiştir.
+İlk derece mahkemesince, iddia, savunma ve tüm dosya kapsamına göre, davacı şirket vekilinin 21.02.2018 tarihli duruşma gününü bildiği hâlde gelip davasını takip etmediği gibi mazeret de bildirmediği, dosyanın aynı tarihli duruşmada işlemden kaldırıldığı, üç aylık yasal süre içerisinde taraflarca yenilenmediği gerekçesiyle, davanın HMK’nın 150. maddesi gereğince açılmamış sayılmasına karar verilmiştir.
+Karara karşı davacı vekili tarafından istinaf kanun yoluna başvurulmuştur.
+İstinaf mahkemesince yapılan yargılama sonucunda, davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kuralları gözetildiğinde İlk Derece Mahkemesince verilen kararda bir isabetsizlik olmadığının anlaşılmasına göre yapılan istinaf başvurusunun HMK'nın 353/b-1 maddesi uyarınca Bölge Adliye Mahkemesince esastan reddine ilişkin kararın usul ve yasaya uygun olduğu kanısına varıldığından Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, aşağıda yazılı bakiye 4,90 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 25.01.2021 tarihinde kesin olarak oybirliğiyle karar verildi.
