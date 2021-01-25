@@ -1,0 +1,18 @@
+16. Ceza Dairesi 2020/6146 E. , 2021/12 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2 ve 3713 sayılı Kanunun 5. maddesi ile TCK'nın 53/1, 58/9 ve 63 maddeleri uyarınca verilen mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Sanık müdafiinin duruşmalı inceleme isteminin, İlk Derece ve Bölge Adliye Mahkemesinde, silahların eşitliği ve çelişmeli yargılama ilkesi doğrultusunda, savunmaya yeterli imkanın sağlanması ve bu hakkın etkin şekilde kullandırılmış olması, temyiz denetiminde sınırsız şekilde yazılı savunma imkanının kullanılabilme olanağının bulunması karşısında savunma hakkının kısıtlanması söz konusu olmadığından, 01.02.2018 tarihli ve 7079 sayılı Kanunun 94. maddesi ile değişik CMK’nın 299/1. maddesi uyarınca takdiren REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler, tanık beyanları ve gerekçe içeriğine göre yapılan incelemede;
+Zorunluluk nedeni gösterilmeden SEGBİS vasıtasıyla savunma alınmasına yargılamanın hiçbir aşamasında itiraz etmeyerek zımnen kabul etmiş olan sanığın bu yöntemle savunma alınmasının silahların eşitliği ve adil yargılama ilkesi çerçevesinde savunmasında zaafiyet oluşturmadığı anlaşıldığından bu yöndeki 28.12.2020 tarihli
+dilekçesinde bildirdiği itirazları yerinde görülmeyerek savunmasının SEGBİS ile alınması bozma nedeni yapılmamıştır.
+Toplanan delillerin suçun sübuta erdiği hususunda vicdani kanaatin oluşması için yeterli olup, şüpheye yer bırakmamış olması karşısında; sair temyiz itirazlarının reddine, ancak;
+1- Anayasanın 138/1. maddesi hükmü, TCK'nın 61. maddesinde düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerde 3/1. maddesinde düzenlenen orantılılık ilkesi çerçevesinde; suçun işleniş biçimi, işlenmesinde kullanılan araçlar, işlendiği zaman ve yer, konusunun önem ve değeri, meydana getirdiği tehlike ile sanığın kasta dayalı kusurunun ağırlığı, güttüğü amaç ve saikin yanında, TCK 61/3 maddesi gereğince suçun unsuru olan hususların temel cezanın belirlenmesinde esas alınamayacağına ilişkin düzenleme de göz önünde bulundurularak; hukuka, vicdana, dosya kapsamına uygun şekilde alt sınırdan makul düzeyde uzaklaşılarak bir cezaya hükmedilmesi gerektiği gözetilmeden teşdidin derecesinde yanılgıya düşülmek suretiyle fazla ceza tayin edilmesi,
+2- Kabul ve uygulamaya göre de;
+Tayin edilen temel cezadan 3713 sayılı Terörle Mücadele Kanununun 5. maddesi uyarınca artırım yapılırken 3713 sayılı Kanunun 5. maddesinin 1. fıkrası uyarınca artırım yapıldığının belirtilmesi gerektiği gözetilmeden, uygulama maddesinin yalnızca 3713 sayılı Kanunun 5. maddesi olarak gösterilmesi,
+Bozmayı gerektirmiş sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan bu sebeplerden dolayı hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, sanığın tutuklulukta geçirdiği süre, bozma nedeni, atılı suç için kanun maddelerinde öngörülen ceza miktarı ve mevcut delil durumu gözetilerek tahliye talebinin reddi ile tutukluluk halinin devamına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304/1. maddesi uyarınca dosyanın Hatay 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Adana Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.01.2021 tarihinde oybirliğiyle karar verildi.
