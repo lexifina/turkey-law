@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2020/5434 E. , 2021/961 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kişiyi hürriyetinden yoksun kılma, silahla tehdit, 6136 sayılı Yasaya aykırılık ve işyeri dokunulmazlığının ihlali
+HÜKÜMLER : Mahkumiyet
+Gereği görüşülüp düşünüldü:
+Mahkemenin 28.01.2014 tarih 2007/548 Esas – 2014/69 Karar sayılı ilamı ile silahla tehdit, konut dokunulmazlığını ihlal ve 6136 sayılı yasaya muhalefet suçlarından hükmün açıklanmasının geri bırakılmasına dair kararlarının, itiraz edilmeden kesinleştiği, Yargıtay 14. Ceza dairesinin 2018/2164 esas, 27/03/2018 tarihli ilamının kişiyi hürriyetinden yoksun kılma suçuna yönelik olduğu gözetilmeksizin bu suçlardan verilen hükmün açıklanmasının geri bırakılmasına ilişkin kararlarında bozulduğu düşüncesiyle silahla tehdit, konut dokunulmazlığını ihlal ve 6136 sayılı Yasaya muhalefet suçlarından kurulan 26.03.2019 tarihli hükümler hukuki değerden yoksun olduğu kabul edilerek mağdurlar ... ve ...'a yönelik kişiyi hürriyetinden yoksun kılma suçundan verilen hükümlere hasren yapılan incelemede;
+Bozmaya uyularak, yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanık müdafiinin atılı suçun unsurlurının oluşmadığına, mahkumiyete yeterli delil olmadan usul ve yasaya aykırı karar verildiğine dair temyiz itirazlarının reddiyle hükmün ONANMASINA, 25.01.2021 gününde oy birliğiyle karar verildi.
