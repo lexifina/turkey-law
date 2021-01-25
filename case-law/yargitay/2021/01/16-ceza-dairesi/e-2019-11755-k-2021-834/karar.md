@@ -1,0 +1,14 @@
+16. Ceza Dairesi 2019/11755 E. , 2021/834 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Yalova Ağır Ceza Mahkemesinin 20.07.2017 tarih ve 2017/198 - 2017/179 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 221/4, 62, 53, 58/9, 63 ile 3713 sayılı Kanunun 5/1 maddeleri uyarınca verilen mahkumiyet kararına yönelik istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince sanık hakkında silahlı terör örgütüne üyelik suçuna ilişkin kesin olarak verilen hüküm, 24.10.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanunun 29. maddesi ile 5271 sayılı CMK'nın 286. maddesine eklenen üçüncü fıkradaki düzenleme gereğince temyiz yolunun açılması üzerine anılan Kanuna eklenen geçici 5. maddenin 1/f bendinde belirtilen süre içinde temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre, sanığın çocuğunu örgüte müzahir okula göndermesi örgütsel faaliyet olarak değerlendirilemeyeceği kabul edilerek yapılan incelemede;
+1-)Gerekçeli kararda "... Sanık ...'in tam bir gizlilik esasına ve hücre tipi yapılanmaya dayanan FETÖ/PDY silahlı terör örgütünü dağıtacak nitelikte, örgütün yapılanma şemasını ortaya koyacak bilgiler vermesi beklenemeyeceğinden, konumu gereği bilmesi beklenen bilgileri de samimi olarak ortaya koymuş olması ve bu bağlamda verdiği bilgilerin özellikle ilin bayan yapılanmasına ilişkin olarak örgütü zaafa uğratacak , örgüte önemli boyutta zarar verecek , örgüt faaliyetlerini belli ölçüde sekteye uğratacak elverişli bilgi boyutunda olduğu anlaşılmakla, verdiği bilgilerin nitelik ve kapsamı değerlendirilerek etkin pişmanlık hükümleri uygulanmak suretiyle ..." şeklinde kabul olmasına karşın en üst hadden indirim yapılarak ceza tayin edilmesi gerekir iken yazılı şekilde hüküm kurulmak suretiyle gerekçe ile hüküm arasında çelişkiye düşülmesi,
+2-)Silahlı terör örgütüne üye olma suçu temadi eden suçlardan olup yakalanma ile temadi kesileceğinden gerekçeli karar başlığında suç tarihinin temadinin kesildiği yakalanma tarihi olan “27.01.2017 ” yerine "15.07.2016 " olarak yazılması,
+Kanuna aykırı, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, bu sebeplerden dolayı hükümlerin CMK'nın 302/2. maddesi uyarınca BOZULMASINA ,28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın, Yalova Ağır Ceza Mahkemesine gönderilmesine, kararın bir örneğinin bilgi için İstanbul Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.01.2021 tarihinde oybirliğiyle karar verildi.
