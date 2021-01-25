@@ -1,0 +1,14 @@
+19. Ceza Dairesi 2019/5865 E. , 2021/400 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+TEMYİZ EDENLER : Sanık, Katılan Vekili
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanun'un 62. maddesi ile değişik 5607 sayılı Kanun'un 5.maddesi uyarınca, kovuşturma aşamasında "etkin pişmanlık" hükümlerinin uygulanmasının olanaklı hale geldiği anlaşılmakla ilgili hükümlerin uygulanma koşullarının bulunup bulunmadığı araştırılarak sonucuna göre sanığın hukuki durumunun yerel mahkemece yeniden değerlendirilmesi zorunluluğu,
+2- Tüm dosya kapsamından sanığın amcasının oğlu olan malen sorumluya ait kamyonda şoför olarak çalıştığının ve ele geçirilen kaçak akaryakıtı şoförlüğünü yaptığı nakil aracında kullanmak için aldığını beyan ettiğinin ve nakil aracının 03/04/2013 tarihinde de kaçakçılık suçunda kullanıldığının anlaşılması karşısında; malen sorumlunun kendisine ait kamyonda kullanılmak üzere temin edilmiş ve ele geçirilmiş olan 11.000 litre kaçak akaryakıtın varlığından haberdar olmadığına dair beyanına itibar edilemeyeceği hususu ile davaya konu kaçak eşyanın nakil vasıtasının taşıma yüküne göre miktar ve hacim bakımından ağırlıklı bölümünü oluşturması ve dava konusu eşyanın değeri ile nakil vasıtasının değeri dikkate alındığında nakil vasıtasının müsaderesinin işlenen suça nazaran daha ağır sonuçlar doğurmayacağı, bu nedenle TCK'nin 54/3. maddesi uyarınca hakkaniyete de aykırı olmayacağı bu nedenle aracın suça tahsis edildiği gözetilerek, suçta kullanılan nakil aracının müsaderesi yerine yazılı şekilde iadesine karar verilmesi,
+3-Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nin 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş ve sanık ile katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye aykırı olarak, HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 25/01/2021 tarihinde oy birliğiyle karar verildi.
