@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2018/1217 E. , 2021/281 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Gerekçeli karar ve temyiz dilekçesinin, aleyhine hüküm kurulanlar ... oğlu ... ile ... oğlu ...’ya tebliğine ilişkin dosya içerisinde herhangi bir belge veya bilgi bulunmadığından, gerekçeli karar ve temyiz dilekçesi anılan kişilere tebliğ edilmiş ise buna ilişkin tebliğ belgesinin eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması; tebliğ edilmemiş ise, gerekçeli karar ve temyiz dilekçelerinin adı geçene 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi,
+2- Dava konusu 266 ada 38 ve 334 ada 15 parsel sayılı taşınmazların tespit maliki olan ...’nın baba hanesinde ismi yazılı ..., çekişmeli 280 ada 31 parsel sayılı taşınmazın tespit maliki olan ...’nın baba hanesinde ismi yazılı ... ile çekişmeli 259 ada 1 parsel sayılı taşınmazın tespit maliki olan ...’nın babası olan ...’nın baba hanesinde yazılı ...’nin aynı kişi olup olmadıkları hususunun Nüfus Müdürlüğü ve Jandarma aracılığıyla araştırılması, alınacak cevabi yazıların dosyasına konularak yukarıda belirtilen ... isimli kişi veya kişilerin veraset ilamının getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 25.01.2021 gününde oybirliğiyle karar verildi.
