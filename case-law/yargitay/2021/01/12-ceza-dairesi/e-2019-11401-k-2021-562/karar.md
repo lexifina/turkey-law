@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/11401 E. , 2021/562 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın reddi
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan Adana 1. Ağır Ceza Mahkemesinin 2011/223 Esas – 2013/95 Karar sayılı ceza dosyası kapsamında, davacının Uyuşturucu veya Uyarıcı Madde Ticareti Yapma veya Sağlama suçundan 22.04.2010 - 28.06.2011 tarihleri arasında tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 23.03.2013 tarihinde kesinleştiği, tutuklama tarihi itibariyle davanın yürürlükte bulunan 5271 sayılı Ceza Muhakemeleri Kanununa tabi olduğu anlaşılmakla;
+Davacının 25.000,00 TL maddi, 50.000,00TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece, 7.939.60 TL maddi, 14.000,00 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedilmesi üzerine dairemizce yapılan incelemede davacı hakkında verilen beraat hükmünün 23.03.2013 tarihinde Yargıtay incelemesinden geçmeksizin kesinleştiği, tazminat davasının ise 17.11.2014 tarihinde açıldığı, 5271 sayılı CMK'nın 142/1. maddesine göre koruma tedbirleri nedeniyle tazminat istemlerinin herhalde hükmün kesinleşme tarihini izleyen bir yıl içinde dava konusu edilebileceği hususu göz önüne alındığında beraat hükmünün kesinleşme tarihini izleyen bir yıl içinde açılmadığı gözetilerek davanın reddine karar verilmesi gerektiği gerekçesi ile hükmün bozulması üzerine yerel mahkemece duruşma açılıp, davanın reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekilinin tüm temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 25.01.2021 tarihinde oybirliğiyle karar verildi.
