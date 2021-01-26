@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2017/14065 E. , 2021/667 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet, beraat
+
+Gerekçeli karar başlığında müşteki olarak gösterilen ...'nün "katılan" olarak mahallinde düzeltilmesi ve zincirleme suçlarda suç tarihinin son suçun işlendiği tarih olması nedeniyle, suça konu belgelerin en son 21.02.2011 tarihinde kullanılmış olduğu anlaşıldığından gerekçeli karar başlığında yanlış yazılı suç tarihinin mahallinde düzeltilmesi mümkün görülmüştür.
+1-Sanık ... hakkında verilen mahkumiyet hükmüne yönelik sanık müdafinin, sanık ... hakkında verilen beraat hükmüne yönelik katılan vekilinin temyiz nedenlerinin incelenmesinde;
+Sanık ... hakkında yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışılarak değerlendirildiği, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı, incelenen dosyaya göre kurulan hükümde bir isabetsizlik bulunmadığı anlaşılmış; sanık ... hakkında ise elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı mahkemece dosya içeriğine uygun gerekçeleri gösterilerek kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, sanık ... müdafinin ve katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+2-Sanıklar ... ve ... hakkında verilen beraat hükümlerine yönelik sanıklar müdafinin ve katılan vekilinin temyiz nedenlerinin incelenmesine gelince;
+Sanıklar müdafinin temyiz talebinin vekalet ücretine hasren olduğunun kabulü ile yapılan incelemede;
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin inanç ve takdirine, incelenen dosya içeriğine göre, katılan vekilinin temyiz nedenleri yerinde görülmemiştir, ancak;
+1136 sayılı Kanun'un 168 ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13. maddesinin 5. fıkrası uyarınca, beraat eden ve kendisini vekil ile temsil ettiren sanıklar lehine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanıklar müdafinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı Yasanın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına "Kendilerini vekil ile temsil ettiren sanıklar lehine, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 1.500 TL vekalet ücretinin hazineden alınarak sanıklara verilmesine" ibaresinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 26.01.2021 tarihinde oy birliği ile karar verildi.
