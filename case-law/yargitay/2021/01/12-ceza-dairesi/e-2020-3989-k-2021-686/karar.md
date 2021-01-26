@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2020/3989 E. , 2021/686 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : CMK'nın 231/11. maddesi gereğince hükmün açıklanması ile TCK'nın 85/1,62, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Taksirle öldürme suçundan sanık hakkında yapılan yargılama sonucunda, Türk Ceza Kanununun 85/1, 62, 53/6. maddeleri gereğince 1 yıl 8 ay hapis cezası ve 6 ay ehliyetin geri alınmasıyla ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Rize Ağır Ceza Mahkemesinin 17.06.2009 tarihli ve 2009/64 esas, 2009/155 sayılı kararının 25.06.2009 tarihinde kesinleşmesine müteakip sanığın denetim süresi içerisinde 09.05.2014 tarihinde trafik güvenliğini tehlikeye sokma suçunu işlediği ve Hopa 2. Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 12.01.2016 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Rize Ağır Ceza Mahkemesinin 23.05.2016 tarihli ve 2016/69 esas 2016/104 sayılı kararını kapsayan dosya incelendi.
+Olay günü saat 13:20 sıralarında sanığın sevk ve idaresinde araçla meskun mahalde, tek yönlü, orta refüj ile bölünmüş, düz, asfalt kaplama, ıslak yolda seyir halindeyken istikametine göre solundaki refüjden yola çıkan yaya ... ...’a çarptığı, yayanın öldüğü, kazanın meydana gelmesinde ölen yayanın asli, sanığın tali kusurlu olduğunun tespit edildiği olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin eksik incelemeye ilişkin temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 26.01.2021 tarihinde oy birliği ile karar verildi.
