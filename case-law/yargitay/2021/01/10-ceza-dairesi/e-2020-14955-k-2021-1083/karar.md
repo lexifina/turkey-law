@@ -1,0 +1,11 @@
+10. Ceza Dairesi 2020/14955 E. , 2021/1083 K.
+
+"İçtihat Metni"
+Mahkeme : MARDİN 5. Ağır Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Denetimli serbestlik tedbirine uyulmaması üzerine mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Mahkemece sanık hakkında 02/11/2010 tarihli karar ile TCK'nın 191/1-2 ve 62. maddeleri uyarınca 10 ay hapis cezası ile birlikte tedavi ve denetimli serbestlik tedbirine hükmolunduğu, kararın 10/11/2010 tarihinde kesinleştiği, verilen tedavi ve denetimli serbestlik tedbirine uyulmaması üzerine 24/11/2011 tarihli karar ile sanık hakkında 6.000 TL adli para cezasına karar verildiği, karara karşı 6545 sayılı Yasa ile TCK'nın 191. maddesinde yapılan değişiklikler gerekçe gösterilerek uyarlama isteğinde bulunulmuş ise de Mahkemece yapılan değerlendirme sonucu hükmolunan cezanın infazına ilişkin karar verildiği anlaşılmakta olup, infaz aşamasında uygulanan kanun maddesindeki değişiklikten dolayı lehe kanunun belirlenmesi konusunda verilen kararların itiraza tabi olduğu hususunda kuşku bulunmamaktadır.
+Anlatılan nedenlerle, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 98 ve 101. maddeleri uyarınca infaza yönelik olarak verilen 27/11/2014 tarihli kararın 5275 sayılı Kanunun 101/3. maddesi uyarınca temyiz yasa yoluna değil, itiraz yasa yoluna tabi olması nedeniyle, 5271 sayılı CMK'nın 264/2. maddesi uyarınca, itirazla ilgili gerekli kararın yetkili ve görevli itiraz mercince verilmesi için, dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 26/01/2021 tarihinde oy birliği ile karar verildi.
