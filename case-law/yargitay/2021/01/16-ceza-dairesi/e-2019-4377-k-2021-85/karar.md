@@ -1,0 +1,17 @@
+16. Ceza Dairesi 2019/4377 E. , 2021/85 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 62/1, 53/1-2-3, 58/9, 63. maddeleri uyarınca mahkumiyet kararlarına ilişkin istinaf başvurularının esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Ceza süresi yönünden yasal şartları oluşmadığından sanık ... müdafiinin duruşmalı inceleme talebinin CMK'nın 299. maddesi gereğince REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1) ..., ..., ..., ..., ..., ..., ... hakkında yapılan incelemede;
+Dosya kapsamındaki diğer delillerin atılı suçun sübutu için yeterli olduğu görülmekle, sanıklar ..., ... ve ... hakkında ... kullanıcısı olduğunu bildiren ayrıntılı ... tespit ve değerlendirme tutanaklarının dosyaya gelmeleri beklenilmeden karar verilmesi sonuca etkili bulunmamıştır.
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanıklar ..., ..., ... ve sanıklar müdafilerinin temyiz dilekçelerinde ileri sürdükleri nedenler yerinde görülmediğinden CMK'nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükmün ONANMASINA,
+2) Sanık ... hakkında yapılan incelemede;
+Silahlı terör örgütü üyeliği suçundan yargılanan sanığın kovuşturma aşamasında bulunan müdafiinin 1., 2., 3., 5., ve 6. celselere mazeret göndererek, 4. celseye ise mazeret bildirmeksizin katılmadığı, sanığın duruşmalarda müdafii olmaksızın savunmasını yaptığı ve bu şekilde CMK’nın 197. maddesi, delillere erişme ve savunma hazırlama imkanları itibariyle çelişmeli yargılamanın gereği olan “silahların eşitliği” ilkesinin ve Anayasanın 36, Avrupa İnsan Hakları Sözleşmesinin 6. maddeleri ile teminat altına alınan adil yargılama hakkının ihlali sonucunu doğuracak biçimde, adaletin selameti açısından gerekli olan müdafiinin hukuki yardımından yararlandırılmadan yargılama yapılıp sorgusu tespit edilmek ve hüküm kurulmak suretiyle savunma hakkının kısıtlanması sonucunu doğuracak biçimde CMK 101/3, 150, 156, 188/1 ve 289/1-a-e maddelerine muhalefet edilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı CMK'nın 302/2. maddesi uyarınca BOZULMASINA, sanığın tutuklulukta geçirdiği süre, atılı suç için kanun maddelerinde öngörülen ceza miktarı ve bozma nedeni gözetilerek tutukluluk halinin DEVAMINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Rize Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Samsun Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.01.2021 tarihinde oybirliğiyle karar verildi.
