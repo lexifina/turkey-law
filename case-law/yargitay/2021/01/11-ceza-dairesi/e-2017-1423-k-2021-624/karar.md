@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2017/1423 E. , 2021/624 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belge gizlemek
+HÜKÜM : Mahkumiyet
+
+1- Sanık hakkında 2010, 2011 yıllarına ait defter ve belgelerini yapılan tebligata rağmen ibraz etmediği iddiasıyla “defter ve belge gizlemek” suçundan açılan kamu davasında, sanığın, defter ve belge isteme yazısının tebliğ edilmesinden sonra tüm defter ve belgelerini vergi dairesine teslim ettiğini, vergi denetmeninin eksik defter veya belge olduğuna ilişkin bir bildirimde bulunmadığını, bu şekilde rapor düzenlenme nedenini bilmediğini beyan ederek atılı suçu kabul etmemesi, vergi tekniği raporunda; düzenlenen defter ve belge isteme yazısının mükellefe tebliğ edildiği, mükellefin tüm defter ve belgeleri ile alış ve satış faturalarını ibraz ettiği ancak 2010 yılına ait defterde bir adet kayıt olduğu, 2011 yılına ait defterin ise tamamen boş olduğunun belirtildiği, defter ve belgeleri gizlemek suçunun oluşabilmesi için, "varlığı noter tasdik kayıtları veya sair suretlerle sabit..." olan defter ve belgelerin, saklama zorunluluğu olan 5 yıllık süre içerisinde usulüne uygun olarak yapılan tebligata rağmen vergi incelemesi için yetkili memura ibraz edilmemesinin gerekli olduğu, somut olayda ise; ilgili yıllara ait tüm defter ve belgelerin sanık tarafından süresinde vergi dairesine ibraz edildiğinin anlaşılması karşısında, atılı suçun yasal unsurları itibariyle oluşmadığından, sanığın beraati yerine mahkumiyetine hükmolunması,
