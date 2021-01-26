@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2019/8042 E. , 2021/637 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek, sahte fatura kullanmak
+HÜKÜM : Mahkumiyet
+
+Gebze Cumhuriyet Başsavcılığımın 25/12/2014 tarihli, 2014/7934 esas sayılı iddianamesi ile 213 sayılı VUK'nin 367. maddesi uyarınca dava şartı olan mütalaa ve ekindeki vergi suçu raporuna uygun olarak sanık hakkında 2009 takvim yılında sahte fatura düzenleme ve kullanma suçlarından kamu davası açıldığı, sahte fatura kullanma ve düzenleme suçlarının birbirinden ayrı ve bağımsız suçları oluşturduğu gözetilmeden Vergi Usul Kanunu'na muhalefet suçundan tek hüküm kurulması, ayrıca aynı takvim yılı içinde farklı tarihlerde birden fazla sahte fatura düzenlemek ve aynı takvim yılı içinde farklı beyanname dönemlerinde birden fazla sahte fatura kullanmak eylemlerinin zincirleme suç oluşturacağı gözetilmeden, sanık hakkında TCK'nin 43. maddesinin uygulanmaması, aleyhe temyiz olmadığından bozma nedeni sayılmamış, 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın, Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 esas ve 2015/85 karar sayılı iptal kararı ile birlikte infaz aşamasında yeniden değerlendirilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışılarak değerlendirildiği, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı, incelenen dosyaya göre kurulan hükümde eleştiriler dışında bir isabetsizlik bulunmadığı anlaşılmış, sanığın temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA, 26.01.2021 tarihinde oy birliği ile karar verildi.
