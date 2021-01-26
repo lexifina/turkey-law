@@ -1,0 +1,10 @@
+14. Hukuk Dairesi 2020/2732 E. , 2021/323 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki elatmanın önlenmesi ve tapu iptali tescil davasından dolayı mahal mahkemesinden verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 18.02.2019 gün ve 2018/5503 Esas, 2019/1400 Karar sayılı ilamı ile onanmasına karar verilmişti. Süresi içinde davalı-karşı davacı tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içerisindeki bütün evrak incelenerek gereği düşünüldü:
+
+K A R A R
+
+Karar düzeltme dilekçesinde ileri sürülen hususlar daha önce temyiz nedeni yapılmıştır. Yapılan yargılamaya, toplanan delillere, Dairemizce de benimsenen ve Yargıtay bozma ilamı uyarınca bozmaya uygun olarak verilen mahkeme kararı gerekçesine göre, ilamımız usul ve yasaya uygun olup, düzeltilmesini gerektirir bir neden bulunmadığından, HUMK’nun 440. maddesindeki nedenlerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan gerekçelerle, HUMK’nın 440. maddesinde öngörülen hususlardan hiçbirisine uymayan karar düzeltme isteminin REDDİNE, aynı Yasanın 442/son ve 4421 sayılı Kanunun 2 ve 4/b-1 maddeleri delaletiyle takdiren 490,00 TL para cezası ile bakiye 31,10 TL karar düzeltme ret harcının düzeltme isteyenden tahsiline, 26.01.2021 tarihinde oy birliği ile karar verildi.
