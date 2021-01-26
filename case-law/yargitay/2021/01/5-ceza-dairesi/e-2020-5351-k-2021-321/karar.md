@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/5351 E. , 2021/321 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Aksaray 1. Ağır Ceza Mahkemesiyle İskenderun 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve CMK'nın 18/2. maddesi hükmüne göre, yerinde görülmeyen Aksaray 1. Ağır Ceza Mahkemesinin 28/11/2019 gün ve 2019/330 E. 2019/521 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 26/01/2021 tarihinde oy birliğiyle karar verildi.
