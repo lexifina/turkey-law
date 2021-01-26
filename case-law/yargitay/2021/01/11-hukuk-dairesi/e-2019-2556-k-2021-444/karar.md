@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2019/2556 E. , 2021/444 K.
+
+"İçtihat Metni"MAHKEMESİ : (KAPATILAN) 3. FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul (Kapatılan) 3. Fikrî ve Sınaî Haklar Hukuk Mahkemesi'nce verilen 08.12.2015 gün ve 2011/34 E. - 2015/238 K. sayılı kararı onayan - bozan Daire'nin 25.06.2018 gün ve 2016/13768 E. - 2018/4774 K. sayılı kararı aleyhinde asıl davada davalı-karşı davada davacı şirket vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Mahkemece, asıl ve karşılık dava ile birleşen dava hakkında verilen karar asıl davada davacı/karşı davalı vekili, asıl davada davalı/karşı davacı vekili, birleşen davada davacı vekili tarafından temyiz edilmiş, Dairemiz 25.06.2018 tarih 2016/13768 E. 2018/4774 K. sayılı ilamı ile asıl dava yönünden onanmış sair davalar yönünden bozulmuş olup, ilam birleşen davada davalı taraflardan olan Tasfiye Halinde İstanbul Yaygın Eğitim Hizmetleri ve Danışmanlık Ltd. Şti.’ne tebliğ edilmediği anlaşılmıştır. O halde mahkemece, adı geçene Dairemiz ilamının tebliğ edilmesine müteakip, asıl davada davalı-karşı davada davacı şirket vekilinin karar düzeltme isteminin incelemesinin yapılması amacıyla dosyanın Dairemiz’e gönderilmesi için mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, anılan eksikliğin ikmali için dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 26.01.2021 tarihinde oybirliğiyle karar verildi.
