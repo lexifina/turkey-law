@@ -1,0 +1,10 @@
+16. Ceza Dairesi 2020/3593 E. , 2021/82 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Nitelikli Dolandırıcılık
+Hüküm : Sanık ... hakkında, TCK'nın 220/4-5. maddesi delaletiyle 158/1-d, 62/1, 52, 53, 58/9, 63. ve CMK'nın 307/2. maddeleri uyarınca (13 kez) ve TCK'nın 220/4-5. maddesi delaletiyle 158/1-d, 35/1- 2, 62/1, 52, 53, 58/9, 63. ve CMK'nın 307/2. maddeleri uyarınca (11 kez) mahkumiyet,
+Sanık ... hakkında TCK'nın 220/4-5. maddesi delaletiyle 158/1-d, 62/1, 52, 53, 58/9, 63.ve CMK'nın 307/2. maddeleri uyarınca (5 kez), TCK'nın 220/4-5. maddesi delaletiyle 158/1-d, 35/1- 2, 62/1, 52, 53, 58/9, 63. ve CMK'nın 307/2. maddeleri uyarınca (6 kez),
+Sanık ... hakkında TCK'nın 220/4-5. maddesi delaletiyle 158/1-d, 62/1, 52, 53, 58/9, 63. ve CMK'nın 307/2. maddeleri uyarınca (3kez) TCK'nın 220/4-5. maddesi delaletiyle 158/1-d, 35/1-2, 62/1, 52, 53, 58/9, 63. ve CMK'nın 307/2. maddeleri uyarınca mahkumiyet
+
+Gereği Görüşülüp Düşünüldü;
+Mahkeme kararındaki nitelendirmeye, 2797 sayılı Yargıtay Kanununa 6572 sayılı Kanunun 27. maddesi ile eklenen geçici 14. maddesi hükmüne, Yargıtay Birinci Başkanlık Kurulunun 07.07.2020 tarihli kararı ile 28.01.2020 tarih ve 31022 sayılı Resmi Gazete'de yayımlanan Yargıtay Büyük Genel Kurulunun 23.01.2020 tarih ve 2020/1 sayılı kararındaki iş bölümünün 5. maddesinde yer alan "Bu iş bölümünün yürürlüğe girmesinden önce Yargıtay incelemesinden geçmiş ya da geri çevirme kararına konu olan dosyaların, tekrar Yargıtay'a gelmesi halinde ya da olağanüstü yasa yollarından kaynaklanan taleplerde inceleme bu iş bölümüne göre görevli daire/daireler tarafından yapılır" şeklindeki düzenlemeye göre, işin incelenmesi Yargıtay Yüksek 4. Ceza Dairesine ait olmakla Dairemizin GÖREVSİZLİĞİNE, Yargıtay Yüksek 4. Ceza Dairesi yerine Yargıtay Yüksek 18. Ceza Dairesinin de görevsizlik kararının bulunması nedeniyle, dosyanın görevli dairenin belirlenmesi için Yargıtay Ceza Daireleri Başkanlar Kuruluna GÖNDERİLMESİNE, 26.01.2021 tarihinde oybirliğiyle karar verildi.
