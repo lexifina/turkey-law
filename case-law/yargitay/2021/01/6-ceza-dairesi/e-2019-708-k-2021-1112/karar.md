@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2019/708 E. , 2021/1112 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Mala zarar verme, yaralama, hakaret
+HÜKÜMLER : Beraat, hükmün açıklanmasının geri bırakılmasına
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Cumhuriyet Savcısının 27.6.2014 tarihli temyiz dilekçesinde; sonuç ve istem kısmında sanık ... hakkında hakaret, sanık ... hakkında mala zarar verme suçlarına azmettirme suçlarından verilen beraat kararlarının bozulmasına karar verilmesi yönünde talepte bulunduğu ancak; temyiz dilekçesinin gerekçe kısmında ‘...'ın ona tekme atarak yere düşmesine sebebiyet verdiği, ardından "senin a..ına koyarım bana yarına kadar dört bin tl vereceksin eğer vermezsen yarın görüşürüz" şeklinde hakaret ve tehditte bulunduğunu, olayın dinlenen tanık anlatımı ve istikrarlı müşteki ifadelerine istinaden iddiada anlatıldığı biçimde gerçekleştiğinin kabul edilmesi gerektiğini, buna göre sanık ...'ın babasının azmettirmesiyle annesinin aracına zarar verme, annesine kasten basit yaralama, annesine ve kardeşine alenen hakaret suçlarını aynı zamanda sair hususla tehdit suçunu, sanık ...'ın da oğlunu azmettirerek eşine ait araca zarar verdirdiğinin sabit olduğunu’ belirterek sanığın cezalandırılmasını istemesi karşısında, sanık ... yönünden yağmaya teşebbüs suçundan verilen beraat kararının da temyiz edildiği anlaşıldığından, bu konuda tebliğnamede görüş bildirilmediğinin anlaşılması karşısında; Cumhuriyet savcısının temyiz istemi hakkında görüş bildiren ek tebliğname düzenlendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26/01/2021 tarihinde oybirliğiyle karar verildi.
