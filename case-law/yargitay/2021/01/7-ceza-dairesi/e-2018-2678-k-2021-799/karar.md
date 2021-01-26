@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2018/2678 E. , 2021/799 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Katılan Gümrük İdaresi vekilinin kurum lehine maktu vekalet ücretine hükmedilmemesi ile sınırlı olduğu kabul edilerek katılan kurum vekili ve sanıkların temyizi üzerine yapılan incelemede;
+Suç tarihinde kolluk kuvvetlerinin aldığı istihbarat üzerine sanık Abdo Öner’e ait evde kaçak eşya bulunduğu şüphesiyle ev ve eklentilerinde yapılan arama sonucunda toplamda 37 karton kaçak sigara bulunmuş, yapılan yargılama sonunda sanıkların ticari nitelikte kaçak sigarayı bulundurduğundan bahisle mahkumiyetlerine karar verilmiş ise de;
+5271 sayılı Ceza Muhakemesi Yasasının 206/2-a, 271/2, 230/1. maddeleri fıkraları da hukuka uygun surette elde edilen delillerin kullanılabileceğini, yani kanuna aykırı elde edilenlerin ise hükme esas alınamayacağı şeklinde açık düzenlemeleri içermektedir.
+Adli aramaların nasıl yapılacağını düzenleyen 5271 sayılı CMK'nun 116. maddesi arama kararı verebilmesi için makul şüphenin bulunması ve aynı Yasanın 119. maddesi aramanın, hakim kararı üzerine veya gecikmesinde sakınca bulunan hallerde Cumhuriyet savcısının, Cumhuriyet savcısına ulaşılamadığı takdirde, kolluk amirinin yazılı emri ile kolluk görevlilerince yapılabileceği biçimindedir. Bu koşullara uyulmadan yapılan arama kanuna aykırıdır.
+Dosya kapsamına göre; Cumhuriyet savcısı tarafından gecikmesinde sakınca bulunduğundan bahisle verilmiş yazılı bir arama izni bulunmasına rağmen arama kararında gecikmesinde sakınca bulunan halin gerekçesinin belirtilmediği, dosya içerisinde bulunan 05.09.2014 tarihli arama tutanağının tarih ve saati incelendiğinde aramanın hafta içi mesai saatleri içerisinde yapılmış olması nedeniyle arama kararının savcılık tarafından verilemeyeceği, buna göre yapılan aramanın usul ve yasaya aykırı olduğu, sanıkarın aşamalardaki savunmalarında ise suça konu sigarayı ticari amaçla bulundurmadıkların beyan etmiş olup usulsüz arama sonucu kanuna aykırı olarak elde edilen delil (eşya) dışında sanıkların mahkumiyetini gerektirecek başka bir delil de elde edilemediği gözetildiğinde, beraatleri yerine yazılı gerekçeyle mahkumiyetlerine karar verilmesi,
+Bozmayı gerektirmiş, sanıklar ve katılan kurum vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 26.01.2021 tarihinde oy birliğiyle karar verildi.
