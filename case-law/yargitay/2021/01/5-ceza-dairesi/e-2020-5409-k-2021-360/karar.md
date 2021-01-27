@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/5409 E. , 2021/360 K.
+
+"İçtihat Metni"Banka veya kredi kartlarının kötüye kullanılması suçundan sanık ... hakkında yapılan yargılama sırasında; Söke 3. Asliye Ceza Mahkemesi, Tekirdağ 2. Asliye Ceza Mahkemesi ve Saray (Tekirdağ) Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Tekirdağ 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Saray (Tekirdağ) Asliye Ceza Mahkemesinin 10/01/2020 gün ve 2019/858 E. 2020/31 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/01/2021 tarihinde oy birliğiyle karar verildi.
