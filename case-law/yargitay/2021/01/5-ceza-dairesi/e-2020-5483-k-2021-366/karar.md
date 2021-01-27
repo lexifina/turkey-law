@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/5483 E. , 2021/366 K.
+
+"İçtihat Metni"Silahlı terör örgütü kurma veya yönetme, silahlı terör örgütüne üye olma ve örgüte bilerek isteyerek yardım etme suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Van 5. Ağır Ceza Mahkemesiyle İstanbul 25. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 25. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Van 5. Ağır Ceza Mahkemesinin 06/03/2020 gün ve 2020/67 E. 2020/89 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 27/01/2021 tarihinde oy birliğiyle karar verildi.
