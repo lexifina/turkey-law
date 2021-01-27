@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2019/13936 E. , 2021/733 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3. maddesi yollamasıyla aynı Kanun'un 179/2, 62/1, 53/1-2-3, 58/6. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine, ancak;
+1- Sanığa isnat edilen trafik güvenliğini tehlikeye sokma suçu için TCK'nın 179. maddesinin 2. fıkrasında öngörülen temel ceza miktarı itibariyle, 5271 sayılı CMK'nın, 17.10.2019 tarihli ve 7188 sayılı Kanun'un 24. maddesi ile yeniden düzenlenmiş olan ve 251. maddesinin 1. fıkrasında yer alan “Basit Yargılama Usulü” düzenlemesine tabi olacağı; Anayasa Mahkemesinin 19.08.2020 tarihli ve 31218 sayılı Resmi Gazete'de yayımlanan, 25.06.2020 tarihli ve 2020/16 Esas-2020/33 Karar sayılı iptal kararı ile kovuşturma evresine geçilmiş olan ve basit yargılama usulü uygulanabilecek dosyalar yönünden 7188 sayılı Kanun'un 5. maddesinin 1-d bendinde yer alan düzenlemenin iptal edildiği anlaşıldığından; Anayasa Mahkemesinin anılan iptal kararı doğrultusunda CMK'nın 251. maddesi hükümlerinin değerlendirilmesinin gerekmesi,
+2- Kabul ve uygulamaya göre de:
+Kayden 12.06.1977 doğumlu ve suç tarihinde 37 yaşında olup, daha önce hapis cezasına mahkum edilen sanık, savunmasının alındığı 19.11.2014 tarihli duruşmada ve bozma ilamına karşı beyanlarının alındığı Kuşadası 5. Asliye Ceza Mahkemesinin 12.06.2017 tarihli duruşmasında, mahkumiyet kararı verilmesi halinde, lehe olan yasa hükümlerinin uygulanmasını talep ettiği halde, CMK’nın 230/1-d madde, fıkra ve bendine aykırı olarak, hükmedilen kısa süreli hapis cezasının TCK'nın 50. maddesinde düzenlenen adli para cezasına veya seçenek tedbirlere çevrilip çevrilmeyeceği tartışılmaksızın, yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanun’un 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 27.01.2021 tarihinde oybirliğiyle karar verildi.
