@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+45. HUKUK DAİRESİ
+DOSYA NO : 2020/2357
+KARAR NO : 2021/81
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ : İSTANBUL 5. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 23/09/2020
+NUMARASI 2019/591 Esas - 2020/448 Karar
+DAVANIN KONUSU: İtirazın İptali
+KARAR TARİHİ: 27/01/2021
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 352. maddesi uyarınca dosya incelendi.
+GEREĞİ DÜŞÜNÜLDÜ:İstanbul 5. Asliye Ticaret Mahkemesinin 2019/591 Esas, 2020/448 Karar ve 23/09/2020 tarihli kararına karşı taraf vekili tarafından istinaf kanun yoluna başvurulmuş, dosya istinaf incelemesi yapılmak üzere dairemize gönderilmiştir.Davacı dava dilekçesinde özetle; taraflar arasında imzalanan taşınmaz satış vaadi sözleşmesinde fiili teslim tarihinde fatura tanzim edileceğini, sözleşmenin imza tarihinde KDV oranının % 18 olduğunu ancak sözleşmenin 8.2 maddesinde faturanın düzenleneceği teslim tarihinde KDV oranında artış olması halinde bu bedelin alıcıdan tahsil edileceği, azalış olması halinde ise fazla bedelin iade edileceği yönünde hüküm bulunduğunu, KDV oranının % 8'e inmiş olmasına rağmen davalı tarafça fark bedelin iade edilmediğini belirterek, bu bedelin tahsili için başlatılan icra takibine, davalı tarafça yapılan itirazın iptaline karar verilmesini talep etmiştir. Dava, taşınmaz satış vaadi sözleşmesine dayalı olarak fatura tarihindeki KDV oranının, sözleşmenin düzenlendiği tarihte yürürlükte olan oranın altında olması nedeniyle davalıya ödenen fazla KDV miktarının tahsili için başlatılan icra takibine, itirazın iptali istemine ilişkindir.Hakimler ve Savcılar Kurulu Birinci Dairesinin aynı kararında dairemiz görev tanımının yer aldığı kısımda 4. bentte "Tacirler arası hizmet alım sözleşmesinden kaynaklanan her türlü davalar (rücu dâhil) sonucu verilen hüküm ve kararlar" dairemiz görev alanında belirtilmiş olup, dava konusu uyuşmazlık Dairemiz görev alanında değildir.Hakimler ve Savcılar Kurulu Birinci Dairesinin, İstanbul Bölge Adliye Mahkemesi iş bölümü kararının, hukuk daireleri arasındaki iş bölümü kriterlerine ilişkin ortak hükümler 5. maddesinde "Bir davada, birden fazla hukuk dairesinin görevine giren uyuşmazlık söz konusu ise, istinaf incelemesi, uyuşmazlığı doğuran asıl hukuki ilişkiye ait hüküm ve kararları inceleyen daire tarafından yapılır..." düzenlemesi yer almakta olup, İstanbul Bölge Adliye Mahkemesi 7. Hukuk Dairesinin görev tanımının yer aldığı kısımda 4. bentte ise" Aşağıda yazılı davalar gibi şahsi haklara dayalı ve taşınmaz mallarla ilgili davalar sonucu verilen hüküm ve kararlar a) Satış vaadi sözleşmelerine dayalı tapu iptali ve el atmanın önlenmesi davaları" nedeniyle verilen hüküm ve kararlar bu dairenin görev alanında belirtilmiştir. Açıklanan nedenlerle ve özellikle taraflar arasında Dairemizin görev alanı içerisinde bulunan bir uyuşmazlık bulunmaması nedeniyle Dairemizin görevsizliğine, Dosyanın görevli ve iş bölümü bakımından yetkili İstanbul Bölge Adliye Mahkemesi 7.Hukuk Dairesine gönderilmesine dair üye görüşü heyetin takdirine sunulur.
+HÜKÜM: Yukarıda açıklanan nedenlerle: 1-İş bölümü yönünden Dairemizin GÖREVSİZLİĞİNE, 2-Dosyanın istinaf incelemesini yapmakla görevli İstanbul Bölge Adliye Mahkemesi 7.Hukuk Dairesine GÖNDERİLMESİNE,6100 sayılı Hukuk Muhakemeleri Kanununun 352/1 maddesi gereğince dosya üzerinde yapılan ön inceleme sonucunda oybirliği ile karar verildi. 27/01/2021
