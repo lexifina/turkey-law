@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2020/7218 E. , 2021/709 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanıkların ayrı ayrı TCK'nın 157/1, 43/2, 62, 52 ve 53. maddeleri gereğnce cezalandırılmalarına, sanık ... hakkında ayrıca TCK'nın 58. maddesinin uygulanmasına
+
+Dolandırıcılık suçundan sanıkların mahkumiyetlerine ilişkin hükümler, sanık ... ve sanık ... müdafi tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık ...’nin, işyerinde sanık ...'i ... ismiyle katılan ... ile tanıştırdığı, sanık ...’in katılan ...’a elinde eski Alman markı olduğunu, markları Türk Lirası ile değiştirmek istediğini söylediği, katılan ...'ın da 75.000,00 TL karşılığında markları almayı kabul ettiği, paranın yarısını kendi imkanları ile sağladığı, kalan kısmı için arkadaşı olan katılan ...'yi aradığı, katılan ...'nin de markları almayı kabul ettiği, katılanların sanık ... ile buluştukları, sanık ...'in katılanların getirmiş oldukları çantanın içerisindeki toplam 75.000,00 TL tutarında parayı aldığı, Dazkırı ilçesi Şehit Nedret Tüfekçi caddesi üzerinde bulunan bir evi işaret ederek, evden markları alıp getireceğini söyledikten sonra katılanların yanından ayrıldığı ve geri dönmediği, bu suretle sanıkların üzerlerine atılı dolandırıcılık suçunu işlediklerinin iddia edildiği somut olayda; sanık savunmaları, katılan beyanları, tanık anlatımı, tarafların uzlaşamadıklarına dair uzlaştırma raporu ve dosya kapsamından; sanıkların üzerlerine atılı suçları işledikleri sabit olup, sanıkların mahkumiyetlerine ilişkin mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık ...’in ve sanık ... müdafinin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 27/01/2021 tarihinde oybirliğiyle karar verildi.
