@@ -1,0 +1,16 @@
+6. Ceza Dairesi 2020/5245 E. , 2021/884 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Nitelikli hırsızlık, iş yeri dokunulmazlığını ihlal, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında tekerrüre esas alınan Ereğli 2. Asliye Ceza Mahkemesi'nin 2010/14 Esas-2010/168 Karar sayılı ilamındaki mahkumiyeti, TCK'nın 141/1 maddesinde düzenlenen hırsızlık suçuna ilişkin olması ve hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 141. maddesinde tanımı yapılan hırsızlık suçunun uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek 6763 sayılı Kanunun 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilip hakkında bahsedilen ilamın esas alınarak TCK'nın 58. maddesinin uygulanıp uygulanmayacağı hususu infaz aşamasında gözetilmesi olanaklı kabul edilerek bozma sebebi yapılmamıştır.
+1-Sanık hakkında iş yeri dokunulmazlığını ihlal etme suçundan kurulan hükmün incelenmesinde:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; sanık müdafiinin temyiz itirazı yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+2-Sanık hakkında hırsızlık ve mala zarar verme suçlarından kurulan hükümlerin incelenmesinde:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+1-Hırsızlık suçundan sanığın soruşturma aşamasında çalmış olduğu televizyonu kendi rızasıyla müştekiye iadesini sağladığı, geri kalan zararı ise kovuşturma aşamasında giderdiği ve müştekinin kısmi iadeye rıza gösterdiğinin anlaşılması karşısında sanık hakkında 5237 sayılı TCK’nın 168/1. maddesinin uygulanması gerekirken, aynı yasanın 168/2. maddesinin uygulanması suretiyle fazla ceza tayini,
+2-Mala zarar verme suçundan müştekinin kovuşturma evresindeki beyanından işyerinin kepenginin kırılmasından kaynaklanan zararın giderildiği anlaşıldığından 5237 sayılı TCK'nın 168/2. maddesindeki etkin pişmanlık hükümlerinin uygulanma şartlarının oluştuğunun gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükümlerin açıklanan nedenlerle 1412 sayılı CMUK’un 321. maddesi uyarınca, tebliğnameye kısmen uygun kısmen aykırı olarak BOZULMASINA, 27.01.2021 gününde oy birliğiyle karar verildi.
