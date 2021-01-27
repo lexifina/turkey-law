@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2020/9953 E. , 2021/1209 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme
+HÜKÜM: Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanığa yapılan gerekçeli karara ilişkin tebligatın, yakalama ile alınan savunmasında bildirdiği adrese doğrudan MERNİS şerhi ilave edilerek çıkartıldığı ve 13.01.2015 tarihinde mahalle muhtarlığına teslim edildiği, daha sonra 24.02.2015 tarihinde sanığın iş yeri adresine tekrar tebligat yapıldığı, sanığın ise hükmü 06.02.2015 tarihinde temyiz ettiği, ilk yapılan tebliğ işleminin doğrudan MERNİS şerhi ile çıkartılması nedeni ile usul ve yasa hükümlerine uygun olmadığı anlaşılmakla; sanığın temyiz talebinin süresinde olduğu belirlenerek yapılan incelemede;
+Katılan sıfatını alabilecek şekilde suçtan zarar gören ve davaya katılma hakkı bulunan Adalet Bakanlığı’nın, CMK'nın 260/1. maddesi uyarınca yasa yollarına başvurma hakkının bulunduğu, müşteki kuruma kovuşturma evresinde yöntemine uygun şekilde CMK'nın 234/1-b-1 maddesi uyarınca duruşma gününü bildiren tebligatın yapılmadığı, Yargıtay Cumhuriyet Başsavcılığının 18.06.2019 tarihli yazısı üzerine gerekçeli kararın, suçtan zarar gören Adalet Bakanlığı yerine ceza infaz kurumu müdürüne tebliğ edildiği, bu nedenle müşteki kurumun sanık hakkında açılan davadan usulüne uygun olarak haberdar edilmediği ve davaya katılabilmesi için olanak tanınmadığı; yasa yollarına başvurma hakkı bulunan ve yokluğunda hüküm verilen müşteki kuruma hükmün tebliğinin gerektiği gözetilerek, gerekçeli kararın müşteki kurum olan Adalet Bakanlığı'na usulüne uygun olarak tebliğ edilmesi, tebligat belgesi ve sunması halinde temyiz dilekçesi eklenerek ve ek tebliğname de düzenlenerek incelenmek üzere iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 27.01.2021 gününde oy birliğiyle karar verildi.
