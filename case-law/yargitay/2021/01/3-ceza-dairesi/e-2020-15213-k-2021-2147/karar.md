@@ -1,0 +1,18 @@
+(Kapatılan)3. Ceza Dairesi 2020/15213 E. , 2021/2147 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, mala zarar verme
+HÜKÜMLER : Hükmün açıklanmasının geri bırakılması, mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanıklar ..., ..., ... ve ... hakkında katılan ...'e yönelik kasten yaralama suçundan kurulan hükmün açıklanmasının geri bırakılmasına dair hükümlere ilişkin temyiz sebeplerinin incelenmesinde;
+Sanıklar hakkında verilen 5271 sayılı CMK'nin 231. maddesi gereğince hükmün açıklanmasının geri bırakılması kararlarının aynı Kanun'un 231/12. maddesi uyarınca itirazı kabil olup, itiraz merciince incelenerek kesinleşmiş olduğu anlaşıldığından dosyanın temyizen incelenmeksizin mahalline İADESİNE,
+2) Sanıklar ..., ..., ..., ..., ..., ... ve ... hakkında katılan ...'e yönelik mala zarar verme suçundan kurulan mahkumiyet hükümlerine ilişkin temyiz sebeplerinin incelenmesinde;
+Hükmolunan adli para cezalarının tür ve miktarı, 14.04.2011 tarihinde yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Kanun'un 26. maddesiyle 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkındaki Kanun'a eklenen geçici 2. maddesi uyarınca kesin nitelikte bulunduğundan, sanık ...'un ve katılan vekilinin temyiz istemlerinin 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi uyarınca istem gibi REDDİNE,
+3) Sanıklar ..., ..., ..., ..., ..., ..., ... hakkında katılan ...'e yönelik kasten yaralama suçundan kurulan beraat; sanıklar ... ve ... hakkında katılan ...'e yönelik kasten yaralama suçundan kurulan beraat; sanık ... hakkında katılan ...'e yönelik kasten yaralama suçundan kurulan mahkumiyet hükümlerine ilişkin temyiz sebeplerinin incelenmesinde;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre katılanlar vekilinin temyiz sebeplerinin reddiyle hükümlerin istem gibi ONANMASINA,
+4) Sanıklar ... ve ... hakkında katılan ...'e yönelik kasten yaralama suçundan kurulan mahkumiyet hükümlerine ilişkin temyiz sebeplerinin incelenmesinde;
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+5271 sayılı CMK'nin 231/8. maddesine, 28.06.2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 72. maddesi ile eklenen "Denetim süresi içinde, kişi hakkında kasıtlı bir suç nedeniyle bir daha hükmün açıklanması geri bırakılmasına karar verilemez." şeklindeki hükmün sanıklar aleyhine olduğu ve ancak yürürlük tarihinden sonra işlenen suçlar bakımından uygulanabileceği, sanıkların suç tarihi itibarıyla adli sicil kayıtlarında yer alan ve 6545 sayılı Kanun ile yapılan değişiklikten önce 18.07.2011 ve 29.06.2011 tarihlerinde kesinleşen hükmün açıklanmasının geri bırakılması kararlarının yeniden hükmün açıklanmasının geri bırakılmasına engel teşkil etmeyeceği gözetilmeden, CMK'nin 231/6. maddesindeki diğer koşulların oluşup oluşmadığı değerlendirilerek bir karar verilmesi gerekirken, yalnızca "Sanık hakkında daha önceden verilmiş HAGB kararı bulunduğu anlaşıldığından" şeklindeki yasal olmayan gerekçe ile sanıklar hakkında CMK'nin 231/5. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanık ...'un ve katılan vekilinin temyiz sebepleri bu itibarla yerinde görüldüğünden, hükümlerin bu nedenden dolayı 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 27.01.2021 gününde oy birliğiyle karar verildi.
