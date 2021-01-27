@@ -1,0 +1,19 @@
+(Kapatılan)3. Ceza Dairesi 2020/17888 E. , 2021/2233 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, iş ve çalışma hürriyetinin ihlali
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Adana Cumhuriyet Başsavcılığınca düzenlenen 14.05.2014 tarih ve 2014/5967 numaralı iddianame ile sanık ... hakkında katılan ...'e karşı kasten yaralama suçunu işlediğinden bahisle cezalandırılması talep edilmiş olmasına rağmen, mahkemece yapılan yargılama sonucunda sanık hakkında bu suç yönünden herhangi bir karar verilmediği anlaşılmış ise de; ayrıntıları Yargıtay Ceza Genel Kurulunun 08.12.2015 tarih ve 2015/1-640 Esas - 2015/496 sayılı kararında belirtildiği üzere; sanık hakkında iddianameyle dava açıldıktan sonra hüküm verilmesinin unutulması durumunda, ortada temyize konu olabilecek bir hüküm bulunmadığından, bu eksikliğin bozmaya konu edilmesi mümkün olmayıp, karara bağlanmayan iddiayla ilgili mahallinde her zaman hüküm kurulması mümkün görülmüştür.
+1) Sanıklar ..., ... ve ... (...) hakkında katılanlar ... ve ...'a karşı kasten yaralama suçundan verilen beraat kararlarına yönelik katılanlar vekilinin temyiz taleplerinin incelenmesinde ;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre katılanlar vekilinin yerinde görülmeyen temyiz sebeplerinin reddiyle hükümlerin isteme uygun olarak ONANMASINA,
+2) Sanıklar... ve ...hakkında katılanlar ... ve ...'a karşı iş ve çalışma hürriyetinin ihlali suçundan verilen mahkumiyet hükümlerine yönelik sanıklar müdafiilerinin temyiz taleplerinin incelenmesinde;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanıklar müdafiilerinin yerinde görülmeyen temyiz sebeplerinin reddiyle hükümlerin isteme uygun olarak ONANMASINA,
+3) Sanık ...hakkında katılan ...'e karşı kasten yaralama suçundan verilen mahkumiyet hükmüne yönelik sanık müdafiinin temyiz taleplerinin incelenmesinde ;
+Adli tıp kriterleri açısından kemik kırıklarının hayat fonksiyonlarına etkisinin hafif (1) ila ağır (6) derece şeklinde sınıflandırılması ve TCK'nin 87/3. maddesinde kemik kırığının hayat fonksiyonlarına etkisine göre cezanın en fazla (1/2) oranında artırılması öngörülmüş olması karşısında, katılanın adli raporunda vücudundaki kemik kırığının hayati fonksiyonlara etkisinin hafif (1) derece olduğunun belirtilmesine rağmen, TCK'nin 3. maddesine göre cezada orantılılık ilkesine aykırı olarak sanığın cezasında (1/4) oranında artırım yapılması suretiyle sanığa fazla ceza verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA,
+4) Sanık ... (...) hakkında katılanlar ... ve ...'a karşı kasten yaralama suçundan verilen beraat kararlarına yönelik katılanlar vekilinin temyiz taleplerinin incelenmesinde ;
+UYAP sisteminden alınan güncel nüfus kayıt örneğine göre, sanığın mahkemenin hüküm tarihinden sonra, temyiz inceleme tarihinden önce “01.11.2019” tarihinde vefat ettiğinin anlaşılması karşısında, bu durumun mahkemesince araştırılarak, kamu davasının 5237 sayılı TCK'nin 64/1. maddesi uyarınca düşürülüp düşürülmeyeceğinin değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılanlar vekilinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükümlerin bu nedenle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 27.01.2021 gününde oy birliğiyle karar verildi.
