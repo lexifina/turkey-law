@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2020/4885 E. , 2021/1198 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM: Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Hapis cezası bakımından, 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1- Hükümden sonra 24.10.2019 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun'un 26. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, sanıkların eylemine uyan TCK'nın 165/1. maddesinde düzenlenen suç eşyasının satın alınması veya kabul edilmesi suçunun uzlaşma kapsamına alındığı nazara alınarak, uzlaştırma işlemi yapılıp sonucuna göre sanıkların hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+2- Kabule göre de;
+Sanık ...’ın daha önce kasıtlı suçtan mahkumiyetinin bulunmadığı, sanık hakkında daha önce hükmün açıklanmasının geri bırakılmasına karar verildiği gerekçesine dayanılarak hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmiş ve 5271 sayılı Ceza Muhakemesi Kanununun 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanun ile değişik 231/8. maddesinde yer alan "Denetim süresi içinde, kişi hakkında kasıtlı bir suç nedeniyle bir daha hükmün açıklanmasının geri bırakılmasına karar verilemez." cümlesi eklenmiş ise de, daha önce hükmün açıklanmasının geri bırakılmasına ilişkin verilen kararın kesinleşme tarihi itibariyle engel oluşturmaması karşısında; sanık hakkında öznel koşullar yönünden değerlendirme yapılarak hükmün açıklanmasının geri bıkarılmasına karar verilip verilemeyeceğinin tartışılması gerekirken “sanığın adli sicil kaydı itibarıyla daha önceden kasıtlı bir suçtan hakkında hükmün açıklanmasının geri bırakılmasına ilişkin ilam olması sebebiyle 5271 sayılı CMK'nın 231/5. maddesinin uygulanmasına usulen yer olmadığına” şeklindeki yasal olmayan ve yetersiz gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı BOZULMASINA, 27/01/2021 gününde oy birliğiyle karar verildi.
