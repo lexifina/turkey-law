@@ -1,0 +1,14 @@
+(Kapatılan)3. Ceza Dairesi 2020/16711 E. , 2021/2122 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Beraat, mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Her ne kadar mağdur sanık ... müdafii olarak da hükümlerin temyiz edildiğine dair dilekçe verilmiş ise de; ...'ın taraf olduğu herhangi bir suça ilişkin dava açılmadığı ve hüküm kurulmadığı anlaşılmakla, ... yönünden temyiz incelemesine konu bir hüküm bulunmadığından inceleme dışı tutulmuştur.
+1) Sanık ... hakkında müşteki...'e, sanık ... hakkında katılanlar ... ve ...'e karşı kasten yaralama suçundan kurulan mahkumiyet hükümlerine yönelik katılan ... ve katılan sanık ... müdafiin temyiz sebeplerinin incelenmesinde;
+Temyiz istemlerinin suç vasfına ilişkin olmadığı anlaşılmakla yapılan incelemede;
+Hükmolunan adli para cezalarının tür ve miktarı, 14.04.2011 tarihinde yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Kanun'un 26. maddesiyle 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkındaki Kanun'a eklenen geçici 2. maddesi uyarınca kesin nitelikte bulunduğundan, katılan ... ve katılan sanık ... müdafiin temyiz isteminin 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi uyarınca istem gibi REDDİNE,
+2) Sanık ... hakkında katılan ..., müştekiler... ve... ile mağdurlar ..., ... ve ...'a karşı kasten yaralama suçundan kurulan mahkumiyet hükümleri ile sanık ... hakkında katılan ...'e karşı hakaret suçundan kurulan beraat hükmüne yönelik sanık ... müdafiileri ve katılan ... vekilinin temyiz sebeplerinin incelenmesinde;
+Sanıklar hakkında hüküm kurulurken, Avrupa İnsan Hakları Mahkemesinin (Hadjianastassiou/Yunanistan, 16.12.1992; Van de Hurk/Hollanda, 19.04.1994; Hiro Balani/İspanya 09.12.1994; Ruiz Torija/İspanya, 09.12.1994) kararlarında, Türkiye Cumhuriyeti Anayasasının 141/3. maddesinde, 5271 sayılı CMK'nin 34, 230. ve 289. maddeleri ile Yargıtay Ceza Genel Kurulunun 05.05.2015 tarih ve 2014/145 Esas sayılı kararı uyarınca, mahkeme kararlarının Yargıtay denetimine olanak sağlayacak şekilde açık olması ve Yargıtay'ın bu işlevini yerine getirebilmesi için, sonuca etkili tüm argümanların, kararın dayandığı tüm kanıtların, bu kanıtlara göre mahkemenin ulaştığı sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmelerin açık olarak gerekçeye yansıtılması gerekirken bu ilkelere uyulmadan gerekçeden yoksun olarak yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ... müdafiileri ve katılan ... vekilinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin bu nedenle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, 27.01.2021 gününde oy birliğiyle karar verildi.
