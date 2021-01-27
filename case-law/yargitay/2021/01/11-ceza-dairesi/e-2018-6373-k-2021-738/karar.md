@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2018/6373 E. , 2021/738 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : Beraat
+
+Sanık ...’ın sanık ... yerine motorlu taşıt sürücü adayları sınavına girip "Motorlu Taşıt Sürücü Adayları Sınav Cevap Kağıdını" doldurduktan sonra görevli polis memurları tarafından sınav salonundan çıktığı sırada fark edildiğinden bahisle kamu davası açılıp yapılan yargılama sonucunda resmi belgenin düzenlenmesinde yalan beyan suçundan her ne kadar sanıkların beraatlerine karar verilmiş ise de; sanık ...’ın soruşturma işlemleri sırasında alınan savunmasında; “...Sınava sorunsuz bir şekilde girdim ve Mehmet'in yerine gerekli formları doldurarak sınavı tamamladım. Sınav salonundan çıktığım esnada yanıma gelen polis memurları kimlikteki kişi olmadığımı bana söylemeleri üzerine bende polis memurları refakatinde gerekli yasal işlemler için polis merkezine geldim.” şeklinde beyanda bulunduğu ve dosya kapsamından cevap kağıdının doldurularak sınav salonunda görevli olan salon başkanı ve sınav gözetmenine teslim edilip bu kişiler tarafından imzalandığı anlaşıldığından sanık ...’ın eyleminin TCK'nın 204/1. maddesindeki resmi belgede sahtecilik, sanık ...'in eyleminin de bu suça azmettirmek olacağı gözetilmeksizin, eksik araştırma sonucunda yazılı şekilde sanıkların beraatleri yönünde hükümler kurulması,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görüldüğünden hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 27.01.2021 tarihinde oy birliğiyle karar verildi.
