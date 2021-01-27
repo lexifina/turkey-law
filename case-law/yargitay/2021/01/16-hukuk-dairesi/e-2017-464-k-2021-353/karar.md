@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2017/464 E. , 2021/353 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... İli Merkez ... Köyü çalışma alanında bulunan 201 ada 32 parsel sayılı 74.008,52 metrekare yüzölçümündeki taşınmaz, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle, ... kızı ... adına tespit edildikten sonra, itiraz üzerine komisyon kararıyla ... kızı ... adına tespit ve tescil edilmiştir. Davacı ..., satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak, tapu kaydının iptali ve adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dava, kadastrodan önceki haklara dayanan tapu iptali ve tescil istemine ilişkindir. Bu nitelikteki davalarda husumetin tapu kayıt malikine yöneltilmesi zorunludur. Somut olayda dava konusu taşınmaz, ... adına tapuda kayıtlı olduğu halde dava, taraf sıfatı bulunmayan ...’ya husumet yöneltilerek açılmıştır.
+Hal böyle olunca; Mahkemece, davalı ... aleyhine açılan davanın pasif husumet ehliyeti yokluğu nedeniyle reddine karar verilmesi gerekirken, bu husus göz ardı edilerek işin esası hakkında karar verilmesi isabetsiz olup, temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden, kabulüyle hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz eden davacıya iadesine, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 27.01.2021 gününde oybirliği ile karar verildi.
