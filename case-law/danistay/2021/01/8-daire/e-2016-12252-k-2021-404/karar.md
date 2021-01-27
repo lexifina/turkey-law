@@ -1,0 +1,47 @@
+Danıştay 8. Daire Başkanlığı 2016/12252 E. , 2021/404 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No : 2016/12252
+Karar No : 2021/404
+
+Temyiz İsteminde Bulunan (Davacı) : …Eğitim A.Ş.
+Vekili : Av. …
+
+Karşı Taraf (Davalı) : … Valiliği - …
+Vekili : Av. …
+
+İstemin Özeti : … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının hukuka aykırı olduğu öne sürülerek, 2577 sayılı Kanunun 49. maddesi uyarınca temyizen incelenerek bozulması istenilmektedir.
+
+Savunmanın Özeti : İstemin reddi gerektiği savunulmaktadır.
+
+Danıştay Tetkik Hakimi : …
+Düşüncesi :İstemin kabulü ile Mahkeme kararının bozulması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Hüküm veren Danıştay Sekizinci Dairesince işin gereği görüşüldü:
+Dava, Kocaeli İli, İzmit İlçesinde faaliyet gösteren davacı şirkete ait dil kursunun geçici olarak kapatılmasına ilişkin Kocaeli Valiliği İl Milli Eğitim Müdürlüğü'nün … tarih ve … sayılı işlem ile bildirilen … tarih … sayılı işlemin iptali istemiyle açılmıştır.
+İdare Mahkemesince; davacı şirketin sahibi olduğu dil kursunun onaylı ismi yerine internet sitesinde ve kurum binası dış cephesinde "…" adını kullanarak "reklam ve ilana ilişkin gerekli şartların yerine getirilmemesi" fiilini işlediği, buna göre davacının fiilinin mevzuat hükümlerine göre üç aya kadar geçici kapatma cezasını gerektirdiği gerekçesiyle davacı şirkete ait dil kursunun 15 gün süreyle geçici olarak kapatılmasına ilişkin dava konusu işlemde hukuka aykırılık bulunmadığından davanın reddine karar verilmiştir.
+Dava konusu işlem tarihinde 5580 sayılı Özel Öğretim Kurumları Kanunu'nun " Kurum açma izninin iptali, kurumun kapatılması, devri ve nakli" başlıklı 7. maddesinde "Kurum açma izni verilen kurumlarda iki yıl içinde öğretime başlamayan ile amacı dışında kullanıldığı tespit edilen kurumun, kurum açma izinleri iptal edilir. Özel öğretim kurumları, kurum açma şartlarından herhangi birini kaybetmesi veya izinsiz değişiklik yapması, mevzuatta belirtilen sayıda personel çalıştırılmaması veya mevzuata aykırı personel çalıştırılması, reklam ve ilana ilişkin gerekli şartların yerine getirilmemesi halinde, davranışın ağırlık derecesine göre onbeş günden az olmamak kaydıyla üç aya kadar geçici olarak, 1739 sayılı Milli Eğitim Temel Kanunu'nun genel ve özel amaçlarıyla temel ilkelerine uymayan, kurumunu mevzuata uygun
+kapatmayan, geçici olarak kapatma cezası alan ve aynı fiili tekrar işleyen kurumlar ise sürekli olarak kurum açma izni veren makam tarafından kapatılır." kuralı yer almaktadır.
+5580 sayılı Özel Öğretim Kurumları Kanunu'nun 02/12/2016 gün ve 6764 sayılı Kanun'un 62. maddesi ile değişik "Kurum açma izninin iptali, kurumun kapatılması, devri ve nakli" başlıklı 7. maddesinde ise; " Kurum açma izni verilen kurumlardan iki yıl içerisinde faaliyete başlamayan, faaliyete başladıktan sonra yönetmelikte belirtilen süreden daha fazla izinsiz ara veren veya söz konusu izni amacı dışında kullandığı tespit edilen kurumların kurum açma izni ve iş yeri açma ve çalışma ruhsatı iptal edilir.
+Özel öğretim kurumunun;
+a) Bakanlıkça onaylı yerleşim planında izinsiz değişiklik yapması,
+b) Gerçeğe aykırı reklam ve ilan vermesi veya reklam ve ilanlarda öğrenci resim ve bilgilerini kullanması,
+c) Haftalık ders çizelgesi ve programları Bakanlık izni olmadan kurumda uygulaması,
+d) Bu Kanun ve bu Kanuna dayanılarak yürürlüğe konulan yönetmelik ve yönergelerde belirtilen hükümlere aykırı fiillerde bulunması,
+e) Mevzuatta belirtilen sayıda personel çalıştırmaması veya mevzuata aykırı personel çalıştırması,
+f) 14/6/1973 tarihli ve 1739 sayılı Millî Eğitim Temel Kanununun genel ve özel amaçları ile temel ilkelerine uymaması,
+g) Kurum açma şartlarından herhangi birini kaybetmesi,
+h) Mevzuata uygun olarak kapatılmaması,
+hâllerinde; (a), (b), (c) ve (d) bentlerindeki fiiller için brüt asgari ücretin beş katı; (e) ve (f) bentlerindeki fiiller için brüt asgari ücretin on katı ve (g) bendindeki fiil için brüt asgari ücretin yirmi katı idari para cezası uygulanır. Bu fıkranın (a), (b), (c), (d), (e), (f) ve (g) bentlerindeki fiillerin tekrarı hâlinde idari para cezası miktarı beş kat artırılarak uygulanır ve bu bentlerdeki fiillerin üçüncü kez tekrarlanması hâlinde ise kurum açma izni ile iş yeri açma ve çalışma ruhsatı iptal edilir, (h) bendindeki fiilin işlenmesi hâlinde brüt asgari ücretin yirmi katı idari para cezası verilir ve kurum açma izni ile iş yeri açma ve çalışma ruhsatı iptal edilir. İdari para cezası, kurum açma iznini vermeye yetkili makam tarafından verilir. Bu fıkranın uygulanmasına ilişkin usul ve esaslar yönetmelikle belirlenir....." hükmüne yer verilmiştir.
+Millî Eğitim Bakanlığı Özel Öğretim Kurumları Yönetmeliği'nin "Kurum açma izni ile iş yeri açma ve çalışma ruhsatının iptali ve geçici olarak kapatma" başlıklı 9. maddesinin 1. fıkrasında; " Kanunun 7 nci maddesi hükümlerinde belirtilen durumların gerçekleşmesi hâlinde kurumların kurum açma izinleri ile iş yeri açma ve çalışma ruhsatları iptal edilir veya kurum geçici olarak kapatılır." kuralı bulunmakta iken 13/01/2017 tarih ve 29947 sayılı Resmi Gazetede yayımlanan Milli Eğitim Bakanlığı Özel Öğretim Kurumları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğinin 5. maddesi ile değişik 20/3/2012 tarihli ve 28239 sayılı Resmi Gazete’de yayımlanan Millî Eğitim Bakanlığı Özel Öğretim Kurumları Yönetmeliğinin "Kurum açma izni ile iş yeri açma ve çalışma ruhsatının iptali ile idari para cezaları " başlıklı değişik 9. maddesinin 1. fıkrasında ise; "(1) Kanunun 7 nci maddesi hükümlerinde belirtilen durumların
+gerçekleşmesi hâlinde işlenen fiile göre kuruma idari para cezası uygulanır veya kurum açma izni ile iş yeri açma ve çalışma ruhsatı iptal edilir." düzenlemesine yer verilmiştir.
+Dosyanın incelenmesinden; davacı şirkete ait … Yabancı Dil Kursu hakkında düzenlenen … tarihli soruşturma raporunun sonuç kısmında anılan dil kursunun onaylı ismi yerine internet sitesinde ve kurum binası dış cephesinde "…" adını kullandığı iddiasının sübuta erdiği yönünde rapor hazırlandığı, anılan rapor üzerine … tarihli ve … sayılı davalı idare işlemiyle "15 gün süreyle geçici kapatma " kararı verildiği anlaşılmaktadır.
+Olayda, davacının üzerine atılı fiili işlediği, soruşturma dosyasında yer alan mevcut bilgi ve belgelerin değerlendirilmesi neticesinde sabit olup uyuşmazlık tarihinde yürürlükte olan Kanun ve ilgili Yönetmelik maddesi daha sonraki tarihli Kanun ve ilgili Yönetmelik değişikliği ile tamamen değiştirildiğinden, uyuşmazlığın çözülebilmesi için öncelikle davacının işlediği fiile hangi Kanun ve Yönetmelik hükmünün uygulanması gerektiği hususunun karara bağlanması gerekmektedir.
+Ceza Hukuku kökenli bir ilke olan "lehe olan hükmün uygulanması ilkesi"; işlendiği zamanın hukuki normları uyarınca suç sayılan bir fiil sonradan yürürlüğe giren bir düzenleme ile suç olmaktan çıkarılmış bulunuyorsa veya sonradan yürürlüğe giren düzenleme suçun işlendiği zaman mevcut olan düzenlemeye göre suçlunun lehine ise, sonraki normun daha önce işlenmiş olan fiillere uygulanmasını öngörmektedir. Kural olarak idari işlemlerin yargısal denetimi tesis edildiği tarihte yürürlükte bulunan mevzuata göre yapılmaktadır. Bu anlamda idari işlem niteliğindeki yaptırımın tesis edildiği tarihte yürürlükte bulunan mevzuata göre yargısal denetiminin yapılması gerekmekte ise de, ilke olarak suç ve cezadan lehe olan normun uygulanması kuralının bu yaptırımlar yönünden de geçerli olduğunun kabulü gerekmektedir. Dolayısıyla, fiilin işlendiği tarih itibariyle yürürlükte bulunan mevzuat ile daha sonra yürürlüğe giren mevzuat hükümleri farklı ise yaptırım uygulanacak olan kişilerin lehine olan mevzuat hükmü dikkate alınmalıdır. Ancak lehe hükmün uygulanması amacıyla verilecek bir iptal kararının başka yaptırımların uygulanmasına engel olmayacağı da tabidir.
+Bu bakımdan, yeni oluşan hukuki durum dikkate alınarak, davalı idarece davacının eylemine uyan Kanun'un ve ilgili Yönetmeliğin eski halinde düzenlenen fiilin, Kanun ve ilgili Yönetmeliğin yeni halinde düzenlenip düzenlenmediği ve/veya söz konusu fiil için daha hafif bir ceza öngörülüp öngörülmediğinin araştırılarak, eski ve yeni mevzuat hükümlerinden davacı lehine olanın uygulanması sureti ile yeniden bir işlem tesis edilmesi gerekmektedir.
+Bu kapsamda; yukarıda yer verilen lehe kanun hükümlerinin uygulanabilmesi için değişiklikten önceki kanun hükmü uyarınca dava konusu işlemin uygulanmasının tamamlanıp tamamlanmadığı hususu önem arz etmektedir.
+Yukarıda yer verilen lehe kanun hükümlerinin uygulanabilmesi için değişiklikten önceki kanun hükmü uyarınca tesis edilen işlemin uygulanmasının tamamlanmamış olması gerekmektedir. Somut olayda olduğu gibi uygulanan ve uygulanmakla etkisi tükenen geçici kapatma cezası gibi idari işlemler söz konusu olduğunda; eski ve yeni mevzuat hükümlerinden davacı lehine olanın uygulanması sureti ile tesis edilecek yeni işlem davacı hakkında uygulanması muhtemel tekerrür hükümleri yönünden önem arz etmekte olup; lehe kanun hükmünün uygulanması suretiyle tesis edilecek yeni idari işlemin davalı idarece mükerrer cezalandırmaya neden olabilecek şekilde ikinci kez idari yaptırım işlemi tesisi şeklinde anlaşılmaması gerekmektedir.
+Açıklanan nedenlerle; … İdare Mahkemesinin temyize konu kararının bozulmasına, dosyanın yeniden bir karar verilmek üzere anılan Mahkemeye gönderilmesine, bu kararın tebliğ tarihini izleyen 15 (onbeş) gün içerisinde kararın düzeltilmesi yolu açık olmak üzere, 27/01/2021 tarihinde oybirliği ile karar verildi.
