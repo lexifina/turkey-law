@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/35949 E. , 2021/728 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : CMK 223/2-a maddesi uyarınca beraat
+
+Dolandırıcılık suçundan sanığın beraatine ilişkin hüküm katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın hayvancılık işiyle uğraşan katılanın yanına gittiği, sanığın, katılana ait büyükbaş hayvanı 1.500 TL karşılığında ve parayı 13/03/2014 tarihinde ödemek şartıyla satın aldığı, sanığın aynı gün söz konusu hayvanı araca yükleyerek götürdüğü, katılanın 13/03/2014 günü sanığın borcunu ödemeye gelmemesi üzerine, sanığı kendisine vermiş olduğu telefon numarasından aradığı ancak telefonun kapalı olduğu, katılanın başka bir şahıstan sanığın kullandığı telefon numarasını öğrendiği, katılanın bu numaradan sanığı arayarak borcunu ödemesini istediği ancak sanığın kendisinden inek almadığını ve borcunun da olmadığını söylediği, bu suretle sanığın dolandırıcılık suçunu işlediğinin iddia edildiği olayda; sanığın, tanık...'nin kendi adını kullanarak hayvan satın alma eylemlerinde bulunduğuna ilişkin tevil yollu ikrarı, katılanın aşamalarda değişmeyen beyanları, tanık beyanları ve tüm dosya kapsamından; sanığın baştan itibaren dolandırıcılık kastıyla hareket ederek katılandan haksız menfaat temin ettiğinin anlaşılması karşısında; sanığın, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaşmaya tabi olan basit dolandırıcılık suçundan mahkumiyeti yerine, yazılı şekilde beraatine hükmedilmesi,
+Bozmayı gerektirmiş, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 27.01.2021 tarihinde oybirliğiyle karar verildi.
