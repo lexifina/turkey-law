@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2020/6578 E. , 2021/1194 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkalarına ait kimlik veya kimlik bilgilerinin kullanılması
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Suç tarihinin, sanığın başkasına ait kimlik bilgilerini kullandığı tarih olan 20.10.2011 tarihi olduğu belirlenerek yapılan incelemede;
+5271 sayılı CMK.nın 223/7. maddesinde " Aynı fiil nedeniyle, aynı sanık için önceden verilmiş bir hüküm veya açılmış bir dava varsa, davanın reddine karar verilir." hükmünün yer aldığı, Ceza Genel Kurulu'nun 13.04.2010 tarih 2010/1-9 Esas, 2010/83 Karar sayılı kararında da vurgulandığı üzere; konusu ve tarafları aynı olan suçun iki ayrı davaya konu edilmesi halinde, daha sonradan düzenlenen iddianame ile açılan ikinci kamu davasının, aynı eylem nedeniyle açılan mükerrer dava niteliğinde olup, açılan bu ikinci kamu davasının CMK.nın 223/7. maddesi gereğince reddine karar verilmesi gerektiği,
+Dosya kapsamına göre; sanık ... hakkında, 20.10.2011 tarihinde işlediği başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçundan ...Cumhuriyet Başsavcılığının 12.11.2013 tarihli iddianamesi ile dava açılarak...2. Asliye Ceza Mahkemesinde 2013/463 Esas sayılı dosyası ile yargılama yapılıp 28.02.2014 tarihinde sanık hakkında mahkumiyet kararı verildiği ve kararın temyiz incelemesi sonucu verilen onama kararı üzerine kesinleştiği, sanığın aynı eylemi sebebiyle işbu temyize konu...1. Asliye Ceza Mahkemesinde de yargılandığı ve bu mahkemenin 15.12.2015 tarih ve 2014/240 Esas 2015/680 Karar sayılı kararı ile sanığın mahkumiyetine karar verildiği, ancak...2. Asliye Ceza Mahkemesinde görülen davaya ait iddianamenin önce düzenlenmiş olması nedeniyle 5271 sayılı CMK.nın 223/7. maddesinde yer alan "Aynı fiil nedeniyle, aynı sanık için önceden verilmiş bir hüküm veya açılmış bir dava varsa, davanın reddine karar verilir." hükmü uyarınca,...1. Asliye Ceza Mahkemesince aynı fiil nedeniyle açılan mükerrer davanın reddine karar verilmesi gerektiği gözetilmeden yazılı şekilde mahkumiyet kararı verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 28.01.2021 gününde oybirliğiyle karar verildi.
