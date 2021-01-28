@@ -1,0 +1,11 @@
+9. Ceza Dairesi 2020/3874 E. , 2021/366 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Tefecilik, 5464 sayılı Kanuna aykırılık
+Hüküm : ... hakkında 5464 sayılı Kanuna aykırılık suçundan karar verilmesine yer olmadığı, tefecilik suçundan mahkumiyet; ... hakkında her iki suçtan beraat
+
+Dosya incelendi;
+Sanıklara yüklenen 5464 sayılı Kanuna aykırılık suçundan CMK'nın 237. maddesine göre doğrudan zarar görmeyen Hazinenin bu suçtan açılan kamu davalarına katılmasının mümkün olmadığı, mahkemece usulsüz olarak verilen katılma kararının hükmü temyiz hakkı vermeyeceği, bu itibarla söz konusu suçtan kurulan hükümleri temyiz yetkisi bulunmadığından 5320 sayılı Yasanın 8/1. maddesi de gözetilerek 1412 sayılı CMUK'nın 317. maddesi uyarınca katılan Hazine vekilinin temyiz isteminin ve sanık ...'un duruşmalı inceleme isteminin tayin olunan ceza miktarına göre yasal koşulları bulunmadığından sanığın 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 318. maddesi gereğince REDDİNE,
+İncelemenin katılan Hazine vekilinin sanık ... hakkında tefecilik suçundan kurulan beraat hükmüne, sanık ...'un tefecilik suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarıyla sınırlı olarak duruşmasız yapılmasına karar verildikten sonra gereği düşünüldü:
+Gerekçeli karar başlığında suç tarihinin "20/09/2011" yerine "2008, 2009, 2010, 2011" olarak gösterilmesi mahallinde düzeltilebilir yazım hatası kabul edilmiş, sanık ... hakkında kurulan mahkumiyet hükmüne ilişkin Anayasa Mahkemesinin 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 08/10/2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı TCK'nın 53/1. maddesiyle ilgili iptal kararının infaz aşamasında nazara alınması mümkün görülmüştür.
+Delillerle iddia ve savunma, yapılan yargılama göz önünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan, kurulan mahkumiyet hükmü ile delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükmü usul ve kanuna uygun olduğundan katılan Hazine vekili ile sanık ...'un yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 28/01/2021 tarihinde oy birliğiyle karar verildi.
