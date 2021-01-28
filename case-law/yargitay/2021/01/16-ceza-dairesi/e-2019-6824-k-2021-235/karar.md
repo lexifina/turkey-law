@@ -1,0 +1,17 @@
+16. Ceza Dairesi 2019/6824 E. , 2021/235 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Diyarbakır 8. Ağır Ceza Mahkemesinin 28.09.2017 tarih ve 2017/223 - 2017/315 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 5, TCK'nın 62/1, 53, 58/9, 63 maddeleri gereğince hapis cezasına mahkumiyete ilişkin istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre;
+1- Kovuşturma aşamasında kendisinin seçtiği bir müdafii bulunmadığı gibi CMK'nın 156. maddesi uyarınca da hakkında re'sen bir müdafii görevlendirilmeyen sanığın, silahlı terör örgütü üyeliği suçundan yargılanması yapıldığı dikkate alındığında, CMK'nın 150. maddesinin 2 ve 3. fıkraları uyarınca hakkında müdafii görevlendirilmesinin zorunlu olduğu, Anayasanın 36 ve Avrupa İnsan Hakları Sözleşmesinin 6. maddelerinde teminat altına alınan adil yargılanma ilkesine aykırı olacak ve savunma hakkının kısıtlanmasını doğuracak biçimde kovuşturmada müdafii hazır bulundurulmaksızın hakkında mahkumiyet hükmü kurulmak suretiyle CMK'nın 150/3, 188/1, 197/1 ve 289/1-a-e maddelerine muhalefet edilmesi,
+2-Yargıtay Ceza Genel Kurulu tarafından onanarak kesinleşen Dairemizin İlk Derece Mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 esas, 2017/3 karar sayılı kararında, "ByLock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle; örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının, her türlü şüpheden uzak, kesin kanaate ulaştıracak teknik verilerle tespiti halinde, kişinin örgütle bağlantısını gösteren delil olacağı"nın kabul edildiği dikkate alınarak, somut dosyada atılı suçun sübutu açısından belirleyici nitelikte olan ve Bölge Adliye Mahkemesi kararından sonra dosyaya gelen detaylı ByLock tespit ve değerlendirme tutanaklarının 5271 sayılı CMK'nın 217. maddesi gereğince duruşmada sanık ve müdafiine okunup diyecekleri sorulduktan sonra yargılamaya devamla bir hüküm kurulması gerekirken, yetersiz belgelere dayanarak eksik araştırma ile yazılı şekilde karar verilmesi,
+Kabul ve uygulamaya göre de;
+1- Gerekçeli karar başlığında "21.09.2016" olan suç tarihinin “15.07.2016” olarak yazılması,
+2- Silahlı terör örgütüne üye olma suçundan sanığa verilen temel cezanın 3713 sayılı Kanunun 5/1. maddesi uyarınca artırılması sırasında artırım oranının doğru uygulanmasına karşın uygulanan kanun maddesinin fıkra belirtilmeksizin aynı Kanunun 5. maddesi olarak gösterilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Diyarbakır 8. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Gaziantep Bölge Adliye Mahkemesi 3. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.01.2021 tarihinde oybirliğiyle karar verildi.
