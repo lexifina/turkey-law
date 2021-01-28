@@ -1,0 +1,13 @@
+9. Hukuk Dairesi 2019/7193 E. , 2021/2645 K.
+
+"İçtihat Metni"BÖLGE ADLİYE MAHKEMESİ:... 29. Hukuk Dairesi
+DAVA TÜRÜ: ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi taraf vekillerince istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+1- Davacı yönünden;
+Miktar veya değeri temyiz kesinlik sınırını geçmeyen davalara ilişkin nihai kararlar 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 362/1-(a) maddesi uyarınca temyiz edilemez. Kesinlik sınırı kamu düzeni ile ilgilidir.Temyiz kesinlik sınırı belirlenirken yalnız dava konusu edilen taşınır malın veya alacağın değeri dikkate alınır. Faiz, icra (inkar) tazminatı, vekalet ücreti ve yargılama giderleri hesaba katılmaz. Birleştirilen davalarda, temyiz sınırı her dava için ayrı ayrı belirlenir
+İhtiyari dava arkadaşlığında, temyiz sınırı her dava arkadaşının davası için ayrı ayrı belirlenir.
+Karşılık davada, temyiz sınırı asıl dava ve karşılık dava için ayrı ayrı belirlenir.Tespit davalarında, temyiz sınırı tespit davasının öncüsü olduğu eda davasının miktar ve değerine göre belirlenir.Temyiz sınırından fazla bir alacağın tamamının dava edilmiş olması halinde, hükümde asıl istemin kabul edilmeyen bölümü temyiz sınırını geçmeyen tarafın temyiz hakkı yoktur. Kısaca temyize konu edilen miktara bakılarak kesinlik belirlenir. Alacağın bir kısmının dava edilmiş olması halinde, kısaca kısmi davada kesinlik sınırı dava edilen miktara göre değil, alacağın tamamına göre belirlenir. Dosya içeriğine göre, sadece davalı tarafından başvurulan istinaf kanun yolu neticesinde Bölge Adliye Mahkemesi tarafından Hukuk Muhakemeleri Kanunu 353/1-b 2 maddesi gereğince kaldırılan ilk derece mahkemesi kararında hüküm altına alınan ancak Bölge Adliye Mahkemesince reddedilmek ile davacı yönünden temyize konu edilen miktar 3.422,16 TL olup bu miktar; Bölge Adliye Mahkemesi karar tarihi itibari ile 58.800,00 TL olan kesinlik sınırı kapsamında kaldığından davacı vekilinin temyiz isteminin, 6100 sayılı Kanun'un 362/1-(a), 366. ve 352. maddeleri uyarınca REDDİNE, peşin alınan temyiz harcının istek halinde ilgilisine iadesine,
+2- Davalı yönünden;
+Dosya kapsamının birlikte değerlendirilmesiyle yapılan inceleme sonucunda, uyuşmazlığa uygulanması gereken hukuk kurallarına göre, Bölge Adliye Mahkemesi kararında bir isabetsizlik bulunmadığından, yerinde görülmeyen davalının tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA, aşağıda yazılı temyiz harcının temyiz edenlerden davalıya yükletilmesine, 28.01.2020 tarihinde oy birliği ile karar verildi.
