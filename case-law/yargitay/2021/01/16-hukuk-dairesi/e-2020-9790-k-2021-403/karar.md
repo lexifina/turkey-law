@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2020/9790 E. , 2021/403 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, ... İlçesi ... - ...Köyü çalışma alanında bulunan temyize konu 343 ada 16 parsel sayılı 16.641,56 metrekare yüzölçümündeki taşınmaz, satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit edilmiştir. Davacı ..., miras yoluyla gelen hakka dayanarak, miras payına yönelik olarak dava açmıştır. Yargılama sırasında davacının ölümü nedeniyle dava mirasçıları ... ve müşterekleri tarafından takip edilmiştir. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Davacı ... yargılama sırasında 13.02.2011 tarihinde vefat etmiş ve mirasçılarının katılımlarıyla yargılama yapılarak karar verilmiş ve gerekçeli karar vefat eden davacının mirasçılarına usulüne uygun olarak tebliğ edilmesine rağmen hükmü temyiz etmemişlerdir. Hükmü temyiz eden davacı ... vekili Av. ...’in vekalet ilişkisi davacının ölümüyle birlikte sona erdiğine göre, temyiz yetkisi bulunmamakta olup, temyiz isteminin bu nedenle REDDİNE, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 28.01.2021 gününde oybirliği ile karar verildi.
