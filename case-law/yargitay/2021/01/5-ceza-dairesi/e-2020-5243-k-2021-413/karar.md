@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/5243 E. , 2021/413 K.
+
+"İçtihat Metni" Hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Eskişehir 3. Asliye Ceza Mahkemesiyle Yenişehir Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Eskişehir 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Yenişehir Asliye Ceza Mahkemesinin 03/12/2019 gün ve 2019/722 E. 2019/584 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 28/01/2021 tarihinde oy birliğiyle karar verildi.
