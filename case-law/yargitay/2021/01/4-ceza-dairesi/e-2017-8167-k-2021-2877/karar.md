@@ -1,0 +1,13 @@
+4. Ceza Dairesi 2017/8167 E. , 2021/2877 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, yaralama
+HÜKÜMLER : Mahkumiyet
+
+K A R A R
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Sanık müdafi tarafından mahkemeye sunulan dilekçede eski hale getirme istemi ile birlikte temyiz talebinde de bulunulduğu anlaşılmakla; CMK’nın 42. maddesi gereğince temyiz hakkını elde etmeye yönelik eski hale getirme istemi hakkında karar vermeye temyiz incelemesini yapacak olan Yargıtay'ın yetkili olması karşısında, gerekçeli kararın yöntemine göre tebliğ edilmediğine ilişkin olarak dile getirilen düşünceler yerinde görülmeyerek yapılan incelemede;
+Temyiz dilekçesinin süresi içinde verilmediği anlaşıldığından, 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK’nın 317. maddeleri uyarınca sanık ...'ın tebliğnameye aykırı olarak, TEMYİZ İSTEĞİNİN REDDİNE, 28/01/2021 tarihinde oy birliğiyle karar verildi.
