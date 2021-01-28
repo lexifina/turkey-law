@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 17. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 17. Hukuk Dairesi",
+  "esas_no": "2020/2354",
+  "karar_no": "2021/132",
+  "decision_date": "2021-01-28",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=630948500",
+  "source_id": "630948500",
+  "source_sha256": "65f329cab9a4f5d371d2c26ca38f6f112a2b866772ad4c5bb9b8f8e5b3d47598",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:630948500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
