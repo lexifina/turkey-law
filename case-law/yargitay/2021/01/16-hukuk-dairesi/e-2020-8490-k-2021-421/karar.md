@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2020/8490 E. , 2021/421 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay 20. Hukuk Dairesi'nin 25.09.2017 tarihli geri çevirme kararı ile, dava konusu ... Köyü 688 parsel sayılı taşınmazın tespit maliki olan davalı ... oğlu 1934 doğumlu ...’a gerekçeli kararın tebliğ edilmesi gereğine değinilmiş olup, gerekçeli kararın adı geçenin vekili olarak Av. ...’e tebliğ edildiği, ancak dava dosyasında davalı ... tarafından adı geçen avukata verilmiş bir vekaletname bulunmadığı anlaşıldığından; davalı ... oğlu 1934 doğumlu ... tarafından Av. ...’e vekalet verilmiş ise, vekaletnamenin aslının ya da harçlandırılmış ve baro pulu yapıştırılmış onaylı örneğinin dosya içine konulması, vekalet verilmemiş ise durumun belgelendirilmesi ve gerekçeli kararın davalı ...’ a 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 28.01.2021 gününde oybirliğiyle karar verildi.
