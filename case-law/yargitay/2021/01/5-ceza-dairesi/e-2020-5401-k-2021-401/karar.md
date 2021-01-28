@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/5401 E. , 2021/401 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma, nitelikli dolandırıcılık, resmi belgede sahtecilik suçlarından sanık ... hakkında yapılan yargılama sırasında; Van 4. Ağır Ceza Mahkemesiyle Manisa 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Van 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Manisa 3. Ağır Ceza Mahkemesinin 06/03/2020 gün ve 2020/67 E. 2020/111 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 28/01/2021 tarihinde oy birliğiyle karar verildi.
