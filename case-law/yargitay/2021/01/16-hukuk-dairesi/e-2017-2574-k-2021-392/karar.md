@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2017/2574 E. , 2021/392 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Orta İlçe Tapu Sicil Müdürlüğü’nün 14.02.2011 tarihli yazısı ile davacıya, kendisine ait 6456 parsel sayılı taşınmazın tamamının, kadastro yolu ve 1722 parsel sayılı taşınmaz ile mükerrer olduğunun belirlenmesi nedeniyle iptal edileceğinin bildirildiğinin anlaşılmasına göre, söz konusu yazıda belirtilen mükerrer kadastro nedeniyle iptal işlemine ilişkin tüm bilgi ve belgenin (teknik rapor, raporun eki olan krokiler vs.) onaylı örnekleri ile bu işlemin taraflara tebliğine ilişkin tebliğ – tebellüğ belgelerinin getirtilerek dosya arasına konulması,
+2- Dosya kapsamından dava konusu taşınmazların bulunduğu bölgede yapılan uygulama kadastrosu sırasında çekişmeli taşınmazların da uygulama kadastrosuna konu edildiği anlaşıldığından, eski 6456 ( yeni 146 ada 7) ve eski 1722 (yeni 146 ada 1) parsel sayılı taşınmazlara ait uygulama kadastro tutanaklarının onaylı örnekleri ile taşınmazlara ait uygulama kadastro paftasının, ölçü krokilerinin, ölçü cetvelinin ve diğer tüm eklerinin getirtilerek dosya içerisine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 28.01.2021 gününde oybirliğiyle karar verildi.
