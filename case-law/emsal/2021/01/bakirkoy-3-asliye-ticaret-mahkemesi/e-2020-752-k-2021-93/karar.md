@@ -1,0 +1,45 @@
+T.C. BAKIRKÖY 3. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2020/752
+KARAR NO : 2021/93
+
+DAVA : Şirketin İhyası
+DAVA TARİHİ : 22/10/2020
+KARAR TARİHİ : 28/01/2021
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 06/02/2021
+
+Mahkememizde görülmekte olan Şirketin İhyası davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+İDDİA:
+Davacı vekili Bakırköy Nöbetçi Asliye Ticaret Mahkemesi'ne verdiği 22/10/2020 harçlandırma tarihli dava dilekçesinde; Kurumun İstanbul Sigorta Müdürlüğünde ... sicil sayılı dosyada işlem gören davalıya ait işyeri sigortalılarından .... sicil numaralı ... iş kazası geçirdiğini, iş kazası sonucunda %39,2 oranın da sürekli işgöremezlik durumuna girdiğini, iş göremezlik derecesi kesinleşmiş, iş kazası sonucu sigortalı ...'e kurumca ¨ 62,366,62 İPDG+SYZ, ¨ 5.383,05 GİÖ ve ¨16,75 tedavi masrafı ödenerek müvekkili kurum tarafından davalı aleyhine Bakırköy ... İş mahkemesinin ... esas sayılı dava açıldığını, işbu dava kapsamında davalı şirketin %75 kusurlu olduğunun tespit edildiğini, 04/12/2008 tarih ... karar sayılı karar ile gelirler yönünden ¨ 40.744,18 müvekkili kurum alacağının ödenmesi hükmü alınarak söz konusu karar Yargıtay tarafından da onanarak kesinleştiğini, Bakırköy ... İş Mahkemesinin .... E. Sayılı dosyası üzerinden kurum alacağına yönelik ek dava olarak fazlaya dair dava ve talep haklarının saklı kalmak kaydıyla ¨ 16.856,66'nin onay, sarf ve ödeme tarihlerinden itibaren işleyen yasal faizi ile yargılama gideri ve avukatlık ücreti ile birlikte davalıdan tahsiline karar verilmesini talep edildiğini, ... sayılı karar ile davalarının kabulüne karar verildiğini, ancak mahkemece davalı .... Makine Plastik Tekstil Sanayi İç ve Dış Ticaret Limited Şirketi'nin İstanbul Ticaret Sicil Müdürlüğü'nün 05/02/2014 tarihli cevap yazısında 31/07/2013 tarihinde sicilden terkin olduğu anlaşıldığını, tebligat işlemleri yapılamadığından davalı ... Makine Plastik Tekstil Sanayi İç ve Dış Ticaret Limited Şirketi hakkında ihya davası açmak üzere yetki belgesi verildiğini, mahkeme ara kararı ile dava açılıp açılmadığı, açıldı ise bilgisinin verilmesine yönelik süre verildiğini, davalı .... Makina Plastik Tekstil Sanayi İç Ve Dış Ticaret Ltd Şti açısından açılan dava dosyası yönünden geçerli olmak üzere yeniden Ticaret Sicil Memurluğunda tescil edilerek davalı şirkete tüzel kişilik kazandırılmasını, davalı şirketin ihyasına ilişkin kararının davalı şirketin yeniden yapılacak sicil kaydının Ticaret Sicil Memurluğunca Türkiye Ticaret Sicil Gazetesinde ilanı için iş bu davanın açılması gereği doğduğunu bu nedenle davalı ... Makina Plastik Tekstil Sanayi İç Ve Dış Ticaret Ltd Şti yönünden yapılan resen terkin işleminin iptaline, davalı şirketin ihyasına, mahkeme masrafları ile vekâlet ücretinin davalılardan tahsiline karar verilmesini talep etmiştir.
+SAVUNMA;
+Davalı .... Müdürlüğüne usulüne uygun tebligat yapıladığı ancak davalı cevap dilekçesi sunmadığı görüldü.
+DELİLLER ve GEREKÇE:
+Dava,6102 sayılı TTK'nın geçici 7.maddesi uyarınca Ticaret Sicil Müdürlüğü'nce re'sen terkin edilen limited şirketin ihyası davasıdır.
+.... Müdürlüğünden gönderilen sicil kayıtları incelendiğinde; ... sicil nosunda kayıtlı .... Makina Plastik Tekstil Sanayi İç ve Dış Ticaret Limited Şirketi'nin 31/07/2013 tarihinde adresinni tespit edilememesi sebebiyle sicilden resen terkin edildiği anlaşılmıştır.
+6102 sayılı Kanunun Geçici 7’nci maddesi, "Münfesih Olmasına Veya Sayılmasına Rağmen Tasfiye Edilmemiş Anonim ve Limited Şirketler İle Kooperatiflerin Tasfiyelerine ve Ticaret Sicili Kayıtlarının Silinmesine İlişkin Tebliğ’in 5’inci maddesi”, 6103 sayılı Türk Ticaret Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanun’un 20/1 maddesi ve Anonim ve Limited Şirketlerin Sermayelerini Yeni Asgari Tutarlara Yükseltmelerine ve kuruluşu ve Esas Sözleşme Değişikliği İzne Tabi Anonim Şirketlerin Belirlenmesine İlişkin Tebliğ’in 7. maddesi kapsamında; “Adresinin ve durumunun tespit edilemediği” hususunun belirlenmesinin ardından, 6102 sayılı Türk Ticaret Kanunu’nun Geçici 7’nci maddesi ile “Münfesih Olmasına Veya Sayılmasına Rağmen Tasfiye Edilmemiş Anonim ve Limited Şirketler İle Kooperatiflerin Tasfiyelerine ve Ticaret Sicili Kayıtlarının Silinmesine İlişkin Tebliğ”in 5’inci maddesi gereğince resen terkin kapsamına alındığı, tebligat ve ilan prosedürlerinin yerine getirilmesinin ardından 31/07/2013 tarihinde sicil kaydının resen terkin edildiği anlaşılmıştır.
+... Müdürlüğü tarafından gönderilen sicil kayıtları incelendiğinde ihyası istenen şirketin terkin olmadan önce merkez adresinin ... ilçesi sınırları içerisinde kaldığı, buna göre mahkememizin 6102 sayılı TTK'nun 547/1 maddesi anlamında kesin yetkili olduğu anlaşılmıştır.
+6102 sayılı TTK'nın geçici 7. maddesinde limited şirketlerin hangi şartlarda ve usullerle sicilden resen terkin edileceği düzenlenmiştir.Anılan maddenin 4. fıkrasının a bendi ile ... Müdürlüklerince; kapsam dâhilindeki şirket ve kooperatiflerin ticaret sicilindeki kayıtlı son adreslerine ve sicil kayıtlarına göre şirket veya kooperatifi temsil ve ilzama yetkilendirilmiş kişilere bir ihtar yollanacağı yapılacak ihtarın ilan edilmek üzere Türkiye Ticaret Sicili Gazetesi Müdürlüğü'ne aynı gün gönderileceği, ilanın, ihtarın ulaşmadığı durumlarda, ilan tarihinden itibaren otuzuncu günün akşamı itibarıyla, 11/2/1959 tarihli ve 7201 sayılı Tebligat Kanunu hükümlerine göre yapılmış tebligat yerine geçeceği, 4/c bendine göre terkin sebepleri bulunan şirketlerin faaliyetlerini devam ettirme isteğinde bulunmaları halinde, münfesih olma nedenini verilen süre içinde ortadan kaldırıp ticaret siciline bildirmelerinin ihtar edileceği, aynı maddenin 11.bendi uyarınca, ihtara rağmen süresinde işlem yapmayan şirketin unvanının ticaret sicilden resen silineceği düzenlenmiştir.
+Somut uyuşmazlıkta; Somut uyuşmazlıkta; şirketin adresinin tespit edilemediği ve TTK'nın geçici 7. maddesi kapsamında kaldığının tespiti üzerine, davalı sicil müdürlüğünce 2 aylık süre içinde münfesih olma sebebinin ortadan kaldırılması için ihtarname hazırlandığı ve ihtarnamenin Ticaret Sicil Gazetesinde yayınlandığı,bu kapsamda hazırlanan tebligatın bila tebliğ iade edildiği,buna göre davalı sicil müdürlüğü tarafından tebliğ işlemlerini yerine getirildiği,ancak TTK'nın geçici 7. Maddesinin 2 nci fıkrası uyarınca ihyası talep edilen şirket aleyhine derdest davanın bulunması nedeniyle terkin işleminin yapılmaması gerektiği ,davacının açtığı davanın sonuçlandırması gerekmesi nedeniyle hukuki yararının bulunduğu gözetilerek; davanın kabulü ile davalı Müdürlüğün işleminin kaldırılarak dava dışı resen terkin edilen şirketin ihyasına,ek tasfiye işlemlerini yürütmesi için ihyası talep edilen şirketin en son yetkilisinin tasfiye memuru olarak atanmasına, keyfiyetin karar kesinleştiğinde tescil ve ilanına,karar verilmesi gerektiği sonucuna varılarak aşağıdaki gibi hüküm fıkrası oluşturulmuştur.
+HÜKÜM:Yukarıda açıklanan nedenlerle;
+1-Davanın KABULÜNE, .... Müdürlüğünün ... sicil numarasında kayıtlı iken sicilden resen terkin olan ... Makina Plastik Tekstil Sanayi İç ve Dış Ticaret Limited Şirketi'nin tüzel kişiliğinin Bakırköy ... İş Mahkemesi'nin ... esas sayılı dosyası ile sınırlı olmak üzere İHYASINA,
+2-Ek tasfiye işlemlerini yapması için ihyası talep edilen şirket yetkilisi ...'in şirkete tasfiye memuru olarak ATANMASINA,
+3-Keyfiyetin karar kesinleştiğinde TESCİL VE İLANINA, tescil ve ilan masraflarının ileride davalı tasfiye memurundan tahsil edilmek üzere şimdilik davacı tarafça KARŞILANMASINA,
+4-Davalı kurum harçtan muaf olduğundan harç alınmasına YER OLMADIĞINA,
+5-Davalı ... Müdürlüğü'nün yasal hasım olması ve sicilden terkin işleminin prosedüre uygun olarak yerine getirilmesi nedeniyle bu davalı aleyhine yargılama gideri ve vekalet ücreti hükmedilmesine YER OLMADIĞINA,,
+6-Davacı tarafından yapılan yargılama giderinin kendi üzerinde BIRAKILMASINA,
+7-Kararın kesinleşmesine kadar yapılan yargılama giderlerinin davacı tarafça peşin olarak yatırılan ¨345,00 yargılama gider avansından mahsubu ile bakiye kısmın karar kesinleştiğinde davacıya İADESİNE,
+5235 sayılı Kanunun geçici 2'nci maddesine göre ,Bölge Adliye Mahkemeleri'nin kurulmasına ve 20 Temmuz 2016 tarihinde göreve başlamalarına dair kararların 07/11/2015 tarih ve 29525 sayılı Resmî Gazete'de ilan edildiği anlaşılmakla;6100 sayılı Hukuk Muhakemeleri Kanununun 341 ilâ 360'ncı madde hükümleri uyarınca,mahkememize veya aynı sıfattaki başka bir mahkemeye verilecek dilekçe ile kararın tebliğinden itibaren iki hafta içerisinde veya istinaf dilekçesi kendisine tebliğ edilen taraf,başvuru hakkı bulunmasa veya başvuru süresini geçirmiş olsa bile, mahkememize veya aynı sıfattaki başka bir mahkemeye vereceği cevap dilekçesi ile iki hafta içerisinde İSTİNAF yolu açık olmak üzere davacı vekilinin yüzüne karşı,davalının yokluğunda oy birliği ile verilen karar açıkça okunup,usulen anlatıldı.
+. 28/01/2021
+
+Başkan ...
+☪e-imzalıdır.☪
+Üye ...
+☪e-imzalıdır.☪
+Üye ...
+☪e-imzalıdır.☪
+Katip ...
+☪e-imzalıdır.☪
+
+"İŞ BU EVRAK 5070 SAYILI ELEKTRONİK İMZA KANUNUNUN 5. MADDE UYARINCA GÜVENLİ ELEKTRONİK İMZA İLE İMZALANMIŞ OLUP, 22. MADDE UYARINCA DA ISLAK İMZA İLE İMZALANMAYACAKTIR.
