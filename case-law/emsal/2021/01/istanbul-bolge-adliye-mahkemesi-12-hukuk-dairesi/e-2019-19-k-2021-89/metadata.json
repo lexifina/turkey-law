@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 12. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 12. Hukuk Dairesi",
+  "esas_no": "2019/19",
+  "karar_no": "2021/89",
+  "decision_date": "2021-01-28",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=628778500",
+  "source_id": "628778500",
+  "source_sha256": "6c9624ecf0f4954f736088f1d2d3747a76a74154985aae4d1c76677c2af36930",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:628778500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
