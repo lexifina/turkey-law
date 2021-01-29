@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2020/3784 E. , 2021/455 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... İlçesi ... Köyü çalışma alanında bulunan 103 ada 3 parsel sayılı 2.713,33 metrekare yüzölçümündeki taşınmaz, devletin hüküm ve tasarrufu altında olduğu ve kimsenin mülkiyet iddiasında bulunmadığı belirtilerek, ham toprak vasfıyla davalı Hazine adına tespit ve tescil edilmiştir. Davacı ..., satın alma ve kazandırıcı zamanaşımı zilyetliğine; davacı ... ise, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak, taşınmazın tapu kaydının iptali ile 1/2'şer payla adlarına tescili istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne, dava konusu 103 ada 3 parsel sayılı taşınmazın tapusunun iptali ile tarla vasfı ile 1/2'şer hisse ile davacılar ... ve ... adlarına tesciline karar verilmiş; karar davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 29.01.2021 gününde oybirliğiyle karar verildi.
