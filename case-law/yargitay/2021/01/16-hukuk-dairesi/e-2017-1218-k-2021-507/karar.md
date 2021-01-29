@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2017/1218 E. , 2021/507 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Antakya İlçesinde 3402 sayılı Kanun'un geçici 8. maddesi uyarınca yapılan kadastro çalışmaları sırasında, ... Mahallesi çalışma alanında bulunan 104 ada 8 parsel sayılı 1.105,12 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı Hazine, çekişmeli taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasına dayanarak, tespitin iptali ile taşınmazın adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda, mahkemenin görevsizliğine, talep halinde dosyanın Hatay Asliye Hukuk Mahkemesi'ne gönderilmesine karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 29.01.2021 gününde oybirliği ile karar verildi.
