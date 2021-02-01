@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2020/3637 E. , 2021/649 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Bursa 2. Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 02.04.2019 tarih ve 2018/1194-2019/550 sayılı kararın Yargıtay'ca incelenmesinin davacı vekili tarafından istenildiği ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davacının, davalıya jeneratör seti ve değişik aralıklarda yağ satarak teslim ettiğini, davalının teslim alınan ürün bedellerini ödememesi üzerine faturaya dayalı alacağın tahsili için başlatılan icra takibine davalının itiraz ettiğini ileri sürerek, itirazın iptaline ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı davaya cevap vermemiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılamaya ve tüm dosya kapsamına göre; taraflar arasında mal teslimi hususunda bir uyuşmazlık bulunmadığı, davacının ticari defterlerinde mal bedelinin çekle ödendiğine dair kaydın bulunduğu, davacı tarafından bu kaydın sehven oluşturulduğunun iddia edildiği, davacı tarafından çek aslının ibraz edilmediği, çekle ödeme kaydının aksinin davacı tarafından ispat edilmediği gerekçesiyle davanın reddine karar verilmiştir.
+Karar davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, davacı vekilinin yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 14,90 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 01.02.2021 tarihinde oybirliğiyle karar verildi.
