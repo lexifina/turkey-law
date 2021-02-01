@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2019/17420 E. , 2021/1326 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+İftira suçunun özel bir halini düzenleyen TCK'nın 268. maddesinde tanımlanan "Başkasına ait kimlik veya kimlik bilgilerinin kullanılması" suçunun oluşabilmesi için, kişinin işlediği suç nedeniyle kendisi hakkında soruşturma ve kovuşturma yapılmasını engellemek amacıyla, başkasına ait kimliği veya kimlik bilgilerini kullanması gerektiği, suç soruşturma veya kovuşturması bulunmaksızın diğer resmi belgelerin düzenlenmesi aşamasında görevlilere kimliği ile ilgili yalan beyanda bulunma eyleminin TCK'nın 206/1. maddesinde öngörülen suçu oluşturacağı, somut olayda; hakkında farklı suçlardan yakalaması bulunan sanığın, yapılan ihbar üzerine polis tarafından kimliği istenildiğinde polis memurlarına kardeşi olan ... adına düzenlenmiş ehliyeti ibraz ettiği, ehliyet üzerindeki fotoğrafın sanığa benzememesi ve kimlikle ilgili sorulara çelişkili cevaplar vermesi sebebiyle gerçek kimliğini sakladığından şüphelenilerek olay yeri inceleme ve kimlik tespit şubesine götürüldüğü, adli muayene raporu ile yakalama tutanağının kardeşi ... adına tanzim edilmiş olduğunun anlaşılması karşısında; henüz hakkında yürütülen bir soruşturma veya kovuşturma bulunmayan sanığın eyleminin TCK'nın 206. maddesi kapsamında ''Resmi belgenin düzenlenmesinde yalan beyan" suçunu oluşturduğu gözetilmeden, yazılı şekilde başkasına ait kimlik veya kimlik bilgilerini kullanma suçundan mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 01.02.2021 gününde oybirliğiyle karar verildi.
