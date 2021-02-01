@@ -1,0 +1,13 @@
+1. Hukuk Dairesi 2020/74 E. , 2021/513 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ-TESCİL-TENKİS
+
+Taraflar arasında görülen davada;
+Davacılar, mirasbırakanları ...'in, 15957 parsel sayılı taşınmazını mirasçılardan mal kaçırmak amacıyla muvazaalı olarak davalıya devrettiğini ileri sürerek dava konusu taşınmazın davalı adına olan tapu kaydının iptali ile miras payları oranında adlarına tesciline olmadığı takdirde tenkise karar verilmesini istemişlerdir.
+Davalı, mirasbırakanın annesi olduğunu, babasının maliki olduğu iki adet tarla vasfındaki taşınmazdaki miras payından feragat ettiğini ve bu iki taşınmazın davacıların babası ve amcaları tarafından satıldığını, dava konusu taşınmazın devri karşılığında taşınmazın değerinin yarısından daha fazla bir miktarı mirasbırakana verdiğini belirterek davanın reddini savunmuştur.
+Mahkemece, temlikin mal kaçırmak amaçlı yapıldığı gerekçesi ile davanın kabulüne dair verilen karar Dairece "... Somut olaya gelince; davacı tanıklarının bir kısmı temlikin mal kaçırmak amacıyla yapıldığı, davalı tanığı olarak dinlenen dava dışı mirasçılar ... ve ... ise mirasbırakanın ölen eşi ...’dan kalan iki adet taşınmazın mirasbırakanın oğulları ... ve ...’e verildiği, bunların karşılığında çekişmeli taşınmazın davalıya temlik edildiği şeklinde beyanda bulunmuşlardır. Tanıklar .... ve ... davanın kabulü halinde hak sahibi olacak kişilerdir. Bu durumda davalı tanık beyanlarına itibar edilmesi gerektiği açıktır. Kaldı ki, mirasbırakanın diğer çocukları ile bir problemi olmayıp dosyaya diğer çocuklarından mal kaçırmasını gerektirir bir bilgi de sunulmamıştır. Salt bedeller arasındaki farkın tek başına muvazaanın kanıtı olamayacağı açıktır. Somut olgular yukarıdaki ilkeler ile birlikte değerlendirildiğinde temlikin mal kaçırmak amacıyla yapılmadığı sonucuna varılmaktadır. Hal böyle olunca; davanın reddine karar verilmesi gerekirken yanılgılı değerlendirme ile yazılı şekilde karar verilmesi doğru değildir" gerekçesiyle bozulmuş, mahkemece bozmaya uyularak yapılan yargılama sonucunda davanın reddine karar verilmiştir.
+Karar davacılar vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...'ın düzenlemiş olduğu rapor okundu, açıklamaları dinlendi, dosya incelendi, gereği görüşülüp düşünüldü;
+-KARAR-
+
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davacıların yerinde bulunmayan temyiz itirazının reddiyle, usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, aşağıda yazılı 14,90-TL bakiye onama harcının temyiz eden davacılardan alınmasına, 01/02/2021 tarihinde oybirliğiyle karar verildi.
