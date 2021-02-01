@@ -1,0 +1,15 @@
+19. Ceza Dairesi 2019/6020 E. , 2021/760 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Sanıktan 2400 litre kaçak akaryakıt ele geçirilen olayda; 5237 sayılı TCK'nin 61. maddesi uyarınca alt ve üst sınırlar arasında temel ceza belirlenirken suçun işleniş biçimi, suçun işlenmesi kullanılan araçlar, suçun işlendiği zaman ve yer, suçun konusunun önem ve değeri, meydana gelen zarar ve tehlikenin ağırlığı ve failin kast veya taksire dayalı kusurunun ağırlığı unsurları dikkate alınması gerekmekte olup, dosya kapsamına göre benzer olaylarla karşılaştırıldığında fiilin kabul edilmesi gereken önemi sebebiyle daha az oranda teşdit uygulanmasının hakkaniyete uygun olacağı halde fazla miktarda teşdit uygulanarak sanığa fazla ceza tayini,
+2-Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanunun 61. maddesi ile 5607 sayılı Kanun'nun 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine 7242 sayılı Kanun’nun 62.maddesi ile değiştirilen 5607 sayılı Kanun'nun 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK' nin 7. maddesi ve 7242 sayılı Kanun'un 63. maddesi ile 5607 sayılı Kanun'a eklenen geçici 12. maddenin 2. fıkrası gözetilerek sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması,
+3-5237 sayılı TCK'nun 52/4. maddesi gereğince adli para cezasının 10 eşit taksitte ödenmesine karar verilirken infazda duraksamaya yol açacak şekilde taksit aralığının gösterilmemesi,
+4- Dosya kapsamında alınan bilirkişi raporuna göre suça konu akaryakıtın hacim bakımından ağırlıklı bölümü oluşturduğu tespit edilmiş ise de; aracın piyasa değeri(18.000TL) ile ele geçirilen kaçak mazotun gümrüklenmiş değeri(8.638TL) karşılaştırıldığında aracın müsaderesinin hakkaniyete aykırı olduğunun anlaşılması karşısında; aracın sahibine iadesine karar verilmesi gerekirken müsaderesine karar verilmesi,
+5-Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nin 53. maddesi uyarınca hak yoksunluklarına hükmedilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş ve sanık müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye uygun olarak, HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 01/02/2021 tarihinde oy birliğiyle karar verildi.
