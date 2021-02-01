@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2020/3804 E. , 2021/1049 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Olay tutanağına göre sanık ...’ın şoförlüğünü yaptığı aracın deposunda kaçak akaryakıt ele geçirildiği ve mahkemece alınan savunmasında suçu kabul etmeyerek aracın deposundaki akaryakıtın şirket yetkilileri tarafından aldığını beyan ettiği, malen sorumlu şirket yetkilisi olarak dinlenen ...’in de bu savunmayı doğrulaması karşısında, hükümle birlikte hakkında suç duyurusunda bulunulan ... hakkındaki suç duyurusunun akıbeti araştırılıp hakkında kamu davası açılmış ve yargılama devam etmekte ise, davalar birleştirilerek hukuki durumlarının birlikte değerlendirilmesi; yargılama sona ermiş veya kovuşturmaya yer olmadığına dair karar ile sonuçlanmış ise, dava dosyası veya soruşturma evrakı getirtilip incelenerek özetinin duruşma tutanağına geçirilmesi ve ulaşılan sonuca göre sanığın hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde eksik inceleme ile hüküm kurulması,
+Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 01.02.2021 tarihinde oy birliğiyle karar verildi.
