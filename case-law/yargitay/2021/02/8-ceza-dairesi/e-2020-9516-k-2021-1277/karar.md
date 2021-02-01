@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2020/9516 E. , 2021/1277 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühürde sahtecilik
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Oluş, tüm dosya kapsamına göre ...plakalı minübüsine resmiyet kazanmadığı için diğer aracına ait ...plakayı takmak şeklinde gerçekleşen sanığın eyleminde mühürde sahtecilik suçunun unsurlarının oluşmadığı, sanığın eyleminin Karayolları Trafik Kanununun 03.10.2016 tarihli, 676 sayılı KHK ile değiştirilen 23. maddesinin son fıkrasındaki “başka bir araca tescilli veya sahte plakayı takan veya kullananlar TCK’nın 204. maddesine göre cezalandırılır” hükmüne uyduğu ancak bu maddenin suç tarihinden sonra yürürlüğe girdiği; sanığın eyleminin suç tarihi itibarıyla yürürlükte bulunan 2918 sayılı Karayolları Trafik Kanununun 23. maddesi kapsamında idari para cezası gerektirir nitelikte bulunduğu ancak anılan Yasanın 20/2-c maddesi uyarınca soruşturma zamanaşımı süresinin 3 yıl olduğu, kabahat tarihinden karar tarihine kadar bu sürenin gerçekleştiği anlaşılmakla; sanık müdafiinin temyiz itirazı bu nedenle yerinde görülmekle sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan, 5326 sayılı Kanunun 20/2-c maddesi uyarınca sanığın kabahat oluşturan eylemiyle ilgili soruşturma zamanaşımı dolduğundan hakkında aynı Kanunun 20/1. maddesi gereğince İDARİ PARA CEZASI VERİLMESİNE YER OLMADIĞINA, 01.02.2021 gününde oybirliğiyle karar verildi.
