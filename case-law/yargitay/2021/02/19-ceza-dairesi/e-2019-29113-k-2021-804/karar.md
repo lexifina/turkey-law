@@ -1,0 +1,10 @@
+19. Ceza Dairesi 2019/29113 E. , 2021/804 K.
+
+"İçtihat Metni"
+
+Karşılıksız çek keşide etmek suçundan sanık ...'nın, 5941 sayılı Çek Kanunu'nun 5/1, 5237 sayılı Türk Ceza Kanunu'nun 52/2. maddeleri gereğince 15.000,00 Türk lirası adlî para cezası ile cezalandırılmasına dair ... 5. İcra Ceza Mahkemesinin 13/09/2018 tarihli ve 2017/54 esas, 2018/325 sayılı kararı aleyhine, Adalet Bakanlığı'nın 18.04.2019 gün ve 2019-2499 sayılı kanun yararına bozma istemini içeren yazısı ekindeki dava dosyası, Yargıtay Cumhuriyet Başsavcılığının 03.05.2019 gün ve KYB. 2019/43947 sayılı ihbarnamesi ile dairemize gönderilmekle okundu.
+Anılan ihbarnamede;
+Dosya kapsamına göre, sanık hakkında 15.000,00 Türk lirası bedelli çekle ilgili olarak muhatap bankanın çek için hâmile kanunen ödemekle yükümlü olduğu 1.290,00 Türk lirasının indirilmesi sonucu bulunan 13.710,00 Türk lirası adlî para cezasına hükmedilmesi gerektiği gözetilmeden yazılı şekilde fazla ceza tayininde isabet görülmediği gerekçesiyle 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla,
+Gereği görüşülüp düşünüldü:
+Sanık hakkında kurulan mahkumiyet hükmünün gerekçesinde, hükmedilecek adli para cezasının çekin karşılıksız kalan miktarından az olmayacağının belirtilmesi, suça konu çekin arka yüzünde karşılıksız kalan miktarın 13.710 TL olarak açıkça yazılı olması ve buna rağmen mahkemece sanığa verilen 6.000 TL adli para cezasının bu gerekçeyle 15.000 TL 'ye çıkartılmasında hukuka uygunluk olmadığı anlaşılmakla,
+Yargıtay Cumhuriyet Başsavcılığı'nın kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, ... 5. İcra Ceza Mahkemesinin 13/09/2018 tarihli ve 2017/54 esas, 2018/325 sayılı kararının CMK'nun 309/4-d maddesi uyarınca kanun yararına BOZULMASINA, bozma nedenine göre; gerekçeli kararın HÜKÜM kısmının 4- numaralı bendinde yer alan "...15.000 TL..." ibaresinin hükümden ÇIKARTILARAK yerine; "...13.710 TL..." yazılmak suretiyle DÜZELTİLMESİNE, hükmün geri kalan kısımlarının aynen korunmasına ve bu şekilde infazına, 01.02.2021 tarihinde oy birliğiyle karar verildi.
