@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2019/2240 E. , 2021/860 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabulü ile 4.414,34 TL maddi ve 5.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan Ankara 11. Ağır Ceza Mahkemesinin 2015/10 Esas – 2015/90 Karar sayılı ceza dosyası kapsamında, davacının uyuşturucu veya uyarıcı madde imal ve ticareti suçundan 20.10.2014 – 12.03.2015 tarihleri arasında 4 ay 23 gün tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 02.07.2015 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Davacının 5.600 TL maddi, 8.000 TL manevi tazminatın ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 4.414,34 TL maddi, 5.000 TL manevi tazminatın davalıdan alınarak davacıya ödenmesine hükmedilmesinde bir isabetsizlik görülmemiş olup,
+Nesnel bir ölçüt olmamakla birlikte, davacı lehine hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar dikkate alınıp, hak ve nesafet ilkelerine uygun, makul bir miktar olarak tayin ve tespiti gerekirken, belirlenen ölçütlere uymayacak miktarda eksik manevi tazminata hükmolunması, temyiz edenin sıfatına göre bozma nedeni yapılmamış, gerekçeli karar başlığında, dava türü olarak, "Koruma tedbirleri nedeniyle tazminat'' yerine, ''Yakalama veya Tutuklama Sonrası KYO veya Beraat Kararı Verilmesi Halinde Tazminat'' ibaresine yer verilmesi, mahallinde düzeltilmesi mümkün yazım yanlışlığı olarak kabul edilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin, usul ve yasaya aykırı karar verildiğine, davanın reddi gerektiğine, hükmedilen tazminat
+miktarının fazla olduğuna, reddedilen miktar üzerinden karşı vekalet ücreti verilmesi gerektiğine ilişkin tüm temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 01.02.2021 tarihinde oybirliğiyle karar verildi.
