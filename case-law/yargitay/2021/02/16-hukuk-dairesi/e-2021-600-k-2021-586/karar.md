@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2021/600 E. , 2021/586 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Uyuşmazlık, taraflar arasındaki 01.07.2008 tarihli ... Evleri Sitesi Yönetim Hizmeti Sözleşmesinin feshi nedeniyle ödenmeyen fatura bedeli, gecikme zammı ve cezai şart alacağının tahsili istemine ilişkin olup, mahkemece, davanın Kat Mülkiyeti Kanunu hükümlerine göre çözüme kavuşturulması gerektiği gerekçesiyle görevsizlik kararı verilmiş olup, temyiz inceleme görevi Yargıtay Birinci Başkanlık Kurulu'nun Hukuk Daireleri arasındaki iş bölümüne ilişkin 23.1.2020 tarih 1 sayılı kararı ile 07.07.2020 tarih ve 173 sayılı Kararı'nın B/d bendi uyarınca Yargıtay 5. Hukuk Dairesine ait ait bulunmasına karşın daha önce Yargıtay (3.) Hukuk Dairesi Başkanlığının görevsizlik kararı ile dosya Dairemize gönderilmiş olmakla, görevli Dairenin belirlenmesi bakımından dosyanın, 6723 sayılı Kanunla değişik 2797 sayılı Yargıtay Kanunu'nun 60/2 maddesi uyarınca Hukuk İş Bölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 01.02.2021 gününde oybirliğiyle karar verildi.
