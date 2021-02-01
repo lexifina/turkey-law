@@ -1,0 +1,25 @@
+16. Ceza Dairesi 2019/4367 E. , 2021/364 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Ordu 2. Ağır Ceza Mahkemesinin 07.08.2018 tarih ve 2017/10 – 2018/271sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : Tüm sanıklar yönünden TCK'nın 314/2, 3713 sayılı Kanunun 3, 5/1, TCK’nın 62, 53/1, 58/9, 63 maddeleri
+uyarınca verilen mahkûmiyet hükümlerine yönelik istinaf başvurularının esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Sanık ... hakkında kurulan mahkûmiyet hükümlerine yönelik yapılan temyiz incelemesinde;
+
+Sanık müdafiinin 21.01.2019 tarihinde kendisine usulüne uygun olarak tebliğ edilen Bölge Adliye Mahkemesinin kararına ilişkin 06.02.2019 tarihinde temyiz yasa yoluna müracaat ettiği anlaşılmakla, sanık müdafiinin 5271 sayılı CMK'nın 291. maddesinde öngörülen yasal süreden sonra yaptığı temyiz isteminin 5271 sayılı CMK’nın 298/1. maddesi uyarınca REDDİNE,
+2-Sanıklar ..., ..., ..., ... ve ... hakkında kurulan mahkûmiyet hükümlerine yönelik yapılan temyiz incelemesinde;
+Sanık ... yönünden dosyadaki diğer delillerin atılı suçun sübutu için yeterli olduğu anlaşılmakla, ByLock tespit ve değerlendirme tutanağı beklenilmeden karar verilmesi sonuca etkili bulunmamış, sanık ...’nin dosya kapsamına yansıyan örgütsel faaliyetleri ve konumu nazara alındığında; temel cezanın belirlenmesinde alt sınırdan makul bir oranda uzaklaşılarak ceza tayin edilmesi gerekirken yazılı şekilde eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanıklar müdafilerinin temyiz dilekçelerinde ileri sürdükleri nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükümlerin ONANMASINA,
+3-Sanık ... hakkında kurulan mahkumiyet hükmüne yönelik yapılan temyiz incelemesinde;
+Suç işlemek amacıyla örgüt kurma, yönetme, örgüte üye olma, üye olmamakla birlikte örgüt adına suç işleme veya örgüte bilerek isteyerek yardım etme suçlarında etkin pişmanlık, şahsi cezasızlık veya cezadan indirim yapılması gereken hâl olarak kabul edilmiştir.
+Amaç suçun işlenişine iştirak etmeksizin, hakkında bir soruşturma başlamadan önce örgütten gönüllü olarak ayrıldığını ilgili makamlara bildirmesi halinde (TCK'nın 221/2 m.), hakkında soruşturma başladıktan sonra gönüllü olarak teslim olup örgütün yapısı ve faaliyetleri çerçevesinde işlenen suçlarla ilgili bilgi vermesi halinde (TCK'nın 221/4 m. ilk cümlesi), verilen bilgilerin samimi ve örgütlü suçlarla mücadelede yararlı olması durumunda yakalandıktan sonra pişmanlık duyarak örgütün dağılmasını veya mensuplarının önemli ölçüde yakalanmasını sağlamaya elverişli bilgi vermesi halinde (TCK'nın 221/3 m.) sanık hakkında şahsi cezasızlık nedeni uygulanacaktır.
+Amaç suça elverişli vahim nitelikte sayılan eylemler gerçekleştirilmeden yakalanmış olup örgüt kuran, yöneten, örgüte üye olan, üye olmamakla birlikte örgüt adına suç işleyen veya örgüte bilerek isteyerek yardım edenlerin örgütün yapısı ve faaliyetleri hakkında bilgi vermesi halinde cezasından indirim yapılacaktır (TCK'nın 221/4. fıkra 2. cümlesi).
+Bu kapsamda olay irdelendiğinde;
+16.12.2016 tarihinde Ordu Cumhuriyet Başsavcılığı’nda alınan ifadesinde, örgütsel faaliyetler ve örgüt üyeleri hakkında bilgiler veren ve bu bilgilerin Ordu Emniyet Müdürlüğü personelleri tarafından tanzim edilen 02.04.2018 tarihli tutanakla da örgütteki konumu ve faaliyetleri ile uyumlu olduğu ve soruşturmalar bakımından fayda sağladığı belirtilen sanık hakkında; etkin pişmanlığın gerçekleştiği aşama ve verilen bilgilerin niteliği de dikkate alınarak TCK 221/4-2 maddesi kapsamında cezasından indirim yapılması gerektiği gözetilmeden takdirde hataya düşülerek yazılı şekilde karar verilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Ordu 2. Ağır Ceza Mahkemesine, kararın bir örneğinin Samsun Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01.02.2021 tarihinde oybirliğiyle karar verildi.
