@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2020/11466 E. , 2021/405 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkında Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti tarafından verilen 13.09.2018 tarih- 2018/60282 sayılı karara karşı, davalı vekili tarafından yapılan itiraz üzerine, Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından verilen 02.12.2018 tarih- 2018/İHK-10583 sayılı itirazın kabulüyle yeniden hüküm tesisine ve davanın reddine dair kararın, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davaya konu kaza tarihinde trafik sigortası bulunmayan aracın yaptığı tek taraflı kaza sonucunda, araçta yolcu olarak bulunan davacının yaralandığını, 02.08.2017 tarihli raporla maluliyetinin % 5,2 olarak saptandığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 500,00 TL geçici ve 39.500,00 TL sürekli işgücü kaybı tazminatının faiziyle birlikte davalıdan tahsilini talep etmiştir.
+Davalı vekili, alacağın zamanaşımına uğradığını, müterafik kusur ve hatır indirimi yapılması gerektiğini de belirterek davanın reddini savunmuştur.
+Sigorta Hakem Heyeti tarafından, iddia, savunma, toplanan deliller ve benimsenen bilirkişi raporuna göre; davanın kısmen kabulü ile 22.754,00 TL. sürekli işgücü kaybı ve 3.513,00 TL. geçici işgöremezlik tazminatı olmak üzere toplam 26.267,00 TL'nin 26.12.2017 tarihinden işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmiş; bu karara, davalı vekili İtiraz Hakem Heyeti nezdinde itiraz etmiştir. Sigorta İtiraz Hakem Heyeti tarafından; davalı vekilinin itirazının kabulü ile UHH kararının kaldırılmasına
+ve ceza zamanaşımı süresinden de sonra açılan davadaki alacağın zamanaşımına uğramış olması nedeniyle, davanın reddine karar verilmiş; karar, davacı vekili tarafından temyiz edilmiştir.
+5684 sayılı Sigortacılık Kanunu'nun uyuşmazlık tarihinde yürürlükte bulunan 6456 sayılı Kanun'la değiştirilen 30. maddesinin 12. fıkrasında; 5.000,00 TL'nin altındaki uyuşmazlıklar hakkında verilen hakem kararlarının kesin olduğu; 5.000,00 TL ve daha üzerindeki uyuşmazlıklar hakkında verilen hakem kararlarına karşı kararın Komisyonca ilgiliye bildiriminden itibaren on gün içinde bir defaya mahsus olmak üzere Komisyon nezdinde itiraz edilebileceği; 40.000,00 TL'nin üzerindeki uyuşmazlıklar hakkında itiraz üzerine verilen kararlar için temyize gidilebileceği belirtilmiştir.
+Davacı lehine hesap edilip, Uyuşmazlık Hakem Heyeti tarafından hüküm altına alınan 26.267,00 TL'lik tazminata davacı tarafça itiraz edilmediği de dikkate alındığında, İtiraz Hakem Heyeti'nin davanın reddi kararı anılan yasanın yürürlüğünden sonra verildiğinden, miktar itibariyle davacı yönünden kesin niteliktedir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay'ca da temyiz isteminin reddine karar verilebileceğinden, davacı vekilinin temyiz dilekçesinin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına ilişkin temyiz dilekçesinin REDDİNE, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 01/02/2021 gününde oybirliğiyle karar verildi.
