@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2020/5379 E. , 2021/1289 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kamu malına zarar verme
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında iddianamede uygulanması talep edilmeyen 5237 sayılı TCK’nın 58. maddesinin uygulanması için ayrıca 5271 sayılı CMK’nın 226. maddesi uyarınca ek savunma hakkı verilmemiş ise de, adli sicil kaydının duruşmada okunması, sanığın da adli sicil kaydını kabul etmesi ve içeriğine yönelik herhangi bir itirazda bulunmadığının anlaşılması karşısında; tekerrür hükümlerinin uygulanmasını gerektiren sabıkalılık halini önceden bildiği anlaşılan ve bu konuda kendisine yeterince savunma imkanı tanınan sanığa CMK'nın 226. maddesi uyarınca ayrıca ek savunma verilmesine gerek olmadığı kabul edilerek yapılan incelemede;
+Sanığın tekerrüre esas alınan, adli sicil kaydındaki ilama konu TCK'nın 106/1-1. maddesine uyan suçun, hükümden sonra yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaştırma kapsamına alındığının anlaşılması karşısında, anılan hükme ilişkin, uyarlama yargılaması yapılıp yapılmadığı araştırılarak sonucuna göre tekerrür hükümlerinin uygulanıp uygulanmayacağının yeniden değerlendirilmesi zorunluluğu ve sonucuna göre, 5237 sayılı TCK'nın 58. maddesi uyarınca tekerrür hükümleri uygulanıp uygulanmayacağı hususunun infaz aşamasında gözetilmesi mümkün görülmüştür.
+6352 sayılı Yasanın 100. maddesi ile CMK'nın 324. maddesinin dördüncü fıkrasına eklenen cümle gereğince, sanığa yüklenen 20,00 TL yargılama giderinin 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutardan az olması nedeniyle Devlet Hazinesi üzerinde bırakılması gerektiği hususu infaz aşamasında re'sen dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanığın temyiz itirazları yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve yasaya uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 01/02/2021 tarihinde oybirliği ile karar verildi.
