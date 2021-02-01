@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2019/2247 E. , 2021/855 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Dava Tarihi : 18/04/2016
+Hüküm : Davacının tazminat talebinin kısmen kabulü ile 4.678,41 TL maddi ve 5.250 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan Tokat Ağır Ceza Mahkemesinin 2015/233 Esas – 2016/25 Karar sayılı ceza dosyası kapsamında, davacının nitelikli kasten öldürme suçundan 16.06.2015 – 05.11.2015 tarihleri arasında 4 ay 20 gün tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 18.03.2016 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu,
+Davacının 50.000 TL maddi, 50.000 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 4.678,41 TL maddi, 5.250 TL manevi tazminatın tutuklama tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedildiği anlaşılmakla;
+Geliri ve tutuklu kaldığı döneme ilişkin kazanç kaybı miktarı konusunda itibar edilebilecek herhangi bir belge ibraz edemeyen davacının tutuklu kaldığı döneme ilişkin olarak Çalışma ve Sosyal Güvenlik Bakanlığınca belirlenen net asgari ücret miktarları üzerinden hesaplanan miktarın maddi tazminat olarak ödenmesine karar verildiği anlaşıldığından tebliğnamedeki bozma isteyen (1) numaralı görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin, davanın reddi gerektiğine, hükmedilen tazminat miktarının fazla olduğuna ilişkin tüm, davacı vekilinin, usul ve yasaya aykırı karar verildiğine ilişkin sair temyiz itirazlarının reddine, ancak;
+Nesnel bir ölçüt olmamakla birlikte, davacı lehine hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar faizi ile birlikte elde edeceği parasal değer dikkate alınıp, hak ve nesafet ilkelerine uygun, makul bir miktar olarak tayin ve tespiti gerekirken, belirlenen ölçütlere uymayacak miktarda eksik manevi tazminata hükmolunması,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 01.02.2021 tarihinde oybirliğiyle karar verildi.
