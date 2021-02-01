@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2019/2250 E. , 2021/878 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabulü ile 5.331,392 TL maddi ve 7.500 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında, dava türü olarak, "Koruma tedbirleri nedeniyle tazminat'' yerine, ''Yakalama veya Tutuklama Sonrası KYO veya Beraat Kararı Verilmesi Halinde Tazminat'' ibaresine yer verilmesi ve “18.02.2016” olan dava tarihinin “02.02.2016” olarak gösterilmesi mahallinde düzeltilmesi mümkün yazım yanlışlığı olarak kabul edilmiştir.
+Tazminat talebinin dayanağı olan Antalya 3. Ağır Ceza Mahkemesinin 2014/87 Esas – 2015/327 Karar sayılı ceza dosyası kapsamında, davacının suç işlemek amacıyla örgüt kurma ve dolandırıcılık suçlarından 19.06.2012 – 21.01.2013 tarihleri arasında 7 ay 2 gün gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 16.01.2016 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Davacının 10.000 TL maddi, 70.000 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 5.331,392 TL maddi, 7.500 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedilmesinde bir isabetsizlik görülmediğinden tebliğnamedeki bozma isteyen görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin, kararın usul ve yasaya aykırı olduğuna, davanın reddi gerektiğine, hükmedilen tazminat miktarının fazla olduğuna, davacı vekilinin hükmedilen tazminat miktarının eksik olduğuna ilişkin tüm temyiz itirazlarının reddiyle hükmün, isteme aykırı olarak ONANMASINA, 01.02.2021 tarihinde oybirliğiyle karar verildi.
