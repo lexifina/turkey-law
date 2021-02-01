@@ -1,0 +1,20 @@
+16. Ceza Dairesi 2019/7526 E. , 2021/562 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Giresun 2. Ağır Ceza Mahkemesinin 25.10.2017 tarih ve 2017/203 - 2017/49 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : Giresun 2. Ağır Ceza Mahkemesinin 25.10.2017 tarihli ve 2017/203 Esas, 2017/49 Karar sayılı hükmünün kaldırılarak TCK'nın 314/2, 221/4-2, 62/1, 53, 63 ile 3713 sayılı Kanunun 5. maddesi uyarınca mahkumiyete dair karar
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Suç işlemek amacıyla örgüt kurma, yönetme, örgüte üye olma, üye olmamakla birlikte örgüt adına suç işleme veya örgüte bilerek isteyerek yardım etme suçlarında etkin pişmanlık şahsi cezasızlık veya cezadan indirim yapılması gereken haller olarak kabul edilmiştir.
+Amaç suçun işlenişine iştirak etmeksizin, hakkında bir soruşturma başlamadan önce örgütten gönüllü olarak ayrıldığını ilgili makamlara bildirmesi halinde (221/2 m.), hakkında soruşturma başladıktan sonra, gönüllü olarak teslim olup, örgütün yapısı ve faaliyetleri çerçevesinde işlenen suçlarla ilgili bilgi vermesi (221/4 m. ilk cümle), verilen bilgilerin samimi ve örgütlü suçlarla mücadelede yararlı olması
+halinde, sanık yakalandıktan sonra pişmanlık duyarak örgütün dağılmasını veya mensuplarının önemli ölçüde yakalanmasını sağlamaya elverişli bilgi vermesi halinde (221/3 m.), sanık hakkında şahsi cezasızlık nedeni uygulanacaktır.
+Amaç suça elverişli vahim nitelikte sayılan eylemler gerçekleştirilmeden yakalanan, örgüt kuran, yöneten, örgüte üye olan, üye olmamakla birlikte örgüt adına suç işleyen veya örgüte bilerek isteyerek yardım edenlerin örgütün yapısı ve faaliyetleri hakkında bilgi vermesi halinde cezadan indirim yapılacaktır.
+Bu kapsamda soruşturma aşamasında temas kurduğu bir kısım örgüt üyelerine ilişkin bilgi veren ve örgütle irtibatına ilişkin pişmanlık gösteren ancak; İkizce ilçesinin ilçe abisi olduğuna ilişkin tanık beyanları olan, ilçede örgüt sohbetlerini düzenleyen, zaman gazetesini dağıtan, öğrencilik döneminde ışık evlerinde kalan sanığın örgütün faaliyetleri ile ilgili faydalı olabilecek bilgileri paylaşmadığı, ilçe abisi konumunda olan kişinin bulunduğu konum itibariyle örgütün üyeleri ve faaliyetleriyle ilgili, üst düzey yöneticilerle ilgili daha fazla bilgileri vermesi gerektiği göz önünde bulundurulduğunda; sanık hakkında etkin pişmanlık hükümlerinin uygulanması ile verdiği bilgiler ve etkin pişmanlıkta bulunulan aşama dikkate alınarak TCK'nın 314/2 ve 3713 sayılı Kanunun 5. maddeleri uyarınca verilen cezada üçte birden dörtte üçe kadar indirim öngören TCK'nın 221/4-2. cümle maddesi gereğince daha makul oranda indirim yapılması gerekirken dosya kapsamı ile uyuşmayan, hukuki ve yeterli olmayan gerekçe ile yazılı şekilde hüküm kurulması suretiyle eksik ceza tayinine hükmedilmesi,
+Kabule göre;
+1-Sanık hakkında belirlenen temel cezanın, suçun niteliği gereği artırılırken artırım oranı doğru yapıldığı halde uygulama maddesinin 3713 sayılı Kanunun 5/1 maddesi yerine 3713 sayılı Kanunun 5. maddesi olarak gösterilmesi suretiyle CMK'nın 232/6. maddesine muhalefet edilmesi,
+2- Örgüt mensubu olduğuna karar verilen sanık hakkında 5237 sayılı TCK'nın 58. maddesinin 9. fıkrası uyarınca tekerrür hükümlerinin uygulanacağının gözetilmemesi,
+Kanuna aykırı olup, Bölge Adliye Mahkemesi Cumhuriyet savcısının, sanık ve müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın gereği için Samsun Bölge Adliye Mahkemesi 2. Ceza Dairesine, bilgi için Giresun 2. Ağır Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 01.02.2021 tarihinde oybirliğiyle karar verildi.
