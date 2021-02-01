@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2019/3701 E. , 2021/954 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+İlk Derece
+Mahkemesi : ... 1. Asliye Hukuk (İş) Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kısmen kabulüne dair verilen karara karşı davacı Kurum ve davalılardan ...Göynük Turizm Yatırım İşletmecilik A.Ş. vekilleri tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 10. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 10. Hukuk Dairesince verilen kararın, davacı Kurum ve davalılardan ...Göynük Turizm Yatırım İşletmecilik A.Ş. vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, sair temyiz itirazlarının reddi gerekir.
+2-Davanın yasal dayanağını oluşturan 506 sayılı Yasanın 26. maddesindeki halefiyet ilkesi uyarınca, Kurumun rücu alacağının; hak sahiplerinin tazmin sorumlularından isteyebileceği maddi zarar (Tavan) miktarı ile sınırlı iken, Anayasa Mahkemesi’nin, 21.03.2007 gün ve 26649 sayılı Resmi Gazetede yayınlanan 23.11.2006 gün ve E:2003/10, K:2006/106 sayılı kararı ile 26. maddedeki “…sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarla sınırlı olmak üzere…” bölümünün Anayasaya aykırılık nedeniyle iptali sonrasında, Kurumun rücu hakkının, yasadan doğan kendine özgü ve sigortalı ya da hak sahiplerinin hakkından bağımsız basit rücu hakkına dönüştüğü, böylece davacı Kurumun talep edebileceği miktarın hak sahibine bağlanan gelirin başlangıcında bağlanan ilk değer olduğu gerekçe kılınmasına rağmen, davalı .... Şti. yönünden mahkemece gerekçeli kararda artışlı değer esas alınarak Kurum zararının belirlenmesi isabetsiz ise de, peşin değerli gelirden talep ve kabul edilen miktarın, sigortalıya bağlanan 67.913,42 TL ilk peşin değerli gelirin, davalıların kusuruna (toplam %100) isabet eden aynı miktarı aşmamış bulunması nedeniyle, belirtilen yanlışlık sonuca etkili değildir.
+3-Mahkeme tarafından ıslah edilen miktar karşılığı 66.936,30 TL gelirin hüküm altına alınması gerekirken maddi hata ile 69.936,30 TL nin hüküm altına alınması hatalı olup bozma nedenidir.
+Ne var ki bu konuların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün 1.fıkrasındaki (A) bendindeki “69.936,30 TL” ibaresinin silinerek yerine “66.936,30 TL” ibaresinin yazılmasına, hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, temyiz harcının istek halinde davalılardan ...Göynük Turizm Yatırım İşletmecilik A.Ş.'ye iadesine, 01/02/2021 gününde oybirliği ile karar verildi.
