@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2020/5806 E. , 2021/810 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Mahkemece bozma ilamına uyularak inceleme ve işlem yapılarak karar verilmiş; hüküm, davacı idare vekilince temyiz edilmiştir.
+Davacı vekilinin sair temyiz itirazları bozma ile kesinleşen yönlere ilişkin olduğundan yerinde değildir. Şöyle ki;
+Anayasa Mahkemesinin 27/11/2020 gün 31317 sayılı Resmi Gazete'de yayımlanan 16/07/2020 tarih 2018/104 Esas,- 2020/39 Karar sayılı kararı ile 7139 sayılı Kanunla Değişik Kamulaştırma Kanunun 10/8. Fıkrasının dördüncü cümlesi; “idarenin kıymet takdir komisyonunca tespit edilen bedelden az olması durumunda hâkim tarafından tespit edilen bedel, fazla olması durumunda idarenin kıymet takdir komisyonunca tespit ettiği bedel, peşin ve nakit olarak hak sahibi adına, kalanı ise bedele ilişkin kararın kesinleşmesine kadar üçer aylık vadeli hesapta nemalandırılmak ve kesinleşen karara göre hak sahibine verilmek üzere” bölümü ile yedinci cümlesinde yer alan “idarenin kıymet takdir komisyonunca tespit ettiği bedelden fazla olması halinde fâzla olan tutarın bloke edildiğine” ibaresinin Anayasa’ya aykırı olduğu ve iptal edildiği gibi 8.010,26-TL nin Mahkemece tapudaki takyidat nedeniyle bankada bloke edilen bedel olduğu nazara alınarak/kamulaştırma bedeline dava tarihinden 4 ay sonrasından başlayarak Dairemiz karar tarihine kadar yasal faiz işletilmesi ve derhal ödenmesi gerektiğinden,
+Gerekçeli kararın hüküm fıkrasının;
+a) 6. bendinde yazılı (kararın kesinleşme tarihine kadar 3'er aylık vadelerle nemalandırılarak karar kesinleştiğinde) ibaresinin çıkarılması, yerine (bankada birikmiş nemalarıyla birlikte derhal davalıya ödenmesine) ibaresinin yazılmasına,
+b)Gerekçeli kararın hüküm fıkrasının 3. bendinde yazılı (287.670,26) rakamının çıkarılmasına, yerine (279.660,00) rakamının yazılmasına, bendin sonuna (8.010.26-TL'ye 13.09.2015 tarihinden Dairemiz karar tarihine kadar faiz işletilmesine) ibaresinin eklenmesine,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 02/02/2021 gününde oybirliğiyle karar verildi.
