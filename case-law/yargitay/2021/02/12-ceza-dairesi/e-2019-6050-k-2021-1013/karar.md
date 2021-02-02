@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2019/6050 E. , 2021/1013 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç :Taksirle öldürme
+Hüküm :TCK'nın 85/2, 22/3, 62/1, 53/6, 63. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık müdafinin duruşmalı inceleme isteminin, hükmedilen cezanın on yıl hapis cezasından aşağı olması nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 318. maddesi gereğince reddine karar verilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafinin eksik incelemeye, kusur durumuna ilişkin temyiz itirazlarının reddine, ancak;
+Dosya içeriğine göre; olay günü saat 00.30 sıralarında sanığın sevk ve idaresindeki otomobil ile meskun mahal içi, iki yönlü, virajlı aydınlatmanın mevcut olduğu yolda seyir halindeyken, şerit ihlali yaparak karşı yönde seyretmekte olan katılan ...'nin sevk ve idaresindeki araca çarpması şeklinde meydana gelen ve Adli Tıp Kurumu 5. Adli Tıp İhtisas Kurulunun 27.07.2015 tarihli yazısında; sanıktan alınmış olan kan numunesinin CEDIA ve LC/MS/MS ile yapılan analizi sonucunda MDMA ve MDA saptandığına göre; numunelerin alınmasından önceki bir zaman dilimi içinde şahsın 5237 sayılı TCK'nın 188. maddesi kapsamındaki uyuşturucu ve uyarıcı maddelerden olan MDMA ve MDA'yı kullanmış olduğu, şahsın kaza anında emniyetli bir şekilde araç sevk ve idare edemeyeceği oy birliği ile mütalaa olduğu '' anlaşılmakla, sanığın tam kusurlu olarak bilinçli taksirle bir kişinin ölümü ile dört kişinin nitelikli şekilde yaralanmalarında sebebiyet verdiği olayda,
+Sanık hakkında tayin edilen temel cezanın bilinçli taksirle artırılması sırasında, bilinçli taksir oluşturan ihlalin yalnızca uyuşturucu maddesinin etkisi ile araç kullanmasından ibaret bulunduğu gözetilmeksizin, TCK'nın 22/3. maddesi uyarınca temel cezanın 1/3 oranı yerine, 1/2 oranında artırılmak suretiyle sanık hakkında fazla ceza tayini,
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 02/02/2021 tarihinde oy birliğiyle karar verildi.
