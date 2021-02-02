@@ -1,0 +1,6 @@
+(Kapatılan)17. Hukuk Dairesi 2019/4528 E. , 2021/516 K.
+
+"İçtihat Metni"
+Asıl ve birleşen davada davacı... İsviçre Emeklilik ve Hayat A.Ş ile asıl ve birleşen davada davalılar ..., Fiba Sigorta A.Ş. (Sompo Japan Sigorta A.Ş.), ..., ..., Liberty Sigorta A.Ş, dahili davalı ... Başkanlığı arasındaki dava hakkında İstanbul Anadolu 21.Asliye Hukuk Mahkemesinden verilen 17.12.2015 gün ve 2008/415-2015/472 sayılı hükmün Dairenin 25.03.2019 gün ve 2016/6113-2019/3444 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davacı vekili ile dahili davalı ... Başkanlığı vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nın geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK.nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 520,95'er TL para cezalarının davacıdan ve dahili davalı ... Başkanlığından ayrı ayrı alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 31,10 TL kalan red harcının karar düzeltme isteyen davacıdan alınmasına, 492 Sayılı Harçlar Yasasının 13/J maddesi uyarınca dahili davalı ... Başkanlığından harç alınmamasına 02/02/2021 tarihinde oybirliğiyle karar verildi.
