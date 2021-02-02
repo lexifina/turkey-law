@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2020/5458 E. , 2021/939 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma, sahte fatura düzenleme
+HÜKÜM : Mahkumiyet
+
+I. Sanık hakkında 2008 takvim yılında sahte fatura kullanma suçundan verilen hükme yönelik incelemede:
+Sahte fatura kullanma suçunda suç tarihi, sahte faturalar hangi vergi türünde kullanılmışsa bu vergiye göre sunulması gereken son beyanname tarihi olacağından; suç konusu son fatura 08.10.2008 tarihli olup kurumlar vergisinde kullanıldığından, gerekçeli karar başlığında 2008 yılı olarak eksik gösterilen suç tarihinin 26.04.2009 olarak mahallinde düzeltilmesi; 5237 sayılı TCK'nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesi’nin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte infaz aşamasında yeniden değerlendirilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafinin yerinde görülmeyen diğer temyiz nedenlerinin reddine, ancak;
+Aynı beyanname döneminde birden fazla sahte fatura kullanma eyleminin zincirleme suç oluşturmadığı gözetilmeden sanık hakkında TCK’nin 43/1. maddesinin uygulanması suretiyle fazla ceza tayini,
+Yasaya aykırı, sanık müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, hüküm fıkrasından 5237 sayılı Yasanın 43. maddesinin uygulanmasına ilişkin bölüm çıkartılarak, TCK'nin 62. maddesi uygulanmak suretiyle bulunan sonuç cezanın "2 yıl 6 ay" hapis cezasına indirilmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+II. Sanık hakkında 2008 takvim yılında sahte fatura düzenleme suçundan verilen hükme yönelik incelemede:
+Sanığa yüklenen 2008 takvim yılında sahte fatura düzenleme suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibarıyla 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün, 5320 Sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8. maddesi uyarınca DÜŞMESİNE,
+02.02.2021 tarihinde oy birliğiyle karar verildi.
