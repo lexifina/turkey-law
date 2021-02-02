@@ -1,0 +1,8 @@
+(Kapatılan)17. Hukuk Dairesi 2019/5690 E. , 2021/486 K.
+
+"İçtihat Metni"
+Davacı ... ile davalılar Allianz (Yapı Kredi) Sigorta A.Ş., Yapı Kredi Finansal Kiralama A.O, ... ve Çinigaz Doğalgaz Dağıtım San. Tic. A.Ş. arasındaki dava hakkında Kütahya 1. Asliye Hukuk Mahkemesinden verilen 18/03/2016 gün ve 2016/606-2016/209 sayılı hükmün Dairenin 27/05/2019 gün ve 2016/14262-2019/6782 sayılı kararı ile bozulmasına karar verilmiş olup, davalı Çinigaz Doğalgaz Dağıtım San. Tic. A.Ş. vekili tarafından süresi içinde kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+1-6100 sayılı HMK'nın geçici 3/2. maddesi delaletiyle 1086 sayılı HUMK'nun 440/III-1 maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2019 tarihinden itibaren 19.680,00 TL olarak belirlenmiştir.
+Davacı lehine 13.000,00 TL manevi tazminata hükmedilmiştir. Dairemizin bozma ilam tarihi ve davalı aleyhine hükmedilen manevi tazminat miktarı dikkate alındığında, davalı Çinigaz Doğalgaz Dağıtım San. Tic. A.Ş. vekilinin manevi tazminata yönelik karar düzeltme dilekçesinin miktar itibariyle REDDİNE,
+2-Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK'nın geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK'un 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 520,95 TL para cezasının davalı Çinigaz Doğalgaz Dağıtım San. Tic. A.Ş.'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 31,10 TL kalan red harcının karar düzeltme isteyen davalı Çinigaz Doğalgaz Dağıtım San. Tic. A.Ş.'den alınmasına 02/02/2021 tarihinde oybirliğiyle karar verildi.
