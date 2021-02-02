@@ -1,0 +1,15 @@
+14. Hukuk Dairesi 2020/4394 E. , 2021/504 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı tarafından, davalılar aleyhine 30.07.2013 gününde verilen dilekçe ile geçit hakkı kurulması talebi üzerine yapılan duruşma sonunda; davanın açılmamış sayılmasına dair verilen 15.08.2014 günlü hükmün Yargıtayca incelenmesi davalı Hazine vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, geçit hakkı kurulması isteğine ilişkindir.
+Davacı, maliki olduğu 1040 parsel sayılı taşınmaz lehine geçit hakkı kurulmasını talep etmiştir.
+Bir kısım davalı, davanın reddini savunmuştur.
+Mahkemece, 6100 sayılı Hukuk Muhakemeleri Kanununun 150. maddesi uyarınca davanın açılmamış sayılmasına karar verilmiştir.
+Hükmü, davalı vekili vekalet ücreti yönünden temyiz etmiştir.
+Hukuk Muhakemeleri Kanununun 323. maddesinin (ğ) bendindeki düzenlemeye göre, vekille takip edilen davalarda kanun gereğince takdir olunacak vekalet ücreti yargılama giderlerindendir; yine aynı Kanunun 331/3. maddesine göre ise davanın açılmamış sayılmasına karar verilen hallerde yargılama giderleri davacıya yükletilir.
+Hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin "Davanın açılmamış sayılması başlıklı" 7/1. maddesine göre; “Görevsizlik veya yetkisizlik nedeniyle dava dilekçesinin reddine, davanın nakline veya davanın açılmamış sayılmasına ön inceleme tutanağı imzalanıncaya kadar karar verilmesi durumunda tarifede yazılı ücretin yarısına, ön inceleme tutanağı imzalandıktan sonra karar verilmesi durumunda tamamına hükmolunur. Şu kadar ki, davanın görüldüğü mahkemeye göre hükmolunacak avukatlık ücreti, tarifenin ikinci kısmının ikinci bölümünde yazılı miktarları geçemez. Davanın dinlenebilmesi için kanunlarda öngörülen ön şartın yerine getirilmemiş olması ve husumet nedeniyle davanın reddine karar verilmesinde, davanın görüldüğü mahkemeye göre tarifenin ikinci kısmının ikinci bölümünde yazılı miktarları geçmemek üzere üçüncü kısımda yazılı avukatlık ücretine hükmolunur.”
+Somut olayda; mahkemece, öninceleme tutanağı imzalandıktan sonra davanın açılmamış sayılmasına karar verildiğine göre kendisini vekil ile temsil ettiren davalı ... yararına vekalet ücreti takdiri gerekirken bu hususta karar verilmemesi doğru görülmemiş ise de bu husus kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438/7. maddesi gereğince hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davalı Hazine vekilinin temyiz itirazlarının kabulü ile; hüküm fıkrasına 4. bent olarak, "4-Davalı ... kendisini vekil ile temsil ettirdiğinden, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre 1.500,00 TL nispi vekalet ücretinin davacıdan alınarak davalı ... Hazinesine verilmesine'' ibaresinin eklenmesine, hükmün DEĞİŞTİRİLMİŞ ve DÜZELTİLMİŞ bu şekliyle ONANMASINA, 02.02.2021 tarihinde oy birliği ile karar verildi.
