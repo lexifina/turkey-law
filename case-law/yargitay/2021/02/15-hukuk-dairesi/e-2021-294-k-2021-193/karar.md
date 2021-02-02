@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2021/294 E. , 2021/193 K.
+
+"İçtihat Metni"Davacılar ... Elektrik Taah. ve Tic. Ltd. Şti. vs. ile davalılar ... Dağıtım A.Ş. vs. arasındaki davadan dolayı ... 4. Asliye Ticaret Mahkemesince verilen 24.01.2020 gün ve 2018/773 E. sayılı hükmün Yargıtayca incelenmesi davalı ...Ş. vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Daha önce davanın esası hakkında verilen karar Yargıtay’ca bozulmuş olsa dahi, bozmadan sonra yapılan yargılama sırasında ilk derece mahkemesince verilen ihtiyati tedbir, ihtiyati haciz kararlarının kabulü veya reddi halinde istinaf yoluna başvurulabileceği, davalı ...Ş. tarafından mahkemenin 24.01.2020 tarihli ihtiyati tedbir kararının kaldırılması isteminin reddine dair kararına karşı kanun yoluna başvurulduğundan inceleme mercii Bölge Adliye Mahkemesi olması sebebiyle, dosyanın ait olduğu Bölge Adliye Mahkemesi’ne gönderilmek üzere ilk derece mahkemesine İADESİNE, 02.02.2021 gününde oybirliğiyle karar verildi.
