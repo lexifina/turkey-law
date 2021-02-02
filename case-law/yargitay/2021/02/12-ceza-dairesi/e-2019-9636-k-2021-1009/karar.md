@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/9636 E. , 2021/1009 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Taksirle yaralama
+Hüküm :TCK'nın 89/4, 62/1, 50/1-a, 52/2-3-4. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya içeriğine göre; olay günü saat 20.20 sıralarında sanığın sevk ve idaresindeki kamyonet ile meskun mahal içi, iki yönlü ancak yol çizgisinin mevcut olmadığı, düz ve eğimli yolda seyir halindeyken, kaza mahali olan kontrolsüz dört yönlü kavşaktan sola dönmek istediği esnada karşı yönden gelen katılan ...'ın idaresindeki motosiklet ile çarpışması şeklinde meydana gelen ve sanığın tam kusurlu olarak iki kişinin basit tıbbi müdahale ile iyileşebilecek şekilde yaralanmalarına sebebiyet verdiği olayda, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle aynı Kanunun 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde tam kusurlu olarak meydana getirdiği kaza sonucu iki kişinin yaralanmasına neden olan sanık hakkında, adalet ve hakkaniyet kuralları uyarınca cezada orantılılık ilkesi gözetilerek alt sınırdan uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde hüküm kurularak sanık hakkında eksik cezaya hükmolunması, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 02.02.2021 tarihinde oybirliğiyle karar verildi.
