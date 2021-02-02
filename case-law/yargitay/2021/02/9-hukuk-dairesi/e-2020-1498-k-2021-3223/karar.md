@@ -1,0 +1,24 @@
+9. Hukuk Dairesi 2020/1498 E. , 2021/3223 K.
+
+"İçtihat Metni"BÖLGE ADLİYE MAHKEMESİ : ... 24. Hukuk Dairesi
+DAVA TÜRÜ : ALACAK
+İLK DERECE MAHKEMESİ : ... 26. İş Mahkemesi
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi taraf vekillerince istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+
+1-Davalı Temyizi Yönünden;
+Hukuk Mahkemelerinin kesin olduğu yasalarla belirtilenler dışındaki kararlarının kanun yolu denetimi, 5235 sayılı Yasa ile kurulan Bölge Adliye Mahkemelerinin faaliyete geçtiği 20.07.2016 tarihine kadar sadece Yargıtay tarafından "Temyiz yolu ile" yapılmakta iken 5235 sayılı Yasa ile kurulan Bölge Adliye Mahkemelerinin 20.07.2016 tarihinde faaliyete geçirilmesi üzerine kanun yolu denetimi iki kademeli hale gelmiştir. Başka bir deyişle İlk Derece Mahkemelerinin 20.07.2016 tarihinden sonra verdiği kararlara karşı doğrudan temyiz yolu kapatılmıştır.
+6100 sayılı Hukuk Muhakemeleri Kanunu'ndaki yeni düzenleme ile getirilen istinaf kanun yolu, İlk Derece Mahkemesi ile temyiz incelemesi arasında, ikinci derece bir denetim mekanizması ve kanun yoludur.
+İstinaf kanun yolu uygulamasında, İlk Derece Mahkemesi kararından sonra, karar önce istinaf denetimine tâbi tutulmakta, istinaf denetiminden sonra temyiz yolu açıksa temyize başvurulmaktadır. Bölge Adliye Mahkemelerinin faaliyete geçmesiyle yargılama üç aşamalı hale gelmiştir. Önce İlk Derece Mahkemesinde ilk derece yargılaması yapılarak karar verilmekte, ardından Bölge Adliye Mahkemesinde istinaf incelemesi ile vakıa ve hukukilik denetimi yapılmakta, son olarak da Yargıtay’da temyiz incelemesine gidilmektedir.
+Yeni sistemde temyiz edilen karar İlk Derece Mahkemesinin kararı değil, Bölge Adliye Mahkemesinin kararıdır. Artık İlk Derece Mahkemesi kararının doğrudan temyiz edilmesi mümkün değildir.
+İlk Derece Mahkemesi'nin kararına karşı istinaf başvurusunda bulunulmaması halinde karar kesinleşmektedir.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun yargılama sitemine göre İlk Derece Mahkemesinin kesin olmayan kararına karşı önce istinaf yoluna başvurulabilmektedir.
+Bölge Adliye Mahkemesi, istinaf başvurusu üzerine tarafın istinaf başvurusunun usulden/esastan reddine karar verilebilir veya İlk Derece Mahkemesi kararı kaldırarak yeniden hüküm kurulabilir.
+Bölge Adliye Mahkemesi kararına karşı istinaf başvurusu reddedilen tarafın ya da istinaf incelemesi sonucunda İlk Derece Mahkemesi kararının kaldırılarak yeni karar verilmesi halinde aleyhine karar verilen tarafın temyiz hakkı bulunmaktadır.
+Taraflardan birisinin İlk Derece Mahkemesi'nin kararına karşı istinaf başvurusunda bulunmaması halinde kamu düzenine aykırılık yok ise diğer taraf lehine usuli kazanılmış hak oluşacaktır. Karşı tarafın istinafı üzerine de Bölge Adliye Mahkemesince İlk Derece Mahkemesince değiştirilmemesi halinde, istinaf etmeyenin temyize başvurması usulü müktesep hak ilkesine takılacaktır. Zira istinaf mahkemesinin elinin değmediği bir kararın temyiz incelemesi söz konusu olmaz ve olmamalıdır. Dolayısıyla tarafların istinaf incelemesinin kapsamı dışında bıraktığı hususlar kendiliğinden temyiz incelemesinin de kapsamı dışında bırakılmış sayılır.
+Kural olarak İlk Derece Mahkemesi'nin kararına karşı istinaf başvurusunda bulunmayan tarafın Bölge Adliye Mahkemesi kararını temyiz hakkı bulunmamaktadır. Ancak ilk kararı istinaf etmeyen taraf Bölge Adliye Mahkemesi tarafından İlk Derece Mahkemesinin kararı kaldırılarak yeni bir karar verilmesi halinde bu yeni kararı temyiz edebilecektir. Başka bir deyişle istinaf başvurusunun reddi halinde Bölge Adliye Mahkemesi kararına karşı temyiz hakkı sadece istinaf başvurusu reddedilen tarafa ait olup, İlk Derece Mahkemesi kararını istinaf etmeyen tarafın temyiz hakkı bulunmamaktadır.
+Somut uyuşmazlıkta, İlk Derece Mahkemesince, davanın reddine karar verilmiş ve bu karara karşı davacı tarafça istinaf yoluna başvurulmuştur. Davacının istinaf başvurusu da esastan reddedilmiştir. Hal böyle iken davalının artık İlk Derece Mahkemesi kararını doğrudan temyiz etmesi mümkün değildir.
+Açıklanan nedenlerle; davalı ...'nin Bölge Adliye Mahkemesi kararını temyiz etme hakkı olmadığı anlaşıldığından, temyiz isteminin REDDİNE, peşin alınan temyiz harcının istek halinde ilgiliye iadesine,
+2-Davacı Temyizi Yönünden;
+Dosya kapsamının birlikte değerlendirilmesiyle yapılan inceleme sonucunda, uyuşmazlığa uygulanması gereken hukuk kurallarına göre, Bölge Adliye Mahkemesi kararında bir isabetsizlik bulunmadığından, davacının yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA, aşağıda yazılı temyiz giderinin temyiz eden davacı tarafa yükletilmesine, 02/02/2021 tarihinde oybirliği ile karar verildi
