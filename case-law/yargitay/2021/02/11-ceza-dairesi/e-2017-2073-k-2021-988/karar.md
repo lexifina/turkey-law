@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2017/2073 E. , 2021/988 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Mahkumiyet
+
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu'nun 08.11.2018 tarihli 2018/427 Esas ve 2018/517 Karar sayılı ilamı ile sahte fatura düzenleme ve kullanma suçlarında suça konu belge ve faturaların, 213 sayılı VUK'nin 230. maddesine göre yalnızca unsurlarının tespiti amacıyla incelenmesinde zorunluluk bulunmadığından ve 5271 sayılı CMK'nun 217. maddesi uyarınca duruşmadan edindiği kanaate göre delilleri değerlendirip suçun subutu yönünden vicdani kanıya ulaşan mahkemenin takdir ve kabulünde bir isabetsizlik görülmediğinden tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Sanık hakkında TCK'nin 43. maddesi hükümlerinin uygulanması gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni sayılmamış ve 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanığın diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+Sanık hakkında vergi inceleme raporları ve dava şartı olan mütaalaya uygun olarak 2012 ve 2013 takvim yıllarında sahte fatura düzenlemek suçlarından kamu davası açıldığı, hükmün gerekçesinde de sanığın eyleminin sahte fatura düzenlemek olduğu kabul edildiği halde hüküm fıkrasında sanığın sahte fatura düzenlemek veya kullanmak suretiyle Vergi Usul Kanunu’na muhalefet ettiği yazılarak mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanığın temyiz talepleri bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Yasa'nın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hükmün 1 ve 2 numaralı fıkralarından “veya kullanmak“ kelimelerinin çıkarılarak, eleştiri dışında sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 02.02.2021 tarihinde oy birliği ile karar verildi.
