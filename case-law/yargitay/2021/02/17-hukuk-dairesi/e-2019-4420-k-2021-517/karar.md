@@ -1,0 +1,7 @@
+(Kapatılan)17. Hukuk Dairesi 2019/4420 E. , 2021/517 K.
+
+"İçtihat Metni"Davacılar... ve ... ile davalı ... arasındaki dava hakkında Yalvaç Asliye Hukuk Mahkemesinden verilen 08/12/2015 gün ve 2014/334 E - 2015/842 K. sayılı hükmün Dairenin 12/03/2019 gün ve 2016/4949 E - 2019/2820 K sayılı kararı ile onanmasına karar verilmiş olup davacılar vekili tarafından süresi içinde kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+1-6100 sayılı HMK'nun geçici 3/2.maddesi delaletiyle 1086 sayılı HUMK'nun 440/III-1 maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2019 tarihinden itibaren 19.680,00 TL olarak belirlenmiştir.
+Dairemizin bozma ilam tarihi ve davacılar... lehine hükmedilen maddi tazminat miktarları dikkate alındığında, davacılar vekilinin bu davacılar yönünden karar düzeltme dilekçesinin miktar itibariyle REDDİNE,
+2-Davacı ... yönünden; dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK'nın geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK'un 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 520,95 TL para cezasının davacılardan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 31,10 TL kalan red harcının karar düzeltme isteyen davacılardan alınmasına, 02/02/2021 tarihinde oybirliğiyle karar verildi.
