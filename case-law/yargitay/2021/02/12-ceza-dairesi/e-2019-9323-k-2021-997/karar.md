@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2019/9323 E. , 2021/997 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62/1, 50/1-a, 52, 52/4, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yargıtay Ceza Genel Kurulunun 23/01/2018 tarih, 2017/463 Esas, 2018/20 Karar sayılı ve 23/01/2018 tarih, 2015/962 Esas, 2018/16 Karar sayılı ilamlarında vurgulandığı üzere, sanık hakkında hükmolunan adli para cezasının ödenmemesi halinin infaz aşamasında değerlendirilmesi gerektiği dikkate alındığında, 5237 sayılı TCK'nın 52/4. maddesine yönelik uygulama bozma nedeni yapılmamıştır.
+Dosya içeriğine göre; olay günü alacakaranlık vakitte aydınlatmasız, meskun mahal dışı, yol çalışması nedeniyle iki şeritli iki yönlü asfalt yolda sanığın sevk ve idaresindeki otomobil ile seyri sırasında karşı yöne ait şeride tecavüz etmesi üzerine bu şeritte seyreden katılanların bulunduğu otomobil ile çarpışmaları neticesinde üç katılanın basit tıbbi müdahale ile giderilebilir şekilde yaralanması ile sonuçlanan olayda, sanığın asli kusurlu olduğunun kabulü ile mahkumiyet kararı verilmesi bakımından mahkemenin takdirinde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, açıklanan gerekçeye göre, sanığın oluşa, eksik incelemeye, kusura, ceza miktarına ve sair nedenlere ilişkin temyiz itirazlarının reddine, ancak ;
+Sanık hakkında hükmedilen adli para cezasının bir gün karşılığı meblağın belirlenmesine dayanak olan yasa maddesinin gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6. maddesine aykırı hareket edilmesi;
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmünbeşinci paragrafında yer alan "52." ibaresinin çıkarılarak yerine "52/2." ibaresinin eklenmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, eleştirilen husus dışında sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA; 02/02/2021 tarihinde oybirliğiyle ile karar verildi.
