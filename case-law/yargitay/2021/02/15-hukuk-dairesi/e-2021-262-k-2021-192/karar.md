@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2021/262 E. , 2021/192 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... vs. arasındaki davadan dolayı ...5. Asliye Hukuk Mahkemesince verilen 15.07.2014 gün ve 2011/842 E.-2014/230 K. sayılı hükmün Yargıtayca incelenmesi taraf vekillerince istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Taraflar arasındaki uyuşmazlık, eser sözleşmesinden kaynaklanmayıp, inançlı işlem iddiasına dayanmaktadır. Kararın temyizen incelenmesi görevi Yargıtay 1. Hukuk Dairesi'ne aittir. Ne var ki uyuşmazlıkla ilgili Yargıtay 1. Hukuk Dairesi görevsizlik kararı vererek dosyayı Dairemize göndermiş olmakla 6723 sayılı Danıştay Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 21/2. maddesi ile değişik 2797 sayılı Kanun'un 60/3. maddesi gereğince görevli dairenin belirlenmesi için dosyanın Hukuk İşbölümü İnceleme Kurulu'na gönderilmesi gerekmiştir.SONUÇ: Yukarıda açıklanan nedenlerle dosyanın Yargıtay Hukuk İşbölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 02.02.2021 gününde oybirliğiyle karar verildi.
