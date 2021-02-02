@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2020/4830 E. , 2021/378 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Birden fazla kişi ile tehdit, tefecilik yapmak
+Hüküm : Sanıklar hakkında zincirleme şekilde birden fazla kişi ile birlikte tehdit suçundan beraat, sanık ... hakkında tefecilik suçundan beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanık ... hakkında tefecilik suçundan da kamu davası açıldığı, Hazinenin bu suçun mağduru olduğu, bu sıfatının gereği olarak 5271 sayılı Ceza Muhakemesi Kanununun 233 ve 234. maddeleri gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için dava ve duruşmalardan haberdar edilmesi gerektiği, ancak dosyada duruşmadan haberdar edildiğine ve temyiz hakkını kullanabilmesi için hükmün tebliğ edildiğine ilişkin bilgi ve belgeye rastlanmadığı anlaşıldığından, davanın haber verildiğini ve hükmün tebliğ edildiğini gösteren bilgi ve belgeler var ise dosya içine konulmasından, aksi halde anılan tebligat noksanlığı giderilerek alınacak tebligat parçaları ile bunlara dair belgelerin eklenmesinden ve temyiz vaki olursa bu hususta ve ayrıca katılan ... vekili tarafından, sanık ... hakkında tehdit ve tefecilik suçları ile sanık ... hakkında tehdit suçundan kurulan beraat hükümlerinin de temyiz edilmesine rağmen 15/02/2018 tarih ve 2015/224914 sayılı tebliğnamede bu hususta görüş bulunmadığı da anlaşıldığından görüş eksikliği de giderilerek ek tebliğname düzenlenmesinden sonra iadesinin temini için esası incelenmeyen dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02/02/2021 tarihinde oy birliğiyle karar verildi.
