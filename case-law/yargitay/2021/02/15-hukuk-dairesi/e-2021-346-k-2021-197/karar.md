@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2021/346 E. , 2021/197 K.
+
+"İçtihat Metni"Davacı ... Kağıtçılık Matbaa Ambalaj San. Tic. Ltd. Şti. ile davalılar ... vs. arasındaki davadan dolayı ... 3. Asliye Hukuk Hakimliğince verilen 18.11.2020 gün ve 2019/393 E.-2020/644 K. sayılı hükmün Yargıtayca incelenmesi davalılar vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Taraflar arasındaki uyuşmazlık, çeke dayalı alacağın tahsili için yapılan icra takibine itirazın iptâli isteminden kaynaklanmış olup, Yargıtay 19. Hukuk Dairesi'nin bozma kararına uyularak verilen kararın temyizen incelenmesi görevi Yargıtay 11. (Kapatılan 19. Hukuk) Hukuk Dairesi'ne ait olup, 6723 sayılı Danıştay Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 21/2. maddesi ile değişik 2797 sayılı Kanun'un 60/3. maddesi gereğince dosyanın anılan Daireye gönderilmesi gerekmiştir.SONUÇ: Yukarıda açıklanan nedenlerle dosyanın görevli Yargıtay 11. (Kapatılan 19. Hukuk) Hukuk Dairesi Başkanlığı'na GÖNDERİLMESİNE, 02.02.2021 gününde oybirliğiyle karar verildi.
