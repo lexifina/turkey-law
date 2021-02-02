@@ -1,0 +1,7 @@
+(Kapatılan)17. Hukuk Dairesi 2020/2350 E. , 2021/521 K.
+
+"İçtihat Metni"Davacı ... ile davalılar asıl davada..., ..., ... A.Ş, birleşen davada ...,... Sigorta A.Ş arasındaki dava hakkında Diyarbakır 1. Asliye Hukuk Mahkemesinden verilen 08/01/2019 gün ve 2017/121 E - 2019/6 K. sayılı hükmün Dairenin 23/12/2019 gün ve 2019/3696 E - 2019/12329 K sayılı kararı ile düzeltilerek onanmasına karar verilmiş olup davacı vekili tarafından süresi içinde kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+1-6100 sayılı HMK'nun geçici 3/2.maddesi delaletiyle 1086 sayılı HUMK'nun 440/III-1 maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2019 tarihinden itibaren 19.680,00 TL olarak belirlenmiştir.
+Dairemizin bozma ilam tarihi ve davacı lehine hükmedilen manevi tazminat miktarı dikkate alındığında, davacı vekilinin manevi tazminat yönünden karar düzeltme dilekçesinin miktar itibariyle REDDİNE,
+2-Maddi tazminat yönünden; dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK'nın geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK'un 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin ve davacı vekilinin 13.07.2020 tarihli tavzih talebinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 520,95 TL para cezasının davacıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 10,30 TL kalan red harcının karar düzeltme isteyen davacıdan alınmasına 02/02/2021 tarihinde oybirliğiyle karar verildi.
