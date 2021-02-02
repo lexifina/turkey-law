@@ -1,0 +1,16 @@
+14. Hukuk Dairesi 2020/3054 E. , 2021/506 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki önalım hakkına dayalı tapu iptali ve tescil davasından dolayı mahal mahkemesinden verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 25.06.2020 gün ve 2016/18363 Esas - 2020/4108 Karar sayılı ilamı ile onanmasına karar verilmişti. Süresi içinde davalı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içerisindeki bütün evrak incelenerek gereği düşünüldü:
+K A R A R
+Dava, önalım hakkına dayalı tapu iptali ve tescil istemine ilişkindir.
+Davacı, paydaşı olduğu dava konusu 299 ve 300 parsel sayılı taşınmazlarda 22.10.2014 tarihli satış işlemiyle davalıya satılan hisselerin önalım hakkı nedeniyle adına tesciline karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmün, davalı vekili tarafından temyiz edilmesi üzerine, Dairemizin 25.06.2020 tarih, 2016/18363 E-2020/4108 K sayılı ilamı ile hükmün onanmasına karar verilmiştir.
+Onama kararına karşı, davalı Hazine vekili karar düzeltme isteminde bulunmuştur.
+675 sayılı Olağanüstü Hal Kapsamında Bazı Tedbirler Alınması Hakkında Kanun Hükmünde Kararnamenin 16/1 maddesinde, “20/07/2016 tarihli ve 2016/9064 sayılı Bakanlar Kurulu Kararıyla ülke genelinde ilan edilen olağanüstü hal kapsamında yürürlüğe konulan kanun hükmünde kararnameler gereğince kapatılan kurum, kuruluş, özel radyo ve televizyonlar, gazete, dergi, yayınevi ve dağıtım kanaları ile bunların sahibi gerçek veya tüzel kişiler aleyhine 17.08.2016 tarihinden önce açılan davalar ile bu kapsamda Hazine ile Vakıflar Genel Müdürlüğüne husumet yöneltilen davalarda mahkemelerce, 15.08.2016 tarihli ve 670 Olağanüstü Hal Kapsamında Alınması Gereken Tedbirler Hakkında Kanun Hükmünde Kararnamenin 5 inci maddesi uyarınca dava şartı yokluğu nedeniyle ret kararı verilir. Bu kararlar duruşma günü beklenmeksizin dosya üzerinden kesin olarak verilir ve davacılara resen tebliğ edilir. Tarafların yaptığı yargılama giderleri kendi üzerlerinde bırakılır” hükmüne yer verilmiştir.
+Somut olayda; davalı ... Üniversitesinin 667 sayılı Kanun Hükmünde Kararname ile kapatılan kurumlardan olduğu ve davanın 20.01.2015 tarihinde açıldığı saptanmıştır. Hâl böyle olunca, davalı üniversite aleyhine açılan davanın 17.08.2016 tarihinden önce açılmış olması nedeniyle, mahkemece, 670 sayılı Olağanüstü Hal Kapsamında Bazı Tedbirler Alınması Hakkında Kanun Hükmünde Kararnamenin 5. maddesi ve 675 sayılı KHK’nin 16/1 maddesi doğrultusunda incelenip değerlendirilerek sonucuna göre bir karar verilmesi gerekir.
+Hükmün bu gerekçeyle bozulması gerekirken onanmasına karar verildiği davalı Hazine vekilinin karar düzeltme isteği üzerine bu defa yapılan inceleme sonucu anlaşıldığından, karar düzeltme talebinin kabulü ile Dairemizin onama ilamının kaldırılarak hükmün açıklanan nedenle bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı Hazine vekilinin karar düzeltme isteğinin kabulü ile Dairemizin 25.06.2020 tarih, 2016/18363 Esas 2020/4108 Karar sayılı onama ilamının KALDIRILMASINA ve kararın yukarıda açıklanan nedenlerle BOZULMASINA, 02.02.2021 tarihinde oy birliği ile karar verildi.Başkan
