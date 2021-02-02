@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2019/9730 E. , 2021/999 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar tebliğinin, katılan ...'e duruşmada alınan beyanı sırasında bildirdiği Hastahane Mahallesi ....... Hadımköy Arnavutköy/İstanbul adresine yerine, mernis adresi olan Hastane Mah. Ayanoğlu ..... Arnavutköy/İstanbul adresine, diğer katılan ...'e duruşmada alınan beyanı sırasında bildirdiği Hadımköy Mah. ... Hadımköy/Arnavutköy adresi yerine mernis adresi olan Hastane Mah. Şehit Şaban Aydoğan .... Arnavutköy/İstanbul adresine Tebligat Kanununun 21/2. maddesi gereğince yapıldığı, katılan ...'e ise duruşmada alınan beyanı sırasında bildirdiği Hastahane Mahallesi Koru Sk. ....Hadımköy Arnavutköy/İstanbul adresine yerine, Hastane Mah. .... Arnavutköy/İstanbul adresine tebligat yapıldığı ancak bu tebligatın şahsın tanınmadığından bahisle iade edilmesi üzerine daha önce katılana usulüne uygun herhangi bir tebligat yapılmayan duruşmada bildirdiği adresine Tebligat Kanunun 35. maddesine göre tebligat yapıldığı, yapılan tebliğlerin usulüne uygun olmadığı anlaşıldığından, gerekçeli kararın katılanların öncelikle bildirdiği adreslerine Tebligat Kanununun 21/1. maddesi uyarınca tebliği sağlanarak verilmesi halinde halinde temyiz dilekçesi de eklenerek ve temyiz istemine ilişkin düzenlenecek ek tebliğname düzenlenmesinin temini için mahalline gönderilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02/02/2021 tarihinde oybirliğiyle ile karar verildi.
