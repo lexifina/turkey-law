@@ -1,0 +1,31 @@
+9. Hukuk Dairesi 2019/7919 E. , 2021/3275 K.
+
+"İçtihat Metni"BÖLGE ADLİYE MAHKEMESİ : ... 25. Hukuk Dairesi
+DAVA TÜRÜ :ALACAK
+İLK DERECE MAHKEMESİ : ... 28. İş Mahkemesi
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin 01.05.1993 tarihinden itibaren çeşitli taşeronlar bünyesinde ancak asıl işveren .... olmak üzere şoför olarak çalıştığını, son ücretinin 1.800,00 TL. net olduğunu, müvekkilinin haftanın 7 günü çalıştığını, hafta tatilini ancak iki haftada 1 kullandığını, müvekkilinin arıza bakım ve onarım işlerinde çalıştığını, İş Kanunu 2. madde uyarınca yapılan ihalelerin ve alt işverenlik ilişkilerinin muvazalı olduğunu, 10.05.2011 tarihli 7457 sayılı Çalışma Sosyal Güvenlik Bakanlığı raporu ile anılan işlemlerin alt işverene verilmesinin muvazaa oluşturduğunun tespit edildiğini, .... tarafından raporun iptali için dava açıldığını ancak ... 1. İş Mahkemesi tarafından davanın reddedildiğini ve bu şekliyle muvazaanın kesinleştiğini iddia ederek davacının .... işçisi sayılarak 1.000,00 TL. kıdem tazmi tazminatı, 1.000,00 TL. yıllık izin ücreti, 7.000,00 TL. fazla mesai ücreti, 500,00 TL. ulusal bayram genel tatil ücreti, 2.000,00 TL 6772 sayıl Yasa ilave tediye alacağı, 1.000,00 TL. hafta tatili ücreti alacağı talebinde bulunmuştur.
+Davalı Cevabının Özeti:
+Davalı vekili, yükleyici firmalar ile müvekkili arasında asıl işveren -alt işveren ilişkisi olmadığını, davacı ile aralarında hizmet sözleşmesi bulunmadığını savunarak davanın reddine karar verilmesini talep etmiştir.
+İlk Derece Mahkemesi Kararının Özeti:
+İlk Derece Mahkemesince, yapılan yargılama sonucunda toplanan deliller ve bilirkişi raporuna dayanılarak, yazılı gerekçe ile davanın kısmen kabulüne karar verilmiştir.
+İstinaf Başvurusu:
+İlk Derece Mahkemesinin kararına karşı, davalı ... Anonim Şirketi vekili istinaf başvurusunda bulunmuştur.
+Bölge Adliye Mahkemesi Kararının Özeti:
+Bölge Adliye Mahkemesince, İlk Derece Mahkemesi kararının usul ve esas yönünden hukuka uygun olduğu gerekçesiyle, istinaf başvurusunun esastan reddine karar verilmiştir.
+Temyiz Başvurusu:
+Kararı, davalı ... Anonim Şirketi vekili temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendlerin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Taraflar arasındaki uyuşmazlık davacının yıllık izin alacağının bulunup bulunmadığı noktasındadır.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 31. maddesinde hâkim, uyuşmazlığın aydınlatılmasının zorunlu kıldığı durumlarda, maddi veya hukuki açıdan belirsiz yahut çelişkili gördüğü hususlar hakkında, taraflara açıklama yaptırabilir, soru sorabilir, delil gösterilmesini isteyebilir şeklinde düzenleme yapılarak hakime yargılama sonunda doğruya ulaşma görevini yüklemiştir. Anayasamızın 141. maddesine göre, yargı basit, çabuk ve ucuz gerçekleşmelidir. Devlet yargının basit, ucuz ve çabuk gerçekleşmesi için gerekli düzenlemeleri yapmak durumundadır. Zira hakkın tanınması ve korunmasındaki gecikmeler, hukuk devleti ilkesi ile uyumlu değildir, adil yargılanma hakkını ihlâl eder. Bu sebeple yargılama sonucunda ulaşılacak hüküm, doğru, gecikmemiş ve kendisinden beklenen etkiyi gösteren bir niteliğe sahip olmalıdır. Bundan dolayı belirsiz vakıaların açıklattırılmasına, eksikliklerin hâkim tarafından işaret edilerek taraflarca giderilerek yargılamanın uzatılmasının önüne geçilmesine ilişkin hâkimin davayı aydınlatma yükümlülüğü bulunmaktadır. Usul hukuku için haksızlığın önlenmesinin anlamı, doğru hüküm kurulmasıdır. Bu hususta yapılacak bir inceleme içinse, tarafların iddialarını eksiksiz ve zaman, yer gibi somut unsurlarıyla tam bir açıklık içinde yargılamaya getirmeleri gerekmektedir. Doğru hüküm kuramama, bazen ise zayıf olan tarafın bir usuli hakkı bilmiyor olması dolayısıyla söz konusu olmaktadır. Böyle bir durumda, hakkın özünün, usule kurban edilmesi mümkün olmadığından, tarafın bir vakıayı bütün ayrıntılarıyla getirmemiş olması dolayısıyla yargılamanın doğru ve adil bir hüküm kurmaya elverişli olacak şekilde aydınlatılmamış olması durumunda hâkim devreye girecek ve söz konusu usûlî olanağı tarafa hatırlatacaktır.
+Somut olayda davacı vekili, süre belirtmeksizin davacının yıllık izinlerinin kullandırılmadığını iddia etmiştir. Mahkemece, ispat yükü üzerinde olan işverence imzalı yıllık izin defteri ve eşdeğer belge sunulmadığı gerekçesiyle davacının toplam hizmet süresine göre 380 gün hiç izin kullanmadığından yıllık izin hakkının bulunduğu kabul edilerek yıllık ücretli izin alacağı hüküm altına alınmıştır.
+Mahkemece, davacının davayı somutlaştırma yükü (HMK m.194), hakimin de davayı aydınlatma yükümlülüğü (HMK m. 31) bulunduğu göz önüne alınarak, davacının çalışma süresi boyunca hiç yıllık izin kullanmadığı hayatın olağan akışına ters olduğundan, davacının beyanı alındıktan sonra tüm deliller birlikte değerlendirilip, sonucuna göre karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde karar verilmesi hatalı olup bozmayı gerektirmiştir.
+3-Davacı fazla mesai yaptığını karşılığı ücretin ödenmediğini iddia ederek alacak talebinde bulunmuştur ancak davacı tanığı dahi yapılan fazla mesailerin karşılığının elden ödendiğini açıklamıştır.
+Mahkemece;Hukuk Muhakemesi Kanunun 31 .maddesinde düzenlenen aydınlatma kapsamında oluşan delil durumu gözetilerek davacı asilden bu hususta açıklama talep edilerek oluşacak sonucuna göre karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde karar verilmesi de hatalı olup bozmayı gerektirmiştir.
+SONUÇ:Temyiz olunan İlk Derece Mahkemesi kararının ve bu karara karşı istinaf başvurusunu esastan reddeden Bölge Adliye Mahkemesi kararının, yukarıda yazılı sebepten dolayı BOZULARAK ORTADAN KALDIRILMASINA, dosyanın kararı veren İlk Derece Mahkemesine, bozma kararının bir örneğinin ise kararı veren Bölge Adliye Mahkemesine gönderilmesine, peşin alınan temyiz karar harcının istek halinde ilgililere iadesine, 03.02.2021 tarihinde oybirliğiyle karar verildi.
