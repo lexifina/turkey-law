@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/13719 E. , 2021/1097 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/2, 62, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+22.10.2013 günü saat 07:40 sıralarında, tek yönlü üç şeritli ıslak düz azami hız sınırı 50 km/sa olan asfalt yolda, açık havada, meskun mahalde, sanık ...‘ın sevk ve idaresindeki minibüsü ile E5 Kuzey Levent Katılım istikameti yönünde seyir halindeyken Zincirlikuyu Metrobüs İETT peronlarının bulunduğu sağ viraja geldiğinde direksiyon hakimiyetini kaybederek minibüsün sol ön teker kısımlarıyla yolun solunda bulunan kaldırıma çarparak savrulması sonucu minibüsün sol ön kısmı ile Zincirlikuyu metrobüs İETT peronunda otobüs bekleyen yayalar ..., ... ve ...‘a çarpması sonucu sanığın asli kusurlu olarak ...‘ın öldüğü, minibüste yolcu olarak bulunan dört kişi ile durakta bekleyen üç kişinin basit tıbbi müdahale ile yaralanmasına neden olduğu, minibüsteki yolcuların sanıktan şikayetlerinin bulunmadığı olayda, TCK'nın 61. maddesinde belirlenen temel cezanın bireyselleştirilmesine ilişkin ölçütler ve aynı Kanunun 3. maddesindeki adalet, hakkaniyet ve orantılılık ilkesi gözetilerek temel cezaların tayininde isabetsizlik görülmediğinden, tebliğnamede bu yönde bozma öneren görüşe iştirak edilmemiştir.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafinin bir nedene dayanmayan, katılanlar vekilinin sanığa verilen cezanın az olduğuna yönelik temyiz itirazlarının reddiyle hükmün isteme aykırı olarak ONANMASINA, 03.02.2021 tarihinde oybirliğiyle karar verildi.
