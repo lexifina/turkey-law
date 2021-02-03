@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2020/3650 E. , 2021/406 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 24/07/22013 gününde adli yardım talepli olarak verilen dilekçe ile haksız eylem nedeni ile tazminat istenmesi üzerine mahkemece adli yardım talebi kabul edilerek yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 13/06/2017 günlü karara karşı davacı vekilinin istinaf başvurusu üzerine yapılan incelemede; istinaf başvurusunun kısmen kabulüne dair verilen 17/01/2018 günlü İstanbul Bölge Adliye Mahkemesi 4. Hukuk Dairesi kararının Yargıtayca incelenmesi davacı vekili ve davalı tarafından istenmesi sonucu; Bölge Adliye Mahkemesi kararının bozulması üzerine Bölge Adliye Mahkemesince bozmaya uyularak yapılan yargılama sonunda davanın kısmen kabulüne dair verilen 22/09/2020 günlü İstanbul Bölge Adliye Mahkemesi 4. Hukuk Dairesi kararının Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının davacıya yükletilmesine, peşin alınan harcın bundan mahsubuna 03/02/2021 gününde kesin olarak oy birliğiyle karar verildi.
