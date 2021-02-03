@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2020/1474 E. , 2021/1571 K.
+
+"İçtihat Metni"
+
+Mala zarar verme suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanunu'nun 151/1, 62/1 ve 52. maddeleri uyarınca 2.000,00 Türk lirası adli para cezası ile cezalandırılmasına dair Serik 2. Asliye Ceza Mahkemesinin 29/12/2015 tarihli ve 2014/506 esas, 2015/669 sayılı kararını kapsayan dosya incelendi.
+Dosya kapsamına göre, katılan ...'ın, komşusu olan sanık ...'in yaptığı inşaat nedeniyle şikayette bulunması üzerine inşaatın resmi yetkilerce durdurulmasına karar verilmesinden sonra, taraflar arasında çıkan tartışma sonucu, sanığın katılanın bahçesine araçla girerek orada bulunan kümese, plastik kasalara ve ayrıca dikili ağaç ile fidanlara zarar vermesi şeklinde gerçekleşen eylemde; sanığın kümes ve plastik kasalara zarar vermesi nedeniyle mala zarar vermenin basit halinden, ağaç ve fidanlara zarar vermesi nedeniyle de nitelikli halinden olmak üzere iki kez aynı suçtan cezalandırılmasına karar veridiği anlaşılmış ise de; nitelikli mala zarar verme suçu yönünden kararın temyiz edilmesi üzerine Yargıtay 8. Ceza Dairesinin 11/04/2019 tarihli ve 2017/4978 esas, 2019/5339 karar sayılı ilamında belirtildiği üzere, aynı kasıt altında aynı zaman diliminde devam eden ve hukuki anlamda tek eylem sayılan mala zarar verme hareketleri sonucunda meydana gelen en ağır neticeden cezalandırılması gerekirken, eylemin bölünerek, sanık hakkında ayrıca 5237 sayılı Kanun'un 151/1. maddesi kapsamındaki mala zarar verme suçundan da cezalandırılmasına karar verilemeyeceği gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 06.02.2020 gün ve 18662 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 17.02.2020 gün ve KYB/2020-19449 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+Kanun yararına bozma isteminin, mala zarar verme suçundan kurulan hükme ilişkin olması karşısında, 2797 sayılı Yargıtay Kanunu'nun 6545 sayılı Kanun'la değişik 14. ve eklenen geçici 13. maddeleri ve Yargıtay Birinci Başkanlık Kurulu'nun 23.01.2020 gün 2020/1 sayılı kararının Ceza Daireleri İşbölümüne ilişkin ortak ./..
+hükümlerin 6.fıkrası uyarınca, kanun yararına bozma istemini inceleme görevi Yargıtay Yüksek (2.) Ceza Dairesine ait olmakla Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesine, 03.02.2021 gününde oybirliğiyle karar verildi.
