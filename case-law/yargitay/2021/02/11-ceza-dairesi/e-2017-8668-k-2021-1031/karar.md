@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/8668 E. , 2021/1031 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri gizleme
+HÜKÜM : Mahkumiyet
+
+Sanığın aşamalardaki savunmalarında, bir kısım perekende satış fişlerininin kaybolduğunu, derneğin kapanışını vermeden şehri terk ettiğinden geride kalan fişlerin ise ne olduğunu bilmediğini beyan etmesi, vergi raporu ekinde, mükellef tarafından vergi dairesine ibraz edilmeyen belgelerin tek tek sayılmak suretiyle belirlendiğinin anlaşılması ve tüm dosya kapsamı ile 5271 sayılı CMK’nin 217. maddesi uyarınca duruşmadan edindiği kanaate göre delilleri değerlendirip mahkumiyet kararı veren mahkemenin takdir ve kabulünde bir isabetsizlik görülmediğinden tebliğnamedeki eksik inceleme sebebiyle bozma isteyen görüşe iştirak edilmemiş, defter ve belgeleri gizleme suçunda, suç tarihinin ibraz için verilen yasal sürenin bitimini izleyen tarih olduğu dikkate alındığında, gerekçeli karar başlığına "2011" şeklinde eksik yazılan suç tarihinin "28.05.2011" olarak mahallinde düzeltilmesi ve 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışılarak değerlendirildiği, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı, incelenen dosyaya göre kurulan hükümde bir isabetsizlik bulunmadığı anlaşılmış, sanığın temyiz nedenleri yerinde görülmemiş olduğundan, hükmün ONANMASINA, 03.02.2021 tarihinde oy birliğiyle karar verildi.
