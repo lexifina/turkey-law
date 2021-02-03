@@ -1,0 +1,10 @@
+9. Ceza Dairesi 2020/3811 E. , 2021/447 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Tefecilik yapmak
+Hüküm : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+05/08/2017 tarihli 7035 sayılı Kanunun 21. maddesi ile değişik 5271 sayılı Ceza Muhakemesi Kanunu'nun 291. maddesinin 1. fıkrasındaki 15 günlük sürenin istinaf mahkemelerine ilişkin temyiz süresini düzenlediği, daha önce Yargıtay incelemesinden geçen dosyalara ilişkin temyiz süresinin 5320 sayılı Kanunun 8. maddesi uyarınca uygulanmakta olan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 310. maddesine göre 1 hafta olduğu gözetilmeksizin, hüküm fıkrasında temyiz süresinin "15 gün" olarak belirlenmesi suretiyle sanığın yanıltıldığı anlaşıldığından, 12/03/2018 tarihinde tebliğ edilen hükme ilişkin 22/03/2018 tarihli temyiz isteminin süresinde olduğu kabul edilerek yapılan incelemede;
+Birleşen Isparta 2. Asliye Ceza Mahkemesi'nin 2011/283 Esas sayılı dosyasında müşteki ...'ın 01/04/2010 tarihli hazırlık ifadesinde Ocak 2009 tarihinde sanıktan faizle para aldığını beyan ettiği, kesin olarak belirlenememesi nedeniyle sanık lehine değerlendirme ile suç tarihinin 01/01/2009 olarak kabulü gerektiği, suç tarihinin 01/01/2009 tarihi yerine gerekçeli karar başlığında 12/2005 olarak gösterilmesi mahallinde düzeltilebilir yazım hatası kabul edilmiştir.
+Sanığın üzerine atılı tefecilik suçunun 5237 sayılı Türk Ceza Kanunu'nun 241/1. maddesinde öngörülen cezasının üst sınırına göre aynı Kanunun 66/1-e ve 67/4. maddelerinde belirtilen 12 yıllık ilaveli dava zamanaşımı süresine tabi olduğu, 01.01.2009 olan suç tarihi ile temyiz inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilmek suretiyle Ceza Muhakemeleri Usulü Kanunu'nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 223/8. maddeleri gereğince sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 03/02/2021 tarihinde oy birliğiyle karar verildi.
