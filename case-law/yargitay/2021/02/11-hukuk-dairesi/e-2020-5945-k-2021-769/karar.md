@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2020/5945 E. , 2021/769 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 16. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesi'nce verilen 22.06.2017 gün ve 2017/433 - 2017/2196 sayılı kararı onayan Daire'nin 25.02.2020 gün ve 2017/4470 -2020/584 sayılı kararı aleyhinde asıl davada davalı-birleşen davada davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, bazı noksanlıkların ikmali için mahalline gönderilen dosyanın eksikliklerin giderilmesinden sonra gönderildiği anlaşılmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+6100 sayılı Hukuk Muhakemeleri Kanunu'nda, 1086 sayılı HUMK'dan farklı olarak kanun yolları arasında karar düzeltme müessesesine yer verilmemiş olup somut dava bakımından 6100 sayılı HMK'nın Geçici 3/2. maddesi uyarınca 1086 sayılı Kanun'un 5236 sayılı Kanun ile değiştirilen 440. maddesinin değişiklikten önceki hükmünün uygulanmasını gerektirir bir hal de söz konusu değildir. Bu itibarla, davalı-birleşen davada davacı vekilinin karar düzeltme dilekçesinin reddine karar vermek gerekmiştir.
+SONUÇ: Açıklanan nedenlerle, davalı-birleşen davada davacı vekilinin karar düzeltme dilekçesinin REDDİNE, işlem yapılmak üzere dosyanın İlk Derece Mahkemesine gönderilmesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davalı-birleşen davada davacıya iadesine, 03.02.2021 tarihinde oybirliğiyle karar verildi.
