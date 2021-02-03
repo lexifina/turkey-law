@@ -1,0 +1,6 @@
+(Kapatılan)17. Hukuk Dairesi 2019/6613 E. , 2021/643 K.
+
+"İçtihat Metni"
+Davacı ... ile davalılar ... Otomativ Tekstil Turizm Gıda İth. İhr. San. Tic. Ltd. Şti., Globeks Dış Tic. A.Ş. aralarındaki dava hakkında Bursa 1. Asliye Hukuk Mahkemesinden verilen 31/05/2016 gün ve 2014/549-2016/292 sayılı hükmün Dairenin 18/09/2019 gün ve 2016/14723 -2019/8173 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davalı ... Otomativ Tekstil Turizm Gıda İth. İhr. San. Tic. Ltd. Şti. tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.'nın geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK.'nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 520,95 TL para cezasının davalı ... Otomativ Tekstil Turizm Gıda İth. İhr. San. Tic. Ltd. Şti.'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 31,10 TL kalan red harcının karar düzeltme isteyen davalı ... Otomativ Tekstil Turizm Gıda İth. İhr. San. Tic. Ltd. Şti.'den alınmasına 03/02/2021 tarihinde oybirliğiyle karar verildi.
