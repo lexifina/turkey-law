@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2019/8927 E. , 2021/875 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince istinaf isteminin kısmen kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı davalı idare vekili tarafından yapılan istinaf başvurusunun kabulü ile HMK'nın 353/1-b-2 maddesi uyarınca yeniden esas hakkında karar verilmesine ilişkin ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince verilen hüküm, davalı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arazi niteliğindeki ... ili,... ilçesi, ... Mahallesi 176 ada 132 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-f maddesi uyarınca olduğu gibi kullanılması halinde getireceği net geliri üzerinden değer biçilerek; dava tarihindeki taşınmazın bedeline ve ecrimisil bedelinin tahsiline karar verilmesine ilişkin ilk derece mahkemesi kararına karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-2 maddesi uyarınca kabulü ile hükmün vekalet ücretine ilişkin bendinin düzeltilerek yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Yapılan incelemede; dava konusu eski 176 ada 24 parsel sayılı taşınmazın ifraz ile oluşan 176 ada 132 parsel numaralı 8.547,28m2lik bölümüne fiilen el atıldığı ve bu bölümün bedeline hükmedildiği halde, arta kalan 176 ada 131 parsel sayılı taşınmazın da tapu kaydının iptaline karar verilmesi,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+... Bölge Adliye Mahkemesi 5. Hukuk Dairesinin 2018/352 E.- 2019/1046 K. sayılı ilamının hüküm fıkrasının; 2 numaralı bendindeki (131 ve) ibaresinin çıkartılmasına,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi'ne GÖNDERİLMESİNE, 03/02/2021 gününde oybirliğiyle karar verildi.
