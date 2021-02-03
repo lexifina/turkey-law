@@ -1,0 +1,14 @@
+{
+  "court": "İzmir 6. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İzmir 6. Asliye Ticaret Mahkemesi",
+  "esas_no": "2020/170",
+  "karar_no": "2021/61",
+  "decision_date": "2021-02-03",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1137219900",
+  "source_id": "1137219900",
+  "source_sha256": "1d5dd58e992ef9b9e44a4f561b628eb074bef5da0c1ac4b24711ab01bb13f9e6",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1137219900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
