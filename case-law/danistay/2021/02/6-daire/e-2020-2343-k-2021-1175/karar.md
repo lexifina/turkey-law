@@ -1,0 +1,47 @@
+Danıştay 6. Daire Başkanlığı 2020/2343 E. , 2021/1175 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ALTINCI DAİRE
+Esas No : 2020/2343
+Karar No : 2021/1175
+
+DAVACI : …
+
+DAVALILAR : 1- … - …
+2- … Bakanlığı - …
+VEKİLİ : Av. …
+
+DAVANIN KONUSU : Çeşme Kültür ve Turizm Koruma ve Gelişim Bölgesinde kalan İzmir ili, Urla ilçesi, … Mahallesi, … ada, … parsel ile … ada, … parsel sayılı taşınmazları kapsayan alanın acele kamulaştırılmasına dair 24/01/2020 tarih ve 2054 sayılı Cumhurbaşkanı Kararının iptali istenilmektedir.
+
+DAVACININ İDDİALARI : Mülkiyet hakkının anayasal bir hak olduğu ve keyfi şekilde sınırlanamayacağı, işlemin Anayasaya ve Kamulaştırma Kanununa aykırı olduğu, kamu hizmeti niteliğinde olmayan turizm yatırımları için kamulaştırma yapılmasının kamulaştırmanın amacı ile bağdaşmadığı, idarelere görmekle yükümlü oldukları kamu hizmetlerinin yerine getirilebilmesini teminen kamulaştırma yapma imkanının tanındığı, olayda acelelik halinin de bulunmadığı, alanda taşınmaz maliklerince yürütülebilecek yatırım işlerinin, taşınmazların kamulaştırılarak başkaları tarafından yürütülmesinde kamu yararı bulunmadığı ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI: 10/04/2020 tarihli Cumhurbaşkanı kararı ile …ada, … parsel sayılı taşınmazın kamulaştırılmasından vazgeçildiği, nihai olarak 13/05/2020 tarih ve 31126 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 12/05/2020 tarih ve 2523 sayılı Cumhurbaşkanı kararı ile dava konusu işlem yürürlükten kaldırıldığından davanın konusunun kalmadığı savunulmuştur.
+
+DANIŞTAY TETKİK HAKİMİ …'İN DÜŞÜNCESİ : Dava konusu edilen acele kamulaştırma kararının, 13/05/2020 tarih ve 31126 sayılı Resmi Gazetede yayımlanan 12/05/2020 tarih ve 2523 sayılı Cumhurbaşkanı Kararı ile yürürlükten kaldırıldığı anlaşıldığından konusu kalmayan dava hakkında karar verilmesine yer olmadığı kararı verilmesi gerektiği düşünülmektedir.
+
+DANIŞTAY SAVCISI ...'NUN DÜŞÜNCESİ:
+Çeşme Kültür ve Turizm Koruma ve Gelişim Bölgesinde kalan İzmir ili, Urla ilçesi, … Mahallesi, …ada, … parsel ile … ada, … parsel sayılı taşınmazları kapsayan alanın acele kamulaştırılmasına dair 24.01.2020 tarihli, 2054 sayılı Cumhurbaşkanı Kararının iptali istenilmektedir.
+Dava konusu edilen acele kamulaştırma kararının,12.05.2020 tarihli, 2523 sayılı Cumhurbaşkanı kararı ile yürürlükten kaldırıldığı anlaşıldığından, karar verilmesine yer olmadığına karar verilmesinin uygun olacağı düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Altıncı Dairesince Tetkik Hakiminin açıklamaları dinlendikten ve 2577 sayılı İdari Yargılama Usulü Kanununun 20/A maddesi uyarınca dosyadaki belgeler incelendikten sonra işin gereği görüşüldü :
+
+İNCELEME VE GEREKÇE :
+
+MADDİ OLAY : Uyuşmazlığa konu taşınmazın bulunduğu alan, 13/09/2019 tarih ve 30887 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 12/09/2019 tarih ve 1532 sayılı Cumhurbaşkanı Kararı ile Çeşme Kültür ve Turizm Koruma ve Gelişim Bölgesi ilan edilmiş, buna istinaden dava konusu edilen Cumhurbaşkanı Kararı kabul edilerek alanın acele kamulaştırılmasına karar verilmesi üzerine bakılan dava açılmıştır.
+Daha sonra dava konusu acele kamulaştırma kararı 13/05/2020 tarih ve 31126 sayılı Resmi Gazetede yayımlanan 12/05/2020 tarih ve 2523 sayılı Cumhurbaşkanı kararı ile yürürlükten kaldırılmıştır.
+
+İLGİLİ MEVZUAT : 2942 sayılı Kamulaştırma Kanununun "Acele kamulaştırma" başlıklı 27. maddesinde, 3634 sayılı Milli Müdafaa Mükellefiyeti Kanununun uygulanmasında yurt savunması ihtiyacına veya aceleliğine Cumhurbaşkanınca karar alınacak hallerde veya özel kanunlarla öngörülen olağanüstü durumlarda gerekli olan taşınmaz malların kamulaştırılmasında kıymet takdiri dışındaki işlemler sonradan tamamlanmak üzere ilgili idarenin istemi ile mahkemece yedi gün içinde o taşınmaz malın 10. madde esasları dairesinde ve 15. madde uyarınca seçilecek bilirkişilerce tespit edilecek değeri, idare tarafından mal sahibi adına 10. maddeye göre yapılacak davetiye ve ilanda belirtilen bankaya yatırılarak o taşınmaz mala el konulabileceği, hükmüne yer verilmiştir.
+
+HUKUKİ DEĞERLENDİRME :
+Uyuşmazlıkta, dava konusu edilen acele kamulaştırma kararının, 13/05/2020 tarih ve 31126 sayılı Resmi Gazetede yayımlanan 12/05/2020 tarih ve 2523 sayılı Cumhurbaşkanı kararı ile yürürlükten kaldırıldığı anlaşılmıştır.
+Bu itibarla, konusu kalmayan dava hakkında karar verilmesine yer olmadığı sonucuna varılmıştır.
+
+KARAR SONUCU:
+Açıklanan nedenlerle;
+1.DAVA HAKKINDA KARAR VERİLMESİNE YER OLMADIĞINA,
+2.Ayrıntısı aşağıda gösterilen toplam …-TL
+yargılama giderinin davalı idarelerden alınarak davacıya verilmesine,
+3. Posta gideri avansından artan tutarın kararın kesinleşmesinden sonra davacının göstereceği hesap numarasına iadesine,
+4. Bu kararın tebliğ tarihini izleyen 15 gün (onbeş) içerisinde Danıştay Dava Daireleri Kuruluna temyiz yolu açık olmak üzere, 03/02/2021 tarihinde oy birliğiyle karar verildi.
