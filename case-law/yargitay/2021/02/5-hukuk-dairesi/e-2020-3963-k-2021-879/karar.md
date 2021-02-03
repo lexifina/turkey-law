@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2020/3963 E. , 2021/879 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın reddine ilişkin ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 4. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte ... 9. Asliye Hukuk Mahkemesinin 2018/137 E. - 2019/337 K. sayılı kararın Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın reddine ilişkin olarak verilen karara karşı, davacı idare vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 4. Hukuk Dairesince esastan reddine karar verilmiş olup; karar davacı idare vekilince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle ... Bölge Adliye Mahkemesi 4. Hukuk Dairesinin esastan ret kararı kaldırıldıktan sonra, ... 9. Asliye Hukuk Mahkemesinin 2018/137Esas – 2019/337 Karar sayılı kararının incelenmesinde;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; 2942 sayılı Kamulaştırma Kanunu’nun 10/8. maddesi uyarınca verilen süreler içinde mahkemece tespit edilen bedelin depo edilmemesi nedeniyle davanın reddine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Acele el koyma kararı ile tespit edilen ve davacı idarece bankaya bloke edilen kamulaştırma bedeli davalıya ödenmiş ise davalıdan faizsiz olarak tahsili ile davacı idareye verilmesine, ödenmemiş ise idareye iadesine karar verilmesi gerektiğinin düşünülmemesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+... 9. Asliye Hukuk Mahkemesinin 2018/137Esas – 2019/337 Karar sayılı ilamının hüküm fıkrasına ayrı bir bent olarak (Acele el koyma kararı ile tespit edilen 194.649.32-TL bedel davalıya ödenmiş ise davalıdan faizsiz olarak tahsili ile davacı idareye verilmesine, ödenmemiş ise idareye iadesine) ibaresinin eklenmesine,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi'ne GÖNDERİLMESİNE, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 03/02/2021 gününde oybirliğiyle karar verildi.
