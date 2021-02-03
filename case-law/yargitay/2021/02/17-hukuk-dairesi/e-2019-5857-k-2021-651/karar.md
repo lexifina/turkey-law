@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2019/5857 E. , 2021/651 K.
+
+"İçtihat Metni" Davacılar... ve ... ile davalı...Sigorta A.Ş. arasındaki dava hakkında, Ankara 9. Asliye Ticaret Mahkemesi'nden verilen,14/07/2016 tarihli, 2013/793 Esas ve 2016/460 Karar sayılı kararın Dairemizin 17.06.2019 gün, 2016/18019 E.ve 2019/7670 K. sayılı ilamı ile bozulmasına karar verilmiş olup, süresi içinde davacılar vekili ile davalı vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre; 6100 sayılı HMK'nun geçici 3. maddesinin 2. fıkrası delaletiyle, 1086 sayılı HUMK'nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan,davacılar vekili ve davalı vekilinin karar düzeltme istemlerinin REDDİNE; aynı Yasanın 442. maddesi uyarınca 520,95 TL para cezasının davacılar ve davalıdan ayrı ayrı alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 31,10'er TL kalan red harçlarının karar düzeltme isteyen davacılar ve davalıdan ayrı ayrı alınmasına 03/02/2021 tarihinde oybirliğiyle karar verildi.
