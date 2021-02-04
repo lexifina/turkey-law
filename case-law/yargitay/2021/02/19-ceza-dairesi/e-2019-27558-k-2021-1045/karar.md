@@ -1,0 +1,16 @@
+19. Ceza Dairesi 2019/27558 E. , 2021/1045 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5187 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca temyiz sebepleri yerinde görülmemiştir.
+Ancak;
+Takvim Gazetesinin 23/03/2014 tarihli nüshasının 1, 12 ve 13. sayfalarında yayınlanan "İşte Hocanın Montaj Üssü" başlıklı habere karşı ... ve ... vekili tarafından yapılan cevap ve düzeltme metninin yayınlanması talebinin kabulüne dair İstanbul Anadolu 6. Sulh Ceza Mahkemesi’nin 16/04/2014 tarihli ve 2014/231 değişik iş sayılı kararına karşı yapılan itirazın reddine ilişkin İstanbul Anadolu 2. Asliye Ceza Mahkemesi’nin 05/05/2014 tarihli ve 2014/228 değişik iş sayılı kararı aleyhine Adalet Bakanlığı’nın 31/08/2015 gün ve 57203 sayılı kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığının 14/09/2015 gün ve KYB.2015-305315 sayılı ihbarnamesi üzerine Dairemize gönderilmekle, Dairemizin 2015/17811 Esas, 2016/18949 Karar numaralı ilamı ile 01/06/2016 tarihinde, Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemi yerinde görülerek İstanbul Anadolu 2. Asliye Ceza Mahkemesi’nin 05/05/2014 tarihli ve 2014/228 değişik iş sayılı kararının CMK’ nin 309/4-d maddesi uyarınca bozulmasına ve cevap ve düzeltme yazısının yayımlanmamasına karar verilmekle atılı suçun unsurları oluşmadığından sanıkların beraatlerine karar verilmesinde zorunluluk bulunması,
+Kabule göre de,
+Dairemizin 28.09.2020 tarihli 2020/1515 E. 2020/11589 K. sayılı kararında gerekçeleri belirtildiği üzere;
+Basit yargılama usulüne dair esasları düzenleyen ve hükümden sonra (24.10.2019 tarihinde) yürürlüğe giren 7188 sayılı Kanunla değişik 5271 sayılı "basit yargılama usulü" başlıklı CMK'nin 251/3. maddesinin sadece bir usul hükmü olmadığı, aynı zamanda maddi ceza hukukuna dair bir hüküm olduğu, bu nedenle basit yargılama usulünün yürürlük tarihini gösteren Geçici 5/(1)-d. maddesinde yazılı "hükme bağlanmış veya kesinleşmiş dosyalar yönünden" kısmının Anayasa ve uluslararası sözleşme metinlerinde düzenlenen "suç ve cezaların kanuniliği" ve "lehe kanun" ilkelerine aykırı olduğu, Anayasa'ya ve tarafı olduğumuz temel haklara dair uluslararası sözleşmelere (ve özellikle AİHS'ye) aykırı bu durumun Yüksek Yargıtay tarafından dikkate alınması gerektiği anlaşılmakla,
+Mahkemece sanık lehine sonuç doğurabilecek nitelikteki "basit yargılama usulünün" uygulanma şartları yönünden sanığın hukuki durumunun yeniden değerlendirilmesi mecburiyeti,
+Kanuna aykırı ve sanıklar müdafilerinin temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKÜMLERİN , tebliğnameye uygun olarak 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 04/02/2021 tarihinde oy birliğiyle karar verildi.
