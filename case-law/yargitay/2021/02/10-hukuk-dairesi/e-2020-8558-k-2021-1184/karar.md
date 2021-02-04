@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2020/8558 E. , 2021/1184 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, iş kazası sonucu sürekli işgöremezlik durumuna giren sigortalıya bağlanan peşin değerli gelirlerin ve yapılan masraf ve ödemelerin 5510 sayılı Yasanın 21. ve 23. maddeleri uyarınca rücuan tazmini istemine ilişkindir.
+Mahkemece, bozmaya uyularak ilâmında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalılar avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Kararı temyiz eden ve ortak avukatla temsil edilen davalılar arasında zorunlu dava arkadaşlığı bulunmadığından, kararı temyiz eden her bir davalı adına ayrı ayrı temyiz başvuru harcı ve nispi temyiz karar harcının yatırılması gerekirken, Av. ... tarafından üç davalı adına eksik temyiz karar harcı ve temyiz başvuru harcı yatırıldığı anlaşılmaktadır.
+6100 sayılı Hukuk Muhakemesi Kanunu'nun Geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 434. maddesi ile ilgili 25.01.1985 gün ve 5/1 sayılı İçtihadı Birleştirme Kararı hükmü gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin eksik ödenmiş veya hiç ödenmemiş olduğunun sonradan anlaşılmış bulunması halinde, karar veren Hakim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği hâlde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir.
+Davada ise, yukarıda sözü edilen yasa ve İçtihadı Birleştirme Kararı hükmüne aykırı olarak hükmü temyiz eden davalılar vekili tarafından temyiz dilekçesinin verildiği sırada ve yasal temyiz süresi içerisinde, her bir davalı adına ayrı ayrı nispi temyiz karar harcı ile başvuru harcı yatırılması gerekirken, tek temyiz yoluna başvuru harcı ve nispi temyiz karar harcı yatırıldığı, gerekli harç ve giderlerin tamamının ödenmediği anlaşılmaktadır. Böyle olunca da;
+(a) Hukuk Usulü Muhakemeleri Kanununun anılan maddesinde öngörülen prosedür işletildikten,
+(b) Tüm davalılar adına başvurma ve nispi temyiz harcının yatırılmaması halinde temyiz harcının hangi davalı adına yatırıldığı tespit edildikten sonra,
+(c) Adına temyiz harcı yatırılmayan davalı/davalılar yönünden temyiz dilekçesinin reddi yönüne gidilirse ilgili ek kararın davalılar vekiline tebliğ edilerek temyiz süresi geçtikten, temyizin süresinde yapıldığı sonucuna varıldığı takdirde doğrudan iade edilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 04.02.2021 gününde oybirliğiyle karar verildi.
