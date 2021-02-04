@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2020/6605 E. , 2021/998 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasındaki tapu kaydının mahkeme kararı ile iptali nedeniyle uğranılan zararın TMK'nun 1007.maddesi uyarınca tazmini davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalı Hazine vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 6. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte ... 2. Asliye Hukuk Mahkemesinin 2019/72 E. - 2019/300 K. sayılı kararının Yargıtay'ca incelenmesi davalı Hazine vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, tapu kaydının mahkeme kararı ile iptali nedeniyle uğranılan zararın TMK'nun 1007.maddesi uyarınca tazmini istemine ilişkindir.
+İlk derece mahkemesince davanın kısmen kabulüne ilişkin olarak verilen karara karşı, davalı Hazine vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 6. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, davalı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; davacının, adına kayıtlı bulunan taşınmazının tapu kaydının iptaline ilişkin mahkeme kararının kesinleşmesinden itibaren 10 yıllık zamanaşımı süresi içerisinde eldeki davayı açmasında ve arazi niteliğindeki ... ili, Merkez ilçesi, ... köyü, 133 ada 13 parsel sayılı taşınmaza net geliri esas alınarak değer biçilmesinde ve taşınmazın gerçek bedelinin TMK'nun 1007. maddesi gereğince davalı Hazineden tahsiline karar verilmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı Hazine vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, davalı idare harçtan muaf olduğundan harç alınmamasına, 04/02/2021 gününde oybirliğiyle karar verildi.
