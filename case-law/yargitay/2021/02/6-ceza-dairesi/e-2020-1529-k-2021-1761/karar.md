@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2020/1529 E. , 2021/1761 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli yağma
+HÜKÜMLER : İstinaf başvurusunun esastan reddine
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5271 sayılı CMK'nin 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek, katılan vekilinin temyiz itirazlarının, iddia makamının mütalaasına karşı beyanda bulunmak için makul sürenin verilmediğine ve Aile ve Sosyal Politikalar Bakanlığının davaya dahil edilmediğine yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Katılan vekilinin Aile ve Sosyal Politikalar Bakanlığının davaya dahil edilmediğine yönelik temyiz itirazının bu talep yönünden ihbar yükümlülüğü bulunmadığından reddine, ancak katılan vekilinin iddia makamının mütalaasına karşı beyanda bulunmak için süre talep ettiği, mahkemenin de bu talebe karşılık bir günlük süre verdiği dosya kapsamından anlaşılmakla, makul sürenin verilmemesinin usul hükümlerine aykırılık oluşturacağı gözetilmeden, yargılamaya devam edilerek yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin açıklanan nedenle isteme aykırı olarak BOZULMASINA, CMK’nın 304/2-a maddesi gereğince dosyanın gereğinin ifası için Antalya Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmesine, 04/02/2021 tarihinde oy birliğiyle karar verildi
