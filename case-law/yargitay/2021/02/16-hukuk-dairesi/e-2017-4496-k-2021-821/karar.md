@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2017/4496 E. , 2021/821 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+...
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Davacı ..., ...,... Mahallesi çalışma alanında bulunan ve kadastro sırasında tespit harici bırakılan taşınmaz bölümü hakkında, Şanlıurfa 1.Asliye Hukuk Mahkemesi'nin 2008/550 Esas, 2011/749 Karar sayılı dosyası ile tescil davası açıldığını, aktif husumet yokluğu nedeniyle davanın reddedildiğini belirterek, çekişmeli bölümün Hazine adına tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, Şanlıurfa 1. Asliye Hukuk Mahkemesi’nin 2008/550 Esas sayılı dosyada bulunan 18.07.2011 tarihli bilirkişi raporunda (A), (B) ve (C) harfleri ile gösterilen taşınmaz bölümlerinin Hazine adına tesciline karar verilmiş; hüküm, davalılar ... ve ... vekilleri tarafından temyiz edilmiştir.
+Dava, 4721 sayılı TMK'nın 713/1, 3402 sayılı Kadastro Kanunu'nun 14 ve 17. maddelerine dayalı olarak açılan tapusuz taşınmazın tescili isteğine ilişkindir. Kadastroca tescil harici bırakılan yerler için açılan tescil davalarında TMK’nın 713/4 ve 5. fıkraları gereğince keşif sonucu elde edilen bilirkişinin rapor ve krokisine göre gerekli ilanların yöntemine uygun bir biçimde yapılması, yasal 3 aylık sürenin dolmasının beklenilmesi ve ilanın yapıldığı gazete ile ilan tutanaklarının dosya arasına konulması gerekir.
+Mahkemece yasal ilanlar yapılmadan yazılı olduğu şekilde davanın esası hakkında karar verilmesi isabetsiz olup, temyiz itirazları açıklanan nedenlerle yerinde bulunduğundan kabulüyle hükmün BOZULMASINA, bozma nedenine göre sair hususların şimdilik incelenmesine yer olmadığına, peşin yatırılan temyiz karar harcının talep halinde temyiz edenlere ayrı ayrı iadesine, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 05.02.2021 gününde oybirliği ile karar verildi.
