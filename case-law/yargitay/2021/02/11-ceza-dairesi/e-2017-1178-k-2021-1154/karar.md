@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/1178 E. , 2021/1154 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Mahkumiyet
+
+Adli sicil kaydına göre mükerrir olan sanık hakkında 5237 sayılı TCK'nin 58. maddesi uyarınca tekerrür hükümlerinin uygulanmaması, aleyhe temyiz olmadığından bozma nedeni yapılmamış; Boğaziçi Grup Başkanlığı’nın 30.01.2014 tarih ve 2014/23 sayılı mütalasının 2011 ve 2012 takvim yıllarında sahte fatura düzenleme suçlarına ilişkin olduğu, İstanbul Cumhuriyet Başsavcılığı’nın 09.06.2014 tarihli 2014/21755 soruşturma ve 2014/29530 Esas sayılı iddianamesi ile sanık hakkında 2012 takvim yılında sahte fatura düzenleme suçundan kamu davasının açıldığının anlaşılması karşısında, 2011 takvim yılında sahte fatura düzenleme suçundan Cumhuriyet Başsavcılığınca işlem yapılması ve TCK’nin 53. maddesinin uygulanmasında Anayasa Mahkemesi’nin 08.10.2015 tarih, 2014/140 esas ve 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılama sürecindeki işlemlerin hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen görüşler ile delillerin gerekçeli kararda gösterilip tartışılarak değerlendirildiği, vicdanî kanının deliller ve dosyadaki bilgilerle uyumlu olarak kesin verilere dayandırıldığı, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, fiile uyan suç tipi ile yaptırımların doğru biçimde belirlenip uygulandığı, kurulan hükümlerde eleştiri dışında bir aykırılık bulunmadığı anlaşılmış; sanığın temyiz talepleri yerinde görülmediğinden, hükümlerin ONANMASINA, 08.02.2021 tarihinde oy birliğiyle karar verildi.
