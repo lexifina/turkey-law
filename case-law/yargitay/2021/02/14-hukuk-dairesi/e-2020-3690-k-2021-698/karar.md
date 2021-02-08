@@ -1,0 +1,19 @@
+14. Hukuk Dairesi 2020/3690 E. , 2021/698 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalı aleyhine 29/01/2015 gününde verilen dilekçe ile mirasın hükmen reddine talebi üzerine bozma ilamına uyularak yapılan duruşma sonunda; davanın kabulünle dair verilen 16/06/2020 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, mirasın hükmen reddi talebine ilişkindir.
+Davacı vekili, 20.12.2012 tarihinde vefat eden muris ...'nun terekesinin borca batık olduğunun tespiti ile mirasın hükmen reddine karar verilmesini istemiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne dair verilen 03/06/2015 tarih 2015/40 Esas 2015/197 Karar sayılı hükmün davalı vekili tarafından temyizi üzerine Dairemizin 22/01/2018 tarih 2016/9228 Esas 2018/510 Karar sayılı ilamı ile "...Terekeden ve tereke kapsamında bulunan murise ait T.C ... Bankası A.Ş. ... şubesi hesabından murisin ölüm tarihinden sonra 740,00 TL ve 9,00TL para çekildiği, ölüm tarihinden sonra gerçekleşen işlemleri ve bu işlemleri kimin yaptığı belirlenerek terekenin benimsenip benimsenmediği belirlenmeden yazılı şekilde karar verilmesi doğru görülmemiştir.
+Ayrıca, davacıların Av. ...'a verdiği vekaletnamede mirasın reddini içeren özel yetki bulunmadığından davacılar vekiline özel yetkiyi içeren vekaletname sunması için süre verilmesi ve bu eksikliğin tamamlattırılarak sonucuna göre hüküm kurulması gerekirken mahkemece belirtilen hususlar üzerinde durulmadan eksik inceleme ile yazılı şekilde karar verilmesi..." şeklindeki gerekçeler ile hüküm bozulmuştur.
+Mahkemece bozma ilamına uyularak yapılan yargılama sonucunda davanın kabulüne karar verilmiştir.
+Hüküm, davalı vekili tarafından temyiz edilmiştir.
+1-Yapılan yargılamaya, toplanan delillere ve dosya kapsamına göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Davalı vekilinin diğer temyiz itirazlarına gelince:
+Dava, TMK'nun 605/2. maddesi gereğince açılan mirasın hükmen reddi istemine ilişkindir. Ölüm tarihinde miras bırakanın ödemeden aczi açıkça belli veya resmen tespit edilmiş ise, miras reddedilmiş sayılır (TMK m. 605/2). Mirasçılar Türk Medeni Kanunu'nun 610. maddesinde yazılı aykırılık da bulunmadıkça yani zımnen mirası kabul etmiş duruma düşmüş olmadıkça her zaman murisin ödemeden aczinin tespitini isteyebilir.
+Mahkemece davanın niteliği gereği davalı-alacaklının, murisin terekesinin borca batık olduğunu bilmediği, bilmesinin mümkün olmadığı, yapılan yargılama sonrasında terekenin borca batık olup olmadığına karar verildiği göz önünde bulundurularak yargılama giderleri ve harçtan davalının değil davacının sorumlu tutulması, davacı lehine vekalet ücretine hükmedilmemesi gerekirken yazılı şekilde karar verilmesi doğru görülmemiş ise de, bu husus yeniden yargılama yapılmasını gerektirmediğinden Hukuk Usulü Muhakemeleri Kanununun 438/7 maddesi gereğince hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının reddine, 2. bent uyarınca hüküm fıkrasının 3 numaralı bendinin hüküm fıkrasından çıkarılarak yerine “Yargılama giderlerinin davacı üzerinde bırakılmasına,” ibarelerinin eklenmesi, hüküm fıkrasının 5 numaralı bendinin hüküm fıkrasından çıkarılarak yerine “Davacı lehine vekalet ücreti takdirine yer olmadığına,” ibarelerinin eklenmesi suretiyle düzeltilmesine, hükmün DÜZELTİLMİŞ ve DEĞİŞTİRİLMİŞ bu şekli ile ONANMASINA,
+kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 08.02.2021 tarihinde oy birliği ile karar verildi.Başkan
