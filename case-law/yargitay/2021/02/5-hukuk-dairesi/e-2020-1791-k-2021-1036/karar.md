@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2020/1791 E. , 2021/1036 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare ile davalı ... Telater vd. vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş, hüküm davacı idare ve davalı ... Telater vd. vekillerince temyiz edilmiştir.
+Arsa niteliğindeki ... ili, ... ilçesi, ... köyü 62 ve 63 parsel taşınmazlara emsal karşılaştırması yapılarak değer biçilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine, dava konusu taşınmazın davalılar adına olan tapu kaydının iptali ile yol olarak terkinine karar verilmesinde bir isabetsizlik görülmemiştir.
+Bu nedenle davacı idare vekilinin tüm, davalı ... Telater vd. vekilinin ise aşağıdaki bent dışındaki temyiz itirazları yerinde değildir. Şöyle ki;
+2942 sayılı Kamulaştırma Kanununun 10. maddesine 6459 sayılı yasanın 6. maddesi ile eklenen hüküm uyarınca, dava 4 aylık süre içinde sonuçlandırılamadığından Anayasa Mahkemesi’nin 19.12.2013 tarih ve 2013/817 başvuru numaralı 1. Bölüm kararı da göz önüne alınarak, acele el koyma kararından sonra davalılar adına bankaya bloke edilen miktarın tespit edilen kamulaştırma bedelinden mahsubundan sonra kalan fark bedele, bu sürenin bitim tarihi olan 29.11.2008 tarihinden 04.02.2014 olan karar tarihine kadar geçen süre için faiz işletilmesi gerektiğinden,
+Gerekçeli kararın hüküm fıkrasının 8 numaralı bendinde geçen (Kamulaştırma bedellerine) ibaresinin hükümden çıkartılmasına, yerine (Acele el koyma kararından sonra davalılar adına bankaya bloke edilen miktarın tespit edilen kamulaştırma bedelinden mahsubundan sonra kalan fark bedele 29.11.2008 tarihinden itibaren karar tarihine kadar geçen süre için yasal faiz uygulanmasına) cümlesinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davacı idare harçtan muaf olduğundan harç alınmamasına, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 08/02/2021 gününde oybirliğiyle karar verildi.
