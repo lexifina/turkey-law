@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2021/572 E. , 2021/930 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 16. HUKUK DAİRESİ
+
+Taraflar arasındaki davadan dolayı İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesi'nce verilen 20.11.2020 gün ve 2017/6338- 2020/1984 sayılı hükmün Yargıtay'ca incelenmesinin davalı-karşı davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+1-Davalı-karşı davacı vekilinin adli yardım talebi ile ilgili olarak yapılan incelemede; 6100 sayılı HMK'nın 334. maddesinde adli yardımdan yararlanabilecekler, gerçek şahıslar, kamuya yararlı dernek ve vakıflar olarak belirtilmiştir. Somut olayda hükmü temyiz eden davalı- karşı davacının şirket olması nedeniyle anılan yasa hükmü uyarınca adli yardımdan yararlanması mümkün görülmediğinden davalı-karşı davacı şirketin yapmış olduğu adli yardım talebinin de reddine karar vermek gerekmiştir.
+2-Davalı-karşı davacının kanun yoluna ilişkin adli yardım talebinin reddi nedeniyle, davalı-karşı davacı vekiline işbu adli yardım talebinin reddi kararının tebliği, bu karara itiraz süresinin beklenmesi, itiraz edilmediği veya itirazı reddedildiği taktirde 6100 sayılı HMK’nın 366. maddesi atfı ile 344. maddesi uyarınca peşin temyiz harcının ve dosyanın Yargıtay’a sevk giderinin ikmali için gerekli işlemler yapılmak üzere dava dosyasının yerel mahkemeye geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) no'lu bentte açıklanan nedenlerle davalı-karşı davacı vekilinin kanun yoluna ilişkin adli yardım talebinin REDDİNE, (2) no'lu bentte açıklanan nedenlerle dava dosyasının yerel mahkemesine GERİ ÇEVRİLMESİNE, 08.02.2021 tarihinde oybirliğiyle karar verildi.
