@@ -1,0 +1,21 @@
+7. Ceza Dairesi 2018/4638 E. , 2021/1693 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+MALEN SORUMLU : ...
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Malen Sorumlu vekilinin temyiz istemi üzerine yapılan incelemede;
+Araç sahibi ...'in talimatla alınan 28.01.2015 tarihli beyanında sanıktan şikayetçi olmadığını davaya katılmak istemediğini beyan etmiş olduğu anlaşıldığından vekilince yapılan vaki temyiz inceleme isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi gereğince REDDİNE,
+II) Sanığın temyiz isteminin incelenmesinde;
+Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Yasanın 61. maddesi ile 5607 sayılı Yasanın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içermesi, yine aynı Yasanın 62. maddesi ile değiştirilen 5607 sayılı Yasanın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nun 7. maddesi ve 7242 sayılı Yasanın 63. maddesi ile 5607 sayılı Yasaya eklenen geçici 12. maddenin 2. fıkrası gözetilerek ilgili hükümlerin yasal koşullarının oluşup oluşmadığının saptanması ve sonucuna göre uygulama yapma görevinin de yerel mahkemeye ait bulunması zorunluluğu,
+Kabule göre ;
+1. Sanık hakkında suç tarihinde yürürlükte bulunan ve 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasanın 89. maddesiyle değişik 5607 sayılı Yasanın 3/11-son cümle delaletiyle anılan Yasanın 3/5, 3/10. madde ve fıkraları gereğince uygulama yapılması gerektiği gözetilmeden yazılı şekilde hüküm tesisi,
+2. Hükmün gerekçe bölümünde suç tarihinde yürürlükte bulunmayan 6455 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/11. maddesi gereğince cezalandırılacağına karar verildiği halde hükümde 6545 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/11. maddesi gereğince sanığın cezalandırılmasına karar verilmesi suretiyle hükümde çelişki oluşturulması,
+3. Gün adli para cezası, paraya çevrilirken yasa maddesi gösterilmediği gibi, TCK'nun 61/8. maddesi uyarınca temel gün adli para cezası tayin edilip, artırım ve indirim nedenleri uygulandıktan sonra gün adli para cezasının paraya çevrilmesi gerektiği kuralının gözetilmemesi,
+4. Sanık hakkında hem hapis hem de adli para cezasına hükmedilmesi karşısında, TCK'nun 58. maddesinin uygulanmasında adli para cezalarında mükerrirlere özgü infaz rejimi uygulanmasına yasal olanak bulunmadığı halde hiçbir ayrım yapılmaksızın sanığın cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+5. Suçta kullanılan...plaka sayılı aracın malen sorumlu ...'e ait olduğu gibi, suça konu kaçak akaryakıtın, taşıma aracının yüküne göre miktar veya hacim bakımından tamamını veya ağırlıklı bölümünü oluşturmamaları, kaçak eşyanın değeri ile müsaderesine karar verilen nakil vasıtasının değeri göz önüne alındığında, müsaderesinin hakkaniyete aykırı olacağı, ayrıca malen sorumlu ...'in iyiniyetli olmadığına dair yeterli delil bulunmadığından nakil aracının söz konusu zulanın sökülerek iadesi yerine müsaderesine karar verilmesi,
+6. Dava konusu kaçak eşyanın 5607 sayılı Yasanın 13/1. maddesi yollamasıyla 5237 sayılı TCK'nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerekirken delalet maddesinin gösterilmemesi,
+7. Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle bir karar verilmesinin gerekmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 08/02/2021 tarihinde oy birliğiyle karar verildi.
