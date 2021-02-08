@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2020/1217 E. , 2021/490 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Samsun Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 16/02/2015 gününde verilen dilekçe ile öncelikle İİK'nun ilgili hükümleri uyarınca olmadığı takdirde TBK'na dayalı muvazaa nedeniyle haciz ve satış isteyebilme yetkisi verilmesinin istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 17/12/2018 günlü karara karşı bir kısım davalıların istinaf başvurusu üzerine yapılan incelemede; istinaf başvurusunun esastan reddine dair verilen 25/03/2019 günlü kararın ve temyiz isteminin reddine dair 16/04/2019 günlü ek kararın Yargıtayca incelenmesi davalılardan ... tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Hükmü temyiz eden tarafın temyiz istemi miktar itibariyle kesin olduğu gerekçesiyle reddedilmiştir. Bölge Adliye Mahkemesince bu yön belirlenmek suretiyle verilen temyiz isteminin reddine ilişkin kararda isabetsizlik bulunmamaktadır. Bu nedenle yerinde olmayan temyiz itirazlarının reddi ile temyiz isteminin reddine ilişkin ek kararın 6100 sayılı HMK'nın 370/1. maddesi uyarınca ONANMASINA, dosyanın ilk derece mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine gönderilmesine ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 08/02/2021 gününde kesin olarak oy birliğiyle karar verildi.
