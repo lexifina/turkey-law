@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 3. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara 3. Asliye Ticaret Mahkemesi",
+  "esas_no": "2020/390",
+  "karar_no": "2021/85",
+  "decision_date": "2021-02-08",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=637046400",
+  "source_id": "637046400",
+  "source_sha256": "86f2cea451f8a1becf2c467b0f0d90b4ed33ec24581913fe35a9c73b2fc67323",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:637046400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
