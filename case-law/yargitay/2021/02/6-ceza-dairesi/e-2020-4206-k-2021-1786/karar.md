@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2020/4206 E. , 2021/1786 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Bina içinde muhafaza altına alınmış olan eşya hakkında hırsızlık, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık hakkında mala zarar verme suçundan kurulan hükmün temyiz incelenmesinde; Sanığın eylemine uyan 5237 sayılı TCK'nın 151/1 maddesinde tanımlanan suç aynı Yasanın 66/1-e, 67/4. maddelerinde öngörülen 12 yıllık kesintili zamanaşımına bağlı olup, hükmün açıklanmasının geri bırakılmasına dair kararın kesinleştiği 21/05/2014 tarihi ile hükmün açıklanmasına sebep olan ikinci suçun işlendiği 20/11/2014 tarihleri arasında dava zamanaşımının durduğu da nazara alınarak suç tarihi olan 02/07/2007 tarihinden inceleme tarihine kadar bu sürenin geçmiş bulunması,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, 5271 sayılı CMK’nın 223/8. maddesi uyarınca sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE,
+II-Sanık hakkında hırsızlık suçundan kurulan hükmün temyiz incelenmesinde;
+Yargıtay incelemesine tabi olan ve kesinleşmesi halinde infaza verilecek hükmün, açıklanan hüküm olması karşısında; 5271 sayılı CMK'nın 230, 223. maddeleri gereğince kararın dayandığı tüm kanıtların, bu kanıtlara göre ulaşılan sonuçların, iddia, savunma, tanık anlatımları ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eyleminin ve yüklenen suçun unsurlarının nelerden ibaret olduğunun, hangi gerekçe ile hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması ve bu şekilde cezanın şahsileştirilmesi gerekirken, açıklanan ilkelere uyulmadan önceki karara yollama yapılmak suretiyle Anayasa'nın 141/3 ve 5271 sayılı CMK'nın 34, 230, 232, ve 289/1-g (1412 sayılı CMUK'un 308/7) maddelerine aykırı davranılarak hükmün gerekçesiz bırakılması,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazı bu bakımdan yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün açıklanan nedenle, 1412 sayılı CMUK’nun 321. maddesi uyarınca, tebliğnameye aykırı olarak BOZULMASINA, 08/02/2021 gününde oy birliğiyle karar verildi.
