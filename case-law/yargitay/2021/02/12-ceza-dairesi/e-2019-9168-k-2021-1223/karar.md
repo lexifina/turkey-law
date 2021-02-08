@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2019/9168 E. , 2021/1223 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 63, 53/6 maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+08.05.2019 tarihli keşif tutanağındaki imza eksikliklerinin mahallinde giderilebilir eksiklik olarak değerlendirildiğinden, tebliğnamede bu hususta bozma içeren görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemnin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre,
+Dosya içeriğine göre; olay tarihinde, saat 14:30 sıralarında sanık ...’nun sevk yönetimindeki otomobil ile yerleşim yerinde gündüz vakti orta ayırıcı ile bölünmüş yolda seyir halinde iken; olay mahalline geldiğinde istikametine göre sol taraftaki orta ayırıcı kısımdan yola girerek yer işaretleri ile belirlenmiş yaya geçidini kullanarak karşıya geçmeye çalışan yayaya yaya geçidi üzerinde çarpmasıyla, yaya ...'in hayatını kaybettiği olayda; taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle aynı Kanunun 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, tamamen kusurlu olarak meydana getirdiği kaza sonucunda bir kişinin ölmesine neden olan sanık hakkında, adalet ve hakkaniyet kuralları uyarınca cezada orantılılık ilkesi gözetilerek alt sınırdan uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde hüküm kurularak sanık hakkında eksik cezaya hükmolunması;
+Kanuna aykırı olup, katılan vekilinin ve sanık müdafinin temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 08.02.2021 tarihinde oy birliğiyle karar verildi.
