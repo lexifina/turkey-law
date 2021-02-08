@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2018/4000 E. , 2021/1529 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Sanıklar hakkında beraat, kaçak eşyalar ile tır çekici ve dorsenin müsaderesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Katılan Gümrük İdaresi vekilinin sanık ... hakkında kurulan beraat hükmüne yönelik temyiz isteminin incelenmesinde;
+UYAP'tan alınan güncellenmiş nüfus kayıt örneğine göre sanık ...' ın hüküm tarihinden sonra 17.11.2015 tarihinde vefat ettiği anlaşıldığından, 5237 sayılı TCK’nun 64. maddesi uyarınca sanık hakındaki kamu davasının ölüm nedeniyle düşürülmesine karar verilmesi zorunluluğu,
+Bozmayı gerektirmiş, katılan Gümrük İdaresi vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA,
+II-Katılan Gümrük İdaresi vekilinin sanıklar ..., ..., ..., ... ve ... hakkında kurulan beraat hükmüne yönelik temyiz isteminin incelenmesinde ise;
+1. Olay günü sanık ... Soydan'ın sevk ve idaresindeki, diğer sanık ...'nın ortağı olduğu... Uluslararası Taşımacılık Tic. Ltd. Şti. adına kayıtlı .... plaka sayılı tır çekici ve dorsesi ile Kapıkule gümrük sahasına geldiği, sanıklar ..., ... ve ...'ın yetkilisi oldukları ... Dericilik...Ltd.Şti adına işlem gören XT67286012 seri nolu tır karnesi muhteviyatı eşyayı taşıyan aracın şüphe ve risk kriterleri çerçevesinde yapılan X Ray taraması neticesinde; tır karnesi ve eki belgelerinde beyan edilmeyen, aracın içine görülmeyecek şekilde gizlenmiş, sanık ... tarafından Avusturya ülkesinden gönderilen, gümrüğe tabi "3 palette toplamda 3610 adet 1945 kg işlenmiş deri, 50 kg Tilki derisi ve 7 adet keçi derisi" ele geçirildiği cihetle, olayın oluş şekli ve suça konu eşyaların miktar itibarıyla ticari mahiyette olduğu gözetilmeksizin sanıkların atılı suçtan mahkumiyetleri yerine, özet beyan ile gümrük beyanı arasında uygunsuzluğun, eksiklik ya da fazlalığın bulunması halinde gümrük idaresi tarafından idari yaptırım uygulanabileceği şeklindeki oluşa uymayan gerekçe ile yazılı şekilde beraatlerine karar verilmesi,
+2. Dava konusu kaçak eşyaların 5607 sayılı Kanunun 13.maddesi delaletiyle TCK'nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerekirken, 4458 sayılı yasa gereğince işlem yapılmak üzere Kapıkule Gümrük Muhafaza Başmüdürlüğüne gönderilmesi gerektiği kabul edilerek, müsaderesine yer olmadığına karar verilmesi,
+Yasaya aykırı, katılan Gümrük İdaresi vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMK'nun 321. maddesi uyarınca BOZULMASINA, 08.02.2021 tarihinde oy birliğiyle karar verildi.
