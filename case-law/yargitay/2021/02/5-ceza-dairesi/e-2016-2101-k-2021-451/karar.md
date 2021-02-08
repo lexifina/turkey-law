@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2016/2101 E. , 2021/451 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma, icrai davranışla görevi kötüye kullanma
+HÜKÜM : Sanıkların eylemlerinin kül halinde hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğu kabulüyle mahkumiyet
+maahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Hükümlerden sonra 24/10/2019 tarihinde 30928 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanunun 26. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bentler arasında yer alan ve TCK'nın 155. maddesinin 2. fıkrasında tanımı yapılan hizmet nedeniyle güveni kötüye kullanma suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı Türk Ceza Kanununun 7/2. maddesi de gözetilerek, 6763 sayılı Kanunun 35. maddesi ile değişik CMK'nın 254. maddesi gereğince aynı Kanunun 253. maddesinde belirtilen esas ve usule göre uzlaştırma işlemlerinin yerine getirilmesi ile sonucuna göre sanıkların hukuki durumunun belirlenmesinde zorunluluk bulunması,
+5237 sayılı TCK'nın 51/1. maddesinde sadece hapis cezasının ertelenmesi kabul edildiği, hapis cezasından çevrilme adli para cezası ile doğrudan verilen gün adli para cezasının ertelenmesi mümkün olmadığı halde, infazda da tereddüt oluşturacak biçimde erteleme kararı verilmesi, Bozmayı gerektirmiş, katılan vekili ve sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA 08/02/2021 tarihinde oy birliğiyle karar verildi.
