@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2020/1138 E. , 2021/938 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 3. Asliye Ticaret Mahkemesince bozmaya uyularak verilen 15.10.2019 tarih ve 2019/351-2019/742 sayılı kararın Yargıtayca incelenmesinin davalı vekili tarafından istenildiği ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, taraflar arasında 24.07.2006 tarihinde "İşletme Hakkı Devir Sözleşmesi (İHDS)” akdedildiğini, anılan sözleşmenin üçüncü kişilerin hak iddialarını düzenleyen 7. maddesinde dağıtım faaliyetinin yürütülmesi amacıyla gerçekleştirilen iş ve işlemlerden kaynaklanan sorumluluğun dönemsel olarak paylaştırıldığını, anılan sözleşmeden önce dağıtım faaliyetlerin davalı tarafından yürütüldüğü sırada kaçak elektrik kullanma tutanağına istinaden düzenlenen kaçak elektrik faturası nedeniyle müvekkili aleyhine Çınar Asliye Hukuk Mahkemesi’nin 2006/76 esas sayılı dosyası ile menfi tespit ve istirdat davasının kısmen kabulüne karar verildiğini ve davaya istinaden müvekkilinin icra dosyasına 25.314,01 TL ödeme yaptığını ileri sürerek bu meblağın ödeme tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddine karar verilmesini talep etmiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılama sonucunda, davanın kabulüne, 25.314,01 TL'nin ödeme tarihi olan 05.02.2010 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 1.296,90 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, 08.02.2021 tarihinde oybirliğiyle karar verildi.
