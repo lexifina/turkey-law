@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2021/595 E. , 2021/947 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 14. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada İstanbul 11. Asliye Ticaret Mahkemesi'nce verilen 20.06.2018 tarih ve 2017/344 E- 2018/664 K. sayılı ek kararın davalı ... tarafından istinaf edilmesi üzerine, istinaf isteminin esastan reddine dair İstanbul Bölge Adliye Mahkemesi 14. Hukuk Dairesi'nce verilen 12.11.2020 tarih ve 2019/108 E- 2020/1181 K. sayılı kararın Yargıtay'ca incelenmesi davalı ... tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Dava, itirazın iptali istemine ilişkindir. İlk Derece Mahkemesince, davanın kabulüne karar verilmiştir. Davalı ... tarafından karara karşı istinaf kanun yoluna başvurulmuş, İlk Derece Mahkemesince 08/10/2018 tarihli ek karar ile muhtıraya rağmen eksik yatırılan istinaf karar harcının yatırılmaması sebebiyle istinaf isteminin yapılmamış sayılmasına karar verilmiştir. Davalı ... tarafından 08/10/2018 tarihli ek karara ilişkin yapılan istinaf başvurusu ise İlk Derece Mahkemesinin 30/10/2018 tarihli ek kararı ile süre yönünden reddedilmiştir.
+Karara karşı, davalı ... tarafından istinaf kanun yoluna başvurulmuştur.
+İstanbul Bölge Adliye Mahkemesi’nce, davalı ...’ün istinaf başvurusunun esastan reddine karar verilmiştir
+Kararı, davalı ... temyiz etmiştir.
+Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kuralları gözetildiğinde İlk Derece Mahkemesince verilen 30/10/2018 tarihli ek kararda bir isabetsizlik olmadığının anlaşılmasına göre yapılan istinaf başvurusunun HMK'nın 353/b-1 maddesi uyarınca Bölge Adliye Mahkemesince esastan reddine ilişkin kararın usul ve yasaya uygun olduğu kanısına varıldığından Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarda açıklanan nedenlerle, davalı ...’ün temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, aşağıda yazılı bakiye 4,90 TL temyiz ilam harcının temyiz eden davalı ...'den alınmasına,
+08.02.2021 tarihinde kesin olarak oybirliğiyle karar verildi.
