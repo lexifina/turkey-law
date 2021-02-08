@@ -1,0 +1,14 @@
+{
+  "court": "Samsun Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Samsun Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/835",
+  "karar_no": "2021/94",
+  "decision_date": "2021-02-08",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=883990100",
+  "source_id": "883990100",
+  "source_sha256": "f37b80dba478e21896b91d8887b9d3d6deae29d8b109e75b6cd6b5cceca933bb",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:883990100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
