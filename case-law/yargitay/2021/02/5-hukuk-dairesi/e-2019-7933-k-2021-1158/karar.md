@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2019/7933 E. , 2021/1158 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10.maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda; İlk Derece Mahkemesince (... 4. Asliye Hukuk Mahkemesi 2016/76 Esas–2017/196 Karar) davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare ve davalı ... vekilleri tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesinin 5. Hukuk Dairesince HMK’nun 353/1-b-1 maddesi uyarınca esastan reddine dair hükmün Yargıtayca incelenmesi davacı idare ve davalı ... vekilleri tarafından verilen dilekçeler ile istenilmiş; davalı ... vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 09/02/2021 günü temyiz eden davacı idare ve davalı ... vekillerinin yüzlerine karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden diğer davalının yokluğunda duruşmaya başlanarak sözlü açıklamalar da dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Bilirkişi kurulu raporunda münavebe ürünü olarak alınan buğday, dane mısır ve silajlık mısır ürünlerinin dekar başına verim miktarlarının İl/İlçe Tarım ve Orman Müdürlüklerinden, değerlendirme tarihi 2016 yılı dekar başına ayrıntılı üretim masrafları ile hasat dönemindeki ortalama topran kg satış fiyatlarının da ilgili resmi kuruluşlarıdan sorulduktan;
+Sonra, alınacak cevaplarla birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 09/02/2021 gününde oybirliğiyle karar verildi.
