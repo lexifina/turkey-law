@@ -1,0 +1,38 @@
+Danıştay 6. Daire Başkanlığı 2020/11146 E. , 2021/1513 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+ALTINCI DAİRE
+Esas No : 2020/11146
+Karar No : 2021/1513
+
+DAVACI : … Büyükşehir Belediye Başkanlığı
+VEKİLİ : Av. …
+
+DAVALILAR : 1-…
+2-… Bakanlığı … Başkanlığı
+
+DAVANIN ÖZETİ: Muğla ili, Bodrum ilçesi, … Mahallesi, … ada, …, …, …, …, …, …, …, …, … sayılı parsellere yönelik 1/100.000 ölçekli çevre düzeni planı, 1/25.000 ölçekli nazım imar planı, 1/5000 ölçekli koruma amaçlı nazım imar planı ile 1/1000 ölçekli koruma amaçlı uygulama imar planı değişikliğine ilişkin 21.08.2020 tarih ve 31220 sayılı Resmi Gazetede yayınlanan 20.08.2020 tarihli, 2836 sayılı Cumhurbaşkanı Kararının iptali ve yürütmenin durdurulması istenilmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Altıncı Dairesince Tetkik Hakimi …'ın raporu ile dosyadaki belgeler 2577 sayılı İdari Yargılama Usulü Kanununun 14. maddesi uyarınca incelendiktin sonra işin gereği görüşüldü:
+
+İNCELEME VE GEREKÇE :
+MADDİ OLAY :
+Dava, Muğla ili, Bodrum ilçesi, … Mahallesi, … ada …, …, …, …, …, …, …, …, … sayılı parsellere yönelik 1/100.000 ölçekli çevre düzeni planı, 1/25.000 ölçekli nazım imar planı, 1/5000 ölçekli koruma amaçlı nazım imar planı ile 1/1000 ölçekli koruma amaçlı uygulama imar planı değişikliğine ilişkin 21.08.2020 tarih ve 31220 sayılı Resmi Gazetede yayınlanan 20.08.2020 tarihli, 2836 sayılı Cumhurbaşkanı Kararına davacı idare tarafından askı süresi içinde yapılan itirazın zımnen reddine dair işlem ile zımni ret işlemine konu imar planlarının iptali istemiyle açılmıştır.
+İLGİLİ MEVZUAT:
+Anayasa'nın 40. maddesinin ikinci fıkrasında; Devletin, işlemlerinde, ilgili kişilerin hangi kanun yolları ve mercilere başvuracağını ve sürelerini belirtmek zorunda olduğu hükme bağlanmış, 125. maddesinin üçüncü fıkrasında da; 40. maddedeki düzenlemenin devamı niteliğinde, "İdari işlemlere karşı açılacak davalarda süre, yazılı bildirim tarihinden başlar." hükmüne yer verilmiştir.
+2577 sayılı İdari Yargılama Usulü Kanunu'nun "Dava açma süresi" başlıklı 7. maddesinin birinci fıkrasında, dava açma süresinin, özel kanunlarında ayrı süre gösterilmeyen hallerde Danıştay'da ve idare mahkemelerinde altmış gün olduğu; ikinci fıkrasında, bu sürenin, idari uyuşmazlıklarda yazılı bildirimin yapıldığı tarihi izleyen günden itibaren başlayacağı; dördüncü fıkrasında, ilanı gereken düzenleyici işlemlerde dava açma süresinin, ilan tarihini izleyen günden itibaren başlayacağı, "Üst Makamlara Başvurma" başlıklı 11. maddesinde ise ilgililer tarafından idari dava açılmadan önce, idari işlemin kaldırılması, geri alınması, değiştirilmesi veya yeni bir işlem yapılmasının üst makamdan, üst makam yoksa işlemi yapmış olan makamdan, idari dava açma süresi içinde istenebileceği, bu başvurunun işlemeye başlamış olan idari dava açma süresini durduracağı, altmış gün içinde bir cevap verilmezse isteğin reddedilmiş sayılacağı hususu kurala bağlanmıştır.
+Aynı Kanunu'nun 20/A maddesinde ise Özelleştirme Yüksek Kurulu kararlarına karşı açılacak davaların ivedi yargılama usulüne tabi olduğu, bu usulde dava açma süresinin 30 gün olduğu ve bu usule tabi işlemler bakımından Kanunun 11. maddesi hükümlerinin uygulanmayacağı öngörülmüştür.
+09/07/2018 tarihli, 30473 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 703 sayılı Kanun Hükmünde Kararnamenin 85. maddesinin 1. fıkrasının (e) bendi ile 4046 sayılı Özelleştirme Uygulamaları Hakkında Kanununun 3. maddesinin 1. fıkrası yürürlükten kaldırılarak Özelleştirme Yüksek Kurulunun hukuki varlığına son verilmişse de, aynı Kanun Hükmünde Kararnamenin 85. maddesinin 1. fıkrasının (f) bendi ile aynı Kanuna eklenen Geçici 29. madde ile bu Kanun Hükmünde Kararnamenin yürürlüğe girdiği tarihten itibaren Özelleştirme Yüksek Kurulunca görülmekte olan işlerin Cumhurbaşkanı veya yetkilendireceği makam tarafından sonuçlandırılacağı öngörülmüştür.
+Mevcut yasal durum itibariyle Özelleştirme Yüksek Kurulunca görülmekte olan işler Cumhurbaşkanı veya yetkilendireceği makam tarafından sonuçlandırılacağına göre, Cumhurbaşkanı tarafından bu kapsamda tesis edilen dava konusu imar planlarının onaylanması yolundaki karara karşı açılacak davanın da ivedi usulde görülmesi gerekmektedir.
+HUKUKİ DEĞERLENDİRME:
+İdari işlemlerin nitelikleri gereği yasalarda, genel dava açma süreleri dışında ayrı dava açma sürelerinin öngörülmüş olması halinde, idare tarafından idari işlemlerin nitelikleri ve tabi oldukları dava açma süreleri gösterilmedikçe özel dava açma sürelerinin işletilmesine olanak bulunmamaktadır.
+Öte yandan, davacıların, kendilerine bir bildirim yapılmadığı sürece 2577 sayılı Kanun'un 20/A maddesinde öngörülen ve özel bir yargılama niteliği taşıyan ivedi yargılama usulünü ve bu usule tâbi işlerde geçerli olan dava açma süresini bilmeleri mümkün değildir. Dolayısıyla ivedi yargılama usulüne tâbi olan bir işlemi öğrendiklerinde kaç gün içinde hangi merciye başvurulacağını ya da doğrudan dava açılıp açılamayacağını bilmeleri beklenemez.
+Bu doğrultuda, Anayasa’nın 40. maddesi hükmü uyarınca, özel dava açma süresine tabi olmasına rağmen, bu hususun idari işlemde açıklanmaması halinde, dava konusu idari işlemin tebliği tarihinden itibaren, özel dava açma süresinin değil, 60 günlük genel dava açma süresinin uygulanması gerekmektedir.
+Uyuşmazlık bu çerçevede ele alındığında, Hazine ve Maliye Bakanlığı Özelleştirme İdaresi Başkanlığı tarafından hazırlanan 20.08.2020 tarihli, 2836 sayılı Cumhurbaşkanlığı kararı ile onaylanan 1/100.000 ölçekli çevre düzeni planı, 1/25.000 ölçekli nazım imar planı, 1/5000 ölçekli koruma amaçlı nazım imar planı ile 1/1000 ölçekli koruma amaçlı uygulama imar planı değişikliği 2577 sayılı Kanun'un 20/A maddesinde öngörülen ivedi yargılama usulü kapsamında yapılmış olup, her ne kadar söz konusu maddede, 30 günlük özel dava açma süresi öngörülmüş ise de; Anayasa'nın 40. maddesi gereğince, kanunlarda özel başvuru yolu ve dava açma süresi öngörüldüğü hallerde bunun ilgililere açıkça ve ayrıca bildirilmesi gerektiği kuşkusuzdur.
+Uyuşmazlıkta dava konusu imar planları 11.09.2020-11.10.2020 tarihleri arasında askıya çıkarılmış, davacı tarafından askı süresi içerisinde 28.09.2020 tarihinde plana itiraz edilmiştir.
+Dava konusu imar planı değişiklikleri askıda ilan edilirken, söz konusu planların ivedi yargılama usulüne tabi olduğuna veya özel dava açma süresi bulunduğuna yönelik askı tutanağında herhangi bir açıklamaya yer verilmediği anlaşılmaktadır.
+Bu durumda bakılan davada, dava açma süresi değerlendirilirken, özel dava açma süresinin değil, 60 günlük genel dava açma süresinin gözetilmesinin yanı sıra ivedi yargılama usulüne tabi olan uyuşmazlıkta 2577 sayılı Kanun'un 11. madde hükmünün uygulanamayacağının dikkate alınması gerekmektedir.
+Yukarıda yer verilen açıklamalar doğrultusunda, söz konusu imar planlarına karşı, en son askı tarihinin son gününü izleyen 11.10.2020 tarihini izleyen günden itibaren işletilecek 60 günlük dava açma süresi içerisinde dava açılması gerekirken, 15.12.2020 tarihinde açılan davanın süre aşımı nedeniyle incelenme olanağı bulunmamaktadır.
+Açıklanan nedenlerle, davanın süreaşımı yönünden reddine, peşin alınan yargılama giderlerinin davacı üzerinde bırakılmasına, artan posta gideri avansının kararın kesinleşmesinden sonra davacıya iadesine, 2577 sayılı İdari Yargılama Usulü Kanununun 20/A maddesi uyarınca, bu kararın tebliğinden itibaren 15 gün içerisinde Danıştay Dava Daireleri Kuruluna temyiz yolu açık olmak üzere, 09/02/2021 tarihinde oybirliğiyle karar verildi.
