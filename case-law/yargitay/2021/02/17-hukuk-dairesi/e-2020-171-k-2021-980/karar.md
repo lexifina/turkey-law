@@ -1,0 +1,13 @@
+(Kapatılan)17. Hukuk Dairesi 2020/171 E. , 2021/980 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı İSKİ Genel Müdürlüğü vekili ve katılma yoluyla davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+
+Davacı vekili, müvekkili şirkete kasko sigortalı araçta meydana gelen 11.272,00 TL hasar bedelinin sigortalıya ödendiğini, yol üzerinde oluşan çukur ve aşınmalardan dolayı yol seviyesinin üstünde kalan rogar kapağına aracın alt kısımlarının çarpması sonucu hasar meydana geldiğini, yol bakım ve onarımından sorumlu kuruluşun yolun kusuruna ait işaretleme yapmadığını belirterek 11.272,00 TL.nin ödeme tarihinden işleyecek yasal faizi ile davalıdan tahsilini talep etmiş, 11.7.2011 tarihli ıslah dilekçesi ile talebini azaltarak 10.500,00 TL'nin davalıdan tahsilini istemiştir.
+Davalı vekili bu davanın idari yargı mahkemelerinin görevine girdiğini, kaza tarihinde olay mahalli ile ilgili bir arıza şikayetinin gelmediğini, yapılan kontrolde bahse konu rogar kapağının trafiği engelleyici durumda olmadığının görüldüğünü, yollarda meydana gelen çukur vs durumlar sonucu meydana gelen zararlardan belediyelerin sorumlu olduğunu, olayla zarar arasında illiyet bağı bulunmadığını, kusuru, hasarı kabul etmediğini, ıslahla talebin azaltılmasının kısmi feragat niteliğinde olduğunu belirterek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, toplanan deliller ve bilirkişi raporu ile Dairemiz bozma ilamına uyularak yapılan yargılama sonucunda davanın kısmen kabulü ile; 7.875,00 TL'nin 19/08/2010 tarihinden itibaren işleyecek yasal faizi
+ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm davalı vekili ve katılma yolu ile davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına; bozma ile kesinleşen yönlere ilşkin yeniden inceleme yapılmasının mümkün olmamasına, oluşa ve dosya kapsamına uygun olarak düzenlenen rapordaki kusur oranları ile zararın belirlenmesi için konusunda uzman bilirkişi tarafından düzenlenen raporun benimsenmesinde bir usulsüzlük görülmemesine ve bozmaya uygun karar verilmiş olmasına göre davacı ve davalı vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile hükmün ONANMASINA, aşağıda dökümü yazılı 1,30 TL kalan onama harcının temyiz eden davacıdan ve aşağıda dökümü yazılı 403,00 TL kalan onama harcının temyiz eden davalıdan alınmasına, 09/02/2021 gününde oybirliğiyle karar verildi.
