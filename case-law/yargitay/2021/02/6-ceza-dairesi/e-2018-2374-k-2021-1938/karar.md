@@ -1,0 +1,14 @@
+6. Ceza Dairesi 2018/2374 E. , 2021/1938 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Yağma, kişiyi hürriyetinden yoksun kılma
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5237 sayılı TCK'nin 53. maddesinin uygulaması yönünden, 24.11.2015 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren Anayasa Mahkemesi’nin 08.10.2015 gün, 2014/140-2015/85 Esas ve Karar sayılı kararın ve 15.04.2020 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7242 sayılı Yasanın 10. maddesinin infaz aşamasında gözetilmesi olanaklı kabul edilmiştir.
+Sanıkların birlikte el ve işbirliği içerisinde mağdura tabanca göstermek suretiyle yağma suçunu işledikleri anlaşılıp kabul edildiği ve buna göre uygulama yapıldığı halde, hükümde temel uygulama maddesinin 5237 sayılı TCK'nun 149/1 maddesinin (a), (c) bendinin yanında koşulları oluşmadığı halde (b) bendinin de yazılması yerinde düzeltilmesi olanaklı maddi hata olarak kabul edilmiştir.
+Yağma suçlarında soruşturma aşamasında etkin pişmanlık gösterilmesi halinde TCK 168. maddesinin 3. fıkrasının 1. cümlesi uyarınca, sanığa verilen cezadan 1/2 yerine 2/3 oranında indirim yapılmak suretiyle eksik ceza tayini aleyhe temyiz olmadığından, bozma nedeni yapılmamıştır.
+Dosya içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, uyulan bozmaya, gerekçeye ve Hakimler Kurulunun takdirine göre; suçun sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+T.C. Anayasasının 90. maddesinin son fıkrası ve Avrupa İnsan Hakları Sözleşmesi’nin 6/3-c maddesi ışığında, 5271 sayılı CMK'nın 150, 234 ve 239. maddeleri ile 5320 sayılı Yasanın 13. maddesine dayanılarak hazırlanan, Ceza Muhakemesi Kanunu Gereğince Müdafi ve Vekillerin Görevlendirilmeleri ile Yapılacak Ödemelerin Usul ve Esaslarına İlişkin Yönetmeliğin 8. maddesi gereğince, sanıktan, yargılandığı suç nedeniyle baro tarafından görevlendirilen zorunlu savunman ücretinin alınmasına hükmedilemeyeceği, bu ücretin Adalet Bakanlığı bütçesinde bu amaçla ayrılan ödenekten karşılanacağı gözetilmeden, yazılı şekilde zorunlu savunman ücretlerinin sanıklardan alınmasına karar verilmesi,
+Bozmayı gerektirmiş, sanıklar ..., ..., ... müdafilerinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle isteme aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, hükmün yargılama giderleri ile ilgili fıkrasından “sanıklar için atanan zorunlu savunman ücretlerinin” çıkartılması suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 09.02.2021 tarihinde oybirliğiyle karar verildi.
