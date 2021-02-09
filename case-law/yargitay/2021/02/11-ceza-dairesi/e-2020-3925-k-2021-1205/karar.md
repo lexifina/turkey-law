@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2020/3925 E. , 2021/1205 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belge gizleme, sahte fatura düzenleme, sahte fatura kullanma
+HÜKÜM : Mahkumiyet, beraat
+
+Sanık ...’a yüklenen “defter ve belge gizleme”, sanıklar ... ve ...’na yüklenen “sahte fatura kullanma” suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibarıyla 5237 sayılı Kanun'un 66/1-e maddesinde öngörülen 8 yıllık asli dava zamanaşımının, son kesici işlem olan ...’un sorgusunun yapıldığı 21.07.2010, sanık ...’nun sorgusunun yapıldığı 29.07.2010 tarihlerinden; sanık ...’a yüklenen "2007 ve 2008 takvim yıllarında sahte fatura düzenleme" suçlarının 213 sayılı VUK'nin 359/b-1. maddesinde öngörülen cezasının üst sınırına göre 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının en aleyhe kabulle 31.12.2007 ve 31.12.2008 olan suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık ...’un ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesindeki yetkiye dayanılarak sanıklar hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 09.02.2021 tarihinde oy birliğiyle karar verildi.
