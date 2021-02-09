@@ -1,0 +1,17 @@
+1. Ceza Dairesi 2021/530 E. , 2021/700 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama
+HÜKÜMLER : Mahkumiyet
+TEMYİZ EDENLER : Sanık ..., katılan vekili
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanıklar hakkında katılan ...’yi kasten yaralama suçundan kurulan mahkumiyet hükümlerine yönelik temyiz istemlerinin incelenmesinde:
+Sanıklar hakkında kasti suçtan hapis cezasına mahkumiyetlerinin kanuni sonucu olarak uygulanmasına karar verilen hak yoksunlukları yönünden, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık ...’in ve katılan vekilinin temyiz sebeplerinin reddiyle hükümlerin isteme uygun olarak ONANMASINA,
+2) Sanık ... hakkında müşteki ...’yı kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde:
+a) Suç tarihinde sanığın eylemi sonucu müşteki hakkında düzenlenen ... Devlet Hastanesinin 02/06/2014 tarih ve 6377 sayılı genel adli muayene raporunda “solda skapula medial kenarda en büyüğü yaklaşık 2 cm olan 3 adet kesi mevcut (toraksa nafiz olduğu düşünülen)” olduğunun ve sol pnömotoraks bulguları işaret edilerek yaralanmanın yaşamsal tehlike oluşturduğunun bildirildiği, ancak tespit edilen yaralanmaların hangisinin yaşamsal tehlikeye neden olduğu belirtilmediği anlaşılmakla, müştekiye ait tüm tedavi evrakları, hasta müşahede kağıtları, geçici ve kesin raporlar, varsa film ve grafilerin celp edilip kül halinde en yakın Adli Tıp Şube Müdürlüğüne gönderilerek tespit edilen bulguların hangisinin ya da hangilerinin ayrı ayrı yaşamsal tehlikeye neden olduğu hususunda duraksamaya yer vermeyecek şekilde kat’i rapor aldırıldıktan sonra, birden fazla darbenin hayati tehlikeye neden olması halinde, sanığın hedef aldığı vücut bölgesi, yara yeri ve niteliği, kullanılan aletin elverişliliği birlikte dikkate alınarak sanığın eyleminin "öldürmeye teşebbüs" suçunun unsurlarını oluşturması ihtimali nedeniyle görev hususu da düşünülerek sanığın hukuki durumunun değerlendirilmesi gerekirken eksik kovuşturma ile yazılı şekilde hüküm kurulması,
+Kabul ve uygulamaya göre;
+b) Kasti suçtan verilen hapis cezasına mahkumiyetin kanuni sonucu olarak, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ceza miktarı açısından CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınmasına, 09/02/2021 tarihinde oy birliğiyle karar verildi.
