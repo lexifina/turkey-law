@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "13. Daire",
+  "chamber_as_listed": "13. Daire",
+  "esas_no": "2020/1802",
+  "karar_no": "2021/378",
+  "decision_date": "2021-02-09",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=783448100",
+  "source_id": "783448100",
+  "source_sha256": "1e1b0f3d771e0aec6030ee3e259b79963ddba3f4ad0d3c6284c3d744cfb42135",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:783448100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
