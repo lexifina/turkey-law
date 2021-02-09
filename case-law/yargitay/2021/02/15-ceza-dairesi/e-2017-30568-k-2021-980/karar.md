@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/30568 E. , 2021/980 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜM : CYY'nin 223/2-c maddesi gereğince beraat
+
+Nitelikli dolandırıcılık suçundan sanıkların beraatine ilişkin hükümler, O yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Suça konu Kuveyt Türk Katılım Bankası Şubesi’ne ait 30/10/2012 keşide tarihli, 0081057 seri numaralı, 200,000,00 TL bedelli çek ticari ilişki nedeniyle mağdurun eline geçtiği, çekin bankaya ibrazında çek üzerindeki imzanın keşideci sanık ...'e ait olmadığından çekte belirtilen miktarın banka tarafından mağdura ödenmediği, suça konu çekin boş olarak sanık ... tarafından herhangi bir vekaletname olmaksızın kullanılması amacı ile sanık ...'ye verildiği, sanık ...'nin de almış olduğu otomobil karşılığında çeki sanık ... yerine keşide ederek... isimli cirantaya verdiği, bu suretle sanıkların birlikte hareket ederek üzerlerine atılı nitelikli dolandırıcılık suçunu işlediklerinin iddia edildiği olayda; sanıkların savunması, mağdur beyanı ve tüm dosya kapsamına göre suça konu çekin mağdur ve sanıkların bilgisi dahilinde keşide edilerek önceden doğan borç nedeniyle mağdura verildiği, olayda dolandırıcılık suçu yönünden hileli ve aldatıcı mahiyette bir hareketin bulunmadığı, atılı suçun yasal unsurlarının oluşmadığı gerekçesine dayanan mahkemenin beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, sanıklara atılı suçun unsurlarının oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, O yer Cumhuriyet savcısının atılı suçun sübut bulduğuna ilişkin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 09/02/2021 tarihinde oybirliğiyle karar verildi.
