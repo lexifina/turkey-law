@@ -1,0 +1,17 @@
+5. Hukuk Dairesi 2019/8308 E. , 2021/1159 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusunun kabulü ile ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince HMK'nun 353/1-b-3 maddesi uyarınca yeniden esas hakkında hüküm kurulmasına ilişkin yukarıda gün ve sayıları yazılı kararının Yargıtayca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş; davalılar vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 09/02/2021 günü temyiz eden Hazine vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davalılar vekilinin yokluğunda duruşmaya başlanarak Hazine vekilinin sözlü açıklamaları dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekilinin istinaf başvurusunun kabulü ile ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince HMK’nun 353/1-b-3 maddesi uyarınca yeniden esas hakkında hüküm kurulmasına dair verilen karar taraf vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; ilk derece mahkemesince verilen karara karşı davacı idare vekilince yapılan istinaf başvurusunun kabulü ile ... 11. Asliye Hukuk Mahkemesinin 2017/208- 2018/185 E/K. sayılı kararını ortadan kaldırılarak, arsa niteliğindeki ... ili, ... ilçesi, ... Mahallesi, 53 ada 39 parsel sayılı taşınmazın zeminine 2942 sayılı KamulaştırmaKanununun1/1 ./..
+maddesi uyarınca emsalin üstün ve eksik yönleri belirlenip kıyaslaması yapılarak ve emsalin satış tarihini düzeltilerek yeniden hesaplama yapılmak suretiyle; üzerindeki ağaçlara ise yaş cins ve nevilerine göre maktuen değer biçilmesinde, 6100 sayılı HMK'nun 353/1-b-3 maddesi uyarınca yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Bu itibarla davacı idare vekilinin temyiz itirazları yerinde değildir.
+Davalılar vekilinin temyiz itirazlarının incelenmesine gelince;
+Avrupa İnsan Hakları Mahkemesinin 12055/17 numaralı başvuru sonucu verilen 23.10.2018 tarihli kararı ve Anayasa Mahkemesinin 2016/9364 başvuru numaralı, 01.06.2019 gün 30791 sayılı Resmi Gazete'de yayımlanan kararı da göz önüne alınarak, davanın niteliği gereği davacı idare lehine vekalet ücretine hükmedilmemesi gerektiğinin düşünülmemesi,
+Doğru değilse de; bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+... Bölge Adliye Mahkemesi 5. Hukuk Dairesinin 03.04.2019 tarih ve 2018/1356-2019/504 E/K sayılı karar ilamının hüküm fıkrasının;
+(8) numaralı fıkrasının hükümden çıkartılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davacı idare harçtan muaf olduğundan harç alınmasına yer olmadığına, davalılardan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 09/02/2021 gününde oybirliğiyle karar verildi.
