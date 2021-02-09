@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2020/4202 E. , 2021/1745 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere, aracın müsaderesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihinin 28/05/2005 olduğu, sanığın eyleminin 4926 sayılı Yasa kapsamında kaldığı, 5271 sayılı CMK'nun 231/8-c maddesi uyarınca hükmün açıklanmasının geri bırakılması kararının kesinleştiği 13/07/2011 tarihinden itibaren denetim süresi içinde işlenen 01/07/2013 tarihli suça kadar zamanaşımı süresinin durduğu, 01/07/2013 tarihli suçun işlenmesiyle zamanaşımı süresinin işlemeye devam ettiği gözetildiğinde, denetim süresinin başladığı tarihle 2. suçun işlendiği tarih arasında geçen süre de dikkate alınarak zamanaşımını kesen son işlemin bozma öncesi kurulan 20/04/2007 tarihli mahkumiyet kararı olduğu, karar tarihinden itibaren asli dava zamanaşımının bozma sonrası kurulan 01/12/2015 tarihli hükümden önce tamamlanmış bulunduğu gözetilmeden yargılamaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafii ve katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4, 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, ele geçirilen kaçak eşyanın 5607 sayılı Yasanın 13/1. maddesi yollamasıyla TCK'nun 54/4. maddesi gereğince MÜSADERESİNE, 47 ND 065 plakalı nakil aracının sahibine İADESİNE, şerh konulmuş ise araç üzerindeki şerhin kaldırılmasına, teminat alınmış ise teminatın İADESİNE, 09/02/2021 tarihinde oy birliğiyle karar verildi.
