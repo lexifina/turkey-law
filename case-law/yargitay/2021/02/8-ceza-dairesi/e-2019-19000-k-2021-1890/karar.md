@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2019/19000 E. , 2021/1890 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Beraat
+
+Gereği görüşülüp düşünüldü:
+Sanığa ait evde kolluk kuvvetleri tarafından yapılan aramada, 6136 sayılı Kanun kapsamında olmayan arızalı durumda tadil edilmiş kurusıkı tabanca, şarjör ve 6136 sayılı Kanun kapsamında, yasak nitelikte ve vahim olmayan 2 adet fişek bulunduğu anlaşılmakla, sanık hakkında eylemine uyan 6136 sayılı Kanun'un 13/4. madde ve fıkrası yerine yazılı şekilde beraatine hükmedilmesi yasaya aykırı olup,
+Hükümden sonra, 02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 12. maddesi ile değişik 5237 sayılı TCK.nın 75. maddesi uyarınca sanığa yüklenen yasak niteliğe haiz mermi bulundurma suçunun temas ettiği, 6136 sayılı Yasanın 13/4. maddesinde düzenlenen suçun önödeme kapsamına alındığı nazara alınarak, sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 09.02.2021 gününde oybirliğiyle karar verildi.
