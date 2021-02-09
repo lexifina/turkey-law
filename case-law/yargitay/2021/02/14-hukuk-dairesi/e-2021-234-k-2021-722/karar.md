@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2021/234 E. , 2021/722 K.
+
+"İçtihat Metni"Yalvaç Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 17/08/2018 tarihinde verilen dilekçeyle geçit hakkı kurulması talep edilmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 23/01/2020 tarihli hükmün Antalya Bölge Adliye Mahkemesince istinaf yoluyla incelenmesi davalı vekili tarafından talep edilmiştir. Antalya Bölge Adliye Mahkemesi 5. Hukuk Dairesince istinaf başvuru dilekçesinin reddine dair verilen kararın davalı vekili tarafından temyiz edilmesi üzerine Antalya Bölge Adliye Mahkemesi 5. Hukuk Dairesi tarafından 19/11/2020 tarihli ek kararı ile temyiz talebinin reddine karar verilmiştir. Temyiz talebinin reddine dair ek kararın davalı vekili tarafından temyiz edilmesi üzerine dosya ve içeriğindeki tüm kağıtlar incelenerek gereği düşünüldü.
+KARAR
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, temyiz olunan kararda yazılı gerekçelere ve özellikle dava değeri ve hükme esas alınan miktar itibari ile geçerli olan (2020 yılı için 72.070,00TL’lik) temyiz sınırının altında kaldığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun Antalya Bölge Adliye Mahkemesi 5. Hukuk Dairesinin ek kararının ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, dosyanın İLK DERECE MAHKEMESİNE, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 09/02/2021 tarihinde oybirliği ile karar verildi.
