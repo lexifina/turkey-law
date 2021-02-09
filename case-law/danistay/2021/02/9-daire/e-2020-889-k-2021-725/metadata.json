@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "9. Daire",
+  "chamber_as_listed": "9. Daire",
+  "esas_no": "2020/889",
+  "karar_no": "2021/725",
+  "decision_date": "2021-02-09",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=708114000",
+  "source_id": "708114000",
+  "source_sha256": "342b6d3be503bb62d36cc1556594d89a7be920d4b80be88983bd30abc272126f",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:708114000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
