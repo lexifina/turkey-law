@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2020/2920 E. , 2021/1203 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma, defter ve belge gizleme
+HÜKÜM : Mahkumiyet, beraat
+
+Sanıklar hakkında Konya Cumhuriyet Başsavcılığı'nın 09.12.2016 tarih ve 2016/1579 Esas sayılı iddianamesi ve (birleşen dosya) Konya Cumhuriyet Başsavcılığı'nın 02.12.2016 tarih ve 2016/13988 Esas sayılı iddianamesi ile açılan kamu davasının yapılan yargılaması sonucunda, Konya 10. Asliye Ceza Mahkemesi'nin 01.10.2019 tarihli, 2016/114 Esas ve 2019/823 Karar sayılı ilamı ile karar verildiği anlaşılmıştır.
+5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 8/1. maddesinin, "Bölge adliye mahkemelerinin, 26.9.2004 tarihli ve 5235 sayılı Adlî Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2’nci maddesi uyarınca Resmî Gazetede ilân edilecek göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar Ceza Muhakemeleri Usulü Kanunu'nun 322 nci maddesinin dördüncü, beşinci ve altıncı fıkraları hariç olmak üzere, 305 ilâ 326 ncı maddeleri uygulanır. (Ek cümle: 1/7/2016-6723/33 md.) Bu kararlara ilişkin dosyalar bölge adliye mahkemelerine gönderilemez." şeklinde düzenlendiği, somut olayda sanıklar hakkında incelemeye konu dosya ve suçun daha önce Yargıtay incelemesinden geçmemiş, bölge adliye mahkemelerinin göreve başladığı 20.07.2016 tarihinden sonra ilk kez verilmiş hüküm olması nedeniyle kanun yolu incelemesinin istinaf olduğu anlaşılmakla, istinaf talebinin merciince incelenmesi için dosyanın incelenmeksizin Bölge Adliye Mahkemesi’ne gönderilmesinin temini için İADESİNE, 09.02.2021 tarihinde oy birliğiyle karar verildi.
