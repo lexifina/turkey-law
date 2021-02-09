@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/31675 E. , 2021/948 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : TCK'nın 158/1-f-son, 204/1, 62, 52, 53. maddeleri gereğince ayrı ayrı mahkumiyet
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın mahkumiyetine ilişkin hükümler sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşüldü;
+Sanığın, aldığı ürün karşılığında Kuveyttürk Katılım Bankası Adapazarı Şubesine ait 0070236 nolu, 30/03/2012 tarih ve 6000-TL bedelli olarak katılan ... emrine düzenlenmiş çeki en son hamil olan katılan ...'a verdiği, katılan ... tarafından ödenmek üzere çekin bankaya ibrazında çalıntı olduğu gerekçesiyle ödemede bulunulmadığı, yürütülen soruşturmada suça konu çek emrine düzenlenen katılan ... ... adına yapılan ciro üzerindeki imzanın sahte olduğu, sonraki ciro sahiplerinin tespit edilemediği, sanığın suça konu çalıntı çek üzerine sahte olarak ciranta imzası attığı, almış olduğu ürüne karşılık katılan ...'a verdiği, bu şekildeki hareketleriyle haksız menfaat temin ettiği ve sahtecilikte bulunduğu iddia edilen somut olayda; sanık savunmaları, katılan beyanları, uzmanlık raporu ile diğer deliller ve tüm dosya kapsamına göre sanığın üzerine atılı nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarına ilişkin eylemlerini sabit gören mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+5237 sayılı TCK'nın 53. maddesinin (1), (2), ve (4) numaralı fıkralarıyla ilgili olarak Anayasa Mahkemesi'nin 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı kısmi iptal kararının, 24.11.2015 tarihli Resmi Gazete'de yayımlanarak yürürlüğe girdiği dikkate alınarak, bu hususun, koşullarının oluşması halinde infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın herhangi bir gerekçeye dayanmamış yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 09/02/2021 tarihinde oy birliğiyle karar verildi.
