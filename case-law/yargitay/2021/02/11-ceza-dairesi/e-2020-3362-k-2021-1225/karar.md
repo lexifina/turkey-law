@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2020/3362 E. , 2021/1225 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında TCK'nin 204. maddesinin 1. fıkrası uyarınca temel cezanın belirlenmesi sırasında suça konu belge sayısı dikkate alınarak aynı Kanun’un 61. maddesi gereğince alt sınırdan uzaklaşılması gerekirken, alt sınırdan uygulama yapılmak suretiyle eksik ceza tayin edilmesi, aleyhe temyiz olmadığından bozma nedeni sayılmamış, tekerrüre esas alınan, Siverek 1. Asliye Ceza Mahkemesi’nin 2011/14 esas 2011/40 karar sayılı ilamının kesinleşme tarihi 08/02/2012 olmasına rağmen hükümde 07/05/2012 olarak yanlış yazılmasının ve TCK’nin 58/6-7. maddeleri uyarınca verilen cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına" ibarelerinin yazılmamış olmasının Mahkemesince düzeltilebilmesi, 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın, Anayasa Mahkemesi’nin 08.10.2015 tarihli, 2014/140 esas ve 2015/85 karar sayılı iptal kararı ile birlikte infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+Bozma sonrası yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışılarak değerlendirildiği, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı, incelenen dosyaya göre kurulan hükümde eleştiri dışında bir isabetsizlik bulunmadığı anlaşılmış, sanık müdafinin temyiz nedenleri yerinde görülmediğinden hükmün ONANMASINA, 09/02/2021 tarihinde oy birliği ile karar verildi.
