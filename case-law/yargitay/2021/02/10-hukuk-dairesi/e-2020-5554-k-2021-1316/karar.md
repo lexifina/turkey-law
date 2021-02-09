@@ -1,0 +1,19 @@
+10. Hukuk Dairesi 2020/5554 E. , 2021/1316 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, hizmet ve prime esas kazancın tespiti istemine ilişkindir.
+Mahkemece, (Kapatılan) 21. Hukuk Dairesinin bozmasına uyularak ilâmında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1) Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı Kurum vekilinin sair temyiz itirazlarının reddi gerekir.
+2) Davalılara ait iş yerinde 06.06.1996-08.08.2005 tarihleri arasında en son net asgari ücretin 2.301 kat fazlası ücret ile çalıştığının tespiti istemli açılan davada, mahkemece davanın kısmen kabulüne karar verildiği anlaşılmıştır.
+Davanın Yasal dayanaklarından olan 506 sayılı Kanunun 77. maddesinin 1. fıkrasında, sigortalılarla işverenlerin bir ay içinde ödeyecekleri primlerin hesabında:
+a) Sigortalıların o ay için hak ettikleri ücretlerin,
+b) Prim, ikramiye ve bu nitelikteki her çeşit istihkaktan sigortalılara o ay içinde ödenenlerin,
+c) İdare veya kaza mercilerince verilen karar gereğince (a) ve (b) fıkralarında yazılı kazançlar niteliğinde olmak üzere sigortalılara o ay içinde yapılan ödemelerin, brüt toplamının esas alınacağı öngörülmüş, 2. fıkrasında, sigorta primlerinin hesabına esas tutulacak kazançların aylık tutarının belirlenmesinde dikkate alınmayacak ödeme ve yardımlar sıralanarak bunlar arasında yolluklara da yer verilmiş, 5510 sayılı Kanunun 01.10.2008 tarihinde yürürlüğe giren 80/1. maddesinde de benzer düzenleme yapılmıştır.
+Buna göre, söz konusu maddelerde sayılan istisnalara girmemesi koşuluyla hizmet akdi karşılığı elde edilen gelirlerden sigorta primi kesilmesi asıldır. İdare veya yargı makamları tarafından belirlenen ücretlerin prim hesabına esas alınabilmesi için bu tür kazançlara hak kazanmak yeterli olmamakta, işçilik alacaklarına ilişkin taraflar arasında çıkan uyuşmazlıkta mahkemece verilen karar sonrasında işçiye (sigortalıya) ödeme yapılmış olması aranmakta, bu durumda, yargı kararı ile hak kazanılan ücret niteliğindeki kazançların primlerinin sigortalı payının infaz sırasında sigortalıya yapılan ödemeden düşülmesi işverenin Kurum'a karşı prim yükümlülüğünü kaldırmadığı da dikkate alınmak suretiyle, ödemenin yapıldığı ayın prime esas kazanç matrahına dâhil edilmesi, hizmet akdi daha önceki bir tarihte sona erdiği takdirde ise yapılan ödemelerin çalışmanın geçtiği son ayın prime esas kazancında gözetilmesi gerekmektedir.
+Mahkemece, hizmet tespitine dair verilen karar yerinde ise de; prime esas kazancın tespitine yönelik verilen karar eksik araştırmaya dayalıdır. Şöyle ki; ücret tespiti bakımından asgari ücretin 2.301 katı ücretle çalışmasının tespitine dair kurulan hüküm infaza elverişli olmadığı gibi, maddi hataya dayalı olduğu belirgin olmakla; Mahkemece öncelikle, bu yönden gerçek ücret araştırması yapılmak suretiyle ve bir sonuca varılamaması halinde ise işçilik alacağına konu kazanımların davacıya ödenip ödenmediği araştırılıp, (işverence sigortalıya ödeme yapılıp yapılmadığı araştırılmalı) hizmet akdinin devam edip etmediği de gözetilerek ve sonucuna göre varsa ödemenin sadece hizmetin gerçekleştiği son ayın prime esas kazancına dahil edilebileceği de dikkate alınarak, elde edilecek sonuca göre hüküm kurulmalıdır.
+Bu maddi ve hukuki olgular göz önünde bulundurulmaksızın, mahkemece, eksik inceleme ve yanılgılı değerlendirme sonucu, yazılı şekilde karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 09/02/2021 gününde oy birliğiyle karar verildi.
