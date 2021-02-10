@@ -1,0 +1,14 @@
+{
+  "court": "Ankara 2. Fikri ve Sınaî Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "Ankara 2. Fikri ve Sınaî Haklar Hukuk Mahkemesi",
+  "esas_no": "2020/114",
+  "karar_no": "2021/21",
+  "decision_date": "2021-02-10",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=730088500",
+  "source_id": "730088500",
+  "source_sha256": "e90126e4b377c15a307b2da6b6825b320d59ff21d8abf49af4758472dd215628",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:730088500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
