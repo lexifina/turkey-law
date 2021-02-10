@@ -1,0 +1,15 @@
+1. Ceza Dairesi 2020/2154 E. , 2021/819 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : 1) Sanığın kasten öldürmeye teşebbüs suçundan mahkumiyetine dair; Gebze 1. Ağır Ceza Mahkemesinin 11.07.2019 tarih ve 2019/46 Esas - 2019/186 Karar sayılı kararı
+2) İstinaf başvurusunun düzeltilerek esastan reddine dair; ... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 08.10.2019 tarih ve 2019/1411 Esas - 2019/1081 Karar sayılı kararı
+
+TÜRK MİLLETİ ADINA
+
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 08.10.2019 tarih ve 2019/1411 Esas - 2019/1081 Karar sayılı kararının, katılan kurum vekili tarafından 5271 sayılı CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+Sanık hakkında ilk derece mahkemesince hükmedilen hapis cezasının 5 yılın üzerinde olması nedeniyle Bölge Adliye Mahkemesince verilen kararın temyize tabi olduğu belirlenerek yapılan incelemede;
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 08.10.2019 tarih ve 2019/1411 Esas - 2019/1081 Karar sayılı “istinaf başvurusunun düzeltilerek esastan reddine dair” hükmünün tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından; katılan kurum vekilinin yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince, isteme uygun olarak TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanunun 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “Gebze 1. Ağır Ceza Mahkemesine, kararın bir örneğinin ise ... Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.02.2021 gününde oy birliğiyle karar verildi.
