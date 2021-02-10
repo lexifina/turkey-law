@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2020/10296 E. , 2021/1026 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Edremit 4. Asliye Ceza Mahkemesi'nce güveni kötüye kullanma suçundan TCK'nın 155/1, 62, 53 ve 58/6-7. maddeleri gereğince verilen 1 yıl 15 gün hapis cezasına mahkumiyete ilişkin hükme yönelik istinaf başvurusunun esastan reddi
+
+Sanık hakkında güveni kötüye kullanma suçundan verilen mahkumiyet hükmüne yönelik, Bursa Bölge Adliye Mahkemesi 8. Ceza Dairesi tarafından istinaf başvurusunun esastan reddine karar verilmesinden sonra, sanık tarafından 7188 sayılı Kanun’un 29. maddesi ile CMK’nın 286/3. maddesinde yapılan değişiklik uyarınca temyiz isteminde bulunulması üzerine, Bursa Bölge Adliye Mahkemesi 8. Ceza Dairesi’nin temyiz talebinin reddine dair verdiği ek karar sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi gereğince, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizinin mümkün olmadığı ve mahkumiyet hükmünün 7188 sayılı Kanun’un 29. maddesi ile CMK'nın 286/3. fıkrası olarak eklenen temyiz edilebilecek suçlardan olmadığı anlaşılmakla, temyiz isteminin reddine dair 09/12/2019 tarih ve 2018/1419 E, 2019/246 K sayılı ek kararda bir isabetsizlik görülmediğinden, bu karara yönelik sanığın temyiz itirazının CMK 298. maddesi gereğince REDDİNE, 10/02/2021 tarihinde oy birliğiyle karar verildi.
