@@ -1,0 +1,9 @@
+3. Hukuk Dairesi 2021/427 E. , 2021/1226 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki alacak davasının mahkemece yapılan yargılaması sonucunda, davanın reddine yönelik olarak verilen hükmün, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyanın incelenmesinde; davacı ... Eğitim Danışmanlık Hiz. Ve Yay. Tic.Ltd. Şti.’yi temsilen yargılamalara katılan ve hükmü temyiz eden vekili Av. ... adına verilen vekaletnamenin süreli olarak verildiği ve bu sürenin 31/12/2019 tarihinde bittiği görülmekle, 31/12/2019 tarihinden sonra, adı geçen davacı tarafından davayı takip eden avukata verilen harçlandırılmış vekaletname suretine de dosyada rastlanamadığından, varsa bu tarihten sonrası için verilen vekaletnamenin ilgilisinden temin edilerek dosya arasına alınması; aksi halde gerekçeli kararın davacıya tebliğ edilerek temyiz süresi beklendikten sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 10/02/2021 tarihinde oy birliğiyle karar verildi.
