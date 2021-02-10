@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2019/10419 E. , 2021/1278 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1-Sanığın denetim süresi içerisinde kasıtlı bir suç işlediğinden bahisle ihbarda bulunulması üzerine, 5271 sayılı CMK'nin 231/11. maddesi gereğince hükmün açıklanmasına karar verilmiş ise de; ihbara konu Samsun 12. Asliye Ceza Mahkemesi'nin 05/02/2015 tarihli 2014/83 Esas ve 2015/105 Karar sayılı ilamının 5237 sayılı TCK'nin 125/1. maddesinde düzenlenen "hakaret" suçuna ve TCK'nin 106/1-1. cümlesinde düzenlenen "tehdit" suçuna ilişkin olduğu; denetim süresi içerisinde işlendiği anlaşılan "tehdit" suçunun, 02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nin 253. maddesine göre uzlaşma kapsamına alındığı, tehdit suçu ile birlikte işlenen hakaret suçu yönünden de 5271 sayılı CMK'nin 253/3. maddesinin uygulanma koşulları ortadan kalktığından uzlaşmanın mümkün hale geldiği anlaşılmakla; TCK'nin 2. ve 7. maddeleri de gözetilerek, söz konusu ilama ilişkin uzlaştırma işlemi yapılıp yapılmadığı mahkemesinden sorularak, uzlaşmanın sağlanması halinde sanığın güncel adli sicil kaydında ihbara konu olabilecek başkaca ilamların bulunup bulunmadığı da değerlendirilmek suretiyle sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+2-Kabule göre de;
+a)Belgede sahtecilik suçlarında aldatıcılık niteliğinin bulunup bulunmadığının takdir ve tayini hakime ait olup, suça konu belgelerin duruşmada incelenmek suretiyle unsurları tam olarak taşıyıp taşımadığı ve aldatıcılık niteliğini haiz olup olmadığı hususunda gözlem yapıldıktan sonra sanığın hukuki durumunun takdir ve tayin edilmesi gerektiğinin gözetilmemesi,
+b)5237 sayılı TCK'nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 10.02.2021 tarihinde oy birliğiyle karar verildi.
