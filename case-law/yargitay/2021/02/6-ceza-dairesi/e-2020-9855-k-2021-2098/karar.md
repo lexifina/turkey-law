@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2020/9855 E. , 2021/2098 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli yağma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Eskişehir 1.Ağır Ceza Mahkemesinin 2019/572 Esas, 2019/659 Karar sayılı ilamı ile nitelikli yağma suçundan verilen mahkumiyet hükmüne karşı, sanık ... ve müdafiinin CMK'nın 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 12.12.2019 günlü, 2019/3613 Esas, 2019/2420 Karar sayılı "Esastan red" kararına karşı, sanık ... ve müdafii tarafından usulüne uygun olarak açılan temyiz davası üzerine, Yargıtay 6. Ceza Dairesinin 08.07.2020 günlü, 2020/1222 Esas, 2020/2498 sayılı kararı ile sanık ... hakkında nitelikli yağma suçundan verilen mahkumiyet kararının bozulması üzerine, Eskişehir 1.Ağır Ceza Mahkemesince bozmaya uyularak yapılan yargılama sonunda verilen mahkumiyet kararının, sanık müdafii tarafından temyiz edilmesi üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nın 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, uyulan bozmaya, gerekçeye ve Hakimler Kurulunun takdirine göre, sanık ... hakkında kurulan hükmün, usul ve mevzuata uygun olduğu gerekçesiyle, sanık ... müdafiinin temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, Eskişehir 1. Ağır Ceza Mahkemesinin 25/09/2020 gün ve 2020/292 esas, 2020/319 karar sayılı hükmünün tebliğnameye uygun olarak ONANMASINA, CMK’nin 7165 sayılı kanun ile değişik 304. maddesi gereğince, dosyanın Eskişehir 1.Ağır Ceza Mahkemesine gönderilmesine, 10.02.2021 tarihinde oybirliğiyle karar verildi.
