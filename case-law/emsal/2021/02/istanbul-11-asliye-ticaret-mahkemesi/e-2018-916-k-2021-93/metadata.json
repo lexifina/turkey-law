@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 11. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 11. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/916",
+  "karar_no": "2021/93",
+  "decision_date": "2021-02-10",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=655297700",
+  "source_id": "655297700",
+  "source_sha256": "295cfbcba8aa402629f3c8e91db781feb6e308d9a2dee44f0fa64fea6f729b72",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:655297700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
