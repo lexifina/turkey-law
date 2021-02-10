@@ -1,0 +1,14 @@
+6. Ceza Dairesi 2020/5482 E. , 2021/2084 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlığa teşebbüs
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanıkların motosikleti, mağdura ait evin bahçesine girerek çaldığının tüm dosya kapsamından anlaşıldığı, bu nedenle sanıklar hakkında TCK’nın 116/4, 119/1-c maddelerinde düzenlenen konut dokunulmazlığını ihlal etme suçundan zamanaşımı süresi içerisinde mahallinde işlem yapılması mümkün görülmüştür.
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanıklar tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-Dosyada mevcut olay yerine ilişkin fotoğraflardan ve tarafların beyanlarının içeriğinden suça konu motosikletin ikametin eklenti niteliğindeki bahçesinden çalmaya teşebbüs edildiğinin anlaşılmış olması karşısında sanıkların eyleminin TCK’nın 142/2-h maddesinde düzenlenen nitelikli hırsızlık suçunu oluşturacağı gözetilmeden yazılı şekilde hüküm kurulması,
+2-5237 sayılı TCK'nın 61. maddesinde yer alan cezanın bireyselleştirilmesindeki ölçütler esas alınarak, aynı Kanun’un 3. maddesindeki "eylemin ağırlığı ile orantılı ceza verilmesi" ilkesi çerçevesinde değerlendirme yapılıp aynı durumda olanlara aynı takdir hakkının kullanılması suretiyle eşit davranılarak bir belirleme yapılması gerekirken, fikir ve eylem birliği içinde hareket eden sanıklardan ... hakkında temel ceza belirlenirken, suçun işleniş biçimi, sanığın güttüğü amaç ve saik, meydana gelen zarar miktarı dikkate alınarak alt sınırın üzerinde uygulama yapılırken, sanık ... hakkında temel cezaların belirlenmesi sırasında aynı gerekçelerle, sanık ... hakkında belirlenen cezanın da üzerinde temel ceza belirlenerek, adalet, eşitlik ve hakkaniyet ölçülerine aykırı biçimde karar verilmesi; ancak aleyhe temyiz bulunmaması nedeniyle sanık ... hakkında belirlenen temel ceza miktarı kazanılmış hak teşkil edeceğinden sanık ... hakkında da temel cezanın aynı miktar üzerinden belirlenmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanıklar ... ve ...’ın temyiz istemleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca sanıkların ceza miktarı bakımından kazanılmış haklarının saklı tutulmasına, 10.02.2021 tarihinde oybirliğiyle karar verildi.
