@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2020/3269 E. , 2021/1061 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 62, 53, 52. maddeleri uyarınca mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Dairemizin 15.11.2017 tarihli bozma ilamı üzerine dosyanın uzlaşma bürosuna gönderildiği ancak usulüne uygun uzlaşma teklifine rağmen tarafların uzlaşamadıkları belirlenerek yapılan incelemede;
+Sanığın, hayvan yetiştiriciliği yaptığını öğrendiği katılan ...’ın yanına giderek koyun almak istediğini söylemesi üzerine pazarlık yaptıkları, tanesi 340,00 TL’den olmak üzere 30 koyun karşılığında toplam 10.200,00 TL’ye anlaştıkları ve paranın hayvan alımı sırasında peşin ödeneceğini kararlaştırdıkları, sanığın ertesi gün bir kamyon tedarik ederek, karısı ve iki çocuğu ile birlikte hayvanları almak için gittiği, koyunlar yüklenmesinden önce parayı isteyen katılana evden acilen çıktıklarını, parayı çekemediklerini belirtip, hesapta 16.000,00 TL olduğunu söylediği eşi ... adına düzenlenmiş olan banka cüzdanını verdiği, bu nedenle katılanın, koyunların kamyonete yüklenmesine izin verdiği, daha sonra hep birlikte Ziraat Bankası Yalvaç şubesine giderek parayı çekmek istedikleri, ancak öğle tatiline denk gelmesi nedeniyle diğer işlemleri yapacakları Uluborlu'dan parayı çekmeye karar verdikleri, katılanın evrakları tamamlamak amacıyla hükümet konağına yürüdüğü esnada, sanığın koyunların bulunduğu kamyonetle birlikte katılanın yanından uzaklaştığı, bu olayların olduğu sırada yanlarında başka herhangi bir kimsenin olmadığı, katılanın karakola müracaat ettiğinde, sanığın eşi adına düzenlenmiş olan banka cüzdanının fotokopisini görevlilere verdiği, bu şekilde sanığın dolandırıcılık suçunu işlediğinin iddia edildiği olayda; sanık savunması, katılan beyanı, tanık beyanları, banka cüzdanı fotokopisi, uzlaştırma sağlanamadığına ilişkin rapor ve tüm dosya kapsamına göre, sanığın suçu işlediğinin sabit olduğu gerekçesine dayanan, sanığın mahkumiyetine ilişkin mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın hükme yönelik ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanık hakkındaki hükmün ONANMASINA, 10.02.2021 tarihinde oybirliğiyle karar verildi.
