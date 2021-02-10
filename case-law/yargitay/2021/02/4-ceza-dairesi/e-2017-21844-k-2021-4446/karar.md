@@ -1,0 +1,20 @@
+4. Ceza Dairesi 2017/21844 E. , 2021/4446 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Mahkumiyet
+
+K A R A R
+
+Yerel Mahkemece bozma üzerine verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre sanığın temyiz isteminin hakkında tehdit suçundan kurulan mahkumiyet hükmü ile sınırlı olduğu belirlenerek dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Taraflar arasında miras ve alacak verecek meseleleri yüzünden önceye dayalı husumet bulunduğunun ve tartışmanın bu nedenle meydana geldiğinin iddia ve kabul edilmesi karşısında, olayın çıkış sebebi ve gelişimi üzerinde durularak sonucuna göre TCK'nın 29. maddesindeki haksız tahrik hükmünün uygulanma ihtimalinin tartışılmaması,
+2-Sanığın, mağdura 12.04.2012 tarihinde gönderdiği mesajda yer alan "...seni tam biçer zamanı hastanelik edeceğim..." şeklindeki sözlerin de tehdit suçunu oluşturduğunun anlaşılması karşısında; mahkemece tehdit sözlerinin aynı gün içerisinde kısa aralıklarla sarfedildiği ve tek suç oluşturduğu kabul edilip TCK’nın 43/1. maddesi uygulanmayarak eksik ceza tayin edilmesi,
+3-Sanık hakkında tehdit suçundan kurulan hükümde 5 ay hapis cezasına hükmedilerek sonuç cezanın TCK'nın 50/3 maddesi uyarınca para cezasına çevrilmesine yer olmadığına karar verildiği, ancak "hükmedilen cezanın para cezası olması nedeniyle ertelenmesine karar verilmesine yer olmadığı" şeklindeki gerekçe ile cezanın ertelenmediğinin anlaşılması karşısında; TCK'nın 51. maddesinde öngörülen nesnel ve öznel koşulların bulunup bulunmadığı tartışılıp yasal ve yeterli gerekçe gösterilmeden çelişkili şekilde hüküm kurulması,
+4-17/10/2019 gün ve 7188 sayılı Kanun'un 24. maddesi ile 5271 sayılı CMK'nın 251. maddesinde Basit Yargılama Usulü düzenlenmiştir.
+Ancak bu düzenlemenin uygulanmasıyla ilgili olarak, 7188 sayılı Kanun'un 31. maddesiyle, 5271 sayılı CMK'ya eklenen geçici 5. maddenin (d) bendi ile; "01/01/2020 tarihi itibariyle kovuşturma evresine geçilmiş, hükme bağlanmış veya kesinleşmiş dosyalarda seri muhakeme usulü ile basit yargılama usulü uygulanmaz" hükmü getirilmiştir.
+Konuyu somut norm denetimi yoluyla inceleyen Anayasa Mahkemesi (25/06/2020, 2020/16, 2020/33; R.G. 19/08/2020, Sayı: 31218), sözü geçen geçici 5/d maddesindeki hükmün, "kovuşturma evresine geçilmiş" ibaresinin aynı bentte yer alan, "basit yargılama usulü" yönünden Anayasa'nın 38. maddesine aykırı görerek iptaline karar vermiştir.
+Anayasa Mahkemesi kararında, hükme bağlanmış dosyalarla ilgili iptale karar verilmemiş ise de, 5271 sayılı Kanun'un 2/1-(f) maddesince hükme bağlanmış dosyalarla ilgili olarak kovuşturma evresinin kesinleşmeye kadar devam etmesi ve aynı Yasanın 251/3. maddesi gereği mahkûmiyet hükmü verildiği takdirde sonuç cezadan dörtte bir indirim öngörülmesi, bu durumunda temyiz incelemesi devam eden dosyalar bakımından lehe düzenleme getirmesi karşısında,
+Anayasa Mahkemesinin iptal kararında; sanık lehine getirilen yeni düzenlemenin, 7188 sayılı Kanunun 31. maddesi gereğince 5271 sayılı CMK'ya eklenen geçici 5. maddesiyle "kovuşturma evresine geçilmiş" dosyalar bakımından uygulanması gerektiğine işaret edildiğinden, temyiz incelemesi yapılan ve 5271 sayılı CMK'nın 251/1. maddesi kapsamına giren suç yönünden; Anayasa'nın 38. maddesi ile 5237 sayılı TCK'nın 7 ve 5271 sayılı CMK'nın 251 vd. maddeleri gereğince yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirdiğinden, sanık ...'ın temyiz nedenleri yerinde görülmekle, tebliğnameye uygun olarak HÜKMÜN BOZULMASINA, yeniden hüküm kurulurken 5320 sayılı Kanunun 8. maddesi gereğince yürürlükte olan 1412 sayılı CMUK'nın 326/son maddesi uyarınca cezayı aleyhe değiştirme yasağının gözetilmesine, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 10/02/2021 tarihinde oy birliğiyle karar verildi.
