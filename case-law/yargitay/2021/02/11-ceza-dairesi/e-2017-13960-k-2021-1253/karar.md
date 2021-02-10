@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2017/13960 E. , 2021/1253 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, Nitelikli dolandırıcılık
+HÜKÜM : Mahkumiyet, Beraat
+
+1- Müşteki Sosyal Güvenlik Kurumu vekilinin sanık ... hakkında dolandırıcılık suçundan kurulan beraat hükmüne yönelik temyiz taleplerinin incelenmesinde;
+Katılan ... Odası çalışanı olan sanık ...’nin maaşının yüksek gösterilmesi ve primlerinin de maaş bordrosuna uygun şekilde SGK’ya ödenmesi şeklinde gerçekleşen eylemde suçtan doğrudan zarar görmeyen şikayetçi Sosyal Güvenlik Kurumu’nun katılma hakkı bulunmadığından adı geçen şikayetçi vekilinin temyiz isteminin 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 317.maddesi uyarınca REDDİNE,
+2- Müşteki Sosyal Güvenlik Kurumu vekilinin sanık ... hakkında resmi belgede sahtecilik suçundan kurulan beraat hükmüne yönelik temyiz taleplerinin incelenmesinde;
+5271 sayılı CMK’nin kanun yollarına başvurma başlıklı 260/1. maddesindeki “hakim ve mahkeme kararlarına karşı Cumhuriyet savcısı, şüpheli ve bu kanuna göre katılan sıfatını almış olanlar ile katılma isteği karara bağlanmamış, reddedilmiş veya katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için kanun yolları açıktır” hükmü karşısında; katılan sıfatını alabilecek surette suçtan zarar görmüş olan ve kovuşturma evresinde usulüne uygun olarak duruşmadan haberdar edilmediği için davaya katılma talebinde bulunamayan şikayetçi kurumun yokluğunda verilen hükmü, vekilinin 20.10.2014 tarihinde temyiz ettiği görülmekle, yasa yollarına başvurma hakkı bulunduğu belirlenerek yapılan incelemede;
+Kovuşturmanın her aşamasında kamu davasına katılma hakkı bulunan müşteki kuruma duruşma gününün usulen bildirilip, davaya katılma iddia ve delillerini sunma olanağı tanınması gerektiği gözetilmeden, yazılı şekilde hüküm kurulmak suretiyle iddia hakkının kısıtlanması,
+Yasaya aykırı, şikayetçi vekilinin temyiz talepleri bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA,
+3- Sanık ... hakkında dolandırıcılık suçundan verilen mahkumiyet hükmüne yönelik olarak sanık müdafi ile sahtecilik suçundan kurulan hükme yönelik olarak müşteki kurum vekilinin temyiz taleplerinin incelenmesinde;
+Sanığın UYAP aracılığı ile MERNİS üzerinden temin edilen nüfus kaydına göre hükümden sonra 25.01.2021 tarihinde vefat ettiği belirlendiğinden ve bu durumun kesin olarak tespiti halinde 5237 sayılı TCK'nin 64/1 ve 5271 sayılı CMK’nin 223/8 maddeleri uyarınca kamu davalarının düşmesine karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafi ve müşteki vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden diğer yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 10.02.2021 tarihinde oy birliği ile karar verildi.
