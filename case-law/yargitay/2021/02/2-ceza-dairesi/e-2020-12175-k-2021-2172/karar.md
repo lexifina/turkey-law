@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2020/12175 E. , 2021/2172 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+Dosya incelenerek gereği düşünüldü;
+Yargıtay Ceza Genel Kurulu'nun 27/11/2010 tarih, 2011/274-300, 06/12/2008 gün, 144-234, 23/09/1974 tarih, 224-408 ve 16/04/1973 gün, 213-345 Esas ve Karar sayılı kararlarında da belirtildiği üzere ve 5271 sayılı CMK'nun 42/1. maddesinin “Süresi içinde usul işlemi yapılsaydı, esasa hangi mahkeme hükmedecek idiyse, eski hale getirme dilekçesi hakkında da o mahkeme karar verir” şeklindeki düzenleme gözetildiğinde, sanık tarafından verilen dilekçelerin eski hale getirme ve temyiz talebi niteliğinde bulunduğu, temyiz dilekçesi ve eski hale getirme talepli istemin birlikte verilmesi halinde, karar verme yetkisinin Yargıtay'ın ilgili dairesi olduğu, bu nedenle mahkemenin 27/11/2019 tarihli ek kararının ve mahkeme tarafından yapılan sonraki işlemlerin yok hükmünde olduğu ve askerde olan sanığın yokluğunda verilen kararın 7201 sayılı Tebligat Kanunu'nun 14. maddesinin 1. fıkrası ve Tebligat Kanunu'nun Uygulanmasına Dair Yönetmeliğin 22. maddesi hükümleri uyarınca kıta komutanı ve kurum amiri gibi en yakın üste; terhis olması durumunda ise aynı Kanun'un 21/1. maddesi gereğince savunmasında bildirdiği adrese tebliği gerekirken, nöbetçi astsubay imzasına tebliğ edildiği ve sanığın öğrenme üzerine verdiği 23.07.2014 tarihli temyiz dilekçesinin süresinde olduğu belirlenerek yapılan incelemede;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA, 10.02.2021 gününde oybirliğiyle karar verildi.
