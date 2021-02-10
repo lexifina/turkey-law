@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2021/760 E. , 2021/1413 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 22/3, 63, 53/6. maddeleri gereğince mahkumiyet
+
+İstanbul Bölge Adliye Mahkemesi 19. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda, İstanbul Anadolu 15. Ağır Ceza Mahkemesinin 10.09.2020 tarih ve 2019/357 Esas 2020/222 Karar sayılı kararı ile sanık hakkında bilinçli taksirle öldürme suçundan tayin edilen hükme yönelik istinaf talebinin kabulüyle, yerel mahkeme kararının kaldırılmasından sonra sanık hakkında bilinçli taksirle öldürme suçundan kurulan mahkumiyet hükmü, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Temyiz Kanun yoluna başvuran ve gerekçeli temyiz dilekçesi sunmak üzere gerekçeli kararın tebliğini isteyen sanık müdafii Av. ...’ya gerekçeli kararın tebliğ edildiğine ilişkin belgenin dosyada bulunmaması karşısında, gerekçeli karar sanık müdafine tebliğ edilmişse tebliğe ilişkin belgenin, tebliğ yapılmamış olması halinde ise usulüne uygun tebligat yapılıp tebliğ belgesinin gönderilmesi;
+Dosya içerisinde katılanlar vekili olan Av. ..., Av. ... ve Av. ...’un, meydana gelen trafik kazasında yaralanan ve davaya katılmalarına karar verilen katılanlar ..., ..., ... ile ölen yakını olup kamu davasına katılmasına karar verilen ... adına vekaletnamesi bulunmadığı anlaşılmakla, adı geçen katılanlar adına vekaletname bulunması halinde dosyaya sunulması, vekaletnamenin bulunmaması halinde ise adı geçen katılanlara gerekçeli karar tebliğ edilerek tebliğe ilişkin belgelerin, verilmesi halinde temyiz dilekçelerinin ve katılanların temyiz istemlerine ilişkin düzenlenecek ek tebliğnamenin gönderilmesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE; 10.02.2021 tarihinde oybirliğiyle karar verildi.
