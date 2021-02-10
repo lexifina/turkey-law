@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2020/10136 E. , 2021/1184 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılarak enerji nakil hattı geçirilen taşınmazın, irtifak hakkı karşılığının tahsili davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 6. Hukuk Dairesince istinaf isteminin kabulü ile ilk derece mahkemesinin kararının tescile ve vekalet ücretine ilişkin bendinin düzeltilmesine dair hükmün taraf vekillerince temyizi üzerine onanmış yukarıda gün ve sayıları yazılı kararının Yargıtay'ca maddi hatanın düzeltilmesi davacı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+-K A R A R-
+Kamulaştırmasız el atılarak enerji nakil hattı geçirilen taşınmazın, irtifak hakkı karşılığının tahsili istemine ilişkin davanın kısmen kabulüne (davacı ... yönünden reddine) dair verilen karara karşı, taraf vekillerince yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 6. Hukuk Dairesince kabulü ile hükmün tescile ve vekalet ücretine ilişkin bendinin düzeltilerek yeniden esas hakkında hüküm kurulmasına ilişkin verilen karar; taraf vekillerinin temyizi üzerine Dairemizce onanmış, bu karara karşı davacı vekilince maddi hatanın düzeltilmesi isteminde bulunulmuştur.
+Yapılan incelemede Dairemizin 18.06.2020 gün ve 2019/9776 E-2020/5808 K sayılı kararında herhangi bir maddi hata yapılmadığı anlaşıldığından, davacılar vekilinin talebinin REDDİNE, 10/02/2021 gününde oybirliğiyle karar verildi.
