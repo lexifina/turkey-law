@@ -1,0 +1,15 @@
+6. Ceza Dairesi 2019/49 E. , 2021/2124 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Yağma, hakaret, kişiyi hürriyetinden yoksun kılma
+HÜKÜMLER : Beraat, düşme
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Silivri Ağır Ceza Mahkemesinin 16.01.2015 gün 2014/4 E. 2015/12 sayılı kararıyla; sanık ... hakkında yağma, hakaret ve kişiyi hürriyetinden yoksun kılma suçlarından sanığın ölmesi nedeniyle, TCK 64/1 maddesi gereğince düşmesine;
+Sanık ... hakkında yağma, hakaret ve kişiyi hürriyetinden yoksun kılma suçlarından; sanık ... hakkında yağma ve kişiyi hürriyetinden yoksun kılma suçlarından Beraatlerine; dair verilen hükümlere karşı katılanlar vekili tarafından temyiz davası açıldığı;
+Dairemizin 13.09.2018 gün 2015/9010 E. 2018/5446 K. sayılı ilamıyla; sanıklar ... ve ... hakkında yağma suçundan verilen beraat hükmünün “ONANMASINA”, sanık ... hakkında yağma suçundan verilen beraat hükmünün ise “sanığın, hükümden sonra 26.12.2012 tarihinde öldüğünün, UYAP sisteminden alınan sanığa ait nüfus kaydından anlaşılması karşısında; 5237 sayılı TCK’nın 64/1. maddesi gereğince değerlendirme yapılması zorunluluğu” gerekçesiyle “BOZULMASINA” karar verildiği;
+Bozma sonrası, Silivri Ağır Ceza Mahkemesi’nin 27.09.2018 günlü üst yazısıyla;
+“A)Mahkememiz kararında sanık ...'un hukuki alacağın tahsil için yağma, sövme ve hürriyetden alıkoyma suçlarından, sanık ...'nın yağma ve hürriyetten alıkoyma suçlarından beraatine karar verilmiş olup, Yargıtay ilamında bu sanıkların salt yağma suçundan kurulan hükmün değerlendirilerek onanmasına karar verildiği, katılan vekilinin temyizi olamasına rağmen sanık ...'un sövme ve hürriyetden alıkoyma suçları ile sanık ...'nın hürriyetten alıkoyma suçundan kurulan hükmün DEĞERLENDİRİLMEDİĞİ,
+B)Mahkememiz dosyasında sanık ...'un ölmüş olması nedeniyle hakkında hukuki alacağın tahsil için yağma, sövme ve hürriyetden alıkoyma suçlarından açılan davaların düşürülmesine karar verilmiş ise de; Yargıtay ilamında sanık ... hakkında katılanlara yönelik yağma suçundan kurulan beraat hükmün denmek suretiyle sanığın, hükümden sonra 26/12/2012 tarihinde öldüğü belirtilerek bozulmasına karar verildiği, anlaşıldığından;” denilip, Yargıtay ilamındaki “MADDİ HATANIN DÜZELTİLMESİ” talep edilerek dosyanın Yargıtay Cumhuriyet Başsavcılığı’na gönderildiği,
+Yargıtay Cumhuriyet Başsavcılığı’nın 2018/81914 nolu tebliğnamesi ile, sanık ... hakkında hakaret ve kişiyi hürriyetinden yoksun kılma; sanık ... hakkında kişiyi hürriyetinden yoksun kılma suçlarından verilen beraat hükümleri ile sanık ... hakkında yağma, hakaret ve kişiyi hürriyetinden yoksun kılma suçlarından verilen düşme hükümlerinin “ONANMASI” yönünde görüş bildirildiği, anlaşılmakla;
+Sanık ... hakkında yağma suçundan verilen hükme dair Dairemizin 13.09.2018 gün 2015/9010 E. 2018/5446 K. sayılı ilamıyla karar verildiği dikkate alındığında; sanık ... hakkında yağma suçundan kurulan hükme yönelik itiraz yoluna gidilip gidilmeyeceği yönünde görüş bildirildikten sonra Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10/02/2021 tarihinde oybirliğiyle karar verildi.
