@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2018/7580 E. , 2021/1019 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanık ... hakkında;TCK’nın 157/1, 62, 52/2, 52/4, 53 maddeleri gereğince mahkumiyet ( Üç kez)Sanık ... hakkında; beraat
+
+Dolandırıcılık suçundan sanık ... hakkında verilen mahkumiyet hükümleri ile sanık ... hakkında verilen beraat hükmü, sanık ... müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılanlar vekilinin süre tutum dilekçesinden sonra 27.08.2018 tarihli temyiz itiraz dilekçesi içeriğindeki anlatımından (sanık ve suç ortakları ibaresinden) aynı zamanda beraat eden sanık ... ile ilgili de temyiz talebinde bulunduğu ve sanıklara atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK’nın 253. ve 254. madde fıkraları gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaşma bürosuna tevdii edildiği ancak; katılanların uzlaşmayı kabul etmemesi nedeniyle uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Sanık ...’un emlak üzerine iş yeri olduğu, sanık ...’in ise bu iş yerinde çalıştığı, sanık ...’un katılan ... ile daire satımı hususunda anlaşıp 70.000 TL para aldığı, katılan ...’dan 9000 TL, katılan ...’den ise 4000 TL kaparo aldığı, sanıkların daire satışı yapmadıkları ve aldıkları paraları iade etmedikleri bu suretle atılı suçu işlediklerinin iddia edildiği olayda;
+Sanık ...’un savunması, katılanların beyanları ile dosya kapsamından mahkemece sanık ...’un üzerine atılı suçu işlediğine dair verilen mahkumiyet hükümleri ve uygulamaları ile sanık ...’in üzerine atılı suçları işlediğine dair mahkumiyetine yeterli, kesin delil bulunmaması gerekçesine dayanan beraat hükmünde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemece mevcut dosya kapsamındaki delillere göre kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre katılanlar vekilinin nitelikli dolandırıcılık suçunun oluştuğu ve üst hadden ceza verilmesine dair, sanık müdafiinin uyuşmazlığın hukuki nitelikte olduğuna ilişkin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 10/02/2021 tarihinde oybirliği ile karar verildi.
