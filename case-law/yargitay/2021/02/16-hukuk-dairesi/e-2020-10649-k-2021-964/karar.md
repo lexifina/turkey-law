@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2020/10649 E. , 2021/964 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+...
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kadastro sırasında, ...,... Köyü çalışma alanında bulunan 161 ada 1 parsel sayılı 280224,92 metrekare yüzölçümündeki taşınmaz, 1. Derece Doğal Sit alanı içerisinde kaldığı belirtilerek, davalı Hazine adına tespit ve tescil edilmiştir. Davacı ... ve arkadaşları, kazandırıcı zamanaşımı zilyetliğine dayanarak, tapu kaydının payları oranında iptali ve adlarına tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... ve arkadaşları tarafından temyiz edilmiştir.
+Dava konusu 161 ada 1 parsel sayılı taşınmazın dosya arasında bulunan tapu kayıt örneğinin incelenmesinde malik hanesinin ve yüzölçümünün açık olduğu anlaşılmakta olup, 3402 sayılı Kadastro Kanunu'nun 26 ve 27. maddesi hükümlerine göre, tutanağı kesinleşmeyen taşınmazlara ilişkin mülkiyet uyuşmazlıklarına bakma görevi Kadastro Mahkemesine aittir. Mahkemelerin görevlerine ilişkin kurallar kamu düzeniyle ilgili olup, taraflarca ileri sürülmese bile hakim tarafından kendiliğinden göz önünde tutulur.
+Hal böyle olunca; Mahkemece, dava konusu taşınmaz hakkında kadastro tutanağı düzenlendiği ve kesinleşmediği belirlendiğine göre, uyuşmazlık hakkında görevsizlik kararı verilmek suretiyle dava dosyasının görevli Kadastro Mahkemesine devrine karar verilmesi gerekirken, işin esası hakkında hüküm kurulmuş olması isabetsiz olup, davacılar vekilinin temyiz itirazları açıklanan nedenle yerinde bulunduğundan kabulü ile hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz edenlere iadesine, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere 10.02.2021 gününde oybirliğiyle karar verildi.
