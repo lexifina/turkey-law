@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2020/9898 E. , 2021/1211 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik (değişen suç vasfına göre 5809 sayılı Kanun'a muhalefet)
+HÜKÜM : Ön ödeme nedeniyle düşme
+
+Sanık hakkında değişen suç vasfına göre 5809 sayılı Kanun'a muhalefet suçundan verilen düşmeye ilişkin hüküm, O yer Cumhuriyet başsavcı vekili ve katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Sanık hakkında nitelikli dolandırıcılık suçundan 15/12/2016 tarihinde verilen mahkumiyet hükmünün, dairemizin 25/04/2019 tarih, 2017/15195 Esas ve 2019/4308 Karar sayılı ilamıyla onanmasına, özel belgede sahtecilik suçundan verilen mahkumiyet hükmünün ise bozulmasına karar verildiği dikkate alınarak, katılan vekilinin temyiz isteminin değişen suç vasfına göre 5809 sayılı Kanun'a muhalefet suçundan sanık hakkında verilen düşmeye ilişkin hükümle sınırlı olduğu belirlenerek yapılan incelemede:
+Gerekçeli karar başlığında suç tarihi olarak, en son abonelik tarihi olan 06/03/2008 tarihi yerine, 05/03/2008 tarihi yazılmış ise de, bu hususun mahallinde düzeltilmesi mümkün görülmüş olup, katılan vekilinin suç vasfına yönelik aleyhe temyiz isteminde bulunmuş olması karşısında, sanık hakkında ön ödemeye esas alınan 1.000 TL'nin miktar itibariyle kesinlik sınırında kaldığından bahisle temyiz isteminin reddine karar verilmesi gerektiğine ilişkin tebliğnamedeki düşünceye iştirak edilmemiştir.
+1- Sanık hakkında verilen düşmeye ilişkin hükme yönelik O yer Cumhuriyet başsavcı vekili tarafından yapılan temyiz isteminin incelenmesinde:
+O yer Cumhuriyet başsavcı vekilinin 30/07/2019 tarihinde, temyiz talebinden feragat ettiği anlaşıldığından, dosyanın bu yönüyle incelenmeksizin mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE,
+2- Sanık hakkında verilen düşmeye ilişkin hükme yönelik katılan vekili tarafından yapılan temyiz isteminin incelenmesinde:
+Sanığa yüklenen 5809 sayılı Kanun'a muhalefet suçunun gerektirdiği cezanın miktar ve nev’i itibariyle tabi olduğu 5809 sayılı Kanun'un 56/2. maddesi delaletiyle 63/10 maddesi ve 5237 sayılı TCK’nın 66/1-e ve 67/4 maddelerinde öngörülen 12 yıllık olağanüstü dava zamanaşımı süresinin, 06/03/2008 olan suç tarihinden inceleme tarihine kadar dolduğu anlaşıldığından; 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca hükmün BOZULMASINA; ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı kanunun 322. maddesinin verdiği yetkiye dayanılarak 5271 sayılı CMK’nın 223/8. maddesi gereğince sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 11/02/2021 tarihinde oybirliğiyle karar verildi.
