@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2020/8829 E. , 2021/2141 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Mahkemesi
+SUÇ : Hükümlü veya tutuklunun kaçması
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Sanık hakkında TCK.nın 292/1. maddesi uyarınca uygulama yapılırken bu hükme yollama yapan 5275 sayılı Kanunun 105/A-8 maddesi gösterilmeyerek CMK.nın 232/6. maddesine aykırı davranılması,
+Yasaya aykırı olup, bu husus yeniden yargılama yapılmaksızın CMUK.nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan hükmün 1. fıkrasında yer alan "müsnet" ibaresinden sonra gelmek üzere "5275 sayılı Kanunun 105/A-8 maddesi yollamasıyla" ibaresinin karara eklenmesi suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 11.02.2021 gününde oybirliğiyle karar verildi,
