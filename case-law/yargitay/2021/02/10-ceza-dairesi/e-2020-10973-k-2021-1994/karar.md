@@ -1,0 +1,19 @@
+10. Ceza Dairesi 2020/10973 E. , 2021/1994 K.
+
+"İçtihat Metni"
+Mahkeme : BURSA 1. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : Sanık ... hakkında mahkûmiyet
+Sanık ... hakkında beraat
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+1- Sanık ... hakkındaki mahkûmiyet hükmünün incelenmesinde;
+Gizli soruşturmacı görevlendirilmesine ilişkin kararın verildiği tarihte yürürlükte bulunan CMK'nın 139. maddesine göre gizli soruşturmacı görevlendirilebilmesi için işlenen suçun kanunda sayılan ve gizli soruşturmacı kullanılabilecek suçlardan olması, suçun işlendiği konusunda somut delillere dayanan kuvvetli şüphe sebeplerinin bulunması, başka yolla delil elde etme imkanının bulunmaması, suçun örgüt faaliyeti çerçevesinde işlenmiş bir suç olması ve yetkili ve görevli mahkemece bir karar verilmesi gerekir.
+Somut olayda dava konusu suç uyuşturucu madde ticareti yapma suçu olduğu halde, örgüt faaliyeti çerçevesinde işlenen suç olmadığı; zira CMK'nın 139. maddesinin 4. fıkrasına göre örgüt faaliyeti çerçevesinde işlenmeyen suçlarda gizli soruşturmacı görevlendirilemeyeceği; yine CMK'nın "Teknik Araçlarla İzleme" başlıklı 140. maddesindeki düzenlemeye göre, suç tarihi itibarıyla sanığın teknik araçlarla izlenmesine ilişkin bir karar bulunmadığı bu kapsamdaki kararın suç tarihinden sonra 09/02/2015 tarihinde verildiği, suç tarihinde gizli soruşturmacı görevlendirilmesine ilişkin karara dayanılarak ve CMK'nın 140. maddesi uyarınca ayrıca bir karar alınmadan teknik araçlarla izleme ve görüntüleme ve ses alma işlemi yapıldığı dosya kapsamından anlaşılmıştır.
+CMK'nın 217. maddesine göre sanığa atılı suç hukuka uygun şekilde elde edilmiş her türlü delille ispat edilebilir hükmü karşısında anlatıldığı üzere suçun örgüt faaliyeti çerçevesinde işlenmediğinden usulüne uygun şekilde alınmış CMK 139. madde kapsamında alınmış bir gizli soruşturmacı görevlendirilmesine dair karardan bahsedilemeyeceği ancak suçun sübutunun tespiti için sanıklardan uyuşturucu madde alma - temin etme eylemini gerçekleştiren gizli soruşturmacı kolluk görevlisi ise "suçu ve faili belirleme, suçla ilgili delilleri toplama" konusunda faaliyette bulunabileceklerinden, gizli soruşturmacıların adli kolluk görevlisi olup olmadığının araştırılması, adli kolluk görevlisi olduklarının tespiti halinde, tanık olarak dinlenilip olay tutanağı içeriği okunup diyecekleri sorulduktan sonra sonucuna göre sanığın sonucuna göre sanık hakkında etkin pişmanlık hükümlerinin uygulanıp uygulanmaması gerektiğine karar verilmesi gerekirken, eksik araştırma ile hüküm kurulması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA, CMUK'nun 326/son maddesi uyarınca ceza miktarı yönünden sanığın kazanılmış haklarının saklı tutulmasına,
+2- Sanık ... hakkındaki beraat hükmünün incelenmesinde;
+Mahkemenin suç tarihi itibarıyla CMK'nın 140. maddesi uyarınca alınmış bir karar olmadan yapılan teknik takip faaliyetleri sonucu elde edilen görüntülerin delil olarak kabul edilemeyeceğine dair kabulü yerinde ise de; 1 nolu bozma sebebinde belirtildiği üzere alışverişi yapan gizli soruşturmacıların adli kolluk görevlisi olduğunun tespit edilmesi durumunda görevliler, "suçu ve faili belirleme, suçla ilgili delilleri toplama" konusunda faaliyette bulunabileceklerinden görüntüler dışında ele geçirilen diğer deliller hukuka aykırı kabul edilemeyeceğinden, gizli soruşturmacıların adli kolluk görevlisi olup olmadığının araştırılmasından sonra adli kolluk görevlisi olduklarının tespiti halinde, tanık olarak dinlenilip olay tutanağı içeriği okunup diyecekleri sorulduktan sonra sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ile hüküm kurulması,
+Kanuna aykırı, Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA,
+11/02/2021 tarihinde oy birliği ile karar verildi.
