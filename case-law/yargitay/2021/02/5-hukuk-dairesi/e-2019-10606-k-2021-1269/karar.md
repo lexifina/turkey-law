@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2019/10606 E. , 2021/1269 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki Kamulaştırma Kanununun 17.maddesine dayanan tapu iptali ve tescil davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davalı kayyım vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 5.Hukuk Dairesince istinaf isteminin kabulü ile ilk derece mahkemesinin kararı kaldırılmak suretiyle esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, Kamulaştırma Kanununun 17.maddesine dayanan tapu iptali ve tescil istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı ... kızı ...vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 5.Hukuk Dairesince kabul edilerek kamulaştırma işlemleri esnasında davalının açık kimlik bilgileri belli olmadığından geçerli bir kamulaştırma işleminden söz edilemeyeceği gerekçesiyle davanın reddine karar verilmiş olup; hüküm, davacı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; dava konusu taşınmazın malikinin kamulaştırma işlemleri esnasında açık kimliğinin belli olmadığı, geçerli bir tebligatın bulunmadığı anlaşılmış olup, tamamlanmış bir kamulaştırma işleminden söz edilemeyeceğinden ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun kabul edilerek davanın reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 11/02/2021 gününde oybirliğiyle karar verildi.
