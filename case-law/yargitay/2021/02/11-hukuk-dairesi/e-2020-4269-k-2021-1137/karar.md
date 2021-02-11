@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2020/4269 E. , 2021/1137 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Bakırköy 3. Asliye Ticaret Mahkemesi'nce verilen 28.02.2018 gün ve 2016/852 E. - 2018/204 K. sayılı kararı bozan Daire'nin 04.11.2019 gün ve 2018/2275 E. - 2019/4965 K. sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, davacı şirket adına kayıtlı aracın davalı ... tarafından davalı bankadan kullanacağı krediyle bedeli ödenmek üzere satın alınmak istenildiğini, davalı bankanın kredi onayı verdiğini bildirmesi üzerine araç satışının gerçekleştiğini, geçici tescil belgesinin davalı bankaya fakslandığını, ancak müvekkiline davalılar tarafından satışı bedelinin ödenmediğini ileri sürerek, 31.000.- TL satış bedelinin 14.04.2014 satış tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı ... vekili, davalıya husumet yöneltilemeyeceğini belirterek, davanın reddini istemiştir.
+Davalı ... vekili, araç satış sözleşmesinde davacının satış konusu paranın tamamını aldığını noter huzurunda ikrar ettiğini, belirterek, davanın reddini istemiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılamaya göre, davanın Finansbank yönünden reddine, 31.000,00 TL'nin 14.04.2014 tarihinden itibaren avans faizi ile birlikte davalılardan ...'den tahsili ile davacıya verilmesine dair verilen kararın davacı vekili ve davalılardan ... tarafından temyiz edilmesi üzerine karar Dairemizce bozulmuştur.
+Davacı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 10,30 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 520,95 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine'ye gelir kaydedilmesine, 11.02.2021 tarihinde oybirliğiyle karar verildi.
