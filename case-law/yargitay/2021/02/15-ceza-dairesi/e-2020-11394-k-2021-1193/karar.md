@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2020/11394 E. , 2021/1193 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Isparta 1.Asliye Ceza Mahkemesi’nin 26/03/2019 tarih ve 2019/70-2019/208 sayılı kararı ile sanık hakkında dolandırıcılık suçundan; TCK'nun 37/1 maddesi delaletiyle TCK'nun 157/1, 52/2-4, 58/6 ve 53. maddeleri ve 5275 sayılı Kanunun 108/3-4 maddeleri uyarınca mahkumiyet hükmünün düzeltilerek yapılan istinaf başvurusunun esastan reddi
+
+Dolandırıcılık suçundan sanık hakkında ilk derece mahkemesi tarafından verilen mahkumiyet hükmüne yönelik sanık tarafından istinaf başvurusunda bulunulmasından sonra, Antalya Bölge Adliye Mahkemesi 9. Ceza Dairesi tarafından hükmün düzeltilerek istinaf başvurusunun esastan reddine hükmedildiği, atılı suçtan verilen hükmün düzeltilerek istinaf başvurusunun esastan reddine dair hükmün sanık tarafından temyiz edilmesi üzerine, Antalya Bölge Adliye Mahkemesi 9. Ceza Dairesi'nin temyiz isteminin reddine dair verdiği ek karar sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi gereğince, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararlarının temyizi mümkün olmadığı anlaşılmakla, temyiz isteminin reddine dair 14/09/2020 tarih ve 2019/1276 Esas, 2019/1083 Karar sayılı ek kararda bir isabetsizlik görülmediğinden, bu karara yönelik sanığın temyiz itirazlarının 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİNE, 11/02/2021 tarihinde oybirliğiyle karar verildi.
