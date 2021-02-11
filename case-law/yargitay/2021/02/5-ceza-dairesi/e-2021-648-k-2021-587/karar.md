@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2021/648 E. , 2021/587 K.
+
+"İçtihat Metni"
+Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; Adana 11. Ağır Ceza Mahkemesiyle İstanbul 32. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+5271 sayılı CMK’nın 18/3. maddesine göre adli yargı içerisindeki mahkemeler bakımından verilen yetkisizlik kararlarının itirazı kabil kararlardan olması ve sanığın bu karara karşı süresinde yaptığı itirazı konusunda merciince bir karar verilmemiş olması nedeniyle İstanbul Anadolu 3. Ağır Ceza Mahkemesinin yetkisizlik kararının kesinleşmediği, bu nedenle ortada çözümü gereken yetki uyuşmazlığı henüz oluşmadığından, vaki itiraz konusunda merciince karar verilmek üzere dosyanın incelenmeksizin mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 11/02/2021 tarihinde oy birliğiyle karar verildi.
