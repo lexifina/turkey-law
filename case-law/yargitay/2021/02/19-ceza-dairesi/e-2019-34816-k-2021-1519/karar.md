@@ -1,0 +1,12 @@
+19. Ceza Dairesi 2019/34816 E. , 2021/1519 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Kanuna Aykırılık
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi,gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Olay günü kaldırım üzerinde bekleyen sürekli etrafına bakması nedeniyle şüphe üzerine durdurulan ve gümrük kaçağı 525 paket sigaraların içinde olduğu valiz ile CMK'nun 90/1-a ve PVSK 13/1-A maddeleri gereğince yakalanan sanığın eyleminin, CMK'nun 2. maddesi 1. fıkrasının j bendinde düzenlenen 'suçüstü' tanımına uyduğu, Adli ve Önleme Aramaları Yönetmeliğinin 8/f maddesinde suçüstü halinde ayrıca bir arama emri ya da kararının aranmayacağının düzenlendiği, suçla karşılaşan kolluk görevlilerinin 2559 sayılı PVSK'nun Ek/6. maddesi uyarınca “delillerin kaybolmaması için derhal gerekli tedbirleri alma” yetki ve sorumluluğunun bulunduğu, CMK'nun 2. maddesi 1. fıkrasının j bendi, 2559 Sayılı PVSK Kanunu'nun 4/A, Ek/6 ve Ek/5 maddeleri ve Adli ve Önleme Aramaları Yönetmeliği'nin 8/f ve 27. maddelerindeki düzenlemeler birlikte değerlendirildiğinde; suçüstü halinde kolluk görevlilerinin sözü edilen 525 paket gümrük kaçağı sigarayı ele geçirip el koymasının hukuka uygun olduğu, bu durumda ayrıca arama kararı alınmasına gerek olmadığından hukuka aykırı delilden söz edilemeyeceği gibi sanığın hazırlık evresinde ''sigaraların sahibinin namaz kılmaya gittiği'', kovuşturma evresinde ise ''..istediği sigara yanında olmadığı için evden getirmeye gittiği'' şeklindeki beyanları arasındaki çelişki göz önünde bulundurularak ve suçtan kurtulmaya yönelik savunmasına da itibar edilerek atılı suçtan mahkumiyeti yerine yazılı şekilde beraatine karar verilmesi,
+2- Suça konu gümrük kaçağı sigaraların 5607 sayılı Kanun'un 13/1. maddesi delaletiyle TCK'nin 54/4. maddesi gereğince müsaderesine karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye aykırı olarak, HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 11/02/2021 tarihinde oy birliğiyle karar verildi.
