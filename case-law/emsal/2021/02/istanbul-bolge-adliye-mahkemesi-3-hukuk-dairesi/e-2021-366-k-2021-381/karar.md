@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+3. HUKUK DAİRESİ
+ESAS NO 2021/366
+KARAR NO: 2021/381
+T Ü R K M İ L L E T İ A D I N A
+K A R A R
+İNCELENEN KARARIN
+MAHKEMESİ : BAKIRKÖY 4. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 09/11/2020
+NUMARASI : 2018/1089 E - 2020/666 K
+DAVANIN KONUSU: Alacak
+KARAR TARİHİ: 11/02/2021
+Yukarıda tarafları ve konusu yazılı bulunan dava ile ilgili olarak, ilk derece mahkemesince verilen kararın istinaf edilmesi sebebiyle , dava dosyası üzerinde yapılan inceleme sonunda;
+GEREĞİ DÜŞÜNÜLDÜ: Davacı vekili dava dilekçesinde özetle, müvekkilinin 166.810,00 TL bedel ödeyerek davalı şirketten satın aldığı aracın teslim alındıktan bir hafta sonra balata uyarısı vermesi nedeniyle aracı davalı şirketin Çorlu' da bulunan servisine götürdüğünü, serviste yapılan inceleme sonucunda balataların değişmesi gerektiği söylenerek değişim yapıldığını, balatanın değiştikten birkaç gün sonra balatalarından tekrar ses geldiğini, ve devam eden süreçte araçtaki balata sorunu devam etmiş olduğunu, ve birtakım farklı problemlerinin devam ettiğini, araçtaki problemin imalat hatasından meydana geldiğini, tamirinin mümkün olmadığını, bu edenle aracın davalı şirkete iadesine, tüm değiştirme, devir, satış vb. İşlem masraflarının davalı tarafa ait olmak üzere ayıpsız sıfır kilometre yenisi ile değiştirilmesine, yargılama giderleri ile vekalet ücretinin davalı şirkete yükletilmesini talep ve dava etmiştir. Davalı vekili cevap dilekçesinde özetle, davacı tarafın, yasanın öngördüğü yapı ve ihbar yükümlülüğüne uygun davranmadığını, bu nedenle dava hakkının ortadan kalktığını, davaya konu araçta davacı iddialarının aksine üretimden kaynaklanan ve hukuken ayıp olarak nitelenebilecek herhangi bir kusurun bulunmadığını, dava konusu aracın 3. Kişiden satın alındığını. Araca verilen hasarların araca ait servis kayıtlarının ve kullanıcı hatalarının tespit edilmesi ve dava konusu arızaya neden olup olmadığının belirlenmesi gerekmekte olduğunu, davacının araç kullanımından meydana gelen değer kaybını iade etmesi gerektiğini, bu nedenle davanın usulden reddine karar verilerek yargılama giderleri ve vekalet ücretinin karşı tarafa yükletilmesini talep etmiştir. İlk Derece Mahkemesince davanın kabulüne karar verilmiş, bu karara karşı davalı vekili tarafından istinaf kanun yoluna başvurulmuştur.İddianın ileri sürülüş biçimine ve dosya kapsamına göre, dava, 6502 satılı yasadan kaynaklanan ayıplı malın misli ile değiştirilmesi istemine ilişkindir. İstanbul Bölge Adliye Mahkemesi Başkanlar Kurulu'nun İş bölümüne ilişkin kararı gereğince " 6098 sayılı Türk Borçlar Kanunu’nun ikinci kısmında yer alan ve diğer dairelerin görevine girmeyen sözleşmeler ile özel kanunlara göre yapılıp diğer dairelerin görevine girmeyen sözleşmelerden kaynaklanan davalar sonucu verilen hüküm ve kararlar"a ilişkindir. Buna göre, somut uyuşmazlığa ilişkin istinaf başvurusunu değerlendirme görevinin HSK'nın 564 ve 586 sayılı işbölümü kararları gereğince İstanbul Bölge Adliye Mahkemesi 18. 19. veya 46 Hukuk Dairesinin görev alanında kaldığı, iş bölümü yönünden Dairemizin görevli olmadığı anlaşılmakla aşağıdaki şekilde karar verilmiştir.
+K A R A R : Yukarıda açıklanan gerekçelerle;1-Dairemizin GÖREVSİZLİĞİNE 2-Dava dosyasının İstanbul Bölge Adliye Mahkemesi 18. 19. veya 46. Hukuk Dairesine GÖNDERİLMESİNE, Dair; HMK'nın 352. maddesi gereğince dosya üzerinde yapılan ön inceleme sonunda 11/02/2021 tarihinde oy birliği ile karar verildi.
