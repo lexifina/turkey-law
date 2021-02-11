@@ -1,0 +1,15 @@
+15. Ceza Dairesi 2017/32859 E. , 2021/1103 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : 1) Sanık ... Hakkında TCK.nın 155/2, 43/1, 62, 51. maddeleri gereğince mahkumiyet
+2)Sanık ... hakkında hizmet nedeniyle güveni kötüye kullanma suçundan beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanık ...'nin beraatine ilişkin hüküm katılan vekili ve sanık ...'nin mahkumiyetine ilişkin hüküm katılan vekili ve sanık müdafi tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılan ... ile sanıkların yetkilisi oldukları ... Sigorta Aracılık Hizmetleri Ltd. Şti arasında Konya 7. Noterliği'nin 01.07.1992 tarihli acentelik sözleşmesinin bulunduğu, bu sözleşmeye göre sanıkların yetkilisi olduğu şirketin katılan şirket adına sigorta işlemlerini yaptığı, bu iş karşılığı belirli bir pay alarak kalan pirimleri takip eden ayın son günü akşamına kadar bir bordro ile şirkete bildirir ve aynı tarihe kadar öder hükmünün bulunduğu, sanıkların sözleşmeye aykırı davranarak 2007 yılından 2008 yılı sonuna kadar tahsil ettikleri sigorta primlerini katılan şirkete ödemeyerek uhdelerinde bıraktıkları, bu şekilde hizmet nedeniyle güveni kötüye kullanma suçunu işledikleri idda olunan olayda;
+1)Sanık ... hakkında hizmet nedeniyle güveni kötüye kullanma suçundan kurulan hükme yönelik temyiz incelemesinde;
+Sanığın savunması, bilirkişi raporu, hukuk davası bilgileri, acente sözleşmesi ve ekleri, 25/02/2004 tarihli Konya Ticaret Sicili Memurluğu yazısı ile dosya kapsamından, Konya Ticaret Sicil Memurluğu'nun cevabi yazısına göre 25.02.2004 tarihli itibariyle 30 yıl süreyle şirket müdürü olan sanık ...'nin münferiden şirketi temsile yetkili olduğundan sanık ...'in üzerine atılı eylemin suç olarak tanımlanmadığına yönelik mahkemece verilen beraat hükmünde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, isnat edilen eylemin suç olarak tanımlanmamış olduğu gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin beraat hükmünün kanuna aykırı olduğuna ve eylemin suç teşkil ettiğine, eksik incelemeye, delillerin takdirine ilişkin temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2)Sanık ... hakkında hizmet nedeniyle güveni kötüye kullanma suçundan kurulan hükme yönelik temyiz incelemesinde;
+Sanığa yüklenen hizmet nedeniyle güveni kötüye kullanma suçu nedeniyle, 24/10/2019 tarih ve 30928 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun'un 26. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. maddeleri gereğince uzlaştırma işlemleri yapılmasından sonra sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekili ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 11/02/2021 tarihinde oybirliğiyle karar verildi.
