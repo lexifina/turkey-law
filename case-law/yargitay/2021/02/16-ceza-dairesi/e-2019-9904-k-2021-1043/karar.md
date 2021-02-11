@@ -1,0 +1,21 @@
+16. Ceza Dairesi 2019/9904 E. , 2021/1043 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi : Malatya 2. Ağır Ceza Mahkemesinin 07.11.2017 tarih ve 2016/333 - 2017/298 sayılı kararı
+Suç : Anayasal düzeni ortadan kaldırmaya teşebbüs etme, Türkiye Büyük Millet Meclisinin ortadan kaldırmaya veya görevinin yapmasını engellemeye teşebbüs etme, Silahlı terör örgütüne üye olma
+Hüküm : 1- Anayasal düzeni ortadan kaldırmaya teşebbüs etme, Türkiye Büyük Millet Meclisinin ortadan kaldırmaya veya görevinin yapmasını engellemeye teşebbüs etme suçlarından verilen beraat kararlarına ilişkin istinaf başvurusunun esastan reddi,
+2-TCK'nın 314/2, 3713 sayılı Kanunun 5/2, TCK'nın 62, 53, 58/9 maddesi delaletiyle 58/6, 63 maddeleri uyarınca hükmedilen mahkumiyet kararına ilişkin düzeltilerek istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı bakımından 477 sayılı Kanun ile bazı kanunlarda değişiklik yapılması hakkındaki 698 sayılı Kanun Hükmünde Kararname ile ... kurumuna yapılacak tüm atıfların Cumhurbaşkanlığı kurumuna yapılacağı göz önünde bulundurularak; başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Katılan T.C. Cumhurbaşkanlığı (...) vekilinin Türkiye Büyük Millet Meclisini ortadan kaldırmaya veya görevinin yapmasını engellemeye teşebbüs etme ve vekalet ücreti ile sınırlı olarak silahlı örgüt üyeliği suçlarından kurulan hükümlere yönelik temyiz taleplerinin incelenmesinde,
+Her iki suçun niteliği itibariyle suçtan doğrudan doğruya zarar görmeyen ve bu nedenle de davaya katılma hakkı bulunmayan Cumhurbaşkanlığının
+davaya katılmasına ilişkin verilen karar hukuki değerden yoksun olup hükmü temyiz yetkisi vermeyeceğinden CMK'nın 298/1. maddesi gereğince temyiz taleplerinin ayrı ayrı REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Katılan Türkiye Cumhuriyeti Cumhurbaşkanlığı (...) vekilinin Anayasal düzeni ortadan kaldırmaya teşebbüs etme suçundan kurulan beraat hükmüne yönelik temyiz talebinin incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre T.C. Cumhurbaşkanlığı ( ... ) vekilinin temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükmün ONANMASINA,
+2- Sanık müdafiinin silahlı terör örgütüne üye olma suçundan kurulan mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden CMK'nın 302/1 maddesi gereğince temyiz davasının esastan reddine, ancak;
+Örgüt mensubu olduğuna karar verilen sanık hakkında sadece TCK’nın 58/9 maddesi uyarınca tekerrür hükümleri uygulanması gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle BOZULMASINA, ancak bu hususun yeniden yargılamayı gerektirmeden CMK'nın 303/1 maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükümdeki tekerrür uygulamasına dair kısmından " yollaması ile 5237 Sayılı TCK'nın 58/6 maddesi" ibaresinin çıkarılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Malatya 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Gaziantep Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11.02.2021 tarihinde oybirliğiyle karar verildi.
