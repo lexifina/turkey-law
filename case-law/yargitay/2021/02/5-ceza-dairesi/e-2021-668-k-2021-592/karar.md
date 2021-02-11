@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2021/668 E. , 2021/592 K.
+
+"İçtihat Metni"
+Devletin birliğini ve ülke bütünlüğünü bozma ile silahlı terör örgütüne üye olma suçlarından sanık ... hakkında yapılan yargılama sırasında; Düzce 2. Ağır Ceza Mahkemesiyle Ağrı 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine ve iddianamelerde olayların anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Düzce 2. Ağır Ceza Mahkemesinin 2016/70 Esas sayılı davası ile Ağrı 2. Ağır Ceza Mahkemesinin 2019/153 Esas sayılı davasının BİRLEŞTİRİLMESİNE, davanın Ağrı 2. Ağır Ceza Mahkemesinin 2019/153 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 11/02/2021 tarihinde oy birliğiyle karar verildi.
