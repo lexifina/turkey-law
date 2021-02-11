@@ -1,0 +1,6 @@
+11. Hukuk Dairesi 2020/2988 E. , 2021/1100 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 21. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada Ankara 5. Asliye Ticaret Mahkemesi’nce verilen 29.05.2017 tarih ve 2013/363 E- 2017/429 K. sayılı kararın davalılar vekili tarafından istinaf edilmesi üzerine, istinaf isteminin kabulüne dair Ankara Bölge Adliye Mahkemesi 21. Hukuk Dairesi’nce verilen 28.02.2019 tarih ve 2018/936 E- 2019/238 K. sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dava dosyasının incelenmesinden davalılardan ... tarafından sunulan 31.05.2019 tarihli temyize cevap dilekçesinde; “f. geçen süre içerisinde İKİBİR A.Ş.’nin hukuki varlığı son bulmuştur.” yönünde beyanda bulunduğu anlaşılmaktadır. Bu beyanın Dairemizce değerlendirilmesi için mahkemece davalı İkibir Gıda Tur. San. ve Dış Tic. A.Ş.’nin ilgili ticaret sicil müdürlüğünden ticari sicil kaydı getirtilip, ticaret sicilinden terkin edildiğinin anlaşılması halinde ihyasının sağlanarak atanacak tasfiye memuruna kararın ve davacı vekilinin temyiz dilekçesinin tebliğ edilerek geçmesi gereken süre beklendikten sonra temyiz incelemesine gönderilmek üzere dosyanın Ankara Bölge Adliye Mahkemesi 21. Hukuk Dairesi’ne GERİ ÇEVRİLMESİNE, 11.02.2021 tarihinde oybirliğiyle karar verildi.
