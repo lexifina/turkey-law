@@ -1,0 +1,19 @@
+1. Ceza Dairesi 2021/1091 E. , 2021/1000 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Olası kastla yaralama, hakaret, silahla tehdit, mala zarar verme, 6136 sayılı Kanun'a muhalefet
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık hakkında müşteki...'ye yönelik hakaret suçundan verilen karara ilişkin temyiz sebeplerinin incelenmesinde;
+Sanık hakkında hükmolunan adli para cezasının tür ve miktarı, 14.04.2011 tarihinde yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Kanun'un 26. maddesiyle 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkındaki Kanun'a eklenen geçici 2. maddesi uyarınca kesin nitelikte bulunduğundan, sanık müdafinin temyiz isteminin 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi uyarınca REDDİNE,
+2) Sanık hakkında müşteki...'ye yönelik silahla tehdit ve mala zarar verme suçları ile 6136 sayılı yasaya muhalefet suçundan verilen mahkumiyet kararlarına ilişkin temyiz sebeplerinin incelenmesinde;
+a)Sanık hakkında hükmedilen adli para cezalarının ödenmemesi halinde hapse çevrileceğine hükmedilmiş ise de para cezasının ödenmemesi halinde izlenecek yöntem 5275 sayılı Kanun'un 106/3.maddesinde ve CGK'nin 28.01.2018 tarih, 2017/12-463 Esas ve 2018/20 sayılı kararında belirtildiği üzere infaz aşamasında dikkate alınabileceğinden,
+b)Sanık hakkında kasti suçtan verilen hapis cezalarına mahkumiyetin kanuni sonucu olarak, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de infaz aşamasında dikkate alınabileceğinden, bu hususlar bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın yerinde görülmeyen temyiz sebeplerinin reddiyle hükümlerin ONANMASINA,
+3) Sanık hakkında müşteki ...'ya yönelik olası kastla yaralama suçundan verilen karara ilişkin temyiz sebeplerinin incelenmesinde ise;
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+a)Sanığın eylemi sonucu müştekinin yaralanmasına ilişkin, Söke Devlet Hastanesince düzenlenen 15.01.2015 günlü raporda "sırt orta hat sağda 1*1 cm mermi giriş deliğinin olduğu, giriş deliğinden itibaren düz seyir halinde 10.cm de merminin kaldığı ve şişlik mevcut olduğu, çekirdeğin çıkarıldığı ve yaranın sütüre edildiği, mevcut yaralanmasının basit tıbbi müdahale ile giderilebileceği" belirtilmiş ise de, Adli Tıp uygulamalarına göre ateşli silahla yaralanmaların basit tıbbi müdahale ile giderilememe ihtimalinin bulunması karşısında, müştekiye ait tüm rapor, grafi ve tıbbi evrakın en yakın Adli Tıp Şube Müdürlüğüne gönderilerek, yaralanmanın basit tıbbi müdahale ile giderilip giderilmeyeceği hususunda ayrıntılı rapor aldırıldıktan sonra sanığın hukuki durumunun belirlenmesi gerektiğinin gözetilmemesi,
+b)Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas- 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53/1. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle, hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerden 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı BOZULMASINA, 1412 sayılı CMUK'un 326/son maddesi uyarınca sanığın kazanılmış haklarının dikkate alınmasına, 11.02.2021 gününde oy birliğiyle karar verildi.
