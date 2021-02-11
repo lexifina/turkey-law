@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/5542 E. , 2021/536 K.
+
+"İçtihat Metni" Çekle ilgili karşılıksızdır işlemi yapılmasına sebebiyet verme suçundan sanık ... hakkında yapılan yargılama sırasında; Bodrum 2. İcra Ceza Mahkemesiyle İstanbul 25. İcra Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine ve Bodrum 2. İcra Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 25. İcra Ceza Mahkemesinin 17/12/2019 gün ve 2019/545 E. 2019/577 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 11/02/2021 tarihinde oy birliğiyle karar verildi.
