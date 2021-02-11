@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2020/9219 E. , 2021/2253 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığını ihlal etme, mala zarar verme
+HÜKÜMLER : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Oluşa ve dosya içeriğine göre; katılanın Van ili ... Mahallesi ... Sokak No:71 adresinde bulunan Katılana ait ... Tekstil isimli işyerinin giriş kapısının kilit dili sert bir cisimle zorlanıp kırılmak suretiyle girilip işyerinde bulunan 12.500,00 YTL, 900 Euro, 1360 Dolar ve 2300 Tümen parası ile Ziraat Bankasına ait dört adet, İş Bankasına ait iki adet çekin çalındığı olayda; suça konu çeklerin 25.05.2008 gecesi Iğdır'da polislerin kendilerinden şüphelenmesi üzerine sanık ... tarafında kiralanan ... plakalı araçta yapılan aramada ele geçtiği, Sanık ... ifadesinde; Van'da göl kenarında anahtarı alırken 23/05/2008 günü söz konusu 6 adet çeki göl kenarında bulduğunu, aracının tavan bölümündeki lambasını çıkararak koyduğunu, çek yaprağını bulduğunu arkadaşlarına söylemediğini ve yine aynı gece hırsızlık yaparken yakalanan ...'i tanımadığını beyan etmiş ise de; sanıklar ..., ..., ..., ... ve ...'ın .... Otelde birlikte konakladıkları, resepsiyon görevlisi...'ın ... isimli şahsı gördüğünde otele kayıt yaptırarak konaklayan şahıslardan olduğunu ve şahsın yaptırdığı kayıtlarda ... ismiyle kayıt yaptırdığını teşhis ve beyan ettiği, yine sanıkların yapılan uyap sorgularında daha önce de bir kısım sanıkların ... ile birlikte suç işledikleri anlaşılmakla; sanıkların atılı suçu iştirak halinde birlikte işledikleri ve mahkumiyetleri yerine beraatlerine karar verilmiş olması,
+Bozmayı gerektirmiş, O yer Cumhuriyet Savcısının temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 11.02.2021 tarihinde oy birliği ile karar verildi.
