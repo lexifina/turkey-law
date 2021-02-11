@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2020/9936 E. , 2021/2410 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Katılan sıfatını alabilecek şekilde nitelikli mala zarar verme suçundan zarar gören ve davaya katılma hakkı bulunan ...’nın CMK'nın 260/1. maddesi uyarınca yasa yollarına başvurma hakkının bulunduğu, ...’na kovuşturma evresinde yöntemine uygun şekilde 5271 sayılı CMK'nın 234/1-b-1. maddesi uyarınca duruşma gününü bildiren tebligatın yapılmadığı, bu nedenle sanık hakkında açılan davadan usulüne uygun olarak haberdar edilmediği ve davaya katılabilmesi için olanak tanınmadığının anlaşılması karşısında, yasa yollarına başvurma hakkı bulunan ve yokluğunda hüküm verilen müşteki kuruma hükmün tebliğinin gerektiği gözetilerek, gerekçeli kararın müşteki kuruma usulüne uygun olarak tebliğ edilmesi, tebligat belgesi ve sunması halinde temyiz dilekçesi de eklenerek, ek tebliğname düzenlendikten sonra incelenmek üzere iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 11/02/2021 gününde oybirliğiyle karar verildi.
