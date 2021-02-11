@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2021/838 E. , 2021/995 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık hakkında dava konusu suç ile ilgili olarak daha önce CMK'nin 231. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına karar verilmiş, denetim süresi içinde kasıtlı bir suç işlemesi nedeniyle duruşma açılıp hükmün açıklanmasına karar verilerek yeniden hüküm kurulmuş ise de; temyize konu olan ve kesinleşmesi halinde infaza verilecek hükmün yeni hüküm olduğu, bu nedenle kararın dayandığı tüm kanıtların, bu kanıtlara göre ulaşılan sonuçların, iddia, savunma, tanık anlatımları ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eylemlerinin ve yüklenen suçun unsurlarının nelerden ibaret olduğunun, hangi gerekçeyle hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması ve bu şekilde cezanın şahsileştirilmesi gerekirken, açıklanan ilkelere uyulmadan, Anayasa'nın 141/3 ve 5271 sayılı CMK'nin 34 ve 223, 230. maddelerine aykırı davranılması,
+2) Sanığın, hakkındaki hükmün açıklanmasının geri bırakılmasından sonra, denetim süresi içerisinde kasıtlı bir suç işlemesi nedeniyle, 5271 sayılı CMK'nin 231/11. maddesi gereğince, sanık hakkında TCK'nin 86/1, 87/3 ve 62. maddeleri uygulanmak suretiyle hükmedilen 10 ay 25 gün hapis cezasının aynen açıklanması ile yetinilmesi gerektiği gözetilmeden, sanık hakkında verilen sonuç hapis cezasının TCK'nin 50/1-a. maddesi uyarınca adli para cezası seçenek yaptırımına çevirmek suretiyle, CMK'nin 231/11. maddesine aykırı davranılması,
+3) Aşamalarda değişmeyen sanık savunması ve tanık sıfatıyla dinlenen ...ın beyanları doğrultusunda, müştekinin sanığa küfür etmesi üzerine çıkan tartışma neticesinde olayın gerçekleştiği, bu suretle ilk haksız hareketin müştekiden kaynaklandığı tüm dosya kapsamından anlaşılmakla, sanık lehine 5237 sayılı TCK'nin 29. maddesinde düzenlenen haksız tahrik hükümlerinin asgari oranda (1/4) uygulanması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, CMUK'un 326/son maddesi uyarınca sanığın kazanılmış hakkının saklı tutulmasına 11.02.2021 gününde oy birliğiyle karar verildi.
