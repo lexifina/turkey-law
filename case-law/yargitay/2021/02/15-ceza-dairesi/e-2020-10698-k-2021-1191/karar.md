@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2020/10698 E. , 2021/1191 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli dolandırıcılık (değişen suç vasfına göre dolandırıcılık)
+HÜKÜM : Afyonkarahisar 1.Ağır Ceza Mahkemesi’nin 02/04/2019 tarih ve 2018/332-2019/192 sayılı kararı ile sanık hakkında değişen suç vasfına göre dolandırıcılık suçundan; TCK'nun 157/1, 62/1, 52, 52/4, 58/1-6 ve 53. maddeleri uyarınca mahkumiyet hükmüne yönelik yapılan istinaf başvurusunun esastan reddi
+
+Değişen suç vasfına göre dolandırıcılık suçundan sanık hakkında ilk derece mahkemesi tarafından verilen mahkumiyet hükmüne yönelik sanık tarafından istinaf başvurusunda bulunulmasından sonra, Konya Bölge Adliye Mahkemesi 8. Ceza Dairesi tarafından istinaf başvurusunun esastan reddine hükmedildiği, atılı suçtan verilen istinaf başvurusunun esastan reddine dair hükmün sanık tarafından temyiz edilmesi üzerine, Konya Bölge Adliye Mahkemesi 8. Ceza Dairesi'nin temyiz isteminin reddine dair verdiği ek karar sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi gereğince, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararlarının temyizi mümkün olmadığı anlaşılmakla, temyiz isteminin reddine dair 16/07/2020 tarih ve 2019/713 Esas, 2019/714 Karar sayılı ek kararda bir isabetsizlik görülmediğinden, bu karara yönelik sanığın temyiz itirazlarının 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİNE, 11/02/2021 tarihinde oybirliğiyle karar verildi.
