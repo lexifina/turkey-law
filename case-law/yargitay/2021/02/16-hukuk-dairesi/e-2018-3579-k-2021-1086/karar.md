@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2018/3579 E. , 2021/1086 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+...
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Yargıtay bozma ilamında özetle; "Mahkemece yapılan araştırma, inceleme ve uygulamanın hüküm vermek için yeterli bulunmadığı belirtilerek, zilyetlik hususunun usulünce açıklığa kavuşturulması ile davacıların dayandığı senet ve senete konu vergi kaydının uygulanması ve vergi kaydının mülkiyet belgesi olmayıp, ancak zilyetlikle birleştiğinde değer taşıyacağı da göz önüne alınmak suretiyle, tüm deliller birlikte değerlendirilerek sonucuna göre bir karar verilmesi..." gereğine değinilmiştir. Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda, davacı Hazine’nin ve davacı birleşen dosya davalı ...’ün davalarının reddine, davalı birleşen dosya davacıları ..., ..., ...'nın 101 ada 19 nolu parsele yönelik açmış oldukları davanın kabulüne, 110 ada 13 nolu parselin tespit gibi tapuya tesciline, 113 ada 287 ve 101 ada 19 nolu parselin ... ve müşterekleri ve onların mirasçıları adlarına hisseleri oranında tapuya tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 12.02.2021 gününde oybirliğiyle karar verildi.
