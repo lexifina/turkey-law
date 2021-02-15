@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2019/2457 E. , 2021/1557 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabulü ile 8.005,87 TL
+maddi ve 5.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat talebinin dayanağı olan Aksaray 1. Ağır Ceza Mahkemesinin 2012/137 Esas - 2013/267 Karar sayılı ceza dosyası kapsamında, davacının kasten öldürme suçundan 03/10/2011 - 11/09/2012 tarihleri arasında 11 ay 8 gün tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün temyiz incelemesinden geçerek 01/07/2015 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu,
+Davacının 11.300 TL maddi, 5.000 TL manevi tazminatın ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 8.005,87 TL maddi, 5.000 TL manevi tazminatın davalıdan alınarak davacıya ödenmesine hükmedildiği anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin, davalı lehine vekalet ücretine hükmedilmesi gerektiğine ilişkin sair temyiz itirazlarının reddine, ancak;
+1- Temyiz incelemesi sırasında UYAP sistemi üzerinden yapılan incelemede, davacının tutuklu kaldığı sürenin Aksaray 1. Ağır Ceza Mahkemesinin 2015/395 Esas - 2016/55 Karar sayılı ceza dosyasında verilen mahkumiyetinden aynı mahkemenin 09/05/2017 tarihli ek kararı ile mahsubuna karar verildiğinin anlaşılması karşısında, CMK'nın 144/1-a maddesinin yürürlükten kaldırılması nedeniyle mahsup durumu tazminata engel oluşturmayacak ise de, haklarında mahsup işlemi yapılmayan kişilerle tutukluluğu başka mahkumiyetinden mahsup edilenler arasındaki dengenin, hak ve nesafetin sağlanması gerektiği göz önünde bulundurularak, davacı lehine makul bir miktar maddi ve manevi tazminata hükmedilmesinin lüzumu,
+2- Hazine zararına yol açan mükerrer davalara ilişkin ödemelerin önlenmesinin temini ve kamu kaynaklarının etkili, verimli ve hukuka uygun kullanılması bakımından, davacı lehine aynı konu ve nedene dayalı olarak açılmış başka bir dava bulunup bulunmadığının ilgili birimlerden sorulup, UYAP sistemi üzerinden de araştırılarak tespit edilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 15/02/2021 tarihinde oybirliğiyle karar verildi.
