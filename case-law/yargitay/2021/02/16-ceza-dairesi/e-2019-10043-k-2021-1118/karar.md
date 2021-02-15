@@ -1,0 +1,17 @@
+16. Ceza Dairesi 2019/10043 E. , 2021/1118 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : Silahlı terör örgütüne üye olmamakla birlikte bilerek ve isteyerek yardım etme suçundan kurulan hükmün CMK'nın 280/2-2. cümlesi uyarınca KALDIRILARAK 3713 sayılı Kanunun 7. maddesinin 1. fıkrası 1. cümlesi yollaması ile 5237 sayılı TCK'nın 314/2, 283/1, 3713 Sayılı Terörle Mücadele Kanununun 5/1, TCK'nın 53, 58/9, 62/1 maddeleri uyarınca hükmedilen hapis cezası
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği, ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Hükmedilen cezanın süresine göre koşulları bulunmadığından sanık müdafinin duruşmalı inceleme isteminin CMK’nın 299. maddesi gereğince reddine,
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Kamu ya da savunma tanığı olarak ikame olunmadığı için duruşmada dinlenmeyen ve ifadeleri de duruşmada sanık ve müdafiine okunmayan Nuri Güntaş ve ... isimli şahısların isimlerine gerekçede yer verilmesi maddi hata olarak kabul edilmiş, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 K.
+sayılı iptal kararının TCK'nın 53. maddesinin uygulanması yönünden infaz aşamasında gözetilmesi mümkün bulunmuştur.
+Yargılama sürecindeki usulü işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımın kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden temyiz isteminin CMK’nın 302/1. maddesi gereğince esastan reddine, Ancak;
+1- Silahlı terör örgütüne üye olma suçu temadi eden suçlardan olup sanığın yakalanması ile temadi kesileceğinden, gerekçeli karar başlıklarında suç tarihinin "13/10/2016" yerine “17/10/2016” olarak gösterilmesi,
+2- Hüküm fıkrasının ikinci maddesinin birinci bendinde atıf maddesi olarak silahlı terör örgütlerine uygulama imkanı bulunmayan 3713 sayılı Kanunun 7. maddesinin gösterilmesi,
+Kanuna aykırı olup, hükmün bu nedenle BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususların CMK'nın 303/1-c maddesi uyarınca düzeltilmesi mümkün bulunduğundan, gerekçeli karar başlıklarında suç tarihi bölümünden 17/10/2016 ibaresinin çıkarılarak yerine 13/10/2016 yazılması ve temel cezanın tayin edildiği hüküm fıkrasındaki “3713 sayılı Kanunun 7. maddesinin 1. fıkrası 1. cümlesi yollaması ile” ibaresinin çıkarılarak sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı kanunun 304. maddesi uyarınca dosyanın Isparta 2.Ağır Ceza Mahkemesine, kararın bir örneğinin Antalya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.02.2021 tarihinde oybirliğiyle karar verildi.
