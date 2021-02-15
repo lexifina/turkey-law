@@ -1,0 +1,15 @@
+1. Ceza Dairesi 2021/552 E. , 2021/1196 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten yaralama
+HÜKÜMLER : 1) Sanığın yaralama suçundan beraatine dair; ... 25. Asliye Ceza Mahkemesinin 24/02/2017 gün ve 2015/82 Esas, 2017/143 Karar sayılı kararı
+2) İstinaf başvurusu kabul edilerek ilk derece mahkemesinin kararının kaldırılması suretiyle sanığın yaralama suçundan mahkumiyetine dair; ... Bölge Adliye Mahkemesi 4. Ceza Dairesinin 02/11/2017 gün ve 2017/1259 Esas, 2017/2591 Karar sayılı kararı
+TEMYİZ EDENLER : Sanık müdafii, BAM Cumhuriyet savcısı
+
+... Bölge Adliye Mahkemesi 4. Ceza Dairesinin 02.11.2017 gün ve 2017/1259 Esas, 2017/2591 Karar sayılı kararının sanık müdafii ve BAM Cumhuriyet savcısı tarafından 5271 sayılı CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Dosya incelendi.
+Gereği görüşülüp düşünüldü:
+Sanık hakkında 5237 sayılı TCK’nin 86/1, 29 maddeleri gereğince cezalandırılması talebiyle açılan kamu davasında ilk derece mahkemesince sanığın beraatine, ... Bölge Adliye Mahkemesi 4. Ceza Dairesi tarafından ise sanığın TCK'nin 86/1, 29, 62, 50, 52/2. maddeleri uyarınca 6.740 TL adli para cezası ile mahkumiyetine karar verildiği, Yargıtay Ceza Genel Kurulunun 20.03.2018 tarih ve 2018/11-38 Esas ve 2018/113 Karar sayılı kararı uyarınca ilk derece mahkemesince verilen beraat kararı istinaf mercii tarafından mahkumiyet kararı verilerek hüküm türü değiştirildiğinden, hükmün temyizi kabil kararlardan olduğu belirlenerek yapılan incelemede;
+Olay günü katılanın ... Büyükşehir Belediyesinin ...’a ait belediye otobüsünü kullandığı sırada, yol geçişine engel olacak şekilde park halinde bulunan sanığa ait aracın trafiği açması için beklediği, trafiğin açılmaması üzerine de durumu ilgili trafik birimine bildirmek için videoya çektiği sırada hatalı park eden aracın sahibi olan sanığın müdahalesi ile çıkan tartışmada sanığın yumrukla katılana vurarak yaraladığı olayda meşru müdafaa koşulunun gerçekleşmemesi nedeniyle ve oluşa göre de istinaf merciince belirlenen haksız tahrik indirim oranında isabetsizlik görülmediğinden tebliğnamedeki bozma düşüncelerine iştirak edilmemiştir.
+... Bölge Adliye Mahkemesi 4. Ceza Dairesinin 02.11.2017 gün ve 2017/1259 Esas, 2017/2591 Karar sayılı “istinaf başvurusunun kabul edilerek ilk derece mahkemesinin beraat kararının kaldırılması ve yeniden hüküm kurulması suretiyle sanığın kasten yaralama suçundan mahkumiyetine dair” hükmünün tüm dosya kapsamına göre hukuka uygun olduğu anlaşıldığından; sanık müdafiinin ve BAM Cumhuriyet savcısının yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi gereğince, isteme aykırı olarak TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik 5271 sayılı CMK'nin 304/1. maddesi gereğince “... 25. Asliye Ceza Mahkemesine, kararın bir örneğinin ise ... Bölge Adliye Mahkemesi 4. Ceza Dairesi'ne gönderilmek üzere” Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.02.2021 gününde oybirliğiyle karar verildi.
