@@ -1,0 +1,30 @@
+T.C.
+İZMİR
+6. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2020/35 Esas
+KARAR NO : 2021/86
+DAVA : Tazminat (Trafik Sigorta Sözleşmesi Kaynaklı Rücuen)
+DAVA TARİHİ : 15/01/2020
+KARAR TARİHİ : 15/02/2021
+Yukarıda tarafları yazılı olan Tazminat(Trafik Sigorta Sözleşmesi Kaynaklı Rücuen) davasının mahkememizde yapılan yargılaması sonunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; 24/04/2019 tarihinde müvekkili adına tescilli ... plakalı araç ile davalı ... şirketince sigortalı ... plakalı araç arasında meydana gelen maddi hasarlı trafik kazasında müvekkilinin aracında 20.465 TL hasar meydana geldiğini, bilirkişi incelemesiyle %75 oranında kusurlu bulunan ... plakalı araç adına sigorta şirketinin sorumlu olduğunu, sigorta şirketine yapılan başvurunun reddedildiğini, uzman mütalaası doğrultusunda yapılan başvuruya da sigorta şirketince ödeme yapılmadığı gibi cevap da verilmediğini belirtip fazlaya dair talep ve dava hakları saklı kalmak kaydıyla sigorta şirketince ödenmeyen hasar onarım bedeli alacağı olan 15.348 TL nin temerrüt tarihinden itibaren işleyecek yasal faizi ile davalı ... şirketinden tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili cevap dilekçesinde özetle; Davaya bakmaya yetkili ve görevli Mahkemenin İstanbul Anadolu Mahkemeleri olduğundan dosyanın yetkili ve görevli İstanbul Anadolu Ticaret Mahkemeleri'ne gönderilmesini, davaya konu hiçbir meblağı kabul teşkil etmemek kaydıyla poliçeden dolayı müvekkil şirketin sorumluluğunun sigortalının kusuru oranında olmak üzere maddi zararlarda araç başına 36.000 TL ile sınırlı olduğunu, kazanın kömür maden ocağı sahası içerisinde meydana geldiği tespit edildiğinden kazanın meydana geldiği yerin 2918 sayılı Karayolları Trafik Kanunu kapsamında karayolu olmaması nedeniyle davacının teminat dışı talebinin reddedildiğini, öncelikle kusur oranlarının tespiti gerektiğini, davacının aracında oluştuğunu iddia ettiği hasar bedelinin son derece fahiş olup piyasa şartları ile de örtüşmediğini belirtip sınırlı sorumluluk ilkesi, gerçek zararın giderilmesi ilkesi, kusur oranında sorumluluk ilkesi gözetilerek davacının açtığı haksız ve yersiz davanın reddine karar verilmesini beyan etmiştir.
+Mahkememizce 30/09/2020 tarihli celsede davalı tarafın yetki itirazının reddine, Mahkememizin işbu davada yetkili olduğunun kabulüne karar verilmiştir.
+Manisa ve Ankara Trafik Tescil Şube Müdürlüğü'nden ... ve ... plakalı araçlara ait trafik kayıtları ve ruhsat bilgileri, davalı ... şirketinden kaza tarihi itibariyle düzenlenen ZMSS poliçesi ve hasar dosyası, Sigorta Bilgi ve Gözetim Merkezi'nden ... plakalı aracın tramer kaydı istenmiş, gelen yazı cevapları dosya içerisine alınmıştır.
+Dosya Otomotiv ve Sigorta bilirkişi heyetine tevdii edilmiş, bilirkişiler ... ve ... 11/01/2021 tarihli raporunda özetle; Kazanın meydana geldiği yerin karayoluyla trafik bağlantısı olan yerler kapsamında olduğu ve bu yolun karayolu gibi kabul edilmesi gerektiği, Adli Trafik Bilirkişisi ... tarafından düzenlenen raporda sürücü ... idaresindeki ... plakalı davalıya sigortalı aracın %75 oranında asli kusurlu, sürücü ... idaresindeki ... plakalı davacı aracının %25 oranında tali kusurlu olduğunun beyan edildiği, kazanın tutanak ve hasarla uyumlu olduğu, gerçek zarar/tazminat miktarının 20.465 TL+KDV olduğu, davacının bu bedeli KDV siz olarak ve bu bedelin %75 lik kusur oranı kadar kısmına denk gelen 15.348,75 TL olduğu, davaya karışan ... plakalı aracın 08/01/2019-2020 tarih ve ... poliçe ile ... Sigorta Şirketi tarafından ZMM trafik sigortası teminatlarına alındığı, kazanın sigorta sözleşmesi ile verilen teminat süresi içinde gerçekleştiği, araçtaki hasar ve değer kaybından oluşan zararların teminat altına alınmış olduğu, kaza tarihinde verilen sigorta teminat üst limitinin 36.000 TL olup tespit edilen 15.348,75 TL nin bu bedel içinde kaldığı, temerrüt tarihinin 18/11/2019 tarihine isabet ettiği bildirilmiştir.
+Dava trafik kazasından kaynaklı araç hasar onarım bedelinin tahsiline ilişkin tazminat davasıdır.
+Tüm dosya içeriğine göre; 25/04/2019 tarihli trafik kazasının meydana geldiği yolun 2918 sayılı Karayolları Trafik Kanunu madde 2 gereğince karayoluyla trafik bağlantısı olan yerler kapsamında olup karayolu gibi kabul edilmesi gerektiği, sürücü ... idaresindeki ... plakalı aracın %75 oranında asli kusurlu, sürücü ... idaresindeki ... plakalı aracın %25 oranında tali kusurlu olduğu, dava dilekçesindeki talebin eksper ... tarafından hazırlanan ... raporunda tespit edilen 20.465 TL+KDV siz miktarı ve bunun %75 lik kısmına denk gelen 15.348,00 TL si olduğu tespit edilmekle, açılan davanın talebi ile bağlı kalmak suretiyle KABULÜ İLE 15.348,00 TL'nin temerrüt tarihi olan 18/11/2019 tarihinden itibaren yasal faiziyle davalıdan alınıp davacıya verilmesine karar vermek gerekmiştir.
+HÜKÜM:
+Yukarıda açıklanan nedenlerle;
+1-Açılan davanın talebi ile bağlı kalmak suretiyle KABULÜ İLE 15.348,00 TL'nin temerrüt tarihi olan 18/11/2019 tarihinden itibaren yasal faiziyle davalıdan alınıp davacıya verilmesine,
+2-Peşin alınan 262,11 TL harcın alınması lazım gelen 1.048,42 TL den mahsubu ile kalan 786,31 TL nin davalıdan tahsili ile Hazineye irad kaydına,
+3-Davacı tarafça yatırılan 54,40 TL başvurma harcı, 262,11 TL peşin harç, 1.101,40 TL posta-tebligat ve bilirkişi ücreti olmak üzere toplam 1.417,91 TL yargılama giderinin davalıdan alınarak davacıya verilmesine,
+4-Davacının kendisini duruşmalarda vekil ile temsil ettirdiği anlaşıldığından, karar tarihinde yürürlükte bulunan AAÜT hükümleri uyarınca, takdir ve tayin edilen 4.080,00 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+5-Davacı tarafından yatırılan gider avansından kullanılmayan kısmının karar kesinleştiğinde re'sen iadesine,
+6-1.320,00 TL arabuluculuk ücretinin davalıdan 6183 sayılı kanun hükümleri kapsamında tahsiline,
+Dair karar HMK 341 vd maddeleri gereğince tebliğ tarihinden itibaren iki hafta içerisinde mahkememize veya aynı nitelikteki başka yer mahkemeye verilecek dilekçe ile istinaf yoluna başvurabileceği belirtilerek davacı vekilinin yüzüne karşı açıkça okunup usulden anlatıldı.15/02/2021
+Katip ...
+(e-imza)
+Hakim ...
+(e-imza)
