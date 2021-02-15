@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2019/845 E. , 2021/1323 K.
+
+"İçtihat Metni"(KANUN YARARINA BOZMA İSTEMİ)
+
+Müteveffa ...'ın ateşli silahla intihar etmesinden dolayı yapılan soruşturma evresi sonucunda, ... Cumhuriyet Başsavcılığınca verilen 26/02/2018 tarihli ve 2017/150884 soruşturma, 2018/23259 sayılı kovuşturmaya yer olmadığına dair kararı müteakip, ... Cumhuriyet Başsavcılığının kovan, mermi çekirdeği ve gömlek parçasının zoralımına karar verilmesi yönündeki talebinin kabulü ile talebe konu parçaların ve Sarsılmaz marka Kılınç 2000 Light model tabanca ile 1 adet şarjörün müsaderesine dair ... 2. Sulh Ceza Hakimliğinin 28/02/2018 tarihli ve 2018/1675 değişik iş sayılı kararı ile ilgili olarak;
+Dosya kapsamına göre,
+1- ... Cumhuriyet Başsavcılığının 26/02/2018 tarihli yazısı ile kovuşturmaya yer olmadığına dair karara konu Adli Emanetin 2017/17779 sırasında kayıtlı kovan, mermi çekirdeği, gömlek parçası ve mermi çekirdeği numunesinin, 5271 sayılı Ceza Muhakemesi Kanunu'nun 54. maddesi uyarınca zoralımına karar verilmesi yönündeki talebini takiben, ... 2. Sulh Ceza Hakimliğince ... Cumhuriyet Başsavcılığının talebinin kabul edildiği, ancak tabanca ve şarjörün müsaderesine ilişkin bir talep olmamasına rağmen, Sarsılmaz marka Kılınç 2000 Light model tabancanın ve 1 adet şarjörün müsaderesine karar verilmesinde,
+2-... Cumhuriyet Başsavcılığınca verilen 26/02/2018 tarihli ve 2017/150884 soruşturma, 2018/23259 sayılı kovuşturmaya yer olmadığına dair karara konu silah hakkında, Genelkurmay Başkanlığı Kara Kuvvetleri Komutanlığının 12/02/2018 tarihli yazısı ile somut olayda kullanılan tabancanın ölen ...'a beylik tabancası olarak tahsis edildiği, personel adına envanter kaydının yapıldığının bildirilmesi karşısında, anılan tabancanın Kara Kuvvetleri Komutanlığı'na iade edilmesi gerekirken müsaderesine karar verilmesinde,
+İsabet görülmediğinden bahisle 5271 Sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 07/02/2019 gün ve 94660652-105-06-8970-2018-Kyb sayılı yazılı istemlerine müsteniden Yargıtay Cumhuriyet Başsavcılığının tebliğnamesi ile Dairemize ihbar ve dava evrakı gönderilmekle, incelenerek gereği düşünüldü;
+
+TÜRK MİLLETİ ADINA
+
+Kanun yararına bozma talebine dayanılarak Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, ... 2. Sulh Ceza Hakimliğinin 28/02/2018 tarihli ve 2018/1675 değişik iş sayılı Kararının 5271 sayılı CMK'nin 309. maddesi uyarınca KANUN YARARINA BOZULMASINA, diğer işlemlerin yapılabilmesi için dosyanın Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.02.2021 gününde oy birliğiyle karar verildi.
