@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2020/1325 E. , 2021/1420 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+5271 sayılı CMK’nin kanun yollarına başvurma başlıklı 260/1. maddesindeki “Hakim ve mahkeme kararlarına karşı Cumhuriyet savcısı, şüpheli ve bu kanuna göre katılan sıfatını almış olanlar ile katılma isteği karara bağlanmamış, reddedilmiş veya katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için kanun yolları açıktır” hükmü karşısında; katılan sıfatını alabilecek surette suçtan zarar görmüş olan ve kovuşturma aşamasında usulüne uygun olarak duruşmadan haberdar edilmediği için davaya katılma talebinde bulunamayan şikâyetçi kurumun yokluğunda verilen hükümleri, vekilinin 20/05/2019 tarihinde temyiz ettiği ve kanun yollarına başvurma hakkı bulunduğunun belirlenmesinden sonra, temyiz talebinin sanıklar hakkında “resmi belgede sahtecilik” suçundan verilen beraat kararlarına yönelik olduğu anlaşıldığından, bu suça hasren yapılan incelemede;
+1-Kovuşturmanın her aşamasında kamu davasına katılma hakkı bulunan şikâyetçi kuruma, bozma kararından sonra duruşma gününün usulen bildirilip davaya katılma, iddia ve delillerini sunma olanağı sağlanmadan hüküm kurulması suretiyle 5271 sayılı CMK’nin 234/1-b maddesine aykırı davranılması,
+2-Sanıklardan ...’un UYAP aracılığı ile MERNİS üzerinden temin edilen nüfus kaydına göre hükümden sonra 24/08/2020 tarihinde vefat ettiği belirlendiğinden ve bu durumun kesin olarak tespiti halinde 5237 sayılı TCK'nin 64/1 ve 5271 sayılı CMK’nin 223/8. maddeleri uyarınca kamu davasının düşmesine karar verilmesinde zorunluluk bulunması, Bozmayı gerektirmiş, şikayetçi vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 15/02/2021 tarihinde oy birliğiyle karar verildi.
