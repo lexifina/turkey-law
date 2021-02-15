@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/2163 E. , 2021/1406 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+UYAP aracılığı ile MERNİS üzerinden temin edihlen nüfus kaydında, sanığın hükümden sonra 29.12.2018 tarihinde vefat ettiği belirtildiğinden, bu durumun kesin olarak tespiti halinde 5237 sayılı TCK'nin 64. maddesi uyarınca kamu davasının düşürülmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı Kanunun 321. maddesi uyarınca BOZULMASINA, 15.02.2021 tarihinde oy birliği ile karar verildi.
