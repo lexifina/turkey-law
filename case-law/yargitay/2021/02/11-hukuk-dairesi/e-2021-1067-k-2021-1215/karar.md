@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2021/1067 E. , 2021/1215 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 12. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada İstanbul 9. Asliye Ticaret Mahkemesince verilen 12.09.2019 tarih ve 2014/807 E- 2019/1096 K. sayılı kararın davacı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin kabulüne dair İstanbul Bölge Adliye Mahkemesi 12. Hukuk Dairesi'nce verilen 10.11.2020 tarih ve 2020/1308 E.-2020/1135 K.sayılı kararın davalı vekili tarafından temyiz edilmesi üzerine, temyiz isteminin reddine ilişkin verilen 16.12.2020 tarihli ek kararın Yargıtay'ca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya içerisindeki dilekçe ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Dosyanın incelenmesinde, ek karara yönelik temyiz incelemesine esas İstanbul Bölge Adliye Mahkemesi'nin 2020/1308 Esas 2020/1135 Karar sayılı dosyası aslının Dairemize gönderilmediği anlaşılmakla, anılan eksiklik tamamlandıktan sonra davalının ek karara yönelik temyiz itirazları incelenmek üzere tekrar Dairemize gönderilmesi için dosyanın Bölge Adliye Mahkemesine geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle eksik hususun tamamlanması için dava dosyasının Bölge Adliye Mahkemesine GERİ ÇEVRİLMESİNE, 15.02.2021 tarihinde oybirliğiyle karar verildi.
