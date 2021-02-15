@@ -1,0 +1,14 @@
+1. Ceza Dairesi 2021/961 E. , 2021/1172 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyetler
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine ancak;
+1) Sanığın denetim süresinde kasten yeni bir suç işlemesi nedeniyle hükümlerin açıklanmasına karar verilirken açıklanan hükümde, Avrupa İnsan Hakları Mahkemesinin (Hadjianastassiou/Yunanistan, 16.12.1992; ... de Hurk/Hollanda, 19.04.1994; Hiro Balani/İspanya 09.12.1994; Ruiz Torija/İspanya, 09.12.1994) kararlarında, Türkiye Cumhuriyeti Anayasası'nın 141/3, 5271 sayılı CMK'nin 34. ve 230. maddeleri ile Yargıtay Ceza Genel Kurulunun 05.05.2015 tarih ve 2014/145 Esas, 2015/145 Karar sayılı kararı gereğince mahkemenin gerekçeli kararında iddia, savunma, tanık beyanları ve diğer deliller somut olarak açıklanarak suçun öğeleri, kanıtlandığı kabul edilen olaylar denetime elverişli şekilde gösterilerek ve deliller tartışılarak mahkemenin ulaştığı sonuç sanık, mağdur, Cumhuriyet savcısı ve diğer okuyan herkesi tatmin edici olması gerekirken, yazılı şekilde eksik ve yetersiz gerekçe ile karar verilerek 5271 sayılı CMK'nin 34. ve 230. maddelerine aykırı karar verilmesi,
+2) Sanığın mağdur ...’ı kasten yaralamasından kurulan hükümde, mağdur ...’ın yaralanmasına ilişkin... Devlet Hastanesinin 25.08.2012 tarihli raporunun hükme esas alınacak ölçüde yeterli olmaması nedeniyle, mağdurun tedavi evrakları, geçici ve kesin raporlarıyla birlikte en yakın Adli Tıp Kurumu Şube Müdürlüğüne sevk edilerek, özellikle söz konusu yaralanmanın yüzde sabit ize neden olup olmadığı hususunu gösterir şekilde, 5237 sayılı TCK'nin 86. ve 87. maddelerinde belirlenen ölçütlere göre rapor alınması gerektiği gözetilmeden, yetersiz rapora dayanılarak eksik inceleme ile yazılı şekilde hüküm kurulması,
+3) Oluşa ve dosya içeriğine göre, ilk haksız hareketin kimden kaynaklandığının şüpheye yer bırakmayacak şekilde belirlenemediği olayda, Yargıtay Ceza Genel Kurulunun 22.10.2002 tarih ve 2002/4-238 Esas - 367 Karar sayılı kararı uyarınca, 5237 sayılı TCK'nin 29. maddesi gereğince asgari (1/4) oranda haksız tahrik indirimi uygulanması gerekirken yazılı şekilde (1/2) oranında indirim yapılması suretiyle eksik ceza tayini,
+4) 5237 sayılı TCK'nin 86/2. maddesindeki seçimlik cezalardan hapis cezası tercih edilmiş olmasına göre, bu cezanın 5237 sayılı TCK'nin 50/2. maddesi uyarınca yeniden adli para cezasına çevrilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, hükümlerin bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınmasına,15/02/2021 gününde oy birliğiyle karar verildi.
