@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2020/6914 E. , 2021/1362 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılarak enerji nakil hattı geçirilen taşınmazın, irtifak hakkı karşılığının tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 5. Hukuk Dairesince kabulü ile yeniden karar verilmiş, bu karar davacı vekilince temyiz edilmiş, ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince ek karar ile hükmün miktar itibariyle kesin olduğundan bahisle temyiz talebinin reddine dair verilen yukarıda gün ve sayıları yazılı ek kararının Yargıtay'ca incelenmesi davacı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılarak enerji nakil hattı geçirilen taşınmazın, irtifak hakkı karşılığının tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idare vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince kabulü ile davanın reddi suretiyle yeniden karar verilmiş olup; hüküm, davacı vekilince temyiz edilmiştir.
+Mahkemece davanın kabulü ile toplam 55.513,67 TL bedele hükmedildiği, istinaf mahkemesince ise davanın reddine karar verildiği, kararın miktar itibariyle kesin olduğu ve temyiz sınırı altında kaldığı gerekçesi ile 13/07/2020 tarihli ek karar ile temyiz dilekçesinin reddine karar verilmiş, ek karar süresi içerisinde davacı vekilince temyiz edilmiştir.
+Karar tarihinde yürürlükte bulunan 6100 sayılı Hukuk Muhakemeleri Kanununun 362/1-a maddesi gereğince, miktarı veya her paydaş için değeri 72.070-TL'yi geçmeyen davalara ilişkin olarak Bölge Adliye Mahkemesi kararları kesin olup bu kararlar aleyhine temyiz yoluna başvurulamaz.
+Davacı vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 15/02/2021 gününde oybirliğiyle karar verildi.
