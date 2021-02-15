@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2017/2300 E. , 2021/893 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi (Ahkamı Şahsiye)
+
+Taraflar arasındaki Ankara 12. Sulh Hukuk Mahkemesinin 15.10.1991 tarih ve 1990/1013 Esas, 1991/1183 Karar sayılı dosyanın ihyası ile kesinleştirmesi davasından dolayı mahal mahkemesinden verilen hüküm talep eden vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+K A R A R
+18.10.2019 tarihinde yürürlüğe giren Devlet Arşiv Hizmetleri Hakkındaki Yönetmelikten önce imha edilen Ankara 12. Sulh Hukuk Mahkemesinin 15.10.1991 tarih ve 1990/1013 Esas, 1991/1183 Karar sayılı dava dosyasının 1988 tarihli Devlet Arşiv Hizmetleri Hakkındaki Yönetmeliğin 5. maddesinin 1. fıkrasında “Mükellefler, belirli bir süre saklayacakları arşivlik malzeme için "Birim Arşivleri", daha uzun bir süre saklayacakları arşiv malzemesi veya arşivlik malzeme için "Kurum Arşivleri"ni kurarlar.” hükmü düzenlenmiş olup yine aynı maddenin ikinci fıkrasında “Mükellefler elinde bulunan arşivlik malzeme birim arşivlerinde 1-5 yıl süre ile; arşiv malzemesi ise, kurum arşivlerinde 10-14 yıl süre ile saklanır.” hükmü gereğince, birim arşivinden saklama süresi dolmuş olan dosyanın kurum arşivine gönderilip gönderilmediği sorulmak suretiyle araştırılması, gönderilmiş ise Ankara 12. Sulh Hukuk Mahkemesinin 15.10.1991 tarih ve 1990/1013 Esas, 1991/1183 Karar sayılı dosyanın kurum arşivinden temin edilerek temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın MAHKEMESİNE İADESİNE, 15.02.2021 tarihinde oy birliği ile karar verildi.
