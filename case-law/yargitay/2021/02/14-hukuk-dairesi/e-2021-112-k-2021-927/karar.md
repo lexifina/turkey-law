@@ -1,0 +1,8 @@
+14. Hukuk Dairesi 2021/112 E. , 2021/927 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 04/02/2015 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 16/06/2016 günlü hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davacı vekili, 19.08.2020 tarihli dilekçesiyle davadan feragat ettiğini bildirmiş ise de; davacı vekilinin Yahyalı Noterliğince düzenlenen 09.12.2013 tarihli vekaletnamesinde feragate yetkili olduğunu gösterir ibareye rastlanmadığından davacı vekilinden "Davadan feragat" yetkisi olan vekaletname temin edildikten sonra feragat yetkisini içeren vekaletname ibrazı halinde HMK 310. maddesi uyarınca işlem yapılması; ibraz edilememesi halinde ise dosyanın temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için 12.10.2020 tarihinde dosyanın mahkemesine iadesine karar verilmiş ve bu defa davacı ...’nin 21.08.2020 havale tarihli dilekçesi ile davadan feragat ettiği, davacının kimlik tespitinin yapıldığı anlaşılmıştır.
+SONUÇ: 28/07/2020 tarihinde Resmi Gazetede yayımlanarak yürürlüğe giren Hukuk Muhakemeleri Kanunu ile Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanunun 29. maddesinin 3. Fıkrasıyla 6100 sayılı Hukuk Muhakemeleri Kanununun 310. maddesinde yapılan değişiklik uyarınca davacının feragat dilekçesi hususunda ek karar verilmek üzere dosyanın tetkiksiz MAHKEMESİNE İADESİNE, 15.02.2021 tarihinde oy birliği ile karar verildi. Başkan
