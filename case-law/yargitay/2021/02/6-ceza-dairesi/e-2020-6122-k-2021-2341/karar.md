@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2020/6122 E. , 2021/2341 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Temyiz isteminin reddine
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 8/1. maddesinin, “Bölge adliye mahkemelerinin, 26.09.2004 tarihli ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2'nci maddesi uyarınca Resmi Gazete'de ilan edilecek göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar Ceza Muhakemeleri Usulü Kanununun 322'nci maddesinin dördüncü, beşinci ve altıncı fıkraları hariç olmak üzere, 305 ilâ 326'ncı maddeleri uygulanır. (Ek cümle: 01.07.2016-6723/33. md.) Bu kararlara ilişkin dosyalar Bölge Adliye Mahkemelerine gönderilemez” şeklinde düzenlendiği, sanık ... hakkında her ne kadar daha önce 17.10.2007 tarih ve 2007/65 Esas, 2007/175 sayılı Kararı ile sanık hakkında mahkumiyet hükmü kurulduğu, sanığın ise bu hükmü 20.12.2017 tarihinde temyiz ettiği, temyiz talebinin ise Edirne 4. Asliye Ceza Mahkemesince 23.07.2019 tarih 2007/793 Esas, 2007/750 Karar sayılı kararı ile reddedilmesi üzerine ek kararı temyiz ettiği dikkate alındığında hükmün Bölge Adliye Mahkemelerinin göreve başladığı 20.07.2016 tarihinden sonra verilmiş bulunması nedeniyle kanun yolu incelemesinin istinaf olduğu anlaşılmakla, istinaf talebinin merciince incelenmesi için dosyanın incelenmeksizin mahalline İADESİNE, 15/02/2021 tarihinde oy birliği ile karar verildi.
