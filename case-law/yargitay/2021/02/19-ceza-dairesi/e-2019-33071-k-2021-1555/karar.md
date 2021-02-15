@@ -1,0 +1,8 @@
+19. Ceza Dairesi 2019/33071 E. , 2021/1555 K.
+
+"İçtihat Metni"
+
+6197 sayılı Eczacılar ve Eczaneler Hakkında Kanun'a aykırılık eyleminden Lokman Hekim Eczanesi yetkilisi ... hakkında Bağcılar Kaymakamlığı İlçe Sağlık Müdürlüğünün 12/02/2019 tarihli ve 99673381-858 sayılı kararı ile uygulanan 520,70 Türk lirası idarî para cezasına yönelik başvurunun reddine ilişkin Bakırköy 6. Sulh Ceza Hâkimliğinin 11/06/2019 tarihli ve 2019/2160 değişik iş sayılı kararı aleyhine Adalet Bakanlığının 18/09/2019 gün ve 94660652-105-34-11333-2019-Kyb sayılı kanun yararına bozma istemini içeren yazısı ekinde bulunan dava dosyası Yargıtay Cumhuriyet Başsavcılığının 01/10/2019 gün ve KYB-2019/93115 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Anılan ihbarnamede;
+Dosya içerisinde yer alan Dr. Arzu Aydınlı imzalı tarihsiz inceleme raporunda, her ne kadar muterizin işletmiş olduğu Lokman Eczanesinde 27/07/2018 tarihinde yapılan denetim sonucunda 08:35 saatinde eczanenin açık olduğu ve reçete kabulünün yapıldığından bahsedilmiş ise de, dosya içeriğinde buna ilişkin her hangi bir tutanağa rastlanmadığı anlaşılmakla; hâkimlikçe ilgili tutanak ve diğer tüm kayıtlar dosyaya getirtilerek bir karar verilmesi gerektiği gözetilmeksizin, idarî para cezası tutanaklarının resmî evrak niteliğinde olduğu ve aksi ispat edilinceye kadar geçerli olduğu gerekçesiyle eksik inceleme sonucu yazılı şekilde karar verilmesinde isabet görülmediği gerekçesiyle 5271 Sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla, gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının yerinde görülmeyen kanun yararına bozma isteğinin REDDİNE, 15/02/2021 tarihinde oy birliğiyle karar verildi.
