@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2020/1520 E. , 2021/1213 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Ankara 3. Fikri ve Sınaî Haklar Hukuk Mahkemesi'nce verilen 05.03.2019 gün ve 2019/37 E. - 2019/83 K. sayılı kararı onayan Daire'nin 13.01.2020 gün ve 2019/2373 E. - 2020/301 K. sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ise de UYAP sistemi üzerinden 02.02.2021 tarihinde davacı vekili tarafından verilen davadan vazgeçme dilekçesi de dikkate alınarak, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Uyuşmazlık, tarafların üzerinde serbestçe tasarruf edebilecekleri nitelikte olup, davadan feragat hüküm kesinleşinceye değin yapılabilir ve karşı tarafın kabulüne bağlı olmadığı gibi yapıldığı anda kesin hükmün sonuçlarını doğurur. Davacının vekili marifetiyle davadan feragatine ilişkin beyanı davaya son veren taraf işlemi niteliğinde olup, HMK’nun 310/3. maddesi uyarınca dosyanın temyiz incelemesi yapılmaksızın feragate ilişkin ek karar verilmek üzere mahkemesine tetkiksiz iade edilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dava dosyasının davadan feragate ilişkin ek karar verilmek üzere HMK’nun 310/3. maddesi uyarınca Ankara 3. Fikri ve Sınai Haklar Hukuk Mahkemesi'ne TETKİKSİZ İADESİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyene iadesine, 15.02.2021 tarihinde oybirliğiyle karar verildi.
