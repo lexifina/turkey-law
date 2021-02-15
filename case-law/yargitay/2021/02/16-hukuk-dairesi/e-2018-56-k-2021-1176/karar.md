@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2018/56 E. , 2021/1176 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kullanım kadastrosu sonucunda, ...,... Mahallesi çalışma alanında bulunan 731 parsel sayılı 965,00 metrekare yüzölçümündeki taşınmaz, 6831 sayılı Yasa’nın 1744 sayılı Kanunla değişik 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarılan alanda kaldığı belirtilerek, kadastro tutanağının beyanlar hanesine, taşınmaz üzerindeki bina ve meyve ağaçlarının ...,... ’in müştereken işgalinde olduğu yazılmak suretiyle Hazine adına tespit ve tescil edildikten sonra, taşınmaz yargılama sırasında satılarak 6292 sayılı Yasa uyarınca ... adına tescil edilmiştir. Davacı ..., taşınmazın kendi fiili kullanımında olduğunu ileri sürerek, taşınmazda lehine kullanım şerhi verilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonucunda davanın “hak düşürücü süre ve hukuki yarar yönünden” reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere, dava konusu 731 parsel sayılı taşınmaz 28.01.2016 gününde 6292 sayılı Yasa uyarınca satılarak ... adına tescil edildiğine ve taşınmaz Hazine'nin mülkiyetinden çıkıp 3. şahıs adına tapuya tescil edildikten sonra, şerhe yönelik davanın dinlenme olanağı bulunmadığına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 15.02.2021 gününde oybirliğiyle karar verildi.
