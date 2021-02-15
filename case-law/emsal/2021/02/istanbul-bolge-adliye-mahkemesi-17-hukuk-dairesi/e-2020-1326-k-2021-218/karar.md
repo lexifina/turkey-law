@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+17. HUKUK DAİRESİ
+DOSYA NO: 2020/1326 Esas
+KARAR NO : 2021/218
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL 4. ASLİYE TİCARET MAHKEMESİ
+TARİHİ: 18/12/2019
+NUMARASI : 2017/351 Esas, 2019/1156 Karar
+DAVA: ALACAK (Ticari Nitelikteki Hizmet Sözleşmesinden Kaynaklanan)
+KARAR TARİHİ: 15/02/2021
+6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 352. Maddesi uyarınca dosya incelendi,
+GEREĞİ DÜŞÜNÜLDÜ: Hakimler ve Savcılar Kurulunun 03/07/2020 tarih, 635 sayılı kararı uyarınca; İstanbul Bölge Adliye Mahkemesi 45. Hukuk Dairesinin 01/09/2020 tarihi itibarıyla faaliyete geçirilmesine, İstanbul Bölge Adliye Mahkemesi 17. Hukuk Dairesindeki derdest olan dosyaların Bölge Adliye Mahkemesi Başkanı ile 17 ve 45. Hukuk Dairesi Başkanlarının katılımıyla düzenlenecek olan bir protokolle üye sayısı dikkate alınarak paylaşılmasına yönelik karar verilmiştir. Bu karar uyarınca 01/09/2020 tarihinde; Bölge Adliye Mahkemesi Başkan'ının katılımıyla 17. Hukuk Dairesinde bulunan dosyaların paylaşımı konusunda protokol düzenlenmiştir. Protokolün ikinci maddesinde; HMK'nın 353/1a maddesi uyarınca, başvuru koşulları ve benzeri nedenlerle davanın esası incelenmeden ilk derece mahkemesi kararının kaldırılıp, ilk derece mahkemesine gönderilen dosyalar yeniden hüküm kurularak Bölge Adliye Mahkemesine gönderilmişse, bu dosyalara 17. Hukuk Dairesinde bırakılmasına yönelik karar alınmış ve bu protokol kapsamında 45. Hukuk Dairesine 1862 adet dosya aktarılmıştır.Her iki Daire Başkanı arasında 03/09/2020 tarihinde tutanak düzenlenmiş; üye hakimler üzerinde bulunan dava dosyaları ile duruşması devam eden dava dosyaları ve noksan ikmalinden geri çevrilerek Daireye geri gelen dava dosyalarının tamamı 17. Hukuk Dairesinde bırakılmış, bunun karşılığında 2018 yılından bu kadar dosya 45. Hukuk Dairesine aktarılmıştır.Halen istinaf incelemesi için bekleyen iflasın ertelenmesi ve konkordato dava dosyaları her iki Daire arasında eşit bir şekilde paylaşılmış, geri kalan dava dosyaları ise, Komisyon Başkanının katılımıyla düzenlenen protokolün üçüncü maddesi gereğince birer dosya atlanarak paylaşıma tabi tutulmuş, 03/09/2020 tarihli protokol her iki Daire Başkanı tarafından imzalanmıştır. İstanbul Bölge Adliye Mahkemesi 45. Hukuk Dairesi; 2020/1668 Esas, 2021/68 Karar sayılı gönderme kararında, iş bu dosyaya daha önce 17. Hukuk Dairesi tarafından bakıldığı gerekçesiyle görevsizlik kararı vererek dosyayı Dairemize göndermiştir. 01/09/2020 tarihli protokol gereğince 45. Hukuk Dairesine 1862 dava dosyası aktarıldığı, aktarılan Dairemizin ( eski esas ) 2020/1317 Esas sayılı dava dosyası daha önce Dairemizden geçtiğinden yeniden Dairemize gönderilmiştir.Bu sebeple; Dairemize geri gönderilen ( eski esas ) 2020/1317 Esas sayılı dava dosyasından sonraki esası taşıyan 2020/1326 Esas sayılı Dairemizde kayıtlı dava dosyasının protokol gereği 45. Hukuk Dairesine aktarılması gerekli olmuştur. Bu gerekçelerl 2020/1326 Esas sayılı dava dosyasının, Dairemize aktarılan ( eski esas ) 2020/1317 Esas sayılı dava dosyasının yerine aktarılmasına dair karar verilmesi gerekmekle aşağıdaki şekilde hüküm kurulmuştur.
+H Ü K Ü M :Gerekçesi yukarıda izah edildiği üzere,01/09/2020 tarihli protokol gereği, Dairemizin 2020/1326 Esas sayılı dava dosyasının istinaf incelemesinin yapılması için İstanbul Bölge Adliye Mahkemesi 45. Hukuk Dairesine GÖNDERİLMESİNE,6100 sayılı Hukuk Muhakemeleri Kanununun 352/1 maddesi gereğince dosya üzerinde yapılan ön inceleme sonucunda oybirliği ile karar verildi.15/02/2021
