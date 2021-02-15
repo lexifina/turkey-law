@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2018/4363 E. , 2021/1306 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli kasten öldürmeye teşebbüs, azmettiren sıfatıyla nitelikli kasten öldürmeye teşebbüs
+HÜKÜMLER : Sanıklar ... hakkında nitelikli kasten öldürmeye teşebbüs, sanıklar ....hakkında ise azmettiren sıfatıyla nitelikli kasten öldürmeye teşebbüs suçlarından mahkumiyetlerine ilişkin Çorlu 2. Ağır Ceza Mahkemesinin 09.11.2017 tarih, 2017/30 esas ve 2017/236 sayılı kararı
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ... hakkında mağdur ...’a yönelik nitelikli kasten öldürmeye teşebbüs ile sanıklar ... ve ... hakkında azmettiren sıfatıyla mağdur ...’a yönelik nitelikli kasten öldürmeye teşebbüs suçlarının sübutları kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların nitelikleri tayin edilmiş, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre bozma üzerine kurulan hükümlerde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin eksik incelemeye, suç niteliğine, sanık ... müdafiinin temyiz dilekçesinde ve duruşmalı incelemede sübuta, suç niteliğine, eksik incelemeye, sanık ... müdafiinin sübuta, suç niteliğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+24.11.2015 tarihli Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 esas ve 2015/85 karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesinin iptal edilen bölümleri nazara alındığında, mahkemenin bu madde ile yaptığı uygulamalar yasaya aykırı ise de, CMUK'un 322. maddesi gereğince bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasında yer alan 5237 sayılı TCK'nin 53. maddesinin uygulanmasına ilişkin bölümlerin “Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek, 5237 sayılı TCK'nin 53/1-2-3. maddelerinin tatbikine” şeklinde değiştirilmesi suretiyle DÜZELTİLEN hükümlerin tebliğnamedeki düşünceye uygun olarak ONANMASINA, 15/02/2021 gününde oy birliğiyle karar verildi.
+15/02/2021 gününde verilen işbu karar Yargıtay Cumhuriyet savcısı Gazi Şimşek'in huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukatlar ..., 'nın yokluklarında 18/02/2021 gününde usulen ve açık olarak anlatıldı.
