@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/32004 E. , 2021/1358 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşları, vb. tüzel kişiliklerin araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜM : TCK’nın 158/2, 168/4, 62/1, 53. maddeleri gereğince mahkûmiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın suç tarihinde Sağlık Bakanlığı’nda memur olarak çalıştığı, katılanın kızının iş aradığını öğrenmesi üzerine, Sağlık Bakanlığı’nda tanıdıkları olduğunu işe alınması konusunda yardımcı olabileceğini, bunun için bir kısım masraflar yapılacağını belirterek toplamda 5.000,00 TL para aldığı, sanığın hileli hareketle haksız menfaat elde ettiği, bu suretle üzerine atılı suçu işlediğinin iddia edildiği somut olayda;
+5237 sayılı TCK'nın 158. maddesinin 2. fıkrasındaki nitelikli dolandırıcılık suçunun oluşabilmesi için failin, ismen söylemese bile kimden söz edildiğini karşı tarafın anlayacağı şekilde makamı, rütbesi, ünvanı ve lakabını belirttiği kamu görevlisini tanıdığını, hatırının sayıldığını, işini yaptıracağını söyleyerek mağduru kandırması gerektiği, somut olayda ise; sanığın, belli bir kamu görevlisi yanında hatırı sayıldığından veya kamu görevlisiyle ilişkisi olduğundan bahsetmeksizin, Sağlık Bakanlığı’nda tanıdıkları olduğunu söylemesinin atılı suçu oluşturmayıp, 5237 sayılı TCK'nın 157. maddesinde yer alan ve 02/12/2016 tarih ve 29906 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. maddeleri gereğince uzlaştırmaya tabi dolandırıcılık suçunu oluşturacağı gözetilmeden, suç vasfında yanılgıya düşülmek suretiyle yazılı şekilde kamu görevlileri ile ilişkisi olduğundan bahisle bir işin gördürüleceği vaadiyle dolandırıcılık suçundan hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 15/02/2021 tarihinde oy birliğiyle karar verildi.
