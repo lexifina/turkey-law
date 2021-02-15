@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2020/11744 E. , 2021/1388 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Kayyım tayin edilmesine ilişkin olarak açılan davada ... 3. Sulh Hukuk ve ... Sulh Hukuk Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile dosyada son karar bölge adliye mahkemelerinin faaliyete geçmesinden sonra verilmiş ise de iki farklı bölge adliye mahkemesinin yargı çevresinde kalan mahkemelerce karşılıklı olarak yetkisizlik kararı verilmiş olması ve 5235 sayılı Kanunun 36/3. maddesi gereğince bölge adliye mahkemeleri hukuk dairelerinin görevinin yargı çevresi içerisinde bulunan adlî yargı ilk derece hukuk mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+-K A R A R -
+Dava, kayyım tayini istemine ilişkindir.
+... 3. Sulh Hukuk Mahkemesince, Uyap üzerinden alınan nüfus kayıt örneğinde ... mernis adresinin olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+... Sulh Hukuk Mahkemesince ise, kayyım tayinine ilişkin yetkinin kamu düzenine ilişkin olup mahkemece re'sen nazara alınması gerektiği, kendisine kayyım atanması istenen ...'ün ... Mahallesi, ... Sokak No:62-1 ... ... adresinde ikamet ettiği, bu itibarla talebin kayyım atanması talep edilenin ikametgahının bulunduğu yer Sulh Hukuk Mahkemesince değerlendirilmesi gerektiği gerekçesiyle yetkisizlik kararı vermiştir.
+Türk Medenî Kanununun 426. maddesinde "Vesayet makamı, aşağıda yazılı olan veya kanunda gösterilen diğer hallerde ilgilisinin isteği üzerine veya re'sen temsil kayyımı atar. Bir işte yasal temsilcinin menfaati ile ... veya kısıtlının menfaati çatışıyorsa..." hükmü; 431. maddesinde ise "Vasinin atanması usûlüne ilişkin kurallar, kayyım ve yasal danışmanın atanmasında da uygulanır." hükmü getirilmiştir. Diğer yandan, aynı Kanunun 411. maddesine göre de, "Vesayet işlerinde yetki, ... veya kısıtlının yerleşim yerindeki vesayet dairelerine aittir."
+Dosya kapsamında kolluk araştırması sonucunda kayyım tayini istenilenin anne ...'ın yanında ... Mahallesi, ... Sokak No:62-1 .../... adresinde ikamet ettiği anlaşıldığından uyuşmazlığın ... 3. Sulh Hukuk Mahkemesinde çözümlenmesi gerekmektedir.
+Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince ... 3. Sulh Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 15/02/2021 gününde oybirliğiyle karar verildi.
