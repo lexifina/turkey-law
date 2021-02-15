@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2020/11837 E. , 2021/1468 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca DÜZELTİLEREK ONANMASI hakkında Daireden çıkan kararı kapsayan 18/09/2019 gün ve 2019/3495 Esas - 2019/14246 Karar sayılı ilama karşı davalı kayyım vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+-K A R A R-
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın idare adına tescili istemine ilişkin davada mahkemece bozma ilamına uyularak yapılan yargılama sonucunda davanın kabulüne dair verilen karar, taraf vekillerinin temyizi üzerine Dairemizce düzeltilerek onanmış, bu karara karşı, davalı kayyımı vekilince karar düzeltme isteminde bulunulmuştur.
+Dosyada bulunan kanıt ve belgelere, Yargıtay ilamında yazılı gerekçelere göre davalı kayyımı vekilinin aşağıdaki bentler kapsamı dışında kalan sair karar düzeltme istekleri HUMK’nun 440. maddesinde yazılı nedenlerden hiçbirisine uymadığından yerinde değildir. Ancak ;
+1-1062 sayılı Kanun ve bu kanuna dayanılarak çıkarılan Bakanlar Kurulu Kararları ve Yönetmelik hükümleri uyarınca Suriye uyruklu olup Türkiye'de taşınmazı bulunan şahıslar yönünden özel bir düzenleme getirilmiş olup Hazinenin bu taşınmazlarla ilgili davalarda taraf olarak yer alması,
+2-... İnsan Hakları Mahkemesinin 12055/17 numaralı başvuru sonucu verilen 23.10.2018 tarihli kararı ve Anayasa Mahkemesinin 2016/9364 başvuru numaralı, 01.06.2019 gün 30791 sayılı Resmi Gazete'de yayımlanan kararı da göz önüne alındığında davacı idare lehine vekalet ücretine hükmedilmemesi,
+Gerektiği bu kez yapılan incelemede anlaşıldığından;
+Davalı kayyımı vekilinin bu yönlere ilişkin karar düzeltme isteminin kabulü ile Dairemizin 18/09/2019 gün ve 2019/3495E–2019/14246K. sayılı düzeltilerek onama kararının kaldırılmasına karar verildikten sonra yapılan incelemede;
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, taraf vekillerince temyiz edilmiştir.
+Davacı idare vekilinin tüm, davalı kayyımı vekilinin ise aşağıdaki bent kapsamı dışındaki temyiz itirazları bozma ile kesinleşen yönlere ilişkin olduğundan yerinde değildir. Şöyle ki;
+1-1062 sayılı Kanun ve bu kanuna dayanılarak çıkarılan Bakanlar Kurulu Kararları ve Yönetmelik hükümleri uyarınca Suriye uyruklu olup Türkiye'de taşınmazı bulunan şahıslar yönünden getirilen özel düzenleme dikkate alındığında, Hazinenin bu taşınmazlarla ilgili davalarda taraf olarak yer alması gerektiğinin düşünülmemesi doğru olmadığı gibi,
+2-... İnsan Hakları Mahkemesinin 12055/17 numaralı başvuru sonucu verilen 23.10.2018 tarihli kararı ve Anayasa Mahkemesinin 2016/9364 başvuru numaralı, 01.06.2019 gün 30791 sayılı Resmi Gazete'de yayımlanan kararı da göz önüne alındığında davacı idare lehine vekalet ücretine hükmedilmemesi gerektiğinden,
+Hükmün yukarıda açıklanan gerekçelerle davalı kayyımı vekilinin temyiz isteminin kabulü ile BOZULMASINA, davalıdan peşin alınan karar düzeltme harcı ile temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, davacı idare harçtan muaf olduğundan harç alınmamasına, 15/02/2021 gününde oybirliğiyle karar verildi.
