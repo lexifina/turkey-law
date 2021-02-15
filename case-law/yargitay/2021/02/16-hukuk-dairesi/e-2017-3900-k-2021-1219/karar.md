@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2017/3900 E. , 2021/1219 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kadastro sırasında, ... İlçesi ... çalışma alanında bulunan temyize konu 267 ada ...,...,... ada 1 parsel sayılı muhtelif yüzölçümlü tarla niteliğindeki taşınmazlar, kazandırıcı zamanaşımı zilyetliği nedeniyle ... Tüzel Kişiliği adına tespit edilmiştir. Davacı Hazine, çekişmeli taşınmazların devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiası ile, davacı ... ise irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak 268 ada 2 parselin tespitinin iptali ve adlarına tescili istemiyle ayrı ayrı dava açmışlardır. Mahkemece, dava dosyaları birleştirilerek yapılan yargılama sonunda, davacı ...'ın davasının reddine, Hazinenin davasının kabulüne, temyize konu çekişmeli 267 ada ...,... ada 25 ve 301 ada 1 parsel sayılı taşınmazların kadastro tespitlerinin iptaline ve Hazine adına tesciline karar verilmiş; hüküm, davalı vekili ile davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve hükümde dava konusu taşınmazın parsel numarasının 268 ada 2 yerine 286 ada 2 olarak yazılmasının mahallinde düzeltilebilir maddi hata niteliğinde olduğunun anlaşılmış olmasına göre, birleşen davacı vekili ve davalı vekilinin yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden ayrı ayrı alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere,
+15.02.2021 gününde oybirliğiyle karar verildi.
