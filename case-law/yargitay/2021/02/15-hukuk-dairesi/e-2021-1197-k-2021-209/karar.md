@@ -1,0 +1,8 @@
+15. Hukuk Dairesi 2021/1197 E. , 2021/209 K.
+
+"İçtihat Metni"MAHKEMESİ:Tüketici Mahkemesi
+
+- K A R A R -
+Dava, alacak istemine ilişkindir.İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalılar vekilleri tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 19. Hukuk Dairesi'nce istinaf taleplerinin reddine karar verilmiştir.
+...Bölge Adliye Mahkemesi 19. Hukuk Dairesi'nce 29.05.2017 tarihinde verilen 2017/715 Esas, 2017/737 Karar sayılı kararın, davalılar vekilleri tarafından temyiz edilmesi üzerine Yargıtay 23. Hukuk Dairesi'nin 08.09.2020 tarihli 2017/3121 Esas, 2020/2664 Karar sayılı ilamı ile kararın onanmasına karar verilmiş, davalı ... İnşaat Sanayi ve Ticaret A.Ş. vekilince karar düzeltme talebinde bulunmuştur.
+6100 sayılı Kanun'a 6217 sayılı Kanun'la ilave edilen geçici 3. maddenin (1.) bendinde, Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanun'un 26.09.2014 tarihli ve 5236 sayılı Kanun'la yapılan değişiklikten önceki 427 ila 454. madde hükümlerinin uygulanmasına devam olunacağı hükme bağlanmıştır.O halde üç dereceli yargılama sistemine geçiş ile karar düzeltme yolu kaldırıldığından Dairemizin onama ilamı ile mahkeme kararı şekli anlamda kesinleşmiştir.SONUÇ: Yukarıda yazılı sebepten ötürü davalı... İnşaat Sanayi ve Ticaret A.Ş. vekilinin karar düzeltme dilekçesinin REDDİNE, karar düzeltme harcının karar düzeltme isteyen davalı ... İnşaat Sanayi ve Ticaret A.Ş.'ye iadesine, 15.02.2021 tarihinde oy birliğiyle karar verildi.
