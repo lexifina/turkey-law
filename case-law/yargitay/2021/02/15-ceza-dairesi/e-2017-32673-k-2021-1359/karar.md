@@ -1,0 +1,16 @@
+15. Ceza Dairesi 2017/32673 E. , 2021/1359 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık, başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+HÜKÜM : 1-TCK’nın 158/1-f-son, 168/2, 52, 53. maddeleri gereğince mahkûmiyet
+2-TCK'nın 267/1, 62, 53. maddeleri gereğince mahkûmiyet
+
+Nitelikli dolandırıcılık ve başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçlarından sanığın mahkûmiyetine ilişkin hükümler, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında “iftira” olarak gösterilen suç adının “başkasına ait kimlik veya kimlik bilgilerinin kullanılması” olarak mahallince düzeltilmesi mümkün görülmüştür.
+Sanığın sahibinden.com adlı internet sitesinde dizüstü bilgisayar satışı için ilan vererek ilanda belirtmiş olduğu telefon numarası ile müşteki ... ile görüşüp 250,00 TL bedel ile anlaştığı ve diğer müşteki Hacı’ya ait olduğunu bildiği vatandaşlık numarasını vererek paranın havale edilmesini sağlayıp parayı çektiği ve ortadan kaybolduğu, bu suretle sanığın üzerine atılı suçları işlediği iddia edilen olayda;
+1- Sanık hakkında nitelikli dolandırıcılık suçundan verilen mahkumiyet hükmüne yönelik temyiz başvurusunun incelemesinde,
+Sanık ikrarı, müşteki beyanları ve tüm dosya kapsamından sanığın mahkumiyetine ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiş, 5237 sayılı TCK'nın 53. maddesinin (1), (2), ve (4) numaralı fıkralarıyla ilgili olarak Anayasa Mahkemesi'nin verdiği 08.10.2015 tarihli ve E.2014/140, K.2015/85 sayılı kısmi iptal kararının, 24.11.2015 tarihli Resmi Gazete'de yayımlanarak yürürlüğe girdiğinden koşulları oluşması halinde infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2- Sanık hakkında başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçundan verilen mahkumiyet hükmüne yönelik temyiz başvurusunun incelemesinde,
+İftira suçunun özel bir halini düzenleyen TCK'nın 268. maddesinde tanımlanan, başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçunun oluşabilmesi için, failin işlediği suç nedeniyle kendisi hakkında soruşturma ve kovuşturma yapılmasını engellemek amacıyla, başkasına ait kimliği veya kimlik bilgilerini kullanarak başkası hakkında soruşturma ve kovuşturma başlatılmasını sağlaması gerektiği, sanığın, menfaat temin etmek amacıyla 250,00 TL’yi müşteki Hacı’ya ait olan vatandaşlık numarasına havale edilmesini sağlamak şeklindeki eyleminin nitelikli dolandırıcılık suçuna vücut verdiği ve bu suçtan da hüküm kurulduğu, bu nedenle sanık hakkında açılan ve yasal unsurları oluşmayan başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçundan beraat hükmü verilmesi gerekirken yasal ve yeterli olmayan gerekçe ile yazılı şekilde mahkumiyet hükmü verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle 5320 sayılı Kanun'un 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 15/02/2021 tarihinde oybirliğiyle karar verildi.
