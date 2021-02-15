@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2020/11547 E. , 2021/1382 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davada ... 3. Tüketici Mahkemesi ile ... Asliye Hukuk (Tüketici Mahkemesi sıfatıyla) Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile dosyada son karar Bölge Adliye Mahkemelerinin faaliyete geçmesinden sonra verilmiş ise de iki farklı Bölge Adliye Mahkemesinin yargı çevresinde kalan mahkemelerce karşılıklı olarak yetkisizlik kararı verilmiş olması ve 5235 sayılı Kanunun 36/3. maddesi gereğince Bölge Adliye Mahkemeleri hukuk dairelerinin görevinin yargı çevresi içerisinde bulunan adlî yargı ilk derece hukuk mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+- K A R A R -
+Dava, ... Kaymakamlığı İlçe Tüketici Hakem Heyeti tarafından verilen kararın iptali istemine ilişkindir.
+... 3. Tüketici Mahkemesince davalının adresinin ''.../...'' olduğu, yine itiraza konu kararın ... Kaymakamlığı İlçe Tüketici Hakem Heyeti Başkanlığına ait olduğu, yetkili mahkemenin ... Asliye Hukuk (Tüketici Mahkemesi) Mahkemesi olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+... Asliye Hukuk Mahkemesince (Tüketici Mahkemesi sıfatıyla) ise, HMK'nın 19/4 maddesi uyarınca yetkinin kesin olmadığı davalarda davalı, süresi içerisinde usulüne uygun olarak yetki itirazında bulunmazsa davanın açıldığı mahkeme yetkili hale gelir hükmünün düzenlendiği, iş bu dosyada davalının herhangi bir yetki itirazında bulunmadığı gerekçesiyle karşı yetkisizlik kararı vermiştir.
+6502 sayılı Tüketicinin Korunması Hakkında Kanunun 70. maddesinin üçüncü fıkrasında "Taraflar, tüketici hakem heyeti kararlarına karşı tebliğ tarihinden itibaren on beş gün içinde tüketici hakem heyetinin bulunduğu yerdeki tüketici mahkemesine itiraz edebilir." şeklinde tüketici hakem heyeti kararlarına karşı itiraz yolunda özel bir düzenleme öngörülmüştür.
+Somut olayda, davanın 27/11/2014 tarihinde açıldığı, davacının ".../..." Tüketici Sorunları İlçe Hakem Heyetinin kararına itiraz ettiği anlaşılmıştır. Bu durumda uyuşmazlığın, ... Asliye Hukuk Mahkemesinde (Tüketici Mahkemesi sıfatıyla) çözümlenmesi gerekmektedir.
+Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince ... Asliye Hukuk (Tüketici Mahkemesi sıfatıyla) Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 15/02/2021 gününde oybirliğiyle karar verildi.
