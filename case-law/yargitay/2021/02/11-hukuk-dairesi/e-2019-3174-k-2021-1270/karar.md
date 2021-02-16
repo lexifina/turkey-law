@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2019/3174 E. , 2021/1270 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul Anadolu 6. Asliye Ticaret Mahkemesi'nce verilen 26.09.2017 gün ve 2014/1134 - 2017/808 sayılı kararı onayan Daire'nin 15.04.2019 gün ve 2018/541 - 2019/3000 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu'nun 5219 sayılı Kanun ile değişik 440/III-1 nci maddesi uyarınca 01.01.2019 tarihinden itibaren karar düzeltme sınırının 19.680,00 TL'ye yükseltilmiş olmasına ve somut olayda ise, davacı tarafça sigorta poliçesi kapsamında ödenen 11.900 ABD DOları tazminatın rücuen tahsili istemi ile açılan işbu davada mahkemece davanın 5.287 ABD Doları bakımından kısmen kabulüne dair verilen karar davalı vekilinin temyizi üzerine Dairemizce onanmıştır. Dava tarihindeki kur dikkate alınarak davalı aleyhine hükmedilen miktar yukarıda anılan Kanun hükmü uyarınca karar düzeltme sınırının altında kalmasına göre, Dairemizin 15.04.2019 tarihli kararına yönelik karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davalıya iadesine, 16.02.2021 tarihinde oybirliğiyle karar verildi.
