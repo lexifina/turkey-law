@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2017/30970 E. , 2021/1502 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın beraatine ilişkin hükümler O yer Cumhuriyet savcısı ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, Mıstık Gıda Turizm San ve Dış Tic.Ltd.Şti yetkilisi olduğu, Akalınlar Mutfak Ltd.Şti’nin yetkilisi olan katılan ...’dan 3.000 YTL bedelli mutfak malzemesi aldığı, karşılığında aslı ele geçirilemeyen Anadolu Finans Bankası Güneşli şubesine ait 25/03/2006 keşide tarihli, 3.000 YTL bedelli çeki ibraz ettiği, çekin vadesi geldiğinde karşılığının çıkmaması üzerine sahte imza ile tanzim edilen 4 adet senedi katılana göndermek suretiyle resmi evrakta sahtecilik ve nitelikli dolandırıcılık suçlarını işlediği iddia edilen olayda; sanığa atılı dolandırıcılığa ilişkin eylemlerin TCK'nın 157/1. maddesinde düzenlenen basit dolandırıcılık suçunu oluşturacağı, bu şekilde sanığın üzerine atılı dolandırıcılık ve resmi belgede sahtecilik suçunun, TCK’nın 157/1, 204/1maddelerinde öngörülen cezanın miktar ve nevi itibariyle, TCK 66/1-e ve 67/4 maddelerine göre hesaplanan 12 yıllık dava zamanaşımı süresinin, suç tarihi olan 25/03/2006 ile inceleme tarihi arasında gerçekleştiği anlaşıldığından, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca hükmün BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak kamu davasının gerçekleşen zamanaşımı nedeniyle 5271 sayılı CMK’nın 223/8. maddesi uyarınca DÜŞMESİNE, 16/02/2021 tarihinde oybirliğiyle karar verildi.
