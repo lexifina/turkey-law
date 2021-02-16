@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2020/7134 E. , 2021/2209 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Katılan ... İdaresi adına Hazine vekilinin temyiz istemine göre yapılan incelemede;
+Suç tarihi ve ele geçirilen eşyanın niteliğine göre suçtan doğrudan zarar görmeyen Gümrük İdaresinin davaya katılmasına karar verilmesi hukuken geçersiz olup, hükmü temyize hak vermeyeceğinden, Gümrük İdaresi adına Hazine vekilinin temyiz inceleme isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan CMUK’nun 317. maddesi uyarınca REDDİNE,
+II) Dosya kapsamından TAPDK vekiline gerekçeli karar tebligatları yapılmış olsa da, yargılamanın her hangi bir aşamasında duruşma gününü bildirir davetiye tebliğ edilmediği anlaşıldığından; 5271 sayılı CMK’nun 260/1. maddesi gereğince katılan sıfatını alabilecek surette suçtan zarar görmüş bulunan Tütün ve Alkol Piyasası Düzenleme Kurumunun hükmü temyize hakkı bulunduğu gözetilerek yapılan incelemede;
+5237 sayılı TCK'nun 66/1-e ve 67. maddelerinde öngörülen asli zamanaşımının 8 yıl olduğu, zamanaşımını kesen son işlemin sanığın savunma tarihi olan 08/07/2011 olduğu ve temyiz inceleme gününde asli dava zamanaşımının dolduğu anlaşılmakla 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca hükmün BOZULMASINA, anılan maddeler uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle 5271 sayılı CMK'nun 223/8. maddesine göre DÜŞÜRÜLMESİNE, davaya konu kaçak eşyaların 5607 sayılı Yasanın 13/1. maddesi yollaması ile 5237 sayılı TCK'nun 54/4. maddesi uyarınca MÜSADERESİNE, 16.02.2021 tarihinde oy birliğiyle karar verildi.
