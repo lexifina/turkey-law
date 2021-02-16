@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2019/3902 E. , 2021/958 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 05/12/2011 gününde verilen dilekçe ile tazminat talebi üzerine bozma ilamına uyularak yapılan muhakeme sonunda; davanın kısmen kabulüne dair verilen 25/04/2019 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalı ... vekili duruşmasız olarak incelenmesi ise davacılar vekili tarafından istenilmekle, tayin olunan 16/02/2021 günü için yapılan tebligat üzerine temyiz eden davalı ... vekili Av. ... ile karşı taraf davacılar vekili Av... geldiler. Duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen tarafların sözlü açıklamaları dinlendi. Açık duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Mahkemece, Dairemizin bozma ilamı doğrultusunda araştırma ve inceleme yapılarak verilmiş olan karar usul ve yasaya uygun bulunduğundan yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harçlarının temyiz edenlere yükletilmesine, 3.050,00 TL Yargıtay vekalet ücretinin davalı ...'dan alınarak davacılara verilmesine, 3.050,00 TL Yargıtay vekalet ücretinin davacılardan alınarak davalı ...'a verilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 16/02/2021 tarihinde oy birliğiyle karar verildi.
