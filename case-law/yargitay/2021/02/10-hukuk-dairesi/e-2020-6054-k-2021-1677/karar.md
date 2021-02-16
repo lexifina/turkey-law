@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2020/6054 E. , 2021/1677 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, iş kazası sonucu maluliyete uğrayan sigortalının maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+İlk Derece Mahkemesi bozmaya uyarak ilamında belirtildiği şekilde, davanın kısmen kabulüne karar vermiştir.
+Mahkemece verilen kararın, davalılar ..., ... ve ... ortak vekili tarafından temyiz edilmesi üzerine, davalılarca her biri için ayrı ayrı ödenmesi gereken eksik temyiz harçlarının tamamlanmamasından bahisle temyiz inceleme taleplerinin yapılmamış sayılmasına dair ek karar verilmiş olup, mahkemece verilen 01/07/2020 tarihli ek kararın davalılar ..., ... ve ... ortak vekili tarafından temyiz edilmesi üzerine, Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Mahkemece verilen 09/03/2020 tarihli kararın davalılar ..., ... ve ... ortak vekiline 06/06/2020 tarihinde elektronik tebligat yolu ile tebliğ edildiği, davalılar ortak vekilinin 05/06/2020 tarihli dilekçe ile temyiz talebinde bulunduğu ancak temyiz harç ve masraflarının eksik yatırıldığının anlaşılması nedeniyle davalılar ortak vekiline 21/06/2020 tarihinde eksik temyiz harç ve masraflarının yatırılması için bir hafta kesin süre ihtaratlı muhtıranın elektronik tebligat yolu ile tebliğ edilmesine rağmen, temyiz harç ve giderlerinin kesin süre içerisinde yatırılmaması nedeniyle temyiz başvurusunun yapılmamış sayılmasına ilişkin ek karar verildiği anlaşılmakla, anılan ek karara yönelik davalılar ortak vekilinin yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan, 01/07/2020 tarihli ek kararın ONANMASINA, aşağıda yazılı temyiz harcının davalılardan alınmasına, 16/02/2021 gününde oybirliğiyle karar verildi.
