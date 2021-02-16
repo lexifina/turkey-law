@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2019/4828 E. , 2021/1315 K.
+
+"İçtihat Metni"MAHKEMESİ :Aile Mahkemesi
+DAVA TÜRÜ : Tapu İptali Ve Tescil Olmadığı Takdirde Katkı Payı Alacağı
+
+Taraflar arasında görülen ve yukarıda açıklanan davada bozma sonrası yapılan yargılama sonunda Mahkemece, asıl davanın ve karşı davanın ayrı ayrı kısmen kabul, kısmen reddine karar verilmiş olup, hükmün duruşma yapılması suretiyle Yargıtayca incelenmesi duruşmalı olarak davalı- karşı davacı vekili, duruşmasız olarak davacı- karşı davalı vekili tarafından istenilmiştir. Dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 16.02.2021 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü temyiz eden davalı- karşı davacı vekili Avukat ... ve karşı taraftan davacı- karşı davalı vekili Avukat ... geldiler. Duruşmaya başlanarak temyiz isteğinin süresi içinde olduğu anlaşıldıktan ve hazır bulunanların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek; dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve uyulan bozma ilâmında açıklandığı üzere işlem yapılıp sonucu dairesinde hüküm tesis edildiğine göre yerinde olmayan temyiz itirazlarının reddi ile usul, kanun ve bozma gereklerine uygun bulunan hükmün ONANMASINA, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, Yargıtay duruşmasının yapıldığı tarihte yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümleri uyarınca 3.050,00 TL avukatlık ücretinin davalı-karşı davacı ...'dan alınarak Yargıtay duruşmasında avukat marifetiyle temsil olunan davacı-karşı davalı ...'a verilmesine, 5.749,00 TL peşin harcın onama harcına mahsubu ile kalan 17.069,23 TL'nin temyiz eden davacı-karşı davalıdan, 25.199,40 TL peşin harcın onama harcına mahsubu ile kalan 52.602,19 TL'nin temyiz eden davalı-karşı davacıdan alınmasına, 16.02.2021 tarihinde oy birliğiyle karar verildi.
