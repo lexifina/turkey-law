@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2019/9181 E. , 2021/1423 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Sanık hakkında nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından verilen beraat hükümleri, katılan vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanığın keşidecisi ... Elektronik olan 11/04/2009 keşide tarihli 6.000TL meblağlı çeki bir şekilde ele geçirip sahte olarak doldurup borcuna karşılık tanık ...’ya verdiği, tanık ...’nın da kum ticareti işi yaptığı katılana aldığı mal karşılığında verdiği, sanığın sahte çeki piyasaya sürüp nitelikli dolandırıcılık suçunu işlediği iddia olunan olayda; resmi belgede sahtecilik suçu bakımından; her ne kadar sanık soruşturma ve yargılamanın her aşamasında, suça konu çekle bir ilgisinin olmadığını, herhangi bir kimseye çek vermediğini, çek üstünde isimleri bulunan kişileri de tanımadığını söylemişse de, suça konu çekin ön yüzünde bulunan yazı ve rakamların sanığın eli ürünü olduğu bilirkişi raporu ile belirlenmiş olup, bu hususun çek üzerinde cirosu bulunan ve çeki sanıktan aldığını beyan eden ... ve tanıklar ...’ın beyanlarıyla da doğrulandığı, bu kapsamda sahteciliğin sanık tarafından gerçekleştirildiğinin sabit olduğu dolandırıcılık suçu bakımından ise; sanığın çeki borcu olduğu beyan edilen tanık ...’ya vermesi ve tanık ...’nın da bu çeki kendi işi için mal alığı katılana verip kullanması karşısında, nitelikli dolandırıcılık suçunun yasal unsurlarının oluştuğu gözardı edilerek her iki suç yönünden sanığın mahkumiyeti yerine beraatlerine hükmedilmesi,
+Kanuna aykırı olup, katılan vekilinin süre tutum dilekçesi ile yaptığı temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasa’nın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 16/02/2021 tarihinde oybirliğiyle karar verildi.
