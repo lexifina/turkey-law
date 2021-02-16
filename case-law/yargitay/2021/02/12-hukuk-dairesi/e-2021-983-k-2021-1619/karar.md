@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2021/983 E. , 2021/1619 K.
+
+"İçtihat Metni"MAHKEMESİ : Bölge Adliye Mahkemesi 20. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki asıl dava davacısı ve birleşen dava davacısı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1-Asıl dava davacısının temyiz itirazları yönünden yapılan incelemede;
+İİK’nun 363/1. maddesine göre, istinaf yoluna başvuru süresi, ilk derece mahkemesi kararının tefhim veya tebliğinden itibaren on gündür.
+Somut olayda; ilk derece mahkemesince kararın davacı vekilinin yüzüne karşı 16.01.2020 tarihinde tefhim edildiği, davacı vekilince süre tutum dilekçesinin yasal 10 günlük süreden sonra 25.02.2020’da sunulduğu, buna göre istinaf isteminin süresinde olmadığı tespit edilmiştir.
+O halde; Bölge Adliye Mahkemesi’nce İİK'nun 365/3. maddesi uyarınca davacı vekilinin istinaf başvurusunun süre aşımından reddine karar verilmesi gerekirken, borçlunun istinaf başvurusunun esastan reddine karar verilmesi hatalı ise de sonucu doğru Bölge Adliye Mahkemesi kararının yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 370. maddesi uyarınca ONANMASINA, alınması gereken 59,30 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline,
+2-Birleşen dava davacısının temyiz itirazları yönünden yapılan incelemede;
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nin 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nin 370. maddeleri uyarınca ONANMASINA, alınması gereken 59,30 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, 16/02/2021 gününde oy birliğiyle karar verildi.
