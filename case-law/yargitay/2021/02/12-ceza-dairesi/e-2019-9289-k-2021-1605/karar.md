@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/9289 E. , 2021/1605 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62/1, 50/4, 50/1-a, 52/2-4, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, açıklanan gerekçeye göre;
+Dosya içeriğine göre, olay günü gündüz vakti, meskun mahal dışı iki şeritli bölünmüş asfalt Devlet karayolunda, sanığın sevk ve idaresindeki otobüs ile seyri sırasında direksiyon hakimiyetini kaybetmesi üzerine otobüsün yolun sağına devrilmesi şeklinde meydana gelen ve otobüste yolcu olarak bulunan on altı katılanın yaralanması ile sonuçlanan olayda, taksirli suçlar açısından temel cezanın belirlenmesinde; TCK'nın 61/1. ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle, aynı Kanunun 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, tam kusurlu olarak meydana getirdiği kaza sonucu on altı katılanın bir kısmının nitelikli, bir kısmının ise basit tıbbi müdahale ile giderilebilir şekilde yaralanmasına neden olan sanık hakkında, adalet ve hakkaniyet kuralları uyarınca cezada orantılılık ilkesi gözetilerek alt sınırdan uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde hüküm kurularak sanık hakkında eksik cezaya hükmolunması;
+Kanuna aykırı olup, sanığın ve katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi ve halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün isteme uygun olarak BOZULMASINA; 16/02/2021 tarihinde oybirliğiyle ile karar verildi.
