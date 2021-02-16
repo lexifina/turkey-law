@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2020/634 E. , 2021/1375 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 26.
+
+Taraflar arasındaki tazminat davasının yargılaması sonunda; kararda yazılı nedenlerle istinaf başvurusunun esastan reddine dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+
+Davacılar vekili, 02.08.2013 tarihinde, müvekkillerinin kızı ...'ın, zorunlu mali mesuliyet sigortası bulunmayan traktörün römorkundan düşerek vefat ettiğini belirterek fazlaya dair hakları saklı kalmak kaydıyla her bir davacı için 2.000,00'er TL destekten yoksun kalma tazminatının dava tarihinden işleyecek yasal faiziyle birlikte davalıdan tahsilini talep etmiş, 09.10.2017 tarihinde taleplerini anne için 60.218,64 TL'ye, baba için 45.776,88 TL'ye artırmıştır.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, davanın kabulü ile anne ... için 60.218,64 TL ve baba ... için 45.776,88 TL destekten yoksun kalma tazminatının dava tarihinden işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmiş; hükme karşı davalı vekili tarafından istinaf kanun yoluna başvurulmuştur.
+Ankara Bölge Adliye Mahkemesince, davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b,1 maddesi uyarınca esastan reddine karar verilmiş; Bölge Adliye Mahkemesi kararı, davalı vekili tarafından temyiz edilmiştir.
+1-6100 Sayılı Hukuk Mahkemeleri Kanunu’nun 362/1.a maddesinde öngörülen kesinlik sınırı, 6763 Sayılı Kanunun 44. maddesiyle HMK'ya eklenen EK-Madde 1'de öngörülen yeniden değerleme oranı da dikkate alındığında 2019 yılı için 58.800,00 TL'dir.
+Davacı baba ... lehine hükmedilen tazminat miktarı itibariyle temyize konu edilen karar kesin niteliktedir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 1/6/1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay tarafından da temyiz isteminin reddine karar verilebileceğinden davalı vekilinin temyiz dilekçesinin davacı ... yönünden reddine karar vermek gerekmiştir.
+2-İlk derece mahkemesince verilen karara yönelik olarak davalı vekili tarafından yapılan istinaf başvurusu üzerine HMK'nın 355 vd. maddeleri kapsamında yöntemince yapılan inceleme sonucunda Bölge Adliye Mahkemesince maddi tazminat yönünden verilen kararda, dosya kapsamına göre saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kurallarına aykırı bir yön olmadığı gibi HMK'nın 369/1. ve 371. maddelerinin uygulanmasını gerektirici nedenlerin de bulunmamasına göre davalı vekilinin davacı anne ... yönünden temyiz itirazlarının reddiyle usul ve yasaya uygun Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin, davacı ... yönünden temyiz isteminin (dilekçesinin) REDDİNE, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin davacı ... yönünden temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, aşağıda dökümü yazılı 2.249,01 TL kalan onama harcının davalıdan alınmasına, 16/02/2021 gününde oybirliğiyle karar verildi.
