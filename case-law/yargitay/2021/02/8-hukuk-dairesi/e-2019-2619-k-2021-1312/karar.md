@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2019/2619 E. , 2021/1312 K.
+
+"İçtihat Metni"MAHKEMESİ :Aile Mahkemesi
+DAVA TÜRÜ : Katkı Payı Alacağı
+
+Taraflar arasında görülen ve yukarıda açıklanan davada bozma sonrası yapılan yargılama sonunda Mahkemece, davanın kısmen kabul kısmen reddine karar verilmiş olup, hükmün duruşma yapılması suretiyle Yargıtayca incelenmesi davalı vekili, duruşmasız olarak davacı vekili tarafından istenilmiştir. Dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 16.02.2021 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü temyiz eden davalı vekili Avukat ... ve karşı taraftan temyiz eden davacı vekili Avukat ... geldiler. Duruşmaya başlanarak temyiz isteğinin süresi içinde olduğu anlaşıldıktan ve hazır bulunanların sözlü açıklaması dinlendikten sonra duruşmaya son verilerek; dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve uyulan bozma ilâmında açıklandığı üzere işlem yapılıp sonucu dairesinde hüküm tesis edildiğine göre yerinde olmayan temyiz itirazlarının reddi ile usul, kanun ve bozma gereklerine uygun bulunan hükmün ONANMASINA, Yargıtay duruşmasının yapıldığı tarihte yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümleri uyarınca 3.050,00 TL avukatlık ücretinin davacıdan alınarak Yargıtay duruşmasında avukat marifetiyle temsil olunan davalıya verilmesine, Yargıtay duruşmasının yapıldığı tarihte yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümleri uyarınca 3.050,00 TL avukatlık ücretinin davalıdan alınarak Yargıtay duruşmasında avukat marifetiyle temsil olunan davacıya verilmesine, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 44,40 TL peşin harcın onama harcına mahsubu ile kalan 14,90 TL'nin temyiz eden davacıdan alınmasına, 3.661,00 TL peşin harcın da onama harcına mahsubu ile kalan 10,980,01 TL'nin temyiz eden davalıdan alınmasına, 16.02.2021 tarihinde oy birliğiyle karar verildi.
