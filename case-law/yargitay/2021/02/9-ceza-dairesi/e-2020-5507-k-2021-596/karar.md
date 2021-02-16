@@ -1,0 +1,9 @@
+9. Ceza Dairesi 2020/5507 E. , 2021/596 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Görevi kötüye kullanma
+Hüküm : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Bursa Barosuna kayıtlı avukat olan sanığın, iddianame anlatımında yer alan, katılanın sahibi olduğu alacaklı... Boya ve Kimyevi Madde Tarım San. Tic. Ltd. Şti. vekili sıfatıyla borçlular ... Tekstil San. Tic. Ltd. Şti. ile ...Tekstil San. Tic. Ltd. Şti. hakkında yürüttüğü icra takipleri ile ilgili olarak, 30/04/2013 tarihinde konuşmak üzere gittiği katılanın işyerindeki masasının üzerinde bulunan rıza dışında aldığı 04/08/2009 tanzim tarihli, 300.000,00 TL bedelli senedi, katılanın kendisi hakkındaki şikayetten vazgeçmesi karşılığında iade edeceğini, aksi takdirde katılan ve katılanın sahibi olduğu şirketlerle ilgili olarak...nda bulunan senetleri üçüncü şahıslar aracılığıyla işleme koyacağını söylemesi suretiyle avukatlık görevini kötüye kullandığı iddiasıyla ilgili olarak, Bursa 4. Ağır Ceza Mahkemesinin 2015/484 Esas sırasına kayıtlı kamu görevlisinin resmi belgede sahteciliği ve hizmet nedeniyle güveni kötüye kullanma suçlarından sanık hakkında kamu davalarının açıldığı UYAP sisteminden yapılan sorgulama ve adı geçen mahkemenin 18/12/2020 tarihli yazısından anlaşılmakla, anılan dosya ile temyize konu bu dosya arasında suç ve sanık yönünden şahsi, fiili ve hukuki bağlantı olduğu ve delillerin birlikte değerlendirilmesinde zorunlululuk bulunduğundan davaların birleştirilmesi lüzumu,
+Bozmayı gerektirmiş, katılan vekili ile o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, aradaki fiili ve hukuki bağlantı nedeniyle sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı Ceza Muhakemeleri Usulü Kanununun 321. maddesi uyarınca BOZULMASINA, 16/02/2021 tarihinde oy birliğiyle karar verildi.
