@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2020/22493 E. , 2021/2744 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme, suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1-Anayasa'nın 141 ve 5271 sayılı CMK'nın 34, 230 ve 289. maddeleri uyarınca mahkeme kararlarının denetimine imkan verecek şekilde açık ve gerekçeli olması, gerekçe bölümünde mevcut delillerin tartışılması, değerlendirilmesi, reddedilen veya kanıtlama yönünden üstün tutulan delillerin neler olduğu ve nedenlerinin gösterilmesi, delillerle sonuç arasında bağ kurulması, bir başka deyişle eldeki delillerle neden bu sonuca varıldığının anlatılması gerektiği, tüm bunların ışığında ulaşılan kanaat, sanığın suç oluşturduğu kabul edilen eylemi, bunun yasal unsurları ve nitelendirmesi, uygulanacak kanun maddesi ve CMK’nın 230. maddesinde belirtilen diğer unsurların bulunması gerektiği gözetilmeden sanıklar hakkında gerekçesiz biçimde hükümler kurulması,
+2-Hükümden sonra 24/10/2019 tarihinde 30928 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 26. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bentler arasında yer alan ve 5237 sayılı TCK'nın 165. maddesinde tanımı yapılan suç eşyasının satın alınması veya kabul edilmesi suçunun uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek 7188 sayılı Kanun'un 26. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı Kanun'un 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanık ...’nun hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+
+Bozmayı gerektirmiş, sanık ...’nın ve sanık ...’nun temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükümlerin diğer yönleri incelenmeksizin isteme kısmen uygun olarak BOZULMASINA, 16.02.2021 gününde oybirliğiyle karar verildi.
