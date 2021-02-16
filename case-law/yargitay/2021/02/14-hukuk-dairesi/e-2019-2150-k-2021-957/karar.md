@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2019/2150 E. , 2021/957 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 08/09/2014 ve 13/03/2015 günlerinde verilen dilekçelerle önalım hakkından kaynaklanan tapu iptali ve tescil talebi üzerine bozma ilamına uyularak yapılan muhakeme sonunda; asıl ve birleştirilen davaların kabulüne dair verilen 14/02/2019 günlü hükmün Yargıtayca duruşmalı olarak incelenmesi davalılar vekili tarafından istenilmekle, tayin olunan 16/02/2021 günü için yapılan tebligat üzerine temyiz eden davalılar vekili Av. ... ve karşı taraf davacılar vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen tarafların sözlü açıklamaları dinlendi. Açık duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Mahkemece, Dairemizin bozma ilamı doğrultusunda araştırma ve inceleme yapılarak verilmiş olan karar usul ve yasaya uygun bulunduğundan yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine, 3.050,00 TL Yargıtay duruşma vekalet ücretinin davalılardan alınarak davacılara verilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 16/02/2021 tarihinde oy birliği ile karar verildi.
