@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2017/3596 E. , 2021/1458 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter, kayıt ve belgeleri gizleme
+HÜKÜM : Mahkumiyet
+
+1-5271 sayılı CMK'nin 5728 sayılı Yasa ile değişik 231/5. maddesi uyarınca mahkemece hükmolunan iki yıl veya daha az süreli hapis veya adli para cezasına ilişkin hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için, sanığın daha önce kasıtlı bir suçtan mahkum olmamış bulunması, mahkemece sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak, yeniden suç işlemeyeceği hususunda kanaate varılması ve suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi gerekmektedir. İncelenen dosyada, defter ve belgeleri ibraz etmeme suçu neticesinde oluşan herhangi bir somut maddi zarar bulunmadığı halde, engel sabıkası bulunmayan ve hakkında takdiri indirim uygulanarak cezası ertelenen sanık hakkında, zarar giderilmediğinden bahisle yasal olmayan gerekçeyle yazılı şekilde hükmün açıklanmasının geri bırakılmasına yer olmadığına hükmedilmesi,
+2- 2006, 2007 ve 2008 takvim yıllarına ait defter ve belgelerin 30.09.2011 tarihli tebligatla istenmiş olması nedeniyle suç tarihinin 16.10.2011 olacağı, 03/07/2009 tarih ve 27277 sayılı Resmi Gazete'de yayımlanan 16/06/2009 tarih ve 5904 sayılı Kanunun 23. maddesiyle yapılan değişiklikle sanığın suçunun cezasının asgari haddinin onsekiz ay olduğu gözetilmeden eksik ceza tayini,
+Yasaya aykırı, sanık müdafinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, sanığın ceza miktarı itibariyle kazanılmış hakkının korunmasına, 16.02.2021 tarihinde oy birliği ile karar verildi.
