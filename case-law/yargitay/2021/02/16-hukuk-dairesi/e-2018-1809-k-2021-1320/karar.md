@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2018/1809 E. , 2021/1320 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Yargıtay bozma ilamında özetle; "6360 sayılı Kanun uyarınca ilgili il ve ilçe belediyeleri davaya dahil edilerek taraf teşkili sağlandıktan sonra, davaya konu taşınmazın 20-25 yıl öncesine ait hava fotoğraflarının jeodezi ve fotogrametri bilirkişisi tarafından değerlendirilmesi yöntemiyle taşınmaz üzerinde imar-ihyanın tamamlandığı ve ekonomik amaca uygun zilyetliğin başladığı tarihin belirlenmesi, yerel bilirkişi ve tanık sözlerinin bilimsel raporlarla denetlenmesi ve sonucuna göre karar verilmesi" gereğine değinilmiştir. Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, 20.10.2017 tarihli bilirkişi raporunda (A) harfiyle gösterilen 4.341,83 metrekare yüzölçümlü taşınmazın aynı adada son parsel numarası verilerek davacı adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 17.02.2021 gününde oybirliği ile karar verildi.
