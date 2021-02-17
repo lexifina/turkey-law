@@ -1,0 +1,9 @@
+15. Hukuk Dairesi 2020/2288 E. , 2021/318 K.
+
+"İçtihat Metni"MAHKEMESİ:Tüketici Mahkemesi
+
+K A R A R -
+Dava, eser sözleşmesinden kaynaklanan bakiye iş bedelinin tahsiline yönelik başlatılan ilamsız icra takibine davalının süresinde itirazı üzerine itirazın iptali istemine ilişkindir.
+Mahkemece verilen görevsizlik ve yetkisizlik kararları taraflarca temyiz edilmeksizin kesinleşmiş olup, ... 4. Tüketici Mahkemesi’nin 2016/1797 E., 2019/630 K. sayılı ilamı ile davanın kabulüne, itirazın iptali ile takibin devamına dair verilen 18.12.2019 tarihli kararın davalı tarafından süresinde istinaf edilmesi sonucunda, ... Bölge Adliye Mahkemesi 15. Hukuk Dairesi’nin 2020/585 E., 2020/476 K. sayılı ilamı ile dosyanın temyiz incelemesi yapılmak üzere Yargıtay 15. Hukuk Dairesi’ne gönderilmesi için mahkemesine iade edilmesine karar verildiği görülmüştür.
+Bölge Adliye Mahkemeleri 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 25 ve geçici 2. maddeleri uyarınca kurulmuş ve Adalet Bakanlığı’nın 07.11.2015 tarihli 29525 sayılı Resmi Gazete’de yayınlanan kararı uyarınca tüm yurtta 20.07.2016 tarihinde göreve başlamışlardır.6100 sayılı Hukuk Muhakemeleri Kanunu’nun 341. maddesi uyarınca ilk derece mahkemelerinden verilen nihai kararlar istinaf yoluna tabidir.Yerel mahkemece itirazın iptali istemine ilişkin görülmekte olan davada nihai karar 20.07.2016 tarihinden sonra verilmiştir.Yukarıda açıklanan sebeple kanun yolu inceleme görevi Bölge Adliye Mahkemesine ait olduğundan, ilgili Bölge Adliye Mahkemesi Hukuk Dairesine gönderilmek üzere dosyanın mahalli mahkemesine iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda gösterilen sebeple dosyanın ilgili Bölge Adliye Mahkemesi Hukuk Dairesine gönderilmesi için mahalli mahkemesine İADESİNE, 17.02.2021 tarihinde oy birliğiyle karar verildi.
