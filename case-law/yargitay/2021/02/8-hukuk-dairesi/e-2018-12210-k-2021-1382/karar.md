@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2018/12210 E. , 2021/1382 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Elatmanın Önlenmesi Ve Ecrimisil
+
+K A R A R
+
+Temyiz harcının kaynağı; 10.05.1965 tarihli ve 1965/1-1 sayılı Yargıtay İçtihadı Birleştirme Kurulu kararıdır. Bu İçtihadı Birleştirme Kurulu kararına göre; temyiz yoluna başvurmada nispi ilam harcının dörtte birinin peşin olarak alınması gerekir. Yerel Mahkemenin davanın kabulüne yönelik kararını temyiz eden davalı ...’ın temyiz karar harcını eksik yatırdığı anlaşılmıştır. Hükmü temyiz eden davalının, Mahkemece hükmedilen karar ve ilam harcının dörtte biri oranında nispi temyiz karar harcı yatırması gerektiğinden 25.01.1985 tarihli ve 5/1 sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı ile 6100 sayılı HMK'nin Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'un 434. maddesi uyarınca, temyiz karar harcını tamamlaması için adına muhtıra çıkarılması, verilecek yedi günlük kesin süre içerisinde temyiz karar harcını tamamlaması aksi halde temyizden vazgeçmiş sayılacağı hususunun muhtırada belirtilmesi, verilen kesin süre içinde temyiz harcının tamamlanmaması halinde temyiz başvurusunun yapılmamış sayılmasına karar verileceği konusunda aynı biçimde muhtırada uyarı yapılması, tebliğ tarihinden itibaren yedi günlük kesin sürenin dolmasının beklenmesi, verilen kesin süre içinde harcın tamamlanması halinde dosyanın temyiz incelemesi için gönderilmesi, tamamlanmaması halinde ise Mahkemesince, kararın temyiz edilmemiş sayılmasına karar verilerek, yedi günlük temyiz süresinin beklenmesi, bu kararın temyizi halinde temyiz incelemesi için gönderilmek üzere, dosyanın Yerel Mahkemesine GERİ ÇEVRİLMESİNE, 17.02.2021 tarihinde oy birliğiyle karar verildi.
