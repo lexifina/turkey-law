@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2020/5528 E. , 2021/661 K.
+
+"İçtihat Metni"
+
+Başkalarına ait kimlik veya kimlik bilgilerini kullanma ve resmi belgede sahtecilik suçlarından sanık ... hakkında yapılan yargılama sonunda; Mersin 2. Asliye Ceza Mahkemesiyle Şanlıurfa 5. Asiye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosyaların içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında olayları ve suç tarihleri yönünden hukuki, fiili ve şahsi irtibat bulunmadığı, varsa ortak delillerin onaylı örneklerinin temininin de mümkün bulunmasına göre bu aşamada davaların birlikte yürütülmesinde yarar görülmediğinden Mersin 2. Asliye Ceza Mahkemesinin 2019/377 E. sayılı davası ile Şanlıurfa 5. Asliye Ceza Mahkemesinin 2017/1047 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Mersin 2.Asliye Ceza Mahkemesinin 03/03/2020 tarih ve 2019/377 E. 2020/164 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 17/02/2021 tarihinde oy birliğiyle karar verildi.
