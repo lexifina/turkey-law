@@ -1,0 +1,7 @@
+7. Ceza Dairesi 2020/4152 E. , 2021/2281 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : 5015 sayılı Kanuna muhalefet
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Bölge Adliye Mahkemesi tarafından gerçekleştirilen inceleme neticesinde sanık ... hakkında 5015 sayılı Kanuna muhalefet suçundan verilen mahkumiyet hükmüne ilişkin istinaf itirazları yerinde görüldüğünden, sanık hakkında 5015 sayılı Kanuna muhalefet suçundan açılan kamu davasının TCK'nun 66/1-e maddesi uyarınca belirlenen 8 yıllık asli dava zamanaşımının, sanığın savunmasının alındığı 28/05/2009 tarihinden itibaren ilk derece mahkemesinin hüküm tarihinden önce 28/05/2017 tarihinde gerçekleşmesi nedeniyle 5271 sayılı CMK'nun 223/8. maddesi gereğince DÜŞMESİNE karar verilmek sureti ile HÜKMÜN DÜZELTİLEREK İSTİNAF BAŞVURUSUNUN ESASTAN REDDİNE dair kurulan hükme yönelik temyiz sebepleri yerinde görülmediğinden, Enerji Piyasası Düzenleme Kurumu vekilinin temyiz isteminin 5271 sayılı CMK'nun 302/1. madde ve fıkrası gereğince ESASTAN REDDİNE, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarihli ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı CMK'nun 304. maddesi uyarınca dosyanın Akçakale 1. Asliye Ceza Mahkemesine, kararın bir örneğinin bilgi için ... Bölge Adliye Mahkemesi 15. Ceza Dairesi'ne gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 17/02/2021 tarihinde oy birliğiyle karar verildi.
