@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2020/5217 E. , 2021/1691 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : CMK'nın 231/11. maddesi uyarınca açıklanan TCK'nın 85/1, 62,
+53/6, 63. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taksirle öldürme suçundan yapılan yargılama sonucunda, sanığın TCK’nın 85/1, 62. maddeleri gereğince 1 yıl 8 ay hapis cezası ile cezalandırılmasına, CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca sanığın 5 yıllık denetim süresine tabi tutulmasına dair Tuzla 1.Asliye Ceza Mahkemesinin 22.02.2010 tarih, 2009/1426 esas, 2010/227 karar sayılı kararının 08.06.2010 tarihinde kesinleşmesini müteakip sanığın, deneme süresi içerisinde 23.06.2014 tarihinde işlediği mala zarar verme suçu nedeniyle, İstanbul Anadolu 63. Asliye Ceza Mahkemesinin 17/11/2015 tarihli ve 2014/1480 esas- 2015/1501 Karar sayılı, 2000 TL kesin adli para cezasına mahkumiyeti nedeniyle ihbarda bulunulmasını müteakip, duruşma açılarak, 22.02.2010 tarihli hükmün CMK'nın 231/11. maddesi gereğince açıklanmasına ilişkin İstanbul Anadolu 7. Asliye Ceza Mahkemesinin 03.05.2016 tarih 2015/414 - 2016/258 sayılı kararını kapsayan dosya incelendi:
+Olay tarihinde gece saat 20:30 sıralarında sanık idaresindeki kamyoneti ile yerleşim yerinde, tek yönlü, üç şeritli aydınlatma olan yolda seyir halinde iken olay mahalli sokak girişine geldiğinde, yolun solundan sağına geçmek için yola giren yaya ...’a aracının ön kısımları ile çarpması sonucu yayanın öldüğü, kaza tespit tutanağı, mahkeme keşif trafik bilirkişi raporu ve Adli Tıp İstanbul Trafik İhtisas Dairesi raporu ile sanığın tali kusurlu olduğunun tespit ve kabul edildiği olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusuru olmadığına, kasıtlı suç nedeniyle hükmün açıklanamayacağına ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA; 17.02.2021 tarihinde oybirliğiyle karar verildi.
