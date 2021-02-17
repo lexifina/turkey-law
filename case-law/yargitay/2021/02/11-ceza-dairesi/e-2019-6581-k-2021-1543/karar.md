@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2019/6581 E. , 2021/1543 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+HÜKÜM : Mahkumiyet
+
+1-Sanık hakkında “ 2009 takvim yılında sahte fatura kullanma” suçunu işlediği iddiasıyla açılan kamu davasında; sanığın suça konu olan faturaların gerçek bir ticari ilişkiye dayandığını, sahte fatura kullanmadığını savunması, UYAP üzerinden yapılan sorgulamada, sanığın kullandığı faturaları düzenleyen mükellef Arslan Cengiz hakkında 2009 takvim yılında sahte fatura düzenleme suçundan açılan kamu davasında, Küçükçekmece 11.Asliye Ceza Mahkemesi‘nin 2011/59 Esas, 2013/228 Karar sayılı ilamı ile verilen mahkümiyet hükmünün, Dairemizin 2017/9226 Esas 2019/6566 Karar sayılı ilamı ile bozulmasına karar verildiği anlaşıldığından, maddi gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından;
+a)Suça konu faturaları düzenleyen Arslan Cengiz hakkında yukarıda adı geçen dava dosyasının akıbetinin araştırılması, dava dosyasının getirtilerek bu davayı ilgilendiren delillerin onaylı örneklerinin dosyaya intikal ettirilmesi,
+b)Faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden; mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim ve tesellüm belgeleri, bedelinin ödendiğine dair ticari teamüle uygun, kanıtlama yeterliliği olan ve sanık tarafından ibraz edilen tediye makbuzları, diğer banka hesapları ve kasa mevcuduyla uyumlu geçerli belgeler, faturaları düzenleyenin yeterli mal girişi veya üretimi olup olmadığı da dikkate alınarak, faturaları düzenleyen mükellef ile sanığın ticari defter ve belgeleri üzerinde karşılıklı bilirkişi incelemesi yaptırılması, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik inceleme ve araştırma sonucu mahkumiyet hükmü kurulması yasaya aykırı,
+2-Kabule göre de;
+a)5237 sayılı TCK'nin 43. maddesinde, "değişik zamanlarda" ibaresine yer verilmesi, suça konu faturaların aynı anda, 2009 yılı Mart ayı KDV beyannamesinde kullanıldığının anlaşılması karşısında; 5237 sayılı TCK'nin 43. maddesi kapsamında zincirleme suç koşullarının oluşmadığı gözetilmeden, zincirleme şekilde işlenmiş sahte fatura kullanma suçundan hüküm kurulması,
+b)Suç tarihinin, suça konu faturaların 2009 Mart ayı KDV beyanında kullanılması nedeniyle 25.04.2009 olduğu gözetilmeden gerekçeli karar başlığına "2009" olarak eksik yazılması,
+c)5237 sayılı TCK'nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 17.02.2021 tarihinde oy birliğiyle karar verildi.
