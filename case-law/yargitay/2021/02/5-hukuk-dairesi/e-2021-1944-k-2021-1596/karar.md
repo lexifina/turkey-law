@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2021/1944 E. , 2021/1596 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atma nedeniyle tazminat davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalı ... vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 14. Hukuk Dairesince esastan reddine karar verilmiş, bu kararın davalı ... vekilinin temyizi üzere hükmün kesin olduğundan bahisle temyiz talebinin reddine dair verilen yukarıda gün ve sayıları yazılı EK kararın Yargıtay'ca incelenmesi davalı ... vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atma nedeniyle tazminat istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı ... vekili tarafından yapılan istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 14. Hukuk Dairesince esastan reddine karar verilmiş olup, bu kararın davalı ... vekilinin temyizi üzerine kararın kesin olduğundan bahisle HMK’nun 362/1-a maddesi gereğince temyiz talebinin reddine dair verilen karar yine davalı ... vekilince süresi içerisinde temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre ... Bölge Adliye Mahkemesi 14. Hukuk Dairesinin 22.10.2020 tarih ve 2019/1923 E.- 2020/1307 K. sayılı karara karşı yapılan temyiz isteminin 6100 sayılı HMK'nun 362/1-a maddesi uyarınca miktar yönünden reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan ... Bölge Adliye Mahkemesi 14. Hukuk Dairesinin 24.12.2020 tarih ve 2019/1923 E. - 2020/1307 K. sayılı temyiz başvurusu değerlendirme kararının HMK 370.maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 17/02/2021 gününde oybirliğiyle karar verildi.
