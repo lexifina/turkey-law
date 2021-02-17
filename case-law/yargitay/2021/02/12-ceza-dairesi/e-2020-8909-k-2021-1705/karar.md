@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2020/8909 E. , 2021/1705 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suçlar : Trafik güvenliğini tehlikeye sokma, 6136 sayılı Kanuna muhalefet
+Hüküm : 1-TCK'nın 179/3-2, 62/1, 50/1-a, 52/2-4. maddelerine göre mahkumiyet
+2-6136 sayılı Kanunun 13/1, 5237 sayılı TCK'nın 62/1, 52/2-4. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma ve 6136 sayılı Kanuna muhalefet suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık tarafından temyiz incelemesine konu edilen eylemlere ilişkin mahkeme kararındaki nitelendirmeye, 28.06.2014 tarihli ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 31. maddesi ile değişik Yargıtay Kanununun 14. maddesindeki; “Ceza Dairelerinde: a)Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır. b) Çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir.” hükmüne, 12.10.2020 olan tebliğname tarihi dikkate alındığında; bir yıldan üç yıla kadar hapis ve otuz günden yüz güne kadar adlî para cezası yaptırımı öngören 6136 sayılı Yasaya muhalefet suçunun cezasının, TCK'nın 179/3-2. madde ve fıkrasındaki üç aydan iki yıla kadar hapis cezası yaptırımı öngören trafik güvenliğini tehlikeye sokma suçunun cezasından daha ağır olmasına ve Yargıtay Kanununun 14. maddesi uyarınca hazırlanan 23/01/2020 gün ve 2020/1 sayılı Yargıtay Büyük Genel Kurul kararı gereğince, temyize konu hükümlerin incelenmesi görevi Yargıtay 8. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye GÖNDERİLMESİNE, 17.02.2021 tarihinde oybirliğiyle karar verildi.
