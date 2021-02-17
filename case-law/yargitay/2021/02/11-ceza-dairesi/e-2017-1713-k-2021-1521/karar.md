@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2017/1713 E. , 2021/1521 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+HÜKÜM : Mahkumiyet
+
+1-2009 takvim yılında sahte fatura kullanma suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafinin temyiz talebinin incelenmesinde;
+Gelir vergisi beyannamesinde kullanılan suça konu 06.03.2009 tarihli fatura dikkate alınarak gerekçeli karar başlığındaki 25.03.2010 şeklinde yanlış yazılan suç tarihinin 16.03.2010 olarak mahallinde düzeltilmesi, 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışılarak değerlendirildiği, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı, incelenen dosyaya göre kurulan hükümde bir isabetsizlik bulunmadığı anlaşılmış, sanık müdafinin temyiz nedenleri yerinde görülmemiş olduğundan, hükmün ONANMASINA,
+2-2008 takvim yılında sahte fatura kullanma suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafinin temyiz talebinin incelenmesinde;
+2008 takvim yılı 6. ve 7. aylarına ait suça konu faturaların gelir vergisi beyannamesinde kullanılmasından dolayı, suç tarihinin 16.03.2009 olduğu gözetilerek yapılan incelemede,
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilen delillere, mahkemenin kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz taleplerinin reddine, ancak;
+5237 sayılı TCK'nin 43/1. maddesinin uygulanabilmesi için "bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi" gerektiği, suça konu faturaların tekbir beyanname döneminde kullanıldığı ve zincirleme suç hükümlerinin uygulanamayacağı gözetilmeden, sanık hakkında TCK'nin 43/1. maddesi uygulanmak suretiyle fazla ceza tayini,
+Yasaya aykırı, sanık müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden hükmün bu sebepten dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, hüküm fıkrasından 5237 sayılı Kanun’un 43. maddesinin uygulanmasına ilişkin bölümler çıkartılarak, takdiri indirim de uygulandıktan sonra sonuç cezanın "2 yıl 6 ay" hapis cezası olarak belirlenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 17.02.2021 tarihinde oy birliğiyle karar verildi.
