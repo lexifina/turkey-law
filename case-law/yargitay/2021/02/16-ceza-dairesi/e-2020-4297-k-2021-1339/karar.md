@@ -1,0 +1,14 @@
+16. Ceza Dairesi 2020/4297 E. , 2021/1339 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : Yargıtay bozma ilamı üzerine Gaziantep Bölge Adliye Mahkemesi 4. Ceza Dairesinin 09.10.2018 tarih 2018/3305E – 2018/2177K sayılı ilamının kaldırılarak TCK'nın 314/2, 3713 sayılı Kanunun 5/1 TCK'nın 62, 53,58/9, 63 maddeleri uyarınca mahkumiyetine ilişkin kararı
+
+İlk Derece Mahkemesince verilen hükümler temyiz edilmekle;
+Sanık hakkında tayin olunan cezanın süresi itibariyle yasal şartları oluşmadığından, sanık ve müdafiinin duruşma isteminin CMK'nın 299. maddesi gereğince REDDİNE,
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre yapılan temyiz incelemesi sonunda dosya incelenerek gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yargıtay Ceza Genel Kurulunun 26.09.2017 tarih, 2017/16-956 Esas ve 2017/370 sayılı kararı ile onanarak kesinleşen, Dairemizin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 esas, 2017/3 sayılı kararında; "Bylock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bir suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının her türlü şüpheden uzak kesin kanaate ulaştıracak teknik verilerle tespiti halinde kişinin örgütle bağlantısını gösteren delil olacağının kabul edildiği gözetilmekle,
+Bylock kullanıcısı olduğunu kabul etmeyen sanığın, bylock uygulamasını kullandığının kuşkuya yer vermeyecek şekilde teknik verilerle tespiti halinde, bylock kullanıcısı olduğuna dair delilin atılı suçun vasfı açısından belirleyici nitelikte olması karşısında, ilgili birimlerden Bylock tespit ve değerlendirme tutanağının getirtilip değerlendirilerek, ayrıca, temyiz aşamasında dosyaya geldiği anlaşılan başka dosya şüphelisi Nuh Demir’in ifadesi ve İstanbul Cumhuriyet Başsavcılığı’nın 26.11.2019 tarihli ve 2019/200428 soruşturma numaralı kovuşturmaya yer olmadığına dair karar ve içinde bulunduğu anlaşılan Bylock Tespit ve Değerlendirme Tutanağının duruşmada CMK 217. maddesi gereğince sanık ve müdafiine okunup diyecekleri sorulması ile sonucuna göre bir karar verilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş sanık ve müdafinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan bu sebeplerden dolayı hükmün BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Şanlıurfa 5.Ağır Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.02.2021 tarihinde oybirliğiyle karar verildi.
