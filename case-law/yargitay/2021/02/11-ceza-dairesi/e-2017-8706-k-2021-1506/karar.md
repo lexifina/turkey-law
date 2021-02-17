@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/8706 E. , 2021/1506 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte belge düzenleme
+HÜKÜM : Mahkumiyet
+
+5271 sayılı CMK'nin 225. maddesi uyarınca hükmün konusu, duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamede açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı; 213 sayılı VUK’nin 367. maddesi uyarınca kovuşturma şartı olan vergi dairesi başkanlığı mütalaası ve dayanağı olan vergi suçu raporu ile eklerinin "2009 takvim yılında sahte belge düzenleme” suçuna ilişkin olduğu, Mersin Cumhuriyet Başsavcılığı’nın 05.10.2012 tarih ve 2012/12642 esas sayılı iddianamesi ile mütalaaya aykırı olarak “2009 takvim yılında sahte belge kullanma” suçundan kamu davası açıldığı, ancak bu suçla ilgili verilen mütalaa bulunmadığı, sahte belge düzenleme ve sahte belge kullanma eylemlerinin birbirinden bağımsız ve ayrı suçları oluşturduğu ve birbirine dönüşmeyeceği gözetilmeden, iddianamede belirtilen 2009 takvim yılında sahte belge kullanma suçundan 213 sayılı VUK'nin 367. maddesi gereğince usulüne uygun olarak mütalaa verilip verilmeyeceği sorularak, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, yargılamaya devamla iddianame dışına çıkılarak "2009 takvim yılında sahte belge düzenleme" suçundan hüküm kurulması,
+Yasaya aykırı, sanık müdafinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 17.02.2021 tarihinde oy birliğiyle karar verildi.
