@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2021/688 E. , 2021/1650 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın dosyası Dairemize gönderilmiş olup, dava dosyası için düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İcra İflas Kanunu'na 5311 sayılı Kanun'la eklenen geçici 7. maddeye göre; Bölge Adliye Mahkemeleri’nin 26.9.2004 tarihli ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemeleri'nin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un geçici 2. maddesi uyarınca göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar İcra İflas Kanunu'nun bu kanunla yapılan değişiklikten önceki temyiz ve karar düzeltmeye ilişkin hükümleri uygulanır.
+Somut olayda; şikayetçilerin ihalenin feshi talebi ile icra mahkemesine yaptıkları şikayet başvurularının, mahkemece reddi kararının temyiz ve karar düzeltme kanun yollarından geçerek 18.02.2020 tarihinde kesinleştiği, mahkemeye verdikleri 23.7.2020 tarihli dilekçede ihalenin feshi şikayetinin reddi kararı hakkında yargılamanın yenilenmesini talep ettikleri, mahkemece yapılan yargılama sonunda 22.10.2020 tarihli kararla istemin reddine hükmedildiği görülmüştür.
+İncelemeye konu ... İcra Hukuk Mahkemesinin 22.10.2020 tarih ve 2020/338 E. - 2020/541 K. sayılı kararı, Bölge Adliye Mahkemeleri’nin göreve başladığı 20.7.2016 tarihinden sonra olup, yargılamanın yenilenmesi talebi hakkında, mahkemece talebin yeni bir esasa kaydı ile yargılama yapılarak karar verilmiş olduğundan, mahkemenin karar tarihi itibariyle 5311 sayılı Kanun'la değişik İİK'nun 363. maddesi gereğince, öncelikle istinaf yoluna tâbi bulunmaktadır.
+Buna göre kararın istinaf incelemesinin Bölge Adliye Mahkemeleri tarafından yapılması zorunlu olduğundan, HMK'nun 343/4. maddesi uyarınca gereği yapılmak üzere dosyanın mahalli mahkemesine geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle gereği yapılmak üzere dosyanın İlk Derece Mahkemesi’ne GERİ ÇEVRİLMESİNE, 17/02/2021 gününde oy birliğiyle karar verildi.
