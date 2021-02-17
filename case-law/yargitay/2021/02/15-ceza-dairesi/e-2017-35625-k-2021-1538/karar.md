@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/35625 E. , 2021/1538 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : CMK 223/2-e maddesi uyarınca beraat
+
+Dolandırıcılık suçundan sanığın beraatine ilişkin hüküm O yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık ve yanında bulunan diğer kişiler, suç tarihinde Uşak otogar terminalinde faaliyet gösteren Anadolu Mola isimli işyerinden alışveriş yaparak katılanın kasiyerliğini yaptığı kasaya ödeme yapmak için bulundukları sırada, katılanın dikkatini dağıtacak şekilde davranarak sanığın katılana 100 TL para verip sonrasında bozuk para var deyip parasını geri alıp katılandan tekrar 100 TL para üstü aldığı , sanığın olay yerinden biraz ilerledikten sonra fazla para üstü aldığını farkettiğini beyan etmesi ancak bu tarihten aylar sonra 01.09.2014 tarihinde ilgili soruşturma neticesinde ifadesi alındıktan sonra ödeme yaptığı,bu suretle sanığın dolandırıcılık suçunu işlediğinin iddia edildiği olayda; sanık savunması, katılan beyanı, teşhis tutanağı, PTT havale makbuzu ve tüm dosya kapsamına göre; sanığın baştan itibaren dolandırıcılık kastıyla hareket ederek katılandan haksız menfaat temin ettiğinin anlaşılması karşısında, sanığın, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaşmaya tabi olan TCK'nın 157/1. maddesinde düzenlenen basit dolandırıcılık suçundan mahkumiyeti yerine, yazılı şekilde beraatine hükmolunması,
+Kanuna aykırı olup, O yer Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca hükmün BOZULMASINA, 17/02/2021 tarihinde oybirliğiyle karar verildi.
