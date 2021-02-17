@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2020/5499 E. , 2021/1690 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : CMK'nın 231/11. maddesi uyarınca açıklanan TCK'nın 85/1, 62. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taksirle öldürme suçundan yapılan yargılama sonucunda, sanığın TCK’nın 85/1, 62. maddeleri gereğince 1 yıl 8 ay hapis cezası ile cezalandırılmasına, CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca sanığın 5 yıllık denetim süresine tabi tutulmasına dair Kocaali Asliye Ceza Mahkemesinin 10.02.2011 tarih, 2010/26 esas, 2011/26 karar sayılı kararının 31.03.2011 tarihinde kesinleşmesini müteakip sanığın, deneme süresi içerisinde 19.11.2012 tarihinde işlediği kasten yaralama suçu nedeniyle, Kocaali Asliye Ceza Mahkemesinin 30/09/2015 tarihli ve 2014/103 esas- 2015/220 Karar sayılı, 2000 TL kesin adli para cezasına mahkumiyeti nedeniyle ihbarda bulunulmasını müteakip, duruşma açılarak, 10.02.2011 tarihli hükmün CMK'nın 231/11. maddesi gereğince açıklanmasına ilişkin Kocaali Asliye Ceza Mahkemesinin 22.01.2016 tarih 2015/382 - 2016/17 sayılı kararını kapsayan dosya incelendi:
+Olay tarihinde saat 19:00 sıralarında, gece, yerleşim yerinde, iki yönlü, aydınlatma olan köy yolunda, yağmurlu havada, ıslak zeminde, sanık, yönetimindeki otomobil ile seyretmekte iken olay mahalline geldiğinde seyrine göre sağ taraftan yola giriş yapan 79 yaşındaki yayaya çarpması sonucunda yayanın öldüğü, Adli Tıp İstanbul Trafik İhtisas Dairesi raporu ile sanığın tali kusurlu olduğunun tespit ve kabul edildiği olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusuru olmadığına, kasıtlı suç nedeniyle hükmün açıklanamayacağına ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA; 17.02.2021 tarihinde oybirliğiyle karar verildi.
