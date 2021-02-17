@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2019/3193 E. , 2021/1331 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Adana 1. Asliye Ticaret Mahkemesi'nce verilen 12.07.2017 gün ve 2017/558 E. - 2017/998 K. sayılı kararı onayan Daire'nin 08.04.2019 gün ve 2018/811 E. - 2019/2699 K. sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin Suriye vatandaşı olup, davalı şirket ile arasındaki ihtilaftan dolayı Suriye Mahkemeleri’nde dava açtığını, nihai olarak Suriye Yargıtay Mahkemesi 3. Odası tarafından 2006 yılı 5460 E, 4270 K sayılı ilamı ile karar verilip, kararın kesinleştiğini ileri sürerek, Suriye Yargıtay 3. Odası 5640 Esas, 4270 Karar 11.12.2006 günlü yabancı mahkeme kararının tenfizine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, tenfizi istenilen kararın kesinleşmediğini, Suriye ile Türkiye arasında mütekabiliyet anlaşması olmadığı gibi fiili uygulamanın da bulunmadığını savunarak davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan inceleme sonunda davanın reddine dair karar davacı vekili tarafından 24.11.2017 tarihinde temyiz edilmiş, 07.12.2017 tarihli ek karar ile temyiz istemi süresinde olmadığından, temyiz isteminin süre yönünden reddine karar verilmiştir. Davacı vekilince ek kararın temyiz edilmesi üzerine karar Dairemizce onanmıştır.
+Bu kez davacı vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 31,10 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 520,95 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine'ye gelir kaydedilmesine, 17.02.2021 tarihinde oybirliğiyle karar verildi.
