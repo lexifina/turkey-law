@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2020/4310 E. , 2021/1351 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İzmir 2. Asliye Ticaret Mahkemesi'nce verilen 09.01.2018 gün ve 2016/152 - 2018/13 sayılı kararı bozan Daire'nin 14.10.2019 gün ve 2018/1513 E. - 2019/4737 K. sayılı kararı aleyhinde asıl davada davacı-birleşen davada davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Dosyanın yapılan incelemesinde, asıl davada davalı ...'nin ...2. Noterliği'nce düzenlenmiş 05/08/2002 tarih ve 7754 sayılı vekaletname ile birleşen davada davacı Zümrüt Tekstil İşl. San. ve Tic. A.Ş.'nin ...2. Noterliği'nce düzenlenmiş 15/05/2002 tarih ve 4885 sayılı vekaletname ile Av.... ve Av. ...'ı vekil tayin edip vekaletnameleri dosyaya sundukları anılan vekillerin istifa ettiğine ya da azledildiğine dair bir bilgi ve belge olmadığı halde, mahkemece asıl davada davacı-birleşen davada davalı vekilinin karar düzeltme dilekçesinin davalı ...'ye tebliğ edildiği anlaşılmıştır. Tebligat Kanunu'nun 11. maddesine göre vekille takip edilen işlerde tebligat vekile yapılacağından asıl davada davacı-birleşen davada davalı vekilinin karar düzeltme dilekçesinin asıl davada davalı-birleşen davada davacı vekili Av. ... veya Av. ...'a tebliğ edilmesi ve yasal cevap süresinin beklenilmesi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle eksikliklerin ikmalinden sonra Dairemize gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 17.02.2021 tarihinde oybirliğiyle karar verildi.
