@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2019/1511 E. , 2021/1450 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Samsun Bölge Adliye Mahkemesi 1.Hukuk Dairesi
+
+Taraflar arasındaki ilk derece mahkemesinde görülen tasarrufun iptali davasında verilen davanın kabulüne ilişkin hüküm hakkında davalı ... vekilinin başvurusu üzerine Bölge Adliye Mahkemesi tarafından yapılan istinaf incelenmesi sonucunda; istinaf isteminin esastan reddine ilişkin kararın, süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine; dosya incelendi, gereği düşünüldü:
+-K A R A R-
+
+Davacı vekili, davalı ...’ndan alacaklı olduğunu, davalı borçlu aleyhine Ordu 1. İcra Müdürlüğü’nün 2016/3320 sayılı dosya ile aleyhine icra takibi yapıldığını, davalı borçlu adına kayıtlı malvarlığına rastlanılmadığını, borçlunun adına kayıtlı ... İli, ... Mahallesi, 127 ada, 15 parselde kayıtlı taşınmazdaki hissesini damadı ...’a devredildiğinin tespit edildiğini beyan ederek davalılar arasındaki tasarrufun iptali ile cebri icra yolu ile alacağın tahsiline yetki verilmesine karar verilmesini talep ve dava etmiştir.
+Davalı ... vekili, davalı asil ... satışın gerçek bir satış olduğunu beyan ederek davanın reddini talep etmişlerdir.
+Mahkemece toplanan deliller ve tüm dosya kapsamına göre davanın kabulüne karar verilmiş, hüküm davalı ... vekili tarafından istinaf yoluna başvurulmuş, Samsun Bölge Adliye Mahkemesi’nce davalı ... vekilinin istinaf başvurusunun esastan reddine karar verilmiş, Bölge Adliye Mahkemesi kararı davalı ... vekili tarafından temyiz edilmiştir.
+1-Dava, İİK'nın 277 ve devamı maddelerine dayalı tasarrufun iptali istemine ilişkindir. Bu tür davalar, elinde geçici (İİK.m.105) veya kat'i (İİK.m.143) aciz belgesi bulunan alacaklılar tarafından açılabilir. Bu husus davanın görülebilme koşulu olmakla birlikte aciz belgesinin dava açılmadan, dava açıldıktan sonra veya temyiz aşamasında ve hatta hükmün Yargıtay'ca onanmasından (veya bozulmasından) sonra bile sunulma olanağı vardır.
+Somut olayda davacı tarafından davalı borçlu aleyhine Ordu 1. İcra Müdürlüğü’nün 2016/3320 sayılı dosya ile icra takibi başlatıldığını, takibin kesinleştiği anlaşılmış ancak söz konusu dosyadan davalı borçlu ile ilgili geçerli bir aciz vesikası ibraz edilmediği gibi, davalı borçlunun adresinde de İİK'nın 105. maddesi kapsamında menkul haczi yapılmadığı da anlaşılmıştır.
+Bu durumda, dava şartı olan Mahkemece de yargılamanın her aşamasında resen gözönüne alınması gerekli aciz belgesinin bulunmaması sebebi ile davanın reddine hükmedilmesi gerekirken yazılı olduğu şekilde hüküm kurulması doğru görülmemiştir.
+2-Bozma neden ve şekline göre davalı ... vekilinin sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına karar verilmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile 6100 sayılı HMK'nun 371/1-a maddesi gereğince, Bölge Adliye Mahkemesi kararının BOZULMASINA ve Bölge Adliye Mahkemesi kararının kaldırılmasına; (2) numaralı bentte açıklanan nedenlerle davalı ... vekilinin sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, dosyanın İlk Derece Mahkemesine ve kararın bir örneğinin Bölge Adliye Mahkemesi'ne gönderilmesine, peşin alınan harcın istek halinde temyiz eden davalı ...'a geri verilmesine 17/02/2021 gününde oybirliğiyle karar verildi.
