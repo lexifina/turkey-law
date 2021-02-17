@@ -1,0 +1,10 @@
+9. Ceza Dairesi 2020/6011 E. , 2021/668 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Görevi kötüye kullanma
+Hüküm : Her iki sanığın 5237 sayılı TCK'nın 257/1, 43/1, 62, 52/2 maddeleri gereğince neticeten 4.500,00 TL adli para cezası ile cezalandırılmasına, adli para cezasının 10 eşit taksitte tahsiline
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanıklar hakkında Yalova 1. Sulh Ceza Mahkemesi tarafından üzerlerine atılı eylemin ihaleye fesat karıştırma suçunu oluşturabileceği gerekçesi ile görevsizlik kararı verilerek dosyanın Yalova Ağır Ceza Mahkemesine gönderilmesi üzerine bu kez de ağır ceza mahkemesince sanıklar hakkında TCK 235/1-2-a, 43, 53. maddelerinin uygulanması gerektiği belirtilerek görevsizlik kararı verilerek dosyayı Yalova 1. Asliye Ceza mahkemesine gönderilmiş olduğu mahkemece yargılama yapılarak sanıklar hakkında hüküm verildiği anlaşılmakla;
+Yalova 1. Sulh Ceza Mahkemesince 24/03/2013 tarihinde eylemin ihaleye fesat karıştırma suçunu oluşturabileceğinden bahisle dosyayı görevsizlik kararı vererek suç tarihinde görevli ve yetkili Yalova Ağır Ceza Mahkemesine gönderdiği, Yalova Ağır Ceza Mahkemesinin de 11/04/2013 tarih ve 6459 sayılı Yasa ile TCK'nın 235'de yapılan değişikliği gerekçe göstererek yargılama görevinin Yalova Asliye Ceza Mahkemesinin görevine girdiğinden bahisle görevsizlik kararı vermiş ise de suçun işlendiği ve görevsizlik kararının verildiği tarih itibarı ile yetkili ve görevli mahkemenin Yalova Ağır Ceza Mahkemesi olduğu, sanıkların üst dereceli mahkemede yargılanmasının bir güvence olduğu, bu nedenle davaya bakan Yalova Asliye Ceza Mahkemesinin görevsizlik kararı vermesi gerekirken sanıklar hakkında yargılama yapılıp yazılı şekilde hükümler kurulması;
+Kanuna aykırı, sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı Yasa'nın 8/1. maddesi de gözetilerek CMUK'nın 321 ve 326/son maddeleri uyarınca hükümlerin BOZULMASINA, 17/02/2021 tarihinde oybirliğiyle karar verildi.
