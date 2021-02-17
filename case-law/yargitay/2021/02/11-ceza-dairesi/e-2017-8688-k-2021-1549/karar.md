@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2017/8688 E. , 2021/1549 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri gizleme
+HÜKÜM : Mahkumiyet
+
+Defter, kayıt ve belgeleri gizleme suçu için öngörülen temel cezanın suç tarihi itibarıyla 5904 sayılı Kanun’un 23. maddesi ile değişik 213 sayılı VUK'nin 359/a-2. maddesi uyarınca “18 ay” olduğu gözetilmeden, temel cezanın “1 yıl” olarak belirlenmesi suretiyle eksik ceza tayin edilmesi aleyhe temyiz bulunmadığından bozma sebebi yapılmamış; 5271 sayılı CMK'nin 217. maddesi uyarınca duruşmadan edindiği kanaate göre delilleri değerlendirip suçun sübutu yönünden vicdani kanıya ulaşan mahkemenin takdir ve kabulünde bir isabetsizlik görülmediğinden, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık müdafinin diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+Sanık hakkında hükmolunan adli para cezasının ödenmemesi halinde uygulanacak olan 5275 sayılı Kanun’un 106/3. maddesinde, 28/06/2014 tarihli Resmi Gazetede yayımlanan 6545 sayılı Kanun'un 81. maddesiyle yapılan değişiklik gözetilmeden, ödenmeyen adli para cezasının hapse çevrilmesine karar verilmesi,
+Yasaya aykırı, sanık müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun‘un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususda aynı Kanun‘un 322. maddesi uyarınca hükmün düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından “Adli para cezasının ödenmeyen kısmının 5237 sayılı TCK'nin 52/4 maddesi gereğince hapse çevrileceğinin bildirilmesine” şeklindeki bölüm çıkartılarak yerine “Ödenmeyen adli para cezasının 5275 sayılı Kanun'un 6545 sayılı Kanunla değişik 106/3. maddesi gereğince infazına” bölümünün yazılması suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 17/02/2021 tarihinde oy birliğiyle karar verildi.
