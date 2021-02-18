@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2020/5892 E. , 2021/1768 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki borçlu ... tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlular tarafından aynı alacak için mükerrer takip yapıldığı,muaccel bir borcun bulunmadığı ileri sürülerek takibin iptali istemiyle icra mahkemesine başvurulduğu, ilk derece mahkemesince, davanın reddine karar verildiği, borçlular tarafından, ilk derece mahkemesi kararına karşı istinaf yoluna başvurulduğu, Bölge Adliye Mahkemesince yapılan inceleme sonucunda hüküm bölümünde;
+“...1-Davacılardan ... yönünden istinaf talebinin HMK 353/1/b/1 maddesi gereğince esastan reddine
+2-Davacılardan ... yönünden istinaf talebinin HMK 353/1/a/6 maddesi gereğince kısmen kabulü ile ... 20. İcra Hukuk Mahkemesi'nin 2017/702 Esas 2018/1456 karar sayılı ilamının ortadan kaldırılmasına,
+3-Dosyanın HMK 353/1-a-6 maddesi gereğince salt İİK'nun 45 dayalı şikayet yönünden istinaf sebepleri ve gerekçeleri ile sınırlı olarak yeniden yargılama yapılarak hüküm inşa edilmek üzere İlk Derece Mahkemesine iadesine...”) karar verildiği görülmektedir.
+Bölge Adliye Mahkemesince, HMK 353/1-a-6 maddesi gereğince dosyanın ilk derece mahkemesine gönderilmesine karar verildiğine göre, bu karara uygun şekilde işlem yapılması gerekirken, işin esasına da girilmek suretiyle borçlu ...’nun istinaf isteminin esastan reddedilerek çelişki ve infazda tereddüt oluşturacak şekilde hüküm kurulması mümkün olmadığından, Bölge Adliye Mahkemesi kararının bozulması gerekmiştir.
+SONUÇ: ... Bölge Adliye Mahkemesi 22. Hukuk Dairesi'nin 21/02/2020 tarih ve 2019/837 E.- 2020/458 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca BOZULMASINA, peşin alınan temyiz harcının istek halinde iadesine, bozma nedenine göre borçlunun temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, dosyanın Bölge Adliye Mahkemesine gönderilmesine, 18/02/2021 gününde oy birliğiyle karar verildi.
