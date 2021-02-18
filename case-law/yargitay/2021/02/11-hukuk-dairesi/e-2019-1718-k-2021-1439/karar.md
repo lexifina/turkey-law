@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2019/1718 E. , 2021/1439 K.
+
+"İçtihat Metni"MAHKEMESİ :TÜKETİCİ MAHKEMESİ
+
+Taraflar arasında görülen davada Kocaeli 1. Tüketici Mahkemesi'nce verilen 08.06.2017 gün ve 2015/4508 - 2017/473 sayılı kararı onayan Daire'nin 25.02.2019 gün ve 2017/4491 - 2019/1534 sayılı kararı aleyhinde fer'i müdahil TMSF vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Fer'i müdahil sıfatıyla karar düzeltme isteminde bulunan TMSF’nin mülga HUMK 57. ve HMK'nın 66 ve devamı maddeleri uyarınca yanında katıldığı tarafla birlikte hareket etmek zorunda olup, tek başına karar düzeltme hakkı bulunmadığından karar düzeltme dilekçesinin bu nedenle reddi gerektiği gibi, Hukuk Usulü Muhakemeleri Kanunu'nun 5219 sayılı Kanun ile değişik 440/III-1 nci maddesi uyarınca 01.01.2019 tarihinden itibaren karar düzeltme sınırının 19.680,00 TL'ne yükseltilmiş olmasına ve somut olayda ise, mahkemece davanın kabulü ile 3.000,00 TL’nin tahsiline dair verilen kararın temyizi üzerine Dairemizce onanmış olmasına, bu miktarın yukarıda anılan Kanun hükmü uyarınca karar düzeltme sınırının altında kalmasına göre, Dairemizin 25.02.2019 tarihli kararına yönelik karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, fer’i müdahil TMSF vekilinin karar düzeltme dilekçesinin REDDİNE, 18.02.2021 tarihinde oybirliğiyle karar verildi.
