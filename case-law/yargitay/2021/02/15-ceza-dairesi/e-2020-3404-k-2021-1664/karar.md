@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2020/3404 E. , 2021/1664 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm, müşteki vekili tarafından temyiz temyiz edilmekle dosya incelerek gereği düşünüldü;
+Mahkemece tensip zaptı ile beraat kararı verilmiş olması nedeniyle kovuşturma aşamasında usulüne uygun bir şekilde duruşmadan haberdar edilmeyen, 5271 sayılı CMK'nın 260. maddesi uyarınca katılan sıfatını alabilecek surette suçtan zarar görmüş bulunan müştekinin kamu davasına katılma ve hükmüi temyiz hakkı bulunduğu ve müşteki vekilinin verilen hükmü temyiz ederek katılma iradesini ortaya koyması nedeniyle, aynı Kanunun 237/2. maddesi uyarınca katılmasına karar verilerek yapılan incelemede;
+1- Sanıklar hakkında açılan kamu davaları üzerine iddianamenin kabulü ile kovuşturma evresinin başlaması nedeniyle CMK’nın 175. maddesinin 2. fıkrası uyarınca duruşma günü belirlenerek, hazır bulunması gereken kişilerin çağrılması ve CMK’nın 182 ve devamı maddeleri gereğince duruşma yapılması gerektiği gözetilmeden, duruşma açılmadan tensip kararı ile dosya üzerinden,
+2- Yargıtay Ceza Genel Kurulu'nun 25/03/2014 tarih ve 2013/12-74-2014/140 E-K sayılı ilamı ile istikrarlı diğer kararlarında da vurgulandığı üzere; ceza yargılanmasında sanığın sorgusu yapılmadan hüküm kurulabileceğine ilişkin kuralın, fiilin suç oluşturmaması veya yeni bir yasal düzenleme ile suç olmaktan çıkarılması gibi herhangi bir araştırmayı gerektirmeyen bir durumun varlığı halinde, başka bir deyişle derhal beraat verilmesi ile sınırlı olarak uygulanabileceği, delillerin takdir ve tayini gereken durumlarda ise sanığın savunması alınmadan hüküm kurulamayacağı gözetilmeden, 5271 sayılı CMK'nın 193. maddesine yanlış anlam verilerek sanığın sorgusu yapılmadan eksik kovuşturma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 18/02/2021 tarihinde oybirliğiyle karar verildi.
