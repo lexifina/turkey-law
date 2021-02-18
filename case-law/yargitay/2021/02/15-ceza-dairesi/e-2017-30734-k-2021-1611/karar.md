@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/30734 E. , 2021/1611 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Sanık hakkında katılanlar ... ile İsmail Hakkı Korkmaz'a yönelik eylemleri nedeniyle nitelikli dolandırıcılık suçundan,TCK'nın 158/1-d, 62, 52/2 ve 53 maddeleri uyarınca mahkumiyet (2 kez)
+
+Sanık hakkında katılanlara yönelik eylemleri nedeniyle nitelikli dolandırıcılık suçundan verilen mahkumiyet hükümleri, sanık tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+21/07/2017 tarihli tebliğnamede her ne kadar sanık hakkında verilen mahkumiyet hükmünü katılanlarında temyiz ettiği belirtilmiş ise de; gerek dosya kapsamında gerekse UYAP'tan yapılan konrolde verilen kararı yalnızca sanığın temyiz ettiği, katılanların herhangi bir temyiz taleplerinin bulunmadığı anlaşılmakla, temyiz kapsamının yalnızca sanık temyizi ile sınırlı olarak yapıldığı kabul edilerek yapılan incelemede;
+Kendisini MİT mensubu olarak tanıtan sanığın, kuruma ait hizmet araçlarının ihale yoluyla satılacağını, bedeli karşılığında bu araçları katılanlar adına alabileceğini söyleyip MİT mensubu olduğuna ilişkin sahte kimlik belgesi göstererek, katılan ...'dan 12.000.-TL, katılan ...'dan 18.000.-TL para aldığı, daha sonra inandırıcı olması için katılanlara MİT kimlik fotokopisini ve paralar karşılığında senetler verdiği, vaat ettiği gün gelince araçları teslim etmediği gibi paraları da iade etmediği, bu surette sanığın katılanlara yönelik ayrı ayrı nitelikli dolandırıcılık suçunu işlediği iddia ve kabul olunan somut olayda,
+Sanığın tevil yollu ikrar içeren savunmaları, katılanların aşamalarda değişmeyen istikrarlı beyanları, tanık anlatımları, arama tutanakları ile dosya kapsamı birlikte değerlendirildiğinde; sanığın katılanlara yönelik ayrı ayrı nitelikli dolandırıcılık suçunu işlediğinin sabit olduğu gerekçesine dayanan mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın suçun sübutuna yönelik temyiz itirazlarının reddiyle, hükümlerin ONANMASINA,18/02/2021 tarihinde oybirliğiyle karar verildi.
