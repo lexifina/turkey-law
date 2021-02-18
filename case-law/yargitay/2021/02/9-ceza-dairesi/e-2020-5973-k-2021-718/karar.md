@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2020/5973 E. , 2021/718 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Görevi kötüye kullanma
+Hüküm : Hükmün açıklanması suretiyle mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1163 sayılı Kooperatifler Kanununun Ek 2/son maddesi gereğince ilgili Bakanlığın kooperatifler ve üst kuruluşlarının yönetim ve denetim kurulu üyeleri ile memurları hakkında görevlerine ilişkin olarak işledikleri suçlardan dolayı açılan kamu davalarına katılma talebinde bulunma hakkına sahip olduğu, sanığın S.S. Sultan Köyü Tarımsal Kalkınma Kooperatifi yönetim kurulu üyesi olarak görev yaptığı, bu itibarla CMK'nın 234/1-b maddesi gereğince kovuşturma evresinde sahip oldukları davaya katılma ve öteki haklarını kullanabilmeleri için Tarım ve Orman Bakanlığı ile adı geçen Kooperatifin dava ve duruşmalardan haberdar edilmeleri gerektiği, diğer yandan aynı Kanunun 260/1. maddesine göre kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği, ancak dosyada adı geçen Bakanlığın ve Kooperatifin duruşmadan haberdar edildiklerine ilişkin bilgi ve belgelere rastlanmadığının anlaşılması karşısında; evvela davanın ve hükmün ilgili Bakanlığa ve Kooperatife bildirildiğini gösteren bilgi ve belgeler var ise dosya içine konulması, aksi halde anılan tebligat noksanlıklarının giderilmesi ile tebellüğ belgelerinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesi, hükmün temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlenmesinden sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 18/02/2021 tarihinde oy birliğiyle karar verildi.
