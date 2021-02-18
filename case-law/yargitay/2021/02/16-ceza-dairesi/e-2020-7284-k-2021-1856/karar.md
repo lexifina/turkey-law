@@ -1,0 +1,13 @@
+16. Ceza Dairesi 2020/7284 E. , 2021/1856 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : İstinaf talebinin esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Bozmaya uyularak yapılan yargılamada, sanığın silahlı terör örgütüne üye olmak suçundan mahkumiyetine dair verilen Sakarya 2. Ağır Ceza Mahkemesinin 14.06.2017 tarih 2017/95 esas 2017/185 sayılı hükmü ile istinaf başvurusunun esastan reddine ilişkin İstanbul Bölge Adliye Mahkemesi 2. Ceza Dairesinin 13.10.2017 tarih 2017/1579 esas 2017/1721 sayılı kararının, Dairenin 2017/4203 esas 2018/5142 sayılı bozma kararı ile ortadan kalkacağı gözetilerek bozmaya uyulmak suretiyle örgüt üyesi olduğu kabul edilen sanığın anılan suçtan mahkumiyetiyle ilgili olarak yeniden 5271 sayılı CMK’nın 280/2. maddesi gereğince hüküm kurulması gerekirken bundan zuhul ile yazılı olduğu biçimde istinaf başvurusunun esastan reddine karar verilmesi ile yetinilmesi,
+2-Sanığa isnat edilen “silahlı terör örgütü üyeliği” suçunun niteliği dikkate alındığında, CMK'nın 150. maddesinin 2 ve 3. fıkraları uyarınca hakkında müdafii görevlendirilmesinin zorunlu olduğu ve sanık müdafiinin karar celsesinde sunmuş olduğu mazeret dilekçesinde yokluğunda karar verilmeyerek yeni duruşma günü talik edilmesini talep etmesine rağmen, “yokluğunda karar verilmesini talep ettiği ve Yargıtay bozma ilamının da sanık aleyhine olmadığı” belirtilerek, bozma ilamında belirtildiği üzere duruşmada okunan belge ve beyanlara karşı sanık ile müdafiinin diyecekleri de sorulmaksızın, Anayasanın 36, Avrupa İnsan Hakları Sözleşmesinin 6. maddelerinde teminat altına alınan adil yargılanma ilkesine aykırı olacak ve savunma hakkının kısıtlanmasını doğuracak biçimde mazeret dilekçesi dikkate alınmayarak sanık hakkında yargılamaya devamla mahkumiyet hükmü kurulmak suretiyle CMK'nın 150/3, 188/1, 197/1 ve 289/1-a-e maddelerine muhalefet edilmesi;
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, bu sebeplerden dolayı hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304/1. maddesi uyarınca dosyanın İstanbul Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.02.2021 tarihinde oybirliğiyle karar verildi.
