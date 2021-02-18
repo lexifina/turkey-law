@@ -1,0 +1,21 @@
+5. Hukuk Dairesi 2020/7512 E. , 2021/1795 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca DÜZELTİLEREK ONANMASI hakkında Daireden çıkan kararı kapsayan 25/06/2020 gün ve 2020/439 Esas – 2020/6285 Karar sayılı ilama karşı taraf vekillerince verilen dilekçeler ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+- K A R A R -
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkin açılan davanın kabulüne dair verilen karar taraf vekillerinin temyizi üzerine onanmış; bu karara karşı, taraf vekillerince karar düzeltme isteminde bulunulmuştur.
+Dosyada bulunan kanıt ve belgelere, Yargıtay kararında yazılı gerekçelere göre davacı idare vekilinin tüm, davalı vekilinin sair karar düzeltme istekleri HUMK'nun 440. maddesinde yazılı nedenlerden hiçbirine uymadığından yerinde değildir. Ancak;
+Dosyadaki bilgi ve belgelerin incelenmesinde; ... İnsan Hakları Mahkemesi'nin 12055/17 numaralı başvuru sonucu verilen 23.10.2018 tarihli kararı ve Anayasa Mahkemesi'nin 2016/9364 başvuru numaralı, 01.06.2019 gün 30791 sayılı Resmi Gazete'de yayımlanan kararı da göz önüne alınarak davacı idare lehine vekalet ücretine hükmedilmemesi gerektiği, bu kez yapılan incelemede anlaşıldığından;
+Davalı vekilinin bu yöne ilişkin karar düzeltme isteminin kabulü ile Dairemizin 25/06/2020 gün ve 2020/439 Esas - 2020/6285 Karar sayılı düzeltilerek onama ilamının kaldırılmasına karar verildikten sonra yapılan incelemede,
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, taraf vekillerince temyiz edilmiştir.
+Arsa niteliğindeki ... Mahallesi 3263 ada 18 parsel sayılı taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde ve 7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince, bozma sonrası artan fark bedelin kararın kesinleşmesine kadar üçer aylık vadeli hesapta nemalandırılarak karar kesinleştiğinde davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir.
+Bu itibarla davacı idare vekilinin temyiz itirazları yerinde değildir.
+Davalı vekilinin temyiz itirazlarının incelenmesine gelince;
+1-2942 sayılı Kamulaştırma Kanununun 7139 sayılı Yasa ile değişik 10/9 maddesi uyarınca bozma kararı sonrası oluşan fark bedele işletilecek yasal faizin bitiş tarihinin kararın kesinleşme tarihi olması gerektiği düşünülmeden yazılı şekilde son karar tarihine kadar yasal faiz işletilmesine karar verilmesi,
+2-... İnsan Hakları Mahkemesinin ..../17 numaralı başvuru sonucu verilen 23.10.2018 tarihli kararı ve Anayasa Mahkemesinin 2016/9364 başvuru numaralı, 01.06.2019 gün 30791 sayılı Resmi Gazete'de yayımlanan kararı da göz önüne alındığında davacı idare lehine vekalet ücretine hükmedilmemesi gerektiğinin düşünülmemesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+a-Gerekçeli kararın hüküm fıkrasının; 2-c numaralı fıkrasında yer alan (son karar tarihi olan 02.07.2019) ibaresinin hükümden çıkartılmasına, yerine (kararın kesinleşme) kelimelerinin yazılmasına,
+b-Gerekçeli kararın hüküm fıkrasından davacı idare lehine vekalet ücreti hükmedilmesine ilişkin 5 . bendinin hükümden çıkartılmasına, bent numaralarının buna göre teselsül ettirilmesine
+Hükmün böylece DÜZELTİLEREK ONANMASINA,davalıdan peşin alınan karar düzeltme ve temyiz harçlarının istenildiğinde iadesine davacı idareden peşin alınan karar düzeltme ve temyiz harçları ile taraflardan peşin alının temyize başvurma harçlarının Hazineye irad kaydedilmesine, H.U.M.K’nun 442. maddesi göz önünde bulundurularak takdiren 490,00-TL. para cezasının karar düzeltme isteyen davacı idareden alınarak Maliye Hazinesine gelir kaydedilmesine, 18/02/2021 gününde oybirliğiyle karar verildi.
