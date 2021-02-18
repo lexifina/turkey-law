@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2020/8002 E. , 2021/1658 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nun 1007. maddesi uyarınca tazmini davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idareler vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nun 1007. maddesi uyarınca tazmini istemine ilişkindir.
+Mahkemece, bozma kararına uyularak davanın kısmen kabulü ile 1.164.065,40 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalı Hazineden tahsili ile miras payları oranında davacılara verilmesine, fazlaya ilişkin istemin ve Orman Yönetimi aleyhine açılan davanın reddine karar verilmiş, hüküm davalı Hazine vekili ile vekalet ücretine ilişkin olarak davalı ... Yönetimi vekilince temyiz edilmiştir.
+Dosyanın incelenmesinden, dava konusu ... ili, ... ilçesi, ... mahallesi ... ada ... parsel sayılı, 32.335,15 m2 yüzölçümlü, bahçe vasıflı taşınmazın 1996 yılında yapılan arazi kadastrosu sebebiyle davacıların murisi adına tespit ve tescil edildiği, Hazine tarafından açılan dava sonucunda ... Asliye Hukuk Mahkemesinin 2008/183 esas, 2008/219 karar sayılı ilamı ile taşınmazın tamamının tapusunun iptali ile orman vasfı ile tesciline karar verildiği, kararın temyiz incelemesinden geçerek 14.04.2009 tarihinde kesinleştiği, eldeki davanın 26.02.2014 tarihinde açıldığı anlaşılmaktadır.
+Davacı vekilinin dosyadan feragat ettiği 19.09.2014 tarihinde davalı ... Yönetimi kendisini vekille temsil ettirmediğinden davalı ... Yönetimi lehine vekalet ücretine hükmolunmaması gerekmekteyse de davacılar kararı temyiz etmediğinden bu husus bozma sebebi yapılmamıştır.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre, tapu kaydı mahkeme kararı ile iptal edilen arsa niteliğindeki ... Mahallesi ... ada ... parsel sayılı taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde bir isabetsizlik görülmemiştir.
+Davalı idareler vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, davalı idareler harçtan muaf olduğundan harç alınmamasına, 18/02/2021 gününde oybirliğiyle karar verildi.
