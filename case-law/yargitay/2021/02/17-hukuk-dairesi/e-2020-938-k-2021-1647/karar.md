@@ -1,0 +1,8 @@
+(Kapatılan)17. Hukuk Dairesi 2020/938 E. , 2021/1647 K.
+
+"İçtihat Metni"
+Davacı ... ile davalılar ..., ..., Türkiye Sigorta AŞ arasındaki dava hakkında İstanbul Anadolu 3. Asliye Ticaret Mahkemesinden verilen 31/05/2016 gün ve 2014/718-2016/466 sayılı hükmün Dairenin 04/11/2019 gün 2017/2236 2019/10117 E-K sayılı kararı ile bozulmasına karar verilmiş olup, davalı Halk Sigorta AŞ vekili ile davacı vekili tarafından süresi içinde kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+1- 6100 sayılı HMK'nın geçici 3/2. maddesi delaletiyle 1086 sayılı HUMK'nun 440/III-1 maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2019 tarihinden itibaren 19.680 TL olarak belirlenmiştir.
+Davalı Halk Sigorta AŞ yönünden hükmedilen maddi tazminat miktarı 4.097,02 TL'dir. Dairemizin bozma ilam tarihi ve davalı Halk Sigorta AŞ aleyhine hükmedilen maddi tazminat miktarı dikkate alındığında, davalı Halk Sigorta AŞ vekilinin karar düzeltme dilekçesinin miktar itibariyle REDDİNE,
+2-Davacı vekilinin, dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK'nın geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK'un 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 520,95 TL para cezasının davacıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 10,30 TL kalan red harcının karar düzeltme isteyen davacıdan alınmasına, tashihi karar peşin harcın karar düzeltme isteyen davalı Halk Sigorta A.Ş'ye geri verilmesine, 18/02/2021 tarihinde oybirliğiyle karar verildi.
