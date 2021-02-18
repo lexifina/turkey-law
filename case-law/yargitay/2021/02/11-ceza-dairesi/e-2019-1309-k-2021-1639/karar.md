@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2019/1309 E. , 2021/1639 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede ahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanıklar hakkında ana dosya ile birleşen tüm dava dosyalarının dayanağı olan iddianameler ile traktörlere ait üretici firma yetkilisince düzenlenen uygunluk belgelerindeki sahtecilik ile birlikte trafiğe tescil işlemlerinin de dava konusu edilmesi, İl Emniyet Müdürlüğü Trafik Tescil şubesince yapılan tescil işlemlerinin aldatma nileğinin bulunması, hükmün gerekçesinde Cumhuriyet savcısının mütalaası ile deliller kısmında iddia, birleşen dava dosyaları ve bilirkişi raporlarının yeralması karşısında; 5271 sayılı CMK'nin 217. maddesi uyarınca duruşmadan edindiği kanaate göre delilleri değerlendirip suçun sübutu yönünden vicdani kanıya ulaşan mahkemenin takdir ve kabulünde bir isabetsizlik görülmediğinden tebliğnamedeki bozma düşüncesine iştirak edilmemiştir. Yargılamanın hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen hususların gerekçeli kararda gösterilip tartışılarak değerlendirildiği, fiilin sanıklar tarafından gerçekleştirildiğinin saptandığı, suç vasfının doğru biçimde belirlendiği, cezanın kanuni takdir sınırlarında uygulandığı, incelenen dosyaya göre kurulan hükümlerde bir isabetsizlik bulunmadığı anlaşılmış, sanıklar müdafilerinin temyiz nedenleri yerinde görülmediğinden hükümlerin ONANMASINA, 18.02.2021 tarihinde oy birliği ile karar verildi.
