@@ -1,0 +1,10 @@
+(Kapatılan)17. Hukuk Dairesi 2020/2343 E. , 2021/1561 K.
+
+"İçtihat Metni"
+Davacı İETT İşletmeleri Genel Müdürlüğü ile davalılar ... ve ... arasındaki dava hakkında İstanbul Anadolu 14. Asliye Hukuk Mahkemesince verilen 18.03.2016 gün ve 2014/12 E. 2016/100 K. sayılı hükmün Dairemizin 28.11.2019 gün ve 2017/4481 E. 2019/11228 K. sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davalı ... vekili tarafından kararın düzeltilmesi ve maddi hatanın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+1-Davalı ... vekilinin karar düzeltme talebinin incelenmesinde; dosyadaki yazılara, Yargıtay ilamında benimsenen gerektirici sebeplere göre, 6100 sayılı HMK’nin geçici 3. maddesinin 2. fıkrası delaletiyle 1086 sayılı HUMK’nin 440. maddesinde sayılan nedenlerden hiçbirisine uygun olmayan karar düzeltme isteğinin reddine karar verilmiştir.
+2-Temyiz incelemesi sonunda Dairemizin 28.11.2019 gün ve 2017/5571 E. 2019/11228 K. sayılı onama ilamı ile; yerel mahkeme hükmü özetlenirken davanın kısmen kabul miktarı bir hane eksik 38.33,26 TL olarak yazılmış ise de; yerel mahkemece kabul edilen kısmın 38.333,26 TL olduğu anlaşılmakla, bu maddi yanılgının düzeltilmesi gerekmektedir. Buna göre, Dairemizin 28.11.2019 gün ve 2017/5571 E. 2019/11228 K. sayılı ilamının 1. sayfasının 4. paragrafının 2. satırındaki "38.33,26 TL" ibaresinin hükümden çıkartılması ile yerine "38.333,26 TL" ibaresinin eklenmesi suretiyle MADDİ HATANIN DÜZELTİLMESİNE karar verilmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ... vekilinin karar düzeltme isteminin REDDİNE, (2) numaralı bentte yazan nedenlerle davalı ... vekilinin maddi hatanın düzeltilmesi talebinin kabulü ile Dairemizin 28.11.2019 gün ve 2017/5571 E. 2019/11228 K. sayılı ilamının 1. sayfasının 4. paragrafının 2. satırındaki "38.33,26 TL" ibaresinin hükümden çıkartılması ile yerine "38.333,26 TL" ibaresinin eklenmesi suretiyle MADDİ HATANIN DÜZELTİLMESİNE, aşağıda dökümü yazılı 10,30 TL kalan red harcının karar düzeltme isteyen davalı ...'dan alınmasına 18.02.2021 tarihinde oybirliğiyle karar verildi.
