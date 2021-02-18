@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2021/811 E. , 2021/1666 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma (zimmetten dönüşen)
+HÜKÜM : Sanık hakkında; TCK’nın 155/2, 62, 52/2 ve 53. maddeleri uyarınca mahkumiyet
+
+Sanık hakkında hizmet nedeniyle güveni kötüye kullanma suçundan İstanbul 6. Ağır Ceza Mahkemesi’nin 01/06/2016 tarih ve 2013/303 E. 2016/187 K. sayılı ilamı ile verilen hükmün açıklanmasının geri bırakılması kararının kesinleşmesinden sonra beş yıllık denetim süresi içerisinde işlediği TCK’nın 257/1 maddesinde düzenlenen “görevi kötüye kullanma” suçundan dolayı İstanbul Anadolu 49. Asliye Ceza Mahkemesi’nin 22/11/2018 tarih ve 2018/208 Esas - 2018/690 Karar sayılı dosyasından verilen hükmün15/05/2019 tarihinde kesinleşmesi nedeniyle yeniden duruşma açılarak, İstanbul 6. Ağır Ceza Mahkemesi’nin 17/07/2019 tarih ve 2019/60 Esas - 2019/283 Karar sayılı kararı ile açıklanan atılı suçtan sanığın mahkumiyetine ilişkin hüküm katılan vekili ve sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Sanığa yüklenen ve 5237 sayılı TCK’nın 155/2. maddesinde düzenlenen hizmet nedeniyle güveni kötüye kullanma suçu nedeniyle, 24/10/2019 tarih ve 30928 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7188 sayılı Kanun’un 26. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. maddeleri gereğince uzlaştırma işlemleri yapılmasından sonra sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan kurum vekili ile sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün, bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 18.02.2021 tarihinde oybirliğiyle karar verildi.
