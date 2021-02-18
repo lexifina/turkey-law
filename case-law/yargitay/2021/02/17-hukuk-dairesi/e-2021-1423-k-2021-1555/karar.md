@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2021/1423 E. , 2021/1555 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davacı ... yönünden davanın kabulüne, diğer davacılar yönünden davanın reddine dair verilen hükmün süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacılar vekili, 26.04.2012 tarihinde davalıya trafik sigortalı, müvekkillerinin desteği ...'nın yolcu olduğu araç ile meydana gelen tek taraflı kazada desteğin hayatını kaybettiğini belirterek fazlaya ilişkin hakları saklı kalmak üzere davacı eş için 2.500,00 TL, davacı çocukların her biri için 1.250,00 TL olmak üzere toplam 10.000,00 TL destekten yoksun kalma tazminatının temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep etmiş, ıslah dilekçesi ile davacı ... yönünden talebini artırmıştır.
+Davalı ... şirketi vekili, davanın reddini savunmuştur.
+Yapılan yargılama sonucu davacı ... ve ... yönünden davanın kabulüne, diğer davacılar yönünden davanın reddine dair verilen hüküm, davacılar vekili temyizi üzerine, Dairemizin 22.11.2018 gün ve 2016/1239 E. 2018/11152 K. sayılı ilamı ile bozulmuştur. Mahkemece, uyulmasına karar verilen bozma ilamı, toplanan delillere göre; davanın davacı ... ... yönünden kabulüne, diğer davacılar yönünden reddine, davacı ... ... yönünden bozma ilamından önce verilen 1.250,00 TL maddi tazminata ilişkin karar kesinleştiğinden yeniden karar verilmesine yer olmadığına karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde bir usulsüzlük bulunmamasına, uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 4,90 TL kalan onama harcının temyiz eden davacılardan alınmasına 18/02/2021 gününde oybirliğiyle karar verildi.
