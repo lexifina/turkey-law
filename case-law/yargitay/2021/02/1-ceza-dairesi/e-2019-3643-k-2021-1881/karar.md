@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2019/3643 E. , 2021/1881 K.
+
+"İçtihat Metni"(KANUN YARARINA BOZMA İSTEMİ)
+
+Kasten öldürme suçundan şüpheli ... hakkında yapılan soruşturma evresi sonunda ... Cumhuriyet Başsavcılığınca verilen bila tarihli ve 2014/35202 soruşturma, 2017/284 sayılı kovuşturmaya yer olmadığına dair karara yönelik itirazın reddine ilişkin mercii ... 2. Sulh Ceza Hakimliğinin 13/04/2017 tarihli ve 2017/1386 değişik iş sayılı kararı ile ilgili olarak;
+Dosya kapsamına göre, her ne kadar maktülün kendi kusuru ile öldüğü gerekçesiyle kovuşturmaya yer olmadığına dair karar verilmiş ise de, şüpheli ...'ın beyanının müdafi tayin edilmeksizin yapılması sebebiyle müdafi eşliğinde ayrıntılı yeniden ifadesine başvurulması, olay hakkında bilgisi bulunduğu değerlendirilen ...'nın ve onun bildirdiği diğer şahsın beyanlarına başvurulması, olay tarihinde inşaatta bulunan bekçinin kimliğinin tespiti için araştırma yapılması, şüpheliye ait HTS kayıtları ile [TELEFON] numaralı telefonun HTS kayıtlarının getirtilmesi amacıyla soruşturmanın genişletilmesine karar verilmesi, sonucuna göre kovuşturmaya yer olmadığına dair kararın esası hakkında bir değerlendirme yapılması gerekirken, yazılı şekilde itirazın reddine karar verilmesinde isabet görülmediğinden bahisle 5271 Sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 16/10/2019 gün ve 94660652-105-21-10408-2019-Kyb sayılı yazılı istemlerine müsteniden Yargıtay Cumhuriyet Başsavcılığının tebliğnamesi ile Dairemize ihbar ve dava evrakı gönderilmekle, incelenerek gereği düşünüldü;
+
+TÜRK MİLLETİ ADINA
+
+Kanun yararına bozma talebine dayanılarak Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, ... 2. Sulh Ceza Hakimliğinin 13/04/2017 tarihli ve 2017/1386 değişik iş sayılı kararının 5271 sayılı CMK'nın 309. maddesi uyarınca KANUN YARARINA BOZULMASINA, diğer işlemlerin yapılabilmesi için dosyanın Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19/02/2021 gününde oy birliğiyle karar verildi.
