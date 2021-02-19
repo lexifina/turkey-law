@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2020/793 E. , 2021/1663 K.
+
+"İçtihat Metni"
+Davacılar ..., ...,..., ... ile davalılar ... Anonim Türk Sigorta A.Ş. .... Bölge Müdürlüğü, ... aralarındaki dava hakkında... Asliye Ticaret Mahkemesi’nden verilen 09/06/2016 gün ve 2014/1737- 2016/1267 sayılı kararın Dairemiz’in 02/10/2019 gün ve 2016/16105-2019/8836 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davacılar vekili tarafından kararın düzeltilmesi istenilmekle dosya incelendi, gereği düşünüldü:
+- K A R A R -
+1-6100 sayılı HMK'nun geçici 3/2.maddesi delaletiyle 1086 sayılı HUMK'nun 440/III-1 maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2019 tarihinden itibaren 19.680,00 TL olarak belirlenmiştir. Mahkeme hükmü anılan tarihten sonra incelenmekle davacılardan... lehine hükmedilen manevi tazminat miktarı yönünden karar düzeltme dilekçesinin reddi gerekmiştir.
+2-Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.'nın geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK.'nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 520,95 TL para cezasının davacı ...'dan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 31,10 TL kalan red harcının karar düzeltme isteyen davacı ...'dan alınmasına 19/02/2021 tarihinde oybirliğiyle karar verildi.
