@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2019/2428 E. , 2021/1816 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabulü ile 5.620,92 TL maddi ve 8.500 TL manevi tazminatın davalıdan alınarak
+davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Gerekçeli karar başlığında, ''Koruma tedbirleri nedeniyle tazminat'' olan dava türünün ''Kanun dışı yakalanan veya tutuklanan kişilere tazminat verilmesi'', ''02/03/2016'' olan dava tarihinin ''22/06/2010'', ''30/06/2016'' olan karar tarihinin ise ''08/07/2016'' olarak yazılması, mahallinde düzeltilebilir yazım yanlışlıkları kabul edilmiştir.
+Tazminat talebinin dayanağı olan Ankara 2. Ağır Ceza Mahkemesinin 2014/135 Esas - 2016/5 Karar sayılı ceza dosyası kapsamında, davacının uyuşturucu madde ticaret yapma suçundan 18/06/2010 - 10/03/2011 tarihleri arasında gözaltı ile birlikte 8 ay 22 gün tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 21/01/2016 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Davacının 22.500 TL maddi, 80.000 TL manevi tazminatın gözaltı tarihi olan 18/06/2010 tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 5.620,92 TL maddi, 8.500 TL manevi tazminatın gözaltı tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedilmiş olup,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin, dava açmanın ön koşullarının bulunmadığına ve davalı lehine vekalet ücretine hükmedilmesi gerektiğine ilişkin temyiz itirazlarının reddine, ancak;
+Maddi tazminatın, davacının gözaltında ve tutuklu kaldığı döneme ilişkin net asgari ücret üzerinden hesaplanan 5.293,46 TL yerine, hatalı bilirkişi raporuna dayanılarak bu miktarın üstünde kalacak şekilde 5.620,92 TL olarak tayin edilmesi suretiyle, davacı lehine fazla maddi tazminata hükmolunması,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden maddi tazminat miktarının 5.293,46 TL'ye indirilmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 22/02/2021 tarihinde oybirliğiyle karar verildi.
