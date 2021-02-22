@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2019/3646 E. , 2021/1728 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabulü ile 4.681,61 TL maddi, 3.000,00 TL manevi tazminatın gözaltı tarihi olan 10/10/2014 tarihinden işletilecek yasal faiz ile birlikte davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında, dava türü olarak, "Koruma tedbirleri nedeniyle tazminat'' yerine, ‘’Yakalama veya Tutuklama Sonrası KYO veya Beraat Kararı Verilmesi Halinde Tazminat’’ olarak yazılması mahallinde düzeltilebilir yazım hatası olarak kabul edilmiştir.
+Tazminat talebinin dayanağı olan Diyarbakır Çocuk Mahkemesinin 2014/381 Esas – 2015/122 Karar sayılı ceza dosyası kapsamında, davacının silahlı terör örgütüne üye olma, görevi yaptırmamak için direnme, 2911 sayılı kanuna muhalefet suçlarından 10/10/2014 – 12/03/2015 tarihleri arasında 5 ay 2 gün tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 21/05/2015 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Davacının 4.762,00 TL maddi, 3.000,00 TL manevi tazminatın gözaltı tarihinden itibaren işleyecek yasal faiz talebine ilişkin söz konusu davada, yerel mahkemece 4.681,613 TL maddi, 3.000,00 TL manevi tazminatın gözaltı tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedilmesinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin, davanın reddi gerektiğine, tazminat miktarlarının fazla olduğuna, reddedilen kısım yönünden vekalet istemine, faiz uygulanması ve faiz başlangıç tarihine, usul ve yasaya aykırı karar verildiğine ve sair temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 22.02.2021 tarihinde oybirliğiyle karar verildi.
