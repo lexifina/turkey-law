@@ -1,0 +1,16 @@
+6. Ceza Dairesi 2019/1362 E. , 2021/2958 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Yağma, kasten yaralama, kişiyi hürriyetinden yoksun bırakma
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Sanık ... hakkında yağmaya teşebbüs ve kasten yaralama suçlarından kurulan mahkumiyet ile sanıklar ... ve ... hakında yağmaya teşebbüs ve kişiyi hürriyetinden yoksun kılma suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+15.04.2020 gün ve 13100 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7242 sayılı Kanunun 10. maddesi ile 5237 sayılı TCK’nın 53. maddesinde yapılan değişikliğin, infaz aşamasında gözetilmesi olanaklı görülmüştür.
+Sanıkların kişiyi hürriyetinden yoksun kılma suçunu tehdit kullanarak gerçekleştirdikleri anlaşılmakla, temel cezanın TCK’nın 109/2. maddesi uyarınca belirlenmesi gerektiği gözetilmeden, aynı Yasa’nın 109/1. maddesi ile uygulama yapılmak suretiyle noksan ceza tayini; 02.11.2014 tarihli yağmaya teşebbüs suçunun gece vakti işlenmiş olmasına karşın, TCK'nın 149/1. maddesinin (a), (d) ve (c) bentleri yanında (h) bendinin de uygulanması gerektiği gözetilmeden anılan bentler ile uygulama yapılmış ise de; aynı Yasanın 61. maddesi gereğince temel ceza belirlenirken alt sınırdan uzaklaşılarak ceza tayin edilmiş olması nedeniyle sonuca etkili görülmediğinden ve aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre, sanıklar ..., ... ve ... müdafiilerinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+2-Sanık ... hakkında yağmaya teşebbüs ve kişiyi hürriyetinden yoksun kılma suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Dosya içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hâkimler Kurulunun takdirine göre, suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve Yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+Sanığın tekerrüre esas sayılan Kütahya 1.Asliye Ceza Mahkemesinin 2004/657 Esas 2006/755 Karar sayılı ilamı ile hükmolunan 6 ay hapis cezasının 23.08.2011 tarihinde infaz olunduğu, yeni suçun ise infaz tarihinden itibaren TCK'nın 58/2-b maddesinde belirtilen 3 yıllık süre dolduktan sonra işlenmiş olması karşısında; anılan ilam nedeniyle tekerrür hükümlerinin uygulanamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, hükmün 58. maddesinin uygulanmasına ilişkin bölümünün çıkartılması suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 22.02.2021 gününde oybirliğiyle karar verildi.
