@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/5508 E. , 2021/1800 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 62/1, 53/6, 63. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+Olay günü saat 17:05 sıralarında sanık ...’in sevk ve idaresindeki kamyonet ile Torbalı ilçesi istikametinden İzmir ili istikametine seyir halinde iken havanın yağışlı, yolun da kaygan olması sebebiyle direksiyon hakimiyetini kaybederek gidiş istikametine göre sol tarafta bulunan orta refüje geçmesini takiben, karşı yönden gelen ...’nın sevk ve idaresindeki otomobille çarpışması neticesinde, otomobilde bulunan iki kişinin hayati tehlike geçirecek şekilde; hayati tehlike geçirecek şekilde yaralanan bu iki kişiden birinin vücudunda 6. derecede, diğerinde ise 4. derecede kemik kırığı oluşacak şekilde; diğer iki kişiden birinin hayati fonksiyonlarını 4. derecede, diğerinin de 6. derecede etkileyecek şekilde kemik kırığı oluştuğu; bir kişinin de basit tıbbi müdahale ile giderilebilir şekilde yaralandığı, bir kişinin de hayatını kaybettiği olayda; sanığın sevk ve idaresindeki kamyoneti ile yerleşim yeri dışı yolda seyri sırasında gereken dikkatini yola vermediği, sevk ve idare hatası ile direksiyon hakimiyetini kaybederek karşı yönden gelen otomobilin şeridine girip otomobile çarptığı,akabinde savrulduğu olayda dikkatsiz ve özensiz davranışıyla asli ve tam kusurlu olduğu anlaşılmakla, mahkemenin kabul ve takdirinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafinin kusur durumuna, ceza miktarına ilişkin temyiz itirazının reddi ile hükmün isteme uygun olarak; ONANMASINA, 22.02.2021 tarihinde oy birliğiyle karar verildi.
