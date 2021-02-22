@@ -1,0 +1,17 @@
+5. Hukuk Dairesi 2020/5402 E. , 2021/1864 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Yasa ile değişik 2942 sayılı Kamulaştırma Kanununun 10.maddesi uyarınca kamulaştırma bedelinin tespiti ile kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı ... vd. vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Yasa ile değişik 2942 sayılı Kamulaştırma Kanununun 10.maddesi uyarınca kamulaştırma bedelinin tespiti ile kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, davalı ... vd. vekilince temyiz edilmiştir.
+Arazi niteliğindeki ... İli, ... İlçesi,... köyü 2548 parsel sayılı taşınmaza net geliri esas alınarak değer biçilmesi ve tespit edilen bedelin davalı tarafa ödenmesine karar verilmesinde yöntem itibari ile bir isabetsizlik görülmemiştir. Ancak;
+1-Taşınmazın sulu tarım arazisi niteliği, konumu ve yüzölçümü dikkate alındığında değeri belirlenirken kapitalizasyon faiz oranının %4 uygulanması gerekirken, bu oranın % 5 kabulü ile az bedel tespiti,
+2-Bozma öncesi verilen kararda objektif değer arttırıcı unsur oranını için bozma yapılmadığından davalılar lehine usuli kazanılmış hak oluştuğu gözetilmeden, bozma sonrasında daha düşük objektif değer artış oranı kabul eden bilirkişi raporuna göre eksik bedel tespiti,
+3-2942 Sayılı Kamulaştırma Kanununun 10. maddesine 6459 sayılı Yasanın 6. maddesi ile eklenen hüküm uyarınca, dava dört ay içerisinde sonuçlandırılamadığından, bozma kararı öncesi hükmedilen bedele ilk karar tarihine karar faiz işletilmemesi,
+Doğru olmadığı gibi;
+4-Avrupa İnsan Hakları Mahkemesinin 12055/17 numaralı başvuru sonucu verilen 23.10.2018 tarihli kararı ve Anayasa Mahkemesinin 2016/9364 başvuru numaralı, 01.06.2019 gün 30791 sayılı Resmi Gazete'de yayımlanan kararı da göz önüne alındığında davacı idare lehine vekalet ücretine hükmedilmemesi,
+5-)Anayasa Mahkemesinin 27/11/2020 gün 31317 sayılı Resmi Gazete'de yayımlanan 16/07/2020 tarih 2018/104 Esas, 2020/39 Karar sayılı kararı ile 2942 sayılı Kamulaştırma Kanununun 7139 sayılı Kanunla Değişik 10. maddesinin 8. fıkrasının dördüncü cümlesinin; “idarenin kıymet takdir komisyonunca tespit edilen bedelden az olması durumunda hâkim tarafından tespit edilen bedel, fazla olması durumunda idarenin kıymet takdir komisyonunca tespit ettiği bedel, peşin ve nakit olarak hak sahibi adına, kalanı ise bedele ilişkin kararın kesinleşmesine kadar üçer aylık vadeli hesapta nemalandırılmak ve kesinleşen karara göre hak sahibine verilmek üzere” bölümü ile yedinci cümlesinde yer alan “idarenin kıymet takdir komisyonunca tespit ettiği bedelden fazla olması halinde fazla olan tutarın bloke edildiğine” ibaresinin Anayasa’ya aykırı olduğu ve iptal edildiği nazara alınarak kamulaştırma bedeline dava tarihinden 4 ay sonrasından başlayarak karar tarihine kadar yasal faiz işletilmesi ve derhal ödenmesi,
+Gerektiğinden;
+Hükmün yukarıda açıklanan gerekçelerle davalı ... vd. vekilinin temyiz isteminin kabulü ile BOZULMASINA, davalı ... vd.'den peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 22/02/2021 gününde oybirliğiyle karar verildi.
