@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2020/3746 E. , 2021/727 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Tavas Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... Müdürlüğüne izafeten Tavas Orman İşletme Müdürlüğü aleyhine 28/08/2018 gününde verilen dilekçe ile menfi tespit ve alacak istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 06/02/2019 günlü karara karşı davalı vekilinin istinaf başvurusu üzerine yapılan incelemede; istinaf başvurusunun esastan reddine dair verilen 17/07/2020 günlü kararın Yargıtayca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Gerekçeli karar başlığında davacı vekili Avukat ...’ın adının yazılmasının maddi hatadan kaynaklandığı ve mahallinde düzeltilebileceği anlaşılmakla, bu husus bozma nedeni yapılmamıştır.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş ve verilen kararda bir isabetsizlik görülmemiş olmasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK 370/1. maddesi gereğince ONANMASINA, HMK 302/5 ve 373. maddeleri uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesi hukuk dairesine gönderilmesine 22/02/2021 gününde kesin olarak oy birliğiyle karar verildi.
