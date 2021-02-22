@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2020/2756 E. , 2021/717 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+ASIL ve BİRLEŞEN DAVADA
+
+Davacı ... vekili Avukat ... tarafından, davalı İSKİ Genel Müdürlüğü aleyhine asıl dava yönünden 15/03/2007, birleşen dava yönünden ise 22/03/2012 gününde verilen dilekçe ile haksız fiil nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl davanın kısmen kabulüne, birleşen davanın ise kabulüne dair verilen 19/09/2018 günlü direnme kararının Yargıtayca incelenmesi davalı vekili tarafından süresi içinde istenilmekle, 6763 sayılı Kanunun 45. maddesi ile 6100 sayılı HMK'na eklenen geçici 4/1. maddesi gereği temyiz dilekçesinin kabulü ile yapılan inceleme sonucunda dosyanın Yargıtay Hukuk Genel Kurulu'na gönderilmesine karar verilmesinin ardından Hukuk Genel Kurulu'nun 23/01/2020 gün, 2019/4-233 esas ve 2020/56 karar sayılı ilamı ile direnme değişik gerekçe ile uygun bulunarak davalı tarafın esasa ilişkin itirazlarının incelenmesi için dosyanın Dairemize gönderilmesine karar düzeltme yolu açık olarak karar verilmesi üzerine davalı vekilince Yargıtay Hukuk Genel Kurulu ilamına karşı karar düzeltme yoluna başvurulması nedeniyle tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyanın incelenmesinde, davalı vekilince dosyaya ibraz edilen karar düzeltme dilekçesinin Yargıtay Hukuk Genel Kurulunun 23/01/2020 gün, 2019/4-233 esas ve 2020/56 karar sayılı ilamına karşı verildiği anlaşıldığından, dosyanın Yargıtay Hukuk Genel Kuruluna gönderilmesine 22/02/2021 gününde oy birliğiyle karar verildi.
