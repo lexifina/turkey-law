@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2020/12040 E. , 2021/1923 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Hakem heyeti kararına itiraz istemine ilişkin olarak açılan davada ... 2. Tüketici ve ... 1.Tüketici Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile dosyada son karar bölge adliye mahkemelerinin faaliyete geçmesinden sonra verilmiş ise de iki farklı bölge adliye mahkemesinin yargı çevresinde kalan mahkemelerce karşılıklı olarak yetkisizlik kararı verilmiş olması ve 5235 sayılı Kanunun 36/3. maddesi gereğince bölge adliye mahkemeleri hukuk dairelerinin görevinin yargı çevresi içerisinde bulunan adlî yargı ilk derece hukuk mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+- K A R A R -
+Dava, Haliliye İlçe Tüketici Hakem Heyeti kararına itiraz istemine ilişkindir.
+... 2. Tüketici Mahkemesince, somut olayda davalı şirketin merkez adresinin ...-... olduğu, sözleşmenin ifa yerinin ... ilçesi olduğu, davalı tarafın yetki itirazında ... mahkemelerinin yetkili olduğunu belirttiği, bu sebeple yetkili mahkemenin ... Mahkemeleri olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+... 1. Tüketici Mahkemesince, 6502 sayılı yasanın 70. maddesinden kaynaklanan tüketici sorunları hakem heyeti kararına itirazlarda kararı veren hakem heyetinin yargı çevresindeki tüketici mahkemesinin görev ve yetkisi kesin olup kamu düzenine ilişkin ve dava şartı olduğundan, bu durumda uyuşmazlığın ... 2. Tüketici Mahkemesinde çözümlenmesi gerektiği gerekçesiyle yetkisizlik kararı verilmiştir.
+6502 sayılı Tüketicinin Korunması Hakkında Kanunun 70. maddesinin üçüncü fıkrasında "Taraflar, tüketici hakem heyeti kararlarına karşı tebliğ tarihinden itibaren on beş gün içinde tüketici hakem heyetinin bulunduğu yerdeki tüketici mahkemesine itiraz edebilir." şeklinde tüketici hakem heyeti kararlarına karşı itiraz yolunda özel bir düzenleme öngörülmüştür.
+Somut olayda, davanın 18/11/2019 tarihinde açıldığı, davacının "Haliliye" İlçe Tüketici Hakem Heyeti kararına itiraz ettiği anlaşılmıştır. Bu durumda uyuşmazlığın, ... 2. Tüketici Mahkemesinde çözümlenmesi gerekmektedir.
+Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nun 21 ve 22. maddeleri ile 5235 sayılı Kanunun 36/3. maddesi gereğince ... 2. Tüketici Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 22/02/2021 gününde oybirliğiyle karar verildi.
