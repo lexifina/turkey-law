@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2020/6940 E. , 2021/1875 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 4. Hukuk Dairesince istinaf isteminin kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca esas hakkında yeniden karar verilmesine ilişkin hükme davacı idare vekilince tashih talebinde bulunulmuş, ... Bölge Adliye Mahkemesi 4. Hukuk Dairesince talebin reddine karar verilmiş olup yukarıda gün ve sayıları yazılı ek kararının Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun, davacı idare yönünden esastan reddi, davalı vekili yönünden kabulü ile gerekçeli kararın hüküm fıkrasının tescile ilişkin bölümünün HMK'nun 353/1-b-2 maddesi uyarınca düzeltilerek yeniden esas hakkında karar verilmesine ilişkin ... Bölge Adliye Mahkemesi 4. Hukuk Dairesince verilen hükme davacı idare vekilince tashih talebinde bulunulmuş, ... Bölge Adliye Mahkemesi 4. Hukuk Dairesinin tashih talebinin reddine ilişkin 11.06.2020 tarihli ek kararı davacı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçeye göre sair temyiz itirazları yerinde değildir. Ancak;
+6100 sayılı HMK'nun 304. maddesi uyarınca; "hükümdeki yazı ve hesap hataları ile diğer benzeri açık hatalar mahkemece re'sen veya taraflardan birinin talebi üzerine düzeltilebilir." hükmü gözetildiğinde, hükmün talep doğrultusunda tashih edilmesi gerektiğinden, tashih isteminin reddine ilişkin ek kararın kaldırılmasına karar verildikten sonra;
+Yapılan incelemede; 4586 sayılı Petrolün Boru Hatları ile Transit Geçişine Dair Kanunun 8/e maddesi uyarınca 49 yıllık daimi ve müstakil nitelikli üst hakkı ile 3 yıllık geçici irtifak hakkının davacı idare adına tescili yerine, Hazine adına tesciline karar verilmesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının;
+3 nolu bendinde yer alan (HAZİNE ADINA TESCİLİNE,) ibarelerinin ayrı ayrı çıkarılmasına, yerlerine ayrı ayrı (davacı ... Boru Hatları ile ... Taşıma A.Ş lehine MÜLKİYET HAKKI TESİSİNE, mülkiyet hakkının tapuya tesciline,) ibaresinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi'ne GÖNDERİLMESİNE, davacıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 22/02/2021 gününde oybirliğiyle karar verildi.
