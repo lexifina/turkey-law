@@ -1,0 +1,48 @@
+Danıştay 4. Daire Başkanlığı 2016/17560 E. , 2021/1152 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+DÖRDÜNCÜ DAİRE
+Esas No : 2016/17560
+Karar No : 2021/1152
+
+TEMYİZ EDEN (DAVALI) : … Vergi Dairesi Başkanlığı
+VEKİLİ : Av. …
+KARŞI TARAF (DAVACILAR) : 1- … 2- …
+3- …. 4- ….
+5- …. 6- ….
+VEKİLİ : Av. …
+İSTEMİN KONUSU : ... Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+YARGILAMA SÜRECİ :
+Dava konusu istem: Davacılar tarafından, muris … adına re'sen tarh edilen 2009/1 ila 12 dönemleri vergi ziyaı cezalı katma değer vergilerinin kaldırılması istenilmiştir.
+
+İlk Derece Mahkemesi kararının özeti: Vergi Mahkemesince verilen kararda; murisin vergi borcunun varislere payları oranında ayrı ayrı hesaplanıp tebliği gerekirken, muris adına hesaplanıp tebliğ edilen vergi/ceza ihbarnamelerinde hukuka uyarlık bulunmadığı sonucuna varılmıştır. Belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davalı idare tarafından, idarece yapılan işlemlerin hukuka uygun olduğu, aksi yöndeki kararın bozulması gerektiği ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Cevap verilmemiştir.
+
+TETKİK HÂKİMİ : …
+
+DÜŞÜNCESİ : Temyiz isteminin reddi ile usul ve yasaya uygun olan Vergi Mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+
+Karar veren Danıştay Dördüncü Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+İNCELEME VE GEREKÇE :
+İdare ve vergi mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Temyiz isteminin reddine,
+2. Temyize konu … Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kararının ONANMASINA,
+3. Temyiz giderlerinin istemde bulunan üzerinde bırakılmasına,
+4. Dosyanın anılan Vergi Mahkemesine gönderilmesine,
+5. 2577 sayılı İdari Yargılama Usulü Kanunu'nun (Geçici 8. maddesi uyarınca uygulanmasına devam edilen) 54. maddesinin 1. fıkrası uyarınca bu kararın tebliğ tarihini izleyen günden itibaren onbeş (15) gün içinde karar düzeltme yolu açık olmak üzere, 22/02/2021 tarihinde oyçokluğuyla karar verildi.
+
+(X) KARŞI OY :
+
+4721 sayılı Türk Medeni Kanunu'nun 599. maddesinde, kanunen mirasçıların, murisin ölümü ile mirası bir bütün olarak kazanacakları, kanunda öngörülen ayrık durumlar saklı kalmak üzere mirasçıların, miras bırakanın ayni haklarını, alacaklarını, diğer malvarlığı haklarını, taşınır ve taşınmazlar üzerindeki zilyetliklerini doğrudan doğruya kazanacakları ve murisin borçlarından kişisel olarak sorumlu olacakları, 603. maddesinde, mirası kayıtsız şartsız kabul eden mirasçıların alacaklıları ile miras bırakanın alacaklılarının aynı haklara sahip olduğu, 605. ve devamı maddelerde, mirası usulünce ve kanunda belirtilen süre içerisinde reddetmeyen mirasçıların terekenin borçlarından sorumlu olacağı hükme bağlanmıştır.
+213 sayılı Vergi Usul Kanunu'nun 12. maddesinde, ölüm halinde mükelleflerin ödevlerinin, mirası reddetmemiş kanuni ve mansup mirasçılarına geçeceği; ancak, mirasçılardan her birinin murisin vergi borçlarından miras hisseleri nispetinde sorumlu olacakları kuralı getirilmiştir.
+Bu durumda, belirtilen yasal düzenlemeler gereği davacıların dava konusu vergi/ceza ihbarnameleri içeriği borçlardan hissesi oranında sorumlu olacakları açık olup, dava konusu vergi/ceza ihbarnamelerinin iptali istemiyle açılan davanın, davacıların miras hissesi oranında incelenmesi gerekmektedir. Mirasçılar yönünden 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu kapsamında "ihtiyari dava arkadaşlığı"nın bulunmasından dolayı davacıların miras hissesi oranında değerlendirme yapılarak işin esası hakkında karar verilmesi gerekirken Vergi Mahkemesince yazılı gerekçeyle verilen kararda hukuka uygunluk bulunmadığından, temyiz isteminin kabulü ve Mahkeme kararının bozulması gerektiği görüşüyle Dairemiz kararına katılmıyoruz.
