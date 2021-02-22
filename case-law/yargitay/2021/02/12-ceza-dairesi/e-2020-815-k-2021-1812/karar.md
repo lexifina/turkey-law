@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2020/815 E. , 2021/1812 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Düzeltilerek istinaf başvurusunun esastan reddi
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hükme yönelik, Antalya Bölge Adliye Mahkemesi 11. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 06.10.2017 tarihli, 2017/1989 Esas, 2017/2161 Karar sayılı "düzeltilerek istinaf başvurusunun esastan reddine" ilişkin kararı davacı vekili ve davalı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Davalı vekiline gerekçeli kararın ve davacı vekili tarafından verilen temyiz dilekçesinin aynı tebligat zarfı ile tebliğ edilmesi üzerinde verdiği temyiz dilekçesi ile hüküm katılma yolu ile temyiz etmiş olması nedeniyle tebliğnamedeki ret isteyen görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin hükmedilen tazminat miktarınn eksik olduğuna, davalı vekilinin davanın reddi gerektiğine, hükmedilen tazminat miktarının fazla olduğuna ilişkin temyiz itirazlarının reddiyle, usul ve Kanuna uygun bulunan Antalya Bölge Adliye Mahkemesi 11. Ceza Dairesinin 06.10.2017 tarihli, 2017/1989 Esas, 2017/2161 Karar sayılı düzeltilerek istinaf başvurusunun esastan reddine ilişkin karara karşı yapılan temyiz isteminin isteme aykırı olarak 5271 sayılı CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE; 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 8. maddesi ile değişik 304/1. maddesi uyarınca, dosyanın gereği için Mersin 6. Ağır Ceza Mahkemesi'ne; kararın bir örneğinin de Antalya Bölge Adliye Mahkemesi 11. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 22.02.2021 tarihinde oybirliğiyle karar verildi.
