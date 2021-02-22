@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2019/888 E. , 2021/1764 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 1-Sanık Erkem Karaarslan hakkında; TCK'nın 157/1, 62/1, 52/4, CMK'nın 307/4, TCK'nın 53, 58, 51/7 maddeleri uyarınca mahkumiyet
+2-Sanık ... hakkında; TCK'nın 157/1, 62/1, 52/4, CMK'nın 307/4, TCK'nın 53, 58. maddeleri uyarınca mahkumiyet
+
+Dolandırıcılık suçundan sanıkların mahkumiyetlerine ilişkin hükümler, sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Dairemizin 25/12/2017 tarihli bozma ilamı üzerine dosyanın uzlaşma bürosuna gönderildiği ancak usulüne uygun uzlaşma teklifine rağmen tarafların uzlaşamadıkları belirlenerek yapılan incelemede;
+Sanıkların, olay tarihinde hurda alım-satımı ile uğraşan vefat eden katılan ...'un işyerine gelip katılandan 1522 kg ağırlığında 6158 TL tutarında hurda aldıkları ve 800 TL'sini peşin verip geriye kalanı da 1 saat sonra getireceklerini söyledikleri, sanıklardan birinin isminin Hasan Yaldun olduğunu söyleyip kalan borca güvence olması için Hasan Yaldun adına tarihsiz senet verdikleri, bu şekilde aldıkları hurdaları hemen başka yere götürüp satarak parasını aldıkları, ortadan kaybolup borçlarını da ödemedikleri ve bu şekilde dolandırıcılık suçunu işlediklerinin iddia edildiği olayda; sanıkların savunmaları ve katılan beyanı ile tüm dosya kapsamından atılı suçun sanıklar tarafından işlendiğine ilişkin mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Sanık ... hakkında kurulan hükümde tekerrüre esas alınan Kayseri 4. Asliye Ceza Mahkemesi'nin 2006/67 esas 2006/534 karar sayılı ilamına konu basit hırsızlık suçunun 02/12/2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı kanun ile değişik 5271 sayılı CMK'nın 253. maddesine göre uzlaşma kapsamına alındığı anlaşılmakla; bu suç yönünden uyarlama yargılaması yapılıp yapılmadığı araştırılıp tekerrüre esas olmaması halinde adli sicil kaydındaki diğer ilamlar incelenerek tekerrür hükümlerinin uygulanıp uygulanmayacağı hususunun infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozma üzerine yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık ...'in bir nedene dayanmayan ve sanık ...'in böyle bir suçu işlemediğine, bu suçla hiçbir alakası olmadığına ilişkin ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 22/02/2021 tarihinde oybirliğiyle karar verildi.
