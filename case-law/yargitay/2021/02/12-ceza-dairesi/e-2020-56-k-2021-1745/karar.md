@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2020/56 E. , 2021/1745 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabülü ile 18.222,23 TL maddi, 50.000,00 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tazminat talebinin dayanağı olan Çorlu 1. Ağır Ceza Mahkemesinin 2015/210 Esas ve 2015/262 Karar sayılı ceza dosyası kapsamında, davacının Uyuşturucu veya Uyarıcı Madde Ticareti Yapma veya Sağlama suçundan 26.04.2013-12.02.2015 tarihleri arasında 657 gün tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 22.06.2015 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Davacının 160.000,00 TL maddi, 160.000,00 TL manevi tazminatın ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 18.222,23 TL maddi, 30.000,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedilmesi üzerine dairemizce yapılan incelemede hükmedilen manevi tazminatın eksik olduğu ve davacının faiz talebi olmamasına rağmen dava tarihinden itibaren faize hükmedildiği gerekçeleri ile hükmün bozulması üzerine yerel mahkemece duruşma açılıp, 18.222,23 TL maddi, 50.000,00 TL manevi tazminatın davalıdan alınarak davacıya ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin, davanın reddi gerektiğine, hükmedilen tazminat miktarının fazla olduğuna ilişkin tüm temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 22.02.2021 tarihinde oybirliğiyle karar verildi.
