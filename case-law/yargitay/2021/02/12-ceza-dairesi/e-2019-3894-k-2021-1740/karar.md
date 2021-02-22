@@ -1,0 +1,16 @@
+12. Ceza Dairesi 2019/3894 E. , 2021/1740 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabulü ile 456,84 TL maddi, 400,00 TL manevi tazminatın gözaltı tarihi olan 22/02/2006 tarihinden işletilecek yasal faiz ile birlikte davalı Hazineden alınarak davacıya verilmesine,
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Davacının temyiz isteminin manevi tazminat miktarının az olduğu ile sınırlı olduğu belirlenerek yapılan incelemede;
+Tazminat talebinin dayanağı olan Diyarbakır 4. Ağır Ceza Mahkemesinin 2016/109 Esas – 2016/125 Karar sayılı ceza dosyası kapsamında, davacının suçu ve suçluyu övme suçundan 22/02/2006 – 31/03/2006 tarihleri arasında 38 gün gözaltı ve tutuklu kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 02/05/2016 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu,
+Davacının 5.000,00 TL maddi, 20.000,00 TL manevi tazminatın gözaltı tarihinden işleyecek yasal faiz talebine ilişkin söz konusu davada, yerel mahkemece 456,84 TL maddi, 400,00 TL manevi tazminatın gözaltı tarihinden işleyecek yasal faiz ile davalıdan alınarak davacıya ödenmesine hükmedilmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin, hükmolunan manevi tazminat miktarına ve sair temyiz itirazlarının reddine, ancak;
+Tazminat talebinin dayanağı olan ceza dosyasında davacı hakkında düzenlenen gözaltı, tutuklama ve tahliyeye ilişkin tüm tutanak, müzekkere ve belgelerin Yargıtay denetimine olanak verecek şekilde aslı ya da onaylı örnekleri dosya içine alınarak, tutuklama müzekkeresinin infaz edilip edilmediği, infaz edilmiş olması halinde infaz tarihleri ilgili ceza infaz kurumundan sorularak infaz edilen tutukluluk süresinin tereddüde mahal vermeyecek şekilde tespit edilmesi gerektiği gözetilmeden, eksik inceleme ve araştırma ile yazılı şekilde karar verilmesi,
+Kabule ve uygulamaya göre de;
+1-Nesnel bir ölçüt olmamakla birlikte, davacı lehine hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar faizi ile birlikte elde edeceği parasal değer dikkate alınıp, hak ve nesafet ilkelerine uygun, makul bir miktar olarak tayin ve tespiti gerekirken, belirlenen ölçütlere uymayacak miktarda eksik manevi tazminata hükmolunması,
+2-Gerekçeli karar başlığında, ''Koruma tedbirleri nedeniyle tazminat'' olan dava türünün ''Yakalama veya Tutuklama Sonrası KYO veya Beraat Kararı Verilmesi Halinde Tazminat'' olarak yazılması,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 22.02.2021 tarihinde oybirliğiyle karar verildi.
