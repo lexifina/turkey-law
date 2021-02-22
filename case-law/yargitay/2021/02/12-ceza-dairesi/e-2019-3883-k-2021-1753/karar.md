@@ -1,0 +1,15 @@
+12. Ceza Dairesi 2019/3883 E. , 2021/1753 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabülü ile 150,00 TL manevi tazminatın gözaltına alınma tarihinden itibaren işletilecek yasal faizi ile davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1- Davalı vekilinin temyiz isteminin incelenmesinde;
+Karar tarihi itibariyle temyiz kesinlik sınırının 2.190,00 TL olduğu ve davacı lehine hükmedilen tazminat miktarının 150,00 TL olması nedeniyle hükmün davalı açısından kesin olduğu görülmekle;
+Davalı vekilinin temyizinin katılma yolu ile yapılmadığı dikkate alınarak, 6100 sayılı HMK’nın geçici 3. maddesi uyarınca halen uygulanmakta olan ve 21.07.2004 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 5219 sayılı Kanunun 2. maddesi ile değişik HUMK’un 427. ve ek 4. maddelerindeki temyiz sınırı ve hükmolunan tazminat miktarına göre hükmün kesin olması nedeniyle davalı vekilinin temyiz isteminin 1086 sayılı HUMK’un 432. maddesi gereğince isteme uygun olarak REDDİNE,
+2- Davacı vekilinin temyiz isteminin vekalet ücretine ilişkin itirazla sınırlı olarak yapılan incelemede;
+Tazminat talebinin dayanağı olan Ankara 3. Ağır Ceza Mahkemesinin 2015/129 Esas – 2015/396 Karar sayılı ceza dosyası kapsamında, davacının Uyuşturucu veya Uyarıcı Madde Ticareti Yapma veya Sağlama suçundan 01.01.2015 tarihinde 1 gün gözaltında kaldığı, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 06.01.2016 tarihinde kesinleştiği, gözaltı tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Davacının 5.000,00 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 150,00 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedilmiş olup,
+Davanın kısmen kabul edilmesi karşısında, yargılama sırasında kendisini vekil ile temsil ettiren davacı lehine, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 3.600,00 TL vekalet ücreti takdir edilmesi gerekirken 2.600,00 TL vekalet ücretine hükmedilmesi,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının ikinci paragrafında yer alan “2.600,00 TL” ibaresinin çıkartılarak, yerine, “3.600,00 TL” ibaresinin eklenmesi suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 22.02.2021 tarihinde oy birliğiyle karar verildi.
