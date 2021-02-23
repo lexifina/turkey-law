@@ -1,0 +1,11 @@
+1. Hukuk Dairesi 2018/4318 E. , 2021/958 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA BÖLGE ADLİYE MAHKEMESİ 16. HUKUK DAİRESİ
+DAVA TÜRÜ : TAPU İPTALİ-TESCİL-BEDEL
+Taraflar arasında görülen davada;
+Davacı, mirasbırakanı ...'ın 4300 ada 5 parsel sayılı taşınmazdaki 4 nolu bağımsız bölümün intifa hakkını kendi üzerinde bırakıp çıplak mülkiyetini satış suretiyle yeğeni olan davalıya temlik ettiğini, temlikin mirastan mal kaçırma amaçlı ve muvazaalı olduğunu ileri sürerek miras payı oranında tapu iptali ve tescile, mümkün olmazsa bedele karar verilmesini istemiştir.
+Davalı, taşınmazı mirasbırakandan bedelini ödeyerek satın aldığını, satış bedeli olan 42.000,00 TL'yi devir tarihinde mirasbırakanın banka hesabına gönderdiğini, mirasbırakanın yatalak hale geldiği 2006 yılından ölene dek onun tüm bakımı ile ilgilendiğini belirtip davanın reddini savunmuştur.
+İlk Derece Mahkemesince, muvazaa iddiasının sabit olduğu gerekçesiyle davanın kabulüne karar verilmiş, davalı tarafın istinaf başvurusu, Ankara Bölge Adliye Mahkemesi 16. Hukuk Dairesince 6100 sayılı HMK’nın 353/1-b-1. maddesi uyarınca esastan reddedilmiştir. Karar, davalı vekili tarafından süresinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 23.02.2021 Salı günü için yapılan tebligat üzerine temyiz eden davalı ... ve vekili Avukat Tuğba Karakol Yılmaz ile temyiz edilen davacı vekili Avukat ... geldiler duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekillerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Bilahare Tetkik Hakimi ... tarafından düzenlenen rapor okundu, düşüncesi alındı. Dosya incelenerek gereği görüşülüp düşünüldü:
+
+-KARAR-
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre; davalının yerinde bulunmayan temyiz itirazının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 24.11.2020 tarihinde yürürlüğe giren Avukatlık Ücret Tarifesi gereğince gelen temyiz edilen vekili için 3.050.00.-TL. duruşma vekâlet ücretinin ve aşağıda yazılı 4.575.00.-TL bakiye onama harcının davalıdan alınmasına, 23/02/2021 tarihinde oybirliğiyle karar verildi.
