@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/31379 E. , 2021/1771 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Sanık ...: TCK 158/1-f, 43/1, 52, 53, TCK 204/1, 43/1, 62, 53. md.
+Sanık ...: TCK 158/1-f, 62, 52, 53, TCK 204/1, 62, 53. md. gereği mahkumiyet
+
+Sanık ... hakkında zincirleme şekilde resmi belgede sahtecilik ve nitelikli dolandırıcılık, sanık ... hakkında resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından verilen mahkumiyet hükümleri sanıklar tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanıkların birlikte Ilgın'da hediyelik eşya imal ve ticareti yaptıkları, 15/10/2012 günü sanık ...'in katılan ...'e ait RMT Metalurji San. Ltd. Şti'den satın aldığı zamaks karşılığında katılan ...'in sahibi olduğu Yumateks Tekstil Ltd. Şti tarafından keşide edilmiş görülen aslında külliyen sahte olarak üretilmiş İşbankası Uray Şubesi'ne ait 20/12/2012 tarih 17.500 TL bedelli ... emrine düzenlenmiş çeki hem ... hem de kendi adına ciro ederek verdiği, yaklaşık 2 hafta sonra sanık ...'in katılan ...'in muhasebecisi tanık ...'i arayarak yeniden mal almak istediklerini, ellerinde cirolayacakları müşteri çeki bulunduğunu, kendisi il dışında olduğu için ortağı ...'ın çeki getirip malı alacağını söylediği, anlaşma sonrasında bu kez sanık ...'ın suç konusu katılan ...'a ait Sigma Mühendislik Ltd. Şti tarafından keşide edilmiş ve ... Mühendislik - ... emrine düzenlenmiş gibi gözüken Denizbank Etiler Şubesi'ne ait 15/01/2013 tarih, 26.500 TL bedelli külliyen sahte üretilmiş çeki ... adına sanık ...'e ciro ettirerek Rüstem'den aldıkları hammadde karşılığında kendisi de cirolamak suretiyle verip, üzerilerine atılı resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarını işledikleri anlaşılmakla, mahkemenin kabul ve uygulamalarında isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanıkların temyiz itirazlarının reddi ile hükümlerin ONANMASINA, 23/02/2021 tarihinde oybirliğiyle karar verildi.
