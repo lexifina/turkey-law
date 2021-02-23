@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2021/3111 E. , 2021/448 K.
+
+"İçtihat Metni"MAHKEMESİ:... Bölge Adliye Mahkemesi 27. Hukuk Dairesi
+
+- K A R A R -
+Asıl ve birleşen dava eser sözleşmesinden kaynaklanan hakem kararının iptali istemine ilişkindir. ... Bölge Adliye Mahkemesi 27. Hukuk Dairesi'nin (ilk derece) 2020/1 Esas - 2020/3 Karar sayılı ilamı ile asıl ve birleşen davaların reddine dair verilen 24.06.2020 tarihli kararın taraf vekillerince süresinde temyiz edilmesi sonucunda Dairemizce temyiz başvurusu incelenerek, kararın 19.11.2020 tarihinde onanmasına karar verilmiştir.Dairemizin onama kararına karşı, asıl davada davacı -birleşen davada davalı ... tarafından karar düzeltme yoluna başvurulmuşsa da, bu talebin hukuki bir dayanağı bulunmamaktadır. 6100 sayılı HMK'nın 439/1 ve 439/6. maddelerinde hakem kararlarına karşı yalnızca iptal davası açılabileceği, davanın tahkim yeri bölge adliye mahkemesinde açılacağı yer iptal davası hakkında verilen kararlara karşı temyiz yoluna başvurabileceği düzenlenmiştir. 6100 sayılı HMK'da bu konuda temyiz yasa yolundan sonra karar düzeltme yapılmasına yer verilmemiştir.
+Bu durum HMK hükümlerine göre temyiz sonucu Yargıtayca verilen karara karşı, karar düzeltme yoluna gidilmesi mümkün olmadığı gibi Dairemizce verilen 19.11.2020 tarihli onama ilamında maddi bir hata bulunmadığı anlaşıldığından asıl davada davacı birleşen davada davalı ...'nün karar düzeltme talepli dilekçesinin REDDİNE, peşin alınan karar düzeltme harcın istek halinde temyiz edene iadesine, 23.02.2021 gününde oy birliğiyle karar verildi.
