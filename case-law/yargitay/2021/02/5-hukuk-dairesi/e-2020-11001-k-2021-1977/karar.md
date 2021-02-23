@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2020/11001 E. , 2021/1977 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptal ve tescil olmadığı takdirde kamulaştırma bedelinin arttırılması davasından dolayı yapılan yargılama sonunda: Davanın davalı ... yönünden reddine, ... Başkanlığı yönünden kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca DÜZELTİLEREK ONANMASI hakkında Daireden çıkan kararı kapsayan 07/11/2019 gün ve 2019/5100 Esas - 2019/17793 Karar sayılı ilama karşı davalı ... Başkanlığı vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+-K A R A R-
+21/12/2019 tarihinde kabul edilerek 26/12/2019 gün ve 30988 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 7201 sayılı Kanunun 5.maddesi ile 2942 sayılı Kamulaştırma Kanununa eklenen EK 2.maddesi uyarınca;
+29/04/1969 tarihli ve 1164 sayılı Arsa Üretimi ve Değerlendirilmesi Hakkında Kanun kapsamında 08/12/2004 tarihinden önce yapılmış olan kamulaştırma ve avans karşılığı kamulaştırma iş ve işlemlerine ilişkin davalar Çevre ve Şehircilik Bakanlığı aleyhine açılır. Avans karşılığı kamulaştırmalarda rucü davalarını Bakanlık açar, takip eder ve sonuçlandırır. Bakanlık bu davalarda davalı ... davacı olabilir.
+Yine aynı Kanunun 7. maddesi ile 2942 sayılı Kamulaştırma Kanununa Geçici 15.madde eklenmiş olup, bu maddeye göre "1164 sayılı Kanun kapsamında 08/12/2004 tarihinden önce yapılmış olan kamulaştırma ve avans karşılığı kamulaştırma iş ve işlemlerine ilişkin olarak ... Başkanlığı leh ve aleyhine yargı mercilerinde açılmış veya husumet yöneltilmiş davalar ile icra takipleri ek 2. madde hükmü uygulanarak sonuçlandırılır..." hükmü getirilmiştir.
+Dosyada yapılan incelemede, dava konusu taşınmazın Mülga Arsa Ofisi tarafından 1994 yılında kamulaştırılmasına karar verildiği anlaşılmakla;
+7201 sayılı Kanunun 5. ve 7. maddesi uyarınca Çevre ve Şehircilik Bakanlığı yasal hasım olduğundan, mahkeme kararı ile Yargıtay onama ilamının yasal hasım olarak davalı Çevre ve Şehircilik Bakanlığı'na tebliğ edilerek tebliğ evrakları ile birlikte gönderilmek üzere, dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 23/02/2021 gününde oybirliğiyle karar verildi.
