@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/33596 E. , 2021/1788 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıkların beraatine ilişkin hükümler katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşüldü;
+Sanıkların anne oğul oldukları, sanık ... adına sahte olarak düzenlenmiş Van Eğitim ve Araştırma Hastanesi'nin 02//11/2010 tarih 343/8-2 numaralı sağlık kurulu raporunu katılan kuruma ibraz ettikleri, hak edilmediği halde katılan kurumdan 2013 yılına kadar bakım hizmeti ödemesi aldıkları, sanıkların bu şekildeki hileli hareketleriyle kamu zararına haksız menfaat temin ettikleri ve resmi belgede sahtecilikte bulundukları iddia edilen somut olayda; sanık savunmaları, kurum cevabi yazıları, Hakkari Devlet Hastanesi'nin 02/09/2014 tarih ve 2122 sayılı özürlü sağlık kurulu raporu ile diğer deliller ve tüm dosya kapsamına göre, sanık ...'nın yüzde yetmiş yedi oranında engelli durumunun bulunduğunun sağlık kurulu raporu ile sabit olduğu, sahte olduğu tespit edilen sağlık kurulu raporuna istinaden alınan aylık miktarının halihazırdaki özür durumu ile uyumlu olduğu, sahte sağlık kurulu raporuna istinaden alınan aylık nedeniyle de katılan kurumun herhangi bir zararının oluşmadığı, sahtecilik eyleminin faydasız sahtecilik kapsamında olduğu, bu nedenlerle sanıkların beraatine karar verilmesi gerektiği gerekçelerine dayanan mahkemenin beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin sanıkların beraatleri yerine mahkumiyetlerine hükmedilmesi gerektiğine yönelik yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 23/02/2021 tarihinde oybirliğiyle karar verildi.
