@@ -1,0 +1,11 @@
+9. Ceza Dairesi 2020/7248 E. , 2021/808 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Tefecilik yapmak
+Hüküm : TCK'nın 241/1, 43, 62, 52/2 ve 4 maddeleri gereğince mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine ancak;
+Tefecilik suçunun pasif faili konumunda bulunan faiz karşılığı ödünç para alan kişilerin suçun mağduru olarak kabulüne olanak olmaması, bu kişilerin fail hakkında şikayetçi olmaları halinde açılan bir kamu davasındaki konumları ihbar eden niteliğinde ve suçun doğrudan mağduru olmadıklarından davaya katılma hak ve yetkileri bulunmaması, bu nedenle sanıklar hakkında tefecilik suçundan açılan kamu davalarına CMK'nın 237. maddesine göre suçtan doğrudan zarar görmeyen müştekilerin katılma hakkı olmadığı halde mahkemece müşteki haklarında usulsüz olarak katılma kararı verilip müştekilerin kendisini vekille temsil ettirdiğinden bahisle lehine vekalet ücretine hükmedilmesi,
+28/06/2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasanın 81. maddesi ile değişik 5275 sayılı Kanunun 106/3. maddesi hükmüne aykırı olarak infaz yetkisini kısıtlayacak şekilde ödenmeyen adli para cezasının hapse çevrileceğinin sanıklara ihtarına karar verilmesi,
+Kanuna aykırı, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca hükümlerin BOZULMASINA, ancak bu hususlar yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesinin verdiği yetki uyarınca düzeltilmesi mümkün bulunduğundan hüküm fıkrasından, "Ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtaratına" ve "Katılan ... mirasçıları kendilerini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan AAÜT uyarınca belirlenen 2.725,00 TL maktu vekalet ücretinin sanıklardan bir kere eşit olarak alınarak katılan mirasçılarına verilmesine" ilişkin hükmün hüküm fıkrasından çıkarılması suretiyle sair yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 23/02/2021 tarihinde oy birliğiyle karar verildi.
