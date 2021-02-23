@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2021/3079 E. , 2021/447 K.
+
+"İçtihat Metni"MAHKEMESİ: ... Bölge Adliye Mahkemesi 15. Hukuk Dairesi
+
+K A R A R -
+İlk derece mahkemesince verilen 12.04.2019 tarihli karar, istinaf yasa yolu başvurusu nedeniyle Bölge Adliye Mahkemesi Hukuk Dairesince incelenmiş ve verilen karara karşı yapılan temyiz başvurusu da Dairemizce incelenerek kararın onanmasına karar verilmiştir.Dairemizin onama kararına karşı karar düzeltme yoluna başvurulmuş ise de bu talebin hukuki bir dayanağı bulunmamaktadır. 1086 sayılı HUMK’da bulunan temyiz ve karar düzeltme şeklindeki kanun yolları, 6100 sayılı HMK’da istinaf ve sonrasında temyiz yasa yolu düzenlenmiş ancak karar düzeltme aşamasına yer verilmemiş, böylece istinaf ve temyiz olarak iki aşamalı yasa yolu sistemi benimsenmiştir. Bu durumda HMK hükümlerine göre temyiz sonucu Yargıtayca verilen karara karşı karar düzeltme yoluna gidilmesi mümkün olmadığı gibi, Dairemizce verilen 22.09.2020 tarihli onama ilamında maddi bir hata da bulunmadığı anlaşıldığından davacı ... Müh. Mekanik Tesisat İnş. Taah. San. ve Tic. Ltd. Şti.'nin karar düzeltme talepli dilekçesinin REDDİNE, ödediği karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davacıya iadesine, 23.02.2021 gününde oybirliğiyle karar verildi.
