@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2021/742 E. , 2021/2653 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük, müsadere, aracın müsaderesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dairemizin 2017/10417 Esas ve 2020/10785 Karar sayılı Tevdi kararı ile "Gıyabi kararın sanığın son bildirdiği "Karşıyaka mahallesi ... yolu caddesi, Şehit Çetin Taşkın Sokak, no: 92 iç kpı no: 2 Tatvan/ BİTLİS" adresine çıkartıldığı, iade edilmesi üzerine mernis şerhi ile " ... mah. ... yolu cad. No: 92 iç kapı no: 2 Tatvan/Bitlis " adresinde muhtara tebliğ edilerek 2 nolu haber kağıdının yapıştırılarak tebliğ edildiği ancak; yapılan Uyap sorgusunda mernis adresinin " ... mah. ... yolu cad, kapı no: 112 Tatvan/ Bitlis " adresi olduğu ve tebliğ yapılan adres ile kapı numaralarının farklı bulunması karşısında; yapılan tebligatın usulüne uygun olmadığı anlaşıldığından, sanığa 6099 sayılı Yasa ile değişik 7201 sayılı Yasa hükümlerine göre usulüne uygun olarak tebliği kararı verildiği sanığa mernis şerhi ile mernis adresine yapılan tebilgatın "... mahallesi muhtarına tebliğ edilmiştir" şerhiyle teslim edildiği, tebliğ evrakında 2 nolu haber kağıdının kapıya yapıştırıldığına dair bilgi bulunmadığı, bu itibarla yapılan tebligatın usulsüz olduğu anlaşılmakla; sanığa gerekçeli kararın usulüne uygun olarak tebliği ile hükmü temyiz etmesi halinde temyiz dilekçesi de eklenerek bu hususta ek tebliğname düzenlendikten sonra iade edilmek üzere mahalline gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 23.02.2021 tarihinde oy birliğiyle karar verildi.
