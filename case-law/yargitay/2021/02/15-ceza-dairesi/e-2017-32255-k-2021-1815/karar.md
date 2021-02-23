@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/32255 E. , 2021/1815 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜM : TCK'nun 158/1-c, 43/1, 168/4, 62, 52/2, 51, 51/3. maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafi tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Hükümden sonra 24.11.2015 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede;
+Sanığın, algılama yeteneğinin zayıf olduğu belirlenen müştekiye kredi çektirmek amacıyla Ziraat Bankası'na gittikleri, tanıklar ... ve ...'i de kefil olmaları konusunda ikna ettikleri, bu yöntemle müştekinin üzerinden 18/06/2009 tarihinde ...'ün kefil olduğu 20.000 TL ile 17/09/2009 tarihinde ...'in kefil olduğu 48 ay vadeli 6.000 TL tutarlarındaki kredileri çektirdikleri, alınan 26.000,00 TL'den sadece 2.500 TL'yi müştekiye vererek kalanını kendisinin aldığı, ayrıca bu kredi borcunun ödenmesini teminen alacaklısı sanık ... olan, 01.06.2009 keşide, 01.08.2009 vade tarihli 30.000 TL bedelli senet imzalatıp Isparta 1. İcra Müdürlüğünün 2009/7167 esas sayılı dosya ile icra takibi yapıldığı, bu suretle sanığın üzerine atılı nitelikli dolandırıcılık suçunu işlediği iddia edilen olayda; sanık savunmaları, katılan ve tanık beyanları, bilirkişi raporu ve tüm dosya kapsamı ile sanığın üzerine atılı nitelikli dolandırıcılık suçunu işlediğine yönelik mahkeme hükmünün kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafinin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 23/02/2021 tarihinde oy birliğiyle karar verildi.
