@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2019/562 E. , 2021/776 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 17. Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 11/12/2015 gününde verilen dilekçe ile basın yoluyla kişilik haklarının ihlali nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 21/09/2017 günlü karara karşı davalı vekilinin istinaf başvurusu üzerine yapılan incelemede; istinaf başvurusunun kabulüne, davanın reddine dair verilen 05/12/2018 günlü kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+6100 sayılı Hukuk Muhakemeleri Kanunu’nun 362/1-a maddesinde öngörülen kesinlik sınırı, 6763 sayılı Kanunun 44. maddesiyle HMK’ya eklenen Ek-Madde 1’de öngörülen yeniden değerleme oranı dikkate alındığında 2018 yılı için 47.530,00 TL’dir.
+HMK 362/1-a ve 362/2. maddeleri gereğince temyiz edenin sıfatına göre hükmedilen ya da mahkemece kabul edilmeyen bölümünün miktar veya değeri 47.530,00 TL’yi geçmeyen davalara ilişkin bölge adliye mahkeme kararlarının temyizi kabil değildir.
+Somut olayda, davacı 50.000,00 TL manevi tazminat isteminde bulunmuş, ilk derece mahkemesince davanın kısmen kabulü ile 5,000.00 TL manevi tazminatın davalıdan tahsiline karar verilmiş; davalının istinaf başvurusunun Bölge Adliye Mahkemesince kabulü ile karar kaldırılarak davanın reddine karar verilmiş; bu karara karşı davacı vekili tarafından temyiz yoluna başvurulmuştur.
+Davacı ilk derece mahkemesince verilen karara karşı istinaf başvurusunda bulunmayarak ilk derece mahkemesince hükmedilen miktara bir itirazının olmadığını göstermiş ve istemini ilk derece mahkemesince hükmedilen miktarla sınırlamıştır. Şu halde, temyize konu edilen miktar 5.000,00 TL olmakla yukarıda belirtilen temyiz kesinlik sınırının altında kalmaktadır. Bu nedenle, davacı vekilinin temyiz dilekçesinin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz dilekçesinin HMK 362/1-a maddesi gereğince REDDİNE, dosyanın ilk derece mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesi Hukuk Dairesine GÖNDERİLMESİNE 23/02/2021 gününde kesin olarak oy birliğiyle karar verildi.
