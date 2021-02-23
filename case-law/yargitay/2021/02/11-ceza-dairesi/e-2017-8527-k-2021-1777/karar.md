@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2017/8527 E. , 2021/1777 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma, defter ve belge gizleme
+HÜKÜM : Mahkumiyet
+
+...‘nın 07.10.2011 tarihli 2 Nolu Rapor Değerlendirme Komisyonu Mütalaası doğrultusunda, sanık hakkında "2010 takvim yılında sahte fatura kullanma" suçu yönünden, zamanaşımı hükümleri de dikkate alınarak mahallinde işlem yapılması mümkün görülmüştür.
+1- “2009 takvim yılında sahte fatura kullanma” ve “defter ve belgeleri gizleme” suçlarından kurulan mahkumiyet hükümlerine yönelik sanığın temyiz talebinin incelenmesinde;
+Sanığın “2009 takvim yılında sahte fatura kullanma” suçu yönünden farklı beyanname dönemlerinde birden fazla sahte fatura kullanmak şeklinde gerçekleşen eylemine ilişkin olarak, TCK'nin 43. maddesi uyarınca zincirleme suç hükümleri uygulanmayarak eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamış; 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 karar sayılı iptal hükmü ile birlikte infaz aşamasında yeniden değerlendirilmesi mümkün görülmüştür.
+Yargılama sürecindeki işlemlerin hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen görüşler ile delillerin gerekçeli kararda gösterilip tartışılarak değerlendirildiği, vicdanî kanının deliller ve dosyadaki bilgilerle uyumlu olarak kesin verilere dayandırıldığı, fiillerin sanık tarafından gerçekleştirildiğinin saptandığı, fiillere uyan suç tipi ile yaptırımların doğru biçimde belirlenip uygulandığı, kurulan hükümlerde eleştiri dışında bir aykırılık bulunmadığı anlaşılmış; sanığın temyiz nedenleri yerinde görülmemiş olduğundan, hükümlerin ONANMASINA,
+2- 2011 takvim yılında sahte fatura kullanma suçundan kurulan mahkumiyet hükmüne yönelik sanığın temyiz talebinin incelenmesinde;
+Bursa Cumhuriyet Başsavcılığı'nın 21.10.2011 tarih ve 2011/24981 Esas sayılı iddianamesi ile sanık hakkında “2011 takvim yılında sahte fatura kullanma” suçundan da kamu davası açılmış ise de; atılı 2011 takvim yılındaki suça ilişkin olarak sanık hakkında verilmiş bir mütalaa bulunmadığı anlaşıldığından, mahkeme tarafından 213 sayılı VUK'nin 367. maddesi gereğince dava şartı olan mütalaanın verilip verilmeyeceğinin Vergi Dairesi Başkanlığından sorulması ve sonucuna göre karar verilmesi gerekirken, yargılamaya devamla mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA 23.02.2021 tarihinde oy birliği ile karar verildi.
