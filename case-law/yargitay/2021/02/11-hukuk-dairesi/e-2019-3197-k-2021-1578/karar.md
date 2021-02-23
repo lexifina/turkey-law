@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2019/3197 E. , 2021/1578 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İzmir 3. Asliye Ticaret Mahkemesi'nce verilen 26.12.2017 gün ve 2016/211 - 2017/1489 sayılı kararı onayan Daire'nin 18.04.2019 gün ve 2018/1220 - 2019/3158 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu'nun 5219 sayılı Kanun ile değişik 440/III-1 nci maddesi uyarınca 01.01.2019 tarihinden itibaren karar düzeltme sınırının 19.680,00 TL'ye yükseltilmiş olmasına ve somut olayda ise, davacı yanca ortağı bulunduğu davalı şirketten reel sermaye payının ödenerek çıkmasına izin verilmesi istemine ilişkin açılan davada, şirketten çıkma kararının bozma kapsamında kesinleştiği, çıkma payına ilişkin yapılan yargılama sonucunda 13.228,50 TL yönünden davanın kabulüne karar verildiği, verilen kararın davalı vekili tarafından temyizi üzerine Dairemizce onandığı anlaşılmakla davanın kabul edilen miktarı yönünden yukarıda anılan Kanun hükmü uyarınca karar düzeltme sınırının altında kaldığının anlaşılmasına göre, Dairemizin 18.04.2019 tarihli kararına yönelik davalı şirket vekilinin karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı şirket vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davalıya iadesine, 23.02.2021 tarihinde oybirliğiyle karar verildi.
