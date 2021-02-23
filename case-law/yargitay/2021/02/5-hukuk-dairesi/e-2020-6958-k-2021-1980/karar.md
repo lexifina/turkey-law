@@ -1,0 +1,20 @@
+5. Hukuk Dairesi 2020/6958 E. , 2021/1980 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca DÜZELTİLEREK ONANMASI hakkında Daireden çıkan kararı kapsayan 17/02/2020 gün ve 2019/10287 Esas - 2020/2554 Karar sayılı ilama karşı taraf vekillerince verilen dilekçeler ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+-K A R A R-
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkin olarak mahkemece verilen karar, taraf vekillerinin temyizi üzerine düzeltilerek onanmış, bu karara karşı taraf vekillerince karar düzeltme isteminde bulunulmuştur.
+Dosyada bulunan kanıt ve belgelere, Yargıtay ilamında yazılı gerekçelere göre; davacı idare vekilinin tüm, davalılar vekilinin ise sair karar düzeltme istekleri HUMK.nun 440. maddesinde yazılı nedenlerden hiçbirisine uymadığından yerinde değildir. Şöyle ki;
+... İnsan Haklari Mahkemesinin 12055/17 numaralı başvuru sonucu verilen 23.10.2018 tarihli kararı ve Anayasa Mahkemesinin 2016/9364 başvuru numaralı, 01.06.2019 gün 30791 sayılı Resmi Gazete'de yayımlanan kararı da göz önüne alınarak davacı idare lehine vekalet ücretine hükmedilmemesi gerektiğinden;
+Davalılar vekilinin karar düzeltme isteminin kabulü ile Dairemizin 17.02.2020 günlü 2019/10287 E.- 2020/2554 K. sayılı düzeltilerek onama ilamının kaldırılmasına karar verildikten sonra yapılan değerlendirmede;
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, taraf vekillerince temyiz edilmiştir.
+Dosyadaki bilgi ve belgelere göre; bozma ilamına uyularak yapılan inceleme sonucunda davanın kabulüne karar verilmesinde bir isabetsizlik görülmemiştir.
+Bu nedenle davacı idare vekilinin tüm, davalılar vekilinin ise aşağıdaki bent kapsamı dışındaki sair temyiz itirazları yerinde değildir. Şöyle ki,
+1)Bozma öncesi tespit edilen bedelden acele el koyma dosyasında depo edilen bedelin mahsubu ile fark 898.232,50 TL bedele 08.04.2013 tarihinden ilk karar tarihi 25.09.2014 tarihine kadar faize hükmedilmesi gerektiğinin düşünülmemesi,
+2)... İnsan Hakları Mahkemesinin 12055/17 numaralı başvuru sonucu verilen 23.10.2018 tarihli kararı ve Anayasa Mahkemesinin 2016/9364 başvuru numaralı, 01.06.2019 gün 30791 sayılı Resmi Gazete'de yayımlanan kararı da göz önüne alınarak davacı idare lehine vekalet ücretine hükmedilmesi,
+Doğru değil ise de bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+a)Gerekçeli kararın hüküm fıkrasına ayrı bir bent olarak (Bozma öncesi tespit edilen bedelden acele el koyma dosyasında depo edilen bedelin mahsubu ile fark 898.232,50 TL bedele 08.04.2013 tarihinden ilk karar tarihi olan 25.09.2014 tarihine kadar faiz işletilmesine,) cümlesinin yazılmasına,
+b)Gerekçeli kararın hüküm fıkrasının; 11 numaralı bendinin hükümden çıkartılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davalılardan peşin alınan karar düzeltme harcının istenildiğinde iadesine, davacı idareden peşin alındığından karar düzeltme harcı alınmasına yer olmadığına, H.U.M.K’nun 442. maddesi göz önünde bulundurularak takdiren 490,00-TL. para cezasının karar düzeltme isteyen davacı idareden alınarak Maliye Hazinesine gelir kaydedilmesine, davalılardan peşin alınan karar düzeltme harcı ile temyiz harcının istenildiğinde iadesine, davacı idareden peşin alınan temyiz ve taraflardan peşin alınan temyize başvurma harçlarının Hazineye irad kaydedilmesine, 23/02/2021 gününde oybirliğiyle karar verildi.
