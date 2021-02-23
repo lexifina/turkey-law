@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2021/956 E. , 2021/2008 K.
+
+"İçtihat Metni"
+1-..., 2-..., 3-..., 4-... adlarına Av. ... ile ... adına Av. ... arasındaki dava hakkında ... 3. İş Mahkemesinden verilen 05.10.2017 günlü ve 2016/581-2017/369 sayılı karar karşı taraf avukatları tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 30. Hukuk Dairesinin 09.10.2019 gün ve 2019/908-2019/2299 sayılı hükmün, Dairemizin 29.09.2020 tarih 2020/6735-2020/5019 sayılı ilamı ile onanmasına karar verilmiştir. Davalı ... tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+5521 sayılı İş Mahkemeleri Kanununun 8. maddesinin son fıkrası hükmüne göre İş Mahkemelerinden verilen kararlara karşı karar düzeltme yoluna başvurulamaz.
+25.10.2017 tarihinde yürürlüğe giren 7036 sayılı yeni İş Mahkemeleri Kanunu'nun 7. maddenin 3. fıkrasına göre “12/01/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun kanun yollarına ilişkin hükümleri, iş mahkemelerince verilen kararlar hakkında da uygulanır.” Geçici 1. maddenin 4. fıkrasına göre de “İlk derece mahkemeleri tarafından bu Kanunun yürürlüğe girdiği tarihten önce verilen kararlar, karar tarihindeki kanun yoluna ilişkin hükümlere tabidir.”
+Dairemiz kararında maddi hata bulunmadığı gibi 6100 sayılı Hukuk Muhakemeleri Kanunu'nda, Yargıtay kararlarına karşı karar düzeltme yoluna başvurulabileceğine ilişkin bir hüküm bulunmadığı da dikkate alınarak, davalı ... vekilinin dilekçesinin reddi gerekir.
+SONUÇ: Yukarıda yazılı sebepten ötürü karar düzeltme talebinin REDDİNE, yatırılan harcın davalı ...'ne iadesine, 23/02/2021 gününde oybirliği ile karar verildi.
