@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2021/1095 E. , 2021/1998 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 373/4 maddesinde; "Yargıtayın bozma kararı üzerine ilk derece mahkemesince bozmaya uygun olarak karar verildiği takdirde, bu karara karşı temyiz yoluna başvurulabilir." düzenlemesi bulunmaktadır.
+Somut olayda, borçlu tarafından, İlk Derece Mahkemesi’nin bozmaya uygun olarak verdiği karara yönelik kanun yoluna başvurulmuş olup anılan yasal düzenleme uyarınca bu karara yönelik kanun yolu (temyiz) incelemesinin Yargıtay tarafından yapılması gerekir.
+Bu itibarla, ... Bölge Adliye Mahkemesi 12. Hukuk Dairesinin 23.11.2020 tarih ve 2020/1121 E. - 2020/1906 K. sayılı kararının oybirliğiyle kaldırılmasına karar verilerek, İlk Derece Mahkemesi kararına yönelik borçlunun temyiz itirazlarının incelenmesine geçildi:
+Yargıtay ilamında belirtilen bozma sebepleri çerçevesinde işlem yapılarak karar verilmiş, bozma ile kesinleşen hususların yeniden temyiz sebebi yapılmasına usul hükümleri elvermemiş bulunmasına ve temyiz edilen kararda yazılı gerekçelere göre yerinde olmayan temyiz itirazlarının reddiyle bozma gereğine ve usule uygun İlk Derece Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 370. maddeleri uyarınca ONANMASINA, alınması gereken 59,30 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, 24/02/2021 tarihinde oybirliği ile karar verildi.
