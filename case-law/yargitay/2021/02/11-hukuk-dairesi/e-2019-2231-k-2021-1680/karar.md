@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2019/2231 E. , 2021/1680 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Bursa 1. Asliye Ticaret Mahkemesi'nce verilen 31.05.2017 gün ve 2016/748 - 2017/631 sayılı kararı onayan Daire'nin 11.02.2019 gün ve 2017/4102 - 2019/1031 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu'nun 5219 sayılı Kanun ile değişik 440/III-1'inci maddesi uyarınca 01.01.2019 tarihinden itibaren karar düzeltme sınırı 19.680,00 TL'ye yükseltilmiştir. Somut olayda davacı, 2.850,69 TL'nin tahsili talebiyle başlatılan icra takibi dosyasına borçlu olmadığının tespiti ile haksız ödenen 3.545.- TL'nin tahsilini talep etmiş, mahkemece davanın reddine dair verilen kararın davacı vekilince temyiz edilmesi üzerine karar, Dairemizin 11.02.2019 tarih ve 2017/4102 Esas, 2019/1031 Karar sayılı ilamı ile onanmıştır. Onama ilamına karşı davacı vekili tarafından karar düzeltme talebinde bulunulmuş ise de, dava değerinin yukarıda anılan Kanun hükmü uyarınca karar düzeltme sınırının altında kalmasına göre Dairemizin 11.02.2019 tarihli kararına yönelik davacı vekilinin karar düzeltme dilekçesinin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davacıya iadesine, 23.02.2021 tarihinde oybirliğiyle karar verildi.
