@@ -1,0 +1,17 @@
+1. Ceza Dairesi 2021/591 E. , 2021/2257 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, 6136 sayılı Kanun'a aykırılık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık ... hakkında mağdurlar ... ve ...'a karşı kasten yaralama suçundan kurulan mahkumiyet hükümlerine yönelen temyiz sebeplerinin incelenmesinde;
+Hükmolunan adli para cezalarının tür ve miktarı itibariyle 14.04.2011 tarihinde yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Kanunu'nun 26. maddesiyle 5230 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkındaki Kanun'a eklenen geçici 2. madde uyarınca kesin nitelikte olduğundan sanığın temyiz sebeplerinin 5320 sayılı Kanun’un 8/1. ve 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 317. maddesi uyarınca istem gibi REDDİNE,
+2) Sanık ... hakkında mağdur ...'a karşı kasten yaralama ve 6136 sayılı Kanun'a aykırılık suçlarından kurulan mahkumiyet hükümlerine, sanık ... hakkında mağdur ...'e karşı kasten yaralama suçundan kurulan mahkumiyet hükmüne, sanık ... hakkında mağdur ...'a karşı kasten yaralama ve 6136 sayılı Kanun'a aykırılık suçundan kurulan mahkumiyet hükümlerine yönelen temyiz sebeplerinin incelenmesinde;
+Sanıklar Kadir ve Mahmut'un güncel adli sicil kayıtları incelendiğinde yerel mahkemenin hükmün açıklanmasının geri bırakılması kararları nedeniyle sanıklar hakkında olumlu kanaat oluşmadığından CMK'nin 231. ve TCK'nin 51. maddelerini uygulamamasında bir isabetsizlik bulunmadığından tebliğnamenin bu hususlardaki bozma düşüncelerine iştirak edilmemiştir.
+1) Sanıklar hakkında hükümler kurulurken, Avrupa İnsan Hakları Mahkemesinin (Hadjianastassiou/Yunanistan, 16.12.1992; ... de Hurk/Hollanda, 19.04.1994; Hiro Balani/İspanya 09.12.1994; Ruiz Torija/İspanya, 09.12.1994) kararlarında, Türkiye Cumhuriyeti Anayasasının 141/3. maddesinde, 5271 sayılı CMK'nin 34, 230 ve 289. maddeleri ile Yargıtay Ceza Genel Kurulunun 05.05.2015 tarihli ve 2014/145 Esas sayılı kararı uyarınca, mahkeme kararlarının Yargıtay denetimine olanak sağlayacak şekilde açık olması ve Yargıtayın bu işlevini yerine getirebilmesi için, sonuca etkili tüm argümanların, kararın dayandığı tüm kanıtların, bu kanıtlara göre mahkemenin ulaştığı sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmelerin açık olarak gerekçeye yansıtılması gerekirken bu ilkelere uyulmadan gerekçeden yoksun olarak yazılı şekilde hükümler kurulması,
+2) Sanık ... hakkında tekerrüre esas alınan İskenderun (Kapatılan) Sulh Ceza Mahkemesinin 23.09.2008 tarih, 2008/111 Esas ve 2008/591 Karar sayılı ilamının infaz tarihi tespit edilerek sonucuna göre sanık hakkında TCK'nin 58. maddesinin uygulanıp uygulanmayacağının araştırılması gerektiği,
+Kabule göre de;
+3) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanıkların hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafii ve sanıklar Mahmut ve Kadir'in temyiz sebepleri bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin bu nedenlerden 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, 24.02.2021 gününde oy birliğiyle karar verildi.
