@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2021/1131 E. , 2021/2035 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki şikayetçi borçlular tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1-Şikayetçi asıl borçlu ...'in temiz itirazlarının incelenmesinde;
+5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesi ile uygulanması gereken 6100 sayılı HMK'nın 361. maddesi uyarınca kural olarak istinaf yoluna başvurmayan taraf temyiz yoluna başvuramaz. Ancak hukuki yararının bulunması halinde temyiz yoluna başvurabilecektir. Yani, diğer tarafın istinaf başvurusu üzerine Bölge Adliye Mahkemesi tarafından aleyhine yeniden esas hakkında karar verilmesi halinde temyiz yoluna başvurabilecektir. Somut olayda, ilk derece mahkemesine karşı borçlunun istinaf yoluna başvurmadığı, alacaklı banka ve borçlu..... İletişim Sanayi ve Ticaret Ltd. Şti.'nin istinaf başvurusu üzerine borçlu ... aleyhine yeniden esas hakkında karar verilmediği ve hukuki yararının da bulunmadığı anlaşılmakla, temyiz başvurusunun (REDDİNE),
+2-Şikayetçi .... Sanayi ve Ticaret Ltd. Şti.'nin temyiz itirazlarının incelenmesine gelince;
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nin 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nin 370. maddeleri uyarınca ONANMASINA, alınması gereken 59,30 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, 24/02/2021 gününde oy birliğiyle karar verildi.
