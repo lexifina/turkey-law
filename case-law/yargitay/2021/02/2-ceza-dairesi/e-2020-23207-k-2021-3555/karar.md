@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2020/23207 E. , 2021/3555 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM: Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında değerlendirilmesi mümkün görülmüş, dosya içeriğine göre sair temyiz itirazları yerinde görülmemiştir. Ancak;
+UYAP sisteminden yapılan sorgulamada sanıklar hakkında benzer olaylara ilişkin olarak; Konya 15.Asliye Ceza Mahkemesinin 2015/806 esas sayılı dosyasında suç tarihinin 13/11/2015 ve iddianame tarihinin 16/11/2015 olduğu ve mahkemece 05/05/2016 tarihinde sanıklar hakkında hırsızlık suçundan mahkumiyet kararı verildiği ve bu kararın temyiz edilmeksizin kesinleştiği; sanıklar hakkında Konya 16.Asliye Ceza Mahkemesinin 2015/1608 esas sayılı dosyasında ise suç tarihinin 13/11/2015 ve iddianame tarihinin 07/12/2015 olduğu ve mahkemece 06/01/2016 tarihinde sanıklar hakkında hırsızlık suçundan mahkumiyet kararı verildiği anlaşılmakla gerekçeli kararlarda yapılan incelemeye göre hukuki kesintinin gerçekleşmediği anlaşıldığından gerçeğin şüpheye yer vermeyecek şekilde açığa çıkartılması ve zincirleme suç hükümlerinin uygulama yeri bulunup bulunmadığının tespiti ile varsa mükerrer cezalandırılmanın önüne geçilmesi bakımından, yukarıda bahsi geçen dava dosyaları getirtilip incelenerek ve derdest olan dosyalar birleştirilerek TCK'nın 43. maddesinin uygulanması gerektiğinin belirlenmesi halinde, belirlenecek cezadan, kesinleşen cezanın mahsubuna karar verilmesi gerektiği gözetilmeksizin eksik kovuşturma sonucu sanıklar hakkında yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanıklar ... ve ...’un temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı isteme aykırı olarak BOZULMASINA, 24.02.2021 tarihinde oybirliğiyle karar verildi.
