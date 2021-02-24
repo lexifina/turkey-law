@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2020/4657 E. , 2021/2046 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın reddine ilişkin ilk derece mahkemesinin kararına karşı davacı idare ile davalı ... vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 4. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte ... 9. Asliye Hukuk Mahkemesinin 2018/314 E. - 2019/296 K. sayılı kararın Yargıtay'ca incelenmesi davacı idare ile davalı ... vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın reddine ilişkin olarak verilen karara karşı, davacı vekili ve davalı ... vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 4. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, davacı vekili ve davalı ... vekili tarafından temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle ... Bölge Adliye Mahkemesi 4. Hukuk Dairesinin istinaf başvurusunun esastan ret kararı kaldırıldıktan sonra ... 9 Asliye Hukuk Mahkemesinin kararının incelenmesinde;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; 2942 sayılı Kamulaştırma Kanunu’nun 10/8 maddesi uyarınca verilen süreler içinde mahkemece tespit edilen bedelin depo edilmemesi nedeniyle davanın reddine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Dava aynı hukuki sebepten kaynaklandığından kendilerini vekil ile temsil ettiren davalılar lehine tek vekalet ücretine karar verilmesi gerekirken farklı vekille temsil edilen davalılara ayrı ayrı vekalet ücreti takdir edilmesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden,
+Gerekçeli kararın davalılara vekalet ücreti verilmesine ilişkin 6. ve 7. paragrafının hükümden çıkarılmasına yerine (Davalılar kendisini vekille temsil ettirdiğinden A.A.Ü.T uyarınca 2.725,00 TL maktu vekalet ücretinin davacıdan alınarak davalılara verilmesine) cümlesinin yazılmasına.
+Hükmün böylece DÜZELTİLEREK ONANMASINA, HMK'nun 373/1. maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi'ne GÖNDERİLMESİNE, davacıdan peşin alınan temyiz harcının istenildiğinde iadesine, davacıdan peşin alınan temyize başvurma harcı ile davalıdan 292,10-TL temyize başvurma harcının alınarak Hazineye irad kaydedilmesine, 24/02/2021 gününde oybirliğiyle karar verildi.
