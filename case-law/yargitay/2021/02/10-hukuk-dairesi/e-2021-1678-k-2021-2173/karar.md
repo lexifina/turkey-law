@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2021/1678 E. , 2021/2173 K.
+
+"İçtihat Metni"
+... adına Av. ... ile Hazine Müsteşarlığı vekili Av. ... arasındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesinden verilen 24.05.2012 günlü ve 2012/133 Esas 2012/402 Karar sayılı hükmün, Dairemizin 13/01/2021 tarih 2020/11523 E. 2021/137 K. sayılı ilamı ile Onanmasına karar verildikten sonra, yerel mahkemece dosyanın tekrar Dairemize gönderildiği (Yargıtay Hukuk İşbölümü İnceleme Kurulunun 2020/733 Esas 2020/652 Karar sayılı kararı gerekçe gösterilerek) anlaşılmakla, daha önce söz konusu dosyanın (Yargıtay Hukuk İşbölümü İnceleme Kurulunun 2020/733 Esas 2020/652 Karar sayılı kararı dikkate alınarak) Onanması nedeniyle, yapılacak bir işlem bulunmadığından dosyanın ilk derece mahkemesine İADESİNE, 24.02.2021 gününde oybirliğiyle karar verildi.
