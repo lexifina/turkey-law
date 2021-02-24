@@ -1,0 +1,11 @@
+9. Ceza Dairesi 2020/3912 E. , 2021/851 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Tefecilik
+Hüküm : TCK'nın 241/1, 43, 62, 52/2 ve 4, 53/1, 2 yıl 5 ay hapis, 3000 TL APC
+
+Dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında suç tarihinin dosya kapsamına göre Şubat 2012 yerine 2009 olarak gösterilmesi mahallinde düzeltilebilir yazım hatası kabul edilmiş, 28/06/2014 tarihinde Resmi Gazete’de yayımlanarak yürürlüğe giren 6545 sayılı Yasanın 81. maddesi ile değişik 5275 sayılı Kanunun 106/3 maddesi hükmüne aykırı olarak infaz yetkisini kısıtlayacak şekilde ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına karar verilmesi ile adı geçen sanık hakkında TCK'nın 53/1. maddesinin Anayasa Mahkemesinin 08/10/2015 tarihli ve 2014/140 Esas, 2015/85 sayılı iptal Kararı doğrultusunda uygulanması hususlarının infaz aşamasında nazara alınması mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre de sair temyiz itirazları yerinde görülmemiştir, ancak;
+Yargıtay Ceza Genel Kurulunun 19/06/2007 tarihli ve 2007/10-108 Esas, 2007/152 Karar sayılı ilamında belirtildiği gibi, yasa koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamakta ise de, yeterli ve yasal gerekçe gösterilmeksizin adli para cezasının alt sınırın üzerinde 120 gün olarak tayin edilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı Kanunun 321. maddesi uyarınca hükmün BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanunun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasına ilişkin "120 gün" "180 gün", "150 gün" ve "3000TL" terimlerinin çıkarılarak yerlerine sırasıyla "5 gün", "7 gün", "5 gün" ve "100 TL" ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 24/02/2021 tarihinde oy birliğiyle karar verildi.
