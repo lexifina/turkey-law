@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2019/14510 E. , 2021/1917 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : CMK’nın 223/2-e maddesi gereğince beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanıkların beraatine ilişkin hükümler katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan vekilinin duruşmalı inceleme isteminin, hükmolunan ceza miktarına nazaran, 5320 sayılı Kanun’un 8/1 maddesine istinaden uygulanması gereken 1412 sayılı CMUK'un 318. maddesi uyarınca reddine karar verilerek yapılan incelemede;
+Katılan şirkette şube müdürü ve muhasebecisi olan sanıkların, şirket adına müşterilerden tahsil edilen paraları şirket hesabına aktarmayarak uhdelerinde tuttukları, suçun ortaya çıkmaması için ödeme yapan müşterilere belge vererek şirkete borçlarının kalmadığına dair sahte hesap ekstreleri oluşturarak müşterilerin ödeme konusunda kendilerine güven duymalarını sağlamaya çalıştıkları, ayrıca gerçek şirket kayıtlarında da, ödeme yapan müşterileri borçlu göstererek, ödenmesi gereken paraları henüz tahsil edilmemiş gösterdikleri, bu şekilde üzerlerine atılı suçu işledikleri iddia edilen olayda; sanıkların savunmaları, katılan ve tanık beyanları, bilirkişi raporları ve dosya kapsamı itibariyle, sanıkların üzerlerine atılı suçu işlediklerine dair, savunmalarının aksini kanıtlar nitelikte, her türlü şüpheden uzak, kesin, somut ve inandırıcı delil elde edilemediği, bir kısım tanıklar, sanıklara para teslim ettiklerini beyan etmiş iseler de, buna ilişkin herhangi bir belge ibraz edememeleri karşısında tanık beyanlarına itibar edilmediği, yüklenen suçun sanıklar tarafından işlendiğinin sabit olmadığı kabulü ile verilen beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin, sanıklara atılı suçun subut bulduğuna yönelik temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 24/02/2021 tarihinde oybirliğiyle karar verildi.
