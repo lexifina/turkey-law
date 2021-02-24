@@ -1,0 +1,8 @@
+17. Hukuk Dairesi 2020/2307 E. , 2021/1899 K.
+
+"İçtihat Metni" Davacılar ..., ... mirasçıları ... ve ... ile davalılar ... Uluslararası Nakliyat ve Petrol Ürünleri İnş. Paz. Ltd. Şti., ...Karuser Tanker İmalat Ltd. Şti., ... İsviçre Sigorta A.Ş., Kadooğlu İç ve Dış Ticaret, ... Gıda Uluslararası Nakliyat Petrol Ürünleri Tem. İşl. Tic. Ltd. Şti., Milangaz LPG Dağıtım A.Ş., Gaziantep İl Tüzel Kişiliği Temsilen Hazine aralarındaki dava hakkında Gaziantep 2. Asliye Hukuk Mahkemesinden verilen 15/03/2017 gün ve 2015/521-2017/71 sayılı hükmün Dairenin 24/12/2019 gün ve 2017/4665-2019/12454 sayılı kararı ile düzeltilerek onanmasına karar verilmiş olup, süresi içinde davalı Milangaz LPG Dağıtım A.Ş. vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+1-6100 sayılı HMK'nun geçici 3/2.maddesi delaletiyle 1086 sayılı HUMK'nun 440/III-1 maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2019 tarihinden itibaren 19.680 TL olarak belirlenmiştir. Mahkeme hükmü anılan tarihten sonra incelenmekle, davalı ... LPG Dağıtım A.Ş. vekilinin manevi tazminat yönünden karar düzeltme dilekçesinin REDDİNE,
+2-Davalı ... LPG Dağıtım A.Ş. vekilinin maddi tazminat yönünden karar düzeltme talebinin incelenmesinde; Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK'nın geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK'nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 520,95 TL para cezasının davalı ... LPG Dağıtım A.Ş.'den alınarak Hazineye gelir kaydettirilmesine, 24/02/2021 tarihinde oybirliğiyle karar verildi.
