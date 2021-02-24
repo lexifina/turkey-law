@@ -1,0 +1,13 @@
+9. Ceza Dairesi 2020/5942 E. , 2021/897 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Tefecilik yapmak
+Hüküm : Beraat, mahkumiyet
+
+1-Sanık ... hakkında tefecilik suçundan kurulan hükmün sanık ...'ın temyiz talebi üzerine yapılan incelemede:
+Yapılan yargılama sonunda aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda tartışılıp sanığın suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık ...'ın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2-Sanık ... hakkında tefecilik suçundan kurulan hükmün katılan kurum vekilinin temyiz talebi üzerine yapılan incelemede:
+Tefecilik suçunda suç tarihinin kazanç elde etmek için ödünç paranın verildiği tarih, zincirleme suçlarda ise son suçun işlendiği gün olduğu Dairemizce de benimsenen Ceza Genel Kurulunun 12/05/2015 tarihli ve 2014/4655 Esas, 2015/152 sayılı Kararında da açıklandığı üzere, değişik zamanlarda birden fazla kişiye kazanç karşılığı ödünç para verilmesi halinde zincirleme tefecilik suçunun oluşacağı nazara alındığında; UYAP kayıtlarına göre sanık ... hakkında suç tarihi 2010 olan tefecilik suçundan Gaziantep 4. Asliye Ceza Mahkemesinin 2014/341 Esas sayılı dosyasının açık olduğunun anlaşılması karşısında, anılan davanın akıbetinin araştırılması, derdest ise bu dava ile birleştirilmesi, karar verilmiş ve kesinleşmiş ise onaylı örneklerinin getirtilerek incelenmesinden sonra suç ve iddianame tarihlerine göre eylemler arasında hukuki kesintinin oluşup oluşmadığının ve zincirleme suç hükümlerinin uygulanıp uygulanmayacağının saptanması, zincirleme suç hükümlerinin uygulanması gerektiğinin belirlenmesi halinde sanığa TCK'nın 241. maddesi gereğince verilecek cezadan aynı Kanunun 43. maddesi uyarınca artırım yapıldıktan sonra kesinleşen davada verilen cezanın mahsubu ile oluşur ise aradaki fark kadar cezaya hükmedilmesi, hukuki kesintinin gerçekleşmesi halinde ise ayrı ceza verilmesi gerektiği gözetilmeden, eksik inceleme ile yazılı şekilde karar verilmesi,
+Kabule göre de;
+24/11/2015 günlü Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı Kararı ile 5237 sayılı TCK'nın 53. maddesinin iptal edilen bölümleri doğrultusunda sanıkların hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Kanuna aykırı, katılan kurum vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321 maddesi uyarınca BOZULMASINA, 24/02/2021 tarihinde oy birliğiyle karar verildi.
