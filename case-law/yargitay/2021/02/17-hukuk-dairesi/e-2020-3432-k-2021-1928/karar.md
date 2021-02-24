@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2020/3432 E. , 2021/1928 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 9. Hukuk Dairesi
+
+Taraflar arasındaki sigorta tahkim davası hakkında Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından verilen 16.10.2018 tarihli ve 2018/İHK-8829 sayılı kararına karşı davalı vekilinin istinaf başvurusunun esastan reddine dair İstanbul Bölge Adliye Mahkemesi 9. Hukuk Dairesince verilen kararın Yargıtayca incelenmesi süresi içinde davalı vekili tarafından istenmiş olmakla dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili Sigorta Tahkim Komisyonu başvurusunda, 18/08/2011 tarihinde davacının yolcu olduğu, davalı ... tarafından trafik sigorta poliçesi ile sigortalı aracın karıştığı tek taraflı trafik kazasında davacının yaralanarak bakıma muhtaç hale geldiğini beyanla, şimdilik 41.000,00 TL ömür boyu bakıcı gideri tazminatının olay tarihinden itibaren işleyecek avans faizi ile birlikte sigorta şirketinden tahsiline karar verilmesini talep etmiş, ıslah dilekçesiyle talebini 200.000,00 TL'ye artırmıştır.
+Davalı vekili, kesin hüküm nedeniyle davanın reddini savunmuştur.
+Uyuşmazlık Hakem Heyetince tüm dosya kapsamına göre, 200.000,00 TL bakım gideri tazminatının 08/01/2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile davacıya verilmesine karar verilmiş, davalı tarafça karara itiraz edilmesi üzerine, İtiraz Hakem Heyetince; itirazın reddine, Uyuşmazlık Hakem Heyeti kararının aynen
+infazına karar verilmiş, itiraz Hakem heyeti kararına karşı davalı vekili tarafından istinaf kanun yoluna başvurulmuştur. İstanbul Bölge Adliye Mahkemesi 9. Hukuk Dairesince; davalı vekilinin İtiraz Hakem Heyeti kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca esastan reddine karar verilmiş; Bölge Adliye Mahkemesi kararı davalı vekili tarafından temyiz edilmiştir.
+1-Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu’nun 19.06.2020 tarih, 2019/4-2019/1 sayılı kararı ile 5684 Sayılı Sigortacılık Kanunu’nun 30. maddesi ile kurulan sigorta tahkim komisyonu itiraz hakem heyetinin bölge adliye mahkemelerinin faaliyete başladığı 20.07.2016 tarihinden sonra itiraz üzerine verilen kararlarının temyiz kanun yoluna tabi olduğu kararlaştırıldığından, İstanbul Bölge Adliye Mahkemesi 9. Hukuk Dairesi'nin 12/06/2020 gün 2019/1078 E 2020/721 K sayılı kararının kaldırılarak davalı vekilinin Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına yönelik temyiz isteminin incelenmesi gerekmiştir.
+2-Dosya içerisindeki bilgi ve belgelere, hakem kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazlarının reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, İstanbul Bölge Adliye Mahkemesi 9. Hukuk Dairesi'nin 12/06/2020 gün ve 2019/1078 E. 2020/721 K. sayılı ilamının KALDIRILMASINA, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin tüm temyiz itirazlarının reddi ile itiraz hakem heyeti kararının ONANMASINA, aşağıda dökümü yazılı 13.607,60 TL kalan onama harcının temyiz eden davalı ...Ş.'den alınmasına, 24/02/2021 gününde oybirliğiyle karar verildi.
