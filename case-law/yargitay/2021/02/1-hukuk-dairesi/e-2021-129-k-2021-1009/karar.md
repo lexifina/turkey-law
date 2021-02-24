@@ -1,0 +1,11 @@
+1. Hukuk Dairesi 2021/129 E. , 2021/1009 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : ECRİMİSİL
+
+Taraflar arasındaki davadan dolayı Sürmene Asliye Hukuk Mahkemesinden verilen 14.02.2013 gün 482-28 sayılı hükmün düzeltilerek onanmasına ilişkin Dairenin 16.06.2014 gün 9618-11761 sayılı kararına karşı taraflarca yapılan karar düzeltme itirazının reddine ilişkin Dairenin 04.06.2015 gün 7178-8307 sayılı kararındaki maddi hatanın düzeltilmesi davacı vekilince istenilmekle; dosya incelendi, gereği görüşüldü.
+
+-KARAR-
+
+Davacı ... Mevduatı Sigorta Fonu (TMSF), 5411 sayılı Bankacılık Yasasının 140/1. maddesi gereğince her türlü vergi, resim ve harçtan muaftır. Davacı ... Mevduatı Sigorta Fonunun, anılan düzenleme gereğince karar düzeltme harcından ve karar düzeltme isteminin reddi halinde, HMK'nin 304. maddesi uyarınca takdiren alınması gereken para cezasından sorumlu tutulmaması gerektiği açıktır. Dairemizin 04.06.2015 gün 7178-8307 sayılı ilamında maddi hata yapılarak davacıdan karar düzeltme harcı ve para cezası alındığı anlaşıldığından, davacının maddi hatanın düzeltilmesi isteminin kabulü ile Dairenin 04.06.2015 gün 7178-8307 sayılı ilamında davacıdan alınmasına karar verilen 248,00 TL para cezası ile 57,60 TL karar düzeltme ret harcının ilamdan kaldırılmasına karar verilmiştir.
+SONUÇ : Yukarıda açıklanan nedenle, davacının maddi hatanın düzeltilmesi isteminin kabulüne, Dairemizin 04.06.2015 tarih 2015/7178 Esas 2015/8307 Karar sayılı karar düzeltme isteminin reddine dair ilamının sonuç kısmındaki, karar düzeltme isteğinin REDDİNE ibaresinden sonra gelen “ taraflardan usulün 442/3. maddesi ve 4421 sayılı Yasa gereğince takdiren 248.00.'er-TL para cezası ile 57.60.'ar-TL red harcının alınarak Hazineye gelir kaydına,” ibaresinin çıkartılmasına, yerine “ karar düzeltme isteyen davalıdan 248,00 TL para cezası ile 57,60 TL ret harcının alınarak Hazineye gelir kaydına, karar düzeltme isteyen davacı ... Mevduatı Sigorta Fonundan ret harcı ve para cezası alınmasına yer olmadığına” ibaresinin eklenmesine ve ilamın bu şekilde DÜZELTİLMESİNE, dosya esasının bu şekilde kapatılmasına, alınan peşin harcın istek halinde yatırana iadesine, 24.02.2021 tarihinde oybirliğiyle karar verildi.
