@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2021/314 E. , 2021/756 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; Ankara 29. Ağır Ceza Mahkemesiyle Van 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Van 7. Ağır Ceza Mahkemesinin yetkisizlik kararı üzerine dosyayı ele alan Ankara 29. Ağır Ceza Mahkemesince verilen yetkisizlik kararı ile dosyanın Adana Ağır Ceza Mahkemesi yerine Dairemize gönderildiği, Adana Ağır Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE 24/02/2021 tarihinde oy birliğiyle karar verildi.
