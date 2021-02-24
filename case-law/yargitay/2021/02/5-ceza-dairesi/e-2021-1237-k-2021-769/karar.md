@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/1237 E. , 2021/769 K.
+
+"İçtihat Metni"
+
+Uyuşturucu veya uyarıcı madde imal ve ticareti suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Viranşehir Ağır Ceza Mahkemesiyle Diyarbakır 12. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 12. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Viranşehir Ağır Ceza Mahkemesinin 01/12/2020 gün ve 2020/215 E. 2020/121 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, 5271 sayılı CMK'nın 102. maddesinde öngörülen tutuklama sürelerindeki sınırların aşılmadığı, sürdürülen tutuklama tedbirinin orantılı olduğu, tutuklama koşullarında bir değişiklik bulunmadığı, esasa ilişkin inceleme sırasında tutuklama koşullarının mahkemesince değerlendirilme imkanı mevcut olduğunun anlaşılmasına göre bu aşamada sanık ... müdafii ve sanık ...'nın tahliye isteminin REDDİNE, karardan bir suretin istemde bulunanlara tebliğine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 24/02/2021 tarihinde oy birliğiyle karar verildi.
