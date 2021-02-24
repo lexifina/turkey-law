@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2020/16176 E. , 2021/2938 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Oluşa ve tüm dosya kapsamına göre, inceleme konusu dosya kapsamında iş yerinden hırsızlık yaptığı gerekçesiyle 10.02.2014 tarihinde yakalanıp kimlik bilgilerini mağdura ait kimlik bilgileri şeklinde veren sanık hakkında 13.06.2014 tarihli iddianamenin tanzim edildiği, sanığın başka bir olay kapsamında 10.01.2014 tarihinde uyuşturucu madde ile yakalandığında da kolluk görevlilerine kendini yine mağdurun kimlik bilgileri ile tanıttığı bu olay kapsamında da sanık hakkında başkalarına ait kimlik veya kimlik bilgilerini kullanmak suçundan Alanya Cumhuriyet Başsavcılığı’nca 2014/6364 Soruşturma No ile tahkikat yürütüldüğü ve 06.06.2014 tarihli iddianamenin tanzim edildiği, yargılamanın da Alanya 3. Asliye Ceza Mahkemesinde görülüp sanığın atılı suçtan mahkumiyetine karar verildiği ve kararın dairemizce 2019/1574 Esas No’lu ilamla bozulduğu anlaşılmakla sanığın hukuki kesinti gerçekleşene kadar eylemlerinin ayrı ayrı suçları oluşturmayacağı hakkında zincirleme suç hükümleri uygulanması gerektiği, mükerrer cezalandırılmanın önlenmesi açısından, öncelikle söz konusu dosyaların getirtilip incelenip mümkünse davaların birleştirilmesi, aksi halde bu davayı ilgilendiren delillerin onaylı örneklerinin dosyaya konulduktan suç ve iddianame tarihi göz önüne alınarak sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken, eksik inceleme ile yazılı şekilde mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 24.02.2021 gününde oybirliğiyle karar verildi.
