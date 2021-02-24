@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2021/10 E. , 2021/1840 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Maliye Bakanlığı ile anlaşması bulunan kişilerin basabileceği belgeleri, Bakanlık ile anlaşması olmadığı halde basmak veya bilerek kullanmak
+HÜKÜM : Mahkumiyet
+
+Gerekçeli karar başlığında yanlış yazılan suç tarihinin, "2007 ve 2008" olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Sanık hakkında 2007 ve 2008 takvim yıllarında Maliye Bakanlığı ile anlaşması bulunan kişilerin basabileceği belgeleri, Bakanlık ile anlaşması olmadığı halde basmak veya bilerek kullanmak suçlarından düzenlenen mütalaaya karşın iddianame ve gerekçeli kararda suç tarihi 26/06/2013 olarak belirtilmiş ve tek takvim yılından dava açılarak yazılı şekilde hüküm kurulmuş ise de; zamanaşımının olumsuz bir muhakeme şartı olarak kovuşturmaya engel olduğu cihetle sanığa yüklenen 2007 ve 2008 takvim yıllarında Maliye Bakanlığı ile anlaşması bulunan kişilerin basabileceği belgeleri, Bakanlık ile anlaşması olmadığı halde basmak veya bilerek kullanmak suçlarının 213 sayılı VUK'nin 359/c. maddesinde belirlenen cezasının üst sınırı itibariyle tabi olduğu, 5237 sayılı Kanun'un 66/1-e, 67/4 maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davalarının gerçekleşen dava zamanaşımı nedeniyle 5271 sayılı CMK’nin 223/8. maddeleri gereğince DÜŞMESİNE, 24.02.2021 tarihinde oy birliğiyle karar verildi.
