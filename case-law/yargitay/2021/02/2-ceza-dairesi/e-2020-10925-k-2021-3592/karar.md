@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2020/10925 E. , 2021/3592 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM: Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+7201 sayılı Tebligat Kanunu'nun 10/2. maddesinin, “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” hükmü ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntem benimsenmiş olması karşısında, önce bilinen en son adres (bilinen bir adres yoksa ya da bilinen en son adres ile adres kayıt sistemindeki adres aynı ise MERNİS adresi olduğu belirtilmeksizin adres kayıt sistemindeki adres) esas alınarak, Tebligat Kanunu'nun 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanunu'nun 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, Tebligat Kanunu'nun 21/2. maddesine göre bu adrese yapılması gerekirken, sanığın yokluğunda verilen 10/02/2015 tarihli kararın doğrudan MERNİS adresi ile aynı olan bilinen en son adresine Tebligat Kanunu'nun 21/2. maddesine göre tebliğe çıkarıldığı ve yapılan tebliğ işleminin geçersiz olduğu anlaşılmakla sanığın temyiz talebinin öğrenme üzerine süresinde ve mahkemenin temyiz talebinin reddine dair verdiği ek kararın yok hükmünde olduğu belirlenerek yapılan incelemede;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 karar sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Sanık hakkında temel ceza belirlenirken " suçun işleniş şekli, sanığın kişiliği, sabıkalı hali” nedeni ile teşdit uygulandığı halde TCK'nın 35.maddesi gereğince en üst oranda indirim yapılması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün ONANMASINA, 24.02.2021 gününde oybirliğiyle karar verildi.
