@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2021/1221 E. , 2021/764 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; Edirne 2. Ağır Ceza Mahkemesiyle Bolu 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Edirne 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bolu 2. Ağır Ceza Mahkemesinin 21/09/2020 gün ve 2020/209 E. 2020/206 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, 5271 sayılı CMK'nın 102. maddesinde öngörülen tutuklama sürelerindeki sınırların aşılmadığı, sürdürülen tutuklama tedbirinin orantılı olduğu, tutuklama koşullarında bir değişiklik bulunmadığı, esasa ilişkin inceleme sırasında tutuklama koşullarının mahkemesince değerlendirilme imkanı mevcut olduğunun anlaşılmasına göre bu aşamada sanığın tahliye isteminin REDDİNE, karardan bir suretin istemde bulunana tebliğine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE 24/02/2021 tarihinde oy birliğiyle karar verildi.
