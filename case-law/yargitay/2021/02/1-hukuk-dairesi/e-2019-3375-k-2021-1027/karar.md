@@ -1,0 +1,14 @@
+1. Hukuk Dairesi 2019/3375 E. , 2021/1027 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA BÖLGE ADLİYE MAHKEMESİ 16. HUKUK DAİRESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL/TENKİS
+
+Taraflar arasındaki davadan dolayı Ankara Bölge Adliye Hukuk Mahkemesi 16.Hukuk Dairesince verilen 14.09.2019 gün ve 2125-499 sayılı kararın Yargıtayca incelenmesi davalılar vekili tarafından istenilmiş olmakla, dosya tetkik olunarak gereği düşünüldü.
+
+-KARAR-
+Dava, muris muvazaası hukuksal nedenine dayalı miras payı oranında tapu iptali ve tescil olmadığı takdirde tenkis isteğine ilişkin olup, davanın kısmen kabulü ile kısmen reddine karar verilmiş; tarafların istinaf başvurusu HMK'nın 353/(1).b.2 maddesi gereğince kabul edilerek, anılan karar kaldırılıp, davanın 131, 356 (yeni 13784 ada 111 parsel) ile 2237 ada 470 parseldeki 1, 10 ve 12 nolu bağımsız bölümler (eski 186 ada 354 parsel) yönünden kabulüne, kalan taşınmazlar bakımından tapu iptal ve tescil ile tenkis istemlerinin reddine karar verilmiş, karar davalılar tarafından temyiz edilmiştir.
+Bilindiği üzere; 6100 sayılı HMK.'nın 362.maddesinde bölge adliye mahkemelerinin temyiz olunamayan kararları düzenlenmiş, 1/a bendinde de miktar veya değeri kırkbin Türk lirasını (bu tutar dahil) geçmeyen davalara ilişkin kararlar" hükmüne yer verilmiş, 2019 yılı itibarıyla HMK.'nın 362/1-a bendinde belirtilen 40.000.00-TL’lik kesinlik sınırı 58.800.00-TL olarak uygulanmaya başlamıştır.
+Hemen belirtilmelidir ki, muris muvazaası hukuksal nedenine dayalı davalarda dava değeri davayı açan mirasçı veya mirasçıların her birinin payına isabet eden değerdir.
+Somut olayda, dava konusu 131 parselin davalı ...'a, 356 parselin davalı ...'e, 2237 ada 470 parseldeki 1, 10 ve 12 nolu bağımsız bölümlerin davalı ...'ye devredildiği ve anılan davalılar arasında zorunlu dava arkadaşlığı bulunmadığı açık olup 131 parselin dava tarihi itibariyle keşfen saptanan değeri 128.374,25-TL, davacının 3/20 olan miras payına isabet eden değeri 19.256,13-TL, 356 parselin dava tarihi itibariyle keşfen saptanan değeri 6217-TL, davacının miras payına isabet eden değeri 932-TL, 1, 10 ve 12 nolu bölümlerin dava tarihi itibariyle keşfen saptanan toplam değeri 390.000-TL, davacının miras payına isabet eden değeri 58.500-TL'dir. Anılan bu değerlerin 2019 yılı itibarıyla temyiz kesinlik sınırı olan 58.800,00-TL’nin altında kaldığı anlaşılmaktadır.
+Diğer taraftan, temyiz kesinlik sınırı içinde kalması nedeniyle temyiz kabiliyeti bulunmayan kararlar hakkında 01.06.1990 gün ve 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtayca da bir karar verilebileceği açıktır.
+Yukarıda açıklanan nedenden ötürü temyiz kesinlik sınırı içinde kaldığı anlaşılan eldeki dava yönünden davalıların temyiz dilekçesinin değerden REDDİNE, peşin alınan harcın temyiz edene geri verilmesine, 24/02/2021 tarihinde oybirliğiyle karar verildi.
