@@ -1,0 +1,33 @@
+10. Ceza Dairesi 2020/19349 E. , 2021/2621 K.
+
+"İçtihat Metni"
+Mahkeme : CEYHAN 1. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1- Beraat (sanık ... yönünden)
+2- Mahkûmiyet (diğer sanıklar yönünden)
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+A) Sanıklar ...hakkında “uyuşturucu madde ticareti yapma” suçundan kurulan mahkûmiyet hükümlerine yönelik temyiz isteğinin incelenmesinde:
+Hükümden sonra UYAP sistemi üzerinden MERNİS'ten alınarak dosyasına konulan nüfus kayıt örneklerinde; sanık ...’in 11/02/2018 tarihinde, sanık ...’nin ise 26/01/2016 tarihinde öldüğünün belirtilmesi karşısında, bu hususun Mahkemece araştırılarak, sanıkların ölmüş olduklarının tespiti halinde haklarındaki kamu davalarının 5237 sayılı TCK’nın 64. maddesinin 1. fıkrası uyarınca düşmesine karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıkların müdafii ile Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin, CMUK'nın 321. maddesi uyarınca hükümlerin BOZULMASINA,
+B) Sanık ... hakkında “uyuşturucu madde ticareti yapma” suçundan verilen beraat hükmünün incelenmesinde:
+Yapılan duruşmaya, mahkemenin kovuşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, Cumhuriyet savcısının yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+C) Sanık ... hakkında “uyuşturucu madde ticareti yapma” suçundan kurulan mahkûmiyet hükmünün incelenmesinde:
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemlerin sanık tarafından gerçekleştirildiğinin saptandığı, eylemlere uyan suç tipinin doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- Olay tutanağı içeriği, iletişim tespit tutanakları ve tüm dosya kapsamına göre koşulları oluşmadığı halde sanık hakkında TCK’nın 192/3. maddesinde öngörülen etkin pişmanlık hükmü uygulanarak eksik ceza tayini,
+2- Hükümden önce 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve 7242 sayılı Kanunla yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanık müdafii ile Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde olduğundan hükmün BOZULMASINA,
+D) Sanık ... hakkında “uyuşturucu madde ticareti yapma” suçundan kurulan mahkûmiyet hükmünün incelenmesinde:
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, 21/10/2014, 09/11/2014, 12/11/2014, 14/11/2014 ve 02/12/2014 tarihli eylemlerinin sabit olduğunun anlaşıldığı, eylemlere uyan suç tipinin doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- Dosyadaki bilgi ve belgelere göre, sanığın 21/10/2014, 09/11/2014, 12/11/2014, 14/11/2014 ve 02/12/2014 tarihli eylemleri sabit ise de, 13/09/2014 ve 14/09/2014 tarihlerinde ele geçen uyuşturucu maddelerle ilgisi olduğuna ya da diğer sanıkların eylemlerine iştirak ettiğine dair soyut ve değişik anlamlara gelebilecek iletişimin tespiti tutanakları dışında mahkûmiyetine yeterli ve kesin delil bulunmadığı gözetilmeden, bu eylemler yönünden sanığın beraati yerine yazılı şekilde mahkûmiyetine karar verilmesi,
+2- Sanık hakkında; 5237 sayılı TCK'nın 188/3,4 ve 188/5. maddeleri uygulandıktan sonra, TCK'nın 43. maddesinin 1. fıkrası gereğince 2/4 oranındaki arttırım yapılırken, TCK'nın 188/5. maddesi ile belirtilen ceza üzerinden arttırım yapılması yerine TCK'nın 188/3,4. maddeleri ile belirlenen temel ceza üzerinden artırım yapılarak, TCK'nın 188/5. maddesi ile belirlenen cezaya eklenmesi suretiyle eksik ceza tayini,
+3- Olay tutanağı, iletişim tespit tutanakları ve tüm dosya kapsamına göre koşulları oluşmadığı halde sanık hakkında TCK’nın 192/3. maddesinde öngörülen etkin pişmanlık hükmü uygulanarak eksik ceza tayini,
+4- Hükümden önce 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve 7242 sayılı Kanunla yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanık müdafii ile Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde olduğundan hükmün BOZULMASINA,
+E) Sanık ... hakkında “uyuşturucu madde ticareti yapma” suçundan kurulan mahkûmiyet hükmünün incelenmesinde:
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile aşağıda belirtilenler dışındaki yaptırımların doğru biçimde belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- Sanık hakkında; 5237 sayılı TCK'nın 188/3,4 ve 188/5. maddeleri uygulandıktan sonra, TCK'nın 43. maddesinin 1. fıkrası gereğince 1/4 oranındaki arttırım yapılırken, TCK'nın 188/5. maddesi ile belirtilen ceza üzerinden arttırım yapılması yerine TCK'nın 188/3,4. maddeleri ile belirlenen temel ceza üzerinden artırım yapılarak, TCK'nın 188/5. maddesi ile belirlenen cezaya eklenmesi suretiyle eksik ceza tayini,
+2- Olay tutanağı, iletişim tespit tutanakları ve tüm dosya kapsamına göre koşulları oluşmadığı halde sanık hakkında TCK’nın 192/3. maddesinde öngörülen etkin pişmanlık hükmü uygulanarak eksik ceza tayini,
+3- Hükümden önce 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve 7242 sayılı Kanunla yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanık ve müdafii ile Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde olduğundan hükmün BOZULMASINA,24/02/2021 tarihinde oy birliği ile karar verildi.
