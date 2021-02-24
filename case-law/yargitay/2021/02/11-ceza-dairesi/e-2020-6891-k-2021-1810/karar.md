@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2020/6891 E. , 2021/1810 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+HÜKÜM : Mahkumiyet
+
+Sanığın yokluğunda verilen hükmün 14.01.2016 tarihinde sanığa tebliğ edildiği, sanık müdafii tarafından 20.01.2016 tarihinde verilen temyiz dilekçesinin, yasal süresi içinde olduğu anlaşılarak yapılan temyiz incelemesinde;
+5271 sayılı CMK'nin 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamede açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı; Karapınar Cumhuriyet Başsavcılığı’nın 10.01.2014 tarih, 2014/10 numaralı iddianamesi ile sanık hakkında "sahte fatura düzenleme" suçundan kamu davası açıldığı, 213 sayılı VUK’nin 367. maddesi uyarınca kovuşturma şartı olan mütalaa ve dayanağı olan vergi suçu raporu ile eklerinin ise sahte fatura kullanma suçuna ilişkin olduğu, sahte belge düzenleme ve sahte belge kullanma eylemlerinin birbirinden bağımsız ve ayrı suçları oluşturduğu ve birbirine dönüşmeyeceği dikkate alınarak; iddianameye konu olan sahte fatura düzenleme suçu yönünden sanık hakkında 213 sayılı VUK'nin 367. maddesi gereğince dava şartı olan mütalaanın verilip verilmeyeceğinin Vergi Dairesi Başkanlığından sorulması, verilmeyeceğinin anlaşılması durumunda davanın düşmesine karar verilmesi gerekeceği gözetilmeden, dava açılmayan sahte fatura kullanma suçundan mahkumiyet hükümleri kurulması,
+Yasaya aykırı, sanık müdafinin temyizi bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi gereğince BOZULMASINA, 24.02.2021 tarihinde oy birliğiyle karar verildi.
