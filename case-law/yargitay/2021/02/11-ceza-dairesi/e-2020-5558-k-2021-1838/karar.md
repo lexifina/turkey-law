@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2020/5558 E. , 2021/1838 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Hükmün açıklanmasının geri bırakılması kararının kesinleştiği 29/12/2010 tarihinden itibaren deneme süresi içinde işlenen ikinci suç tarihi olan 23/06/2013 tarihine kadar dava zamanaşımının durduğu ve sınav tarihi olan 20/06/2004 suç tarihi kabul edilerek yapılan incelemede;
+Sanığın eylemine uyan 765 sayılı TCK'nin 342/1. (5237 sayılı TCK'nin 204/1.) maddelerindeki “resmi belgede sahtecilik” suçunun 5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü uyarınca; sanığa yüklenen “resmi belgede sahtecilik” suçunun 01.06.2005 tarihinde yürürlüğe giren ve lehe olan 5237 sayılı TCK’nin 204/1. maddesinde öngörülen cezasının üst sınırı itibariyle tabi olduğu aynı Kanunun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, durma süresi de dikkate alınarak en son suçun işlendiği tarihten hüküm tarihine kadar gerçekleştiği ve kamu davasının zamanaşımı nedeniyle düşürülmesine karar verilmesi gerektiği gözetilmeden, mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının, hüküm tarihi itibariyle gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK'nin 66/1-e ve 67/4 ve 5271 sayılı CMK'nin 223/8. maddeleri gözetilerek DÜŞMESİNE, 24.02.2021 tarihinde oy birliğiyle karar verildi.
