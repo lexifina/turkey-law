@@ -1,0 +1,16 @@
+1. Ceza Dairesi 2021/878 E. , 2021/2248 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, 6136 sayılı Kanun'a aykırılık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık hakkında 6136 sayılı Kanun'a aykırılık ve mağdur ...'e karşı kasten yaralama suçundan kurulan mahkumiyet hükümlerine yönelen temyiz sebeplerinin incelenmesinde;
+Kasti suçtan verilen hapis cezasına mahkumiyetin kanuni sonucu olarak, Anayasa Mahkemesinin 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de; bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık müdafiinin yerinde görülmeyen temyiz sebeplerinin reddiyle hükümlerin istem gibi ONANMASINA,
+2) Sanık hakkında mağdur ...'a karşı kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelen temyiz sebeplerinin incelenmesinde;
+Kasti suçtan verilen hapis cezasına mahkumiyetin kanuni sonucu olarak, Anayasa Mahkemesinin 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de; bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında hüküm kurulurken, 5237 sayılı TCK'nin 86/1. maddesi uyarınca hükmolunan "1 yıl 6 ay" hapis cezası üzerinden, TCK'nin 86/3-e maddesi gereğince (1/2) oranında artırım yapıldığında cezanın "1 yıl 15 ay" yerine "2 yıl 3 ay" olarak belirlenmesi, yine bu ceza miktarı üzerinden TCK'nin 87/3. maddesi gereğince (1/4) oranında artırım yapıldığında cezanın "1 yıl 21 ay 22 gün" yerine "2 yıl 9 ay 22 gün" olarak belirlenmesi ve yine bu ceza miktarı üzerinden TCK'nin 62. maddesi gereğince (1/6) oranında indirim yapıldığında sonuç cezanın "1 yıl 16 ay 3 gün" yerine "2 yıl 4 ay 3 gün" olarak hatalı hesaplanması suretiyle sanık hakkında fazla ceza tayini,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK'un 322. maddesi gereğince, sanık hakkında TCK'nin 86/3-e maddesinin uygulandığı fıkradan "2 yıl 3 ay" ibaresi çıkartılarak yerine "1 yıl 15 ay" ibaresinin eklenmesi, yine TCK'nin 87/3. maddesinin uygulandığı fıkradan "2 yıl 9 ay 22 gün" ibaresi çıkartılarak yerine "1 yıl 21 ay 22 gün" ibaresinin eklenmesi ve yine TCK'nin 62. maddesi uygulanarak sonuç cezanın bulunduğu fıkradan "2 yıl 4 ay 3 gün" ibaresi çıkartılarak yerine "1 yıl 16 ay 3 gün" ibaresinin eklenmesi suretiyle hükmün istem gibi DÜZELTİLEREK ONANMASINA, 24.02.2021 gününde oy birliğiyle karar verildi.
