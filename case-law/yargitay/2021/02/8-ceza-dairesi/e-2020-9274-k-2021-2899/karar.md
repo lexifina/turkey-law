@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2020/9274 E. , 2021/2899 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hükümlü veya tutuklunun kaçması
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+5271 sayılı CMK'nın 286/1. maddesi uyarınca, Bölge Adliye Mahkemesi Ceza Dairelerinin bozma dışında kalan hükümlerin temyiz edilebileceği, CMK'nın 286/2-b maddesi uyarınca 7188 sayılı Yasa ile değişik CMK'nın 286/3. maddesi kapsamında bulunmayan hükümlerin niteliği itibariyle temyiz edilemez olduğu ve atılı suçun 7188 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Yasa kapsamında bulunmadığından, bu gerekçelerle temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİNE, 24.02.2021 gününde oybirliğiyle karar verildi.
