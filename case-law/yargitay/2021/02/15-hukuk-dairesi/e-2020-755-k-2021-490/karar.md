@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2020/755 E. , 2021/490 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Davacı vekilince açılan, tapu iptali ve tescil davası sonucunda mahkemece asıl davanın kabulüne, birleşen davaların reddine karar verilmiş olup, verilen kararın asıl davada davacı-birleşen davada davalı vekilince temyiz edilmesi üzerine Dairemizce (kapatılan 23. Hukuk Dairesince) 2016/9141 Esas, 2019/4490 Karar sayılı ilamı ile yerel mahkeme kararının onanmasına-bozulmasına karar verilmiştir.Bu kez Dairemiz kararına karşı asıl davada davalı-birleşen davalarda davacı ... İnşaat Nak. Hafriyat Şirketi vekilince karar düzeltme talebinde bulunulmuştur.Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiçbirisine uymayan karar düzeltme isteğinin REDDİNE, 123,60 TL harç ve takdiren 490,00 TL para cezasının karar düzeltme isteyen asıl davada davalı-birleşen davalarda davacı ... İnşaat Nak. Hafriyat Şirketi'nden alınarak Hazineye gelir kaydedilmesine, 24.02.2021 gününde oy birliğiyle karar verildi.
