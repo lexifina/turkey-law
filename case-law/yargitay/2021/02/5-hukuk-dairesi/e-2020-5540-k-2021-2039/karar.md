@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2020/5540 E. , 2021/2039 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın reddine ilişkin verilen ilk derece mahkemesinin kararına karşı davacılar vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 8. Hukuk Dairesince istinaf isteminin kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı vekalet ücreti yönünden düzeltilerek esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalı idareler vekilince verilen dilekçeler ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın reddine ilişkin olarak verilen karara karşı davacılar vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 8. Hukuk Dairesince kabulü ile 6100 sayılı HMK'nun 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı vekalet ücreti yönünden düzeltilerek esas hakkında karar verilmiş olup; hüküm, davalı idareler vekilleri tarafından temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; davacılar tarafından açılan davanın aktif husumet yokluğu gerekçesi ile davanın reddine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun vekalete ilişkin 6100 sayılı HMK'nun 353/1-b-2 maddesi uyarınca uyarınca ilk derece mahkemesi kararı vekalet ücreti yönünden düzeltilerek esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idareler vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 24/02/2021 gününde oybirliğiyle karar verildi.
