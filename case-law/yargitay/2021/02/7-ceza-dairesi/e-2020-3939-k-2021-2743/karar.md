@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2020/3939 E. , 2021/2743 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 1918 sayılı Yasaya aykırılık
+HÜKÜM : Sanıklar ... ve ... haklarında zamanaşımı nedeniyle uyarlama yargılaması yapılmasına yer olmadığına, sanık ... hakkında ölüm nedeniyle kamu davasının düşürülmesine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Katılan vekilinin temyiz talebinin uyarlama yargılaması neticesinde suçta kullanılan araç ve suç eşyası hakkında müsadere kararı verilmemesi nedenleriyle sınırlı olduğu görülerek yapılan incelemede;
+Dosya kapsamının incelenmesinde sanıklar hakkında toplu kaçakçılık suçundan verilen mahkumiyet kararları ile suçta kullanılan nakil aracı ve kaçak eşyanın müsaderesine ilişkin 04.05.2000 tarih 1998/163 esas ve 2000/54 karar sayılı mahkeme kararının Dairemizin 2000/11654 E- 2000/10769 K. sayılı ilamıyla 11/09/2000 tarihinde düzeltilerek onanmak suretiyle kesinleştiği, Dairemizin 26/12/2007 tarih, 2005/9033 esas ve 2007/11611 karar sayılı ilamı ile 4926 sayılı Yasanın 34.maddesi uyarınca hükümlülere ön ödeme önerisi tebliğ edilmesi bakımından uyarlama yargılaması için hükmün bozulması üzerine mahkeme tarafından yapılan uyarlama yargılamasında suçta kullanılan araç ve suç eşyası hakkında yeniden bir hüküm verilemeyeceği zira uygulanabilecek yaptırımlar bakımından davada yalnızca sanıklar hakkında kesinleşen mahkumiyet kararları yönünden lehe uyarlama yapılmasının mümkün olduğu anlaşılmakla ortada temyiz incelemesine konu bir hüküm bulunmadığı anlaşılmakla dosyanın temyiz incelemesi yapılmaksızın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.02.2021 tarihinde oy birliğiyle karar verildi.
