@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2020/12283 E. , 2021/2285 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: İlk kararda kısmen direnilmesine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare ile davalılardan ... vd. vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Kamulaştırma bedelinin tespiti ile taşınmazın idare adına tesciline ilişkin davanın kabulüne dair kararın Dairemizin 09/12/2015 gün 2015/8651-2015/23649 sayılı kararı ile bozulması nedeniyle yerel mahkemece verilen kısmen direnme kısmen uyma kararının davacı idare ile bir kısım davalılar vekillerinin temyizi üzerine Yargıtay Hukuk Genel Kurulunca incelenmesi sonucu kısmen direnme kararının onandığı HGK'nun bu onama kararına karşı da bir kısım davalılar vekili tarafından yapılan karar düzeltme talebinde 03/11/2020 gün ve 2020/5-516-818 sayılı kararla reddine karar verilip, bozma kararına uyulan bölüm için temyiz incelenmesi yapılmak üzere dairemize gönderildiği anlaşılmakla yapılan incelemede;
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece kısmen uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş, karar davacı idare ile bir kısım davalılar vekilleri tarafından temyiz edilmiştir.
+Davacı idare ile bir kısım davalılar vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, davacı idare tarafından yatırılan harçların iadesine, davalı ... vd.'den peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 25/02/2021gününde oybirliğiyle karar verildi.
