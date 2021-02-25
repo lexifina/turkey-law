@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2020/2626 E. , 2021/2979 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç üstlenme
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Yargıtay Cumhuriyet Başsavcılığının 03.05.2020 tarih, 2020/34349 sayılı karar düzeltme talebi yerinde görüldüğünden, Dairemizin 2017/20098 Esas ve 2020/1286 Karar sayılı kararının bütün olarak kaldırılarak yapılan incelemede;
+Dosya kapsamına göre, sanık hakkında suç üstlenme suçundan TCK'nın 270/1. maddesi uyarınca yapılan yargılama sonucunda, Aydın 2. Asliye Ceza Mahkemesi'nin 17.09.2012 tarihli ve 2011/487 Esas, 2012/423 sayılı Kararı ile anılan suçtan hükmün açıklanmasının geri bırakılmasına karar verildiği, Aydın 1. Sulh Ceza Mahkemesi'nin 01.04.2014 tarih, 2013/1335 Esas 2014/348 Karar sayılı ihbar yazısıyla açıklanması geri bırakılan hükmün açıklanmasının talep edildiği, ihbar üzerine Aydın 2. Asliye Ceza Mahkemesi'nin 2014/264 Esas sırasına kaydının yapılıp hükmün açıklanması suretiyle, açıklanması geri bırakılan kararda tayin edilen 1 ay 20 gün hapis cezasının neticeten 1000 TL adli para cezasına çevrilmesine karar verilerek mahkumiyet hükmü kurulduğu ve bu hükmü sanık müdafiinin temyiz ettiği, sonrasında aynı ihbar yazısıyla dosyanın sehven yeniden ele alınarak, mahkemenin 2014/298 Esas sırasına kaydının yapılıp yargılamaya başlandığı ve yeniden hükmün açıklanması suretiyle aynı şekilde sanığın sonuç olarak 1000 TL adli para cezası ile cezalandırılmasına karar verildiği anlaşılmakla, 5271 sayılı Ceza Muhakemesi Kanunu’nun 223/7. maddesinde yer alan “Aynı fiil nedeniyle, aynı sanık için önceden verilmiş bir hüküm veya açılmış bir dava varsa davanın reddine karar verilir.” hükmü uyarınca, daha önce açıklanan hüküm nedeniyle Aydın 2. Asliye Ceza Mahkemesi'nin 2014/298 Esas sırasında kayıtlı mükerrer davanın reddi yerine ikinci kez hükmün açıklanmasına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 25.02.2021 gününde oybirliğiyle karar verildi.
