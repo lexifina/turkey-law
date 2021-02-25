@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2019/9196 E. , 2021/2195 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 14. Hukuk Dairesince istinaf isteminin kabulü ile HMK'nun 353/1-b-3 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacılar vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idare vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesince kabulü ile HMK’nun 353/1-b-3 maddesi uyarınca yeniden esas hakkında karar verilmiş olup; hüküm, davacılar vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; ilk derece mahkemesince verilen karara karşı yapılan istinaf başvurusunun kabulü ile ... 9. Asliye Hukuk Mahkemesinin 2016/244- 2018/129 E/K. sayılı kararının kaldırılarak, dava konusu Kocatepe Mahallesi 1069 ada 10/A parsel sayılı taşınmaza Jeodezi ve Fotogrametri Mühendisinden alınan 25/05/2017 tarihli rapora göre; 1947 ve 1955 tarihli hava fotoğraflarında 10/A parselin kaldırımda kaldığı, kaldırım olarak 09/10/1956 tarihinden önce el atıldığından 221 sayılı yasa uyarınca davanın hak düşürücü süre nedeniyle davanın reddine ilişkin 6100 sayılı HMK'nun 353/1-b-3 maddesi uyarınca yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacılar vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 25/02/2021 gününde oybirliğiyle karar verildi.
