@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2020/3197 E. , 2021/2170 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan muhtesatların bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 5. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte ... 4. Asliye Hukuk Mahkemesinin 2017/64 E. - 2018/6 K. sayılı kararının Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü: - K A R A R -
+Dava, kamulaştırmasız el atılan muhtesatların bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idare vekilince yapılan istinaf başvurusunun HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesine ilişkin olarak ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince verilen hüküm, davalı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; ... Köyü 669 ada 1 parsel sayılı taşınmazın üzerinde bulunan muhtesat yönünden yapılan değerlendirmede, mahkemece yapılan keşifte bilirkişilerce yerinde muhtesat tespit edilemediğinden ... 1. Sulh Hukuk Mahkemesinin 2015/36 Değişik İş sayılı dosyasında yapılan tespite dayanılarak belirlenen muhdesat bedelinin davalı idareden tahsiline hükmedilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığıdan usul ve yasaya uygun hükmün ONANMASINA, aşağıda yazılı kalan harcın alınmasına ve peşin alınan temyize başvurma harcının Hazineye irad kaydedilmesine, 25/02/2021 gününde oybirliğiyle karar verildi.
