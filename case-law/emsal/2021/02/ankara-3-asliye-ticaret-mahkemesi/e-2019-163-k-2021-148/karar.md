@@ -1,0 +1,58 @@
+T.C. ANKARA 3. ASLİYE TİCARET MAHKEMESİ
+T.C.
+ANKARA
+3. ASLİYE TİCARET MAHKEMESİ TÜRK MİLLETİ ADINA
+GEREKÇELİ KARAR
+ESAS NO : 2019/163
+KARAR NO : 2021/148
+
+...
+
+Av. ...
+Av. ...
+
+: ...
+
+DAVA : Konkordato (Adi Konkordatodan Kaynaklanan (İİK 285 İla 308/h))
+DAVA TARİHİ : 02/04/2019
+KARAR TARİHİ : 25/02/2021
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 01/03/2021
+
+Mahkememizde görülen konkordato (Adi Konkordatodan Kaynaklanan (İİK 285 İla 308/h) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA: Davacı vekili dava dilekçesinde özetle; müvekkilinin...de bowling, bilardo, spor, eğlence merkezi, restoran, cafe vb. faaliyetlerde bulunan ...salonları ve... restoranlarının işletmeciliğini yaptığını, ...'un Ankara içerisindeki en büyük kapasiteli bowling salonu olduğunu, haftalık 14.000 kişiye hizmet verdiğini, Ankara'nın yerleşim olarak gelişmiş, gayrimenkul fiyatlarının oldukça yüksek, üniversite kampüslerine yakın bir konumda bulunduğunu, 1998 yılından bu yana hizmet verdiğini, müvekkili firmanın merkez ve şubelerinin ana faaliyet gelirleri dikkate alındığında kar elde etmesine rağmen, 2014-2015 yıllarında ... ve ... AVM'lere şubeler açıldığını, söz konusu yatırımların banka kredisi ve finansal kiralama yöntemiyle finanse edildiğini, ülkemizde meydana gelen terör olaylarının sosyal hayatı etkilediğini, işletmelerin zarar etmeye başladığını, bu nedenle 2017 yılında ...Şubesinin kapatıldığını, bununla birlikte 2008-2011 yılları arasında kiraz yatırımı için büyük arazi yatırımlarının yapıldığını, fizibilite olarak çok iyi olan yatırımın dönmesi için en az 5 yıl geçmesinin gerektiğini, bununla birlikte üst üste 3-4 yıl hava şartlarının çok kötü geçmesi nedeniyle beklenen gelirin elde edilemediğini, bu nedenlerle müvekkilinin banka ve finans kurumlarına olan borçlarının çok yükseldiğini belirterek, konkordato teklifinin kabul görmesi ile birlikte alacaklarının alacaklarından herhangi bir oran dahilinde vazgeçilmesinin söz konusu olmayacağını, ancak alacak vadesinde konkordato ön projesinde belirtilen vade içerisinde alacağın tamamına kavuşabileceğinin öngörüldüğünü, belirtilen vadelendirme süresi zarfında elde edilecek gelir ve gayrimenkul satış geliri ile maksimum 24 aylık süre içerisinde tüm borçların tasfiye edilebileceğinden bahisle, İİK.'nun 285 ve diğer maddeleri gereğince 3 ay süre ile geçici mühlet kararı verilmesini, yeni takip başlatılmasının yasaklanmasını, başlatılmış olan takiplerin tedbiren durdurulmasını, ihtiyati tedbir ve ihtiyati haciz kararlarının uygulanmasının önlenmesini, talepte bulunan müvekkili aleyhine yapılmış ve yapılacak her türlü muhafaza teslim ve tahliyeye dair icra işlemlerinin durdurulmasını, rehinli malın satışının engellenmesini, talepte bulunan müvekkillerinin üçüncü kişilerdeki hak ve alacakları üzerine konulmuş ve konulacak haciz ve muhafazaların uygulanmamasını bu nedenle konkordato talebinde bulunma zarureti hasıl olduğundan bahisle İ.İ.K 287. maddesi gereğince geçici mühlet talebinin kabulü ile, müvekkili şirketin mal varlığının korunması için gerekli muhafaza tedbirlerinin alınmasını, müvekkili şirket aktifinde kayıtlı bulunan demirbaşlar, emtia ve diğer araçlara ve bankalardaki mevduatlara konulacak haciz ve muhafaza işlemlerinin durdurulmasını, müvekkili şirket aleyhine 6183 sayılı yasaya göre yapılan takipler de dahil olmak üzere yapılmış her türlü icra takibinin ve iflas takibinin durdurulması ve yeni takip yapılmasının engellenmesini, ihtiyati haciz kararlarının uygulanmasının önlenmesini, devamında İ.İ.K'nun 286. vd. maddeleri gereğince konkordato kesin mühlet talebinin kabulü ile neticeten İ.İ.K. 305 ve devamı maddeleri gereğince konkordatonun tasdikini talep ve dava etmiştir.
+Yukarıda isimleri yazılı alacaklılar tarafından müdahale talebinde bulunulmuş, Mahkememizce talepler usul ve yasaya uygun görülerek müdahale taleplerinin kabulü ile, UYAP sistemine kayıtları yapılmıştır.
+MAHKEMENİN GEREKÇESİ: Dava, İ.İ.K'nun 285 vd. maddelerine dayalı konkordato projesinin tasdiki istemine ilişkindir.
+Konkordato talep eden davacı şirket yönünden dosya üzerinde yapılan inceleme sonucunda, Mahkememizin 04/04/2019 tarihli kararı ile, İİK'nun 286. maddesinde sunulması zorunlu olan belgelerin sunulduğu ve gider avansının yatırıldığı anlaşılmakla; İİK'nun 287/1. maddesi gereğince davacı şirket hakkında 3 ay süre ile geçici mühlet kararı verilerek konkordato komiserler kurulu görevlendirilmiştir. Talep üzerine 27/06/2019 tarihli ara karar ile ise, 04/07/2019 tarihinden geçerli olmak üzere geçici mühlet süresi 2 ay süre ile uzatılmıştır.
+Geçici mühlet süresinin sonunda, Mahkememizin 04/09/2019 tarihli ara kararı ile;
+Davacı şirket tarafından sunulan belgeler, alacaklıların dilekçeleri, konkordato komiserler kurulunun raporları dikkate alındığında, konkordatonun başarıya ulaşmasının mümkün olduğunun anlaşılması nedeniyle İ.İ.K.'nun 289/3. maddesi gereğince davacı şirket hakkında 1 yıllık konkordato kesin mühlet kararı verilmiş, konkordato komiserler kurulu tarafından kesin mühlet içerisinde dönemsel raporlar sunulmuştur. Talep üzerine kesin mühlet süresi, 04/09/2020 tarihli ara karar ile 3 ay süre ile uzatılmıştır.
+Davacı tarafından 21/01/2021 havale tarihli konkordato revize projesi sunulmuştur.
+Konkordato komiserler kurulu İ.İ.K.'nun 302. maddesi gereğince, 1 yıllık kesin mühlet süresi sonunda Mahkememize 01/02/2021 tarama tarihli nihai rapor ibraz etmişlerdir.
+Alacaklılar toplantısı ve projenin kabulü için gerekli çoğunluk 2004 sayılı İcra ve İflas Kanunun 302. maddesinde, konkordatonun tasdiki şartları ise aynı kanunun 305. maddesinde belirtilmiştir.
+Konkordato komiserler kurulunun 01/02/2021 tarihli nihai raporu ve önceki raporları da dikkate alındığında; Davacı şirket yetkililerinin gerek konkordato teklifi öncesi, gerekse konkordato mehil sürecinde alacaklıları zarara sokacak işlem ve eylemlerde bulunmadığı, şirketin iflas etmesi durumunda, imtiyazsız alacaklıların herhangi bir tahsilat yapamayacakları gibi, imtiyazlı alacaklıların da alacaklarının tamamına kavuşamayacağı ihtimalinin güçlü olduğu, konkordato revize tasdik projesine göre "adi alacaklıların alacaklarının, 3.000,00 TL'ye kadar olanların 6 ay ödemesiz peşin olarak; 3.001,00-20.000 TL arası olanların tasdik tarihinden itibaren 6 taksitle; 20.001,00-100.000,00 TL arası olanların 6 ay ödemesiz 24 taksitle; 100.001,00 TL ve üzeri olanların 1 yıl ödemesiz 36 taksitle; 500.000,00 TL ve üzeri olanların 6 ay ödemesiz 12 taksitle ödenmesine" ilişkin teklifin, İ.İ.K'nun 302/3. maddenin gerektirdiği kaydedilmiş alacaklıların dörtte birini ve adi alacaklıların üçte ikisini aşan bir çoğunluk tarafından imza edildiği ve 2004 sayılı yasanın 302. maddesi uyarınca teklifin kabul edilmiş sayılacağı, teklif edilen tutarın borçlunun kaynakları ile orantılı olduğu, kabul edilen konkordato projesine göre teklif edilen ödeme tutarının borçlunun iflası halinde alacaklıların eline geçebilecek miktardan fazla olacağı, rapor tarihi itibariyle 206. maddenin 1. sırasındaki imtiyazlı alacaklıların alacaklarının tam olarak ödendiği ve mühlet içerisinde komiserin izniyle akdedilmiş ödenmemiş borçların bulunmadığı anlaşılmıştır.
+Böylece; Davacı şirketin 21/01/2021 tarihli konkordato revize projesinin 18/01/2021 tarihinde yapılan alacaklılar toplantısında ve iltihak süresi içerisinde İ.İ.K.'nun 302/2. maddesinde aranan nisabın üzerinde adi alacaklılar tarafından kabul edildiği, konkordato projesinin gerçekleşmesi için İ.İ.K.'nun 305.maddesindeki konkordato tasdik şartlarının oluştuğu, 28.037,00 TL tasdik harcının tasdik kararından önce mahkeme veznesine depo edildiği anlaşılmakla; davacının konkordato projesinin tasdiki talebinin adi alacaklar yönünden kabulü ile, Ankara Ticaret Sicil Müdürlüğü'nün 138050 numaralı sırasında kayıtlı ...'nin revize konkordato tasdik projesine göre, "adi alacaklıların alacaklarının, 3.000,00 TL'ye kadar olanların 6 ay ödemesiz peşin olarak; 3.001,00-20.000 TL arası olanların tasdik tarihinden itibaren 6 taksitle; 20.001,00-100.000,00 TL arası olanların 6 ay ödemesiz 24 taksitle; 100.001,00 TL ve üzeri olanların 1 yıl ödemesiz 36 taksitle; 500.000,00 TL ve üzeri olanların 6 ay ödemesiz 12 taksitle ödenmesine"; şirketin rehinli alacaklılara yönelik teklifinin alacaklılar tarafından kabul edilmediği, böylece şartların oluşmadığı anlaşıldığından davacı şirketin rehinli alacaklılara yönelik konkordato projesinin tasdik talebinin reddine; Komiserlerin görevine son verilmesine ve kayyım tayinine, tedbir kararlarının kaldırılmasına karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Yukarıda açıklanan gerekçelerle,
+1-Davacının konkordato projesinin TASDİK TALEBİNİN ADİ ALACAKLAR YÖNÜNDEN KABULÜ İLE; Ankara Ticaret Sicil Müdürlüğü'nün 138050 numaralı sırasında kayıtlı ...'nin revize konkordato tasdik projesine göre, "adi alacaklıların alacaklarının, 3.000,00 TL'ye kadar olanların 6 ay ödemesiz peşin olarak; 3.001,00-20.000 TL arası olanların tasdik tarihinden itibaren 6 taksitle; 20.001,00-100.000,00 TL arası olanların 6 ay ödemesiz 24 taksitle; 100.001,00 TL ve üzeri olanların 1 yıl ödemesiz 36 taksitle; 500.000,00 TL ve üzeri olanların 6 ay ödemesiz 12 taksitle ödenmesine", davacının rehinli alacaklılara ilişkin konkordato projesinin tasdik talebinin reddine,
+2-Konkordato komiserler kurulunun görevine tasdik karar tarihi olan 25/02/2021 tarihi itibari ile son verilmesine,
+3-a.İİK’nun 306/2. maddesi gereğince tasdik edilen konkordatonun yerine getirilmesini sağlamak için gerekli gözetim, yönetim ve tasfiye tedbirlerini almakla görevli olarak SMMM Melek Bolat'ın tasdik karar tarihi itibari ile göreve başlamak üzere kayyım olarak görevlendirilmesine,
+b.Kayyım tarafından borçlunun işletmesinin durumu ve proje uyarınca borçlarını ödeme kabiliyetini muhafaza edip etmediği konusunda 2 ayda bir Mahkememize rapor sunulmasına,
+c.Kayyıma aylık 1.500,00 TL ücret takdirine, kayyımın göreve başlama tarihinden itibaren ödenecek 1 yıllık ücretin konkordato talep eden şirket tarafından mahkeme veznesine depo edilmesine,
+4-Kesin mühletin sona ermesi ile kesin mühlet kararı ile doğan ve İ.İ.K.’nun 294,295,296 ve 297. maddesinde düzenlenen sonuçların kalkmış olduğunun tespitine,
+5-Mahkememizce verilen tüm tedbir kararlarının tasdik karar tarihi itibari ile kaldırılmasına,
+6-İ.İ.K.’nun 308/b maddesi uyarınca alacakları itiraza uğramış olan tüm alacaklılara tasdik kararının ilanı tarihinden itibaren 1 ay içerisinde dava açabileceklerinin ihtarına, dosya kapsamı itibariyle İ.İ.K.’nun 308/b-2 maddesi gereğince depo kararı verilmesine yer olmadığına,
+7-İ.İ.K. 306/son maddesi gereğince, hüküm fıkrasının İ.İ.K.’nun 288.maddesi uyarınca ilanına ve ilgili yerlere bildirilmesine,
+Alınması gereken 59,30 TL harçtan peşin alınan 44,40 TL harcın mahsubu ile eksik 14,90 TL harcın davanın mahiyeti gereği davacıdan alınarak hazineye gelir kaydına,
+Alınması gerekli konkordato tasdik harcı davacı tarafça yatırıldığından yeniden alınmasına yer olmadığına,
+Davacı tarafça yatırılan ve kullanılmayan gider avansının H.M.K.’nun 333. maddesi uyarınca karar kesinleştiğinde davacı tarafa iadesine,
+Yargılama giderlerinin davanın mahiyeti gereği davacı üzerinde bırakılmasına,
+Dair; Davacı vekili ile duruşmada hazır bulunan ve isimleri yukarıda yazılan müdahil vekillerinin yüzüne karşı, İİK 308/a maddesi uyarınca davacı yönünden kararın tebliğinden, itiraz eden diğer alacaklılar yönünden ise tasdik kararının ilanından itibaren 10 gün içinde Ankara Bölge Adliye Mahkemesine istinaf yolu açık olmak üzere oy birliği ile karar verildi. 25/02/2021
+
+Başkan ...
+¸[e-imzalıdır]
+Üye ...
+¸[e-imzalıdır]
+Üye ...
+¸[e-imzalıdır]
+Katip ...
+¸[e-imzalıdır]
