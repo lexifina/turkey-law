@@ -1,0 +1,21 @@
+4. Ceza Dairesi 2020/13359 E. , 2021/6663 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakaret
+HÜKÜMLER : Mahkumiyet
+
+KARAR
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi, kararın niteliği ile suç tarihine göre, dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede; başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1- Seçimlik ceza öngören hakaret suçundan kurulan hükümde, sanık hakkında temel ceza olarak TCK’nın 125/1. maddesi uyarınca hapis cezası tercih edildikten sonra, bu cezanın ancak adli para cezası dışındaki diğer seçenek yaptırımlara çevrilebileceği gözetilmeyerek, TCK'nın 50/2. maddesine aykırı olarak hapis cezasının adli para cezasına çevrilmesi,
+2- 28/06/2014 tarih ve 6545 sayılı Kanun'un 81. maddesi ile değişik 5275 sayılı Kanun'un 106/3. maddesi uyarınca, adli para cezalarının ödenmemesi halinde kamuya yararlı bir işte çalışma kararı da verilebilecek olması karşısında, hükümlerde infaz yetkisini kısıtlayacak şekilde para cezasının ödenmemesi halinde kalan cezanın hapse çevrilmesine karar verilmesi,
+3- Sanığın tek bir eylemle aynı anda birden fazla kamu görevlisine karşı hakaret ettiğinin kabulüne karşın, sanık hakkında TCK’nın 43/2. maddesinin uygulanmaması,
+4- Sanık hakkında müşteki ...’ na karşı hakaret ve yaralama suçlarından kurulan hükümlerde, sanığın daha önce kasıtlı bir suçtan dolayı mahkum edilmemiş olması ve duruşmadaki hal ve tavırları olumlu değerlendirilerek yeniden suç işlemeyeceği kanaatiyle hükmün açıklanmasının geri bırakılmasına karşın, müşteki polis memurları Öge Saykılı, ... ve ...’ye karşı hakaret suçundan kurulan hükümde öncelikle hükmün açıklanmasının geri bırakılmasının değerlendirilmesi yerine bu kez yasal imkan bulunmaması sebebi ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilerek çelişkiye yol açılması,
+5- Yargıtay Ceza Genel Kurulu'nun Dairemizce de benimsenen, 18/11/2014 gün ve 2013/663 E - 498 K sayılı ilamında belirtildiği gibi;
+Hakaret suçunun farklı mağdurlara karşı tek fiille gerçekleştirildiğinden söz edilebilmesi için hakaretin mutlaka ortak söz veya davranışlarla gerçekleştirilmiş olması şart değildir. Her bir mağdura veya mağdurlardan bazılarına özel olarak hitap edilerek hakaret içeren sözler söylenmiş veya davranışlarda bulunmuş olsa bile objektif bir gözlemcinin bakış açısıyla bakıldığında failin hareketlerinin tek bir iradi karara dayalı olduğu, aralarında yer ve zaman bakımından bağlantı bulunduğu, bu nedenle bir bütünlük oluşturduğu sonucuna ulaşılması durumunda, fiilin hukuken tek olduğu kabul edilmelidir. Aksine, şekli bir yorum ve bakış açısıyla bu bütünlük görmezlikten gelinerek, her bir mağdura yönelik hareketin bağımsız birer fiili oluşturduğunun kabul edilmesi ve gerçek içtima hükümlerinin uygulanması halinde, cezalandırmada adaletsizliğe yol açılacağı gibi "fiilin hukuki anlamda tekliği" prensibine de aykırı davranılmış olacaktır.
+Bu açıklamalar ışığında somut olay değerlendirildiğinde;
+Sanığın, öncelikle katılan ...’na, hemen akabininde de diğer katılan ... ile müştekiler ... ve ...’a hakaret ettiği olayda, sanığın katılanlara ve müştekilere yönelik hareketlerinin aynı yer ve zamanda, aynı suç işleme kararıyla, birbirini takip eden söz ve davranışlarla gerçekleşmesi nazara alındığında, hukuken bir bütün halinde tek bir hakaret fiilini oluşturduğu anlaşıldığından, tek fiille birden çok katılana karşı hakaret suçunu işleyen sanık hakkında 5237 sayılı TCK’nın 125/3-a uyarınca tek ceza verilip aynı Yasa'nın 43/2. maddesinde düzenlenmiş bulunan aynı nev’iden fikri içtima hükümleri uyarınca ceza arttırıldıktan sonra, katılan ...'na karşı hakaret eyleminden dolayı verilen hükmün açıklanmasının geri bırakılması kararındaki sonuç cezanın, verilecek cezadan mahsubuna karar verilmesi gerektiğinin düşünülmemesi,
+Kanuna aykırı ve sanık ... müdafisinin temyiz nedenleri yerinde görüldüğünden, tebliğnameye uygun olarak HÜKÜMLERİN BOZULMASINA, yeniden hüküm kurulurken 1412 sayılı CMUK'nın 326/son maddesinin gözetilmesine, yargılamanın bozma öncesi aşamadan başlayıp sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine 25/02/2021 tarihinde oy birliğiyle karar verildi.
