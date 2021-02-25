@@ -1,0 +1,26 @@
+5. Hukuk Dairesi 2020/7184 E. , 2021/2230 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 23/06/2020 gün ve 2019/13057 Esas - 2020/6007 Karar sayılı ilama karşı davalı idare vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+- K A R A R -
+Kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkin asıl ve birleştirilen davalarda, mahkemece uyulan bozma kararı üzerine davaların kabulüne dair verilen hüküm, davalı idare vekilinin temyizi üzerine onanmış; bu karara karşı, davalı idare vekilince karar düzeltme isteminde bulunulmuştur.
+Dosya içindeki bilgi ve belgelere Yargıtay ilamında yazılı gerekçelere göre; davalı idare vekilinin sair karar düzeltme istekleri HUMK'un 440.maddesinde yazılı nedenlerden hiçbirine uymadığından yerinde değildir. Ancak;
+21/12/2019 tarihinde kabul edilerek 24/12/2019 gün ve 30988 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 7201 sayılı Kanunun 5.maddesi ile 2942 sayılı Kamulaştırma Kanununa eklenen EK 2.maddesi uyarınca;
+29/04/1969 tarihli ve 1164 sayılı Arsa Üretimi ve Değerlendirilmesi Hakkında Kanun kapsamında 08/12/2004 tarihinden önce yapılmış olan kamulaştırma ve avans karşılığı kamulaştırma iş ve işlemlerine ilişkin davalar Çevre ve Şehircilik Bakanlığı aleyhine açılır. Avans karşılığı kamulaştırmalarda rücu davalarını Bakanlık açar, takip eder ve sonuçlandırır. Bakanlık bu davalarda davalı ve davacı olabilir.
+Yine aynı Kanunun 7.maddesi ile 2942 sayılı Kamulaştırma Kanununa geçici 15.madde eklenmiş olup, bu maddeye göre "1164 sayılı Kanun kapsamında 08/12/2004 tarihinden önce yapılmış olan kamulaştırma ve avans karşılığı kamulaştırma iş ve işlemlerine ilişkin olarak ... Başkanlığı leh ve aleyhine yargı mercilerinde açılmış veya husumet yöneltilmiş davalar ile icra takipleri ek 2.madde hükmü uygulanarak sonuçlandırılır..." hükmü getirilmiştir.
+7201 sayılı Kanunun 5 ve 7 maddesi uyarınca Çevre ve Şehircilik Bakanlığı’nın yasal hasım olduğu anlaşılmakla;
+Davalı idare vekilinin karar düzeltme isteminin bu yönden kabulü ile Dairemizin 23.06.2020 tarihli, 2019/13057 Esas ve 2020/6007 Karar sayılı onama ilamının kaldırılmasına karar verildikten sonra yapılan incelemede;
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, davalı idare ile ihbar olunan vekillerince temyiz edilmiş olup ihbar olunanın temyiz istemi ek kararla reddedilmiş ve bu karar da ihbar olunan vekilince temyiz edilmiştir.
+Mahkemece; ihbar olunan vekilinin temyiz talebi davacı tarafından aleyhine usulen açılmış bir dava olmadığından taraf olmadığı gibi, yargılama sonunda ihbar olunan aleyhine hüküm kurulmadığından hükmü temyiz etmekte hukuki yararı bulunmadığından reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyizine gelince;
+21/12/2019 tarihinde kabul edilerek 24/12/2019 gün ve 30988 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 7201 sayılı Kanunun 5.maddesi ile 2942 sayılı Kamulaştırma Kanununa eklenen EK 2.maddesi uyarınca;
+29/04/1969 tarihli ve 1164 sayılı Arsa Üretimi ve Değerlendirilmesi Hakkında Kanun kapsamında 08/12/2004 tarihinden önce yapılmış olan kamulaştırma ve avans karşılığı kamulaştırma iş ve işlemlerine ilişkin davalar Çevre ve Şehircilik Bakanlığı aleyhine açılır. Avans karşılığı kamulaştırmalarda rücu davalarını Bakanlık açar, takip eder ve sonuçlandırır. Bakanlık bu davalarda davalı ve davacı olabilir.
+Yine aynı Kanunun 7.maddesi ile 2942 sayılı Kamulaştırma Kanununa geçici 15.madde eklenmiş olup, bu maddeye göre "1164 sayılı Kanun kapsamında 08/12/2004 tarihinden önce yapılmış olan kamulaştırma ve avans karşılığı kamulaştırma iş ve işlemlerine ilişkin olarak ... Başkanlığı leh ve aleyhine yargı mercilerinde açılmış veya husumet yöneltilmiş davalar ile icra takipleri ek 2.madde hükmü uygulanarak sonuçlandırılır..." hükmü getirilmiştir.
+7201 sayılı Kanunun 5 ve 7 maddesi uyarınca Çevre ve Şehircilik Bakanlığı’nın yasal hasım olduğu anlaşılmakla;
+a-) Gerekçeli karar başlığında davalı bölümünde yer alan (Başbakanlık Toplu Konut İdaresi Başkanlığı-...) kelimelerinin başlıktan çıkartılmasına, yerine (Çevre ve Şehircilik Bakanlığı) kelimelerinin yazılmasına,
+b-) Gerekçeli kararın hüküm fıkrasının (2), (4) ve (5) numaralı bentlerinde yer alan (davalı ...'den) ibaresinin hükümden çıkartılmasına, yerine (davalı idareden) ibaresinin yazılmasına,
+c-) Davalı idare harçtan muaf olduğundan gerekçeli kararın hüküm fıkrasının harca ilişkin (3) numaralı bendinin hükümden çıkartılmasına, yerine (Davalı idare harçtan muaf olduğundan davacı tarafından asıl ve birleştirilen davalar için yatırılan 13.943,37 TL’lik peşin harcın talep halinde yatırana iadesine) ibaresinin yazılmasına,
+d-) Gerekçeli kararın hüküm fıkrasının yargılama giderlerine ilişkin (5) numaralı bendinde yer alan (16.393,52) sayısının hükümden çıkartılmasına, yerine (2.450,15) sayısının yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, 25/02/2021 gününde oybirliğiyle karar verildi.
