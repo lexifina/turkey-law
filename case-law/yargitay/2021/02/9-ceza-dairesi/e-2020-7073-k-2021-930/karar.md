@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2020/7073 E. , 2021/930 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Tefecilik, tehdit, 6136 sayılı Kanuna aykırılık
+Hüküm : Tüm sanıklar hakkında tefecilik ve tehdit suçlarından beraat, sanık ... hakkında 6136 sayılı Kanuna aykırılık suçundan mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+7201 sayılı Tebligat Kanununun 10/1. maddesinde yer alan "Tebligat, tebliğ yapılacak şahsa bilinen en son adresinde yapılır" şeklindeki düzenleme ile aynı Yasanın 21/2. maddesi hükmü birlikte değerlendirildiğinde, öncelikle muhatabın bilinen en son adresine tebligat çıkarılması, iade edilmesi durumunda tebligatın mernis adresine yapılması gerektiği gözetilmeden, duruşma gününü bildirir davetiyenin, müşteki ...'in hazırlık aşamasında bildirdiği adrese tebligat yapılmaksızın doğrudan mernis adresine Tebligat Kanununun 21. maddesine göre tebliğ edildiği anlaşılmakla; gerekçeli kararın adı geçene öncelikle güncel olarak bilinen son adresine tebliği suretiyle, usulüne uygun tebliğ edilerek tebellüğ belgesinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesi, hükmün temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlenmesinden, ayrıca sanık ... hakkındaki hükümlerin temyiz eden Av. ...’ya sanık tarafından verilmiş vekaletnameye dosya kapsamında rastlanmadığından, temyiz tarihinden önce verilen bir vekaletname varsa ilgilisinden temin edilerek dosyaya eklenmesinden, vekaletnamenin bulunmaması halinde ise hükmün sanık ...'ya tebliği ile temyiz vaki olursa bu hususta ek tebliğname düzenlendikten sonra sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/02/2021 tarihinde oy birliğiyle karar verildi.
