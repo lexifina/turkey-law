@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2018/7449 E. , 2021/1948 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 62/1, 52/2-4, 53/1. maddeleri gereğince mahkûmiyet
+
+Dolandırıcılık suçundan sanıkların mahkumiyetine ilişkin hükümler, sanık ... , sanık ..., sanık ..., sanıklar ... ve ... müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıklar ..., ... ve ...'ın suç işleme iradesi içerisinde hareket ederek işyeri olarak kullanmak üzere, bir apartmanının alt katında bulunan yeri kiraladıkları, sözleşmenin bilahare yapılması hususunda karşılıklı olarak anlaştıkları, kiralayan kişinin, kira sözleşmesinin yapılması hususunda sürekli oyalandığı, kiralamanın yapılmasından on sekiz gün sonra işyerinin herhangi bir neden gösterilmeksizin boşaltılarak ve kira bedeli ödenmeksizin terkedildiği, bu kısa sürede sanıkların işyerini ticari faaliyete hazır hale getirerek vergi dairesine ve ilgili kurumlarına herhangi bir kayıt yapmaksızın “Güven Oto Galeri” tabelasını astıkları, bu süre zarfında birçok kişiden resmen veya fiilen sahibi oldukları araçları vadeli olarak almak suretiyle ve bu araçları da başka şahıslara satmak suretiyle hileli hareketlerle haksız menfaat temin ederek dolandırıcılık suçunu işledikleri iddia edilen somut olayda; sanıkların savunmaları, katılan beyanları, uzlaştırmanın sağlanamadığına dair rapor ve tüm dosya kapsamına göre, sanıkların üzerlerine atılı suçu işlediklerinin sabit olduğuna ilişkin mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık ..., sanık ..., sanık ..., sanıklar ... ve ... müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 25/02/2021 tarihinde oybirliğiyle karar verildi.
