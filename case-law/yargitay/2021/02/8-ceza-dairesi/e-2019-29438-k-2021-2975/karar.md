@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2019/29438 E. , 2021/2975 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkalarına ait kimlik veya kimlik bilgilerinin kullanılması
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+TCK.nın 268. maddesinde düzenlenen başkasına ait kimlik bilgilerinin kullanılması suçunun oluşabilmesi için, işlediği suç nedeniyle kendisi hakkında soruşturma ve kovuşturma yapılmasını engellemek amacıyla, başkasına ait kimlik veya kimlik bilgilerinin kullanılması gerektiği, somut olayda; sanığın, mağdur ...'a ait kimlik bilgilerini kullanarak ...'ın işyerinde çalışmaya başladığı, olay günü de ...'ın adına kayıtlı motosikleti kısa bir süreliğine ödünç olarak aldıktan sonra tekrar iade etmemesi üzerine ...'ın motosikletinin çalındığından bahisle polis merkezine ...'ın kimlik bilgilerini bildirerek müracaatta bulunduğu, mağdur ...'ın ifadeye çağrılması üzerine sanığın, işe girişte mağdura ait kimlik bilgilerini kullandığının anlaşılması karşısında, sanığın, mağdura ait kimlik bilgilerini adli veya idari bir makam önünde kullanmadığı, bu bilgileri işlediği iddia olunan suç öncesinde işe girişte verdiği, bu suretle kendisi hakkında soruşturma ve kovuşturma yapılmasını da engellemediği, başkasının kimliğini ya da kimlik bilgilerini kullanarak kendisini suçsuz, kimlik bilgilerini kullandığı gerçek kişiyi ise işlemediği bir suçun faili olarak göstermediği dikkate alındığında, başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçunun unsurları itibariyle oluşmadığı gözetilmeden sanığın beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nın 321. maddesi uyarınca BOZULMASINA, 25.02.2021 gününde oybirliğiyle karar verildi.
