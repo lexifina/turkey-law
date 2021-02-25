@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2020/2783 E. , 2021/1905 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Sahte fatura düzenlemek ve kullanmak, defter ve belgeleri gizlemek
+HÜKÜM : Asıl Karar; Beraat, İstinaf başvurusunun esastan reddi
+Ek karar; Temyiz isteminin reddi
+
+I-Sanık ... hakkında, ilk derece mahkemesince sahte fatura düzenlemek ve kullanmak suçlarından verilen mahkumiyet hükümlerine ilişkin istinaf başvurularının reddine dair bölge adliye mahkemesi kararlarına yönelik temyiz isteminin reddine dair ek karara yönelik sanık müdafinin temyiz talebinin incelenmesinde:
+5271 sayılı CMK'nin 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları ile aynı Kanun’un 286/2-b maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezalarını artırmayan bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanığın bu kararlara yönelik temyiz isteminin reddine ilişkin Ankara Bölge Adliye Mahkemesi 11. Ceza Dairesinin 25.02.2020 tarihli ek kararına yönelik temyiz istemi yerinde görülmediğinden 5271 sayılı CMK'nin 296/2 ve 298. maddelerince REDDİNE,
+II-Sanıklar ... ve ... hakkında ilk derece mahkemesince sahte fatura düzenlemek ve kullanmak suçlarından verilen beraat kararlarına ilişkin istinaf başvurusunun reddine dair bölge adliye mahkemesi kararlarına yönelik katılan vekilinin temyiz talebinin incelenmesinde:
+5271 sayılı CMK'nin 286/2-g maddesi uyarınca, on yıl veya daha az hapis cezasını veya adli para cezasını gerektiren suçlardan, ilk derece mahkemesince verilen beraat kararları ile ilgili olarak istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, katılan vekilinin bu kararlara yönelik temyiz istemlerinin 5271 sayılı CMK'nin 298. maddesi gereğince REDDİNE,
+III-Sanık ... hakkında defter ve belgeleri gizlemek suçundan bölge adliye mahkemesince verilen beraat kararına yönelik katılan vekilinin temyiz talebinin incelenmesine gelince;
+5604 sayılı Mali Tatil İhdas Edilmesi Hakkında Kanun'un 1. maddesinde, her yıl Temmuz ayının biri ile yirmisi arasında mali tatil uygulanacağı ve ve aynı Kanun’un 5. maddesinde tatil süresince gerçekleşen tebligat işlemlerinin mali tatilin son gününü izleyen tarihten itibaren 15 gün uzamış sayılacağı öngörülmüştür. 29.06.2011 tarihli defter ve belge isteme yazısının 02.07.2011 tarihinde tebliğ edilmesi nedeniyle, tatilin son gününü izleyen tarihten itibaren 15 günlük sürenin bitimi olan “06.08.2011” tarihinin, defter ve belge gizleme suçunun işlendiği tarih olduğu ve sanığın üzerine atılı suçun sübut bulduğu gözetilmeden, eksik inceleme ile karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün 5271 sayılı CMK'nin 302/2. maddesi uyarınca BOZULMASINA, dosyanın ilk derece mahkemesine, karardan bir örneğinin Ankara Bölge Adliye Mahkemesi 11. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına verilmesine,
+25.02.2021 tarihinde oy birliğiyle karar verildi.
