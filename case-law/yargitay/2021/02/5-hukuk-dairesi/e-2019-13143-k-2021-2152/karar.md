@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2019/13143 E. , 2021/2152 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davalı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 14. Hukuk Dairesince istinaf isteminin kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca düzeltilerek esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince kamulaştırmasız el atma nedeniyle tazminat talebinin kabulüne ilişkin olarak verilen karara karşı, davalı idare vekilince yapılan istinaf başvuru talebinin ... Bölge Adliye Mahkemesi 14. Hukuk Dairesince kabulü ile HMK'nun 353/1-b-2. maddesi uyarınca düzeltilerek yeniden esas hakkında verilen karar davalı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki ... ili, ... Mahallesi, ... Mahallesi, 2172 ada 362 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesine ve davacı tarafa ödenmesine karar verilmesine ilişkin ... 3. Asliye Hukuk Mahkemesinin 2015/1597 Esas - 2018/275 Karar sayılı kararına karşı davalı vekilince yapılan istinaf başvurusunun kabulü ile kararın kaldırılarak, 6100 sayılı HMK'nun 353/1-b-2 maddesi uyarınca yeniden esas hakkında hüküm kurulmasında bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK'nun 370. maddesi gereğince ONANMASINA, aşağıda yazılı kalan harcın davalı idareden alınmasına ve peşin alınan temyize başvurma harcının Hazineye irad kaydedilmesine, 25/02/2021 gününde oybirliğiyle karar verildi.
