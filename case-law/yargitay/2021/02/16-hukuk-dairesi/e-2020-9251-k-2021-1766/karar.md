@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2020/9251 E. , 2021/1766 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kadastro sonucu, ...,... Mahallesi çalışma alanında bulunan 167 ada 6 ve 216 ada 1 parsel sayılı 2.704,50 ve 3.248,33 metrekare yüzölçümündeki taşınmazlar, kazandırıcı zamanaşımı zilyetliği nedeniyle, ... adına tespit ve tescil edildikten sonra, intikalen ... ve iştirakleri adına kayden tescil edilmiştir. Davacı ... ve ..., miras yoluyla gelen hakka dayanarak, payları oranında tapu iptali ve adlarına tescili istemiyle dava açmışlardır. Yargılama sırasında davacı ... vefat ettiğinden dolayı, dava mirasçıları tarafından takip edilmiştir. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 167 ada 6 ve 216 ada 1 nolu parsel sayılı taşınmazların tapu kayıtlarının iptali ile tamamı 28 pay olarak kabulü ile 4 payın davacı ... ile birer payın davacılar ..., ..., ... ile ... adına, bakiye 20 payın ise elbirliği halinde davalılar olan kayıt malikleri adına tapuya tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 26.02.2021 gününde oybirliğiyle karar verildi.
