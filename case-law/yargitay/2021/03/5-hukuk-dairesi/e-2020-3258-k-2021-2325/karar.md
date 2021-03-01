@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2020/3258 E. , 2021/2325 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılarak petrol boru hattı geçirilen taşınmazın irtifak hakkı karşılığının tahsili davasından dolayı yapılan yargılama sonunda: Davanın reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R -
+Dava, kamulaştırmasız el atılarak petrol boru hattı geçirilen taşınmazın irtifak hakkı karşılığının tahsili istemine ilişkindir. Mahkemece, davanın 6487 sayılı Yasanın 22. maddesi ile Kamulaştırma Kanununa eklenen geçici 7. madde uyarınca reddine karar verilmiş; hüküm, davacı vekilince temyiz edilmiştir.
+Dava konusu taşınmazda irtifak hakkının 2942 sayılı Kamulaştırma Kanununun 16. maddesi uyarınca davalı idare adına tescil edildiği gerekçesiyle davanın reddine karar verilmiş ise de; 13.03.2015 gün ve 29294 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 13.11.2014 gün ve 2013/95-2014/176 sayılı kararı ile 6487 sayılı Kanunun 22. maddesi ile 2942 sayılı Kanuna eklenen geçici 7. maddenin iptal edildiği anlaşılmakla bu maddenin uygulanması mümkün değildir.
+Öte yandan, 2942 sayılı Kamulaştırma Kanununun 25. maddesi uyarınca hakların kullanılması ve borçların yerine getirilmesi bakımından kamulaştırma işlemi mal sahibi açısından usulüne uygun yapılan tebligatla başlar.Yapılan incelemede; dava konusu taşınmazda davalı idare lehine ... Asliye Hukuk Mahkemesinin 1981/223 Esas 1981/188 Karar sayılı kararı ile irtifak hakkı tesisine karar verildiği anlaşılmıştır. Bu durumda, öncelikle kamulaştırma işleminin kamulaştırma tarihindeki tapu malikine veyahut mirasçılarına usulüne uygun şekilde tebliğ edilip edilmediği, çekişmesiz bedelin ödenip ödenmediği araştırılıp, usulüne uygun bir tebligat yapılmadığının ve kamulaştırma işleminin tamamlanmadığının tespit edilmesi halinde, davacıların kamulaştırmasız el atmadan kaynaklanan tazminat talep etme imkanı bulunduğu gözetilerek işin esasına girilip sonucuna göre hüküm kurulması gerekirken, yasal olmayan gerekçelerle eksik inceleme ile davanın reddine karar verilmesi,
+Doğru görülmemiştir.Davacı vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 01/03/2021 gününde oybirliğiyle karar verildi.
+
+ZŞ
