@@ -1,0 +1,15 @@
+4. Ceza Dairesi 2020/33548 E. , 2021/6830 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Genel güvenliğin taksirle tehlikeye sokulması, görevi yaptırmamak için direnme
+HÜKÜMLER : Mahkumiyet
+
+KARAR
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1- Sanığın 5 yıllık denetim süresi içerisinde işlediği ve hükmün açıklanmasına neden olan hükümler incelendiğinde, suç tarihinde uzlaşma kapsamında olmayan tehdit suçu ile uzlaşma kapsamında olan hakaret suçunun birlikte işlendiği, hükümden sonra 02/12/2016 tarihinde yürürlüğe giren 6763 sayılı Kanun ile değişik CMK’nın 253/1. madde hükmü uyarınca, sanığa atılı TCK’nın 106/1. maddesinde düzenlenen tehdit suçunun uzlaştırma kapsamına alınmış olması ve bu nedenle hakaret suçundan da uzlaştırma işlemi yapılması gerekliliğinin ortaya çıkması karşısında; anılan suçlara ilişkin mahkumiyet hükümleri açısından uyarlama yapılıp yapılmadığı araştırılarak, anılan hükümler yönünden uzlaştırma işleminin olumlu sonuçlanmış olması durumunda, sanığın denetim süresinde işlediği başkaca kasıtlı suçlardan mahkum olup olmadığı tespit edilip, sonucuna göre, açıklanması geri bırakılan hükmün açıklanıp açıklanmayacağının değerlendirilmesi zorunluluğu,
+2- Hükümden sonra 02/12/2016 tarihinde yürürlüğe giren 6763 sayılı Kanun ile değişik TCK’nın 75. madde hükmü uyarınca, sanığa atılı TCK’nın 171. maddesinde düzenlenen genel güvenliğin taksirle tehlikeye sokulması suçunun ön ödeme kapsamına alınmış olması karşısında; sanığın hukuki durumunun yeniden değerlendirilmesi zorunluluğu,
+3- CMK'nın 231/11. maddesi uyarınca, sanık tarafından denetim süresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülükleri yerine getirmemesi halinde, duruşma açılıp, sanığın duruşmaya gelmediği takdirde yokluğunda duruşmaya devam edilerek hükmün açıklanacağına ilişkin yönteme uygun meşruhatlı davetiye ile duruşmadan haberdar edilerek savunması alındıktan sonra, hükmün açıklanmasına karar verilmesi gerektiği, meşruhatlı davetiyenin tebliğinde kullanılan adresin sanığın mahkemeye bildirdiği adres olması nedeniyle öncelikle Tebligat Kanunu'nun 21/1. maddesinde belirtilen şekilde tebliği gerektiği gözetilmeden, doğrudan aynı Kanun maddesinin ikinci fıkrası uyarınca tebliğde bulunulmasının usulsüz olduğunun anlaşılması karşısında, meşruhatlı davetiye usulüne uygun tebliğ olunmadan ve sanığın savunması alınmadan yazılı şekilde karar verilmek sureti ile savunma hakkının kısıtlanması,
+Kanuna aykırı, sanık ...’ün temyiz nedenleri yerinde görüldüğünden tebliğnameye kısmen uygun olarak başkaca yönleri incelenmeksizin HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 01/03/2021 tarihinde oy birliğiyle karar verildi.
