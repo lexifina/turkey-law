@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2021/1389 E. , 2021/1829 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul Anadolu 12. Asliye Ticaret Mahkemesi'nce verilen 26.09.2019 gün ve 2019/663 - 2019/695 sayılı kararı onayan Daire'nin 12.10.2020 gün ve 2020/296 - 2020/3996 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+6100 sayılı Hukuk Muhakemeleri Kanunu'nda, 1086 sayılı HUMK'dan farklı olarak kanun yolları arasında karar düzeltme müessesesine yer verilmemiş olup, davacı vekilinin karar düzeltme talebine konu Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince verilen 03.09.2019 tarih 2019/İHK-9815 sayılı kararını onayan Dairemizin 12.10.2020 tarih 2020/296 E. -2020/3996 K. sayılı ilamı bakımından da 6100 sayılı HMK'nın Geçici 3/2. maddesi uyarınca 1086 sayılı Kanun'un 5236 sayılı Kanun ile değiştirilen 440. maddesinin değişiklikten önceki hükmünün uygulanmasını gerektirir bir hal de söz konusu değildir. Bu itibarla, davacı vekilinin karar düzeltme dilekçesinin reddine karar vermek gerekmiştir.
+SONUÇ: Açıklanan nedenlerle, davacı vekilinin karar düzeltme dilekçesinin REDDİNE, işlem yapılmak üzere dosyanın İlk Derece Mahkemesi'ne gönderilmesine, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davacıya iadesine, 01.03.2021 tarihinde oybirliğiyle karar verildi.
