@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2018/13505 E. , 2021/1764 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Mülkiyetin Tespiti
+KARAR
+"Tebliğ imkansızlığı ve tebellüğden imtina" kenar başlıklı 21. maddesinde, "Kendisine tebligat yapılacak kimse veya yukarıdaki maddeler mucibince tebligat yapılabilecek kimselerden hiçbiri gösterilen adreste bulunmaz veya tebellüğden imtina ederse, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza mukabilinde teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber, adreste bulunmama halinde tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine, varsa yönetici veya kapıcıya da bildirilir. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır.
+Somut olaya gelince;
+Davacı vekili tarafından açılan, muhdesatın tespiti davasında, dahili davalı ... 'a mahkemenin gerekçeli kararının tebliğinde Tebligat Kanunu'nun 21. maddesi uyarınca bilgi alınan kişinin adının belirtilmesi gerektiği ancak yapılan tebligatlarda belirtilmediğinden tekrar gerekçeli karar dahili davalı ...'a 7201 sayılı Tebligat Kanunu ve Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümleri uyarınca yöntemine uygun biçimde tebliğ edilerek, temyiz süresinin beklendikten sonra yeniden temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın Yerel Mahkemeye GERİ ÇEVRİLMESİNE, eksiklik nedeniyle yargılamanın gereksiz yere uzamasının engellenmesi bakımından bir an önce tamamlanarak ve mahkeme hakimi tarafından bizzat kontrol edilerek yazı gereğinin yerine getirilmesine 01.03.2021 tarihinde oy birliğiyle karar verildi.
