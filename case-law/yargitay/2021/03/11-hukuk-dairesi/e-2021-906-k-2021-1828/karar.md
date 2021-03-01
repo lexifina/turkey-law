@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2021/906 E. , 2021/1828 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 6. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada Konya 2. Asliye Ticaret Mahkemesi’nce verilen 05.07.2019 tarih ve 2018/797 E.-2019/448 K. kararın davalı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin kabulüne dair Konya Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nce verilen 16.07.2020 tarih ve 2019/2018 E.-2020/965 K. sayılı kararın Yargıtayca incelenmesi davacılar vekili tarafından istenilmiş olup, davacılar vekili temyizden feragat ettiğini UYAP üzerinden gönderdiği 19.02.2021 tarihli dilekçesi ile Dairemize bildirmesi üzerine, dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Mahkemece verilen karar, davacılar vekilince temyiz edilmiş ise de, davacılar vekili tarafından ibraz edilen 19.02.2021 tarihli dilekçe ile temyiz isteminden feragat edilmiştir. Temyiz eden davacılar vekili tarafından ibraz edilen dosyada mevcut vekaletname örnekleri incelendiğinde vekile temyizden feragat etme yetkisinin tanınmış olduğu görülmüştür. HMK’nın 307. maddesine göre feragat, iki taraftan birinin netice-i talebinden vazgeçmesidir. Bu itibarla, davacılar vekilinin temyiz isteminin usulüne uygun bulunan feragat nedeniyle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz isteminin feragat nedeniyle REDDİNE, dava dosyasının Bölge Adliye Mahkemesine gönderilmesine, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 01.03.2021 tarihinde oybirliğiyle karar verildi.
