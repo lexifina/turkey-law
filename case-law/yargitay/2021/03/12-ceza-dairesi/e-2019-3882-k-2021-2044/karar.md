@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/3882 E. , 2021/2044 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacının tazminat talebinin kısmen kabülü ile 1.361.70 TL maddi, 3.500,00 TL manevi tazminatın gözaltına alınma tarihinden itibaren işletilecek yasal faizi ile davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan Tire 1. Asliye Ceza Mahkemesinin 2013/17 Esas – 2015/547 Karar sayılı ceza dosyası kapsamında, davacının Dolandırıcılık, Hırsızlık ve Konut Dokunulmazlığını İhlal suçlarından 22.12.2012-12.02.2013 tarihleri arasında 52 gün gözaltında ve tutuklu kaldığı, yapılan yargılama sonunda tüm suşlardan beraatine hükmedildiği, beraat hükmünün 08.07.2015 tarihinde kesinleştiği, tutuklama tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu anlaşılmakla;
+Davacının 5.000,00 TL maddi, 20.000,00 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faizi ile ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece 1.361.70 TL maddi, 3.500,00 TL manevi tazminatın gözaltına alınma tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya ödenmesine hükmedilmesinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin, davanın reddi gerektiğine, hükmedilen tazminat miktarının yüksek olduğuna, reddedilen kısım üzerinden davalı lehine vekalet ücreti ödenmesi gerektiğine ilişkin, davacı vekilinin, hükmedilen tazminat miktarının az olduğuna ilişkin tüm temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 01.03.2021 tarihinde oybirliğiyle karar verildi.
