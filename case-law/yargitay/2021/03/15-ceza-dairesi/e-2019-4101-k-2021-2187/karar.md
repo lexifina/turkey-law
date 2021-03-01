@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2019/4101 E. , 2021/2187 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 62, 52/2-4, 53/1-2-3. maddeleri uyarınca mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Uzlaştırma hükümlerinin uygulanması gerektiğinden bahisle dosyanın uzlaşma bürosuna gönderildiği ancak usulüne uygun uzlaşma teklifine rağmen tarafların uzlaşamadıkları belirlenerek yapılan incelemede;
+Sanığın, katılanı telefonla arayarak kendisini emniyet mensubu olarak tanıtıp vereceği hesap numarasına para göndermesini söylediği ve katılanın sanığın Ziraat Bankası hesabına 6300 TL para gönderdiği, sanığın bu şekilde dolandırıcılık suçunu işlediğinin iddia edildiği olayda;
+Sanığın aşamalarda değişmeyen savunması karşısında; katılan tarafından yatırılan paranın ne şekilde kim tarafından çekildiğinin, çekilen para ile ilgili sanıkla banka arasında yapıldığı beyan edilen görüşmenin ve içeriğinin ilgili bankadan sorularak görüşme kayıtlarının çözümlenmesi, sanığın ilgili kart ile ilgili kayıp ihbarı yapıp yapmadığının, sanığın kaybettiğini beyan ettiği banka kartının ne zaman alındığının, ilgili olduğu hesabın açılış nedeninin belirlenmesi, İşkur aracılığıyla herhangi bir ücret ödemesi yapılıp yapılmadığının tespiti, banka kartının aynı bankamatikten işlem görüp görmediği, bu banka kartı ile alışveriş yapılıp yapılmadığı tespit edilerek yapılmış ise kimin adresine fatura kesildiğinin, kargo ile teslim yapıldıysa hangi adrese teslim yapıldığının, başka kart çıkarılıp çıkarılmadığının belirlenmesi, katılanın suç tarihinde kullanımında olan ve arandığını belirttiği telefon numarası ile sanığın suç tarihinde kullandığı tespit edilen tüm GSM hatlarına ilişkin arayan, aranan numaralar ve baz istasyonlarını gösterir görüşme kayıtları getirtilip incelenerek tüm deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 01/03/2021 tarihinde oybirliğiyle karar verildi.
