@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2021/3504 E. , 2021/1965 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet, hükmün açıklanmasının geri bırakılması
+
+2797 sayılı Yargıtay Yasası'nın 6545 sayılı Yasa ile değişik 14. maddesindeki “Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır. Çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir” hükmü, 28.01.2020 tarih ve 31022 sayılı Resmi Gazete’de yayımlanarak 01.02.2020 tarihinde yürürlüğe giren Yargıtay Büyük Genel Kurulu'nun işbölümüne ilişkin 23.01.2020 tarih ve 2020/1 sayılı kararının Yargıtay Ceza Daireleri İş Bölümü Ortak Hükümlerin 8. maddesindeki “...itiraz yoluna tabi olan hükmün açıklanmasının geri bırakılması ve benzeri kararlar, diğer suçlarla birlikte temyiz edilmiş olsa bile görevli dairenin belirlenmesinde göz önünde bulundurulmaz" şeklindeki düzenlemeler uyarınca; iddianamedeki nitelemeye, hükmün konusuna, resmi belgede sahtecilik suçundan hükmün açıklanmasının geri bırakılmasına karar verilmesine ve temyizin kapsamına göre temyiz inceleme görevi Yüksek 15. Ceza Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesine, 01.03.2021 tarihinde oy birliği ile karar verildi.
