@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2020/758 E. , 2021/1842 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı Malatya 3. Asliye Hukuk Mahkemesi’nce verilen 17.07.2018 gün ve 2017/347-2018/488 sayılı hükmün Yargıtayca incelenmesinin davacı vekili tarafından istenmiş ise de 24/02/2021 tarihinde davacı vekili tarafından verilen temyizden vazgeçme dilekçesi de dikkate alınarak, dosyanın incelemesinin evrak üzerinde yapılmasına karar verildikten sonra temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+İstinaf Mahkemesince verilen karar, davacı vekilince temyiz edilmiş ise de, davacı vekili tarafından ibraz edilen 24.02.2021 havale tarihli dilekçe ile temyiz isteminden feragat edilmiştir. Temyiz eden davacı vekili tarafından ibraz edilen dosyada mevcut vekaletname örneği incelendiğinde vekile temyizden feragat etme yetkisinin tanınmış olduğu görülmüştür. HMK’nın 307. (HUMK’nın 91'inci) maddesine göre feragat, iki taraftan birinin netice-i talebinden vazgeçmesidir. Bu itibarla, davacı vekilinin temyiz isteminin usulüne uygun bulunan feragat nedeniyle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin feragat nedeniyle REDDİNE, HMK 372 maddesi uyarınca işlem yapılmak üzere dava dosyasının İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesi'ne gönderilmesine, ödediği peşin temyiz harcının isteği halinde temyiz eden davacıya iadesine, 01/03/2021 tarihinde oybirliğiyle karar verildi.
