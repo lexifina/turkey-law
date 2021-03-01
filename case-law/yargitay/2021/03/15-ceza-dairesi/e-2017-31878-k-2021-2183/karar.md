@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/31878 E. , 2021/2183 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, .... plakalı araçta 2000 paket bandrolsüz sigara ile yakalanması üzerine hakkında kaçakçılık suçundan işlem yapılarak olayda kullandığı... plakalı aracın 12/04/2012 tarihinde sanığa yediemin sıfatı ile teslim edildiği, Gaziantep 1. Asliye Ceza Mahkemesinin 2012/731 esas ve 2013/112 karar sayılı ilamı ile söz konusu aracın müsaderesine karar verilmesi üzerine Gaziantep Gümrük Müdürlüğünce sanığın mahkemeye bildirdiği adresine tebligat çıkartıldığı ancak tebligatın sanık adreste ismen bilinmediğinden tebliğ edilemediği ve sanığın muhafaza edilmek üzere kendisine teslim edilen otomobili idareye teslim etmeyerek güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda; sanık savunması, katılan vekili beyanı ve tüm dosya kapsamına göre; sanığın üzerine atılı suçu işleme kastı ile hareket ettiğine dair mahkumiyetine yeter, şüpheden uzak, kesin ve inandırıcı deliller elde edilemediği, atılı suçun sabit olmadığı gerekçelerine dayanan ve sanığın beraatine ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin, eksik inceleme ile hüküm verildiğine, mahkemenin sanığın cezalandırılmasına, katılan lehine vekalet ücretine hükmetmesi gerektiğinden kararı temyiz etme zaruretinin hasıl olduğuna ilişkin ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükmün ONANMASINA, 01/03/2021 tarihinde oybirliğiyle karar verildi.
