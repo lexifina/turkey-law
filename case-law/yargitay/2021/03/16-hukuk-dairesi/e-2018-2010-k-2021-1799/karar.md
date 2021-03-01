@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2018/2010 E. , 2021/1799 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : 3402 SY'NIN 41.MD.Sİ UYARINCA YÜZÖLÇÜM DÜZELTİLMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... İlçesi ... Köyü çalışma alanında bulunan 1145 parsel sayılı 2.620,00 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle, dava dışı ... adına tespit ve tescil edildikten sonra, 01.07.2013 tarihinde hibe nedeniyle taşınmazın 1/3 payı davacı ... adına, 2/3 payı davalı ... adına tapuda kayden intikal ettirilmiştir. Davacı ..., 3402 sayılı Kadastro Kanunu'nun 41. maddesi uyarınca teknik hataların düzeltilmesi talebinin Kadastro Müdürlüğünce reddedilmesi üzerine, kendisine ait taşınmazın tapu yüzölçümü ile hesap yüzölçümü arasında fark bulunduğunu ileri sürerek, teknik hatanın düzeltilmesi istemiyle dava açmış, yargılama sırasında davalı ... de davaya muvafakat etmiştir. Mahkemece yapılan yargılama sonunda davanın kabulüne, 1145 parsel sayılı taşınmazın yüzölçümünün 1.347,70 metrekare olarak düzeltilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 01.03.2021 gününde oybirliği ile karar verildi.
