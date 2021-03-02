@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2017/982 E. , 2021/1882 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Dava konusu parsellerle birlikte 105 ada 25 ve 106 ada 6 parsel sayılı taşınmazlar hakkında Develi (Kapatılan) Kadastro Mahkemesi' nin 2002/6 Esas sayılı dosyasıyla dava görülmekte iken, yargılama sırasında 105 ada 25 ve 106 ada 6 parsel sayılı hakkındaki davanın tefrik edildiği dosya içeriğinden anlaşılmakla; öncelikle ... (Kapatılan) Kadastro Mahkemesi' ne yazı yazılarak, taşınmazlar hakkındaki davanın tefrik edilerek hangi esasa kaydolunduğunun belirlenmesi, Develi (Kapatılan) Kadastro Mahkemesi’ nde dava sonuçlanmamış ise, ... Kadastro Mahkemesi’ ne devredildikten sonra hangi esasa kaydedildiği tespit edilmek suretiyle, dava derdest ise dosyanın onaylı bir örneğinin getirtilmesi, karara çıkmış ve kesinleşerek Tapu Sicil Müdürlüğüne devredilmiş ise dosya aslının Tapu Sicil Müdürlüğünden getirtilerek dosya arasına konulması,
+2- Davacı tarafın delil listesinde bildirilen 107 ada 198, 118 ada 21, 58 ve 137 parsel sayılı taşınmazların kadastro tespit tutanaklarının, varsa dayanaklarını oluşturan kayıtların ve taşınmazların tespitine ilişkin kadastro komisyon kararları ile tespitleri hükmen kesinleşmiş ise mahkeme kararları ile Yargıtay ilamlarının onaylı örneklerinin ve kadastro sonucu oluşan tapu kayıtlarının getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 02.03.2021 gününde oybirliğiyle karar verildi.
