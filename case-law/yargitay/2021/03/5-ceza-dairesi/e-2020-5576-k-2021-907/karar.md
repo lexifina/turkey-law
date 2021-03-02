@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2020/5576 E. , 2021/907 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sonunda, ... 6. Ağır Ceza Mahkemesiyle Mardin 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, dairemize gönderilen fiziki dosya ile UYAP'a yüklenen dosyanın farklı olduğu, temyiz formunun mahkemenin farklı bir dosyası üzerinden düzenlendiği ve bu dosyanın Dairemize gönderildiği, tebliğnamenin olumsuz yetki uyuşmazlığı çıkan asıl dosyaya uygun olarak düzenlenmediği anlaşılmakla; gereği için incelenmeyen dosyanın Yargıtay C.Başsavcılığına TEVDİNE 02/03/2021 tarihinde oybirliğiyle karar verildi.
