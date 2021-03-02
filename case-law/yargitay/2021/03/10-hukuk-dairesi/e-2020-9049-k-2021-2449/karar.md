@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2020/9049 E. , 2021/2449 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+İş kazası sonucunda sürekli işgöremezliğe uğrayan sigortalının maddi ve manevi zararlarının giderilmesi istemine ilişkin olan davanın yapılan yargılaması sonunda; ilâmda yazılı nedenlerle davanın kısmen kabulüne ilişkin hükmün süresi içinde temyizen incelenmesi davalılar avukatınca istenilmesi üzerine, dosya incelenerek, işin duruşmaya tâbi olduğu anlaşılmış ve duruşma için 16/02/2020 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü gelen olmadı, davacı adına da gelen olmadı. Tarafların yokluğunda duruşmaya başlanarak, temyiz isteğinin süresinde olduğu anlaşıldıktan sonra duruşmaya son verilerek aynı günde Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Mahkemece verilen 13/1/2019 tarihli kararın, davacı ve davalılar vekili tarafından temyiz edildiği; taraflar vekillerinin temyiz istemlerinden feragat ettiklerini beyan ettiği ve ilgili vekillerin vekaletnamesinde temyizden feragate dair yetkileri bulunduğu anlaşıldığından davacı ve davalılar vekillerinin temyiz taleplerinin feragat nedeniyle REDDİNE, yatırılan harcın istek halinde davalılara iadesine, 02/03/2021 gününde oybirliğiyle karar verildi.
