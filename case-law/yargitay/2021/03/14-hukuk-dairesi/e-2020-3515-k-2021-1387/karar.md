@@ -1,0 +1,17 @@
+14. Hukuk Dairesi 2020/3515 E. , 2021/1387 K.
+
+"İçtihat Metni" 14. Hukuk Dairesi
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kadastral parselin ihyası nedeniyle tapu iptali ve tescil davasından dolayı mahal mahkemesinden verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 12/11/2019 gün ve 2019/641 Esas, 2019/7634 Karar sayılı ilamı ile düzeltilerek onanmasına karar verilmişti. Süresi içinde davalı Adana ... vekili ve davalı ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içerisindeki bütün evrak incelenerek gereği düşünüldü:
+_ K A R A R _
+Dava ve birleştirilen dava, kadastral mülkiyet durumunun ihyasına yönelik tapu iptali ve tescil isteğine ilişkindir.
+Davacı- birleştirilen davada davacı Hazine vekili; ....Köyü 1172 (200) No'lu kök parselin içinde bulunduğu alanda Seyhan Belediyesi ile Adana Büyükşehir Belediyesi tarafından yapılan imar düzenlemelerinin idari yargı yerinde iptal edildiğini ileri sürerek, kadastral parselin ihyası ile Hazine adına tescilini istemiştir.
+Davalılar, davanın reddini savunmuşlardır.
+Mahkemece, dava ve birleştirilen davanın kabulüne dair verilen kararın temyizi üzerine Dairemizin 12.11.2019 tarih, 2019/641 Esas, 2019/7634 Karar sayılı ilamıyla hükmün düzeltilerek onanmasına karar verilmiştir.
+Davalı Adana ... vekili ve davalı ... Belediye Başkanlığı vekili karar düzeltme talebinde bulunmuşlardır.
+20 Şubat 2020 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 7221 sayılı Coğrafi Bilgi Sistemleri ile Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanunun 7. maddesiyle 3194 sayılı İmar Kanununun 18. maddesine yeni bir fıkra eklenmiştir.
+Eklenen bu hükme göre, 3194 sayılı Kanunun 18. maddesi kapsamında yapılmış imar uygulamalarının kesinleşmiş mahkeme kararlarıyla iptal edilmesi nedeniyle; davaya konu parselin imar planı kararları ile umumi ve kamu hizmetlerine ayrılan alanlara denk gelmesi veya iptal edilen uygulama ile tahsis ve tescil edilmiş parsellerde hak sahiplerince yapı yapılmış olması ve benzeri hukuki veya fiili imkânsızlıklar nedeniyle geri dönüşüm işlemleri yapılarak uygulama öncesi kök parsellere dönülemeyeceğinin parselasyon planlarını onaylamaya yetkili idarelerin onay merciince tespiti halinde, öncelikle davaya konu parselin hak sahiplerinin muvafakati alınmak kaydıyla uygulama sahası içerisinde idarece uygun bir yer tahsis edileceği veya anlaşma olmaması halinde davacı hak sahibinin kök parseldeki yeri dikkate alınarak uygulamadaki düzenleme ortaklık payı kesintisi düşüldükten sonraki taşınmazın rayiç bedeli üzerinden değerinin ödeneceği belirtilmiştir.
+3194 sayılı Yasaya eklenen bu hüküm gereğince dava konusu uyuşmazlığın, idareye başvuru yoluyla çözülmesi gerekmektedir. Bu nedenle davalı Adana ... vekili ve davalı ... Belediye Başkanlığı vekilinin karar düzeltme talebinin kabulü ile, Dairemizin 12.11.2019 tarih, 2019/641 Esas, 2019/7634 Karar sayılı düzelterek onama ilamının kaldırılmasına ve hükmün belirtilen gerekçe ile bozulmasına karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı Adana ... vekili ve davalı ... Belediye Başkanlığı vekilinin karar düzeltme isteminin kabulü ile, Dairemizin 12.11.2019 tarih, 2019/641 Esas, 2019/7634 Karar sayılı düzelterek onama ilamının KALDIRILMASINA, yukarıda belirtilen nedenlerle hükmün BOZULMASINA, karar düzeltme red harcı peşin alındığından yeniden alınmasına yer olmadığına, 02.03.2021 tarihinde oy birliği ile karar verildi.
