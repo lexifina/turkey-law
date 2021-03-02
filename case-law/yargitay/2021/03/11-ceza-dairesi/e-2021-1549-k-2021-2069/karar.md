@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2021/1549 E. , 2021/2069 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında resmi belgede sahtecilik suçundan açılan kamu davasında; suça konu psikoteknik değerlendirme raporlarından sadece müşteki ... hakkında düzenlenen raporun aslı ele geçirilmiş olup, diğer belgeler ise ele geçirilememiştir. Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu'nun 14.10.2008 tarihli ve 49/219 sayılı kararında da açıklandığı üzere; ceza yargılamasının amacı, somut gerçeğin ortaya çıkarılması olup bunun için başvurulan kanıtlama araçlarından biri de belgelerdir. Yargılama makamları suç isnadı nedeniyle oluşan uyuşmazlığı çözümlerken ele geçirilen ve kendiliğinden getirilen ya da iddia ve savunma doğrultusunda sunulan belgelerin güvenilirliğini de denetlemek durumundadırlar. Güvenilirliğin denetlenebilmesi için, belgenin aslının veya bunun olanaklı olmaması halinde de aslına uygunluğu yetkili makam veya kişilerce onaylanmış suretlerinin dosyaya konulması gerekir. Bu itibarla aslı ele geçmeyen belgelerin aldatma niteliğinin bulunup bulunmadığı belirlenemeyeceği gibi, fiili iğfalin de aldatma niteliğinin bulunduğunu göstermeyeceği cihetle ele geçirilemeyen, yok edildiği mağdur ve müşteki beyanları ile sabit olan psikoteknik değerlendirme raporları esas alınarak sanığın cezasından TCK'nin 43/ı maddesi uyarınca artırım yapılması,
+Yasaya aykırı, sanık müdafinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 02/03/2021 tarihinde oy birliği ile karar verildi.
