@@ -1,0 +1,15 @@
+19. Ceza Dairesi 2020/5087 E. , 2021/2247 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5187 Sayılı Kanuna Aykırılık
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi,gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+5187 sayılı Kanun'un "düzeltme ve cevap" başlıklı 14. maddesi "... düzeltme ve cevap yazısını; sorumlu müdür hiçbir düzeltme ve ekleme yapmaksızın, günlük süreli yayınlarda yazıyı aldığı tarihten itibaren en geç üç gün içinde, diğer süreli yayınlarda yazıyı aldığı tarihten itibaren üç günden sonraki ilk nüshada, ilgili yayının yer aldığı sayfa ve sütunlarda, aynı puntolarla ve aynı şekilde yayımlamak zorundadır..." hükmüyle, tekzip metinin yayınlanması usulünü göstermiştir.
+Adı geçen kanunun "düzeltme ve cevabın yayınlanmaması" başlıklı 18/1 maddesinde ise; "...Düzeltme ve cevabın yayımlanmasına ilişkin kesinleşmiş hâkim kararlarına uymayan sorumlu müdür ve sorumlu müdürün bağlı olduğu yetkili onmilyar liradan yüzellimilyar liraya kadar ağır para cezasıyla cezalandırılır. Ağır para cezası, bölgesel süreli yayınlarda yirmimilyar liradan, yaygın süreli yayınlarda ellimilyar liradan az olamaz.
+Sorumlu müdür ve sorumlu müdürün bağlı olduğu yetkili hakkında verilen ağır para cezasının ödenmesinden yayın sahibi, sorumlu müdür ve sorumlu müdürün bağlı olduğu yetkili ile birlikte müteselsilen sorumludur.
+Düzeltme ve cevap yazısının yayımlanmaması veya 14 üncü maddenin birinci fıkrasında belirtilen şartlara uyulmaksızın yayımlanması hallerinde hâkim ayrıca, masraflar yayın sahibi tarafından karşılanmak üzere, bu yazının tirajı yüzbinin üzerinde olan iki gazetede ilân şeklinde yayımlanmasına da karar verir...." hükümleriyle düzeltme ve cevap yazısının yayınlanmaması halinde verilecek cezaları göstermektedir.
+Davaya konu olan ve İstanbul 3. Sulh Ceza Hakimliği’nin 28/11/2014 tarih 2014/2703 D.İş sayılı kararı ile kesinleşen İstanbul 2. Sulh Ceza Hakimliği’nin 25/11/2014 tarih 2014/2027 D. İş sayılı kararında "...düzeltme ve cevap yazısının ...ilgili yayının yer aldığı sayfa ve sütunlarda aynı puntolarla ve aynı şekilde yayınlanmasına," şeklinde karar verilmesine rağmen, sanığın sabit olan "düzeltme metnini gereği gibi yayınlamamak" suçundan mahkumiyeti yerine, Mahkemece, sanığa yüklenen suçun unsurunun kesinleşmiş hakimlik kararına rağmen düzeltme ve cevap metninin usulüne uygun yayımlanmaması olduğu gözetilmeksizin düzeltme ve cevap metninin içeriği denetlenmek suretiyle sanığın beraatine karar verilmesi,
+Kanuna aykırı ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye uygun olarak, HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 02/03/2021 tarihinde oy birliğiyle karar verildi.
