@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2020/6388 E. , 2021/2443 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+...
+
+Dava, iş kazasında vefat eden sigortalının eş ve çocuklarının maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece, (kapatılan) 21. Hukuk Dairesinin bozma kararına uyularak yapılan yargılama neticesinde ilamında belirtilen gerekçelerle davanın kısmen kabul ve kısmen reddine karar verilmiştir.
+Hükmün davalılardan... Makine inşaat Turizm Oto. San. Tic. Ltd. Şti. vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosya kapsamından, davanın açıldığı İstanbul Anadolu 9. İş Mahkemesince yapılan inceleme neticesinde verilen 18/12/2013 tarih ve 2013/806 E.- 699 K. sayılı ilam ile taraflar arasında iş ilişkisi olduğu iddia ve ispat edilmediğinden iş mahkemesinin görevsizliği ile dosyanın Asliye Hukuk Mahkemesine gönderilmesine karar verildiği, kararın davacılar vekili tarafından temyiz edilmesi üzerine 21. Hukuk Dairesinin 12/05/2014 tarih ve 2014/7336 E.- 10526 K. sayılı ilamı ile görevsizlik kararının bozulduğu, bozmaya uyan Mahkemece davanın esası hakkında iş bu temyize konu 10/12/2019 tarihli kararın verilmiş olduğu anlaşılmıştır.
+6100 sayılı HMK'nun 373/4 maddesi; ''Yargıtay'ın bozma kararı üzerine İlk Derece Mahkemesince bozmaya uygun olarak karar verildiği takdirde, bu karar karşı temyiz yoluna başvurulabilir.'' hükmünü,
+Geçici 3/2 maddesi; "Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanunun 26.09.2004 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ila 454'üncü madde hükümlerinin uygulanmasına devam olunur. Bu kararlara ilişkin dosyalar Bölge Adliye Mahkemelerine gönderilemez.'' hükmünü içermektedir.
+Yukarıda açıklanan Yasa maddelerinin düzenleniş amacı, Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce verilen kararlara karşı Yargıtaya yapılmakta olan temyiz kanun yoluna başvurulmasını ve karar kesinleşinceye kadar iki dereceli kanun yolu denetiminin Yargıtay tarafından yapılmasını sağlamaktadır.
+Diğer bir anlatımla, Yargıtay'ın verdiği bozma kararları üzerine verilen kararların tekrar Yargıtay denetiminden geçmesi, başka bir deyişle Yargıtay kararının istinaf yolu ile denetlenmesinin önüne geçilmesi amaçlanmıştır.
+Somut uyuşmazlıkta, İstanbul Anadolu 9. İş Mahkemesinin görevli olduğu Yargıtay (kapatılan) 21. Hukuk Dairesi kararı ile belirlenmiş ve Yargıtay dosyadan elini çekmiştir. Bu aşamadan sonra, yetkili ve görevli mahkeme tarafından esasa ilişkin yargılama yapılıp, karar verilmiştir.
+Aleyhine kanun yoluna gidilen karar, İstanbul Anadolu 9. İş Mahkemesi'nin kararı olup, bu karar ile ilgili olarak Yargıtay'ın esas yönüyle herhangi bir denetimi söz konusu değildir.
+Bu itibarla, 10/12/2019 tarihinde verilen ve daha önce Yargıtay denetiminden geçmeyen kararın kanun yolu denetimi ''İstinaf'' olup, görevli merciinin İstanbul Bölge Adliye Mahkemesi olduğu anlaşıldığından, dosyanın İstanbul Bölge Adliye Mahkemesi'ne gönderilmek üzere ilk derece mahkemesine İADESİNE, 02/03/2021 gününde oybirliğiyle karar verildi.
