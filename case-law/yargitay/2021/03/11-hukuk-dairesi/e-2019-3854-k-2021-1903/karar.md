@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2019/3854 E. , 2021/1903 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 10. Asliye Ticaret Mahkemesi'nce verilen 26.04.2016 gün ve 2015/217 E. - 2016/264 K. sayılı kararı bozan Daire'nin 04.02.2019 gün ve 2019/31 E. - 2019/811 K. sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı asil, davalı tarafından aleyhine yürütülen icra takibinin yetkili icra dairesinde başlatılmadığını, yetkili icra dairesinin Uşak İcra Daireleri olması nedeniyle öncelikle yetki yönünden takibin yasal olmadığını, daha önce davalı şirketin Gediz acentesi olduğunu, kendisinden acenteliği sırasında açığa imzalı bono alındığını, acenteliği sona erince bononun iadesini istemesine rağmen davalı tarafından iade edilmediği gibi, üzerinin doldurularak takibe konulduğunu, aleyhine yürütülen takibe ayrıca itiraz da ettiğini, takibe konu bono nedeniyle herhangi bir borcunun bulunmadığını ileri sürerek, davalıya borçlu olmadığının tespiti ile takibin iptaline ve davacının % 40'dan aşağı olmamak üzere tazminata mahkum edilmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece davanın reddine dair verilen kararın davacı vekilince temyizi üzerine karar Dairemizce bozulmuştur.
+Bu kez davalı vekili karar düzeltme talebinde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 31,10 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 520,95 TL para cezasının karar düzeltilmesini isteyen davalıdan alınarak Hazine'ye gelir kaydedilmesine, 02.03.2021 tarihinde oybirliğiyle karar verildi.
