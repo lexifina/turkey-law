@@ -1,0 +1,12 @@
+9. Ceza Dairesi 2020/39 E. , 2021/968 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Görevi kötüye kullanma
+Hüküm : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+1-Sanıklar Mahmut ve Kaşif hakkında kurulan beraat hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükümleri usul ve kanuna uygun olduğundan yerinde görülmeyen katılan vekilinin temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+2-Sanık ... hakkında kurulan beraat hükmüne yönelik temyiz itirazlarının incelenmesinde ise;
+Adana Büyükşehir Belediye Başkan Vekili olarak görev yapan sanığın, 5216 sayılı Büyükşehir Belediyesi Kanunu'nun 18/i ve 22/1. maddelerine göre belediye personelini atama görev ve yetkisine dayanarak, 10/06/2008 tarihi itibariyle Sağlık ve Sosyal Hizmetler Daire Başkanı olarak görev yapan katılanı, 17/08/2010 tarihinde Sağlık Şube Müdürü kadrosuna atadığı, anılan işlemin 18/01/2011 tarihli mahkeme kararıyla iptal edilmesi üzerine, 01/03/2011 tarihinde Destek Hizmetleri Daire Başkanı kadrosuna atadığı, mevcut mahkeme ilâmına rağmen 07/04/2011 tarihinde katılanı tekrar Sağlık Şube Müdürü kadrosuna atadığı, bu atama işleminin de 21/10/2011 tarihli mahkeme kararıyla iptal edilmesi üzerine, 20/01/2012 tarihinde katılanı bu kez Sağlık İşleri Daire Başkanı kadrosuna atadığı, daha sonra 09/07/2012 tarihinde Sağlık Şube Müdürü kadrosuna atadığı, söz konusu atamaya karşı açılan dava üzerine 12/09/2012 tarihinde yürütmenin durdurulmasına karar verildiği ve 23/10/2012 tarihinde sanığın katılanı Sağlık İşleri Daire Başkanı kadrosuna atadığı, katılanın yoksun kaldığı maaş ve diğer özlük hakları kendisine iade edilmiş olsa da 2 yıl 2 aylık bir zaman diliminde atama kararlarına karşı defaten yargı yoluna başvurmak ve vekalet sözleşmesi gereğince avukatına ücret ödemek zorunda bırakıldığı, bu şekilde sürekli görev yerinin değiştirilerek katılanın mağduriyetine sebebiyet verildiği anlaşılmakla, sanığın eyleminin zincirleme şekilde icrai davranışla görevi kötüye kullanma suçunun tüm unsurlarını oluşturduğu gözetilmeden, dosya kapsamına ve oluşa uygun düşmeyen gerekçelerle yazılı şekilde beraatine karar verilmesi,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Kanun'un 8/1. maddesi de gözetilerek 1412 sayılı Ceza Muhakemeleri Usulü Kanun'unun 321. maddesi uyarınca BOZULMASINA, 02/03/2021 tarihinde oy birliğiyle karar verildi.
