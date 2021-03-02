@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2019/3981 E. , 2021/1889 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Mersin 3. Asliye Hukuk Mahkemesi'nce verilen 16.03.2018 gün ve 2014/531 - 2018/242 sayılı kararı bozan Daire'nin 12.06.2019 gün ve 2018/2773 - 2019/4359 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, davacı ile davalı şirketin yönetim kurulu başkanı ... arasında imzalanan 06.05.2005 tarihli sözleşme uyarınca davacının haftada ikişer saatten toplam 6 saat program yapacağının kararlaştırıldığını, sözleşmenin beyan değerinin 500.-YTL olduğunu, programın engellenmesi halinde 6 saatlik programın mahkemece verilecek cezasının ödeneceğinin kararlaştırıldığını, davalının davacıya program yaptırmaması nedeniyle sözleşmenin ifa edilemediğini ileri sürerek sözleşmenin aynen ifası ile fazlaya ilişkin haklarını saklı tutarak sözleşmeye aykırılık nedeni ile dava tarihine kadar oluşan 8.000.-TL zararın ihtar tarihinden itibaren işleyecek yasal faizi ile birlikte giderilmesini istemiş, 10.04.2013 tarihli ıslah dilekçesi ile dava değerini 91.800 TL’ye yükseltmiştir.
+Davalı davanın reddini savunmuştur.
+Mahkemece uyulan bozma ilamı sonrasında yapılan yargılamada iddia, savunma ve tüm dosya kapsamına göre davanın kısmen kabulüne dair verilen karar taraf vekillerinin temyizi üzerine Dairemizce bozulmuştur.
+Davacı vekili bu kez karar düzeltme talebinde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 31,10 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 520,95 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine'ye gelir kaydedilmesine, 02.03.2021 tarihinde oybirliğiyle karar verildi.
