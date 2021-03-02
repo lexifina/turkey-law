@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2020/1954 E. , 2021/1868 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Konya 2. Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 20.12.2018 tarih ve 2018/903-2018/859 sayılı kararın Yargıtayca incelenmesinin taraf vekilleri tarafından istenildiği ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı tarafa ait araç sürücüsünün kusurlu hareketi ile meydana gelen kazada davacının yaralandığını ileri sürerek, 100.000.-TL manevi tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece bozma ilamına uyularak yapılan yargılamaya göre; davalıya ait otobüsün yine davalının çalışanı olan sürücünün kusuruyla yaptığı kaza sonucunda otobüste yolcu olarak bulunan davacının 6 ayda iyileşecek şekilde yaralandığı, 5 gün hastanede yatarak tedavi gördüğü, yaralanma sonucunda % 19,2 oranında malul olduğu, olay nedeniyle davacının manevi zarara uğramış olduğunun kabulü gerektiği gerekçesiyle, manevi tazminatın mahiyeti ve davacının sosyal ve ekonomik durumu göz önüne alınarak davanın kısmen kabulü ile 20.000.-TL manevi tazminatın haksız fiil tarihi olan 29.01.2008'den itibaren işleyecek avans faiziyle birlikte davalıdan alınarak davacıya verilmesine, fazlaya ilişkin talebin reddine karar verilmiştir.
+Kararı, taraf vekilleri temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, taraf vekillerinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 1.024,65 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, aşağıda yazılı bakiye 14,90 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 02.03.2021 tarihinde oybirliğiyle karar verildi.
