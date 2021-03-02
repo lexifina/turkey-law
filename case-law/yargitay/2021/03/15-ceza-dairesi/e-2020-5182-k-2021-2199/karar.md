@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2020/5182 E. , 2021/2199 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+18/06/2013 tarihli duruşmada davaya katılan olarak kabulüne karar verilen ...'ın gerekçeli karar başlığında müşteki olarak yazılması mahallinde düzeltilebilir maddi hata olarak kabul edilmiştir.
+Sanığın, katılanın kurtarıcı ekipmanlı aracını kiralamak amacıyla aldığı ancak daha sonra kirasını ödemediği gibi aracıda teslim etmeyerek mal edindiği, sanığın savunmasında, aracı katılandan satın almak amacıyla aldığını ancak devrini vermediğinden katılana iade ettiğini ve suçlamaları kabul etmediği, sanığın aracı teslim ettiğine dair herhangi bir delil sunmadığı, bu suretle sanığın üzerine atılı güveni kötüye kullanma suçunu işlediği iddia edilen olayda, sanık savunması, katılan beyanı ve tüm dosya kapsamından, taraflar arasında kiralama sözleşmesinin bulunmadığı, dinlenen tanık ... olay tarihinde aracın bulunduğu otoparkta çalıştığını, katılanın çekiciyi otoparktan aldığını, tanık ... ise otoparkta teslim aldığı aracın arkasında kasa bulunmadığını çekici olarak kullanılan bir araç olduğunu, tanık .... ise aracın 2012 yılında sanığa ait dükkan önünde bir süre kaldığını ve patronu ...'nin talimatı ile ...'a teslim ettiğini beyan ettiği, Konya 3 İcra Dairesinin 2010/3392 esas sayılı dosya kapsamından ise dava konusu aracın katılanın borcundan dolayı haczedilerek satışa sunulduğu nazara alarak suçun sanık tarafından işlendiğinin sabit olmadığı gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, elde edilen delillerin mahkumiyete yeterli olmamasına, mahkemenin soruşturma sonunda oluşan inanç ve takdirine, hükmün gerekçesine göre katılan vekilinin hükme yönelik ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 02/03/2021 tarihinde oybirliğiyle karar verildi.
