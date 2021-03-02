@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/32220 E. , 2021/2217 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Sanığın özel belgede sahtecilik ve nitelikli dolandırıcılık suçlarından beraatine dair hükümler katılan vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Katılanın Vetimer şirketi Özel hastanesinin müdürü ve yetkili temsilcisi olduğu, sanığın ise bu hastanede doktor olarak görev yaptığı, sanığın katılan adına düzenlenip imzalanmış adi nitelikteki sahte borç belgesi ile Gaziantep 10.İcra dairesinde icra takibi başlatıp katılanın maaşına haciz konulmasını sağladığı iddia olunan olayda; sanığın ilgili hastaneden maaş alacağı olduğunu bu nedenle bu belgenin tarafına verildiğini, sahte olmadığını beyan etmesi, katılanın ise bu belgeye dayanan bir borcun olmadığını beyan etmesi karşısında gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından ilgili hastanenin sanığın çalıştığı dönemdeki muhasebe sorumlularının tespit edilerek beyanlarının alınması ile hastanenin o dönem defter ve kayıtlarından sanığın hastaneden maaş alacağı olup olmadığının varsa miktarının tespiti, sanığa maaşının düzenli ödenip ödenmediği, maaş alacağı konusunda sanık tarafından hastane /katılan aleyhine giriştiği başkaca takip olup olmadığının araştırılmasının ardından sanığın kastının ve hukuki durumunun takdir ve tayin edilmesi gerekirken eksik inceleme ve araştırma ile doğrudan kast yokluğu nedeni ile beraat hükmü kurulması,
+Kanuna aykırı olup, katılan vekilinin sübuta dair temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.'nun 321. maddesi uyarınca BOZULMASINA, 02/03/2021 tarihinde oybirliğiyle karar verildi.
