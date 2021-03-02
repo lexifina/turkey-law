@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2020/6401 E. , 2021/2471 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+...
+
+Dava, iş kazasından kaynaklanan maddi-manevi tazminat istemine ilişkindir.
+Mahkemece, bozmaya uyularak ilâmında belirtildiği şekilde davanın kısmen kabul, kısmen reddine karar verilmiştir.
+Hükmün, davalılar avukatları tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi uyarınca 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 434. maddesi ile ilgili 25.01.1985 gün ve 5/1 sayılı İçtihadı Birleştirme Kararı hükmü gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin ödenmemiş veya eksik ödenmiş olduğunun sonradan anlaşılması durumunda, karar veren hakim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde ödenmesi veya eksikliğin tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir.
+Somut olayda ise, davalı Güneş Sig. A.Ş. tarafından yatırılması gereken nispi temyiz harcının 3.415,50 TL olduğu, temyiz yoluna başvuran davalı Güneş Sig. A.Ş. vekili tarafından 08/06/2020 e-imza tarihli temyiz dilekçesi verilirken 54,40 TL maktu temyiz harcı, sonrasında mahkemece düzenlenen eksik harcın tamamlanmasına yönelik muhtıra gereğince 1.717,65 TL nispi temyiz harcı olmak üzere toplam 1.772,05 TL temyiz harcı yatırıldığı, alınması gereken temyiz harcında halen 1.643,45 TL eksiklik bulunduğu, bu 1.643,45 TL tutarındaki eksikliğin giderilmesine ilişkin mahkemece muhtıra düzenlenmediği anlaşılmaktadır.
+Böyle olunca, Hukuk Usulü Muhakemeleri Kanununun anılan maddesinde öngörülen prosedür işletildikten, şayet temyiz dilekçesinin reddi yönüne gidilirse anılan ret kararının hükmü temyiz eden davalı Güneş Sigorta A.Ş. vekiline tebliğ edilerek temyiz süresi geçtikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 02/03/2021 gününde oy birliğiyle karar verildi.
