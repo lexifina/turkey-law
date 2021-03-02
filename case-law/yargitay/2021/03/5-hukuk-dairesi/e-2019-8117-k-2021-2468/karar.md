@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2019/8117 E. , 2021/2468 K.
+
+"İçtihat Metni"MAHKEMESİ: ...Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 6. Hukuk Dairesinin istinaf isteminin esastan reddine dair kararı ile birlikte ... 3. Asliye Hukuk Mahkemesinin 2017/502 E. - 2019/28 K. sayılı kararının Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R -
+... Bölge Adliye Mahkemesi 6. Hukuk Dairesinin kararı, davalı vekiline 26/05/2020 tarihinde tebliğ edilmiş ise de; davalının 28/05/2020 tarihinde öldüğünün 29/05/2019 havale tarihli dilekçe ile davalı vekilince bildirildiği anlaşıldığından, ölümle de vekalet ilişkisi son bulduğundan, davalı mirasçılarına ... Bölge Adliye Mahkemesinin 13/05/2019 tarih ve 2015/2045-2225 sayılı kararının usulune uygun tebliğ edilerek, temyiz süresi de beklenildikten sonra,Birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 02/03/2021 gününde oybirliğiyle karar verildi.
