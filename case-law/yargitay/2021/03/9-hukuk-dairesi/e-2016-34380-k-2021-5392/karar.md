@@ -1,0 +1,26 @@
+9. Hukuk Dairesi 2016/34380 E. , 2021/5392 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalılar vekilleri tarafından istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin davalı nezdinde temizlik işlerinde çalıştığını, iş akdinin müvekkili tarafından haklı nedenle sona erdirildiğini, feshe bağlı alacaklar ile bir kısım işçilik alacaklarının gönderilen ihtarnameye rağmen ödenmediğini, bu nedenle fazlaya ilişkin haklar saklı tutulmak kaydıyla, faizi ile birlikte bir kısım işçilik alacaklarının davalılardan tahsilini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalılar tarafından davaya cevap verilmemiştir.
+Mahkeme Kararının Özeti ve Yargılama Süreci:
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, talep edilen bir kısım işçilik alacaklarının kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı davalılar vekilleri ayrı ayrı temyiz etmiştir.
+Gerekçe:
+1-Taraf ehliyeti, bir davada taraf olabilme yeteneğini ifade eder. Taraf ehliyeti, medeni (maddi) hukuktaki medeni haklardan yararlanma ehliyetinin usul hukukunda büründüğü şekil olarak anlaşılmalıdır Buna göre; medeni haklardan yararlanma ehliyeti bulunan her gerçek yada tüzel kişi davada taraf ehliyetine sahip kabul edilmelidir. Mülga 818 sayılı Borçlar Kanunu'nun 520 (6098 sayılı Türk Borçlar Kanunu'nun 620) ve devamı maddelerinde düzenlenen adi ortaklığın taraf ehliyeti yoktur. Bu nedenle, adi ortaklığa ilişkin davalarda, adi ortaklığı oluşturan kişilerin taraf olarak hep birlikte hareket etmeleri gerekir. Adi ortaklık tarafından açılacak davaların iştirak halinde mülkiyet hükümleri gereği bütün ortaklar tarafından birlikte açılması gerekir. Adi ortaklığa karşı açılacak davalar yönünden ise; ikili bir ayrım yapmak gerekecektir. Davanın konusu paradan başka bir şey ise davanın bütün ortaklara karşı birlikte açılması (mecburi dava arkadaşlığı), davanın konusu para ise; ortaklar bu borçtan müteselsil sorumlu bulunduklarından ortaklardan biri, bazıları yada tümüne karşı (ihtiyari dava arkadaşlığı) dava açılabilecektir. Zira 6098 sayılı Türk Borçlar Kanunu'nun 163. maddesi uyarınca "Alacaklı, borcun tamamının veya bir kısmının ifasını, dilerse borçluların hepsinden, dilerse yalnız birinden isteyebilir. Borçluların sorumluluğu, borcun tamamı ödeninceye kadar devam eder".
+Taraf ehliyeti, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 114/1-d maddesi gereğince dava şartlarından olup, taraflarca ileri sürülmese dahi, mahkemece re'sen nazara alınabilecektir.
+Sözleşme ve dava tarihinde yürürlükte bulunan 6098 sayılı Türk Borçlar Kanunu'nun 638. maddesine göre; ortaklık sözleşmesinde aksi kararlaştırılmadıkça adi ortaklar birlikte ya da temsilci vasıtasıyla üçüncü kişilere karşı deruhte etmiş oldukları borçlardan müteselsilen sorumlu olurlar. Bu hükme göre alacağa ilişkin bu davanın adi ortakların müteselsil sorumluluğuna dayalı olarak her birine karşı açılması mümkündür.
+Alacak istemli dava dilekçesinde, dava adi ortaklıklardan birine veya birkaçına karşı açılmış ise, Türk Borçlar Kanunu 163. maddesi uyarınca dava incelenmelidir. Ancak sadece adi ortaklık veya ortak girişim denmiş ve kişi gösterilmemiş ise “Hukuk Genel Kurulunun 08.10.2003 tarih, 2003/12-574-564 sayılı kararında vurgulandığı üzere ortak girişim iki veya daha fazla gerçek veya tüzel kişinin belli bir amaca ulaşmak için katkılarını birleştirdikleri bir ortaklık türü olup, bu ortaklığın tek başına tüzel kişiliği bulunmamaktadır.
+Dosya içeriğine göre dava, davalı Sağlık Bakanlığı ile davalı Asistan ... Tesis Yöneticiliği ve İşletmecilik Tic. Ltd. Şti.- Sinerji Katı Atık Yönetim Tem. Peyz. İnş. ve Tic. Ltd. Şti. olarak adi ortaklığa yöneltilmiş, dava dilekçesi adi ortaklık adına tebliğ edilerek yargılama yapılmıştır. Adi ortaklığa karşı açılmış olan dava, diğer ortakların tümüne karşı yöneltilmiş demektir. Bu durumda, adi ortaklığı oluşturan tüzel kişilerin ayrı ayrı davalı olarak gösterilmesi ve taraf teşkilinin sağlanması gereklidir. Bu sebeple davacı vekiline, adi ortaklığı oluşturan tüm ortakları davalı olarak göstermesi, dava dilekçesinin tebliği ve delillerin bildirilmesi için süre verilmeli ve taraf teşkili sağlanarak yargılamaya devam edilmelidir. Tüzel kişiliği olmadığı halde, adi ortaklık adına davetiye çıkartılması, dosyada taraf teşkili sağlanamadan işin esasına girilerek adi ortaklık aleyhine hüküm kurulması hatalı olup bozmayı gerektirmiştir.
+2-492 sayılı Harçlar Kanunu uyarınca harçtan muaf olmasına rağmen davalı Bakanlığa harç yükletilmesi ayrı bir bozma sebebidir.
+3-Ayrıca karar başlığında tüzel kişiliği bulunmayan ... Numune Eğitim ve Araştırma Hastanesinin davalı olarak gösterilmesi mahallinde düzeltilecek maddi hata niteliğinde olup bozma sebebi yapılmamıştır.
+SONUÇ:Temyiz olunan kararın, yukarıda yazılı nedenden dolayı BOZULMASINA, bozma sebebine göre davalılar vekillerinin sair temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan temyiz harcının istek halinde ilgililere iadesine, 02.03.2021 gününde oybirliği ile karar verildi.
