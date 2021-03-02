@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2019/629 E. , 2021/2093 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalı ... aleyhine takip yaptıkları, takibin semeresiz kaldığını, borçlunun alacaklılardan mal kaçırmak amacı ile dava konusu taşınmazı oğlu ...’e sattığını öne sürerek yapılan tasarrufun iptalini talep etmişlerdir.
+Mahkemenin, davanın kabulüne ilişin karar, dairemizin 26.12.2017 tarih 2017/1581 Esas 2017/12138 Karar sayılı ilamı ile borçlu adresinde yapılmış bir haciz olmadığı ve acız belgesinin de sunulmadığından, davanın ön koşul yokluğundan reddine karar verilmesi gerekirken hatalı değerlendirme ile yazılı şekilde karar verilmesinin usul ve yasaya aykırı olduğundan bahisle bozulmuş, bozmadan sonra mahkemece, davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dava İİK’nun 277 ve devamı maddelerine dayalı olarak açılan tasarrufun iptali istemine ilişkindir.
+Dava şartları, mahkemenin esası hakkında inceleme yapabilmesi için gerekli şartlar olup, (HMKnun 114) bu şartların var olup olmadığı davanın her aşamasında öncelikle ve resen incelenir. (HMK’nun 115). Bu genel dava şartlarının yanında yasada somut uyuşmazığa ilişkin özel dava
+şartları belirlemiş ise bu şartlarında HMK’nun 11.maddesi kapsamında araştırılması ve değerlendirilmesi gerekmektedir. HMK'nun 115/2.maddesinde açıkca belirtildiği gibi dava şartları noksanlığının giderilmesi mümkün ise bunun tamamlanması için süre verilir, bu süre içinde noksanlık giderilmemiş ise dava dava şartı noksanlığından red edilir. HMK’nun 115/3.maddesinde ise “dava şartı noksanlığı, mahkemece, davanın esasına girilmesinden önce fark edilmemiş, taraflarca ileri sürülmemiş ve fakat hüküm anında bu noksanlık giderilmişse, başlangıçtaki dava şartı noksanlığından ötürü, dava usulden reddedilemez.”
+Bozma ilâmında sonra davacı vekili tarafından ibraz edilen 05.06.2018 tarihli haciz tutanağı İİK’nun 105.maddesinde anlamında geçici aciz belgesi niteliğinde olduğundan, dava şartı noksanlığı tamamlanmıştır. HMK'nın 115/3 maddesi gereğince artık davanın esası incelenerek sonucuna göre bir karar vermek gerekirken bu eksikliğin giderildiği gözetilmeden usulden red kararı verilmesi doğru olmamış, hükmün bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 02/03/2021 gününde oybirliğiyle karar verildi.
