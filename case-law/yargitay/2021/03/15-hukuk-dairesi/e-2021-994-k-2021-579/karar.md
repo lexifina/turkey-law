@@ -1,0 +1,9 @@
+15. Hukuk Dairesi 2021/994 E. , 2021/579 K.
+
+"İçtihat Metni"MAHKEMESİ:...Bölge Adliye Mahkemesi 17. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı olan Bölge Adliye Mahkemesi Hukuk Dairesi’nce verilen kararın temyizen tetkiki davacı şirketler yetkilisi tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Karar, davacı şirketler yetkilisi ... tarafından temyiz edildikten sonra yine davacı şirketler yetkilisi ..., 30.01.2021 tarihli Uyap sisteminde güvenli elektronik imza ile imzalı dilekçesi ile davadan feragat etmiştir. Feragat, 6100 sayılı HMK'nun 311 nci madde hükmü uyarınca, kesin hüküm sonuçlarını doğurduğu gibi, aynı Kanun'un 309/2 nci maddesi uyarınca karşı tarafın kabulüne de bağlı bulunmamaktadır. Öte yandan, aynı Kanun'un 310 ncu maddesi uyarınca davadan feragat, karar kesinleşinceye kadar her aşamada mümkündür.28.07.2020 tarihinde yürürlüğe giren 7251 sayılı Kanun’un 29’uncu maddesi ile HMK’nın 310’uncu maddesine eklenen 3’üncü fıkraya göre, ‘‘Feragat veya kabul, dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı feragat veya kabul hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir'' hükmünü içermektedir.
+Bu itibarla, davacı şirketler yetkilisinin davadan feragatin az yukarıda açıklanan etkisi de gözetilerek davadan feragat iradesi doğrultusunda gerekli araştırma yapılarak bu husus ile ilgili ek karar verilebilmesi için dosyanın yerel mahkemesine gönderilmesine karar verilmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dava dosyasının ilk derece mahkemesine GÖNDERİLMESİNE, kararın bir örneğinin ... Bölge Adliye Mahkemesi 17. Hukuk Dairesi'ne bildirilmesine, 02.03.2021 tarihinde oy birliğiyle karar verildi.
