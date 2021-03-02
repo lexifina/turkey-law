@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2020/6586 E. , 2021/2480 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılarak üzerine pilon dikilip enerji nakil hattı geçirilen taşınmazın, pilon yeri bedeli ile irtifak hakkı karşılığının tahsili davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R -
+Mahkemece, bozma ilamına uyularak karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Davacı vekilinin tüm, davalı idareler vekillerinin sair temyiz itirazları bozma ile kesinleşen yönlere ilişkin olduğundan yerinde değildir.Şöyle ki;Dava konusu taşınmaz üzerindeki bedeli ödenen pilon yerlerinde davacı tapusunun iptali ile davalı idareler adına tesciline karar verilmemesi doğru olmadığı gibi taşınmaz üzerinden davalı idarelerce geçirilen enerji nakil hattının yüzölçümü ve davacı payına göre irtifak hakkı tescili gerekirken, yazılı şekilde karar verilmesi,Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının;
+1-3.bendinin ikinci ve üçüncü paragraflarının tümü ile hükümden çıkartılmasına, yerine (...'a ait 5686 m²'lik enerji nakil hattında davacının 120/29629 payı üzerinde davalı ... lehine irtifak tesisine, ...'a ait 13.136 m² enerji nakil hattında davacının 120/29629 payı üzerinde ... lehine irtifak tesisine) cümlesinin yazılmasına,
+2-Ayrı bir bendi olarak (fen bilirkişi ...'ın 27/06/2019 krokili raporunda p1 ve p2 harfiyle gösterilen toplam 70 m² ...'a ait pilon yerinde davacının 120/29629 payının iptali ile ... adına, p3 harfiyle gösterilen 144 m² pilon yerinde davacının 120/29629 payının iptali ile ... adına tesciline,) cümlesinin yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, davalı idarelerden peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, davacıdan peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 02/03/2021 gününde oybirliğiyle karar verildi.
