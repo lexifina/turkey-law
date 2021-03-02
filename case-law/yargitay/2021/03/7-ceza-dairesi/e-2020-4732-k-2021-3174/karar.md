@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2020/4732 E. , 2021/3174 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya aykırılık
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu'nun 24.01.2017 tarihli, 2016/7-65 Esas ve 2017/21 Karar sayılı ilamında; bir suçla karşılaştığında suça el koymak, önlemek, sanık ve suç delillerini tespit etmekle görevli ve yetkili olan polislerin, mesleki tecrübelerine ve içinde bulundukları durumdan çıkardıkları izlenime göre; elinde çuval ile görülen sanığın durumundan şüphelendikleri, oluşan bu makul sebep nedeniyle yanına gittikleri ve sanığı durdurdukları, basit bir inceleme ile suça konu eşyanın ele geçirildiği olayda arama kararına gerek olmadığı, dolayısıyla suçun delili ve konusunu oluşturan sigaraların ele geçirilip muhafaza altına alınmasının hukuka uygun olduğu ve hukuka aykırı bir delilden söz edilemeyeceği belirtilmiş olmakla;
+Suç tarihinde otogarda otobüsün bagajından 2 adet beyaz çuvalı alan sanıktan şüphelenilerek önleme araması kararı uyarınca çuvallarda yapılan aramada 800 paket bandrolsüz sigaranın ele geçirildiği olayda, sanık savunmasında sigaraları içmek ve hediye etmek için aldığını beyan etmiş ise de; sigaraların sayı itibariyle ticari miktar ve mahiyette olduğu ve kişisel kullanım miktarının üzerinde bulunduğu gözetilmeksizin sanığın mahkumiyeti yerine yazılı şekilde yerinde olmayan gerekçeyle beraatine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 02.03.2021 tarihinde oy birliğiyle karar verildi.
