@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2020/2559 E. , 2021/3764 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli yağma
+HÜKÜM : Mahkumiyet
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık ... müdafiinin temyiz isteminin suçun vasfına, cezanın alt sınırın üzerinde belirlenmesine, TCK’nın 150/2. maddesi ile uygulama yapılarak cezada indirim yapılması gerektiğine, suçun unsurlarının oluşmadığına yönelik olduğu belirlenerek, anılan sebeplere yönelik yapılan incelemede;
+Oluş ve dosya içeriğine göre, silahla, birden fazla kişi ile birlikte ve konutta yağma suçunu gerçekleştiren sanık hakkında suçun vasfında, cezanın alt sınırın üzerinde belirlenmesinde, TCK’nın 150/2. maddesi ile uygulama yapılmamasında herhangi bir isabetsizlik bulunmadığı anlaşılmıştır.
+Ayrıca dosyada CMK'nın 289. maddesinde sayılan hukuka kesin aykırılık hâllerinin herhangi birinin varlığı da tespit edilememiştir.
+Yapılan yargılamaya, dosya içeriğine göre, sanık hakkında yağma suçundan kurulan hükümde ileri sürülen temyiz sebebi yönünden bir isabetsizlik bulunmadığı anlaşılmakla, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, sanık ... müdafiinin yerinde görülmeyen TEMYİZ İSTEMİNİN ESASTAN REDDİ ile tebliğnameye uygun olarak HÜKMÜN ONANMASINA, hükmolunan cezanın miktarına ve hükmen tutuklu olarak geçirdiği süre göz önüne alınarak sanık ...’in bi hakkın TAHLİYESİNE, başka suçtan hükümlü veya tutuklu değilse derhal salıverilmesi için Gebze Cumhuriyet Başsavcılığına yazı yazılmasına, dosyanın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı’na İADESİ’NE, 03/03/2021 tarihinde oybirliğiyle karar verildi.
