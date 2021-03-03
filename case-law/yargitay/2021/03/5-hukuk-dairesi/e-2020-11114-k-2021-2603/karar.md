@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2020/11114 E. , 2021/2603 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın açılmamış sayılmasına dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı ... vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.Mahkemece davanın açılmamış sayılmasına karar verilmiş, hüküm davalı ... vekilince temyiz edilmiştir.Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre, davanın HMK'nun 150. maddesi uyarınca açılmamış sayılmasına karar verilmesinde bir isabetsizlik görülmemiştir. Ancak; Mahkemece davalı idarelerce bozma öncesi yatırılan bakiye karar harçlarının iadesine karar verilmemiş olması,Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, Gerekçeli kararın hüküm fıkrasına ayrı bir bent eklenerek (Davalı idarelerce yatırılan bakiye karar harçlarının talepleri halinde taraflarına iadesine,) cümlesinin yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 03/03/2021 gününde oybirliğiyle karar verildi.
