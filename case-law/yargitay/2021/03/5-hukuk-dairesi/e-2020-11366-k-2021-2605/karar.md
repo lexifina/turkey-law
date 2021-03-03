@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2020/11366 E. , 2021/2605 K.
+
+"İçtihat Metni"MAHKEMESİ: ...Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince istinaf isteminin davalı yönünden esastan reddine, davacı yönünden kabulü ile HMK'nun 353/1-b-2 maddesi uyarınca esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir. ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince uyulan bozma kararı gereğince inceleme ve işlem yapılarak istinaf başvurusunun davalı idare vekili yönünden esastan reddine, davacı vekili yönünden kabulüne karar verilmiş olup; hüküm, taraf vekillerince temyiz edilmiştir.Taraf vekillerinin temyiz itirazları bozma ile kesinleşen yönlere ilişkin olduğundan usul ve yasaya uygun olan hükmün HMK 370. maddesi gereğince ONANMASINA, davalı idareden aşağıda yazılı kalan harcın alınmasına, davacıdan peşin alınan temyiz ve taraflardan peşin alınan temyize başvurma harçlarının Hazineye irad kaydedilmesine, 03/03/2021 gününde oybirliğiyle karar verildi.
