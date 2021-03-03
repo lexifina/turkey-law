@@ -1,0 +1,12 @@
+16. Hukuk Dairesi 2021/1226 E. , 2021/1940 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TESCİL
+KANUN YOLU: TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ..., ... Köyü çalışma alanında bulunan ve 2005 yılında yapılan kadastro sırasında tespit harici bırakılan taşınmazın bir bölümü hakkında, irsen intikal, taksim, satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak, adına tescili istemiyle dava açmıştır. Mahkemece, "davanın, yasal hasım olan köy tüzel kişiliğine yöneltilmesi ve TMK'nın 714/4. ve 5. fıkralarında öngörülen yasal ilanların yapılması" gereğine değinilen bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, 08.01.2014 tarihli raporda (A) harfi ile gösterilen ve yüzölçümü 46,99 metrekare olan yerin davacıya ait 128 ada 1 parsel sayılı taşınmaza eklenmesi suretiyle davacı adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı Hazine tarafından temyiz edilmiştir.
+Dava, 4721 sayılı TMK'nın 713/1, 3402 sayılı Kadastro Kanunu'nun 14. ve 17. maddelerine dayalı olarak açılan tapusuz taşınmazın tescili istemine ilişkindir. Tescil davalarında TMK'nın 713/4. ve 5. fıkraları gereğince keşif sonucu elde edilen bilirkişinin rapor ve krokisine göre gerekli yerel ilanlar ve gazete ilanlarının yöntemine uygun bir biçimde yapılması, ilanın yapıldığı gazete ile ilan tutanaklarının dosya arasına konulması ve yasal 3 aylık itiraz süresinin dolmasının beklenilmesi gerektiği halde, usulüne uygun şekilde yasal ilanlar yaptırılmaksızın hüküm verilmesi cihetine gidildiği anlaşılmaktadır.
+Mahkemece, çekişmeli taşınmaz hakkında gazete aracılığıyla yaptırılan ilanda, dava konusu taşınmazın tescil harici alan olarak değil, 128 ada 1 parsel sayılı taşınmaz olarak ilan edildiği ve yapılan ilana taşınmazın krokisinin eklenmediği anlaşılmakta olup, bu haliyle yapılan ilanın usulüne uygun olmadığı ve taşınmazla ilgisi bulunan şahısların, davacı tarafından açılan davadan haberdar olması amacına hizmet etmeyeceği açık olduğundan, temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma sebebine göre sair nedenlerin incelenmesine şimdilik yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 03.03.2021 gününde oybirliğiyle karar verildi.
