@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2020/2115 E. , 2021/628 K.
+
+"İçtihat Metni"MAHKEMESİ:... Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı olan bölge adliye mahkemesi hukuk dairesince verilen kararın temyizen tetkiki davalı ... vekili ve katılma yoluyla davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu, gereği konuşulup düşünüldü.
+K A R A R -
+Davalının temyizi yönünden; Bölge Adliye Mahkemesi Hukuk Dairesi'nce davalının temyiz dilekçesinin süre yönünden reddine ilişkin verilen 16/05/2018 günlü 2016/1243 Esas-2018/102 sayılı ek karar yasaya uygun olduğundan bu karara yönelik temyiz itirazlarının reddi ile usul ve yasaya uygun olan ek kararın HMK 370. maddesi gereğince ONANMASINA,Katılma yolu ile temyiz talep eden davacının temyiz talebine gelince; 6100 sayılı HMK 366 madde yollaması ile 348. maddesi hükmü gereğince katılma yolu ile temyiz talebinin incelenebilmesi asıl temyiz talebinin esastan incelenebilmesi koşuluna bağlı olup, davacının istinaf talebinin süre yönünden reddi ile temyiz isteminin de reddedildiği bu halde davacının katılma yolu ile temyiz isteyemeyeceğinden temyiz talebinin REDDİNE, peşin alınan harcın istek halinde temyiz eden davacı ve davalı ...'ya iadesine, 6100 sayılı HMK 373. madde hükümleri gözetilerek dosyanın ilk derece mahkemesine, karardan bir örneğin ise bölge adliye mahkemesi hukuk dairesine gönderilmesine, 03.03.2021 gününde oy birliğiyle karar verildi.
