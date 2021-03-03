@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2020/513 E. , 2021/2186 K.
+
+"İçtihat Metni"
+Asıl davada davacı ...Ş., ... ile asıl davada davalı ..., birleşen davada davalılar ... Otomotiv İnşaat San ve Tic. Ltd. Şti., ... İnşaat Otomotiv San. Tic. A.Ş., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... asli müdahil ... Bankası A.Ş. aralarındaki dava hakkında İzmir 1. Asliye Hukuk Mahkemesinden verilen 11/12/2014 gün ve 1999/69-2014/585 sayılı hükmün Dairenin 18/06/2019 gün ve 2016/11583- 2019/7710 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde asıl davada davacı vekili ve birleşen davada davacı vekili ile birleşen davada davalı ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.'nın geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK.'nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 520,95'şer TL para cezasının asıl davada davacı ...Ş., birleşen davada davacı ... ve birleşen davada davalı ...'dan alınarak Hazineye gelir kaydettirilmesine ve aşağıda yazılı 61,40 TL fazla alınan tashihi karar peşin harcının karar düzeltme isteyen asıl davada davacı ...Ş. ve birleşen davada davacı ...'a geri verilmesine, ve aşağıda dökümü yazılı 31,10 TL kalan red harcının karar düzeltme isteyen birleşen davada
+davalı ...'dan alınmasına 03/03/2021 tarihinde oybirliğiyle karar verildi.
