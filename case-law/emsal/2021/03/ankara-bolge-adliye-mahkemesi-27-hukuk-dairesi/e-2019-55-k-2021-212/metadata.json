@@ -1,0 +1,14 @@
+{
+  "court": "Ankara Bölge Adliye Mahkemesi 27. Hukuk Dairesi",
+  "chamber_as_listed": "Ankara Bölge Adliye Mahkemesi 27. Hukuk Dairesi",
+  "esas_no": "2019/55",
+  "karar_no": "2021/212",
+  "decision_date": "2021-03-03",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=660094500",
+  "source_id": "660094500",
+  "source_sha256": "de432efb72349d953a0ff4ee8782f0f372da511b32c5d0105e43817f07abc0d3",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:660094500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
