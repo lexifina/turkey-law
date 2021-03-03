@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2019/4657 E. , 2021/1944 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Gaziantep 3. Asliye Hukuk Mahkemesi'nce verilen 20.02.2018 gün ve 2017/446 E. - 2018/93 K. sayılı kararı düzelterek onayan Daire'nin 20.05.2019 gün ve 2018/2645 E. - 2019/3940 K. sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, davalı adına tescilli Torku Zümrüt markasının, müvekkili şirket adına tescilli Zümrüt, Zümrüt Replay, Zümrüt Jest, Zümrüt Mola, Zümrüt Wings ve Zümrüt Clips markaları ile ayırt edilmeyecek derecede benzer olduğunu, davalının markasının tescil edildiği şekliyle değil de müvekkilinin ticaret unvanının asli unsuru olan Zümrüt ibaresini ön plana çıkararak kullandığını ileri sürerek, davalı adına tescilli 2010/87731 numaralı Torku Zümrüt markasının hükümsüzlüğüne, tecavüzün tespitine, men'ine, ürün ve ambalajlara el konulması ve imhasına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılamaya göre; Zümrüt ibaresinin esaslı unsur olarak davalı markasında yer aldığı ve hükümsüzlük koşullarının oluştuğu gerekçesiyle davanın kabulü ile davalı adına kayıtlı markanın hükümsüzlüğüne, davalının markayı düz yazı şeklinde kullanımı nedeniyle tecavüzün önlenmesine dair verilen karar taraf vekillerinin temyiz istemi üzerine Dairemizce düzeltilerek onanmıştır.
+Bu kez davalı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 31,10 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 520,95 TL para cezasının karar düzeltilmesini isteyen davalıdan alınarak Hazine'ye gelir kaydedilmesine, 03.03.2021 tarihinde oybirliğiyle karar verildi.
