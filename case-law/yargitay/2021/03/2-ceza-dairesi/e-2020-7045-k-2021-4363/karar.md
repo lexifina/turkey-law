@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2020/7045 E. , 2021/4363 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydında yer alan ve tekerrüre esas alınan Bakırköy 10. Asliye Ceza Mahkemesinin 22/05/2009 gün ve 2008/149 Esas – 2009/349 Karar sayılı ilamı ile ilgili aynı mahkemenin 15/03/2017 gün ve 2008/149 Esas – 2009/349 Karar sayılı ek kararı ile uzlaşmanın gerçekleşmesi nedeniyle kamu davasının düşürülmesine karar verildiği bu nedenle tekerrüre esas alınamayacağı, ancak sanığa ait adli sicil kaydındaki 5237 sayılı TCK'nın 142/1-b maddesi uyarınca verilmiş 2 yıl hapis cezasını içeren Balıkesir 2. Asliye Ceza Mahkemesinin 04/11/2010 gün ve 2007/1081 Esas - 2010/659 Karar sayılı ilamının tekerrüre esas olduğu ve bu mahkumiyet hükmünün tekerrüre esas alınmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK’nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından 5237 sayılı TCK'nın 58. maddesinin uygulanmasına ilişkin bölümün çıkarılmasına ve yerine '' Balıkesir 2. Asliye Ceza Mahkemesinin 04/11/2010 gün ve 2007/1081 Esas - 2010/659 Karar sayılı ilamının tekerrüre esas alınarak sanık hakkında mükerrirlere özgü infaz rejiminin ve buna bağlı olarak denetimli serbestlik tedbirinin uygulanmasına karar verilmesi'' ibaresinin eklenmesine karar verilmek suretiyle, diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 03/03/2021 gününde oybirliğiyle karar verildi.
