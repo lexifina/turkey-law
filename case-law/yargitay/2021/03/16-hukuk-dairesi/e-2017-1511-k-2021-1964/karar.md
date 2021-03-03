@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2017/1511 E. , 2021/1964 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, ... İlçesi ... Köyü çalışma alanında bulunan 1041 parsel sayılı 534.00 metrekare yüzölçümündeki taşınmaz, devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu belirtilerek, Hazine adına tespit edildikten sonra, davalının itirazı Kadastro Komisyonunca kabul edilerek taşınmazın davalı ... adına tesciline karar verilmiştir. Davacı Hazine, çekişmeli taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğunu belirterek tapu iptali ve adına tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda mahkemenin görevsizliğine, dosyanın görevli Erdemli Kadastro Mahkemesine gönderilmesine karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere göre, yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 03.03.2021 gününde oybirliği ile karar verildi.
