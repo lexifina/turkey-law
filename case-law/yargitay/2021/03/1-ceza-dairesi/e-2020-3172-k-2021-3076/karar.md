@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2020/3172 E. , 2021/3076 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürme
+HÜKÜMLER :Maktulü kasten öldürme suçundan, TCK 81, 29, 62, 53, 58, 63. maddeleri uygulanmak suretiyle 10 yıl hapis cezası ile mahkumiyetine dair; Konya 1. Ağır Ceza Mahkemesinin 11.06.2019 tarih, 2018/376 E. 2019/295 Karar sayılı kararı ile bu karara yönelik istinaf başvurusu üzerine hükmün kaldırılarak, TCK 81, 29, 62, 53, 63. maddeleri uygulanmak suretiyle 13 yıl 4 ay hapis cezası ile mahkumiyetine dair Konya Bölge Adliye Mahkemesi 1. Ceza Dairesi'nin 26/09/2019 tarih, 2019/1741 E. 2019/1760 K. sayılı kararı.
+
+TÜRK MİLLETİ ADINA
+
+Konya Bölge Adliye Mahkemesi 1. Ceza Dairesi'nin 26/09/2019 tarih, 2019/1741 E. 2019/1760 K. sayılı kararının, sanık müdafileri, katılanlar vekili, Bölge Adliye Cumhuriyet Savcısı tarafından 5271 sayılı CMK'nin 291. maddesinde belirtilen süre içinde temyiz edildiği anlaşılmıştır.
+Gereği görüşülüp düşünüldü;
+Hükmolunan cezanın miktarı ve türü gözetildiğinde, 5271 sayılı CMK'nin 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları, miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanık müdafilerinin 6136 sayılı kanuna muhalefet suçuna yönelik temyiz isteminin 5271 sayılı CMK'nin 298/1. maddesi uyarınca REDDİNE,
+Konya Bölge Adliye Mahkemesi 1. Ceza Dairesi'nin, duruşma açmak suretiyle yaptığı inceleme sonucu verdiği 26/09/2019 tarih, 2019/1741 E. 2019/1760 K. sayılı kararında bir isabetsizlik görülmemiş olduğundan, sanık müdafilerinin kasta, sanık hakkında meşru müdafaa hükümlerinin uygulanması gerektiğine, katılanlar vekilinin; vasfa, sanık hakkında haksız tahrik hükümlerinin uygulanmaması gerektiğine, Bölge Adliye Cumhuriyet Savcısının; sanık hakkında ilk derece mahkemesince uygulanan haksız tahrik oranının hukuka uygun olduğuna ilişkin ve yerinde görülmeyen temyiz sebeplerinin reddiyle, 5271 sayılı CMK’nin 302/1. maddesi uyarınca TEMYİZ İSTEMLERİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, hükmolunan ceza miktarları ve tutuklulukta geçen süreler göz önüne alındığında sanık müdafilerinin tahliye taleplerinin REDDİNE,
+Dosyanın, 28.02.2019 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 7165 sayılı Kanun'un 8. maddesi ile değişik CMK’nin 304/1. maddesi uyarınca "Konya 1. Ağır Ceza Mahkemesine", Yargıtay ilamının bir örneğinin ise "Konya Bölge Adliye Mahkemesi 1.Ceza Dairesine" gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03/03/2021 gününde tebliğnamedeki düşünceye uygun olarak oy birliği ile karar verildi.
