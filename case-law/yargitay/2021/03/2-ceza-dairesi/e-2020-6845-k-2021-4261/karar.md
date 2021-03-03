@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2020/6845 E. , 2021/4261 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Konut dokunulmazlığını bozma, hakaret
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+I) Sanık hakkında hakaret suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA,
+II) Sanık hakkında konut dokunulmazlığını bozma suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının konut dokunulmazlığını bozma suçu bakımından uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanık hakkında müştekiye yönelik hakaret, tehdit, mala zarar verme ve konut dokunulmazlığını bozma suçlarından kamu davası açıldığı, mahkemece 17/02/2015 tarihinde hakaret, tehdit ve mala zarar verme suçlarından şikayetten vazgeçme nedeniyle düşme, konut dokunulmazlığını bozma suçundan ise hükmün açıklanmasının geri bırakılması kararı verildiği, ihbar üzerine konut dokunulmazlığını bozma suçu bakımından hükmün açıklandığı belirlenmekle; suç tarihinde uzlaşma kapsamında olmayan TCK'nın 151/1. maddesinde düzenlenen mala zarar verme suçu ile uzlaşma kapsamında olan konut dokunulmazlığını bozma suçunun birlikte işlenmesi nedeniyle uzlaşma hükümlerinin uygulanamayacağı ve soruşturma aşamasında şikayetçiye yapılan uzlaşma teklifinin geçersiz olduğunun anlaşılması karşısında, hükümden sonra 02/12/2016 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 34. maddesi ile değişik CMK’nın 253. maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, CMK’nın 253/3. fıkrasında yer alan “etkin pişmanlık hükümlerine yer verilen suçlar” ibaresi madde metininden çıkarılmakla TCK’nın 151. maddesinde düzenlenen mala zarar verme suçunun da uzlaşma kapsamına alındığı ve aynı fıkranın ikinci cümlesinin uygulanma imkanının ortadan kalktığı nazara alınarak, konut dokunulmazlığını bozma suçundan uzlaştırma işlemi yapılıp sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı isteme aykırı olarak BOZULMASINA, 03/03/2021 tarihinde oybirliğiyle karar verildi.
