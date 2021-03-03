@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/38339 E. , 2021/2321 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılan kurum ile yüklenici Merit Tercüme Taahhüt Sosyal Hizmetler Ltd. Şti. arasında imzalanan sözleşme ile yüklenici firmanın, koli, kargo ve diğer gönderilerin sevk ve dağıtım hizmetini üstlendiği, yüklenici firmada dağıtıcı olarak çalışan sanığın görevli bulunduğu Mayıs, Haziran ve Temmuz aylarına ait, PTT dağıtıcısı sıfatı ile alıcılardan tahsil ettiği toplam 970 TL ve 328 TL tutarındaki ödeme bedeli ve gönderici ücretlerini idareye teslim etmeden iş yerinden ayrıldığı ve bir daha işe gelmediği bu suretle hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia olunan olayda; sanık savunması, tanık beyanları, katılan kurum belgeleri, tutanakları, bilirkişi raporları ile dosya kapsamından, bilirkişi raporlarına göre PTT cihet listelerinde çok sayıda mükerrer yazı ve bilgilerde hata bulunduğu, 970 TL lik ödeme şartlı ücrette mükerrer barkotların olduğu, cihet listeleri ve mevcut belgeler üzerinden sanığın zimmet ve uhdesinde para bulunduğunun kesin olarak tespit edilemediği gerekçesiyle sanığın üzerine atılı suçun işlendiğine dair yeterli delil bulunmadığına yönelik mahkemece verilen beraat hükmünde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılama sonunda, isnat edilen suçun işlendiğine dair yeterli delil bulunmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin beraat hükmünün kanuna aykırı olduğuna ve eylemin suç teşkil ettiğine, eksik incelemeye, delillerin takdirine ilişkin temyiz itirazlarının reddiyle hükmün ONANMASINA, 03/03/2021 gününde oy birliğiyle karar verildi.
