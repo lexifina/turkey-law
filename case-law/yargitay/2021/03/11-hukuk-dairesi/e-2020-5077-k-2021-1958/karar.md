@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2020/5077 E. , 2021/1958 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Antalya 4. Asliye Hukuk Mahkemesi'nce verilen 02.12.2016 gün ve 2014/473 - 2016/357 sayılı kararı onayan Daire'nin 07.02.2019 gün ve 2017/5550 -2019/747 sayılı kararı aleyhinde asıl davada davacılar vekili ile birleşen davada davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Dosyanın heyetçe yapılan incelemesinde, Daire'nin onama ilamının asıl dava davacılarından ... mirasçıları vekiline tebliğ edilmesine yönelik geri çevirme kararı üzerine ... mirasçıları vekili tarafından verilen karar düzeltme dilekçesinde davacı ...'ın vefat ettiği ve mirasçılarına tebligat yapılması gerektiği bildirilmiş olup, UYAP'tan alınan nüfus kayıt örneğinden asıl dava davacılarından ...'ın 23/10/2017 tarihinde vefat ettiği anlaşılmıştır. Dairemiz onama ilamı davacı müteveffa ... vekili Av....'a 11/03/2019 tarihinde tebliğ edildiği ve vekil tarafından 25/03/2019 tarihli karar düzeltme dilekçesi verildiği halde müteveffa ... mirasçılarına ait vekaletnamenin sunulmadığı görülmüştür.
+Bu itibarla, asıl dava davacısı müteveffa ... adına da karar düzeltme dilekçesi sunun Av. ...'ın ... mirasçılarına ait vekaletnamesini dosyaya sunması, aksi halde Dairemiz onama ilamının asıl dava davacısı müteveffa ... mirasçılarına tebliğ edilerek, yasal karar düzeltme süresinin geçmesi beklenip iade edilmek üzere dosyanın mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan gerekçelerle dosyanın mahalline GERİ ÇEVRİLMESİNE, 03.03.2021 tarihinde oybirliğiyle karar verildi.
