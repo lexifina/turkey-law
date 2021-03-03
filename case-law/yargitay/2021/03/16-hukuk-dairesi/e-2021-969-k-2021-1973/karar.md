@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2021/969 E. , 2021/1973 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Çekişmeli 719 parsel sayılı taşınmazın kadastro tespitinin tapu kaydına dayalı olarak 1984 yılında yapılıp, 13.02.1998 tarihinde kesinleştiği dosya kapsamından anlaşılmaktadır. Davacı; çekişmeli taşınmaza revizyon gören tapu kaydındaki ... hissesini kadastro tespit tarihinden sonra 1985 yılında tapuda devir aldığını öne sürerek, daha sonra oluşan tapu kaydında malik olarak görünen davalılara karşı tapu kaydının iptali ile kendi adına tescili istemiyle eldeki davayı açmıştır. Ancak açılan davanın kadastro tespitinden sonraki hukuki nedene dayalı olduğu açık olmakla, verilen kararı inceleme görevi davanın belirtilen niteliğine göre, Yargıtay Birinci Başkanlık Kurulu'nun 23.01.2020 tarih ve 1 sayılı kararı ile kabul edilen Hukuk Dairelerine ilişkin iş bölümü uyarınca temyiz incelemesi Yargıtay 1. Hukuk Dairesine ait bulunmaktadır. Bu nedenle dosyanın anılan Daire Başkanlığı'na GÖNDERİLMESİNE, 03.03.2021 gününde oybirliğiyle karar verildi.
