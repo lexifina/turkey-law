@@ -1,0 +1,11 @@
+9. Ceza Dairesi 2020/7470 E. , 2021/1055 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Görevi kötüye kullanma
+Hüküm : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Sanıklar hakkında görevi kötüye kullanma suçundan cezalandırılmaları için kamu davası açıldığı, katılan kurum tarafından açılan soruşturma neticesi sanıklar hakkında Aydın MYO kantini, Bozdoğan MYO kantini, İsabeyli Kampüsü İİBF kantini ayakkabı tamirhanesi kiralama ihalesiyle Merkez Kampüs alanındaki zeytin ağaçları mahsul satışına ilişkin düzenlenen ihalelerde iç denetim raporuna göre sanıkların Yasa'ya aykırı ihale yapmaları nedeniyle kurumu zarara uğrattıkları iddiasıyla ihale şube müdürü olan sanık ... ile ihale komisyon üyesi olan sanık ... hakkında lüzumu muhakeme kararı ile görevi kötüye kullanma suçunda dava açıldığı, yapılan yargılamada karar dayanak yapılan Sayıştay 2. Dairesi'nin 11/02/2014 Tarih ve 35181 Karar sayılı ilamının Aydın MYO kantini ile Nazilli İİBF Kantininin kiraya verilmesine ilişkin olduğu anlaşılmakla, dosyanın kül halinde Sayıştay emekli uzman denetçilerinden oluşturulacak üç kişilik bilirkişi heyetine tevdi edilerek yargılama konusu olay hakkında sanıklara atfedilen kamu zararına neden olduğu iddia edilen eylemlerinin tek tek irdelenerek yapılan işlemlerde 5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanununa aykırı bir husus bulunup bulunmadığı ile yapılan 4734 sayılı Kamu İhale Kanununa aykırılık teşkil eden bir yön olup olmadığı varsa sanıkların norma aykırı davranışları neticesinde kamu zararı veya kişi mağduriyeti ya da kişilere haksız kazanç sağlama şeklindeki objektif cezalandırma koşullarının gerçekleşip gerçekleşmediği hususlarında ayrıntılı ve denetime elverişli olacak biçimde rapor aldırılmasından sonra suç vasfının belirlenerek sonucuna göre sanıkların hukuki durumlarının takdir ve tayini yerine eksik inceleme ile yazılı şekilde hükümler kurulması,
+Kabule göre de;
+Beraat eden ve kendisini vekille temsil ettiren sanıklar lehine hükmolunan maktu vekalet ücretinin Hazine yerine katılandan alınmasına hükmedilmesi,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321 maddesi uyarınca BOZULMASINA, 03/03/2021 tarihinde oy birliğiyle karar verildi.
