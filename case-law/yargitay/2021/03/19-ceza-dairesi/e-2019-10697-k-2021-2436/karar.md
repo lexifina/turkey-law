@@ -1,0 +1,17 @@
+19. Ceza Dairesi 2019/10697 E. , 2021/2436 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre;
+I-Sanık ... hakkında kurulan mahkumiyet hükmüne yönelik incelemede;
+Sanıkların çalıştığı yolcu otobüsünde arama kararına istinaden yapılan aramada bagajdaki bidonların içerisinden toplamda 100 litre gümrük kaçağı motorin ele geçirilmesi şeklinde gerçekleşen olayda;
+Otobüste çalışan sanık ...'ın muavin, diğer sanık ...'nın şoför olarak görev yapmış olması, sanık ...'ın gümrük kaçağı motorinleri şoför olan diğer sanığın traktöründe kullanmak üzere satın aldığını savunması, diğer sanık ...'nın ise bu savunmayı doğrulaması karşısında muavin olan sanığın suçtan menafaat sağlayamayacağı da dikkate alınarak her türlü şüpheden uzak, kesin ve mahkumiyete yeter derecede delil elde edilemediğinden sanık ...'ın beraatına karar verilmesi gerektiğinin gözetilmemesi,
+II-Sanık ... (KEKELİ) hakkında kurulan mahkumiyet hükmüne yönelik incelemede; başkaca nedenler yerinde görülmemiştir.
+Ancak,
+1-Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanunun 61. maddesi ile 5607 sayılı Yasa'nın 3/22. maddesine eklenen "Eşyanın değerinin hafif olması halinde verilecek cezalar yarısına kadar, pek hafif olması halinde ise üçte birine kadar indirilir." şeklindeki düzenlemenin sanık lehine hükümler içerdiği, yine aynı Yasa’nın 62.maddesi ile değiştirilen 5607 sayılı Yasa'nın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, 5237 sayılı TCK'nin 7. maddesi ve 7242 sayılı Yasa’nın 63. maddesi ile 5607 sayılı Yasa'ya eklenen geçici 12. maddenin 2. fıkrası mucibince ilgili hükümlerin uygulanma koşullarının bulunup bulunmadığı araştırılarak sonucuna göre sanığın hukuki durumunun yerel mahkemece yeniden değerlendirilmesi zorunluluğu,
+2-CMK'nin 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesine engel hali bulunmayan sanığın talimatla alınan savunmasında hakkında hükmün açıklanmasının geri bırakılmasına karar verilmesini talep ettiği ancak talimat ekinde KEMT varakasının olmadığı, hatta esas dosya kapsamında KEMT varakası bulunmadığından kamu zararından sanığın haberdar olmadığı nazara alınarak, dava konusu gümrük kaçağı akaryakıta yönelik KEMT varakası temin edilip, Gümrük İdaresince hesaplanan "eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplam tutarı olan miktarın kamu zararı olduğunun sanığa bildirilmesi ve sonucuna göre gerektiğinde Ceza Muhakemesi Kanunu'nun 231/9. maddesi de gözetilerek bir karar verilmesi gerekirken, zararın karşılanmadığı gerekçesiyle hükmün açıklanmasının geriye bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanık ... (KEKELİ)'nin ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKÜMLERİN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 03/03/2021 tarihinde oy birliğiyle karar verildi.
