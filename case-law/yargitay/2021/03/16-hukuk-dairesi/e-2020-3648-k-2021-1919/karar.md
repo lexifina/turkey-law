@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2020/3648 E. , 2021/1919 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sonucu, ... İlçesi ... Köyü 152 ada 15 parsel sayılı taşınmaz tarla vasfıyla ve beyanlar hanesine taşınmazın 2/B vasfıyla orman sınırları dışarısına çıkarıldığı, tamamı Melen İçme Suyu Havzasında kaldığı, üzerindeki fındık ağaçlarının davalı ...'ya ait olduğu ve 1994 yılından beri kullanımında olduğu şerhi verilerek davalı Hazine adına tespit ve tescil edilmiştir. Davacı ... İdaresi, çekişmeli taşınmaz kesinleşen orman sınırları içerisinde bulunmasına rağmen, sehven kullanım kadastrosuna konu edilerek davalı gerçek kişiler yararına kullanıcı şerhi verildiğini ileri sürerek beyanlar hanesindeki kullanıcı şerhinin terkini ve taşınmazın vasfının orman olarak düzeltilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda, çekişmeli 152 ada 15 parsel sayılı taşınmazın orman sayılan yerlerden olduğunun tespiti ile taşınmazın beyanlar hanesinde yazılı bulunan 2/B şerhi ile muhdesat bilgileri hanesindeki zilyetlik şerhlerinin kaldırılarak orman vasfı ile Hazine adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından yargılama giderleri ve vekalet ücreti yönünden temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 03.03.2021 gününde oybirliği ile karar verildi.
