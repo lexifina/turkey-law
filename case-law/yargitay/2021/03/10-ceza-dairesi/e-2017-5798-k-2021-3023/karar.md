@@ -1,0 +1,22 @@
+10. Ceza Dairesi 2017/5798 E. , 2021/3023 K.
+
+"İçtihat Metni"
+Mahkeme : ANKARA 5. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu veya uyarıcı madde ticareti yapma
+Hüküm : Mahkûmiyet (tüm sanıklar hakkında)
+
+Dairemizin 2020/9593 esasında kayıtlı, Ceyhan 2. Ağır Ceza Mahkemesi'nin 31/03/2015 tarih - 2013/89 esas ve 2015/43 karar sayılı dosyası ilgisi nedeniyle bu dosya ile birlikte incelenmiştir.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+1)Sanıklar ... ve ...hakkında verilen mahkumiyet hükümlerinin incelenmesinde;
+Tekerrüre esas sabıkası bulunan sanık ... hakkında TCK'nın 58. maddesi uyarınca tekerrür hükümlerinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemlerin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemlere uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1)Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi ve 7242 sayılı Kanunla yapılan değişiklikler nedeniyle, bu maddenin uygulanması açısından sanıkların durumunun yeniden belirlenmesinde zorunluluk bulunması,
+2)Ankara Kriminal Polis Laboratuvarı Müdürlüğü'nce suça konu uyuşturucu maddelerden alınan tanık numunelerin de müsadere edilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanıklar müdafileri ve sanık ...'ın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, CMUK’nun 321. maddesi gereğince hükümlerin BOZULMASINA; ancak bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanun'un 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan;
+1)TCK'nın 53. maddesinin uygulanması ile ilgili bölümlerin hüküm fıkrasından çıkarılması ve yerlerine “Anayasa Mahkemesinin 08.10.2015 tarihli iptal kararından sonra oluşan durumuna göre, sanıklar hakkında 7242 sayılı Kanun'un 10. maddesi ile değişik TCK'nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına” ibarelerinin eklenmesi,
+2)Hüküm fıkrasının müsadereye ilişkin kısmına ''uyuşturucu maddenin'' ibaresinden sonra gelmek üzere "ve Ankara Kriminal Polis Laboratuvarı Müdürlüğü'nce suç konusu uyuşturucu maddelerden alınan tanık numunelerin" ibaresinin eklenmesi,
+Suretiyle hükümlerin DÜZELTİLEREK ONANMASINA,
+2)Sanıklar ... ve ...hakkında verilen mahkumiyet hükümlerinin incelenmesinde;
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemlerin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemlere uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+UYAP sistemi üzerinden yapılan incelemede; sanıklar ... ve ...hakkında; Dairemizin 2020/9593 esas sırasında kayıtlı bulunan; Ceyhan 2. Ağır Ceza Mahkemesinin 31/03/2015 tarih - 2013/89 esas ve 2015/43 karar sayılı dosyasında, suç tarihi 28.07.2013 ve iddianame tarihi 28.04.2014 olan uyuşturucu madde ticareti yapma suçu nedeniyle yargılamanın yapıldığı belirlenmekle, suç tarihleri ve iddianame tarihlerine göre hukuki kesinti oluşmadığı anlaşılmakla, aralarındaki bağlantı nedeniyle dava dosyalarının birleştirilmesi, tüm deliller birlikte değerlendirilip, eylemlerinin tek suç veya iki ayrı suç ya da zincirleme suç oluşturup oluşturmadığı tartışılıp değerlendirildikten sonra, zincirleme suç oluşturduğunun kabul edilmesi durumunda; ağır sonuç doğuran suç esas alınarak belirlenecek cezanın, zincirleme suç nedeniyle TCK'nın 43. maddesi gereğince artırılarak karar verilmesi gerektiği gözetilmeden, eksik araştırma ile hüküm kurulması,
+Bozmayı gerektirmiş, sanıklar müdafileri ve sanık ...'nın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükümlerin BOZULMASINA, 03.03.2021 tarihinde oybirliğiyle karar verildi.
