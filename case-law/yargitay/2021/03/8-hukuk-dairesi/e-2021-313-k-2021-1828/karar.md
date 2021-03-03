@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2021/313 E. , 2021/1828 K.
+
+"İçtihat Metni"DAVA TÜRÜ : Tapu iptali ve tescil
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonucunda Mahkemece verilen davanın açılmamış sayılmasına dair kararın davacı mirasçıları vekili tarafından temyiz edilmesi üzerine Dairenin 28.11.2019 tarihli ve 2019/3423 Esas, 2019/10713 Karar sayılı ilamı ile onanmasına karar verilmişti. Davacı mirasçıları vekili tarafından kararın düzeltme talebinin ise kabulü ile Dairemizin 13.10.2020 tarih ve 2020/3545 Esas, 2020/6139 Karar sayılı ilamı ile hükmün bozulmasına karar verilmişti. Davalılar vekili tarafından süresinde kararın düzeltilmesi istenmiş olmakla dosya incelendi gereği düşünüldü:
+K A R A R
+6100 sayılı HMK'nin Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'un 427 ve devamı maddelerine göre, mahkemelerden verilen nihai kararlara karşı temyiz yoluna başvurulduktan sonra ilgili dairesince verilen bozma veya onama kararlarına karşı HUMK'un 440. maddesi uyarınca karar düzeltme istenebilir. Yine HUMK'un 442. maddesi hükmü gereğince bir defadan ziyade karar düzeltme yoluna gidilemez.
+Mahkemece verilen davanın açılmamış sayılmasına dair kararın davacı nirasçıları vekili tarafından temyiz edilmesi üzerine Dairemizin 28.11.2019 tarihli ve 2019/3423 Esas, 2019/10713 Karar sayılı ilamı ile onanmasına karar verilmiş, davacı mirasçıları vekili tarafından süresinde kararın düzeltilmesi istenilmiş, Dairemizin 13.10.2020 tarihli ve 2020/3545 Esas, 2020/6139 Karar sayılı ilamıyla, davacı mirasçıları vekilinin karar düzeltme isteğinin kabulü ile kararın bozulmasına karar verilmiş, bir kısım davalılar vekili tarafından 2. kez kararın düzeltilmesi istenilmiştir.
+6100 sayılı HMK'nin Geçici 3. maddesi atfı ile HUMK'un 442. maddesi gereğince birden fazla karar düzeltme yoluna başvurulamayacağından, bir kısım davalılar vekilinin karar düzeltme dilekçesinin reddine karar vermek gerekmiştir.
+SONUÇ: Bir kısım davalılar vekilinin 10.12.2020 tarihli dilekçesinin yukarıda açıklanan nedenlerle REDDİNE, peşin harcın istek halinde temyiz edene iadesine, 03.03.2021 tarihinde oy birliğiyle karar verildi.
