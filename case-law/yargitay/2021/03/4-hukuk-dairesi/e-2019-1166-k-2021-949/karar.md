@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2019/1166 E. , 2021/949 K.
+
+"İçtihat Metni"MAHKEMESİ : Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Davacılar ... ve diğerleri vekili Avukat ... tarafından, davalı ...Servis ve ... Ltd. Şti. aleyhine 03/11/2017 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne, takibin asıl alacak üzerinden devamına, işlemiş alacağına ilişkin itirazın kaldırılması isteminin reddine dair verilen 19/04/2018 günlü karara karşı taraf vekillerinin istinaf başvurusu üzerine yapılan incelemede; davalı vekilinin istinaf başvurusunun esastan reddine; davacılar vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılarak davanın kabulüne dair verilen 14/02/2019 günlü ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi kararının Yargıtayca incelenmesi davalı vekili tarafından süresi içinde istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+HMK 362/1-a ve 362/2. maddeleri gereğince temyiz edenin sıfatına göre, 2019 yılı itibariyle hükmedilen ya da mahkemece kabul edilmeyen bölümünün miktar veya değeri 58.800,00 TL'yi geçmeyen davalara ilişkin bölge adliye mahkeme kararlarının temyizi kabil değildir.Bu nedenle, davalı vekilinin ihtiyari dava arkadaşı olan davacıların her birine yönelik temyiz dilekçesinin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz dilekçesinin HMK 362/1-a maddesi gereğince REDDİNE ve peşin alınan harcın istek halinde geri verilmesine 03/03/2021 gününde oy birliğiyle karar verildi.
