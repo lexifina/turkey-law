@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/32693 E. , 2021/2308 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşları, vb. tüzel kişiliklerin araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜM : TCK 158/1-d, 62, 52, 53. maddeleri uyarınca mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hükümler sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Temyiz dışı sanık ...'ın, sanık ...'a ... adına sahte sürücü belgesi düzenlediği, sanığın da ... adına sahte olarak düzenlenmiş sürücü belgesi ile suç tarihinde Kayseri ilinde oto kiralama işi ile iştikal eden katılana gelerek 1 günlüğüne araç kiraladığı ve araç kiralama sözleşmesine ... adına düzenlenmiş sürücü belgesini ibraz etmek suretiyle dosya içerisinde bulunan oto kiralama sözleşmesini imzaladığı, aracı aldıktan sonra teslim tarihinde iade etmediği, söz konusu araç ile Gaziantep Karakamış sınır kapısında Suriye ülkesine geçtiği, araç takip sistemi ile katılanın aracının Suriye'de bulunan muhalif güçler vasıtasıyla geri alındığı, bu suretle sanığın atılı suçu işlediğinin iddia edildiği olayda; sanık savunması, katılan beyanı, teşhis tutanağı ve tüm dosya kapsamına göre, sanığın suçu işlediğinin sabit olduğu gerekçesine dayanan, sanığın mahkumiyetine ilişkin mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Anayasa Mahkemesinin TCK 53. Maddesindeki hak yoksunluklarına ilişkin 24/11/2015 günlü Resmi Gazetede yayınlanan 08/10/2015 tarihli 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanığın, kararın usül ve yasaya aykırı, haksız ve yersiz olduğuna ilişkin ve yerinde görülmeyen sair temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 03.03.2021 tarihinde oybirliğiyle karar verildi.
