@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 45. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 45. Hukuk Dairesi",
+  "esas_no": "2020/163",
+  "karar_no": "2021/222",
+  "decision_date": "2021-03-03",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=643768500",
+  "source_id": "643768500",
+  "source_sha256": "996e487035adc0876f55fcf92137660a893f55b5947b24d61eaffd3f6b8cb808",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:643768500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
