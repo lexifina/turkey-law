@@ -1,0 +1,16 @@
+19. Ceza Dairesi 2019/7207 E. , 2021/2451 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede; başkaca nedenler yerinde görülmemiştir.
+Ancak,
+1-Hükümden sonra 15.04.2020 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7242 sayılı Kanunun 62.maddesi ile değiştirilen 5607 sayılı Yasa'nın 5/2. maddesine eklenen fıkra uyarınca kovuşturma aşamasında etkin pişmanlık uygulamasının olanaklı hale geldiği anlaşılmakla, Gümrük İdaresi'nden KEMT varakası temin edilmek suretiyle, 5237 sayılı TCK'nin 7. maddesi ve 7242 sayılı Yasa’nın 63. maddesi ile 5607 sayılı Yasa'ya eklenen geçici 12. maddenin 2. fıkrası mucibince ilgili hükümlerin uygulanma koşullarının bulunup bulunmadığı araştırılarak sonucuna göre sanığın hukuki durumunun yerel mahkemece yeniden değerlendirilmesi zorunluluğu,
+2-Sanıktan ele geçirilen gümrük kaçağı sigaranın miktarına göre, TCK'nin 3. ve 61. maddeleri dikkate alınıp teşdit uygulanarak alt sınırdan uzaklaşılması suretiyle hüküm kurulması gerektiğinin gözetilmemesi,
+3-Olay, oluş ve tüm dosya kapsamına göre, sanığın kullandığı otomobil cinsindeki araçta arama kararına istinaden yapılan aramada, aracın arka ve ön koltuğu ile bagajından toplam 1213 karton gümrük kaçağı sigara ele geçirilmesi şeklinde gerçekleşen olayda;
+Sanığın suça konu aracın arkadaşına ait olduğunu beyan etmesi, malen sorumlunun aracını arkadaşına bir işi olduğunu söylediğinden emaneten verdiğini ifade etmesi, bilirkişi raporuna göre gümrük kaçağı eşyanın, aracın ağırlıklı bölümünü oluşturması ve aracın piyasa değerinin 13.000 TL olarak tespit edilmesi birlikte değerlendirildiğinde aracın müsadere edilmesinin suça nazaran ağır sonuçlar doğurmayacağının anlaşılması karşısında, aynı aracın başka bir suçta kullanılıp kullanılmadığı UYAP kayıtlarından incelenip, suç tarihinde ve öncesinde aracın fiilen kim tarafından kullanıldığı, suç tarihinde kayıt malikinin sürücü belgesinin bulunup bulunmadığı, geçmişe yönelik varsa bu aracın sürücüsü olarak sanık hakkında trafik kurallarına aykırılıktan verilmiş para cezası bulunup bulunmadığı hususları kolluk marifetiyle araştırılıp, bu araştırmalar ışığında malen sorumlunun iyi niyetli olup olmadığı belirlendikten sonra nakil aracının müsaderesine ya da iadesine karar verilmesi gerekirken eksik kovuşturma ile yazılı şekilde karar verilmesi,
+4-Suç tarihi itibarıyla suçtan doğrudan zarar görmeyen ve katılma hakkı bulunmayan Tütün ve Alkol Piyasası Düzenleme Kurumu'nun davaya katılan olarak kabul edilip lehine vekalet ücretine hükmedilmesi,
+Bozmayı gerektirmiş, sanığın ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 03/03/2021 tarihinde oy birliğiyle karar verildi.
