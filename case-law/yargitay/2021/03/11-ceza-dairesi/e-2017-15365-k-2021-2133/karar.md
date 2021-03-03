@@ -1,0 +1,20 @@
+11. Ceza Dairesi 2017/15365 E. , 2021/2133 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Mahkumiyet
+
+I- 2008 takvim yılında sahte fatura düzenleme suçundan kurulan mahkumiyet hükmüne yönelik sanığın temyiz talebinin incelenmesinde;
+Sanığa yüklenen "2008 takvim yılında sahte fatura düzenleme" suçunun yasada gerektirdiği cezasının türü ve üst sınırına göre, 5237 sayılı TCK'nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun‘un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta, aynı Kanun‘un 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5271 sayılı CMK'nin 223/8. maddesi gereğince DÜŞMESİNE,
+II- 2009 takvim yılında sahte fatura düzenleme suçundan kurulan mahkumiyet hükmüne yönelik sanığın temyiz talebinin incelenmesinde;
+Sanığın atılı suça ilişkin savunmasında, suçlamaları kabul etmeyerek, ... isimli şahsın kendisini kandırdığını, sahte fatura düzenlemediğini beyan etmesi karşısında, maddi gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından:
+1-Sahteliğini iddia olunan fatura asıllarının temini ile savunmada adı geçen ... isimli şahsın araştırılarak açık kimlik ve adres bilgilerinin tespit edilmesi, bu kişinin çekinme hakkı hatırlatılarak tanık sıfatıyla dinlenilmesi, temin edilecek faturalar ve dosyadaki fatura asıllarının sanık ve tanığa gösterilerek yazı ve imzaların kendilerine ait olup olmadığının sorulması,
+2-Sanık ve adı geçen tanık yazı ve imzaların kendilerine ait olmadığını söyledikleri takdirde; yazı ve imza örnekleri temin edilerek, faturalardaki yazı ve imzaların sanık ve adı geçen ... isimli şahsa ait olup olmadığı konusunda bilirkişi incelemesi yaptırılması,
+3-Faturalardaki yazı ve imzaların sanığa ya da adı geçen kişiye ait olmadığının anlaşılması halinde ise; faturaları kullanan şirket yetkilileri veya kişilerin, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının, sanığı ve ... isimli tanığı tanıyıp tanımadıklarının ve faturaların düzenlenmesi konusunda sanığın ve adı geçen tanığın bir iştirakinin bulunup bulunmadığının sorulması,
+4-Varsa şirket adına muhasebe işlemlerini yürüten kişi tespit edilerek, CMK'nin 46/1-c. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi, fiilen şirketi kimin idare ettiği, şirket işlerinde kimle muhatap olduğu, faturaları ve belgeleri kimin getirdiği, beyannamelerin kimin tarafından verildiği, sanığı ve adı geçen tanığı tanıyıp tanımadığının sorulması,
+5- Karşıt inceleme tutanağında belirtilen mükellef şirketin lehtar olduğu çeklerin son cirantası ve banka dekontları üzerinde ismi yazılı ...isimli şahsın araştırılarak tanık sıfatıyla beyanının alınması, çekleri mükellef şirket adına kimin ciro ettiğinin, sanığı tanıyıp tanımadığının sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile mahkûmiyet hükmü kurulması,
+6-Kabule göre de;
+a) Gerekçeli karar başlığında en son matrahlı KDV beyanname dikkate alınarak 31.05.2009 olması gereken suç tarihinin 2009 şeklinde eksik yazılması yasaya aykırı,
+b)5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 03.03.2021 tarihinde oy birliğiyle karar verildi.
