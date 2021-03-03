@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2017/31524 E. , 2021/2318 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılığa teşebbüs, resmi belgede sahtecilik
+HÜKÜM : 1)TCK.nın 204/1, 62, 53.maddeleri gereğince mahkumiyet
+2)TCK.nın 158/1-d, 35, 62, 52, 53.maddeleri gereğince mahkumiyet
+
+Kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılığa teşebbüs ve resmi belgede sahtecilik suçlarından sanığın mahkumiyetlerine ilişkin hükümler sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, 02.09.2005 tanzim, 26.10.2005 vade tarihli 1700 TL bedelli, borçlusu müşteki olan bonoyu borcu karşılığı tanık Muzaffer'e verdiği, bedelin ödenmemesi üzerine tanığın yaptığı icra takibi üzerine müştekinin durumdan haberinin olduğu, alınan raporlara göre borçlu imzasının müştekiye ait olmadığının anlaşıldığı, sanığın bonoyu kimden aldığını ispatlayamadığı, bu suretle sanığın üzerine atılı kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılığa teşebbüs ve resmi belgede sahtecilik suçunu işlediği iddia ve kabul olunan olayda;
+1)Sanık hakkında resmi belgede sahtecilik suçundan kurulan hükme yönelik temyiz incelemesinde;
+Sanığın üzerine atılı resmi belgede sahtecilik suçunun gerektirdiği cezanın miktar ve nevi itibariyle, TCK'nın 204/1, 66/1-e ve 67/4 maddelerine göre hesaplanan 12 yıllık dava zamanaşımı süresinin, suç tarihi olan 30/10/2005 ile inceleme tarihleri arasında 30/10/2017 tarihinde dolduğu anlaşıldığından, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca hükmün BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak kamu davasının gerçekleşen zamanaşımı nedeniyle 5271 sayılı CMK’nın 223/8. maddesi uyarınca DÜŞMESİNE,
+2)Sanık hakkında nitelikli dolandırıcılık suçundan kurulan hükme yönelik temyiz incelemesinde;
+Sanığın savunması, mağdur ve tanık beyanları, tutanaklar, icra takibi ve icra hukuk mahkemesi davası bilgileri, adli tıp ve ekspertiz raporları ile dosya kapsamından sanığın üzerine atılı suçu işlediğine yönelik mahkeme kabulünde bir isabetsizlik görülmemiş, yapılan icra takibi sonrası katılanın maaşına haciz konulduğu anlaşıldığından, sanık hakkında tamamlanmış nitelikli dolandırıcılık yerine teşebbüs hükümlerinin uygulanması suretiyle eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın verilen kararın usul ve yasaya aykırı olduğuna, sübuta yönelik temyiz itirazının reddiyle hükmün ONANMASINA, 03/03/2021 tarihinde oybirliğiyle karar verildi.
