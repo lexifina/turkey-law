@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2021/761 E. , 2021/2028 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... İli Merkez İlçesinde, Kadastro Kanunu’nun Geçici 8. maddesi uyarınca yapılan kadastro sırasında, ... Köyü çalışma alanında bulunan 163 ada 1 parsel sayılı 68,99 metrekare yüzölçümündeki taşınmaz, irsen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle, bahçe vasfıyla davalı adına tespit edilmiştir. Davacı Hazine, çekişmeli taşınmazın orman sayılan yerlerden olduğu ve davalı yararına zilyetlikle kazanma koşullarının oluşmadığı iddiasına dayanarak, kadastro tespitinin iptali ve taşınmazın adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulü ile taşınmazın tespitinin iptaline ve orman vasfıyla Hazine adına tesciline karar verilmiş; hüküm, davalı vekili tarafından tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 54.40 TL temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 04.03.2021 gününde oybirliği ile karar verildi.
