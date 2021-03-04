@@ -1,0 +1,18 @@
+11. Ceza Dairesi 2021/487 E. , 2021/2154 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+HÜKÜM : Mahkumiyet
+
+I-Sanıklar ... ve ... hakkında 2009 takvim yılında sahte fatura kullanma suçundan verilen mahkûmiyet hükümlerine yönelik sanıklar müdafinin temyiz talebi yönünden yapılan incelemede;
+5271 sayılı CMK'nin 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamede açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı; İstanbul Anadolu Cumhuriyet Başsavcılığının 03.01.2014 tarihli, 2014/865 esas sayılı iddianamesi ile mütalaaya uygun olarak sanıklar hakkında, "defter ve belge gizleme" suçundan kamu davası açıldığı, "sahte fatura kullanma" suçundan açılmış bir dava bulunmadığı gözetilmeden, iddianame dışına çıkılarak "sahte fatura kullanma" suçundan hüküm kurulması,
+II-Sanık ... hakkında 2009 takvim yılında sahte fatura kullanma suçundan verilen mahkûmiyet hükmüne yönelik sanık müdafinin temyiz talebi yönünden yapılan incelemede;
+Sanık hakkında “2009 takvim yılında sahte fatura kullanma” suçundan açılan kamu davasında; sanığın savunmasında suça konu faturaların gerçek bir ticari ilişkiye dayandığını beyan etmesine rağmen, vergi inceleme raporlarında KDV indirimine konu edilen ve 3 farklı mükelleften alınan faturaların sahte olduğu, bu mükellefle hakkında sahte fatura düzenleme suçlarından vergi tekniği raporlarının düzenlenmiş olduğunun belirlenmesi karşısında;
+1-Maddi gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından;
+a-Faturaları düzenleyen mükellefler hakkında tanzim edilen vergi inceleme raporlarının ilgili vergi dairesinden getirtilmesi,
+b-Fatura düzenleyicisi mükellefler hakkında ilgili takvim yılında “sahte fatura düzenleme suçundan” dava açılıp açılmadığının araştırılması; dava açılmış ise dosyaların getirtilerek incelenmesi ve ilgili belgelerin onaylı örneklerinin dosyaya alınması,
+c-Gerektiğinde, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi için; faturaları düzenleyen mükellefe ait mal ve para akışını gösteren sevk ve taşıma irsaliyelerinin, teslim ve tesellüm belgelerinin, bedelinin ödendiğine ilişkin ticari teamüle uygun ve kanıtlama yeterliliği olan banka hesaplarının ve kasa mevcuduyla uyumlu geçerli belgeler ile faturaları düzenleyen mükellefin yeterli mal girişi veya üretimi olup olmadığına ilişkin belgelerin getirtilmesi, faturaları düzenleyen mükellefler ile kullanan mükellefin ticari defter ve belgeleri üzerinde karşılıklı bilirkişi incelemesi yaptırılması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile hüküm kurulması,
+2-Aynı takvim yılında kullanılan sahte faturaların farklı aylara ait olması ve farklı beyanname dönemlerinde birden çok sahte fatura kullanılması halinde TCK'nin 43. maddesinin uygulanması gerektiğinin gözetilmemesi,
+3-Sahte fatura kullanma suçunda suç tarihi, sahte faturalar hangi vergi türünde kullanılmışsa bu vergiye göre sunulması gereken son beyanname tarihi olup, suça konu faturaların KDV indiriminde kullanılması ve fatura tarihleri gözetildiğinde son fatura tarihi 20.07.2009 olup suç tarihinin 25.08.2009 olduğu gözetilmeden gerekçeli karar başlığına eksik yazılması,
+Yasaya aykırı, sanık müdafinin temyiz nedenleri bu itibarla yerinde görüldüğünden, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, sonuç ceza miktarınca sanıkların kazanılmış haklarının saklı tutulmasına, 04.03.2021 tarihinde oy birliğiyle karar verildi.
