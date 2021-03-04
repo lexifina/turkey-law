@@ -1,0 +1,6 @@
+11. Hukuk Dairesi 2020/4928 E. , 2021/2005 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 14. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada İstanbul 14. Asliye Ticaret Mahkemesince verilen 20.02.2018 tarih ve 2014/407 E- 2018/219 K. sayılı kararın davacı vekili ve davalı ... vekili tarafından istinaf edilmesi üzerine, istinaf isteminin ayrı ayrı esastan reddine dair İstanbul Bölge Adliye Mahkemesi 14. Hukuk Dairesi’nce verilen 14.03.2019 tarih ve 2018/1065 E- 2019/387 K. sayılı kararın Yargıtayca incelenmesi duruşmalı olarak davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dava dosyasının incelenmesinden davacı tarafından sunulan temyiz dilekçesinin tarihinin 02.05.2019 olarak belirtildiği, ancak dilekçe üzerinde herhangi bir havale bulunmadığı, UYAP sisteminde yapılan kontrolde ise temyiz dilekçesinin 03.05.2019 tarihinde verildiğine dair bir kayıt bulunduğu anlaşılmış olmakla, UYAP sisteminden ve mahkeme kayıtlarından temyiz dilekçesinin verilme tarihinin kesin olarak tespit edilip bu hususta tutulacak tutanağın ve belgelerin eklenerek birlikte gönderilmesi için dava dosyasının İstanbul Bölge Adliye Mahkemesi 14. Hukuk Dairesi’ne GERİ ÇEVRİLMESİNE, 04.03.2021 tarihinde oybirliğiyle karar verildi.
