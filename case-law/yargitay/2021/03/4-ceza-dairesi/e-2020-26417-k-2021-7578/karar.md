@@ -1,0 +1,24 @@
+4. Ceza Dairesi 2020/26417 E. , 2021/7578 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hakaret, görevi yaptırmamak için direnme, yaralama
+HÜKÜMLER : Mahkumiyet
+
+KARAR
+
+Yerel Mahkemece bozma üzerine verilen hükümler temyiz edilmekle, başvurunun süresi , kararın niteliği ile suç tarihine göre dosya görüşüldü;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler, gerekçe içeriğine göre ve yapılan incelemede;
+A- Sanığa yükletilen görevi yaptırmamak için direnme eylemiyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemin sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tipine uyduğu,
+Sanığın görevi yaptırmamak için direnme eylemini birden fazla kişi ile birlikte ve birden fazla görevliye karşı bir suç işleme kararı kapsamında tek bir fiil ile gerçekleştirmesi karşısında, TCK'nın 265/3 ve 43/2. maddelerinin uygulanması gerektiği gözetilmemiş ise de, aleyhe temyiz olmadığından bozma yapılamayacağı,
+Anlaşıldığından, sanık ... müdafiinin ileri sürdüğü nedenler yerinde görülmemiş olmakla, tebliğnameye uygun olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKMÜN ONANMASINA,
+B- Hakaret ve yaralama suçlarından kurulan hükümlerin temyizine gelince; başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1- Dairemizce de benimsenen Ceza Genel Kurulu'nun 2013/13-293 esas, 2013/297 karar sayılı ve 11/06/2013 tarihli kararında da kabul edildiği üzere TCK'nun 43. maddesinin ikinci fıkrası; "Aynı suçun birden fazla kişiye karşı tek bir fiille işlenmesi durumunda da, birinci fıkra hükmü uygulanır" hükmünü içermekte olup, zincirleme suçtan farklı bir müessese olan ve aynı neviden fikri içtima olarak kabul edilen bu durumda, fiil yani hareket tektir ve bu fiille aynı suç birden fazla kişiye karşı işlenmektedir. Burada, hareket tek olduğu için, fail hakkında bir cezaya hükmolunacağı, ancak bu cezanın kanunun 43/1. maddesine göre artırılacağı öngörülmüştür.
+Ancak burada kastedilen, fiil ya da hareketin, doğal anlamda değil hukuki anlamda tekliğidir. Hakaret suçunun farklı mağdurlara karşı tek fiille gerçekleştirildiğinden söz edilebilmesi için hakaretin mutlaka ortak söz veya davranışlarla gerçekleştirilmiş olması şart değildir. Her bir mağdura veya mağdurlardan bazılarına özel olarak hitap edilerek hakaret içeren sözler söylenmiş veya davranışlarda bulunmuş olsa bile objektif bir gözlemcinin bakış açısıyla bakıldığında failin hareketlerinin tek bir iradi karara dayalı olduğu, aralarında yer ve zaman bakımından bağlantı bulunduğu, bu nedenle bir bütünlük oluşturduğu sonucuna ulaşılması durumunda, fiilin hukuken tek olduğu kabul edilmelidir.
+Yukarıdaki açıklamalar ışığında somut olayda, sanığın, katılanlar ... ve ...’a hakaret ettikten sonra kendisine müdahale eden katılan polis memurlarına hakarette bulunduğunun anlaşılması karşısında, aynı olayın devamı kapsamında aynı zaman dilimi içerisinde gerçekleştirilen hakaret suçunun, hukuken tek bir fiille gerçekleştirildiği, sanık hakkında, TCK’nın 125/1-3.a maddesi uyarınca tek ceza verilip, bu cezanın aynı Kanunun 43. maddesi uyarınca arttırılması gerektiğinin gözetilmemesi,
+2- Kamu görevlilerine karşı hakaretin aleni olan yol üzerinde gerçekleştirilmesine rağmen TCK’nın 125/4. maddesinin uygulanmaması,
+3- Kamu görevlisine hakaret eyleminin birden fazla görevliye karşı bir suç işleme kararı kapsamında tek bir fiil ile gerçekleştirmesi karşısında, TCK'nın 43/2. maddesinin uygulanması,
+4 Hükümden sonra 24/10/2019 tarihinde yürürlüğe giren, 7188 sayılı Kanun'un 26. maddesi ile değişik CMK'nın 253. maddesi uyarınca uzlaştırma kapsamına giren bir suçun, bu kapsama girmeyen bir başka suçla birlikte aynı mağdura karşı işlenmiş olması hâlinde uzlaştırma hükümlerinin uygulanamayacağının hüküm altına alındığı, görevi yaptırmamak için direnme suçu ile ...’ a yönelik hakaret ve ...’a yönelik hakaret ve yaralama suçlarının aynı mağdura karşı işlenmemeleri karşısında, CMK’nın 253 ve devamı maddeleri uyarınca ...’ a yönelik hakaret ve ...’a yönelik hakaret ve yaralama suçları yönünden uzlaştırma hükümlerinin uygulanması ve sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş ve sanık ... müdafiinin temyiz nedenleri yerinde görüldüğünden, tebliğnameye uygun olarak HÜKÜMLERİN BOZULMASINA, yeniden hüküm kurulurken 1412 sayılı CMUK’nın 326/son maddesinin gözetilmesine, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 04/03/2021 tarihinde oy birliğiyle karar verildi.
