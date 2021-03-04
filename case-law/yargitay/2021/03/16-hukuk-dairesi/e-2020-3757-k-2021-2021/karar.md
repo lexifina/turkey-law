@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2020/3757 E. , 2021/2021 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Mahkemece yapılan inceleme, araştırma ve uygulamanın hüküm vermek için yeterli olmadığı belirtilerek; dava konusu taşınmazda orman mühendisi, ziraat mühendisi ve fen bilirkisinin katılımıyla yeniden keşif yapılması, çekişmeli taşınmaza eski tarihli hava fotoğrafı ve memleket haritasının uygulanması ve taşınmazın orman sayılan yerlerden olup olmadığı hususunun belirlenmesi, sonucuna göre bir karar verilmesi" gereğine değinilmiştir. Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, çekişmeli 114 ada 1 parsel sayılı taşınmazın kadastro tespitinin iptali ile taşınmazın orman vasfıyla Hazine adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir. Mahkemece, davalı vekilinin süresi içerisinde temyiz talebinde bulunmadığı gerekçesiyle temyiz talebinin süre yönünden reddine dair ek karar verilmiş, bu kez ek karar davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere göre, yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 04.03.2021 gününde oybirliği ile karar verildi.
