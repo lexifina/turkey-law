@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2020/2380 E. , 2021/2248 K.
+
+"İçtihat Metni"
+Davacı ... ile davalılar ... Sigorta A.Ş, ..., ... Turizm Tekstil İnş. Nakliye Gıda Tic. Ltd. Şti. arasındaki dava hakkında Kayseri 1. Asliye Ticaret Mahkemesince verilen 30/03/2016 gün ve 2013/308-2016/402 sayılı hükmün, Dairemizin 26/02/2020 gün ve 2019/3617-2020/2155 sayılı ilamı ile davalılar ... ve ... Turizm Tekstil İnş. Nakliye Gıda Tic. Ltd. Şti. vekilinin temyiz isteminin süreden reddine-davacı vekilinin tüm temyiz itirazların reddi ile onanmasına karar verilmiş olup, süresi içinde davalılar ... ve ... Turizm Tekstil İnş. Nakliye Gıda Tic. Ltd. Şti. vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, 6100 Sayılı HMK'nın geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK'nın 440. maddesinde sayılan nedenlerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 520,95 TL para cezasının davalılar ... ve ...den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 10,30 TL kalan red harcının karar düzeltme isteyen davalılar ... ve ...den alınmasına, 04/03/2021 tarihinde oybirliğiyle karar verildi.
