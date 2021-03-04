@@ -1,0 +1,63 @@
+T.C. ANKARA BÖLGE ADLİYE MAHKEMESİ 27. HUKUK DAİRESİ
+...
+
+T.C.
+ANKARA
+BÖLGE ADLİYE MAHKEMESİ
+27. HUKUK DAİRESİ
+
+DOSYA NO : ...
+KARAR NO : ...
+
+T Ü R K M İ L L E T İ A D I N A
+K A R A R
+
+BAŞKAN : ...
+ÜYE : ...
+ÜYE :...
+KATİP : ...
+
+İNCELENEN KARARIN
+MAHKEMESİ : ANKARA BATI ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 17/10/2018
+NUMARASI : ...
+
+DAVACI : ...
+VEKİLLERİ : ...
+
+DAVALILAR : ...
+VEKİLİ :...
+
+VEKİLİ : ....
+
+FERİ MÜDAHİL : ...
+VEKİLİ : ...
+
+DAVANIN KONUSU : Alacak ve tazminat ( Eser Sözleşmesinden Kaynaklanan)
+
+KARAR TARİHİ : 04/03/2021
+KARAR YAZIM TARİHİ : 05/03/2021
+Davacı vekili tarafından davalılar aleyhine açılan eser sözleşmesinden kaynaklanan alacak ve tazminat istemine ilişkin davada mahkemece verilen karara karşı süresi içinde davalılar ve feri müdahil vekilleri tarafından istinaf kanun yoluna başvurulması üzerine yapılan incelemede;
+GEREĞİ DÜŞÜNÜLDÜ:
+İncelenmesine gerek görüldüğünden;
+1-Ankara 13. Asliye Ticaret Mahkemesinin ...sayılı dava dosyasının temin edilerek eklenmesi,
+2-Davalı tarafça istinaf dilekçesinde davacı şirketin konkordato talebi üzerine 19/09/2018 tarihinde 3 aylık geçici mühlet kararı almış olduğu belirtilmiş olmakla buna ilişkin kararın taraflardan sorularak temini ile dosyaya eklenmesi,
+3-Vekil ile takip edilen davalarda vekaletnamenin ibrazını düzenleyen 6100 sayılı Kanun’un 76, vekaletnamesiz dava açılması ve işlem yapılması halini düzenleyen 77. ve dava şartlarını düzenleyen 114/f maddeleri uyarınca usulüne uygun düzenlenmiş vekaletnamenin dosya içerisinde bulunması zorunludur.
+Davalı ...vekili olarak dosyaya vekaletname sunmuş olan ... vekaletnamesi 08/06/2019 tarihine kadar süreli olup, vekaletnamesinin süresi dolmuş olduğundan, bu vekile verilmiş vekaletnamenin eklenerek birlikte gönderilmesi için dosyanın ilk derece mahkemesine geri çevrilmesi gerekmiştir.
+HÜKÜM: Yukarıda açıklanan nedenlerle;
+Yukarıda belirtilen eksikliklerin giderilip istinaf incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın ilk derece mahkemesine geri çevrilmesine,
+HMK’nın 352/1. maddesi gereğince dosya üzerinde yapılan ön inceleme sonunda 04/03/2021 tarihinde oy birliği ile karar verildi.
+
+Başkan...
+e-imzalıdır
+
+Üye...
+e-imzalıdır
+
+Üye...
+e-imzalıdır
+
+Katip...
+e-imzalıdır
+
+e-imzalıdır e-imzalıdır e-imzalıdır e-imzalıdır
