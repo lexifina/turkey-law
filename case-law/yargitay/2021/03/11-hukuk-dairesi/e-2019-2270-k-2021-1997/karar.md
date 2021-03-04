@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2019/2270 E. , 2021/1997 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Çivril Asliye Hukuk Mahkemesi'nce verilen 23/03/2016 gün ve 2014/493 - 2016/114 sayılı kararı bozan Daire'nin 04/12/2018 gün ve 2016/14421 - 2018/7597 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin ortağı olduğu Eminoğulları Petrol Nakliye Ltd. Şti.'ye davalının 2009 yılında sorumlu müdür olarak atandığını, görevini kötüye kullanması nedeniyle hakkında suç duyurusunda bulunulduğunu, davalının şirketi zarara uğrattığını, Dinar Asliye Hukuk Mahkemesi'nin 2010/449 Esas sayılı dosyasında, kasada bulunan 50.000,00 TL'lik senedi kullanarak müvekkilini mağdur etmesi nedeniyle açılan menfi tespit davasının derdest olduğunu ileri sürerek, davalının şirketi zarara uğratması nedeniyle 80.000,00 TL maddi ve 20.000,00 TL manevi tazminatın davalıdan tahsili ile müvekkiline verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, maddi tazminat isteminin kısmen kabulü ile 24.886,44 TL maddi tazminatın 08/10/2010 tarihinden itibaren yasal faiziyle davalıdan tahsilline, manevi tazminat isteminin reddine dair verilen kararın taraf vekillerince temyizi üzerine karar Dairemizce bozulmuştur.
+Davacı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 31,10 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 520,95 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine'ye gelir kaydedilmesine, 04/03/2021 tarihinde oybirliğiyle karar verildi.
