@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2021/1036 E. , 2021/2510 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacı vekili tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 366. maddesi; (1) Bu Kanunun istinaf yolu ile ilgili 343 ilâ 349 ve 352 nci maddeleri hükümleri, temyizde de kıyas yoluyla uygulanır." hükmünü, 344.maddesi, "İstinaf dilekçesi verilirken, istinaf kanun yoluna başvuru için gerekli harçlar ve tebliğ giderleri de dahil olmak üzere tüm giderler ödenir. Bunların hiç ödenmediği veya eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren mahkeme tarafından verilecek bir haftalık kesin süre içinde tamamlanması, aksi halde başvurudan vazgeçmiş sayılacağı hususu başvurana yazılı olarak bildirilir. Verilen kesin süre içinde harç ve giderler tamamlanmadığı takdirde, mahkeme başvurunun yapılmamış sayılmasına karar verir. Bu karara karşı istinaf yoluna başvurulması halinde, 346 ncı maddenin ikinci fıkrası hükmü kıyas yoluyla uygulanır" hükmünü içermektedir.
+Somut olayda; HMK'nın 344. maddesine göre 1 haftalık kesin süre içinde 292,10-TL. temyiz yoluna başvurma harcı ve 59,30-TL. temyiz karar harcının yatırılması, aksi takdirde temyiz başvurusunun yapılmamış sayılmasına karar verileceğinin yazılı olduğu 07/01/2021 tarihli muhtıra 12/01/2021 tarihinde davacı vekiline tebliğ edilmiş, muhtırada sözü edilen temyiz harcının, 1 haftalık süreden sonra 26/01/2021 tarihinde yatırıldığı anlaşılmaktadır.
+Bu durumda, davacı vekilinin ihtarlı davetiye tebliğinden itibaren bir haftalık kesin süre içerisinde, temyiz yoluna başvurma ve temyiz karar harcını ikmal etmediği dosya kapsamıyla sabittir.
+O halde, belirtilen nedenlerle temyiz dilekçesinin reddine karar verilmelidir.
+SONUÇ : Davacı vekilinin temyiz dilekçesinin yukarıda açıklanan nedenlerle (REDDİNE), 04/03/2021 tarihinde oybirliği ile karar verildi.
