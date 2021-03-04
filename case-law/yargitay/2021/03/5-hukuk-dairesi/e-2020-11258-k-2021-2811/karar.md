@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2020/11258 E. , 2021/2811 K.
+
+"İçtihat Metni"MAHKEMESİ: ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davacı idare ile davacı ... vd. vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 6. Hukuk Dairesince uyulan bozma kararı gereğince HMK'nun 356. maddesi uyarınca duruşma yapılarak esas hakkında yeniden karar verilmesine dair yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacı idare ve davalılardan ... vd. vekillerince verilen dilekçeler ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+... Bölge Adliye Mahkemesi 5. Hukuk Dairesince uyulan bozma kararı gereğince yapılan inceleme ve işlem sonucunda HMK’nın 356. maddesi uyarınca duruşma yapılarak hüküm kurulmuş; bu karar, davacı idare ve bir kısım davalılar vekillerince temyiz edilmiştir. Davacı idare ve bir kısım davalılar vekillerinin temyiz itirazları bozma ile kesinleşen yönlere ilişkin olduğundan usul ve yasaya uygun olan hükmün HMK 370. maddesi gereğince ONANMASINA, davacı idare harçtan muaf olduğundan harç alınmamasına, davalıdan peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 04/03/2021 gününde oybirliğiyle karar verildi.
