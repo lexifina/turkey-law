@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2019/3702 E. , 2021/2038 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Tire 1. Asliye Hukuk Mahkemesi'nce verilen 28/11/2017 gün ve 2017/421 - 2017/390 sayılı kararı reddeden - onayan Daire'nin 08.05.2019 gün ve 2018/2634 - 2019/3513 sayılı kararı aleyhinde davalı ...Ş. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu'nun 5219 sayılı Kanun ile değişik 440/III-1 nci maddesi uyarınca 01.01.2019 tarihinden itibaren karar düzeltme sınırının 19.680,00 TL'ye yükseltilmiş olmasına ve somut olayda ise, mahkemece davanın kısmen kabulü ile 2.125,00 TL’nin davalı ...Ş.’den tahsiline dair verilen kararın temyizi üzerine Dairemizce davalı ...Ş.’nin temyiz isteminin, hükmedilen miktarın temyiz sınırının altında kalması nedeniyle reddine karar verilmiş olmasına, kararı temyiz etme hakkı olmayan tarafın karar düzelte isteminde de bulunamaması ve ayrıca hükmedilen miktarın yukarıda anılan Kanun hükmü uyarınca karar düzeltme sınırının da altında kalmasına göre, Dairemizin 08.05.2019 tarihli kararına yönelik karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı ...Ş. vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davalı ...Ş.'ye iadesine, 04.03.2021 tarihinde oybirliğiyle karar verildi.
