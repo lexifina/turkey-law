@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2017/3320 E. , 2021/1981 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO TESPİTİNE İTİRAZ
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, ... Köyü çalışma alanında bulunan 394 ada 1 parsel sayılı 16.158,78 metrekare yüzölçümündeki taşınmaz, devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu belirtilerek, ham toprak vasfıyla davalı Hazine adına tespit edilmiştir. Davacı ..., satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak, tespitin iptali ile taşınmazın bir bölümünün adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle, yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı ...’ın sair temyiz itirazları yerinde değildir. Ancak; 3402 sayılı Kadastro Kanunu'nun 1. maddesi uyarınca kadastro hakimi, doğru, infazı kabil, infaz sırasında tereddüt oluşturmayacak şekilde ve çekişmeli taşınmaz hakkında sicil oluşturmaya elverişli bir karar vermek zorundadır. Mahkemece davanın reddine karar verildiği halde, çekişmeli taşınmazın kim ya da kimler adına tapuya tescil edileceğine dair karar verilmemiş bu suretle infazda tereddüt yaratılmıştır. Kadastro hakiminin doğru sicil oluşturma yükümlülüğüne aykırı hüküm kurulması isabetsiz olup, bozma nedeni ise de; bu hususun düzeltilmesi yeniden yargılama yapmayı gerektirmediğinden, hüküm fıkrasının 1. bendinde yer alan “reddine” sözcüklerinden sonra gelmek üzere "tespit gibi tesciline" sözlerinin yazılmasına ve hükmün DÜZELTİLMİŞ bu şekli ile ONANMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz edene iadesine, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 04.03.2021 gününde oybirliğiyle karar verildi.
