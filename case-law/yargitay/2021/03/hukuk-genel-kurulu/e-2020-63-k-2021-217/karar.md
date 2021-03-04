@@ -1,0 +1,17 @@
+Hukuk Genel Kurulu 2020/63 E. , 2021/217 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+1. Taraflar arasındaki “tapu iptali ve tescil” davasından dolayı yapılan yargılama sonunda, bozma kararına uyulmak suretiyle Gaziosmanpaşa 1. Asliye Hukuk Mahkemesince verilen davanın reddine ilişkin karar davacı vekilinin temyizi üzerine Yargıtay 1. Hukuk Dairesinin 22.04.2015 tarihli ve 2014/6302 E., 2015/6004 K. sayılı kararı ile bozulmuş, Mahkemece Özel Daire bozma kararına karşı direnilmiştir.
+2. Hukuk Genel Kurulunca yapılan ön inceleme sonunda gereği görüşüldü:
+3. Dava, inançlı işlem, hile ve ikrah nedenlerine dayalı olarak açılan tapu iptali ve tescil istemine ilişkin olup, Mahkemece verilen direnme kararı davacı ... vekili tarafından 01.07.2016 tarihinde temyiz edilmiştir.
+4. Davaya son veren taraf işlemleri olan feragat, kabul ve sulh, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun (HMK) 307 ilâ 315. maddeleri arasında düzenlenmiştir. Tasarruf ilkesinin bir sonucu olarak davaya son veren taraf işlemleri hüküm kesinleşinceye kadar her zaman yapılabilir. Bir başka ifade ile taraflar davayı kabul ederek ya da davadan feragat ederek veya sulh sözleşmesi yaparak yargılamanın her aşamasında ve hatta kanun yollarında herhangi bir hükme gerek kalmaksızın davayı sona erdirebilirler.
+5. Feragat, HMK’nın 307. maddesinde; davacının talep sonucundan kısmen veya tamamen vazgeçmesi olarak tanımlanmış; aynı Kanunun 311. maddesinde ise feragatin, kesin hüküm gibi hukuki sonuç doğuracağı açıklanmıştır.
+6. Mahkemece nihai karar verildikten sonra kararın temyizi aşamasında davadan feragat edilmesi hâlinde ne gibi bir işlem yapılacağı konusu; 28.07.2020 tarihli ve 31199 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 7251 sayılı Hukuk Muhakemeleri Kanunu ile Bazı Kanunlarda Değişiklik Yapılması Hakkındaki Kanunu’nun (7251 sayılı Kanun) 29. maddesiyle değişik HMK’nın 310. maddesinin 3. fıkrasında; “…Feragat veya kabul, dosyanın temyiz incelemesine gönderilmesinden sonra yapılmışsa, Yargıtay temyiz incelemesi yapmaksızın dosyayı feragat veya kabul hususunda ek karar verilmek üzere hükmü veren mahkemeye gönderir” şeklinde düzenlenmiştir.
+7. Somut olayda, dosya temyiz incelemesi için Hukuk Genel Kurulunda bulunduğu sırada ... tarafından sunulan ve kimlik tespiti yapılmış olan 17.02.2021 tarihli dilekçede babası (davacı) ...’ün direnme kararının temyizinden sonra 2019 yılı içerisinde vefat ettiği, geride sadece kendisi ile kardeşi ...’ün mirasçı olarak kaldığı, kendisinin de davadan feragat ettiği ve bu nedenle davanın reddine karar verilmesini talep ettiği görülmüştür. Diğer mirasçı ...’ün vekili olduğunu açıklayan Av. ... ...tarafından sunulan 16.02.2021 tarihli dilekçede de adı geçen mirasçının davadan feragat ettiği bildirilmiştir.
+8. Bu durumda, davacı ...’ün ölümü ile geride başka mirasçılarının kalıp kalmadığı tespit edilmek suretiyle feragat dilekçelerinin değerlendirilmesi ve sonucuna göre HMK’nın 310. maddesinin 3. fıkrası uyarınca ek bir karar verilmesi gerekmektedir.
+9. O hâlde, davadan feragat hakkında ek karar verilmek üzere dosya hükmü veren mahkemeye gönderilmelidir.
+
+SONUÇ:
+Açıklanan nedenlerle;
+Davacı mirasçıları tarafından sunulan feragat dilekçeleri uyarınca 6100 sayılı HMK’nın 310. maddesinin 3. fıkrasına göre gerekli değerlendirme yapıldıktan sonra ek karar verilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 04.03.2021 tarihinde oy birliği ile karar verildi.
