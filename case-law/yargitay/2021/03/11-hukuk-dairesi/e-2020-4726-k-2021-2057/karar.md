@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2020/4726 E. , 2021/2057 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Alanya 3. Asliye Hukuk Mahkemesi’nce verilen 14.07.2014 tarih ve 2014/202 E. - 2014/481 K. sayılı kararın Yargıtayca incelenmesi davalı tarafından istenildiği ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı ve dava dışı ...ile Pamukbank A.Ş. arasında genel kredi sözleşmesinin akdedildiğini, kredi borcunun ödenmemesi üzerine asıl borçlu ve kefile yönelik icra takibi başlatıldığını davalının itirazı üzerine takibin durduğunu ileri sürek itirazın iptaline, takibin devamına ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı, davacının alacağının zamanaşımına uğradığnı savunarak, davanın reddini istemiştir.
+Mahkemece, 5411 sayılı Bankacılık Kanunu’nun 142/1 maddesine göre; "Fon, Fon bankaları ve faaliyet izni kaldırılan bankaların iflas ve tasfiye idareleri tarafından açılacak hukuk davalarına asliye ticaret mahkemesi tarafından bakılır. O yerde, birden fazla asliye ticaret mahkemesi bulunması hâlinde, bu davalar (1) ve (2) numaralı asliye ticaret mahkemesinde görülür." Eldeki davada davacının Fon bağlı bir kuruluş olup, davanın (1) ve (2) nolu Asliye Ticaret Mahkemelerince çözülmesi gerektiği, davaya bakmakla görevli mahkemelerin Alanya 1 veya 2 nolu Asliye Hukuk Mahkemesi (Asliye Ticaret Mahkemesi sıfatıyla) olduğu gerekçesiyle mahkemenin görevsizliğine karar verilmiştir.
+Kararı, davalı temyiz etmiştir.
+Dava, genel kredi sözleşmesinden kaynaklanan banka alacağının tahsili için yapılan icra takibine davalının vaki itirazının iptali istemine ilişkindir.
+Yerel mahkemenin, görevsizlik kararına yasal dayanak yaptığı 5411sayılı Bankacılık Yasası'nın 142. maddesi, müstakil birden fazla Asliye Ticaret Mahkemesi bulunan yerler yönünden görevli mahkemeyi düzenlemiş olup, uyuşmazlığın görüldüğü Alanya'da Asliye Ticaret Mahkemesi bulunmadığından sözü geçen yasa hükmünün uygulanma imkanı bulunmamaktadır.
+Bu halde uyuşmazlığın esasının çözümlenmesi gerekirken yanılgılı değerlendirme sonucu yazılı şekilde karar verilmesi doğru görülmemiş, kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenle davalının temyiz isteminin kabulü ile kararın BOZULMASINA, ödediği peşin temyiz harcının isteği halinde temyiz eden davalıya iadesine, 04.03.2021 tarihinde oybirliğiyle karar verildi.
