@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2019/12220 E. , 2021/2471 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, Resmi belgede sahtecilik
+HÜKÜM : 1-Sanıklar hakkında nitelikli dolandırıcılık suçundan, TCK'nın 158/1-f,son, 52/2-4 ve 53 maddeleri uyarınca ayrı ayrı mahkumiyet
+2-Sanıklar hakkında resmi belgede sahtecilik suçundan, TCK'nın 204/1 ve 53 maddeleri uyarınca ayrı ayrı mahkumiyet
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıklar hakkında verilen mahkumiyet hükümleri, sanık ... müdafisi ile sanık ... ve müdafisi tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Müştekinin, Halk Bankası Denizli Kaleiçi Şubesi nezdinde çek hesabı bulunduğu, bu hesap üzerinden alınmış gibi gözüken 1 adet çek yaprağının sanıklar tarafından aynı eylem ve fikir birliği içinde 20/05/2009 keşide tarih 3.950.TL bedelli olacak şekilde kopyası üretilerek tedavüle sokulduğu, en son yetkili hamil olan tanık Bilal tarafından tahsil amacıyla bankaya ibraz edildiğinde çekin sahte olduğunun anlaşıldığı, bu surette sanıkların iştirak halinde resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarını işledikleri iddia ve kabul olunan somut olayda,
+Sanıkların suçtan kurtulmaya yönelik soyut savunmaları, müşteki beyanları, tanık anlatımları, alınan bilirkişi raporları ve tüm dosya kapsamı birlikte değerlendirildiğinde, sanıkların iştirak halinde banka nezdinde mevcut bir gerçek çek hesap bilgileri kullanılmak suretiyle tamamen sahte oluşturulmuş, yetkili ve meşru hamil olduklarını ispatlayamadıkları çeki ciro edip kullanmak suretiyle üzerine atılı suçları işlediklerinin sabit olduğu gerekçesine dayanan mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık ... müdafisinin eksik incelemeye; sanık ... müdafisinin eksik incelemeye, zincirleme suç için şartlar oluşmadığı halde bu hükmün uygulanmış olmasına, teşebbüs ve lehe olan kanun hükümlerin uygulanmamış olmasına; sanık ...'un herhangi bir nedene dayanmayan temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 04/03/2021 tarihinde oybirliğiyle karar verildi.
