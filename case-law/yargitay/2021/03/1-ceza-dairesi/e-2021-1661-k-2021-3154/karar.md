@@ -1,0 +1,15 @@
+1. Ceza Dairesi 2021/1661 E. , 2021/3154 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Kasten yaralama
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü,
+Yerinde görülmeyen diğer temyiz sebeplerinin reddine, ancak;
+1)Hüküm tarihinde Niğde Açık Ceza İnfaz Kurumunda başka suçtan hükümlü olarak bulunan sanık ...'nun duruşmaya getirtilmeden ya da SEGBİS sistemi aracılığıyla duruşmada hazır edilmeksizin hakkında mahkumiyet hükmü kurulması suretiyle, Avrupa İnsan Hakları Mahkemesinin (Ludi/İsviçre, B. No: 12433/86, 15/06/1992 P. 49/50; Artico/İtalya, B. No: 6694/74, 13/5/1980 P. 33; Sejdovic/İtalya, B. No: 56581/00, 1/3/2006 P. 81) kararlarında belirtildiği üzere savunma hakkı kısıtlanarak Avrupa İnsan Hakları Sözleşmesinin “Adil yargılanma hakkı” başlıklı 6. maddesine, Türkiye Cumhuriyeti Anayasası'nın “Hak arama hürriyeti” başlıklı 36. maddesi ile 5271 sayılı CMK'nin 193 ve 196. maddesine muhalefet edilmesi,
+2)Mahkemece sanık ...'nin eylemini, kardeşine karşı silahtan sayılan bıçak ile gerçekleştirdiğinin kabul edilmesi karşısında, birden fazla nitelikli halin (TCK'nin 86/3-a, 86/3-e) aynı olayda gerçekleşmesi nedeniyle 5237 sayılı TCK'nin 61. maddesindeki ölçütler ve TCK'nin 3. maddesindeki cezada orantılılık ilkesi dikkate alınarak TCK'nin 86/2. maddesi gereğince temel cezaya hükmedilirken alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi nedeniyle eksik ceza tayin edilmesi,
+3)Tarafların ilk haksız hareketin hangi taraftan geldiği hususunda farklı beyanlarda bulundukları ve karşılıklı yaralanmalar meydana gelen olayda, ilk haksız hareketin kimden geldiğinin şüpheye yer bırakmayacak şekilde belirlenmeye çalışılması, bunun mümkün olmaması halinde Yargıtay Ceza Genel Kurulunun 22.10.2002 tarihli ve 2002/4-238 Esas - 367 sayılı Kararı uyarınca ve bu kararla uyumlu Ceza Dairelerinin yerleşmiş ve süreklilik gösteren kararlarında da kabul edildiği üzere, şüpheli kalan bu halin sanıklar lehine değerlendirilmesiyle sanıklar hakkında 5237 sayılı TCK'nin 29. maddesinde düzenlenen haksız tahrik hükümlerinin asgari (¼) oranda uygulanması gerekip gerekmediğinin karar yerinde tartışmasız bırakılması,
+Kabule göre de;
+4)Sanıklar hakkında 5237 sayılı TCK'nin 53/1. maddesi uygulanmamış ise deAnayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas- 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53/1. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle, hak yoksunlukları yönünden sanıkların hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıkların temyiz sebepleri bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, CMUK'un 326/son maddesi gereğince sanık ...'nin kazanılmış hakkın dikkate alınmasına, 04.03.2021 gününde oy birliğiyle karar verildi.
