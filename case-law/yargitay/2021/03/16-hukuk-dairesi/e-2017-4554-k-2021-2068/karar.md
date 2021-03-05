@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2017/4554 E. , 2021/2068 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, ... İlçesi ... Köyü çalışma alanında bulunan 107 ada 21 parsel sayılı 5987,65 metrekare yüzölçümündeki taşınmaz, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle, ölü olduğu tutanağın beyanlar hanesinde belirtilmek suretiyle ... adına tespit ve tescil edilmiştir. Davacı ..., satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak, taşınmazın tapu kaydının iptali ile adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın fen bilirkişi raporunda (A) harfi ile gösterilen 3.927,90 metrekare yüzölçümündeki bölümünün tapu kaydının iptali ile davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalılardan ... ve ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz eden davalılardan alınmasına, karar düzeltme yolu kapalı olmak üzere, 05.03.2021 gününde oybirliği ile karar verildi.
