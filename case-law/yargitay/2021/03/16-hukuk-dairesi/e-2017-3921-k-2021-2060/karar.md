@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2017/3921 E. , 2021/2060 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Davalı ... vekilinin sair temyiz itirazlarının yerinde olmamakla birlikte tereke iştirakçisi olan davacı ...’in davadan feragat ederek taşınmazın davalı adına tescilini talep ettiğinin anlaşılmasına göre, davacı ... payının davalı üzerinde bırakılması" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davacı ...’ın davasının feragat nedeniyle reddine, davacı ... ve müdahil ...’ın davasının kabulüne, çekişmeli 213 ada 1 parsel sayılı taşınmazın tamamı 20 pay kabul edilmek suretiyle 4’er payın ..., ... ve ..., 5 payın ..., 1’er payın ise ..., ... ve ... adına tapuya tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 05.03.2021 gününde oybirliği ile karar verildi.
