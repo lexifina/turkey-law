@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2018/3022 E. , 2021/2074 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, Suşehri İlçesi Bozat Köyü çalışma alanında bulunan 101 ada 17 parsel sayılı 18.247,25 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle, ... adına tarla vasfı ile tespit edilmiştir. Davacı Hazine, çekişmeli taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasına dayanarak, kadastro tespitinin iptali ile taşınmazın adına tescili istemiyle dava açmıştır. Yargılama sırasında müdahil ..., irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak, tespitin iptali ile taşınmazın Veysel Polat mirasçıları adına tesciline karar verilmesi istemiyle davaya katılmıştır. Mahkemece, "muris Veysel Polat’ın tüm mirasçıları adına 3402 sayılı Yasa’nın 14. maddesinde öngörülen miktar sınırlaması yönünden değerlendirme yapılması" gereğine değinilen bozma ilamına uyularak yapılan yargılama sonunda, davacı Hazine tarafından açılan davanın reddine; asli müdahilin davasının kabulüne, çekişmeli taşınmazın kadastro tespitinin iptali ile Veysel Polat mirasçılar adına tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 05.03.2021 gününde oybirliği ile karar verildi.
