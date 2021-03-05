@@ -1,0 +1,14 @@
+{
+  "court": "Bakırköy 6. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Bakırköy 6. Asliye Ticaret Mahkemesi",
+  "esas_no": "2021/143",
+  "karar_no": "2021/213",
+  "decision_date": "2021-03-05",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=638920700",
+  "source_id": "638920700",
+  "source_sha256": "9be725522132fe41c2921c48306d7732f20b8890c09b81ff019a53d83b4aebec",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:638920700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
