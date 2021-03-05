@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2017/2960 E. , 2021/2057 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle "Davacı Hazine'nin sair temyiz itirazlarının yerinde olmadığı açıklandıktan sora, kadastro hakiminin infazı mümkün karar vermek ve doğru sicil oluşturmak zorunda olduğu, çekişmeli taşınmazlarda tescile karar verilen paylar toplamı ile payda birbirine eşit olmadığı belirtilerek, infazı kabil olmayacak şekilde hüküm tesisinin isabetsizliğine" değinilmiştir. Mahkemece, bozma ilamına uyularak yapılan yargılama sonucunda, davacı Hazinenin davasının reddine, çekişmeli 318 parsel sayılı taşınmazın hüküm yerinde gösterilen payları oranında tespit malikleri mirasçıları adına tapuya tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 05.03.2021 gününde oybirliği ile karar verildi.
