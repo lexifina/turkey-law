@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2020/3626 E. , 2021/2041 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Mahkemece yapılan araştırma ve incelemenin yetersiz olduğu belirtilerek, dava tarihinden 15-20-25 yıl öncesine ait üç ayrı tarihte çekilmiş stereoskopik hava fotoğrafları getirtilip dosya ikmal edildikten sonra mahallinde, yöntemince seçilmiş yerel bilirkişi ve taraf tanıkları ile üç kişilik ziraatçi bilirkişi kurulu ve fen bilirkişisinin katılımıyla yeniden keşif yapılması; jeodezi ve fotogrametri mühendisinden oluşturulacak üç kişilik uzman bilirkişi kuruluna dosyanın tevdii ile temin edilen hava fotoğrafları üzerinde uygulama yaptırılarak taşınmazın niteliğinin, taşınmaz üzerinde imar-ihya işlemlerine başlandığı ve tamamlandığı tarih ile tarımsal amaçlı zilyetliğin başlangıç tarihinin ayrı ayrı saptanması; davacı yararına kazandırıcı zamanaşımı zilyetliği ile iktisap koşullarının gerçekleşip gerçekleşmediğinin belirlenmesi ve sonucuna göre karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 05.03.2021 gününde oybirliği ile karar verildi.
