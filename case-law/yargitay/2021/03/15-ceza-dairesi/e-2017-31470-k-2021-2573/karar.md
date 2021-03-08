@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/31470 E. , 2021/2573 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜM : Beraat
+
+Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçundan sanığın beraatine ilişkin hüküm, Cumhuriyet savcısı ve katılan vekilleri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, ticari işlem nedeniyle hamiline keşide ederek tedavüle sürdüğü Kırklareli Akbank şubesinden alınma Z-3412680 ve Z-3412681 seri no’lu 9.600 TL bedelli çekler karşılığı kendisine taahhüt edilen edimin yerine getirilmemesi üzerine; çeklerin rızası dışında elinden çıktığını iddia ederek muhatap bankanın ödeme yasağı koymasını temin ettiği, iyi niyetli üçüncü şahıs konumundaki yetkili çek hamili katılanı da çek bedelleri kadar zarara uğrattığı ve bu şekilde dolandırıcılık suçunu işlediğinin iddia edildiği olayda; sanığın öncelikle dolandırıcılık kastıyla hareket etmediğinin anlaşıldığı, çekle ilgili olarak kendi mağduriyetini önlemek için yasadan kaynaklanan haklarını kullandığı, bu haliyle sanığın eylemlerinin dolandırıcılık suçunun unsurlarını oluşturmayacağı gerekçesiyle verilen mahkemenin beraat hükmünde bir isabetsizlik görülmemiştir.
+Bozma üzerine yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; Cumhuriyet savcısının, kararın usul ve yasaya aykırı olduğuna ilişkin, katılan vekillerinin ise iyiniyetli 3. şahıs konumundaki yetkili çek hamilinin çek bedelleri kadar zarara uğradığına, nitelikli dolandırıcılık suçunun oluştuğuna, sanığın beraatine karar verilmesinin usul ve yasaya aykırı olduğuna ilişkin ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükmün ONANMASINA, 08/03/2021 tarihinde oybirliğiyle karar verildi.
