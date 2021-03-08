@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/33158 E. , 2021/2498 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında 22/11/2008 olarak yazılmış olan suç tarihinin 20/04/2009 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Manisa/Salihli'de oto servis ve yedek parça işiyle uğraşan sanığın, katılanın yetkilisi olduğu Canege Otomotiv Taşımacılık Tarım Ticaret ve Sanayi Ltd. Şti. isimli firmadan aldığı madeni yağ karşılığında Yapı ve Kredi Bankası Salihli şubesine ait 24.01.2009 keşide tarihli 1.395 TL bedelli, 22.02.2009 keşide tarihli 1.391 TL bedelli ve 20.04.2009 keşide tarihli 2.000 TL bedelli çekleri verdiği, katılan tarafından çeklerin bankaya ibrazında karşılığının bulunmaması üzerine Salihli 1. İcra Müdürlüğü'nün 2009/4575 Esas sayılı dosyası marifetiyle yapılan icra takibinde sanığın imzaya itiraz ettiği, Salihli İcra Hukuk Mahkemesi'nin 2012/390 esas sayılı dosyasında çeklerdeki keşideci imzalarının sanığın eli ürünü olmadığının tespit edildiği, sanığın sahte imza atmak suretiyle düzenlediği suça konu çekleri katılanın yetkilisi olduğu şirkete vererek haksız yarar sağladığı, bu suretle resmi belgede sahtecilik ve nitelikli dolandırıcılık suçunu işlediği iddia edilen olayda, sanık savunması, katılan beyanı, tanık anlatımları, bilirkişi raporu, icra dosyası, icra hukuk dosyası, vekaletname, banka yazıları ile tüm dosya kapsamına göre sanığın suç kastıyla hareket ettiğine ve atılı suçları işlediğine dair mahkumiyetine yeter kesin delil bulunmadığı gerekçesiyle verilen beraat hükümlerinde bir isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekillin, eksik inceleme ile karar verildiğine ilişkin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 08/03/2021 tarihinde oybirliğiyle karar verildi.
