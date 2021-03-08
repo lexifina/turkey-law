@@ -1,0 +1,15 @@
+8. Hukuk Dairesi 2018/15872 E. , 2021/1995 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın İptali
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup, hükmün davalı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+KARAR
+Davacı vekili dava dilekçesinde, davalının dernek üyelik aidatlarını ödememesi sebebi ile aleyhine yapılan icra takibine vaki itirazın iptali ile %20 oranında icra inkar tazminatına hükmedilmesini talep etmiştir.
+Davalı vekili cevap dilekçesinde, davanın reddini savunmuştur.
+Mahkemece yapılan yargılama sonunda, davanın kabulüne dair verilen karar, davalı vekilince temyiz edilmiştir.
+Dava, 2004 sayılı İcra ve İflas Kanunu'nun 67. maddesi kapsamında itirazın iptali talebine ilişkindir.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 6. maddesinde; genel yetkili mahkemenin, davalı gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesi olduğu, yerleşim yerinin, Türk Medenî Kanunu hükümlerine göre belirleneceği, HMK'nin 14/2. maddesinde, dernek ile üyeler arasındaki davaların dernek merkezinin bulunduğu yerdeki mahkemede bakılacağı, 4721 sayılı Türk Medenî Kanunu'nun 51. maddesinde; tüzel kişinin yerleşim yerinin, kuruluş belgesinde başka bir hüküm bulunmadıkça işlerinin yönetildiği yer olduğu, 5253 sayılı Dernekler Kanunu'nun 2. maddesinde ise; bu Kanunun uygulanmasında, derneğin yerleşim yerinin, derneğin yönetim faaliyetlerinin yürütüldüğü yeri, dernek merkezinin ise derneğin yerleşim yerinin bulunduğu il veya ilçeyi ifade ettiği hükme bağlanmıştır.
+Somut olayda, davalının, dernek üyelik aidatlarını ödememesi sebebi ile aleyhine yapılan icra takibine vaki itirazın iptali için Gebze 3. Asliye Hukuk Mahkemesinde dava açıldığı, davalı derneğin tüzüğünde merkezinin İstanbul (İstanbul Adliyesi yargı çevresinde) olarak belirtildiği anlaşılmaktadır. Derneklerle ilgili mevzuatta düzenlenen dernek ile üyeler arasındaki davaların dernek merkezinin bulunduğu yerdeki mahkemede bakılacağına dair yetki kuralı kesin nitelikte olup kamu düzenine ilişkin olduğundan Mahkemece re'sen gözönüne alınması gerekir.
+Bu durumda Mahkemece, kesin yetki kuralı gereği derneğin merkezinin bulunduğu İstanbul Asliye Hukuk Mahkemesinin yetkili olduğu gözetilerek, dava dilekçesinin yetkisizlik nedeniyle reddine karar verilmesi gerekirken, işin esasına girilerek davanın kabulüne karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazları yerinde olduğundan kabulü ile usul ve kanuna aykırı bulunan hükmün 6100 sayılı HMK'nin Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'un 428. maddesi uyarınca BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, taraflarca HUMK'un 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 08.03.2021 tarihinde oy birliğiyle karar verildi.
