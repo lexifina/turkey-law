@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2019/3904 E. , 2021/2322 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın reddi
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tazminat talebinin dayanağı olan Çivril Asliye Ceza Mahkemesinin 2014/313 Esas – 2014/512 Karar sayılı ceza dosyası incelendiğinde, 5607 sayılı Yasaya Muhalefet suçundan davacının evinde yapılan aramada 12.05.2014 tarihinde suç unsuru olduğu gerekçesiyle 7.500 litrelik yağa el konulduğu, yapılan yargılama sonunda beraatine hükmedildiği, beraat hükmünün 09.09.2014 tarihinde kesinleştiği, el konulan yağın davacıya 30.09.2014 tarihinde teslim edildiği, el koyma tarihi itibariyle yürürlükte bulunan 5271 sayılı CMK'nın 142. maddesinde öngörülen süre içinde yetkili ve görevli mahkemeye davanın açıldığı ve kanunda öngörülen yasal şartların oluştuğu,
+Davacının 10.000,00 TL maddi, 10.000,00 TL manevi tazminatın ödenmesi talebine ilişkin söz konusu davada, yerel mahkemece davanın reddine hükmedildiği anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına davacı vekilinin, sair temyiz itirazlarının reddine, ancak;
+CMK'nın 141/1-j maddesinde “Eşyasına veya diğer malvarlığı değerlerine, koşulları oluşmadığı halde elkonulan veya korunması için gerekli tedbirler alınmayan ya da eşyası veya diğer malvarlığı değerleri amaç dışı kullanılan veya zamanında geri verilmeyen,” kişilerin uğramış olduğu zararı Devletten isteyebileceğinin belirtildiği, somut olayda davacıya ait olan yağların 5607 sayılı Yasaya Muhalefet suçundan yapılan soruşturma kapsamında muhafaza altına alınması yerinde olmakla birlikte bu işlemin 12.05.2014- 30.09.2014 tarihleri arasında 141 gün sürmesi hususu dikkate alındığında davacı lehine tazminat koşullarının oluştuğu görülmekle, el konulan ürünün el koyma tarihindeki fiyatı üzerinden iade tarihine kadar geçen süreye kadar işleyecek yasal faiz miktarının maddi tazminat miktarı olarak hükmedilmesi yerine yazılı gerekçe ile davanın reddine karar verilmesi,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 08.03.2021 tarihinde oybirliğiyle karar verildi.
