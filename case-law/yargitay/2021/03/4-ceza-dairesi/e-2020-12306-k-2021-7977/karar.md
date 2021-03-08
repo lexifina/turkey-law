@@ -1,0 +1,14 @@
+4. Ceza Dairesi 2020/12306 E. , 2021/7977 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hakaret, yaralama
+HÜKÜMLER : Mahkumiyet
+
+KARAR
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede:
+1- CMK'nın 231/11. maddesi uyarınca, sanık tarafından denetim süresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülükleri yerine getirmemesi halinde, duruşma açılmasını müteakip, sanığın duruşmaya gelmediği takdirde yokluğunda duruşmaya devam edilerek hükmün açıklanacağına ilişkin ihtarı içeren meşruhatlı davetiye ile duruşmadan haberdar edilerek savunması alındıktan sonra, hükmün açıklanmasına karar verilmesi gerektiği ve 7201 sayılı Tebligat Kanunu'nun 10. maddesine 6099 sayılı Kanun'un 3. maddesi ile eklenen 2. fıkrasına göre bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilerek aynı Kanun'un tebliğ imkansızlığı ve tebellüğden imtina başlıklı 21. maddesine 6099 sayılı Kanun'un 5. maddesi ile eklenen 2. fıkrasına uygun olarak adres kayıt sistemindeki adresine tebligat yapılması gerektiği gözetilmeden sanığın bildirdiği son adresi yerine MERNİS adresine yapılan duruşma davetiyesi tebliğinin usulüne uygun olmadığının anlaşılması karşısında sanığın savunması alınmadan ve usulüne uygun meşruhatlı davetiye de tebliğ olunmadan yazılı şekilde karar verilmesi,
+2- Türkiye Cumhuriyeti Anayasa'sının 141, 5271 sayılı CMK’nın 34/1, 230 ve 1412 sayılı CMUK’nın 308/7. maddeleri uyarınca mahkeme kararlarının, Yargıtay denetimine olanak verecek biçimde açık ve gerekçeli olması ve Yargıtayın bu işlevini yerine getirmesi için gerekçe bölümünde iddia ve savunmada ileri sürülen görüşlerin belirtilmesi, mevcut delillerin tartışılması ve değerlendirilmesi, hükme esas alınan ve reddedilen delillerin açıkça gösterilmesi ve ulaşılan kanaat, sanığın suç oluşturduğu sabit görülen fiilinin ve bunların nitelendirilmesinin belirtilmesi, delillerle sonuç arasında bağ kurulması gerektiği, hükmün CMK’nın 230. maddesine uygun şekilde gerekçe içermemesinin CMUK’nın 308/7. maddesinde kesin hukuka aykırılık hali olarak düzenlendiği gözetilmeden, önceki hükme atıf yapılarak gerekçesiz hüküm kurulması,
+Kanuna aykırı, sanık ...’un temyiz nedenleri bu nedenle yerinde görüldüğünden tebliğnameye uygun olarak, başkaca yönleri incelenmeksizin HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 08/03/2021 tarihinde oy birliğiyle karar verildi.
