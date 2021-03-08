@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/9411 E. , 2021/2262 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 50/1-a, 52, 52/4, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan katılan sanığın mahkumiyetine ilişkin hüküm, katılan sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü saat 22:20 sıralarında, ...’in sevk ve yönetimindeki otomobil ile Kars’tan Selim yönüne seyri sırasında geldiği olay mahalli kavşağa seyir yönüne yanan sarı fasılalı ışıkta giriş yaptığı sırada, aracının sağ yan kesimi taraflarıyla, seyrine göre sağındaki yoldan, fasılalı kırmızı ışıkta kavşağa giriş yapan katılan sanık ...’ün sevk ve yönetimindeki kamyonetin ön kesimine çarpmasıyla; bir kişinin basit tıbbi müdahale ile giderilebilir, bir diğerinin ise basit tıbbi müdahale ile giderilemeyecek şekilde yaralandığı olayda; katılan sanığın meskun mahalde, gece vakti aydınlatması olan yolda idaresindeki kamyonet ile seyri sırasında geldiği, olay mahalli kavşakta, fasılalı kırmızı ışıkta durup, kavşağı kontrol edip geçiş hakkına haiz araçlar geçtikten sonra kavşağa girmesi gerekirken, buna riayet etmemiş, seyrine göre solundaki yoldan fasılalı sarı ışıkta kavşağa giren geçiş hakkına haiz otomobilin geçişini beklemeden, seyir hızıyla kontrolsüzce girdiği kavşakta önlemsizce çarpışmasıyla meydana gelen olayda, dikkatsiz, tedbirsiz ve kurallara aykırı davranışıyla asli kusurlu olduğu anlaşılmakla, mahkemenin kabul ve takdirinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan sanığın herhangi bir sebebe dayanmayan temyiz itirazlarının reddiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak ONANMASINA, 08.03.2021 tarihinde oy birliğiyle karar verildi.
