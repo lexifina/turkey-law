@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2020/11374 E. , 2021/2561 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Niğde 2. Ağır Ceza Mahkemesi’nin 25/02/2020 tarih ve 2019/246 E ve 2020/65 K sayılı ilamıyla; sanı hakkında TCK’nın 158/1-f-son ,62 ,53,52/2-4 ve TCK.nın 204/1, 62, 53 maddeleri uyarınca verilen mahkumiyet hükümlerine karşı istinaf başvurusunda bulunulmakla; Kayseri Bölge Adliye Mahkemesi 8. Ceza Dairesi’nin istinaf talebinin esastan reddine dair kararının temyizi üzerine ek karar ile temyiz isteminin reddine ilişkin 20/10/2020 tarihli ek kararı
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçundan verilen mahkumiyet hükümleri hakkında sanık ve katılan vekili tarafından istinaf başvurusunda bulunulmasından sonra, Kayseri Bölge Adliye Mahkemesi 8. Ceza Dairesi’nin istinaf başvurusunun esastan reddine dair kurulan hükümlerin sanık tarafından temyiz edilmesi üzerine, Kayseri Bölge Adliye Mahkemesi 8. Ceza Dairesi’nin temyiz talebinin reddine dair verdiği karar sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Hükmolunan cezaların miktar ve türleri gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, temyiz isteminin reddine dair 20/10/2020 tarihli 2020/417 E., 2020/409 K. sayılı ek kararında bir isabetsizlik görülmediğinden; bu karara yönelik sanığın temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİNE, 08/03/2021 tarihinde oybirliğiyle karar verildi.
