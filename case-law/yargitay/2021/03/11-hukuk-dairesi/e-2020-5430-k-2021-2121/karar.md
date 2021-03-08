@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2020/5430 E. , 2021/2121 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 11. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada Antalya 1. Asliye Ticaret Mahkemesi’nce verilen 13.11.2018 tarih ve 2017/807 E. - 2018/764 K. sayılı kararın davacı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin esastan reddine dair Antalya Bölge Adliye Mahkemesi 11. Hukuk Dairesi’nce verilen 08.11.2019 tarih ve 2019/88 E- 2019/2112 K. sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenilmiş olup, davacının 22.02.2021 havale tarihli dilekçesi ile temyizden feragat ettiğini Dairemize bildirmesi üzerine dosyanın incelenmeksizin iadesinin istendiği gözlenmiş olmakla, dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+İstinaf Mahkemesince verilen karar, davacı vekilince temyiz edilmiş ise de, davacı asıl tarafından ibraz edilen 22/02/2021 havale tarihli dilekçe ile temyiz isteminden feragat edilmiştir. HMK’nın 307. (HUMK’nın 91'inci) maddesine göre feragat, iki taraftan birinin netice-i talebinden vazgeçmesidir. Bu itibarla, davacı vekilinin temyiz isteminin usulüne uygun bulunan feragat nedeniyle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin feragat nedeniyle REDDİNE, dava dosyasının İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, ödediği peşin temyiz harcının isteği halinde temyiz eden davacıya iadesine, 08.03.2021 tarihinde oybirliğiyle karar verildi.
