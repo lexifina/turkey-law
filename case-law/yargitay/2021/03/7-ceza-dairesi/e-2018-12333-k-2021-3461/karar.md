@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2018/12333 E. , 2021/3461 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihinde yürürlükte bulunan 5237 sayılı TCK'nun 66. maddesinin 1. fıkrasının (e) bendine göre suç için asli dava zamanaşımı süresinin 8 yıl olduğu, zamanaşımını kesen en son işlem olan sanıklar ... ve ... hakkındaki 19/02/2013 tarihli mahkumiyet karar tarihinden itibaren 8 yıllık asli dava zamanaşımının temyiz inceleme gününde gerçekleştiği anlaşılmakla, anılan sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca hükmün BOZULMASINA, anılan maddeler uyarınca anılan sanıklar hakkındaki davanın zamanaşımı nedeniyle 5271 sayılı CMK'nun 223/8. maddesine göre DÜŞÜRÜLMESİNE, dava konusu kaçak eşyaların 5607 sayılı Yasanın 13/1. maddesi delaletiyle TCK'nun 54/4. maddesi gereğince MÜSADERESİNE, nakil vasıtası olan 65 NU 019 plakalı aracın sahibine iadesine, trafik kaydındaki şerhin kaldırılmasına, 08/03/2021 tarihinde oy birliğiyle karar verildi.
