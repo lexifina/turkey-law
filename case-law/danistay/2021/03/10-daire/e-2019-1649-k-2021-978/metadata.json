@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "10. Daire",
+  "chamber_as_listed": "10. Daire",
+  "esas_no": "2019/1649",
+  "karar_no": "2021/978",
+  "decision_date": "2021-03-08",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=681023400",
+  "source_id": "681023400",
+  "source_sha256": "b9b9e9aa37a506b5e1474d68be57ebac2b4e1cf3a3aa57d4e20814f1f49f05dc",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:681023400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
