@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/31404 E. , 2021/2574 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜM : Beraat
+
+Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, telefonla aradığı katılana Ankara Emniyetinden aradığını, kredi kartının kopyalandığını, kredi kartı ve kimlik bilgilerinin karşılıklı kontrollerinin yapılması gerektiğini söyleyip gerekli bilgileri ele geçirdiği ve internet bankacılığını kullanarak katılanın kredi kartı üzerinden toplam 980 TL kontör transferi yaptığı, olaydan sonra yapılan araştırmada internet bankacılığının kullanılması suretiyle işlemleri gerçekleştiren 178.247.204.4 olan IP numarasının başka bir olay nedeniyle Kütahya Sulh Ceza Mahkemesi tarafından hakkında yakalama kararı da bulunan sanığın cep telefonu hattına ait olduğu ve sanığın cep telefonu ile internete bağlanarak internet bankacılığını kullanıp müştekinin bilgilerine erişerek nitelikli dolandırıcılık suçunu işlediğinin iddia edildiği olayda; sanık hakkında müsnet suçu işlediğine dair her türlü şüpheden uzak, kesin ve inandırıcı deliller elde edilemediği gerekçesiyle verilen mahkemenin beraat hükmünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin, kararın haksız ve hukuki dayanaktan yoksun, usule ve kanuna aykırı olduğuna ilişkin ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükmün ONANMASINA, 08/03/2021 tarihinde oybirliğiyle karar verildi.
