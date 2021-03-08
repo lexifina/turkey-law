@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2020/5624 E. , 2021/2302 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 Sayılı Yasaya Muhalefet
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında ''2009 Takvim Yılında Sahte Fatura Kullanma” suçundan açılan kamu davasında; sanığın savunmasında"Sesim Mensucat Dış Ltd. Şti. Müdürü olarak ticaret faaliyetinde bulunuyordum, tekstil imalatı ile uğraşıyordum, iş hacmimiz 7-8 milyon TL civarındaydı, 25 sigortalı çalışanım bulunuyordu, Avcılar'da merkez faaliyet binamız, Kağıthane'de de atölyemiz bulunmaktaydı, Kağıthane'deki atölyemiz 200 metrekare civarındaydı, suçsuzum beraatimi isterim,'' şeklinde beyan etmesi karşısında; maddi gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından;
+1-Faturaları düzenleyen mükellefler hakkında ilgili takvim yılında “Sahte Fatura Düzenleme" suçundan dava açılıp açılmadığının araştırılması; dava açılmış ise dosyaların getirtilerek incelenmesi ve ilgili belgelerin onaylı örneklerinin dosyaya alınması,
+2-Faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi için; faturaları düzenleyen mükelleflere ait mal ve para akışını gösteren sevk ve taşıma irsaliyelerinin, teslim ve tesellüm belgelerinin, bedelinin ödendiğine ilişkin ticari teamüle uygun ve kanıtlama yeterliliği olan banka hesaplarının ve kasa mevcuduyla uyumlu geçerli belgeler ile faturaları düzenleyen mükelleflerin yeterli mal girişi veya üretimi olup olmadığına ilişkin belgelerin getirtilmesi, faturaları düzenleyen mükellefler ile kullanan mükellefin ticari defter ve belgeleri üzerinde karşılıklı bilirkişi incelemesi yaptırılması, toplanan tüm deliller birlikte değerlendirilip sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden, eksik araştırma ve inceleme ile hüküm kurulması,
+Yasaya aykırı, katılan vekili ile sanık ve müdafinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 08.03.2021 tarihinde oy birliği ile karar verildi.
