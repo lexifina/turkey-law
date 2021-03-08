@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2020/707 E. , 2021/1255 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada;
+Davacılar, mirasbırakanları ...’nün 65 parsel sayılı taşınmazdaki paylarını davalının eşi ...’a satış suretiyle temlik ettiğini, ...’nın da temlik aldığı payları davalıya satış suretiyle devrettiğini işlemlerin mirastan mal kaçırma amaçlı, bedelsiz ve muvazaalı olduğunu ileri sürerek, tapu kaydının iptali ile miras payları oranında adlarına tesciline karar verilmesini istemişler, yargılama sırasında davacılardan Hatice’nin ölümü üzerine mirasçıları davaya devam etmişlerdir.
+Davalı, mirasbırakanın bir çok taşınmazını davacılara devrettiğini, taşınmazdaki 20/32 payın eşi tarafından mirasbırakandan satın alındığını, ayrıca mirasçıların bir araya gelerek miras taksim sözleşmesi yaptıklarını, belirterek davanın reddini savunmuştur.
+Mahkemece, temlikin muvazaalı olduğu gerekçesiyle davanın kabulüne dair verilen karar Dairece; ... Asliye Hukuk Mahkemesi’nin 2013/234 Esas sayılı dosya içeriğinden murisin davalı kızı ile dava dışı oğulları...’e taşınmazlar temlik ettiği bu mirasçıların davacılardan ... ve ...’nın anneleri ...’yi vekil tayin ederek muristen kalan taşınmazlardaki paylarını sattıkları, bu vekillerin diğer mirasçıların aldıkları miras payı karşılığı olarak satılan pay bedellerini alarak taahhütnameler düzenledikleri, her ne kadar mirasbırakanın yaptığı temlikler muvazaalı ise de, sonradan davacıların anneleri diğer mirasçılardan çekişme konusu taşınmazlardaki paylarının karşılığını dolaylı olarak tahsil ettikleri, bu durumda iptal- tescil kararı verilmesi halinde diğer mirasçılar aleyhine haksız bir durum olacağı açıktır. Hâl böyle olunca davanın reddine karar verilmesi gerekirken, yanılgılı değerlendirme ile kabulüne karar verilmiş olması doğru değildir gerekçesiyle bozulmuş, mahkemece bozma ilamına uyularak yapılan yargılama sonucunda davanın reddine karar verilmiştir.
+Karar, davacılar vekili tarafından temyiz edilmiş olmakla Tetkik Hâkimi ...’in raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+-KARAR-
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davacıların yerinde bulunmayan temyiz itirazlarının reddiyle, usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, aşağıda yazılı 14.90. TL bakiye onama harcının temyiz eden davacılardan alınmasına, 08.03.2021 tarihinde oybirliğiyle karar verildi.
