@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2021/219 E. , 2021/2542 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK.’nın 157/1, 52/2, 53. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanıkların mahkumiyetine ilişkin hükümler sanıklar ... ve... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Dairemizin 21/05/2019 tarihli bozma ilamı üzerine dosyanın uzlaşma bürosuna gönderildiği ancak usulüne uygun uzlaşma teklifine rağmen tarafların uzlaşamadıkları belirlenerek yapılan incelemede;
+Sanık ... ve beraat eden sanık ...’in katılanı, Vakıflar Genel Müdürlüğü'ne ait ihalesi yapılan Atikmustafapaşa mahallesi, Ağaçlıçeşme sokakta bulunan 2874 ada, 27 parsel sayılı 19 kapı nolu daireyi tanıdıkları vasıtasıyla uygun fiyata satın alabileceklerini söyledikleri, katılanı ikna etmek amacıyla sanık ... ve beraat eden sanık ...’ın katılanı İstanbul Vakıflar 2. Bölge Müdürlüğünde çalışan beraat eden sanık ... ve sanık ... ile de görüştürdükleri, beraat eden Abdülkadir ve sanık ... de katılana hitaben beraat eden sanık ... ve sanık ...’ın bu şekilde çok kişiyi ev sahibi yaptıklarını, kendilerinin de süreci hızlandıracaklarını söylemek suretiyle katılanı ikna etmeleri üzerine katılanın, beraat eden sanık ... ve sanık ...'a toplam 8.000 TL para verdiği, beraat eden sanık ...'ın dairenin anahtarını alarak katılanın daireye yerleşebileceğini söylediği, sanıklar ... ve...’in iştirak halinde dolandırıcılık suçunu işlediklerinin iddia edildiği olayda; sanıkların savunmaları, katılan, tanık beyanları ve dosyadaki tüm deliller gözetilerek atılı suçun sanıklar tarafından işlendiği sabit olmakla, sanıkların mahkumiyetine yönelik kabul ve uygulamasında isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanıkların temyiz itirazlarının reddiyle, hükmün ONANMASINA, 08/03/2021 tarihinde oybirliğiyle karar verildi.
