@@ -1,0 +1,8 @@
+17. Hukuk Dairesi 2020/3962 E. , 2021/2489 K.
+
+"İçtihat Metni"
+Davacılar ..., ..., ... ile davalılar ..., ... Turizm Tic. Ltd. Şti arasındaki dava hakkında Tefenni Asliye Hukuk Mahkemesinden verilen 05.04.2016 gün ve 2014/223 E - 2016/145 K. sayılı hükmün Dairenin 23/12/2019 gün ve 2018/2289 E - 2019/12331 K sayılı kararı ile bozulmasına karar verilmiş olup davalılar vekili tarafından süresi içinde kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+1-6100 sayılı HMK'nun geçici 3/2.maddesi delaletiyle 1086 sayılı HUMK'nun 440/III-1 maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2019 tarihinden itibaren 19.680,00 TL olarak belirlenmiştir.
+Dairemizin bozma ilam tarihi ve davacılar ... ve ... lehine hükmedilen destek tazminatları ile davacılar ... ve ... lehine hükmedilen manevi tazminat miktarları, davacı ... lehine hükmedilen cenaze ve defin gideri miktarı dikkate alındığında, davalılar vekilinin bu davacılar yönünden karar düzeltme dilekçesinin miktar itibariyle REDDİNE,
+2-Davacı ... lehine hükmedilen destek tazminatı ile davacı ... lehine hükmedilen manevi tazminat yönünden; dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK'nın geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK'un 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 520,95 TL para cezasının davalılardan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 123,60 TL kalan red harcının karar düzeltme isteyen davalılardan alınmasına, 09/03/2021 tarihinde oybirliğiyle karar verildi.
